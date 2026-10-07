@@ -18,6 +18,9 @@ Perfect — that completes the cutover. I’m treating GitHub `knownexus/Pathwea
 One small housekeeping write hit a transient GitHub 502 while I was appending this confirmation to the literal transcript. The authority cutover itself is unaffected; I’m retrying the transcript append and will only call it saved after readback.
 
 ### Assistant
+GitHub accepted the new commit object, but moving `main` to it hit a transient GitHub API error. I’m checking the branch head before retrying so I don’t overwrite anything that changed concurrently.
+
+### Assistant
 All set. Future `[[start]]`, `[[refresh]]`, checkpoints, syncs, branch operations, and transcript persistence will use live GitHub `main` under the updated Pathweave rules.
 
 <<RAW_TRANSCRIPT_APPEND_ANCHOR>>
