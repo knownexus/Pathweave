@@ -8,11 +8,12 @@
 - Branch ID: `ALT`
 - Parent fork: MAIN `CP-20261002-004 / SYNC-20261002-003`
 - Prior ledger history through `ALT-CP-20261006-006 / ALT-SYNC-20261006-006` is preserved exactly in Git history and at `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_006.md` after rotation.
-- Last checkpoint ID: `ALT-CP-20261007-007`
+- Last checkpoint ID: `ALT-CP-20261007-008`
 - Last successful sync ID: `ALT-SYNC-20261006-006`
 - Last sync attempt: `ALT-SYNC-20261006-006 — COMPLETE / SOURCE VERIFIED`
-- Next checkpoint sequence: `008`
-- Pending ALT checkpoints: `1`
+- Next checkpoint sequence: `009`
+- Pending ALT checkpoints: `2`
+- Pending coverage-repair items: `1`
 - Checkpoint coverage schema: `v2 — source locator + continuity receipt`
 
 ---
@@ -94,5 +95,59 @@ Latest spoken line: `Valdemar: "But they're doing different stupid shit now."`
 `00_CURRENT_STATE.md`, `01_Character_Bible.md`, `02_Phill_Stat_Sheet.md`, `03_Relationship_Map.md`, `04_Timeline.md`, `05_Open_Threads_and_Unfinished_Business.md`, `06_Resolved_Threads.md` where applicable, `07_Rules_and_System_Mechanics.md`, `08_Retcons_and_Corrections.md`, relevant ALT character sheets (Phill, Eve/Nevermore, Jake, Villy, Valdemar, Mira/Art/Artemis where mirrors exist), plus transcript/source evidence.
 
 Until that sync completes, this **PENDING** entry overrides stale long-term ALT canon only for the exact facts recorded above.
+
+---
+
+### ALT-CP-20261007-008 — Post-replay social continuation / Jake media-consent / group cuddle / tickle setup
+**Date:** 2026-10-07  
+**Status:** `PENDING / SOURCE UNVERIFIED`  
+**Write scope:** ALT only. MAIN is not a write target.
+
+#### Starting story point
+The live GitHub durable endpoint from ALT-CP-007 is the completed Valdemar replay/debrief, latest durable line `Valdemar: "But they're doing different stupid shit now."`
+
+#### Source Coverage Receipt
+- Source type: visible continuation in the currently open ChatGPT session, flushed literally to ALT `12_LIVE_RAW_TRANSCRIPT.md` before this checkpoint.
+- Exact live transcript batch label: `Live ChatGPT batch — 2026-10-07 — local continuation present in this chat before ALT-CP-008`.
+- Stable message IDs / ordered source sequence: `UNAVAILABLE`.
+- Context-backed boundary continuity: **UNVERIFIED / AMBIGUOUS**.
+- Internal literal capture of the visible batch available in this chat: **PASS** through the `[[sync]]` control and visible maintenance updates flushed before checkpointing.
+- Full span reviewed: **YES for the visible local batch**, but the exact immediate previous-source-successor relation to imported CP007 cannot be proven because the open chat locally replays/re-elaborates some material that CP007 independently imported through the same replay/debrief scene.
+- Coverage status: **SOURCE UNVERIFIED**.
+- Canon de-duplication ruling: the Phill/Jake training fight and Valdemar replay are **one in-world event each**. The local replay text is corroboration/elaboration only and must not create a second fight, second knockout, or second replay.
+
+#### Durable deltas after de-duplication
+- Phill explicitly describes the new combat state as **cathartic**: he genuinely enjoys fighting itself, it no longer feels like a constant cognitive drain, and ordinary fighting can be carried by one thread. This corroborates CP007 rather than creating a second change.
+- Jake is fully recovered from the earlier brief knockout/concussion-like spar injury and remains delighted by the fight/future rematches; no lasting injury is established.
+- Phill has repeatedly observed a small concentration quirk in Jake during alchemy: **83 observed instances**, with **47 photographs**. The visible example shows Jake intensely stirring a cauldron with a small smile and the tip of his tongue out. This is a social/behavioral observation, not a mechanic.
+- Phill also possesses a looping clip of Jake giving a prolonged happy butt-wiggle immediately after Jake successfully stabilized a potion he had been working on. Jake explicitly consented to Phill sending that clip **privately to Artemis only**. Phill did so; Artemis keeps/treasures it. Jake explicitly did **not** consent to public/group projection of the clip. Preserve that privacy boundary.
+- Earlier selfie context is reaffirmed: Phill had already sent Artemis a private image of a very happy/recovering Jake; Artemis saved/treasures it. No broader distribution was established.
+- After the replay/social teasing, Phill, Mira, Art, Artemis and Jake resumed a group cuddle. Phill then invited Villy and Valdemar; **both voluntarily joined**. This is a warm social beat, not a new relationship category or standing physical-contact consent.
+- Phill proposed a playful competitive tickle fight to Valdemar and described Jake as undefeated. Artemis explicitly checked consent. Jake **consented** to the game and Valdemar accepted the challenge framing; Jake asked Phill to help defend his undefeated status. No tickling has started yet and no result/winner exists.
+- Exact pre-maintenance endpoint: Phill is comfortably hidden under Art inside the group cuddle pile, pretending not to hear Jake after Jake asked for help. Mira, Art, Artemis, Jake, Villy and Valdemar remain present.
+
+#### Current-state changes
+- Foreground remains post-replay, same group/location.
+- Immediate live setup is a consensual playful tickle-fight challenge that has **not begun**.
+- No new level/stat/title/skill/equipment/Transcendence changes.
+
+#### Affected canonical files
+Safe long-term targets: `01_Character_Bible.md` only if needed for persistent portrayal; `03_Relationship_Map.md` only if needed for privacy/relationship continuity; `04_Timeline.md`; `05_Open_Threads_and_Unfinished_Business.md` only for any still-open immediate challenge if retained beyond current-state; relevant dedicated Jake/Artemis sheets for the explicit private-media consent boundary; `00_CURRENT_STATE.md`; transcript/source evidence.
+
+#### Uncertainties
+- Exact source adjacency to CP007 is unresolved because of the imported-source/current-chat overlap described above. Do not manufacture message IDs or pretend the overlap is a second event.
+- The claimed “undefeated” tickle-fight status is user-authored playful history but no prior quantified match record is supplied here; preserve it as Phill's stated claim / current challenge framing rather than inventing an archival record of prior bouts.
+
+#### Merge result
+Not yet merged. Safe deltas may be merged during the requested sync, but this checkpoint is not eligible for a `COMPLETE / SOURCE VERIFIED` fast-sync label until the boundary ambiguity is repaired or explicitly accepted as unrecoverable.
+
+---
+
+### ALT-COVERAGE-REPAIR-20261007-001 — CP007→CP008 boundary overlap
+**Date:** 2026-10-07  
+**Status:** `PENDING / COVERAGE REPAIR`  
+**Scope:** source-boundary provenance only; no independent story delta.
+
+The currently open chat contains a local replay/re-elaboration of story material that the independently imported CP007 already places through Valdemar's completed replay/debrief. The literal local chat is preserved in `12_LIVE_RAW_TRANSCRIPT.md`, but exact source adjacency between CP007's imported endpoint and the local batch is not provable from available stable IDs. Canon treatment is conservative: one original Phill/Jake fight, one Valdemar replay, no duplicated knockout/replay. Repair requires a later exact ordered export or an explicit ruling that the ambiguity is unrecoverable/accepted.
 
 <<ALT_LEDGER_APPEND_ANCHOR>>
