@@ -436,4 +436,9 @@
 \*\*\[Precognative Analysis\] — operational disclosure\*\* — Phill has now explained the skill's working operational model in-story to Aeon, Villy, Valdemar and Jake. It supplies true information from the causally realized future rather than requiring future choices to have been preplanned or committed. Causal self-reference can produce proposition-specific redaction/occlusion or silence. The underlying carrier/substrate remains unknown, and this disclosure does not automatically extend to Goddess Artemis.
 
 \*\*Source-recovery note — ALT-CP-20261004-003\*\* — The prior exact-source gap was repaired from the order-verified Branch · Alt1 export during ALT-SYNC-20261005-004. The safe canon facts previously merged under the partial sync remain valid.  
-.  
+.
+
+## Live Glossary Additions — ALT-SYNC-20261007-007
+- **[Stride Through Cause and Connection] (Transcendent):** current ALT evolution of Divine `[Stride Along the Paths Between]`; genuine connections remain paths and sufficiently established self-generated event/consequence relationships may be deferred/relocated/routed within demonstrated limits. “A path is still not permission.”
+- **Causal delay / overdue event (research language):** a generated downstream consequence can be made eligible later; in tested stasis a matured process could remain committed/overdue until temporal execution became available.
+- **Causal feint (research language):** preserve visible action while removing final impact, so a setup can resemble a delayed attack without leaving a stored consequence.

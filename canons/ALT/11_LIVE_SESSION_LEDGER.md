@@ -8,19 +8,19 @@
 - Branch ID: `ALT`
 - Parent fork: MAIN `CP-20261002-004 / SYNC-20261002-003`
 - Prior ledger history through `ALT-CP-20261006-006 / ALT-SYNC-20261006-006` is preserved exactly in Git history and at `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_006.md` after rotation.
-- Last checkpoint ID: `ALT-CP-20261007-008`
-- Last successful sync ID: `ALT-SYNC-20261006-006`
-- Last sync attempt: `ALT-SYNC-20261006-006 — COMPLETE / SOURCE VERIFIED`
-- Next checkpoint sequence: `009`
-- Pending ALT checkpoints: `2`
-- Pending coverage-repair items: `1`
+- Last checkpoint ID: `ALT-CP-20261007-009`
+- Last successful sync ID: `ALT-SYNC-20261007-007`
+- Last sync attempt: `ALT-SYNC-20261007-007 — COMPLETE FOR SAFE CANON / TRANSCRIPT COVERAGE REPAIRS PENDING`
+- Next checkpoint sequence: `010`
+- Pending ALT checkpoints: `0`
+- Pending coverage-repair items: `2`
 - Checkpoint coverage schema: `v2 — source locator + continuity receipt`
 
 ---
 
 ### ALT-CP-20261007-007 — Historical bridge repair + alchemy/reunion continuation
 **Date:** 2026-10-07  
-**Status:** `PENDING / SOURCE VERIFIED`  
+**Status:** `MERGED / SOURCE VERIFIED — ALT-SYNC-20261007-007`
 **Write scope:** ALT only. MAIN is not a write target.
 
 #### Source Coverage Receipt
@@ -100,7 +100,7 @@ Until that sync completes, this **PENDING** entry overrides stale long-term ALT 
 
 ### ALT-CP-20261007-008 — Post-replay social continuation / Jake media-consent / group cuddle / tickle setup
 **Date:** 2026-10-07  
-**Status:** `PENDING / SOURCE UNVERIFIED`  
+**Status:** `MERGED / SOURCE UNVERIFIED — SAFE DELTAS MERGED BY ALT-SYNC-20261007-007; PROVENANCE REPAIR REMAINS PENDING`
 **Write scope:** ALT only. MAIN is not a write target.
 
 #### Starting story point

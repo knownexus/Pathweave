@@ -30,7 +30,7 @@ Dedicated sheets should be refreshed during canon sync when that character recei
 \#\# Use in live sessions  
 When one of these characters is central to the current scene, the AI may read the dedicated sheet as a fast re-grounding aid, but must still use higher-authority sources for disputed or mechanically exact facts. \*\*When the AI situationally voices Phill, \`Phill\_Character\_Sheet.md\` is the required fast-reference voice guide.\*\*
 
-\*\*Currentized through:\*\* CP-20261002-003 / SYNC-20261002-002.
+**Currentized through:** ALT-CP-20261007-009 / ALT-SYNC-20261007-007 (safe canon merged; transcript provenance repairs remain PENDING).
 
 \#\# Vex-chat presentation note  
 The authoritative display rule lives in \`07\_Rules\_and\_System\_Mechanics.md\`.

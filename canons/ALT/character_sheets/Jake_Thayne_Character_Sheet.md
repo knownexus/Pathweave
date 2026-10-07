@@ -2,6 +2,15 @@
 
 \# Jake Thayne Character Sheet.md — Dedicated Character Sheet
 
+## Currentization — ALT-SYNC-20261007-007
+**Currentized by ALT-SYNC-20261007-007.**
+- Jake is canonically an exceptional alchemist and recently functioned as expert peer/co-instructor under Villy.
+- Phill explicitly calls Jake his brother/chosen family. Jake adapted to returned causal consequences by reducing reusable force/contact and tracking actual consequence rather than visible tells.
+- Phill intends to train Jake against causal attacks; mastery is not yet established.
+- Private potion-success butt-wiggle clip remains authorized for Artemis privately only; 83 concentration-quirk observations and 47 photos are social observations, not mechanics.
+- Jake bell drill uses the revised real-hand/post-bell condition in File 07.
+
+
 \*\*Purpose:\*\* quick-reference character sheet derived from canonical Mira sources. It is subordinate to the project's normal source priority; newer PENDING ledger entries and explicit retcons override stale text here.
 
 \*\*Currentized through:\*\* \*\*ALT-CP-20261006-006 / ALT-SYNC-20261006-006 — SOURCE VERIFIED\*\*. Main profile sections are the current ALT mirror; later Live Mirror blocks are audit history.

@@ -306,4 +306,9 @@ The source-coverage defect noted under ALT-SYNC-20261004-003 was repaired from t
 \- \*\*Superseded fact:\*\* the stale turn-65 Eve access-request container is not the active ALT endpoint and cannot by itself establish a branch-current pending permission/access beat. Do not replay or resume from it.  
 \- \*\*Current authoritative continuation:\*\* ALT proceeds through Valdemar fundamentals training, the Phill/Jake spar, Villy's first-principles alchemy lesson and the evolution to \`\[Appraisal of Form, Record, Path, and Function\] — Mythical\`, ending after Villy's completed three-material appraisal debrief.  
 \- \*\*Authoritative version:\*\* use the cleaned active-branch ordering above. MAIN is unaffected.  
-.  
+.
+
+## Live Corrections — ALT-SYNC-20261007-007
+- **Jake alchemy:** any ALT-generated wording implying Jake is not an exceptional alchemist is superseded. Jake is canonically an **exceptional alchemist** and recently acted as expert peer/co-instructor under Villy.
+- **RC-21 historical scope:** the old ruling that `[Stride Along the Paths Between]` is Divine remains authoritative for the Chapter-37/47/51/52a discrepancy and keeps the old Sacred `[Stride Through Connected Paths]` notification non-canon. It does **not** block the distinct later live ALT evolution after Floor 100: Divine `[Stride Along the Paths Between]` legitimately evolved to Transcendent `[Stride Through Cause and Connection]`.
+- **Jake slap timing:** the actual committed/severed timer is **17 hours 16 minutes from creation**. Phill's later spoken “24 hours and 1 second” was deliberate misinformation, not a retcon of the event.

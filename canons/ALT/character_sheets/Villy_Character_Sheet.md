@@ -2,6 +2,12 @@
 
 \# Villy Character Sheet.md — Dedicated Character Sheet
 
+## Currentization — ALT-SYNC-20261007-007
+**Currentized by ALT-SYNC-20261007-007.**
+- Villy led first-principles Desolation/restorative/poison work with Jake acting as expert peer/co-instructor.
+- Phill’s private Eve-observed emotional-impression boundary remains: Phill will not raise it unless Villy initiates.
+
+
 \*\*Purpose:\*\* quick-reference character sheet derived from canonical Mira sources. It is subordinate to the project's normal source priority; newer PENDING ledger entries and explicit retcons override stale text here.
 
 \*\*Currentized through:\*\* \*\*ALT-CP-20261006-006 / ALT-SYNC-20261006-006 — SOURCE VERIFIED\*\*. Main profile sections are the current ALT mirror; later Live Mirror blocks are audit history.

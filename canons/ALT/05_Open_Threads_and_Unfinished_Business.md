@@ -489,4 +489,11 @@ This section supersedes stale ALT open-thread states above where explicitly note
 \- Phill \+ Jake vs. full-strength Artemis containment/escape challenge remains open.  
 \- Phill formal Malefic Order membership / future Phill-Jake compound remain open.  
 \- Mira C→B evolution remains unestablished.  
-\- ALT-RC-01 Artemis guest-body grade contradiction remains unresolved.  
+\- ALT-RC-01 Artemis guest-body grade contradiction remains unresolved.
+
+## Live Open Threads — ALT-SYNC-20261007-007
+- **Immediate next beat:** Aeon/Phill temporal-rate/dilation suite has been proposed but not begun: control; Phill fast/event normal; event fast; event slow; event fast/target slow; event slow/target fast; then movement-process variants.
+- **Outstanding Jake slap:** hard open-hand consequence attached to Jake's face for **17h16m from creation**, severed from Phill. It has not resolved. Jake was deliberately told “24h1s”; do not replace the real timer with the misinformation.
+- **Jake causal-defense training:** Phill intends to continue; Jake already adapted by reducing reusable force/contact and tracking actual consequence. No completed mastery.
+- **Unresolved mechanics:** long-delay cost/storage; failure under superior spatial/Record/temporal obstruction; retained-source reconciliation when Phill cannot be moved; temporal **rate** interactions for state/process events.
+- **Prior open work remains:** Desolation-compatible restorative architecture; mechanism-first poison/antidote work; Villy/Jake alchemy; Villy private-conversation boundary; Valdemar messy-objective curriculum; Phill↔Artemis hunt wager; Phill+Jake vs full-strength Artemis challenge; contingent future Phill/Jake Order compound.

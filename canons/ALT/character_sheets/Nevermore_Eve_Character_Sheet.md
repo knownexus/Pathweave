@@ -2,6 +2,12 @@
 
 \# Nevermore Eve Character Sheet.md — Dedicated Character Sheet
 
+## Currentization — ALT-SYNC-20261007-007
+**Currentized by ALT-SYNC-20261007-007.**
+- Phill explicitly clarified that “Eve” and “Nevermore” refer to one continuous person/all of her; Eve confirmed the same understanding.
+- A quiet low-information mutual background weave remains available.
+
+
 \*\*Purpose:\*\* quick-reference character sheet derived from canonical Mira sources. It is subordinate to the project's normal source priority; newer PENDING ledger entries and explicit retcons override stale text here.
 
 \*\*Currentized through:\*\* \*\*ALT-CP-20261006-006 / ALT-SYNC-20261006-006 — SOURCE VERIFIED\*\*. Main profile sections are the current ALT mirror; later Live Mirror blocks are audit history.

@@ -2,6 +2,14 @@
 
 \# Aeon Clok Character Sheet.md — Dedicated Character Sheet
 
+## Currentization — ALT-SYNC-20261007-007
+**Currentized by ALT-SYNC-20261007-007.**
+- Aeon has directly examined Phill’s new causal-event routing and evolution to [Stride Through Cause and Connection].
+- He taught the explicit time-vs-causality distinction and ran bounded/reversible stasis tests separating state resolution, process execution, event-clock progression and endpoint temporal availability.
+- Next planned test is temporal dilation/rate; it has not begun.
+- Relationship with Phill remains non-subordinate patron/Chosen friendship and technical collaboration.
+
+
 \*\*Purpose:\*\* quick-reference character sheet derived from canonical Mira sources. It is subordinate to the project's normal source priority; newer PENDING ledger entries and explicit retcons override stale text here.
 
 \*\*Currentized through:\*\* \*\*ALT-CP-20261005-004 / ALT-SYNC-20261005-004 — SOURCE VERIFIED\*\*. Main profile sections are the current ALT mirror; later Live Mirror blocks are audit history.
