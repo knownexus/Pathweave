@@ -1,7 +1,21 @@
 project: Pathweave
 primary: MAIN
+repository: knownexus/Pathweave
+canonical_ref: main
 branches:
   MAIN:
     path: canons/MAIN
+    transcript:
+      index: canons/MAIN/12_TRANSCRIPT_INDEX.md
+      active: canons/MAIN/12_LIVE_RAW_TRANSCRIPT.md
+      archive:
+        - canons/MAIN/transcript_archive/12_LIVE_RAW_TRANSCRIPT_PART1.md
+        - canons/MAIN/transcript_archive/12_LIVE_RAW_TRANSCRIPT_PART2.md
+      repairs:
+        - canons/MAIN/transcript_archive/12_TRANSCRIPT_REPAIR_2026-10-07.md
   ALT:
     path: canons/ALT
+    transcript:
+      active: canons/ALT/12_LIVE_RAW_TRANSCRIPT.md
+transcripts:
+  noncanon: transcripts/12b_NONCANON_RAW_TRANSCRIPT.md
