@@ -17,7 +17,17 @@ jobs:
         with:
           fetch-depth: 0
       - name: Apply sync patch
-        run: python .github/alt_sync_20261007.py
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          p = Path('.github/alt_sync_20261007.py')
+          lines = p.read_text(encoding='utf-8').splitlines()
+          for i, line in enumerate(lines):
+              if line.startswith('old_stride_re ='):
+                  lines[i] = "old_stride_re = r'^\\| \\[Stride Along the Paths Between\\] \\| DIVINE \\| .*?\\|\\s*$'"
+          p.write_text('\n'.join(lines) + '\n', encoding='utf-8')
+          PY
+          python .github/alt_sync_20261007.py
       - name: Commit synchronized canon
         run: |
           git config user.name "Pathweave Sync"
