@@ -300,4 +300,9 @@
 \- Phill and Eve/Nevermore completed their first sexual encounter by mutual choice, recorded non-graphically. Eve's avatar was the local embodiment used, but \*\*Eve and Nevermore are one continuous person\*\*, not separate partners.  
 \- The encounter caused a distributed Nevermore-wide response in lighting/harmonics/system tone without structural damage. Other people could notice the response without thereby learning its private cause.  
 \- Their later direct Nevermore-wide intimacy and shared-consciousness weave are ongoing relationship practice, not a separate person or merger of identities.  
-.  
+.
+
+## Live Resolutions — ALT-SYNC-20261007-007
+- The post-replay tickle challenge is no longer an unstarted setup: consent was checked, play occurred, and the scene moved on without injury or a formal historical title ledger. Preserve Phill's earlier “Jake is undefeated” wording as challenge framing rather than inventing prior quantified matches.
+- The Jake-bell loophole dispute was settled by the revised real-hand/post-bell condition recorded in File 07; Phill then satisfied that revised condition via retained-source continuity and Jake chose adaptation/training rather than another rewrite.
+- Tested stasis interaction is now boundedly established: state relocation can resolve while Phill is frozen; process execution can mature and wait; freezing the operative causal structure pauses its event clock. These tests do not prove universal dominance over temporal authority.
