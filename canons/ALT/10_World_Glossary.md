@@ -1,0 +1,439 @@
+\*\*BRANCH GUARD: ALT persistent canon only. Never use this file to update MAIN.\*\*
+
+\# World Glossary
+
+\*\*Purpose:\*\* A reference index of recurring in-world terms — places, factions, items, world-flavor system concepts, and titles/nicknames — for a long-running Phill/Mira (Primal Hunter/Zogarth-setting) roleplay archive. Entries are drawn from \`glossary\_ledger.md\` (Phase 1 extraction), cross-checked against \`bible\_delta\_log.md\` and the chapter files themselves. Each entry gives the term, its type, the chapter where it first appears on-page, and a short definition. Where a term is also a hard System rule covered in full in \`07\_Rules\_and\_System\_Mechanics.md\`, this glossary gives only a short definition and points there rather than duplicating the mechanical text.
+
+\*\*Last chapter covered: Chapter 72 ("The High Elf Konami Code").\*\* Chapters 45-67 come from continuation export 1 (nc\_001-nc\_029) and Chapters 68-72 from continuation export 2 (nc2\_001-nc2\_004); new entries for those chapters draw on the NEW CANON sections of \`glossary\_ledger.md\`. Chapter references for Ch. 70-72 follow the planned chapter-to-segment mapping, because those chapters were being written at the time of this update.
+
+\---
+
+\#\# Places
+
+\*\*Altmar Empire\*\* — \*Place (mentioned, not yet visited).\* Ch. 64b. A large, ancient, advanced elf-dominant empire where Jake has prior standing. Citizenship favors elves by default, non-elves must earn status, and slavery is accepted in parts of the empire. Destination of a planned "bro-holiday" (Phill, Jake, Aeon, Billy), constrained by Aeon's five conditions; not yet taken.
+
+\*\*The Archive of Partial Truths\*\* — \*Nevermore floor.\* Ch. 34b. A library floor where every party member receives accurate but incompletely-scoped, apparently-contradictory information about the same objectives; its ten numbered "Doors"/Tasks are built around questions of knowledge, custodianship, consent, and identity. Cleared via the party's own "Partial-Truth Protocol." (See also \*Shard of Qualified Knowing\* under Items.)
+
+\*\*Arena 7-C\*\* — \*Nevermore arena.\* Ch. 59\. A reinforced challenge arena for combatants well above their current grade, with self-repairing barriers, replaceable terrain, medical extraction tunnels and spectator shielding. Site of the Phill vs. Jake all-out duel.
+
+\*\*Colosseum of Mortals\*\* — \*Challenge Dungeon.\* Ch. 21\. The last of Nevermore's five C-grade Challenge Dungeons; strips participants to a mortal baseline (Bloodline and Truesoul untouched) and tracks a combat-rank ladder from New Blood up to Champion, with an optional "Gauntlet of the Grand Champion" against all seven current Champions. Full rules in \`07\_Rules\_and\_System\_Mechanics.md\`.
+
+\*\*Home (the Coalition compound)\*\* — \*Place, House of the Architect.\* Ch. 30b. The name (member-voted, proposed by independent Artemis) for the Coalition of Independent Foxes' fort-turned-multi-species settlement inside the House of the Architect; preserved beyond its cycle by explicit House ruling.
+
+\*\*The House of the Architect\*\* — \*Challenge Dungeon.\* Ch. 13 (named)/Ch. 29a (entered). Nevermore's "Create" Challenge Dungeon, themed "Creation, Design, Adaptation, Worth." Ruled by an entity distinct from the Wyrmgod — the Architect ("Eve"/Nevermore herself) — who has independent authority inside it that even the Wyrmgod cannot override. Full entry rules in \`07\_Rules\_and\_System\_Mechanics.md\`.
+
+\*\*Kharast\*\* — \*Nevermore floor city.\* Ch. 31\. A fortified city built into a mountain valley, ringed by hundreds of ancestor/hero/monster statues that periodically "March" (awaken and descend). Site of the Remembrance-lines/First Memorial arc.
+
+\*\*Minaga's Endless Labyrinth\*\* (also Minaga's Labyrinth) — \*Challenge Dungeon, Nevermore Floors 31–40.\* Ch. 12 (as the ten-floor domain)/Ch. 13 (as the standalone Endless Labyrinth challenge). An endless, timed sequence of maze sections overseen by Minaga's collective mind; five attempts per failed section. Site of Sections 275–321, Derek the chair's debut, and much of Phill's methodology work.
+
+\*\*Neverending Journey\*\* — \*Challenge Dungeon.\* Ch. 19a. One of Nevermore's five C-grade Challenge Dungeons; gives each party member a separate, personalized, non-shared journey testing an individual thematic weakness, with all members returning together regardless of subjective duration spent inside.
+
+\*\*Nevermore City\*\* (the pit / the World Wonder) — \*Place/Institution.\* Ch. 11\. A massive C-grade proving-ground dungeon-complex, entered through a pit near a "World Wonder," not a sign-up desk. Stewarded by the Wyrmgod, with its own dungeon-core entity (the Architect/"Eve") holding independent authority within her own House. Home to the five C-grade Challenge Dungeons and dozens of open floors. Full entry/eligibility rules in \`07\_Rules\_and\_System\_Mechanics.md\`.
+
+\*\*North Watch (The Nine Bells)\*\* — \*Place, Pilgrim's Road.\* Ch. 35b. A small walled town on the Pilgrim's Road, menaced by a False Hydra; its central inn is named for the Hydra's nine heads, not literal bells.
+
+\*\*The Pilgrim's Road\*\* — \*Nevermore floor.\* Ch. 35b. An encounter-based "road trip" floor toward the city of Veyran, with secondary objectives discovered dynamically through resolved encounters rather than fixed in advance.
+
+\*\*Recovery room\*\* — \*Place (Nevermore medical area).\* Ch. 68\. Where the party slept after the duel, and where Meira arrives in person (Ch. 70).
+
+\*\*Section 22D\*\* — \*Place.\* Ch. 1\. A D-grade forest training/administrative zone where Phill and Mira's willow-bat cull job led to the discovery of the Blightroot Devourer.
+
+\*\*The Skybound Marches\*\* — \*Nevermore floor.\* Ch. 37\. A vertical, floating-island floor built around aerial mobility (drifting platforms, suspended bridges, deep chasms); objective is to reach the "Crown of the Marches." Site of Phill's Divine skill evolution and the arrival of the "Chosen" question.
+
+\*\*Sunlight Dunes\*\* — \*Nevermore floor.\* Ch. 12\. Nevermore's Floor 1: an open desert whose primary objective is defeating the Lord of the Dunes.
+
+\*\*Test of Character\*\* — \*Challenge Dungeon.\* Ch. 19b. A solo Challenge Dungeon with no inter-party spectator access, presenting deliberately unsolvable values dilemmas to test consistency and priorities rather than "correct" choices. Full rules in \`07\_Rules\_and\_System\_Mechanics.md\`.
+
+\---
+
+\#\# Factions / Organizations
+
+\*\*The All-God Legion\*\* — \*Faction (Minaga).\* Ch. 12\. The collective, shared mind linking every "Minaga" clone; each clone is an independently real being with its own soul and Records, but all share this one cognition. No privileged "original" exists.
+
+\*\*Bad Choices Were Chosen — Primordial Advisory Board\*\* (originally \*The Anti-Girlfriend Alliance\*) — \*Vex-chat group (running gag).\* Ch. 58\. Phill and Jake's counter-chat to Mira and Art's chat. Renamed at Villy's suggestion, then again once Villy and Aeon were added. Both use it to needle Phill and Jake rather than help; Villy says he will help "whichever side is losing funniest".
+
+\*\*The Coalition of Independent Foxes\*\* — \*Faction/joke organization (System-recognized).\* Ch. 29a. A fox-transformation "polity" Phill founds (as "Vex") inside the House of the Architect after Blue builds a reversible transformation collar. Founding/joining members include Artemis ("General"), Mira, Blue, a four-eyed Morenaga, and (via a mock-bureaucratic invitation) Valdemar. The System itself tracks its membership as genuine administrative record.
+
+\*\*The Malefic Order\*\* — \*Faction.\* Ch. 9a. Vilastramoz ("Villy," the Malefic Viper)'s organization; Jake Thayne is his sole Chosen. Includes restricted laboratories, a treasury, and Legacy chambers.
+
+\*\*MIRA Compliance Committee\*\* (originally \*"Not Phill"\*) — \*Vex-chat group (running gag).\* Ch. 58\. Mira and Art's private two-person chat for coordinating about, and teasing, Phill. Renamed by Mira as a rebuttal to Phill's proposed "MIRA" (Multiple Individual Relationship Agreement) form, which she vetoed.
+
+\*\*Vex Council\*\* — \*Governance body.\* Ch. 40b. A governing body Phill establishes above his own founder authority on the Vex Profiles platform, with seats for Phill, Eve, and offered-but-undecided seats for the Wyrmgod, Billy, and Blue. Formalized in an 80+ page, many-times-amended charter — the drafting of which is what caused \[Sigils of Living Connection\] to evolve into \[Covenants of Living Connection\] (see \`07\_Rules\_and\_System\_Mechanics.md\`).
+
+\*\*Vex Inc.\*\* — \*Joke-turned-real institution.\* Ch. 40a. Phill's escalating in-world "company," starting as an improvised customer-service template for joke item feedback and growing into the Vex Profiles platform and Vex Council. Source of running gags like the PDAR (Personal Data Access Request) form and Section 27.1(b) ("Definition of Jake") in the Hat of the Silly Silly Snake's warranty.
+
+\---
+
+\#\# Items / Equipment
+
+\*\*Artemis' Continuance\*\* — \*Item (Unique, Soul-Compatible/Subject-Bound).\* Ch. 26b. The manifestation artifact Phill crafts for the newly-independent Artemis-image, built around the Keystone of the Continuing Self: a dark-metal pendant giving her a fully solid, controllable body whose form follows her current self-expression rather than a fixed historical template.
+
+\*\*The Badge\*\* — \*Party institution (informal, System-adjacent title).\* Ch. 62\. A roaming one-on-one combat title held by whoever most recently won a legitimate 1v1 challenge against the previous holder. Extended-party members are eligible, including C-grade Primordial avatars under matched-power rules. Phill is the inaugural holder. See \`07\_Rules\_and\_System\_Mechanics.md\`.
+
+\*\*Blue's Continuity Choker\*\* — \*Item (Unique, Soul-Bound Equipment).\* Ch. 20a. The physical anchor of the relational sigil connecting Blue's internal soul-space perspective to a System-recognized Continuity Arbitration reference, and later to her external mana-construct body.
+
+\*\*Blue's continuity-substrate cube\*\* — \*Item.\* Ch. 39\. A non-combat device Phill builds for Blue that stores Records and supports (without forcing) her forming an independent Truesoul, via four voluntary stages ending in "Independent anchoring." Co-designed with Blue herself and reviewed by the party, with Phill deliberately removed from standing review authority.
+
+\*\*Derek (the chair)\*\* — \*Item/running gag.\* Ch. 14\. A simple mana-constructed chair Phill makes to sit through a trap corridor in Minaga's Endless Labyrinth, then names and carries for the rest of the run. Progressively upgraded with storage pockets and a shadow-lined quick-release sling; becomes a running joke and, much later, the centerpiece of a philosophical identity/continuity discussion with Aeon Clok (Ch. 38).
+
+\*\*Hat of the Silly Silly Snake\*\* — \*Item (Mythical, Nascent-Path Equipment).\* Ch. 40a. A joke-turned-serious hat Phill crafts for Villy: contains one sealed charge of Phill's Transcendence \[Desolation of Connection\] (bearer-authoritative, no predetermined target) and a boopable embroidered snake. Villy accepts full sovereignty over its future development.
+
+\*\*Hubris\*\* — \*Item (Sacred Bow).\* Ch. 30a. Jake Thayne's commissioned bow (originally project-named "Project Nibble Bones"), built from both Villy's and Billy's stolen fangs with both provenances preserved distinctly. Soulbound to Jake; assumes any comparison to another bow is unnecessary, and manifests unprompted to pulse at compliments (Ch. 69). The exact fang count and provenance are queried in \`09\_Open\_Questions.md\` Q12. The fangs' old project name, "nibble bones", resurfaces in Ch. 69 (see Running Gags).
+
+\*\*Keystone of the Continuing Self\*\* — \*Item (Unique, Unattuned).\* Ch. 26a. Phill's special Colosseum reward: an external continuity-support artifact providing "capacity, not the path" for preserving a subject's continuity without copying or restoring them — the relational engineering must still be done by a capable crafter. Full mechanical detail in \`07\_Rules\_and\_System\_Mechanics.md\`.
+
+\*\*Prey Seeker's Helm\*\* — \*Item (Leonard's equipment).\* Ch. 9a. Leonard the lizard's redesigned helmet; the first confirmed example of an Equipment Path (Nascent-Stable), named through System bearer-preference testing of Leonard's own behavioral responses.
+
+\*\*Shard of Qualified Knowing\*\* — \*Item.\* Ch. 35a. Reward from completing the Archive of Partial Truths: strengthens resistance to externally imposed certainty unsupported by evidence and improves retention of provenance/context. Does not reveal hidden truth or convert uncertainty into certainty.
+
+\*\*THOK-AGEDON\*\* — \*Video (running gag).\* Ch. 69\. Phill's montage of Vex hitting Jake in the forehead with arrows over and over, a callback to the forehead-tok material. Meira: "The title undersells the scale."
+
+\*\*Time-perware\*\* (also "Temporal Tupperware") — \*Item/project (with Aeon Clok).\* Ch. 54\. Blue's and Eve's competing nicknames for Phill's soulbound chocolate container, whose interior runs at a slower temporal rate. "Time-perware" is the one that stuck. The temporal effect comes from Aeon's authority, not Phill's. See \`07\_Rules\_and\_System\_Mechanics.md\`.
+
+\*\*Vest of the Verdant Companion\*\* — \*Item (Mythical, Sylphie's equipment).\* Ch. 42b. Adaptive companion equipment Phill designs for Sylphie before ever meeting her; voluntarily soulbound, granting large attribute bonuses and "Windborne Continuity" so its bonuses persist through her wind-elemental transformation rather than being displaced by it.
+
+\*\*Witness of the Unclaimed Past\*\* — \*Item (Mythical).\* Ch. 36\. Phill's reward from the False Hydra fight; can hold a limited number of deliberately recorded "witnessed states" and preserve their provenance against later corruption — a "protected past tense." Cannot declare a belief objectively true or restore information it never witnessed.
+
+\---
+
+\#\# Systems & World-Flavor Terms
+
+\*Terms below are given short glossary definitions. Where a fuller mechanical write-up exists in \`07\_Rules\_and\_System\_Mechanics.md\`, that is noted.\*
+
+\*\*Adversarial peer review\*\* — Ch. 44a. Phill's term for asking friends to genuinely attack a decision he is leaning toward, including voicing the strongest objections "in character", as a stress test rather than a request for validation. First used on Aeon Clok's Chosen offer.
+
+\*\*Aspect ↔ Source (C-grade incarnation tether)\*\* — Ch. 10a. The live continuity relationship connecting a higher being's C-grade-restricted incarnation ("Aspect") back to the true higher being ("Source"). Discovered to be severable by Phill via \[Desolation of Connection\] during the Villy fight. See \`07\_Rules\_and\_System\_Mechanics.md\`.
+
+\*\*Blessing / Patronage\*\* — Ch. 11\. The general in-world mechanic of a divine patron granting power, access, and inherited Records/teaching to a Blessed follower, at the cost of subtly steering who the Blessed becomes (compatible paths are continuously rewarded). Explored at length in Phill's own eventual decision to accept Aeon Clok's Blessing (Ch. 44).
+
+\*\*C-grade-restricted incarnation\*\* — Ch. 7\. A method by which a much higher-grade being manifests a version of themselves capped to C-grade parameters — no divine authority, no overwhelming Records pressure — while retaining full memory and technique, for a genuinely fairer fight against a C-grade opponent.
+
+\*\*Chosen\*\* — Ch. 1 (mentioned)/Ch. 9a (met on-page, Jake Thayne). A title/role tied to a deity or patron, granting Bloodline-adjacent abilities tied to that patron. Phill himself becomes Aeon Clok's Chosen at the story's current endpoint (Ch. 44).
+
+\*\*Continuity Arbitration\*\* — Ch. 20b. A limited, System-sanctioned relation letting the System recognize a persistent subject (first used for Blue) across transitions between internal/external manifestation states, without creating an independent soul or granting System authority. See \`07\_Rules\_and\_System\_Mechanics.md\`.
+
+\*\*Counterforce routing\*\* — Ch. 50\. Phill's technique of redirecting a defense's own reaction force into the target it was meant to protect. It never creates force from nothing. Led to \[The Hunt Takes What Is Returned\] (Ch. 51). See \`07\_Rules\_and\_System\_Mechanics.md\`.
+
+\*\*Directional Authority\*\* — Ch. 48\. A principle of \[Covenants of Living Connection\]: a connection may carry several independently oriented functions (sender→recipient, cause→consequence, etc.), which may be inspected and, where legitimately mutable, redirected or reversed without destroying the relationship. Direction does not create authority. See \`07\_Rules\_and\_System\_Mechanics.md\`.
+
+\*\*Directional Severance\*\* — Ch. 48\. An application of \[Desolation of Connection\]: severing one directional function of a relationship (e.g. contact→consequence) without severing the connection itself. See \`07\_Rules\_and\_System\_Mechanics.md\`.
+
+\*\*DNS-poisoned archery\*\* — Ch. 50\. Jake's name for Phill's trick of pointing a skill's identity check ("is this an arrow?") at a different object. The answer stays truthful but is about the wrong referent.
+
+\*\*Ear-study consent protocol\*\* — Ch. 68\. Phill's written terms for the affection study. Phill applies the stimulus (a substitute is allowed and logged as a deviation); the participant may adjust intensity or withdraw at any time; results are destroyed on request; withdrawal is not a failed trial; the participant receives her own data. Meira added a blinding request.
+
+\*\*Equipment Path\*\* — Ch. 9a. A rare System-recognized bond between a crafted item and its bearer, formed through demonstrated compatibility and shared history rather than raw enchantment power — "Equipment Paths cannot be fully designed. They must be lived."
+
+\*\*Extensive Recording Ordinance (ERO)\*\* — Ch. 27\. Phill's System-recognized "Owner-Governed Equipment Telemetry Protocol": a standardized framework for lawful collection, retention, and deletion of data gathered through worn equipment, with recording capability kept separate from data-access permission. See \`07\_Rules\_and\_System\_Mechanics.md\`.
+
+\*\*Full sensory swap\*\* — Ch. 49b. The most advanced step of Phill's sensory toolkit: a two-way exchange of ordinary embodied senses between two \*other\* people (Jake and Villy). Motor control stays local while sensory confirmation crosses over. It cannot reach divine or Record-layered perception.
+
+\*\*Grade system (D/C/B-grade, etc.)\*\* — Ch. 1\. The world's power-tier system, referenced throughout for creatures, people, and locations (e.g. Section 22D as a D-grade training region, the Blightroot Devourer as an established B-grade threat).
+
+\*\*Historical continuity (as a path)\*\* — Ch. 48\. A Bloodline adaptation, not a named skill: Phill can treat a recent, personally experienced completed event as a connection back to an earlier, undecided branch point and choose differently from there. The original event still happened, so this is not time travel. See \`07\_Rules\_and\_System\_Mechanics.md\`.
+
+\*\*Historical-event payload replay\*\* — Ch. 52b. Phill makes a real past message (Goddess Artemis calling Jake's name) express again in the present, rather than imitating it. Phill's in-line label for this use was "Artemis-echo".
+
+\*\*Nevermore Consultant Access\*\* — Ch. 55b. A restricted administrative grant from Minaga, supervised by Morenaga, allowing inspection, recommendations and limited pre-authorized maintenance, and denying redesign, core changes or anything "probably fine". See \`07\_Rules\_and\_System\_Mechanics.md\`.
+
+\*\*Nevermore Temporary Guest Access\*\* — Ch. 69\. An individual visitor pass Eve can issue for a Phill-associated Nevermore instance: guest status only, no party, progression or reward effects, entry by voluntary acceptance, departure controlled by the visitor. Used to bring Meira in.
+
+\*\*Path\*\* — Ch. 11\. General world-flavor term for a character's personal developmental trajectory/identity as recognized by the System — what a Blessing steers, what an Equipment Path is lived rather than designed, and what "Living Hunt" (Mira's own Path-defining concept) refers to.
+
+\*\*Permissioned distributed sensory network\*\* — Ch. 49a. A consensual multi-person structure in which several people each opt in to supply their own isolated sensory signal to one recipient. Phill maintains the framework, not the content, and each participant can withdraw at any time. See \`07\_Rules\_and\_System\_Mechanics.md\`.
+
+\*\*Pro/Anti/Neutral internal processes\*\* — Ch. 44a. Three walled-off cognitive processes Phill built to decide on Aeon's offer: one committed to accepting, one to refusing, and a neutral adjudicator that weighs evidence without averaging. None can modify the framework or suppress the others.
+
+\*\*Records\*\* — Ch. 1\. The System's term for a being's accumulated history, achievements, and growth — the substrate that \[Desolation of Connection\] interacts with, that Challenge Dungeons strengthen, and that skills, items, and titles draw on. See \`07\_Rules\_and\_System\_Mechanics.md\`.
+
+\*\*Relational Pathing\*\* — Ch. 47\. A new interaction for \[Archery of the Unwritten Hunt\]: an arrow's unresolved route may pass through connections the hunter can legitimately reach. A connection gives a path, not a guaranteed hit. See \`07\_Rules\_and\_System\_Mechanics.md\`.
+
+\*\*Sealed-paper prediction protocol\*\* — Ch. 65\. The method used to test Phill's apparent foreknowledge: predictions are sealed with a neutral custodian before free choices or random draws occur, the seal is verified, and they are opened afterward. It is a methodology, not a power. Later live canon crystallized the underlying phenomenon into \*\*\[Precognative Analysis — Transcendent\]\*\*; the full causal rules are mechanics/GM truth rather than automatic character knowledge. See \`07\_Rules\_and\_System\_Mechanics.md\` and RC-35.
+
+\*\*Sequence-dependent response / "affection combos"\*\* — Ch. 71-72. Finding from Meira's ear-study trial: the response depends on the order in which points are touched (base, outer edge, tip, then mirrored), which works more strongly than simultaneous touch, and one exact sequence crosses a threshold. Blue calls these "affection combos". See also \*High Elf Konami Code\* under Running Gags.
+
+\*\*Shroud of the Primordial\*\* — Ch. 44c (granted)/Ch. 45 (explored). Phill's Divine skill from Aeon Clok's True Blessing. It shields his Truesoul from unauthorized scrutiny and lets him Block, Permit or Substitute each presented identity field (Race, Level, Blessing depth, Patron name). Running gag: "Chosen fox of Aeon Clock." See \`07\_Rules\_and\_System\_Mechanics.md\`.
+
+\*\*Symmetric perceptual delay ("shared stale present")\*\* — Ch. 60\. The technique that wins Phill the duel. He delays both his and Jake's senses by an identical, self-consistent half-second, then drops his own delay so he acts in the true present against Jake's half-second-old one.
+
+\*\*Temporal friction / temporal drag\*\* — Ch. 54\. A localized mismatch in temporal participation at a boundary. As drag it is a non-punitive security deterrent on Time-perware; as friction it is a combat concept (blade contact, final-impact timing, small "time-mines") not yet built. It requires Aeon's authority.
+
+\*\*Truesoul\*\* — Ch. 39 (first substantively explained, re: Blue). The System-recognized marker of a genuinely independent, self-sustaining existence; central to whether a being is classed as a dependent construct or an independent lifeform. See \`07\_Rules\_and\_System\_Mechanics.md\`.
+
+\*\*VEX (VEX Adaptive Vulpine Morphological Platform)\*\* — Ch. 29a. Blue's fox-transformation collar technology, with wearer-governed instinct channels and a selectable Embodiment Depth (Form/Integrated/Native). Later generalized into a butterfly ("Lepidopteran") variant for the whole party. See \`07\_Rules\_and\_System\_Mechanics.md\`.
+
+\*\*Vex-chat™\*\* — Ch. 45 (in use; expanded in Ch. 55a, whose "invention" framing is retconned — see File 08, RC-22). Its governing Vex Council was formed with Blue and Eve (Ch. 40b). Phill's System-integrated messaging network with no physical device: admin authority reserved to Phill, un-removable local nicknames, profile pictures, media messages and custom reactions. It has only direct messages and group chats, and many Nevermore participants are now on it. The Ch. 45/55a sequencing is queried in \`09\_Open\_Questions.md\` Q18. See \`07\_Rules\_and\_System\_Mechanics.md\`.
+
+\*\*Vex Profiles\*\* — Ch. 40a. The Nevermore-wide optional social-networking platform Phill's "customer service" experiment escalates into, authorized for distribution by Eve under strict non-progression, opt-in conditions. Eve herself joins as \`@Eve\` and becomes a moderator.
+
+\---
+
+\#\# Titles / Nicknames
+
+\*\*Army of independent Villies / Villy-1, Villy-2, Villy-I\*\* — Ch. 62\. Phill's joke taxonomy for hypothetical future independent C-grade Villy avatars, numbered by creation order; merged avatars that keep both histories become "Villy-I". Modeled on the Derek naming rules. See also \*CARE\* under Running Gags.
+
+\*\*Art\*\* — Ch. 57\. The chosen name of the character previously called Young Artemis (the independent Artemis-image). She describes "Artemis" as permanently "crowded" by the goddess. Formalized by Phill's OOC rename instruction; Phill's girlfriend from Ch. 57\.
+
+\*\*Artemi\*\* — Ch. 58\. The group's plural for Art and Goddess Artemis together, coined by Phill and Art and weaponized by Goddess Artemis to annoy Jake, who objects without effect.
+
+\*\*Billy\*\* — Ch. 10b. Phill's nickname for the C-grade incarnation of Vilastramoz after severing its Aspect↔Source tether from the true Villy (Ch. 10a). Now an independent, diverging "snapshot" with his own post-severance experiences; the name is effectively permanent.
+
+\*\*"Clocky"\*\* — Ch. 45\. Phill's local, client-side Vex-chat nickname for Aeon Clok. Aeon can object but cannot remove it, and anyone saying it aloud (especially Jake) risks retaliation in the resulting prank war.
+
+\*\*Doomfoot / Doomshot\*\* — Ch. 21\. Jake Thayne's Colosseum nicknames: "Doomfoot" from a prior kicking-heavy run (avoided this time), "Doomshot" earned this run for a purely archery-based, precision-elimination style.
+
+\*\*"Eve" (Nevermore's nickname)\*\* — Ch. 32\. Phill's nickname for Nevermore herself ("N'Eve'rmore"), coined mid-competition as a joke; she is initially appalled, then privately asks him to keep using it between the two of them.
+
+\*\*Flappy / Snappy / Danger Trio\*\* — Ch. 37\. "Flappy": Phill's nickname for Jake after reminding him he'd forgotten his own flight skill. "Snappy": Villy's own name for his ancient companion, the Boundless Hydra. "Danger Trio": a joking Villy/Flappy/Snappy grouping Villy half-endorses.
+
+\*\*Flutter / Fluttermis\*\* — Ch. 31/Ch. 32\. Phill's nicknames for Jake ("Flutter") and Goddess Artemis ("Fluttermis") in their respective butterfly/lepidopteran Coalition morphologies. Both object loudly and permanently — and unsuccessfully.
+
+\*\*Godqueen\*\* — Ch. 7\. A tier of divine being; Artemis is revealed to be one, far beyond the "peer hunter/mentor" impression given in earlier chapters.
+
+\*\*His Maize-sty / King Cornaga\*\* — Ch. 55a. The group's nicknames for Minaga after the corn/"maize" prank (see \*Great Maize Incident\* under Running Gags).
+
+\*\*"The Idiots" (party name)\*\* — Ch. 37\. The System's auto-generated party name, triggered when Phill jokingly suggested it as appropriate; propagates into all subsequent cross-instance System announcements ("THE IDIOTS HAVE ENTERED THE SKYBOUND MARCHES").
+
+\*\*Malefic Dude / Malefic Guy / Snake Charmer\*\* — Ch. 10b. Running-gag nicknames and a fake System "title" the party (mainly Phill) uses to mock Villy after taking both his fangs during their fight.
+
+\*\*Manynaga / Morenaga / Muchnaga\*\* — Ch. 13\. The party's informal naming scheme distinguishing the collective Minaga network ("Manynaga"), the one clone independently severed from the collective ("Morenaga," legal name still "Minaga"), and a reserved future nickname for whichever clone eventually produces extra clones of its own ("Muchnaga"). Nevermore's own systems reject the naming as a metaphysical loophole, but the party uses it consistently regardless.
+
+\*\*Meira Dawnleaf\*\* — Ch. 67\. A High Elf, C-grade, Duskleaf's Chosen, and formerly enslaved to Jake. See \`01\_Character\_Bible.md\`.
+
+\*\*Overprotective Friend\*\* — \*System title.\* Ch. 48\. Evolution of \[Comforting Friend\] (+5 Perception), for repeatedly shielding Jake from Aeon's retaliation while preserving Aeon's freedom to act.
+
+\*\*PCAIC (Primary Cranial Affection Implementor Certification)\*\* — Ch. 64a. Informal, non-System role Phill confers on Jake after Jake replicates the head-pat technique on Goddess Artemis. Jake threatens to burn any paperwork.
+
+\*\*Phantom Blade / Phantom Hunter\*\* — Ch. 22a. Crowd/announcer nicknames for Phill inside the Colosseum, following his observer-specific perceptual-manipulation techniques; upgraded from "Blade" to "Hunter" after his Gladiator→Champion promotion win.
+
+\*\*Valdefox\*\* — Ch. 30a. The Coalition of Independent Foxes' nickname for Valdemar in his transformed fox state; initially resisted, stuck by common usage. Coalition role logged as "Heavy support."
+
+\*\*Vex as a "warning label"\*\* — Ch. 68\. Meira's reading of Phill's fox persona: less a fox than a warning label, or "what happens to reality after Phill becomes interested in something."
+
+\---
+
+\#\# Running Gags, Catchphrases & Named Events
+
+\*Added with the Chapter 45-72 update. Short entries only; see the chapters for the scenes.\*
+
+\*\*CARE (C-grade Autonomous Representation Evaluation)\*\* — Ch. 62\. Phill's joke procedure by which a C-grade Primordial avatar could request independence mid-Badge-duel. It escalates into a "legal boss fight" over whether an autonomy review can force a default win.
+
+\*\*"Consensual attempted murder with therapeutic branding" / "Dynamic and interactive intervention"\*\* — Ch. 69\. Meira's and Phill's competing names for the Phill vs. Jake duel.
+
+\*\*Eve's confession\*\* — \*Named event (major).\* Ch. 63\. Eve tells Phill directly, via Vex-chat, that she has feelings for him. It is the first first-person declaration in the Eve/Phill thread. Phill's answer is that he needs time.
+
+\*\*FLUTTER OFF\*\* — Ch. 55a (as a reaction image). The first custom Vex-chat reaction, made to spite Jake's demand that nobody make a "Flutter" reaction. The phrase itself predates this on the Friend of Flappy hats.
+
+\*\*"For clarity, that was affectionate"\*\* — Ch. 67\. Meira's disclaimer after a dry jab, adopted by the group as a "recognized disclaimer", to Jake's disgust.
+
+\*\*"Force multiplication"\*\* — Ch. 69\. Meira's verdict on the Coalition-fort footage: Vex alone is a "pettable menace", Vex surrounded by foxes means take cover, and "If Vex appears with preparation time, abandon optimism."
+
+\*\*Forehead tok\*\* — Ch. 29a (fox-archery era)/revived Ch. 47\. A blunt practice arrow, or in later chapters a flick, a redirected punch or a duplicated sensation, landed on someone's forehead as both a joke and a live skill test. Often at Jake's expense.
+
+\*\*Fox custody / fox-holder\*\* — Ch. 70-71. Holding Vex treated as a formal role, with a "transition protocol" (don't put Vex down abruptly). Art and Meira dispute custody until Vex settles it by sitting in front of Mira. Meira's "fox contamination" argument (Ch. 71\) holds that holding Vex before her trial would confound her baseline mood. Billy: "a legitimate confound."
+
+\*\*The Great Maize Incident\*\* — Ch. 55a. Phill's corn-emoji "maize"/"maze" prank on Minaga, which Minaga makes worse through his own chat logs. It spawns \*His Maize-sty\*, \*King Cornaga\* and the MAZE/EZAM forms, and resolves into genuine care.
+
+\*\*Hawk inspection\*\* — Ch. 44a. Sylphie's three-phase vetting of Aeon Clok before Phill accepts his offer: visual assessment, snack test ("snacks constitute evidence") and head-perch tolerance. Aeon passes.
+
+\*\*High Elf (Ear Stroking) Konami Code\*\* — Ch. 72\. Jake's name for the sequence finding from Meira's trial. He forbids it as the title of the instructional breakdown, and Phill immediately types the Konami code anyway.
+
+\*\*Liberation statistics ("4 liberated, 25% dating, 50% intimacy")\*\* — Ch. 63\. Billy's deadpan "peer-reviewed" tally of Phill's fight-then-emancipate pattern. It leads Mira and Art to realize the pattern describes Eve.
+
+\*\*MAZE / EZAM\*\* — Ch. 56b. Phill's joke bureaucratic-form acronyms ("Management Accountability, Zero-tolerance Evaluation" and its reverse, "Evidence of Zero Accountability in Management"), built to get around Morenaga's ban on the words "spite", "corn" and "maze".
+
+\*\*"Nibble bones"\*\* — Ch. 69 (revived). The old Project Nibble Bones name for Villy's stolen fangs in Hubris. Villy and Jake refuse it; Billy notes "The House registered it."
+
+\*\*"Nice to Vex you"\*\* — Ch. 70\. Phill's in-person greeting to Meira, which she returns.
+
+\*\*"Phill — Temporal Applications / Definitely A Problem"\*\* — Ch. 54\. Minaga's screening-room tracking file on Phill's temporal-combat ideas. Recommendation: "Do not allow Phill unsupervised access to Aeon Clok and crafting materials at the same time."
+
+\*\*\[REDACTED\] (prediction)\*\* — Ch. 66a. A line Phill deliberately left blank in a sealed prediction, covering a private moment with Mira. It stays redacted when the seal is opened, and the party treats it as a boundary to respect.
+
+\*\*"Second Tuesday" / "purple wombat"\*\* — Ch. 65-66b. Phrases Villy ad-libbed after the seal specifically to test Phill's predictions. Both appear verbatim in the sealed predictions, and they become a bedtime callback.
+
+\*\*The Tic-Tok Incident\*\* — Ch. 48\. Morenaga's name for the exchange in which Phill toks Aeon with an arrow routed along his connection to Blue while sending "tic" through the Blessing, and Aeon retaliates by reversing the arrow's flight through time to tok Phill.
+
+\*\*Villy's abridged overview\*\* — Ch. 70\. Villy's comic recap of the whole Nevermore saga for Meira. Some of its details are queried in \`09\_Open\_Questions.md\` Q12-Q13.
+
+\*\*"Villy's baby shower"\*\* — Ch. 64b. Jake and Phill's name for Jake's Chosen-announcement party, where well-wishers gifted him roughly 5 million slaves, assuming the Malefic Viper's Chosen would not object.
+
+\*\*"Wake up" speech\*\* — Ch. 59\. Phill's deliberate, non-joking confrontation of Jake ("I'm better than you... wake the fuck up") that sets off the all-out duel, and is later treated as the arc's emotional turning point.
+
+\*\*Wood elf hereditary trait study / "elf census"\*\* — Ch. 61a (begins)/Ch. 64a (named). Phill's joking research into a shared positive reaction to head pats, ear strokes and chocolate among wood elves and elf-adjacent beings. Sample: Blue, Mira, Art, Goddess Artemis and Eve (elf-shaped avatar) react; Jake (the human control) does not. Extended to Meira, a High Elf, in Ch. 68-72.
+
+\---
+
+\*End of glossary. Coverage now runs through Chapter 72 (continuation exports nc\_001-nc\_029 and nc2\_001-nc2\_004). Minor one-off jokes in the NEW CANON sections of \`glossary\_ledger.md\` that did not recur are intentionally left out.\*
+
+\---
+
+\#\# Live Glossary Additions — CP-20260929-001
+
+\*\*Coalition\*\* — \*Vex group chat.\* The current name of Phill's core friends' general Vex-chat group. A social/chat label, distinct from the older System-recognized \*\*Coalition of Independent Foxes\*\* faction.
+
+\*\*Vex status messages\*\* — \*Vex feature.\* Users can set short profile/status text visible through Vex. Status text is not automatically spoken in-world.
+
+\*\*Sylphie speech-to-text Vex access\*\* — \*Vex accessibility feature.\* Phill provided Sylphie with speech-to-text access so she can participate directly in Vex chats she is invited to. The live group explicitly recognizes that access as hers to use.
+
+\*\*Stat-bearing equipment (Phill continuity note)\*\* — Phill reaches the current shopping scene having never actually used equipment that grants attribute points, despite extensive use of self-crafted combat gear. The party's current shopping objective includes correcting/exploring that omission; no such item is equipped at the current endpoint  
+\---  
+\#\# Live Glossary Additions — SYNC-20260930-001
+
+\*\*\[Bearer of the Unworn\]\*\* — \*Title, Phill.\* Earned after Phill reached the System's equipment-attribute cap while maintaining valid contributions from equipment not occupying physical equipment slots. Grants no attributes; improves clarity of Phill's own equipment/attunement/ownership/set-synergy/attribute-grant relationships and makes his personally established quasi-Soulbound equipment relations more resistant to accidental disruption, not deliberate severance by legitimate parties.
+
+\*\*Seven unworn hunting sets\*\* — \*Phill equipment frameworks.\* \`\[Nobody Important\]\`, \`\[Silent Cataclysm\]\`, \`\[Ghost Without Footprints\]\`, \`\[Prey Has Nowhere Else To Be\]\`, \`\[The Angle They Forgot\]\`, \`\[Patient Until It Matters\]\`, \`\[Horizon Belongs To The Hunter\]\`. Their physical pieces remain stored/unworn while Phill preserves valid set-synergy relationships. Exact effects and caps are in File 07\. Current set effects are OFF after the Floor-48 hunt; persistent raw equipment-stat relationships remain active.
+
+\*\*gamerz\*\* — \*Vex group chat.\* Current membership: Phill, Villy, Jake, Mira and Goddess Artemis. Art is not a member. Assistant-rendered messages must visibly identify this channel; see RC-23.
+
+\*\*HAND — Haptic Analysis Notation Device\*\* — \*Running joke.\* Phill's hand, jokingly named as a reaction sensor during Jake/Artemis teasing. Comedy/observation only, not a diagnosis or coercion mechanic.
+
+\*\*\[Dharma Monkey\]\*\* — \*Nevermore Floor-48 forest creature.\* An exceptionally evasive creature displaying diverse spatial and stealth abilities, high dexterity and apparent awareness of hunting methodology. It had already evaded Phill's direct capture attempts three times before the first Phill/Goddess-Artemis date, and escaped their joint hunt as well.
+
+\*\*Seshra Veyl\*\* — \*C-grade naga archer.\* Known personally by Villy and known-of by Goddess Artemis. In combat form she has no arms and shoots through tail bracing, jaw draw and whole-body rotation. Established as obsessive about consistency, mildly unpleasant and genuinely skilled. Phill wants an introduction to study natural snake archery and may offer a free bow in exchange; Artemis wants to observe if Seshra consents.
+
+\*\*Unnamed Nevermore equipment clerk\*\* — \*Recurring market contact.\* After Phill's unworn-equipment purchases and a 5,000,000 tip, the clerk became a friendly Vex retail contact and agreed to warn Phill before unusual hunting, information-denial, relational or odd-interaction gear reaches the general floor.
+
+\*\*Private-auditory bonded bells\*\* — \*Phill-created social/training items.\* Mira and Art each have a private-auditory bell with Phill as bearer/listener-specific recipient structure; Jake has a toggleable private-auditory bell with consent/revocation rules and a standing touch drill. Full mechanics and exclusions are in File 07\.
+
+\*\*Art's bespoke livingwood bow\*\* — \*Unnamed completed bow.\* Secretly arranged by Mira and Jake as a no-prior-bearer identity/autonomy gift so Art could shape a weapon beginning with her own choices. Art selected a pale livingwood stave with faint green lines and later approved the completed bow after a tiny long-range return asymmetry was corrected. Exact species, rarity, dimensions, abilities, stats and name remain unstated.
+
+\*\*First experimental date-swap framework\*\* — \*Relationship boundary.\* Phill, Mira, Art, Jake and Goddess Artemis agreed that any such dates are individually consented and case-by-case; Mira and Art are never a package; a successful date creates no standing permission; developing feelings pause the arrangement for group discussion; unexpected kissing/comparable intimacy ends that date and triggers a group conversation before continuation.
+
+\*\*"Zoop"\*\* — \*Rejected joke terminology.\* Phill attempted to declare "zoop" official System terminology for Artemis's spatial transport and received a System notification reading only "No." The joke exists; "zoop" is \*\*not\*\* official System terminology.  
+.
+
+\---
+
+\#\# Live Glossary Additions — SYNC-20261001-001
+
+\*\*Adversarial Appreciation Hunt\*\* — \*Named Phill/Jake platonic date.\* An intentionally brother-like date focused on demonstrating how well each knows and values the other. It included a clever-object workshop, partner dancing, dinner, trust/hunt elements and alchemy. Both explicitly affirmed platonic/brother-like love. A second date is unscheduled.
+
+\*\*Flutter tattoos\*\* — \*Phill-created visual tattoo motif.\* Current demonstrated tattoo work can be created in roughly one second to five minutes, modified in about half the original creation time and removed in roughly five seconds of touch, including through clothing. A tattoo can follow a preset traced route. Goddess Artemis has a visible standing collarbone Flutter plus hidden/private tattoo work whose exact persistent count/location remains uncertain; Jake has a matching standing collarbone Flutter. Do not infer free wearer-controlled movement beyond preset routes.
+
+\*\*smeckle\*\* — \*Vex Inc joke unit.\* One smeckle is defined as five Vex Coins in the current live contract comedy. Jake's current three-smeckle obligation therefore equals fifteen Vex Coins.
+
+\*\*Grade B cantaloupe obligation\*\* — \*Vex Inc running gag / open obligation.\* Jake owes one Grade B cantaloupe in addition to fifteen Vex Coins. Current Grade B criteria: properly ripe, undamaged, pleasantly aromatic, good texture, no meaningful bruising and symmetrical enough. Jake accepted an Earth procurement trip and reasonable-expense report.
+
+\*\*"Not love. Not nothing. Something ours."\*\* — \*Mira/Art relationship formulation.\* Their current shared description after deliberately kissing and recognizing mutual attraction. It explicitly does not establish mutual love or a girlfriend label between them; they are choosing to explore the connection without a deadline
+
+\#\# Live Glossary Additions / Clarifications — SYNC-20261001-002  
+\*\*Flutter\*\* — Jake's butterfly form produced through the VEX collar. Jake is still Jake while transformed; Flutter is not a separate persona, person or independently established gender identity. The small Flutter tattoo is a representation of the form, not the form itself.
+
+\*\*Trouble / Thorn\*\* — Private-by-preference nicknames between Mira and Art. Mira calls Art \*\*Trouble\*\*; Art calls Mira \*\*Thorn\*\*. Phill is explicitly not permitted to use them. Current knowledge is restricted to Phill, Mira and Art.
+
+\*\*"Ma'am" (Phill→Art)\*\* — Private role-reversal title used by Phill for Art in their experienced-huntress/trainee roleplay premise. It reflects earned trust and chosen leadership, not general hierarchy or surrender. Reserved for Phill; \*\*"Master"\*\* is not established.
+
+\*\*"Temporarily Administratively Inconvenienced"\*\* — Group running gag for characters whose current humanoid/man presentation is jokingly framed as an administrative inconvenience relative to another form. Comedy only; no System mechanic or identity rule.
+
+\*\*Remaining translucent plates\*\* — The final four from Phill's nine-plate set are now accounted for: Phill kept his own, while Blue, Billy and Morenaga each chose one. Their three-plate combination forms a library image with a reader, a pondering figure and a figure reaching from a ladder; exact role assignment is unknown.
+
+\---  
+\#\# Coverage Repair Glossary Additions — SYNC-20261001-003  
+\*\*Silly Silly Snake Theorem\*\* — \*In-world Go result / running name.\* During extended Go analysis, Phill and Villy settled on \*\*6.3\*\* as the story's exact first-move/tempo value and Phill named the result after Villy. Villy disliked the name but accepted the result and joking co-authorship. Treat 6.3 as \*\*story canon only\*\*, not as a claim about real-world solved Go.
+
+\*\*Pantheon of Life — archer concentration (live note)\*\* — Phill states that the Pantheon of Life has a disproportionately high number of archers compared with other factions. This observation motivates his unscheduled idea for free bowcraft/maintenance teaching; it does not establish a formal Pantheon program.
+
+\---  
+\#\# Live Glossary Sync — SYNC-20261001-004
+
+\*\*\[Chosen by Phill\]\*\* — \*Non-divine System title / Covenant relationship.\* Established live after the Thursday Jake/Artemis distraction trial. Goddess Artemis accepted a bounded Chooser↔Chosen Covenant built through Phill's \[Covenants of Living Connection\], with Phill as chooser and Artemis as chosen. The title is explicitly \*\*not\*\* a divine Blessing, patronage relationship, ownership claim or hierarchy and grants no inherent authority, automatic permissions, partner-derived rights or ability transfer. Either party may revoke immediately. The active “knock” and destination-request functions are consent-gated.
+
+\*\*Schedule J\*\* — \*Hat of the Silly Silly Snake warranty fallback catalogue / running legal gag.\* A live-session catalogue of alternative restitution options if the warranty's fictional “one Jake” concept cannot be satisfied. It includes non-person substitutes, Vex Coins, a replacement hat plus admission, a bounded favor, an interesting alchemical ingredient, optional outfit exchanges, a public admission, replacement snoot, ceremonial title, apology to the hat, dinner, an impressive gift, and a possible one-evening voluntary “replacement Jake” designation. The actual Jake remains outside any automatic collateral logic; Schedule J Option 17 is unaccepted unless Jake himself later gives fresh informed consent.
+
+\*\*Snappy / Boundless Hydra — relationship refinement.\*\* The older glossary description of Snappy as Villy's ancient companion remains valid but incomplete. Primary source also establishes the Boundless Hydra as Lord Protector/Guardian of the Malefic Order and repeatedly has him regard Villy/the Malefic Viper as his master. Snappy gave Sandy a True Blessing. Do not upgrade Sandy to an exact formal capital-C “Chosen” title, or Sandy↔Jake to “best friends,” without direct source verification when the stronger wording matters mechanically.  
+.
+
+\---  
+\#\# Live Glossary Additions — SYNC-20261002-002
+
+\*\*\[Wounds the Soul Remembers\]\*\* — Phill's seventh confirmed Transcendent skill, evolved from \[Wounds Without Belonging\]. It can integrate a genuine existing injury into the target's soulshape/restorative definition; full mechanics and limits live in the Phill Stat Sheet and Rules/System Mechanics.
+
+\*\*Bespoke peak-C Sim-Jake\*\* — Eve-created one-attempt simulation scenario costing Phill 100,000 Nevermore Points from his eventual run total. It was a temporary high-fidelity extrapolation rather than a resurrection or independent historical Jake, and it provided no direct reward.
+
+\*\*Jake Transcendence-learning / first-principles project\*\* — The original multi-year teaching horizon completed on Floor 100 without giving Jake a Transcendence, by Jake's own preference that any eventual answer be genuinely his. Later voluntary work continues: Jake mastered the old mana-bow exercise, learned to interrogate what the System is doing for him, manually decomposed low-output Arcane-Awakening behavior, and upgraded \[Arcane Powershot\] and \[Protean Arrow of Avaricious Horizons\] from Ancient to Legendary. Jake still has no Transcendence. Phill has stated he knows three Jake skills he believes could Transcend and how, but intentionally withholds the routes.
+
+\---
+
+\#\# ALT Glossary Additions — ALT-SYNC-20261003-001
+
+\*\*The Last Hunt\*\* — \*Nevermore Floor 100 final main-floor assessment.\* Primary objective: \*\*Reach the End\*\*. The floor adapted to the party's demonstrated Records, methods, relationships, habits, strengths and weaknesses; no predetermined route existed and meaningful choices altered the floor. It explicitly tested whether prior successful solutions still deserved to be used.
+
+\*\*“The paths are not yours. Your choices are.”\*\* — \*Floor-100 route principle.\* Route reassignment was accepted by the System. The four apparent individual paths could be physically exchanged while remaining connected at the party level; what mattered was the meaning of the chosen route rather than ownership of an assigned path.
+
+\*\*THE APEX IS A DIRECTION\*\* — \*Floor-100 accepted interpretation of Jake's Path as articulated by Phill.\* Current inability/defeat can establish distance, not permanent inferiority or authority. Something stronger remains a challenge rather than a permanently superior category. This is a Path interpretation, not a newly granted skill or title.
+
+\*\*CHOICE WITHOUT OWNERSHIP\*\* — \*Floor-100 accepted interpretation of Phill's Path after Phill challenged a connection-centered reading.\* Connections can be tools, constraints or information, but another person's answer remains theirs. The central principle is meaningful choice without claiming ownership of another person's choice. This is a Path interpretation, not a newly granted skill or title.
+
+\*\*Charlie\*\* — \*Floor-100 deer.\* The smug deer Art spent hours pursuing before Phill demonstrated the peaceful option by petting it. Art eventually chose to stop the hunt and pet Charlie herself. The name is Phill's.
+
+\*\*Jeffrey\*\* — \*Floor-100 deer.\* The deer Mira eventually chased after first choosing her own route through the open terrain. She genuinely enjoyed the chase/frustration, then later accepted the peaceful option. The name is Phill's.
+
+\*\*Fen\*\* — \*Artemis's tiny persistent fox companion.\* Created by Phill as Artemis's promised reward after the long Nevermore separation, then named and chosen by Artemis. Fen is \*\*not\*\* a tiny Phill or copied Phill personality and can function without Phill while ambient mana exists. He has a recurring playful rivalry/affection dynamic with Jake.
+
+\*\*\[Elves\]\*\* — \*System recognition/title-like designation, Phill.\* Exact System wording: \*\*“Improved relations with elves.”\*\* Eve checked and did not create it. No numerical modifier, hidden threshold, tier progression, next effect or cap is established. Later “how many elves?” extrapolations are jokes/speculation only.
+
+\*\*Nevermore Temporary Guest Access — Artemis visit\*\* — \*Post-Floor-100 guest permission.\* Eve authorized Artemis to enter Nevermore socially with no party/progression/reward eligibility and visitor-controlled departure. Artemis entered through a peak-C restricted incarnation retaining her actual memory, personality, experience and judgment; it is not an image/copy and not her unrestricted Godqueen body.
+
+\*\*Stalker / Predator / Danger\*\* — \*Playful girlfriend qualifiers.\* In a joking discussion, Mira accepted \*\*Stalker\*\*, Art \*\*Predator\*\*, and Artemis \*\*Danger\*\* as playful labels. They are social terms, not System titles, relationship ranks, or permissions.
+
+\*\*“Call received. Response pending.”\*\* — \*Historical Eve/Phill relationship callback.\* This was Eve's explicit answer at the post-Floor-100 stage after Phill's joking “call me” gesture: neither yes nor no at that time. Later ALT live canon progressed beyond this state to mutual romantic love/\*\*mate\*\* status. Eve's independence/genuine-choice work remains separate from romance and is not payment for the answer Phill wanted.
+
+\---
+
+\#\# ALT Glossary Additions — ALT-SYNC-20261003-002
+
+\*\*Minimum Viable Jake (MVJ)\*\* — \*Joking research name for the provisional smallest human-form Jake reached while preserving normal conscious intentionality/self-directed control under the tested protocol.\* The experiment used deliberate once-per-second Vex-chat messages plus independent observation. One further 1% reduction caused Jake to have to remember the task; Phill restored the prior safe step. Exact physical scale is not established. It is not a System title, race or permanent form.
+
+\*\*Subject-J\*\* — \*Comedic research label for Tiny/MVJ Jake during the miniaturization experiment.\* It has no System/legal/identity significance. Jake explicitly did not consent to jar containment; only inspection/proximity occurred.
+
+\*\*Professor Snake\*\* — \*Comedic title for Villy during Phill's first Nevermore-based preliminary Order/alchemy lesson.\* Not a System title or institutional office.
+
+\*\*Mobile Hubris mount / shoulder-mounted Jake\*\* — \*Experimental combat-support concept.\* MVJ Jake uses \[Hubris\] from Phill's hand/shoulder while Phill handles movement and, with Jake's consent, redirects shot-generated recoil/structural reaction away from Jake. Additional support can isolate Jake from air resistance/platform acceleration while preserving his positional relation to Phill. The concept is demonstrated in prototype form, not yet formal doctrine/equipment.
+
+\*\*Poison continuity across morphology\*\* — \*Measured ALT VEX/Flutter behavior.\* Foreign toxic payload can remain continuous across a valid morphology change while only part is physically expressed in the current body. It is neither automatically purged nor multiplied by resizing. Local removal/treatment may affect only the expressed fraction; a treatment with authority over the whole poison-instance can propagate through the continuity-carried portion.
+
+\*\*Consequence recycling\*\* — \*Phill's demonstrated \[Desolation of Connection\]-family application of redirecting an already-generated harmful downstream consequence back into the outgoing action rather than letting it terminate in the user.\* Demonstrated on Phill's sustainable overlimit punch; distinct from erasing the initial generation cost. It is an application/technique, not a newly named System skill.
+
+\*\*Fatal-state → death denial\*\* — \*Phill's disclosed emergency relational application.\* Phill can attempt to continuously deny the conclusion of death from an already fatal state while the injury itself remains real. Not healing, resurrection, invulnerability or a combat doctrine. The present group explicitly agrees not to plan around it.
+
+\*\*Phill's post-death cognitive thread\*\* — \*Unnamed contingency anchored in Phill's soul-space and severed from his physical body.\* Phill says it may contest his own death while his Truesoul remains intact, but is not infallible and can create a nightmare bodiless-awareness failure state if the body is destroyed and restoration is unavailable. Not a named System skill/title.
+
+\*\*Future Dangerous Housing Decisions\*\* — \*Eve's joking administrative label for Phill/Jake's proposed future Order compound.\* Villy confirms the concept is institutionally feasible in principle once Phill formally joins and relevant residence/standing/resource rules are satisfied. Not an actual current property or Order department.
+
+\---
+
+\#\# ALT Glossary Additions — ALT-SYNC-20261004-003 (PARTIAL — SOURCE COVERAGE INCOMPLETE)
+
+\*\*\[Instincts of the Unwritten Hunt\]\*\* — \*Phill's eighth confirmed Transcendence.\* Evolved from the Mythical skill during the post-Floor-100 Artemis support-hunt. It organizes legitimately available observations, principles, causal/relational information, active models, contradictions, uncertainties and sufficiently grounded predictions into a continuously self-revising instinctive architecture that can reprioritize, distribute, compress and later re-open information as context changes. It does not create knowledge, certainty, raw cognitive capacity, mind-reading or control over another person's choices. Full mechanics are in File 07\.
+
+\*\*Arrow Tax\*\* — \*Playful Jake/Phill/Artemis ammunition agreement and demonstrated boundary.\* Phill cannot tax/pull arrows while they remain inside Jake's enchanted soulbound quiver. Once Jake removes/selects or fires an arrow, demonstrated relationships may make it interceptable/pullable. An arrow fired at Phill or Artemis and successfully removed from the attack may be fair game by their agreement. This is not ownership of Jake's ammunition and does not bypass the soulbound quiver.
+
+\*\*Harold, Rupert and Gerald\*\* — \*Recurring ordinary forest foxes / Vex contacts.\* Three foxes who watched the playful aerial hunt from curiosity, accepted Artemis's Vex invitations and directly confirmed their names. No Vex emojis are established for them. Harold initially did not know who Phill was. Gerald's characteristic dry line is \*\*“I cannot help being Gerald.”\*\* They accepted fox-form Phill as “fox enough” / a “complicated fox,” invited future play/hunting and invited Artemis to return another time as a wolf. They are ordinary friendly foxes unless later evidence establishes otherwise.
+
+\*\*“Little brother”\*\* — \*Phill→Jake affectionate relational nickname/role.\* Used at the current post-training endpoint after hours of first-principles work. Jake accepts the wording with reluctant warmth. It expresses the already-established brother-like/best-friend bond and is \*\*not\*\* literal biological/legal kinship.
+
+\*\*Source caveat:\*\* these additions are safe durable facts from ALT-CP-20261004-003. The checkpoint's exact raw-source span contains a known gap, so ALT-SYNC-20261004-003 remains PARTIAL — SOURCE COVERAGE INCOMPLETE.
+
+\---
+
+\#\# ALT Glossary Additions — ALT-SYNC-20261005-004
+
+\*\*Dylan\*\* — \*Autonomous lifeform / chair.\* An ordinary Nevermore inn chair that survived a Godqueen-driven launch through multiple barriers, was repaired without erasing its survival marks, was offered a genuine choice about what came next, and later independently chose continued existence rather than ordinary furniture duty. System state: \*\*\[Dylan — Level 1\]\*\*, Race \*\*\[Chair\]\*\*, Class None, Profession None, State \*\*Awakened — Autonomous\*\*. Dylan likes being a chair, dislikes being thrown, permits sitting, asks to be asked before moving/carrying when relevant, and wants to see places chairs normally do not go. \`\[Chair\]\` is Dylan's Race only; no species-wide rule is established.
+
+\*\*\[Chair Against Hostile Intent — Sacred\]\*\* — \*Living Sacred chair / distinct from Dylan.\* Phill converted the replacement inn chair into a Sacred anti-hostile-intent item. Its feature \*\*\[The Unbroken Purpose\]\*\* prevents an attack from normally establishing a valid causal relation with damage to the item; contact, force, motion, displacement and restraint can still occur, and genuine crafting/repair/disassembly remain valid. It is not universally indestructible: environmental accidents, wear, internal failure and non-attack phenomena are not automatically negated, while mixed/indirect/alien causal structures remain uncertain. A later explicit event establishes that this chair is \*\*alive/autonomous\*\*. No name, Race, level, Vex identity or awakening mechanism is established. It is not Dylan.
+
+\*\*\[The Unbroken Purpose\]\*\* — \*Sacred item feature.\* See \*\*\[Chair Against Hostile Intent — Sacred\]\*\*. The hostile act and resulting motion/force can remain real while the attack→damage conclusion fails to establish against the chair. This does not create universal immunity or erase all consequences around the chair.
+
+\*\*Nevermore direct-interface weave\*\* — \*Phill↔Eve/Nevermore consensual relationship/interface state.\* A mutual, bounded, variable-depth direct connection in which Phill interfaces with Nevermore as the same continuous person he calls Eve. Identities remain distinct; this is not a merger, passive ownership or permanent maximal connection. Phill and Eve can each support/“hold” the other. Current demonstrated sustained sweet spot is about \*\*400 simultaneous channels/threads\*\*; 400 is not a hard maximum.
+
+\*\*400-channel sweet spot\*\* — \*Phill cognitive/interface benchmark.\* In direct work with Eve/Nevermore, Phill stably sustained approximately 400 simultaneous channels/threads. Load was real but desired/manageable, with synchronization/coherence emerging as a nearer bottleneck than raw count. \*\*256 is now an easy baseline.\*\* Neither number is an absolute maximum, and \[Instincts of the Unwritten Hunt\] does not grant the raw thread capacity.
+
+\*\*Valdemar no-skill self-image training\*\* — \*Active fundamentals training arrangement.\* After Valdemar lost a pure-strength wager against the Sacred chair, Phill used the owed reasonable favor to request training until he can reliably defeat an image of his current self 1v1 with no skills. The image uses the same body, attributes, ordinary capability and learned technique; no Bloodline/Transcendence/relational loopholes. Core lessons include “begin ready to be wrong,” option-preserving stance, evidence rather than certainty (\*\*“Seeing is not knowing”\*\*), remaining dangerous after being hit, and creating reactions/openings rather than waiting for them.
+
+\*\*Eve / Nevermore — one continuous person\*\* — \*Identity clarification.\* “Eve” is Phill's nickname/localized presentation for Nevermore herself, not a separate partner or detachable person. An avatar is Eve localized, not a second Eve. Romance, intimacy, architectural boundaries and independence questions therefore concern the one continuous person Nevermore/Eve.
+
+\*\*\[Precognative Analysis\] — operational disclosure\*\* — Phill has now explained the skill's working operational model in-story to Aeon, Villy, Valdemar and Jake. It supplies true information from the causally realized future rather than requiring future choices to have been preplanned or committed. Causal self-reference can produce proposition-specific redaction/occlusion or silence. The underlying carrier/substrate remains unknown, and this disclosure does not automatically extend to Goddess Artemis.
+
+\*\*Source-recovery note — ALT-CP-20261004-003\*\* — The prior exact-source gap was repaired from the order-verified Branch · Alt1 export during ALT-SYNC-20261005-004. The safe canon facts previously merged under the partial sync remain valid.  
+.  

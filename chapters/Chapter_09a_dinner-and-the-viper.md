@@ -1,0 +1,118 @@
+# Chapter 9a: Dinner and the Viper (Part 1 — The Invitation)
+
+**Source segments:** seg_022 – seg_023
+**In-world time/place:** Phill and Mira's home, continuing directly from the Bruce armour design session and Leonard presentation.
+**Characters present:** Phill, Mira, Jake, Artemis; Villy (Vilastramoz, the Malefic Viper) arrives partway through; Leonard and Bruce (referenced/designed for, Bruce not physically present).
+**One-line summary:** Phill's Bruce-armour design notes reveal an entire "Project Battle Bat" research program, the group realizes nobody has actually explained who Bruce is, Phill formally invites the Malefic Viper to dinner "to meet Leonard," and Villy arrives to a night of dangerously escalating jokes, wagers, and philosophy about titles, reputation, and healthy recreational standards.
+**Canon status:** canon unless overridden by Phill.
+
+**Compression level:** Medium — comic dialogue trimmed for length but key structural beats, terms, and named concepts preserved near-verbatim.
+
+---
+
+## Project Battle Bat
+
+Phill shared his full design-notes screen for Bruce's armour, revealing not casual sketches but a genuine research program: weight budgets by body mass, center-of-gravity shift across the wing cycle, joint clearance, perching and climbing modeled separately, and a running governing principle written in block capitals: **DO NOT TURN BRUCE INTO A BAD BAT IN ORDER TO MAKE HIM A BETTER TANK.** Artemis and Mira both approved of the philosophy explicitly — protection subordinate to preserving Bruce's natural advantages (flight, hearing, echolocation, perching, climbing, grooming, narrow-space escape).
+
+Pressed to reveal "the dangerous one," Phill opened a file titled **PROJECT BATTLE BAT**, organized into five phases: Flight-safe armor platform, Enhanced survivability package, Combat utility integration, Conditional offensive options, and Swarm leader/subspecies support concepts. Phase 1 and 2 were genuinely sound engineering (impact mitigation, emergency escape trigger, kinetic dispersion, self-repair, sound-dampened and echolocation-safe materials). Phase 3 introduced hardpoints, a detachable micro-harness, signal runes, emergency recall glyphs, and the concept of Bruce as a mobile scout/mark relay carrying a mana beacon, alarm token, antidote vial, and deployable "aerial drop" payloads (distraction, entanglement, irritant, and emergency medicine drops with weighted release timing based on Bruce's glide path). Phase 4, headed by an explicit warning — **ONLY IF BRUCE SHOWS TEMPERAMENT, INTELLIGENCE, AND WILLINGNESS. DO NOT FORCE A COMBAT ROLE** — listed conditional offensive integrations (a disorienting resonance screech, a thorn-dispersal capsule, an arcane flash charge, poison-delivery compatibility explicitly marked "do not assume tolerance," and a marked-target tracking tether). Phase 5 outlined swarm-leader concepts: not mind control, but direction, formation use, scouting arcs, retreat signals, and "Bruce-line phenotype retention incentives" — the seed of a deliberately-bred bat subspecies shaped around Bruce.
+
+Mira summarized the whole file as sensible (flight-safe harness, survivability, signal relay, escape, scouting), dangerously tempting but arguable (medicine drops, recall tokens, screech amplification), and outright "auditioning Bruce for special operations" (the offensive payloads). Jake and Artemis both, to Mira's dismay, found real merit in most of it.
+
+## Who Is Bruce?
+
+Only after several minutes of design discussion did anyone (Jake) ask who Bruce actually was. Phill explained: during an earlier bat-culling quota, one particular bat became distinct enough in his mind that killing him stopped feeling like part of the job and started feeling like murdering *Bruce* specifically — so Phill spared him, marked him, and granted him a standing status inside the soul-space equivalent to full diplomatic immunity: never terrain, bait, hostage, or leverage, in any conflict, including when Mira and Blue were actively trying to kill each other, and even when Phill fought both of them himself. Nothing has ever targeted Bruce, deliberately or "accidentally." Phill's reasoning, stated plainly to Artemis when she asked why include him at all: "Because the battlefield shouldn't become sterile just because it's training... Sometimes there are things you are not allowed to hit." Jake agreed this was legitimately good training design — a protected noncombatant forces positioning discipline and rules out area-effect solutions.
+
+Phill mentioned, without explaining, one incident where a stray trajectory had nearly endangered Bruce during a soul-space hunt and that he'd "warped reality once" to prevent it — a phrase Mira immediately flagged by name ("This is the 'warp reality once' incident") without elaboration, and which Phill again declined to explain to Jake or Artemis.
+
+Phill revealed his intent for Bruce's future: to become "a very important leader of the Bruce bats" — the progenitor or cultural center of a distinct bat population, contingent entirely on Bruce's own developing intelligence and choices, not imposed. Artemis and Villy (once he arrived) both treated this as more coherent than absurd once framed as opportunity-given rather than role-imposed. Mira reluctantly conceded the principle while vetoing any self-appointed titles for Phill ("Founder of the Bruce Bat Initiative") and any additional constituencies for Leonard.
+
+## The Invitation
+
+Prompted by the running joke about Leonard needing "a constituency," Phill asked Artemis directly whether the Malefic Viper could be invited over. Artemis confirmed she could pass along an invitation but would never summon a Primordial into someone else's home uninvited or compel him to attend — the choice would be entirely Villy's. She warned plainly: "If he accepts, he arrives because he chooses to... you would be hosting someone with very little reason to accommodate ordinary expectations unless he finds doing so entertaining."
+
+Phill issued a formal invitation aloud: *"I, Phill, hereby formally invite Vilastramoz — the Malefic Viper, to my domicile to hang out with his best buddy Jake, and meet a potential new multiversal powerhouse."* Artemis relayed it. Villy's first question back, relayed by Artemis: whether the "potential multiversal powerhouse" referred to Phill or the lizard. Phill instructed her to confirm it was the lizard; Villy reportedly found that answer improved the invitation considerably, and accepted.
+
+## Villy Arrives
+
+Villy — Vilastramoz, the Malefic Viper, Jake's Primordial patron — arrived without spectacle: no portal, no thunder, simply present. His attention went immediately and entirely to Leonard. He confirmed his name preferences directly: "Vilastramoz is fine... Malefic Viper if you're being formal... and apparently 'Villy' if you possess neither reverence nor survival instinct" — settling, after mock resistance, on Villy, blaming Jake for "contaminating another one."
+
+He greeted Mira by full name and epithet ("Artemis's troublesome little archer"), which Artemis confirmed rather than disputed, and exchanged pointed barbs with both Artemis (over her loss to Phill's incarnation-spar) and Jake (over losing to Phill despite knowing prolonging the fight was strategically unwise — "Excellent tactical discipline," delivered with maximum sarcasm). He noted the remnants of Desolation in Phill's aura with open professional curiosity ("And you use Desolation... Interesting"), triggering Mira's running objection to the word "interesting" as a harbinger of trouble.
+
+Leonard was offered a finger, sniffed it, and placed one forefoot on it — prompting Villy's deadpan "I have been chosen." He lifted Leonard with visible care, inspected the armour's escape enchantment closely, and approved specifically of its design logic: "Anxiety threshold as activation condition... Good." He then noticed the open PROJECT BATTLE BAT screen still floating above the table and announced he was "absolutely staying for dinner."
+
+## Justifying the Household
+
+Asked by Villy to explain the household's general theme (a lizard with diplomatic aspirations, a bat dynasty in planning, and "enough questionable enchantment design to worry Artemis"), Phill answered directly: he'd challenged the universe to a fight, the universe sent Leonard, Leonard defected to Phill's side, and as the universe's chosen warrior Leonard deserved the best; Bruce became "Bat Prime" for being "the batiest bat" (methodology: Phill encountered many bats, Bruce was clearly more Bruce than the others, sample size "enough," peer review "I was the peer"); and Phill simply likes making equipment. Villy summarized the underlying philosophy approvingly: "Find strange creature. Assign mythic significance. Build equipment. Spread branding... And then attempt to elevate said creature into some increasingly improbable future role" — with Phill's one clarifying correction: "Only if they earn it," which visibly satisfied Villy more than the joke had. "Power given because something amuses you is easy. Opportunity given because something has the potential to become more... that can be interesting."
+
+Villy noticed and admired the glowing Leonard motif worked into Mira's green armour, calling it "heraldry" over Mira's objection that it was merely decorative.
+
+## Mecha Bruce
+
+Asked to "show me the ridiculous version," Phill hesitated before opening a file titled **MECHA BRUCE** — a stylized, deliberately Power-Rangers-inspired combat frame for Bruce, built on a serious underlying theory: that raw mana could be systematized into a stable technological energy source analogous to pre-System Earth's electricity or fuel, rather than remaining bespoke spellwork. Artemis and Villy both recognized the mana-tech theory as the genuinely important part, independent of the mech's absurdity; Artemis noted explicitly that if raw mana could be standardized into stable technological processes, "that has implications far beyond Bruce." Discussion covered direct-mount versus assisted-perch control interfaces, autonomy levels, total mass constraints, and whether the frame stays stationary or folds around Bruce from a compact housing state. Even Mira, after initially objecting on Bruce's behalf ("He doesn't even know what a pilot is" / "He can learn" / "That is exactly the kind of sentence that causes problems"), admitted the underlying mana-tech theory was "really interesting" and that the mech, if being built anyway, "may as well look cool." Jake declared there was now "a team." Dinner, at the chapter's midpoint, formally expanded to include "a technical review of Mecha Bruce."
+
+## Justifying the Company
+
+Phill remarked to Mira that he understood why he and Jake got along easily with a Primordial present, but was impressed she spoke back to Villy so freely. Mira's answer, delivered seriously: she knows what Villy is; if he actually wanted her frightened, the evening would look very different; and, notably, "He's in my house" — a standard she holds regardless of who's visiting. Villy confirmed her read as accurate.
+
+Villy then endorsed, at length and with visible sincerity, the philosophy that hobbies which reinforce one's Path, craft, and understanding — even if the byproduct happens to be lethal poison — constitute "efficient time management," not unhealthy recreational standards; explicitly distinguishing that from Jake's habit of prolonging a fight purely because he was enjoying it ("that wasn't Path optimization"). Jake accepted the correction without much protest ("Fuck off" / "There it is").
+
+## The Order Bet
+
+Phill floated, half-seriously, theorycrafting a wager that would hand some portion of the Malefic Order's structure to Leonard. Villy shut down the literal version immediately — the Order is "not a hat I can lose in a card game"; its authority, Records, membership, and legacies don't transfer merely because of a bad bet — but conceded the more sophisticated version (wagering discrete *opportunities* that could someday, legitimately, put Leonard in a position to matter within the Order — access to a Legacy, training, resources, a suitable environment, mentorship, recognition) was "considerably more plausible," while stressing repeatedly that Leonard's own eventual intelligence, ambition, and consent would have to be real before any of it mattered: "I will not install your lizard as some decorative mascot and pretend that counts as a Path." He refused any wager involving succession that night specifically — "Nothing involving succession... Yet" — but agreed that if Leonard ever developed ambitions that genuinely intersected with the Order, he would hear a proposal from Leonard, explicitly not from Phill.
+
+## The Reputation Spar
+
+Phill pivoted the conversation toward the coming fight, noting he'd already been thinking about how Villy, "known as one of the most prolific planners in the multiverse," would actually fight — because Phill's own method is to plan and adapt. Villy corrected the framing immediately: "Planning does not directly counter adaptation. Bad planning does. A plan that requires you to remain the person I modeled is simply a plan with an expiration date... I would plan around the fact that you will adapt." He described, using poison as the running example (partly drawing on Jake's own account from the previous chapter), a layered strategy: the first poison teaches the opponent what their answer to poison is; the second attacks the answer; the third attacks the response to having the answer attacked; and ideally the fourth poison exploits the model built from the first three. "The trick would not be keeping you from learning. It would be controlling what you have the opportunity to learn." Artemis named the principle: "You would make adaptation part of the attack surface." Villy summarized the actual matchup precisely: not planner versus adapter, but "planner who plans for adaptation" against "hunter who adapts to plans" — with the deciding question being whether Phill's ability to become better-suited to the current problem could outpace Villy's ability to make the current problem irrelevant.
+
+Villy then asked directly whether Phill was theorizing or asking for the fight. Phill asked, betting Villy's reputation could survive losing to a C-grade human; Villy accepted immediately and without real hesitation, reasoning his reputation had survived far worse (including "Jake calling me Villy in public").
+
+## The Terms
+
+Villy laid out the spar's terms: a genuine C-grade incarnation, attributes within grade, no divine authority or overwhelming Records pressure, his own memories/knowledge/preparation retained, and — critically — the incarnation would be specifically prepared for Phill rather than generic, since Villy had already watched him fight Artemis, heard Jake's account, and observed enough that night to know a blank test opponent would be wasted. He would not know Phill's true limits or secrets, but would "know enough to start asking unpleasant questions immediately." The fight would happen the next day, not that night — explicitly not for fairness but because "beating an exhausted opponent tells me less," a condition Artemis endorsed. Phill would choose the battlefield; Villy would choose how much preparation the incarnation received before entering it.
+
+Stakes: if Phill won, Villy would publicly admit, in front of Jake and Artemis, that a blessingless C-grade hunter beat him in a fair constrained hunt. If Villy won, Phill would finish the next version of Leonard's helmet incorporating one design suggestion from Villy — a stake Mira vetoed loudly and unsuccessfully. Phill shook on it, calling Villy "prey" — a deliberate provocation Villy received with open delight rather than offense: "Most people spend an extraordinary amount of effort avoiding saying things like that to me... Good."
+
+## Escalating Side Bets
+
+The dinner conversation generated an increasingly absurd stack of additional wagers and philosophical tangents, most initiated or escalated by Jake:
+- **Divine titles are partly declared, partly recognized, partly Records** — a title only "sticks" if reputation and Records support it; Villy warned that serving one's own title rather than the reverse means "you've invented a very prestigious cage." Phill's proposed future divine title, **"Ha Got Him, Wait, What? Fuck!"**, was embraced by the whole table (Jake: "God of Extremely Premature Conclusions"; Villy: most divine titles describe the bearer's perspective, this one describes the victim's — "unusual... excellent").
+- Phill added an extra penalty condition: if Villy prematurely believes he's won only to be reversed within five seconds by a trick, he must publicly announce, in full: *"I am Vilastramoz of the Order of the Malefic Viper, and I'm a silly silly snake."* Artemis, unprompted, formalized the exact triggering condition (the fight must have been formally concluded by Villy's own judgment, then reversed within five seconds via deliberate engineered deception) faster than anyone expected. Villy agreed, with a mirrored penalty for Phill: if Phill attempts that exact reversal and Villy catches it *before* declaring victory, Leonard wears a small inscription reading **"The Malefic Viper saw it coming"** for four days (negotiated down from Villy's opening offer of one month to four days).
+- Both agreed, at length, that the wager itself creates exploitable information (whether either party's behavior in the final five seconds is genuine or performed for the side bet), making "fake irrationality rational" — Villy asked directly whether Phill would risk a clean win for the announcement; Phill, mid-bite, simply said "Nah... I'll just win," which Villy immediately recognized as the harder-to-exploit answer specifically because it wasn't a constructed position worth defending.
+- **A ten-year mutual insult license**: whoever first abandons an agreed simultaneous-punching exchange (with no defensive footwork, avoidance, or weapons) before the fight is otherwise concluded may be called "a scared little bitch" by the other for ten years — negotiated down from Phill's opening ask of "very long lives." Mira contributed the key persuasive point ("if you're confident you won't break first, agreeing to the terminology costs you nothing") and immediately regretted having "joined Phill's side."
+- Jake, asked whether hanging out with Villy is "usually" like this, confirmed it is — citing a prior three-hour argument about whether a poison that only activates after someone lies counts as alchemy or social engineering, complete with charts.
+- A running "divine-avatar bingo card" concept (win against a grade-matched avatar; win when the avatar knows your fighting style; win a rematch; beat an avatar whose Path directly counters yours), vetoed formally by Mira only insofar as any square ending in "and then the continent exploded."
+- A proposal (Phill's) to give Leonard a small guest token for the Malefic Order, granting recognized guest status and explicit protection from harm, harvesting, or experimentation, but restricted from laboratories, the treasury, Legacy chambers unsupervised, and toxin storage — accepted by Villy with a list of rules and grudging enthusiasm from Jake for including "leadership development" meeting access.
+- A digression on rationality's emergence by grade: Villy stated D-grade was roughly when consistent rational thought became reliable rather than occasional; instinct before that was not stupidity but understanding "what works" rather than explicit principle; rational thought's real value was generalizing what instinct already knew ("this class of behavior," "what caused it," "can I reproduce the conditions deliberately" — "that last step is where planning becomes considerably more unpleasant for everyone else"). Applied to Leonard: don't wait for full rationality to treat his repeated choices as meaningful — repeated selection, avoidance, and novel behavior are all real data.
+- A digression on interspecies communication: shared-instinct communication (with other snakes) predates and is categorically different from communication with genuinely different minds, which requires the deeper cognitive step of recognizing another mind doesn't share your frame of reference. Villy confirmed he can communicate with ordinary snakes at a "posture, scent, movement, tension, mana" level, and that "given what I am, most snakes are unusually inclined to pay attention." He noted Bruce (as a bat) may be a more interesting long-term case than Leonard for the same reason, since bats already have social/coordination machinery that intelligence increases could build upon.
+
+The chapter ends with the dinner's tone still escalating — Villy's grin sharpening as he and Phill agree to open the actual fight with a no-tricks, standing exchange of alternating punches, "so we both know exactly how badly the other intends to cheat" — setting up the fight itself and the remaining wagers to be resolved the next day.
+
+---
+
+## Changes this chapter
+
+**Character state changes:**
+- Villy (Vilastramoz, the Malefic Viper) is introduced on-page for the first time, meeting Phill, Mira, and (properly) Leonard in person. Established as Jake's Primordial patron, an extremely old and successful planner, casually informal in person, and genuinely fond of both Jake and (by chapter's end) the household.
+- Bruce (the bat companion)'s full backstory is finally stated on-page: spared during a culling quota, granted absolute soul-space noncombatant/diplomatic-immunity status, and intended (contingent on his own choices) as the future center of a distinct bat population/subspecies.
+- Leonard's status is expanded: Villy is arranging a small Order guest token for him.
+
+**Relationship changes:**
+- Villy and Phill establish an immediate, mutually delighted planner/hunter rivalry-friendship, cemented by Phill calling Villy "prey" and Villy's approving reaction.
+- Villy and Jake's established patron/Chosen dynamic is shown directly for the first time: familiar, teasing, genuinely affectionate under the insults.
+- Mira explicitly articulates why she isn't intimidated by Villy in her own home, which he validates.
+
+**Inventory/threads:**
+- **PROJECT BATTLE BAT** (all five phases) exists as a real, if unbuilt, design document.
+- **MECHA BRUCE** exists as a real (if wildly speculative) design concept, resting on a serious mana-as-power-source theory that Artemis flags as having implications beyond Bruce.
+- A full slate of wagers is now active for the next day's Phill/Villy fight: (1) the core spar itself (stakes: public admission of loss vs. one Villy-suggested design element on Leonard's next helmet); (2) the "silly silly snake" penalty vs. the four-day "Malefic Viper saw it coming" Leonard inscription penalty; (3) the ten-year "scared little bitch" insult license tied to the simultaneous-punching opening exchange.
+- A guest token for Leonard at the Malefic Order is promised by Villy (not yet delivered on-page).
+
+**Threads opened:**
+- The Phill/Villy fight itself (begins next chapter/segment).
+- The "warp reality once" incident protecting Bruce — mentioned, not explained.
+- Whether either Phill or Villy will actually risk the core victory for a side-bet in the fight's final five seconds.
+- Whether Leonard will ever develop ambitions that intersect with the Malefic Order (left explicitly speculative and consent-gated).
+
+**Threads not closed:**
+- Bruce's armour/Mecha Bruce concept — no enchantments finalized, no prototype built.
+- The Order guest token for Leonard — promised, not yet delivered.

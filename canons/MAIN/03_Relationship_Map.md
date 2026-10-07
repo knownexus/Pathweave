@@ -1,0 +1,522 @@
+\# Relationship Map
+
+\*\*Purpose:\*\* A reference document tracking the status and history of every major relationship in the archive — romantic, platonic, rivalrous, or otherwise significant — for a long-running ChatGPT roleplay between "Phill" (the Hunter, played by the user) and "Mira" (voicing Mira and the wider cast) in the Primal Hunter/Zogarth LitRPG setting. Compiled from \`character\_registry.md\`, \`thread\_ledger.md\`, and direct chapter text.
+
+\*\*Last chapter covered: Chapter 72 ("The High Elf Konami Code"), the final chapter of the currently-captured archive (new-canon part-2 segment nc2\_004). Chapters 1–44 come from the original 144-segment archive; Chapters 45–67 come from a subsequent extension sourced from new-canon segments nc\_001–nc\_029, extracted into \`thread\_ledger.md\` and \`timeline\_ledger.md\`'s "NEW CANON EXTRACTION" sections; Chapters 68–72 come from new-canon part-2 segments nc2\_001–nc2\_004 ("NEW CANON PART 2 EXTRACTION" sections). The second export ends abruptly after turn 89 (turn 90 was never captured), so Chapter 72's ending is the edge of the record, not an in-world stopping point.\*\*
+
+\*\*Naming note (documentation choice, not a retroactive change to the chapters themselves):\*\* this document uses "Art" as the primary name for the character formerly called "Young Artemis" throughout, since it is a living reference to \*current\* relationships rather than a transcript — she is renamed on-page at Chapter 57 ("Art"), and Chapters 1–56 correctly and deliberately used "Young Artemis," which was accurate for the material at the time. Likewise, this document refers to Mira's mentor simply as "Artemis" (rather than "Real Artemis") now that the naming collision with Art is resolved; the chapters themselves used "Real Artemis"/"Goddess Artemis" where needed for clarity and that usage is not being corrected.
+
+Romantic/intimate history is recorded factually and non-explicitly: this document notes \*that\* intimacy occurred and \*why it matters\* to the relationship, never physical detail. Where a relationship's status is genuinely ambiguous or unresolved in the source material, that ambiguity is stated plainly rather than resolved for convenience.
+
+\---
+
+\#\# Phill & Mira (Mirael Fen) — the central relationship
+
+\*\*Current live status — SYNC-20261002-002:\*\* secure long-term romantic partners. The Sim-Jake/empathy-suppression crisis frightened and affected Mira but did not create a relationship rupture; she remained present and explicitly did not pre-decide distance for Phill. Mira is now part of the private disclosure group (with Art, Jake and Eve) that knows Phill's \[Sovereign of the Hunt\] name/broad adaptive principle and meaningful Transcendence mechanics, including \[Wounds the Soul Remembers\], under an explicit no-sharing-outside-the-group promise. She remains deliberately capped at 349/349/349 through the Floor-95 timeskip.
+
+\*\*Status as of Ch. 67: intact, stable, the load-bearing relationship of the whole archive — now openly and deliberately non-monogamous, with Mira as the architect of that openness rather than a bystander to it. Committed partners throughout; no rupture ever occurs.\*\*
+
+Phill and Mira begin the story already an established couple — hunting partners and lovers from Chapter 1 onward, with an easy, bantering intimacy that never really wavers across 44 chapters. Their relationship is the fixed point every other thread gets measured against.
+
+Early chapters (1–9) establish the texture of the relationship: joint hunts (the Blightroot Devourer), shared craft (Phill builds Mira's armor, her pets get equipment too), and an escalating series of training "spars" that double as intimacy — Phill wins three full sparring rounds against Mira through increasingly elaborate psychological tradecraft (Ch. 3), and the two of them discover together that they can manually construct System-adjacent interfaces (fake notifications, recalled-memory video, live three-stream cognitive journaling) which they use for both training and play. Their first explicit-but-non-graphic intimacy is recorded early (Ch. 2/3 timeframe) and treated as an unremarkable, secure part of an already-established relationship rather than a "first."
+
+The most structurally important early event is the creation of \*\*Blue\*\* (Ch. 4–5): Phill builds a soul-space combat construct of Mira, "Blue Mira," purely from his combat knowledge of her. Mira meets Blue, fights her (twice — a 1v1 and a 2v1), and the two land on genuine mutual respect and "she's my teammate, not my weakness." Phill's "reward" for winning the 2v1 hunt is a threesome with Mira and Blue in the soul-space (Ch. 5\) — non-explicitly recorded but relationship-significant: Mira explicitly teaches Blue about intimacy as something distinct from combat/optimization ("feel first, analyze afterward"), establishing Mira as an active shaper of Blue's development rather than a passive bystander to Phill's creation.
+
+The relationship's one real \*\*knowledge-boundary crisis\*\* comes at the Test of Character (Ch. 19b–20): Phill splits his own soul to save two people, physically externalizing Blue as an independent actor, without Mira present or informed. He tells her everything immediately upon reunion (Ch. 20a); she meets and talks to the externalized Blue, and sets explicit, mature boundaries rather than reacting with jealousy or possessiveness: \*"she isn't you," don't compare her to Blue, Blue gets her own bedroom, not the master bedroom.\* This becomes the template for how Mira handles every subsequent boundary-testing development in Phill's life (the Artemis-image, then Eve).
+
+The second major test is the \*\*Artemis-image's romantic arc\*\* (Ch. 23–26b): while Phill is inside the Colosseum of Mortals, a Colosseum-generated image of Artemis (with no prior knowledge of Mira or Phill's relationship) falls for him and kisses him. Phill tells Mira the full story on reunion (Ch. 26b), including that the image is now a fully independent person; Mira responds with real maturity and an explicit, non-blanket boundary: \*"I don't yet know how I feel about you still being in love with Phill \[image-Artemis's feelings weren't fully extinguished\]... but you shouldn't have been erased because your existence became inconvenient."\* She is later deliberately \*not\* told the injury/undressing details of the Valdemar Grand Champion fight for some time (a retcon-flagged, deliberately deferred disclosure) — a rare instance of information being \*withheld\* from her rather than volunteered, though it is not framed as secrecy so much as timing.
+
+Mira's own arc runs in parallel rather than subordinate to Phill's: she deliberately delays her own C-grade evolution until her Path feels "finished" (an early, long-running thread), completes her own Colosseum run to Grand Champion (5 lives, fought Valdemar twice), joins the Coalition of Independent Foxes as a fox archer, and is an equal, opinionated voice in the party's biggest decisions — most visibly in Aeon Clok's Chosen-offer peer review (Ch. 44a), where she raises the sharpest emotional-validation critique of anyone at the table ("how much of your certainty is about the actual relationship, and how much because Aeon made you feel \*seen\*?").
+
+\*\*Eve's declared feelings for Phill (Ch. 33 onward) were, through the end of the original 144-segment archive, the relationship's largest unresolved external pressure.\*\* When Eve tells Mira directly "I want Phill" (Ch. 36, seg 115), Mira does not react with jealousy or a blanket refusal — she gives a deliberate \*non-answer\* (not yes, not no), states she isn't angry at Eve for having feelings, and tells Eve to have the conversation with Phill directly rather than through her. That conversation did not happen for a long stretch of the new-canon material either; it finally does at Chapter 63 (see "Phill & Eve," below), and Mira is present, supportive, and honestly disclosing her own (non-catastrophic) jealousy throughout, rather than being sidelined by it.
+
+By Chapter 44, Mira's role was unchanged in kind from Chapter 1: present, honest, an equal partner in the biggest decision of that stretch of the book (Aeon Clok's Chosen offer), and the one who asks the only question that matters when Phill accepts — not "did the System event happen" but "\*you sure?\*" — directed at him personally, not a challenge to the outcome.
+
+\*\*The relationship's structure changes in the new-canon chapters — deliberately and with Mira as the one setting its terms.\*\* At Chapter 53a ("Confessions in the Dark"), Young Artemis (now Art) admits to Mira that she has fallen in love with Phill. Mira's response is not tolerance grudgingly extended but genuine, examined, boundaried enthusiasm: she tells Art directly that she is \*open\* — not merely accepting — of Phill and Art exploring a real relationship, including eventual physical intimacy ("not an automatic no"), on explicit terms: no secrecy, no forced triangle, honest disclosure of jealousy or fear from everyone involved, and neither partner ever treated as "the spare." When Phill and Art go on their first date, confess mutual feelings, share a first kiss, and settle into "girlfriend/boyfriend" status (Ch. 56a–57), Mira is not merely informed afterward — she was load-bearing in making the relationship possible in the first place, and she makes a point of kissing Phill in front of Art specifically so Art doesn't read Mira's own relationship as something that has to go invisible to make room. This openness later extends, in the same spirit, to Eve: when Eve finally confesses to Phill directly (Ch. 63\) and he asks for time (Ch. 66b) rather than answering immediately, Mira is present throughout, names her own jealousy honestly ("I don't feel replaced," Ch. 63\) rather than suppressing it, and is fully supportive of the boundary Phill sets. As of Chapter 67, Phill, Mira, and Art are an open, consensual, mutually-disclosed multi-partner relationship — not something hidden from Mira, and not something happening \*to\* her; Mira and Art have also begun developing their own independent warmth toward each other (see "Mira & Art," below), which Phill explicitly welcomes rather than treats as a threat.
+
+\*\*Ch. 68–72 update (no change in status):\*\* Mira is the one Vex "chooses" in the joking custody contest with Meira and Art (Ch. 71). During Meira's ear trial Phill turns to Mira, with Art, as a safeguard, asking them to halt the test if Meira seems likely to regret it later. Mira agrees and sets the criteria herself (Ch. 72). Phill then says he's "definitely testing these combos on you two later." Mira consents under her own rules: she says what feels good, what doesn't, and when to stop, and gets a moment before any "replication." This is not yet done at the end of the archive.
+
+\---
+
+\#\# Phill & Blue
+
+\*\*Status as of Ch. 44: full, chosen, mutual friendship between independent people — no longer creator/creation.\*\*
+
+Blue begins (Ch. 4\) as a soul-space combat construct built entirely from Phill's combat-relevant knowledge of Mira — explicitly \*not\* a copy of Mira's personality or memories. She grows in autonomy across early chapters (the threesome scene, the training-cube arc, where she secretly absorbs \~4 months of Phill's memories plus \~2 months of her own subjective cube time, kept hidden from Mira for a time).
+
+The relationship's first major turn comes at the Test of Character (Ch. 19b–20a): Phill splits his own soul under extreme duress to externalize Blue as a fully independent actor capable of saving a life he otherwise couldn't. Rather than leaving this crude, he and Blue jointly rebuild it into a stable "one soul, two active perspectives" architecture, and the System formally recognizes her as a "Soul-Bound Auxiliary Identity." She receives a physical mana-construct body (visually identical to Mira but with blue hair and eyes — a deliberate, permanent distinguishing choice) and moves into her own bedroom in Phill and Mira's home.
+
+The relationship's defining arc, however, is Blue's eventual full independence (Ch. 39, seg 121–125): prompted in part by a philosophical exchange initiated by Aeon Clok ("provenance is not authority"), Phill designs — with Blue as an equal co-designer, not merely a recipient — a bespoke continuity-substrate device that would let her become a fully independent System subject without severing her connection to him. Critically, Phill deliberately removes himself from standing review/override authority over the process. Blue completes the transfer and \*chooses\* "Independent anchoring" — staying connected to Phill because she wants to, not because she must ("I stayed... I had the option... And I stayed"). The System reclassifies her as a full \*\*Unique Lifeform\*\*, Race \*\*\[Blue (C)\]\*\*, with her own Class/Profession left for her to choose independently (as of Ch. 44, still tentatively pointed toward a "dungeon design" profession, mentored informally by Morenaga — not yet formalized).
+
+After independence, Phill and Blue's relationship settles into something closer to true peers and close friends: she has her own inn room and key, gambles with him at cards (racking up a running debt), and he tells her — for the first time only after her independence — that her hair/eye color was always his own personal favorite, which she's glad became hers too, not merely inherited. She receives a small, permanently private tattoo from him ("Blue through and through," Ch. 42a) that she values specifically \*because\* it's hidden — "it feels like mine."
+
+Blue also becomes Eve's primary confidante on questions of intimacy and relationships throughout the middle chapters, disclosing her own limited experience (the Ch. 5 threesome remains her only sexual experience) and consistently telling Eve to be honest with Phill directly rather than let him infer her feelings.
+
+\---
+
+\#\# Mira & Blue
+
+\*\*Status as of Ch. 44: settled, warm, mutual respect between two independent women who share history with the same man — genuinely not a rivalry.\*\*
+
+Mira's first reaction to meeting Blue (Ch. 4, as a combat construct) is combative in the literal sense — she fights Blue twice, first 1v1 (kills her, reversible, both call it "genuinely fun") and then partners with her in a 2v1 against Phill. The two land on real camaraderie through combat rather than through any domestic negotiation, and Mira's line after the fights ("she's my teammate, not my weakness") sets the emotional tone for everything that follows.
+
+When Blue is later revealed to have taken 4 months of Phill's memories in secret (Ch. 6, training cube), it's a private matter between Phill and Blue that Mira doesn't fully catch onto — a small, low-stakes secret that never escalates into betrayal.
+
+The real test comes at the Test of Character reveal (Ch. 20a): Mira is told everything about Blue's externalization in one sitting, meets her in person, and sets clear, respectful boundaries ("she isn't you," a separate bedroom) without treating Blue as a threat to be minimized or a curiosity to be managed. From that point on the two are established as genuinely separate people who happen to share an originating relationship to Phill — not rivals, not doubles. Mira is present and supportive throughout Blue's independence arc (Ch. 39\) as one of the reviewers/co-designers of her continuity device.
+
+\---
+
+\#\# Phill & Artemis (Mira's mentor, the Godqueen — "Real Artemis" in Chapters 1–56, before the naming collision with Art resolved)
+
+\*\*Current live status — SYNC-20261002-003 repair:\*\* deep mutual respect and trust; trusted friends/hunting peers with an active \*\*non-divine\*\* Phill→Artemis Chooser↔Chosen Covenant and no established romance. Phill comfortably calls Artemis “my chosen,” and she answers “chooser.” Artemis is not part of Phill's private Bloodline/Transcendence disclosure group. When Phill separately asked whether Artemis herself has any Transcendent skill(s), Artemis explicitly declined to answer; whether she has one, what it does or what it costs remain \*\*unknown to Phill\*\*. She also agreed to tutor Phill in teaching after Nevermore, including having him teach real students rather than merely observe her.
+
+Real Artemis is introduced early as Mira's best friend and former teacher, later revealed to be a full Godqueen (Ch. 7\) rather than merely a peer hunter. She tests Phill's philosophy on hunting, responsibility, and mistakes in an extended Socratic exchange and approves of his answers; the two later spar (a C-grade-restricted incarnation of her vs. Phill, Ch. 7), which Phill wins narrowly, and she reviews her own mistakes afterward with real candor.
+
+Artemis becomes a recurring philosophical sparring partner and ally: she introduces Phill to Jake (Ch. 7), teaches him the underlying concept of mid-flight arrow-velocity manipulation, coaches him from the control room during the Section 275 fight, and is present for most of the party's major arcs. When Phill's Colosseum "image" of Artemis (see below) falls for him, real Artemis experiences genuine, well-founded discomfort — it mirrors her own history of falling for Jake while playing a support role — but she ultimately supports both her image and Phill, counsels Phill directly via private channel, and never lets the awkwardness curdle into resentment. She is present and supportive throughout the independent-Artemis migration project and explicitly tells the newly independent Artemis, "you began from me... you aren't me now."
+
+There is no romantic dimension between Phill and real Artemis at any point in the archive; the relationship reads consistently as mentor/elder-friend, later evolving into something closer to trusted-peer as Phill's power grows.
+
+\*\*Naming-collision note (RESOLVED at Ch. 57):\*\* for most of the archive, the real Artemis and the independent Artemis (below) both kept the name "Artemis." The party joked about the practical problem (Jake: "yelling 'Artemis' in a fight... sounds suboptimal") but it went unresolved on-page for a long stretch — Blue's "suggestions" were never heard from. It is finally resolved at Chapter 57 ("Art"), on Young Artemis's own initiative and explicit choice, not by outside pressure: see "Phill & Art," below.
+
+\---
+
+\#\# Phill & Art (the former Colosseum "image," formerly "Young Artemis"/"Independent Artemis," renamed at Ch. 57\) — the second major romantic relationship
+
+\*\*Status as of Ch. 67: an active, openly-disclosed, mutually chosen romantic relationship — "girlfriend/boyfriend" as of Ch. 57 — built on top of, and explicitly not replacing, an already-settled friendship. This is now a major romantic relationship in its own right, alongside Phill & Mira, not a subordinate friendship entry.\*\*
+
+This Artemis begins (Ch. 23\) as a Colosseum Champion reconstruction of the real Artemis, generated with zero personal knowledge of Phill, Mira, or their history. Over a month-long training-interval arc (Ch. 24a–24b) she develops genuine friendship, then romantic feelings for Phill — initially misattributing his mentioned "other archer" to Jake rather than Mira — and kisses him (Ch. 24b). Phill, blindsided, tells her about Mira; she asks for space, then sends a letter asking to preserve the friendship with honesty rather than over-careful handling. The friendship is rebuilt on explicit boundaries; her feelings do not fully resolve on-page, but they no longer block the relationship, and both parties treat that as an adult, workable outcome rather than a wound to be reopened.
+
+The relationship's second major arc is entirely non-romantic and arguably the more significant one: on learning her continuity isn't guaranteed to survive Phill's departure from the Colosseum, Phill (with real Artemis's explicit four-condition consent, Blue's research, Minaga, and the Wyrmgod) undertakes an unprecedented incremental identity-migration project (Ch. 25–26b) to sever her Nevermore dependency without copying or resetting her. It succeeds; she becomes a fully independent System subject. Phill crafts her a full manifestation item, \[Artemis' Continuance\] (Unique).
+
+From that point on through the end of the original archive (Ch. 44), the relationship was consistently platonic and mutually respectful: she solo-clears her own Test of Character (Ch. 27, concluding among other things that "pursuing love isn't inherently a betrayal of grief"), enters the House of the Architect as her own independent participant, becomes a skilled fox archer and co-"General" of the Coalition fort alongside Vex (Phill), and later independently develops her own distinct Coalition butterfly-archery technique. No romantic reignition occurred at any point in that stretch — the relationship had settled cleanly into found-family territory.
+
+\*\*The new-canon chapters (45–67) reopen and resolve this romantic history.\*\* During an all-out Phill/Jake sparring exhibition (Ch. 52a–52b), Young Artemis watches Phill closely; afterward, while petting Vex for comfort (Ch. 53a), she has an internal realization that she is in love with Phill — explicitly distinct in origin and history from Goddess Artemis's love for Jake, not a repeat of the old Colosseum feelings so much as their honest continuation. She tells Mira first, privately, and receives Mira's full, examined, boundaried openness to a real relationship (see "Phill & Mira," above). At Chapter 56a, with Mira present for support, she tells Phill directly: "I love you." Phill's mind attempts to resolve every consequence of that simultaneously, fails, and he faints. On waking, he gives his real answer: he does not love her the way he loves Mira, not yet, but has genuinely admired her since their very first duel and is open to trying — contingent on Mira's continued comfort, which Mira reaffirms.
+
+Phill and Art go on their first date at Chapter 56b: a terrace dinner, an honest conversation revisiting the old Colosseum-era kiss and its aftermath, and an escalating series of skill-based archery wagers with clothing stakes. The date ends with Art asking "Can I kiss you?" and Phill kissing her first, before she finishes the question — \*\*their first kiss as a couple\*\*, described non-graphically but with real emotional weight, both framing it as the true continuation of their long-unresolved Colosseum-era feelings rather than something new. At Chapter 57, in dialogue, she tells Phill she has never had a name that felt like hers alone — always "crowded" by the goddess who shares her name. She declines to invent one purely for romantic effect, but accepts \*\*"Art"\*\* — an informal shortening she already liked — as hers going forward, "until we come across something you like more." This is a deliberate, mutually chosen renaming, not a joke nickname, and the same chapter establishes explicit "girlfriend"/"boyfriend" status between them.
+
+At Chapter 58 ("Unionized"), Phill and Art debrief Mira together; Mira responds with real warmth and honestly disclosed jealousy in the same breath, reaffirming that neither she nor Art is "the spare." Mira and Art then form their own private two-person chat ("Not Phill," later "MIRA Compliance Committee") to coordinate and tease Phill — see "Mira & Art," below. Phill coins "Artemi" as a joking collective term for Art and Goddess Artemis together (over Jake's strong objection); Goddess Artemis reacts to the new relationship with warmth, glad Art found something she wanted enough to ask for. As of Chapter 67, the relationship is stable, disclosed, and explicitly not treated by anyone in the party as a competition with Phill & Mira; a second, dinner-focused date and a proposed five-way double date (Phill, Mira, Art, Jake, Goddess Artemis) are mentioned but not yet held on-page.
+
+\*\*Ch. 68–72 update (status unchanged, still pending both dates):\*\* Art calls Phill "love" throughout the fly hunt ("Come on, love. Commit"), catches Vex afterward and loses the custody dispute (Ch. 71). Phill sits \*\*Current live status — SYNC-20261002-002:\*\* active, openly disclosed, mutually loving romantic partners. The Sim-Jake/empathy-suppression crisis caused fear and concern but did not break or relabel the relationship; Art remained present. Art is part of the private disclosure group with Mira, Jake and Eve for Phill's Bloodline/Transcendence material and agreed not to share it outside the group. By Floor 95 Art is in the high-340s/peak-C range, with exact level tracks intentionally unestablished.
+
+\---
+
+\#\# Phill & Jake Thayne
+
+\*\*Current live status — SYNC-20261002-003 repair:\*\* one of the deepest and most stable relationships in the archive: explicitly best-friend/brother-like love, non-romantic, with serious friendly-rival and teaching dimensions. The Sim-Jake fight became a severe stress-test but did not break the relationship. Jake is part of Phill's confidential Bloodline/Transcendence disclosure group. Before the long teaching arc, Jake built a functional mana bow/arrow manually without System skill guidance and recognized that solving his own failures mattered because otherwise he would merely receive Phill's answer. Across roughly 7.5 years on Floors 81–94, Phill taught Jake to interrogate the conceptual simplifications supplied by his Bloodline/instinct. Jake has not yet produced a Transcendent skill by Floor 95, but has made reproducible progress separating System abstraction, Bloodline instinct and personal understanding. Their explicit twenty-floor teaching agreement guarantees no payoff and preserves Jake's agency: if Phill starts teaching Jake to become Phill rather than helping Jake find his own understanding, Jake will tell him to stop. Their shared frame is “teach me how you look at impossible things; I'll figure out what I see.”
+
+\*\*Status as of Ch. 44: one of the deepest, most stable friendships in the archive — "best friends," explicitly and repeatedly.\*\*
+
+Jake is introduced (Ch. 7\) as Artemis's boyfriend and B-grade hunter; Phill and Jake fight an extended, extremely close spar (Ch. 8\) that Phill wins narrowly, after which the two form a mutual "hunter's agreement" (Bloodline secrets stay secret unless disclosed; anything learned in an actual fight is fair game) and a genuine friendship begins.
+
+The friendship deepens through shared crafting (Phill eventually builds Jake's real bow, \[Hubris\], Sacred rarity, from two contested fangs — Ch. 27), shared secrets (Jake privately discloses his true Profession/Blessing to Phill under a confidentiality contract, Ch. 27), and an enormous amount of mutual, affectionate absurdity (the pink-hair/tattoo wager, "Flutter," the vivarium, the warranty-hat mystery — Ch. 37, 40b, 42a). The two also process real emotional material together: at Ch. 40b/41, Phill's newly-evolved \[Covenants of Living Connection\] involuntarily transmits emotional context to Jake, revealing that Phill has been quietly hurt by the party's repeated "safeguard" framing implying distrust of his judgment. Jake processes this with Phill directly the next morning (a hug, mutual "I trust you"/"love you too"), and the two remain each other's most reliable emotional anchor throughout the back half of the archive.
+
+Jake is also central to the Aeon Clok arc: his own long-standing Chosen/Patron relationship with Villy is explicitly discussed as informing (but not determining) Aeon's interest in Phill, and Jake is one of the sharpest, most protective voices in Phill's peer review (Ch. 44a) — questioning whether Phill is "accepting Aeon, or the man Aeon described himself as during a recruitment pitch."
+
+\*\*The new-canon chapters add the friendship's most serious stress-test.\*\* After a long full-toolkit spar (Ch. 52a–52b) that ends amicably on a handshake, Phill deliberately provokes Jake at Chapter 59, telling him privately and without an audience that he's grown "domesticated," has been losing on purpose by treating their fights as sparring, and stating flatly "I'm better than you" — a calculated insult wrapped inside "you're my best friend and I love you." Jake recognizes it for what it is and agrees to a genuinely unrestricted, medically-supervised, near-death-tier duel with no handicaps and no teaching restraint (Ch. 59–60). The fight (Arena 7-C) escalates through battlefield destruction and, for the first time ever used against a friend rather than a kill-intent target, sensory manipulation — Phill apologizes mid-fight before deploying it, and Jake, adapting at every stage, tells him afterward: "stop deciding what I can handle." Phill wins via a novel symmetric-perceptual-delay technique; Jake concedes plainly, "You win." The aftermath (Ch. 60–61b) is as important as the fight itself: a chief healer negotiates real pain-management terms, Villy delivers five genuine combat-doctrine lessons drawn from the match, and the fight's replay exposes Phill's apology-before-harm moment as the real turning point — Jake explicitly demands "no secret protected category" from Phill going forward, and Phill accepts that as the new, more honest baseline for how far he's allowed to go with Jake even in play. The two also jointly invent "The Badge," a roaming 1v1 combat title (Ch. 62), and Jake's backstory gains a genuinely new, serious wrinkle at Chapter 67: he unknowingly held an elf, Meira, under an inherited slave contract early in his time with Villy's Order, freed her once his brother Caleb caught the oversight, and she has since become Meira Dawnleaf — Jake invites her into Vex-chat at Phill's suggestion.
+
+\*\*Ch. 68–72 update.\*\* Revisiting the Vex/Coalition footage for Meira, Jake reflects seriously that years of playful, low-stakes losses to Phill and Vex made losing to Phill feel inconsequential (Ch. 69). Phill's "Jake was being a little bitch" and "we love you too buddy" get "Love you idiots too" in return. When Vex nuzzles him mid-"fox envy," he pets him anyway: "He's my best friend" (Ch. 71). During Meira's ear trial, Phill checks on him privately ("you okay buddy?") and says the reaction wasn't his goal and he'll stop if enjoyment becomes "consensually compromising." Jake answers that he's okay precisely because Meira is directing everything and Phill stopped when she said pause, and that he'll speak up if that changes. He accepts an instructional breakdown for Artemis on strict terms, and the two end the record reflecting that within centuries they'll be "culturally incomprehensible old men" ("You more than me") (Ch. 72). The friendship is as stable and teasing as ever, and the post-duel reset holds.
+
+There is no romantic dimension to this relationship; it remains consistently and explicitly platonic "brotherhood" even at its most adversarial, reinforced by both characters' own language (titles like \[Long-Suffering Companion\], "BFFs" tattoos, "Primary Cranial Affection Implementor," etc.).
+
+\---
+
+\#\# Phill & Vilastramoz "Villy" / Phill & Billy
+
+\*\*Status as of Ch. 44: Villy — a real, mutually respectful rivalry-turned-friendship between near-equals. Billy — a close, easy friendship with a distinct independent person.\*\*
+
+\*\*Villy\*\* (the true Malefic Viper, Jake's Primordial patron) is invited to Phill's home by Artemis (Ch. 9a) and is immediately charmed by Leonard. Phill and Villy fight an extended, genuinely dangerous spar (Ch. 10a–10b) under elaborate side-wagers; Phill wins via a last-second reversal after severing Villy's C-grade incarnation's live connection to the true Vilastramoz — an unprecedented act that neither side fully anticipated the consequences of. The fight ends in real mutual respect ("Good fight, Phill... you hunted me"), and the two agree to an unrestricted rematch that is never actually scheduled on-page. Villy later crafts Phill a Path-item hat with a sealed Desolation charge, explicitly relinquishing his own maker authority over its future — a significant trust gesture. By Ch. 44, Villy is summoned as an independent witness during the Aeon Clok negotiation and gives Phill genuinely useful, unbiased testimony; he also states he would bless Phill himself if asked directly but refuses to turn the moment into a competitive "auction between Primordials" with Aeon.
+
+\*\*Billy\*\* is the severed C-grade incarnation of Villy that fought Phill throughout the Ch. 10 duel — permanently cut off from the true Vilastramoz's live connection by Phill's Desolation, and nicknamed "Billy" by Phill afterward (a name that sticks permanently, adopted by the whole party). Billy is not a copy of Villy; he diverges in perspective and values almost immediately (keeps his human eyes as a deliberate marker of his own post-severance identity, chooses snake over fox in the Coalition, "there are enough foxes"). Phill treats him as a full equal from the moment of the party's first formal invitation, and Billy becomes one of the party's most consistently dry, useful voices — including, notably, delivering one of the sharpest and coldest objections in the entire Aeon Clok peer review (Ch. 44a): the flat observation that in any real conflict between a Primordial and Phill, "you are decorative."
+
+The reconnection question between Villy and Billy (informational tether vs. restored incarnation-anchor vs. full reintegration) is explicitly deferred by both parties early on (Ch. 10b) and \*\*never resolved on-page\*\* — a genuinely open thread through the end of the archive.
+
+\*\*Ch. 68–72 update:\*\* Phill tells Villy that stealing his fangs showed "sufficient emotional sincerity," and Villy agrees ("He put effort into it"). Billy keeps up the "teeth"/"fangs" pedantry (Ch. 69). Villy's comic "abridged" recap for Meira (Ch. 70\) says Phill "stole my fangs" (Billy: "Two"), which went into Hubris "alongside a fang from Billy." That account does not match the earlier chapters, which log the fangs as taken from the incarnation that became Billy, and it is \*\*not\*\* treated here as a correction to canon (see \`ooc\_ledger.md\`). Villy/Billy reconnection is not touched.
+
+\---
+
+\#\# Phill & Morenaga (independent Minaga)
+
+\*\*Status as of Ch. 44: settled friendship, chaotic-but-genuine — full party member.\*\*
+
+Phill first proposes severing a Minaga clone from the collective All-God Legion mind as a hypothetical (Ch. 12), and with consent successfully performs the severance (Ch. 12–13), earning the System achievement \[One Mind Is Not the Whole\]. The newly independent Minaga (informally "Morenaga") accepts Phill's invitation to join the party as a full, equal member — not a pet or experiment — and the two develop an easy, joking rapport (the "10% book deal" for Morenaga's foreword, Ch. 13; Morenaga's role as the party's semi-official documentarian and, later, informal profession-mentor for Blue). There is no romantic dimension; the relationship is straightforward found-family camaraderie, and Morenaga is present and vocal (often comic-relief, occasionally genuinely sharp) throughout the Aeon Clok peer review.
+
+\---
+
+\#\# Phill & the Wyrmgod
+
+\*\*Status as of Ch. 44: respectful, semi-formal ally relationship — steward-to-guest rather than close friendship.\*\*
+
+The Wyrmgod, ruler of Nevermore's domain, negotiates several key exceptions for the party early on (Billy's eligibility, Jake's restricted re-entry, the fangs' conditional admission — Ch. 11\) and later serves as a technical editor for Phill's in-dungeon manuscript. He later joins the Coalition of Independent Foxes himself (self-authorizing his own relocation, since he outranks Minaga and owns Nevermore outright), revealing a large draconic/wyrm-featured fox form. The relationship is consistently cordial, a little wry, and never intimate — more mutual institutional respect than personal friendship, though clearly warm by the archive's end.
+
+\---
+
+\#\# Phill & Nevermore ("Eve") — the major mutual attraction, now disclosed to Phill directly, still unresolved in shape
+
+\*\*Current live status — SYNC-20261002-003 repair:\*\* the mutual attraction/confession remains unresolved in relationship shape; Sim-Jake crisis care deepened trust but did not decide it. Eve is part of Phill's confidential Bloodline/Transcendence disclosure group. Phill explicitly identifies \[Desolation of Connection\] as his most treasured skill partly because he hopes to use its philosophy to give Eve genuine choice. Eve's independence goal is \*\*not\*\* blanket disconnection from Nevermore: she loves parts of Nevermore and may choose to retain many connections indefinitely. Success means she can genuinely say \*\*no\*\*, so that any later \*\*yes/stay\*\* is chosen rather than architecturally compulsory.
+
+\*\*Status as of Ch. 67: Eve has now told Phill directly that she has feelings for him (Ch. 63); Phill's answer (Ch. 66b) is that he needs time before considering how their relationship will change, "if at all" — a deferral, neither acceptance nor rejection. The disclosure problem that defined this thread through Ch. 44 is resolved; what the relationship ultimately becomes is not.\*\*
+
+Eve is Nevermore itself — vast, distributed, "in significant respects, the dungeon" — first met in human-ish form at Ch. 30c. The attraction begins one-sided and, notably, self-surprising to Eve: after Phill privately messages her "you're the best" during a butterfly-combat event (Ch. 32, seg 100), she runs diagnostics ruling out corruption, Path-interaction, or manipulation, and concludes the resulting warmth is genuinely, spontaneously her own — her first personal experience of attraction despite having modeled the phenomenon countless times from the outside.
+
+The attraction escalates steadily and mostly privately across Ch. 33–36: she manifests a chosen humanoid avatar inside Phill's soul-space; Blue is the only party member who notices and deliberately withholds it from Phill (teasing Eve instead, encouraging direct honesty); Eve develops a marked preference for Phill's fox form "Vex"; extensive petting/holding exchanges occur as Vex, with Phill explicitly reciprocating warmth and stating he finds her attractive — all before any formal declaration. A Nevermore-enhanced False Hydra (Ch. 36\) fabricates an entire false weeks-long Phill/Eve relationship (fake mutual "I love you," a fake Mira conversation); Blue and Vex debunk it as synthetic, and the canon confirmed by the debunking is important: \*\*no actual relationship ever existed before that point — only real mutual attraction and, after the Hydra, real shared grief\*\* over the fabricated history that had to be un-lived.
+
+The relationship's clearest disclosure moment is Ch. 36 (seg 115): Eve requests and is granted a private, soundproofed room and tells \*\*Mira\*\* directly, "I want Phill" — explicitly not seeking permission, not asking for secrecy. Mira's response is a deliberate non-answer (not yes, not no); she isn't angry at Eve for having feelings, and tells her plainly to have the conversation with Phill directly.
+
+\*\*As of the final chapter of the original archive (44c), that conversation had still never happened.\*\* Eve remained fully in love with Phill (confirmed explicitly and privately in Ch. 42a and again in the closing lines of Ch. 44c), continued to conceal it from him, and Phill — despite substantial circumstantial reciprocation of warmth and physical affection as Vex — had never been told in plain terms that this was romantic and exclusive rather than administrative fondness. Eve became deeply integrated into Phill's daily life in \*non\*-romantic capacities (co-designs Blue's independence device and the Vex governance charter, joins the Vex Council, attends full party dinners) and was present throughout the Aeon Clok negotiation, where she disclosed her own bias ("I like Aeon. Not enough to trust him on your behalf. And I am not impartial about you") without disclosing the underlying reason. This was flagged explicitly in the archive's own closing lines as deliberately unresolved, not an oversight.
+
+\*\*The new-canon chapters resolve the disclosure problem, though not the relationship itself.\*\* Watching Phill's romantic arc with Art unfold ahead of her own (Ch. 53a–53b) visibly destabilizes Eve; she admits to Mira that she let "thinking become hiding" about her own feelings. The confession finally happens at Chapter 63 ("Sample Size Four"): during a running joke about Phill's "liberation statistics," the group accidentally names the pattern the joke was describing all along, and Phill asks Eve directly, "do you have feelings for me?" Eve answers plainly: yes, for a while; she was hiding it under "caution"; she is attracted to him and has imagined a relationship with him; but she explicitly does \*not\* want her emancipation entangled with the confession, and does not want helping her to create any obligation. Phill does not faint this time. Eve is invited to, and physically attends, the sleepover that follows in her avatar form for the first time as a social equal rather than an administrator; Phill hugs her and tells her plainly, "I've got you. I'm not judging you... I don't have an answer for you right now... it doesn't change that you're my friend." She stays held for an extended period — read by the room as possibly the first time she's let herself stop "managing herself."
+
+At Chapter 66b, once the sleepover's other major thread (a set of sealed precognition experiments — see "Phill & Aeon Clok," below) resolves, Phill makes Eve his actual answer: he needs time, given how recent and still-settling his relationship with Art is. This is explicitly \*\*not\*\* framed by Phill, Eve, or anyone present as a rejection — Eve accepts it without pressure, reaffirms that her emancipation was never conditional on romance, and states she'd still want to be free and still be his friend even if the eventual answer turns out to be no. Mira is present throughout, discloses her own honest (non-catastrophic) jealousy ("I don't feel replaced"), and is fully supportive of the boundary Phill sets. The group falls asleep in a shared cuddle pile afterward — the first time Eve has been folded into ordinary physical group intimacy rather than remaining an observer. \*\*As of Chapter 67 (the current end of the archive), the ultimate shape of Phill & Eve's relationship remains genuinely open\*\* — disclosed, mutually acknowledged, explicitly not closed off, but not yet decided in either direction.
+
+\*\*Ch. 68–72 update: still formally unanswered, with no verbal progress, but physical closeness has clearly grown.\*\* Eve is found napping in her avatar on Phill's lap the morning after the sleepover. Phill wakes her to authorize Meira's guest visit, then runs his fingers through her hair and says "good girl." She goes very still, visibly flustered and blushing, then deliberately settles back and allows it: "You may continue with the hair... Do not document the rest" (Ch. 69). It is brief and non-sexual, and it is the most physically affectionate Phill/Eve moment so far. When Phill becomes Vex he asks her to relocate, recommending Mira's lap; Mira pulls her in (Ch. 70). Phill's "need some time" answer still stands. \*\*The relationship's ultimate shape remains open as of Chapter 72.\*\*
+
+\---
+
+\#\# Phill & Aeon Clok
+
+\*\*Status as of Ch. 44: newly formalized, deliberately shallow-in-history — Phill is now Aeon's Chosen as of the final chapter.\*\*
+
+Aeon Clok, the Primordial of Time ("the Watchmaker"), first notices Phill secondhand (Ch. 38\) after Phill creates a Divine-rarity skill at C-grade, and spends several floors remotely observing him before introducing himself incognito at a dinner table (Ch. 38). Their early relationship is built on an extended Ship-of-Theseus-style philosophical conversation about identity and continuity (using "Derek" the recurring mana chair as the throughline) — a genuine intellectual rapport rather than an immediate patron/subject dynamic.
+
+Aeon privately decides (Ch. 39, unknown to Phill at the time) that he wants Phill specifically as his Chosen, not merely a Blessing recipient — the deciding moment being watching Phill deliberately restrain himself from intervening in Blue's independence process. He does not approach with an actual offer until Ch. 43, and does so only after obtaining the Wyrmgod's explicit permission and committing to no divine pressure.
+
+The formal offer and its resolution (Ch. 43–44c) constitute the single longest, most thoroughly negotiated relationship-formation sequence in the archive: Phill sets three up-front conditions (Aeon must justify the risk; no answer without consulting friends; never subordination) which Aeon accepts outright; the full party conducts a deliberate "adversarial peer review" (Ch. 44a) raising every hard objection available (emotional validation vs. evidence, insufficient shared history, future-Phill's consent, power asymmetry, proxy-target risk to loved ones, Sylphie's simple "friends first"); Phill personally stress-tests Aeon with two maximal-cost hypotheticals about respecting his autonomy even to the point of letting him die (Ch. 44b), which Aeon passes without flinching; and Phill finally administers a deliberate, undisclosed test — a flat, seemingly final refusal — to see whether Aeon would argue, downgrade, or otherwise fail to respect a boundary that cost him everything he'd been working toward. Aeon passes cleanly, and Phill immediately reverses and accepts the real offer (Ch. 44c).
+
+The resulting bond — \[True Blessing of Aeon Clok (Blessing \- True)\], with title \[Holder of a Primordial's True Blessing\] and skill \[Shroud of the Primordial (Divine)\] — is explicitly negotiated as "not ownership, not hierarchy": Aeon commits to never overriding Phill's genuine choices even at maximal cost to himself, promises no worship or mandatory service, and explicitly states he would expect Phill to choose loved ones over him in any real conflict. Villy, summoned as an independent witness, corroborates that Aeon's motive is not primarily strategic (via the Jake/Villy connection) though he concedes it's a real, disclosed secondary factor. This was the final major relationship event of the original archive — new, deliberately shallow in shared history, but built on an unusually thorough and mutual foundation of tested trust.
+
+\*\*The new-canon chapters give the bond its first real lived history.\*\* Immediately after the Chosen ceremony (Ch. 45–49), Phill and Aeon spend an extended lunch break together: Phill experiments with (and pranks Aeon via) his new \[Shroud of the Primordial\], gives him the durable nickname "Clocky," and the two escalate into a genuinely playful, technically substantial prank war (temporal retaliation, reversed-time causality, force/consequence redirection) that the System formalizes into new mechanics (Directional Authority, Directional Severance) — treated by both as real bonding rather than mere comic relief. At Chapter 54, an offhand joke about "non-migratory chocolate" becomes a genuine engineering collaboration between Phill and Aeon on temporal-boundary theory, which Aeon keeps carefully bounded (no hidden loops, no stasis-as-punishment) even while clearly enjoying it. Aeon is present as a supportive, dryly amused observer through Phill's relationship developments with Art (Ch. 56–58), explicitly glad Phill "explored the relationship rather than pre-solving it," and joins (without really helping) Jake's joke "support" chat against Mira and Art's own.
+
+\*\*A major new, unresolved supernatural thread also opens inside this relationship\*\* (Ch. 65–66): Phill reveals to Aeon that he appears to be experiencing something like precognition or retrocausal foreknowledge — not ordinary memory, since the sequence of events changed once already after he first mentioned it aloud. Aeon, intrigued rather than dismissive, co-designs a rigorous experimental protocol with Phill and Billy (sealed written predictions, neutral custodianship, blind trials); multiple tests — including one in which Aeon himself is the randomly-selected combatant against a Mirror Boss — confirm the phenomenon as genuine and reproducible, while Aeon explicitly declines to name the mechanism prematurely (precognition, retrocausal information, or a continuity structure "adjusting around the observer" are all left open). Villy privately notes, watching all this, that if Phill's learning rate never bottlenecks he could become a genuine "menace" by godhood — not through malice, but through relentless, joyful, unresolvable curiosity — and Aeon, asked directly why he chose Phill as his Chosen, answers simply: "Potential." Phill and Aeon jointly refuse, on explicit ethical grounds, to test whether announcing a prediction \*compels\* the person it describes to fulfill it, and Phill separately promises Mira, Art, and Eve (Ch. 66b) that he will never use the ability to predict their own personal choices — a boundary everyone present treats as meaningful. As of Chapter 67, the mechanism behind Phill's apparent foreknowledge is the single largest open non-relationship mystery in the new-canon material, and the Aeon bond itself has moved from "brand new" to "still young, but genuinely lived-in."
+
+\---
+
+\#\# Mira & Artemis (the Godqueen)
+
+\*\*Status as of Ch. 44: settled, deep, long-standing best-friendship — the oldest female friendship in the cast.\*\*
+
+Established from Chapter 1 as pre-existing: Artemis is Mira's best friend and former teacher, predating the story's start. Mira is deliberately delaying her own C-grade evolution partly out of a desire not to have Artemis say she rushed it — an early, small but telling detail about how much Artemis's opinion matters to her. The friendship is a stable constant throughout the archive; Artemis is present for essentially all of Mira's major arcs (the Colosseum run, the reunion after the Artemis-image revelation) as a supportive, non-judgmental presence. No new developments to this specific pairing are recorded in the new-canon chapters beyond both women's shared presence in group scenes.
+
+\#\# Mira & Art
+
+\*\*Status as of Ch. 44 (as "Mira & Independent Artemis"): warm, uncomplicated — a second, separate friendship rather than a rivalry. Status as of Ch. 67: that friendship has deepened into something with its own private space and its own quiet, still-undefined affection, independent of and explicitly welcomed by Phill.\*\*
+
+Once the independent Artemis existed as her own person, Mira treated her as exactly that — a separate individual who happens to share an origin with her best friend, not a threat or a curiosity. The two were shown as easy companions in later Coalition-era chapters (co-founding fox-fort infrastructure, etc.) with no on-page friction of any kind, despite the independent Artemis's earlier romantic history with Phill.
+
+\*\*The new-canon chapters give this relationship real substance of its own.\*\* When Art tells Mira she's fallen in love with Phill (Ch. 53a), Mira's response becomes the foundation for the whole new relationship structure (see "Phill & Mira" and "Phill & Art," above) — this is as much a scene about Mira and Art's own trust in each other as it is about Phill. After Phill and Art become a couple, Mira and Art form their own private two-person Vex-chat group at Chapter 58 ("Not Phill," later renamed "MIRA Compliance Committee") specifically to coordinate and tease Phill together — a space that belongs to the two of them, not routed through him. By Chapter 67, this has grown into something quietly physical as well: the two wake up nose-to-nose with their hands unconsciously clasped together overnight; rather than treating it as accidental or embarrassing, they tease around it and then deliberately re-clasp hands while awake, as a private, gently affectionate gesture. \*\*This dimension of the relationship is genuinely ambiguous as of the current end of the archive\*\* — neither Mira nor Art labels it on-page, and Phill's reaction is unambiguous open approval ("you two being adorably sweet with each other") rather than management or threat-response, but the chapters do not resolve, and this document will not guess, whether it is romantic, a close-friendship expression of affection, or something the two of them haven't finished defining even to themselves.
+
+\*\*Ch. 68–72 update (still unlabeled):\*\* Mira's hidden hand is still holding Art's under the covers the next morning (Ch. 68). The two playfully compete over Vex, though it is Art and Meira who formally dispute "custody" and Vex who picks Mira (Ch. 71). In their private three-way chat with Phill, they act together as the agreed safeguards for Meira's trial, with criteria Mira sets and Art endorses. They then negotiate the terms of their own later "combo" tests as a pair ("Traitor." / "Curious." / "Those are not mutually exclusive.") (Ch. 72). The relationship is closer and still undefined.
+
+\#\# Mira & Eve
+
+\*\*Status as of Ch. 72 (new entry): warm and physically comfortable.\*\* Beyond the confession-era dynamics recorded under "Phill & Eve," when Phill asks Eve to leave his lap she settles beside Mira. After half a beat Mira pulls her the rest of the way in: "There. Relocated. Try not to look so scandalized about it" (Ch. 70). Eve stays settled against her through the fox and study scenes (Ch. 70–72). Neither of them frames it as more than that.
+
+\---
+
+\#\# Jake & Sylphie
+
+\*\*Status as of Ch. 44: close, established, deeply loving uncle/niece relationship — introduced late but long-foreshadowed.\*\*
+
+Sylphie, Jake's niece, is mentioned as early as Ch. 11 (seg 047\) but not met on-page until Ch. 42b (seg 139\) — one of the longest-running "planted and paid off" threads in the archive. Their bond, formalized years earlier by the Primordial Stormild, is depicted as old, load-bearing, and instinctive: Jake understands her vocalizations fully through long\*\*Current live status:\*\* secure long-term romantic partners. The Thursday outfit-distraction trial is complete; Jake won both fight and distraction contest. Artemis now directly owes Jake one still-uncalled bounded personal favour from the wager, and their relationship remains unchanged in kind.  
+scenes together (the green-hair color-changing gag, her joy at seeing herself tattooed on his chest, her "best hat" verdict on Flutter) are consistently the warmest, least complicated relationship beats in the back third of the archive.
+
+\#\# Jake & Artemis (the Godqueen)
+
+\*\*Status as of Ch. 44: an established, ongoing romantic relationship — stable throughout, referenced rather than dramatized in most chapters. Status as of Ch. 67: unchanged in kind, with one new, more explicit dimension.\*\*
+
+Introduced as already dating from Ch. 7 onward. The relationship experiences one significant source of quiet tension — Artemis's discomfort watching her own Colosseum-image fall for Phill (a situation she recognizes as mirroring her own history of having fallen for Jake) — but this never destabilizes the actual Jake/Artemis relationship on-page. A recurring, unexplained low-bandwidth emotional "connection" between Jake and Artemis surfaces in the later chapters (his bond "trembles" in response to her reactions even when she's off-page) — flagged repeatedly in the source material as a minor open thread whose mechanism is never explained. The new-canon chapters add a franker, more overtly-acknowledged layer of attraction: Artemis becomes visibly and audibly aroused watching Jake spar with Phill (Ch. 52a), which Phill deliberately (and successfully) weaponizes as a tactical distraction against both of them; the relationship absorbs the teasing with good humor rather than embarrassment. Artemis is also warmly, immediately supportive of Phill and Art's new relationship once it's disclosed (Ch. 58). \*\*Ch. 68–72:\*\* "You're my girlfriend." / "Correct." / "There should be benefits." / "There are." / "Historical revisionism isn't one of them" (Ch. 68). She fondly recalls the Flutter/Fluttermis races and archery ("We were good." / "Yeah."). She gives Jake a sharp, loving diagnosis of his complacency: he had let "I have something worth coming home to" blur into "maybe I don't need to be quite as dangerous anymore" (Ch. 69). Jake privately accepts Phill's ear-study "instructional breakdown" for her ("Artemis is absolutely going to claim this is academically relevant. And I am absolutely going to let her") (Ch. 72). It has not been sent yet.
+
+\#\# Jake & Villy (the true Vilastramoz)
+
+\*\*Status as of Ch. 44: a Chosen/Patron bond of unusual depth — explicitly described as "unique," not a normal patron relationship.\*\*
+
+Established well before the story's start; the exact nature of what makes their bond "different from a normal Chosen-patron relationship" (per Phill's own observation, Ch. 9b) is deliberately left undisclosed for a long stretch before being confirmed (Ch. 27\) as Jake's true Profession/Blessing — a karmic, bodily, Record-deep bond neither can revoke. Villy is affectionately needling, protective, and "Heretic"-tolerant (Jake claims the Legacy without treating Villy's authority as the source of his right to it, a status Villy actively encourages rather than resents).
+
+\---
+
+\#\# Other notable relationships with real history
+
+\- \*\*Blue & Eve:\*\* Not romantic, but Blue is Eve's primary confidante on questions of intimacy, consent, and how to approach Phill honestly — consistently advising directness over inference.  
+\- \*\*Phill & Sylphie:\*\* A new, small, but immediately warm friendship bond (Ch. 42b), formed within minutes of meeting and immediately weaponized by both parties for jokes at Jake's expense. Continues in the new-canon chapters as Sylphie's self-appointed "hawk inspection" of Aeon Clok before Phill will accept his offer (Ch. 44a/45) and her delighted discovery of Vex's wagging tail.  
+\- \*\*Villy & Aeon Clok:\*\* Old friends, described as having known each other "for an extremely long time"; their easy rapport (mutual jabs, mutual respect) is a visible presence throughout the Ch. 43–44 Chosen-offer negotiation, and Villy's independent corroboration is treated by Phill as genuinely load-bearing evidence. In the new-canon chapters, Villy explicitly confirms he would seriously bless Phill himself if asked, refuses to turn this into a competing bid against Aeon, and later delivers an unusually sincere private assessment of Phill's long-term growth trajectory to Aeon (Ch. 65–66) — the two Primordials remain easy, low-drama co-observers of Phill's life rather than rivals.  
+\- \*\*Phill & Leonard/Bruce (pets):\*\* Not interpersonal relationships in the same sense, but treated with real continuity and affection throughout — Leonard even gets a symbolic "vote" in the Ch. 44c hat-prank motion.  
+\- \*\*Jake & Meira Dawnleaf (new, Ch. 67):\*\* Jake reveals a previously undisclosed piece of his own backstory — early in his time with Villy's Order, he was unknowingly assigned an elf slave, Meira, without his consent; he wrongly believed Order membership automatically nullified the contract, and only fixed it once his brother Caleb noticed and threatened to tell their mother. Meira is now Meira Dawnleaf, a High Elf, C-grade, and Duskleaf's Chosen and principal disciple. Jake invites her to Vex-chat at Phill's suggestion; she joins, shows dry wit and evident fondness for Jake, and is provisionally, mutually "approved" by Phill. Genuinely new as of the current end of the archive — her role going forward is undetermined. \*(Updated Ch. 68–72; see the full "Meira Dawnleaf" section below.)\* They have known each other for years, and their rapport is warm and mutually teasing. She arrives in person on a Nevermore guest pass (Ch. 70), almost bows to him out of old reflex and stops herself, and he is openly proud of her. She treats him as a "compromised" control and cheerfully peer-reviews his character development (Ch. 68–69). He is protective throughout her ear trial but explicitly proud that she now chooses, corrects and stops for herself rather than anticipating what others want, as she once did (Ch. 72).
+
+\---
+
+\#\# Meira Dawnleaf & the party (new, Ch. 67–72)
+
+\*\*Status as of Ch. 72: an in-person guest (Nevermore Temporary Guest Access, visitor-controlled departure, open-ended stay), warmly and quickly integrated, and mid-way through the ear study.\*\*
+
+\- \*\*Phill & Meira:\*\* They first met over Vex-chat (Ch. 67). Phill answers her questions about the study and sets out a formal written consent protocol: he applies the stimulus, a substitute is allowed as a logged protocol deviation, she may request changes or withdraw at any time, results are destroyed on request, a reason is optional, and she gets her own data and anonymized data from others. She consents on her own terms: blinding (not being told what response is expected), plus the full findings and "the entire explanation" afterward (Ch. 68). He arranges her guest pass through Eve (Ch. 69\) and greets her in person with "Nice to Vex you in person" ("Nice to Vex you too, Phill") (Ch. 70). As Vex he wins her over completely (adorable, fluffy and cuddly verified; innocent rejected) (Ch. 70–71). He then runs her ear trial with her directing throughout. When one sequence produces an unexpected threshold response, \*\*she calls the pause herself\*\* and chooses a break, intending to finish. Phill says the reaction wasn't his goal and sets safeguards (Ch. 72; recorded factually and non-explicitly). The relationship is study participant and applicator, plus a new, warm friendship; nothing romantic is indicated.  
+\- \*\*Meira & Mira / Art:\*\* Mira briefs her on the study carefully and without priming her (Ch. 71). Art tells her directly, "I was a Colosseum image... Now I'm Art" (Ch. 70). Meira and Art trade a mock "custody" dispute over Vex that Mira wins by default (Ch. 71). Mira and Art are the agreed safeguards who may halt her trial. This was arranged in a private chat with Phill, and Meira is not shown being told about it (Ch. 72).  
+\- \*\*Meira & Artemis:\*\* Already acquainted; Meira greets her with a familiar smile on arrival (Ch. 70).  
+\- \*\*Meira & Eve:\*\* Eve issues her the guest pass (Ch. 69\) and acts as the study's methodological voice, preserving her blinding (Ch. 71–72).  
+\- \*\*Meira & Villy / Billy:\*\* Villy is openly delighted with her ("I fucking love her"; "Oh, I like her") and gives her the comic "abridged" history (Ch. 68–70). Billy wins her immediate methodological respect (Ch. 68).  
+\- \*\*Meira & Duskleaf (patron, off-page):\*\* Mentioned only. Jake doubts, from his own bond with Villy, that a True Blessing automatically broadcasts a Chosen's senses to the patron (Ch. 72).
+
+\---
+
+\#\# Explicitly flagged unresolved tensions
+
+\*(Items below carried forward from the Ch. 44 close of the original archive; their status is updated where the new-canon chapters (45–67) changed it. New items opened by the new-canon material are listed after.)\*
+
+1\. \*\*Eve's feelings for Phill — UPDATED, no longer undisclosed.\*\* As of Ch. 44 this was genuine, escalated, and disclosed to Mira but never to Phill directly — the single largest open thread in the archive at that point. Eve tells Phill directly at Chapter 63; he answers at Chapter 66b that he needs time before considering whether their relationship changes "if at all" — a deferral, neither acceptance nor rejection. \*\*The disclosure problem is resolved. The relationship's ultimate shape is not\*\* — it remains open as of Chapter 72, the current end of the archive (no verbal progress in Ch. 68–72; physical closeness grew at Ch. 69).  
+2\. \*\*The two Artemises' naming collision — RESOLVED at Ch. 57.\*\* Formerly acknowledged as a real practical problem in dialogue and never resolved through Ch. 44\. Young Artemis chooses the name "Art" for herself, in dialogue with Phill, on her own initiative (Ch. 57\) — not imposed to solve the practical problem, though it does solve it as a side effect.  
+3\. \*\*Villy/Billy reconnection\*\* — three concrete options discussed and explicitly deferred (Ch. 10b); still never revisited on-page as of Chapter 72\.  
+4\. \*\*Blue's independent Class/Profession choice\*\* — tentatively pointed toward dungeon design; still not formalized as of Chapter 72, untouched in Ch. 68–72 (explicitly flagged as still pending a conversation with Morenaga in the Ch. 67 closing notes).  
+5\. \*\*Aeon Clok's Chosen bond — UPDATED.\*\* Brand new and explicitly "shallow in history" as of Ch. 44c; by Chapter 67 it has a real, lived-in stretch of shared history (pranks, a genuine engineering collaboration, the precognition experiments), but its long-term shape — what it means once the novelty settles — remains genuinely untested.  
+6\. \*\*Phill's apparent precognition/retrocausal-foreknowledge ability (new, Ch. 65–66).\*\* Confirmed genuine and reproducible via rigorous sealed-prediction testing with Aeon and Billy; the underlying mechanism is explicitly left unnamed by Aeon and unresolved as of Chapter 72 (only mentioned, not advanced, in Villy's Ch. 70 recap, whose "this morning" timing is loose phrasing: the discovery was the previous day). Phill has voluntarily promised Mira, Art, and Eve he will never use it to predict their own personal choices.  
+7\. \*\*Mira & Art's own private affection (new, Ch. 67)\*\* — the nose-to-nose waking, the unconsciously and then deliberately clasped hands. Neither woman labels it on-page; Phill's reaction is open approval rather than concern. Genuinely ambiguous as of the current end of the archive — see "Mira & Art," above. (Continued in Ch. 68–72, still unlabeled.)  
+8\. \*\*The planned Altmar Empire "bro-holiday" (new, Ch. 64b)\*\* — an elf-dominant, slavery-practicing empire; Phill, Jake, Aeon, and Billy have assembled a team and Aeon has set five conditions, but the trip itself has not yet been undertaken on-page.  
+9\. \*\*Meira Dawnleaf's role going forward (new, Ch. 67\) — UPDATED, advanced.\*\* As of Ch. 67 she had just joined Vex-chat. By Ch. 72 she is visiting in person on an open-ended guest pass, has been welcomed by everyone, and is mid-way through the ear study. Her longer-term role beyond the visit is still undetermined.  
+10\. \*\*Meira's paused ear trial (new, Ch. 72).\*\* She paused it herself and chose a break, intending to finish. Still owed: the rest of the trial, then her full record, the anonymized comparison data and "the entire explanation." Safeguards: Phill will stop if enjoyment becomes "consensually compromising," and Mira and Art may halt it on stated criteria. The record ends before it resumes.  
+11\. \*\*"Combo" tests with Mira and Art (new, Ch. 72).\*\* Both have consented, under their own rules, to a later test; not yet done.  
+12\. \*\*Instructional breakdown for Jake/Artemis (new, Ch. 72).\*\* Phill offered it and Jake accepted on strict terms; not yet sent.  
+13\. \*\*Meira meeting Flutter and seeing the vivarium (new, Ch. 68).\*\* Repeatedly requested, and medically possible since Ch. 70, but not yet done.
+
+\---
+
+\#\# Live Relationship Update — CP-20260929-001
+
+\#\#\# Phill & Art  
+\*\*Current status: active, openly disclosed romantic partners who now explicitly love each other.\*\* Phill told Art "I love you" only after deciding the feeling was real rather than saying it because the relationship seemed to expect it; Art reciprocated. This closes the earlier uncertainty over whether Phill would eventually reach the same emotional state Art had already disclosed.
+
+\#\#\# Phill, Mira & Art  
+Mira and Art both openly describe themselves as Phill's girlfriends, and the three-person relationship context remains consensual and non-replacement-based. Mira and Art are increasingly comfortable cooperating, teasing and functioning as peers around Phill; this does \*\*not\*\* resolve or relabel the still-independent Mira↔Art affection question beyond what they themselves have stated.
+
+\#\#\# Phill ↔ Mira / Art — dangerous-fight autonomy  
+The post-Jake-duel disagreement is emotionally reconciled. Mira's durable position is not "never take that risk" and not "I must be present": Phill should trust her enough to let her decide what she can handle once she has enough information. Possible choices include watching, leaving, or waiting outside. Art agrees. Phill apologized and acknowledged that he should have trusted them with that choice.
+
+\#\#\# Phill & Blue  
+Blue reaffirmed that being present in Phill's head is voluntary: she missed it and wants to be there, while explicitly distinguishing that from being trapped or needed.
+
+\#\#\# Current social state  
+The friends' Vex group is now named \*\*Coalition\*\*. Sylphie has speech-to-text Vex access and participates under her own agency  
+\---  
+\#\# Live Relationship Sync — SYNC-20260930-001
+
+\#\#\# Phill & Goddess Artemis  
+\*\*Current status: trusted friends with a newly tested date-swap context; no romantic relationship established.\*\* Their long-standing mutual respect/trusted-peer friendship remains intact. During the first experimental date swap, Phill designed a Floor-48 mutual hunt specifically around Artemis: both hunted an elusive Dharma Monkey and each other, with capture of the monkey or a killing/debilitating position on the other as separate win conditions. Both described the experience as excellent and valued the genuine uncertainty over who would become predator or prey.
+
+Phill won the hunter-vs-hunter condition by shaping the monkey's movement toward an Artemis catch opportunity, imposing a tiny sensory delay at her committed grab, then using the fresh predator↔prey relation from the missed grab as a path to emerge inside her guard and establish a knife-at-carotid position. Artemis conceded cleanly.
+
+\*\*Private unresolved development:\*\* immediately afterward, holding Phill's hand caused Artemis an unmistakable shudder. Neither person labels this attraction or romance. Artemis explicitly listed multiple possible causes and said she did not know which applied. Under the rules established before the date, they ended/paused the date and agreed to tell Jake, Mira and Art exactly what happened. At the current endpoint, the group has heard the hunt recap but \*\*not\*\* the shudder/private discussion.
+
+Both explicitly reaffirm:  
+\- friend first;  
+\- Artemis remains securely partnered with Jake;  
+\- Phill does not treat Jake as a romantic rival and did not arrange the date to prove himself "better";  
+\- their existing hunting/friendship and comfortable fox/wolf affection should continue regardless of what the reaction eventually means;  
+\- any future date is case-by-case and requires the group's honest processing and the participants' independent consent;  
+\- if actual feelings ever develop, they will say so rather than hide them.
+
+\#\#\# Jake & Goddess Artemis  
+Their secure long-term partnership remains intact. The date-swap experiment is not framed as a relationship test or competition. Artemis explicitly says Jake is someone she keeps choosing, and that outside reactions do not diminish that commitment. Jake has not yet been told about the private post-date shudder at the current endpoint.
+
+\#\#\# Jake & Mira / Jake & Art  
+The first experimental date with Jake, Mira and Art completed successfully. Jake tailored the date rather than treating Mira as an appendage to Art's new-bow excitement: a moving hunt-course gave Art meaningful new-bow use while a separate analytical layer suited Mira, followed by food. Mira and Art each independently report enjoying the date and being open to possible future dates with Jake case-by-case. No kiss, confession or unexpected intimacy occurred.
+
+This does \*\*not\*\* establish a romantic relationship between Jake and either woman, and one woman's consent never stands in for the other's.
+
+\#\#\# Phill, Mira & Art — consent architecture  
+The existing consensual, non-replacement relationship remains intact. A new explicit rule was added during the date-swap discussion: Mira and Art are independent partners, not a bundled unit. Either may accept or decline a date or other boundary separately.
+
+\#\#\# Date-swap framework  
+The first experiment establishes a standing \*\*permission to ask\*\*, not standing permission to act:  
+\- dates are case-by-case and individually consented;  
+\- no automatic rotation or expectation;  
+\- feelings developing in any direction trigger a pause and group conversation, without shame or treating the person as having done something wrong;  
+\- unexpected kissing/comparable physical intimacy ends that date and triggers group discussion before continuation.
+
+\#\#\# Phill & Jake  
+The prolonged hand-contact wager is fully closed. Phill had already won the paw/handholding portion; Jake later realized he had broken the remaining touch condition by crossing his arms during the "shoot me" sequence, resolving the residual lose-vs-draw state as a Jake loss. Their relationship remains brother-like/best-friend rivalry, not romantic.
+
+\#\#\# Phill & Aeon Clok  
+Aeon helped Phill perform a deliberately stupid temporal prank using an independent temporary duplicate of Phill. Aeon asked Phill not to emancipate the duplicate, and Phill honored that request. Phill's agreed price was to explain the still-unresolved prediction phenomenon. Phill explicitly preferred spending valuable knowledge on a friendly absurdity rather than maximizing transactional leverage over his patron, reinforcing the non-subordinate friendship dimension of the Chosen bond.
+
+\#\#\# Mira & Art  
+The date-swap discussion reinforces their independent agency: neither speaks for the other merely because both date Phill. Their own separately affectionate, still-unlabeled bond remains unresolved and is not changed by the date-swap trial.
+
+\#\#\# Phill & Art — bow gift knowledge boundary  
+Art knows Mira and Jake arranged and paid for her bespoke bow and has thanked them. She does \*\*not\*\* know Phill secretly reimbursed/matched the cost to the bowyer; Mira and Jake do not know either. The bowyer agreed to keep that private.
+
+\---  
+\#\# Live Relationship Sync — SYNC-20260930-001  
+\#\#\# Phill & Goddess Artemis  
+\*\*Current status: trusted friends with a newly tested date-swap context; no romantic relationship established.\*\* Their first experimental date was a Floor-48 mutual hunt against an elusive Dharma Monkey and each other. Both called it excellent and valued the uncertainty over who would end as predator or prey.
+
+Phill won the hunter-vs-hunter condition by shaping the monkey's movement toward an Artemis catch opportunity, using a tiny sensory delay at her committed grab, then using the fresh predator↔prey relation from the miss as a path to reach a decisive close-range winning position. Artemis conceded cleanly.
+
+\*\*Private unresolved development:\*\* immediately afterward, holding Phill's hand caused Artemis an unmistakable shudder. Neither labels this attraction or romance. Artemis explicitly said several causes remain possible and that she does not know which applies. Under the rules established before the date, they ended/paused it and agreed to tell Jake, Mira and Art exactly what happened. At the current endpoint, the group has heard the hunt recap but \*\*not\*\* the shudder/private discussion.
+
+Both explicitly reaffirm: friend first; Artemis remains securely partnered with Jake; Phill does not treat Jake as a romantic rival; existing hunting/friendship and comfortable fox/wolf affection should continue; future dates are case-by-case; actual feelings, if they ever develop, must be disclosed rather than hidden.
+
+\#\#\# Jake & Goddess Artemis  
+Their secure long-term partnership remains intact. The date-swap is not framed as a relationship test or competition. Artemis says Jake is someone she keeps choosing. Jake has not yet been told about the private post-date shudder.
+
+\#\#\# Jake & Mira / Jake & Art  
+The first experimental date completed successfully: a tailored moving hunt-course plus food, with meaningful new-bow use for Art and a separate analytical layer for Mira. Mira and Art each independently report enjoying it and being open to possible future dates with Jake case-by-case. No kiss, confession or unexpected intimacy occurred. This does not establish a romantic relationship between Jake and either woman.
+
+\#\#\# Phill, Mira & Art — consent architecture  
+Mira and Art are explicitly independent partners, never a bundled unit. Either may accept or decline a date/boundary separately.
+
+\#\#\# Date-swap framework  
+The experiment establishes a standing \*\*permission to ask\*\*, not standing permission to act: dates are individually consented and case-by-case; no automatic rotation; developing feelings pause the arrangement for honest group discussion; unexpected kissing/comparable physical intimacy ends that date and triggers discussion before continuation.
+
+\#\#\# Phill & Jake  
+The prolonged contact wager is fully closed. Phill had already won the original paw/handholding portion; Jake later realized he had broken the remaining touch condition by crossing his arms during the "shoot me" sequence, resolving the residual lose-vs-draw state as a Jake loss. Their relationship remains brother-like/best-friend rivalry, not romantic.
+
+\#\#\# Phill & Aeon Clok  
+Aeon helped Phill perform a deliberately stupid temporal prank using an independent temporary duplicate of Phill. Aeon asked Phill not to emancipate it; Phill honored the request. Phill's agreed price was to explain the still-unresolved prediction phenomenon. Phill explicitly preferred spending valuable knowledge on a friendly absurdity rather than maximizing transactional leverage over his patron.
+
+\#\#\# Mira & Art  
+The date-swap discussion reinforces their independent agency: neither speaks for the other merely because both date Phill. Their own separately affectionate, still-unlabeled bond is unchanged.
+
+\#\#\# Phill & Art — bow gift knowledge boundary  
+Art knows Mira and Jake arranged and paid for her bespoke bow and has thanked them. She does \*\*not\*\* know Phill secretly matched/reimbursed the cost to the bowyer; Mira and Jake do not know either. The bowyer agreed to keep that private.  
+.
+
+\---
+
+\#\# Live Relationship Sync — SYNC-20261001-001
+
+\#\#\# Phill & Mira  
+\*\*Current status: secure long-term romantic partners, mutually choosing the relationship without requiring perfection or sameness.\*\*  
+\- Phill checked directly whether his private nickname/dynamic with Art makes Mira feel loved less. Mira said no: new things can make her a little jealous, but jealousy is not the same as believing she is loved less.  
+\- Mira describes herself simply as "your Mira." Phill calls her his beloved Mira. Both reaffirmed that they should keep choosing each other because they want to, and tell the other if that changes.  
+\- They now share explicit interest in consensual roleplay. One mutually appealing fantasy premise places Phill as a newly initiated hunter eager to please and Mira as an experienced elf instructor who has become too fond of one student. Mira wants collaborative improvisation and her own agency, not a rigid script. This is play/fantasy, not historical backstory or standing consent.
+
+\#\#\# Phill & Art  
+\*\*Current status: active romantic partners in mutual love.\*\*  
+\- Art and Phill have openly acknowledged interest in possibly taking a further physical step someday. Art's "yes, interested" is not immediate consent; she wants a prior discussion of wants, no's, Mira's proximity and the aftermath.  
+\- Their private affectionate dynamic includes Phill calling Art variants of "my ... little elf" and Art calling Phill "Sir." Art has explicitly allowed this dynamic to be visible to Mira while still wanting it to feel privately theirs; wider-group use is not established.  
+\- Art has a specific consensual preference for sucking Phill's offered fingers in a quiet affectionate context. Do not generalize this into broader consent.
+
+\#\#\# Mira & Art  
+\*\*Current status: mutual attraction and growing affection being deliberately explored; not currently labeled girlfriends to each other and not yet mutual love.\*\*  
+\- Mira and Art deliberately kissed, both liked it, and continued because they wanted to.  
+\- Each independently says she would want the other close even apart from Phill.  
+\- Mira is not ready to say she loves Art. Art is not ready to say she loves Mira, though she thinks she could get there.  
+\- Their own agreed description is: \*\*"Not love. Not nothing. Something ours. That we're choosing to explore."\*\*  
+\- No deadline or required destination exists.  
+\- Phill may be happy about or attracted to their kissing, but Mira and Art's connection is not a performance for him and he may not push its pace.
+
+\#\#\# Phill, Mira & Art  
+\- Shared principle: if they are happy together, they stay together; if that changes, they talk.  
+\- There is no required end-state and no expectation that changes be hidden merely to preserve the existing shape.  
+\- Mira wants honest inclusion before Phill/Art take a further physical step, but does not claim veto power over Art. Art does not carry Mira's emotions for her. The same honesty expectation applies if Mira/Art's relationship changes.
+
+\#\#\# Phill & Jake  
+\*\*Current status: explicitly brother-like/best-friend love, with no romantic relationship established.\*\*  
+\- Phill and Jake completed an intentionally platonic "Adversarial Appreciation Hunt" date focused on demonstrating how well each knows and trusts the other.  
+\- They both explicitly affirmed brother-like love. Phill judged Jake's half best because "I felt loved"; Jake judged Phill's half better tailored to him.  
+\- A second platonic date is wanted in principle but unscheduled.  
+\- Phill taught Jake to lead in partner dancing. That skill is currently secret from Artemis, Mira and Art pending Jake's intended surprise for Artemis.  
+\- Jake's hypothetical description of a man he could theoretically find appealing remains hypothetical; no specific attraction/person is established.
+
+\#\#\# Phill & Goddess Artemis  
+\*\*Current status: trusted friends/hunting peers; no romantic relationship established.\*\*  
+\- Artemis's post-date shudder/uncertainty has now been disclosed to Jake, Mira and Art. The reaction still has no assigned romantic meaning.  
+\- Phill reiterates that Jake is his friend, not his rival, and that no future Artemis date is worth sacrificing the Phill/Jake friendship.  
+\- Future Phill/Artemis dates remain case-by-case only after honest discussion and consent.
+
+\#\#\# Jake & Goddess Artemis  
+\*\*Current status: secure long-term partners.\*\*  
+\- Jake knows about Artemis's unexplained post-date reaction with Phill and did not treat it as competition. He explicitly asked not to be protected from discomfort and wants honesty if anything changes.  
+\- The Thursday outfit/distraction trial remains scheduled under mutually agreed combat/wardrobe rules.  
+\- Jake does not know Artemis's hidden tattoo count/placements or the temporary Phill↔Artemis tattoo-redirection maneuver.
+
+\#\#\# Knowledge boundaries  
+\- Secret from Artemis, Mira and Art: Jake now knows how to lead partner dancing and intends to surprise Artemis later.  
+\- Secret from Jake, Mira, Art and Villy: Phill and Artemis used consensual Directional Authority to temporarily redirect Artemis's hidden Phill-created tattoos to Phill during Jake's yes/no questioning, then returned them exactly.  
+\- Wider-group knowledge of Phill/Art's "little elf" / "Sir" dynamic is not established; Mira knows and accepts it
+
+\#\# Live Relationship Sync — SYNC-20261001-002
+
+\#\#\# Phill & Mira  
+\- Their secure romantic relationship is unchanged. Their private instructor/new-hunter roleplay interest was explored further: Mira wants Phill attentive, thoughtful and willing to question her when appropriate rather than blindly obedient. The appeal is earned praise, competence and slowly deteriorating professional distance.  
+\- Details of this roleplay remain known only to Phill, Mira and Art.
+
+\#\#\# Phill & Art  
+\- Their secure romantic relationship is unchanged.  
+\- Art likes a role-reversed experienced-huntress/trainee premise in which Phill follows her lead because he trusts her judgment while retaining his own. In that private chosen context Phill may call her \*\*"Ma'am."\*\*  
+\- \*\*"Ma'am"\*\* is reserved for Phill. \*\*"Master"\*\* is not established.  
+\- Phill/Art's "Sir" and little-elf terms remain private to Phill, Art and Mira.
+
+\#\#\# Mira & Art  
+\- Their current status remains: \*\*"Not love. Not nothing. Something ours. That we're choosing to explore."\*\* No girlfriend label or mutual love declaration is added.  
+\- Mira privately calls Art \*\*Trouble\*\*; Art privately calls Mira \*\*Thorn\*\*. These names belong to the two of them, are private by preference, and Phill is explicitly excluded from using them.  
+\- They briefly kissed again by mutual choice while getting out of bed. This reinforces mutual attraction without changing the relationship label.
+
+\#\#\# Phill & Jake  
+\- Their bond remains explicitly brother-like and non-romantic.  
+\- The date was publicly misread by bystanders as a romantic gay date, unanimously enough to become a running joke. Jake's defensive explanations and his open statement that he loved Phill only made the audience less convinced; neither man treats this as evidence of romance.  
+\- Both explicitly said they enjoyed the date.  
+\- The dancing/leading lesson remains a strict Phill+Jake secret intended as a future surprise for Goddess Artemis.
+
+\#\#\# Jake & Goddess Artemis  
+\- Their secure long-term relationship is unchanged.  
+\- A later group discussion playfully explored a hypothetical strict-teacher/schoolboy dynamic. Jake engaged with the premise and Artemis answered within her normal teaching style, but no roleplay scene, standing consent or schedule exists.  
+\- Artemis still does not know Jake learned partner-dance leading from Phill.
+
+\#\#\# Jake & Villy  
+\- Villy noticed Jake repeatedly begin and abort "I swear to Villy" invocations during the Phill/Jake date. He did not gain the private circumstances from those aborted attempts alone.
+
+\#\#\# Jake & Meira  
+\- Meira knows Flutter is Jake and regards Flutter as "an icon," but has not yet met/seen Jake in the transformed Flutter form. That encounter remains pending if they choose to arrange it.
+
+\#\#\# Phill / Mira / Art knowledge boundary  
+\- \*\*Authoritative correction:\*\* Jake does not know the private nickname or roleplay details among Phill, Mira and Art. Only those three know them unless a later disclosure occurs.
+
+\---  
+\#\# Live Relationship Sync — SYNC-20261001-004
+
+\#\#\# Phill & Artemis  
+\- They now share an active \*\*non-divine Chooser↔Chosen Covenant\*\*: Phill is chooser; Artemis is \*\*\[Chosen by Phill\]\*\*.  
+\- The relationship is explicitly non-divine and non-proprietary: no Blessing, patronage, ownership, hierarchy, inherent authority, automatic permissions, partner-derived rights or ability transfer.  
+\- Either may revoke immediately. The active “knock” communication and destination-request functions require recipient choice and create no passive monitoring/tracking or standing invitation.  
+\- Public wording such as “my chosen” is permitted, but an explicit question about divine status must be answered accurately: this is not a divine Chosen/Blessing relationship.  
+\- Artemis's ordinary romantic relationship with Jake is unaffected.  
+\- Artemis explicitly trusts Phill to respect consent; her preference for precise rules in boundary-pushing activities is about clarity/structure, not fear that Phill will ignore her boundaries.  
+\- Phill is happy with the relationship as-is and is not currently requesting a divine Blessing. Artemis has made no divine offer.
+
+\#\#\# Jake & Artemis  
+\- Their secure long-term romantic relationship is unchanged.  
+\- The Thursday outfit-distraction trial is complete. Jake won the fight by roughly 0.2 seconds and won the distraction contest; Artemis's decisive distraction was tracking the kicked Hubris.  
+\- Artemis asked Jake to keep the formal combat suit on for a while and expressed interest in seeing the Heretic look outside combat. These are preferences, not scheduled scenes or standing consent.  
+\- Jake learned during the trial that Artemis had additional Phill-created tattoos beyond the public collarbone Flutter; he did not know that beforehand.
+
+\#\#\# Phill & Jake  
+\- Jake-specific wardrobe-interference rules do not propagate to anyone else. Jake has not consented to Schedule J Option 17, any “replacement Jake” status, being Phill's chosen, or a reversed Jake→Villy Chooser/Chosen Covenant.  
+\- The existing brother-like/aggressively platonic relationship is unchanged.
+
+\#\#\# Phill & Mira / Phill & Art  
+\- Phill did not offer either romantic partner the public/System “Chosen by Phill” title because he is uncomfortable applying a directional public title to those romantic relationships.  
+\- Mira and Art understood and were not hurt; both prefer the existing j\#\# Live Relationship Sync — SYNC-20261002-001  
+\#\#\# Phill & Artemis  
+\- The non-divine Chooser↔Chosen Covenant remains unchanged in classification and consent limits.  
+\- Artemis chose to keep the collarbone Flutter and mobile Flutter. Phill transferred the active ownership/intent authority of both to Artemis, preserving Phill as historical creator while removing his retained maker-authority path over the originals. The other temporary trial Flutters were removed.  
+\- Artemis has begun learning Phill's intent-tattoo craft. Phill offered consultation through their consent-gated Covenant message channel if she wants it; Artemis intends to practice modification/unravelling before attempting full creation.  
+\- During the lesson Phill became visibly distressed about the harm he could cause if he ever decided consent did not matter. Artemis explicitly reaffirmed that she trusts \*\*Phill\*\*, not merely rules or technical inability, and grounded that trust in his repeated choices toward reversibility, surrendered authority and autonomy. This is a meaningful advance in Phill's older consent/distrust wound but does not explicitly close it.  
+\- Phill gifted Artemis an animated intent-art forest scene depicting Artemis and Jake hunting together. Artemis accepted and intends to keep it. This is friendship/craft significance only; \*\*no Phill/Artemis romance change\*\* is established.
+
+\#\#\# Jake & Artemis  
+\- Trial betting is fully settled except for Artemis's personal obligation: she owes Jake \*\*one bounded personal favour\*\*, directly Artemis→Jake. Jake has not called it in.  
+\- Jake received 14 Vex Coins in the monetary settlement.  
+\- Artemis now keeps exactly two Phill-created Flutters; Jake knows additional tattoos existed from the trial, but the mobile Flutter's private endpoint/location remains undisclosed to him.  
+\- Jake explicitly likes the forest intent-art Phill made of him and Artemis and said it captured how they hunt together. Artemis owns/keeps the piece.  
+\- Their secure long-term romantic relationship is otherwise unchanged.
+
+\#\#\# Phill & Jake  
+\- Phill's future Order-of-the-Malefic-Viper plan now includes a possible group-known prank: an unannounced heroic Jake-vs.-mushroom-men mural with an extravagantly proud Malefic-snake motif, followed by Phill posing as an absurdly reverent first-year and perhaps starting a Jake fan club. This is an \*\*unexecuted joke plan\*\*, not a new institutional or relationship status.  
+\- The existing brother-like/aggressively platonic relationship is unchanged.
+
+ointly chosen romantic relationship. This does not affect private, separately negotiated roleplay dynamics.
+
+\#\#\# Phill & Villy  
+\- Villy becoming \*\*\[Chosen by Phill\]\*\* remains a joke/hypothetical only. No offer or consent exists.
+
+\#\#\# Chosen relationships — non-propagation safeguard  
+\- Aeon→Phill and Villy→Jake remain actual divine Chosen relationships. Phill→Artemis is a separate non-divine Covenant.  
+\- None of these relationships creates inherited ownership, authority, romantic rights, partner rights, sponsorship rights or permissions over connected third parties.  
+.  
