@@ -17,7 +17,20 @@ jobs:
         with:
           fetch-depth: 0
       - name: Repair ALT sync ledger receipt
-        run: python .github/alt_sync_ledger_fix.py
+        run: |
+          python .github/alt_sync_ledger_fix.py
+          python - <<'PY'
+          from pathlib import Path
+          p = Path('canons/ALT/11_LIVE_SESSION_LEDGER.md')
+          lines = p.read_text(encoding='utf-8').splitlines()
+          active = False
+          out = []
+          for line in lines:
+              if line.startswith('### ALT-CP-20261007-009 —'):
+                  active = True
+              out.append(line.rstrip() if active else line)
+          p.write_text('\n'.join(out) + '\n', encoding='utf-8')
+          PY
       - name: Commit ledger repair
         run: |
           git config user.name "Pathweave Sync"
