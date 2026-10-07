@@ -10,6 +10,7 @@ branches:
       active: canons/MAIN/12_LIVE_RAW_TRANSCRIPT.md
       archive:
         - canons/MAIN/transcript_archive/12_LIVE_RAW_TRANSCRIPT_PART1.md
+        - canons/MAIN/transcript_archive/12_LIVE_RAW_TRANSCRIPT_PART2.md
       repairs:
         - canons/MAIN/transcript_archive/12_TRANSCRIPT_REPAIR_2026-10-07.md
   ALT:
