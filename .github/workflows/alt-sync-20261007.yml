@@ -10,32 +10,19 @@ permissions:
 
 jobs:
   sync:
-    if: github.event_name == 'workflow_dispatch' || github.event.head_commit.message == 'Run ALT ledger repair 2026-10-07'
+    if: github.event_name == 'workflow_dispatch' || github.event.head_commit.message == 'Run ALT stat repair 2026-10-07'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
         with:
           fetch-depth: 0
-      - name: Repair ALT sync ledger receipt
-        run: |
-          python .github/alt_sync_ledger_fix.py
-          python - <<'PY'
-          from pathlib import Path
-          p = Path('canons/ALT/11_LIVE_SESSION_LEDGER.md')
-          lines = p.read_text(encoding='utf-8').splitlines()
-          active = False
-          out = []
-          for line in lines:
-              if line.startswith('### ALT-CP-20261007-009 —'):
-                  active = True
-              out.append(line.rstrip() if active else line)
-          p.write_text('\n'.join(out) + '\n', encoding='utf-8')
-          PY
-      - name: Commit ledger repair
+      - name: Repair ALT Phill stat sheet
+        run: python .github/alt_sync_stat_fix.py
+      - name: Commit stat repair
         run: |
           git config user.name "Pathweave Sync"
           git config user.email "actions@users.noreply.github.com"
-          git add canons/ALT/11_LIVE_SESSION_LEDGER.md
+          git add canons/ALT/02_Phill_Stat_Sheet.md
           git diff --cached --check
-          git commit -m "ALT-SYNC-20261007-007: repair ledger receipt"
+          git commit -m "ALT-SYNC-20261007-007: restore Instincts stat entry"
           git push origin main
