@@ -1,0 +1,309 @@
+\*\*BRANCH GUARD: ALT persistent canon only. Never use this file to update MAIN.\*\*
+
+\# Retcons and Corrections
+
+\*\*Purpose:\*\* This document catalogues every RETCON-type entry from \`ooc\_ledger.md\`, presenting the pre-correction (draft/old) version against the corrected (canon) version, with segment reference. \*\*In every case below, the corrected version is the sole authoritative canon.\*\* The old/draft version listed is included only for archival clarity — a record of what was said and then struck — and must never be treated as canon by a future reader of this archive.
+
+\*\*Last chapter covered:\*\* Chapter 72 (source segments through seg\_144, then continuation exports nc\_001-nc\_029 \= Chapters 45-67 and nc2\_001-nc2\_004 \= Chapters 68-72). RC-18 onward come from the continuation material.
+
+\*\*Chapter cross-reference:\*\* A spot-check was performed against \`output/chapters/\` for a representative sample of these retcons (Nevermore sign-up desk, Villy's punches, Blue's appearance, Morenaga's name, the reunion/Valdemar-reveal deferral, the arena-Artemis prior-knowledge retcons). All spot-checked chapters correctly reflect the corrected canon, several with explicit in-chapter "Retcon note"/"Canon status" callouts. \*\*No chapter was found to have kept a retracted or pre-retcon detail.\*\* This was a spot-check, not an exhaustive line-by-line audit of all 44 chapters against all 20 retcons below — see the note at the end of this file.
+
+\---
+
+\#\#\# RC-01 — Segment 035: "Moreanga" → "Morenaga"  
+\- \*\*Draft/old version:\*\* The independent Minaga's joke nickname was written as "Moreanga."  
+\- \*\*Corrected canon:\*\* The nickname is "Morenaga," retconned throughout.  
+\- \*\*Authoritative version: the corrected version ("Morenaga").\*\*  
+\- Chapter check: Chapter 12 (\*Minaga's Labyrinth\*) explicitly narrates the typo-correction in-scene and uses "Morenaga" consistently thereafter. Confirmed consistent.
+
+\#\#\# RC-02 — Segment 031: Nevermore entry/mechanics improvisation  
+\- \*\*Draft/old version:\*\* Nevermore entered via a bureaucratic "sign-up desk"; a solo eligibility scan for Billy; Challenge Dungeons available before normal progression; House of the Architect allowing stored materials to be brought in.  
+\- \*\*Corrected canon:\*\* No sign-up desk — Nevermore City is entered via a giant entrance pit. Challenge Dungeons are solo, not party-based, and progression-gated (unlocked after floors 1-5, fully open after floor 70). The House of the Architect forbids bringing in stored raw materials (must be bought inside with Merit Points; tools/weapons exempt). C-grade Leaderboard eligibility requires starting below level 210 (Phill 296, Mira 349 — neither qualifies for a leaderboard-eligible fresh run). Jake has already completed his C-grade Nevermore run in this continuity.  
+\- \*\*Authoritative version: the corrected version (pit entry, solo/gated dungeons, no imported materials, 210-level leaderboard threshold, Jake's prior completed run).\*\*  
+\- Chapter check: Chapter 11 (\*Party of Four\*) narrates the correction explicitly with an in-chapter retcon note listing each corrected point. Confirmed consistent.
+
+\#\#\# RC-03 — Segment 031: Phill's prior Nevermore history  
+\- \*\*Draft/old version:\*\* The narrator briefly asserted Phill has established prior Nevermore history in this continuity — "Floor 80 / Anonymous \#7" — unknown to Mira.  
+\- \*\*Corrected canon:\*\* Struck one turn later. Phill has \*\*never\*\* been to Nevermore before; the upcoming run is his first-ever attempt. All prior "Floor 80 / Anonymous \#7" material, and any Nevermore-derived Records/rewards/titles/knowledge tied to it, are removed from his history. (Jake's own completed run is unaffected.)  
+\- \*\*Authoritative version: the corrected version (first-ever run; no prior Floor-80/Anonymous-\#7 history).\*\*  
+\- \*\*Note:\*\* File 09 flags a standing tension this creates against the Master Bible's Section 10 ("Nevermore Record"), which still describes Phill as having already reached Floor 80 and placed \#7 — that section appears to predate/not fully reconcile with this retcon. Not resolved here; see File 09\.
+
+\#\#\# RC-04 — Segment 027: Villy's fight — extra punches during Phill's distracted turn  
+\- \*\*Draft/old version:\*\* Villy was narrated landing several separate punches (loose tooth, repeated abdomen/shoulder impacts) while Phill was distracted reading System notifications, in violation of the established strict-alternating-punch wager.  
+\- \*\*Corrected canon:\*\* Those extra punches did not happen. Villy's notification-interrupted turn was a single punch, whose real purpose was delivering a "poisoned interpretation" effect, not raw damage.  
+\- \*\*Authoritative version: the corrected version (single punch, no loose tooth/extra impacts).\*\*  
+\- Chapter check: Chapter 10a (\*The Villy Fight\*) carries an explicit "Canon status" note stating a mid-fight retcon was corrected on-page to a single punch containing multiple internal impulses, and that only the corrected version is narrated. Confirmed consistent.
+
+\#\#\# RC-05 — Segment 036: Morenaga vs. the Silver Knight Gatekeeper (combat outcome)  
+\- \*\*Draft/old version:\*\* Morenaga was drafted as gradually winning the fight against the Silver Knight Gatekeeper via learned technique.  
+\- \*\*Corrected canon:\*\* Morenaga (a Unique Lifeform boss, not a trained combatant) is decisively outclassed in a straight fight, recognizes it immediately, abandons the fight, and instead exploits the Knight's spatially-bound "Gatekeeper" role logic to slip past without defeating it.  
+\- \*\*Authoritative version: the corrected version (Morenaga evades, does not out-fight the Knight).\*\*
+
+\#\#\# RC-06 — Segment 036: Whether bypassing the Knight completes Section 215  
+\- \*\*Draft/old version:\*\* Implied (by omission) that evading the Silver Knight completed Section 215\.  
+\- \*\*Corrected canon:\*\* Bypassing the Knight does not itself complete Section 215; per Jake's own established run, the Knight was an optional/side gatekeeper room, not the mandatory clear condition. Morenaga still had to find and reach Section 215's actual exit against its 5-day timer, succeeding with 46 seconds left, breaking Jake's record of 214 sections.  
+\- \*\*Authoritative version: the corrected version (Knight bypass ≠ section clear; actual exit found separately).\*\*
+
+\#\#\# RC-07 — Segment 048: Blue's physical appearance  
+\- \*\*Draft/old version:\*\* Blue described/implied as having blue skin or a luminous blue body.  
+\- \*\*Corrected canon:\*\* Blue does not have blue skin or a luminous blue body. She is physically identical to Mira (face, build, complexion, freckles, ears — everything) except deliberately blue hair and blue eyes as the sole visual distinguishing feature. She reads as Mira at first glance until the hair/eyes register (with the narrow exception of an instantaneous flash of saturated blue light at the moment of first physical manifestation).  
+\- \*\*Authoritative version: the corrected version (Mira's exact appearance \+ blue hair/eyes only, not blue skin).\*\*  
+\- Chapter check: Chapter 19b (\*Test of Character\*) and Chapter 20b (\*One Soul, Two Perspectives\*) both carry explicit "Retcon note"/"Retcon reminder" callouts at the top restating this exact correction, and consistently apply it in the prose (including a parenthetical clarifying the one-instant manifestation-flash exception). Confirmed consistent.
+
+\#\#\# RC-08 — Segment 037: Morenaga's Section 216 timeout  
+\- \*\*Draft/old version:\*\* Morenaga's Section 216 timeout was drafted as producing a "same layout, fresh timer" retry, implying further attempts remained available.  
+\- \*\*Corrected canon:\*\* That timeout was Morenaga's fifth and final attempt — attempts are finite, not unlimited retries. His run ends permanently at 215 sections cleared (one beyond Jake's 214), with no further tries at 216\.  
+\- \*\*Authoritative version: the corrected version (final/5th attempt; run ends at 215 cleared).\*\*
+
+\#\#\# RC-09 — Segment 062: Arena-Artemis's prior knowledge of Phill  
+\- \*\*Draft/old version:\*\* Dialogue implying the arena-Artemis (fought in the Gauntlet) had already met Phill, had personal knowledge of his history/relationship with Mira, or was comparing current-Phill to a past version of him.  
+\- \*\*Corrected canon:\*\* The Colosseum "Champion" image of Artemis had \*\*not\*\* met Phill when her image-snapshot was taken; she has zero personal knowledge of him, his history, his relationship with Mira, or that the real Artemis already fought and lost to him. Her interest develops entirely fresh, in real time. "Your melee is better" means better than her in-fight assessment, not better than a past version of Phill. The real Artemis (in the control room) is unaffected and retains her full prior history with Phill.  
+\- \*\*Authoritative version: the corrected version (arena-Artemis meets Phill for the first time in the Gauntlet; real Artemis's history is unaffected).\*\*  
+\- Chapter check: Chapter 24a (\*The Artemis-Image\*) states this distinction explicitly and maintains it consistently across both 24a and 24b. Confirmed consistent.
+
+\#\#\# RC-10 — Segment 064: Arena-Artemis's knowledge of Mira/Artemis's mutual history  
+\- \*\*Draft/old version:\*\* Implied the arena-Artemis and the real Artemis could meet inside Nevermore, and/or that arena-Artemis already knew who Phill was via Mira.  
+\- \*\*Corrected canon:\*\* Phill already knows the real Artemis personally trained/blessed Mira, and the two Artemis instances cannot physically meet inside Nevermore (arena-Artemis is confined to her dungeon space). The arena-Artemis knows Mira personally (trained/blessed her, a detail the real Artemis separately already knew from having lived it) but has never met Phill; she does not yet know the unnamed archer Phill mentions hunting with is Mira.  
+\- \*\*Authoritative version: the corrected version (no physical meeting between Artemis instances; arena-Artemis unaware the unnamed archer is Mira).\*\*
+
+\#\#\# RC-11 — Segment 064: Whether Phill described Mira as his romantic partner to arena-Artemis  
+\- \*\*Draft/old version:\*\* Exchanges where arena-Artemis directly asked about "dating"/"how long together" and concluded "you love her."  
+\- \*\*Corrected canon:\*\* It was never actually stated in-story that Phill described Mira as his romantic partner — only that he "occasionally hunts with another archer." The dating/"you love her" exchanges are struck; arena-Artemis has no basis yet to know Phill is romantically attached to anyone.  
+\- \*\*Authoritative version: the corrected version (no premature romantic disclosure to arena-Artemis).\*\*
+
+\#\#\# RC-12 — Segment 064: Arena-Artemis's misidentification of the "unnamed archer"  
+\- Not a retraction but a new canon establishment following from RC-10/RC-11: because Phill separately mentioned Jake by name as an excellent archer/hunter, it is established as plausible/canon that arena-Artemis conflates the "unnamed archer" with Jake — a genuine misunderstanding, not a contrivance.  
+\- \*\*Authoritative version: this is canon as stated (no prior draft to supersede).\*\* Listed here for completeness since it is bundled with the seg-064 retcon cluster in the ledger.
+
+\#\#\# RC-13 — Segment 064: The real Artemis's reaction to watching her image fall for Phill  
+\- \*\*Draft/old version:\*\* Drafted with pure detached amusement.  
+\- \*\*Corrected canon:\*\* Corrected to include genuine discomfort/conflict — recognizing her own pattern from how she fell for Jake, and protective loyalty to Mira — because unlike the arena-Artemis, the real Artemis personally knows Phill, Mira, and their relationship, and is currently dating Jake.  
+\- \*\*Authoritative version: the corrected version (discomfort/conflict, not pure amusement).\*\*
+
+\#\#\# RC-14 — Segment 066: Premature "how did you meet Mira" reveal  
+\- \*\*Draft/old version:\*\* A conversation and its cascading reveals (living together, "what exactly is Mira to you," "my partner," "romantically") occurring at this point in the story.  
+\- \*\*Corrected canon:\*\* Retconned as premature. This conversation should not occur until arena-Artemis is about to make an actual romantic move on Phill, to preserve the eventual reveal's impact. Canon resumes from before that point.  
+\- \*\*Authoritative version: the corrected version (reveal deferred to later; struck at this point).\*\*
+
+\#\#\# RC-15 — Segment 066: Premature "living together" reveal  
+\- \*\*Draft/old version:\*\* Arena-Artemis learning Phill and Mira live together, prior to the "my partner" reveal.  
+\- \*\*Corrected canon:\*\* Also retconned/removed as introduced too early relative to intended pacing.  
+\- \*\*Authoritative version: the corrected version (this detail not yet known to arena-Artemis at this point).\*\*
+
+\#\#\# RC-16 — Segment 076: Mira learning Valdemar Grand Champion fight details at the reunion  
+\- \*\*Draft/old version:\*\* Mira asking "How damaged was the first one?" and similar questions, with the fight's details (ten lives, injuries, undressing-joke banter) disclosed to her during the reunion scene.  
+\- \*\*Corrected canon:\*\* Mira should not be told those details during the reunion — the reveal is deliberately deferred. The reunion instead proceeds with Mira only knowing Phill "finished" the Colosseum successfully; Phill's "remarkably uneventful" description is flagged by the group (and the reader) as obviously false, but not yet investigated at this point.  
+\- \*\*Authoritative version: the corrected version (deferred reveal; "remarkably uneventful" left standing as a visible lie for now).\*\*  
+\- Chapter check: Chapter 26a (\*The Keystone of the Continuing Self\*) narrates the deferred material finally surfacing via a full replay recording — real Artemis states "Everything," and the chapter shows the group learning the Valdemar-fight details together at that later point, not at the seg-076 reunion. Confirmed consistent with the deferral (the reunion's absence of these details was not separately re-checked line-by-line in Chapter 25, but no reveal-at-reunion content was found).
+
+\#\#\# RC-17 — Segment 077: Payoff of RC-16  
+\- Not itself a retraction — this is the resolution of RC-16's deferred thread: the Valdemar-fight details are revealed to Mira and the group at lunch via a full replay recording, including the undressing-joke exchange with the real Artemis. Mira reacts with amusement, not jealousy.  
+\- \*\*Authoritative version: this is canon as stated.\*\* Listed for completeness/cross-reference to RC-16.
+
+\---
+
+\#\# Continuation material (Chapters 45-72)
+
+\#\#\# RC-18: Ch. 46-47 (nc\_006): Goddess Artemis's grade while transformed  
+\- \*\*Draft/old version:\*\* The fox/wolf play-fight narration treated Goddess Artemis in her transformed form as a C-grade combatant, i.e. temporarily weakened.  
+\- \*\*Corrected canon:\*\* \[Goddess Artemis is not a C-grade, she is a god.\] The transformation collar changes her \*\*form only\*\*, not her grade, nature or divine status. She is a full god voluntarily restraining her power for the game. Reapplied by Phill in Ch. 64 (nc\_026) when she chose a wolf-form collar again.  
+\- \*\*Authoritative version: the corrected version (still a god; restraint is voluntary).\*\*  
+\- Chapter check: Chapters 46-47 show no "C-grade Artemis" framing. Ch. 47 credits her "divine instincts for movement" in wolf form. Consistent.
+
+\#\#\# RC-19: Ch. 50 (nc\_011): Reaction force in the armor experiments  
+\- \*\*Draft/old version:\*\* A draft line claimed passive plate "doesn't magically produce a second impact... Steel being steel gives you no free force to redirect."  
+\- \*\*Corrected canon:\*\* Phill corrected this as not strictly true. Every action has an equal and opposite reaction, so that reaction force is conceptually available to redirect, or effectively double, if reversed. This is the basis of "counterforce routing" and of the evolution to \[The Hunt Takes What Is Returned\] (Ch. 51). No force is created from nothing; existing reaction is redirected.  
+\- \*\*Authoritative version: the corrected version (reaction force is redirectable).\*\*  
+\- Chapter check: Ch. 50 narrates the corrected framing ("every action has an equal and opposite reaction... not created from nothing, just refused its normal path of opposition"). Consistent.
+
+\#\#\# RC-20: Ch. 70 (nc2\_002): Meira's arrival in person, and what the chief healer can see in Vex-chat  
+\- \*\*Draft/old version:\*\* The reply before the correction blurred in-person action with chat, and had the chief healer reacting to party chat messages she could not see.  
+\- \*\*Corrected canon:\*\* Meira meets Vex \*\*in person\*\*. Vex-chat has only direct messages and group chats, and many Nevermore participants are now on it. The chief healer was added to Vex-chat but \*\*not to any group chat\*\*, so she cannot see the team's messages. Her line "I am beginning to regret accepting that chat invite" still stands, because it reacts to being invited, which fits the correction.  
+\- \*\*Authoritative version: the corrected version (in-person meeting; healer sees no group chats).\*\* Also recorded as rule 20 in File 07\.  
+\- Chapter check: done (continuation audit). Chapter 70 (\*Nice to Vex You\*, section "Meeting Vex") follows only the corrected version: Meira meets Vex in person, and the chief healer is added to Vex-chat as a user only, in no group chat. Her "regret accepting that chat invite" line is kept as a spoken, in-person reaction to being invited.
+
+\---
+
+\#\#\# RC-21: Ch. 47 (nc\_006): Stride's rarity — the "evolution" to Sacred \[Stride Through Connected Paths\]  
+\- \*\*Draft/old version:\*\* Chapter 47's System notification evolves "\[Stride Along the Shadowed Path\] (Mythical)" into a new Sacred skill, \[Stride Through Connected Paths\], and later chapters (51, 52a) refer to it by that name.  
+\- \*\*Corrected canon (Phill's ruling, 2026-09-28):\*\* Stride remains \*\*Divine\*\* — \[Stride Along the Paths Between\], reached at seg 118 (Ch. 37). The continuation had lost track of that evolution. What Chapter 47 shows — movement anchored to meaningful relationships instead of shadow geometry, and Phill's nc\_007 ruling that it needs "just a connection… not just mine, any connection I can reach" — is how the existing Divine skill works, not a new skill. \[Divine Prodigy\] (earned for that Divine skill) is unaffected.  
+\- \*\*Authoritative version: Divine \[Stride Along the Paths Between\]; no Ch. 47 evolution.\*\* The Relational Pathing interaction for \[Archery of the Unwritten Hunt\] (Ch. 47\) is unaffected.  
+\- Chapter check: Chapters 47, 51 and 52a preserve the source's System text and wording as the historical record, with a retcon note at the top of each. Reference documents use the corrected version.
+
+\#\#\# RC-22: Ch. 55a (nc\_015): Vex-chat's origin, and the Vex Council's members  
+\- \*\*Draft/old version:\*\* Chapter 55a narrates Phill "inventing" Vex-chat™, though it is already in use in Chapter 45 (Aeon's onboarding, "Clocky," profile pictures). Separately, the reference documents listed Blue's Vex Council seat as unconfirmed.  
+\- \*\*Corrected canon (Phill's ruling, 2026-09-28):\*\* Vex-chat dates from whenever it was first created; Chapter 55a shows Phill expanding it (group chats, admin authority, custom reactions), not inventing it. The Vex Council was formed with \*\*Blue and Eve\*\* (Ch. 40b), so Blue's seat is confirmed. The Wyrmgod's and Billy's seats remain unconfirmed.  
+\- \*\*Authoritative version: Vex-chat pre-exists Ch. 55a; Blue and Eve are Council members.\*\*  
+\- Chapter check: Chapter 55a keeps the source's wording, with a retcon note at the top. Reference documents use the corrected version.
+
+\---
+
+\#\# Note on scope
+
+The ledger records 15 discrete RETCON entries (some, like seg 064's cluster and the seg-076/077 pair, bundling multiple corrected facts under one or two segment references) — RC-01 through RC-17 above enumerate each corrected fact as its own entry, including the two "payoff, not retraction" entries (RC-12, RC-17) kept for narrative completeness. All are resolved to their corrected canon versions as stated in \`ooc\_ledger.md\`; none are left ambiguous.
+
+\*\*Continuation material (RC-18 to RC-20):\*\* These are the three corrections in the NEW CANON sections of \`ooc\_ledger.md\` (nc\_006 with its nc\_026 reapplication, nc\_011 and nc2\_002). Some continuation items are deliberately not listed here:  
+\- New canon facts or rules that replace no earlier draft: Art is a wood elf (nc\_018); the "Young Artemis" → "Art" rename (nc\_019); the nc\_004 parsing convention; Phill's nc\_007 ruling on relational-only Stride (now attached to the Divine skill — see RC-21). These are in File 07\.  
+\- The continuation's fuller retelling of Chapter 44's ending (nc\_001-004). It adds detail and contradicts nothing, so it enriches rather than retcons.  
+\- The nc2 \[AMBIGUOUS\] wording and number discrepancies (Hubris's fangs, "this morning", "four to six hours", "soul damage", the wood-elf count). None was corrected on-page, so they are questions for File 09, not retcons.
+
+Two further entries in \`ooc\_ledger.md\` are \*not\* included above because they are RULE entries about avoiding in-character OOC dialogue (seg 036\) and section-counter bookkeeping (seg 038), not RETCON entries — these appear in File 07 instead.
+
+\*\*Verification caveat:\*\* The chapter cross-reference performed for this file was a targeted spot-check (grep-based search for key phrases/details from each retcon) across the most relevant chapters, not an exhaustive read of all 44 chapters against all 15 retcons. Every retcon spot-checked was found correctly reflected, several with explicit in-chapter retcon callouts, including RC-05/RC-06/RC-08 (Morenaga vs. the Silver Knight; the Gatekeeper role-exploit; the fifth-and-final-attempt timeout), all confirmed correctly narrated in Chapter 13 (\*Morenaga's Record\*), including an explicit in-chapter "second correction, delivered out-of-character and now canon" callout matching the ledger's wording almost verbatim. No urgent issues were found in any spot-checked chapter  
+\---  
+\#\# Live Corrections — SYNC-20260930-001
+
+\#\#\# RC-23: Vex displayed-message channel visibility  
+\- \*\*Older presentation rule:\*\* assistant-rendered Vex messages could rely on Markdown blockquote formatting alone to indicate that a line was Vex-chat, e.g. \`\> 🐺 \*\*Artemis:\*\* text\`.  
+\- \*\*Corrected canon/presentation rule (Phill, 2026-09-30):\*\* every displayed Vex-chat message must make its visibility surface explicit.  
+  \- Group example: \`\> \*\*\[gamerz\]\*\* 🐺 \*\*Artemis:\*\* text\`  
+  \- DM example: \`\> \*\*\[DM: Artemis → Phill\]\*\* 🐺 \*\*Artemis:\*\* text\`  
+\- This is a rendering/knowledge-boundary correction, not an in-world System feature change. DM/group visibility remains strict. Established sender emoji remain unchanged; characters without an established emoji do not receive an invented one.  
+\- \*\*Authoritative version:\*\* explicit group-channel label for group messages and explicit sender→recipient label for DMs.
+
+\#\#\# RC-24: Scarlett Allieson — surname and prior-knowledge correction  
+\- \*\*Incorrect versions:\*\* Scarlett's surname rendered as "Allison"; or Scarlett treated as already knowing Phill's name because Jake had mentioned him previously.  
+\- \*\*Corrected canon (Phill, 2026-09-29):\*\* her surname is \*\*Scarlett Allieson\*\*. Jake had spoken generically about trusted friends/training partners, but had \*\*not\*\* previously told Scarlett Phill's name. She connected Phill to those generic references only after Phill introduced himself.  
+\- \*\*Authoritative version:\*\* Scarlett Allieson; no pre-introduction knowledge of Phill's name from Jake.  
+.
+
+\---
+
+\#\# Live Corrections — SYNC-20261001-001
+
+\#\#\# RC-25: "Eric" does not exist  
+\- \*\*Incorrect/implied version:\*\* treat "Eric" as a real person who existed somewhere in the party's history or as a legitimate target whose absence was merely difficult to perceive.  
+\- \*\*Corrected canon:\*\* Phill invented "Eric" during a perception experiment. Jake later verified that there was no Eric and requested that future perception experiments include a control establishing that the target actually exists.  
+\- \*\*Authoritative version:\*\* Eric is fictional/nonexistent. Do not create shared history, relationships, prior encounters or hidden knowledge involving Eric.
+
+\#\#\# Preserved uncertainty — Artemis tattoo count  
+\- Current live material contains wording that can be read as "three persistent ones placed, one mobile," while earlier planning may imply more hidden structure.  
+\- This is not silently reconciled into a single count. Preserve the uncertainty until a later explicit source/correction resolves it
+
+\#\# Live Corrections — SYNC-20261001-002
+
+\#\#\# RC-26 — Jake's knowledge of Phill/Mira/Art private terms and roleplay  
+\- \*\*Incorrect/implied version:\*\* Jake may know private nickname or roleplay details among Phill, Mira and Art merely because later group banter touches adjacent topics.  
+\- \*\*Corrected canon:\*\* Jake does \*\*not\*\* know those private details. Only Phill, Mira and Art know them unless one of them later discloses them in-story.  
+\- \*\*Authoritative version:\*\* preserve the trio-only knowledge wall.
+
+\#\#\# RC-27 — Flutter identity  
+\- \*\*Incorrect/implied version:\*\* Flutter can be treated as a separate persona/person with a separate gender or legal identity, or the butterfly tattoo can be treated as Flutter itself.  
+\- \*\*Corrected canon:\*\* \*\*Flutter is the name of Jake's butterfly form using the VEX collar.\*\* The tattoo is only a representation of Flutter. Group jokes about separate gender/aunt/legal identity do not establish those as facts.  
+\- \*\*Authoritative version:\*\* Jake remains Jake while transformed as Flutter.
+
+\#\#\# RC-28 — Secret dancing knowledge  
+\- \*\*Incorrect/implied version:\*\* other characters may learn or infer the dancing portion of Phill/Jake's date from surrounding anecdotes, aborted invocations or general knowledge of the date.  
+\- \*\*Corrected canon:\*\* only Phill and Jake know about the dancing and Jake learning to lead. It is being kept as a surprise for Goddess Artemis unless later legitimately disclosed.  
+\- \*\*Authoritative version:\*\* strict Phill+Jake knowledge wall.
+
+\---  
+\#\# Live Corrections — SYNC-20261001-004
+
+\#\#\# RC-29 — Schedule J / actual-Jake consent  
+\- \*\*Incorrect/implied version:\*\* Phill's acceptance or encouragement of the warranty language could be treated as Jake consenting to Schedule J Option 17 or to temporary “replacement Jake” status.  
+\- \*\*Corrected canon:\*\* Phill cannot consent for Jake. The actual current Jake has \*\*not\*\* accepted Option 17, has not agreed to become Phill's chosen, and has not accepted any temporary replacement-Jake designation.  
+\- \*\*Authoritative version:\*\* any actual-Jake use requires Jake's independent, informed, contemporaneous and revocable consent.
+
+\#\#\# RC-30 — Snappy / Boundless Hydra relationship to Villy  
+\- \*\*Incomplete version:\*\* Snappy may be described only as Villy's ancient companion, implying no stronger relational structure.  
+\- \*\*Corrected canon:\*\* “ancient companion” remains true, but primary source also establishes the Boundless Hydra as Lord Protector/Guardian of the Order and repeatedly has him regard Villy/the Malefic Viper as his \*\*master\*\*.  
+\- \*\*Authoritative version:\*\* preserve the fuller relationship; do not flatten it to “mere companion,” and do not invent disciple/Chosen/pet status absent source support.
+
+\#\#\# RC-31 — Jake's pre-trial knowledge of Artemis's tattoos  
+\- \*\*Incorrect/implied version:\*\* Jake anticipated or already knew Artemis had multiple additional Phill-created tattoos before the Thursday outfit trial.  
+\- \*\*Corrected canon:\*\* before the reveal, Jake believed Artemis had only the public collarbone Flutter. Additional Phill-created tattoos became known to him during the trial.  
+\- \*\*Authoritative version:\*\* no retroactive pre-trial knowledge of hidden tattoo count/design/location.  
+\#\# Live Corrections — SYNC-20261002-001  
+\#\#\# RC-32 — Severing another maker's tattoo  
+\- \*\*Incorrect/implied version:\*\* Phill must understand/reverse-engineer another maker's tattoo structure before he can remove it.  
+\- \*\*Corrected canon:\*\* Phill says severing the tattoo's relevant connection is generally easier for him than understanding the maker's full structure, unless the work is very simple. Manual unravelling still requires enough structural understanding to know which intent threads to pull.  
+\- \*\*Authoritative version:\*\* do not make structural reverse engineering a prerequisite for Phill's connection-severance route.
+
+\#\#\# RC-33 — Mobile Flutter private second endpoint  
+\- \*\*Incorrect/implied version:\*\* Phill's speculative question that the mobile Flutter endpoints were “shoulder and hip?” establishes the private second endpoint as the hip or any other named body location.  
+\- \*\*Corrected canon:\*\* Artemis confirmed the upper-shoulder endpoint only. She deliberately did \*\*not\*\* name the private second endpoint and instead guided Phill's closed-eyed hand directly to it.  
+\- \*\*Authoritative version:\*\* the second endpoint remains unnamed/unlocated in canon unless later explicitly disclosed.
+
+\#\#\# RC-34 — Tattoo removal no longer requires touch  
+\- \*\*Older live-mechanics version:\*\* Phill's visual-tattoo removal took roughly five seconds of touch and could work through clothing.  
+\- \*\*Corrected/current canon:\*\* Phill explicitly states that he can now remove his own tattoo work while merely nearby, using connection severance and intent; physical touch is no longer required for his current easiest removal route.  
+\- \*\*Authoritative version:\*\* use the newer nearby/severance method as current capability. The older touch baseline remains historical.
+
+\#\# Recovered Raw-Source Correction — \[Precognative Analysis\]  
+\#\#\# RC-35 — Prediction mechanics are canon; character knowledge is not  
+\- \*\*Maintenance-conflict version:\*\* later canon files treated Phill's sealed-prediction phenomenon as still unnamed/unresolved, or could let Jake/other witnesses understand the causal mechanics because the OOC rules had been defined.  
+\- \*\*Corrected mechanical canon:\*\* the raw live source explicitly crystallizes the Bloodline-born adaptation into \*\*\[Precognative Analysis — Transcendent\]\*\* and later establishes its causally-absolute/self-reference mechanics. It is Phill's \*\*sixth\*\* confirmed Transcendence.  
+\- \*\*Corrected character-knowledge canon:\*\* a subsequent explicit retcon states: \*\*no one is aware of the mechanics.\*\* Characters know only the tests/demonstrations they personally observed; Jake knows he is being predicted to an extreme degree but does not know how the ability works. Phill knows the skill name and experiences its outputs, but the full continuity/GM causal rule-set must not be treated as his conscious technical understanding unless learned later in-story.  
+\- \*\*Authoritative version:\*\* keep mechanical truth and character knowledge separate. The full rules belong in \`02\_Phill\_Stat\_Sheet.md\` / \`07\_Rules\_and\_System\_Mechanics.md\`; portrayal must obey the hidden-knowledge wall.
+
+.
+
+\---  
+\#\# Live Corrections — SYNC-20261002-002
+
+\#\#\# RC-36 — Mira's normal Elf form has no tail  
+\- \*\*Incorrect generated version:\*\* Mira's tail visibly reacted during Artemis's headpat.  
+\- \*\*Corrected canon:\*\* Mira has \*\*no tail in her normal Elf form\*\*. The generated tail-thump did not occur; only ordinary elf body language/ear reactions remain.  
+\- \*\*Authoritative version:\*\* never give normal-Elf Mira a tail unless she is explicitly in a transformed form that establishes one.
+
+\#\#\# RC-37 — Sim-Jake aftermath private-disclosure group  
+\- \*\*Incorrect/implied version:\*\* other present/recurring characters, including Goddess Artemis, Villy, Blue or others, may be treated as knowing Phill's private Bloodline/Transcendence disclosures because generated aftermath scenes or later public scenes placed them nearby.  
+\- \*\*Corrected canon:\*\* the explicit confidential disclosure group is \*\*Mira, Art, Jake and Eve only\*\*. Phill asked them not to share the information outside that group and they agreed.  
+\- \*\*Authoritative version:\*\* Goddess Artemis knows only that Phill has some kind of Transcendent skill(s), not the count or private mechanics/names from this disclosure. No other character gains the private material without a legitimate later in-story disclosure  
+\---
+
+\#\# ALT source contradiction — ALT-SYNC-20261003-002
+
+\#\#\# ALT-RC-01 — Artemis's Nevermore guest-incarnation grade during the consequence-recycling test  
+\- \*\*Earlier ALT state:\*\* Artemis entered post-Floor-100 Nevermore under temporary guest access using a \*\*peak-C-grade restricted incarnation\*\*, retaining her actual memories/personality/experience while not being her unrestricted Godqueen body.  
+\- \*\*Later promoted continuation:\*\* when Phill asks for a target higher than B-grade to demonstrate consequence recycling, Artemis volunteers; the scene explicitly says she is a god / satisfies the higher-than-B requirement and that she simply stops suppressing herself as completely rather than changing into a different body.  
+\- These two descriptions cannot both be naively treated as the same hard grade-cap model without additional explanation.  
+\- \*\*Authoritative handling pending clarification:\*\* preserve that the consequence-recycling demonstration happened and preserve both source descriptions. Do \*\*not\*\* silently rewrite all temporary-guest mechanics to 'full unrestricted Godqueen,' and do \*\*not\*\* erase the later \>B-grade demonstration. Treat the exact grade/authority model of Artemis's temporary Nevermore guest incarnation as unresolved in ALT until Phill explicitly clarifies or a later source resolves it.  
+\- This uncertainty is ALT-only. MAIN is unaffected.
+
+\---
+
+\#\# ALT live corrections — ALT-SYNC-20261004-003 (PARTIAL — SOURCE COVERAGE INCOMPLETE)
+
+\#\#\# ALT-RC-02 — Phill↔Artemis Chooser/Chosen direction reaffirmed  
+\- \*\*Incorrect generated wording:\*\* any phrasing that makes Phill Artemis's Chosen, reverses who chose whom, or treats the non-divine Covenant as reciprocal titles by default.  
+\- \*\*Corrected canon:\*\* \*\*Phill is the Chooser. Goddess Artemis is Phill's Chosen and bears \`\[Chosen by Phill\]\`.\*\* Either party may revoke the Covenant under its established terms, but that does not reverse its designation while active.  
+\- \*\*Mechanical scope unchanged:\*\* this is the same non-divine, Covenant-based relationship already defined in File 07\. It grants no divine Blessing, patronage, ownership, hierarchy, passive thought/emotion/sense access, standing permissions or automatic ability transfer.  
+\- \*\*Authoritative version:\*\* use Phill → Artemis for the Chooser→Chosen designation. Phill is \*\*not\*\* \`\[Chosen by Artemis\]\` unless a separate future relationship is explicitly established.
+
+\#\#\# ALT-RC-03 — Artemis/Villy Transcendence-count knowledge supersession  
+\- \*\*Earlier correct knowledge state:\*\* after the Sim-Jake disclosure wall was established, the broad confidential group was Mira, Art, Jake and Eve. Artemis and Villy did not know Phill's total Transcendence count and knew only specific facts separately shown/told to them.  
+\- \*\*Later ALT event:\*\* Phill directly said \*\*“Is 8 not enough for you\!?”\*\* in front of Artemis, Villy and Jake. Artemis and Villy reacted as people learning the total for the first time.  
+\- \*\*Current corrected knowledge state:\*\* Artemis and Villy now know that Phill has \*\*eight confirmed Transcendences total\*\*. That later disclosure supersedes only the old \*count-unknown\* fact. It does \*\*not\*\* add the identities/functions of Transcendences they were never separately taught, and it does not dissolve the broader confidential Bloodline/Transcendence knowledge wall.  
+\- \*\*Historical handling:\*\* earlier scenes where Artemis/Villy did not know the count remain correct for their time; do not retroactively give them the number before this disclosure.  
+\- \*\*Authoritative version:\*\* current count knowledge \= eight; private mechanic/name knowledge remains limited to actual in-story disclosure/demonstration.
+
+\*\*Source-coverage caveat:\*\* ALT-CP-20261004-003 contains a known exact-transcript gap. These corrections are supported by the durable checkpointed facts, but ALT-SYNC-20261004-003 remains PARTIAL — SOURCE COVERAGE INCOMPLETE until that gap can be repaired.
+
+\---
+
+\#\# ALT live corrections — ALT-SYNC-20261005-004
+
+\#\#\# ALT-RC-04 — \[Precognative Analysis\] does not require prior commitment/predecision  
+\- \*\*Earlier operational wording:\*\* Phill's unresolved choices were described as “partially opaque until sufficiently committed,” which could be read as a hard requirement that future choices/facts already be decided or committed before the skill can report them.  
+\- \*\*Corrected ALT canon:\*\* there is \*\*no general prior-commitment or predecision requirement\*\*. \[Precognative Analysis\] reads information from the single causally realized, reachable history. A future fact can be reported even when the relevant person has not yet consciously planned or chosen it, provided that fact genuinely belongs to the history that is ultimately realized and the activation has a valid causal route to it.  
+\- \*\*Self-reference / instability handling:\*\* if disclosing a particular proposition would create an unstable self-contradiction or erase the activation/recipient/information path, that proposition is redacted, generalized, withheld or becomes opaque. This is proposition-specific; it is not a blanket “person becomes hidden” rule and not a commitment gate.  
+\- \*\*Counterfactual boundary unchanged:\*\* this remains information about what \*\*does\*\* happen, not a free oracle for arbitrary “what if?” branches. \[Convergence of the Relentless Hunt\] / \[The Hunter's Answer\] remain the relevant branch/model tools.  
+\- \*\*Current knowledge state:\*\* Phill explained this operational model in-story to \*\*Aeon, Villy, Valdemar and Jake\*\*. They may reason from that explanation. The underlying carrier/substrate remains unknown. Goddess Artemis was not part of this disclosure and does not gain it automatically.  
+\- \*\*Authoritative version:\*\* use the corrected no-commitment-gate model above. The older “until sufficiently committed” wording is superseded in ALT.
+
+\#\#\# ALT source-repair status  
+The source-coverage defect noted under ALT-SYNC-20261004-003 was repaired from the later order-verified export during ALT-SYNC-20261005-004. ALT-RC-02 and ALT-RC-03 remain valid; only their old maintenance caveat is obsolete.
+
+\---
+
+\#\# ALT live corrections — ALT-SYNC-20261006-006  
+\#\#\# ALT-RC-05 — Cleaned Alt1b source supersedes stale parent turn-65 endpoint  
+\- \*\*Incorrect prior ALT handling:\*\* ALT-SYNC-20261006-005 treated an Eve/Alice turn-65 container as the active ALT continuation and therefore saved Eve's access request as the exact branch endpoint.  
+\- \*\*Cleaned-source correction:\*\* \`Branch\_Alt1b\_ordered\_clean.json\` explicitly identifies two turn-65 containers. Source seq \*\*30–32\*\* belong to a stale parent branch and are removed; source seq \*\*161–163\*\* are the actual active ALT turn 65\. The cleaned active branch then continues in order through turn 109 / source seq 295\.  
+\- \*\*Preserved canon:\*\* supported Eve/Nevermore shared-weave, dream-Alice and Alice-model material established before the superseded turn remains canon unless separately contradicted. This correction does \*\*not\*\* erase that prior history.  
+\- \*\*Superseded fact:\*\* the stale turn-65 Eve access-request container is not the active ALT endpoint and cannot by itself establish a branch-current pending permission/access beat. Do not replay or resume from it.  
+\- \*\*Current authoritative continuation:\*\* ALT proceeds through Valdemar fundamentals training, the Phill/Jake spar, Villy's first-principles alchemy lesson and the evolution to \`\[Appraisal of Form, Record, Path, and Function\] — Mythical\`, ending after Villy's completed three-material appraisal debrief.  
+\- \*\*Authoritative version:\*\* use the cleaned active-branch ordering above. MAIN is unaffected.  
+.  

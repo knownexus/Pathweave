@@ -1,0 +1,7 @@
+project: Pathweave
+primary: MAIN
+branches:
+  MAIN:
+    path: canons/MAIN
+  ALT:
+    path: canons/ALT

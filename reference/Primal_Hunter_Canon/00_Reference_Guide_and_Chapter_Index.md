@@ -1,0 +1,1302 @@
+# THE PRIMAL HUNTER — COMPLETE REFERENCE EDITION
+
+## How to Use This Document
+
+Every paragraph in this book has a unique reference tag in the form
+**[Book.Chapter.Paragraph]**, similar to a Bible verse reference.
+
+**Examples:**
+- `[1.1.1]` = Book 1, Chapter 1, Paragraph 1 (the very first line of the story)
+- `[6.49.12]` = Book 6, Chapter 49, Paragraph 12
+- `[15.30.5]` = Book 15, Chapter 30, Paragraph 5
+
+**To find something:** Press **Ctrl+F** (Windows/Linux) or **Cmd+F** (Mac),
+type the exact tag (e.g. `[6.49.12]`), and jump straight there.
+
+**To reference something for later** (or to share with someone else):
+just note the tag next to what you found — e.g. "Jake meets Sandy: [8.45.3]" —
+and anyone can search that tag to land on the exact paragraph, no scrolling
+required.
+
+Chapters are also individually searchable via their headers, e.g.
+`## Book 6, Chapter 49` — useful if you just want to jump to the start of a
+chapter rather than a specific paragraph.
+
+---
+
+## CHAPTER INDEX
+
+
+### BOOK 1
+
+- **Ch 1**: Another Monday morning _(paragraphs 1–48)_
+- **Ch 2**: Introduction _(paragraphs 1–76)_
+- **Ch 3**: The tutorial commences _(paragraphs 1–71)_
+- **Ch 4**: First battle _(paragraphs 1–64)_
+- **Ch 5**: Big pig _(paragraphs 1–72)_
+- **Ch 6**: Questioning _(paragraphs 1–54)_
+- **Ch 7**: Training & rest _(paragraphs 1–56)_
+- **Ch 8**: A wonderful night _(paragraphs 1–42)_
+- **Ch 9**: Blood _(paragraphs 1–68)_
+- **Ch 10**: Reflection & frustration _(paragraphs 1–67)_
+- **Ch 11**: Friend or foe? _(paragraphs 1–59)_
+- **Ch 12**: A splitting provocation _(paragraphs 1–59)_
+- **Ch 13**: Nicholas (1/2) _(paragraphs 1–57)_
+- **Ch 14**: Nicholas (part 2/2) _(paragraphs 1–64)_
+- **Ch 15**: Diverging paths _(paragraphs 1–66)_
+- **Ch 16**: A bit of hunting _(paragraphs 1–72)_
+- **Ch 17**: Loot _(paragraphs 1–76)_
+- **Ch 18**: Finding a challenge _(paragraphs 1–91)_
+- **Ch 19**: Everybody Loves Blue Mushrooms _(paragraphs 1–80)_
+- **Ch 20**: Death & courage _(paragraphs 1–78)_
+- **Ch 21**: An impactful choice _(paragraphs 1–79)_
+- **Ch 22**: Alchemy! _(paragraphs 1–94)_
+- **Ch 23**: Progression _(paragraphs 1–86)_
+- **Ch 24**: Palate of the Malefic Viper _(paragraphs 1–75)_
+- **Ch 25**: Enjoying life _(paragraphs 1–90)_
+- **Ch 26**: More skills! _(paragraphs 1–76)_
+- **Ch 27**: Evolution _(paragraphs 1–69)_
+- **Ch 28**: Base building _(paragraphs 1–69)_
+- **Ch 29**: It's just logical _(paragraphs 1–93)_
+- **Ch 30**: Preparations for evolution _(paragraphs 1–71)_
+- **Ch 31**: Professional evolution _(paragraphs 1–66)_
+- **Ch 32**: A very weird encounter _(paragraphs 1–117)_
+- **Ch 33**: True Blessing of the Malefic Viper _(paragraphs 1–86)_
+- **Ch 34**: Manipulation _(paragraphs 1–79)_
+- **Ch 35**: Blood of the Malefic Viper _(paragraphs 1–85)_
+- **Ch 36**: A battle of life & death _(paragraphs 1–84)_
+- **Ch 37**: Leave nothing behind _(paragraphs 1–81)_
+- **Ch 38**: Broken _(paragraphs 1–94)_
+- **Ch 39**: Powershot _(paragraphs 1–94)_
+- **Ch 40**: Defect & Meeting _(paragraphs 1–82)_
+- **Ch 41**: Clash _(paragraphs 1–85)_
+- **Ch 42**: Twin-Fang Style _(paragraphs 1–62)_
+- **Ch 43**: Big Pig II: Steeltusk Edition _(paragraphs 1–69)_
+- **Ch 44**: "Partners" _(paragraphs 1–67)_
+- **Ch 45**: Shadow Vault & Instincts _(paragraphs 1–53)_
+- **Ch 46**: Unexpected Encounter (1/3) _(paragraphs 1–78)_
+- **Ch 47**: Unexpected Encounter (2/3) _(paragraphs 1–74)_
+- **Ch 48**: Unexpected Encounter (3/3) _(paragraphs 1–94)_
+- **Ch 49**: Enemy of the people _(paragraphs 1–80)_
+- **Ch 50**: Friendship _(paragraphs 1–77)_
+- **Ch 51**: Meeting old friends (1/2) _(paragraphs 1–79)_
+- **Ch 52**: Meeting old friends (2/2) _(paragraphs 1–100)_
+- **Ch 53**: Goals _(paragraphs 1–104)_
+- **Ch 54**: Class Evolution _(paragraphs 1–63)_
+- **Ch 55**: Ambitious Hunter _(paragraphs 1–88)_
+- **Ch 56**: Metal Savant _(paragraphs 1–69)_
+- **Ch 57**: Metal & Nature _(paragraphs 1–76)_
+- **Ch 58**: Herrmann Schmidt _(paragraphs 1–89)_
+- **Ch 59**: Stamina _(paragraphs 1–88)_
+- **Ch 60**: Idiots _(paragraphs 1–92)_
+- **Ch 61**: A bitter end _(paragraphs 1–89)_
+- **Ch 62**: Loot 2.0 _(paragraphs 1–70)_
+- **Ch 63**: Arrows _(paragraphs 1–86)_
+- **Ch 64**: Badger's Den _(paragraphs 1–88)_
+- **Ch 65**: Chilling with badgers _(paragraphs 1–73)_
+- **Ch 66**: The Notorious B.I.G. Badger _(paragraphs 1–79)_
+- **Ch 67**: Infused Powershot _(paragraphs 1–72)_
+- **Ch 68**: Dungeon = Alchemy _(paragraphs 1–64)_
+- **Ch 69**: Augur of Hope _(paragraphs 1–102)_
+- **Ch 70**: Excelling _(paragraphs 1–77)_
+- **Ch 71**: Dream _(paragraphs 1–94)_
+- **Ch 72**: Den Mother _(paragraphs 1–85)_
+- **Ch 73**: First quest & Venomfang _(paragraphs 1–81)_
+
+### BOOK 2
+
+- **Ch 1**: Practice & Ash _(paragraphs 1–62)_
+- **Ch 2**: Scales of the Malefic Viper _(paragraphs 1–84)_
+- **Ch 3**: Lucenti Plains _(paragraphs 1–82)_
+- **Ch 4**: Pondering on Ponds _(paragraphs 1–69)_
+- **Ch 5**: Introspection _(paragraphs 1–64)_
+- **Ch 6**: Intermission 1– Viridia (1/2) _(paragraphs 1–95)_
+- **Ch 7**: Intermission 1– The Malefic Viper (2/2) _(paragraphs 1–69)_
+- **Ch 8**: Moment of Curiosity _(paragraphs 1–82)_
+- **Ch 9**: Cleaning Up the Plains _(paragraphs 1–63)_
+- **Ch 10**: The Great White Stag _(paragraphs 1–78)_
+- **Ch 11**: No Rest for the Wicked _(paragraphs 1–127)_
+- **Ch 12**: Loot & Healing _(paragraphs 1–75)_
+- **Ch 13**: True Protagonist _(paragraphs 1–87)_
+- **Ch 14**: Into the Dark _(paragraphs 1–70)_
+- **Ch 15**: The Right Way _(paragraphs 1–92)_
+- **Ch 16**: Dark Mana & Dark Tunnels _(paragraphs 1–74)_
+- **Ch 17**: Many Rats! Handle it! _(paragraphs 1–69)_
+- **Ch 18**: Dark Attunement _(paragraphs 1–67)_
+- **Ch 19**: Nest Watcher _(paragraphs 1–76)_
+- **Ch 20**: A Final Gift _(paragraphs 1–76)_
+- **Ch 21**: Willful Ignorance _(paragraphs 1–81)_
+- **Ch 22**: The Balance Broken _(paragraphs 1–109)_
+- **Ch 23**: Beers & Exposition _(paragraphs 1–88)_
+- **Ch 24**: Of Fate & Destiny _(paragraphs 1–89)_
+- **Ch 25**: William & Jake _(paragraphs 1–88)_
+- **Ch 26**: Spring Cleaning = Loot 3.0 _(paragraphs 1–83)_
+- **Ch 27**: Valley of Tusks _(paragraphs 1–69)_
+- **Ch 28**: Going with the Flow _(paragraphs 1–71)_
+- **Ch 29**: The Right Way Forward _(paragraphs 1–95)_
+- **Ch 30**: Mana 101 _(paragraphs 1–83)_
+- **Ch 31**: A Thoughtful Touch _(paragraphs 1–71)_
+- **Ch 32**: Pigs for Slaughter _(paragraphs 1–74)_
+- **Ch 33**: Limit Break _(paragraphs 1–71)_
+- **Ch 34**: Falling Rocks _(paragraphs 1–83)_
+- **Ch 35**: Horde Leader _(paragraphs 1–78)_
+- **Ch 36**: Next Target: King of the Forest _(paragraphs 1–80)_
+- **Ch 37**: King _(paragraphs 1–83)_
+- **Ch 38**: Eclipse _(paragraphs 1–76)_
+- **Ch 39**: Fall _(paragraphs 1–66)_
+- **Ch 40**: When the Curtains Fall _(paragraphs 1–91)_
+- **Ch 41**: Tutorial Rewards: Titles & Math _(paragraphs 1–82)_
+- **Ch 42**: Tutorial Rewards: Narrowing Down Options _(paragraphs 1–80)_
+- **Ch 43**: Tutorial Rewards: Getting Stuff _(paragraphs 1–65)_
+- **Ch 44**: Intermission 2- Life after Death (Casper) _(paragraphs 1–141)_
+- **Ch 45**: Records _(paragraphs 1–83)_
+- **Ch 46**: A Godlike Getaway _(paragraphs 1–91)_
+- **Ch 47**: Danger Bath _(paragraphs 1–77)_
+- **Ch 48**: Second Part? _(paragraphs 1–70)_
+- **Ch 49**: Embracing Power _(paragraphs 1–84)_
+- **Ch 50**: Defiance & Gains _(paragraphs 1–89)_
+- **Ch 51**: You know, I'm something of a sage _(paragraphs 1–74)_
+- **Ch 52**: Homecoming _(paragraphs 1–94)_
+- **Ch 53**: Intermission 3- Carmen _(paragraphs 1–78)_
+- **Ch 54**: Intermission 4- Noboru Miyamoto _(paragraphs 1–43)_
+- **Ch 55**: Intermission 5- Eron _(paragraphs 1–65)_
+- **Ch 56**: The Blue Marble _(paragraphs 1–105)_
+- **Ch 57**: One Step Mile _(paragraphs 1–79)_
+- **Ch 58**: Pylon of Civilization _(paragraphs 1–82)_
+- **Ch 59**: Intermission 6- Matteo (1/2) _(paragraphs 1–84)_
+- **Ch 60**: Intermission 6- Matteo (2/2) _(paragraphs 1–134)_
+- **Ch 61**: The Times They Are A-Changin' _(paragraphs 1–82)_
+- **Ch 62**: Monsters _(paragraphs 1–81)_
+- **Ch 63**: Living with the Consequences _(paragraphs 1–68)_
+- **Ch 64**: Points of View _(paragraphs 1–118)_
+- **Ch 65**: Going Down _(paragraphs 1–74)_
+- **Ch 66**: Two Kinds of People _(paragraphs 1–93)_
+- **Ch 67**: Big Blue Mushroom _(paragraphs 1–77)_
+- **Ch 68**: Delegating (avoiding) Responsibilities _(paragraphs 1–86)_
+- **Ch 69**: Construction Plans _(paragraphs 1–79)_
+- **Ch 70**: First World Problems _(paragraphs 1–78)_
+- **Ch 71**: How to Train Your Dragon Wings _(paragraphs 1–56)_
+- **Ch 72**: Freedom _(paragraphs 1–76)_
+
+### BOOK 3
+
+- **Ch 1**: Viewing Party _(paragraphs 1–84)_
+- **Ch 2**: Going Up _(paragraphs 1–90)_
+- **Ch 3**: A Cloudy Forecast _(paragraphs 1–77)_
+- **Ch 4**: Mana Bolt _(paragraphs 1–80)_
+- **Ch 5**: Look at Me; I’m the Mage Now! _(paragraphs 1–81)_
+- **Ch 6**: City Lord _(paragraphs 1–73)_
+- **Ch 7**: Not Again _(paragraphs 1–75)_
+- **Ch 8**: Visitors _(paragraphs 1–99)_
+- **Ch 9**: Familial Conflict _(paragraphs 1–94)_
+- **Ch 10**: Unbalanced _(paragraphs 1–78)_
+- **Ch 11**: Incoming _(paragraphs 1–90)_
+- **Ch 12**: Anger _(paragraphs 1–85)_
+- **Ch 13**: Barely a Fight _(paragraphs 1–92)_
+- **Ch 14**: A Bit of Self-Reflection _(paragraphs 1–97)_
+- **Ch 15**: Killing Monsters = Loot 4.0 _(paragraphs 1–88)_
+- **Ch 16**: An Agreement with the Incompetents _(paragraphs 1–83)_
+- **Ch 17**: Clouds & Brimstone _(paragraphs 1–84)_
+- **Ch 18**: One-sided _(paragraphs 1–100)_
+- **Ch 19**: Skills & Pylons _(paragraphs 1–67)_
+- **Ch 20**: Arrow of the Ambitious Hunter _(paragraphs 1–84)_
+- **Ch 21**: Why? _(paragraphs 1–83)_
+- **Ch 22**: Under Pressure _(paragraphs 1–77)_
+- **Ch 23**: Can I? _(paragraphs 1–88)_
+- **Ch 24**: Toward the Horizon _(paragraphs 1–92)_
+- **Ch 25**: Pecking Order _(paragraphs 1–139)_
+- **Ch 26**: Helping Friends _(paragraphs 1–82)_
+- **Ch 27**: Rituals _(paragraphs 1–84)_
+- **Ch 28**: Taking Charge _(paragraphs 1–78)_
+- **Ch 29**: Jake & Mystie Airlines _(paragraphs 1–80)_
+- **Ch 30**: One-Sided Negotiation _(paragraphs 1–74)_
+- **Ch 31**: Phillip _(paragraphs 1–82)_
+- **Ch 32**: The Fort _(paragraphs 1–93)_
+- **Ch 33**: The Battle of Fort’s Deep _(paragraphs 1–85)_
+- **Ch 34**: Perhaps Too Easy _(paragraphs 1–71)_
+- **Ch 35**: A Monster To Hunt _(paragraphs 1–75)_
+- **Ch 36**: Mental Magic _(paragraphs 1–72)_
+- **Ch 37**: Minotaur Mindchief _(paragraphs 1–80)_
+- **Ch 38**: A Journey of the Mind _(paragraphs 1–106)_
+- **Ch 39**: From the Myst They Came _(paragraphs 1–79)_
+- **Ch 40**: To Pursue Perfection _(paragraphs 1–60)_
+- **Ch 41**: Names _(paragraphs 1–77)_
+- **Ch 42**: Baby Hawk _(paragraphs 1–73)_
+- **Ch 43**: Fists of Fury _(paragraphs 1–95)_
+- **Ch 44**: Methods of Improvement _(paragraphs 1–65)_
+- **Ch 45**: Just Getting a Few Samples _(paragraphs 1–79)_
+- **Ch 46**: Important Jobs _(paragraphs 1–72)_
+- **Ch 47**: Divine Influence _(paragraphs 1–83)_
+- **Ch 48**: Progress For Everyone! _(paragraphs 1–59)_
+- **Ch 49**: One Step Closer _(paragraphs 1–76)_
+- **Ch 50**: Sylphian _(paragraphs 1–74)_
+- **Ch 51**: A Plan Brought to Fruition _(paragraphs 1–76)_
+- **Ch 52**: Press F for Fungus _(paragraphs 1–85)_
+- **Ch 53**: Sensing the Arcane _(paragraphs 1–67)_
+- **Ch 54**: Cloudy with A Chance of Powershots _(paragraphs 1–63)_
+- **Ch 55**: Hierarchy & Doubt _(paragraphs 1–62)_
+- **Ch 56**: A Cursed Touch _(paragraphs 1–81)_
+- **Ch 57**: Grades & Impatience _(paragraphs 1–70)_
+- **Ch 58**: D-grade _(paragraphs 1–62)_
+- **Ch 59**: Expanding in Scope _(paragraphs 1–77)_
+- **Ch 60**: Keep Things Simple _(paragraphs 1–65)_
+- **Ch 61**: D-grade Class Selection _(paragraphs 1–42)_
+- **Ch 62**: Avaricious Arcane Hunter _(paragraphs 1–71)_
+- **Ch 63**: A Sculptor of Haven _(paragraphs 1–60)_
+- **Ch 64**: A Brave New World _(paragraphs 1–61)_
+- **Ch 65**: An Even More Professional Evolution _(paragraphs 1–54)_
+- **Ch 66**: A Heretical Chosen _(paragraphs 1–79)_
+- **Ch 67**: The Wyvern of the Desolates _(paragraphs 1–77)_
+- **Ch 68**: An Improved Palate _(paragraphs 1–63)_
+
+### BOOK 4
+
+- **Ch 1**: A Real Shitfest _(paragraphs 1–66)_
+- **Ch 2**: Enhanced Splitting Arrow _(paragraphs 1–65)_
+- **Ch 3**: Dervish _(paragraphs 1–83)_
+- **Ch 4**: Worthy Opponents _(paragraphs 1–68)_
+- **Ch 5**: Rules of Monkey Hunting _(paragraphs 1–55)_
+- **Ch 6**: Matriarchs _(paragraphs 1–63)_
+- **Ch 7**: City/Monkey Management _(paragraphs 1–60)_
+- **Ch 8**: Monkey Business _(paragraphs 1–61)_
+- **Ch 9**: Enjoyment _(paragraphs 1–71)_
+- **Ch 10**: Fragmented Boom! _(paragraphs 1–67)_
+- **Ch 11**: The Calm Before the Politics _(paragraphs 1–76)_
+- **Ch 12**: The World Congress Begins _(paragraphs 1–73)_
+- **Ch 13**: World Congress: Friendly Talks _(paragraphs 1–78)_
+- **Ch 14**: World Congress: Reunion _(paragraphs 1–70)_
+- **Ch 15**: World Congress: A Quick Vote _(paragraphs 1–75)_
+- **Ch 16**: World Congress: "Confrontations" _(paragraphs 1–70)_
+- **Ch 17**: World Congress: On the Flip of a Coin _(paragraphs 1–82)_
+- **Ch 18**: World Congress: System Events _(paragraphs 1–70)_
+- **Ch 19**: World Congress: Challenge _(paragraphs 1–82)_
+- **Ch 20**: World Congress: Master Negotiator _(paragraphs 1–87)_
+- **Ch 21**: World Congress: Final Talks _(paragraphs 1–84)_
+- **Ch 22**: Shopping Spree _(paragraphs 1–68)_
+- **Ch 23**: A Question of Morality _(paragraphs 1–384)_
+- **Ch 24**: A Healthy Diet _(paragraphs 1–72)_
+- **Ch 25**: This Chapter Contains Alchemy _(paragraphs 1–61)_
+- **Ch 26**: Man Cave(s) _(paragraphs 1–69)_
+- **Ch 27**: Nanoblade _(paragraphs 1–79)_
+- **Ch 28**: Evil Incarnate _(paragraphs 1–73)_
+- **Ch 29**: Questionable Choices _(paragraphs 1–66)_
+- **Ch 30**: Golden Mushroom _(paragraphs 1–66)_
+- **Ch 31**: Deepdwellers vs Cave Troll (feat. Jake) _(paragraphs 1–60)_
+- **Ch 32**: The Paragon Option _(paragraphs 1–84)_
+- **Ch 33**: A Distraction _(paragraphs 1–70)_
+- **Ch 34**: Justice From Above _(paragraphs 1–63)_
+- **Ch 35**: To Upgrade Or Not To Upgrade, That Is The Question _(paragraphs 1–52)_
+- **Ch 36**: The Morality of Domination _(paragraphs 1–57)_
+- **Ch 37**: Righteous Crusade _(paragraphs 1–64)_
+- **Ch 38**: Schemes Of An Old Man _(paragraphs 1–57)_
+- **Ch 39**: Heartwarden _(paragraphs 1–81)_
+- **Ch 40**: Assessment _(paragraphs 1–69)_
+- **Ch 41**: Census Taking (Hard Mode) _(paragraphs 1–76)_
+- **Ch 42**: Gravity Is Your Friend _(paragraphs 1–66)_
+- **Ch 43**: Minor Miscalculations _(paragraphs 1–68)_
+- **Ch 44**: Priorities _(paragraphs 1–71)_
+- **Ch 45**: Altmar Signet _(paragraphs 1–79)_
+- **Ch 46**: Stats, Tables, & Gear—All the LitRPG! _(paragraphs 1–72)_
+- **Ch 47**: Something Long Overdue _(paragraphs 1–77)_
+- **Ch 48**: Leatherworkers _(paragraphs 1–79)_
+- **Ch 49**: Personal Improvement _(paragraphs 1–74)_
+- **Ch 50**: Temple & Blessings _(paragraphs 1–76)_
+- **Ch 51**: Servant & Territory _(paragraphs 1–83)_
+- **Ch 52**: Will of the Chosen _(paragraphs 1–76)_
+- **Ch 53**: Jake the Corpse Merchant _(paragraphs 1–69)_
+- **Ch 54**: Taking Advantage of Mistakes _(paragraphs 1–63)_
+- **Ch 55**: Keeping It Friendly _(paragraphs 1–71)_
+- **Ch 56**: Introspection & Self-Control _(paragraphs 1–75)_
+- **Ch 57**: Sultan _(paragraphs 1–78)_
+- **Ch 58**: "I don't like you." - Jake Thayne, Year _(paragraphs 1–63)_
+- **Ch 59**: Executive Decision _(paragraphs 1–71)_
+- **Ch 60**: Concessions Today, Profits in the Future _(paragraphs 1–63)_
+- **Ch 61**: Sultan Has Wares, If You Have Coin _(paragraphs 1–85)_
+- **Ch 62**: Five Lights in the Darkness _(paragraphs 1–78)_
+- **Ch 63**: Stupid Monkeys & Their Many Uses _(paragraphs 1–72)_
+- **Ch 64**: Singular Focus _(paragraphs 1–81)_
+- **Ch 65**: Presence _(paragraphs 1–83)_
+- **Ch 66**: Memories of (Questionable) Past Deeds _(paragraphs 1–67)_
+- **Ch 67**: Skill Choices Are Hard _(paragraphs 1–71)_
+- **Ch 68**: Birds of Prey _(paragraphs 1–83)_
+- **Ch 69**: Beatdown _(paragraphs 1–62)_
+- **Ch 70**: Teaching the Young _(paragraphs 1–73)_
+- **Ch 71**: Sylphie Gets a New friend _(paragraphs 1–94)_
+- **Ch 72**: Union Oath _(paragraphs 1–79)_
+- **Ch 73**: A Higher Power? No Thanks _(paragraphs 1–83)_
+- **Ch 74**: Scorching the Plains _(paragraphs 1–62)_
+- **Ch 75**: Bow & Blade _(paragraphs 1–76)_
+- **Ch 76**: Better Boots _(paragraphs 1–65)_
+
+### BOOK 5
+
+- **Ch 1**: The Power of Haven _(paragraphs 1–58)_
+- **Ch 2**: Treasure Hunt? Let's Fucking Go! _(paragraphs 1–70)_
+- **Ch 3**: Treasure Hunt: A World of Mist _(paragraphs 1–72)_
+- **Ch 4**: Treasure Hunt: No Flying Too High _(paragraphs 1–74)_
+- **Ch 5**: Treasure Hunt: Fire & Ash _(paragraphs 1–68)_
+- **Ch 6**: Treasure Hunt: History Lesson _(paragraphs 1–61)_
+- **Ch 7**: Treasure Hunt: Armor of Mist _(paragraphs 1–54)_
+- **Ch 8**: Treasure Hunt: The Girl & The Hawk _(paragraphs 1–68)_
+- **Ch 9**: Treasure Hunt: Viscount & Count _(paragraphs 1–73)_
+- **Ch 10**: Treasure Hunt: Annoying Boss Fight _(paragraphs 1–80)_
+- **Ch 11**: Treasure Hunt: Count Down for the Count _(paragraphs 1–77)_
+- **Ch 12**: Treasure Hunt: Thief! _(paragraphs 1–85)_
+- **Ch 13**: Treasure Hunt: Judging Stuff _(paragraphs 1–68)_
+- **Ch 14**: Treasure Hunt: Puzzle _(paragraphs 1–65)_
+- **Ch 15**: Treasure Hunt: Collaborative Project _(paragraphs 1–72)_
+- **Ch 16**: Treasure Hunt: Pure Ones _(paragraphs 1–87)_
+- **Ch 17**: Treasure Hunt: Blood _(paragraphs 1–73)_
+- **Ch 18**: Treasure Hunt: Broken Tower _(paragraphs 1–71)_
+- **Ch 19**: Treasure Hunt: Root of Resentment _(paragraphs 1–123)_
+- **Ch 20**: Treasure Hunt - Count Hunting _(paragraphs 1–77)_
+- **Ch 21**: Treasure Hunt: Actual Speedrunning (Mostly) _(paragraphs 1–84)_
+- **Ch 22**: Treasure Hunt: Blades & Brothers _(paragraphs 1–81)_
+- **Ch 23**: Treasure Hunt: Punching Back _(paragraphs 1–74)_
+- **Ch 24**: Treasure Hunt: Invincible _(paragraphs 1–78)_
+- **Ch 25**: Treasure Hunt: Unreasonable People _(paragraphs 1–80)_
+- **Ch 26**: Treasure Hunt: Exchange _(paragraphs 1–70)_
+- **Ch 27**: Treasure Hunt: Phase Two _(paragraphs 1–75)_
+- **Ch 28**: Treasure Hunt: Vaults _(paragraphs 1–89)_
+- **Ch 29**: Treasure Hunt: Out Of Place _(paragraphs 1–61)_
+- **Ch 30**: Treasure Hunt: Arrogant Young Master _(paragraphs 1–64)_
+- **Ch 31**: Treasure Hunt: Test of Character _(paragraphs 1–64)_
+- **Ch 32**: Treasure Hunt: Rubik's Cube _(paragraphs 1–66)_
+- **Ch 33**: Treasure Hunt: Valuable Asset _(paragraphs 1–94)_
+- **Ch 34**: Treasure Hunt: Another Collaborative Project _(paragraphs 1–72)_
+- **Ch 35**: Treasure Hunt: The Importance of Word Choice _(paragraphs 1–82)_
+- **Ch 36**: Treasure Hunt: Not Extortion _(paragraphs 1–71)_
+- **Ch 37**: Treasure Hunt: Spatial Storage & Parting _(paragraphs 1–98)_
+- **Ch 38**: Treasure Hunt: Vault Run = Loot 5.0 _(paragraphs 1–55)_
+- **Ch 39**: Treasure Hunt: Submerged _(paragraphs 1–89)_
+- **Ch 40**: Treasure Hunt: The Depth of Water _(paragraphs 1–59)_
+- **Ch 41**: Treasure Hunt: Be Like Water _(paragraphs 1–57)_
+- **Ch 42**: Treasure Hunt: Boss Room, Please? _(paragraphs 1–65)_
+- **Ch 43**: Treasure Hunt: A Scaly Intermission _(paragraphs 1–69)_
+- **Ch 44**: Treasure Hunt: Serenity & Conflict _(paragraphs 1–68)_
+- **Ch 45**: Treasure Hunt: Arrow Time _(paragraphs 1–61)_
+- **Ch 46**: Treasure Hunt: The Final Stage _(paragraphs 1–87)_
+- **Ch 47**: Treasure Hunt: Starting Shots _(paragraphs 1–64)_
+- **Ch 48**: Treasure Hunt: Quite the Mix _(paragraphs 1–64)_
+- **Ch 49**: Treasure Hunt: Proposition _(paragraphs 1–54)_
+- **Ch 50**: Treasure Hunt - Target Prioritization _(paragraphs 1–63)_
+- **Ch 51**: Treasure Hunt: Will of the True Ancestor _(paragraphs 1–69)_
+- **Ch 52**: Treasure Hunt: A Leveled Look at Power _(paragraphs 1–56)_
+- **Ch 53**: Treasure Hunt: One Down _(paragraphs 1–78)_
+- **Ch 54**: Treasure Hunt: Paths _(paragraphs 1–65)_
+- **Ch 55**: Treasure Hunt: Countermeasures _(paragraphs 1–78)_
+- **Ch 56**: Treasure Hunt: Holy Blade _(paragraphs 1–72)_
+- **Ch 57**: Treasure Hunt: A Final Fight _(paragraphs 1–71)_
+- **Ch 58**: Treasure Hunt: Vanity & Patience _(paragraphs 1–83)_
+- **Ch 59**: Treasure Hunt: Limit Shatter _(paragraphs 1–80)_
+- **Ch 60**: Treasure Hunt - The Duel Begins _(paragraphs 1–84)_
+- **Ch 61**: Treasure Hunt: Passion _(paragraphs 1–70)_
+- **Ch 62**: Treasure Hunt: Misconception _(paragraphs 1–76)_
+- **Ch 63**: Springtime Advent _(paragraphs 1–68)_
+- **Ch 64**: Peak of Humanity _(paragraphs 1–67)_
+- **Ch 65**: Summer Rain _(paragraphs 1–78)_
+- **Ch 66**: A (Potentially) Momentous Duel _(paragraphs 1–63)_
+- **Ch 67**: To the End _(paragraphs 1–57)_
+- **Ch 68**: After the Hunt _(paragraphs 1–61)_
+- **Ch 69**: Reflecting On a Loss and the Question of What the Hell a Transcendence Is _(paragraphs 1–59)_
+- **Ch 70**: Combat Styles _(paragraphs 1–78)_
+- **Ch 71**: Travel Preparations _(paragraphs 1–69)_
+
+### BOOK 6
+
+- **Ch 1**: Road Trip Entertainment: Vampire Lore _(paragraphs 1–64)_
+- **Ch 2**: Unexpected Visitor _(paragraphs 1–79)_
+- **Ch 3**: Visiting Skyggen & Skyggen _(paragraphs 1–85)_
+- **Ch 4**: Family Reunion _(paragraphs 1–99)_
+- **Ch 5**: Exploring Relationships _(paragraphs 1–96)_
+- **Ch 6**: Umbral Lotus _(paragraphs 1–85)_
+- **Ch 7**: Sorting Time _(paragraphs 1–88)_
+- **Ch 8**: To Sell or Not to Sell, That is the Question _(paragraphs 1–88)_
+- **Ch 9**: The Auction (Read: Alchemy) Begins! _(paragraphs 1–62)_
+- **Ch 10**: A Brief Intermission _(paragraphs 1–93)_
+- **Ch 11**: An Epic Mixed Bag _(paragraphs 1–83)_
+- **Ch 12**: A Cursed Intermission _(paragraphs 1–86)_
+- **Ch 13**: Actually Buying Things _(paragraphs 1–70)_
+- **Ch 14**: Bees, Pants & the Geopolitical Landscape _(paragraphs 1–79)_
+- **Ch 15**: The Legendaries Cometh _(paragraphs 1–75)_
+- **Ch 16**: Scammed _(paragraphs 1–79)_
+- **Ch 17**: A Unique Encounter _(paragraphs 1–88)_
+- **Ch 18**: You get an item! And you get an item! Everyone gets an item! _(paragraphs 1–96)_
+- **Ch 19**: The Good Stuff _(paragraphs 1–74)_
+- **Ch 20**: Soul Renewal _(paragraphs 1–79)_
+- **Ch 21**: Time Wizard & Future Plans _(paragraphs 1–66)_
+- **Ch 22**: Jake's Laboratorium & To-do List _(paragraphs 1–72)_
+- **Ch 23**: Oh, Gosh, It's a Time Skip! _(paragraphs 1–79)_
+- **Ch 24**: A King Reborn _(paragraphs 1–75)_
+- **Ch 25**: Jake vs the King (Rematch?) _(paragraphs 1–84)_
+- **Ch 26**: Unique Lifeforms _(paragraphs 1–72)_
+- **Ch 27**: A Truly Cursed Ritual _(paragraphs 1–77)_
+- **Ch 28**: Hunger _(paragraphs 1–73)_
+- **Ch 29**: Eternal Hunger _(paragraphs 1–74)_
+- **Ch 30**: Progress Through Cursed Slaughter _(paragraphs 1–58)_
+- **Ch 31**: Skills & Paths _(paragraphs 1–74)_
+- **Ch 32**: Fumigation _(paragraphs 1–71)_
+- **Ch 33**: A Path From Inferiority _(paragraphs 1–65)_
+- **Ch 34**: First Contact: C-Grade _(paragraphs 1–68)_
+- **Ch 35**: Underground _(paragraphs 1–59)_
+- **Ch 36**: Onwards! To Haven! _(paragraphs 1–60)_
+- **Ch 37**: A Good Eye For People _(paragraphs 1–66)_
+- **Ch 38**: A Monumental Monument _(paragraphs 1–69)_
+- **Ch 39**: Clearing Up Misconceptions Left & Right _(paragraphs 1–159)_
+- **Ch 40**: Off He Goes _(paragraphs 1–59)_
+- **Ch 41**: Designing the School Uniform _(paragraphs 1–89)_
+- **Ch 42**: To Feel the Shroud _(paragraphs 1–67)_
+- **Ch 43**: The Weight of Time _(paragraphs 1–61)_
+- **Ch 44**: Finding the Purpose _(paragraphs 1–76)_
+- **Ch 45**: A Shroud of Stars & School Life Dangers _(paragraphs 1–77)_
+- **Ch 46**: School Preparations _(paragraphs 1–84)_
+- **Ch 47**: A New Era _(paragraphs 1–88)_
+- **Ch 48**: A Diverse Crowd _(paragraphs 1–70)_
+- **Ch 49**: Dungeon: Order of the Malefic Viper D-grade entrance-test _(paragraphs 1–79)_
+- **Ch 50**: You Win Some, You Lose Some _(paragraphs 1–69)_
+- **Ch 51**: Elective Tests _(paragraphs 1–91)_
+- **Ch 52**: Readiness Not Found _(paragraphs 1–60)_
+- **Ch 53**: Angry Transmutation _(paragraphs 1–70)_
+- **Ch 54**: Pretty Easy _(paragraphs 1–93)_
+- **Ch 55**: Dominating the Test _(paragraphs 1–75)_
+- **Ch 56**: Meeting Expectations _(paragraphs 1–65)_
+- **Ch 57**: Extra Credits Hydra _(paragraphs 1–70)_
+- **Ch 58**: Beast vs Man _(paragraphs 1–62)_
+- **Ch 59**: A Legendary Warrior _(paragraphs 1–90)_
+- **Ch 60**: Fangs of Man _(paragraphs 1–59)_
+- **Ch 61**: The Human Has Fangs _(paragraphs 1–65)_
+- **Ch 62**: Academy Entry Token _(paragraphs 1–63)_
+- **Ch 63**: A Different Time _(paragraphs 1–69)_
+- **Ch 64**: An Uncertain Future _(paragraphs 1–69)_
+- **Ch 65**: Rules &A Very Good Question _(paragraphs 1–70)_
+- **Ch 66**: "The Positive Side" _(paragraphs 1–75)_
+- **Ch 67**: Conversations Are Hard _(paragraphs 1–76)_
+- **Ch 68**: Blaze It! _(paragraphs 1–72)_
+- **Ch 69**: A Life of Punishment _(paragraphs 1–58)_
+- **Ch 70**: First Lesson _(paragraphs 1–65)_
+- **Ch 71**: Willpower, Flames & Dragons _(paragraphs 1–54)_
+- **Ch 72**: Mysterious Senior _(paragraphs 1–65)_
+- **Ch 73**: Soulflame & Exposed _(paragraphs 1–69)_
+- **Ch 74**: A New Path _(paragraphs 1–71)_
+- **Ch 75**: Windy Times Ahead _(paragraphs 1–72)_
+- **Ch 76**: Bit of Dragon Lore _(paragraphs 1–66)_
+- **Ch 77**: The History of Bloodlines _(paragraphs 1–60)_
+- **Ch 78**: Relationships Are Hard. Oh, and Neurotoxins _(paragraphs 1–65)_
+
+### BOOK 7
+
+- **Ch 1**: Slow And Steady Wins the Race _(paragraphs 1–58)_
+- **Ch 2**: Party Prepping _(paragraphs 1–74)_
+- **Ch 3**: The Power of Booze _(paragraphs 1–63)_
+- **Ch 4**: Outed _(paragraphs 1–89)_
+- **Ch 5**: Political Maneuvering & Preperations _(paragraphs 1–66)_
+- **Ch 6**: Presence of a King _(paragraphs 1–59)_
+- **Ch 7**: Discussing the Future of Earth _(paragraphs 1–66)_
+- **Ch 8**: Paths To A Better Future _(paragraphs 1–66)_
+- **Ch 9**: A Good Chat & Hidden Agendas _(paragraphs 1–67)_
+- **Ch 10**: A Case of Bad Communication _(paragraphs 1–65)_
+- **Ch 11**: The Right Path _(paragraphs 1–79)_
+- **Ch 12**: Golden Opportunities Only a Moron Would Waste _(paragraphs 1–79)_
+- **Ch 13**: Vampire Visit _(paragraphs 1–55)_
+- **Ch 14**: The Sentiment of Vampires _(paragraphs 1–72)_
+- **Ch 15**: Vampire Hoarders _(paragraphs 1–79)_
+- **Ch 16**: Heart of the Alchemist _(paragraphs 1–80)_
+- **Ch 17**: Momentum + Wealth = Progress _(paragraphs 1–72)_
+- **Ch 18**: Unexpected New Paths _(paragraphs 1–84)_
+- **Ch 19**: Oras _(paragraphs 1–80)_
+- **Ch 20**: Comprehending the Incomprehensible _(paragraphs 1–71)_
+- **Ch 21**: Ambermill: A Quaint Little Town _(paragraphs 1–101)_
+- **Ch 22**: Friendly Advice & Competition _(paragraphs 1–99)_
+- **Ch 23**: Earth Elemental Prima _(paragraphs 1–66)_
+- **Ch 24**: The Great Escape _(paragraphs 1–88)_
+- **Ch 25**: Grand Mangrove River _(paragraphs 1–86)_
+- **Ch 26**: Bend! _(paragraphs 1–89)_
+- **Ch 27**: The Depths of the Grand Mangrove River _(paragraphs 1–70)_
+- **Ch 28**: Making "Friends" _(paragraphs 1–79)_
+- **Ch 29**: Port City Changlun _(paragraphs 1–76)_
+- **Ch 30**: Crossing the Great Pond _(paragraphs 1–84)_
+- **Ch 31**: City-Hopping _(paragraphs 1–75)_
+- **Ch 32**: Tracking & Danger Bird _(paragraphs 1–85)_
+- **Ch 33**: Paradise _(paragraphs 1–79)_
+- **Ch 34**: Gambling Time _(paragraphs 1–72)_
+- **Ch 35**: The Importance of Keeping Up Appearances _(paragraphs 1–59)_
+- **Ch 36**: The Salvento Family _(paragraphs 1–88)_
+- **Ch 37**: Peak Family Drama _(paragraphs 1–83)_
+- **Ch 38**: A One-Sided Family Feud _(paragraphs 1–72)_
+- **Ch 39**: Catharsis _(paragraphs 1–114)_
+- **Ch 40**: The Morning After _(paragraphs 1–96)_
+- **Ch 41**: Jungle Hunting _(paragraphs 1–74)_
+- **Ch 42**: Skills, Statuses, &A Stealthy Future _(paragraphs 1–49)_
+- **Ch 43**: Covert Wills _(paragraphs 1–61)_
+- **Ch 44**: Stealth Archer Training _(paragraphs 1–66)_
+- **Ch 45**: Phantomshade Panther _(paragraphs 1–70)_
+- **Ch 46**: In the Jungle _(paragraphs 1–64)_
+- **Ch 47**: The Mighty Jungle _(paragraphs 1–54)_
+- **Ch 48**: The Hunter Sleeps Tonight _(paragraphs 1–70)_
+- **Ch 49**: A Step Forward for the Universe _(paragraphs 1–74)_
+- **Ch 50**: Seat of the Exalted Prima _(paragraphs 1–60)_
+- **Ch 51**: Unrealistic Planetary Standards _(paragraphs 1–71)_
+- **Ch 52**: Path of Myriad Choices _(paragraphs 1–84)_
+- **Ch 53**: A Very Different Life _(paragraphs 1–85)_
+- **Ch 54**: Understanding Thyself _(paragraphs 1–103)_
+- **Ch 55**: A Lonely Existence _(paragraphs 1–62)_
+- **Ch 56**: Profession?? _(paragraphs 1–66)_
+- **Ch 57**: A Path To Survival _(paragraphs 1–85)_
+- **Ch 58**: The Faint Line Between the Virtual & Reality _(paragraphs 1–100)_
+- **Ch 59**: Internal Developments _(paragraphs 1–65)_
+- **Ch 60**: Beneath the Stars _(paragraphs 1–62)_
+- **Ch 61**: Meetings & Leaving the Seat _(paragraphs 1–74)_
+- **Ch 62**: Great Wonders & Wondering What To Level _(paragraphs 1–56)_
+- **Ch 63**: Not Blackmail _(paragraphs 1–86)_
+- **Ch 64**: Learning Styles & Internal Struggle _(paragraphs 1–65)_
+- **Ch 65**: Two Geniuses Making Plans: Me & Myself _(paragraphs 1–77)_
+- **Ch 66**: A Counter+Intuitive Fighting Style _(paragraphs 1–65)_
+- **Ch 67**: "So, you want to join the Order of the Malefic Viper?" _(paragraphs 1–46)_
+- **Ch 68**: Minor Misunderstandings & Dungeon _(paragraphs 1–88)_
+- **Ch 69**: Oversharing & One More Beer _(paragraphs 1–87)_
+- **Ch 70**: Spontaneous Decisions Are The Best Decisions _(paragraphs 1–69)_
+- **Ch 71**: Girl Time & Guy Time _(paragraphs 1–79)_
+
+### BOOK 8
+
+- **Ch 1**: Mushrooms... So Many Mushrooms _(paragraphs 1–91)_
+- **Ch 2**: Truly Evil Dungeon Design _(paragraphs 1–63)_
+- **Ch 3**: Heroes of the Ninth Floor _(paragraphs 1–74)_
+- **Ch 4**: Mushroom Massacre & Friend Visit _(paragraphs 1–83)_
+- **Ch 5**: United in Hatred _(paragraphs 1–74)_
+- **Ch 6**: Reflecting On Stats & Supreme Final Boss _(paragraphs 1–79)_
+- **Ch 7**: A Rude Interruption _(paragraphs 1–76)_
+- **Ch 8**: An (Un)expected Situation _(paragraphs 1–74)_
+- **Ch 9**: Reika & the Insurmountable Task of Trying to Explain Jake _(paragraphs 1–71)_
+- **Ch 10**: Friendships & The Question Of Why They Are So Damn Hard _(paragraphs 1–83)_
+- **Ch 11**: An Offer Difficult to Refuse _(paragraphs 1–60)_
+- **Ch 12**: A Teaching Moment _(paragraphs 1–87)_
+- **Ch 13**: Two Very Different Fates _(paragraphs 1–78)_
+- **Ch 14**: “You are never going to let me live this down, are you?” - Jake Thayne _(paragraphs 1–55)_
+- **Ch 15**: A Real Anomaly _(paragraphs 1–64)_
+- **Ch 16**: A Small Shopping Trip _(paragraphs 1–66)_
+- **Ch 17**: Equipment for Him & Her _(paragraphs 1–73)_
+- **Ch 18**: Something Wrong _(paragraphs 1–62)_
+- **Ch 19**: In an Instant _(paragraphs 1–88)_
+- **Ch 20**: Celestial Alignment of Yore _(paragraphs 1–77)_
+- **Ch 21**: Across the World _(paragraphs 1–75)_
+- **Ch 22**: Just Sand-Witch Things _(paragraphs 1–65)_
+- **Ch 23**: Into the Ground _(paragraphs 1–85)_
+- **Ch 24**: Making (Unpleasant) Business Deals _(paragraphs 1–63)_
+- **Ch 25**: Painting the Desert Blue _(paragraphs 1–71)_
+- **Ch 26**: A Sandy Sand Worm _(paragraphs 1–96)_
+- **Ch 27**: A Whole New Worm _(paragraphs 1–86)_
+- **Ch 28**: Searching for a Path _(paragraphs 1–56)_
+- **Ch 29**: A Logical Conclusion _(paragraphs 1–61)_
+- **Ch 30**: Just Winging It _(paragraphs 1–79)_
+- **Ch 31**: Godly Interference & Advice _(paragraphs 1–53)_
+- **Ch 32**: Hunter Level 180 Skill Selection & Being Hunted _(paragraphs 1–63)_
+- **Ch 33**: Snake Girl = Danger Noodle _(paragraphs 1–74)_
+- **Ch 34**: Taking Status & Making Plans _(paragraphs 1–59)_
+- **Ch 35**: Schemers _(paragraphs 1–69)_
+- **Ch 36**: Rebuilding & Lots of Killing _(paragraphs 1–71)_
+- **Ch 37**: Chronicles of Skill Upgrades _(paragraphs 1–66)_
+- **Ch 38**: Sky Whale & Old Acquaintance _(paragraphs 1–78)_
+- **Ch 39**: Teaching How to Human & Angry Shark _(paragraphs 1–74)_
+- **Ch 40**: Angry Shark, Doo Doo Doo Doo Doo _(paragraphs 1–66)_
+- **Ch 41**: A Bloody Mystery _(paragraphs 1–56)_
+- **Ch 42**: What Even is a Health Potion? _(paragraphs 1–58)_
+- **Ch 43**: The First Sage _(paragraphs 1–57)_
+- **Ch 44**: Annoyingly Complicated _(paragraphs 1–64)_
+- **Ch 45**: Sandy's Personal Aquarium _(paragraphs 1–73)_
+- **Ch 46**: In This Time of Change _(paragraphs 1–68)_
+- **Ch 47**: All Hail Sandy _(paragraphs 1–92)_
+- **Ch 48**: Strategizing _(paragraphs 1–91)_
+- **Ch 49**: Assessment & Preparation _(paragraphs 1–69)_
+- **Ch 50**: Broken Sky _(paragraphs 1–72)_
+- **Ch 51**: Unique Trump Cards _(paragraphs 1–80)_
+- **Ch 52**: Sun & Rain _(paragraphs 1–94)_
+- **Ch 53**: Miscalculations &a Third Meeting _(paragraphs 1–73)_
+- **Ch 54**: 0/10 Master, Would Not Recommend _(paragraphs 1–82)_
+- **Ch 55**: End of Conflict: The Start of Another _(paragraphs 1–80)_
+- **Ch 56**: Towards Haven We Go _(paragraphs 1–77)_
+- **Ch 57**: Bold Plans _(paragraphs 1–82)_
+- **Ch 58**: World-Tier Preparation _(paragraphs 1–72)_
+- **Ch 59**: Towards a Better Future _(paragraphs 1–64)_
+- **Ch 60**: A Chill Trip _(paragraphs 1–67)_
+- **Ch 61**: Family Time _(paragraphs 1–125)_
+- **Ch 62**: More to the Story _(paragraphs 1–65)_
+- **Ch 63**: A Visit to the Resident Mad Scientist _(paragraphs 1–77)_
+- **Ch 64**: Snake Friends Visit! _(paragraphs 1–79)_
+- **Ch 65**: C-grade Checklist _(paragraphs 1–71)_
+- **Ch 66**: Sensing the Missing Link in Monster Alchemy _(paragraphs 1–64)_
+- **Ch 67**: A Feathery Reunion _(paragraphs 1–86)_
+- **Ch 68**: The Eve Before the Third World Congress _(paragraphs 1–83)_
+- **Ch 69**: The Third World Congress _(paragraphs 1–64)_
+- **Ch 70**: Earth's Final Trial _(paragraphs 1–72)_
+- **Ch 71**: A World That Makes Sense _(paragraphs 1–66)_
+- **Ch 72**: Snake in the City _(paragraphs 1–72)_
+- **Ch 73**: A Friend of a Friend is a Rival _(paragraphs 1–93)_
+- **Ch 74**: Back to School Season _(paragraphs 1–91)_
+- **Ch 75**: Not That Dense... Okay, a Little _(paragraphs 1–56)_
+- **Ch 76**: The Library of a Sage _(paragraphs 1–74)_
+- **Ch 77**: Profession = Done _(paragraphs 1–68)_
+- **Ch 78**: The Importance of Time _(paragraphs 1–64)_
+
+### BOOK 9
+
+- **Ch 1**: Focus Perfected _(paragraphs 1–89)_
+- **Ch 2**: Choice _(paragraphs 1–55)_
+- **Ch 3**: An Eternal Shadow _(paragraphs 1–61)_
+- **Ch 4**: An Even More Prodigious Prodigy _(paragraphs 1–85)_
+- **Ch 5**: (Mostly) Checked-Off Checklist _(paragraphs 1–76)_
+- **Ch 6**: A Whale of a Time _(paragraphs 1–65)_
+- **Ch 7**: Soul Tree & Fire Bears _(paragraphs 1–61)_
+- **Ch 8**: Promise of a Good Thing _(paragraphs 1–68)_
+- **Ch 9**: Blinding Gleam _(paragraphs 1–63)_
+- **Ch 10**: Always Has Been _(paragraphs 1–69)_
+- **Ch 11**: A Final Act of Vanity _(paragraphs 1–66)_
+- **Ch 12**: C-Grade _(paragraphs 1–74)_
+- **Ch 13**: The Ups and Downs of Evolution _(paragraphs 1–68)_
+- **Ch 14**: A Way More Professional Evolution _(paragraphs 1–56)_
+- **Ch 15**: An Even More Skilled Heretic-Chosen _(paragraphs 1–65)_
+- **Ch 16**: An Impossible Path _(paragraphs 1–57)_
+- **Ch 17**: The Status of a C-grade & Silliness _(paragraphs 1–61)_
+- **Ch 18**: A Childish Apocalypse _(paragraphs 1–83)_
+- **Ch 19**: A Wise Choice, in Retrospect _(paragraphs 1–79)_
+- **Ch 20**: Complicated Rituals & Annoying Issue _(paragraphs 1–60)_
+- **Ch 21**: Experiments Requiring Varying Degrees of Violence _(paragraphs 1–67)_
+- **Ch 22**: Extremely Difficult Questions of Varying Complexity _(paragraphs 1–76)_
+- **Ch 23**: A Conversation Long Overdue _(paragraphs 1–98)_
+- **Ch 24**: Meeting Before the Meeting _(paragraphs 1–85)_
+- **Ch 25**: The Most Important Aspects of Culture _(paragraphs 1–97)_
+- **Ch 26**: Complicated Confusions & Blowing Off Steam Time _(paragraphs 1–90)_
+- **Ch 27**: Blackpoint Nanoblade _(paragraphs 1–73)_
+- **Ch 28**: Hive Dive Time _(paragraphs 1–77)_
+- **Ch 29**: Carefully Calibrated Preparations _(paragraphs 1–52)_
+- **Ch 30**: A Wholly Unrecommended Experience _(paragraphs 1–60)_
+- **Ch 31**: What Does That Even Mean? _(paragraphs 1–59)_
+- **Ch 32**: An Offer Jake Can('t?) Refuse _(paragraphs 1–81)_
+- **Ch 33**: "Don't Falter Too Fast." _(paragraphs 1–59)_
+- **Ch 34**: A Petrifying Experience _(paragraphs 1–50)_
+- **Ch 35**: All For the Hive _(paragraphs 1–80)_
+- **Ch 36**: The Endless Empire _(paragraphs 1–59)_
+- **Ch 37**: Rules Are Made To Be Broken _(paragraphs 1–67)_
+- **Ch 38**: Passing Down One's Records _(paragraphs 1–49)_
+- **Ch 39**: A Hundred Eggs _(paragraphs 1–83)_
+- **Ch 40**: Origin Core _(paragraphs 1–71)_
+- **Ch 41**: Vespernat Hive Queen _(paragraphs 1–83)_
+- **Ch 42**: The Great Lineage Wall _(paragraphs 1–77)_
+- **Ch 43**: Vespernat Metamorphosis _(paragraphs 1–84)_
+- **Ch 44**: The Significance of a True Royal _(paragraphs 1–59)_
+- **Ch 45**: A Long Overdue Decision _(paragraphs 1–72)_
+- **Ch 46**: Happy Little Accident _(paragraphs 1–74)_
+- **Ch 47**: Getting to Know One Another & Equipment Status _(paragraphs 1–66)_
+- **Ch 48**: Shopping & Business Meeting _(paragraphs 1–79)_
+- **Ch 49**: Shopping Trip = Loot 6.0 _(paragraphs 1–73)_
+- **Ch 50**: A Big Surprise for Everyone Involved _(paragraphs 1–88)_
+- **Ch 51**: Lack of Humor _(paragraphs 1–73)_
+- **Ch 52**: Getting That Booty _(paragraphs 1–67)_
+- **Ch 53**: Surreal _(paragraphs 1–80)_
+- **Ch 54**: Same Same. But Different. But Still Same _(paragraphs 1–80)_
+- **Ch 55**: Mysteries & Intrigue _(paragraphs 1–69)_
+- **Ch 56**: Questions for the Altmar Empire _(paragraphs 1–81)_
+- **Ch 57**: Complicated Gift Plans & Surprise Chosen _(paragraphs 1–94)_
+- **Ch 58**: Lodge Meeting _(paragraphs 1–96)_
+- **Ch 59**: Towards the Order They Go _(paragraphs 1–78)_
+- **Ch 60**: The Power of Jinxing _(paragraphs 1–90)_
+- **Ch 61**: ”The time has come." _(paragraphs 1–95)_
+- **Ch 62**: Chosen of the Malefic Viper _(paragraphs 1–110)_
+- **Ch 63**: Any Questions? _(paragraphs 1–65)_
+- **Ch 64**: A Grand Declaration _(paragraphs 1–76)_
+- **Ch 65**: “Why does it have to be so complicated?” _(paragraphs 1–90)_
+- **Ch 66**: Party Introductions _(paragraphs 1–64)_
+- **Ch 67**: Chosen Ceremony = Loot 7.0 _(paragraphs 1–73)_
+- **Ch 68**: Behold, The True Vision of the Malefic Viper's Chosen! _(paragraphs 1–62)_
+- **Ch 69**: A Private and Totally Not Contentious Meeting _(paragraphs 1–93)_
+- **Ch 70**: Leaving the Nest _(paragraphs 1–88)_
+- **Ch 71**: An Old Man's Assessment _(paragraphs 1–69)_
+- **Ch 72**: Nature's Attendant _(paragraphs 1–103)_
+- **Ch 73**: Onwards, To Nevermore _(paragraphs 1–69)_
+- **Ch 74**: Nevermore City _(paragraphs 1–75)_
+- **Ch 75**: Nevermore Leaderboards _(paragraphs 1–77)_
+- **Ch 76**: Last Say _(paragraphs 1–91)_
+- **Ch 77**: Into the Abyss _(paragraphs 1–84)_
+
+### BOOK 10
+
+- **Ch 1**: First Floor _(paragraphs 1–102)_
+- **Ch 2**: The Dina Show _(paragraphs 1–95)_
+- **Ch 3**: The Worst Floor _(paragraphs 1–84)_
+- **Ch 4**: Monarch of the Skies _(paragraphs 1–72)_
+- **Ch 5**: Nature Magic Is Scary _(paragraphs 1–69)_
+- **Ch 6**: Dead on Arrival _(paragraphs 1–84)_
+- **Ch 7**: Impatience &A Witch's Evolution _(paragraphs 1–61)_
+- **Ch 8**: Grinding Through the Floors as Competition Tightens _(paragraphs 1–77)_
+- **Ch 9**: Minaga's Labyrinth _(paragraphs 1–83)_
+- **Ch 10**: The Devil is in the Details _(paragraphs 1–64)_
+- **Ch 11**: Demon Lord _(paragraphs 1–75)_
+- **Ch 12**: "Seriously? Again?" _(paragraphs 1–99)_
+- **Ch 13**: Ritual in the Rain _(paragraphs 1–72)_
+- **Ch 14**: Two Old Men _(paragraphs 1–90)_
+- **Ch 15**: A Different But Welcome Experience _(paragraphs 1–81)_
+- **Ch 16**: An Expansive Spectrum of Emotions _(paragraphs 1–63)_
+- **Ch 17**: The Thirty-Fourth Floor _(paragraphs 1–82)_
+- **Ch 18**: Demon Lord's Harem _(paragraphs 1–77)_
+- **Ch 19**: Mistresses _(paragraphs 1–75)_
+- **Ch 20**: Second Mistress _(paragraphs 1–87)_
+- **Ch 21**: The Greatest Poison of All: Alcohol _(paragraphs 1–73)_
+- **Ch 22**: Worst Date Ever _(paragraphs 1–88)_
+- **Ch 23**: Guard Captain Down _(paragraphs 1–108)_
+- **Ch 24**: It's Demon Lord Time _(paragraphs 1–83)_
+- **Ch 25**: Evil Demon Lord Gubrothas _(paragraphs 1–78)_
+- **Ch 26**: A Broken-Hearted Demon Lord _(paragraphs 1–67)_
+- **Ch 27**: Big Wind Meet Go Big Bang _(paragraphs 1–60)_
+- **Ch 28**: Third Phase _(paragraphs 1–82)_
+- **Ch 29**: Evil Demon Sword Gubrothas _(paragraphs 1–81)_
+- **Ch 30**: A Healthy Team Dynamic _(paragraphs 1–91)_
+- **Ch 31**: Minaga's City Floor _(paragraphs 1–98)_
+- **Ch 32**: The Runemaiden _(paragraphs 1–70)_
+- **Ch 33**: Light, Death, Void _(paragraphs 1–70)_
+- **Ch 34**: For the Family _(paragraphs 1–78)_
+- **Ch 35**: Work Ethic _(paragraphs 1–73)_
+- **Ch 36**: Earthly Reunion _(paragraphs 1–96)_
+- **Ch 37**: Agree to Disagree _(paragraphs 1–72)_
+- **Ch 38**: A Truly Delusional Goal _(paragraphs 1–96)_
+- **Ch 39**: Newcomers To Earth _(paragraphs 1–80)_
+- **Ch 40**: Fun Times Ahead _(paragraphs 1–55)_
+- **Ch 41**: Finally Done _(paragraphs 1–104)_
+- **Ch 42**: Predictable Choice _(paragraphs 1–96)_
+- **Ch 43**: Cruel Trap Room _(paragraphs 1–93)_
+- **Ch 44**: Progress Is Nice _(paragraphs 1–79)_
+- **Ch 45**: Minaga's Labyrinth True Ending _(paragraphs 1–82)_
+- **Ch 46**: Big Spells! _(paragraphs 1–69)_
+- **Ch 47**: Many Minagas, Handle it! (Yes, I have made this reference before, sue me) _(paragraphs 1–70)_
+- **Ch 48**: Solo Battles _(paragraphs 1–65)_
+- **Ch 49**: A Difficult Lesson _(paragraphs 1–72)_
+- **Ch 50**: Third Phase! _(paragraphs 1–91)_
+- **Ch 51**: An Underhanded Strategy _(paragraphs 1–82)_
+- **Ch 52**: "Of course there is one." _(paragraphs 1–60)_
+- **Ch 53**: A Grand Achievement _(paragraphs 1–74)_
+- **Ch 54**: Minaga's Big Secret & Rewards _(paragraphs 1–64)_
+- **Ch 55**: Cradle _(paragraphs 1–78)_
+- **Ch 56**: A Viper's Assessment _(paragraphs 1–72)_
+- **Ch 57**: City Floor Forty _(paragraphs 1–73)_
+- **Ch 58**: Floor Forty-One _(paragraphs 1–87)_
+- **Ch 59**: Karmic Plague _(paragraphs 1–87)_
+- **Ch 60**: The Only Cure _(paragraphs 1–79)_
+- **Ch 61**: To Raze a Republic _(paragraphs 1–75)_
+- **Ch 62**: An Inspirational Experience _(paragraphs 1–73)_
+- **Ch 63**: An Upgrade with Layers _(paragraphs 1–62)_
+- **Ch 64**: Better Arrow = Better Person _(paragraphs 1–67)_
+- **Ch 65**: Dark Witch _(paragraphs 1–90)_
+- **Ch 66**: A Witch's Plan _(paragraphs 1–82)_
+- **Ch 67**: Something Reckless _(paragraphs 1–64)_
+- **Ch 68**: Fate Decided _(paragraphs 1–79)_
+- **Ch 69**: Rewarding Good Behavior _(paragraphs 1–77)_
+- **Ch 70**: Floor Forty-Two _(paragraphs 1–87)_
+- **Ch 71**: Level 230 Profession Skill Selection _(paragraphs 1–75)_
+- **Ch 72**: Meetings... So Many Meetings _(paragraphs 1–82)_
+- **Ch 73**: Level 230 Class Skill Selection _(paragraphs 1–54)_
+- **Ch 74**: A Bit of Testing _(paragraphs 1–61)_
+- **Ch 75**: Two More Lessons Learned _(paragraphs 1–57)_
+- **Ch 76**: To Respect Divine Authority _(paragraphs 1–98)_
+- **Ch 77**: Definitely Balanced _(paragraphs 1–83)_
+- **Ch 78**: "I Still Got It" _(paragraphs 1–85)_
+- **Ch 79**: Sacrifice & Dedication _(paragraphs 1–70)_
+- **Ch 80**: Dawnleaf _(paragraphs 1–82)_
+
+### BOOK 11
+
+- **Ch 1**: Time Skip Status _(paragraphs 1–66)_
+- **Ch 2**: Challenge Dungeons _(paragraphs 1–97)_
+- **Ch 3**: Colosseum of Mortals _(paragraphs 1–88)_
+- **Ch 4**: Kicking Off The Colosseum Arc _(paragraphs 1–91)_
+- **Ch 5**: A Second Day at the Colosseum _(paragraphs 1–88)_
+- **Ch 6**: To Inspire Fear _(paragraphs 1–63)_
+- **Ch 7**: Windows to the Soul _(paragraphs 1–63)_
+- **Ch 8**: Fear Gaze _(paragraphs 1–70)_
+- **Ch 9**: Gladiator _(paragraphs 1–53)_
+- **Ch 10**: Gladiatorial Debut _(paragraphs 1–79)_
+- **Ch 11**: The Merciful Doomfoot _(paragraphs 1–81)_
+- **Ch 12**: An Unexpected Opponent _(paragraphs 1–66)_
+- **Ch 13**: Benevolent Monk _(paragraphs 1–66)_
+- **Ch 14**: Concepts _(paragraphs 1–77)_
+- **Ch 15**: Monk Beating = Colosseum Loot _(paragraphs 1–98)_
+- **Ch 16**: A Man With A Plan _(paragraphs 1–62)_
+- **Ch 17**: Gladiator No More _(paragraphs 1–76)_
+- **Ch 18**: The End of Benevolence _(paragraphs 1–59)_
+- **Ch 19**: Paragon Preparations _(paragraphs 1–87)_
+- **Ch 20**: Benevolent Monk Rematch _(paragraphs 1–79)_
+- **Ch 21**: Images _(paragraphs 1–56)_
+- **Ch 22**: Willowood Clan _(paragraphs 1–68)_
+- **Ch 23**: A Small Speech _(paragraphs 1–54)_
+- **Ch 24**: Looking Forward _(paragraphs 1–79)_
+- **Ch 25**: The Championship Match Begins _(paragraphs 1–66)_
+- **Ch 26**: Warrior of Valhal _(paragraphs 1–68)_
+- **Ch 27**: Gauntlet of the Grand Champion _(paragraphs 1–70)_
+- **Ch 28**: Seven Champions & Side Quests _(paragraphs 1–73)_
+- **Ch 29**: The Gauntlet Begins _(paragraphs 1–73)_
+- **Ch 30**: Lightning Monarch _(paragraphs 1–66)_
+- **Ch 31**: Archmage _(paragraphs 1–63)_
+- **Ch 32**: Necromancer _(paragraphs 1–57)_
+- **Ch 33**: Undying _(paragraphs 1–65)_
+- **Ch 34**: Death & Flames _(paragraphs 1–64)_
+- **Ch 35**: Lord of the Hunt _(paragraphs 1–67)_
+- **Ch 36**: Tending to Wounds _(paragraphs 1–76)_
+- **Ch 37**: Artemis _(paragraphs 1–65)_
+- **Ch 38**: Umbra _(paragraphs 1–67)_
+- **Ch 39**: Warmaster _(paragraphs 1–68)_
+- **Ch 40**: To be a Grand Champion _(paragraphs 1–66)_
+- **Ch 41**: Warrior (1) _(paragraphs 1–80)_
+- **Ch 42**: Warrior (2) _(paragraphs 1–65)_
+- **Ch 43**: Warrior (3) _(paragraphs 1–75)_
+- **Ch 44**: Hunter vs. Warrior _(paragraphs 1–64)_
+- **Ch 45**: One Last Shot _(paragraphs 1–57)_
+- **Ch 46**: Hunter _(paragraphs 1–62)_
+- **Ch 47**: Rewards/Cost of the Impossible _(paragraphs 1–70)_
+- **Ch 48**: Backlash _(paragraphs 1–68)_
+- **Ch 49**: Package Deliveries _(paragraphs 1–91)_
+- **Ch 50**: The Test of Character Begins _(paragraphs 1–55)_
+- **Ch 51**: Confusing Stories _(paragraphs 1–57)_
+- **Ch 52**: Gaze _(paragraphs 1–45)_
+- **Ch 53**: Out of Hand _(paragraphs 1–50)_
+- **Ch 54**: Reunion _(paragraphs 1–62)_
+- **Ch 55**: Test of Character Fully Tested _(paragraphs 1–67)_
+- **Ch 56**: [Redacted] _(paragraphs 1–49)_
+- **Ch 57**: Super Secret Meeting _(paragraphs 1–64)_
+- **Ch 58**: Shameless Recruiting Tactics _(paragraphs 1–66)_
+- **Ch 59**: Aura-Measuring Contest _(paragraphs 1–82)_
+- **Ch 60**: Planning a New Approach _(paragraphs 1–68)_
+- **Ch 61**: Minaga's Nightmare Begins _(paragraphs 1–85)_
+- **Ch 62**: Three Limiters _(paragraphs 1–75)_
+- **Ch 63**: An Unmissable Opportunity _(paragraphs 1–62)_
+- **Ch 64**: Birds of a Feather _(paragraphs 1–90)_
+- **Ch 65**: The J***s Incident _(paragraphs 1–69)_
+- **Ch 66**: All Good Labyrinths Must Come To An End _(paragraphs 1–83)_
+- **Ch 67**: A Sandy World _(paragraphs 1–69)_
+- **Ch 68**: Wise Ideas _(paragraphs 1–72)_
+- **Ch 69**: House of the Architect _(paragraphs 1–73)_
+- **Ch 70**: Nevermore _(paragraphs 1–80)_
+- **Ch 71**: Merit Points _(paragraphs 1–70)_
+- **Ch 72**: How To Not Find a Pet _(paragraphs 1–85)_
+- **Ch 73**: A Cursed Student-Teacher Relationship _(paragraphs 1–54)_
+- **Ch 74**: To Study the Curse _(paragraphs 1–59)_
+- **Ch 75**: Classic Training _(paragraphs 1–55)_
+- **Ch 76**: To Feed Thy Curse _(paragraphs 1–64)_
+- **Ch 77**: The Prodigal Son Returns _(paragraphs 1–61)_
+- **Ch 78**: A More Holistic Approach _(paragraphs 1–49)_
+- **Ch 79**: Spectrum of Perception _(paragraphs 1–55)_
+- **Ch 80**: Nearly Halfway _(paragraphs 1–62)_
+- **Ch 81**: Unseen Arcane Hunter _(paragraphs 1–77)_
+- **Ch 82**: A Sense of Progress _(paragraphs 1–56)_
+- **Ch 83**: A Whole Lot of Mana _(paragraphs 1–56)_
+- **Ch 84**: A Peculiar Little Thing _(paragraphs 1–56)_
+- **Ch 85**: Checks & Balances _(paragraphs 1–60)_
+- **Ch 86**: A Corrosive Idea _(paragraphs 1–56)_
+- **Ch 87**: Temlat's Path _(paragraphs 1–86)_
+- **Ch 88**: The Child Who Is Not Embraced By the Planet Will Spread His Plague _(paragraphs 1–61)_
+- **Ch 89**: No Regrets _(paragraphs 1–75)_
+- **Ch 90**: Brittle _(paragraphs 1–66)_
+- **Ch 91**: A Black Heart _(paragraphs 1–54)_
+- **Ch 92**: Evaluation (1) _(paragraphs 1–76)_
+- **Ch 93**: Evaluation (2) _(paragraphs 1–104)_
+- **Ch 94**: An Ingenious Mind _(paragraphs 1–67)_
+
+### BOOK 12
+
+- **Ch 1**: To Be a Package Delivery Worker _(paragraphs 1–93)_
+- **Ch 2**: Odd Jobs Galore _(paragraphs 1–48)_
+- **Ch 3**: Special Delivery _(paragraphs 1–71)_
+- **Ch 4**: To Make Work Interesting _(paragraphs 1–56)_
+- **Ch 5**: Package Police _(paragraphs 1–49)_
+- **Ch 6**: "Pretty Good Fight." _(paragraphs 1–65)_
+- **Ch 7**: Branching Paths _(paragraphs 1–68)_
+- **Ch 8**: Infernal Baron _(paragraphs 1–65)_
+- **Ch 9**: Special Side Job _(paragraphs 1–62)_
+- **Ch 10**: Infinite Loop Agent _(paragraphs 1–66)_
+- **Ch 11**: Nevermore: On the Grindset _(paragraphs 1–59)_
+- **Ch 12**: A Twist to the Twist _(paragraphs 1–70)_
+- **Ch 13**: Nevermore: Best Courier Ever _(paragraphs 1–55)_
+- **Ch 14**: Miscalculation _(paragraphs 1–81)_
+- **Ch 15**: Legendary Courier _(paragraphs 1–71)_
+- **Ch 16**: Never Easy _(paragraphs 1–73)_
+- **Ch 17**: "What a twist." _(paragraphs 1–72)_
+- **Ch 18**: Forsaken Dragonkin _(paragraphs 1–58)_
+- **Ch 19**: The Art of the Deal (AKA Lying) _(paragraphs 1–81)_
+- **Ch 20**: The True Path to Godhood _(paragraphs 1–75)_
+- **Ch 21**: The All-Stars of the Challenge Dungeons _(paragraphs 1–66)_
+- **Ch 22**: Mysterious Better Boots _(paragraphs 1–57)_
+- **Ch 23**: Story Time _(paragraphs 1–54)_
+- **Ch 24**: Promise & Mark _(paragraphs 1–53)_
+- **Ch 25**: The Gang Back Together _(paragraphs 1–73)_
+- **Ch 26**: Floor Seventy-One _(paragraphs 1–62)_
+- **Ch 27**: Chief Overseer _(paragraphs 1–64)_
+- **Ch 28**: Level 260 Class Skill Selection _(paragraphs 1–84)_
+- **Ch 29**: Some Proper Bloody Hunting _(paragraphs 1–57)_
+- **Ch 30**: Approaching the End _(paragraphs 1–56)_
+- **Ch 31**: One Last Floor _(paragraphs 1–65)_
+- **Ch 32**: Floor Eighty _(paragraphs 1–79)_
+- **Ch 33**: Wartime _(paragraphs 1–66)_
+- **Ch 34**: Twin Emperor Identified _(paragraphs 1–71)_
+- **Ch 35**: Different Points of View (AKA the Laziest Chapter Title Possible) _(paragraphs 1–62)_
+- **Ch 36**: Lord of Hunger _(paragraphs 1–83)_
+- **Ch 37**: Twinhead Emperor _(paragraphs 1–64)_
+- **Ch 38**: Emperor vs. King _(paragraphs 1–67)_
+- **Ch 39**: One Tanky Bastard _(paragraphs 1–71)_
+- **Ch 40**: Independence Achieved _(paragraphs 1–62)_
+- **Ch 41**: Wind _(paragraphs 1–85)_
+- **Ch 42**: Winds of Change _(paragraphs 1–66)_
+- **Ch 43**: The Final Stretch _(paragraphs 1–97)_
+- **Ch 44**: The Calm Before the Leaderboards _(paragraphs 1–65)_
+- **Ch 45**: Leaderboards _(paragraphs 1–68)_
+- **Ch 46**: Peerless Conqueror of Nevermore _(paragraphs 1–91)_
+- **Ch 47**: Something Worth Celebrating _(paragraphs 1–63)_
+- **Ch 48**: A Little Get-Together _(paragraphs 1–73)_
+- **Ch 49**: A Proposal From the Heart _(paragraphs 1–78)_
+- **Ch 50**: An Unexpected Encounter _(paragraphs 1–72)_
+- **Ch 51**: Mysterious Boots & Dragon Princesses _(paragraphs 1–88)_
+- **Ch 52**: Heartfelt Conversations & Hidden Agendas _(paragraphs 1–77)_
+- **Ch 53**: Temporary Farewells _(paragraphs 1–86)_
+- **Ch 54**: Having a Cold One _(paragraphs 1–66)_
+- **Ch 55**: A Day of Forced Socialization in Nevermore City _(paragraphs 1–63)_
+- **Ch 56**: The Mystery Deepens _(paragraphs 1–104)_
+- **Ch 57**: Forbidden Knowledge _(paragraphs 1–90)_
+- **Ch 58**: Pillow Talk _(paragraphs 1–82)_
+- **Ch 59**: Time to Make History _(paragraphs 1–61)_
+- **Ch 60**: A Couple Of Major Oversights _(paragraphs 1–79)_
+- **Ch 61**: Demonic Soulspace Adventure: Cerulean Devil Edition _(paragraphs 1–73)_
+- **Ch 62**: Time to Head Home _(paragraphs 1–64)_
+- **Ch 63**: Post-Nevermore Status _(paragraphs 1–57)_
+- **Ch 64**: Years of Change _(paragraphs 1–74)_
+- **Ch 65**: Yggdrasil _(paragraphs 1–68)_
+- **Ch 66**: Demon Lore Galore _(paragraphs 1–63)_
+- **Ch 67**: Planting Seeds & Sandy's Return _(paragraphs 1–81)_
+- **Ch 68**: An All-New Haven _(paragraphs 1–68)_
+- **Ch 69**: The Dark Ones and He Who Knows _(paragraphs 1–74)_
+- **Ch 70**: Science Worm & Rolling With Rick _(paragraphs 1–89)_
+- **Ch 71**: Blood on the Ice _(paragraphs 1–69)_
+- **Ch 72**: Prima Preparations & Northpeak Wyvern _(paragraphs 1–80)_
+- **Ch 73**: Results of (Un)Intentional Assistance _(paragraphs 1–81)_
+- **Ch 74**: To Visit One's Parents _(paragraphs 1–89)_
+- **Ch 75**: Quality Family Time _(paragraphs 1–68)_
+- **Ch 76**: All Good Things Must Come to an End _(paragraphs 1–100)_
+
+### BOOK 13
+
+- **Ch 1**: To The Moon! _(paragraphs 1–66)_
+- **Ch 2**: Dark(?) Side of the Moon _(paragraphs 1–79)_
+- **Ch 3**: Lunewood Forest _(paragraphs 1–74)_
+- **Ch 4**: Vipers & Hunters _(paragraphs 1–66)_
+- **Ch 5**: Ghostvine _(paragraphs 1–72)_
+- **Ch 6**: Not An Egg _(paragraphs 1–80)_
+- **Ch 7**: The Sword of a Hero _(paragraphs 1–86)_
+- **Ch 8**: Back in the Laboratory _(paragraphs 1–72)_
+- **Ch 9**: Holiday is Over _(paragraphs 1–57)_
+- **Ch 10**: Board (Read: Bored) Meeting _(paragraphs 1–66)_
+- **Ch 11**: “Let the construction begin!” _(paragraphs 1–89)_
+- **Ch 12**: Union Oath 2.0 _(paragraphs 1–84)_
+- **Ch 13**: Prima Guardian Preparations _(paragraphs 1–62)_
+- **Ch 14**: Insecurities _(paragraphs 1–84)_
+- **Ch 15**: Hive Queens are Scary _(paragraphs 1–81)_
+- **Ch 16**: The Fine Line Between Cute and Terrifying _(paragraphs 1–72)_
+- **Ch 17**: Politics Still Suck _(paragraphs 1–69)_
+- **Ch 18**: Someone Just Had To _(paragraphs 1–69)_
+- **Ch 19**: Vision, Phones, & End of World Congress _(paragraphs 1–54)_
+- **Ch 20**: A Very Black Blade _(paragraphs 1–79)_
+- **Ch 21**: Favors Owed & One Last Surprise _(paragraphs 1–62)_
+- **Ch 22**: An Emotional Plan _(paragraphs 1–79)_
+- **Ch 23**: Mysterious Third Party _(paragraphs 1–68)_
+- **Ch 24**: Prima Guardian Cometh _(paragraphs 1–67)_
+- **Ch 25**: The Prima Guardian Event Begins _(paragraphs 1–62)_
+- **Ch 26**: Accelerated Difficulty _(paragraphs 1–67)_
+- **Ch 27**: Prima Guardian (1) _(paragraphs 1–61)_
+- **Ch 28**: Prima Guardian (2) _(paragraphs 1–72)_
+- **Ch 29**: Prima Guardian (3) _(paragraphs 1–62)_
+- **Ch 30**: Prima Guardian (4) _(paragraphs 1–66)_
+- **Ch 31**: Prima Guardian (5) _(paragraphs 1–68)_
+- **Ch 32**: Prima Guardian (6) _(paragraphs 1–51)_
+- **Ch 33**: Prima Guardian Aftermath _(paragraphs 1–58)_
+- **Ch 34**: Level 290 Hunter Skill Selection _(paragraphs 1–61)_
+- **Ch 35**: Most Challenging Skill Selection Yet _(paragraphs 1–63)_
+- **Ch 36**: Within the Prima Vessel _(paragraphs 1–78)_
+- **Ch 37**: Planetary Pylon _(paragraphs 1–67)_
+- **Ch 38**: Prima Guardian Loot & Teleporter _(paragraphs 1–80)_
+- **Ch 39**: A Galaxy to Explore _(paragraphs 1–51)_
+- **Ch 40**: The Commander, the Mage, & the Savior _(paragraphs 1–78)_
+- **Ch 41**: How the Alliance Works &a Synergistic Society _(paragraphs 1–70)_
+- **Ch 42**: Assistance Has Arrived _(paragraphs 1–80)_
+- **Ch 43**: Heavenly Tribulation _(paragraphs 1–61)_
+- **Ch 44**: Jake & Covert Galaxy Politicking _(paragraphs 1–92)_
+- **Ch 45**: A Gray Flag _(paragraphs 1–46)_
+- **Ch 46**: A Bright World _(paragraphs 1–75)_
+- **Ch 47**: It's Hard Being This Weak _(paragraphs 1–69)_
+- **Ch 48**: Voice of the One _(paragraphs 1–79)_
+- **Ch 49**: Equal Contributors _(paragraphs 1–65)_
+- **Ch 50**: A Bright Near Future _(paragraphs 1–54)_
+- **Ch 51**: Methodologies of War _(paragraphs 1–60)_
+- **Ch 52**: Black Flag _(paragraphs 1–62)_
+- **Ch 53**: The Impetus Takes Flight _(paragraphs 1–56)_
+- **Ch 54**: Incompetence All Around _(paragraphs 1–62)_
+- **Ch 55**: An Obvious Trap _(paragraphs 1–65)_
+- **Ch 56**: Putting on a Show _(paragraphs 1–58)_
+- **Ch 57**: A Very Interesting Recording _(paragraphs 1–57)_
+- **Ch 58**: Keeping Up the Good Fight _(paragraphs 1–62)_
+- **Ch 59**: Jake the Beta Tester _(paragraphs 1–58)_
+- **Ch 60**: The Concept of Desolation _(paragraphs 1–52)_
+- **Ch 61**: Advanced Meal Prepping _(paragraphs 1–58)_
+- **Ch 62**: Understanding the Scales of Desolation _(paragraphs 1–59)_
+- **Ch 63**: Something Incredibly Questionable _(paragraphs 1–63)_
+- **Ch 64**: Bound to Happen _(paragraphs 1–68)_
+- **Ch 65**: The Cost of Saving a Friend _(paragraphs 1–83)_
+- **Ch 66**: Doctor's Orders _(paragraphs 1–78)_
+- **Ch 67**: A Tough Job To Do _(paragraphs 1–77)_
+- **Ch 68**: Not a Good Start _(paragraphs 1–54)_
+- **Ch 69**: An Old Man's Measured Approach _(paragraphs 1–67)_
+- **Ch 70**: Setting People Straight _(paragraphs 1–61)_
+- **Ch 71**: A Good Faction & Developing Situation _(paragraphs 1–52)_
+- **Ch 72**: Unsettling Whispers _(paragraphs 1–61)_
+- **Ch 73**: A Perplexing Creature _(paragraphs 1–71)_
+- **Ch 74**: Durability Test _(paragraphs 1–65)_
+- **Ch 75**: A Perilous Escape From Desolation _(paragraphs 1–55)_
+- **Ch 76**: Rightful Burden _(paragraphs 1–53)_
+- **Ch 77**: King _(paragraphs 1–67)_
+- **Ch 78**: After the Fall _(paragraphs 1–66)_
+- **Ch 79**: Intelligence Work _(paragraphs 1–61)_
+
+### BOOK 14
+
+- **Ch 1**: A False God & Proactive Measures _(paragraphs 1–70)_
+- **Ch 2**: Discussing the Future of the Milky Way Galaxy _(paragraphs 1–47)_
+- **Ch 3**: The Most Important Question _(paragraphs 1–53)_
+- **Ch 4**: To Lock Down One's Enemy _(paragraphs 1–67)_
+- **Ch 5**: Arrow Crafting: Nightmare Difficulty _(paragraphs 1–45)_
+- **Ch 6**: An Impetus of Possibilities _(paragraphs 1–48)_
+- **Ch 7**: Administrator’s Seal of the Exalted Prima _(paragraphs 1–50)_
+- **Ch 8**: Momentum in All Things _(paragraphs 1–54)_
+- **Ch 9**: Exactly What He Wants _(paragraphs 1–73)_
+- **Ch 10**: A Grand Scheme _(paragraphs 1–62)_
+- **Ch 11**: Nothing Ever Goes Fully According to Plan _(paragraphs 1–48)_
+- **Ch 12**: Something Stupid (?) _(paragraphs 1–63)_
+- **Ch 13**: Great Minds Think Alike _(paragraphs 1–66)_
+- **Ch 14**: A Day at the Lodge _(paragraphs 1–50)_
+- **Ch 15**: Celebration _(paragraphs 1–69)_
+- **Ch 16**: The Magical Conference Call Begins _(paragraphs 1–65)_
+- **Ch 17**: A Tale of Half-Truths _(paragraphs 1–77)_
+- **Ch 18**: A Suspiciously Productive Meeting _(paragraphs 1–56)_
+- **Ch 19**: A Real Royal Mess _(paragraphs 1–64)_
+- **Ch 20**: Countless Considerations _(paragraphs 1–44)_
+- **Ch 21**: Importance of Trust _(paragraphs 1–59)_
+- **Ch 22**: Valhal Alchemy Intermission _(paragraphs 1–49)_
+- **Ch 23**: Extreme Progress _(paragraphs 1–57)_
+- **Ch 24**: Dark Clouds Over Primordial-4 _(paragraphs 1–58)_
+- **Ch 25**: A Proper Greeting _(paragraphs 1–53)_
+- **Ch 26**: Worst Chosen in History _(paragraphs 1–67)_
+- **Ch 27**: Three Theories _(paragraphs 1–62)_
+- **Ch 28**: The Malefic Viper vs Yip of Yore (1) _(paragraphs 1–56)_
+- **Ch 29**: The Malefic Viper vs Yip of Yore (2) _(paragraphs 1–60)_
+- **Ch 30**: The Malefic Viper vs Yip of Yore (3) _(paragraphs 1–74)_
+- **Ch 31**: The Wall _(paragraphs 1–80)_
+- **Ch 32**: A Proper Reintroduction _(paragraphs 1–82)_
+- **Ch 33**: A Relationship Doomed From the Start _(paragraphs 1–76)_
+- **Ch 34**: Chaos Across the Milky Way _(paragraphs 1–69)_
+- **Ch 35**: Gifts From the Heavens _(paragraphs 1–60)_
+- **Ch 36**: A Hot Way Down _(paragraphs 1–57)_
+- **Ch 37**: Bargain & Choice _(paragraphs 1–68)_
+- **Ch 38**: Worthy of Being Called Rivals _(paragraphs 1–52)_
+- **Ch 39**: Jake Thayne vs Ell'Hakan (1) _(paragraphs 1–63)_
+- **Ch 40**: Jake Thayne vs Ell'Hakan (2) _(paragraphs 1–55)_
+- **Ch 41**: Jake Thayne vs Ell'Hakan (3) _(paragraphs 1–61)_
+- **Ch 42**: Jake Thayne vs Ell'Hakan (4) _(paragraphs 1–58)_
+- **Ch 43**: Jake Thayne vs Ell'Hakan (5) _(paragraphs 1–73)_
+- **Ch 44**: Primal Hunter vs Celestial Child (6) _(paragraphs 1–78)_
+- **Ch 45**: Primal Hunter vs Celestial Child (7) _(paragraphs 1–60)_
+- **Ch 46**: Primal Hunter vs Celestial Child (8) _(paragraphs 1–65)_
+- **Ch 47**: Primal Hunter vs Celestial Child (9) _(paragraphs 1–74)_
+- **Ch 48**: Primal Hunter vs Celestial Child (10) _(paragraphs 1–68)_
+- **Ch 49**: Scattering Starlight _(paragraphs 1–72)_
+- **Ch 50**: Primal Hunter vs Augur's Guardian (1) _(paragraphs 1–60)_
+- **Ch 51**: A Warrior's Return _(paragraphs 1–62)_
+- **Ch 52**: The War of the Milky Way Galaxy _(paragraphs 1–65)_
+- **Ch 53**: Doing A Bit of Catch-Up _(paragraphs 1–63)_
+- **Ch 54**: A Hearty Conversation _(paragraphs 1–50)_
+- **Ch 55**: Office Meeting _(paragraphs 1–70)_
+- **Ch 56**: Long Overdue _(paragraphs 1–62)_
+- **Ch 57**: A Historic City _(paragraphs 1–84)_
+- **Ch 58**: More Questions Than Answers _(paragraphs 1–75)_
+- **Ch 59**: A Journey Down Memory Lane _(paragraphs 1–91)_
+- **Ch 60**: To Leave Empty-Handed _(paragraphs 1–70)_
+- **Ch 61**: A Sagacious Opportunity _(paragraphs 1–78)_
+- **Ch 62**: One Final Lesson _(paragraphs 1–56)_
+- **Ch 63**: A Harsh Lesson _(paragraphs 1–77)_
+- **Ch 64**: Something New _(paragraphs 1–63)_
+- **Ch 65**: A Whole New World _(paragraphs 1–55)_
+- **Ch 66**: A Final Gift & Taking Status _(paragraphs 1–62)_
+- **Ch 67**: Bombshells _(paragraphs 1–59)_
+- **Ch 68**: Recap Time with Villy _(paragraphs 1–63)_
+- **Ch 69**: Bow Quest _(paragraphs 1–68)_
+- **Ch 70**: Construction Site Inspection _(paragraphs 1–81)_
+- **Ch 71**: Thieves at the Lodge _(paragraphs 1–74)_
+- **Ch 72**: Bow Quest Completed! _(paragraphs 1–76)_
+
+### BOOK 15
+
+- **Ch 1**: The "Negotiations" Begins _(paragraphs 1–65)_
+- **Ch 2**: One Final Gambit _(paragraphs 1–60)_
+- **Ch 3**: Question(s) of Trust _(paragraphs 1–64)_
+- **Ch 4**: Breakdown in Negotiations _(paragraphs 1–69)_
+- **Ch 5**: Reluctant Choices _(paragraphs 1–56)_
+- **Ch 6**: Unwanted Reunion _(paragraphs 1–57)_
+- **Ch 7**: Carmen Used Runemaiden! It's Super _(paragraphs 1–61)_
+- **Ch 8**: No Mercy _(paragraphs 1–62)_
+- **Ch 9**: An Unfortunate Child _(paragraphs 1–57)_
+- **Ch 10**: Finally All Over _(paragraphs 1–61)_
+- **Ch 11**: Only a Few Loose Ends Left _(paragraphs 1–66)_
+- **Ch 12**: Ambitious Plans _(paragraphs 1–68)_
+- **Ch 13**: Across the 93rd Universe _(paragraphs 1–62)_
+- **Ch 14**: Stark Differences _(paragraphs 1–55)_
+- **Ch 15**: Approaching Its End _(paragraphs 1–56)_
+- **Ch 16**: A Careful Balance _(paragraphs 1–73)_
+- **Ch 17**: A Very Dangerous Question _(paragraphs 1–96)_
+- **Ch 18**: Happiness _(paragraphs 1–55)_
+- **Ch 19**: Truly Relaxed _(paragraphs 1–62)_
+- **Ch 20**: A Wonderful Place _(paragraphs 1–78)_
+- **Ch 21**: Time to Open Up _(paragraphs 1–76)_
+- **Ch 22**: One Last Meeting _(paragraphs 1–62)_
+- **Ch 23**: Out of This Universe _(paragraphs 1–78)_
+- **Ch 24**: Importance of Status _(paragraphs 1–71)_
+- **Ch 25**: Impeccable Comedic Timing _(paragraphs 1–63)_
+- **Ch 26**: Private Discussions of Vastly _(paragraphs 1–85)_
+- **Ch 27**: The Sword Saint's Vampire Adventure _(paragraphs 1–64)_
+- **Ch 28**: A Quality Week _(paragraphs 1–59)_
+- **Ch 29**: Old Man Vibes _(paragraphs 1–80)_
+- **Ch 30**: "Do we really need to bring that guy?” _(paragraphs 1–70)_
+- **Ch 31**: A Voyage Through the Stars _(paragraphs 1–85)_
+- **Ch 32**: The Pantheon of Life _(paragraphs 1–71)_
+- **Ch 33**: Destination Reached _(paragraphs 1–68)_
+- **Ch 34**: Delegation's Arrival _(paragraphs 1–72)_
+- **Ch 35**: Leaves _(paragraphs 1–74)_
+- **Ch 36**: Divine Gift Exchange _(paragraphs 1–92)_
+- **Ch 37**: Nervousness _(paragraphs 1–67)_
+- **Ch 38**: Beauty & Brain _(paragraphs 1–63)_
+- **Ch 39**: "To be a gag gift, or not a gag gift, that is the question." -A worried Jake _(paragraphs 1–57)_
+- **Ch 40**: Swords, Vines, & Birds _(paragraphs 1–71)_
+- **Ch 41**: Peak Fantasy _(paragraphs 1–65)_
+- **Ch 42**: Split Up Once More _(paragraphs 1–65)_
+- **Ch 43**: First Archery Lesson _(paragraphs 1–69)_
+- **Ch 44**: Conceptualizing Concepts _(paragraphs 1–62)_
+- **Ch 45**: Perception Best Stat _(paragraphs 1–58)_
+- **Ch 46**: An Intrinsic Relationship _(paragraphs 1–64)_
+- **Ch 47**: Introduction to the Hunting Grounds _(paragraphs 1–56)_
+- **Ch 48**: Enemies On All Sides _(paragraphs 1–57)_
+- **Ch 49**: Angry Birds _(paragraphs 1–65)_
+- **Ch 50**: An Odd Little Encounter _(paragraphs 1–53)_
+- **Ch 51**: Sos _(paragraphs 1–47)_
+- **Ch 52**: Misjudgments _(paragraphs 1–82)_
+- **Ch 53**: Simivita Chieftain _(paragraphs 1–60)_
+- **Ch 54**: Classification Change _(paragraphs 1–65)_
+- **Ch 55**: Simivita Island: Outer Region _(paragraphs 1–60)_
+- **Ch 56**: The Beginning of a New Multiversal _(paragraphs 1–67)_
+- **Ch 57**: Creeping Death _(paragraphs 1–56)_
+- **Ch 58**: Simivita Warlord _(paragraphs 1–61)_
+- **Ch 59**: Expectations vs. Reality _(paragraphs 1–63)_
+- **Ch 60**: A Storm of Feathers _(paragraphs 1–53)_
+- **Ch 61**: Limiting Possibilities _(paragraphs 1–53)_
+- **Ch 62**: "Great... just great." _(paragraphs 1–60)_
+- **Ch 63**: Retreat _(paragraphs 1–79)_
+- **Ch 64**: Archery Upgrade Successfully Failed _(paragraphs 1–52)_
+- **Ch 65**: Ree-Covered _(paragraphs 1–70)_
+- **Ch 66**: His Lordship, The Draconic Crocolisk _(paragraphs 1–56)_
+- **Ch 67**: Craters _(paragraphs 1–54)_
+- **Ch 68**: Emeraldclaw Prideleader _(paragraphs 1–65)_
+- **Ch 69**: Defensive Measures of Tree Monsters _(paragraphs 1–56)_
+- **Ch 70**: Rain & Smoke _(paragraphs 1–75)_
+- **Ch 71**: A Diabolical Strategy _(paragraphs 1–75)_
+- **Ch 72**: More Complicated Than First Assumed _(paragraphs 1–69)_
+- **Ch 73**: Vault _(paragraphs 1–62)_
+- **Ch 74**: Psychological Warfare _(paragraphs 1–71)_
+- **Ch 75**: "Is this really all you got?" _(paragraphs 1–52)_
+- **Ch 76**: Shadow Realm _(paragraphs 1–60)_
+- **Ch 77**: Umbral Influence _(paragraphs 1–64)_
+- **Ch 78**: Limitations of the Human Body _(paragraphs 1–62)_
+- **Ch 79**: Weakness Overcome _(paragraphs 1–67)_
+- **Ch 80**: Cloak & Katars _(paragraphs 1–60)_
+- **Ch 81**: Event Horizon _(paragraphs 1–57)_
+
+### BOOK 16
+
+- **Ch 1**: Friends in High Places _(paragraphs 1–78)_
+- **Ch 2**: Little Fella _(paragraphs 1–80)_
+- **Ch 3**: Secrets Disclosed _(paragraphs 1–74)_
+- **Ch 4**: Girl Scary _(paragraphs 1–83)_
+- **Ch 5**: Mask & Bow _(paragraphs 1–74)_
+- **Ch 6**: The Future of the Multiverse _(paragraphs 1–68)_
+- **Ch 7**: Two Small Sprouts _(paragraphs 1–79)_
+- **Ch 8**: Expansion Plans _(paragraphs 1–73)_
+- **Ch 9**: A Bloody Hard Time _(paragraphs 1–66)_
+- **Ch 10**: The Power of Blood _(paragraphs 1–68)_
+- **Ch 11**: A Burst of Venom _(paragraphs 1–56)_
+- **Ch 12**: Return of the King 2: Gold Edition _(paragraphs 1–66)_
+- **Ch 13**: A Life of Two Masks _(paragraphs 1–66)_
+- **Ch 14**: Nevermore Party Party Invites _(paragraphs 1–69)_
+- **Ch 15**: Quite a Unique Party _(paragraphs 1–81)_
+- **Ch 16**: A Proper Reunion Party _(paragraphs 1–80)_
+- **Ch 17**: New Attack & Two Matters to Address _(paragraphs 1–78)_
+- **Ch 18**: Actually Pretty Decent _(paragraphs 1–76)_
+- **Ch 19**: Innate Advantages _(paragraphs 1–74)_
+- **Ch 20**: A Day in Holstred's Life Full of Surprises _(paragraphs 1–112)_
+- **Ch 21**: Beneath the Dark Heavens _(paragraphs 1–63)_
+- **Ch 22**: Perplexing Plots Across the Milky _(paragraphs 1–91)_
+- **Ch 23**: Laying Much Groundwork _(paragraphs 1–51)_
+- **Ch 24**: Change _(paragraphs 1–55)_
+- **Ch 25**: Royal Decree _(paragraphs 1–68)_
+- **Ch 26**: Relationship _(paragraphs 1–101)_
+- **Ch 27**: A Successful Diplomatic Mission _(paragraphs 1–77)_
+- **Ch 28**: Level 320 Profession Skill Selection _(paragraphs 1–62)_
+- **Ch 29**: Undesired Recognition _(paragraphs 1–92)_
+- **Ch 30**: Invocation Experimentation _(paragraphs 1–56)_
+- **Ch 31**: An Application That Has to be Tested _(paragraphs 1–70)_
+- **Ch 32**: "It's a date." _(paragraphs 1–82)_
+- **Ch 33**: A Moment of Prayer _(paragraphs 1–78)_
+- **Ch 34**: A Companion for Life _(paragraphs 1–69)_
+- **Ch 35**: A Bow for a Bright Future _(paragraphs 1–78)_
+- **Ch 36**: Something Worth Celebrating _(paragraphs 1–76)_
+- **Ch 37**: Good Start So Far _(paragraphs 1–78)_
+- **Ch 38**: A Dish to Remember _(paragraphs 1–72)_
+- **Ch 39**: Just Dessert _(paragraphs 1–77)_
+- **Ch 40**: Not One Calm Day _(paragraphs 1–89)_
+- **Ch 41**: A Ritual Performed in Haste _(paragraphs 1–61)_
+- **Ch 42**: The Result of the Ritual _(paragraphs 1–72)_
+- **Ch 43**: Planeswarper _(paragraphs 1–78)_
+- **Ch 44**: Seeker _(paragraphs 1–60)_
+- **Ch 45**: Operation Moonfall _(paragraphs 1–73)_
+- **Ch 46**: Caught a Good One _(paragraphs 1–87)_
+- **Ch 47**: Ideal Learning Environment _(paragraphs 1–69)_
+- **Ch 48**: A Moment to be Humbled _(paragraphs 1–69)_
+- **Ch 49**: Long Range Archery _(paragraphs 1–85)_
+- **Ch 50**: A Peculiar Visitor _(paragraphs 1–94)_
+- **Ch 51**: Divine & Dangerous Oddballs _(paragraphs 1–83)_
+- **Ch 52**: Vortex Lance _(paragraphs 1–80)_
+- **Ch 53**: Jasper, A Blessed Little Guy _(paragraphs 1–72)_
+- **Ch 54**: Minaga the Messenger _(paragraphs 1–86)_
+- **Ch 55**: Nightmare of the Olthorn _(paragraphs 1–63)_
+- **Ch 56**: Job Transfer _(paragraphs 1–82)_
+- **Ch 57**: A Retrospective Moment _(paragraphs 1–55)_
+- **Ch 58**: Trouble in the Void _(paragraphs 1–74)_
+- **Ch 59**: An Una-Void-Able Gamble _(paragraphs 1–74)_
+- **Ch 60**: An Extremely Perplexing Situation _(paragraphs 1–80)_
+- **Ch 61**: Unexplainable Motives & Culprits _(paragraphs 1–73)_
+- **Ch 62**: Maybe Kidnapping Isn't That Bad _(paragraphs 1–69)_
+- **Ch 63**: Knowledge Gap _(paragraphs 1–79)_
+- **Ch 64**: The Older & Wiser Friend _(paragraphs 1–69)_
+- **Ch 65**: A Long-awaited Conversation _(paragraphs 1–66)_
+- **Ch 66**: Emotions Are Complicated _(paragraphs 1–81)_
+- **Ch 67**: Questionable Trip _(paragraphs 1–74)_
+- **Ch 68**: Inflammatory Statement _(paragraphs 1–73)_
+- **Ch 69**: Unintentional Display of Power _(paragraphs 1–69)_
+- **Ch 70**: Back In the Saddle _(paragraphs 1–55)_
+- **Ch 71**: "Healthy For You." _(paragraphs 1–76)_
+- **Ch 72**: The Calm Before the Lesson _(paragraphs 1–61)_
+- **Ch 73**: A Chosen's Lesson _(paragraphs 1–61)_
+- **Ch 74**: Mental Fortitude Training _(paragraphs 1–51)_
+- **Ch 75**: Evaluating Feedback _(paragraphs 1–63)_
+- **Ch 76**: Wine Bottle of Beer _(paragraphs 1–70)_
+- **Ch 77**: Light _(paragraphs 1–92)_
+
+---
+
