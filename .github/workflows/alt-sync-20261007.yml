@@ -10,19 +10,19 @@ permissions:
 
 jobs:
   sync:
-    if: github.event_name == 'workflow_dispatch' || github.event.head_commit.message == 'Run ALT sync patcher 2026-10-07'
+    if: github.event_name == 'workflow_dispatch' || github.event.head_commit.message == 'Run ALT ledger repair 2026-10-07'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
         with:
           fetch-depth: 0
-      - name: Apply sync patch
-        run: python .github/alt_sync_20261007_v2.py
-      - name: Commit synchronized canon
+      - name: Repair ALT sync ledger receipt
+        run: python .github/alt_sync_ledger_fix.py
+      - name: Commit ledger repair
         run: |
           git config user.name "Pathweave Sync"
           git config user.email "actions@users.noreply.github.com"
-          git add -A
+          git add canons/ALT/11_LIVE_SESSION_LEDGER.md
           git diff --cached --check
-          git commit -m "ALT-SYNC-20261007-007: checkpoint and merge live canon"
+          git commit -m "ALT-SYNC-20261007-007: repair ledger receipt"
           git push origin main
