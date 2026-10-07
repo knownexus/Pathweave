@@ -1,62 +1,88 @@
-\# ALT — 00\_CURRENT\_STATE
+# ALT — 00_CURRENT_STATE
 
-\*\*BRANCH GUARD:\*\* ALT persistent canon only. Never use this file to update MAIN.
+**BRANCH GUARD:** ALT persistent canon only. Never use this file to update MAIN.
 
-\#\# Save Metadata  
-\- Branch ID: \*\*ALT\*\*.  
-\- Parent fork: MAIN \`CP-20261002-004 / SYNC-20261002-003\`.  
-\- Last checkpoint ID: \*\*ALT-CP-20261006-006\*\*.  
-\- Last canon sync ID: \*\*ALT-SYNC-20261006-006\*\*.  
-\- Last updated: \*\*ALT-SYNC-20261006-006 — cleaned Alt1b branch correction/continuation merged and verified\*\*.  
-\- Last sync attempt: \*\*ALT-SYNC-20261006-006 — COMPLETE / SOURCE VERIFIED\*\*.  
-\- Pending ALT ledger checkpoints: \*\*0\*\*.  
-\- Source coverage: \*\*SOURCE VERIFIED\*\* through cleaned branch source \`Branch\_Alt1b\_ordered\_clean.json\` (exported \`2026-10-06T19:16:01.740Z\`). Retained logical turns \*\*65–109\*\* are ordered/complete; active source seq \*\*161–295\*\*. The cleaner removed 45 exact duplicate user rows and the stale parent-branch turn-65 container at source seq 30–32.
+## Save Metadata
+- Branch ID: **ALT**.
+- Parent fork: MAIN `CP-20261002-004 / SYNC-20261002-003`.
+- Last checkpoint ID: **ALT-CP-20261007-007**.
+- Last fully merged canon sync ID: **ALT-SYNC-20261006-006**.
+- Checkpoint 007 status: **PENDING / SOURCE VERIFIED**. Its exact deltas override stale long-term ALT canon until the next full sync.
+- Pending ALT checkpoints: **1**.
+- Source receipts: `transcript_archive/IMPORT_20261007_PACKET2_BRIDGE_SOURCE_RECEIPT.md` and `transcript_archive/IMPORT_20261007_PACKET1_SESSION_SOURCE_RECEIPT.md`.
+- Chronology correction: the user-supplied `1_`/`2_` filename order conflicts with exact source continuity. Packet-2 turn 50 is message ID `bbb21741-9f0e-4748-b19d-df8b324d1fb0`, exactly the start of already-merged ALT-CP-20261006-006. Canon order is therefore **packet-2 unique bridge → ALT-SYNC-006 → packet-1 continuation**. No duplicated overlap is imported.
 
-\#\# Exac\#\# Exact Current Scene  
-\- Nevermore main progression remains complete through \*\*Floor 100\*\*; the party remains voluntarily inside with substantial time available.  
-\- Current foreground is \*\*Villy's prepared alchemy laboratory inside Nevermore\*\*. Phill, Villy and Jake are present. Aeon is no longer present in the lab scene.  
-\- The cleaned branch continuation supersedes the previously imported stale parent turn-65 Eve/Alice endpoint. Earlier supported Eve/Alice material remains canon, but the active branch continued into Valdemar fundamentals training and then Villy's potion/alchemy lesson.  
-\- Jake was cleanly knocked unconscious near the end of the fundamentals spar, was caught before a bad fall, then woke/recovered enough to banter and participate in the alchemy lesson. No lasting injury is established; he remains in recovery from the spar's blunt-trauma/concussion-like effects.
+## Exact Current Scene
+- Nevermore Floor 100 remains complete; the group remains voluntarily inside.
+- Current foreground is after the continued alchemy/training/reunion sequence. Present: **Phill, Mira, Art, Goddess Artemis, Jake, Villy and Valdemar**.
+- Valdemar has just replayed and critiqued the earlier Phill/Jake training fight for Mira, Art and Artemis, who had **not** witnessed the original Valdemar training or Jake fight.
+- Latest spoken line: **Valdemar: “But they're doing different stupid shit now.”**
+- Session-local POV ended on `/pov Phill`; POV is presentation state, not story canon.
 
-\#\# Current Phill State  
-\- Phill has \*\*eight confirmed Transcendences\*\* in ALT; no new Transcendence occurs in this continuation.  
-\- Direct-interface thread acclimation remains established at \*\*475 exact simultaneous threads/channels\*\* as the highest exact demonstrated count in that earlier Eve/Nevermore context; this continuation does not establish a higher exact count.  
-\- \*\*\[Appraisal of Form, Record, Path, and Function\] — Mythical\*\* evolved from \`\[Appraisal of Form, Record, and Path\] — Legendary\` during Villy's first-principles alchemy lesson after Phill deliberately integrated alchemical function/interaction into the skill through his Bloodline and related appraisal/crafting abilities.  
-\- The evolved appraisal evaluates legitimately available form, Records, developmental Path, functional properties, compatibility and relevant interactions. During genuine observed use/reaction it can distinguish roles such as substrate, catalyst, carrier, active property, contaminant, affinity pressure, stabilizer and consequential dependency. Repeated direct exposure can refine functional profiles. It does \*\*not\*\* grant unknown recipes, inaccessible Records, or unsupported properties; inference remains inference.  
-\- No new level, attribute value, resource total, title, equipment state or free-point change is established.
+## Phill — Current Mechanical / Combat State
+- Phill remains at **eight confirmed Transcendences**. No new level, attributes, title, equipment, profession or Transcendence is established by these imports.
+- `[Appraisal of Form, Record, Path, and Function] — Mythical` remains current; packet 1 confirms extended use but does not contain the evolution event itself.
+- **512 distinct cognitive threads are now stable** and settle almost effortlessly. Above 512 remains usable but increasingly costly. No System skill/title was awarded for this capacity.
+- During seven uninterrupted days of Valdemar training, Phill shifted from cognitive width to depth: one thread was trained to carry increasingly compressed combat truth until **one thread could keep up with Valdemar's live combat information burden**, where roughly 256 had previously been required merely to track him.
+- Phill learned state/context handoff so a cognitive process can survive a fatigued thread/substrate rather than restarting.
+- General decision architecture established in-source: **Truth → Importance → Control → Uncertainty → Action → Update**. Preserve uncertainty rather than silently converting it into certainty. This is not a named System skill.
+- Phill uses bounded soul-space/state-space combat models and preserves legitimate knowledge limits. Jake/Villy models are tools, not people and not evidence of knowledge their real counterparts lack.
+- Phill now **genuinely enjoys fighting itself**; he describes fighting as no longer a constant cognitive drain and later calls it **cathartic**. This is character/combat development, not a new System effect.
 
-\#\# Valdemar Fundamentals / Jake Spar  
-\- Phill's ongoing no-skills fundamentals training with Valdemar advanced through an extended spar against Jake. Phill learned to treat \*\*what is actually consequential now\*\*—load, dependency, structure, preparation, attack, recovery or environment—as the unit rather than named techniques.  
-\- Demonstrated applications included weaponizing environmental expectations, form-transition geometry, redirecting existing movement/force, attacking setup/dependencies, mana-supported strikes that reduce visible mechanical loading, deliberately abandoning self-imposed constraints when they cease to help, and choosing the simple answer when it is correct.  
-\- Phill eventually knocked Jake unconscious with a clean mana-supported temple strike after Jake's fatigue created a real opening. Valdemar explicitly approved that Phill did not insult Jake by holding back or giving him false mercy.  
-\- Valdemar's principal critique: Phill can spend too long building elegant lessons/patterns, preserve unnecessary self-imposed constraints, become dependent on mana/form tricks, deliberately pay real costs to sell a lie, and exploit knowledge of familiar opponents that may not transfer to unknown ones. Going forward Valdemar will judge not merely whether an action works, but \*\*what it cost, what it depended on, and whether a simpler answer existed\*\*.  
-\- Phill asked what Jake did well. Valdemar credited Jake's repeated adaptation, widening from solving Phill to solving the whole fight, learning to fight honestly while tired, making Phill pay for pressure, extracting value from lost exchanges, and staying grounded in what was actually present. Phill and Jake reaffirmed mutual enjoyment of fighting each other and an open future rematch; their bond remains explicitly brother-like/non-romantic.
+## Valdemar Training / Mentorship
+- Valdemar's training progressed from ordinary fundamentals into width→depth cognition, recursive correction and messy-objective combat.
+- Valdemar's core compression question became: **“How much truth can one thought carry?”**
+- Valdemar's rapport with Phill has deepened into clear trainer/student mentorship. Narration joking that Valdemar “adopted” Phill is **not literal familial adoption**.
+- The curriculum now includes changing objectives, bad terrain, protected objects/people, passing/stalling/escaping/stealing opponents, unfamiliar opponents, misinformation, weapons, skills, multiple enemies and combinations thereof.
+- The first messy-objective exercise versus Jake used three Jake win routes: cross the marked line, break the ceramic cup, or keep the metal token from Phill. Phill's task was to prevent all three; he had no separate explicit win condition. The later replay is review/corroboration, not a second occurrence of the fight.
 
-\#\# Villy Alchemy Lesson — Current  
-\- Phill asked Villy for a potions class; Villy moved them to a prepared working alchemy lab and began from first principles rather than recipes.  
-\- Working restorative architecture for the exercise: restorative resource/potential, routing or preferential uptake, catalysis/body-use, and a stable delivery medium. Efficiency means spending nothing that fails to meaningfully contribute to the desired result, not merely minimizing raw energy cost.  
-\- Medium categories discussed/test-planned: neutral carrier, affinity-active carrier, protective carrier and conditional-release carrier. Choice depends on patient, job, environment, compatibility, failure tolerance and payload stability rather than a universal “best” medium.  
-\- Phill raised the case of an injury incorporated into the body's own accepted/soul-shaped state. Villy treated it as a hypothetical boundary: if the body believes the injury is correct, delegated natural healing may require an external desired-state definition or another non-native reference. \*\*Villy has not learned the hidden Transcendent mechanic that motivated Phill's question.\*\*  
-\- Desolation-rich compatibility testing remains an active research direction: whether neutral carriers remain neutral, whether Desolation erodes carrier/payload bonds or restorative structure, and whether tailored carriers outperform generic restoratives for Phill.  
-\- Phill and Villy are comparing ingredient function rather than ingredient labels: restorative substrate, routing, catalyst, carrier/protection/conditional release, resource costs, structural fidelity, patient burden and failure modes.
+## Villy / Jake / Alchemy
+- Phill completed an extended first-principles alchemy session under Villy, with Jake increasingly functioning as an expert peer/co-instructor rather than merely a patient.
+- **Explicit correction:** Jake is canonically an **exceptional alchemist**. Any generated ALT wording implying otherwise is superseded.
+- The session emphasized controls, changing one variable at a time, composition vs. function, delivery architecture, concentration, release curves, transport loss, stability, patient-specific constraints and tracer limits. No new System alchemy skill/profession/title/rarity was awarded.
+- Established Desolation/restorative findings:
+  - ordinary restorative formulations can still heal Phill under Desolation;
+  - the functional carrier–payload relationship may fail before carrier or payload are individually destroyed;
+  - passive/static saturation is less disruptive than active Desolation **throughput**;
+  - combat throughput can cause premature/irregular release, higher local peaks, lower delivery efficiency and waste;
+  - if injured and only a conventional healing potion is available, **drink it**; imperfect treatment is preferable to none;
+  - a Phill-specific restorative architecture remains an open design problem; no completed custom formulation exists.
+- Established Desolation/poison limits:
+  - untargeted Desolation is **not** a universal detoxification field;
+  - fragile toxins or dependencies may degrade while stable free toxins may remain;
+  - destroying a parent toxin does not undo metabolites, tissue damage or already-triggered biological states;
+  - disruption may redistribute toxin or create altered derivatives;
+  - targeted `[Desolation of Connection]` may help once a genuine supporting relationship is understood;
+  - combined poison + antidote/restorative + Desolation interactions can worsen if the treatment architecture is disrupted more strongly than the toxin.
 
-\#\# Eve / Alice Continuity Guardrail  
-\- Earlier supported Eve/Nevermore shared-weave and dream-Alice/model material remains canon unless separately contradicted.  
-\- \*\*Correction:\*\* the earlier exported \*\*turn-65 Eve/Alice access-request container was stale parent-branch content\*\*, not the active ALT turn 65\. Therefore it is not the active resume endpoint and must not be treated as the branch's final unanswered beat merely because ALT-SYNC-20261006-005 previously imported it that way.  
-\- Do not infer from this correction that all prior Alice-model discussion vanished; only the explicitly stale branch container is superseded.
+## Phill ↔ Villy Privacy / Knowledge Boundary
+- Phill privately told Villy that during prior full integration with Eve/Nevermore he unintentionally perceived Villy's expression / some emotional impression.
+- Phill refused to pry, offered to listen if Villy ever chooses to speak, and promised not to raise it again unless Villy initiates.
+- Villy rejected NDA/memory-extraction collateral, confirmed what Phill saw was real without explaining it, said nothing changes between them, and accepted the boundary.
+- Jake perceived only the **shape** of Phill's non-demanding offer. He learned no private history/detail and deliberately did not pry. Do not leak Villy's unspecified private material to Jake or others.
 
-\#\# Current Open Plans / Research  
-\- Continue Villy's first-principles alchemy/potion training and characterize media/restorative components experimentally rather than by recipe memorization.  
-\- Desolation/potion-medium compatibility testing remains open.  
-\- Tiny-Jake potion-cost/poison-morphology testing remains unfinished unless folded into later controlled alchemy work explicitly.  
-\- Further Jake first-principles skill research remains open; Phill still withholds the three potential Transcendence routes he believes he knows.  
-\- Proper Phill↔Artemis hunt wager and Phill+Jake versus full-strength Artemis challenge remain open.  
-\- Future Phill/Jake Order compound remains feasible in principle but contingent on formal membership/rules/resources.  
-\- Artemis guest-body/grade contradiction remains unresolved and must not be silently reconciled.
+## Relationship / Knowledge State
+- ALT explicitly treats **Mira, Art and Goddess Artemis as Phill's girlfriends**. After the affectionate three-on-one spar Phill said `I love all of you`; Mira, Art and Artemis each explicitly reciprocated.
+- Artemis remains Jake's secure romantic partner as well; neither relationship replaces the other.
+- **Knowledge correction:** Mira, Art and Artemis did **not** witness the original Valdemar training or Phill-vs-Jake fight. Their first direct exposure to Phill's changed fighting came in the later affectionate spar/debrief, followed by Valdemar's recording/review.
+- Phill↔Eve/Nevermore remains one relationship with one continuous person. Phill explicitly clarified that switching between “Eve” and “Nevermore” still means all of her, not avatar versus dungeon. Eve accepts “Eve” as the intimate name Phill uses when close and “Nevermore” as explicitly all of her.
+- A quiet, low-information mutual background weave remains available without forcing either side into an overwhelming information flood.
+- Earlier Alice-model/save-state safeguards remain subject to the branch-source correction already recorded under ALT-SYNC-006; do not resurrect stale endpoint claims merely from overlapping packet-2 front material.
 
-\#\# Exact Resume Point  
-\*Phill, Villy and Jake are at Villy's prepared alchemy workstation. Phill has just used the newly evolved \`\[Appraisal of Form, Record, Path, and Function\] — Mythical\` on a restorative plant, a mineral routing/stabilizing component and a preserved biological carrier candidate, distinguishing what each actually contributes and which should be discarded for Jake's current minor blunt-trauma recovery use case.\*
+## Current Open Plans / Research
+- Design restorative/carrier architecture that remains predictably useful under active Desolation throughput.
+- Continue mechanism-first poison/antidote research; never assume unknown poison + Desolation = detox.
+- Continue deeper alchemy work with Villy/Jake.
+- Phill will **not** raise Villy's private Eve-observed moment again unless Villy initiates.
+- Jake wants future rematches/fights; none is scheduled here.
+- Valdemar's escalating messy-combat curriculum remains active.
+- Proper Phill↔Artemis hunt wager and Phill+Jake vs. full-strength Artemis challenge remain open.
+- Future Phill/Jake Order compound remains contingent on formal membership/rules/resources.
+- Artemis guest-body/grade contradiction remains unresolved; do not silently reconcile it.
 
-\*\*Villy's latest completed beat:\*\* he approves that the appraisal gives Phill “permission to discard ingredients” and concludes, \*\*“Alchemy gets much easier once you stop assuming everything interesting belongs in the potion.”\*\*
+## Exact Resume Point
+*Phill, Mira, Art, Goddess Artemis, Jake, Villy and Valdemar are together after Valdemar has finished replaying the Phill/Jake training fight for the three women who did not witness it. His review reframed the fight around cost, dependencies and whether a simpler correct answer existed.*
 
-Resume ALT \*\*after this completed Villy line\*\*, waiting for Phill's next action/question. Do not replay the stale Eve access-request endpoint or invent a response to it.  
+**Latest spoken line:** `Valdemar: "But they're doing different stupid shit now."`
+
+Resume ALT **after that line**, waiting for Phill's next action/dialogue. Do not replay the fight as a second event, and do not place Mira, Art or Artemis at the original training/fight.
