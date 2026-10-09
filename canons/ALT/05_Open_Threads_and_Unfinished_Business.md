@@ -497,3 +497,10 @@ This section supersedes stale ALT open-thread states above where explicitly note
 - **Jake causal-defense training:** Phill intends to continue; Jake already adapted by reducing reusable force/contact and tracking actual consequence. No completed mastery.
 - **Unresolved mechanics:** long-delay cost/storage; failure under superior spatial/Record/temporal obstruction; retained-source reconciliation when Phill cannot be moved; temporal **rate** interactions for state/process events.
 - **Prior open work remains:** Desolation-compatible restorative architecture; mechanism-first poison/antidote work; Villy/Jake alchemy; Villy private-conversation boundary; Valdemar messy-objective curriculum; Phill↔Artemis hunt wager; Phill+Jake vs full-strength Artemis challenge; contingent future Phill/Jake Order compound.
+
+## ALT-SYNC-20261009-008 — open threads
+- Villy Academy/Duskleaf disguise prank + palm-out `extra credit`: planned, not executed.
+- Alchemy continuation: fundamentals/mana-potion lesson complete; next harder lesson/goal not selected.
+- Villy router long-term default open/closed policy not fully finalized; private conversation door only if Villy initiates.
+- Aeon research residence in Artemis's Realm approved in principle, not built. Jake future retreat concept has no permission/site/build.
+- Jake's incident/inventory reports remain unread; exact contents unknown.

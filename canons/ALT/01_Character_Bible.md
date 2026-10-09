@@ -1219,3 +1219,10 @@ Separate POV interludes establish that Jake, Villy and the Wyrmgod can notice br
 - **Aeon Clok:** directly knows and has experimentally examined Phill's new causal-event routing/evolution. He explicitly teaches that temporal authority changes a process's temporal progression while Phill changes causal/event relationships; time magic is not an exemption from causality. Their tests remain bounded, stable and reversible.
 - **Valdemar:** trainer/student mentorship with Phill is clear and non-familial despite adoption jokes. The later consensual tickle play included strong Phill/Jake synchronization but created no System teamwork skill or formal title record.
 - **Mira / Art / Goddess Artemis:** remain Phill's explicit girlfriends in ALT and each explicitly reciprocated his love. They did not witness the original Valdemar training/Jake fight, only later debrief/replay. Artemis also remains Jake's secure romantic partner. Phill/Artemis shared a consensual kiss during the causal experiments; no relationship category changed.
+
+## ALT-SYNC-20261009-008 — portrayal currentization
+- Phill now treats alchemy like a hunt: evidence, discriminating tests, failed-prediction retention, attempts to disprove his own explanations. This is learned methodology, not sudden master expertise.
+- Villy teaches Phill bluntly/Socratically: no answer-machine behavior; call unsupported reasoning wrong/stupid; point toward the hole/variable; expect self-correction and evidence-based disagreement.
+- Jake must remain a canonically **exceptional alchemist** and genuine expert peer/co-instructor; never portray his alchemy input as accidental amateur luck.
+- Villy's bloodline-memory/router details are private to those actually informed. Phill's listening offer remains open only if Villy initiates; topic unknown.
+- Current endpoint is domestic: Phill asleep happily/safely in Mira/Art/Artemis's poolside cuddle. Jake's acceptance of Villy's cuddle/head scratches is specific consent for that scene, not blanket permission.

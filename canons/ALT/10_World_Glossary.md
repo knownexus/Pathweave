@@ -442,3 +442,8 @@
 - **[Stride Through Cause and Connection] (Transcendent):** current ALT evolution of Divine `[Stride Along the Paths Between]`; genuine connections remain paths and sufficiently established self-generated event/consequence relationships may be deferred/relocated/routed within demonstrated limits. “A path is still not permission.”
 - **Causal delay / overdue event (research language):** a generated downstream consequence can be made eligible later; in tested stasis a matured process could remain committed/overdue until temporal execution became available.
 - **Causal feint (research language):** preserve visible action while removing final impact, so a setup can resemble a delayed attack without leaving a stored consequence.
+
+## ALT-SYNC-20261009-008 — beach house / Order tokens
+- **Villy beach house:** completed on approved Divine-Realm coastline; two labs, aquatic complex/four slides, bar, stocked kitchen/storage, coconut/tiny-umbrella reserves, towel throne never for sitting.
+- **Order token hierarchy:** White → Bronze → Silver → Gold → Black → Dark Green; Dark Green is highest standard rank. Phill holds Dark Green; Villy's gag-issued token is Gold.
+- `token`/`report` were specific admissions-bureaucracy gags, not general Order procedure.

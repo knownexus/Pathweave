@@ -575,3 +575,9 @@ tial sync merges only the durable facts safely recorded in ALT-CP-20261004-003. 
 - **Artemis ↔ Jake media privacy:** potion-success butt-wiggle clip remains explicitly private-to-Artemis only; no public/group projection permission. Earlier happy/recovering image also remains private to Artemis.
 - **Phill ↔ Villy:** privacy boundary unchanged: Phill will not raise the Eve-observed emotional impression unless Villy initiates.
 - **Phill ↔ Valdemar:** trainer/student mentorship and friendship; “adopted” language remains joking/non-literal.
+
+## ALT-SYNC-20261009-008 — relationship currentization
+- Phill↔Mira/Art/Artemis: all remain romantic partners; after weeks of lab fixation Phill voluntarily took a break because he missed them, ending asleep in their poolside cuddle.
+- Phill↔Villy: trust deepened through the private privacy-router work because Phill repeatedly stopped rather than exploit access. Phill's non-intrusive listening offer remains open if Villy chooses; subject unspecified.
+- Villy↔Jake: existing patron/Chosen/friend continuity unchanged. Jake voluntarily accepted Villy's poolside cuddle/head scratches, admitted enjoying them and asked Villy not to stop; do not generalize beyond the scene.
+- Phill↔Jake: brother/friend continuity unchanged; Jake is a genuine expert alchemy peer/co-instructor.

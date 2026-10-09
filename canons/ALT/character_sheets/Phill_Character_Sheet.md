@@ -316,4 +316,10 @@ If uncertain whether a line would constitute a meaningful choice rather than con
 \#\# Live Mirror — ALT-SYNC-20261006-005  
 \- Phill's instinct with new shared-weave capacity was to spend it on Eve's security/support rather than deeper access; this is a strong current example of his protective/autonomy-focused affection when well calibrated.  
 \- Dream-Alice is a dream-derived future possibility, not prophecy. Phill later built a careful soul-space model and explicitly said it would not make her real.  
-\- Phill has \*\*not yet\*\* completed the final save/access decision. Eve's read-only-default request is a meaningful decision point and remains for the user.  
+\- Phill has \*\*not yet\*\* completed the final save/access decision. Eve's read-only-default request is a meaningful decision point and remains for the user.
+
+## ALT-SYNC-20261009-008 — currentization
+- Stable demonstrated cognition: **1,024 threads**; no System progression event.
+- Manual cognitive-illusion technique is learned/consent-sensitive, not time dilation/System skill; Path oath bars use on friends outside agreed situations.
+- Several weeks of first-principles alchemy under Villy with Jake as expert peer/co-instructor; Phill has formulated a basic mana potion from fundamentals. No System alchemy progression.
+- Current endpoint: asleep poolside at Villy's beach house in Mira/Art/Artemis's arms, safe/comfortable/happy.

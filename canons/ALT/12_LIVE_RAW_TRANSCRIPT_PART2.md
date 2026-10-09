@@ -63,3 +63,6 @@ Two provenance-only items remain PENDING: **ALT-COVERAGE-REPAIR-20261007-001** (
 Exact resume point: **Phill is with Aeon at the unnamed location, immediately after “Then let's go,” before the first temporal-rate/dilation run.** The real **17h16m** slap on Jake is still outstanding.
 
 Temporary sync workflow/helper files were removed; the durable maintenance receipts remain as audit history.
+
+## ALT-CP-20261009-010 SOURCE-PARTIAL RECEIPT — 2026-10-09
+A substantial continuation after CP009 was context-compacted before this sync. Exact missing literal user/assistant prose and stable IDs are unavailable; **do not reconstruct or paraphrase them as transcript**. Safe deltas are recorded conservatively in CP010; provenance repair `ALT-COVERAGE-REPAIR-20261009-003` remains PENDING. Exact current endpoint: Phill asleep poolside at Villy's beach house in Mira/Art/Artemis's cuddle; Villy nearby with Jake, who admitted enjoying the cuddle/head scratches; Valdemar had returned inside.

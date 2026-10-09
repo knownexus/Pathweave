@@ -4,64 +4,51 @@
 
 ## Save Metadata
 - Branch ID: **ALT**.
-- Parent fork: MAIN `CP-20261002-004 / SYNC-20261002-003`.
-- Last checkpoint ID: **ALT-CP-20261007-009**.
-- Last fully merged safe-canon sync ID: **ALT-SYNC-20261007-007**.
-- CP007: **MERGED / SOURCE VERIFIED**.
-- CP008: **MERGED / SOURCE UNVERIFIED** for safe deltas; provenance repair remains PENDING.
-- CP009: **MERGED / SOURCE PARTIAL** for safe deltas; literal compacted-chat transcript repair remains PENDING.
+- Last checkpoint ID: **ALT-CP-20261009-010**.
+- Last fully merged safe-canon sync ID: **ALT-SYNC-20261009-008**.
 - Pending ALT checkpoints: **0**.
-- Pending coverage-repair items: **2** (`ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVERAGE-REPAIR-20261007-002`).
-- De-duplication guard: one Phill/Jake messy-objective fight and one later Valdemar replay; overlapping source prose never creates duplicate fights/knockouts/replays.
+- Pending coverage-repair items: **3** (`ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVERAGE-REPAIR-20261007-002`, `ALT-COVERAGE-REPAIR-20261009-003`).
 
 ## Exact Current Scene
-- Nevermore Floor 100 remains complete. Phill has since left the immediate group scene through his genuine connection to **Aeon Clok** and is currently with Aeon at the other end of that connection. **The exact physical location was never named; do not invent it.**
-- Mira, Art, Goddess Artemis, Jake, Villy and Valdemar were left together at the prior Nevermore social area; no later movement for them is established.
-- Phill and Aeon completed bounded causality/temporal-stasis experiments and are preparing a **temporal-rate/dilation** suite.
-- Exact endpoint: Aeon proposed normal control; Phill accelerated/event normal; event accelerated; event slowed; fast-event/slow-target; slow-event/fast-target; then movement-process variants. Phill answered **`Then let's go.`** No dilation run has begun.
-- Session-local POV remains `/pov Phill`; POV is presentation state, not story canon.
+- Current location: poolside at **Villy's completed beach house in Villy's Divine Realm**.
+- Immediate group: Phill, Mira, Art, Goddess Artemis, Jake and Villy. Valdemar briefly walked outside, saw Villy cuddling Jake, and returned inside; his exact indoor activity is unestablished.
+- Phill voluntarily took a break after several weeks of intensive alchemy. Mira, Art and Artemis are cuddled around him on a lounger. Villy is cuddling Jake and giving him head scratches; Jake admitted enjoying both and explicitly asked Villy not to stop.
+- **Exact endpoint:** Phill fell asleep in Mira/Art/Artemis's arms, radiating comfort, safety and happiness. Do not advance time until the next user action.
 
 ## Phill — Current Mechanical State
-- Race/Class/Profession levels and native attributes remain as File 02; no new level, attribute, title, equipment or profession change occurred in CP007–CP009.
-- **Confirmed Transcendences: 9.** Newest: **`[Stride Through Cause and Connection] — Transcendent`**, evolved live from Divine `[Stride Along the Paths Between]` after Phill routed a step's result through his genuine connection with Aeon.
-- The evolved skill preserves genuine relational traversal and “a path is not permission,” while adding demonstrated deferment/relocation/routing of sufficiently established self-generated event/consequence relationships within understanding/Record/authority/separability limits.
-- **512 distinct cognitive threads are stable** and settle almost effortlessly; above 512 remains usable but increasingly costly. One thread can now keep up with Valdemar's live combat-information burden where roughly 256 had previously been required merely to track him. State/context handoff between threads is established.
-- Phill genuinely enjoys fighting itself and calls it **cathartic**.
+- Race/Class/Profession/native attributes remain File 02. No new level, attribute, title, equipment, profession level or Free Point change in CP010.
+- Confirmed Transcendences: **9**; newest remains `[Stride Through Cause and Connection] — Transcendent`.
+- **1,024 distinct cognitive threads are now the current stable demonstrated capacity**, superseding the earlier 512 stable point. No System notification/new skill accompanied the increase.
+- Manual Aizen-like cognitive-illusion technique: Phill can act as a medium for another person's thoughts and provide many accelerated concurrent cognitive threads, creating a coherent subjective sensory/social experience without actual time dilation or puppeting choices. Jake experienced about five subjective minutes in about two external seconds. Do not assume this works on Eve/Nevermore.
+- Phill swore on his Path not to use this technique on friends outside agreed situations. This is a profound personal/Path oath; no standardized System enforcement is established.
+- `[Shroud of the Primordial]` remains a presentation/interrogation layer. Phill additionally demonstrated routing Record-view attempts through Shroud and severing Shroud's connection to himself so only deliberately returned presentation information is exposed; underlying Records are not rewritten.
 
-## Current Causal / Temporal Research
-- Delayed consequence: a genuinely separable self-generated downstream result can mature later. Demonstrated delays range from fractions of a second through the outstanding **17h16m** Jake slap.
-- **Outstanding event:** hard open-hand slap attached to Jake's face for 17h16m from creation, severed from Phill. It has **not resolved**. Jake was deliberately told “24h1s”; that is misinformation.
-- Terminal impact can be relocated/mirrored independently of visible limb path in demonstrated strikes; 0–1s variable timing and a no-impact causal feint are established.
-- Already-generated consequences from Jake's meaningful strikes/blocks can be repurposed where `[Desolation of Connection]` + `[The Hunt Takes What Is Returned]` authority/understanding permit, without deleting Jake's initiating agency/action.
-- **Source severed:** sufficiently established consequence may persist committed without Phill's continuing dependency. **Source retained:** continuity may reconcile Phill/body position when the established event requires his real body at the endpoint.
-- Stasis findings: state relocation can resolve while Phill is frozen; process execution can mature overdue and wait; freezing the operative event structure pauses its countdown; freezing only destination did not prevent tested state-event maturity.
-- `[Precognative Analysis]` remained concretely true through Aeon's bounded attempt to falsify a delivered 15-second result with stasis. Prediction is information, not compulsion/choice-authority; temporal manipulation remains downstream in realized history.
-- **Next unrun question:** temporal rate/dilation — which clock governs maturity when Phill, event and target run at different rates, and how state versus process behaves across rate boundaries.
+## Villy — Private Router / Trust
+- Private experiment established a perfect-memory-related bloodline interface. Exact Villy bloodline details are confidential to outsiders. Returned information is memory/perception, not objective truth.
+- Phill/Villy built an external-only, fail-closed access router at the edge of Villy's Truesoul/bloodline interface. Villy is sole controller/off-switch; Phill has no creator privilege/backdoor. Closing severs the route. A soulshape warning layer alerts Villy to approaches. 1,024-thread and drill-style tests did not deliver payload before Villy closed access. This is bounded evidence, not universal defense.
+- One nearby structural element was recognized by Villy but not explained; Phill does not know what it is/does.
+- Trust deepened because Phill repeatedly stopped rather than exploit access. Phill offered to listen if Villy ever wants to talk without fixing/digging/querying; Villy asked him to keep the offer open. Topic remains unspecified.
 
-## Jake / Bell / Training
-- Phill explicitly identifies Jake as his **brother**. Phill's stance: concern is valid; disappointment-as-ownership/judgment is not. Jake's choices remain Jake's even when Phill disagrees or thinks they are dumb.
-- Phill intends to train Jake to defend against causal attacks. Jake already adapted by reducing reusable force/contact and tracking actual consequence rather than visible attack tells.
-- Jake is canonically an **exceptional alchemist**.
-- Revised Jake bell drill: after the private bell, Phill has ten seconds to make direct physical contact using a currently attached real hand, from an action initiated after the bell. Jake may physically tag Phill first; neither = draw. Tricks are allowed only insofar as final win condition is real-hand contact. Existing consent revocability/exclusions remain.
-- Phill demonstrated a retained-source two-second contact event after the bell that reconciled his real hand onto Jake's arm and satisfied the revised condition.
+## Villy Beach House / Order
+- Villy approved the coastline site/design; Phill/Villy completed the house together using the same broad relationship/Realm-accommodation approach demonstrated in Artemis's Realm. No universal build authority is established.
+- Completed: two distinct alchemy labs, large aquatic complex, four distinct slides, outdoor bar, stocked kitchen/storage, coconut/tiny-umbrella reserves, and an ornate **towel throne never for sitting**.
+- Phill/Villy raided Villy's own Order stores for ordinary food/drink/house supplies; exact quantities unestablished.
+- Phill joined the Order via the palm-out repeated `token` gag and received **Dark Green**, highest standard token rank. Villy later received **Gold** through the same gag. Jake used `report` and received unread incident/inventory paperwork; exact contents unknown.
+- Future Academy prank planned only: Villy disguised as ordinary student beside Phill, normal discipline only, ideally sent to Headmaster Duskleaf, using palm-out `extra credit`. No class has occurred.
 
-## Social / Relationship Continuity
-- **Mira, Art and Goddess Artemis are Phill's girlfriends** in ALT; all three explicitly reciprocated his `I love all of you`. Artemis remains Jake's secure romantic partner as well.
-- Mira, Art and Artemis did **not** witness the original Valdemar training/Phill-Jake fight; they learned it later through debrief/replay.
-- Post-replay tickle challenge was consented and actually occurred; no injury, System skill or formal historical title record resulted.
-- Jake concentration quirk: 83 observed instances / 47 photos. Potion-success butt-wiggle clip was explicitly authorized **privately to Artemis only**; no public/group projection permission.
-- Phill's Villy boundary remains: he will not raise the private Eve-observed emotional impression unless Villy initiates.
-- Phill↔Eve/Nevermore remains one continuous-person relationship; quiet low-information background weave remains available.
+## Alchemy Training
+- Villy's beach house has a teaching lab distinct from his personal lab. Phill may inspect/experiment with teaching-lab materials; personal-lab contents remain off-limits absent permission.
+- Over several weeks Phill built a structured alchemy database: ingredient properties; treatment/preparation outcomes; yield/waste/contamination; property retention/modification/exposure; interactions/conditions; failed predictions; confidence and unknowns.
+- Epistemic layers: **observation → Identify output → repeated experimental support → explanatory model**. Models lose to the first three; uncertainty stays qualified; wrong predictions remain recorded.
+- Phill treats alchemy like a hunt and designs cheap discriminating tests intended to kill explanations. Villy teaches bluntly/Socratically and expects evidence-based disagreement.
+- Jake is canonically an **exceptional alchemist** and acts as genuine expert peer/co-instructor, with an instinctive/perception-led style distinct from Phill's structured experimentation and Villy's deep theory/experience.
+- Phill formulated/brewed his **first mana potion** from fundamentals, then iteratively isolated variables, mapped tradeoffs/interactions/failure boundaries, improved repeatability and adapted to natural ingredient variation. No new System alchemy skill/profession evolution/level/title/rarity occurred.
 
-## Current Open Plans
-- Begin the Aeon temporal-rate/dilation suite from the exact endpoint above.
-- Continue Jake causal-defense training.
-- Let the outstanding 17h16m slap resolve naturally; do not substitute the false 24h1s claim.
-- Continue Valdemar messy-objective curriculum; Villy/Jake alchemy; Desolation-compatible restorative and poison/antidote research.
-- Proper Phill↔Artemis hunt wager and Phill+Jake vs full-strength Artemis challenge remain open.
-- Coverage repairs 001/002 remain provenance-only PENDING and do not reopen merged safe story facts.
+## Social / Open Threads
+- Mira, Art and Artemis remain Phill's girlfriends. During the alchemy weeks they periodically pulled him out for food/rest/fun; Phill ultimately chose a break because he missed them and wanted to be with them without also staring at a root.
+- Jake's current Villy cuddle/head-scratch consent is scene-specific, not blanket standing consent.
+- Open: Academy/Duskleaf prank; Aeon residence in Artemis's Realm (approved in principle, not built); Jake future retreat concept (no permission/build); unread Jake reports; next alchemy lesson/goal; Villy private conversation only if Villy initiates; router default long-term open/closed policy.
+- Prior outstanding 17h16m Jake slap is not silently resolved merely from vague elapsed-time narration; only explicit played/resolved timing settles it.
 
 ## Exact Resume Point
-Phill is with Aeon after the bounded stasis/split-frame experiments. Aeon just proposed the temporal-rate/dilation matrix; Phill answered **`Then let's go.`**
-
-Resume **before the first dilation run begins**, waiting for the next experimental setup. Do not invent Aeon's exact physical location, do not resolve Jake's 17h16m slap early, and do not convert unrun temporal-rate hypotheses into established mechanics.
+Phill is asleep poolside at Villy's beach house in Mira/Art/Artemis's arms, safe/comfortable/happy. Villy remains nearby with Jake; Valdemar is inside after noping out of the scene.
