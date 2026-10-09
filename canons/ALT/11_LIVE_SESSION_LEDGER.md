@@ -8,12 +8,12 @@
 - Branch ID: `ALT`
 - Parent fork: MAIN `CP-20261002-004 / SYNC-20261002-003`
 - Prior ledger history through `ALT-CP-20261006-006 / ALT-SYNC-20261006-006` is preserved exactly in Git history and at `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_006.md` after rotation.
-- Last checkpoint ID: `ALT-CP-20261007-009`
-- Last successful sync ID: `ALT-SYNC-20261007-007`
-- Last sync attempt: `ALT-SYNC-20261007-007 — COMPLETE FOR SAFE CANON / TRANSCRIPT COVERAGE REPAIRS PENDING`
-- Next checkpoint sequence: `010`
+- Last checkpoint ID: `ALT-CP-20261009-010`
+- Last successful sync ID: `ALT-SYNC-20261009-008`
+- Last sync attempt: `ALT-SYNC-20261009-008 — COMPLETE FOR SAFE CANON / TRANSCRIPT COVERAGE REPAIRS PENDING`
+- Next checkpoint sequence: `011`
 - Pending ALT checkpoints: `0`
-- Pending coverage-repair items: `2`
+- Pending coverage-repair items: `3`
 - Checkpoint coverage schema: `v2 — source locator + continuity receipt`
 
 ---
@@ -203,5 +203,35 @@ The pre-compaction visible chat after CP008 is not fully available as literal te
 `00_CURRENT_STATE.md`, `01_Character_Bible.md`, `02_Phill_Stat_Sheet.md`, `03_Relationship_Map.md`, `04_Timeline.md`, `05_Open_Threads_and_Unfinished_Business.md`, `06_Resolved_Threads.md`, `07_Rules_and_System_Mechanics.md`, `08_Retcons_and_Corrections.md`, `10_World_Glossary.md`, relevant `character_sheets/`, branch transcript routing, and the new active transcript segment.
 
 ---
+
+### ALT-CP-20261009-010 — cognitive/realm/privacy/Order/alchemy/beach-house continuation
+**Date:** 2026-10-09  
+**Status:** `MERGED / SOURCE PARTIAL — SAFE DELTAS MERGED BY ALT-SYNC-20261009-008`
+
+#### Source coverage
+A substantial post-CP009 span was context-compacted before this sync. Safe deltas are preserved from active continuity plus the visible continuation; missing literal pre-compaction prose/stable IDs are **not reconstructed**. Provenance-only repair: `ALT-COVERAGE-REPAIR-20261009-003`.
+
+#### Safe deltas
+- Phill's stable demonstrated cognition reached **1,024 threads**; no System progression event.
+- Manual cognitive-illusion technique established: accelerated concurrent thought medium, not time dilation/puppeting; Jake ~5 subjective minutes/~2 external seconds; Path oath bars use on friends outside agreed situations; do not generalize to Eve.
+- Shroud presentation routing expanded without rewriting Records.
+- Private Villy memory-interface work exposed a perfect-memory-related interface and privacy vulnerability; details confidential. Phill/Villy built an external-only fail-closed router solely controlled by Villy, with no Phill backdoor and a soulshape warning layer. One nearby structure remains unexplained to Phill. Trust deepened; Phill's non-intrusive listening offer remains open if Villy initiates.
+- Villy's approved Divine-Realm beach house was completed and stocked: two labs, aquatic complex/four slides, bar, kitchen/storage, coconut/tiny-umbrella reserves, towel throne never for sitting.
+- Order gag: Phill joined via repeated `token` and holds **Dark Green**; Villy later got **Gold**; Jake got unread reports via `report`. Future disguised-Academy/Duskleaf/`extra credit` prank planned, not executed.
+- Beach-house teaching-lab arc lasted several weeks. Phill built a structured experimental database, preserved observation/Identify/repeated-evidence/model separation, treated alchemy like a hunt, and learned under blunt/Socratic Villy plus expert alchemist Jake. Phill formulated a basic mana potion from fundamentals and iteratively mapped causes/tradeoffs/failure boundaries/ingredient variation. No System alchemy progression.
+- Exact endpoint: Phill voluntarily left the lab because he missed Mira/Art/Artemis, then fell asleep poolside in their cuddle, safe/happy. Villy cuddled Jake; Jake admitted enjoying the cuddle/head scratches and asked Villy not to stop. Valdemar saw the scene and returned inside.
+
+### ALT-COVERAGE-REPAIR-20261009-003 — CP009→CP010 compacted literal gap
+**Date:** 2026-10-09  
+**Status:** `PENDING / COVERAGE REPAIR`
+Missing literal pre-compaction dialogue is not reconstructed. Repair requires exact ordered export or explicit acceptance that the gap is unrecoverable.
+
+### ALT-SYNC-20261009-008
+**Date:** 2026-10-09  
+**Status:** `COMPLETE FOR SAFE CANON / VERIFIED TARGETS; COVERAGE REPAIRS PENDING`
+- CP010 safe deltas merged into long-term ALT authorities and mirrors.
+- Higher-authority files updated before character mirrors.
+- MAIN received no story delta.
+- Coverage repairs 001/002/003 remain PENDING.
 
 <<ALT_LEDGER_APPEND_ANCHOR>>

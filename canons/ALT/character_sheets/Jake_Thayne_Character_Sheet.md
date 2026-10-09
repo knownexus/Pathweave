@@ -218,4 +218,9 @@ Do not make every affectionate moment embarrassing for Jake. He can complain, bu
 \- Artemis asked Jake to keep the formal suit on for a while and expressed interest in seeing the Heretic look outside combat. No follow-up scene is scheduled.  
 \- Jake has \*\*not\*\* consented to Schedule J Option 17, “replacement Jake” status, being Phill's chosen, or a proposed non-divine reversed Jake→Villy Chooser/Chosen Covenant. Jake explicitly declined current consent to that experiment.  
 \- Jake's Villy True-Blessing/Chosen relationship and secure long-term relationship with Artemis are unchanged. Artemis's \[Chosen by Phill\] title is non-divine and gives Phill no partner-derived rights over Jake or Artemis.  
-.  
+.
+
+## ALT-SYNC-20261009-008 — currentization
+- Preserve Jake as a canonically **exceptional alchemist** and genuine expert peer/co-instructor under Villy; his alchemy suggestions are expert input, not amateur luck.
+- Jake has unread incident/inventory reports from the `report` gag; contents unknown.
+- Poolside: Jake voluntarily remained in Villy's cuddle, admitted enjoying cuddle/head scratches and asked Villy not to stop. Scene-specific consent only.

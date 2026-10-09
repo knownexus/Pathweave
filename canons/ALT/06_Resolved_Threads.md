@@ -306,3 +306,9 @@
 - The post-replay tickle challenge is no longer an unstarted setup: consent was checked, play occurred, and the scene moved on without injury or a formal historical title ledger. Preserve Phill's earlier “Jake is undefeated” wording as challenge framing rather than inventing prior quantified matches.
 - The Jake-bell loophole dispute was settled by the revised real-hand/post-bell condition recorded in File 07; Phill then satisfied that revised condition via retained-source continuity and Jake chose adaptation/training rather than another rewrite.
 - Tested stasis interaction is now boundedly established: state relocation can resolve while Phill is frozen; process execution can mature and wait; freezing the operative causal structure pauses its event clock. These tests do not prove universal dominance over temporal authority.
+
+## ALT-SYNC-20261009-008 — resolved threads
+- Villy beach house: site/design approved, built and stocked.
+- Villy external privacy router: built, connected, handed solely to Villy and tested fail-closed; future policy/unknown-attack research remains open.
+- Phill joining the Order: completed via `token`; Dark Green token. Villy separately holds Gold.
+- First mana-potion fundamentals lesson: completed; Phill can formulate/adapt a basic mana potion from understood principles, while broader mastery remains ongoing.

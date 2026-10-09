@@ -103,4 +103,10 @@ Primordial-tier power; capable of forming C-grade-restricted incarnations of him
 \- A proposed reversed non-divine Jake→Villy Chooser/Chosen Covenant was discussed as a possible experiment in Phill's \[Covenants of Living Connection\]. Jake explicitly declined current consent, so nothing was attempted or formed.  
 \- Hat-warranty clarification: the actual current Jake is never automatic collateral. Schedule J Option 17 remains hypothetical/unaccepted and requires Jake's independent fresh consent if ever revisited.  
 \- Source-grounded relationship refinement for \*\*Snappy / the Boundless Hydra\*\*: “ancient companion” remains correct but incomplete; Snappy is Lord Protector/Guardian of the Malefic Order and regards Villy/the Malefic Viper as his master. Do not invent disciple/Chosen/pet status from that.  
-.  
+.
+
+## ALT-SYNC-20261009-008 — currentization
+- Private bloodline/memory-interface details remain confidential. Villy solely controls the installed external privacy router; Phill has no backdoor. One nearby structural element remains unexplained to Phill.
+- Trust with Phill deepened through repeated restraint; Phill's listening offer remains open if Villy chooses, subject unspecified.
+- Beach house complete/stocked; towel throne never for sitting. Villy holds a gag-issued **Gold** Order token.
+- Teaching style with Phill is blunt/Socratic, evidence-first and anti-answer-machine.
