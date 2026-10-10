@@ -22,6 +22,10 @@ The `current/` directory contains currentized live mirrors for characters materi
 - `current/Art_Character_Sheet.md`
 - `current/Mira_Character_Sheet.md`
 - `current/Minaga_Character_Sheet.md`
+- `current/Valdemar_Character_Sheet.md`
+- `current/Morenaga_Manynaga_Character_Sheet.md`
+- `current/Wyrmgod_Character_Sheet.md`
+- `current/System_Entity_Character_Sheet.md`
 
 The older root-level sheets retain long-form history/portrayal material and remain useful where not superseded by newer current facts.
 
@@ -41,7 +45,7 @@ The older root-level sheets retain long-form history/portrayal material and rema
 - Aeon_Clok_Character_Sheet.md  
 - Meira_Dawnleaf_Character_Sheet.md
 
-Mira and Minaga now have dedicated current mirrors in `current/`; Mira's exact mechanics remain in `02b_Mira_Stat_Sheet.md`.
+Mira, Minaga and the conscious System entity now have dedicated current mirrors in `current/`; Mira's exact mechanics remain in `02b_Mira_Stat_Sheet.md`. Characters not given a new current mirror in this pass did not receive a supported persistent status change from the supplied latest source that required a live-sheet update; their existing higher-authority/base material remains in force.
 
 ## Deviation safeguards
 Read `00_DEVIATION_SAFEGUARDS.md` when a corrected presentation/knowledge issue is relevant. It explicitly records existing-rule restorations from the supplied transcript, including:
@@ -57,7 +61,7 @@ These are continuity safeguards, not automatically new rules/retcons.
 ## Use in live sessions  
 When one of these characters is central to the current scene, read the corresponding `current/` mirror when present, then use the long-form base sheet as needed for deeper historical voice/context. Higher-authority sources still govern disputed/mechanically exact facts. **When the AI situationally voices Phill, the current Phill mirror plus the long-form Phill voice sheet are required fast references.**
 
-**Currentized through:** ALT-CP-20261010-011 / ALT-SYNC-20261010-009. Transcript provenance repair is being reconciled separately from story canon.
+**Currentized through:** ALT-CP-20261010-011 / ALT-SYNC-20261010-009. Transcript provenance repairs 003/004 are source-verified; full payload mirroring of the large 2026-10-10 supplied transcript remains a separate storage task.
 
 ## Vex-chat presentation note  
 The authoritative display rule lives in `07_Rules_and_System_Mechanics.md`.

@@ -1,0 +1,22 @@
+# Valdemar — Current Character Mirror (ALT)
+
+**Authority:** fast-reference mirror only; higher-authority ALT canon wins.
+
+**Currentized through:** ALT-CP-20261010-011 / ALT-SYNC-20261010-009.
+
+## Recent role in Phill's development
+- Valdemar became a clear trainer/mentor for Phill's combat cognition. Any narration that he “adopted” Phill is figurative, not familial adoption.
+- Training shifted from cognitive width to depth, centered on **“How much truth can one thought carry?”** and compressed combat truth rather than merely more parallel threads.
+- Curriculum expanded beyond clean duels into messy objectives: changing goals, terrain, protected people/objects, passage/stalling/escape/theft, unfamiliar opponents, misinformation, weapons, skills and multi-opponent combinations.
+- Valdemar's critique of Phill's messy-objective Jake exercise emphasized cost and simpler correct answers: once Phill had a reliable simple way to remove Jake, continuing because the exchange remained useful/fun still carried cost.
+
+## Social continuity
+- Valdemar voluntarily joined the later group cuddle when invited; this is a specific warm social beat, not a permanent blanket physical-contact consent rule.
+- He accepted the playful Jake tickle-fight challenge framing after Artemis checked consent; do not invent a result for any challenge unless the source/canon establishes one.
+- Later poolside/rest-day material places him around the group before he eventually returned inside; he is not present in the current Phill/Minaga scene.
+
+## Portrayal
+Direct, brutally economical, combat-literate and uninterested in unnecessary abstraction, but not stupid or one-note. His famous “just hit the bastard” economy can coexist with extremely deep embodied combat understanding.
+
+## Knowledge safeguard
+Do not give Valdemar information learned only in private Phill↔Villy, private Vex DMs, or later Minaga interview material unless explicitly shared.

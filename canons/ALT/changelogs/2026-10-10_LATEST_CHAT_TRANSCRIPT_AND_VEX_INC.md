@@ -18,7 +18,7 @@ Constraint from Phill: genuinely new rule changes, canon overrides or retcons re
 ### Repository-payload integrity note
 A first attempt to mirror the complete 2.27 MB transcript payload into GitHub as one compressed blob failed the post-write size/integrity check. The truncated blob was deleted immediately. The repository therefore **does not claim that the entire literal body is currently mirrored internally**; it holds the verified source receipt/hashes and chronology proof, while the exact supplied Project files remain the source evidence used in this audit.
 
-A repo-ready ZIP containing the three exact supplied source files was also generated for direct/manual repository upload if desired; the GitHub connector's large-payload path was not trusted after the failed integrity check.
+A repo-ready ZIP containing the three exact supplied source files was generated for direct/manual repository upload. The GitHub connector's large-payload path was not trusted after the failed integrity check.
 
 ## Deviation safeguards — existing rules/facts, not new retcons
 Consolidated at `character_sheets/00_DEVIATION_SAFEGUARDS.md`:
@@ -32,9 +32,22 @@ Consolidated at `character_sheets/00_DEVIATION_SAFEGUARDS.md`:
 No new rule/canon override was introduced to implement these safeguards.
 
 ## Character references
-- Added current character mirrors for Phill, Villy, Jake, Aeon, Eve/Nevermore, Goddess Artemis, Art, Mira and Minaga under `character_sheets/current/`.
-- Updated `character_sheets/00_Character_Sheets_INDEX.md` so current mirrors are read first for live status while old long-form sheets remain available for deeper historical portrayal.
-- Added explicit knowledge/privacy/professional-role boundaries from the supplied chat, including Vex Inc roles, Minaga current knowledge, Villy privacy, Jake alchemy expertise, Artemis conflict/privacy duties, Art People escalation and Mira Marketing truth/brand boundaries.
+Current mirrors were added/updated under `character_sheets/current/` for every character/person-like entity in the supplied latest source that received a supported persistent change requiring live-reference currentization:
+- Phill
+- Villy
+- Jake
+- Aeon
+- Eve/Nevermore
+- Goddess Artemis
+- Art
+- Mira
+- Minaga
+- Valdemar
+- Morenaga/Manynaga
+- Wyrmgod
+- the conscious System entity encountered during Vex Inc formation
+
+`character_sheets/00_Character_Sheets_INDEX.md` routes live use to these mirrors first while retaining the old long-form sheets for deeper historical portrayal. Characters without a new current mirror did not receive a supported persistent change in this source requiring one; their existing higher-authority/base material remains in force.
 
 ## Skill references
 Created subordinate `skill_sheets/` fast-reference layer:

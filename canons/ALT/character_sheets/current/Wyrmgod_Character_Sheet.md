@@ -1,0 +1,20 @@
+# Wyrmgod — Current Character Mirror (ALT)
+
+**Authority:** fast-reference mirror only; higher-authority ALT canon wins.
+
+**Currentized through:** ALT-CP-20261010-011 / ALT-SYNC-20261010-009.
+
+## Current institutional relevance
+- Wyrmgod **owns Nevermore outright**, rules its domain, outranks Minaga and is the final institutional authority for Nevermore in current ALT canon.
+- This does **not** establish that every ordinary commercial agreement requires Wyrmgod's personal signature. Nevermore's ordinary commercial delegation/signature mechanics remain unestablished.
+
+## Vex Inc partnership thread
+- Vex Inc is developing a proposal for a possible educational/distribution partnership with Nevermore.
+- Eve/Nevermore is drafting Vex Inc's proposal; intended Vex-side review includes Villy strategic review, Aeon legal/governance review and appropriate board/conflict controls.
+- After internal review, the proposal may go to Wyrmgod or an authorized delegate depending on Nevermore's actual delegation structure.
+- No formal partnership/deal currently exists.
+
+## Portrayal / knowledge safeguard
+Do not make Wyrmgod aware of private Vex Inc interviews, Minaga's director contract, Phill's private DMs, or internal proposal drafting merely because he has final authority over Nevermore. Institutional authority is not omniscience.
+
+Do not invent Wyrmgod's response to the proposed partnership until the proposal is actually presented in-story.
