@@ -1,42 +1,44 @@
 project: Pathweave
-primary: ALT
+primary: ASCENDANT
 repository: knownexus/Pathweave
 canonical_ref: main
 branches:
-  MAIN:
-    path: canons/MAIN
+  ROOT:
+    path: canons/ROOT
+    legacy_id: MAIN
     transcript:
-      index: canons/MAIN/12_TRANSCRIPT_INDEX.md
-      historical_source_index: canons/MAIN/transcript_archive/HISTORICAL_SOURCE_TRANSCRIPT_INDEX.md
-      active: canons/MAIN/12_LIVE_RAW_TRANSCRIPT.md
+      index: canons/ROOT/12_TRANSCRIPT_INDEX.md
+      historical_source_index: canons/ROOT/transcript_archive/HISTORICAL_SOURCE_TRANSCRIPT_INDEX.md
+      active: canons/ROOT/12_LIVE_RAW_TRANSCRIPT.md
       archive:
-        - canons/MAIN/transcript_archive/12_LIVE_RAW_TRANSCRIPT_PART1.md
-        - canons/MAIN/transcript_archive/12_LIVE_RAW_TRANSCRIPT_PART2.md
-        - canons/MAIN/transcript_archive/12_LIVE_RAW_TRANSCRIPT_PART3.md
+        - canons/ROOT/transcript_archive/12_LIVE_RAW_TRANSCRIPT_PART1.md
+        - canons/ROOT/transcript_archive/12_LIVE_RAW_TRANSCRIPT_PART2.md
+        - canons/ROOT/transcript_archive/12_LIVE_RAW_TRANSCRIPT_PART3.md
       repairs:
-        - canons/MAIN/transcript_archive/12_TRANSCRIPT_REPAIR_2026-10-07.md
+        - canons/ROOT/transcript_archive/12_TRANSCRIPT_REPAIR_2026-10-07.md
       literal_sources:
-        - canons/MAIN/transcript_archive/source_exports/NEW_CANON_2026-09-27_PART1_LITERAL.md
-        - canons/MAIN/transcript_archive/source_exports/NEW_CANON_2026-09-27_PART2_LITERAL.md
-  ALT:
-    path: canons/ALT
+        - canons/ROOT/transcript_archive/source_exports/NEW_CANON_2026-09-27_PART1_LITERAL.md
+        - canons/ROOT/transcript_archive/source_exports/NEW_CANON_2026-09-27_PART2_LITERAL.md
+  ASCENDANT:
+    path: canons/ASCENDANT
+    legacy_id: ALT
     references:
-      character_sheets: canons/ALT/character_sheets/00_Character_Sheets_INDEX.md
-      skill_sheets: canons/ALT/skill_sheets/00_SKILL_SHEETS_INDEX.md
-      vex_inc: canons/ALT/vex_inc/00_VEX_INC_INDEX.md
+      character_sheets: canons/ASCENDANT/character_sheets/00_Character_Sheets_INDEX.md
+      skill_sheets: canons/ASCENDANT/skill_sheets/00_SKILL_SHEETS_INDEX.md
+      vex_inc: canons/ASCENDANT/vex_inc/00_VEX_INC_INDEX.md
     transcript:
-      index: canons/ALT/12_TRANSCRIPT_INDEX.md
-      active: canons/ALT/12_LIVE_RAW_TRANSCRIPT_PART2.md
+      index: canons/ASCENDANT/12_TRANSCRIPT_INDEX.md
+      active: canons/ASCENDANT/12_LIVE_RAW_TRANSCRIPT_PART2.md
       archive:
-        - canons/ALT/transcript_archive/12_LIVE_RAW_TRANSCRIPT_THROUGH_CP006.md
-        - canons/ALT/12_LIVE_RAW_TRANSCRIPT.md
+        - canons/ASCENDANT/transcript_archive/12_LIVE_RAW_TRANSCRIPT_THROUGH_CP006.md
+        - canons/ASCENDANT/12_LIVE_RAW_TRANSCRIPT.md
       literal_sources:
-        - canons/ALT/transcript_archive/source_imports/2026-10-07/2_TRANSCRIPT_APPEND_READY_FULL.md
-        - canons/ALT/transcript_archive/source_imports/2026-10-07/1_TRANSCRIPT_APPEND_READY.md
-        - canons/ALT/transcript_archive/source_imports/2026-10-10/Control_Experiment_Setup_Clean_Transcript_01_Turns_0000-0601.md
-        - canons/ALT/transcript_archive/source_imports/2026-10-10/Control_Experiment_Setup_Clean_Transcript_02_Turns_0602-1091.md
-        - canons/ALT/transcript_archive/source_imports/2026-10-10/Control_Experiment_Setup_Clean_Transcript_03_Turns_1092-1184.md
+        - canons/ASCENDANT/transcript_archive/source_imports/2026-10-07/2_TRANSCRIPT_APPEND_READY_FULL.md
+        - canons/ASCENDANT/transcript_archive/source_imports/2026-10-07/1_TRANSCRIPT_APPEND_READY.md
+        - canons/ASCENDANT/transcript_archive/source_imports/2026-10-10/Control_Experiment_Setup_Clean_Transcript_01_Turns_0000-0601.md
+        - canons/ASCENDANT/transcript_archive/source_imports/2026-10-10/Control_Experiment_Setup_Clean_Transcript_02_Turns_0602-1091.md
+        - canons/ASCENDANT/transcript_archive/source_imports/2026-10-10/Control_Experiment_Setup_Clean_Transcript_03_Turns_1092-1184.md
       source_receipts:
-        - canons/ALT/transcript_archive/source_imports/2026-10-10/README_CONTROL_EXPERIMENT_TRANSCRIPT_SOURCE.md
+        - canons/ASCENDANT/transcript_archive/source_imports/2026-10-10/README_CONTROL_EXPERIMENT_TRANSCRIPT_SOURCE.md
 transcripts:
   noncanon: transcripts/12b_NONCANON_RAW_TRANSCRIPT.md
