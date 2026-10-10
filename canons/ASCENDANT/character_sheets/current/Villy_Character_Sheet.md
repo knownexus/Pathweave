@@ -30,6 +30,14 @@
 - Billy: separate person; never collapse him back into “just Villy.”
 - Aeon: old friend and intellectually credible counterpart.
 
+## Divine-Realm beach house
+- Villy's beach house is a completed, approved residence on a coastline inside his Divine Realm. Villy required the site/design to be approved before construction; Phill and Villy then co-built it, with Phill demonstrating the relationship-based construction method developed during the Artemis Divine-Realm experiment and Villy participating through his own Realm authority.
+- Design priorities: settle into/follow the coastline rather than dominate it; open sea sightlines and broad terraces; serious separation between work and recreation; avoid ostentation that exists only to look expensive.
+- Confirmed features include two fully separate alchemy labs with separate ventilation, safeguards and extensive storage; a large pool/aquatic complex; four distinct waterslides, including one deliberately absurd “fun-stupid, not dangerous-stupid” route through part of the house; an outdoor bar; beachfront terrace and sunloungers; stocked kitchen/storage; and an absurdly ornate throne whose only proper function is as a towel rack, never a seat.
+- The house is stocked for group visits with ordinary food, snacks, ingredients, easy food, alcoholic/non-alcoholic drinks, mixers, fruit, ice, cocktail supplies, many coconuts and tiny umbrellas.
+- The completed beach house later served as the setting for the extended teaching/research period involving Villy, Phill and Jake.
+- Detailed source-backed design/boundaries: `canons/ASCENDANT/reference/Divine_Realm_Homes.md`.
+
 ## Current scene connection
 Phill has privately asked Villy via Vex-chat whether the newly appointed Independent Director, Minaga, can visit. The durable scene is waiting for Villy's reply. Minaga has not been told the intended destination is Villy's Divine Realm/beach house/pool.
 
