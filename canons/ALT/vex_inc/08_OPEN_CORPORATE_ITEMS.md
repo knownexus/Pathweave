@@ -1,0 +1,80 @@
+# Vex Inc — Open Corporate Items
+
+**BRANCH GUARD:** ALT only.
+
+These are items the current ALT state/source explicitly leaves incomplete. Do not silently mark them completed because Vex Inc has templates, authority or plans that could accomplish them.
+
+## Governance / staffing
+
+- **Finance & Audit Director:** vacant.
+- **Dedicated Finance executive:** not established; Phill currently handles Finance operationally.
+- **Dedicated Operations executive:** vacant.
+- **Production & Manufacturing executive:** vacant.
+- **Succession planning:** incomplete beyond current charter emergency/dormancy safeguards. No unwilling successor may be assigned by implication.
+
+## Ownership registry
+
+- Villy's 0.20% immediately vested equity was explicitly transferred through the System registry.
+- Jake, Eve, Artemis, Art, Mira and Minaga have signed contractual equity grants, but later System-registry transfers/entries are **not shown** in the supplied/current canon. Do not invent them.
+
+## Tiny Vex / IP
+
+- Parent-level Tiny Vex IP transfer/registration remains not explicitly completed in current state.
+- Prototype Vex Plush Number One is personally Mira's under her compensation agreement; that physical ownership does not itself settle parent IP registration.
+
+## Time-dilated employee rest area
+
+Design project only; **not built**.
+
+Art leads. Relevant established design constraints include:
+- voluntary use;
+- no expectation that employees work inside it;
+- no disadvantage for employees who do not use it;
+- real privacy;
+- do not turn it into a minute-counting productivity system;
+- wages, leave, working hours and mandatory-rest rules cannot opportunistically switch between external and subjective clocks merely to benefit Vex Inc;
+- private rest spaces should not be recorded without compelling safety need;
+- if recordings exist, seal by default and use specific-purpose/minimum-necessary/authorized/logged access;
+- Aeon handles relevant legal/employment-governance questions;
+- Artemis handles security/privacy;
+- Jake supports operational resilience/risk as required.
+
+## Nevermore partnership
+
+**Proposal only — no formal deal exists.**
+
+Current proposed structure includes:
+- discounted Vex Publishing books for Nevermore resale;
+- first access to new works;
+- priority discussion window for possible future Vex Training Courses;
+- recommendations rather than compulsory use;
+- quality/severance controls;
+- tasteful Tiny Vex sign near the entrance.
+
+Eve/Nevermore is drafting Vex Inc's proposal. Intended internal review includes Villy strategic review, Aeon legal/governance review and relevant board/conflict controls.
+
+Wyrmgod owns Nevermore outright, rules its domain, outranks Minaga and is final institutional authority. Ordinary commercial delegation/signature mechanics remain unestablished; do not invent who signs until established.
+
+## Publishing / product work
+
+- Combat-book revisions after Aeon review.
+- Minaga-guide revisions after Morenaga review.
+- Morenaga 10%/foreword thread remains open according to current ALT state/open threads.
+- Future Vex Training Courses remain a project/proposal area rather than an already launched division/product unless later canon says otherwise.
+
+## Corporate records / policies
+
+- The huge internal documentation suite exists in-world, but most literal pages are not present in the transcript archive. Do not generate retroactive “exact original contract wording” unless Phill explicitly establishes it later.
+- Valuation and Gross Misconduct frameworks have shown/approved terms; use those rather than inventing inconsistent alternatives.
+- Future compensation/pay bands are not globally fixed simply because current executives have particular packages.
+
+## System entity thread — separate from Vex Inc governance
+
+Phill established a future personal choice conversation with the conscious System entity encountered during formation. There is **no liberation plan**. Phill is to ask again only if he becomes capable of safely distinguishing the entity from what constrains/enables it without destructive ignorance. This is not a Vex Inc corporate objective or roadmap item.
+
+## Corporate culture safeguards already established
+
+- Founder behavior is not automatic policy: **“Just because Phill did it, doesn't mean it was allowed.”**
+- Authority attaches to roles, not relationships.
+- Founder operational override is accountable and recorded, not secret bypass.
+- Employee welfare/privacy does not become productivity surveillance merely because technology permits it.
