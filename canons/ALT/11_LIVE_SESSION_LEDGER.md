@@ -13,21 +13,22 @@
 - Pending ALT checkpoints: `0`
 - Pending coverage-repair items: `2`
 - Pending coverage repairs: `ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVERAGE-REPAIR-20261007-002`
-- Resolved by exact 2026-10-10 export: `ALT-COVERAGE-REPAIR-20261009-003`, `ALT-COVERAGE-REPAIR-20261010-004`
+- Resolved by exact supplied 2026-10-10 export: `ALT-COVERAGE-REPAIR-20261009-003`, `ALT-COVERAGE-REPAIR-20261010-004`
+- Repository payload mirror of the full 2026-10-10 exact source: **NOT COMPLETE**; source receipt/hash map is durable, but large-body mirroring remains a storage task rather than a canon/provenance uncertainty.
 
 ---
 
-## SOURCE-REPAIR-20261010 — exact latest-chat transcript import
-**Status:** `VERIFIED / PROVENANCE REPAIR COMPLETE FOR 003 + 004`  
+## SOURCE-REPAIR-20261010 — exact latest-chat source audit
+**Status:** `SOURCE VERIFIED / PROVENANCE REPAIR COMPLETE FOR 003 + 004 / FULL REPO PAYLOAD MIRROR PENDING`  
 **Story canon delta:** none; the chat was already safely merged through `ALT-SYNC-20261010-009`.  
-**Source:** user-supplied clean transcript turns `0000–1184`, stored exactly in the repository as `transcript_archive/source_imports/2026-10-10/Control_Experiment_Setup_Clean_Transcript_Turns_0000-1184.tar.gz` with manifest `README_CONTROL_EXPERIMENT_TRANSCRIPT_SOURCE.md`.
+**Source receipt:** `transcript_archive/source_imports/2026-10-10/README_CONTROL_EXPERIMENT_TRANSCRIPT_SOURCE.md`.
 
 ### Source integrity
-The supplied source is three exact clean Markdown files. The clean format retains one exact user message and one exact assistant message per turn while omitting the identical duplicate user capture documented by the export.
+The user supplied three exact clean Markdown transcript files covering turns `0000–1184`. The clean format retains one exact user message and one exact assistant message per turn while omitting the identical duplicate user capture documented by the export.
 
-Stored archive SHA-256: `5c8a60e34632da8f8a18add842508b9c5c1d021840341a319336a0aa06878531`.
+The receipt stores all three filenames, byte sizes and SHA-256 values.
 
-Per-file hashes and byte sizes are recorded in the source manifest.
+A first attempt to mirror the combined large payload into GitHub produced a truncated binary object. Post-write verification caught the mismatch; the bad object was deleted and is **not** treated as source evidence. This ledger therefore does not falsely claim that the entire 2.27 MB visible-message body is currently repository-resident.
 
 ### Boundary proof — CP009 start
 Prior durable endpoint in `ALT-CP-20261007-009`: Phill and Aeon had completed the bounded stasis/split-frame work. Aeon proposed the next temporal-rate/dilation suite (control; Phill accelerated/event normal; event accelerated; event slowed; fast-event/slow-target; slow-event/fast-target; selected movement variants). Phill answered `Then let's go.` No dilation run had begun.
@@ -35,14 +36,13 @@ Prior durable endpoint in `ALT-CP-20261007-009`: Phill and Aeon had completed th
 The supplied transcript begins at turn 0000 with `[[start]]`; the resumed assistant immediately begins Aeon's control run with `Control first.` This is an exact continuity match to the CP009 endpoint.
 
 ### Repair 003 — RESOLVED
-`ALT-COVERAGE-REPAIR-20261009-003` (CP009→CP010 compacted literal gap) is resolved by exact ordered source.
+`ALT-COVERAGE-REPAIR-20261009-003` (CP009→CP010 provenance gap) is resolved by exact ordered supplied source.
 
 - Source begins at exact CP009 durable endpoint.
 - Turn 0928 is the visible `[[sync]]` whose assistant response confirms merge through `ALT-CP-20261009-010 / ALT-SYNC-20261009-008` and the poolside sleeping endpoint.
-- Therefore CP009→CP010 now has literal source coverage rather than summary-only provenance.
 
 ### Repair 004 — RESOLVED
-`ALT-COVERAGE-REPAIR-20261010-004` (CP010→CP011 compacted literal gap) is resolved by exact ordered source.
+`ALT-COVERAGE-REPAIR-20261010-004` (CP010→CP011 provenance gap) is resolved by exact ordered supplied source.
 
 - Turns 0929–1184 follow directly after the CP010 sync.
 - Turn 1184 exactly matches `ALT-CP-20261010-011`: Phill and Minaga in the private Nevermore Level-100 inn side room; Minaga agrees to meet the team; Phill privately messages Villy `Can our new Independent director visit?`; Minaga does not know the intended destination is Villy's Divine Realm/beach house/pool.
