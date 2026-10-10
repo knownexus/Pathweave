@@ -7,7 +7,8 @@
 - Last checkpoint ID: **ALT-CP-20261010-011**.
 - Last fully merged safe-canon sync ID: **ALT-SYNC-20261010-009**.
 - Pending ALT checkpoints: **0**.
-- Pending coverage-repair items: **4** (`ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVERAGE-REPAIR-20261007-002`, `ALT-COVERAGE-REPAIR-20261009-003`, `ALT-COVERAGE-REPAIR-20261010-004`).
+- Pending coverage-repair items: **2** (`ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVERAGE-REPAIR-20261007-002`).
+- Exact 2026-10-10 source import resolved `ALT-COVERAGE-REPAIR-20261009-003` and `ALT-COVERAGE-REPAIR-20261010-004`; this was provenance repair only and did not advance the story.
 
 ## Exact Current Scene
 - Current location: private side room of an inn on Nevermore Level 100.
@@ -26,6 +27,7 @@
 - **Vex Publishing** and **Vex-Chat** are active internal divisions. Existing obligations/roles survive restructuring.
 - Tiny Vex parent IP transfer/registration remains not explicitly completed. Mira personally owns Prototype Vex Plush Number One as compensation.
 - Phill currently handles Finance operationally. Finance & Audit Director remains vacant.
+- Consolidated Vex Inc reference dossier: `canons/ALT/vex_inc/00_VEX_INC_INDEX.md`.
 
 ### Board
 - Phill — Founder Director.
