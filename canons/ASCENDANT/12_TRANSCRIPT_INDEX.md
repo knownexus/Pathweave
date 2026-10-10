@@ -1,17 +1,19 @@
-# ALT Transcript Index
+# ASCENDANT Transcript Index
 
-**Purpose:** chronological map of ALT transcript/source evidence. Read this index before treating any receipt or source file as a transcript segment.
+**Purpose:** chronological map of ASCENDANT transcript/source evidence. Read this index before treating any receipt or source file as a transcript segment.
+
+**Legacy naming note:** this canon was named `ALT` before 2026-10-10. Historical checkpoint/sync/coverage IDs beginning `ALT-...` are preserved unchanged for audit continuity.
 
 ## Common ancestry
 
-ALT forked from MAIN at `CP-20261002-004 / SYNC-20261002-003`. Pre-fork visible chat belongs to MAIN's historical transcript/source chain and is common ancestry; do not duplicate post-fork MAIN chat into ALT.
+ASCENDANT (legacy `ALT`) forked from ROOT (legacy `MAIN`) at `CP-20261002-004 / SYNC-20261002-003`. Pre-fork visible chat belongs to ROOT's historical transcript/source chain and is common ancestry; do not duplicate post-fork ROOT chat into ASCENDANT.
 
-The common-ancestry evidence includes the recovered **Mira — Canon** source documented at `reference/source_recovery/MIRA_CANON_INGEST_2026-10-10.md`, with its detailed source map at `canons/MAIN/transcript_archive/source_exports/MIRA_CANON_INGEST_2026-10-10_SOURCE_MAP.md` and routing through `canons/MAIN/transcript_archive/HISTORICAL_SOURCE_TRANSCRIPT_INDEX.md`.
+The common-ancestry evidence includes the recovered **Mira — Canon** source documented at `reference/source_recovery/MIRA_CANON_INGEST_2026-10-10.md`, with its detailed source map at `canons/ROOT/transcript_archive/source_exports/MIRA_CANON_INGEST_2026-10-10_SOURCE_MAP.md` and routing through `canons/ROOT/transcript_archive/HISTORICAL_SOURCE_TRANSCRIPT_INDEX.md`.
 
-## ALT chronological source chain
+## ASCENDANT chronological source chain
 
 1. `transcript_archive/12_LIVE_RAW_TRANSCRIPT_THROUGH_CP006.md`
-   - Historical ALT spool/receipts through CP006.
+   - Historical ASCENDANT/legacy-ALT spool/receipts through CP006.
    - Contains some literal live text and several provenance-only sections. A receipt is not a substitute for missing message bodies.
 
 2. `transcript_archive/source_imports/2026-10-07/2_TRANSCRIPT_APPEND_READY_FULL.md`
@@ -20,14 +22,14 @@ The common-ancestry evidence includes the recovered **Mira — Canon** source do
    - Do not count overlaps as second story occurrences.
 
 3. `transcript_archive/source_imports/2026-10-07/1_TRANSCRIPT_APPEND_READY.md`
-   - Exact supplied source for the later ALT continuation, turns 0–46.
+   - Exact supplied source for the later ASCENDANT continuation, turns 0–46.
 
 4. `12_LIVE_RAW_TRANSCRIPT.md`
-   - Later ALT literal live-chat segment plus historical receipts.
+   - Later ASCENDANT literal live-chat segment plus historical receipts.
    - Where a source-import receipt has an exact source file listed above, the exact source file supplies the message bodies; the receipt remains provenance only.
 
 5. `12_LIVE_RAW_TRANSCRIPT_PART2.md`
-   - Later/current ALT live-spool segment and historical GAP markers.
+   - Later/current ASCENDANT live-spool segment and historical GAP markers.
    - Some old GAP markers are superseded by the verified 2026-10-10 exact source below; use the exact source/boundary proof rather than continuing to describe those spans as unavailable.
 
 6. Repository-hosted exact source for the latest synced chat:
@@ -35,8 +37,8 @@ The common-ancestry evidence includes the recovered **Mira — Canon** source do
    - `transcript_archive/source_imports/2026-10-10/Control_Experiment_Setup_Clean_Transcript_02_Turns_0602-1091.md`
    - `transcript_archive/source_imports/2026-10-10/Control_Experiment_Setup_Clean_Transcript_03_Turns_1092-1184.md`
    - Manifest/integrity receipt: `transcript_archive/source_imports/2026-10-10/README_CONTROL_EXPERIMENT_TRANSCRIPT_SOURCE.md`
-   - All three Git blobs have been verified byte-for-byte against the original supplied Project files.
-   - The source starts exactly from the `ALT-CP-20261007-009` endpoint: after Phill says `Then let's go`, `[[start]]` resumes with Aeon beginning the control run.
+   - All three Git blobs were verified byte-for-byte against the original supplied Project files.
+   - The source starts exactly from the legacy `ALT-CP-20261007-009` endpoint: after Phill says `Then let's go`, `[[start]]` resumes with Aeon beginning the control run.
    - Turn 0928 contains the visible sync through `ALT-CP-20261009-010 / ALT-SYNC-20261009-008`.
    - Turns 0929–1184 continue to the exact `ALT-CP-20261010-011` Minaga/Villy-DM endpoint.
    - Therefore this source resolves `ALT-COVERAGE-REPAIR-20261009-003` and `ALT-COVERAGE-REPAIR-20261010-004`.
@@ -44,7 +46,7 @@ The common-ancestry evidence includes the recovered **Mira — Canon** source do
 ## Known unresolved literal-text gaps
 
 - The recovered Mira — Canon source substantially improves pre-fork evidence but does not contain the Flirt Eve → FE2 transition.
-- Earlier promoted ALT sources CP001/CP002 and unrecovered portions of CP004/CP005 remain incomplete until their original exports are supplied.
+- Earlier promoted legacy-ALT sources CP001/CP002 and unrecovered portions of CP004/CP005 remain incomplete until their original exports are supplied.
 - `ALT-COVERAGE-REPAIR-20261007-001` remains unresolved: CP007→CP008 source-boundary overlap/adjacency ambiguity.
 - `ALT-COVERAGE-REPAIR-20261007-002` remains unresolved: the CP008→CP009 compacted span before the supplied Control Experiment transcript begins. The new source starts at CP009's exact saved endpoint and does not contain that prior missing material.
 - Former CP009→CP010 and CP010→CP011 provenance GAP markers are repaired by exact ordered repository-hosted source; do not continue describing those spans as unknown.
@@ -58,4 +60,4 @@ The 2026-10-10 Control Experiment clean export explicitly documents that its raw
 
 ## Verified repository payload — recovered Mira source
 
-The complete supplied Mira normalization is stored in five chronological, message-boundary parts under `canons/MAIN/transcript_archive/source_exports/Mira_canon_recovered/`. Read `canons/MAIN/transcript_archive/source_exports/Mira_canon_recovered/README_UPLOAD_ORDER.md` first, then Parts 01–05.
+The complete supplied Mira normalization is stored in five chronological, message-boundary parts under `canons/ROOT/transcript_archive/source_exports/Mira_canon_recovered/`. Read `canons/ROOT/transcript_archive/source_exports/Mira_canon_recovered/README_UPLOAD_ORDER.md` first, then Parts 01–05.
