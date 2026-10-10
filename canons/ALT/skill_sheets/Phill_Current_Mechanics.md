@@ -1,0 +1,38 @@
+# Phill — Current Mechanics Fast Reference (ALT)
+
+**Mirror only. `02_Phill_Stat_Sheet.md` wins on every exact mechanical value.**
+
+## Current high-value snapshot
+
+- Confirmed Transcendences: **9**.
+- Stable demonstrated concurrent cognition: **1,024 cognitive threads**.
+- Current System title added in the latest arc: **`[Cuddlebound]`**.
+- Current Vex-chat display identity: **🦊** (presentation identity, not a combat mechanic).
+
+No transcript reconciliation in this pass establishes a new race/class/profession/native-attribute/equipment change beyond what File 02 already records.
+
+## `[Cuddlebound]` — title
+
+Exact established effects:
+- **+5% comfort gained from consensual physical affection**.
+- Minor resistance to discomfort caused by remaining in the same position for extended periods while cuddling.
+- Those with a **strong mutual bond** find it slightly easier to tell when Phill needs affection rather than advice.
+
+Bonus condition: **`[Solidarity in Suffering]`** fulfilled.
+
+Classification: **title only**. It did not create a new skill, Transcendence, level, attribute increase, equipment change or profession change.
+
+## Recent mechanical continuity anchors
+
+- `[Stride Through Cause and Connection]` is current and is Phill's **ninth confirmed Transcendence** according to current File 02/current ALT canon.
+- `[Instincts of the Unwritten Hunt]` remains current as the **eighth confirmed Transcendence**; do not accidentally replace/erase it when updating later evolution text.
+- Phill's 1,024-thread state is a demonstrated stable operating point. Do not silently reinterpret it as an infinite or absolute ceiling/floor beyond what File 02 says.
+- The transcript's extensive temporal/causal experiments are source evidence for how existing skills interact; they do not automatically create a new named System skill without a System notification/explicit canon entry.
+
+## Safety against drift
+
+Do not infer mechanics from descriptive prose when File 02 has an explicit value. In particular:
+- do not recalculate Transcendence count;
+- do not invent levels/attributes from training volume;
+- do not convert decision frameworks, research insights or cognitive techniques into System skills absent explicit System recognition;
+- do not treat a successful one-off interaction with a Divine Realm as universal authority over all Domains/realms.
