@@ -28,6 +28,14 @@
 - Jake: secure romantic partner; Phill relationship does not replace or diminish it.
 - Mira and Art: fellow members of Phill's current partner group; all remain distinct people/relationships rather than a merged unit.
 
+## Divine-Realm home with Phill
+- Phill's originally unauthorized “lodge” inside Artemis's Divine Realm developed through the breach/persistence experiment into a functional residence that Artemis explicitly approved as **their shared home**. Artemis's approval is of the home itself; it does not grant unrestricted access to the rest of her Realm.
+- The residence survived the decisive independence test after Artemis successfully evicted a genuinely resisting Phill. With Phill fully outside and providing no maintenance, and Artemis neither stabilizing nor attacking it, the structure and room-functions remained coherent; the workshop, reactive moving-target range and hot-tub jets still worked.
+- Confirmed features include: hot tub; guest room; open-plan lounge/dining area and kitchen; main-floor bar and card room; a conceptually lower/non-Euclidean guy cave with pool table; adaptive/reactive training range; and a full workshop with supply/tool storage, work tables, bowyer/fletching jigs, separate ventilated alchemy lab and forge.
+- Guest access remains Artemis-controlled. A guest room or Phill invitation does not itself authorize entry to her Divine Realm.
+- No completed blanket “key” / unrestricted standing invitation is established by the reviewed source. A possible standing-invitation/Covenant upgrade was discussed, but should not be treated as completed without later canon.
+- Detailed source-backed layout/boundaries: `canons/ASCENDANT/reference/Divine_Realm_Homes.md`.
+
 ## Recent combat / knowledge continuity
 - Artemis did not witness the original Valdemar training or original Phill-vs-Jake messy-objective fight; she first encountered Phill's changed fighting later and received context/recording review.
 - She has directly participated in later Domain/hunt experimentation and understands that a path/connection does not automatically equal permission.
