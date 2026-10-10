@@ -6,7 +6,11 @@
 
 ALT forked from MAIN at `CP-20261002-004 / SYNC-20261002-003`. Pre-fork visible chat belongs to MAIN's historical transcript/source chain and is common ancestry; do not duplicate post-fork MAIN chat into ALT.
 
-The common-ancestry evidence now includes the recovered **Mira — Canon** source documented at `reference/source_recovery/MIRA_CANON_INGEST_2026-10-10.md` and routed through `canons/MAIN/transcript_archive/HISTORICAL_SOURCE_TRANSCRIPT_INDEX.md`. That recovered source has a verified normalized body of messages `0001`–`1789`, covering the story opening through the early House of the Architect / Project Nibble Bones era. It is lossless-content normalized rather than byte-for-byte UI formatting. It does **not** contain FE2 and does not close the later Flirt Eve → FE2 gap.
+The common-ancestry evidence now includes the recovered **Mira — Canon** source documented at `reference/source_recovery/MIRA_CANON_INGEST_2026-10-10.md`, with its detailed source map at `canons/MAIN/transcript_archive/source_exports/MIRA_CANON_INGEST_2026-10-10_SOURCE_MAP.md` and routing through `canons/MAIN/transcript_archive/HISTORICAL_SOURCE_TRANSCRIPT_INDEX.md`.
+
+The recovered source metadata records **1,794 source messages** (900 user / 894 ChatGPT), including 31 recovered from an earlier export and 11 position-inferred (`⟡`). The normalized Markdown body has 1,789 numbered containers because those 11 inferred-position source messages are embedded across four normalized containers (0950, 0957, 0974, 0981); the net five-heading difference is accounted for and is **not missing data**.
+
+It covers the story opening through the House of the Architect / Project Nibble Bones era and is lossless-content normalized rather than byte-for-byte UI formatting. It does **not** contain FE2 and does not close the later Flirt Eve → FE2 gap.
 
 ## ALT chronological source chain
 
