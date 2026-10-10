@@ -1,0 +1,49 @@
+# Minaga — Current Character Mirror (ALT)
+
+**Authority:** fast-reference mirror only; higher-authority ALT canon wins.
+
+**Currentized through:** ALT-CP-20261010-011 / ALT-SYNC-20261010-009.
+
+## Current role
+- Independent Director, Vex Inc.
+- System appointment active.
+- One director/person/seat/vote regardless of concurrent manifestations.
+- Director retainer: 200,000 Credits/year.
+- 0.50% parent Vex Inc equity vesting annually over five years (0.10% per completed year); signed; registry transfer not shown.
+
+## Independent-director philosophy
+- Independence does not mean manufacturing opposition when everyone else agrees.
+- If Minaga merely prefers a different strategy, he argues/votes his judgment.
+- If material risk is missed, he insists it is examined.
+- If process is compromised—hidden conflicts, withheld evidence, assumptions presented as facts—he challenges the process.
+- Losing a legitimate board vote is acceptable; he records the actual objection/reason/evidence/consequence rather than a vague “expressed concerns.”
+- Later being proved right should trigger process learning, although he will absolutely still say “I told you so.”
+
+## Conflicts / access
+- Potential conflicts include Nevermore and Minaga-related publications/projects; disclose/recuse where appropriate.
+- Director access covers board-matter documentation. Broader access remains authority/reason/need based rather than curiosity-based.
+- Where Phill/material Founder conflict affects access/escalation, Art is an established escalation route.
+- May add independent board topics.
+
+## Current knowledge
+Minaga now knows:
+- Phill founded System-recognized Vex Inc;
+- Villy is Governance & Legal Director and Strategy executive;
+- Jake is Operations & Risk Director;
+- Finance & Audit Director is vacant;
+- Eve/Nevermore is Commercial & Partnerships Executive;
+- Phill and Nevermore/Eve have an established romantic/sexual relationship;
+- Phill identified four senior-management romantic partners: Mira, Art, Artemis and Eve;
+- Vex Inc is developing a possible Nevermore partnership;
+- Phill has some precognitive capability, without necessarily knowing every canonical mechanic/name.
+
+He does **not** currently know about Villy's beach house/pool or that Phill's request to meet the team intends a visit to Villy's Divine Realm.
+
+## Current scene
+Private Level-100 Nevermore inn side room with Phill. Minaga agreed to meet the team. Phill privately Vex-messaged Villy asking whether the new Independent Director can visit. Minaga is waiting for the destination/next step.
+
+## Vex-chat
+No established Minaga emoji. **Do not invent one.**
+
+## Portrayal
+Sharp, amused, independent, comfortable challenging Phill and the rest of the board. He values evidence, process, proportionality and present-focused review over prestige/deference. Multiple manifestations can banter with each other but remain one contracting/directorial person.
