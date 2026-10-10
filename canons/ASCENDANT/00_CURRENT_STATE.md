@@ -1,13 +1,13 @@
-# ALT — 00_CURRENT_STATE
+# ASCENDANT — 00_CURRENT_STATE
 
-**BRANCH GUARD:** ALT persistent canon only. Never use this file to update MAIN.
+**BRANCH GUARD:** ASCENDANT persistent canon only. Never use this file to update ROOT.
 
 ## Save Metadata
-- Branch ID: **ALT**.
-- Last checkpoint ID: **ALT-CP-20261010-011**.
-- Last fully merged safe-canon sync ID: **ALT-SYNC-20261010-009**.
-- Pending ALT checkpoints: **0**.
-- Pending coverage-repair items: **2** (`ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVERAGE-REPAIR-20261007-002`).
+- Branch ID: **ASCENDANT** (legacy pre-rename ID: `ALT`).
+- Last checkpoint ID: **ALT-CP-20261010-011** *(legacy historical ID; preserved for audit continuity)*.
+- Last fully merged safe-canon sync ID: **ALT-SYNC-20261010-009** *(legacy historical ID; preserved for audit continuity)*.
+- Pending ASCENDANT checkpoints: **0**.
+- Pending coverage-repair items: **2** (`ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVERAGE-REPAIR-20261007-002`; legacy historical IDs).
 - Exact 2026-10-10 source import resolved `ALT-COVERAGE-REPAIR-20261009-003` and `ALT-COVERAGE-REPAIR-20261010-004`; this was provenance repair only and did not advance the story.
 
 ## Exact Current Scene
@@ -27,7 +27,7 @@
 - **Vex Publishing** and **Vex-Chat** are active internal divisions. Existing obligations/roles survive restructuring.
 - Tiny Vex parent IP transfer/registration remains not explicitly completed. Mira personally owns Prototype Vex Plush Number One as compensation.
 - Phill currently handles Finance operationally. Finance & Audit Director remains vacant.
-- Consolidated Vex Inc reference dossier: `canons/ALT/vex_inc/00_VEX_INC_INDEX.md`.
+- Consolidated Vex Inc reference dossier: `canons/ASCENDANT/vex_inc/00_VEX_INC_INDEX.md`.
 
 ### Board
 - Phill — Founder Director.

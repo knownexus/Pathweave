@@ -1,11 +1,11 @@
-# ALT source import — Control Experiment Setup / latest synced chat
+# ASCENDANT source import — Control Experiment Setup / latest synced chat
 
-**Branch:** ALT only.  
-**Coverage:** turns `0000–1184`, source records `0000–3554`, ending exactly at `ALT-CP-20261010-011` current scene endpoint.
+**Branch:** ASCENDANT only (legacy pre-rename ID: `ALT`).  
+**Coverage:** turns `0000–1184`, source records `0000–3554`, ending exactly at legacy checkpoint `ALT-CP-20261010-011` current scene endpoint.
 
 ## Exact supplied source files — VERIFIED IN GITHUB
 
-The three cleaned Markdown transcript files are now stored directly in this repository under this directory and have been verified byte-for-byte against the original supplied Project files by matching Git blob IDs, byte sizes and SHA-256 hashes.
+The three cleaned Markdown transcript files are stored directly in this repository under this directory and were verified byte-for-byte against the original supplied Project files by matching Git blob IDs, byte sizes and SHA-256 hashes.
 
 1. `Control_Experiment_Setup_Clean_Transcript_01_Turns_0000-0601.md`
    - size: `1,048,417` bytes
@@ -24,11 +24,13 @@ The supplied clean rendering states that each turn retains one exact user messag
 
 ## Repository payload status
 
-**COMPLETE / VERIFIED.** The exact three plaintext source files are now repository-hosted literal sources.
+**COMPLETE / VERIFIED.** The exact three plaintext source files are repository-hosted literal sources under `canons/ASCENDANT/transcript_archive/source_imports/2026-10-10/`.
 
 A previous attempt to mirror the same material as one compressed blob failed post-write integrity verification and that invalid object was deleted. It is not part of the transcript chain and must not be treated as evidence.
 
 ## Provenance / checkpoint mapping
+
+Historical checkpoint/sync/coverage IDs retain their original `ALT-...` prefixes because those IDs predate the ROOT/ASCENDANT rename and are immutable audit identifiers.
 
 ### CP009 start boundary — exact match
 
@@ -44,7 +46,7 @@ The source therefore supplies exact ordered visible transcript evidence from the
 
 ### CP011 boundary — captured literally
 
-Turns 0929–1184 continue after that sync. Turn 1184 exactly matches the current `ALT-CP-20261010-011` endpoint: Phill and Minaga in the private Level-100 inn side room; Minaga agrees to meet the team; Phill privately messages Villy **“Can our new Independent director visit?”**; Minaga does not know the intended destination is Villy's Divine Realm/beach house/pool.
+Turns 0929–1184 continue after that sync. Turn 1184 exactly matches `ALT-CP-20261010-011`: Phill and Minaga in the private Level-100 inn side room; Minaga agrees to meet the team; Phill privately messages Villy **“Can our new Independent director visit?”**; Minaga does not know the intended destination is Villy's Divine Realm/beach house/pool.
 
 This resolves the provenance gap tracked as `ALT-COVERAGE-REPAIR-20261010-004`.
 
@@ -68,4 +70,4 @@ This source includes several `[[...]]` user corrections. Reconciliation distingu
 - Jake is canonically an exceptional alchemist.
 - Phill's Vex-chat icon is 🦊, not a bow.
 
-See `canons/ALT/character_sheets/00_DEVIATION_SAFEGUARDS.md`.
+See `canons/ASCENDANT/character_sheets/00_DEVIATION_SAFEGUARDS.md`.
