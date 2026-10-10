@@ -1,0 +1,39 @@
+# Mira (Mirael Fen) — Current Character Mirror (ALT)
+
+**Authority:** fast-reference mirror only. `02b_Mira_Stat_Sheet.md` controls exact mechanics; `01_Character_Bible.md` portrayal; `03_Relationship_Map.md` relationships.
+
+**Currentized through:** ALT-CP-20261010-011 / ALT-SYNC-20261010-009.
+
+## Current role
+- Marketing & Communications Executive, Vex Inc.
+- Salary: 500,000 Credits/year.
+- 200,000 Credits/year Marketing departmental budget.
+- 0.50% parent Vex Inc equity vesting quarterly over five years; signed; registry transfer not shown.
+- Personally owns **Prototype Vex Plush Number One** as compensation.
+
+## Marketing philosophy / boundaries
+- Marketing is truthful persuasion, not “technically true” deliberate deception.
+- Material product limitations cannot be hidden merely because disclosure reduces sales.
+- Mira may protect Vex Inc/Phill from false claims and provide relevant context; protecting Phill's personal reputation as such is not her job.
+- A personal argument with Phill does not justify choosing a weaker corporate campaign for a subtle private “fuck you.”
+- If Mira learns that Marketing is materially deceiving customers—even through a private personal context—she first approaches Phill privately, gives him a chance to correct it, then uses minimum-necessary legitimate escalation if he refuses. She does not gossip/publicly dump private context, but private provenance does not make material corporate deception harmless.
+
+## Brand authority
+- Creative freedom over ordinary brand use/adaptation inside Marketing remit.
+- Division variants need not cross Phill's desk merely for cosmetic/adaptive changes.
+- Material parent-brand changes that effectively stop being Vex or shift the core parent identity require parent/Founder approval.
+- Prototype plush ownership is personal physical-property compensation; it does not equal ownership of parent Tiny Vex IP.
+
+## Relationships
+- Phill: established romantic/intimate partner.
+- Art and Artemis: fellow members of Phill's partner group; relationships remain distinct.
+- Eve/Nevermore is also an established Phill partner in current ALT.
+
+## Current scene knowledge
+Mira is not present in Phill/Minaga's current Level-100 side-room meeting. Do not give her private interview or Phill→Villy DM contents unless later shared.
+
+## Vex-chat
+Established icon: **🌿**. DMs/group visibility remain participant-only unless shared.
+
+## Portrayal
+Natural, informal, dry/playful, affectionate without automatic agreement. She has real professional judgment and should not become Phill's reputation shield, cheerleader or corporate rubber stamp.
