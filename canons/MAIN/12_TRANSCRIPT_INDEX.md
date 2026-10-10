@@ -8,12 +8,15 @@ Before the 2026-10-01 live transcript spool, read `transcript_archive/HISTORICAL
 
 That supplement now routes to:
 
-1. `../../reference/source_recovery/MIRA_CANON_INGEST_2026-10-10.md` — recovery receipt for the newly supplied **Mira — Canon** transcript normalization (verified messages 0001–1789, opening of story through early House of the Architect / Project Nibble Bones). The full source payload was supplied to the Project; the receipt records checksum, coverage and normalization caveats. This is historical source evidence, not a claim that the 4.8 MB payload has been duplicated byte-for-byte into GitHub.
-2. `transcript_archive/source_exports/NEW_CANON_2026-09-27_PART1_LITERAL.md` — exact retained visible message bodies from the first order-verified New Canon export.
-3. `transcript_archive/source_exports/NEW_CANON_2026-09-27_PART2_LITERAL.md` — unique continuation after the proven two-message overlap with part 1.
-4. `transcript_archive/source_exports/source_json/` — raw and cleaned JSON source evidence for those literal renderings.
+1. `../../reference/source_recovery/MIRA_CANON_INGEST_2026-10-10.md` — recovery receipt for the newly supplied **Mira — Canon** transcript normalization.
+2. `transcript_archive/source_exports/MIRA_CANON_INGEST_2026-10-10_SOURCE_MAP.md` — source-map analysis for its integrity, coverage and canon implications.
+3. `transcript_archive/source_exports/NEW_CANON_2026-09-27_PART1_LITERAL.md` — exact retained visible message bodies from the first order-verified New Canon export.
+4. `transcript_archive/source_exports/NEW_CANON_2026-09-27_PART2_LITERAL.md` — unique continuation after the proven two-message overlap with part 1.
+5. `transcript_archive/source_exports/source_json/` — raw and cleaned JSON source evidence for those literal renderings.
 
-The recovered Mira source materially improves exact early-story provenance. It confirms, among other things, the initial Mira/Phill relationship context, first-scene pointed ear, the Blightroot notification baseline, the first-Nevermore retcon, Moreanga→Morenaga correction, Blue appearance correction, and early Nibble Bones work. It does **not** contain FE2 and does not close the known Flirt Eve → FE2 gap.
+The recovered Mira source begins at the story opening and reaches the House of the Architect / Project Nibble Bones era. Its source metadata records **1,794 source messages** (900 user / 894 ChatGPT), including 31 recovered from an earlier export and 11 position-inferred (`⟡`). Its normalized Markdown body has 1,789 numbered containers because the 11 inferred-position source messages are embedded across Messages 0950, 0957, 0974 and 0981; the apparent five-heading difference is fully accounted for and is **not a missing-five-message gap**.
+
+The recovered source materially improves exact early-story provenance. It confirms, among other things, the initial Mira/Phill relationship context, first-scene pointed ear, the Blightroot notification baseline, the first-Nevermore retcon, Moreanga→Morenaga correction, Blue appearance correction, the image-only new-house canon-design exchange, and early Nibble Bones work. It does **not** contain FE2 and does not close the known Flirt Eve → FE2 gap.
 
 The retained second New Canon export includes the turn-90 USER message; no assistant response follows in that source. Never substitute chapter prose for transcript text that remains unavailable.
 
