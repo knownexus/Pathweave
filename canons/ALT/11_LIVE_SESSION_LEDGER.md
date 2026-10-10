@@ -8,12 +8,12 @@
 - Branch ID: `ALT`
 - Parent fork: MAIN `CP-20261002-004 / SYNC-20261002-003`
 - Prior ledger history through `ALT-CP-20261006-006 / ALT-SYNC-20261006-006` is preserved exactly in Git history and at `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_006.md` after rotation.
-- Last checkpoint ID: `ALT-CP-20261009-010`
-- Last successful sync ID: `ALT-SYNC-20261009-008`
-- Last sync attempt: `ALT-SYNC-20261009-008 — COMPLETE FOR SAFE CANON / TRANSCRIPT COVERAGE REPAIRS PENDING`
-- Next checkpoint sequence: `011`
+- Last checkpoint ID: `ALT-CP-20261010-011`
+- Last successful sync ID: `ALT-SYNC-20261010-009`
+- Last sync attempt: `ALT-SYNC-20261010-009 — COMPLETE FOR SAFE CANON / TRANSCRIPT COVERAGE REPAIRS PENDING`
+- Next checkpoint sequence: `012`
 - Pending ALT checkpoints: `0`
-- Pending coverage-repair items: `3`
+- Pending coverage-repair items: `4`
 - Checkpoint coverage schema: `v2 — source locator + continuity receipt`
 
 ---
@@ -233,5 +233,41 @@ Missing literal pre-compaction dialogue is not reconstructed. Repair requires ex
 - Higher-authority files updated before character mirrors.
 - MAIN received no story delta.
 - Coverage repairs 001/002/003 remain PENDING.
+
+
+
+### ALT-CP-20261010-011 — Vex Inc formation/governance/hiring/Minaga appointment
+**Date:** 2026-10-10  
+**Status:** `MERGED / SOURCE PARTIAL — SAFE DELTAS MERGED BY ALT-SYNC-20261010-009`
+**Write scope:** ALT only. MAIN is not a story/canon write target.
+
+#### Source coverage
+- Post-CP010 continuation was substantially context-compacted before sync. Missing literal prose is not reconstructed; safe deltas are preserved in current state/domain updates.
+- Provenance-only repair: `ALT-COVERAGE-REPAIR-20261010-004`.
+
+#### Safe durable deltas
+- `[Cuddlebound]` title established with exact effects in File 02; no other progression attached.
+- Vex Inc founded/System-recognized; Vex Publishing and Vex-Chat are active internal divisions; governance/Founder Reserved Powers/role authority established.
+- Current executive/board hires and signed compensation/equity arrangements are preserved in current state. Only Villy's 0.20% vested System-registry transfer was explicitly shown; later registry updates for other grants are not invented.
+- Nevermore partnership remains proposal only; Eve/Nevermore is drafting; Villy/Aeon/board review intended; Wyrmgod is final institutional authority, ordinary delegation unknown.
+- Minaga signed/System-appointed Independent Director, one seat/one vote; current knowledge/conflict/access principles preserved.
+- Phill's Vex icon is 🦊; Minaga has no established icon.
+- Exact endpoint: Level-100 inn side room; Minaga agreed to meet the team; Phill privately asked Villy if the new Independent Director may visit; awaiting reply; Minaga does not know the intended Divine-Realm/beach-house/pool destination.
+
+#### Merge result
+Safe deltas merged into affected ALT authorities and available mirrors by `ALT-SYNC-20261010-009`. Existing coverage repairs 001/002/003 remain PENDING; new provenance repair 004 remains PENDING.
+
+### ALT-COVERAGE-REPAIR-20261010-004 — CP010→CP011 compacted literal gap
+**Date:** 2026-10-10  
+**Status:** `PENDING / COVERAGE REPAIR`
+**Scope:** transcript/source provenance only; no independent story delta.
+Missing literal post-CP010 visible prose/stable IDs are not reconstructed. Repair requires exact ordered export or explicit acceptance that the gap is unrecoverable.
+
+### ALT-SYNC-20261010-009
+**Date:** 2026-10-10  
+**Status:** `COMPLETE FOR SAFE CANON / VERIFIED TARGETS; COVERAGE REPAIRS PENDING`
+- CP011 safe deltas merged into ALT authorities and available mirrors.
+- MAIN received no story/canon delta.
+- Coverage repairs 001/002/003/004 remain PENDING.
 
 <<ALT_LEDGER_APPEND_ANCHOR>>

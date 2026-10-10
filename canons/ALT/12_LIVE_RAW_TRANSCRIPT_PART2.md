@@ -66,3 +66,9 @@ Temporary sync workflow/helper files were removed; the durable maintenance recei
 
 ## ALT-CP-20261009-010 SOURCE-PARTIAL RECEIPT — 2026-10-09
 A substantial continuation after CP009 was context-compacted before this sync. Exact missing literal user/assistant prose and stable IDs are unavailable; **do not reconstruct or paraphrase them as transcript**. Safe deltas are recorded conservatively in CP010; provenance repair `ALT-COVERAGE-REPAIR-20261009-003` remains PENDING. Exact current endpoint: Phill asleep poolside at Villy's beach house in Mira/Art/Artemis's cuddle; Villy nearby with Jake, who admitted enjoying the cuddle/head scratches; Valdemar had returned inside.
+
+
+## GAP — CP010 endpoint through CP011 sync boundary
+
+**Status:** `EXPLICIT GAP / DO NOT RECONSTRUCT`.
+The post-CP010 live session continued through the Vex Inc formation/governance/hiring arc and Minaga interview before context compaction. Exact missing visible prose/stable IDs are unavailable. Safe story/canon deltas are captured in `ALT-CP-20261010-011`; they are not replacement transcript text. The later visible tail remains available in the active chat but is not rewritten here as a substitute for the missing earlier span.

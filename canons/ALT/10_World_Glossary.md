@@ -439,6 +439,16 @@
 .
 
 ## Live Glossary Additions — ALT-SYNC-20261007-007
+
+## ALT Current Glossary Additions — ALT-SYNC-20261010-009
+- **Vex Inc:** System-recognized commercial organization founded by Phill; parent organization for Vex Publishing and Vex-Chat.
+- **Vex Publishing:** internal Vex Inc division; Aeon is Head of Editing.
+- **Vex-Chat:** internal Vex Inc division with a documents function.
+- **Tiny Vex:** stylized seated orange-fox branding/logo; parent IP transfer/registration into Vex Inc remains uncompleted.
+- **Prototype Vex Plush Number One:** personally owned by Mira as compensation.
+- **Vex Training Courses:** design-stage concept only.
+- **Time-dilated rest area:** employee-benefit design only; not built.
+
 - **[Stride Through Cause and Connection] (Transcendent):** current ALT evolution of Divine `[Stride Along the Paths Between]`; genuine connections remain paths and sufficiently established self-generated event/consequence relationships may be deferred/relocated/routed within demonstrated limits. “A path is still not permission.”
 - **Causal delay / overdue event (research language):** a generated downstream consequence can be made eligible later; in tested stasis a matured process could remain committed/overdue until temporal execution became available.
 - **Causal feint (research language):** preserve visible action while removing final impact, so a setup can resemble a delayed attack without leaving a stored consequence.

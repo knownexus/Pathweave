@@ -569,6 +569,13 @@ tial sync merges only the durable facts safely recorded in ALT-CP-20261004-003. 
 \- \*\*Jake / Villy / Wyrmgod knowledge:\*\* each privately noticed only broad Nevermore-level signs that Eve was unusually settled/supported and inferred that Phill was being careful with her. They did not gain the private interface conversation or Alice details from those observations. The Wyrmgod explicitly chose to close his diagnostic view and leave Eve's private space alone once he knew nothing was wrong.
 
 ## Live Relationship Merge — ALT-SYNC-20261007-007
+
+## ALT Current Relationship Update — ALT-SYNC-20261010-009
+- Phill's established romantic/intimate partners in Vex Inc senior management are **Mira, Art, Artemis and Eve/Nevermore**. The board is aware. Personal relationships do not grant or reduce corporate authority; relevant conflicts use established controls.
+- Eve and Nevermore remain one continuous person/being and Phill's established partner.
+- Minaga is now Independent Director; he likes/respects Phill but defines independence as evidence-based judgment, not automatic contrarianism. He knows the above management relationships.
+- Employment/board roles do not convert personal realms, friendships, romances or private connections into Vex Inc resources.
+
 - **Phill ↔ Jake:** explicitly chosen-family **brothers**. Phill states Jake does not disappoint him: concern, confusion, disagreement or thinking a choice dumb do not make Jake's choices Phill's to judge/control. Their competitive violence/training can function as affectionate shared language while autonomy and consent remain controlling. Phill intends ongoing causal-defense training with Jake.
 - **Phill ↔ Aeon Clok:** non-subordinate Chosen/patron bond remains genuine friendship and technical collaboration; latest work is bounded causality-vs-time research.
 - **Phill ↔ Mira / Art / Goddess Artemis:** all three remain explicit girlfriends in ALT; all three reciprocated `I love all of you`. Artemis also remains Jake's girlfriend. Phill's later kiss with Artemis was ordinary consensual affection, not a new category.

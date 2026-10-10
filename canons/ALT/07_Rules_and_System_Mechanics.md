@@ -789,6 +789,15 @@ he total count is \*\*eight\*\*, because Phill directly said so in front of them
 
 ## Live Mechanics — ALT-SYNC-20261007-007
 
+## ALT Organization Mechanics Update — ALT-SYNC-20261010-009
+- Vex Inc is System-recognized, not System-endorsed; recognition supplies compatible organization infrastructure/records, not market preference, immunity or authority over users.
+- Authority is role/permission based, not granted by friendship, romance, ownership, divine status or reputation.
+- Vex Publishing and Vex-Chat are active internal divisions; restructuring cannot erase obligations.
+- Minaga's concurrent manifestations are one contracting person: one board seat/vote/compensation package and shared conflict/confidentiality duties.
+- `[Cuddlebound]` is a real System title; exact mechanics live in File 02 and do not imply standing physical-contact consent.
+- Vex-chat icon correction: Phill = 🦊. Minaga has no established icon.
+
+
 ### Jake bell — revised standing touch condition
 - Jake's bell remains bearer Phill / private-auditory listener Jake; Phill can toggle it through the bond. Consent remains revocable and the prior exclusions (private conversations, sleep, bathing, important alchemy, dangerous sudden-reaction contexts) remain.
 - Bell challenge window: **10 seconds**.

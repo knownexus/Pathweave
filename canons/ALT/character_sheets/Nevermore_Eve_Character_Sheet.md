@@ -3,6 +3,10 @@
 \# Nevermore Eve Character Sheet.md — Dedicated Character Sheet
 
 ## Currentization — ALT-SYNC-20261007-007
+
+## ALT Current Update — ALT-SYNC-20261010-009
+- Commercial & Partnerships Executive of Vex Inc; currently drafting proposed Nevermore partnership; relationship conflicts use governance controls.
+
 **Currentized by ALT-SYNC-20261007-007.**
 - Phill explicitly clarified that “Eve” and “Nevermore” refer to one continuous person/all of her; Eve confirmed the same understanding.
 - A quiet low-information mutual background weave remains available.
