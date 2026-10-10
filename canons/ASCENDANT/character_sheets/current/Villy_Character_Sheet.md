@@ -33,10 +33,15 @@
 ## Divine-Realm beach house
 - Villy's beach house is a completed, approved residence on a coastline inside his Divine Realm. Villy required the site/design to be approved before construction; Phill and Villy then co-built it, with Phill demonstrating the relationship-based construction method developed during the Artemis Divine-Realm experiment and Villy participating through his own Realm authority.
 - Design priorities: settle into/follow the coastline rather than dominate it; open sea sightlines and broad terraces; serious separation between work and recreation; avoid ostentation that exists only to look expensive.
-- Confirmed features include two fully separate alchemy labs with separate ventilation, safeguards and extensive storage; a large pool/aquatic complex; four distinct waterslides, including one deliberately absurd “fun-stupid, not dangerous-stupid” route through part of the house; an outdoor bar; beachfront terrace and sunloungers; stocked kitchen/storage; and an absurdly ornate throne whose only proper function is as a towel rack, never a seat.
-- The house is stocked for group visits with ordinary food, snacks, ingredients, easy food, alcoholic/non-alcoholic drinks, mixers, fruit, ice, cocktail supplies, many coconuts and tiny umbrellas.
+- **Exterior/social spaces:** broad beachfront terraces with sunloungers, plus an outdoor bar intended for group hosting and deliberately ridiculous cocktails.
+- **Kitchen/storage:** stocked with ordinary food, snacks, ingredients, easy/lazy food and enough supplies for group visits. Bar stock includes alcoholic/non-alcoholic drinks, mixers, fruit, ice, many coconuts and tiny umbrellas.
+- **Two alchemy laboratories:** genuinely separate working rooms with separate ventilation, substantial separation/safeguards between them and extensive storage. At least one later functioned as the setting for the extended first-principles teaching/research period with Phill and Jake.
+- **Aquatic complex:** a deliberately oversized pool/recreation area integrated into the house's leisure side. The source confirms the physical complex but does **not** establish Artemis-style causal braking, rapids, hypersonic settings or sensory modes.
+- **Four waterslides:** four distinct physical routes through/around the structure. The fourth was specifically designed to be “fun-stupid, not dangerous-stupid,” was heavily revised and runs through part of the house. Do not import Artemis's Normal/Maximum/Extreme Speed/Causal Fuckery/`???` control stack into Villy's slides without later explicit canon.
+- **Towel throne:** one absurdly ornate throne near the recreational area, personally made by Villy, whose canonical function is towel rack only and **never sitting**.
+- Precise bedroom count, guest-room layout, bathroom count, indoor lounge inventory, workshop/forge and card room are not established in the reviewed source; do not copy Artemis's room plan into Villy's house.
 - The completed beach house later served as the setting for the extended teaching/research period involving Villy, Phill and Jake.
-- Detailed source-backed design/boundaries: `canons/ASCENDANT/reference/Divine_Realm_Homes.md`.
+- Detailed source-backed room/contents/functionality reference: `canons/ASCENDANT/reference/Divine_Realm_Homes.md`.
 
 ## Current scene connection
 Phill has privately asked Villy via Vex-chat whether the newly appointed Independent Director, Minaga, can visit. The durable scene is waiting for Villy's reply. Minaga has not been told the intended destination is Villy's Divine Realm/beach house/pool.
