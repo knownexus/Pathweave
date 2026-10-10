@@ -28,19 +28,18 @@ The common-ancestry evidence includes the recovered **Mira — Canon** source do
 
 5. `12_LIVE_RAW_TRANSCRIPT_PART2.md`
    - Later/current ALT live-spool segment and historical GAP markers.
-   - Some old GAP markers are superseded by the verified 2026-10-10 exact supplied source described below; use the source receipt/boundary proof rather than continuing to describe those spans as unavailable.
+   - Some old GAP markers are superseded by the verified 2026-10-10 exact source below; use the exact source/boundary proof rather than continuing to describe those spans as unavailable.
 
-6. `transcript_archive/source_imports/2026-10-10/README_CONTROL_EXPERIMENT_TRANSCRIPT_SOURCE.md`
-   - Source receipt and exact hash/size map for the user-supplied clean transcript covering turns `0000–1184`.
-   - Exact supplied files:
-     - `Control_Experiment_Setup_Clean_Transcript_01_Turns_0000-0601.md`
-     - `Control_Experiment_Setup_Clean_Transcript_02_Turns_0602-1091.md`
-     - `Control_Experiment_Setup_Clean_Transcript_03_Turns_1092-1184.md`
-   - These exact Project/conversation files were reviewed and hash-identified, but the complete 2.27 MB payload is **not currently mirrored inside GitHub**. A truncated binary-upload attempt failed integrity verification and was deleted rather than treated as a transcript.
+6. Repository-hosted exact source for the latest synced chat:
+   - `transcript_archive/source_imports/2026-10-10/Control_Experiment_Setup_Clean_Transcript_01_Turns_0000-0601.md`
+   - `transcript_archive/source_imports/2026-10-10/Control_Experiment_Setup_Clean_Transcript_02_Turns_0602-1091.md`
+   - `transcript_archive/source_imports/2026-10-10/Control_Experiment_Setup_Clean_Transcript_03_Turns_1092-1184.md`
+   - Manifest/integrity receipt: `transcript_archive/source_imports/2026-10-10/README_CONTROL_EXPERIMENT_TRANSCRIPT_SOURCE.md`
+   - All three Git blobs have been verified byte-for-byte against the original supplied Project files.
    - The source starts exactly from the `ALT-CP-20261007-009` endpoint: after Phill says `Then let's go`, `[[start]]` resumes with Aeon beginning the control run.
    - Turn 0928 contains the visible sync through `ALT-CP-20261009-010 / ALT-SYNC-20261009-008`.
    - Turns 0929–1184 continue to the exact `ALT-CP-20261010-011` Minaga/Villy-DM endpoint.
-   - Therefore this source **resolves the provenance gaps tracked as `ALT-COVERAGE-REPAIR-20261009-003` and `ALT-COVERAGE-REPAIR-20261010-004`**, while repository payload mirroring remains a separate storage task.
+   - Therefore this source resolves `ALT-COVERAGE-REPAIR-20261009-003` and `ALT-COVERAGE-REPAIR-20261010-004`.
 
 ## Known unresolved literal-text gaps
 
@@ -48,7 +47,7 @@ The common-ancestry evidence includes the recovered **Mira — Canon** source do
 - Earlier promoted ALT sources CP001/CP002 and unrecovered portions of CP004/CP005 remain incomplete until their original exports are supplied.
 - `ALT-COVERAGE-REPAIR-20261007-001` remains unresolved: CP007→CP008 source-boundary overlap/adjacency ambiguity.
 - `ALT-COVERAGE-REPAIR-20261007-002` remains unresolved: the CP008→CP009 compacted span before the supplied Control Experiment transcript begins. The new source starts at CP009's exact saved endpoint and does not contain that prior missing material.
-- Former CP009→CP010 and CP010→CP011 provenance GAP markers are repaired by exact ordered supplied source; do not continue describing those spans as unknown.
+- Former CP009→CP010 and CP010→CP011 provenance GAP markers are repaired by exact ordered repository-hosted source; do not continue describing those spans as unknown.
 - Never use checkpoint summaries, chapters, or canon prose as replacement transcript text for genuinely unresolved gaps.
 
 ## Invariant
