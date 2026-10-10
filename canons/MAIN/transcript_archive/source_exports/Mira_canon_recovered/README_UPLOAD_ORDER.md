@@ -12,4 +12,6 @@ Source SHA-256: `5e3c5ac7f2566913b5a846c46b7da59bc936559c2a0acb3a505d3e84893f19a
 | 04 | `Mira_Canon_Transcript_04_Messages_1474-1671.md` | 1474–1671 | 1,054,097 | `f0aa88b5cd2640569af0145a27803b71c2eae3facc5da73b0a0f9f30fd974f36` |
 | 05 | `Mira_Canon_Transcript_05_Messages_1672-1789.md` | 1672–1789 | 608,378 | `51f19adb03e8f74c906a432e798490b69a872951fa47cd2c0abc330286e79cc1` |
 
-Verification: concatenating the parts in this order reproduces the original source byte-for-byte. The source transcript itself reports 1,794 messages, while its numbered message bodies run consecutively from 0001 through 1789; this split preserves that supplied discrepancy without alteration.
+Verification: concatenating the parts in this order reproduces the original source byte-for-byte. The source transcript itself reports 1,794 messages, while its numbered message bodies run consecutively from 0001 through 1789; the parts preserve both counts and all embedded recovery markers. The source map explains the accounting: 11 inferred-position source messages are embedded across containers 0950, 0957, 0974 and 0981, accounting for the net five-heading difference. This is not a missing-five-message gap.
+
+Repository verification (2026-10-10): all five uploaded GitHub blob IDs and byte sizes match the locally verified split files. The directory name is case-sensitive: `Mira_canon_recovered`.
