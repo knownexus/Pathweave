@@ -492,6 +492,15 @@ This section supersedes stale ALT open-thread states above where explicitly note
 \- ALT-RC-01 Artemis guest-body grade contradiction remains unresolved.
 
 ## Live Open Threads — ALT-SYNC-20261007-007
+
+## ALT Current Open Threads — ALT-SYNC-20261010-009
+- Immediate: Villy has not yet answered Phill's private visit request for Minaga; Minaga does not know the intended Divine-Realm/beach-house/pool destination.
+- Vex Inc: Finance & Audit Director vacant; succession unfinished; Tiny Vex parent IP transfer/registration incomplete; later System-registry updates for signed equity grants unestablished.
+- Nevermore partnership: proposal only; Eve/Nevermore drafting; Villy/Aeon/board review and Wyrmgod/authorized-counterparty negotiation remain.
+- Time-dilated rest area: design only, not built.
+- Publishing: combat-book and Minaga-guide revisions remain.
+- Preserve CP010 open threads unless explicitly resolved.
+
 - **Immediate next beat:** Aeon/Phill temporal-rate/dilation suite has been proposed but not begun: control; Phill fast/event normal; event fast; event slow; event fast/target slow; event slow/target fast; then movement-process variants.
 - **Outstanding Jake slap:** hard open-hand consequence attached to Jake's face for **17h16m from creation**, severed from Phill. It has not resolved. Jake was deliberately told “24h1s”; do not replace the real timer with the misinformation.
 - **Jake causal-defense training:** Phill intends to continue; Jake already adapted by reducing reusable force/contact and tracking actual consequence. No completed mastery.

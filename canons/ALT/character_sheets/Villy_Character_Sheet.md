@@ -3,6 +3,10 @@
 \# Villy Character Sheet.md — Dedicated Character Sheet
 
 ## Currentization — ALT-SYNC-20261007-007
+
+## ALT Current Update — ALT-SYNC-20261010-009
+- Strategy & Development Executive + Governance & Legal Director of Vex Inc; current pending private visit request from Phill for Minaga.
+
 **Currentized by ALT-SYNC-20261007-007.**
 - Villy led first-principles Desolation/restorative/poison work with Jake acting as expert peer/co-instructor.
 - Phill’s private Eve-observed emotional-impression boundary remains: Phill will not raise it unless Villy initiates.

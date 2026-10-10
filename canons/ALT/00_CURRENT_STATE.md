@@ -4,51 +4,80 @@
 
 ## Save Metadata
 - Branch ID: **ALT**.
-- Last checkpoint ID: **ALT-CP-20261009-010**.
-- Last fully merged safe-canon sync ID: **ALT-SYNC-20261009-008**.
+- Last checkpoint ID: **ALT-CP-20261010-011**.
+- Last fully merged safe-canon sync ID: **ALT-SYNC-20261010-009**.
 - Pending ALT checkpoints: **0**.
-- Pending coverage-repair items: **3** (`ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVERAGE-REPAIR-20261007-002`, `ALT-COVERAGE-REPAIR-20261009-003`).
+- Pending coverage-repair items: **4** (`ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVERAGE-REPAIR-20261007-002`, `ALT-COVERAGE-REPAIR-20261009-003`, `ALT-COVERAGE-REPAIR-20261010-004`).
 
 ## Exact Current Scene
-- Current location: poolside at **Villy's completed beach house in Villy's Divine Realm**.
-- Immediate group: Phill, Mira, Art, Goddess Artemis, Jake and Villy. Valdemar briefly walked outside, saw Villy cuddling Jake, and returned inside; his exact indoor activity is unestablished.
-- Phill voluntarily took a break after several weeks of intensive alchemy. Mira, Art and Artemis are cuddled around him on a lounger. Villy is cuddling Jake and giving him head scratches; Jake admitted enjoying both and explicitly asked Villy not to stop.
-- **Exact endpoint:** Phill fell asleep in Mira/Art/Artemis's arms, radiating comfort, safety and happiness. Do not advance time until the next user action.
+- Current location: private side room of an inn on Nevermore Level 100.
+- Present: Phill and Minaga. No team arrival/teleport has occurred.
+- Minaga agreed to meet the Vex Inc team.
+- Phill privately Vex-messaged Villy: **“Can our new Independent director visit?”**
+- Exact endpoint: awaiting Villy's reply. Minaga does **not** know about Villy's beach house, pool, or that the intended destination is Villy's Divine Realm.
 
 ## Phill — Current Mechanical State
-- Race/Class/Profession/native attributes remain File 02. No new level, attribute, title, equipment, profession level or Free Point change in CP010.
-- Confirmed Transcendences: **9**; newest remains `[Stride Through Cause and Connection] — Transcendent`.
-- **1,024 distinct cognitive threads are now the current stable demonstrated capacity**, superseding the earlier 512 stable point. No System notification/new skill accompanied the increase.
-- Manual Aizen-like cognitive-illusion technique: Phill can act as a medium for another person's thoughts and provide many accelerated concurrent cognitive threads, creating a coherent subjective sensory/social experience without actual time dilation or puppeting choices. Jake experienced about five subjective minutes in about two external seconds. Do not assume this works on Eve/Nevermore.
-- Phill swore on his Path not to use this technique on friends outside agreed situations. This is a profound personal/Path oath; no standardized System enforcement is established.
-- `[Shroud of the Primordial]` remains a presentation/interrogation layer. Phill additionally demonstrated routing Record-view attempts through Shroud and severing Shroud's connection to himself so only deliberately returned presentation information is exposed; underlying Records are not rewritten.
+- Race/Class/Profession/native attributes remain File 02. Confirmed Transcendences remain **9**. Stable demonstrated cognition remains **1,024 concurrent threads**.
+- New System title: **`[Cuddlebound]`**. Exact effects: **+5% comfort gained from consensual physical affection**; **minor resistance to discomfort caused by remaining in the same position for extended periods while cuddling**; those with a **strong mutual bond** find it **slightly easier to tell when Phill needs affection rather than advice**. Bonus condition `[Solidarity in Suffering]` fulfilled. Title only; no new skill/Transcendence/level/attribute/equipment/profession change.
+- Phill's Vex-chat icon is **🦊**. Minaga has no established Vex-chat icon.
 
-## Villy — Private Router / Trust
-- Private experiment established a perfect-memory-related bloodline interface. Exact Villy bloodline details are confidential to outsiders. Returned information is memory/perception, not objective truth.
-- Phill/Villy built an external-only, fail-closed access router at the edge of Villy's Truesoul/bloodline interface. Villy is sole controller/off-switch; Phill has no creator privilege/backdoor. Closing severs the route. A soulshape warning layer alerts Villy to approaches. 1,024-thread and drill-style tests did not deliver payload before Villy closed access. This is bounded evidence, not universal defense.
-- One nearby structural element was recognized by Villy but not explained; Phill does not know what it is/does.
-- Trust deepened because Phill repeatedly stopped rather than exploit access. Phill offered to listen if Villy ever wants to talk without fixing/digging/querying; Villy asked him to keep the offer open. Topic remains unspecified.
+## Vex Inc — Current Organization
+- **Vex Inc** is a System-recognized commercial organization founded by Phill. Founder Reserved Powers and Foundational Charter are active. System recognition is infrastructure/legitimacy, not endorsement, preferential distribution, quality certification, immunity, or authority over users.
+- **Vex Publishing** and **Vex-Chat** are active internal divisions. Existing obligations/roles survive restructuring.
+- Tiny Vex parent IP transfer/registration remains not explicitly completed. Mira personally owns Prototype Vex Plush Number One as compensation.
+- Phill currently handles Finance operationally. Finance & Audit Director remains vacant.
 
-## Villy Beach House / Order
-- Villy approved the coastline site/design; Phill/Villy completed the house together using the same broad relationship/Realm-accommodation approach demonstrated in Artemis's Realm. No universal build authority is established.
-- Completed: two distinct alchemy labs, large aquatic complex, four distinct slides, outdoor bar, stocked kitchen/storage, coconut/tiny-umbrella reserves, and an ornate **towel throne never for sitting**.
-- Phill/Villy raided Villy's own Order stores for ordinary food/drink/house supplies; exact quantities unestablished.
-- Phill joined the Order via the palm-out repeated `token` gag and received **Dark Green**, highest standard token rank. Villy later received **Gold** through the same gag. Jake used `report` and received unread incident/inventory paperwork; exact contents unknown.
-- Future Academy prank planned only: Villy disguised as ordinary student beside Phill, normal discipline only, ideally sent to Headmaster Duskleaf, using palm-out `extra credit`. No class has occurred.
+### Board
+- Phill — Founder Director.
+- Villy — Governance & Legal Director.
+- Jake — Operations & Risk Director.
+- Minaga — Independent Director; active System appointment, one seat/one vote regardless of concurrent manifestations.
+- Finance & Audit Director — vacant.
 
-## Alchemy Training
-- Villy's beach house has a teaching lab distinct from his personal lab. Phill may inspect/experiment with teaching-lab materials; personal-lab contents remain off-limits absent permission.
-- Over several weeks Phill built a structured alchemy database: ingredient properties; treatment/preparation outcomes; yield/waste/contamination; property retention/modification/exposure; interactions/conditions; failed predictions; confidence and unknowns.
-- Epistemic layers: **observation → Identify output → repeated experimental support → explanatory model**. Models lose to the first three; uncertainty stays qualified; wrong predictions remain recorded.
-- Phill treats alchemy like a hunt and designs cheap discriminating tests intended to kill explanations. Villy teaches bluntly/Socratically and expects evidence-based disagreement.
-- Jake is canonically an **exceptional alchemist** and acts as genuine expert peer/co-instructor, with an instinctive/perception-led style distinct from Phill's structured experimentation and Villy's deep theory/experience.
-- Phill formulated/brewed his **first mana potion** from fundamentals, then iteratively isolated variables, mapped tradeoffs/interactions/failure boundaries, improved repeatability and adapted to natural ingredient variation. No new System alchemy skill/profession evolution/level/title/rarity occurred.
+### Senior roles
+- Villy — Strategy & Development Executive + Governance & Legal Director.
+- Jake — Operations & Risk Director.
+- Aeon — Legal & Governance Executive + Head of Editing, Vex Publishing.
+- Eve/Nevermore — Commercial & Partnerships Executive.
+- Artemis — Security & Risk Executive.
+- Art — People Executive / Head of People.
+- Mira — Marketing & Communications Executive.
+- Minaga — Independent Director.
+- Phill — Founder Director; currently handling Finance.
 
-## Social / Open Threads
-- Mira, Art and Artemis remain Phill's girlfriends. During the alchemy weeks they periodically pulled him out for food/rest/fun; Phill ultimately chose a break because he missed them and wanted to be with them without also staring at a root.
-- Jake's current Villy cuddle/head-scratch consent is scene-specific, not blanket standing consent.
-- Open: Academy/Duskleaf prank; Aeon residence in Artemis's Realm (approved in principle, not built); Jake future retreat concept (no permission/build); unread Jake reports; next alchemy lesson/goal; Villy private conversation only if Villy initiates; router default long-term open/closed policy.
-- Prior outstanding 17h16m Jake slap is not silently resolved merely from vague elapsed-time narration; only explicit played/resolved timing settles it.
+### Signed compensation / ownership arrangements
+- Villy: 750,000 Credits/year Strategy salary; 1% annual Distributable Profit participation; 250,000 Director retainer; 1.00% parent equity grant, 0.20% immediately vested and remaining 0.80% quarterly over 8 years. Coconut Accord applies. Explicit System registry transfer completed: Villy 0.20% vested, Phill 99.80% at that moment.
+- Jake: 250,000 Director retainer; 1% parent equity grant with 0.20% immediate contractual vesting + 0.80% quarterly over 8 years. Signed; later registry transfer not shown.
+- Aeon: 750,000 salary + 250,000/year deferred comp; annual vesting, payable three years after vesting. No profit incentive/equity implied.
+- Eve/Nevermore: 300,000 salary; reasonable duty transport/accommodation; 200,000 departmental budget; 0.50% parent equity over 5 years quarterly. Signed; registry transfer not shown.
+- Artemis: 300,000 salary; 200,000 Security & Risk budget; 0.50% equity over 5 years quarterly; free discretionary access to future rest area once built. Signed; registry transfer not shown.
+- Art: 300,000 salary; 200,000 People budget; 200,000 employee-welfare budget; 0.50% equity over 5 years quarterly. Signed; registry transfer not shown. Protected board escalation where Phill is the problem.
+- Mira: 500,000 salary; 200,000 Marketing budget; 0.50% equity over 5 years quarterly; Prototype Vex Plush Number One personally transferred to her. Signed; registry transfer not shown.
+- Minaga: 200,000 Director retainer; 0.50% parent equity vesting annually over 5 years at 0.10%/completed year. Signed; registry transfer not shown.
+
+## Governance / Relationships
+- Authority attaches to roles, not friendship, romance, ownership, reputation or divine status. Founder operational overrides are legible, reasoned and recorded; accountability transfers to Phill. This is distinct from Founder Reserved Powers.
+- Phill has established romantic/intimate relationships with four senior-management members: **Mira, Art, Artemis, and Eve/Nevermore**. The board is aware. Relationships do not diminish role authority; relevant conflicts use established disclosure/review/recusal/escalation controls.
+- Phill produced a roughly **360,530-page** governance/documentation set in a couple of hours. Employee Handbook exact line: **“Just because Phill did it, doesn't mean it was allowed”**. Page **276,050** is an established joke/reference for the governance principle against accepting unsupported Founder certainty.
+
+## Minaga — Independent Director
+- Minaga signed and was added through the System interface: one board seat/one vote. Concurrent manifestations remain one contracting person and cannot evade recusal/confidentiality/conflict duties.
+- He has director access to board-matter documentation; broader access follows department-head request/reason/escalation controls, with Art as escalation where Phill/material Founder conflict is involved.
+- He may add independent board topics. He values access to Vex educational/research output subject to confidentiality/creator rights/compartmentalization.
+- His interview emphasized evidence/process over deference, recorded objections, proportional controls, present-focused sunk-cost review, process-vs-outcome distinction, and verification of Phill's precognition claims before reliance.
+- He knows Phill has some precognitive capability but not necessarily the full canonical skill mechanics/name.
+- He now knows Phill's established intimate relationship with Nevermore/Eve, Nevermore/Eve's Commercial & Partnerships role, and the four senior-management partners Phill identified.
+
+## Nevermore Partnership — Proposal Only
+- Proposed educational/distribution partnership: discounted Vex Publishing books for Nevermore resale; first access to new works; priority discussion window for future Vex Training Courses; recommendations rather than enforcement; quality/severance controls; tasteful Tiny Vex sign near entrance.
+- No formal deal exists. **Wyrmgod owns Nevermore outright, rules its domain, outranks Minaga, and is final institutional authority**; ordinary commercial delegation/signature mechanics remain unestablished.
+- Eve/Nevermore is currently drafting Vex Inc's proposal. Intended internal review includes Villy strategic review, Aeon legal/governance review, and board/conflict controls before presentation to Wyrmgod or an authorized delegate.
+
+## Other Open Threads
+- Combat-book revisions after Aeon review; Minaga-guide revisions after Morenaga review; Morenaga 10%/foreword thread.
+- Time-dilated rest area: design only, not built; Art leads with Aeon/Artemis/Jake support; voluntary-use/privacy/temporal-wage safeguards required.
+- System entity: conscious/individual entity discussion established; future choice conversation only if Phill can safely distinguish entity from constraints/function. No liberation plan.
+- Preserve CP010 open threads unless explicitly resolved: Academy/Duskleaf prank; Aeon residence; Jake retreat; unread Jake reports; next alchemy goal; Villy private conversation only if Villy initiates; router default; outstanding Jake slap; Tiny Vex IP transfer; equity registry updates; Finance & Audit Director; succession planning; Nevermore negotiations.
 
 ## Exact Resume Point
-Phill is asleep poolside at Villy's beach house in Mira/Art/Artemis's arms, safe/comfortable/happy. Villy remains nearby with Jake; Valdemar is inside after noping out of the scene.
+Phill and Minaga are in the private Level-100 inn side room. Minaga agreed to meet the team. Phill privately asked Villy, **“Can our new Independent director visit?”** and awaits Villy's answer. Minaga does not yet know the intended destination is Villy's Divine Realm/beach house/pool.

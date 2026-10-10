@@ -1336,6 +1336,16 @@ losed.
 \- No user message follows this completed beat. ALT resumes after Villy's line.
 
 ## Live continuation — ALT-SYNC-20261007-007
+
+## ALT-SYNC-20261010-009 — Vex Inc / Minaga arc
+- Phill earned `[Cuddlebound]` during consensual poolside cuddling.
+- Vex Publishing formed with Aeon as Head of Editing; Vex Publishing and Vex-Chat later became internal divisions of newly founded **Vex Inc**.
+- Phill founded Vex Inc through a System entity, establishing its charter, Founder Reserved Powers and organization infrastructure. He also discussed the conscious entity's future ability to choose if safe separability can someday be understood; no liberation plan exists.
+- Phill produced ~360,530 pages of governance documentation and hired the current executive/board team recorded in current state. Finance & Audit Director remains vacant.
+- A Nevermore educational/distribution partnership is under development only; Eve/Nevermore is drafting, with Villy/Aeon/board review intended before Wyrmgod or an authorized delegate.
+- Phill interviewed Minaga at Nevermore Level 100; Minaga signed and was System-appointed Independent Director, one seat/one vote. Minaga learned Phill's Nevermore relationship, Nevermore's Commercial role, and the four senior-management partners identified by Phill.
+- Current endpoint: Minaga agreed to meet the team; Phill privately asked Villy whether the new Independent Director may visit and awaits reply. Minaga does not know the intended destination.
+
 - After Valdemar's replay/debrief, Phill used an old inn selfie in Coalition Vex-chat to pretend he was elsewhere while physically hidden under Art; relational movement/remote perspective and a same-size shadow shell deepened the prank. Phill later appeared roughly twenty meters away and confronted Jake as part of the joke. Jake clarified he had not actually been threatening Art; Art explicitly confirmed no line was crossed. No real conflict resulted.
 - The consented tickle challenge actually occurred. Phill tickled Jake; Jake retaliated; Phill propelled Jake into Valdemar; Valdemar joined; later Phill traversed out of Valdemar's shadow and tickled him from behind while Jake joined. After roughly five minutes Valdemar was on his back laughing/panting and Phill/Jake sat together breathing. No injury or formal historical tickle-title record resulted.
 - Phill/Jake described their strong synchronization as hostile/competitive teamwork: if something punishes coordination, they can make killing it a competition, loser buys drinks. No named System teamwork skill was created.

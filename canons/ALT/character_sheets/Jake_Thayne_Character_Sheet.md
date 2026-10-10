@@ -3,6 +3,10 @@
 \# Jake Thayne Character Sheet.md — Dedicated Character Sheet
 
 ## Currentization — ALT-SYNC-20261007-007
+
+## ALT Current Update — ALT-SYNC-20261010-009
+- Operations & Risk Director of Vex Inc.
+
 **Currentized by ALT-SYNC-20261007-007.**
 - Jake is canonically an exceptional alchemist and recently functioned as expert peer/co-instructor under Villy.
 - Phill explicitly calls Jake his brother/chosen family. Jake adapted to returned causal consequences by reducing reusable force/contact and tracking actual consequence rather than visible tells.

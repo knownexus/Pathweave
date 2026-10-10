@@ -8,12 +8,12 @@
 - Branch ID: `ALT`
 - Parent fork: MAIN `CP-20261002-004 / SYNC-20261002-003`
 - Prior ledger history through `ALT-CP-20261006-006 / ALT-SYNC-20261006-006` is preserved exactly in Git history and at `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_006.md` after rotation.
-- Last checkpoint ID: `ALT-CP-20261009-010`
-- Last successful sync ID: `ALT-SYNC-20261009-008`
-- Last sync attempt: `ALT-SYNC-20261009-008 — COMPLETE FOR SAFE CANON / TRANSCRIPT COVERAGE REPAIRS PENDING`
-- Next checkpoint sequence: `011`
+- Last checkpoint ID: `ALT-CP-20261010-011`
+- Last successful sync ID: `ALT-SYNC-20261010-009`
+- Last sync attempt: `ALT-SYNC-20261010-009 — COMPLETE FOR SAFE CANON / TRANSCRIPT COVERAGE REPAIRS PENDING`
+- Next checkpoint sequence: `012`
 - Pending ALT checkpoints: `0`
-- Pending coverage-repair items: `3`
+- Pending coverage-repair items: `4`
 - Checkpoint coverage schema: `v2 — source locator + continuity receipt`
 
 ---
