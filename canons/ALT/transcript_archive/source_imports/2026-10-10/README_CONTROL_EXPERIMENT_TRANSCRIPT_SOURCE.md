@@ -3,29 +3,30 @@
 **Branch:** ALT only.  
 **Coverage:** turns `0000–1184`, source records `0000–3554`, ending exactly at `ALT-CP-20261010-011` current scene endpoint.
 
-## Exact supplied source files — VERIFIED
+## Exact supplied source files — VERIFIED IN GITHUB
 
-The user supplied three cleaned Markdown transcript files in the Project/conversation source set:
+The three cleaned Markdown transcript files are now stored directly in this repository under this directory and have been verified byte-for-byte against the original supplied Project files by matching Git blob IDs, byte sizes and SHA-256 hashes.
 
 1. `Control_Experiment_Setup_Clean_Transcript_01_Turns_0000-0601.md`
    - size: `1,048,417` bytes
+   - Git blob: `c5b2e64fc784da2dcfa1df4dd678d7442fadbe05`
    - SHA-256: `5ec04ee17c670b3fa31b2a610cc4228336bbcbdd13a2293e1c13e7ffb98229b6`
 2. `Control_Experiment_Setup_Clean_Transcript_02_Turns_0602-1091.md`
    - size: `1,047,597` bytes
+   - Git blob: `9ca05c6a3d322aced4d3ab3ebbf7788dda7c5f99`
    - SHA-256: `6896c3c17d5afa468be52ca0591233b48a91b6d9d81049ecaff00ccede3adf01`
 3. `Control_Experiment_Setup_Clean_Transcript_03_Turns_1092-1184.md`
    - size: `173,590` bytes
+   - Git blob: `7984bc3012df0c7b2d013fe1956c07c43945ccc3`
    - SHA-256: `2345676447d84503c78370c7703031c9b890803e9c9d8c7f6b43e68aeb52a0b1`
 
 The supplied clean rendering states that each turn retains one exact user message and one exact assistant message while omitting the identical duplicate user capture present in the raw export. These exact files were used for the source/canon audit; their visible message text was not rewritten.
 
-## GitHub payload status
+## Repository payload status
 
-A first attempt to mirror the three large files into GitHub as one compressed blob failed the post-write integrity check: GitHub reported a payload far smaller than the verified local source. That invalid blob was **deleted immediately** and is not a transcript source.
+**COMPLETE / VERIFIED.** The exact three plaintext source files are now repository-hosted literal sources.
 
-Therefore this receipt does **not** claim that the complete 2.27 MB literal payload is currently mirrored inside the repository. The exact supplied files above remain the verified source evidence for this audit, identified by filename, byte size and SHA-256.
-
-This distinction is intentional: source provenance/chronology can be verified without pretending a truncated repository blob is complete.
+A previous attempt to mirror the same material as one compressed blob failed post-write integrity verification and that invalid object was deleted. It is not part of the transcript chain and must not be treated as evidence.
 
 ## Provenance / checkpoint mapping
 
