@@ -1,0 +1,127 @@
+# Vex Inc — Compensation & Ownership Register
+
+**BRANCH GUARD:** ALT only.  
+**Status basis:** merged ALT canon through `ALT-SYNC-20261010-009` and the supplied source transcript through turn 1184.
+
+Budgets listed below are company/departmental resources unless explicitly described as personal compensation.
+
+## Phill — Founder Director / current Finance handling
+
+- No salary/retainer/equity grant to Phill has been established as employee/director compensation.
+- Founder/owner status is separate from employment compensation.
+- At formation Phill owned 100%.
+- The only explicit later System ownership-registry transfer shown in the supplied source is the transfer of Villy's immediately vested 0.20%, producing a registry snapshot of **Phill 99.80% / Villy 0.20%** at that moment.
+- Later signed grants are real contractual commitments, but their System-registry transfers are **not shown** in the supplied/current canon and must not be silently treated as already registered.
+
+## Villy — Strategy & Development Executive + Governance & Legal Director
+
+- Strategy salary: **750,000 Credits/year**.
+- Strategy economic participation: **1% of annual Vex Inc Distributable Profit**.
+- Director retainer: **250,000 Credits/year**.
+- Parent-level equity grant: **1.00% Vex Inc**.
+- Immediate vesting: **0.20% of Vex Inc** (20% of the grant), explicitly transferred through the System ownership registry.
+- Remaining grant: **0.80%**, vesting quarterly over eight years (32 quarters; 0.025% of Vex Inc per completed quarter, assuming service/terms continue).
+- Normal resignation/ordinary termination: future vesting stops; vested ownership remains Villy's.
+- Defined Gross Misconduct: may trigger compulsory repurchase of vested equity only under the express agreement/process, at independently determinable fair market value rather than confiscation.
+- True death: unvested portion terminates; vested ownership follows the agreed estate/Vex Inc first-repurchase framework.
+- Acquisition: vested ownership participates economically under the transaction; Villy's personal employment/executive/director services do not transfer merely because the company changes ownership.
+- **Coconut Accord:** good-faith effort to have at least one coconut available at each Vex Inc meeting Villy attends in an official capacity, subject to coconut availability; the coconut is not guaranteed to Phill.
+
+## Jake — Operations & Risk Director
+
+- Director retainer: **250,000 Credits/year**.
+- Parent-level equity grant: **1.00% Vex Inc**.
+- Contractual immediate vesting: **0.20%**.
+- Remaining **0.80%** quarterly over eight years.
+- Signed agreement.
+- System registry transfer of Jake's contractual grant/vested portion is **not shown** in the supplied/current canon.
+
+## Aeon — Legal & Governance Executive
+
+- Base salary: **750,000 Credits/year**.
+- Deferred compensation: **250,000 Credits/year**.
+- Deferred amount vests annually and each vested amount becomes payable three years after vesting.
+- Vested deferred compensation remains owed after ordinary resignation/termination; future unvested amounts cease.
+- Any Gross-Misconduct effect on unpaid deferred amounts must be expressly defined rather than inferred.
+- No annual profit incentive.
+- No equity implied by this package.
+
+Aeon specifically rejected the original 1% annual Distributable Profit component because it would create a financial incentive for Legal/Governance advice to maximize profit or avoid expensive compliance/remediation.
+
+## Eve/Nevermore — Commercial & Partnerships Executive
+
+Personal compensation / grant:
+- Salary: **300,000 Credits/year**.
+- Parent-level equity grant: **0.50% Vex Inc**, time-based quarterly vesting over five years.
+- Twenty quarters; **0.025% of Vex Inc per completed quarter**.
+- No sales/revenue/deal-volume/partnership-value performance condition.
+- Signed.
+- Registry transfer is not shown.
+
+Corporate resources, not personal compensation:
+- reasonable duty-related transport/accommodation costs covered by Vex Inc;
+- **200,000 Credits/year Commercial & Partnerships departmental budget**, subject to ordinary accounting/audit/conflict/authority controls.
+
+## Artemis — Security & Risk Executive
+
+Personal compensation / grant:
+- Salary: **300,000 Credits/year**.
+- Parent-level equity grant: **0.50%**, quarterly over five years (0.025% per completed quarter).
+- Free discretionary access to the future time-dilation rest area **once it exists**, under the same legitimate employee-welfare/privacy framework; the facility is currently design-only and not built.
+- Signed.
+- Registry transfer is not shown.
+
+Corporate resource:
+- **200,000 Credits/year Security & Risk departmental budget**, independently governed within legitimate remit but subject to ordinary company controls.
+
+## Art — People Executive / Head of People
+
+Personal compensation / grant:
+- Salary: **300,000 Credits/year**.
+- Parent-level equity grant: **0.50%**, quarterly over five years (0.025% per completed quarter).
+- Signed.
+- Registry transfer is not shown.
+
+Corporate resources:
+- **200,000 Credits/year People departmental operating budget**.
+- separate **200,000 Credits/year employee-welfare budget**.
+- Art may propose changes to the welfare budget as organizational needs/scale change; that is proposal authority, not an automatic unlimited budget increase.
+
+## Mira — Marketing & Communications Executive
+
+Personal compensation / grant:
+- Salary: **500,000 Credits/year**.
+- Parent-level equity grant: **0.50%**, quarterly over five years (0.025% per completed quarter).
+- **Prototype Vex Plush Number One** transferred personally to Mira as compensation; it is not reclaimable by Marketing as ordinary company property merely because it is Vex-branded.
+- Signed.
+- Registry transfer is not shown.
+
+Corporate resource:
+- **200,000 Credits/year Marketing & Communications departmental budget**.
+
+## Minaga — Independent Director
+
+- Director retainer: **200,000 Credits/year**.
+- Parent-level equity grant: **0.50% Vex Inc**.
+- Vesting: annually over five years, **0.10% per completed year**.
+- Signed.
+- Registry transfer is not shown.
+- Multiple concurrent Minaga manifestations remain one director/person for compensation, ownership, confidentiality, conflicts and voting.
+
+## Distributable Profit — agreed meaning for Villy's participation
+
+`Distributable Profit` is Vex Inc's consolidated net profit for the applicable financial year after legitimate operating expenses, employee compensation, taxes/equivalent obligations, debt service, contractual liabilities, applicable depreciation/amortization, and reasonable governance-approved reserves/reinvestment.
+
+It excludes unrealized asset-value increases and funds legally/contractually unavailable for distribution.
+
+Transactions whose primary purpose is artificially reducing Distributable Profit to reduce compensation calculated from it are disregarded for that calculation. Legitimate R&D, acquisitions, expansion, infrastructure, reserves, hiring, capital expenditure and similar good-faith business investment may legitimately reduce Distributable Profit.
+
+Accounting methodology cannot be selectively changed primarily to reduce a participant's compensation. Material methodology changes should be documented/applied consistently and remain reviewable by the Finance/Audit governance function.
+
+## Fair-market valuation
+
+Where an ownership interest lacks a reliable public/external market price, the corporate documentation was updated to use an independent valuation mechanism and a material-dispute procedure. Do not treat “market value” as whatever Phill unilaterally declares.
+
+## Ownership/authority separation
+
+An equity percentage is property/economic alignment according to its grant terms. It does not silently create additional executive authority, directorial authority or departmental permissions. Conversely, loss of a role does not automatically confiscate vested ownership unless an express valid transaction/repurchase term applies.
