@@ -1,9 +1,12 @@
 # ALT Transcript Index
 
-**Purpose:** chronological map of ALT literal-source evidence. Read this index before treating any receipt or source file as a transcript segment.
+**Purpose:** chronological map of ALT transcript/source evidence. Read this index before treating any receipt or source file as a transcript segment.
 
 ## Common ancestry
+
 ALT forked from MAIN at `CP-20261002-004 / SYNC-20261002-003`. Pre-fork visible chat belongs to MAIN's historical transcript/source chain and is common ancestry; do not duplicate post-fork MAIN chat into ALT.
+
+The common-ancestry evidence now includes the recovered **Mira — Canon** source documented at `reference/source_recovery/MIRA_CANON_INGEST_2026-10-10.md` and routed through `canons/MAIN/transcript_archive/HISTORICAL_SOURCE_TRANSCRIPT_INDEX.md`. That recovered source has a verified normalized body of messages `0001`–`1789`, covering the story opening through the early House of the Architect / Project Nibble Bones era. It is lossless-content normalized rather than byte-for-byte UI formatting. It does **not** contain FE2 and does not close the later Flirt Eve → FE2 gap.
 
 ## ALT chronological source chain
 
@@ -33,9 +36,12 @@ ALT forked from MAIN at `CP-20261002-004 / SYNC-20261002-003`. Pre-fork visible 
    - Contains explicit context-compaction GAPs that must not be reconstructed.
 
 ## Known unresolved literal-text gaps
+
+- The recovered Mira — Canon source substantially improves pre-fork evidence but does not contain the Flirt Eve → FE2 transition.
 - Earlier promoted ALT sources CP001/CP002 and unrecovered portions of CP004/CP005 remain incomplete until their original exports are supplied.
 - CP008→CP009 and CP010→CP011 live spans contain explicit unrecoverable-at-present GAPs.
 - Never use checkpoint summaries, chapters, or canon prose as replacement transcript text.
 
 ## Invariant
-When exact source is available, retain the exact visible user/assistant message body and order. Deduplicate only source-proven duplicate capture rows or byte/message-ID-identical overlap. Never invent missing text.
+
+When exact source is available, retain the exact visible user/assistant message body and order. Deduplicate only source-proven duplicate capture rows or byte/message-ID-identical overlap. When using the recovered Mira — Canon normalization, preserve its documented speaker/format normalization caveat rather than upgrading it to a byte-for-byte UI-literal claim. Never invent missing text.
