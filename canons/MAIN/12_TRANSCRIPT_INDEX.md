@@ -33,3 +33,9 @@ The repaired single-spool Google Drive transcript remains rollback evidence for 
 Where a provenance receipt and an exact literal source both cover the same span, use the exact literal source for message bodies and the receipt only for provenance/coverage metadata. Where the recovered Mira source covers a span, respect its normalization caveat rather than claiming UI-literal formatting.
 
 All transcript/source segments are archival evidence only and remain subordinate to current state, PENDING ledger deltas, authoritative canon files, and explicit retcons/corrections.
+
+## Verified repository payload — 2026-10-10
+
+The complete supplied normalization is stored in five chronological, message-boundary parts under `canons/MAIN/transcript_archive/source_exports/Mira_canon_recovered/`. Read `canons/MAIN/transcript_archive/source_exports/Mira_canon_recovered/README_UPLOAD_ORDER.md` first, then Parts 01–05. Coverage is 0001–0862, 0863–1241, 1242–1473, 1474–1671, and 1672–1789. Part 01 retains the original preamble; no transcript content was added, removed, or rewritten.
+
+All five GitHub blob IDs and byte sizes were verified against the local split files. Together the parts contain 4,811,133 bytes and reproduce the supplied source byte-for-byte with SHA-256 `5e3c5ac7f2566913b5a846c46b7da59bc936559c2a0acb3a505d3e84893f19a5`. This verifies fidelity to the supplied normalization, not original browser/UI formatting. MAIN and ALT both use this single common-ancestry source.

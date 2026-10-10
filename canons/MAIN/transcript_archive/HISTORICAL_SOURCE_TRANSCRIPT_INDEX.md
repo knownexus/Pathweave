@@ -12,7 +12,7 @@ This index supplements `canons/MAIN/12_TRANSCRIPT_INDEX.md` with surviving pre-l
    - The apparent five-heading difference is accounted for: Messages 0950, 0957, 0974 and 0981 embed the 11 inferred-position source messages inline, creating a net +5 source-message count over container headings. **Do not treat this as missing data.**
    - Coverage: story opening through the House of the Architect / Project Nibble Bones period, followed by the incomplete-history export discussion.
    - This source is a **lossless-content normalization**, not byte-for-byte UI formatting.
-   - The full 4.8 MB payload was supplied to the Project as `Mira_Transcript_Repository_Ingest.md`; the GitHub recovery files record checksum, boundaries, normalization rules, message accounting and canon cross-checks. They must not be mistaken for a full duplicate of those source bytes in GitHub.
+   - The full 4.8 MB payload is now mirrored byte-for-byte in five message-boundary parts under `source_exports/Mira_canon_recovered/`; use `source_exports/Mira_canon_recovered/README_UPLOAD_ORDER.md` for chronological read order and part checksums.
 
 For exact early-story forensic questions, prefer the recovered source evidence over chapter prose wherever the supplied source directly covers the event. Current higher-authority canon and explicit retcons still win for present-day truth.
 
@@ -27,3 +27,9 @@ The second export's last surviving record is the turn-90 USER message; no assist
 ## Remaining earlier-history limitation
 
 The recovered Mira source does **not** contain the later `Flirt eve` → `FE2` boundary. The known gap containing the referenced Morenaga relational-thread material, Aeon conversation, and Derek-A/Derek-1/Derek-I distinction therefore remains explicit. Do not substitute narrative chapters for text that is still unavailable.
+
+## Verified repository payload — 2026-10-10
+
+The complete supplied normalization is stored in five chronological, message-boundary parts under `canons/MAIN/transcript_archive/source_exports/Mira_canon_recovered/`. Read `canons/MAIN/transcript_archive/source_exports/Mira_canon_recovered/README_UPLOAD_ORDER.md` first, then Parts 01–05. Coverage is 0001–0862, 0863–1241, 1242–1473, 1474–1671, and 1672–1789. Part 01 retains the original preamble; no transcript content was added, removed, or rewritten.
+
+All five GitHub blob IDs and byte sizes were verified against the local split files. Together the parts contain 4,811,133 bytes and reproduce the supplied source byte-for-byte with SHA-256 `5e3c5ac7f2566913b5a846c46b7da59bc936559c2a0acb3a505d3e84893f19a5`. This verifies fidelity to the supplied normalization, not original browser/UI formatting. MAIN and ALT both use this single common-ancestry source.
