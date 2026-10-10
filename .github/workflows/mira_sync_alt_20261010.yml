@@ -1,0 +1,30 @@
+name: Mira ALT sync 2026-10-10
+on:
+  push:
+    paths:
+      - 'tools/mira_sync_alt_20261010.py'
+      - '.github/workflows/mira_sync_alt_20261010.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - name: Apply guarded ALT sync
+        run: python tools/mira_sync_alt_20261010.py
+      - name: Commit synchronized canon
+        run: |
+          git config user.name "Pathweave Canon Sync"
+          git config user.email "actions@users.noreply.github.com"
+          git add canons/ALT
+          if git diff --cached --quiet; then
+            echo "No canon changes to commit"
+          else
+            git commit -m "Sync ALT CP011 Vex Inc and Minaga arc"
+            git push origin HEAD:main
+          fi
