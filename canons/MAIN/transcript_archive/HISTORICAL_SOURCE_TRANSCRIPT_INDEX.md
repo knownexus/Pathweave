@@ -1,13 +1,29 @@
 # MAIN Historical Source-Transcript Supplement
 
-This index supplements `canons/MAIN/12_TRANSCRIPT_INDEX.md` with surviving pre-live-spool raw exports.
+This index supplements `canons/MAIN/12_TRANSCRIPT_INDEX.md` with surviving pre-live-spool source evidence.
+
+## Recovered Mira — Canon source
+
+1. `reference/source_recovery/MIRA_CANON_INGEST_2026-10-10.md` — verified recovery receipt for the newly supplied `Mira_Transcript_Repository_Ingest.md` source.
+2. `source_exports/MIRA_CANON_INGEST_2026-10-10_SOURCE_MAP.md` — companion provenance/coverage analysis, including the recovered-message accounting and canon cross-checks.
+   - SHA-256 of supplied source: `5e3c5ac7f2566913b5a846c46b7da59bc936559c2a0acb3a505d3e84893f19a5`
+   - Source metadata: **1,794 source messages** (900 user / 894 ChatGPT), with 31 recovered from an earlier export and 11 of those position-inferred (`⟡`).
+   - Normalized body structure: **1,789 consecutive `## Message NNNN` containers**, `0001`–`1789` (896 Phill / 893 Narrator-Cast).
+   - The apparent five-heading difference is accounted for: Messages 0950, 0957, 0974 and 0981 embed the 11 inferred-position source messages inline, creating a net +5 source-message count over container headings. **Do not treat this as missing data.**
+   - Coverage: story opening through the House of the Architect / Project Nibble Bones period, followed by the incomplete-history export discussion.
+   - This source is a **lossless-content normalization**, not byte-for-byte UI formatting.
+   - The full 4.8 MB payload was supplied to the Project as `Mira_Transcript_Repository_Ingest.md`; the GitHub recovery files record checksum, boundaries, normalization rules, message accounting and canon cross-checks. They must not be mistaken for a full duplicate of those source bytes in GitHub.
+
+For exact early-story forensic questions, prefer the recovered source evidence over chapter prose wherever the supplied source directly covers the event. Current higher-authority canon and explicit retcons still win for present-day truth.
 
 ## Surviving New Canon exports
-1. `source_exports/NEW_CANON_2026-09-27_PART1_LITERAL.md` — exact retained visible message bodies from the first New Canon export.
-2. `source_exports/NEW_CANON_2026-09-27_PART2_LITERAL.md` — unique continuation after the exact two-message overlap with part 1.
-3. `source_exports/source_json/` — raw and cleaned JSON evidence for both exports.
+
+3. `source_exports/NEW_CANON_2026-09-27_PART1_LITERAL.md` — exact retained visible message bodies from the first New Canon export.
+4. `source_exports/NEW_CANON_2026-09-27_PART2_LITERAL.md` — unique continuation after the exact two-message overlap with part 1.
+5. `source_exports/source_json/` — raw and cleaned JSON evidence for both exports.
 
 The second export's last surviving record is the turn-90 USER message; no assistant response follows in the retained export.
 
-## Earlier history
-The current accessible sources do not include the original ~7.8 MB joined `Mira — Canon` / `Flirt eve` / `FE2` source or the lossless `seg_###` working files. Do not use narrative chapters as a literal-transcript substitute. The known Flirt Eve→FE2 archival gap remains explicit.
+## Remaining earlier-history limitation
+
+The recovered Mira source does **not** contain the later `Flirt eve` → `FE2` boundary. The known gap containing the referenced Morenaga relational-thread material, Aeon conversation, and Derek-A/Derek-1/Derek-I distinction therefore remains explicit. Do not substitute narrative chapters for text that is still unavailable.
