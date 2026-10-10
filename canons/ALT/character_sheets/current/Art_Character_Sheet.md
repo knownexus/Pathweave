@@ -1,0 +1,49 @@
+# Art — Current Character Mirror (ALT)
+
+**Authority:** fast-reference mirror only; higher-authority ALT canon wins.
+
+**Currentized through:** ALT-CP-20261010-011 / ALT-SYNC-20261010-009.
+
+## Identity / portrayal safeguard
+- Art is **female; she/her**.
+- She is her own person, not “younger Artemis” in current identity/voice.
+- Generated material treating her as male or including her in a “no girls allowed” premise on that basis is disregarded as assistant drift.
+
+## Current role
+- People Executive / Head of People, Vex Inc.
+- Salary: 300,000 Credits/year.
+- 200,000 Credits/year People operating budget.
+- Separate 200,000 Credits/year employee-welfare budget.
+- 0.50% parent Vex Inc equity vesting quarterly over five years; signed; registry transfer not shown.
+
+## People philosophy / authority
+- People exists for employees who may not be powerful/friendly enough to confront executives/Founder directly.
+- She distinguishes being blunt/socially awkward/demanding from abuse, retaliation, discrimination, coercion and dysfunctional use of authority.
+- Investigations can involve executives, friends and Phill.
+- Unsupported complaint ≠ knowingly false complaint; good-faith reporting must not be punished merely because evidence does not substantiate it.
+- Compensation disparities should have legitimate, explainable reasons rather than merely reflecting who negotiated hardest.
+- Redundancy/termination/discipline must truthfully reflect the reason rather than labeling innocent redundancy as misconduct.
+
+## Protected escalation
+If Phill is the subject of an unresolved People matter that cannot reasonably be resolved directly:
+- Art may convene the board without prior Founder permission;
+- Phill is absent from that portion by default unless board requests his evidence/response;
+- good-faith use cannot trigger professional retaliation;
+- investigating alleged bad-faith use requires reasonable and articulable suspicion and independent review;
+- annoyance/disagreement is not enough.
+
+People identifies protective needs; implementation of security measures is coordinated with Artemis/Jake rather than Art inventing martial/security authority.
+
+## Rest-area project
+Art leads the future time-dilated employee-rest-area design. Core principles: voluntary benefit, genuine privacy, no work expectation inside, no disadvantage for non-use, no clock-selection wage/leave abuse. Aeon/Artemis/Jake support legal/privacy/risk aspects.
+
+## Relationships
+- Phill: established romantic/intimate partner.
+- Mira: close friend as well as colleague; friendship does not remove conflict duties.
+- Artemis: close relationship/fellow partner/colleague.
+
+## Vex-chat
+Established icon: **🏹**.
+
+## Portrayal
+Warm and affectionate but not soft-headed; practical about painful decisions, attentive to power imbalance, process and people as individuals rather than metrics.

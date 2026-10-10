@@ -1,0 +1,57 @@
+# Phill — Transcendences & Core Path Skills (ALT Fast Reference)
+
+**Authority warning:** this is a selective mirror. `02_Phill_Stat_Sheet.md` is authoritative for exact current mechanics, names, rarity and progression order.
+
+## Confirmed current Transcendence count
+
+**9**.
+
+## Recent/high-use confirmed Transcendences
+
+### `[Precognative Analysis]`
+Confirmed Transcendent ability in current ALT canon. It provides truthful future-state information under its actual mechanics, but the transcript repeatedly reinforces a key evidentiary distinction:
+- a genuine output of the ability can be powerful evidence;
+- “Phill says he used Precognative Analysis and received X” is still a claim that may require verification where verification is possible;
+- exact wording/scope/timeframe/population/causal framing matter;
+- precognition is not permission and does not excuse Strategy/Security/Governance from evaluating consequences outside the prediction's actual scope.
+
+Do not invent a stronger output than the ability actually produced.
+
+### `[Wounds the Soul Remembers]`
+Confirmed Transcendence; current detailed mechanics remain File 02 authority.
+
+### `[Instincts of the Unwritten Hunt]`
+Phill's **eighth confirmed Transcendence**. Current and must remain present when later mechanical updates are merged. Recent use emphasizes legitimate available information, self-revising models, contradictions/unknowns and refusal to upgrade assumptions into facts.
+
+### `[Stride Through Cause and Connection]`
+Phill's **ninth confirmed Transcendence** and current evolved movement/path skill.
+
+Recent source-supported operating principles:
+- a genuine connection/path does not automatically create permission or superior authority;
+- source, event/destination and surrounding authority can impose distinct constraints;
+- the skill can exploit genuinely established causal/relational structure without turning that structure into ownership;
+- successful traversal against one passive boundary does not establish universal Domain penetration;
+- active opposition and presence after entry can be separate problems from initial traversal;
+- a prior established causal history may sometimes supply a route, but only where the relationship remains genuinely relevant/traversable under current conditions.
+
+**Do not flatten this into “Phill can teleport anywhere he has a connection.”** File 02 and demonstrated limits control.
+
+## Supporting non-Transcendent high-use skills/principles
+
+### `[Desolation of Connection]`
+Transcendent-grade connection severance/current exact classification remains governed by File 02. Recent experiments reinforce that Phill targets relationships/functions he legitimately understands; severing one relevant dependency is not destruction/ownership of the whole system or authority structure.
+
+### `[Covenants of Living Connection]`
+Current Sacred evolution of the prior connection skill chain. Directional functions within a living connection can be independently oriented where legitimate authority/consent permits; direction does not itself manufacture authority.
+
+## Interpretation safeguards from the transcript
+
+- **Connection ≠ permission.**
+- **Intent ≠ authority.**
+- **Authority ≠ mechanism.**
+- **Concept ≠ connection.**
+- **Connection ≠ persistence.**
+- An observation that a structure persisted does not automatically establish permanence, ownership, Domain status or independence from every hidden dependency.
+- A model is a tool for reasoning, not a person and not an information leak from the real character it models.
+
+For complete skill inventory, rarities and exact text, consult File 02 rather than extending this mirror by inference.
