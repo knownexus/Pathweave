@@ -1,0 +1,30 @@
+name: ASCENDANT CP013 guarded safe-canon sync
+
+on:
+  push:
+    paths:
+      - '.github/sync_trigger_cp013.txt'
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Apply guarded CP013 canon merge
+        run: python .github/scripts/ascendant_sync_cp013.py
+      - name: Commit verified safe-canon merge
+        run: |
+          if git diff --quiet; then
+            echo "No diff to commit"
+            exit 0
+          fi
+          git config user.name "Pathweave Sync"
+          git config user.email "actions@users.noreply.github.com"
+          git add canons/ASCENDANT
+          git commit -m "ASCENDANT: merge CP013 Miranda Vex safe canon [skip ci]"
+          git push origin HEAD:main

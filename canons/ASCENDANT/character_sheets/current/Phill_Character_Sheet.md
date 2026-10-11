@@ -2,12 +2,12 @@
 
 **Authority:** fast-reference mirror only. `02_Phill_Stat_Sheet.md` controls mechanics; `01_Character_Bible.md` controls portrayal; `03_Relationship_Map.md` controls relationships; newer PENDING ledger/corrections win.
 
-**Currentized through:** ALT-CP-20261011-012 / ALT-SYNC-20261011-010.
+**Currentized through:** ALT-CP-20261011-013 / ALT-SYNC-20261011-011. Transcript provenance for CP012→CP013 is tracked separately as coverage-repair 005; safe canon is merged.
 
 ## Current roles / status
 - Founder Director of Vex Inc. Morenaga now holds operational Finance; Arnold heads R&D. Finance & Audit Director remains vacant.
 - Vex-chat icon: **🦊**.
-- Current scene: Haven, Earth, beside Jake; Phill is in Vex fox form and they are about to meet Miranda. Miranda still believes Vex is Jake's fox companion.
+- Current scene: Miranda's place in Haven, Earth, with Jake and Miranda present; Phill remains in Vex fox form. Miranda now regards Vex as an intelligent friend/prank-war counterpart but still believes Vex and Phill are separate. Current gag: bright-pink sparkling desk plus `OUR GLORIOUS LEADER` Jake banner with scepter, Sylphie hair-nest and crimson fur-mantled cape.
 - Current mechanics: defer to File 02; anchors are 9 Transcendences, 1,024 stable cognitive threads, `[Cuddlebound]`, and all seven stored set-effect frameworks **ON**.
 - Phill is uninjured.
 
@@ -32,3 +32,9 @@
 - Court security consulting prospect has no contract.
 - Umbra second date wanted but unscheduled; possible future Chosen talk is conditional/no offer.
 - Tiny Vex parent IP transfer and several registry transfers remain incomplete.
+
+\#\# Miranda knowledge safeguard — CP013
+\- Miranda does **not** know Vex is Phill. Phill reinforced the concealment with a convincing human-Phill departure presentation while Vex remained present.
+\- Miranda believes the Shroud-presented `Vex — Fox — Level 119` line and knows Vex is intelligent/combat-capable from direct observation. Do not convert that into knowledge of Phill's real mechanics.
+\- Miranda and Vex now mutually use **friend** framing. Vex disclosed/indicated Jake-as-family, other close family, chosen home and fear of losing loved ones under the Vex identity.
+\- The Miranda/Vex prank war is active under no-real-harm/no-uninvolved-targets/no-breaking-important-things boundaries.

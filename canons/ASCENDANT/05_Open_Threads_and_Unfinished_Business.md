@@ -321,7 +321,7 @@ This section supersedes stale live-thread states above where explicitly noted.
 nt formation — UNTESTED research question.\*\* \[Covenants of Living Connection\] has demonstrated a title-bearing non-divine Covenant with Phill as one party, not between two independent third parties. Jake declined current consent to testing a Jake→Villy reverse analogue.
 
 \#\#\# Existing open obligations remain  
-Second Phill/Jake platonic date; Friday Phill/Meira tea; next-Tuesday Phill/Irinixis meeting; Artemis hunting aid; Villy→Phill alchemy lesson; Seshra Veyl study; Aeon prediction explanation; Phill joining the Order; free bowcraft/bow-maintenance teaching; Miranda/Vex identity prank; and any other older thread not explicitly closed here.  
+Second Phill/Jake platonic date; Friday Phill/Meira tea; next-Tuesday Phill/Irinixis meeting; Artemis hunting aid; Villy→Phill alchemy lesson; Seshra Veyl study; Aeon prediction explanation; Phill joining the Order; free bowcraft/bow-maintenance teaching; Miranda/Vex identity prank/reveal (meeting completed; Miranda now regards Vex as an intelligent friend and prank-war counterpart, but still does not know Vex is Phill); and any other older thread not explicitly closed here.  
 .
 
 \---  
@@ -528,3 +528,7 @@ This overlay records current post-CP012 status for threads materially changed si
 8. **Altmar Empire bro-holiday.** Still **planned but unscheduled**; the previously established traveling party and Aeon conditions remain intact.
 9. **Morenaga guide 10% / foreword.** Remains **OPEN** and separate from Morenaga's Finance employment.
 10. **Previously open corporate items remain open unless separately resolved:** Finance & Audit Director, succession planning, Tiny Vex IP transfer, incomplete equity-registry transfers, Nevermore partnership proposal, time-dilated rest-area design and other explicitly preserved CP011 threads.
+
+\#\# ALT-SYNC-20261011-011 — live open-thread update
+\- \*\*Miranda/Vex identity reveal — OPEN / ACTIVE.\*\* The planned meeting itself has happened: Miranda now regards Vex as a fully intelligent friend, has seen the false `Vex — Fox — Level 119` presentation and combat competence, and entered a bounded prank war with him. She still believes Phill and Vex are separate, reinforced by Phill's convincing human-Phill departure presentation. Reveal timing remains entirely Phill's choice; do not auto-resolve it.
+\- \*\*Miranda↔Vex prank war — OPEN / LIGHT SOCIAL THREAD.\*\* Rules currently established: no real harm, no dragging uninvolved people into it, no breaking anything important; retaliation is allowed after a successful prank. Current propaganda-desk/banner gag remains unreverted at the sync endpoint.

@@ -27,6 +27,7 @@ The `current/` directory contains currentized live mirrors for characters materi
 - `current/Arnold_Character_Sheet.md`
 - `current/Umbra_Character_Sheet.md`
 - `current/Caleb_Thayne_Character_Sheet.md`
+- `current/Miranda_Character_Sheet.md`
 - `current/Wyrmgod_Character_Sheet.md`
 - `current/System_Entity_Character_Sheet.md`
 
@@ -65,7 +66,7 @@ These are continuity safeguards, not automatically new rules/retcons.
 ## Use in live sessions  
 When one of these characters is central to the current scene, read the corresponding `current/` mirror when present, then use the long-form base sheet as needed for deeper historical voice/context. Higher-authority sources still govern disputed/mechanically exact facts. **When the AI situationally voices Phill, the current Phill mirror plus the long-form Phill voice sheet are required fast references.**
 
-**Currentized through:** ALT-CP-20261011-012 / ALT-SYNC-20261011-010. CP011→CP012 literal transcript coverage is explicitly gapped after compaction; safe factual deltas are merged, while missing prose is not reconstructed. Historical coverage repairs 001/002 remain pending.
+**Currentized through:** ALT-CP-20261011-013 / ALT-SYNC-20261011-011. CP012→CP013 safe canon is merged; literal transcript provenance for that span is explicitly gapped and tracked as `ALT-COVERAGE-REPAIR-20261011-005`. Historical coverage repairs 001/002 also remain pending.
 
 ## Vex-chat presentation note  
 The authoritative display rule lives in `07_Rules_and_System_Mechanics.md`.

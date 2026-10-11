@@ -10,11 +10,11 @@
 - Branch ID: `ASCENDANT` (legacy ID: `ALT`)
 - Parent fork: ROOT (legacy `MAIN`) at `CP-20261002-004 / SYNC-20261002-003`
 - Last checkpoint ID: `ALT-CP-20261011-013`
-- Last successful safe-canon sync ID: `ALT-SYNC-20261010-009` *(until CP012 merge is verified)*
+- Last successful safe-canon sync ID: `ALT-SYNC-20261011-011`
 - Next checkpoint sequence: `014`
-- Pending ASCENDANT checkpoints: `1` (`ALT-CP-20261011-013`)
-- Pending coverage-repair items: `2`
-- Pending coverage repairs: `ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVERAGE-REPAIR-20261007-002`
+- Pending ASCENDANT checkpoints: `0`
+- Pending coverage-repair items: `3`
+- Pending coverage repairs: `ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVERAGE-REPAIR-20261007-002`, `ALT-COVERAGE-REPAIR-20261011-005`
 - Resolved by exact supplied 2026-10-10 export: `ALT-COVERAGE-REPAIR-20261009-003`, `ALT-COVERAGE-REPAIR-20261010-004`
 - Repository payload mirror of the full 2026-10-10 exact source: **COMPLETE AND BYTE-VERIFIED** as three Markdown files under `transcript_archive/source_imports/2026-10-10/`.
 
@@ -195,7 +195,7 @@ No ROOT story canon was changed.
 
 ## ALT-CP-20261011-013 — Miranda meets Vex / hidden-identity friendship and prank war
 **Date/session label:** 2026-10-11 — current live ASCENDANT session  
-**Status:** `PENDING`  
+**Status:** `MERGED`  
 **Previous checkpoint:** `ALT-CP-20261011-012` (MERGED via `ALT-SYNC-20261011-010`)  
 **Starting story point:** Haven, Earth — Phill and Jake had just arrived; Phill was in Vex fox form; Miranda wanted to meet Vex and still believed Vex was Jake's fox companion; no Miranda interaction had yet occurred.  
 **Ending story point:** Miranda's place in Haven — Phill remains Vex; Jake and Miranda are present; Miranda and Vex have established a hidden-identity friendship and bounded prank war. The current physical gag is the bright-pink sparkling desk plus repeated `OUR GLORIOUS LEADER` Jake banner, now showing a regal Jake with scepter, Sylphie nesting in his hair and a deep-crimson fur-mantled cape. Jake's latest in-story line is `I hate both of you.`
@@ -259,6 +259,36 @@ No ROOT story canon was changed.
 - Miranda's apparent `Vex — Fox — Level 119` readout is presentation-layer information only; no inference is made about what other observers could pierce it.
 
 ### Merge result
-- PENDING canon sync/verification.
+`MERGED` — `ALT-SYNC-20261011-011`. Safe story/character/relationship/thread/mechanical-reference targets were updated and locally verified in the guarded sync. The missing literal transcript is tracked separately as `ALT-COVERAGE-REPAIR-20261011-005` and does not block supported canon from merging.
 
 <<ASCENDANT_LEDGER_APPEND_ANCHOR>>
+
+## ALT-COVERAGE-REPAIR-20261011-005 — CP012→CP013 literal transcript provenance
+**Status:** `PENDING`  
+**Scope:** transcript/source provenance only; safe canon from `ALT-CP-20261011-013` is merged under `ALT-SYNC-20261011-011`.  
+**Gap:** the active runtime did not expose the CP012→CP013 ChatGPT conversation as a byte-verifiable exportable source file before checkpointing. A literal transcript GAP marker was appended rather than reconstructing dozens of turns manually and falsely calling them verified.  
+**Repair condition:** if Phill later supplies an exact export containing this span, import it verbatim/order-verified, replace/supersede the GAP marker with a source receipt, and mark this coverage-repair item resolved. Do not alter already-supported story canon merely because source provenance is later repaired.
+
+## ALT-SYNC-20261011-011 — CP013 Miranda/Vex safe-canon merge
+**Checkpoint range:** `ALT-CP-20261011-013`  
+**Status:** `COMPLETE — SAFE CANON MERGED / TRANSCRIPT PROVENANCE GAP TRACKED SEPARATELY`  
+
+### Applied
+- Current state advanced to Miranda's Haven scene and exact prank-art endpoint.
+- Miranda knowledge boundary currentized: she regards Vex as an intelligent friend but still believes Vex and Phill are separate.
+- Human-Phill sensory presentation, false `Vex — Fox — Level 119` Shroud presentation, and direct combat observations recorded without creating a new System skill or changing real stats.
+- Miranda↔Vex friendship, emotional trust beat and bounded prank-war rules recorded in Character Bible/Relationship Map/current mirrors.
+- Timeline extended with the durable meeting/prank events.
+- Open-thread inventory updated: meeting accomplished; identity reveal and prank war remain open.
+- Phill and Jake current mirrors updated; Miranda current knowledge mirror added and indexed.
+- File 02 reread/currentized only for the demonstrated existing presentation-layer use; no level/title/rarity/stat/resource changes were made.
+
+### Verification
+- Guarded sync script requires exact anchors and performs post-write assertions across current state, File 02, Character Bible, Relationship Map, Timeline, Open Threads, current mirrors/index and ledger before committing.
+- `ALT-CP-20261011-013` marked MERGED only after those local assertions pass.
+- `ALT-COVERAGE-REPAIR-20261011-005` remains PENDING solely for literal transcript provenance.
+
+### Left pending
+- Historical coverage repairs `ALT-COVERAGE-REPAIR-20261007-001` and `ALT-COVERAGE-REPAIR-20261007-002`.
+- New transcript provenance repair `ALT-COVERAGE-REPAIR-20261011-005`.
+- All pre-existing open story/business threads not explicitly resolved by CP013.
