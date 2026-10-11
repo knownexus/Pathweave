@@ -9,10 +9,10 @@
 ## Ledger Metadata
 - Branch ID: `ASCENDANT` (legacy ID: `ALT`)
 - Parent fork: ROOT (legacy `MAIN`) at `CP-20261002-004 / SYNC-20261002-003`
-- Last checkpoint ID: `ALT-CP-20261011-012`
+- Last checkpoint ID: `ALT-CP-20261011-013`
 - Last successful safe-canon sync ID: `ALT-SYNC-20261010-009` *(until CP012 merge is verified)*
-- Next checkpoint sequence: `013`
-- Pending ASCENDANT checkpoints: `0`
+- Next checkpoint sequence: `014`
+- Pending ASCENDANT checkpoints: `1` (`ALT-CP-20261011-013`)
 - Pending coverage-repair items: `2`
 - Pending coverage repairs: `ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVERAGE-REPAIR-20261007-002`
 - Resolved by exact supplied 2026-10-10 export: `ALT-COVERAGE-REPAIR-20261009-003`, `ALT-COVERAGE-REPAIR-20261010-004`
@@ -192,5 +192,73 @@ No ROOT story canon was changed.
 
 ### Merge result
 `MERGED` — `ALT-SYNC-20261011-010`. The recovered literal source was audited against this checkpoint; all listed safe targets were updated and reread. The CP011→CP012 explicit-GAP marker is superseded for this exact span by the 2026-10-11 source import. Earlier historical coverage repairs remain unchanged.
+
+## ALT-CP-20261011-013 — Miranda meets Vex / hidden-identity friendship and prank war
+**Date/session label:** 2026-10-11 — current live ASCENDANT session  
+**Status:** `PENDING`  
+**Previous checkpoint:** `ALT-CP-20261011-012` (MERGED via `ALT-SYNC-20261011-010`)  
+**Starting story point:** Haven, Earth — Phill and Jake had just arrived; Phill was in Vex fox form; Miranda wanted to meet Vex and still believed Vex was Jake's fox companion; no Miranda interaction had yet occurred.  
+**Ending story point:** Miranda's place in Haven — Phill remains Vex; Jake and Miranda are present; Miranda and Vex have established a hidden-identity friendship and bounded prank war. The current physical gag is the bright-pink sparkling desk plus repeated `OUR GLORIOUS LEADER` Jake banner, now showing a regal Jake with scepter, Sylphie nesting in his hair and a deep-crimson fur-mantled cape. Jake's latest in-story line is `I hate both of you.`
+
+### Source coverage
+- The exact story span occurred in the active chat after CP012 and remains visible in-session during this maintenance operation.
+- This runtime does not expose the live conversation itself as a byte-verifiable exportable source file. Rather than manually reconstruct dozens of visible turns and risk pretending a copy is exact, the branch transcript receives an explicit provenance GAP marker for this span. Safe canon deltas are checkpointed conservatively here. If a literal chat export is later supplied, it may repair this coverage gap without changing already-supported canon.
+
+### Current-state changes
+- Current location is Miranda's place in Haven; present: Phill/Vex, Jake and Miranda.
+- Miranda has now met Vex extensively but still does not know Vex is Phill.
+- Meeting-Miranda objective completed; identity-prank/reveal thread remains open.
+- Phill remains uninjured; no new level/title/rarity/resource/equipment-state change is established.
+
+### Canon-significant changes — Miranda knowledge / Vex identity prank
+- Miranda now treats Vex as a **fully intelligent person/friend**, not merely an animal/pet. She observed that Vex understands normal spoken language and can communicate deliberately through nods, head-shakes, paw-pats, yips and body language.
+- Phill used established cognitive threads/sensory manipulation to present a convincing human-Phill figure arriving/departing while Vex remained present. The presented Phill said he was leaving; Jake received a passive ghost image of the presentation. Miranda accepted it as real, strengthening rather than breaking the hidden-identity premise. This is a demonstrated application of existing abilities, not a new named System skill.
+- Phill deliberately allowed Shroud to present **`Vex — Fox — Level 119`** to Miranda. This is a chosen presentation-layer substitution, not Phill's true race/level. Miranda believes the presented line.
+- Miranda observed Vex perform acrobatics, shadow movement, precise knife theft/throwing and defensive movement, including a knife embedded at an eye-equivalent point on a mannequin. She therefore knows Vex is dangerous/combat-capable despite the cute presentation.
+- Vex indicated to Miranda that Jake is family, that he has other people he considers family, that he has a chosen home, and that he fears losing people he loves. Miranda attributes those disclosures to Vex, not Phill. When that fear became emotional and Vex teared up/curling into her, Miranda stopped questioning and comforted him without forcing further disclosure.
+- Miranda and Vex explicitly/mutually settled on **friend** as their relationship framing. Vex indicated he genuinely likes Miranda rather than interacting only to annoy Jake.
+- Miranda learned low-stakes Vex-persona preferences: strawberry cake is a favorite; Vex enjoys causing chaos, enjoys being underestimated, deliberately withholds how intelligent/capable he is, and has prank boundaries rather than treating cruelty as the point.
+
+### Canon-significant changes — prank war
+- Miranda challenged Vex to a prank war with explicit rules: **no real harm, no dragging uninvolved people into it, no breaking anything important; if one gets the other, retaliation is allowed**.
+- Vex immediately opened by turning Miranda's desk bright pink with sparkles, then adding a portrait of Jake titled **`OUR GLORIOUS LEADER`**.
+- Vex transformed supplied fabric into repeating propaganda imagery; subsequent revisions added Sylphie nesting in Jake's hair, a regal scepter pose, and a deep-crimson cape with fur mantling. Miranda actively collaborated/approved; Jake objected comedically.
+- None of the current visual/physical gag changes were reverted before the checkpoint.
+
+### Jake knowledge / role
+- Jake continues to know Vex is Phill and knowingly participated in withholding the identity from Miranda. He received the ghost-image version of Phill's sensory presentation and understood the deception.
+- No new Phill↔Jake relationship status is created; brother-like/best-friend/chosen-family/non-romantic remains unchanged.
+
+### Mechanical / system changes
+- **No new System skill, level, title, rarity, resource or equipment change.**
+- Confirmed existing capability use only: Shroud presentation-layer substitution; cognitive-thread/sensory presentation; Vex fox-form combat/mobility.
+
+### Open / resolved threads
+**Resolved/advanced:** Miranda has now actually met Vex and accepted him as an intelligent friend.  
+**Open:** Miranda still does not know Vex is Phill; reveal timing remains entirely for Phill. The Miranda↔Vex prank war is active.
+
+### Corrections / retcons
+- None in this checkpoint span.
+
+### Affected canonical files intended for sync
+- `00_CURRENT_STATE.md`
+- `01_Character_Bible.md`
+- `03_Relationship_Map.md`
+- `04_Timeline.md`
+- `05_Open_Threads_and_Unfinished_Business.md`
+- `02_Phill_Stat_Sheet.md` (presentation/use clarification only; no numeric change)
+- `character_sheets/current/Phill_Character_Sheet.md`
+- `character_sheets/current/Jake_Thayne_Character_Sheet.md`
+- new/current Miranda fast-reference mirror if created
+- `11_LIVE_SESSION_LEDGER.md`
+- active raw transcript (coverage GAP marker only; no reconstructed dialogue)
+
+### Uncertainties preserved
+- Exact duration of the Miranda visit is not converted into an in-world clock time.
+- Whether the desk/banner changes are durable beyond the current scene is not generalized; they remain current until changed/reverted in-story.
+- Miranda's apparent `Vex — Fox — Level 119` readout is presentation-layer information only; no inference is made about what other observers could pierce it.
+
+### Merge result
+- PENDING canon sync/verification.
 
 <<ASCENDANT_LEDGER_APPEND_ANCHOR>>

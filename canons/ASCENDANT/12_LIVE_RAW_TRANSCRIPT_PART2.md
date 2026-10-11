@@ -87,3 +87,12 @@ Known durable boundaries only:
 - End: `ALT-CP-20261011-012` — Phill and Jake have arrived in Haven; Phill is in Vex fox form; they intend to meet Miranda, who still understands Vex as Jake's fox companion rather than Phill. No Miranda conversation at this endpoint has occurred yet.
 
 This interval's literal source is now repository-hosted at the 2026-10-11 import path named above; the old compacted-gap wording is superseded for CP011→CP012 only.
+
+## GAP — CP012→CP013 Miranda/Vex Haven scene — 2026-10-11
+**Status:** `EXPLICIT GAP / DO NOT RECONSTRUCT`.
+The current runtime did not expose the active ChatGPT conversation as a byte-verifiable exportable transcript source before `ALT-CP-20261011-013`. The visible scene remained available in active context during checkpointing, but manually recreating dozens of turns here would violate the literal-transcript rule by pretending a hand-built copy was verified source.
+
+Safe durable deltas are captured conservatively in `ALT-CP-20261011-013`. This marker is **not replacement dialogue/narration**. If Phill later supplies an exact chat export, it may be imported to repair this coverage gap without changing supported canon.
+
+- Start: `ALT-CP-20261011-012` — Haven arrival; Phill in Vex fox form beside Jake; Miranda had not yet interacted in the resumed scene.
+- End: `ALT-CP-20261011-013` — Miranda's place; Miranda still believes Vex and Phill are separate; Miranda/Vex friendship and prank war established; current gag is the bright-pink desk plus `OUR GLORIOUS LEADER` Jake banner with scepter, Sylphie hair-nest and crimson fur-mantled cape; Jake's latest in-story line is `I hate both of you.`

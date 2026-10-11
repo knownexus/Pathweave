@@ -4,19 +4,22 @@
 
 ## Save Metadata
 - Branch ID: **ASCENDANT** (legacy pre-rename ID: `ALT`).
-- Last checkpoint ID: **ALT-CP-20261011-012**.
+- Last checkpoint ID: **ALT-CP-20261011-013**.
 - Last fully merged safe-canon sync ID: **ALT-SYNC-20261011-010**.
-- Pending ASCENDANT checkpoints: **0**.
+- Pending ASCENDANT checkpoints: **1** (`ALT-CP-20261011-013`).
 - Pending coverage-repair items: **2** (`ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVERAGE-REPAIR-20261007-002`; legacy historical IDs).
 - CP011→CP012 is source-verified by the repository-hosted literal `Villy Meets Minaga` transcript import; its cleaned payload preserves 1,180 ordered message blocks after removal of 591 consecutive duplicate blocks. Earlier historical coverage repairs remain separately pending.
 
 ## Exact Current Scene
-- Current location: **Haven, Earth**. Phill and Jake have just arrived via teleporter.
-- Present: **Phill and Jake**.
-- Phill transformed into **Vex fox form** before arrival.
-- Immediate objective: meet **Miranda**, who wanted to meet Vex.
-- Knowledge boundary: Miranda currently understands **Vex as Jake's fox companion**, not as Phill. Do not reveal the prank/identity unless Phill does so in-story.
-- Exact endpoint: **arrival in Haven, before Miranda is approached or speaks in this scene**.
+- Current location: **Miranda's place in Haven, Earth**.
+- Present: **Phill in Vex fox form, Jake, Miranda**.
+- Miranda has now met Vex at length. She still believes **Vex is a separate intelligent fox companion/friend associated with Jake**, not Phill.
+- Phill reinforced the concealment by using his established cognitive-thread/sensory-manipulation architecture to present a convincing human-Phill departure while Vex remained present; Jake passively received a ghost image of the presentation. Miranda accepted the departure as real. This is a demonstrated use of existing capabilities, not a new named skill.
+- Miranda has observed Vex understanding normal language, answering through gestures, displaying an apparent Shroud presentation of **`Vex — Fox — Level 119`**, using shadow movement, acrobatics and precise knife throwing, and behaving as a fully intelligent person. The displayed level/race line is a chosen presentation, **not Phill's actual mechanical level/race**.
+- Miranda and Vex have mutually treated each other as **friends**. Miranda knows Vex identifies Jake as family, has other close family, has a chosen home, and privately fears losing people he cares about; she attributes those disclosures to Vex, not Phill.
+- A light prank war is now active between Miranda and Vex under stated boundaries: no real harm, no dragging uninvolved people into it, and no breaking anything important; successful pranks permit retaliation.
+- Current prank props have not been reverted: Miranda's desk is bright pink with sparkles and a Jake portrait titled **`OUR GLORIOUS LEADER`**; matching fabric/banner repeats the image, with Jake depicted regally holding a scepter, Sylphie nesting in his hair, and wearing a deep-crimson fur-mantled cape.
+- Exact story endpoint: Miranda has just presented/admired the completed propaganda art while Jake objected; Jake's latest line was **`I hate both of you.`** Phill then issued OOC `[[sync]]`.
 
 ## Phill — Current Mechanical State
 - Race/Class/Profession/native attributes remain File 02. Confirmed Transcendences remain **9**. Stable demonstrated cognition remains **1,024 concurrent threads**.
@@ -85,7 +88,7 @@
 
 ## Earth / Haven
 - Phill made his first return to Earth since the Tutorial during this live cluster; do not invent a large nostalgia reaction.
-- Miranda has already encountered the Vex fox identity under the running prank premise that Vex is Jake's fox companion. Current scene returns Phill/Jake to Haven because Miranda wanted to meet Vex.
+- Miranda has now spent substantial time with Vex under the prank premise that Vex is a separate intelligent fox companion/friend associated with Jake. She does **not** know Vex is Phill. Phill also presented a convincing human-Phill departure while Vex remained present, reinforcing the false model. Miranda now regards Vex as a friend and active prank-war counterpart.
 - Real Arnold and prior Tiny Arnold remain distinct; no memories/identity are transferred between them.
 
 ## Other Open Threads
@@ -96,7 +99,8 @@
 - Potential future Umbra Chosen/Blessing discussion: conditional on Phill's experiments; no offer/acceptance.
 - Umbra knives: Phill owns them by wager; exact current physical location unresolved.
 - P-132/P-132b conflict-disclosure forms remain drafts pending any formal review/adoption.
+- Miranda/Vex identity prank remains **ACTIVE**: the meeting occurred, friendship/prank-war rapport is established, but Miranda still does not know Vex is Phill and no reveal is scheduled.
 - Preserve previously open items unless explicitly resolved: combat-book revisions; Minaga-guide revisions; Morenaga 10%/foreword; time-dilated rest area design; System-entity future choice conversation; Academy/Duskleaf prank; Aeon residence; Jake retreat; unread Jake reports; next alchemy goal; Villy private conversation only if Villy initiates; outstanding Jake slap; Tiny Vex IP transfer; equity registry updates; succession planning; Nevermore negotiations; Altmar trip scheduling.
 
 ## Exact Resume Point
-Phill and Jake have **arrived in Haven**. Phill is in **Vex fox form**. Their immediate intent is to meet Miranda, who still believes Vex is Jake's fox companion. No Miranda dialogue/action has occurred at this endpoint.
+Phill remains in **Vex fox form at Miranda's place in Haven**, with Miranda and Jake present. Miranda still believes Vex and Phill are separate; she regards Vex as an intelligent friend and has entered a bounded prank war with him. The bright-pink sparkling desk and the `OUR GLORIOUS LEADER` propaganda banner currently remain as last presented. Jake's latest in-story line is `I hate both of you.` Resume from there without revealing Vex's identity unless Phill does so in-story.
