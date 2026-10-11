@@ -43,6 +43,13 @@ The common-ancestry evidence includes the recovered **Mira — Canon** source do
    - Turns 0929–1184 continue to the exact `ALT-CP-20261010-011` Minaga/Villy-DM endpoint.
    - Therefore this source resolves `ALT-COVERAGE-REPAIR-20261009-003` and `ALT-COVERAGE-REPAIR-20261010-004`.
 
+
+7. Repository-hosted exact cleaned source — Villy Meets Minaga:
+   - `transcript_archive/source_imports/2026-10-11/Villy_Meets_Minaga_2026-10-11_deduplicated.md`
+   - Integrity/order manifest: `transcript_archive/source_imports/2026-10-11/README_VILLY_MEETS_MINAGA_TRANSCRIPT_SOURCE.md`
+   - The raw export contained 1,771 message blocks. The supplied clean transcript retains 1,180 blocks in source order after removal of 591 byte-identical consecutive duplicate blocks.
+   - This source is standalone evidence imported after the 2026-10-10 control-experiment source; it does not assert a checkpoint boundary or modify canon.
+
 ## Known unresolved literal-text gaps
 
 - The recovered Mira — Canon source substantially improves pre-fork evidence but does not contain the Flirt Eve → FE2 transition.

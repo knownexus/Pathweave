@@ -213,6 +213,8 @@ Phill is Aeon Clok's \*\*Chosen\*\*, holding \[True Blessing of Aeon Clok (Bless
 
 \#\#\# 1.9 Equipment — current state
 
+\*\*ASCENDANT CP012 currentization:\*\* all seven stored set-effect frameworks are **ON** following the second Umbra spar. The physical pieces remain stored/unworn, and the persistent raw **+60,217** equipment-derived allocation remains active separately. By the round-one wager Phill owns Umbra's knives, but he later dropped them during the post-round-two reconciliation; their exact current physical location/possession is unresolved and must not be invented.
+
 \*\*Persistent stored-equipment layer:\*\* all seven purchased physical sets are currently stored/unworn, while valid quasi-Soulbound equipment-stat and set-synergy relationships remain established:  
 1\. \`\[Nobody Important\]\`  
 2\. \`\[Silent Cataclysm\]\`  
@@ -222,7 +224,7 @@ Phill is Aeon Clok's \*\*Chosen\*\*, holding \[True Blessing of Aeon Clok (Bless
 6\. \`\[Patient Until It Matters\]\`  
 7\. \`\[Horizon Belongs To The Hunter\]\`
 
-The raw persistent equipment allocation is the \*\*+60,217\*\* listed in Section 1.2 and remains active while the physical sets are stored. The seven set-effect frameworks are currently \*\*OFF\*\*; Phill explicitly disabled them after the Floor-48 hunt with Artemis. Raw equipment-stat relationships and set-effect activation are separate. Exact component/set effects live in \`07\_Rules\_and\_System\_Mechanics.md\`.
+The raw persistent equipment allocation is the \*\*+60,217\*\* listed in Section 1.2 and remains active while the physical sets are stored. The seven set-effect frameworks are currently \*\*ON\*\*; Phill explicitly reactivated all seven for the second Umbra spar and has not disabled them since. Raw equipment-stat relationships and set-effect activation are separate. Exact component/set effects live in \`07\_Rules\_and\_System\_Mechanics.md\`.
 
 \*\*Signature worn/carried baseline (latest explicitly described line-item state):\*\*
 
@@ -250,6 +252,9 @@ The raw persistent equipment allocation is the \*\*+60,217\*\* listed in Section
 \- \*\*Prediction capability — current:\*\* the former sealed-prediction mystery is now mechanically resolved as the Bloodline-derived Transcendent skill \*\*\[Precognative Analysis\]\*\* (see Section 1.3 and Section 2 item 87). The full causal rule-set is continuity/GM knowledge rather than in-story character knowledge. Phill's self-imposed ethical boundaries remain unchanged: he will not use it to predict Mira's, Art's, or Eve's personal choices, and no character should be written as understanding its full mechanics unless that knowledge is established in-story.
 
 \---
+
+\#\#\# Current non-System technique note — CP012
+Phill has twice used a manually constructed private **Aizen-style feedback-loop / cognition-trap** against Umbra. It is **not a formal System skill** and grants no unrestricted mind-reading or mind control. Its demonstrated scope is bounded by the interface/illusion architecture Phill can legitimately construct and influence.
 
 \#\# SECTION 2 — Chronological Progression Log
 
@@ -411,7 +416,7 @@ All seven physical sets are stored/unworn. Phill established persistent quasi-So
 
 The exact component/set effects are recorded in \`07\_Rules\_and\_System\_Mechanics.md\`. The raw item-stat relationships are separate from set-effect activation.
 
-\*\*Current effect state:\*\* Phill reactivated all seven set effects during a later squirrel hunt, used them again during the Floor-48 hunt with Goddess Artemis, and explicitly disabled the set abilities after that hunt. Treat the seven set effects as \*\*OFF\*\* at the current endpoint. The persistent raw \+60,217 equipment-stat allocation remains active.
+\*\*Current effect state:\*\* Phill reactivated all seven set effects during a later squirrel hunt, used them again during the Floor-48 hunt with Goddess Artemis, and explicitly disabled the set abilities after that hunt. Treat the seven set effects as \*\*ON\*\* at the current endpoint after Phill explicitly reactivated all seven for the second Umbra spar; no later deactivation is established. The persistent raw \+60,217 equipment-stat allocation remains active.
 
 \#\#\# Progression-log continuation  
 89\. \*\*CP-20260929-002 — unworn-equipment breakthrough.\*\* Phill purchases seven high-grade sets, learns to persist their legitimate set-synergy and granular item→bearer→attribute relationships while the physical items remain stored, reaches the hard equipment-stat cap, and gains \`\[Bearer of the Unworn\]\`. No native stat changes occur.  

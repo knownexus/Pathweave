@@ -73,11 +73,11 @@ A substantial continuation after CP009 was context-compacted before this sync. E
 **Status:** `EXPLICIT GAP / DO NOT RECONSTRUCT`.
 The post-CP010 live session continued through the Vex Inc formation/governance/hiring arc and Minaga interview before context compaction. Exact missing visible prose/stable IDs are unavailable. Safe story/canon deltas are captured in `ALT-CP-20261010-011`; they are not replacement transcript text. The later visible tail remains available in the active chat but is not rewritten here as a substitute for the missing earlier span.
 
-## GAP — CP011 endpoint through CP012 sync boundary
+## CP011 endpoint through CP012 sync boundary — superseded by exact source import
 
-**Status:** `EXPLICIT GAP / DO NOT RECONSTRUCT`.
+**Status:** `SOURCE VERIFIED`.
 
-The live ASCENDANT session continued substantially beyond `ALT-CP-20261010-011` before this sync. The earlier contiguous visible user/assistant text for the interval is no longer fully available after context compaction, so a checkpoint-to-checkpoint verbatim spool cannot be proven. **Do not reconstruct or splice summary-derived prose into the literal transcript.**
+The formerly unavailable span is preserved as exact repository-hosted source at `transcript_archive/source_imports/2026-10-11/Villy_Meets_Minaga_2026-10-11_deduplicated.md`, with ordering/integrity receipt `README_VILLY_MEETS_MINAGA_TRANSCRIPT_SOURCE.md`. The clean import retains 1,180 message blocks in source order after removal of 591 byte-identical consecutive duplicate capture blocks. It begins with Villy's response to Phill's CP011-endpoint request to bring Minaga and ends with Phill and Jake arriving in Haven before Miranda speaks. Do not replace it with a paraphrase or duplicate it into this spool.
 
 Safe story/canon deltas are captured conservatively in `ALT-CP-20261011-012`; this maintenance receipt is not replacement dialogue/narration.
 
@@ -86,4 +86,4 @@ Known durable boundaries only:
 - The missing interval includes the subsequent Vex finance/R&D appointments, Earth/Haven continuation, Court of Shadows security work, Umbra fights/date, partner-chat follow-up, Caleb apology, and return toward Haven.
 - End: `ALT-CP-20261011-012` — Phill and Jake have arrived in Haven; Phill is in Vex fox form; they intend to meet Miranda, who still understands Vex as Jake's fox companion rather than Phill. No Miranda conversation at this endpoint has occurred yet.
 
-Literal text for this missing interval remains a provenance gap unless an exact export is supplied later.
+This interval's literal source is now repository-hosted at the 2026-10-11 import path named above; the old compacted-gap wording is superseded for CP011→CP012 only.

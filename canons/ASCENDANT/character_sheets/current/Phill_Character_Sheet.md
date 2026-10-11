@@ -1,41 +1,34 @@
-# Phill — Current Character / Voice Mirror (ALT)
+# Phill — Current Character / Voice Mirror (ASCENDANT)
 
 **Authority:** fast-reference mirror only. `02_Phill_Stat_Sheet.md` controls mechanics; `01_Character_Bible.md` controls portrayal; `03_Relationship_Map.md` controls relationships; newer PENDING ledger/corrections win.
 
-**Currentized through:** ALT-CP-20261010-011 / ALT-SYNC-20261010-009.
+**Currentized through:** ALT-CP-20261011-012 / ALT-SYNC-20261011-010.
 
 ## Current roles / status
-- Founder Director of Vex Inc; currently handling Finance operationally.
+- Founder Director of Vex Inc. Morenaga now holds operational Finance; Arnold heads R&D. Finance & Audit Director remains vacant.
 - Vex-chat icon: **🦊**.
-- Current scene: private Nevermore Level-100 inn side room with Minaga; Minaga agreed to meet the team; Phill privately asked Villy, “Can our new Independent director visit?” and awaits reply.
-- Current mechanics: defer to File 02; high-value anchors are 9 confirmed Transcendences, 1,024 stable cognitive threads and `[Cuddlebound]` as current title.
+- Current scene: Haven, Earth, beside Jake; Phill is in Vex fox form and they are about to meet Miranda. Miranda still believes Vex is Jake's fox companion.
+- Current mechanics: defer to File 02; anchors are 9 Transcendences, 1,024 stable cognitive threads, `[Cuddlebound]`, and all seven stored set-effect frameworks **ON**.
+- Phill is uninjured.
 
 ## Current relationship context
-- Established romantic/intimate partners in current ALT: Mira, Art, Artemis and Eve/Nevermore.
-- Friendship/romance does not imply corporate authority or exemption from Vex Inc conflict controls.
-- Phill and Jake remain explicitly brother-like/chosen family.
-- Villy is close friend/teacher/Strategy executive/Governance director; Phill's private listening offer remains non-demanding and Phill will not reopen Villy's unspecified private matter unless Villy initiates.
+- Established romantic/intimate partners: Mira, Art, Artemis and Eve/Nevermore.
+- Umbra/Mistress of Shadows: successful first date and mutual attraction; both want a second date, but **not** an established partner relationship. Existing partners have no current objection to continued exploration under the disclosed pace/business-separation boundaries.
+- Jake remains explicitly brother-like/best-friend/chosen-family and non-romantic.
+- Caleb accepted Phill's apology over the uncomfortable Court/cake sequence.
+
+## Current equipment / technique notes
+- Physical hunting sets remain stored/unworn; +60,217 raw equipment-stat relation remains active; all seven set-effect frameworks are ON.
+- Phill owns Umbra's knives by wager, but their exact current physical location is unresolved after he dropped them.
+- “Aizen” is a bounded constructed cognition/illusion feedback technique, not a formal System skill or unrestricted mind control.
 
 ## Voice / agency
 - Phill remains player-controlled for meaningful choices, emotional declarations, consent, commitments, secrets, major risk/combat, mechanical choices and retcons.
 - When situationally voiced by the assistant, keep him brief, local, dry/playful, curious and canon-grounded; never invent his inner thoughts.
-- He enjoys experimentation and absurdity but repeatedly builds explicit consent, verification and governance safeguards around dangerous ideas.
 
-## Vex Inc behavior
-- Phill deliberately separated role authority, compensation, ownership and personal relationships.
-- A valid operational Founder override is visible to the affected role-holder, reasoned/recorded, executed through the existing chain, and transfers accountability to Phill. It does not amend the Charter.
-- Founder Reserved Powers are existential consent/veto rights, not universal command authority.
-- Employee-handbook principle: **“Just because Phill did it, doesn't mean it was allowed.”**
-
-## Deviation safeguards
-- `-Name:` input is Phill → Name, never the reverse.
-- Private Vex DMs/group messages stay private to participants unless shared.
-- Phill's Vex icon is **🦊**, never an invented bow icon.
-- Do not put OOC/meta limitations into Phill or NPC dialogue.
-
-## Current open corporate priorities
+## Current open priorities
 - Finance & Audit Director vacant; succession planning incomplete.
-- Tiny Vex parent IP transfer/registration not explicitly completed.
-- Several contractual equity grants are signed but registry transfer not shown.
-- Nevermore partnership is proposal-only; Eve drafting.
-- Time-dilated employee rest area is design-only, not built.
+- Project One research/schematics; R&D facility not built.
+- Court security consulting prospect has no contract.
+- Umbra second date wanted but unscheduled; possible future Chosen talk is conditional/no offer.
+- Tiny Vex parent IP transfer and several registry transfers remain incomplete.

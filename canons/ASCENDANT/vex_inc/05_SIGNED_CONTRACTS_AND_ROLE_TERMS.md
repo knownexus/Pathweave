@@ -110,6 +110,27 @@ Key accepted role terms:
 - Director access covers board matters; broader access follows legitimate role/reason/need rules.
 - Compensation/equity as in File 04.
 
+## Morenaga / Manynaga
+
+**Signed role:** Finance Executive.
+
+Key accepted role terms:
+- operating Finance leadership, not Finance & Audit Director board authority;
+- outcome-focused hours rather than performative time-at-desk requirements; support/hiring may be used if the workload becomes unreasonable;
+- information access is sufficient for the role but remains subject to legitimate compartmentalization/confidentiality;
+- compensation/equity as in File 04; ordinary departure stops future vesting while vested ownership survives; misconduct consequences require the agreed express process rather than automatic forfeiture.
+
+## Arnold
+
+**Signed role:** Head of Research & Development.
+
+Key accepted role terms:
+- leads R&D within legitimate delegated remit and may hire within approved remit/budget;
+- 8m R&D authorization is staged authority, not a requirement to spend it immediately;
+- Project One reserve does not establish that a vessel has been built or construction completed;
+- current research may use Arnold's existing Fort workshop; no Vex R&D facility is implied as already built;
+- compensation/equity as in File 04.
+
 ## Contract/common framework
 
 Across senior agreements:
