@@ -12,7 +12,7 @@
 - Last checkpoint ID: `ALT-CP-20261011-012`
 - Last successful safe-canon sync ID: `ALT-SYNC-20261010-009` *(until CP012 merge is verified)*
 - Next checkpoint sequence: `013`
-- Pending ASCENDANT checkpoints: `1` (`ALT-CP-20261011-012`)
+- Pending ASCENDANT checkpoints: `0`
 - Pending coverage-repair items: `2`
 - Pending coverage repairs: `ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVERAGE-REPAIR-20261007-002`
 - Resolved by exact supplied 2026-10-10 export: `ALT-COVERAGE-REPAIR-20261009-003`, `ALT-COVERAGE-REPAIR-20261010-004`
@@ -98,15 +98,14 @@ No ROOT story canon was changed.
 
 ## ALT-CP-20261011-012 — Post-CP011 finance/R&D, Court/Umbra, first date, partner-chat, Caleb repair, Haven return
 **Date/session label:** 2026-10-11 — current live ASCENDANT session  
-**Status:** `PENDING`  
+**Status:** `MERGED`  
 **Starting story point:** `ALT-CP-20261010-011` — Phill and Minaga in the private Nevermore Level-100 inn side room; Minaga agreed to meet the Vex team; Phill had privately messaged Villy `Can our new Independent director visit?` and awaited the reply.  
 **Ending story point:** Haven, Earth — Phill and Jake have just arrived by teleporter; Phill is in Vex fox form; they intend to meet Miranda; Miranda still believes Vex is Jake's fox companion; no Miranda conversation at this endpoint has occurred.
 
 ### Source Coverage Receipt
 **Coverage status:** `SOURCE-PARTIAL / LITERAL GAP PRESERVED`.
-- The full CP011→CP012 literal visible-chat span cannot be proven after context compaction. `12_LIVE_RAW_TRANSCRIPT_PART2.md` records an explicit GAP rather than reconstructed dialogue/narration.
-- Safe factual deltas below are checkpointed from the live session record/current conversation state. They are canon-maintenance facts, not replacement transcript text.
-- If an exact export for the missing span is later supplied, it may repair provenance without changing already-supported story facts unless the source exposes a contradiction.
+- Exact literal source is now repository-hosted at `transcript_archive/source_imports/2026-10-11/Villy_Meets_Minaga_2026-10-11_deduplicated.md`, with integrity/order receipt `README_VILLY_MEETS_MINAGA_TRANSCRIPT_SOURCE.md` (1,180 retained ordered message blocks; 591 byte-identical consecutive duplicates removed from the 1,771-block raw export).
+- The source starts at the CP011 endpoint with Villy's private reply to Phill's request to bring Minaga and ends with Phill and Jake arriving in Haven, Phill transformed into Vex, before any Miranda interaction. It supplies the literal source underlying these durable deltas.
 
 ### Current-state changes
 - Scene moved through Nevermore/Vex finance and R&D work, Earth, Court of Shadows, an Umbra personal/date arc, partner-chat follow-up, Caleb apology, and back to Haven.
@@ -192,6 +191,6 @@ No ROOT story canon was changed.
 - P-132/P-132b remain drafts unless later formally adopted.
 
 ### Merge result
-`PENDING` — checkpoint written before full sync. Do not mark MERGED until every intended safe target is edited and reread.
+`MERGED` — `ALT-SYNC-20261011-010`. The recovered literal source was audited against this checkpoint; all listed safe targets were updated and reread. The CP011→CP012 explicit-GAP marker is superseded for this exact span by the 2026-10-11 source import. Earlier historical coverage repairs remain unchanged.
 
 <<ASCENDANT_LEDGER_APPEND_ANCHOR>>

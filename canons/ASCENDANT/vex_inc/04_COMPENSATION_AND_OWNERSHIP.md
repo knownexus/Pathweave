@@ -5,9 +5,10 @@
 
 Budgets listed below are company/departmental resources unless explicitly described as personal compensation.
 
-## Phill — Founder Director / current Finance handling
+## Phill — Founder Director
 
 - No salary/retainer/equity grant to Phill has been established as employee/director compensation.
+- Founder funding: **25,000,000-Credit loan to Vex Inc**, 0% interest, no fixed repayment date, repayable only when safe for the company; the loan creates no equity, votes or authority.
 - Founder/owner status is separate from employment compensation.
 - At formation Phill owned 100%.
 - The only explicit later System ownership-registry transfer shown in the supplied source is the transfer of Villy's immediately vested 0.20%, producing a registry snapshot of **Phill 99.80% / Villy 0.20%** at that moment.
@@ -107,6 +108,25 @@ Corporate resource:
 - Signed.
 - Registry transfer is not shown.
 - Multiple concurrent Minaga manifestations remain one director/person for compensation, ownership, confidentiality, conflicts and voting.
+
+## Morenaga / Manynaga — Finance Executive
+
+- Salary: **500,000 Credits/year**.
+- Parent-level equity grant: **0.50% Vex Inc**, vesting quarterly over five years.
+- Twenty quarters; **0.025% of Vex Inc per completed quarter**.
+- No cliff and no performance condition.
+- Ordinary departure: future vesting stops; already vested ownership survives.
+- Misconduct does not silently confiscate vested ownership; any repurchase consequence requires the express agreed process/terms.
+- Finance Executive is an operating role and creates **no board authority**.
+- Registry transfer is not shown.
+- The separate Minaga-guide 10%/foreword arrangement remains a separate unresolved publishing matter.
+
+## Arnold — Head of Research & Development
+
+- Salary: **500,000 Credits/year**.
+- Parent-level equity grant: **0.50% Vex Inc** under the accepted arrangement.
+- Registry transfer is not shown.
+- Corporate R&D authorization: **8,000,000 Credits** total — 2m discretionary research, 2m staffing/infrastructure and 4m Project One reserve. This is company authorization, **not personal compensation and not proof of expenditure**.
 
 ## Distributable Profit — agreed meaning for Villy's participation
 

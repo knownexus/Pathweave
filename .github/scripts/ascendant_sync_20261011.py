@@ -82,7 +82,7 @@ insert_after_once(
 )
 insert_before_once(
     p,
-    '\\#\\# SECTION 2 — Progression Log',
+    '\\#\\# SECTION 2 — Chronological Progression Log',
     '\\#\\#\\# Current non-System technique note — CP012\nPhill has twice used a manually constructed private **Aizen-style feedback-loop / cognition-trap** against Umbra. It is **not a formal System skill** and grants no unrestricted mind-reading or mind control. Its demonstrated scope is bounded by the interface/illusion architecture Phill can legitimately construct and influence.\n\n',
     'Current non-System technique note — CP012'
 )

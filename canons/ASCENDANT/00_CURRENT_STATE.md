@@ -5,10 +5,10 @@
 ## Save Metadata
 - Branch ID: **ASCENDANT** (legacy pre-rename ID: `ALT`).
 - Last checkpoint ID: **ALT-CP-20261011-012**.
-- Last fully merged safe-canon sync ID: **ALT-SYNC-20261010-009** *(until CP012 is fully merged and verified)*.
-- Pending ASCENDANT checkpoints: **1** (`ALT-CP-20261011-012`).
+- Last fully merged safe-canon sync ID: **ALT-SYNC-20261011-010**.
+- Pending ASCENDANT checkpoints: **0**.
 - Pending coverage-repair items: **2** (`ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVERAGE-REPAIR-20261007-002`; legacy historical IDs).
-- CP011→CP012 literal visible-chat coverage is **GAPPED** after context compaction; safe factual deltas are checkpointed, but missing prose is not reconstructed.
+- CP011→CP012 is source-verified by the repository-hosted literal `Villy Meets Minaga` transcript import; its cleaned payload preserves 1,180 ordered message blocks after removal of 591 consecutive duplicate blocks. Earlier historical coverage repairs remain separately pending.
 
 ## Exact Current Scene
 - Current location: **Haven, Earth**. Phill and Jake have just arrived via teleporter.

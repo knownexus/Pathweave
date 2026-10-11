@@ -588,3 +588,24 @@ tial sync merges only the durable facts safely recorded in ALT-CP-20261004-003. 
 - Phill↔Villy: trust deepened through the private privacy-router work because Phill repeatedly stopped rather than exploit access. Phill's non-intrusive listening offer remains open if Villy chooses; subject unspecified.
 - Villy↔Jake: existing patron/Chosen/friend continuity unchanged. Jake voluntarily accepted Villy's poolside cuddle/head scratches, admitted enjoying them and asked Villy not to stop; do not generalize beyond the scene.
 - Phill↔Jake: brother/friend continuity unchanged; Jake is a genuine expert alchemy peer/co-instructor.
+
+\#\# ASCENDANT Current Relationship Update — ALT-SYNC-20261011-010
+
+\#\#\# Phill & Umbra / Mistress of Shadows
+\- Mutual attraction is explicit; they have kissed and completed a successful mutually acknowledged **first date** after the Court security/business phase and two serious spars.
+\- Both want a **second date**, preferably less public. It is not scheduled yet.
+\- They are **not** established romantic partners/girlfriend-boyfriend. Umbra does not want to define a serious relationship on the same intense day as business and fighting; she wants to know Phill outside those contexts first.
+\- Umbra knows Phill has multiple partners and explicitly rejects secrecy, being a side arrangement, “stealing” him, or being negotiated around his existing relationships. If the connection becomes serious, she expects the necessary partner conversations before crossing that line.
+\- After the date Phill disclosed the situation in private partner-chat. Mira, Art, Artemis and Eve expressed no current objection to a second date/continued exploration. Their shared concerns are pace, distinguishing intensity from compatibility, ordinary getting-to-know-you time, discussing any serious commitment before it is made, and strict separation of Court/Vex business from romance.
+\- Round two of the spar created a real trust/vulnerability beat: Umbra was frightened by Phill's bounded mortality feedback-loop; Phill stopped immediately after concession and comforted her. Umbra's standing boundary is that fear can be managed but trust must never become entertainment.
+\- “Umby” is accepted for Phill only. Umbra explicitly rejected being called/treated as prey; Phill accepted that correction.
+\- Umbra currently has no divine Chosen. Her agreement to revisit a possible Chosen relationship **only if** Phill's multiple-Blessing experiments succeed is a future conversation, not an offer, acceptance or current Blessing.
+
+\#\#\# Phill & Caleb Thayne
+\- Phill apologized directly for making Caleb uncomfortable during the Court/cake sequence.
+\- Caleb said he was mostly overwhelmed rather than genuinely angry, but specifically disliked being volunteered for the second-date cameo and being kept around while Phill/Umbra became increasingly affectionate. He asked not to have his discomfort treated as entertainment.
+\- Caleb accepted the apology. No closer relationship label or commitment is implied.
+\- Caleb does not know the later private banana-contract joke; an accidental assistant knowledge leak was corrected out of canon.
+
+\#\#\# Phill & Jake Thayne
+\- Relationship remains explicitly brother-like/best-friend/chosen-family and non-romantic. The Court/Umbra arc does not alter that status.

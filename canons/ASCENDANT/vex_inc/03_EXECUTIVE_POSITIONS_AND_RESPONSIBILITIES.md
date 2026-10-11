@@ -6,7 +6,7 @@ The executive framework was designed before appointments. A role exists because 
 
 ## Finance
 
-**Current holder:** Phill handles Finance operationally; no dedicated Finance executive is established.
+**Current holder:** Morenaga — Finance Executive. Phill remains Founder Director; this appointment is operational Finance and does not fill the separate Finance & Audit Director board seat.
 
 Established scope:
 - accounting;
@@ -100,6 +100,19 @@ A personal dispute with Phill does not justify spending company value to make a 
 ### Brand boundary
 
 Mira has creative freedom to use/adapt the brand for legitimate marketing and may design division variations without Phill approving every variant. A material change to the core parent identity—where it meaningfully stops being Vex or shifts the central parent-brand focus—returns to Phill/appropriate parent governance.
+
+## Research & Development
+
+**Current holder:** Arnold — Head of Research & Development.
+
+Established CP012 scope/authority:
+- lead Vex Inc research and development within legitimate delegated remit;
+- hire research/support staff within approved remit and budget;
+- stage Project One rather than treating authorization as a command to build immediately;
+- use the approved **8,000,000-Credit R&D authorization** as: 2m discretionary research, 2m staffing/infrastructure, 4m Project One reserve;
+- document/coordinate material expenditure through ordinary Finance/Governance controls.
+
+No Vex R&D facility is currently built. Arnold's current work used his existing Fort workshop. Project One remains research/schematics only.
 
 ## Production & Manufacturing
 

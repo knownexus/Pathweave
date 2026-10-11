@@ -7,10 +7,22 @@ These are items the current ALT state/source explicitly leaves incomplete. Do no
 ## Governance / staffing
 
 - **Finance & Audit Director:** vacant.
-- **Dedicated Finance executive:** not established; Phill currently handles Finance operationally.
+- **Finance Executive:** filled by **Morenaga**. This does not fill the separate Finance & Audit Director board seat.
 - **Dedicated Operations executive:** vacant.
 - **Production & Manufacturing executive:** vacant.
 - **Succession planning:** incomplete beyond current charter emergency/dormancy safeguards. No unwilling successor may be assigned by implication.
+
+## Research & Development / Project One
+
+- **Head of R&D:** Arnold — filled.
+- **Vex R&D facility:** not built. Arnold's current review used his existing Fort workshop.
+- **Project One:** open research/schematic project; no completed vessel, flight test or completed construction funding is established.
+- Arnold's **8m authorization** is not equivalent to money already spent.
+
+## Court of Shadows / conflict disclosure
+
+- Court adversarial-security work is a **prospect only**. Umbra welcomed official follow-up, but no signed contract, price, scope or legal instrument exists. Future company contact routes through Commercial and appropriate Operations/Security/Legal review.
+- `P-132` / `P-132b` remain **draft** early-disclosure forms for Founder/client romantic pursuit. Do not treat them as adopted policy until a later governance action does so.
 
 ## Ownership registry
 

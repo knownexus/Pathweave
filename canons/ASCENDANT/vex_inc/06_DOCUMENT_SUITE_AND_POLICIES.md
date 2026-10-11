@@ -60,6 +60,29 @@ The source explicitly establishes forms/process records for:
 
 Exact full templates were not shown.
 
+## CP012 form-number clarifications
+
+The following identifiers/purposes were explicitly established in the live conversation. They clarify parts of the already-existing form architecture; they do not imply unseen form bodies beyond what was stated.
+
+### V-series core forms
+- `V-001` — application/request to remove or reject form implementation.
+- `V-003`–`V-007` — complaint/grievance family by level/type.
+- `V-006` — the live exchange identified this as the relevant classification for a complaint that the Founder was using procedural compliance to torment senior staff. Do not extrapolate a full unseen template from the joke/context.
+- `V-007` — complaints/grievances against forms, documentation, procedures or other bureaucratic measures.
+- `V-010` — resignation. The user described it as two pages long.
+- `V-011` — application to bypass V-010.
+- `V-011b` — appeal from denial of V-011; a further formal review may be requested in writing to the Founder Director or entered into the board-review docket.
+- `V-012` — application to have V-010 or V-011 completed by proxy.
+
+### People forms
+- `P-007` — resignation via People, with People handling the paperwork.
+- `P-007b` — edge-case route where the People function/People Executive is the resigning party; exact shown line: **“Please see V-010”**. The surrounding live discussion preserved Founder-or-board handling for the self-review problem.
+- `P-010` — minor grievances. Phill used one privately with Art; Art processed it under People confidentiality and later disclosed that case only after Phill expressly authorized disclosure.
+
+### Draft client/romance disclosure forms
+- `P-132` — draft only.
+- `P-132b — Declaration of Intent to Pursue` — draft only; intended as voluntary early disclosure that the Founder intends to pursue a personal relationship with a client/prospective client so conflict review can occur if needed. Eve judged the concept potentially useful. **No formal adoption was established.**
+
 ## Gross Misconduct — final established substance
 
 The transcript initially notes that the exact handbook text had not previously been established, then Phill explicitly asks for the section to be produced and amended; Villy reviews/approves the final version. Treat the resulting approved text as established **from that drafting/review point onward**, not as proof that identical wording existed before it was produced.

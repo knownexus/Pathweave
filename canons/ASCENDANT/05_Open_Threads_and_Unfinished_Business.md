@@ -513,3 +513,18 @@ This section supersedes stale ALT open-thread states above where explicitly note
 - Villy router long-term default open/closed policy not fully finalized; private conversation door only if Villy initiates.
 - Aeon research residence in Artemis's Realm approved in principle, not built. Jake future retreat concept has no permission/site/build.
 - Jake's incident/inventory reports remain unread; exact contents unknown.
+
+\#\# ASCENDANT live open-thread overlay — ALT-SYNC-20261011-010
+
+This overlay records current post-CP012 status for threads materially changed since the older chapter-era inventory. It does not erase unrelated historical open threads.
+
+1. **Finance leadership / audit oversight.** Operational Finance is no longer solely Phill's responsibility: **Morenaga is Finance Executive**. The separate **Finance & Audit Director** board seat remains **OPEN / vacant**.
+2. **R&D / Project One.** **Arnold is Head of Research & Development.** Project One remains **OPEN — research/schematics only**; no vessel is built or tested, no Vex R&D facility is built, and Arnold's 8m allocation is authorization rather than expenditure.
+3. **Court of Shadows security consulting.** **OPEN.** Umbra welcomed official follow-up on adversarial testing/training, but no contract, price, scope or legal instrument exists. Future company contact begins through Eve/Commercial and appropriate Operations/Security/Legal review.
+4. **Phill ↔ Umbra second date.** **OPEN.** Both want it; not scheduled. They are not established partners and deliberately left serious relationship status undecided.
+5. **Possible future Umbra Chosen conversation.** **OPEN / CONDITIONAL.** Umbra currently has no divine Chosen and agreed only to discuss the possibility later if Phill first demonstrates that his multiple-Blessing theory works. No offer, acceptance or Blessing exists.
+6. **Umbra's knives.** Phill owns them by the round-one wager, but after dropping them during the round-two reconciliation their exact current physical location/possession is **UNRESOLVED**. Do not silently place them in inventory, with Umbra, or elsewhere.
+7. **P-132 / P-132b conflict-disclosure forms.** **DRAFT / OPEN FOR REVIEW.** The proposed Founder/client-romance early-disclosure concept was viewed as potentially useful, but formal adoption was not established.
+8. **Altmar Empire bro-holiday.** Still **planned but unscheduled**; the previously established traveling party and Aeon conditions remain intact.
+9. **Morenaga guide 10% / foreword.** Remains **OPEN** and separate from Morenaga's Finance employment.
+10. **Previously open corporate items remain open unless separately resolved:** Finance & Audit Director, succession planning, Tiny Vex IP transfer, incomplete equity-registry transfers, Nevermore partnership proposal, time-dilated rest-area design and other explicitly preserved CP011 threads.

@@ -44,9 +44,18 @@ Current senior management:
 - Artemis — Security & Risk Executive.
 - Art — People Executive / Head of People.
 - Mira — Marketing & Communications Executive.
-- Phill — currently handling Finance operationally.
+- Morenaga — Finance Executive.
+- Arnold — Head of Research & Development.
+- Phill — Founder Director; no longer the sole operational Finance holder after Morenaga's appointment.
 
 General Operations and Production & Manufacturing executive leadership are not currently filled in the supplied/current canon.
+
+## CP012 finance / R&D currentization
+
+- Phill funded Vex Inc through a **25,000,000-Credit zero-interest founder loan** with no fixed repayment date, repayable only when safe for the company and carrying no equity, votes or authority.
+- Morenaga is **Finance Executive**. This does not fill the separate Finance & Audit Director board seat.
+- Arnold is **Head of Research & Development**. His **8,000,000-Credit authorization** is a budget/authority ceiling, not proof that the money was spent.
+- **Project One** is research/schematics for a space-capable vessel; it is not built or flight-tested, and no Vex R&D facility has been completed.
 
 ## Core invariant
 
