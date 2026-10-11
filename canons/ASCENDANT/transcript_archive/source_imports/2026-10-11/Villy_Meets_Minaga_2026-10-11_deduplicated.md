@@ -7338,4 +7338,3 @@ Jake blinked, then nodded.Jake: “Right. Miranda.”A grin started to form.Jake
 
 ---
 
-
