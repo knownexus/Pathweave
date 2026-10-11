@@ -44,6 +44,7 @@ The older root-level sheets retain long-form history/portrayal material and rema
 - Sylphie_Character_Sheet.md  
 - Aeon_Clok_Character_Sheet.md  
 - Meira_Dawnleaf_Character_Sheet.md
+- Arnold_Character_Sheet.md — source-canon portrayal/reference sheet with explicit chronology/knowledge guards; later B-grade material is quarantined from earlier-era RP unless deliberately imported.
 
 Mira, Minaga and the conscious System entity now have dedicated current mirrors in `current/`; Mira's exact mechanics remain in `02b_Mira_Stat_Sheet.md`. Characters not given a new current mirror in this pass did not receive a supported persistent status change from the supplied latest source that required a live-sheet update; their existing higher-authority/base material remains in force.
 
@@ -69,6 +70,6 @@ The authoritative display rule lives in `07_Rules_and_System_Mechanics.md`.
 - Phill enters a DM as `-name: text`; this means Phill → recipient.  
 - Phill enters a group message as `-GroupName: text`.  
 - Only DM/group participants know its content unless deliberately shared later.  
-- The AI renders displayed Vex messages as Markdown blockquotes, e.g. `> 🦋 **Jake:** text`.  
+- The AI renders displayed Vex messages as Markdown blockquotes, e.g. `> 🦋 **Jake:** message text`.  
 - Use each character's canon-established Vex emoji. If none is established, show the bolded name without inventing one.  
 - Current established identities: 🦊 Phill; 🌿 Mira; 🏹 Art; 🦋 Jake; 🐺 Goddess Artemis; 🐦 Sylphie; 🐍 Villy. Minaga has **no established icon**.
