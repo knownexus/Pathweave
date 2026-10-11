@@ -2,7 +2,7 @@
 
 **Authority:** fast-reference mirror only; higher-authority ALT canon wins.
 
-**Currentized through:** ALT-CP-20261010-011 / ALT-SYNC-20261010-009.
+**Currentized through:** ALT-CP-20261011-013 / ALT-SYNC-20261011-011. Safe current canon merged; CP012→CP013 literal transcript provenance remains a separate coverage-repair item.
 
 ## Current role
 - Operations & Risk Director, Vex Inc board.
@@ -30,3 +30,9 @@
 
 ## Vex-chat
 Established icon: **🦋**. Private-message visibility remains participant-only unless shared.
+
+\#\# Current Haven / Miranda prank state
+\- Jake is present with Phill/Vex and Miranda at Miranda's place in Haven.
+\- Jake knows Vex is Phill and knowingly participated in preserving the hidden identity. He received a passive ghost image of Phill's human-Phill sensory presentation while Miranda perceived it as real.
+\- Jake's brother-like/best-friend/chosen-family/non-romantic relationship with Phill is unchanged.
+\- At the sync endpoint Jake is the subject of the `OUR GLORIOUS LEADER` propaganda desk/banner gag; latest in-story line: `I hate both of you.`

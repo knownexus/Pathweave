@@ -256,6 +256,9 @@ The raw persistent equipment allocation is the \*\*+60,217\*\* listed in Section
 \#\#\# Current non-System technique note — CP012
 Phill has twice used a manually constructed private **Aizen-style feedback-loop / cognition-trap** against Umbra. It is **not a formal System skill** and grants no unrestricted mind-reading or mind control. Its demonstrated scope is bounded by the interface/illusion architecture Phill can legitimately construct and influence.
 
+\#\#\# Current presentation-layer demonstration — CP013
+At Miranda's Haven meeting Phill deliberately used existing presentation/illusion architecture without gaining a new System ability. `[Shroud of the Primordial]` presented **`Vex — Fox — Level 119`** to Miranda, consistent with its already-established Block / Permit / Substitute field logic; this does **not** alter Phill's real Race/Level. Separately, Phill used existing cognitive-thread/sensory-manipulation architecture to present a convincing human-Phill arrival/departure while Vex remained present, with Jake receiving a passive ghost image of the presentation. This is a demonstrated application of existing capability, **not** a new named skill, title, rarity, stat change, unrestricted mind control, or claim that every observer can be fooled equally.
+
 \#\# SECTION 2 — Chronological Progression Log
 
 Entries are ordered by story chronology (raw-log segment number), each tagged with its chapter reference per the chapter files' "Source segments" headers. Uncertain or unresolved items are marked \*\*\[UNCERTAIN\]\*\* and left unresolved per instruction.

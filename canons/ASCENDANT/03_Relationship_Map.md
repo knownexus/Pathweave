@@ -609,3 +609,17 @@ tial sync merges only the durable facts safely recorded in ALT-CP-20261004-003. 
 
 \#\#\# Phill & Jake Thayne
 \- Relationship remains explicitly brother-like/best-friend/chosen-family and non-romantic. The Court/Umbra arc does not alter that status.
+
+\#\# ASCENDANT Current Relationship Update — ALT-SYNC-20261011-011
+
+\#\#\# Phill/Vex & Miranda — hidden-identity friendship
+\- Miranda has now met Vex at length and treats him as a fully intelligent **friend**. She still believes Vex and Phill are separate people; this knowledge boundary is active and must not be pierced by narrator convenience.
+\- Phill reinforced the concealment by presenting a convincing human-Phill arrival/departure while remaining physically present as Vex. Jake knew the deception and received a passive ghost image of the presentation. Miranda accepted it as real.
+\- Miranda believes the Shroud-presented line `Vex — Fox — Level 119` and has personally observed Vex's acrobatics, shadow movement, knife theft/throwing and combat competence. She does not thereby know Phill's true levels, skills, hidden identity or internal mechanics.
+\- Vex disclosed/indicated to Miranda that Jake is family, he has other close family, he has a chosen home, and he fears losing the people he loves. Miranda attributes those disclosures to Vex. When the fear became visibly emotional, Miranda stopped the questioning and comforted him without demanding more.
+\- Vex indicated he genuinely likes Miranda rather than interacting solely to annoy Jake; Miranda and Vex explicitly settled on **friend** as their framing.
+\- Miranda and Vex have begun a **bounded prank war**. Stated rules: no real harm, no dragging uninvolved people into it, no breaking anything important; a successful prank permits retaliation. This is playful social rapport, not hostility.
+\- Current prank artifacts at the sync endpoint: Miranda's desk is bright pink with sparkles and a Jake portrait titled `OUR GLORIOUS LEADER`; matching fabric/banner repeats the image, with Jake depicted holding a scepter, Sylphie nesting in his hair, and wearing a deep-crimson fur-mantled cape. Miranda actively approved/collaborated; Jake objected comedically.
+
+\#\#\# Phill & Jake — Miranda prank participation
+\- Existing brother-like/best-friend/chosen-family/non-romantic status is unchanged. Jake knowingly participated in preserving Phill's Vex identity from Miranda during this scene; this is a situational prank role, not a new relationship category.
