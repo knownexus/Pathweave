@@ -1,0 +1,30 @@
+name: ASCENDANT CP013 guarded checkpoint
+
+on:
+  push:
+    paths:
+      - '.github/checkpoint_trigger_cp013.txt'
+
+permissions:
+  contents: write
+
+jobs:
+  checkpoint:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Apply guarded checkpoint patch
+        run: python .github/scripts/ascendant_checkpoint_cp013.py
+      - name: Commit checkpoint
+        run: |
+          if git diff --quiet; then
+            echo "No diff to commit"
+            exit 0
+          fi
+          git config user.name "Pathweave Checkpoint"
+          git config user.email "actions@users.noreply.github.com"
+          git add canons/ASCENDANT
+          git commit -m "ASCENDANT: checkpoint CP013 Miranda Vex scene [skip ci]"
+          git push origin HEAD:main
