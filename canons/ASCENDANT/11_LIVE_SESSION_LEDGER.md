@@ -103,7 +103,7 @@ No ROOT story canon was changed.
 **Ending story point:** Haven, Earth — Phill and Jake have just arrived by teleporter; Phill is in Vex fox form; they intend to meet Miranda; Miranda still believes Vex is Jake's fox companion; no Miranda conversation at this endpoint has occurred.
 
 ### Source Coverage Receipt
-**Coverage status:** `SOURCE-PARTIAL / LITERAL GAP PRESERVED`.
+**Coverage status:** `SOURCE VERIFIED`.
 - Exact literal source is now repository-hosted at `transcript_archive/source_imports/2026-10-11/Villy_Meets_Minaga_2026-10-11_deduplicated.md`, with integrity/order receipt `README_VILLY_MEETS_MINAGA_TRANSCRIPT_SOURCE.md` (1,180 retained ordered message blocks; 591 byte-identical consecutive duplicates removed from the 1,771-block raw export).
 - The source starts at the CP011 endpoint with Villy's private reply to Phill's request to bring Minaga and ends with Phill and Jake arriving in Haven, Phill transformed into Vex, before any Miranda interaction. It supplies the literal source underlying these durable deltas.
 

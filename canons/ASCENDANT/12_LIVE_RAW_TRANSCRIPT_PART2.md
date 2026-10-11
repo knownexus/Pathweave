@@ -86,4 +86,4 @@ Known durable boundaries only:
 - The missing interval includes the subsequent Vex finance/R&D appointments, Earth/Haven continuation, Court of Shadows security work, Umbra fights/date, partner-chat follow-up, Caleb apology, and return toward Haven.
 - End: `ALT-CP-20261011-012` — Phill and Jake have arrived in Haven; Phill is in Vex fox form; they intend to meet Miranda, who still understands Vex as Jake's fox companion rather than Phill. No Miranda conversation at this endpoint has occurred yet.
 
-Literal text for this missing interval remains a provenance gap unless an exact export is supplied later.
+This interval's literal source is now repository-hosted at the 2026-10-11 import path named above; the old compacted-gap wording is superseded for CP011→CP012 only.
