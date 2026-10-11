@@ -4,36 +4,38 @@
 
 ## Save Metadata
 - Branch ID: **ASCENDANT** (legacy pre-rename ID: `ALT`).
-- Last checkpoint ID: **ALT-CP-20261010-011** *(legacy historical ID; preserved for audit continuity)*.
-- Last fully merged safe-canon sync ID: **ALT-SYNC-20261010-009** *(legacy historical ID; preserved for audit continuity)*.
-- Pending ASCENDANT checkpoints: **0**.
+- Last checkpoint ID: **ALT-CP-20261011-012**.
+- Last fully merged safe-canon sync ID: **ALT-SYNC-20261010-009** *(until CP012 is fully merged and verified)*.
+- Pending ASCENDANT checkpoints: **1** (`ALT-CP-20261011-012`).
 - Pending coverage-repair items: **2** (`ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVERAGE-REPAIR-20261007-002`; legacy historical IDs).
-- Exact 2026-10-10 source import resolved `ALT-COVERAGE-REPAIR-20261009-003` and `ALT-COVERAGE-REPAIR-20261010-004`; this was provenance repair only and did not advance the story.
+- CP011→CP012 literal visible-chat coverage is **GAPPED** after context compaction; safe factual deltas are checkpointed, but missing prose is not reconstructed.
 
 ## Exact Current Scene
-- Current location: private side room of an inn on Nevermore Level 100.
-- Present: Phill and Minaga. No team arrival/teleport has occurred.
-- Minaga agreed to meet the Vex Inc team.
-- Phill privately Vex-messaged Villy: **“Can our new Independent director visit?”**
-- Exact endpoint: awaiting Villy's reply. Minaga does **not** know about Villy's beach house, pool, or that the intended destination is Villy's Divine Realm.
+- Current location: **Haven, Earth**. Phill and Jake have just arrived via teleporter.
+- Present: **Phill and Jake**.
+- Phill transformed into **Vex fox form** before arrival.
+- Immediate objective: meet **Miranda**, who wanted to meet Vex.
+- Knowledge boundary: Miranda currently understands **Vex as Jake's fox companion**, not as Phill. Do not reveal the prank/identity unless Phill does so in-story.
+- Exact endpoint: **arrival in Haven, before Miranda is approached or speaks in this scene**.
 
 ## Phill — Current Mechanical State
 - Race/Class/Profession/native attributes remain File 02. Confirmed Transcendences remain **9**. Stable demonstrated cognition remains **1,024 concurrent threads**.
-- New System title: **`[Cuddlebound]`**. Exact effects: **+5% comfort gained from consensual physical affection**; **minor resistance to discomfort caused by remaining in the same position for extended periods while cuddling**; those with a **strong mutual bond** find it **slightly easier to tell when Phill needs affection rather than advice**. Bonus condition `[Solidarity in Suffering]` fulfilled. Title only; no new skill/Transcendence/level/attribute/equipment/profession change.
-- Phill's Vex-chat icon is **🦊**. Minaga has no established Vex-chat icon.
+- `[Cuddlebound]` remains active as previously recorded.
+- **All seven stored hunting-set effect frameworks are currently ON.** Phill explicitly activated all seven for the second Umbra spar and has not disabled them since. The physical set pieces remain stored/unworn; the persistent raw **+60,217** equipment-stat allocation remains active separately.
+- Phill used his manually constructed private **Aizen-style feedback-loop / cognition-trap technique** twice against Umbra. This is **not a formal System skill** and must not be generalized into unrestricted mind control.
+- By wager, ownership of **Umbra's knives** transferred to Phill after the first spar. He dropped them before/at the post-second-spar reconciliation; their exact current physical location/possession is unresolved and must not be silently invented.
+- Phill is uninjured at the current endpoint.
 
 ## Vex Inc — Current Organization
-- **Vex Inc** is a System-recognized commercial organization founded by Phill. Founder Reserved Powers and Foundational Charter are active. System recognition is infrastructure/legitimacy, not endorsement, preferential distribution, quality certification, immunity, or authority over users.
-- **Vex Publishing** and **Vex-Chat** are active internal divisions. Existing obligations/roles survive restructuring.
-- Tiny Vex parent IP transfer/registration remains not explicitly completed. Mira personally owns Prototype Vex Plush Number One as compensation.
-- Phill currently handles Finance operationally. Finance & Audit Director remains vacant.
-- Consolidated Vex Inc reference dossier: `canons/ASCENDANT/vex_inc/00_VEX_INC_INDEX.md`.
+- **Vex Inc** remains a System-recognized commercial organization founded by Phill. **Vex Publishing** and **Vex-Chat** remain active internal divisions.
+- Tiny Vex parent-level IP transfer/registration remains incomplete. Mira personally owns Prototype Vex Plush Number One.
+- **Finance & Audit Director remains vacant.** This board vacancy is distinct from operational Finance.
 
 ### Board
 - Phill — Founder Director.
 - Villy — Governance & Legal Director.
 - Jake — Operations & Risk Director.
-- Minaga — Independent Director; active System appointment, one seat/one vote regardless of concurrent manifestations.
+- Minaga — Independent Director.
 - Finance & Audit Director — vacant.
 
 ### Senior roles
@@ -44,42 +46,57 @@
 - Artemis — Security & Risk Executive.
 - Art — People Executive / Head of People.
 - Mira — Marketing & Communications Executive.
-- Minaga — Independent Director.
-- Phill — Founder Director; currently handling Finance.
+- **Morenaga — Finance Executive.** No board authority is implied by that executive role.
+- **Arnold — Head of Research & Development.**
+- Phill — Founder Director; no longer the sole operational Finance holder after Morenaga's appointment.
 
-### Signed compensation / ownership arrangements
-- Villy: 750,000 Credits/year Strategy salary; 1% annual Distributable Profit participation; 250,000 Director retainer; 1.00% parent equity grant, 0.20% immediately vested and remaining 0.80% quarterly over 8 years. Coconut Accord applies. Explicit System registry transfer completed: Villy 0.20% vested, Phill 99.80% at that moment.
-- Jake: 250,000 Director retainer; 1% parent equity grant with 0.20% immediate contractual vesting + 0.80% quarterly over 8 years. Signed; later registry transfer not shown.
-- Aeon: 750,000 salary + 250,000/year deferred comp; annual vesting, payable three years after vesting. No profit incentive/equity implied.
-- Eve/Nevermore: 300,000 salary; reasonable duty transport/accommodation; 200,000 departmental budget; 0.50% parent equity over 5 years quarterly. Signed; registry transfer not shown.
-- Artemis: 300,000 salary; 200,000 Security & Risk budget; 0.50% equity over 5 years quarterly; free discretionary access to future rest area once built. Signed; registry transfer not shown.
-- Art: 300,000 salary; 200,000 People budget; 200,000 employee-welfare budget; 0.50% equity over 5 years quarterly. Signed; registry transfer not shown. Protected board escalation where Phill is the problem.
-- Mira: 500,000 salary; 200,000 Marketing budget; 0.50% equity over 5 years quarterly; Prototype Vex Plush Number One personally transferred to her. Signed; registry transfer not shown.
-- Minaga: 200,000 Director retainer; 0.50% parent equity vesting annually over 5 years at 0.10%/completed year. Signed; registry transfer not shown.
+### New finance / R&D facts
+- Phill funded Vex Inc with a **25,000,000-Credit founder loan**: 0% interest, no fixed repayment date, repayment only when safe for the company, no equity/votes/authority created by the loan. Authorizations/budgets are not treated as spent cash.
+- Morenaga Finance Executive: **500,000 Credits/year**; **0.50% parent equity over 5 years**, quarterly at **0.025% per completed quarter**, no cliff/performance condition; ordinary departure stops future vesting while vested ownership survives; misconduct consequences require the agreed process/express repurchase mechanism. Registry transfer is not shown.
+- Arnold Head of R&D: **500,000 Credits/year**; **0.50% parent equity** under the accepted arrangement; **8,000,000 Credits authorized** for R&D allocation: 2m discretionary research, 2m staffing/infrastructure, 4m Project One reserve. Authorization is not proof of expenditure. Registry transfer is not shown.
+- Arnold may hire within legitimate R&D remit/budget. No Vex R&D facility has been built in the live canon; Arnold was reviewing Phill's notes in his existing Fort workshop.
+- **Project One** is a schematic/research project for a space-capable vessel using movement concepts analogous to connection manipulation plus long-range transport. It has **not** been built, flight-tested, or funded as a completed construction project.
 
-## Governance / Relationships
-- Authority attaches to roles, not friendship, romance, ownership, reputation or divine status. Founder operational overrides are legible, reasoned and recorded; accountability transfers to Phill. This is distinct from Founder Reserved Powers.
-- Phill has established romantic/intimate relationships with four senior-management members: **Mira, Art, Artemis, and Eve/Nevermore**. The board is aware. Relationships do not diminish role authority; relevant conflicts use established disclosure/review/recusal/escalation controls.
-- Phill produced a roughly **360,530-page** governance/documentation set in a couple of hours. Employee Handbook exact line: **“Just because Phill did it, doesn't mean it was allowed”**. Page **276,050** is an established joke/reference for the governance principle against accepting unsupported Founder certainty.
+## Governance / Forms
+- Operational Founder override remains legible and accountability-transferring: original authorized decision, override fact, replacement decision and reason are documented; the original role-holder is informed and does not inherit Phill's authorship/agreement/blame.
+- Existing V-series core forms were clarified in live conversation: `V-001` requests removal/rejection of form implementation; `V-003`–`V-007` are grievance/complaint forms by level/type, with `V-007` for complaints about forms/documentation/procedures/bureaucratic measures; `V-010` is resignation; `V-011` requests bypass of V-010; `V-011b` appeals a denied V-011; `V-012` requests proxy completion of V-010 or V-011.
+- People forms clarified: `P-007` is People-assisted resignation; `P-007b` routes the People Executive's edge case back to V-010/Founder-or-board handling; `P-010` is minor grievances.
+- **P-132** and **P-132b — Declaration of Intent to Pursue** were drafted during partner-chat as a possible early conflict-disclosure route for the Founder pursuing a personal relationship with a client/prospective client. They are **drafts, not silently adopted policy**.
 
-## Minaga — Independent Director
-- Minaga signed and was added through the System interface: one board seat/one vote. Concurrent manifestations remain one contracting person and cannot evade recusal/confidentiality/conflict duties.
-- He has director access to board-matter documentation; broader access follows department-head request/reason/escalation controls, with Art as escalation where Phill/material Founder conflict is involved.
-- He may add independent board topics. He values access to Vex educational/research output subject to confidentiality/creator rights/compartmentalization.
-- His interview emphasized evidence/process over deference, recorded objections, proportional controls, present-focused sunk-cost review, process-vs-outcome distinction, and verification of Phill's precognition claims before reliance.
-- He knows Phill has some precognitive capability but not necessarily the full canonical skill mechanics/name.
-- He now knows Phill's established intimate relationship with Nevermore/Eve, Nevermore/Eve's Commercial & Partnerships role, and the four senior-management partners Phill identified.
+## Court of Shadows / Umbra
+- Phill and Jake successfully infiltrated Court of Shadows headquarters; Caleb later participated in a security debrief. Caleb is a **Judge of the Court of Shadows**; do not invent a grade/power set beyond what has been established.
+- Vex pitched adversarial-security work. Umbra, founder/Mistress of Shadows, accepted a Divine-Realm security test under mutually agreed nonlethal/contained rules. Phill won cleanly by reaching the inner realm while retaining credible mobility/offensive threat. This did **not** grant sovereignty/control/permanent access.
+- Phill and Umbra then completed two serious pursuit/assassination-style spars. Phill won both. Round one transferred ownership of Umbra's knives to Phill by wager. Round two included all seven set frameworks ON and the bounded Aizen-style mortality feedback loop; Umbra experienced real fear, conceded, and Phill immediately stopped/comforted her. They reconciled around trust and boundaries.
+- Umbra accepted **“Umby” for Phill only**.
+- Vex/Court business is separate from personal Phill/Umbra conduct. The security-consulting discussion ended without a signed contract/price/scope/legal instrument. Any future Court↔Vex business route begins through Eve/Commercial, then appropriate Operations/Security/Legal review.
 
-## Nevermore Partnership — Proposal Only
-- Proposed educational/distribution partnership: discounted Vex Publishing books for Nevermore resale; first access to new works; priority discussion window for future Vex Training Courses; recommendations rather than enforcement; quality/severance controls; tasteful Tiny Vex sign near entrance.
-- No formal deal exists. **Wyrmgod owns Nevermore outright, rules its domain, outranks Minaga, and is final institutional authority**; ordinary commercial delegation/signature mechanics remain unestablished.
-- Eve/Nevermore is currently drafting Vex Inc's proposal. Intended internal review includes Villy strategic review, Aeon legal/governance review, and board/conflict controls before presentation to Wyrmgod or an authorized delegate.
+## Phill ↔ Umbra — Current Relationship State
+- Mutual attraction is explicit. They kissed before/during the personal phase and completed a mutually acknowledged **first date** at an unnamed cake place recommended by Caleb.
+- The date ended very well. Umbra explicitly wants a **second date**, preferably less public; Phill agreed to contact her. No date is scheduled yet.
+- They are **not established partners/girlfriend-boyfriend**. Umbra does not want to define a serious relationship on the same day as the fights/business and wants to know Phill outside combat/business first.
+- Umbra knows Phill has multiple partners and does not want secrecy, to “steal” him, or to become an exception negotiated around existing relationships. If the connection becomes serious, she expects Phill to have the necessary conversations with his existing partners before crossing that line.
+- Partner-chat after the date: Mira, Art, Artemis and Eve have no current objection to a second date/continued exploration. Shared concerns are pace, separating intensity from compatibility, honest discussion before commitment, and strict separation of Court/Vex business from romance.
+- Umbra currently has **no divine Chosen**. After discussion of Phill's existing multiple-Blessing theory and Aeon's support for experimentation, Umbra agreed that if Phill proves the theory and later wants to revisit her vacant Chosen role, they can have a serious future conversation. **This is not an offer or acceptance.**
+
+## Caleb / Jake
+- Phill apologized directly to Caleb for the parts of the Court/cake encounter that made Caleb uncomfortable. Caleb said he was mostly overwhelmed rather than genuinely angry, specifically disliked being volunteered for the second-date cameo and being kept around while the affection escalated, and asked Phill not to treat his discomfort as entertainment. **Apology accepted.**
+- Phill and Jake remain explicitly brother-like/best-friend/chosen-family and non-romantic.
+- The planned Altmar Empire “bro-holiday” remains unscheduled; the previously established traveling party/conditions remain unchanged.
+
+## Earth / Haven
+- Phill made his first return to Earth since the Tutorial during this live cluster; do not invent a large nostalgia reaction.
+- Miranda has already encountered the Vex fox identity under the running prank premise that Vex is Jake's fox companion. Current scene returns Phill/Jake to Haven because Miranda wanted to meet Vex.
+- Real Arnold and prior Tiny Arnold remain distinct; no memories/identity are transferred between them.
 
 ## Other Open Threads
-- Combat-book revisions after Aeon review; Minaga-guide revisions after Morenaga review; Morenaga 10%/foreword thread.
-- Time-dilated rest area: design only, not built; Art leads with Aeon/Artemis/Jake support; voluntary-use/privacy/temporal-wage safeguards required.
-- System entity: conscious/individual entity discussion established; future choice conversation only if Phill can safely distinguish entity from constraints/function. No liberation plan.
-- Preserve CP010 open threads unless explicitly resolved: Academy/Duskleaf prank; Aeon residence; Jake retreat; unread Jake reports; next alchemy goal; Villy private conversation only if Villy initiates; router default; outstanding Jake slap; Tiny Vex IP transfer; equity registry updates; Finance & Audit Director; succession planning; Nevermore negotiations.
+- Finance & Audit Director remains vacant; succession planning remains incomplete.
+- R&D facility not built; Project One remains research/schematics only; Arnold's 8m is authorization, not expenditure.
+- Court security consulting: approved as a prospect only; no executed Vex↔Court contract.
+- Phill/Umbra second date: wanted, not scheduled. Serious relationship status remains intentionally undecided.
+- Potential future Umbra Chosen/Blessing discussion: conditional on Phill's experiments; no offer/acceptance.
+- Umbra knives: Phill owns them by wager; exact current physical location unresolved.
+- P-132/P-132b conflict-disclosure forms remain drafts pending any formal review/adoption.
+- Preserve previously open items unless explicitly resolved: combat-book revisions; Minaga-guide revisions; Morenaga 10%/foreword; time-dilated rest area design; System-entity future choice conversation; Academy/Duskleaf prank; Aeon residence; Jake retreat; unread Jake reports; next alchemy goal; Villy private conversation only if Villy initiates; outstanding Jake slap; Tiny Vex IP transfer; equity registry updates; succession planning; Nevermore negotiations; Altmar trip scheduling.
 
 ## Exact Resume Point
-Phill and Minaga are in the private Level-100 inn side room. Minaga agreed to meet the team. Phill privately asked Villy, **“Can our new Independent director visit?”** and awaits Villy's answer. Minaga does not yet know the intended destination is Villy's Divine Realm/beach house/pool.
+Phill and Jake have **arrived in Haven**. Phill is in **Vex fox form**. Their immediate intent is to meet Miranda, who still believes Vex is Jake's fox companion. No Miranda dialogue/action has occurred at this endpoint.
