@@ -1,14 +1,14 @@
 # Vex Inc — Corporate Dossier Index
 
-**BRANCH GUARD:** ALT persistent canon only. Do not use this folder to update MAIN.
+**BRANCH GUARD:** ASCENDANT persistent canon only. Do not use this folder to update ROOT.
 
-**Purpose:** fast-reference corporate record for Vex Inc as established in the ALT transcript and merged ALT canon. This folder consolidates the organization, charter, offices, responsibilities, signed role terms, compensation, policies, divisions, and unresolved corporate work without inventing unseen paperwork.
+**Purpose:** fast-reference corporate record for Vex Inc as established in the ASCENDANT transcript and merged ASCENDANT canon. This folder consolidates the organization, charter, offices, responsibilities, signed role terms, compensation, policies, divisions, and unresolved corporate work without inventing unseen paperwork.
 
 ## Authority and sourcing
 
-This folder is a **reference layer**, not a new canon-authority tier. If it conflicts with ALT domain authority, use the normal project priority: File 02/02b mechanics → Character Bible → Relationship Map → Timeline → Open/Resolved Threads → Retcons/Corrections → Rules/System Mechanics → Glossary → archival source.
+This folder is a **reference layer**, not a new canon-authority tier. If it conflicts with ASCENDANT domain authority, use the normal project priority: File 02/02b mechanics → Character Bible → Relationship Map → Timeline → Open/Resolved Threads → Retcons/Corrections → Rules/System Mechanics → Glossary → archival source.
 
-For Vex Inc-specific exact wording, the supplied clean transcript covering turns 0000–1184 is the principal archival source for the formation/interview/hiring arc. Current-state facts already merged by `ALT-SYNC-20261010-009` remain authoritative where later than a source scene.
+For Vex Inc-specific exact wording, the supplied clean transcript covering turns 0000–1184 is the principal archival source for the formation/interview/hiring arc. Current-state facts safely merged through `ALT-SYNC-20261011-011` remain authoritative where later than a source scene. The `ALT-` prefix is retained because it is the historical durable sync identifier from before the story-canon rename.
 
 **Important source limitation:** Phill created an approximately 360,530-page governance/documentation set in-story. The transcript establishes many document names, purposes, clauses, role terms, forms and some exact passages, but it does **not** display all 360,530 pages. Files here reproduce or summarize only text actually established. Unshown document bodies are recorded as `EXISTS — FULL VERBATIM BODY NOT CAPTURED` rather than fabricated.
 

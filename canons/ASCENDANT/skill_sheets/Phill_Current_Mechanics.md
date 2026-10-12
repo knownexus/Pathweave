@@ -1,6 +1,10 @@
-# Phill — Current Mechanics Fast Reference (ALT)
+# Phill — Current Mechanics Fast Reference (ASCENDANT)
+
+**BRANCH GUARD:** ASCENDANT persistent canon only. Never use this mirror to update ROOT.
 
 **Mirror only. `02_Phill_Stat_Sheet.md` wins on every exact mechanical value.**
+
+**Currentized through:** `ALT-CP-20261011-013 / ALT-SYNC-20261011-011` (legacy-prefix durable IDs retained after the ASCENDANT rename).
 
 ## Current high-value snapshot
 
@@ -24,7 +28,7 @@ Classification: **title only**. It did not create a new skill, Transcendence, le
 
 ## Recent mechanical continuity anchors
 
-- `[Stride Through Cause and Connection]` is current and is Phill's **ninth confirmed Transcendence** according to current File 02/current ALT canon.
+- `[Stride Through Cause and Connection]` is current and is Phill's **ninth confirmed Transcendence** according to current File 02/current ASCENDANT canon.
 - `[Instincts of the Unwritten Hunt]` remains current as the **eighth confirmed Transcendence**; do not accidentally replace/erase it when updating later evolution text.
 - Phill's 1,024-thread state is a demonstrated stable operating point. Do not silently reinterpret it as an infinite or absolute ceiling/floor beyond what File 02 says.
 - The transcript's extensive temporal/causal experiments are source evidence for how existing skills interact; they do not automatically create a new named System skill without a System notification/explicit canon entry.
