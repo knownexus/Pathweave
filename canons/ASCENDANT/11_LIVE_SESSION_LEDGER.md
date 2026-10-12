@@ -9,9 +9,9 @@
 ## Ledger Metadata
 - Branch ID: `ASCENDANT` (legacy ID: `ALT`)
 - Parent fork: ROOT (legacy `MAIN`) at `CP-20261002-004 / SYNC-20261002-003`
-- Last checkpoint ID: `ALT-CP-20261011-013`
-- Last successful safe-canon sync ID: `ALT-SYNC-20261011-011`
-- Next checkpoint sequence: `014`
+- Last checkpoint ID: `ALT-CP-20261012-014`
+- Last successful safe-canon sync ID: `ALT-SYNC-20261012-012`
+- Next checkpoint sequence: `015`
 - Pending ASCENDANT checkpoints: `0`
 - Pending coverage-repair items: `3`
 - Pending coverage repairs: `ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVERAGE-REPAIR-20261007-002`, `ALT-COVERAGE-REPAIR-20261011-005`
@@ -292,3 +292,21 @@ No ROOT story canon was changed.
 - Historical coverage repairs `ALT-COVERAGE-REPAIR-20261007-001` and `ALT-COVERAGE-REPAIR-20261007-002`.
 - New transcript provenance repair `ALT-COVERAGE-REPAIR-20261011-005`.
 - All pre-existing open story/business threads not explicitly resolved by CP013.
+
+
+---
+
+## ALT-CP-20261012-014 — exact 2026-10-12 source checkpoint
+**Status:** `MERGED`  
+**Source:** `transcript_archive/source_imports/2026-10-12/Comedic_Dialogue_Scene_Clean_Transcript.md` (byte-verified source receipt; 1,430 retained ordered message blocks).  
+**Boundary:** begins immediately after the prior Miranda/Vex prank-art endpoint and ends at Liora's answer to Scout's herb question at the Floor-26 overhang.
+
+### Safe merged facts
+- Post-Miranda prank aftermath, Palimpsest Arcana limits, eel-racing governance discussion, Academy standards, Founder compensation agreement, Sid's bounded internal prototype behavior, Eve-weave capacity/boundary, and the Floor-26 Scout/Liora sequence are merged only to the authority targets explicitly listed in ALT-SYNC-20261012-012 sections.
+- Explicitly established OOC facts included: Academy coursework/evidence standards; Palimpsest Arcana formation; the ~0.10% comfortable Nevermore-awareness bandwidth; Liora's name; Sid's post-upgrade connection travel and its external-product exclusion.
+- Proposals, jokes, unfinalized product ideas, unspecified equipment/creatures/infrastructure, and questions answered with uncertainty were deliberately retained as open or excluded rather than promoted to canon.
+
+## ALT-SYNC-20261012-012 — source-backed safe-canon merge
+**Status:** `MERGED`  
+**Authority targets verified:** `00_CURRENT_STATE.md`, `02_Phill_Stat_Sheet.md`, `03_Relationship_Map.md`, `04_Timeline.md`, `05_Open_Threads_and_Unfinished_Business.md`, `07_Rules_and_System_Mechanics.md`, `10_World_Glossary.md`, and required fast-reference mirrors.  
+**Open/partial handling:** no unsupported proposed affinity powers, product launches, hiring decisions, identity revelations, or unnamed-party details were merged.

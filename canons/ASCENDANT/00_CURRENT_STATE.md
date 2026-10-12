@@ -4,22 +4,20 @@
 
 ## Save Metadata
 - Branch ID: **ASCENDANT** (legacy pre-rename ID: `ALT`).
-- Last checkpoint ID: **ALT-CP-20261011-013**.
-- Last fully merged safe-canon sync ID: **ALT-SYNC-20261011-011**.
+- Last checkpoint ID: **ALT-CP-20261012-014**.
+- Last fully merged safe-canon sync ID: **ALT-SYNC-20261012-012**.
 - Pending ASCENDANT checkpoints: **0**.
 - Pending coverage-repair items: **3** (`ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVERAGE-REPAIR-20261007-002`, `ALT-COVERAGE-REPAIR-20261011-005`). The new 005 item is transcript-provenance-only for CP012→CP013; safe story canon is merged.
 - CP011→CP012 is source-verified by the repository-hosted literal `Villy Meets Minaga` transcript import; its cleaned payload preserves 1,180 ordered message blocks after removal of 591 consecutive duplicate blocks. Earlier historical coverage repairs remain separately pending.
 
 ## Exact Current Scene
-- Current location: **Miranda's place in Haven, Earth**.
-- Present: **Phill in Vex fox form, Jake, Miranda**.
-- Miranda has now met Vex at length. She still believes **Vex is a separate intelligent fox companion/friend associated with Jake**, not Phill.
-- Phill reinforced the concealment by using his established cognitive-thread/sensory-manipulation architecture to present a convincing human-Phill departure while Vex remained present; Jake passively received a ghost image of the presentation. Miranda accepted the departure as real. This is a demonstrated use of existing capabilities, not a new named skill.
-- Miranda has observed Vex understanding normal language, answering through gestures, displaying an apparent Shroud presentation of **`Vex — Fox — Level 119`**, using shadow movement, acrobatics and precise knife throwing, and behaving as a fully intelligent person. The displayed level/race line is a chosen presentation, **not Phill's actual mechanical level/race**.
-- Miranda and Vex have mutually treated each other as **friends**. Miranda knows Vex identifies Jake as family, has other close family, has a chosen home, and privately fears losing people he cares about; she attributes those disclosures to Vex, not Phill.
-- A light prank war is now active between Miranda and Vex under stated boundaries: no real harm, no dragging uninvolved people into it, and no breaking anything important; successful pranks permit retaliation.
-- Current prank props have not been reverted: Miranda's desk is bright pink with sparkles and a Jake portrait titled **`OUR GLORIOUS LEADER`**; matching fabric/banner repeats the image, with Jake depicted regally holding a scepter, Sylphie nesting in his hair, and wearing a deep-crimson fur-mantled cape.
-- Exact story endpoint: Miranda has just presented/admired the completed propaganda art while Jake objected; Jake's latest line was **`I hate both of you.`** Phill then issued OOC `[[sync]]`.
+- Current location: **Nevermore, Floor 26**, at a defensible shallow stone shelf beneath an overhang on the Wayfinder route.
+- Present in the immediate scene: **Phill in field-mouse form (“Scout”)**, the elven ranger **Liora**, her four-person C-grade adventuring party (frontliner, support, caster, and Liora), and three rescued adventurers, including an injured vanguard. Names for the unnamed party members are not established.
+- Phill is observing/assisting through the small mouse form while Eve remains connected through the consensual weave; this is not an identity reveal to the Floor-26 party.
+- Liora has adopted the name **Scout** for the mouse. She knows Scout is unusually intelligent and has learned the full Morse alphabet from him; she can read and answer simple tapped messages. She has not learned Phill's identity or wider capabilities.
+- The party has accepted Scout as a helpful, strange companion. Liora is protective, affectionate, and independently curious rather than credulous; she retains agency and her own boundaries.
+- The group found and used an old inactive System-linked Wayfinder Node to choose a safer route, defeated a hostile Rootmaw Burrower, and rescued the separated members of another party. The injured are stable enough to move slowly after treatment with Stitchleaf, Coolroot, and Silvermoss.
+- Exact story endpoint: Liora has just learned Scout's question-mark convention and confirmed that the herbs are helping. The party is resting before moving on together.
 
 ## Phill — Current Mechanical State
 - Race/Class/Profession/native attributes remain File 02. Confirmed Transcendences remain **9**. Stable demonstrated cognition remains **1,024 concurrent threads**.
@@ -90,6 +88,13 @@
 - Phill made his first return to Earth since the Tutorial during this live cluster; do not invent a large nostalgia reaction.
 - Miranda has now spent substantial time with Vex under the prank premise that Vex is a separate intelligent fox companion/friend associated with Jake. She does **not** know Vex is Phill. Phill also presented a convincing human-Phill departure while Vex remained present, reinforcing the false model. Miranda now regards Vex as a friend and active prank-war counterpart.
 - Real Arnold and prior Tiny Arnold remain distinct; no memories/identity are transferred between them.
+
+## 2026-10-12 source-derived current additions
+- **Palimpsest Arcana:** Phill's newly established personal Arcane-affinity formation is based on learned, abstracted mana-structure patterns rather than copied affinity authority. Its first supported principle is limited asynchronous internal progression within Phill's own continuous mana structures. It does not grant Time affinity, temporal authority, copied Bloodlines, Records, System permissions, or a general affinity-copy power.
+- **Eve/Nevermore weave:** current comfortable shared-awareness bandwidth is approximately **0.10%** of Nevermore's total concurrent awareness. This measures information bandwidth, not a fractional relationship with Eve. Phill can assist with bounded sorting/holding of what Eve voluntarily shares; Eve retains all choices and may stop or adjust the weave.
+- **Vex snake prototype:** Sid is a small polymer memo/task construct with a bounded connection-routed delivery architecture. He is now under Jake's Operations & Risk oversight. Public/external models must not receive Phill's connection-travel capability.
+- **Founder compensation:** the agreed package is 250,000 Credits/year personal compensation plus a separate 250,000-Credit annual company-purpose discretionary budget, accounted normally and reverting to Vex Inc at year end. Governance formalization remains required.
+- **Academy / commercial work:** the Order Academy standards are established; Vex educational-snake and consumer-plush concepts remain planned product work, not released products. Eve is working on the Nevermore educational/distribution partnership proposal.
 
 ## Other Open Threads
 - Finance & Audit Director remains vacant; succession planning remains incomplete.

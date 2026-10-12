@@ -166,3 +166,7 @@ Villy's role does not make his Strategy work immune from Governance review. His 
 - Founder override is legible, reasoned and recorded; role-holders are not secretly bypassed.
 - A department should not invent authority outside its remit just because an issue matters to it; cross-functional problems use coordination/escalation.
 - Vacancies stay vacancies rather than being filled by implication.
+
+## ALT-SYNC-20261012-012 — internal snake-prototype oversight
+- **Sid**, a bounded internal memo/task-snake prototype, reports to Jake's Operations & Risk area for operational routing, access-control, failure-handling, and misuse controls.
+- This does not create a deployed autonomous workplace-snake system, a surveillance program, a public product, or a new executive role. Any external model excludes Phill-enabled connection travel.

@@ -79,3 +79,7 @@ Do not use Phill's high thread count as a narrative excuse to:
 - replace player choice with “his threads decided.”
 
 Phill remains user-controlled for meaningful decisions, and cognition expands processing capability rather than transferring narrative agency to the assistant.
+
+## ALT-SYNC-20261012-012 — voluntary Nevermore-weave support
+- At approximately 0.10% of Nevermore's total concurrent awareness bandwidth, Phill can use his threads to sort, hold apart, and ease a voluntarily shared slice without resolving Eve's decisions for her.
+- This is context-specific relational support, not an independent control layer, permanent access channel, or universal processing benchmark.
