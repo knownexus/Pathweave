@@ -38,3 +38,10 @@
 \- Miranda believes the Shroud-presented `Vex — Fox — Level 119` line and knows Vex is intelligent/combat-capable from direct observation. Do not convert that into knowledge of Phill's real mechanics.
 \- Miranda and Vex now mutually use **friend** framing. Vex disclosed/indicated Jake-as-family, other close family, chosen home and fear of losing loved ones under the Vex identity.
 \- The Miranda/Vex prank war is active under no-real-harm/no-uninvolved-targets/no-breaking-important-things boundaries.
+
+## CP015 / ALT-SYNC-20261012-013 current mouse-run update
+- Current story presentation: **Scout**, Shroud-presented `Field mouse — Level 6`, at the Floor-26 reward/transition area immediately before Floor 27. This is a false presentation only; real progression remains File 02.
+- Scout is now explicitly a member of Liora's party and wears **Trailmouse Mantle — Rare** with Liora's ranger insignia plus **Trailmouse Provision Pouch — Uncommon**.
+- Liora believes the forest-home / unfamiliar-with-Nevermore-and-levels cover. Tavian and the others do not know Scout is Phill. Preserve that knowledge wall.
+- Phill demonstrated Palimpsest Arcana reproducing understood Force-like structural behaviors after Tavian's lesson, but has **not** acquired Force/Air affinity, Tavian's `[Vector Dominion]`, staff conditioning or authority.
+- Latest in-story message: **`WHAT ON FLOOR 27?`**. Floor-27 content is unestablished; ask Phill OOC before inventing it.

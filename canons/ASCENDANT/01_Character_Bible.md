@@ -1254,3 +1254,24 @@ Vex Inc is now System-recognized and active. Current roles: Phill Founder Direct
 \*\*Current Phill boundary:\*\* after the Court/cake sequence Phill apologized specifically for the parts that made Caleb uncomfortable. Caleb said he had mostly been overwhelmed rather than genuinely angry, but disliked being volunteered for the second-date cameo and being kept around while Phill/Umbra's affection escalated. He asked Phill not to treat his discomfort as entertainment. Phill accepted that and Caleb accepted the apology.
 
 \*\*Knowledge safeguard:\*\* Caleb does **not** know the later private banana-contract joke merely from being Caleb. An assistant line implying that knowledge was corrected immediately and is not canon.
+
+## ASCENDANT Current Character Update — ALT-SYNC-20261012-013
+
+### Liora — Floor-26/27 party context
+- **Elf ranger, Level 224.** Competent, perceptive, practical and increasingly affectionate toward the field mouse she knows as **Scout**, while remaining protective rather than infantilizing.
+- She learned Scout's tapped Morse alphabet plus numbers and `?` well enough to handle ordinary short exchanges and takes his warnings/route judgments seriously because they have repeatedly been useful.
+- Liora believes Scout's cover story that the forest is his home and that he did not know Nevermore or levels. She does **not** know Scout is Phill and must not infer hidden identity/capabilities without in-story evidence.
+- Their current bond is close **non-romantic companionship**: Scout said he likes Liora and wants to stay; Liora reciprocated and told him to stay. She has said `He's with me.` Mutual protection is explicit; Liora's durable correction is **helpful does not mean expendable**.
+- Liora explicitly accepted Scout into her party at the Floor-26 reward area. Scout chose her ranger insignia for his Trailmouse Mantle.
+- Bow specifics beyond Liora being an archer/ranger remain private/unestablished. Phill's standing etiquette against intrusive analysis of another archer's bow/technique remains applicable.
+
+### Tavian — Floor-26/27 party context
+- **Male caster, Level 221.** Primary affinity **Force**, secondary affinity **Air**. Exact race, wider spell list, personal history, staff name/rarity/materials and other biography remain unestablished.
+- Tavian is competent, technically serious, dryly funny and teachable. Scout refined an already capable mage; he did not expose Tavian as incompetent.
+- His C-grade staff is an important focus but not a crutch or spell-storage device. He can cast without it and deliberately practices doing so. `Stick Man` mildly annoys him but is friendly banter.
+- Tavian accepted Scout as a teacher/friend and internalized **always ask why**. His favorite `[Vector Cage]` evolved to `[Vector Dominion] — Rare` after he reformulated it around only the vector relationships actually needed.
+- Tavian knows only what Scout has shown/tapped in-story and does not know Scout is Phill.
+
+### Liora's original party
+- Liora 224 / frontliner 227 / Tavian 221 / support 218 entered Nevermore together at Floor 1 and have climbed continuously as a normal four-person progression party. Their goal is to push as deep as reasonably possible, gain levels/rewards/Records and improve as a team. No special Floor-26 faction mission is established.
+- Frontliner/support names, races, exact classes/skills and personal histories remain unestablished.

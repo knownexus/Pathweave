@@ -466,3 +466,21 @@
 **Liora** — An elven ranger in a normal C-grade Nevermore Floor-26 adventuring party. She knows the field mouse “Scout” is unusually intelligent and can read his taught Morse, but does not know he is Phill.
 
 **Wayfinder Node** — Old, inactive System-linked Floor-26 route infrastructure with a genuine interaction point; it offered a safer route to a defensible rest shelf. Its exact original function remains unestablished.
+
+## ASCENDANT Glossary Additions — ALT-SYNC-20261012-013
+
+**Liora** — Elf ranger, Level 224, member of a four-person ordinary Nevermore progression party that entered together at Floor 1. On Floor 26 she befriended the field mouse `Scout`, learned his tapped Morse and explicitly accepted him into the party. She believes Scout's cover story and does not know he is Phill.
+
+**Tavian** — Male caster, Level 221, in Liora's party. Primary affinity Force, secondary Air. Competent and technically minded; uses a conditioned C-grade focus staff. Scout nicknamed him `Stick Man`. His favorite `[Vector Cage]` evolved on Floor 26 to `[Vector Dominion] — Rare` after a first-principles lesson.
+
+**[Vector Dominion] — Rare** — Tavian's evolved Force spell/skill, descended from `[Vector Cage]`. Establishes only movement/vector relationships actually needed; single-vector use is cheaper/faster and multi-vector control is modular. Does not confer new affinities/authority.
+
+**Stonehide Ridgebeast** — Territorial C-grade four-legged creature with high toughness/endurance and charge potential. The identified Floor-26 individual was Level 231. Defensive/territorial rather than actively predatory; exact level is not species-universal.
+
+**Bristletail Forager** — C-grade cautious opportunistic omnivore/scavenger. The identified Floor-26 individual was Level 206. Curious around camp food and generally nonaggressive unless cornered; exact level is not species-universal.
+
+**Rootmaw Burrower** — Aggressive heavy C-grade burrowing predator. The identified example was Level 234. Strong in loose-earth mobility with high toughness/endurance; hard-packed/rocky ground reduces its subterranean advantage. Exact level is not species-universal.
+
+**Trailmouse Mantle — Rare** — Tiny self-sizing weather-resistant cloak with hood, mild environmental protection, subtle anti-fall anchoring/grip, a tiny inner pocket and an owner-chosen emblem. Scout chose Liora's ranger insignia. No meaningful C-grade combat amplification established.
+
+**Trailmouse Provision Pouch — Uncommon** — Mouse-sized self-sizing travel pouch worn beneath Scout's mantle. Keeps a small quantity of ordinary food/gathered material dry/fresh and provides mild anchoring against accidental loss. No meaningful combat amplification established.

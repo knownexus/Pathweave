@@ -10,11 +10,11 @@
 - Branch ID: `ASCENDANT` (legacy ID: `ALT`)
 - Parent fork: ROOT (legacy `MAIN`) at `CP-20261002-004 / SYNC-20261002-003`
 - Last checkpoint ID: `ALT-CP-20261012-015`
-- Last successful safe-canon sync ID: `ALT-SYNC-20261012-012`
+- Last successful safe-canon sync ID: `ALT-SYNC-20261012-013`
 - Next checkpoint sequence: `016`
-- Pending ASCENDANT checkpoints: `1` (`ALT-CP-20261012-015`)
-- Pending coverage-repair items: `4`
-- Pending coverage repairs: `ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVERAGE-REPAIR-20261007-002`, `ALT-COVERAGE-REPAIR-20261011-005`, `ALT-COVERAGE-REPAIR-20261012-006`
+- Pending ASCENDANT checkpoints: `0`
+- Pending coverage-repair items: `3`
+- Pending coverage repairs: `ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVERAGE-REPAIR-20261007-002`, `ALT-COVERAGE-REPAIR-20261011-005`
 
 ## Prior durable boundary
 - `ALT-CP-20261012-014` — MERGED under `ALT-SYNC-20261012-012`.
@@ -25,7 +25,7 @@
 
 ## ALT-CP-20261012-015 — Floor-26 completion, Scout party membership, Tavian magic lesson, and rewards
 **Date/session label:** 2026-10-12 — current live ASCENDANT session  
-**Status:** `PENDING`  
+**Status:** `MERGED`  
 **Previous checkpoint:** `ALT-CP-20261012-014` (MERGED via `ALT-SYNC-20261012-012`)  
 **Starting story point:** Nevermore Floor 26, defensible overhang — Liora had just learned Scout's question-mark tap and confirmed the gathered herbs were helping the injured adventurers.  
 **Ending story point:** Floor-26 completion/reward transition area — Floor 26 is complete, reward chests have been opened, Scout has been explicitly accepted into Liora's party, and Scout's latest in-story question is `WHAT ON FLOOR 27?`. No Floor-27 answer/content has yet been established.
@@ -109,7 +109,31 @@
 - `Trailmouse Mantle`/`Provision Pouch` have only the shown effects; do not infer hidden scaling or major C-grade combat bonuses.
 
 ## ALT-COVERAGE-REPAIR-20261012-006 — CP014→CP015 literal transcript provenance
-**Status:** `PENDING`  
+**Status:** `RESOLVED`  
 **Scope:** transcript/source provenance only.  
 **Gap:** the current runtime can conservatively checkpoint the supported story facts above but does not expose the complete CP014→CP015 conversation as a byte-verifiable exportable source. The active transcript spool therefore receives a GAP/receipt rather than reconstructed message bodies.  
 **Repair condition:** if Phill later supplies an exact export containing this span, import and order-verify it, supersede the GAP receipt, and mark this item resolved without altering already-supported story canon merely because provenance is repaired.
+
+### Resolution — ALT-COVERAGE-REPAIR-20261012-006
+`RESOLVED` during `ALT-SYNC-20261012-013`.
+- Repository source import `Comedic_Dialogue_Scene_2026-10-12T21-13-52-429Z_deduplicated_PART1.md` through `PART8.md` preserves the ordered continuation from the CP014 neighborhood through Liora's explicit `You're in the party.` acceptance, with source receipt `README_COMEDIC_DIALOGUE_SCENE_221352_TRANSCRIPT_SOURCE.md` (232 cleaned messages; SHA-256 recorded there).
+- The still-visible exact live-chat tail after Part 8 is preserved in `12_LIVE_RAW_TRANSCRIPT_PART3.md`: Phill wiggles/`YAY`, Tavian welcomes him, Phill asks `WHAT ON FLOOR 27?`, then issues `[[sync]]` before any Floor-27 answer.
+- This repair is provenance-only and does not create a second occurrence of any story event.
+
+## ALT-SYNC-20261012-013 — CP015 safe-canon merge
+**Checkpoint range:** `ALT-CP-20261012-015`  
+**Status:** `COMPLETE — SAFE CANON MERGED / CP015 SOURCE COVERAGE RESOLVED`
+
+### Applied
+- Current state remains at the Floor-26 reward/transition endpoint with Scout's latest question `WHAT ON FLOOR 27?`; Floor 27 remains deliberately unestablished.
+- File 02 currentized without changing Phill's real 346/349/343 progression: fake `Field mouse — Level 6`, bounded Palimpsest Force-like structural demonstrations and mouse equipment recorded.
+- Character Bible and Relationship Map currentized for Liora/Scout, Tavian/Scout and the Eve reaffirmation while preserving knowledge walls and non-romantic Scout/Liora framing.
+- Timeline and Open Threads advanced through Floor-26 completion/rewards and the unresolved Floor-27 question.
+- Rules/System Mechanics currentized with the established general mana theory, Tavian focus model and `[Vector Cage]` → `[Vector Dominion] — Rare` evolution.
+- World Glossary currentized for Liora, Tavian, Vector Dominion, Floor-26 creatures and mouse equipment.
+- Phill current mirror updated; dedicated current Liora and Tavian sheets created and indexed.
+- CP015 transcript provenance resolved using the repository-hosted 22:13:52 continuation source plus the exact visible live-chat tail.
+
+### Still pending
+- Historical/source-provenance repairs `ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVERAGE-REPAIR-20261007-002`, and `ALT-COVERAGE-REPAIR-20261011-005`.
+- All unrelated pre-existing open story/business threads not explicitly resolved by CP015.
