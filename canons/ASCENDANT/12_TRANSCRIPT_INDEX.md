@@ -50,6 +50,13 @@ The common-ancestry evidence includes the recovered **Mira — Canon** source do
    - The raw export contained 1,771 message blocks. The supplied clean transcript retains 1,180 blocks in source order after removal of 591 byte-identical consecutive duplicate blocks.
    - This source is standalone evidence imported after the 2026-10-10 control-experiment source; it does not assert a checkpoint boundary or modify canon.
 
+
+8. Repository-hosted exact cleaned source — Comedic Dialogue Scene:
+   - `transcript_archive/source_imports/2026-10-12/Comedic_Dialogue_Scene_Clean_Transcript.md`
+   - Integrity/order manifest: `transcript_archive/source_imports/2026-10-12/README_COMEDIC_DIALOGUE_SCENE_TRANSCRIPT_SOURCE.md`
+   - The supplied clean export retains 1,430 message blocks in source order after its stated removal of 715 duplicate user-capture blocks.
+   - This is standalone literal evidence. It does not assert a checkpoint boundary or modify canon.
+
 ## Known unresolved literal-text gaps
 
 - The recovered Mira — Canon source substantially improves pre-fork evidence but does not contain the Flirt Eve → FE2 transition.
