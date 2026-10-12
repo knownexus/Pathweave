@@ -145,3 +145,8 @@ Where an ownership interest lacks a reliable public/external market price, the c
 ## Ownership/authority separation
 
 An equity percentage is property/economic alignment according to its grant terms. It does not silently create additional executive authority, directorial authority or departmental permissions. Conversely, loss of a role does not automatically confiscate vested ownership unless an express valid transaction/repurchase term applies.
+
+## ALT-SYNC-20261012-012 — Founder Director compensation (agreed, governance documentation pending)
+- Phill's personal Founder Director compensation: **250,000 Credits/year**.
+- Separate Founder Director discretionary budget: **250,000 Credits/year** of company funds, for legitimate company purposes only, with normal accounting. It is not salary, personal property, equity, or an entitlement to rollover; unused funds return to general Vex Inc funds at financial year end.
+- The arrangement is agreed in conversation but still requires the appropriate governance documentation/process; do not infer that Phill unilaterally approved his own compensation.
