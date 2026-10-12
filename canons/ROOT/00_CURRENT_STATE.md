@@ -1,4 +1,6 @@
 \# 00\_CURRENT\_STATE  
+
+\*\*BRANCH GUARD:\*\* ROOT persistent canon only. Never use this file to update ASCENDANT.
 \*\*Purpose:\*\* fast save-game state for starting or resuming roleplay. Historical detail belongs in long-term canon files.
 
 \#\# Save Metadata  
