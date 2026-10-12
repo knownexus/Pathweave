@@ -1,12 +1,14 @@
 #!/usr/bin/env python3
 """Read-only structural validator for the Pathweave canon repository.
 
-Checks machine-routing, resumability and fast-reference invariants. Known migration
-remainders are warnings until their dedicated cleanup phase lands.
+Checks machine routing, resumability, branch isolation, currentization metadata,
+automation safety, fast-reference invariants, and indexed transcript-source
+integrity. Structural/canon-routing regressions are errors.
 """
 
 from __future__ import annotations
 
+import hashlib
 import re
 import sys
 from pathlib import Path
@@ -145,11 +147,8 @@ for canon, data in branches.items():
     state_text = read(f"{canon_path}/00_CURRENT_STATE.md")
     ledger_text = read(f"{canon_path}/11_LIVE_SESSION_LEDGER.md")
     expected_guard = f"{canon} persistent canon only"
-    if expected_guard not in state_text[:600]:
-        if canon == "ROOT":
-            warn(f"{canon_path}/00_CURRENT_STATE.md lacks an explicit ROOT branch guard; Phase-1B normalization still required")
-        else:
-            error(f"{canon_path}/00_CURRENT_STATE.md lacks current {canon} branch guard")
+    if expected_guard not in state_text[:700]:
+        error(f"{canon_path}/00_CURRENT_STATE.md lacks current {canon} branch guard")
     if expected_guard not in ledger_text[:900]:
         error(f"{canon_path}/11_LIVE_SESSION_LEDGER.md lacks current {canon} branch guard")
 
@@ -196,17 +195,87 @@ for path, text in {
         if forbidden in text:
             error(f"{path} reintroduces obsolete live routing token {forbidden!r}")
 
+# Automation safety ----------------------------------------------------------
+active_workflows = sorted(p.name for p in (ROOT / ".github/workflows").glob("*.yml"))
+if active_workflows != ["validate_pathweave.yml"]:
+    error(f"active workflow surface must be validator-only; found {active_workflows}")
+
+active_scripts = sorted(p.name for p in (ROOT / ".github/scripts").glob("*.py"))
+if active_scripts != ["validate_pathweave.py"]:
+    error(f"active GitHub script surface must be validator-only; found {active_scripts}")
+
+active_triggers = sorted(p.name for p in (ROOT / ".github").glob("*trigger*.txt"))
+if active_triggers:
+    error(f"legacy active trigger files must remain retired; found {active_triggers}")
+
 for forbidden_path in (
     ".github/scripts/phase0_runtime_normalization.py",
     ".github/scripts/phase0_kick.py",
     ".github/workflows/phase0_runtime_normalization.yml",
     ".github/phase0_runtime_normalization_trigger.txt",
+    ".github/maintenance/phase1b_normalize.py",
+    ".github/maintenance/phase1b-trigger.txt",
+    ".github/workflows/phase1b_authority_normalization.yml",
+    ".github/maintenance/phase3_retire_oneoff.py",
 ):
     if (ROOT / forbidden_path).exists():
-        error(f"temporary Phase-0 runner leaked into live tree: {forbidden_path}")
+        error(f"temporary maintenance runner leaked into live tree: {forbidden_path}")
 
-# ASCENDANT fast-reference invariants ---------------------------------------
+archive_root = ROOT / ".github/archive/one_off_maintenance/2026-10-11"
+require_dir(".github/archive/one_off_maintenance/2026-10-11")
+require_file(".github/archive/one_off_maintenance/2026-10-11/README.md")
+retired_workflows = [
+    "ascendant_checkpoint_cp013.yml",
+    "ascendant_sync_20261011.yml",
+    "ascendant_sync_20261011_v2.yml",
+    "ascendant_sync_cp013.yml",
+    "ascendant_sync_cp013_v2.yml",
+]
+retired_scripts = [
+    "ascendant_checkpoint_cp013.py",
+    "ascendant_sync_20261011.py",
+    "ascendant_sync_20261011_v2.py",
+    "ascendant_sync_cp013.py",
+    "ascendant_sync_cp013_v2.py",
+]
+retired_triggers = [
+    "checkpoint_trigger_cp013.txt",
+    "sync_trigger_20261011.txt",
+    "sync_trigger_20261011_v2.txt",
+    "sync_trigger_cp013.txt",
+    "sync_trigger_cp013_v2.txt",
+]
+for name in retired_workflows:
+    require_file(f".github/archive/one_off_maintenance/2026-10-11/workflows/{name}")
+for name in retired_scripts:
+    require_file(f".github/archive/one_off_maintenance/2026-10-11/scripts/{name}")
+for name in retired_triggers:
+    require_file(f".github/archive/one_off_maintenance/2026-10-11/triggers/{name}")
+
+# ASCENDANT authority/currentization invariants ------------------------------
 if "ASCENDANT" in branches:
+    asc_state = read("canons/ASCENDANT/00_CURRENT_STATE.md")
+    _, asc_sync = extract_state_ids(asc_state, "ASCENDANT")
+
+    authority_files = [
+        "01_Character_Bible.md", "02_Phill_Stat_Sheet.md", "02b_Mira_Stat_Sheet.md",
+        "03_Relationship_Map.md", "04_Timeline.md", "05_Open_Threads_and_Unfinished_Business.md",
+        "06_Resolved_Threads.md", "07_Rules_and_System_Mechanics.md", "08_Retcons_and_Corrections.md",
+        "09_Open_Questions.md", "10_World_Glossary.md",
+    ]
+    for filename in authority_files:
+        path = f"canons/ASCENDANT/{filename}"
+        text = read(path)
+        head = text[:800]
+        if "ASCENDANT persistent canon only" not in head:
+            error(f"{path} lacks current ASCENDANT branch guard")
+        if "ALT persistent canon only" in head or "update MAIN" in head:
+            error(f"{path} reintroduced legacy ALT/MAIN branch-guard wording")
+        if filename in {"02_Phill_Stat_Sheet.md", "02b_Mira_Stat_Sheet.md"} and asc_sync:
+            if asc_sync not in text[:5000]:
+                error(f"{path} top currentization metadata does not mention latest safe sync {asc_sync}")
+
+    # Fast-reference routing/index invariants from Phase-1A/Phase-3.
     skill_index = read("canons/ASCENDANT/skill_sheets/00_SKILL_SHEETS_INDEX.md")
     char_index = read("canons/ASCENDANT/character_sheets/00_Character_Sheets_INDEX.md")
     vex_index = read("canons/ASCENDANT/vex_inc/00_VEX_INC_INDEX.md")
@@ -223,36 +292,58 @@ if "ASCENDANT" in branches:
     if "BRANCH GUARD:** ASCENDANT persistent canon only" not in vex_index[:400]:
         error("ASCENDANT Vex Inc index lacks ASCENDANT branch guard")
 
-    # Known migration remainder: warnings until large files are normalized losslessly.
-    authority_files = [
-        "01_Character_Bible.md", "02_Phill_Stat_Sheet.md", "02b_Mira_Stat_Sheet.md",
-        "03_Relationship_Map.md", "04_Timeline.md", "05_Open_Threads_and_Unfinished_Business.md",
-        "06_Resolved_Threads.md", "07_Rules_and_System_Mechanics.md", "08_Retcons_and_Corrections.md",
-        "09_Open_Questions.md", "10_World_Glossary.md",
+    mirror_dirs = [
+        ROOT / "canons/ASCENDANT/character_sheets",
+        ROOT / "canons/ASCENDANT/skill_sheets",
+        ROOT / "canons/ASCENDANT/vex_inc",
+        ROOT / "canons/ASCENDANT/reference",
     ]
-    asc_state = read("canons/ASCENDANT/00_CURRENT_STATE.md")
-    _, asc_sync = extract_state_ids(asc_state, "ASCENDANT")
-    for filename in authority_files:
-        path = f"canons/ASCENDANT/{filename}"
-        text = read(path)
-        if "ALT persistent canon only" in text[:700] or "update MAIN" in text[:700]:
-            warn(f"legacy branch-label guard remains in {path}; Phase-1B normalization still required")
-        if filename in {"02_Phill_Stat_Sheet.md", "02b_Mira_Stat_Sheet.md"} and asc_sync:
-            if asc_sync not in text[:5000]:
-                warn(f"{path} top currentization metadata does not mention latest safe sync {asc_sync}")
+    for directory in mirror_dirs:
+        for md in directory.rglob("*.md"):
+            text = md.read_text(encoding="utf-8")
+            head = text[:1200]
+            if "BRANCH GUARD" not in head:
+                continue
+            relative = md.relative_to(ROOT).as_posix()
+            if "ALT persistent canon only" in head or "ALT only" in head or "update MAIN" in head:
+                error(f"{relative} reintroduced legacy ALT/MAIN branch-guard wording")
+            if "ASCENDANT persistent canon only" not in head:
+                error(f"{relative} has a branch guard that does not identify current ASCENDANT canon")
 
-# Source-import completeness -------------------------------------------------
-# Provenance health is a warning, not a blocker for unrelated maintenance.
-import_dir = ROOT / "canons/ASCENDANT/transcript_archive/source_imports/2026-10-12"
-manifest = import_dir / "README_COMEDIC_DIALOGUE_TRANSCRIPT_SOURCE.md"
-if manifest.is_file():
-    manifest_text = manifest.read_text(encoding="utf-8")
-    expected_match = re.search(r"preserved as\s+(\d+)\s+ordered XZ\+Base64 payload parts", manifest_text)
-    if expected_match:
-        expected = int(expected_match.group(1))
-        actual = len(list(import_dir.glob("Comedic_Dialogue_Scene_2026-10-12_deduplicated.md.xz.b64.part*")))
-        if actual != expected:
-            warn(f"2026-10-12 ASCENDANT transcript source import is incomplete: {actual}/{expected} payload parts present")
+# Indexed transcript-source integrity ---------------------------------------
+# The 2026-10-12 Comedic Dialogue source is now stored as one exact clean file.
+transcript_index = read("canons/ASCENDANT/12_TRANSCRIPT_INDEX.md")
+source_dir = ROOT / "canons/ASCENDANT/transcript_archive/source_imports/2026-10-12"
+clean_rel = "canons/ASCENDANT/transcript_archive/source_imports/2026-10-12/Comedic_Dialogue_Scene_Clean_Transcript.md"
+manifest_rel = "canons/ASCENDANT/transcript_archive/source_imports/2026-10-12/README_COMEDIC_DIALOGUE_SCENE_TRANSCRIPT_SOURCE.md"
+clean_path = require_file(clean_rel)
+manifest_text = read(manifest_rel)
+
+if "Comedic_Dialogue_Scene_Clean_Transcript.md" not in transcript_index:
+    error("ASCENDANT transcript index does not route to the complete 2026-10-12 Comedic Dialogue source")
+if "README_COMEDIC_DIALOGUE_SCENE_TRANSCRIPT_SOURCE.md" not in transcript_index:
+    error("ASCENDANT transcript index does not route to the 2026-10-12 Comedic Dialogue integrity manifest")
+if "Storage:** one file; no split was necessary." not in manifest_text:
+    error("2026-10-12 Comedic Dialogue manifest no longer identifies the one-file complete source")
+
+sha_match = re.search(
+    r"Comedic_Dialogue_Scene_Clean_Transcript\.md.*?`([0-9a-f]{64})`",
+    manifest_text,
+    flags=re.DOTALL,
+)
+if not sha_match:
+    error("could not parse SHA-256 for complete 2026-10-12 Comedic Dialogue source")
+elif clean_path.is_file():
+    actual_sha = hashlib.sha256(clean_path.read_bytes()).hexdigest()
+    if actual_sha != sha_match.group(1):
+        error(
+            "2026-10-12 Comedic Dialogue clean transcript SHA-256 mismatch: "
+            f"expected {sha_match.group(1)}, got {actual_sha}"
+        )
+
+# A legacy split-package attempt may remain as historical intermediate evidence.
+# It is not treated as an incomplete live source once the exact one-file source
+# above is present, indexed, and integrity-verified.
 
 print(f"Pathweave validation complete: {len(ERRORS)} error(s), {len(WARNINGS)} warning(s).")
 if ERRORS:
