@@ -1,4 +1,4 @@
-\*\*BRANCH GUARD: ALT persistent canon only. Never use this sheet to update MAIN.\*\*
+\*\*BRANCH GUARD: ASCENDANT persistent canon only. Never use this sheet to update ROOT.\*\*
 
 \# Aeon Clok Character Sheet.md — Dedicated Character Sheet
 

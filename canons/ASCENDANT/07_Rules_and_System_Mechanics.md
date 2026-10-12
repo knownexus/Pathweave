@@ -1,4 +1,4 @@
-\*\*BRANCH GUARD: ALT persistent canon only. Never use this file to update MAIN.\*\*  
+\*\*BRANCH GUARD: ASCENDANT persistent canon only. Never use this file to update ROOT.\*\*
 \#\# ALT narrative-camera controls — \`/pov\`
 
 \*\*Status:\*\* persistent ALT operating rule, incorporated from the order-verified ALT source export. These controls are session-local presentation controls only; they do not change story canon, time, location, branch selection, character knowledge, relationships, mechanics, or player agency.
