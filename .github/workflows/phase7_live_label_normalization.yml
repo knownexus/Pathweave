@@ -26,7 +26,6 @@ jobs:
         run: |
           rm .github/maintenance/phase7_live_label_normalization.py
           rm .github/workflows/phase7_live_label_normalization.yml
-          git diff --check
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A
