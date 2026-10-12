@@ -4,20 +4,21 @@
 
 ## Save Metadata
 - Branch ID: **ASCENDANT** (legacy pre-rename ID: `ALT`).
-- Last checkpoint ID: **ALT-CP-20261012-014**.
+- Last checkpoint ID: **ALT-CP-20261012-015**.
 - Last fully merged safe-canon sync ID: **ALT-SYNC-20261012-012**.
-- Pending ASCENDANT checkpoints: **0**.
-- Pending coverage-repair items: **3** (`ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVERAGE-REPAIR-20261007-002`, `ALT-COVERAGE-REPAIR-20261011-005`). The new 005 item is transcript-provenance-only for CP012→CP013; safe story canon is merged.
+- Pending ASCENDANT checkpoints: **1** (`ALT-CP-20261012-015`).
+- Pending coverage-repair items: **4** (`ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVERAGE-REPAIR-20261007-002`, `ALT-COVERAGE-REPAIR-20261011-005`, `ALT-COVERAGE-REPAIR-20261012-006`). The 005 and 006 items are transcript-provenance-only; safe story canon may merge independently when supported.
 - CP011→CP012 is source-verified by the repository-hosted literal `Villy Meets Minaga` transcript import; its cleaned payload preserves 1,180 ordered message blocks after removal of 591 consecutive duplicate blocks. Earlier historical coverage repairs remain separately pending.
 
 ## Exact Current Scene
-- Current location: **Nevermore, Floor 26**, at a defensible shallow stone shelf beneath an overhang on the Wayfinder route.
-- Present in the immediate scene: **Phill in field-mouse form (“Scout”)**, the elven ranger **Liora**, her four-person C-grade adventuring party (frontliner, support, caster, and Liora), and three rescued adventurers, including an injured vanguard. Names for the unnamed party members are not established.
-- Phill is observing/assisting through the small mouse form while Eve remains connected through the consensual weave; this is not an identity reveal to the Floor-26 party.
-- Liora has adopted the name **Scout** for the mouse. She knows Scout is unusually intelligent and has learned the full Morse alphabet from him; she can read and answer simple tapped messages. She has not learned Phill's identity or wider capabilities.
-- The party has accepted Scout as a helpful, strange companion. Liora is protective, affectionate, and independently curious rather than credulous; she retains agency and her own boundaries.
-- The group found and used an old inactive System-linked Wayfinder Node to choose a safer route, defeated a hostile Rootmaw Burrower, and rescued the separated members of another party. The injured are stable enough to move slowly after treatment with Stitchleaf, Coolroot, and Silvermoss.
-- Exact story endpoint: Liora has just learned Scout's question-mark convention and confirmed that the herbs are helping. The party is resting before moving on together.
+- Current location: **Nevermore, Floor 26 completion/reward transition area**, immediately before the party proceeds toward Floor 27.
+- Present: **Phill in field-mouse form (“Scout”)**, elven ranger **Liora (Level 224)**, frontliner **Level 227**, caster **Tavian (Level 221)**, support **Level 218**, and the rescued four-person adventuring party whose wounded members were reunited on Floor 26. The injured remain stable enough to travel; exact names/levels for the rescued members other than the known injured vanguard remain unestablished.
+- Liora's original four-person party entered Nevermore together at Floor 1 and has climbed continuously as a normal progression party. Their purpose is to push as deep as reasonably possible, earn levels/rewards/Records, and improve as a team; there is no special Floor-26 faction mission or quest.
+- Phill remains concealed as **Scout**. Liora and the others do not know he is Phill. Scout has presented a cover story that the forest is his home and that he did not know Nevermore or levels; Liora believes that cover story.
+- Liora can understand Scout's Morse-style tapping well enough for ordinary communication, including A–Z, numbers 0–9 and `?`. She has explicitly accepted Scout as a member of the party.
+- Scout and Liora have a mutual protection understanding: Scout has repeatedly stated that he protects Liora; Liora has answered that she protects Scout and has emphasized that helping does not mean Scout is expendable. Scout told Liora he likes her and wants to stay with her; Liora reciprocated that she likes him and told him to stay.
+- Floor 26 is complete. The group avoided unnecessary fights, gave a territorial Stonehide Ridgebeast wide space, used hard/rocky ground to reduce burrower risk, crossed the floor boundary together, and opened their floor reward chests.
+- Exact story endpoint: after accepting his new mouse-sized reward pouch and being explicitly welcomed into Liora's party, Scout has asked **`WHAT ON FLOOR 27?`**. No answer or Floor-27 content has been established yet.
 
 ## Phill — Current Mechanical State
 - Race/Class/Profession/native attributes remain File 02. Confirmed Transcendences remain **9**. Stable demonstrated cognition remains **1,024 concurrent threads**.
@@ -26,6 +27,9 @@
 - Phill used his manually constructed private **Aizen-style feedback-loop / cognition-trap technique** twice against Umbra. This is **not a formal System skill** and must not be generalized into unrestricted mind control.
 - By wager, ownership of **Umbra's knives** transferred to Phill after the first spar. He dropped them before/at the post-second-spar reconciliation; their exact current physical location/possession is unresolved and must not be silently invented.
 - Phill is uninjured at the current endpoint.
+- Scout's Shroud presentation is currently **`Field mouse — Level 6`**. This is a deliberately presented false level/race line, not Phill's actual progression. The display moved from Level 5 to Level 6 as part of the mouse cover after the party's magic-teaching sequence; no real Phill level increase is established.
+- **Palimpsest Arcana** remains bounded by the ALT-SYNC-20261012-012 rules. After observing Tavian's Force structures and understanding their mechanics, Phill reproduced limited Force-like structural behavior with his own Arcane mana: compact mana/force barriers, tiny platforms, vector redirection, guided projectiles and relative-position planes. This is evidence of structural-behavior reproduction, **not** acquisition of Tavian's Force or Air affinity, Records, skill, staff conditioning or authority.
+- Current mouse equipment includes **Trailmouse Mantle — Rare** and **Trailmouse Provision Pouch — Uncommon**. Neither grants meaningful C-grade combat amplification; exact effects are recorded in the current Floor-26 canon sections.
 
 ## Vex Inc — Current Organization
 - **Vex Inc** remains a System-recognized commercial organization founded by Phill. **Vex Publishing** and **Vex-Chat** remain active internal divisions.
@@ -90,11 +94,20 @@
 - Real Arnold and prior Tiny Arnold remain distinct; no memories/identity are transferred between them.
 
 ## 2026-10-12 source-derived current additions
-- **Palimpsest Arcana:** Phill's newly established personal Arcane-affinity formation is based on learned, abstracted mana-structure patterns rather than copied affinity authority. Its first supported principle is limited asynchronous internal progression within Phill's own continuous mana structures. It does not grant Time affinity, temporal authority, copied Bloodlines, Records, System permissions, or a general affinity-copy power.
+- **Palimpsest Arcana:** Phill's established personal Arcane-affinity formation is based on learned, abstracted mana-structure patterns rather than copied affinity authority. Its first supported principle is limited asynchronous internal progression within Phill's own continuous mana structures. It does not grant Time affinity, temporal authority, copied Bloodlines, Records, System permissions, or a general affinity-copy power.
 - **Eve/Nevermore weave:** current comfortable shared-awareness bandwidth is approximately **0.10%** of Nevermore's total concurrent awareness. This measures information bandwidth, not a fractional relationship with Eve. Phill can assist with bounded sorting/holding of what Eve voluntarily shares; Eve retains all choices and may stop or adjust the weave.
 - **Vex snake prototype:** Sid is a small polymer memo/task construct with a bounded connection-routed delivery architecture. He is now under Jake's Operations & Risk oversight. Public/external models must not receive Phill's connection-travel capability.
 - **Founder compensation:** the agreed package is 250,000 Credits/year personal compensation plus a separate 250,000-Credit annual company-purpose discretionary budget, accounted normally and reverting to Vex Inc at year end. Governance formalization remains required.
 - **Academy / commercial work:** the Order Academy standards are established; Vex educational-snake and consumer-plush concepts remain planned product work, not released products. Eve is working on the Nevermore educational/distribution partnership proposal.
+
+## 2026-10-12 post-CP014 Floor-26 additions
+- **Tavian:** Level 221 caster in Liora's party; male; primary affinity **Force**, secondary affinity **Air**. Exact race and broader spell list remain unestablished. His staff is a flexible C-grade focus, not a spell-storage device. His favorite spell, `[Vector Cage]`, evolved during Scout's teaching sequence into **`[Vector Dominion] — Rare`**, allowing modular vector relationships rather than requiring a full cage framework by default.
+- **Magic lesson:** Scout and Tavian established a first-principles model in which a spell is a practiced repeatable solution/package rather than a sacred category; efficient casting asks what function is actually required and pays only for the structure, visibility, redundancy and control the situation needs. Tavian adopted Scout's standing lesson: **always ask why**.
+- **Floor-26 creatures currently encountered/identified:** `[Stonehide Ridgebeast — Level 231]` (territorial, high toughness/endurance, avoided by giving space); `[Bristletail Forager — Level 206]` (cautious opportunistic scavenger, fed once at distance); `[Rootmaw Burrower — Level 234]` (aggressive burrowing predator; hard/rocky ground preferred against it). Do not generalize one individual's exact level to every member of a species.
+- **Trailmouse Mantle — Rare:** tiny self-sizing weather-resistant cloak with hood, mild environmental protection, subtle anchoring/grip against accidental falls, a tiny inner pocket and owner-chosen emblem. Scout chose Liora's ranger insignia. No meaningful C-grade combat amplification.
+- **Trailmouse Provision Pouch — Uncommon:** mouse-sized self-sizing travel pouch worn beneath the mantle; keeps a small quantity of ordinary food/gathered materials dry and fresh, with mild anchoring against accidental loss. No meaningful combat amplification.
+- **Floor-26 reward chests opened:** frontliner received **Stonebound Greaves — Rare**; support received **Field Apothecary Kit — Rare**; Tavian received **Compressed Gale Crystal — Rare** suitable for improving his staff; Liora received **Pathfinder's Quiver — Rare**; Scout received the **Trailmouse Provision Pouch — Uncommon**. Exact additional hidden properties beyond those shown in-scene are not established.
+- Phill and Eve privately reaffirmed mutual love/choice through the weave during the excursion. This does not change their already-established partner status or the weave's consent boundaries.
 
 ## Other Open Threads
 - Finance & Audit Director remains vacant; succession planning remains incomplete.
@@ -105,7 +118,8 @@
 - Umbra knives: Phill owns them by wager; exact current physical location unresolved.
 - P-132/P-132b conflict-disclosure forms remain drafts pending any formal review/adoption.
 - Miranda/Vex identity prank remains **ACTIVE**: the meeting occurred, friendship/prank-war rapport is established, but Miranda still does not know Vex is Phill and no reveal is scheduled.
+- Floor 27 content remains **unestablished**. Scout has asked the party what is on Floor 27, but no answer has yet occurred.
 - Preserve previously open items unless explicitly resolved: combat-book revisions; Minaga-guide revisions; Morenaga 10%/foreword; time-dilated rest area design; System-entity future choice conversation; Academy/Duskleaf prank; Aeon residence; Jake retreat; unread Jake reports; next alchemy goal; Villy private conversation only if Villy initiates; outstanding Jake slap; Tiny Vex IP transfer; equity registry updates; succession planning; Nevermore negotiations; Altmar trip scheduling.
 
 ## Exact Resume Point
-Phill remains in **Vex fox form at Miranda's place in Haven**, with Miranda and Jake present. Miranda still believes Vex and Phill are separate; she regards Vex as an intelligent friend and has entered a bounded prank war with him. The bright-pink sparkling desk and the `OUR GLORIOUS LEADER` propaganda banner currently remain as last presented. Jake's latest in-story line is `I hate both of you.` Resume from there without revealing Vex's identity unless Phill does so in-story.
+Phill is **Scout**, a Shroud-presented `Field mouse — Level 6`, at the **Floor-26 reward/transition area** with Liora's party and the rescued adventurers after Floor 26 has been completed and reward chests opened. Scout is now explicitly a member of Liora's party and wears the Trailmouse Mantle plus Trailmouse Provision Pouch. His latest in-story message is **`WHAT ON FLOOR 27?`**. Floor-27 contents have not been established; do not invent an answer without Phill's authorization.
