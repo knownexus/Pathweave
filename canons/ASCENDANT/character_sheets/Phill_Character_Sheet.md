@@ -327,3 +327,8 @@ If uncertain whether a line would constitute a meaningful choice rather than con
 - Manual cognitive-illusion technique is learned/consent-sensitive, not time dilation/System skill; Path oath bars use on friends outside agreed situations.
 - Several weeks of first-principles alchemy under Villy with Jake as expert peer/co-instructor; Phill has formulated a basic mana potion from fundamentals. No System alchemy progression.
 - Current endpoint: asleep poolside at Villy's beach house in Mira/Art/Artemis's arms, safe/comfortable/happy.
+
+## ALT-SYNC-20261012-012 update
+- Began Palimpsest Arcana under the strict non-copy/authority limits in File 02; do not portray it as generic affinity theft or time manipulation.
+- Deepened consensual support within the Eve/Nevermore weave while explicitly recognizing that Eve retains her own decisions.
+- Is currently presenting as the field mouse Scout on Nevermore Floor 26; Liora and her party know an intelligent mouse, not Phill.
