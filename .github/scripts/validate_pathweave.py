@@ -1,9 +1,8 @@
 #!/usr/bin/env python3
 """Read-only structural validator for the Pathweave canon repository.
 
-This validator checks machine-routing, resumability and fast-reference invariants.
-It deliberately warns (rather than fails) on migration work that is known to remain
-open, such as legacy ALT/MAIN guards in large ASCENDANT authority files.
+Checks machine-routing, resumability and fast-reference invariants. Known migration
+remainders are warnings until their dedicated cleanup phase lands.
 """
 
 from __future__ import annotations
@@ -15,10 +14,6 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 ERRORS: list[str] = []
 WARNINGS: list[str] = []
-
-
-def rel(path: Path) -> str:
-    return path.relative_to(ROOT).as_posix()
 
 
 def error(message: str) -> None:
@@ -42,6 +37,13 @@ def require_dir(path: str) -> Path:
     p = ROOT / path
     if not p.is_dir():
         error(f"missing required directory: {path}")
+    return p
+
+
+def require_exists(path: str) -> Path:
+    p = ROOT / path
+    if not p.exists():
+        error(f"missing registered path: {path}")
     return p
 
 
@@ -91,7 +93,7 @@ def parse_registry(text: str) -> tuple[str | None, dict[str, dict[str, object]],
                 list_match = re.match(r"^\s*-\s*((?:canons|transcripts)/\S+)\s*$", raw)
                 if list_match:
                     branches[current]["paths"].append(list_match.group(1))
-        elif not in_branches:
+        else:
             value_match = re.search(r":\s*((?:canons|transcripts)/\S+)\s*$", raw)
             if value_match:
                 global_paths.append(value_match.group(1))
@@ -118,9 +120,7 @@ def extract_state_ids(text: str, canon: str) -> tuple[str | None, str | None]:
     return checkpoint, sync
 
 
-# ---------------------------------------------------------------------------
-# Core control plane
-# ---------------------------------------------------------------------------
+# Core control plane ---------------------------------------------------------
 registry_text = read("control/branch_registry.yaml")
 primary, branches, global_paths = parse_registry(registry_text)
 
@@ -139,11 +139,7 @@ for canon, data in branches.items():
         error(f"registry canon {canon} has no path")
         continue
     require_dir(canon_path)
-    for filename in (
-        "00_CURRENT_STATE.md",
-        "11_LIVE_SESSION_LEDGER.md",
-        "07_Rules_and_System_Mechanics.md",
-    ):
+    for filename in ("00_CURRENT_STATE.md", "11_LIVE_SESSION_LEDGER.md", "07_Rules_and_System_Mechanics.md"):
         require_file(f"{canon_path}/{filename}")
 
     state_text = read(f"{canon_path}/00_CURRENT_STATE.md")
@@ -161,24 +157,19 @@ for canon, data in branches.items():
         error(f"{canon} current-state sync {sync} is not represented in its live ledger")
 
     for registered_path in data.get("paths", []):
-        require_file(str(registered_path))
+        require_exists(str(registered_path))
 
 for registered_path in global_paths:
-    require_file(registered_path)
+    require_exists(registered_path)
 
-# ---------------------------------------------------------------------------
-# Live control docs must agree with Phase-0 routing.
-# ---------------------------------------------------------------------------
+# Live control docs ----------------------------------------------------------
 readme = read("control/00_README_INDEX.md")
 manual = read("control/00b_Project_Instructions_and_Session_Rules.md")
 commands = read("control/00c_Command_Reference.md")
 legacy_router = read("control/00_CANON_BRANCHES.md")
 override = read("control/00e_GitHub_Runtime_Override.md")
 
-for marker in (
-    "Sole story-canon router: `control/branch_registry.yaml`",
-    "GROUNDING_SHA",
-):
+for marker in ("Sole story-canon router: `control/branch_registry.yaml`", "GROUNDING_SHA"):
     if marker not in readme:
         error(f"control/00_README_INDEX.md missing runtime marker: {marker}")
 for marker in ("GROUNDING_SHA", "WRITE_BASE_SHA", "control/branch_registry.yaml"):
@@ -202,7 +193,6 @@ for path, text in {
         if forbidden in text:
             error(f"{path} reintroduces obsolete live routing token {forbidden!r}")
 
-# Temporary Phase-0 machinery must never come back into the live tree.
 for forbidden_path in (
     ".github/scripts/phase0_runtime_normalization.py",
     ".github/scripts/phase0_kick.py",
@@ -212,9 +202,7 @@ for forbidden_path in (
     if (ROOT / forbidden_path).exists():
         error(f"temporary Phase-0 runner leaked into live tree: {forbidden_path}")
 
-# ---------------------------------------------------------------------------
-# ASCENDANT fast-reference invariants normalized in Phase-1A.
-# ---------------------------------------------------------------------------
+# ASCENDANT fast-reference invariants ---------------------------------------
 if "ASCENDANT" in branches:
     skill_index = read("canons/ASCENDANT/skill_sheets/00_SKILL_SHEETS_INDEX.md")
     char_index = read("canons/ASCENDANT/character_sheets/00_Character_Sheets_INDEX.md")
@@ -224,10 +212,7 @@ if "ASCENDANT" in branches:
         error("ASCENDANT skill-sheet index lacks ASCENDANT branch guard")
     if "canons/ALT/" in skill_index:
         error("ASCENDANT skill-sheet index still routes mechanics through obsolete canons/ALT paths")
-    for expected in (
-        "canons/ASCENDANT/02_Phill_Stat_Sheet.md",
-        "canons/ASCENDANT/02b_Mira_Stat_Sheet.md",
-    ):
+    for expected in ("canons/ASCENDANT/02_Phill_Stat_Sheet.md", "canons/ASCENDANT/02b_Mira_Stat_Sheet.md"):
         if expected not in skill_index:
             error(f"ASCENDANT skill-sheet index missing authority path {expected}")
     if "BRANCH GUARD: ASCENDANT persistent canon only" not in char_index[:300]:
@@ -235,19 +220,12 @@ if "ASCENDANT" in branches:
     if "BRANCH GUARD:** ASCENDANT persistent canon only" not in vex_index[:400]:
         error("ASCENDANT Vex Inc index lacks ASCENDANT branch guard")
 
-    # Known migration remainder: warn until the large files are normalized losslessly.
+    # Known migration remainder: warnings until large files are normalized losslessly.
     authority_files = [
-        "01_Character_Bible.md",
-        "02_Phill_Stat_Sheet.md",
-        "02b_Mira_Stat_Sheet.md",
-        "03_Relationship_Map.md",
-        "04_Timeline.md",
-        "05_Open_Threads_and_Unfinished_Business.md",
-        "06_Resolved_Threads.md",
-        "07_Rules_and_System_Mechanics.md",
-        "08_Retcons_and_Corrections.md",
-        "09_Open_Questions.md",
-        "10_World_Glossary.md",
+        "01_Character_Bible.md", "02_Phill_Stat_Sheet.md", "02b_Mira_Stat_Sheet.md",
+        "03_Relationship_Map.md", "04_Timeline.md", "05_Open_Threads_and_Unfinished_Business.md",
+        "06_Resolved_Threads.md", "07_Rules_and_System_Mechanics.md", "08_Retcons_and_Corrections.md",
+        "09_Open_Questions.md", "10_World_Glossary.md",
     ]
     asc_state = read("canons/ASCENDANT/00_CURRENT_STATE.md")
     _, asc_sync = extract_state_ids(asc_state, "ASCENDANT")
@@ -260,9 +238,8 @@ if "ASCENDANT" in branches:
             if asc_sync not in text[:5000]:
                 warn(f"{path} top currentization metadata does not mention latest safe sync {asc_sync}")
 
-# ---------------------------------------------------------------------------
-# Source-import completeness is provenance health, not a blocker for unrelated PRs.
-# ---------------------------------------------------------------------------
+# Source-import completeness -------------------------------------------------
+# Provenance health is a warning, not a blocker for unrelated maintenance.
 import_dir = ROOT / "canons/ASCENDANT/transcript_archive/source_imports/2026-10-12"
 manifest = import_dir / "README_COMEDIC_DIALOGUE_TRANSCRIPT_SOURCE.md"
 if manifest.is_file():
