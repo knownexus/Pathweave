@@ -4,7 +4,7 @@
 
 **Mirror only. `02_Phill_Stat_Sheet.md` wins on every exact mechanical value.**
 
-**Currentized through:** `ALT-CP-20261011-013 / ALT-SYNC-20261011-011` (legacy-prefix durable IDs retained after the ASCENDANT rename).
+**Currentized through:** `ALT-CP-20261012-014 / ALT-SYNC-20261012-012` (legacy-prefix durable IDs retained after the ASCENDANT rename).
 
 ## Current high-value snapshot
 
@@ -40,3 +40,7 @@ Do not infer mechanics from descriptive prose when File 02 has an explicit value
 - do not invent levels/attributes from training volume;
 - do not convert decision frameworks, research insights or cognitive techniques into System skills absent explicit System recognition;
 - do not treat a successful one-off interaction with a Divine Realm as universal authority over all Domains/realms.
+
+## ALT-SYNC-20261012-012 additions
+- **Palimpsest Arcana:** personal Arcane-affinity formation that learns understood mana-structural patterns, not copied affinities or authority. Current supported behavior is only asynchronous internal progression in Phill-owned mana structures.
+- **Eve/Nevermore weave:** ~0.10% comfortable voluntary awareness bandwidth; support/sorting is consensual and does not grant Phill decision authority or passive access.
