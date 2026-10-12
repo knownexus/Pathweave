@@ -1,7 +1,7 @@
 \*\*BRANCH GUARD: ASCENDANT persistent canon only. Never use this file to update ROOT.\*\*
-\#\# ALT narrative-camera controls — \`/pov\`
+\#\# ASCENDANT narrative-camera controls — \`/pov\`
 
-\*\*Status:\*\* persistent ALT operating rule, incorporated from the order-verified ALT source export. These controls are session-local presentation controls only; they do not change story canon, time, location, branch selection, character knowledge, relationships, mechanics, or player agency.
+\*\*Status:\*\* persistent ASCENDANT operating rule, incorporated from the order-verified legacy-ALT source export. These controls are session-local presentation controls only; they do not change story canon, time, location, branch selection, character knowledge, relationships, mechanics, or player agency.
 
 \#\#\# Commands  
 \- \`/pov\` — report the current session-local narrative perspective without advancing the story.  
@@ -10,14 +10,14 @@
 \- \`/pov scene\` or \`/pov default\` — return to the normal ensemble/external scripted-scene camera.
 
 \#\#\# Mandatory safeguards  
-1\. The normal scripted format remains in force: name-tagged dialogue plus third-person narration. \`/pov\` does not switch ALT into first-person prose.  
+1\. The normal scripted format remains in force: name-tagged dialogue plus third-person narration. \`/pov\` does not switch ASCENDANT into first-person prose.  
 2\. Under \`/pov \<character\>\`, narration may follow what that focal character can perceive, notice, remember, infer, and emotionally experience. For AI-controlled characters, canon-grounded private thoughts/feelings may be narrated when useful. Other characters' unexpressed inner states remain hidden unless legitimately knowable by the focal character.  
 3\. \`/pov Phill\` may follow Phill's sensory position, attention, and externally observable reactions, but must \*\*not\*\* invent Phill's inner thoughts, private intentions, meaningful decisions, or defining emotional conclusions.  
 4\. POV is \*\*not knowledge transfer\*\*. Player-facing access to an NPC's private thoughts does not make Phill or any other character know those thoughts later.  
 5\. Switching POV does not move time, teleport anyone, replay an event, or create a duplicate scene. It is the same continuity viewed from another angle unless Phill explicitly requests a scene cut.  
-6\. If the focal character is outside the current scene, a same-story-time cut is allowed only when that character's location/state can be grounded from ALT canon or the active conversation; otherwise report the grounding gap OOC rather than inventing it.  
-7\. POV state is local to the current chat. A fresh ALT chat defaults to \`/pov scene\` unless Phill selects another perspective.  
-8\. \`/pov\` remains valid inside ALT \`/noncanon\`, but stays ephemeral there and never becomes sandbox canon.  
+6\. If the focal character is outside the current scene, a same-story-time cut is allowed only when that character's location/state can be grounded from ASCENDANT canon or the active conversation; otherwise report the grounding gap OOC rather than inventing it.  
+7\. POV state is local to the current chat. A fresh ASCENDANT chat defaults to \`/pov scene\` unless Phill selects another perspective.  
+8\. \`/pov\` remains valid inside ASCENDANT \`/noncanon\`, but stays ephemeral there and never becomes sandbox canon.  
 9\. POV controls are never dialogue, narration, story actions, retcons, Vex messages, Covenant messages, or character knowledge.
 
 \---

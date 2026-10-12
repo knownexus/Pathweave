@@ -310,6 +310,70 @@ if "ASCENDANT" in branches:
             if "ASCENDANT persistent canon only" not in head:
                 error(f"{relative} has a branch guard that does not identify current ASCENDANT canon")
 
+# Live legacy-label/routing hygiene -----------------------------------------
+asc_rules = read("canons/ASCENDANT/07_Rules_and_System_Mechanics.md")
+asc_rules_head = asc_rules[:8000]
+for forbidden in (
+    r"\#\# ALT narrative-camera controls",
+    "persistent ALT operating rule",
+    "does not switch ALT into first-person prose",
+    "grounded from ALT canon or the active conversation",
+    "A fresh ALT chat defaults",
+    r"inside ALT \`/noncanon\`",
+):
+    if forbidden in asc_rules_head:
+        error(f"ASCENDANT rules reintroduced current-layer legacy ALT wording: {forbidden!r}")
+for required in (
+    r"\#\# ASCENDANT narrative-camera controls — \`/pov\`",
+    "persistent ASCENDANT operating rule",
+    "legacy-ALT source export",
+):
+    if required not in asc_rules_head:
+        error(f"ASCENDANT rules missing normalized POV marker {required!r}")
+
+vex_source_map = read("canons/ASCENDANT/vex_inc/09_SOURCE_MAP.md")
+for forbidden in (
+    "canons/ALT/00_CURRENT_STATE.md",
+    "current ALT scene boundary",
+    "The ALT deviation-safeguard record",
+):
+    if forbidden in vex_source_map:
+        error(f"ASCENDANT Vex source map reintroduced stale live label/route {forbidden!r}")
+if "canons/ASCENDANT/00_CURRENT_STATE.md" not in vex_source_map:
+    error("ASCENDANT Vex source map does not route current-state authority to canons/ASCENDANT")
+
+root_hist_index = read("canons/ROOT/transcript_archive/HISTORICAL_SOURCE_TRANSCRIPT_INDEX.md")
+for forbidden in (
+    "# MAIN Historical Source-Transcript Supplement",
+    "canons/MAIN/12_TRANSCRIPT_INDEX.md",
+    "canons/MAIN/transcript_archive/source_exports/Mira_canon_recovered/",
+    "MAIN and ALT both use this single common-ancestry source.",
+):
+    if forbidden in root_hist_index:
+        error(f"ROOT historical-source index reintroduced stale current routing/label {forbidden!r}")
+for required in (
+    "# ROOT Historical Source-Transcript Supplement",
+    "canons/ROOT/12_TRANSCRIPT_INDEX.md",
+    "canons/ROOT/transcript_archive/source_exports/Mira_canon_recovered/",
+):
+    if required not in root_hist_index:
+        error(f"ROOT historical-source index missing normalized route {required!r}")
+
+mira_recovery = read("reference/source_recovery/MIRA_CANON_INGEST_2026-10-10.md")
+for forbidden in (
+    "canons/MAIN/transcript_archive/source_exports/MIRA_CANON_INGEST_2026-10-10_SOURCE_MAP.md",
+    "canons/MAIN/transcript_archive/source_exports/Mira_canon_recovered/",
+    "MAIN and ALT both use this single common-ancestry source.",
+):
+    if forbidden in mira_recovery:
+        error(f"Mira source-recovery receipt reintroduced stale repository route/label {forbidden!r}")
+for required in (
+    "canons/ROOT/transcript_archive/source_exports/MIRA_CANON_INGEST_2026-10-10_SOURCE_MAP.md",
+    "canons/ROOT/transcript_archive/source_exports/Mira_canon_recovered/",
+):
+    if required not in mira_recovery:
+        error(f"Mira source-recovery receipt missing normalized ROOT route {required!r}")
+
 # Indexed transcript-source integrity ---------------------------------------
 # The 2026-10-12 Comedic Dialogue source is now stored as one exact clean file.
 transcript_index = read("canons/ASCENDANT/12_TRANSCRIPT_INDEX.md")
