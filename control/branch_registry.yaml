@@ -29,17 +29,22 @@ branches:
       order_academy: canons/ASCENDANT/reference/Order_Academy_Academic_Standards.md
     transcript:
       index: canons/ASCENDANT/12_TRANSCRIPT_INDEX.md
-      active: canons/ASCENDANT/12_LIVE_RAW_TRANSCRIPT_PART2.md
+      active: canons/ASCENDANT/12_LIVE_RAW_TRANSCRIPT_PART3.md
       archive:
         - canons/ASCENDANT/transcript_archive/12_LIVE_RAW_TRANSCRIPT_THROUGH_CP006.md
         - canons/ASCENDANT/12_LIVE_RAW_TRANSCRIPT.md
+        - canons/ASCENDANT/12_LIVE_RAW_TRANSCRIPT_PART2.md
       literal_sources:
         - canons/ASCENDANT/transcript_archive/source_imports/2026-10-07/2_TRANSCRIPT_APPEND_READY_FULL.md
         - canons/ASCENDANT/transcript_archive/source_imports/2026-10-07/1_TRANSCRIPT_APPEND_READY.md
         - canons/ASCENDANT/transcript_archive/source_imports/2026-10-10/Control_Experiment_Setup_Clean_Transcript_01_Turns_0000-0601.md
         - canons/ASCENDANT/transcript_archive/source_imports/2026-10-10/Control_Experiment_Setup_Clean_Transcript_02_Turns_0602-1091.md
         - canons/ASCENDANT/transcript_archive/source_imports/2026-10-10/Control_Experiment_Setup_Clean_Transcript_03_Turns_1092-1184.md
+        - canons/ASCENDANT/transcript_archive/source_imports/2026-10-11/Villy_Meets_Minaga_2026-10-11_deduplicated.md
+        - canons/ASCENDANT/transcript_archive/source_imports/2026-10-12/Comedic_Dialogue_Scene_Clean_Transcript.md
       source_receipts:
         - canons/ASCENDANT/transcript_archive/source_imports/2026-10-10/README_CONTROL_EXPERIMENT_TRANSCRIPT_SOURCE.md
+        - canons/ASCENDANT/transcript_archive/source_imports/2026-10-11/README_VILLY_MEETS_MINAGA_TRANSCRIPT_SOURCE.md
+        - canons/ASCENDANT/transcript_archive/source_imports/2026-10-12/README_COMEDIC_DIALOGUE_SCENE_TRANSCRIPT_SOURCE.md
 transcripts:
   noncanon: transcripts/12b_NONCANON_RAW_TRANSCRIPT.md
