@@ -829,3 +829,17 @@ he total count is \*\*eight\*\*, because Phill directly said so in front of them
 - **Villy router:** external-only, fail-closed, Villy sole authority/off-switch, no Phill backdoor/storage/query authority; closing severs route. Soulshape warning layer tested. 1,024-thread/drill attacks failed before closure; bounded evidence only.
 - **Shroud routing:** Identify/Record-view attempts may be routed into Shroud presentation while direct connection to Phill is severed; presentation/access changes, underlying Records do not.
 - **Alchemy epistemics:** observation → Identify output → repeated experimental support → explanatory model. Models yield to evidence; uncertainty remains qualified; failed predictions remain. Phill has basic repeatable mana-potion formulation competence but Villy/Jake remain vastly more experienced; practice alone grants no System progression.
+
+## ALT-SYNC-20261012-012 — bounded source-derived mechanics
+### Palimpsest Arcana
+- Learns and re-expresses understood mana-structure patterns; it does not copy the source affinity, its conceptual authority, or privileged metaphysical permissions.
+- Direct exposure plus genuine understanding are required. It cannot generate truth, understanding, Time authority, divine authority, Records, Bloodline effects, Transcendences, Truesoul properties, or System permissions.
+- First supported behavior is asynchronous internal progression in Phill-owned continuous mana structures. Nothing external has its time altered by that fact alone.
+
+### Eve/Nevermore weave
+- The ~0.10% figure is voluntary shared-awareness bandwidth, not a percentage of Eve as a person and not standing dungeon-wide access.
+- Phill may sort/hold portions Eve intentionally shares. He does not gain ownership, unilateral control, or decision authority; Eve can alter or end the weave.
+
+### Sid / connection-routed task constructs
+- Sid is a bounded task construct, not a legal or moral shield for a user. Harmful, exploitative, harassing, or dangerous instructions are refused/reported; “the snake did it” does not transfer responsibility.
+- Connection-travel is a private Phill-enabled feature and is not part of any public/external product model. Ordinary intent-routed delivery does not imply arbitrary access, surveillance, or remote action.
