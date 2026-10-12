@@ -1,6 +1,6 @@
 # Vex Inc — Document Suite & Policies
 
-**BRANCH GUARD:** ALT only.
+**BRANCH GUARD:** ASCENDANT persistent canon only. Never use this file to update ROOT.
 
 ## Source-fidelity warning
 

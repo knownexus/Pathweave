@@ -1,6 +1,6 @@
 # Vex Inc — Compensation & Ownership Register
 
-**BRANCH GUARD:** ALT only.  
+**BRANCH GUARD:** ASCENDANT persistent canon only. Never use this file to update ROOT.
 **Status basis:** merged ALT canon through `ALT-SYNC-20261010-009` and the supplied source transcript through turn 1184.
 
 Budgets listed below are company/departmental resources unless explicitly described as personal compensation.

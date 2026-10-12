@@ -1,6 +1,6 @@
 # Vex Inc — Divisions, Brand & Intellectual Property
 
-**BRANCH GUARD:** ALT only.
+**BRANCH GUARD:** ASCENDANT persistent canon only. Never use this file to update ROOT.
 
 ## Active internal divisions
 
