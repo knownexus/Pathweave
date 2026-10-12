@@ -228,3 +228,8 @@ Do not make every affectionate moment embarrassing for Jake. He can complain, bu
 - Preserve Jake as a canonically **exceptional alchemist** and genuine expert peer/co-instructor under Villy; his alchemy suggestions are expert input, not amateur luck.
 - Jake has unread incident/inventory reports from the `report` gag; contents unknown.
 - Poolside: Jake voluntarily remained in Villy's cuddle, admitted enjoying cuddle/head scratches and asked Villy not to stop. Scene-specific consent only.
+
+## ALT-SYNC-20261012-012 update
+- Remained willingly complicit in the Miranda/Vex hidden-identity premise after the first prank round.
+- Showed Phill the Celerita Musa and participated in the related mana exploration; no new Jake mechanics are implied.
+- Receives operational oversight of Sid, the bounded internal memo/task-snake prototype. He identified the need for governance before treating eel-racing as an actual sport/league; no formal league exists.
