@@ -42,9 +42,18 @@ branches:
         - canons/ASCENDANT/transcript_archive/source_imports/2026-10-10/Control_Experiment_Setup_Clean_Transcript_03_Turns_1092-1184.md
         - canons/ASCENDANT/transcript_archive/source_imports/2026-10-11/Villy_Meets_Minaga_2026-10-11_deduplicated.md
         - canons/ASCENDANT/transcript_archive/source_imports/2026-10-12/Comedic_Dialogue_Scene_Clean_Transcript.md
+        - canons/ASCENDANT/transcript_archive/source_imports/2026-10-12/Comedic_Dialogue_Scene_2026-10-12T21-13-52-429Z_deduplicated_PART1.md
+        - canons/ASCENDANT/transcript_archive/source_imports/2026-10-12/Comedic_Dialogue_Scene_2026-10-12T21-13-52-429Z_deduplicated_PART2.md
+        - canons/ASCENDANT/transcript_archive/source_imports/2026-10-12/Comedic_Dialogue_Scene_2026-10-12T21-13-52-429Z_deduplicated_PART3.md
+        - canons/ASCENDANT/transcript_archive/source_imports/2026-10-12/Comedic_Dialogue_Scene_2026-10-12T21-13-52-429Z_deduplicated_PART4.md
+        - canons/ASCENDANT/transcript_archive/source_imports/2026-10-12/Comedic_Dialogue_Scene_2026-10-12T21-13-52-429Z_deduplicated_PART5.md
+        - canons/ASCENDANT/transcript_archive/source_imports/2026-10-12/Comedic_Dialogue_Scene_2026-10-12T21-13-52-429Z_deduplicated_PART6.md
+        - canons/ASCENDANT/transcript_archive/source_imports/2026-10-12/Comedic_Dialogue_Scene_2026-10-12T21-13-52-429Z_deduplicated_PART7.md
+        - canons/ASCENDANT/transcript_archive/source_imports/2026-10-12/Comedic_Dialogue_Scene_2026-10-12T21-13-52-429Z_deduplicated_PART8.md
       source_receipts:
         - canons/ASCENDANT/transcript_archive/source_imports/2026-10-10/README_CONTROL_EXPERIMENT_TRANSCRIPT_SOURCE.md
         - canons/ASCENDANT/transcript_archive/source_imports/2026-10-11/README_VILLY_MEETS_MINAGA_TRANSCRIPT_SOURCE.md
         - canons/ASCENDANT/transcript_archive/source_imports/2026-10-12/README_COMEDIC_DIALOGUE_SCENE_TRANSCRIPT_SOURCE.md
+        - canons/ASCENDANT/transcript_archive/source_imports/2026-10-12/README_COMEDIC_DIALOGUE_SCENE_221352_TRANSCRIPT_SOURCE.md
 transcripts:
   noncanon: transcripts/12b_NONCANON_RAW_TRANSCRIPT.md
