@@ -25,14 +25,20 @@ The common-ancestry evidence includes the recovered **Mira — Canon** source do
    - Exact supplied source for the later ASCENDANT continuation, turns 0–46.
 
 4. `12_LIVE_RAW_TRANSCRIPT.md`
-   - Later ASCENDANT literal live-chat segment plus historical receipts.
+   - Historical ASCENDANT literal live-chat segment plus receipts.
    - Where a source-import receipt has an exact source file listed above, the exact source file supplies the message bodies; the receipt remains provenance only.
 
 5. `12_LIVE_RAW_TRANSCRIPT_PART2.md`
-   - Later/current ASCENDANT live-spool segment and historical GAP markers.
-   - Some old GAP markers are superseded by the verified 2026-10-10 exact source below; use the exact source/boundary proof rather than continuing to describe those spans as unavailable.
+   - Preserved historical ASCENDANT live-spool segment and historical GAP markers.
+   - This file retains its original legacy `ALT` header/body unchanged as transcript evidence.
+   - Some old GAP markers are superseded by verified exact sources below; use the exact source/boundary proof rather than continuing to describe those repaired spans as unavailable.
 
-6. Repository-hosted exact source for the latest synced chat:
+6. `12_LIVE_RAW_TRANSCRIPT_PART3.md`
+   - **Current active ASCENDANT live spool.**
+   - Created by routing rotation after the ROOT/ASCENDANT rename cleanup so future literal appends use current canon labels without rewriting Part 2.
+   - No historical transcript body was copied, normalized, or rewritten during this rotation.
+
+7. Repository-hosted exact source for the control-experiment chat:
    - `transcript_archive/source_imports/2026-10-10/Control_Experiment_Setup_Clean_Transcript_01_Turns_0000-0601.md`
    - `transcript_archive/source_imports/2026-10-10/Control_Experiment_Setup_Clean_Transcript_02_Turns_0602-1091.md`
    - `transcript_archive/source_imports/2026-10-10/Control_Experiment_Setup_Clean_Transcript_03_Turns_1092-1184.md`
@@ -43,19 +49,21 @@ The common-ancestry evidence includes the recovered **Mira — Canon** source do
    - Turns 0929–1184 continue to the exact `ALT-CP-20261010-011` Minaga/Villy-DM endpoint.
    - Therefore this source resolves `ALT-COVERAGE-REPAIR-20261009-003` and `ALT-COVERAGE-REPAIR-20261010-004`.
 
-
-7. Repository-hosted exact cleaned source — Villy Meets Minaga:
+8. Repository-hosted exact cleaned source — Villy Meets Minaga:
    - `transcript_archive/source_imports/2026-10-11/Villy_Meets_Minaga_2026-10-11_deduplicated.md`
    - Integrity/order manifest: `transcript_archive/source_imports/2026-10-11/README_VILLY_MEETS_MINAGA_TRANSCRIPT_SOURCE.md`
    - The raw export contained 1,771 message blocks. The supplied clean transcript retains 1,180 blocks in source order after removal of 591 byte-identical consecutive duplicate blocks.
    - This source is standalone evidence imported after the 2026-10-10 control-experiment source; it does not assert a checkpoint boundary or modify canon.
 
-
-8. Repository-hosted exact cleaned source — Comedic Dialogue Scene:
+9. Repository-hosted exact cleaned source — Comedic Dialogue Scene:
    - `transcript_archive/source_imports/2026-10-12/Comedic_Dialogue_Scene_Clean_Transcript.md`
    - Integrity/order manifest: `transcript_archive/source_imports/2026-10-12/README_COMEDIC_DIALOGUE_SCENE_TRANSCRIPT_SOURCE.md`
    - The supplied clean export retains 1,430 message blocks in source order after its stated removal of 715 duplicate user-capture blocks.
    - This is standalone literal evidence. It does not assert a checkpoint boundary or modify canon.
+
+## Active append rule
+
+The active append target is whatever `control/branch_registry.yaml` designates under `branches.ASCENDANT.transcript.active`. At this index revision that target is `canons/ASCENDANT/12_LIVE_RAW_TRANSCRIPT_PART3.md`. Do not append new turns to Part 2 merely because it was historically the active spool.
 
 ## Known unresolved literal-text gaps
 
