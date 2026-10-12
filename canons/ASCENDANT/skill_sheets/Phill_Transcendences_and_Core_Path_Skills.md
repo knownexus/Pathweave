@@ -1,6 +1,10 @@
-# Phill — Transcendences & Core Path Skills (ALT Fast Reference)
+# Phill — Transcendences & Core Path Skills (ASCENDANT Fast Reference)
+
+**BRANCH GUARD:** ASCENDANT persistent canon only. Never use this mirror to update ROOT.
 
 **Authority warning:** this is a selective mirror. `02_Phill_Stat_Sheet.md` is authoritative for exact current mechanics, names, rarity and progression order.
+
+**Currentized through:** `ALT-CP-20261011-013 / ALT-SYNC-20261011-011` (legacy-prefix durable IDs retained after the ASCENDANT rename).
 
 ## Confirmed current Transcendence count
 
@@ -9,7 +13,7 @@
 ## Recent/high-use confirmed Transcendences
 
 ### `[Precognative Analysis]`
-Confirmed Transcendent ability in current ALT canon. It provides truthful future-state information under its actual mechanics, but the transcript repeatedly reinforces a key evidentiary distinction:
+Confirmed Transcendent ability in current ASCENDANT canon. It provides truthful future-state information under its actual mechanics, but the transcript repeatedly reinforces a key evidentiary distinction:
 - a genuine output of the ability can be powerful evidence;
 - “Phill says he used Precognative Analysis and received X” is still a claim that may require verification where verification is possible;
 - exact wording/scope/timeframe/population/causal framing matter;

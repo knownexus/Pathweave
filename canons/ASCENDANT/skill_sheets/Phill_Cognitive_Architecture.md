@@ -1,10 +1,14 @@
-# Phill — Cognitive Architecture (ALT Fast Reference)
+# Phill — Cognitive Architecture (ASCENDANT Fast Reference)
+
+**BRANCH GUARD:** ASCENDANT persistent canon only. Never use this mirror to update ROOT.
 
 **Mirror only. File `02_Phill_Stat_Sheet.md` controls exact mechanics.**
 
+**Currentized through:** `ALT-CP-20261011-013 / ALT-SYNC-20261011-011` (legacy-prefix durable IDs retained after the ASCENDANT rename).
+
 ## Current demonstrated operating point
 
-- **1,024 concurrent cognitive threads stable** in current ALT canon.
+- **1,024 concurrent cognitive threads stable** in current ASCENDANT canon.
 - Earlier durable state: 512 stable distinct threads, with higher counts possible at increasing cost before later advancement.
 - Thread count is not itself a named System skill/title unless an explicit System notification says otherwise.
 
