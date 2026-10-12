@@ -628,3 +628,20 @@ tial sync merges only the durable facts safely recorded in ALT-CP-20261004-003. 
 - **Phill ↔ Eve/Nevermore:** Their consensual weave deepened after Phill's cognitive-thread increase. They established a comfortable ~0.10% Nevermore-awareness bandwidth and the reciprocal boundary that Phill may help carry/process what Eve shares but does not take her decisions. “The wind in my leaves” is a mutually welcomed private relational image, not a claim of ownership or standing environmental control.
 - **Phill/Vex ↔ Miranda:** After the prank-art aftermath, Miranda and Vex remain friends and prank-war counterparts; she still believes Vex is Jake's independent, intelligent fox friend and does not know he is Phill. Jake remains knowingly complicit in the concealment.
 - **Scout ↔ Liora:** On Nevermore Floor 26, Liora has formed a warm, protective rapport with the field mouse she knows as Scout. She recognizes intelligence and can read his taught Morse, but does not know Phill's identity, capabilities, or connection to Eve.
+
+## ASCENDANT Current Relationship Update — ALT-SYNC-20261012-013
+
+### Scout & Liora
+- Floor-26 rapport developed into explicit **non-romantic close companionship and party membership**. Scout told Liora he likes her and wants to stay; Liora reciprocated, told him to stay, and later stated `He's with me.`
+- Mutual protection is reciprocal rather than ownership: Scout protects Liora; Liora protects Scout. Her durable boundary is **helpful does not mean expendable**.
+- Scout chose Liora's ranger insignia as the Trailmouse Mantle emblem, associating himself specifically with her.
+- Liora explicitly welcomed Scout into the party at the Floor-26 reward area. The bond may be described as affectionate/adoption-like companionship, but it is **not romantic** and should not be overdefined as ownership.
+- Knowledge wall remains strict: Liora believes Scout's forest-home / doesn't-know-Nevermore-or-levels cover and does not know he is Phill.
+
+### Scout & Tavian
+- A friendly teacher/student-peer rapport formed around magic. Scout's questions/demonstrations helped Tavian refine first-principles casting; Tavian's `[Vector Cage]` evolved to `[Vector Dominion] — Rare` during the lesson.
+- Tavian sincerely accepted Scout's offer to teach and accepts `always ask why`. `Stick Man`/Teaching Mouse banter is friendly; Tavian remains a competent mage with independent expertise.
+
+### Phill & Eve/Nevermore
+- During the mouse excursion, the established romantic/mate relationship received an affectionate reaffirmation through the consensual weave. Phill sent intense love and `yours`; Eve answered that she is **choosing** Phill, reciprocated `yours`, and rejected treating the relationship as something with an assumed expiration date.
+- This is reaffirmation of the existing relationship, **not** a new exclusivity promise, ownership claim or change to weave consent/agency boundaries.

@@ -5,9 +5,9 @@
 ## Save Metadata
 - Branch ID: **ASCENDANT** (legacy pre-rename ID: `ALT`).
 - Last checkpoint ID: **ALT-CP-20261012-015**.
-- Last fully merged safe-canon sync ID: **ALT-SYNC-20261012-012**.
-- Pending ASCENDANT checkpoints: **1** (`ALT-CP-20261012-015`).
-- Pending coverage-repair items: **4** (`ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVERAGE-REPAIR-20261007-002`, `ALT-COVERAGE-REPAIR-20261011-005`, `ALT-COVERAGE-REPAIR-20261012-006`). The 005 and 006 items are transcript-provenance-only; safe story canon may merge independently when supported.
+- Last fully merged safe-canon sync ID: **ALT-SYNC-20261012-013**.
+- Pending ASCENDANT checkpoints: **0**.
+- Pending coverage-repair items: **3** (`ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVERAGE-REPAIR-20261007-002`, `ALT-COVERAGE-REPAIR-20261011-005`). `ALT-COVERAGE-REPAIR-20261012-006` was resolved during ALT-SYNC-20261012-013 by the repository-hosted 22:13:52 source import plus the exact visible live-chat tail in Part 3.
 - CP011→CP012 is source-verified by the repository-hosted literal `Villy Meets Minaga` transcript import; its cleaned payload preserves 1,180 ordered message blocks after removal of 591 consecutive duplicate blocks. Earlier historical coverage repairs remain separately pending.
 
 ## Exact Current Scene

@@ -542,3 +542,10 @@ This overlay records current post-CP012 status for threads materially changed si
 - **R&D facility:** Morenaga/Arnold are to develop requirements and surface any budget delta; no dedicated facility is approved or built.
 - **Nevermore educational/distribution proposal:** Eve is actively drafting it; no executed partnership is established.
 - **Floor 26:** Scout is travelling with Liora's enlarged party. Their identities, the Wayfinder infrastructure's exact purpose, and the next route/encounter remain open.
+
+## ASCENDANT Open-Thread Update — ALT-SYNC-20261012-013
+- **Floor 26 progression — RESOLVED:** Liora's party plus the rescued adventurers reached the floor end; Floor 26 is complete and the shown reward chests were opened.
+- **Floor 27 — OPEN / UNESTABLISHED:** Scout's latest in-story question is `WHAT ON FLOOR 27?`. No Floor-27 environment, enemies, objective, mechanics, rewards or party-knowledge answer has been established. Do not invent one without Phill's authorization.
+- **Scout identity cover — OPEN:** Liora/Tavian/the ordinary party still believe Scout is an extraordinary field mouse. Liora specifically believes the forest-home / unfamiliar-with-Nevermore-and-levels cover. No identity reveal is scheduled.
+- **Scout party membership — ACTIVE:** Liora explicitly accepted Scout into the party. No departure point or endpoint for the companionship is established.
+- **Tavian magic learning — ACTIVE RELATIONSHIP, NOT AN OBLIGATION:** Tavian accepted Scout as a teacher/friend and the `always ask why` principle; no fixed curriculum, promised future evolution or mandatory lesson schedule is established.
