@@ -1,0 +1,40 @@
+name: Phase 1B authority normalization harness
+
+on:
+  push:
+    branches:
+      - 'maintenance/phase1b-authority-normalization-20261012'
+    paths:
+      - '.github/maintenance/phase1b-trigger.txt'
+
+permissions:
+  contents: write
+
+jobs:
+  normalize:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Enforce exact migration branch
+        run: test "$GITHUB_REF_NAME" = "maintenance/phase1b-authority-normalization-20261012"
+
+      - name: Apply guarded metadata normalization
+        run: python .github/maintenance/phase1b_normalize.py
+
+      - name: Validate resulting repository
+        run: python .github/scripts/validate_pathweave.py
+
+      - name: Commit migration and remove one-shot harness
+        run: |
+          git config user.name "Pathweave Maintenance"
+          git config user.email "actions@users.noreply.github.com"
+          rm -f .github/maintenance/phase1b_normalize.py
+          rm -f .github/maintenance/phase1b-trigger.txt
+          rm -f .github/workflows/phase1b_authority_normalization.yml
+          git add -A
+          git diff --cached --check
+          git commit -m "Phase 1B: normalize live branch metadata and stat currentization"
+          git push origin HEAD:${GITHUB_REF_NAME}
