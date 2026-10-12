@@ -12,7 +12,7 @@ Byte size: 4,811,133 bytes.
 
 The supplied document describes itself as a **lossless-content normalization** of a recovered conversation transcript. Message order is preserved; dialogue is normalized into `Name: text`; actions/narration/interface material are separated; speaker attribution for old unlabeled quoted dialogue is normalized conservatively. It is therefore stronger evidence than the narrative chapters for historical message content, but it is **not byte-for-byte UI-literal formatting**.
 
-A companion analysis is stored at `canons/MAIN/transcript_archive/source_exports/MIRA_CANON_INGEST_2026-10-10_SOURCE_MAP.md`.
+A companion analysis is stored at `canons/ROOT/transcript_archive/source_exports/MIRA_CANON_INGEST_2026-10-10_SOURCE_MAP.md`.
 
 ## Verified source-message accounting
 
@@ -81,6 +81,6 @@ The complete recovered payload is now mirrored in GitHub as five verified messag
 
 ## Verified repository payload — 2026-10-10
 
-The complete supplied normalization is stored in five chronological, message-boundary parts under `canons/MAIN/transcript_archive/source_exports/Mira_canon_recovered/`. Read `canons/MAIN/transcript_archive/source_exports/Mira_canon_recovered/README_UPLOAD_ORDER.md` first, then Parts 01–05. Coverage is 0001–0862, 0863–1241, 1242–1473, 1474–1671, and 1672–1789. Part 01 retains the original preamble; no transcript content was added, removed, or rewritten.
+The complete supplied normalization is stored in five chronological, message-boundary parts under `canons/ROOT/transcript_archive/source_exports/Mira_canon_recovered/`. Read `canons/ROOT/transcript_archive/source_exports/Mira_canon_recovered/README_UPLOAD_ORDER.md` first, then Parts 01–05. Coverage is 0001–0862, 0863–1241, 1242–1473, 1474–1671, and 1672–1789. Part 01 retains the original preamble; no transcript content was added, removed, or rewritten.
 
-All five GitHub blob IDs and byte sizes were verified against the local split files. Together the parts contain 4,811,133 bytes and reproduce the supplied source byte-for-byte with SHA-256 `5e3c5ac7f2566913b5a846c46b7da59bc936559c2a0acb3a505d3e84893f19a5`. This verifies fidelity to the supplied normalization, not original browser/UI formatting. MAIN and ALT both use this single common-ancestry source.
+All five GitHub blob IDs and byte sizes were verified against the local split files. Together the parts contain 4,811,133 bytes and reproduce the supplied source byte-for-byte with SHA-256 `5e3c5ac7f2566913b5a846c46b7da59bc936559c2a0acb3a505d3e84893f19a5`. This verifies fidelity to the supplied normalization, not original browser/UI formatting. ROOT and ASCENDANT (legacy `MAIN`/`ALT`) both use this single common-ancestry source.
