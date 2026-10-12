@@ -457,3 +457,12 @@
 - **Villy beach house:** completed on approved Divine-Realm coastline; two labs, aquatic complex/four slides, bar, stocked kitchen/storage, coconut/tiny-umbrella reserves, towel throne never for sitting.
 - **Order token hierarchy:** White → Bronze → Silver → Gold → Black → Dark Green; Dark Green is highest standard rank. Phill holds Dark Green; Villy's gag-issued token is Gold.
 - `token`/`report` were specific admissions-bureaucracy gags, not general Order procedure.
+
+## ALT-SYNC-20261012-012 additions
+**Palimpsest Arcana** — Phill's emerging personal Arcane-affinity formation. It preserves learned structural mana behaviors after direct exposure and understanding, without copying affinity identity or authority. First supported principle: asynchronous internal progression inside Phill-owned mana structures.
+
+**Sid / SMS (Simple Messaging Snake)** — Sid is the first bounded polymer memo/task-snake prototype, operating through recipient-intent connection routing with task, refusal, and reporting boundaries. “SMS” is the proposed family name for a future internal messaging architecture; it is not a released product or external teleportation service.
+
+**Liora** — An elven ranger in a normal C-grade Nevermore Floor-26 adventuring party. She knows the field mouse “Scout” is unusually intelligent and can read his taught Morse, but does not know he is Phill.
+
+**Wayfinder Node** — Old, inactive System-linked Floor-26 route infrastructure with a genuine interaction point; it offered a safer route to a defensible rest shelf. Its exact original function remains unestablished.
