@@ -16,7 +16,7 @@ User-supplied clean transcript, three chronological files:
    - turns 1092–1184
    - contains remaining executive offers, Minaga recruitment/interview/Independent Director appointment and exact current endpoint.
 
-The package ends exactly at the current ALT scene boundary: Phill and Minaga in the Level-100 inn side room, Minaga having agreed to meet the team, while Phill waits for Villy's reply to `Can our new Independent director visit?`.
+The package ends exactly at the legacy-ALT CP011 scene boundary: Phill and Minaga in the Level-100 inn side room, Minaga having agreed to meet the team, while Phill waits for Villy's reply to `Can our new Independent director visit?`.
 
 ## High-value Vex Inc source spans
 
@@ -58,7 +58,7 @@ Establishes negotiated packages for Villy, Jake, Aeon, Eve, Artemis, Art, Mira a
 
 ## Current-state authority
 
-`canons/ALT/00_CURRENT_STATE.md` is the live save-state. Where it records a later current status (e.g. current board, vacancy, current proposal state, current scene endpoint), use it over earlier prospective language in the transcript.
+`canons/ASCENDANT/00_CURRENT_STATE.md` is the live save-state. Where it records a later current status (e.g. current board, vacancy, current proposal state, current scene endpoint), use it over earlier prospective language in the transcript.
 
 ## Important “do not upgrade” cautions
 
@@ -71,4 +71,4 @@ Establishes negotiated packages for Villy, Jake, Aeon, Eve, Artemis, Art, Mira a
 
 ## Deviation handling
 
-The transcript contains several `[[...]]` corrections that restore previously established rules/facts after assistant drift. They are not treated here as new policy changes merely because double brackets were used. The ALT deviation-safeguard record should preserve the authoritative fact and identify the erroneous generated material as disregarded.
+The transcript contains several `[[...]]` corrections that restore previously established rules/facts after assistant drift. They are not treated here as new policy changes merely because double brackets were used. The ASCENDANT deviation-safeguard record should preserve the authoritative fact and identify the erroneous generated material as disregarded.
