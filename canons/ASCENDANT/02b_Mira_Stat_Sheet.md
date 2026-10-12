@@ -1,8 +1,8 @@
-\*\*BRANCH GUARD: ALT persistent canon only. Never use this file to update MAIN.\*\*
+\*\*BRANCH GUARD: ASCENDANT persistent canon only. Never use this file to update ROOT.\*\*
 
 \# MIRA (MIRAEL FEN) — STAT SHEET
 
-\*\*Purpose:\*\* Mira's living current mechanical state and chronological progression log, as a companion to \`02\_Phill\_Stat\_Sheet.md\`. \*\*Section 1 is maintained as current ALT live canon; Section 2 preserves progression/history. Current through ALT-CP-20261003-002 / ALT-SYNC-20261003-002.\*\*
+\*\*Purpose:\*\* Mira's living current mechanical state and chronological progression log, as a companion to \`02\_Phill\_Stat\_Sheet.md\`. \*\*Section 1 is maintained as current ASCENDANT live canon; Section 2 preserves progression/history. Exact mechanics are verified through ALT-CP-20261011-013 / ALT-SYNC-20261011-011; Mira remains 349/349/349 and no B-grade evolution is established. The ALT- prefix is retained as the historical durable-ID namespace from before the story-canon rename.\*\*
 
 \*\*Why this file exists:\*\* the original project brief only scoped a dedicated stat sheet for Phill. Mira's mechanical information was scattered across \`character\_registry.md\`, \`stats\_ledger.md\` (which tracks almost exclusively Phill's changes, mentioning Mira only where their stories intersect), and the two original continuity bibles. This file consolidates it into the same format as Phill's sheet, for consistency and easy reference.
 
@@ -32,7 +32,7 @@
 | Combat profile | Primarily archer; minimal melee (elite-level in both per the original bibles) |  
 | Magic | Wind (very high), Nature (high), Life (moderate–high); no special arcane affinity |
 
-\*\*Current level status:\*\* Race/Class/Profession \*\*349/349/349\*\* remains the last and current confirmed ALT state. Mira deliberately remained at the C-grade ceiling through Floors 81–94, and the promoted Floor-100 branch supplies no explicit B-grade evolution or replacement values. Reaching Floor 100 alone is not evidence of an evolution.
+\*\*Current level status:\*\* Race/Class/Profession \*\*349/349/349\*\* remains the last and current confirmed ASCENDANT state. Mira deliberately remained at the C-grade ceiling through Floors 81–94, and the promoted Floor-100 branch supplies no explicit B-grade evolution or replacement values. Reaching Floor 100 alone is not evidence of an evolution.
 
 \#\#\# 1.2 Path skills — \[The Living Hunt\]
 

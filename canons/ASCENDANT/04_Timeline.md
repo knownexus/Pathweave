@@ -1,4 +1,4 @@
-\*\*BRANCH GUARD: ALT persistent canon only. Never use this file to update MAIN.\*\*
+\*\*BRANCH GUARD: ASCENDANT persistent canon only. Never use this file to update ROOT.\*\*
 
 \# Timeline
 
