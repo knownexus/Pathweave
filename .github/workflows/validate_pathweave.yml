@@ -18,3 +18,33 @@ jobs:
           fetch-depth: 1
       - name: Validate routing, resumability and reference invariants
         run: python .github/scripts/validate_pathweave.py
+      - name: Validate transcript source hygiene
+        shell: bash
+        run: |
+          set -euo pipefail
+          source_dir="canons/ASCENDANT/transcript_archive/source_imports/2026-10-12"
+          archive_dir="$source_dir/superseded_partial_payload"
+
+          test -d "$archive_dir"
+          test -f "$archive_dir/README.md"
+
+          shopt -s nullglob
+          live_parts=("$source_dir"/*.xz.b64.part*)
+          if ((${#live_parts[@]} != 0)); then
+            printf 'Superseded split payload leaked into live source directory:\n%s\n' "${live_parts[@]}" >&2
+            exit 1
+          fi
+
+          archived_parts=("$archive_dir"/Comedic_Dialogue_Scene_2026-10-12_deduplicated.md.xz.b64.part*)
+          if ((${#archived_parts[@]} != 9)); then
+            printf 'Expected 9 superseded partial payload files, found %d\n' "${#archived_parts[@]}" >&2
+            exit 1
+          fi
+
+          for legacy_name in README_COMEDIC_DIALOGUE_TRANSCRIPT_SOURCE.md _DEDUPLICATION_RECEIPT.md; do
+            if [[ -e "$source_dir/$legacy_name" ]]; then
+              printf 'Superseded source artifact leaked into live source directory: %s\n' "$legacy_name" >&2
+              exit 1
+            fi
+            test -f "$archive_dir/$legacy_name"
+          done
