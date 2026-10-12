@@ -1,6 +1,6 @@
 # Vex Inc — Open Corporate Items
 
-**BRANCH GUARD:** ALT only.
+**BRANCH GUARD:** ASCENDANT persistent canon only. Never use this file to update ROOT.
 
 These are items the current ALT state/source explicitly leaves incomplete. Do not silently mark them completed because Vex Inc has templates, authority or plans that could accomplish them.
 

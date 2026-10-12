@@ -1,6 +1,6 @@
 # Vex Inc — Board & Governance
 
-**BRANCH GUARD:** ALT only.
+**BRANCH GUARD:** ASCENDANT persistent canon only. Never use this file to update ROOT.
 
 ## Five-seat board design
 
