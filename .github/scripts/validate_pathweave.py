@@ -331,6 +331,20 @@ for required in (
     if required not in asc_rules_head:
         error(f"ASCENDANT rules missing normalized POV marker {required!r}")
 
+for forbidden in (
+    "live Google Drive versions",
+    "read-only Drive refresh",
+):
+    if forbidden in asc_rules:
+        error(f"ASCENDANT rules reintroduced stale live backend wording: {forbidden!r}")
+for required in (
+    "GROUNDING_SHA",
+    "main:control/00_README_INDEX.md",
+    "read-only GitHub refresh",
+):
+    if required not in asc_rules:
+        error(f"ASCENDANT rules missing current GitHub runtime marker {required!r}")
+
 vex_source_map = read("canons/ASCENDANT/vex_inc/09_SOURCE_MAP.md")
 for forbidden in (
     "canons/ALT/00_CURRENT_STATE.md",
