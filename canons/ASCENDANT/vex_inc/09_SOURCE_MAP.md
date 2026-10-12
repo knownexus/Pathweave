@@ -1,6 +1,6 @@
 # Vex Inc — Source Map
 
-**BRANCH GUARD:** ALT only.
+**BRANCH GUARD:** ASCENDANT persistent canon only. Never use this file to update ROOT.
 
 ## Principal source package
 

@@ -1,6 +1,6 @@
 # Vex Inc — Executive Positions & Responsibilities
 
-**BRANCH GUARD:** ALT only.
+**BRANCH GUARD:** ASCENDANT persistent canon only. Never use this file to update ROOT.
 
 The executive framework was designed before appointments. A role exists because the company needs a function, not because a friend needs a title. Authority should match responsibility and may be added/changed only through legitimate organizational governance.
 

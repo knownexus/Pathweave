@@ -1,6 +1,6 @@
 # Vex Inc — Signed Contracts & Role Terms Register
 
-**BRANCH GUARD:** ALT only.
+**BRANCH GUARD:** ASCENDANT persistent canon only. Never use this file to update ROOT.
 
 ## Evidence rule
 
