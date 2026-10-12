@@ -2,7 +2,7 @@
 
 **Authority:** fast-reference mirror only. `01_Character_Bible.md` controls portrayal/knowledge and `03_Relationship_Map.md` controls relationships; newer PENDING corrections win. This mirror intentionally avoids inventing unestablished mechanics or personality detail.
 
-**Currentized through:** ALT-CP-20261011-013 / ALT-SYNC-20261011-011.
+**Currentized through:** ALT-CP-20261012-014 / ALT-SYNC-20261012-012.
 
 ## Current scene / knowledge
 - Location: Miranda's place in Haven, Earth. Present: Miranda, Jake, Phill in Vex fox form.
@@ -19,3 +19,7 @@
 - Miranda and Vex agreed to a light prank war: no real harm, no dragging uninvolved people into it, no breaking anything important; successful pranks permit retaliation.
 - Current unreverted gag: bright-pink sparkling desk; `OUR GLORIOUS LEADER` Jake portrait/banner; final revision shows regal Jake holding a scepter, Sylphie nesting in his hair, and a deep-crimson fur-mantled cape.
 - Jake knows the identity prank and is currently the main comedic target of the propaganda art.
+
+
+## ALT-SYNC-20261012-012 aftermath note
+- The first prank-art encounter concluded amicably. Miranda remains Vex's friend and bounded prank-war counterpart, still believes he is Jake's independent intelligent fox friend, and does not know he is Phill. The identity premise remains active; no reveal is scheduled.
