@@ -61,6 +61,13 @@ The common-ancestry evidence includes the recovered **Mira — Canon** source do
    - The supplied clean export retains 1,430 message blocks in source order after its stated removal of 715 duplicate user-capture blocks.
    - This is standalone literal evidence. It does not assert a checkpoint boundary or modify canon.
 
+10. Repository-hosted cleaned continuation — Comedic Dialogue Scene, 22:13:52 export:
+   - Ordered source parts: `transcript_archive/source_imports/2026-10-12/Comedic_Dialogue_Scene_2026-10-12T21-13-52-429Z_deduplicated_PART1.md` through `..._PART8.md`.
+   - Integrity/order manifest: `transcript_archive/source_imports/2026-10-12/README_COMEDIC_DIALOGUE_SCENE_221352_TRANSCRIPT_SOURCE.md`.
+   - The supplied export contained 347 transcript entries; 115 adjacent byte-identical duplicate entries were removed, leaving 232 retained entries in source order.
+   - The cleaned source was split only at transcript-entry boundaries for repository storage. Read Parts 1–8 in numeric order as one source.
+   - This is standalone transcript evidence. It does not assert a checkpoint boundary or modify canon.
+
 ## Active append rule
 
 The active append target is whatever `control/branch_registry.yaml` designates under `branches.ASCENDANT.transcript.active`. At this index revision that target is `canons/ASCENDANT/12_LIVE_RAW_TRANSCRIPT_PART3.md`. Do not append new turns to Part 2 merely because it was historically the active spool.
