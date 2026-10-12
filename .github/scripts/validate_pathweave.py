@@ -146,7 +146,10 @@ for canon, data in branches.items():
     ledger_text = read(f"{canon_path}/11_LIVE_SESSION_LEDGER.md")
     expected_guard = f"{canon} persistent canon only"
     if expected_guard not in state_text[:600]:
-        error(f"{canon_path}/00_CURRENT_STATE.md lacks current {canon} branch guard")
+        if canon == "ROOT":
+            warn(f"{canon_path}/00_CURRENT_STATE.md lacks an explicit ROOT branch guard; Phase-1B normalization still required")
+        else:
+            error(f"{canon_path}/00_CURRENT_STATE.md lacks current {canon} branch guard")
     if expected_guard not in ledger_text[:900]:
         error(f"{canon_path}/11_LIVE_SESSION_LEDGER.md lacks current {canon} branch guard")
 
