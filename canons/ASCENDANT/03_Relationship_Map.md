@@ -623,3 +623,8 @@ tial sync merges only the durable facts safely recorded in ALT-CP-20261004-003. 
 
 \#\#\# Phill & Jake — Miranda prank participation
 \- Existing brother-like/best-friend/chosen-family/non-romantic status is unchanged. Jake knowingly participated in preserving Phill's Vex identity from Miranda during this scene; this is a situational prank role, not a new relationship category.
+
+## ALT-SYNC-20261012-012 — source-supported relationship updates
+- **Phill ↔ Eve/Nevermore:** Their consensual weave deepened after Phill's cognitive-thread increase. They established a comfortable ~0.10% Nevermore-awareness bandwidth and the reciprocal boundary that Phill may help carry/process what Eve shares but does not take her decisions. “The wind in my leaves” is a mutually welcomed private relational image, not a claim of ownership or standing environmental control.
+- **Phill/Vex ↔ Miranda:** After the prank-art aftermath, Miranda and Vex remain friends and prank-war counterparts; she still believes Vex is Jake's independent, intelligent fox friend and does not know he is Phill. Jake remains knowingly complicit in the concealment.
+- **Scout ↔ Liora:** On Nevermore Floor 26, Liora has formed a warm, protective rapport with the field mouse she knows as Scout. She recognizes intelligence and can read his taught Morse, but does not know Phill's identity, capabilities, or connection to Eve.
