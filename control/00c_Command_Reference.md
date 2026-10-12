@@ -1,425 +1,288 @@
-\# Pathweave — Command Reference
+# Pathweave — Command Reference
 
-\*\*Purpose:\*\* shared, copy/paste-ready command cheat sheet for any Pathweave project chat.
+**Purpose:** copy/paste-ready controls for Pathweave sessions. Convenience reference only; `control/00b_Project_Instructions_and_Session_Rules.md`, `control/branch_registry.yaml`, and the selected canon's `07_Rules_and_System_Mechanics.md` are authoritative.
 
-\*\*Authority:\*\* convenience reference only. \`00b\_Project\_Instructions\_and\_Session\_Rules.md\`, \`00\_CANON\_BRANCHES.md\`, and \`07\_Rules\_and\_System\_Mechanics.md\` remain authoritative if wording ever conflicts.
+**Backend:** live GitHub `knownexus/Pathweave` on `main`. Current story-canon IDs are `ROOT` (legacy `MAIN`) and `ASCENDANT` (legacy `ALT`). Resolve `primary` and paths from `control/branch_registry.yaml`.
 
-\*\*Important:\*\* every registered persistent branch is a separate canon. \`PRIMARY\` is a movable global default pointer; the active branch and POV remain local to the current chat.
+## 1. Start / reload
 
-\---
+### Resume the default PRIMARY canon
 
-\#\# 1\. Start / branch commands
+```text
+[[start]]
+```
 
-\#\#\# Start or resume the default branch (current PRIMARY in a fresh chat)
+Read-only bootstrap. Pins one `main` HEAD SHA, resolves `primary`, loads current state/ledger/rules/relevant canon at that same SHA, then resumes from the exact durable endpoint. Does not checkpoint or sync.
 
-\`\`\`  
-\[\[start\]\]  
-\`\`\`
+### Reload current live GitHub state
 
-Loads the live Drive state for the active branch and resumes from its exact durable endpoint. In a fresh chat with no prior branch selection, it first resolves the current \`PRIMARY\` pointer from live \`00\_CANON\_BRANCHES.md\`. It does not create a checkpoint or sync.
+```text
+[[refresh]]
+```
 
-\#\#\# Start or switch to the current PRIMARY
+Read-only. Re-pins current `main`, reloads selected-canon state/ledger/rules/relevant canon, and reports conflicts with unsaved local events instead of overwriting them.
 
-\`\`\`  
-/canon primary  
-\`\`\`
+## 2. Canon selection / branch operations
 
-Resolves the current \`PRIMARY\` pointer, selects that branch for this chat, and performs startup/grounding from its live Drive files.
+```text
+/canon primary
+/canon root
+/canon ascendant
+/canonstatus
+/branch list
+```
 
-\#\#\# Start or switch to any named branch
+`MAIN` and `ALT` may appear in historical IDs and older records; current canonical story-canon names are `ROOT` and `ASCENDANT`.
 
-\`\`\`  
-/canon alt  
-\# or: /canon main  
-\# or: /canon \<BRANCH\_ID\>  
-\`\`\`
+Create/promote examples:
 
-Selects that exact registered branch for this chat and performs startup/grounding from its own independent file map. You do not need to send \`\[\[start\]\]\` first.
+```text
+/branch create DARK
+/branch create TEST from ASCENDANT
+/branch promote ASCENDANT
+```
 
-\#\#\# Check which persistent branch this chat is using
+Creation forks from a verified durable endpoint into an independent `canons/<ID>/` path and registers it. Promotion moves only `branch_registry.yaml:primary`; it does not merge, rename, rebase, copy or delete story canons.
 
-\`\`\`  
-/canonstatus  
-\`\`\`
+## 3. Durable save / maintenance
 
-Reports the session-local active branch, whether it is PRIMARY, and its durable checkpoint/sync status. Read-only; it does not change canon.
+### Quick save
 
-\#\#\# List persistent branches  
-\`\`\`  
-/branch list  
-\`\`\`  
-Lists every registered branch and identifies the current PRIMARY. Read-only.
+```text
+[[checkpoint]]
+```
 
-\#\#\# Create a new persistent branch from the active branch  
-\`\`\`  
-/branch create DARK  
-\`\`\`  
-Forks a new independent branch from the active branch's verified durable endpoint, copies the complete mutable canon and \*\*verbatim transcript ancestry\*\* through the fork, registers the new file map, verifies it, then selects the new branch.
+Updates selected-canon current state, appends a PENDING ledger entry, records/guards transcript coverage, verifies the write and does **not** perform a full long-term canon merge.
 
-\#\#\# Create from another named branch  
-\`\`\`  
-/branch create TEST from ALT  
-\`\`\`  
-Forks from the named source branch's latest verified durable Drive endpoint. It never silently borrows unsaved events from a different chat or branch.
+### Full canon synchronization
 
-\#\#\# Promote a branch to PRIMARY  
-\`\`\`  
-/branch promote ALT  
-\`\`\`  
-Moves the global \`PRIMARY\` pointer to that registered branch and selects it in the current chat after verification. This is a pointer move only: no merge, rename, rebase, copy, or deletion occurs, and the former primary remains accessible by its own branch ID.
+```text
+[[sync]]
+```
 
-\---
+Checkpoints unsaved live changes first, merges every safe PENDING delta into its authority files, updates mirrors after higher-authority sources, verifies targets, marks only verified items MERGED, and preserves uncertain/failed items as PENDING/PARTIAL.
 
-\#\# 2\. Save / maintenance commands
+### Full handoff
 
-\#\#\# Quick durable save
+```text
+handoff
+```
 
-\`\`\`  
-\[\[checkpoint\]\]  
-\`\`\`
+Performs the durable checkpoint/sync/verification procedure before leaving a long chat and reports checkpoint/sync IDs plus unresolved PENDING/provenance items.
 
-Saves the exact current endpoint to the active branch current-state file and appends a PENDING checkpoint to that branch's live ledger. It does not perform a full long-term canon merge.
+### Read-only audit
 
-\#\#\# Full canon sync
+```text
+changelog
+give me updates
+```
 
-\`\`\`  
-\[\[sync\]\]  
-\`\`\`
+Produces a human-readable canon change report. Read-only unless Phill explicitly requests maintenance.
 
-Checkpoints unsaved live changes if needed, merges every safe PENDING change into the active branch's long-term canon, updates affected character mirrors, and verifies each write before marking it merged. Uncertain items remain PENDING.
+## 4. Non-canon sandbox
 
-\#\#\# Reload newer Drive state without writing
+### Enter
 
-\`\`\`  
-\[\[refresh\]\]  
-\`\`\`
+```text
+/noncanon
+```
 
-Re-reads the active branch's live Drive state, ledger, rules, and relevant canon. Useful when another chat has checkpointed or synced newer material. Read-only; it does not advance the story.
+Temporarily branches presentation/continuity from the selected persistent canon. Sandbox events do not update persistent current state, ledger, stat sheets, relationships, timeline or other canon. Visible sandbox chat may still be archived in `transcripts/12b_NONCANON_RAW_TRANSCRIPT.md`.
 
-\#\#\# Full handoff before leaving a long chat
+### End and discard
 
-\`\`\`  
-handoff  
-\`\`\`
+```text
+/endnoncanon
+```
 
-Performs a checkpoint, syncs all safe pending changes, verifies the exact scene endpoint, and returns the checkpoint/sync IDs plus any unresolved pending items.
+Returns to the durable endpoint of the same persistent canon. Sandbox content is not imported automatically.
 
-\#\#\# Produce a human-readable canon audit
+## 5. Narrative POV controls
 
-\`\`\`  
-changelog  
-\`\`\`
+### Report current POV
 
-Produces a change report showing affected canon files, old → new values where applicable, thread changes, checkpoint range, and uncertainties. It does not itself change canon.
+```text
+/pov
+```
 
-Equivalent wording:
+Read-only presentation control.
 
-\`\`\`  
-give me updates  
-\`\`\`
+### Sticky character-limited POV
 
-\---
+```text
+/pov Jake
+/pov Artemis
+```
 
-\#\# 3\. Non-canon sandbox
+Replace the name with another unambiguous established character/alias. The chosen POV remains active until changed.
 
-\#\#\# Enter temporary non-canon mode
+### One-reply POV
 
-\`\`\`  
-/noncanon  
-\`\`\`
+```text
+/pov once Jake
+/pov once Mira
+```
 
-Branches temporarily from the currently selected persistent canon. Sandbox events are not written to any persistent branch's current state, ledger, raw transcript, stat sheets, relationship files, timeline, or other canon file. The \*\*literal visible sandbox conversation is still archived\*\* in shared \`12b\_NONCANON\_RAW\_TRANSCRIPT.md\`; that archive is never canon authority.
+The next actual roleplay reply uses that limited perspective, then returns to the previous POV.
 
-\#\#\# End and discard the sandbox
+### Return to ensemble/external camera
 
-\`\`\`  
-/endnoncanon  
-\`\`\`
+```text
+/pov scene
+/pov default
+```
 
-Discards the sandbox continuity and returns to the durable endpoint of the same persistent branch it came from. The \`/endnoncanon\` exchange closes the dedicated non-canon transcript; subsequent turns resume in the persistent branch transcript.
+POV affects presentation only. It never transfers private knowledge. `/pov Phill` may follow Phill's senses/attention and observable reactions, but never invents his private thoughts, meaningful choices or defining conclusions.
 
-\---
+Plain unprefixed roleplay text is spoken by the currently followed character. Explicit action/OOC/retcon/messaging prefixes keep their own meanings and take precedence.
 
-\#\#\# Transcript retention  
-Every visible user message and every visible assistant message is preserved verbatim in exactly one transcript destination: persistent-branch chat → that branch's own \`12\_LIVE\_RAW\_TRANSCRIPT.md\`; active \`/noncanon\` → shared \`12b\_NONCANON\_RAW\_TRANSCRIPT.md\`. New branches inherit an exact copy of their parent's transcript through the fork, then append independently. This includes OOC/maintenance messages and visible assistant progress updates, not just roleplay. Hidden instructions, private reasoning, and tool internals are excluded.
+## 6. Vex-chat messaging
 
-\#\# 4\. Narrative POV controls
+### DM
 
-\#\#\# Report the current POV setting
+```text
+-Jake: You free?
+```
 
-\`\`\`  
-/pov  
-\`\`\`
+General form: `-Name: message`. This is a private Phill → recipient Vex message, not spoken dialogue.
 
-Read-only presentation control; it does not advance the scene.
+### Group
 
-\#\#\# Use Jake as the sticky third-person-limited POV
+```text
+-gamerz: Anyone want food?
+```
 
-\`\`\`  
-/pov Jake  
-\`\`\`
+General form: `-GroupName: message`. Group visibility remains limited to established group members.
 
-Replace \`Jake\` with another unambiguous established character name or alias when desired. The chosen POV remains active until changed.
+Displayed Vex messages use the sender's canon-established icon when one exists. Do not invent icons. DM/group visibility is strict.
 
-Example:
+## 7. Chosen-Covenant messaging with Artemis
 
-\`\`\`  
-/pov Artemis  
-\`\`\`
+These controls use the established Phill↔Artemis Covenant rules in canon. They do not expand the channel beyond what the authority files establish.
 
-\#\#\# Use a POV for one roleplay reply only
+### Attention knock only
 
-\`\`\`  
-/pov once Jake  
-\`\`\`
+```text
+~Artemis
+```
 
-The next actual roleplay reply uses Jake's limited perspective, then automatically returns to the prior POV.
+Requests Artemis's attention through the consent-gated Covenant channel without sending message content.
 
-Example:
+### Single-step private message
 
-\`\`\`  
-/pov once Mira  
-\`\`\`
+```text
+~Artemis: Are you busy?
+```
 
-\#\#\# Return to normal ensemble/external camera
+Phill's deliberate words are delivered after the consent-gated channel opens; at most Artemis's immediate reply is rendered, then the scene stops for Phill.
 
-\`\`\`  
-/pov scene  
-\`\`\`
+### Extended-scene message for that turn
 
-Equivalent:
+```text
+~Artemis+: Come find me when you're free.
+```
 
-\`\`\`  
-/pov default  
-\`\`\`
+Same private Covenant rules, but normal longer roleplay generation may continue after the exchange for that turn only.
 
-\*\*POV does not transfer knowledge.\*\* NPC private thoughts shown to the player remain private unless disclosed in-story. \`/pov Phill\` may follow Phill's senses/attention and observable reactions, but never invents his private thoughts, meaningful choices, or defining conclusions.
+Covenant messaging is messaging, not spoken dialogue, passive thought-reading, emotional sharing or automatic location access.
 
-\#\#\# Plain text \= followed character speaking  
-\`\`\`  
-You have got to be kidding me.  
-\`\`\`  
-Plain, unprefixed roleplay text is spoken by the currently followed character. With \`/pov scene\`, \`/pov default\`, or \`/pov Phill\`, that is Phill. With \`/pov Jake\`, the line is Jake's; with \`/pov once Mira\`, the line is Mira's for that one roleplay turn. Explicit prefixes/controls (\`\*...\*\`, \`((...))\`, \`\[\[...\]\]\`, \`-Name:\`, \`\~Artemis:\` etc.) keep their own meanings and take precedence.  
-\---
+## 8. OOC / actions / retcons
 
-\#\# 5\. Vex messaging
+### Character action / narration
 
-\#\#\# Send Phill → Jake Vex DM
+```text
+*I walk over to Jake.*
+```
 
-\`\`\`  
-\-Jake: Message text here  
-\`\`\`
+Single asterisks indicate character action/narration. During RP, plain text after an action remains spoken dialogue by the currently followed character unless another explicit prefix/control changes that.
 
-This is a private Vex message, not spoken dialogue. Replace the message text as needed.
+### OOC instruction/comment
 
-Example:
-
-\`\`\`  
-\-Jake: You free?  
-\`\`\`
-
-\#\#\# Send a Vex group message
-
-\`\`\`  
-\-gamerz: Message text here  
-\`\`\`
-
-This sends to the established \`gamerz\` group. Group visibility remains limited to group members.
-
-Example:
-
-\`\`\`  
-\-gamerz: Anyone want food?  
-\`\`\`
-
-General form is \`-Name: message\` for a DM or \`-GroupName: message\` for a group chat.
-
-\---
-
-\#\# 6\. Chosen-Covenant messaging with Artemis
-
-\#\#\# Knock / request Artemis's attention only
-
-\`\`\`  
-\~Artemis  
-\`\`\`
-
-No message content is sent; this is only the private Covenant attention request.
-
-\#\#\# Send one private Covenant message and stop after Artemis's immediate reply
-
-\`\`\`  
-\~Artemis: Message text here  
-\`\`\`
-
-Single-step mode. Phill's exact deliberate words are delivered after the consent-gated channel opens; at most Artemis's immediate reply is rendered, then the scene stops for Phill.
-
-Example:
-
-\`\`\`  
-\~Artemis: Are you busy?  
-\`\`\`
-
-\#\#\# Send a Covenant message with extended scene generation for that turn
-
-\`\`\`  
-\~Artemis+: Message text here  
-\`\`\`
-
-The same private Covenant rules apply, but normal longer roleplay generation may continue after the exchange for that turn only.
-
-Example:
-
-\`\`\`  
-\~Artemis+: Come find me when you're free.  
-\`\`\`
-
-\---
-
-\#\# 7\. OOC, actions, and retcons
-
-\#\#\# OOC instruction/comment
-
-\`\`\`  
-((OOC instruction here))  
-\`\`\`
+```text
+((Keep this scene light and domestic.))
+```
 
 Never becomes an in-story event or character knowledge.
 
-Example:
+### Explicit canon retcon / replacement
 
-\`\`\`  
-((Keep this scene light and domestic.))  
-\`\`\`
+```text
+[[Jake did not hear that conversation.]]
+```
 
-\#\#\# Phill action / narration
+Any double-bracket content other than the four exact reserved controls below is an explicit canon replacement/retcon:
 
-\`\`\`  
-\*I walk over to Jake.\*  
-\`\`\`
+```text
+[[start]]
+[[checkpoint]]
+[[sync]]
+[[refresh]]
+```
 
-Single asterisks indicate Phill's in-character action/narration.
+The reserved controls must stand alone (case-insensitive after trimming). For example, `[[checkpoint this relationship change]]` is **not** the checkpoint command; it is parsed as a retcon/replacement instruction.
 
-\#\#\# Explicit canon retcon / replacement
+## 9. Natural-language maintenance conveniences
 
-\`\`\`  
-\[\[Replacement canon text here\]\]  
-\`\`\`
+Exact bracket controls are preferred when zero ambiguity matters, but ordinary requests such as these can be understood in context:
 
-Any double-bracket content other than the four exact reserved controls (\`\[\[start\]\]\`, \`\[\[checkpoint\]\]\`, \`\[\[sync\]\]\`, \`\[\[refresh\]\]\`) is an explicit canon retcon/replacement.
+```text
+checkpoint
+save state
+sync canon
+merge canon
+handoff
+changelog
+give me updates
+```
 
-Example:
+## 10. Fast-start recipes
 
-\`\`\`  
-\[\[Jake did not hear that conversation.\]\]  
-\`\`\`
+Fresh chat, current PRIMARY:
 
-\*\*Warning:\*\* the reserved controls must be sent exactly. For example, this is NOT a checkpoint command:
+```text
+[[start]]
+```
 
-\`\`\`  
-\[\[checkpoint this relationship change\]\]  
-\`\`\`
+Fresh chat, named canon:
 
-Because it is not the exact reserved command, it is parsed as a retcon instead.
+```text
+/canon ascendant
+# or
+/canon root
+```
 
-\---
+Check active/default status without changing canon:
 
-\#\# 8\. Natural-language maintenance triggers
+```text
+/canonstatus
+```
 
-These are accepted convenience phrases, but the exact bracket controls above are preferred when you want zero ambiguity.
+Save and keep playing:
 
-\#\#\# Checkpoint
+```text
+[[checkpoint]]
+```
 
-\`\`\`  
-checkpoint  
-\`\`\`
+Fully merge safe pending canon before moving chats:
 
-or
+```text
+[[sync]]
+```
 
-\`\`\`  
-save state  
-\`\`\`
+or use:
 
-\#\#\# Full sync
+```text
+handoff
+```
 
-\`\`\`  
-sync canon  
-\`\`\`
+## 11. Safety reminders
 
-or
-
-\`\`\`  
-merge canon  
-\`\`\`
-
-\#\#\# Handoff
-
-\`\`\`  
-handoff  
-\`\`\`
-
-\#\#\# Changelog
-
-\`\`\`  
-changelog  
-\`\`\`
-
-or
-
-\`\`\`  
-give me updates  
-\`\`\`
-
-\---
-
-\#\# 9\. Fast-start recipes
-
-\#\#\# Fresh chat — resume current PRIMARY
-
-\`\`\`  
-\[\[start\]\]  
-\`\`\`
-
-\#\#\# Fresh chat — resume a named branch directly
-
-\`\`\`  
-/canon alt  
-\# or: /canon main  
-\# or: /canon \<BRANCH\_ID\>  
-\`\`\`
-
-\#\#\# Check active/PRIMARY status without changing anything
-
-\`\`\`  
-/canonstatus  
-\`\`\`
-
-\#\#\# Save now but keep playing
-
-\`\`\`  
-\[\[checkpoint\]\]  
-\`\`\`
-
-\#\#\# Fully merge everything before moving to another chat
-
-\`\`\`  
-\[\[sync\]\]  
-\`\`\`
-
-or, for a complete end-of-chat handoff:
-
-\`\`\`  
-handoff  
-\`\`\`
-
-\---
-
-\#\# 10\. Scope / safety notes
-
-\- Branch selection is session-local. A fresh chat defaults to the branch currently named by \`PRIMARY\`; use \`/canon \<BRANCH\_ID\>\` to select a specific registered branch.  
-\- Persistent branches never automatically merge or inherit post-fork changes from each other.  
-\- \`\[\[checkpoint\]\]\`, \`\[\[sync\]\]\`, and \`\[\[refresh\]\]\` operate only on the active persistent branch.  
-\- \`/noncanon\` never writes sandbox material into any persistent branch's canon or transcript. Its exact visible conversation is retained only in shared \`12b\_NONCANON\_RAW\_TRANSCRIPT.md\`.  
-\- POV controls affect presentation only, not canon or knowledge.  
-\- Vex and Covenant messages are messaging channels, not spoken dialogue.  
-\- If this cheat sheet ever conflicts with the live operating manual, the live operating manual wins.  
+- Never route from `00_CANON_BRANCHES.md`; it is a deprecated compatibility note.
+- Never let Drive/Project snapshots override live GitHub.
+- Never mix ROOT and ASCENDANT mutable state.
+- `[[checkpoint]]`, `[[sync]]`, and `[[refresh]]` operate only on the active persistent canon.
+- `/noncanon` never promotes sandbox events automatically.
+- POV changes presentation only, not canon or knowledge.
+- Vex and Covenant messages are messaging channels, not spoken dialogue.
+- Never reconstruct missing transcript text.
+- Never claim a write succeeded without rereading/verifying the resulting GitHub state.
