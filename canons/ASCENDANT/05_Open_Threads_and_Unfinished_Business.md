@@ -532,3 +532,13 @@ This overlay records current post-CP012 status for threads materially changed si
 \#\# ALT-SYNC-20261011-011 — live open-thread update
 \- \*\*Miranda/Vex identity reveal — OPEN / ACTIVE.\*\* The planned meeting itself has happened: Miranda now regards Vex as a fully intelligent friend, has seen the false `Vex — Fox — Level 119` presentation and combat competence, and entered a bounded prank war with him. She still believes Phill and Vex are separate, reinforced by Phill's convincing human-Phill departure presentation. Reveal timing remains entirely Phill's choice; do not auto-resolve it.
 \- \*\*Miranda↔Vex prank war — OPEN / LIGHT SOCIAL THREAD.\*\* Rules currently established: no real harm, no dragging uninvolved people into it, no breaking anything important; retaliation is allowed after a successful prank. Current propaganda-desk/banner gag remains unreverted at the sync endpoint.
+
+## ALT-SYNC-20261012-012 — newly open / explicitly unresolved
+- **Palimpsest Arcana:** formation is initiated; only its limited mana-structural principle is established. Further imprints, synthesis, limits, and practical applications require actual play/testing.
+- **Eel racing:** governance review was requested; ownership, welfare, betting, anti-doping, sponsorship, and commissioner-conflict questions remain unresolved. Do not assume a formal league exists.
+- **Founder compensation:** agreed operating terms await appropriate Vex governance documentation.
+- **Snake platform:** Sid is a successful internal prototype. Consumer plush, training assistant, departmental-snake, crafting, production, privacy, liability, and external-version work remain proposals or development work; do not treat them as deployed systems. External models exclude connection travel.
+- **Sylphie employment:** she entered an interview discussion for a possible Event Experience Coordinator-type role; no final hire, compensation, or role acceptance is recorded.
+- **R&D facility:** Morenaga/Arnold are to develop requirements and surface any budget delta; no dedicated facility is approved or built.
+- **Nevermore educational/distribution proposal:** Eve is actively drafting it; no executed partnership is established.
+- **Floor 26:** Scout is travelling with Liora's enlarged party. Their identities, the Wayfinder infrastructure's exact purpose, and the next route/encounter remain open.
