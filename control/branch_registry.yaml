@@ -26,6 +26,7 @@ branches:
       character_sheets: canons/ASCENDANT/character_sheets/00_Character_Sheets_INDEX.md
       skill_sheets: canons/ASCENDANT/skill_sheets/00_SKILL_SHEETS_INDEX.md
       vex_inc: canons/ASCENDANT/vex_inc/00_VEX_INC_INDEX.md
+      order_academy: canons/ASCENDANT/reference/Order_Academy_Academic_Standards.md
     transcript:
       index: canons/ASCENDANT/12_TRANSCRIPT_INDEX.md
       active: canons/ASCENDANT/12_LIVE_RAW_TRANSCRIPT_PART2.md
