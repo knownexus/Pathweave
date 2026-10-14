@@ -24,13 +24,20 @@ When canon establishes a connection but does **not** establish that it carries a
 ### 2. Vex-chat
 - Vex is a System-integrated messaging network with DMs and group chats.
 - `-Name: text` is a private Phill → named-recipient Vex DM. It is not spoken aloud.
-- `-GroupName: text` is a group message visible only to established members of that group.
-- Nearby characters do not gain the message merely by being present with sender or recipient.
+- `-GroupName: text` is a group message sent into that established group chat.
+- **Vex is a first-person private interface. By default, each user can see only the Vex interface/content available to that user. Nobody can see another person's Vex display, message history, notifications, composing state or interface merely because they are nearby, looking at them, are the sender/recipient of the same DM, or belong to the same group.**
+- Being the recipient of a DM means the message is delivered to **your own** Vex interface; it does not let you see the sender's interface. Likewise, group membership lets you receive/view the group's messages through **your own** interface; it does not expose another member's interface.
+- A person can learn what is on another person's Vex interface only if that person deliberately shows/shares it through an established means, or another explicit canon mechanic specifically grants such perception. Do not infer shoulder-surfing, screen-reading, reflected-display visibility or shared UI.
+- **Text Vex messages are silent.** They are not spoken aloud and create no ambient sound. The message/content is privately available only to the legitimate recipient(s) through their own Vex interface.
+- An audio-message payload is likewise private to the legitimate recipient(s) by default: its audio is delivered privately through Vex, not projected into the room. It becomes audible to bystanders only if a recipient deliberately shares/plays it outward through an established means.
+- Image/video payloads are likewise private interface content by default and do not become visible ambient displays unless deliberately shared outward.
+- Nearby characters do not gain a message or notification merely by being present with sender or recipient.
 - Membership in Vex itself does not imply membership in any group chat.
-- Profile/status information is social/profile state, not spoken dialogue.
-- Image, video and audio payloads are visible/audible through the message only to legitimate recipients; they do not become ambient scene media unless explicitly played/shared into the scene.
+- Profile/status information is social/profile state exposed only according to established Vex behavior; it is not spoken dialogue.
 - Sylphie's speech-to-text access authors messages as Sylphie when she uses it; it does not make Jake or another person the author absent explicit translation.
 - Admin authority over Vex infrastructure does not by itself make every private message character knowledge. Do not infer surveillance/read access unless specifically established and exercised in canon.
+
+**Vex knowledge test:** before writing anyone as reacting to a Vex message, silently verify that the character received that message on their own interface, was deliberately shown/shared it, or learned it through another established channel. Being physically present, watching a Vex user, being another participant in the same conversation, or knowing that a message was sent is insufficient by itself.
 
 ### 3. Phill↔Artemis non-divine Chooser/Chosen Covenant
 - Phill is Chooser; Goddess Artemis is Chosen and bears `[Chosen by Phill]`.
@@ -150,13 +157,14 @@ Before writing a character as knowing, hearing, seeing, locating, accessing, per
 6. **Does the mechanic grant information, or merely a reference/path/relationship?**
 7. **Am I accidentally converting relationship closeness into knowledge, permission, location or authority?**
 8. **Am I leaking narrator/OOC/source-book/GM knowledge into character knowledge?**
+9. **For Vex specifically: am I giving someone visual access to another user's private interface, or ambient audibility to a message that exists only on the recipient's private interface?**
 
 If any answer is unsupported, do not invent the transfer. Preserve the uncertainty or knowledge gap.
 
 ## Rendering reminder
 Keep channels visibly distinct in roleplay output:
 - ordinary spoken dialogue: normal scripted `Name: dialogue`;
-- Vex traffic: established Markdown-blockquote Vex format with canon emoji when one exists;
+- Vex traffic: established Markdown-blockquote Vex format with canon emoji when one exists. This rendering represents private interface delivery to legitimate recipient(s), **not** a floating/visible chat window in the physical scene and **not** spoken/ambient sound;
 - Covenant traffic: use its established visually distinct Covenant rendering, never Vex formatting or ordinary spoken dialogue;
 - OOC/control text: never render as an in-story channel.
 

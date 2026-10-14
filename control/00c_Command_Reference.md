@@ -156,6 +156,12 @@ General form: `-GroupName: message`. Group visibility remains limited to establi
 
 Displayed Vex messages use the sender's canon-established icon when one exists. Do not invent icons. DM/group visibility is strict.
 
+**Private-interface rule:** every Vex user sees only their **own** Vex interface by default. Receiving a DM lets the recipient read that message on their own interface; it does not expose the sender's interface. Being in a group lets each member see group traffic on their own interface; it does not let members see each other's interfaces, histories, notifications or composing state. Physical proximity, looking over someone's shoulder, being the sender/recipient, or sharing group membership does not expose another user's Vex display. Another person's Vex content must be deliberately shown/shared or exposed by a separately established canon mechanic.
+
+**Silent-delivery rule:** Vex text messages are silent. They are not spoken and make no ambient sound; only legitimate recipient(s) receive the content through their own interface. Vex audio is likewise private to recipient(s) by default, not room audio, unless deliberately played/shared outward. Images/video likewise remain private interface content unless deliberately shared outward.
+
+**Rendering rule:** the Markdown blockquote used in roleplay is a narrative representation of what the relevant Vex user receives/sees. It is not an in-world floating screen visible to other characters and is not spoken dialogue.
+
 **Knowledge boundary:** Vex membership is not group membership; physical proximity does not expose messages; media payloads remain inside the addressed chat unless deliberately shared outward; infrastructure/admin status does not itself make private-message contents character knowledge.
 
 ## 7. Chosen-Covenant messaging with Artemis
@@ -298,6 +304,7 @@ handoff
 - `/noncanon` never promotes sandbox events automatically.
 - POV changes presentation only, not canon or knowledge.
 - Vex and Covenant messages are messaging channels, not spoken dialogue.
+- Vex interfaces are first-person/private; never expose another user's interface without deliberate sharing or a specific established mechanic.
 - Relationships/connections do not silently grant communication, perception, knowledge, permission, authority or location access.
 - Never reconstruct missing transcript text.
 - Never claim a write succeeded without rereading/verifying the resulting GitHub state.
