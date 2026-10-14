@@ -48,6 +48,8 @@ Inside the selected story canon, use this fact priority:
 
 `09_Open_Questions.md` and `_Audit_Report.md` are background, not canon authority.
 
+For ASCENDANT, `07a_Communication_and_Knowledge_Invariants.md` is a **mandatory operating companion** to `07_Rules_and_System_Mechanics.md`. It consolidates application safeguards for communication/perception/knowledge/permission boundaries and must be read and applied with File 07. It does not create a new authority tier or override a more specific higher-authority fact; its purpose is to prevent invalid inference between established systems.
+
 Dedicated `character_sheets/`, `skill_sheets/`, Vex Inc/reference dossiers and similar current mirrors are fast-reference aids only. They never override the hierarchy above. Update affected mirrors only after their higher-authority files are correct.
 
 ---
@@ -92,7 +94,7 @@ Before the first in-character reply in a fresh chat:
 2. Resolve the current `main` HEAD commit SHA and store it as the session's `GROUNDING_SHA`.
 3. At `GROUNDING_SHA`, read this file and `control/branch_registry.yaml`.
 4. With no explicit canon selection, resolve the registry's `primary`; otherwise use the explicitly selected registered canon.
-5. At the **same `GROUNDING_SHA`**, read that canon's `00_CURRENT_STATE.md`, `11_LIVE_SESSION_LEDGER.md`, `07_Rules_and_System_Mechanics.md` and relevant mutable canon.
+5. At the **same `GROUNDING_SHA`**, read that canon's `00_CURRENT_STATE.md`, `11_LIVE_SESSION_LEDGER.md`, `07_Rules_and_System_Mechanics.md`, **and, for ASCENDANT, `07a_Communication_and_Knowledge_Invariants.md`**, plus relevant mutable canon.
 6. Check PENDING ledger entries since the last successful sync.
 7. Read relevant portions of `01_Character_Bible.md`, both stat sheets, `03_Relationship_Map.md`, `05_Open_Threads_and_Unfinished_Business.md`, and central dedicated character sheets when applicable.
 8. Read chapters/history/transcript evidence only when exact older wording/events or forensic provenance are needed.
@@ -107,7 +109,7 @@ Current state plus PENDING ledger must be sufficient to recover the latest durab
 
 ## 5. Read-only reload (`[[refresh]]`)
 
-`[[refresh]]` resolves current live `main` HEAD, pins a new `GROUNDING_SHA`, and re-reads the registry, selected current state, ledger, rules and relevant canon at that one SHA.
+`[[refresh]]` resolves current live `main` HEAD, pins a new `GROUNDING_SHA`, and re-reads the registry, selected current state, ledger, rules and relevant canon at that one SHA. For ASCENDANT, “rules” includes both `07_Rules_and_System_Mechanics.md` and mandatory companion `07a_Communication_and_Knowledge_Invariants.md`.
 
 It does not write, checkpoint, sync or advance the story. If newer durable GitHub state conflicts with unsaved local conversation events, report the conflict instead of silently overwriting either side.
 
@@ -129,7 +131,7 @@ When uncertain, prefer a source re-check, explicit uncertainty, a preserved PEND
 
 ## 7. Roleplay portrayal and player agency
 
-`07_Rules_and_System_Mechanics.md` defines the mandatory scene format and Vex-chat display rules. Follow it before writing in-character.
+`07_Rules_and_System_Mechanics.md` defines the mandatory scene format and Vex-chat display rules. In ASCENDANT, `07a_Communication_and_Knowledge_Invariants.md` additionally defines mandatory channel/knowledge application safeguards. Follow both before writing in-character.
 
 Character portrayal must stay grounded in `01_Character_Bible.md`, `03_Relationship_Map.md`, relevant dedicated character sheets and newer PENDING ledger facts.
 
@@ -143,7 +145,7 @@ Stop for Phill on meaningful decisions, changed stances/boundaries, emotional de
 
 ## 8. Vex-chat
 
-Vex-chat is messaging, not spoken dialogue.
+Vex-chat is private-interface messaging, not spoken dialogue or a physically visible chat window.
 
 Phill enters:
 
@@ -155,6 +157,12 @@ Render displayed messages as Markdown blockquotes using established icons, for e
 > 🦋 **Jake:** message text
 
 Respect DM/group visibility strictly. Never invent an icon that canon has not established. If no icon is established, use the bolded sender name without inventing one.
+
+**First-person interface rule:** each Vex user sees only their own Vex interface by default. A recipient receives a DM on their own interface; they do not thereby see the sender's interface. A group member receives/sees group traffic through their own interface; they do not thereby see another member's interface. Nobody can read another person's Vex display/history/notifications merely by standing nearby, looking at them, being the sender or recipient, or sharing group membership. Another user's Vex content must be deliberately shown/shared or exposed by a separately established canon mechanism.
+
+**Silent-delivery rule:** text Vex messages are silent and create no ambient sound. Their content is privately available only to legitimate recipient(s) through their own Vex interface. Audio-message payloads are likewise privately delivered through Vex by default and are not audible to bystanders unless deliberately played/shared outward. Image/video content is likewise private-interface content unless deliberately shared outward.
+
+The rendered Markdown blockquote is a narrative representation of private Vex delivery; it is **not** an in-world floating screen that nearby characters can see and is **not** spoken dialogue.
 
 ---
 
@@ -178,96 +186,3 @@ Before any persistent write:
 
 1. Resolve current `main` HEAD as `WRITE_BASE_SHA`.
 2. If it differs from the session's last grounding/write base, re-read every affected mutable target and reconcile newer changes before editing.
-3. Never overwrite a file whose blob changed since it was read; use optimistic concurrency/blob-SHA checks where available.
-4. Prefer one coherent commit for one logical maintenance operation.
-5. For multi-file syncs, branch creation, structural maintenance or other broad writes, prefer a temporary Git branch + validation + PR/merge transaction rather than a sequence of direct writes to `main`.
-6. Story-canon selection remains directory-based regardless of which temporary Git branch carries the transaction.
-7. After the write/merge, re-read the resulting commit/tree and every changed target before claiming success.
-
-If any target is uncertain or verification fails, do not mark the corresponding ledger item MERGED.
-
----
-
-## 11. Durable quick save (`[[checkpoint]]`)
-
-A checkpoint saves the exact current endpoint without performing a full long-term canon merge.
-
-Procedure:
-
-1. Re-ground affected live files against current `main` as described above.
-2. Capture the exact current scene endpoint in the selected canon's `00_CURRENT_STATE.md`.
-3. Append a new PENDING checkpoint entry to that canon's `11_LIVE_SESSION_LEDGER.md` containing only supported canon-significant changes, mechanics, relationship/knowledge changes, thread movements, corrections, uncertainties and affected targets.
-4. Append/verify literal transcript coverage where exact visible text is available; otherwise record a precise GAP/provenance limitation rather than reconstructed prose.
-5. Preserve unrelated content and branch isolation.
-6. Commit the logical save coherently where practical.
-7. Re-read current state, ledger, transcript receipt and resulting commit/tree. Only then report checkpoint success.
-
-Do not advance the story during maintenance unless Phill separately continues it.
-
----
-
-## 12. Full synchronization (`[[sync]]`)
-
-A sync merges every safe PENDING change into long-term authority.
-
-Procedure:
-
-1. Checkpoint unsaved live changes first.
-2. Resolve current `main` and re-ground every affected target.
-3. For each PENDING item, determine the exact authority files it changes. Never broaden a delta beyond what its source supports.
-4. Update higher-authority files first: mechanics/stat sheets before mirrors; Character Bible before character-sheet portrayal mirrors; Relationship Map before relationship mirrors; then timeline/threads/rules/glossary as appropriate.
-5. Keep uncertain, unsupported or source-incomplete changes PENDING/PARTIAL.
-6. Update affected dedicated character/skill/reference mirrors only after the higher-authority targets are correct.
-7. Verify every target by rereading the proposed/resulting files and checking the intended markers/facts.
-8. Mark an entry MERGED only after every required target for that entry is verified.
-9. Update current-state/ledger sync metadata consistently.
-10. Commit/merge the complete safe sync as one coherent transaction where practical, then verify the resulting `main` commit/tree.
-
-Transcript provenance gaps do not automatically block safe story-canon facts from merging when the facts themselves are adequately supported, but the provenance gap remains explicitly tracked until repaired.
-
----
-
-## 13. Branch operations
-
-### Select/list
-
-Resolve canon IDs case-insensitively from `control/branch_registry.yaml`; store/use canonical IDs exactly as registered.
-
-### Create persistent story canon
-
-When Phill explicitly requests a new canon branch:
-
-1. Resolve and verify the source canon's latest durable endpoint.
-2. If the active source has unsaved events, checkpoint first.
-3. Copy the complete source mutable canon and transcript ancestry through the fork boundary into a new independent `canons/<NEW_ID>/` path.
-4. Add a registry entry with its own path/transcript mapping and any relevant reference indexes.
-5. Establish clear branch guards and fork metadata.
-6. Verify all copied targets and registry routing before selecting the new canon.
-
-Never silently include unsaved events from another chat or another story canon.
-
-### Promote PRIMARY
-
-Promotion changes only `branch_registry.yaml:primary`. It does not merge, rename, rebase, copy or delete story canons.
-
----
-
-## 14. Non-canon mode
-
-`/noncanon` is a sandbox. Its events do not become persistent story canon, do not update persistent current state/ledger/domain files, and do not leak into character knowledge. Literal sandbox transcript may be stored in `transcripts/12b_NONCANON_RAW_TRANSCRIPT.md`.
-
-Leaving non-canon mode does not automatically import sandbox events. Import requires an explicit canon action from Phill.
-
----
-
-## 15. Handoff and audit
-
-A full handoff should checkpoint unsaved changes, sync every safe PENDING item, verify the exact scene endpoint, then report checkpoint/sync IDs and unresolved PENDING/provenance items.
-
-A changelog/audit is read-only unless Phill explicitly asks for maintenance. It should state affected files, old → new values where useful, checkpoint range, unresolved uncertainty and verification status without inventing missing evidence.
-
----
-
-## 16. Failure rule
-
-Never claim a checkpoint, sync, branch operation or canon write succeeded unless the resulting GitHub files/commit were reread and verified. Failed or ambiguous items remain PENDING. If GitHub live access is unavailable, persistent Pathweave roleplay stops at the last verifiable durable state rather than falling back silently to stale snapshots.
