@@ -1,6 +1,6 @@
 # Pathweave — Command Reference
 
-**Purpose:** copy/paste-ready controls for Pathweave sessions. Convenience reference only; `control/00b_Project_Instructions_and_Session_Rules.md`, `control/branch_registry.yaml`, and the selected canon's `07_Rules_and_System_Mechanics.md` are authoritative.
+**Purpose:** copy/paste-ready controls for Pathweave sessions. Convenience reference only; `control/00b_Project_Instructions_and_Session_Rules.md`, `control/branch_registry.yaml`, the selected canon's `07_Rules_and_System_Mechanics.md`, and for ASCENDANT the mandatory companion `07a_Communication_and_Knowledge_Invariants.md` are authoritative.
 
 **Backend:** live GitHub `knownexus/Pathweave` on `main`. Current story-canon IDs are `ROOT` (legacy `MAIN`) and `ASCENDANT` (legacy `ALT`). Resolve `primary` and paths from `control/branch_registry.yaml`.
 
@@ -156,6 +156,8 @@ General form: `-GroupName: message`. Group visibility remains limited to establi
 
 Displayed Vex messages use the sender's canon-established icon when one exists. Do not invent icons. DM/group visibility is strict.
 
+**Knowledge boundary:** Vex membership is not group membership; physical proximity does not expose messages; media payloads remain inside the addressed chat unless deliberately shared outward; infrastructure/admin status does not itself make private-message contents character knowledge.
+
 ## 7. Chosen-Covenant messaging with Artemis
 
 These controls use the established Phill↔Artemis Covenant rules in canon. They do not expand the channel beyond what the authority files establish.
@@ -184,7 +186,19 @@ Phill's deliberate words are delivered after the consent-gated channel opens; at
 
 Same private Covenant rules, but normal longer roleplay generation may continue after the exchange for that turn only.
 
-Covenant messaging is messaging, not spoken dialogue, passive thought-reading, emotional sharing or automatic location access.
+Covenant messaging is messaging, not spoken dialogue, passive thought-reading, emotional sharing or automatic location access. The underlying Chooser/Chosen relationship is not ownership, hierarchy, blanket consent, automatic permission, partner-derived rights, ability transfer, Divine-Realm access or a permanent telepathic feed. A knock carries only the request for attention; deliberate words carry only those words.
+
+## 7a. Cross-system communication / knowledge invariant
+
+For ASCENDANT, `canons/ASCENDANT/07a_Communication_and_Knowledge_Invariants.md` is a mandatory companion to the main mechanics file.
+
+The governing shorthand is:
+
+```text
+relationship != communication != perception != knowledge != permission != authority != location access
+```
+
+Do not convert one into another without a canon-established mechanism that actually performs that transfer. This applies across Vex, Covenant traffic, divine/Chosen bonds, private-auditory bells, relational pathing, Directional Authority, protected-space access, Nevermore permissions, sensory routing, Blue's perceptibility, historical-message replay, POV/narration, System/GM knowledge, confidential disclosures and consent-scoped relationship mechanics.
 
 ## 8. OOC / actions / retcons
 
@@ -284,5 +298,6 @@ handoff
 - `/noncanon` never promotes sandbox events automatically.
 - POV changes presentation only, not canon or knowledge.
 - Vex and Covenant messages are messaging channels, not spoken dialogue.
+- Relationships/connections do not silently grant communication, perception, knowledge, permission, authority or location access.
 - Never reconstruct missing transcript text.
 - Never claim a write succeeded without rereading/verifying the resulting GitHub state.
