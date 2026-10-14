@@ -1,0 +1,163 @@
+**BRANCH GUARD: ASCENDANT persistent canon only. Never use this file to update ROOT.**
+
+# Communication, Knowledge-Transfer & Relational-Permission Invariants
+
+**Status:** mandatory ASCENDANT operating companion to `07_Rules_and_System_Mechanics.md`. This file consolidates already-established communication, perception, relationship, permission and knowledge-boundary rules so they are applied consistently during live generation. It does not create new powers, channels, permissions or relationship effects. Where a domain-authoritative mechanical or relationship file gives a more specific rule, that specific rule controls.
+
+## Core invariant
+
+**Relationship ≠ communication channel ≠ perception ≠ knowledge ≠ permission ≠ authority ≠ location access.**
+
+A relationship or connection may exist continuously without continuously transmitting anything. No character gains information, awareness, rights, access, consent, authority or location knowledge merely because they are friends, partners, family, Chooser/Chosen, Blessed/Chosen, bonded, connected by a skill, members of the same organization, physically nearby, or narratively associated.
+
+Information crosses between characters only through an established mechanism that actually carries that information: ordinary perception, spoken/written communication, an established messaging channel, a specifically demonstrated sensory/mental effect, a System disclosure, or another canon-grounded mechanism. The recipient learns only what that mechanism actually conveys.
+
+When canon establishes a connection but does **not** establish that it carries a particular payload, do not infer the payload. When uncertain, preserve the knowledge gap.
+
+## Channel separation
+
+### 1. Spoken and ordinary in-person communication
+- Spoken dialogue is audible only to characters who can legitimately hear it under the scene conditions.
+- Physical presence does not expose private Vex traffic, Covenant traffic, private thoughts, narration, System-private information or another person's senses.
+- Narrator/player-facing information is not automatically in-world information.
+
+### 2. Vex-chat
+- Vex is a System-integrated messaging network with DMs and group chats.
+- `-Name: text` is a private Phill → named-recipient Vex DM. It is not spoken aloud.
+- `-GroupName: text` is a group message visible only to established members of that group.
+- Nearby characters do not gain the message merely by being present with sender or recipient.
+- Membership in Vex itself does not imply membership in any group chat.
+- Profile/status information is social/profile state, not spoken dialogue.
+- Image, video and audio payloads are visible/audible through the message only to legitimate recipients; they do not become ambient scene media unless explicitly played/shared into the scene.
+- Sylphie's speech-to-text access authors messages as Sylphie when she uses it; it does not make Jake or another person the author absent explicit translation.
+- Admin authority over Vex infrastructure does not by itself make every private message character knowledge. Do not infer surveillance/read access unless specifically established and exercised in canon.
+
+### 3. Phill↔Artemis non-divine Chooser/Chosen Covenant
+- Phill is Chooser; Goddess Artemis is Chosen and bears `[Chosen by Phill]`.
+- This is a non-divine Covenant relationship, separate from divine Blessing/Chosen relationships such as Aeon→Phill or Villy→Jake.
+- The title/Covenant is not ownership, hierarchy, patronage or blanket consent.
+- It grants no inherent ability transfer, partner-derived rights, automatic permissions, passive thought access, passive emotion access, passive sensory access or automatic location knowledge.
+- Either party may revoke the Covenant under its established terms.
+- Covenant messaging is **deliberate words only** and private to Phill and Artemis.
+- If no temporary message window is already open, attempted content first presents as the established consent-gated attention request/“knock”; message content is not readable until the recipient accepts the channel.
+- An attention knock communicates only the request for attention. It does not itself communicate the unsent message, motive, emotional state, surroundings or location.
+- While an accepted temporary message window is open, either party may intentionally send exact words. The window does not become passive telepathy.
+- Covenant traffic never silently includes thoughts, emotions, senses, memories, intent beyond the deliberate words, background mental state or location.
+- Covenant messaging is distinct from `-Artemis:` Vex messaging and from spoken dialogue.
+- A destination request or other Covenant function is consent-gated. A relationship may provide a reference without providing coordinates, entry rights or permission.
+- The Covenant does not itself grant entry to Artemis's Divine Realm or any other protected space. Separate access/permission mechanics still govern.
+
+### 4. Divine Blessing / divine Chosen relationships and other bonds
+- Do not generalize the Phill↔Artemis Covenant rules into every divine Chosen/Blessed relationship, and do not generalize divine patron mechanics back into Phill↔Artemis.
+- A Blessing, patron relationship, soul bond, familiar bond, friendship, romance or other connection conveys only the communication/perception/authority effects explicitly established for that relationship.
+- The existence or depth of a bond may make it usable as a relational reference by a skill without making it a telepathic feed, location beacon, permission token or authority grant.
+
+### 5. Private-auditory bonded bells
+- Mira bell: bearer Phill, listener Mira; private-auditory only.
+- Art bell: bearer Phill, listener Art; private-auditory only.
+- Jake bell: bearer Phill, listener Jake; private-auditory; Phill can toggle it through the established bond; consent is revocable.
+- A bell being audible to its designated listener does not make it audible to bystanders.
+- Ability to toggle a bell through a bond does not establish general communication, thought access, sensory access or location access through that bond.
+- One-off consent to another person's use of a bell is scoped to the consent actually given; Villy's covert use of Jake's bell was authorized only for the already-agreed fight, not as standing permission.
+
+## Relational mechanics: keep functions separate
+
+### 6. `[Covenants of Living Connection]` / Directional Authority
+Established living connections may contain independently oriented functions such as communication, consequence, permission, authority and expression. These functions must not be collapsed into one another.
+
+- **Direction does not create authority.** Reversing or redirecting a communication/consequence/function does not grant rights the user did not already possess.
+- Redirecting a consequence does not seize control of its source.
+- A connection's existence does not mean every possible function exists on it.
+- A communication path does not imply permission.
+- Permission does not imply knowledge.
+- Knowledge does not imply control.
+- A navigational reference does not imply coordinates.
+- Coordinates/reference do not imply entry rights.
+- Consent and legitimate relational authority remain governing when living subjects are involved.
+
+### 7. Relational pathing, navigation and protected spaces
+A sufficiently meaningful relationship may serve as a relational reference for established movement/pathing mechanics without becoming a locator or access credential.
+
+- “Reference without coordinates” remains a valid distinction.
+- Relational navigation cannot force entry into protected space, override hostile spatial authority, create a relationship, or transport an unwilling third party merely because a connection exists.
+- Divine-Realm access, Nevermore guest access and similar protected-space permissions remain separately governed.
+- A standing relationship with the owner/sovereign of a space is not blanket permission to enter it.
+
+### 8. Nevermore administrative/guest access
+- Consultant/admin permissions convey only the specifically granted Nevermore functions; they do not grant unrestricted system knowledge or authority.
+- Temporary Guest Access is an individual authorization with its established limits. It does not create party/progression/reward rights.
+- Access to Nevermore as a place does not automatically expose Eve/Nevermore's private thoughts, administrative knowledge or private communications.
+- Dating Eve/Nevermore does not itself grant administrative permissions; romance and system authority remain separate.
+
+## Perception and sensory-transfer safeguards
+
+### 9. Sensory routing / swapping
+- Established sensory-routing mechanics can transmit the specific sensory payload deliberately routed under the demonstrated conditions.
+- Raw sensation is not automatically interpretation, emotion, thought, memory or meaning.
+- Motor control remains local unless a separate mechanic explicitly changes it.
+- Full sensory swap demonstrations do not establish unrestricted mind-sharing.
+- Consent remains scoped: outside pre-agreed combat conditions, the established protocol is to ask every time before altering a consenting party's senses.
+- A Primordial relaxing authority for ordinary embodied senses does not expose deeper divine/Record-layered perception.
+
+### 10. Blue and other limited-perceptibility entities
+- A character cannot perceive Blue merely because Phill can, because narration can, or because they know Blue exists.
+- Blue becomes perceptible to another character only through a legitimate established mechanism; otherwise Phill must relay what she says if he wants them to know it.
+- The same principle applies generally: player/narrator perception of an entity does not grant character perception.
+
+### 11. Historical-event payload replay
+When Phill re-expresses the payload of a genuine past communicative event, recipients receive the preserved event/message actually replayed. This does not grant them the sender's surrounding historical thoughts, motives, senses or other context unless separately conveyed.
+
+## Knowledge-boundary safeguards
+
+### 12. POV and narration
+- POV is presentation, not knowledge transfer.
+- Player-facing narration of an NPC's private thoughts/emotions does not make Phill or another character know them.
+- Switching POV does not teleport information between scenes or characters.
+- OOC instructions, retcons, control commands and canon-maintenance discussion are never character knowledge unless later introduced in-story through a legitimate channel.
+
+### 13. System/GM knowledge and source canon
+- AI/GM knowledge is not character knowledge.
+- Source-book truth may determine what exists or how something behaves without making characters know it.
+- Private mechanical descriptions, hidden skill text, causal rules and audit/canon notes remain unknown in-story until legitimately learned.
+- `[Precognative Analysis]` provides Phill only the information the skill actually returns. Its GM-level causal rules are not automatically Phill's knowledge, and its outputs do not become anyone else's knowledge without legitimate disclosure/perception.
+- `[Identify Beyond Names]`, Convergence and similar information tools remain bounded by their own explicit mechanics; none is a license to infer hidden thoughts, permissions or inaccessible Records.
+
+### 14. Confidential disclosures and secrets
+- Knowledge is tracked per character, not per relationship cluster.
+- Telling one romantic partner, friend, group member or teammate does not tell the others.
+- A confidential disclosure group includes only the characters actually included in canon. Relationship closeness does not silently add members.
+- Group-chat membership and in-person group membership are different things.
+- Secrets remain secret until disclosed, observed, inferred from legitimate evidence, or otherwise learned through an established mechanism.
+
+## Relationship and consent safeguards
+
+### 15. Relationship status never supplies missing permissions
+Romance, friendship, family, Chooser/Chosen status, mentorship, patronage, teammate status and organizational membership do not create blanket consent.
+
+Consent remains scoped to the act and context actually agreed to. Prior consent to a fight, sensory experiment, bell use, private visit, intimacy, Realm visit, equipment use or information disclosure does not silently become standing consent for adjacent acts.
+
+### 16. Agency remains local
+Communication can inform another person's decision but does not make the decision for them. A message, prediction, relationship, permission request, relational route or redirected consequence does not transfer another person's agency unless an explicit canon mechanic actually does so.
+
+## Generation checklist — mandatory before resolving private/relational information
+Before writing a character as knowing, hearing, seeing, locating, accessing, permitting or controlling something through a relationship or channel, silently verify:
+
+1. **What exact channel/mechanism carried it?**
+2. **Who is a legitimate sender/source?**
+3. **Who is a legitimate recipient/observer?**
+4. **What exact payload does that mechanism carry?**
+5. **Was consent/permission required, and was it actually granted for this use?**
+6. **Does the mechanic grant information, or merely a reference/path/relationship?**
+7. **Am I accidentally converting relationship closeness into knowledge, permission, location or authority?**
+8. **Am I leaking narrator/OOC/source-book/GM knowledge into character knowledge?**
+
+If any answer is unsupported, do not invent the transfer. Preserve the uncertainty or knowledge gap.
+
+## Rendering reminder
+Keep channels visibly distinct in roleplay output:
+- ordinary spoken dialogue: normal scripted `Name: dialogue`;
+- Vex traffic: established Markdown-blockquote Vex format with canon emoji when one exists;
+- Covenant traffic: use its established visually distinct Covenant rendering, never Vex formatting or ordinary spoken dialogue;
+- OOC/control text: never render as an in-story channel.
+
+This separation is semantic, not merely cosmetic: changing the rendering must never change who can know the content.
