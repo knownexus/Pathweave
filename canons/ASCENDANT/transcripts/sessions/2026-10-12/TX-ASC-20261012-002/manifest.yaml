@@ -11,44 +11,108 @@ legacy_receipt: canons/ASCENDANT/transcript_archive/source_imports/2026-10-12/RE
 combined_sha256: 0169636b91643b44950181cb392fe58144dcc53a54f46a5c960f7690fff25ea8
 notes: |
   232 retained entries after removal of 115 adjacent byte-identical duplicate entries. Parts are split only at transcript-entry boundaries.
+sharding:
+  target_messages: 100
+  preferred_min_messages: 75
+  preferred_max_messages: 125
+  hard_max_messages: 130
+  preserve_user_assistant_exchange: true
+  context_boundary_preference: sync/checkpoint/start
+  range_basis: retained-visible-message-ordinal
 parts:
   - sequence: 001
-    file: transcript-001.md
+    file: shard-001_messages-0001-0058.md
     legacy_path: canons/ASCENDANT/transcript_archive/source_imports/2026-10-12/Comedic_Dialogue_Scene_2026-10-12T21-13-52-429Z_deduplicated_PART1.md
+    legacy_byte_start: 0
+    legacy_byte_end: 20127
     git_blob: 953da37d509bbf0aa98649fc7bea254976781f97
     bytes: 20127
+    sha256: a5568db3b3eebe2be9af30e13e81098f5b15edea1860fe38d3f47b89d135d44b
+    message_count: 58
+    messages_start: 0001
+    messages_end: 0058
+    boundary_reason: source-end
   - sequence: 002
-    file: transcript-002.md
+    file: shard-002_messages-0059-0077.md
     legacy_path: canons/ASCENDANT/transcript_archive/source_imports/2026-10-12/Comedic_Dialogue_Scene_2026-10-12T21-13-52-429Z_deduplicated_PART2.md
+    legacy_byte_start: 0
+    legacy_byte_end: 14508
     git_blob: 781058d87e1dba506e29858769d5bed8c5e917a6
     bytes: 14508
+    sha256: eb4db4af0591563dcb89b654dd38d59cb45de21118548a254986b9e743045677
+    message_count: 19
+    messages_start: 0059
+    messages_end: 0077
+    boundary_reason: source-end
   - sequence: 003
-    file: transcript-003.md
+    file: shard-003_messages-0078-0095.md
     legacy_path: canons/ASCENDANT/transcript_archive/source_imports/2026-10-12/Comedic_Dialogue_Scene_2026-10-12T21-13-52-429Z_deduplicated_PART3.md
+    legacy_byte_start: 0
+    legacy_byte_end: 13582
     git_blob: a4b98e198bbdd9cba847d66e120e66f09c4330f3
     bytes: 13582
+    sha256: 72008effd913a2bc45bb93e056af345985405be330b2198b67912cc4b5351d83
+    message_count: 18
+    messages_start: 0078
+    messages_end: 0095
+    boundary_reason: source-end
   - sequence: 004
-    file: transcript-004.md
+    file: shard-004_messages-0096-0113.md
     legacy_path: canons/ASCENDANT/transcript_archive/source_imports/2026-10-12/Comedic_Dialogue_Scene_2026-10-12T21-13-52-429Z_deduplicated_PART4.md
+    legacy_byte_start: 0
+    legacy_byte_end: 14714
     git_blob: 1b8c874918d3428611a77d20eda929da60f563ab
     bytes: 14714
+    sha256: 8c46bd90c93ce6a6a490f033801b3e36cd0ce76497da98414234ab3adfa71966
+    message_count: 18
+    messages_start: 0096
+    messages_end: 0113
+    boundary_reason: source-end
   - sequence: 005
-    file: transcript-005.md
+    file: shard-005_messages-0114-0151.md
     legacy_path: canons/ASCENDANT/transcript_archive/source_imports/2026-10-12/Comedic_Dialogue_Scene_2026-10-12T21-13-52-429Z_deduplicated_PART5.md
+    legacy_byte_start: 0
+    legacy_byte_end: 14202
     git_blob: a7229fba03595d4f8999a16358cb5d39ba22df4e
     bytes: 14202
+    sha256: 31bc1a158a6d800e93736bb0fc40f58cf25d38af40d893503f0bb1d55f48dbd2
+    message_count: 38
+    messages_start: 0114
+    messages_end: 0151
+    boundary_reason: source-end
   - sequence: 006
-    file: transcript-006.md
+    file: shard-006_messages-0152-0179.md
     legacy_path: canons/ASCENDANT/transcript_archive/source_imports/2026-10-12/Comedic_Dialogue_Scene_2026-10-12T21-13-52-429Z_deduplicated_PART6.md
+    legacy_byte_start: 0
+    legacy_byte_end: 14216
     git_blob: 3d649abde96e37e4f24dc3cf9cada3c5ae983b82
     bytes: 14216
+    sha256: 6613d958cc8bf4b6f6e0e6e3cfc925786f5bafccf00c6dab1bdaafb49a82ea91
+    message_count: 28
+    messages_start: 0152
+    messages_end: 0179
+    boundary_reason: source-end
   - sequence: 007
-    file: transcript-007.md
+    file: shard-007_messages-0180-0213.md
     legacy_path: canons/ASCENDANT/transcript_archive/source_imports/2026-10-12/Comedic_Dialogue_Scene_2026-10-12T21-13-52-429Z_deduplicated_PART7.md
+    legacy_byte_start: 0
+    legacy_byte_end: 14111
     git_blob: 051d890e795b87c5719d94dca93ae2cb592c0239
     bytes: 14111
+    sha256: 3635a5ee867f3be02d7b6cbcfd6b815ff78d5b41491e6d3c07ba8ecc6f8589b2
+    message_count: 34
+    messages_start: 0180
+    messages_end: 0213
+    boundary_reason: source-end
   - sequence: 008
-    file: transcript-008.md
+    file: shard-008_messages-0214-0232.md
     legacy_path: canons/ASCENDANT/transcript_archive/source_imports/2026-10-12/Comedic_Dialogue_Scene_2026-10-12T21-13-52-429Z_deduplicated_PART8.md
+    legacy_byte_start: 0
+    legacy_byte_end: 6942
     git_blob: c054fbcb490a0193fc66af12c2490a9b37e5e410
     bytes: 6942
+    sha256: 023267f63535d87203385ab0879e22f28ba4138cb9f555f81c3acc935532cc96
+    message_count: 19
+    messages_start: 0214
+    messages_end: 0232
+    boundary_reason: source-end

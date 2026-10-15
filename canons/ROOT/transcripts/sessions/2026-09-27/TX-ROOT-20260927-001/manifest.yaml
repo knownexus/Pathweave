@@ -10,14 +10,132 @@ legacy_compatibility: true
 legacy_receipt: canons/ROOT/transcript_archive/HISTORICAL_SOURCE_TRANSCRIPT_INDEX.md
 notes: |
   Part 2 is the unique continuation after the proven two-message overlap with Part 1.
+sharding:
+  target_messages: 100
+  preferred_min_messages: 75
+  preferred_max_messages: 125
+  hard_max_messages: 130
+  preserve_user_assistant_exchange: true
+  context_boundary_preference: sync/checkpoint/start
+  range_basis: retained-visible-message-ordinal
 parts:
   - sequence: 001
-    file: transcript-001.md
+    file: shard-001_messages-0001-0102.md
     legacy_path: canons/ROOT/transcript_archive/source_exports/NEW_CANON_2026-09-27_PART1_LITERAL.md
-    git_blob: 946ce3a8f1527495adcc4fdecb029fd6d1ecb784
-    bytes: 1653886
+    legacy_byte_start: 0
+    legacy_byte_end: 262278
+    git_blob: c23f0aebbe8634b1a7fbcea66e8765128da6b559
+    bytes: 262278
+    sha256: 017b1e31596e830cb020ad8fe2e5ee47c0b458ac6d6048f78f01848632ab5b4d
+    message_count: 102
+    messages_start: 0001
+    messages_end: 0102
+    boundary_reason: balanced
   - sequence: 002
-    file: transcript-002.md
+    file: shard-002_messages-0103-0202.md
+    legacy_path: canons/ROOT/transcript_archive/source_exports/NEW_CANON_2026-09-27_PART1_LITERAL.md
+    legacy_byte_start: 262278
+    legacy_byte_end: 509491
+    git_blob: 23cf02593b7630b9c25f6d7324bf037d0230b3b9
+    bytes: 247213
+    sha256: 35398e529348af4f73fd27da2ecf1ab10e4ef9a82a374fc1dd9409440265f621
+    message_count: 100
+    messages_start: 0103
+    messages_end: 0202
+    boundary_reason: balanced
+  - sequence: 003
+    file: shard-003_messages-0203-0304.md
+    legacy_path: canons/ROOT/transcript_archive/source_exports/NEW_CANON_2026-09-27_PART1_LITERAL.md
+    legacy_byte_start: 509491
+    legacy_byte_end: 812016
+    git_blob: 2aa7d91347aaccf8b5eef35e14754167de2a0dc0
+    bytes: 302525
+    sha256: abba8f89b554d93f1f107ec91a22f51f1548d8436dd4b8be0444a9f9c40f8312
+    message_count: 102
+    messages_start: 0203
+    messages_end: 0304
+    boundary_reason: balanced
+  - sequence: 004
+    file: shard-004_messages-0305-0406.md
+    legacy_path: canons/ROOT/transcript_archive/source_exports/NEW_CANON_2026-09-27_PART1_LITERAL.md
+    legacy_byte_start: 812016
+    legacy_byte_end: 972133
+    git_blob: 11d0ac02dd3037ba2619bad9c4c0d790c0d39584
+    bytes: 160117
+    sha256: e0b6383eadf177e30b81b3f6ea02cfe2a763eb49e44d7a9829c211652b1b6ee0
+    message_count: 102
+    messages_start: 0305
+    messages_end: 0406
+    boundary_reason: balanced
+  - sequence: 005
+    file: shard-005_messages-0407-0507.md
+    legacy_path: canons/ROOT/transcript_archive/source_exports/NEW_CANON_2026-09-27_PART1_LITERAL.md
+    legacy_byte_start: 972133
+    legacy_byte_end: 1090625
+    git_blob: 9c037ad1b6c85b2d981e251cc8c3d534aca8967f
+    bytes: 118492
+    sha256: 455756037a0ecd113fcf048056fbe5f21da4c3b7009963015f2da6b3aa824b05
+    message_count: 101
+    messages_start: 0407
+    messages_end: 0507
+    boundary_reason: balanced
+  - sequence: 006
+    file: shard-006_messages-0508-0609.md
+    legacy_path: canons/ROOT/transcript_archive/source_exports/NEW_CANON_2026-09-27_PART1_LITERAL.md
+    legacy_byte_start: 1090625
+    legacy_byte_end: 1294525
+    git_blob: ede5663cf0ed03c22a938865c7bbc543850d2fc5
+    bytes: 203900
+    sha256: 560faa412f56c2b84a71427bc869d64e942b43ad4ed8be361d05a03b5a886938
+    message_count: 102
+    messages_start: 0508
+    messages_end: 0609
+    boundary_reason: balanced
+  - sequence: 007
+    file: shard-007_messages-0610-0709.md
+    legacy_path: canons/ROOT/transcript_archive/source_exports/NEW_CANON_2026-09-27_PART1_LITERAL.md
+    legacy_byte_start: 1294525
+    legacy_byte_end: 1460160
+    git_blob: ba1778f863756a95565339e0a48c58b70356186c
+    bytes: 165635
+    sha256: bab2262ee99ebe006c1033f90ea898749b40431601f582c831824a91e20358f2
+    message_count: 100
+    messages_start: 0610
+    messages_end: 0709
+    boundary_reason: balanced
+  - sequence: 008
+    file: shard-008_messages-0710-0811.md
+    legacy_path: canons/ROOT/transcript_archive/source_exports/NEW_CANON_2026-09-27_PART1_LITERAL.md
+    legacy_byte_start: 1460160
+    legacy_byte_end: 1653886
+    git_blob: 1fdd675fb2d7c0b19a49d3c96473496205b38a5f
+    bytes: 193726
+    sha256: c3370e73eb03c37f98931a8fe3f7c896918d95ce5059ff90bbfefd6a0c9b8950
+    message_count: 102
+    messages_start: 0710
+    messages_end: 0811
+    boundary_reason: source-end
+  - sequence: 009
+    file: shard-009_messages-0812-0889.md
     legacy_path: canons/ROOT/transcript_archive/source_exports/NEW_CANON_2026-09-27_PART2_LITERAL.md
-    git_blob: 9c08c15994f1a7f8f4ef513affb7821eba22aa42
-    bytes: 177593
+    legacy_byte_start: 0
+    legacy_byte_end: 114605
+    git_blob: 332c508139c0b7d09710ef3e17489bb815357795
+    bytes: 114605
+    sha256: 5b95a95bf88de6e6d69cf292d27bb00b834ca2e6ae76b5f7a805eceb0c556ee2
+    message_count: 78
+    messages_start: 0812
+    messages_end: 0889
+    boundary_reason: balanced
+  - sequence: 010
+    file: shard-010_messages-0890-0966.md
+    legacy_path: canons/ROOT/transcript_archive/source_exports/NEW_CANON_2026-09-27_PART2_LITERAL.md
+    legacy_byte_start: 114605
+    legacy_byte_end: 177593
+    git_blob: d9889c103a85f172b374015158152bc7a0472e48
+    bytes: 62988
+    sha256: 85180636d80cab32c73c8fc0929a16e2856531ccf930d66a2ef8a2ef19744cea
+    message_count: 77
+    messages_start: 0890
+    messages_end: 0966
+    boundary_reason: source-end
