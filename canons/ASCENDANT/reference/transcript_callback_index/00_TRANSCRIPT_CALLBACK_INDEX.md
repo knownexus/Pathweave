@@ -23,7 +23,7 @@
 1. ROOT imported package `TX-ROOT-20260927-001` — New Canon literal export. **Callback coverage complete through retained visible message 0966.**
 2. ROOT imported package `TX-ROOT-20261010-001` — recovered Mira source. **Callback coverage complete through message 1789.**
 3. ROOT/common-ancestry live-spool chain — archived Parts 1–3, chronology repair, and current active ROOT spool. **Callback pass complete through the current captured endpoint; explicit uncaptured spans remain GAPs and were not reconstructed.**
-4. ASCENDANT post-fork immutable packages, in `transcripts/packages.yaml` order. **Packages 001–002 complete. `TX-ASC-20261010-001` is indexed through turn 0501 / message 1004; next shard is 011 (turns 0502–0551).**
+4. ASCENDANT post-fork immutable packages, in `transcripts/packages.yaml` order. **Packages 001–002 complete. `TX-ASC-20261010-001` is indexed through turn 0748 / message 1498; next shard is 016 (turns 0749–0797).**
 5. After immutable packages, process the ASCENDANT live-spool chain through the registry-designated `TX-ASC-LIVE-001` route, preserving all explicit GAPs.
 
 ## Chunk manifest
@@ -48,6 +48,7 @@
 | [003](003_ASCENDANT_Alchemy_Continuation_Messages_0001-0094.md) | `TX-ASC-20261007-002`, messages 0001–0094 | Villy alchemy lesson, appropriate ingredients, intelligently cheap potion, mechanism-first experimentation | indexed; package 002 complete |
 | [004](004_ASCENDANT_Control_Experiment_Turns_0000-0250.md) | `TX-ASC-20261010-001`, turns 0000–0250 / messages 0001–0502 | Aeon time/causality tests, combat guide, cognition, extra-credit/threat-model jokes, Vex privacy correction, Artemis Realm shed/foundations | indexed; package 003 in progress |
 | [005](005_ASCENDANT_Control_Experiment_Turns_0251-0501.md) | `TX-ASC-20261010-001`, turns 0251–0501 / messages 0503–1004 | lodge/landlady/home persistence, Bloodline Realm pulse, house tour, P-7 guy cave, fox pool, Jake game résumé, shuffleboard | indexed; package 003 in progress |
+| [006](006_ASCENDANT_Control_Experiment_Turns_0502-0748.md) | `TX-ASC-20261010-001`, turns 0502–0748 / messages 1005–1498 | resisted precognition, kitchen-timer future sight, Villy/Aeon property pitches, hypersonic slides, coherent illusion test, false-release authentication, consent-scoped Villy Bloodline partition experiment | indexed; package 003 in progress |
 
 ## Retrieval categories
 
