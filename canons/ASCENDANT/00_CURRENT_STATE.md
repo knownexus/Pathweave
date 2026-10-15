@@ -4,32 +4,51 @@
 
 ## Save Metadata
 - Branch ID: **ASCENDANT** (legacy pre-rename ID: `ALT`).
-- Last checkpoint ID: **ALT-CP-20261012-015**.
+- Last checkpoint ID: **ALT-CP-20261015-016**.
 - Last fully merged safe-canon sync ID: **ALT-SYNC-20261012-013**.
-- Pending ASCENDANT checkpoints: **0**.
-- Pending coverage-repair items: **3** (`ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVERAGE-REPAIR-20261007-002`, `ALT-COVERAGE-REPAIR-20261011-005`). `ALT-COVERAGE-REPAIR-20261012-006` was resolved during ALT-SYNC-20261012-013 by the repository-hosted 22:13:52 source import plus the exact visible live-chat tail in Part 3.
-- CP011→CP012 is source-verified by the repository-hosted literal `Villy Meets Minaga` transcript import; its cleaned payload preserves 1,180 ordered message blocks after removal of 591 consecutive duplicate blocks. Earlier historical coverage repairs remain separately pending.
+- Pending ASCENDANT checkpoints: **1** (`ALT-CP-20261015-016`).
+- Pending coverage-repair items: **4** (`ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVERAGE-REPAIR-20261007-002`, `ALT-COVERAGE-REPAIR-20261011-005`, `ALT-COVERAGE-REPAIR-20261015-007`).
+- `ALT-COVERAGE-REPAIR-20261012-006` remains resolved under ALT-SYNC-20261012-013.
+- CP016 is a conservative checkpoint across a live-session continuity/source gap: the durable repository previously ended at Floor 26, while the current conversation is on Floor 32. Exact intervening Floor 27–31 events are **not reconstructed from absence** and remain source-coverage work until an exact export/source is available.
 
 ## Exact Current Scene
-- Current location: **Nevermore, Floor 26 completion/reward transition area**, immediately before the party proceeds toward Floor 27.
-- Present: **Phill in field-mouse form (“Scout”)**, elven ranger **Liora (Level 224)**, frontliner **Level 227**, caster **Tavian (Level 221)**, support **Level 218**, and the rescued four-person adventuring party whose wounded members were reunited on Floor 26. The injured remain stable enough to travel; exact names/levels for the rescued members other than the known injured vanguard remain unestablished.
-- Liora's original four-person party entered Nevermore together at Floor 1 and has climbed continuously as a normal progression party. Their purpose is to push as deep as reasonably possible, earn levels/rewards/Records, and improve as a team; there is no special Floor-26 faction mission or quest.
-- Phill remains concealed as **Scout**. Liora and the others do not know he is Phill. Scout has presented a cover story that the forest is his home and that he did not know Nevermore or levels; Liora believes that cover story.
-- Liora can understand Scout's Morse-style tapping well enough for ordinary communication, including A–Z, numbers 0–9 and `?`. She has explicitly accepted Scout as a member of the party.
-- Scout and Liora have a mutual protection understanding: Scout has repeatedly stated that he protects Liora; Liora has answered that she protects Scout and has emphasized that helping does not mean Scout is expendable. Scout told Liora he likes her and wants to stay with her; Liora reciprocated that she likes him and told him to stay.
-- Floor 26 is complete. The group avoided unnecessary fights, gave a territorial Stonehide Ridgebeast wide space, used hard/rocky ground to reduce burrower risk, crossed the floor boundary together, and opened their floor reward chests.
-- Exact story endpoint: after accepting his new mouse-sized reward pouch and being explicitly welcomed into Liora's party, Scout has asked **`WHAT ON FLOOR 27?`**. No answer or Floor-27 content has been established yet.
+- Current location: **Nevermore, Floor 32**, at an open straight **10 km race/spar course** that Eve/Nevermore can reset for repeated contests.
+- Foreground present in the active scene: **Phill, Art, Mira, Goddess Artemis, Jake, Villy, Eve/Nevermore, and an independent tiny mouse ranger/adventurer called Scout (Level 10)**. Liora/Tavian's party remains part of the surrounding Nevermore group context established by the active conversation, though not every member is foregrounded in every beat.
+- **Do not conflate the current independent Scout with Phill's earlier Floor-26 Shroud persona.** Phill previously presented himself to Liora as `Field mouse — Level 6` under the alias/role “Scout”; the Floor-32 **Level-10 mouse ranger Scout is a separate person** who has raced both Jake and Phill.
+- Phill is currently in his ordinary adult/human-scale presentation, not the Floor-26 mouse disguise.
+- Exact present physical endpoint: Phill is seated in a recurring conjured chair, gently cradling **Art** close while she remains voluntarily curled in his arms. Friction has been restored after their spar. Art's prior dizziness has been relieved; she explicitly stated she was dizzy but okay, not upset, and had fun, and Phill stopped immediately when she asked him to stop spinning.
+- Art chose **“good little elf”** over “pretty little elf” when Phill explicitly offered the choice, because “good little elf” has established private relationship history. She also accepted playful “elf ball,” “princess,” and similar cuddle-language in the present scene. These are contextual affectionate callbacks, **not ownership, diminished agency, blanket consent, or a new relationship category**.
+- Exact story endpoint: Phill is holding Art in the conjured chair after praising her “tactical position”; Art has answered that the “military has achieved optimal cuddle doctrine.” No later in-story event has occurred.
+
+## Floor-32 race / spar sequence — current checkpoint facts
+- **Raw physical Scout/Jake sprint:** with no skills or special assistance, independent Scout beat Jake by exactly **8 cm**. Scout thereafter jokingly classified Jake as `PREY`.
+- **Raw physical Phill/Scout sprint:** Phill clearly beat Scout; Scout did not classify Phill as prey.
+- **Phill/Jake skills race:** after an initial literal finish-line displacement exposed a rule problem, the rematch explicitly banned instantaneous displacement and interference while allowing other skills. Phill won by actually traversing the course faster, using safe non-instantaneous optimization/connection manipulation rather than teleporting to the finish.
+- **Mira/Art racing:** they repeatedly rematched each other; the winner of their first private rematch was not established and must not be invented.
+- **Phill vs. Mira + Art interference race:** under the agreed safety limits and no direct boosting-skill condition, Mira and Art coordinated to contain/herd Phill. Final order was **Mira first, Phill second, Art third**; the women won. Art at one point jumped onto Phill's back and immediately realized she was helping him, producing the recurring `oh` joke.
+- **Asymmetric pursuit race:** runners were **Phill + Jake**; pursuers were **Mira + Art + Artemis**. Both runners had to cross for a runner victory. A runner made fully stationary could not restart while any pursuer remained within 10 m. Existing no-kill/no-permanent-injury/stop-on-real-harm limits remained in force. Phill and Jake both crossed first; **runners won**.
+- During that pursuit race Phill legitimately used his meaningful connection with Jake as a traversal/reference path to pull Jake through to his side while Jake remained moving. This is a demonstrated relational traversal/rescue application; it does **not** create passive telepathy, location knowledge, consent, or unrestricted forced movement of others.
+- Phill used `[Night Without Horizon]` as mobile concealment. Jake continued functioning inside it through his already-established Sphere of Perception; Phill was unaffected by his own skill. Phill also repeatedly dropped/re-raised the darkness as a timing/disruption tactic.
+- Phill used `[Workshop of the Unbound Maker]` to manifest course obstacles including a full-width workdesk, shin-height benches, and a wall with a usable door. In combination with connection/perception manipulation, some obstacles could be physically present while pursuers visually saw them without cleanly registering them in time. This checkpoint records the demonstrated uses only and does **not** infer unrestricted workshop manifestation or cognition control.
+- Additional pursuit tactics included localized friction removal, altered floor force-response, false-jump expectation traps, and a patch where applied force returned pursuers backward. These are recorded as observed live applications without inferring new named skills or broader unrestricted physics authority.
+
+## Phill ↔ Art frictionless spar / recovery
+- Phill and Art agreed to a consensual **unarmed spar with no external friction**. Art explicitly banned summoned furniture for the spar. Phill removed external friction from both participants/arena and used multiple cognitive threads to track orientation, balance, center of mass, weight distribution and frictionless reactions.
+- Both adapted to momentum-dominated movement. Phill used low sweeps, controlled jumps, grabs, rotations and releases; Art adapted by using walls for normal-force redirects/ricochets and by changing approach geometry rather than relying on straight-line traction.
+- Near the end Phill approached Art very slowly while intending to convert whatever force she committed into an extreme spin. Art eventually chose to accept the “stupid spinning contest.” Phill first gave her a gentle bump and kiss, then spun her; Art laughed and continued until she became very dizzy, explicitly **conceded the spinning contest and asked him to stop**.
+- Phill **stopped immediately**, lowering their center of gravity and bringing them to a controlled stop. Art explicitly reassured him: she was dizzy, not upset, had fun, and he had stopped when she asked. Phill restored friction and held/carry-cuddled her while she recovered.
+- Phill then targeted only the specific downstream conceptual relationship **residual inner-ear spinning/disturbance → feeling dizzy** and suppressed that consequence. He did not target Art's inner ear itself, balance, proprioception, or unrelated sensory functions. Art tested herself and reported that the dizziness stopped while ordinary orientation/balance remained. This is a narrow demonstrated consequence-suppression application of established connection mechanics, not general medical omnipotence.
 
 ## Phill — Current Mechanical State
-- Race/Class/Profession/native attributes remain File 02. Confirmed Transcendences remain **9**. Stable demonstrated cognition remains **1,024 concurrent threads**.
+- Race/Class/Profession/native attributes remain controlled by File 02. No exact new progression values were established in the unsynced Floor-27→32 continuation; **do not infer level gains** merely from floor advancement. Last explicit current values remain Human(C) 346 / Class 349 / Profession 343 unless File 02 is later changed by verified source.
+- Confirmed Transcendences remain **9**. Stable demonstrated cognition remains **1,024 concurrent threads**.
 - `[Cuddlebound]` remains active as previously recorded.
-- **All seven stored hunting-set effect frameworks are currently ON.** Phill explicitly activated all seven for the second Umbra spar and has not disabled them since. The physical set pieces remain stored/unworn; the persistent raw **+60,217** equipment-stat allocation remains active separately.
-- Phill used his manually constructed private **Aizen-style feedback-loop / cognition-trap technique** twice against Umbra. This is **not a formal System skill** and must not be generalized into unrestricted mind control.
-- By wager, ownership of **Umbra's knives** transferred to Phill after the first spar. He dropped them before/at the post-second-spar reconciliation; their exact current physical location/possession is unresolved and must not be silently invented.
-- Phill is uninjured at the current endpoint.
-- Scout's Shroud presentation is currently **`Field mouse — Level 6`**. This is a deliberately presented false level/race line, not Phill's actual progression. The display moved from Level 5 to Level 6 as part of the mouse cover after the party's magic-teaching sequence; no real Phill level increase is established.
-- **Palimpsest Arcana** remains bounded by the ALT-SYNC-20261012-012 rules. After observing Tavian's Force structures and understanding their mechanics, Phill reproduced limited Force-like structural behavior with his own Arcane mana: compact mana/force barriers, tiny platforms, vector redirection, guided projectiles and relative-position planes. This is evidence of structural-behavior reproduction, **not** acquisition of Tavian's Force or Air affinity, Records, skill, staff conditioning or authority.
-- Current mouse equipment includes **Trailmouse Mantle — Rare** and **Trailmouse Provision Pouch — Uncommon**. Neither grants meaningful C-grade combat amplification; exact effects are recorded in the current Floor-26 canon sections.
+- **All seven stored hunting-set effect frameworks remain ON unless a later explicit source shows they were disabled.** The physical set pieces remain stored/unworn; the persistent raw **+60,217** equipment-stat allocation remains a separate established layer.
+- The Aizen-style feedback-loop / cognition-trap remains a manually constructed bounded technique, **not** a formal System skill and not unrestricted mind control.
+- Ownership of Umbra's knives remains Phill's by wager; their exact current physical location remains unresolved unless later source establishes it.
+- Phill is not established as injured at the current endpoint.
+- The earlier `Field mouse — Level 6` Shroud presentation and mouse equipment remain historical Floor-26 facts; Phill is not currently presented as that mouse. The independent Level-10 Scout on Floor 32 is separate.
+- Palimpsest Arcana remains bounded by its existing canon; nothing in CP016 grants copied affinity authority, Records, Bloodlines, Truesoul properties, System permissions, or a general affinity-copy power.
 
 ## Vex Inc — Current Organization
 - **Vex Inc** remains a System-recognized commercial organization founded by Phill. **Vex Publishing** and **Vex-Chat** remain active internal divisions.
@@ -64,62 +83,48 @@
 
 ## Governance / Forms
 - Operational Founder override remains legible and accountability-transferring: original authorized decision, override fact, replacement decision and reason are documented; the original role-holder is informed and does not inherit Phill's authorship/agreement/blame.
-- Existing V-series core forms were clarified in live conversation: `V-001` requests removal/rejection of form implementation; `V-003`–`V-007` are grievance/complaint forms by level/type, with `V-007` for complaints about forms/documentation/procedures/bureaucratic measures; `V-010` is resignation; `V-011` requests bypass of V-010; `V-011b` appeals a denied V-011; `V-012` requests proxy completion of V-010 or V-011.
-- People forms clarified: `P-007` is People-assisted resignation; `P-007b` routes the People Executive's edge case back to V-010/Founder-or-board handling; `P-010` is minor grievances.
-- **P-132** and **P-132b — Declaration of Intent to Pursue** were drafted during partner-chat as a possible early conflict-disclosure route for the Founder pursuing a personal relationship with a client/prospective client. They are **drafts, not silently adopted policy**.
+- Existing V-series core forms remain as previously clarified (`V-001`, `V-003`–`V-007`, `V-010`, `V-011`, `V-011b`, `V-012`).
+- People forms remain as previously clarified (`P-007`, `P-007b`, `P-010`).
+- **P-132** and **P-132b — Declaration of Intent to Pursue** remain drafts, not silently adopted policy.
 
 ## Court of Shadows / Umbra
-- Phill and Jake successfully infiltrated Court of Shadows headquarters; Caleb later participated in a security debrief. Caleb is a **Judge of the Court of Shadows**; do not invent a grade/power set beyond what has been established.
-- Vex pitched adversarial-security work. Umbra, founder/Mistress of Shadows, accepted a Divine-Realm security test under mutually agreed nonlethal/contained rules. Phill won cleanly by reaching the inner realm while retaining credible mobility/offensive threat. This did **not** grant sovereignty/control/permanent access.
-- Phill and Umbra then completed two serious pursuit/assassination-style spars. Phill won both. Round one transferred ownership of Umbra's knives to Phill by wager. Round two included all seven set frameworks ON and the bounded Aizen-style mortality feedback loop; Umbra experienced real fear, conceded, and Phill immediately stopped/comforted her. They reconciled around trust and boundaries.
-- Umbra accepted **“Umby” for Phill only**.
-- Vex/Court business is separate from personal Phill/Umbra conduct. The security-consulting discussion ended without a signed contract/price/scope/legal instrument. Any future Court↔Vex business route begins through Eve/Commercial, then appropriate Operations/Security/Legal review.
-
-## Phill ↔ Umbra — Current Relationship State
-- Mutual attraction is explicit. They kissed before/during the personal phase and completed a mutually acknowledged **first date** at an unnamed cake place recommended by Caleb.
-- The date ended very well. Umbra explicitly wants a **second date**, preferably less public; Phill agreed to contact her. No date is scheduled yet.
-- They are **not established partners/girlfriend-boyfriend**. Umbra does not want to define a serious relationship on the same day as the fights/business and wants to know Phill outside combat/business first.
-- Umbra knows Phill has multiple partners and does not want secrecy, to “steal” him, or to become an exception negotiated around existing relationships. If the connection becomes serious, she expects Phill to have the necessary conversations with his existing partners before crossing that line.
-- Partner-chat after the date: Mira, Art, Artemis and Eve have no current objection to a second date/continued exploration. Shared concerns are pace, separating intensity from compatibility, honest discussion before commitment, and strict separation of Court/Vex business from romance.
-- Umbra currently has **no divine Chosen**. After discussion of Phill's existing multiple-Blessing theory and Aeon's support for experimentation, Umbra agreed that if Phill proves the theory and later wants to revisit her vacant Chosen role, they can have a serious future conversation. **This is not an offer or acceptance.**
+- Existing Court/Vex and Phill/Umbra state from ALT-SYNC-20261012-013 remains unchanged unless a later verified source says otherwise.
+- Phill and Umbra have mutual attraction, completed a first date, and want a second date; they are **not** established partners/girlfriend-boyfriend.
+- Court security consulting remains a prospect only; no executed Vex↔Court contract is established.
+- Umbra's possible future Chosen/Blessing discussion remains conditional and is **not** an offer or acceptance.
 
 ## Caleb / Jake
-- Phill apologized directly to Caleb for the parts of the Court/cake encounter that made Caleb uncomfortable. Caleb said he was mostly overwhelmed rather than genuinely angry, specifically disliked being volunteered for the second-date cameo and being kept around while the affection escalated, and asked Phill not to treat his discomfort as entertainment. **Apology accepted.**
-- Phill and Jake remain explicitly brother-like/best-friend/chosen-family and non-romantic.
-- The planned Altmar Empire “bro-holiday” remains unscheduled; the previously established traveling party/conditions remain unchanged.
+- Caleb's prior accepted apology state remains unchanged.
+- Phill and Jake remain explicitly brother-like/best-friend/chosen-family and **non-romantic**.
+- The Altmar Empire bro-holiday remains unscheduled unless later verified source establishes otherwise.
 
 ## Earth / Haven
-- Phill made his first return to Earth since the Tutorial during this live cluster; do not invent a large nostalgia reaction.
-- Miranda has now spent substantial time with Vex under the prank premise that Vex is a separate intelligent fox companion/friend associated with Jake. She does **not** know Vex is Phill. Phill also presented a convincing human-Phill departure while Vex remained present, reinforcing the false model. Miranda now regards Vex as a friend and active prank-war counterpart.
+- Miranda still does **not** know Vex is Phill unless later verified source establishes a reveal; the prank/friendship state remains active.
 - Real Arnold and prior Tiny Arnold remain distinct; no memories/identity are transferred between them.
 
-## 2026-10-12 source-derived current additions
-- **Palimpsest Arcana:** Phill's established personal Arcane-affinity formation is based on learned, abstracted mana-structure patterns rather than copied affinity authority. Its first supported principle is limited asynchronous internal progression within Phill's own continuous mana structures. It does not grant Time affinity, temporal authority, copied Bloodlines, Records, System permissions, or a general affinity-copy power.
-- **Eve/Nevermore weave:** current comfortable shared-awareness bandwidth is approximately **0.10%** of Nevermore's total concurrent awareness. This measures information bandwidth, not a fractional relationship with Eve. Phill can assist with bounded sorting/holding of what Eve voluntarily shares; Eve retains all choices and may stop or adjust the weave.
-- **Vex snake prototype:** Sid is a small polymer memo/task construct with a bounded connection-routed delivery architecture. He is now under Jake's Operations & Risk oversight. Public/external models must not receive Phill's connection-travel capability.
-- **Founder compensation:** the agreed package is 250,000 Credits/year personal compensation plus a separate 250,000-Credit annual company-purpose discretionary budget, accounted normally and reverting to Vex Inc at year end. Governance formalization remains required.
-- **Academy / commercial work:** the Order Academy standards are established; Vex educational-snake and consumer-plush concepts remain planned product work, not released products. Eve is working on the Nevermore educational/distribution partnership proposal.
+## 2026-10-12 source-derived current additions retained
+- **Palimpsest Arcana:** personal Arcane-affinity formation based on learned/abstracted mana-structure patterns, not copied affinity authority.
+- **Eve/Nevermore weave:** comfortable shared-awareness bandwidth approximately **0.10%** of Nevermore's total concurrent awareness; information bandwidth, not relationship fraction; Eve retains all choices and may stop/adjust.
+- **Sid:** small polymer memo/task construct under Jake's Operations & Risk oversight; public/external models must not receive Phill's connection-travel capability.
+- **Founder compensation:** 250,000 Credits/year personal compensation plus separate 250,000-Credit annual company-purpose discretionary budget; governance formalization remains required.
+- **Academy/commercial work:** Order Academy standards established; educational-snake and consumer-plush concepts remain planned product work, not released products.
 
-## 2026-10-12 post-CP014 Floor-26 additions
-- **Tavian:** Level 221 caster in Liora's party; male; primary affinity **Force**, secondary affinity **Air**. Exact race and broader spell list remain unestablished. His staff is a flexible C-grade focus, not a spell-storage device. His favorite spell, `[Vector Cage]`, evolved during Scout's teaching sequence into **`[Vector Dominion] — Rare`**, allowing modular vector relationships rather than requiring a full cage framework by default.
-- **Magic lesson:** Scout and Tavian established a first-principles model in which a spell is a practiced repeatable solution/package rather than a sacred category; efficient casting asks what function is actually required and pays only for the structure, visibility, redundancy and control the situation needs. Tavian adopted Scout's standing lesson: **always ask why**.
-- **Floor-26 creatures currently encountered/identified:** `[Stonehide Ridgebeast — Level 231]` (territorial, high toughness/endurance, avoided by giving space); `[Bristletail Forager — Level 206]` (cautious opportunistic scavenger, fed once at distance); `[Rootmaw Burrower — Level 234]` (aggressive burrowing predator; hard/rocky ground preferred against it). Do not generalize one individual's exact level to every member of a species.
-- **Trailmouse Mantle — Rare:** tiny self-sizing weather-resistant cloak with hood, mild environmental protection, subtle anchoring/grip against accidental falls, a tiny inner pocket and owner-chosen emblem. Scout chose Liora's ranger insignia. No meaningful C-grade combat amplification.
-- **Trailmouse Provision Pouch — Uncommon:** mouse-sized self-sizing travel pouch worn beneath the mantle; keeps a small quantity of ordinary food/gathered materials dry and fresh, with mild anchoring against accidental loss. No meaningful combat amplification.
-- **Floor-26 reward chests opened:** frontliner received **Stonebound Greaves — Rare**; support received **Field Apothecary Kit — Rare**; Tavian received **Compressed Gale Crystal — Rare** suitable for improving his staff; Liora received **Pathfinder's Quiver — Rare**; Scout received the **Trailmouse Provision Pouch — Uncommon**. Exact additional hidden properties beyond those shown in-scene are not established.
-- Phill and Eve privately reaffirmed mutual love/choice through the weave during the excursion. This does not change their already-established partner status or the weave's consent boundaries.
+## 2026-10-12 Floor-26 facts retained
+- Tavian remains the Level-221 Force/Air caster whose `[Vector Cage]` evolved into **`[Vector Dominion] — Rare`** during Scout's teaching sequence.
+- The Floor-26 mana-theory lesson, creature identifications, Trailmouse Mantle, Trailmouse Provision Pouch and reward-chest results remain canonical as previously merged.
+- Phill/Eve's private mutual-love/choice reaffirmation remains an affectionate reaffirmation of their already-established partnership, not a new exclusivity promise.
 
 ## Other Open Threads
+- **CP016 source/continuity repair:** the exact intervening Floor 27–31 sequence and complete literal CP015→CP016 transcript are not available in the current runtime. Do not invent missing floor events; preserve `ALT-COVERAGE-REPAIR-20261015-007` until exact source is supplied/imported.
 - Finance & Audit Director remains vacant; succession planning remains incomplete.
 - R&D facility not built; Project One remains research/schematics only; Arnold's 8m is authorization, not expenditure.
-- Court security consulting: approved as a prospect only; no executed Vex↔Court contract.
-- Phill/Umbra second date: wanted, not scheduled. Serious relationship status remains intentionally undecided.
-- Potential future Umbra Chosen/Blessing discussion: conditional on Phill's experiments; no offer/acceptance.
-- Umbra knives: Phill owns them by wager; exact current physical location unresolved.
-- P-132/P-132b conflict-disclosure forms remain drafts pending any formal review/adoption.
-- Miranda/Vex identity prank remains **ACTIVE**: the meeting occurred, friendship/prank-war rapport is established, but Miranda still does not know Vex is Phill and no reveal is scheduled.
-- Floor 27 content remains **unestablished**. Scout has asked the party what is on Floor 27, but no answer has yet occurred.
+- Court security consulting remains unsigned.
+- Phill/Umbra second date remains wanted but unscheduled; serious relationship status remains undecided.
+- Potential future Umbra Chosen/Blessing discussion remains conditional; no offer/acceptance.
+- Umbra knives remain owned by Phill; exact current physical location unresolved.
+- P-132/P-132b remain drafts.
+- Miranda/Vex identity prank remains active unless later source establishes a reveal.
 - Preserve previously open items unless explicitly resolved: combat-book revisions; Minaga-guide revisions; Morenaga 10%/foreword; time-dilated rest area design; System-entity future choice conversation; Academy/Duskleaf prank; Aeon residence; Jake retreat; unread Jake reports; next alchemy goal; Villy private conversation only if Villy initiates; outstanding Jake slap; Tiny Vex IP transfer; equity registry updates; succession planning; Nevermore negotiations; Altmar trip scheduling.
 
 ## Exact Resume Point
-Phill is **Scout**, a Shroud-presented `Field mouse — Level 6`, at the **Floor-26 reward/transition area** with Liora's party and the rescued adventurers after Floor 26 has been completed and reward chests opened. Scout is now explicitly a member of Liora's party and wears the Trailmouse Mantle plus Trailmouse Provision Pouch. His latest in-story message is **`WHAT ON FLOOR 27?`**. Floor-27 contents have not been established; do not invent an answer without Phill's authorization.
+Phill is seated in the recurring conjured chair on **Nevermore Floor 32's race/spar course**, holding Art close while she voluntarily remains curled in his arms. Art is recovered from the frictionless-spar dizziness, is not upset, and has chosen to stay cuddled. Mira, Artemis, Jake, Villy, Eve/Nevermore and the independent Level-10 mouse ranger Scout are nearby; Liora/Tavian's party remains part of the surrounding group context. The last in-story beat is Art's joking declaration that their “military has achieved optimal cuddle doctrine.” Resume from that exact point; do not reconstruct missing Floor 27–31 events.
