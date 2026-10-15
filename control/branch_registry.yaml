@@ -30,6 +30,9 @@ branches:
       vex_inc: canons/ASCENDANT/vex_inc/00_VEX_INC_INDEX.md
       order_academy: canons/ASCENDANT/reference/Order_Academy_Academic_Standards.md
       transcript_callback_index: canons/ASCENDANT/reference/transcript_callback_index
+      reverse_provenance: canons/ASCENDANT/reference/00_REVERSE_PROVENANCE_MAP.md
+      callback_knowledge_boundaries: canons/ASCENDANT/reference/00_CALLBACK_KNOWLEDGE_BOUNDARIES.md
+      transcript_gap_audit: canons/ASCENDANT/reference/TRANSCRIPT_GAP_AUDIT.md
     transcript:
       index: canons/ASCENDANT/12_TRANSCRIPT_INDEX.md
       packages: canons/ASCENDANT/transcripts/packages.yaml
