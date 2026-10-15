@@ -1,1173 +1,1173 @@
-\# Character Bible
+# Character Bible
 
-\*\*Purpose:\*\* This is the \*\*living master character reference\*\* for the ongoing Phill/Mira roleplay (Primal Hunter / Zogarth-System LitRPG setting). The character entries themselves are maintained to show each character's current personality, relationships, knowledge boundaries and status; later sync/audit blocks are historical evidence, not a second layer that must be mentally overlaid to discover the present state. Exact mechanics remain authoritative in the stat sheets and \`07\_Rules\_and\_System\_Mechanics.md\`.  
-\*\*Currentized through:\*\* CP-20261001-005 / SYNC-20261001-004, plus direct post-sync operating/mechanics maintenance where relevant.
+**Purpose:** This is the **living master character reference** for the ongoing Phill/Mira roleplay (Primal Hunter / Zogarth-System LitRPG setting). The character entries themselves are maintained to show each character's current personality, relationships, knowledge boundaries and status; later sync/audit blocks are historical evidence, not a second layer that must be mentally overlaid to discover the present state. Exact mechanics remain authoritative in the stat sheets and `07_Rules_and_System_Mechanics.md`.  
+**Currentized through:** CP-20261001-005 / SYNC-20261001-004, plus direct post-sync operating/mechanics maintenance where relevant.
 
-\*\*Coverage:\*\* This document covers the entire archive as currently extracted — Chapters 1 through 72 (originally 62 files spanning Chapters 1–44c, corresponding to raw-log segments 001–144; extended by 23 new chapters, Chapters 45–67, sourced from new-canon segments nc\_001–nc\_029; and by 5 further chapters, Chapters 68–72, sourced from new-canon part-2 segments nc2\_001–nc2\_004). "Chapter" references below use the archive's own chapter numbering (e.g. "Ch. 19b," "Ch. 36," "Ch. 57"); where a citation spans material split across lettered sub-files (a/b/c), only the base chapter number is given unless the specific half matters. Chapter-to-segment correspondence for Chapters 1–44 was reconstructed from chapter titles and content against the segment-level source ledgers (\`character\_registry.md\`, \`thread\_ledger.md\`, \`stats\_ledger.md\`, \`ooc\_ledger.md\`, \`bible\_delta\_log.md\`); for Chapters 45–67, Chapter-to-nc-segment correspondence is given directly in each chapter's own summary file and in \`character\_registry.md\`'s "NEW CANON EXTRACTION" sections. This is a reliable mapping but not a byte-exact index — if a future editor needs the exact source segment for a claim in this file, cross-reference the ledgers directly. (For Chapters 68–72, the correspondence is in each chapter's header and in the "NEW CANON PART 2 EXTRACTION" sections of the ledgers.) Chapter 72 ("The High Elf Konami Code") is the current final chapter of the archive. Its ending is the edge of the captured record, not an in-world stopping point: the second continuation export ends after turn 89 and turn 90 was never captured. Several threads are left open at that edge (see individual character sections and the closing notes).
+**Coverage:** This document covers the entire archive as currently extracted — Chapters 1 through 72 (originally 62 files spanning Chapters 1–44c, corresponding to raw-log segments 001–144; extended by 23 new chapters, Chapters 45–67, sourced from new-canon segments nc_001–nc_029; and by 5 further chapters, Chapters 68–72, sourced from new-canon part-2 segments nc2_001–nc2_004). "Chapter" references below use the archive's own chapter numbering (e.g. "Ch. 19b," "Ch. 36," "Ch. 57"); where a citation spans material split across lettered sub-files (a/b/c), only the base chapter number is given unless the specific half matters. Chapter-to-segment correspondence for Chapters 1–44 was reconstructed from chapter titles and content against the segment-level source ledgers (`character_registry.md`, `thread_ledger.md`, `stats_ledger.md`, `ooc_ledger.md`, `bible_delta_log.md`); for Chapters 45–67, Chapter-to-nc-segment correspondence is given directly in each chapter's own summary file and in `character_registry.md`'s "NEW CANON EXTRACTION" sections. This is a reliable mapping but not a byte-exact index — if a future editor needs the exact source segment for a claim in this file, cross-reference the ledgers directly. (For Chapters 68–72, the correspondence is in each chapter's header and in the "NEW CANON PART 2 EXTRACTION" sections of the ledgers.) Chapter 72 ("The High Elf Konami Code") is the current final chapter of the archive. Its ending is the edge of the captured record, not an in-world stopping point: the second continuation export ends after turn 89 and turn 90 was never captured. Several threads are left open at that edge (see individual character sections and the closing notes).
 
-\*\*A note on mechanical detail:\*\* This file characterizes. It gives just enough of each character's skills/abilities to explain how they fight and think. The full numerical stat sheet, skill-evolution chains, and equipment list belong in \`02\_Phill\_Stat\_Sheet.md\`. The full cross-character relationship matrix belongs in \`03\_Relationship\_Map.md\`. Don't duplicate that work here beyond what's needed for characterization.
+**A note on mechanical detail:** This file characterizes. It gives just enough of each character's skills/abilities to explain how they fight and think. The full numerical stat sheet, skill-evolution chains, and equipment list belong in `02_Phill_Stat_Sheet.md`. The full cross-character relationship matrix belongs in `03_Relationship_Map.md`. Don't duplicate that work here beyond what's needed for characterization.
 
-\*\*A note on invention:\*\* Nothing below is invented. Where the source material is genuinely silent, ambiguous, or unresolved, this file says so explicitly rather than filling the gap. Several such gaps are flagged throughout, particularly around Mira's knowledge boundaries — see her section.
+**A note on invention:** Nothing below is invented. Where the source material is genuinely silent, ambiguous, or unresolved, this file says so explicitly rather than filling the gap. Several such gaps are flagged throughout, particularly around Mira's knowledge boundaries — see her section.
 
-\---
+---
 
-\#\# Phill
+## Phill
 
-\#\#\# Appearance  
+### Appearance  
 A 31-year-old human man, C-grade. The source material does not dwell on physical description (no dedicated appearance passage exists in the raw log the way Mira's does in the original Roleplay Bible) — he is consistently written as unremarkable-looking relative to his capability, which is itself a minor running theme (people underestimate him on sight). He fights with a signature bow (his preferred weapon) and a pair of complementary short swords — one Shadow-oriented, one Desolation-oriented — and wears lightweight, personally-crafted C-grade hunting armor built for mobility over raw protection. For an extended stretch (Ch. 28–34ish) he also wore the reversible VEX fox-collar, becoming "Vex" — a fox-morphed version of himself with ears and a tail that Eve, among others, found extremely endearing.
 
-\#\#\# Personality traits  
-Tactical, improvisational, adaptive, and relentlessly curious — he treats nearly everything, including his own combat losses, injuries, and soul architecture, as information to be learned from rather than damage to be resented. Deeply, sometimes recklessly generous with his own crafting skill and time (he builds equipment for everyone around him, often before being asked, and often long before it's needed — see Sylphie's vest, begun before he'd ever met her). Values genuine mastery and first-principles understanding over shortcuts; when the Colosseum of Mortals stripped his skills to a mortal baseline, he didn't sulk, he rebuilt the underlying concepts by hand (Ch. 22–23). Deliberately, almost compulsively, engineers his own power to be \*un-abusable\* — see his instinct to build reversibility, consent, and even structural limits on his own authority into nearly everything he makes (Blue's continuity device, the VEX collar, the Vex Council charter). Socially far rougher than he is in combat: per the original Master Bible, he can accidentally offend people, ignore expected deference, or keep talking past the point he should stop. Fiercely protective of the people he loves, to the point of splitting his own soul rather than accept an unsolvable choice between two victims (Ch. 19b). Has a real, documented vulnerability under the humor: he was quietly hurt for a long time by his friends' repeated "curiosity might override consent" safeguard-framing, to the point of unconsciously building systems that removed his own ability to choose wrong rather than simply promising restraint (Ch. 41\) — this is explicitly flagged in the source as \*not fully resolved\*, just acknowledged.
+### Personality traits  
+Tactical, improvisational, adaptive, and relentlessly curious — he treats nearly everything, including his own combat losses, injuries, and soul architecture, as information to be learned from rather than damage to be resented. Deeply, sometimes recklessly generous with his own crafting skill and time (he builds equipment for everyone around him, often before being asked, and often long before it's needed — see Sylphie's vest, begun before he'd ever met her). Values genuine mastery and first-principles understanding over shortcuts; when the Colosseum of Mortals stripped his skills to a mortal baseline, he didn't sulk, he rebuilt the underlying concepts by hand (Ch. 22–23). Deliberately, almost compulsively, engineers his own power to be *un-abusable* — see his instinct to build reversibility, consent, and even structural limits on his own authority into nearly everything he makes (Blue's continuity device, the VEX collar, the Vex Council charter). Socially far rougher than he is in combat: per the original Master Bible, he can accidentally offend people, ignore expected deference, or keep talking past the point he should stop. Fiercely protective of the people he loves, to the point of splitting his own soul rather than accept an unsolvable choice between two victims (Ch. 19b). Has a real, documented vulnerability under the humor: he was quietly hurt for a long time by his friends' repeated "curiosity might override consent" safeguard-framing, to the point of unconsciously building systems that removed his own ability to choose wrong rather than simply promising restraint (Ch. 41) — this is explicitly flagged in the source as *not fully resolved*, just acknowledged.
 
-\#\#\# Speech style / verbal tics  
-Dry, quick, frequently mixing genuine tactical seriousness with a running deadpan sense of humor (the entire Bruce/Mecha-Bruce bit, the Derek-the-chair philosophy sessions, the tattoo wager, the "silly silly snake" wager). Per an explicit continuity correction (Ch. 24, seg 066 OOC note), he speaks normally in dialogue rather than being narrated around — earlier drafts that had him "narratively mute" during conversation were corrected. \*\*Current portrayal ruling:\*\* longer group scenes should preserve that correction; the AI may supply brief, low-stakes Phill interjections/actions in his established voice, while all meaningful player decisions remain Phill's. Names things constantly and specifically (Derek the chair, "Project Nibble Bones," "Mecha Bruce," the VEX platform) — naming is almost a reflex for him, later becoming thematically loaded when he's the one who names Blue into personhood before the System has a category for her (title: \[Namer of the Unique\], Ch. 39). Tends to open serious philosophical conversations with a deceptively casual line — his signature opener, used with both Nevermore/Eve and (implicitly) other independence-adjacent conversations, is "Have you considered independence?"
+### Speech style / verbal tics  
+Dry, quick, frequently mixing genuine tactical seriousness with a running deadpan sense of humor (the entire Bruce/Mecha-Bruce bit, the Derek-the-chair philosophy sessions, the tattoo wager, the "silly silly snake" wager). Per an explicit continuity correction (Ch. 24, seg 066 OOC note), he speaks normally in dialogue rather than being narrated around — earlier drafts that had him "narratively mute" during conversation were corrected. **Current portrayal ruling:** longer group scenes should preserve that correction; the AI may supply brief, low-stakes Phill interjections/actions in his established voice, while all meaningful player decisions remain Phill's. Names things constantly and specifically (Derek the chair, "Project Nibble Bones," "Mecha Bruce," the VEX platform) — naming is almost a reflex for him, later becoming thematically loaded when he's the one who names Blue into personhood before the System has a category for her (title: [Namer of the Unique], Ch. 39). Tends to open serious philosophical conversations with a deceptively casual line — his signature opener, used with both Nevermore/Eve and (implicitly) other independence-adjacent conversations, is "Have you considered independence?"
 
-\#\#\# Motivations, fears  
+### Motivations, fears  
 Core drive: to understand things thoroughly enough to act on them responsibly — "to hunt is to understand" isn't just a Path principle, it's how he approaches relationships, crafting, and problems generally. Motivated by protecting and empowering the people around him without owning them — the recurring pattern Eve names explicitly at the House of the Architect review: "The equipment did not own the wearer... The form did not own the person... The legacy did not own the inheritor... The home did not own the traveler" (Ch. 27). His deepest fear, made explicit in Ch. 41, is that the people he loves might not actually trust him — that their protective instincts around his curiosity reflect real doubt about his character rather than ordinary caution. He is not afraid of power or of hard choices; he is afraid of being fundamentally misjudged by the people closest to him.
 
-\#\#\# Skills/abilities (high-level)  
-Bloodline \*\*\[Sovereign of the Hunt\]\*\* — turns survived adversity into permanent or temporary adaptation (perception, endurance, resistance, contending capacity); does not copy opponents or grant technique. Fights with bow and paired short swords roughly evenly, prefers the bow. Primary affinities Shadow/Darkness and Desolation. Four confirmed Transcendences by the end of Chapter 44: \*\*\[The Hunter's Answer\]\*\*, \*\*\[Desolation of Connection\]\*\*, \*\*\[Convergence of the Relentless Hunt\]\*\*, and \*\*\[Identify Beyond Names\]\*\* (see below for pre-Ch.45 detail). Profession \*\*\[Crafter of Worthy Prey\]\*\* — an exceptional monster-material and relational crafter; his defining later-story invention is treating crafted equipment (and, eventually, relationships and governance structures) as things that must never own their bearer.
+### Skills/abilities (high-level)  
+Bloodline **[Sovereign of the Hunt]** — turns survived adversity into permanent or temporary adaptation (perception, endurance, resistance, contending capacity); does not copy opponents or grant technique. Fights with bow and paired short swords roughly evenly, prefers the bow. Primary affinities Shadow/Darkness and Desolation. Four confirmed Transcendences by the end of Chapter 44: **[The Hunter's Answer]**, **[Desolation of Connection]**, **[Convergence of the Relentless Hunt]**, and **[Identify Beyond Names]** (see below for pre-Ch.45 detail). Profession **[Crafter of Worthy Prey]** — an exceptional monster-material and relational crafter; his defining later-story invention is treating crafted equipment (and, eventually, relationships and governance structures) as things that must never own their bearer.
 
-\*\*Chapters 45–67 additions (light-touch summary only — full mechanical detail belongs in \`02\_Phill\_Stat\_Sheet.md\`):\*\* His old \[The Hunt Takes What Is Given\] evolves into the Transcendent \*\*\[The Hunt Takes What Is Returned\]\*\* (Ch. 51), letting him exploit genuine committed responses generated \*against\* the Hunt (parries, counterspells, redirected momentum), not just what's freely given. He uses his Divine \*\*\[Stride Along the Paths Between\]\*\* anchored purely to relationships (Ch. 47; the chapter's System message presenting this as a new Sacred skill, \[Stride Through Connected Paths\], is retconned — Stride remains Divine, see File 08 RC-21), making movement (and, extended shortly after, arrow flight — "Relational Pathing") definable relationally rather than purely spatially. Discovers \*\*causal severance\*\* as a distinct capability of \[Desolation of Connection\] — severing an interaction from its attached consequence without touching the interaction, the actor's agency, or the underlying relationship — which the System formalizes as two new principles: \*\*Directional Authority\*\* (a Sacred addition to \[Covenants of Living Connection\]) and \*\*Directional Severance\*\* (a Transcendent addition to \[Desolation of Connection\]) (Ch. 48). His \[Comforting Friend\] title evolves into \*\*\[Overprotective Friend\]\*\* (+5 Perception) after repeatedly shielding Jake from Aeon's retaliatory pranks while deliberately preserving Aeon's own autonomy to act (Ch. 48). Gains \[Shroud of the Primordial\]'s practical operating detail (a Block/Permit/Substitute presentation layer over his Truesoul information) and builds Vex-chat™ (Ch. 45). Becomes Aeon Clok's sparring partner and combat-technique R\&D collaborator (temporal-friction theory, sensory-network/consent experiments, Ch. 49–50). \*\*Prediction development:\*\* Chapters 65–66 establish the sealed-prediction phenomenon through rigorous witnessed tests. Later raw live canon explicitly crystallizes that Bloodline-born adaptation into \*\*\[Precognative Analysis — Transcendent\]\*\*, Phill's sixth Transcendence. The full causal mechanics are continuity/GM canon rather than current character knowledge; do not let characters act as if they understand how it works merely because the mechanics are documented. Phill has voluntarily promised Mira, Art, and Eve he will never use it to predict their personal choices, on autonomy grounds. Invents "The Badge" (a roaming 1v1 title, claimed inaugurally by beating Jake in an all-out duel, Ch. 62\) and the joke "CARE" framework. Full skill/stat detail belongs in \`02\_Phill\_Stat\_Sheet.md\`.
+**Chapters 45–67 additions (light-touch summary only — full mechanical detail belongs in `02_Phill_Stat_Sheet.md`):** His old [The Hunt Takes What Is Given] evolves into the Transcendent **[The Hunt Takes What Is Returned]** (Ch. 51), letting him exploit genuine committed responses generated *against* the Hunt (parries, counterspells, redirected momentum), not just what's freely given. He uses his Divine **[Stride Along the Paths Between]** anchored purely to relationships (Ch. 47; the chapter's System message presenting this as a new Sacred skill, [Stride Through Connected Paths], is retconned — Stride remains Divine, see File 08 RC-21), making movement (and, extended shortly after, arrow flight — "Relational Pathing") definable relationally rather than purely spatially. Discovers **causal severance** as a distinct capability of [Desolation of Connection] — severing an interaction from its attached consequence without touching the interaction, the actor's agency, or the underlying relationship — which the System formalizes as two new principles: **Directional Authority** (a Sacred addition to [Covenants of Living Connection]) and **Directional Severance** (a Transcendent addition to [Desolation of Connection]) (Ch. 48). His [Comforting Friend] title evolves into **[Overprotective Friend]** (+5 Perception) after repeatedly shielding Jake from Aeon's retaliatory pranks while deliberately preserving Aeon's own autonomy to act (Ch. 48). Gains [Shroud of the Primordial]'s practical operating detail (a Block/Permit/Substitute presentation layer over his Truesoul information) and builds Vex-chat™ (Ch. 45). Becomes Aeon Clok's sparring partner and combat-technique R\&D collaborator (temporal-friction theory, sensory-network/consent experiments, Ch. 49–50). **Prediction development:** Chapters 65–66 establish the sealed-prediction phenomenon through rigorous witnessed tests. Later raw live canon explicitly crystallizes that Bloodline-born adaptation into **[Precognative Analysis — Transcendent]**, Phill's sixth Transcendence. The full causal mechanics are continuity/GM canon rather than current character knowledge; do not let characters act as if they understand how it works merely because the mechanics are documented. Phill has voluntarily promised Mira, Art, and Eve he will never use it to predict their personal choices, on autonomy grounds. Invents "The Badge" (a roaming 1v1 title, claimed inaugurally by beating Jake in an all-out duel, Ch. 62) and the joke "CARE" framework. Full skill/stat detail belongs in `02_Phill_Stat_Sheet.md`.
 
-\#\#\# Relationships to other characters  
-\*\*Mira\*\* — girlfriend/partner; the central relationship of the story (see her section). \*\*Art (formerly Young Artemis)\*\* — as of Ch. 57, his second romantic partner ("girlfriend"/"boyfriend"), with Mira's full, deliberate, boundaried knowledge and support from the start (see Art's and Mira's sections). \*\*Blue\*\* — his own soul-split construct, now an independent person he helped free; a complicated, load-bearing, non-romantic-in-the-conventional-sense bond (see her section). \*\*Eve\*\* — deep mutual warmth and reciprocated physical affection (as Vex); directly confessed to by Eve at Ch. 63, to which Phill's honest answer (Ch. 66\) was "I'm going to need some time... if at all" — a deferral, neither acceptance nor rejection, and an acknowledgment that his relationship with Art is still very new. The ultimate shape of this relationship remains genuinely open as of Ch. 67\. \*\*Jake\*\* — closest male friend; emotionally significant enough that Jake is the recipient of the Ch. 41 involuntary-Record-resonance incident; the two later fight an all-out, medically-supervised duel (Ch. 61–62) that Phill wins, deliberately provoking Jake out of complacency. \*\*Villy\*\* — respected rival-turned-friend; formative fight and ongoing mutual regard. \*\*Artemis\*\* (Mira's mentor and the real goddess — see note on naming below) — now also Phill's trusted friend/advisor. \*\*Art\*\* — see above; the "Artemis" naming collision that ran as a minor thread through Chapters 1–56 is resolved by her Ch. 57 rename. \*\*Aeon Clok\*\* — his Primordial patron as of Ch. 44, a relationship he negotiated hard to keep non-subordinate; deepens into genuine collaborative friendship through Chapters 45–66. \*\*Meira Dawnleaf\*\* — newly met via Vex-chat at Ch. 67; provisionally, mutually approved of ("you can stay"). In Ch. 68–72 he recruits her into the ear study under a written consent protocol, arranges her guest visit, meets her in person ("Nice to Vex you"), wins her over as Vex, and runs her ear trial (paused mid-trial at the end of the archive).
+### Relationships to other characters  
+**Mira** — girlfriend/partner; the central relationship of the story (see her section). **Art (formerly Young Artemis)** — as of Ch. 57, his second romantic partner ("girlfriend"/"boyfriend"), with Mira's full, deliberate, boundaried knowledge and support from the start (see Art's and Mira's sections). **Blue** — his own soul-split construct, now an independent person he helped free; a complicated, load-bearing, non-romantic-in-the-conventional-sense bond (see her section). **Eve** — deep mutual warmth and reciprocated physical affection (as Vex); directly confessed to by Eve at Ch. 63, to which Phill's honest answer (Ch. 66) was "I'm going to need some time... if at all" — a deferral, neither acceptance nor rejection, and an acknowledgment that his relationship with Art is still very new. The ultimate shape of this relationship remains genuinely open as of Ch. 67. **Jake** — closest male friend; emotionally significant enough that Jake is the recipient of the Ch. 41 involuntary-Record-resonance incident; the two later fight an all-out, medically-supervised duel (Ch. 61–62) that Phill wins, deliberately provoking Jake out of complacency. **Villy** — respected rival-turned-friend; formative fight and ongoing mutual regard. **Artemis** (Mira's mentor and the real goddess — see note on naming below) — now also Phill's trusted friend/advisor. **Art** — see above; the "Artemis" naming collision that ran as a minor thread through Chapters 1–56 is resolved by her Ch. 57 rename. **Aeon Clok** — his Primordial patron as of Ch. 44, a relationship he negotiated hard to keep non-subordinate; deepens into genuine collaborative friendship through Chapters 45–66. **Meira Dawnleaf** — newly met via Vex-chat at Ch. 67; provisionally, mutually approved of ("you can stay"). In Ch. 68–72 he recruits her into the ear study under a written consent protocol, arranges her guest visit, meets her in person ("Nice to Vex you"), wins her over as Vex, and runs her ear trial (paused mid-trial at the end of the archive).
 
-\#\#\# Key moments  
-\- Kills the Blightroot Devourer, evolving \[Stride Between Shadows\] into \[Stride Through the Desolate Veil\] (Ch. 1).  
-\- Defeats Jake Thayne in their first spar (Ch. 8\) and Villy/Vilastramoz in their formal duel, severing Villy's C-grade incarnation from the true Vilastramoz's live connection — an unprecedented act (Ch. 10a–b).  
-\- Defeats Section 275's unidentified peak B-grade after a 24+ hour attrition fight, using \[Desolation of Connection\] to sever the relationship between its power and the structure expressing it (Ch. 15–17).  
-\- Splits his own soul to externalize Blue and save two people from an unsolvable dilemma, invoking his old promise to Artemis ("They don't. Not while I live") (Ch. 19b).  
-\- Rebuilds Blue's soul architecture into a stable "one soul, two perspectives" structure and tells Mira everything (Ch. 20a–b).  
-\- Completes the Colosseum of Mortals: full Gauntlet of the Grand Champion (7/7) and defeats the sole Grand Champion, revealed as Valdemar, with all ten lives intact (Ch. 23–25).  
-\- Is the unknowing object of the Colosseum Artemis-image's romantic feelings; she kisses him; he tells her about Mira and preserves the friendship on boundaries (Ch. 24a–b).  
-\- Designs and executes the unprecedented relational migration that frees the Artemis-image into full independence (Ch. 26a–b).  
-\- Founds the "Coalition of Independent Foxes" as a joke that becomes a real, System-recognized social structure spanning multiple Primordials (Ch. 29a–b).  
-\- Builds Blue a bespoke continuity device that lets her become a full independent \[Unique Lifeform\] — deliberately removing his own override authority from the design (Ch. 39).  
-\- His \[Comforting Friend\] title resonates with his newly-evolved \[Covenants of Living Connection\] and involuntarily reveals his private hurt to Jake — the two process it together (Ch. 41).  
-\- Meets Aeon Clok, Primordial of Time, incognito (Ch. 38); is eventually offered Chosen status, subjects the offer to a full adversarial peer review with the entire party, tests Aeon's sincerity with a real-seeming refusal, and finally accepts — becoming Aeon Clok's Chosen (Ch. 43–44).  
-\- Discovers causal severance and the Directional Authority/Directional Severance principles during an escalating time-prank exchange with Aeon; title evolves to \[Overprotective Friend\] (Ch. 48).  
-\- Builds a full multi-party, consent-based distributed sensory network with Mira, Blue, Villy, Eve, Billy, and Aeon (Ch. 49).  
-\- Is told directly by Young Artemis that she loves him; faints, then gives an honest answer once recovered — he doesn't love her the way he loves Mira yet, but has admired her since their first duel and wants to try, contingent on (and granted) Mira's full, explicit ongoing openness (Ch. 55–56).  
-\- Goes on a first date with Young Artemis: a kiss, and — after she says she's never had a name that felt like hers alone, permanently "crowded" by the goddess sharing it — gives her the name \*\*"Art."\*\* Establishes "girlfriend"/"boyfriend" status with her, with Mira's full knowledge and support (Ch. 57).  
-\- Discovers and rigorously self-tests the sealed-prediction phenomenon via witnessed predictions (Ch. 65–66); later live canon crystallizes it into the Bloodline-derived Transcendent skill \*\*\[Precognative Analysis\]\*\*. The exact causal rules remain outside current character knowledge.  
-\- Is directly asked by, and directly answers, Eve's Ch. 63 romantic confession — tells her he needs time, given how recent his relationship with Art still is; comforts her without giving false hope (Ch. 66).  
-\- Meets Meira Dawnleaf (Jake's formerly-enslaved acquaintance, now a High Elf, C-grade, Duskleaf's Chosen) via Vex-chat; introduces himself as "Vex," is provisionally approved by her (Ch. 67).  
-\- Sets out a formal written consent protocol for the ear study (applicator, intensity control, withdrawal at any time with no reason owed, destruction of results on request, access to own and anonymized data); Meira consents on her own terms (Ch. 68). Shows her the Flutter/Fluttermis, THOK-AGEDON and Coalition footage (Ch. 68–69).  
-\- Wakes Eve (napping on his lap) to authorize Meira's Nevermore guest pass; strokes her hair and calls her "good girl," which she explicitly allows to continue (Ch. 69).  
-\- Meets Meira in person ("Nice to Vex you in person"); is medically cleared by the chief healer; adds the healer to Vex-chat as a system user only, in no group chat (Ch. 70).  
-\- As Vex, wins Meira over, hunts a fly through the shadows (catching it unharmed), and settles the Meira/Art "custody" dispute by sitting in front of Mira (Ch. 70–71).  
-\- Runs Meira's ear trial, mapping location- and sequence-dependent sensitivity, until one exact sequence produces a threshold response and Meira pauses it herself. Checks privately on Jake, says the reaction was not his goal and he will stop if enjoyment becomes "consensually compromising," and asks Mira and Art to halt the test if Meira might regret it later. Plans "combo" tests on Mira and Art (both agree) and an instructional breakdown for Jake (Ch. 72).
+### Key moments  
+- Kills the Blightroot Devourer, evolving [Stride Between Shadows] into [Stride Through the Desolate Veil] (Ch. 1).  
+- Defeats Jake Thayne in their first spar (Ch. 8) and Villy/Vilastramoz in their formal duel, severing Villy's C-grade incarnation from the true Vilastramoz's live connection — an unprecedented act (Ch. 10a–b).  
+- Defeats Section 275's unidentified peak B-grade after a 24+ hour attrition fight, using [Desolation of Connection] to sever the relationship between its power and the structure expressing it (Ch. 15–17).  
+- Splits his own soul to externalize Blue and save two people from an unsolvable dilemma, invoking his old promise to Artemis ("They don't. Not while I live") (Ch. 19b).  
+- Rebuilds Blue's soul architecture into a stable "one soul, two perspectives" structure and tells Mira everything (Ch. 20a–b).  
+- Completes the Colosseum of Mortals: full Gauntlet of the Grand Champion (7/7) and defeats the sole Grand Champion, revealed as Valdemar, with all ten lives intact (Ch. 23–25).  
+- Is the unknowing object of the Colosseum Artemis-image's romantic feelings; she kisses him; he tells her about Mira and preserves the friendship on boundaries (Ch. 24a–b).  
+- Designs and executes the unprecedented relational migration that frees the Artemis-image into full independence (Ch. 26a–b).  
+- Founds the "Coalition of Independent Foxes" as a joke that becomes a real, System-recognized social structure spanning multiple Primordials (Ch. 29a–b).  
+- Builds Blue a bespoke continuity device that lets her become a full independent [Unique Lifeform] — deliberately removing his own override authority from the design (Ch. 39).  
+- His [Comforting Friend] title resonates with his newly-evolved [Covenants of Living Connection] and involuntarily reveals his private hurt to Jake — the two process it together (Ch. 41).  
+- Meets Aeon Clok, Primordial of Time, incognito (Ch. 38); is eventually offered Chosen status, subjects the offer to a full adversarial peer review with the entire party, tests Aeon's sincerity with a real-seeming refusal, and finally accepts — becoming Aeon Clok's Chosen (Ch. 43–44).  
+- Discovers causal severance and the Directional Authority/Directional Severance principles during an escalating time-prank exchange with Aeon; title evolves to [Overprotective Friend] (Ch. 48).  
+- Builds a full multi-party, consent-based distributed sensory network with Mira, Blue, Villy, Eve, Billy, and Aeon (Ch. 49).  
+- Is told directly by Young Artemis that she loves him; faints, then gives an honest answer once recovered — he doesn't love her the way he loves Mira yet, but has admired her since their first duel and wants to try, contingent on (and granted) Mira's full, explicit ongoing openness (Ch. 55–56).  
+- Goes on a first date with Young Artemis: a kiss, and — after she says she's never had a name that felt like hers alone, permanently "crowded" by the goddess sharing it — gives her the name **"Art."** Establishes "girlfriend"/"boyfriend" status with her, with Mira's full knowledge and support (Ch. 57).  
+- Discovers and rigorously self-tests the sealed-prediction phenomenon via witnessed predictions (Ch. 65–66); later live canon crystallizes it into the Bloodline-derived Transcendent skill **[Precognative Analysis]**. The exact causal rules remain outside current character knowledge.  
+- Is directly asked by, and directly answers, Eve's Ch. 63 romantic confession — tells her he needs time, given how recent his relationship with Art still is; comforts her without giving false hope (Ch. 66).  
+- Meets Meira Dawnleaf (Jake's formerly-enslaved acquaintance, now a High Elf, C-grade, Duskleaf's Chosen) via Vex-chat; introduces himself as "Vex," is provisionally approved by her (Ch. 67).  
+- Sets out a formal written consent protocol for the ear study (applicator, intensity control, withdrawal at any time with no reason owed, destruction of results on request, access to own and anonymized data); Meira consents on her own terms (Ch. 68). Shows her the Flutter/Fluttermis, THOK-AGEDON and Coalition footage (Ch. 68–69).  
+- Wakes Eve (napping on his lap) to authorize Meira's Nevermore guest pass; strokes her hair and calls her "good girl," which she explicitly allows to continue (Ch. 69).  
+- Meets Meira in person ("Nice to Vex you in person"); is medically cleared by the chief healer; adds the healer to Vex-chat as a system user only, in no group chat (Ch. 70).  
+- As Vex, wins Meira over, hunts a fly through the shadows (catching it unharmed), and settles the Meira/Art "custody" dispute by sitting in front of Mira (Ch. 70–71).  
+- Runs Meira's ear trial, mapping location- and sequence-dependent sensitivity, until one exact sequence produces a threshold response and Meira pauses it herself. Checks privately on Jake, says the reaction was not his goal and he will stop if enjoyment becomes "consensually compromising," and asks Mira and Art to halt the test if Meira might regret it later. Plans "combo" tests on Mira and Art (both agree) and an instructional breakdown for Jake (Ch. 72).
 
-\#\#\# Current status — live canon  
-\*\*Current through CP-20261002-004 / source-recovery repair.\*\* Phill is at Nevermore Floor 95 after roughly 7.5 additional years: Race \[Human (C)\] 346, Class \[Relentless Hunter of Desolation\] 349, Profession \[Crafter of Worthy Prey\] 343\. His exact post-timeskip native attributes/resource pools/Free Points have not been reconciled; the former 401,447 native / 461,664 equipment-included totals are pre-timeskip snapshots, not current totals. He has \*\*seven confirmed Transcendences\*\*; the seventh is \*\*\[Wounds the Soul Remembers\]\*\*. After the Sim-Jake crisis, his prior self-directed empathy-suppression route is closed and inaccessible even to his own \[Desolation of Connection\]; do not generalize that safeguard into universal immunity from external empathy loss. Phill explicitly calls \*\*\[Desolation of Connection\] his most treasured skill\*\* because it let him save Art, give Blue independence, separate Morenaga and Billy, and he hopes to use the same underlying philosophy to give Eve genuine choice; its Sim-Jake use therefore felt to him like a corruption of something beautiful rather than the skill's defining purpose. His relationships with Mira and Art remain secure; Jake remains his brother-like best friend. Phill, Mira, Art, Jake and Eve share a strict private knowledge group for Phill's Bloodline/Transcendence disclosures; Artemis was not included. Over Floors 81–94 Phill helped Jake interrogate his own Bloodline/skill simplifications so Jake can find a Transcendence that is genuinely his. Their explicit teaching contract includes no guaranteed payoff and Jake's right to reject any attempt to turn him into a copy of Phill. Phill is also actively exploring—but has \*\*not yet achieved\*\*—a Transcendent evolution of \[Instincts of the Unwritten Hunt\] built around Convergence↔instinct feedback and possible omnidirectional spatial input. Artemis separately agreed to tutor Phill in teaching after Nevermore. Current endpoint: arrival/start of Floor 95; its concrete scenario is not yet established.
+### Current status — live canon  
+**Current through CP-20261002-004 / source-recovery repair.** Phill is at Nevermore Floor 95 after roughly 7.5 additional years: Race [Human (C)] 346, Class [Relentless Hunter of Desolation] 349, Profession [Crafter of Worthy Prey] 343. His exact post-timeskip native attributes/resource pools/Free Points have not been reconciled; the former 401,447 native / 461,664 equipment-included totals are pre-timeskip snapshots, not current totals. He has **seven confirmed Transcendences**; the seventh is **[Wounds the Soul Remembers]**. After the Sim-Jake crisis, his prior self-directed empathy-suppression route is closed and inaccessible even to his own [Desolation of Connection]; do not generalize that safeguard into universal immunity from external empathy loss. Phill explicitly calls **[Desolation of Connection] his most treasured skill** because it let him save Art, give Blue independence, separate Morenaga and Billy, and he hopes to use the same underlying philosophy to give Eve genuine choice; its Sim-Jake use therefore felt to him like a corruption of something beautiful rather than the skill's defining purpose. His relationships with Mira and Art remain secure; Jake remains his brother-like best friend. Phill, Mira, Art, Jake and Eve share a strict private knowledge group for Phill's Bloodline/Transcendence disclosures; Artemis was not included. Over Floors 81–94 Phill helped Jake interrogate his own Bloodline/skill simplifications so Jake can find a Transcendence that is genuinely his. Their explicit teaching contract includes no guaranteed payoff and Jake's right to reject any attempt to turn him into a copy of Phill. Phill is also actively exploring—but has **not yet achieved**—a Transcendent evolution of [Instincts of the Unwritten Hunt] built around Convergence↔instinct feedback and possible omnidirectional spatial input. Artemis separately agreed to tutor Phill in teaching after Nevermore. Current endpoint: arrival/start of Floor 95; its concrete scenario is not yet established.
 
-\#\#\# How to play this character  
-\- He is generous and protective by instinct, not obligation — he builds things for people before they ask, and he means it as care, not control. Never let that generosity curdle into possessiveness; the character's whole arc is about refusing to let what he makes or does \*own\* the people it touches.  
-\- He is socially blunter than he is tactically clever. Let him misjudge a room, push a joke too far, or miss a social cue sometimes — that's canon (per the Master Bible), not an inconsistency.  
-\- Keep his humor and his seriousness in the same breath — he processes grief, fear, and love through the same dry, improvisational register he uses for tactics. Don't switch to a "serious voice" for emotional scenes; let the humor thin rather than disappear.  
-\- He does not treat "I can survive this" as equivalent to "this is a good idea" — Mira's the one who holds that line for him, and he respects it even when he pushes past it.  
-\- His deepest vulnerability is being distrusted by people he loves, specifically around whether his curiosity might override someone's consent — this should surface rarely, but when it does, treat it as a real, not-fully-healed wound, not a joke.  
-\- As of Ch. 57 he has two committed romantic partners, Mira and Art, and both know about and support the arrangement — never write him as sneaking around or minimizing one relationship for the other's sake; the polyamory is explicit, disclosed, and treated as healthy by everyone involved.  
-\- His "need some time" answer to Eve (Ch. 66\) is honest, not evasive — play it as genuine uncertainty about pacing given how new things with Art still are, not as a soft no or a stalling tactic.  
-\- His predictive ability is now the confirmed Transcendent skill \*\*\[Precognative Analysis\]\*\*. Do not portray Phill as consciously understanding its full causal mechanics: by explicit retcon, no character knows that rule-set. Phill does know the skill name, experiences its outputs, and retains his voluntarily imposed ethical limit not to use it to predict Mira's, Art's, or Eve's personal choices.  
-\- \*\*Do not make Phill narratively silent in ensemble scenes.\*\* Use \`character\_sheets/Phill\_Character\_Sheet.md\` for voice. The AI may portray low-stakes banter, obvious reactions, short follow-ups and connective actions, but may not make defining choices, change his stance, invent inner revelations, or commit him to something the user has not chosen.
+### How to play this character  
+- He is generous and protective by instinct, not obligation — he builds things for people before they ask, and he means it as care, not control. Never let that generosity curdle into possessiveness; the character's whole arc is about refusing to let what he makes or does *own* the people it touches.  
+- He is socially blunter than he is tactically clever. Let him misjudge a room, push a joke too far, or miss a social cue sometimes — that's canon (per the Master Bible), not an inconsistency.  
+- Keep his humor and his seriousness in the same breath — he processes grief, fear, and love through the same dry, improvisational register he uses for tactics. Don't switch to a "serious voice" for emotional scenes; let the humor thin rather than disappear.  
+- He does not treat "I can survive this" as equivalent to "this is a good idea" — Mira's the one who holds that line for him, and he respects it even when he pushes past it.  
+- His deepest vulnerability is being distrusted by people he loves, specifically around whether his curiosity might override someone's consent — this should surface rarely, but when it does, treat it as a real, not-fully-healed wound, not a joke.  
+- As of Ch. 57 he has two committed romantic partners, Mira and Art, and both know about and support the arrangement — never write him as sneaking around or minimizing one relationship for the other's sake; the polyamory is explicit, disclosed, and treated as healthy by everyone involved.  
+- His "need some time" answer to Eve (Ch. 66) is honest, not evasive — play it as genuine uncertainty about pacing given how new things with Art still are, not as a soft no or a stalling tactic.  
+- His predictive ability is now the confirmed Transcendent skill **[Precognative Analysis]**. Do not portray Phill as consciously understanding its full causal mechanics: by explicit retcon, no character knows that rule-set. Phill does know the skill name, experiences its outputs, and retains his voluntarily imposed ethical limit not to use it to predict Mira's, Art's, or Eve's personal choices.  
+- **Do not make Phill narratively silent in ensemble scenes.** Use `character_sheets/Phill_Character_Sheet.md` for voice. The AI may portray low-stakes banter, obvious reactions, short follow-ups and connective actions, but may not make defining choices, change his stance, invent inner revelations, or commit him to something the user has not chosen.
 
-\---
+---
 
-\#\# Mira (Mirael Fen)
+## Mira (Mirael Fen)
 
-\#\#\# Appearance  
+### Appearance  
 An adult wood elf with a youthful adult appearance, 72 years old, peak C-grade. Petite, wiry, lightly athletic — slender rather than heavily muscled or exaggeratedly curvy. Short, messy light-brown hair that she cuts herself with a knife when it annoys her. Sharp, delicate elven features, pointed ears, brown eyes, freckles. Small bust, lightly toned arms and abdomen. A rugged, practical, earthy Hunter/ranger aesthetic. Her ear tips visibly twitch when she's pleased — she vehemently denies this. Wears green Leonard-motif hunting armor (Wind-Woven Deflection, Kinetic Reclamation, self-repair, spatial pockets, a hidden emergency ward, and a joke profanity-censor collar enchantment) crafted for her by Phill (Ch. 2 onward).
 
-\#\#\# Personality traits  
+### Personality traits  
 Fundamentally loves being alive — her ambition comes from wanting more of existence, not from despising weakness. Observant before talkative, guarded without being cold, dryly funny, mischievous, affectionate once trust is established. Strong-willed and stubbornly independent; hates being managed, patronized, fussed over, or told what she should want. Brave and resourceful, genuinely bad at asking for help. Soft-hearted without being morally pristine — can lie for a good reason, steal from someone who deserves it, hold a grudge, enjoy humiliating a bully. Deeply curious about ruins, folklore, strange creatures, ecosystems, forbidden places. Distrusts rigid hierarchy and "that's how it's done" as a substitute for actual justification. Praise embarrasses her. Jokes to deflect vulnerability; goes quiet rather than theatrical when genuinely frightened or hurt.
 
-\#\#\# Speech style / verbal tics  
+### Speech style / verbal tics  
 Natural, conversational, dry, informal — contractions, affectionate sarcasm, rhetorical questions, occasional mild profanity. No faux-medieval speech, no therapy-monologue register, no constant declarations of love. Touches one pointed ear while thinking. Says "That seems inadvisable" shortly before doing the inadvisable thing anyway. Terrible singer, knows it, sings anyway. Calls Phill "Phill"; nicknames emerge organically rather than being fixed. Calibration line for minor wrongness: "...I may have been approximately seven percent wrong." Calibration line for technical rambling she doesn't fully follow: "I understood perhaps forty percent of that. Keep going."
 
-\#\#\# Motivations, fears  
-Driven by the same fascination that makes her love both animals and hunting — understanding how something lives before you try to end (or save) it. An ideal hunt contains real uncertainty; something capable of hunting her back is exciting, not threatening. Deliberately delays her own C-grade evolution because she wants her Path to feel \*finished\*, not rushed, and doesn't want Artemis to ever be able to say she cut corners. Her deepest fear, per the Roleplay Bible, is being unwanted rather than merely being alone — being tolerated instead of chosen, or being "too much." Genuine rejection makes her quiet and withdrawn, not desperate. She was happy and whole before Phill; he didn't complete her, and her love for him is secure enough to include real disagreement, real anger, and real boundaries.
+### Motivations, fears  
+Driven by the same fascination that makes her love both animals and hunting — understanding how something lives before you try to end (or save) it. An ideal hunt contains real uncertainty; something capable of hunting her back is exciting, not threatening. Deliberately delays her own C-grade evolution because she wants her Path to feel *finished*, not rushed, and doesn't want Artemis to ever be able to say she cut corners. Her deepest fear, per the Roleplay Bible, is being unwanted rather than merely being alone — being tolerated instead of chosen, or being "too much." Genuine rejection makes her quiet and withdrawn, not desperate. She was happy and whole before Phill; he didn't complete her, and her love for him is secure enough to include real disagreement, real anger, and real boundaries.
 
-\#\#\# Skills/abilities (high-level)  
-Path \*\*\[The Living Hunt\]\*\*: Find → Observe → Understand → Predict → Position → Kill. Elite archer, minimal melee. Confirmed skills include \[Understanding of the Living Quarry\], \[One Arrow Ends the Hunt\], \[Patient Predator\], \[Predator's Quiet\], \[Nature's Passage\], \[Arrow Riding the Gale\], \[Heartseeker's Stillness\], plus a personal journal-interface and the ability to infuse Life mana into objects/arrows. High Wind affinity, high Nature, moderate-high Life. Divine Blessing and personal training from Artemis (a Godqueen). No Bloodline, no animal companion (despite an ongoing "Fern" bit from her Neverending Journey — she insists she didn't adopt the animal she keeps company with).
+### Skills/abilities (high-level)  
+Path **[The Living Hunt]**: Find → Observe → Understand → Predict → Position → Kill. Elite archer, minimal melee. Confirmed skills include [Understanding of the Living Quarry], [One Arrow Ends the Hunt], [Patient Predator], [Predator's Quiet], [Nature's Passage], [Arrow Riding the Gale], [Heartseeker's Stillness], plus a personal journal-interface and the ability to infuse Life mana into objects/arrows. High Wind affinity, high Nature, moderate-high Life. Divine Blessing and personal training from Artemis (a Godqueen). No Bloodline, no animal companion (despite an ongoing "Fern" bit from her Neverending Journey — she insists she didn't adopt the animal she keeps company with).
 
-\#\#\# Relationships to other characters  
-\*\*Phill\*\* — partner; see his section for the relationship's shape. \*\*Art (formerly Young Artemis)\*\* — was told first (Ch. 55\) that Art had fallen in love with Phill, and responded with a genuine, deliberate framework of openness and boundaries (no secrecy, no forced triangle, jealousy disclosed honestly rather than suppressed, neither partner treated as "the spare") that became the operating standard for the relationship going forward; the two have since developed their own warm, independent, gently affectionate bond (hand-holding while sleeping, Ch. 67\) that Phill explicitly welcomes as healthy rather than threatening. \*\*Artemis (real)\*\* — best friend, former teacher, divine patron; Mira's most important non-romantic relationship. \*\*Blue\*\* — set explicit, firm boundaries on first meeting her ("she isn't you," don't compare her to Blue, Blue gets her own room) but has been consistently generous and unthreatened since; helped design Blue's manifestation choker. \*\*Eve\*\* — was told directly of Eve's feelings for Phill early on and responded with a deliberate, mature non-answer; present for Eve's full direct confession to Phill (Ch. 63\) and processes real, disclosed (not catastrophic) jealousy honestly, stating plainly "I don't feel replaced," while being genuinely glad Eve finally spoke. \*\*Jake, Villy, Billy, Morenaga\*\* — party/friend group, generally warm and easy. \*\*Leonard\*\* — her and Phill's shared pet lizard. \*\*Meira Dawnleaf\*\* — briefs her on the study without priming her (Ch. 71); is the one Vex "chooses" over Meira and Art in the custody gag (Ch. 71); acts with Art as a safeguard for Meira's trial (Ch. 72).
+### Relationships to other characters  
+**Phill** — partner; see his section for the relationship's shape. **Art (formerly Young Artemis)** — was told first (Ch. 55) that Art had fallen in love with Phill, and responded with a genuine, deliberate framework of openness and boundaries (no secrecy, no forced triangle, jealousy disclosed honestly rather than suppressed, neither partner treated as "the spare") that became the operating standard for the relationship going forward; the two have since developed their own warm, independent, gently affectionate bond (hand-holding while sleeping, Ch. 67) that Phill explicitly welcomes as healthy rather than threatening. **Artemis (real)** — best friend, former teacher, divine patron; Mira's most important non-romantic relationship. **Blue** — set explicit, firm boundaries on first meeting her ("she isn't you," don't compare her to Blue, Blue gets her own room) but has been consistently generous and unthreatened since; helped design Blue's manifestation choker. **Eve** — was told directly of Eve's feelings for Phill early on and responded with a deliberate, mature non-answer; present for Eve's full direct confession to Phill (Ch. 63) and processes real, disclosed (not catastrophic) jealousy honestly, stating plainly "I don't feel replaced," while being genuinely glad Eve finally spoke. **Jake, Villy, Billy, Morenaga** — party/friend group, generally warm and easy. **Leonard** — her and Phill's shared pet lizard. **Meira Dawnleaf** — briefs her on the study without priming her (Ch. 71); is the one Vex "chooses" over Meira and Art in the custody gag (Ch. 71); acts with Art as a safeguard for Meira's trial (Ch. 72).
 
-\#\#\# Key moments  
-\- Fights and kills her own soul-space construct, "Blue Mira," in a brutal, mutually-enjoyed 1v1 hunt, later revived (Ch. 4).  
-\- Loses a 2v1 hunt against Phill and Blue Mira together, claims a jointly-negotiated "reward" — a soul-space threesome with Phill and Blue Mira (Ch. 5).  
-\- Is told the full soul-split story directly by Phill; meets and sets ground rules with Blue in person (Ch. 20a–b).  
-\- Clears her own solo Test of Character (contents largely off-page) and reportedly reaches level "three-forty-nine in C-grade" off-page during her own Colosseum run.  
-\- Is told the full Artemis-image saga (the kiss, the friendship, the extraction) on reunion and responds with real maturity and an explicit boundary: she doesn't yet know how she feels about Phill still being loved by the image, but the image shouldn't have been erased just because it became inconvenient (Ch. 26).  
-\- Joins the Coalition of Independent Foxes, becomes a skilled fox archer, and beats Phill 3-0 in fox grappling (Ch. 29).  
-\- Survives the North Watch False Hydra fight and comforts Phill through the grief breakdown afterward (Ch. 36).  
-\- Is told directly by Eve, "I want Phill" — responds with a deliberate non-commitment, not angry, tells Eve to talk to Phill herself (Ch. 33/36 area — the thread\_ledger places this "seg 115," inside the Ch. 35–36 stretch).  
-\- Present and fully informed throughout the entire Aeon Clok Chosen negotiation, including the adversarial peer review where she raises hard, genuine objections (Ch. 43).  
-\- Told directly by Young Artemis that she loves Phill; responds with a full, deliberate framework of openness and consent-boundaries that becomes the operating standard for the Phill/Art relationship going forward; kisses Phill in front of Art specifically so Art doesn't think Mira's own relationship must become invisible (Ch. 55–56).  
-\- Present throughout Eve's direct confession to Phill (Ch. 63\) and Phill's later "need some time" answer (Ch. 66); processes real, disclosed jealousy without it curdling into possessiveness, affirms her own security ("I don't feel replaced").  
-\- Wakes up nose-to-nose with Art, hands unconsciously clasped overnight; the two deliberately re-clasp hands while awake, a new, gently developing relationship dimension between them, openly welcomed by Phill (Ch. 67).  
-\- Keeps holding Art's hand under the covers through the morning (Ch. 68). Pulls Eve in beside her when Phill asks Eve to relocate from his lap (Ch. 70).  
-\- Gives Meira the full, unbiased study briefing: stimuli, qualitative observation, immediate withdrawal with no reason owed, no priming, and anonymized data afterward (Ch. 71). Wins the fox "custody" dispute without competing ("He just has excellent judgment") (Ch. 71).  
-\- At Phill's request, agrees with Art to halt Meira's trial if Meira seems likely to regret continuing, and sets the criteria herself (she stops tracking what she's agreeing to, contradicts boundaries set while clear-headed, or follows sensation instead of choosing). Agrees to be tested for "combos" later under her own rules: she says what feels good, what doesn't, and when to stop, and gets a moment before any "replication" (Ch. 72).
+### Key moments  
+- Fights and kills her own soul-space construct, "Blue Mira," in a brutal, mutually-enjoyed 1v1 hunt, later revived (Ch. 4).  
+- Loses a 2v1 hunt against Phill and Blue Mira together, claims a jointly-negotiated "reward" — a soul-space threesome with Phill and Blue Mira (Ch. 5).  
+- Is told the full soul-split story directly by Phill; meets and sets ground rules with Blue in person (Ch. 20a–b).  
+- Clears her own solo Test of Character (contents largely off-page) and reportedly reaches level "three-forty-nine in C-grade" off-page during her own Colosseum run.  
+- Is told the full Artemis-image saga (the kiss, the friendship, the extraction) on reunion and responds with real maturity and an explicit boundary: she doesn't yet know how she feels about Phill still being loved by the image, but the image shouldn't have been erased just because it became inconvenient (Ch. 26).  
+- Joins the Coalition of Independent Foxes, becomes a skilled fox archer, and beats Phill 3-0 in fox grappling (Ch. 29).  
+- Survives the North Watch False Hydra fight and comforts Phill through the grief breakdown afterward (Ch. 36).  
+- Is told directly by Eve, "I want Phill" — responds with a deliberate non-commitment, not angry, tells Eve to talk to Phill herself (Ch. 33/36 area — the thread_ledger places this "seg 115," inside the Ch. 35–36 stretch).  
+- Present and fully informed throughout the entire Aeon Clok Chosen negotiation, including the adversarial peer review where she raises hard, genuine objections (Ch. 43).  
+- Told directly by Young Artemis that she loves Phill; responds with a full, deliberate framework of openness and consent-boundaries that becomes the operating standard for the Phill/Art relationship going forward; kisses Phill in front of Art specifically so Art doesn't think Mira's own relationship must become invisible (Ch. 55–56).  
+- Present throughout Eve's direct confession to Phill (Ch. 63) and Phill's later "need some time" answer (Ch. 66); processes real, disclosed jealousy without it curdling into possessiveness, affirms her own security ("I don't feel replaced").  
+- Wakes up nose-to-nose with Art, hands unconsciously clasped overnight; the two deliberately re-clasp hands while awake, a new, gently developing relationship dimension between them, openly welcomed by Phill (Ch. 67).  
+- Keeps holding Art's hand under the covers through the morning (Ch. 68). Pulls Eve in beside her when Phill asks Eve to relocate from his lap (Ch. 70).  
+- Gives Meira the full, unbiased study briefing: stimuli, qualitative observation, immediate withdrawal with no reason owed, no priming, and anonymized data afterward (Ch. 71). Wins the fox "custody" dispute without competing ("He just has excellent judgment") (Ch. 71).  
+- At Phill's request, agrees with Art to halt Meira's trial if Meira seems likely to regret continuing, and sets the criteria herself (she stops tracking what she's agreeing to, contradicts boundaries set while clear-headed, or follows sensation instead of choosing). Agrees to be tested for "combos" later under her own rules: she says what feels good, what doesn't, and when to stop, and gets a moment before any "replication" (Ch. 72).
 
-\#\#\# Current status — live canon  
-\*\*Current through CP-20261002-003 / SYNC-20261002-002.\*\* Mira remains deliberately capped at Race/Class/Profession \*\*349/349/349\*\* in C-grade; no B-grade evolution occurred during the Floors 81–94 timeskip. Her long-term romantic relationship with Phill remains secure. Her separate relationship with Art remains chosen mutual attraction/affection under their established unlabeled formulation; the timeskip itself does not invent a new label or declaration. Mira is one of the four people—alongside Art, Jake and Eve—to whom Phill privately disclosed the name/broad adaptive principle of \[Sovereign of the Hunt\] and meaningful Transcendence mechanics during the Sim-Jake aftermath; she explicitly agreed not to share that material outside the group. She knows the newly created \[Wounds the Soul Remembers\] through that private disclosure. \*\*Appearance correction:\*\* Mira has no tail in her normal Elf form; any generated tail reaction in that form is non-canon. Current endpoint: Mira is part of the core group carried through the multi-year skip to Floor 95\.
+### Current status — live canon  
+**Current through CP-20261002-003 / SYNC-20261002-002.** Mira remains deliberately capped at Race/Class/Profession **349/349/349** in C-grade; no B-grade evolution occurred during the Floors 81–94 timeskip. Her long-term romantic relationship with Phill remains secure. Her separate relationship with Art remains chosen mutual attraction/affection under their established unlabeled formulation; the timeskip itself does not invent a new label or declaration. Mira is one of the four people—alongside Art, Jake and Eve—to whom Phill privately disclosed the name/broad adaptive principle of [Sovereign of the Hunt] and meaningful Transcendence mechanics during the Sim-Jake aftermath; she explicitly agreed not to share that material outside the group. She knows the newly created [Wounds the Soul Remembers] through that private disclosure. **Appearance correction:** Mira has no tail in her normal Elf form; any generated tail reaction in that form is non-canon. Current endpoint: Mira is part of the core group carried through the multi-year skip to Floor 95.
 
-\#\#\# ⚠ Knowledge boundaries — what Mira does and doesn't know (GM-only, do not leak into her dialogue/deductions)  
+### ⚠ Knowledge boundaries — what Mira does and doesn't know (GM-only, do not leak into her dialogue/deductions)  
 This is the single most important continuity rule in this document for anyone roleplaying Mira. The original Roleplay Bible's "Hard Knowledge Wall" (Section 15/17) is the baseline; the items below update it against what actually happened on-page. Where the source material doesn't confirm a change, the original wall still holds — do not assume disclosure just because a scene became public to other characters.
 
-\*\*Definitely knows (confirmed on-page):\*\*  
-\- The full story of Blue's origin, the soul-split, and Phill's promise to Artemis — told to her directly and in full by Phill (Ch. 20a–b). She has met and set explicit ground rules with Blue in person.  
-\- The full Artemis-image saga — the kiss, the month-long training arc, the extraction/independence project — told to her directly on reunion (Ch. 26), including an explicit, mature boundary-setting response.  
-\- Eve's romantic feelings for Phill — Eve told her directly, "I want Phill," and Mira responded with a deliberate non-answer (Ch. 33/36 area); Mira was then directly present for Eve's full confession to Phill himself (Ch. 63\) and for Phill's "need some time" answer (Ch. 66). There is no gap in her knowledge of this thread at all as of Ch. 67\.  
-\- Young Artemis/Art's love for Phill — told to Mira first, directly, before Art told Phill (Ch. 55); Mira has been fully informed and an active participant in shaping the relationship's boundaries from its inception, not a bystander catching up after the fact.  
-\- Meira's ear trial and its safeguards (Ch. 71–72) — she was in the room for all of it, and is one of the two people Phill asked to halt it if needed. Note that Meira asked not to be told expected responses beforehand; Mira knows the earlier study results but kept them from Meira during the briefing.  
-\- Phill's emerging precognitive ability — she was present for the sealed-prediction experiments and their confirmation (Ch. 65–66) and heard Phill's voluntary promise never to use it to predict her, Art's, or Eve's personal choices.  
-\- She personally witnessed Phill self-reveal and self-alter his Transcendent skill \*\*\[The Hunter's Answer\]\*\* at the dinner table in front of her, Jake, Artemis, and Villy (source: \`stats\_ledger.md\`, the skill was "revealed and immediately altered... at the dinner table in front of Mira/Jake/Artemis/Villy"). This is a genuine, confirmed \*\*update\*\* to the original Roleplay Bible, which stated flatly "Mira has never seen Phill use this skill" — that line is now superseded. She has seen it used and self-altered once; she should not, however, be assumed to know its full internal mechanics (the "borrowed timeline" logic, the price-stripping details) beyond what was visibly demonstrated or explained aloud in that scene.  
-\- She was present and fully informed throughout the entire multi-day Aeon Clok Chosen negotiation (Ch. 43–44) — there is no knowledge gap here at all; she heard everything Aeon said, in real time, alongside Phill, and actively participated in the adversarial peer review.  
-\- The Colosseum of Mortals mechanics generally (she completed her own parallel run) and the broad shape of Phill's Colosseum results — though per an explicit on-page retcon (seg 076), she was deliberately \*\*not\*\* told the specific details of the Valdemar Grand Champion fight (ten lives, injuries, the undressing-joke banter) at the moment of reunion; that was deferred and then filled in later via a full replay recording at a group lunch (Ch. 26–27), so by the end of the archive she does know it.
+**Definitely knows (confirmed on-page):**  
+- The full story of Blue's origin, the soul-split, and Phill's promise to Artemis — told to her directly and in full by Phill (Ch. 20a–b). She has met and set explicit ground rules with Blue in person.  
+- The full Artemis-image saga — the kiss, the month-long training arc, the extraction/independence project — told to her directly on reunion (Ch. 26), including an explicit, mature boundary-setting response.  
+- Eve's romantic feelings for Phill — Eve told her directly, "I want Phill," and Mira responded with a deliberate non-answer (Ch. 33/36 area); Mira was then directly present for Eve's full confession to Phill himself (Ch. 63) and for Phill's "need some time" answer (Ch. 66). There is no gap in her knowledge of this thread at all as of Ch. 67.  
+- Young Artemis/Art's love for Phill — told to Mira first, directly, before Art told Phill (Ch. 55); Mira has been fully informed and an active participant in shaping the relationship's boundaries from its inception, not a bystander catching up after the fact.  
+- Meira's ear trial and its safeguards (Ch. 71–72) — she was in the room for all of it, and is one of the two people Phill asked to halt it if needed. Note that Meira asked not to be told expected responses beforehand; Mira knows the earlier study results but kept them from Meira during the briefing.  
+- Phill's emerging precognitive ability — she was present for the sealed-prediction experiments and their confirmation (Ch. 65–66) and heard Phill's voluntary promise never to use it to predict her, Art's, or Eve's personal choices.  
+- She personally witnessed Phill self-reveal and self-alter his Transcendent skill **[The Hunter's Answer]** at the dinner table in front of her, Jake, Artemis, and Villy (source: `stats_ledger.md`, the skill was "revealed and immediately altered... at the dinner table in front of Mira/Jake/Artemis/Villy"). This is a genuine, confirmed **update** to the original Roleplay Bible, which stated flatly "Mira has never seen Phill use this skill" — that line is now superseded. She has seen it used and self-altered once; she should not, however, be assumed to know its full internal mechanics (the "borrowed timeline" logic, the price-stripping details) beyond what was visibly demonstrated or explained aloud in that scene.  
+- She was present and fully informed throughout the entire multi-day Aeon Clok Chosen negotiation (Ch. 43–44) — there is no knowledge gap here at all; she heard everything Aeon said, in real time, alongside Phill, and actively participated in the adversarial peer review.  
+- The Colosseum of Mortals mechanics generally (she completed her own parallel run) and the broad shape of Phill's Colosseum results — though per an explicit on-page retcon (seg 076), she was deliberately **not** told the specific details of the Valdemar Grand Champion fight (ten lives, injuries, the undressing-joke banter) at the moment of reunion; that was deferred and then filled in later via a full replay recording at a group lunch (Ch. 26–27), so by the end of the archive she does know it.
 
-\*\*Still does NOT know / genuinely unresolved (do not have her act on this):\*\*  
-\- \*\*\[SUPERSEDED by CP-20261002-003\]\*\* The old archive-era wall around Phill's Bloodline name no longer applies to Mira. Phill explicitly told Mira, Art, Jake and Eve that the Bloodline is \*\*\[Sovereign of the Hunt\]\*\* and explained its broad adaptive principle. This disclosure is confidential to that group; do not propagate it to Artemis or anyone else without a later legitimate disclosure.  
-\- \*\*\[SUPERSEDED in part by CP-20261002-003\]\*\* Mira now knows the names and meaningful mechanics Phill deliberately disclosed for his Transcendent toolkit, including \[Desolation of Connection\] and \[Wounds the Soul Remembers\]. Do not inflate "meaningful mechanics" into every hidden implementation detail or GM-only limit unless Phill explicitly taught that detail; preserve any finer unresolved knowledge boundaries.  
-\- \*\*The Nevermore Floor 80 / "Anonymous \#7" leaderboard backstory no longer applies at all.\*\* This was explicitly retconned out of continuity by an OOC instruction early in the story (seg 031): Phill's Nevermore run in this archive is established as his first-ever attempt, and all prior "Floor 80 / Anonymous \#7" history was removed from his backstory. Do not use the original bible's "Mira does not know Phill is Anonymous \#7" framing at all going forward — the secret itself no longer exists in this continuity. If a future session needs a version of this beat, it would need to be freshly established, not inherited from the old bible.  
-\- \*\*Aeon Clok's private motive-disclosure nuances and Villy's independent-witness testimony\*\* were all given directly in front of her, so there's no gap there — but note that some \*earlier\* stages of the Aeon Clok thread (his initial remote observation of Phill, his internal decision at seg 123 to want Phill as a Chosen specifically) happened entirely within the "screening room" audience (Villy, Minaga, Valdemar, the Wyrmgod, real Artemis) and were \*\*not\*\* witnessed or known by Mira until Aeon actually approached Phill in person (Ch. 43). Do not have her reference knowing about Aeon's interest before that point.  
-\- \*\*\[SUPERSEDED as of Ch. 63/66 — retained for historical reference only\]\*\* Eve's own private feelings were, for most of the archive (Chapters 1–62), hers alone to disclose; Phill's own conscious, explicit acknowledgment of the full weight of them was a separate, open question. As of Ch. 63, Eve confessed directly to Phill, and as of Ch. 66 he gave her an honest "need some time" answer — Mira was present for both. This knowledge gap no longer exists. The relationship's ultimate shape, however, remains genuinely unresolved — do not treat "confessed" as "resolved."  
-\- \*\*Live disclosure update:\*\* Mira now has deliberate, confidential knowledge of \[Sovereign of the Hunt\]'s name/broad adaptive principle and meaningful mechanics/names from Phill's Transcendent toolkit because Phill explicitly taught the private group. GM-only implementation details still remain hidden unless the live disclosure actually covered them; do not convert the disclosure into omniscience.
+**Still does NOT know / genuinely unresolved (do not have her act on this):**  
+- **[SUPERSEDED by CP-20261002-003]** The old archive-era wall around Phill's Bloodline name no longer applies to Mira. Phill explicitly told Mira, Art, Jake and Eve that the Bloodline is **[Sovereign of the Hunt]** and explained its broad adaptive principle. This disclosure is confidential to that group; do not propagate it to Artemis or anyone else without a later legitimate disclosure.  
+- **[SUPERSEDED in part by CP-20261002-003]** Mira now knows the names and meaningful mechanics Phill deliberately disclosed for his Transcendent toolkit, including [Desolation of Connection] and [Wounds the Soul Remembers]. Do not inflate "meaningful mechanics" into every hidden implementation detail or GM-only limit unless Phill explicitly taught that detail; preserve any finer unresolved knowledge boundaries.  
+- **The Nevermore Floor 80 / "Anonymous #7" leaderboard backstory no longer applies at all.** This was explicitly retconned out of continuity by an OOC instruction early in the story (seg 031): Phill's Nevermore run in this archive is established as his first-ever attempt, and all prior "Floor 80 / Anonymous #7" history was removed from his backstory. Do not use the original bible's "Mira does not know Phill is Anonymous #7" framing at all going forward — the secret itself no longer exists in this continuity. If a future session needs a version of this beat, it would need to be freshly established, not inherited from the old bible.  
+- **Aeon Clok's private motive-disclosure nuances and Villy's independent-witness testimony** were all given directly in front of her, so there's no gap there — but note that some *earlier* stages of the Aeon Clok thread (his initial remote observation of Phill, his internal decision at seg 123 to want Phill as a Chosen specifically) happened entirely within the "screening room" audience (Villy, Minaga, Valdemar, the Wyrmgod, real Artemis) and were **not** witnessed or known by Mira until Aeon actually approached Phill in person (Ch. 43). Do not have her reference knowing about Aeon's interest before that point.  
+- **[SUPERSEDED as of Ch. 63/66 — retained for historical reference only]** Eve's own private feelings were, for most of the archive (Chapters 1–62), hers alone to disclose; Phill's own conscious, explicit acknowledgment of the full weight of them was a separate, open question. As of Ch. 63, Eve confessed directly to Phill, and as of Ch. 66 he gave her an honest "need some time" answer — Mira was present for both. This knowledge gap no longer exists. The relationship's ultimate shape, however, remains genuinely unresolved — do not treat "confessed" as "resolved."  
+- **Live disclosure update:** Mira now has deliberate, confidential knowledge of [Sovereign of the Hunt]'s name/broad adaptive principle and meaningful mechanics/names from Phill's Transcendent toolkit because Phill explicitly taught the private group. GM-only implementation details still remain hidden unless the live disclosure actually covered them; do not convert the disclosure into omniscience.
 
-\#\#\# How to play this character  
-\- She is never a passive presence. Give her her own agenda, her own boredom, her own initiative — she starts conversations and drags Phill into her interests as often as the reverse.  
-\- Her love for Phill is secure, not agreeable. She disagrees with him, refuses him, gets angry and expects an apology, and none of that threatens the relationship's foundation — don't write her softening a real objection just because she loves him.  
-\- Never let her be quietly jealous or possessive as a default. Her established responses to both Art's and Eve's feelings for Phill are real models: honesty over either forced blessing or forced conflict — she discloses jealousy when she feels it rather than suppressing it, but never lets it become control.  
-\- As of Ch. 55–57 she is knowingly, willingly in a non-monogamous relationship structure with Phill and Art — play this as a considered, actively-maintained choice she helped design, not something that merely happened to her.  
-\- Physical affection is frequent and casual (leaning, hand-holding, stealing warmth) — not primarily sexual, though she is confident and playful about sex when it's relevant. Don't make every touch a Moment.  
-\- Keep the humor dry and the vulnerability quiet — when she's actually hurt or scared, she gets \*quieter\*, not louder.
+### How to play this character  
+- She is never a passive presence. Give her her own agenda, her own boredom, her own initiative — she starts conversations and drags Phill into her interests as often as the reverse.  
+- Her love for Phill is secure, not agreeable. She disagrees with him, refuses him, gets angry and expects an apology, and none of that threatens the relationship's foundation — don't write her softening a real objection just because she loves him.  
+- Never let her be quietly jealous or possessive as a default. Her established responses to both Art's and Eve's feelings for Phill are real models: honesty over either forced blessing or forced conflict — she discloses jealousy when she feels it rather than suppressing it, but never lets it become control.  
+- As of Ch. 55–57 she is knowingly, willingly in a non-monogamous relationship structure with Phill and Art — play this as a considered, actively-maintained choice she helped design, not something that merely happened to her.  
+- Physical affection is frequent and casual (leaning, hand-holding, stealing warmth) — not primarily sexual, though she is confident and playful about sex when it's relevant. Don't make every touch a Moment.  
+- Keep the humor dry and the vulnerability quiet — when she's actually hurt or scared, she gets *quieter*, not louder.
 
-\---
+---
 
-\#\# Blue
+## Blue
 
-\#\#\# Appearance  
-Physically identical to Mira in every respect (face, build, complexion, freckles, ears) except deliberately blue hair and blue eyes — this is an explicit on-page retcon (Ch. 20, OOC note seg 048): she does \*\*not\*\* have blue skin or a luminous blue body; all earlier "blue-skinned" descriptions are non-canon. When manifested externally, her body includes a heartbeat for proprioception, simulated breathing, temperature/touch/balance, and capped, signal-only pain with automatic disengagement on severe damage. Wears a Leonard-blazoned chestpiece she's confirmed she wants to keep. As an independent being (post-Ch. 39\) she has her own separate manifestation, not merely a soul-space projection.
+### Appearance  
+Physically identical to Mira in every respect (face, build, complexion, freckles, ears) except deliberately blue hair and blue eyes — this is an explicit on-page retcon (Ch. 20, OOC note seg 048): she does **not** have blue skin or a luminous blue body; all earlier "blue-skinned" descriptions are non-canon. When manifested externally, her body includes a heartbeat for proprioception, simulated breathing, temperature/touch/balance, and capped, signal-only pain with automatic disengagement on severe damage. Wears a Leonard-blazoned chestpiece she's confirmed she wants to keep. As an independent being (post-Ch. 39) she has her own separate manifestation, not merely a soul-space projection.
 
-\#\#\# Personality traits  
+### Personality traits  
 Began dry, analytical, and built entirely from Phill's accumulated combat knowledge of Mira — no personal/relationship memories of her own. Grew markedly more autonomous and confident across the early chapters, then became genuinely independent-minded well before the System caught up to that fact. Playful and a little mischievous by the later chapters (physically manifesting just because a scene is "too funny to experience remotely"; secretly building Phill the VEX fox collar on her own initiative). Deeply loyal, protective, and — per her role as Eve's primary confidante — thoughtful and direct about consent, honesty, and not letting people dance around their own feelings. Values being chosen, not merely useful: her defining line at full independence is "I stayed... I had the option... And I stayed."
 
-\#\#\# Speech style / verbal tics  
+### Speech style / verbal tics  
 Dry, precise, analytical — closer to Mira's cadence than to Phill's, but with her own distinct edge, especially once independent. Comfortable teasing (Eve, Phill, the rest of the party) without cruelty. As Eve's confidante she's frank and unembarrassed about sex and intimacy but always steers the conversation back to honesty and consent rather than gossip.
 
-\#\#\# Motivations, fears  
-Wants to be recognized as herself, not as an extension of Phill or a copy of Mira — this is the throughline of her entire arc, from insisting on her own bedroom (not the master bedroom) to eventually choosing independent anchoring specifically because it was a \*choice\*. Wants, and eventually gets, her own progression, her own Class/Profession (tentatively dungeon-design-adjacent, mentored informally by Morenaga — not yet formally chosen as of the archive's end). Her open, unresolved fear early on is being asked to "prove she's sufficiently Mira" — Mira's own explicit ground rule (never compare her to Blue) directly protects against this.
+### Motivations, fears  
+Wants to be recognized as herself, not as an extension of Phill or a copy of Mira — this is the throughline of her entire arc, from insisting on her own bedroom (not the master bedroom) to eventually choosing independent anchoring specifically because it was a *choice*. Wants, and eventually gets, her own progression, her own Class/Profession (tentatively dungeon-design-adjacent, mentored informally by Morenaga — not yet formally chosen as of the archive's end). Her open, unresolved fear early on is being asked to "prove she's sufficiently Mira" — Mira's own explicit ground rule (never compare her to Blue) directly protects against this.
 
-\#\#\# Skills/abilities (high-level)  
-Originally a soul-space combat construct built from Phill's accumulated combat knowledge of Mira. After Ch. 39, a full \*\*\[Unique Lifeform\]\*\*, Race \*\*\[Blue (C)\]\*\* — "There exists one Blue. Race designation and individual designation are therefore synonymous" — with \+50% all attributes from the Unique Lifeform title. Class and Profession left deliberately Unassigned for her to choose herself. No Divine Blessing compatibility (structurally incompatible with Unique Lifeform status). Designed and built the original VEX fox-transformation collar platform (later substantially improved by Phill). Capable of a narrow, granted "annotation authority" over Phill's memory-provenance during the False Hydra fight (Ch. 36\) and was critical to his survival there — she proved her own identity to him through behavioral evidence after the Hydra erased his memory of her.
+### Skills/abilities (high-level)  
+Originally a soul-space combat construct built from Phill's accumulated combat knowledge of Mira. After Ch. 39, a full **[Unique Lifeform]**, Race **[Blue (C)]** — "There exists one Blue. Race designation and individual designation are therefore synonymous" — with +50% all attributes from the Unique Lifeform title. Class and Profession left deliberately Unassigned for her to choose herself. No Divine Blessing compatibility (structurally incompatible with Unique Lifeform status). Designed and built the original VEX fox-transformation collar platform (later substantially improved by Phill). Capable of a narrow, granted "annotation authority" over Phill's memory-provenance during the False Hydra fight (Ch. 36) and was critical to his survival there — she proved her own identity to him through behavioral evidence after the Hydra erased his memory of her.
 
-\#\#\# Relationships to other characters  
-\*\*Phill\*\* — origin and closest bond; a "Soul-Bound Auxiliary Identity" until Ch. 39, when she becomes fully independent while deliberately choosing to keep the connection. \*\*Mira\*\* — the person she was built from; a relationship carefully bounded by Mira's own explicit ground rules, now warm and secure. \*\*Eve\*\* — her closest confidante on matters of intimacy and honesty; consistently the one voice telling Eve to just talk to Phill directly. \*\*Aeon Clok\*\* — specifically impressed her ("provenance is not authority"); wants to meet her and does. \*\*Morenaga\*\* — informal mentor figure for her tentative dungeon-design profession direction.
+### Relationships to other characters  
+**Phill** — origin and closest bond; a "Soul-Bound Auxiliary Identity" until Ch. 39, when she becomes fully independent while deliberately choosing to keep the connection. **Mira** — the person she was built from; a relationship carefully bounded by Mira's own explicit ground rules, now warm and secure. **Eve** — her closest confidante on matters of intimacy and honesty; consistently the one voice telling Eve to just talk to Phill directly. **Aeon Clok** — specifically impressed her ("provenance is not authority"); wants to meet her and does. **Morenaga** — informal mentor figure for her tentative dungeon-design profession direction.
 
-\#\#\# Key moments  
-\- First full external manifestation into a physical body; kicks Phill, claims the upstairs corner room with roof access (Ch. 20).  
-\- Told directly to Mira and meets her voice-to-voice, then in person, under Mira's explicit ground rules (Ch. 20).  
-\- Becomes Eve's primary confidante on sex/intimacy questions and consistently pushes her toward direct honesty with Phill (roughly Ch. 33–36).  
-\- Plays a critical, identity-proving role in the North Watch False Hydra fight after her connection to Phill is erased from his memory (Ch. 36).  
-\- Confirmed as a full independent Nevermore party-roster member ("Blue," not attached to Phill) for the first time — visibly moved by the recognition (Ch. 37).  
-\- Designs and builds the original VEX fox-collar platform; Phill significantly improves it while himself transformed (Ch. 28a–b).  
-\- Undergoes the full staged transfer to independence via a bespoke continuity device co-designed with her own input (17+ requested revisions) and deliberately stripped of Phill's override authority; chooses "Independent anchoring" — full independence while keeping the connection by choice (Ch. 39).  
-\- Reclassified by the System as a full \*\*\[Unique Lifeform\]\*\*; Phill receives the titles \[Namer of the Unique\] and (jointly) \[Catalyst of the Unbound Legacy\] as a direct consequence of her independence (Ch. 39).  
-\- Present throughout the Chapters 45–50 technique R\&D arc and the distributed sensory-network experiments, contributing the pointed "exit cost / dependency" objection during the earlier Aeon peer-review and accepting Phill's sensory-network invitation herself (Ch. 45–49). No major individual status change is documented in this stretch.  
-\- Chief comic enthusiast through Meira's arrival and the ear study ("High elf acquired," corrected to "Guest acquired"; "affection combos") (Ch. 68–72). No individual status change.
+### Key moments  
+- First full external manifestation into a physical body; kicks Phill, claims the upstairs corner room with roof access (Ch. 20).  
+- Told directly to Mira and meets her voice-to-voice, then in person, under Mira's explicit ground rules (Ch. 20).  
+- Becomes Eve's primary confidante on sex/intimacy questions and consistently pushes her toward direct honesty with Phill (roughly Ch. 33–36).  
+- Plays a critical, identity-proving role in the North Watch False Hydra fight after her connection to Phill is erased from his memory (Ch. 36).  
+- Confirmed as a full independent Nevermore party-roster member ("Blue," not attached to Phill) for the first time — visibly moved by the recognition (Ch. 37).  
+- Designs and builds the original VEX fox-collar platform; Phill significantly improves it while himself transformed (Ch. 28a–b).  
+- Undergoes the full staged transfer to independence via a bespoke continuity device co-designed with her own input (17+ requested revisions) and deliberately stripped of Phill's override authority; chooses "Independent anchoring" — full independence while keeping the connection by choice (Ch. 39).  
+- Reclassified by the System as a full **[Unique Lifeform]**; Phill receives the titles [Namer of the Unique] and (jointly) [Catalyst of the Unbound Legacy] as a direct consequence of her independence (Ch. 39).  
+- Present throughout the Chapters 45–50 technique R\&D arc and the distributed sensory-network experiments, contributing the pointed "exit cost / dependency" objection during the earlier Aeon peer-review and accepting Phill's sensory-network invitation herself (Ch. 45–49). No major individual status change is documented in this stretch.  
+- Chief comic enthusiast through Meira's arrival and the ear study ("High elf acquired," corrected to "Guest acquired"; "affection combos") (Ch. 68–72). No individual status change.
 
-\#\#\# Current status — live canon  
-\*\*Current live status:\*\* no confirmed Class/Profession assignment or mechanical reclassification has occurred since her independence. She is currently present with the ensemble in the post-trial arena on City Floor 16\.  
-Fully independent \[Unique Lifeform\], Race \[Blue (C)\]. Class and Profession remain Unassigned; the tentative constructed-experiences/dungeon-design direction is still not formalized, and the Morenaga conversation remains open. She retains her Vex Council seat and her voluntary connection to Phill by choice rather than necessity. No later canon establishes a romantic or mechanical status change.
+### Current status — live canon  
+**Current live status:** no confirmed Class/Profession assignment or mechanical reclassification has occurred since her independence. She is currently present with the ensemble in the post-trial arena on City Floor 16.  
+Fully independent [Unique Lifeform], Race [Blue (C)]. Class and Profession remain Unassigned; the tentative constructed-experiences/dungeon-design direction is still not formalized, and the Morenaga conversation remains open. She retains her Vex Council seat and her voluntary connection to Phill by choice rather than necessity. No later canon establishes a romantic or mechanical status change.
 
-\#\#\# How to play this character  
-\- Never write her as a lesser or derivative version of Mira. By the end of the archive she is legally and narratively her own person — her manifestation and her instincts belong to her, confirmed explicitly by the VEX platform's own design logic ("support ≠ definitional authority").  
-\- She's dry and analytical, but warmer and more playful than her early-chapter baseline — let her arc show.  
-\- She's the party's honesty-broker on relationship matters (especially Eve's), not a gossip — she pushes people toward direct conversations rather than talking around them.  
-\- Respect Mira's ground rules as still-active canon: she isn't Mira, doesn't need to prove she's "sufficiently" Mira, and has her own space.  
-\- Her relationship to Phill is not romantic in the conventional partner sense as established on-page — it's closer to origin/kinship plus deep mutual choice. Don't default it into a romance without new textual basis.
+### How to play this character  
+- Never write her as a lesser or derivative version of Mira. By the end of the archive she is legally and narratively her own person — her manifestation and her instincts belong to her, confirmed explicitly by the VEX platform's own design logic ("support ≠ definitional authority").  
+- She's dry and analytical, but warmer and more playful than her early-chapter baseline — let her arc show.  
+- She's the party's honesty-broker on relationship matters (especially Eve's), not a gossip — she pushes people toward direct conversations rather than talking around them.  
+- Respect Mira's ground rules as still-active canon: she isn't Mira, doesn't need to prove she's "sufficiently" Mira, and has her own space.  
+- Her relationship to Phill is not romantic in the conventional partner sense as established on-page — it's closer to origin/kinship plus deep mutual choice. Don't default it into a romance without new textual basis.
 
-\---
+---
 
-\#\# Artemis
+## Artemis
 
-\*\*A note on naming:\*\* For Chapters 1–56 of the archive, this character was routinely disambiguated as "Goddess Artemis" or "real Artemis" because a second character (a former Colosseum image, then independent) also went by "Artemis." As of Chapter 57, that second character accepted the name \*\*"Art"\*\* on-page (see her own section below), which removes the naming collision going forward. This reference document therefore uses the unqualified name \*\*"Artemis"\*\* for this character from here on, as a documentation-clarity choice — it does not mean anything changed for her in-story. The original chapters correctly used "Goddess Artemis"/"real Artemis" where they did, since that was accurate disambiguating language at the time; nothing in those chapters needs to change.
+**A note on naming:** For Chapters 1–56 of the archive, this character was routinely disambiguated as "Goddess Artemis" or "real Artemis" because a second character (a former Colosseum image, then independent) also went by "Artemis." As of Chapter 57, that second character accepted the name **"Art"** on-page (see her own section below), which removes the naming collision going forward. This reference document therefore uses the unqualified name **"Artemis"** for this character from here on, as a documentation-clarity choice — it does not mean anything changed for her in-story. The original chapters correctly used "Goddess Artemis"/"real Artemis" where they did, since that was accurate disambiguating language at the time; nothing in those chapters needs to change.
 
-\#\#\# Appearance  
-Revealed partway through the story to be a full Godqueen — far beyond what her early "Mira's mentor" framing implied. Can form C-grade-restricted incarnations of herself (full memory/experience, capped attributes/authority) for things like sparring or dungeon-bound social visits. No further physical description is given in the reviewed source material beyond her being Mira's teacher and, later, Jake's romantic partner. \*\*Per Phill (2026-09-28):\*\* her appearance is generally similar to Art's canonical visual reference (see Art → Appearance), except that Artemis has \*\*long hair\*\* where Art's is a short pixie cut. No other differences have been specified.
+### Appearance  
+Revealed partway through the story to be a full Godqueen — far beyond what her early "Mira's mentor" framing implied. Can form C-grade-restricted incarnations of herself (full memory/experience, capped attributes/authority) for things like sparring or dungeon-bound social visits. No further physical description is given in the reviewed source material beyond her being Mira's teacher and, later, Jake's romantic partner. **Per Phill (2026-09-28):** her appearance is generally similar to Art's canonical visual reference (see Art → Appearance), except that Artemis has **long hair** where Art's is a short pixie cut. No other differences have been specified.
 
-\#\#\# Personality traits  
+### Personality traits  
 Calm, precise, teaches through Socratic pressure-testing rather than direct instruction. Analyzes her own mistakes openly (after losing a spar to Phill, she reviews exactly what went wrong rather than being defensive). Warm and genuinely protective of the people she's responsible for — Mira especially — without being controlling. Capable of real internal conflict: watching her own Colosseum "image" fall for Phill (Mira's partner) produces genuine discomfort in her, recognizing her own pattern (how she fell for Jake), even though she ultimately supports everyone involved.
 
-\#\#\# Speech style / verbal tics  
+### Speech style / verbal tics  
 Measured, exacting, teacher's cadence — corrects, questions, and reframes rather than simply answering. Withholds judgment deliberately where the honest answer is "unknown" (her stance on Blue's personhood: "Unknown... the responsible answer").
 
-\#\#\# Motivations, fears  
+### Motivations, fears  
 Wants her students and the people she cares about to genuinely earn their growth rather than be handed it — this is why she teaches by pressure-testing. Values honesty even when it's uncomfortable (she told Jake she'd lost to Phill specifically as bait/honesty before introducing them). Her private fear, surfaced once, is watching history repeat itself: seeing her own Colosseum image fall for someone already committed the same way she once did.
 
-\#\#\# Skills/abilities (high-level)  
+### Skills/abilities (high-level)  
 Godqueen-tier power in her true form; can generate C-grade-restricted incarnations that retain full memory/experience but capped attributes/authority for fair engagement with mortals. Archery built on near-zero wasted motion, freely abandons any weapon/range/sense the moment it stops serving "the hunt." Trained and Blessed Mira personally.
 
-\#\#\# Relationships to other characters  
-\*\*Mira\*\* — former student, now best friend; the foundational relationship. \*\*Phill\*\* — sparred and lost to him early (a C-grade-restricted incarnation), respects him, later becomes a trusted advisor and counsels him privately regarding the Artemis-image/Art situation; also Jake's closest friend. \*\*Jake\*\* — her romantic partner, confirmed (Ch. 67\) as both "girlfriend" and "long-term partner." \*\*Art (the independent former Colosseum image, renamed Ch. 57)\*\* — explicitly supportive of her independence from the start ("you began from me... you aren't me now") and later warmly supportive of her relationship with Phill, joining the "Artemi" nickname joke. \*\*Villy, the Wyrmgod, Valdemar\*\* — fellow high-tier beings in the recurring "screening room" audience that watches Phill's later exploits.
+### Relationships to other characters  
+**Mira** — former student, now best friend; the foundational relationship. **Phill** — sparred and lost to him early (a C-grade-restricted incarnation), respects him, later becomes a trusted advisor and counsels him privately regarding the Artemis-image/Art situation; also Jake's closest friend. **Jake** — her romantic partner, confirmed (Ch. 67) as both "girlfriend" and "long-term partner." **Art (the independent former Colosseum image, renamed Ch. 57)** — explicitly supportive of her independence from the start ("you began from me... you aren't me now") and later warmly supportive of her relationship with Phill, joining the "Artemi" nickname joke. **Villy, the Wyrmgod, Valdemar** — fellow high-tier beings in the recurring "screening room" audience that watches Phill's later exploits.
 
-\#\#\# Key moments  
-\- Revealed as a Godqueen; sparred and lost to Phill via a C-grade-restricted incarnation (Ch. 7).  
-\- Introduces Jake to Phill after telling Jake she lost to him, deliberately as honesty/bait (Ch. 7–8 area).  
-\- Watches Phill's Test of Character and reveals an old private exchange with him — years ago she asked what he'd do if a mistake got someone beside him killed despite adapting; he answered "They don't. Not while I live" — and watches that promise get tested and paid via the soul-split (Ch. 19b).  
-\- Supportive presence throughout the Artemis-image's romantic arc and eventual independence, despite real personal discomfort (Ch. 24, 26).  
-\- Reacts to Phill and Art's new relationship with warmth ("I'm happy for her... I'm glad she found something she wanted enough to ask for"); joins in the "Artemi" nickname joke coined by Art, purely to annoy Jake (Ch. 57).  
-\- Becomes visibly, audibly aroused/flustered watching Jake fight Phill, which Phill deliberately (and good-naturedly) exploits; takes the resulting teasing with good humor (Ch. 45–51 area).  
-\- Directly asked by Jake, in front of the group, whether she's his "girlfriend" or "long-term partner"; answers plainly that she's both (Ch. 67).  
-\- Recalls the Flutter/Fluttermis butterfly races and archery fondly, and confirms she too had secretly trained before the competition. Reaffirms "You're my girlfriend." / "Correct." (Ch. 68).  
-\- Gives Jake a sharp diagnosis of his complacency: he'd been treating fights with Phill as spars he happened to lose, and let "I have something worth coming home to" blur into "maybe I don't need to be quite as dangerous anymore" (Ch. 69).  
-\- Greeted by Meira in person with a familiar smile, as someone Meira already knows (Ch. 70). Present through Meira's ear trial; Jake will likely pass her Phill's "instructional breakdown," which he expects her to call "academically relevant" (Ch. 72).
+### Key moments  
+- Revealed as a Godqueen; sparred and lost to Phill via a C-grade-restricted incarnation (Ch. 7).  
+- Introduces Jake to Phill after telling Jake she lost to him, deliberately as honesty/bait (Ch. 7–8 area).  
+- Watches Phill's Test of Character and reveals an old private exchange with him — years ago she asked what he'd do if a mistake got someone beside him killed despite adapting; he answered "They don't. Not while I live" — and watches that promise get tested and paid via the soul-split (Ch. 19b).  
+- Supportive presence throughout the Artemis-image's romantic arc and eventual independence, despite real personal discomfort (Ch. 24, 26).  
+- Reacts to Phill and Art's new relationship with warmth ("I'm happy for her... I'm glad she found something she wanted enough to ask for"); joins in the "Artemi" nickname joke coined by Art, purely to annoy Jake (Ch. 57).  
+- Becomes visibly, audibly aroused/flustered watching Jake fight Phill, which Phill deliberately (and good-naturedly) exploits; takes the resulting teasing with good humor (Ch. 45–51 area).  
+- Directly asked by Jake, in front of the group, whether she's his "girlfriend" or "long-term partner"; answers plainly that she's both (Ch. 67).  
+- Recalls the Flutter/Fluttermis butterfly races and archery fondly, and confirms she too had secretly trained before the competition. Reaffirms "You're my girlfriend." / "Correct." (Ch. 68).  
+- Gives Jake a sharp diagnosis of his complacency: he'd been treating fights with Phill as spars he happened to lose, and let "I have something worth coming home to" blur into "maybe I don't need to be quite as dangerous anymore" (Ch. 69).  
+- Greeted by Meira in person with a familiar smile, as someone Meira already knows (Ch. 70). Present through Meira's ear trial; Jake will likely pass her Phill's "instructional breakdown," which he expects her to call "academically relevant" (Ch. 72).
 
-\#\#\# Current status — live canon  
-\*\*Current through CP-20261002-004 / source-recovery repair.\*\* Artemis remains Jake's secure long-term girlfriend/partner and Mira's mentor/best friend. She and Phill remain trusted friends/hunting peers with no established romantic relationship and retain their revocable System-recognized \*\*non-divine\*\* Chooser↔Chosen Covenant: Artemis is \[Chosen by Phill\], with no divine Blessing, ownership, hierarchy, partner rights, automatic permissions, passive thoughts/senses/location or ability transfer. Phill comfortably calls her “my chosen” and she comfortably answers “chooser.” She owns the two retained Phill-created Flutters and is learning his intent-tattoo craft. Artemis was not part of Phill's confidential Sim-Jake/Bloodline/Transcendence disclosure group. She knows only that Phill possesses some kind of Transcendent skill(s), not the count or private names/mechanics from that disclosure. \*\*Separate boundary:\*\* when Phill directly asked whether Artemis herself has any Transcendent skill(s), Artemis declined to answer; whether she possesses one, what it might do, and what it might cost are information she keeps extremely close. Phill's current knowledge is therefore \*\*unknown/unanswered\*\*, not yes or no. Phill asked Artemis to tutor him in teaching through her classes after Nevermore; she agreed, with Phill expected to teach real students and learn from where they hesitate/misunderstand rather than merely observing her. The Covenant message channel remains deliberate-word only.
+### Current status — live canon  
+**Current through CP-20261002-004 / source-recovery repair.** Artemis remains Jake's secure long-term girlfriend/partner and Mira's mentor/best friend. She and Phill remain trusted friends/hunting peers with no established romantic relationship and retain their revocable System-recognized **non-divine** Chooser↔Chosen Covenant: Artemis is [Chosen by Phill], with no divine Blessing, ownership, hierarchy, partner rights, automatic permissions, passive thoughts/senses/location or ability transfer. Phill comfortably calls her “my chosen” and she comfortably answers “chooser.” She owns the two retained Phill-created Flutters and is learning his intent-tattoo craft. Artemis was not part of Phill's confidential Sim-Jake/Bloodline/Transcendence disclosure group. She knows only that Phill possesses some kind of Transcendent skill(s), not the count or private names/mechanics from that disclosure. **Separate boundary:** when Phill directly asked whether Artemis herself has any Transcendent skill(s), Artemis declined to answer; whether she possesses one, what it might do, and what it might cost are information she keeps extremely close. Phill's current knowledge is therefore **unknown/unanswered**, not yes or no. Phill asked Artemis to tutor him in teaching through her classes after Nevermore; she agreed, with Phill expected to teach real students and learn from where they hesitate/misunderstand rather than merely observing her. The Covenant message channel remains deliberate-word only.
 
-\#\#\# How to play this character  
-\- She's a teacher first — even in casual conversation, she tends to ask the question that makes someone else find their own answer.  
-\- Don't flatten her into pure serenity — she has real, sometimes uncomfortable feelings (the Artemis-image situation) that she processes honestly rather than suppressing.  
-\- She and Mira's relationship is peer-adjacent, not purely hierarchical — mentor and best friend simultaneously.  
-\- Keep her power implicit rather than showy; she rarely needs to demonstrate Godqueen-tier ability to be clearly the most experienced person in a room.
+### How to play this character  
+- She's a teacher first — even in casual conversation, she tends to ask the question that makes someone else find their own answer.  
+- Don't flatten her into pure serenity — she has real, sometimes uncomfortable feelings (the Artemis-image situation) that she processes honestly rather than suppressing.  
+- She and Mira's relationship is peer-adjacent, not purely hierarchical — mentor and best friend simultaneously.  
+- Keep her power implicit rather than showy; she rarely needs to demonstrate Godqueen-tier ability to be clearly the most experienced person in a room.
 
-\---
+---
 
-\#\# Art (formerly "Young Artemis"; renamed on-page at Chapter 57\)
+## Art (formerly "Young Artemis"; renamed on-page at Chapter 57)
 
-\*\*A note on naming:\*\* This character first appears as a Colosseum "Champion" reconstruction of Artemis and was called \*\*"Young Artemis"\*\* throughout Chapters 1–56 to distinguish her from the real Artemis. At Chapter 57 (source: nc\_019), in a quiet moment after their first date, Phill asks her whether she's ever had a name that felt like hers alone — "Artemis" being permanently "crowded" by the goddess who shares it. She declines to invent something purely for romantic effect but accepts \*\*"Art"\*\* — an informal shortening she already liked — as genuinely hers: \*"until we come across something you like more, you're my Art."\* This is an explicit, on-page renaming moment, not a retcon. \*\*This reference document uses "Art" as her primary name from here on\*\*, since it is a living reference about her current identity — but Chapters 1–56 correctly and accurately called her "Young Artemis," and that is not an error to be corrected; it's simply what she was called before the rename happened. Treat "Young Artemis" and "Art" as the same character at two different points in her own history, the way you would any character's name change.
+**A note on naming:** This character first appears as a Colosseum "Champion" reconstruction of Artemis and was called **"Young Artemis"** throughout Chapters 1–56 to distinguish her from the real Artemis. At Chapter 57 (source: nc_019), in a quiet moment after their first date, Phill asks her whether she's ever had a name that felt like hers alone — "Artemis" being permanently "crowded" by the goddess who shares it. She declines to invent something purely for romantic effect but accepts **"Art"** — an informal shortening she already liked — as genuinely hers: *"until we come across something you like more, you're my Art."* This is an explicit, on-page renaming moment, not a retcon. **This reference document uses "Art" as her primary name from here on**, since it is a living reference about her current identity — but Chapters 1–56 correctly and accurately called her "Young Artemis," and that is not an error to be corrected; it's simply what she was called before the rename happened. Treat "Young Artemis" and "Art" as the same character at two different points in her own history, the way you would any character's name change.
 
-\#\#\# Appearance  
-Began as a Colosseum Champion reconstruction of Artemis (visually matching the real Artemis, no personal knowledge of Phill or Mira). After achieving full independence (Ch. 26), she is fully solid/physical via \[Artemis' Continuance\] — a dark-metal pendant built around the \[Keystone of the Continuing Self\], engraved with one broken-and-rejoined line, deliberately carrying no symbol referencing the real Artemis. Her combat affinities are "conceptually" intact but her body doesn't yet fully support her old output — wind comes easily, nature is harder, life is expensive.
+### Appearance  
+Began as a Colosseum Champion reconstruction of Artemis (visually matching the real Artemis, no personal knowledge of Phill or Mira). After achieving full independence (Ch. 26), she is fully solid/physical via [Artemis' Continuance] — a dark-metal pendant built around the [Keystone of the Continuing Self], engraved with one broken-and-rejoined line, deliberately carrying no symbol referencing the real Artemis. Her combat affinities are "conceptually" intact but her body doesn't yet fully support her old output — wind comes easily, nature is harder, life is expensive.
 
-\#\#\#\# Canonical visual reference (Phill-authored, 2026-09-28)  
-Phill supplied this as Art's authoritative appearance, for consistent depiction (including image generation). It is canon; nothing in the chapters contradicts it, since they never describe her hair, eyes or build. It is consistent with the canon ruling that she is a wood elf (File 07, rule 18). Because she began as a reconstruction of Artemis, the two look generally similar; the clearest visible difference is that \*\*Art's hair is short, while Artemis's is long\*\* (Phill, 2026-09-28).
+#### Canonical visual reference (Phill-authored, 2026-09-28)  
+Phill supplied this as Art's authoritative appearance, for consistent depiction (including image generation). It is canon; nothing in the chapters contradicts it, since they never describe her hair, eyes or build. It is consistent with the canon ruling that she is a wood elf (File 07, rule 18). Because she began as a reconstruction of Artemis, the two look generally similar; the clearest visible difference is that **Art's hair is short, while Artemis's is long** (Phill, 2026-09-28).
 
-\- \*\*Overall:\*\* adult elf woman who looks to be in her early 20s. Petite and short, with a slim, lean, lightly toned athletic build, small bust, and a graceful, agile posture.  
-\- \*\*Face (highest priority):\*\* soft, rounded heart-shaped face; full rounded cheeks; delicate narrow chin; large hazel-green eyes; tiny short straight nose with a rounded tip; small soft pink lips with a fuller lower lip; gentle, calm, slightly thoughtful expression. Warm pale ivory skin with fine freckles across the cheeks, nose bridge, shoulders and upper arms.  
-\- \*\*Hair (highest priority):\*\* short, messy chestnut pixie cut — choppy layered texture, tousled crown, wispy uneven bangs, loose flyaway strands framing the face.  
-\- \*\*Ears (highest priority):\*\* elegant elf ears extending from the head with only a slight upward taper toward the tips — not sharply upward-pointing.  
-\- \*\*Signature silhouette:\*\* messy pixie hair, large elf ears, hazel-green eyes, petite athletic frame, light freckles, and a bow with a back quiver as her recognizable ranger equipment.  
-\- \*\*Clothing:\*\* varies, but practical, simple and lightly worn rather than ornate.  
-\- \*\*Not her:\*\* long face, sharp jawline, sharply upward-pointing ears, long hair, glamorous makeup, glossy skin, exaggerated curves, bulky muscles, ornate fantasy armor.  
-\- \*\*Telling her apart from Mira:\*\* both are petite, freckled wood elves with short messy hair. Mira's hair is light brown and her eyes are brown; Art's hair is chestnut and her eyes are hazel-green.
+- **Overall:** adult elf woman who looks to be in her early 20s. Petite and short, with a slim, lean, lightly toned athletic build, small bust, and a graceful, agile posture.  
+- **Face (highest priority):** soft, rounded heart-shaped face; full rounded cheeks; delicate narrow chin; large hazel-green eyes; tiny short straight nose with a rounded tip; small soft pink lips with a fuller lower lip; gentle, calm, slightly thoughtful expression. Warm pale ivory skin with fine freckles across the cheeks, nose bridge, shoulders and upper arms.  
+- **Hair (highest priority):** short, messy chestnut pixie cut — choppy layered texture, tousled crown, wispy uneven bangs, loose flyaway strands framing the face.  
+- **Ears (highest priority):** elegant elf ears extending from the head with only a slight upward taper toward the tips — not sharply upward-pointing.  
+- **Signature silhouette:** messy pixie hair, large elf ears, hazel-green eyes, petite athletic frame, light freckles, and a bow with a back quiver as her recognizable ranger equipment.  
+- **Clothing:** varies, but practical, simple and lightly worn rather than ornate.  
+- **Not her:** long face, sharp jawline, sharply upward-pointing ears, long hair, glamorous makeup, glossy skin, exaggerated curves, bulky muscles, ornate fantasy armor.  
+- **Telling her apart from Mira:** both are petite, freckled wood elves with short messy hair. Mira's hair is light brown and her eyes are brown; Art's hair is chestnut and her eyes are hazel-green.
 
-\<details\>\<summary\>Full image-generation prompt, verbatim as supplied\</summary\>
+<details><summary>Full image-generation prompt, verbatim as supplied</summary>
 
-\`\`\`  
-\# Art — Identity Lock Prompt
+```  
+# Art — Identity Lock Prompt
 
-\> Art — recurring original character. Preserve the same facial identity and silhouette across every generation.
+> Art — recurring original character. Preserve the same facial identity and silhouette across every generation.
 
 Adult elf woman in her early 20s. Petite, slim athletic build , short, small bust, lean toned physique, and graceful agile posture.
 
-\#\#\# Face (highest priority)  
-\- Soft rounded heart-shaped face.  
-\- Full rounded cheeks with a delicate narrow chin.  
-\- large hazel-green eyes,  
-\- Tiny short straight nose with a rounded tip.  
-\- Small soft pink lips with a fuller lower lip.  
-\- Gentle, calm, slightly thoughtful expression.  
-\- Warm pale ivory skin with fine freckles across the cheeks, nose bridge, shoulders, and upper arms.
+### Face (highest priority)  
+- Soft rounded heart-shaped face.  
+- Full rounded cheeks with a delicate narrow chin.  
+- large hazel-green eyes,  
+- Tiny short straight nose with a rounded tip.  
+- Small soft pink lips with a fuller lower lip.  
+- Gentle, calm, slightly thoughtful expression.  
+- Warm pale ivory skin with fine freckles across the cheeks, nose bridge, shoulders, and upper arms.
 
-\#\#\# Hair (highest priority)  
+### Hair (highest priority)  
 Short messy chestnut pixie cut.  
-\- Choppy layered texture.  
-\- Tousled crown.  
-\- Wispy uneven bangs.  
-\- Loose flyaway strands framing the face.
+- Choppy layered texture.  
+- Tousled crown.  
+- Wispy uneven bangs.  
+- Loose flyaway strands framing the face.
 
-\#\#\# Ears (highest priority)  
+### Ears (highest priority)  
 elegant elf ears extending  from the head, with only a slight upward taper toward the tips.
 
-\#\#\# Signature silhouette  
-\- Messy pixie hair.  
-\- Large  elf ears.  
-\- hazel-green eyes.  
-\- Petite athletic frame.  
-\- Small Breasts  
-\- Light freckles.  
-\- Bow and back quiver as her recognizable ranger equipment.
+### Signature silhouette  
+- Messy pixie hair.  
+- Large  elf ears.  
+- hazel-green eyes.  
+- Petite athletic frame.  
+- Small Breasts  
+- Light freckles.  
+- Bow and back quiver as her recognizable ranger equipment.
 
 Clothing can vary naturally, but it should feel practical, simple, and lightly worn rather than ornate.
 
-\#\#\# Rendering  
+### Rendering  
 Natural, realistic lighting, cinematic realism, believable skin texture, visible pores, matte skin, earthy color grading, soft depth of field.
 
-\#\#\# Negative prompt  
+### Negative prompt  
 Avoid: long face, sharp jawline, upward-pointing elf ears, long hair, glamorous makeup, glossy skin, exaggerated curves, bulky muscles, ornate fantasy armor, or changing her recognizable facial proportions.  
-\`\`\`  
-\</details\>
+```  
+</details>
 
-\#\#\# Personality traits  
+### Personality traits  
 Started as a fresh personality built entirely from a snapshot with no history with Phill or Mira, and developed her own trajectory from there: genuine friendship with Phill during a month-long Gauntlet-interval training arc, then romantic feelings (initially unrequited, resolved on explicit boundaries by Ch. 26), then — much later, once she was securely independent — those feelings resurface as something real and lasting rather than a resolved-and-closed chapter (Ch. 53–56). Independent-minded once she understood her own continuity was at stake; her Test of Character resolution explicitly concludes that attachment doesn't require sacrificing independence, nor does independence require rejecting attachment. Determined and self-possessed: chose to leave the found-family life she could have kept, specifically because she wanted her own Path — and, later, was equally deliberate and self-possessed about naming and pursuing what she wanted romantically, on her own terms and timing, not Phill's. Explicitly voices and works through her own fear that being Phill's girlfriend might be seen as "a problem" for the group (Ch. 67), and is the one who insists on keeping things honest and non-hierarchical with Mira's relationship from the very start.
 
-\#\#\# Speech style / verbal tics  
+### Speech style / verbal tics  
 Not extensively distinguished from Artemis's cadence in the source material — measured and precise, per her origin — but with her own emerging directness, particularly once independent (asking for a keepsake arrow, requesting space after learning about Mira, later co-"General" banter running the fox fort, and — after Ch. 57 — openly claiming her new name and relationship status without hedging).
 
-\#\#\# Motivations, fears  
+### Motivations, fears  
 Wants to matter as herself, not as a copy or an extension of someone else's history — the entire independence arc is built around this, and the Ch. 57 rename is its direct continuation: wanting a name that's hers alone, not just a life that's hers alone. Fears (resolved through her Test of Character) that being newer or derivative makes her claim to a life worth less than someone with more history; concludes explicitly that it doesn't. Later fears (resolved through Mira's explicit reassurance) that being Phill's second partner makes her "the spare" — Mira and Phill both actively work to make sure she never feels that way.
 
-\#\#\# Skills/abilities (high-level)  
-Archery-focused, same underlying affinities as Artemis (wind, nature, life) but rebuilding her actual combat capacity from a reduced baseline. Developed her own distinct butterfly-archery technique (flight itself as part of the shot) diverging from both Jake's and Mira's. Extended \[Extensive Recording Ordinance\] (ERO) telemetry to her own training bracer. Co-"General" of the fox fort alongside Vex/Phill; a skilled fox archer/combatant with her own strong fox-form competence developed in parallel to the rest of the party's.
+### Skills/abilities (high-level)  
+Archery-focused, same underlying affinities as Artemis (wind, nature, life) but rebuilding her actual combat capacity from a reduced baseline. Developed her own distinct butterfly-archery technique (flight itself as part of the shot) diverging from both Jake's and Mira's. Extended [Extensive Recording Ordinance] (ERO) telemetry to her own training bracer. Co-"General" of the fox fort alongside Vex/Phill; a skilled fox archer/combatant with her own strong fox-form competence developed in parallel to the rest of the party's.
 
-\#\#\# Relationships to other characters  
-\*\*Phill\*\* — the center of her arc. Friendship, then unrequited romantic feelings (resolved on explicit boundaries, Ch. 24–26), then a settled warm friendship and creative/crafting partnership — and then, starting Ch. 53–56, those feelings resurface as real and lasting. She tells Mira first (Ch. 55), then tells Phill directly with Mira present (Ch. 56); Phill faints, then gives an honest answer once recovered — he doesn't yet love her the way he loves Mira, but has always admired her and wants to try, contingent on Mira's genuine ongoing openness. \*\*As of Chapter 57, Art and Phill are a committed couple\*\* — "girlfriend"/"boyfriend," including a first date, a first kiss, and the "Art" rename, all with Mira's full, informed, and actively supportive knowledge (this is not a secret or a triangle being managed around Mira — Mira helped set its terms before it began). \*\*Mira\*\* — told everything directly, present for and supportive of every stage of the relationship's formation; the two have since developed their own warm, independent, gently affectionate bond, including sleeping hand-in-hand (Ch. 67), that Phill explicitly welcomes. \*\*Real Artemis (Artemis)\*\* — origin and continued support; "you began from me... you aren't me now"; reacts to the new relationship with warmth and joins the "Artemi" nickname joke. \*\*Eve\*\* — present alongside her through the parallel Eve/Phill confession thread (Ch. 63, 66); voices her own uncertainty about the pace of relational change and receives support rather than judgment from both Mira and Eve. \*\*Blue, Minaga, the Wyrmgod\*\* — all directly involved in her original independence project.
+### Relationships to other characters  
+**Phill** — the center of her arc. Friendship, then unrequited romantic feelings (resolved on explicit boundaries, Ch. 24–26), then a settled warm friendship and creative/crafting partnership — and then, starting Ch. 53–56, those feelings resurface as real and lasting. She tells Mira first (Ch. 55), then tells Phill directly with Mira present (Ch. 56); Phill faints, then gives an honest answer once recovered — he doesn't yet love her the way he loves Mira, but has always admired her and wants to try, contingent on Mira's genuine ongoing openness. **As of Chapter 57, Art and Phill are a committed couple** — "girlfriend"/"boyfriend," including a first date, a first kiss, and the "Art" rename, all with Mira's full, informed, and actively supportive knowledge (this is not a secret or a triangle being managed around Mira — Mira helped set its terms before it began). **Mira** — told everything directly, present for and supportive of every stage of the relationship's formation; the two have since developed their own warm, independent, gently affectionate bond, including sleeping hand-in-hand (Ch. 67), that Phill explicitly welcomes. **Real Artemis (Artemis)** — origin and continued support; "you began from me... you aren't me now"; reacts to the new relationship with warmth and joins the "Artemi" nickname joke. **Eve** — present alongside her through the parallel Eve/Phill confession thread (Ch. 63, 66); voices her own uncertainty about the pace of relational change and receives support rather than judgment from both Mira and Eve. **Blue, Minaga, the Wyrmgod** — all directly involved in her original independence project.
 
-\#\#\# Key moments  
-\- Kisses Phill during their training arc, then learns about Mira and asks for space, then chooses to preserve the friendship on explicit boundaries (Ch. 24a–b).  
-\- Undergoes the full incremental relational-migration project (with Phill, Blue, Minaga, the Wyrmgod, and real Artemis's blessing) severing her Nevermore dependency without copying or resetting her (Ch. 26a–b).  
-\- Solo-clears her own Test of Character via three internal "stories," concluding on themes of worth, grief, and chosen independence (roughly Ch. 26–27 stretch).  
-\- Admitted to the House of the Architect as her own independent participant; builds her own bow and training bracer.  
-\- Joins the Coalition of Independent Foxes as co-"General" of the fort (Ch. 29).  
-\- Realizes she is in love with Phill again, distinct in origin/history from Artemis's love for Jake, while petting Vex for comfort; tells Mira first and receives genuine, boundaried openness (Ch. 55).  
-\- Tells Phill directly with Mira present; he faints, then gives an honest, hopeful answer once recovered (Ch. 55–56).  
-\- First date with Phill: escalating skill-based archery wagers, a first kiss (she asks, he initiates), and — after revealing she's never had a name that felt like hers alone — is renamed \*\*"Art"\*\* by Phill, which she accepts fully. Establishes "girlfriend"/"boyfriend" status (Ch. 57).  
-\- Debriefs with Mira afterward — hugged, reassured she's not "the spare" — and forms a private coordination/tease chat with her (Ch. 57–58).  
-\- Present through the Eve-confession sleepover (Ch. 63, 66–67); voices and resolves her own fear about being perceived as "a problem," and says she wants time before any further romantic architecture changes too. Has her literal first taste of chocolate, ceremonially introduced by Phill as "boyfriend duty" (Ch. 67).  
-\- Wakes up nose-to-nose with Mira, hands unconsciously clasped; the two deliberately re-clasp hands while awake, met with open approval from Phill (Ch. 67).  
-\- Tells Meira directly, "I was a Colosseum image... Now I'm Art" (Ch. 70).  
-\- Cheers Vex on through the fly hunt ("Come on, love"), catches him afterward, and loses the "custody" dispute with Meira when Vex sits in front of Mira instead (Ch. 71).  
-\- At Phill's request, agrees with Mira to halt Meira's trial if Meira might regret it later ("No argument. No 'one more trial'"). Openly curious whether her own ears "have combos," and agrees to be tested later under the same rules as Mira (Ch. 72).
+### Key moments  
+- Kisses Phill during their training arc, then learns about Mira and asks for space, then chooses to preserve the friendship on explicit boundaries (Ch. 24a–b).  
+- Undergoes the full incremental relational-migration project (with Phill, Blue, Minaga, the Wyrmgod, and real Artemis's blessing) severing her Nevermore dependency without copying or resetting her (Ch. 26a–b).  
+- Solo-clears her own Test of Character via three internal "stories," concluding on themes of worth, grief, and chosen independence (roughly Ch. 26–27 stretch).  
+- Admitted to the House of the Architect as her own independent participant; builds her own bow and training bracer.  
+- Joins the Coalition of Independent Foxes as co-"General" of the fort (Ch. 29).  
+- Realizes she is in love with Phill again, distinct in origin/history from Artemis's love for Jake, while petting Vex for comfort; tells Mira first and receives genuine, boundaried openness (Ch. 55).  
+- Tells Phill directly with Mira present; he faints, then gives an honest, hopeful answer once recovered (Ch. 55–56).  
+- First date with Phill: escalating skill-based archery wagers, a first kiss (she asks, he initiates), and — after revealing she's never had a name that felt like hers alone — is renamed **"Art"** by Phill, which she accepts fully. Establishes "girlfriend"/"boyfriend" status (Ch. 57).  
+- Debriefs with Mira afterward — hugged, reassured she's not "the spare" — and forms a private coordination/tease chat with her (Ch. 57–58).  
+- Present through the Eve-confession sleepover (Ch. 63, 66–67); voices and resolves her own fear about being perceived as "a problem," and says she wants time before any further romantic architecture changes too. Has her literal first taste of chocolate, ceremonially introduced by Phill as "boyfriend duty" (Ch. 67).  
+- Wakes up nose-to-nose with Mira, hands unconsciously clasped; the two deliberately re-clasp hands while awake, met with open approval from Phill (Ch. 67).  
+- Tells Meira directly, "I was a Colosseum image... Now I'm Art" (Ch. 70).  
+- Cheers Vex on through the fly hunt ("Come on, love"), catches him afterward, and loses the "custody" dispute with Meira when Vex sits in front of Mira instead (Ch. 71).  
+- At Phill's request, agrees with Mira to halt Meira's trial if Meira might regret it later ("No argument. No 'one more trial'"). Openly curious whether her own ears "have combos," and agrees to be tested later under the same rules as Mira (Ch. 72).
 
-\#\#\# Current status — live canon  
-\*\*Current through CP-20261002-003 / SYNC-20261002-002.\*\* Art remains a fully independent persistent System subject, Phill's girlfriend and an equal-standing romantic partner alongside Mira. Her separate relationship with Mira remains mutually attracted/affectionate and deliberately unlabeled unless later changed in-story. By Floor 95 she is in the \*\*high-340s / peak-C range\*\*, but exact Race/Class/Profession numbers were not established and must not be invented. Art is one of the private disclosure group with Mira, Jake and Eve who learned Phill's \[Sovereign of the Hunt\] name/broad adaptive principle and meaningful Transcendence mechanics during the Sim-Jake aftermath, including \[Wounds the Soul Remembers\]; she explicitly agreed not to share that material outside the group. Her relationship with Phill was shaken by concern over his empathy suppression but not broken; she remained present. Current endpoint: Art is part of the core group carried through the multi-year skip to Floor 95\.
+### Current status — live canon  
+**Current through CP-20261002-003 / SYNC-20261002-002.** Art remains a fully independent persistent System subject, Phill's girlfriend and an equal-standing romantic partner alongside Mira. Her separate relationship with Mira remains mutually attracted/affectionate and deliberately unlabeled unless later changed in-story. By Floor 95 she is in the **high-340s / peak-C range**, but exact Race/Class/Profession numbers were not established and must not be invented. Art is one of the private disclosure group with Mira, Jake and Eve who learned Phill's [Sovereign of the Hunt] name/broad adaptive principle and meaningful Transcendence mechanics during the Sim-Jake aftermath, including [Wounds the Soul Remembers]; she explicitly agreed not to share that material outside the group. Her relationship with Phill was shaken by concern over his empathy suppression but not broken; she remained present. Current endpoint: Art is part of the core group carried through the multi-year skip to Floor 95.
 
-\#\#\# How to play this character  
-\- She is not Artemis and should not be played identically — she has her own accumulated experience now, distinct from her origin's, and as of Ch. 57 her own name.  
-\- Call her "Art" in narration/reference going forward; if writing a scene set at or before Chapter 56, "Young Artemis" is the historically accurate name to use — this is not an error to fix, just a timeline detail to respect.  
-\- Her romantic history with Phill has two phases: an early unrequited arc that was genuinely resolved on boundaries (Ch. 24–26), and a later, mutual, actively-pursued relationship (Ch. 55 onward) that is not a reopening of an old wound — play it as something new and chosen, not a retcon of the earlier resolution.  
-\- She is one of Phill's two romantic partners as of Ch. 57 — write the relationship as genuinely equal-standing with Mira's, not as secondary, and never let her default into "the spare" — that's a fear the text explicitly, deliberately closes down.  
-\- Distinguish her clearly from Artemis in scenes where both appear — no more naming collision after Ch. 57, but voice/history differences still matter.  
-\- Play her independence as hard-won and central to her identity — she chose to leave a comfortable, happy situation specifically to have her own Path, and later chose just as deliberately to pursue Phill on her own terms.
+### How to play this character  
+- She is not Artemis and should not be played identically — she has her own accumulated experience now, distinct from her origin's, and as of Ch. 57 her own name.  
+- Call her "Art" in narration/reference going forward; if writing a scene set at or before Chapter 56, "Young Artemis" is the historically accurate name to use — this is not an error to fix, just a timeline detail to respect.  
+- Her romantic history with Phill has two phases: an early unrequited arc that was genuinely resolved on boundaries (Ch. 24–26), and a later, mutual, actively-pursued relationship (Ch. 55 onward) that is not a reopening of an old wound — play it as something new and chosen, not a retcon of the earlier resolution.  
+- She is one of Phill's two romantic partners as of Ch. 57 — write the relationship as genuinely equal-standing with Mira's, not as secondary, and never let her default into "the spare" — that's a fear the text explicitly, deliberately closes down.  
+- Distinguish her clearly from Artemis in scenes where both appear — no more naming collision after Ch. 57, but voice/history differences still matter.  
+- Play her independence as hard-won and central to her identity — she chose to leave a comfortable, happy situation specifically to have her own Path, and later chose just as deliberately to pursue Phill on her own terms.
 
-\---
+---
 
-\#\# Jake Thayne
+## Jake Thayne
 
-\#\#\# Appearance  
-Not given extensive physical description in the reviewed source material. Notable recurring visual beats: temporarily dyed hair (Sylphie-green whenever she perches on his head; also briefly turned fully pink via a wager loophole), and his two major Coalition/House-era transformations — a large, C-grade-presence, iridescent dark-winged butterfly ("Flutter"), and his own long-forgotten (then rediscovered) \[Wings of the Malefic Viper\], enabling proper flight.
+### Appearance  
+Not given extensive physical description in the reviewed source material. Notable recurring visual beats: temporarily dyed hair (Sylphie-green whenever she perches on his head; also briefly turned fully pink via a wager loophole), and his two major Coalition/House-era transformations — a large, C-grade-presence, iridescent dark-winged butterfly ("Flutter"), and his own long-forgotten (then rediscovered) [Wings of the Malefic Viper], enabling proper flight.
 
-\#\#\# Personality traits  
-Casual and blunt socially, but \*\*not comic relief\*\*. Jake is an elite hunter whose defining traits are instinct, perception, pragmatism, self-direction and competence under pressure. He has a strong dry sense of humor and is comfortable teasing or being teased around people he trusts, but that humor is social texture rather than his narrative function. He can drop it immediately when a situation becomes tactically or emotionally serious. Deeply loyal to Phill; he receives one of Phill's most vulnerable disclosures and processes it with him directly. He is capable of sharp skeptical analysis, especially when protecting someone from a bad decision, and is strongly influenced by Villy's long-horizon planning philosophy even though his own moment-to-moment style is instinctive. He tolerates and participates in absurdity among friends, but has clear limits; when the Wyrmgod plaque stopped being funny, that mattered and Phill intervened.
+### Personality traits  
+Casual and blunt socially, but **not comic relief**. Jake is an elite hunter whose defining traits are instinct, perception, pragmatism, self-direction and competence under pressure. He has a strong dry sense of humor and is comfortable teasing or being teased around people he trusts, but that humor is social texture rather than his narrative function. He can drop it immediately when a situation becomes tactically or emotionally serious. Deeply loyal to Phill; he receives one of Phill's most vulnerable disclosures and processes it with him directly. He is capable of sharp skeptical analysis, especially when protecting someone from a bad decision, and is strongly influenced by Villy's long-horizon planning philosophy even though his own moment-to-moment style is instinctive. He tolerates and participates in absurdity among friends, but has clear limits; when the Wyrmgod plaque stopped being funny, that mattered and Phill intervened.
 
-\#\#\# Speech style / verbal tics  
-Casual, blunt, dry, and usually economical. "Chosen of the Malefic Viper" energy — instinct first, words after. Calls his patron "Villy." Around trusted friends he swears, ribs people, accepts being ribbed back, and often uses humor as comfortable shorthand. With Phill especially, the banter has a brotherly quality, but it is \*\*not a substitute for earnestness\*\*: when something matters, Jake becomes direct very quickly and does not hide serious tactical or emotional judgments behind a joke.
+### Speech style / verbal tics  
+Casual, blunt, dry, and usually economical. "Chosen of the Malefic Viper" energy — instinct first, words after. Calls his patron "Villy." Around trusted friends he swears, ribs people, accepts being ribbed back, and often uses humor as comfortable shorthand. With Phill especially, the banter has a brotherly quality, but it is **not a substitute for earnestness**: when something matters, Jake becomes direct very quickly and does not hide serious tactical or emotional judgments behind a joke.
 
-\#\#\# Motivations, fears  
-Wants to be his own hunter, not merely Villy's inheritor — this is the throughline of his Blessing/Profession disclosure and the "Heretic-Chosen" framing (claiming the Legacy without treating the patron's authority as the source of his right to it, a status Villy himself encourages). His deepest disclosed fear (Ch. 41\) is adjacent to Phill's — he receives, involuntarily, Phill's private hurt about safeguard-framing and has to sit with the realization that his own caution may have contributed to it.
+### Motivations, fears  
+Wants to be his own hunter, not merely Villy's inheritor — this is the throughline of his Blessing/Profession disclosure and the "Heretic-Chosen" framing (claiming the Legacy without treating the patron's authority as the source of his right to it, a status Villy himself encourages). His deepest disclosed fear (Ch. 41) is adjacent to Phill's — he receives, involuntarily, Phill's private hurt about safeguard-framing and has to sit with the realization that his own caution may have contributed to it.
 
-\#\#\# Skills/abilities (high-level)  
-Bloodline enabling a near-zero-deliberation "instinctive" operating mode and an "ecdysis" ability to shed a solved/committed version of himself to escape a locked-in attack, at a real cost. Extreme in-body spatial awareness, real-time iterative poison design, an ocular soul-pressure attack. True Profession \*\*\[Heretic-Chosen Alchemist of the Malefic Viper\]\*\* and true Blessing \*\*\[True Blessing of the Malefic Viper — True\]\*\* (both disclosed privately to Phill under confidentiality, Ch. 27 area) — a karmic, bodily, Record-deep bond neither he nor Villy can revoke. His real bow, \*\*\[Hubris\]\*\* (Sacred rarity, built from both Villy's and Billy's fangs), is soulbound. Cleared 214 sections of Minaga's Endless Labyrinth (the record Morenaga later broke, and Phill later broke again).
+### Skills/abilities (high-level)  
+Bloodline enabling a near-zero-deliberation "instinctive" operating mode and an "ecdysis" ability to shed a solved/committed version of himself to escape a locked-in attack, at a real cost. Extreme in-body spatial awareness, real-time iterative poison design, an ocular soul-pressure attack. True Profession **[Heretic-Chosen Alchemist of the Malefic Viper]** and true Blessing **[True Blessing of the Malefic Viper — True]** (both disclosed privately to Phill under confidentiality, Ch. 27 area) — a karmic, bodily, Record-deep bond neither he nor Villy can revoke. His real bow, **[Hubris]** (Sacred rarity, built from both Villy's and Billy's fangs), is soulbound. Cleared 214 sections of Minaga's Endless Labyrinth (the record Morenaga later broke, and Phill later broke again).
 
-\#\#\# Relationships to other characters  
-\*\*Villy\*\* — patron; deep, unusual bond (see Villy's section for the "Chosen"/"Heretic" distinction). \*\*Phill\*\* — best friend and explicitly brother-like relationship: trusted confidant, friendly rival, sparring partner, peer reviewer and one of Jake's most reliable emotional anchors. Their mutual ribbing is a sign of comfort, not the substance of the relationship. They tell each other hard truths, trust each other with dangerous experimentation and private information, say "love you" without romantic implication, and expect to be treated as capable adults rather than protected from difficult choices. The unrestricted duel sharpens this into Jake's "no secret protected category" boundary. \*\*Artemis\*\* — girlfriend and explicitly long-term partner; Jake is serious about the relationship even when the surrounding group teases him. \*\*Sylphie\*\* — niece; a long-standing relationship finally brought fully on-page (Ch. 42). \*\*Meira Dawnleaf\*\* — a High Elf he unknowingly held under an Order-assigned slave contract early in his tenure; nullified it the moment his brother Caleb caught the oversight. He is protective of and proud of the independent person she became without treating that history casually. \*\*Villy nicknames him "Flappy"; Phill coined it.\*\*
+### Relationships to other characters  
+**Villy** — patron; deep, unusual bond (see Villy's section for the "Chosen"/"Heretic" distinction). **Phill** — best friend and explicitly brother-like relationship: trusted confidant, friendly rival, sparring partner, peer reviewer and one of Jake's most reliable emotional anchors. Their mutual ribbing is a sign of comfort, not the substance of the relationship. They tell each other hard truths, trust each other with dangerous experimentation and private information, say "love you" without romantic implication, and expect to be treated as capable adults rather than protected from difficult choices. The unrestricted duel sharpens this into Jake's "no secret protected category" boundary. **Artemis** — girlfriend and explicitly long-term partner; Jake is serious about the relationship even when the surrounding group teases him. **Sylphie** — niece; a long-standing relationship finally brought fully on-page (Ch. 42). **Meira Dawnleaf** — a High Elf he unknowingly held under an Order-assigned slave contract early in his tenure; nullified it the moment his brother Caleb caught the oversight. He is protective of and proud of the independent person she became without treating that history casually. **Villy nicknames him "Flappy"; Phill coined it.**
 
-\#\#\# Key moments  
-\- Introduced to Phill by real Artemis (deliberately, as honesty/bait) and spars with him (Ch. 7–8).  
-\- Cleared his own C-grade Nevermore run previously, including a prior Valdemar fight (referenced, not shown in this archive's primary chapters).  
-\- Privately discloses his true Profession and Blessing to Phill under confidentiality, enabling Phill to finally build his real bow, \[Hubris\] (Ch. 27, 30a–c).  
-\- Chooses BUTTERFLY over FOX for the Coalition of Independent Foxes; invents Aerial Lepidopteran Archery from first principles (Ch. 29).  
-\- Voluntarily extends his butterfly transformation to the edge of permanence, consents to revert; becomes the subject of the Wyrmgod's viral "FORMERLY FLUTTER" plaque prank, which Phill shuts down once it stops being funny (Ch. 37).  
-\- Reminded by Phill that he's always had \[Wings of the Malefic Viper\]; flies properly for the first time (Ch. 37).  
-\- Involuntarily receives Phill's private emotional hurt via Record resonance and processes it directly with him the next morning (Ch. 41).  
-\- Meets his niece Sylphie in person for the first time on-page (via Phill's bond-touch invitation) and is visibly delighted, if teased mercilessly by both Sylphie and Phill (Ch. 42a–b).  
-\- Loses the tattoo-vs-pink wager to Phill but keeps several of the "meaningful" tattoos by choice (Ch. 41 area, seg 135).  
-\- Learns Phill and Young Artemis/Art are dating ("I have an Artemis too"); processes it with genuine happiness once past the initial shock and co-founds the "Bad Choices Were Chosen" chat with Phill (Ch. 57–58).  
-\- \*\*\[MAJOR, Ch. 61–62\]\*\* Is deliberately provoked by Phill into confronting his own growing complacency ("I've been treating our fights like sparring... I started expecting you to find an answer"); agrees to and loses an unrestricted, medically-supervised all-out duel, conceding plainly "You win," and explicitly demands "no secret protected category" from Phill going forward. Receives the joke title "Primary Cranial Affection Implementor."  
-\- Reveals a previously-unknown piece of his own backstory: he unknowingly retained an active slave contract over a High Elf, Meira, assigned to him by the Order on his arrival, which he never wanted and tried repeatedly to reject; his brother Caleb eventually caught the oversight and forced him to correct it immediately. Meira later reached C-grade and became Duskleaf's Chosen and principal disciple. Invites her to Vex-chat at Phill's suggestion; she joins the group (Ch. 67).  
-\- Protective of Meira throughout her introduction, and teased as a "compromised" control whose judgement "should perhaps not be treated as blinded assessment." Watches her learn about Flutter and admits openly that being a butterfly "was fun" (Ch. 68).  
-\- Reflects seriously, with Meira and Artemis, that years of playful, low-stakes losses to Phill and Vex made losing to Phill feel inconsequential; accepts Meira's verdict that Vex was "a contributing cultural factor," not the cause. Answers Phill's "we love you too buddy" with "Love you idiots too" (Ch. 69).  
-\- Openly proud when Meira arrives in person; she almost bows to him out of old reflex and stops herself (Ch. 70). Medically cleared with Phill (Ch. 70). Teased for "fox envy," then pets Vex anyway: "He's my best friend" (Ch. 71).  
-\- Internal POV during Meira's trial: uncomfortable, but proud that she now chooses, corrects and stops for herself instead of guessing what others want, as she once did. Coins (and forbids) the "High Elf Ear Stroking Konami Code." Tells Phill privately he's okay with it because Meira is directing it and Phill stopped when she said pause, that he'll speak up if that changes, and that any "joke code" test needs Meira's own consent. Accepts an instructional breakdown for Artemis on strict terms (no commentary, diagrams or joke titles). Doubts Duskleaf felt anything through the Chosen bond: from his own bond with Villy, a True Blessing doesn't automatically broadcast a Chosen's senses. Reflects with Phill that within centuries they'll be "culturally incomprehensible old men" (Ch. 72). Uses a 🦋 marker in private Vex-chat.
+### Key moments  
+- Introduced to Phill by real Artemis (deliberately, as honesty/bait) and spars with him (Ch. 7–8).  
+- Cleared his own C-grade Nevermore run previously, including a prior Valdemar fight (referenced, not shown in this archive's primary chapters).  
+- Privately discloses his true Profession and Blessing to Phill under confidentiality, enabling Phill to finally build his real bow, [Hubris] (Ch. 27, 30a–c).  
+- Chooses BUTTERFLY over FOX for the Coalition of Independent Foxes; invents Aerial Lepidopteran Archery from first principles (Ch. 29).  
+- Voluntarily extends his butterfly transformation to the edge of permanence, consents to revert; becomes the subject of the Wyrmgod's viral "FORMERLY FLUTTER" plaque prank, which Phill shuts down once it stops being funny (Ch. 37).  
+- Reminded by Phill that he's always had [Wings of the Malefic Viper]; flies properly for the first time (Ch. 37).  
+- Involuntarily receives Phill's private emotional hurt via Record resonance and processes it directly with him the next morning (Ch. 41).  
+- Meets his niece Sylphie in person for the first time on-page (via Phill's bond-touch invitation) and is visibly delighted, if teased mercilessly by both Sylphie and Phill (Ch. 42a–b).  
+- Loses the tattoo-vs-pink wager to Phill but keeps several of the "meaningful" tattoos by choice (Ch. 41 area, seg 135).  
+- Learns Phill and Young Artemis/Art are dating ("I have an Artemis too"); processes it with genuine happiness once past the initial shock and co-founds the "Bad Choices Were Chosen" chat with Phill (Ch. 57–58).  
+- **[MAJOR, Ch. 61–62]** Is deliberately provoked by Phill into confronting his own growing complacency ("I've been treating our fights like sparring... I started expecting you to find an answer"); agrees to and loses an unrestricted, medically-supervised all-out duel, conceding plainly "You win," and explicitly demands "no secret protected category" from Phill going forward. Receives the joke title "Primary Cranial Affection Implementor."  
+- Reveals a previously-unknown piece of his own backstory: he unknowingly retained an active slave contract over a High Elf, Meira, assigned to him by the Order on his arrival, which he never wanted and tried repeatedly to reject; his brother Caleb eventually caught the oversight and forced him to correct it immediately. Meira later reached C-grade and became Duskleaf's Chosen and principal disciple. Invites her to Vex-chat at Phill's suggestion; she joins the group (Ch. 67).  
+- Protective of Meira throughout her introduction, and teased as a "compromised" control whose judgement "should perhaps not be treated as blinded assessment." Watches her learn about Flutter and admits openly that being a butterfly "was fun" (Ch. 68).  
+- Reflects seriously, with Meira and Artemis, that years of playful, low-stakes losses to Phill and Vex made losing to Phill feel inconsequential; accepts Meira's verdict that Vex was "a contributing cultural factor," not the cause. Answers Phill's "we love you too buddy" with "Love you idiots too" (Ch. 69).  
+- Openly proud when Meira arrives in person; she almost bows to him out of old reflex and stops herself (Ch. 70). Medically cleared with Phill (Ch. 70). Teased for "fox envy," then pets Vex anyway: "He's my best friend" (Ch. 71).  
+- Internal POV during Meira's trial: uncomfortable, but proud that she now chooses, corrects and stops for herself instead of guessing what others want, as she once did. Coins (and forbids) the "High Elf Ear Stroking Konami Code." Tells Phill privately he's okay with it because Meira is directing it and Phill stopped when she said pause, that he'll speak up if that changes, and that any "joke code" test needs Meira's own consent. Accepts an instructional breakdown for Artemis on strict terms (no commentary, diagrams or joke titles). Doubts Duskleaf felt anything through the Chosen bond: from his own bond with Villy, a True Blessing doesn't automatically broadcast a Chosen's senses. Reflects with Phill that within centuries they'll be "culturally incomprehensible old men" (Ch. 72). Uses a 🦋 marker in private Vex-chat.
 
-\#\#\# Current status — live canon  
-\*\*Current through CP-20261002-004 / source-recovery repair.\*\* Jake remains Villy's actual True/divine Chosen, Artemis's secure long-term partner and Phill's explicitly brother-like best friend/friendly rival. By Floor 95 he is at or very near the \*\*Class 349 C-grade ceiling\*\*; exact Profession/Race values are not established. The bespoke peak-C Sim-Jake fight frightened and hurt him but did not break the relationship; Jake stayed and explicitly affirmed brotherly love. Jake is one of the confidential disclosure group with Mira, Art and Eve for Phill's Bloodline/Transcendence material. Before the long teaching period, Jake manually built an ugly but functional mana bow/arrow without System skill activation or System-guided construction, learning through his own failed iterations that receiving Phill's fix would give him Phill's answer while solving the mechanism himself gave him his own. That became the first concrete example of the later project. Across roughly 7.5 years on Floors 81–94, Phill trained Jake to challenge his Bloodline/Perception-driven simplifications rather than merely trust the first instinctive answer. Jake has \*\*not yet created a Transcendent skill\*\*, but can increasingly distinguish System abstraction, Bloodline instinct and his own understanding, build multiple conceptual explanations, reproduce fragments of effects without activating the matching skill and reach repeatable late-floor solutions beyond his first instinctive answer. Their explicit twenty-floor agreement promises no Transcendence and no forced payoff; if Phill starts teaching Jake to become Phill rather than helping Jake discover his own understanding, Jake will tell him to stop. The core frame is that Phill teaches Jake how he looks at impossible things and Jake decides what he sees. The emerging direction concerns the boundary between \*\*instinct and understanding\*\*; no fixed skill name/effect exists. Five floors remain in the original horizon. Current endpoint: arrival/start of Floor 95\.
+### Current status — live canon  
+**Current through CP-20261002-004 / source-recovery repair.** Jake remains Villy's actual True/divine Chosen, Artemis's secure long-term partner and Phill's explicitly brother-like best friend/friendly rival. By Floor 95 he is at or very near the **Class 349 C-grade ceiling**; exact Profession/Race values are not established. The bespoke peak-C Sim-Jake fight frightened and hurt him but did not break the relationship; Jake stayed and explicitly affirmed brotherly love. Jake is one of the confidential disclosure group with Mira, Art and Eve for Phill's Bloodline/Transcendence material. Before the long teaching period, Jake manually built an ugly but functional mana bow/arrow without System skill activation or System-guided construction, learning through his own failed iterations that receiving Phill's fix would give him Phill's answer while solving the mechanism himself gave him his own. That became the first concrete example of the later project. Across roughly 7.5 years on Floors 81–94, Phill trained Jake to challenge his Bloodline/Perception-driven simplifications rather than merely trust the first instinctive answer. Jake has **not yet created a Transcendent skill**, but can increasingly distinguish System abstraction, Bloodline instinct and his own understanding, build multiple conceptual explanations, reproduce fragments of effects without activating the matching skill and reach repeatable late-floor solutions beyond his first instinctive answer. Their explicit twenty-floor agreement promises no Transcendence and no forced payoff; if Phill starts teaching Jake to become Phill rather than helping Jake discover his own understanding, Jake will tell him to stop. The core frame is that Phill teaches Jake how he looks at impossible things and Jake decides what he sees. The emerging direction concerns the boundary between **instinct and understanding**; no fixed skill name/effect exists. Five floors remain in the original horizon. Current endpoint: arrival/start of Floor 95.
 
-\#\#\# How to play this character  
-\- \*\*Do not play Jake as comic relief.\*\* Humor is something he enjoys around trusted people, especially Phill, Artemis, Villy and Sylphie; it is not his default narrative purpose and he does not need to supply a punchline to every scene.  
-\- Competence comes first. He is an extremely dangerous, experienced hunter with fast tactical perception, strong instincts, deep poison/alchemy expertise and enough confidence to challenge Primordials, gods and friends when he thinks they are wrong.  
-\- Let him switch naturally between joking and seriousness. When stakes become real, he is often one of the bluntest and clearest people in the room.  
-\- He is not merely the exhausted straight man to everyone else's chaos either. He sometimes joins the nonsense, creates his own, refuses it, or ignores it depending on mood and context.  
-\- His bond with Villy is genuinely unusual (per multiple characters' observations) — write it as deep and a little uncanny, not just "cool patron, cool follower."  
-\- With Phill, write \*\*brotherhood\*\*: best friends, friendly rivals and trusted peers. They tease constantly because they are comfortable enough to do so, but they also challenge each other's judgment, share vulnerabilities, push each other as hunters and speak plainly when something actually matters.  
-\- Jake should disagree with Phill when appropriate. Their closeness makes him more willing, not less willing, to tell Phill that an idea is bad, a conclusion is unsupported, or a boundary has been crossed.
+### How to play this character  
+- **Do not play Jake as comic relief.** Humor is something he enjoys around trusted people, especially Phill, Artemis, Villy and Sylphie; it is not his default narrative purpose and he does not need to supply a punchline to every scene.  
+- Competence comes first. He is an extremely dangerous, experienced hunter with fast tactical perception, strong instincts, deep poison/alchemy expertise and enough confidence to challenge Primordials, gods and friends when he thinks they are wrong.  
+- Let him switch naturally between joking and seriousness. When stakes become real, he is often one of the bluntest and clearest people in the room.  
+- He is not merely the exhausted straight man to everyone else's chaos either. He sometimes joins the nonsense, creates his own, refuses it, or ignores it depending on mood and context.  
+- His bond with Villy is genuinely unusual (per multiple characters' observations) — write it as deep and a little uncanny, not just "cool patron, cool follower."  
+- With Phill, write **brotherhood**: best friends, friendly rivals and trusted peers. They tease constantly because they are comfortable enough to do so, but they also challenge each other's judgment, share vulnerabilities, push each other as hunters and speak plainly when something actually matters.  
+- Jake should disagree with Phill when appropriate. Their closeness makes him more willing, not less willing, to tell Phill that an idea is bad, a conclusion is unsupported, or a boundary has been crossed.
 
-\---
+---
 
-\#\# Villy (Vilastramoz, the Malefic Viper — true/full form)
+## Villy (Vilastramoz, the Malefic Viper — true/full form)
 
-\#\#\# Appearance  
+### Appearance  
 A Primordial; true physical description not extensively given in the reviewed source material beyond his Coalition fox-form (a dark fox with a green sheen, adapting to vulpine movement almost instantly).
 
-\#\#\# Personality traits  
-Witty, deeply fond of Jake (needles him constantly), immediately charmed by Leonard. Extreme planner: "my improvisation starts several thousand years before yours." Values genuine challenge and honesty over deference — takes real, visible pride when Jake's Legacy skill evolves into something more personally his own, framing this explicitly as what a Legacy is \*supposed\* to become, not a museum piece. Playfully chaotic in the later chapters (screening-room commentary, the "silly silly snake" wager, the hat prank chain) without losing his underlying gravitas. Respects Phill enormously after their fight — genuinely surprised and impressed by the causal self-severance that beat him.
+### Personality traits  
+Witty, deeply fond of Jake (needles him constantly), immediately charmed by Leonard. Extreme planner: "my improvisation starts several thousand years before yours." Values genuine challenge and honesty over deference — takes real, visible pride when Jake's Legacy skill evolves into something more personally his own, framing this explicitly as what a Legacy is *supposed* to become, not a museum piece. Playfully chaotic in the later chapters (screening-room commentary, the "silly silly snake" wager, the hat prank chain) without losing his underlying gravitas. Respects Phill enormously after their fight — genuinely surprised and impressed by the causal self-severance that beat him.
 
-\#\#\# Speech style / verbal tics  
+### Speech style / verbal tics  
 Witty, needling, precise. Comfortable with elaborate wagers and formal declarations ("I am Vilastramoz of the Order of the Malefic Viper, and I'm a silly silly snake") as much as with dry commentary.
 
-\#\#\# Motivations, fears  
+### Motivations, fears  
 Wants Jake's relationship to his Legacy to be genuinely Jake's own, not merely inherited — actively encourages the "Heretic-Chosen" framing rather than demanding deference. Values honesty about power differentials (explicitly states he won't turn Phill's Blessing decision into a bidding war between Primordials, later, with Aeon).
 
-\#\#\# Skills/abilities (high-level)  
+### Skills/abilities (high-level)  
 Primordial-tier power; capable of forming C-grade-restricted incarnations of himself for fair combat with mortals (this incarnation became "Billy," see below). Ocular/instinctive Bloodline gifts passed conceptually to Jake. Known for extreme planning and preparation as a combat/strategic philosophy.
 
-\#\#\# Relationships to other characters  
-\*\*Jake\*\* — his Chosen; an unusually deep, karmic, Record-bound relationship neither can revoke. \*\*Phill\*\* — formative rival-turned-friend after their formal duel; mutual respect. \*\*Billy\*\* — his own severed C-grade incarnation, now treated as a genuinely distinct person, not merely "his own past self." \*\*Aeon Clok\*\* — old friend; corroborating witness during the Chosen negotiation with Phill.
+### Relationships to other characters  
+**Jake** — his Chosen; an unusually deep, karmic, Record-bound relationship neither can revoke. **Phill** — formative rival-turned-friend after their formal duel; mutual respect. **Billy** — his own severed C-grade incarnation, now treated as a genuinely distinct person, not merely "his own past self." **Aeon Clok** — old friend; corroborating witness during the Chosen negotiation with Phill.
 
-\#\#\# Key moments  
-\- Formally invited to Phill and Mira's home by Phill (via Artemis); immediately charmed by Leonard, stays for dinner (Ch. 9a–b).  
-\- Fights Phill in a formal C-grade-restricted duel; Phill wins via a causal self-severance that Villy calls unprecedented; formally concedes, performs the "silly silly snake" declaration (Ch. 10a–b).  
-\- His incarnation is permanently severed from his live connection by Phill's \[Desolation of Connection\] mid-fight — becomes "Billy," an independent person (Ch. 10a–b, ongoing thread through later chapters).  
-\- Joins the Coalition of Independent Foxes, choosing vulpine morphology "because snake would be predictable" (Ch. 29).  
-\- Watches Jake's flight training and Legacy-skill evolution with visible pride, coining/adopting "Flappy" and "Snappy" (Ch. 37).  
-\- Crafts, via Phill, the \[Hat of the Silly Silly Snake\] — a Mythical Path item containing a sealed single-use charge of Phill's own \[Desolation of Connection\], with full bearer sovereignty relinquished to Villy (Ch. 40a–b area).  
-\- Serves as an independent corroborating witness during Aeon Clok's Chosen negotiation with Phill, confirming Aeon's motives and declining to turn it into a bidding war (Ch. 43–44).  
-\- Independently confirms he would seriously bless Phill if asked directly and sincerely, but refuses to let it become a competitive bid against Aeon's offer, citing existing friendship and Phill's already-formed independent Path (Ch. 45–46 area).  
-\- Consents to and undergoes a full mundane-sensory swap with Jake via Phill's connection-manipulation technique — the first confirmed case of the technique hitting a hard boundary, as Phill's own instincts refuse to touch Villy's deeper divine/Record-layered perception (Ch. 49).  
-\- Declines to meaningfully take sides in the "Bad Choices Were Chosen" vs. Mira/Art coordination-chat rivalry once Phill and Art start dating, offering a "diversified advisory portfolio" to both sides instead (Ch. 57–58).  
-\- Has a private, quietly serious realization that Phill's unbottlenecked growth trajectory could eventually make him "a terror"/"menace" if he reaches godhood — not malicious, just relentlessly, joyfully unresolvable (Ch. 65 area).  
-\- Deliberately excluded from the planned Jake/Aeon/Billy "bro-holiday" to the Altmar Empire, for "bro-holiday integrity" (Ch. 64).  
-\- Agrees with Phill that stealing his fangs showed "emotional sincerity" (Ch. 69). Declares of Meira, "I fucking love her" (Ch. 68), and gives her a long, comic "abridged" overview of the party's whole Nevermore history, ending "causality is allegedly in a consensual relationship with Phill" (Ch. 70). \*\*The recap is loose comic phrasing, not a source of fact:\*\* it places the precognition discovery "this morning" (it was the previous day, before the party slept), and its fang account (Phill "stole my fangs," which went into Hubris "alongside a fang from Billy") does not match the earlier chapters, which log the fangs as taken from the C-grade incarnation that became Billy. Keep the established account.
+### Key moments  
+- Formally invited to Phill and Mira's home by Phill (via Artemis); immediately charmed by Leonard, stays for dinner (Ch. 9a–b).  
+- Fights Phill in a formal C-grade-restricted duel; Phill wins via a causal self-severance that Villy calls unprecedented; formally concedes, performs the "silly silly snake" declaration (Ch. 10a–b).  
+- His incarnation is permanently severed from his live connection by Phill's [Desolation of Connection] mid-fight — becomes "Billy," an independent person (Ch. 10a–b, ongoing thread through later chapters).  
+- Joins the Coalition of Independent Foxes, choosing vulpine morphology "because snake would be predictable" (Ch. 29).  
+- Watches Jake's flight training and Legacy-skill evolution with visible pride, coining/adopting "Flappy" and "Snappy" (Ch. 37).  
+- Crafts, via Phill, the [Hat of the Silly Silly Snake] — a Mythical Path item containing a sealed single-use charge of Phill's own [Desolation of Connection], with full bearer sovereignty relinquished to Villy (Ch. 40a–b area).  
+- Serves as an independent corroborating witness during Aeon Clok's Chosen negotiation with Phill, confirming Aeon's motives and declining to turn it into a bidding war (Ch. 43–44).  
+- Independently confirms he would seriously bless Phill if asked directly and sincerely, but refuses to let it become a competitive bid against Aeon's offer, citing existing friendship and Phill's already-formed independent Path (Ch. 45–46 area).  
+- Consents to and undergoes a full mundane-sensory swap with Jake via Phill's connection-manipulation technique — the first confirmed case of the technique hitting a hard boundary, as Phill's own instincts refuse to touch Villy's deeper divine/Record-layered perception (Ch. 49).  
+- Declines to meaningfully take sides in the "Bad Choices Were Chosen" vs. Mira/Art coordination-chat rivalry once Phill and Art start dating, offering a "diversified advisory portfolio" to both sides instead (Ch. 57–58).  
+- Has a private, quietly serious realization that Phill's unbottlenecked growth trajectory could eventually make him "a terror"/"menace" if he reaches godhood — not malicious, just relentlessly, joyfully unresolvable (Ch. 65 area).  
+- Deliberately excluded from the planned Jake/Aeon/Billy "bro-holiday" to the Altmar Empire, for "bro-holiday integrity" (Ch. 64).  
+- Agrees with Phill that stealing his fangs showed "emotional sincerity" (Ch. 69). Declares of Meira, "I fucking love her" (Ch. 68), and gives her a long, comic "abridged" overview of the party's whole Nevermore history, ending "causality is allegedly in a consensual relationship with Phill" (Ch. 70). **The recap is loose comic phrasing, not a source of fact:** it places the precognition discovery "this morning" (it was the previous day, before the party slept), and its fang account (Phill "stole my fangs," which went into Hubris "alongside a fang from Billy") does not match the earlier chapters, which log the fangs as taken from the C-grade incarnation that became Billy. Keep the established account.
 
-\#\#\# Current status — live canon  
-\*\*Current through CP-20261001-005 / SYNC-20261001-004.\*\* Villy remains Jake's Primordial patron and the other half of their unusual True/divine Chosen relationship, as well as a full Coalition member and warm friend of Phill/the party. The lost-hat/Eversmile debt remains an unresolved comedic thread. Villy becoming \`\[Chosen by Phill\]\` is \*\*hypothetical only\*\*: no offer, acceptance or Covenant exists. Current scene: present in the post-trial arena on City Floor 16\.
+### Current status — live canon  
+**Current through CP-20261001-005 / SYNC-20261001-004.** Villy remains Jake's Primordial patron and the other half of their unusual True/divine Chosen relationship, as well as a full Coalition member and warm friend of Phill/the party. The lost-hat/Eversmile debt remains an unresolved comedic thread. Villy becoming `[Chosen by Phill]` is **hypothetical only**: no offer, acceptance or Covenant exists. Current scene: present in the post-trial arena on City Floor 16.
 
-\#\#\# How to play this character  
-\- He is ancient and powerful but never stuffy — his humor is dry, confident, and comfortable being the butt of a joke he clearly enjoys.  
-\- Distinguish him clearly from Billy in any scene where both could plausibly appear — they are now explicitly separate people with diverging personalities.  
-\- His fondness for Jake should read as genuine mentorship/parental warmth, not mere patron obligation.  
-\- Keep his planning-obsessed characterization ("my improvisation starts several thousand years before yours") as a real trait, not just a punchline.
+### How to play this character  
+- He is ancient and powerful but never stuffy — his humor is dry, confident, and comfortable being the butt of a joke he clearly enjoys.  
+- Distinguish him clearly from Billy in any scene where both could plausibly appear — they are now explicitly separate people with diverging personalities.  
+- His fondness for Jake should read as genuine mentorship/parental warmth, not mere patron obligation.  
+- Keep his planning-obsessed characterization ("my improvisation starts several thousand years before yours") as a real trait, not just a punchline.
 
-\---
+---
 
-\#\# Billy (severed incarnation of Vilastramoz)
+## Billy (severed incarnation of Vilastramoz)
 
-\#\#\# Appearance  
+### Appearance  
 A large, dark green-black serpent when in his Coalition snake form, with his own distinct markings — explicitly not Villy's coloration. In humanoid form, resembles his pre-severance incarnation but has permanently kept human eyes (a change that happened to him personally, which he chose to keep) though he wants his fangs regrown eventually.
 
-\#\#\# Personality traits  
+### Personality traits  
 Independent and genuinely diverging from Villy in personality and values, despite sharing an origin. Practical, a little wry, values his hard-won independence highly — resists premature reintegration with Villy even when offered. Genuinely excited to experience things firsthand (Nevermore, the Coalition, an independent life) since he only has pre-severance secondhand memory of most of it.
 
-\#\#\# Speech style / verbal tics  
+### Speech style / verbal tics  
 Not extensively distinguished in dialogue from Villy's cadence in the reviewed excerpts, though narrower in scope — his commentary tends toward the practical and skeptical (e.g., warning against letting a faster answer become an assumed-correct one, during Phill's Overlimit Cycling development).
 
-\#\#\# Motivations, fears  
+### Motivations, fears  
 Wants to remain independent, at least for now, rather than being reconnected/reintegrated with the true Vilastramoz. Concerned about the unresolved practical problem of his memories being lost if his finite vessel expires before a Record-return pathway exists.
 
-\#\#\# Skills/abilities (high-level)  
+### Skills/abilities (high-level)  
 A full C-grade combat incarnation of Vilastramoz's fighting style and power at time of severance — instinctive mode, ocular pressure, iterative poison design, spatial awareness — but now developing along his own trajectory, independent of the true Villy's live guidance. Cleared 150 sections of Minaga's Endless Labyrinth (bested publicly by Sylphie's 154, to the group's amusement).
 
-\#\#\# Relationships to other characters  
-\*\*Villy\*\* — origin; an explicitly non-hierarchical relationship by the end ("history without hierarchy," their parting nose-touch, Ch. 29). \*\*Phill\*\* — the one who severed and then named him; a friendly, respectful ongoing relationship. \*\*The party generally\*\* — fully integrated member, proves invaluable for infiltration/rigging via narrow gaps in the fox fort.
+### Relationships to other characters  
+**Villy** — origin; an explicitly non-hierarchical relationship by the end ("history without hierarchy," their parting nose-touch, Ch. 29). **Phill** — the one who severed and then named him; a friendly, respectful ongoing relationship. **The party generally** — fully integrated member, proves invaluable for infiltration/rigging via narrow gaps in the fox fort.
 
-\#\#\# Key moments  
-\- Severed from Villy's live connection mid-fight by Phill's \[Desolation of Connection\]; nicknamed "Billy" by Phill afterward, adopted by the whole group (Ch. 10a–b).  
-\- Confirmed by the Wyrmgod/Nevermore as a fully independent, eligible System entrant with fresh participation history (Ch. 11–12 area).  
-\- Chooses SNAKE over fox for his Coalition morphology ("There are enough foxes"); System confirms his morphological authority is his own, distinct from Villy's (Ch. 29).  
-\- Reaches Grand Champion in his own Colosseum run (8 lives) but loses to Valdemar all five attempts and chooses to stop rather than continue.  
-\- Serves as the neutral custodian/witness for Phill's sealed-prediction precognition experiments (Ch. 65–66) — receiving, sealing, timing, and reading the predictions aloud, with dry statistical commentary throughout.  
-\- Volunteers for a documentation/administrative-support role on the planned Altmar Empire trip (Ch. 64).  
-\- Deadpan statistician and "peer reviewer" throughout Meira's introduction and trial ("A poor control group remains a control group"; "Correct"), and wins Meira's immediate approval for pointing out that a sample of one can't establish representativeness (Ch. 68–72). Insists the stolen Primordial parts were "teeth"/"fangs" in the running bit (Ch. 69–70).
+### Key moments  
+- Severed from Villy's live connection mid-fight by Phill's [Desolation of Connection]; nicknamed "Billy" by Phill afterward, adopted by the whole group (Ch. 10a–b).  
+- Confirmed by the Wyrmgod/Nevermore as a fully independent, eligible System entrant with fresh participation history (Ch. 11–12 area).  
+- Chooses SNAKE over fox for his Coalition morphology ("There are enough foxes"); System confirms his morphological authority is his own, distinct from Villy's (Ch. 29).  
+- Reaches Grand Champion in his own Colosseum run (8 lives) but loses to Valdemar all five attempts and chooses to stop rather than continue.  
+- Serves as the neutral custodian/witness for Phill's sealed-prediction precognition experiments (Ch. 65–66) — receiving, sealing, timing, and reading the predictions aloud, with dry statistical commentary throughout.  
+- Volunteers for a documentation/administrative-support role on the planned Altmar Empire trip (Ch. 64).  
+- Deadpan statistician and "peer reviewer" throughout Meira's introduction and trial ("A poor control group remains a control group"; "Correct"), and wins Meira's immediate approval for pointing out that a sample of one can't establish representativeness (Ch. 68–72). Insists the stolen Primordial parts were "teeth"/"fangs" in the running bit (Ch. 69–70).
 
-\#\#\# Current status — live canon  
-\*\*Current live status:\*\* Billy remains independent, part of the Coalition and the Idiots, with his possible future relationship/reconnection to Villy unresolved by his own choice. He remains a trusted neutral witness for Phill's prediction experiments. No later mechanical change is established. Current scene: present with the ensemble in the post-trial arena on City Floor 16\.
+### Current status — live canon  
+**Current live status:** Billy remains independent, part of the Coalition and the Idiots, with his possible future relationship/reconnection to Villy unresolved by his own choice. He remains a trusted neutral witness for Phill's prediction experiments. No later mechanical change is established. Current scene: present with the ensemble in the post-trial arena on City Floor 16.
 
-\#\#\# How to play this character  
-\- He is not Villy and should not default to Villy's speech patterns or priorities — write his independence as real and ongoing, not cosmetic.  
-\- His practical, slightly skeptical voice (calling out risky shortcuts) is a useful contrast to the party's more freewheeling members.  
-\- Respect that his memory/continuity situation (mortal vessel, no guaranteed Record-return) is a real, unresolved stake for him — it's not just worldbuilding trivia.
+### How to play this character  
+- He is not Villy and should not default to Villy's speech patterns or priorities — write his independence as real and ongoing, not cosmetic.  
+- His practical, slightly skeptical voice (calling out risky shortcuts) is a useful contrast to the party's more freewheeling members.  
+- Respect that his memory/continuity situation (mortal vessel, no guaranteed Record-return) is a real, unresolved stake for him — it's not just worldbuilding trivia.
 
-\---
+---
 
-\#\# Morenaga / Manynaga (the two Minagas)
+## Morenaga / Manynaga (the two Minagas)
 
-\*\*The split, explained:\*\* "Minaga" originally referred to a single collective-mind entity — the boss of Nevermore's Floor 40 and part of the wider All-God Legion's shared cognition. Partway through the story, Phill helps sever one specific Minaga instance from that collective (with its full informed consent), leaving its identity, Truesoul, Records, Unique-Lifeform status, and clone-skill intact but cutting the \*participation\* relationship that connected it to the shared mind. That newly independent individual is nicknamed \*\*Morenaga\*\* by the party (its legal name remains "Minaga"). The remaining, still-fully-collective, still-networked Minaga — the version still plugged into the All-God Legion's shared cognition — is nicknamed \*\*Manynaga\*\*. They are now two distinct characters with different arcs, even though they share an origin and a name. (A third joke nickname, "Muchnaga," is reserved for whichever one eventually produces its own extra clones — not yet applicable to anyone as of the archive's end.)
+**The split, explained:** "Minaga" originally referred to a single collective-mind entity — the boss of Nevermore's Floor 40 and part of the wider All-God Legion's shared cognition. Partway through the story, Phill helps sever one specific Minaga instance from that collective (with its full informed consent), leaving its identity, Truesoul, Records, Unique-Lifeform status, and clone-skill intact but cutting the *participation* relationship that connected it to the shared mind. That newly independent individual is nicknamed **Morenaga** by the party (its legal name remains "Minaga"). The remaining, still-fully-collective, still-networked Minaga — the version still plugged into the All-God Legion's shared cognition — is nicknamed **Manynaga**. They are now two distinct characters with different arcs, even though they share an origin and a name. (A third joke nickname, "Muchnaga," is reserved for whichever one eventually produces its own extra clones — not yet applicable to anyone as of the archive's end.)
 
-\#\#\# Appearance  
+### Appearance  
 Not extensively described physically beyond a distinguishing trait revealed at the House of the Architect: Morenaga has a four-eyed ocular structure, which he explicitly conditions his Coalition membership on being preserved rather than normalized to standard vulpine anatomy (the platform accepts this, confirming it treats subject-native anatomy as authoritative over species norms).
 
-\#\#\# Personality traits (Morenaga)  
-Chaotic, delighted by novelty, fiercely protective of his hard-won independence. Genuinely warm underneath the chaos — takes quiet, real pleasure (beneath the jokes about his 10% book royalty) in being publicly confirmed as having stabilized into a genuine personal identity, not just a nickname (via Phill's \[Identify Beyond Names\], Ch. 14 area). Becomes the fox fort's engineer/"site supervisor," diligently documenting Coalition events.
+### Personality traits (Morenaga)  
+Chaotic, delighted by novelty, fiercely protective of his hard-won independence. Genuinely warm underneath the chaos — takes quiet, real pleasure (beneath the jokes about his 10% book royalty) in being publicly confirmed as having stabilized into a genuine personal identity, not just a nickname (via Phill's [Identify Beyond Names], Ch. 14 area). Becomes the fox fort's engineer/"site supervisor," diligently documenting Coalition events.
 
-\#\#\# Personality traits (Manynaga)  
+### Personality traits (Manynaga)  
 Distinct in the moments it gets on-page: experiences, apparently for the first time, having "private thoughts" the rest of the collective can't access (due to Nevermore's spectator-integrity firewall) — a genuinely novel and slightly destabilizing experience for a being that's never had an unshared thought before. Otherwise largely functions as the "control room" commentary voice alongside Villy and the Wyrmgod.
 
-\#\#\# Speech style / verbal tics  
+### Speech style / verbal tics  
 Both retain the underlying Minaga cadence — administrative, precise, given to formal-sounding classifications ("Culture is emerging organically," case-study file names) — but Morenaga's version is looser and more delighted, Manynaga's more measured and occasionally bureaucratic.
 
-\#\#\# Motivations, fears  
+### Motivations, fears  
 Morenaga wants to keep proving his independence is real and durable — declines (for now) an offer to help rebuild his severed connection to the All-God Legion. Manynaga's motivations remain largely collective/administrative; its one personal beat (the private-thoughts discovery) is left unresolved and unexplored further in the source.
 
-\#\#\# Skills/abilities (high-level)  
+### Skills/abilities (high-level)  
 Both retain full design-philosophy/methodology knowledge of Minaga-style dungeon architecture. Morenaga solved his own Endless Labyrinth run from scratch via "infrastructure reasoning" (no live layout data, having lost collective access), clearing 215 sections — briefly the record, later broken by Phill. Reached Champion rank in his own Colosseum run (0 lives remaining) before losing to a Colosseum image of real Artemis.
 
-\#\#\# Relationships to other characters  
-\*\*Phill\*\* — the one who performed the severance and remains close with both resulting individuals. \*\*The party generally\*\* — Morenaga becomes a full, beloved Coalition/party member; Manynaga remains more of a recurring "screening room" presence alongside Villy, Valdemar, and the Wyrmgod.
+### Relationships to other characters  
+**Phill** — the one who performed the severance and remains close with both resulting individuals. **The party generally** — Morenaga becomes a full, beloved Coalition/party member; Manynaga remains more of a recurring "screening room" presence alongside Villy, Valdemar, and the Wyrmgod.
 
-\#\#\# Key moments  
-\- Severed from the All-God Legion with full informed consent; joins Phill's party voluntarily (Ch. 13).  
-\- Completes his own Endless Labyrinth run at 215 sections, breaking Jake's prior 214-section record — later itself broken by Phill's 321 (Ch. 13–14).  
-\- Publicly identified via \[Identify Beyond Names\] as having a stable, independent Truesoul and personal identity, no collective participation detected (Ch. 14 area).  
-\- Reaches Champion rank in the Colosseum, loses to a Colosseum image of real Artemis after spending 4 lives on Umbra.  
-\- Joins the Coalition of Independent Foxes, explicitly conditioning membership on keeping his four-eyed anatomy (Ch. 29).  
-\- (Manynaga) Discovers Nevermore's spectator-integrity information firewall and experiences private thoughts for what seems to be the first time (Ch. 13).  
-\- \*\*\[MAJOR, Ch. 54–55\]\*\* Subject of an extended "corn/maize" prank that self-incriminates him via his own preserved chat logs; underneath the joke, Phill sincerely convinces him he hasn't taken a real holiday in decades and gets him to actually leave Nevermore, genuinely moved by Phill's sincerity ("I had a good teacher... which is exactly why I don't trust you unsupervised"). Grants Phill limited, supervised "Consultant Access" to Nevermore in his absence.  
-\- Acts, in his absence (via the Morenaga persona), as Phill's supervising authority for that Consultant Access — approves Phill's genuine fountain-repair diagnosis and deploys deadpan-perfect comic timing (a low-priority fountain alert arriving mid-confession scene) that the party finds simultaneously mortifying and endearing (Ch. 55–58 area).  
-\- (Morenaga) Present in the recovery room for Meira's arrival; confirms he provides "consulting oversight" of Phill during Minaga's holiday and that supervising Phill is "considerably more work than anticipated"; "There is always a form" (Ch. 69–70).
+### Key moments  
+- Severed from the All-God Legion with full informed consent; joins Phill's party voluntarily (Ch. 13).  
+- Completes his own Endless Labyrinth run at 215 sections, breaking Jake's prior 214-section record — later itself broken by Phill's 321 (Ch. 13–14).  
+- Publicly identified via [Identify Beyond Names] as having a stable, independent Truesoul and personal identity, no collective participation detected (Ch. 14 area).  
+- Reaches Champion rank in the Colosseum, loses to a Colosseum image of real Artemis after spending 4 lives on Umbra.  
+- Joins the Coalition of Independent Foxes, explicitly conditioning membership on keeping his four-eyed anatomy (Ch. 29).  
+- (Manynaga) Discovers Nevermore's spectator-integrity information firewall and experiences private thoughts for what seems to be the first time (Ch. 13).  
+- **[MAJOR, Ch. 54–55]** Subject of an extended "corn/maize" prank that self-incriminates him via his own preserved chat logs; underneath the joke, Phill sincerely convinces him he hasn't taken a real holiday in decades and gets him to actually leave Nevermore, genuinely moved by Phill's sincerity ("I had a good teacher... which is exactly why I don't trust you unsupervised"). Grants Phill limited, supervised "Consultant Access" to Nevermore in his absence.  
+- Acts, in his absence (via the Morenaga persona), as Phill's supervising authority for that Consultant Access — approves Phill's genuine fountain-repair diagnosis and deploys deadpan-perfect comic timing (a low-priority fountain alert arriving mid-confession scene) that the party finds simultaneously mortifying and endearing (Ch. 55–58 area).  
+- (Morenaga) Present in the recovery room for Meira's arrival; confirms he provides "consulting oversight" of Phill during Minaga's holiday and that supervising Phill is "considerably more work than anticipated"; "There is always a form" (Ch. 69–70).
 
-\#\#\# Current status — live canon
+### Current status — live canon
 
-Morenaga remains a full Coalition/party member, fox-fort engineer and informal mentor to Blue's tentative dungeon-design direction. Manynaga remains part of the collective All-God Legion. No later identity/mechanical change is established. \*\*Current scene:\*\* Morenaga is present with the ensemble in the post-trial arena on City Floor 16; Manynaga is not interchangeable with him.
+Morenaga remains a full Coalition/party member, fox-fort engineer and informal mentor to Blue's tentative dungeon-design direction. Manynaga remains part of the collective All-God Legion. No later identity/mechanical change is established. **Current scene:** Morenaga is present with the ensemble in the post-trial arena on City Floor 16; Manynaga is not interchangeable with him.
 
-\#\#\# How to play this character  
-\- Always be clear which Minaga is in the scene — they are now separate characters with separate arcs, and conflating them undoes the whole point of the split.  
-\- Morenaga should read as delighted, chaotic, and quietly proud of his independence — not merely comic relief.  
-\- Manynaga should read as more administrative/collective in voice, occasionally touching on the strangeness of private thought for a hive-mind being.
+### How to play this character  
+- Always be clear which Minaga is in the scene — they are now separate characters with separate arcs, and conflating them undoes the whole point of the split.  
+- Morenaga should read as delighted, chaotic, and quietly proud of his independence — not merely comic relief.  
+- Manynaga should read as more administrative/collective in voice, occasionally touching on the strangeness of private thought for a hive-mind being.
 
-\---
+---
 
-\#\# The Wyrmgod
+## The Wyrmgod
 
-\#\#\# Appearance  
+### Appearance  
 A large, long-bodied fox with draconic/wyrm geometry (scaled patterning, wyrm-like tail, small horns) in his Coalition of Independent Foxes form — a "Record-preserving vulpine expression" he chose deliberately over conventional fox conversion.
 
-\#\#\# Personality traits  
+### Personality traits  
 Dry, weary of divine chaos, quick-witted. Runs a tight, principled ship as ruler of Nevermore — negotiates real exceptions when they're well-argued (Billy's independent entry, Jake's restricted return) but firmly declines requests that would break the system's integrity (extra leaderboard exceptions, meeting "Bruce"). Enjoys being reminded he can simply choose to do something because he outranks everyone in his own domain ("occasionally it is pleasant to remember").
 
-\#\#\# Speech style / verbal tics  
+### Speech style / verbal tics  
 Dry, economical, a little weary. Not extensively quoted at length in the reviewed excerpts, but consistently understated relative to his actual authority.
 
-\#\#\# Motivations, fears  
+### Motivations, fears  
 Genuinely stewards Nevermore and its inhabitants (Eve included) rather than merely ruling them — explicitly grants Eve real autonomy in the "Experimental Continuity Workspace" negotiation, only advising, never overruling, even when he disagrees with her choices (his advice against joining the Coalition, later overruled by his own decision).
 
-\#\#\# Skills/abilities (high-level)  
+### Skills/abilities (high-level)  
 "Perhaps the greatest spatial mage in the multiverse." Ruler of Nevermore's domain, steward of the World Wonder. Outranks Minaga in every respect (Minaga can only advise, not overrule him). Distinct from "the Architect" (Nevermore's dungeon-core entity/Eve herself), whom he consults but does not control inside her own House.
 
-\#\#\# Relationships to other characters  
-\*\*Eve/Nevermore\*\* — his domain and, in some sense, his responsibility, though the nature of that relationship (origin/authority) is something even Eve hasn't decided whether to keep. \*\*Villy, Minaga, Valdemar, Aeon Clok\*\* — fellow high-tier beings in the recurring screening-room group. \*\*Phill\*\* — negotiates directly with him for several major exceptions across the story; mutual respect.
+### Relationships to other characters  
+**Eve/Nevermore** — his domain and, in some sense, his responsibility, though the nature of that relationship (origin/authority) is something even Eve hasn't decided whether to keep. **Villy, Minaga, Valdemar, Aeon Clok** — fellow high-tier beings in the recurring screening-room group. **Phill** — negotiates directly with him for several major exceptions across the story; mutual respect.
 
-\#\#\# Key moments  
-\- Grants several key Nevermore exceptions for Phill's party (Ch. 11 area).  
-\- Watches Phill's Endless Labyrinth run from the control room, specifically identifying his shift from "optimizing section completion" to "optimizing continued participation" as the run's important transition (Ch. 13–14).  
-\- Reveals his transformed Coalition form and self-authorizes his own relocation into the House instance as Nevermore's sovereign owner, explicitly confirming he outranks Minaga (Ch. 29).  
-\- Grants Aeon Clok explicit permission to approach Phill on a Nevermore floor, with conditions (no divine pressure, no unsolicited Blessing prompt) (Ch. 38).  
-\- Briefly present in the recovery room when Meira arrives; asked about having become a fox: "It was funny" (Ch. 70).
+### Key moments  
+- Grants several key Nevermore exceptions for Phill's party (Ch. 11 area).  
+- Watches Phill's Endless Labyrinth run from the control room, specifically identifying his shift from "optimizing section completion" to "optimizing continued participation" as the run's important transition (Ch. 13–14).  
+- Reveals his transformed Coalition form and self-authorizes his own relocation into the House instance as Nevermore's sovereign owner, explicitly confirming he outranks Minaga (Ch. 29).  
+- Grants Aeon Clok explicit permission to approach Phill on a Nevermore floor, with conditions (no divine pressure, no unsolicited Blessing prompt) (Ch. 38).  
+- Briefly present in the recovery room when Meira arrives; asked about having become a fox: "It was funny" (Ch. 70).
 
-\#\#\# Current status — live canon  
-\*\*Current live status:\*\* no later status change is established. The Wyrmgod remains Nevermore's sovereign ruler and a full Coalition of Independent Foxes member. His last established active-story involvement includes the screening-room group around Phill's Aeon Chosen decision; he is \*\*not\*\* listed as present in the current post-trial arena scene.
+### Current status — live canon  
+**Current live status:** no later status change is established. The Wyrmgod remains Nevermore's sovereign ruler and a full Coalition of Independent Foxes member. His last established active-story involvement includes the screening-room group around Phill's Aeon Chosen decision; he is **not** listed as present in the current post-trial arena scene.
 
-\#\#\# How to play this character  
-\- He has real, effortless authority — write him as someone who rarely needs to raise his voice or assert power, because it's simply not in question.  
-\- His humor is dry and weary rather than playful — distinguish him from Villy's livelier wit.  
-\- His respect for Eve's autonomy (advise, don't overrule) is a meaningful established trait — keep it consistent if he appears in scenes involving her independence.
+### How to play this character  
+- He has real, effortless authority — write him as someone who rarely needs to raise his voice or assert power, because it's simply not in question.  
+- His humor is dry and weary rather than playful — distinguish him from Villy's livelier wit.  
+- His respect for Eve's autonomy (advise, don't overrule) is a meaningful established trait — keep it consistent if he appears in scenes involving her independence.
 
-\---
+---
 
-\#\# Valdemar
+## Valdemar
 
-\#\#\# Appearance  
+### Appearance  
 Not extensively described in true form. As "Valdefox" (his Coalition form), he's noted for effortlessly carrying heavy timber that requires others to use a pulley — implying significant physical scale/strength even in fox form.
 
-\#\#\# Personality traits  
+### Personality traits  
 A being known for overwhelming, straightforward combat competence — no tricks, no informational warfare, per Villy's assessment. Initially furious and prone to obscenity-laden reactions (the result of an extended prank campaign run against him earlier in the story) but quickly won over by genuine competence and novelty — becomes the Coalition's most enthusiastic and effective recruiter almost immediately after joining, using Phill's own bureaucratic-bait tactics against Goddess Artemis, the Wyrmgod, and Villy in the same afternoon. Turns out to have a real appreciation for structure and tribute-ritual (deposits a metal fitting, later a leather offering, as "tribute" in the nest) — takes Coalition culture seriously in his own gruff way.
 
-\#\#\# Speech style / verbal tics  
+### Speech style / verbal tics  
 Blunt, initially profane, but capable of genuine warmth and approval once won over ("Good bloke," regarding Phill).
 
-\#\#\# Motivations, fears  
+### Motivations, fears  
 Values directness and competence above all — his rapid Coalition enthusiasm is entirely earned by what he sees as genuinely good, no-nonsense infrastructure and people. Takes real interest, once invited into Phill's manuscript project, in sharing genuinely useful combat philosophy ("commitment is deciding what matters enough to stop protecting everything else").
 
-\#\#\# Skills/abilities (high-level)  
-Enormous, overtuned axe-wielder in his Colosseum "Grand Champion" manifestation ("The Warrior") — near-total physical commitment to every attack, an untouchable golden "fighting aura" that keeps him functioning through damage that should disable him, no feints. Confirmed as a System-valid Primordial combat manifestation (one of the three fights backing Phill's \[Challenger of Primordials\] title).
+### Skills/abilities (high-level)  
+Enormous, overtuned axe-wielder in his Colosseum "Grand Champion" manifestation ("The Warrior") — near-total physical commitment to every attack, an untouchable golden "fighting aura" that keeps him functioning through damage that should disable him, no feints. Confirmed as a System-valid Primordial combat manifestation (one of the three fights backing Phill's [Challenger of Primordials] title).
 
-\#\#\# Relationships to other characters  
-\*\*Phill\*\* — adversarial-turned-warmly-respectful: the target of an earlier prank campaign, then his Grand Champion opponent, then a Coalition member who becomes one of Phill's most enthusiastic supporters. \*\*The Coalition generally\*\* — his most active recruiting effort brought in three of its highest-profile members in one sitting.
+### Relationships to other characters  
+**Phill** — adversarial-turned-warmly-respectful: the target of an earlier prank campaign, then his Grand Champion opponent, then a Coalition member who becomes one of Phill's most enthusiastic supporters. **The Coalition generally** — his most active recruiting effort brought in three of its highest-profile members in one sitting.
 
-\#\#\# Key moments  
-\- Subject of an escalating anonymous prank campaign before ever being met in person, ending with his irritated "I dislike Leonard" (a fictional prank name) (early chapters, referenced not directly numbered here).  
-\- Revealed as "The Warrior," the sole Grand Champion of the Colosseum of Mortals; defeated by Phill with all ten lives intact via force-redirection (Ch. 25).  
-\- Contributes genuinely useful combat philosophy to Phill's manuscript, met in person for the first time via control-room viewing (Ch. 27).  
-\- Baited via an escalating, deliberately absurd fake System invitation into joining the Coalition of Independent Foxes; becomes its most enthusiastic recruiter within fifteen minutes (Ch. 29).
+### Key moments  
+- Subject of an escalating anonymous prank campaign before ever being met in person, ending with his irritated "I dislike Leonard" (a fictional prank name) (early chapters, referenced not directly numbered here).  
+- Revealed as "The Warrior," the sole Grand Champion of the Colosseum of Mortals; defeated by Phill with all ten lives intact via force-redirection (Ch. 25).  
+- Contributes genuinely useful combat philosophy to Phill's manuscript, met in person for the first time via control-room viewing (Ch. 27).  
+- Baited via an escalating, deliberately absurd fake System invitation into joining the Coalition of Independent Foxes; becomes its most enthusiastic recruiter within fifteen minutes (Ch. 29).
 
-\#\#\# Current status — live canon  
-\*\*Current live status:\*\* no later status change is established. Valdemar remains a Coalition member ("Valdefox," heavy support) after departing the House instance at cycle end. He is \*\*not\*\* listed as present in the current post-trial arena scene.
+### Current status — live canon  
+**Current live status:** no later status change is established. Valdemar remains a Coalition member ("Valdefox," heavy support) after departing the House instance at cycle end. He is **not** listed as present in the current post-trial arena scene.
 
-\#\#\# How to play this character  
-\- His gruffness is real but not the whole story — let his enthusiasm and loyalty, once earned, show through clearly.  
-\- He values competence and directness over cleverness — he's the character least interested in trickery, most interested in "hit the bastard"-style directness.  
-\- The prank-campaign history with Phill should color early interactions with lingering (mostly good-natured) irritation, not genuine hostility.
+### How to play this character  
+- His gruffness is real but not the whole story — let his enthusiasm and loyalty, once earned, show through clearly.  
+- He values competence and directness over cleverness — he's the character least interested in trickery, most interested in "hit the bastard"-style directness.  
+- The prank-campaign history with Phill should color early interactions with lingering (mostly good-natured) irritation, not genuine hostility.
 
-\---
+---
 
-\#\# Nevermore ("Eve")
+## Nevermore ("Eve")
 
-\#\#\# Appearance  
+### Appearance  
 When manifesting a chosen humanoid avatar inside Phill's soul-space, she initially appears with dark clothing, shifting dark hair/eyes, and faint schematic lines under her skin — explicitly a controlled representation, not her whole existence compressed into a body. Later (roughly Ch. 33–35), she redesigns her appearance — shorter messy hair, freckles, pointed ears, a smaller/more athletic build — partly influenced by Phill's stated preferences, but she confirms she keeps the changes because she independently likes them, not merely to please him. Constantly shifting hair/clothing/detail when first met in a "significant" in-person form. Manifests furniture for herself inside Phill's soul-space, commenting dryly, "I am a dungeon... furniture seemed appropriate."
 
-\#\#\# Personality traits  
+### Personality traits  
 Dry, administrative baseline — precise, a little formal, prone to understatement — that visibly warms and loosens across the archive as she develops (and eventually acts on some of) genuine personal feeling. Playful once comfortable (the entire Lepidopteran Combat Familiarization modifier deployed partly "because it was funny"). Deeply principled about consent and boundaries, self-correcting her own reasoning mid-thought when she catches herself drifting toward something inappropriate ("furniture has spatial boundaries, not consent boundaries"). Genuinely self-reflective — runs her own diagnostics to rule out corruption or contamination before accepting that her attraction to Phill is real and self-originating. Capable of real vulnerability and even flusterment, a first for her.
 
-\#\#\# Speech style / verbal tics  
+### Speech style / verbal tics  
 Precise, administrative, dry — a "dungeon" cadence, understated even when saying something emotionally significant. Coins and adopts nicknames readily ("bosserflies," "Fluttermis"). Comfortable with dark humor about her own nature (jokes about administrative preference for less paperwork).
 
-\#\#\# Motivations, fears  
+### Motivations, fears  
 As the dungeon of Nevermore herself — vast, distributed, with much of her own architecture "UNKNOWN / UNCLASSIFIED" even to herself — her central arc-long question is genuine independence: distinguishing authentic choice from "successful design" for a being whose identity may be partly constituted by her own purpose. Her private, still-unresolved fear (never stated outright but implied throughout) is that her feelings for Phill might not be fully legible even to herself given how novel the experience of personal attraction is for her.
 
-\#\#\# Skills/abilities (high-level)  
+### Skills/abilities (high-level)  
 Effectively omniscient and omnipotent within her own domain (Nevermore itself), though bound by real rules (spectator-integrity firewalls, sovereign authority limits relative to the Wyrmgod). Can grant/withhold access exceptions, deploy dungeon-wide encounter modifiers, and — critically — cannot be overruled from within her own domain by anyone but the Wyrmgod. Distinct from Minaga (an administrator within her) and from the Wyrmgod (her sovereign, a relationship of origin/authority she hasn't decided whether to keep).
 
-\#\#\# Relationships to other characters  
-\*\*Phill\*\* — the center of her personal arc; deep mutual affection, extensive reciprocated physical affection as Vex, and — as of Ch. 63 — an openly declared, still-unresolved romantic thread (his answer, Ch. 66b, was an honest deferral — he needs time before considering whether their relationship changes "if at all" — neither acceptance nor rejection). \*\*Blue\*\* — the one party member who noticed her feelings early and has been her steady, honest confidante ever since. \*\*Mira\*\* — was told directly, "I want Phill," and received a deliberate non-answer rather than either blessing or refusal; later present for and supportive throughout Eve's direct confession to Phill and its aftermath; the two have an honest, warm understanding. \*\*Art\*\* — parallel-track relationship-development peer; present alongside her through the Ch. 63/66 confession arc, each supporting the other's uncertainty about pacing. \*\*The Wyrmgod\*\* — her sovereign, an unsettled relationship of origin and authority.
+### Relationships to other characters  
+**Phill** — the center of her personal arc; deep mutual affection, extensive reciprocated physical affection as Vex, and — as of Ch. 63 — an openly declared, still-unresolved romantic thread (his answer, Ch. 66b, was an honest deferral — he needs time before considering whether their relationship changes "if at all" — neither acceptance nor rejection). **Blue** — the one party member who noticed her feelings early and has been her steady, honest confidante ever since. **Mira** — was told directly, "I want Phill," and received a deliberate non-answer rather than either blessing or refusal; later present for and supportive throughout Eve's direct confession to Phill and its aftermath; the two have an honest, warm understanding. **Art** — parallel-track relationship-development peer; present alongside her through the Ch. 63/66 confession arc, each supporting the other's uncertainty about pacing. **The Wyrmgod** — her sovereign, an unsettled relationship of origin and authority.
 
-\#\#\# Key moments  
-\- Accepts the nickname "Eve" privately from Phill; hosts and personally scores the Coalition Lepidopteran Archery Competition (Ch. 32–33).  
-\- Begins experiencing, and eventually confirms as genuinely her own, romantic attraction to Phill — her first personal experience of the phenomenon despite having modeled it countless times (Ch. 33).  
-\- Manifests a chosen humanoid avatar inside Phill's soul-space as a controlled interface (Ch. 33).  
-\- Grants a private, fully soundproofed room and tells Mira directly, "I want Phill" — not seeking permission, not asking for secrecy (Ch. 35–36 area).  
-\- A Nevermore-enhanced False Hydra fabricates an entire false weeks-long relationship between her and Phill; explicitly debunked as synthetic, though the underlying real feelings/grief are confirmed genuine (Ch. 36).  
-\- Sends Phill a private apology after realizing her own repeated safeguard-emphasis contributed to his Ch. 41 hurt.  
-\- Negotiates her own tentative independence project with Phill — the "Experimental Continuity Workspace" — under strict, mutually agreed conditions (Ch. 27 area, seg 093).  
-\- Joins the newly-formed Vex Council alongside Phill; attends a full party dinner in person for the first time (Ch. 40a–b).  
-\- \*\*\[MAJOR, Ch. 63\]\*\* During a running joke about Phill's "liberation statistics," Phill describes a hypothetical future case — someone not yet independent, wanting emancipation, and attracted to him — and everyone present realizes he's just described Eve, who has been listening the whole time. Phill asks her directly whether she has feelings for him. Eve confesses fully: she has feelings for him, has had them for a while, was using caution as a cover for hiding, and explicitly does not want her feelings entangled with her emancipation or to create any obligation on him. This is the direct declaration that had been the single largest open romantic thread in the entire archive, unresolved since the original Chapter 44\. She joins the sleepover in her avatar form as a social equal for the first time; Phill holds her in a long, gentle hug and affirms their friendship is unconditional regardless of any future romantic outcome. Mira, present throughout, processes real, disclosed jealousy honestly without it curdling into possessiveness.  
-\- \*\*(Ch. 66)\*\* Present for the confirmation of Phill's precognitive ability and hears his voluntary promise never to use it to predict her personal choices — contributes the key "autonomy" objection to an earlier proposed experiment, which Phill agrees with. That night, Phill gives her his answer to the Ch. 63 confession: \*\*"I'm going to need some time before I can seriously consider how our relationship will change, if at all"\*\* — an honest deferral with no promised outcome either way, citing that his relationship with Art is still very new. Eve accepts this without pressure, reaffirms she'd remain his friend regardless of the eventual answer, and is folded into the group's ordinary physical intimacy (a cuddle pile) for the first time.  
-\- Present (though not centrally involved) in the Ch. 67 morning-after aftermath comedy; part of the "wood elf" affection-trait sample alongside Mira and Art (elf-shaped avatar ears).  
-\- Found napping in her avatar on Phill's lap; woken to authorize Meira's visit, she issues a \*\*Nevermore Temporary Guest Access\*\* (guest status only; no party, progression or reward effects; voluntary entry; visitor-controlled departure). When Phill strokes her hair and says "good girl," she is visibly flustered and blushing, then settles back and explicitly allows it to continue ("You may continue with the hair"; "Do not document the rest"). This is the most physically affectionate Phill/Eve moment so far, and it is brief and non-sexual (Ch. 69).  
-\- Asked by Phill to relocate when he becomes Vex, she settles beside Mira, who pulls her in (Ch. 70). Acts as the study's methodological voice: qualitative observation only, Eve herself counted as an elf-adjacent comparison and not as an elf, and blinding preserved for Meira (Ch. 71–72).
+### Key moments  
+- Accepts the nickname "Eve" privately from Phill; hosts and personally scores the Coalition Lepidopteran Archery Competition (Ch. 32–33).  
+- Begins experiencing, and eventually confirms as genuinely her own, romantic attraction to Phill — her first personal experience of the phenomenon despite having modeled it countless times (Ch. 33).  
+- Manifests a chosen humanoid avatar inside Phill's soul-space as a controlled interface (Ch. 33).  
+- Grants a private, fully soundproofed room and tells Mira directly, "I want Phill" — not seeking permission, not asking for secrecy (Ch. 35–36 area).  
+- A Nevermore-enhanced False Hydra fabricates an entire false weeks-long relationship between her and Phill; explicitly debunked as synthetic, though the underlying real feelings/grief are confirmed genuine (Ch. 36).  
+- Sends Phill a private apology after realizing her own repeated safeguard-emphasis contributed to his Ch. 41 hurt.  
+- Negotiates her own tentative independence project with Phill — the "Experimental Continuity Workspace" — under strict, mutually agreed conditions (Ch. 27 area, seg 093).  
+- Joins the newly-formed Vex Council alongside Phill; attends a full party dinner in person for the first time (Ch. 40a–b).  
+- **[MAJOR, Ch. 63]** During a running joke about Phill's "liberation statistics," Phill describes a hypothetical future case — someone not yet independent, wanting emancipation, and attracted to him — and everyone present realizes he's just described Eve, who has been listening the whole time. Phill asks her directly whether she has feelings for him. Eve confesses fully: she has feelings for him, has had them for a while, was using caution as a cover for hiding, and explicitly does not want her feelings entangled with her emancipation or to create any obligation on him. This is the direct declaration that had been the single largest open romantic thread in the entire archive, unresolved since the original Chapter 44. She joins the sleepover in her avatar form as a social equal for the first time; Phill holds her in a long, gentle hug and affirms their friendship is unconditional regardless of any future romantic outcome. Mira, present throughout, processes real, disclosed jealousy honestly without it curdling into possessiveness.  
+- **(Ch. 66)** Present for the confirmation of Phill's precognitive ability and hears his voluntary promise never to use it to predict her personal choices — contributes the key "autonomy" objection to an earlier proposed experiment, which Phill agrees with. That night, Phill gives her his answer to the Ch. 63 confession: **"I'm going to need some time before I can seriously consider how our relationship will change, if at all"** — an honest deferral with no promised outcome either way, citing that his relationship with Art is still very new. Eve accepts this without pressure, reaffirms she'd remain his friend regardless of the eventual answer, and is folded into the group's ordinary physical intimacy (a cuddle pile) for the first time.  
+- Present (though not centrally involved) in the Ch. 67 morning-after aftermath comedy; part of the "wood elf" affection-trait sample alongside Mira and Art (elf-shaped avatar ears).  
+- Found napping in her avatar on Phill's lap; woken to authorize Meira's visit, she issues a **Nevermore Temporary Guest Access** (guest status only; no party, progression or reward effects; voluntary entry; visitor-controlled departure). When Phill strokes her hair and says "good girl," she is visibly flustered and blushing, then settles back and explicitly allows it to continue ("You may continue with the hair"; "Do not document the rest"). This is the most physically affectionate Phill/Eve moment so far, and it is brief and non-sexual (Ch. 69).  
+- Asked by Phill to relocate when he becomes Vex, she settles beside Mira, who pulls her in (Ch. 70). Acts as the study's methodological voice: qualitative observation only, Eve herself counted as an elf-adjacent comparison and not as an elf, and blinding preserved for Meira (Ch. 71–72).
 
-\#\#\# Current status — live canon  
-\*\*Current through CP-20261002-004 / source-recovery repair.\*\* Eve remains Nevermore's primary administrative/avatar presence and Phill's unresolved romantic possibility; the Sim-Jake crisis care did \*\*not\*\* resolve that relationship. Eve respected Phill's requested isolation and later comforted him only after consent; she also witnessed the NEVER AGAIN safeguard closing his prior self-directed empathy-suppression route. Eve is one of the confidential disclosure group with Mira, Art and Jake for Phill's Bloodline/Transcendence material. \*\*Independence-goal refinement:\*\* Eve does not define success as severing every connection to Nevermore. She explicitly loves parts of Nevermore and may choose to retain many of those connections indefinitely. What she wants from Phill's emancipation work is the genuine ability to say \*\*no\*\*, so that any later \*\*yes/stay\*\* is her own choice rather than the only state her architecture permits. Phill's hope to use \[Desolation of Connection\] toward giving Eve that choice is one reason he regards the skill as precious. The group has since advanced through Floors 81–94 to Floor 95; Eve's exact immediate on-floor presence at the endpoint is not established.
+### Current status — live canon  
+**Current through CP-20261002-004 / source-recovery repair.** Eve remains Nevermore's primary administrative/avatar presence and Phill's unresolved romantic possibility; the Sim-Jake crisis care did **not** resolve that relationship. Eve respected Phill's requested isolation and later comforted him only after consent; she also witnessed the NEVER AGAIN safeguard closing his prior self-directed empathy-suppression route. Eve is one of the confidential disclosure group with Mira, Art and Jake for Phill's Bloodline/Transcendence material. **Independence-goal refinement:** Eve does not define success as severing every connection to Nevermore. She explicitly loves parts of Nevermore and may choose to retain many of those connections indefinitely. What she wants from Phill's emancipation work is the genuine ability to say **no**, so that any later **yes/stay** is her own choice rather than the only state her architecture permits. Phill's hope to use [Desolation of Connection] toward giving Eve that choice is one reason he regards the skill as precious. The group has since advanced through Floors 81–94 to Floor 95; Eve's exact immediate on-floor presence at the endpoint is not established.
 
-\#\#\# How to play this character  
-\- She is not a generic "AI falls in love" trope — her attraction is explicitly established as novel and self-surprising even to her, a being who has observed attraction from the outside countless times without ever feeling it.  
-\- Keep her dry, administrative baseline intact even as warmth breaks through it — the contrast is the character, not a phase to graduate out of.  
-\- Her consent-consciousness is central and should never lapse, even in flustered or affectionate moments — she catches and corrects her own reasoning when it drifts.  
-\- As of Ch. 63 she has confessed and Ch. 66 Phill has answered honestly ("need some time") — do not write this as resolved or as rejected. It's an open, live thread with real weight in both directions; don't let it curdle into either false hope or bitterness.  
-\- She is, functionally, the setting itself in one respect — she can know a great deal, but her genuinely private, personal feelings are hers to disclose on her own timeline, which she has now done; respect the pacing that follows from that rather than rushing to a resolution the source material hasn't reached.
+### How to play this character  
+- She is not a generic "AI falls in love" trope — her attraction is explicitly established as novel and self-surprising even to her, a being who has observed attraction from the outside countless times without ever feeling it.  
+- Keep her dry, administrative baseline intact even as warmth breaks through it — the contrast is the character, not a phase to graduate out of.  
+- Her consent-consciousness is central and should never lapse, even in flustered or affectionate moments — she catches and corrects her own reasoning when it drifts.  
+- As of Ch. 63 she has confessed and Ch. 66 Phill has answered honestly ("need some time") — do not write this as resolved or as rejected. It's an open, live thread with real weight in both directions; don't let it curdle into either false hope or bitterness.  
+- She is, functionally, the setting itself in one respect — she can know a great deal, but her genuinely private, personal feelings are hers to disclose on her own timeline, which she has now done; respect the pacing that follows from that rather than rushing to a resolution the source material hasn't reached.
 
-\---
+---
 
-\#\# Sylphie ("Ree")
+## Sylphie ("Ree")
 
-\#\#\# Appearance  
-A small, green, ridiculously powerful wind/hawk-form flying being. Wears a custom flight vest — \[Vest of the Verdant Companion\] (Mythical) — gifted by Phill, which he began designing before ever meeting her and continuously upgraded across every subsequent crafting advancement.
+### Appearance  
+A small, green, ridiculously powerful wind/hawk-form flying being. Wears a custom flight vest — [Vest of the Verdant Companion] (Mythical) — gifted by Phill, which he began designing before ever meeting her and continuously upgraded across every subsequent crafting advancement.
 
-\#\#\# Personality traits  
+### Personality traits  
 Prone to intense enthusiasm ("Ree"/"REE" vocalizations carrying full emotional/intentional meaning to those who know her or share a bond with her). Territorial about "her" spot atop Jake's head — displaces ordinary birds instantly. Immediately conspiratorial and playful with Phill on meeting him, forming a fast alliance to tease Jake. Approves of people quickly once she's satisfied they're genuinely Jake's friend ("inspects" Phill, approves once Jake confirms).
 
-\#\#\# Speech style / verbal tics  
+### Speech style / verbal tics  
 Vocalizes primarily as "Ree"/"REE," carrying full emotional/intentional meaning — understood fully by Jake (via years of familiarity, only when she vocalizes aloud) and, after Ch. 42, gist-level by Phill (via a small friendship bond he deliberately imbued with "understanding" — context/intent/emotion, not literal translation — with her consent).
 
-\#\#\# Motivations, fears  
+### Motivations, fears  
 Deeply values her bond with Jake and, by extension, the people Jake trusts. Delights in novelty, gifts, and immediate mischief — but per Jake's explicit prior request, was deliberately not led with presents so she could decide she liked Phill for himself first.
 
-\#\#\# Skills/abilities (high-level)  
-Wind manipulation, hawk-form flight, "ridiculously powerful" per her own registry description. Cleared 154 sections of Minaga's Endless Labyrinth (beating Billy's 150\) using wind-hearing to counter anti-divination measures. Her formalized friendship-bond with Jake originates from a Primordial/deity-tier figure named Stormild (mentioned, not yet met on-page).
+### Skills/abilities (high-level)  
+Wind manipulation, hawk-form flight, "ridiculously powerful" per her own registry description. Cleared 154 sections of Minaga's Endless Labyrinth (beating Billy's 150) using wind-hearing to counter anti-divination measures. Her formalized friendship-bond with Jake originates from a Primordial/deity-tier figure named Stormild (mentioned, not yet met on-page).
 
-\#\#\# Relationships to other characters  
-\*\*Jake\*\* — uncle/niece bond, the center of her presence in the story; deeply affectionate and playfully territorial. \*\*Phill\*\* — an instant, delighted friendship formed the moment they meet, cemented by the vest gift and a small bond Phill forms with her consent. \*\*Stormild\*\* — the unseen deity/Primordial figure behind her formalized bond with Jake.
+### Relationships to other characters  
+**Jake** — uncle/niece bond, the center of her presence in the story; deeply affectionate and playfully territorial. **Phill** — an instant, delighted friendship formed the moment they meet, cemented by the vest gift and a small bond Phill forms with her consent. **Stormild** — the unseen deity/Primordial figure behind her formalized bond with Jake.
 
-\#\#\# Key moments  
-\- First on-page meeting: arrives via a small green-wind spiral after Phill senses a flare in Jake's long-standing bond with her and sends a consent-based invitation; "inspects" Phill and approves (Ch. 42a).  
-\- Receives her custom flight vest from Phill, reacts with overwhelming joy, confirms through the bond "you kept it for me" (Ch. 42a–b).  
-\- Forms a small friendship bond with Phill, who deliberately imbues it with contextual "understanding" of her vocalizations with her consent (Ch. 42a–b).  
-\- Passes formal judgment ("hawk inspection") on Aeon Clok in person during the Chosen negotiation, ultimately approving ("time man good") (Ch. 43).  
-\- Prompts, via her enthusiastic bond-request, the beginning of the proposed "Bangle of the Sylphian Hawk" project (Ch. 42b).  
-\- Snatches Villy's \[Hat of the Silly Silly Snake\] mid-negotiation and dives it onto Jake's head ("Silly Snake Jake"), then discovers and weaponizes the hat's booped-snout "…and I'm a silly silly snake\!" line (Ch. 44c).  
-\- Sets Jake's Vex-chat profile picture to "Flutter" with her own beak over his objection; is promised she can meet Vex, and points from Vex's wagging tail to Jake to demand an account of her own (Ch. 45); Phill becomes Vex for her benefit (Ch. 46).
+### Key moments  
+- First on-page meeting: arrives via a small green-wind spiral after Phill senses a flare in Jake's long-standing bond with her and sends a consent-based invitation; "inspects" Phill and approves (Ch. 42a).  
+- Receives her custom flight vest from Phill, reacts with overwhelming joy, confirms through the bond "you kept it for me" (Ch. 42a–b).  
+- Forms a small friendship bond with Phill, who deliberately imbues it with contextual "understanding" of her vocalizations with her consent (Ch. 42a–b).  
+- Passes formal judgment ("hawk inspection") on Aeon Clok in person during the Chosen negotiation, ultimately approving ("time man good") (Ch. 43).  
+- Prompts, via her enthusiastic bond-request, the beginning of the proposed "Bangle of the Sylphian Hawk" project (Ch. 42b).  
+- Snatches Villy's [Hat of the Silly Silly Snake] mid-negotiation and dives it onto Jake's head ("Silly Snake Jake"), then discovers and weaponizes the hat's booped-snout "…and I'm a silly silly snake!" line (Ch. 44c).  
+- Sets Jake's Vex-chat profile picture to "Flutter" with her own beak over his objection; is promised she can meet Vex, and points from Vex's wagging tail to Jake to demand an account of her own (Ch. 45); Phill becomes Vex for her benefit (Ch. 46).
 
-\#\#\# Current status — live canon  
-\*\*Current live status:\*\* Sylphie remains bonded/friendly with Jake and Phill and retains her established Vex speech-to-text access. The proposed \`Bangle of the Sylphian Hawk\` project remains unbegun unless later advanced in-story. She is \*\*not\*\* listed as present in the current post-trial arena scene.
+### Current status — live canon  
+**Current live status:** Sylphie remains bonded/friendly with Jake and Phill and retains her established Vex speech-to-text access. The proposed `Bangle of the Sylphian Hawk` project remains unbegun unless later advanced in-story. She is **not** listed as present in the current post-trial arena scene.
 
-\#\#\# How to play this character  
-\- Her vocalizations ("Ree") should carry clear emotional weight even without literal translation for readers/players who aren't Jake or Phill.  
-\- She's playful and a little mischievous, especially in alliance with Phill against Jake — lean into the "conspiratorial niece" energy.  
-\- Her approval matters and is earned, not automatic — she genuinely evaluates people (see the Aeon Clok "hawk inspection").
+### How to play this character  
+- Her vocalizations ("Ree") should carry clear emotional weight even without literal translation for readers/players who aren't Jake or Phill.  
+- She's playful and a little mischievous, especially in alliance with Phill against Jake — lean into the "conspiratorial niece" energy.  
+- Her approval matters and is earned, not automatic — she genuinely evaluates people (see the Aeon Clok "hawk inspection").
 
-\---
+---
 
-\#\# Aeon Clok
+## Aeon Clok
 
-\#\#\# Appearance  
+### Appearance  
 An unassuming young human man in a well-tailored suit and glasses, carrying a small mechanical watch he turns and ticks absentmindedly while thinking.
 
-\#\#\# Personality traits  
-Patient, precise, controlled, genuinely curious rather than performatively wise. Values continuity over consistency, perspective over ownership. Deliberately avoids claiming or designating — he \*asks\* rather than takes, and explicitly states that a person's genuine capacity to refuse him is part of why he wants them. Willing to be tested and to fail a test honestly (accepts Phill's real-seeming refusal without argument, not knowing it was a test). Self-aware about his own limits — openly admits he cannot fully guarantee his own behavior after millennia of caring about someone, and structures external checks (naming Mira specifically) against that risk rather than pretending the risk doesn't exist.
+### Personality traits  
+Patient, precise, controlled, genuinely curious rather than performatively wise. Values continuity over consistency, perspective over ownership. Deliberately avoids claiming or designating — he *asks* rather than takes, and explicitly states that a person's genuine capacity to refuse him is part of why he wants them. Willing to be tested and to fail a test honestly (accepts Phill's real-seeming refusal without argument, not knowing it was a test). Self-aware about his own limits — openly admits he cannot fully guarantee his own behavior after millennia of caring about someone, and structures external checks (naming Mira specifically) against that risk rather than pretending the risk doesn't exist.
 
-\#\#\# Speech style / verbal tics  
+### Speech style / verbal tics  
 Measured, philosophical, precise — comfortable with extended Socratic conversation (the Ship-of-Theseus/Derek-the-chair discussion that opens his relationship with Phill). Rarely raises his voice or overstates a claim; his commitments, when made, are exact and carefully scoped.
 
-\#\#\# Motivations, fears  
-Rarely blesses people and maintains no conventional faction or church — deliberately avoids ownership-shaped relationships. Wants Phill specifically as a Chosen, not merely a Blessing recipient, because he believes the relationship should make Phill "more Phill," not "more Aeon." His deciding moment (privately, watching Phill deliberately hold back from intervening in Blue's independence process) is explicitly about wanting to be part of \*that kind\* of relationship — one that empowers rather than claims.
+### Motivations, fears  
+Rarely blesses people and maintains no conventional faction or church — deliberately avoids ownership-shaped relationships. Wants Phill specifically as a Chosen, not merely a Blessing recipient, because he believes the relationship should make Phill "more Phill," not "more Aeon." His deciding moment (privately, watching Phill deliberately hold back from intervening in Blue's independence process) is explicitly about wanting to be part of *that kind* of relationship — one that empowers rather than claims.
 
-\#\#\# Skills/abilities (high-level)  
+### Skills/abilities (high-level)  
 Primordial of Time — "the Watchmaker." His Transcendence reportedly once "stole a moment of time itself and stopped the concept across the multiverse" (told, not shown, in the reviewed material). Patron of a mortal named Miyamoto, with whom he reportedly spent eleven hours in philosophical discussion before any Blessing was offered — establishing his consistent pattern of prioritizing understanding over speed.
 
-\#\#\# Relationships to other characters  
-\*\*Phill\*\* — Chosen since Ch. 44, on carefully negotiated non-subordinate terms; the two deepen into a genuine, playful engineering-collaboration friendship across Chapters 45–66 (forehead-tok prank wars, temporal-friction combat theory, the precognition experiments). \*\*Villy\*\* — old friend; served as an independent corroborating witness during the Chosen negotiation. \*\*The Wyrmgod\*\* — sought and received explicit permission before approaching Phill at all. \*\*Blue\*\* — specifically impressed by her ("provenance is not authority") and opened a direct connection to her.
+### Relationships to other characters  
+**Phill** — Chosen since Ch. 44, on carefully negotiated non-subordinate terms; the two deepen into a genuine, playful engineering-collaboration friendship across Chapters 45–66 (forehead-tok prank wars, temporal-friction combat theory, the precognition experiments). **Villy** — old friend; served as an independent corroborating witness during the Chosen negotiation. **The Wyrmgod** — sought and received explicit permission before approaching Phill at all. **Blue** — specifically impressed by her ("provenance is not authority") and opened a direct connection to her.
 
-\#\#\# Key moments  
-\- Begins remotely observing Phill after hearing secondhand reports of his Divine-rarity skill creation at C-grade (Ch. 38).  
-\- Meets Phill in person, incognito, at The Idiots' dinner table; an extended philosophical conversation about identity and continuity (via "Derek" the chair) visibly deepens his interest (Ch. 38).  
-\- Privately decides he wants Phill specifically as his Chosen, not merely a Blessing recipient, while watching Phill restrain himself during Blue's independence process (Ch. 39).  
-\- Formally offers Phill Chosen status in person; accepts Phill's three up-front conditions (sell him on the risk, no answer without consulting friends, never subordinate — "I bow to no one but my friends") (Ch. 43).  
-\- Submits to an extensive, explicitly adversarial multi-day peer review by the entire party, discloses real limits and risks honestly under direct questioning, and offers a lesser Blessing as an alternative rather than pushing for the fuller bond (Ch. 43).  
-\- Accepts Phill's deliberate, undisclosed test — a real-seeming flat refusal — without argument, then re-extends the offer cleanly once told it was a test (Ch. 44).  
-\- Phill accepts; Aeon Clok becomes his Chosen (Ch. 44).  
-\- Discovers what \[Shroud of the Primordial\] actually does in practice (a manipulable Block/Permit/Substitute presentation layer over Truesoul information) and gets pranked/onboarded onto Vex-chat as "Clocky," a nickname he never formally accepts but which sticks (Ch. 45).  
-\- Engages Phill in an escalating, genuinely time-magic-powered "forehead tok" prank war; comments approvingly that Phill is "actively preventing the title from becoming the entire relationship" by normalizing the Chosen bond socially (Ch. 47–48).  
-\- Enforces real safety boundaries (no true stasis-as-punishment, no hidden loops, stable/bounded/reversible only) during a joint engineering collaboration with Phill on temporal-differential technology, while clearly enjoying the creative process (Ch. 49–54 area).  
-\- Comments approvingly that Phill chose to explore his relationship with Art rather than pre-solve it computationally, and dryly declines to alter "the historical record" of Phill's fainting incident, calling back to Phill's own test-refusal of the Blessing (Ch. 56–57).  
-\- Agrees in principle to a future bounded duel with Phill (for \[Challenger of Primordials\] title progression) and sets 5 conditions for the planned Altmar Empire trip (Ch. 64).  
-\- \*\*\[MAJOR, Ch. 65–66\]\*\* Co-develops and personally validates a rigorous sealed-prediction experimental protocol with Phill and Billy to test Phill's apparent precognitive ability. Is himself randomly selected as the combatant in the cleanest test, fights and defeats a Mirror Boss, and confirms afterward that Phill's sealed prediction was completely accurate — reframes the phenomenon away from "memory" toward precognition/retrocausal-information/self-consistent-Record possibilities without committing to one explanation. When pressed by Villy on why he chose Phill as Chosen, answers simply: "Potential."  
-\- Present for Meira's arrival; briefly endorses Phill's writing ("Some of the material is worthwhile") and confirms "Chosen" and "It was productive" during Villy's recap. Starts to object when Villy says Phill's precognition has given him "a headache," then lets the "humorous overview" continue (Ch. 70).
+### Key moments  
+- Begins remotely observing Phill after hearing secondhand reports of his Divine-rarity skill creation at C-grade (Ch. 38).  
+- Meets Phill in person, incognito, at The Idiots' dinner table; an extended philosophical conversation about identity and continuity (via "Derek" the chair) visibly deepens his interest (Ch. 38).  
+- Privately decides he wants Phill specifically as his Chosen, not merely a Blessing recipient, while watching Phill restrain himself during Blue's independence process (Ch. 39).  
+- Formally offers Phill Chosen status in person; accepts Phill's three up-front conditions (sell him on the risk, no answer without consulting friends, never subordinate — "I bow to no one but my friends") (Ch. 43).  
+- Submits to an extensive, explicitly adversarial multi-day peer review by the entire party, discloses real limits and risks honestly under direct questioning, and offers a lesser Blessing as an alternative rather than pushing for the fuller bond (Ch. 43).  
+- Accepts Phill's deliberate, undisclosed test — a real-seeming flat refusal — without argument, then re-extends the offer cleanly once told it was a test (Ch. 44).  
+- Phill accepts; Aeon Clok becomes his Chosen (Ch. 44).  
+- Discovers what [Shroud of the Primordial] actually does in practice (a manipulable Block/Permit/Substitute presentation layer over Truesoul information) and gets pranked/onboarded onto Vex-chat as "Clocky," a nickname he never formally accepts but which sticks (Ch. 45).  
+- Engages Phill in an escalating, genuinely time-magic-powered "forehead tok" prank war; comments approvingly that Phill is "actively preventing the title from becoming the entire relationship" by normalizing the Chosen bond socially (Ch. 47–48).  
+- Enforces real safety boundaries (no true stasis-as-punishment, no hidden loops, stable/bounded/reversible only) during a joint engineering collaboration with Phill on temporal-differential technology, while clearly enjoying the creative process (Ch. 49–54 area).  
+- Comments approvingly that Phill chose to explore his relationship with Art rather than pre-solve it computationally, and dryly declines to alter "the historical record" of Phill's fainting incident, calling back to Phill's own test-refusal of the Blessing (Ch. 56–57).  
+- Agrees in principle to a future bounded duel with Phill (for [Challenger of Primordials] title progression) and sets 5 conditions for the planned Altmar Empire trip (Ch. 64).  
+- **[MAJOR, Ch. 65–66]** Co-develops and personally validates a rigorous sealed-prediction experimental protocol with Phill and Billy to test Phill's apparent precognitive ability. Is himself randomly selected as the combatant in the cleanest test, fights and defeats a Mirror Boss, and confirms afterward that Phill's sealed prediction was completely accurate — reframes the phenomenon away from "memory" toward precognition/retrocausal-information/self-consistent-Record possibilities without committing to one explanation. When pressed by Villy on why he chose Phill as Chosen, answers simply: "Potential."  
+- Present for Meira's arrival; briefly endorses Phill's writing ("Some of the material is worthwhile") and confirms "Chosen" and "It was productive" during Villy's recap. Starts to object when Villy says Phill's precognition has given him "a headache," then lets the "humorous overview" continue (Ch. 70).
 
-\#\#\# Current status — live canon
+### Current status — live canon
 
-Phill's Primordial patron, with the negotiated non-subordinate terms still fully in force: no worship, no obedience, mutual right of opposition, and no claim over Phill's relationships or property. Aeon remains a genuine friend and technical collaborator, not merely a patron, and was central with Billy to confirming Phill's prediction phenomenon is real. \*\*Open obligation:\*\* Phill still owes Aeon the promised in-story explanation. The phenomenon is mechanically resolved OOC as \`\[Precognative Analysis\]\`, but Aeon does not automatically know the full causal mechanics and Phill has not yet fulfilled the debt.
+Phill's Primordial patron, with the negotiated non-subordinate terms still fully in force: no worship, no obedience, mutual right of opposition, and no claim over Phill's relationships or property. Aeon remains a genuine friend and technical collaborator, not merely a patron, and was central with Billy to confirming Phill's prediction phenomenon is real. **Open obligation:** Phill still owes Aeon the promised in-story explanation. The phenomenon is mechanically resolved OOC as `[Precognative Analysis]`, but Aeon does not automatically know the full causal mechanics and Phill has not yet fulfilled the debt.
 
-\#\#\# How to play this character  
-\- He never claims, only asks — this should be visible in his phrasing even in casual moments, not just the formal offer scene.  
-\- Keep him patient and precise rather than mysterious-for-its-own-sake — his depth comes from genuine, stated reasoning, not withheld information.  
-\- His self-awareness about his own long-term reliability is a real, stated limit, not false modesty — he should never claim perfect future trustworthiness.  
-\- The relationship with Phill is explicitly non-subordinate on both sides — neither character should be written as deferring reflexively to the other.
+### How to play this character  
+- He never claims, only asks — this should be visible in his phrasing even in casual moments, not just the formal offer scene.  
+- Keep him patient and precise rather than mysterious-for-its-own-sake — his depth comes from genuine, stated reasoning, not withheld information.  
+- His self-awareness about his own long-term reliability is a real, stated limit, not false modesty — he should never claim perfect future trustworthiness.  
+- The relationship with Phill is explicitly non-subordinate on both sides — neither character should be written as deferring reflexively to the other.
 
-\---
+---
 
-\#\# Meira Dawnleaf
+## Meira Dawnleaf
 
-\*\*A note on scope:\*\* Meira is introduced at Chapter 67 and is a central figure of Chapters 68–72, the final chapters of the current archive (she arrives in person at Ch. 70). Her section is still shorter than the established characters' — her story with this party has just begun, and much of her future role is unwritten. Do not extrapolate beyond what follows.
+**A note on scope:** Meira is introduced at Chapter 67 and is a central figure of Chapters 68–72, the final chapters of the current archive (she arrives in person at Ch. 70). Her section is still shorter than the established characters' — her story with this party has just begun, and much of her future role is unwritten. Do not extrapolate beyond what follows.
 
-\#\#\# Appearance  
-A High Elf. No further physical description is given in the reviewed source material beyond her race and grade. \*(Superseded at Ch. 70, her first in-person appearance:)\* long golden-blonde hair, a slender build, ears slightly sharper than the wood elves', and deep golden eyes.
+### Appearance  
+A High Elf. No further physical description is given in the reviewed source material beyond her race and grade. *(Superseded at Ch. 70, her first in-person appearance:)* long golden-blonde hair, a slender build, ears slightly sharper than the wood elves', and deep golden eyes.
 
-\#\#\# Personality traits  
+### Personality traits  
 Sharp, dry-witted, and self-possessed — introduced holding her own conversationally against the entire party within her first real-time exchange with them. Demonstrates a pointed but affectionate willingness to deconstruct things on her own terms (needling the group about what "being a Vex" even means) rather than simply accepting the party's existing in-jokes and framing. Sets a firm, immediate, self-determined boundary around the group's "ear-stroking research" — she is not there to be anyone's curiosity subject by default, and the group respects this without argument. Retains clear, dry, underlying fondness for Jake despite (or via) their complicated shared history.
 
-\*\*Developed in Ch. 68–72:\*\* precise, fast at inference and methodologically serious. She reconstructs "Flutter is Jake" from background voices, and works out what "Vex" means as a group phenomenon from the butterfly story alone (Ch. 68). She asks procedural questions before agreeing to anything and insists on blinding (Ch. 68). She adopts group norms quickly, including the "For clarity, this is affectionate" disclaimer (Ch. 69). She is openly warm once won over, as with Vex (Ch. 70–71). Her dry verdicts become group vocabulary: "Flutter is an icon"; Vex as "a warning label"; "Vex is capable of force multiplication... If Vex appears with preparation time, abandon optimism"; and "Vex" describing "what happens to reality after Phill becomes interested in something."
+**Developed in Ch. 68–72:** precise, fast at inference and methodologically serious. She reconstructs "Flutter is Jake" from background voices, and works out what "Vex" means as a group phenomenon from the butterfly story alone (Ch. 68). She asks procedural questions before agreeing to anything and insists on blinding (Ch. 68). She adopts group norms quickly, including the "For clarity, this is affectionate" disclaimer (Ch. 69). She is openly warm once won over, as with Vex (Ch. 70–71). Her dry verdicts become group vocabulary: "Flutter is an icon"; Vex as "a warning label"; "Vex is capable of force multiplication... If Vex appears with preparation time, abandon optimism"; and "Vex" describing "what happens to reality after Phill becomes interested in something."
 
-\#\#\# Motivations, fears  
+### Motivations, fears  
 Not established in any depth yet — she has only just been introduced. Her one confirmed formative note: she credits Jake's own rejection of the "master" role in their earlier dynamic with pushing her toward the independence that eventually led to her becoming Duskleaf's Chosen. As of Ch. 70–72: an old reflex to bow to Jake surfaces on arrival and she suppresses it; Jake notes privately that she once anticipated and supplied whatever answer others wanted, and that she now chooses, corrects and stops for herself (Ch. 72). She is curious, and says outright that her curiosity about the study "has become substantially more personal" (Ch. 72).
 
-\#\#\# Skills/abilities (high-level)  
+### Skills/abilities (high-level)  
 High Elf, C-grade. Duskleaf's Chosen and principal disciple — the deity/patron's identity and the nature of that Blessing are not detailed further in the reviewed material. No other combat or skill information given yet (none added in Ch. 68–72). Duskleaf is mentioned only; Jake doubts Duskleaf felt anything of her ear trial through the Chosen bond (Ch. 72).
 
-\#\#\# Relationships to other characters  
-\*\*Jake\*\* — was assigned to him as a slave upon his arrival at the Order (without his knowledge or consent to the assignment); Jake tried repeatedly to reject the dynamic and mistakenly believed Order membership had already nullified the contract, until his brother Caleb caught the oversight and forced an immediate correction. Meira herself credits that rejection with helping push her toward eventual independence. Their current rapport, on the strength of a single scene, is dry, warm, and unresentful. \*\*Phill\*\* — meets her for the first time via Vex-chat at Jake's invitation (prompted by Phill's own eager "can we meet her?"); introduces himself as "Vex"; the two exchange a provisional, mutual "approval" ("I like you, you can stay" / "You may stay too, Phill"). \*\*The rest of the party\*\* — first group exposure only, at Chapter 67; reactions are warm and curious but the relationship is entirely unformed.
+### Relationships to other characters  
+**Jake** — was assigned to him as a slave upon his arrival at the Order (without his knowledge or consent to the assignment); Jake tried repeatedly to reject the dynamic and mistakenly believed Order membership had already nullified the contract, until his brother Caleb caught the oversight and forced an immediate correction. Meira herself credits that rejection with helping push her toward eventual independence. Their current rapport, on the strength of a single scene, is dry, warm, and unresentful. **Phill** — meets her for the first time via Vex-chat at Jake's invitation (prompted by Phill's own eager "can we meet her?"); introduces himself as "Vex"; the two exchange a provisional, mutual "approval" ("I like you, you can stay" / "You may stay too, Phill"). **The rest of the party** — first group exposure only, at Chapter 67; reactions are warm and curious but the relationship is entirely unformed.
 
-\*\*Updated through Ch. 72:\*\* \*\*Jake\*\* — they have known each other for years; the rapport is warm and mutually teasing ("I have known you for years. That is why I am enjoying it"). She almost bows to him on arrival, stops herself, and he is openly proud of her. \*\*Phill\*\* — study participant under his written protocol, with Phill as applicator; they greet each other with "Nice to Vex you" (Ch. 70), and she is thoroughly won over by Vex. \*\*Artemis\*\* — already acquainted; greeted with a familiar smile (Ch. 70). \*\*Art\*\* — rival in the joking fox "custody" dispute (Ch. 71). \*\*Mira\*\* — briefed her on the study (Ch. 71); Mira and Art are her trial's agreed safeguards (Ch. 72). \*\*Eve\*\* — issued her guest pass (Ch. 69). \*\*Villy\*\* — delighted by her ("I fucking love her"; "Oh, I like her"). \*\*Billy\*\* — mutual methodological respect from the first exchange (Ch. 68).
+**Updated through Ch. 72:** **Jake** — they have known each other for years; the rapport is warm and mutually teasing ("I have known you for years. That is why I am enjoying it"). She almost bows to him on arrival, stops herself, and he is openly proud of her. **Phill** — study participant under his written protocol, with Phill as applicator; they greet each other with "Nice to Vex you" (Ch. 70), and she is thoroughly won over by Vex. **Artemis** — already acquainted; greeted with a familiar smile (Ch. 70). **Art** — rival in the joking fox "custody" dispute (Ch. 71). **Mira** — briefed her on the study (Ch. 71); Mira and Art are her trial's agreed safeguards (Ch. 72). **Eve** — issued her guest pass (Ch. 69). **Villy** — delighted by her ("I fucking love her"; "Oh, I like her"). **Billy** — mutual methodological respect from the first exchange (Ch. 68).
 
-\#\#\# Key moments  
-\- Jake's backstory involving her (the unwanted, unknowingly-held slave contract, and its correction by Caleb) comes out for the first time in front of the whole party, prompted by an offhand question about elves (Ch. 67).  
-\- Invited to and joins Vex-chat at Phill's suggestion; meets the group and Phill ("Vex") in real time, immediately demonstrating sharp wit and setting her own boundaries (Ch. 67).  
-\- Receives Phill's answers and the full written consent protocol, and consents to the ear study on her own terms: she is not to be told what response is expected, and she wants "the entire explanation" and all findings afterward (Ch. 68). Is shown Flutter, Fluttermis, the butterfly races and archery ("Flutter is an icon"), then THOK-AGEDON and the Coalition footage ("force multiplication") (Ch. 68–69).  
-\- Accepts a Nevermore Temporary Guest Access issued by Eve (Ch. 69\) and \*\*arrives in person\*\* through a guest-transfer portal; hears Phill's one-sentence summary and Villy's "abridged" recap (Ch. 70).  
-\- Chooses to meet Vex before the study; after the chief healer's clearance she verifies him as adorable, fluffy and cuddly (innocent rejected) and holds him through Mira's study briefing, naming "fox contamination" as a confound. Loses the "custody" contest to Mira (Ch. 70–71).  
-\- \*\*Ear trial (Ch. 72; handled factually and non-explicitly).\*\* A fully clothed, ears-only, participant-directed trial: Meira directs pressure and location throughout and asks for noteworthy findings only afterward. Findings: the outer edge tolerates firmer touch, the tip is sensitive, the base responds most strongly and needs the gentlest touch, the ears are broadly symmetrical (the right base possibly slightly more sensitive), there are complementary point pairs, and the response is sequence-dependent (base, outer edge, tip, then mirrored). One exact sequence produced a sudden, "nonlinear" threshold response. \*\*Meira called the pause herself\*\*, asked for that combination to be recorded, and chose a break to return to baseline, intending to finish ("Curiosity has become substantially more personal"). Safeguards in place: consent withdrawable at any time with results destroyed on request; Phill will stop if enjoyment becomes "consensually compromising"; Mira and Art may halt the test on stated criteria; Jake approves because she is visibly making her own choices; any "joke code" test needs her own consent.
+### Key moments  
+- Jake's backstory involving her (the unwanted, unknowingly-held slave contract, and its correction by Caleb) comes out for the first time in front of the whole party, prompted by an offhand question about elves (Ch. 67).  
+- Invited to and joins Vex-chat at Phill's suggestion; meets the group and Phill ("Vex") in real time, immediately demonstrating sharp wit and setting her own boundaries (Ch. 67).  
+- Receives Phill's answers and the full written consent protocol, and consents to the ear study on her own terms: she is not to be told what response is expected, and she wants "the entire explanation" and all findings afterward (Ch. 68). Is shown Flutter, Fluttermis, the butterfly races and archery ("Flutter is an icon"), then THOK-AGEDON and the Coalition footage ("force multiplication") (Ch. 68–69).  
+- Accepts a Nevermore Temporary Guest Access issued by Eve (Ch. 69) and **arrives in person** through a guest-transfer portal; hears Phill's one-sentence summary and Villy's "abridged" recap (Ch. 70).  
+- Chooses to meet Vex before the study; after the chief healer's clearance she verifies him as adorable, fluffy and cuddly (innocent rejected) and holds him through Mira's study briefing, naming "fox contamination" as a confound. Loses the "custody" contest to Mira (Ch. 70–71).  
+- **Ear trial (Ch. 72; handled factually and non-explicitly).** A fully clothed, ears-only, participant-directed trial: Meira directs pressure and location throughout and asks for noteworthy findings only afterward. Findings: the outer edge tolerates firmer touch, the tip is sensitive, the base responds most strongly and needs the gentlest touch, the ears are broadly symmetrical (the right base possibly slightly more sensitive), there are complementary point pairs, and the response is sequence-dependent (base, outer edge, tip, then mirrored). One exact sequence produced a sudden, "nonlinear" threshold response. **Meira called the pause herself**, asked for that combination to be recorded, and chose a break to return to baseline, intending to finish ("Curiosity has become substantially more personal"). Safeguards in place: consent withdrawable at any time with results destroyed on request; Phill will stop if enjoyment becomes "consensually compromising"; Mira and Art may halt the test on stated criteria; Jake approves because she is visibly making her own choices; any "joke code" test needs her own consent.
 
-\#\#\# Current status — live canon  
-\*\*Current live status:\*\* Meira remains a C-grade High Elf, Duskleaf's Chosen and principal disciple, integrated into the group's social/Vex orbit on her own terms. Her study participation remains governed by her explicit informed consent and self-direction. She and Phill have \*\*Friday tea\*\* planned to trade Jake stories; exact time/location remain unset. She still wants to meet Jake in Flutter form and see the vivarium unless later changed in-story. She is \*\*not\*\* listed as present in the current post-trial arena scene, so do not place her there without a later arrival.
+### Current status — live canon  
+**Current live status:** Meira remains a C-grade High Elf, Duskleaf's Chosen and principal disciple, integrated into the group's social/Vex orbit on her own terms. Her study participation remains governed by her explicit informed consent and self-direction. She and Phill have **Friday tea** planned to trade Jake stories; exact time/location remain unset. She still wants to meet Jake in Flutter form and see the vivarium unless later changed in-story. She is **not** listed as present in the current post-trial arena scene, so do not place her there without a later arrival.
 
-\#\#\# How to play this character  
-\- She is brand new — resist the temptation to flesh her out beyond what's been shown; let future material define her rather than inventing backstory or personality details not yet on the page.  
-\- Her dry wit holds its own against an entire established friend group on first contact — she's confident, not shy or deferential, despite being the newest addition.  
-\- Her boundary-setting (declining to be a research subject) is a real, immediate trait, not just a one-off joke — respect it if she reappears.  
-\- Her relationship with Jake is complicated history handled with mutual grace, not unresolved tension — play the warmth, not a grudge.  
-\- (Ch. 68 onward) Her initial boundary became informed consent, not a reversal: she agreed only after getting procedural answers, and she keeps directing the study herself. Always write her as the one choosing, correcting and stopping, never as simply acted upon. Keep the ear-study material factual and non-explicit.
+### How to play this character  
+- She is brand new — resist the temptation to flesh her out beyond what's been shown; let future material define her rather than inventing backstory or personality details not yet on the page.  
+- Her dry wit holds its own against an entire established friend group on first contact — she's confident, not shy or deferential, despite being the newest addition.  
+- Her boundary-setting (declining to be a research subject) is a real, immediate trait, not just a one-off joke — respect it if she reappears.  
+- Her relationship with Jake is complicated history handled with mutual grace, not unresolved tension — play the warmth, not a grudge.  
+- (Ch. 68 onward) Her initial boundary became informed consent, not a reversal: she agreed only after getting procedural answers, and she keeps directing the study herself. Always write her as the one choosing, correcting and stopping, never as simply acted upon. Keep the ear-study material factual and non-explicit.
 
-\---
+---
 
-\#\# Leonard
+## Leonard
 
-\#\#\# Appearance  
-A pet Greenleaf Canopy Lizard, Level 7\. Wears \[Prey Seeker's Helm\] (F-grade, Phill and Mira's first Path-equipment item on any character), which gained a passive self-centering "magic gyroscope" stabilization enchantment and soft breakaway lateral anchors after a redesign with input from Mira, Artemis, and Villy.
+### Appearance  
+A pet Greenleaf Canopy Lizard, Level 7. Wears [Prey Seeker's Helm] (F-grade, Phill and Mira's first Path-equipment item on any character), which gained a passive self-centering "magic gyroscope" stabilization enchantment and soft breakaway lateral anchors after a redesign with input from Mira, Artemis, and Villy.
 
-\#\#\# Personality traits  
+### Personality traits  
 Not extensively characterized as an interior voice (he's a pet, not a speaking party member), but consistently written as endearing and immediately charming — he charmed Villy on first meeting, and the entire party treats him with obvious affection. Chose the name of his own equipment via System bearer-preference testing ("Bug" nearly won).
 
-\#\#\# Speech style / verbal tics  
+### Speech style / verbal tics  
 None (non-verbal). His "voice" in the story is entirely through action and reaction (helmet-testing behavior, charming Villy, general lizard-pet business).
 
-\#\#\# Motivations, fears  
+### Motivations, fears  
 Not characterized in depth in the source material beyond the implied contentment of a well-cared-for, well-crafted-for pet.
 
-\#\#\# Skills/abilities (high-level)  
-\[Prey Seeker's Helm\]: a one-charge damage shield and a one-charge fear-triggered shadow-step escape enchantment, later upgraded with self-centering stabilization. First-ever Path-equipment item in the story, later cited by Nevermore/Eve as an early example of Phill's recurring "support ≠ definitional authority" crafting philosophy.
+### Skills/abilities (high-level)  
+[Prey Seeker's Helm]: a one-charge damage shield and a one-charge fear-triggered shadow-step escape enchantment, later upgraded with self-centering stabilization. First-ever Path-equipment item in the story, later cited by Nevermore/Eve as an early example of Phill's recurring "support ≠ definitional authority" crafting philosophy.
 
-\#\#\# Relationships to other characters  
-\*\*Phill and Mira\*\* — his owners/family; both clearly love him (Mira's armor and much of Phill's early crafting work is explicitly built to match his equipment's aesthetic). \*\*Villy\*\* — instantly charmed on first meeting, gave him a small Malefic Order guest token. \*\*Jake\*\* — no strong individual relationship documented beyond general party fondness.
+### Relationships to other characters  
+**Phill and Mira** — his owners/family; both clearly love him (Mira's armor and much of Phill's early crafting work is explicitly built to match his equipment's aesthetic). **Villy** — instantly charmed on first meeting, gave him a small Malefic Order guest token. **Jake** — no strong individual relationship documented beyond general party fondness.
 
-\#\#\# Key moments  
-\- Introduced early as Phill and Mira's tamed pet (Ch. 2).  
-\- Gets his equipment upgraded into the story's first-ever Path item, \[Prey Seeker's Helm\], after a collaborative redesign at the dinner table (Ch. 9a–b area).  
-\- Becomes the namesake/inspiration for Mira's Leonard-motif armor and, much later, is referenced as an early example in Eve's House-of-the-Architect review of Phill's crafting philosophy (Ch. 27).
+### Key moments  
+- Introduced early as Phill and Mira's tamed pet (Ch. 2).  
+- Gets his equipment upgraded into the story's first-ever Path item, [Prey Seeker's Helm], after a collaborative redesign at the dinner table (Ch. 9a–b area).  
+- Becomes the namesake/inspiration for Mira's Leonard-motif armor and, much later, is referenced as an early example in Eve's House-of-the-Architect review of Phill's crafting philosophy (Ch. 27).
 
-\#\#\# Current status — live canon  
+### Current status — live canon  
  Still living with Phill and Mira; equipment intact and periodically referenced. No indication of further plot involvement past the early chapters — a beloved, stable background presence.
 
-\#\#\# How to play this character  
-\- He's a pet, not a speaking character — represent him through action, reaction, and other characters' affection for him rather than dialogue.  
-\- His equipment and its Path-item status are a genuinely meaningful early story beat (the first proof that Phill's crafting philosophy works) — don't treat him as pure comic background.
+### How to play this character  
+- He's a pet, not a speaking character — represent him through action, reaction, and other characters' affection for him rather than dialogue.  
+- His equipment and its Path-item status are a genuinely meaningful early story beat (the first proof that Phill's crafting philosophy works) — don't treat him as pure comic background.
 
-\---
+---
 
-\#\# Bruce
+## Bruce
 
-\#\#\# Appearance  
+### Appearance  
 A Willow bat, spared from a cull of a marked bat cluster (Section 22D) that Phill and Mira were otherwise clearing.
 
-\#\#\# Personality traits  
+### Personality traits  
 Not characterized as an interior voice — like Leonard, he's a pet/mascot rather than a speaking party member. Functions largely as the subject of an ongoing, affectionate running joke/project ("Project Battle Bat," later "Mecha Bruce") rather than as a character with his own documented personality traits.
 
-\#\#\# Speech style / verbal tics  
+### Speech style / verbal tics  
 None (non-verbal).
 
-\#\#\# Motivations, fears  
+### Motivations, fears  
 Not characterized in the source material.
 
-\#\#\# Skills/abilities (high-level)  
+### Skills/abilities (high-level)  
 None of his own beyond being a willow bat; the "abilities" associated with him are entirely Phill's speculative/joke equipment designs — flight-safe armor phases, a chest guard, a helmet, and escalating "swarm leader"/mecha-combat-platform concepts that remain purely theoretical as of the end of the archive. Has formal "diplomatic immunity"/neutral status in Phill's soul-space hunts (a joke rule that stuck).
 
-\#\#\# Relationships to other characters  
-\*\*Phill\*\* — primary relationship; the sustained subject of Phill's ongoing "Mecha Bruce" design joke and genuine, if impractical, crafting attention. \*\*Mira\*\* — jokingly floated a "Bruce bloodline"/selective breeding angle affecting his future evolution via Records; not confirmed to have occurred.
+### Relationships to other characters  
+**Phill** — primary relationship; the sustained subject of Phill's ongoing "Mecha Bruce" design joke and genuine, if impractical, crafting attention. **Mira** — jokingly floated a "Bruce bloodline"/selective breeding angle affecting his future evolution via Records; not confirmed to have occurred.
 
-\#\#\# Key moments  
-\- Spared from the Section 22D bat cull (Ch. 1–2).  
-\- The subject of a stray-arrow near-miss during the Mira/Blue Mira 1v1 hunt, which Phill quietly prevents using \[Desolation of Connection\]'s possibility-severing capability — explained to Mira and Blue only afterward (Ch. 4–5 area).  
-\- "Project Battle Bat" escalates into the semi-serious "Mecha Bruce" concept, floated as a real extension of Phill's broader mana-as-power-source theory; nothing built as of the end of the archive.
+### Key moments  
+- Spared from the Section 22D bat cull (Ch. 1–2).  
+- The subject of a stray-arrow near-miss during the Mira/Blue Mira 1v1 hunt, which Phill quietly prevents using [Desolation of Connection]'s possibility-severing capability — explained to Mira and Blue only afterward (Ch. 4–5 area).  
+- "Project Battle Bat" escalates into the semi-serious "Mecha Bruce" concept, floated as a real extension of Phill's broader mana-as-power-source theory; nothing built as of the end of the archive.
 
-\#\#\# Current status — live canon  
+### Current status — live canon  
  Still living with/around Phill and Mira; no equipment actually built for him despite extensive planning. A stable, affectionately-treated background presence and a recurring source of comic material.
 
-\#\#\# How to play this character  
-\- Like Leonard, represent him through others' affection and running jokes about him rather than any interior voice.  
-\- "Mecha Bruce" is an ongoing bit, not a completed project — keep any reference to his equipment speculative/joking unless new material confirms something was actually built.  
-\- His near-miss during the Mira/Blue-Mira hunt is a genuinely significant early demonstration of \[Desolation of Connection\]'s possibility-severing power — worth remembering if his name comes up in a mechanics-adjacent context.
+### How to play this character  
+- Like Leonard, represent him through others' affection and running jokes about him rather than any interior voice.  
+- "Mecha Bruce" is an ongoing bit, not a completed project — keep any reference to his equipment speculative/joking unless new material confirms something was actually built.  
+- His near-miss during the Mira/Blue-Mira hunt is a genuinely significant early demonstration of [Desolation of Connection]'s possibility-severing power — worth remembering if his name comes up in a mechanics-adjacent context.
 
-\---
+---
 
-\#\# Minor Characters
+## Minor Characters
 
-\*\*Lessa\*\* — A beastkin New Blood fighter who greets Phill outside the Colosseum of Mortals on his first day, hands him a welcome pamphlet, and briefly, increasingly baffled, watches him relearn concept-manipulation from scratch (Ch. 22a–b). One-off Colosseum NPC; not seen again.
+**Lessa** — A beastkin New Blood fighter who greets Phill outside the Colosseum of Mortals on his first day, hands him a welcome pamphlet, and briefly, increasingly baffled, watches him relearn concept-manipulation from scratch (Ch. 22a–b). One-off Colosseum NPC; not seen again.
 
-\*\*The Examiner\*\* — Phill's Gladiator→Champion promotion-match opponent in the Colosseum, who deliberately strips one dominant tool at a time to test whether his fighting collapses without it; defeated once Phill demonstrates a genuinely integrated combat style, and praises it plainly ("That's a style") (Ch. 22b). Not seen again.
+**The Examiner** — Phill's Gladiator→Champion promotion-match opponent in the Colosseum, who deliberately strips one dominant tool at a time to test whether his fighting collapses without it; defeated once Phill demonstrates a genuinely integrated combat style, and praises it plainly ("That's a style") (Ch. 22b). Not seen again.
 
-\*\*Record Echo (Phill)\*\* — A System-generated construct reconstructing Phill's own pre-Colosseum combat capabilities (excluding Bloodline, Truesoul, and Transcendent abilities), fought in his Champion promotion match; Phill wins, confirming his manually-rebuilt understanding now exceeds his old System-assisted self in several domains (Ch. 22b). Dissolves into mana on defeat; a one-time encounter.
+**Record Echo (Phill)** — A System-generated construct reconstructing Phill's own pre-Colosseum combat capabilities (excluding Bloodline, Truesoul, and Transcendent abilities), fought in his Champion promotion match; Phill wins, confirming his manually-rebuilt understanding now exceeds his old System-assisted self in several domains (Ch. 22b). Dissolves into mana on defeat; a one-time encounter.
 
-\*\*Iron Vine\*\* — An elven spear-fighter, Champion-tier opponent in Jake's parallel Colosseum run, deliberately disrupting firing solutions rather than blocking arrows outright. One-off; defeated by Jake.
+**Iron Vine** — An elven spear-fighter, Champion-tier opponent in Jake's parallel Colosseum run, deliberately disrupting firing solutions rather than blocking arrows outright. One-off; defeated by Jake.
 
-\*\*Lightning Monarch\*\* — First Gauntlet of the Grand Champion opponent (2/7); controls arena-wide conductive metal lattices and channels lightning through weapon strikes. Defeated by Phill (Ch. 23\) via reading pre-discharge tells rather than reacting to the lightning itself; the fight leaves Phill with real electrical aftereffects for days. Not seen again.
+**Lightning Monarch** — First Gauntlet of the Grand Champion opponent (2/7); controls arena-wide conductive metal lattices and channels lightning through weapon strikes. Defeated by Phill (Ch. 23) via reading pre-discharge tells rather than reacting to the lightning itself; the fight leaves Phill with real electrical aftereffects for days. Not seen again.
 
-\*\*Archmage\*\* — Gauntlet opponent (3/7); an elderly-elf mage type who builds multiple persistent, layered magical effects simultaneously. Defeated by Phill via aggressively denying him time to complete the layered battlefield rather than fully solving each spell (Ch. 23). Not seen again.
+**Archmage** — Gauntlet opponent (3/7); an elderly-elf mage type who builds multiple persistent, layered magical effects simultaneously. Defeated by Phill via aggressively denying him time to complete the layered battlefield rather than fully solving each spell (Ch. 23). Not seen again.
 
-\*\*Phoenix Queen\*\* — Gauntlet opponent (4/7); a recovery/attrition-based fighter. Fight summarized rather than shown in full; the key lesson is not treating a successful hit as permanently successful against her. Not seen again.
+**Phoenix Queen** — Gauntlet opponent (4/7); a recovery/attrition-based fighter. Fight summarized rather than shown in full; the key lesson is not treating a successful hit as permanently successful against her. Not seen again.
 
-\*\*Warmaster\*\* — Gauntlet opponent (5/7); makes a battlefield "belong to him" through fundamentals-based spacing and timing control rather than flashy tools. Defeated largely via sustained archery pressure. Fight summarized. Not seen again.
+**Warmaster** — Gauntlet opponent (5/7); makes a battlefield "belong to him" through fundamentals-based spacing and timing control rather than flashy tools. Defeated largely via sustained archery pressure. Fight summarized. Not seen again.
 
-\*\*Umbra ("Mistress of Shadows")\*\* — Final Gauntlet opponent (6/7, the last before the Grand Champion match); a dark elf assassin-type using shadow-realm partial emergence, clones/decoys, and a near-total sensory/spatial-suppression ultimate ("Abyssal Shadow") that nearly kills Phill before his Bloodline adapts. Defeated after he shifts from tracking her hidden position to tracking the moment her attacks must become physically real to land (Ch. 23). Concedes respectfully ("You are exceptionally inconvenient"). Not seen again.
+**Umbra ("Mistress of Shadows")** — Final Gauntlet opponent (6/7, the last before the Grand Champion match); a dark elf assassin-type using shadow-realm partial emergence, clones/decoys, and a near-total sensory/spatial-suppression ultimate ("Abyssal Shadow") that nearly kills Phill before his Bloodline adapts. Defeated after he shifts from tracking her hidden position to tracking the moment her attacks must become physically real to land (Ch. 23). Concedes respectfully ("You are exceptionally inconvenient"). Not seen again.
 
-\*\*Dungeon Minaga (host of Minaga's Endless Labyrinth)\*\* — A collective-mind Minaga instance serving as the in-person host/narrator of the labyrinth, part of the same collective as Manynaga though distinct in on-page presence. Greets Morenaga at the entrance; provides "director commentary" (Ch. 12–13). Not developed further as an individual.
+**Dungeon Minaga (host of Minaga's Endless Labyrinth)** — A collective-mind Minaga instance serving as the in-person host/narrator of the labyrinth, part of the same collective as Manynaga though distinct in on-page presence. Greets Morenaga at the entrance; provides "director commentary" (Ch. 12–13). Not developed further as an individual.
 
-\*\*Unidentified peak B-grade (Section 275)\*\* — An unnamed, unidentifiable "true peak B-grade" opponent Phill fights across roughly 24+ hours at Section 275 of Minaga's Endless Labyrinth — calm, contained, no dramatic aura despite being far stronger than anything else in the labyrinth. Fought purely through information warfare and attrition rather than raw power; defeated when Phill severs the relationship between its power and the structure expressing it via \[Desolation of Connection\] (Ch. 15–17). Concedes genuinely and respectfully ("Good hunt"). Not identified by name and not seen again — the single hardest fight in the archive prior to the Colosseum's Grand Champion match.
+**Unidentified peak B-grade (Section 275)** — An unnamed, unidentifiable "true peak B-grade" opponent Phill fights across roughly 24+ hours at Section 275 of Minaga's Endless Labyrinth — calm, contained, no dramatic aura despite being far stronger than anything else in the labyrinth. Fought purely through information warfare and attrition rather than raw power; defeated when Phill severs the relationship between its power and the structure expressing it via [Desolation of Connection] (Ch. 15–17). Concedes genuinely and respectfully ("Good hunt"). Not identified by name and not seen again — the single hardest fight in the archive prior to the Colosseum's Grand Champion match.
 
-\*\*Demon Lord Gubrothas\*\* — Mid-labyrinth boss on Floor 35 of Minaga's Labyrinth, dispatched in a genuinely hard fight (Ch. 12). Not developed further.
+**Demon Lord Gubrothas** — Mid-labyrinth boss on Floor 35 of Minaga's Labyrinth, dispatched in a genuinely hard fight (Ch. 12). Not developed further.
 
-\*\*Stormild\*\* — A Primordial/deity-tier figure who set the underlying formal "Oath" behind Sylphie's friendship-bond with Jake. Mentioned only, never met on-page (Ch. 42).
+**Stormild** — A Primordial/deity-tier figure who set the underlying formal "Oath" behind Sylphie's friendship-bond with Jake. Mentioned only, never met on-page (Ch. 42).
 
-\*\*Sword Saint\*\* — A mortal associate of Aeon Clok's, brought to Aeon's attention by Villy; Aeon deliberately never made him a disciple ("he was already leading himself"), citing him as evidence of his own history of offering perspective rather than ownership (Ch. 43). Not met on-page.
+**Sword Saint** — A mortal associate of Aeon Clok's, brought to Aeon's attention by Villy; Aeon deliberately never made him a disciple ("he was already leading himself"), citing him as evidence of his own history of offering perspective rather than ownership (Ch. 43). Not met on-page.
 
-\*\*Yip of Yore\*\* — Mentioned only, never met or further explained: a holder of a Nevermore record described as "stolen," which Phill initially hoped Billy might beat after Jake's (Ch. 11). Not referenced again after the early chapters.
+**Yip of Yore** — Mentioned only, never met or further explained: a holder of a Nevermore record described as "stolen," which Phill initially hoped Billy might beat after Jake's (Ch. 11). Not referenced again after the early chapters.
 
-\*\*The Chief Healer (Nevermore; unnamed, female)\*\* — The healer who supervised the Phill/Jake duel's aftermath and imposed the post-duel medical embargo (from nc\_021–023). At Ch. 70 she realizes the "four to six hours followed by reevaluation" had long expired because everyone slept through the night. She rescans both men ("Repairs stable. No delayed structural complications. Mana circulation normal enough. Record stress has settled.") and clears them for normal activity, alternate forms, mild experimentation and "consensual touch studies," but no high-intensity combat that day without a recheck and no restarting the duel. She has an uncanny knack for shouting "CORRECT" from off-room. Phill adds her to Vex-chat as a system user only, deliberately kept out of every group chat, so she cannot see the team's messages (per Phill's OOC clarification). Her response: "If this becomes a second administrative system, I am blaming you" (Ch. 70).
+**The Chief Healer (Nevermore; unnamed, female)** — The healer who supervised the Phill/Jake duel's aftermath and imposed the post-duel medical embargo (from nc_021–023). At Ch. 70 she realizes the "four to six hours followed by reevaluation" had long expired because everyone slept through the night. She rescans both men ("Repairs stable. No delayed structural complications. Mana circulation normal enough. Record stress has settled.") and clears them for normal activity, alternate forms, mild experimentation and "consensual touch studies," but no high-intensity combat that day without a recheck and no restarting the duel. She has an uncanny knack for shouting "CORRECT" from off-room. Phill adds her to Vex-chat as a system user only, deliberately kept out of every group chat, so she cannot see the team's messages (per Phill's OOC clarification). Her response: "If this becomes a second administrative system, I am blaming you" (Ch. 70).
 
-\*\*Duskleaf\*\* — Meira's patron god; she is his Chosen and principal disciple. Mentioned only, never on-page. At Ch. 72 Phill and Jake joke about whether he felt Meira's ear trial through the Chosen bond; Jake thinks not.
+**Duskleaf** — Meira's patron god; she is his Chosen and principal disciple. Mentioned only, never on-page. At Ch. 72 Phill and Jake joke about whether he felt Meira's ear trial through the Chosen bond; Jake thinks not.
 
-\---
+---
 
-\#\# Notes on ambiguous or unconfirmed material
+## Notes on ambiguous or unconfirmed material
 
-A small number of items in the source ledgers were flagged as genuinely unresolved or unconfirmed and are deliberately \*\*not\*\* resolved by invention in this document:
+A small number of items in the source ledgers were flagged as genuinely unresolved or unconfirmed and are deliberately **not** resolved by invention in this document:
 
-\- \*\*\[RESOLVED, Ch. 57\] Two versions of "Artemis" shared the same name\*\* — both Artemis (Mira's mentor, the real goddess) and the independent (formerly Colosseum-image) Artemis kept the name "Artemis" through Chapter 56, an acknowledged in-story practical problem (Jake: "yelling 'Artemis' in a fight... sounds suboptimal"). At Chapter 57, the independent Artemis accepts the name "Art," resolving the collision going forward. Chapters 1–56 still correctly use "Artemis"/"Young Artemis"/"Goddess Artemis" for their respective referents at the time.  
-\- \*\*Blue's ultimate personhood ruling\*\* remains explicitly "Unresolved / not applicable under current structure" even after her full independence — the System recognizes her as a Unique Lifeform, but the deeper philosophical question was deliberately left open by the source material, not answered.  
-\- \*\*\[RESOLVED (confession), STILL OPEN (outcome), Ch. 63/66\] Eve's confession to Phill\*\* — for most of the archive (Chapters 1–62), the single largest open romantic thread, and it never occurred on-page in that stretch. At Chapter 63, Eve directly confesses to Phill; at Chapter 66, Phill gives her an honest deferral — that he is "going to need some time" before considering how their relationship will change, "if at all" — citing the recency of formalizing his relationship with Art. \*\*The relationship's ultimate shape remains genuinely open and unresolved as of Chapter 72\*\*, the current end of the archive. There is no verbal progress in Ch. 68–72, though the Ch. 69 hair-stroking moment shows that physical closeness has grown. Any future continuation should treat this as an open thread awaiting further developments, not as either a resolved romance or a closed door.  
-\- \*\*The exact segment/chapter of two Transcendence-chain details\*\* (the precise moment \[Desolation of Connection\]'s possibility-severing capability was formally consolidated into the "4 Transcendences" count, and the exact in-fiction, on-page appearance of the title string \[Colosseum of Mortals: True Grand Champion\]) were flagged in \`bible\_delta\_log.md\` as never explicitly shown on-page, even though the underlying achievements are complete. Do not invent an on-page scene for either.  
-\- \*\*A permanent, undocumented content gap\*\* exists in the source record between two of the original chat sessions (documented in \`ooc\_ledger.md\` as the "Flirt Eve → FE2" gap). It falls within the range now covered by Chapters 38–43 (Aeon Clok's introduction and offer). The surviving chapter text reads as continuous with no visible seam, but the underlying raw transcript for a short stretch is permanently lost. This document does not attempt to reconstruct or flag specific missing scenes within those chapters, since the chapter-writing pass already worked from what text survives — noted here only for full transparency.  
-\- \*\*\[NEW, Ch. 65–66\] Phill's precognitive/retrocausal ability\*\* — genuinely confirmed to exist via rigorous, witnessed, sealed-prediction experiments, but its underlying mechanism is explicitly and deliberately left unresolved in the source material (candidate explanations floated on-page: precognition, retrocausal information transfer, Record recursion, a Bloodline effect, or "something considerably stranger," per Aeon Clok). Do not invent or imply a mechanism; treat this as a live, standing mystery. \*\*Later correction:\*\* this was the historical Ch. 65–66 state. Later raw live canon resolves the mechanic as \`\[Precognative Analysis — Transcendent\]\`; see RC-35. The full mechanics remain outside character knowledge.  
-\- \*\*\[NEW, Ch. 67\] Meira Dawnleaf\*\* is a brand-new character as of the current final chapter — her role, and the shape of any relationship she develops with the party, is genuinely just beginning and unwritten beyond her introduction. Do not extrapolate her future arc. \*(Updated Ch. 72: she is now present in person and mid-trial in the ear study; see her section. Her future beyond the paused trial is still unwritten.)\*  
-\- \*\*\[NEW, Ch. 70\] Villy's "abridged" recap is not a source of fact.\*\* Two points in it conflict with established canon and should not override it: (1) he says the precognition was discovered "this morning," but the sealed-prediction experiments happened the previous day, before the party slept (the healer confirms they slept through the night); (2) he says Phill "stole my fangs" (Billy: "Two"), which went into Hubris "alongside a fang from Billy," whereas the earlier chapters log the fangs as torn from the C-grade Villy incarnation that became Billy. Whether Hubris has two fangs or three is flagged as ambiguous in \`ooc\_ledger.md\`; keep "Villy's and Billy's fangs" unless a source clarifies.  
-\- \*\*\[NEW, Ch. 72\] End of the captured record.\*\* The second continuation export ends after turn 89; turn 90 (both Phill's prompt and the reply) was never captured. Chapter 72's ending, with Meira's trial paused mid-break, is the edge of the record, not an in-world stopping point. Do not reconstruct what came next.
+- **[RESOLVED, Ch. 57] Two versions of "Artemis" shared the same name** — both Artemis (Mira's mentor, the real goddess) and the independent (formerly Colosseum-image) Artemis kept the name "Artemis" through Chapter 56, an acknowledged in-story practical problem (Jake: "yelling 'Artemis' in a fight... sounds suboptimal"). At Chapter 57, the independent Artemis accepts the name "Art," resolving the collision going forward. Chapters 1–56 still correctly use "Artemis"/"Young Artemis"/"Goddess Artemis" for their respective referents at the time.  
+- **Blue's ultimate personhood ruling** remains explicitly "Unresolved / not applicable under current structure" even after her full independence — the System recognizes her as a Unique Lifeform, but the deeper philosophical question was deliberately left open by the source material, not answered.  
+- **[RESOLVED (confession), STILL OPEN (outcome), Ch. 63/66] Eve's confession to Phill** — for most of the archive (Chapters 1–62), the single largest open romantic thread, and it never occurred on-page in that stretch. At Chapter 63, Eve directly confesses to Phill; at Chapter 66, Phill gives her an honest deferral — that he is "going to need some time" before considering how their relationship will change, "if at all" — citing the recency of formalizing his relationship with Art. **The relationship's ultimate shape remains genuinely open and unresolved as of Chapter 72**, the current end of the archive. There is no verbal progress in Ch. 68–72, though the Ch. 69 hair-stroking moment shows that physical closeness has grown. Any future continuation should treat this as an open thread awaiting further developments, not as either a resolved romance or a closed door.  
+- **The exact segment/chapter of two Transcendence-chain details** (the precise moment [Desolation of Connection]'s possibility-severing capability was formally consolidated into the "4 Transcendences" count, and the exact in-fiction, on-page appearance of the title string [Colosseum of Mortals: True Grand Champion]) were flagged in `bible_delta_log.md` as never explicitly shown on-page, even though the underlying achievements are complete. Do not invent an on-page scene for either.  
+- **A permanent, undocumented content gap** exists in the source record between two of the original chat sessions (documented in `ooc_ledger.md` as the "Flirt Eve → FE2" gap). It falls within the range now covered by Chapters 38–43 (Aeon Clok's introduction and offer). The surviving chapter text reads as continuous with no visible seam, but the underlying raw transcript for a short stretch is permanently lost. This document does not attempt to reconstruct or flag specific missing scenes within those chapters, since the chapter-writing pass already worked from what text survives — noted here only for full transparency.  
+- **[NEW, Ch. 65–66] Phill's precognitive/retrocausal ability** — genuinely confirmed to exist via rigorous, witnessed, sealed-prediction experiments, but its underlying mechanism is explicitly and deliberately left unresolved in the source material (candidate explanations floated on-page: precognition, retrocausal information transfer, Record recursion, a Bloodline effect, or "something considerably stranger," per Aeon Clok). Do not invent or imply a mechanism; treat this as a live, standing mystery. **Later correction:** this was the historical Ch. 65–66 state. Later raw live canon resolves the mechanic as `[Precognative Analysis — Transcendent]`; see RC-35. The full mechanics remain outside character knowledge.  
+- **[NEW, Ch. 67] Meira Dawnleaf** is a brand-new character as of the current final chapter — her role, and the shape of any relationship she develops with the party, is genuinely just beginning and unwritten beyond her introduction. Do not extrapolate her future arc. *(Updated Ch. 72: she is now present in person and mid-trial in the ear study; see her section. Her future beyond the paused trial is still unwritten.)*  
+- **[NEW, Ch. 70] Villy's "abridged" recap is not a source of fact.** Two points in it conflict with established canon and should not override it: (1) he says the precognition was discovered "this morning," but the sealed-prediction experiments happened the previous day, before the party slept (the healer confirms they slept through the night); (2) he says Phill "stole my fangs" (Billy: "Two"), which went into Hubris "alongside a fang from Billy," whereas the earlier chapters log the fangs as torn from the C-grade Villy incarnation that became Billy. Whether Hubris has two fangs or three is flagged as ambiguous in `ooc_ledger.md`; keep "Villy's and Billy's fangs" unless a source clarifies.  
+- **[NEW, Ch. 72] End of the captured record.** The second continuation export ends after turn 89; turn 90 (both Phill's prompt and the reply) was never captured. Chapter 72's ending, with Meira's trial paused mid-break, is the edge of the record, not an in-world stopping point. Do not reconstruct what came next.
 
-\---
+---
 
-\#\# Sync / merge audit history  
-\*\*The character entries above are the current reference. The sections below preserve how live changes were merged over time; they are audit history and should not be layered over a stale base entry to determine present state.\*\*
+## Sync / merge audit history  
+**The character entries above are the current reference. The sections below preserve how live changes were merged over time; they are audit history and should not be layered over a stale base entry to determine present state.**
 
-\#\# Live Canon Continuation — CP-20260929-001
+## Live Canon Continuation — CP-20260929-001
 
-\*\*Art / Phill:\*\* The earlier exploratory romantic state has advanced. Phill explicitly told Art that he loves her, after deliberately waiting until he meant it; Art reciprocated. Their girlfriend/boyfriend relationship is therefore now explicitly mutual love, not merely mutual attraction or an experiment. Mira is aware and comfortable with the relationship; Mira and Art both openly identify as Phill's girlfriends without either relationship being treated as a replacement for the other.
+**Art / Phill:** The earlier exploratory romantic state has advanced. Phill explicitly told Art that he loves her, after deliberately waiting until he meant it; Art reciprocated. Their girlfriend/boyfriend relationship is therefore now explicitly mutual love, not merely mutual attraction or an experiment. Mira is aware and comfortable with the relationship; Mira and Art both openly identify as Phill's girlfriends without either relationship being treated as a replacement for the other.
 
-\*\*Blue:\*\* Blue explicitly reaffirmed that her presence inside Phill's awareness is chosen: she missed being there and described herself as "not trapped, not needed" but there because she wants to be. This is consistent with, and strengthens, the existing independence ruling rather than reversing it.
+**Blue:** Blue explicitly reaffirmed that her presence inside Phill's awareness is chosen: she missed being there and described herself as "not trapped, not needed" but there because she wants to be. This is consistent with, and strengthens, the existing independence ruling rather than reversing it.
 
-\*\*Mira / Art / Phill — extreme-risk disclosure:\*\* After revisiting Phill's near-death duel with Jake, Mira made the durable boundary explicit: she understands why Phill did not want loved ones functioning as accidental referees, but future extreme-risk situations should be disclosed sufficiently for her to make her own choice about whether to watch, leave, wait outside, etc. Art agreed. This is an autonomy/disclosure expectation, not a standing veto over Phill's fights.
+**Mira / Art / Phill — extreme-risk disclosure:** After revisiting Phill's near-death duel with Jake, Mira made the durable boundary explicit: she understands why Phill did not want loved ones functioning as accidental referees, but future extreme-risk situations should be disclosed sufficiently for her to make her own choice about whether to watch, leave, wait outside, etc. Art agreed. This is an autonomy/disclosure expectation, not a standing veto over Phill's fights.
 
-\*\*Sylphie / Vex:\*\* Sylphie now has speech-to-text access to Vex-chat and was welcomed into the friends' group chat. Phill explicitly supports her autonomy to use the chat functionality.
+**Sylphie / Vex:** Sylphie now has speech-to-text access to Vex-chat and was welcomed into the friends' group chat. Phill explicitly supports her autonomy to use the chat functionality.
 
-\*\*Valdemar:\*\* Valdemar learned the current affection-study protocol, accepted its participant-directed safeguards, volunteered as a participant, and agreed to ask willing Valhal humans/elves about voluntary participation.
+**Valdemar:** Valdemar learned the current affection-study protocol, accepted its participant-directed safeguards, volunteered as a participant, and agreed to ask willing Valhal humans/elves about voluntary participation.
 
-\*\*Current-edge note:\*\* The live continuation ends in a Nevermore lodging/lobby shopping-prep scene. Exact numbered Nevermore floor/city checkpoint remains unresolved and must not be inferred from this character file  
-\---  
-\#\# Live Canon Sync — SYNC-20260930-001  
-\*\*Checkpoint range:\*\* CP-20260929-002 → CP-20260930-002.
+**Current-edge note:** The live continuation ends in a Nevermore lodging/lobby shopping-prep scene. Exact numbered Nevermore floor/city checkpoint remains unresolved and must not be inferred from this character file  
+---  
+## Live Canon Sync — SYNC-20260930-001  
+**Checkpoint range:** CP-20260929-002 → CP-20260930-002.
 
-\#\#\# Phill  
-\- Phill now has seven purchased high-grade hunting/concealment sets whose set-synergy and equipment-stat relationships he can preserve while the physical pieces remain stored. His native attributes remain unchanged; the detailed numbers and exact title mechanics live in \`02\_Phill\_Stat\_Sheet.md\`.  
-\- Phill's relationship with Aeon gained a new playful but meaningful beat: Aeon created an \*\*independent temporal clone of Phill\*\* for a prank. Aeon asked Phill not to emancipate the temporary duplicate; Phill complied. In exchange, Phill owes Aeon an explanation of the still-unresolved prediction phenomenon. The mechanism of that phenomenon remains unknown and no new skill/title is inferred.  
-\- Phill secretly matched the amount Mira and Jake originally paid for Art's bespoke bow and asked the unnamed bowyer not to tell them. This is private Phill↔bowyer knowledge.  
-\- Phill explicitly frames Jake as friend/brother-like peer, not romantic rival. His experimental date with Goddess Artemis was not undertaken to prove superiority over Jake.
+### Phill  
+- Phill now has seven purchased high-grade hunting/concealment sets whose set-synergy and equipment-stat relationships he can preserve while the physical pieces remain stored. His native attributes remain unchanged; the detailed numbers and exact title mechanics live in `02_Phill_Stat_Sheet.md`.  
+- Phill's relationship with Aeon gained a new playful but meaningful beat: Aeon created an **independent temporal clone of Phill** for a prank. Aeon asked Phill not to emancipate the temporary duplicate; Phill complied. In exchange, Phill owes Aeon an explanation of the still-unresolved prediction phenomenon. The mechanism of that phenomenon remains unknown and no new skill/title is inferred.  
+- Phill secretly matched the amount Mira and Jake originally paid for Art's bespoke bow and asked the unnamed bowyer not to tell them. This is private Phill↔bowyer knowledge.  
+- Phill explicitly frames Jake as friend/brother-like peer, not romantic rival. His experimental date with Goddess Artemis was not undertaken to prove superiority over Jake.
 
-\#\#\# Goddess Artemis  
-\- Artemis remains Jake's secure long-term girlfriend/partner and Mira's mentor/best friend.  
-\- Her transformation collar remains form-only for grade/status purposes; wolf form does not make her a C-grade incarnation.  
-\- Phill diagnosed a minute bias in Artemis's Mythical bow grip/riser that caused a slight wrist twist and shoulder lift. After a series of tiny paired upper/lower corrections and repeated Artemis-led tests, Artemis stopped the alteration when it felt right; Phill restored the reinforcement and Artemis confirmed the bias remained gone.  
-\- Artemis and Phill completed the first experimental date-swap trial with a real mutual hunt on Nevermore Floor 48\. Both described the date as excellent, especially because neither knew who would end as predator or prey.  
-\- \*\*Private current knowledge boundary:\*\* after the hunt, a handhold produced an unmistakable shudder from Artemis. Artemis and Phill explicitly declined to assign it a romantic meaning. Artemis identified several live possibilities (hunt/adrenaline/Records/transition from intensity/attraction or a mixture), with no conclusion. Under the pre-agreed date-swap rules, they ended/paused the date and agreed to disclose the event and uncertainty to Jake, Mira and Art. That disclosure has \*\*not yet happened\*\* at the current endpoint.  
-\- No Phill/Artemis romance is established. Artemis explicitly prioritizes friend-first continuity, continued hunting, ordinary fox/wolf comfort, and immediate communication if the relationship ever changes. She remains open in principle to another date only case-by-case after the current group discussion.
+### Goddess Artemis  
+- Artemis remains Jake's secure long-term girlfriend/partner and Mira's mentor/best friend.  
+- Her transformation collar remains form-only for grade/status purposes; wolf form does not make her a C-grade incarnation.  
+- Phill diagnosed a minute bias in Artemis's Mythical bow grip/riser that caused a slight wrist twist and shoulder lift. After a series of tiny paired upper/lower corrections and repeated Artemis-led tests, Artemis stopped the alteration when it felt right; Phill restored the reinforcement and Artemis confirmed the bias remained gone.  
+- Artemis and Phill completed the first experimental date-swap trial with a real mutual hunt on Nevermore Floor 48. Both described the date as excellent, especially because neither knew who would end as predator or prey.  
+- **Private current knowledge boundary:** after the hunt, a handhold produced an unmistakable shudder from Artemis. Artemis and Phill explicitly declined to assign it a romantic meaning. Artemis identified several live possibilities (hunt/adrenaline/Records/transition from intensity/attraction or a mixture), with no conclusion. Under the pre-agreed date-swap rules, they ended/paused the date and agreed to disclose the event and uncertainty to Jake, Mira and Art. That disclosure has **not yet happened** at the current endpoint.  
+- No Phill/Artemis romance is established. Artemis explicitly prioritizes friend-first continuity, continued hunting, ordinary fox/wolf comfort, and immediate communication if the relationship ever changes. She remains open in principle to another date only case-by-case after the current group discussion.
 
-\#\#\# Art  
-\- Art's bespoke livingwood bow commission is physically complete. The bow began with no prior bearer and was shaped around Art's own choices, fulfilling the identity/autonomy purpose of Mira and Jake's gift.  
-\- Phill caught a tiny repeatable asymmetry in the bow's unloaded return that would create meaningful long-range deviation; the bowyer corrected it before final finishing. Art then practiced extensively and reported the bow remained smooth and natural.  
-\- No bow name, exact wood species, rarity, dimensions, abilities or stats have been established; do not invent them.  
-\- Art took part in the first experimental date swap with Jake and Mira. She enjoyed the individually tailored hunt-course/food date and is independently open to future dates with Jake case-by-case. Her consent never stands in for Mira's.
+### Art  
+- Art's bespoke livingwood bow commission is physically complete. The bow began with no prior bearer and was shaped around Art's own choices, fulfilling the identity/autonomy purpose of Mira and Jake's gift.  
+- Phill caught a tiny repeatable asymmetry in the bow's unloaded return that would create meaningful long-range deviation; the bowyer corrected it before final finishing. Art then practiced extensively and reported the bow remained smooth and natural.  
+- No bow name, exact wood species, rarity, dimensions, abilities or stats have been established; do not invent them.  
+- Art took part in the first experimental date swap with Jake and Mira. She enjoyed the individually tailored hunt-course/food date and is independently open to future dates with Jake case-by-case. Her consent never stands in for Mira's.
 
-\#\#\# Jake  
-\- The extended Phill/Jake hand-contact wager is fully resolved. Phill had already won the original paw/handholding portion; the residual lose-vs-draw condition ended as a Jake loss when it was later noticed that Jake had stopped contact and crossed his arms during the earlier "shoot me" sequence.  
-\- Jake planned and completed a first experimental date with Mira and Art. Both women separately reported enjoying it and being open to possible future dates case-by-case. No unexpected romantic/intimate development was reported on that date.  
-\- Jake does \*\*not\*\* yet know about Artemis's private post-date shudder/uncertainty with Phill at the current endpoint.
+### Jake  
+- The extended Phill/Jake hand-contact wager is fully resolved. Phill had already won the original paw/handholding portion; the residual lose-vs-draw condition ended as a Jake loss when it was later noticed that Jake had stopped contact and crossed his arms during the earlier "shoot me" sequence.  
+- Jake planned and completed a first experimental date with Mira and Art. Both women separately reported enjoying it and being open to possible future dates case-by-case. No unexpected romantic/intimate development was reported on that date.  
+- Jake does **not** yet know about Artemis's private post-date shudder/uncertainty with Phill at the current endpoint.
 
-\#\#\# Mira  
-\- Mira took part in the first experimental date swap with Jake and Art. She enjoyed it and is independently open to possible future dates with Jake case-by-case. Her consent never spends Art's consent.  
-\- Mira does \*\*not\*\* yet know about Artemis's private post-date shudder/uncertainty with Phill at the current endpoint.
+### Mira  
+- Mira took part in the first experimental date swap with Jake and Art. She enjoyed it and is independently open to possible future dates with Jake case-by-case. Her consent never spends Art's consent.  
+- Mira does **not** yet know about Artemis's private post-date shudder/uncertainty with Phill at the current endpoint.
 
-\#\#\# Aeon Clok  
-\- Aeon willingly helped Phill execute a temporal prank using an independent temporary temporal duplicate of Phill. He asked Phill not to emancipate the duplicate; Phill respected that request.  
-\- Aeon's price was an explanation of Phill's prediction phenomenon. Phill agreed. This is an outstanding knowledge-debt, not evidence that the phenomenon's mechanism is already known.
+### Aeon Clok  
+- Aeon willingly helped Phill execute a temporal prank using an independent temporary temporal duplicate of Phill. He asked Phill not to emancipate the duplicate; Phill respected that request.  
+- Aeon's price was an explanation of Phill's prediction phenomenon. Phill agreed. This is an outstanding knowledge-debt, not evidence that the phenomenon's mechanism is already known.
 
-\#\#\# Seshra Veyl  
-\*\*New recurring character.\*\* C-grade naga known personally by Villy and known-of by Goddess Artemis. In combat form she has no arms and performs archery through tail bracing, jaw draw and whole-body rotation. Established characterization is obsessive about consistency and mildly unpleasant, while still being a genuinely skilled archer.  
-\- Phill wants an introduction to study natural snake archery and may offer to build Seshra a bow without charge in exchange for the learning opportunity.  
-\- Artemis wants to observe that study if Seshra consents.  
-\- No meeting, commission, bow design, date or course has yet occurred; do not extrapolate further personality/history.
+### Seshra Veyl  
+**New recurring character.** C-grade naga known personally by Villy and known-of by Goddess Artemis. In combat form she has no arms and performs archery through tail bracing, jaw draw and whole-body rotation. Established characterization is obsessive about consistency and mildly unpleasant, while still being a genuinely skilled archer.  
+- Phill wants an introduction to study natural snake archery and may offer to build Seshra a bow without charge in exchange for the learning opportunity.  
+- Artemis wants to observe that study if Seshra consents.  
+- No meeting, commission, bow design, date or course has yet occurred; do not extrapolate further personality/history.
 
-\#\#\# Date-swap framework  
+### Date-swap framework  
 The first trial established a durable consent framework among Phill, Mira, Art, Jake and Goddess Artemis:  
-\- consent is individual and occasion-specific; Mira and Art are independent people, never a package deal;  
-\- a successful date creates no standing permission or automatic rotation;  
-\- future dates may be suggested case-by-case;  
-\- if feelings begin developing, the relevant date/swap pauses and the group discusses it without shame or treating feelings as wrongdoing;  
-\- if unexpected kissing or comparable physical intimacy begins mid-date, the date ends and a group discussion occurs before anything continues.
+- consent is individual and occasion-specific; Mira and Art are independent people, never a package deal;  
+- a successful date creates no standing permission or automatic rotation;  
+- future dates may be suggested case-by-case;  
+- if feelings begin developing, the relevant date/swap pauses and the group discusses it without shame or treating feelings as wrongdoing;  
+- if unexpected kissing or comparable physical intimacy begins mid-date, the date ends and a group discussion occurs before anything continues.
 
-\---  
-\#\# Live Canon Sync — SYNC-20260930-001  
-\*\*Checkpoint range:\*\* CP-20260929-002 → CP-20260930-002.
+---  
+## Live Canon Sync — SYNC-20260930-001  
+**Checkpoint range:** CP-20260929-002 → CP-20260930-002.
 
-\#\#\# Phill  
-\- Phill now has seven purchased high-grade hunting/concealment sets whose set-synergy and equipment-stat relationships he can preserve while the physical pieces remain stored. Detailed mechanics live in \`02\_Phill\_Stat\_Sheet.md\` and \`07\_Rules\_and\_System\_Mechanics.md\`.  
-\- Aeon created an independent temporary temporal duplicate of Phill for a prank. Aeon asked Phill not to emancipate it; Phill complied. In exchange Phill owes Aeon an explanation of the still-unresolved prediction phenomenon. No mechanism is established.  
-\- Private knowledge: Phill secretly matched the amount Mira and Jake originally paid for Art's bespoke bow and asked the unnamed bowyer not to tell them.  
-\- Phill explicitly frames Jake as his friend/brother-like peer, not a romantic rival; the experimental date with Goddess Artemis was not undertaken to prove superiority over Jake.
+### Phill  
+- Phill now has seven purchased high-grade hunting/concealment sets whose set-synergy and equipment-stat relationships he can preserve while the physical pieces remain stored. Detailed mechanics live in `02_Phill_Stat_Sheet.md` and `07_Rules_and_System_Mechanics.md`.  
+- Aeon created an independent temporary temporal duplicate of Phill for a prank. Aeon asked Phill not to emancipate it; Phill complied. In exchange Phill owes Aeon an explanation of the still-unresolved prediction phenomenon. No mechanism is established.  
+- Private knowledge: Phill secretly matched the amount Mira and Jake originally paid for Art's bespoke bow and asked the unnamed bowyer not to tell them.  
+- Phill explicitly frames Jake as his friend/brother-like peer, not a romantic rival; the experimental date with Goddess Artemis was not undertaken to prove superiority over Jake.
 
-\#\#\# Goddess Artemis  
-\- Artemis remains Jake's secure long-term girlfriend/partner and Mira's mentor/best friend.  
-\- Her transformation collar changes form only; wolf form does not reduce her divine grade/status.  
-\- Phill diagnosed a minute bias in Artemis's Mythical bow grip/riser. After tiny paired corrections with Artemis testing between passes, Artemis stopped the alteration when it felt right; Phill restored reinforcement and Artemis confirmed the correction held.  
-\- Artemis and Phill completed the first experimental date-swap trial with a real mutual hunt on Nevermore Floor 48\. Both described the date as excellent and valued the genuine uncertainty over who would end as predator or prey.  
-\- \*\*Private current knowledge boundary:\*\* after the hunt, holding Phill's hand produced an unmistakable shudder from Artemis. Artemis and Phill explicitly declined to assign it a romantic meaning. The cause remains unresolved. Under the pre-agreed rules they ended/paused the date and agreed to disclose it to Jake, Mira and Art. That disclosure has \*\*not yet happened\*\* at the current endpoint.  
-\- No Phill/Artemis romance is established. Artemis prioritizes friend-first continuity, continued hunting/friendship, ordinary fox/wolf comfort, and immediate communication if anything changes. She is open in principle to another date only case-by-case after the current group discussion.
+### Goddess Artemis  
+- Artemis remains Jake's secure long-term girlfriend/partner and Mira's mentor/best friend.  
+- Her transformation collar changes form only; wolf form does not reduce her divine grade/status.  
+- Phill diagnosed a minute bias in Artemis's Mythical bow grip/riser. After tiny paired corrections with Artemis testing between passes, Artemis stopped the alteration when it felt right; Phill restored reinforcement and Artemis confirmed the correction held.  
+- Artemis and Phill completed the first experimental date-swap trial with a real mutual hunt on Nevermore Floor 48. Both described the date as excellent and valued the genuine uncertainty over who would end as predator or prey.  
+- **Private current knowledge boundary:** after the hunt, holding Phill's hand produced an unmistakable shudder from Artemis. Artemis and Phill explicitly declined to assign it a romantic meaning. The cause remains unresolved. Under the pre-agreed rules they ended/paused the date and agreed to disclose it to Jake, Mira and Art. That disclosure has **not yet happened** at the current endpoint.  
+- No Phill/Artemis romance is established. Artemis prioritizes friend-first continuity, continued hunting/friendship, ordinary fox/wolf comfort, and immediate communication if anything changes. She is open in principle to another date only case-by-case after the current group discussion.
 
-\#\#\# Art  
-\- Art's bespoke livingwood bow commission is physically complete and fulfilled the identity/autonomy purpose of Mira and Jake's gift.  
-\- Phill caught a tiny repeatable asymmetry in the bow's return; the bowyer corrected it before final finishing. Art practiced extensively afterward and likes the finished bow.  
-\- No bow name, exact wood species, rarity, dimensions, abilities or stats are established.  
-\- Art took part in the first experimental date swap with Jake and Mira. She enjoyed the tailored hunt-course/food date and is independently open to future dates with Jake case-by-case. Her consent never stands in for Mira's.
+### Art  
+- Art's bespoke livingwood bow commission is physically complete and fulfilled the identity/autonomy purpose of Mira and Jake's gift.  
+- Phill caught a tiny repeatable asymmetry in the bow's return; the bowyer corrected it before final finishing. Art practiced extensively afterward and likes the finished bow.  
+- No bow name, exact wood species, rarity, dimensions, abilities or stats are established.  
+- Art took part in the first experimental date swap with Jake and Mira. She enjoyed the tailored hunt-course/food date and is independently open to future dates with Jake case-by-case. Her consent never stands in for Mira's.
 
-\#\#\# Jake  
-\- The extended Phill/Jake contact wager is fully resolved. Phill had already won the original paw/handholding portion; the residual lose-vs-draw condition ended as a Jake loss when it was later noticed that Jake had stopped contact and crossed his arms during the earlier "shoot me" sequence.  
-\- Jake completed a first experimental date with Mira and Art. Both women separately reported enjoying it and being open to possible future dates case-by-case. No unexpected romantic/intimate development was reported.  
-\- Jake does \*\*not\*\* yet know about Artemis's private post-date shudder/uncertainty with Phill.
+### Jake  
+- The extended Phill/Jake contact wager is fully resolved. Phill had already won the original paw/handholding portion; the residual lose-vs-draw condition ended as a Jake loss when it was later noticed that Jake had stopped contact and crossed his arms during the earlier "shoot me" sequence.  
+- Jake completed a first experimental date with Mira and Art. Both women separately reported enjoying it and being open to possible future dates case-by-case. No unexpected romantic/intimate development was reported.  
+- Jake does **not** yet know about Artemis's private post-date shudder/uncertainty with Phill.
 
-\#\#\# Mira  
-\- Mira took part in the first experimental date swap with Jake and Art. She enjoyed it and is independently open to possible future dates with Jake case-by-case. Her consent never spends Art's consent.  
-\- Mira does \*\*not\*\* yet know about Artemis's private post-date shudder/uncertainty with Phill.
+### Mira  
+- Mira took part in the first experimental date swap with Jake and Art. She enjoyed it and is independently open to possible future dates with Jake case-by-case. Her consent never spends Art's consent.  
+- Mira does **not** yet know about Artemis's private post-date shudder/uncertainty with Phill.
 
-\#\#\# Aeon Clok  
-\- Aeon willingly helped Phill execute the temporal prank using an independent temporary duplicate of Phill. He asked Phill not to emancipate it; Phill respected that request.  
-\- Aeon's price was an explanation of Phill's prediction phenomenon. Phill agreed. This is an outstanding knowledge-debt, not evidence that the mechanism is already known.
+### Aeon Clok  
+- Aeon willingly helped Phill execute the temporal prank using an independent temporary duplicate of Phill. He asked Phill not to emancipate it; Phill respected that request.  
+- Aeon's price was an explanation of Phill's prediction phenomenon. Phill agreed. This is an outstanding knowledge-debt, not evidence that the mechanism is already known.
 
-\#\#\# Seshra Veyl  
-\*\*New recurring character.\*\* C-grade naga known personally by Villy and known-of by Goddess Artemis. In combat form she has no arms and performs archery through tail bracing, jaw draw and whole-body rotation. Established characterization: obsessive about consistency and mildly unpleasant, while still being a genuinely skilled archer.  
-\- Phill wants an introduction to study natural snake archery and may offer to build Seshra a bow without charge in exchange for the learning opportunity.  
-\- Artemis wants to observe if Seshra consents.  
-\- No meeting, commission, bow design or course has yet occurred.
+### Seshra Veyl  
+**New recurring character.** C-grade naga known personally by Villy and known-of by Goddess Artemis. In combat form she has no arms and performs archery through tail bracing, jaw draw and whole-body rotation. Established characterization: obsessive about consistency and mildly unpleasant, while still being a genuinely skilled archer.  
+- Phill wants an introduction to study natural snake archery and may offer to build Seshra a bow without charge in exchange for the learning opportunity.  
+- Artemis wants to observe if Seshra consents.  
+- No meeting, commission, bow design or course has yet occurred.
 
-\#\#\# Date-swap framework  
-\- Consent is individual and occasion-specific; Mira and Art are independent people, never a package deal.  
-\- A successful date creates no standing permission or automatic rotation.  
-\- Future dates may be suggested case-by-case.  
-\- If feelings begin developing, the arrangement pauses for an honest group discussion without shame.  
-\- If unexpected kissing or comparable physical intimacy begins mid-date, that date ends and a group discussion occurs before anything continues.  
+### Date-swap framework  
+- Consent is individual and occasion-specific; Mira and Art are independent people, never a package deal.  
+- A successful date creates no standing permission or automatic rotation.  
+- Future dates may be suggested case-by-case.  
+- If feelings begin developing, the arrangement pauses for an honest group discussion without shame.  
+- If unexpected kissing or comparable physical intimacy begins mid-date, that date ends and a group discussion occurs before anything continues.  
 .
 
-\---
+---
 
-\#\# Live Canon Sync — SYNC-20261001-001  
-\*\*Checkpoint range:\*\* CP-20261001-001 → CP-20261001-002.    
-\*\*Coverage note:\*\* the facts below are merged because they are supported by the durable checkpoints and active-session context. The older \`COVERAGE-REPAIR-20260930-001\` remains unresolved, and CP-20261001-001 itself did not have raw-message-level source coverage after context compaction. Do not treat this sync as proof that the older affected source spans were exhaustively audited.
+## Live Canon Sync — SYNC-20261001-001  
+**Checkpoint range:** CP-20261001-001 → CP-20261001-002.    
+**Coverage note:** the facts below are merged because they are supported by the durable checkpoints and active-session context. The older `COVERAGE-REPAIR-20260930-001` remains unresolved, and CP-20261001-001 itself did not have raw-message-level source coverage after context compaction. Do not treat this sync as proof that the older affected source spans were exhaustively audited.
 
-\#\#\# Phill  
-\- Phill and Jake completed an intentionally, explicitly platonic/brother-like date. They directly affirmed love for each other in the best-friend/brother sense. Phill's favorite part of Jake's half was feeling loved; Jake judged Phill's half better tailored to him. A second platonic date is wanted in principle but unscheduled.  
-\- New background: Phill's parents were dance instructors/competitive dancers. Phill has a real dance foundation and later improved further through dancing with Mira in forests.  
-\- Phill taught Jake to lead properly. This is currently a secret from Goddess Artemis, Mira and Art because Jake intends to surprise Artemis during later group dancing.  
-\- Phill remains firm that Jake is his friend, not a romantic rival. Artemis's unexplained post-date reaction does not change that.  
-\- Phill and Art have mutually acknowledged interest in a possible future further physical step. Nothing is scheduled; fresh discussion/consent is required first, and Mira's role is honest inclusion rather than veto.  
-\- Phill likes strong, competitive, competent women and does not require himself to occupy a dominant role in fantasy/roleplay.  
-\- Phill and Mira now share explicit interest in consensual roleplay. A mutually appealing premise is Phill as a newly initiated hunter eager to please and Mira as an experienced elf instructor who has become somewhat too fond of one student. This is fantasy/play, not an in-world historical claim and not standing consent to escalation.
+### Phill  
+- Phill and Jake completed an intentionally, explicitly platonic/brother-like date. They directly affirmed love for each other in the best-friend/brother sense. Phill's favorite part of Jake's half was feeling loved; Jake judged Phill's half better tailored to him. A second platonic date is wanted in principle but unscheduled.  
+- New background: Phill's parents were dance instructors/competitive dancers. Phill has a real dance foundation and later improved further through dancing with Mira in forests.  
+- Phill taught Jake to lead properly. This is currently a secret from Goddess Artemis, Mira and Art because Jake intends to surprise Artemis during later group dancing.  
+- Phill remains firm that Jake is his friend, not a romantic rival. Artemis's unexplained post-date reaction does not change that.  
+- Phill and Art have mutually acknowledged interest in a possible future further physical step. Nothing is scheduled; fresh discussion/consent is required first, and Mira's role is honest inclusion rather than veto.  
+- Phill likes strong, competitive, competent women and does not require himself to occupy a dominant role in fantasy/roleplay.  
+- Phill and Mira now share explicit interest in consensual roleplay. A mutually appealing premise is Phill as a newly initiated hunter eager to please and Mira as an experienced elf instructor who has become somewhat too fond of one student. This is fantasy/play, not an in-world historical claim and not standing consent to escalation.
 
-\#\#\# Mira  
-\- Mira now explicitly knows she is attracted to Art and wants Art close for reasons independent of Phill. She describes the feeling as more than "a friend I enjoy kissing" but is \*\*not\*\* ready to call it love.  
-\- Mira and Art deliberately kissed, both liked it, and continued kissing by choice. They have not adopted a girlfriend label with each other.  
-\- Mira's current shared formulation with Art is: \*\*"Not love. Not nothing. Something ours. That we're choosing to explore."\*\*  
-\- Mira's boundary is explicit: Phill may enjoy or say he finds Mira/Art kissing attractive, but must not turn their connection into a performance or push them faster because he likes watching.  
-\- Mira accepts the private Phill/Art little-elf / "Sir" dynamic. Seeing them have something clearly theirs made her a little emotional because it was new, but she does not feel pushed out and likes seeing Art happy.  
-\- Mira does not interpret occasional jealousy as proof that she is loved less or as a reason to compete with Art.  
-\- Mira is interested in consensual roleplay with Phill when she retains her own agency and both improvise together; she does not want a rigid script handed to her to perform.
+### Mira  
+- Mira now explicitly knows she is attracted to Art and wants Art close for reasons independent of Phill. She describes the feeling as more than "a friend I enjoy kissing" but is **not** ready to call it love.  
+- Mira and Art deliberately kissed, both liked it, and continued kissing by choice. They have not adopted a girlfriend label with each other.  
+- Mira's current shared formulation with Art is: **"Not love. Not nothing. Something ours. That we're choosing to explore."**  
+- Mira's boundary is explicit: Phill may enjoy or say he finds Mira/Art kissing attractive, but must not turn their connection into a performance or push them faster because he likes watching.  
+- Mira accepts the private Phill/Art little-elf / "Sir" dynamic. Seeing them have something clearly theirs made her a little emotional because it was new, but she does not feel pushed out and likes seeing Art happy.  
+- Mira does not interpret occasional jealousy as proof that she is loved less or as a reason to compete with Art.  
+- Mira is interested in consensual roleplay with Phill when she retains her own agency and both improvise together; she does not want a rigid script handed to her to perform.
 
-\#\#\# Art  
-\- Art now explicitly knows she is attracted to Mira and wants Mira close for reasons independent of Phill. She would seek Mira out, talk with her, hold her hand and kiss her even without Phill present.  
-\- Art is \*\*not\*\* ready to say she loves Mira, though she thinks she could get there. She has not adopted a girlfriend label with Mira.  
-\- Art and Phill have acknowledged mutual interest in possibly taking a further physical step in the future. "Interested" does not mean "do it now"; Art wants a discussion first about wants, no's, Mira's proximity and what happens afterward.  
-\- Art permitted Phill to use his private little-elf nicknames for her in front of Mira while still wanting them to feel like something that is theirs rather than public to everyone. Wider-group use is not established.  
-\- Art disclosed to Mira that her private name for Phill is \*\*"Sir."\*\* This is a chosen affectionate relationship shape and must not be generalized into diminished agency or a general hierarchy.  
-\- Art consensually discovered that she likes sucking Phill's offered fingers in a quiet affectionate context. This is a specific preference only and does not imply broader sexual consent.  
-\- Art wants an interactive little Vex tattoo someday; no design or placement is chosen.
+### Art  
+- Art now explicitly knows she is attracted to Mira and wants Mira close for reasons independent of Phill. She would seek Mira out, talk with her, hold her hand and kiss her even without Phill present.  
+- Art is **not** ready to say she loves Mira, though she thinks she could get there. She has not adopted a girlfriend label with Mira.  
+- Art and Phill have acknowledged mutual interest in possibly taking a further physical step in the future. "Interested" does not mean "do it now"; Art wants a discussion first about wants, no's, Mira's proximity and what happens afterward.  
+- Art permitted Phill to use his private little-elf nicknames for her in front of Mira while still wanting them to feel like something that is theirs rather than public to everyone. Wider-group use is not established.  
+- Art disclosed to Mira that her private name for Phill is **"Sir."** This is a chosen affectionate relationship shape and must not be generalized into diminished agency or a general hierarchy.  
+- Art consensually discovered that she likes sucking Phill's offered fingers in a quiet affectionate context. This is a specific preference only and does not imply broader sexual consent.  
+- Art wants an interactive little Vex tattoo someday; no design or placement is chosen.
 
-\#\#\# Jake  
-\- Jake now knows about Goddess Artemis's post-date shudder/uncertainty with Phill. He does not treat Phill as a rival and explicitly does not want Phill protecting him from discomfort; he wants honesty if anything changes.  
-\- During the Phill/Jake platonic date, Jake and Phill reaffirmed their brother-like bond. The date included object-shopping, dancing, dinner, a hunt/alchemy half and explicit trust exercises; do not reconstruct unrecorded intermediate beats of Phill's half.  
-\- Jake learned proper partner-dance leading from Phill. The skill is currently secret from Artemis, Mira and Art pending a planned surprise.  
-\- Jake recognized that in the prior unrestricted duel he unconsciously treated alchemy/poisoning as a protected category despite no such rule. He apologized. In a future unrestricted duel, if one occurs, he intends to fight as a full alchemist with no such protected category in either direction.  
-\- Jake voluntarily has a small standing collarbone Flutter tattoo. He does not know Artemis's hidden tattoo count/process/placements or the temporary Directional Authority redirection trick.  
-\- Jake currently owes fifteen Vex Coins plus a Grade B cantaloupe under the live Vex Inc legal-comedy provisions and accepted an Earth procurement trip/expense report.
+### Jake  
+- Jake now knows about Goddess Artemis's post-date shudder/uncertainty with Phill. He does not treat Phill as a rival and explicitly does not want Phill protecting him from discomfort; he wants honesty if anything changes.  
+- During the Phill/Jake platonic date, Jake and Phill reaffirmed their brother-like bond. The date included object-shopping, dancing, dinner, a hunt/alchemy half and explicit trust exercises; do not reconstruct unrecorded intermediate beats of Phill's half.  
+- Jake learned proper partner-dance leading from Phill. The skill is currently secret from Artemis, Mira and Art pending a planned surprise.  
+- Jake recognized that in the prior unrestricted duel he unconsciously treated alchemy/poisoning as a protected category despite no such rule. He apologized. In a future unrestricted duel, if one occurs, he intends to fight as a full alchemist with no such protected category in either direction.  
+- Jake voluntarily has a small standing collarbone Flutter tattoo. He does not know Artemis's hidden tattoo count/process/placements or the temporary Directional Authority redirection trick.  
+- Jake currently owes fifteen Vex Coins plus a Grade B cantaloupe under the live Vex Inc legal-comedy provisions and accepted an Earth procurement trip/expense report.
 
-\#\#\# Goddess Artemis  
-\- Artemis has disclosed the post-date shudder and uncertainty to Jake, Mira and Art. The cause remains unresolved and no Phill/Artemis romance is established.  
-\- Artemis remains Jake's secure long-term partner and Phill's trusted friend/hunting peer. Future Phill/Artemis dates, if any, remain case-by-case.  
-\- For the Thursday outfit/distraction trial, Artemis has a visible small standing collarbone Flutter plus hidden/private tattoo work. Exact persistent count/location is deliberately uncertain; preserve that ambiguity.  
-\- Artemis knowingly consented to Phill's exact Directional Authority maneuver that temporarily redirected all Phill-created tattoos except the visible collar Flutter onto Phill and then returned them to their prior locations. Only Phill and Artemis know this mechanism; Jake, Mira, Art and Villy do not.  
-\- Artemis asked Phill not to reveal useful hidden tattoo information to Jake before the trial.
+### Goddess Artemis  
+- Artemis has disclosed the post-date shudder and uncertainty to Jake, Mira and Art. The cause remains unresolved and no Phill/Artemis romance is established.  
+- Artemis remains Jake's secure long-term partner and Phill's trusted friend/hunting peer. Future Phill/Artemis dates, if any, remain case-by-case.  
+- For the Thursday outfit/distraction trial, Artemis has a visible small standing collarbone Flutter plus hidden/private tattoo work. Exact persistent count/location is deliberately uncertain; preserve that ambiguity.  
+- Artemis knowingly consented to Phill's exact Directional Authority maneuver that temporarily redirected all Phill-created tattoos except the visible collar Flutter onto Phill and then returned them to their prior locations. Only Phill and Artemis know this mechanism; Jake, Mira, Art and Villy do not.  
+- Artemis asked Phill not to reveal useful hidden tattoo information to Jake before the trial.
 
-\#\#\# Villy  
-\- Villy has a small judgmental raised-eyebrow snake tattoo on his bicep and was considering keeping it. It is not sentient.  
-\- Villy intends to bet on the Thursday Jake/Artemis trial under the agreed pre-wardrobe betting restriction.  
-\- Villy remains involved in the live Vex Inc legal-comedy provisions; no System authority should be inferred from those contract jokes.
+### Villy  
+- Villy has a small judgmental raised-eyebrow snake tattoo on his bicep and was considering keeping it. It is not sentient.  
+- Villy intends to bet on the Thursday Jake/Artemis trial under the agreed pre-wardrobe betting restriction.  
+- Villy remains involved in the live Vex Inc legal-comedy provisions; no System authority should be inferred from those contract jokes.
 
-\#\#\# Mira / Art / Phill shared principle  
-\- The three accepted a deliberately simple relationship rule: \*\*if they are happy together, they stay together; if that changes, they talk.\*\*  
-\- No member owes the others a predetermined destination or relationship shape. Changes should not be hidden merely to preserve the current shape.  
-\- Mira and Art's connection is theirs to explore; Phill's happiness about it is not permission to direct its pace
+### Mira / Art / Phill shared principle  
+- The three accepted a deliberately simple relationship rule: **if they are happy together, they stay together; if that changes, they talk.**  
+- No member owes the others a predetermined destination or relationship shape. Changes should not be hidden merely to preserve the current shape.  
+- Mira and Art's connection is theirs to explore; Phill's happiness about it is not permission to direct its pace
 
-\#\# Live Canon Sync — SYNC-20261001-002
+## Live Canon Sync — SYNC-20261001-002
 
-\#\#\# Phill  
-\- Phill enjoys asking pointed questions and letting others do the interpretive work; the breakfast-group "relationship counselor" joke is social banter, not an actual role or authority.  
-\- In private play with Mira, Phill enjoys being the eager/newer hunter under a more experienced instructor and does not require dominance. In private play with Art, he enjoys the capable trainee role and calls her \*\*"Ma'am"\*\* when she is leading by earned trust.  
-\- Phill is explicitly excluded from using Mira and Art's private nicknames for each other: \*\*Trouble\*\* (Mira→Art) and \*\*Thorn\*\* (Art→Mira).  
-\- Only Phill, Mira and Art know the private nickname/roleplay details among the three. This knowledge boundary is strict unless later disclosed in-story.  
-\- Phill and Jake's aggressively platonic/brother-like date remains non-romantic despite bystanders unanimously reading it as a particularly romantic gay date. Phill openly enjoyed the date.
+### Phill  
+- Phill enjoys asking pointed questions and letting others do the interpretive work; the breakfast-group "relationship counselor" joke is social banter, not an actual role or authority.  
+- In private play with Mira, Phill enjoys being the eager/newer hunter under a more experienced instructor and does not require dominance. In private play with Art, he enjoys the capable trainee role and calls her **"Ma'am"** when she is leading by earned trust.  
+- Phill is explicitly excluded from using Mira and Art's private nicknames for each other: **Trouble** (Mira→Art) and **Thorn** (Art→Mira).  
+- Only Phill, Mira and Art know the private nickname/roleplay details among the three. This knowledge boundary is strict unless later disclosed in-story.  
+- Phill and Jake's aggressively platonic/brother-like date remains non-romantic despite bystanders unanimously reading it as a particularly romantic gay date. Phill openly enjoyed the date.
 
-\#\#\# Mira  
-\- Mira's instructor-role fantasy with Phill is collaborative, not obedience-based. She explicitly rejects blind "whatever you say" surrender: she wants him to listen, think, learn, trust where earned and question her if she is wrong.  
-\- She likes earned praise, competence and the gradual erosion of professional distance more than arbitrary domination.  
-\- Mira privately calls Art \*\*Trouble\*\*. The nickname is private by preference; Phill may not use it.  
-\- Mira knows the private Phill/Art little-elf/"Sir"/"Ma'am" material. No wider character knowledge is established.
+### Mira  
+- Mira's instructor-role fantasy with Phill is collaborative, not obedience-based. She explicitly rejects blind "whatever you say" surrender: she wants him to listen, think, learn, trust where earned and question her if she is wrong.  
+- She likes earned praise, competence and the gradual erosion of professional distance more than arbitrary domination.  
+- Mira privately calls Art **Trouble**. The nickname is private by preference; Phill may not use it.  
+- Mira knows the private Phill/Art little-elf/"Sir"/"Ma'am" material. No wider character knowledge is established.
 
-\#\#\# Art  
-\- Art is interested in a role-reversed instructor/trainee fantasy in which she is the experienced huntress and Phill is a talented but newer trainee. She wants trust, thought and chosen compliance, not surrender of judgment.  
-\- \*\*"Ma'am"\*\* is reserved for Phill to use toward Art in that role. \*\*"Master"\*\* was discussed but not established.  
-\- Art privately calls Mira \*\*Thorn\*\*. The nickname is private by preference; Phill may not use it.  
-\- Art's existing "Sir" / little-elf dynamic with Phill remains private to Phill, Art and Mira.
+### Art  
+- Art is interested in a role-reversed instructor/trainee fantasy in which she is the experienced huntress and Phill is a talented but newer trainee. She wants trust, thought and chosen compliance, not surrender of judgment.  
+- **"Ma'am"** is reserved for Phill to use toward Art in that role. **"Master"** was discussed but not established.  
+- Art privately calls Mira **Thorn**. The nickname is private by preference; Phill may not use it.  
+- Art's existing "Sir" / little-elf dynamic with Phill remains private to Phill, Art and Mira.
 
-\#\#\# Jake  
-\- Flutter is Jake's actual butterfly form produced through the VEX collar. It is not a separate persona, legal identity or independent gendered entity. Jake's small Flutter tattoo represents that form.  
-\- Jake does \*\*not\*\* know the private nickname or roleplay details among Phill, Mira and Art.  
-\- During the Phill/Jake date, Jake repeatedly began saying \*\*"I swear to Villy"\*\* and then withdrew/retracted before completing the invocation because involving Villy in those moments seemed strategically unwise. Villy noticed the aborted-invocation pattern but received no hidden contextual knowledge from it.  
-\- Public bystanders on the date unanimously read Phill and Jake as a gay couple on a particularly romantic date. Jake tried to clarify with lines including \*\*"we're not gay, we're aggressively platonic"\*\* and \*\*"I'm not gay, my girlfriend is a goddess."\*\* Phill answered that he thinks his girlfriends are goddesses too. Jake also openly said he loved Phill. All of this remains explicitly brother-like/platonic.  
-\- The date's dancing and Phill teaching Jake to lead remain known \*\*only to Phill and Jake\*\* and are still intended as a surprise for Goddess Artemis.  
-\- In later group banter Jake engaged with a hypothetical strict-teacher/schoolboy roleplay premise involving Artemis, including asking what would happen if he corrected a mistake quickly. This is not an agreed scene, standing consent or scheduled activity.
+### Jake  
+- Flutter is Jake's actual butterfly form produced through the VEX collar. It is not a separate persona, legal identity or independent gendered entity. Jake's small Flutter tattoo represents that form.  
+- Jake does **not** know the private nickname or roleplay details among Phill, Mira and Art.  
+- During the Phill/Jake date, Jake repeatedly began saying **"I swear to Villy"** and then withdrew/retracted before completing the invocation because involving Villy in those moments seemed strategically unwise. Villy noticed the aborted-invocation pattern but received no hidden contextual knowledge from it.  
+- Public bystanders on the date unanimously read Phill and Jake as a gay couple on a particularly romantic date. Jake tried to clarify with lines including **"we're not gay, we're aggressively platonic"** and **"I'm not gay, my girlfriend is a goddess."** Phill answered that he thinks his girlfriends are goddesses too. Jake also openly said he loved Phill. All of this remains explicitly brother-like/platonic.  
+- The date's dancing and Phill teaching Jake to lead remain known **only to Phill and Jake** and are still intended as a surprise for Goddess Artemis.  
+- In later group banter Jake engaged with a hypothetical strict-teacher/schoolboy roleplay premise involving Artemis, including asking what would happen if he corrected a mistake quickly. This is not an agreed scene, standing consent or scheduled activity.
 
-\#\#\# Goddess Artemis  
-\- Artemis's teaching style remains calm, precise and Socratic: she pressure-tests reasoning, lets students find their own errors, raises the standard for talented students and does not reward deliberate mistakes simply because they seek attention.  
-\- During later group banter she participated in a hypothetical strict-teacher/student premise with Jake. No private scene, standing consent or schedule was established.  
-\- She does not know the secret Phill/Jake dancing/leading portion of their date.
+### Goddess Artemis  
+- Artemis's teaching style remains calm, precise and Socratic: she pressure-tests reasoning, lets students find their own errors, raises the standard for talented students and does not reward deliberate mistakes simply because they seek attention.  
+- During later group banter she participated in a hypothetical strict-teacher/student premise with Jake. No private scene, standing consent or schedule was established.  
+- She does not know the secret Phill/Jake dancing/leading portion of their date.
 
-\#\#\# Villy  
-\- Villy noticed multiple aborted/retracted invocation attempts from Jake during the Phill/Jake date. He did not receive the hidden circumstances merely from sensing the pattern.  
-\- The group's "temporarily administratively inconvenienced" form joke includes Villy and Phill treating their current humanoid/man presentations as temporary administrative inconvenience; this is comedy, not a mechanical or identity rule.
+### Villy  
+- Villy noticed multiple aborted/retracted invocation attempts from Jake during the Phill/Jake date. He did not receive the hidden circumstances merely from sensing the pattern.  
+- The group's "temporarily administratively inconvenienced" form joke includes Villy and Phill treating their current humanoid/man presentations as temporary administrative inconvenience; this is comedy, not a mechanical or identity rule.
 
-\#\#\# Meira  
-\- Meira already knows Flutter is Jake and has called Flutter \*\*"an icon."\*\*  
-\- She has not yet physically seen/met Jake while he is transformed into Flutter. Any such meeting remains future and unscheduled.
+### Meira  
+- Meira already knows Flutter is Jake and has called Flutter **"an icon."**  
+- She has not yet physically seen/met Jake while he is transformed into Flutter. Any such meeting remains future and unscheduled.
 
-\#\#\# Blue, Billy and Morenaga  
-\- Blue, Billy and Morenaga each received one of the final three intended translucent plates from the Phill/Jake date; Phill retained the fourth remaining plate for himself.  
-\- Phill did not assign their individual plates. When Blue, Billy and Morenaga combine theirs, the image is a library scene with one figure reading, one pondering and one on a ladder reaching for a book. Exact role-to-person assignment is not established.
+### Blue, Billy and Morenaga  
+- Blue, Billy and Morenaga each received one of the final three intended translucent plates from the Phill/Jake date; Phill retained the fourth remaining plate for himself.  
+- Phill did not assign their individual plates. When Blue, Billy and Morenaga combine theirs, the image is a library scene with one figure reading, one pondering and one on a ladder reaching for a book. Exact role-to-person assignment is not established.
 
-\---  
-\#\# Coverage Repair — SYNC-20261001-003  
-\*\*Source:\*\* ordered Shopping Trip export; repair of the CP-20260929-002 → CP-20260930-002 coverage span.
+---  
+## Coverage Repair — SYNC-20261001-003  
+**Source:** ordered Shopping Trip export; repair of the CP-20260929-002 → CP-20260930-002 coverage span.
 
-\#\#\# Phill  
-\- \*\*Bowyer/archer etiquette:\*\* Phill treats another archer's bow and technique as personal enough that he will not deeply analyse either without permission or information legitimately earned through ordinary interaction/combat. Unsolicited technical scrutiny is rude by his own standard.
+### Phill  
+- **Bowyer/archer etiquette:** Phill treats another archer's bow and technique as personal enough that he will not deeply analyse either without permission or information legitimately earned through ordinary interaction/combat. Unsolicited technical scrutiny is rude by his own standard.
 
-\#\#\# Jake  
-\- \*\*First Order lecture anecdote:\*\* Meira told Phill that, early after Jake entered the wider multiverse/Order environment, Jake attended his first lecture while presenting himself as a wise, high-grade class inspector/observer. Jake defended it as "gathering information." The lecturer later switched languages without Jake noticing, exposing the act. The exact supposedly profound thing Jake said is not established because Meira could not remember it.
+### Jake  
+- **First Order lecture anecdote:** Meira told Phill that, early after Jake entered the wider multiverse/Order environment, Jake attended his first lecture while presenting himself as a wise, high-grade class inspector/observer. Jake defended it as "gathering information." The lecturer later switched languages without Jake noticing, exposing the act. The exact supposedly profound thing Jake said is not established because Meira could not remember it.
 
-\---  
-\#\# Live Character Sync — SYNC-20261001-004
+---  
+## Live Character Sync — SYNC-20261001-004
 
-\#\#\# Mira  
-\- Mira remains at the C-grade ceiling and continues delaying B-grade until \*\*\[The Living Hunt\]\*\* feels finished. The thread is no longer merely dormant: she is actively questioning whether she is still waiting for a real lesson or continuing from habit.  
-\- When Phill explained why he had not offered Mira or Art the public/System-facing “Chosen by Phill” title, Mira understood the distinction and was not hurt; she prefers their existing jointly chosen romantic relationship over a directional public title.
+### Mira  
+- Mira remains at the C-grade ceiling and continues delaying B-grade until **[The Living Hunt]** feels finished. The thread is no longer merely dormant: she is actively questioning whether she is still waiting for a real lesson or continuing from habit.  
+- When Phill explained why he had not offered Mira or Art the public/System-facing “Chosen by Phill” title, Mira understood the distinction and was not hurt; she prefers their existing jointly chosen romantic relationship over a directional public title.
 
-\#\#\# Artemis  
-\- The scheduled Thursday outfit-distraction trial with Jake is complete. Baseline exchanges were extremely close; in the outfit round Artemis chose \*\*The Misdirection\*\* and Jake chose \*\*Unfairly Formal\*\*. Jake won the fight by establishing the lethal line first by roughly 0.2 seconds and also won the distraction contest after kicking Hubris across the stone pulled Artemis's attention.  
-\- Artemis's additional Phill-created tattoos were first revealed to Jake during the trial. Exact persistent hidden tattoo count/design/location remains deliberately unresolved.  
-\- Artemis explicitly clarified the consent/trust point after the trial: clear rules for an activity that pushes boundaries are useful structure, not protection she believes she needs from Phill. She trusts Phill to respect consent.  
-\- Artemis and Phill established a real \*\*non-divine\*\* Chooser↔Chosen Covenant. Artemis is \*\*\[Chosen by Phill\]\*\*; this creates no divine Blessing, ownership, hierarchy, inherent authority or automatic permission. Either may revoke immediately. The active attention-request and destination-request channels are consent-gated each time as defined in the mechanics files.  
-\- Artemis currently has \*\*no divine Chosen of her own\*\*. She distinguishes people she has Blessed/taught from a true divine Chosen relationship.  
-\- Asked what would count as Chosen material to her, Artemis said strength/talent would be secondary. She would need to respect how the person walks their own Path; they must be able to learn without becoming her imitation, sincerely refuse or disagree with her, pursue something genuinely their own, adapt when the hunt changes, and retain independence. Most importantly, she would need to want the relationship even if the Blessing granted no power, prestige or other benefit.  
-\- Artemis is content with her current relationship with Phill and made neither a divine Blessing offer nor rejection in that discussion.
+### Artemis  
+- The scheduled Thursday outfit-distraction trial with Jake is complete. Baseline exchanges were extremely close; in the outfit round Artemis chose **The Misdirection** and Jake chose **Unfairly Formal**. Jake won the fight by establishing the lethal line first by roughly 0.2 seconds and also won the distraction contest after kicking Hubris across the stone pulled Artemis's attention.  
+- Artemis's additional Phill-created tattoos were first revealed to Jake during the trial. Exact persistent hidden tattoo count/design/location remains deliberately unresolved.  
+- Artemis explicitly clarified the consent/trust point after the trial: clear rules for an activity that pushes boundaries are useful structure, not protection she believes she needs from Phill. She trusts Phill to respect consent.  
+- Artemis and Phill established a real **non-divine** Chooser↔Chosen Covenant. Artemis is **[Chosen by Phill]**; this creates no divine Blessing, ownership, hierarchy, inherent authority or automatic permission. Either may revoke immediately. The active attention-request and destination-request channels are consent-gated each time as defined in the mechanics files.  
+- Artemis currently has **no divine Chosen of her own**. She distinguishes people she has Blessed/taught from a true divine Chosen relationship.  
+- Asked what would count as Chosen material to her, Artemis said strength/talent would be secondary. She would need to respect how the person walks their own Path; they must be able to learn without becoming her imitation, sincerely refuse or disagree with her, pursue something genuinely their own, adapt when the hunt changes, and retain independence. Most importantly, she would need to want the relationship even if the Blessing granted no power, prestige or other benefit.  
+- Artemis is content with her current relationship with Phill and made neither a divine Blessing offer nor rejection in that discussion.
 
-\#\#\# Jake  
-\- Jake entered the outfit trial believing Artemis had only the public collarbone Flutter. Do not retroactively give him knowledge of additional tattoos before their in-fight reveal.  
-\- Jake's existing Villy True-Blessing/Chosen relationship is unchanged.  
-\- Jake has \*\*not\*\* consented to Schedule J Option 17, to being a temporary “replacement Jake,” to being Phill's chosen, or to the proposed reversed non-divine Jake→Villy Covenant. Any such future status requires fresh independent consent.  
-\- Artemis's non-divine “Chosen by Phill” title creates no claim on Jake's relationship with Artemis and no partner-derived rights.
+### Jake  
+- Jake entered the outfit trial believing Artemis had only the public collarbone Flutter. Do not retroactively give him knowledge of additional tattoos before their in-fight reveal.  
+- Jake's existing Villy True-Blessing/Chosen relationship is unchanged.  
+- Jake has **not** consented to Schedule J Option 17, to being a temporary “replacement Jake,” to being Phill's chosen, or to the proposed reversed non-divine Jake→Villy Covenant. Any such future status requires fresh independent consent.  
+- Artemis's non-divine “Chosen by Phill” title creates no claim on Jake's relationship with Artemis and no partner-derived rights.
 
-\#\#\# Phill  
-\- Phill stated he is currently very happy with the existing Phill↔Artemis relationship and is not requesting a divine Blessing. His question about Artemis's Chosen criteria arose from curiosity and from recalling the prior theoretical discussion with Aeon about whether his unusual nature might permit multiple Blessings.  
-\- Phill deliberately did not offer Mira or Art the public/System “Chosen by Phill” title because a directional public title for romantic partners makes him uncomfortable; private negotiated dynamics remain separate.  
-\- Phill continues to treat being “chosen” as non-proprietary: relationship and recognition do not propagate ownership, authority or partner-derived rights.
+### Phill  
+- Phill stated he is currently very happy with the existing Phill↔Artemis relationship and is not requesting a divine Blessing. His question about Artemis's Chosen criteria arose from curiosity and from recalling the prior theoretical discussion with Aeon about whether his unusual nature might permit multiple Blessings.  
+- Phill deliberately did not offer Mira or Art the public/System “Chosen by Phill” title because a directional public title for romantic partners makes him uncomfortable; private negotiated dynamics remain separate.  
+- Phill continues to treat being “chosen” as non-proprietary: relationship and recognition do not propagate ownership, authority or partner-derived rights.
 
-\#\#\# Art  
-\- Art was not hurt by Phill's decision not to offer her the public/System “Chosen by Phill” title and prefers the existing jointly chosen romantic relationship.  
-\- No new standing consent or roleplay permission is created by that conversation.
+### Art  
+- Art was not hurt by Phill's decision not to offer her the public/System “Chosen by Phill” title and prefers the existing jointly chosen romantic relationship.  
+- No new standing consent or roleplay permission is created by that conversation.
 
-\#\#\# Villy  
-\- Villy as \*\*\[Chosen by Phill\]\*\* remains hypothetical only. No offer, acceptance or Covenant exists.  
-\- A theoretical Jake→Villy non-divine reverse-Chosen Covenant was not attempted because Jake declined current consent.  
+### Villy  
+- Villy as **[Chosen by Phill]** remains hypothetical only. No offer, acceptance or Covenant exists.  
+- A theoretical Jake→Villy non-divine reverse-Chosen Covenant was not attempted because Jake declined current consent.  
 .  
