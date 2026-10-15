@@ -1,0 +1,50 @@
+# ASCENDANT — Reverse Provenance Map
+
+**Purpose:** fast routing from a canon topic/fact to its present authority, callback index entry, and smallest useful exact transcript source. This is a retrieval layer only; it never overrides the authority hierarchy, PENDING ledger entries, retcons, or exact source evidence.
+
+## How to use
+
+For a continuity-sensitive topic: **current authority/PENDING → this map → callback chunk → stable TX package + smallest shard → exact evidence when needed.**
+
+Use exact evidence for quotes, consent/boundaries, private knowledge, promises, relationship changes, mechanics, equipment, retcons, or disputed facts. For low-risk flavor, this map/callback layer may be enough to decide that reopening source is unnecessary.
+
+`Knowledge` below records only boundaries supported by the indexed material. `scene/public` means witnessed in the named scene, not globally known. `restricted` means do not generalize beyond explicitly established participants.
+
+## High-value routes
+
+| Topic / retrieval key | Present authority to check first | Callback | Exact source route | Knowledge / caution |
+|---|---|---|---|---|
+| Scout joins Liora/Tavian/support/frontliner party | `03_Relationship_Map.md`; `04_Timeline.md`; PENDING ledger if newer | [014], [015], [019], [021] | `TX-ASC-20261012-001` msgs 0921–1430; `TX-ASC-20261012-002` msgs 0001–0232; `TX-ASC-20261015-001` shard 001 | Party-scene knowledge. Scout identity ≠ Phill identity unless separately revealed. |
+| Liora ↔ Scout friendship / mutual protection | `03_Relationship_Map.md`; Character Bible if currentized | [014], [015], [021] | packages above; smallest local shard | Relationship does not itself reveal Phill identity/mechanics. |
+| Tavian / Gerald staff running bit | `04_Timeline.md`; character sheet if present | [015], [021], [023] | `TX-ASC-20261015-001` shards 001, 010 | Gerald is a party joke/name; equipment mechanics require current authority/source. |
+| Floor 27 Flooded Steps / Norman | `04_Timeline.md` | [021] | `TX-ASC-20261015-001` shard 001 msgs 0000–0127 | Scene knowledge only. |
+| Floors 28–30 / Siegeborn Colossus / Squeakmancer | `04_Timeline.md` | [021] | `TX-ASC-20261015-001` shard 002 msgs 0128–0173 | Do not infer mechanics beyond source. |
+| Minaga labyrinth / guidebook / Archmage escalation | `04_Timeline.md`; Minaga/Morenaga authority entries | [022] | `TX-ASC-20261015-001` shards 003–005 msgs 0174–0707 | Witness set varies by local scene; retrieve exact shard for knowledge claims. |
+| Phill reveals himself to Minaga / private exit interview | `01_Character_Bible.md`; `03_Relationship_Map.md` | [022] | `TX-ASC-20261015-001` shard 005 | **restricted/private**. Do not grant this knowledge to other characters without later evidence. |
+| Floor 32 bowyer / tiny bow / Scout archery training | `04_Timeline.md`; relevant character/equipment authority | [023] | `TX-ASC-20261015-001` shard 006 msgs 0708–0961 | Scene knowledge. Exact item stats require source/current mechanics. |
+| Scout persistence while Phill acts separately | `02_Phill_Stat_Sheet.md`; `07_Rules_and_System_Mechanics.md`; PENDING ledger | [023] | `TX-ASC-20261015-001` shard 007 msgs 0962–1121 | **mechanics/identity sensitive**. Never flatten to generic clone/duplicate/independent-person mechanics. |
+| Phill meets Scout / Scout magic tests / competitions | current mechanics + Timeline | [023] | `TX-ASC-20261015-001` shard 008 msgs 1122–1259 | Knowledge limited to participants/witnesses. |
+| Relationship-pattern discussion / elves / attraction implications | `01_Character_Bible.md`; `03_Relationship_Map.md` | [023] | `TX-ASC-20261015-001` shard 009 msgs 1260–1407 | **restricted/context-sensitive**. Do not generalize chapter labels into relationship state. |
+| Equipment economics / Hubris / Villy hat / Bruce / Leonard / crafting philosophy | stat/mechanics files; Character Bible; Open Threads where applicable | [023] plus older callback chunks | `TX-ASC-20261015-001` shard 010 msgs 1408–1552, then original earlier package if historical wording matters | Historical discussion does not override current stats/equipment state. |
+| Jake “prey” / mouse race / Phill–Scout race | `04_Timeline.md`; relationships | [024] | `TX-ASC-20261015-001` shard 011 msgs 1553–1666 | Playful classification, not a standing status unless authority says so. |
+| Team pursuit: Phill+Jake vs Mira+Art+Artemis | `04_Timeline.md`; current mechanics | [024] | `TX-ASC-20261015-001` shard 012 msgs 1667–1754 | Exact rules/finish/skills/safety constraints require shard. |
+| Phill–Art frictionless spar / stop / recovery | `03_Relationship_Map.md`; mechanics; PENDING ledger | [024] | `TX-ASC-20261015-001` shard 013 msgs 1755–1849 | **consent/boundary sensitive**. Retrieve exact stop/recovery exchange before callback. |
+| Dizziness-consequence suppression | `02_Phill_Stat_Sheet.md`; `07_Rules_and_System_Mechanics.md`; PENDING ledger | [024] | `TX-ASC-20261015-001` shard 013 | **mechanics sensitive**; narrow demonstrated behavior only, no generalized power. |
+| “optimal cuddle doctrine” / elf-ball endpoint | current state/relationships | [020], [024] | `TX-ASC-20261015-001` shard 013 | Social callback; no standing touch/consent inference. |
+| Jake happy selfie | relationships/character knowledge | [017] | ASCENDANT live-spool CP007–CP008 source cited by chunk | **Artemis-private sharing**; no general redistribution. |
+| Jake potion wiggle clip | relationships/knowledge boundaries | [017] | source cited by chunk 017 | **Artemis-only private media**; boundary travels with callback. |
+| Tickling challenge with Jake/Valdemar | relationships/boundaries | [017] | source cited by chunk 017 | Consent was scene-specific; no standing consent. |
+| Vex private messaging / group traffic | `07a_Communication_and_Knowledge_Invariants.md` | multiple | exact cited source only when content matters | **strict recipient/group visibility**. Vex membership/proximity/admin ≠ message knowledge. |
+| Eve private affection / relationship declarations | `03_Relationship_Map.md`; Character Bible | [014], [015] and relevant earlier chunks | exact package/shard cited by callback | **private unless source establishes sharing**. Relationship status must come from current authority. |
+| Bloodline disclosures / Transcendence mechanics | stat sheet; Character Bible; communication invariants | multiple ROOT/ASC chunks | exact cited source | **restricted disclosure group**; mechanics authority wins and AI knowledge is not character knowledge. |
+| Artemis Chooser↔Chosen Covenant | Character Bible; Relationship Map; `07a` | ROOT/ASC callback chunks | exact cited source when message/history matters | Relationship ≠ telepathy/perception/location/permission/authority. |
+| Villy Bloodline partition/router experiment | stat/mechanics; Character Bible | [006], [007] | `TX-ASC-20261010-001`, local turns/messages cited by chunks | **consent-scoped experiment**; no blanket access or reusable permission. |
+| Umbra Divine-Realm breach tests / rematch/date | Character Bible; Relationship Map | [010], [011] | `TX-ASC-20261011-001` local messages | Security-test consent and romantic status are separate; current authority wins. |
+| Vex Inc governance / compensation / Minaga director review | Vex Inc dossiers; Character Bible; Relationship Map | [008]–[011] | relevant `TX-ASC-20261010-001` / `TX-ASC-20261011-001` shards | Corporate role ≠ private-message knowledge or personal authority. |
+| Aeon causality/time experiments / resisted precognition | stat/mechanics; Character Bible | [004]–[008] | `TX-ASC-20261010-001` smallest shard | Mechanics sensitive; current stat sheet wins. |
+| Jake mental-hug / best-friend callbacks | Character Bible; Relationship Map | [000i] | `TX-ROOT-20260927-001` local messages | Common-ancestry history; current relationship authority wins. |
+| Blue independence / old Artemis externalization | Character Bible; Relationship Map | [000g] and chapter evidence | `TX-ROOT-20261010-001` local messages plus higher-authority canon | Identity/knowledge sensitive; do not conflate Blue, Mira, Art, Artemis. |
+
+## Maintenance rule
+
+Add a row when a callback is likely to be searched by **canon concept rather than remembered quote**, especially for relationships, promises, boundaries, unusual mechanics, private disclosures, recurring objects/nicknames, or events with multiple competing source layers. Do not add rows for every mundane scene beat.
