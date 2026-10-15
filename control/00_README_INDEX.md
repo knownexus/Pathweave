@@ -25,6 +25,8 @@ Before the first in-character reply:
 
 Do not assemble startup state from multiple moving revisions of `main`.
 
+For speed without weakening grounding, apply `control/00d_Runtime_Fast_Path.md`: reuse the pinned SHA, load only scene-relevant authority beyond the mandatory startup set, route older callbacks through the callback/package manifests, and fetch the smallest source shard that can answer the continuity question.
+
 ## 3. Canon authority inside a selected story canon
 
 1. `02_Phill_Stat_Sheet.md` / `02b_Mira_Stat_Sheet.md` — current mechanics; explicit values win and are never recalculated away.
@@ -46,6 +48,8 @@ The active canon's `00_CURRENT_STATE.md` is the current save-state. PENDING entr
 
 Dedicated `character_sheets/`, `skill_sheets/`, corporate/reference dossiers and similar indexes are fast-reference mirrors. They never outrank the authority hierarchy above. When a recurring character is central, use their current dedicated sheet alongside the higher-authority sources.
 
+The transcript callback index is likewise a retrieval router, not evidence authority: use it to locate the stable package/shard quickly, then reopen exact evidence when wording, mechanics, consent/boundaries, hidden knowledge, promises or relationship state matter.
+
 ## 5. Transcript/source evidence
 
 Resolve transcript routing from `control/branch_registry.yaml` and the selected canon's `12_TRANSCRIPT_INDEX.md`.
@@ -63,6 +67,7 @@ The package ID is the stable identity. Physical filenames may be normalized insi
 - Do not reconstruct missing literal text from summaries or canon prose.
 - Where exact source exists, it wins over provenance-only receipts for message wording.
 - Derived semantic/callback indexes are reference layers only; they should cite stable `TX-*` package IDs and source locators rather than becoming transcript authority themselves.
+- Immutable package manifests are the preferred shard-routing layer; do not scan an entire large transcript when the manifest identifies the needed shard.
 - `/noncanon` transcript storage is shared at `transcripts/12b_NONCANON_RAW_TRANSCRIPT.md` and never becomes persistent canon automatically.
 
 ## 6. Shared repository areas
@@ -80,10 +85,13 @@ The package ID is the stable identity. Physical filenames may be normalized insi
 ## 7. Commands and maintenance
 
 - Operating procedure: `control/00b_Project_Instructions_and_Session_Rules.md`
+- Runtime speed/reliability execution aid: `control/00d_Runtime_Fast_Path.md`
 - Copy/paste commands: `control/00c_Command_Reference.md`
 - Router: `control/branch_registry.yaml`
 - `control/00_CANON_BRANCHES.md` is a deprecated compatibility note, not a router.
 - `control/00e_GitHub_Runtime_Override.md` is a retired cutover note; its runtime rules are folded into `00b`.
+
+Persistent writes should use a single verified write base where practical, prefer one atomic tree/commit for a logical multi-file operation, move `main` with an expected-head lease, and reread the changed targets before reporting success. A lease failure requires reconciliation from the new head, not a blind retry.
 
 ## 8. Historical archive guide
 
