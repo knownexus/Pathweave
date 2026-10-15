@@ -1,0 +1,19 @@
+schema: pathweave-transcript-package/v1
+transcript_id: TX-ASC-20261012-001
+canon: ASCENDANT
+date: 2026-10-12
+title: Comedic Dialogue Scene
+classification: exact_normalized
+status: immutable
+canon_effect: evidence_only
+legacy_compatibility: true
+legacy_receipt: canons/ASCENDANT/transcript_archive/source_imports/2026-10-12/README_COMEDIC_DIALOGUE_SCENE_TRANSCRIPT_SOURCE.md
+notes: |
+  1,430 retained message blocks; supplied clean export removed 715 duplicate user-capture blocks.
+parts:
+  - sequence: 001
+    file: transcript.md
+    legacy_path: canons/ASCENDANT/transcript_archive/source_imports/2026-10-12/Comedic_Dialogue_Scene_Clean_Transcript.md
+    git_blob: 932aee6ba50bae898d8a1bab87ea14b4bab95a80
+    bytes: 660755
+    sha256: f28c5fb698312c9e15d36fb8b5a4e16366f2be6d0f5d6e8c449c4c64ee777980

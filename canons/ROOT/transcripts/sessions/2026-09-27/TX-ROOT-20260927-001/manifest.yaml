@@ -1,0 +1,23 @@
+schema: pathweave-transcript-package/v1
+transcript_id: TX-ROOT-20260927-001
+canon: ROOT
+date: 2026-09-27
+title: New Canon literal export
+classification: exact_normalized
+status: immutable
+canon_effect: evidence_only
+legacy_compatibility: true
+legacy_receipt: canons/ROOT/transcript_archive/HISTORICAL_SOURCE_TRANSCRIPT_INDEX.md
+notes: |
+  Part 2 is the unique continuation after the proven two-message overlap with Part 1.
+parts:
+  - sequence: 001
+    file: transcript-001.md
+    legacy_path: canons/ROOT/transcript_archive/source_exports/NEW_CANON_2026-09-27_PART1_LITERAL.md
+    git_blob: 946ce3a8f1527495adcc4fdecb029fd6d1ecb784
+    bytes: 1653886
+  - sequence: 002
+    file: transcript-002.md
+    legacy_path: canons/ROOT/transcript_archive/source_exports/NEW_CANON_2026-09-27_PART2_LITERAL.md
+    git_blob: 9c08c15994f1a7f8f4ef513affb7821eba22aa42
+    bytes: 177593

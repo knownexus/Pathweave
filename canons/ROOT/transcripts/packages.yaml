@@ -1,0 +1,20 @@
+schema: pathweave-transcript-package-index/v1
+canon: ROOT
+package_root: transcripts/sessions
+packages:
+  - order: 001
+    id: TX-ROOT-20260927-001
+    date: 2026-09-27
+    manifest: transcripts/sessions/2026-09-27/TX-ROOT-20260927-001/manifest.yaml
+  - order: 002
+    id: TX-ROOT-20261010-001
+    date: 2026-10-10
+    manifest: transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/manifest.yaml
+active_spool:
+  id: TX-ROOT-LIVE-001
+  path: canons/ROOT/12_LIVE_RAW_TRANSCRIPT.md
+  status: active
+gaps:
+  - id: GAP-ROOT-20261010-001
+    path: transcripts/gaps/GAP-ROOT-20261010-001.yaml
+    status: unresolved

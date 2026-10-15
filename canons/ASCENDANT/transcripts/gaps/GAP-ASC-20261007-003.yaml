@@ -1,0 +1,7 @@
+schema: pathweave-transcript-gap/v1
+gap_id: GAP-ASC-20261007-003
+canon: ASCENDANT
+status: unresolved
+label: incomplete early legacy-ALT literal coverage
+missing_span: promoted legacy-ALT CP001/CP002 sources and unrecovered portions of CP004/CP005 remain incomplete
+resolution_rule: exact source only; never reconstruct missing literal text from checkpoint summaries, canon prose, memory, or plausibility

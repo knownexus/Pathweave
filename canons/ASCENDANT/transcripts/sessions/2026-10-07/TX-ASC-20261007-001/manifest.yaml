@@ -1,0 +1,19 @@
+schema: pathweave-transcript-package/v1
+transcript_id: TX-ASC-20261007-001
+canon: ASCENDANT
+date: 2026-10-07
+title: Alt1b recovery / bridge source
+classification: exact_source
+status: immutable
+canon_effect: evidence_only
+legacy_compatibility: true
+notes: |
+  Exact supplied source for Alt1b turns 4–94. Turns 4–9 recover the earlier tail, 10–49 are the unique bridge, and 50–94 recover the CP006 body.
+parts:
+  - sequence: 001
+    file: transcript-001_turns-0004-0094.md
+    legacy_path: canons/ASCENDANT/transcript_archive/source_imports/2026-10-07/2_TRANSCRIPT_APPEND_READY_FULL.md
+    git_blob: 8433d47c7343d35c3184380ffa55d1170a75e21c
+    bytes: 284491
+    turns_start: 0004
+    turns_end: 0094
