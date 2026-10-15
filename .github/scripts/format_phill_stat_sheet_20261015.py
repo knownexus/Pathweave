@@ -74,9 +74,15 @@ for label in (
     'Pre-timeskip equipment-included effective state',
     'Resource pools',
     'Active percentage stack after the Aeon True Blessing',
-    'Per-level progression used to reconcile this total',
 ):
     text = split_semicolon_line(text, label)
+
+text = must_replace(
+    text,
+    'Per-level progression used to reconcile this total: Relentless Hunter of Desolation (+60 Per/+40 Agi/+35 Str/+30 End/+25 Int/+25 Wis/+20 Will, +50 Free Points/level); Crafter of Worthy Prey (+45 Wis/+40 Int/+35 Per/+30 Will/+25 Str/+20 Tough, +35 Free Points/level); Human (C) (+18 all, +45 Free Points/level).',
+    '**Per-level progression used to reconcile this total:**\n\n- Relentless Hunter of Desolation (+60 Per/+40 Agi/+35 Str/+30 End/+25 Int/+25 Wis/+20 Will, +50 Free Points/level)\n- Crafter of Worthy Prey (+45 Wis/+40 Int/+35 Per/+30 Will/+25 Str/+20 Tough, +35 Free Points/level)\n- Human (C) (+18 all, +45 Free Points/level).',
+    'per-level progression formatting',
+)
 
 text = must_replace(text, '## ALT Current Mechanical Update — ALT-SYNC-20261010-009', '#### ALT Current Mechanical Update — ALT-SYNC-20261010-009', 'ALT current mechanical update heading')
 
