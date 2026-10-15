@@ -1,10 +1,17 @@
 schema: pathweave-transcript-gap/v1
 gap_id: GAP-ASC-20261015-001
 canon: ASCENDANT
-status: unresolved
+status: resolved
 coverage_repair: ALT-COVERAGE-REPAIR-20261015-007
 prior_boundary: ALT-CP-20261012-015 / ALT-SYNC-20261012-013
 later_boundary: ALT-CP-20261015-016
 missing_span: CP015 to CP016, including exact intervening Floor 27–31 literal text
 legacy_receipt: canons/ASCENDANT/transcript_archive/source_imports/2026-10-15/README_CP016_LIVE_SOURCE_GAP.md
 resolution_rule: exact source only; never reconstruct missing literal text from canon prose, summaries, memory, or plausibility
+resolved_by: TX-ASC-20261015-001
+resolved_source: canons/ASCENDANT/transcripts/sessions/2026-10-15/TX-ASC-20261015-001/manifest.yaml
+resolution_note: |
+  User-supplied exact normalized transcript package provides the formerly missing Floor 27–31
+  literal sequence and continues through the Floor-32 CP016-era session. Historical GAP receipts
+  remain valid as records of what was unavailable before this source was supplied, but the gap is
+  no longer unresolved for retrieval.
