@@ -6,6 +6,7 @@ ROOT = Path('.')
 SCRIPT = Path('.github/scripts/normalize_migrated_markdown_20261015.py')
 WORKFLOW = Path('.github/workflows/normalize_migrated_markdown_20261015.yml')
 TRIGGER = Path('.github/markdown_normalization_trigger.txt')
+VALIDATOR = Path('.github/scripts/validate_pathweave.py')
 
 # Preserve literal/forensic evidence byte-for-byte. These areas are not presentation docs.
 EXCLUDED_PREFIXES = (
@@ -74,15 +75,27 @@ for rel, count in changed:
     print(f'  {count:6d}  {rel}')
 print(f'Protected evidence files skipped by path policy: {skipped_protected}')
 
+# The validator previously required the escaped Google-Docs-export spelling of
+# the ASCENDANT /pov heading. Currentize that invariant to the real Markdown
+# heading produced by this migration; no other validator semantics change.
+validator_text = VALIDATOR.read_text(encoding='utf-8')
+old_validator_marker = '    r"\\#\\# ASCENDANT narrative-camera controls — \\`/pov\\`",\n'
+new_validator_marker = '    "## ASCENDANT narrative-camera controls — `/pov`",\n'
+if old_validator_marker not in validator_text:
+    raise SystemExit('Expected escaped /pov validator invariant not found; refusing blind validator edit.')
+validator_text = validator_text.replace(old_validator_marker, new_validator_marker, 1)
+VALIDATOR.write_text(validator_text, encoding='utf-8')
+
 # Harness files must not survive into the proposed repository tree.
 for path in (SCRIPT, WORKFLOW, TRIGGER):
     path.unlink(missing_ok=True)
 
-# Ensure no non-Markdown content was modified by the normalization itself.
+# Ensure normalization touched only Markdown presentation files plus the one
+# deliberately currentized validator invariant. Protected evidence must not move.
 status = subprocess.check_output(['git', 'status', '--porcelain=v1'], text=True)
 for line in status.splitlines():
     rel = line[3:]
-    if rel in {SCRIPT.as_posix(), WORKFLOW.as_posix(), TRIGGER.as_posix()}:
+    if rel in {SCRIPT.as_posix(), WORKFLOW.as_posix(), TRIGGER.as_posix(), VALIDATOR.as_posix()}:
         continue
     if not rel.endswith('.md'):
         raise SystemExit(f'Unexpected non-Markdown change: {rel}')
