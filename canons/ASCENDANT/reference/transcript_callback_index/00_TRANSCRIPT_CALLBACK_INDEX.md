@@ -23,7 +23,7 @@
 1. ROOT imported package `TX-ROOT-20260927-001` — New Canon literal export. **Callback coverage complete through retained visible message 0966.**
 2. ROOT imported package `TX-ROOT-20261010-001` — recovered Mira source. **Callback coverage complete through message 1789.**
 3. ROOT/common-ancestry live-spool chain — archived Parts 1–3, chronology repair, and current active ROOT spool. **Callback pass complete through the current captured endpoint; explicit uncaptured spans remain GAPs and were not reconstructed.**
-4. ASCENDANT post-fork immutable packages, in `transcripts/packages.yaml` order. **Packages 001–002 complete. `TX-ASC-20261010-001` is indexed through turn 0993 / message 1988; next shard is 021.**
+4. ASCENDANT post-fork immutable packages, in `transcripts/packages.yaml` order. **Packages 001–003 complete. `TX-ASC-20261010-001` is callback-covered through its source-end at turn 1184 / message 2370. Continue with the next package in `transcripts/packages.yaml`.**
 5. After immutable packages, process the ASCENDANT live-spool chain through the registry-designated `TX-ASC-LIVE-001` route, preserving all explicit GAPs.
 
 ## Chunk manifest
@@ -46,10 +46,11 @@
 | [001](001_Alt1b_Turns_004-011.md) | `TX-ASC-20261007-001`, opening turns 004–011 | Eve, Alice model, shed/menace jokes, parenthood possibility, save-state ethics | indexed |
 | [002](002_ASCENDANT_Alt1b_Messages_0012-0182.md) | `TX-ASC-20261007-001`, remaining package through message 0182 | Alice read-only save, Derek/Not-Derek training, hostile furniture, tarp lesson, Vex movement-frame combat | indexed; package 001 complete |
 | [003](003_ASCENDANT_Alchemy_Continuation_Messages_0001-0094.md) | `TX-ASC-20261007-002`, messages 0001–0094 | Villy alchemy lesson, appropriate ingredients, intelligently cheap potion, mechanism-first experimentation | indexed; package 002 complete |
-| [004](004_ASCENDANT_Control_Experiment_Turns_0000-0250.md) | `TX-ASC-20261010-001`, turns 0000–0250 / messages 0001–0502 | Aeon time/causality tests, combat guide, cognition, extra-credit/threat-model jokes, Vex privacy correction, Artemis Realm shed/foundations | indexed; package 003 in progress |
-| [005](005_ASCENDANT_Control_Experiment_Turns_0251-0501.md) | `TX-ASC-20261010-001`, turns 0251–0501 / messages 0503–1004 | lodge/landlady/home persistence, Bloodline Realm pulse, house tour, P-7 guy cave, fox pool, Jake game résumé, shuffleboard | indexed; package 003 in progress |
-| [006](006_ASCENDANT_Control_Experiment_Turns_0502-0748.md) | `TX-ASC-20261010-001`, turns 0502–0748 / messages 1005–1498 | resisted precognition, kitchen-timer future sight, Villy/Aeon property pitches, hypersonic slides, coherent illusion test, false-release authentication, consent-scoped Villy Bloodline partition experiment | indexed; package 003 in progress |
-| [007](007_ASCENDANT_Control_Experiment_Turns_0749-0993.md) | `TX-ASC-20261010-001`, turns 0749–0993 / messages 1499–1988 | Villy Bloodline router security, Token diplomacy, Order snack raid, Villy goes to school, alchemy-as-hunt, Jake expert correction, laboratory-family beats, sleep wiggles | indexed; package 003 in progress |
+| [004](004_ASCENDANT_Control_Experiment_Turns_0000-0250.md) | `TX-ASC-20261010-001`, turns 0000–0250 / messages 0001–0502 | Aeon time/causality tests, combat guide, cognition, extra-credit/threat-model jokes, Vex privacy correction, Artemis Realm shed/foundations | indexed |
+| [005](005_ASCENDANT_Control_Experiment_Turns_0251-0501.md) | `TX-ASC-20261010-001`, turns 0251–0501 / messages 0503–1004 | lodge/landlady/home persistence, Bloodline Realm pulse, house tour, P-7 guy cave, fox pool, Jake game résumé, shuffleboard | indexed |
+| [006](006_ASCENDANT_Control_Experiment_Turns_0502-0748.md) | `TX-ASC-20261010-001`, turns 0502–0748 / messages 1005–1498 | resisted precognition, kitchen-timer future sight, Villy/Aeon property pitches, hypersonic slides, coherent illusion test, false-release authentication, consent-scoped Villy Bloodline partition experiment | indexed |
+| [007](007_ASCENDANT_Control_Experiment_Turns_0749-0993.md) | `TX-ASC-20261010-001`, turns 0749–0993 / messages 1499–1988 | Villy Bloodline router security, Token diplomacy, Order snack raid, Villy goes to school, alchemy-as-hunt, Jake expert correction, laboratory-family beats, sleep wiggles | indexed |
+| [008](008_ASCENDANT_Control_Experiment_Turns_0994-1184.md) | `TX-ASC-20261010-001`, turns 0994–1184 / messages 1989–2370 | Vex Inc charter formation, Aeon governance/ethics, temporal wage theft, Eve compensation philosophy, Minaga Independent Director interview and parallel due diligence | indexed; package 003 complete |
 
 ## Retrieval categories
 
