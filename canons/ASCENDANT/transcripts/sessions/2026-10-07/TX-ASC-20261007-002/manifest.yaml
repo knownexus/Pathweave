@@ -9,11 +9,24 @@ canon_effect: evidence_only
 legacy_compatibility: true
 notes: |
   Exact supplied source for the later ASCENDANT continuation, turns 0–46.
+sharding:
+  target_messages: 100
+  preferred_min_messages: 75
+  preferred_max_messages: 125
+  hard_max_messages: 130
+  preserve_user_assistant_exchange: true
+  context_boundary_preference: sync/checkpoint/start
+  range_basis: retained-visible-message-ordinal
 parts:
   - sequence: 001
-    file: transcript-001_turns-0000-0046.md
+    file: shard-001_messages-0001-0094.md
     legacy_path: canons/ASCENDANT/transcript_archive/source_imports/2026-10-07/1_TRANSCRIPT_APPEND_READY.md
+    legacy_byte_start: 0
+    legacy_byte_end: 206784
     git_blob: 381560b3590e417d90cecd1ba4282664f524f4c5
     bytes: 206784
-    turns_start: 0000
-    turns_end: 0046
+    sha256: 11f1259203dde2ea1cff534b880b6b40c1c7a5c65e43df1a419b044fe7488947
+    message_count: 94
+    messages_start: 0001
+    messages_end: 0094
+    boundary_reason: source-end

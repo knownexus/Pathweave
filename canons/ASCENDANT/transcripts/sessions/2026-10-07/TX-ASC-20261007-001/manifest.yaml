@@ -9,11 +9,36 @@ canon_effect: evidence_only
 legacy_compatibility: true
 notes: |
   Exact supplied source for Alt1b turns 4–94. Turns 4–9 recover the earlier tail, 10–49 are the unique bridge, and 50–94 recover the CP006 body.
+sharding:
+  target_messages: 100
+  preferred_min_messages: 75
+  preferred_max_messages: 125
+  hard_max_messages: 130
+  preserve_user_assistant_exchange: true
+  context_boundary_preference: sync/checkpoint/start
+  range_basis: retained-visible-message-ordinal
 parts:
   - sequence: 001
-    file: transcript-001_turns-0004-0094.md
+    file: shard-001_messages-0001-0092.md
     legacy_path: canons/ASCENDANT/transcript_archive/source_imports/2026-10-07/2_TRANSCRIPT_APPEND_READY_FULL.md
-    git_blob: 8433d47c7343d35c3184380ffa55d1170a75e21c
-    bytes: 284491
-    turns_start: 0004
-    turns_end: 0094
+    legacy_byte_start: 0
+    legacy_byte_end: 146460
+    git_blob: 1cef5a8560f03b083a826704ba1aef0f108d3d51
+    bytes: 146460
+    sha256: 35acad021a00deeaa858fcc1a70b75d3b7f5a7e4082576fcf7df8aad1f1428cc
+    message_count: 92
+    messages_start: 0001
+    messages_end: 0092
+    boundary_reason: balanced
+  - sequence: 002
+    file: shard-002_messages-0093-0182.md
+    legacy_path: canons/ASCENDANT/transcript_archive/source_imports/2026-10-07/2_TRANSCRIPT_APPEND_READY_FULL.md
+    legacy_byte_start: 146460
+    legacy_byte_end: 284491
+    git_blob: edf11db9a8cd65815e0c96bbae161ba2f9db92b9
+    bytes: 138031
+    sha256: be31c2b0fbb03d383cd593951aee57fca14aed94c41151a160b00964810fd1fc
+    message_count: 90
+    messages_start: 0093
+    messages_end: 0182
+    boundary_reason: source-end

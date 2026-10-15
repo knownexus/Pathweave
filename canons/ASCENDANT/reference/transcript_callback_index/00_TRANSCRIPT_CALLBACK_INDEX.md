@@ -11,7 +11,8 @@
 - Do **not** duplicate ROOT transcript payloads into ASCENDANT merely for indexing. Callback chunks may live here while pointing directly to the original ROOT evidence.
 - Later retcons/current authority still control present truth; inherited ROOT evidence is historical evidence, not an override of newer ASCENDANT canon.
 - Prefer exact repository-hosted transcript/source evidence. A receipt or summary is not a substitute for missing literal text.
-- For new chunks, cite the stable transcript package ID (`TX-ROOT-*` / `TX-ASC-*`) first, then a manifest-resolved part/turn/message locator. Existing chunk files that cite legacy archive paths remain valid because those paths are retained as compatibility aliases during migration.
+- For new chunks, cite the stable transcript package ID (`TX-ROOT-*` / `TX-ASC-*`) first, then the manifest-resolved shard filename and message/turn locator. Use the smallest shard or adjacent shard set that contains the needed context instead of reopening a large legacy source by default.
+- Existing chunk files that cite legacy archive paths remain valid because those archival paths are retained as forensic compatibility evidence.
 - Record enough search terms to find an item from multiple directions: characters, joke phrase, object, place, relationship, scene type, etc.
 - Preserve uncertainty. Do not promote inference into fact.
 - A callback entry means **“this occurred in the cited evidence”**, not “every current character knows this,” “the relationship still has the same status,” or “the callback is always appropriate.”
@@ -19,7 +20,7 @@
 
 ## Source-order plan
 
-1. ROOT package `TX-ROOT-20261010-001` — recovered Mira source, Parts 001–005 in manifest order.
+1. ROOT package `TX-ROOT-20261010-001` — recovered Mira source, using its manifest's ordered ~100-message shards.
 2. Remaining ROOT/common-ancestry packages routed by `control/branch_registry.yaml`, `canons/ROOT/transcripts/packages.yaml`, and `canons/ROOT/12_TRANSCRIPT_INDEX.md`.
 3. ASCENDANT post-fork packages routed by `control/branch_registry.yaml`, `canons/ASCENDANT/transcripts/packages.yaml`, and `canons/ASCENDANT/12_TRANSCRIPT_INDEX.md`.
 4. Use active live-spool evidence only through the registry-designated `TX-*-LIVE-*` route; do not treat a mutable live spool as an immutable imported package.
@@ -41,4 +42,4 @@ These tags are intentionally broad and reusable across chunks:
 
 ## Source routing
 
-The authoritative transcript/source routing is `control/branch_registry.yaml` plus the applicable canon's `transcripts/packages.yaml` and `12_TRANSCRIPT_INDEX.md`. Package manifests map stable transcript IDs to normalized payload filenames and legacy compatibility paths. Chunk files should cite source locators so the original evidence can be reopened before use.
+The authoritative transcript/source routing is `control/branch_registry.yaml` plus the applicable canon's `transcripts/packages.yaml` and `12_TRANSCRIPT_INDEX.md`. Package manifests map stable transcript IDs to ordered retrieval shards and retain exact legacy byte-slice provenance. Chunk files should cite shard/message/turn locators so the exact evidence can be reopened with minimal retrieval overhead.

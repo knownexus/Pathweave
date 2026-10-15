@@ -10,10 +10,156 @@ legacy_compatibility: true
 legacy_receipt: canons/ASCENDANT/transcript_archive/source_imports/2026-10-11/README_VILLY_MEETS_MINAGA_TRANSCRIPT_SOURCE.md
 notes: |
   1,180 retained message blocks after removal of 591 consecutive byte-identical duplicate blocks.
+sharding:
+  target_messages: 100
+  preferred_min_messages: 75
+  preferred_max_messages: 125
+  hard_max_messages: 130
+  preserve_user_assistant_exchange: true
+  context_boundary_preference: sync/checkpoint/start
+  range_basis: retained-visible-message-ordinal
 parts:
   - sequence: 001
-    file: transcript.md
+    file: shard-001_messages-0001-0098.md
     legacy_path: canons/ASCENDANT/transcript_archive/source_imports/2026-10-11/Villy_Meets_Minaga_2026-10-11_deduplicated.md
-    git_blob: d805a111445611adf196e3cfd18ec4c52e98ad32
-    bytes: 710099
-    sha256: 07943515be665bd9866c980b9f72ea59a598f13be8b7599c306eaa5c78e473a6
+    legacy_byte_start: 0
+    legacy_byte_end: 35717
+    git_blob: 9cd9a989d5dec0cf10221c5369258d840920b520
+    bytes: 35717
+    sha256: 72dc70fda26b9860d27fcb7721c024a8212b04fb6afd6f1113151abe5611d0d4
+    message_count: 98
+    messages_start: 0001
+    messages_end: 0098
+    boundary_reason: balanced
+  - sequence: 002
+    file: shard-002_messages-0099-0196.md
+    legacy_path: canons/ASCENDANT/transcript_archive/source_imports/2026-10-11/Villy_Meets_Minaga_2026-10-11_deduplicated.md
+    legacy_byte_start: 35717
+    legacy_byte_end: 94181
+    git_blob: 12f86afd062ef81d49567570a158c0e528b24861
+    bytes: 58464
+    sha256: b3450f11979809002fee2bc3cd2e29005e0b2fc10a585f85fc05973b471f2340
+    message_count: 98
+    messages_start: 0099
+    messages_end: 0196
+    boundary_reason: balanced
+  - sequence: 003
+    file: shard-003_messages-0197-0296.md
+    legacy_path: canons/ASCENDANT/transcript_archive/source_imports/2026-10-11/Villy_Meets_Minaga_2026-10-11_deduplicated.md
+    legacy_byte_start: 94181
+    legacy_byte_end: 143917
+    git_blob: 69fd3415ebf823e764ec09e60210e9bdda323fa2
+    bytes: 49736
+    sha256: 0bb32f36a69dd67d97065c9022eb4d3d71ffdf20b995e24f88277cb4b7dd34a7
+    message_count: 100
+    messages_start: 0197
+    messages_end: 0296
+    boundary_reason: balanced
+  - sequence: 004
+    file: shard-004_messages-0297-0394.md
+    legacy_path: canons/ASCENDANT/transcript_archive/source_imports/2026-10-11/Villy_Meets_Minaga_2026-10-11_deduplicated.md
+    legacy_byte_start: 143917
+    legacy_byte_end: 237709
+    git_blob: 722ee35d49c502b8b65129a9f616b30538116073
+    bytes: 93792
+    sha256: 78e1cb0f462fbb11e30abfee11973af55938fe2e4181a141350d732d78cf6052
+    message_count: 98
+    messages_start: 0297
+    messages_end: 0394
+    boundary_reason: balanced
+  - sequence: 005
+    file: shard-005_messages-0395-0492.md
+    legacy_path: canons/ASCENDANT/transcript_archive/source_imports/2026-10-11/Villy_Meets_Minaga_2026-10-11_deduplicated.md
+    legacy_byte_start: 237709
+    legacy_byte_end: 322861
+    git_blob: 0b9de77fa91b97dfc103eda7667eddccd96e4d3b
+    bytes: 85152
+    sha256: 7167016018271d11d84023c7945a9c2e74de95adb20bf81fb1c11bff57df2cb0
+    message_count: 98
+    messages_start: 0395
+    messages_end: 0492
+    boundary_reason: balanced
+  - sequence: 006
+    file: shard-006_messages-0493-0590.md
+    legacy_path: canons/ASCENDANT/transcript_archive/source_imports/2026-10-11/Villy_Meets_Minaga_2026-10-11_deduplicated.md
+    legacy_byte_start: 322861
+    legacy_byte_end: 405787
+    git_blob: ab41f4c6c63838d92c9dc7b0a30939af4465ea37
+    bytes: 82926
+    sha256: 5150ebdd0f01d8dd1e2b7150bfcc8c8ec07b17dad77a698a2d6e912f8d07cf23
+    message_count: 98
+    messages_start: 0493
+    messages_end: 0590
+    boundary_reason: balanced
+  - sequence: 007
+    file: shard-007_messages-0591-0688.md
+    legacy_path: canons/ASCENDANT/transcript_archive/source_imports/2026-10-11/Villy_Meets_Minaga_2026-10-11_deduplicated.md
+    legacy_byte_start: 405787
+    legacy_byte_end: 466730
+    git_blob: fd93d89aceb6387096e7417ddb6b977363907c2e
+    bytes: 60943
+    sha256: 1367f2ae57fb603c2e7c59279601b382b179847b17ede6487b2c5768f8274368
+    message_count: 98
+    messages_start: 0591
+    messages_end: 0688
+    boundary_reason: balanced
+  - sequence: 008
+    file: shard-008_messages-0689-0786.md
+    legacy_path: canons/ASCENDANT/transcript_archive/source_imports/2026-10-11/Villy_Meets_Minaga_2026-10-11_deduplicated.md
+    legacy_byte_start: 466730
+    legacy_byte_end: 538952
+    git_blob: 7347d7e86bc59c43962b50b516662ad7608b5d42
+    bytes: 72222
+    sha256: 9eeeed021578058538612bca48cc961967455cc8f404bd092f14cff7e5f9c464
+    message_count: 98
+    messages_start: 0689
+    messages_end: 0786
+    boundary_reason: balanced
+  - sequence: 009
+    file: shard-009_messages-0787-0886.md
+    legacy_path: canons/ASCENDANT/transcript_archive/source_imports/2026-10-11/Villy_Meets_Minaga_2026-10-11_deduplicated.md
+    legacy_byte_start: 538952
+    legacy_byte_end: 602002
+    git_blob: 637ee27d429f870a718f658432e16449408373c5
+    bytes: 63050
+    sha256: 6330f6c3a164277e0b5f7591adbaa90a96d53d93bf009fcab5a0804da63c1881
+    message_count: 100
+    messages_start: 0787
+    messages_end: 0886
+    boundary_reason: balanced
+  - sequence: 010
+    file: shard-010_messages-0887-0984.md
+    legacy_path: canons/ASCENDANT/transcript_archive/source_imports/2026-10-11/Villy_Meets_Minaga_2026-10-11_deduplicated.md
+    legacy_byte_start: 602002
+    legacy_byte_end: 642553
+    git_blob: 1600eaedf3f0d9db94ec553d0640e094da39178d
+    bytes: 40551
+    sha256: f3aa9eaf4af099287a96c02c738267517373adccbf0f2d03bd76c77263c4145a
+    message_count: 98
+    messages_start: 0887
+    messages_end: 0984
+    boundary_reason: balanced
+  - sequence: 011
+    file: shard-011_messages-0985-1082.md
+    legacy_path: canons/ASCENDANT/transcript_archive/source_imports/2026-10-11/Villy_Meets_Minaga_2026-10-11_deduplicated.md
+    legacy_byte_start: 642553
+    legacy_byte_end: 679622
+    git_blob: 81fbed962dc0841e0ecb0cf09528368a848162ba
+    bytes: 37069
+    sha256: 206249d50065cc5222aed2fcf5c170b66a9d9f3e7a2ec78d544d88f09b3572c7
+    message_count: 98
+    messages_start: 0985
+    messages_end: 1082
+    boundary_reason: balanced
+  - sequence: 012
+    file: shard-012_messages-1083-1180.md
+    legacy_path: canons/ASCENDANT/transcript_archive/source_imports/2026-10-11/Villy_Meets_Minaga_2026-10-11_deduplicated.md
+    legacy_byte_start: 679622
+    legacy_byte_end: 710099
+    git_blob: 859058aef1f5d0d32b1665e4b21512fc1feb2525
+    bytes: 30477
+    sha256: 0f9d51d9266ee07a8e402e367fb79a52300e56ea54c37303dca93364be0a52a8
+    message_count: 98
+    messages_start: 1083
+    messages_end: 1180
+    boundary_reason: source-end
