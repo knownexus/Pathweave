@@ -1,0 +1,54 @@
+schema: pathweave-transcript-package/v1
+transcript_id: TX-ASC-20261012-002
+canon: ASCENDANT
+date: 2026-10-12
+title: Comedic Dialogue Scene continuation
+classification: exact_normalized
+status: immutable
+canon_effect: evidence_only
+legacy_compatibility: true
+legacy_receipt: canons/ASCENDANT/transcript_archive/source_imports/2026-10-12/README_COMEDIC_DIALOGUE_SCENE_221352_TRANSCRIPT_SOURCE.md
+combined_sha256: 0169636b91643b44950181cb392fe58144dcc53a54f46a5c960f7690fff25ea8
+notes: |
+  232 retained entries after removal of 115 adjacent byte-identical duplicate entries. Parts are split only at transcript-entry boundaries.
+parts:
+  - sequence: 001
+    file: transcript-001.md
+    legacy_path: canons/ASCENDANT/transcript_archive/source_imports/2026-10-12/Comedic_Dialogue_Scene_2026-10-12T21-13-52-429Z_deduplicated_PART1.md
+    git_blob: 953da37d509bbf0aa98649fc7bea254976781f97
+    bytes: 20127
+  - sequence: 002
+    file: transcript-002.md
+    legacy_path: canons/ASCENDANT/transcript_archive/source_imports/2026-10-12/Comedic_Dialogue_Scene_2026-10-12T21-13-52-429Z_deduplicated_PART2.md
+    git_blob: 781058d87e1dba506e29858769d5bed8c5e917a6
+    bytes: 14508
+  - sequence: 003
+    file: transcript-003.md
+    legacy_path: canons/ASCENDANT/transcript_archive/source_imports/2026-10-12/Comedic_Dialogue_Scene_2026-10-12T21-13-52-429Z_deduplicated_PART3.md
+    git_blob: a4b98e198bbdd9cba847d66e120e66f09c4330f3
+    bytes: 13582
+  - sequence: 004
+    file: transcript-004.md
+    legacy_path: canons/ASCENDANT/transcript_archive/source_imports/2026-10-12/Comedic_Dialogue_Scene_2026-10-12T21-13-52-429Z_deduplicated_PART4.md
+    git_blob: 1b8c874918d3428611a77d20eda929da60f563ab
+    bytes: 14714
+  - sequence: 005
+    file: transcript-005.md
+    legacy_path: canons/ASCENDANT/transcript_archive/source_imports/2026-10-12/Comedic_Dialogue_Scene_2026-10-12T21-13-52-429Z_deduplicated_PART5.md
+    git_blob: a7229fba03595d4f8999a16358cb5d39ba22df4e
+    bytes: 14202
+  - sequence: 006
+    file: transcript-006.md
+    legacy_path: canons/ASCENDANT/transcript_archive/source_imports/2026-10-12/Comedic_Dialogue_Scene_2026-10-12T21-13-52-429Z_deduplicated_PART6.md
+    git_blob: 3d649abde96e37e4f24dc3cf9cada3c5ae983b82
+    bytes: 14216
+  - sequence: 007
+    file: transcript-007.md
+    legacy_path: canons/ASCENDANT/transcript_archive/source_imports/2026-10-12/Comedic_Dialogue_Scene_2026-10-12T21-13-52-429Z_deduplicated_PART7.md
+    git_blob: 051d890e795b87c5719d94dca93ae2cb592c0239
+    bytes: 14111
+  - sequence: 008
+    file: transcript-008.md
+    legacy_path: canons/ASCENDANT/transcript_archive/source_imports/2026-10-12/Comedic_Dialogue_Scene_2026-10-12T21-13-52-429Z_deduplicated_PART8.md
+    git_blob: c054fbcb490a0193fc66af12c2490a9b37e5e410
+    bytes: 6942

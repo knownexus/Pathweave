@@ -1,0 +1,19 @@
+schema: pathweave-transcript-package/v1
+transcript_id: TX-ASC-20261007-002
+canon: ASCENDANT
+date: 2026-10-07
+title: ASCENDANT continuation source
+classification: exact_source
+status: immutable
+canon_effect: evidence_only
+legacy_compatibility: true
+notes: |
+  Exact supplied source for the later ASCENDANT continuation, turns 0–46.
+parts:
+  - sequence: 001
+    file: transcript-001_turns-0000-0046.md
+    legacy_path: canons/ASCENDANT/transcript_archive/source_imports/2026-10-07/1_TRANSCRIPT_APPEND_READY.md
+    git_blob: 381560b3590e417d90cecd1ba4282664f524f4c5
+    bytes: 206784
+    turns_start: 0000
+    turns_end: 0046

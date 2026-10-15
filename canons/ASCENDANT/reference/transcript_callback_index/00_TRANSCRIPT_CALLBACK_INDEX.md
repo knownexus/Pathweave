@@ -11,6 +11,7 @@
 - Do **not** duplicate ROOT transcript payloads into ASCENDANT merely for indexing. Callback chunks may live here while pointing directly to the original ROOT evidence.
 - Later retcons/current authority still control present truth; inherited ROOT evidence is historical evidence, not an override of newer ASCENDANT canon.
 - Prefer exact repository-hosted transcript/source evidence. A receipt or summary is not a substitute for missing literal text.
+- For new chunks, cite the stable transcript package ID (`TX-ROOT-*` / `TX-ASC-*`) first, then a manifest-resolved part/turn/message locator. Existing chunk files that cite legacy archive paths remain valid because those paths are retained as compatibility aliases during migration.
 - Record enough search terms to find an item from multiple directions: characters, joke phrase, object, place, relationship, scene type, etc.
 - Preserve uncertainty. Do not promote inference into fact.
 - A callback entry means **“this occurred in the cited evidence”**, not “every current character knows this,” “the relationship still has the same status,” or “the callback is always appropriate.”
@@ -18,17 +19,19 @@
 
 ## Source-order plan
 
-1. ROOT recovered Mira source, beginning with `transcript_archive/source_exports/Mira_canon_recovered/README_UPLOAD_ORDER.md` and Parts 01–05 in its verified order.
-2. Remaining ROOT/common-ancestry transcript sources routed by `control/branch_registry.yaml` and `canons/ROOT/12_TRANSCRIPT_INDEX.md` / `transcript_archive/HISTORICAL_SOURCE_TRANSCRIPT_INDEX.md`.
-3. ASCENDANT post-fork sources routed by `control/branch_registry.yaml` and `canons/ASCENDANT/12_TRANSCRIPT_INDEX.md`.
+1. ROOT package `TX-ROOT-20261010-001` — recovered Mira source, Parts 001–005 in manifest order.
+2. Remaining ROOT/common-ancestry packages routed by `control/branch_registry.yaml`, `canons/ROOT/transcripts/packages.yaml`, and `canons/ROOT/12_TRANSCRIPT_INDEX.md`.
+3. ASCENDANT post-fork packages routed by `control/branch_registry.yaml`, `canons/ASCENDANT/transcripts/packages.yaml`, and `canons/ASCENDANT/12_TRANSCRIPT_INDEX.md`.
+4. Use active live-spool evidence only through the registry-designated `TX-*-LIVE-*` route; do not treat a mutable live spool as an immutable imported package.
 
 ## Chunk manifest
 
 | Chunk | Source coverage | Focus | Status |
 |---|---|---|---|
-| [000](000_ROOT_Mira_Messages_0001-0016.md) | ROOT recovered Mira source, messages 0001–0016 | warning-sign ruin, Gaze Reaper Basilisk, petrification experiments, garden-gnome joke, early Phill/Mira dynamic | indexed |
-| [000b](000b_ROOT_Mira_Messages_0017-0032.md) | ROOT recovered Mira source, messages 0017–0032 | Thornback Maw, monster-part arrows, combat “me-ness,” willow-bat outing, Perception/flexibility jokes, tracking | indexed |
-| [001](001_Alt1b_Turns_004-011.md) | `2_TRANSCRIPT_APPEND_READY_FULL.md`, source turns 4–11 | Eve, Alice model, shed/menace jokes, parenthood possibility, save-state ethics | indexed; retained from earlier indexing pass, chronologically later than ROOT work now in progress |
+| [000](000_ROOT_Mira_Messages_0001-0016.md) | `TX-ROOT-20261010-001`, messages 0001–0016 | warning-sign ruin, Gaze Reaper Basilisk, petrification experiments, garden-gnome joke, early Phill/Mira dynamic | indexed |
+| [000b](000b_ROOT_Mira_Messages_0017-0032.md) | `TX-ROOT-20261010-001`, messages 0017–0032 | Thornback Maw, monster-part arrows, combat “me-ness,” willow-bat outing, Perception/flexibility jokes, tracking | indexed |
+| [000c](000c_ROOT_Mira_Messages_0033-0225.md) | `TX-ROOT-20261010-001`, messages 0033–0225 | willow-bat ecology, Blightroot Devourer, early Earth/System history, Bloodline-origin material | indexed |
+| [001](001_Alt1b_Turns_004-011.md) | `TX-ASC-20261007-001`, turns 004–011 | Eve, Alice model, shed/menace jokes, parenthood possibility, save-state ethics | indexed; retained from earlier indexing pass, chronologically later than ROOT work now in progress |
 
 ## Retrieval categories
 
@@ -38,4 +41,4 @@ These tags are intentionally broad and reusable across chunks:
 
 ## Source routing
 
-The authoritative transcript/source routing remains `control/branch_registry.yaml` plus the applicable ROOT/ASCENDANT transcript indexes. Chunk files cite repository paths and source locators so the original evidence can be reopened before use.
+The authoritative transcript/source routing is `control/branch_registry.yaml` plus the applicable canon's `transcripts/packages.yaml` and `12_TRANSCRIPT_INDEX.md`. Package manifests map stable transcript IDs to normalized payload filenames and legacy compatibility paths. Chunk files should cite source locators so the original evidence can be reopened before use.

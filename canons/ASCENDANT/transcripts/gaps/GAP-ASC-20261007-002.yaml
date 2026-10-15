@@ -1,0 +1,7 @@
+schema: pathweave-transcript-gap/v1
+gap_id: GAP-ASC-20261007-002
+canon: ASCENDANT
+status: unresolved
+coverage_repair: ALT-COVERAGE-REPAIR-20261007-002
+missing_span: CP008 to CP009 compacted literal span before TX-ASC-20261010-001 begins
+resolution_rule: exact source only; never reconstruct missing literal text from checkpoint summaries, canon prose, memory, or plausibility
