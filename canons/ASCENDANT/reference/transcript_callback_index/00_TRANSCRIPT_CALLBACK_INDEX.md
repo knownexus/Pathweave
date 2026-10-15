@@ -32,6 +32,8 @@
 | [000](000_ROOT_Mira_Messages_0001-0016.md) | `TX-ROOT-20261010-001`, messages 0001–0016 | warning-sign ruin, Gaze Reaper Basilisk, petrification experiments, garden-gnome joke, early Phill/Mira dynamic | indexed |
 | [000b](000b_ROOT_Mira_Messages_0017-0032.md) | `TX-ROOT-20261010-001`, messages 0017–0032 | Thornback Maw, monster-part arrows, combat “me-ness,” willow-bat outing, Perception/flexibility jokes, tracking | indexed |
 | [000c](000c_ROOT_Mira_Messages_0033-0225.md) | `TX-ROOT-20261010-001`, messages 0033–0225 | willow-bat ecology, Blightroot Devourer, early Earth/System history, Bloodline-origin material | indexed |
+| [000d](000d_ROOT_Mira_Messages_0226-0383.md) | `TX-ROOT-20261010-001`, messages 0226–0383 | Bloodline privacy, Leonard and Bruce, household/crafting jokes, editable System-interface discovery | indexed |
+| [000e](000e_ROOT_Mira_Messages_0384-0862.md) | `TX-ROOT-20261010-001`, messages 0384–0862 | personal-interface memory tooling, spar journals, prediction/Blue, Shadow-medium development, Bruce, Mira armour/Fuck Warding | indexed |
 | [001](001_Alt1b_Turns_004-011.md) | `TX-ASC-20261007-001`, turns 004–011 | Eve, Alice model, shed/menace jokes, parenthood possibility, save-state ethics | indexed; retained from earlier indexing pass, chronologically later than ROOT work now in progress |
 
 ## Retrieval categories
