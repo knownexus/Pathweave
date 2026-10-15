@@ -24,7 +24,7 @@
 2. ROOT imported package `TX-ROOT-20261010-001` — recovered Mira source. **Callback coverage complete through message 1789.**
 3. ROOT/common-ancestry live-spool chain — archived Parts 1–3, chronology repair, and current active ROOT spool. **Callback pass complete through the current captured endpoint; explicit uncaptured spans remain GAPs and were not reconstructed.**
 4. ASCENDANT post-fork immutable packages, in `transcripts/packages.yaml` order. **Packages 001–006 complete. Immutable-package callback pass complete.**
-5. ASCENDANT live-spool chain. **Historical through-CP006 spool, `12_LIVE_RAW_TRANSCRIPT.md`, and `12_LIVE_RAW_TRANSCRIPT_PART2.md` are indexed. Part 2 is primarily GAP/source-routing evidence; no missing prose was reconstructed. Next: `12_LIVE_RAW_TRANSCRIPT_PART3.md`.** Preserve all explicit GAPs and never reconstruct missing literal spans.
+5. ASCENDANT live-spool chain. **Historical through-CP006 spool plus Parts 1–3 are indexed. Part 3 is the short exact CP015 tail ending at `WHAT ON FLOOR 27?` followed by `[[sync]]`. Next: current active `12_LIVE_RAW_TRANSCRIPT_PART4.md` / `TX-ASC-LIVE-001`.** Preserve all explicit GAPs and never reconstruct missing literal spans.
 
 ## Chunk manifest
 
@@ -61,6 +61,7 @@
 | [016](016_ASCENDANT_Live_Spool_Through_CP006.md) | ASCENDANT historical live spool `12_LIVE_RAW_TRANSCRIPT_THROUGH_CP006.md` | Tiny Jake backlash-routing tests, ArtWarp consent joke, Sylphie delivery message, historical GAP/provenance repair, stale Alice branch correction, CP006 source endpoint | indexed; spool segment complete |
 | [017](017_ASCENDANT_Live_Spool_CP007-CP008.md) | ASCENDANT live spool `12_LIVE_RAW_TRANSCRIPT.md`, imported receipts + exact visible batch before CP008 | cathartic one-thread combat, happy-Jake selfie, concussion jokes, alchemy concentration photos, Artemis-only wiggle clip, expanded cuddle, tickle-fight setup | indexed through CP008; boundary ambiguity preserved |
 | [018](018_ASCENDANT_Live_Spool_Part2_Gaps_and_Routing.md) | ASCENDANT `12_LIVE_RAW_TRANSCRIPT_PART2.md`, CP008→CP013 maintenance/source-routing segment | explicit compacted GAPs, CP009 sync/Stride receipt, CP010 partial endpoint, CP011 exact-source supersession, CP012→CP013 Miranda/Vex GAP | indexed; no missing prose reconstructed |
+| [019](019_ASCENDANT_Live_Spool_Part3_CP015_Tail.md) | ASCENDANT `12_LIVE_RAW_TRANSCRIPT_PART3.md`, exact CP015 tail after package 006 | party-membership celebration, dignified/fearsome-adventurer joke, Tavian outlevel warning, unanswered Floor 27 question | indexed; short exact tail complete |
 
 ## Retrieval categories
 
