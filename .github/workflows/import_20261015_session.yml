@@ -1,0 +1,105 @@
+name: Import 2026-10-15 transcript package
+
+on:
+  push:
+    branches:
+      - maintenance/import-20261015-session-direct
+    paths:
+      - .github/maintenance/import_20261015_session/TRIGGER
+
+permissions:
+  contents: write
+
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+      - name: Import exact transcript package
+        shell: bash
+        run: |
+          set -euo pipefail
+          expected_main="53fb82bd600cf8a26685f8fa6a2b64e5f43aabd1"
+          live_main="$(git ls-remote origin refs/heads/main | awk '{print $1}')"
+          if [[ "$live_main" != "$expected_main" ]]; then
+            echo "main moved: expected $expected_main got $live_main" >&2
+            exit 1
+          fi
+
+          python - <<'PY'
+          from pathlib import Path
+          import base64, hashlib, io, re, tarfile
+
+          payload = Path('.github/maintenance/import_20261015_session/payload.tar.xz.b64')
+          raw = base64.b64decode(payload.read_text().strip())
+          expected = '4bb142f51c6b9d5f7668cf2f3adfd0896a6c39a707d1145e422c2bc9580e10d1'
+          actual = hashlib.sha256(raw).hexdigest()
+          if actual != expected:
+              raise SystemExit(f'payload SHA-256 mismatch: {actual}')
+
+          with tarfile.open(fileobj=io.BytesIO(raw), mode='r:xz') as tf:
+              for member in tf.getmembers():
+                  p = Path(member.name)
+                  if p.is_absolute() or '..' in p.parts:
+                      raise SystemExit(f'unsafe archive path: {member.name}')
+              tf.extractall('.')
+
+          manifest = Path('canons/ASCENDANT/transcripts/sessions/2026-10-15/TX-ASC-20261015-001/manifest.yaml')
+          text = manifest.read_text(encoding='utf-8')
+          if 'transcript_id: TX-ASC-20261015-001' not in text:
+              raise SystemExit('wrong transcript package ID')
+          blocks = re.split(r'\n  - sequence:\s*', '\n' + text.split('\nparts:\n', 1)[1])[1:]
+          if len(blocks) != 22:
+              raise SystemExit(f'expected 22 shards, got {len(blocks)}')
+
+          expected_msg = 1
+          rebuilt = {}
+          for block in blocks:
+              def f(name, pat=r'\S+'):
+                  m = re.search(rf'^    {re.escape(name)}:\s*({pat})\s*$', block, re.M)
+                  if not m: raise SystemExit(f'missing {name}')
+                  return m.group(1)
+              file = f('file'); legacy = Path(f('legacy_path'))
+              start = int(f('legacy_byte_start', r'\d+')); end = int(f('legacy_byte_end', r'\d+'))
+              count = int(f('message_count', r'\d+')); ms = int(f('messages_start', r'\d+')); me = int(f('messages_end', r'\d+'))
+              sha = f('sha256', r'[0-9a-f]{64}')
+              part = manifest.parent / file
+              pb = part.read_bytes(); lb = legacy.read_bytes()
+              if pb != lb[start:end]: raise SystemExit(f'not exact byte slice: {part}')
+              if hashlib.sha256(pb).hexdigest() != sha: raise SystemExit(f'shard hash mismatch: {part}')
+              if not (1 <= count <= 130): raise SystemExit(f'bad shard message count: {part}')
+              if ms != expected_msg or me-ms+1 != count: raise SystemExit(f'bad message range: {part}')
+              expected_msg = me + 1
+              rebuilt.setdefault(legacy, []).append((start,end,pb))
+          if expected_msg != 1851: raise SystemExit(f'expected 1850 messages, ended at {expected_msg-1}')
+          for legacy, slices in rebuilt.items():
+              slices.sort(); cursor=0; out=bytearray(); src=legacy.read_bytes()
+              for start,end,pb in slices:
+                  if start != cursor: raise SystemExit(f'gap/overlap in {legacy}')
+                  out.extend(pb); cursor=end
+              if cursor != len(src) or bytes(out) != src: raise SystemExit(f'failed reconstruction: {legacy}')
+
+          source_dir = Path('canons/ASCENDANT/transcript_archive/source_imports/2026-10-15/Flooded_Steps_Session')
+          chapters = sorted(source_dir.glob('[0-9][0-9]_*.md'))
+          if len(chapters) != 13: raise SystemExit(f'expected 13 source chapters, got {len(chapters)}')
+          total = sum(len(re.findall(rb'(?m)^\*\*(?:You|ChatGPT)\*\*:\s*$', p.read_bytes())) for p in chapters)
+          if total != 1850: raise SystemExit(f'expected 1850 exact messages, got {total}')
+          print('direct transcript import integrity checks passed')
+          PY
+
+          python .github/scripts/validate_pathweave.py
+
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add canons/ASCENDANT/12_TRANSCRIPT_INDEX.md \
+                  canons/ASCENDANT/transcripts/packages.yaml \
+                  canons/ASCENDANT/transcripts/gaps/GAP-ASC-20261015-001.yaml \
+                  canons/ASCENDANT/transcripts/sessions/2026-10-15/TX-ASC-20261015-001 \
+                  canons/ASCENDANT/transcript_archive/source_imports/2026-10-15/Flooded_Steps_Session
+          git rm -f .github/workflows/import_20261015_session.yml \
+                    .github/maintenance/import_20261015_session/payload.tar.xz.b64 \
+                    .github/maintenance/import_20261015_session/TRIGGER
+          git commit -m "Import 2026-10-15 ASCENDANT transcript package"
+          git push origin HEAD:maintenance/import-20261015-session-direct
