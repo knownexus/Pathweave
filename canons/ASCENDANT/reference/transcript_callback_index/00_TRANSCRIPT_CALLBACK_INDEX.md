@@ -23,8 +23,8 @@
 1. ROOT imported package `TX-ROOT-20260927-001` — New Canon literal export. **Callback coverage complete through retained visible message 0966.**
 2. ROOT imported package `TX-ROOT-20261010-001` — recovered Mira source. **Callback coverage complete through message 1789.**
 3. ROOT/common-ancestry live-spool chain — archived Parts 1–3, chronology repair, and current active ROOT spool. **Callback pass complete through the current captured endpoint; explicit uncaptured spans remain GAPs and were not reconstructed.**
-4. ASCENDANT post-fork immutable packages, in `transcripts/packages.yaml` order. **Packages 001–005 complete. Next package: `TX-ASC-20261012-002` — Comedic Dialogue Scene continuation.**
-5. After immutable packages, process the ASCENDANT live-spool chain through the registry-designated `TX-ASC-LIVE-001` route, preserving all explicit GAPs.
+4. ASCENDANT post-fork immutable packages, in `transcripts/packages.yaml` order. **Packages 001–006 complete. Immutable-package callback pass complete.**
+5. **Next:** process the ASCENDANT live-spool chain in transcript-index order through the registry-designated `TX-ASC-LIVE-001` route, preserving all explicit GAPs and never reconstructing missing literal spans.
 
 ## Chunk manifest
 
@@ -57,6 +57,7 @@
 | [012](012_ASCENDANT_Comedic_Dialogue_Messages_0001-0408.md) | `TX-ASC-20261012-001`, messages 0001–0408 | Miranda/Vex prank aftermath, Jake/eels, Celerita Musa and Palimpsest formation, Rick/guardener, Eel Racing/Mr Wiggles governance, partner/Umbra communication, Glorious Leader Order mural | indexed |
 | [013](013_ASCENDANT_Comedic_Dialogue_Messages_0409-0920.md) | `TX-ASC-20261012-001`, messages 0409–0920 | Order mural scholarship/source criticism, Wyrmgod book review, Founder compensation, judgment-snake ecosystem, Sid/SMS logistics, Eve/Nevermore 0.10% weave, wind/cricket/reconnaissance-mouse opening | indexed |
 | [014](014_ASCENDANT_Comedic_Dialogue_Messages_0921-1430.md) | `TX-ASC-20261012-001`, messages 0921–1430 | Scout/Liora Floor-26 bond, Trailmouse Mantle, ordinary-party competence, burrower rescues, medicinal plants, Wayfinder Node, Morse/tapping communication | indexed; package 005 complete |
+| [015](015_ASCENDANT_Comedic_Dialogue_Continuation_Messages_0001-0232.md) | `TX-ASC-20261012-002`, messages 0001–0232 | Scout/Liora choice-to-stay, Tavian/Stick Man, first-principles mana teaching, Vector Dominion evolution, Teaching Mouse duel, Eve private affection, Floor-26 completion and explicit party membership | indexed; package 006 complete |
 
 ## Retrieval categories
 
