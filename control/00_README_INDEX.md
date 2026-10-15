@@ -50,9 +50,19 @@ Dedicated `character_sheets/`, `skill_sheets/`, corporate/reference dossiers and
 
 Resolve transcript routing from `control/branch_registry.yaml` and the selected canon's `12_TRANSCRIPT_INDEX.md`.
 
+Imported transcript sources use stable package IDs and manifests:
+
+- machine package registry: `<canon-path>/transcripts/packages.yaml`;
+- package manifest: `<canon-path>/transcripts/sessions/YYYY-MM-DD/TX-.../manifest.yaml`;
+- explicit literal-source gaps: `<canon-path>/transcripts/gaps/GAP-...yaml`;
+- active live spool: the mutable path routed by `control/branch_registry.yaml`.
+
+The package ID is the stable identity. Physical filenames may be normalized inside the package. During migration, legacy archive/source-import paths remain compatibility aliases and may point at the same Git blob bytes.
+
 - Exact visible user/assistant text and order are archival evidence, not a new authority tier.
 - Do not reconstruct missing literal text from summaries or canon prose.
 - Where exact source exists, it wins over provenance-only receipts for message wording.
+- Derived semantic/callback indexes are reference layers only; they should cite stable `TX-*` package IDs and source locators rather than becoming transcript authority themselves.
 - `/noncanon` transcript storage is shared at `transcripts/12b_NONCANON_RAW_TRANSCRIPT.md` and never becomes persistent canon automatically.
 
 ## 6. Shared repository areas
@@ -60,6 +70,8 @@ Resolve transcript routing from `control/branch_registry.yaml` and the selected 
 - `control/` — live operating/router documents.
 - `canons/ROOT/` — original/root persistent canon.
 - `canons/ASCENDANT/` — current primary ongoing canon at the time of Phase-0 normalization.
+- `<canon-path>/transcripts/` — stable transcript package registries, manifests, immutable payload aliases and structured gap records.
+- `<canon-path>/transcript_archive/` — legacy compatibility/source-evidence paths retained for provenance and older locators.
 - `chapters/` — historical narrative evidence.
 - `history/` — forensic reconstructions/reference; not a separate authority tier.
 - `reference/` — external/source reference corpus.

@@ -1,0 +1,19 @@
+schema: pathweave-transcript-package/v1
+transcript_id: TX-ASC-20261011-001
+canon: ASCENDANT
+date: 2026-10-11
+title: Villy Meets Minaga
+classification: exact_normalized
+status: immutable
+canon_effect: evidence_only
+legacy_compatibility: true
+legacy_receipt: canons/ASCENDANT/transcript_archive/source_imports/2026-10-11/README_VILLY_MEETS_MINAGA_TRANSCRIPT_SOURCE.md
+notes: |
+  1,180 retained message blocks after removal of 591 consecutive byte-identical duplicate blocks.
+parts:
+  - sequence: 001
+    file: transcript.md
+    legacy_path: canons/ASCENDANT/transcript_archive/source_imports/2026-10-11/Villy_Meets_Minaga_2026-10-11_deduplicated.md
+    git_blob: d805a111445611adf196e3cfd18ec4c52e98ad32
+    bytes: 710099
+    sha256: 07943515be665bd9866c980b9f72ea59a598f13be8b7599c306eaa5c78e473a6

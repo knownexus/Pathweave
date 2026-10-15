@@ -18,6 +18,138 @@ jobs:
           fetch-depth: 1
       - name: Validate routing, resumability and reference invariants
         run: python .github/scripts/validate_pathweave.py
+      - name: Validate transcript package manifests
+        shell: bash
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          import re
+          import subprocess
+          import sys
+
+          errors = []
+          seen_ids = set()
+
+          def fail(message):
+              errors.append(message)
+              print(f"::error::{message}")
+
+          for canon, prefix in (("ROOT", "TX-ROOT-"), ("ASCENDANT", "TX-ASC-")):
+              canon_root = Path("canons") / canon
+              package_index = canon_root / "transcripts/packages.yaml"
+              if not package_index.is_file():
+                  fail(f"missing transcript package index: {package_index}")
+                  continue
+
+              index_text = package_index.read_text(encoding="utf-8")
+              manifest_paths = re.findall(r"^\s+manifest:\s*(\S+)\s*$", index_text, flags=re.MULTILINE)
+              if not manifest_paths:
+                  fail(f"{package_index} contains no package manifests")
+
+              for manifest_rel in manifest_paths:
+                  manifest = canon_root / manifest_rel
+                  if not manifest.is_file():
+                      fail(f"missing transcript package manifest: {manifest}")
+                      continue
+                  text = manifest.read_text(encoding="utf-8")
+
+                  tid_match = re.search(r"^transcript_id:\s*(\S+)\s*$", text, flags=re.MULTILINE)
+                  if not tid_match:
+                      fail(f"{manifest} has no transcript_id")
+                      continue
+                  tid = tid_match.group(1)
+                  if not tid.startswith(prefix):
+                      fail(f"{manifest} transcript_id {tid} does not match canon {canon}")
+                  if tid in seen_ids:
+                      fail(f"duplicate transcript_id: {tid}")
+                  seen_ids.add(tid)
+                  if manifest.parent.name != tid:
+                      fail(f"{manifest} directory name does not match transcript_id {tid}")
+
+                  canon_match = re.search(r"^canon:\s*(\S+)\s*$", text, flags=re.MULTILINE)
+                  if not canon_match or canon_match.group(1) != canon:
+                      fail(f"{manifest} canon field does not match {canon}")
+
+                  if "status: immutable" not in text or "canon_effect: evidence_only" not in text:
+                      fail(f"{manifest} is not marked immutable evidence-only")
+
+                  parts_section = text.split("\nparts:\n", 1)
+                  if len(parts_section) != 2:
+                      fail(f"{manifest} has no parts section")
+                      continue
+                  blocks = re.split(r"\n  - sequence:\s*", "\n" + parts_section[1])[1:]
+                  if not blocks:
+                      fail(f"{manifest} has no parts")
+                      continue
+
+                  sequences = []
+                  for block in blocks:
+                      seq_match = re.match(r"(\d{3})\s*\n", block)
+                      file_match = re.search(r"^    file:\s*(\S+)\s*$", block, flags=re.MULTILINE)
+                      legacy_match = re.search(r"^    legacy_path:\s*(\S+)\s*$", block, flags=re.MULTILINE)
+                      blob_match = re.search(r"^    git_blob:\s*([0-9a-f]{40})\s*$", block, flags=re.MULTILINE)
+                      bytes_match = re.search(r"^    bytes:\s*(\d+)\s*$", block, flags=re.MULTILINE)
+                      if not all((seq_match, file_match, legacy_match, blob_match, bytes_match)):
+                          fail(f"malformed part metadata in {manifest}")
+                          continue
+
+                      seq = seq_match.group(1)
+                      sequences.append(seq)
+                      package_payload = manifest.parent / file_match.group(1)
+                      legacy_payload = Path(legacy_match.group(1))
+
+                      if not package_payload.is_file():
+                          fail(f"missing package payload: {package_payload}")
+                          continue
+                      if not legacy_payload.is_file():
+                          fail(f"missing legacy compatibility payload: {legacy_payload}")
+                          continue
+
+                      package_bytes = package_payload.read_bytes()
+                      legacy_bytes = legacy_payload.read_bytes()
+                      if package_bytes != legacy_bytes:
+                          fail(f"package payload differs from legacy source: {package_payload}")
+
+                      expected_bytes = int(bytes_match.group(1))
+                      if len(package_bytes) != expected_bytes:
+                          fail(f"byte count mismatch for {package_payload}: expected {expected_bytes}, got {len(package_bytes)}")
+
+                      actual_blob = subprocess.check_output(["git", "hash-object", str(package_payload)], text=True).strip()
+                      if actual_blob != blob_match.group(1):
+                          fail(f"Git blob mismatch for {package_payload}: expected {blob_match.group(1)}, got {actual_blob}")
+
+                  expected_sequences = [f"{i:03d}" for i in range(1, len(sequences) + 1)]
+                  if sequences != expected_sequences:
+                      fail(f"non-contiguous part sequence in {manifest}: {sequences}")
+
+              gap_pairs = re.findall(
+                  r"^\s+- id:\s*(GAP-[A-Z]+-[A-Z0-9-]+)\s*\n\s+path:\s*(\S+)\s*\n\s+status:\s*(\S+)\s*$",
+                  index_text,
+                  flags=re.MULTILINE,
+              )
+              for gap_id, gap_rel, gap_status in gap_pairs:
+                  gap_path = canon_root / gap_rel
+                  if not gap_path.is_file():
+                      fail(f"missing transcript gap record: {gap_path}")
+                      continue
+                  gap_text = gap_path.read_text(encoding="utf-8")
+                  if f"gap_id: {gap_id}" not in gap_text:
+                      fail(f"gap ID mismatch in {gap_path}")
+                  if f"status: {gap_status}" not in gap_text:
+                      fail(f"gap status mismatch in {gap_path}")
+
+              active_id = re.search(r"^active_spool:\s*\n\s+id:\s*(\S+)\s*$", index_text, flags=re.MULTILINE)
+              active_path = re.search(r"^active_spool:\s*\n\s+id:\s*\S+\s*\n\s+path:\s*(\S+)\s*$", index_text, flags=re.MULTILINE)
+              if not active_id or not active_id.group(1).startswith(prefix + "LIVE-"):
+                  fail(f"{package_index} has invalid active spool ID")
+              if not active_path or not Path(active_path.group(1)).is_file():
+                  fail(f"{package_index} has missing active spool path")
+
+          if errors:
+              print(f"Transcript package validation failed with {len(errors)} error(s).")
+              sys.exit(1)
+          print(f"Transcript package validation passed for {len(seen_ids)} immutable package(s).")
+          PY
       - name: Validate transcript source hygiene
         shell: bash
         run: |

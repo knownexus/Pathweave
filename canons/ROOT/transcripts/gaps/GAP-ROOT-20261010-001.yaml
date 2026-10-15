@@ -1,0 +1,8 @@
+schema: pathweave-transcript-gap/v1
+gap_id: GAP-ROOT-20261010-001
+canon: ROOT
+status: unresolved
+label: Flirt Eve to FE2 transition
+missing_span: recovered Mira source does not contain the Flirt Eve to FE2 transition
+legacy_receipt: reference/source_recovery/MIRA_CANON_INGEST_2026-10-10.md
+resolution_rule: exact source only; never reconstruct missing literal text from chapters, canon prose, summaries, memory, or plausibility

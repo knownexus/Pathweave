@@ -1,0 +1,7 @@
+schema: pathweave-transcript-gap/v1
+gap_id: GAP-ASC-20261007-001
+canon: ASCENDANT
+status: unresolved
+coverage_repair: ALT-COVERAGE-REPAIR-20261007-001
+missing_span: CP007 to CP008 source-boundary overlap/adjacency ambiguity
+resolution_rule: exact source and boundary proof only; never reconstruct missing literal text from canon prose, summaries, memory, or plausibility

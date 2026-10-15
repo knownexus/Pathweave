@@ -1,0 +1,49 @@
+schema: pathweave-transcript-package/v1
+transcript_id: TX-ROOT-20261010-001
+canon: ROOT
+date: 2026-10-10
+title: Recovered Mira canon source
+classification: exact_normalized
+status: immutable
+canon_effect: evidence_only
+legacy_compatibility: true
+legacy_receipt: canons/ROOT/transcript_archive/source_exports/Mira_canon_recovered/README_UPLOAD_ORDER.md
+combined_sha256: 5e3c5ac7f2566913b5a846c46b7da59bc936559c2a0acb3a505d3e84893f19a5
+notes: |
+  Five chronological message-boundary parts reproduce the supplied normalization byte-for-byte; fidelity is to the supplied normalization, not original UI formatting.
+parts:
+  - sequence: 001
+    file: transcript-001_messages-0001-0862.md
+    legacy_path: canons/ROOT/transcript_archive/source_exports/Mira_canon_recovered/Mira_Canon_Transcript_01_Messages_0001-0862.md
+    git_blob: effcab31f96d2c411d8ff5bb7d3a686a590d92f4
+    bytes: 1049386
+    messages_start: 0001
+    messages_end: 0862
+  - sequence: 002
+    file: transcript-002_messages-0863-1241.md
+    legacy_path: canons/ROOT/transcript_archive/source_exports/Mira_canon_recovered/Mira_Canon_Transcript_02_Messages_0863-1241.md
+    git_blob: 6a2ecbc73fa2a192c13390b8f1f4a6b3813a83e2
+    bytes: 1049116
+    messages_start: 0863
+    messages_end: 1241
+  - sequence: 003
+    file: transcript-003_messages-1242-1473.md
+    legacy_path: canons/ROOT/transcript_archive/source_exports/Mira_canon_recovered/Mira_Canon_Transcript_03_Messages_1242-1473.md
+    git_blob: 65a4a325127c46f31a422c1c68cdb96ee1a8d730
+    bytes: 1050156
+    messages_start: 1242
+    messages_end: 1473
+  - sequence: 004
+    file: transcript-004_messages-1474-1671.md
+    legacy_path: canons/ROOT/transcript_archive/source_exports/Mira_canon_recovered/Mira_Canon_Transcript_04_Messages_1474-1671.md
+    git_blob: b90b9d9b05f2e9e28668724dc61f84f8d89404b7
+    bytes: 1054097
+    messages_start: 1474
+    messages_end: 1671
+  - sequence: 005
+    file: transcript-005_messages-1672-1789.md
+    legacy_path: canons/ROOT/transcript_archive/source_exports/Mira_canon_recovered/Mira_Canon_Transcript_05_Messages_1672-1789.md
+    git_blob: a16cd849f2ce71292755fbe6c125ec2695d1a56e
+    bytes: 608378
+    messages_start: 1672
+    messages_end: 1789
