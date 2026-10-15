@@ -1,0 +1,152 @@
+schema: pathweave-transcript-package/v1
+transcript_id: TX-ASC-20261015-001
+canon: ASCENDANT
+date: 2026-10-15
+title: Nevermore Floors 27–32 / Scout continuity session
+classification: exact_normalized
+status: immutable
+canon_effect: evidence_only
+legacy_compatibility: false
+combined_sha256: a1af30994d5f39b68d54c85e24e95c8cc082e7cd924c8864edd6fe9e03634d84
+notes: |
+  User-supplied cleaned transcript set. Source index reports 2,776 original message blocks,
+  1,850 retained message blocks, and removal of 926 immediate exact duplicate user blocks.
+  No non-consecutive repetition was removed. The 13 supplied chapter boundaries are editorial
+  source boundaries and are retained as immutable retrieval shards. This package repairs the
+  exact Floor 27–31 portion of GAP-ASC-20261015-001 and continues through the Floor-32
+  frictionless-spar / elf-ball session ending at the final sync command.
+sharding:
+  source_shards: 13
+  preserve_source_boundaries: true
+  range_basis: source-cleaned-message-ordinal-zero-based
+parts:
+  - sequence: 001
+    file: shard-001_messages-0000-0127.md
+    source_original_name: 01_Flooded_Steps_and_Norman.md
+    git_blob: 982e32216b576b4fc5969022b659198f5ce28664
+    bytes: 80592
+    sha256: f4bc480aca7c66afc9a16fd56478ae8c1e2fcaede9e412abbcc5fd3c88edb2eb
+    message_count: 128
+    messages_start: 0000
+    messages_end: 0127
+    boundary_reason: source-editorial-chapter
+  - sequence: 002
+    file: shard-002_messages-0128-0173.md
+    source_original_name: 02_Floors_28_to_30_and_the_Squeakmancer.md
+    git_blob: fee1d350f82f9d48c0266540d6821e003d4d7c9e
+    bytes: 26769
+    sha256: 563ed036128dda8cd0ac004191753ed6469611f89ef3899cbabdb0a8ce7b5017
+    message_count: 46
+    messages_start: 0128
+    messages_end: 0173
+    boundary_reason: source-editorial-chapter
+  - sequence: 003
+    file: shard-003_messages-0174-0307.md
+    source_original_name: 03_Minagas_Labyrinth_I_The_Guide_and_the_Mouse.md
+    git_blob: 244ca0bbd6f887591526c925bf89ef68e6b5485d
+    bytes: 96571
+    sha256: e6b79ecf4ccdb9271b529260e94c8beef20e32a937a2b2f029a937dd7ee85126
+    message_count: 134
+    messages_start: 0174
+    messages_end: 0307
+    boundary_reason: source-editorial-chapter
+  - sequence: 004
+    file: shard-004_messages-0308-0431.md
+    source_original_name: 04_Minagas_Labyrinth_II_Archmage_Escalation.md
+    git_blob: 0a1c4a1ef05095c5949361a162701b686bfbd193
+    bytes: 130864
+    sha256: 39c747e39820d4c9d829f9387df61f0cb24fc2307eb9339eb3870104f3fe8f00
+    message_count: 124
+    messages_start: 0308
+    messages_end: 0431
+    boundary_reason: source-editorial-chapter
+  - sequence: 005
+    file: shard-005_messages-0432-0707.md
+    source_original_name: 05_Minagas_Labyrinth_III_Final_Boss_and_Reveal.md
+    git_blob: fa71f0964e6f8311e00f47101ea99a17962f09f3
+    bytes: 203832
+    sha256: 5d6c0fd3c7869fe52dda0cf627481669c37db29d182031ff1dedc022808e9695
+    message_count: 276
+    messages_start: 0432
+    messages_end: 0707
+    boundary_reason: source-editorial-chapter
+  - sequence: 006
+    file: shard-006_messages-0708-0961.md
+    source_original_name: 06_Floor_32_I_Bowyer_and_Archer_Mouse.md
+    git_blob: eca122be41f504b285ed88ac98496cc9cb8a49bd
+    bytes: 164011
+    sha256: c2de8bf53c072be82da32e72905d0606ad67008d1ad166ffbd1b132edbfdf215
+    message_count: 254
+    messages_start: 0708
+    messages_end: 0961
+    boundary_reason: source-editorial-chapter
+  - sequence: 007
+    file: shard-007_messages-0962-1121.md
+    source_original_name: 07_Floor_32_II_Vex_Inc_and_Scout_Continuity.md
+    git_blob: aa593592e8d21aa5a61eea00c67f222e86e092c2
+    bytes: 142894
+    sha256: cf32b3e3acbe2e266a2b6c02ed4a9c3e928c7df716a14b92c0113af545d11a89
+    message_count: 160
+    messages_start: 0962
+    messages_end: 1121
+    boundary_reason: source-editorial-chapter
+  - sequence: 008
+    file: shard-008_messages-1122-1259.md
+    source_original_name: 08_Phill_Meets_Scout_and_the_Competitions.md
+    git_blob: bd9a7ec40eee20a37f139a1460c553875b8ed103
+    bytes: 137800
+    sha256: 11d417c41a11af7b60e58351a68fa55ccc5fd7a92136fe49b44ce94dcfaa9518
+    message_count: 138
+    messages_start: 1122
+    messages_end: 1259
+    boundary_reason: source-editorial-chapter
+  - sequence: 009
+    file: shard-009_messages-1260-1407.md
+    source_original_name: 09_Relationship_Patterns_Elves_and_Cheese.md
+    git_blob: 8c2e5793a0adb2a0305e386ae8471cd1c8cd7605
+    bytes: 98986
+    sha256: ff3129da22a2b876301bffeed2a88bd48c48a1ef62464ad5f74e922dfcc8360b
+    message_count: 148
+    messages_start: 1260
+    messages_end: 1407
+    boundary_reason: source-editorial-chapter
+  - sequence: 010
+    file: shard-010_messages-1408-1552.md
+    source_original_name: 10_Magic_Nevermore_and_Crafting.md
+    git_blob: da5ea6e7af30b983868623fa4741df05d75e235c
+    bytes: 158989
+    sha256: 885618f14d23126b2869a31680236a524c550d507ab2450a749bd388246564aa
+    message_count: 145
+    messages_start: 1408
+    messages_end: 1552
+    boundary_reason: source-editorial-chapter
+  - sequence: 011
+    file: shard-011_messages-1553-1666.md
+    source_original_name: 11_Mouse_Prey_and_Races.md
+    git_blob: ddd41bf7369a2c8146f11aad6dda6b0a56dd3b88
+    bytes: 56742
+    sha256: 5674f0db3b9a93d490ca1ec9e5c6f14582c46b807538901ecc7e2dd2ceb6b7e9
+    message_count: 114
+    messages_start: 1553
+    messages_end: 1666
+    boundary_reason: source-editorial-chapter
+  - sequence: 012
+    file: shard-012_messages-1667-1754.md
+    source_original_name: 12_Race_Day_and_Team_Pursuit.md
+    git_blob: 0547a1079f9e29b780d28c0e796f3771fc2fba0d
+    bytes: 70583
+    sha256: 0993fbdd4e0f977f0c703e99bea7af1a97fea3d99582e160ec249e1a6367d866
+    message_count: 88
+    messages_start: 1667
+    messages_end: 1754
+    boundary_reason: source-editorial-chapter
+  - sequence: 013
+    file: shard-013_messages-1755-1849.md
+    source_original_name: 13_Frictionless_Spar_and_Elf_Ball.md
+    git_blob: c3a28eee048420c48a62ce743fd7de3b3e36e2b3
+    bytes: 62558
+    sha256: ee6ac512ea052962e541f778c5013ee7997f3b005ded3ee8d77437d56327c33a
+    message_count: 95
+    messages_start: 1755
+    messages_end: 1849
+    boundary_reason: source-end
