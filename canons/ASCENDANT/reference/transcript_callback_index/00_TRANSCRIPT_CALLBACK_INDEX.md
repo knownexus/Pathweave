@@ -23,7 +23,7 @@
 1. ROOT imported package `TX-ROOT-20260927-001` — New Canon literal export. **Callback coverage complete through retained visible message 0966.**
 2. ROOT imported package `TX-ROOT-20261010-001` — recovered Mira source. **Callback coverage complete through message 1789.**
 3. ROOT/common-ancestry live-spool chain — archived Parts 1–3, chronology repair, and current active ROOT spool. **Callback pass complete through the current captured endpoint; explicit uncaptured spans remain GAPs and were not reconstructed.**
-4. ASCENDANT post-fork immutable packages, in `transcripts/packages.yaml` order. **Packages 001–004 complete. `TX-ASC-20261011-001` is callback-covered through retained message 1180. Continue with package 005, `TX-ASC-20261012-001` (Comedic Dialogue Scene).**
+4. ASCENDANT post-fork immutable packages, in `transcripts/packages.yaml` order. **Packages 001–004 complete. Package 005 (`TX-ASC-20261012-001`, Comedic Dialogue Scene) is indexed through retained message 0408; next shard is 005 / message 0409.**
 5. After immutable packages, process the ASCENDANT live-spool chain through the registry-designated `TX-ASC-LIVE-001` route, preserving all explicit GAPs.
 
 ## Chunk manifest
@@ -54,6 +54,7 @@
 | [009](009_ASCENDANT_Villy_Meets_Minaga_Messages_0001-0394.md) | `TX-ASC-20261011-001`, messages 0001–0394 | Minaga onboarding, Tiny Vex approval, Morenaga Finance interview, Vex Inc founding jokes, waterslide onboarding, authored sensory-labyrinth product tests | indexed |
 | [010](010_ASCENDANT_Villy_Meets_Minaga_Messages_0395-0786.md) | `TX-ASC-20261011-001`, messages 0395–0786 | puzzle-control running bits, Project One spacecraft, Earth return framing, Court infiltration/security review, Umbra Divine-Realm breach test | indexed |
 | [011](011_ASCENDANT_Villy_Meets_Minaga_Messages_0787-1180.md) | `TX-ASC-20261011-001`, messages 0787–1180 | Umbra rematch/date callbacks, airplane cake, Judge/token joke, banana contract, consent boundary, recursive Vex paperwork and grievance remedy | indexed; package 004 complete |
+| [012](012_ASCENDANT_Comedic_Dialogue_Messages_0001-0408.md) | `TX-ASC-20261012-001`, messages 0001–0408 | Miranda/Vex prank aftermath, Jake/eels, Celerita Musa and Palimpsest formation, Rick/guardener, Eel Racing/Mr Wiggles governance, partner/Umbra communication, Glorious Leader Order mural | indexed; package 005 in progress |
 
 ## Retrieval categories
 
