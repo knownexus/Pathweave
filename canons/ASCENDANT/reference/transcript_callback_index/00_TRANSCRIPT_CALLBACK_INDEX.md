@@ -20,7 +20,7 @@
 
 ## Source-order plan
 
-1. ROOT package `TX-ROOT-20261010-001` — recovered Mira source, using its manifest's ordered ~100-message shards.
+1. ROOT package `TX-ROOT-20261010-001` — recovered Mira source, using its manifest's ordered ~100-message shards. **Callback coverage complete through message 1789.**
 2. Remaining ROOT/common-ancestry packages routed by `control/branch_registry.yaml`, `canons/ROOT/transcripts/packages.yaml`, and `canons/ROOT/12_TRANSCRIPT_INDEX.md`.
 3. ASCENDANT post-fork packages routed by `control/branch_registry.yaml`, `canons/ASCENDANT/transcripts/packages.yaml`, and `canons/ASCENDANT/12_TRANSCRIPT_INDEX.md`.
 4. Use active live-spool evidence only through the registry-designated `TX-*-LIVE-*` route; do not treat a mutable live spool as an immutable imported package.
@@ -35,6 +35,7 @@
 | [000d](000d_ROOT_Mira_Messages_0226-0383.md) | `TX-ROOT-20261010-001`, messages 0226–0383 | Bloodline privacy, Leonard and Bruce, household/crafting jokes, editable System-interface discovery | indexed |
 | [000e](000e_ROOT_Mira_Messages_0384-0862.md) | `TX-ROOT-20261010-001`, messages 0384–0862 | personal-interface memory tooling, spar journals, prediction/Blue, Shadow-medium development, Bruce, Mira armour/Fuck Warding | indexed |
 | [000f](000f_ROOT_Mira_Messages_0863-1241.md) | `TX-ROOT-20261010-001`, messages 0863–1241 | Artemis incarnation hunt, compensation seams, Villy wager/silly-snake/nibble-bones, Billy, Nevermore and Minaga severance | indexed |
+| [000g](000g_ROOT_Mira_Messages_1242-1789.md) | `TX-ROOT-20261010-001`, messages 1242–1789 | Morenaga labyrinth, evidence-driven Identify, Blue/Leonard pajamas, controlled perception research, old Artemis, persistent Artemis externalization | indexed; recovered Mira source complete |
 | [001](001_Alt1b_Turns_004-011.md) | `TX-ASC-20261007-001`, turns 004–011 | Eve, Alice model, shed/menace jokes, parenthood possibility, save-state ethics | indexed; retained from earlier indexing pass, chronologically later than ROOT work now in progress |
 
 ## Retrieval categories
