@@ -6,18 +6,28 @@
 
 ## Indexing rules
 
-- Build incrementally in source-order chunks; do not attempt to flatten the entire archive into one pass.
+- Build incrementally in source order; do not attempt to flatten the entire archive into one pass.
+- ASCENDANT inherits applicable pre-fork ROOT history. Index common-ancestry ROOT source evidence first, in chronological source order, then continue through ASCENDANT post-fork evidence.
+- Do **not** duplicate ROOT transcript payloads into ASCENDANT merely for indexing. Callback chunks may live here while pointing directly to the original ROOT evidence.
+- Later retcons/current authority still control present truth; inherited ROOT evidence is historical evidence, not an override of newer ASCENDANT canon.
 - Prefer exact repository-hosted transcript/source evidence. A receipt or summary is not a substitute for missing literal text.
 - Record enough search terms to find an item from multiple directions: characters, joke phrase, object, place, relationship, scene type, etc.
 - Preserve uncertainty. Do not promote inference into fact.
 - A callback entry means **“this occurred in the cited evidence”**, not “every current character knows this,” “the relationship still has the same status,” or “the callback is always appropriate.”
 - When an indexed event is superseded or retconned, annotate it rather than silently deleting the historical source pointer.
 
+## Source-order plan
+
+1. ROOT recovered Mira source, beginning with `transcript_archive/source_exports/Mira_canon_recovered/README_UPLOAD_ORDER.md` and Parts 01–05 in its verified order.
+2. Remaining ROOT/common-ancestry transcript sources routed by `control/branch_registry.yaml` and `canons/ROOT/12_TRANSCRIPT_INDEX.md` / `transcript_archive/HISTORICAL_SOURCE_TRANSCRIPT_INDEX.md`.
+3. ASCENDANT post-fork sources routed by `control/branch_registry.yaml` and `canons/ASCENDANT/12_TRANSCRIPT_INDEX.md`.
+
 ## Chunk manifest
 
 | Chunk | Source coverage | Focus | Status |
 |---|---|---|---|
-| [001](001_Alt1b_Turns_004-011.md) | `2_TRANSCRIPT_APPEND_READY_FULL.md`, source turns 4–11 | Eve, Alice model, shed/menace jokes, parenthood possibility, save-state ethics | indexed |
+| [000](000_ROOT_Mira_Messages_0001-0016.md) | ROOT recovered Mira source, messages 0001–0016 | warning-sign ruin, Gaze Reaper Basilisk, petrification experiments, garden-gnome joke, early Phill/Mira dynamic | indexed |
+| [001](001_Alt1b_Turns_004-011.md) | `2_TRANSCRIPT_APPEND_READY_FULL.md`, source turns 4–11 | Eve, Alice model, shed/menace jokes, parenthood possibility, save-state ethics | indexed; retained from earlier indexing pass, chronologically later than ROOT work now in progress |
 
 ## Retrieval categories
 
@@ -27,4 +37,4 @@ These tags are intentionally broad and reusable across chunks:
 
 ## Source routing
 
-The authoritative transcript/source routing remains `control/branch_registry.yaml` plus `canons/ASCENDANT/12_TRANSCRIPT_INDEX.md`. Chunk files cite repository paths and source-turn locators so the original evidence can be reopened before use.
+The authoritative transcript/source routing remains `control/branch_registry.yaml` plus the applicable ROOT/ASCENDANT transcript indexes. Chunk files cite repository paths and source locators so the original evidence can be reopened before use.
