@@ -23,8 +23,8 @@
 1. ROOT imported package `TX-ROOT-20260927-001` — New Canon literal export. **Callback coverage complete through retained visible message 0966.**
 2. ROOT imported package `TX-ROOT-20261010-001` — recovered Mira source. **Callback coverage complete through message 1789.**
 3. ROOT/common-ancestry live-spool chain — archived Parts 1–3, chronology repair, and current active ROOT spool. **Callback pass complete through the current captured endpoint; explicit uncaptured spans remain GAPs and were not reconstructed.**
-4. ASCENDANT post-fork packages routed by `control/branch_registry.yaml`, `canons/ASCENDANT/transcripts/packages.yaml`, and `canons/ASCENDANT/12_TRANSCRIPT_INDEX.md`.
-5. Use active live-spool evidence only through the registry-designated `TX-*-LIVE-*` route; do not treat a mutable live spool as an immutable imported package.
+4. ASCENDANT post-fork immutable packages, in `transcripts/packages.yaml` order. **Packages 001–002 are now callback-indexed; next is `TX-ASC-20261010-001` (Control Experiment Setup).**
+5. After immutable packages, process the ASCENDANT live-spool chain through the registry-designated `TX-ASC-LIVE-001` route, preserving all explicit GAPs.
 
 ## Chunk manifest
 
@@ -43,7 +43,9 @@
 | [000k](000k_ROOT_Live_Spool_Part1.md) | `TX-ROOT-LIVE-001` historical chain, archived Part 1 | Covenant messaging controls, living-reference maintenance, gambling/favour resolution | indexed |
 | [000l](000l_ROOT_Migration_and_Pathweave_Naming.md) | ROOT live chain: chronology repair + archived Parts 2–3 | Pathweave naming, GitHub migration, branch isolation, transcript-repair provenance | indexed |
 | [000m](000m_ROOT_Live_Active_Gap_and_Cutover.md) | current ROOT active spool | explicit OOC GAP and GitHub-authority cutover endpoint | indexed to captured endpoint; GAP preserved |
-| [001](001_Alt1b_Turns_004-011.md) | `TX-ASC-20261007-001`, turns 004–011 | Eve, Alice model, shed/menace jokes, parenthood possibility, save-state ethics | indexed; retained from earlier indexing pass, chronologically later than ROOT work now in progress |
+| [001](001_Alt1b_Turns_004-011.md) | `TX-ASC-20261007-001`, opening turns 004–011 | Eve, Alice model, shed/menace jokes, parenthood possibility, save-state ethics | indexed |
+| [002](002_ASCENDANT_Alt1b_Messages_0012-0182.md) | `TX-ASC-20261007-001`, remaining package through message 0182 | Alice read-only save, Derek/Not-Derek training, hostile furniture, tarp lesson, Vex movement-frame combat | indexed; package 001 complete |
+| [003](003_ASCENDANT_Alchemy_Continuation_Messages_0001-0094.md) | `TX-ASC-20261007-002`, messages 0001–0094 | Villy alchemy lesson, appropriate ingredients, intelligently cheap potion, mechanism-first experimentation | indexed; package 002 complete |
 
 ## Retrieval categories
 
