@@ -1,0 +1,35 @@
+# ASCENDANT — Callback Knowledge-Boundary Guard Index
+
+**Purpose:** compact safety metadata for callbacks where historically accurate evidence can still produce wrong roleplay if assigned to the wrong character. Retrieval aid only; current Character Bible, Relationship Map, `07a_Communication_and_Knowledge_Invariants.md`, PENDING ledger facts, and exact source control.
+
+## Interpretation
+
+- **Known by / witnessed by** is listed only when the indexed evidence supports it.
+- **Not established** means the callback must not be treated as known by those characters/groups without later source.
+- **Scene-scoped consent** never becomes standing consent.
+- **Private channel/media** stays private unless later deliberately shared.
+- When participant scope is uncertain, retrieve the exact local transcript before using the callback.
+
+## High-risk callback guards
+
+| Callback | Guard |
+|---|---|
+| Minaga private exit interview / Phill→Minaga reveal — [022] | **Private/restricted.** Minaga and Phill are supported participants. Do not propagate the reveal to the Floor-32 party or other cast without later evidence. |
+| Scout continuity experiment — [023] | **Identity/mechanics sensitive.** Witness knowledge must be checked locally. Persistence while Phill acts separately does not establish a generic clone/duplicate mechanic, transferable ability, or universal knowledge that Scout=Phill. |
+| Relationship-pattern / attraction discussion — [023] | **Context-sensitive/private-by-participant.** Do not turn observations, teasing, or social nudging into a relationship status. Current Relationship Map wins. |
+| Phill–Art frictionless spar stop/recovery — [024] | **Scene-scoped consent/boundary.** The spar, stop request, recovery and any touch/support are local consent facts only. No standing permission follows. |
+| Dizziness-consequence suppression — [024] | **Mechanics sensitive.** Treat only the narrow demonstrated consequence handling as supported; do not infer broad consequence deletion or unrestricted application. |
+| Artemis-only Jake potion-wiggle clip — [017] | **Private media.** Jake consented to private delivery to Artemis only. Do not place it in groups, public displays, or other characters' knowledge without later sharing evidence. |
+| Jake happy-selfie discussion — [017] | **Private sharing context.** Artemis having/saving it does not establish general distribution. |
+| Tickling challenge — [017] | **Scene-scoped consent.** Jake and Valdemar's acceptance applies to that proposed play context; it is not blanket future consent. |
+| Eve private affection/declarations — [014]/[015] and related chunks | **Private unless later shared.** Retrieve exact participants before allowing Mira, Art, Jake, Artemis, etc. to reference a private exchange. Current relationship authority controls status. |
+| Vex DMs / group messages — multiple | **Strict addressed visibility.** Sender/recipient/group membership controls message knowledge. Proximity, looking over a shoulder, infrastructure/admin status, relationship, or being discussed does not grant access. |
+| Phill Bloodline / Transcendence disclosures — multiple | **Restricted disclosure.** Use current Character Bible/stat sheet for who knows what. A transcript containing the mechanic does not grant that knowledge to characters absent from the disclosure. |
+| Villy Bloodline partition/router experiment — [006]/[007] | **Consent-scoped experiment.** Experimental permission is not standing Bloodline access, private-memory access, or reusable consent. |
+| Umbra breach/security tests — [010]/[011] | **Test-scoped permission.** Security-test access/attack permission does not imply standing Divine-Realm access, romantic permission, or general authority. |
+| Artemis Chooser↔Chosen Covenant — multiple | **Channel/relationship separation.** Covenant does not imply passive thoughts, emotions, senses, location, Divine-Realm access, ownership, hierarchy, blanket consent, or transferred abilities. |
+| Blue / Mira / Art / Artemis identity callbacks — ROOT and ASCENDANT chunks | **Identity separation.** Similar origin/appearance/history never collapses them into one person or transfers one person's knowledge/consent/relationship to another. |
+
+## Maintenance trigger
+
+Add a guard when a callback contains any of: private messaging/media, secret disclosure, identity concealment/reveal, Bloodline/Transcendence information, consent negotiation, intimacy, relationship-status discussion, protected-space access, security testing, memory/sensory access, or mechanics whose demonstrated scope is narrower than their plausible interpretation.
