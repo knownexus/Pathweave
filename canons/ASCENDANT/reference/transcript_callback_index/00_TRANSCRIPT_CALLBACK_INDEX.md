@@ -22,7 +22,7 @@
 
 1. ROOT imported package `TX-ROOT-20260927-001` — New Canon literal export. **Callback coverage complete through retained visible message 0966.**
 2. ROOT imported package `TX-ROOT-20261010-001` — recovered Mira source. **Callback coverage complete through message 1789.**
-3. Remaining ROOT/common-ancestry live-spool evidence routed by `control/branch_registry.yaml`, `canons/ROOT/transcripts/packages.yaml`, and `canons/ROOT/12_TRANSCRIPT_INDEX.md`, preserving explicit GAPs and avoiding reconstruction.
+3. ROOT/common-ancestry live-spool chain — archived Parts 1–3, chronology repair, and current active ROOT spool. **Callback pass complete through the current captured endpoint; explicit uncaptured spans remain GAPs and were not reconstructed.**
 4. ASCENDANT post-fork packages routed by `control/branch_registry.yaml`, `canons/ASCENDANT/transcripts/packages.yaml`, and `canons/ASCENDANT/12_TRANSCRIPT_INDEX.md`.
 5. Use active live-spool evidence only through the registry-designated `TX-*-LIVE-*` route; do not treat a mutable live spool as an immutable imported package.
 
@@ -40,6 +40,9 @@
 | [000h](000h_ROOT_New_Canon_Messages_0001-0304.md) | `TX-ROOT-20260927-001`, messages 0001–0304 | Aeon Chosen adversarial review, Vex/Aeon fox callbacks, Artemis transformation agency, localized sensory routing | indexed |
 | [000i](000i_ROOT_New_Canon_Messages_0305-0609.md) | `TX-ROOT-20260927-001`, messages 0305–0609 | Jake mental-hug/best-friend callbacks, Vex-chat group, MAZE/EZAM bureaucracy, Art/Mira relationship beats | indexed |
 | [000j](000j_ROOT_New_Canon_Messages_0610-0966.md) | `TX-ROOT-20260927-001`, messages 0610–0966 | recovery jokes, Altmar/no-revolutions, time-travel proof protocol, Meira/Flutter/Vex study callbacks | indexed; New Canon package complete |
+| [000k](000k_ROOT_Live_Spool_Part1.md) | `TX-ROOT-LIVE-001` historical chain, archived Part 1 | Covenant messaging controls, living-reference maintenance, gambling/favour resolution | indexed |
+| [000l](000l_ROOT_Migration_and_Pathweave_Naming.md) | ROOT live chain: chronology repair + archived Parts 2–3 | Pathweave naming, GitHub migration, branch isolation, transcript-repair provenance | indexed |
+| [000m](000m_ROOT_Live_Active_Gap_and_Cutover.md) | current ROOT active spool | explicit OOC GAP and GitHub-authority cutover endpoint | indexed to captured endpoint; GAP preserved |
 | [001](001_Alt1b_Turns_004-011.md) | `TX-ASC-20261007-001`, turns 004–011 | Eve, Alice model, shed/menace jokes, parenthood possibility, save-state ethics | indexed; retained from earlier indexing pass, chronologically later than ROOT work now in progress |
 
 ## Retrieval categories
