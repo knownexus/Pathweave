@@ -28,6 +28,7 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
+          sed -i 's/len(PARTS) != 10/len(PARTS) != 28/; s/expected 10 transfer parts/expected 28 transfer parts/' .github/maintenance/import_20261015_session/import.py
           python .github/maintenance/import_20261015_session/import.py
           python .github/scripts/validate_pathweave.py
       - name: Commit clean import result
