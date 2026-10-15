@@ -21,14 +21,20 @@ A normal ASCENDANT startup therefore uses one pinned SHA for:
 
 Do not scan large transcript files, chapter archives, or whole character/reference directories when a stable index can route directly to the needed evidence.
 
-Preferred lookup order for an older callback:
+### First-class callback route
+
+For callbacks, old interactions, established opinions, promises, jokes, recurring objects/nicknames, relationship moments, older named events, or knowledge claims, use this route before broad searching:
 
 1. current authority/PENDING ledger for present truth;
-2. `reference/transcript_callback_index/00_TRANSCRIPT_CALLBACK_INDEX.md` for semantic routing;
-3. stable `TX-*` package ID in `transcripts/packages.yaml`;
-4. that package's `manifest.yaml`;
-5. the smallest listed shard or adjacent shard set containing the callback;
-6. legacy archive paths only when the package/index cannot answer the provenance question.
+2. `reference/00_REVERSE_PROVENANCE_MAP.md` when the query is phrased as a canon topic/fact;
+3. `reference/transcript_callback_index/00_TRANSCRIPT_CALLBACK_INDEX.md` for semantic/event routing;
+4. `reference/00_CALLBACK_KNOWLEDGE_BOUNDARIES.md` when the callback involves privacy, identity, consent, relationship status, hidden mechanics, protected access, or restricted disclosure;
+5. stable `TX-*` package ID in `transcripts/packages.yaml`;
+6. that package's `manifest.yaml`;
+7. the smallest listed shard or adjacent shard set containing the callback;
+8. legacy archive paths only when the package/index cannot answer the provenance question.
+
+Do **not** search a giant transcript first when the reverse/callback maps already identify the package and shard.
 
 For current characters, use the relevant dedicated sheet as a fast locator, then check higher-authority files only for facts that matter to the reply. A mirror never overrides authority.
 
@@ -46,13 +52,30 @@ A transcript package marked `status: immutable` may be treated as content-addres
 
 Do not trust a filename alone. Stable identity is the package ID plus manifest entry. If package metadata and repository bytes disagree, stop and report the integrity conflict rather than silently using either version.
 
-## 5. Callback index is a router, never evidence authority
+## 5. Callback/provenance indexes are routers, never evidence authority
 
-The callback index exists to make retrieval fast. It may answer **where to look**, but not replace the cited transcript or current canon for a continuity-sensitive claim.
+The callback index and reverse provenance map exist to make retrieval fast. They may answer **where to look**, but never replace the cited transcript or current canon for a continuity-sensitive claim.
 
-For ordinary low-risk banter, a callback-index hit plus current state may be enough to decide that a source check is unnecessary. Before exact quotes, promises, consent/boundary callbacks, hidden-knowledge claims, relationship changes, mechanics, equipment, or retcons, reopen the cited source/authority.
+For ordinary low-risk banter, a routed callback plus current state may be enough to decide that a source check is unnecessary. Before exact quotes, promises, consent/boundary callbacks, hidden-knowledge claims, relationship changes, mechanics, equipment, or retcons, reopen the cited source/authority.
 
-## 6. Write fast path with lease safety
+### Selective provenance rule
+
+Do not mechanically backlink every canon sentence. Add compact provenance only where the underlying scene materially matters: major relationship developments, promises/boundaries, unusual mechanics, private disclosures, identity reveals, disputed/retconnable facts, recurring named objects, and consequential firsts.
+
+Prefer adding/maintaining the route in `reference/00_REVERSE_PROVENANCE_MAP.md`; add inline `Evidence:` notes to high-authority canon only when having the pointer beside the fact materially reduces ambiguity. This avoids citation sludge and stale cross-links while preserving fast traceability.
+
+## 6. Knowledge-boundary check
+
+A historically correct callback can still be wrong roleplay if assigned to the wrong character. Before using a callback involving private Vex/Covenant traffic, private media, secret disclosures, Bloodline/Transcendence information, identity concealment/reveal, consent, intimacy, relationship-status discussion, protected-space access, security tests, memory/sensory access, or narrow mechanics:
+
+1. check `reference/00_CALLBACK_KNOWLEDGE_BOUNDARIES.md`;
+2. check current Character Bible/Relationship Map/`07a` as applicable;
+3. retrieve the exact local source if participant scope or consent is material;
+4. default unknown characters to **not knowing** unless later evidence establishes disclosure.
+
+Relationship ≠ communication ≠ perception ≠ knowledge ≠ permission ≠ authority ≠ location access.
+
+## 7. Write fast path with lease safety
 
 Every persistent write still follows `00b` transaction rules:
 
@@ -66,7 +89,7 @@ Every persistent write still follows `00b` transaction rules:
 
 Sequential contents-API commits remain acceptable when a single transaction is impractical, but each subsequent write must use the new verified head and current blob SHA.
 
-## 7. Verification tiers
+## 8. Verification tiers
 
 Use the lightest verification that is still safe:
 
@@ -78,21 +101,23 @@ Use the lightest verification that is still safe:
 
 Never substitute a successful API response for content verification when `00b` requires rereading.
 
-## 8. Gap repair behavior
+## 9. Gap repair and audit behavior
+
+Use `reference/TRANSCRIPT_GAP_AUDIT.md` as the quick human-readable status map; structured `transcripts/gaps/GAP-*.yaml` records remain the machine/source records.
 
 When an exact source later repairs a GAP:
 
 1. import it as immutable `TX-*` evidence;
 2. mark the structured GAP record resolved with the repairing package ID and exact repaired scope;
-3. update transcript routing/indexes and callback routing;
+3. update transcript routing, callback routing, reverse provenance and gap audit;
 4. preserve the old GAP/receipt as historical provenance rather than deleting it;
 5. do **not** automatically mark old PENDING canon work MERGED — reconciliation into authority files remains a separate sync step.
 
-This prevents the common failure mode where source recovery is mistaken for completed canon synchronization.
+Classify unresolved gaps explicitly as boundary ambiguity, partially supported, genuinely missing, or superseded/repaired rather than treating every historical receipt as equally missing.
 
-## 9. Session-local reuse
+## 10. Session-local reuse
 
-Within one pinned grounding transaction, reuse already-read immutable manifests, rules, and unchanged authority passages instead of fetching them again. Re-read when:
+Within one pinned grounding transaction, reuse already-read immutable manifests, rules, indexes and unchanged authority passages instead of fetching them again. Re-read when:
 
 - `main` deliberately changes for a write/refresh;
 - the relevant file is mutable and may have changed;
@@ -102,10 +127,11 @@ Within one pinned grounding transaction, reuse already-read immutable manifests,
 
 The goal is fewer redundant calls, not weaker grounding.
 
-## 10. Failure defaults
+## 11. Failure defaults
 
 If a fast route fails, fall back safely:
 
+- missing reverse-map hit → callback index;
 - missing callback hit → search the stable package/index layer;
 - missing package route → inspect transcript index/legacy compatibility path;
 - ambiguous source boundary → preserve uncertainty;
@@ -113,4 +139,4 @@ If a fast route fails, fall back safely:
 - integrity mismatch → stop and report it;
 - unavailable live GitHub → do not resume or mutate persistent roleplay.
 
-**Shorthand:** pin once, route narrowly, fetch the smallest authoritative source, write with a lease, verify what changed.
+**Shorthand:** authority first, reverse-map/callback route second, smallest exact source third; check knowledge before speaking; pin once, write with a lease, verify what changed.
