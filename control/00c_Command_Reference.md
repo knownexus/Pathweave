@@ -46,6 +46,18 @@ Creation forks from a verified durable endpoint into an independent `canons/<ID>
 
 ## 3. Durable save / maintenance
 
+### Transcript-only quick capture
+
+```text
+/transcript
+```
+
+Lightweight archival command. Appends the currently available, not-yet-archived **exact visible user/assistant conversation tail** to the selected canon's registry-designated active transcript spool, preserving order and the transcript rules in `00b`. It checks the existing spool/source boundary and deduplicates only proven identical overlap.
+
+`/transcript` is deliberately **not** a checkpoint or sync: it does not update `00_CURRENT_STATE.md`, append or merge the live canon ledger, alter stats/relationships/timeline/glossary/character sheets, or advance the story. If exact visible text is unavailable, it records a GAP/receipt rather than reconstructing it. It must verify the transcript write by rereading the resulting GitHub file before reporting success.
+
+Because double-bracket controls other than the four reserved controls are retcons, this command intentionally uses slash syntax rather than `[[transcript]]`.
+
 ### Quick save
 
 ```text
@@ -250,10 +262,14 @@ checkpoint
 save state
 sync canon
 merge canon
+save transcript
+archive transcript tail
 handoff
 changelog
 give me updates
 ```
+
+`save transcript` and `archive transcript tail` are natural-language equivalents of `/transcript`; they perform transcript-only capture and do not checkpoint or sync canon.
 
 ## 10. Fast-start recipes
 
@@ -275,6 +291,12 @@ Check active/default status without changing canon:
 
 ```text
 /canonstatus
+```
+
+Archive the visible conversation tail without touching canon state:
+
+```text
+/transcript
 ```
 
 Save and keep playing:
@@ -300,6 +322,7 @@ handoff
 - Never route from `00_CANON_BRANCHES.md`; it is a deprecated compatibility note.
 - Never let Drive/Project snapshots override live GitHub.
 - Never mix ROOT and ASCENDANT mutable state.
+- `/transcript` writes only literal transcript evidence to the active selected-canon spool; it does not update canon state or ledger.
 - `[[checkpoint]]`, `[[sync]]`, and `[[refresh]]` operate only on the active persistent canon.
 - `/noncanon` never promotes sandbox events automatically.
 - POV changes presentation only, not canon or knowledge.
