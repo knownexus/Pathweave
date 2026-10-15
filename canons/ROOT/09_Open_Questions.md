@@ -1,138 +1,138 @@
-\# Open Questions
+# Open Questions
 
-\*\*Purpose:\*\* This document catalogues every \[AMBIGUOUS\]-type entry from \`ooc\_ledger.md\`, plus genuine contradictions or points of low confidence identified while researching Files 07 and 08\. Each item is phrased as a question for Phill to resolve — nothing here has been resolved, guessed at, or invented. The exceptions are two archive gaps: the Part 2 → Part 3 gap (Section 2\) and the missing final turn 90 of continuation export 2 (Section 3). Both are \*\*known, permanent, unrecoverable\*\* losses documented by the source material itself, not questions Phill can actually answer. Each is kept in its own clearly labeled section at the end rather than phrased as a question.
+**Purpose:** This document catalogues every [AMBIGUOUS]-type entry from `ooc_ledger.md`, plus genuine contradictions or points of low confidence identified while researching Files 07 and 08. Each item is phrased as a question for Phill to resolve — nothing here has been resolved, guessed at, or invented. The exceptions are two archive gaps: the Part 2 → Part 3 gap (Section 2) and the missing final turn 90 of continuation export 2 (Section 3). Both are **known, permanent, unrecoverable** losses documented by the source material itself, not questions Phill can actually answer. Each is kept in its own clearly labeled section at the end rather than phrased as a question.
 
-\*\*Last chapter covered:\*\* Chapter 72 (source segments through seg\_144, then continuation exports nc\_001-nc\_029 \= Chapters 45-67 and nc2\_001-nc2\_004 \= Chapters 68-72). Q10 onward and Section 3 come from the continuation material.
+**Last chapter covered:** Chapter 72 (source segments through seg_144, then continuation exports nc_001-nc_029 \= Chapters 45-67 and nc2_001-nc2_004 \= Chapters 68-72). Q10 onward and Section 3 come from the continuation material.
 
-\---
+---
 
-\#\# Section 1: Questions for Phill to resolve
+## Section 1: Questions for Phill to resolve
 
-\#\#\# Q1. Seg 025 — Class-level discrepancy (295→296 vs. 298\)  
-The seg-025 "class level gained" notification reads \*"\[Relentless Hunter of Desolation\] Level 295 → 296,"\* but Phill's Class Level had been previously established (seg 003, maintained through seg 024\) as \*\*298\*\*, unchanged. "Relentless Hunter of Desolation" is also a new class-title string not previously used, versus earlier generic "Class Level" references.
+### Q1. Seg 025 — Class-level discrepancy (295→296 vs. 298)  
+The seg-025 "class level gained" notification reads *"[Relentless Hunter of Desolation] Level 295 → 296,"* but Phill's Class Level had been previously established (seg 003, maintained through seg 024) as **298**, unchanged. "Relentless Hunter of Desolation" is also a new class-title string not previously used, versus earlier generic "Class Level" references.
 
-\*\*Question for Phill:\*\* Is the seg-025 "295 → 296" notification a continuity slip that should be silently reconciled to 298 (or renumbered to "298 → 299"), or does it refer to a genuinely distinct/renamed class-level track that coexists with the previously-established 298 figure? Which number is canon going forward?
+**Question for Phill:** Is the seg-025 "295 → 296" notification a continuity slip that should be silently reconciled to 298 (or renumbered to "298 → 299"), or does it refer to a genuinely distinct/renamed class-level track that coexists with the previously-established 298 figure? Which number is canon going forward?
 
-\*(Cross-reference: the Master Bible's Section 2 currently lists Phill's Class as "\[Relentless Hunter of Desolation\] \- Level 295," which matches the seg-025 notification's pre-increment number rather than the seg-003–024 figure of 298 — suggesting the Bible itself may already be tracking the 295/296 line rather than 298\. This inconsistency between the Bible and the early-segment establishment is itself worth Phill's attention, not just the seg-025 notification.)\*
+*(Cross-reference: the Master Bible's Section 2 currently lists Phill's Class as "[Relentless Hunter of Desolation] - Level 295," which matches the seg-025 notification's pre-increment number rather than the seg-003–024 figure of 298 — suggesting the Bible itself may already be tracking the 295/296 line rather than 298. This inconsistency between the Bible and the early-segment establishment is itself worth Phill's attention, not just the seg-025 notification.)*
 
-\#\#\# Q2. Seg 048 — "New house" image reference  
+### Q2. Seg 048 — "New house" image reference  
 Phill requested an image ("Draw the new house with Blue") which the AI provided as an image reply; Phill confirmed "that is now the canon design." No accompanying text description was ever given of what this "new house" is or looks like, and the image itself is not accessible to this text-only archival pass.
 
-\*\*Question for Phill:\*\* Can you supply a text description of the "new house" design shown in the seg-048 image (layout, exterior, notable features, how it differs from any prior described home), so it can be captured in the archive as visual canon currently exists only as an inaccessible image?
+**Question for Phill:** Can you supply a text description of the "new house" design shown in the seg-048 image (layout, exterior, notable features, how it differs from any prior described home), so it can be captured in the archive as visual canon currently exists only as an inaccessible image?
 
-\#\#\# Q3. Seg 079 — Citation-artifact anomaly in Jake's Blessing/Profession disclosure scene  
+### Q3. Seg 079 — Citation-artifact anomaly in Jake's Blessing/Profession disclosure scene  
 The narration of Jake's private Blessing/Profession disclosure scene contains several inline citation-like fragments resembling web-search/footnote artifacts (e.g., "The Primal Hunter+1," "NovelFire+1," "freewebnovel.com") attached to claims about True Blessings, Chosen mechanics, and Jake's profession wording. This reads as the narrator having pulled in real external book-canon reference material while drafting the scene — in tension with the seg-052 RULE that book canon should shape events but not be presented as in-universe knowledge unless legitimately discovered in-story (see File 07, Part A). The underlying facts were still disclosed to Mira/the party via Jake's own voluntary System-panel reveal, so the rule was arguably respected in substance even if the phrasing/sourcing was irregular.
 
-\*\*Question for Phill:\*\* Do you want this treated as pure transcription noise (no action needed beyond the note already in the ledger), or should the underlying "facts" sourced via those citations be re-verified against your own book-canon understanding, in case any of them introduced inaccurate external material into Jake's profession/Blessing lore?
+**Question for Phill:** Do you want this treated as pure transcription noise (no action needed beyond the note already in the ledger), or should the underlying "facts" sourced via those citations be re-verified against your own book-canon understanding, in case any of them introduced inaccurate external material into Jake's profession/Blessing lore?
 
-\#\#\# Q4. Seg 076 — Second citation-artifact anomaly in the System reconciliation dump  
+### Q4. Seg 076 — Second citation-artifact anomaly in the System reconciliation dump  
 The seg-076 System reconciliation dump (the large skill-evolution/leveling backlog) contains at least one similar inline citation-like fragment ("royalroad.com+2the-primal-hunter.fandom.com+2") in a rarity-ladder aside — the same kind of artifact as Q3, found during the Phase 2 chapter-review pass (Chapter 26b), which omitted it cleanly from the narrative.
 
-\*\*Question for Phill:\*\* Same question as Q3 — treat as noise, or spot-check the rarity-ladder claims it was attached to?
+**Question for Phill:** Same question as Q3 — treat as noise, or spot-check the rarity-ladder claims it was attached to?
 
-\#\#\# Q5. Divergence between Phill's "first-ever Nevermore run" retcon and the Master Bible's Section 10  
-Per \`ooc\_ledger.md\` seg 031 (see File 08, RC-03), it is canon that Phill has \*never\* been to Nevermore before this story's run — all prior "Floor 80 / Anonymous \#7" backstory was struck. However, the Master Bible's Section 10 ("Nevermore Record") still states, in the present tense, that Phill has \*already\* "Entered C-grade Nevermore... Reached Floor 80... Finished \#7 on the all-time leaderboard under the identity Anonymous," and Section 2's status table lists "Nevermore | Floor 80; \#7 All-Time; leaderboard identity Anonymous" as \*\*current status\*\*, not a future/in-progress outcome.
+### Q5. Divergence between Phill's "first-ever Nevermore run" retcon and the Master Bible's Section 10  
+Per `ooc_ledger.md` seg 031 (see File 08, RC-03), it is canon that Phill has *never* been to Nevermore before this story's run — all prior "Floor 80 / Anonymous #7" backstory was struck. However, the Master Bible's Section 10 ("Nevermore Record") still states, in the present tense, that Phill has *already* "Entered C-grade Nevermore... Reached Floor 80... Finished #7 on the all-time leaderboard under the identity Anonymous," and Section 2's status table lists "Nevermore | Floor 80; #7 All-Time; leaderboard identity Anonymous" as **current status**, not a future/in-progress outcome.
 
-\*\*Question for Phill:\*\* Is the Master Bible's Section 10 / Section 2 Nevermore-status material meant to describe the \*eventual outcome\* of the run depicted in segments 031 onward (i.e., it's a forward-looking target/spoiler the Bible was written toward), or is it leftover material from before the seg-031 "first-ever run" retcon that should itself be revised/annotated as aspirational rather than current? This matters for anyone using the Bible as a status reference mid-story.
+**Question for Phill:** Is the Master Bible's Section 10 / Section 2 Nevermore-status material meant to describe the *eventual outcome* of the run depicted in segments 031 onward (i.e., it's a forward-looking target/spoiler the Bible was written toward), or is it leftover material from before the seg-031 "first-ever run" retcon that should itself be revised/annotated as aspirational rather than current? This matters for anyone using the Bible as a status reference mid-story.
 
-\#\#\# Q6. Seg 121 — Stale/contradictory stat-block import from a differently-tracked conversation branch  
-At the start of seg 121, Phill asked the AI to "access" a separately-named conversation ("Flirt Eve") and merge its continuity and "the skill sheet" into the active chat. The AI then stated a full stat block and specific skill rarities that directly contradict the already-established seg 118-119 canon (different Race/Class/Profession levels, different total attributes, different skill rarities for \[Stride Along the Shadowed Path\] and \[Unseen Hunter Beyond Notice\]). Per the ledger's own priority ruling, the seg 118-119 numbers (sourced from actual on-page notification text and OOC-directed reconciliation math) are treated as canon over the seg 121 assertion, and no downstream segment through 134 was found to depend on the seg-121 numbers.
+### Q6. Seg 121 — Stale/contradictory stat-block import from a differently-tracked conversation branch  
+At the start of seg 121, Phill asked the AI to "access" a separately-named conversation ("Flirt Eve") and merge its continuity and "the skill sheet" into the active chat. The AI then stated a full stat block and specific skill rarities that directly contradict the already-established seg 118-119 canon (different Race/Class/Profession levels, different total attributes, different skill rarities for [Stride Along the Shadowed Path] and [Unseen Hunter Beyond Notice]). Per the ledger's own priority ruling, the seg 118-119 numbers (sourced from actual on-page notification text and OOC-directed reconciliation math) are treated as canon over the seg 121 assertion, and no downstream segment through 134 was found to depend on the seg-121 numbers.
 
-\*\*Question for Phill:\*\* Do you agree the seg 118-119 stat baseline should remain sole canon, with the seg-121 numbers permanently discarded as an import artifact (no action needed), or is there a "Flirt Eve" branch's material you actually want reconciled into canon at some point?
+**Question for Phill:** Do you agree the seg 118-119 stat baseline should remain sole canon, with the seg-121 numbers permanently discarded as an import artifact (no action needed), or is there a "Flirt Eve" branch's material you actually want reconciled into canon at some point?
 
-\#\#\# Q7. Seg 126 — Unrecoverable specific contradiction in Villy's characterization  
+### Q7. Seg 126 — Unrecoverable specific contradiction in Villy's characterization  
 Phill flagged (OOC) that a drafted Villy reaction in a screening-room scene directly contradicted his previous comments, and the line was corrected before continuing. However, the ledger notes that no specific prior line is quoted anywhere in the source, so the exact contradiction is not independently recoverable from the text as archived.
 
-\*\*Question for Phill:\*\* If you recall what the actual contradiction was (which prior Villy characterization the seg-126 draft violated), it would be useful to note here for completeness — otherwise this is logged as an unrecoverable but resolved-in-the-moment correction, with no further action needed.
+**Question for Phill:** If you recall what the actual contradiction was (which prior Villy characterization the seg-126 draft violated), it would be useful to note here for completeness — otherwise this is logged as an unrecoverable but resolved-in-the-moment correction, with no further action needed.
 
-\#\#\# Q8. Undisclosed-to-Phill status of the Eve/Phill attraction thread as of Chapter 44  
-As of the end of the captured segments (seg 120 / Chapter 44 territory), Eve has stated her attraction to Phill directly (segs 107-111) and to Mira (seg 115 — "I want Phill"), but per Mira's own observation, Eve had \*\*not yet\*\* had the equivalent direct "I want this" conversation with Phill himself by end of seg 120\.
+### Q8. Undisclosed-to-Phill status of the Eve/Phill attraction thread as of Chapter 44  
+As of the end of the captured segments (seg 120 / Chapter 44 territory), Eve has stated her attraction to Phill directly (segs 107-111) and to Mira (seg 115 — "I want Phill"), but per Mira's own observation, Eve had **not yet** had the equivalent direct "I want this" conversation with Phill himself by end of seg 120.
 
-\*\*Question for Phill:\*\* Is this thread still open as of the current end of the archived story (Chapter 44), or has it been resolved in play that occurred after the material captured here? If it's still open, this is worth flagging as the single largest unresolved relationship thread carried out of this archive.
+**Question for Phill:** Is this thread still open as of the current end of the archived story (Chapter 44), or has it been resolved in play that occurred after the material captured here? If it's still open, this is worth flagging as the single largest unresolved relationship thread carried out of this archive.
 
-\#\#\# Q9. Seg 131 — Unresolved emotional thread (Record-resonance disclosure to Jake)  
-Phill's \[Covenants of Living Connection\] evolution triggered an involuntary Record-resonance event transmitting Phill's private hurt/self-doubt to Jake (that repeated safeguard-framing from friends implied distrust of his ability to respect consent). As of seg 134, this was acknowledged and partially processed (group hug, Jake's "I trust you") but explicitly \*\*not\*\* fully "fixed" on-page.
+### Q9. Seg 131 — Unresolved emotional thread (Record-resonance disclosure to Jake)  
+Phill's [Covenants of Living Connection] evolution triggered an involuntary Record-resonance event transmitting Phill's private hurt/self-doubt to Jake (that repeated safeguard-framing from friends implied distrust of his ability to respect consent). As of seg 134, this was acknowledged and partially processed (group hug, Jake's "I trust you") but explicitly **not** fully "fixed" on-page.
 
-\*\*Question for Phill:\*\* Is this thread resolved in play beyond what's captured here, or should it be tracked forward as still-open?
+**Question for Phill:** Is this thread resolved in play beyond what's captured here, or should it be tracked forward as still-open?
 
-\#\#\# Q10. Ch. 47 (nc\_006): Stride skill rarity. Divine, or Sacred? — RESOLVED  
-In the original archive the Stride line reached \*\*Divine\*\*: at seg 118 (Ch. 37), \[Stride Along the Shadowed Path\] (Mythical) → \[Stride Along the Unwritten Path\] (Sacred) → \*\*\[Stride Along the Paths Between\] (Divine)\*\*, and Phill used the Divine skill again at seg 132\. The continuation's Ch. 47 then shows the System evolving "\[Stride Along the Shadowed Path\] \*\*(Mythical)\*\*" into \*\*\[Stride Through Connected Paths\] (Sacred)\*\*. The chapter text and \`stats\_ledger.md\` agree with each other, so this is not an extraction error. The continuation appears to have lost track of the Divine evolution, possibly because it followed the original skill sheet, which still listed Stride at Mythical (compare Q6). Export 2 (Ch. 68-72) names no rarities and does not settle it. \`02\_Phill\_Stat\_Sheet.md\` records the conflict without resolving it.
+### Q10. Ch. 47 (nc_006): Stride skill rarity. Divine, or Sacred? — RESOLVED  
+In the original archive the Stride line reached **Divine**: at seg 118 (Ch. 37), [Stride Along the Shadowed Path] (Mythical) → [Stride Along the Unwritten Path] (Sacred) → **[Stride Along the Paths Between] (Divine)**, and Phill used the Divine skill again at seg 132. The continuation's Ch. 47 then shows the System evolving "[Stride Along the Shadowed Path] **(Mythical)**" into **[Stride Through Connected Paths] (Sacred)**. The chapter text and `stats_ledger.md` agree with each other, so this is not an extraction error. The continuation appears to have lost track of the Divine evolution, possibly because it followed the original skill sheet, which still listed Stride at Mythical (compare Q6). Export 2 (Ch. 68-72) names no rarities and does not settle it. `02_Phill_Stat_Sheet.md` records the conflict without resolving it.
 
-\*\*RESOLVED (Phill, 2026-09-28):\*\* Divine is canon. Stride remains \[Stride Along the Paths Between\]; the Ch. 47 Sacred \[Stride Through Connected Paths\] notification is retconned, and the relational-only movement it shows is how the Divine skill is used. See File 08, RC-21.
+**RESOLVED (Phill, 2026-09-28):** Divine is canon. Stride remains [Stride Along the Paths Between]; the Ch. 47 Sacred [Stride Through Connected Paths] notification is retconned, and the relational-only movement it shows is how the Divine skill is used. See File 08, RC-21.
 
-\#\#\# Q11. Ch. 51 (nc\_011): Is a fifth Transcendence now canon? — RESOLVED  
-\[The Hunt Takes What Is Given\] (Sacred) evolved into \*\*\[The Hunt Takes What Is Returned\] (Transcendent)\*\*. The original skill sheet gave "confirmed count: 4" Transcendences (\[The Hunter's Answer\], \[Desolation of Connection\], \[Convergence of the Relentless Hunt\], \[Identify Beyond Names\]). \`02\_Phill\_Stat\_Sheet.md\` now lists five.
+### Q11. Ch. 51 (nc_011): Is a fifth Transcendence now canon? — RESOLVED  
+[The Hunt Takes What Is Given] (Sacred) evolved into **[The Hunt Takes What Is Returned] (Transcendent)**. The original skill sheet gave "confirmed count: 4" Transcendences ([The Hunter's Answer], [Desolation of Connection], [Convergence of the Relentless Hunt], [Identify Beyond Names]). `02_Phill_Stat_Sheet.md` now lists five.
 
-\*\*RESOLVED (Phill, 2026-09-28):\*\* Yes — five Transcendences is canon. \[The Hunt Takes What Is Given\] evolved into \[The Hunt Takes What Is Returned\] (Ch. 51), so the new skill replaces it rather than sitting alongside it.
+**RESOLVED (Phill, 2026-09-28):** Yes — five Transcendences is canon. [The Hunt Takes What Is Given] evolved into [The Hunt Takes What Is Returned] (Ch. 51), so the new skill replaces it rather than sitting alongside it.
 
-\#\#\# Q12. Ch. 70 (nc2\_002): How many fangs are in Hubris, and whose?  
-In his recap for Meira, Villy says Phill "stole my fangs" (Billy: "Two") and that they became part of Hubris "alongside a fang from Billy". The original archive has both fangs torn from the C-grade Villy incarnation (segs 027-028), which Phill had already severed from the true Viper (seg 026\) and which was later named Billy (seg 029). The glossary describes Hubris as "built from both Villy's and Billy's stolen fangs". No separate third fang taken from Billy after he was named is recorded anywhere. Ch. 69 also has Villy say he "lost two fangs".
+### Q12. Ch. 70 (nc2_002): How many fangs are in Hubris, and whose?  
+In his recap for Meira, Villy says Phill "stole my fangs" (Billy: "Two") and that they became part of Hubris "alongside a fang from Billy". The original archive has both fangs torn from the C-grade Villy incarnation (segs 027-028), which Phill had already severed from the true Viper (seg 026) and which was later named Billy (seg 029). The glossary describes Hubris as "built from both Villy's and Billy's stolen fangs". No separate third fang taken from Billy after he was named is recorded anywhere. Ch. 69 also has Villy say he "lost two fangs".
 
-\*\*Question for Phill:\*\* Does Hubris contain two fangs or three, and which count as "Villy's" and which as "Billy's"? Until you answer, the archive keeps "Villy's and Billy's fangs" without a number.
+**Question for Phill:** Does Hubris contain two fangs or three, and which count as "Villy's" and which as "Billy's"? Until you answer, the archive keeps "Villy's and Billy's fangs" without a number.
 
-\#\#\# Q13. Ch. 70 (nc2\_002): When was the precognition discovered?  
+### Q13. Ch. 70 (nc2_002): When was the precognition discovered?  
 Villy's recap says "this morning we discovered that Phill may have some sort of ... relationship with future information." The sealed-prediction experiments (Ch. 65-66) took place on the duel day, before the party slept, and the chief healer confirms they "slept through the night". So the discovery was the previous day. This is probably loose phrasing in a comic recap.
 
-\*\*Question for Phill:\*\* Confirm the ledger timing (discovered the previous day) and treat Villy's "this morning" as loose phrasing?
+**Question for Phill:** Confirm the ledger timing (discovered the previous day) and treat Villy's "this morning" as loose phrasing?
 
-\#\#\# Q14. Ch. 70 (nc2\_002): The healer's rest period: "four to six hours" or "a few hours"?  
-The chief healer now says "I said four to six hours followed by reevaluation". Her on-page instruction in Ch. 60-61a (nc\_023) was "Give it a few hours" / "For reevaluation". The two are compatible; this is logged for precision only.
+### Q14. Ch. 70 (nc2_002): The healer's rest period: "four to six hours" or "a few hours"?  
+The chief healer now says "I said four to six hours followed by reevaluation". Her on-page instruction in Ch. 60-61a (nc_023) was "Give it a few hours" / "For reevaluation". The two are compatible; this is logged for precision only.
 
-\*\*Question for Phill:\*\* Is "four to six hours" the canonical figure, with "a few hours" read as the same instruction?
+**Question for Phill:** Is "four to six hours" the canonical figure, with "a few hours" read as the same instruction?
 
-\#\#\# Q15. Ch. 68 (nc2\_001): Jake's butterfly warning: "soul damage" or "permanent soul change"?  
-Phill tells Meira that Jake stayed a butterfly "until the system warned him that it might cause soul damage". The original archive (segs 116-118) records a System warning about \*\*permanent soul change\*\*, which Jake voluntarily heeded. It is the same event in different words. Ch. 68 already carries a note equating them.
+### Q15. Ch. 68 (nc2_001): Jake's butterfly warning: "soul damage" or "permanent soul change"?  
+Phill tells Meira that Jake stayed a butterfly "until the system warned him that it might cause soul damage". The original archive (segs 116-118) records a System warning about **permanent soul change**, which Jake voluntarily heeded. It is the same event in different words. Ch. 68 already carries a note equating them.
 
-\*\*Question for Phill:\*\* Keep "permanent soul change" as the precise System wording, with "soul damage" as Phill's in-character paraphrase?
+**Question for Phill:** Keep "permanent soul change" as the precise System wording, with "soul damage" as Phill's in-character paraphrase?
 
-\#\#\# Q16. Ch. 67-68 (nc\_029/nc2\_001): Mira counted among "4 wood elves"  
-Phill's study sample counts "4 wood elves": Blue, Mira, Art and Goddess Artemis. \`01\_Character\_Bible.md\` describes Mira as a wood elf with pointed ears. However, some earlier working summaries (e.g. \`story\_so\_far.md\`) call her a "fox-eared archer". This tension predates export 2\.
+### Q16. Ch. 67-68 (nc_029/nc2_001): Mira counted among "4 wood elves"  
+Phill's study sample counts "4 wood elves": Blue, Mira, Art and Goddess Artemis. `01_Character_Bible.md` describes Mira as a wood elf with pointed ears. However, some earlier working summaries (e.g. `story_so_far.md`) call her a "fox-eared archer". This tension predates export 2.
 
-\*\*RESOLVED (no question needed):\*\* Mira is a wood elf. The Persistent Roleplay Bible states it directly ("Race: Wood Elf, peak C-grade"; "pointed ears"), and the raw source's very first scene describes "one pointed ear." "Fox-eared" was an error introduced by this archive's own first extraction batch (possibly conflated with the later fox-transformation arcs) and has been corrected in the working ledgers. It was never a source-level conflict. Mira's fox \*forms\* (via the VEX collar, Ch. 29 onward) are transformations, not her species.
+**RESOLVED (no question needed):** Mira is a wood elf. The Persistent Roleplay Bible states it directly ("Race: Wood Elf, peak C-grade"; "pointed ears"), and the raw source's very first scene describes "one pointed ear." "Fox-eared" was an error introduced by this archive's own first extraction batch (possibly conflated with the later fox-transformation arcs) and has been corrected in the working ledgers. It was never a source-level conflict. Mira's fox *forms* (via the VEX collar, Ch. 29 onward) are transformations, not her species.
 
-\#\#\# Q17. Ch. 65-66: The precognition mechanism  
-Phill's sealed predictions are accurate, and Aeon deliberately declines to name a mechanism. No skill or title exists for it. Full details are in \`05\_Open\_Threads\_and\_Unfinished\_Business.md\`, item d.13, and File 07 treats it as an unexplained phenomenon, not a mechanic.
+### Q17. Ch. 65-66: The precognition mechanism  
+Phill's sealed predictions are accurate, and Aeon deliberately declines to name a mechanism. No skill or title exists for it. Full details are in `05_Open_Threads_and_Unfinished_Business.md`, item d.13, and File 07 treats it as an unexplained phenomenon, not a mechanic.
 
-\*\*Question for Phill:\*\* Is there an intended mechanism you want recorded as GM-only continuity, or should it stay deliberately unexplained until the story reveals it?
+**Question for Phill:** Is there an intended mechanism you want recorded as GM-only continuity, or should it stay deliberately unexplained until the story reveals it?
 
-\#\#\# Q18. Ch. 45 vs. Ch. 55a: When was Vex-chat invented? \*(found during research, not flagged in the ledgers)\* — RESOLVED  
-Ch. 45 (nc\_005) already has Aeon being onboarded to Vex-chat™, the "Clocky" nickname and profile pictures. Ch. 55a (nc\_015-016) then narrates Phill "inventing" Vex-chat™ as a new system, with the ledgers describing it as a second-generation descendant of the original Vex Profiles platform.
+### Q18. Ch. 45 vs. Ch. 55a: When was Vex-chat invented? *(found during research, not flagged in the ledgers)* — RESOLVED  
+Ch. 45 (nc_005) already has Aeon being onboarded to Vex-chat™, the "Clocky" nickname and profile pictures. Ch. 55a (nc_015-016) then narrates Phill "inventing" Vex-chat™ as a new system, with the ledgers describing it as a second-generation descendant of the original Vex Profiles platform.
 
-\*\*RESOLVED (Phill, 2026-09-28):\*\* Vex-chat dates from whenever it was first created (it is already in use by Ch. 45); Ch. 55a is an expansion, not the invention. The Vex Council that followed was formed with Blue and Eve (Ch. 40b). See File 08, RC-22.
+**RESOLVED (Phill, 2026-09-28):** Vex-chat dates from whenever it was first created (it is already in use by Ch. 45); Ch. 55a is an expansion, not the invention. The Vex Council that followed was formed with Blue and Eve (Ch. 40b). See File 08, RC-22.
 
-\---
+---
 
-\#\#\# Q19. Art's appearance vs. her origin as a reconstruction of Artemis \*(added 2026-09-28)\* — RESOLVED  
-Phill has supplied a canonical visual description of Art (short chestnut pixie cut, hazel-green eyes, freckles, petite wood elf; see \`01\_Character\_Bible.md\`, Art → Appearance). The archive also records that Art began as a Colosseum Champion reconstruction of Artemis, "visually matching the real Artemis." The chapters never describe either woman's features, so there is no contradiction on the page.
+### Q19. Art's appearance vs. her origin as a reconstruction of Artemis *(added 2026-09-28)* — RESOLVED  
+Phill has supplied a canonical visual description of Art (short chestnut pixie cut, hazel-green eyes, freckles, petite wood elf; see `01_Character_Bible.md`, Art → Appearance). The archive also records that Art began as a Colosseum Champion reconstruction of Artemis, "visually matching the real Artemis." The chapters never describe either woman's features, so there is no contradiction on the page.
 
-\*\*RESOLVED (Phill, 2026-09-28):\*\* Artemis's appearance is generally similar to Art's, but Artemis has long hair and Art has short hair. Recorded in \`01\_Character\_Bible.md\` under both characters.
+**RESOLVED (Phill, 2026-09-28):** Artemis's appearance is generally similar to Art's, but Artemis has long hair and Art has short hair. Recorded in `01_Character_Bible.md` under both characters.
 
-\#\# Section 2: Known, permanent, unrecoverable gap (Part 2 → Part 3 archive boundary)
+## Section 2: Known, permanent, unrecoverable gap (Part 2 → Part 3 archive boundary)
 
-This item is \*\*not a question Phill can answer\*\* — it is a documented, permanent loss of source material, per the archival project's own header/instructions recorded in \`ooc\_ledger.md\` seg 141\.
+This item is **not a question Phill can answer** — it is a documented, permanent loss of source material, per the archival project's own header/instructions recorded in `ooc_ledger.md` seg 141.
 
-\*\*What is missing:\*\* Between Part 2 ("Flirt Eve") and Part 3 ("FE2") of the original chat document, there is a known, unrecoverable content gap. The FE2 chat opens by resuming from a "Morenaga relational-thread scene" (only preserved as a pasted excerpt at the start of Part 3), and its second reply references further material that was never captured in the raw log:
+**What is missing:** Between Part 2 ("Flirt Eve") and Part 3 ("FE2") of the original chat document, there is a known, unrecoverable content gap. The FE2 chat opens by resuming from a "Morenaga relational-thread scene" (only preserved as a pasted excerpt at the start of Part 3), and its second reply references further material that was never captured in the raw log:
 
-\- An \*\*Aeon conversation\*\* (beyond what is captured starting at seg 120/seg 141's own Aeon material).  
-\- A \*\*"Derek-A / Derek-1 / Derek-I" distinction\*\* referenced as already-established, beyond the identity-philosophy discussion that \*is\* captured at seg 120 (see \`glossary\_ledger.md\`'s "Derek-I / Derek fork / Ship of Theseus" entry) — it's unclear whether the seg-141 reference points back to that captured discussion or to additional material that occurred in the gap.  
-\- \*\*Aeon returning to a "screening room"\*\* — no corresponding scene survives.
+- An **Aeon conversation** (beyond what is captured starting at seg 120/seg 141's own Aeon material).  
+- A **"Derek-A / Derek-1 / Derek-I" distinction** referenced as already-established, beyond the identity-philosophy discussion that *is* captured at seg 120 (see `glossary_ledger.md`'s "Derek-I / Derek fork / Ship of Theseus" entry) — it's unclear whether the seg-141 reference points back to that captured discussion or to additional material that occurred in the gap.  
+- **Aeon returning to a "screening room"** — no corresponding scene survives.
 
-\*\*Status: CANNOT BE FILLED.\*\* As split into \`seg\_141.md\` onward for this extraction pass, the text reads as a continuous, unbroken narrative — Aeon's approach and Chosen offer flow smoothly from seg\_140's camp scene with no visible seam or pasted-recap framing. This entry exists purely because the project's own documentation says the gap exists, not because of anything visibly missing in the segment text itself. This is a permanent archival limitation, not an open thread — no future in-story event can resolve it, since the underlying original chat transcript no longer exists to recover.
+**Status: CANNOT BE FILLED.** As split into `seg_141.md` onward for this extraction pass, the text reads as a continuous, unbroken narrative — Aeon's approach and Chosen offer flow smoothly from seg_140's camp scene with no visible seam or pasted-recap framing. This entry exists purely because the project's own documentation says the gap exists, not because of anything visibly missing in the segment text itself. This is a permanent archival limitation, not an open thread — no future in-story event can resolve it, since the underlying original chat transcript no longer exists to recover.
 
-\*\*Corroborating context:\*\* A second, independent appendix (seg 144, logged in \`ooc\_ledger.md\` as meta/process commentary, itself explicitly \*not\* story content) documents the AI disclosing, in a separate diverged-branch exchange, that some older project chats had already been compacted out of its accessible context by that point — meaning it possessed continuity summaries and source files but not every original roleplay turn word-for-word, and could not honestly reconstruct missing dialogue as if it were original text. This is offered as corroborating evidence of the same broader "compacted/lost original text" phenomenon behind the Part 2/Part 3 gap, not a second instance of it.
+**Corroborating context:** A second, independent appendix (seg 144, logged in `ooc_ledger.md` as meta/process commentary, itself explicitly *not* story content) documents the AI disclosing, in a separate diverged-branch exchange, that some older project chats had already been compacted out of its accessible context by that point — meaning it possessed continuity summaries and source files but not every original roleplay turn word-for-word, and could not honestly reconstruct missing dialogue as if it were original text. This is offered as corroborating evidence of the same broader "compacted/lost original text" phenomenon behind the Part 2/Part 3 gap, not a second instance of it.
 
-\*\*Recommendation:\*\* No action is possible unless Phill has independently preserved the original "FE2"/"Flirt Eve" chat transcripts outside of what was supplied for this archival project. If such transcripts exist, they could in principle be supplied and re-extracted; absent that, this gap should be treated as permanent.
+**Recommendation:** No action is possible unless Phill has independently preserved the original "FE2"/"Flirt Eve" chat transcripts outside of what was supplied for this archival project. If such transcripts exist, they could in principle be supplied and re-extracted; absent that, this gap should be treated as permanent.
 
-\---
+---
 
-\#\# Section 3: Known, permanent, unrecoverable gap (end of continuation export 2, turn 90\)
+## Section 3: Known, permanent, unrecoverable gap (end of continuation export 2, turn 90)
 
-Like Section 2, this is \*\*not a question Phill can answer\*\*. It is a documented loss of source material, recorded in \`ooc\_ledger.md\` (NEW CANON PART 2, nc2\_004 "ARCHIVAL GAP" entry).
+Like Section 2, this is **not a question Phill can answer**. It is a documented loss of source material, recorded in `ooc_ledger.md` (NEW CANON PART 2, nc2_004 "ARCHIVAL GAP" entry).
 
-\*\*What is missing:\*\* The metadata of continuation export 2 says "Missing assistant response record for turn(s): 90." Its \`messages\` array ends at turnIndex 89, which is Jake's private-chat reply ending "We'll become culturally incomprehensible old men." / "You more than me." That is also the last text in nc2\_004 and the end of Chapter 72\. \*\*No record of turn 90 exists at all\*\*: neither Phill's prompt nor the reply.
+**What is missing:** The metadata of continuation export 2 says "Missing assistant response record for turn(s): 90." Its `messages` array ends at turnIndex 89, which is Jake's private-chat reply ending "We'll become culturally incomprehensible old men." / "You more than me." That is also the last text in nc2_004 and the end of Chapter 72. **No record of turn 90 exists at all**: neither Phill's prompt nor the reply.
 
-\*\*Status: CANNOT BE FILLED.\*\* The gap is at the very end of the export, so it breaks no scene internally. Whatever turn 90 contained is unknown and \*\*must not be reconstructed\*\*.
+**Status: CANNOT BE FILLED.** The gap is at the very end of the export, so it breaks no scene internally. Whatever turn 90 contained is unknown and **must not be reconstructed**.
 
-\*\*Related (not a gap):\*\* The start of export 2 was checked against the end of export 1\. The two exports overlap by exactly one exchange (identical message IDs, byte-identical text), which closes Chapter 67 and is not narrated again in Chapter 68\. Nothing is missing between them.
+**Related (not a gap):** The start of export 2 was checked against the end of export 1. The two exports overlap by exactly one exchange (identical message IDs, byte-identical text), which closes Chapter 67 and is not narrated again in Chapter 68. Nothing is missing between them.
 
-\*\*Recommendation:\*\* If Phill supplies a later export that continues past turn 89, check its first exchange against this point before extracting.  
+**Recommendation:** If Phill supplies a later export that continues past turn 89, check its first exchange against this point before extracting.  

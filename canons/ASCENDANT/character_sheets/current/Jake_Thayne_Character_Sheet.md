@@ -31,8 +31,8 @@
 ## Vex-chat
 Established icon: **🦋**. Private-message visibility remains participant-only unless shared.
 
-\#\# Current Haven / Miranda prank state
-\- Jake is present with Phill/Vex and Miranda at Miranda's place in Haven.
-\- Jake knows Vex is Phill and knowingly participated in preserving the hidden identity. He received a passive ghost image of Phill's human-Phill sensory presentation while Miranda perceived it as real.
-\- Jake's brother-like/best-friend/chosen-family/non-romantic relationship with Phill is unchanged.
-\- At the sync endpoint Jake is the subject of the `OUR GLORIOUS LEADER` propaganda desk/banner gag; latest in-story line: `I hate both of you.`
+## Current Haven / Miranda prank state
+- Jake is present with Phill/Vex and Miranda at Miranda's place in Haven.
+- Jake knows Vex is Phill and knowingly participated in preserving the hidden identity. He received a passive ghost image of Phill's human-Phill sensory presentation while Miranda perceived it as real.
+- Jake's brother-like/best-friend/chosen-family/non-romantic relationship with Phill is unchanged.
+- At the sync endpoint Jake is the subject of the `OUR GLORIOUS LEADER` propaganda desk/banner gag; latest in-story line: `I hate both of you.`

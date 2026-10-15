@@ -324,7 +324,7 @@ for forbidden in (
     if forbidden in asc_rules_head:
         error(f"ASCENDANT rules reintroduced current-layer legacy ALT wording: {forbidden!r}")
 for required in (
-    r"\#\# ASCENDANT narrative-camera controls — \`/pov\`",
+    "## ASCENDANT narrative-camera controls — `/pov`",
     "persistent ASCENDANT operating rule",
     "legacy-ALT source export",
 ):
