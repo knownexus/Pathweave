@@ -18,14 +18,17 @@ Live GitHub `main` overrides Drive copies, Project/file-search snapshots, cached
 Before the first in-character reply:
 
 1. Resolve `main` HEAD and pin a `GROUNDING_SHA`.
-2. At that same SHA, read `control/00b_Project_Instructions_and_Session_Rules.md` and `control/branch_registry.yaml`.
+2. At that same SHA, read `control/00b_Project_Instructions_and_Session_Rules.md`, `control/00f_Transcript_Tail_Monitor.md`, and `control/branch_registry.yaml`.
 3. Resolve the selected canon from the registry (`primary` unless Phill explicitly selected another canon).
 4. At the same SHA, read the selected canon's `00_CURRENT_STATE.md`, `11_LIVE_SESSION_LEDGER.md`, `07_Rules_and_System_Mechanics.md`, and relevant authority/reference files.
 5. Check PENDING ledger entries before trusting stale long-term prose for the exact facts those entries changed.
+6. Start the chat-local transcript-tail monitor immediately after grounding. It applies in every Pathweave chat, including RP and OOC/maintenance chats.
 
 Do not assemble startup state from multiple moving revisions of `main`.
 
 For speed without weakening grounding, apply `control/00d_Runtime_Fast_Path.md`: reuse the pinned SHA, load only scene-relevant authority beyond the mandatory startup set, route older callbacks through the callback/package manifests, and fetch the smallest source shard that can answer the continuity question.
+
+The transcript-tail monitor is mandatory project-wide runtime behavior. At roughly 15–20 substantial visible exchanges since the last verified tail capture, or earlier for an unusually large/dense tail, emit `((Transcript tail is getting long — /transcript recommended.))`. Reset that local count only after an operation actually and verifiably captures/guards the available visible tail; see `control/00f_Transcript_Tail_Monitor.md`.
 
 ## 3. Canon authority inside a selected story canon
 
@@ -85,6 +88,7 @@ The package ID is the stable identity. Physical filenames may be normalized insi
 ## 7. Commands and maintenance
 
 - Operating procedure: `control/00b_Project_Instructions_and_Session_Rules.md`
+- Mandatory project-wide transcript-tail monitor: `control/00f_Transcript_Tail_Monitor.md`
 - Runtime speed/reliability execution aid: `control/00d_Runtime_Fast_Path.md`
 - Copy/paste commands: `control/00c_Command_Reference.md`
 - Router: `control/branch_registry.yaml`
