@@ -27,6 +27,7 @@
 | Chunk | Source coverage | Focus | Status |
 |---|---|---|---|
 | [000](000_ROOT_Mira_Messages_0001-0016.md) | ROOT recovered Mira source, messages 0001–0016 | warning-sign ruin, Gaze Reaper Basilisk, petrification experiments, garden-gnome joke, early Phill/Mira dynamic | indexed |
+| [000b](000b_ROOT_Mira_Messages_0017-0032.md) | ROOT recovered Mira source, messages 0017–0032 | Thornback Maw, monster-part arrows, combat “me-ness,” willow-bat outing, Perception/flexibility jokes, tracking | indexed |
 | [001](001_Alt1b_Turns_004-011.md) | `2_TRANSCRIPT_APPEND_READY_FULL.md`, source turns 4–11 | Eve, Alice model, shed/menace jokes, parenthood possibility, save-state ethics | indexed; retained from earlier indexing pass, chronologically later than ROOT work now in progress |
 
 ## Retrieval categories
