@@ -16,6 +16,22 @@
 
 Where sources disagree on an intermediate value, the disagreement is noted rather than silently resolved. The original Current Skill Sheet remains authoritative for the explicit values it established at its endpoint; **later verified live-canon checkpoints/syncs override it only for facts that changed afterward. Section 1 below is the reconciled current state.**
 
+## Quick navigation
+
+- [Current mechanical state](#section-1--current-mechanical-state-live-canon)
+  - [Identity and progression](#11-identity-and-progression)
+  - [Attributes and resources](#12-attributes-last-exact-quantified-pre-timeskip-snapshot)
+  - [Transcendent abilities](#13-transcendent-abilities-confirmed-count-9--precognative-analysis-sixth-wounds-the-soul-remembers-seventh-instincts-of-the-unwritten-hunt-eighth-stride-through-cause-and-connection-ninth)
+  - [Class skills](#14-class-skills--relentless-hunter-of-desolation)
+  - [Profession skills](#15-profession-skills--crafter-of-worthy-prey)
+  - [Titles](#16-titles)
+  - [Bloodline](#17-bloodline)
+  - [Divine and Covenant relationships](#18-divine-relationship--aeon-clok)
+  - [Equipment](#19-equipment--current-state)
+  - [Companions](#110-companions)
+  - [Known weaknesses / limitations](#111-known-weaknesses--limitations)
+- [Chronological progression log](#section-2--chronological-progression-log)
+
 ---
 
 ## SECTION 1 — Current Mechanical State (live canon)
@@ -53,55 +69,168 @@ Where sources disagree on an intermediate value, the disagreement is noted rathe
 | **Total** | **401,447** |  
 | **Free Points** | **0** |
 
-**Persistent equipment-derived attributes (last explicitly confirmed; not revoked during the timeskip):** Strength +8,462; Agility +10,103; Endurance +8,339; Vitality +0; Toughness +1,809; Wisdom +9,674; Intelligence +0; Perception +11,528; Willpower +10,302 — **+60,217 total**, the current System equipment cap.
+**Persistent equipment-derived attributes (last explicitly confirmed; not revoked during the timeskip):**
 
-**Pre-timeskip equipment-included effective state:** Strength 50,775; Agility 60,618; Endurance 50,036; Vitality 34,581; Toughness 38,202; Wisdom 58,046; Intelligence 38,420; Perception 69,172; Willpower 61,814 — **effective total 461,664**. Equipment-derived attributes do not receive ordinary percentage stat amplifiers unless an explicit mechanic says otherwise.
+- Strength +8,462
+- Agility +10,103
+- Endurance +8,339
+- Vitality +0
+- Toughness +1,809
+- Wisdom +9,674
+- Intelligence +0
+- Perception +11,528
+- Willpower +10,302 — **+60,217 total**, the current System equipment cap.
 
-**Resource pools:** Health 345,810 (Vitality × 10); Mana 604,650 (Wisdom × 12.5); Stamina 479,516 displayed (Endurance × 11.5, rounded).
+**Pre-timeskip equipment-included effective state:**
 
-**Active percentage stack after the Aeon True Blessing:** Normal attributes ×1.55; Vitality ×1.65; Wisdom ×1.56; Willpower ×1.56 (additive percentage modifiers expressed as final multipliers).
+- Strength 50,775
+- Agility 60,618
+- Endurance 50,036
+- Vitality 34,581
+- Toughness 38,202
+- Wisdom 58,046
+- Intelligence 38,420
+- Perception 69,172
+- Willpower 61,814 — **effective total 461,664**. Equipment-derived attributes do not receive ordinary percentage stat amplifiers unless an explicit mechanic says otherwise.
 
-Per-level progression used to reconcile this total: Relentless Hunter of Desolation (+60 Per/+40 Agi/+35 Str/+30 End/+25 Int/+25 Wis/+20 Will, +50 Free Points/level); Crafter of Worthy Prey (+45 Wis/+40 Int/+35 Per/+30 Will/+25 Str/+20 Tough, +35 Free Points/level); Human (C) (+18 all, +45 Free Points/level).
+**Resource pools:**
+
+- Health 345,810 (Vitality × 10)
+- Mana 604,650 (Wisdom × 12.5)
+- Stamina 479,516 displayed (Endurance × 11.5, rounded).
+
+**Active percentage stack after the Aeon True Blessing:**
+
+- Normal attributes ×1.55
+- Vitality ×1.65
+- Wisdom ×1.56
+- Willpower ×1.56 (additive percentage modifiers expressed as final multipliers).
+
+**Per-level progression used to reconcile this total:**
+
+- Relentless Hunter of Desolation (+60 Per/+40 Agi/+35 Str/+30 End/+25 Int/+25 Wis/+20 Will, +50 Free Points/level)
+- Crafter of Worthy Prey (+45 Wis/+40 Int/+35 Per/+30 Will/+25 Str/+20 Tough, +35 Free Points/level)
+- Human (C) (+18 all, +45 Free Points/level).
 
 ### 1.3 Transcendent abilities (confirmed count: 9 — [Precognative Analysis] sixth; [Wounds the Soul Remembers] seventh; [Instincts of the Unwritten Hunt] eighth; [Stride Through Cause and Connection] ninth)
 
-## ALT Current Mechanical Update — ALT-SYNC-20261010-009
+#### ALT Current Mechanical Update — ALT-SYNC-20261010-009
 - Confirmed Transcendences remain **9**; stable demonstrated cognition remains **1,024 concurrent threads**.
 - **Title earned: `[Cuddlebound]`** — +5% comfort gained from consensual physical affection; minor resistance to discomfort from remaining in the same position for extended periods while cuddling; those sharing a strong mutual bond find it slightly easier to tell when Phill needs affection rather than advice. Bonus `[Solidarity in Suffering]` fulfilled. Title only; no other progression attached.
 
 
-- **[The Hunter's Answer]** — TRANSCENDENT. Declares an intended hunt outcome (historically Victory or Escape); finds a possible self for whom that outcome occurs and grants Phill that self's Bloodline adaptations plus an instinctive directional pull — not literal future memory or precognition. Since being altered via [Desolation of Connection] (seg 025), borrowed adaptations are no longer compulsorily stripped afterward; compatible ones may persist, unsupported ones degrade naturally. In exchange the skill no longer protects him from adaptations his body/soul can't safely tolerate. Can resolve adaptations from a successful future before the hunt begins, including the opponent's own reaction to those adaptations — genuine recursive strategic interaction, not fixed prophecy.  
-- **[Desolation of Connection]** — TRANSCENDENT. Targets a genuinely perceived and understood relationship rather than necessarily destroying its endpoints (wielder–weapon, mage–mana, soul–body, skill–user, regeneration–source, summoner–summon, entity–external power, object–owner, action–consequence, fatal-state–death, and similar). Its original reciprocal [Price of Severance] has itself been severed from Phill. Limitations remain: understanding, Desolation output, opposing Records/authority, depth/age of the connection, application time and whether the relevant relationship has actually become separable. Demonstrated scope includes possibility/causality structures, Directional Severance, and **consequence routing**: preserving the initiating action while severing/redirecting where a downstream mechanical or harmful consequence terminates. ALT-SYNC-20261003-002 confirms this can route another willing person's shot-generated mechanical burden away from them without taking their aim/draw/mana/firing agency; isolate a supported target from air resistance/platform acceleration; recycle Phill's own post-generation overlimit backlash into additional outgoing strike force; and continuously deny the relation fatal-state → death while the underlying fatal injury remains unresolved. The death-denial use is not healing, resurrection, invulnerability, or a standing combat resource. A hard limit on consequence recycling is **initial generation**: if the user is destroyed/injured by the act of generating output before a distinct downstream consequence exists, there is nothing later to redirect. See ALT-SYNC-20261003-002 current-mechanics note below.  
-- **[Convergence of the Relentless Hunt]** — TRANSCENDENT. Evolved from [Perception of the Relentless Hunt]. Maintains multiple concurrent models of intent/behavior/capability/response, cross-compares and weights them by evidence, and identifies shared dependencies/invariants/vulnerabilities across many plausible models rather than betting on one prediction. Not precognition, not mind-reading. "A map is never the prey."  
-- **[Precognative Analysis]** — TRANSCENDENT. Bloodline-born adaptation that crystallized into an independent System skill after the sealed-prediction phenomenon and the later Jake puzzle/training sequence. **Continuity/GM mechanics:** it supplies information from the causally realized future rather than probabilistic branches. Information actually delivered is true; the skill may instead return incomplete detail, shorter horizon, symbolic/structural information, redaction, or silence when a causally valid answer cannot be delivered. The prediction already includes Phill receiving/acting on the prediction and later temporal manipulation; it cannot create “orphan” information across a history that erases the activation/recipient/causal path. Self-reference is handled by proposition-specific recursive occlusion: only facts whose disclosure would create an unstable contradiction become inaccessible. It accesses the actual causally connected future, not a menu of counterfactual futures; Phill's unresolved choices do **not** require a separate commitment threshold; access follows the actually realized causal history, while unstable/self-contradictory propositions remain subject to the normal occlusion rules. It provides information, not solutions. Opposing Records reduce access/resolution rather than making delivered information false. Causal/relational connection matters more than clock distance; genuine randomness does not block information once the random result becomes causally part of the hunt. Later information may clarify but not contradict an already concrete delivered fact. The skill compels nobody and grants no authority over choices. **Character-knowledge wall:** these causal rules are continuity mechanics, not automatically current character knowledge. Phill knows the skill name and experiences its outputs. Aeon later received Phill's operational explanation with Jake, Villy and Valdemar present/authorized; they know only what Phill actually disclosed there, while everyone else remains limited to what has been observed/tested or separately taught in-story. Phill's standing ethical promise not to use the ability to predict Mira's, Art's, or Eve's personal choices remains in force. Core distinction: **Convergence models what may happen; [Precognative Analysis] supplies information from what does happen.**  
-- **[Wounds the Soul Remembers]** — TRANSCENDENT. Evolved from [Wounds Without Belonging]. Forms a genuine conceptual relationship between an existing wound and the target's Truesoul/soulshape so a sufficiently established injury can become part of the body's restorative definition. Body-only healing may therefore reproduce, reopen or regress toward the injury while the damaged soulshape remains the template; durable healing requires the soulshape-level damage to be repaired, overridden, isolated or removed before/alongside bodily repair. This does not grant unrestricted Truesoul reading, arbitrary identity rewriting or the creation of nonexistent wounds. The wound must be real and belong to the target; Phill must sufficiently perceive/understand the wound and relationship. Superior Records, Truesoul authority, soul defenses/protections and superior healing may resist or overcome the effect. Two System dings accompanied the evolution/clarification: the first for the Transcendent evolution and the second when Phill recognized the restorative-template/reopening consequence.  
-- **[Identify Beyond Names]** — TRANSCENDENT. Evolved from ordinary [Identify]. Builds an evolving identification framework from legitimately available information, distinguishing direct observation, System-confirmed information, strong/weak inference, hidden information, unknowns, contradictions, potentially false labels, functional roles, relationships, and behavioral invariants. Can identify function/role before name. Does not grant omniscience or pierce superior concealment, Truesoul privacy, unknown Bloodlines, or inaccessible Records.  
-- **[The Hunt Takes What Is Returned]** — TRANSCENDENT. *Newly confirmed, post-original-skill-sheet (Ch. 51, new canon) — not present in or anticipated by the original Current Skill Sheet, which closed the Transcendence count at 4.* Evolved from the Sacred class skill [The Hunt Takes What Is Given] (see Section 1.4's former listing). When prey meaningfully commits force, structure, power, positioning, or consequence in *response* to the Hunt — not just by attacking — that response becomes part of the Hunt's available causal architecture: physical reaction forces, parries/deflections, active defensive reinforcement, barriers, retaliatory effects, counterspells, redirected momentum, and other real responses produced specifically because the Hunt acted may be preserved, redirected, chained, or repurposed. Does not create force/power/consequences that were never generated; does not automatically overcome superior Records, authority, or incompatible effects. "The greater the prey's commitment to opposing the Hunt — the more the prey has given the Hunt to use." See Section 2 item 75.  
-- **[Instincts of the Unwritten Hunt]** — TRANSCENDENT. Evolved from the Mythical skill during the post-Floor-100 Artemis support-hunt. It turns legitimately available observations, principles, causal/relational structures, models, contradictions, uncertainties and sufficiently grounded predictions into an adaptive, continuously self-revising instinctive information architecture. Information can be scheduled across cognitive processes, compressed into action, and automatically promoted back to conscious/deeper review when contradiction or context makes the compression unsafe. Local inefficiency may remain meaningful in a larger causal structure. It does not create knowledge, truth, certainty, choice-authority, mind-reading or additional raw cognitive capacity.
+#### [The Hunter's Answer]
+
+**Rarity:** TRANSCENDENT
+
+Declares an intended hunt outcome (historically Victory or Escape); finds a possible self for whom that outcome occurs and grants Phill that self's Bloodline adaptations plus an instinctive directional pull — not literal future memory or precognition. Since being altered via [Desolation of Connection] (seg 025), borrowed adaptations are no longer compulsorily stripped afterward; compatible ones may persist, unsupported ones degrade naturally. In exchange the skill no longer protects him from adaptations his body/soul can't safely tolerate. Can resolve adaptations from a successful future before the hunt begins, including the opponent's own reaction to those adaptations — genuine recursive strategic interaction, not fixed prophecy.
+
+#### [Desolation of Connection]
+
+**Rarity:** TRANSCENDENT
+
+Targets a genuinely perceived and understood relationship rather than necessarily destroying its endpoints (wielder–weapon, mage–mana, soul–body, skill–user, regeneration–source, summoner–summon, entity–external power, object–owner, action–consequence, fatal-state–death, and similar). Its original reciprocal [Price of Severance] has itself been severed from Phill. Limitations remain: understanding, Desolation output, opposing Records/authority, depth/age of the connection, application time and whether the relevant relationship has actually become separable. Demonstrated scope includes possibility/causality structures, Directional Severance, and **consequence routing**: preserving the initiating action while severing/redirecting where a downstream mechanical or harmful consequence terminates. ALT-SYNC-20261003-002 confirms this can route another willing person's shot-generated mechanical burden away from them without taking their aim/draw/mana/firing agency; isolate a supported target from air resistance/platform acceleration; recycle Phill's own post-generation overlimit backlash into additional outgoing strike force; and continuously deny the relation fatal-state → death while the underlying fatal injury remains unresolved. The death-denial use is not healing, resurrection, invulnerability, or a standing combat resource. A hard limit on consequence recycling is **initial generation**: if the user is destroyed/injured by the act of generating output before a distinct downstream consequence exists, there is nothing later to redirect. See ALT-SYNC-20261003-002 current-mechanics note below.
+
+#### [Convergence of the Relentless Hunt]
+
+**Rarity:** TRANSCENDENT
+
+Evolved from [Perception of the Relentless Hunt]. Maintains multiple concurrent models of intent/behavior/capability/response, cross-compares and weights them by evidence, and identifies shared dependencies/invariants/vulnerabilities across many plausible models rather than betting on one prediction. Not precognition, not mind-reading. "A map is never the prey."
+
+#### [Precognative Analysis]
+
+**Rarity:** TRANSCENDENT
+
+Bloodline-born adaptation that crystallized into an independent System skill after the sealed-prediction phenomenon and the later Jake puzzle/training sequence. **Continuity/GM mechanics:** it supplies information from the causally realized future rather than probabilistic branches. Information actually delivered is true; the skill may instead return incomplete detail, shorter horizon, symbolic/structural information, redaction, or silence when a causally valid answer cannot be delivered. The prediction already includes Phill receiving/acting on the prediction and later temporal manipulation; it cannot create “orphan” information across a history that erases the activation/recipient/causal path. Self-reference is handled by proposition-specific recursive occlusion: only facts whose disclosure would create an unstable contradiction become inaccessible. It accesses the actual causally connected future, not a menu of counterfactual futures; Phill's unresolved choices do **not** require a separate commitment threshold; access follows the actually realized causal history, while unstable/self-contradictory propositions remain subject to the normal occlusion rules. It provides information, not solutions. Opposing Records reduce access/resolution rather than making delivered information false. Causal/relational connection matters more than clock distance; genuine randomness does not block information once the random result becomes causally part of the hunt. Later information may clarify but not contradict an already concrete delivered fact. The skill compels nobody and grants no authority over choices. **Character-knowledge wall:** these causal rules are continuity mechanics, not automatically current character knowledge. Phill knows the skill name and experiences its outputs. Aeon later received Phill's operational explanation with Jake, Villy and Valdemar present/authorized; they know only what Phill actually disclosed there, while everyone else remains limited to what has been observed/tested or separately taught in-story. Phill's standing ethical promise not to use the ability to predict Mira's, Art's, or Eve's personal choices remains in force. Core distinction: **Convergence models what may happen; [Precognative Analysis] supplies information from what does happen.**
+
+#### [Wounds the Soul Remembers]
+
+**Rarity:** TRANSCENDENT
+
+Evolved from [Wounds Without Belonging]. Forms a genuine conceptual relationship between an existing wound and the target's Truesoul/soulshape so a sufficiently established injury can become part of the body's restorative definition. Body-only healing may therefore reproduce, reopen or regress toward the injury while the damaged soulshape remains the template; durable healing requires the soulshape-level damage to be repaired, overridden, isolated or removed before/alongside bodily repair. This does not grant unrestricted Truesoul reading, arbitrary identity rewriting or the creation of nonexistent wounds. The wound must be real and belong to the target; Phill must sufficiently perceive/understand the wound and relationship. Superior Records, Truesoul authority, soul defenses/protections and superior healing may resist or overcome the effect. Two System dings accompanied the evolution/clarification: the first for the Transcendent evolution and the second when Phill recognized the restorative-template/reopening consequence.
+
+#### [Identify Beyond Names]
+
+**Rarity:** TRANSCENDENT
+
+Evolved from ordinary [Identify]. Builds an evolving identification framework from legitimately available information, distinguishing direct observation, System-confirmed information, strong/weak inference, hidden information, unknowns, contradictions, potentially false labels, functional roles, relationships, and behavioral invariants. Can identify function/role before name. Does not grant omniscience or pierce superior concealment, Truesoul privacy, unknown Bloodlines, or inaccessible Records.
+
+#### [The Hunt Takes What Is Returned]
+
+**Rarity:** TRANSCENDENT
+
+*Newly confirmed, post-original-skill-sheet (Ch. 51, new canon) — not present in or anticipated by the original Current Skill Sheet, which closed the Transcendence count at 4.* Evolved from the Sacred class skill [The Hunt Takes What Is Given] (see Section 1.4's former listing). When prey meaningfully commits force, structure, power, positioning, or consequence in *response* to the Hunt — not just by attacking — that response becomes part of the Hunt's available causal architecture: physical reaction forces, parries/deflections, active defensive reinforcement, barriers, retaliatory effects, counterspells, redirected momentum, and other real responses produced specifically because the Hunt acted may be preserved, redirected, chained, or repurposed. Does not create force/power/consequences that were never generated; does not automatically overcome superior Records, authority, or incompatible effects. "The greater the prey's commitment to opposing the Hunt — the more the prey has given the Hunt to use." See Section 2 item 75.
+
+#### [Instincts of the Unwritten Hunt]
+
+**Rarity:** TRANSCENDENT
+
+Evolved from the Mythical skill during the post-Floor-100 Artemis support-hunt. It turns legitimately available observations, principles, causal/relational structures, models, contradictions, uncertainties and sufficiently grounded predictions into an adaptive, continuously self-revising instinctive information architecture. Information can be scheduled across cognitive processes, compressed into action, and automatically promoted back to conscious/deeper review when contradiction or context makes the compression unsafe. Local inefficiency may remain meaningful in a larger causal structure. It does not create knowledge, truth, certainty, choice-authority, mind-reading or additional raw cognitive capacity.
 During the continuing consensual Eve/Nevermore shared-weave state and subsequent Valdemar training, Phill first stabilized **512 distinct cognitive threads**. Later active-resistance/domain/cognitive work raised the current stable demonstrated capacity to **1,024 distinct threads**. Valdemar's depth/compression result and state/context handoff remain established. These are trained cognitive developments, not raw capacity created by this skill and not a separate System notification.
 
-- **[Stride Through Cause and Connection]** — TRANSCENDENT. Live ALT evolution of Divine [Stride Along the Paths Between]. Genuine connections remain traversable paths; the evolved skill additionally recognizes sufficiently established self-generated event/consequence relationships as traversable causal structure. Demonstrated uses include delayed consequence maturity, relocated/mirrored terminal endpoints, persistence after severing continuing dependency once sufficiently established, and continuity reconciliation when a retained source remains required at a relocated contact/endpoint. It does not create actions, force or consequences; grant unrestricted time/causal authority; override another person’s agency; or automatically defeat superior Records/authority, inaccessible paths, contradiction, non-separable generation or insufficient understanding. Current Aeon tests show a delayed event has temporal progression of its own: freezing Phill alone does not pause it, while freezing the operative event structure does; a matured process may remain overdue while execution is temporally unavailable.
+#### [Stride Through Cause and Connection]
+
+**Rarity:** TRANSCENDENT
+
+Live ALT evolution of Divine [Stride Along the Paths Between]. Genuine connections remain traversable paths; the evolved skill additionally recognizes sufficiently established self-generated event/consequence relationships as traversable causal structure. Demonstrated uses include delayed consequence maturity, relocated/mirrored terminal endpoints, persistence after severing continuing dependency once sufficiently established, and continuity reconciliation when a retained source remains required at a relocated contact/endpoint. It does not create actions, force or consequences; grant unrestricted time/causal authority; override another person’s agency; or automatically defeat superior Records/authority, inaccessible paths, contradiction, non-separable generation or insufficient understanding. Current Aeon tests show a delayed event has temporal progression of its own: freezing Phill alone does not pause it, while freezing the operative event structure does; a matured process may remain overdue while execution is temporally unavailable.
+
 **Note:** [The Hunt Takes What Is Returned] and later Transcendences postdate the original `Phill_Current_Skill_Sheet_AI_Reference.md`; they are maintained here on the authority of later verified story/live-canon sources under this document's stated priority rules.  
 ### ALT-SYNC-20261003-002 — current demonstrated technique clarifications  
-- **Consequence recycling, demonstrated:** Phill compared a sustainable overlimit punch against Artemis with an otherwise matched punch where he redirected the post-generation harmful consequence back into the outgoing strike. Eve's telemetry marked the principle confirmed: delivered force increased substantially while residual load on Phill dropped dramatically. This is a demonstrated application of existing relational/Desolation mechanics, not a newly named System skill.  
-- **Withdrawal-tier estimate, not tested:** Phill estimates that accepting enough self-cost to leave the fight afterward while retaining the arm could reach roughly **2–2.5×** the demonstrated sustainable recycled strike. Do not promote this estimate into measured output.  
-- **Support of another person's attack:** with Jake's explicit consent, Phill separated Jake's intentional firing inputs from the shot-generated mechanical consequences returned into Jake. Recoil, bracing load, counterforce and displacement were redirected away while Jake retained control of draw, aim, mana commitment and release. At MVJ scale this removed Jake's body as the structural bottleneck and produced a shot above Jake's ordinary full-sized peak telemetry.  
-- **Stable mobile firing platform:** Phill can sever Tiny Jake's relationship with air resistance and isolate him from acceleration/movement of Phill's supporting hand while retaining the intended positional relation. This does not remove Jake's agency or make the state passive/permanent; it is an actively maintained support configuration.  
-- **Death-denial contingency:** Phill can attempt to continuously deny fatal-state → death while the fatal condition itself remains real. It ends if he cannot keep maintaining/overcoming the relevant relationship and opposing authority. This neither repairs damage nor guarantees consciousness/function.  
-- **Self post-death thread:** Phill states he has a dedicated cognitive thread anchored in soul-space and severed from the physical body that can contest his own death while the Truesoul remains intact. It is explicitly **not infallible** and can create a nightmare failure state—continued partial awareness without a body/restoration route—if total bodily destruction occurs and the thread keeps winning. No System skill/title was awarded and no stronger immortality claim is established.  
-- **Knowledge wall update:** Jake, Artemis, Mira, Art, Villy and Eve learned the specific support/consequence-routing/death-denial facts shown/disclosed in this session. Artemis and Villy do **not** thereby gain the rest of Phill's confidential Bloodline/Transcendence package.  
-- **VEX poison continuity — measured:** foreign payload is conserved through morphology, with physically expressed distribution reconciled to the current body rather than multiplied or automatically purged. In the controlled 100-unit Vex trial, 11 units were expressed and 89 continuity-carried. Physical extraction or a local standard antidote removed only the expressed 11; the 89 returned on human restoration. A continuity-aware poison-state antidote applied in Vex cleared the whole continuous payload. Flutter expressed 4.6% / carried 95.4% in a tracer measurement, but the analogous full-clear antidote trial on Flutter was **not completed**.  
-- **Minimum Viable Jake:** Jake's controlled human-form miniaturization found a provisional lower bound one safe step above a 1% reduction where he remained conscious but had to deliberately remember the repeated task. Exact physical scale is unstated. Below an autonomous selfhood/self-reversal threshold, Phill states a morphology could cease to meaningfully support “Jake”; Jake explicitly declined crossing that line.  
-- **Hubris morphology:** [Hubris] reconciles its physical expression to Jake's valid morphology and remains usable. At MVJ scale, an unsupported full-Arcane shot launched Jake roughly 46 meters; supported firing with redirected mechanical burden produced zero shooter displacement and no meaningful shot-load on Jake.  
-- **Research-only ideas, not established general rules:** emergency anti-poison morphology devices, ant/woodlouse treatment scale, poison-immune morphologies as automatic cures, and a universal percentage-based antidote saving remain hypotheses pending broader testing.  
+#### Consequence recycling, demonstrated
+
+Phill compared a sustainable overlimit punch against Artemis with an otherwise matched punch where he redirected the post-generation harmful consequence back into the outgoing strike. Eve's telemetry marked the principle confirmed: delivered force increased substantially while residual load on Phill dropped dramatically. This is a demonstrated application of existing relational/Desolation mechanics, not a newly named System skill.  
+#### Withdrawal-tier estimate, not tested
+
+Phill estimates that accepting enough self-cost to leave the fight afterward while retaining the arm could reach roughly **2–2.5×** the demonstrated sustainable recycled strike. Do not promote this estimate into measured output.  
+#### Support of another person's attack
+
+with Jake's explicit consent, Phill separated Jake's intentional firing inputs from the shot-generated mechanical consequences returned into Jake. Recoil, bracing load, counterforce and displacement were redirected away while Jake retained control of draw, aim, mana commitment and release. At MVJ scale this removed Jake's body as the structural bottleneck and produced a shot above Jake's ordinary full-sized peak telemetry.  
+#### Stable mobile firing platform
+
+Phill can sever Tiny Jake's relationship with air resistance and isolate him from acceleration/movement of Phill's supporting hand while retaining the intended positional relation. This does not remove Jake's agency or make the state passive/permanent; it is an actively maintained support configuration.  
+#### Death-denial contingency
+
+Phill can attempt to continuously deny fatal-state → death while the fatal condition itself remains real. It ends if he cannot keep maintaining/overcoming the relevant relationship and opposing authority. This neither repairs damage nor guarantees consciousness/function.  
+#### Self post-death thread
+
+Phill states he has a dedicated cognitive thread anchored in soul-space and severed from the physical body that can contest his own death while the Truesoul remains intact. It is explicitly **not infallible** and can create a nightmare failure state—continued partial awareness without a body/restoration route—if total bodily destruction occurs and the thread keeps winning. No System skill/title was awarded and no stronger immortality claim is established.  
+#### Knowledge wall update
+
+Jake, Artemis, Mira, Art, Villy and Eve learned the specific support/consequence-routing/death-denial facts shown/disclosed in this session. Artemis and Villy do **not** thereby gain the rest of Phill's confidential Bloodline/Transcendence package.  
+#### VEX poison continuity — measured
+
+foreign payload is conserved through morphology, with physically expressed distribution reconciled to the current body rather than multiplied or automatically purged. In the controlled 100-unit Vex trial, 11 units were expressed and 89 continuity-carried. Physical extraction or a local standard antidote removed only the expressed 11; the 89 returned on human restoration. A continuity-aware poison-state antidote applied in Vex cleared the whole continuous payload. Flutter expressed 4.6% / carried 95.4% in a tracer measurement, but the analogous full-clear antidote trial on Flutter was **not completed**.  
+#### Minimum Viable Jake
+
+Jake's controlled human-form miniaturization found a provisional lower bound one safe step above a 1% reduction where he remained conscious but had to deliberately remember the repeated task. Exact physical scale is unstated. Below an autonomous selfhood/self-reversal threshold, Phill states a morphology could cease to meaningfully support “Jake”; Jake explicitly declined crossing that line.  
+#### Hubris morphology
+
+[Hubris] reconciles its physical expression to Jake's valid morphology and remains usable. At MVJ scale, an unsupported full-Arcane shot launched Jake roughly 46 meters; supported firing with redirected mechanical burden produced zero shooter displacement and no meaningful shot-load on Jake.  
+#### Research-only ideas, not established general rules
+
+emergency anti-poison morphology devices, ant/woodlouse treatment scale, poison-immune morphologies as automatic cures, and a universal percentage-based antidote saving remain hypotheses pending broader testing.  
 ### ALT-SYNC-20261004-003 — current demonstrated technique clarifications (PARTIAL — SOURCE COVERAGE INCOMPLETE)  
-- **Direct backlash routing:** Tiny-Jake/[Hubris] tests confirmed that Jake can generate and commit a boost first, after which a genuinely separable harmful downstream backlash may be redirected without changing Jake's decision, skill activation, intentional power input or generated shot. Immediate routing can make that already-generated consequence contribute to outgoing delivery while leaving negligible residual load on Jake. This is consequence redirection, not deletion or free power.  
-- **Delayed consequence storage:** if Phill intentionally delays redirection, some carrier must hold the generated consequence. Phill reused the earlier flywheel-style retained circuit to hold/cycle backlash briefly and discharge it later. The chosen carrier bears the associated pain/storage load; that load is a property of storage, not an inherent requirement of immediate routing.  
-- **Combined bow architecture / structural-failure denial:** a double-bow test with Tiny Jake riding Phill's arrowhead showed that Phill's launch contribution, Jake's shot generation and Jake's downstream backlash can be combined into one outgoing attack while preserving Jake's agency. In an overloaded-projectile test Phill actively denied the relation `overloaded projectile state → structural failure`; this requires continued perception/authority and does not make the projectile permanently indestructible. The highest successful shot in that series is a validated safe ceiling for that experiment, not an ultimate limit.  
-- **Direct routing versus relational traversal:** the demonstrated direct force/consequence routing involving Jake requires physical access/proximity/contact. Whole-person movement through reachable relationships is a separate relational-traversal application and should not be conflated with remote force routing.  
-- **Whole-person relational traversal:** Phill demonstrated moving a person/object by selecting a subject and a reachable relationship/path. Consent reduces resistance but does not itself create the route; unwilling subjects can resist, and protected space/superior authority can block transit. Demonstrations included Art via Phill↔Art and Jake via existing Jake relationships. An Eve authorization check blocked one Sylphie-targeted route; Phill then redirected the validation lookup to an authorized referent while the actual recipient remained Sylphie, producing a truthful check against the wrong subject. Eve objected because the rule represented a real boundary, and later explicitly authorized Sylphie. This is not blanket permission to forge authority.  
-- **Arrow Tax / quiver boundary:** Phill cannot pull or tax arrows while they remain inside Jake's enchanted soulbound quiver. Once Jake removes/selects or fires an arrow, demonstrated relationships may make it interceptable/pullable. Successfully removing an arrow fired at Phill/Artemis from the attack may make that arrow fair game by their agreement; this does not create ownership of all Jake's ammunition or a quiver bypass.  
-- **Source caveat:** these are conservative mechanical deltas from ALT-CP-20261004-003. The checkpoint has a known exact-transcript coverage gap, so ALT-SYNC-20261004-003 is partial even though these recorded deltas are merged.
+#### Direct backlash routing
+
+Tiny-Jake/[Hubris] tests confirmed that Jake can generate and commit a boost first, after which a genuinely separable harmful downstream backlash may be redirected without changing Jake's decision, skill activation, intentional power input or generated shot. Immediate routing can make that already-generated consequence contribute to outgoing delivery while leaving negligible residual load on Jake. This is consequence redirection, not deletion or free power.  
+#### Delayed consequence storage
+
+if Phill intentionally delays redirection, some carrier must hold the generated consequence. Phill reused the earlier flywheel-style retained circuit to hold/cycle backlash briefly and discharge it later. The chosen carrier bears the associated pain/storage load; that load is a property of storage, not an inherent requirement of immediate routing.  
+#### Combined bow architecture / structural-failure denial
+
+a double-bow test with Tiny Jake riding Phill's arrowhead showed that Phill's launch contribution, Jake's shot generation and Jake's downstream backlash can be combined into one outgoing attack while preserving Jake's agency. In an overloaded-projectile test Phill actively denied the relation `overloaded projectile state → structural failure`; this requires continued perception/authority and does not make the projectile permanently indestructible. The highest successful shot in that series is a validated safe ceiling for that experiment, not an ultimate limit.  
+#### Direct routing versus relational traversal
+
+the demonstrated direct force/consequence routing involving Jake requires physical access/proximity/contact. Whole-person movement through reachable relationships is a separate relational-traversal application and should not be conflated with remote force routing.  
+#### Whole-person relational traversal
+
+Phill demonstrated moving a person/object by selecting a subject and a reachable relationship/path. Consent reduces resistance but does not itself create the route; unwilling subjects can resist, and protected space/superior authority can block transit. Demonstrations included Art via Phill↔Art and Jake via existing Jake relationships. An Eve authorization check blocked one Sylphie-targeted route; Phill then redirected the validation lookup to an authorized referent while the actual recipient remained Sylphie, producing a truthful check against the wrong subject. Eve objected because the rule represented a real boundary, and later explicitly authorized Sylphie. This is not blanket permission to forge authority.  
+#### Arrow Tax / quiver boundary
+
+Phill cannot pull or tax arrows while they remain inside Jake's enchanted soulbound quiver. Once Jake removes/selects or fires an arrow, demonstrated relationships may make it interceptable/pullable. Successfully removing an arrow fired at Phill/Artemis from the attack may make that arrow fair game by their agreement; this does not create ownership of all Jake's ammunition or a quiver bypass.  
+#### Source caveat
+
+these are conservative mechanical deltas from ALT-CP-20261004-003. The checkpoint has a known exact-transcript coverage gap, so ALT-SYNC-20261004-003 is partial even though these recorded deltas are merged.
 
 ### 1.4 Class skills — Relentless Hunter of Desolation
 
@@ -172,24 +301,35 @@ During the continuing consensual Eve/Nevermore shared-weave state and subsequent
 | [Holder of a Primordial's True Blessing] | +5 all stats, +10% all stats; grants [Shroud of the Primordial (Divine)]. |  
 | [Overprotective Friend] *(newly confirmed, post-original-skill-sheet)* | +5 Perception. Evolved from [Comforting Friend] (Ch. 48, new canon — see Section 2 item 70); explicitly replaces [Comforting Friend]'s benefits rather than stacking with them. |  
 | [Bearer of the Unworn] | No attributes. Improves clarity when perceiving Phill's own equipment/attunement/ownership/set-synergy/attribute-grant relationships; Phill-established quasi-Soulbound equipment relations resist accidental disruption more, without bypassing equipment caps or legitimate deliberate severance. |
-
 | [Elves] | **Improved relations with elves.** Genuine System recognition during the ALT post-Floor-100 branch; Eve checked and did not create it. No numeric modifier, threshold, next tier, cap, or additional hidden effect is established. |
 
 **Superseded/historical titles (do not stack):** [Mythical Prodigy] (replaced by [Divine Prodigy]); [Colosseum of Mortals: True Grand Champion] (+200 all while active — replaced in the Challenge Dungeon title slot by [Nevermore All-Star Challenger]); [Comforting Friend] (+1 Perception — replaced by [Overprotective Friend], newly confirmed post-original-skill-sheet, see above).
 
 ### 1.7 Bloodline
 
+#### Core Bloodline
+
 **[Sovereign of the Hunt]** — *"There is no prey that may forever remain beyond the reach of the hunter."* When Phill faces an opponent/environment/phenomenon/force beyond his present ability, the Bloodline develops problem-specific adaptations to endure, perceive, resist, or contend with it — it does not copy abilities, hand him technique, or grant generic stats. Temporary adaptations commonly recede; extreme survived encounters can leave permanent efficiencies, resistances, tolerances, instincts, and compatibilities. Adaptation requires survival — Phill can die before an adequate answer develops. He has also drawn conceptually on "change" itself when building new techniques, without a separately named Bloodline evolution.
 
+#### Historical-continuity / play-state adaptations
+
 **Newly confirmed, post-original-skill-sheet (Ch. 48, new canon):** the Bloodline demonstrated a narrow adaptation informally described as **"historical continuity as a path"** — after Aeon Clok reversed a completed event via genuine time magic, Phill's Bloodline developed the capacity to treat a sufficiently immediate, personally-experienced completed event's own continuity as a traversable connection, reaching back to an earlier, still-undecided branch point in that event's *own* history and choosing a different valid continuation from there. Explicitly not time travel — the original event is still remembered by everyone, and later-acquired knowledge cannot be smuggled backward into an earlier decision. See Section 2 item 66. Also newly confirmed (Ch. 46/47, new canon): the Bloodline can activate (BADUM) through joyful play, not only combat/survival stress — described in-story as a cleaner, faster adaptation process than under duress.
+
+#### Empathy safeguard
 
 **Post-Sim-Jake empathy safeguard — current:** after Phill restored empathy and declared `NEVER AGAIN`, [Sovereign of the Hunt] and [The Hunter's Answer] reinforced/protected the connections supporting his empathy using records from the fight, loved ones and [Overprotective Friend]. The prior self-directed route Phill used to suppress/shut down his empathy is now closed and inaccessible even to his own [Desolation of Connection]. This is the exact established change; it does not imply blanket immunity to externally imposed empathy loss. No new System title/skill/rarity was awarded by this event.
 
 ### 1.8 Divine relationship — Aeon Clok
 
+#### Relationship status
+
 Phill is Aeon Clok's **Chosen**, holding [True Blessing of Aeon Clok (Blessing – True)]. The relationship is explicitly non-subordinate: no worship, mandatory service, or obedience. It creates a profound karmic/Record connection but does not by itself grant Aeon access to Phill's thoughts, soul-space, or private memories. Aeon may oppose Phill when goals conflict (autonomy is not freedom from opposition), and Phill may oppose Aeon without that automatically constituting betrayal. Phill's friendships, relationships, creations, property, organizations, descendants, students, and associates are not automatically Aeon's claims or assets; neither represents the other without explicit authorization. Any future obligations beyond the standard Blessing must be explicit, not inferred.
 
+#### [Shroud of the Primordial] (Divine)
+
 **[Shroud of the Primordial] (Divine)** — a Primordial-level veil over Phill's Records and status, strongly obstructing appraisal/divination/karmic tracking. Scales with Willpower. Powerful obscuration, not absolute invisibility or omnipotent privacy.
+
+#### Shroud presentation-layer capability
 
 **Newly confirmed, post-original-skill-sheet (Ch. 45, new canon — fills a gap in the original brief description above):** Shroud is not merely passive obscuration but a manipulable *presentation layer* over Truesoul information. It can falsify the presented Race, Level (bounded by grade-plausibility — cross-grade spoofing is resisted, a skill ceiling rather than a hard wall), Blessing depth, and Patron/identity-name fields, organized under an underlying **Block / Permit / Substitute** logic per field. It resists most truth-detection, karma-tracing, divination, and tracking effects without preventing the underlying karma/relationships from forming normally. Deliberately not shaped into a skill themed around Aeon's own domain — a deliberate choice by Aeon to avoid biasing Phill's future Path development toward himself. See Section 2 items 61–62.
 
