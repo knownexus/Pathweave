@@ -5,10 +5,10 @@
 ## Save Metadata
 - Branch ID: **ASCENDANT** (legacy pre-rename ID: `ALT`).
 - Last checkpoint: `ALT-CP-20261017-018`.
-- Last fully merged safe-canon sync ID: **ALT-SYNC-20261012-013**.
-- Latest sync attempt: **ALT-SYNC-20261016-015** (`PARTIAL — CHECKPOINT DURABLE / SOURCE COVERAGE INCOMPLETE / LONG-TERM AUTHORITY MERGE NOT CERTIFIED`).
-- Pending ASCENDANT checkpoints: **2** (`ALT-CP-20261015-016`, `ALT-CP-20261016-017`).
-- Pending coverage-repair items: **3** (`ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVERAGE-REPAIR-20261007-002`, `ALT-COVERAGE-REPAIR-20261011-005`).
+- Last fully merged safe-canon sync ID: **ALT-SYNC-20261017-016**.
+- Latest sync attempt: **ALT-SYNC-20261017-016** (`COMPLETE FOR SAFE CANON MERGE; literal transcript GAP preserved separately`).
+- Pending ASCENDANT checkpoints: **0**.
+- Pending coverage-repair items: **4** (`ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVERAGE-REPAIR-20261007-002`, `ALT-COVERAGE-REPAIR-20261011-005`, `ALT-COVERAGE-REPAIR-20261017-009`).
 - `ALT-COVERAGE-REPAIR-20261015-007` is now source-resolved by `TX-ASC-20261015-001`; that repair does **not** by itself mark CP016 merged into long-term authority files.
 
 ## Exact Current Scene
