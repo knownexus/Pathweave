@@ -2,7 +2,7 @@
 
 **Authority:** fast-reference mirror only. `01_Character_Bible.md` controls portrayal/knowledge and `03_Relationship_Map.md` controls relationship status.
 
-**Currentized through:** ALT-CP-20261011-012 / ALT-SYNC-20261011-010.
+**Currentized through:** ALT-CP-20261017-018 / ALT-SYNC-20261017-016.
 
 ## Identity / role
 - Dark elf.
@@ -16,9 +16,8 @@
 - Can be playful/affectionate in private without becoming generically soft.
 
 ## Phill relationship
-- Mutual attraction; kisses occurred; completed a successful mutually acknowledged first date.
-- Both want a second date, preferably less public; not scheduled.
-- **Not established partners/girlfriend-boyfriend.** Umbra wants to know Phill outside fighting/business before deciding whether it should become serious.
+- Mutual attraction and affection; two dates have progressed into an explicit relationship.
+- **Established girlfriend/boyfriend and reciprocal partners; mutual love has been declared privately and aloud.**
 - Knows Phill has multiple partners and rejects secrecy, side-arrangement framing, “stealing” him, or being an exception negotiated around existing relationships.
 - “Umby” accepted **for Phill only**.
 - Explicitly rejected being categorized as prey.
