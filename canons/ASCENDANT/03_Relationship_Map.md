@@ -661,3 +661,14 @@ tial sync merges only the durable facts safely recorded in ALT-CP-20261004-003. 
 - Phill may share his own experience of the relationship, but Umbra's private information is not automatically shareable.
 - Court information does not become partner or company knowledge merely through romance; personal and professional channels remain distinct.
 - Both enjoy ordinary quiet time, reading, gardens and good paperwork. Umbra remains independently minded and capable of disagreement.
+
+
+### Phill / Umbra professional-conflict protocol
+- Personal disclosures do not automatically become Court, company, friend or partner knowledge.
+- For an inferred professional conflict, Phill may state the inference and that a conflict exists; Umbra need not confirm protected facts. Neither side interrogates reactions for confirmation.
+- Each may protect legitimate independent interests using information and capabilities they otherwise possess, but neither exploits accidentally disclosed operational details.
+- Direct conflicts should be disclosed and recused where possible; if recusal is insufficient, they discuss what can safely be disclosed before acting.
+- Matters affecting Phill's small explicitly protected inner circle are exceptional personal conflicts; that circle is not expanded opportunistically after a conflict appears.
+- Umbra is inclined to refuse such matters where possible. If extraordinary circumstances leave the Court little choice, she will warn Phill that a protected-circle matter exists and that she could not prevent the Court proceeding, without disclosing client, personnel, method, timing, location or operational detail.
+- After such a warning, neither asks the other's intended operations.
+- Phill asked Umbra not to provide the commissioning client's identity while acute grief is driving the request. Umbra agreed; any much-later reconsideration requires a new discussion.
