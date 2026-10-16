@@ -1,7 +1,7 @@
 # Transcript Callback Index — ASCENDANT Chunk 023
 
 **Source package:** `TX-ASC-20261015-001`
-**Coverage:** shards 006–010, source-cleaned messages 0708–1552.
+**Coverage:** shards 006–010, source-cleaned messages 0709–1553.
 **Status:** retrieval reference; not canon authority.
 
 ## Floor 32 I — bowyer / archer mouse

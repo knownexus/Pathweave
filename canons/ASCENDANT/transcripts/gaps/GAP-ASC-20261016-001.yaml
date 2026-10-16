@@ -1,0 +1,10 @@
+schema: pathweave-transcript-gap/v1
+gap_id: GAP-ASC-20261016-001
+canon: ASCENDANT
+status: resolved
+date_recorded: 2026-10-16
+coverage_repair: ALT-COVERAGE-REPAIR-20261016-008
+meaning: CP016→CP017 live-spool compacted intervals formerly lacked exact literal coverage.
+resolved_by: TX-ASC-20261016-001
+source_package_verified: true
+resolution_note: User-supplied de-duplicated exact transcript covers cleaned messages 0000–0934 across the complete CP016→CP017 session span; package retrieval uses 1-based retained-message ordinals.

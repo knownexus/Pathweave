@@ -23,7 +23,7 @@
 1. ROOT imported package `TX-ROOT-20260927-001` — New Canon literal export. **Callback coverage complete through retained visible message 0966.**
 2. ROOT imported package `TX-ROOT-20261010-001` — recovered Mira source. **Callback coverage complete through message 1789.**
 3. ROOT/common-ancestry live-spool chain — archived Parts 1–3, chronology repair, and current active ROOT spool. **Callback pass complete through the current captured endpoint; explicit uncaptured spans remain GAPs and were not reconstructed.**
-4. ASCENDANT post-fork immutable packages, in `transcripts/packages.yaml` order. **Packages 001–007 now covered. Package 007 (`TX-ASC-20261015-001`) repairs the former Floor 27–31 gap and is scene-level indexed through message 1849.**
+4. ASCENDANT post-fork immutable packages, in `transcripts/packages.yaml` order. **Packages 001–008 now covered. Package 008 (`TX-ASC-20261016-001`) supplies exact CP016→CP017 source and is scene-level indexed through message 0934.**
 5. ASCENDANT live-spool chain. **Historical through-CP006 spool and Parts 1–4 are indexed through the current captured endpoint. Part-4's former CP015→CP016 GAP is retained only as historical provenance; exact recovered scene retrieval now routes through `TX-ASC-20261015-001`. Continue from new exact material appended to the registry-designated active spool.**
 
 ## Chunk manifest
@@ -63,10 +63,15 @@
 | [018](018_ASCENDANT_Live_Spool_Part2_Gaps_and_Routing.md) | ASCENDANT `12_LIVE_RAW_TRANSCRIPT_PART2.md`, CP008→CP013 maintenance/source-routing segment | explicit compacted GAPs, CP009 sync/Stride receipt, CP010 partial endpoint, CP011 exact-source supersession, CP012→CP013 Miranda/Vex GAP | indexed; no missing prose reconstructed |
 | [019](019_ASCENDANT_Live_Spool_Part3_CP015_Tail.md) | ASCENDANT `12_LIVE_RAW_TRANSCRIPT_PART3.md`, exact CP015 tail after package 006 | party-membership celebration, dignified/fearsome-adventurer joke, Tavian outlevel warning, unanswered Floor 27 question | indexed; short exact tail complete |
 | [020](020_ASCENDANT_Live_Spool_Part4_CP016_Gap_and_Sync.md) | `TX-ASC-LIVE-001` / `12_LIVE_RAW_TRANSCRIPT_PART4.md` | historical CP015→CP016 GAP receipt, Floor-32 conservative safe delta, PARTIAL sync history | indexed; GAP now source-repaired by package 007 |
-| [021](021_ASCENDANT_20261015_Floors27-30.md) | `TX-ASC-20261015-001`, messages 0000–0173 | Floor 27 Flooded Steps, Gerald, Norman, Floors 28–30, Siegeborn Colossus, Squeakmancer | indexed; package 007 scene map |
-| [022](022_ASCENDANT_20261015_Minaga_Labyrinth.md) | `TX-ASC-20261015-001`, messages 0174–0707 | Minaga labyrinth, guidebook, Archmage escalation, weaponized squeaking, final boss, private reveal | indexed; package 007 scene map |
-| [023](023_ASCENDANT_20261015_Floor32_Scout_Relationships_Crafting.md) | `TX-ASC-20261015-001`, messages 0708–1552 | bowyer/archer mouse, Scout continuity experiment, Phill meets Scout, relationships/cheese, magic/crafting callbacks | indexed; package 007 scene map |
-| [024](024_ASCENDANT_20261015_Races_Frictionless_Spar.md) | `TX-ASC-20261015-001`, messages 1553–1849 | prey/races, team pursuit, frictionless spar, recovery, elf-ball/cuddle endpoint | indexed; package 007 scene map complete |
+| [021](021_ASCENDANT_20261015_Floors27-30.md) | `TX-ASC-20261015-001`, messages 0001–0174 | Floor 27 Flooded Steps, Gerald, Norman, Floors 28–30, Siegeborn Colossus, Squeakmancer | indexed; package 007 scene map |
+| [022](022_ASCENDANT_20261015_Minaga_Labyrinth.md) | `TX-ASC-20261015-001`, messages 0175–0708 | Minaga labyrinth, guidebook, Archmage escalation, weaponized squeaking, final boss, private reveal | indexed; package 007 scene map |
+| [023](023_ASCENDANT_20261015_Floor32_Scout_Relationships_Crafting.md) | `TX-ASC-20261015-001`, messages 0709–1553 | bowyer/archer mouse, Scout continuity experiment, Phill meets Scout, relationships/cheese, magic/crafting callbacks | indexed; package 007 scene map |
+| [024](024_ASCENDANT_20261015_Races_Frictionless_Spar.md) | `TX-ASC-20261015-001`, messages 1554–1850 | prey/races, team pursuit, frictionless spar, recovery, elf-ball/cuddle endpoint | indexed; package 007 scene map complete |
+
+| [025](025_ASCENDANT_20261016_Cuddles_Archery_Cheese_Authority.md) | `TX-ASC-20261016-001`, messages 0001–0202 | remote archery, cheese, Wyrmgod Authority discovery | indexed |
+| [026](026_ASCENDANT_20261016_Authority_Eggbert_and_Principle.md) | `TX-ASC-20261016-001`, messages 0203–0416 | Eggbert/breakfast, Authority contests, Principle-Bound recognition | indexed |
+| [027](027_ASCENDANT_20261016_Umbra_Date_Crystallised_Intent.md) | `TX-ASC-20261016-001`, messages 0417–0706 | second date, gardens/reading, crystallised intent | indexed |
+| [028](028_ASCENDANT_20261016_Umbra_Partnership_Court_Protocols.md) | `TX-ASC-20261016-001`, messages 0707–0935 | containment, partnership, Court protocols, simulated Jake | indexed; package 008 complete |
 
 ## Retrieval categories
 

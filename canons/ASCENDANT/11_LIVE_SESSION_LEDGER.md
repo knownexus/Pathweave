@@ -14,9 +14,9 @@
 - Latest sync attempt: `ALT-SYNC-20261016-015` (`PARTIAL — checkpoint durable; source coverage incomplete; long-term authority merge not certified`)
 - Next checkpoint sequence: `018`
 - Pending ASCENDANT checkpoints: `2` (`ALT-CP-20261015-016`, `ALT-CP-20261016-017`)
-- Pending coverage-repair items: `4`
-- Pending coverage repairs: `ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVERAGE-REPAIR-20261007-002`, `ALT-COVERAGE-REPAIR-20261011-005`, `ALT-COVERAGE-REPAIR-20261016-008`
-- Resolved since prior ledger metadata: `ALT-COVERAGE-REPAIR-20261015-007` via exact package `TX-ASC-20261015-001` / structured gap `GAP-ASC-20261015-001`.
+- Pending coverage-repair items: `3`
+- Pending coverage repairs: `ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVERAGE-REPAIR-20261007-002`, `ALT-COVERAGE-REPAIR-20261011-005`
+- Resolved since prior ledger metadata: `ALT-COVERAGE-REPAIR-20261015-007` via `TX-ASC-20261015-001` / `GAP-ASC-20261015-001`; `ALT-COVERAGE-REPAIR-20261016-008` via `TX-ASC-20261016-001` / `GAP-ASC-20261016-001`.
 
 ## Prior durable boundary
 - `ALT-CP-20261012-015` — MERGED under `ALT-SYNC-20261012-013`.
@@ -100,10 +100,10 @@
 **Starting durable story point:** Floor-32 Art cuddle endpoint from CP016.  
 **Ending story point:** balcony at Umbra's home late in Phill/Umbra's second date; Phill has asked why Umbra founded the Court and said he wants to know everything she wants to share. Umbra has not yet supplied her detailed personal founding history.
 
-### Source / continuity coverage
-- The CP016→CP017 active-chat span is **not source-complete**. Two literal live-spool gaps remain because earlier conversation context was compacted: the Part-4 pre-tail gap and the Part-4→Part-5 gap.
-- Exact available live text is preserved in Parts 4, 5 and the new Part 6 spool. Runtime continuity summary was used only to identify conservative durable facts for checkpointing and **not** to reconstruct missing literal dialogue.
-- `ALT-COVERAGE-REPAIR-20261016-008` tracks the missing literal spans. This checkpoint must not be called source-complete until exact source/export is supplied and boundary-verified.
+### Source / continuity coverage — updated
+- Exact normalized package **`TX-ASC-20261016-001`** now supplies the complete CP016→CP017 source span as 14 context-coherent shards covering cleaned messages 0000–0934.
+- Historical live-spool GAP receipts remain provenance only. `ALT-COVERAGE-REPAIR-20261016-008` is resolved by `TX-ASC-20261016-001` / `GAP-ASC-20261016-001`.
+- CP017 remains PENDING because its long-term authority-file merge is still outstanding.
 
 ### Nascent Personal Authority
 - Phill discovered direct, unstructured Authority expression distinct from ordinary mana/intent/affinity/skill/connection/conceptual-understanding channels.
@@ -198,12 +198,10 @@
 ---
 
 ## ALT-COVERAGE-REPAIR-20261016-008 — CP016→CP017 compacted live-chat spans
-**Status:** `PENDING`  
-**Scope:** literal transcript/source coverage only; do not invent missing dialogue.  
-**Gap A:** after the CP016 maintenance tail in `12_LIVE_RAW_TRANSCRIPT_PART4.md` and before that spool's first exact retained current-chat message (`I'm curious if the 3 of you with authority can repeat that`).  
-**Gap B:** after the last exact message archived in Part 4 and before Part 5's first retained exact message (`I'm not sure... I don't want to force your hand, but I need you to understand this...`).  
-**Additional checkpoint-tail guard:** Part 6 begins with a GAP from the prior `/transcript` boundary through the first exact message still directly available in the current runtime (`Yeah.`), then preserves the exact visible tail through `[[sync]]`.  
-**Repair condition:** if an exact chat export/source covering these spans is supplied, import in source order, verify overlap/boundaries, deduplicate only source-proven overlap, and reassess CP017 for source-complete merge.
+**Status:** `RESOLVED`  
+**Resolved by:** exact normalized package `TX-ASC-20261016-001`; structured audit record `GAP-ASC-20261016-001`.  
+**Coverage:** supplied de-duplicated source covers cleaned messages 0000–0934 across the CP016→CP017 session, including intervals unavailable to the runtime when Parts 4–6 were captured.  
+**Audit note:** historical spool GAP receipts remain valid evidence of the earlier runtime condition but are superseded for present exact-source retrieval.
 
 ---
 
@@ -228,12 +226,11 @@
 - `ALT-COVERAGE-REPAIR-20261015-007` was recognized as source-resolved by `TX-ASC-20261015-001` / `GAP-ASC-20261015-001`.
 
 ### Why this sync is not marked COMPLETE
-- CP017's source-chat span is not source-complete: the Part-4 pre-tail and Part-4→Part-5 literal intervals remain unavailable in the runtime.
-- The rules require a sync to remain PARTIAL when the covered source span cannot be checked for omitted durable changes.
+- At the time of this sync, CP017 source was incomplete. That historical reason is now repaired by `TX-ASC-20261016-001`, but this sync attempt remains historical PARTIAL because it did not perform/verify the required long-term authority merges.
 - CP016's source condition is now repaired, but this operation did not safely complete and verify all large long-term authority-file rewrites required to mark CP016 MERGED. No file is falsely stamped current merely because the source repair exists.
 
 ### Still pending
 - `ALT-CP-20261015-016` — source repaired, authority-file merge still outstanding.
-- `ALT-CP-20261016-017` — source coverage incomplete and authority-file merge outstanding.
-- `ALT-COVERAGE-REPAIR-20261016-008` plus historical repairs `001`, `002`, `005` remain PENDING.
+- `ALT-CP-20261016-017` — source coverage repaired; authority-file merge still outstanding.
+- Historical repairs `001`, `002`, `005` remain PENDING; `ALT-COVERAGE-REPAIR-20261016-008` is RESOLVED.
 - When a later sync has exact CP017 source coverage (or an explicitly accepted conservative merge policy) and a safe write path for all affected authority files, merge only verified facts, update higher-authority files before mirrors, reread every target, then mark the corresponding checkpoint(s) MERGED.

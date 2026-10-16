@@ -1,7 +1,7 @@
 # Transcript Callback Index — ASCENDANT Chunk 022
 
 **Source package:** `TX-ASC-20261015-001`
-**Coverage:** shards 003–005, source-cleaned messages 0174–0707.
+**Coverage:** shards 003–005, source-cleaned messages 0175–0708.
 **Status:** retrieval reference; not canon authority.
 
 ## Minaga's Labyrinth I — guide and mouse

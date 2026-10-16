@@ -1,7 +1,7 @@
 # Transcript Callback Index — ASCENDANT Chunk 024
 
 **Source package:** `TX-ASC-20261015-001`
-**Coverage:** shards 011–013, source-cleaned messages 1553–1849.
+**Coverage:** shards 011–013, source-cleaned messages 1554–1850.
 **Status:** retrieval reference; not canon authority. This is the exact-source counterpart to the conservative CP016 live-ledger receipt.
 
 ## Mouse prey / races

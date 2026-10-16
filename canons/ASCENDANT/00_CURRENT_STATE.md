@@ -8,7 +8,7 @@
 - Last fully merged safe-canon sync ID: **ALT-SYNC-20261012-013**.
 - Latest sync attempt: **ALT-SYNC-20261016-015** (`PARTIAL — CHECKPOINT DURABLE / SOURCE COVERAGE INCOMPLETE / LONG-TERM AUTHORITY MERGE NOT CERTIFIED`).
 - Pending ASCENDANT checkpoints: **2** (`ALT-CP-20261015-016`, `ALT-CP-20261016-017`).
-- Pending coverage-repair items: **4** (`ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVERAGE-REPAIR-20261007-002`, `ALT-COVERAGE-REPAIR-20261011-005`, `ALT-COVERAGE-REPAIR-20261016-008`).
+- Pending coverage-repair items: **3** (`ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVERAGE-REPAIR-20261007-002`, `ALT-COVERAGE-REPAIR-20261011-005`).
 - `ALT-COVERAGE-REPAIR-20261015-007` is now source-resolved by `TX-ASC-20261015-001`; that repair does **not** by itself mark CP016 merged into long-term authority files.
 
 ## Exact Current Scene
@@ -108,8 +108,8 @@
 
 ## Source / Continuity Safeguards
 - `TX-ASC-20261015-001` repairs the former CP015→CP016 / Floor-27→31 source gap. Historical receipts remain audit evidence but no longer establish that span as unavailable.
-- The CP016→CP017 live span still contains **two literal transcript gaps** caused by runtime compaction: the Part-4 pre-tail gap and the Part-4→Part-5 gap. A continuity summary exists but is not literal transcript evidence.
-- `ALT-COVERAGE-REPAIR-20261016-008` tracks those missing literal spans. Do not reconstruct exact dialogue from summary.
+- Exact package **`TX-ASC-20261016-001`** now covers CP016→CP017 (cleaned messages 0000–0934) and repairs the former compacted literal intervals.
+- `ALT-COVERAGE-REPAIR-20261016-008` is source-resolved by `TX-ASC-20261016-001` / `GAP-ASC-20261016-001`; historical GAP receipts remain audit evidence.
 - The active transcript spool is `12_LIVE_RAW_TRANSCRIPT_PART6.md` after this checkpoint rotation.
 
 ## Exact Resume Point

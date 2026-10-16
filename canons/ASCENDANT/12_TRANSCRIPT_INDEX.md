@@ -24,7 +24,8 @@ High-value common-ancestry package:
 | 004 | `TX-ASC-20261011-001` | 2026-10-11 | Villy Meets Minaga | 1,180 retained message blocks |
 | 005 | `TX-ASC-20261012-001` | 2026-10-12 | Comedic Dialogue Scene | 1,430 retained message blocks |
 | 006 | `TX-ASC-20261012-002` | 2026-10-12 | Comedic Dialogue Scene continuation | 232 retained entries; eight ordered parts |
-| 007 | `TX-ASC-20261015-001` | 2026-10-15 | Nevermore Floors 27–32 / Scout continuity session | 1,850 retained messages; 13 source-preserved shards; repairs Floor 27–31 gap and continues through Floor-32 frictionless-spar / elf-ball sync |
+| 007 | `TX-ASC-20261015-001` | 2026-10-15 | Nevermore Floors 27–32 / Scout continuity session | 1,850 retained messages; 13 preserved editorial sources → 22 retrieval shards; repairs Floor 27–31 gap and continues through Floor-32 frictionless-spar / elf-ball sync |
+| 008 | `TX-ASC-20261016-001` | 2026-10-16 | Cuddles, Authority, and Umbra second date | 935 retained messages; 14 context-coherent retrieval shards; exact CP016→CP017 source |
 
 Resolve each package through `transcripts/packages.yaml`, then read that package's `manifest.yaml`. The package manifest is the source-of-truth for normalized payload filenames, original/source paths, ordering, byte sizes and integrity metadata.
 
@@ -50,12 +51,13 @@ Append only to the registry-designated active spool. Imported `TX-*` packages ar
 | `GAP-ASC-20261007-002` | unresolved | `ALT-COVERAGE-REPAIR-20261007-002`: CP008→CP009 compacted literal span |
 | `GAP-ASC-20261007-003` | unresolved | incomplete early legacy-ALT CP001/CP002 and unrecovered CP004/CP005 literal coverage |
 | `GAP-ASC-20261015-001` | **resolved by `TX-ASC-20261015-001`** | formerly missing CP015→CP016 / Floor 27–31 literal text; exact normalized source now available |
+| `GAP-ASC-20261016-001` | **resolved by `TX-ASC-20261016-001`** | formerly missing CP016→CP017 compacted live-chat intervals; exact source now available |
 
 Gap records live under `transcripts/gaps/`. A gap record is provenance only and never substitute story text. Resolved records remain in place as audit history.
 
 Former CP009→CP010 and CP010→CP011 GAP markers are repaired by `TX-ASC-20261010-001`; do not continue describing those spans as unknown. The former CP015→CP016 / Floor 27–31 gap is repaired by `TX-ASC-20261015-001`; historical receipts describing it as unavailable are superseded for source retrieval.
 
-The current CP016→CP017 live-spool compacted intervals are tracked by `ALT-COVERAGE-REPAIR-20261016-008` in `11_LIVE_SESSION_LEDGER.md`. They are not yet normalized into a structured `GAP-*` package record; Parts 4–6 carry explicit provenance receipts and must not be reconstructed from summary.
+The former CP016→CP017 compacted intervals tracked by `ALT-COVERAGE-REPAIR-20261016-008` are repaired by `TX-ASC-20261016-001` / `GAP-ASC-20261016-001`. Historical Parts 4–6 GAP receipts remain provenance evidence, but exact retrieval now routes through package 008.
 
 ## Compatibility layer
 
