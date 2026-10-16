@@ -24,8 +24,8 @@ High-value common-ancestry package:
 | 004 | `TX-ASC-20261011-001` | 2026-10-11 | Villy Meets Minaga | 1,180 retained message blocks |
 | 005 | `TX-ASC-20261012-001` | 2026-10-12 | Comedic Dialogue Scene | 1,430 retained message blocks |
 | 006 | `TX-ASC-20261012-002` | 2026-10-12 | Comedic Dialogue Scene continuation | 232 retained entries; eight ordered parts |
-| 007 | `TX-ASC-20261015-001` | 2026-10-15 | Nevermore Floors 27–32 / Scout continuity session | 1,850 retained messages; 13 source-preserved shards; repairs Floor 27–31 gap and continues through Floor-32 frictionless-spar / elf-ball sync |
-| 008 | `TX-ASC-20261016-001` | 2026-10-16 | Cuddles, Authority, and Umbra second date | 935 retained messages; 14 context-coherent source shards; exact CP016→CP017 source |
+| 007 | `TX-ASC-20261015-001` | 2026-10-15 | Nevermore Floors 27–32 / Scout continuity session | 1,850 retained messages; 13 preserved editorial sources → 22 retrieval shards; repairs Floor 27–31 gap and continues through Floor-32 frictionless-spar / elf-ball sync |
+| 008 | `TX-ASC-20261016-001` | 2026-10-16 | Cuddles, Authority, and Umbra second date | 935 retained messages; 14 context-coherent retrieval shards; exact CP016→CP017 source |
 
 Resolve each package through `transcripts/packages.yaml`, then read that package's `manifest.yaml`. The package manifest is the source-of-truth for normalized payload filenames, original/source paths, ordering, byte sizes and integrity metadata.
 
