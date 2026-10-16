@@ -645,3 +645,19 @@ tial sync merges only the durable facts safely recorded in ALT-CP-20261004-003. 
 ### Phill & Eve/Nevermore
 - During the mouse excursion, the established romantic/mate relationship received an affectionate reaffirmation through the consensual weave. Phill sent intense love and `yours`; Eve answered that she is **choosing** Phill, reciprocated `yours`, and rejected treating the relationship as something with an assumed expiration date.
 - This is reaffirmation of the existing relationship, **not** a new exclusivity promise, ownership claim or change to weave consent/agency boundaries.
+
+
+---
+
+## ASCENDANT Relationship Currentization — ALT-SYNC-20261017-016
+
+### Phill / Umbra
+- **Status:** explicit boyfriend/girlfriend and reciprocal partners.
+- **Love:** mutual. They exchanged “I love you” privately through Vex-chat during the second-date Court patrol and later repeated it aloud in private at Umbra's residence.
+- **Private nickname:** “Umby” is accepted for Phill and remains very private.
+- Their relationship is not secret or a side arrangement. Umbra wants an official meeting with Phill's existing partners about communication, boundaries, respect, comfort and avoiding neglect.
+- Umbra may use possessive language such as “mine” because Phill likes it; both distinguish that language from ownership or authority.
+- Relationship status does not itself grant permission, knowledge, professional access or authority.
+- Phill may share his own experience of the relationship, but Umbra's private information is not automatically shareable.
+- Court information does not become partner or company knowledge merely through romance; personal and professional channels remain distinct.
+- Both enjoy ordinary quiet time, reading, gardens and good paperwork. Umbra remains independently minded and capable of disagreement.
