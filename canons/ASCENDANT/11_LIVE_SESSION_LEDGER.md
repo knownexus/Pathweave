@@ -280,3 +280,20 @@
 - `04_Timeline.md` — second-date Court/Veil sequence and spoken-love milestone.
 - `05_Open_Threads_and_Unfinished_Business.md` / `06_Resolved_Threads.md` — Court-origin question resolved; second-date-status question resolved; training/partner meeting/Veil administration remain appropriately open.
 - `character_sheets/current/Umbra_Character_Sheet.md` after higher-authority updates.
+
+
+---
+
+## ALT-SYNC-20261017-016 — synchronization attempt
+**Checkpoint range:** `ALT-CP-20261015-016` + `ALT-CP-20261016-017` + `ALT-CP-20261017-018`  
+**Status:** `PARTIAL — AUTHORITY TARGETS UPDATED AND VERIFIED; LEDGER FINALIZATION WRITE BLOCKED`
+
+### Verified work
+- CP018 was checkpointed into `00_CURRENT_STATE.md` and this ledger before the authority merge.
+- `01_Character_Bible.md`, `02_Phill_Stat_Sheet.md`, `03_Relationship_Map.md`, `04_Timeline.md`, `05_Open_Threads_and_Unfinished_Business.md`, and `06_Resolved_Threads.md` were updated and reread.
+- Affected Umbra and Art character mirrors were updated after higher-authority targets and reread.
+- Explicit stat values were preserved rather than recalculated.
+- The active transcript's missing literal interval remains an explicit GAP and was not reconstructed.
+
+### Finalization condition
+The attempted ledger metadata/status transition was rejected by the GitHub write guard. Therefore CP016, CP017 and CP018 are **not claimed MERGED by this operation** despite the verified authority-file updates. A later maintenance pass must reconcile the live ledger against the verified authority files and only then mark checkpoint statuses MERGED.
