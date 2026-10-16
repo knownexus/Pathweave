@@ -4,127 +4,113 @@
 
 ## Save Metadata
 - Branch ID: **ASCENDANT** (legacy pre-rename ID: `ALT`).
-- Last checkpoint ID: **ALT-CP-20261015-016**.
+- Last checkpoint ID: **ALT-CP-20261016-017**.
 - Last fully merged safe-canon sync ID: **ALT-SYNC-20261012-013**.
-- Pending ASCENDANT checkpoints: **1** (`ALT-CP-20261015-016`).
-- Pending coverage-repair items: **4** (`ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVERAGE-REPAIR-20261007-002`, `ALT-COVERAGE-REPAIR-20261011-005`, `ALT-COVERAGE-REPAIR-20261015-007`).
-- `ALT-COVERAGE-REPAIR-20261012-006` remains resolved under ALT-SYNC-20261012-013.
-- CP016 is a conservative checkpoint across a live-session continuity/source gap: the durable repository previously ended at Floor 26, while the current conversation is on Floor 32. Exact intervening Floor 27–31 events are **not reconstructed from absence** and remain source-coverage work until an exact export/source is available.
+- Latest sync attempt: **ALT-SYNC-20261016-015** (`PARTIAL — CHECKPOINT DURABLE / SOURCE COVERAGE INCOMPLETE / LONG-TERM AUTHORITY MERGE NOT CERTIFIED`).
+- Pending ASCENDANT checkpoints: **2** (`ALT-CP-20261015-016`, `ALT-CP-20261016-017`).
+- Pending coverage-repair items: **4** (`ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVERAGE-REPAIR-20261007-002`, `ALT-COVERAGE-REPAIR-20261011-005`, `ALT-COVERAGE-REPAIR-20261016-008`).
+- `ALT-COVERAGE-REPAIR-20261015-007` is now source-resolved by `TX-ASC-20261015-001`; that repair does **not** by itself mark CP016 merged into long-term authority files.
 
 ## Exact Current Scene
-- Current location: **Nevermore, Floor 32**, at an open straight **10 km race/spar course** that Eve/Nevermore can reset for repeated contests.
-- Foreground present in the active scene: **Phill, Art, Mira, Goddess Artemis, Jake, Villy, Eve/Nevermore, and an independent tiny mouse ranger/adventurer called Scout (Level 10)**. Liora/Tavian's party remains part of the surrounding Nevermore group context established by the active conversation, though not every member is foregrounded in every beat.
-- **Do not conflate the current independent Scout with Phill's earlier Floor-26 Shroud persona.** Phill previously presented himself to Liora as `Field mouse — Level 6` under the alias/role “Scout”; the Floor-32 **Level-10 mouse ranger Scout is a separate person** who has raced both Jake and Phill.
-- Phill is currently in his ordinary adult/human-scale presentation, not the Floor-26 mouse disguise.
-- Exact present physical endpoint: Phill is seated in a recurring conjured chair, gently cradling **Art** close while she remains voluntarily curled in his arms. Friction has been restored after their spar. Art's prior dizziness has been relieved; she explicitly stated she was dizzy but okay, not upset, and had fun, and Phill stopped immediately when she asked him to stop spinning.
-- Art chose **“good little elf”** over “pretty little elf” when Phill explicitly offered the choice, because “good little elf” has established private relationship history. She also accepted playful “elf ball,” “princess,” and similar cuddle-language in the present scene. These are contextual affectionate callbacks, **not ownership, diminished agency, blanket consent, or a new relationship category**.
-- Exact story endpoint: Phill is holding Art in the conjured chair after praising her “tactical position”; Art has answered that the “military has achieved optimal cuddle doctrine.” No later in-story event has occurred.
+- Current location: **the balcony at Umbra's home**, late in Phill and Umbra's second date.
+- Foreground present: **Phill and Umbra only**.
+- They are physically close/affectionate and have spent much of the late date cuddling and kissing. No blanket consent is implied by the relationship or prior intimacy; consent remains act- and context-specific.
+- Exact story endpoint before the OOC `[[sync]]`: Phill asked why Umbra founded the Court of Shadows and then said he wants to know everything she wants to share. Umbra said she will answer what she genuinely knows/wants to share, refuse where appropriate, and will not fabricate a personal origin merely to satisfy his curiosity. **Umbra's detailed personal founding history has not yet been established in canon.**
+- `[[sync]]` is OOC and does not advance the scene.
 
-## Floor-32 race / spar sequence — current checkpoint facts
-- **Raw physical Scout/Jake sprint:** with no skills or special assistance, independent Scout beat Jake by exactly **8 cm**. Scout thereafter jokingly classified Jake as `PREY`.
-- **Raw physical Phill/Scout sprint:** Phill clearly beat Scout; Scout did not classify Phill as prey.
-- **Phill/Jake skills race:** after an initial literal finish-line displacement exposed a rule problem, the rematch explicitly banned instantaneous displacement and interference while allowing other skills. Phill won by actually traversing the course faster, using safe non-instantaneous optimization/connection manipulation rather than teleporting to the finish.
-- **Mira/Art racing:** they repeatedly rematched each other; the winner of their first private rematch was not established and must not be invented.
-- **Phill vs. Mira + Art interference race:** under the agreed safety limits and no direct boosting-skill condition, Mira and Art coordinated to contain/herd Phill. Final order was **Mira first, Phill second, Art third**; the women won. Art at one point jumped onto Phill's back and immediately realized she was helping him, producing the recurring `oh` joke.
-- **Asymmetric pursuit race:** runners were **Phill + Jake**; pursuers were **Mira + Art + Artemis**. Both runners had to cross for a runner victory. A runner made fully stationary could not restart while any pursuer remained within 10 m. Existing no-kill/no-permanent-injury/stop-on-real-harm limits remained in force. Phill and Jake both crossed first; **runners won**.
-- During that pursuit race Phill legitimately used his meaningful connection with Jake as a traversal/reference path to pull Jake through to his side while Jake remained moving. This is a demonstrated relational traversal/rescue application; it does **not** create passive telepathy, location knowledge, consent, or unrestricted forced movement of others.
-- Phill used `[Night Without Horizon]` as mobile concealment. Jake continued functioning inside it through his already-established Sphere of Perception; Phill was unaffected by his own skill. Phill also repeatedly dropped/re-raised the darkness as a timing/disruption tactic.
-- Phill used `[Workshop of the Unbound Maker]` to manifest course obstacles including a full-width workdesk, shin-height benches, and a wall with a usable door. In combination with connection/perception manipulation, some obstacles could be physically present while pursuers visually saw them without cleanly registering them in time. This checkpoint records the demonstrated uses only and does **not** infer unrestricted workshop manifestation or cognition control.
-- Additional pursuit tactics included localized friction removal, altered floor force-response, false-jump expectation traps, and a patch where applied force returned pursuers backward. These are recorded as observed live applications without inferring new named skills or broader unrestricted physics authority.
+## Phill ↔ Umbra — Current Relationship
+- Phill and Umbra are now explicit **romantic partners / boyfriend-girlfriend**. During this second date Phill asked whether Umbra wanted to consider herself his girlfriend; Umbra explicitly answered yes and said she wanted Phill as her boyfriend. Phill confirmed the offer and said he was happy to call her his girlfriend. They also use **partner** reciprocally.
+- This relationship is Umbra's own relationship with Phill, not a secret/side arrangement and not an exception negotiated around Mira, Art, Artemis or Eve. Umbra wants to meet Phill's other partners officially in the next partner meeting.
+- Their discussed partner-meeting purpose is boundaries, communication, consent, respect, comfort, jealousy and avoiding neglect; nobody is required to pretend comfort they do not feel.
+- Umbra may express possessive feelings/language toward Phill (including consensually welcomed `mine` language). Both explicitly distinguish romantic possessiveness from ownership or authority. Relationship status never supplies missing permissions.
+- “Umby” remains accepted for Phill privately.
 
-## Phill ↔ Art frictionless spar / recovery
-- Phill and Art agreed to a consensual **unarmed spar with no external friction**. Art explicitly banned summoned furniture for the spar. Phill removed external friction from both participants/arena and used multiple cognitive threads to track orientation, balance, center of mass, weight distribution and frictionless reactions.
-- Both adapted to momentum-dominated movement. Phill used low sweeps, controlled jumps, grabs, rotations and releases; Art adapted by using walls for normal-force redirects/ricochets and by changing approach geometry rather than relying on straight-line traction.
-- Near the end Phill approached Art very slowly while intending to convert whatever force she committed into an extreme spin. Art eventually chose to accept the “stupid spinning contest.” Phill first gave her a gentle bump and kiss, then spun her; Art laughed and continued until she became very dizzy, explicitly **conceded the spinning contest and asked him to stop**.
-- Phill **stopped immediately**, lowering their center of gravity and bringing them to a controlled stop. Art explicitly reassured him: she was dizzy, not upset, had fun, and he had stopped when she asked. Phill restored friction and held/carry-cuddled her while she recovered.
-- Phill then targeted only the specific downstream conceptual relationship **residual inner-ear spinning/disturbance → feeling dizzy** and suppressed that consequence. He did not target Art's inner ear itself, balance, proprioception, or unrelated sensory functions. Art tested herself and reported that the dizziness stopped while ordinary orientation/balance remained. This is a narrow demonstrated consequence-suppression application of established connection mechanics, not general medical omnipotence.
+## Second Date — Durable Personal Facts
+- The second date intentionally emphasized ordinary/private compatibility rather than business or combat: restaurant, gardens, Umbra's home, reading, conversation and affection.
+- Umbra values quiet nights, reading, gardens, her reading nook/balcony, private affection and sharp humor; this does not replace her composed, analytical, competitive assassin identity.
+- Phill wants to return simply to read quietly with her. Umbra's private journal remains private unless she chooses otherwise; Phill said he would not read it without her.
+- Phill described three thick journals of unfinished/abandoned projects kept for possible later return. Do not invent project contents absent source.
+- Phill and Umbra discussed sexuality directly. Umbra is attracted to Phill and interested in exploring physical intimacy, but explicitly did **not** grant automatic next steps or blanket sexual consent. Desire/no must both remain safe and current consent controls.
 
-## Phill — Current Mechanical State
-- Race/Class/Profession/native attributes remain controlled by File 02. No exact new progression values were established in the unsynced Floor-27→32 continuation; **do not infer level gains** merely from floor advancement. Last explicit current values remain Human(C) 346 / Class 349 / Profession 343 unless File 02 is later changed by verified source.
-- Confirmed Transcendences remain **9**. Stable demonstrated cognition remains **1,024 concurrent threads**.
-- `[Cuddlebound]` remains active as previously recorded.
-- **All seven stored hunting-set effect frameworks remain ON unless a later explicit source shows they were disabled.** The physical set pieces remain stored/unworn; the persistent raw **+60,217** equipment-stat allocation remains a separate established layer.
-- The Aizen-style feedback-loop / cognition-trap remains a manually constructed bounded technique, **not** a formal System skill and not unrestricted mind control.
-- Ownership of Umbra's knives remains Phill's by wager; their exact current physical location remains unresolved unless later source establishes it.
-- Phill is not established as injured at the current endpoint.
-- The earlier `Field mouse — Level 6` Shroud presentation and mouse equipment remain historical Floor-26 facts; Phill is not currently presented as that mouse. The independent Level-10 Scout on Floor 32 is separate.
-- Palimpsest Arcana remains bounded by its existing canon; nothing in CP016 grants copied affinity authority, Records, Bloodlines, Truesoul properties, System permissions, or a general affinity-copy power.
+## Assassination Training Agreement
+- Phill asked Umbra to teach him **actual assassination as a discipline**, not merely anti-assassin survival/counterplay. Umbra agreed.
+- Training begins with a one-on-one assessment; later Court-trainee work may be useful. Umbra will not assume hunter competence equals assassin competence.
+- Umbra intends to conceal Phill's identity/status from ordinary trainees where practical so he is treated as a trainee rather than the Mistress's partner. This does not justify placing weaker students in secretly lethal danger.
+- Training may include losing, public correction, being outperformed and being hit within safe training boundaries; no ego-protection promise exists.
+- A possible late-course deception/infiltration examination should not manufacture certainty: trainees may need to identify significant deception with evidence, and the answer could be one infiltrator, none, several, or planted suspicion.
+- A possible future `survive your own assassination` exercise was discussed as a controlled training/exam concept. Phill's joking idea of anonymously commissioning a real hit on himself was explicitly rejected by Umbra because it would remove safeguards and risk Court personnel/resources.
 
-## Vex Inc — Current Organization
-- **Vex Inc** remains a System-recognized commercial organization founded by Phill. **Vex Publishing** and **Vex-Chat** remain active internal divisions.
-- Tiny Vex parent-level IP transfer/registration remains incomplete. Mira personally owns Prototype Vex Plush Number One.
-- **Finance & Audit Director remains vacant.** This board vacancy is distinct from operational Finance.
+## Court / Relationship Confidentiality & Conflict Rules
+- **Personal is personal:** information told to Umbra personally does not automatically become Court knowledge; information told to Phill personally does not automatically become company/partner/friend knowledge.
+- Phill may discuss **his own experience of the relationship** with partners, but Umbra's reasonably private information is not blanket-shareable without permission. Professional Court information is stricter and does not pass to Phill's partners by relationship.
+- Cross-category information should be explicitly marked where needed (for example `Court-confidential`). Curiosity is permitted; refusal/classification is a valid answer.
+- Neither uses intimacy, affection or a partner-channel to bypass a professional refusal. Accidental knowledge is not permission to exploit it.
+- For inferred conflicts, Phill may explicitly state his inference and the existence of the conflict. Umbra need not confirm/deny the target or confidential facts; discussion of the contract stops. Neither interrogates the other's reaction for confirmation.
+- Each may protect legitimate independent interests using information/capabilities they would otherwise possess, but neither may exploit accidentally disclosed operational details, timing, personnel or vulnerabilities.
+- Direct conflicts should be disclosed as conflicts and recused where possible. If recusal is insufficient, they discuss what disclosure is possible before acting. No weaponised pillow talk; no intentional blindness.
+- After an operation, where disclosure is no longer harmful, they may clear the air. Professional opposition does not automatically become romantic punishment.
 
-### Board
-- Phill — Founder Director.
-- Villy — Governance & Legal Director.
-- Jake — Operations & Risk Director.
-- Minaga — Independent Director.
-- Finance & Audit Director — vacant.
+## Protected Inner-Circle / Court Contract Protocol
+- Contracts against Phill's small, explicitly protected inner circle are exceptional personal conflicts, not ordinary business. The list is not to be opportunistically expanded after a contract appears.
+- Umbra's inclination is to refuse such contracts where possible. If extraordinary circumstances leave the Court little real choice, she agreed to warn Phill that **a contract exists against someone in his protected circle and she could not prevent the Court from taking it**, without disclosing client, assassin, method, timing, location or operational detail.
+- After such a warning, neither asks the other for intended operations.
+- Phill asked Umbra **never to give him the commissioning client's identity while he is grieving/asking from that state**, because he believes he would kill them. Umbra agreed to hold that boundary; long afterward, when grief is no longer driving the request, the boundary could be revisited by discussion rather than assumed permanent.
+- Phill disclosed that if the Court killed someone he loved with no warning/prevention, he could become a total enemy of the Court as an organization. He later clarified his desired target would be the **organization**, not uninvolved members. Umbra rejected indiscriminate killing and would evacuate/protect uninvolved people and oppose Phill if necessary while also defending the Court as an institution.
+- Both prefer never to reach this contingency. Neither treats grief as automatic moral permission or as requiring emotionally tidy behavior.
 
-### Senior roles
-- Villy — Strategy & Development Executive + Governance & Legal Director.
-- Jake — Operations & Risk Director.
-- Aeon — Legal & Governance Executive + Head of Editing, Vex Publishing.
-- Eve/Nevermore — Commercial & Partnerships Executive.
-- Artemis — Security & Risk Executive.
-- Art — People Executive / Head of People.
-- Mira — Marketing & Communications Executive.
-- **Morenaga — Finance Executive.** No board authority is implied by that executive role.
-- **Arnold — Head of Research & Development.**
-- Phill — Founder Director; no longer the sole operational Finance holder after Morenaga's appointment.
+## Court Capability / Phill Assassination Discussion
+- Without naming personnel, Umbra stated that the Court has at least one **C-grade** assassin she believes *could* create circumstances in which Phill dies, but no C-grade assassin she would confidently send expecting reliable success/return after the first meaningful attack fails.
+- This is a capability judgment, not a named-person disclosure and not a guarantee that Phill is unkillable.
+- Phill stated that his second serious fight against Umbra was far from all-out and that he withheld lethal/core tools because his full toolkit frightens him. Umbra believes the warning but does not treat it as authority over her choices.
 
-### New finance / R&D facts
-- Phill funded Vex Inc with a **25,000,000-Credit founder loan**: 0% interest, no fixed repayment date, repayment only when safe for the company, no equity/votes/authority created by the loan. Authorizations/budgets are not treated as spent cash.
-- Morenaga Finance Executive: **500,000 Credits/year**; **0.50% parent equity over 5 years**, quarterly at **0.025% per completed quarter**, no cliff/performance condition; ordinary departure stops future vesting while vested ownership survives; misconduct consequences require the agreed process/express repurchase mechanism. Registry transfer is not shown.
-- Arnold Head of R&D: **500,000 Credits/year**; **0.50% parent equity** under the accepted arrangement; **8,000,000 Credits authorized** for R&D allocation: 2m discretionary research, 2m staffing/infrastructure, 4m Project One reserve. Authorization is not proof of expenditure. Registry transfer is not shown.
-- Arnold may hire within legitimate R&D remit/budget. No Vex R&D facility has been built in the live canon; Arnold was reviewing Phill's notes in his existing Fort workshop.
-- **Project One** is a schematic/research project for a space-capable vessel using movement concepts analogous to connection manipulation plus long-range transport. It has **not** been built, flight-tested, or funded as a completed construction project.
+## Simulated-Jake Trauma Disclosure
+- Phill explained the prior event behind his statement that grief once caused a skill to evolve so he could not repeat a dangerous self-modification.
+- The opponent was a **System simulation of Jake** following a hypothetical assassin path: Jake placed through Umbra's tutorial / favoured-assassin route and presented at peak C-grade for a fight to the death.
+- Real Jake had told Phill that, based on his experience with Phill and what that simulated Jake had been like at E-grade, he suspected Phill would lose. Jake watched the fight.
+- Phill used abilities to **suppress/seal his conscience and empathy**, not erase them. He remained internally aware and screaming at what he was doing.
+- In seconds Phill tore the simulated Jake's Bloodline from him, removed his vision/senses, turned his own shadows against him, and killed him by impalement through the chin/head.
+- Phill still remembers the fear on simulated Jake's face and experiences the memory as watching his best friend die. When he restored empathy/conscience he screamed until he lost consciousness.
+- On waking, the skill he had used had **evolved so he could never seal/suppress his empathy or conscience that way again**. The exact skill name is not established in this checkpoint and must not be invented.
+- Phill and Jake have discussed the fight more than once. Phill says the main part for Jake was watching something he believed immutable — his Bloodline — torn away instantly.
 
-## Governance / Forms
-- Operational Founder override remains legible and accountability-transferring: original authorized decision, override fact, replacement decision and reason are documented; the original role-holder is informed and does not inherit Phill's authorship/agreement/blame.
-- Existing V-series core forms remain as previously clarified (`V-001`, `V-003`–`V-007`, `V-010`, `V-011`, `V-011b`, `V-012`).
-- People forms remain as previously clarified (`P-007`, `P-007b`, `P-010`).
-- **P-132** and **P-132b — Declaration of Intent to Pursue** remain drafts, not silently adopted policy.
+## Phill — Nascent Personal Authority
+- Phill discovered direct, unstructured **Authority** expression separate from ordinary mana/intent/affinity/skill/connection/conceptual-understanding channels.
+- Demonstrated low-stakes uses included manipulating friction/gravity, moving objects, persistent/procedural instructions and optimization of food/equipment-like outcomes. Semantic intent matters more than exact wording; poor understanding, competing Authority, superior Records/Domains and System restrictions can resist or defeat an assertion.
+- Source is Phill's own Record-derived standing expressed through understanding/intent; no external investiture, new affinity, Domain, Title or discrete System skill was established merely by discovery.
+- During an Authority contest with Artemis, Phill learned to defend the smallest invariant an opponent must change to win and to distinguish standing/capacity from entitlement/permission.
+- System recognition advanced this to **Nascent Personal Authority — Principle-Bound** with foundational principle **A Path Is Not Permission.** Core boundaries include: standing/capacity do not alone establish entitlement; connection does not grant ownership; permission is scoped; consent to contest is not consent to defeat; defeat does not erase agency; power is not proof.
+- Phill may contest foreign assertions through concepts including Standing, Relevance, Scope, Premise and Choice. Unsupported assertions may meet greater resistance than raw magnitude suggests; well-founded assertions may be harder to reject.
+- This is **not** universal anti-Authority, immunity to superior Authority, a requirement that impersonal physics obtain consent, a right to reject disliked consequences, universal jurisdiction, or proof that Phill's own assertions are legitimate.
 
-## Court of Shadows / Umbra
-- Existing Court/Vex and Phill/Umbra state from ALT-SYNC-20261012-013 remains unchanged unless a later verified source says otherwise.
-- Phill and Umbra have mutual attraction, completed a first date, and want a second date; they are **not** established partners/girlfriend-boyfriend.
-- Court security consulting remains a prospect only; no executed Vex↔Court contract is established.
-- Umbra's possible future Chosen/Blessing discussion remains conditional and is **not** an offer or acceptance.
+## Crystallised Intent
+- Phill demonstrated a completed technique/project he calls **crystallised intent**, developed over years.
+- It stores a pre-decided intent that can later be applied to a target. A marble carrying `return` shattered on a tossed book and caused the book to freeze/return to hand.
+- The stored intent attempts to resolve but fails where the requested action requires more than the intent can supply. Intent is not freely changed after crystallisation, though another crystallised intent or the user's own intent may layer with it.
+- Phill and Umbra identified arrows/throwing knives as plausible applications.
 
-## Caleb / Jake
-- Caleb's prior accepted apology state remains unchanged.
-- Phill and Jake remain explicitly brother-like/best-friend/chosen-family and **non-romantic**.
-- The Altmar Empire bro-holiday remains unscheduled unless later verified source establishes otherwise.
+## Desolation-Based Containment Devices
+- Phill demonstrated small triangular containment devices to Umbra. A threshold could remove a crossing knife's momentum; four devices arranged as a square prevented Umbra's attempted movement/escape, including a shadow/dark-realm transition she tried.
+- Hidden exact mechanics remain private unless learned in-story; Umbra knows only demonstrated effects and what Phill told her.
+- Umbra consented to a challenge to break/escape the device setup and eventually explicitly conceded after her attempted methods failed. This demonstrates the tested trap against her tried methods, **not universal impossibility**.
+- The spoken passphrase was **`please`**. The challenge consent does not generalize to bodily/sexual agency or unrelated containment.
+- Phill described a larger model intended to snap into a square around detected targets for assassin/interrogation use, with safeguards such as shutdown/apology if the wrong person is caught and physical/passphrase release paths.
 
-## Earth / Haven
-- Miranda still does **not** know Vex is Phill unless later verified source establishes a reveal; the prank/friendship state remains active.
-- Real Arnold and prior Tiny Arnold remain distinct; no memories/identity are transferred between them.
+## Other Durable Second-Date Facts
+- Phill showed Umbra an indestructible-chair design story: Villy once threw/kicked a chair at Phill with enough force to send Phill several dozen kilometres; both Phill and chair were unharmed. Valdemar later failed to damage the design by pure physical force under a wager, and Phill spent the resulting favour on one-to-one martial training from Valdemar.
+- Phill told Umbra his current teachers include Villy for alchemy, Valdemar for martial combat, Aeon for time magic, Wyrmgod for improving movement, and now Umbra for assassination.
+- Phill and Umbra completed a ten-minute affection challenge in which Phill accepted affection without turning it into competition/joke/provocation. Umbra thanked him for sharing it; Phill rejected framing it as a favor/debt.
+- Phill's romantic-hint blindness was discussed using user-established examples involving Art, Mira, Artemis, Eve and Umbra. Do not invent omitted details of those events.
 
-## 2026-10-12 source-derived current additions retained
-- **Palimpsest Arcana:** personal Arcane-affinity formation based on learned/abstracted mana-structure patterns, not copied affinity authority.
-- **Eve/Nevermore weave:** comfortable shared-awareness bandwidth approximately **0.10%** of Nevermore's total concurrent awareness; information bandwidth, not relationship fraction; Eve retains all choices and may stop/adjust.
-- **Sid:** small polymer memo/task construct under Jake's Operations & Risk oversight; public/external models must not receive Phill's connection-travel capability.
-- **Founder compensation:** 250,000 Credits/year personal compensation plus separate 250,000-Credit annual company-purpose discretionary budget; governance formalization remains required.
-- **Academy/commercial work:** Order Academy standards established; educational-snake and consumer-plush concepts remain planned product work, not released products.
+## Existing Mechanical / Organizational State Preserved
+- File 02 remains controlling for Phill's explicit mechanics. Last explicit values remain Human(C) 346 / Class 349 / Profession 343 unless File 02 is later changed by verified source. Confirmed Transcendences remain **9**; stable demonstrated cognition remains **1,024 threads**; `[Cuddlebound]` remains active; all seven stored hunting-set effect frameworks remain ON unless a later explicit source says otherwise.
+- Vex Inc structure, finance/R&D arrangements, Court consulting prospect, existing partner relationships, Nevermore/Eve state, Scout/Liora/Tavian Floor-26 facts, and other previously durable facts remain as recorded in long-term canon and earlier ledger entries unless explicitly changed above.
+- Court security consulting remains unsigned; romance/training/confidentiality do not silently create a Vex↔Court contract.
 
-## 2026-10-12 Floor-26 facts retained
-- Tavian remains the Level-221 Force/Air caster whose `[Vector Cage]` evolved into **`[Vector Dominion] — Rare`** during Scout's teaching sequence.
-- The Floor-26 mana-theory lesson, creature identifications, Trailmouse Mantle, Trailmouse Provision Pouch and reward-chest results remain canonical as previously merged.
-- Phill/Eve's private mutual-love/choice reaffirmation remains an affectionate reaffirmation of their already-established partnership, not a new exclusivity promise.
-
-## Other Open Threads
-- **CP016 source/continuity repair:** the exact intervening Floor 27–31 sequence and complete literal CP015→CP016 transcript are not available in the current runtime. Do not invent missing floor events; preserve `ALT-COVERAGE-REPAIR-20261015-007` until exact source is supplied/imported.
-- Finance & Audit Director remains vacant; succession planning remains incomplete.
-- R&D facility not built; Project One remains research/schematics only; Arnold's 8m is authorization, not expenditure.
-- Court security consulting remains unsigned.
-- Phill/Umbra second date remains wanted but unscheduled; serious relationship status remains undecided.
-- Potential future Umbra Chosen/Blessing discussion remains conditional; no offer/acceptance.
-- Umbra knives remain owned by Phill; exact current physical location unresolved.
-- P-132/P-132b remain drafts.
-- Miranda/Vex identity prank remains active unless later source establishes a reveal.
-- Preserve previously open items unless explicitly resolved: combat-book revisions; Minaga-guide revisions; Morenaga 10%/foreword; time-dilated rest area design; System-entity future choice conversation; Academy/Duskleaf prank; Aeon residence; Jake retreat; unread Jake reports; next alchemy goal; Villy private conversation only if Villy initiates; outstanding Jake slap; Tiny Vex IP transfer; equity registry updates; succession planning; Nevermore negotiations; Altmar trip scheduling.
+## Source / Continuity Safeguards
+- `TX-ASC-20261015-001` repairs the former CP015→CP016 / Floor-27→31 source gap. Historical receipts remain audit evidence but no longer establish that span as unavailable.
+- The CP016→CP017 live span still contains **two literal transcript gaps** caused by runtime compaction: the Part-4 pre-tail gap and the Part-4→Part-5 gap. A continuity summary exists but is not literal transcript evidence.
+- `ALT-COVERAGE-REPAIR-20261016-008` tracks those missing literal spans. Do not reconstruct exact dialogue from summary.
+- The active transcript spool is `12_LIVE_RAW_TRANSCRIPT_PART6.md` after this checkpoint rotation.
 
 ## Exact Resume Point
-Phill is seated in the recurring conjured chair on **Nevermore Floor 32's race/spar course**, holding Art close while she voluntarily remains curled in his arms. Art is recovered from the frictionless-spar dizziness, is not upset, and has chosen to stay cuddled. Mira, Artemis, Jake, Villy, Eve/Nevermore and the independent Level-10 mouse ranger Scout are nearby; Liora/Tavian's party remains part of the surrounding group context. The last in-story beat is Art's joking declaration that their “military has achieved optimal cuddle doctrine.” Resume from that exact point; do not reconstruct missing Floor 27–31 events.
+Phill and Umbra remain together on the balcony at Umbra's home, late in their second date. Phill has asked why she founded the Court and said he wants to know everything she wants to share. Umbra has **not yet supplied the detailed personal founding history**; she has said she will answer honestly where she can, refuse where she chooses, and not fabricate history. Resume from there.

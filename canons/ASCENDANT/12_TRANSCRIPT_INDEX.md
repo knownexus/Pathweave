@@ -36,8 +36,9 @@ The immutable package layer does not replace the active append spool. Live trans
 2. `12_LIVE_RAW_TRANSCRIPT.md` — historical ASCENDANT live-chat segment plus receipts.
 3. `12_LIVE_RAW_TRANSCRIPT_PART2.md` — preserved historical segment with legacy headers/GAP markers.
 4. `12_LIVE_RAW_TRANSCRIPT_PART3.md` — preserved prior active spool.
-5. `12_LIVE_RAW_TRANSCRIPT_PART4.md` — preserved prior active spool; rotated on 2026-10-16 because direct replacement would be unwieldy for lightweight capture.
-6. `12_LIVE_RAW_TRANSCRIPT_PART5.md` — **current active spool**, routed as `TX-ASC-LIVE-001` by `control/branch_registry.yaml`.
+5. `12_LIVE_RAW_TRANSCRIPT_PART4.md` — preserved prior active spool; includes the CP016 historical GAP receipt plus later exact live tail and an explicit compacted-span GAP.
+6. `12_LIVE_RAW_TRANSCRIPT_PART5.md` — preserved prior active spool; rotated on 2026-10-16 during `/transcript` capture and contains another explicit compacted-span GAP plus exact retained tail through that `/transcript` command.
+7. `12_LIVE_RAW_TRANSCRIPT_PART6.md` — **current active spool**, routed as `TX-ASC-LIVE-001` by `control/branch_registry.yaml`; begins with an explicit post-`/transcript` compacted-span GAP and then preserves the exact visible tail through `ALT-CP-20261016-017 / ALT-SYNC-20261016-015` invocation.
 
 Append only to the registry-designated active spool. Imported `TX-*` packages are immutable evidence.
 
@@ -53,6 +54,8 @@ Append only to the registry-designated active spool. Imported `TX-*` packages ar
 Gap records live under `transcripts/gaps/`. A gap record is provenance only and never substitute story text. Resolved records remain in place as audit history.
 
 Former CP009→CP010 and CP010→CP011 GAP markers are repaired by `TX-ASC-20261010-001`; do not continue describing those spans as unknown. The former CP015→CP016 / Floor 27–31 gap is repaired by `TX-ASC-20261015-001`; historical receipts describing it as unavailable are superseded for source retrieval.
+
+The current CP016→CP017 live-spool compacted intervals are tracked by `ALT-COVERAGE-REPAIR-20261016-008` in `11_LIVE_SESSION_LEDGER.md`. They are not yet normalized into a structured `GAP-*` package record; Parts 4–6 carry explicit provenance receipts and must not be reconstructed from summary.
 
 ## Compatibility layer
 
