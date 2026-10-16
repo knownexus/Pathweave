@@ -13,15 +13,8 @@ jobs:
         with: {fetch-depth: 0}
       - name: Build final tree
         run: |
-          python - <<'PY'
-          from pathlib import Path
-          p=Path('.github/scripts/reshard_recent_packages.py')
-          s=p.read_text()
-          s=s.replace("pkg=Path('canons/ASCENDANT/transcripts/sessions')/tid[7:15]/tid", "date=tid[7:15]; d=f'{date[:4]}-{date[4:6]}-{date[6:8]}'; pkg=Path('canons/ASCENDANT/transcripts/sessions')/d/tid")
-          p.write_text(s)
-          PY
-          python .github/scripts/reshard_recent_packages.py
-          git rm .github/workflows/reshard_recent_packages.yml .github/scripts/reshard_recent_packages.py
+          python .github/scripts/reshard_recent_packages_v2.py
+          git rm .github/workflows/reshard_recent_packages.yml .github/scripts/reshard_recent_packages.py .github/scripts/reshard_recent_packages_v2.py
       - name: Validate structural invariants
         run: python .github/scripts/validate_pathweave.py
       - name: Commit
