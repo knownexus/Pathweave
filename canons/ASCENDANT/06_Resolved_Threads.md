@@ -312,3 +312,17 @@
 - Villy external privacy router: built, connected, handed solely to Villy and tested fail-closed; future policy/unknown-attack research remains open.
 - Phill joining the Order: completed via `token`; Dark Green token. Villy separately holds Gold.
 - First mana-potion fundamentals lesson: completed; Phill can formulate/adapt a basic mana potion from understood principles, while broader mastery remains ongoing.
+
+
+---
+
+## ASCENDANT Resolutions — ALT-SYNC-20261017-016
+
+### Phill / Umbra relationship-status uncertainty — RESOLVED
+The earlier “mutual attraction / successful first date / not yet partners” state is historical. During the second date Phill asked Umbra to be his girlfriend; Umbra accepted and wanted Phill as her boyfriend. They use partner reciprocally and later mutually declared love through private Vex-chat and aloud in private. Ongoing boundaries remain active.
+
+### Umbra personal Court-origin question — RESOLVED
+Umbra supplied the personal history behind the Court: ordinary Second-Era dark-elf upbringing, gradual family loss, assassination chosen for discipline and preparation, frustration with fragmented professional knowledge, and the three-independent-assassins failure that crystallized her belief in durable institutional memory, training and organizational obligations. The Court was not founded as a conquest project. The Shadow Realm is her greatest personal creation and distinct from the Court's people-built institution.
+
+### CP016 source uncertainty — RESOLVED
+Exact normalized package `TX-ASC-20261015-001` supplies the previously missing CP015→CP016 span. Historical GAP receipts remain audit evidence only.
