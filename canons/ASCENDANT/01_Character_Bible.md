@@ -1298,3 +1298,10 @@ Umbra knows the simulated-Jake trauma Phill disclosed, the demonstrated crystall
 ### Professional / romantic boundary
 Personal relationship does not transfer Court information, professional permission or operational access. Accidental disclosure is not permission to exploit. Direct conflicts should be disclosed/recused where possible; neither uses intimacy to bypass professional refusal or interrogates reactions for protected contract facts. The protected-inner-circle warning protocol and grief-driven client-identity boundary recorded in the Relationship Map remain controlling.
 
+
+
+### Umbra knowledge additions from the second date
+- Phill told Umbra about a System simulation of Jake on a hypothetical assassin path, presented at peak C-grade for a death-match scenario while real Jake watched. Phill explained that he temporarily suppressed/sealed conscience and empathy while remaining internally aware, defeated the simulation within seconds, then restored those faculties and collapsed from the emotional aftermath. On waking, the relevant skill had evolved so he could not use that same self-suppression route again. The exact skill name is unestablished and must not be invented.
+- Umbra knows Phill experiences the simulated event as seeing his best friend die and remembers the simulated Jake's fear. She also knows Phill and real Jake have discussed the event more than once.
+- Without naming personnel, Umbra told Phill the Court has at least one C-grade professional she believes could create circumstances in which Phill dies, but none she would confidently send expecting reliable success and return after the first meaningful attack fails.
+- Phill told Umbra his second serious fight with her was far from all-out and that he withheld core/lethal tools because his full toolkit frightens him. Umbra treats that warning seriously without treating it as authority over her choices.
