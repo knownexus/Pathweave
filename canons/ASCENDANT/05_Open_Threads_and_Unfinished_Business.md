@@ -549,3 +549,15 @@ This overlay records current post-CP012 status for threads materially changed si
 - **Scout identity cover — OPEN:** Liora/Tavian/the ordinary party still believe Scout is an extraordinary field mouse. Liora specifically believes the forest-home / unfamiliar-with-Nevermore-and-levels cover. No identity reveal is scheduled.
 - **Scout party membership — ACTIVE:** Liora explicitly accepted Scout into the party. No departure point or endpoint for the companionship is established.
 - **Tavian magic learning — ACTIVE RELATIONSHIP, NOT AN OBLIGATION:** Tavian accepted Scout as a teacher/friend and the `always ask why` principle; no fixed curriculum, promised future evolution or mandatory lesson schedule is established.
+
+
+---
+
+## ASCENDANT Open-Thread Currentization — ALT-SYNC-20261017-016
+- **Phill/Umbra relationship-status question — RESOLVED.** They are explicit boyfriend/girlfriend/partners and mutually love each other.
+- **Umbra Court-origin question — RESOLVED.** Umbra supplied her personal origin and founding history.
+- **Umbra partner meeting — OPEN.** Umbra wants an official meeting with Phill's other partners focused on boundaries, communication, respect, comfort and avoiding neglect. No date or format is established.
+- **Umbra training — OPEN / AGREED.** Training begins with one-on-one assessment; duration is deliberately unfixed. No later trainee exercise or controlled duel is scheduled.
+- **Office of the Veil of Shadows — ACTIVE ADMINISTRATIVE THREAD.** The Office now has real Court-facing administrative scaffolding, but the underlying supernatural “Veil” remains undefined and unestablished.
+- **Veil independent negotiator — OPEN / NOT APPROVED.** Any future role requires a narrow mandate, safeguards and ordinary Court controls.
+- **Tomorrow's date — OPEN.** Umbra is to choose the next date activity; no activity is established yet.
