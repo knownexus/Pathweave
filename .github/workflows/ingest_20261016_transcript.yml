@@ -1,83 +1,178 @@
-name: Ingest 2026-10-16 transcript
+name: Finalize 2026-10-16 transcript
 on:
   push:
     branches: [maintenance/ingest-20261016-transcript]
 permissions:
   contents: write
 jobs:
-  ingest:
+  finalize:
     if: github.actor != 'github-actions[bot]'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
         with:
           fetch-depth: 0
-      - name: Build immutable transcript package
+      - name: Build semantic callback index and repair provenance
         shell: python
         run: |
-          import hashlib, pathlib, re, subprocess
-          root = pathlib.Path('.')
-          base = pathlib.Path('canons/ASCENDANT/transcripts/sessions/2026-10-16')
-          pkg = base/'TX-ASC-20261016-001'
-          pkg.mkdir(parents=True, exist_ok=True)
-          rows = [
-            ('Chapter_86_Cuddles_Archery_and_Prey.md',0,67),
-            ('Chapter_87_Cheese_for_Primordials.md',68,119),
-            ('Chapter_88_Wyrmgod_and_the_Shape_of_Authority.md',120,201),
-            ('Chapter_89_Eggbert_Breakfast_and_Superior_Bows.md',202,289),
-            ('Chapter_90_The_Authority_Tasting_Club.md',290,415),
-            ('Chapter_91_A_Suit_for_Umbra.md',416,495),
-            ('Chapter_92_Dinner_with_the_Mistress_of_Shadows.md',496,567),
-            ('Chapter_93_Gardens_Memo_Snakes_and_Umby.md',568,643),
-            ('Chapter_94_The_Reading_Nook.md',644,705),
-            ('Chapter_95_Umbra_in_a_Box.md',706,755),
-            ('Chapter_96_Romance_Without_Riddles.md',756,813),
-            ('Chapter_97_Primordial_Proof_Chairs_and_Assassin_Training.md',814,854),
-            ('Chapter_98_Girlfriend_Status_and_Court_Lines.md',855,900),
-            ('Chapter_99_Murderability_and_Mine.md',901,934),
-          ]
-          parts=[]; combined=hashlib.sha256()
-          for i,(name,a,b) in enumerate(rows,1):
-            src=base/name
-            data=src.read_bytes(); combined.update(data)
-            out=f'shard-{i:03d}_messages-{a:04d}-{b:04d}.md'
-            (pkg/out).write_bytes(data)
-            blob=subprocess.check_output(['git','hash-object',str(src)],text=True).strip()
-            parts.append((i,out,name,blob,len(data),hashlib.sha256(data).hexdigest(),b-a+1,a,b))
-          lines=[
-            'schema: pathweave-transcript-package/v1','transcript_id: TX-ASC-20261016-001','canon: ASCENDANT','date: 2026-10-16',
-            'title: Cuddles, Authority, and Umbra second date','classification: exact_normalized','status: immutable','canon_effect: evidence_only',
-            'legacy_compatibility: true',f'combined_sha256: {combined.hexdigest()}','notes: |',
-            '  User-supplied de-duplicated raw conversation transcript covering cleaned messages 0000–0934.',
-            '  Fourteen editorial chapter boundaries are retained as context-coherent retrieval shards. Only',
-            '  immediately consecutive byte-for-byte duplicate message blocks were removed by the supplied export;',
-            '  non-consecutive repetition was preserved. This package supplies exact source for the CP016→CP017',
-            '  span and resolves the compacted live-spool intervals tracked by ALT-COVERAGE-REPAIR-20261016-008.',
-            'sharding:','  source_shards: 14','  preserve_source_boundaries: true','  range_basis: source-cleaned-message-ordinal-zero-based','parts:'
-          ]
-          for i,out,name,blob,nbytes,sha,count,a,b in parts:
-            lines += [f'  - sequence: {i:03d}',f'    file: {out}',f'    legacy_path: canons/ASCENDANT/transcripts/sessions/2026-10-16/{name}',f'    source_original_name: {name}',f'    git_blob: {blob}',f'    bytes: {nbytes}',f'    sha256: {sha}',f'    message_count: {count}',f'    messages_start: {a:04d}',f'    messages_end: {b:04d}',f'    boundary_reason: {"source-end" if i==len(parts) else "source-editorial-chapter"}']
-          (pkg/'manifest.yaml').write_text('\n'.join(lines)+'\n',encoding='utf-8')
+          import pathlib
+          R=pathlib.Path('.')
+          cb=R/'canons/ASCENDANT/reference/transcript_callback_index'
+          chunks={
+          '025_ASCENDANT_20261016_Cuddles_Archery_Cheese_Authority.md': '''# Transcript Callback Index — ASCENDANT Chunk 025
 
-          p=pathlib.Path('canons/ASCENDANT/transcripts/packages.yaml')
-          s=p.read_text()
-          if 'TX-ASC-20261016-001' not in s:
-            marker='active_spool:\n'
-            entry=('  - order: 008\n    id: TX-ASC-20261016-001\n    date: 2026-10-16\n'
-                   '    manifest: transcripts/sessions/2026-10-16/TX-ASC-20261016-001/manifest.yaml\n')
-            s=s.replace(marker,entry+marker)
-          s=re.sub(r'(active_spool:\n  id: TX-ASC-LIVE-001\n  path: ).*',r'\1canons/ASCENDANT/12_LIVE_RAW_TRANSCRIPT_PART6.md',s)
-          if 'GAP-ASC-20261016-001' not in s:
-            s += ('  - id: GAP-ASC-20261016-001\n    path: transcripts/gaps/GAP-ASC-20261016-001.yaml\n'
-                  '    status: resolved\n    resolved_by: TX-ASC-20261016-001\n')
+**Source package:** `TX-ASC-20261016-001`
+**Coverage:** shards 001–003, source-cleaned messages 0000–0201.
+**Status:** retrieval reference; not canon authority.
+
+## Art's secured cuddle / remote archery training
+Phill remains seated with Art voluntarily curled against him and turns the constraint into remote-archery practice. A mana thread holds and operates the bow correctly while Phill solves observer-to-bow geometry from a displaced position. Eve later randomizes bow and target positions independently, forcing continuous recalculation rather than memorized alignment.
+
+## Phill versus Jake archery handicap
+The remote setup becomes a direct archery comparison with Jake under asymmetric conditions. Treat exact contest terms/results as source-dependent; reopen shards 001–002 before quoting or using the result mechanically.
+
+## Scout / prey / dating-advice comedy
+Scout's prey-language continues as a running joke and becomes part of extremely conditional dating advice. This is character comedy, not a general social rule.
+
+## Cheese for Primordials
+Phill deliberately selects and distributes cheeses to Villy, Aeon, Valdemar, Wyrmgod and Umbra. The scene reinforces that he treats Primordials as friends/people rather than statuses to flatter.
+
+## Umbra meets Phill's partners / next date setup
+Umbra is introduced into Phill's partner/social context and the next date is arranged. Later shards supersede this as relationship status develops.
+
+## Wyrmgod and the shape of Authority
+Discussion of Phill's movement/conceptual toolkit turns toward causality and direct commands to reality. Phill distinguishes ordinary mana, intent, concepts and connection manipulation from something more direct: personal Authority. Friction and gravity become early low-stakes test domains. This is the beginning of the Authority discovery, not yet the final System-recognized formulation.
+
+## Search keys
+Art secured cuddle; elf ball; remote archery; mana-thread bow; Eve moving target; Jake archery; Scout prey; dating advice; cheese; Primordials; Wyrmgod; causality; friction; gravity; Authority; direct reality command.
+''',
+          '026_ASCENDANT_20261016_Authority_Eggbert_and_Principle.md': '''# Transcript Callback Index — ASCENDANT Chunk 026
+
+**Source package:** `TX-ASC-20261016-001`
+**Coverage:** shards 004–005, source-cleaned messages 0202–0415.
+**Status:** retrieval reference; not canon authority.
+
+## Eggbert and breakfast Authority experiments
+After the Art sleep/cuddle transition, Eggbert orbits Jake and becomes recurring anti-Jake comedy. Breakfast becomes a controlled Authority laboratory: Phill tests semantically broad requests against food and observes that fuzzy instructions can resolve into surprisingly refined outcomes when reality has enough structure/understanding to work with.
+
+## Authority-assisted bow optimization
+Phill tests broad quality-oriented assertions on bows. The result is not evidence of unrestricted item creation or omniscient optimization; the scene repeatedly probes how semantic intent, available structure and Phill's understanding constrain what Authority can resolve.
+
+## Authority tasting club
+Phill, Wyrmgod, Aeon, Artemis and others compare the feel/behavior of Authority through controlled assertions and contests. The experiments distinguish magnitude from legitimacy and raw standing from whether an assertion has a defensible basis.
+
+## Artemis contest / smallest invariant
+During controlled opposition, Phill learns to defend the smallest proposition an opponent must alter to win rather than contesting an entire outcome at maximum breadth. This becomes a key practical insight for his personal Authority.
+
+## System recognition — Nascent Personal Authority
+The System recognizes **Nascent Personal Authority — Principle-Bound**. Its foundational principle is **A Path Is Not Permission.** The durable interpretation is narrow: capacity/standing do not automatically create entitlement; connection is not ownership; permission is scoped; consent to a contest is not consent to defeat; defeat does not erase agency; power is not proof.
+
+Phill can contest foreign assertions through ideas including Standing, Relevance, Scope, Premise and Choice. This is not universal anti-Authority, universal jurisdiction, immunity to stronger Authority, or permission to reject ordinary consequences merely because he dislikes them.
+
+## Search keys
+Eggbert; breakfast; ultimate grapes; sausages; superior bow; Authority tasting club; Artemis Authority contest; smallest invariant; Nascent Personal Authority; Principle-Bound; A Path Is Not Permission; Standing; Relevance; Scope; Premise; Choice; power is not proof.
+''',
+          '027_ASCENDANT_20261016_Umbra_Date_Crystallised_Intent.md': '''# Transcript Callback Index — ASCENDANT Chunk 027
+
+**Source package:** `TX-ASC-20261016-001`
+**Coverage:** shards 006–009, source-cleaned messages 0416–0705.
+**Status:** retrieval reference; not canon authority.
+
+## Preparing for Umbra's second date
+Phill commissions a tailored suit designed around Umbra's captured daggers, then happily loses several hours consulting at a bowyer's workshop. The detour is a useful Phill-character callback: technical curiosity can absorb him even while preparing for a date.
+
+## Dinner with Umbra
+Umbra's planned second date emphasizes ordinary compatibility rather than combat/business. Dinner includes Authority-assisted food experiments, candid discussion of Phill's Path and relaxation, a direct request for a kiss, and a gift involving legendary shadow daggers. Reopen the exact shard before asserting ownership/location of specific knives because later current-state authority controls that detail.
+
+## Gardens / Court / Vex bureaucracy
+Conversation moves through Court politics and Vex Inc bureaucracy before a quiet garden walk. The tone matters: Umbra is not reduced to assassin/business identity; she enjoys gardens, quiet company and private affection alongside her sharper professional self.
+
+## Reading nook / journals
+Phill and Umbra spend quiet time reading in her private nook. Her journal remains private unless she chooses otherwise. Phill describes three thick journals of unfinished/abandoned projects kept for possible later return; contents must not be invented without source.
+
+## Crystallised intent
+Phill demonstrates a years-in-development project he calls **crystallised intent**: pre-decided intent can be stored and later applied to a target. A `return` marble demonstrates the concept on a tossed book. Stored intent attempts to resolve but can fail if the requested action requires more than it can supply; it is not freely rewritten after crystallisation. Arrows and throwing knives are identified as plausible applications.
+
+## Search keys
+Umbra second date; tailored suit; captured daggers; bowyer; dinner; kiss; shadow daggers; gardens; Court politics; Vex Inc; memo snakes; reading nook; private journal; abandoned projects; crystallised intent; return marble; stored intent.
+''',
+          '028_ASCENDANT_20261016_Umbra_Partnership_Court_Protocols.md': '''# Transcript Callback Index — ASCENDANT Chunk 028
+
+**Source package:** `TX-ASC-20261016-001`
+**Coverage:** shards 010–014, source-cleaned messages 0706–0934.
+**Status:** retrieval reference; not canon authority. Exact-source counterpart to `ALT-CP-20261016-017`.
+
+## Umbra in a box — Desolation containment test
+Phill demonstrates small triangular containment devices. A threshold can remove a crossing knife's momentum; four arranged as a square prevent Umbra's attempted escape methods, including a shadow/dark-realm transition she tries. Umbra consented to the challenge and eventually conceded. The demonstrated result applies only to the tested setup/methods and is not universal containment authority. Spoken passphrase: `please`.
+
+## Romance without riddles
+Phill and Umbra discuss relationship direction, communication, sexuality and Phill's repeated failure to notice romantic signals. Both favor explicit communication over forcing the other to decode hints. Attraction and interest in physical intimacy are established without blanket sexual consent; current/scoped consent remains controlling.
+
+## Primordial-proof chair / Valdemar favor
+A furniture joke becomes the story of Phill's durable chair design: Villy once launched a chair/Phill with extreme force without destroying the chair, and Valdemar later failed to break the design by pure physical force under a wager. Phill spent the resulting favor on one-to-one martial training from Valdemar.
+
+## Actual assassination training
+Phill asks Umbra to teach him assassination as a discipline rather than merely anti-assassin survival. Umbra agrees. Training starts with one-on-one assessment and may later involve Court trainees, ideally without ordinary trainees treating Phill as the Mistress's partner/status figure. Losing, correction and being outperformed are acceptable within safe training boundaries.
+
+## Girlfriend / boyfriend / partner status
+Phill asks whether Umbra wants to consider herself his girlfriend. Umbra explicitly says yes and wants Phill as her boyfriend; Phill confirms. They also use **partner** reciprocally. Umbra wants to meet Phill's other partners officially. Relationship status does not create blanket permission or professional access.
+
+## Court confidentiality and conflicts
+Personal disclosures do not automatically become Court/company/partner knowledge. Neither may use intimacy to bypass professional refusal. Direct conflicts should be disclosed/recused where possible; inferred conflicts can be named without forcing Umbra to confirm protected contract facts. No weaponised pillow talk and no intentional blindness.
+
+## Protected-inner-circle contract protocol
+Contracts against Phill's small pre-existing inner circle are treated as exceptional conflicts. Umbra's preference is refusal where possible; if extraordinary circumstances make that impossible, the negotiated warning is only that a contract exists against someone protected and could not be prevented — not client, assassin, method, timing, location or operational details. Phill specifically asks not to receive a commissioning client's identity while grieving because he believes he would kill them.
+
+## Simulated assassin-Jake disclosure
+Phill tells Umbra about fighting a System simulation of Jake on an assassin path. Phill had suppressed/sealed empathy and conscience while remaining internally aware, then brutally killed the simulation; restoring those faculties caused severe emotional collapse. The skill later evolved so he could not suppress empathy/conscience that way again. Do not invent an exact skill name. Real Jake has discussed the event with Phill and was particularly affected by seeing a simulated version of his supposedly immutable Bloodline torn away.
+
+## Possessive language / `mine`
+Umbra and Phill explicitly accept possessive romantic language, including `mine`, while distinguishing it from ownership or authority. This is consensual relationship language, not blanket consent or diminished agency.
+
+## Court origin remains open
+Phill asks why Umbra founded the Court and says he wants everything she wants to share. Umbra refuses to fabricate a personal origin and has not yet supplied the detailed personal founding history. That history remains unestablished at this source endpoint.
+
+## Search keys
+Umbra in a box; containment triangles; please passphrase; romance without riddles; sexuality; consent; chair; Villy; Valdemar favor; assassination training; girlfriend; boyfriend; partner; Court confidentiality; conflict of interest; protected inner circle; contract warning; grief; simulated Jake; empathy; conscience; Bloodline removal; mine; possessive language; Court founding origin.
+'''
+          }
+          for name,body in chunks.items(): (cb/name).write_text(body,encoding='utf-8')
+
+          p=R/'canons/ASCENDANT/reference/transcript_callback_index/00_TRANSCRIPT_CALLBACK_INDEX.md'; s=p.read_text()
+          s=s.replace('**Packages 001–007 now covered. Package 007 (`TX-ASC-20261015-001`) repairs the former Floor 27–31 gap and is scene-level indexed through message 1849.**','**Packages 001–008 now covered. Package 008 (`TX-ASC-20261016-001`) supplies exact CP016→CP017 source and is scene-level indexed through message 0934.**')
+          rows='''| [025](025_ASCENDANT_20261016_Cuddles_Archery_Cheese_Authority.md) | `TX-ASC-20261016-001`, messages 0000–0201 | Art cuddle/remote archery, Jake/Scout, Primordial cheese, Wyrmgod Authority discovery | indexed |\n| [026](026_ASCENDANT_20261016_Authority_Eggbert_and_Principle.md) | `TX-ASC-20261016-001`, messages 0202–0415 | Eggbert/breakfast, Authority optimization, controlled contests, Principle-Bound recognition | indexed |\n| [027](027_ASCENDANT_20261016_Umbra_Date_Crystallised_Intent.md) | `TX-ASC-20261016-001`, messages 0416–0705 | date preparation, dinner/gardens/reading nook, journals, crystallised intent | indexed |\n| [028](028_ASCENDANT_20261016_Umbra_Partnership_Court_Protocols.md) | `TX-ASC-20261016-001`, messages 0706–0934 | containment, romance, assassination training, partnership, Court protocols, simulated Jake | indexed; package 008 complete |\n'''
+          if '[025]' not in s: s=s.replace('\n## Retrieval categories', '\n'+rows+'\n## Retrieval categories')
           p.write_text(s)
 
-          gap=pathlib.Path('canons/ASCENDANT/transcripts/gaps/GAP-ASC-20261016-001.yaml')
-          gap.write_text('''schema: pathweave-transcript-gap/v1\nid: GAP-ASC-20261016-001\ncanon: ASCENDANT\nstatus: resolved\ndate_recorded: 2026-10-16\ncoverage_repair: ALT-COVERAGE-REPAIR-20261016-008\nmeaning: CP016→CP017 live-spool compacted intervals formerly lacked exact literal coverage.\nresolved_by: TX-ASC-20261016-001\nresolution_note: User-supplied de-duplicated exact transcript covers cleaned messages 0000–0934 across the complete CP016→CP017 session span.\n''')
-      - name: Commit generated package
+          p=R/'canons/ASCENDANT/12_TRANSCRIPT_INDEX.md'; s=p.read_text()
+          if 'TX-ASC-20261016-001' not in s:
+            anchor='| 007 | `TX-ASC-20261015-001` | 2026-10-15 | Nevermore Floors 27–32 / Scout continuity session | 1,850 retained messages; 13 source-preserved shards; repairs Floor 27–31 gap and continues through Floor-32 frictionless-spar / elf-ball sync |'
+            s=s.replace(anchor,anchor+'\n| 008 | `TX-ASC-20261016-001` | 2026-10-16 | Cuddles, Authority, and Umbra second date | 935 retained messages; 14 context-coherent source chapter shards; exact CP016→CP017 source and repair of compacted live-spool gaps |')
+          gaprow='| `GAP-ASC-20261015-001` | **resolved by `TX-ASC-20261015-001`** | formerly missing CP015→CP016 / Floor 27–31 literal text; exact normalized source now available |'
+          if 'GAP-ASC-20261016-001' not in s: s=s.replace(gaprow,gaprow+'\n| `GAP-ASC-20261016-001` | **resolved by `TX-ASC-20261016-001`** | formerly missing CP016→CP017 compacted live-chat intervals; exact supplied source now covers cleaned messages 0000–0934 |')
+          s=s.replace('The current CP016→CP017 live-spool compacted intervals are tracked by `ALT-COVERAGE-REPAIR-20261016-008` in `11_LIVE_SESSION_LEDGER.md`. They are not yet normalized into a structured `GAP-*` package record; Parts 4–6 carry explicit provenance receipts and must not be reconstructed from summary.','The former CP016→CP017 compacted intervals tracked by `ALT-COVERAGE-REPAIR-20261016-008` are repaired by exact package `TX-ASC-20261016-001` and structured audit record `GAP-ASC-20261016-001`. Historical Parts 4–6 GAP receipts remain provenance evidence of what was unavailable at checkpoint time, but exact retrieval now routes through package 008.')
+          p.write_text(s)
+
+          p=R/'canons/ASCENDANT/00_CURRENT_STATE.md'; s=p.read_text()
+          s=s.replace('- Pending coverage-repair items: **4** (`ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVERAGE-REPAIR-20261007-002`, `ALT-COVERAGE-REPAIR-20261011-005`, `ALT-COVERAGE-REPAIR-20261016-008`).','- Pending coverage-repair items: **3** (`ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVERAGE-REPAIR-20261007-002`, `ALT-COVERAGE-REPAIR-20261011-005`).')
+          s=s.replace('- The CP016→CP017 live span still contains **two literal transcript gaps** caused by runtime compaction: the Part-4 pre-tail gap and the Part-4→Part-5 gap. A continuity summary exists but is not literal transcript evidence.\n- `ALT-COVERAGE-REPAIR-20261016-008` tracks those missing literal spans. Do not reconstruct exact dialogue from summary.','- Exact package **`TX-ASC-20261016-001`** now covers the CP016→CP017 session span (cleaned messages 0000–0934) and repairs the former Part-4/Part-5 compacted literal intervals.\n- `ALT-COVERAGE-REPAIR-20261016-008` is source-resolved by `TX-ASC-20261016-001` / `GAP-ASC-20261016-001`; historical GAP receipts remain audit evidence but no longer indicate unavailable source.')
+          p.write_text(s)
+
+          p=R/'canons/ASCENDANT/11_LIVE_SESSION_LEDGER.md'; s=p.read_text()
+          s=s.replace('- Pending coverage-repair items: `4`\n- Pending coverage repairs: `ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVERAGE-REPAIR-20261007-002`, `ALT-COVERAGE-REPAIR-20261011-005`, `ALT-COVERAGE-REPAIR-20261016-008`','- Pending coverage-repair items: `3`\n- Pending coverage repairs: `ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVERAGE-REPAIR-20261007-002`, `ALT-COVERAGE-REPAIR-20261011-005`')
+          s=s.replace('- Resolved since prior ledger metadata: `ALT-COVERAGE-REPAIR-20261015-007` via exact package `TX-ASC-20261015-001` / structured gap `GAP-ASC-20261015-001`.','- Resolved since prior ledger metadata: `ALT-COVERAGE-REPAIR-20261015-007` via `TX-ASC-20261015-001` / `GAP-ASC-20261015-001`; `ALT-COVERAGE-REPAIR-20261016-008` via `TX-ASC-20261016-001` / `GAP-ASC-20261016-001`.')
+          s=s.replace('### Source / continuity coverage\n- The CP016→CP017 active-chat span is **not source-complete**. Two literal live-spool gaps remain because earlier conversation context was compacted: the Part-4 pre-tail gap and the Part-4→Part-5 gap.\n- Exact available live text is preserved in Parts 4, 5 and the new Part 6 spool. Runtime continuity summary was used only to identify conservative durable facts for checkpointing and **not** to reconstruct missing literal dialogue.\n- `ALT-COVERAGE-REPAIR-20261016-008` tracks the missing literal spans. This checkpoint must not be called source-complete until exact source/export is supplied and boundary-verified.','### Source / continuity coverage — updated\n- Exact normalized package **`TX-ASC-20261016-001`** now supplies the complete CP016→CP017 source span as 14 context-coherent shards covering cleaned messages 0000–0934.\n- The former Part-4 pre-tail / Part-4→Part-5 / Part-6 boundary gaps are source-repaired; historical live-spool GAP receipts remain provenance only.\n- `ALT-COVERAGE-REPAIR-20261016-008` is resolved by `TX-ASC-20261016-001` / `GAP-ASC-20261016-001`. CP017 remains PENDING only because its long-term authority-file merge is still outstanding.')
+          old='''## ALT-COVERAGE-REPAIR-20261016-008 — CP016→CP017 compacted live-chat spans\n**Status:** `PENDING`  \n**Scope:** literal transcript/source coverage only; do not invent missing dialogue.  \n**Gap A:** after the CP016 maintenance tail in `12_LIVE_RAW_TRANSCRIPT_PART4.md` and before that spool's first exact retained current-chat message (`I'm curious if the 3 of you with authority can repeat that`).  \n**Gap B:** after the last exact message archived in Part 4 and before Part 5's first retained exact message (`I'm not sure... I don't want to force your hand, but I need you to understand this...`).  \n**Additional checkpoint-tail guard:** Part 6 begins with a GAP from the prior `/transcript` boundary through the first exact message still directly available in the current runtime (`Yeah.`), then preserves the exact visible tail through `[[sync]]`.  \n**Repair condition:** if an exact chat export/source covering these spans is supplied, import in source order, verify overlap/boundaries, deduplicate only source-proven overlap, and reassess CP017 for source-complete merge.'''
+          new='''## ALT-COVERAGE-REPAIR-20261016-008 — CP016→CP017 compacted live-chat spans\n**Status:** `RESOLVED`  \n**Resolved by:** exact normalized package `TX-ASC-20261016-001`; structured audit record `GAP-ASC-20261016-001`.  \n**Coverage:** supplied de-duplicated source covers cleaned messages 0000–0934 across the CP016→CP017 session, including the intervals that were unavailable to the runtime when Parts 4–6 were captured.  \n**Audit note:** historical spool GAP receipts remain valid evidence of the earlier runtime condition but are superseded for present exact-source retrieval.'''
+          s=s.replace(old,new)
+          s=s.replace('- CP017\'s source-chat span is not source-complete: the Part-4 pre-tail and Part-4→Part-5 literal intervals remain unavailable in the runtime.\n- The rules require a sync to remain PARTIAL when the covered source span cannot be checked for omitted durable changes.','- At the time of this sync, CP017\'s source-chat span was not source-complete. That historical reason is now repaired by `TX-ASC-20261016-001`, but this sync attempt remains historical PARTIAL because it did not perform/verify the required long-term authority merges.')
+          s=s.replace('- `ALT-CP-20261016-017` — source coverage incomplete and authority-file merge outstanding.\n- `ALT-COVERAGE-REPAIR-20261016-008` plus historical repairs `001`, `002`, `005` remain PENDING.','- `ALT-CP-20261016-017` — source coverage repaired; authority-file merge still outstanding.\n- Historical repairs `001`, `002`, `005` remain PENDING; `ALT-COVERAGE-REPAIR-20261016-008` is RESOLVED.')
+          p.write_text(s)
+      - name: Remove temporary runner and commit
         run: |
           git config user.name github-actions[bot]
           git config user.email 41898282+github-actions[bot]@users.noreply.github.com
-          git add canons/ASCENDANT/transcripts
-          git commit -m "Package 2026-10-16 ASCENDANT transcript" || exit 0
+          git rm .github/workflows/ingest_20261016_transcript.yml
+          git add canons/ASCENDANT
+          git commit -m "Index 2026-10-16 transcript and resolve source gaps"
           git push
