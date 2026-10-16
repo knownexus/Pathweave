@@ -6,147 +6,288 @@ title: Nevermore Floors 27–32 / Scout continuity session
 classification: exact_normalized
 status: immutable
 canon_effect: evidence_only
-legacy_compatibility: false
-combined_sha256: a1af30994d5f39b68d54c85e24e95c8cc082e7cd924c8864edd6fe9e03634d84
+legacy_compatibility: true
+combined_sha256: 45a07a12fb2e1422b2ac80c956f8c03acf08a425086b093e8c1c753db58979bc
 notes: |
-  User-supplied cleaned transcript set. Source index reports 2,776 original message blocks,
-  1,850 retained message blocks, and removal of 926 immediate exact duplicate user blocks.
-  No non-consecutive repetition was removed. The 13 supplied chapter boundaries are editorial
-  source boundaries and are retained as immutable retrieval shards. This package repairs the
-  exact Floor 27–31 portion of GAP-ASC-20261015-001 and continues through the Floor-32
-  frictionless-spar / elf-ball session ending at the final sync command.
+  User-supplied cleaned transcript set covering 1,850 retained-message ordinals.
+  Original 13 editorial chapter sources are preserved under legacy_source; oversized chapters are split near 100 declared message ordinals at user-message boundaries.
+  Repairs the former Floor 27–31 source gap and continues through the Floor-32 frictionless-spar / elf-ball endpoint.
 sharding:
-  source_shards: 13
-  preserve_source_boundaries: true
-  range_basis: source-cleaned-message-ordinal-zero-based
+  target_messages: 100
+  hard_max_messages: 130
+  preserve_user_assistant_exchange: true
+  range_basis: retained-visible-message-ordinal
 parts:
   - sequence: 001
-    file: shard-001_messages-0000-0127.md
-    source_original_name: 01_Flooded_Steps_and_Norman.md
-    git_blob: 982e32216b576b4fc5969022b659198f5ce28664
-    bytes: 80592
-    sha256: f4bc480aca7c66afc9a16fd56478ae8c1e2fcaede9e412abbcc5fd3c88edb2eb
-    message_count: 128
-    messages_start: 0000
-    messages_end: 0127
-    boundary_reason: source-editorial-chapter
-  - sequence: 002
-    file: shard-002_messages-0128-0173.md
+    file: shard-001_messages-0001-0046.md
+    legacy_path: canons/ASCENDANT/transcripts/sessions/2026-10-15/TX-ASC-20261015-001/legacy_source/02_Floors_28_to_30_and_the_Squeakmancer.md
     source_original_name: 02_Floors_28_to_30_and_the_Squeakmancer.md
+    legacy_byte_start: 0
+    legacy_byte_end: 26769
     git_blob: fee1d350f82f9d48c0266540d6821e003d4d7c9e
     bytes: 26769
     sha256: 563ed036128dda8cd0ac004191753ed6469611f89ef3899cbabdb0a8ce7b5017
     message_count: 46
-    messages_start: 0128
-    messages_end: 0173
+    messages_start: 0001
+    messages_end: 0046
     boundary_reason: source-editorial-chapter
-  - sequence: 003
-    file: shard-003_messages-0174-0307.md
+  - sequence: 002
+    file: shard-002_messages-0047-0113.md
+    legacy_path: canons/ASCENDANT/transcripts/sessions/2026-10-15/TX-ASC-20261015-001/legacy_source/03_Minagas_Labyrinth_I_The_Guide_and_the_Mouse.md
     source_original_name: 03_Minagas_Labyrinth_I_The_Guide_and_the_Mouse.md
-    git_blob: 244ca0bbd6f887591526c925bf89ef68e6b5485d
-    bytes: 96571
-    sha256: e6b79ecf4ccdb9271b529260e94c8beef20e32a937a2b2f029a937dd7ee85126
-    message_count: 134
-    messages_start: 0174
-    messages_end: 0307
+    legacy_byte_start: 0
+    legacy_byte_end: 36712
+    git_blob: 16e2e2a7387bdf2c2f96a95925c4b74322dbcf8d
+    bytes: 36712
+    sha256: d9aab0859236afeafd75ce63a5da6f4a540fc8910f9ec71cfc0e1ac251ebb9ed
+    message_count: 67
+    messages_start: 0047
+    messages_end: 0113
+    boundary_reason: source-context-split
+  - sequence: 003
+    file: shard-003_messages-0114-0180.md
+    legacy_path: canons/ASCENDANT/transcripts/sessions/2026-10-15/TX-ASC-20261015-001/legacy_source/03_Minagas_Labyrinth_I_The_Guide_and_the_Mouse.md
+    source_original_name: 03_Minagas_Labyrinth_I_The_Guide_and_the_Mouse.md
+    legacy_byte_start: 36712
+    legacy_byte_end: 96571
+    git_blob: e887f6a95ce0e1d33a06a1569fb5f8f9912e4ff7
+    bytes: 59859
+    sha256: 0ccbb8adbab513cf948fdd6c066b7712a93154f55cdb08380afc48fb07f07731
+    message_count: 67
+    messages_start: 0114
+    messages_end: 0180
     boundary_reason: source-editorial-chapter
   - sequence: 004
-    file: shard-004_messages-0308-0431.md
+    file: shard-004_messages-0181-0304.md
+    legacy_path: canons/ASCENDANT/transcripts/sessions/2026-10-15/TX-ASC-20261015-001/legacy_source/04_Minagas_Labyrinth_II_Archmage_Escalation.md
     source_original_name: 04_Minagas_Labyrinth_II_Archmage_Escalation.md
+    legacy_byte_start: 0
+    legacy_byte_end: 130864
     git_blob: 0a1c4a1ef05095c5949361a162701b686bfbd193
     bytes: 130864
     sha256: 39c747e39820d4c9d829f9387df61f0cb24fc2307eb9339eb3870104f3fe8f00
     message_count: 124
-    messages_start: 0308
-    messages_end: 0431
+    messages_start: 0181
+    messages_end: 0304
     boundary_reason: source-editorial-chapter
   - sequence: 005
-    file: shard-005_messages-0432-0707.md
+    file: shard-005_messages-0305-0396.md
+    legacy_path: canons/ASCENDANT/transcripts/sessions/2026-10-15/TX-ASC-20261015-001/legacy_source/05_Minagas_Labyrinth_III_Final_Boss_and_Reveal.md
     source_original_name: 05_Minagas_Labyrinth_III_Final_Boss_and_Reveal.md
-    git_blob: fa71f0964e6f8311e00f47101ea99a17962f09f3
-    bytes: 203832
-    sha256: 5d6c0fd3c7869fe52dda0cf627481669c37db29d182031ff1dedc022808e9695
-    message_count: 276
-    messages_start: 0432
-    messages_end: 0707
-    boundary_reason: source-editorial-chapter
+    legacy_byte_start: 0
+    legacy_byte_end: 72526
+    git_blob: 1f0fddec1345dbf159d2fd8ffd0d5c9d6735f3a1
+    bytes: 72526
+    sha256: 0612f63cf50162b836767b5e2a67a8e62e2b43f63f52d6798c9a72c17e6f0d07
+    message_count: 92
+    messages_start: 0305
+    messages_end: 0396
+    boundary_reason: source-context-split
   - sequence: 006
-    file: shard-006_messages-0708-0961.md
-    source_original_name: 06_Floor_32_I_Bowyer_and_Archer_Mouse.md
-    git_blob: eca122be41f504b285ed88ac98496cc9cb8a49bd
-    bytes: 164011
-    sha256: c2de8bf53c072be82da32e72905d0606ad67008d1ad166ffbd1b132edbfdf215
-    message_count: 254
-    messages_start: 0708
-    messages_end: 0961
-    boundary_reason: source-editorial-chapter
+    file: shard-006_messages-0397-0488.md
+    legacy_path: canons/ASCENDANT/transcripts/sessions/2026-10-15/TX-ASC-20261015-001/legacy_source/05_Minagas_Labyrinth_III_Final_Boss_and_Reveal.md
+    source_original_name: 05_Minagas_Labyrinth_III_Final_Boss_and_Reveal.md
+    legacy_byte_start: 72526
+    legacy_byte_end: 138514
+    git_blob: 766e3af2b5b36738dfb01a9b77a122ba6d56f5c4
+    bytes: 65988
+    sha256: 000be737d5fd8413859014db35f69f342e1c75c1286546be276df290304c9eda
+    message_count: 92
+    messages_start: 0397
+    messages_end: 0488
+    boundary_reason: source-context-split
   - sequence: 007
-    file: shard-007_messages-0962-1121.md
-    source_original_name: 07_Floor_32_II_Vex_Inc_and_Scout_Continuity.md
-    git_blob: aa593592e8d21aa5a61eea00c67f222e86e092c2
-    bytes: 142894
-    sha256: cf32b3e3acbe2e266a2b6c02ed4a9c3e928c7df716a14b92c0113af545d11a89
-    message_count: 160
-    messages_start: 0962
-    messages_end: 1121
+    file: shard-007_messages-0489-0580.md
+    legacy_path: canons/ASCENDANT/transcripts/sessions/2026-10-15/TX-ASC-20261015-001/legacy_source/05_Minagas_Labyrinth_III_Final_Boss_and_Reveal.md
+    source_original_name: 05_Minagas_Labyrinth_III_Final_Boss_and_Reveal.md
+    legacy_byte_start: 138514
+    legacy_byte_end: 203832
+    git_blob: 894e2db7112d48071e9cf684b05605bed6f39cb0
+    bytes: 65318
+    sha256: acaff88a1307aa7dfcf4a1e56820a7dae6e7231ed8ee7e00414bf7ebb0ef91ce
+    message_count: 92
+    messages_start: 0489
+    messages_end: 0580
     boundary_reason: source-editorial-chapter
   - sequence: 008
-    file: shard-008_messages-1122-1259.md
-    source_original_name: 08_Phill_Meets_Scout_and_the_Competitions.md
-    git_blob: bd9a7ec40eee20a37f139a1460c553875b8ed103
-    bytes: 137800
-    sha256: 11d417c41a11af7b60e58351a68fa55ccc5fd7a92136fe49b44ce94dcfaa9518
-    message_count: 138
-    messages_start: 1122
-    messages_end: 1259
-    boundary_reason: source-editorial-chapter
+    file: shard-008_messages-0581-0665.md
+    legacy_path: canons/ASCENDANT/transcripts/sessions/2026-10-15/TX-ASC-20261015-001/legacy_source/06_Floor_32_I_Bowyer_and_Archer_Mouse.md
+    source_original_name: 06_Floor_32_I_Bowyer_and_Archer_Mouse.md
+    legacy_byte_start: 0
+    legacy_byte_end: 62787
+    git_blob: e66ffb48af3e435e4e533f1297d1ae513888cbf4
+    bytes: 62787
+    sha256: 50d5565a40ff6b358099a49528acfd64f3dd2bd68fb119e7909a6ad732e0bf36
+    message_count: 85
+    messages_start: 0581
+    messages_end: 0665
+    boundary_reason: source-context-split
   - sequence: 009
-    file: shard-009_messages-1260-1407.md
-    source_original_name: 09_Relationship_Patterns_Elves_and_Cheese.md
-    git_blob: 8c2e5793a0adb2a0305e386ae8471cd1c8cd7605
-    bytes: 98986
-    sha256: ff3129da22a2b876301bffeed2a88bd48c48a1ef62464ad5f74e922dfcc8360b
-    message_count: 148
-    messages_start: 1260
-    messages_end: 1407
-    boundary_reason: source-editorial-chapter
+    file: shard-009_messages-0666-0750.md
+    legacy_path: canons/ASCENDANT/transcripts/sessions/2026-10-15/TX-ASC-20261015-001/legacy_source/06_Floor_32_I_Bowyer_and_Archer_Mouse.md
+    source_original_name: 06_Floor_32_I_Bowyer_and_Archer_Mouse.md
+    legacy_byte_start: 62787
+    legacy_byte_end: 110832
+    git_blob: 12141ab609c2ca297475a439658c8b37f804ad6c
+    bytes: 48045
+    sha256: c72989f22ce1ba3acc56f52a8c8e8f62b9fcdd0db7c08f6b6a76036f5ca1bcdc
+    message_count: 85
+    messages_start: 0666
+    messages_end: 0750
+    boundary_reason: source-context-split
   - sequence: 010
-    file: shard-010_messages-1408-1552.md
-    source_original_name: 10_Magic_Nevermore_and_Crafting.md
-    git_blob: da5ea6e7af30b983868623fa4741df05d75e235c
-    bytes: 158989
-    sha256: 885618f14d23126b2869a31680236a524c550d507ab2450a749bd388246564aa
-    message_count: 145
-    messages_start: 1408
-    messages_end: 1552
+    file: shard-010_messages-0751-0834.md
+    legacy_path: canons/ASCENDANT/transcripts/sessions/2026-10-15/TX-ASC-20261015-001/legacy_source/06_Floor_32_I_Bowyer_and_Archer_Mouse.md
+    source_original_name: 06_Floor_32_I_Bowyer_and_Archer_Mouse.md
+    legacy_byte_start: 110832
+    legacy_byte_end: 164011
+    git_blob: 4406d027ed90bd464964ee0e121f3adc7523e0ea
+    bytes: 53179
+    sha256: e7721aba45e36cfe86c67a4d64e5f335b67e72a918584d2ce53d8f1aae0eca0a
+    message_count: 84
+    messages_start: 0751
+    messages_end: 0834
     boundary_reason: source-editorial-chapter
   - sequence: 011
-    file: shard-011_messages-1553-1666.md
+    file: shard-011_messages-0835-0914.md
+    legacy_path: canons/ASCENDANT/transcripts/sessions/2026-10-15/TX-ASC-20261015-001/legacy_source/07_Floor_32_II_Vex_Inc_and_Scout_Continuity.md
+    source_original_name: 07_Floor_32_II_Vex_Inc_and_Scout_Continuity.md
+    legacy_byte_start: 0
+    legacy_byte_end: 60582
+    git_blob: fb64c08d107ddd72297251a6ec49d279e7e3b163
+    bytes: 60582
+    sha256: 3fb6d4e131926d7ea4f7180562c15004f1b5943b4bf7acc3e00483b5f0c82de5
+    message_count: 80
+    messages_start: 0835
+    messages_end: 0914
+    boundary_reason: source-context-split
+  - sequence: 012
+    file: shard-012_messages-0915-0994.md
+    legacy_path: canons/ASCENDANT/transcripts/sessions/2026-10-15/TX-ASC-20261015-001/legacy_source/07_Floor_32_II_Vex_Inc_and_Scout_Continuity.md
+    source_original_name: 07_Floor_32_II_Vex_Inc_and_Scout_Continuity.md
+    legacy_byte_start: 60582
+    legacy_byte_end: 142894
+    git_blob: 23f4fe7a23d2c834469069c8e2b6b705efec1e55
+    bytes: 82312
+    sha256: 5bd9c7c9173070fdf0eeb334f217b5488a9c11ad679a2fde6bace93cca932d93
+    message_count: 80
+    messages_start: 0915
+    messages_end: 0994
+    boundary_reason: source-editorial-chapter
+  - sequence: 013
+    file: shard-013_messages-0995-1063.md
+    legacy_path: canons/ASCENDANT/transcripts/sessions/2026-10-15/TX-ASC-20261015-001/legacy_source/08_Phill_Meets_Scout_and_the_Competitions.md
+    source_original_name: 08_Phill_Meets_Scout_and_the_Competitions.md
+    legacy_byte_start: 0
+    legacy_byte_end: 61115
+    git_blob: 2fe37ad1b6833e94de98209cee7261b212c53168
+    bytes: 61115
+    sha256: b835b3033270ae3018eb13e9bd06bbe4e8f591a17f6c746a91acbf586af844c4
+    message_count: 69
+    messages_start: 0995
+    messages_end: 1063
+    boundary_reason: source-context-split
+  - sequence: 014
+    file: shard-014_messages-1064-1132.md
+    legacy_path: canons/ASCENDANT/transcripts/sessions/2026-10-15/TX-ASC-20261015-001/legacy_source/08_Phill_Meets_Scout_and_the_Competitions.md
+    source_original_name: 08_Phill_Meets_Scout_and_the_Competitions.md
+    legacy_byte_start: 61115
+    legacy_byte_end: 137800
+    git_blob: 16047cc5437c3aff4f114ecd49935daf3927640e
+    bytes: 76685
+    sha256: 37bc3aaf80b898cf8462d35f17cf778ae4023988be62c3b5057d2a5b01eea1ac
+    message_count: 69
+    messages_start: 1064
+    messages_end: 1132
+    boundary_reason: source-editorial-chapter
+  - sequence: 015
+    file: shard-015_messages-1133-1206.md
+    legacy_path: canons/ASCENDANT/transcripts/sessions/2026-10-15/TX-ASC-20261015-001/legacy_source/09_Relationship_Patterns_Elves_and_Cheese.md
+    source_original_name: 09_Relationship_Patterns_Elves_and_Cheese.md
+    legacy_byte_start: 0
+    legacy_byte_end: 48990
+    git_blob: a1a4135e32dcc3b8ec7cbc9b7a289ecffb5317d3
+    bytes: 48990
+    sha256: f4fc6ba096d13e269f2e5f540d56db454e78e9543e829f179f99bcde138dd30b
+    message_count: 74
+    messages_start: 1133
+    messages_end: 1206
+    boundary_reason: source-context-split
+  - sequence: 016
+    file: shard-016_messages-1207-1280.md
+    legacy_path: canons/ASCENDANT/transcripts/sessions/2026-10-15/TX-ASC-20261015-001/legacy_source/09_Relationship_Patterns_Elves_and_Cheese.md
+    source_original_name: 09_Relationship_Patterns_Elves_and_Cheese.md
+    legacy_byte_start: 48990
+    legacy_byte_end: 98986
+    git_blob: d67cc87b4d671825b6ee803033c68dd3b08d6117
+    bytes: 49996
+    sha256: 139953f4cba7c05b836b14c8b78d127de10cd09aa661b5a8bac5add250f3b1e8
+    message_count: 74
+    messages_start: 1207
+    messages_end: 1280
+    boundary_reason: source-editorial-chapter
+  - sequence: 017
+    file: shard-017_messages-1281-1353.md
+    legacy_path: canons/ASCENDANT/transcripts/sessions/2026-10-15/TX-ASC-20261015-001/legacy_source/10_Magic_Nevermore_and_Crafting.md
+    source_original_name: 10_Magic_Nevermore_and_Crafting.md
+    legacy_byte_start: 0
+    legacy_byte_end: 102723
+    git_blob: 59bbc2a44e6398f2207c52c3800c8a9c558f67c8
+    bytes: 102723
+    sha256: 923b810b4c7cb9a400a0941324e37443f0e307fb8d790349bbc3e038f15e7bc2
+    message_count: 73
+    messages_start: 1281
+    messages_end: 1353
+    boundary_reason: source-context-split
+  - sequence: 018
+    file: shard-018_messages-1354-1425.md
+    legacy_path: canons/ASCENDANT/transcripts/sessions/2026-10-15/TX-ASC-20261015-001/legacy_source/10_Magic_Nevermore_and_Crafting.md
+    source_original_name: 10_Magic_Nevermore_and_Crafting.md
+    legacy_byte_start: 102723
+    legacy_byte_end: 158989
+    git_blob: 418e66f616f6307a5de434a03de7369d781f2a68
+    bytes: 56266
+    sha256: e0ba84c62aa8730f6c5227a2847bda3714cbbc83133cb2e146e58e716548cfd6
+    message_count: 72
+    messages_start: 1354
+    messages_end: 1425
+    boundary_reason: source-editorial-chapter
+  - sequence: 019
+    file: shard-019_messages-1426-1539.md
+    legacy_path: canons/ASCENDANT/transcripts/sessions/2026-10-15/TX-ASC-20261015-001/legacy_source/11_Mouse_Prey_and_Races.md
     source_original_name: 11_Mouse_Prey_and_Races.md
+    legacy_byte_start: 0
+    legacy_byte_end: 56742
     git_blob: ddd41bf7369a2c8146f11aad6dda6b0a56dd3b88
     bytes: 56742
     sha256: 5674f0db3b9a93d490ca1ec9e5c6f14582c46b807538901ecc7e2dd2ceb6b7e9
     message_count: 114
-    messages_start: 1553
-    messages_end: 1666
+    messages_start: 1426
+    messages_end: 1539
     boundary_reason: source-editorial-chapter
-  - sequence: 012
-    file: shard-012_messages-1667-1754.md
+  - sequence: 020
+    file: shard-020_messages-1540-1627.md
+    legacy_path: canons/ASCENDANT/transcripts/sessions/2026-10-15/TX-ASC-20261015-001/legacy_source/12_Race_Day_and_Team_Pursuit.md
     source_original_name: 12_Race_Day_and_Team_Pursuit.md
+    legacy_byte_start: 0
+    legacy_byte_end: 70583
     git_blob: 0547a1079f9e29b780d28c0e796f3771fc2fba0d
     bytes: 70583
     sha256: 0993fbdd4e0f977f0c703e99bea7af1a97fea3d99582e160ec249e1a6367d866
     message_count: 88
-    messages_start: 1667
-    messages_end: 1754
+    messages_start: 1540
+    messages_end: 1627
     boundary_reason: source-editorial-chapter
-  - sequence: 013
-    file: shard-013_messages-1755-1849.md
+  - sequence: 021
+    file: shard-021_messages-1628-1722.md
+    legacy_path: canons/ASCENDANT/transcripts/sessions/2026-10-15/TX-ASC-20261015-001/legacy_source/13_Frictionless_Spar_and_Elf_Ball.md
     source_original_name: 13_Frictionless_Spar_and_Elf_Ball.md
+    legacy_byte_start: 0
+    legacy_byte_end: 62558
     git_blob: c3a28eee048420c48a62ce743fd7de3b3e36e2b3
     bytes: 62558
     sha256: ee6ac512ea052962e541f778c5013ee7997f3b005ded3ee8d77437d56327c33a
     message_count: 95
-    messages_start: 1755
-    messages_end: 1849
+    messages_start: 1628
+    messages_end: 1722
     boundary_reason: source-end

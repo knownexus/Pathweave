@@ -1,7 +1,7 @@
 # Transcript Callback Index — ASCENDANT Chunk 026
 
 **Source package:** `TX-ASC-20261016-001`
-**Coverage:** shards 004–005, source-cleaned messages 0202–0415.
+**Coverage:** shards 004–005, source-cleaned messages 0203–0416.
 **Status:** retrieval reference; not canon authority.
 
 ## Eggbert / breakfast Authority experiments

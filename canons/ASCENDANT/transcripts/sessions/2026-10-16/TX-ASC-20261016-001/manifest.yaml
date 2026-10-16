@@ -9,167 +9,194 @@ canon_effect: evidence_only
 legacy_compatibility: true
 combined_sha256: e3b8b75ce847002701b982ad57627ca1d60eb0f1f4190f64d2d97273d9716406
 notes: |
-  User-supplied de-duplicated raw conversation transcript covering cleaned messages 0000–0934.
-  Fourteen editorial chapter boundaries are retained as context-coherent retrieval shards. Only
-  immediately consecutive byte-for-byte duplicate message blocks were removed by the supplied export;
-  non-consecutive repetition was preserved. This package supplies exact source for the CP016→CP017
-  span and resolves the compacted live-spool intervals tracked by ALT-COVERAGE-REPAIR-20261016-008.
+  User-supplied de-duplicated transcript covering 935 retained-message ordinals.
+  Fourteen editorial chapter sources are preserved; retrieval shards stay at or below 130 declared message ordinals and split only at user-message boundaries.
+  Supplies exact CP016→CP017 source and resolves ALT-COVERAGE-REPAIR-20261016-008.
 sharding:
-  source_shards: 14
-  preserve_source_boundaries: true
-  range_basis: source-cleaned-message-ordinal-zero-based
+  target_messages: 100
+  hard_max_messages: 130
+  preserve_user_assistant_exchange: true
+  range_basis: retained-visible-message-ordinal
 parts:
   - sequence: 001
-    file: shard-001_messages-0000-0067.md
+    file: shard-001_messages-0001-0068.md
     legacy_path: canons/ASCENDANT/transcripts/sessions/2026-10-16/Chapter_86_Cuddles_Archery_and_Prey.md
     source_original_name: Chapter_86_Cuddles_Archery_and_Prey.md
+    legacy_byte_start: 0
+    legacy_byte_end: 53604
     git_blob: 50703464f0324f7903eed94c46a82ac6aece86a5
     bytes: 53604
     sha256: 8076a31202e0a653481784ba45b095085a88b27b8af00cd7fa291a4b44a26434
     message_count: 68
-    messages_start: 0000
-    messages_end: 0067
+    messages_start: 0001
+    messages_end: 0068
     boundary_reason: source-editorial-chapter
   - sequence: 002
-    file: shard-002_messages-0068-0119.md
+    file: shard-002_messages-0069-0120.md
     legacy_path: canons/ASCENDANT/transcripts/sessions/2026-10-16/Chapter_87_Cheese_for_Primordials.md
     source_original_name: Chapter_87_Cheese_for_Primordials.md
+    legacy_byte_start: 0
+    legacy_byte_end: 47948
     git_blob: 55bdb46dd773ef9dcd55f59d81ce96ae5c8dd440
     bytes: 47948
     sha256: f818c8fe3c997a76cb917aa9c50492c0c664c3d12f66d1088b316d6178a3dc51
     message_count: 52
-    messages_start: 0068
-    messages_end: 0119
+    messages_start: 0069
+    messages_end: 0120
     boundary_reason: source-editorial-chapter
   - sequence: 003
-    file: shard-003_messages-0120-0201.md
+    file: shard-003_messages-0121-0202.md
     legacy_path: canons/ASCENDANT/transcripts/sessions/2026-10-16/Chapter_88_Wyrmgod_and_the_Shape_of_Authority.md
     source_original_name: Chapter_88_Wyrmgod_and_the_Shape_of_Authority.md
+    legacy_byte_start: 0
+    legacy_byte_end: 172458
     git_blob: 645c154103acea26f017010281f5a5f4daa1d026
     bytes: 172458
     sha256: e4730b7ce9496c3246c2adca301085c61ce668de904a14a2ddc20e6ac37e9a22
     message_count: 82
-    messages_start: 0120
-    messages_end: 0201
+    messages_start: 0121
+    messages_end: 0202
     boundary_reason: source-editorial-chapter
   - sequence: 004
-    file: shard-004_messages-0202-0289.md
+    file: shard-004_messages-0203-0290.md
     legacy_path: canons/ASCENDANT/transcripts/sessions/2026-10-16/Chapter_89_Eggbert_Breakfast_and_Superior_Bows.md
     source_original_name: Chapter_89_Eggbert_Breakfast_and_Superior_Bows.md
+    legacy_byte_start: 0
+    legacy_byte_end: 107160
     git_blob: 7cfb0648156a64aef583ec7b26ebaa7a66c1dea3
     bytes: 107160
     sha256: a176726fa239adb90744d8ede7ce7d515aad8516c2b1587c73b939c77e5c89e1
     message_count: 88
-    messages_start: 0202
-    messages_end: 0289
+    messages_start: 0203
+    messages_end: 0290
     boundary_reason: source-editorial-chapter
   - sequence: 005
-    file: shard-005_messages-0290-0415.md
+    file: shard-005_messages-0291-0416.md
     legacy_path: canons/ASCENDANT/transcripts/sessions/2026-10-16/Chapter_90_The_Authority_Tasting_Club.md
     source_original_name: Chapter_90_The_Authority_Tasting_Club.md
+    legacy_byte_start: 0
+    legacy_byte_end: 164639
     git_blob: b0271b7018970c22dbd482052394043488db9396
     bytes: 164639
     sha256: 5c27a149259501830d5f61f105f51cc5edc508a1fa9a1b4dd87333a98e632a53
     message_count: 126
-    messages_start: 0290
-    messages_end: 0415
+    messages_start: 0291
+    messages_end: 0416
     boundary_reason: source-editorial-chapter
   - sequence: 006
-    file: shard-006_messages-0416-0495.md
+    file: shard-006_messages-0417-0496.md
     legacy_path: canons/ASCENDANT/transcripts/sessions/2026-10-16/Chapter_91_A_Suit_for_Umbra.md
     source_original_name: Chapter_91_A_Suit_for_Umbra.md
+    legacy_byte_start: 0
+    legacy_byte_end: 92204
     git_blob: 39b0a0b61ad5b8a8da706e65824c2e88339c0bcf
     bytes: 92204
     sha256: d01b19f10a8591f409ba7163741b1bc7c4ddc0f6fcb3a1debcd93c482cca0385
     message_count: 80
-    messages_start: 0416
-    messages_end: 0495
+    messages_start: 0417
+    messages_end: 0496
     boundary_reason: source-editorial-chapter
   - sequence: 007
-    file: shard-007_messages-0496-0567.md
+    file: shard-007_messages-0497-0568.md
     legacy_path: canons/ASCENDANT/transcripts/sessions/2026-10-16/Chapter_92_Dinner_with_the_Mistress_of_Shadows.md
     source_original_name: Chapter_92_Dinner_with_the_Mistress_of_Shadows.md
+    legacy_byte_start: 0
+    legacy_byte_end: 79446
     git_blob: c65b8c6c21ec0acab56ba7b5e445ff112772f8cc
     bytes: 79446
     sha256: 2428871fe414f10eca56bcff43ca70d15f00462d95415ff7cff0ddaa01a26a9e
     message_count: 72
-    messages_start: 0496
-    messages_end: 0567
+    messages_start: 0497
+    messages_end: 0568
     boundary_reason: source-editorial-chapter
   - sequence: 008
-    file: shard-008_messages-0568-0643.md
+    file: shard-008_messages-0569-0644.md
     legacy_path: canons/ASCENDANT/transcripts/sessions/2026-10-16/Chapter_93_Gardens_Memo_Snakes_and_Umby.md
     source_original_name: Chapter_93_Gardens_Memo_Snakes_and_Umby.md
+    legacy_byte_start: 0
+    legacy_byte_end: 77644
     git_blob: 19f9adc6310bbacdd8ff4a7f9d34df553fd588a2
     bytes: 77644
     sha256: cade3d515d90ae9a1eb01aeae67a11801bc0f0674c0d6143656c450d87be80d1
     message_count: 76
-    messages_start: 0568
-    messages_end: 0643
+    messages_start: 0569
+    messages_end: 0644
     boundary_reason: source-editorial-chapter
   - sequence: 009
-    file: shard-009_messages-0644-0705.md
+    file: shard-009_messages-0645-0706.md
     legacy_path: canons/ASCENDANT/transcripts/sessions/2026-10-16/Chapter_94_The_Reading_Nook.md
     source_original_name: Chapter_94_The_Reading_Nook.md
+    legacy_byte_start: 0
+    legacy_byte_end: 65525
     git_blob: 73d2bd0f03c9d2b2449a83d54ff7ea87e0395323
     bytes: 65525
     sha256: db842fc54a9b56c0b62138f6cf98a300fb4eb5140f7faffc495e388de6bc486f
     message_count: 62
-    messages_start: 0644
-    messages_end: 0705
+    messages_start: 0645
+    messages_end: 0706
     boundary_reason: source-editorial-chapter
   - sequence: 010
-    file: shard-010_messages-0706-0755.md
+    file: shard-010_messages-0707-0756.md
     legacy_path: canons/ASCENDANT/transcripts/sessions/2026-10-16/Chapter_95_Umbra_in_a_Box.md
     source_original_name: Chapter_95_Umbra_in_a_Box.md
+    legacy_byte_start: 0
+    legacy_byte_end: 50967
     git_blob: c5fb0eb92ef1a70f54f0dcef3f420edfd4bab4ec
     bytes: 50967
     sha256: 1a9a0cebcef06b2e8b018692f695761a7d1e838555b2c86a6cbe0d0ca14e9b9e
     message_count: 50
-    messages_start: 0706
-    messages_end: 0755
+    messages_start: 0707
+    messages_end: 0756
     boundary_reason: source-editorial-chapter
   - sequence: 011
-    file: shard-011_messages-0756-0813.md
+    file: shard-011_messages-0757-0814.md
     legacy_path: canons/ASCENDANT/transcripts/sessions/2026-10-16/Chapter_96_Romance_Without_Riddles.md
     source_original_name: Chapter_96_Romance_Without_Riddles.md
+    legacy_byte_start: 0
+    legacy_byte_end: 68435
     git_blob: 38b9da6327cd30e0be9b7136b300d151f44f7805
     bytes: 68435
     sha256: ec4030aacce70904b3ba316953e2b26ee9cf661a7841e487eda263d0e6f51458
     message_count: 58
-    messages_start: 0756
-    messages_end: 0813
+    messages_start: 0757
+    messages_end: 0814
     boundary_reason: source-editorial-chapter
   - sequence: 012
-    file: shard-012_messages-0814-0854.md
+    file: shard-012_messages-0815-0855.md
     legacy_path: canons/ASCENDANT/transcripts/sessions/2026-10-16/Chapter_97_Primordial_Proof_Chairs_and_Assassin_Training.md
     source_original_name: Chapter_97_Primordial_Proof_Chairs_and_Assassin_Training.md
+    legacy_byte_start: 0
+    legacy_byte_end: 38770
     git_blob: f902287217c475a7aeea7df333eb66c1b3f59140
     bytes: 38770
     sha256: ba926a164f37b0081c73f9b7b4502141666bb0d35e7791f6b5985e4c156bd46a
     message_count: 41
-    messages_start: 0814
-    messages_end: 0854
+    messages_start: 0815
+    messages_end: 0855
     boundary_reason: source-editorial-chapter
   - sequence: 013
-    file: shard-013_messages-0855-0900.md
+    file: shard-013_messages-0856-0901.md
     legacy_path: canons/ASCENDANT/transcripts/sessions/2026-10-16/Chapter_98_Girlfriend_Status_and_Court_Lines.md
     source_original_name: Chapter_98_Girlfriend_Status_and_Court_Lines.md
+    legacy_byte_start: 0
+    legacy_byte_end: 58283
     git_blob: 8fd389df98cc07b33edc6de0803a95a57d9d13e1
     bytes: 58283
     sha256: 4d5ae8cd1bed30bae9e2fe0426de45cadd97f95107e39c41d9d2ca8b604ca4e1
     message_count: 46
-    messages_start: 0855
-    messages_end: 0900
+    messages_start: 0856
+    messages_end: 0901
     boundary_reason: source-editorial-chapter
   - sequence: 014
-    file: shard-014_messages-0901-0934.md
+    file: shard-014_messages-0902-0935.md
     legacy_path: canons/ASCENDANT/transcripts/sessions/2026-10-16/Chapter_99_Murderability_and_Mine.md
     source_original_name: Chapter_99_Murderability_and_Mine.md
+    legacy_byte_start: 0
+    legacy_byte_end: 33817
     git_blob: ae0cf918ac41a9b5380143ada3237de118a12728
     bytes: 33817
     sha256: 9ea7064f35aa2a1897c4bb2badd9decbeb1d07af8cc3b64ede6ee2af400b7854
     message_count: 34
-    messages_start: 0901
-    messages_end: 0934
+    messages_start: 0902
+    messages_end: 0935
     boundary_reason: source-end
