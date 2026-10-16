@@ -39,3 +39,15 @@
 ## Knowledge boundaries
 - Knows Phill has multiple partners and broad good communication with them; does not know private partner-chat wording unless told.
 - Knows only observed/disclosed portions of Phill's mechanics, not hidden skill text or internal architecture by inference alone.
+
+
+---
+
+## Currentization — ALT-SYNC-20261017-016
+- **Phill relationship:** explicit boyfriend/girlfriend and reciprocal partners; mutual love has been declared through private Vex-chat and aloud in private. “Umby” remains private for Phill.
+- **Partner integration:** Umbra wants an official meeting with Phill's existing partners focused on communication, boundaries, respect, comfort and avoiding neglect. She is not a secret or side arrangement.
+- **Ordinary preferences:** quiet evenings, reading, gardens, private affection and good paperwork: clear records, useful reports and efficiently organized information.
+- **Origin:** Second-Era dark elf from an ordinary subterranean mining settlement; quiet, bookish childhood; family losses were gradual. The Court grew from her response to fragmented professional knowledge and preventable information failures, not conquest ambition.
+- **Shadow Realm:** Umbra identifies the Shadow Realm as her greatest personal creation, distinct from the people-built Court. Her private affinity for shadows is summarized by: “They never demanded that I be seen.”
+- **Guardian/Veil:** during the second date she publicly styled Vex “Guardian of the Veil of Shadows.” The Office now has administrative scaffolding, but no supernatural Veil or System title is established.
+- **Training:** Umbra agreed to teach Phill her professional discipline, beginning with one-on-one assessment. Duration is unfixed; no later duel or opponent is scheduled.
