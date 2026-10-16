@@ -1,0 +1,83 @@
+name: Ingest 2026-10-16 transcript
+on:
+  push:
+    branches: [maintenance/ingest-20261016-transcript]
+permissions:
+  contents: write
+jobs:
+  ingest:
+    if: github.actor != 'github-actions[bot]'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Build immutable transcript package
+        shell: python
+        run: |
+          import hashlib, pathlib, re, subprocess
+          root = pathlib.Path('.')
+          base = pathlib.Path('canons/ASCENDANT/transcripts/sessions/2026-10-16')
+          pkg = base/'TX-ASC-20261016-001'
+          pkg.mkdir(parents=True, exist_ok=True)
+          rows = [
+            ('Chapter_86_Cuddles_Archery_and_Prey.md',0,67),
+            ('Chapter_87_Cheese_for_Primordials.md',68,119),
+            ('Chapter_88_Wyrmgod_and_the_Shape_of_Authority.md',120,201),
+            ('Chapter_89_Eggbert_Breakfast_and_Superior_Bows.md',202,289),
+            ('Chapter_90_The_Authority_Tasting_Club.md',290,415),
+            ('Chapter_91_A_Suit_for_Umbra.md',416,495),
+            ('Chapter_92_Dinner_with_the_Mistress_of_Shadows.md',496,567),
+            ('Chapter_93_Gardens_Memo_Snakes_and_Umby.md',568,643),
+            ('Chapter_94_The_Reading_Nook.md',644,705),
+            ('Chapter_95_Umbra_in_a_Box.md',706,755),
+            ('Chapter_96_Romance_Without_Riddles.md',756,813),
+            ('Chapter_97_Primordial_Proof_Chairs_and_Assassin_Training.md',814,854),
+            ('Chapter_98_Girlfriend_Status_and_Court_Lines.md',855,900),
+            ('Chapter_99_Murderability_and_Mine.md',901,934),
+          ]
+          parts=[]; combined=hashlib.sha256()
+          for i,(name,a,b) in enumerate(rows,1):
+            src=base/name
+            data=src.read_bytes(); combined.update(data)
+            out=f'shard-{i:03d}_messages-{a:04d}-{b:04d}.md'
+            (pkg/out).write_bytes(data)
+            blob=subprocess.check_output(['git','hash-object',str(src)],text=True).strip()
+            parts.append((i,out,name,blob,len(data),hashlib.sha256(data).hexdigest(),b-a+1,a,b))
+          lines=[
+            'schema: pathweave-transcript-package/v1','transcript_id: TX-ASC-20261016-001','canon: ASCENDANT','date: 2026-10-16',
+            'title: Cuddles, Authority, and Umbra second date','classification: exact_normalized','status: immutable','canon_effect: evidence_only',
+            'legacy_compatibility: true',f'combined_sha256: {combined.hexdigest()}','notes: |',
+            '  User-supplied de-duplicated raw conversation transcript covering cleaned messages 0000–0934.',
+            '  Fourteen editorial chapter boundaries are retained as context-coherent retrieval shards. Only',
+            '  immediately consecutive byte-for-byte duplicate message blocks were removed by the supplied export;',
+            '  non-consecutive repetition was preserved. This package supplies exact source for the CP016→CP017',
+            '  span and resolves the compacted live-spool intervals tracked by ALT-COVERAGE-REPAIR-20261016-008.',
+            'sharding:','  source_shards: 14','  preserve_source_boundaries: true','  range_basis: source-cleaned-message-ordinal-zero-based','parts:'
+          ]
+          for i,out,name,blob,nbytes,sha,count,a,b in parts:
+            lines += [f'  - sequence: {i:03d}',f'    file: {out}',f'    legacy_path: canons/ASCENDANT/transcripts/sessions/2026-10-16/{name}',f'    source_original_name: {name}',f'    git_blob: {blob}',f'    bytes: {nbytes}',f'    sha256: {sha}',f'    message_count: {count}',f'    messages_start: {a:04d}',f'    messages_end: {b:04d}',f'    boundary_reason: {"source-end" if i==len(parts) else "source-editorial-chapter"}']
+          (pkg/'manifest.yaml').write_text('\n'.join(lines)+'\n',encoding='utf-8')
+
+          p=pathlib.Path('canons/ASCENDANT/transcripts/packages.yaml')
+          s=p.read_text()
+          if 'TX-ASC-20261016-001' not in s:
+            marker='active_spool:\n'
+            entry=('  - order: 008\n    id: TX-ASC-20261016-001\n    date: 2026-10-16\n'
+                   '    manifest: transcripts/sessions/2026-10-16/TX-ASC-20261016-001/manifest.yaml\n')
+            s=s.replace(marker,entry+marker)
+          s=re.sub(r'(active_spool:\n  id: TX-ASC-LIVE-001\n  path: ).*',r'\1canons/ASCENDANT/12_LIVE_RAW_TRANSCRIPT_PART6.md',s)
+          if 'GAP-ASC-20261016-001' not in s:
+            s += ('  - id: GAP-ASC-20261016-001\n    path: transcripts/gaps/GAP-ASC-20261016-001.yaml\n'
+                  '    status: resolved\n    resolved_by: TX-ASC-20261016-001\n')
+          p.write_text(s)
+
+          gap=pathlib.Path('canons/ASCENDANT/transcripts/gaps/GAP-ASC-20261016-001.yaml')
+          gap.write_text('''schema: pathweave-transcript-gap/v1\nid: GAP-ASC-20261016-001\ncanon: ASCENDANT\nstatus: resolved\ndate_recorded: 2026-10-16\ncoverage_repair: ALT-COVERAGE-REPAIR-20261016-008\nmeaning: CP016→CP017 live-spool compacted intervals formerly lacked exact literal coverage.\nresolved_by: TX-ASC-20261016-001\nresolution_note: User-supplied de-duplicated exact transcript covers cleaned messages 0000–0934 across the complete CP016→CP017 session span.\n''')
+      - name: Commit generated package
+        run: |
+          git config user.name github-actions[bot]
+          git config user.email 41898282+github-actions[bot]@users.noreply.github.com
+          git add canons/ASCENDANT/transcripts
+          git commit -m "Package 2026-10-16 ASCENDANT transcript" || exit 0
+          git push
