@@ -1,0 +1,23 @@
+name: Repair package 007 completeness
+on:
+  push:
+    branches: [maintenance/ingest-20261016-transcript]
+permissions:
+  contents: write
+jobs:
+  repair:
+    if: github.actor != 'github-actions[bot]'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: {fetch-depth: 0}
+      - run: |
+          python .github/scripts/fix_package007.py
+          git rm .github/workflows/fix_package007.yml .github/scripts/fix_package007.py
+          python .github/scripts/validate_pathweave.py
+      - run: |
+          git config user.name github-actions[bot]
+          git config user.email 41898282+github-actions[bot]@users.noreply.github.com
+          git add canons/ASCENDANT
+          git commit -m "Restore complete package 007 shard coverage"
+          git push
