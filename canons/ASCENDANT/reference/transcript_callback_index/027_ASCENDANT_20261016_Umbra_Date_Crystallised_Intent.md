@@ -1,7 +1,7 @@
 # Transcript Callback Index — ASCENDANT Chunk 027
 
 **Source package:** `TX-ASC-20261016-001`
-**Coverage:** shards 006–009, source-cleaned messages 0416–0705.
+**Coverage:** shards 006–009, source-cleaned messages 0417–0706.
 **Status:** retrieval reference; not canon authority.
 
 ## Preparing for Umbra's second date

@@ -1,7 +1,7 @@
 # Transcript Callback Index — ASCENDANT Chunk 025
 
 **Source package:** `TX-ASC-20261016-001`
-**Coverage:** shards 001–003, source-cleaned messages 0000–0201.
+**Coverage:** shards 001–003, source-cleaned messages 0001–0202.
 **Status:** retrieval reference; not canon authority.
 
 ## Remote archery / Art cuddle
