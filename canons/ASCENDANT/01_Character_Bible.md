@@ -1275,3 +1275,33 @@ Vex Inc is now System-recognized and active. Current roles: Phill Founder Direct
 ### Liora's original party
 - Liora 224 / frontliner 227 / Tavian 221 / support 218 entered Nevermore together at Floor 1 and have climbed continuously as a normal four-person progression party. Their goal is to push as deep as reasonably possible, gain levels/rewards/Records and improve as a team. No special Floor-26 faction mission is established.
 - Frontliner/support names, races, exact classes/skills and personal histories remain unestablished.
+
+
+---
+
+## ASCENDANT Currentization — ALT-SYNC-20261017-016
+
+### Umbra / Mistress of Shadows
+Umbra is a Second-Era dark elf from an ordinary subterranean mining settlement/city. Her mother kept mining-consortium records, her father maintained surveying equipment, and she had a younger sister. Before the System she was quiet and bookish, climbed forbidden places and hid in maintenance passages with books and stolen food; stealth began partly as avoiding chores. Integration made stealth/mobility/darkness survival tools. Her later family losses were gradual rather than a single revenge catalyst.
+
+Umbra chose assassination because its discipline, preparation and pre-fight problem-solving suited her. The early profession's fragmented information, unreliable contracts and disposable killers offended her sense of efficiency. A decisive institutional lesson came when three independent assassins targeted the same person without sharing knowledge; all died although their combined information could have succeeded. The Court grew from her conclusion that knowledge must survive its holder, training must be systematic, contracts independently evaluated and an organization must owe obligations to its assassins. She prefers distributed presence (“doors”) over territorial empire; local Courts/Judges and professional memory support that model.
+
+The **Shadow Realm is the greatest thing Umbra says she ever made, not the Court**: the Court came from people; the Shadow Realm came from her. Her Path developed from darkness to shadow to something beside ordinary reality, with shadows eventually functioning as paths/doors across vast distances. She cultivated public mystery because reputation can save lives, while privately retaining her love of books, gardens and quiet evenings. Her personal summary of shadows' early appeal is: **“They never demanded that I be seen.”**
+
+### Current Phill relationship / knowledge
+Umbra and Phill are explicitly **girlfriend/boyfriend and partners**. They mutually said **“I love you”** first through private Vex-chat during their second-date Court patrol and later repeated it aloud in private at Umbra's residence. “Umby” remains a private nickname accepted for Phill. Umbra wants an official meeting with Phill's other partners centered on boundaries, communication, consent, respect, comfort/jealousy and avoiding neglect; nobody is required to pretend comfort.
+
+Umbra likes **good paperwork**: clear records, useful reports and efficiently organized information. During the second date she and Phill accidentally/administratively developed the Office of the Veil of Shadows around Vex's joking Guardian title. This does not create a supernatural Veil or System title. Umbra's affection does not reduce her independence, professional judgment or consent boundaries.
+
+Umbra knows the simulated-Jake trauma Phill disclosed, the demonstrated crystallised-intent technique, the tested Desolation containment setup, and the observed/disclosed portions of Phill's Nascent Personal Authority. She does not thereby know hidden mechanics or internal architecture not shown/told.
+
+### Professional / romantic boundary
+Personal relationship does not transfer Court information, professional permission or operational access. Accidental disclosure is not permission to exploit. Direct conflicts should be disclosed/recused where possible; neither uses intimacy to bypass professional refusal or interrogates reactions for protected contract facts. The protected-inner-circle warning protocol and grief-driven client-identity boundary recorded in the Relationship Map remain controlling.
+
+
+
+### Umbra knowledge additions from the second date
+- Phill told Umbra about a System simulation of Jake on a hypothetical assassin path, presented at peak C-grade for a death-match scenario while real Jake watched. Phill explained that he temporarily suppressed/sealed conscience and empathy while remaining internally aware, defeated the simulation within seconds, then restored those faculties and collapsed from the emotional aftermath. On waking, the relevant skill had evolved so he could not use that same self-suppression route again. The exact skill name is unestablished and must not be invented.
+- Umbra knows Phill experiences the simulated event as seeing his best friend die and remembers the simulated Jake's fear. She also knows Phill and real Jake have discussed the event more than once.
+- Without naming personnel, Umbra told Phill the Court has at least one C-grade professional she believes could create circumstances in which Phill dies, but none she would confidently send expecting reliable success and return after the first meaningful attack fails.
+- Phill told Umbra his second serious fight with her was far from all-out and that he withheld core/lethal tools because his full toolkit frightens him. Umbra treats that warning seriously without treating it as authority over her choices.

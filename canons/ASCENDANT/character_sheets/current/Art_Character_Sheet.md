@@ -47,3 +47,12 @@ Established icon: **🏹**.
 
 ## Portrayal
 Warm and affectionate but not soft-headed; practical about painful decisions, attentive to power imbalance, process and people as individuals rather than metrics.
+
+---
+
+## Currentization — ALT-SYNC-20261017-016
+- On Nevermore Floor 32, Art and Phill completed an agreed unarmed spar with no external friction. Both adapted to momentum-dominated movement.
+- Art voluntarily accepted a spinning contest, conceded and asked Phill to stop. Phill stopped immediately and brought them to a controlled stop.
+- Art explicitly said she was not upset, had fun, and that Phill stopped when asked.
+- After recovery Phill held Art curled in his arms in the recurring conjured chair.
+- Art reaffirmed **“good little elf”** as her preferred established affectionate callback over replacing it with “pretty little elf.”

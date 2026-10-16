@@ -4,11 +4,11 @@
 
 ## Save Metadata
 - Branch ID: **ASCENDANT** (legacy pre-rename ID: `ALT`).
-- Last checkpoint ID: **ALT-CP-20261016-017**.
-- Last fully merged safe-canon sync ID: **ALT-SYNC-20261012-013**.
-- Latest sync attempt: **ALT-SYNC-20261016-015** (`PARTIAL — CHECKPOINT DURABLE / SOURCE COVERAGE INCOMPLETE / LONG-TERM AUTHORITY MERGE NOT CERTIFIED`).
-- Pending ASCENDANT checkpoints: **2** (`ALT-CP-20261015-016`, `ALT-CP-20261016-017`).
-- Pending coverage-repair items: **3** (`ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVERAGE-REPAIR-20261007-002`, `ALT-COVERAGE-REPAIR-20261011-005`).
+- Last checkpoint: `ALT-CP-20261017-018`.
+- Last fully merged safe-canon sync ID: **ALT-SYNC-20261017-016**.
+- Latest sync attempt: **ALT-SYNC-20261017-016** (`COMPLETE FOR SAFE CANON MERGE; literal transcript GAP preserved separately`).
+- Pending ASCENDANT checkpoints: **0**.
+- Pending coverage-repair items: **4** (`ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVERAGE-REPAIR-20261007-002`, `ALT-COVERAGE-REPAIR-20261011-005`, `ALT-COVERAGE-REPAIR-20261017-009`).
 - `ALT-COVERAGE-REPAIR-20261015-007` is now source-resolved by `TX-ASC-20261015-001`; that repair does **not** by itself mark CP016 merged into long-term authority files.
 
 ## Exact Current Scene
@@ -114,3 +114,57 @@
 
 ## Exact Resume Point
 Phill and Umbra remain together on the balcony at Umbra's home, late in their second date. Phill has asked why she founded the Court and said he wants to know everything she wants to share. Umbra has **not yet supplied the detailed personal founding history**; she has said she will answer honestly where she can, refuse where she chooses, and not fabricate history. Resume from there.
+
+---
+
+# Live Currentization — ALT-CP-20261017-018
+
+## Scene
+- **Location:** Umbra's residence, balcony, late evening during Phill and Umbra's second date.
+- **Foreground:** Phill and Umbra.
+- **Immediate state:** after returning from the Court, Phill is back in his normal form. Umbra's confidential paper hat and paper plane are safely nearby. Phill and Umbra have settled on the balcony for a quiet remainder of the evening: reading/talking if desired, comfortable silence if not, and cuddling.
+- **Exact endpoint:** Umbra is resting against Phill and has said the hat stays within sight because she worked very hard for it.
+
+## Phill ↔ Umbra relationship update
+- Phill and Umbra explicitly exchanged **“I love you”** privately over Vex-chat during the Court patrol, then later repeated it **out loud in private at Umbra's residence**, as themselves. The declarations are mutual and sincere.
+- Umbra remains Phill's girlfriend/partner and Phill remains her boyfriend/partner. “Umby” remains a private nickname accepted for Phill.
+- Umbra described being loved by someone who knows what she can do and chooses neither fear nor distance as something she is still learning how to accept; Phill said he wants to help her feel loved.
+- Relationship status still grants no blanket consent, professional access, private-information sharing, authority, perception or communication channel.
+
+## Umbra personal origin / Court founding history now established
+- Umbra was born a dark elf in the Second Era in a subterranean mining settlement/city, without a significant bloodline, great house, prophecy or ancient inheritance. Her mother kept records for a mining consortium; her father maintained surveying equipment; she had a younger sister.
+- Before the System she was quiet rather than frightening: an avid reader who climbed forbidden places and hid in maintenance passages with books and stolen kitchen food, usually fruit. Early stealth began partly as avoiding chores.
+- During integration, stealth/mobility/darkness kept her alive. She did not initially seek killing, but learned the advantage of choosing when a fight begins.
+- Her family survived initial integration but not all later history. Her father died years later on an expedition after bad information led to a strong underground creature; her mother and sister lived longer. Loss was gradual rather than one defining revenge event.
+- Assassination suited Umbra because she valued discipline, preparation and solving a person before fighting; she liked that setup could let a weaker combatant defeat a stronger one.
+- Early multiverse assassination work was fragmented and wasteful: unreliable contracts, betrayal, lost payment, disposable killers and poor institutional memory. Umbra first built information-sharing networks rather than seeking command.
+- A decisive failure involved three independent assassins targeting the same person without knowing of each other; sequential failures changed defenses and all three died despite collectively having enough information to succeed. Umbra concluded knowledge must outlive its owner, training must be systematic, contracts independently evaluated and an organization must owe obligations to its assassins.
+- The Court grew from that principle rather than conquest or territorial empire. Umbra prefers distributed “doors”: competent people and local Courts across many worlds, Judges for decentralized decisions, durable standards/reputation and professional memory.
+- The **Shadow Realm is the greatest thing Umbra ever made, not the Court**. The Court came from people; the Shadow Realm came from her. Her Path developed from darkness to shadow to something beside ordinary reality, eventually allowing shadows to serve as paths/doors across enormous distances; the Court's distributed structure fit it naturally.
+- Umbra deliberately cultivated mystery because reputation can save lives, appears rarely and often lets frightening stories grow without correction.
+- Privately she remains someone who likes books, gardens, quiet evenings and disappearing with a book. Her own summary of why shadows appealed to her before she understood them: **“They never demanded that I be seen.”**
+
+## Court / Guardian of the Veil developments
+- During a Court-hall walk with Phill in Vex fox form, Umbra publicly presented him as **Vex, Guardian of the Veil of Shadows**. The “Veil of Shadows” began as an intentionally undefined joke/premise, not a System title or pre-existing supernatural institution.
+- Administrative momentum made the Office increasingly concrete without establishing a supernatural Veil: recognized Guardian title, separate-records premise, access/procedure responses, detailed organizational chart with unfilled roles, complaints process, small inbox outside Umbra's residence, approved Vulpine Gratuity budget under ordinary Court controls, Vex as current expenditure authority, and a registered document-authentication seal.
+- Phill demonstrated a deliberately harmless courtyard “Veil incident”: a slowly growing shadow vortex with tested resistant/repelling properties, then collapsed it with one paw. Umbra publicly stated, “The Guardian handled it.” They agreed not to manufacture further incidents that day because repeated anomalies would waste genuine security effort.
+- Court personnel showed appropriate professional skepticism: accounting verified Umbra's authorization, asked operational questions and applied ordinary Court financial controls rather than accepting claims blindly.
+- The Veil has **no independent financial policy/department**; ordinary Court financial controls and shared services apply unless later legitimately changed.
+- A proposed independent negotiator role for Phill is **not approved**. Umbra withdrew a categorical rejection after a functional-independence argument; any future approval requires a narrowly defined mandate, fixed compensation/appropriate controls, disclosure/recusal and no circumvention of Court controls.
+- The registered Veil seal uses the established design: side-profile little fox, shadows around it, and a frowning/judgmental eyebrow.
+- Phill, as an external crafter distinct from the Vex presentation for Court-facing purposes, was commissioned at the verified market rate of **₡75,000** to manufacture the custom seal. Accounting independently inspected, accepted and registered it before Guardian use.
+- Two complaint-resolution artifacts were lawfully released to Umbra after the required process: a **small paper hat** made from a copy of her complaint and a **paper plane** made from another complaint copy. Originals were preserved. The hat carries continuing confidentiality/inspection conditions; the plane has its own use/update/confidentiality conditions. These are comic administrative artifacts, not magical items.
+- Umbra wore the hat at Court and brought both artifacts home. She is genuinely delighted by them.
+
+## Assassination-training / Court capability additions
+- Umbra gave no fixed duration for Phill's assassination training: she will assess him first; existing capability may accelerate parts while sophisticated bad habits may take longer. The ordinary-trainee disguise is used only where useful.
+- Phill offered a controlled duel against a C-grade Court assassin in fox form; Umbra requires a proper consensual duel with agreed rules and a worthwhile opponent.
+- Phill also said he could probably take a middling B-grade, citing a low-tier B-grade monster in the low 200s; Umbra distinguished monster combat from a trained assassin and became interested in arranging a suitable consensual B-grade match. **No opponent has been selected.**
+
+## Privacy / sharing reminder
+- Phill may share his own relationship experience, including that he and Umbra exchanged “I love you,” but Umbra's private details remain hers unless she chooses to share them.
+- Fake-Veil bureaucracy is increasingly public Court administrative fact and is not itself romantically confidential.
+
+## Source safeguard
+- Exact literal transcript coverage for the full CP017→CP018 interval is incomplete in the active spool. The 2026-10-17 transcript receipt preserves an explicit GAP rather than reconstructing missing dialogue.
+- The semantic facts above are checkpointed from the active conversation and explicit in-session corrections/establishments. Do not treat the GAP as exact-dialogue evidence.

@@ -694,3 +694,35 @@ loor-95 timeskip progression: Class **349**, Profession **343**, Race **346**.
 - **Palimpsest Arcana — demonstrated structural vocabulary expansion:** after directly observing and understanding Tavian's Force structures, Phill reproduced bounded Force-like *behaviors* with his own Arcane mana: compact barriers, tiny floating planes/platforms, vector redirection, guided/curved projectiles, relative-position planes and low-force control effects. This is the existing learn-the-structure principle in action; it does **not** grant Force or Air affinity, Tavian's skill, staff conditioning, Records, conceptual dominion or authority.
 - Current mouse-scale equipment includes **Trailmouse Mantle — Rare** and **Trailmouse Provision Pouch — Uncommon**. The mantle is a self-sizing weather-resistant cloak with mild environmental protection, subtle anti-fall anchoring/grip, tiny inner pocket and Scout-chosen Liora ranger insignia. The pouch keeps a small quantity of ordinary food/gathered materials dry/fresh and has mild anti-loss anchoring. Neither is established as a meaningful C-grade combat amplifier.
 - The real System evolution in the Tavian teaching sequence belongs to **Tavian**, not Phill: `[Vector Cage]` evolved into `[Vector Dominion] — Rare`.
+
+
+---
+
+## ASCENDANT Mechanics Currentization — ALT-SYNC-20261017-016
+
+### Nascent Personal Authority — Principle-Bound
+Phill has demonstrated direct, unstructured **Authority** expression distinct from ordinary mana, intent, affinity, skill, connection and conceptual-understanding channels. Its source is Phill's own Record-derived standing expressed through understanding/intent; discovery did **not** establish an external investiture, new affinity, Domain, Title or discrete System skill.
+
+Demonstrated low-stakes expressions include friction/gravity manipulation, moving objects, persistent/procedural instructions and optimization-like assertions. Semantic intent matters more than literal wording. Poor understanding, competing Authority, superior Records/Domains and System restrictions can resist or defeat an assertion.
+
+During a consensual Authority contest with Artemis, Phill learned to defend the smallest invariant an opponent must change to win and to distinguish standing/capacity from entitlement/permission. System recognition identified **Nascent Personal Authority — Principle-Bound** with foundational principle **A Path Is Not Permission**.
+
+Durable principle boundaries:
+- standing/capacity do not alone establish entitlement;
+- connection does not grant ownership;
+- permission is scoped;
+- consent to contest is not consent to defeat;
+- defeat does not erase agency;
+- power is not proof.
+
+Phill may contest foreign assertions through Standing, Relevance, Scope, Premise and Choice. This is **not** universal anti-Authority, immunity to superior standing, universal jurisdiction, a requirement that impersonal physics obtain consent, a right to reject disliked consequences, or proof Phill's own assertions are legitimate.
+
+### Crystallised intent
+Phill has a completed years-developed technique/project called **crystallised intent**. It stores pre-decided intent for later application to a target. A demonstrated `return` marble shattered on a tossed book and caused the book to freeze/return to hand. The intent fails if the requested action requires more than it can supply; it is not freely rewritten after crystallisation, though another crystallised intent or the user's own intent may layer with it. Arrows/throwing knives are plausible applications.
+
+### Demonstrated Desolation containment
+Small triangular devices have demonstrated threshold momentum removal and, in a four-device square, containment against Umbra's attempted movement/escape including a shadow/dark-realm transition she tried. Umbra eventually conceded the consensual challenge. This proves the tested setup against tried methods, not universal impossibility. Spoken release passphrase: **`please`**. Exact hidden mechanics remain unestablished to observers unless learned in-story.
+
+### Values preserved
+No checkpoint in this sync establishes new Race/Class/Profession levels or a new Transcendence count. Existing explicit stat-sheet values remain controlling. Stable demonstrated cognition remains **1,024 threads**.
+

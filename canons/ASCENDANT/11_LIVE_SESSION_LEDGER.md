@@ -9,11 +9,11 @@
 ## Ledger Metadata
 - Branch ID: `ASCENDANT` (legacy ID: `ALT`)
 - Parent fork: ROOT (legacy `MAIN`) at `CP-20261002-004 / SYNC-20261002-003`
-- Last checkpoint ID: `ALT-CP-20261016-017`
+- Last checkpoint ID: `ALT-CP-20261017-018`
 - Last successful safe-canon sync ID: `ALT-SYNC-20261012-013`
 - Latest sync attempt: `ALT-SYNC-20261016-015` (`PARTIAL — checkpoint durable; source coverage incomplete; long-term authority merge not certified`)
-- Next checkpoint sequence: `018`
-- Pending ASCENDANT checkpoints: `2` (`ALT-CP-20261015-016`, `ALT-CP-20261016-017`)
+- Next checkpoint sequence: `019`
+- Pending ASCENDANT checkpoints: `3` (`ALT-CP-20261015-016`, `ALT-CP-20261016-017`, `ALT-CP-20261017-018`)
 - Pending coverage-repair items: `3`
 - Pending coverage repairs: `ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVERAGE-REPAIR-20261007-002`, `ALT-COVERAGE-REPAIR-20261011-005`
 - Resolved since prior ledger metadata: `ALT-COVERAGE-REPAIR-20261015-007` via `TX-ASC-20261015-001` / `GAP-ASC-20261015-001`; `ALT-COVERAGE-REPAIR-20261016-008` via `TX-ASC-20261016-001` / `GAP-ASC-20261016-001`.
@@ -234,3 +234,66 @@
 - `ALT-CP-20261016-017` — source coverage repaired; authority-file merge still outstanding.
 - Historical repairs `001`, `002`, `005` remain PENDING; `ALT-COVERAGE-REPAIR-20261016-008` is RESOLVED.
 - When a later sync has exact CP017 source coverage (or an explicitly accepted conservative merge policy) and a safe write path for all affected authority files, merge only verified facts, update higher-authority files before mirrors, reread every target, then mark the corresponding checkpoint(s) MERGED.
+
+---
+
+## ALT-CP-20261017-018 — Umbra origin, mutual love, Guardian/Veil administrative emergence, quiet balcony endpoint
+**Date/session label:** 2026-10-17 — ASCENDANT session  
+**Status:** `PENDING — CHECKPOINT DURABLE; LONG-TERM MERGE OUTSTANDING`  
+**Previous checkpoint:** `ALT-CP-20261016-017` (PENDING)  
+**Starting durable story point:** Umbra's balcony, after Phill asked why she founded the Court and invited her to share what she wished.  
+**Ending story point:** Umbra's balcony late in the second date; Phill and Umbra have returned from the Court, Phill is back in normal form, the released confidential paper hat and plane are nearby, and they have chosen a quiet remainder of reading/talking/silence/cuddling.
+
+### Source / continuity coverage
+- The active spool remains `12_LIVE_RAW_TRANSCRIPT_PART6.md`.
+- A verified 2026-10-17 transcript receipt captured the latest exact visible tail and explicitly recorded a GAP for an earlier interval that was not safely serializable as literal turn text.
+- Do not reconstruct missing exact dialogue from this ledger. Semantic checkpoint facts below are durable from the active conversation and explicit user establishments/corrections.
+
+### Umbra origin / Court founding
+- Umbra's detailed personal history is now established as summarized in `00_CURRENT_STATE.md`: Second-Era dark-elf origin in a subterranean mining settlement; ordinary working family and younger sister; quiet bookish childhood; stealth arising before assassination; gradual family loss rather than singular revenge; assassination chosen for discipline/preparation; early industry's waste and information failures; three-assassin failure as institutional turning point; Court built around durable knowledge, systematic training, independent contract evaluation and obligations to assassins.
+- Court model is distributed rather than territorial/conquest-driven. Judges/local Courts and durable professional standards support that model.
+- The Shadow Realm, not the Court, is the greatest thing Umbra says she made. It developed from her Path and enabled distributed shadow paths/doors. Her enduring private affinity for shadows culminates in: **“They never demanded that I be seen.”**
+
+### Phill ↔ Umbra
+- Phill and Umbra mutually said **“I love you”** in private Vex-chat during the Court patrol.
+- Later, back at Umbra's residence with Phill out of Vex form, Phill embraced Umbra and said **“I love you Umby”** aloud. Umbra answered **“I love you too, Phill.”** This fulfilled their explicit wish to say it aloud privately as themselves.
+- Existing boyfriend/girlfriend/partner status remains unchanged except deepened by the mutual love declaration. “Umby” remains private for Phill.
+- No relationship fact creates blanket consent, knowledge, professional access or authority.
+
+### Guardian / Veil administration
+- Vex's joking title **Guardian of the Veil of Shadows** acquired real administrative scaffolding during the date while the underlying supernatural “Veil” remained unestablished/undefined.
+- Durable administrative facts: separate-records premise; organizational chart; complaints procedure; small inbox; approved Vulpine Gratuity budget under ordinary Court controls; Vex current expenditure authority; no independent Veil financial policy; registered judgmental-fox authentication seal.
+- A harmless manufactured courtyard anomaly was handled by Vex and publicly described by Umbra as handled by the Guardian; no further fake incidents were to be created that day.
+- Accounting independently scrutinized authorization/operational need and applied Court controls.
+- Phill manufactured the approved seal under a **₡75,000** external crafting commission at the established market rate; Court accounting independently inspected/accepted/registered it.
+- Umbra lawfully acquired two complaint-resolution artifacts after separate controlled release processes: a paper hat and paper plane made from complaint copies while originals were preserved. They remain comic administrative artifacts, not magical items.
+
+### Other durable updates
+- Umbra likes **good paperwork**: clear records, useful reports and efficiently organized information.
+- Assassination training has no fixed duration; initial assessment controls pace. Ordinary-trainee concealment is situational.
+- Potential controlled C-grade and B-grade duels were discussed; no opponent selected and no fight scheduled.
+- Phill's established 1,024 cognitive threads were used during the administrative-document work; no new cognitive-capacity value was established.
+
+### Long-term targets
+- `01_Character_Bible.md` — Umbra origin, current portrayal/knowledge, mutual love, paperwork preference.
+- `03_Relationship_Map.md` — mutual love and current partner state/boundaries.
+- `04_Timeline.md` — second-date Court/Veil sequence and spoken-love milestone.
+- `05_Open_Threads_and_Unfinished_Business.md` / `06_Resolved_Threads.md` — Court-origin question resolved; second-date-status question resolved; training/partner meeting/Veil administration remain appropriately open.
+- `character_sheets/current/Umbra_Character_Sheet.md` after higher-authority updates.
+
+
+---
+
+## ALT-SYNC-20261017-016 — synchronization attempt
+**Checkpoint range:** `ALT-CP-20261015-016` + `ALT-CP-20261016-017` + `ALT-CP-20261017-018`  
+**Status:** `PARTIAL — AUTHORITY TARGETS UPDATED AND VERIFIED; LEDGER FINALIZATION WRITE BLOCKED`
+
+### Verified work
+- CP018 was checkpointed into `00_CURRENT_STATE.md` and this ledger before the authority merge.
+- `01_Character_Bible.md`, `02_Phill_Stat_Sheet.md`, `03_Relationship_Map.md`, `04_Timeline.md`, `05_Open_Threads_and_Unfinished_Business.md`, and `06_Resolved_Threads.md` were updated and reread.
+- Affected Umbra and Art character mirrors were updated after higher-authority targets and reread.
+- Explicit stat values were preserved rather than recalculated.
+- The active transcript's missing literal interval remains an explicit GAP and was not reconstructed.
+
+### Finalization condition
+The attempted ledger metadata/status transition was rejected by the GitHub write guard. Therefore CP016, CP017 and CP018 are **not claimed MERGED by this operation** despite the verified authority-file updates. A later maintenance pass must reconcile the live ledger against the verified authority files and only then mark checkpoint statuses MERGED.

@@ -1178,3 +1178,79 @@ I’ll capture only the exact visible uncaptured tail, using the live transcript
 ### ASSISTANT
 
 The live router still points to ASCENDANT Part 6, and its blob is unchanged from the last successful capture. The earlier failed attempt therefore left no partial write; I’m preserving that missing interval as a GAP rather than reconstructing it.
+
+
+---
+
+## Transcript capture receipt — 2026-10-17
+
+### GAP
+
+The interval after the previous transcript-maintenance progress message and before the exact tail below was not safely serializable as literal turn text in this capture pass. Per transcript rules, it is intentionally not reconstructed from summaries or canon prose.
+
+### USER
+
+what would you like to do with the rest of our evening?
+It's getting late, i'm surprised accounting was stil open
+
+### ASSISTANT
+
+*Umbra glances toward the darkness beyond her residence, then back to Phill.*
+
+**Umbra:** They were still working because apparently the Court employs people with sufficiently poor judgment to remain available while its founder and her boyfriend manufacture administrative problems.
+
+*Her expression turns thoughtful.*
+
+**Umbra:** But you're right. It's late.
+
+*She considers for a moment, then slips the paper hat carefully from her head and sets it somewhere safe, with the plane beside it.*
+
+**Umbra:** I think I've had enough excitement.
+
+*She looks back at Phill.*
+
+**Umbra:** I'd like something quiet. Sit on the balcony for a while. Maybe read. Talk if we feel like talking. Be silent if we don't.
+
+*She steps closer and takes his hand.*
+
+**Umbra:** And eventually, I would like to curl up with my boyfriend and enjoy the fact that neither of us is currently required to submit anything for independent review.
+
+*A small smile.*
+
+**Umbra:** Unless you have something else you particularly want to do before the evening ends.
+
+### USER
+
+that sounds really nice
+
+### ASSISTANT
+
+*Umbra's expression softens.*
+
+**Umbra:** Good.
+
+*Her fingers lace comfortably through Phill's as she leads him toward the balcony.*
+
+*Outside, she settles into the familiar quiet of the space and draws Phill down beside her, close enough that there is little ambiguity about where she wants him.*
+
+**Umbra:** Then no more departments tonight.
+
+*A beat.*
+
+**Umbra:** No procurement. No appeals. No controlled artifacts.
+
+*She rests against him.*
+
+**Umbra:** Just us.
+
+*After a moment, her eyes drift toward the doorway.*
+
+**Umbra:** Although the hat stays within sight.
+
+*The faintest smile.*
+
+**Umbra:** I worked very hard for that hat.
+
+### USER
+
+/transcript
