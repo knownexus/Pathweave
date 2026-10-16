@@ -859,3 +859,322 @@ Umbra: “Come along, Vex.”
 ### ASSISTANT
 
 Got it. I’m capturing the uncaptured RP tail into the live ASCENDANT transcript spool and will verify the write before treating the tail counter as reset.
+
+
+---
+
+## Transcript capture — 2026-10-16 — visible tail continuation
+
+> **GAP / provenance receipt:** After the last durable line in this spool, a prior `/transcript` attempt produced additional visible maintenance/progress/failure messages and a substantial RP interval, but those exact message bodies are no longer all available verbatim in the current context. Per transcript rules, that unavailable interval is **not reconstructed** here. Exact capture resumes at the earliest currently available verbatim visible user/assistant turn below.
+
+### USER
+
+*i make the needed changes and resubmit*
+
+### ASSISTANT
+
+*Umbra accepts the resubmitted application with considerably more seriousness than any document concerning ceremonial fox snacks deserves.*
+
+*She reads through the amendments.*
+
+*The offending self-approval clause is gone.*
+
+*The budget period is defined.*
+
+*Phill's suspiciously profitable career as professional negotiator for himself has vanished.*
+
+*She checks the arithmetic.*
+
+*Then reads the justification again.*
+
+*Finally, she looks down at Vex.*
+
+> **Umbra:** Acceptable.
+
+*A beat.*
+
+> **Umbra:** I cannot believe I just said that.
+
+*She makes one final mark on the application.*
+
+> **Umbra:** Approved.
+
+*Her expression becomes stern.*
+
+> **Umbra:** Subject to ordinary procurement oversight. Approval of the budget does not mean you are authorized to spend arbitrarily, and any future increase requires justification.
+
+*Then her composure cracks.*
+
+> **Umbra:** There.
+
+> **Umbra:** The Veil of Shadows has its first approved budget.
+
+*She pauses.*
+
+> **Umbra:** And almost all of it is fox treats.
+
+*Her eyes narrow fondly.*
+
+> **Umbra:** You have founded the least financially responsible branch of the Court in record time.
+
+*Another beat.*
+
+> **Umbra:** Make sure they order the tiny seal.
+
+### USER
+
+-umbra: can we pop by your accounting department so i can drop it off?
+
+### ASSISTANT
+
+> 🦊 **Phill:** can we pop by your accounting department so i can drop it off?
+
+*Umbra stares at Vex.*
+
+> **Umbra:** You want to submit it physically.
+
+*A beat.*
+
+> **Umbra:** Of course you do.
+
+*Her eyes narrow as she imagines the interaction.*
+
+> **Umbra:** You want someone handling actual Court finances to receive an approved budget request from the Guardian of the Veil of Shadows for Vulpine Gratuity Considerations.
+
+*The smile arrives.*
+
+> **Umbra:** Yes.
+
+*She changes direction.*
+
+> **Umbra:** We're doing that.
+
+> **Umbra:** And I am not explaining anything unless directly necessary.
+
+*She glances down at him.*
+
+> **Umbra:** You created this department, Guardian. You may defend its budget.
+
+### USER
+
+((continue))
+
+### ASSISTANT
+
+*Umbra leads Vex onward through the Court, maintaining the perfectly ordinary demeanor of someone escorting a legitimate official to conduct legitimate administrative business.*
+
+*The fact that said official is a shadow-wreathed fox does not appear to trouble her.*
+
+*Much.*
+
+*As they near their destination, Umbra slows.*
+
+> **Umbra:** One thing.
+
+*She looks down at Vex.*
+
+> **Umbra:** I approved your request for review purposes.
+
+*A beat.*
+
+> **Umbra:** That does not obligate whoever actually handles the Court's finances to accept your accounting categories without question.
+
+*The corner of her mouth lifts.*
+
+> **Umbra:** In fact, I sincerely hope they don't.
+
+*They continue.*
+
+> **Umbra:** You wanted my people to investigate rather than blindly accept the Veil.
+
+> **Umbra:** Now you get to experience the financial version.
+
+*She stops outside the appropriate office.*
+
+*Umbra gestures toward the entrance.*
+
+> **Umbra:** After you, Guardian.
+
+*Her expression is immaculate.*
+
+> **Umbra:** Go request funding for your tiny seal.
+
+### USER
+
+*I enter the office and approach the desk*
+
+### ASSISTANT
+
+*The room is considerably less dramatic than the Guardian's arrival deserves.*
+
+*Work pauses in stages.*
+
+*One person notices the shadow fox approaching the desk.*
+
+*Another notices Umbra entering behind him.*
+
+*That produces considerably more immediate attention.*
+
+*Umbra says nothing. She simply takes up a position a short distance behind Vex, composed and observant, making it very clear that she is accompanying him rather than conducting the interaction herself.*
+
+*The person at the desk looks from Umbra to Vex.*
+
+**Court Staff:** Mistress.
+
+**Umbra:** Mm.
+
+*Their attention returns to the shadow fox standing at their desk.*
+
+*There is a brief, professional hesitation.*
+
+**Court Staff:** ...Guardian.
+
+*Umbra's eyes flick toward Vex.*
+
+> **Umbra:** It has reached accounting before us.
+
+*The staff member waits.*
+
+**Court Staff:** What can I help you with, Guardian?
+
+### USER
+
+*i make a deep reverberating shadow yip, and another small vortex appears above the desk, and a rolled scroll drops out containing my application*
+
+### ASSISTANT
+
+*The deep yip reverberates through the office.*
+
+*Above the desk, shadows rotate into a small vortex.*
+
+*The staff member immediately leans back.*
+
+*Umbra closes her eyes for half a second.*
+
+*A rolled document drops neatly onto the desk.*
+
+*The vortex disappears.*
+
+*Silence.*
+
+*The staff member looks at the scroll.*
+
+*Then Vex.*
+
+*Then Umbra.*
+
+**Court Staff:** ...Is this Veil correspondence?
+
+*Umbra's face remains perfectly composed.*
+
+**Umbra:** It is a budget application.
+
+*That somehow does not make the situation less strange.*
+
+*The staff member carefully unrolls it.*
+
+*Their eyes move across the heading.*
+
+**Court Staff:** “Vulpine Gratuity Considerations.”
+
+*Pause.*
+
+*More reading.*
+
+*Their eyes reach the requested amount.*
+
+*They look at Vex.*
+
+*Back to the application.*
+
+*Then they find Umbra's approval.*
+
+*Their expression becomes exquisitely professional.*
+
+**Court Staff:** Mistress, am I correct that this approval authorizes the request for financial processing, rather than merely acknowledging receipt?
+
+**Umbra:** Correct.
+
+*Another pause.*
+
+**Court Staff:** Understood.
+
+*They begin examining the document properly.*
+
+*Umbra privately messages Vex without so much as looking at him.*
+
+> **Umbra:** Good.
+
+> **Umbra:** They checked my authorization instead of assuming the absurd document must be legitimate because you arrived dramatically.
+
+*The staff member reaches the administrative-overhead line.*
+
+*Stops.*
+
+*Reads it again.*
+
+**Court Staff:** Guardian.
+
+*Their gaze rises.*
+
+**Court Staff:** Could you clarify the operational necessity of a tiny stamp, tiny seal, and tiny sealing wax?
+
+### USER
+
+-umbra: "Reports and documentation are handled internally by those assigned to it. This may include confidential or sensitive information, where it is essential they be confirmed as un-doctored and legitimate"
+
+### ASSISTANT
+
+> 🦊 **Phill:** Reports and documentation are handled internally by those assigned to it. This may include confidential or sensitive information, where it is essential they be confirmed as un-doctored and legitimate.
+
+*Umbra's eyes sharpen.*
+
+*Then she relays it, almost verbatim.*
+
+**Umbra:** Reports and documentation are handled internally by those assigned to the Veil. This may include confidential or sensitive information, where it is essential they be confirmed as undoctored and legitimate.
+
+*The staff member looks back down at the application.*
+
+*Specifically, at the tiny seal.*
+
+**Court Staff:** Document authentication.
+
+**Umbra:** Apparently.
+
+*They make a notation.*
+
+**Court Staff:** Then the administrative expenditure has a stated operational purpose. I'll need the appropriate procurement and recordkeeping treatment established before expenditure is released.
+
+*Umbra remains perfectly still.*
+
+> **Umbra:** Phill.
+
+> **Umbra:** You successfully justified the tiny seal.
+
+> **Umbra:** Worse, that was a reasonable answer.
+
+*The staff member continues reading.*
+
+**Court Staff:** I'll process the application through the ordinary financial controls unless the Veil has separate financial procedures.
+
+*Their eyes rise expectantly toward the Guardian.*
+
+*Umbra's gaze drops very slowly toward Vex.*
+
+> **Umbra:** Careful.
+
+> **Umbra:** This is how you accidentally acquire a finance policy.
+
+((Transcript tail is getting long — /transcript recommended.))
+
+### USER
+
+/transcript
+
+### ASSISTANT
+
+I’ll capture only the exact visible uncaptured tail, using the live transcript procedure and verifying the GitHub write before I reset the tail counter.
+
+### ASSISTANT
+
+The live router still points to ASCENDANT Part 6, and its blob is unchanged from the last successful capture. The earlier failed attempt therefore left no partial write; I’m preserving that missing interval as a GAP rather than reconstructing it.
