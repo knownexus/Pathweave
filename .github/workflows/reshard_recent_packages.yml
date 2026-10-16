@@ -1,0 +1,26 @@
+name: Reshard recent transcript packages
+on:
+  push:
+    branches: [maintenance/ingest-20261016-transcript]
+permissions:
+  contents: write
+jobs:
+  reshard:
+    if: github.actor != 'github-actions[bot]'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: {fetch-depth: 0}
+      - name: Build final tree
+        run: |
+          python .github/scripts/reshard_recent_packages.py
+          git rm .github/workflows/reshard_recent_packages.yml .github/scripts/reshard_recent_packages.py
+      - name: Validate structural invariants
+        run: python .github/scripts/validate_pathweave.py
+      - name: Commit
+        run: |
+          git config user.name github-actions[bot]
+          git config user.email 41898282+github-actions[bot]@users.noreply.github.com
+          git add canons/ASCENDANT
+          git commit -m "Reshard recent ASCENDANT transcript packages"
+          git push
