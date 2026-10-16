@@ -1413,3 +1413,15 @@ losed.
 - The combined group continued across Floor 26 using safer rocky/hard-ground routes, avoided unnecessary combat and gave a territorial `[Stonehide Ridgebeast — Level 231]` wide space. A `[Bristletail Forager — Level 206]` was fed once at distance. Rootmaw signs reinforced hard-ground routing.
 - Floor 26 was completed. Reward chests produced Stonebound Greaves (frontliner), Field Apothecary Kit (support), Compressed Gale Crystal (Tavian), Pathfinder's Quiver (Liora), and a **Trailmouse Provision Pouch — Uncommon** for Scout.
 - Liora explicitly accepted Scout into the party. Exact endpoint: at the Floor-26 reward/transition area Scout asked **`WHAT ON FLOOR 27?`**; Floor-27 content is not yet established.
+
+
+---
+
+## ASCENDANT Timeline Addendum — ALT-SYNC-20261017-016
+- CP016: Nevermore advances through Floor 32. Independent mouse ranger Scout is distinct from Phill's earlier Shroud “Scout.” Scout wins the raw sprint against Jake by 8 cm; Phill wins his raw sprint against Scout. Phill wins the valid skills-race rematch against Jake. In the interference race Mira finishes first, Phill second, Art third. Phill and Jake win the asymmetric pursuit race. Phill and Art later complete their agreed frictionless spar and recovery, ending with Art curled in Phill's arms.
+- After CP016, Phill discovers direct unstructured Authority expression and develops the recognized principle-bound state **Nascent Personal Authority — Principle-Bound / A Path Is Not Permission**. File 02 controls mechanics.
+- CP017–018: Phill and Umbra's second date moves through restaurant, gardens, Umbra's home and the Court. They become explicit boyfriend/girlfriend/partners. Umbra supplies her personal origin and Court-founding history.
+- During the Court walk, Umbra publicly styles Vex **Guardian of the Veil of Shadows**. Administrative structures accumulate around the Office without establishing a supernatural Veil or System title.
+- Phill and Umbra mutually say **“I love you”** privately through Vex-chat. Later, at Umbra's residence, they repeat the declarations aloud in private.
+- Phill manufactures the registered judgmental-fox Veil seal under a market-rate **₡75,000** Court commission. Umbra completes the controlled release processes for her complaint-copy paper hat and paper plane.
+- The current scene ends late on Umbra's balcony with Phill and Umbra choosing quiet reading, conversation or silence and cuddling; the hat and plane are safely nearby.
