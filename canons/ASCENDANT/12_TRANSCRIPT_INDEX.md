@@ -36,7 +36,8 @@ The immutable package layer does not replace the active append spool. Live trans
 2. `12_LIVE_RAW_TRANSCRIPT.md` — historical ASCENDANT live-chat segment plus receipts.
 3. `12_LIVE_RAW_TRANSCRIPT_PART2.md` — preserved historical segment with legacy headers/GAP markers.
 4. `12_LIVE_RAW_TRANSCRIPT_PART3.md` — preserved prior active spool.
-5. `12_LIVE_RAW_TRANSCRIPT_PART4.md` — **current active spool**, routed as `TX-ASC-LIVE-001` by `control/branch_registry.yaml`.
+5. `12_LIVE_RAW_TRANSCRIPT_PART4.md` — preserved prior active spool; rotated on 2026-10-16 because direct replacement would be unwieldy for lightweight capture.
+6. `12_LIVE_RAW_TRANSCRIPT_PART5.md` — **current active spool**, routed as `TX-ASC-LIVE-001` by `control/branch_registry.yaml`.
 
 Append only to the registry-designated active spool. Imported `TX-*` packages are immutable evidence.
 
