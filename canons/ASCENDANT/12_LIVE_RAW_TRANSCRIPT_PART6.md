@@ -1426,3 +1426,24 @@ Umbra: "An excellent question. The distinction could change her entire approach.
 ### USER
 
 /transcript
+
+
+---
+
+## Transcript capture receipt — 2026-10-17
+
+### GAP
+
+The visible conversation following the prior transcript boundary could not be completely serialized as exact literal turns. The uncaptured interval is preserved as a source gap; no dialogue is reconstructed.
+
+### USER
+
+/transcript
+
+### ASSISTANT
+
+((Transcript capture was blocked before the write could be verified.))
+
+### USER
+
+((try again))
