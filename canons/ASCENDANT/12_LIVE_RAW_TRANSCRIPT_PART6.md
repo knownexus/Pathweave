@@ -1505,3 +1505,31 @@ I can run that without advancing the story or changing canon.))
 ### USER
 
 /transcript
+
+---
+
+## Transcript capture — 2026-10-17 — transcript integration request
+
+### USER
+
+Combine the current live transcripts with the main transcript, and analyse the key points into the index and integrate all updates into the repo.
+
+### ASSISTANT
+
+I’ll treat the sharded transcript packages as immutable source evidence, combine the active live spool(s) with the appropriate main transcript in a derived working transcript (without overwriting originals), then extract key points into the callback/semantic index and update only canon facts supported by the combined material. I’ll start from the live README and session rules at one pinned GitHub revision, classify each new fact by authority target, then validate and verify the repo writes.
+
+### ASSISTANT
+
+The live repo confirms a crucial boundary: ASCENDANT’s active spool is Part 6, while ROOT has its own separate transcript chain. I will not concatenate ROOT and ASCENDANT story evidence across the fork. For ASCENDANT, the latest source already contains explicit capture gaps, so I’ll preserve those as gaps and only promote supported facts; the immutable package/index will be updated from verified captures, and the active spool will remain appendable.
+
+### ASSISTANT
+
+I found a real bookkeeping inconsistency to reconcile as part of this: `00_CURRENT_STATE.md` says CP016–CP018’s safe canon merge completed, and the authority files/mirrors appear to have been updated, but the live ledger still labels all three checkpoints PENDING because its finalization write was blocked. I’ll verify those targets directly before correcting the ledger, rather than blindly flipping statuses. I’ll also keep transcript provenance separate from derived interpretations and avoid inventing any text inside the recorded gaps.
+
+### ASSISTANT
+
+The recheck found stale summary text in the top-level Character Bible that contradicts the newer relationship canon (it still says Umbra and Phill are not partners). I’m correcting that at the authority source, not just the mirror. I’m also checking the dinner transcript package directly for the gifted daggers’ mechanics before deciding whether the right update is a factual entry or an explicit unresolved item.
+
+### ASSISTANT
+
+The source review confirms the distinction we need to preserve: the dinner package contains the dagger mechanics, while Part 6 contains later discussion and an explicit capture gap around the fight. I’m indexing them as separate source layers, correcting stale live-state summaries, and leaving the raw package/body untouched. I’m also going to update the callback index for both Part 5 and Part 6, because the global index currently stops its live-spool coverage at Part 4.
