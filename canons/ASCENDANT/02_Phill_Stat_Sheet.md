@@ -4,7 +4,7 @@
 
 **Purpose:** A load-bearing living mechanical reference for Phill (Mirael "Mira" Fen's partner). **Section 1 is maintained as the actual current mechanical state; Section 2 preserves chronological progression/history.** Future sessions should not need to layer later sync addenda over a stale Section 1.
 
-**Currentization:** Section 1 is verified current through ALT-CP-20261012-015 / ALT-SYNC-20261012-013 in ASCENDANT. The ALT- prefix is retained as the historical durable-ID namespace from before the story-canon rename. Older checkpoint/sync/coverage labels below remain audit history and do not cap Section 1's current state.
+**Currentization:** Section 1 is verified current through ALT-CP-20261017-019 / ALT-SYNC-20261017-017 in ASCENDANT. The ALT- prefix is retained as the historical durable-ID namespace from before the story-canon rename. This sync adds a creator/gift reference for three legendary shadow daggers made by Phill for Umbra; they are **not** in Phill's worn/carried inventory. No Race/Class/Profession levels, native attributes, resources, Free Points, Transcendence count or demonstrated cognition-thread count changed in this sync. Older checkpoint/sync/coverage labels below remain audit history and do not cap Section 1's current state.
 
 **Coverage:** Historical progression begins with Chapters 1–44c and continues through later New Canon, live checkpoints, the Floor-95 fork baseline, and the safe canon deltas recorded in **ALT-CP-20261004-003 / ALT-SYNC-20261004-003 (PARTIAL — SOURCE COVERAGE INCOMPLETE)**. **Section 1 is the living ASCENDANT mechanical state.** Current Race/Class/Profession remain Human(C) 346 / Class 349 / Profession 343; exact post-timeskip native attributes/resources/free points remain unreconciled. Phill has **nine confirmed Transcendences**, with [Instincts of the Unwritten Hunt] now the eighth, plus the persistent equipment-state layer, `[Bearer of the Unworn]`, seven stored set frameworks, the non-divine Phill↔Artemis Covenant, `[Elves]`, and the demonstrated consequence-routing/death-denial/morphology research applications. The partial-sync label reflects an unresolved raw-source coverage gap, not uncertainty about these recorded mechanical deltas. Section 2 remains chronological audit history.
 
@@ -719,6 +719,17 @@ Phill may contest foreign assertions through Standing, Relevance, Scope, Premise
 
 ### Crystallised intent
 Phill has a completed years-developed technique/project called **crystallised intent**. It stores pre-decided intent for later application to a target. A demonstrated `return` marble shattered on a tossed book and caused the book to freeze/return to hand. The intent fails if the requested action requires more than it can supply; it is not freely rewritten after crystallisation, though another crystallised intent or the user's own intent may layer with it. Arrows/throwing knives are plausible applications.
+
+### Gift record — Umbra's three legendary shadow daggers
+
+**Recipient/ownership:** Umbra. Phill made and gifted this set to her during dinner; this is a creator record, **not** an entry in Phill's personal carried/worn inventory.
+
+**Confirmed properties from exact source:** the set contains three legendary shadow daggers. Each can selectively become intangible/shadow-like, pass through shields, armour and other barriers that cannot stop intangible objects, and stop at a chosen depth (including halfway through an object). The wielder decides whether it interacts physically on each use. If the wielder has a Shadow affinity, a thrown dagger can recall to the wielder's hand from a distance.
+
+**Source:** `TX-ASC-20261016-001`, `shard-007_messages-0497-0568.md` (cleaned source messages 0497–0568).
+
+**Do not conflate:** the gifted trio is separate from the older knives Phill won from Umbra by wager. The older wager knives' current location/possession remains unresolved.
+
 
 ### Demonstrated Desolation containment
 Small triangular devices have demonstrated threshold momentum removal and, in a four-device square, containment against Umbra's attempted movement/escape including a shadow/dark-realm transition she tried. Umbra eventually conceded the consensual challenge. This proves the tested setup against tried methods, not universal impossibility. Spoken release passphrase: **`please`**. Exact hidden mechanics remain unestablished to observers unless learned in-story.
