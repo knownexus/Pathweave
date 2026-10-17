@@ -59,3 +59,7 @@
 - If the wielder has a Shadow affinity, a thrown dagger can recall to the wielder's hand from a distance.
 - Exact source: `TX-ASC-20261016-001`, `shard-007_messages-0497-0568.md` (cleaned source messages 0497–0568). Do not invent a formal item name or additional limits.
 - These do not resolve the whereabouts of the earlier wager knives.
+
+
+### Live training portrayal note — ALT-CP-20261017-020
+During Phill's ongoing 150:1 mindscape infiltration exercise, Umbra recognized her failure to search Novi after release from enemy custody. A hidden pouch-shadow wounded her and destroyed two documents. Phill supplied a healing potion and confirmed one document remained; after checking the potion, Umbra drank it and began a more cautious approach with Novi. She is still an active opponent in the simulation; no outcome has been established. Novi is an embodied novice cognitive perspective within the exercise, not a permanent separate person established outside it.
