@@ -10,10 +10,21 @@
 - **Private channel/media** stays private unless later deliberately shared.
 - When participant scope is uncertain, retrieve the exact local transcript before using the callback.
 
+## Hard identity invariant — Eve / Nevermore
+
+**Eve is Nevermore. They are one continuous person/being.** `Eve` is the intimate/personal name Phill uses for Nevermore; a manifested Eve avatar is Nevermore localized through a chosen interface, **not** a second entity, separate girlfriend, representative, employee acting on behalf of another person called Nevermore, or an avatar whose knowledge/relationships are distinct from the dungeon's.
+
+This invariant applies before scene generation whenever Eve or Nevermore is present, referenced, messaged, assigned knowledge, or treated as a relationship subject. Never portray Eve and Nevermore as two people standing in relation to one another. Institutional role language may distinguish capacities — e.g. Eve acting as Vex Inc Commercial & Partnerships Executive while Nevermore is the institutional counterparty — but that is one person occupying conflicting capacities, not two beings. Wording such as “Eve's proposal to Nevermore” must therefore be understood as an organizational/conflict-of-interest shorthand only.
+
+Identity continuity does **not** erase established information-bandwidth, consent, attention, interface, authority, or access limits. Nevermore being Eve does not mean a localized avatar must actively surface all dungeon-scale information at once, and Phill's intimacy with Eve grants no ownership or unilateral administrative authority over Nevermore.
+
+**Retrieval rule:** for live portrayal, route Eve/Nevermore first through the current Character Bible and `character_sheets/current/Nevermore_Eve_Character_Sheet.md`. The root-level `character_sheets/Nevermore_Eve_Character_Sheet.md` is long-form historical/voice context only and must not be used as a competing current-status mirror.
+
 ## High-risk callback guards
 
 | Callback | Guard |
 |---|---|
+| Eve / Nevermore identity — all callbacks | **Hard identity invariant.** Eve = Nevermore, one continuous person. A localized avatar is Nevermore localized, never a separate relationship/knowledge subject. Capacity distinctions (personal Eve, Vex Inc executive, Nevermore institutional counterparty) do not create separate beings. |
 | Minaga private exit interview / Phill→Minaga reveal — [022] | **Private/restricted.** Minaga and Phill are supported participants. Do not propagate the reveal to the Floor-32 party or other cast without later evidence. |
 | Scout continuity experiment — [023] | **Identity/mechanics sensitive.** Witness knowledge must be checked locally. Persistence while Phill acts separately does not establish a generic clone/duplicate mechanic, transferable ability, or universal knowledge that Scout=Phill. |
 | Relationship-pattern / attraction discussion — [023] | **Context-sensitive/private-by-participant.** Do not turn observations, teasing, or social nudging into a relationship status. Current Relationship Map wins. |
@@ -22,7 +33,7 @@
 | Artemis-only Jake potion-wiggle clip — [017] | **Private media.** Jake consented to private delivery to Artemis only. Do not place it in groups, public displays, or other characters' knowledge without later sharing evidence. |
 | Jake happy-selfie discussion — [017] | **Private sharing context.** Artemis having/saving it does not establish general distribution. |
 | Tickling challenge — [017] | **Scene-scoped consent.** Jake and Valdemar's acceptance applies to that proposed play context; it is not blanket future consent. |
-| Eve private affection/declarations — [014]/[015] and related chunks | **Private unless later shared.** Retrieve exact participants before allowing Mira, Art, Jake, Artemis, etc. to reference a private exchange. Current relationship authority controls status. |
+| Eve private affection/declarations — [014]/[015] and related chunks | **Private unless later shared.** Retrieve exact participants before allowing Mira, Art, Jake, Artemis, etc. to reference a private exchange. Current relationship authority controls status. Eve/Nevermore identity remains continuous throughout. |
 | Vex DMs / group messages — multiple | **Strict addressed visibility.** Sender/recipient/group membership controls message knowledge. Proximity, looking over a shoulder, infrastructure/admin status, relationship, or being discussed does not grant access. |
 | Phill Bloodline / Transcendence disclosures — multiple | **Restricted disclosure.** Use current Character Bible/stat sheet for who knows what. A transcript containing the mechanic does not grant that knowledge to characters absent from the disclosure. |
 | Villy Bloodline partition/router experiment — [006]/[007] | **Consent-scoped experiment.** Experimental permission is not standing Bloodline access, private-memory access, or reusable consent. |
