@@ -1533,3 +1533,25 @@ The recheck found stale summary text in the top-level Character Bible that contr
 ### ASSISTANT
 
 The source review confirms the distinction we need to preserve: the dinner package contains the dagger mechanics, while Part 6 contains later discussion and an explicit capture gap around the fight. I’m indexing them as separate source layers, correcting stale live-state summaries, and leaving the raw package/body untouched. I’m also going to update the callback index for both Part 5 and Part 6, because the global index currently stops its live-spool coverage at Part 4.
+
+---
+
+## Transcript capture — 2026-10-17 — latest command tail
+
+**GAP:** The preceding roleplay continuation is not reproduced verbatim in this archive. This receipt does not substitute for the missing literal dialogue and narration.
+
+### USER
+
+/transcript
+
+### ASSISTANT
+
+((The `/transcript` archive **was not updated**. The GitHub write was blocked, so I can't claim a successful capture.
+
+The current scene remains unchanged: Phill has returned through his vortex; Umbra has taken the healing potion; she and Novi are preparing another approach to retrieve the last intact document.
+
+No checkpoint, canon sync, or story advancement occurred. The uncaptured conversation tail still needs archiving.))
+
+### USER
+
+/transcript
