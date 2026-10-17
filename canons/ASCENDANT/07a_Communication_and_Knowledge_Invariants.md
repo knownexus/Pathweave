@@ -136,6 +136,24 @@ When Phill re-expresses the payload of a genuine past communicative event, recip
 - Group-chat membership and in-person group membership are different things.
 - Secrets remain secret until disclosed, observed, inferred from legitimate evidence, or otherwise learned through an established mechanism.
 
+## Continuity retrieval and OOC escalation
+
+A missing detail in the current summary or immediate context is not evidence that the detail is absent from canon, absent from a character's past, or unknown to the character.
+
+Before writing a callback or having a character discuss their history, promises, motivations, relationships or prior events, check current state and PENDING ledger changes, then the relevant authority files and exact-source transcript package/shards as needed. The callback index is a locator, not evidence authority; prefer the exact source when the wording or event matters.
+
+If retrieval does not establish the detail, keep the distinction explicit:
+
+- **Not yet found:** continue searching the relevant live source; do not turn the search gap into dialogue or character knowledge.
+- **Conflicting sources or inaccessible source:** pause OOC and explain the uncertainty.
+- **Genuinely unestablished after checking:** pause OOC and ask Phill whether he wants the detail generated before writing it into the story.
+
+Never use a character's voice to explain the assistant's missing context. Do not have a character claim “I haven't told you,” deny having a history, forget an event, refuse disclosure, or invent a new boundary/decision merely to avoid answering. Such a statement is valid only when supported as that character's actual knowledge, memory or deliberate choice by canon or the active scene.
+
+This rule does not permit hidden knowledge to leak in-story: retrieval may establish a fact as true without establishing that a character knows it. Keep world truth, character knowledge and source/retrieval status separate.
+
+---
+
 ## Relationship and consent safeguards
 
 ### 15. Relationship status never supplies missing permissions
