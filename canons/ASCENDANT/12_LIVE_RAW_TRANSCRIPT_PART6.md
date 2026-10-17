@@ -1447,3 +1447,16 @@ The visible conversation following the prior transcript boundary could not be co
 ### USER
 
 ((try again))
+
+
+---
+
+## Transcript capture — 2026-10-17 — forest infiltration scene
+
+### GAP / exact-source limitation
+
+The intervening visible roleplay turns following the prior spool boundary (including the simulated facility infiltration, shadow fox patrols, the bird's interaction with Novi, and window reconnaissance) could not be serialized in their entirety as an exact ordered literal transcript in this operation. This is an explicit coverage gap, **not** a reconstruction or a checkpoint. The immediately preceding visible command is preserved verbatim below.
+
+### USER
+
+/transcript
