@@ -1337,3 +1337,92 @@ Umbra: "You really are looking forward to making my professional life more inter
 ### USER
 
 /transcript
+
+
+---
+
+## Transcript capture — 2026-10-17 — latest exact visible tail
+
+### GAP / coverage limitation
+
+Earlier dialogue since the preceding transcript boundary is not available here as a complete exact literal sequence. It has not been reconstructed from summaries. The following recent visible messages are archived verbatim.
+
+### USER
+
+*i grin and follow*
+
+### ASSISTANT
+
+*Novice Umbra leads the way out of the second classroom, stopping at the threshold to inspect the corridor beyond.*
+
+*Umbra follows a few paces behind, letting her novice perspective take the initiative.*
+
+Novice Umbra: "Right. Before I move, I should establish what I'm trying to learn."
+
+Umbra: "Good. What is it?"
+
+Novice Umbra: "Where the observer is, or at least which direction they're watching the courtyard from. I don't actually need to cross it."
+
+Umbra: "Correct."
+
+*The novice studies the corridor. Doors lead to other rooms, and a staircase offers access to the upper floor.*
+
+Novice Umbra: "So higher viewpoints might help. But approaching a window could expose me to the observer."
+
+*She glances at Phill.*
+
+Novice Umbra: "And I would prefer not to turn the sky red before earning my kiss."
+
+*Umbra smiles.*
+
+Umbra: "Then what's your plan?"
+
+*The novice points toward the staircase.*
+
+Novice Umbra: "First, I'd like to investigate upstairs. Carefully. If I can find a window overlooking the courtyard from another angle, I might learn something about possible sightlines."
+
+Umbra: "And what will you do when you reach it?"
+
+Novice Umbra: "Stay back from the glass, examine what I can see, and decide whether approaching closer is worth the risk."
+
+*Umbra nods approvingly.*
+
+*Novice Umbra takes her first few steps down the corridor, placing her feet deliberately. She pauses at the bottom of the stairs and examines the first tread.*
+
+Novice Umbra: "I have another question."
+
+Umbra: "Of course you do."
+
+Novice Umbra: "How do I know whether a staircase will creak?"
+
+*Umbra opens her mouth, then stops.*
+
+*The novice turns toward Phill, delighted.*
+
+Novice Umbra: "Look! She's thinking before answering now!"
+
+Umbra: "I am going to start charging you for compliments."
+
+Novice Umbra: "That wasn't a compliment. It was an observation."
+
+*Umbra gives her a dry look.*
+
+Umbra: "Examine the treads, their supports, and any signs of movement. But remember, the safest way to test a noisy surface isn't always the safest way to remain unseen. Your objective determines which risks are acceptable."
+
+*The novice looks thoughtfully up the staircase.*
+
+Novice Umbra: "Then I should probably ask Phill something before I go any further."
+
+*She turns to him.*
+
+Novice Umbra: "Does the observer have to see **me personally**, or would seeing any movement I cause count? For example, a door opening or a curtain shifting?"
+
+*Umbra looks at Phill too, interested in the answer.*
+
+Umbra: "An excellent question. The distinction could change her entire approach."
+
+((Transcript tail is getting long — /transcript recommended.))
+
+### USER
+
+/transcript
