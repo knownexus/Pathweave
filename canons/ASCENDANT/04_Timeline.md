@@ -1433,3 +1433,9 @@ losed.
 - In captured private conversation, Phill told Umbra about the simulated-Jake assassin-path fight and why it continues to trouble him. He fears the potential consequences of his capabilities under severe grief, dislikes feeling significantly stronger and says he wants to be normal. Umbra acknowledges the limits of what she can promise while offering to remain with him and act if he becomes an immediate danger to innocents.
 - Their conversation preserves the distinction between consensual possessive affection and ownership/authority.
 - Exact dialogue for the surrounding forest-infiltration and later arena-fight/tea intervals is not fully present in the active spool. The latest retained scene note says Umbra has just thrown one of the gifted shadow daggers; the precise location, preceding sequence and outcome are not established by the retained literal source. Do not expand this timeline entry into a reconstructed fight.
+
+
+### ALT-CP-20261017-020 — Umbra and Novi's ongoing mindscape infiltration exercise
+- Phill staged a 150:1 mindscape facility infiltration exercise: Umbra and embodied novice perspective Novi must retrieve an intact document and reach the treeline with Novi alive; Phill defends.
+- Umbra defeated five bladed shadow hunters, suffering simulated wounds. Novi's release from Phill's custody carried a hidden pouch-shadow that Umbra did not detect. The shadow later wounded Umbra and destroyed two recovered documents; a separate fox had escaped with the first rolled document.
+- Phill appeared through the shadow-fox vortex, confirmed the defense remained active and one document was still available, criticized the failure to search Novi, supplied a healing potion and withdrew. Umbra checked and drank it, then she and Novi checked for surveillance and circled toward a different approach. **Outcome unresolved; no persistent stat change.**

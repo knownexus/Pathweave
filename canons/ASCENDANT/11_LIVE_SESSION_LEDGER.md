@@ -334,3 +334,18 @@ The attempted ledger metadata/status transition was rejected by the GitHub write
 
 ### Mechanical / provenance guard
 No Race/Class/Profession level, native attribute, resource, Free Point, Transcendence count or cognition-thread count changed. No missing literal dialogue was reconstructed, no ROOT transcript was copied into ASCENDANT, and no immutable `TX-*` source payload was edited.
+
+
+---
+
+## ALT-CP-20261017-020 — Mindscape facility exercise and current scene
+**Status:** MERGED — ALT-SYNC-20261017-018
+**Previous checkpoint:** ALT-CP-20261017-019 (MERGED)
+**Source:** Current visible conversation and session continuity; Part 6 transcript has explicit GAPs, so absent literal dialogue must not be fabricated.
+**Facts:** Phill is defending a 150:1 mindscape infiltration training scenario. Umbra and Novi must deliver an intact document to the treeline with Novi alive. Umbra defeated five bladed shadow hunters but was wounded. Phill released Novi with a concealed pouch-shadow, which later attacked Umbra and destroyed two recovered documents. A fox had escaped with the first rolled document. Phill appeared through a fox-vortex, stated one document remains and he is still defending, challenged Umbra's security failure, gave a healing potion, then left. Umbra drank it after checking, and she and Novi checked for more trackers and began a different approach to the facility. **The exercise remains unresolved.** Novi is a mindscape training perspective, not an independently established permanent person. No persistent mechanical/stat changes are implied.
+**Targets:** Current state, timeline, open threads, Umbra portrayal mirror as relevant. Preserve existing transcript gaps.
+
+
+## ALT-SYNC-20261017-018 — CP020 verified merge
+**Status:** COMPLETE for safely grounded semantic facts; literal transcript gaps remain unresolved.
+**Checkpoint:** ALT-CP-20261017-020 is MERGED by this sync. Verified targets: `00_CURRENT_STATE.md`, `04_Timeline.md`, `05_Open_Threads_and_Unfinished_Business.md`, and `character_sheets/current/Umbra_Character_Sheet.md`. Existing higher-authority character, relationship and stat facts are unchanged. The active exercise is ongoing, not a victory or defeat. `ALT-COVERAGE-REPAIR-20261017-009` remains PENDING; transcript gaps are not treated as recovered verbatim text.

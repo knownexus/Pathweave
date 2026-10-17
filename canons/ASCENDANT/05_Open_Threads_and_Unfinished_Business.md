@@ -570,3 +570,7 @@ This overlay records current post-CP012 status for threads materially changed si
 - **Current scene outcome — still unestablished.** The latest captured scene note says Umbra has just thrown one of the gifted daggers. The surrounding arena-fight/tea turns are covered by an explicit Part-6 GAP; no winner, injury, destination or exact setting is inferred.
 - **Coverage repair `ALT-COVERAGE-REPAIR-20261017-009` remains OPEN/PENDING.** Indexing the available tail does not supply the unavailable literal interval.
 - Existing open items remain unchanged unless explicitly resolved in their own authoritative section: the partner meeting with Phill's other partners, assassination-training assessment, any future controlled duel, conditional Chosen discussion and Court/Vex administrative follow-up.
+
+
+### ALT-CP-20261017-020 — Active training exercise
+- **Mindscape facility infiltration — ACTIVE / UNRESOLVED.** Phill is defender; Umbra and novice perspective Novi must recover an intact document and reach the treeline with Novi alive. Two recovered documents were destroyed by a concealed pouch-shadow; Phill said one remains. Umbra has taken a healing potion and she and Novi are circling for a new approach. Do not assume document location, mission outcome, or persistent physical consequences. Literal transcript gaps remain.
