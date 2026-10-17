@@ -4,19 +4,20 @@
 
 ## Save Metadata
 - Branch ID: **ASCENDANT** (legacy pre-rename ID: `ALT`).
-- Last checkpoint: `ALT-CP-20261017-018`.
-- Last fully merged safe-canon sync ID: **ALT-SYNC-20261017-016**.
-- Latest sync attempt: **ALT-SYNC-20261017-016** (`COMPLETE FOR SAFE CANON MERGE; literal transcript GAP preserved separately`).
-- Pending ASCENDANT checkpoints: **0**.
+- Last checkpoint ID: `ALT-CP-20261017-019`.
+- Last fully merged safe-canon sync ID: **ALT-SYNC-20261017-017**.
+- Latest sync attempt: **ALT-SYNC-20261017-017** (`COMPLETE — source-backed canon/index integration verified; literal-source GAPs retained`).
+- Pending ASCENDANT checkpoints: **0** (`none`).
 - Pending coverage-repair items: **4** (`ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVERAGE-REPAIR-20261007-002`, `ALT-COVERAGE-REPAIR-20261011-005`, `ALT-COVERAGE-REPAIR-20261017-009`).
 - `ALT-COVERAGE-REPAIR-20261015-007` is now source-resolved by `TX-ASC-20261015-001`; that repair does **not** by itself mark CP016 merged into long-term authority files.
 
 ## Exact Current Scene
-- Current location: **the balcony at Umbra's home**, late in Phill and Umbra's second date.
-- Foreground present: **Phill and Umbra only**.
-- They are physically close/affectionate and have spent much of the late date cuddling and kissing. No blanket consent is implied by the relationship or prior intimacy; consent remains act- and context-specific.
-- Exact story endpoint before the OOC `[[sync]]`: Phill asked why Umbra founded the Court of Shadows and then said he wants to know everything she wants to share. Umbra said she will answer what she genuinely knows/wants to share, refuse where appropriate, and will not fabricate a personal origin merely to satisfy his curiosity. **Umbra's detailed personal founding history has not yet been established in canon.**
-- `[[sync]]` is OOC and does not advance the scene.
+- **Current scene is paused; do not advance it from this maintenance turn.**
+- The latest captured assistant-side scene note says Umbra has just thrown one of the three legendary shadow daggers Phill gifted her. The exact physical location, preceding exchange and result remain unestablished in the available literal span.
+- The arena-fight/tea interval immediately preceding the dagger lookup is covered by an explicit GAP in `12_LIVE_RAW_TRANSCRIPT_PART6.md`; do not reconstruct it from the continuity summary or infer the room/terrain.
+- The latest exact visible chat after that scene note is OOC transcript-maintenance traffic ending in `/transcript`. OOC commands and this sync do not advance the in-story scene.
+- Foreground known from the latest scene note: **Phill and Umbra**. No other character's presence should be inferred.
+
 
 ## Phill ↔ Umbra — Current Relationship
 - Phill and Umbra are now explicit **romantic partners / boyfriend-girlfriend**. During this second date Phill asked whether Umbra wanted to consider herself his girlfriend; Umbra explicitly answered yes and said she wanted Phill as her boyfriend. Phill confirmed the offer and said he was happy to call her his girlfriend. They also use **partner** reciprocally.
@@ -168,3 +169,26 @@ Phill and Umbra remain together on the balcony at Umbra's home, late in their se
 ## Source safeguard
 - Exact literal transcript coverage for the full CP017→CP018 interval is incomplete in the active spool. The 2026-10-17 transcript receipt preserves an explicit GAP rather than reconstructing missing dialogue.
 - The semantic facts above are checkpointed from the active conversation and explicit in-session corrections/establishments. Do not treat the GAP as exact-dialogue evidence.
+
+---
+
+## Live Currentization — ALT-CP-20261017-019
+
+### Source coverage / exact resume point
+- The active ASCENDANT spool remains `12_LIVE_RAW_TRANSCRIPT_PART6.md`, routed by `control/branch_registry.yaml`. Part 5 is preserved unchanged as the immediately previous spool.
+- This sync adds the user's transcript-integration request and the immediately visible OOC maintenance exchange verbatim to Part 6. It does not merge ROOT transcript evidence into ASCENDANT or rewrite immutable `TX-*` source bodies.
+- Part 5 begins after an explicit GAP from Part 4. Part 6 contains separate explicit GAPs for the post-`/transcript` interval and the later forest-infiltration / arena-fight-tea spans. Those gaps remain unresolved; no dialogue, exact scene location, or fight outcome is reconstructed.
+
+### Recent Phill ↔ Umbra personal disclosure
+- Phill described the simulated-Jake assassin-path fight and its continuing emotional impact. He fears what his capabilities might permit him to do under severe grief, dislikes feeling significantly stronger, and says he wants to be normal rather than continually regard himself as a threat assessment.
+- Umbra does not offer false certainty. She invites him to tell her if he is afraid of himself, offers to stay and help him find space/support, and states she will act if he becomes an immediate danger to innocents. This is support, not a promise of inaction.
+- Their consensual possessive language (`mine`) remains explicitly distinct from ownership, authority, or blanket permission. No new relationship tier or mechanical capacity was established.
+
+### Gifted weapon — Umbra's three legendary shadow daggers
+- The exact dinner source is `TX-ASC-20261016-001`, `shard-007_messages-0497-0568.md` (cleaned source messages 0497–0568). Phill created and gifted **three legendary shadow daggers to Umbra**.
+- Each dagger can selectively become intangible/shadow-like, pass through shields/armour and other barriers that cannot stop intangible objects, stop at a chosen depth (including halfway through an object), and return to the wielder from a distance when the wielder has a Shadow affinity. The wielder chooses whether it interacts physically on each use.
+- These gifted daggers are **not** the older wager knives Phill won in their first duel. The older wager knives' present location remains unresolved. The gifted trio belongs to Umbra, not to Phill's personal inventory.
+
+### Mechanical invariants preserved
+- No new Race/Class/Profession values, native attributes, resource values, Free Points, Transcendence count, or cognition-thread capacity are established by this source/index sync. File 02 remains controlling; stable demonstrated cognition remains 1,024 threads.
+- `ALT-COVERAGE-REPAIR-20261017-009` remains pending. The fact that the latest retained tail is indexed does not resolve the earlier literal span it tracks.
