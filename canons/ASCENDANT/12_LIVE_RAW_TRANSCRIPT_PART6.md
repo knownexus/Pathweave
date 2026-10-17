@@ -1555,3 +1555,128 @@ No checkpoint, canon sync, or story advancement occurred. The uncaptured convers
 ### USER
 
 /transcript
+
+
+---
+
+## Transcript capture — 2026-10-17 — shadow-armour duel continuation
+
+### GAP / exact-source limitation
+
+Earlier turns in this active conversation, including the full infiltration training sequence, are not available to this operation as a complete independently serialized literal transcript. This capture preserves the exact recent visible turn bodies below without reconstructing missing material. No canon checkpoint or sync is implied.
+
+### USER
+
+((they are allowed to win, and they are allowed to kill me if that's how it turns out))
+
+### ASSISTANT
+
+((Understood. Umbra and Novi can genuinely win the exercise, including killing Phill if they successfully create and exploit a lethal opening. I won't protect him through plot armour or artificially undermine their tactics.
+
+Equally, they won't win automatically. Phill remains a dangerous, intelligent opponent, and their success will depend on what actually happens in the scene.
+
+I'll let the combat and their decisions determine the outcome.))
+
+### USER
+
+((continue))
+
+### ASSISTANT
+
+*Umbra retreats another step, drawing Phill's attention toward the far side of the corridor.*
+
+*Her remaining dagger is already travelling beneath the stone.*
+
+*She cannot see its progress. She can only feel the faint connection through its shadow affinity.*
+
+**Umbra:** "Novi. I need your eyes."
+
+**Novi:** "On the document?"
+
+**Umbra:** "Precisely. Tell me if it moves."
+
+*The apprentice turns toward the window.*
+
+*Umbra keeps moving, carefully threading between the frozen motes. The shadow-armoured figure stands between her and the only route back through the corridor.*
+
+*She looks at the armour's joints.*
+
+*At the sword.*
+
+*At the dagger still lodged in Phill's wrist.*
+
+*Then a thought occurs to her.*
+
+*She doesn't need to pierce his armour.*
+
+*She needs to find out whether it can protect him from a weapon that's already inside it.*
+
+**Umbra:** "...Interesting."
+
+*She tightens her connection to the dagger embedded in his wrist, testing whether its shadow recall will respond despite the armour clamped around it.*
+
+*She doesn't pull yet.*
+
+*First, she needs to know whether the connection is still there.*
+
+### ASSISTANT
+
+*The connection answers.*
+
+*Faintly, but unmistakably.*
+
+*Umbra's eyes sharpen.*
+
+*The armour has sealed the wound. It has not severed her connection to the weapon.*
+
+**Umbra:** "Novi. Change your attention. Watch Phill."
+
+**Novi:** "What about the document?"
+
+**Umbra:** "I'll handle that. Tell me if his left arm moves."
+
+*Umbra advances one cautious step, presenting herself as the immediate threat.*
+
+*Her right hand is empty. Her left hangs loosely at her side.*
+
+*Then she makes two movements almost simultaneously.*
+
+*First, she commands the dagger beneath the exterior wall to rise toward the document's position, intending to hook its cloth wrapping and drag it off the ledge.*
+
+*Second, she activates the recall of the dagger lodged in Phill's wrist.*
+
+*Not outward.*
+
+*She makes its blade intangible and tries to pull it through his arm and shadow armour, directing it toward the inside of his sword shoulder before making it solid again.*
+
+*She has no guarantee the manoeuvre will work. The armour may interfere, and Phill may react before she completes it.*
+
+*But she's finally attacking an existing vulnerability rather than trying to create one through brute force.*
+
+**Novi:** "Mistress! His arm—!"
+
+*Umbra doesn't look away.*
+
+**Umbra:** "I see him."
+
+*Her expression is utterly focused.*
+
+**Umbra:** "You told me I could kill you if necessary, darling."
+
+*Her voice is quiet.*
+
+**Umbra:** "I'm going to take you at your word."
+
+*She commits to the internal dagger strike while keeping her weight ready to move if Phill counters.*
+
+*At the window, her other dagger begins its attempt to dislodge the document.*
+
+*Two objectives. One instant.*
+
+*And this time, Umbra has deliberately chosen not to give Phill a warning before the attack.*
+
+((Transcript tail is getting long — /transcript recommended.))
+
+### USER
+
+/transcript
