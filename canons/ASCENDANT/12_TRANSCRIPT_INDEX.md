@@ -31,17 +31,20 @@ Resolve each package through `transcripts/packages.yaml`, then read that package
 
 ## Live spool chain
 
-The immutable package layer does not replace the active append spool. Live transcript routing remains:
+The immutable package layer does not replace the append-only live spool chain. ROOT and ASCENDANT remain separate transcript/canon lineages; applicable pre-fork ROOT evidence stays routed to ROOT.
 
 1. `transcript_archive/12_LIVE_RAW_TRANSCRIPT_THROUGH_CP006.md` — historical legacy-ALT spool/receipts through CP006.
 2. `12_LIVE_RAW_TRANSCRIPT.md` — historical ASCENDANT live-chat segment plus receipts.
 3. `12_LIVE_RAW_TRANSCRIPT_PART2.md` — preserved historical segment with legacy headers/GAP markers.
 4. `12_LIVE_RAW_TRANSCRIPT_PART3.md` — preserved prior active spool.
-5. `12_LIVE_RAW_TRANSCRIPT_PART4.md` — preserved prior active spool; includes the CP016 historical GAP receipt plus later exact live tail and an explicit compacted-span GAP.
-6. `12_LIVE_RAW_TRANSCRIPT_PART5.md` — preserved prior active spool; rotated on 2026-10-16 during `/transcript` capture and contains another explicit compacted-span GAP plus exact retained tail through that `/transcript` command.
-7. `12_LIVE_RAW_TRANSCRIPT_PART6.md` — **current active spool**, routed as `TX-ASC-LIVE-001` by `control/branch_registry.yaml`; begins with an explicit post-`/transcript` compacted-span GAP and then preserves the exact visible tail through `ALT-CP-20261016-017 / ALT-SYNC-20261016-015` invocation.
+5. `12_LIVE_RAW_TRANSCRIPT_PART4.md` — preserved prior active spool; includes CP016 historical GAP receipts and later exact tail with a compacted-span GAP. Its former CP015→CP016 source gap is repaired by immutable package `TX-ASC-20261015-001`.
+6. `12_LIVE_RAW_TRANSCRIPT_PART5.md` — preserved prior active spool, rotated on 2026-10-16; contains the exact retained simulated-Jake disclosure / Umbra support tail and ends with a `/transcript` request. Its initial Part-4→Part-5 GAP remains provenance.
+7. `12_LIVE_RAW_TRANSCRIPT_PART6.md` — **current active spool**, routed as `TX-ASC-LIVE-001` by `control/branch_registry.yaml`. It begins after an explicit post-`/transcript` GAP and contains several dated exact-tail captures, including the 2026-10-17 forest-infiltration receipt and the later dagger-lookup/`/transcript` tail. It also records the current OOC transcript-integration request and preceding visible maintenance exchange verbatim. The forest-infiltration and arena-fight/tea intervals remain explicit GAPs; do not reconstruct them. The last retained scene note says Umbra has just thrown one of the gifted shadow daggers, but exact location and outcome are not established.
+
+For semantic retrieval, use callback chunks `029_ASCENDANT_Live_Spool_Part5_Trauma_and_Umbra.md` and `030_ASCENDANT_Live_Spool_Part6_Current_Tail.md`, then reopen the cited raw passage/package shard before relying on a callback.
 
 Append only to the registry-designated active spool. Imported `TX-*` packages are immutable evidence.
+
 
 ## Structured gaps
 

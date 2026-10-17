@@ -672,3 +672,12 @@ tial sync merges only the durable facts safely recorded in ALT-CP-20261004-003. 
 - Umbra is inclined to refuse such matters where possible. If extraordinary circumstances leave the Court little choice, she will warn Phill that a protected-circle matter exists and that she could not prevent the Court proceeding, without disclosing client, personnel, method, timing, location or operational detail.
 - After such a warning, neither asks the other's intended operations.
 - Phill asked Umbra not to provide the commissioning client's identity while acute grief is driving the request. Umbra agreed; any much-later reconsideration requires a new discussion.
+
+---
+
+## Phill / Umbra — ALT-SYNC-20261017-017 current relationship note
+
+- Phill disclosed to Umbra the lasting distress attached to the simulated-Jake assassin-path fight. He experiences the memory as watching his best friend die, fears what his capabilities might permit under severe grief, dislikes feeling more powerful and says he wants to be normal.
+- Umbra does not offer certainty she cannot support. She recognizes that Phill has tried to place boundaries between pain and harming others, invites him to tell her directly when afraid of himself, offers to stay and help him find space/support, and states she will act if he becomes an immediate danger to innocents. This is loving support, not a guarantee of inaction or a transfer of responsibility for Phill's choices.
+- Their affectionate/possessive language remains explicitly consensual and distinct from ownership or authority. Umbra remains capable of disagreement and of defending uninvolved Court members.
+- The gifted three-dagger set is a separate gift from the older wager knives; see Phill's creator record and Umbra's character mirror. The older wager knives' current location remains unresolved.

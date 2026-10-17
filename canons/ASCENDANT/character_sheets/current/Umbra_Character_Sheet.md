@@ -2,12 +2,12 @@
 
 **Authority:** fast-reference mirror only. `01_Character_Bible.md` controls portrayal/knowledge and `03_Relationship_Map.md` controls relationship status.
 
-**Currentized through:** ALT-CP-20261017-018 / ALT-SYNC-20261017-016.
+**Currentized through:** ALT-CP-20261017-019 / ALT-SYNC-20261017-017.
 
 ## Identity / role
 - Dark elf.
 - Founder of the Court of Shadows / Mistress of Shadows.
-- Exact grade, System skill list, knife count/design/properties and hidden powers are unestablished; do not invent them.
+- Exact grade, complete System skill list and hidden powers remain unestablished. The three legendary shadow daggers Phill gifted her at dinner are source-established below; they are distinct from the older wager knives, whose current location remains unresolved.
 
 ## Portrayal
 - Composed, terse, analytical, high-status, dryly amused and rational.
@@ -25,7 +25,7 @@
 ## Trust / fight history
 - Phill won the bounded Divine-Realm security test and both subsequent serious pursuit spars.
 - Round two's bounded mortality feedback-loop genuinely frightened Umbra. Phill stopped after concession and comforted her. Her boundary: fear can be handled; trust must not become entertainment.
-- Round-one wager transferred ownership of Umbra's knives to Phill.
+- The original knives from the round-one wager transferred to Phill by wager; their current physical location/possession remains unresolved. This is separate from the three legendary shadow daggers Phill later gifted to Umbra.
 
 ## Business boundary
 - Vex/Court business and personal Phill/Umbra conduct are separate. No consulting contract is signed. Future official work routes through normal Vex Commercial / Operations / Security / Legal channels.
@@ -50,3 +50,12 @@
 - **Shadow Realm:** Umbra identifies the Shadow Realm as her greatest personal creation, distinct from the people-built Court. Her private affinity for shadows is summarized by: “They never demanded that I be seen.”
 - **Guardian/Veil:** during the second date she publicly styled Vex “Guardian of the Veil of Shadows.” The Office now has administrative scaffolding, but no supernatural Veil or System title is established.
 - **Training:** Umbra agreed to teach Phill her professional discipline, beginning with one-on-one assessment. Duration is unfixed; no later duel or opponent is scheduled.
+
+---
+
+## Gifted shadow daggers
+- Phill gifted Umbra a set of **three legendary shadow daggers** during dinner. They are Umbra's weapons, not part of Phill's inventory.
+- The wielder can selectively make a dagger blade-wide intangible/shadow-like, passing through shields, armour and other barriers that cannot stop intangible objects. It can stop at a chosen depth, including partway through an object. The wielder chooses whether to interact physically on each use.
+- If the wielder has a Shadow affinity, a thrown dagger can recall to the wielder's hand from a distance.
+- Exact source: `TX-ASC-20261016-001`, `shard-007_messages-0497-0568.md` (cleaned source messages 0497–0568). Do not invent a formal item name or additional limits.
+- These do not resolve the whereabouts of the earlier wager knives.

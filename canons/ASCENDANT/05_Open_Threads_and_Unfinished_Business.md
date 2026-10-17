@@ -561,3 +561,12 @@ This overlay records current post-CP012 status for threads materially changed si
 - **Office of the Veil of Shadows — ACTIVE ADMINISTRATIVE THREAD.** The Office now has real Court-facing administrative scaffolding, but the underlying supernatural “Veil” remains undefined and unestablished.
 - **Veil independent negotiator — OPEN / NOT APPROVED.** Any future role requires a narrow mandate, safeguards and ordinary Court controls.
 - **Tomorrow's date — OPEN.** Umbra is to choose the next date activity; no activity is established yet.
+
+---
+
+## ALT-SYNC-20261017-017 source/retrieval reconciliation
+
+- **Gifted shadow daggers — properties now source-verified, not an open question.** Phill gifted Umbra three legendary shadow daggers; File 02 and Umbra's mirror record their source-backed properties. They are not the older wager knives. The older wager knives' physical location remains unresolved, so the existing open item about those knives is unchanged.
+- **Current scene outcome — still unestablished.** The latest captured scene note says Umbra has just thrown one of the gifted daggers. The surrounding arena-fight/tea turns are covered by an explicit Part-6 GAP; no winner, injury, destination or exact setting is inferred.
+- **Coverage repair `ALT-COVERAGE-REPAIR-20261017-009` remains OPEN/PENDING.** Indexing the available tail does not supply the unavailable literal interval.
+- Existing open items remain unchanged unless explicitly resolved in their own authoritative section: the partner meeting with Phill's other partners, assassination-training assessment, any future controlled duel, conditional Chosen discussion and Court/Vex administrative follow-up.

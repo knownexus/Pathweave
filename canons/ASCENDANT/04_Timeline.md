@@ -1425,3 +1425,11 @@ losed.
 - Phill and Umbra mutually say **“I love you”** privately through Vex-chat. Later, at Umbra's residence, they repeat the declarations aloud in private.
 - Phill manufactures the registered judgmental-fox Veil seal under a market-rate **₡75,000** Court commission. Umbra completes the controlled release processes for her complaint-copy paper hat and paper plane.
 - The current scene ends late on Umbra's balcony with Phill and Umbra choosing quiet reading, conversation or silence and cuddling; the hat and plane are safely nearby.
+
+---
+
+## ASCENDANT Live Continuation Addendum — ALT-SYNC-20261017-017
+
+- In captured private conversation, Phill told Umbra about the simulated-Jake assassin-path fight and why it continues to trouble him. He fears the potential consequences of his capabilities under severe grief, dislikes feeling significantly stronger and says he wants to be normal. Umbra acknowledges the limits of what she can promise while offering to remain with him and act if he becomes an immediate danger to innocents.
+- Their conversation preserves the distinction between consensual possessive affection and ownership/authority.
+- Exact dialogue for the surrounding forest-infiltration and later arena-fight/tea intervals is not fully present in the active spool. The latest retained scene note says Umbra has just thrown one of the gifted shadow daggers; the precise location, preceding sequence and outcome are not established by the retained literal source. Do not expand this timeline entry into a reconstructed fight.

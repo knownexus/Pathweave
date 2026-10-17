@@ -24,7 +24,7 @@
 2. ROOT imported package `TX-ROOT-20261010-001` — recovered Mira source. **Callback coverage complete through message 1789.**
 3. ROOT/common-ancestry live-spool chain — archived Parts 1–3, chronology repair, and current active ROOT spool. **Callback pass complete through the current captured endpoint; explicit uncaptured spans remain GAPs and were not reconstructed.**
 4. ASCENDANT post-fork immutable packages, in `transcripts/packages.yaml` order. **Packages 001–008 now covered. Package 008 (`TX-ASC-20261016-001`) supplies exact CP016→CP017 source and is scene-level indexed through message 0934.**
-5. ASCENDANT live-spool chain. **Historical through-CP006 spool and Parts 1–4 are indexed through the current captured endpoint. Part-4's former CP015→CP016 GAP is retained only as historical provenance; exact recovered scene retrieval now routes through `TX-ASC-20261015-001`. Continue from new exact material appended to the registry-designated active spool.**
+5. ASCENDANT live-spool chain. **Historical through-CP006 spool and Parts 1–6 have retrieval coverage at their retained endpoints. Parts 5 and 6 are indexed by chunks 029–030; Part 6 still contains explicit GAPs. Part-4's former CP015→CP016 GAP is retained only as historical provenance; exact recovered scene retrieval now routes through `TX-ASC-20261015-001`. Continue from the registry-designated active spool, and reopen raw sources before callbacks.**
 
 ## Chunk manifest
 
@@ -72,6 +72,8 @@
 | [026](026_ASCENDANT_20261016_Authority_Eggbert_and_Principle.md) | `TX-ASC-20261016-001`, messages 0203–0416 | Eggbert/breakfast, Authority contests, Principle-Bound recognition | indexed |
 | [027](027_ASCENDANT_20261016_Umbra_Date_Crystallised_Intent.md) | `TX-ASC-20261016-001`, messages 0417–0706 | second date, gardens/reading, crystallised intent | indexed |
 | [028](028_ASCENDANT_20261016_Umbra_Partnership_Court_Protocols.md) | `TX-ASC-20261016-001`, messages 0707–0935 | containment, partnership, Court protocols, simulated Jake | indexed; package 008 complete |
+| [029](029_ASCENDANT_Live_Spool_Part5_Trauma_and_Umbra.md) | historical live spool `12_LIVE_RAW_TRANSCRIPT_PART5.md` | exact retained trauma disclosure, fear of Phill's capabilities, Umbra's support and safety boundaries; initial GAP retained | indexed; spool chronology partial |
+| [030](030_ASCENDANT_Live_Spool_Part6_Current_Tail.md) | active live spool `12_LIVE_RAW_TRANSCRIPT_PART6.md` / `TX-ASC-LIVE-001` | current exact tail, explicit GAP receipts, gifted-dagger source lookup, OOC transcript integration request, book-source cross-links | indexed; scene outcome/location unresolved |
 
 ## Retrieval categories
 
