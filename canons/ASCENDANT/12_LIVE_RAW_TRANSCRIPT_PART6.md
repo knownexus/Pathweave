@@ -1254,3 +1254,86 @@ that sounds really nice
 ### USER
 
 /transcript
+
+
+---
+
+## Transcript capture — 2026-10-17 — current chat visible tail
+
+### GAP / coverage limitation
+
+The intervening portion of the current chat following the preceding spool boundary, including earlier overnight and breakfast dialogue, is not fully available as exact literal message bodies in this capture context. It is deliberately not reconstructed from a conversation summary. The exact final visible turns below are preserved.
+
+### USER
+
+Both.
+I like being pushed
+But it's also important that others don't think I'm getting special treatment because I'm your boyfriend. 
+Even if they won't find out until I graduate from training
+It would be good for your image I think if they see you being harder on me, and then connect the dots later
+
+The new assassins and even instructors should be left thinking "huh, the mistress is being particularly pedantic and brutal with that recruit" and then after the reveal go "ooooooh, yeah okay"  
+
+### ASSISTANT
+
+*Umbra listens without interrupting, her amusement gradually giving way to genuine consideration.*
+
+Umbra: "Ah. So you want the revelation to make everyone reconsider what they witnessed."
+
+*She smiles slowly.*
+
+Umbra: "They spend your training wondering why I'm being so exacting with one particular recruit. Then, when they discover you're my boyfriend, they realise that our relationship certainly didn't buy you an easier path."
+
+*She sets down her fork.*
+
+Umbra: "I can appreciate that. And I rather like your willingness to have your work judged on its own merits."
+
+*Her expression grows more thoughtful.*
+
+Umbra: "But there's one part I'd handle differently. I don't want my instructors believing I'm being arbitrarily brutal. That undermines their confidence in my judgment, even if the explanation arrives later."
+
+*Her smile returns, distinctly sharper.*
+
+Umbra: "Pedantic, though? Oh, darling. I can be **exquisitely** pedantic."
+
+### ASSISTANT
+
+Umbra: "I could make your standards stricter than those of the other recruits, provided they're based on what you're actually capable of. And I could personally examine your technique often enough that everyone notices."
+
+*She takes a sip of tea, looking thoroughly entertained by the prospect.*
+
+Umbra: "Imagine an instructor telling you that your concealment was excellent, only for me to appear and point out three imperfections they hadn't noticed."
+
+*She gives a small, satisfied nod.*
+
+Umbra: "That would be educational for both of you."
+
+*Then she reaches across the table for his hand.*
+
+Umbra: "But I want you to graduate because you've earned it, not because we've arranged a particularly satisfying reveal. And I won't humiliate you merely for appearances."
+
+*Her thumb brushes his knuckles.*
+
+Umbra: "That said, I think you're going to give me ample legitimate reasons to be demanding."
+
+*Her smile turns wicked.*
+
+Umbra: "And when they finally learn that the recruit I've been relentlessly correcting is the man who calls me *Umby* over breakfast..."
+
+*She laughs softly.*
+
+Umbra: "Oh, I would dearly love to see their faces."
+
+*She takes another bite of omelette.*
+
+Umbra: "One thing, though. If we're keeping your identity secret even from the instructors, I'll need to arrange the training carefully. I won't ask them to compromise their standards or mislead them about anything they need to know for safety."
+
+*She looks at him over her teacup.*
+
+Umbra: "You really are looking forward to making my professional life more interesting, aren't you, darling?"
+
+((Transcript tail is getting long — /transcript recommended.))
+
+### USER
+
+/transcript
