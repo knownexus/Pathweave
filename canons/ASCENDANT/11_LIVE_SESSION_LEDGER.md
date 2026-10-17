@@ -9,25 +9,25 @@
 ## Ledger Metadata
 - Branch ID: `ASCENDANT` (legacy ID: `ALT`)
 - Parent fork: ROOT (legacy `MAIN`) at `CP-20261002-004 / SYNC-20261002-003`
-- Last checkpoint ID: `ALT-CP-20261017-018`
-- Last successful safe-canon sync ID: `ALT-SYNC-20261012-013`
-- Latest sync attempt: `ALT-SYNC-20261016-015` (`PARTIAL — checkpoint durable; source coverage incomplete; long-term authority merge not certified`)
-- Next checkpoint sequence: `019`
-- Pending ASCENDANT checkpoints: `3` (`ALT-CP-20261015-016`, `ALT-CP-20261016-017`, `ALT-CP-20261017-018`)
-- Pending coverage-repair items: `3`
-- Pending coverage repairs: `ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVERAGE-REPAIR-20261007-002`, `ALT-COVERAGE-REPAIR-20261011-005`
+- Last checkpoint ID: `ALT-CP-20261017-019`
+- Last successful safe-canon sync ID: `ALT-SYNC-20261017-017`
+- Latest sync attempt: `ALT-SYNC-20261017-017` (`COMPLETE — source-backed canon/index integration verified; literal-source GAPs retained`)
+- Next checkpoint sequence: `020`
+- Pending ASCENDANT checkpoints: `0` (`ALT-CP-20261015-016`, `ALT-CP-20261016-017`, `ALT-CP-20261017-018`, and `ALT-CP-20261017-019` reconciled as MERGED below)
+- Pending coverage-repair items: `4`
+- Pending coverage repairs: `ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVERAGE-REPAIR-20261007-002`, `ALT-COVERAGE-REPAIR-20261011-005`, `ALT-COVERAGE-REPAIR-20261017-009`
 - Resolved since prior ledger metadata: `ALT-COVERAGE-REPAIR-20261015-007` via `TX-ASC-20261015-001` / `GAP-ASC-20261015-001`; `ALT-COVERAGE-REPAIR-20261016-008` via `TX-ASC-20261016-001` / `GAP-ASC-20261016-001`.
 
 ## Prior durable boundary
 - `ALT-CP-20261012-015` — MERGED under `ALT-SYNC-20261012-013`.
-- `ALT-CP-20261015-016` — durable PENDING checkpoint at Nevermore Floor 32; its former source gap is now repaired, but its long-term authority-file merge is still not marked complete.
+- `ALT-CP-20261015-016` — **MERGED under `ALT-SYNC-20261017-017`**. Its former Floor 27–31 source gap is repaired by `TX-ASC-20261015-001`; its authority targets are now reread and reconciled.
 - Exact prior active-ledger body through CP015 is archived at `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_CP015.md`.
 
 ---
 
 ## ALT-CP-20261015-016 — Floor-32 race/spar sequence and Phill/Art cuddle endpoint
 **Date/session label:** 2026-10-15 — ASCENDANT session  
-**Status:** `PENDING — SOURCE GAP LATER REPAIRED; LONG-TERM MERGE STILL OUTSTANDING`  
+**Status:** `MERGED — ALT-SYNC-20261017-017`
 **Previous checkpoint:** `ALT-CP-20261012-015` (MERGED via `ALT-SYNC-20261012-013`)  
 **Starting durable story point:** Nevermore Floor 26 reward/transition area after `WHAT ON FLOOR 27?`.  
 **Ending story point:** Nevermore Floor 32, open 10-km race/spar course; Phill is seated in the recurring conjured chair holding Art curled in his arms after their frictionless spar/recovery. The last in-story beat is Art joking that the “military has achieved optimal cuddle doctrine.”
@@ -95,7 +95,7 @@
 
 ## ALT-CP-20261016-017 — Nascent Authority, Umbra second date, partnership, Court protocols, simulated-Jake disclosure
 **Date/session label:** 2026-10-16 — current live ASCENDANT session  
-**Status:** `PENDING`  
+**Status:** `MERGED — ALT-SYNC-20261017-017`
 **Previous checkpoint:** `ALT-CP-20261015-016` (PENDING)  
 **Starting durable story point:** Floor-32 Art cuddle endpoint from CP016.  
 **Ending story point:** balcony at Umbra's home late in Phill/Umbra's second date; Phill has asked why Umbra founded the Court and said he wants to know everything she wants to share. Umbra has not yet supplied her detailed personal founding history.
@@ -239,7 +239,7 @@
 
 ## ALT-CP-20261017-018 — Umbra origin, mutual love, Guardian/Veil administrative emergence, quiet balcony endpoint
 **Date/session label:** 2026-10-17 — ASCENDANT session  
-**Status:** `PENDING — CHECKPOINT DURABLE; LONG-TERM MERGE OUTSTANDING`  
+**Status:** `MERGED — ALT-SYNC-20261017-017`
 **Previous checkpoint:** `ALT-CP-20261016-017` (PENDING)  
 **Starting durable story point:** Umbra's balcony, after Phill asked why she founded the Court and invited her to share what she wished.  
 **Ending story point:** Umbra's balcony late in the second date; Phill and Umbra have returned from the Court, Phill is back in normal form, the released confidential paper hat and plane are nearby, and they have chosen a quiet remainder of reading/talking/silence/cuddling.
@@ -297,3 +297,40 @@
 
 ### Finalization condition
 The attempted ledger metadata/status transition was rejected by the GitHub write guard. Therefore CP016, CP017 and CP018 are **not claimed MERGED by this operation** despite the verified authority-file updates. A later maintenance pass must reconcile the live ledger against the verified authority files and only then mark checkpoint statuses MERGED.
+
+---
+
+## ALT-CP-20261017-019 — Live-spool integration, simulated-Jake aftermath, and gifted shadow-dagger source repair
+**Date/session label:** 2026-10-17 — ASCENDANT session and OOC transcript-index maintenance  
+**Status:** `MERGED — ALT-SYNC-20261017-017`  
+**Previous checkpoint:** `ALT-CP-20261017-018` (reconciled as MERGED)  
+**Source/coverage:** `12_LIVE_RAW_TRANSCRIPT_PART5.md` and active `12_LIVE_RAW_TRANSCRIPT_PART6.md`, plus `TX-ASC-20261016-001` / `shard-007_messages-0497-0568.md` for the dinner gift. The current visible OOC integration request and preceding visible assistant maintenance exchange are appended verbatim to Part 6. Literal gaps remain explicit and unreconstructed.
+
+### Durable updates
+- Phill told Umbra about the simulated-Jake assassin-path fight and its continuing emotional impact. He is frightened by the potential of his capabilities under severe grief, dislikes feeling more powerful and wants to be normal. Umbra does not offer false certainty; she agrees he can tell her when afraid, offers to stay and help, and says she will act if he becomes an immediate danger to innocents. This is not a promise of unconditional inaction.
+- Phill and Umbra's consensual possessive language remains distinct from ownership, authority and blanket consent. Their established mutual love and boyfriend/girlfriend/partner status remain unchanged.
+- The dinner source confirms Phill gifted Umbra three legendary shadow daggers. Their bounded intangibility, barrier-passing, chosen stopping-depth and shadow-affinity recall are indexed and recorded in the creator reference and Umbra mirror. They are separate from the older wager knives whose current location remains unresolved.
+- No new numeric mechanical state is established. Phill remains at 1,024 stable demonstrated cognitive threads; File 02's existing levels/resources remain authoritative.
+- Current scene remains paused. The last retained scene note says Umbra has just thrown one of the gifted daggers, but the surrounding arena-fight/tea interval and exact physical location remain within an explicit GAP. No scene outcome is inferred.
+
+### Reconciled checkpoint status
+- `ALT-CP-20261015-016`, `ALT-CP-20261016-017` and `ALT-CP-20261017-018` are **MERGED under this sync** after rereading current-state, authority, timeline/relationship/thread records and required fast-reference mirrors.
+- `ALT-CP-20261017-019` is merged by this transaction. `ALT-COVERAGE-REPAIR-20261017-009` remains PENDING; indexing the available tail does not resolve the earlier missing literal interval.
+
+## ALT-SYNC-20261017-017 — Live transcript/index integration and CP016–CP019 reconciliation
+**Checkpoint range:** `ALT-CP-20261015-016` + `ALT-CP-20261016-017` + `ALT-CP-20261017-018` + `ALT-CP-20261017-019`  
+**Status:** `COMPLETE — authority/index updates verified; source GAPs preserved`
+
+### Verified work
+- Reconciled current-state and ledger metadata after rereading present authority targets. Historical `ALT-SYNC-20261017-016` remains recorded accurately as a partial finalization attempt.
+- Corrected stale current-summary text in the Character Bible and updated the creator record/recipient mirror for the three gifted shadow daggers.
+- Updated both stat-sheet currentization markers to this sync. No stat numbers or levels were recalculated or changed; Mira remains 349/349/349.
+- Updated relationship/chronology/open-thread currentization, the ASCENDANT transcript index, and callback retrieval for both historical Part 5 and active Part 6.
+- Added the current visible OOC request/maintenance exchange to Part 6. The immutable dinner package payloads are unchanged.
+- All pre-existing literal gaps remain explicit. `ALT-COVERAGE-REPAIR-20261017-009` remains pending.
+
+### Authority targets verified in candidate
+`00_CURRENT_STATE.md`, `01_Character_Bible.md`, `02_Phill_Stat_Sheet.md`, `02b_Mira_Stat_Sheet.md`, `03_Relationship_Map.md`, `04_Timeline.md`, `05_Open_Threads_and_Unfinished_Business.md`, `character_sheets/current/Umbra_Character_Sheet.md`, `12_TRANSCRIPT_INDEX.md`, `reference/transcript_callback_index/00_TRANSCRIPT_CALLBACK_INDEX.md`, new callback chunks 029–030, and `12_LIVE_RAW_TRANSCRIPT_PART6.md`.
+
+### Mechanical / provenance guard
+No Race/Class/Profession level, native attribute, resource, Free Point, Transcendence count or cognition-thread count changed. No missing literal dialogue was reconstructed, no ROOT transcript was copied into ASCENDANT, and no immutable `TX-*` source payload was edited.
