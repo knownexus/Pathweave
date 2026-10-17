@@ -192,3 +192,16 @@ Phill and Umbra remain together on the balcony at Umbra's home, late in their se
 ### Mechanical invariants preserved
 - No new Race/Class/Profession values, native attributes, resource values, Free Points, Transcendence count, or cognition-thread capacity are established by this source/index sync. File 02 remains controlling; stable demonstrated cognition remains 1,024 threads.
 - `ALT-COVERAGE-REPAIR-20261017-009` remains pending. The fact that the latest retained tail is indexed does not resolve the earlier literal span it tracks.
+
+
+---
+
+## Live currentization — ALT-CP-20261017-020 (mindscape training, ongoing)
+
+**Exact scene endpoint:** Phill's 150:1 time-dilated mindscape facility infiltration exercise remains active. Umbra and Novi, using mundane Court equipment and Umbra's three gifted shadow daggers, must retrieve one intact document from three marked rooms and deliver it to the treeline with Novi alive. Phill remains the active defender. Umbra and Novi have left the facility's immediate approach to circle back by a different route, seeking the one remaining intact document. **Do not declare a victor or end the simulation.**
+
+**Established sequence:** Phill's five bladed shadow hunters fought Umbra in a forest arena; Umbra defeated them but sustained side and arm injuries. Novi was released from Phill's custody after a hostage/tea lesson, unknowingly carrying a hidden surveillance shadow beneath her pouch. Umbra failed to inspect her apprentice after release. A cute shadow fox escaped with a rolled document from the first marked room; Novi and Umbra retrieved two other intact papers (kitchen consumables inventory and document transfer authorization) from the other marked rooms. Near the treeline, the pouch-shadow struck Umbra's ribs and shredded both recovered papers, then manifested as a fox. That fox expanded into a vortex, through which Phill appeared. Phill confirmed that he remained the defender and that one document was still out there; he challenged Umbra about not searching her returned apprentice, tossed her a healing potion, and departed through the vortex. Umbra checked the potion before drinking; it healed/improved her injuries. Umbra and Novi checked one another for additional trackers without finding one, then chose a less direct return approach.
+
+**Knowledge boundaries:** Umbra and Novi know about the pouch-shadow after its attack, not before. They know Phill says one document remains, but its present precise whereabouts are not established. Phill controls his own constructs and meaningful choices. The fox with the first scroll was last seen escaping through a door vortex; do not assume it is still in the building or has been caught. Novi is an independently embodied novice cognitive perspective of Umbra within this training scenario, not a permanent separate canon person established outside the mindscape.
+
+**Provenance:** The active transcript spool contains explicit literal gaps for substantial parts of this exercise. This semantic checkpoint preserves the current scene and supported developments without falsely reconstructing missing exact dialogue. No permanent stat, inventory transfer, real-world injury, or new ability is established by the simulated exercise.
