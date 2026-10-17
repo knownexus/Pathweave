@@ -11,13 +11,13 @@ Dedicated sheets are **current mirrors**, not append-only journals. Persistent c
 
 ## Current live mirrors — read these first when present
 
-The `current/` directory contains currentized live mirrors for characters materially changed by the latest ASCENDANT transcript/Vex Inc arc. These files supersede stale **Current Status** text in older base sheets only as convenience mirrors; they do not outrank the normal canon hierarchy.
+The `current/` directory is the **single fast-reference route for present portrayal/status whenever a current mirror exists**. Do not treat a same-named root-level long-form sheet as a competing current-status source. Root-level sheets are deeper historical/voice context only; newer current mirrors supersede their stale status blocks as convenience references, while higher-authority canon still wins both.
 
 - `current/Phill_Character_Sheet.md`
 - `current/Villy_Character_Sheet.md`
 - `current/Jake_Thayne_Character_Sheet.md`
 - `current/Aeon_Clok_Character_Sheet.md`
-- `current/Nevermore_Eve_Character_Sheet.md`
+- `current/Nevermore_Eve_Character_Sheet.md` — **Eve = Nevermore, one continuous person/being. This is a hard portrayal invariant. A manifested Eve avatar is Nevermore localized, never a separate person or relationship subject.**
 - `current/Goddess_Artemis_Character_Sheet.md`
 - `current/Art_Character_Sheet.md`
 - `current/Mira_Character_Sheet.md`
@@ -33,7 +33,7 @@ The `current/` directory contains currentized live mirrors for characters materi
 - `current/Wyrmgod_Character_Sheet.md`
 - `current/System_Entity_Character_Sheet.md`
 
-The older root-level sheets retain long-form history/portrayal material and remain useful where not superseded by newer current facts.
+The older root-level sheets retain long-form history/portrayal material and remain useful where not superseded by newer current facts. **When a `current/` mirror exists, never select the root-level duplicate merely because code search returns it first.**
 
 ## Base / long-form sheets  
 - Phill_Character_Sheet.md  
@@ -46,7 +46,7 @@ The older root-level sheets retain long-form history/portrayal material and rema
 - Morenaga_Manynaga_Character_Sheet.md  
 - Wyrmgod_Character_Sheet.md  
 - Valdemar_Character_Sheet.md  
-- Nevermore_Eve_Character_Sheet.md  
+- Nevermore_Eve_Character_Sheet.md — historical/voice depth only when `current/Nevermore_Eve_Character_Sheet.md` is available; do not use its old Current Status as the live endpoint.  
 - Sylphie_Character_Sheet.md  
 - Aeon_Clok_Character_Sheet.md  
 - Meira_Dawnleaf_Character_Sheet.md
@@ -68,7 +68,9 @@ These are continuity safeguards, not automatically new rules/retcons.
 ## Use in live sessions  
 When one of these characters is central to the current scene, read the corresponding `current/` mirror when present, then use the long-form base sheet as needed for deeper historical voice/context. Higher-authority sources still govern disputed/mechanically exact facts. **When the AI situationally voices Phill, the current Phill mirror plus the long-form Phill voice sheet are required fast references.**
 
-**Currentized through:** ALT-CP-20261012-015 / ALT-SYNC-20261012-013. CP015 safe canon is merged; older explicitly listed transcript-coverage repairs remain separate.
+For Eve/Nevermore specifically, also apply `reference/00_CALLBACK_KNOWLEDGE_BOUNDARIES.md` before portrayal whenever identity/capacity wording could be ambiguous. The identity invariant is simple: **Eve is Nevermore; capacity distinctions do not create two people.**
+
+**Currentization note:** individual `current/` mirrors may have different last comprehensive sync dates. Read each mirror's own status note; never let a stale scene-endpoint block override newer Character Bible/current state/PENDING facts.
 
 ## Vex-chat presentation note  
 The authoritative display rule lives in `07_Rules_and_System_Mechanics.md`.
