@@ -11,11 +11,11 @@
 - Parent fork: ROOT (legacy `MAIN`) at `CP-20261002-004 / SYNC-20261002-003`
 - Last checkpoint ID: `ALT-CP-20261018-023`
 - Last successful **complete** safe-canon sync ID: `ALT-SYNC-20261018-020`
-- Latest sync attempt: `ALT-SYNC-20261018-021` (`PARTIAL — exact Academy plan promoted and sealed-spool semantic indexing completed; compacted pre-Part-9 deltas remain pending`)
+- Latest sync attempt: `ALT-SYNC-20261018-021` (`PARTIAL — Academy plan promoted; sealed-spool packages 010–014 semantically indexed; unresolved source/authority deltas preserved pending`)
 - Next checkpoint sequence: `024`
 - Pending/PARTIAL ASCENDANT checkpoints: `1` (`ALT-CP-20261018-023` PARTIAL)
-- Pending coverage-repair items: `5`
-- Pending coverage repairs: `ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVERAGE-REPAIR-20261007-002`, `ALT-COVERAGE-REPAIR-20261011-005` (entries in `ledger_archive/`), `ALT-COVERAGE-REPAIR-20261018-010`, `ALT-COVERAGE-REPAIR-20261018-011`.
+- Pending coverage-repair items: `6`
+- Pending coverage repairs: `ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVERAGE-REPAIR-20261007-002`, `ALT-COVERAGE-REPAIR-20261011-005` (entries in `ledger_archive/`), `ALT-COVERAGE-REPAIR-20261018-010`, `ALT-COVERAGE-REPAIR-20261018-011`, `ALT-COVERAGE-REPAIR-20261018-012`.
 
 ## Prior durable boundary
 - `ALT-CP-20261015-016` through `ALT-CP-20261018-021` — MERGED (sync017–sync019); entries archived at `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_SYNC020.md`.
@@ -49,7 +49,7 @@
 - Phill requested the planned partner update meeting at the usual Nevermore inn shortly after Novi's independence. Eve provided two guest passes for Umbra and Novi.
 - Phill introduced Umbra to Mira, Art, Artemis and Eve as his girlfriend/partner and discussed balancing time between relationships, the Court and Vex responsibilities.
 - Phill introduced Novi as his and Umbra's daughter. The group discussed supporting Novi without imposing roles or overriding her autonomy. Art naturally entered an aunt-like dynamic; Phill stated that his trust in Art extends to trusting her with his daughter, while Umbra retained her own parental boundaries.
-- Jake was later brought in and introduced to Umbra and Novi; Novi called him **Uncle Jake** and he accepted the family framing.
+- Jake was later brought in and introduced to Umbra and Novi; Novi called him **Uncle Jake** and he accepted that family framing.
 - Villy was later introduced to Umbra as Phill's girlfriend and to Novi as Phill/Umbra's daughter/niece-family. The corrected version of that arrival is controlling.
 
 ### Explicit Villy-arrival retcon / portrayal guard
@@ -96,7 +96,7 @@
 **Date/session label:** 2026-10-18 post-mission replay / Court-family planning scene
 **Status:** `PARTIAL` via `ALT-SYNC-20261018-021`
 **Previous checkpoint:** `ALT-CP-20261018-022` (MERGED via `ALT-SYNC-20261018-020`)
-**Transcript evidence:** exact recoverable tail is in `12_LIVE_RAW_TRANSCRIPT_PART9.md`; that spool explicitly records a GAP for the compacted continuation before its first recoverable message. Structured gap `GAP-ASC-20261018-001` / repair `ALT-COVERAGE-REPAIR-20261018-011` now tracks that missing literal span.
+**Transcript evidence:** exact recoverable tail is in `12_LIVE_RAW_TRANSCRIPT_PART9.md`; that spool explicitly records a GAP for the compacted continuation before its first recoverable message. Structured gap `GAP-ASC-20261018-001` / repair `ALT-COVERAGE-REPAIR-20261018-011` tracks that missing literal span.
 
 ### Source-complete portion — promoted under sync021
 - Phill and Umbra intend to use false identities and enter the Court of Shadows Training Academy as apparently ordinary new recruits.
@@ -138,9 +138,17 @@ The following facts are checkpointed/current-state authoritative but were **not*
 - Phill proposed secure, voluntary Court family days/events. Umbra and Caleb supported the principle subject to strict separation from operational areas/information, protection of identities/routes/contracts, and no penalty for members who keep family private.
 - This remains a proposal, not implemented policy.
 
+### Mid-sync exact package deltas — remain PENDING higher-authority promotion
+The transcript importer sealed Parts 7 and 8 during post-merge verification, exposing two additional exact-source packages that had to be indexed inside this same sync:
+
+- `TX-ASC-20261018-003` confirms that **Aeon met Novi**, learned directly that Umbra is Phill's girlfriend and that Novi is Phill/Umbra's daughter, and explicitly checked/accepted that Novi's persistence/family choice was genuinely hers rather than coerced. These are exact knowledge/relationship/timeline facts; they remain PENDING promotion into the relevant higher-authority character/relationship/timeline files.
+- `TX-ASC-20261018-004` preserves exact domestic history: Phill's established French omelette and cinnamon-roll habits; Mira as a strong ordinary cook but chaotic baker and effective cleanup/kitchen assistant while Phill bakes; and Phill's sourdough line **Jerry → Michel → Geoffrey Osmund Omberton III**, with GOO 3 representing roughly eight years of iterative testing and a retained written recipe/process. These are exact personal-background facts; they remain PENDING promotion into the relevant higher-authority character/timeline layer.
+- Callback chunk `033_ASCENDANT_Sealed_Live_Spools_Parts7_to8.md` is retrieval-only and does not itself promote those facts.
+
 ### Promotion boundary / remaining targets
 - The source-complete Academy exercise is safely promoted via its dedicated authoritative reference.
 - `03_Relationship_Map.md`, `04_Timeline.md`, `05_Open_Threads_and_Unfinished_Business.md`, `07b_Mechanics_Reference.md` and affected mirrors are **not** updated with the compacted pre-Part9 deltas in this sync. Those deltas remain PENDING under CP023/current state until stronger source or a later explicit safe promotion.
+- The exact Part-7/8 package deltas likewise remain PENDING their appropriate higher-authority promotion; unlike the compacted CP023 deltas their literal source is available, but the importer introduced them only during post-promotion verification and this partial sync preserves them explicitly rather than silently omitting or duplicating them.
 - Do not reconstruct missing transcript wording from this checkpoint.
 
 ---
@@ -155,22 +163,32 @@ The following facts are checkpointed/current-state authoritative but were **not*
 
 ---
 
+## ALT-COVERAGE-REPAIR-20261018-012 — Part6→Part7 compacted visible-tail gap
+**Status:** `PENDING`
+**Structured gap:** `GAP-ASC-20261018-002`
+**Source package:** `TX-ASC-20261018-003` preserves the receipt and all exact visible text from the first recoverable message onward, but does not contain the compacted earlier continuation.
+**Meaning:** exact visible chat after the Part-6 `/transcript` boundary and before first retained Part-7 message `Yes sweetheart *i smile*` is unavailable.
+**Repair rule:** only a later exact chat export/source covering the missing span may repair this gap; never reconstruct literal messages from runtime summaries/checkpoint prose.
+
+---
+
 ## ALT-SYNC-20261018-021 — CP023 synchronization
 **Status:** `PARTIAL`
 **Checkpoint:** `ALT-CP-20261018-023`
 
 ### Completed and verified in this sync
 - Checkpointed the exact current endpoint and recorded CP023.
-- Completed semantic indexing for sealed-spool packages `TX-ASC-20261015-002`, `TX-ASC-20261016-002`, and `TX-ASC-20261017-001`.
-- Added callback chunk `032_ASCENDANT_Sealed_Live_Spools_Parts4_to6.md`; indexing treats the packages as duplicate evidence routes and creates no duplicate story occurrence.
-- Marked packages 010–012 `semantic_index: done` and corrected the machine active-spool route to Part 9.
-- Added structured gap `GAP-ASC-20261018-001` and coverage item `ALT-COVERAGE-REPAIR-20261018-011` for the compacted Part8→Part9 continuation.
-- Updated `12_TRANSCRIPT_INDEX.md` to reflect completed package indexing, callback 032, Part 9 routing and the new structured gap.
+- Completed semantic indexing for sealed-spool packages `TX-ASC-20261015-002`, `TX-ASC-20261016-002`, `TX-ASC-20261017-001`, `TX-ASC-20261018-003`, and `TX-ASC-20261018-004`.
+- Added callback chunks `032_ASCENDANT_Sealed_Live_Spools_Parts4_to6.md` and `033_ASCENDANT_Sealed_Live_Spools_Parts7_to8.md`; indexing treats sealed packages as evidence routes and creates no duplicate story occurrence.
+- Marked packages 010–014 `semantic_index: done` and kept the machine active-spool route on Part 9.
+- Added structured gaps `GAP-ASC-20261018-001` and `GAP-ASC-20261018-002`, with coverage items `ALT-COVERAGE-REPAIR-20261018-011` and `ALT-COVERAGE-REPAIR-20261018-012`.
+- Updated `12_TRANSCRIPT_INDEX.md` to reflect completed package indexing, callbacks 032–033, Part 9 routing and both structured 2026-10-18 gaps.
 - Promoted the exact source-complete undercover Academy plan into `reference/Court_of_Shadows_Undercover_Recruit_Exercise.md` and routed that reference from `control/branch_registry.yaml`.
 
 ### Intentionally left PENDING
 - Caleb's provisional Thayne-adjacent boundary/new knowledge, Pretty Neat Glaive mechanics/ownership, prototype phasing armour details and the Court family-day proposal remain PENDING under CP023 because their literal visible source lies inside the unresolved Part8→Part9 compacted span.
+- The newly indexed exact Part-7/8 facts about Aeon's meeting/knowledge and Phill/Mira domestic/sourdough history remain PENDING higher-authority promotion rather than being silently treated as already merged.
 - Prior coverage repairs `ALT-COVERAGE-REPAIR-20261007-001`, `-002`, `-20261011-005`, and `-20261018-010` remain PENDING.
 
 ### Sync classification
-This sync is **PARTIAL, not COMPLETE**. The exact-source Academy portion is safely merged into its authoritative domain reference and transcript package indexing is complete, but CP023 as a whole remains partially pending until the compacted pre-Part9 deltas can be source-safely promoted or explicitly resolved later.
+This sync is **PARTIAL, not COMPLETE**. The exact-source Academy portion is safely merged into its authoritative domain reference and all currently registered sealed-spool packages are semantically indexed, but CP023 and the newly surfaced Part-7/8 authority deltas remain partially pending until their outstanding source/authority work is resolved.
