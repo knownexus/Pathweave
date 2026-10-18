@@ -1,0 +1,204 @@
+# Phill — Visual Identity Lock
+
+**Canon:** ASCENDANT  
+**Purpose:** durable image-generation and prose-visual continuity for Phill's normal human appearance.  
+**Authority:** visual-reference layer. Higher-authority character/mechanical canon, explicit retcons, and newer PENDING ledger facts win on conflict. Where higher-authority canon is silent, the user-approved visual lock here is the ASCENDANT standard until Phill changes it.
+
+**Approved by Phill:** 2026-10-18.  
+**Source basis:** Phill-supplied approved visual reference plus explicit rulings: height **190 cm**, eyes **deep blue-green**, and the pictured dark hunter outfit is only **one representative outfit**, not a fixed costume. Existing ASCENDANT canon remains controlling where already explicit: Phill is a 31-year-old human man; he normally reads as comparatively unremarkable relative to his capability; he is a bow-primary hunter who also uses paired short swords and favors mobile hunting equipment.
+
+The original image does not need to remain available for this lock to function. The textual description below is intended to reproduce the same recognizable person reliably.
+
+---
+
+## 1. Core identity
+
+Phill is a 31-year-old human man, **190 cm tall**, with a lean, functional hunter's build. He is tall and athletic without looking like a bodybuilder or oversized fantasy warrior. His normal visual impression should be capable, approachable and somewhat understated relative to how dangerous he actually is.
+
+His immediately recognizable combination is:
+
+- height **190 cm**;
+- lean athletic human build;
+- fair/light complexion with natural outdoor wear rather than polished perfection;
+- short messy light-brown / dark-blond hair;
+- **deep blue-green eyes**;
+- short rough-trimmed light-brown beard and moustache with a slightly warmer/ginger cast than the hair;
+- moderately long oval-to-angular face with a relatively narrow jaw;
+- expressive brows and a characteristic slightly crooked half-smile;
+- practical hunter presentation rather than heroic-paladin grandeur.
+
+Phill should look like a competent hunter who can plausibly be underestimated on sight. Do not visually announce his full mechanical significance by default.
+
+---
+
+## 2. Face — highest priority
+
+Preserve the same facial identity across generations.
+
+- Moderately long **oval-to-angular** face rather than a broad square heroic jaw.
+- Moderately high cheekbones with natural rather than sculpted sharpness.
+- Relatively narrow jaw and chin.
+- Straight medium-length nose.
+- **Deep blue-green eyes**: a dark, saturated blue-green/teal mixture that can read more blue or green depending on lighting, but should never drift to bright emerald, pure blue, gray, or hazel.
+- Eyes are expressive and slightly hooded/deep-set rather than oversized.
+- Natural medium brows with visible mobility/expression.
+- Thin-to-medium natural lips.
+- Fair/light skin with believable texture; outdoor life may give subtle weathering, but not a heavily scarred or prematurely aged face unless later canon establishes it.
+- Short beard and moustache: neat enough not to look neglected, rough enough not to look barber-perfect. Beard colour is light brown with a warmer ginger-brown cast.
+
+### Expression language
+
+Phill should not default to grimness. Common visual expressions may include:
+
+- slightly crooked half-smile;
+- dry amusement;
+- curious concentration;
+- relaxed attentiveness;
+- understated challenge;
+- serious tactical focus when the scene calls for it.
+
+His approachable face is part of the visual contrast with his actual capability. Do not make every portrait look like an intimidating legendary warrior poster.
+
+---
+
+## 3. Hair — highest priority
+
+- Short **light brown / dark blond** hair.
+- Warm-neutral rather than platinum, golden-blond, black, or dark chestnut.
+- Tousled natural texture.
+- Slightly longer over the forehead with irregular fringe strands.
+- Shorter at the sides and back but not sharply faded or modern-barber precise.
+- Practical and low-maintenance rather than styled.
+
+Hair may be more windblown, flattened, wet, or disordered by scene conditions, but the colour, short length and general texture remain stable unless explicitly changed in-story.
+
+---
+
+## 4. Body / silhouette
+
+- Height: **190 cm**.
+- Lean athletic build.
+- Tall, mobile silhouette.
+- Functional shoulder, back and forearm development consistent with heavy bow use, sword work, climbing and field movement.
+- Narrower waist; natural human proportions.
+- Strong without bodybuilder bulk.
+- Do not enlarge his chest, shoulders or arms into superhero proportions.
+
+He should look physically capable even in ordinary clothes, but not visually monstrous or obviously superhuman by default.
+
+---
+
+## 5. Clothing and equipment continuity
+
+### Wardrobe rule — important
+
+**Phill does not have one immutable default outfit.** He owns and uses multiple outfits and equipment sets. Clothing must remain scene-dependent.
+
+The approved reference image establishes **one representative hunter/combat visual language**, not a uniform:
+
+- black and charcoal cloth;
+- dark weathered brown leather;
+- lightweight segmented shoulder/forearm protection;
+- fitted mobile hunting layers;
+- layered scarf/cowl;
+- weathered dark cloak;
+- practical belts, straps and pouches;
+- sturdy field boots.
+
+This look may be used when a generic hunter/combat portrait is needed, but it must not silently replace other canon outfits, stored hunting sets, disguises, ordinary clothes, formal clothing, sleepwear, fox/Vex forms, or equipment selected for a particular task.
+
+### Signature equipment
+
+When equipment is appropriate to the scene:
+
+- **Bow and quiver** are the strongest baseline hunter identifiers and reflect his preferred weapon.
+- **Paired short swords** are also established combat equipment.
+- Exact active equipment, enchantments, stored set effects and mechanical loadout are controlled elsewhere. This visual document must not invent or overwrite them.
+
+Do not assume that all three weapon types are physically carried in every scene merely because they are visually characteristic.
+
+---
+
+## 6. Rendering guidance
+
+For realistic depictions:
+
+- cinematic realism or grounded fantasy realism;
+- believable skin texture;
+- natural facial asymmetry;
+- practical worn fabric, leather and equipment;
+- restrained styling;
+- normal human skin and eyes rather than constant supernatural glow;
+- natural posture and proportions.
+
+Phill may visually display supernatural effects when the specific scene establishes them. They are not part of his baseline human identity lock.
+
+---
+
+## 7. Negative / anti-drift lock
+
+Avoid:
+
+- reducing his height below the established **190 cm**;
+- turning his eyes bright emerald, pure blue, gray, or hazel; they are **deep blue-green**;
+- black hair, platinum blond hair, bright golden hair, or long fantasy hair;
+- clean-shaven redesign as the default;
+- heavy/full lumberjack beard that obscures the jaw;
+- broad square superhero jaw;
+- bodybuilder, barbarian or enormous powerlifter proportions;
+- ornate knight/paladin plate armour as a generic default;
+- crown, divine regalia or visual markers that advertise special status without scene justification;
+- permanent glowing eyes, shadow aura, Desolation aura or other supernatural effects in ordinary depictions;
+- excessive scars not established by canon;
+- permanently grim, scowling or brooding presentation;
+- changing his face to resemble a generic handsome fantasy prince or grimdark assassin;
+- treating the approved dark hunter outfit as his only wardrobe.
+
+---
+
+## 8. Canonical image-generation identity-lock prompt
+
+```text
+Phill — recurring original character. Preserve the same facial identity, body proportions and recognizable human silhouette across every generation.
+
+31-year-old human man, height exactly 190 cm. Tall, lean, functional hunter build with natural athletic shoulders, back and forearms from archery, sword work, climbing and field movement. Strong but not bulky; no bodybuilder or superhero proportions. His visual presence should be capable, approachable and comparatively understated relative to his actual power.
+
+FACE — HIGHEST PRIORITY:
+Moderately long oval-to-angular face with moderately high cheekbones, a relatively narrow jaw and chin, and a straight medium-length nose. Deep blue-green eyes: dark saturated blue-green/teal, expressive and slightly hooded/deep-set, never bright emerald, pure blue, gray or hazel. Natural expressive brows. Thin-to-medium natural lips. Fair/light complexion with believable skin texture and subtle outdoor weathering. Short rough-trimmed light-brown beard and moustache with a warmer ginger-brown cast than the hair, framing the jaw without hiding it. A slightly crooked half-smile, dry amusement or relaxed attentiveness suits him; do not default to a grim heroic scowl.
+
+HAIR — HIGHEST PRIORITY:
+Short light-brown / dark-blond hair, warm-neutral in colour. Tousled natural texture, slightly longer irregular fringe falling across the forehead, shorter practical sides/back, low-maintenance rather than salon-styled.
+
+BODY / SILHOUETTE:
+Exactly 190 cm tall. Lean athletic human hunter, long mobile silhouette, functional shoulder/back/forearm strength, narrower waist, natural proportions. He should look competent and physically capable without appearing obviously superhuman.
+
+WARDROBE RULE:
+Phill owns and uses multiple outfits and equipment sets. Do NOT lock him to one costume. Choose clothing according to the scene. One approved representative combat/hunter look uses black and charcoal cloth, dark weathered brown leather, lightweight segmented shoulder and forearm protection, fitted mobile hunting layers, layered scarf/cowl, weathered dark cloak, practical belts/pouches and sturdy field boots. This is an example, not an immutable uniform.
+
+EQUIPMENT:
+When scene-appropriate, a bow and quiver are his strongest signature hunter equipment. Paired short swords are also established. Do not force every weapon into every image and do not invent mechanical loadouts from this visual prompt.
+
+RENDERING:
+Grounded cinematic fantasy realism, believable skin texture, natural facial asymmetry, practical worn materials, restrained styling, normal human baseline presentation unless the scene specifically calls for supernatural effects.
+
+NEGATIVE / IDENTITY DRIFT:
+No short stature; keep 190 cm. No bright emerald/pure-blue/gray/hazel eyes; keep deep blue-green. No black or platinum hair, no long fantasy hair, no clean-shaven default, no giant beard, no broad square superhero jaw, no bodybuilder/barbarian proportions, no ornate paladin armour as generic default, no permanent glowing eyes or aura, no invented heavy scarring, no constant brooding scowl, no generic fantasy-prince redesign, and do not treat the representative dark hunter outfit as his only wardrobe.
+```
+
+---
+
+## 9. Forms and exclusions
+
+This document locks **Phill's normal human appearance only**.
+
+It does not by itself define:
+
+- Vex/fox morphology;
+- temporary transformations;
+- disguise forms;
+- armour-specific magical manifestations;
+- injury states;
+- supernatural combat effects;
+- alternate mindscape appearances.
+
+Those should use their own established canon when relevant. Do not propagate human facial details into nonhuman forms unless that transformation's canon explicitly preserves them.
