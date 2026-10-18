@@ -260,7 +260,8 @@ if "ASCENDANT" in branches:
     authority_files = [
         "01_Character_Bible.md", "02_Phill_Stat_Sheet.md", "02b_Mira_Stat_Sheet.md",
         "03_Relationship_Map.md", "04_Timeline.md", "05_Open_Threads_and_Unfinished_Business.md",
-        "06_Resolved_Threads.md", "07_Rules_and_System_Mechanics.md", "08_Retcons_and_Corrections.md",
+        "06_Resolved_Threads.md", "07_Rules_and_System_Mechanics.md", "07b_Mechanics_Reference.md",
+        "08_Retcons_and_Corrections.md",
         "09_Open_Questions.md", "10_World_Glossary.md",
     ]
     for filename in authority_files:

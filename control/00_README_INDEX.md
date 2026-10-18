@@ -40,7 +40,7 @@ The transcript-tail monitor is mandatory project-wide runtime behavior. At rough
 4. `04_Timeline.md`.
 5. `05_Open_Threads_and_Unfinished_Business.md` / `06_Resolved_Threads.md`.
 6. `08_Retcons_and_Corrections.md`.
-7. `07_Rules_and_System_Mechanics.md`.
+7. `07_Rules_and_System_Mechanics.md` (ASCENDANT: core operating rules, with its mechanics catalogue in `07b_Mechanics_Reference.md` at the same tier).
 8. `10_World_Glossary.md`.
 9. `chapters/` — exact historical events/dialogue; original raw source wins for forensic exactness.
 10. `summaries/` — convenience only; chapters win conflicts.

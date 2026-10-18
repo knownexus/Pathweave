@@ -41,7 +41,7 @@ Inside the selected story canon, use this fact priority:
 4. `04_Timeline.md`.
 5. `05_Open_Threads_and_Unfinished_Business.md` / `06_Resolved_Threads.md`.
 6. `08_Retcons_and_Corrections.md`.
-7. `07_Rules_and_System_Mechanics.md`.
+7. `07_Rules_and_System_Mechanics.md` (ASCENDANT: core operating rules, with its mechanics catalogue in `07b_Mechanics_Reference.md` at the same tier).
 8. `10_World_Glossary.md`.
 9. `chapters/` — exact historical events/dialogue; original raw source wins a forensic exact-text conflict.
 10. `summaries/` — convenience only; chapters win conflicts.
@@ -90,7 +90,7 @@ Transcript/source evidence is archival evidence, not a higher canon tier.
 
 ### Fail-closed live GitHub gate
 
-Use `control/tools/startup_check.py --emit-content` when a shell with Git and authenticated GitHub access is available. It fetches live `main` into a fresh temporary repository, verifies that the fetched commit still matches GitHub `main`, resolves the registered canon and checks the mandatory files at that commit. Its `contents` output carries only the core startup set: the control files, the selected canon's current state, live ledger and File 07, and for ASCENDANT `07a`. The Character Bible, both stat sheets, Relationship Map and Open Threads are verified present and non-empty at the same commit and listed under `on_demand` with their hashes; read the relevant portions at that same `GROUNDING_SHA` when the scene needs them (step 7 below; `control/00d_Runtime_Fast_Path.md`). `--full` also emits them. `--canon <ID>` selects an explicitly requested registered canon. The checker rejects an outdated local copy of itself. A PASS receipt identifies the grounding SHA, branch and files read; the `contents` output supplies the pinned files to interpret. Its structural checks cannot establish semantic consistency, actual character knowledge or scene relevance.
+Use `control/tools/startup_check.py --emit-content` when a shell with Git and authenticated GitHub access is available. It fetches live `main` into a fresh temporary repository, verifies that the fetched commit still matches GitHub `main`, resolves the registered canon and checks the mandatory files at that commit. Its `contents` output carries only the core startup set: the control files, the selected canon's current state, live ledger and File 07, and for ASCENDANT `07a`. The Character Bible, both stat sheets, Relationship Map, Open Threads and (for ASCENDANT) `07b_Mechanics_Reference.md` are verified present and non-empty at the same commit and listed under `on_demand` with their hashes; read the relevant portions at that same `GROUNDING_SHA` when the scene needs them (step 7 below; `control/00d_Runtime_Fast_Path.md`). `--full` also emits them. `--canon <ID>` selects an explicitly requested registered canon. The checker rejects an outdated local copy of itself. A PASS receipt identifies the grounding SHA, branch and files read; the `contents` output supplies the pinned files to interpret. Its structural checks cannot establish semantic consistency, actual character knowledge or scene relevance.
 
 If the checker is unavailable because the session cannot execute it, perform the equivalent gate using live GitHub tools: fetch the live index first, resolve `main` HEAD, and read the required files at that exact SHA. This is an access-method alternative, never permission to use local mirrors, cached project files, Drive, conversation memory or an earlier receipt as live authority. If the checker is available but fails, do not bypass its failure by switching methods. Report the failure and stop before in-character play. In either path, an inaccessible, missing, empty, incomplete or unreadable required file prevents startup; report the specific problem rather than substituting a snapshot. Never claim a successful check without evidence.
 
@@ -102,7 +102,7 @@ Before the first in-character reply in a fresh chat:
 2. Resolve the current `main` HEAD commit SHA and store it as the session's `GROUNDING_SHA`.
 3. At `GROUNDING_SHA`, read this file and `control/branch_registry.yaml`.
 4. With no explicit canon selection, resolve the registry's `primary`; otherwise use the explicitly selected registered canon.
-5. At the **same `GROUNDING_SHA`**, read that canon's `00_CURRENT_STATE.md`, `11_LIVE_SESSION_LEDGER.md`, `07_Rules_and_System_Mechanics.md`, **and, for ASCENDANT, `07a_Communication_and_Knowledge_Invariants.md`**, plus relevant mutable canon.
+5. At the **same `GROUNDING_SHA`**, read that canon's `00_CURRENT_STATE.md`, `11_LIVE_SESSION_LEDGER.md`, `07_Rules_and_System_Mechanics.md`, **and, for ASCENDANT, `07a_Communication_and_Knowledge_Invariants.md`**, plus relevant mutable canon. For ASCENDANT, read `07b_Mechanics_Reference.md` at the same SHA when the scene relies on a specific mechanic, equipment effect, skill application or organization rule.
 6. Check PENDING ledger entries since the last successful sync.
 7. Read relevant portions of `01_Character_Bible.md`, both stat sheets, `03_Relationship_Map.md`, `05_Open_Threads_and_Unfinished_Business.md`, and central dedicated character sheets when applicable.
 8. Read chapters/history/transcript evidence only when exact older wording/events or forensic provenance are needed.

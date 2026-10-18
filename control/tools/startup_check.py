@@ -33,8 +33,11 @@ def required_paths(canon, path):
         result.append(path + '/07a_Communication_and_Knowledge_Invariants.md')
     return result
 
-def on_demand_paths(path):
-    return [path + '/' + name for name in ON_DEMAND]
+def on_demand_paths(canon, path):
+    result = [path + '/' + name for name in ON_DEMAND]
+    if canon == 'ASCENDANT':
+        result.append(path + '/07b_Mechanics_Reference.md')
+    return result
 
 def inspect_snapshot(read, requested):
     registry = read('control/branch_registry.yaml')
@@ -60,7 +63,7 @@ def inspect_snapshot(read, requested):
         if not content.strip(): raise StartupError('Empty required file: ' + path)
         contents[path] = content
     on_demand = {}
-    for path in on_demand_paths(branches[canon]):
+    for path in on_demand_paths(canon, branches[canon]):
         content = read(path)
         if not content.strip(): raise StartupError('Empty required file: ' + path)
         on_demand[path] = content
