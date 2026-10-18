@@ -541,7 +541,7 @@ Therefore the existing rule remains strict:
 ### Knowledge state / count  
 - Phill now has **eight confirmed Transcendences** in ALT; [Instincts of the Unwritten Hunt] is the eighth.  
 - Mira, Art, Jake and Eve remain the broad confidential disclosure group.  
-- Artemis and Villy now know t  
+- Artemis and Villy now know the total count is **eight**, because Phill directly said so in front of them. They do not thereby know every skill name, function or private Bloodline mechanic.  
 ---  
 ## ALT Mechanics / Knowledge Update — ALT-SYNC-20261005-004
 
@@ -565,7 +565,6 @@ Therefore the existing rule remains strict:
 
 ### Personhood safeguard from Dylan  
 - When an object exhibits credible autonomous agency/personhood, ignorance or prior furniture-status does not create ownership or standing consent. Dylan is an autonomous person; sitting, carrying or use follows Dylan's own agency terms.  
-he total count is **eight**, because Phill directly said so in front of them. They do not thereby know every skill name, function or private Bloodline mechanic.  
 .
 
 ## Live Mechanics — ALT-SYNC-20261007-007
