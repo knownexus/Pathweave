@@ -58,6 +58,10 @@ Lightweight archival command. Appends the currently available, not-yet-archived 
 
 Because double-bracket controls other than the four reserved controls are retcons, this command intentionally uses slash syntax rather than `[[transcript]]`.
 
+### Complete transcript import (no command needed)
+
+Upload the chat export to `canons/<CANON>/transcripts/inbox/`. The import workflow packages it on `main` automatically, and the next `[[sync]]` indexes it and promotes its facts. When the live spool is rotated, the closed Part is sealed into a package the same way. `/transcript` is still useful mid-chat as a safety net, but only an export captures turns ChatGPT has already compacted.
+
 ### Quick save
 
 ```text

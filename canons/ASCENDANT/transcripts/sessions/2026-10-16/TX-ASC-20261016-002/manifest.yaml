@@ -1,0 +1,33 @@
+schema: pathweave-transcript-package/v1
+transcript_id: TX-ASC-20261016-002
+canon: ASCENDANT
+date: 2026-10-16
+title: Sealed live spool 12_LIVE_RAW_TRANSCRIPT_PART5.md
+classification: live_spool_capture
+status: immutable
+canon_effect: evidence_only
+source_original_name: 12_LIVE_RAW_TRANSCRIPT_PART5.md
+source_sha256: ad2976fa4ad016e8c2dd579640057e2f5f4fc346315f88cbdacdef59ec719b1d
+notes: |
+  Sealed rotated live spool; exact bytes of the spool file, which is now immutable.
+  GAP / receipt sections inside it are provenance only, never transcript text.
+sharding:
+  target_messages: 100
+  preferred_min_messages: 75
+  preferred_max_messages: 125
+  hard_max_messages: 130
+  preserve_user_assistant_exchange: true
+  range_basis: retained-visible-message-ordinal
+parts:
+  - sequence: 001
+    file: shard-001_messages-0001-0025.md
+    legacy_path: canons/ASCENDANT/12_LIVE_RAW_TRANSCRIPT_PART5.md
+    legacy_byte_start: 0
+    legacy_byte_end: 29739
+    git_blob: 754ef83d6e29798d407d6ffacffaea1722f3b5d6
+    bytes: 29739
+    sha256: ad2976fa4ad016e8c2dd579640057e2f5f4fc346315f88cbdacdef59ec719b1d
+    message_count: 25
+    messages_start: 0001
+    messages_end: 0025
+    boundary_reason: source-end

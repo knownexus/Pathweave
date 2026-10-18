@@ -1,0 +1,136 @@
+import importlib.util
+from pathlib import Path
+import tempfile
+import unittest
+
+MODULE = Path(__file__).with_name('import_transcripts.py')
+spec = importlib.util.spec_from_file_location('import_transcripts', MODULE)
+importer = importlib.util.module_from_spec(spec)
+spec.loader.exec_module(importer)
+
+REGISTRY = """project: Pathweave
+primary: ASCENDANT
+branches:
+  ASCENDANT:
+    path: canons/ASCENDANT
+    transcript:
+      active: canons/ASCENDANT/12_LIVE_RAW_TRANSCRIPT_PART3.md
+      archive:
+        - canons/ASCENDANT/12_LIVE_RAW_TRANSCRIPT_PART1.md
+        - canons/ASCENDANT/12_LIVE_RAW_TRANSCRIPT_PART2.md
+      legacy_source_root: canons/ASCENDANT/transcript_archive/source_imports
+transcripts:
+  noncanon: transcripts/12b_NONCANON_RAW_TRANSCRIPT.md
+"""
+PACKAGES = """schema: pathweave-transcript-package-index/v1
+canon: ASCENDANT
+packages:
+active_spool:
+  id: TX-ASC-LIVE-001
+  path: canons/ASCENDANT/12_LIVE_RAW_TRANSCRIPT_PART3.md
+  status: active
+"""
+INDEX = """# Index
+
+## Imported ASCENDANT packages
+
+| Order | Package ID | Date | Source | Coverage / note |
+|---:|---|---|---|---|
+
+## Live spool chain
+"""
+
+
+def export(pairs, repeat_every=0):
+    out = ['# Test Scene\n\nExported: Sun Oct 18 2026 01:00:00 GMT+0100\n\n---\n\n']
+    for i in range(pairs):
+        block = [f'**You**:\n\nuser line {i}\n\n---\n\n', f'**ChatGPT**:\n\nassistant line {i}\n\n---\n\n']
+        out += block
+        if repeat_every and i % repeat_every == 0:
+            out.append(block[1])
+    return ''.join(out).encode()
+
+
+def spool(pairs):
+    body = ''.join(f'### USER\n\nu{i}\n\n### ASSISTANT\n\na{i}\n\n' for i in range(pairs))
+    return ('# Spool\n\n## GAP / source receipt\n\nprovenance only\n\n' + body).encode()
+
+
+class ImportTests(unittest.TestCase):
+    def setUp(self):
+        self.tmp = tempfile.TemporaryDirectory()
+        self.root = Path(self.tmp.name)
+        canon = self.root / 'canons/ASCENDANT'
+        (self.root / 'control').mkdir(parents=True)
+        (self.root / 'control/branch_registry.yaml').write_text(REGISTRY)
+        (canon / 'transcripts/sessions').mkdir(parents=True)
+        (canon / 'transcripts/inbox').mkdir()
+        (canon / 'transcripts/packages.yaml').write_text(PACKAGES)
+        (canon / '12_TRANSCRIPT_INDEX.md').write_text(INDEX)
+        (canon / '12_LIVE_RAW_TRANSCRIPT_PART1.md').write_text('# receipts only\n')
+        (canon / '12_LIVE_RAW_TRANSCRIPT_PART2.md').write_bytes(spool(80))
+        (canon / '12_LIVE_RAW_TRANSCRIPT_PART3.md').write_bytes(spool(5))
+        self.canon = canon
+
+    def tearDown(self):
+        self.tmp.cleanup()
+
+    def manifests(self):
+        return sorted((self.canon / 'transcripts/sessions').glob('*/*/manifest.yaml'))
+
+    def test_shards_rebuild_source_and_start_on_user(self):
+        data = export(160)
+        msgs = importer.messages(data, importer.EXPORT_ROLE)
+        shards = importer.plan_shards(data, msgs)
+        self.assertEqual(b''.join(data[s['start']:s['end']] for s in shards), data)
+        for s in shards:
+            self.assertLessEqual(s['last'] - s['first'] + 1, importer.HARD_MAX)
+            self.assertTrue(msgs[s['first'] - 1][1] or s['first'] == 1)
+
+    def test_dedupe_removes_only_immediate_repeats(self):
+        clean, removed = importer.dedupe(export(10, repeat_every=3))
+        self.assertEqual(removed, 4)
+        self.assertEqual(clean, export(10))
+        self.assertEqual(importer.dedupe(export(10)), (export(10), 0))
+
+    def test_import_inbox_and_seal_archived_spool(self):
+        (self.canon / 'transcripts/inbox/Test_Scene.md').write_bytes(export(70, repeat_every=10))
+        report = importer.run(self.root, apply=True, today='2026-10-19')
+        self.assertEqual(len(report), 2, report)
+        self.assertFalse((self.canon / 'transcripts/inbox/Test_Scene.md').exists())
+        source = self.canon / 'transcript_archive/source_imports/2026-10-18'
+        self.assertEqual((source / 'Test_Scene.md').read_bytes(), export(70, repeat_every=10))
+        self.assertEqual((source / 'Test_Scene_deduplicated.md').read_bytes(), export(70))
+        packages = (self.canon / 'transcripts/packages.yaml').read_text()
+        self.assertIn('id: TX-ASC-20261018-001', packages)
+        self.assertIn('semantic_index: pending', packages)
+        self.assertLess(packages.index('TX-ASC-20261018-001'), packages.index('active_spool:'))
+        self.assertIn('12_LIVE_RAW_TRANSCRIPT_PART2.md', ''.join(m.read_text() for m in self.manifests()))
+        self.assertNotIn('PART3', ''.join(m.read_text() for m in self.manifests()))  # active spool untouched
+        self.assertEqual((self.canon / '12_TRANSCRIPT_INDEX.md').read_text().count('| `TX-ASC-'), 2)
+
+    def test_rerun_and_duplicate_upload_are_noops(self):
+        upload = export(20)
+        (self.canon / 'transcripts/inbox/Scene.md').write_bytes(upload)
+        importer.run(self.root, apply=True, today='2026-10-19')
+        (self.canon / 'transcripts/inbox/Scene_again.md').write_bytes(upload)
+        report = importer.run(self.root, apply=True, today='2026-10-19')
+        self.assertEqual(report, ['Scene_again.md: already imported; removed from inbox'])
+        self.assertEqual(len(self.manifests()), 2)
+        self.assertEqual(importer.run(self.root, apply=True, today='2026-10-19'), [])
+
+    def test_id_skips_unregistered_candidate(self):
+        legacy = self.canon / 'transcripts/sessions/20261018-001'
+        legacy.mkdir(parents=True)
+        (legacy / 'manifest.yaml').write_text('transcript_id: TX-ASC-20261018-001\n')
+        self.assertEqual(importer.next_id('ASCENDANT', self.canon, '2026-10-18'), 'TX-ASC-20261018-002')
+
+    def test_non_export_upload_fails_closed(self):
+        (self.canon / 'transcripts/inbox/notes.md').write_text('just notes\n')
+        with self.assertRaises(importer.ImportError_):
+            importer.run(self.root, apply=True)
+        self.assertTrue((self.canon / 'transcripts/inbox/notes.md').exists())
+
+
+if __name__ == '__main__':
+    unittest.main()

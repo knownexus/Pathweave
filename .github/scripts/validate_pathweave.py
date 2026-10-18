@@ -198,8 +198,9 @@ for path, text in {
 
 # Automation safety ----------------------------------------------------------
 active_workflows = sorted(p.name for p in (ROOT / ".github/workflows").glob("*.yml"))
-if active_workflows != ["validate_pathweave.yml"]:
-    error(f"active workflow surface must be validator-only; found {active_workflows}")
+# The permanent, tested transcript importer is the only allowed automation beside the validator.
+if active_workflows != ["import_transcripts.yml", "validate_pathweave.yml"]:
+    error(f"active workflow surface must be validator + transcript importer only; found {active_workflows}")
 
 active_scripts = sorted(p.name for p in (ROOT / ".github/scripts").glob("*.py"))
 if active_scripts != ["validate_pathweave.py"]:
