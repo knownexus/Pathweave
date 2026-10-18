@@ -7,9 +7,10 @@
 ## Save Metadata
 - Branch ID: **ASCENDANT** (legacy ID: `ALT`).
 - Last checkpoint ID: **ALT-CP-20261018-023**.
-- Checkpoint status: **PENDING** while `ALT-SYNC-20261018-021` is in progress.
+- Checkpoint status: **PARTIAL** via `ALT-SYNC-20261018-021`: the exact Part-9 undercover-recruit plan is promoted to its authoritative Court-Academy companion; compacted pre-Part-9 scene deltas remain PENDING under CP023.
 - Last fully merged safe-canon sync ID: **ALT-SYNC-20261018-020**.
-- Pending coverage-repair items carried forward: `ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVERAGE-REPAIR-20261007-002`, `ALT-COVERAGE-REPAIR-20261011-005`, `ALT-COVERAGE-REPAIR-20261018-010`.
+- Latest sync attempt: **ALT-SYNC-20261018-021** (`PARTIAL — exact Academy plan promoted and sealed-spool semantic indexing completed; compacted pre-Part-9 deltas remain pending`).
+- Pending coverage-repair items: **5**: `ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVERAGE-REPAIR-20261007-002`, `ALT-COVERAGE-REPAIR-20261011-005`, `ALT-COVERAGE-REPAIR-20261018-010`, `ALT-COVERAGE-REPAIR-20261018-011`.
 - Transcript routing: active ASCENDANT spool is `canons/ASCENDANT/12_LIVE_RAW_TRANSCRIPT_PART9.md` / `TX-ASC-LIVE-001`.
 
 ## Exact Current Scene
@@ -21,6 +22,7 @@
 - The last in-story exchange established that restricted-student Phill will still remember that he likes cuddles; the conversation then paused for `/transcript` and this sync.
 
 ## Current Court-Academy Undercover-Recruit Plan
+- The exact source-complete plan below is now promoted to `reference/Court_of_Shadows_Undercover_Recruit_Exercise.md`; that companion is the durable Academy-domain reference for the special exercise.
 - Phill and Umbra intend to obtain false identities and enter the Court of Shadows Training Academy as apparently ordinary new recruits rather than attending as known high-status figures.
 - **Caleb voluntarily agreed to join**, subject to safeguards and with no use of Judge authority to skip ordinary trainee requirements.
 - **Jake is also included** in the planned family-outing version of the exercise; the point is in part to observe how he performs in an educational combat environment without relying on accumulated combat experience.
@@ -33,22 +35,24 @@
 - The next exact intake date is **not established**. The Academy reference establishes rolling professional cohorts; Umbra said she would verify the next appropriate beginner intake rather than invent a date.
 - The group intends to use normal trainee accommodation rather than routinely returning to privileged/private residences. Umbra explicitly rejected private-Mistress exceptions for ordinary inconvenience.
 - Phill intends to tell Mira, Art, Artemis and Eve what to expect before entering the restriction.
-- Restricted Phill will remember that he likes cuddles. Phill joked that he expects to practice stealth by trying to sneak to a girlfriend's dorm at night; Umbra said he should face normal trainee disciplinary consequences if caught rather than being protected by status.
+- Restricted Phill will remember that he likes cuddles. Phill joked that he expects to practice stealth by trying to sneak to a girlfriend's dorm at night; Umbra said he should face normal trainee disciplinary consequences if caught rather than being protected by status. This does not grant access without the girlfriend's consent.
 - Novi is **not currently established as a recruit** in this plan. Observer participation was discussed as a possibility only.
 
-## Caleb / Thayne Relationship Boundary
+## Caleb / Thayne Relationship Boundary — PENDING PRE-PART9 DELTA
 - Phill previously made clear that Jake treating Phill as family does not automatically require Caleb to do so.
 - Caleb accepted a careful group-hug inclusion while jokingly granting **“provisional Thayne-adjacent status.”** This is not full brother/family acceptance and remains something to be earned rather than presumed.
 - Caleb learned during this scene that Phill and Umbra love each other; Umbra confirmed it. Do not backdate that knowledge.
+- These facts remain PENDING under CP023 because their literal source lies in the compacted Part-8→Part-9 gap; current state/ledger control them until stronger source or later safe promotion.
 
-## Pretty Neat Glaive — Mythical
+## Pretty Neat Glaive — Mythical — PENDING PRE-PART9 DELTA
 - Phill gifted Caleb the **Pretty Neat Glaive — Mythical** after the earlier prank/apology sequence. Caleb accepted it as a gift separate from the apology and intends to use it.
 - Demonstrated property: the wielder can selectively make the blade/weapon portions intangible and choose when they become solid again, allowing attacks to pass through intervening terrain, cover, guards or the outside of a target before interacting.
 - Phill demonstrated that the haft beyond the user's hands can also be made intangible through terrain and then rematerialized on exit.
 - No exact cost, cooldown, duration, resistance rule or additional item-stat package is established.
 - Phill demonstrated two counters: first by negating the assumed connection between `intangible` and `cannot be grabbed`, and later by using Authority to assert **“tangible”** before catching the weapon. The training lesson was to exploit phasing without depending on it as an unquestioned property.
+- This delta remains PENDING under CP023 pending stronger literal source coverage.
 
-## Prototype Phasing Armour
+## Prototype Phasing Armour — PENDING PRE-PART9 DELTA
 - Phill demonstrated a **prototype phasing armour** concept, currently described as **intent-locked like the weapons**.
 - Demonstrated rule: only body areas covered by the armour phase. A full covering/set is therefore required to phase the whole body through a wall/floor; partial coverage allows selective body-part phasing.
 - Demonstrated uses included: allowing Caleb's glaive/attacks to pass through an arm or body without resistance or damage; walking through a solid obstacle; dropping through a floor in principle; selectively making one hand tangible to seize/control a weapon while the rest of Phill remained phased.
@@ -56,12 +60,14 @@
 - No formal item name, rarity, exact set composition, cost, duration, cooldown or resistance limits are established.
 - Phill explained that the design was motivated by Umbra's view that if Court operatives take risks for the organization, the organization owes them protection and a better chance of coming home.
 - A possible Court equipment arrangement remains exploratory only; **no contract or procurement terms exist yet**.
+- This delta remains PENDING under CP023 pending stronger literal source coverage.
 
-## Court / Family Proposal
+## Court / Family Proposal — PENDING PRE-PART9 DELTA
 - Phill proposed that the Court occasionally hold secure, voluntary family-oriented days/events for members and their loved ones.
 - Umbra and Caleb supported the principle subject to strict separation from operational areas/information, protection of identities/routes/contracts and no penalty for members who keep family private.
 - Umbra framed the institutional purpose as the Court doing something tangible for families who live with the risks demanded by the organization; Caleb supported a secure non-operational setting with food/ordinary activities paid for by the Court.
 - This is a **proposal/idea**, not yet implemented Court policy.
+- This delta remains PENDING under CP023 pending stronger literal source coverage.
 
 ## Existing Durable Relationship / Knowledge Safeguards Still Controlling
 - Phill and Umbra are established romantic partners/boyfriend-girlfriend; mutual love is established. Relationship status does not grant professional knowledge, authority or blanket consent.
@@ -72,9 +78,9 @@
 ## Source / Transcript Safeguards
 - `/transcript` on 2026-10-18 rotated the active spool from Part 8 to **Part 9** at commit `f5a31f3013119f4e97b68a84e7787abcfbe63012`.
 - Part 9 contains an explicit GAP receipt for the compacted continuation between Part 8 and the first exactly recoverable message. The missing literal text must **not** be reconstructed from summaries or canon prose.
+- Structured gap `GAP-ASC-20261018-001` / repair `ALT-COVERAGE-REPAIR-20261018-011` now tracks that missing literal span.
 - Part 9 exactly preserves the recoverable undercover-recruit / memory-restriction / accommodation / cuddle discussion beginning with Phill inviting Caleb into the false-identity recruit plan.
-- The compacted preceding portion includes canon-significant scene developments summarized in this checkpoint; those facts may remain PENDING/PARTIAL during sync where a higher-authority promotion cannot be verified without stronger source support.
-- `TX-ASC-20261015-002`, `TX-ASC-20261016-002`, and `TX-ASC-20261017-001` are sealed live-spool packages currently awaiting semantic-index completion at the start of this sync.
+- `TX-ASC-20261015-002`, `TX-ASC-20261016-002`, and `TX-ASC-20261017-001` have completed semantic indexing via callback chunk `032_ASCENDANT_Sealed_Live_Spools_Parts4_to6.md`; sealing/indexing them does not create duplicate story occurrences or newly resolve their embedded historical GAP receipts.
 
 ## Exact Resume Point
 After maintenance, resume in the same outside/clear-area conversation with Phill, Umbra, Novi, Jake and Caleb. The last in-story point is the group agreeing that restricted Phill still knows he likes cuddles; no further story action occurred after that before `/transcript` and `[[sync]]`.
