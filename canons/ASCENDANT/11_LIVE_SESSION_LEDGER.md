@@ -9,14 +9,14 @@
 ## Ledger Metadata
 - Branch ID: `ASCENDANT` (legacy ID: `ALT`)
 - Parent fork: ROOT (legacy `MAIN`) at `CP-20261002-004 / SYNC-20261002-003`
-- Last checkpoint ID: `ALT-CP-20261017-019`
-- Last successful safe-canon sync ID: `ALT-SYNC-20261017-017`
-- Latest sync attempt: `ALT-SYNC-20261017-017` (`COMPLETE — source-backed canon/index integration verified; literal-source GAPs retained`)
-- Next checkpoint sequence: `020`
-- Pending ASCENDANT checkpoints: `0` (`ALT-CP-20261015-016`, `ALT-CP-20261016-017`, `ALT-CP-20261017-018`, and `ALT-CP-20261017-019` reconciled as MERGED below)
-- Pending coverage-repair items: `4`
-- Pending coverage repairs: `ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVERAGE-REPAIR-20261007-002`, `ALT-COVERAGE-REPAIR-20261011-005`, `ALT-COVERAGE-REPAIR-20261017-009`
-- Resolved since prior ledger metadata: `ALT-COVERAGE-REPAIR-20261015-007` via `TX-ASC-20261015-001` / `GAP-ASC-20261015-001`; `ALT-COVERAGE-REPAIR-20261016-008` via `TX-ASC-20261016-001` / `GAP-ASC-20261016-001`.
+- Last checkpoint ID: `ALT-CP-20261018-021`
+- Last successful safe-canon sync ID: `ALT-SYNC-20261017-018`
+- Latest sync attempt: `ALT-SYNC-20261017-018` (`COMPLETE — CP020 semantic merge verified; literal transcript gaps preserved at that time`)
+- Next checkpoint sequence: `022`
+- Pending ASCENDANT checkpoints: `1` (`ALT-CP-20261018-021`)
+- Pending coverage-repair items: `3`
+- Pending coverage repairs: `ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVERAGE-REPAIR-20261007-002`, `ALT-COVERAGE-REPAIR-20261011-005`
+- Resolved since prior ledger metadata: `ALT-COVERAGE-REPAIR-20261015-007` via `TX-ASC-20261015-001` / `GAP-ASC-20261015-001`; `ALT-COVERAGE-REPAIR-20261016-008` via `TX-ASC-20261016-001` / `GAP-ASC-20261016-001`; `ALT-COVERAGE-REPAIR-20261017-009` via `TX-ASC-20261018-002`.
 
 ## Prior durable boundary
 - `ALT-CP-20261012-015` — MERGED under `ALT-SYNC-20261012-013`.
@@ -281,7 +281,6 @@
 - `05_Open_Threads_and_Unfinished_Business.md` / `06_Resolved_Threads.md` — Court-origin question resolved; second-date-status question resolved; training/partner meeting/Veil administration remain appropriately open.
 - `character_sheets/current/Umbra_Character_Sheet.md` after higher-authority updates.
 
-
 ---
 
 ## ALT-SYNC-20261017-016 — synchronization attempt
@@ -335,7 +334,6 @@ The attempted ledger metadata/status transition was rejected by the GitHub write
 ### Mechanical / provenance guard
 No Race/Class/Profession level, native attribute, resource, Free Point, Transcendence count or cognition-thread count changed. No missing literal dialogue was reconstructed, no ROOT transcript was copied into ASCENDANT, and no immutable `TX-*` source payload was edited.
 
-
 ---
 
 ## ALT-CP-20261017-020 — Mindscape facility exercise and current scene
@@ -345,7 +343,81 @@ No Race/Class/Profession level, native attribute, resource, Free Point, Transcen
 **Facts:** Phill is defending a 150:1 mindscape infiltration training scenario. Umbra and Novi must deliver an intact document to the treeline with Novi alive. Umbra defeated five bladed shadow hunters but was wounded. Phill released Novi with a concealed pouch-shadow, which later attacked Umbra and destroyed two recovered documents. A fox had escaped with the first rolled document. Phill appeared through a fox-vortex, stated one document remains and he is still defending, challenged Umbra's security failure, gave a healing potion, then left. Umbra drank it after checking, and she and Novi checked for more trackers and began a different approach to the facility. **The exercise remains unresolved.** Novi is a mindscape training perspective, not an independently established permanent person. No persistent mechanical/stat changes are implied.
 **Targets:** Current state, timeline, open threads, Umbra portrayal mirror as relevant. Preserve existing transcript gaps.
 
-
 ## ALT-SYNC-20261017-018 — CP020 verified merge
 **Status:** COMPLETE for safely grounded semantic facts; literal transcript gaps remain unresolved.
 **Checkpoint:** ALT-CP-20261017-020 is MERGED by this sync. Verified targets: `00_CURRENT_STATE.md`, `04_Timeline.md`, `05_Open_Threads_and_Unfinished_Business.md`, and `character_sheets/current/Umbra_Character_Sheet.md`. Existing higher-authority character, relationship and stat facts are unchanged. The active exercise is ongoing, not a victory or defeat. `ALT-COVERAGE-REPAIR-20261017-009` remains PENDING; transcript gaps are not treated as recovered verbatim text.
+
+---
+
+## ALT-COVERAGE-REPAIR-20261017-009 — 2026-10-17 second-date / mindscape-training literal source
+**Status:** `RESOLVED`  
+**Resolved by:** exact-normalized package `TX-ASC-20261018-002`, sourced from `Refresh_complete_2026-10-18T01-23-15-346Z.md`.  
+**Coverage note:** the package supplies exact-normalized source for the previously unavailable second-date overnight/morning, cognition-partition/Novi experiment, observer training, and facility-infiltration sequence through the current unresolved endpoint. Historical Part-6 GAP receipts remain valid audit evidence of the earlier runtime condition; they no longer mean this span is presently unavailable for re-grounding.  
+**Semantic note:** source repair is not equivalent to full authority merge. New transcript-derived facts are checkpointed below as PENDING until their controlling authority files are safely rewritten and verified.
+
+---
+
+## ALT-CP-20261018-021 — Exact-source integration for Umbra overnight, cognition partitioning, Novi training, and infiltration
+**Date/session label:** 2026-10-18 maintenance over the 2026-10-17 ASCENDANT session  
+**Status:** `PENDING`  
+**Previous checkpoint:** `ALT-CP-20261017-020` (MERGED via `ALT-SYNC-20261017-018`)  
+**Source:** exact-normalized `TX-ASC-20261018-002` (`Refresh_complete_2026-10-18T01-23-15-346Z.md`); 549 retained visible messages after conservative removal of 263 immediately repeated byte-identical capture rows.  
+**Ending story point:** unchanged from CP020 — Umbra and Novi are circling back toward the facility by a different route with one intact document still in play. No winner has been established.
+
+### Overnight / domestic relationship continuity
+- Phill asked to remain overnight after the mutual love declarations. Umbra explicitly wanted him to stay, fall asleep beside her and wake with her, with no expectations beyond that except welcome cuddling. Phill agreed.
+- They changed into sleepwear, cuddled/spooned, slept, woke together, lingered and had breakfast. The overnight is affectionate and nonsexual.
+- Phill wore blue pajamas patterned with little Vex figures.
+- Phill disclosed long-standing pre-System cooking/baking experience: he and Mira alternated cooking for several years; he prefers baking, likes its science/adaptation element, especially enjoys cakes/pastries, and is notably good at cinnamon rolls. Simple glaze is his ordinary-snack preference; cream-cheese icing is his guest-serving tendency.
+- Breakfast included a toast to their newly found love.
+- Phill explicitly asked Umbra not to soften professional training because he is her boyfriend or high-status. Umbra retained fundamentals, mistakes, ordinary pacing/restraint and team-function learning; private sessions can inspect/improve rather than skip foundations.
+
+### Umbra romantic history / Saelis
+- Umbra's most recent prior romantic love was a little over forty thousand years ago, depending on where the end of the relationship is counted.
+- **Saelis** was a dark-elf scholar studying histories of vanished civilizations. They met long after the Court existed and after Umbra was already the Mistress/god-level figure.
+- Saelis disliked Umbra silently appearing and established the recurring “use the front door” complaint/joke.
+- Their relationship lasted a little over six hundred years.
+- They separated kindly rather than through betrayal: Saelis wanted sustained travel among civilizations; Umbra would not abandon her responsibilities; distance did not work for them.
+- Saelis died centuries later. Umbra learned through a letter delivered after Saelis's death.
+- Umbra had other meaningful relationships before Saelis, some brief and some lasting centuries. Do not portray her as emotionally frozen or simply waiting for Phill.
+- Her occasional loneliness is ordinary peer loneliness rather than constant misery: what she sometimes missed was someone at home who could hear about her day, complain about a book ending, or argue over a favorite chair without worship/audience/favor-seeking dynamics.
+
+### Phill cognition / memory-isolation mechanics — source-backed pending authority merge
+- Phill can intentionally isolate a portion of his own processing/memories so access becomes deliberate rather than continuously foregrounded; he compared it to an archived document rather than one lying on the desk. Reconciliation is immediate for him because he is practiced.
+- He can restrict his own perceived usable limits so apparent “full strength” is significantly below actual capacity, but this does not fake a genuinely weaker body: endurance/durability remain and exertion does not automatically tire him as if his statistics were lower.
+- Isolated abilities/instincts do not spontaneously leak back in. Restoration can be conscious or attached to deliberately defined contingencies/triggers.
+- A stated purpose is preventing powers/stats from becoming crutches so fundamentals can be learned genuinely.
+- With a willing/non-resistant subject Phill can apply an experience/memory-isolation structure through roughly ten seconds of active focus. Phill defines the partition and can define a restoration trigger; a subject can then restore by genuinely intending restoration when that trigger is configured, without gaining construction/scope authority over the partition itself.
+- Phill can split one of his own parallel cognitive processes into a deliberately novice perspective while the rest of him retains expertise, then interrogate/train the novice to test explanations. It remains a beginner-version of Phill, not a universal novice.
+- He cannot intrinsically give another person an independent parallel beginner cognition from nothing. For a willing other he can facilitate the split while acting as a bridge through sustained physical contact; head contact is easier and hand-holding can work.
+- Phill can project himself into the mindscape used for this work.
+- The underlying cognition/mindscape capability is explicitly described in-session as **Transcendent**, but no formal System skill name is established by this transcript. Do not invent one.
+
+### Novi / novice-Umbra architecture and knowledge wall
+- Umbra consented under explicit conditions: actual knowledge/abilities untouched; novice as a separate perspective; Umbra can tell Phill to end it; no permanent mental changes without discussion; initial testing conversational; no forced behavior/physical training in the first experiment.
+- The novice was formed by isolating integrated assassin experience/competence while retaining memories in a non-integrated form. The novice lacks expert instincts/competence despite being able to remember events.
+- The novice remains Umbra. New information learned by that perspective belongs to the same underlying person, though access/integration between perspectives can require time/skill. Multiple parallel perspectives are difficult.
+- Original Umbra remained herself while the novice existed. Foreground knowledge could be partitioned: Phill told the novice alone that Jake has an egg moon, and original Umbra did not automatically receive that foreground knowledge.
+- With Umbra's consent Phill supplied the novice with memories of the last two Phill/Umbra dates, omitting the final moment of their second fight because he judged it psychologically unsafe for a novice perspective without Umbra's accumulated experience; the outcome was included.
+- The novice perspective was labeled **Novi** solely for conversational distinction. Novi is not established as a permanent independent person outside the mindscape architecture.
+- Phill could switch which perspective was foregrounded while the other was paused. He later enabled direct Umbra↔Novi telepathy for the training exercise.
+
+### Counter-surveillance / facility training details
+- The mindscape training in this sequence ran at about **150:1** relative time for the scenario; do not turn this demonstrated rate into an unstated universal maximum/minimum.
+- In the observer exercise the novice moved through classroom/courtyard/forest spaces while an observer attempted recognition; a red sky signaled successful sight-and-recognition.
+- Facility objective: obtain one intact document from one of three marked rooms, reach the treeline/outside, and keep Novi alive. Detection itself is not automatic loss.
+- Phill's patrol foxes were constructs of mana/intent/Authority rather than a newly named skill, each assigned a cognitive thread/patrol route. Demonstrated defenses included door-crack alarms, a cupcake containment trap, and Desolation-mana droplets as tripwires.
+- Phill captured Novi through a fox and used the hostage/tea interval as a counter-espionage/double-agent lesson. He promised safety/no torture while the relevant document condition remained; he did not actually turn Novi against Umbra.
+- The five bladed shadow hunters were roughly 1.5 m insectoid melee constructs using Phill's techniques without System skills and approximately similar stats. Shared-view switching introduced small hesitation and the blade-arm/body plan created exploitable weaknesses. Umbra defeated them while wounded.
+- The hidden pouch-shadow, first-document fox, shredded pair of recovered documents, healing potion and current one-document-left endpoint remain as recorded in CP020.
+
+### Authority/mirror targets still to merge
+- `02_Phill_Stat_Sheet.md` — cognition/memory isolation, voluntary-limit and willing-subject/mindscape mechanics; no stat recalculation or invented skill name.
+- `01_Character_Bible.md` — Saelis/prior relationships/ordinary peer-loneliness and relevant Umbra history.
+- `03_Relationship_Map.md` — overnight milestone, scoped nonsexual consent/domestic compatibility/training-boundary refinement.
+- `04_Timeline.md` — overnight/morning → cognition experiment → Novi observer training → facility infiltration chronology.
+- `05_Open_Threads_and_Unfinished_Business.md` — exercise remains OPEN; source-gap repair 009 is no longer open.
+- `skill_sheets/Phill_Cognitive_Architecture.md` and `character_sheets/current/Umbra_Character_Sheet.md` only after higher-authority targets are safely merged and reread.
+
+### Mechanical guard
+No Race/Class/Profession level, native attribute, resource, Free Point, Transcendence count or stable cognition-thread count is changed by CP021. The transcript adds bounded operating mechanics to Phill's established cognition architecture; it does not create a new named System skill or make Novi a permanent independent entity.
