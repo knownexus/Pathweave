@@ -4,6 +4,16 @@
 
 **Currentized through:** ALT-CP-20261018-021 (MERGED under ALT-SYNC-20261018-019; exact source `TX-ASC-20261018-002`).
 
+## Visual identity
+- **Height:** 190 cm.
+- **Eyes:** deep blue-green.
+- Approved normal-human visual lock: `../../reference/Phill_Visual_Identity_Lock.md`.
+- Core appearance from Phill's approved 2026-10-18 reference: tall lean functional hunter build; fair/light complexion; short tousled light-brown/dark-blond hair; short rough-trimmed light-brown beard and moustache with a slightly warmer ginger-brown cast; moderately long oval-to-angular face, relatively narrow jaw, expressive brows, and a characteristic slightly crooked half-smile.
+- Phill should normally read as capable and comparatively understated relative to his actual power; do not redesign him into a bulky barbarian, square-jawed superhero, ornate paladin or permanently glowing supernatural figure by default.
+- **Wardrobe is not identity-locked.** The approved dark cloth / weathered brown leather hunter outfit is one representative combat look only. Phill owns and uses multiple outfits and equipment sets; clothing must remain scene-dependent.
+- Bow/quiver are the strongest baseline hunter visual identifiers when equipment is appropriate; paired short swords are also established, but no image should force all weapons or a particular loadout into every scene.
+- This lock covers Phill's normal human appearance only. Vex/fox morphology, disguises, transformations, magical manifestations and injury states remain separately governed by their own canon.
+
 ## Current roles / status
 - Founder Director of Vex Inc. Morenaga holds operational Finance; Arnold heads R&D. Finance & Audit Director remains vacant unless newer authority says otherwise.
 - Vex-chat icon: **🦊**.
