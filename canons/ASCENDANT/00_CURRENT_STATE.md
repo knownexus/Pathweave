@@ -7,10 +7,10 @@
 ## Save Metadata
 - Branch ID: **ASCENDANT** (legacy ID: `ALT`).
 - Last checkpoint ID: **ALT-CP-20261018-023**.
-- Checkpoint status: **PARTIAL** via `ALT-SYNC-20261018-021`: the exact Part-9 undercover-recruit plan is promoted to its authoritative Court-Academy companion; compacted pre-Part-9 scene deltas remain PENDING under CP023.
+- Checkpoint status: **PARTIAL** via `ALT-SYNC-20261018-021`: the exact Part-9 undercover-recruit plan is promoted to its authoritative Court-Academy companion; compacted pre-Part-9 scene deltas and newly surfaced exact Part-7/8 authority deltas remain PENDING.
 - Last fully merged safe-canon sync ID: **ALT-SYNC-20261018-020**.
-- Latest sync attempt: **ALT-SYNC-20261018-021** (`PARTIAL — exact Academy plan promoted and sealed-spool semantic indexing completed; compacted pre-Part-9 deltas remain pending`).
-- Pending coverage-repair items: **5**: `ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVERAGE-REPAIR-20261007-002`, `ALT-COVERAGE-REPAIR-20261011-005`, `ALT-COVERAGE-REPAIR-20261018-010`, `ALT-COVERAGE-REPAIR-20261018-011`.
+- Latest sync attempt: **ALT-SYNC-20261018-021** (`PARTIAL — Academy plan promoted; sealed-spool packages 010–014 semantically indexed; unresolved source/authority deltas preserved pending`).
+- Pending coverage-repair items: **6**: `ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVERAGE-REPAIR-20261007-002`, `ALT-COVERAGE-REPAIR-20261011-005`, `ALT-COVERAGE-REPAIR-20261018-010`, `ALT-COVERAGE-REPAIR-20261018-011`, `ALT-COVERAGE-REPAIR-20261018-012`.
 - Transcript routing: active ASCENDANT spool is `canons/ASCENDANT/12_LIVE_RAW_TRANSCRIPT_PART9.md` / `TX-ASC-LIVE-001`.
 
 ## Exact Current Scene
@@ -69,6 +69,11 @@
 - This is a **proposal/idea**, not yet implemented Court policy.
 - This delta remains PENDING under CP023 pending stronger literal source coverage.
 
+## Exact Part-7/8 Historical Deltas Surfaced During Sync — PENDING AUTHORITY PROMOTION
+- `TX-ASC-20261018-003` exactly confirms that Aeon met Novi at the Nevermore family gathering, learned directly that Umbra is Phill's girlfriend and that Novi is Phill/Umbra's daughter, and discussed Novi's genuine choice/independence with her and her parents. These knowledge/relationship/timeline facts are exact-source but remain PENDING higher-authority promotion under sync021.
+- `TX-ASC-20261018-004` exactly preserves the subsequent domestic/baking conversation: Phill's established French omelette and cinnamon-roll habits; Mira's strong ordinary cooking but chaotic baking anecdotes; Mira's kitchen-assistant/cleanup role while Phill bakes; and Phill's historical sourdough line including Jerry, Michel and Geoffrey Osmund Omberton III, with GOO 3 representing roughly eight years of iterative work and a retained written recipe/process. These background facts remain PENDING higher-authority promotion under sync021.
+- Callback `033_ASCENDANT_Sealed_Live_Spools_Parts7_to8.md` is retrieval-only and does not itself outrank the PENDING ledger or long-term authority.
+
 ## Existing Durable Relationship / Knowledge Safeguards Still Controlling
 - Phill and Umbra are established romantic partners/boyfriend-girlfriend; mutual love is established. Relationship status does not grant professional knowledge, authority or blanket consent.
 - The private protected-inner-circle/Court-contract protocol remains private at the level already recorded in long-term canon. Do not leak its catastrophic-contingency details to Caleb, Jake or others absent in-story disclosure.
@@ -78,9 +83,10 @@
 ## Source / Transcript Safeguards
 - `/transcript` on 2026-10-18 rotated the active spool from Part 8 to **Part 9** at commit `f5a31f3013119f4e97b68a84e7787abcfbe63012`.
 - Part 9 contains an explicit GAP receipt for the compacted continuation between Part 8 and the first exactly recoverable message. The missing literal text must **not** be reconstructed from summaries or canon prose.
-- Structured gap `GAP-ASC-20261018-001` / repair `ALT-COVERAGE-REPAIR-20261018-011` now tracks that missing literal span.
+- Structured gap `GAP-ASC-20261018-001` / repair `ALT-COVERAGE-REPAIR-20261018-011` tracks that Part-8→Part-9 missing literal span.
+- Sealed Part 7 / `TX-ASC-20261018-003` contains an older explicit GAP after the Part-6 `/transcript` boundary and before first exact message `Yes sweetheart *i smile*`; structured gap `GAP-ASC-20261018-002` / repair `ALT-COVERAGE-REPAIR-20261018-012` now tracks it.
 - Part 9 exactly preserves the recoverable undercover-recruit / memory-restriction / accommodation / cuddle discussion beginning with Phill inviting Caleb into the false-identity recruit plan.
-- `TX-ASC-20261015-002`, `TX-ASC-20261016-002`, and `TX-ASC-20261017-001` have completed semantic indexing via callback chunk `032_ASCENDANT_Sealed_Live_Spools_Parts4_to6.md`; sealing/indexing them does not create duplicate story occurrences or newly resolve their embedded historical GAP receipts.
+- `TX-ASC-20261015-002`, `TX-ASC-20261016-002`, `TX-ASC-20261017-001`, `TX-ASC-20261018-003`, and `TX-ASC-20261018-004` have completed semantic indexing via callback chunks 032–033. Sealing/indexing them does not create duplicate story occurrences or silently resolve embedded historical GAP receipts.
 
 ## Exact Resume Point
 After maintenance, resume in the same outside/clear-area conversation with Phill, Umbra, Novi, Jake and Caleb. The last in-story point is the group agreeing that restricted Phill still knows he likes cuddles; no further story action occurred after that before `/transcript` and `[[sync]]`.
