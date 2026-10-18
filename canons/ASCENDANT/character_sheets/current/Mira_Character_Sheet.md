@@ -7,10 +7,11 @@
 ## Visual identity
 - **Height:** 160 cm.
 - Phill approved a stable image-generation visual lock for Mira on 2026-10-18 from a supplied reference image and the successful generated design derived from it.
-- Full visual identity lock: `../../reference/Character_Visual_Identity_Bible.md` → **Mira / Mirael Fen — IMAGE LOCKED**.
+- Full detailed visual identity lock: `../../reference/Mira_Visual_Identity_Lock.md`.
+- Ensemble/cross-character continuity router: `../../reference/Character_Visual_Identity_Bible.md`.
 - Existing Character Bible facts remain controlling: adult wood elf with youthful adult appearance; petite/wiry/lightly athletic build; short messy light-brown hair; brown eyes; freckles; practical earthy hunter/ranger aesthetic; no tail in normal elf form.
 - The visual-reference file supplies the otherwise-unspecified facial geometry, ear geometry, hair silhouette, body-proportion guidance and image-generation anti-drift prompt. It does not override a higher-authority contradiction.
-- Blue inherits Mira's locked face/body/complexion/freckles/ears exactly, with only Blue's already-established blue hair and blue eyes substituted.
+- Blue inherits Mira's locked face/body/height/complexion/freckles/ears exactly, with only Blue's already-established blue hair and blue eyes substituted.
 
 ## Current role
 - Marketing & Communications Executive, Vex Inc.
