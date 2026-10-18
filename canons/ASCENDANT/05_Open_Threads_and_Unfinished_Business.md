@@ -44,7 +44,7 @@ Statuses used: **OPEN** (actively unresolved, likely to matter), **STALLED** (no
 
 2. **Villy's "lost hat" / Eversmile mystery.** Status: **OPEN (minor, comedic).** Started ch.42-ish (seg137), last touched ch.44c (seg144, explicitly confirmed still unconfirmed in the chapter's own closing line: "Villy's hat still hadn't confessed to ever having been lost"). Strong circumstantial evidence (a genuine warranty "collateral" clause naming Jake, suspicious denials, a Vex-coin payoff) that Villy really did lose a hat and owes the Primordial Eversmile a favor — never explicitly confirmed or denied on-page.
 
-3. **Blue's armor chest piece for Mira (Leonard-blazon).** Status: **STALLED.** Started ch.2 (seg004). Phill designed it, Mira approved and asked him to make it; never shown crafted anywhere in the subsequent 140 segments.
+3. **Blue's armor chest piece for Mira (Leonard-blazon).** Status: **STALLED.** Started/last touched ch.2 (seg004). Phill designed it, Mira approved and asked him to make it; never shown crafted anywhere in the subsequent 140 segments.
 
 4. **Bruce the bat's equipment (flight harness, chest guard, helmet) / "Mecha Bruce"/"Project Battle Bat."** Status: **STALLED.** Started ch.2 (seg004), escalated into a semi-serious mana-tech concept ch. area seg021-024, "nothing built yet." No further mention afterward.
 
@@ -160,7 +160,7 @@ Statuses used: **OPEN** (actively unresolved, likely to matter), **STALLED** (no
 
 16. **Phill's Nevermore Consultant Access.** Status: **OPEN.** Chapters 55b–56b, nc_017–018. Granted while Minaga is on holiday: restricted, Morenaga-supervised access, used both legitimately (the fountain repair, an early corrosion warning) and comedically (MAZE/EZAM forms). Not revoked; Morenaga confirms at Ch. 70 that he is still supervising. Presumably lasts until Minaga returns, which has not happened on-page.
 
-17. **Symmetric delay combined with genuine Time magic.** Status: **OPEN (long-term R&D, not built).** Chapter 61b, nc_024. Phill proposes pairing the half-second sensory delay with an equal temporal-rate compensation, so the composite reads as normal and either part can be dropped for advantage. Aeon calls the first version "insufficiently bounded," lists required safety properties (stable boundaries, object-complete temporal participation, predictable disengagement, no partial-body desync, no persistent offset, default-off failsafe), then accepts the concept is sound. Nothing built.
+17. **Symmetric delay combined with genuine Time magic.** Status: **OPEN (long-term R\&D, not built).** Chapter 61b, nc_024. Phill proposes pairing the half-second sensory delay with an equal temporal-rate compensation, so the composite reads as normal and either part can be dropped for advantage. Aeon calls the first version "insufficiently bounded," lists required safety properties (stable boundaries, object-complete temporal participation, predictable disengagement, no partial-body desync, no persistent offset, default-off failsafe), then accepts the concept is sound. Nothing built.
 
 ---
 
@@ -574,12 +574,3 @@ This overlay records current post-CP012 status for threads materially changed si
 
 ### ALT-CP-20261017-020 — Active training exercise
 - **Mindscape facility infiltration — ACTIVE / UNRESOLVED.** Phill is defender; Umbra and novice perspective Novi must recover an intact document and reach the treeline with Novi alive. Two recovered documents were destroyed by a concealed pouch-shadow; Phill said one remains. Umbra has taken a healing potion and she and Novi are circling for a new approach. Do not assume document location, mission outcome, or persistent physical consequences. Literal transcript gaps remain.
-
----
-
-## ASCENDANT Open-Thread Currentization — ALT-CP-20261018-021
-- **Mindscape facility infiltration — ACTIVE / UNRESOLVED.** Exact source `TX-ASC-20261018-002` confirms the exercise remains active with Phill as defender; Umbra and Novi are circling back by a different route after their mutual tracker sweep. One intact document remains in play. No winner is established, and the document's precise current location must not be invented.
-- **Assassination training — ACTIVE / fundamentals preserved.** Phill explicitly asked Umbra not to soften the course because he is her boyfriend or high-status. Umbra retains fundamentals, ordinary mistakes, pacing/restraint and team-function learning; private work may inspect/improve rather than skip foundations.
-- **Umbra partner meeting — OPEN.** The planned official meeting with Phill's other partners remains outstanding.
-- **Coverage repair `ALT-COVERAGE-REPAIR-20261017-009` — RESOLVED as a source-availability issue.** Exact-normalized transcript package `TX-ASC-20261018-002` supplies the formerly unavailable span. Historical GAP receipts remain audit evidence; this source repair does not by itself imply every semantic delta has been merged elsewhere.
-- **Novi — bounded exercise state, not a new permanent person/thread.** Novi is the novice cognitive perspective of Umbra created for the consensual mindscape/training experiment. Do not open a separate permanent-character thread absent later source establishing one.
