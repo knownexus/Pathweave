@@ -9,6 +9,7 @@ integrity. Structural/canon-routing regressions are errors.
 from __future__ import annotations
 
 import hashlib
+import importlib.util
 import re
 import sys
 from pathlib import Path
@@ -423,6 +424,60 @@ elif clean_path.is_file():
 # A legacy split-package attempt may remain as historical intermediate evidence.
 # It is not treated as an incomplete live source once the exact one-file source
 # above is present, indexed, and integrity-verified.
+
+# Startup budget -------------------------------------------------------------
+# The core set startup_check.py emits must stay small enough for a fast,
+# reliable [[start]]. Over budget means it is time to rotate the ledger/state.
+STARTUP_BUDGET_BYTES = 150_000
+checker_spec = importlib.util.spec_from_file_location("startup_check", ROOT / "control/tools/startup_check.py")
+startup_check = importlib.util.module_from_spec(checker_spec)
+checker_spec.loader.exec_module(startup_check)
+for canon, data in branches.items():
+    canon_path = data.get("path")
+    if not isinstance(canon_path, str):
+        continue
+    core = startup_check.required_paths(canon, canon_path)
+    size = sum((ROOT / path).stat().st_size for path in core if (ROOT / path).is_file())
+    print(f"{canon} startup core set: {size:,} bytes (budget {STARTUP_BUDGET_BYTES:,})")
+    if size > STARTUP_BUDGET_BYTES:
+        error(
+            f"{canon} startup core set is {size:,} bytes, over the {STARTUP_BUDGET_BYTES:,}-byte budget; "
+            "rotate merged ledger entries / old current-state sections per 00b §12"
+        )
+
+# Active spool routing -------------------------------------------------------
+for canon, data in branches.items():
+    canon_path = data.get("path")
+    if not isinstance(canon_path, str):
+        continue
+    block_match = re.search(rf"^  {re.escape(canon)}:\s*\n(.*?)(?=^  \S|^\S|\Z)", registry_text, flags=re.MULTILINE | re.DOTALL)
+    active_match = re.search(r"^      active:\s*(\S+)\s*$", block_match.group(1), flags=re.MULTILINE) if block_match else None
+    packages_path = ROOT / canon_path / "transcripts/packages.yaml"
+    if not active_match or not packages_path.is_file():
+        continue
+    spool_match = re.search(r"^active_spool:\s*\n\s+id:\s*\S+\s*\n\s+path:\s*(\S+)\s*$", packages_path.read_text(encoding="utf-8"), flags=re.MULTILINE)
+    if not spool_match or spool_match.group(1) != active_match.group(1):
+        error(
+            f"{canon_path}/transcripts/packages.yaml active_spool does not match registry active spool "
+            f"{active_match.group(1)}"
+        )
+
+# Fixed-artifact checksums ---------------------------------------------------
+for line in read("SHA256SUMS.txt").splitlines():
+    if not line.strip():
+        continue
+    parts = line.split()
+    if len(parts) != 3:
+        error(f"malformed SHA256SUMS.txt line: {line!r}")
+        continue
+    expected_sha, expected_size, rel = parts
+    target = ROOT / rel
+    if not target.is_file():
+        error(f"SHA256SUMS.txt lists missing file: {rel}")
+        continue
+    payload = target.read_bytes()
+    if len(payload) != int(expected_size) or hashlib.sha256(payload).hexdigest() != expected_sha:
+        error(f"SHA256SUMS.txt checksum mismatch: {rel}")
 
 print(f"Pathweave validation complete: {len(ERRORS)} error(s), {len(WARNINGS)} warning(s).")
 if ERRORS:
