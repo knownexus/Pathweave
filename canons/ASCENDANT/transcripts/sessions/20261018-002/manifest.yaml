@@ -4,11 +4,14 @@ canon: ASCENDANT
 date: '2026-10-18'
 title: Refresh_complete_2026-10-18T01-23-15-346Z
 classification: exact_normalized
-status: import_candidate
+status: immutable
 canon_effect: evidence_only
-notes: User-supplied ChatGPT export. Removed 263 immediately repeated, byte-identical
-  role+body capture rows only. Non-consecutive repeated text was preserved. Original
-  order retained. Sharded below 100 KiB at message boundaries.
+notes: |
+  User-supplied ChatGPT export. Removed 263 immediately repeated, byte-identical role+body capture rows only.
+  Non-consecutive repeated text was preserved. Original order retained. Sharded below 100 KiB at message boundaries.
+  Supplies exact-normalized source for the previously unavailable 2026-10-17 second-date overnight/morning,
+  cognition-partition/Novi experiment, observer training, and facility-infiltration span through the unresolved endpoint.
+  Resolves ALT-COVERAGE-REPAIR-20261017-009 as a source-availability issue; semantic promotion remains governed by canon authority files and the live ledger.
 source:
   original_name: Refresh_complete_2026-10-18T01-23-15-346Z.md
   source_bytes: 614266
