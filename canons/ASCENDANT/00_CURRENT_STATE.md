@@ -5,9 +5,9 @@
 ## Save Metadata
 - Branch ID: **ASCENDANT** (legacy pre-rename ID: `ALT`).
 - Last checkpoint ID: `ALT-CP-20261018-021`.
-- Last fully merged safe-canon sync ID: **ALT-SYNC-20261017-018**.
-- Latest sync attempt: **ALT-SYNC-20261017-018** (`COMPLETE — CP020 semantic merge verified; literal transcript gaps preserved at that time`).
-- Pending ASCENDANT checkpoints: **1** (`ALT-CP-20261018-021`).
+- Last fully merged safe-canon sync ID: **ALT-SYNC-20261018-019**.
+- Latest sync attempt: **ALT-SYNC-20261018-019** (`COMPLETE — CP021 exact-source semantic merge verified from TX-ASC-20261018-002`).
+- Pending ASCENDANT checkpoints: **0**.
 - Pending coverage-repair items: **3** (`ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVERAGE-REPAIR-20261007-002`, `ALT-COVERAGE-REPAIR-20261011-005`).
 - `ALT-COVERAGE-REPAIR-20261017-009` is now source-resolved by exact-normalized package `TX-ASC-20261018-002`; historical GAP receipts remain audit evidence of what was unavailable earlier.
 
@@ -259,7 +259,7 @@ Phill remains the defender in the 150:1 mindscape facility infiltration exercise
 - The five bladed shadow hunters were roughly 1.5 m insectoid melee constructs using Phill's techniques without System skills and approximately similar stats. They shared one viewpoint with small view-switch hesitation and had blade-arm/body-plan weaknesses Umbra exploited. Umbra defeated them while wounded.
 - The exact document/hidden-shadow sequence and current unresolved endpoint remain as recorded in CP020.
 
-### Authority targets queued by this checkpoint
+### Authority targets merged and verified under ALT-SYNC-20261018-019
 - `02_Phill_Stat_Sheet.md` — cognition/memory isolation, voluntary-limit and willing-subject/mindscape mechanics; preserve all explicit numeric stats and do not invent a skill name.
 - `01_Character_Bible.md` — Umbra's Saelis history, prior relationships, ordinary peer-loneliness texture, and recovered private preferences/history.
 - `03_Relationship_Map.md` — Phill/Umbra overnight milestone, nonsexual scoped consent, shared domestic/baking compatibility and training-boundary refinement.

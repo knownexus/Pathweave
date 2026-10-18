@@ -574,3 +574,12 @@ This overlay records current post-CP012 status for threads materially changed si
 
 ### ALT-CP-20261017-020 — Active training exercise
 - **Mindscape facility infiltration — ACTIVE / UNRESOLVED.** Phill is defender; Umbra and novice perspective Novi must recover an intact document and reach the treeline with Novi alive. Two recovered documents were destroyed by a concealed pouch-shadow; Phill said one remains. Umbra has taken a healing potion and she and Novi are circling for a new approach. Do not assume document location, mission outcome, or persistent physical consequences. Literal transcript gaps remain.
+
+## ASCENDANT Open-Thread Currentization — ALT-SYNC-20261018-019
+
+**Source:** `TX-ASC-20261018-002` / `ALT-CP-20261018-021`.
+
+- **Umbra/Novi facility infiltration — OPEN / ACTIVE.** One intact document remains in play; Umbra and Novi have completed a mutual tracker sweep and are circling toward a different approach. Phill remains the active defender. No victory/defeat has been declared. Do not invent the remaining document's precise location.
+- **Assassination training — OPEN / ADVANCED IN PLANNING.** Phill still wants genuine fundamentals and explicitly wants boyfriend status to produce no softening. Umbra may calibrate stricter legitimate standards to his actual capability, but will not falsify grades, manufacture arbitrary brutality, or discard training safety for appearances.
+- **Official partner meeting including Umbra — OPEN.** The previously established meeting remains outstanding; nothing in the overnight/mindscape sequence resolves it.
+- **`ALT-COVERAGE-REPAIR-20261017-009` — SOURCE-GAP ISSUE RESOLVED, not an open story thread.** Exact-normalized package `TX-ASC-20261018-002` supplies the previously unavailable source span. Historical GAP receipts remain provenance; they do not keep the source gap open.

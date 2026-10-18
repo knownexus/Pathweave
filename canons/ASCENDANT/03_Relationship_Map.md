@@ -681,3 +681,22 @@ tial sync merges only the durable facts safely recorded in ALT-CP-20261004-003. 
 - Umbra does not offer certainty she cannot support. She recognizes that Phill has tried to place boundaries between pain and harming others, invites him to tell her directly when afraid of himself, offers to stay and help him find space/support, and states she will act if he becomes an immediate danger to innocents. This is loving support, not a guarantee of inaction or a transfer of responsibility for Phill's choices.
 - Their affectionate/possessive language remains explicitly consensual and distinct from ownership or authority. Umbra remains capable of disagreement and of defending uninvolved Court members.
 - The gifted three-dagger set is a separate gift from the older wager knives; see Phill's creator record and Umbra's character mirror. The older wager knives' current location remains unresolved.
+
+## ASCENDANT Relationship Currentization — ALT-SYNC-20261018-019
+
+**Source:** `TX-ASC-20261018-002` / `ALT-CP-20261018-021`.
+
+### Phill & Umbra — overnight/morning milestone
+- After their mutual love declarations, Phill asked whether Umbra wanted him to spend the night. Umbra explicitly said she wanted him to stay, sleep beside her and wake with her; the expectation established there was affectionate sleep/cuddling, not automatic sexual escalation.
+- They changed for sleep, cuddled/spooned, slept together, woke together, lingered and then had breakfast. The captured overnight/morning sequence is affectionate and nonsexual.
+- Phill wore blue sleepwear patterned with little Vex figures. Their breakfast included a toast to newly found love.
+- This strengthens the established boyfriend/girlfriend/partner relationship and demonstrates comfortable domestic compatibility. It does **not** create blanket consent for future physical or sexual steps; current, scoped consent continues to control.
+
+### Assassination-training relationship boundary
+- Phill explicitly does **not** want Umbra to soften his assassination training because he is her boyfriend, and he does not want instructors handling him with kid gloves because they fear he might complain to her.
+- Umbra will not manufacture arbitrary brutality or humiliation for appearances. She will preserve fundamentals, correct real mistakes, calibrate thresholds to Phill's demonstrated capability, and demand more where he can genuinely do more.
+- Higher individualized standards may legitimately make Phill's grades look ordinary beside less capable recruits without falsifying results. Instructors should remain free to correct him normally; relationship status is not a professional shield.
+- Phill's preference for fewer allowances is a training-standard agreement, not permission for uncontrolled harm and not a waiver of ordinary safety/consent boundaries.
+
+### Umbra's prior relationship context
+- Saelis, Umbra's most recent prior romantic love, was a dark-elf scholar of vanished civilizations; their relationship lasted a little over six hundred years and ended kindly when sustained travel and Umbra's responsibilities proved incompatible. Umbra had other meaningful relationships before Saelis as well. This history is part of Umbra's own life, not a comparison ladder for Phill.
