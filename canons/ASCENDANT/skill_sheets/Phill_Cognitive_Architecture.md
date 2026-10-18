@@ -4,7 +4,7 @@
 
 **Mirror only. File `02_Phill_Stat_Sheet.md` controls exact mechanics.**
 
-**Currentized through:** `ALT-CP-20261018-021` (PENDING long-term merge; exact source `TX-ASC-20261018-002`).
+**Currentized through:** `ALT-CP-20261018-021` (MERGED under `ALT-SYNC-20261018-019`; exact source `TX-ASC-20261018-002`).
 
 ## Current demonstrated operating point
 
