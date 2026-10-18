@@ -102,7 +102,7 @@ def main():
                        'files': [{'path': p, 'sha256': hashlib.sha256(c.encode('utf-8')).hexdigest()} for p,c in data['files'].items()],
                        'scope': 'Structural check only; read and interpret the pinned files and relevant scene canon.'}
             if args.emit_content: receipt['contents'] = data['files']
-            print(json.dumps(receipt, ensure_ascii=False))
+            print(json.dumps(receipt, ensure_ascii=True))
             return 0
     except StartupError as exc:
         print(json.dumps({'status': 'FAIL', 'error': str(exc)}), file=sys.stderr)
