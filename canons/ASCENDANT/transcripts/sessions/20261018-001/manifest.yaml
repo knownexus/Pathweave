@@ -6,7 +6,7 @@ title: Refresh_complete_2026-10-18T01-14-34-242Z
 classification: exact_normalized
 status: import_candidate
 canon_effect: evidence_only
-notes: User-supplied ChatGPT export. Removed 221 immediately repeated, byte-identical
+notes: User-supplied ChatGPT export. Chronology correction from Phill: this transcript follows TX-ASC-20261018-002 despite its -001 suffix. Removed 221 immediately repeated, byte-identical
   role+body capture rows only. Non-consecutive repeated text was preserved. Original
   order retained. Sharded below 100 KiB at message boundaries.
 source:

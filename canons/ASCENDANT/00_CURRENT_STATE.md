@@ -4,19 +4,21 @@
 
 ## Save Metadata
 - Branch ID: **ASCENDANT** (legacy pre-rename ID: `ALT`).
-- Last checkpoint ID: `ALT-CP-20261018-021`.
+- Last checkpoint ID: `ALT-CP-20261018-022`.
 - Last fully merged safe-canon sync ID: **ALT-SYNC-20261018-019**.
 - Latest sync attempt: **ALT-SYNC-20261018-019** (`COMPLETE — CP021 exact-source semantic merge verified from TX-ASC-20261018-002`).
-- Pending ASCENDANT checkpoints: **0**.
-- Pending coverage-repair items: **3** (`ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVERAGE-REPAIR-20261007-002`, `ALT-COVERAGE-REPAIR-20261011-005`).
+- Pending ASCENDANT checkpoints: **1** (`ALT-CP-20261018-022`).
+- Pending coverage-repair items: **4** (`ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVERAGE-REPAIR-20261007-002`, `ALT-COVERAGE-REPAIR-20261011-005`, `ALT-COVERAGE-REPAIR-20261018-010`).
 - `ALT-COVERAGE-REPAIR-20261017-009` is now source-resolved by exact-normalized package `TX-ASC-20261018-002`; historical GAP receipts remain audit evidence of what was unavailable earlier.
 
 ## Exact Current Scene
-- **Current scene is paused; do not advance it from this maintenance turn.**
-- Phill's 150:1 time-dilated mindscape facility infiltration exercise remains active.
-- Umbra and Novi must retrieve one intact document from three marked rooms and deliver it to the treeline with Novi alive. Phill remains the active defender.
-- Umbra and Novi have left the facility's immediate approach and are circling back by a different route after checking one another for additional trackers. One intact document remains in play. **No victor has been established.**
-- Novi is an embodied novice cognitive perspective of Umbra inside the controlled mindscape exercise, not a permanent separate canon person.
+- **Current scene is paused OOC; do not advance it from this maintenance turn.**
+- Chronology correction: exact-normalized source `TX-ASC-20261018-002` comes **before** import candidate `TX-ASC-20261018-001`, despite the numeric suffixes.
+- The 150:1 mindscape facility exercise is **complete**. Umbra and Novi recovered the final intact document and reached the treeline with Novi alive; Phill explicitly declared the mission successful. Simulation injuries were cleared on exit.
+- After subsequent training and a consent-bounded independence procedure, Novi chose independence and was confirmed as an independently stable existence rather than a mindscape-dependent novice perspective. Umbra verified the selected reference point as age **17**. Novi chose Phill as **Dad** and Umbra as **Mum**; the adoption/family relationship is explicit and mutual.
+- Phill, Umbra and Novi exited the mindscape. Novi exists independently in the physical world.
+- Phill then brought Umbra and Novi to the usual Nevermore inn for the partner update meeting. Umbra was introduced to Phill's partners as his girlfriend; Novi was introduced as Phill and Umbra's daughter. Jake and Villy were subsequently introduced as family/friends.
+- The last in-story scene remains the Nevermore inn social gathering after Villy's corrected introduction. The visible transcript then moved OOC into continuity/portrayal critique; that OOC discussion is not an in-world event or character knowledge.
 
 ## Phill ↔ Umbra — Current Relationship
 - Phill and Umbra are now explicit **romantic partners / boyfriend-girlfriend**. During this second date Phill asked whether Umbra wanted to consider herself his girlfriend; Umbra explicitly answered yes and said she wanted Phill as her boyfriend. Phill confirmed the offer and said he was happy to call her his girlfriend. They also use **partner** reciprocally.
@@ -111,10 +113,12 @@
 - Exact package **`TX-ASC-20261016-001`** covers CP016→CP017 (cleaned messages 0000–0934) and repairs the former compacted literal intervals.
 - `ALT-COVERAGE-REPAIR-20261016-008` is source-resolved by `TX-ASC-20261016-001` / `GAP-ASC-20261016-001`; historical GAP receipts remain audit evidence.
 - Exact-normalized package **`TX-ASC-20261018-002`** supplies the previously unavailable 2026-10-17 second-date/mindscape-training span and resolves `ALT-COVERAGE-REPAIR-20261017-009` as a source-availability problem. This does not itself merge every transcript-derived semantic delta into its long-term authority file.
+- **Chronology correction:** `TX-ASC-20261018-002` precedes `TX-ASC-20261018-001`. The latter is a later continuation and supersedes `-002` for the story endpoint. `TX-ASC-20261018-001` remains an unregistered import candidate on GitHub because its sixth shard/package promotion is incomplete; exact later facts are checkpointed under `ALT-CP-20261018-022` pending source-package repair `ALT-COVERAGE-REPAIR-20261018-010`.
 - The active transcript spool remains `12_LIVE_RAW_TRANSCRIPT_PART6.md` unless branch routing is explicitly changed.
 
 ## Exact Resume Point
-Phill remains the defender in the 150:1 mindscape facility infiltration exercise. Umbra and Novi have moved away from the immediate facility approach and are circling back by a different route after the pouch-shadow attack, healing-potion check, and mutual tracker sweep. One intact document remains. **Resume with the exercise still active; do not invent a winner or assume the document's precise current location.**
+The facility exercise is over and must **not** be resumed as active. Resume, if/when RP continues, from the Nevermore inn social gathering after Umbra and independently existing/adopted Novi have been introduced to Phill's partners, Jake and Villy. The most recent visible messages after that scene were OOC discussion about portrayal/continuity quality and did not advance the story. Re-ground CP022 and the corrected Villy-arrival retcon before writing in-character.
+
 
 ---
 
