@@ -1,161 +1,428 @@
 # Character Visual Identity Bible — ASCENDANT
 
-**Purpose:** durable, image-generation-focused visual continuity for recurring characters in ASCENDANT.
+**Purpose:** master ensemble-continuity router for recurring ASCENDANT characters. This file answers: *who is visually locked, what are the identity-critical markers, how tall are they relative to one another, who inherits appearance from whom, which characters must not collapse into each other, and where is the full detailed lock?*
 
-**Authority:** this is a visual-reference layer, not a new general canon tier. `02_Phill_Stat_Sheet.md` / `02b_Mira_Stat_Sheet.md` still govern exact mechanics; `01_Character_Bible.md` governs portrayal and established physical facts; explicit retcons/corrections and newer PENDING ledger facts override stale material. Where this file supplies a visual detail that higher-authority canon leaves unspecified, that detail is the approved ASCENDANT visual lock until Phill changes it.
+**Authority:** visual-reference layer only. Higher-authority stat/character canon, explicit retcons/corrections and newer PENDING ledger facts win on conflict. This file does **not** create a new general canon tier.
 
-**Use rule:** for image generation, preserve locked facial proportions, body silhouette, species anatomy, colouring and other identity markers even when clothing, pose, age-context, lighting or environment change. Do not silently redesign a locked character for aesthetics.
+**Architecture:**
 
-**Reference-image rule:** a visual lock may be authored from a user-approved reference image. The repository need not contain the image itself for the textual lock to remain canonical. The text below is intended to reproduce the same recognizable person without requiring access to the original image.
+- This Bible is the **index / ensemble layer**.
+- Detailed facial anatomy, full generation prompts, wardrobe guidance, rendering guidance and negative prompts belong in the linked **individual visual-lock documents** or an already-authoritative character sheet where noted.
+- Do **not** duplicate full detailed prompts here. That prevents two copies of the same face drifting apart over time.
+- If a compact summary here conflicts with its linked detailed lock, use the detailed lock unless this Bible explicitly records a newer Phill-approved visual correction.
+- A reference image may be used to author a lock, but the repository does not need to retain the image itself once a sufficiently precise textual lock exists.
 
 ---
 
-## Mira / Mirael Fen — IMAGE LOCKED
+# 1. Lock-status vocabulary
 
-**Lock status:** APPROVED / IMAGE-READY  
-**Approved by Phill:** 2026-10-18  
-**Source basis:** Phill-supplied visual reference plus the successful generated Mira design derived from it; existing ASCENDANT Mira canon remains controlling where already explicit.  
-**Height:** **160 cm**.
+## LOCKED
+Enough approved detail exists to reproduce the same recognizable character reliably without inventing missing defining features.
 
-### Identity invariants
+## DERIVED-LOCKED
+The character is image-ready because their appearance is explicitly inherited from another locked identity with defined substitutions.
 
-Mira is an adult wood-elf woman with a youthful adult appearance. She is 160 cm tall, petite, slim/wiry and lightly athletic rather than muscular or exaggeratedly curvy. Her silhouette should read as a compact, agile hunter: narrow frame, small bust, natural hips, lightly toned arms and abdomen, and practical posture rather than model-like posing.
+## PARTIAL
+Canon establishes a recognizable silhouette or several major traits, but one or more identity-critical features still need Phill's ruling before repeatable portrait generation should be treated as authoritative.
 
-Her immediately recognizable combination is:
-- short, messy light-brown hair;
-- warm brown eyes;
-- fine freckles across the nose and cheeks;
-- elegant laterally projecting pointed ears;
-- a small, softly heart-shaped/oval face;
-- petite 160 cm hunter build;
-- rugged, earthy ranger presentation.
+## UNLOCKED
+Existing canon is too visually sparse to standardize a face/body safely. Do not fill gaps merely because a plausible design would be convenient.
 
-### Face — highest priority
+## MULTIFORM / FORM-SPECIFIC
+The character has materially different canonical forms. Each form needs its own lock or an explicit primary portrait form; one form must not silently overwrite another.
 
-Preserve the same facial identity across generations.
+---
 
-- Soft heart-shaped-to-oval face with gently tapered jaw and small chin.
-- Softly defined cheekbones rather than a hard/angular facial structure.
-- Medium-large almond-shaped **warm brown eyes**, with subtly lifted outer corners; alert and observant rather than doll-like.
-- Natural light-brown eyebrows with a soft arch.
-- Small, straight nose with a gentle rounded tip.
-- Natural rose lips, medium-soft fullness with the lower lip slightly fuller than the upper.
-- Typical resting expression can carry a faint, knowing half-smile or quiet confidence; she should not default to a glamorous pout.
-- Warm pale/light complexion with believable natural texture.
-- Fine, visible freckles concentrated across the bridge of the nose and upper cheeks, with lighter scattered freckles beyond them.
+# 2. Exact-height / ensemble-scale table
 
-### Hair — highest priority
+These values are identity-level visual canon where explicitly established.
 
-- **Light brown**, warm rather than ashy.
-- Short, deliberately messy and practical.
-- Shaggy pixie / very short layered bob shape rather than a neat salon pixie.
-- Choppy layered texture, tousled crown, slight natural wave and uneven flyaway strands.
-- Longer side-swept fringe/bangs crossing part of the forehead.
-- Loose irregular strands frame the temples and ears; the nape remains short.
-- It should plausibly look self-cut when it became annoying, consistent with established canon.
+| Character | Height | Status | Notes |
+|---|---:|---|---|
+| **Phill** | **190 cm** | LOCKED | Tall lean human hunter; wardrobe variable |
+| **Jake Thayne** | **190 cm** | LOCKED | Same height as Phill; distinct face/eyes/hair |
+| **Caleb Thayne** | **189 cm** | LOCKED | Jake's younger brother; blue eyes, stubble |
+| **Aeon Clok** | **185 cm** | LOCKED | Slender human-presenting Watchmaker |
+| **Umbra** | **170 cm** | LOCKED | Dark-elf master-assassin silhouette |
+| **Mira / Mirael Fen** | **160 cm** | LOCKED | Petite wood-elf hunter |
+| **Blue** | **160 cm** | DERIVED-LOCKED | Physically Mira except blue hair/eyes |
+| **Novi** | **155 cm** | DERIVED-LOCKED | Younger visual version of Umbra |
+| **Art** | not numerically fixed | LOCKED | Canon says petite/short; do not invent a number |
+| **Artemis** | not numerically fixed | PARTIAL / DERIVED BASE | Generally resembles Art; long hair is established |
 
-Do not turn Mira's hair chestnut enough to visually collapse her into Art. Art remains the chestnut-haired, hazel-green-eyed elf; Mira is the light-brown-haired, brown-eyed one.
+### Group-image scale rule
 
-### Ears — highest priority
+When exact heights above are used in the same image, preserve them on the same ground plane unless pose, terrain, footwear, transformation or perspective justifies an apparent difference. In particular:
 
-- Clearly elven and visibly pointed.
-- Medium-long rather than enormous.
-- Project mostly laterally/backward from the head with only a gentle upward angle.
-- Fine tapered tips; not sharply vertical, oversized or exaggerated anime ears.
+- Phill and Jake are the **same height**.
+- Caleb is only **1 cm shorter** than Phill/Jake and should not read meaningfully shorter in ordinary composition.
+- Aeon is **5 cm shorter** than Phill/Jake.
+- Umbra is **15 cm taller** than Novi.
+- Mira/Blue are **5 cm taller** than Novi.
+
+Do not use artistic composition as an excuse to permanently rescale identities.
+
+---
+
+# 3. Locked cast router
+
+## 3.1 Phill — LOCKED
+
+**Full lock:** `Phill_Visual_Identity_Lock.md`
+
+**Identity-critical summary:**
+- Human man, 31.
+- **190 cm**.
+- Tall, lean functional hunter build.
+- Fair/light complexion.
+- Short tousled **light-brown / dark-blond hair**.
+- Short rough-trimmed light-brown beard/moustache with warmer ginger-brown cast.
+- **Deep blue-green eyes** with normal pupils.
+- Moderately long oval-to-angular face, relatively narrow jaw.
+- Characteristic slightly crooked half-smile / understated approachable baseline.
+
+**Wardrobe:** variable. The approved dark hunter kit is one representative combat look, not a uniform.
+
+**Strongest separation cue:** lighter hair + short beard + deep blue-green normal-pupil eyes.
+
+---
+
+## 3.2 Jake Thayne — LOCKED
+
+**Full lock:** `Jake_Thayne_Visual_Identity_Lock.md`
+
+**Identity-critical summary:**
+- Human man, youthful-adult presentation.
+- **190 cm**.
+- Lean, highly athletic hunter build.
+- Medium-short thick tousled **dark-brown hair**.
+- **Yellow-orange irises with narrow vertical slit pupils**.
+- Clean-shaven baseline.
+- Longish angular-to-oval face with defined cheekbones/jaw.
+- Sharper, instinctive, watchful baseline presence.
+
+**Wardrobe:** variable. Approved hunter outfit is representative only.
+
+**Equipment anchor:** soulbound bow **[Hubris]** when scene-appropriate.
+
+**Non-baseline states:** temporary green/pink hair, butterfly/"Flutter" form and manifested `[Wings of the Malefic Viper]` do not overwrite normal-human identity.
+
+---
+
+## 3.3 Caleb Thayne — LOCKED
+
+**Full lock:** `Caleb_Thayne_Visual_Identity_Lock.md`
+
+**Identity-critical summary:**
+- Human man; Jake's younger brother.
+- **189 cm**.
+- Tall, lean, lightly athletic build.
+- Medium-short thick wavy/tousled **dark-brown hair**.
+- **Blue eyes** with normal pupils.
+- **Short dark stubble** baseline.
+- Longish oval-to-angular face, defined cheekbones/jaw.
+- Calm, measured, judicial / security-minded presence.
+
+**Wardrobe:** variable. Approved dark Court/judge look is representative only.
+
+**Equipment anchor:** **staff and/or glaive** are established signature weapon families. Exact magical mechanics are not implied by visual references.
+
+---
+
+## 3.4 Aeon Clok — LOCKED
+
+**Full lock:** `Aeon_Clok_Visual_Identity_Lock.md`
+
+**Identity-critical summary:**
+- Youthful-adult human-presenting man.
+- **185 cm**.
+- Slender, long-limbed, lightly built silhouette.
+- Fair/light complexion with subtle freckles.
+- Medium-length vivid **copper-red / auburn-red**, naturally wavy/tousled hair.
+- **Brown eyes**.
+- Clean-shaven.
+- Long narrow oval-to-angular face.
+- Thin understated rectangular/soft-rectangular glasses.
+- Refined, cerebral, physically unassuming baseline.
+
+**Recurring prop:** small mechanical watch/timepiece. It is not automatically the source of his powers or a mechanical vulnerability.
+
+**Wardrobe:** variable. Tailored dark suit is representative professional language, not an immutable costume.
+
+**Anti-spectacle rule:** ordinary Aeon should not default to clock halos, glowing temporal eyes, floating gears or steampunk excess merely because he is the Primordial of Time.
+
+---
+
+## 3.5 Mira / Mirael Fen — LOCKED
+
+**Full lock:** `Mira_Visual_Identity_Lock.md`
+
+**Identity-critical summary:**
+- Adult wood-elf woman with youthful adult appearance.
+- **160 cm**.
+- Petite, slim/wiry, lightly athletic hunter build.
+- Warm pale/light complexion.
+- Short messy **light-brown** shaggy pixie / very short layered bob.
+- **Warm brown eyes**.
+- Fine freckles over nose/cheeks.
+- Soft heart-to-oval face, gently tapered jaw, small chin.
+- Medium-long pointed ears projecting mostly laterally/backward with gentle upward angle.
 - No tail in normal elf form.
 
-### Body / silhouette
-
-- Height: **160 cm**.
-- Petite, slim/wiry athletic build.
-- Small bust.
-- Narrow waist with natural hips; do not exaggerate hourglass proportions.
-- Light definition in shoulders, arms and abdomen from genuine field fitness.
-- Graceful but practical posture; she should look comfortable climbing, stalking, drawing a bow and sleeping outdoors.
-
-### Clothing and equipment continuity
-
-Clothing may change by scene. Clothing is **not** part of her immutable facial identity.
-
-**Approved casual / travel visual language:**
-- muted olive, moss, brown, charcoal and weathered-earth colours;
-- close-fitting sleeveless or short-sleeved practical tops;
-- loose, durable cargo/travel trousers;
-- worn leather belt, pouches, wrist wraps/bracers and practical boots;
-- minimal ornamentation.
-
-**Combat/default ranger continuity:** existing canon remains in force: green Leonard-motif hunting armour crafted by Phill. A bow and back quiver are appropriate signature equipment when a scene calls for recognizable ranger gear.
-
-Do not replace her practical hunter wardrobe with ornate ceremonial fantasy armour merely for visual spectacle.
-
-### Rendering guidance
-
-For realistic depictions:
-- natural/cinematic lighting;
-- believable skin texture and visible pores;
-- matte rather than glossy skin;
-- restrained, natural makeup at most;
-- earthy colour grading;
-- practical, visibly used cloth/leather/armour rather than pristine costume material;
-- realistic proportions.
-
-### Negative / anti-drift lock
-
-Avoid:
-- long hair;
-- neat sleek bob or elaborate hairstyle;
-- blonde, black, blue, red or strongly chestnut hair;
-- blue, green or hazel-green eyes;
-- hard square jaw or long angular face;
-- huge or vertically upward-pointing elf ears;
-- heavy/glamorous makeup;
-- glossy airbrushed skin;
-- exaggerated breasts, hips or hourglass silhouette;
-- bulky bodybuilding musculature;
-- ornate ceremonial armour as her normal presentation;
-- high heels or impractical fashion-first fieldwear;
-- a tail in normal elf form;
-- changing her recognizable face merely to make an individual image more conventionally glamorous.
-
-### Canonical image-generation identity-lock prompt
-
-The exact hidden prompt inferred by an image-generation model is not externally recoverable. The following is the **canonical textual reconstruction** of the approved design and is the prompt future generations should use as the stable identity lock:
-
-```text
-Mira / Mirael Fen — recurring original character. Preserve the same facial identity, body proportions and recognizable silhouette across every generation.
-
-Adult wood-elf woman with a youthful adult appearance. Height exactly 160 cm. Petite, slim/wiry, lightly athletic hunter build: compact frame, small bust, narrow waist, natural hips, lightly toned arms and abdomen, agile practical posture. Do not make her heavily muscled or exaggeratedly curvy.
-
-FACE — HIGHEST PRIORITY:
-Soft heart-shaped-to-oval face, gently tapered jaw and small chin, softly defined cheekbones. Medium-large almond-shaped warm brown eyes with subtly lifted outer corners; alert, observant expression. Natural light-brown eyebrows with a soft arch. Small straight nose with a gentle rounded tip. Natural rose lips with medium-soft fullness, lower lip slightly fuller. Warm pale/light natural complexion with realistic skin texture and fine freckles concentrated across the nose bridge and upper cheeks. A faint knowing half-smile or quiet confidence suits her, but avoid glamorous posing.
-
-HAIR — HIGHEST PRIORITY:
-Short messy light-brown hair, warm-toned. Shaggy pixie / very short layered bob shape, choppy layers, tousled crown, slight natural wave, uneven flyaway strands, longer side-swept fringe across part of the forehead, irregular loose pieces framing the temples and ears, short at the nape. It should plausibly look practical and self-cut rather than salon-perfect.
-
-EARS — HIGHEST PRIORITY:
-Elegant medium-long pointed wood-elf ears. They project mostly laterally and slightly backward with only a gentle upward angle. Fine tapered tips; not enormous, vertical or exaggerated anime ears.
-
-SIGNATURE SILHOUETTE:
-160 cm compact wood-elf hunter, tousled short light-brown hair, visible pointed ears, warm brown eyes, freckles, petite athletic frame and practical ranger posture. No tail in normal elf form.
-
-CLOTHING:
-Scene-appropriate practical hunter clothing in muted olive, moss, brown, charcoal and weathered-earth tones. Casual/travel reference can use a fitted sleeveless olive/moss top, loose durable brown cargo trousers, worn leather belt, simple leather wrist wraps/bracers and practical boots. For combat, use her established green Leonard-motif hunting armour. Bow and back quiver may be included as recognizable ranger equipment. Clothing should look used and functional rather than ornate.
-
-RENDERING:
-Natural realistic lighting, cinematic realism, believable skin texture and visible pores, matte skin, restrained or no visible makeup, earthy colour grading, realistic worn cloth/leather, natural proportions, soft depth of field when appropriate.
-
-NEGATIVE / IDENTITY DRIFT:
-No long hair; no sleek salon bob; no blonde, black, blue, red or strongly chestnut hair; no blue/green/hazel-green eyes; no long angular face or hard square jaw; no huge upward-pointing elf ears; no glamorous makeup; no glossy airbrushed skin; no exaggerated breasts or hips; no bulky muscles; no ornate ceremonial fantasy armour as default; no heels; no tail in normal elf form; do not change her facial proportions to make her more conventionally glamorous.
-```
-
-### Blue inheritance rule
-
-Blue is physically identical to Mira in face, build, complexion, freckles and ears. Therefore **this Mira identity lock is also Blue's base facial/body lock**, with only the already-established visual substitutions applied: Blue has blue hair and blue eyes. Do not alter any other facial or body feature merely to distinguish Blue.
+**Wardrobe:** practical ranger/travel clothing; combat continuity includes her green Leonard-motif hunting armour. Clothing is not identity-locked.
 
 ---
 
-## Existing / pending visual locks
+## 3.6 Blue — DERIVED-LOCKED
 
-- **Art:** already has a Phill-authored canonical identity-lock prompt in `../character_sheets/Art_Character_Sheet.md`; that remains valid unless later migrated here verbatim.
-- **Blue:** inherits Mira's completed lock as specified above.
-- Other recurring characters remain pending visual-lock review. Do not invent missing defining features merely to complete an image prompt.
+**Base lock:** `Mira_Visual_Identity_Lock.md` → **Blue inheritance rule**.
+
+**Inheritance rule:** Blue is physically identical to Mira in face, height, build, complexion, freckles, ears and all normal body geometry, with only these substitutions:
+
+- Mira light-brown hair → **Blue hair**.
+- Mira warm-brown eyes → **Blue eyes**.
+
+Therefore Blue is also **160 cm**.
+
+**Hard safeguard:** Blue does **not** have blue skin, a luminous blue body, a different face, different ears or a different build merely to distinguish her.
+
+---
+
+## 3.7 Art — LOCKED
+
+**Detailed authoritative lock:** `../character_sheets/Art_Character_Sheet.md` → **Canonical visual reference (Phill-authored, 2026-09-28)**.
+
+**Identity-critical summary:**
+- Adult wood-elf woman, early-20s visual presentation.
+- Petite, short, slim/lightly toned athletic build; exact numeric height is **not established**.
+- Soft rounded heart-shaped face; full rounded cheeks; delicate narrow chin.
+- Large **hazel-green eyes**.
+- Tiny short straight nose with rounded tip.
+- Small soft pink lips with fuller lower lip.
+- Warm pale ivory skin with freckles over face/shoulders/upper arms.
+- Short messy **chestnut pixie cut**.
+- Elegant elf ears with only slight upward taper.
+- Bow/back quiver are recognizable ranger equipment when appropriate.
+
+**Key separation from Mira:** Art = chestnut hair + hazel-green eyes; Mira = light-brown hair + warm-brown eyes.
+
+---
+
+## 3.8 Umbra / Mistress of Shadows — LOCKED
+
+**Full lock and comparison:** `Umbra_Novi_Visual_Identity_and_Comparison.md`
+
+**Identity-critical summary:**
+- Dark-elf woman, youthful-adult presentation.
+- **170 cm**.
+- Slim, compact, lightly athletic assassin build.
+- Cool muted dusky mauve-gray / taupe-gray complexion.
+- Short messy near-black / very dark-brown hair.
+- **Amber-gold eyes**.
+- Fine freckles over nose/cheeks.
+- Long elegant pointed ears, mostly outward with slight upward angle.
+- Softly angular heart-to-diamond face; high cheekbones, tapered jaw/narrow chin.
+- Controlled, predatory, fully professional presence.
+
+**Wardrobe:** shadow-toned professional assassin gear is normal visual language, not a requirement for every scene.
+
+**Signature equipment:** three legendary shadow daggers when scene-appropriate.
+
+---
+
+## 3.9 Novi — DERIVED-LOCKED
+
+**Full lock and comparison:** `Umbra_Novi_Visual_Identity_and_Comparison.md`
+
+**Primary inheritance rule:** **Novi is visually a younger version of Umbra.**
+
+- **155 cm**.
+- Same amber-gold eyes.
+- Same dark-elf complexion family.
+- Same core facial lineage.
+- Same ear geometry family.
+- Same short dark messy hair family.
+- Same freckling family.
+- Younger/softer face, smaller frame, more open/reactive presence.
+- Default visual language is apprentice/traveler field gear rather than finished Mistress-of-Shadows styling.
+
+**Hard safeguard:** distinguish Novi through age-stage, stature, expression and clothing—not by arbitrary recolouring.
+
+---
+
+# 4. Primary inheritance graph
+
+Use these rules before inventing a fresh face.
+
+```text
+Mira
+└── Blue = Mira identity + blue hair + blue eyes only
+
+Umbra
+└── Novi = younger Umbra visual stage + 155 cm + softer maturity/presence
+
+Art
+└── Artemis = same general appearance family, but long hair is established
+             (still PARTIAL until Artemis-specific lock details are approved)
+```
+
+Inheritance is **visual only** unless higher-authority canon separately establishes other relationships. Never infer memories, skills, biology, legal relationship, ownership, consent or mechanical inheritance from a visual derivation rule.
+
+---
+
+# 5. Anti-convergence / cast-separation rules
+
+## 5.1 Phill / Jake / Caleb / Aeon
+
+All four are tall human-presenting men and can easily collapse into a generic fantasy-male template if generated carelessly.
+
+| Feature | Phill | Jake | Caleb | Aeon |
+|---|---|---|---|---|
+| Height | 190 cm | 190 cm | 189 cm | 185 cm |
+| Hair | light-brown / dark-blond, short | dark-brown, thicker/wavier | dark-brown, wavy/tousled | copper-red / auburn-red, medium |
+| Facial hair | short beard + moustache | clean-shaven | short dark stubble | clean-shaven |
+| Eyes | deep blue-green | yellow-orange slit pupils | blue | brown |
+| Face/read | narrower, approachable | sharper/watchful | calm/judicial | narrow/cerebral |
+| Primary prop/gear cue | bow / hunter kit | [Hubris] / bow | staff and/or glaive | mechanical watch / glasses |
+
+**Do not make them look like palette-swapped versions of one man.** Facial structure, grooming, eye anatomy and baseline presence matter more than clothes.
+
+## 5.2 Mira / Art / Blue
+
+All three can read as petite freckled wood-elven women.
+
+- **Mira:** light-brown hair, warm-brown eyes, 160 cm, shaggy short bob/pixie, compact hunter read.
+- **Art:** chestnut pixie, hazel-green eyes, rounded softer heart-shaped face, exact height not numerically fixed.
+- **Blue:** exactly Mira's face/body/height, but blue hair + blue eyes.
+
+Do not use eye/hair colour alone as permission to change facial geometry.
+
+## 5.3 Umbra / Novi
+
+They are intentionally related visually.
+
+- Umbra: 170 cm; mature/controlled/predatory master-assassin read.
+- Novi: 155 cm; younger/softer/more open apprentice read.
+
+They should look clearly connected **and** clearly different in age-stage and stature.
+
+## 5.4 Art / Artemis
+
+Current established rule: Artemis has the **same general appearance family as Art**, with the clearest established difference being **long hair for Artemis vs short hair for Art**.
+
+This is not yet a complete Artemis lock. Do not invent her exact hair length/style, numeric height or other unestablished specifics just to finish a prompt.
+
+---
+
+# 6. Global generation rules
+
+## 6.1 Identity beats wardrobe
+
+Clothing may change naturally unless a scene explicitly fixes it. Do not make an approved reference outfit into a permanent uniform unless canon says it is.
+
+Current explicit variable-wardrobe characters include Phill, Jake, Caleb and Aeon; the same general principle applies elsewhere unless a specific uniform/equipment state is canonically required.
+
+## 6.2 Equipment is not automatically identity
+
+A weapon or prop shown in an approved visual reference becomes canonical equipment only when Phill or existing canon explicitly establishes it.
+
+Examples:
+- Jake's source-image hand blades were **not** canonized; [Hubris] remains his established equipment anchor.
+- Caleb's **staff and/or glaive** were explicitly approved, but source-image purple/black effects do not establish item mechanics.
+- Aeon's watch is a recurring personal prop, not automatically the source of Time authority.
+
+## 6.3 Transformations do not overwrite baseline
+
+Temporary hair colour, wings, fox forms, butterfly forms, avatars, disguises, incarnations and supernatural combat manifestations must remain state-specific.
+
+Do not rewrite the baseline lock merely because a transformed depiction exists.
+
+## 6.4 Supernatural status does not require visual spectacle
+
+Gods, Primordials, Chosen and high-grade characters may still have restrained ordinary presentations. Permanent glowing eyes, auras, halos, divine regalia and floating magic effects require scene/canon justification.
+
+## 6.5 Face first
+
+When trade-offs are necessary, preserve in this order:
+
+1. face geometry / species anatomy;
+2. eye colour and pupil anatomy;
+3. hair identity;
+4. body proportions / exact established height;
+5. persistent marks/freckles;
+6. scene-appropriate wardrobe;
+7. equipment and transient effects.
+
+Never sacrifice identity-critical anatomy merely to make an image prettier or more conventionally glamorous.
+
+---
+
+# 7. Ensemble-generation procedure
+
+For any image with multiple recurring characters:
+
+1. Resolve every participant in this Bible.
+2. Open the linked detailed lock for every **LOCKED** participant.
+3. Apply inheritance rules for **DERIVED-LOCKED** participants before writing the scene prompt.
+4. Build a temporary cast table with height, hair, eyes, face silhouette and one separation cue per person.
+5. Preserve same-ground-plane height relationships where composition permits.
+6. Use clothing and props as secondary reinforcement, not as substitutes for facial identity.
+7. Explicitly call out high-risk confusion pairs from Section 5.
+8. If a participant is PARTIAL or UNLOCKED and the missing feature would materially change their identity, ask Phill rather than inventing it.
+
+---
+
+# 8. Coverage tracker — characters still needing decisions
+
+The goal of this section is to prevent future sessions from silently "finishing" a design without approval.
+
+| Character | Status | Established visual anchor | Remaining issue before full lock |
+|---|---|---|---|
+| **Artemis** | PARTIAL / derived base | Generally resembles Art; long hair; divine/C-grade incarnations exist | Exact long-hair style/length and Artemis-specific face/body distinctions, if any |
+| **Eve / Nevermore** | PARTIAL / MULTIFORM | Small athletic elf-like avatar; short messy hair, freckles, pointed ears; avatar presentation has varied | Freeze a current default avatar palette/face/hair/eyes and rules for permitted variation |
+| **Villy / Vilastramoz** | UNLOCKED / MULTIFORM | Coalition fox form has dark fur with green sheen; true/full presentation underdescribed | Choose primary portrait form(s) and define normal humanoid/true-form visual identity |
+| **Billy** | PARTIAL / MULTIFORM | Distinct post-severance identity exists | Needs a dedicated visual audit rather than inheriting Villy by assumption |
+| **Morenaga / Manynaga** | PARTIAL | Blue humanoid skin, four eyes, large mouth, no nose, short scalp tendrils | Height/build, exact eye layout/colour, blue tone, tendril details, clothing, twin distinction |
+| **Sylphie** | PARTIAL | Small green hawk-form being; custom flight vest | Exact green patterning, size/wingspan, eyes, beak/talons, vest design |
+| **Valdemar** | PARTIAL / MULTIFORM | Enormous axe-wielding warrior manifestation; powerful fox form | Select primary portrait form(s) and define face/body/colour/equipment details |
+| **Wyrmgod** | PARTIAL / MULTIFORM | Long-bodied draconic/wyrm fox geometry, scaled patterning, wyrm tail, small horns | Colour palette, eyes, horn geometry, scale/fur arrangement, exact size; true form if needed |
+| **Meira Dawnleaf** | PARTIAL | High elf; long golden-blonde hair; slender; sharper ears; deep golden eyes | Face, complexion, height/apparent age, hair styling, default clothing |
+| **Arnold** | PARTIAL BY DESIGN | Ordinary-looking human; glasses; practical work clothes; coat/apron/trousers/boots/device | Source deliberately leaves height, hair, eye colour, age and facial hair unspecified; preserve unless Phill explicitly locks them |
+| **Miranda** | UNLOCKED | Characterization established; physical identity not sufficiently defined | Full appearance |
+| **Liora** | UNLOCKED | Elf ranger | Full physical identity |
+| **Tavian** | UNLOCKED | Male Force/Air caster; even race remains unestablished in current audit | Full physical identity including race |
+| **Minaga** | NOT YET VISUAL-AUDITED | Existing character canon only | Audit before assigning a lock |
+| **System entity** | NOT YET VISUAL-AUDITED / FORM-SENSITIVE | Existing entity canon only | Determine whether a stable portrait identity is appropriate at all |
+
+**Rule:** PARTIAL, UNLOCKED and NOT YET VISUAL-AUDITED are not invitations to improvise permanent traits. They are explicit guards against invention.
+
+---
+
+# 9. Detailed visual-reference map
+
+| Character | Detailed source |
+|---|---|
+| Phill | `Phill_Visual_Identity_Lock.md` |
+| Jake Thayne | `Jake_Thayne_Visual_Identity_Lock.md` |
+| Caleb Thayne | `Caleb_Thayne_Visual_Identity_Lock.md` |
+| Aeon Clok | `Aeon_Clok_Visual_Identity_Lock.md` |
+| Mira | `Mira_Visual_Identity_Lock.md` |
+| Blue | `Mira_Visual_Identity_Lock.md` → Blue inheritance rule |
+| Art | `../character_sheets/Art_Character_Sheet.md` → canonical visual reference |
+| Umbra | `Umbra_Novi_Visual_Identity_and_Comparison.md` |
+| Novi | `Umbra_Novi_Visual_Identity_and_Comparison.md` |
+| Artemis | `../character_sheets/Goddess_Artemis_Character_Sheet.md` + higher-authority Artemis canon; partial only |
+
+---
+
+# 10. Maintenance rule
+
+When Phill approves a permanent visual change:
+
+1. update higher-authority character canon first if the change belongs there;
+2. update the character's detailed visual lock;
+3. update the compact entry / height / inheritance / anti-confusion data in this Bible;
+4. update the character's current mirror if one exists;
+5. verify all changed files from live GitHub before claiming success.
+
+Temporary scene states do **not** require permanent lock changes unless Phill explicitly makes them durable canon.
