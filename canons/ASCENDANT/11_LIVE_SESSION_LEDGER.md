@@ -9,14 +9,13 @@
 ## Ledger Metadata
 - Branch ID: `ASCENDANT` (legacy ID: `ALT`)
 - Parent fork: ROOT (legacy `MAIN`) at `CP-20261002-004 / SYNC-20261002-003`
-- Last checkpoint ID: `ALT-CP-20261018-022`
+- Last checkpoint ID: `ALT-CP-20261018-023`
 - Last successful safe-canon sync ID: `ALT-SYNC-20261018-020`
-- Latest sync attempt: `ALT-SYNC-20261018-020` (`COMPLETE — bounded CP022 promotion verified; transcript package repair remains separate`)
-- Next checkpoint sequence: `023`
-- Pending ASCENDANT checkpoints: `0` (`ALT-CP-20261018-022` merged under sync020)
+- Latest sync attempt: `ALT-SYNC-20261018-021` (`IN PROGRESS — CP023 checkpoint staged; safe promotion/indexing pending verification`)
+- Next checkpoint sequence: `024`
+- Pending ASCENDANT checkpoints: `1` (`ALT-CP-20261018-023`)
 - Pending coverage-repair items: `4`
 - Pending coverage repairs: `ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVERAGE-REPAIR-20261007-002`, `ALT-COVERAGE-REPAIR-20261011-005` (entries in `ledger_archive/`), `ALT-COVERAGE-REPAIR-20261018-010` (below)
-- Metadata correction at rotation: the previous metadata block still read sync019 / one pending checkpoint after `ALT-SYNC-20261018-020` recorded CP022 MERGED; this block now matches that sync entry and `00_CURRENT_STATE.md`.
 
 ## Prior durable boundary
 - `ALT-CP-20261015-016` through `ALT-CP-20261018-021` — MERGED (sync017–sync019); entries archived at `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_SYNC020.md`.
@@ -99,3 +98,67 @@
 - Surviving shards of the `TX-ASC-20261018-001` import candidate support events through Jake's introduction and the Villy invitation. The later corrected Villy arrival and endpoint are promoted only at the level recorded in CP022; literal removed text was not reconstructed.
 - Phill confirmed he removed the sixth shard and instructed it be ignored for this merge. `ALT-COVERAGE-REPAIR-20261018-010` remains separately PENDING; this sync does not promote the candidate to a complete immutable package.
 - Repository validation and the targeted diff passed; each changed authority/mirror file was reread from GitHub before this status was marked MERGED. No in-story scene was advanced.
+
+---
+
+## ALT-CP-20261018-023 — Court equipment prototypes and undercover Academy recruit plan
+**Date/session label:** 2026-10-18 post-mission replay / Court-family planning scene
+**Status:** `PENDING` — checkpoint staged for `ALT-SYNC-20261018-021`
+**Previous checkpoint:** `ALT-CP-20261018-022` (MERGED via `ALT-SYNC-20261018-020`)
+**Transcript evidence:** exact recoverable tail is in `12_LIVE_RAW_TRANSCRIPT_PART9.md`; that spool explicitly records a GAP for the compacted continuation before its first recoverable message. Canon-significant facts from that compacted portion are checkpointed below but must remain PENDING/PARTIAL where long-term promotion cannot be source-verified safely.
+
+### Caleb / family boundary and knowledge
+- Phill explicitly declined to assume Caleb accepts him as a brother merely because Jake does.
+- Caleb accepted a limited, joking **“provisional Thayne-adjacent status”** during the group-hug sequence. This is not full brother/family acceptance.
+- Caleb learned in this scene, for the first time, that Phill and Umbra love each other; Umbra confirmed it. Do not backdate that knowledge.
+
+### Pretty Neat Glaive — Mythical
+- Phill gifted Caleb **Pretty Neat Glaive — Mythical**; Caleb accepted it as a gift separate from the prior prank/apology and intends to use it.
+- Demonstrated phasing behavior: weapon portions can be selectively intangible and solidified at chosen interaction points, including blade/haft traversal through terrain, cover or an outer target boundary before rematerialization.
+- No exact cost, cooldown, duration, resistance rule or further stat package is established.
+- Phill demonstrated that the phasing property can itself be countered/disrupted, including an Authority assertion of **“tangible”**. Training lesson: exploit the property without depending on it as absolute.
+
+### Prototype phasing armour
+- Phill demonstrated prototype intent-locked phasing armour. Only covered body areas phase; whole-body wall/floor traversal therefore requires full coverage.
+- Demonstrated selective interactions include letting attacks pass through covered body areas without resistance/damage and making only a hand tangible to seize/control a weapon while the rest of the body remains phased.
+- No final item name, rarity, set composition, costs, cooldowns or resistance limits are established.
+- Phill tied the design to Umbra's institutional belief that an organization asking people to risk themselves owes them meaningful protection and a better chance of coming home.
+- A possible Court equipment arrangement is exploratory only; no contract or procurement terms exist.
+
+### Court family-day proposal
+- Phill proposed secure, voluntary Court family days/events. Umbra and Caleb supported the principle subject to strict separation from operational areas/information, protection of identities/routes/contracts, and no penalty for members who keep family private.
+- This remains a proposal, not implemented policy.
+
+### Undercover Academy recruit exercise
+- Phill and Umbra intend to use false identities and enter the Court of Shadows Training Academy as apparently ordinary new recruits.
+- Caleb voluntarily agreed to join subject to safeguards and ordinary trainee treatment; no Judge shortcut.
+- Jake is included in the planned family-outing version, with interest in observing how he learns combat without accumulated combat experience.
+- The intended restrictions deny access to accumulated combat experience rather than merely asking participants to pretend ignorance.
+- Phill requested memory restriction as well: restricted Phill should genuinely believe he is an inexperienced recruit and should not know he is concealing expert capability.
+- Restricted Phill remains himself, retaining personality, values, ordinary identity and core relationships. At minimum he remembers Jake as best friend, Caleb as Jake's brother, Umbra as girlfriend, and his established partners/girlfriends.
+- Umbra, Jake and Caleb are each to have independent emergency restoration authority/trigger; no vote is required. Restricted Phill also retains a current-consent veto: distress/refusal ends the exercise rather than being overridden by earlier consent.
+- A durable pre-exercise record of the restriction and reversal method is required. Exact implementation and trigger wording remain unset.
+- Exact next intake date is not established; Umbra will verify rather than invent one. Existing Academy scheduling reference establishes rolling professional cohorts.
+- The group intends to use normal trainee accommodation. Phill will tell Mira, Art, Artemis and Eve beforehand what to expect.
+- Restricted Phill keeps ordinary preferences such as liking cuddles. Phill intends to use the Academy environment to practice stealth, including jokingly trying to sneak to a girlfriend's dorm; if caught, he is to face ordinary trainee consequences rather than status protection.
+- Novi is not established as a recruit; observer participation is only a possibility.
+
+### Source/provenance boundary
+- Part 9 preserves the exact recoverable segment beginning with Phill inviting Caleb into the false-identity plan and continuing through the memory-restriction, accommodation and cuddle discussion.
+- The earlier equipment/family-boundary portion is currently represented by this live checkpoint and the chat-local continuity summary, while the literal visible text is inside the explicit compacted GAP. Do **not** reconstruct missing transcript dialogue from this semantic checkpoint.
+
+### Authority targets for sync021
+- `03_Relationship_Map.md` for Caleb's explicitly limited family boundary and newly learned Phill/Umbra love fact, if source-safe promotion can be verified.
+- `04_Timeline.md` for the scene's equipment demonstrations, Court proposal and Academy plan, if source-safe promotion can be verified.
+- `05_Open_Threads_and_Unfinished_Business.md` for the undercover recruit exercise, equipment-development/procurement possibility and family-day proposal.
+- `07b_Mechanics_Reference.md` only for bounded demonstrated glaive/phasing-armour mechanics; do not invent item stats or implementation details.
+- Court Academy references for the special exercise where useful; existing Academy institutional/scheduling facts remain controlling.
+- Caleb/Umbra/Jake/Phill fast-reference mirrors only after higher-authority promotion.
+
+---
+
+## ALT-SYNC-20261018-021 — CP023 synchronization
+**Status:** `IN PROGRESS`
+**Checkpoint:** `ALT-CP-20261018-023`
+- Checkpoint current state and transcript boundary staged on temporary branch `pathweave-sync-20261018-021`.
+- Safe package semantic indexing and authority promotion still require verification before this entry may be marked COMPLETE.
