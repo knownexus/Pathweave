@@ -2,7 +2,7 @@
 
 **Authority:** fast-reference mirror only. `01_Character_Bible.md` controls portrayal/knowledge and `03_Relationship_Map.md` controls relationship status.
 
-**Currentized through:** ALT-CP-20261018-021 (PENDING long-term merge; exact source `TX-ASC-20261018-002`).
+**Currentized through:** ALT-CP-20261018-021 (MERGED under ALT-SYNC-20261018-019; exact source `TX-ASC-20261018-002`).
 
 ## Identity / role
 - Dark elf.
