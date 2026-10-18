@@ -1,0 +1,10 @@
+schema: pathweave-transcript-gap/v1
+gap_id: GAP-ASC-20261019-001
+canon: ASCENDANT
+status: unresolved
+date_recorded: 2026-10-19
+coverage_repair: ALT-COVERAGE-REPAIR-20261019-013
+meaning: Exact visible text of the prior /transcript operation's final assistant completion message is unavailable. Part 12 ends with the preceding visible capture-progress message; Part 13 begins with a provenance receipt and then resumes exact text at the next user message.
+source_receipt: canons/ASCENDANT/12_LIVE_RAW_TRANSCRIPT_PART13.md
+first_exact_recoverable_text: "I think that was the skill catching up..."
+repair_rule: Import only a later exact chat export/source that contains the missing assistant completion message and its surrounding order. Never reconstruct literal text from runtime summaries, checkpoint prose, commit summaries or canon memory.
