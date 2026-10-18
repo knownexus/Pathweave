@@ -1320,10 +1320,21 @@ Personal relationship does not transfer Court information, professional permissi
 - Her relationship with Phill adds a new peer/domestic relationship to an already-lived life; it does not overwrite her history, independence, Court identity, responsibilities, or judgment.
 
 ### Umbra / Novi portrayal safeguard
-- **Novi** is the conversational label used for Umbra's consensually created novice cognitive perspective during the mindscape experiment. Novi remains Umbra-derived and is **not** established as a permanent independent canon person outside that controlled arrangement.
+- **Novi** began as the conversational label for Umbra's consensually created novice cognitive perspective in the mindscape experiment. She later chose and attained stable independent existence; see ALT-SYNC-20261018-020 below.
 - Novi may be curious, enthusiastic and inexperienced without being reduced to a caricature. She retains Umbra-derived intelligence, observation and emotional range even when expert assassin integration is partitioned away.
 
 ### Phill — cooking and baking history
 - Phill cooked and baked extensively before the System and he and Mira alternated cooking for years.
 - He prefers baking and particularly enjoys the science and adaptation of recipes; cakes and pastries are favourites. He specifically described himself as good at cinnamon rolls.
 - For cinnamon rolls he prefers a simple glaze when making them as a snack and cream-cheese icing when making them for guests. These are domestic/character facts, not a new Profession mechanic.
+
+---
+
+## ASCENDANT currentization — ALT-SYNC-20261018-020 (CP022)
+
+- **Novi:** Originally an Umbra-derived novice perspective, Novi is now an independently stable person in the physical world. She chose the final independence step herself; her identity continuity and chosen family ties were retained. Umbra verified the selected source-memory reference point as age **17**, just before she consciously began moving toward assassination. Do not treat that reference age as a complete account of Novi's identity, or invent her Race, Class, Profession, skills or other mechanics. Novi keeps her own agency and emotional range.
+- **Family:** Novi chose adoption and calls Phill **Dad** and Umbra **Mum**; all three explicitly accepted the family relationship. Umbra and Phill retain their individual parental boundaries.
+- **Phill's disclosed background:** He was top of class in subjects he cared about, asked advanced or off-topic questions, and mathematics teacher Mr Jackson gave him harder work and paired him with struggling classmates Andrew (right) and Elliot (left) for peer teaching. Phill once ran a lesson when the teacher was absent and enjoyed teaching and grading. Both parents were teachers: his mother taught children with special needs; his father taught the year before high school and separately taught Phill fighting and sports. Phill said he never heard either parent say “I'm proud of you” or “I love you” from birth until their deaths; this is his account, not a claim about their internal feelings.
+- **Villy portrayal:** Phill explicitly discarded the first generated arrival and requested a restart from Villy arriving. The replay controls. Villy has never established “brat” as a form of address for Phill; do not portray it as an established habit.
+
+Sources: `ALT-CP-20261018-022` and surviving `TX-ASC-20261018-001` import-candidate shards. The Villy-arrival correction and resulting endpoint are preserved from CP022; the removed sixth shard is not reconstructed.

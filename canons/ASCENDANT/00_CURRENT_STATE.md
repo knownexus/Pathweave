@@ -4,23 +4,25 @@
 
 ## Save Metadata
 - Branch ID: **ASCENDANT** (legacy pre-rename ID: `ALT`).
-- Last checkpoint ID: `ALT-CP-20261018-021`.
-- Last fully merged safe-canon sync ID: **ALT-SYNC-20261018-019**.
-- Latest sync attempt: **ALT-SYNC-20261018-019** (`COMPLETE — CP021 exact-source semantic merge verified from TX-ASC-20261018-002`).
-- Pending ASCENDANT checkpoints: **0**.
-- Pending coverage-repair items: **3** (`ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVERAGE-REPAIR-20261007-002`, `ALT-COVERAGE-REPAIR-20261011-005`).
+- Last checkpoint ID: `ALT-CP-20261018-022`.
+- Last fully merged safe-canon sync ID: **ALT-SYNC-20261018-020**.
+- Latest sync attempt: **ALT-SYNC-20261018-020** (`COMPLETE — bounded CP022 promotion verified; transcript package repair remains separate`).
+- Pending ASCENDANT checkpoints: **0** (`ALT-CP-20261018-022` merged under sync020).
+- Pending coverage-repair items: **4** (`ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVERAGE-REPAIR-20261007-002`, `ALT-COVERAGE-REPAIR-20261011-005`, `ALT-COVERAGE-REPAIR-20261018-010`).
 - `ALT-COVERAGE-REPAIR-20261017-009` is now source-resolved by exact-normalized package `TX-ASC-20261018-002`; historical GAP receipts remain audit evidence of what was unavailable earlier.
 
 ## Exact Current Scene
-- **Current scene is paused; do not advance it from this maintenance turn.**
-- Phill's 150:1 time-dilated mindscape facility infiltration exercise remains active.
-- Umbra and Novi must retrieve one intact document from three marked rooms and deliver it to the treeline with Novi alive. Phill remains the active defender.
-- Umbra and Novi have left the facility's immediate approach and are circling back by a different route after checking one another for additional trackers. One intact document remains in play. **No victor has been established.**
-- Novi is an embodied novice cognitive perspective of Umbra inside the controlled mindscape exercise, not a permanent separate canon person.
+- **Current scene is paused OOC; do not advance it from this maintenance turn.**
+- Chronology correction: exact-normalized source `TX-ASC-20261018-002` comes **before** import candidate `TX-ASC-20261018-001`, despite the numeric suffixes.
+- The 150:1 mindscape facility exercise is **complete**. Umbra and Novi recovered the final intact document and reached the treeline with Novi alive; Phill explicitly declared the mission successful. Simulation injuries were cleared on exit.
+- After subsequent training and a consent-bounded independence procedure, Novi chose independence and was confirmed as an independently stable existence rather than a mindscape-dependent novice perspective. Umbra verified the selected reference point as age **17**. Novi chose Phill as **Dad** and Umbra as **Mum**; the adoption/family relationship is explicit and mutual.
+- Phill, Umbra and Novi exited the mindscape. Novi exists independently in the physical world.
+- Phill then brought Umbra and Novi to the usual Nevermore inn for the partner update meeting. Umbra was introduced to Phill's partners as his girlfriend; Novi was introduced as Phill and Umbra's daughter. Jake and Villy were subsequently introduced as family/friends.
+- The last in-story scene remains the Nevermore inn social gathering after Villy's corrected introduction. The visible transcript then moved OOC into continuity/portrayal critique; that OOC discussion is not an in-world event or character knowledge.
 
 ## Phill ↔ Umbra — Current Relationship
 - Phill and Umbra are now explicit **romantic partners / boyfriend-girlfriend**. During this second date Phill asked whether Umbra wanted to consider herself his girlfriend; Umbra explicitly answered yes and said she wanted Phill as her boyfriend. Phill confirmed the offer and said he was happy to call her his girlfriend. They also use **partner** reciprocally.
-- This relationship is Umbra's own relationship with Phill, not a secret/side arrangement and not an exception negotiated around Mira, Art, Artemis or Eve. Umbra wants to meet Phill's other partners officially in the next partner meeting.
+- This relationship is Umbra's own relationship with Phill, not a secret/side arrangement and not an exception negotiated around Mira, Art, Artemis or Eve. Umbra has now met Phill's other partners at the Nevermore inn.
 - Their discussed partner-meeting purpose is boundaries, communication, consent, respect, comfort, jealousy and avoiding neglect; nobody is required to pretend comfort they do not feel.
 - Umbra may express possessive feelings/language toward Phill (including consensually welcomed `mine` language). Both explicitly distinguish romantic possessiveness from ownership or authority. Relationship status never supplies missing permissions.
 - “Umby” remains accepted for Phill privately.
@@ -111,10 +113,12 @@
 - Exact package **`TX-ASC-20261016-001`** covers CP016→CP017 (cleaned messages 0000–0934) and repairs the former compacted literal intervals.
 - `ALT-COVERAGE-REPAIR-20261016-008` is source-resolved by `TX-ASC-20261016-001` / `GAP-ASC-20261016-001`; historical GAP receipts remain audit evidence.
 - Exact-normalized package **`TX-ASC-20261018-002`** supplies the previously unavailable 2026-10-17 second-date/mindscape-training span and resolves `ALT-COVERAGE-REPAIR-20261017-009` as a source-availability problem. This does not itself merge every transcript-derived semantic delta into its long-term authority file.
+- **Chronology correction:** `TX-ASC-20261018-002` precedes `TX-ASC-20261018-001`. The latter is a later continuation and supersedes `-002` for the story endpoint. `TX-ASC-20261018-001` remains an unregistered import candidate on GitHub because its sixth shard/package promotion is incomplete; exact later facts are checkpointed under `ALT-CP-20261018-022` pending source-package repair `ALT-COVERAGE-REPAIR-20261018-010`.
 - The active transcript spool remains `12_LIVE_RAW_TRANSCRIPT_PART6.md` unless branch routing is explicitly changed.
 
 ## Exact Resume Point
-Phill remains the defender in the 150:1 mindscape facility infiltration exercise. Umbra and Novi have moved away from the immediate facility approach and are circling back by a different route after the pouch-shadow attack, healing-potion check, and mutual tracker sweep. One intact document remains. **Resume with the exercise still active; do not invent a winner or assume the document's precise current location.**
+The facility exercise is over and must **not** be resumed as active. Resume, if/when RP continues, from the Nevermore inn social gathering after Umbra and independently existing/adopted Novi have been introduced to Phill's partners, Jake and Villy. The most recent visible messages after that scene were OOC discussion about portrayal/continuity quality and did not advance the story. Re-ground CP022 and the corrected Villy-arrival retcon before writing in-character.
+
 
 ---
 
@@ -196,7 +200,7 @@ Phill remains the defender in the 150:1 mindscape facility infiltration exercise
 
 ## Live currentization — ALT-CP-20261017-020 (mindscape training, ongoing)
 
-**Exact scene endpoint:** Phill's 150:1 time-dilated mindscape facility infiltration exercise remains active. Umbra and Novi, using mundane Court equipment and Umbra's three gifted shadow daggers, must retrieve one intact document from three marked rooms and deliver it to the treeline with Novi alive. Phill remains the active defender. Umbra and Novi have left the facility's immediate approach to circle back by a different route, seeking the one remaining intact document. **Do not declare a victor or end the simulation.**
+**Historical CP020 scene endpoint (superseded by CP022):** Phill's 150:1 time-dilated mindscape facility infiltration exercise remained active at that point. Umbra and Novi, using mundane Court equipment and Umbra's three gifted shadow daggers, must retrieve one intact document from three marked rooms and deliver it to the treeline with Novi alive. Phill remains the active defender. Umbra and Novi have left the facility's immediate approach to circle back by a different route, seeking the one remaining intact document. **Do not declare a victor or end the simulation.**
 
 **Established sequence:** Phill's five bladed shadow hunters fought Umbra in a forest arena; Umbra defeated them but sustained side and arm injuries. Novi was released from Phill's custody after a hostage/tea lesson, unknowingly carrying a hidden surveillance shadow beneath her pouch. Umbra failed to inspect her apprentice after release. A cute shadow fox escaped with a rolled document from the first marked room; Novi and Umbra retrieved two other intact papers (kitchen consumables inventory and document transfer authorization) from the other marked rooms. Near the treeline, the pouch-shadow struck Umbra's ribs and shredded both recovered papers, then manifested as a fox. That fox expanded into a vortex, through which Phill appeared. Phill confirmed that he remained the defender and that one document was still out there; he challenged Umbra about not searching her returned apprentice, tossed her a healing potion, and departed through the vortex. Umbra checked the potion before drinking; it healed/improved her injuries. Umbra and Novi checked one another for additional trackers without finding one, then chose a less direct return approach.
 
@@ -206,7 +210,7 @@ Phill remains the defender in the 150:1 mindscape facility infiltration exercise
 
 ---
 
-## Live currentization — ALT-CP-20261018-021 (latest transcript scan; pending authority merge)
+## Historical currentization — ALT-CP-20261018-021 (merged under sync019; later superseded where changed by CP022)
 
 **Status:** PENDING — source integrated into current state/ledger; long-term authority and mirror targets not yet stamped merged by this checkpoint.
 
@@ -248,7 +252,7 @@ Phill remains the defender in the 150:1 mindscape facility infiltration exercise
 - The novice can learn new information that present Umbra does not yet know only because she is still Umbra; learned information becomes part of the same underlying person, though access/integration may require time or skill. Multiple simultaneous independent perspectives are difficult.
 - Original Umbra remained herself while the novice existed. Knowledge could be partitioned between the foregrounded perspectives: Phill demonstrated this by telling the novice alone that Jake has an egg moon while original Umbra did not automatically receive the foreground knowledge.
 - With Umbra's consent Phill gave the novice the memories of the last two Phill/Umbra dates, while omitting the final moment of their second fight because he judged it psychologically unsafe for a perspective without Umbra's accumulated experience; the fight outcome itself was included.
-- The novice perspective was labeled **Novi** for conversational clarity. Novi is not established as a permanent independent person outside the mindscape architecture.
+- The novice perspective was labeled **Novi** for conversational clarity. At that point independence was not established; CP022 subsequently records her chosen independent existence.
 - Foreground control could switch between Umbra and Novi while the other perspective was paused. Phill later enabled direct Umbra↔Novi telepathy for the training exercise.
 
 ### Observer exercise and facility exercise source details recovered

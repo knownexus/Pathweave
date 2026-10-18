@@ -48,3 +48,9 @@ Phill has privately asked Villy via Vex-chat whether the newly appointed Indepen
 
 ## Deviation safeguard
 Never have Villy casually expose protected Bloodline/private-memory details merely because the assistant knows them. If the listener's knowledge is not established, keep the information hidden.
+
+---
+
+## CP022 portrayal correction
+
+Phill discarded the first generated Villy arrival; the corrected replay controls. Villy has never established “brat” as a form of address for Phill. See Files 01 and 08 and `ALT-CP-20261018-022`.

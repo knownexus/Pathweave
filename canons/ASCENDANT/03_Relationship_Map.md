@@ -700,3 +700,13 @@ tial sync merges only the durable facts safely recorded in ALT-CP-20261004-003. 
 
 ### Umbra's prior relationship context
 - Saelis, Umbra's most recent prior romantic love, was a dark-elf scholar of vanished civilizations; their relationship lasted a little over six hundred years and ended kindly when sustained travel and Umbra's responsibilities proved incompatible. Umbra had other meaningful relationships before Saelis as well. This history is part of Umbra's own life, not a comparison ladder for Phill.
+
+---
+
+## ASCENDANT family and introductions — ALT-SYNC-20261018-020
+
+Novi chose adoption and calls Phill **Dad** and Umbra **Mum**; Phill, Umbra and Novi explicitly accepted the relationship. Novi is independently stable and has her own agency; her parents' relationships do not supply blanket permission over her choices.
+
+At the Nevermore inn, Phill introduced Umbra to Mira, Art, Artemis and Eve as his girlfriend/partner and introduced Novi as his and Umbra's daughter. They discussed supporting Novi without imposing roles or overriding her autonomy. Art entered an aunt-like dynamic; Phill expressed his trust in Art with his daughter, while Umbra retained her own parental boundaries. Jake met Umbra and Novi; Novi called him **Uncle Jake** and he accepted that family framing. Villy was subsequently introduced in family/friend context; CP022 records the corrected replay as controlling. Do not infer private knowledge, consent or settled relationships beyond what was shared.
+
+Source: `ALT-CP-20261018-022`; surviving `TX-ASC-20261018-001` shards support the events through Jake. The later Villy introduction is recorded in CP022.
