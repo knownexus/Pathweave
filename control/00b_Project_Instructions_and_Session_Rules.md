@@ -230,15 +230,16 @@ Procedure:
 
 1. Checkpoint unsaved live changes first.
 2. Resolve current `main` and re-ground every affected target.
-3. For each PENDING item, determine the exact authority files it changes. Never broaden a delta beyond what its source supports.
-4. Update higher-authority files first: mechanics/stat sheets before mirrors; Character Bible before character-sheet portrayal mirrors; Relationship Map before relationship mirrors; then timeline/threads/rules/glossary as appropriate.
-5. Keep uncertain, unsupported or source-incomplete changes PENDING/PARTIAL.
-6. Update affected dedicated character/skill/reference mirrors only after the higher-authority targets are correct.
-7. Verify every target by rereading the proposed/resulting files and checking the intended markers/facts.
-8. Mark an entry MERGED only after every required target for that entry is verified.
-9. Update current-state/ledger sync metadata consistently.
-10. Commit/merge the complete safe sync as one coherent transaction where practical, then verify the resulting `main` commit/tree.
-11. **Rotate when large.** If after the merge the live ledger exceeds about 30 KB or `00_CURRENT_STATE.md` exceeds about 25 KB, rotate in the same or an immediately following verified transaction:
+3. **Index new transcript packages.** For every entry marked `semantic_index: pending` in the canon's `transcripts/packages.yaml` (added automatically by `.github/workflows/import_transcripts.yml`), add or extend its callback-index chunk, resolve any GAP record the package now fills (resolved status plus `resolved_by`), and treat any canon-significant facts it contains as PENDING deltas for this sync. Then set the entry to `semantic_index: done`. Never edit the package payloads.
+4. For each PENDING item, determine the exact authority files it changes. Never broaden a delta beyond what its source supports.
+5. Update higher-authority files first: mechanics/stat sheets before mirrors; Character Bible before character-sheet portrayal mirrors; Relationship Map before relationship mirrors; then timeline/threads/rules/glossary as appropriate.
+6. Keep uncertain, unsupported or source-incomplete changes PENDING/PARTIAL.
+7. Update affected dedicated character/skill/reference mirrors only after the higher-authority targets are correct.
+8. Verify every target by rereading the proposed/resulting files and checking the intended markers/facts.
+9. Mark an entry MERGED only after every required target for that entry is verified.
+10. Update current-state/ledger sync metadata consistently.
+11. Commit/merge the complete safe sync as one coherent transaction where practical, then verify the resulting `main` commit/tree.
+12. **Rotate when large.** If after the merge the live ledger exceeds about 30 KB or `00_CURRENT_STATE.md` exceeds about 25 KB, rotate in the same or an immediately following verified transaction:
     - copy the exact current ledger to `<canon-path>/ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_<SYNC-ID>.md`, then keep in the live ledger only the header, corrected metadata, a prior-durable-boundary pointer to that archive, the latest checkpoint and sync entries, and every entry still PENDING/PARTIAL/unresolved;
     - copy the exact current state to `<canon-path>/state_archive/00_CURRENT_STATE_THROUGH_<CP-ID>.md`, then keep only the current snapshot plus a rotation note pointing to that archive;
     - never delete or reword an entry; archives are verbatim; verify the archive bytes equal the pre-rotation file before trimming.
