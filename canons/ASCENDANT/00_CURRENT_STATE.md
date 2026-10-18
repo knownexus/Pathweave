@@ -5,9 +5,9 @@
 ## Save Metadata
 - Branch ID: **ASCENDANT** (legacy pre-rename ID: `ALT`).
 - Last checkpoint ID: `ALT-CP-20261018-022`.
-- Last fully merged safe-canon sync ID: **ALT-SYNC-20261018-019**.
-- Latest sync attempt: **ALT-SYNC-20261018-019** (`COMPLETE — CP021 exact-source semantic merge verified from TX-ASC-20261018-002`).
-- Pending ASCENDANT checkpoints: **1** (`ALT-CP-20261018-022`).
+- Last fully merged safe-canon sync ID: **ALT-SYNC-20261018-020**.
+- Latest sync attempt: **ALT-SYNC-20261018-020** (`COMPLETE — bounded CP022 promotion verified; transcript package repair remains separate`).
+- Pending ASCENDANT checkpoints: **0** (`ALT-CP-20261018-022` merged under sync020).
 - Pending coverage-repair items: **4** (`ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVERAGE-REPAIR-20261007-002`, `ALT-COVERAGE-REPAIR-20261011-005`, `ALT-COVERAGE-REPAIR-20261018-010`).
 - `ALT-COVERAGE-REPAIR-20261017-009` is now source-resolved by exact-normalized package `TX-ASC-20261018-002`; historical GAP receipts remain audit evidence of what was unavailable earlier.
 

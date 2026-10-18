@@ -2,7 +2,7 @@
 
 # MIRA (MIRAEL FEN) — STAT SHEET
 
-**Purpose:** Mira's living current mechanical state and chronological progression log, as a companion to `02_Phill_Stat_Sheet.md`. **Section 1 is maintained as current ASCENDANT live canon; Section 2 preserves progression/history. Mechanics were rechecked through ALT-CP-20261018-021 / ALT-SYNC-20261018-019; this sync made no Mira-specific mechanical change. Mira remains 349/349/349 and no B-grade evolution is established. The ALT- prefix is retained as the historical durable-ID namespace from before the story-canon rename.**
+**Purpose:** Mira's living current mechanical state and chronological progression log, as a companion to `02_Phill_Stat_Sheet.md`. **Section 1 is maintained as current ASCENDANT live canon; Section 2 preserves progression/history. Mechanics were rechecked through ALT-CP-20261018-022 / ALT-SYNC-20261018-020; this sync made no Mira-specific mechanical change. Mira remains 349/349/349 and no B-grade evolution is established. The ALT- prefix is retained as the historical durable-ID namespace from before the story-canon rename.**
 
 **Why this file exists:** the original project brief only scoped a dedicated stat sheet for Phill. Mira's mechanical information was scattered across `character_registry.md`, `stats_ledger.md` (which tracks almost exclusively Phill's changes, mentioning Mira only where their stories intersect), and the two original continuity bibles. This file consolidates it into the same format as Phill's sheet, for consistency and easy reference.
 

@@ -447,7 +447,7 @@ No Race/Class/Profession level, native attribute, resource, Free Point, Transcen
 
 ## ALT-CP-20261018-022 — Corrected transcript chronology and post-facility continuation
 **Date/session label:** 2026-10-18 chronology/source correction over the latest ASCENDANT continuation
-**Status:** `PENDING`
+**Status:** `MERGED` via `ALT-SYNC-20261018-020`
 **Previous checkpoint:** `ALT-CP-20261018-021` (MERGED via `ALT-SYNC-20261018-019`)
 **Source-order correction:** `TX-ASC-20261018-002` is earlier; `TX-ASC-20261018-001` is the later continuation despite the suffix numbering.
 **Exact source:** user-supplied `Refresh_complete_2026-10-18T01-14-34-242Z.md` / legacy import candidate `TX-ASC-20261018-001`. GitHub currently lacks the candidate's declared sixth shard in the promoted package surface; see `ALT-COVERAGE-REPAIR-20261018-010`.
@@ -490,7 +490,7 @@ No Race/Class/Profession level, native attribute, resource, Free Point, Transcen
 - The durable story endpoint is now the **Nevermore inn social gathering** after Umbra/Novi were introduced to Phill's partners, Jake and corrected-arrival Villy.
 - The transcript then moved into explicit OOC discussion of continuity/portrayal failures. Those OOC messages are not story events and do not advance the scene.
 
-### Authority targets queued
+### Authority targets (historical queue; completed under sync020)
 - `01_Character_Bible.md` — Novi independent-person/family status, Phill disclosed childhood/teaching background, and Villy portrayal correction.
 - `03_Relationship_Map.md` — Phill/Umbra/Novi family relationship plus completed partner introductions/integration.
 - `04_Timeline.md` — facility victory → teaching/floorboard exercise → adoption/independence → Nevermore partner/Jake/Villy introductions.
@@ -506,4 +506,17 @@ No Race/Class/Profession level, native attribute, resource, Free Point, Transcen
 **Chronology:** this source follows `TX-ASC-20261018-002` even though its suffix is `-001`.
 **Known repository condition:** candidate manifest declares six shards / 442 retained visible messages, but the GitHub legacy import folder currently exposes only shards 001–005; declared shard `shard-006_messages-0395-0442.md` is absent from the repository package surface.
 **Repair required:** restore the exact missing shard from the user-supplied import source, canonicalize to the validator-compliant `transcripts/sessions/2026-10-18/TX-ASC-20261018-001/` layout, mark immutable evidence-only, register it **after** `TX-ASC-20261018-002` in chronological package order, and preserve the explicit Villy-arrival retcon when deriving semantic callbacks.
-**Safety:** until repair is verified, CP022 preserves the exact session correction as PENDING and must override CP021 only for the later facts it changes; do not claim the import package is fully promoted/immutable.
+**Safety / user clarification:** Phill confirmed on 2026-10-18 that he removed the sixth shard and instructed it be ignored for the CP022 merge. The surviving source and CP022 support the bounded promotion under sync020. The package remains an import candidate and this separate repair remains PENDING; do not reconstruct the removed text or claim the package is fully promoted/immutable. Any future package treatment must respect Phill's instruction.
+
+---
+
+## ALT-SYNC-20261018-020 — CP022 bounded authority promotion
+
+**Status:** `COMPLETE` — authority and mirrors verified on GitHub at commit `1881c1a6122447235b1538ae9273dfd725d276d1`; metadata recorded in the following commit.
+**Merged checkpoint:** `ALT-CP-20261018-022`. The source order remains `TX-ASC-20261018-002` then `TX-ASC-20261018-001`.
+
+- Updated Files 01, 02, 03, 04, 05 and 08 for the completed exercise; Novi's chosen adoption, independent existence and age-17 source reference; introductions; Villy correction; Phill's disclosed background; and the current endpoint. The File 02 clarification is bounded to the demonstrated procedure and introduces no new stats, formal skill or unrestricted authority.
+- Currentized the affected Phill, Umbra, Jake, Villy and cognition fast-reference mirrors. Historical earlier checkpoints retain their original context.
+- Surviving shards of the `TX-ASC-20261018-001` import candidate support events through Jake's introduction and the Villy invitation. The later corrected Villy arrival and endpoint are promoted only at the level recorded in CP022; literal removed text was not reconstructed.
+- Phill confirmed he removed the sixth shard and instructed it be ignored for this merge. `ALT-COVERAGE-REPAIR-20261018-010` remains separately PENDING; this sync does not promote the candidate to a complete immutable package.
+- Repository validation and the targeted diff passed; each changed authority/mirror file was reread from GitHub before this status was marked MERGED. No in-story scene was advanced.
