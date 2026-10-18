@@ -11,7 +11,8 @@ REGISTRY = 'primary: ASCENDANT\nbranches:\n  ROOT:\n    path: canons/ROOT\n  ASC
 
 class StartupCheckTests(unittest.TestCase):
     def setUp(self):
-        self.files = {path: '# populated\n' for path in startup.required_paths('ASCENDANT', 'canons/ASCENDANT')}
+        self.files = {path: '# populated\n' for path in startup.required_paths('ASCENDANT', 'canons/ASCENDANT')
+                      + startup.on_demand_paths('canons/ASCENDANT')}
         self.files['control/branch_registry.yaml'] = REGISTRY
         self.files['control/00b_Project_Instructions_and_Session_Rules.md'] = '\n'.join(f'## {i}. section' for i in range(1,17))
     def read(self, path):
@@ -21,6 +22,13 @@ class StartupCheckTests(unittest.TestCase):
         result = startup.inspect_snapshot(self.read, None)
         self.assertEqual(result['canon'], 'ASCENDANT')
         self.assertIn('canons/ASCENDANT/07a_Communication_and_Knowledge_Invariants.md', result['files'])
+    def test_on_demand_files_are_verified_but_not_loaded(self):
+        result = startup.inspect_snapshot(self.read, None)
+        self.assertNotIn('canons/ASCENDANT/01_Character_Bible.md', result['files'])
+        self.assertIn('canons/ASCENDANT/01_Character_Bible.md', result['on_demand'])
+        del self.files['canons/ASCENDANT/03_Relationship_Map.md']
+        with self.assertRaisesRegex(startup.StartupError, '03_Relationship_Map'):
+            startup.inspect_snapshot(self.read, None)
     def test_missing_file_fails_closed(self):
         del self.files['canons/ASCENDANT/11_LIVE_SESSION_LEDGER.md']
         with self.assertRaisesRegex(startup.StartupError, '11_LIVE_SESSION_LEDGER'):
@@ -30,7 +38,7 @@ class StartupCheckTests(unittest.TestCase):
         with self.assertRaisesRegex(startup.StartupError, 'manual'):
             startup.inspect_snapshot(self.read, None)
     def test_explicit_branch_is_case_insensitive(self):
-        for path in startup.required_paths('ROOT', 'canons/ROOT'):
+        for path in startup.required_paths('ROOT', 'canons/ROOT') + startup.on_demand_paths('canons/ROOT'):
             self.files.setdefault(path, '# populated\n')
         self.assertEqual(startup.inspect_snapshot(self.read, 'root')['canon'], 'ROOT')
     def test_bad_registry_or_unknown_branch_fails_closed(self):
