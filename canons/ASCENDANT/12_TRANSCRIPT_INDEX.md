@@ -27,6 +27,9 @@ High-value common-ancestry package:
 | 007 | `TX-ASC-20261015-001` | 2026-10-15 | Nevermore Floors 27–32 / Scout continuity session | 1,850 retained messages; 13 preserved editorial sources → 22 retrieval shards; repairs Floor 27–31 gap and continues through Floor-32 frictionless-spar / elf-ball sync |
 | 008 | `TX-ASC-20261016-001` | 2026-10-16 | Cuddles, Authority, and Umbra second date | 935 retained messages; 14 context-coherent retrieval shards; exact CP016→CP017 source |
 | 009 | `TX-ASC-20261018-002` | 2026-10-18 | Refresh_complete_2026-10-18T01-23-15-346Z | 549 retained visible messages after conservative removal of 263 immediately repeated byte-identical capture rows; seven shards; exact source for the overnight/morning, Saelis history, cognition/Novi work, and the active facility exercise; resolves `ALT-COVERAGE-REPAIR-20261017-009` as a source-availability gap |
+| 010 | `TX-ASC-20261015-002` | 2026-10-15 | Sealed live spool 12_LIVE_RAW_TRANSCRIPT_PART4.md | 119 retained messages in 1 shard(s); sealed rotated live spool; GAP receipts inside are provenance only; semantic index pending (`[[sync]]`) |
+| 011 | `TX-ASC-20261016-002` | 2026-10-16 | Sealed live spool 12_LIVE_RAW_TRANSCRIPT_PART5.md | 25 retained messages in 1 shard(s); sealed rotated live spool; GAP receipts inside are provenance only; semantic index pending (`[[sync]]`) |
+| 012 | `TX-ASC-20261017-001` | 2026-10-17 | Sealed live spool 12_LIVE_RAW_TRANSCRIPT_PART6.md | 96 retained messages in 1 shard(s); sealed rotated live spool; GAP receipts inside are provenance only; semantic index pending (`[[sync]]`) |
 
 Resolve each package through `transcripts/packages.yaml`, then read that package's `manifest.yaml`. The package manifest is the source-of-truth for normalized payload filenames, original/source paths, ordering, byte sizes and integrity metadata.
 

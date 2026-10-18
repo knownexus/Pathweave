@@ -7,7 +7,8 @@ This directory is the canonical machine-readable organization layer for ASCENDAN
 - Package payloads are immutable retrieval shards, normally targeting about **100 retained visible messages** each. Shards never split a user/assistant exchange and may drift from the target to preserve a durable control boundary or source/context boundary.
 - Each shard is an exact byte slice of the legacy archival source recorded by `legacy_path`, `legacy_byte_start`, and `legacy_byte_end`. Concatenating all shards for one legacy source reproduces that source byte-for-byte.
 - `gaps/` contains explicit unresolved source-gap records. A gap record is provenance only and is never substitute transcript text.
-- The active live spool remains the path routed by `control/branch_registry.yaml`; it is mutable append state, not an immutable imported package and is not automatically sharded while live.
+- The active live spool remains the path routed by `control/branch_registry.yaml`; it is mutable append state, not an immutable imported package and is not automatically sharded while live. Once rotated into the registry `archive` list, `.github/workflows/import_transcripts.yml` seals it into its own `TX-*` package and the spool file becomes immutable.
+- `inbox/` receives complete chat exports; the same workflow packages them (see `inbox/README.md`). New packages carry `semantic_index: pending` until `[[sync]]` indexes them.
 - `canons/ASCENDANT/reference/transcript_callback_index/` is a derived semantic retrieval layer, not transcript evidence and not canon authority.
 
 ## Stable IDs
