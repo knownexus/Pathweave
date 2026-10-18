@@ -27,9 +27,9 @@ High-value common-ancestry package:
 | 007 | `TX-ASC-20261015-001` | 2026-10-15 | Nevermore Floors 27–32 / Scout continuity session | 1,850 retained messages; 13 preserved editorial sources → 22 retrieval shards; repairs Floor 27–31 gap and continues through Floor-32 frictionless-spar / elf-ball sync |
 | 008 | `TX-ASC-20261016-001` | 2026-10-16 | Cuddles, Authority, and Umbra second date | 935 retained messages; 14 context-coherent retrieval shards; exact CP016→CP017 source |
 | 009 | `TX-ASC-20261018-002` | 2026-10-18 | Refresh_complete_2026-10-18T01-23-15-346Z | 549 retained visible messages after conservative removal of 263 immediately repeated byte-identical capture rows; seven shards; exact source for the overnight/morning, Saelis history, cognition/Novi work, and the active facility exercise; resolves `ALT-COVERAGE-REPAIR-20261017-009` as a source-availability gap |
-| 010 | `TX-ASC-20261015-002` | 2026-10-15 | Sealed live spool 12_LIVE_RAW_TRANSCRIPT_PART4.md | 119 retained messages in 1 shard(s); sealed rotated live spool; GAP receipts inside are provenance only; semantic index pending (`[[sync]]`) |
-| 011 | `TX-ASC-20261016-002` | 2026-10-16 | Sealed live spool 12_LIVE_RAW_TRANSCRIPT_PART5.md | 25 retained messages in 1 shard(s); sealed rotated live spool; GAP receipts inside are provenance only; semantic index pending (`[[sync]]`) |
-| 012 | `TX-ASC-20261017-001` | 2026-10-17 | Sealed live spool 12_LIVE_RAW_TRANSCRIPT_PART6.md | 96 retained messages in 1 shard(s); sealed rotated live spool; GAP receipts inside are provenance only; semantic index pending (`[[sync]]`) |
+| 010 | `TX-ASC-20261015-002` | 2026-10-15 | Sealed live spool 12_LIVE_RAW_TRANSCRIPT_PART4.md | 119 retained messages; semantic indexing complete in callback chunk 032; embedded GAP receipts remain provenance only |
+| 011 | `TX-ASC-20261016-002` | 2026-10-16 | Sealed live spool 12_LIVE_RAW_TRANSCRIPT_PART5.md | 25 retained messages; semantic indexing complete in callback chunk 032 with focused routing through chunk 029 |
+| 012 | `TX-ASC-20261017-001` | 2026-10-17 | Sealed live spool 12_LIVE_RAW_TRANSCRIPT_PART6.md | 96 retained messages; semantic indexing complete in callback chunk 032 with focused routing through chunk 030 |
 
 Resolve each package through `transcripts/packages.yaml`, then read that package's `manifest.yaml`. The package manifest is the source-of-truth for normalized payload filenames, original/source paths, ordering, byte sizes and integrity metadata.
 
@@ -48,10 +48,9 @@ The immutable package layer does not replace the append-only live spool chain. R
 9. `12_LIVE_RAW_TRANSCRIPT_PART8.md` — preserved prior active spool, rotated on 2026-10-18. It begins with the prior visible transcript-completion receipt and preserves the exact subsequent Nevermore family baking / sourdough conversation through the next `/transcript` request and first visible capture-progress message. No checkpoint, canon sync or story advancement is implied by this transcript-only rotation.
 10. `12_LIVE_RAW_TRANSCRIPT_PART9.md` — **current active spool**, routed as `TX-ASC-LIVE-001` by `control/branch_registry.yaml`, rotated on 2026-10-18 during `/transcript` capture. It begins with an explicit GAP receipt for the compacted continuation unavailable to the current chat, then preserves the exact recoverable Court-academy undercover-recruit discussion beginning with `Umbra and I are going to get false identities...`, through the current `/transcript` request and visible capture-progress messages. No checkpoint, canon sync or story advancement is implied by this transcript-only rotation.
 
-For semantic retrieval, use callback chunks `029_ASCENDANT_Live_Spool_Part5_Trauma_and_Umbra.md`, `030_ASCENDANT_Live_Spool_Part6_Current_Tail.md`, and `031_ASCENDANT_20261018_Umbra_Overnight_Cognition_Facility.md`; package `TX-ASC-20261018-002` is the exact source for the source-repaired 2026-10-17/18 span. Parts 7–9 are currently raw transcript evidence pending any later semantic callback indexing/package registration. Reopen the cited raw passage/package shard before relying on a callback.
+For semantic retrieval, use callback chunks `029_ASCENDANT_Live_Spool_Part5_Trauma_and_Umbra.md`, `030_ASCENDANT_Live_Spool_Part6_Current_Tail.md`, `031_ASCENDANT_20261018_Umbra_Overnight_Cognition_Facility.md`, and `032_ASCENDANT_Sealed_Live_Spools_Parts4_to6.md`. Package `TX-ASC-20261018-002` remains the exact source for the source-repaired 2026-10-17/18 span. Packages 010–012 are semantically indexed; Parts 7–9 remain raw live-spool evidence pending any later sealed-package registration/indexing. Reopen the cited raw passage/package shard before relying on a callback.
 
 Append only to the registry-designated active spool. Imported `TX-*` packages are immutable evidence.
-
 
 ## Structured gaps
 
@@ -62,6 +61,7 @@ Append only to the registry-designated active spool. Imported `TX-*` packages ar
 | `GAP-ASC-20261007-003` | unresolved | incomplete early legacy-ALT CP001/CP002 and unrecovered CP004/CP005 literal coverage |
 | `GAP-ASC-20261015-001` | **resolved by `TX-ASC-20261015-001`** | formerly missing CP015→CP016 / Floor 27–31 literal text; exact normalized source now available |
 | `GAP-ASC-20261016-001` | **resolved by `TX-ASC-20261016-001`** | formerly missing CP016→CP017 compacted live-chat intervals; exact source now available |
+| `GAP-ASC-20261018-001` | unresolved | `ALT-COVERAGE-REPAIR-20261018-011`: compacted continuation between the final captured Part-8 boundary and the first exact Part-9 message; Part 9 preserves the explicit source receipt |
 | `ALT-COVERAGE-REPAIR-20261017-009` | **source-resolved by `TX-ASC-20261018-002`** | formerly unavailable second-date/mindscape-training literal span; exact-normalized source is now available; historical GAP receipts remain audit provenance |
 
 Gap records live under `transcripts/gaps/`. A gap record is provenance only and never substitute story text. Resolved records remain in place as audit history.
@@ -69,6 +69,8 @@ Gap records live under `transcripts/gaps/`. A gap record is provenance only and 
 Former CP009→CP010 and CP010→CP011 GAP markers are repaired by `TX-ASC-20261010-001`; do not continue describing those spans as unknown. The former CP015→CP016 / Floor 27–31 gap is repaired by `TX-ASC-20261015-001`; historical receipts describing it as unavailable are superseded for source retrieval.
 
 The former CP016→CP017 compacted intervals tracked by `ALT-COVERAGE-REPAIR-20261016-008` are repaired by `TX-ASC-20261016-001` / `GAP-ASC-20261016-001`. The later `ALT-COVERAGE-REPAIR-20261017-009` source-availability gap is repaired by exact-normalized package `TX-ASC-20261018-002`. Historical Parts 4–6 GAP receipts remain provenance evidence, but exact retrieval for those repaired spans now routes through their immutable packages.
+
+`GAP-ASC-20261018-001` remains unresolved. It may be repaired only by an exact source/export covering the missing Part-8→Part-9 continuation; checkpoint summaries, canon prose and generated memory must not be used to reconstruct literal dialogue.
 
 ## Compatibility layer
 
