@@ -88,6 +88,14 @@ Transcript/source evidence is archival evidence, not a higher canon tier.
 
 ## 4. Fresh-session startup (`[[start]]`)
 
+### Fail-closed live GitHub gate
+
+Use `control/tools/startup_check.py --emit-content` when a shell with Git and authenticated GitHub access is available. It fetches live `main` into a fresh temporary repository, verifies that the fetched commit still matches GitHub `main`, resolves the registered canon and checks the mandatory files at that commit. `--canon <ID>` selects an explicitly requested registered canon. The checker rejects an outdated local copy of itself. A PASS receipt identifies the grounding SHA, branch and files read; the `contents` output supplies the pinned files to interpret. Its structural checks cannot establish semantic consistency, actual character knowledge or scene relevance.
+
+If the checker is unavailable because the session cannot execute it, perform the equivalent gate using live GitHub tools: fetch the live index first, resolve `main` HEAD, and read the required files at that exact SHA. This is an access-method alternative, never permission to use local mirrors, cached project files, Drive, conversation memory or an earlier receipt as live authority. If the checker is available but fails, do not bypass its failure by switching methods. Report the failure and stop before in-character play. In either path, an inaccessible, missing, empty, incomplete or unreadable required file prevents startup; report the specific problem rather than substituting a snapshot. Never claim a successful check without evidence.
+
+The gate does not replace reading the current state, PENDING ledger and scene-relevant authority, or applying their knowledge and continuity rules. The assistant must inspect those contents before resuming. Preserve the SHA, branch, files read and result as a session receipt; provide it if Phill asks for a startup audit. Do not recap merely because `[[start]]` was used.
+
 Before the first in-character reply in a fresh chat:
 
 1. Read live `main:control/00_README_INDEX.md` first.
@@ -186,3 +194,96 @@ Before any persistent write:
 
 1. Resolve current `main` HEAD as `WRITE_BASE_SHA`.
 2. If it differs from the session's last grounding/write base, re-read every affected mutable target and reconcile newer changes before editing.
+3. Never overwrite a file whose blob changed since it was read; use optimistic concurrency/blob-SHA checks where available.
+4. Prefer one coherent commit for one logical maintenance operation.
+5. For multi-file syncs, branch creation, structural maintenance or other broad writes, prefer a temporary Git branch + validation + PR/merge transaction rather than a sequence of direct writes to `main`.
+6. Story-canon selection remains directory-based regardless of which temporary Git branch carries the transaction.
+7. After the write/merge, re-read the resulting commit/tree and every changed target before claiming success.
+
+If any target is uncertain or verification fails, do not mark the corresponding ledger item MERGED.
+
+---
+
+## 11. Durable quick save (`[[checkpoint]]`)
+
+A checkpoint saves the exact current endpoint without performing a full long-term canon merge.
+
+Procedure:
+
+1. Re-ground affected live files against current `main` as described above.
+2. Capture the exact current scene endpoint in the selected canon's `00_CURRENT_STATE.md`.
+3. Append a new PENDING checkpoint entry to that canon's `11_LIVE_SESSION_LEDGER.md` containing only supported canon-significant changes, mechanics, relationship/knowledge changes, thread movements, corrections, uncertainties and affected targets.
+4. Append/verify literal transcript coverage where exact visible text is available; otherwise record a precise GAP/provenance limitation rather than reconstructed prose.
+5. Preserve unrelated content and branch isolation.
+6. Commit the logical save coherently where practical.
+7. Re-read current state, ledger, transcript receipt and resulting commit/tree. Only then report checkpoint success.
+
+Do not advance the story during maintenance unless Phill separately continues it.
+
+---
+
+## 12. Full synchronization (`[[sync]]`)
+
+A sync merges every safe PENDING change into long-term authority.
+
+Procedure:
+
+1. Checkpoint unsaved live changes first.
+2. Resolve current `main` and re-ground every affected target.
+3. For each PENDING item, determine the exact authority files it changes. Never broaden a delta beyond what its source supports.
+4. Update higher-authority files first: mechanics/stat sheets before mirrors; Character Bible before character-sheet portrayal mirrors; Relationship Map before relationship mirrors; then timeline/threads/rules/glossary as appropriate.
+5. Keep uncertain, unsupported or source-incomplete changes PENDING/PARTIAL.
+6. Update affected dedicated character/skill/reference mirrors only after the higher-authority targets are correct.
+7. Verify every target by rereading the proposed/resulting files and checking the intended markers/facts.
+8. Mark an entry MERGED only after every required target for that entry is verified.
+9. Update current-state/ledger sync metadata consistently.
+10. Commit/merge the complete safe sync as one coherent transaction where practical, then verify the resulting `main` commit/tree.
+
+Transcript provenance gaps do not automatically block safe story-canon facts from merging when the facts themselves are adequately supported, but the provenance gap remains explicitly tracked until repaired.
+
+---
+
+## 13. Branch operations
+
+### Select/list
+
+Resolve canon IDs case-insensitively from `control/branch_registry.yaml`; store/use canonical IDs exactly as registered.
+
+### Create persistent story canon
+
+When Phill explicitly requests a new canon branch:
+
+1. Resolve and verify the source canon's latest durable endpoint.
+2. If the active source has unsaved events, checkpoint first.
+3. Copy the complete source mutable canon and transcript ancestry through the fork boundary into a new independent `canons/<NEW_ID>/` path.
+4. Add a registry entry with its own path/transcript mapping and any relevant reference indexes.
+5. Establish clear branch guards and fork metadata.
+6. Verify all copied targets and registry routing before selecting the new canon.
+
+Never silently include unsaved events from another chat or another story canon.
+
+### Promote PRIMARY
+
+Promotion changes only `branch_registry.yaml:primary`. It does not merge, rename, rebase, copy or delete story canons.
+
+---
+
+## 14. Non-canon mode
+
+`/noncanon` is a sandbox. Its events do not become persistent story canon, do not update persistent current state/ledger/domain files, and do not leak into character knowledge. Literal sandbox transcript may be stored in `transcripts/12b_NONCANON_RAW_TRANSCRIPT.md`.
+
+Leaving non-canon mode does not automatically import sandbox events. Import requires an explicit canon action from Phill.
+
+---
+
+## 15. Handoff and audit
+
+A full handoff should checkpoint unsaved changes, sync every safe PENDING item, verify the exact scene endpoint, then report checkpoint/sync IDs and unresolved PENDING/provenance items.
+
+A changelog/audit is read-only unless Phill explicitly asks for maintenance. It should state affected files, old → new values where useful, checkpoint range, unresolved uncertainty and verification status without inventing missing evidence.
+
+---
+
+## 16. Failure rule
+
+Never claim a checkpoint, sync, branch operation or canon write succeeded unless the resulting GitHub files/commit were reread and verified. Failed or ambiguous items remain PENDING. If GitHub live access is unavailable, persistent Pathweave roleplay stops at the last verifiable durable state rather than falling back silently to stale snapshots.

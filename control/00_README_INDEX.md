@@ -24,6 +24,8 @@ Before the first in-character reply:
 5. Check PENDING ledger entries before trusting stale long-term prose for the exact facts those entries changed.
 6. Start the chat-local transcript-tail monitor immediately after grounding. It applies in every Pathweave chat, including RP and OOC/maintenance chats.
 
+Run the fail-closed startup gate in `00b`: use `control/tools/startup_check.py --emit-content` when executable with authenticated GitHub access, or the documented equivalent live GitHub reads when script execution is unavailable. A failed available checker cannot be bypassed; no local mirror or earlier receipt substitutes for live reads. A passing structural receipt does not replace interpreting PENDING entries or scene-relevant canon.
+
 Do not assemble startup state from multiple moving revisions of `main`.
 
 For speed without weakening grounding, apply `control/00d_Runtime_Fast_Path.md`: reuse the pinned SHA, load only scene-relevant authority beyond the mandatory startup set, route older callbacks through the callback/package manifests, and fetch the smallest source shard that can answer the continuity question.
