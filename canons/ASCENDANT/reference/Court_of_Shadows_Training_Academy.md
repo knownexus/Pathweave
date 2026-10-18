@@ -283,6 +283,53 @@ Teaches:
 
 Teren is one of the instructors most likely to fail an otherwise brilliant student for planning the assassination in exquisite detail and devoting three sentences to getting home.
 
+### Sylas Orrin — Master of Shadow Arts
+
+*Added 2026-10-18 with the supplementary curriculum strands (§7A).*
+
+Teaches:
+
+- what shadows actually are: light, occlusion, mana interaction and how each differs between environments;
+- first contact and first manipulation for beginners;
+- shadow concealment and stillness;
+- shadow shaping, constructs and controlled release;
+- shadow movement where a trainee's Path genuinely supports it;
+- detecting and countering other people's shadow use;
+- shadow safety, overextension and recovery.
+
+Teaching style: patient, curious and strict about fundamentals. Sylas answers "why does it behave like that?" questions properly and then makes the student finish the exercise anyway. He records each trainee's first successful deliberate manipulation in the Academy's **First Shadow** log (§7A.4).
+
+### Talwyn Asher — Master of Arcane Craft
+
+*Added 2026-10-18 with the supplementary curriculum strands (§7A).*
+
+Teaches:
+
+- mana sensing, circulation and fine control;
+- presence and mana-signature discipline;
+- wards, alarms and magical security, from recognition through to bypass;
+- detection, scrying and tracking-magic awareness;
+- illusion and perception magic as infiltration tools;
+- casting quietly, quickly and under concealment.
+
+Talwyn's standing complaint is that powerful casters are often terrible at being unnoticed. A spell that succeeds but announces the caster to the whole building is graded as a failure.
+
+### Ilsa Marrow — Master of Court Custom & Signs
+
+*Added 2026-10-18 with the supplementary curriculum strands (§7A).*
+
+Teaches:
+
+- how the Court is organized and how its departments interact, without granting access to them;
+- Court history from the Lessons Archive;
+- Court etiquette, forms of address and conduct inside headquarters;
+- **shadowhand**, the Court's silent hand-sign language, and Court field cant;
+- contract fundamentals alongside rotating guest Judges.
+
+Ilsa's classes are where trainees learn that being quiet is a social skill as well as a physical one.
+
+The exact grades, Classes, Professions, System skills and field histories of Sylas Orrin, Talwyn Asher and Ilsa Marrow are intentionally unspecified, as for the other senior staff.
+
 ---
 
 ## 5. Established Court figures who teach without being ordinary faculty
@@ -554,6 +601,126 @@ Students normally enter a supervised field phase appropriate to their background
 Field work may include observation, support, intelligence collection, low-risk infiltration, supervised contract participation and progressively more independent responsibility.
 
 Exact Court ranks beyond already established titles are not invented by this document.
+
+---
+
+## 7A. Supplementary curriculum strands — Shadow Arts, Arcane Craft & Court Life
+
+*Added 2026-10-18 at Phill's request.*
+
+Three strands run **alongside** Blocks 0–IV instead of forming blocks of their own. Each strand has a level matched to the block a trainee is in. Strand work takes about **5–7 instruction periods a week**, which comes out of supervised-practice time, so the normal 34–42 hour workload still applies.
+
+### 7A.1 Shadow Arts strand (SHD)
+
+Taught by Sylas Orrin, mainly in Penumbra Hall (§11.20).
+
+Trainees whose Path has real shadow affinity take the full practical strand. Trainees without it take the **theory, detection and counter-shadow** content, plus whatever related practice their own abilities support. Placement follows the Block 0 baseline. Nobody is pushed into an affinity they don't have.
+
+**SHD-100 — Shadow Fundamentals** *(Block 0 introduction, then Block I)*
+
+- the physics and mana behaviour of light, occlusion and shade;
+- sensing shadows deliberately rather than by habit;
+- the beginner exercises: hold, deepen, stretch and release a shadow edge;
+- overextension signs, mana fatigue and stopping safely.
+
+**SHD-110 — Shadow Concealment** *(Block I)*
+
+Shade selection, stillness in shadow, light-source discipline, silhouettes and why darkness alone isn't concealment when an observer expects it.
+
+**SHD-120 — Shadow Perception & Counter-Shadow** *(Block I; required for everyone)*
+
+Recognizing another person's shadow use, unnatural shade, disrupting a shadow with light or mana, and the Court's own vulnerability to people who know its methods.
+
+**SHD-200 — Shadow Shaping & Constructs** *(Block II)*
+
+Tendrils, veils, obscuring fields, simple tools, holding a construct while moving, and controlled dissolution so nothing gets left behind as evidence.
+
+**SHD-210 — Shadow Movement** *(Block II; Path-dependent)*
+
+Moving through and between shadows where a trainee's abilities genuinely allow it, entry/exit validation and surfacing safely. Taught as a route-planning discipline, not a teleport.
+
+**SHD-300 — Shadows Under Pressure** *(Block III)*
+
+Shadow use in close action, ambush and compromise: speed, misdirection, breaking line of sight and keeping control while hurt or hurried.
+
+**SHD-400 — Coordinated Shadow Operations** *(Block IV)*
+
+Several shadow users in one operation: shared concealment, not giving each other away, and planning for a teammate who has no affinity.
+
+### 7A.2 Arcane Craft strand (ARC)
+
+Taught by Talwyn Asher, mainly in the Warded Casting Rooms (§11.21).
+
+Every trainee takes ARC-100 to ARC-120 at whatever level fits their abilities. Practical casting modules are adapted to each trainee's Path.
+
+**ARC-100 — Mana Sense & Control** *(Block 0 introduction, then Block I)*
+
+Mana sensing, circulation, fine control, output steadiness and control under distraction.
+
+**ARC-110 — Presence & Signature Discipline** *(Block I)*
+
+Suppressing or masking presence and mana signature, the "loud caster" problem, and keeping concealment up while doing something else.
+
+**ARC-120 — Wards & Magical Security I** *(Block I)*
+
+Recognizing wards, alarms and magical locks; what triggers them; reporting them instead of touching them.
+
+**ARC-200 — Wards & Magical Security II** *(Block II)*
+
+Bypass, suppression and deciding not to bypass. Linked to Dorian Kest's Entry & Exit work and the magical-security bypass elective.
+
+**ARC-210 — Detection, Scrying & Tracking Awareness** *(Block II)*
+
+How magical tracking, scrying and identification work against an assassin; anti-tracking and false trails.
+
+**ARC-220 — Illusion & Perception Magic** *(Block II; Path-dependent)*
+
+Small, believable illusions; perception nudges; supporting a Faces Rooms cover instead of replacing it.
+
+**ARC-300 — Concealed & Combat Casting** *(Block III)*
+
+Casting quickly, quietly and from concealment; integrating magic into ambushes and compromise drills.
+
+### 7A.3 Court Life strand (COS-060 to COS-090)
+
+Taught by Ilsa Marrow, Seris Veyra and rotating guest Judges.
+
+**COS-060 — Court Structure & Departments** *(Block 0)*
+
+What the Main Court's departments do and how trainees will eventually deal with them (contracts, records, accounting, Judges, intelligence, operations). This is **orientation, not access**.
+
+**COS-065 — Court History** *(Block 0 and Block I, fortnightly)*
+
+Lessons Archive seminars on the Court's development, notable successes and failures, and why procedures changed.
+
+**COS-070 — Contracts I: What You Are Authorized To Do** *(Block I)*
+
+Contract structure, independent Court evaluation, scope, and "the client said so" versus Court authorization. Guest Judges teach parts of it.
+
+**COS-075 — Court Etiquette & Conduct** *(Block 0)*
+
+Forms of address, conduct in headquarters, visitors, discretion in common areas and talking about work outside the Academy.
+
+**COS-080 — Shadowhand & Field Cant** *(Block 0 introduction, then Block I and onward)*
+
+The Court's silent hand-sign language and spoken field cant: alphabet, core vocabulary, operational shorthand, and signing in poor light and while moving. It's assessed as a communication skill under COS-140.
+
+**COS-090 — Conditioning & Mobility** *(all blocks; adapted to each Path)*
+
+Mobility, endurance, climbing preparation and injury prevention. It replaces "optional conditioning" for trainees whose individual plan calls for it. There's no uniform punishment drill.
+
+### 7A.4 Academy customs connected to the strands
+
+- **First Shadow log:** Sylas Orrin records each trainee's first successful deliberate shadow manipulation with the date, a short description and an instructor note. Trainees may read their own entry. It's a tradition, not a clearance.
+- **Signing supper:** once a fortnight, one dinner in the Dining Hall is spoken-word-optional and trainees practise shadowhand socially.
+- **Lamp-out practicals:** some Block I and II Shadow Arts and shadowhand sessions run in Penumbra Hall with the lights deliberately failing. They're scheduled in advance like other night or low-light work.
+
+### 7A.5 Limits of the strands
+
+- Strand modules teach technique and understanding. They don't grant System skills, Classes, affinities or titles.
+- They don't give trainees access to Umbra's Shadow Realm.
+- They don't teach private Court capabilities, Umbra's personal techniques, or hidden mechanics of gods, Primordials or the System.
+- Clearance language (§9.2) applies to strand modules exactly as it does to the core curriculum.
 
 ---
 
@@ -830,6 +997,14 @@ The Academy is demanding. It is not designed around keeping everyone chronically
 A separate Academy courtyard/garden used for exercise, quiet study, informal instruction and decompression.
 
 This is **not** the Main Court administrative courtyard previously used during the Guardian-of-the-Veil sequence and is not Umbra's private garden/residence space.
+
+### 11.20 Penumbra Hall
+
+*Added 2026-10-18.* The Shadow Arts hall. Light sources are adjustable in number, colour, direction and intensity; there are movable occluding screens and textured surfaces; and an observation gallery lets instructors watch shade behaviour without adding their own. It's used for SHD modules, shadowhand lamp-out practicals and low-light movement work.
+
+### 11.21 Warded Casting Rooms
+
+*Added 2026-10-18.* Shielded practice rooms for ARC modules, plus a short warded corridor fitted with replaceable training wards, alarms and magical locks for ARC-120/200. Containment is designed for training-level output. It isn't proof against everything a powerful entrant could do, so the safety chain still scales exercises to the actual trainee.
 
 ---
 
@@ -1130,6 +1305,7 @@ When a future scene references the Academy without needing full detail, use thes
 - The curriculum puts observation, intelligence, mission definition, infiltration, objective integrity, extraction and after-action learning on the same institutional level as killing technique.
 - The Academy preserves the principle that knowledge should outlive the operative who learned it.
 - Hostile-return searches and objective-integrity doctrine are now explicit core curriculum.
+- Three supplementary strands run alongside the blocks: **Shadow Arts (SHD)** with **Sylas Orrin** in Penumbra Hall, **Arcane Craft (ARC)** with **Talwyn Asher** in the Warded Casting Rooms, and **Court Life (COS-060 to COS-090)** with **Ilsa Marrow** (Court structure, history, contracts, etiquette, **shadowhand** sign language, conditioning). The **First Shadow log** records each trainee's first deliberate shadow manipulation.
 - Advanced deception exams may legitimately resolve to no infiltrator or insufficient evidence.
 - `Survive Your Own Assassination` is a controlled senior exercise; anonymously commissioning a real uncontrolled assassination is not accepted Academy practice.
 - Residential students normally have private sleeping rooms in small clusters, with common/study areas, medical access, dining, equipment storage and reasonable off-duty time.
@@ -1159,6 +1335,7 @@ This document intentionally does **not** establish:
 - that accounting, judges, operational departments or Umbra's residence are part of ordinary trainee circulation;
 - that every training exercise is secretly trapped;
 - that every suspicious thing is dangerous;
-- that a trainee's personal relationship with any senior Court figure grants professional access or permission.
+- that a trainee's personal relationship with any senior Court figure grants professional access or permission;
+- that any particular trainee has shadow affinity, or that the Shadow Arts and Arcane Craft strands grant System skills, affinities or Shadow Realm access.
 
 When one of these points matters in a future scene, establish it separately rather than inferring it from the Academy's existence.
