@@ -28,7 +28,9 @@ jobs:
               text = text.replace(exact, '**Status:** `MERGED — ALT-SYNC-20261018-019`\n', 1)
           p.write_text(text, encoding='utf-8')
           PY
-      - name: Validate candidate
+          rm .github/scripts/cp021_authority_promotion.py
+          rm .github/workflows/cp021_authority_promotion.yml
+      - name: Validate final candidate tree
         run: |
           git diff --check
           python .github/scripts/validate_pathweave.py
@@ -48,6 +50,7 @@ jobs:
                   canons/ASCENDANT/04_Timeline.md \
                   canons/ASCENDANT/05_Open_Threads_and_Unfinished_Business.md \
                   canons/ASCENDANT/11_LIVE_SESSION_LEDGER.md
+          git add -u .github/scripts/cp021_authority_promotion.py .github/workflows/cp021_authority_promotion.yml
           git diff --cached --quiet && exit 0
           git commit -m "promote CP021 exact transcript facts into canon authorities"
           git push origin HEAD:main
