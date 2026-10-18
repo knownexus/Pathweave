@@ -4,6 +4,17 @@
 
 **Currentized through:** ALT-CP-20261011-012 / ALT-SYNC-20261011-010.
 
+## Visual identity
+- **Height:** 189 cm.
+- **Eyes:** blue.
+- **Facial hair:** short dark stubble baseline.
+- Full detailed visual identity lock: `../../reference/Caleb_Thayne_Visual_Identity_Lock.md`.
+- Ensemble/cross-character continuity router: `../../reference/Character_Visual_Identity_Bible.md`.
+- Core appearance from Phill's approved 2026-10-18 visual reference: youthful-adult human man; tall, lean, lightly athletic build; fair/light slightly warm complexion; medium-short thick wavy/tousled dark-brown hair; longish oval-to-angular face with defined cheekbones and jaw; dark expressive brows; calm, measured, analytical presence.
+- Caleb should show believable family resemblance to Jake without being a clone: Caleb has blue normal-pupil eyes and short dark stubble; Jake has yellow-orange slit-pupil eyes and is clean-shaven.
+- **Wardrobe is not identity-locked.** The approved dark Court/judge outfit is one representative professional/combat look among several.
+- **Staff and/or glaive** are established signature weapon families when scene-appropriate. Do not infer unsupported enchantments, aura colours or item mechanics from the visual reference.
+
 ## Identity / role
 - Jake Thayne's younger brother.
 - **Judge of the Court of Shadows.**
