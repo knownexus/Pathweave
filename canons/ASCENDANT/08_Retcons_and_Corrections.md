@@ -312,3 +312,9 @@ The source-coverage defect noted under ALT-SYNC-20261004-003 was repaired from t
 - **Jake alchemy:** any ALT-generated wording implying Jake is not an exceptional alchemist is superseded. Jake is canonically an **exceptional alchemist** and recently acted as expert peer/co-instructor under Villy.
 - **RC-21 historical scope:** the old ruling that `[Stride Along the Paths Between]` is Divine remains authoritative for the Chapter-37/47/51/52a discrepancy and keeps the old Sacred `[Stride Through Connected Paths]` notification non-canon. It does **not** block the distinct later live ALT evolution after Floor 100: Divine `[Stride Along the Paths Between]` legitimately evolved to Transcendent `[Stride Through Cause and Connection]`.
 - **Jake slap timing:** the actual committed/severed timer is **17 hours 16 minutes from creation**. Phill's later spoken “24 hours and 1 second” was deliberate misinformation, not a retcon of the event.
+
+---
+
+## ALT-SYNC-20261018-020 — Villy arrival and address correction
+
+Phill explicitly discarded the first generated Villy arrival and requested a restart from Villy arriving; the replayed arrival is the controlling sequence. Do not use the discarded version for callbacks. Phill also corrected that Villy had never called him “brat”; do not establish it as Villy's form of address for Phill. Source: `ALT-CP-20261018-022`. The literal removed sixth source shard is not reconstructed.

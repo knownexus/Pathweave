@@ -36,3 +36,9 @@ Established icon: **🦋**. Private-message visibility remains participant-only 
 - Jake knows Vex is Phill and knowingly participated in preserving the hidden identity. He received a passive ghost image of Phill's human-Phill sensory presentation while Miranda perceived it as real.
 - Jake's brother-like/best-friend/chosen-family/non-romantic relationship with Phill is unchanged.
 - At the sync endpoint Jake is the subject of the `OUR GLORIOUS LEADER` propaganda desk/banner gag; latest in-story line: `I hate both of you.`
+
+---
+
+## CP022 family introduction
+
+At the Nevermore inn Jake met Umbra and Novi; Novi called him Uncle Jake and he accepted the family framing. See File 03 and `ALT-CP-20261018-022`.

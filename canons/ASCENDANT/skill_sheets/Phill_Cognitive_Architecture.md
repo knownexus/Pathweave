@@ -64,8 +64,8 @@ Exact source: `TX-ASC-20261018-002`.
 
 - Umbra consented under explicit conditions: her real knowledge/abilities remain untouched; the novice is a separate perspective; she can ask to stop; no permanent mental change without discussion; initial testing is conversational; no forced behavior or physical training at the outset.
 - The novice perspective was formed by isolating Umbra's assassin experience/integration. Memories remain present but are non-integrated, without expert instinct/competence.
-- “Novi” is only a conversational label for this novice Umbra perspective, not a separate permanent person established outside the mindscape.
-- Original Umbra remains herself while Novi exists.
+- Novi began as the conversational label for this novice Umbra perspective. She later chose a separate independence step and became an independently stable person; see Files 01 and 02 and CP022.
+- In the original demonstration, original Umbra remained herself while the novice perspective existed.
 - Foreground knowledge can be partitioned. Information told only to Novi does not automatically become foreground knowledge for original Umbra.
 - New information ultimately belongs to the same underlying person, though access/integration between perspectives may take time/skill.
 - Foreground can switch Umbra↔Novi while the other is paused.

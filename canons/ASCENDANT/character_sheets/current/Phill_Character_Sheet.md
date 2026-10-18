@@ -7,14 +7,14 @@
 ## Current roles / status
 - Founder Director of Vex Inc. Morenaga holds operational Finance; Arnold heads R&D. Finance & Audit Director remains vacant unless newer authority says otherwise.
 - Vex-chat icon: **🦊**.
-- Current persistent scene: Phill is the defender in a **150:1 relative-time mindscape facility infiltration exercise** with Umbra and the novice Umbra perspective called Novi. One intact document remains; no winner and no precise remaining-document location are established.
+- Current persistent scene: the Nevermore inn gathering after Umbra and independently existing Novi met Phill's partners, Jake and Villy. The facility exercise is complete.
 - Current mechanics: defer to File 02. Stable anchors remain **Human (C) 346 / Relentless Hunter of Desolation 349 / Crafter of Worthy Prey 343**, **9 Transcendences**, and **1,024 stable demonstrated cognitive threads**. CP021 establishes no new level, attribute, resource, skill, title or Transcendence.
 
 ## Current relationship context
 - Established romantic/intimate partners include Mira, Art, Artemis, Eve/Nevermore and Umbra.
 - Phill and Umbra are explicit boyfriend/girlfriend/partners and have mutually declared love privately and aloud. “Umby” is accepted privately for Phill.
 - After the mutual love declaration Phill stayed overnight at Umbra's explicit invitation. They changed into sleepwear, cuddled/spooned, slept, woke together, lingered and had breakfast. The source establishes affectionate nonsexual intimacy; relationship status is not blanket sexual consent.
-- Umbra wants an official partner meeting with Phill's other partners focused on boundaries, communication, consent, respect, comfort/jealousy and avoiding neglect. It remains outstanding.
+- Umbra and Novi have met Phill's partners at the Nevermore inn. Ongoing boundaries, communication and comfort remain individual matters.
 - Jake remains explicitly brother-like/best-friend/chosen-family and non-romantic.
 
 ## Domestic / ordinary-person details
@@ -34,9 +34,9 @@
 - He can project himself into a mindscape. The underlying cognition/mindscape capability was described in-session as Transcendent, but **no formal System skill name was established**. Never invent one.
 
 ## Novi / mindscape safeguards
-- “Novi” is only the conversational label for a novice cognitive perspective of Umbra inside the controlled consensual experiment, not a permanent independent person.
+- Novi began as an Umbra-derived novice perspective; she later chose and achieved stable independent existence, and chose Phill and Umbra as Dad and Mum.
 - Umbra's real knowledge/abilities remain intact. The novice perspective was produced by isolating assassin experience/integration rather than deleting memory.
-- Foreground knowledge can be partitioned between Umbra and Novi, and foreground can switch while the other is paused. New information ultimately belongs to the underlying person, though access/integration may take time or skill.
+- During the original novice-perspective experiment, foreground knowledge could be partitioned and foreground could switch while the other was paused. Do not apply the former shared-person arrangement to Novi's later independent existence.
 - Phill later enabled direct Umbra↔Novi telepathy for the exercise.
 - For the demonstrated facility scenario, mindscape time is about **150:1** relative to outside. Do not generalize that ratio as a universal mindscape limit.
 
@@ -57,7 +57,13 @@
 - When situationally voiced by the assistant, keep him brief, local, dry/playful, curious and canon-grounded; never invent his inner thoughts.
 
 ## Current open priorities
-- The facility exercise remains unresolved: one intact document remains and no winner is established.
-- Umbra's official meeting with Phill's other partners remains open.
+- The facility exercise is resolved: Umbra and Novi succeeded, and simulated injuries were cleared.
+- Umbra and Novi have met Phill's partners; continued relationship integration remains open-ended.
 - Assassination training remains active, with fundamentals explicitly preserved.
 - Other older open obligations remain governed by `05_Open_Threads_and_Unfinished_Business.md` and newer ledger/current-state entries; do not silently close them from elapsed time.
+
+---
+
+## CP022 currentization — ALT-SYNC-20261018-020
+
+Novi chose adoption and independence and calls Phill Dad and Umbra Mum. Phill's disclosed childhood background includes teacher Mr Jackson, peer teaching with Andrew and Elliot, and two teacher parents. He said neither parent told him “I'm proud of you” or “I love you” before their deaths; do not infer their feelings. Source: File 01 and CP022.

@@ -1457,3 +1457,17 @@ losed.
 11. **Document reversals:** a small shadow fox escapes with one rolled document through a door vortex. Umbra/Novi later obtain two other papers (a kitchen-consumables inventory and a document-transfer authorization), but the concealed shadow attached beneath Umbra's pouch attacks, wounds her, tears both recovered documents apart and manifests another fox/vortex.
 12. **Phill's intervention / exact endpoint:** Phill steps through, states that one document remains and he remains the defender, challenges the failure to search Novi after release, tosses Umbra a healing potion and leaves. Umbra checks then drinks it; her injuries improve. Umbra and Novi inspect one another for additional trackers and begin circling back by a different route.
 13. **Unresolved:** the exercise remains active. **One intact document remains; no winner has been established; its precise current location is not established and must not be invented.**
+
+---
+
+## ASCENDANT continuation — ALT-SYNC-20261018-020 / CP022
+
+Chronological source order is `TX-ASC-20261018-002` **before** `TX-ASC-20261018-001`; the suffixes do not define event order. The following continues after CP021's historical unresolved exercise endpoint:
+
+1. Umbra and Novi recovered the final intact document and reached the treeline with Novi alive. Phill pursued the objective genuinely and declared the mission successful. During the final escalation, Umbra used a returning dagger against Phill's arm and Phill severed his own arm at the shoulder to prevent the embedded dagger reaching his heart. The injuries were simulated and cleared after the exercise.
+2. Subsequent teaching and the floorboard exercise preceded adoption and independence. Novi chose adoption/family, asking to call Phill Dad and Umbra Mum; all three accepted.
+3. Under explicit consent, privacy and termination boundaries, the selected source-memory reference point was checked and Umbra identified it as age 17, just before she consciously began moving toward assassination. Identity preservation and safety boundaries were tested. Novi chose and activated the final step; confirmation recorded stable independent existence, identity continuity, no external sustaining authority and retained chosen familial connections. Phill, Umbra and Novi exited the mindscape; Novi existed independently in the physical world.
+4. At the Nevermore inn, Phill introduced Umbra and Novi to Mira, Art, Artemis and Eve; Jake then met them and accepted the Uncle Jake framing. Villy followed. Phill discarded the first generated Villy-arrival version and the corrected replay controls; Villy has not established “brat” as an address for Phill.
+5. The current endpoint is the Nevermore inn gathering after that corrected introduction. Subsequent continuity discussion was OOC and is not an in-world event.
+
+Source: `ALT-CP-20261018-022`; surviving `TX-ASC-20261018-001` shards provide literal evidence through the invitation to Villy. CP022 preserves the subsequent correction and endpoint; no removed source text is reconstructed.

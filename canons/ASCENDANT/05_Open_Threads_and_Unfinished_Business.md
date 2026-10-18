@@ -553,7 +553,7 @@ This overlay records current post-CP012 status for threads materially changed si
 
 ---
 
-## ASCENDANT Open-Thread Currentization — ALT-SYNC-20261017-016
+## ASCENDANT Open-Thread Currentization — ALT-SYNC-20261017-016 (historical; see sync020 below)
 - **Phill/Umbra relationship-status question — RESOLVED.** They are explicit boyfriend/girlfriend/partners and mutually love each other.
 - **Umbra Court-origin question — RESOLVED.** Umbra supplied her personal origin and founding history.
 - **Umbra partner meeting — OPEN.** Umbra wants an official meeting with Phill's other partners focused on boundaries, communication, respect, comfort and avoiding neglect. No date or format is established.
@@ -572,10 +572,10 @@ This overlay records current post-CP012 status for threads materially changed si
 - Existing open items remain unchanged unless explicitly resolved in their own authoritative section: the partner meeting with Phill's other partners, assassination-training assessment, any future controlled duel, conditional Chosen discussion and Court/Vex administrative follow-up.
 
 
-### ALT-CP-20261017-020 — Active training exercise
+### ALT-CP-20261017-020 — Training exercise at that historical checkpoint (resolved in sync020)
 - **Mindscape facility infiltration — ACTIVE / UNRESOLVED.** Phill is defender; Umbra and novice perspective Novi must recover an intact document and reach the treeline with Novi alive. Two recovered documents were destroyed by a concealed pouch-shadow; Phill said one remains. Umbra has taken a healing potion and she and Novi are circling for a new approach. Do not assume document location, mission outcome, or persistent physical consequences. Literal transcript gaps remain.
 
-## ASCENDANT Open-Thread Currentization — ALT-SYNC-20261018-019
+## ASCENDANT Open-Thread Currentization — ALT-SYNC-20261018-019 (historical; see sync020 below)
 
 **Source:** `TX-ASC-20261018-002` / `ALT-CP-20261018-021`.
 
@@ -583,3 +583,15 @@ This overlay records current post-CP012 status for threads materially changed si
 - **Assassination training — OPEN / ADVANCED IN PLANNING.** Phill still wants genuine fundamentals and explicitly wants boyfriend status to produce no softening. Umbra may calibrate stricter legitimate standards to his actual capability, but will not falsify grades, manufacture arbitrary brutality, or discard training safety for appearances.
 - **Official partner meeting including Umbra — OPEN.** The previously established meeting remains outstanding; nothing in the overnight/mindscape sequence resolves it.
 - **`ALT-COVERAGE-REPAIR-20261017-009` — SOURCE-GAP ISSUE RESOLVED, not an open story thread.** Exact-normalized package `TX-ASC-20261018-002` supplies the previously unavailable source span. Historical GAP receipts remain provenance; they do not keep the source gap open.
+
+---
+
+## ASCENDANT Open-Thread Currentization — ALT-SYNC-20261018-020
+
+- **Facility infiltration — RESOLVED.** Umbra and Novi recovered the final intact document and reached the treeline with Novi alive; Phill declared the mission successful. Simulated injuries were cleared. Do not resume the exercise as active.
+- **Umbra's partner introduction meeting — HELD.** Umbra and Novi met Phill's partners at the Nevermore inn. Ongoing communication, consent, boundaries and relationship integration remain matters for the individuals concerned; no blanket agreement or future outcome is assumed.
+- **Novi's family and independence — ESTABLISHED.** Novi chose adoption and independent existence. Her future development and decisions remain hers; no obligation or fixed trajectory is implied.
+- **Assassination training — OPEN.** The completed simulation does not close the agreed training or imply its assessment is complete.
+- **Transcript package repair `ALT-COVERAGE-REPAIR-20261018-010` — PENDING separately.** Phill has said he removed the sixth shard and instructed that it be ignored for this merge. Do not reconstruct it or claim the import candidate is a complete immutable package.
+
+Source: `ALT-CP-20261018-022` and surviving `TX-ASC-20261018-001` shards.
