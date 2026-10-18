@@ -88,6 +88,14 @@ Transcript/source evidence is archival evidence, not a higher canon tier.
 
 ## 4. Fresh-session startup (`[[start]]`)
 
+### Fail-closed live GitHub gate
+
+Use `control/tools/startup_check.py --emit-content` when a shell with Git and authenticated GitHub access is available. It fetches live `main` into a fresh temporary repository, verifies that the fetched commit still matches GitHub `main`, resolves the registered canon and checks the mandatory files at that commit. `--canon <ID>` selects an explicitly requested registered canon. The checker rejects an outdated local copy of itself. A PASS receipt identifies the grounding SHA, branch and files read; the `contents` output supplies the pinned files to interpret. Its structural checks cannot establish semantic consistency, actual character knowledge or scene relevance.
+
+If the checker is unavailable because the session cannot execute it, perform the equivalent gate using live GitHub tools: fetch the live index first, resolve `main` HEAD, and read the required files at that exact SHA. This is an access-method alternative, never permission to use local mirrors, cached project files, Drive, conversation memory or an earlier receipt as live authority. If the checker is available but fails, do not bypass its failure by switching methods. Report the failure and stop before in-character play. In either path, an inaccessible, missing, empty, incomplete or unreadable required file prevents startup; report the specific problem rather than substituting a snapshot. Never claim a successful check without evidence.
+
+The gate does not replace reading the current state, PENDING ledger and scene-relevant authority, or applying their knowledge and continuity rules. The assistant must inspect those contents before resuming. Preserve the SHA, branch, files read and result as a session receipt; provide it if Phill asks for a startup audit. Do not recap merely because `[[start]]` was used.
+
 Before the first in-character reply in a fresh chat:
 
 1. Read live `main:control/00_README_INDEX.md` first.

@@ -1,0 +1,111 @@
+#!/usr/bin/env python3
+"""Fetch Pathweave's live main into an isolated temporary Git repository.
+
+This is a structural startup gate, not a substitute for reading the returned
+canon and assessing pending entries, scene relevance, or character knowledge.
+"""
+from __future__ import annotations
+import argparse
+import hashlib
+import json
+import os
+from pathlib import Path
+import re
+import subprocess
+import sys
+import tempfile
+
+REMOTE = 'https://github.com/knownexus/Pathweave.git'
+CHECKER_PATH = 'control/tools/startup_check.py'
+CONTROL = ['control/00_README_INDEX.md', 'control/00b_Project_Instructions_and_Session_Rules.md',
+           'control/00f_Transcript_Tail_Monitor.md', 'control/branch_registry.yaml']
+CANON = ['00_CURRENT_STATE.md', '11_LIVE_SESSION_LEDGER.md', '07_Rules_and_System_Mechanics.md',
+         '01_Character_Bible.md', '02_Phill_Stat_Sheet.md', '02b_Mira_Stat_Sheet.md',
+         '03_Relationship_Map.md', '05_Open_Threads_and_Unfinished_Business.md']
+
+class StartupError(Exception):
+    pass
+
+def required_paths(canon, path):
+    result = CONTROL + [path + '/' + name for name in CANON]
+    if canon == 'ASCENDANT':
+        result.append(path + '/07a_Communication_and_Knowledge_Invariants.md')
+    return result
+
+def inspect_snapshot(read, requested):
+    registry = read('control/branch_registry.yaml')
+    primaries = re.findall(r'^primary:\s*([A-Za-z0-9_-]+)\s*$', registry, re.M)
+    if len(primaries) != 1: raise StartupError('Invalid or ambiguous registry primary')
+    block = re.search(r'^branches:\s*\n(.*?)(?=^\S|\Z)', registry, re.M | re.S)
+    if not block: raise StartupError('Missing registry branches')
+    # Parse only the registry structure needed for routing; reject ambiguity.
+    starts = list(re.finditer(r'^  ([A-Z0-9_-]+):\s*$', block.group(1), re.M))
+    branches = {}
+    for i, m in enumerate(starts):
+        part = block.group(1)[m.end():starts[i+1].start() if i+1 < len(starts) else len(block.group(1))]
+        paths = re.findall(r'^    path:\s*(\S+)\s*$', part, re.M)
+        if len(paths) != 1 or not re.fullmatch(r'canons/[A-Za-z0-9_-]+', paths[0]):
+            raise StartupError('Invalid registry path for ' + m.group(1))
+        if m.group(1) in branches: raise StartupError('Duplicate registry branch ' + m.group(1))
+        branches[m.group(1)] = paths[0]
+    canon = (requested or primaries[0]).upper()
+    if canon not in branches: raise StartupError('Unknown registry branch: ' + canon)
+    contents = {}
+    for path in required_paths(canon, branches[canon]):
+        content = registry if path == 'control/branch_registry.yaml' else read(path)
+        if not content.strip(): raise StartupError('Empty required file: ' + path)
+        contents[path] = content
+    manual = contents['control/00b_Project_Instructions_and_Session_Rules.md']
+    if any(not re.search(r'^## ' + str(i) + r'\.', manual, re.M) for i in range(1, 17)):
+        raise StartupError('Operating manual is incomplete: expected sections 1–16')
+    return {'canon': canon, 'canon_path': branches[canon], 'files': contents}
+
+def git(repo, *args):
+    env = os.environ.copy()
+    env['GIT_TERMINAL_PROMPT'] = '0'
+    try:
+        result = subprocess.run(['git', *args], cwd=repo, env=env, stdout=subprocess.PIPE,
+                                stderr=subprocess.PIPE, timeout=90, check=False)
+    except (OSError, subprocess.TimeoutExpired) as exc:
+        raise StartupError('Git unavailable or timed out: ' + str(exc)) from exc
+    if result.returncode:
+        raise StartupError('Git operation failed: ' + ' '.join(args[:2]))
+    return result.stdout
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--canon', help='Explicit registered canon; otherwise use live primary')
+    parser.add_argument('--emit-content', action='store_true', help='Include exact UTF-8 file contents in JSON')
+    args = parser.parse_args()
+    try:
+        with tempfile.TemporaryDirectory(prefix='pathweave-start-') as directory:
+            git(directory, 'init', '--quiet', '--bare')
+            git(directory, 'fetch', '--quiet', '--depth=1', REMOTE, 'refs/heads/main')
+            sha = git(directory, 'rev-parse', 'FETCH_HEAD^{commit}').decode('ascii').strip()
+            if not re.fullmatch(r'[0-9a-f]{40}', sha): raise StartupError('Invalid fetched commit SHA')
+            head = git(directory, 'ls-remote', REMOTE, 'refs/heads/main').decode('ascii').strip().split()
+            if len(head) != 2 or head[0] != sha or head[1] != 'refs/heads/main':
+                raise StartupError('GitHub main changed during startup; retry from the new head')
+            def read(path):
+                try: raw = git(directory, 'show', sha + ':' + path)
+                except StartupError as exc: raise StartupError('Missing or unreadable required file: ' + path) from exc
+                try: return raw.decode('utf-8')
+                except UnicodeDecodeError as exc: raise StartupError('Invalid UTF-8 in ' + path) from exc
+            # The runtime index is the first project file read at the pinned SHA.
+            read('control/00_README_INDEX.md')
+            live_checker = read(CHECKER_PATH)
+            if Path(__file__).read_text(encoding='utf-8') != live_checker.replace('\r\n', '\n'):
+                raise StartupError('Local checker differs from GitHub at the pinned commit; update it before retrying')
+            data = inspect_snapshot(read, args.canon)
+            receipt = {'status': 'PASS', 'repository': 'knownexus/Pathweave', 'ref': 'main',
+                       'grounding_sha': sha, 'canon': data['canon'], 'canon_path': data['canon_path'],
+                       'files': [{'path': p, 'sha256': hashlib.sha256(c.encode('utf-8')).hexdigest()} for p,c in data['files'].items()],
+                       'scope': 'Structural check only; read and interpret the pinned files and relevant scene canon.'}
+            if args.emit_content: receipt['contents'] = data['files']
+            print(json.dumps(receipt, ensure_ascii=False))
+            return 0
+    except StartupError as exc:
+        print(json.dumps({'status': 'FAIL', 'error': str(exc)}), file=sys.stderr)
+        return 1
+
+if __name__ == '__main__': sys.exit(main())

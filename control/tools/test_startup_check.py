@@ -1,0 +1,41 @@
+import importlib.util
+from pathlib import Path
+import unittest
+
+MODULE = Path(__file__).with_name('startup_check.py')
+spec = importlib.util.spec_from_file_location('startup_check', MODULE)
+startup = importlib.util.module_from_spec(spec)
+spec.loader.exec_module(startup)
+
+REGISTRY = 'primary: ASCENDANT\nbranches:\n  ROOT:\n    path: canons/ROOT\n  ASCENDANT:\n    path: canons/ASCENDANT\n'
+
+class StartupCheckTests(unittest.TestCase):
+    def setUp(self):
+        self.files = {path: '# populated\n' for path in startup.required_paths('ASCENDANT', 'canons/ASCENDANT')}
+        self.files['control/branch_registry.yaml'] = REGISTRY
+        self.files['control/00b_Project_Instructions_and_Session_Rules.md'] = '\n'.join(f'## {i}. section' for i in range(1,17))
+    def read(self, path):
+        if path not in self.files: raise startup.StartupError('Missing required file: ' + path)
+        return self.files[path]
+    def test_resolves_primary_and_reads_mandatory_files(self):
+        result = startup.inspect_snapshot(self.read, None)
+        self.assertEqual(result['canon'], 'ASCENDANT')
+        self.assertIn('canons/ASCENDANT/07a_Communication_and_Knowledge_Invariants.md', result['files'])
+    def test_missing_file_fails_closed(self):
+        del self.files['canons/ASCENDANT/11_LIVE_SESSION_LEDGER.md']
+        with self.assertRaisesRegex(startup.StartupError, '11_LIVE_SESSION_LEDGER'):
+            startup.inspect_snapshot(self.read, None)
+    def test_truncated_manual_fails_closed(self):
+        self.files['control/00b_Project_Instructions_and_Session_Rules.md'] = '## 1. section\n## 10. section'
+        with self.assertRaisesRegex(startup.StartupError, 'manual'):
+            startup.inspect_snapshot(self.read, None)
+    def test_explicit_branch_is_case_insensitive(self):
+        for path in startup.required_paths('ROOT', 'canons/ROOT'):
+            self.files.setdefault(path, '# populated\n')
+        self.assertEqual(startup.inspect_snapshot(self.read, 'root')['canon'], 'ROOT')
+    def test_bad_registry_or_unknown_branch_fails_closed(self):
+        with self.assertRaises(startup.StartupError): startup.inspect_snapshot(self.read, 'UNKNOWN')
+        self.files['control/branch_registry.yaml'] = 'primary: ASCENDANT\nbranches:\n  ASCENDANT:\n    path: ../escape\n'
+        with self.assertRaises(startup.StartupError): startup.inspect_snapshot(self.read, None)
+
+if __name__ == '__main__': unittest.main()
