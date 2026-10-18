@@ -4,12 +4,13 @@
 
 **Mirror only. File `02_Phill_Stat_Sheet.md` controls exact mechanics.**
 
-**Currentized through:** `ALT-CP-20261011-013 / ALT-SYNC-20261011-011` (legacy-prefix durable IDs retained after the ASCENDANT rename).
+**Currentized through:** `ALT-CP-20261018-021` (PENDING long-term merge; exact source `TX-ASC-20261018-002`).
 
 ## Current demonstrated operating point
 
 - **1,024 concurrent cognitive threads stable** in current ASCENDANT canon.
 - Earlier durable state: 512 stable distinct threads, with higher counts possible at increasing cost before later advancement.
+- CP021 does **not** establish a higher stable thread count.
 - Thread count is not itself a named System skill/title unless an explicit System notification says otherwise.
 
 ## Width → depth development
@@ -29,6 +30,53 @@ This is a demonstrated cognitive/combat improvement, not permission to treat one
 Phill learned to transfer meaningful state/context between cognitive substrates/threads so a process can continue without restarting from zero when a particular thread/substrate fatigues or changes.
 
 Do not narrate this as literal duplication of persons or memories into independent people unless a separate mechanic explicitly establishes that.
+
+## Deliberate memory / experience partitioning — CP021
+
+Exact source: `TX-ASC-20261018-002`.
+
+- Phill can intentionally isolate portions of his own processing, memories, expertise or integrated instinct so deliberate access is required. His analogy is an archived document rather than something left on the desk.
+- For Phill himself, reconciliation/restoration is effectively immediate because of practice.
+- Isolated abilities/instincts do not spontaneously leak back. Restoration is conscious or follows a defined contingency/trigger.
+- This can be used to stop powers/stats/experience from becoming crutches and to force genuine fundamentals learning.
+
+### Voluntary usable-limit restriction
+- Phill can voluntarily constrain what he perceives as his usable limits so an apparent “full effort” remains below his actual capacity.
+- This is a cognition/training constraint. It does **not** genuinely reduce his body's durability, endurance or underlying physical capability, and it is not license to fake fatigue or injury that the body does not have.
+
+### Willing-subject application
+- With a willing/non-resistant subject, Phill can construct a comparable experience/memory-integration partition with roughly **10 seconds of active focus** in the demonstrated case.
+- Phill defines the partition's construction/scope and any restoration trigger.
+- Where such a trigger is configured, the subject can restore by genuinely intending it; this does not mean the subject constructed or can freely redefine the partition.
+- Treat the ten-second demonstration as an observed operating point, not a universal minimum/maximum absent further source.
+
+### Novice-thread use on Phill
+- Phill can assign one of his own parallel cognition threads a deliberately novice perspective while his other processing retains expertise.
+- He can then question/train that novice perspective to test whether an explanation really works for a beginner.
+- This is **novice-Phill**, not a generic or universally representative novice mind.
+
+### Facilitating a novice perspective in another person
+- Phill cannot intrinsically create an independent parallel beginner perspective in someone else from nothing.
+- With a willing other person he can facilitate the structure while serving as a bridge through sustained physical contact. Head contact is easier; hand-holding can work.
+- This is consent-scoped and subject-specific. Do not generalize it into unrestricted mind editing.
+
+## Novi demonstration — novice Umbra perspective
+
+- Umbra consented under explicit conditions: her real knowledge/abilities remain untouched; the novice is a separate perspective; she can ask to stop; no permanent mental change without discussion; initial testing is conversational; no forced behavior or physical training at the outset.
+- The novice perspective was formed by isolating Umbra's assassin experience/integration. Memories remain present but are non-integrated, without expert instinct/competence.
+- “Novi” is only a conversational label for this novice Umbra perspective, not a separate permanent person established outside the mindscape.
+- Original Umbra remains herself while Novi exists.
+- Foreground knowledge can be partitioned. Information told only to Novi does not automatically become foreground knowledge for original Umbra.
+- New information ultimately belongs to the same underlying person, though access/integration between perspectives may take time/skill.
+- Foreground can switch Umbra↔Novi while the other is paused.
+- Phill later enabled direct Umbra↔Novi telepathy for the exercise.
+- Multiple simultaneous fully independent perspectives are difficult; do not extrapolate effortless unlimited partitioning.
+
+## Mindscape capability and demonstrated time ratio
+
+- Phill can project himself into a mindscape.
+- The underlying cognition/mindscape capability was described in-session as **Transcendent**, but **no formal System skill name is established**. Never invent one.
+- The facility scenario runs at about **150:1 relative time** in the demonstrated setup. Do not turn that scenario ratio into a universal maximum, minimum or default.
 
 ## General decision architecture
 
@@ -71,11 +119,12 @@ A causal relationship does not automatically imply temporal synchronization. Cha
 
 ## Portrayal safeguard
 
-Do not use Phill's high thread count as a narrative excuse to:
+Do not use Phill's high thread count or partitioning capability as a narrative excuse to:
 - know hidden character information;
 - instantly solve every problem;
 - invent exact mechanics absent source;
 - eliminate uncertainty;
+- override another person's consent or agency;
 - replace player choice with “his threads decided.”
 
 Phill remains user-controlled for meaningful decisions, and cognition expands processing capability rather than transferring narrative agency to the assistant.
