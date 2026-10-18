@@ -211,7 +211,7 @@ A checkpoint saves the exact current endpoint without performing a full long-ter
 Procedure:
 
 1. Re-ground affected live files against current `main` as described above.
-2. Capture the exact current scene endpoint in the selected canon's `00_CURRENT_STATE.md`.
+2. Capture the exact current scene endpoint in the selected canon's `00_CURRENT_STATE.md`. Rewrite it as the current snapshot; do not append dated currentization sections below the existing state.
 3. Append a new PENDING checkpoint entry to that canon's `11_LIVE_SESSION_LEDGER.md` containing only supported canon-significant changes, mechanics, relationship/knowledge changes, thread movements, corrections, uncertainties and affected targets.
 4. Append/verify literal transcript coverage where exact visible text is available; otherwise record a precise GAP/provenance limitation rather than reconstructed prose.
 5. Preserve unrelated content and branch isolation.
@@ -238,6 +238,11 @@ Procedure:
 8. Mark an entry MERGED only after every required target for that entry is verified.
 9. Update current-state/ledger sync metadata consistently.
 10. Commit/merge the complete safe sync as one coherent transaction where practical, then verify the resulting `main` commit/tree.
+11. **Rotate when large.** If after the merge the live ledger exceeds about 30 KB or `00_CURRENT_STATE.md` exceeds about 25 KB, rotate in the same or an immediately following verified transaction:
+    - copy the exact current ledger to `<canon-path>/ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_<SYNC-ID>.md`, then keep in the live ledger only the header, corrected metadata, a prior-durable-boundary pointer to that archive, the latest checkpoint and sync entries, and every entry still PENDING/PARTIAL/unresolved;
+    - copy the exact current state to `<canon-path>/state_archive/00_CURRENT_STATE_THROUGH_<CP-ID>.md`, then keep only the current snapshot plus a rotation note pointing to that archive;
+    - never delete or reword an entry; archives are verbatim; verify the archive bytes equal the pre-rotation file before trimming.
+    CI enforces a 150 KB budget on the startup core set (`.github/scripts/validate_pathweave.py`); a budget failure means this rotation is overdue.
 
 Transcript provenance gaps do not automatically block safe story-canon facts from merging when the facts themselves are adequately supported, but the provenance gap remains explicitly tracked until repaired.
 
