@@ -2,7 +2,7 @@
 
 **Authority:** fast-reference mirror only. `01_Character_Bible.md` controls portrayal/knowledge and `03_Relationship_Map.md` controls relationship status.
 
-**Currentized through:** ALT-CP-20261017-019 / ALT-SYNC-20261017-017.
+**Currentized through:** ALT-CP-20261018-021 (PENDING long-term merge; exact source `TX-ASC-20261018-002`).
 
 ## Identity / role
 - Dark elf.
@@ -14,6 +14,7 @@
 - Predatory assassin mindset; competitive and actively resistant; acknowledges clean losses.
 - Attraction to Phill is explicit but never means automatic agreement, obedience or loss of agency.
 - Can be playful/affectionate in private without becoming generically soft.
+- Her occasional loneliness is ordinary peer-companionship loneliness, not constant misery: wanting someone with whom she can complain about a book ending, a day, or a favorite chair without worship, audience expectations or favor-seeking.
 
 ## Phill relationship
 - Mutual attraction and affection; two dates have progressed into an explicit relationship.
@@ -21,6 +22,15 @@
 - Knows Phill has multiple partners and rejects secrecy, side-arrangement framing, “stealing” him, or being an exception negotiated around existing relationships.
 - “Umby” accepted **for Phill only**.
 - Explicitly rejected being categorized as prey.
+- After their mutual love declaration, Umbra explicitly wanted Phill to stay the night, sleep beside her and wake with her. The overnight was affectionate and nonsexual: sleepwear, cuddling/spooning, sleep, waking together, lingering and breakfast. No blanket sexual consent or automatic escalation was created.
+
+## Romantic history
+- Umbra's most recent prior romantic love was a little over **40,000 years ago**, depending on where the end is counted.
+- **Saelis** was a dark-elf scholar of vanished civilizations. They met after the Court already existed and Umbra was already the Mistress / god-level.
+- Saelis disliked Umbra silently appearing and repeatedly insisted she “use the front door.” The relationship lasted a little over **600 years**.
+- They separated kindly rather than through betrayal: Saelis wanted sustained travel, while Umbra would not abandon her responsibilities; long-distance did not work for them.
+- Saelis died centuries later. Umbra learned through a posthumous letter.
+- Umbra had other meaningful relationships before Saelis, some brief and some lasting centuries. Do **not** portray her as romantically frozen or as having waited forty thousand years for Phill.
 
 ## Trust / fight history
 - Phill won the bounded Divine-Realm security test and both subsequent serious pursuit spars.
@@ -38,6 +48,7 @@
 ## Knowledge boundaries
 - Knows Phill has multiple partners and broad good communication with them; does not know private partner-chat wording unless told.
 - Knows only observed/disclosed portions of Phill's mechanics, not hidden skill text or internal architecture by inference alone.
+- The novice perspective called **Novi** is a consensually constructed novice cognitive perspective of Umbra inside Phill's controlled mindscape work, not a permanent separate person. Information can be foreground-partitioned between Umbra and Novi; do not let original Umbra automatically know something told only to Novi unless later integrated/shared.
 
 
 ---
@@ -63,3 +74,13 @@
 
 ### Live training portrayal note — ALT-CP-20261017-020
 During Phill's ongoing 150:1 mindscape infiltration exercise, Umbra recognized her failure to search Novi after release from enemy custody. A hidden pouch-shadow wounded her and destroyed two documents. Phill supplied a healing potion and confirmed one document remained; after checking the potion, Umbra drank it and began a more cautious approach with Novi. She is still an active opponent in the simulation; no outcome has been established. Novi is an embodied novice cognitive perspective within the exercise, not a permanent separate person established outside it.
+
+---
+
+## Currentization — ALT-CP-20261018-021
+- **Overnight/morning:** Phill stayed the night at Umbra's explicit invitation after their mutual love declaration. They changed into sleepwear, cuddled/spooned, slept, woke together, lingered, and had breakfast. The source establishes affectionate nonsexual intimacy only.
+- **Training boundary:** Phill explicitly asked Umbra not to soften assassination training because he is her boyfriend or high-status. Umbra retains fundamentals, ordinary mistakes, pacing/restraint and team-function learning; private work may inspect and improve rather than skip foundations.
+- **Saelis / prior relationships:** preserve the history above and the fact that Saelis was not Umbra's only meaningful relationship before Phill.
+- **Novi:** novice perspective remains Umbra, with assassin experience/integration isolated rather than erased. Original Umbra remains herself while Novi exists. The label is conversational, not a new permanent personhood finding.
+- **Current exercise:** the 150:1 facility infiltration remains active. Umbra and Novi have completed a mutual tracker sweep and are circling back by a different route. One intact document remains; no winner and no precise remaining-document location are established.
+- **Source:** `TX-ASC-20261018-002`; use its seven immutable shards for exact callbacks rather than the older live-spool GAP wording.
