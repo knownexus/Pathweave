@@ -24,7 +24,7 @@ Before the first in-character reply:
 5. Check PENDING ledger entries before trusting stale long-term prose for the exact facts those entries changed.
 6. Start the chat-local transcript-tail monitor immediately after grounding. It applies in every Pathweave chat, including RP and OOC/maintenance chats.
 
-Run the fail-closed startup gate in `00b`: use `control/tools/startup_check.py --emit-content` when executable with authenticated GitHub access, or the documented equivalent live GitHub reads when script execution is unavailable. A failed available checker cannot be bypassed; no local mirror or earlier receipt substitutes for live reads. A passing structural receipt does not replace interpreting PENDING entries or scene-relevant canon.
+Run the fail-closed startup gate in `00b`: use `control/tools/startup_check.py --emit-content` when executable with authenticated GitHub access, or the documented equivalent live GitHub reads when script execution is unavailable. Its emitted contents are the core startup set; the larger authority files are verified and listed as `on_demand` for scene-relevant reads at the same SHA. A failed available checker cannot be bypassed; no local mirror or earlier receipt substitutes for live reads. A passing structural receipt does not replace interpreting PENDING entries or scene-relevant canon.
 
 Do not assemble startup state from multiple moving revisions of `main`.
 
@@ -40,7 +40,7 @@ The transcript-tail monitor is mandatory project-wide runtime behavior. At rough
 4. `04_Timeline.md`.
 5. `05_Open_Threads_and_Unfinished_Business.md` / `06_Resolved_Threads.md`.
 6. `08_Retcons_and_Corrections.md`.
-7. `07_Rules_and_System_Mechanics.md`.
+7. `07_Rules_and_System_Mechanics.md` (ASCENDANT: core operating rules, with its mechanics catalogue in `07b_Mechanics_Reference.md` at the same tier).
 8. `10_World_Glossary.md`.
 9. `chapters/` — exact historical events/dialogue; original raw source wins for forensic exactness.
 10. `summaries/` — convenience only; chapters win conflicts.

@@ -19,9 +19,10 @@ REMOTE = 'https://github.com/knownexus/Pathweave.git'
 CHECKER_PATH = 'control/tools/startup_check.py'
 CONTROL = ['control/00_README_INDEX.md', 'control/00b_Project_Instructions_and_Session_Rules.md',
            'control/00f_Transcript_Tail_Monitor.md', 'control/branch_registry.yaml']
-CANON = ['00_CURRENT_STATE.md', '11_LIVE_SESSION_LEDGER.md', '07_Rules_and_System_Mechanics.md',
-         '01_Character_Bible.md', '02_Phill_Stat_Sheet.md', '02b_Mira_Stat_Sheet.md',
-         '03_Relationship_Map.md', '05_Open_Threads_and_Unfinished_Business.md']
+CANON = ['00_CURRENT_STATE.md', '11_LIVE_SESSION_LEDGER.md', '07_Rules_and_System_Mechanics.md']
+# Verified present at the pinned SHA but loaded only when the scene needs them (00d fast path).
+ON_DEMAND = ['01_Character_Bible.md', '02_Phill_Stat_Sheet.md', '02b_Mira_Stat_Sheet.md',
+             '03_Relationship_Map.md', '05_Open_Threads_and_Unfinished_Business.md']
 
 class StartupError(Exception):
     pass
@@ -30,6 +31,12 @@ def required_paths(canon, path):
     result = CONTROL + [path + '/' + name for name in CANON]
     if canon == 'ASCENDANT':
         result.append(path + '/07a_Communication_and_Knowledge_Invariants.md')
+    return result
+
+def on_demand_paths(canon, path):
+    result = [path + '/' + name for name in ON_DEMAND]
+    if canon == 'ASCENDANT':
+        result.append(path + '/07b_Mechanics_Reference.md')
     return result
 
 def inspect_snapshot(read, requested):
@@ -55,10 +62,15 @@ def inspect_snapshot(read, requested):
         content = registry if path == 'control/branch_registry.yaml' else read(path)
         if not content.strip(): raise StartupError('Empty required file: ' + path)
         contents[path] = content
+    on_demand = {}
+    for path in on_demand_paths(canon, branches[canon]):
+        content = read(path)
+        if not content.strip(): raise StartupError('Empty required file: ' + path)
+        on_demand[path] = content
     manual = contents['control/00b_Project_Instructions_and_Session_Rules.md']
     if any(not re.search(r'^## ' + str(i) + r'\.', manual, re.M) for i in range(1, 17)):
         raise StartupError('Operating manual is incomplete: expected sections 1–16')
-    return {'canon': canon, 'canon_path': branches[canon], 'files': contents}
+    return {'canon': canon, 'canon_path': branches[canon], 'files': contents, 'on_demand': on_demand}
 
 def git(repo, *args):
     env = os.environ.copy()
@@ -76,6 +88,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--canon', help='Explicit registered canon; otherwise use live primary')
     parser.add_argument('--emit-content', action='store_true', help='Include exact UTF-8 file contents in JSON')
+    parser.add_argument('--full', action='store_true', help='With --emit-content, also include on-demand authority files')
     args = parser.parse_args()
     try:
         with tempfile.TemporaryDirectory(prefix='pathweave-start-') as directory:
@@ -100,8 +113,10 @@ def main():
             receipt = {'status': 'PASS', 'repository': 'knownexus/Pathweave', 'ref': 'main',
                        'grounding_sha': sha, 'canon': data['canon'], 'canon_path': data['canon_path'],
                        'files': [{'path': p, 'sha256': hashlib.sha256(c.encode('utf-8')).hexdigest()} for p,c in data['files'].items()],
-                       'scope': 'Structural check only; read and interpret the pinned files and relevant scene canon.'}
-            if args.emit_content: receipt['contents'] = data['files']
+                       'on_demand': [{'path': p, 'sha256': hashlib.sha256(c.encode('utf-8')).hexdigest()} for p,c in data['on_demand'].items()],
+                       'scope': 'Structural check only; read and interpret the pinned files, then load on_demand files at the same SHA when the scene needs them.'}
+            if args.emit_content:
+                receipt['contents'] = dict(data['files'], **data['on_demand']) if args.full else data['files']
             print(json.dumps(receipt, ensure_ascii=True))
             return 0
     except StartupError as exc:
