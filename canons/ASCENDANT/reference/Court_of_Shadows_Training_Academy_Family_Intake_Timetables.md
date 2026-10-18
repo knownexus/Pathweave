@@ -36,6 +36,10 @@
   - off duty after 20:00 unless a night exercise is scheduled.
 - **Workload:** about 38–41 structured hours a week, within the Academy's 34–42 norm.
 
+### 1.0 Timetable images
+
+Colour-coded PNG versions of every grid are in `images/family_intake_timetables/`, one per person per week. In the images, purple cells are the ◐ split periods.
+
 ### 1.1 New curriculum used in these timetables
 
 These were added to the parent Academy reference (§7A) with this revision:
@@ -71,6 +75,8 @@ From the agreed plan in the transcript:
 ---
 
 ## 2. Phill
+
+**Timetable images:** [Week 1](images/family_intake_timetables/phill_week1.png) · [Week 2](images/family_intake_timetables/phill_week2.png) · [Week 3](images/family_intake_timetables/phill_week3.png) · [Week 4](images/family_intake_timetables/phill_week4.png) · [Block I default week](images/family_intake_timetables/phill_block1_default_week.png)
 
 **Profile:**
 - Restricted: combat experience, assassin-relevant experience, shadow manipulation, concealed abilities, and the **memory** that anything is concealed.
@@ -153,6 +159,8 @@ From the agreed plan in the transcript:
 
 ## 3. Jake Thayne
 
+**Timetable images:** [Week 1](images/family_intake_timetables/jake_week1.png) · [Week 2](images/family_intake_timetables/jake_week2.png) · [Week 3](images/family_intake_timetables/jake_week3.png) · [Week 4](images/family_intake_timetables/jake_week4.png) · [Block I default week](images/family_intake_timetables/jake_block1_default_week.png)
+
 **Profile:**
 - Restricted: access to learned combat experience.
 - Retained: temperament, intelligence, relationships, and judgment outside the restricted domain.
@@ -232,6 +240,8 @@ From the agreed plan in the transcript:
 ---
 
 ## 4. Caleb Thayne
+
+**Timetable images:** [Week 1](images/family_intake_timetables/caleb_week1.png) · [Week 2](images/family_intake_timetables/caleb_week2.png) · [Week 3](images/family_intake_timetables/caleb_week3.png) · [Week 4](images/family_intake_timetables/caleb_week4.png) · [Block I default week](images/family_intake_timetables/caleb_block1_default_week.png)
 
 **Profile:**
 - Restricted: accumulated combat experience.
@@ -313,6 +323,8 @@ From the agreed plan in the transcript:
 ---
 
 ## 5. Umbra
+
+**Timetable images:** [Week 1](images/family_intake_timetables/umbra_week1.png) · [Week 2](images/family_intake_timetables/umbra_week2.png) · [Week 3](images/family_intake_timetables/umbra_week3.png) · [Week 4](images/family_intake_timetables/umbra_week4.png) · [Block I default week](images/family_intake_timetables/umbra_block1_default_week.png)
 
 **Profile:**
 - Restricted: access to accumulated combat experience. Her memory is **not** restricted.
