@@ -4,6 +4,16 @@
 
 **Currentized through:** ALT-CP-20261010-011 / ALT-SYNC-20261010-009.
 
+## Visual identity
+- **Height:** 185 cm.
+- **Eyes:** brown.
+- Approved normal-humanoid visual lock: `../../reference/Aeon_Clok_Visual_Identity_Lock.md`.
+- Core appearance from Phill's approved 2026-10-18 reference: youthful-adult human-presenting man; slender, long-limbed build; fair/light complexion with subtle freckles; medium-length vivid copper-red/auburn-red wavy-tousled hair; clean-shaven long narrow oval-to-angular face; thin understated rectangular/soft-rectangular glasses.
+- Aeon's baseline should read refined, cerebral, patient and physically unassuming rather than muscular, regal or overtly divine.
+- A small mechanical pocket watch/timepiece remains his strongest recurring personal prop and established thinking habit. Do not infer that it is the source of his Time powers or assign unsupported mechanics to it.
+- **Wardrobe is not identity-locked.** The approved dark tailored three-piece suit is one representative professional outfit only. Aeon owns/uses scene-appropriate clothing; preserve the restrained elegant visual language without forcing the same suit into every scene.
+- Avoid turning his ordinary presentation into steampunk spectacle or permanent time-magic VFX. Clock halos, floating watches/gears, glowing temporal eyes and similar effects are scene-specific only when established.
+
 ## Current roles
 - Legal & Governance Executive, Vex Inc.
 - Head of Editing, Vex Publishing.
