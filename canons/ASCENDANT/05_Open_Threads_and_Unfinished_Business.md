@@ -46,7 +46,7 @@ Statuses used: **OPEN** (actively unresolved, likely to matter), **STALLED** (no
 
 3. **Blue's armor chest piece for Mira (Leonard-blazon).** Status: **STALLED.** Started/last touched ch.2 (seg004). Phill designed it, Mira approved and asked him to make it; never shown crafted anywhere in the subsequent 140 segments.
 
-4. **Bruce the bat's equipment (flight harness, chest guard, helmet) / "Mecha Bruce"/"Project Battle Bat."** Status: **STALLED.** Started ch.2 (seg004), escalated into a semi-serious mana-tech concept ch. area seg021-024, "nothing built yet." No further mention afterward.
+4. **Bruce the bat's equipment (flight harness, chest guard, helmet) / "Mecha Bruce"/"Project Battle Bat."** Status: **STALLED.** Started/last touched ch.2 (seg004), escalated into a semi-serious mana-tech concept ch. area seg021-024, "nothing built yet." No further mention afterward.
 
 5. **Basilisk-hide crafting requests (quiver reinforcement, shoulder guard, Thornback-spine arrows).** Status: **STALLED.** Started/last touched ch.1 (seg001). Materials harvested, never shown crafted.
 
@@ -574,3 +574,16 @@ This overlay records current post-CP012 status for threads materially changed si
 
 ### ALT-CP-20261017-020 — Active training exercise
 - **Mindscape facility infiltration — ACTIVE / UNRESOLVED.** Phill is defender; Umbra and novice perspective Novi must recover an intact document and reach the treeline with Novi alive. Two recovered documents were destroyed by a concealed pouch-shadow; Phill said one remains. Umbra has taken a healing potion and she and Novi are circling for a new approach. Do not assume document location, mission outcome, or persistent physical consequences. Literal transcript gaps remain.
+
+---
+
+## ASCENDANT Open-Thread Currentization — ALT-SYNC-20261018-019
+
+**Source:** exact-normalized `TX-ASC-20261018-002`, promoting `ALT-CP-20261018-021`.
+
+- **Mindscape facility infiltration — ACTIVE / UNRESOLVED.** The objective remains one intact document delivered to the treeline/outside with Novi alive. Umbra and Novi are circling back by a different route after checking one another for additional trackers. One intact document remains in play. **No winner is established.** Detection alone is not automatic loss.
+- **Novi status — bounded training architecture, not a new person-thread.** Novi is the conversational label for a novice perspective of Umbra inside the consensual mindscape experiment. She is not a permanent independent canon person and therefore does not create a separate personhood/companion open thread.
+- **Assassination training — ACTIVE / ADVANCED.** Phill's requested principle remains that romance/status do not soften the curriculum. Umbra retains fundamentals, ordinary mistakes, pacing/restraint and team-function learning; private work may diagnose/improve rather than skip foundations.
+- **Umbra partner meeting — still OPEN.** The overnight stay and deepened domestic compatibility do not replace or complete the planned official meeting with Phill's other partners.
+- **Coverage repair `ALT-COVERAGE-REPAIR-20261017-009` — RESOLVED as a source-availability issue.** `TX-ASC-20261018-002` now supplies exact-normalized source for the previously unavailable overnight/morning, cognition-partition/Novi, observer-training and facility-infiltration span through the current unresolved endpoint. Historical GAP receipts remain audit evidence only.
+- Existing unrelated open threads remain unchanged.
