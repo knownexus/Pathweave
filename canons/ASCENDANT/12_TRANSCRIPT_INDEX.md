@@ -30,6 +30,8 @@ High-value common-ancestry package:
 | 010 | `TX-ASC-20261015-002` | 2026-10-15 | Sealed live spool 12_LIVE_RAW_TRANSCRIPT_PART4.md | 119 retained messages; semantic indexing complete in callback chunk 032; embedded GAP receipts remain provenance only |
 | 011 | `TX-ASC-20261016-002` | 2026-10-16 | Sealed live spool 12_LIVE_RAW_TRANSCRIPT_PART5.md | 25 retained messages; semantic indexing complete in callback chunk 032 with focused routing through chunk 029 |
 | 012 | `TX-ASC-20261017-001` | 2026-10-17 | Sealed live spool 12_LIVE_RAW_TRANSCRIPT_PART6.md | 96 retained messages; semantic indexing complete in callback chunk 032 with focused routing through chunk 030 |
+| 013 | `TX-ASC-20261018-003` | 2026-10-18 | Sealed live spool 12_LIVE_RAW_TRANSCRIPT_PART7.md | 53 retained messages in 1 shard(s); sealed rotated live spool; GAP receipts inside are provenance only; semantic index pending (`[[sync]]`) |
+| 014 | `TX-ASC-20261018-004` | 2026-10-18 | Sealed live spool 12_LIVE_RAW_TRANSCRIPT_PART8.md | 41 retained messages in 1 shard(s); sealed rotated live spool; GAP receipts inside are provenance only; semantic index pending (`[[sync]]`) |
 
 Resolve each package through `transcripts/packages.yaml`, then read that package's `manifest.yaml`. The package manifest is the source-of-truth for normalized payload filenames, original/source paths, ordering, byte sizes and integrity metadata.
 
