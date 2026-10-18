@@ -17,7 +17,17 @@ jobs:
         with:
           fetch-depth: 1
       - name: Apply authority-only CP021 integration
-        run: python .github/scripts/cp021_authority_promotion.py
+        run: |
+          python .github/scripts/cp021_authority_promotion.py
+          python - <<'PY'
+          from pathlib import Path
+          p = Path('canons/ASCENDANT/11_LIVE_SESSION_LEDGER.md')
+          text = p.read_text(encoding='utf-8')
+          exact = '**Status:** `MERGED — ALT-SYNC-20261018-019`  \n'
+          if exact in text:
+              text = text.replace(exact, '**Status:** `MERGED — ALT-SYNC-20261018-019`\n', 1)
+          p.write_text(text, encoding='utf-8')
+          PY
       - name: Validate candidate
         run: |
           git diff --check
