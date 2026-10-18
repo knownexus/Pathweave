@@ -1305,3 +1305,25 @@ Personal relationship does not transfer Court information, professional permissi
 - Umbra knows Phill experiences the simulated event as seeing his best friend die and remembers the simulated Jake's fear. She also knows Phill and real Jake have discussed the event more than once.
 - Without naming personnel, Umbra told Phill the Court has at least one C-grade professional she believes could create circumstances in which Phill dies, but none she would confidently send expecting reliable success and return after the first meaningful attack fails.
 - Phill told Umbra his second serious fight with her was far from all-out and that he withheld core/lethal tools because his full toolkit frightens him. Umbra treats that warning seriously without treating it as authority over her choices.
+
+## ASCENDANT Current Character Update — ALT-SYNC-20261018-019
+
+**Source:** exact-normalized package `TX-ASC-20261018-002` / checkpoint `ALT-CP-20261018-021`.
+
+### Umbra — romantic history and ordinary peer loneliness
+- Umbra's most recent prior romantic love before Phill was a little over **40,000 years ago**, depending on where the relationship's end is counted.
+- That partner was **Saelis**, a dark-elf scholar of vanished civilizations. They met after the Court already existed and after Umbra was already the Mistress / a god-level figure. Saelis disliked Umbra silently appearing and the recurring “use the front door” complaint became a private joke between them.
+- Umbra and Saelis were together for a little over **600 years**. They separated kindly: Saelis wanted sustained travel, while Umbra would not abandon her responsibilities, and the long-distance version of the relationship did not work for them.
+- Saelis died centuries later. Umbra learned of the death through a posthumous letter.
+- Umbra had other meaningful relationships before Saelis, some brief and some lasting centuries. Do **not** portray her as having spent forty millennia romantically frozen, waiting for Phill, or incapable of attachment after Saelis.
+- Umbra's occasional loneliness is ordinary peer loneliness rather than constant misery: wanting someone with whom she can complain about a book ending, her day, or a favourite chair without the exchange turning into worship, an audience, or a request for favour.
+- Her relationship with Phill adds a new peer/domestic relationship to an already-lived life; it does not overwrite her history, independence, Court identity, responsibilities, or judgment.
+
+### Umbra / Novi portrayal safeguard
+- **Novi** is the conversational label used for Umbra's consensually created novice cognitive perspective during the mindscape experiment. Novi remains Umbra-derived and is **not** established as a permanent independent canon person outside that controlled arrangement.
+- Novi may be curious, enthusiastic and inexperienced without being reduced to a caricature. She retains Umbra-derived intelligence, observation and emotional range even when expert assassin integration is partitioned away.
+
+### Phill — cooking and baking history
+- Phill cooked and baked extensively before the System and he and Mira alternated cooking for years.
+- He prefers baking and particularly enjoys the science and adaptation of recipes; cakes and pastries are favourites. He specifically described himself as good at cinnamon rolls.
+- For cinnamon rolls he prefers a simple glaze when making them as a snack and cream-cheese icing when making them for guests. These are domestic/character facts, not a new Profession mechanic.

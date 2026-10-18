@@ -10,10 +10,10 @@
 - Branch ID: `ASCENDANT` (legacy ID: `ALT`)
 - Parent fork: ROOT (legacy `MAIN`) at `CP-20261002-004 / SYNC-20261002-003`
 - Last checkpoint ID: `ALT-CP-20261018-021`
-- Last successful safe-canon sync ID: `ALT-SYNC-20261017-018`
-- Latest sync attempt: `ALT-SYNC-20261017-018` (`COMPLETE — CP020 semantic merge verified; literal transcript gaps preserved at that time`)
+- Last successful safe-canon sync ID: `ALT-SYNC-20261018-019`
+- Latest sync attempt: `ALT-SYNC-20261018-019` (`COMPLETE — CP021 exact-source semantic merge verified from TX-ASC-20261018-002`)
 - Next checkpoint sequence: `022`
-- Pending ASCENDANT checkpoints: `1` (`ALT-CP-20261018-021`)
+- Pending ASCENDANT checkpoints: `0`
 - Pending coverage-repair items: `3`
 - Pending coverage repairs: `ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVERAGE-REPAIR-20261007-002`, `ALT-COVERAGE-REPAIR-20261011-005`
 - Resolved since prior ledger metadata: `ALT-COVERAGE-REPAIR-20261015-007` via `TX-ASC-20261015-001` / `GAP-ASC-20261015-001`; `ALT-COVERAGE-REPAIR-20261016-008` via `TX-ASC-20261016-001` / `GAP-ASC-20261016-001`; `ALT-COVERAGE-REPAIR-20261017-009` via `TX-ASC-20261018-002`.
@@ -359,7 +359,7 @@ No Race/Class/Profession level, native attribute, resource, Free Point, Transcen
 
 ## ALT-CP-20261018-021 — Exact-source integration for Umbra overnight, cognition partitioning, Novi training, and infiltration
 **Date/session label:** 2026-10-18 maintenance over the 2026-10-17 ASCENDANT session  
-**Status:** `PENDING`  
+**Status:** `MERGED — ALT-SYNC-20261018-019`
 **Previous checkpoint:** `ALT-CP-20261017-020` (MERGED via `ALT-SYNC-20261017-018`)  
 **Source:** exact-normalized `TX-ASC-20261018-002` (`Refresh_complete_2026-10-18T01-23-15-346Z.md`); 549 retained visible messages after conservative removal of 263 immediately repeated byte-identical capture rows.  
 **Ending story point:** unchanged from CP020 — Umbra and Novi are circling back toward the facility by a different route with one intact document still in play. No winner has been established.
@@ -411,7 +411,7 @@ No Race/Class/Profession level, native attribute, resource, Free Point, Transcen
 - The five bladed shadow hunters were roughly 1.5 m insectoid melee constructs using Phill's techniques without System skills and approximately similar stats. Shared-view switching introduced small hesitation and the blade-arm/body plan created exploitable weaknesses. Umbra defeated them while wounded.
 - The hidden pouch-shadow, first-document fox, shredded pair of recovered documents, healing potion and current one-document-left endpoint remain as recorded in CP020.
 
-### Authority/mirror targets still to merge
+### Authority/mirror targets merged and verified under ALT-SYNC-20261018-019
 - `02_Phill_Stat_Sheet.md` — cognition/memory isolation, voluntary-limit and willing-subject/mindscape mechanics; no stat recalculation or invented skill name.
 - `01_Character_Bible.md` — Saelis/prior relationships/ordinary peer-loneliness and relevant Umbra history.
 - `03_Relationship_Map.md` — overnight milestone, scoped nonsexual consent/domestic compatibility/training-boundary refinement.
@@ -421,3 +421,24 @@ No Race/Class/Profession level, native attribute, resource, Free Point, Transcen
 
 ### Mechanical guard
 No Race/Class/Profession level, native attribute, resource, Free Point, Transcendence count or stable cognition-thread count is changed by CP021. The transcript adds bounded operating mechanics to Phill's established cognition architecture; it does not create a new named System skill or make Novi a permanent independent entity.
+
+## ALT-SYNC-20261018-019 — CP021 exact-source semantic merge
+**Status:** `COMPLETE`
+**Checkpoint merged:** `ALT-CP-20261018-021`
+**Exact source:** `TX-ASC-20261018-002`
+
+### Verified authority scope
+- `02_Phill_Stat_Sheet.md` — cognition/memory partitioning, voluntary usable limits, willing-subject partitioning and mindscape novice-perspective mechanics; explicit numeric mechanics preserved.
+- `02b_Mira_Stat_Sheet.md` — sync-currentization metadata only; no Mira-specific mechanic changed.
+- `01_Character_Bible.md` — Umbra/Saelis/prior-relationship and ordinary peer-loneliness history; Novi portrayal safeguard; Phill cooking/baking facts.
+- `03_Relationship_Map.md` — overnight/morning milestone, scoped nonsexual consent/domestic compatibility, and boyfriend/training-standard refinement.
+- `04_Timeline.md` — exact-source chronology through the unresolved facility-infiltration endpoint.
+- `05_Open_Threads_and_Unfinished_Business.md` — facility exercise retained OPEN; partner meeting/training retained open; source-repair 009 explicitly not an open story thread.
+- Transcript index/callback retrieval and affected current mirrors were already currentized from the same exact source before this authority promotion and were preserved.
+
+### Mechanical / continuity guards
+- No new formal System skill name was invented for Phill's cognition/mindscape capability.
+- Race/Class/Profession levels, native attributes/resources/Free Points, nine confirmed Transcendences and stable demonstrated **1,024** cognition threads are unchanged.
+- `150:1` is scenario-specific demonstrated relative time, not a universal mindscape bound.
+- Novi remains a consensual novice perspective of Umbra inside the controlled arrangement, not a permanent independent canon person.
+- The active exercise remains unresolved: one intact document remains, no winner exists, and the document's precise current location is not established.
