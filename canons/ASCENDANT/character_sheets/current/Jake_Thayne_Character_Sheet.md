@@ -4,6 +4,17 @@
 
 **Currentized through:** ALT-CP-20261011-013 / ALT-SYNC-20261011-011. Safe current canon merged; CP012→CP013 literal transcript provenance remains a separate coverage-repair item.
 
+## Visual identity
+- **Height:** 190 cm.
+- **Eyes:** yellow-orange with narrow vertical slit pupils.
+- **Facial hair:** clean-shaven by default.
+- Approved normal-human visual lock: `../../reference/Jake_Thayne_Visual_Identity_Lock.md`.
+- Core appearance from Phill's approved 2026-10-18 reference: lean, highly athletic hunter build; light/fair-to-warm complexion; medium-short thick tousled dark-brown hair; longish angular-to-oval face with defined cheekbones and jaw; heavy/dark expressive brows; alert, skeptical, focused baseline presence.
+- Jake should read as an elite, instinctive hunter rather than a bulky warrior or comic-relief caricature.
+- **Wardrobe is not identity-locked.** The approved charcoal/dark-brown leather hunter outfit is one representative combat look only; clothing and armour remain scene-dependent.
+- Jake's soulbound bow **[Hubris]** is the strongest established equipment anchor when an armed hunter portrait is appropriate. The paired hand blades visible in the approved visual reference are not made permanent canonical equipment by the reference.
+- Temporary Sylphie-green / wager-pink hair, butterfly form and manifested **[Wings of the Malefic Viper]** are established non-baseline states and must not replace his normal human lock.
+
 ## Current role
 - Operations & Risk Director, Vex Inc board.
 - This is board oversight/resilience/risk, **not** a hidden appointment as Head of Operations.
