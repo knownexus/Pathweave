@@ -1,0 +1,67 @@
+name: Apply CP021 transcript audit
+
+on:
+  push:
+    branches:
+      - main
+
+permissions:
+  contents: write
+
+jobs:
+  apply:
+    if: github.actor != 'github-actions[bot]'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+      - name: Apply exact-source CP021 integration
+        shell: bash
+        run: |
+          python .github/scripts/cp021_transcript_audit.py
+          python - <<'PY'
+          from pathlib import Path
+          p = Path('canons/ASCENDANT/02b_Mira_Stat_Sheet.md')
+          text = p.read_text(encoding='utf-8')
+          prefix = '**Purpose:**'
+          lines = text.splitlines(keepends=True)
+          hits = [i for i, line in enumerate(lines) if line.startswith(prefix)]
+          if len(hits) != 1:
+              raise SystemExit(f'Mira stat sheet: expected one Purpose line, found {len(hits)}')
+          old = lines[hits[0]]
+          marker = 'Mechanics were rechecked through ALT-CP-20261017-019 / ALT-SYNC-20261017-017; this sync made no Mira-specific mechanical change.'
+          replacement = 'Mechanics were rechecked through ALT-CP-20261018-021 / ALT-SYNC-20261018-019; this sync made no Mira-specific mechanical change.'
+          if marker not in old:
+              raise SystemExit('Mira stat sheet currentization marker was not the expected pre-sync text')
+          lines[hits[0]] = old.replace(marker, replacement, 1)
+          p.write_text(''.join(lines), encoding='utf-8')
+          PY
+      - name: Validate candidate
+        shell: bash
+        run: |
+          git diff --check
+          python .github/scripts/validate_pathweave.py
+      - name: Show candidate scope
+        shell: bash
+        run: |
+          git diff --stat
+          git diff --name-only
+      - name: Commit and push candidate
+        shell: bash
+        run: |
+          git config user.name "Pathweave maintenance"
+          git config user.email "actions@users.noreply.github.com"
+          git add canons/ASCENDANT/00_CURRENT_STATE.md \
+                  canons/ASCENDANT/01_Character_Bible.md \
+                  canons/ASCENDANT/02_Phill_Stat_Sheet.md \
+                  canons/ASCENDANT/02b_Mira_Stat_Sheet.md \
+                  canons/ASCENDANT/03_Relationship_Map.md \
+                  canons/ASCENDANT/04_Timeline.md \
+                  canons/ASCENDANT/05_Open_Threads_and_Unfinished_Business.md \
+                  canons/ASCENDANT/11_LIVE_SESSION_LEDGER.md \
+                  canons/ASCENDANT/skill_sheets/Phill_Cognitive_Architecture.md \
+                  canons/ASCENDANT/character_sheets/current/Umbra_Character_Sheet.md
+          git diff --cached --quiet && exit 0
+          git commit -m "merge CP021 exact transcript canon"
+          git push origin HEAD:main
