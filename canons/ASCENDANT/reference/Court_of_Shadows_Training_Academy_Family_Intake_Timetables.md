@@ -6,7 +6,7 @@
 
 **Status:** Generated at Phill's request on 2026-10-18 and revised the same day so the four share most classes and all study and free time. It is a **planning reference**. In-story, no timetable has been issued yet: the intake date is unverified (Umbra explicitly declined to guess it), cover identities have not been created and nobody has enrolled.
 
-**Derived from:** `reference/Court_of_Shadows_Training_Academy.md` (curriculum, including the §7A Shadow Arts, Arcane Craft and Court Life strands; staff; facilities; admissions) and `reference/Court_of_Shadows_Training_Academy_Calendar_and_Timetables.md` (block durations, daily rhythm, workload, night training). Where this file conflicts with either parent, the parent wins. Higher-authority character, mechanics and current-state facts win over both.
+**Derived from:** `reference/Court_of_Shadows_Undercover_Recruit_Exercise.md` (the authoritative record of this exercise's participants, restrictions, restoration and consent rules; it wins any conflict with this file), `reference/Court_of_Shadows_Training_Academy.md` (curriculum, including the §7A Shadow Arts, Arcane Craft and Court Life strands; staff; facilities; admissions) and `reference/Court_of_Shadows_Training_Academy_Calendar_and_Timetables.md` (block durations, daily rhythm, workload, night training). Where this file conflicts with either parent, the parent wins. Higher-authority character, mechanics and current-state facts win over both.
 
 ---
 
