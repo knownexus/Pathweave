@@ -31,6 +31,7 @@ branches:
       order_academy: canons/ASCENDANT/reference/Order_Academy_Academic_Standards.md
       court_academy: canons/ASCENDANT/reference/Court_of_Shadows_Training_Academy.md
       court_academy_calendar: canons/ASCENDANT/reference/Court_of_Shadows_Training_Academy_Calendar_and_Timetables.md
+      court_undercover_exercise: canons/ASCENDANT/reference/Court_of_Shadows_Undercover_Recruit_Exercise.md
       transcript_callback_index: canons/ASCENDANT/reference/transcript_callback_index
       reverse_provenance: canons/ASCENDANT/reference/00_REVERSE_PROVENANCE_MAP.md
       callback_knowledge_boundaries: canons/ASCENDANT/reference/00_CALLBACK_KNOWLEDGE_BOUNDARIES.md
@@ -41,7 +42,7 @@ branches:
       package_root: canons/ASCENDANT/transcripts/sessions
       gaps: canons/ASCENDANT/transcripts/gaps
       active_id: TX-ASC-LIVE-001
-      active: canons/ASCENDANT/12_LIVE_RAW_TRANSCRIPT_PART8.md
+      active: canons/ASCENDANT/12_LIVE_RAW_TRANSCRIPT_PART9.md
       archive:
         - canons/ASCENDANT/transcript_archive/12_LIVE_RAW_TRANSCRIPT_THROUGH_CP006.md
         - canons/ASCENDANT/12_LIVE_RAW_TRANSCRIPT.md
@@ -51,6 +52,7 @@ branches:
         - canons/ASCENDANT/12_LIVE_RAW_TRANSCRIPT_PART5.md
         - canons/ASCENDANT/12_LIVE_RAW_TRANSCRIPT_PART6.md
         - canons/ASCENDANT/12_LIVE_RAW_TRANSCRIPT_PART7.md
+        - canons/ASCENDANT/12_LIVE_RAW_TRANSCRIPT_PART8.md
       legacy_source_root: canons/ASCENDANT/transcript_archive/source_imports
 transcripts:
   noncanon: transcripts/12b_NONCANON_RAW_TRANSCRIPT.md
