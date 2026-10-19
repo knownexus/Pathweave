@@ -82,12 +82,12 @@ Every persistent write still follows `00b` transaction rules:
 1. resolve current `main` as `WRITE_BASE_SHA`;
 2. if it differs from the last grounding/write base, reread every mutable target that will be changed;
 3. prepare all independent file contents against that one base;
-4. prefer one Git tree/commit transaction when multiple independent files belong to the same logical maintenance operation;
+4. land all files of one logical operation as one Git tree/commit (or one squash-merge of a temporary branch), titled per `00c` §12;
 5. update `main` with an expected-head/lease check rather than force-moving it;
 6. reread the changed routing/state/authority files after the commit and verify the intended content;
 7. if the lease fails, do not retry blindly — fetch the new head, reconcile, rebuild, and verify.
 
-Sequential contents-API commits remain acceptable when a single transaction is impractical, but each subsequent write must use the new verified head and current blob SHA.
+Do not land one operation as several sequential contents-API commits on `main`: it leaves half-written states on `main` and makes history unreadable. The only single-call write is the one-file `/transcript` capture in `00g`.
 
 ## 8. Verification tiers
 

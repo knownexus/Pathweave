@@ -199,8 +199,8 @@ Before any persistent write:
 1. Resolve current `main` HEAD as `WRITE_BASE_SHA`.
 2. If it differs from the session's last grounding/write base, re-read every affected mutable target and reconcile newer changes before editing.
 3. Never overwrite a file whose blob changed since it was read; use optimistic concurrency/blob-SHA checks where available.
-4. Prefer one coherent commit for one logical maintenance operation.
-5. For multi-file syncs, branch creation, structural maintenance or other broad writes, prefer a temporary Git branch + validation + PR/merge transaction rather than a sequence of direct writes to `main`.
+4. **One operation = one commit on `main`.** Land a multi-file checkpoint/sync/maintenance write as one Git tree/commit (parent `WRITE_BASE_SHA`, lease-moved `main`) or by squash-merging a temporary branch, then delete that branch. Never as a series of one-file commits; never via temporary workflows or trigger files.
+5. Title and body follow the commit message convention in `00c` §12.
 6. Story-canon selection remains directory-based regardless of which temporary Git branch carries the transaction.
 7. After the write/merge, re-read the resulting commit/tree and every changed target before claiming success.
 
