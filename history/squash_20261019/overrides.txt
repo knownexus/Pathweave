@@ -1,0 +1,169 @@
+# Hand review of the squash grouping (see squash_history.py for the format).
+# Keys are 12-character prefixes of original commit IDs. Titles follow 00c §12.
+# ALT/MAIN were renamed ASCENDANT/ROOT on 2026-10-10; titles use the current names,
+# message bodies keep the original IDs (ALT-CP-..., MAIN-...).
+
+# --- grouping fixes -------------------------------------------------------------
+# stray "x" commit (adds an empty `noop` file) folds into the following sync
+join 4fcc3a0dce63
+# the six "Route verified recovered Mira transcript upload" commits are one upload
+join 64356ae58f47
+join 096380796330
+# 2026-10-10 evening: four separate operations
+split cc189b328ed2
+split cb51f417a7f2
+split f64fcb866f7d
+split bf15a9e5f8cf
+# checkpoints and their syncs are separate operations
+split 2a9b7e5459b7
+split 412e00bed9b0
+split 9713c0770e2b
+split 241e75c762bd
+# 2026-10-12 migration phases interleaved with a transcript import
+split cc245a1d89db
+split 959109d4dad9
+split 0f3fbb872050
+split bbaa84523705
+split f6b9cc6cffe3
+split db5b304983c6
+split eb6c7ff6d882
+# 2026-10-15 morning: eight separate operations
+split 230df6024634
+split 7fe6c095a9a9
+split 92694edd46a8
+split 8d6a59379e8d
+split f256884b01e1
+split b25a3bce5b16
+split f7e6ae66c587
+split d143765642f7
+split c723215e6a8a
+split 8f3ce5362e69
+split 33e48c1c10d6
+split 4e219e6f3019
+split 85c76e494381
+split 38d12f824b53
+split a5bc8d0e4923
+split ff324791a8c9
+
+# --- titles: 2026-10-07 Drive migration and first ALT syncs -------------------------
+title 7cfeb1ff147e repo migration: bootstrap repository from the Google Drive canon
+title e982a2dab199 repo migration: finalize verified Drive migration and transcript cutover
+title ed3465648acb ROOT transcript: rotate spool after the GitHub cutover
+title 3f0defafa047 ASCENDANT checkpoint CP007: bridge repair, alchemy and reunion
+title af9d420cf76f ASCENDANT checkpoint CP008: media consent, group cuddle, tickle setup
+title c0d530bd4ee3 repo rules: promote ALT (now ASCENDANT) to PRIMARY
+title 4e1ed40f6d33 ASCENDANT sync SYNC007: checkpoint CP009 and merge live canon
+
+# --- 2026-10-09 / 10-10 ----------------------------------------------------------
+title 28b3d6b36143 ASCENDANT sync SYNC008: CP010 realm, privacy, Order, beach house
+title 5ecf2737294e ASCENDANT sync SYNC009: CP011 Vex Inc formation, Minaga appointment
+title af2b9aaa77de ROOT transcript: route through recovered literal sources
+title fd6aa599aceb ROOT transcript: ingest recovered Mira canon source evidence
+title 7644f71c1740 ROOT transcript: upload recovered Mira canon transcripts 0001-1789
+title 78b670cd7530 ASCENDANT reference: Vex Inc corporate dossier and registers
+title cc189b328ed2 ASCENDANT reference: skill sheets and current character mirrors
+title cb51f417a7f2 ASCENDANT transcript: import latest-chat bundle, resolve repairs 003-004
+title f64fcb866f7d ASCENDANT reference: Valdemar, Morenaga, Wyrmgod and System mirrors
+title a0a176345e68 ASCENDANT transcript: host 2026-10-10 transcript sources in repo
+title bf15a9e5f8cf repo migration: rename canons MAIN/ALT to ROOT/ASCENDANT
+title b8e3de42a5d4 ASCENDANT reference: Artemis and Villy Divine Realm homes
+title fa6884ed51ea ASCENDANT reference: expand Divine Realm home rooms and amenities
+
+# --- 2026-10-11 / 10-12 ----------------------------------------------------------
+title bf8048a53d41 ASCENDANT reference: add source-accurate Arnold character sheet
+title 1baca71f5ca5 ASCENDANT checkpoint CP012: first date, Court/Umbra, Caleb repair
+title 2a9b7e5459b7 ASCENDANT sync SYNC010: merge CP012, archive Villy Meets Minaga
+title c1c6146f11a9 ASCENDANT checkpoint CP013: Miranda meets Vex, prank war
+title 412e00bed9b0 ASCENDANT sync SYNC011: merge CP013 Miranda Vex safe canon
+title ed31ee8a8e8e ASCENDANT reference: Order Academy coursework and citation rules
+title a7b42395f571 ASCENDANT transcript: archive Comedic Dialogue payload parts 1-8
+title 7d7d33b25334 repo rules: Phase 0 normalize runtime control plane
+title 5006763db0c0 repo rules: Phase 1A normalize ASCENDANT fast-reference metadata
+title cc245a1d89db repo tooling: Phase 2 add read-only Pathweave validator
+title 959109d4dad9 repo rules: Phase 1B normalize branch metadata and stat currentization
+title 0f3fbb872050 ASCENDANT transcript: archive and index Comedic Dialogue scene
+title bbaa84523705 repo tooling: Phase 3 retire one-off automation, normalize Vex guards
+title f6b9cc6cffe3 repo tooling: Phase 2B harden validator after migration cleanup
+title 83a5c99e9d94 repo tooling: Phase 4 quarantine partial payload, enforce hygiene
+title db5b304983c6 ASCENDANT transcript: Phase 5 rotate spool, normalize indexes
+title eb6c7ff6d882 repo rules: Phase 6 add minimal ChatGPT Project bootstrap
+title 6bea7dceb760 repo rules: Phase 7 normalize live legacy canon labels
+title e26cda4495a3 repo rules: Phase 7B align runtime controls with live GitHub
+title 3bc3898db4d4 ASCENDANT sync SYNC012: merge CP014 from exact 2026-10-12 source
+title 91245b49be8f ASCENDANT transcript: archive Comedic Dialogue continuation
+title 9713c0770e2b ASCENDANT checkpoint CP015: Floor 26, Scout party, Tavian lesson
+title 241e75c762bd ASCENDANT sync SYNC013: merge CP015 Floor 26, currentize mirrors
+
+# --- 2026-10-14 / 10-15 ----------------------------------------------------------
+title b213cbfbdbb6 ASCENDANT canon: add communication and knowledge invariants (07a)
+title 3ca400d0c7d3 ASCENDANT canon: Vex private interface and silent delivery rules
+title 29f6fb197631 ASCENDANT reference: adventurer equipment pricing guide
+title c445bdc3b561 repo rules: add the /transcript quick-capture command
+title 230df6024634 ASCENDANT checkpoint CP016: Floor 32 race and Art spar
+title 7fe6c095a9a9 ASCENDANT reference: start transcript callback index
+title 92694edd46a8 ASCENDANT sync SYNC014: partial merge of CP016
+title 8d6a59379e8d ROOT reference: start callback index from ROOT source
+title f256884b01e1 repo tooling: normalize Markdown escaping left by the migration
+title b25a3bce5b16 ASCENDANT canon: improve Phill stat sheet readability
+title f7e6ae66c587 ROOT reference: index Mira callbacks 0033-0225
+title 38b6636b0f8e repo transcript: organize transcript sources into stable packages
+title dcf189ffae63 repo transcript: shard transcript packages for faster retrieval
+title d143765642f7 ROOT reference: callback index through message 0862
+title f5bf1cd04dde ROOT reference: complete callback index (Mira, New Canon, spool)
+title c723215e6a8a ASCENDANT reference: callback index across packages and spool
+title 73b7b0f9921d ASCENDANT transcript: import 2026-10-15 export, close CP015-016 gap
+title 8f3ce5362e69 repo rules: add the runtime fast path (00d)
+title 33e48c1c10d6 ASCENDANT reference: provenance map, gap audit, knowledge guards
+title 2e945802e3a7 repo rules: make the transcript tail monitor mandatory (00f)
+title 6a9e1499090a ASCENDANT transcript: append visible tail to Part 4
+
+# --- 2026-10-16 / 10-17 ----------------------------------------------------------
+title 167858d05b1f ASCENDANT transcript: rotate spool to Part 5
+title c466d5a9003f ASCENDANT sync SYNC015: CP017 Nascent Authority, Umbra second date
+title 44e3f560b50c ASCENDANT transcript: upload chapters 86-99 (2026-10-16)
+title d015031312ee ASCENDANT transcript: package, index and reshard 2026-10-16 export
+title 66c828295c8e ASCENDANT transcript: append Oct 16 evening tail to Part 6
+title 64360e67381e ASCENDANT transcript: append Oct 16 late tail to Part 6
+title 8b38219ec78c ASCENDANT sync SYNC016: merge CP016-018, Umbra origin
+title 49f6769b4e2d ASCENDANT transcript: Part 6 tail, mark missing interval
+title 736643d83f6a ASCENDANT transcript: Part 6 tail with provenance gap
+title 045997b1a1f5 ASCENDANT transcript: Part 6 capture gap and retry
+title b0049d104d82 ASCENDANT transcript: Part 6 gap receipt for infiltration scene
+title d4769e927ba0 ASCENDANT transcript: Part 6 tail, record preceding coverage gap
+title ee45984b42b9 ASCENDANT sync SYNC017: CP019, Umbra gifted daggers, spool index
+title af9cce8848ad ASCENDANT transcript: Part 6 command tail and missing-scene gap
+title a7f23eaf937d ASCENDANT sync SYNC018: checkpoint CP020 mindscape training
+title 645f8b0d4190 ASCENDANT transcript: Part 6 shadow-armour duel tail with gap
+
+# --- 2026-10-18 ------------------------------------------------------------------
+title 4a5d84f3fdcc ASCENDANT canon: harden Eve/Nevermore identity invariant
+title 7973fa2493ea ASCENDANT checkpoint CP021: integrate 2026-10-18 exact transcript
+title 568fc6b357b6 ASCENDANT sync SYNC019: promote CP021 exact-source facts
+title 2ef0ade417da ASCENDANT sync SYNC020: CP022 corrected transcript chronology
+title 4e219e6f3019 repo tooling: restore manual procedures, fail-closed startup check
+title 8d19290443cd ASCENDANT canon: slim startup set, split File 07 into 07 and 07b
+title 85c76e494381 ASCENDANT transcript: rotate spool to Part 7
+title 8e22f65e502c repo tooling: startup budget, rotation rule, transcript importer
+title 38d12f824b53 ASCENDANT transcript: rotate spool to Part 8
+title b040f20a65db ASCENDANT reference: Court of Shadows Academy, courses, timetables
+title f5a31f301311 ASCENDANT sync SYNC021: CP023 Court prototypes, Academy recruit plan
+title c51e45c3530b ASCENDANT reference: character visual identity bible, Mira lock
+title f19a57b6a7c1 ASCENDANT reference: Umbra/Novi comparison and Phill visual lock
+title a5bc8d0e4923 ASCENDANT reference: Court Academy family intake timetables
+title ff324791a8c9 ASCENDANT reference: Phill visual mirror and Jake Thayne lock
+title ca92a354bf0e ASCENDANT reference: Aeon, Mira and Caleb visual identity locks
+title 00baa765f174 ASCENDANT transcript: capture tail into new Part 10
+title b57c1fe4f058 ASCENDANT transcript: capture tail into new Part 11
+title 8f07504e0a4c ASCENDANT transcript: rotate spool to Part 12
+
+# --- 2026-10-19 ------------------------------------------------------------------
+title 5c734277b3ca ASCENDANT transcript: capture tail into Part 13 (+completion gap)
+title 83794679a9c2 ASCENDANT sync SYNC022: CP024 B-grade breakthrough, sushi lunch
+title a46e4a31e2b9 ASCENDANT transcript: Part 14 post-sync field/Sylphie tail
+title 06c7f75cb608 ASCENDANT transcript: Part 14 Sylphie race tail
+title 21a918a148e2 ASCENDANT transcript: start Part 15 with source gap
+title 6734e14e4536 ASCENDANT transcript: rotate to Part 16 and capture tail
+title 72736e909b50 ASCENDANT transcript: start Part 17 with recoverable tail and gap
+title 7c1c0361018c repo tooling: immutable live transcript capture chunks
+title 7cdc06d5a750 ASCENDANT transcript: first immutable captures CAP 000001-000009
+title a1139f9ee0ed ASCENDANT transcript: capture CAP 000010 (domain at 85%)
