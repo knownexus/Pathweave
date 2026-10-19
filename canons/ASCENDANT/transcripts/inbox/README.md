@@ -1,4 +1,4 @@
-# ASCENDANT transcript inbox
+# Transcript inbox
 
 Upload a complete chat export here (Markdown with `**You**:` / `**ChatGPT**:` blocks).
 
@@ -6,4 +6,4 @@ On the next push to `main`, `.github/workflows/import_transcripts.yml` moves the
 
 Uploading the same export twice is harmless: the duplicate is removed. A file that is not an export fails the import and stays here so you can see it.
 
-Exports are the complete record. Live `/transcript` captures remain a safety net and are sealed into packages automatically when the spool rotates.
+Exports remain the best complete record when available. Mid-chat `/transcript` safety-net captures now create immutable `../live/captures/CAP-*.md` chunks immediately; the same workflow asynchronously packages unregistered capture chunks as `TX-*` retrieval evidence without rewriting them. A verified `CAP-*` capture is durable even before that asynchronous package step finishes.

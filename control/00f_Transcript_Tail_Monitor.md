@@ -1,6 +1,6 @@
 # Pathweave — Transcript Tail Monitor
 
-**Purpose:** mandatory project-wide runtime behavior for every Pathweave chat. This is an operating companion to `00b_Project_Instructions_and_Session_Rules.md` and the `/transcript` command in `00c_Command_Reference.md`. It does not change story canon.
+**Purpose:** mandatory project-wide runtime behavior for every Pathweave chat. This is an operating companion to `00b_Project_Instructions_and_Session_Rules.md`, `00g_Transcript_Capture_Architecture.md`, and the `/transcript` command in `00c_Command_Reference.md`. It does not change story canon.
 
 ## 1. Scope
 
@@ -35,6 +35,8 @@ Reset the local tail count only after a **verified operation that actually captu
 - `[[sync]]` when its required checkpoint/transcript step successfully captures/guards the current visible tail;
 - `handoff` when its durable save procedure successfully captures/guards the current visible tail.
 
+For the immutable-capture architecture, "verified" means the new `CAP-*` file and the selected canon's small `transcripts/live/manifest.yaml` were committed together and reread successfully. The asynchronous `TX-*` packaging workflow does **not** need to finish before the local monitor can reset; packaging is a later retrieval/indexing step.
+
 A command invocation alone does not reset the count if transcript capture failed, was partial, or left a known uncaptured visible tail. `[[start]]` and `[[refresh]]` are read-only and never reset the counter merely by running.
 
 ## 5. New-chat behavior
@@ -45,12 +47,16 @@ Durable GitHub transcript coverage still controls what is already archived. If s
 
 ## 6. Reminder semantics
 
-The reminder recommends **transcript-only capture**, not a checkpoint or canon sync. `/transcript` archives exact visible conversation evidence to the selected canon's active transcript spool and does not itself update story state, stats, relationships, timeline, or ledger.
+The reminder recommends **transcript-only capture**, not a checkpoint or canon sync. `/transcript` archives exact visible conversation evidence as a new immutable capture chunk plus a small rolling boundary manifest. It does not itself update story state, stats, relationships, timeline, or ledger.
+
+The former registry `active` spool is frozen compatibility evidence after cutover and is not a writable destination for new transcript capture.
 
 If the user ignores the reminder, continue normally while keeping the monitor active. Repeat only after enough additional substantial conversation makes another reminder useful.
 
 ## 7. Failure-safe rule
 
-If uncertain whether the visible tail has already been captured, prefer checking the transcript boundary before claiming a reset. If that check is impractical during ordinary play, keep the local counter conservative and remind rather than silently assuming coverage.
+If uncertain whether the visible tail has already been captured, prefer checking the **small live capture manifest and last immutable capture** before claiming a reset. This is intentionally cheaper than scanning or rewriting the historical transcript chain. If that check is impractical during ordinary play, keep the local counter conservative and remind rather than silently assuming coverage.
 
-**Runtime shorthand:** every Pathweave chat monitors its own uncaptured visible tail; around 15–20 substantial exchanges, or earlier for a huge tail, show `((Transcript tail is getting long — /transcript recommended.))`; reset only after verified tail capture.
+Deduplicate only proven contiguous role+SHA overlap under `00g`; semantic similarity or generated memory is never enough.
+
+**Runtime shorthand:** every Pathweave chat monitors its own uncaptured visible tail; around 15–20 substantial exchanges, or earlier for a huge tail, show `((Transcript tail is getting long — /transcript recommended.))`; reset only after verified immutable tail capture.
