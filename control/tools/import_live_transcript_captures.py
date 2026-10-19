@@ -6,6 +6,7 @@ from __future__ import annotations
 import argparse
 import importlib.util
 from pathlib import Path
+import re
 import sys
 
 HERE = Path(__file__).resolve().parent
@@ -58,12 +59,48 @@ def run(root: Path, apply: bool, only: str | None = None) -> list[str]:
     return report
 
 
+FALLBACK_TITLE = 'repo transcript: package new transcript sources'
+PACKAGED_CAPTURE = re.compile(r' from canons/([A-Z0-9_-]+)/\S*/(CAP-[A-Z]+-\d{8}-(\d{6}))\.md$')
+REBUILT_MANIFEST = re.compile(r'^canons/([A-Z0-9_-]+)/\S*manifest\.yaml: (rebuilt|would rebuild) ')
+IDLE = ('Nothing to import.', 'No unregistered live captures.')
+
+
+def commit_title(report_lines: list[str]) -> str:
+    """Title for the import bot's commit (00c §12): name the captures when the run only
+    packaged live captures of one canon, otherwise fall back to the generic title."""
+    canons, sequences = set(), []
+    for line in (l.strip() for l in report_lines):
+        if not line or line in IDLE:
+            continue
+        rebuilt, packaged = REBUILT_MANIFEST.match(line), PACKAGED_CAPTURE.search(line)
+        if rebuilt:
+            canons.add(rebuilt.group(1))
+        elif packaged:
+            canons.add(packaged.group(1))
+            sequences.append(packaged.group(3))
+        else:
+            return FALLBACK_TITLE  # inbox exports, sealed spools or anything unexpected
+    if len(canons) != 1 or next(iter(canons)) not in live.PREFIXES:
+        return FALLBACK_TITLE
+    canon = canons.pop()
+    if not sequences:
+        return f'{canon} transcript: rebuild live capture manifest'
+    sequences.sort()
+    span = sequences[0] if len(sequences) == 1 else f'{sequences[0]}-{sequences[-1]}'
+    return f'{canon} transcript: package CAP {span}'
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--apply', action='store_true')
     parser.add_argument('--canon')
     parser.add_argument('--root', type=Path, default=Path(__file__).resolve().parents[2])
+    parser.add_argument('--commit-title', type=Path, metavar='REPORT',
+                        help='print the import commit title for a saved run report and exit')
     args = parser.parse_args()
+    if args.commit_title:
+        print(commit_title(args.commit_title.read_text(encoding='utf-8').splitlines()))
+        return 0
     try:
         report = run(args.root, args.apply, args.canon)
     except (live.CaptureError, base.ImportError_) as exc:
