@@ -4,6 +4,22 @@ On 2026-10-19 `main` was rewritten from one-file commit runs into one commit per
 
 Sorted by original ID. `git log --grep=<original id>` on `main` also finds the replacement.
 
+## Branch archive
+
+Every branch that existed before the squash was deleted; its tip is kept at tag `archive/branches/<branch name>` (61 tags). Two follow-ups from the cutover:
+
+- `archive/branches/claude/admiring-planck-unkwx4` must point at `d5833fa1f96aa2f31902e0f772c918a41b858f1f` (PR #29's pre-merge head, also `refs/pull/29/head`). The cutover script first tagged the commit that carried the new history (`70f3457`) by mistake; the correction is `git fetch origin pull/29/head && git push --force origin d5833fa1f96aa2f31902e0f772c918a41b858f1f:refs/tags/archive/branches/claude/admiring-planck-unkwx4`. Its three commits have the same content as `eea5445`, `965afef` and `b2f38cf` in the original history.
+- PR #22 (`maintenance/continuity-retrieval-ooc-escalation`) was replayed onto the new `main`: original `22f7247d8a6de827b92fc59a0c81bcd06ba47722` → `70f3457655a00352c0850f47a7d478322367f49e`. GitHub closed PR #22 when `main` was replaced; the replayed branch needs a new pull request.
+
+## Errata in squashed messages
+
+The squash took IDs only from commit subjects, file paths and ledger headings, so a few `IDs:` lines are incomplete:
+
+| Squashed commit | Missing ID |
+|---|---|
+| `562a095` ASCENDANT sync SYNC010 | `ALT-SYNC-20261011-010` |
+| `346fe5d` ASCENDANT checkpoint CP021 | `TX-ASC-20261018-001`, `TX-ASC-20261018-002` (packages it created) |
+
 | Original | New | Original subject |
 |---|---|---|
 | `00baa765f174fdd470e2cd955465f9406112d8ea` | `96ceb7866e9d` | Archive ASCENDANT visible transcript tail to Part 10 |
