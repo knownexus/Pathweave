@@ -1,0 +1,3153 @@
+# ASCENDANT — 12_LIVE_RAW_TRANSCRIPT — Part 14
+
+**BRANCH GUARD:** ASCENDANT persistent canon only. Never append ROOT or `/noncanon` turns here.
+
+**Purpose:** active ASCENDANT literal-visible-chat transcript spool rotated from Part 13 during `[[sync]]` on 2026-10-19.
+
+The previous active spool, `12_LIVE_RAW_TRANSCRIPT_PART13.md`, is preserved unchanged as historical transcript evidence. Append only exact visible user/assistant chat when available; never reconstruct missing message bodies from canon summaries, checkpoint prose, memory or inference.
+
+## Provenance gap before first exact message
+
+**GAP:** `GAP-ASC-20261019-002`
+
+Exact visible text after Part 13's final recoverable `/transcript` progress message and before the first message below is unavailable in the active runtime. The missing literal span is not reconstructed; its story/mechanical content is preserved separately by checkpoint semantics.
+
+## Exact recoverable visible tail
+
+---
+
+### USER
+
+*i walk through the door, holding Artemis' hand*
+
+### ASSISTANT
+
+*Phill walks through the door normally, Artemis’s hand still in his.*
+
+*Artemis glances down at their joined hands, then sideways at him.*
+
+Artemis: “Good.”
+
+A beat.
+
+Artemis: “Proof that you remain physically capable of entering buildings.”
+
+*Jake, already inside, points at them.*
+
+Jake: “Thank you.”
+
+Mira: “For what?”
+
+Jake: “Preserving the concept of doors.”
+
+*Art nods solemnly.*
+
+Art: “A fragile institution.”
+
+*Novi is already peering toward the tables.*
+
+Novi: “Can the fragile institution get us salmon?”
+
+Umbra: “Probably.”
+
+*Artemis squeezes Phill’s hand and leans a little closer as they follow the others in.*
+
+Artemis: “I do appreciate the contrast.”
+
+She smiles.
+
+Artemis: “Mach three, causal movement, distributed Transcendent-skill proxies…”
+
+A beat.
+
+Artemis: “Then walking into a sushi restaurant holding my hand.”
+
+Jake: “Please don’t make it sound wholesome. I’m still recovering from being ammunition.”
+
+Art: “You were not ammunition.”
+
+Jake: “I was a target for ammunition.”
+
+Umbra: “Repeatedly.”
+
+Jake: “Thank you, Umbra.”
+
+*The group gathers near a suitable table.*
+
+Mira: “So.”
+
+She looks at Phill.
+
+Mira: “Lunch.”
+
+Art: “Actual lunch.”
+
+Novi: “Sushi.”
+
+Umbra: “Yes.”
+
+*Artemis looks at Phill with quiet amusement.*
+
+Artemis: “Try not to evolve anything before we order.”
+
+### USER
+
+You're technically all still my active attacks...
+Try not to hit anything I guess
+
+### ASSISTANT
+
+*Everyone at the table goes still.*
+
+*Jake slowly lowers the chopsticks he had just picked up.*
+
+Jake: “You could have mentioned that before we entered a public restaurant.”
+
+*Umbra looks down at herself.*
+
+Then at the table.
+
+Then very deliberately takes half a step away from it.
+
+Umbra: “Define ‘hit.’”
+
+Artemis: “Important question.”
+
+*She looks at Phill, still holding his hand.*
+
+Artemis: “Because if the active attack structure merely makes us valid carriers for the movement skill, physical contact should not automatically resolve as an offensive consequence.”
+
+Art: “Should.”
+
+Mira: “Excellent word.”
+
+*Novi freezes with one hand halfway toward a chair.*
+
+Novi: “Am I allowed to sit down?”
+
+Jake: “Nobody move until Dad finishes reading the documentation.”
+
+*Umbra’s mouth twitches.*
+
+Umbra: “I am not spending lunch standing.”
+
+*She very carefully sits.*
+
+Nothing explodes.
+
+Nothing gets stabbed.
+
+The chair remains a chair.
+
+Umbra: “Acceptable.”
+
+*Novi immediately sits too.*
+
+Novi: “Safe.”
+
+Jake: “That is not how testing works.”
+
+Novi: “It worked twice.”
+
+*Artemis studies the still-live structure for another moment.*
+
+Artemis: “I think the distinction is simple.”
+
+She squeezes Phill’s hand.
+
+Artemis: “We are still active **attack media**.”
+
+A beat.
+
+Artemis: “That does not mean everything we touch becomes the target.”
+
+Umbra: “Unless he programmed it that way.”
+
+Everyone looks at Phill.
+
+Jake: “You didn’t program it that way, right?”
+
+*Art gently moves a soy-sauce bottle farther from Jake.*
+
+Art: “Perhaps don’t answer while he’s holding that.”
+
+Mira: “Actually, maybe we should establish one lunch rule.”
+
+*She looks around the table.*
+
+Mira: “No resolving ongoing attack structures into the sushi.”
+
+Novi: “That sentence has never existed before.”
+
+Jake: “And should never have needed to.”
+
+*Artemis smiles at Phill.*
+
+Artemis: “Deactivate the attack carrier after we sit?”
+
+Umbra: “Agreed.”
+
+Jake: “Very strongly agreed.”
+
+Novi: “But keep the flight?”
+
+Jake: “...Fine.”
+
+Mira: “So we’re having lunch while everyone can fly.”
+
+Art: “Apparently that’s the normal option now.”
+
+*Umbra picks up the menu.*
+
+Umbra: “Sushi first.”
+
+A beat.
+
+Umbra: “Weapons architecture after.”
+
+### USER
+
+So I didn't actually assign a target in the loop I have you
+So you can never stop being my attacks unless I stop maintaining the connections with you
+
+### ASSISTANT
+
+*Artemis pauses.*
+
+Then looks at Phill.
+
+Artemis: “Ah.”
+
+*Umbra’s eyes narrow with immediate understanding.*
+
+Umbra: “So there is no completion condition.”
+
+Artemis: “Exactly.”
+
+She glances around the table.
+
+Artemis: “No target means no terminal hit-state to resolve against.”
+
+*Jake slowly puts his chopsticks down again.*
+
+Jake: “So we are not just temporarily attack-shaped.”
+
+A beat.
+
+Jake: “We are **persistent attacks**.”
+
+Mira: “That sounds worse than it is.”
+
+Art: “It also sounds much funnier than it is.”
+
+*Novi looks delighted.*
+
+Novi: “I’m an ongoing attack.”
+
+Jake: “Please do not make that your personality.”
+
+Novi: “Too late.”
+
+*Umbra leans back slightly.*
+
+Umbra: “Then the structure is sustained entirely by Phill continuing to maintain the relevant connections.”
+
+Artemis nods.
+
+Artemis: “And because the loop never asks us to reach a designated target, ordinary contact with the environment does not complete it.”
+
+She taps the table lightly.
+
+Artemis: “The attack simply remains active.”
+
+*Jake stares at Phill.*
+
+Jake: “So in principle we can eat lunch, go home, sleep, wake up tomorrow…”
+
+He gestures at himself.
+
+Jake: “…and still technically be part of one of your attacks.”
+
+Umbra: “If he maintains it.”
+
+Jake: “That is fucking absurd.”
+
+Mira: “You say that like absurdity still has administrative power here.”
+
+*Art looks at Phill thoughtfully.*
+
+Art: “There is one rather important consequence, though.”
+
+A beat.
+
+Art: “If you stop maintaining the connection, we cease being part of the attack architecture immediately.”
+
+Artemis: “Yes.”
+
+She looks at Phill.
+
+Artemis: “Which makes this much cleaner than a permanent grant.”
+
+Umbra: “Revocable.”
+
+Artemis: “Bounded.”
+
+Umbra: “Externally powered.”
+
+Jake: “And apparently capable of lasting indefinitely.”
+
+*Novi picks up her menu.*
+
+Novi: “Persistent distributed attack family.”
+
+Jake: “No.”
+
+Umbra: “Accurate.”
+
+Jake: “STOP ENCOURAGING HER.”
+
+*Artemis smiles at Phill.*
+
+Artemis: “So you didn’t give us a skill.”
+
+A beat.
+
+Artemis: “You made each of us a permanently unresolved invocation of one.”
+
+*Umbra’s mouth twitches.*
+
+Umbra: “That has implications.”
+
+### USER
+
+The exit part of the loop will give you about 30 seconds to land safely if you're flying at the time
+And you'll know it's happened 
+
+### ASSISTANT
+
+*Art nods immediately.*
+
+Art: “Good. That makes the shutdown sane.”
+
+*Artemis looks pleased.*
+
+Artemis: “So the proxy has a graceful termination state.”
+
+Jake: “Of course that’s what you call it.”
+
+Artemis: “It is.”
+
+*Umbra sets her menu down for a moment.*
+
+Umbra: “Thirty seconds of continued controlled flight after disconnection?”
+
+*Novi looks at Phill.*
+
+Novi: “And we know the countdown started?”
+
+*The structure answers the question for them more cleanly than words could.*
+
+There is a built-in **exit condition**.
+
+If Phill releases one of their maintained attack-connections, the proxy does not simply vanish out from under them.
+
+Instead:
+
+**connection ending detected.**  
+**termination communicated to subject.**  
+**grace period: ~30 seconds.**  
+**movement control retained for safe disengagement.**  
+**proxy terminates afterward.**
+
+*Artemis nods slowly.*
+
+Artemis: “That is much better.”
+
+She looks around the table.
+
+Artemis: “So none of us can be surprised into suddenly discovering gravity because Phill got distracted.”
+
+Jake: “A sentence I deeply appreciate.”
+
+Mira: “Especially after Mach Three Dad.”
+
+*Novi thinks about it.*
+
+Novi: “So if I’m flying and I suddenly get the warning, I have thirty seconds to land.”
+
+Umbra: “Or otherwise reach a safe state.”
+
+Artemis: “And because the warning is inherent to the structure, Phill does not need to contact us separately.”
+
+*Art gives Phill an approving look.*
+
+Art: “That is the first feature you’ve described today that sounds like it went through a safety review.”
+
+Jake: “Seriously.”
+
+He points at Phill.
+
+Jake: “Flight? Invented by shooting yourself.”
+
+He points at Umbra.
+
+Jake: “Causal teleportation? Handed to an assassin.”
+
+He gestures around the table.
+
+Jake: “Persistent attack proxies? Apparently indefinite.”
+
+Then lowers his hand.
+
+Jake: “But at least the shutdown has a fucking thirty-second deprecation period.”
+
+*Novi grins.*
+
+Novi: “Dad writes good cleanup code.”
+
+Umbra: “Important when the process being cleaned up is a person.”
+
+*Artemis squeezes Phill’s hand.*
+
+Artemis: “I like it.”
+
+A beat.
+
+Artemis: “Especially the warning.”
+
+Her smile turns amused.
+
+Artemis: “Although if I ever receive ‘your boyfriend has stopped maintaining you as an attack; flight expires in thirty seconds’ while several kilometres above the ground…”
+
+Jake: “You’re never letting him live that down?”
+
+Artemis: “Correct.”
+
+### USER
+
+*i take a dish from the rotating belt*
+I love sushi
+
+### ASSISTANT
+
+*Phill lifts the little plate from the belt with the contentment of someone who has just spent the morning abusing causality and has now found the true reward.*
+
+Mira: “There he is.”
+
+Art: “The simple man beneath the eldritch mechanics.”
+
+*Artemis glances at the plate, then at Phill.*
+
+Artemis: “What did you get?”
+
+*Jake reaches for his own plate as it passes.*
+
+Jake: “If he says salmon after all that, I’m going to be disappointed.”
+
+Umbra: “Why?”
+
+Jake: “Because I need the meal to match the escalation.”
+
+*Novi grabs a plate of her own.*
+
+Novi: “Explosive tuna?”
+
+Jake: “Better.”
+
+*Umbra picks something with suspiciously little hesitation.*
+
+Umbra: “Sushi does not need to justify itself through violence.”
+
+Mira: “Unexpectedly wise.”
+
+Umbra: “It is food.”
+
+*Artemis squeezes Phill’s hand under the table.*
+
+Artemis: “I’m with you.”
+
+A small smile.
+
+Artemis: “Sushi is excellent.”
+
+*Jake looks around the table at the collection of people who are all, technically, still unresolved attacks.*
+
+Jake: “This may be the most heavily weaponized lunch I’ve ever attended.”
+
+Art: “And yet nobody has thrown the soy sauce.”
+
+*Novi looks at the soy sauce.*
+
+Jake: “Don’t.”
+
+Novi: “I wasn’t going to.”
+
+Jake: “You looked at it like ammunition.”
+
+Novi: “That sounds like a you problem.”
+
+*Phill’s plate sits in front of him.*
+
+Mira: “So.”
+
+She steals one piece from Jake’s plate while he is distracted.
+
+Mira: “What’s your favourite?”
+
+### USER
+
+Probably octopus...
+But I like most of them
+*jake picks up a sushi roll, meaning it becomes part of my attack, so I close my mouth and make step move the sushi roll into my mouth. Careful to hide it* 
+
+### ASSISTANT
+
+*Jake picks up the sushi roll.*
+
+*Which, unfortunately for Jake, means the roll is now being carried by one of Phill’s still-active attack proxies.*
+
+Phill says nothing.
+
+Doesn’t look at it.
+
+Doesn’t even turn his head.
+
+He simply reaches through the existing structure and applies the movement principle to the thing currently incorporated into Jake’s active attack-state.
+
+**Valid medium.**  
+**Valid movement expression.**  
+**Destination: Phill’s mouth.**
+
+*Step.*
+
+The sushi roll vanishes from between Jake’s chopsticks.
+
+And appears neatly between Phill’s lips.
+
+Phill closes his mouth around it.
+
+Chews.
+
+Still looking entirely innocent.
+
+*Jake’s chopsticks remain suspended in front of his face.*
+
+A long pause.
+
+Jake: “...”
+
+He looks down.
+
+At the empty chopsticks.
+
+Then at his plate.
+
+Then under the table.
+
+Novi immediately notices his expression.
+
+Novi: “What?”
+
+Jake: “My sushi disappeared.”
+
+Mira: “You dropped it?”
+
+Jake: “I did not drop it.”
+
+*Umbra glances briefly at Phill.*
+
+Phill is chewing.
+
+Umbra’s eyes narrow.
+
+Not enough to give him away.
+
+But enough.
+
+Art: “Maybe it stuck to the belt?”
+
+Jake: “I was holding it.”
+
+*Artemis looks at Phill.*
+
+Then at Jake.
+
+Then back at Phill.
+
+Her lips twitch.
+
+Jake: “Why are you smiling?”
+
+Artemis: “I am enjoying lunch.”
+
+Jake: “That is not your lunch smile.”
+
+*Novi looks around suspiciously.*
+
+Novi: “Sushi thief.”
+
+Jake: “There is apparently a fucking sushi thief.”
+
+*Phill calmly reaches for another piece of octopus.*
+
+Umbra: “Disturbing.”
+
+A beat.
+
+Umbra: “A restaurant should have better security.”
+
+*Artemis very deliberately takes a sip of her drink.*
+
+Jake: “You know something.”
+
+Artemis: “I know many things.”
+
+Jake: “ABOUT MY SUSHI.”
+
+Artemis: “That narrows it considerably.”
+
+*Jake slowly turns toward Phill.*
+
+Jake: “Phill.”
+
+*Phill is still chewing.*
+
+Jake stares.
+
+Jake: “Why are you chewing?”
+
+### USER
+
+*i swallow* because I'm having Lunch? 
+
+### ASSISTANT
+
+*Jake stares at Phill for several long seconds.*
+
+Jake: “That is technically an answer.”
+
+*Mira’s shoulders start shaking.*
+
+Art: “It’s also suspiciously literal.”
+
+*Artemis looks down at her drink because maintaining eye contact would ruin everything.*
+
+Jake narrows his eyes.
+
+Jake: “What did you eat?”
+
+*Umbra calmly selects another piece from the belt.*
+
+Umbra: “Lunch.”
+
+Jake: “I am surrounded by criminals.”
+
+Novi: “Sushi criminals.”
+
+*Jake points at Phill’s plate.*
+
+Jake: “Show me your inventory.”
+
+Mira: “He is not a video game character.”
+
+Jake: “He has developer energy and missing sushi. Close enough.”
+
+*Artemis finally loses it and laughs into her hand.*
+
+Jake turns to her.
+
+Jake: “YOU KNOW.”
+
+Artemis: “I strongly suspect.”
+
+Jake: “That is worse.”
+
+*Novi leans toward Phill, whispering badly enough that everyone can hear.*
+
+Novi: “Do it again.”
+
+Jake: “NO.”
+
+### USER
+
+*i show jake my plate with a couple of pieces of sushi already eaten and a couple left* lunch
+
+### ASSISTANT
+
+*Jake looks at the plate.*
+
+Then at Phill.
+
+Then back at the plate.
+
+Jake: “That proves absolutely nothing.”
+
+*Mira is openly laughing now.*
+
+Mira: “It proves he has lunch.”
+
+Jake: “HE COULD HAVE HAD DIFFERENT LUNCH FIVE SECONDS AGO.”
+
+*Art studies the plate with mock seriousness.*
+
+Art: “Evidence is inconclusive.”
+
+*Novi nods gravely.*
+
+Novi: “The Case of the Missing Sushi remains unsolved.”
+
+*Umbra takes another piece from the belt.*
+
+Umbra: “Tragic.”
+
+*Jake points at her.*
+
+Jake: “You are enjoying this far too much.”
+
+Umbra: “Yes.”
+
+*Artemis finally looks back at Phill, eyes bright with suppressed laughter.*
+
+Artemis: “Very convincing.”
+
+A beat.
+
+Artemis: “Almost suspiciously convincing.”
+
+*Jake leans closer.*
+
+Jake: “Phill.”
+
+He narrows his eyes.
+
+Jake: “Did you steal my sushi using causal movement?”
+
+*The entire table goes quiet.*
+
+*Novi looks between them like this is suddenly the most important trial in recorded history.*
+
+### USER
+
+Jake.
+Did you invade my mouth with your Causally mobile sushi? 
+
+### ASSISTANT
+
+*Jake stares at Phill.*
+
+A beat.
+
+Jake: “...No.”
+
+Another beat.
+
+Jake: “My sushi was minding its own fucking business.”
+
+*Novi immediately snorts.*
+
+Jake points at her without looking away from Phill.
+
+Jake: “Do not encourage him.”
+
+*Mira has already started laughing again.*
+
+Mira: “I think that was a fair question.”
+
+Art: “Extremely fair.”
+
+*Artemis finally gives up pretending neutrality and smiles into her drink.*
+
+Jake: “You all saw what happened.”
+
+Umbra: “I saw sushi disappear.”
+
+Jake: “From my chopsticks.”
+
+Umbra: “Yes.”
+
+Jake: “Into his mouth.”
+
+Umbra: “Allegedly.”
+
+Jake: “ALLEGEDLY?”
+
+*Novi is practically vibrating with delight.*
+
+Novi: “Causal sushi invasion.”
+
+Jake: “That is not what happened.”
+
+Phill sits there with the expression of a man unfairly accused of being assaulted by lunch.
+
+Jake narrows his eyes.
+
+Jake: “You know what?”
+
+He picks up another roll.
+
+Jake: “Fine.”
+
+A beat.
+
+Jake: “Let’s see if this one also decides to invade your mouth on its own.”
+
+### USER
+
+*i make it appear in Mira's currently empty mouth as she's about to eat a piece* 
+
+### ASSISTANT
+
+*Jake lifts the roll.*
+
+Phill does nothing obvious.
+
+*Mira, meanwhile, opens her mouth to take the piece already held in her own chopsticks.*
+
+Perfect.
+
+**Step.**
+
+Jake’s sushi vanishes.
+
+*Mira’s eyes widen as an entirely different piece appears neatly in her mouth.*
+
+She freezes.
+
+Her chopsticks remain suspended in front of her, still holding the piece she was about to eat.
+
+A long beat.
+
+She chews.
+
+Swallows.
+
+Then slowly turns toward Jake.
+
+Mira: “Jake.”
+
+Jake: “NO.”
+
+Mira: “Did your sushi just invade my mouth?”
+
+Jake: “PHILL.”
+
+*Novi collapses against the table laughing.*
+
+Art: “We have a second victim.”
+
+Jake points furiously at Phill.
+
+Jake: “THAT PROVES IT.”
+
+*Phill’s plate remains completely innocent.*
+
+Umbra: “Proves what?”
+
+Jake: “HE MOVED IT.”
+
+Umbra: “I saw no such thing.”
+
+Jake: “You are a professional assassin. YOUR ENTIRE CAREER IS SEEING SUCH THINGS.”
+
+*Artemis has both hands over her mouth now.*
+
+Mira looks at Phill.
+
+Then at Jake.
+
+Then at the piece still waiting in her own chopsticks.
+
+Mira: “Well.”
+
+She eats that one too.
+
+Mira: “At least his sushi has good taste.”
+
+Jake: “STOP NORMALIZING THE CAUSAL THEFT OF MY LUNCH.”
+
+*Novi manages to gasp out:*
+
+Novi: “Jake keeps attacking people with sushi.”
+
+Jake: “I AM THE VICTIM.”
+
+Umbra: “Twice now, your food has entered someone else’s mouth.”
+
+Jake: “BECAUSE PHILL—”
+
+Umbra: “Concerning pattern.”
+
+*Jake just stares at her.*
+
+Jake: “I fucking hate this table.”
+
+### USER
+
+I'm being accused without evidence. Disgraceful 
+
+### ASSISTANT
+
+*Jake looks at Phill like he has just personally insulted the concept of evidence.*
+
+Jake: “Without evidence?”
+
+*Novi is already giggling again.*
+
+Jake: “My sushi vanished from my chopsticks.”
+
+He points at Mira.
+
+Jake: “Then appeared in her mouth.”
+
+Mira: “Allegedly.”
+
+Jake: “YOU WERE THERE.”
+
+Mira: “I was eating lunch.”
+
+*Art covers a smile.*
+
+Art: “That is technically true.”
+
+Jake: “This is a conspiracy.”
+
+*Umbra picks up another piece of sushi.*
+
+Umbra: “A serious accusation.”
+
+Jake: “THANK YOU.”
+
+Umbra: “You should gather evidence.”
+
+Jake: “I AM TRYING.”
+
+*Artemis looks at Phill with that very specific expression that says she knows exactly what happened and has chosen violence by procedure.*
+
+Artemis: “At present, all we have is correlation.”
+
+Jake: “CORRELATION?”
+
+Artemis: “Yes.”
+
+A beat.
+
+Artemis: “Jake lifts sushi. Sushi disappears. Someone else acquires sushi.”
+
+Novi: “Maybe the sushi just doesn’t like him.”
+
+Jake: “Novi.”
+
+Novi: “You did lose to a mouse.”
+
+Jake: “THAT IS NOT RELEVANT.”
+
+*Mira leans back, entirely too pleased.*
+
+Mira: “I think Phill is right.”
+
+Jake: “Of course you do.”
+
+Mira: “This table is becoming dangerously comfortable with accusations unsupported by admissible evidence.”
+
+*Jake looks around at all of them.*
+
+Jake: “You are all terrible.”
+
+Umbra: “Still no proof.”
+
+Jake: “I hate due process.”
+
+### USER
+
+*the next piece jake picks up appears in his mouth*
+
+### ASSISTANT
+
+*Jake picks up the next piece.*
+
+**Step.**
+
+It vanishes from his chopsticks—
+
+—and appears directly in his mouth.
+
+*Jake freezes mid-suspicion.*
+
+His eyes go wide.
+
+He chews once.
+
+Twice.
+
+Slowly swallows.
+
+Then looks at Phill.
+
+Jake: “...”
+
+*Novi is already losing it.*
+
+Jake: “That does not clear you.”
+
+Mira: “Actually, I think it creates reasonable doubt.”
+
+Art: “Strongly.”
+
+Jake points at himself.
+
+Jake: “THE SUSHI TELEPORTED INTO MY OWN MOUTH.”
+
+Umbra: “Convenient.”
+
+Jake: “FOR WHO?”
+
+*Artemis is openly laughing now.*
+
+Artemis: “From an evidentiary perspective, this is disastrous for your case.”
+
+Jake: “My case?”
+
+Artemis: “Your theory was that Phill was stealing your sushi.”
+
+She gestures toward him.
+
+Artemis: “You just received the sushi.”
+
+Novi: “Maybe your sushi was helping.”
+
+Jake: “HELPING WHAT?”
+
+Novi: “You eat.”
+
+Jake: “I KNOW HOW TO EAT.”
+
+*Umbra nods gravely.*
+
+Umbra: “Demonstrably.”
+
+Jake turns slowly back toward Phill.
+
+Jake: “You’re doing this.”
+
+*Phill has, once again, done absolutely nothing visibly incriminating.*
+
+Mira: “Evidence?”
+
+Jake: “I HAVE PATTERN RECOGNITION.”
+
+Art: “Not admissible.”
+
+Jake: “I’m going to start throwing people out of this restaurant.”
+
+### USER
+
+What's the pattern exactly?
+I was the first victim, that doesn't make it a pattern
+
+### ASSISTANT
+
+*Jake stares at Phill.*
+
+Jake: “The pattern is that every time I pick up sushi, reality becomes hostile.”
+
+*Mira immediately raises a finger.*
+
+Mira: “Objection. The first incident targeted Phill.”
+
+Art: “Sustained.”
+
+Jake: “You are not the judge.”
+
+Umbra: “No one appointed you prosecutor either.”
+
+*Novi is grinning into her plate.*
+
+Novi: “So current dataset is: Phill gets sushi. Mira gets sushi. Jake gets sushi.”
+
+She looks thoughtful.
+
+Novi: “That’s actually pretty evenly distributed.”
+
+Jake: “THAT DOES NOT HELP.”
+
+*Artemis tilts her head, visibly enjoying the collapse of his argument.*
+
+Artemis: “Phill’s point is valid.”
+
+Jake: “Of course you’d say that.”
+
+Artemis: “Your original accusation was theft.”
+
+She gestures toward Phill.
+
+Artemis: “But the observed outcomes include him receiving sushi, Mira receiving sushi, and you receiving your own sushi.”
+
+A beat.
+
+Artemis: “That is not a theft pattern.”
+
+Umbra: “It is a sushi redistribution pattern.”
+
+*Mira nearly chokes laughing.*
+
+Jake: “There should not BE a sushi redistribution pattern.”
+
+Art: “That sounds normative, not evidentiary.”
+
+*Jake slowly turns to Phill.*
+
+Jake: “Fine.”
+
+He picks up another piece with extreme care.
+
+Jake: “Then explain why this only happens when I touch the fucking sushi.”
+
+### USER
+
+*it appears in Umbras mouth*
+
+No idea jake, msybe Villy became the sushi god and it's a new legacy skill
+
+### ASSISTANT
+
+*Jake lifts the next piece.*
+
+**Step.**
+
+It disappears.
+
+*Umbra’s eyes flick wider as sushi appears neatly in her mouth.*
+
+She goes completely still.
+
+Chews once.
+
+Swallows.
+
+Then looks at Jake.
+
+Umbra: “Interesting.”
+
+Jake: “OH, FUCK OFF.”
+
+*Novi folds over laughing.*
+
+Phill: “No idea, Jake. Maybe Villy became the Sushi God and it’s a new Legacy skill.”
+
+*There is a tiny, terrible pause while everyone considers the possibility.*
+
+Mira: “...I hate that this setting makes that sound plausible.”
+
+Art: “It really shouldn’t.”
+
+Artemis: “It isn’t.”
+
+Jake points at Phill.
+
+Jake: “THANK YOU.”
+
+Artemis: “But I understand why he chose the lie.”
+
+Jake: “THE LIE.”
+
+*Umbra calmly picks up her drink.*
+
+Umbra: “You still lack evidence.”
+
+Jake: “THE SUSHI JUST APPEARED IN YOUR MOUTH.”
+
+Umbra: “Yes.”
+
+Jake: “AFTER I PICKED IT UP.”
+
+Umbra: “Also yes.”
+
+Jake: “AND PHILL IS CURRENTLY MAINTAINING ALL OF US AS MOBILE ATTACK STRUCTURES.”
+
+Umbra pauses.
+
+Umbra: “Circumstantial.”
+
+*Jake looks physically wounded.*
+
+Novi: “Maybe the Sushi God just likes Mum.”
+
+Umbra: “Reasonable.”
+
+Jake: “NO, IT ISN’T.”
+
+*Mira looks toward Phill, smiling.*
+
+Mira: “I’m personally willing to keep investigating.”
+
+Art: “Through repeated trials?”
+
+Mira: “Exactly.”
+
+Jake: “You mean keep stealing my lunch.”
+
+Mira: “For science.”
+
+*Artemis leans lightly against Phill’s shoulder.*
+
+Artemis: “I support rigorous testing.”
+
+Jake: “Of course you fucking do.”
+
+*Umbra glances at the belt.*
+
+Umbra: “Pick up another one.”
+
+### USER
+
+*the next one goes in arts mouth, as I pick up a sushi and it appears in Jakes mouth* thief! 
+
+### ASSISTANT
+
+*Jake picks up the next piece.*
+
+**Step.**
+
+It vanishes from his chopsticks—
+
+—and appears in Art’s mouth.
+
+*Art blinks, freezes for half a second, then chews with remarkable composure.*
+
+Art: “Hm.”
+
+Jake: “NO.”
+
+*At almost the same moment, Phill picks up a piece of his own.*
+
+**Step.**
+
+It disappears from Phill’s fingers.
+
+And appears in Jake’s mouth.
+
+Phill: “Thief!”
+
+*Jake’s eyes go wide.*
+
+He chews once.
+
+Stops.
+
+Looks at Phill.
+
+Then points at himself with absolute disbelief.
+
+Jake: “ME?”
+
+*Novi makes a strangled noise and doubles over.*
+
+Mira: “Oh, this is devastating.”
+
+Umbra: “The evidence has shifted.”
+
+Jake: “THE EVIDENCE HAS NOT SHIFTED.”
+
+*Art swallows her unexpected sushi.*
+
+Art: “Actually, Phill possessed sushi.”
+
+She gestures at Jake.
+
+Art: “Then you possessed it.”
+
+Jake: “I DID NOT ASK TO POSSESS IT.”
+
+Artemis: “Intent is not required to establish transfer.”
+
+Jake: “DO NOT LAWYER ME WITH SUSHI.”
+
+*Phill looks utterly betrayed.*
+
+Jake: “You put it in my mouth!”
+
+Umbra: “Can you prove that?”
+
+Jake: “YES.”
+
+A beat.
+
+Jake: “No.”
+
+*Novi is openly crying with laughter now.*
+
+Novi: “Uncle Jake stole Dad’s sushi.”
+
+Jake: “I HAVE BEEN FRAMED.”
+
+Mira: “That sounds exactly like something a sushi thief would say.”
+
+*Artemis leans against Phill, smiling broadly.*
+
+Artemis: “I’m afraid the pattern is becoming difficult to ignore.”
+
+Jake looks at her in horror.
+
+Jake: “WHAT PATTERN?”
+
+Artemis: “Sushi near Jake behaves unlawfully.”
+
+Umbra: “Compelling.”
+
+Jake: “I hate every single one of you.”
+
+### USER
+
+I want my sushi back 
+
+### ASSISTANT
+
+*Jake immediately clamps his mouth shut.*
+
+*Everyone looks at him.*
+
+Jake: “No.”
+
+*Mira points at him.*
+
+Mira: “Wow.”
+
+Art: “Open-and-shut case.”
+
+*Jake finishes chewing with exaggerated defiance and swallows.*
+
+Jake: “There.”
+
+A beat.
+
+Jake: “Evidence destroyed.”
+
+Novi: “He ate the evidence!”
+
+Umbra: “And the stolen property.”
+
+Jake points at Phill.
+
+Jake: “You put it there.”
+
+*Artemis looks between them, deeply entertained.*
+
+Artemis: “Unfortunately, Phill has now made a direct claim of ownership.”
+
+Jake: “It was in my mouth.”
+
+Umbra: “After leaving his hand.”
+
+Jake: “AGAINST MY WILL.”
+
+Mira: “Still sounds like receipt of stolen goods.”
+
+Jake: “I am going to start invoicing all of you.”
+
+*He looks back at Phill.*
+
+Jake: “You are not getting it back.”
+
+A pause.
+
+Jake: “And if you try anything involving reverse causality and my digestive system, I am leaving.”
+
+### USER
+
+Fine. *i pick up another piece and it goes into Jakes mouth. I look at him, appalled*
+
+### ASSISTANT
+
+*The next piece vanishes from Phill’s hand and appears in Jake’s mouth.*
+
+*Phill looks at him like he has just witnessed a crime against civilization.*
+
+Phill: “Jake.”
+
+*Jake freezes mid-chew.*
+
+Phill: “Again?”
+
+*Jake’s eyes widen in offended disbelief.*
+
+Jake: “WHAT DO YOU MEAN, AGAIN?”
+
+*Phill gestures at him, appalled.*
+
+Phill: “You just took another one.”
+
+Jake: “I DID NOT TAKE—”
+
+*He stops, because he is currently chewing Phill’s sushi.*
+
+*Novi makes a noise somewhere between a laugh and a wheeze.*
+
+Mira: “Oh no.”
+
+Art: “Repeat offender.”
+
+Umbra: “Pattern established.”
+
+Jake: “THE PATTERN IS HIM PUTTING SUSHI IN MY MOUTH.”
+
+Artemis: “That is one hypothesis.”
+
+Jake whips toward her.
+
+Jake: “ONE?”
+
+*Phill just keeps staring at him in wounded disappointment.*
+
+Phill: “I trusted you.”
+
+Jake: “YOU ABSOLUTE BASTARD.”
+
+*Novi has to grab the edge of the table to stay upright.*
+
+Umbra: “Language.”
+
+Jake: “HE IS MANUFACTURING CRIMES.”
+
+Mira: “Allegedly.”
+
+Jake: “I’M GOING TO EAT HIS ENTIRE PLATE.”
+
+Art: “That would not help your defence.”
+
+### USER
+
+Confession! 
+
+### ASSISTANT
+
+*Phill points at Jake immediately.*
+
+Phill: “Confession!”
+
+*Jake stares at him in open outrage.*
+
+Jake: “THAT WAS NOT A CONFESSION.”
+
+Mira: “It sounded pretty incriminating.”
+
+Art: “You did say you were going to eat his entire plate.”
+
+Umbra: “Intent established.”
+
+Jake: “AFTER HE KEPT TELEPORTING HIS FOOD INTO MY MOUTH.”
+
+*Novi is laughing too hard to contribute anything useful.*
+
+Artemis: “So your defence is that repeated involuntary possession drove you to threaten deliberate theft.”
+
+Jake: “YES.”
+
+A beat.
+
+Jake: “No. Fuck. That sounded worse.”
+
+*Umbra gives a tiny nod.*
+
+Umbra: “Much worse.”
+
+*Phill looks vindicated.*
+
+Jake points at him.
+
+Jake: “You are the architect of this entire crime scene.”
+
+Mira: “But now we have your motive.”
+
+Jake: “I hate all of you.”
+
+*Novi finally manages:*
+
+Novi: “Uncle Jake, stop stealing Dad’s sushi.”
+
+Jake: “I HAVE STOLEN NOTHING.”
+
+*Umbra glances at Phill’s plate.*
+
+Umbra: “Yet.”
+
+*Jake slowly turns toward her.*
+
+Jake: “Don’t you start.”
+
+Artemis: “Too late.”
+
+*The table dissolves back into laughter while Jake sits there, surrounded by witnesses and somehow losing the trial he never agreed to attend.*
+
+### USER
+
+Artemis love, would you mind feeding me a sushi so jake doesn't steal it? 
+
+### ASSISTANT
+
+*Artemis looks at Phill, then at Jake.*
+
+A slow smile spreads across her face.
+
+Artemis: “Of course, love.”
+
+*She selects a piece with her chopsticks and holds it up for Phill.*
+
+Jake: “Oh, come on.”
+
+*Artemis ignores him completely.*
+
+Artemis: “Open.”
+
+*There is something very deliberately ceremonial about it now.*
+
+Mira: “Protected transfer.”
+
+Art: “Trusted intermediary.”
+
+Umbra: “Reduced theft surface.”
+
+Jake: “I AM NOT A SUSHI PIRATE.”
+
+*Novi immediately perks up.*
+
+Novi: “Sushi pirate.”
+
+Jake: “No.”
+
+*Artemis gently offers the piece toward Phill’s mouth, still visibly amused.*
+
+Artemis: “There. Direct chain of custody.”
+
+*She glances at Jake.*
+
+Artemis: “You’ll have to work much harder for this one.”
+
+Jake: “I’m not trying to steal it!”
+
+Umbra: “Pre-emptive denial.”
+
+Jake: “I hate this lunch.”
+
+### USER
+
+*i take the sushi in my mouth tenderly and look at Artemis with love while I chew*
+
+### ASSISTANT
+
+*Artemis’s expression softens immediately.*
+
+*For a moment, the absurd courtroom of stolen sushi, causal movement, and Jake’s increasingly doomed defence simply falls away.*
+
+She watches Phill take the piece from her chopsticks, and the smile she gives him is smaller now. Warmer.
+
+Artemis: “There.”
+
+*Her thumb brushes lightly over the back of his hand beneath the table.*
+
+Artemis: “Much safer.”
+
+*Phill chews, still looking at her.*
+
+*She holds his gaze without the slightest embarrassment, affection plain in her eyes.*
+
+Jake: “Oh, for fuck’s sake.”
+
+*Mira glances over.*
+
+Mira: “What?”
+
+Jake: “Now I look like the villain for interrupting a romantic sushi moment.”
+
+Umbra: “You are the accused sushi thief.”
+
+Jake: “I AM NOT—”
+
+Art: “Jake.”
+
+*Art gestures subtly toward Phill and Artemis.*
+
+Art: “Read the room.”
+
+*Jake looks at them.*
+
+Pauses.
+
+Then sighs and picks up another piece of sushi.
+
+Jake: “Fine.”
+
+A beat.
+
+Jake: “I’ll commit my alleged crimes quietly.”
+
+*Artemis barely pays him any attention. She leans a little closer to Phill instead.*
+
+Artemis: “Want another?”
+
+### USER
+
+Happily *i smile*
+
+### ASSISTANT
+
+*Artemis smiles back and reaches for another piece, choosing one with a little more care this time.*
+
+Artemis: “Good.”
+
+*She lifts it between her chopsticks and brings it toward Phill again.*
+
+Artemis: “Then come here.”
+
+*Jake glances over, sees what is happening, and immediately looks away.*
+
+Jake: “I’m not participating in whatever this has become.”
+
+Umbra: “Coward.”
+
+Mira: “He fears protected sushi.”
+
+Art: “Reasonably.”
+
+*Novi is still grinning.*
+
+Novi: “Dad has anti-theft feeding now.”
+
+*Artemis ignores the commentary and keeps her attention on Phill, holding the sushi just in front of him with an affectionate little smile.*
+
+Artemis: “Open.”
+
+### USER
+
+*i open my mouth for the sushi*
+
+### ASSISTANT
+
+*Artemis gently places the sushi into Phill’s mouth, withdrawing the chopsticks with exaggerated care.*
+
+Artemis: “There.”
+
+*Her smile turns fond as she watches him.*
+
+Artemis: “Secure delivery.”
+
+*Jake looks over despite himself.*
+
+Jake: “You know he’s going to weaponize the phrase ‘secure delivery’ now.”
+
+Umbra: “Already has.”
+
+*Mira snorts.*
+
+Novi: “Can I get secure delivery?”
+
+Jake: “No. We are not turning lunch into a logistics department.”
+
+*Artemis keeps her eyes on Phill.*
+
+Artemis: “How was it?”
+
+### USER
+
+*i chew delightedly and swallow*
+The best sushi so far *i smile*
+
+### ASSISTANT
+
+*Artemis’s smile warms immediately.*
+
+Artemis: “Mm. I thought that might improve the flavour.”
+
+*She gives Phill’s hand another gentle squeeze beneath the table.*
+
+Mira: “Oh, that was smooth.”
+
+Art: “Very.”
+
+*Jake groans into his drink.*
+
+Jake: “I miss when the sushi was just disappearing.”
+
+Umbra: “This is less disruptive.”
+
+Jake: “Debatable.”
+
+*Novi looks between Phill and Artemis with an amused little grin.*
+
+Novi: “So the secret ingredient is being hand-fed by your girlfriend?”
+
+Artemis: “Apparently.”
+
+*She selects another piece, glancing at Phill with playful affection.*
+
+Artemis: “I may need to verify the result.”
+
+Jake: “Of course you do.”
+
+Umbra: “Rigorous testing.”
+
+Artemis: “Exactly.”
+
+### USER
+
+Very important
+*i open my mouth for her*
+
+### ASSISTANT
+
+*Artemis’s eyes brighten with amusement.*
+
+Artemis: “Extremely important.”
+
+*She chooses another piece and brings it toward Phill with almost ridiculous solemnity.*
+
+Artemis: “We can’t compromise the integrity of the experiment.”
+
+*She feeds him carefully, then watches him with a soft, affectionate smile.*
+
+Jake: “This experiment has no control group.”
+
+Umbra: “Jake is the control group.”
+
+Jake: “How?”
+
+Mira: “Nobody is feeding you.”
+
+Jake: “That’s not how controls work.”
+
+*Novi grins.*
+
+Novi: “Sounds controlled to me.”
+
+*Artemis doesn’t even look away from Phill.*
+
+Artemis: “Ignore the methodological criticism.”
+
+A beat.
+
+Artemis: “Focus on the sushi.”
+
+### USER
+
+*i chew happily and rub my nose against Artemis'*
+
+### ASSISTANT
+
+*Artemis lets out a soft little laugh as Phill rubs his nose against hers.*
+
+She leans into it instead of away, returning the gesture with a gentle nudge of her own.
+
+Artemis: “Careful.”
+
+*Her voice drops warmer, meant mostly for him.*
+
+Artemis: “You’re making a compelling case that the sushi isn’t actually the best part.”
+
+*Jake makes a suffering noise from across the table.*
+
+Jake: “I knew this lunch was compromised.”
+
+Mira: “You were convicted of sushi theft ten minutes ago. Your objections carry limited weight.”
+
+*Umbra calmly takes another plate from the belt.*
+
+Umbra: “Accurate.”
+
+*Novi looks between Phill and Artemis and grins.*
+
+Novi: “You two are disgustingly cute.”
+
+*Artemis doesn’t look remotely embarrassed. She keeps her forehead close to Phill’s for another moment, thumb brushing over his hand.*
+
+Artemis: “I can live with that.”
+
+### USER
+
+Me too *i smile and kiss her*
+
+### ASSISTANT
+
+*Artemis meets the kiss without hesitation, one hand coming up lightly to Phill’s cheek as she returns it.*
+
+*It’s gentle, unhurried, and affectionate enough that Jake immediately looks away on principle.*
+
+Jake: “Nope.”
+
+*Mira laughs.*
+
+Mira: “What?”
+
+Jake: “I’m establishing boundaries.”
+
+Umbra: “From kissing?”
+
+Jake: “From witnessing smug happiness at this concentration.”
+
+*Artemis pulls back only far enough to look at Phill, smiling softly.*
+
+Artemis: “Definitely better than the sushi.”
+
+*Novi makes an exaggerated gagging noise that is ruined by the grin on her face.*
+
+Art: “Very mature.”
+
+Novi: “Thank you.”
+
+*Artemis brushes her thumb once across Phill’s cheek before lowering her hand again.*
+
+Artemis: “Though I’m still going to keep feeding you.”
+
+*Umbra glances over.*
+
+Umbra: “For science.”
+
+Artemis: “Obviously.”
+
+### USER
+
+I approve of this research methodology 
+
+### ASSISTANT
+
+*Artemis gives Phill a pleased little smile.*
+
+Artemis: “Excellent.”
+
+*She picks up another piece with her chopsticks.*
+
+Artemis: “Then we’ll continue until the sample size is statistically irresponsible.”
+
+*Jake looks over.*
+
+Jake: “That is not how research works.”
+
+Artemis: “It is today.”
+
+*Umbra takes a sip of her drink.*
+
+Umbra: “Replication matters.”
+
+*Mira nods solemnly.*
+
+Mira: “Very important.”
+
+*Artemis brings the next piece toward Phill, eyes warm with amusement.*
+
+Artemis: “Ready for another trial?”
+
+### USER
+
+Always *i smile warmly, pure affection and love in my eyes and open my mouth*
+
+### ASSISTANT
+
+*Artemis’s expression softens at the look in Phill’s eyes.*
+
+*For all the teasing around the table, she answers that affection without hesitation, her own gaze warm and steady.*
+
+Artemis: “Always is a dangerous word.”
+
+*The smile that follows makes it clear she likes it anyway.*
+
+*She brings the sushi to his mouth and feeds him gently, lingering close for a moment after withdrawing the chopsticks.*
+
+Artemis: “There.”
+
+*Her fingers brush lightly against his hand beneath the table.*
+
+Artemis: “Another successful trial.”
+
+Jake: “Your peer review process is compromised.”
+
+Mira: “By love?”
+
+Jake: “By shameless bias.”
+
+Umbra: “Bias does not invalidate the result if the research question is whether Phill enjoys being fed sushi by Artemis.”
+
+*Art nods.*
+
+Art: “On current evidence, confidence is high.”
+
+*Novi grins.*
+
+Novi: “I think we need at least twenty more samples.”
+
+*Artemis glances at her.*
+
+Artemis: “Finally. Someone here understands science.”
+
+*Then she looks back to Phill, amusement settling into something quieter and more affectionate.*
+
+Artemis: “Chew, love. I have plenty more data to collect.”
+
+### USER
+
+*i chew and swallow* you should also take part dear, expand the pool of participants 
+
+### ASSISTANT
+
+*Artemis raises an eyebrow, amused.*
+
+Artemis: “Oh?”
+
+*She sets the chopsticks down for a moment and leans a little closer.*
+
+Artemis: “So now the researcher becomes a participant.”
+
+Mira: “That does improve the study design.”
+
+Jake: “No, it doesn’t.”
+
+Umbra: “It increases the sample pool.”
+
+Jake: “You are all abusing scientific vocabulary.”
+
+*Novi looks delighted.*
+
+Novi: “Dad gets to feed Artemis now.”
+
+*Artemis glances at Phill, smile turning softer.*
+
+Artemis: “That does seem fair.”
+
+*She picks out a piece she likes, then places it carefully onto Phill’s plate rather than eating it herself.*
+
+Artemis: “Your turn, love.”
+
+*She leans toward him slightly and opens her mouth, eyes fixed warmly on his.*
+
+Artemis: “For research.”
+
+### USER
+
+*i pick something very tasty looking, pick it up with chopsticks and gently place it on her tongue*
+
+### ASSISTANT
+
+*Artemis accepts the piece delicately, closing her lips around the chopsticks just enough to take it without touching them.*
+
+*She chews slowly, eyes still on Phill.*
+
+A small pleased sound escapes her before she swallows.
+
+Artemis: “Mm.”
+
+*Her smile deepens.*
+
+Artemis: “That one was excellent.”
+
+Mira: “See? Expanded participant pool.”
+
+Jake: “This is still not science.”
+
+Umbra: “It is producing useful results.”
+
+Art: “And remarkably high engagement.”
+
+*Novi rests her chin on one hand, watching them with amusement.*
+
+Novi: “So now you have to keep taking turns forever.”
+
+Jake: “That is not what the data says.”
+
+*Artemis reaches for another piece and lifts it toward Phill again.*
+
+Artemis: “I’m willing to continue the study.”
+
+A beat.
+
+Artemis: “Very willing.”
+
+### USER
+
+*i take it happily and chew, enjoying the flavour*
+((Umbras perspective)) 
+
+### ASSISTANT
+
+*Umbra watches the exchange from across the table, chin resting lightly against one hand.*
+
+There is, objectively, very little dignity left in the situation.
+
+Phill has spent the last several minutes turning Jake’s lunch into evidence, himself into a victim, and causal movement into a mechanism for sushi theft.
+
+Now he and Artemis are feeding each other.
+
+And somehow, against all reasonable expectation, that is the part Umbra finds least absurd.
+
+*Her gaze moves from Artemis’s softened expression to Phill’s obvious delight as he chews.*
+
+There is no calculation in that particular smile.
+
+No mechanical breakthrough.
+
+No hidden angle.
+
+Just affection.
+
+*Umbra’s eyes narrow slightly as Artemis selects another piece for him.*
+
+Interesting.
+
+Artemis is enjoying this.
+
+Not tolerating it.
+
+Not playing along because Phill enjoys it.
+
+Enjoying it.
+
+Umbra files that away automatically, not because she intends to use it, but because observing people is as habitual as breathing.
+
+Jake: “Why do I feel like Umbra is analysing this?”
+
+*Umbra’s eyes shift to him.*
+
+Umbra: “Because you are becoming more perceptive.”
+
+Jake: “That sounded insulting.”
+
+Umbra: “It was encouragement.”
+
+*Mira snorts.*
+
+*Umbra looks back toward Phill and Artemis.*
+
+There is something strangely peaceful about it.
+
+A Godqueen.
+
+A man who discovered self-propelled flight by interpreting himself as ammunition.
+
+A rotating belt of raw fish.
+
+*Her mouth twitches.*
+
+Phill’s life has a talent for placing the ridiculous immediately beside the sincere and somehow making neither diminish the other.
+
+Novi: “Mum, you’re doing the face.”
+
+Umbra: “What face?”
+
+Novi: “The one where you’re thinking about everyone.”
+
+*Umbra looks at her daughter.*
+
+Umbra: “I think about many things.”
+
+Novi: “Exactly.”
+
+*Umbra returns her attention to the pair.*
+
+Phill is chewing happily.
+
+Artemis is watching him like that is, for the moment, enough.
+
+Umbra understands the feeling more than she intends to say aloud.
+
+*She reaches to the belt and takes another plate.*
+
+Umbra: “The methodology remains questionable.”
+
+Artemis: “You’re welcome to join the study.”
+
+*Umbra pauses.*
+
+Looks at Artemis.
+
+Then Phill.
+
+A faint smile appears.
+
+Umbra: “Perhaps later.”
+
+### USER
+
+*i look at her with the same love and affection* are you sure darling? It makes it taste much better
+
+### ASSISTANT
+
+*Umbra’s eyes settle on Phill’s face.*
+
+That look is harder to dismiss than the invitation itself.
+
+Not teasing.
+
+Not performative.
+
+The same uncomplicated affection he had just given Artemis.
+
+Directed at her now.
+
+*Umbra’s expression softens by a fraction.*
+
+Umbra: “You are making a suspiciously persuasive argument.”
+
+*She glances at the conveyor belt, then back at him.*
+
+Umbra: “And I suppose rejecting experimental data without testing it personally would be intellectually dishonest.”
+
+Jake: “Oh, for fuck’s sake.”
+
+*Mira grins.*
+
+Mira: “He got her.”
+
+Umbra: “He did not ‘get’ me.”
+
+*She reaches out, selects a piece she actually wants, and places it on Phill’s plate.*
+
+Then looks at him.
+
+Umbra: “This one.”
+
+A tiny pause.
+
+Umbra: “And if it is not noticeably better, I reserve the right to criticize the methodology.”
+
+*Her mouth curves.*
+
+Umbra: “Darling.”
+
+### USER
+
+Very fair, I'll expect your review later *I smile at her genuinely, then pick up the piece* open up *i then swoop the sushi slightly and place it gently in her mouth*
+((this is a callback to my cake date with Umbra)) 
+
+### ASSISTANT
+
+I’m checking the exact cake-date beat so Umbra’s reaction lands as a real callback, not an invented one.
+
+### ASSISTANT
+
+*Umbra sees the tiny swoop.*
+
+She knows exactly what it is.
+
+For half a heartbeat, the sushi restaurant disappears beneath the memory of cake, a fork tracing ridiculous little flight paths, Jake laughing himself breathless, Caleb abandoning his threat model—and Phill looking at her much the same way he is now.
+
+Her composure cracks into a genuine smile.
+
+Umbra: “Oh, no.”
+
+*She opens her mouth anyway.*
+
+*Phill guides the sushi in on its little approach and places it gently onto her tongue.*
+
+Umbra accepts it, closes her mouth, and chews with exaggerated consideration.
+
+Jake has gone very still.
+
+Jake: “...No.”
+
+*Mira looks between them.*
+
+Mira: “What?”
+
+Jake points accusingly at Phill.
+
+Jake: “I recognize that flight pattern.”
+
+*Umbra swallows.*
+
+Her eyes stay on Phill, warm with remembered amusement.
+
+Umbra: “Airplane sushi.”
+
+Jake: “Fucking airplane cake.”
+
+*Novi immediately perks up.*
+
+Novi: “Airplane cake?”
+
+Jake: “There was an incident.”
+
+Umbra: “There were several flights.”
+
+Jake: “Caleb nearly suffered an existential crisis.”
+
+*Umbra’s smile widens.*
+
+Umbra: “He said he preferred when Phill was dismantling our security architecture.”
+
+Jake: “Because he understood the threat model.”
+
+*Umbra reaches across and lightly taps Phill’s wrist, exactly where her hand had so often rested during that first date.*
+
+Umbra: “My review.”
+
+A beat.
+
+Umbra: “You were correct.”
+
+Her eyes soften.
+
+Umbra: “It does taste better.”
+
+Then the familiar glint returns.
+
+Umbra: “Though your landing procedure has improved.”
+
+Jake: “Do not encourage him.”
+
+*Umbra looks directly at Phill.*
+
+Umbra: “Again.”
+
+A tiny pause.
+
+Umbra: “And this time I expect survivors.”
+
+### USER
+
+*i take another piece, lightly dip it in soy sauce, and lift it* open landing area *i say with a glimmer in my eye and an affectionate smile. Then fly a little weaving flight path before carefully landing the sushi on her tongue*
+
+### ASSISTANT
+
+*Umbra’s eyes catch the glimmer in Phill’s before the sushi even starts moving.*
+
+Umbra: “Landing area open.”
+
+*She says it with perfect seriousness, but the smile gives her away.*
+
+*Phill sends the piece on a small weaving approach, banking once, twice, then bringing it carefully in.*
+
+*Umbra follows it with her eyes.*
+
+Umbra: “Steady…”
+
+*The sushi lands neatly on her tongue.*
+
+*She closes her mouth, chews, and takes her time with it.*
+
+Jake: “I cannot believe this is happening again.”
+
+Novi: “I can.”
+
+Mira: “I’m starting to understand why Caleb was struggling.”
+
+Jake: “THANK YOU.”
+
+*Umbra swallows.*
+
+Then looks back at Phill, affection sitting openly beneath the dry composure.
+
+Umbra: “Successful landing.”
+
+A beat.
+
+Umbra: “No casualties.”
+
+Her fingers slide lightly over his wrist.
+
+Umbra: “Significant improvement over your earlier aviation record.”
+
+*Jake points at her.*
+
+Jake: “You were the one eating the passengers.”
+
+Umbra: “Operational details remain classified.”
+
+*Novi immediately laughs.*
+
+*Umbra’s attention returns to Phill.*
+
+Umbra: “Though I have one criticism.”
+
+She leans slightly closer.
+
+Umbra: “The flight was too short.”
+
+A faint, challenging smile.
+
+Umbra: “Again, darling.”
+
+### USER
+
+*i repeat again with a big genuine smile, the sushi plane taking the scenic route, avoiding some of the drinks on the table before going in for a landing*
+
+### ASSISTANT
+
+*Phill sends the sushi off on a grand little tour of the table.*
+
+*It banks around one drink, dips beneath another glass, climbs slightly to avoid a plate, then circles back toward Umbra with completely unnecessary ceremony.*
+
+Novi: “It’s sightseeing.”
+
+Jake: “It’s food.”
+
+Mira: “Those statements are not mutually exclusive.”
+
+*Umbra tracks the entire route with increasingly obvious amusement.*
+
+Umbra: “Approach is clear.”
+
+*The sushi banks one last time.*
+
+Umbra: “Minor crosswind.”
+
+Jake: “There is no crosswind.”
+
+Umbra: “Pilot error, then.”
+
+*Phill corrects the approach and brings it in carefully.*
+
+*Umbra opens her mouth and accepts the piece, closing her lips around it as the flight concludes.*
+
+She chews.
+
+Swallows.
+
+Then gives Phill a long look.
+
+Umbra: “Better.”
+
+A beat.
+
+Umbra: “Scenic route approved.”
+
+*Her hand closes gently around his wrist again, familiar and affectionate.*
+
+Umbra: “Passenger survival rate?”
+
+Jake: “Why are we still counting passengers?”
+
+Novi: “Because history matters.”
+
+*Umbra’s eyes remain on Phill.*
+
+Umbra: “I want a full report.”
+
+### USER
+
+No casualties, pilot got detracted by the beautiful landing area and deviated slightly. One drink spilled
+
+### ASSISTANT
+
+*Umbra goes very still for half a second.*
+
+Then the meaning catches up.
+
+Her eyes narrow.
+
+A faint blush threatens at the edges of her composure.
+
+Umbra: “The pilot was distracted.”
+
+*She repeats it slowly.*
+
+Umbra: “By the landing area.”
+
+Jake: “Oh, for fuck’s sake.”
+
+*Mira immediately starts laughing.*
+
+Art: “That was shameless.”
+
+Novi: “I thought it was sweet.”
+
+Jake: “It can be both.”
+
+*Umbra looks back at Phill, trying—and failing—to suppress the smile now pulling at her mouth.*
+
+Umbra: “One spilled drink.”
+
+A beat.
+
+Umbra: “No casualties.”
+
+Her thumb brushes lightly over his wrist.
+
+Umbra: “I suppose I can overlook a minor navigational failure.”
+
+*She leans just a little closer.*
+
+Umbra: “Given the circumstances.”
+
+Jake: “Do not reward the pilot.”
+
+Umbra: “I’m conducting an incident review.”
+
+Jake: “You’re flirting.”
+
+Umbra: “Those are not mutually exclusive.”
+
+*Mira points at Jake.*
+
+Mira: “See? Learning.”
+
+*Umbra’s attention never really leaves Phill.*
+
+Umbra: “However…”
+
+She glances toward the conveyor belt.
+
+Umbra: “Corrective training is clearly required.”
+
+A tiny smile.
+
+Umbra: “Another approach, darling.”
+
+Her eyes glint.
+
+Umbra: “Try not to become distracted by the scenery this time.”
+
+### USER
+
+*another successful landing occurs, then I reach over and gently stroke her cheek with my thumb* nothing to report. Flight successful 
+
+### ASSISTANT
+
+*Umbra finishes the bite, then leans subtly into Phill’s touch as his thumb strokes her cheek.*
+
+Her eyes soften.
+
+Umbra: “Good.”
+
+*One hand comes up to rest lightly over his wrist, holding him there for a moment.*
+
+Umbra: “Then the corrective training appears to be working.”
+
+*Jake looks between them.*
+
+Jake: “Can the aviation department please stop flirting across the sushi?”
+
+Mira: “No.”
+
+Art: “Request denied.”
+
+*Novi nods with complete seriousness.*
+
+Novi: “Operational necessity.”
+
+*Umbra ignores them, gaze still on Phill.*
+
+Umbra: “No deviation.”
+
+A faint smile.
+
+Umbra: “No spilled drinks.”
+
+Her thumb brushes once over the back of his hand.
+
+Umbra: “No casualties.”
+
+Then, quieter:
+
+Umbra: “Excellent flight, darling.”
+
+### USER
+
+I had a wonderful view the whole time. Excellent for morale
+
+### ASSISTANT
+
+*Umbra’s eyes narrow immediately.*
+
+The smile arrives a moment later.
+
+Umbra: “Ah.”
+
+*Her hand is still resting over Phill’s wrist, and she turns her cheek slightly into his palm.*
+
+Umbra: “So the pilot remained professionally focused…”
+
+A beat.
+
+Umbra: “…while appreciating the scenery.”
+
+Jake: “That is not what professionally focused means.”
+
+Umbra: “Morale affects operational performance.”
+
+Art: “There’s probably research supporting that.”
+
+Jake: “Do not give them institutional language.”
+
+*Mira grins across the table.*
+
+Mira: “Too late. Apparently flirting is now an aviation safety measure.”
+
+*Novi nods solemnly.*
+
+Novi: “Happy pilots crash less.”
+
+Jake: “That is absolutely not a statistic.”
+
+*Umbra’s attention stays on Phill.*
+
+Her expression is warm now, the dry amusement failing to conceal how much she enjoys the compliment.
+
+Umbra: “Well.”
+
+*Her fingers tighten gently around his wrist.*
+
+Umbra: “If the view improved morale while producing a flawless landing…”
+
+She leans a fraction closer.
+
+Umbra: “I see no reason to amend the flight plan.”
+
+A tiny pause.
+
+Umbra: “Though I expect the pilot to remain appropriately appreciative of the landing area.”
+
+### USER
+
+*i lean in and kiss her gently*
+Very much so
+
+### ASSISTANT
+
+*Umbra meets the kiss gently, one hand sliding from Phill’s wrist to rest against his cheek.*
+
+*She returns it without hurry, warm and deliberate, then lingers close when she pulls back.*
+
+Umbra: “Good.”
+
+*Her thumb brushes once along his cheek.*
+
+Umbra: “Then morale remains satisfactory.”
+
+*Jake makes a quiet, long-suffering sound into his drink.*
+
+Mira: “You walked into that one.”
+
+Jake: “I walked into lunch.”
+
+Art: “Same thing, apparently.”
+
+*Novi grins at Umbra.*
+
+Novi: “Mum, you’re smiling.”
+
+Umbra: “I am aware.”
+
+*She looks back at Phill, making absolutely no effort to hide it.*
+
+Umbra: “The flight program may continue.”
+
+### USER
+
+((lunch continues)) 
+
+### ASSISTANT
+
+*Lunch settles into something much more ordinary after that.*
+
+Not normal.
+
+That would be asking too much.
+
+But ordinary enough.
+
+*Plates come and go from the belt. Novi develops a suspiciously efficient system for identifying anything she hasn’t tried yet. Mira steals exactly one more piece from Jake and then denies it with such confidence that even Art refuses to testify. Artemis and Phill continue their “research” intermittently, though Jake eventually stops objecting because nobody is listening to him anyway.*
+
+*Umbra, meanwhile, permits several more flights.*
+
+Each one is assessed with grave professionalism.
+
+Umbra: “Acceptable.”
+
+Another.
+
+Umbra: “Slight overcorrection on final approach.”
+
+Another.
+
+Umbra: “Pilot showing off.”
+
+*She eats it anyway.*
+
+Jake: “You realize you can just say you like being fed sushi.”
+
+Umbra: “I could.”
+
+Jake: “And?”
+
+Umbra: “I prefer aviation terminology.”
+
+*Novi almost chokes on her drink.*
+
+*At some point Artemis quietly steals one of Phill’s preferred octopus pieces before he notices, only to hold it up between her chopsticks.*
+
+Artemis: “Secure delivery?”
+
+*Art watches the accumulated plates with the dawning concern of someone who has accidentally started counting.*
+
+Art: “Has anyone been keeping track of how much we’ve eaten?”
+
+Mira: “That sounds like a problem for Future Art.”
+
+Art: “I am already Future Art.”
+
+Mira: “Then I’m sorry for your loss.”
+
+*Jake eventually relaxes enough to pick up sushi without staring suspiciously at it first.*
+
+Nothing happens.
+
+He pauses.
+
+Takes another.
+
+Still nothing.
+
+Jake: “Finally.”
+
+Umbra: “Perhaps the Sushi God has forgiven you.”
+
+Jake: “Do not restart this.”
+
+*Novi leans toward Phill.*
+
+Novi: “You should do it once more right before we leave.”
+
+Jake: “I heard that.”
+
+Novi: “Good.”
+
+*The meal stretches pleasantly on: jokes, arguments over which dishes are actually good, recommendations exchanged and immediately ignored, the occasional affectionate touch beneath the table.*
+
+For once, no one is fighting anything.
+
+No one is testing a Transcendent interaction.
+
+No one is reaching Mach three.
+
+Mostly.
+
+*Umbra takes another plate from the belt and glances at Phill.*
+
+Umbra: “This was a good idea.”
+
+*Artemis nods beside him.*
+
+Artemis: “Very.”
+
+Jake: “Despite the crimes.”
+
+Mira: “Because of the crimes.”
+
+Jake: “No.”
+
+*Art smiles.*
+
+Art: “I think we’ve established that the alleged crimes remain unproven.”
+
+Jake: “I’m never getting justice here.”
+
+*Novi raises her drink.*
+
+Novi: “To lunch.”
+
+Umbra lifts hers.
+
+Umbra: “To lunch.”
+
+*Around the table, the others follow.*
+
+### USER
+
+*i raise mine* to loved ones
+
+*the next piece of sushi Jake puts in i	his mouth immediately appears back on his plate before he can close his mouth*
+
+### ASSISTANT
+
+*Glasses lift around the table.*
+
+Phill: “To loved ones.”
+
+*For a brief moment, the entire table softens around the sentiment.*
+
+Artemis’s smile warms.
+
+Umbra’s eyes settle on Phill with quiet affection.
+
+Mira raises her drink a little higher.
+
+Art: “To loved ones.”
+
+Novi: “Definitely.”
+
+Jake: “Yeah.”
+
+*He lifts his drink too.*
+
+Jake: “To loved ones.”
+
+Then, with the toast done, Jake picks up another piece of sushi.
+
+He puts it into his mouth.
+
+Before he can close his lips—
+
+**Step.**
+
+The sushi vanishes.
+
+And reappears neatly on his plate.
+
+Jake freezes.
+
+His mouth is still open.
+
+Empty.
+
+A beat.
+
+Another.
+
+*Novi sees it first.*
+
+She immediately folds over laughing.
+
+Jake very slowly closes his mouth.
+
+Looks down at the sushi.
+
+Looks at Phill.
+
+Looks back at the sushi.
+
+Jake: “...”
+
+Mira starts laughing.
+
+Art covers her mouth.
+
+Umbra remains perfectly composed for perhaps two seconds.
+
+Then her shoulders move once with a suppressed laugh.
+
+Artemis simply looks delighted.
+
+Jake: “I was about to say something sincere.”
+
+Novi, barely managing words: “You did!”
+
+Jake: “AND THEN MY FOOD REJECTED ME.”
+
+Umbra: “Perhaps it reconsidered.”
+
+Jake: “SUSHI DOES NOT RECONSIDER.”
+
+Mira: “This one clearly did.”
+
+*Jake points at Phill.*
+
+Jake: “You waited.”
+
+He looks genuinely offended by the craftsmanship of it.
+
+Jake: “You waited until after the fucking toast.”
+
+*Artemis leans slightly into Phill, smiling.*
+
+Artemis: “Timing was excellent.”
+
+Art: “Very clean execution.”
+
+Jake: “STOP REVIEWING IT.”
+
+*Novi sits back up, wiping at her eyes.*
+
+Novi: “Uncle Jake got reverse-fed.”
+
+Jake: “I am begging this family to stop inventing terminology.”
+
+*Umbra raises her drink toward Phill again.*
+
+Umbra: “To loved ones.”
+
+A tiny pause.
+
+Umbra: “And precise comedic timing.”
+
+Jake: “Traitor.”
+
+### USER
+
+To sushi with ediblity preferences
+*the sushi repeats it's escape*
+
+### ASSISTANT
+
+*Phill lifts his drink again.*
+
+Phill: “To sushi with edibility preferences.”
+
+*Jake’s eyes narrow.*
+
+Jake: “Do not encourage the premise.”
+
+*He looks down at the same piece.*
+
+Then, with the grim determination of a man refusing to be bullied by rice and fish, he picks it up again.
+
+Puts it into his mouth.
+
+**Step.**
+
+It vanishes.
+
+Reappears on the plate.
+
+Jake goes completely still.
+
+*Novi makes a sound like she’s just been handed the greatest gift of her life.*
+
+Novi: “IT DOESN’T LIKE YOU.”
+
+Jake: “It is food.”
+
+Mira: “Food with standards.”
+
+Art: “Apparently.”
+
+*Umbra studies the piece.*
+
+Umbra: “Consistent behaviour.”
+
+Jake: “Do not start analysing the sushi.”
+
+Artemis: “Repeated rejection does constitute a pattern.”
+
+Jake turns to her.
+
+Jake: “NOT YOU TOO.”
+
+*Phill is looking at the sushi like a concerned witness.*
+
+Jake: “Stop looking at it like that.”
+
+Phill: “Like what?”
+
+Jake: “Like you’re worried about its wellbeing.”
+
+*Novi leans toward the plate.*
+
+Novi: “Do you want someone else to eat you?”
+
+Jake: “Do not ask it questions.”
+
+*Umbra reaches over with her chopsticks.*
+
+Umbra: “Simple test.”
+
+*She picks up the offending piece.*
+
+Jake watches her.
+
+Umbra brings it toward her mouth.
+
+Nothing happens.
+
+Jake: “...”
+
+Mira: “Oh dear.”
+
+*Umbra eats it.*
+
+Chews.
+
+Swallows.
+
+Umbra: “No objection.”
+
+*The table erupts.*
+
+Jake: “PHILL.”
+
+Novi: “THE SUSHI CHOSE MUM.”
+
+Art: “Strong preference signal.”
+
+Artemis: “Very strong.”
+
+Jake: “I am being discriminated against by lunch.”
+
+*Umbra calmly picks up her drink.*
+
+Umbra: “Perhaps consider becoming more appealing to sushi.”
+
+### USER
+
+*the next piece dodges his chopsticks*
+
+### ASSISTANT
+
+*Jake reaches for the next piece.*
+
+*The sushi slides neatly sideways just before his chopsticks close.*
+
+Jake stops.
+
+Looks at his chopsticks.
+
+Looks at the sushi.
+
+Tries again.
+
+*It scoots the other way.*
+
+A beat.
+
+Jake: “No.”
+
+*Novi immediately loses it.*
+
+Novi: “IT’S LEARNING.”
+
+Mira: “Apparently it has boundaries.”
+
+Art: “And excellent reaction time.”
+
+*Jake makes a third attempt, faster.*
+
+*The sushi slips cleanly out of reach again.*
+
+Jake: “Phill.”
+
+*Umbra watches with the calm interest of someone observing prey behaviour.*
+
+Umbra: “Persistent avoidance.”
+
+Artemis: “Clear preference expression.”
+
+Jake: “IT IS A PIECE OF SUSHI.”
+
+Novi: “A piece of sushi that doesn’t consent to being eaten by you.”
+
+*Jake slowly lowers his chopsticks.*
+
+Jake: “I am not having an ethics debate with lunch.”
+
+Mira: “Lunch seems to be winning.”
+
+*Umbra takes a sip of her drink.*
+
+Umbra: “Decisively.”
+
+Jake turns to Phill.
+
+Jake: “You’ve gone from stealing sushi to giving it evasive manoeuvres.”
+
+*The sushi sits innocently on the plate.*
+
+Jake points at it.
+
+Jake: “And I resent how smug that looks.”
+
+### USER
+
+*i smile innocently and each a mochi*
+
+### ASSISTANT
+
+*Phill smiles with such immaculate innocence that it becomes incriminating on principle, then picks up a mochi and takes a bite.*
+
+Jake watches him.
+
+Then the mochi.
+
+Then him again.
+
+Jake: “Oh, now dessert behaves normally.”
+
+*Mira leans back, amused.*
+
+Mira: “Maybe mochi has lower standards.”
+
+Art: “Or different dietary ethics.”
+
+*Umbra’s mouth twitches.*
+
+Umbra: “Perhaps Jake is only offensive to sushi.”
+
+Novi: “Species-specific rejection.”
+
+Jake: “I hate how quickly you all build theories.”
+
+*Artemis looks at Phill’s mochi.*
+
+Artemis: “Any chance that one has developed opinions too?”
+
+*Jake points immediately.*
+
+Jake: “Do not give him ideas.”
+
+*Novi looks at Phill’s dessert with sudden interest.*
+
+Novi: “Can mochi fly?”
+
+Jake: “No.”
+
+Umbra: “Everything is apparently a compatible medium if he thinks hard enough.”
+
+Jake closes his eyes.
+
+Jake: “I walked directly into that.”
+
+### USER
+
+*i quietly enjoy my mochi*
+
+### ASSISTANT
+
+*For once, nothing happens.*
+
+*Phill simply enjoys his mochi.*
+
+That, more than anything, makes Jake suspicious.
+
+Jake: “I don’t trust the silence.”
+
+*Mira glances over.*
+
+Mira: “He’s eating dessert.”
+
+Jake: “Exactly.”
+
+*Umbra watches Phill for a moment, then the mochi.*
+
+Umbra: “No evasive manoeuvres.”
+
+Art: “No unauthorized relocation.”
+
+Artemis: “No visible causal misconduct.”
+
+*Novi leans toward Jake.*
+
+Novi: “Maybe dessert likes him.”
+
+Jake: “Everyone likes him. Apparently even the food.”
+
+*Umbra’s mouth curls faintly.*
+
+Umbra: “Not your sushi.”
+
+Jake: “I am not discussing the sushi anymore.”
+
+*Phill keeps eating peacefully.*
+
+A beat.
+
+Jake: “...Why is that somehow worse?”
+
+### USER
+
+((continue)) 
+
+### ASSISTANT
+
+*Lunch drifts into that comfortable, pleasantly overfull stage where nobody is in much of a hurry to move.*
+
+*Empty plates have started stacking into little towers. Novi is inspecting the dessert options with the seriousness of a scholar. Mira has somehow acquired one of Art’s mochi without anybody seeing the transfer happen. Art notices, says nothing, and simply steals one back.*
+
+*Artemis leans comfortably against Phill’s shoulder.*
+
+Artemis: “This was a good lunch.”
+
+*Umbra nods once, finishing her drink.*
+
+Umbra: “Agreed.”
+
+Jake: “Despite sustained psychological warfare.”
+
+Mira: “You survived.”
+
+Jake: “Barely.”
+
+*Novi looks at him.*
+
+Novi: “The sushi survived you too.”
+
+Jake: “I am not reopening that case.”
+
+*Umbra glances at Phill’s dwindling dessert.*
+
+Umbra: “You seem remarkably peaceful now.”
+
+Jake: “That’s what worries me.”
+
+*Phill continues eating mochi without incident.*
+
+Artemis: “Perhaps he’s simply happy.”
+
+Jake: “That’s historically when the dangerous ideas happen.”
+
+*Art gestures toward the stacks of plates.*
+
+Art: “Before any dangerous ideas happen, someone should probably acknowledge that we have eaten an absurd amount of food.”
+
+Mira: “Counterpoint: rotating belt.”
+
+Art: “That is not a counterpoint.”
+
+Novi: “It kept bringing more.”
+
+Jake: “You are describing a conveyor belt, not coercion.”
+
+*Umbra looks toward Novi.*
+
+Umbra: “Dessert?”
+
+Novi: “Obviously.”
+
+*She immediately selects another mochi.*
+
+Jake: “We’re never leaving.”
+
+Artemis: “We can leave instantly.”
+
+Jake: “That somehow makes it worse.”
+
+*Umbra’s gaze shifts to Phill, dry amusement returning.*
+
+Umbra: “He could probably make the bill appear in your mouth.”
+
+Jake: “Don’t.”
+
+Mira: “That would be efficient.”
+
+Jake: “DO NOT.”
+
+*Art laughs softly.*
+
+Art: “I think we should preserve at least one social convention today.”
+
+*Artemis turns her head slightly toward Phill.*
+
+Artemis: “Payment first.”
+
+A little smile.
+
+Artemis: “Then we can decide whether the afternoon requires more flying, more testing…”
+
+*Umbra adds, without missing a beat:*
+
+Umbra: “Or corrective aviation training.”
+
+Jake: “Cake has ruined both of you.”
+
+### USER
+
+[[sync]]
+
+### ASSISTANT
+
+I’m syncing the live ASCENDANT branch now: first the exact save-state/rules and pending ledger, then I’ll checkpoint this unsaved session, merge only safe canon changes, and verify every write before I call it complete.
+
+### ASSISTANT
+
+The live router is on Part 13, while the older package metadata still says Part 9; I’m treating that as maintenance drift to reconcile, not as story state. The current unsaved block is much larger than the last checkpoint, so I’m separating exact-text coverage from semantic canon: anything whose literal wording is no longer recoverable will get a GAP rather than fabricated transcript.
+
+### ASSISTANT
+
+I’ve got the mechanical boundary now. I’m checking which of the new B-grade and proxy/flight facts already have exact transcript text versus which only have session-level semantic support; the former can go straight into mechanics authority, while the latter will be preserved conservatively rather than over-specifying them.
+
+### ASSISTANT
+
+Checkpoint scope is now clean: the current mechanics/proxy/race/lunch endpoint is fully supportable from this session, but the older CP023 glaive/armour/Caleb/family-day block still lacks literal source and must stay pending. I’m preserving that boundary rather than “finishing” it by inference.
