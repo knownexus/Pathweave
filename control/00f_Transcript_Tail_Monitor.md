@@ -49,8 +49,6 @@ Durable GitHub transcript coverage still controls what is already archived. If s
 
 The reminder recommends **transcript-only capture**, not a checkpoint or canon sync. `/transcript` archives exact visible conversation evidence as one new immutable capture file. It does not itself update story state, stats, relationships, timeline, or ledger.
 
-The former registry `active` spool is frozen compatibility evidence after cutover and is not a writable destination for new transcript capture.
-
 If the user ignores the reminder, continue normally while keeping the monitor active. Repeat only after enough additional substantial conversation makes another reminder useful.
 
 ## 7. Failure-safe rule

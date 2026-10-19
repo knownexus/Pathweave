@@ -107,13 +107,15 @@ def parse_registry(text: str) -> tuple[str | None, dict[str, dict[str, object]],
 
 
 def extract_state_ids(text: str, canon: str) -> tuple[str | None, str | None]:
+    # 00b §11 pins "**Current checkpoint:**" / "**Last complete safe-canon sync:**";
+    # the older "Last checkpoint ID:" / "Last ... sync ID:" wording is still accepted.
     checkpoint = extract(
-        r"Last checkpoint ID:\s*(?:\*\*)?`?([A-Z0-9-]+)`?(?:\*\*)?",
+        r"(?:Last checkpoint ID|Current checkpoint):[ \t*`]*([A-Z0-9-]+)",
         text,
         f"{canon} current-state checkpoint ID",
     )
     sync_match = re.search(
-        r"Last (?:fully merged safe-canon sync|successful safe-canon sync|canon sync) ID:\s*(?:\*\*)?`?([A-Z0-9-]+)`?(?:\*\*)?",
+        r"(?:Last (?:fully merged safe-canon sync|successful safe-canon sync|canon sync) ID|Last complete safe-canon sync):[ \t*`]*([A-Z0-9-]+)",
         text,
         flags=re.MULTILINE,
     )
