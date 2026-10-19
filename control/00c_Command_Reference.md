@@ -368,4 +368,4 @@ Changes:
   A canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261019-000011.md
 ```
 
-`/transcript` uses `<CANON> transcript: capture <short scene description>` with its CAP ID. History before 2026-10-19 was squashed into this format; original commit IDs quoted in older receipts resolve through tag `archive/pre-squash-20261019` and `history/PRE_SQUASH_COMMIT_MAP.md`.
+`/transcript` uses `<CANON> transcript: capture CAP <NNNNNN> <scene, few words>`; the import bot then commits `<CANON> transcript: package CAP <NNNNNN>[-<NNNNNN>]` once per burst. History before 2026-10-19 was squashed into this format; original commit IDs quoted in older receipts resolve through tag `archive/pre-squash-20261019` and `history/PRE_SQUASH_COMMIT_MAP.md`.

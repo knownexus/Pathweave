@@ -139,4 +139,27 @@ class ImportLiveCaptureTests(unittest.TestCase):
         self.assertEqual(len(mod.run(self.root, apply=True)), 2)
         self.assertEqual(self.errors(strict=True), [])
 
+class CommitTitleTests(unittest.TestCase):
+    CAP = 'TX-ASC-20261019-0{n}: 2 messages in 1 shards from canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261019-0000{n}.md'
+    MANIFEST = 'canons/ASCENDANT/transcripts/live/manifest.yaml: rebuilt (14 capture(s))'
+    def test_single_capture(self):
+        self.assertEqual(mod.commit_title(['Nothing to import.', self.CAP.format(n=14), self.MANIFEST]),
+                         'ASCENDANT transcript: package CAP 000014')
+    def test_range_is_sorted(self):
+        lines = [self.CAP.format(n=n) for n in (13, 11, 12)] + [self.MANIFEST]
+        self.assertEqual(mod.commit_title(lines), 'ASCENDANT transcript: package CAP 000011-000013')
+    def test_manifest_only(self):
+        self.assertEqual(mod.commit_title(['No unregistered live captures.', self.MANIFEST]),
+                         'ASCENDANT transcript: rebuild live capture manifest')
+    def test_two_canons_fall_back(self):
+        root = 'TX-ROOT-20261019-001: 2 messages in 1 shards from canons/ROOT/transcripts/live/captures/CAP-ROOT-20261019-000001.md'
+        self.assertEqual(mod.commit_title([self.CAP.format(n=14), root]), mod.FALLBACK_TITLE)
+    def test_spools_and_exports_fall_back(self):
+        spool = 'TX-ASC-20261018-005: 29 messages in 1 shards from canons/ASCENDANT/12_LIVE_RAW_TRANSCRIPT_PART9.md'
+        self.assertEqual(mod.commit_title([spool, self.CAP.format(n=14)]), mod.FALLBACK_TITLE)
+    def test_titles_follow_convention(self):
+        for lines in ([self.CAP.format(n=14)], [self.MANIFEST], ['Nothing to import.']):
+            title = mod.commit_title(lines)
+            self.assertRegex(title, r'^(ASCENDANT|ROOT|repo) (checkpoint|sync|transcript|canon|reference|rules|tooling|migration)( [A-Z][A-Z0-9-]*)?: \S')
+
 if __name__ == '__main__': unittest.main()

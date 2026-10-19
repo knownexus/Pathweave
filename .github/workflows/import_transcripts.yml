@@ -15,14 +15,20 @@ on:
 permissions:
   contents: write
 
+# A newer push cancels a running or pending import, so a burst of /transcript
+# captures ends in one packaging commit. A cancelled run leaves nothing behind:
+# its push to main is atomic and the next run re-derives everything.
 concurrency:
   group: import-transcripts
-  cancel-in-progress: false
+  cancel-in-progress: true
 
 jobs:
   import:
     runs-on: ubuntu-latest
     steps:
+      - name: Let a burst of capture pushes settle
+        if: github.event_name == 'push'
+        run: sleep 180
       - uses: actions/checkout@v4
         with:
           fetch-depth: 0
@@ -50,8 +56,9 @@ jobs:
             python control/tools/check_transcript_packages.py
             python control/tools/check_live_transcript_captures.py --strict-manifest
             git add -A
+            title=$(python control/tools/import_live_transcript_captures.py --commit-title "$report")
             git commit --quiet -F - <<EOM
-          repo transcript: package new transcript sources
+          $title
 
           $(cat "$report")
 

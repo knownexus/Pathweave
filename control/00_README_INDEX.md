@@ -32,7 +32,7 @@ Do not assemble startup state from multiple moving revisions of `main`.
 
 For speed without weakening grounding, apply `control/00d_Runtime_Fast_Path.md`: reuse the pinned SHA, load only scene-relevant authority beyond the mandatory startup set, route older callbacks through the callback/package manifests, and fetch the smallest source shard that can answer the continuity question.
 
-The transcript-tail monitor is mandatory project-wide runtime behavior. At roughly 15–20 substantial visible exchanges since the last verified tail capture, or earlier for an unusually large/dense tail, emit `((Transcript tail is getting long — /transcript recommended.))`. Reset that local count only after an operation actually and verifiably captures/guards the available visible tail; see `control/00f_Transcript_Tail_Monitor.md` and `control/00g_Transcript_Capture_Architecture.md`.
+The transcript-tail monitor is mandatory project-wide runtime behavior. At roughly 8–10 substantial visible exchanges since the last verified tail capture, or once the tail passes ~20 KB, emit `((Transcript tail is getting long — /transcript recommended.))`. Reset that local count only after an operation actually and verifiably captures/guards the available visible tail; see `control/00f_Transcript_Tail_Monitor.md` and `control/00g_Transcript_Capture_Architecture.md`.
 
 ## 3. Canon authority inside a selected story canon
 

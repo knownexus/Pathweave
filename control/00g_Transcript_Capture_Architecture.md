@@ -5,9 +5,9 @@
 ## Fast path (the whole `/transcript` in four steps)
 
 1. **Boundary.** Start right after this chat's last verified capture. If this chat has none, read the selected canon's small `transcript.capture_manifest` and find its `last_message` in the visible chat. Unsure? Start a few messages earlier — CI drops proven overlap.
-2. **One write.** One create-file call (contents API, no `sha`) for a new `CAP-*` file in the §2 format under `transcript.capture_root`, on `main`. Nothing else is written: no manifest, no hashes, no tree/commit/ref steps, no temporary branch.
+2. **One write.** One create-file call (contents API, no `sha`) for a new `CAP-*` file in the §2 format under `transcript.capture_root`, on `main`, with commit message `<CANON> transcript: capture CAP <NNNNNN> <scene, few words>`. Nothing else is written: no manifest, hashes, tree/commit/ref steps or temporary branch. One file per run; split into consecutive files only if one call is rejected as too large. Any other refusal means nothing was captured: say so and leave the counter unreset.
 3. **Verify.** Reread that file at the returned commit; confirm the capture ID and the first and last message bodies. Then reset the tail monitor.
-4. **Report.** One short completion line. No intermediate progress messages.
+4. **Report.** One short completion line. No progress messages before or during the capture.
 
 The text is typed exactly once. Do not hash it, count it, stage it in Python, or retype it to verify — CI derives every integrity field from the committed bytes.
 
@@ -51,15 +51,13 @@ Message blocks are the exact visible `### USER` / `### ASSISTANT` turns in sourc
 
 Once committed, a capture is immutable transcript evidence. Never edit, merge, rewrite or delete one; CI rejects any change to an existing `CAP-*` file. Missing literal text is represented by a GAP/receipt, never reconstruction.
 
-Older `pathweave-live-capture/v1` files (in-model hashes and counts) remain valid evidence. Recorded header errors in them live in `transcripts/live/errata.yaml`; the committed bytes win.
+v1 captures stay valid; their header errors are in `transcripts/live/errata.yaml` (the bytes win).
 
 ## 3. Sequence numbers and concurrency
 
 `NNNNNN` = the larger of the manifest's `next_sequence` and (this chat's last verified capture number + 1).
 
 A create-file call without `sha` fails when the path already exists. That failure is the lock: another writer took the number, so take the next number and create again. Because every capture is a new path, no lease, merge or reconciliation is needed and a capture can never overwrite anything. Never pass a `sha` to "update" an existing capture.
-
-A tail too large for one call may be written as consecutive captures, one create call each; each is independently valid.
 
 ## 4. Boundary manifest (CI-owned)
 
@@ -91,7 +89,7 @@ The next `[[sync]]` performs callback indexing, GAP resolution and canon promoti
 
 ## 8. Legacy spool cutover
 
-At the architecture cutover, each canon's formerly active spool was frozen and added to that canon's archive list. It remains valid historical evidence and is sealed into a normal `TX-*` package by the importer. Compatibility fields `active_id` / `active` and `packages.yaml:active_spool` remain only so older receipts resolve; their status is `legacy_frozen`, and they are not writable routing.
+Each canon's former active spool is frozen, archived and sealed into a `TX-*` package by the importer. `active_id` / `active` and `packages.yaml:active_spool` stay only so older receipts resolve (`legacy_frozen`); they are not writable routing.
 
 ## 9. Checkpoint, sync and handoff integration
 

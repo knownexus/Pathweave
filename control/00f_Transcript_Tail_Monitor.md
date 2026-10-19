@@ -18,7 +18,7 @@ Routine tool calls, hidden reasoning and internal maintenance do not count as vi
 
 ## 3. Reminder threshold
 
-At roughly **15–20 substantial visible exchanges** since the last successful transcript-tail capture, issue this exact standalone OOC reminder:
+At roughly **8–10 substantial visible exchanges** since the last successful transcript-tail capture, or once the tail passes ~20 KB, issue this exact standalone OOC reminder:
 
 `((Transcript tail is getting long — /transcript recommended.))`
 
@@ -59,4 +59,4 @@ If uncertain whether the visible tail has already been captured, check the **sma
 
 When in doubt about the boundary, capture from slightly earlier: CI removes only proven contiguous role+SHA overlap under `00g`, so overlap is safe and a late start is a gap.
 
-**Runtime shorthand:** every Pathweave chat monitors its own uncaptured visible tail; around 15–20 substantial exchanges, or earlier for a huge tail, show `((Transcript tail is getting long — /transcript recommended.))`; reset only after verified immutable tail capture.
+**Runtime shorthand:** every Pathweave chat monitors its own uncaptured visible tail; around 8–10 substantial exchanges or ~20 KB, show `((Transcript tail is getting long — /transcript recommended.))`; reset only after verified immutable tail capture.
