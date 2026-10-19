@@ -1,0 +1,13 @@
+schema: pathweave-live-capture-manifest/v1
+canon: ASCENDANT
+capture_root: canons/ASCENDANT/transcripts/live/captures
+next_sequence: 1
+total_captures: 0
+total_messages: 0
+last_capture:
+  id: null
+  path: null
+  sha256: null
+  message_count: 0
+recent_message_limit: 64
+recent_message_hashes: []

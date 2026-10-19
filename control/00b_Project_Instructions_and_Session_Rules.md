@@ -25,7 +25,7 @@ The registry's `primary` field is the one movable global default. Do not maintai
 
 ### Hard isolation invariant
 
-A session must resolve exactly one persistent story canon before roleplay or canon maintenance. No mutable current state, ledger, transcript append, retcon, relationship update, mechanical update, thread update, timeline update, glossary update or character-sheet update may cross story-canon boundaries unless Phill explicitly requests a destination-canon change. A source from another canon after the fork is not evidence for the active canon merely because it is plausible or similar.
+A session must resolve exactly one persistent story canon before roleplay or canon maintenance. No mutable current state, ledger, transcript capture, retcon, relationship update, mechanical update, thread update, timeline update, glossary update or character-sheet update may cross story-canon boundaries unless Phill explicitly requests a destination-canon change. A source from another canon after the fork is not evidence for the active canon merely because it is plausible or similar.
 
 Pre-fork material may be common ancestry, but post-fork writable records remain independent.
 
@@ -72,15 +72,19 @@ Dedicated `character_sheets/`, `skill_sheets/`, Vex Inc/reference dossiers and s
 
 ### Transcript
 
-Resolve the transcript chain from `control/branch_registry.yaml` plus the selected canon's `12_TRANSCRIPT_INDEX.md`. Append only to the registry-designated active spool.
+Resolve transcript routing from `control/branch_registry.yaml` plus the selected canon's `12_TRANSCRIPT_INDEX.md`.
+
+**Current live-capture architecture:** new transcript capture uses the selected canon's registered `transcript.capture_manifest` plus immutable files under `transcript.capture_root`. The older registry `active` live-spool path remains only as **legacy frozen compatibility/source evidence** after cutover and must not receive new `/transcript`, checkpoint, sync or handoff appends. `control/00g_Transcript_Capture_Architecture.md` is the mandatory specialized operating companion for capture transactions, concurrency and verification.
 
 Literal transcript requirements:
 
 - preserve exact visible user and assistant message bodies and order when available;
 - include visible OOC/maintenance/progress messages that were shown in chat;
 - exclude hidden instructions, private reasoning and tool internals;
-- deduplicate only source-proven duplicate capture rows/identical overlap;
+- deduplicate only source-proven duplicate capture rows or **proven contiguous role+SHA overlap** under `00g`;
 - when exact text is unavailable, record an explicit GAP/receipt instead of reconstructing dialogue or narration from memory, summaries or canon prose.
+
+A verified `CAP-*` file is immediate exact transcript evidence. The asynchronous importer may later register that capture as a stable `TX-*` package for retrieval/callback indexing; packaging never rewrites the source capture and is not required before the original capture counts as durable.
 
 Transcript/source evidence is archival evidence, not a higher canon tier.
 
@@ -100,7 +104,7 @@ Before the first in-character reply in a fresh chat:
 
 1. Read live `main:control/00_README_INDEX.md` first.
 2. Resolve the current `main` HEAD commit SHA and store it as the session's `GROUNDING_SHA`.
-3. At `GROUNDING_SHA`, read this file and `control/branch_registry.yaml`.
+3. At `GROUNDING_SHA`, read this file, `control/00f_Transcript_Tail_Monitor.md`, `control/00g_Transcript_Capture_Architecture.md`, and `control/branch_registry.yaml`.
 4. With no explicit canon selection, resolve the registry's `primary`; otherwise use the explicitly selected registered canon.
 5. At the **same `GROUNDING_SHA`**, read that canon's `00_CURRENT_STATE.md`, `11_LIVE_SESSION_LEDGER.md`, `07_Rules_and_System_Mechanics.md`, **and, for ASCENDANT, `07a_Communication_and_Knowledge_Invariants.md`**, plus relevant mutable canon. For ASCENDANT, read `07b_Mechanics_Reference.md` at the same SHA when the scene relies on a specific mechanic, equipment effect, skill application or organization rule.
 6. Check PENDING ledger entries since the last successful sync.
@@ -200,6 +204,8 @@ Before any persistent write:
 6. Story-canon selection remains directory-based regardless of which temporary Git branch carries the transaction.
 7. After the write/merge, re-read the resulting commit/tree and every changed target before claiming success.
 
+For ordinary `/transcript` capture, `00g` defines the optimized two-file exception: immutable capture blob and rolling manifest blob may be prepared in parallel, but they land in one atomic commit and `main` moves through one expected-head lease. A lease failure requires recomputing from the new manifest, not blind retry.
+
 If any target is uncertain or verification fails, do not mark the corresponding ledger item MERGED.
 
 ---
@@ -213,10 +219,10 @@ Procedure:
 1. Re-ground affected live files against current `main` as described above.
 2. Capture the exact current scene endpoint in the selected canon's `00_CURRENT_STATE.md`. Rewrite it as the current snapshot; do not append dated currentization sections below the existing state.
 3. Append a new PENDING checkpoint entry to that canon's `11_LIVE_SESSION_LEDGER.md` containing only supported canon-significant changes, mechanics, relationship/knowledge changes, thread movements, corrections, uncertainties and affected targets.
-4. Append/verify literal transcript coverage where exact visible text is available; otherwise record a precise GAP/provenance limitation rather than reconstructed prose.
+4. Capture/verify literal transcript coverage through the immutable `CAP-*` + rolling-manifest procedure in `00g` where exact visible text is available; otherwise record a precise GAP/provenance limitation rather than reconstructed prose.
 5. Preserve unrelated content and branch isolation.
-6. Commit the logical save coherently where practical.
-7. Re-read current state, ledger, transcript receipt and resulting commit/tree. Only then report checkpoint success.
+6. Commit the logical save coherently where practical. The transcript capture may be part of the same coherent transaction when tooling permits, or a separately verified atomic capture transaction immediately adjacent to the checkpoint.
+7. Re-read current state, ledger, transcript capture/receipt and resulting commit/tree. Only then report checkpoint success.
 
 Do not advance the story during maintenance unless Phill separately continues it.
 
@@ -228,9 +234,9 @@ A sync merges every safe PENDING change into long-term authority.
 
 Procedure:
 
-1. Checkpoint unsaved live changes first.
+1. Checkpoint unsaved live changes first. Its transcript step uses the immutable capture architecture in `00g`.
 2. Resolve current `main` and re-ground every affected target.
-3. **Index new transcript packages.** For every entry marked `semantic_index: pending` in the canon's `transcripts/packages.yaml` (added automatically by `.github/workflows/import_transcripts.yml`), add or extend its callback-index chunk, resolve any GAP record the package now fills (resolved status plus `resolved_by`), and treat any canon-significant facts it contains as PENDING deltas for this sync. Then set the entry to `semantic_index: done`. Never edit the package payloads.
+3. **Index new transcript packages.** For every entry marked `semantic_index: pending` in the canon's `transcripts/packages.yaml` (added automatically by `.github/workflows/import_transcripts.yml` from complete exports, immutable live captures, and frozen legacy spools), add or extend its callback-index chunk, resolve any GAP record the package now fills (resolved status plus `resolved_by`), and treat any canon-significant facts it contains as PENDING deltas for this sync. Then set the entry to `semantic_index: done`. Never edit package payloads or `CAP-*` source files. A verified live capture whose asynchronous package has not appeared yet remains valid transcript evidence; do not fabricate its package registration.
 4. For each PENDING item, determine the exact authority files it changes. Never broaden a delta beyond what its source supports.
 5. Update higher-authority files first: mechanics/stat sheets before mirrors; Character Bible before character-sheet portrayal mirrors; Relationship Map before relationship mirrors; then timeline/threads/rules/glossary as appropriate.
 6. Keep uncertain, unsupported or source-incomplete changes PENDING/PARTIAL.
@@ -261,8 +267,8 @@ When Phill explicitly requests a new canon branch:
 
 1. Resolve and verify the source canon's latest durable endpoint.
 2. If the active source has unsaved events, checkpoint first.
-3. Copy the complete source mutable canon and transcript ancestry through the fork boundary into a new independent `canons/<NEW_ID>/` path.
-4. Add a registry entry with its own path/transcript mapping and any relevant reference indexes.
+3. Copy the complete source mutable canon and transcript ancestry through the fork boundary into a new independent `canons/<NEW_ID>/` path, including that canon's live capture manifest/chunks through the fork boundary.
+4. Add a registry entry with its own path/transcript mapping and any relevant reference indexes. A new canon must receive its own independent capture manifest/root; never route two story canons to the same mutable live manifest.
 5. Establish clear branch guards and fork metadata.
 6. Verify all copied targets and registry routing before selecting the new canon.
 
@@ -284,7 +290,7 @@ Leaving non-canon mode does not automatically import sandbox events. Import requ
 
 ## 15. Handoff and audit
 
-A full handoff should checkpoint unsaved changes, sync every safe PENDING item, verify the exact scene endpoint, then report checkpoint/sync IDs and unresolved PENDING/provenance items.
+A full handoff should checkpoint unsaved changes, capture/verify the visible tail under `00g`, sync every safe PENDING item, verify the exact scene endpoint, then report checkpoint/sync IDs and unresolved PENDING/provenance items.
 
 A changelog/audit is read-only unless Phill explicitly asks for maintenance. It should state affected files, old → new values where useful, checkpoint range, unresolved uncertainty and verification status without inventing missing evidence.
 
@@ -292,4 +298,4 @@ A changelog/audit is read-only unless Phill explicitly asks for maintenance. It 
 
 ## 16. Failure rule
 
-Never claim a checkpoint, sync, branch operation or canon write succeeded unless the resulting GitHub files/commit were reread and verified. Failed or ambiguous items remain PENDING. If GitHub live access is unavailable, persistent Pathweave roleplay stops at the last verifiable durable state rather than falling back silently to stale snapshots.
+Never claim a transcript capture, checkpoint, sync, branch operation or canon write succeeded unless the resulting GitHub files/commit were reread and verified. Failed or ambiguous items remain PENDING or uncaptured as appropriate. If GitHub live access is unavailable, persistent Pathweave roleplay stops at the last verifiable durable state rather than falling back silently to stale snapshots.
