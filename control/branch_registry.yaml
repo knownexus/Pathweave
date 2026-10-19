@@ -56,7 +56,7 @@ branches:
       capture_manifest: canons/ASCENDANT/transcripts/live/manifest.yaml
       capture_root: canons/ASCENDANT/transcripts/live/captures
       active_id: TX-ASC-LIVE-001
-      active: canons/ASCENDANT/12_LIVE_RAW_TRANSCRIPT_PART16.md
+      active: canons/ASCENDANT/12_LIVE_RAW_TRANSCRIPT_PART17.md
       active_status: legacy_frozen
       archive:
         - canons/ASCENDANT/transcript_archive/12_LIVE_RAW_TRANSCRIPT_THROUGH_CP006.md
@@ -76,6 +76,7 @@ branches:
         - canons/ASCENDANT/12_LIVE_RAW_TRANSCRIPT_PART14.md
         - canons/ASCENDANT/12_LIVE_RAW_TRANSCRIPT_PART15.md
         - canons/ASCENDANT/12_LIVE_RAW_TRANSCRIPT_PART16.md
+        - canons/ASCENDANT/12_LIVE_RAW_TRANSCRIPT_PART17.md
       legacy_source_root: canons/ASCENDANT/transcript_archive/source_imports
 transcripts:
   noncanon: transcripts/12b_NONCANON_RAW_TRANSCRIPT.md
