@@ -3,16 +3,16 @@
 schema: pathweave-live-capture-manifest/v2
 canon: ASCENDANT
 capture_root: canons/ASCENDANT/transcripts/live/captures
-next_sequence: 13
-total_captures: 12
-total_messages: 141
+next_sequence: 14
+total_captures: 13
+total_messages: 143
 last_capture:
-  id: CAP-ASC-20261019-000012
-  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261019-000012.md
-  sha256: 0975f94531b9a146bc7e4106b7a78ebd5d89ef9069735d346770df47edeec0ab
-  message_count: 6
+  id: CAP-ASC-20261019-000013
+  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261019-000013.md
+  sha256: 3281008e02ecf8e8e8343a298419b22c04d9d7ea234bdab8fea1af3d8710c628
+  message_count: 2
   overlap_with_previous: 0
 last_message:
   role: ASSISTANT
-  starts: "*Artemis was quiet for a moment.* Artemis: “Yes.” *There was no hesitation the second time.* Artemis: “If there is even a possibility I might ever consider goin"
-  ends: "“So yes, Phill.” Artemis: “Tell me.” *She stayed held against him at eighty-five percent, making no request for the domain to change.* Artemis: “I’m listening.”"
+  starts: "*For several seconds, Artemis said nothing.* *Her face had gone completely still against Phill.* *The domain was already crushing. She was already blind. She al"
+  ends: "most reluctantly: Artemis: “Phill…” Artemis: “Have you ever used one hundred percent on someone?” ((Transcript tail is getting long — /transcript recommended.))"
