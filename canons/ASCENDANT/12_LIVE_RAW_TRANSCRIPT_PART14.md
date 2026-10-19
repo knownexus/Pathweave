@@ -2651,7 +2651,7 @@ Umbra: “To lunch.”
 
 *i raise mine* to loved ones
 
-*the next piece of sushi Jake puts in i	his mouth immediately appears back on his plate before he can close his mouth*
+*the next piece of sushi Jake puts in i\this mouth immediately appears back on his plate before he can close his mouth*
 
 ### ASSISTANT
 
@@ -3151,3 +3151,1153 @@ I’ve got the mechanical boundary now. I’m checking which of the new B-grade 
 ### ASSISTANT
 
 Checkpoint scope is now clean: the current mechanics/proxy/race/lunch endpoint is fully supportable from this session, but the older CP023 glaive/armour/Caleb/family-day block still lacks literal source and must stay pending. I’m preserving that boundary rather than “finishing” it by inference.
+
+---
+
+### USER
+
+[[start]] 
+
+### ASSISTANT
+
+Jake leaned back in his seat, regarding Artemis and Umbra with the weary suspicion of a man who had witnessed far too much aviation-themed food delivery for one lunch.
+
+Jake: “Cake has ruined both of you.”
+
+Umbra gave him a perfectly level look.
+
+Umbra: “Incorrect. Cake revealed potential.”
+
+Artemis: “Exactly.”
+
+Jake slowly turned toward her.
+
+Jake: “You are encouraging her.”
+
+Artemis: “I am recognizing excellence.”
+
+Mira snorted softly, resting an elbow against the table.
+
+Mira: “Pretty sure that’s what encouraging means.”
+
+Novi looked between her mother and the goddess, visibly considering the matter with entirely too much seriousness.
+
+Novi: “Does corrective aviation training involve more food?”
+
+Umbra: “Ideally.”
+
+Art immediately raised a hand.
+
+Art: “No. Absolutely not. We are paying first. I refuse to let ‘restaurant escape by experimental flight mechanics’ become another thing we have to explain to someone.”
+
+Right on cue, a member of staff approached with the bill.
+
+Art looked at the little tray, then around the table with an expression of vindication.
+
+Art: “See? Civilization.”
+
+### USER
+
+*i smile*
+I'm happy
+Im surrounded by the women I love, my brother and my daughter.
+
+I have a good life 
+
+### ASSISTANT
+
+For a moment, the table went quieter.
+
+Mira’s expression softened first. She looked around the group, then back at Phill.
+
+Mira: “Yeah.”
+
+A small smile tugged at her mouth.
+
+Mira: “You really do.”
+
+Art reached across the table and rested her hand lightly over his.
+
+Art: “We do too.”
+
+Artemis watched him for a second with that particular mix of pride and affection she rarely bothered hiding around people she trusted.
+
+Artemis: “Good.”
+
+Her smile sharpened slightly.
+
+Artemis: “You should be.”
+
+Umbra was quieter. Her eyes moved briefly to Novi, then Jake, then the women around the table before returning to Phill.
+
+Umbra: “It is… a rather improbable arrangement.”
+
+A beat.
+
+Umbra: “I approve.”
+
+Novi immediately leaned into Umbra’s side, grinning.
+
+Novi: “I’m pretty happy with it.”
+
+Jake looked around the table, then pointed at himself.
+
+Jake: “Just to confirm, I’m the brother in that sentence.”
+
+Mira: “Yes, Jake.”
+
+Jake: “Good. Important distinction.”
+
+Art: “Were you worried?”
+
+Jake: “With this group? Constantly.”
+
+That earned him several looks.
+
+Jake raised both hands.
+
+Jake: “I stand by it.”
+
+Umbra: “Sensibly.”
+
+And beneath the jokes, nobody rushed to fill the quiet that followed.
+
+For once, there wasn’t anything that needed fixing, testing, proving, escaping, surviving, or understanding.
+
+They were simply there.
+
+### USER
+
+*i smile*
+And I really appreciate that Jake is paying for lunch 
+
+### ASSISTANT
+
+Jake froze.
+
+His eyes moved from Phill to the bill.
+
+Then back to Phill.
+
+Jake: “You know, there was a beautiful moment there. Genuine emotion. Family. Love. Gratitude.”
+
+He pointed accusingly across the table.
+
+Jake: “And then you fucking mugged me.”
+
+Novi immediately covered a laugh with both hands.
+
+Mira: “I thought it was a very natural progression.”
+
+Art: “He did say he appreciated it.”
+
+Jake: “Oh, fantastic. Appreciation. That’ll really help when the money leaves my account.”
+
+Artemis looked entirely too amused.
+
+Artemis: “You can afford lunch.”
+
+Jake turned to her with naked betrayal.
+
+Jake: “You’re supposed to be on my side.”
+
+Artemis: “I am.”
+
+A beat.
+
+Artemis: “You can still afford lunch.”
+
+Umbra calmly nudged the bill a little closer to Jake.
+
+Umbra: “The consensus appears decisive.”
+
+Jake stared at the bill.
+
+Then at everyone around the table.
+
+Jake: “I hate democracy.”
+
+### USER
+
+*i smile at jake*
+It was very sweet of you to offer 
+
+### ASSISTANT
+
+Jake narrowed his eyes at Phill.
+
+Jake: “I did not offer.”
+
+Phill’s smile only widened.
+
+Jake: “That face is exactly why I’m clarifying this.”
+
+Novi was openly laughing now.
+
+Novi: “I think that counts as offering.”
+
+Jake: “No, that counts as everyone witnessing a coordinated financial crime.”
+
+Umbra regarded him calmly.
+
+Umbra: “You are taking this remarkably well.”
+
+Jake: “I’m surrounded.”
+
+Artemis: “Correct.”
+
+Mira: “And outvoted.”
+
+Art: “And apparently paying.”
+
+Jake looked around the table one last time, then picked up the bill with profound resignation.
+
+Jake: “Fine.”
+
+A beat.
+
+Jake: “But I want it officially recorded that generosity was not involved.”
+
+Novi: “Very generous of you to say so.”
+
+### USER
+
+I think it's because he likes you Novi. He's a good uncle 
+
+### ASSISTANT
+
+Novi’s grin softened a little as she looked toward Jake.
+
+Novi: “He is.”
+
+Jake, halfway through whatever dignified protest he had been preparing, stopped.
+
+Novi: “A very expensive uncle, apparently.”
+
+That got a laugh out of Mira.
+
+Jake rubbed a hand over his face.
+
+Jake: “I walked directly into that one.”
+
+Umbra: “You did.”
+
+Artemis: “Quite cleanly.”
+
+Novi leaned back in her seat, still smiling at him.
+
+Novi: “But Dad’s right.”
+
+Jake glanced at her, the exasperation easing into something warmer.
+
+Jake: “Yeah, well.”
+
+He picked up the bill again.
+
+Jake: “Don’t tell him that. He’ll start assigning me responsibilities.”
+
+### USER
+
+Also uncle Jake,
+We need to introduce Novi to your other niece 
+
+### ASSISTANT
+
+Jake’s expression changed almost immediately.
+
+Jake: “Oh, shit.”
+
+Novi blinked.
+
+Novi: “You have another niece?”
+
+Jake looked at Phill, then back to her.
+
+Jake: “Sylphie.”
+
+A reluctant smile crept across his face.
+
+Jake: “Small. Green. Wind hawk. Ridiculously powerful. Communicates primarily by yelling ‘Ree’ at people.”
+
+Artemis smiled knowingly.
+
+Jake: “And yes. She’s my niece.”
+
+Novi’s interest was immediate.
+
+Novi: “I want to meet her.”
+
+Jake: “You probably will.”
+
+He pointed at her with the bill still in his other hand.
+
+Jake: “Fair warning: she may inspect you.”
+
+Umbra raised an eyebrow.
+
+Novi: “Inspect me how?”
+
+Jake: “You’ll know.”
+
+Mira: “That was ominous.”
+
+Jake: “It really isn’t. Sylphie just has opinions.”
+
+Art: “Strong ones?”
+
+Jake: “Extremely.”
+
+He glanced toward Phill.
+
+Jake: “Yeah. We should introduce them.”
+
+### USER
+
+Somewhere outside
+Away from breakable things 
+
+### ASSISTANT
+
+Jake nodded immediately.
+
+Jake: “Yes. Absolutely outside.”
+
+Artemis: “Wise.”
+
+Umbra glanced at him.
+
+Umbra: “That quick?”
+
+Jake: “You have not met Sylphie.”
+
+A small, knowing smile appeared on Artemis’s face.
+
+Artemis: “He is being sensible.”
+
+Novi looked between them, increasingly interested.
+
+Novi: “How destructive is she?”
+
+Jake considered that.
+
+Jake: “That depends entirely on how excited she is.”
+
+Mira: “That is not reassuring.”
+
+Jake: “It wasn’t meant to be.”
+
+Art laughed softly.
+
+Art: “Open field?”
+
+Jake: “Open field.”
+
+Novi grinned.
+
+Novi: “I already like her.”
+
+### USER
+
+You're going to get on great 
+
+### ASSISTANT
+
+Novi’s grin widened.
+
+Novi: “That sounded dangerously confident.”
+
+Jake looked between Phill and Novi.
+
+Jake: “That’s because he already knows exactly what’s going to happen.”
+
+Umbra: “And is looking forward to the consequences.”
+
+Mira: “Obviously.”
+
+Art: “Honestly, so am I.”
+
+Artemis leaned back slightly, amusement bright in her expression.
+
+Artemis: “This may be worth seeing.”
+
+Novi looked around the table.
+
+Novi: “You’re all making this sound less like meeting someone and more like preparing for a weather event.”
+
+Jake: “That is not an inaccurate description.”
+
+Umbra’s mouth twitched.
+
+Umbra: “Then outside remains the correct choice.”
+
+### USER
+
+Cool, pay up and we can teleport back to the field 
+
+Also Sylphie will love that we can fly 
+
+### ASSISTANT
+
+Jake gave Phill a long look, then finally tapped the bill toward himself.
+
+Jake: “You are enjoying this far too much.”
+
+He paid anyway.
+
+Novi immediately brightened.
+
+Novi: “So we’re actually doing this now?”
+
+Artemis: “Apparently.”
+
+Umbra: “Provided the destination is suitably unbreakable.”
+
+Mira: “And suitably far from people who might object to being hit by a green weather projectile.”
+
+Jake: “She’s not that bad.”
+
+Art looked at him.
+
+Jake: “Usually.”
+
+That earned him a collective pause.
+
+Phill’s comment about flying, though, got a different reaction.
+
+Jake’s expression shifted into a grin.
+
+Jake: “Oh, she is going to lose her mind.”
+
+Artemis: “Very likely.”
+
+Novi: “Good lose her mind?”
+
+Jake: “Extremely good.”
+
+He stood, tucking the payment receipt away.
+
+Jake: “She loves flying. If she sees all of you doing it under your own control?”
+
+A beat.
+
+Jake: “Yeah. We’re going to need a big field.”
+
+### USER
+
+((jake pays and we lal return to the field, each of them using the movment skill on their own to do so)) 
+
+### ASSISTANT
+
+Jake settled the bill with the air of a man documenting evidence for a future grievance.
+
+Jake: “There. Financially assaulted. Happy?”
+
+A moment later, the group left the restaurant behind.
+
+One by one, the maintained proxy expressions answered their own deliberate intent.
+
+Jake vanished first.
+
+Umbra followed without hesitation.
+
+Novi disappeared with considerably more enthusiasm.
+
+Mira, Art, and Artemis each took their own route in turn, independently invoking the movement architecture Phill was still maintaining for them.
+
+The restaurant gave way to open sky and grass.
+
+They reappeared across the broad field they had used earlier, scattered naturally rather than arriving in a single cluster.
+
+Novi immediately looked around, delighted.
+
+Novi: “Okay. That is still ridiculously fun.”
+
+Jake: “You say that now.”
+
+He glanced upward, then toward Phill.
+
+Jake: “Once Sylphie realizes six new people can fly, this field is going to become an air-traffic-control problem.”
+
+Artemis smiled.
+
+Artemis: “Seven.”
+
+Jake looked at her.
+
+Artemis: “Phill can fly too.”
+
+Jake sighed.
+
+Jake: “Right. Seven flying idiots.”
+
+Umbra folded her arms.
+
+Umbra: “I object to the classification.”
+
+Mira: “Flying professionals?”
+
+Umbra: “Acceptable.”
+
+Art laughed.
+
+Novi looked increasingly impatient.
+
+Novi: “So how do we get Sylphie here?”
+
+### USER
+
+Eve, may Sylphie come and play? 
+
+### ASSISTANT
+
+Eve’s voice answered from Nevermore’s architecture a moment later, clear across the field.
+
+Eve: “Yes.”
+
+There was unmistakable amusement in it.
+
+Eve: “Temporary Guest Access. Social visit. She can come play if she wants to.”
+
+Jake looked upward.
+
+Jake: “You said that far too happily.”
+
+Eve: “I remember the last visit.”
+
+Jake: “That is exactly what worries me.”
+
+Novi glanced between Jake and the apparently disembodied voice with interest.
+
+Novi: “So now we ask Sylphie?”
+
+Jake looked toward Phill.
+
+Jake: “Your accomplice. Your problem.”
+
+### USER
+
+Okay, we start off on the ground, and Noone tell her we can fly 
+Then we introduce her to Novi, then Flying Novi
+
+*i reach long my connection to Sylphie "come play?" and make the connection pull her through on consent*
+
+### ASSISTANT
+
+The connection reached outward as an invitation rather than a hook.
+
+*Come play?*
+
+For barely a heartbeat, there was nothing.
+
+Then the answer slammed back through Phill’s bond with Sylphie in a burst of delighted recognition.
+
+*YES.*
+
+Only once that consent was clear did Phill let the connection become a route.
+
+Nevermore’s already-granted guest permission accepted the transit. The relationship gave him a genuine reference, Sylphie’s consent supplied the living participation, and the connection tightened—not dragging her against anything, but letting her willingly fall into the offered path.
+
+Green wind erupted across the field.
+
+A compact blur of feathers came out of it at speed.
+
+Sylphie: “REEEEE!”
+
+Jake braced automatically.
+
+Sylphie ignored him completely.
+
+She hit Phill first, scrambled up his chest, bounced from shoulder to head, and planted herself there with the triumphant certainty of a creature returning to established territory.
+
+Jake stared.
+
+Jake: “Oh, fuck off.”
+
+Sylphie: “Ree.”
+
+The gist through Phill’s bond was immediate and smug.
+
+*Hello. Came to play.*
+
+Phill could already feel her attention sweeping across the field.
+
+Mira. Art. Artemis. Umbra.
+
+Then—
+
+Novi.
+
+Sylphie went still.
+
+Her head tilted sharply.
+
+Novi stared back at the little green hawk perched on Phill’s head.
+
+Novi: “Oh.”
+
+A second head tilt.
+
+Novi’s smile slowly appeared.
+
+Novi: “You’re Sylphie.”
+
+Jake stepped closer.
+
+Jake: “Sylphie, this is Novi.”
+
+Sylphie looked at him.
+
+Then at Novi.
+
+Then back at Jake.
+
+Jake: “Yes. My other niece.”
+
+That got her.
+
+Sylphie launched from Phill’s head and landed several paces in front of Novi, wings half-open, conducting an inspection with intense seriousness.
+
+Novi remained where she was, visibly trying not to laugh.
+
+Sylphie circled her once.
+
+Novi: “Am I being evaluated?”
+
+Jake: “Yes.”
+
+Umbra: “By what criteria?”
+
+Jake: “Sylphie criteria.”
+
+Sylphie stopped directly in front of Novi.
+
+She stared.
+
+Novi stared back.
+
+Sylphie: “Ree?”
+
+Jake’s expression softened almost despite himself.
+
+Jake: “She wants to know if you’re really my niece.”
+
+Novi glanced at Phill and Umbra, then back to Sylphie.
+
+Novi: “Dad and Mum adopted me. Jake’s Dad’s brother, basically.”
+
+Jake: “Chosen-family version.”
+
+Novi: “So yes.”
+
+Sylphie stared another second.
+
+Then puffed up.
+
+Sylphie: “REE!”
+
+The bond gave Phill an uncomplicated burst of approval.
+
+*Niece.*
+
+Novi broke into a grin.
+
+Novi: “I think I passed.”
+
+Jake: “You passed.”
+
+Nobody mentioned flying.
+
+Not one of them.
+
+Artemis was very carefully maintaining an innocent expression.
+
+Mira had already turned slightly away to hide a smile.
+
+Art was doing even worse.
+
+Umbra, naturally, looked completely composed.
+
+Sylphie glanced between all of them suspiciously.
+
+Sylphie: “...Ree?”
+
+Jake immediately pointed at Phill.
+
+Jake: “Whatever happens next is his fault.”
+
+### USER
+
+Novi dear, I think you should introduce your cousin to what you can do 
+
+### ASSISTANT
+
+Novi’s eyes lit up immediately.
+
+Novi: “Oh, absolutely.”
+
+Jake closed his eyes.
+
+Jake: “Here we go.”
+
+Novi took two deliberately ordinary steps backward, keeping her expression innocent.
+
+Sylphie watched her intently.
+
+Novi: “So, cousin…”
+
+She bent her knees slightly.
+
+Then the maintained flight expression answered her own intent.
+
+Novi rose cleanly off the ground.
+
+No wings.
+
+No visible platform.
+
+Just Novi, hovering several metres up with a delighted grin.
+
+For one spectacular second, Sylphie made no sound at all.
+
+Her feathers puffed.
+
+Her wings spread.
+
+Her head snapped toward Jake.
+
+Then Phill.
+
+Then back to Novi.
+
+Sylphie: “...REE?”
+
+Jake: “Yes.”
+
+Sylphie: “REE?!”
+
+Novi laughed and drifted higher.
+
+Novi: “I can fly.”
+
+Sylphie detonated.
+
+Sylphie: “REEEEEEEEEE!”
+
+Green wind exploded around her as she launched straight upward after Novi.
+
+Jake threw an arm over his face as grass flattened outward around him.
+
+Jake: “And there it is.”
+
+Art burst out laughing.
+
+Mira: “She took that well.”
+
+Artemis: “Exceptionally.”
+
+Umbra watched the two girls climb into the air, the faintest smile appearing.
+
+Umbra: “I believe the introduction was successful.”
+
+Above them, Sylphie was already circling Novi at high speed, firing delighted questions in rapid bursts of *ree* while Novi tried to follow her turns.
+
+Novi: “Dad!”
+
+She laughed as Sylphie streaked past her again.
+
+Novi: “You were right!”
+
+Jake looked at Phill.
+
+Jake: “You have created a problem.”
+
+A green blur and a laughing teenager tore across the sky overhead.
+
+Jake: “A very fast problem.”
+
+### USER
+
+And now we follow them and watch Sylphies little world detonate 
+
+### ASSISTANT
+
+Phill’s grin told Jake everything before anyone even moved.
+
+Phill: “And now we follow them and watch Sylphie’s little world detonate.”
+
+Jake stared at him.
+
+Jake: “You are a terrible influence.”
+
+Artemis rose smoothly from the ground.
+
+Artemis: “He is also correct.”
+
+Mira followed a moment later, lifting into the air under her own control.
+
+Mira: “Come on. I want to see her face.”
+
+Art shot upward after her.
+
+Art: “Same.”
+
+Umbra gave Jake one last, perfectly composed glance before simply stepping off the ground and accelerating skyward.
+
+Umbra: “Observation has professional value.”
+
+Jake: “No it fucking doesn’t.”
+
+Then he launched too.
+
+The effect on Sylphie was immediate.
+
+She had been happily corkscrewing around Novi when the first movement below caught her attention.
+
+Mira rose into view.
+
+Sylphie slowed.
+
+Art appeared beside her.
+
+Sylphie stopped circling entirely.
+
+Then Artemis climbed past them.
+
+Sylphie: “...Ree?”
+
+Umbra came next.
+
+Sylphie’s entire body rotated in midair to track her.
+
+Jake finally arrived.
+
+Sylphie stared at him.
+
+Jake hovered there with his arms folded.
+
+Jake: “Hi.”
+
+Silence.
+
+Sylphie looked down.
+
+Nobody remained on the ground.
+
+She looked at Novi.
+
+Then at Phill.
+
+Then at Jake again.
+
+Her feathers began to rise.
+
+Sylphie: “Ree.”
+
+A dangerous little note of realization entered it.
+
+Jake: “Yep.”
+
+Sylphie: “Ree?”
+
+Jake: “All of us.”
+
+Sylphie’s wings snapped fully open.
+
+Sylphie: “REE?!”
+
+Mira started laughing.
+
+Art: “There it is.”
+
+Sylphie shot toward Jake, stopped inches from his face, and unleashed a barrage.
+
+Sylphie: “REE REE REE REE REE?!”
+
+Jake endured it with the expression of a man being aggressively audited.
+
+Jake: “No, I could not do this before.”
+
+Sylphie whipped toward Phill.
+
+Sylphie: “REE?!”
+
+The gist hitting Phill through their bond was barely a coherent sentence anymore.
+
+*YOU MADE EVERYONE FLY?!*
+
+Novi drifted up beside her cousin, absolutely delighted.
+
+Novi: “Dad did it.”
+
+Sylphie froze.
+
+Slowly, she turned toward Phill.
+
+Her eyes widened.
+
+Then she looked at every person suspended around her.
+
+One.
+
+Two.
+
+Three.
+
+Four.
+
+Five.
+
+Six.
+
+Seven.
+
+The little hawk visibly vibrated.
+
+Jake pointed at her.
+
+Jake: “Brace.”
+
+Sylphie exploded into motion.
+
+Sylphie: “REEEEEEEEEEEEEE!”
+
+A burst of green wind punched outward as she rocketed vertically, looped over the entire group, dove between Mira and Art, corkscrewed around Umbra, shot underneath Artemis, then climbed beside Novi before blasting away across the field.
+
+Novi immediately chased her.
+
+Novi: “Wait for me!”
+
+Sylphie: “REE!”
+
+Novi: “That sounded like no!”
+
+Jake watched the two disappear into a pair of rapidly shrinking shapes.
+
+Jake: “Correct.”
+
+Mira accelerated after them.
+
+Mira: “Last one there is boring!”
+
+Art: “Oh, fuck that.”
+
+She shot after Mira.
+
+Artemis smiled and followed.
+
+Umbra watched everyone leave.
+
+Umbra: “So much for observation.”
+
+Then she accelerated after them too.
+
+Jake looked at Phill.
+
+Jake: “Congratulations.”
+
+Above and ahead, Sylphie’s delighted screaming echoed across the open air.
+
+Jake: “You gave my niece an entire flying family.”
+
+A beat.
+
+Jake launched after them.
+
+Jake: “We’re never getting her back on the ground.”
+
+### USER
+
+*i follow and catch up to jake*
+She seems pleased 
+
+### ASSISTANT
+
+Jake glanced sideways at Phill as they flew, then ahead toward the green blur currently trying to out-turn Novi.
+
+Jake: “Pleased?”
+
+Sylphie tore past them upside down.
+
+Sylphie: “REEEEEE!”
+
+Novi followed a second later, laughing hard enough to lose a little altitude before correcting.
+
+Jake watched them go.
+
+Jake: “Yeah.”
+
+A reluctant grin spread across his face.
+
+Jake: “I think she’s fucking ecstatic.”
+
+He banked slightly, keeping pace with Phill.
+
+Jake: “You do realize she’s going to expect this every time she visits now.”
+
+Ahead, Sylphie abruptly climbed straight upward, then dove back toward Novi like a tiny green comet.
+
+Jake: “Actually, no. Scratch that.”
+
+He pointed toward her.
+
+Jake: “She’s going to demand it.”
+
+### USER
+
+Probably saying that we finally understand that flying is superior and staying on the ground is stupid 
+
+### ASSISTANT
+
+Jake snorted.
+
+Jake: “That is almost certainly exactly what she thinks.”
+
+As if summoned by the accusation, Sylphie swept past in a tight spiral, wings tucked for speed.
+
+Sylphie: “REE!”
+
+Jake pointed after her.
+
+Jake: “See? That was absolutely ‘ground people are idiots.’”
+
+A few dozen metres ahead, Novi copied the turn, slightly wider but clean, and Sylphie immediately looped back around her with obvious approval.
+
+Jake’s grin widened.
+
+Jake: “And now she’s found someone willing to agree with her.”
+
+He glanced sideways at Phill.
+
+Jake: “You’ve made this worse.”
+
+Far ahead, Sylphie climbed, hovered for half a second, then dropped backward into a lazy fall before snapping her wings open and shooting forward again.
+
+Jake: “Also, for the record?”
+
+He watched her with unmistakable fondness.
+
+Jake: “She was right. Flying is better.”
+
+### USER
+
+((we spend some time flying with Sylphie and having fun)) 
+
+### ASSISTANT
+
+They did.
+
+The next stretch of time dissolved into movement, laughter, and increasingly questionable aerial decisions.
+
+Sylphie spent the first few minutes trying to determine exactly what everyone could do. She darted between them, changed direction without warning, climbed sharply, dropped through gaps, and repeatedly looked back as if personally offended whenever someone managed to stay with her.
+
+Novi embraced the challenge immediately.
+
+Novi: “You’re showing off!”
+
+Sylphie: “REE!”
+
+Novi: “That was definitely a yes!”
+
+Jake: “It absolutely was.”
+
+Novi chased her anyway.
+
+Mira and Art quickly turned their own corner of the sky into an informal game of pursuit, experimenting with turns and sudden stops while they got increasingly comfortable with the unfamiliar movement.
+
+Art: “This is absurd.”
+
+Mira: “You’re smiling.”
+
+Art: “Those things aren't mutually exclusive.”
+
+Umbra approached flying much as she approached everything else: efficiently, analytically, and with absolutely no intention of admitting how much fun she was having.
+
+That lasted until Sylphie buzzed past her head.
+
+Umbra immediately accelerated after her.
+
+Jake: “Oh, there she goes.”
+
+Umbra: “She challenged me.”
+
+Jake: “She flew near you.”
+
+Umbra: “Provocatively.”
+
+Artemis laughed and joined the chase.
+
+Before long there was barely a formation left at all.
+
+Sylphie tore loops through the group, Novi chasing after her cousin, Jake joining whenever his competitive instincts inevitably won out, and everyone else experimenting with dives, climbs, spirals and sudden changes in direction.
+
+At one point Sylphie landed on Jake’s head while he was still moving.
+
+Jake: “Seriously?”
+
+Sylphie: “Ree.”
+
+Jake: “You can literally fly.”
+
+Sylphie settled deeper into his hair.
+
+Jake: “Right. Of course. Why use your wings when you have an uncle?”
+
+A moment later she launched again.
+
+By the time they finally slowed, the group was scattered through the open sky above the field, hovering or drifting at different heights.
+
+Sylphie circled them once.
+
+Then again.
+
+She gave a profoundly satisfied little:
+
+Sylphie: “Ree.”
+
+Jake smiled.
+
+Jake: “Yeah, kid.”
+
+Novi floated alongside her, hair thoroughly windblown and grin still firmly in place.
+
+Novi: “We should do this again.”
+
+Sylphie’s response was immediate.
+
+Sylphie: “REE!”
+
+Jake sighed.
+
+Jake: “And there goes any possibility of this being a one-time thing.”
+
+### USER
+
+-sylphie: surprise! I thought you'd like this 
+
+### ASSISTANT
+
+> 🦊 **Phill:** surprise! I thought you'd like this
+
+Sylphie’s reply arrived almost immediately on Phill’s private Vex interface.
+
+> 🐦 **Sylphie:** REEEEEEEEEEEEE!!!
+
+At nearly the same moment she shot past him in a streak of green, looped around Novi twice, and came screaming back the other way.
+
+Through Phill’s friendship bond, the emotional gist was considerably more informative than the transcription.
+
+*BEST SURPRISE. EVERYONE FLIES. NOVI FLIES. JAKE FLIES. WHY DID JAKE NOT ALWAYS FLY. AGAIN AGAIN AGAIN.*
+
+Jake, entirely unaware of the private exchange, watched Sylphie abruptly accelerate with renewed enthusiasm.
+
+Jake: “Why do I suddenly feel like you’ve encouraged her?”
+
+((Transcript tail is getting long — /transcript recommended.))
+
+### USER
+
+/transcript 
+
+### ASSISTANT
+
+I’m capturing this chat’s visible tail exactly into the active ASCENDANT transcript spool, without changing canon state or advancing the story. I’ll verify the append against live `main` before calling it complete.
