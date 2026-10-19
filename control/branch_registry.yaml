@@ -50,7 +50,7 @@ branches:
       package_root: canons/ASCENDANT/transcripts/sessions
       gaps: canons/ASCENDANT/transcripts/gaps
       active_id: TX-ASC-LIVE-001
-      active: canons/ASCENDANT/12_LIVE_RAW_TRANSCRIPT_PART15.md
+      active: canons/ASCENDANT/12_LIVE_RAW_TRANSCRIPT_PART16.md
       archive:
         - canons/ASCENDANT/transcript_archive/12_LIVE_RAW_TRANSCRIPT_THROUGH_CP006.md
         - canons/ASCENDANT/12_LIVE_RAW_TRANSCRIPT.md
@@ -67,6 +67,7 @@ branches:
         - canons/ASCENDANT/12_LIVE_RAW_TRANSCRIPT_PART12.md
         - canons/ASCENDANT/12_LIVE_RAW_TRANSCRIPT_PART13.md
         - canons/ASCENDANT/12_LIVE_RAW_TRANSCRIPT_PART14.md
+        - canons/ASCENDANT/12_LIVE_RAW_TRANSCRIPT_PART15.md
       legacy_source_root: canons/ASCENDANT/transcript_archive/source_imports
 transcripts:
   noncanon: transcripts/12b_NONCANON_RAW_TRANSCRIPT.md
