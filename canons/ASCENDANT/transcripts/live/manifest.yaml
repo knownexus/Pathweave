@@ -1,84 +1,16 @@
 schema: pathweave-live-capture-manifest/v1
 canon: ASCENDANT
 capture_root: canons/ASCENDANT/transcripts/live/captures
-next_sequence: 10
-total_captures: 9
-total_messages: 81
+next_sequence: 11
+total_captures: 10
+total_messages: 115
 last_capture:
-  id: CAP-ASC-20261019-000009
-  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261019-000009.md
-  sha256: 7f8aeb185e8162d93587445cb19c270cd706ce3bb44bb1dbeb165ef50f069271
-  message_count: 7
+  id: CAP-ASC-20261019-000010
+  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261019-000010.md
+  sha256: c9569acfe8d2691400788616feffb396c19c9992a8ecf041082f1b813fff38f4
+  message_count: 34
 recent_message_limit: 64
 recent_message_hashes:
-  - role: USER
-    sha256: 1580dd1fec8a8a4382476ccdccc196624f36570e34eb4ea1c15d3b81d6b8d181
-  - role: ASSISTANT
-    sha256: 8bbc15d267c29fe1934ebb33ec922e923631d2a0ca86470d3c882a0c14bad17f
-  - role: USER
-    sha256: aad3ae32978e3e6c9e0206a7bad01056b91f25f750790901319da0c22d00caa6
-  - role: ASSISTANT
-    sha256: 1f686c68de9fd5af99021c060e2d5d0b3d882b6754e87efd5b17a5686f98bc1e
-  - role: USER
-    sha256: 18bba5f694696115256e5365f0575689336a519c663d09558a3c1c1c3e91160c
-  - role: ASSISTANT
-    sha256: 6c29ea6533fec861c2876d0ba0cfff5dea2d971d39bd2e6e170d5eebd7648499
-  - role: USER
-    sha256: d08f2095b61638acbde81cf7d8816d5deeb1c97d54ad2ee9170164aabe63d2ec
-  - role: ASSISTANT
-    sha256: f2ff7dea70b33792b1db6432e6d4329342e32a0c27e130011efcab47d28536c5
-  - role: USER
-    sha256: f1d063508f7e0652744145aaab803b5aec0bdc5a7d25806861373fea0191449f
-  - role: ASSISTANT
-    sha256: a37f2708865a4eed7813fa1f847f85cbb9ed07fdc2ec72fee55eada4524eb438
-  - role: USER
-    sha256: 1d1f5be2b9aec01dd038fb31e43396402186bb6896e124db7b26c77891509739
-  - role: ASSISTANT
-    sha256: df920a6c02f1c997a005406bf9700722f6357a52aea725ba5ae4bcab06cb07fe
-  - role: USER
-    sha256: 2b366a84fb9573ed2b45ed145b633b7be25ac521a1ba816a79d3218ffe702df3
-  - role: ASSISTANT
-    sha256: b616cb8f14d2fa76a2167ac9dc4435d5b30d2a292fe8a92774e2a9b50a8c0ebd
-  - role: USER
-    sha256: 0fc0fec8de6d69c9f03fdd52b67a173c5a509c1c62b0688753d294a6fd2e18ee
-  - role: ASSISTANT
-    sha256: bce0530b36d72623c0f33ace83641ee92ef910d92c3bc794b74a283f237c2d89
-  - role: USER
-    sha256: 3d0b0fefc3bf9307224d79b1c32c50208a06a65da51cb3e703147833a24ab631
-  - role: ASSISTANT
-    sha256: 654616e7fb45807812d415592fe07aedf6a7d4fecffb07c2097db9cf63996a8a
-  - role: USER
-    sha256: c894cdd184b2c3b8f472f7c51e4a9a62e81c216f96a9027858f6e0c576224c83
-  - role: ASSISTANT
-    sha256: 1329e12e7fc97fb972bbc2623823d6fb998e05a2cdec000ad0a1a1f3fdf545bc
-  - role: USER
-    sha256: 6acd606a875e4c1b5f427735697b863acdc5336792807b9537991802a10a7dd5
-  - role: ASSISTANT
-    sha256: 70f8a1e50c30a90f80520d296003ce6fabe75b043135c386fa913d5dd1fcd4c5
-  - role: USER
-    sha256: dd50182f4f5ded7881913a2017139949c7fcf4d89f3c74230e7917ee3a9edb14
-  - role: ASSISTANT
-    sha256: 53622712c00d75c41a126c66b521bd7218d8929c1dee0d388b0469223b5e7c13
-  - role: USER
-    sha256: b9b2bb76c259caf22a0b73bbc57db4092fbfabffc59c1b18b691d970cc6a5e3f
-  - role: ASSISTANT
-    sha256: f8fd01d40319b441db82b5546830fcc6d9c1f50f5e6e82ddc5c3ce97f8b2a14d
-  - role: USER
-    sha256: 193d41768fa19cd06f3bb2b0ef8b4aaf94766e9ab631ef3f8d88fae0a1ba4d14
-  - role: ASSISTANT
-    sha256: a708f14bbc7b259c44bfc4e16245a2e31b237ff5e74bd10e4aeb1bb0121ae557
-  - role: USER
-    sha256: bfe650b5cf57883d02e766e6480c8e84d5ea0481ff3e51068a0427e3fd00195f
-  - role: ASSISTANT
-    sha256: 9e695999b81194a14e4f794c7bd930e83ea60382b63aa8d5d3f644a306ac246e
-  - role: USER
-    sha256: 3ad85fbf7eaf76d2db1c6b2919077bf8b536a61dae559529aa7750b8bc4f2a56
-  - role: ASSISTANT
-    sha256: 562c1ad865775963a66b2f4bf3e2efa6e7e254c2b9447ba45ba848ab56cee9da
-  - role: USER
-    sha256: 10a0cbed7ab439ebda689a702b9ed9a82ba62d5428ce106457bb902e7e8708f6
-  - role: ASSISTANT
-    sha256: 5845bd065d6ffd9504e22ccfbeae9f82dbb70ce638a42ac0beb45d3669bdfc75
   - role: USER
     sha256: a0c64d2d80b8f46236fa510551bb826146bd1e599c1e107b0b600ca3dab6825b
   - role: ASSISTANT
@@ -139,3 +71,71 @@ recent_message_hashes:
     sha256: b3c3cbbecc9ae0d293def531b0749f417666d37741bb65e09ed82161a8fd7fbc
   - role: ASSISTANT
     sha256: 54aa0d59f197c0fa40831071ae5cda0089fa263e4fdb00f332a3dab0c6b2a333
+  - role: USER
+    sha256: 8463bd2129c0c9f29d81e07f7a048560f4b0fcc1bfabd185f3d7ee48b2351f9e
+  - role: ASSISTANT
+    sha256: a99a2a6d8a13a1d91f0bc75adf1637adc816f6f33a11c38b3d3d190c477904c1
+  - role: USER
+    sha256: bd1a63b3ff9f3b1f29cf659aa286b82d2f54a17ca21537adf1ae7898514cbec9
+  - role: ASSISTANT
+    sha256: b4e8dc217aec02bfb57164ae1f12a4e447c8804f825548c97b66eee3f9bcb6a5
+  - role: USER
+    sha256: 502f3314a4f8d61d6fc2aabeeba3124eeb4cb5e559b299d52d6056a108dcdd55
+  - role: ASSISTANT
+    sha256: b33542e3481298114e3c43998c6a0b7726d354ba215846fe528d71c64a58464c
+  - role: USER
+    sha256: 4a73335c193e7c4f66fa3c79465e1919b87ccb1fbc74fcf789784b4fb6ae6168
+  - role: ASSISTANT
+    sha256: f599971ca32be8b5889ec2b20f70bbbf3c774b87385026b30f5a8c0ad8eb7989
+  - role: USER
+    sha256: d64437684368ce1c495d0e531dfe4536233794ea3095efd026dd9581bc306929
+  - role: ASSISTANT
+    sha256: 0d5eee60671b50c24847403aedef8b1d26d149187eb73097a651a6f34579b030
+  - role: USER
+    sha256: de33150cf2005d3a7618d596fcbe0ad28c62b8c2d5bf099e9d2f16719865f9c2
+  - role: ASSISTANT
+    sha256: 59fb12e2db00f7d42b1cb67bb4e3cc58afecb7944016f2e795c369a7c0033c3e
+  - role: USER
+    sha256: 9b07364f8173056bc5e810b3fc5341f609e1220441cc21156bc41313ac77a21a
+  - role: ASSISTANT
+    sha256: 300de2033ef705e4d2e438e46133c1a17c87f1a1f40f0f6a657ba0160dabe5dd
+  - role: USER
+    sha256: 25dfe9815076db73ffca1a049da3494d069c6d936c348ce5a35dc2ec9a33d166
+  - role: ASSISTANT
+    sha256: 5fcbc7a6d7a510e29f8bca29520d32dbbb285807c5d931fd677c91f822cb5d58
+  - role: USER
+    sha256: ca42f69edb8ee54cee21e35fa17c4675bd2b40dddfa710ceb8bb0e572d3f62db
+  - role: ASSISTANT
+    sha256: f378edb374e73f913b376b4a3fac997584bdbb65dc711147df197d0137011ecc
+  - role: USER
+    sha256: 0a2b6211253cae2de2dabbde6a4a782b0fb4472ea0c1b1287b6e3cdd1bf99128
+  - role: ASSISTANT
+    sha256: e5dcf281ab12f83bf77b3d2c36927d14ae4acad9339ba562d6449d1aa139dfbb
+  - role: USER
+    sha256: a5ce3a4d3df1102666c577b9b7cd5027658befd54e49665e62ef387bcac94fc5
+  - role: ASSISTANT
+    sha256: fa5b2d10dc8b549cc4d0185e8a8ed5c7645c371716a8ddbbc2c3f3c3fccd3d85
+  - role: USER
+    sha256: 5a4c4d9613ce4424e991b9dd285a06a1157823e61f086daf5775d06d6feeb265
+  - role: ASSISTANT
+    sha256: 7311a518748ad5d66f6774744c276c93c6d0a74dc92f51f97f704865080e2727
+  - role: USER
+    sha256: 0b718f7e7377a563e3c00c732ed1034daae62744b80296b36776adeadb2f20cf
+  - role: ASSISTANT
+    sha256: 8ea1eb54bb5e97f88dd8456b3214c6b2af82c21d5de56d091ee134a087a7f3b1
+  - role: USER
+    sha256: c62c8ec559d9a57403f94b3391af71de481dde1117a70442e473051f96cd1147
+  - role: ASSISTANT
+    sha256: 56b75507781385162e47764c02be33c35d63c4d3646b59bac048f9c2892e04ff
+  - role: USER
+    sha256: 0714d74bb5abe80addb1c44509ea3f8d0e8d465f72c4647b7efb0f521aa806d3
+  - role: ASSISTANT
+    sha256: 823d4ee0be2fd22ee59c5bec14ad3159dbc7c4f1363d90085dba53941ff62f38
+  - role: USER
+    sha256: 9cf94ef3804dbc46c15c23dfc3f1bc8c55f977b6c3c3ec692c80e5789961b411
+  - role: ASSISTANT
+    sha256: e9e4d4d90e862cba432ceda70267b430c51f1938240306fd7a859a6d9849f726
+  - role: ASSISTANT
+    sha256: 53338c9ca31d2d7ce2f25a24e7df4c1cd7516d62c86f8fc47ab8cefc13c18c27
+  - role: ASSISTANT
+    sha256: b474f1b84b734375159eae29352dda5334f42221f203f0ae277f9c977a5bb37b
