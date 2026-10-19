@@ -53,9 +53,10 @@ The immutable package layer does not replace the append-only live spool chain. R
 12. `12_LIVE_RAW_TRANSCRIPT_PART11.md` — preserved prior active spool.
 13. `12_LIVE_RAW_TRANSCRIPT_PART12.md` — preserved prior active spool.
 14. `12_LIVE_RAW_TRANSCRIPT_PART13.md` — preserved prior active spool. It begins after `GAP-ASC-20261019-001`, resumes exact text at `I think that was the skill catching up...`, preserves the exact final-C skill-selection sequence including `[The Hunt Proves Its Own Reach] (DIVINE)`, and ends with the visible `/transcript` capture-progress message. The unavailable completion message is not reconstructed.
-15. `12_LIVE_RAW_TRANSCRIPT_PART14.md` — **current active spool**, routed as `TX-ASC-LIVE-001` by `control/branch_registry.yaml`. It begins with `GAP-ASC-20261019-002` provenance and resumes exact text at `*i walk through the door, holding Artemis' hand*`; it preserves the recoverable sushi-restaurant tail through the current `[[sync]]` maintenance exchange. The missing B-grade/flight/proxy/race literal span before that first message is not reconstructed.
+15. `12_LIVE_RAW_TRANSCRIPT_PART14.md` — preserved prior active spool. It begins with `GAP-ASC-20261019-002` provenance, resumes exact text at `*i walk through the door, holding Artemis' hand*`, and preserves the recoverable sushi-restaurant, Sylphie-race and mobile-spectator tail through the second visible `/transcript` capture-progress boundary.
+16. `12_LIVE_RAW_TRANSCRIPT_PART15.md` — **current active spool**, routed as `TX-ASC-LIVE-001` by `control/branch_registry.yaml`. It begins after `GAP-ASC-20261019-003`, resumes exact text at `*i active my boosting skill to full*`, and preserves the recoverable Jake mountain-impact / causal-perception-sharing scene through the current `/transcript` maintenance progress messages.
 
-For semantic retrieval, use callback chunks `029_ASCENDANT_Live_Spool_Part5_Trauma_and_Umbra.md`, `030_ASCENDANT_Live_Spool_Part6_Current_Tail.md`, `031_ASCENDANT_20261018_Umbra_Overnight_Cognition_Facility.md`, `032_ASCENDANT_Sealed_Live_Spools_Parts4_to6.md`, and `033_ASCENDANT_Sealed_Live_Spools_Parts7_to8.md`. Packages 010–014 are semantically indexed. Parts 9–14 remain live-spool evidence pending any later sealed-package registration/indexing. Reopen the cited raw passage/package shard before relying on a callback.
+For semantic retrieval, use callback chunks `029_ASCENDANT_Live_Spool_Part5_Trauma_and_Umbra.md`, `030_ASCENDANT_Live_Spool_Part6_Current_Tail.md`, `031_ASCENDANT_20261018_Umbra_Overnight_Cognition_Facility.md`, `032_ASCENDANT_Sealed_Live_Spools_Parts4_to6.md`, and `033_ASCENDANT_Sealed_Live_Spools_Parts7_to8.md`. Packages 010–014 are semantically indexed. Parts 9–15 remain live-spool evidence pending any later sealed-package registration/indexing. Reopen the cited raw passage/package shard before relying on a callback.
 
 Append only to the registry-designated active spool. Imported `TX-*` packages are immutable evidence.
 
@@ -72,13 +73,14 @@ Append only to the registry-designated active spool. Imported `TX-*` packages ar
 | `GAP-ASC-20261018-002` | unresolved | `ALT-COVERAGE-REPAIR-20261018-012`: compacted continuation between Part-6 `/transcript` boundary and first exact Part-7 message |
 | `GAP-ASC-20261019-001` | unresolved | `ALT-COVERAGE-REPAIR-20261019-013`: exact visible final completion message from the prior `/transcript` operation is unavailable; Part 13 resumes at the next exact user message |
 | `GAP-ASC-20261019-002` | unresolved | `ALT-COVERAGE-REPAIR-20261019-014`: exact visible span after Part 13 and before the first exact Part-14 restaurant message is unavailable; semantic checkpoint facts may be used as canon, but literal dialogue/narration may not be reconstructed |
+| `GAP-ASC-20261019-003` | unresolved | `ALT-COVERAGE-REPAIR-20261019-015`: exact visible span after Part 14's final recoverable `/transcript` progress message and before the first exact Part-15 message is unavailable; it includes the prior completion confirmation plus two subsequent RP exchanges and must not be reconstructed |
 | `ALT-COVERAGE-REPAIR-20261017-009` | **source-resolved by `TX-ASC-20261018-002`** | formerly unavailable second-date/mindscape-training literal span; exact-normalized source is now available; historical receipts remain audit provenance |
 
-Gap records live under `transcripts/gaps/`. A gap record is provenance only and never substitute story text. Resolved records remain in place as audit history.
+Gap records live under `transcripts/gaps/`. A gap record is provenance only and never substitute transcript text. Resolved records remain in place as audit history.
 
 Former CP009→CP010 and CP010→CP011 GAP markers are repaired by `TX-ASC-20261010-001`; the former CP015→CP016 / Floor 27–31 gap is repaired by `TX-ASC-20261015-001`; the former CP016→CP017 intervals are repaired by `TX-ASC-20261016-001`; and the later `ALT-COVERAGE-REPAIR-20261017-009` source-availability gap is repaired by `TX-ASC-20261018-002`.
 
-`GAP-ASC-20261018-001`, `GAP-ASC-20261018-002`, `GAP-ASC-20261019-001`, and `GAP-ASC-20261019-002` remain unresolved. They may be repaired only by exact sources/exports covering their respective missing spans; checkpoint summaries, canon prose and generated memory must never be used to reconstruct literal dialogue.
+`GAP-ASC-20261018-001`, `GAP-ASC-20261018-002`, `GAP-ASC-20261019-001`, `GAP-ASC-20261019-002`, and `GAP-ASC-20261019-003` remain unresolved. They may be repaired only by exact sources/exports covering their respective missing spans; checkpoint summaries, canon prose and generated memory must never be used to reconstruct literal dialogue.
 
 ## Compatibility layer
 
