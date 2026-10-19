@@ -7,7 +7,7 @@ This directory is the canonical machine-readable organization layer for ASCENDAN
 - Package payloads are immutable retrieval shards, normally targeting about **100 retained visible messages** each. Shards never split a user/assistant exchange and may drift from the target to preserve a durable control boundary or source/context boundary.
 - Each shard is an exact byte slice of the source recorded by `legacy_path`, `legacy_byte_start`, and `legacy_byte_end`. Concatenating all shards for one source reproduces that source byte-for-byte.
 - `gaps/` contains explicit unresolved source-gap records. A gap record is provenance only and is never substitute transcript text.
-- `live/manifest.yaml` is the small mutable boundary/fingerprint manifest for new live capture.
+- `live/manifest.yaml` is the small boundary manifest derived from the captures by CI; `/transcript` only reads it.
 - `live/captures/CAP-*.md` contains immutable exact `/transcript` capture chunks. New capture writes go here under `control/00g_Transcript_Capture_Architecture.md`.
 - The registry's older `active` spool is retained as **legacy frozen** evidence after cutover. It is not a writable live-capture destination. Once frozen/archived, `.github/workflows/import_transcripts.yml` may seal it into a normal `TX-*` package.
 - `inbox/` receives complete chat exports; the same workflow packages them (see `inbox/README.md`). New packages carry `semantic_index: pending` until `[[sync]]` indexes them.
@@ -24,12 +24,10 @@ Package IDs do not change when a source is repartitioned. Resolve a package ID t
 
 `/transcript` cost should scale with the newly visible tail, not the historical transcript size. A capture transaction therefore:
 
-- reads only the small live manifest plus current exact visible tail;
-- drops only provable contiguous role+SHA overlap;
-- creates one new immutable `CAP-*` source file;
-- advances the small manifest in the same atomic commit;
-- verifies both committed files before success;
-- allows independent reads/hashing/blob creation/verification in parallel while keeping the commit/ref transition serial.
+- reads at most the small live manifest plus the current exact visible tail;
+- creates one new immutable `CAP-*` source file with a single create-file call, typing the text once;
+- rereads that file before success;
+- leaves hashing, proven contiguous role+SHA overlap removal, the manifest and packaging to `.github/workflows/import_transcripts.yml`.
 
 See `control/00g_Transcript_Capture_Architecture.md` for exact transaction semantics.
 

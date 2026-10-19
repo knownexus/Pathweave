@@ -74,14 +74,14 @@ Dedicated `character_sheets/`, `skill_sheets/`, Vex Inc/reference dossiers and s
 
 Resolve transcript routing from `control/branch_registry.yaml` plus the selected canon's `12_TRANSCRIPT_INDEX.md`.
 
-**Current live-capture architecture:** new transcript capture uses the selected canon's registered `transcript.capture_manifest` plus immutable files under `transcript.capture_root`. The older registry `active` live-spool path remains only as **legacy frozen compatibility/source evidence** after cutover and must not receive new `/transcript`, checkpoint, sync or handoff appends. `control/00g_Transcript_Capture_Architecture.md` is the mandatory specialized operating companion for capture transactions, concurrency and verification.
+**Current live-capture architecture:** new transcript capture writes immutable files under the selected canon's registered `transcript.capture_root`; the registered `transcript.capture_manifest` is derived from them by CI and only read in chat. The older registry `active` live-spool path remains only as **legacy frozen compatibility/source evidence** after cutover and must not receive new `/transcript`, checkpoint, sync or handoff appends. `control/00g_Transcript_Capture_Architecture.md` is the mandatory specialized operating companion for capture transactions, concurrency and verification.
 
 Literal transcript requirements:
 
 - preserve exact visible user and assistant message bodies and order when available;
 - include visible OOC/maintenance/progress messages that were shown in chat;
 - exclude hidden instructions, private reasoning and tool internals;
-- deduplicate only source-proven duplicate capture rows or **proven contiguous role+SHA overlap** under `00g`;
+- deduplicate only source-proven duplicate capture rows or **proven contiguous role+SHA overlap**, which CI computes from committed captures under `00g` (never in chat);
 - when exact text is unavailable, record an explicit GAP/receipt instead of reconstructing dialogue or narration from memory, summaries or canon prose.
 
 A verified `CAP-*` file is immediate exact transcript evidence. The asynchronous importer may later register that capture as a stable `TX-*` package for retrieval/callback indexing; packaging never rewrites the source capture and is not required before the original capture counts as durable.
@@ -204,7 +204,7 @@ Before any persistent write:
 6. Story-canon selection remains directory-based regardless of which temporary Git branch carries the transaction.
 7. After the write/merge, re-read the resulting commit/tree and every changed target before claiming success.
 
-For ordinary `/transcript` capture, `00g` defines the optimized two-file exception: immutable capture blob and rolling manifest blob may be prepared in parallel, but they land in one atomic commit and `main` moves through one expected-head lease. A lease failure requires recomputing from the new manifest, not blind retry.
+For ordinary `/transcript` capture, `00g` defines the one-file exception: a single create-file call adds a new immutable `CAP-*` path to `main`. A create that fails because the path exists means another writer took that sequence number; take the next one. No lease, manifest write or temporary branch is involved.
 
 If any target is uncertain or verification fails, do not mark the corresponding ledger item MERGED.
 
@@ -219,7 +219,7 @@ Procedure:
 1. Re-ground affected live files against current `main` as described above.
 2. Capture the exact current scene endpoint in the selected canon's `00_CURRENT_STATE.md`. Rewrite it as the current snapshot; do not append dated currentization sections below the existing state.
 3. Append a new PENDING checkpoint entry to that canon's `11_LIVE_SESSION_LEDGER.md` containing only supported canon-significant changes, mechanics, relationship/knowledge changes, thread movements, corrections, uncertainties and affected targets.
-4. Capture/verify literal transcript coverage through the immutable `CAP-*` + rolling-manifest procedure in `00g` where exact visible text is available; otherwise record a precise GAP/provenance limitation rather than reconstructed prose.
+4. Capture/verify literal transcript coverage through the one-file immutable `CAP-*` procedure in `00g` where exact visible text is available; otherwise record a precise GAP/provenance limitation rather than reconstructed prose.
 5. Preserve unrelated content and branch isolation.
 6. Commit the logical save coherently where practical. The transcript capture may be part of the same coherent transaction when tooling permits, or a separately verified atomic capture transaction immediately adjacent to the checkpoint.
 7. Re-read current state, ledger, transcript capture/receipt and resulting commit/tree. Only then report checkpoint success.
