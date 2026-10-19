@@ -1,6 +1,6 @@
 # Proposed squashed history
 
-`origin/main` at `a1139f9ee0ed`: **548 commits → 109 operations** (plus one final commit recording the map).
+`origin/main` at `e070f82b5f77`: **552 commits → 113 operations** (plus one final commit recording the map).
 
 | # | Date | Title | Was |
 |---:|---|---|---|
@@ -113,3 +113,7 @@
 | 107 | 2026-10-19 16:27 | **repo tooling: immutable live transcript capture chunks** | 2: Redesign live transcript capture as immutable chunks<br>Document immutable live capture cutover at Part 17 |
 | 108 | 2026-10-19 17:02 | **ASCENDANT transcript: first immutable captures CAP 000001-000009** | 1: ASCENDANT transcript: immutable capture of live tail |
 | 109 | 2026-10-19 19:25 | **ASCENDANT transcript: capture CAP 000010 (domain at 85%)** | 1: ASCENDANT transcript: immutable capture of live tail |
+| 110 | 2026-10-19 19:55 | **repo tooling: make /transcript one create-file write, hash in CI** | 1: repo tooling: make /transcript one create-file write, hash in CI |
+| 111 | 2026-10-19 19:55 | **repo rules: one commit per operation, commit message convention** | 1: repo rules: one commit per operation, commit message convention |
+| 112 | 2026-10-19 19:55 | **repo migration: add history squash tool and reviewed operation map** | 1: repo migration: add history squash tool and reviewed operation map |
+| 113 | 2026-10-19 18:55 | **ASCENDANT transcript: package backlog, Parts 9-16 and CAP 000001-000010** | 1: repo transcript: package new transcript sources |

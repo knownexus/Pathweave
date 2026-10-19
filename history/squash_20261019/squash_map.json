@@ -1,7 +1,7 @@
 {
  "ref": "origin/main",
- "head": "a1139f9ee0ed4a7e8fcb16ee8499184c6ca99b35",
- "commit_count": 548,
+ "head": "e070f82b5f77763d03c74513184276cb0cab9b5b",
+ "commit_count": 552,
  "groups": [
   {
    "group": 1,
@@ -2730,6 +2730,90 @@
     "a1139f9ee0ed4a7e8fcb16ee8499184c6ca99b35"
    ],
    "message": "ASCENDANT transcript: capture CAP 000010 (domain at 85%)\n\nIDs: CAP-ASC-20261019-000010, GAP-ASC-20261019-006\n\nChanges:\n  A canons/ASCENDANT/transcripts/gaps/GAP-ASC-20261019-006.yaml\n  A canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261019-000010.md\n  M canons/ASCENDANT/transcripts/live/manifest.yaml\n\nSquashed-From: a1139f9ee0ed4a7e8fcb16ee8499184c6ca99b35 ASCENDANT transcript: immutable capture of live tail\n"
+  },
+  {
+   "group": 110,
+   "first": "eea544525a23",
+   "reviewed": true,
+   "title": "repo tooling: make /transcript one create-file write, hash in CI",
+   "author": [
+    "Claude",
+    "noreply@anthropic.com"
+   ],
+   "author_date": "2026-10-19T18:27:39+00:00",
+   "committer": [
+    "knownexus",
+    "knownexus@gmail.com"
+   ],
+   "committer_date": "2026-10-19T19:55:08+01:00",
+   "tree": "2a967514bf99e9ab8541262ce67d58fa9292ad6b",
+   "commits": [
+    "eea544525a231c0c71590525e662b532bdf15dbb"
+   ],
+   "message": "repo tooling: make /transcript one create-file write, hash in CI\n\nChanges:\n  M .github/workflows/import_transcripts.yml\n  M .github/workflows/validate_pathweave.yml\n  M canons/ASCENDANT/transcripts/README.md\n  M canons/ASCENDANT/transcripts/live/captures/README.md\n  A canons/ASCENDANT/transcripts/live/errata.yaml\n  M canons/ASCENDANT/transcripts/live/manifest.yaml\n  M canons/ASCENDANT/transcripts/packages.yaml\n  M canons/ROOT/transcripts/README.md\n  M canons/ROOT/transcripts/live/captures/README.md\n  M canons/ROOT/transcripts/live/manifest.yaml\n  M control/00_README_INDEX.md\n  M control/00b_Project_Instructions_and_Session_Rules.md\n  M control/00c_Command_Reference.md\n  M control/00f_Transcript_Tail_Monitor.md\n  M control/00g_Transcript_Capture_Architecture.md\n  M control/tools/check_live_transcript_captures.py\n  M control/tools/import_live_transcript_captures.py\n  M control/tools/live_transcript_capture.py\n  M control/tools/test_import_live_transcript_captures.py\n  M control/tools/test_live_transcript_capture.py\n\nSquashed-From: eea544525a231c0c71590525e662b532bdf15dbb repo tooling: make /transcript one create-file write, hash in CI\n"
+  },
+  {
+   "group": 111,
+   "first": "965afef2a6a2",
+   "reviewed": true,
+   "title": "repo rules: one commit per operation, commit message convention",
+   "author": [
+    "Claude",
+    "noreply@anthropic.com"
+   ],
+   "author_date": "2026-10-19T18:43:26+00:00",
+   "committer": [
+    "knownexus",
+    "knownexus@gmail.com"
+   ],
+   "committer_date": "2026-10-19T19:55:08+01:00",
+   "tree": "860e3ed514309f1674518b41e0511b80466f0f40",
+   "commits": [
+    "965afef2a6a2bb786f8eff0e346fd6815ad44c9b"
+   ],
+   "message": "repo rules: one commit per operation, commit message convention\n\nChanges:\n  M .github/scripts/validate_pathweave.py\n  M .github/workflows/import_transcripts.yml\n  M control/00b_Project_Instructions_and_Session_Rules.md\n  M control/00c_Command_Reference.md\n  M control/00d_Runtime_Fast_Path.md\n\nSquashed-From: 965afef2a6a2bb786f8eff0e346fd6815ad44c9b repo rules: one commit per operation, commit message convention\n"
+  },
+  {
+   "group": 112,
+   "first": "b2f38cfcc05e",
+   "reviewed": true,
+   "title": "repo migration: add history squash tool and reviewed operation map",
+   "author": [
+    "Claude",
+    "noreply@anthropic.com"
+   ],
+   "author_date": "2026-10-19T18:51:30+00:00",
+   "committer": [
+    "knownexus",
+    "knownexus@gmail.com"
+   ],
+   "committer_date": "2026-10-19T19:55:08+01:00",
+   "tree": "55dfc830429834d609dc5f0d93437ad2209a6acb",
+   "commits": [
+    "b2f38cfcc05e36161c603623f130b1d507e29276"
+   ],
+   "message": "repo migration: add history squash tool and reviewed operation map\n\nChanges:\n  A history/squash_20261019/REVIEW.md\n  A history/squash_20261019/overrides.txt\n  A history/squash_20261019/squash_history.py\n  A history/squash_20261019/squash_map.json\n\nSquashed-From: b2f38cfcc05e36161c603623f130b1d507e29276 repo migration: add history squash tool and reviewed operation map\n"
+  },
+  {
+   "group": 113,
+   "first": "e070f82b5f77",
+   "reviewed": true,
+   "title": "ASCENDANT transcript: package backlog, Parts 9-16 and CAP 000001-000010",
+   "author": [
+    "Pathweave transcript import",
+    "41898282+github-actions[bot]@users.noreply.github.com"
+   ],
+   "author_date": "2026-10-19T18:55:19+00:00",
+   "committer": [
+    "Pathweave transcript import",
+    "41898282+github-actions[bot]@users.noreply.github.com"
+   ],
+   "committer_date": "2026-10-19T18:55:19+00:00",
+   "tree": "cb7a5794a53d6fcd7bb14fcda597053c205d7cdf",
+   "commits": [
+    "e070f82b5f77763d03c74513184276cb0cab9b5b"
+   ],
+   "message": "ASCENDANT transcript: package backlog, Parts 9-16 and CAP 000001-000010\n\nIDs: TX-ASC-20261018-005, TX-ASC-20261018-006, TX-ASC-20261018-007, TX-ASC-20261018-008, TX-ASC-20261019-001, TX-ASC-20261019-002, TX-ASC-20261019-003, TX-ASC-20261019-004, TX-ASC-20261019-005, TX-ASC-20261019-006, TX-ASC-20261019-007, TX-ASC-20261019-008, TX-ASC-20261019-009, TX-ASC-20261019-010, TX-ASC-20261019-011, TX-ASC-20261019-012, TX-ASC-20261019-013, TX-ASC-20261019-014\n\nChanges:\n  M canons/ASCENDANT/12_TRANSCRIPT_INDEX.md (1 file)\n  M canons/ASCENDANT/transcripts/ (1 file)\n  A canons/ASCENDANT/transcripts/ (37 files)\n\nSquashed-From: e070f82b5f77763d03c74513184276cb0cab9b5b repo transcript: package new transcript sources\n"
   }
  ]
 }

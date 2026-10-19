@@ -2,6 +2,8 @@
 
 **Purpose:** entrypoint for any Pathweave session. This file tells a future session where live authority lives and what to read next. The older long-form archive guide is preserved verbatim at `control/archive/pre_phase0_2026-10-12/00_README_INDEX.md`.
 
+- Commit IDs from before the 2026-10-19 history squash resolve through tag `archive/pre-squash-20261019`; see `history/PRE_SQUASH_COMMIT_MAP.md`.
+
 ## 1. Live authority
 
 - Repository: `knownexus/Pathweave`

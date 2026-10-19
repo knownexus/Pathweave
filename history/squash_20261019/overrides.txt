@@ -167,3 +167,12 @@ title 72736e909b50 ASCENDANT transcript: start Part 17 with recoverable tail and
 title 7c1c0361018c repo tooling: immutable live transcript capture chunks
 title 7cdc06d5a750 ASCENDANT transcript: first immutable captures CAP 000001-000009
 title a1139f9ee0ed ASCENDANT transcript: capture CAP 000010 (domain at 85%)
+
+# --- 2026-10-19 evening: PR #29 (rebase-merged, shared timestamp) and first import run
+split 965afef2a6a2
+split b2f38cfcc05e
+split e070f82b5f77
+title eea544525a23 repo tooling: make /transcript one create-file write, hash in CI
+title 965afef2a6a2 repo rules: one commit per operation, commit message convention
+title b2f38cfcc05e repo migration: add history squash tool and reviewed operation map
+title e070f82b5f77 ASCENDANT transcript: package backlog, Parts 9-16 and CAP 000001-000010
