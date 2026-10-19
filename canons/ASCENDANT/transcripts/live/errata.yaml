@@ -1,0 +1,21 @@
+schema: pathweave-live-capture-errata/v1
+canon: ASCENDANT
+# Header errors in immutable v1 captures. The CAP files are never edited; each entry accepts
+# exactly one declared/actual payload SHA-256 pair. The committed bytes are the evidence: the
+# declared hash was computed in-model over a separately typed copy of the text before upload.
+entries:
+  - capture_id: CAP-ASC-20261019-000002
+    field: message_payload_sha256
+    declared: 7d6ea56247c476cbf3de00593260c304436b093f27959a1daebe9db290822724
+    actual: a3bb7eb86721bf6768fded18a8bac42a5bfe4989802f1e1422fe1d5e8fb8d0ed
+    recorded: 2026-10-19
+  - capture_id: CAP-ASC-20261019-000003
+    field: message_payload_sha256
+    declared: 15e6de5b242a07e212e7106d5e8c38a52aef35b78e964543f52b7ddc58240fea
+    actual: 517b520bcc27ad61058833124b4bf43d18fdda38f1dcf518679b05e5260e374e
+    recorded: 2026-10-19
+  - capture_id: CAP-ASC-20261019-000010
+    field: message_payload_sha256
+    declared: 98299398fbdce8ed580c53b08b3a5927a53c37fbd9ccdd10f48310715b0a6817
+    actual: cb6c8f0b02a33d11bf37fc67a62a7ba017468e8b2554df30a59949dbed185b6a
+    recorded: 2026-10-19

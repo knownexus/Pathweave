@@ -1,13 +1,10 @@
-schema: pathweave-live-capture-manifest/v1
+# Derived from the CAP-* files by control/tools/import_live_transcript_captures.py
+# (.github/workflows/import_transcripts.yml). Never edit by hand; /transcript only reads it.
+schema: pathweave-live-capture-manifest/v2
 canon: ROOT
 capture_root: canons/ROOT/transcripts/live/captures
 next_sequence: 1
 total_captures: 0
 total_messages: 0
-last_capture:
-  id: null
-  path: null
-  sha256: null
-  message_count: 0
-recent_message_limit: 64
-recent_message_hashes: []
+last_capture: null
+last_message: null

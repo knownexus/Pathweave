@@ -4,10 +4,14 @@ from pathlib import Path
 import tempfile
 import unittest
 
-MODULE = Path(__file__).with_name('import_live_transcript_captures.py')
-spec = importlib.util.spec_from_file_location('import_live_transcript_captures', MODULE)
-mod = importlib.util.module_from_spec(spec)
-spec.loader.exec_module(mod)
+HERE = Path(__file__).parent
+def load(name, file):
+    spec = importlib.util.spec_from_file_location(name, HERE / file)
+    module = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(module)
+    return module
+mod = load('import_live_transcript_captures', 'import_live_transcript_captures.py')
+check = load('check_live_transcript_captures', 'check_live_transcript_captures.py')
 
 REGISTRY = '''project: Pathweave
 primary: ASCENDANT
@@ -36,30 +40,24 @@ INDEX = '''# Index
 
 ## Legacy live spool chain
 '''
-MANIFEST = '''schema: pathweave-live-capture-manifest/v1
-canon: ASCENDANT
-capture_root: canons/ASCENDANT/transcripts/live/captures
-next_sequence: 2
-total_captures: 1
-total_messages: 2
-last_capture:
-  id: CAP-ASC-20261019-000001
-  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261019-000001.md
-  sha256: unused-by-import-test
-  message_count: 2
-recent_message_limit: 64
-recent_message_hashes: []
-'''
+CAPTURES = 'canons/ASCENDANT/transcripts/live/captures'
 
-def capture():
+def v1_capture(declared=None):
     payload = b'### USER\n\nhello\n\n### ASSISTANT\n\nworld\n'
+    declared = declared or hashlib.sha256(payload).hexdigest()
     return (b'# Pathweave Live Transcript Capture\n\n'
             b'schema: pathweave-live-capture/v1\ncanon: ASCENDANT\n'
             b'capture_id: CAP-ASC-20261019-000001\nsequence: 1\n'
             b'captured_at: 2026-10-19T12:00:00Z\nsource: exact-visible-chat-tail\n'
             b'previous_capture_id: none\noverlap_messages_dropped: 0\nmessage_count: 2\n'
-            + f'message_payload_sha256: {hashlib.sha256(payload).hexdigest()}\n\n'.encode()
+            + f'message_payload_sha256: {declared}\n\n'.encode()
             + b'## Exact visible messages\n\n' + payload)
+
+def v2_capture(seq, *messages):
+    body = '\n'.join(f'### {role}\n\n{text}\n' for role, text in messages)
+    return (f'# Pathweave Live Transcript Capture\n\nschema: pathweave-live-capture/v2\ncanon: ASCENDANT\n'
+            f'capture_id: CAP-ASC-20261019-{seq:06d}\ncaptured_at: 2026-10-19T13:00:00Z\n'
+            f'source: exact-visible-chat-tail\n\n## Exact visible messages\n\n{body}').encode()
 
 class ImportLiveCaptureTests(unittest.TestCase):
     def setUp(self):
@@ -68,26 +66,77 @@ class ImportLiveCaptureTests(unittest.TestCase):
         canon = self.root / 'canons/ASCENDANT'
         (self.root / 'control').mkdir(parents=True)
         (self.root / 'control/branch_registry.yaml').write_text(REGISTRY)
-        (canon / 'transcripts/live/captures').mkdir(parents=True)
-        (canon / 'transcripts/live/manifest.yaml').write_text(MANIFEST)
+        (self.root / CAPTURES).mkdir(parents=True)
         (canon / 'transcripts/sessions').mkdir(parents=True)
         (canon / 'transcripts/packages.yaml').write_text(PACKAGES)
         (canon / '12_TRANSCRIPT_INDEX.md').write_text(INDEX)
-        (canon / 'transcripts/live/captures/CAP-ASC-20261019-000001.md').write_bytes(capture())
+        self.add(1, v1_capture())
         self.canon = canon
+        check.ERRORS.clear()
     def tearDown(self): self.tmp.cleanup()
+    def add(self, seq, data):
+        (self.root / CAPTURES / f'CAP-ASC-20261019-{seq:06d}.md').write_bytes(data)
+    def manifest(self):
+        return (self.root / 'canons/ASCENDANT/transcripts/live/manifest.yaml').read_text()
+    def errors(self, strict):
+        check.ERRORS.clear()
+        check.validate(self.root, strict)
+        return list(check.ERRORS)
+
     def test_packages_capture_without_rewriting_it(self):
-        path = self.canon / 'transcripts/live/captures/CAP-ASC-20261019-000001.md'
+        path = self.root / CAPTURES / 'CAP-ASC-20261019-000001.md'
         before = path.read_bytes()
         report = mod.run(self.root, apply=True)
         self.assertEqual(path.read_bytes(), before)
-        self.assertEqual(len(report), 1)
+        self.assertEqual(len(report), 2)
         self.assertIn('semantic_index: pending', (self.canon / 'transcripts/packages.yaml').read_text())
         manifests = list((self.canon / 'transcripts/sessions').glob('*/*/manifest.yaml'))
         self.assertEqual(len(manifests), 1)
         self.assertIn('classification: live_capture_chunk', manifests[0].read_text())
+        self.assertIn('next_sequence: 2\n', self.manifest())
+
     def test_rerun_is_noop(self):
         mod.run(self.root, apply=True)
         self.assertEqual(mod.run(self.root, apply=True), [])
+
+    def test_v2_overlap_is_recorded_not_rewritten(self):
+        self.add(2, v2_capture(2, ('ASSISTANT', 'world'), ('USER', 'again'), ('ASSISTANT', 'reply')))
+        mod.run(self.root, apply=True)
+        notes = [m.read_text() for m in (self.canon / 'transcripts/sessions').glob('*/*/manifest.yaml')]
+        self.assertTrue(any('overlap_with_previous: 1 ' in n and '000002' in n for n in notes))
+        text = self.manifest()
+        self.assertIn('total_messages: 4\n', text)
+        self.assertIn('  overlap_with_previous: 1\n', text)
+        self.assertIn('  starts: "reply"\n', text)
+        self.assertEqual(self.errors(strict=True), [])
+
+    def test_lagging_manifest_passes_default_but_not_strict(self):
+        mod.run(self.root, apply=True)
+        self.add(2, v2_capture(2, ('USER', 'next'), ('ASSISTANT', 'turn')))
+        self.assertEqual(self.errors(strict=False), [])
+        self.assertEqual(len(self.errors(strict=True)), 1)
+        mod.run(self.root, apply=True)
+        self.assertEqual(self.errors(strict=True), [])
+
+    def test_duplicate_sequence_fails(self):
+        mod.run(self.root, apply=True)
+        (self.root / CAPTURES / 'CAP-ASC-20261020-000001.md').write_bytes(
+            v2_capture(1, ('USER', 'x')).replace(b'20261019', b'20261020'))
+        self.assertTrue(any('reuses sequence 1' in e for e in self.errors(strict=False)))
+
+    def test_v1_hash_mismatch_needs_exact_errata(self):
+        wrong = 'f' * 64
+        self.add(1, v1_capture(declared=wrong))
+        with self.assertRaises(mod.live.CaptureError):
+            mod.run(self.root, apply=True)
+        actual = hashlib.sha256(b'### USER\n\nhello\n\n### ASSISTANT\n\nworld\n').hexdigest()
+        errata = self.root / 'canons/ASCENDANT/transcripts/live/errata.yaml'
+        errata.write_text('entries:\n  - capture_id: CAP-ASC-20261019-000001\n    field: message_payload_sha256\n'
+                          f'    declared: {wrong}\n    actual: {"0" * 64}\n')
+        with self.assertRaises(mod.live.CaptureError):
+            mod.run(self.root, apply=True)
+        errata.write_text(errata.read_text().replace('0' * 64, actual))
+        self.assertEqual(len(mod.run(self.root, apply=True)), 2)
+        self.assertEqual(self.errors(strict=True), [])
 
 if __name__ == '__main__': unittest.main()

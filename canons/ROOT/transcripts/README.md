@@ -6,7 +6,7 @@ This directory is the canonical machine-readable organization layer for ROOT tra
 - `sessions/YYYY-MM-DD/TX-.../manifest.yaml` gives each imported transcript source a stable identity independent of its physical filenames.
 - Package payloads are immutable retrieval shards, normally targeting about **100 retained visible messages** each. Shards never split a user/assistant exchange and may drift from the target to preserve a durable control boundary or source/context boundary.
 - Each shard is an exact byte slice of the source recorded by `legacy_path`, `legacy_byte_start`, and `legacy_byte_end`. Concatenating all shards for one source reproduces that source byte-for-byte.
-- `live/manifest.yaml` is the small mutable boundary/fingerprint manifest for new live capture.
+- `live/manifest.yaml` is the small boundary manifest derived from the captures by CI; `/transcript` only reads it.
 - `live/captures/CAP-*.md` contains immutable exact `/transcript` capture chunks. New capture writes go here under `control/00g_Transcript_Capture_Architecture.md`.
 - The registry's older `active` spool is retained as **legacy frozen** evidence after cutover. It is not a writable live-capture destination and may be sealed into a normal `TX-*` package by the importer.
 - ASCENDANT may inherit applicable pre-fork ROOT transcript evidence, but the source remains physically owned by ROOT.
@@ -19,7 +19,7 @@ Package IDs do not change when a source is repartitioned. Resolve a package ID t
 
 ## Live capture policy
 
-`/transcript` creates one immutable `CAP-*` file plus one bounded-manifest update in a single verified atomic commit. Independent reads, hashing, Git-blob creation and post-commit verification may run in parallel; the repository ref transition remains serial and uses an expected-head lease. Deduplicate only proven contiguous role+SHA overlap. See `control/00g_Transcript_Capture_Architecture.md`.
+`/transcript` creates one immutable `CAP-*` file with a single create-file call and rereads it; it never writes the manifest or computes hashes. CI derives hashes, removes only proven contiguous role+SHA overlap, rebuilds the manifest and packages the capture. See `control/00g_Transcript_Capture_Architecture.md`.
 
 ## Shard policy
 
