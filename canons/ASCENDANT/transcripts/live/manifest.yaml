@@ -3,16 +3,16 @@
 schema: pathweave-live-capture-manifest/v2
 canon: ASCENDANT
 capture_root: canons/ASCENDANT/transcripts/live/captures
-next_sequence: 11
-total_captures: 10
-total_messages: 115
+next_sequence: 12
+total_captures: 11
+total_messages: 135
 last_capture:
-  id: CAP-ASC-20261019-000010
-  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261019-000010.md
-  sha256: 052caf81742a6d7ab0047c92968eb06f3889f95029058acccfcc45b06c7b8e99
-  message_count: 34
+  id: CAP-ASC-20261019-000011
+  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261019-000011.md
+  sha256: 118ffc03e3a693f26dbc7b301f74abab6b84264574308b6394385ec14463f474
+  message_count: 20
   overlap_with_previous: 0
 last_message:
   role: ASSISTANT
-  starts: "The literal tail itself is intact in the active runtime, and its hashes match the planned CAP10. I’m preparing the immutable Git objects now; the GAP is only fo"
-  ends: "anned CAP10. I’m preparing the immutable Git objects now; the GAP is only for the compacted maintenance messages between CAP9 and the first recoverable RP turn."
+  starts: "*Artemis’s smile turned viciously pleased.* Artemis: “Oh, that is much better.” *She remained trapped in Phill’s embrace, entirely incapable of participating ph"
+  ends: "nderstanding the insult.” *She sounded increasingly delighted by this.* Artemis: “My Beren, our defense is prepared.” Artemis: “Call me Lu wherever you please.”"
