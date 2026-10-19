@@ -52,11 +52,11 @@ Creation forks from a verified durable endpoint into an independent `canons/<ID>
 /transcript
 ```
 
-Lightweight archival command. Captures the currently available, not-yet-archived **exact visible user/assistant conversation tail** as a new immutable `CAP-*` file under the selected canon's registered `transcript.capture_root`, and advances only the small registered `transcript.capture_manifest` boundary. It preserves source order and the transcript rules in `00b`/`00g`; deduplication is limited to provable contiguous role+SHA overlap against the manifest's bounded recent-message suffix.
+Lightweight archival command. Writes the currently available, not-yet-archived **exact visible user/assistant conversation tail** as one new immutable `CAP-*` file under the selected canon's registered `transcript.capture_root`, with a single create-file call. It preserves source order and the transcript rules in `00b`/`00g`. The text is typed once: no hashing, counting, staging or manifest write happens in chat. CI derives hashes, removes only proven contiguous role+SHA overlap, rebuilds the small `transcript.capture_manifest`, and packages the capture.
 
 `/transcript` is deliberately **not** a checkpoint or sync: it does not update `00_CURRENT_STATE.md`, append or merge the live canon ledger, alter stats/relationships/timeline/glossary/character sheets, or advance the story. If exact visible text is unavailable, it records/retains a GAP/receipt rather than reconstructing it.
 
-For speed, independent routing reads, hashing, Git-blob creation and post-commit verification may run in parallel. The repository state transition remains one serial atomic commit/ref move using an expected-head lease. A moved `main` requires rereading the new manifest and recomputing overlap; never blind-retry an old manifest. The capture and manifest must be reread/verified before reporting success. See `control/00g_Transcript_Capture_Architecture.md`.
+Fast path: find the boundary (this chat's last capture, or the manifest's `last_message`), create the file, reread it, report in one line. Creating an existing path fails; that is the lock, so take the next sequence number. The new capture must be reread before reporting success. See `control/00g_Transcript_Capture_Architecture.md`.
 
 The legacy `transcript.active` spool remains a frozen compatibility source after the immutable-capture cutover and is never the destination for new `/transcript` writes.
 
@@ -330,7 +330,7 @@ handoff
 - Never route from `00_CANON_BRANCHES.md`; it is a deprecated compatibility note.
 - Never let Drive/Project snapshots override live GitHub.
 - Never mix ROOT and ASCENDANT mutable state.
-- `/transcript` writes only literal transcript evidence to a new immutable capture plus the small live manifest; it does not update story state or ledger.
+- `/transcript` writes only literal transcript evidence to one new immutable capture file; it does not update story state, ledger or the CI-owned live manifest.
 - Legacy `transcript.active` spool files are frozen compatibility evidence after cutover; never append new captures to them.
 - `[[checkpoint]]`, `[[sync]]`, and `[[refresh]]` operate only on the active persistent canon.
 - `/noncanon` never promotes sandbox events automatically.

@@ -2,176 +2,113 @@
 
 **Purpose:** authoritative operating companion for `/transcript` storage and transaction behavior. This file specializes the transcript rules in `00b_Project_Instructions_and_Session_Rules.md`; it does not change story canon or the canon authority hierarchy.
 
+## Fast path (the whole `/transcript` in four steps)
+
+1. **Boundary.** Start right after this chat's last verified capture. If this chat has none, read the selected canon's small `transcript.capture_manifest` and find its `last_message` in the visible chat. Unsure? Start a few messages earlier — CI drops proven overlap.
+2. **One write.** One create-file call (contents API, no `sha`) for a new `CAP-*` file in the §2 format under `transcript.capture_root`, on `main`. Nothing else is written: no manifest, no hashes, no tree/commit/ref steps, no temporary branch.
+3. **Verify.** Reread that file at the returned commit; confirm the capture ID and the first and last message bodies. Then reset the tail monitor.
+4. **Report.** One short completion line. No intermediate progress messages.
+
+The text is typed exactly once. Do not hash it, count it, stage it in Python, or retype it to verify — CI derives every integrity field from the committed bytes.
+
 ## 1. Design goal
 
-`/transcript` must be a fast safety-net capture of the exact visible user/assistant tail without repeatedly rewriting an ever-growing Markdown spool. New live capture is therefore **immutable-chunk based**.
+A fast safety-net capture of the exact visible tail whose cost scales only with the new tail; everything mechanical runs in `.github/workflows/import_transcripts.yml`.
 
 Each registered story canon has:
 
-- `transcript.capture_manifest` — a small mutable rolling boundary manifest;
-- `transcript.capture_root` — a directory of immutable `CAP-*` files;
-- the former `transcript.active` live spool — retained only as a **legacy frozen compatibility source** after cutover.
+- `transcript.capture_root` — a directory of immutable `CAP-*` files, the only thing `/transcript` writes;
+- `transcript.capture_manifest` — a small boundary manifest **derived by CI** from the captures; `/transcript` only reads it;
+- the former `transcript.active` live spool — retained only as a **legacy frozen compatibility source**.
 
-New `/transcript`, checkpoint transcript coverage, sync transcript coverage and handoff transcript coverage write capture chunks. They do **not** append to the frozen legacy spool.
+New `/transcript`, checkpoint transcript coverage, sync transcript coverage and handoff transcript coverage write capture files. They never append to the frozen legacy spool.
 
 ## 2. Capture files
 
-A successful capture creates exactly one new file under the registered capture root:
+Path: `<capture_root>/CAP-<P>-YYYYMMDD-NNNNNN.md`, where `<P>` is `ASC` for ASCENDANT and `ROOT` for ROOT, the date is the capture's UTC date, and `NNNNNN` is the sequence number (§3). Exact format:
 
-`CAP-<CANON>-YYYYMMDD-NNNNNN.md`
+```text
+# Pathweave Live Transcript Capture
 
-The capture contains:
+schema: pathweave-live-capture/v2
+canon: ASCENDANT
+capture_id: CAP-ASC-20261019-000010
+captured_at: 2026-10-19T18:00:00Z
+source: exact-visible-chat-tail
 
-- schema/version;
-- canon ID;
-- monotonically increasing sequence;
-- capture timestamp;
-- previous capture ID;
-- the count of proven overlap messages removed;
-- message count;
-- SHA-256 of the exact message payload;
-- exact visible `### USER` / `### ASSISTANT` message blocks in source order.
+## Exact visible messages
 
-Once committed, a capture file is immutable transcript evidence. Do not edit, merge, rewrite or delete an existing capture to tidy formatting or repair later knowledge. Missing literal text is represented by a GAP/receipt, never reconstruction.
+### USER
 
-## 3. Rolling boundary manifest
+<exact visible user message>
 
-`transcripts/live/manifest.yaml` is intentionally small. It stores:
+### ASSISTANT
 
-- next capture sequence;
-- total capture/message counts;
-- last capture ID/path/SHA-256/message count;
-- a bounded suffix of recent per-message fingerprints.
+<exact visible assistant message>
+```
 
-The fingerprint window exists only to prove contiguous overlap between the already-captured suffix and a newly supplied visible-tail prefix. Deduplication is allowed only for that proven contiguous overlap. Similar wording, semantic equivalence, or model memory is not proof.
+Message blocks are the exact visible `### USER` / `### ASSISTANT` turns in source order, including visible OOC/maintenance messages. Hidden instructions, reasoning and tool internals are excluded. Do not add hash, count, sequence or previous-capture fields.
 
-The manifest is mutable routing/boundary state, not story canon and not transcript text.
+Once committed, a capture is immutable transcript evidence. Never edit, merge, rewrite or delete one; CI rejects any change to an existing `CAP-*` file. Missing literal text is represented by a GAP/receipt, never reconstruction.
 
-## 4. `/transcript` transaction
+Older `pathweave-live-capture/v1` files (in-model hashes and counts) remain valid evidence. Recorded header errors in them live in `transcripts/live/errata.yaml`; the committed bytes win.
 
-### 4.1 Pin one write base
+## 3. Sequence numbers and concurrency
 
-Resolve live GitHub `main` and store the exact commit as `WRITE_BASE_SHA`. Read transcript routing and the capture manifest from that same revision. If the session's prior grounding/write base differs, reconcile before writing.
+`NNNNNN` = the larger of the manifest's `next_sequence` and (this chat's last verified capture number + 1).
 
-### 4.2 Parallel preparation
+A create-file call without `sha` fails when the path already exists. That failure is the lock: another writer took the number, so take the next number and create again. Because every capture is a new path, no lease, merge or reconciliation is needed and a capture can never overwrite anything. Never pass a `sha` to "update" an existing capture.
 
-After `WRITE_BASE_SHA` is pinned, independent work may run in parallel:
+A tail too large for one call may be written as consecutive captures, one create call each; each is independently valid.
 
-- read `control/branch_registry.yaml` / resolve the selected canon;
-- read the small registered capture manifest;
-- serialize the currently available exact visible user/assistant tail locally;
-- prepare hashes/fingerprints for the candidate tail.
+## 4. Boundary manifest (CI-owned)
 
-Do not read mutable routing from different revisions and combine it into one transaction.
+`transcripts/live/manifest.yaml` is rebuilt from the captures by `control/tools/import_live_transcript_captures.py`. It holds `next_sequence`, totals, the last capture's ID/path/SHA-256, and `last_message` — the last captured message's role plus its first and last 160 characters as plain text, for locating the boundary in the visible chat.
 
-### 4.3 Prove overlap
+It may lag a just-pushed capture until the workflow runs. A lag is harmless: the sequence rule in §3 and CI overlap removal cover it. Never edit the manifest from chat.
 
-Compare the candidate prefix against the manifest's recent captured suffix. Drop only the longest byte-stable contiguous sequence whose role and SHA-256 fingerprints match exactly.
+## 5. Overlap and deduplication
 
-If the entire candidate is proven already captured, `/transcript` is a verified no-op. Do not create an empty capture merely to advance a counter.
+CI compares each capture's leading messages with the end of the previously captured message stream and treats only the longest **byte-identical contiguous role+SHA-256 overlap** as duplicate. The capture file is untouched; its package records `overlap_with_previous`, and indexing starts after it. Similar wording, semantic equivalence or model memory is never proof, so starting a little early is always safe and starting late is a gap.
 
 If exact earlier visible turns have already been compacted and are unavailable, do not recreate them from summaries, checkpoint state, conversation memory or canon prose. Record/retain a GAP as required by `00b`.
 
-### 4.4 Prepare immutable objects in parallel
-
-For a non-empty capture, prepare:
-
-1. the new immutable capture blob; and
-2. the next small manifest blob.
-
-When the Git interface supports independent object creation, these two blobs may be created concurrently because neither mutates repository state.
-
-### 4.5 One serial critical section
-
-Create one tree/commit containing both the capture and manifest changes, then advance `main` with an expected-head lease against `WRITE_BASE_SHA`.
-
-The branch-ref move is the serial critical section. Never let two independent writers blindly update transcript state from the same old manifest. If the lease fails because `main` moved:
-
-1. fetch the new `main` HEAD;
-2. reread the new capture manifest/routing;
-3. recompute overlap and the proposed capture;
-4. retry from the new base.
-
-Never force-push `main` and never blindly replay the old proposed manifest.
-
-### 4.6 Parallel verification
-
-After the commit lands, the capture file and manifest may be reread/verified in parallel. Verify at minimum:
-
-- capture bytes exist at the expected path;
-- capture SHA-256 and message-payload SHA-256 match;
-- manifest last-capture fields point to that exact capture;
-- next sequence/counts advanced correctly;
-- recent fingerprints equal the retained suffix;
-- the committed revision descends from the intended write base.
-
-Only after verification may the visible-tail monitor reset.
-
-## 5. Connector-mode implementation
-
-When operating through GitHub object APIs rather than a local checkout, prefer:
-
-1. read live `main` HEAD;
-2. fetch routing + manifest at that SHA;
-3. build capture + manifest locally;
-4. create both Git blobs independently/parallel;
-5. create one tree using the base tree of `WRITE_BASE_SHA`;
-6. create one commit with `WRITE_BASE_SHA` as parent;
-7. move `main` with `expected_sha=WRITE_BASE_SHA` and `force=false`;
-8. reread and verify both files at the resulting `main` commit.
-
-This is the normal fast path for `/transcript`. A temporary PR is unnecessary for an ordinary two-file capture; broad transcript-architecture maintenance still follows the structural-maintenance PR rule in `00b`.
-
 ## 6. Local-tool mode
 
-`control/tools/live_transcript_capture.py` implements capture planning/working-tree writes for local authenticated Git workflows.
-
-Input format is exact visible chat as `### USER` / `### ASSISTANT` blocks. It is dry-run by default. `--apply` writes the new capture and manifest in the working tree; the caller must commit those two files atomically and verify the commit.
-
-The helper is not permission to reconstruct missing text and does not itself update story state or the live canon ledger.
+`control/tools/live_transcript_capture.py --canon <ID> --input tail.md` writes the same v2 file from a serialized tail in a local checkout, dropping proven overlap against the committed captures first. It is a dry run by default; `--apply` writes the file, which the caller commits and pushes. It never reconstructs missing text and never updates story state or the ledger.
 
 ## 7. Asynchronous package promotion
 
-Immutable live captures are immediate transcript evidence as soon as their Git commit is verified. They do not need to wait for semantic packaging to count as a successful `/transcript` capture.
+A capture is immediate transcript evidence as soon as its commit is verified; it does not wait for packaging.
 
-`.github/workflows/import_transcripts.yml` watches new live capture files and converts each unregistered capture into the existing immutable `TX-*` package format. This packaging is asynchronous and retrieval-oriented:
+`.github/workflows/import_transcripts.yml` runs on every new capture. It:
 
-- the original `CAP-*` file stays unchanged;
-- the generated package references the capture as its legacy/exact source;
-- `transcripts/packages.yaml` receives `semantic_index: pending`;
-- the selected canon's `12_TRANSCRIPT_INDEX.md` receives the package row;
-- the next `[[sync]]` performs callback indexing/GAP resolution/canon promotion as already defined in `00b`.
+- validates the captures and computes all hashes and overlap;
+- rebuilds the boundary manifest;
+- converts each unregistered capture into an immutable `TX-*` package that references the capture as its exact source, with `semantic_index: pending` in `transcripts/packages.yaml` and a row in `12_TRANSCRIPT_INDEX.md`.
 
-A delayed package workflow does not invalidate a successfully verified `CAP-*` capture. `[[sync]]` should index packages that actually exist; it must not invent package registration for a capture whose asynchronous importer has not run yet.
+The next `[[sync]]` performs callback indexing, GAP resolution and canon promotion as defined in `00b`. `[[sync]]` indexes packages that actually exist; it never invents a registration for a capture the workflow has not packaged yet.
 
 ## 8. Legacy spool cutover
 
-At the architecture cutover, the formerly active spool for each canon is frozen and added to that canon's archive list. It remains valid historical transcript evidence and may be sealed into a normal `TX-*` package by the importer.
-
-Compatibility fields `active_id` / `active` and `packages.yaml:active_spool` may remain temporarily so older receipts and validators can resolve the old chain, but their status is `legacy_frozen`. They are not writable routing.
-
-New live capture routing is exclusively `capture_manifest` + `capture_root`.
+At the architecture cutover, each canon's formerly active spool was frozen and added to that canon's archive list. It remains valid historical evidence and is sealed into a normal `TX-*` package by the importer. Compatibility fields `active_id` / `active` and `packages.yaml:active_spool` remain only so older receipts resolve; their status is `legacy_frozen`, and they are not writable routing.
 
 ## 9. Checkpoint, sync and handoff integration
 
-- `/transcript`: capture exact visible tail only; no story-state/ledger changes.
-- `[[checkpoint]]`: save current state + PENDING ledger delta **and** use this same capture transaction for available exact visible text.
-- `[[sync]]`: checkpoint first, therefore capture first; then merge safe PENDING canon and index any already-produced pending `TX-*` transcript packages.
-- `handoff`: same durable capture requirement before declaring the handoff complete.
+- `/transcript`: the fast path above; no story-state or ledger changes.
+- `[[checkpoint]]`: save current state + PENDING ledger delta **and** run the same capture write for the available exact visible text.
+- `[[sync]]`: checkpoint first, therefore capture first; then merge safe PENDING canon and index pending `TX-*` packages.
+- `handoff`: the same durable capture requirement before declaring the handoff complete.
 
-A failed/partial transcript capture does not become successful merely because the checkpoint's story-state files were written. Report the provenance limitation and keep the local tail monitor conservative.
+A failed or partial capture does not become successful because a checkpoint's story-state files were written. Report the provenance limitation and keep the tail monitor conservative.
 
-## 10. Concurrency invariants
-
-Parallelize **reads, hashing, blob creation and independent verification**. Serialize **the repository state transition**.
+## 10. Invariants
 
 Never:
 
-- write two manifests from the same old sequence and assume one will merge safely;
-- mutate an existing `CAP-*` file;
-- deduplicate semantic similarity;
-- combine reads from different moving `main` revisions;
-- claim capture success before rereading the committed result;
-- use the asynchronous package workflow as a substitute for the immediate capture verification.
-
-The performance objective is approximately constant-cost capture as chat history grows: work should scale with the newly visible tail and the bounded manifest, not with the entire historical transcript chain.
+- write the manifest, hashes or counts from chat;
+- mutate, delete or overwrite an existing `CAP-*` file;
+- deduplicate on semantic similarity;
+- reconstruct unavailable text;
+- claim capture success before rereading the committed file;
+- treat the asynchronous package workflow as a substitute for that reread.

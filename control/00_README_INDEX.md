@@ -75,7 +75,7 @@ The package ID is the stable identity for indexed imported evidence. Physical fi
 - Where exact source exists, it wins over provenance-only receipts for message wording.
 - Derived semantic/callback indexes are reference layers only; they should cite stable `TX-*` package IDs and source locators rather than becoming transcript authority themselves.
 - Immutable package manifests are the preferred shard-routing layer for older/indexed evidence; do not scan an entire large transcript when the manifest identifies the needed shard.
-- `/transcript` writes a new immutable `CAP-*` chunk plus the small boundary manifest; it never appends the frozen legacy spool.
+- `/transcript` writes one new immutable `CAP-*` file in a single create-file call; CI derives hashes, overlap and the boundary manifest. It never appends the frozen legacy spool.
 - `/noncanon` transcript storage is shared at `transcripts/12b_NONCANON_RAW_TRANSCRIPT.md` and never becomes persistent canon automatically.
 
 ## 6. Shared repository areas
