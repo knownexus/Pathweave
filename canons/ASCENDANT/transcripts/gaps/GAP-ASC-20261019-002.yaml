@@ -1,0 +1,11 @@
+schema: pathweave-transcript-gap/v1
+gap_id: GAP-ASC-20261019-002
+canon: ASCENDANT
+status: unresolved
+date_recorded: 2026-10-19
+coverage_repair: ALT-COVERAGE-REPAIR-20261019-014
+meaning: Exact visible text after Part 13's final recoverable /transcript progress message and before the first currently recoverable sushi-restaurant message is unavailable in the active chat runtime. The missing literal span includes the later B-grade class evolution, skill-medium experiments, flight/proxy experiments, 30-km flight race and arrival at the sushi restaurant. Those story/mechanical facts are checkpointed semantically from the active session, but literal wording is not reconstructed.
+source_receipt: canons/ASCENDANT/12_LIVE_RAW_TRANSCRIPT_PART14.md
+last_exact_before_gap: "The existing Part 12 boundary is clean up to the prior capture’s progress messages, but the prior capture’s final completion message itself is no longer available verbatim in this chat context. I’m preserving that as a narrow GAP instead of reconstructing it; everything from your ‘skill catching up’ message onward is still exact."
+first_exact_recoverable_text: "*i walk through the door, holding Artemis' hand*"
+repair_rule: Import only a later exact chat export/source that contains the missing span and surrounding order. Verify chronology and deduplicate proven overlap. Never reconstruct literal dialogue/narration from checkpoint summaries, semantic canon, generated memory or this gap description.
