@@ -53,6 +53,7 @@ High-value common-ancestry package:
 | 033 | `TX-ASC-20261019-015` | 2026-10-19 | Live capture CAP-ASC-20261019-000011 | 20 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
 | 034 | `TX-ASC-20261019-016` | 2026-10-19 | Live capture CAP-ASC-20261019-000012 | 6 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
 | 035 | `TX-ASC-20261019-017` | 2026-10-19 | Live capture CAP-ASC-20261019-000013 | 2 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
+| 036 | `TX-ASC-20261019-018` | 2026-10-19 | Live capture CAP-ASC-20261019-000014 | 10 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
 
 Resolve each package through `transcripts/packages.yaml`, then read that package's `manifest.yaml`. The package manifest is the source-of-truth for normalized payload filenames, original/source paths, ordering, byte sizes and integrity metadata.
 
