@@ -20,10 +20,14 @@ jobs:
         run: python .github/scripts/validate_pathweave.py
       - name: Validate transcript package manifests and shards
         run: python control/tools/check_transcript_packages.py
+      - name: Validate immutable live transcript captures
+        run: python control/tools/check_live_transcript_captures.py
       - name: Run tool tests
         run: |
           python control/tools/test_startup_check.py
           python control/tools/test_import_transcripts.py
+          python control/tools/test_import_live_transcript_captures.py
+          python control/tools/test_live_transcript_capture.py
       - name: Validate transcript source hygiene
         shell: bash
         run: |

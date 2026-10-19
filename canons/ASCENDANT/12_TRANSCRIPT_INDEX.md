@@ -35,9 +35,9 @@ High-value common-ancestry package:
 
 Resolve each package through `transcripts/packages.yaml`, then read that package's `manifest.yaml`. The package manifest is the source-of-truth for normalized payload filenames, original/source paths, ordering, byte sizes and integrity metadata.
 
-## Live spool chain
+## Legacy live spool chain — frozen at immutable-capture cutover
 
-The immutable package layer does not replace the append-only live spool chain. ROOT and ASCENDANT remain separate transcript/canon lineages; applicable pre-fork ROOT evidence stays routed to ROOT.
+The historical spool chain remains exact transcript evidence. At the immutable live-capture cutover, Part 16 is frozen and no spool in this chain is writable:
 
 1. `transcript_archive/12_LIVE_RAW_TRANSCRIPT_THROUGH_CP006.md` — historical legacy-ALT spool/receipts through CP006.
 2. `12_LIVE_RAW_TRANSCRIPT.md` — historical ASCENDANT live-chat segment plus receipts.
@@ -55,11 +55,21 @@ The immutable package layer does not replace the append-only live spool chain. R
 14. `12_LIVE_RAW_TRANSCRIPT_PART13.md` — preserved prior active spool. It begins after `GAP-ASC-20261019-001`, resumes exact text at `I think that was the skill catching up...`, preserves the exact final-C skill-selection sequence including `[The Hunt Proves Its Own Reach] (DIVINE)`, and ends with the visible `/transcript` capture-progress message. The unavailable completion message is not reconstructed.
 15. `12_LIVE_RAW_TRANSCRIPT_PART14.md` — preserved prior active spool. It begins with `GAP-ASC-20261019-002` provenance, resumes exact text at `*i walk through the door, holding Artemis' hand*`, and preserves the recoverable sushi-restaurant, Sylphie-race and mobile-spectator tail through the second visible `/transcript` capture-progress boundary.
 16. `12_LIVE_RAW_TRANSCRIPT_PART15.md` — preserved prior active spool. It begins after `GAP-ASC-20261019-003`, resumes exact text at `*i active my boosting skill to full*`, and preserves the recoverable Jake mountain-impact / causal-perception-sharing scene through the prior `/transcript` maintenance progress boundary.
-17. `12_LIVE_RAW_TRANSCRIPT_PART16.md` — **current active spool**, routed as `TX-ASC-LIVE-001` by `control/branch_registry.yaml`. It begins after `GAP-ASC-20261019-004`, resumes exact text at `*with everyone able to now see, I do a series of demonstrations...*`, and preserves the recoverable causal-perception demonstrations, anti-assassin discussion and live Court infiltration-training proposal through the current `/transcript` maintenance progress messages.
+17. `12_LIVE_RAW_TRANSCRIPT_PART16.md` — **legacy frozen cutover spool**, retained under compatibility ID `TX-ASC-LIVE-001`. It begins after `GAP-ASC-20261019-004`, resumes exact text at `*with everyone able to now see, I do a series of demonstrations...*`, and preserves the recoverable causal-perception demonstrations, anti-assassin discussion and Court infiltration-training proposal through the final pre-cutover `/transcript` maintenance tail.
 
-For semantic retrieval, use callback chunks `029_ASCENDANT_Live_Spool_Part5_Trauma_and_Umbra.md`, `030_ASCENDANT_Live_Spool_Part6_Current_Tail.md`, `031_ASCENDANT_20261018_Umbra_Overnight_Cognition_Facility.md`, `032_ASCENDANT_Sealed_Live_Spools_Parts4_to6.md`, and `033_ASCENDANT_Sealed_Live_Spools_Parts7_to8.md`. Packages 010–014 are semantically indexed. Parts 9–16 remain live-spool evidence pending any later sealed-package registration/indexing. Reopen the cited raw passage/package shard before relying on a callback.
+For semantic retrieval, use callback chunks `029_ASCENDANT_Live_Spool_Part5_Trauma_and_Umbra.md`, `030_ASCENDANT_Live_Spool_Part6_Current_Tail.md`, `031_ASCENDANT_20261018_Umbra_Overnight_Cognition_Facility.md`, `032_ASCENDANT_Sealed_Live_Spools_Parts4_to6.md`, and `033_ASCENDANT_Sealed_Live_Spools_Parts7_to8.md`. Packages 010–014 are semantically indexed. Parts 9–16 remain frozen spool evidence pending any later sealed-package registration/indexing. Reopen the cited raw passage/package shard before relying on a callback.
 
-Append only to the registry-designated active spool. Imported `TX-*` packages are immutable evidence.
+Do **not** append to the legacy spool chain after cutover.
+
+## Immutable live capture stream
+
+New exact live transcript evidence is routed by `control/branch_registry.yaml` through:
+
+- boundary manifest: `transcripts/live/manifest.yaml`;
+- capture root: `transcripts/live/captures/`;
+- capture IDs: `CAP-ASC-YYYYMMDD-NNNNNN`.
+
+Each verified `CAP-*` file is immediate immutable transcript evidence. `/transcript`, checkpoint transcript coverage, sync transcript coverage and handoff use this route under `control/00g_Transcript_Capture_Architecture.md`. `.github/workflows/import_transcripts.yml` asynchronously packages unregistered captures as stable `TX-*` retrieval packages with `semantic_index: pending` without rewriting the source capture.
 
 ## Structured gaps
 
@@ -86,7 +96,7 @@ Former CP009→CP010 and CP010→CP011 GAP markers are repaired by `TX-ASC-20261
 
 ## Compatibility layer
 
-Legacy archive paths remain in place so older receipts and derived callback-index chunks do not break while indexing is migrated to stable package IDs. New work should cite the package ID first and use the manifest for physical file paths.
+Legacy archive paths remain in place so older receipts and derived callback-index chunks do not break while indexing is migrated to stable package IDs. New work should cite the package ID first and use the manifest for physical file paths; immediate unprocessed live capture may cite its exact `CAP-*` source.
 
 Examples retained for compatibility:
 
@@ -98,6 +108,6 @@ The canonical package routes for those sources are `TX-ASC-20261012-001` and `TX
 
 ## Evidence invariant
 
-When exact source is available, retain exact visible user/assistant message bodies and source order. Deduplicate only source-proven duplicate capture rows or byte/message-ID-identical overlap. Never reconstruct missing literal text from checkpoint summaries, chapters, canon prose, generated memory or plausibility.
+When exact source is available, retain exact visible user/assistant message bodies and source order. Deduplicate only source-proven duplicate capture rows or proven contiguous role+SHA overlap. Never reconstruct missing literal text from checkpoint summaries, chapters, canon prose, generated memory or plausibility.
 
 Transcript/source evidence is archival evidence, not a new canon authority tier.

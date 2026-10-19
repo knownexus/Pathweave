@@ -65,8 +65,8 @@ packages:
     semantic_index: done
 active_spool:
   id: TX-ASC-LIVE-001
-  path: canons/ASCENDANT/12_LIVE_RAW_TRANSCRIPT_PART14.md
-  status: active
+  path: canons/ASCENDANT/12_LIVE_RAW_TRANSCRIPT_PART16.md
+  status: legacy_frozen
 gaps:
   - id: GAP-ASC-20261007-001
     path: transcripts/gaps/GAP-ASC-20261007-001.yaml
@@ -96,4 +96,10 @@ gaps:
     status: unresolved
   - id: GAP-ASC-20261019-002
     path: transcripts/gaps/GAP-ASC-20261019-002.yaml
+    status: unresolved
+  - id: GAP-ASC-20261019-003
+    path: transcripts/gaps/GAP-ASC-20261019-003.yaml
+    status: unresolved
+  - id: GAP-ASC-20261019-004
+    path: transcripts/gaps/GAP-ASC-20261019-004.yaml
     status: unresolved

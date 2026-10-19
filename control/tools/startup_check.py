@@ -18,7 +18,8 @@ import tempfile
 REMOTE = 'https://github.com/knownexus/Pathweave.git'
 CHECKER_PATH = 'control/tools/startup_check.py'
 CONTROL = ['control/00_README_INDEX.md', 'control/00b_Project_Instructions_and_Session_Rules.md',
-           'control/00f_Transcript_Tail_Monitor.md', 'control/branch_registry.yaml']
+           'control/00f_Transcript_Tail_Monitor.md', 'control/00g_Transcript_Capture_Architecture.md',
+           'control/branch_registry.yaml']
 CANON = ['00_CURRENT_STATE.md', '11_LIVE_SESSION_LEDGER.md', '07_Rules_and_System_Mechanics.md']
 # Verified present at the pinned SHA but loaded only when the scene needs them (00d fast path).
 ON_DEMAND = ['01_Character_Bible.md', '02_Phill_Stat_Sheet.md', '02b_Mira_Stat_Sheet.md',
@@ -45,7 +46,6 @@ def inspect_snapshot(read, requested):
     if len(primaries) != 1: raise StartupError('Invalid or ambiguous registry primary')
     block = re.search(r'^branches:\s*\n(.*?)(?=^\S|\Z)', registry, re.M | re.S)
     if not block: raise StartupError('Missing registry branches')
-    # Parse only the registry structure needed for routing; reject ambiguity.
     starts = list(re.finditer(r'^  ([A-Z0-9_-]+):\s*$', block.group(1), re.M))
     branches = {}
     for i, m in enumerate(starts):
@@ -104,7 +104,6 @@ def main():
                 except StartupError as exc: raise StartupError('Missing or unreadable required file: ' + path) from exc
                 try: return raw.decode('utf-8')
                 except UnicodeDecodeError as exc: raise StartupError('Invalid UTF-8 in ' + path) from exc
-            # The runtime index is the first project file read at the pinned SHA.
             read('control/00_README_INDEX.md')
             live_checker = read(CHECKER_PATH)
             if Path(__file__).read_text(encoding='utf-8') != live_checker.replace('\r\n', '\n'):
