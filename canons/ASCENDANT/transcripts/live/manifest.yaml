@@ -3,16 +3,16 @@
 schema: pathweave-live-capture-manifest/v2
 canon: ASCENDANT
 capture_root: canons/ASCENDANT/transcripts/live/captures
-next_sequence: 18
-total_captures: 17
-total_messages: 276
+next_sequence: 19
+total_captures: 18
+total_messages: 334
 last_capture:
-  id: CAP-ASC-20261019-000017
-  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261019-000017.md
-  sha256: d7f06213d3a3f0e65d0d83ea8f950a9c86c5439b4acca48caa8a13e87a379273
-  message_count: 72
+  id: CAP-ASC-20261019-000018
+  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261019-000018.md
+  sha256: a839d842eea4eb70bb34f57e74abb2227089aa6eb9c55e17f2ab07c59411461a
+  message_count: 58
   overlap_with_previous: 0
 last_message:
-  role: USER
-  starts: "/transcript"
-  ends: "/transcript"
+  role: ASSISTANT
+  starts: "The first write was blocked before reaching GitHub. I’m retrying the same transcript capture without changing story canon."
+  ends: "The first write was blocked before reaching GitHub. I’m retrying the same transcript capture without changing story canon."
