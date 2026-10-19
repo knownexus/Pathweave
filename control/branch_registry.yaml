@@ -12,12 +12,16 @@ branches:
       package_root: canons/ROOT/transcripts/sessions
       gaps: canons/ROOT/transcripts/gaps
       historical_source_index: canons/ROOT/transcript_archive/HISTORICAL_SOURCE_TRANSCRIPT_INDEX.md
+      capture_manifest: canons/ROOT/transcripts/live/manifest.yaml
+      capture_root: canons/ROOT/transcripts/live/captures
       active_id: TX-ROOT-LIVE-001
       active: canons/ROOT/12_LIVE_RAW_TRANSCRIPT.md
+      active_status: legacy_frozen
       archive:
         - canons/ROOT/transcript_archive/12_LIVE_RAW_TRANSCRIPT_PART1.md
         - canons/ROOT/transcript_archive/12_LIVE_RAW_TRANSCRIPT_PART2.md
         - canons/ROOT/transcript_archive/12_LIVE_RAW_TRANSCRIPT_PART3.md
+        - canons/ROOT/12_LIVE_RAW_TRANSCRIPT.md
       repairs:
         - canons/ROOT/transcript_archive/12_TRANSCRIPT_REPAIR_2026-10-07.md
       legacy_source_root: canons/ROOT/transcript_archive/source_exports
@@ -49,8 +53,11 @@ branches:
       packages: canons/ASCENDANT/transcripts/packages.yaml
       package_root: canons/ASCENDANT/transcripts/sessions
       gaps: canons/ASCENDANT/transcripts/gaps
+      capture_manifest: canons/ASCENDANT/transcripts/live/manifest.yaml
+      capture_root: canons/ASCENDANT/transcripts/live/captures
       active_id: TX-ASC-LIVE-001
       active: canons/ASCENDANT/12_LIVE_RAW_TRANSCRIPT_PART17.md
+      active_status: legacy_frozen
       archive:
         - canons/ASCENDANT/transcript_archive/12_LIVE_RAW_TRANSCRIPT_THROUGH_CP006.md
         - canons/ASCENDANT/12_LIVE_RAW_TRANSCRIPT.md
@@ -69,6 +76,7 @@ branches:
         - canons/ASCENDANT/12_LIVE_RAW_TRANSCRIPT_PART14.md
         - canons/ASCENDANT/12_LIVE_RAW_TRANSCRIPT_PART15.md
         - canons/ASCENDANT/12_LIVE_RAW_TRANSCRIPT_PART16.md
+        - canons/ASCENDANT/12_LIVE_RAW_TRANSCRIPT_PART17.md
       legacy_source_root: canons/ASCENDANT/transcript_archive/source_imports
 transcripts:
   noncanon: transcripts/12b_NONCANON_RAW_TRANSCRIPT.md

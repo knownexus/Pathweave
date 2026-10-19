@@ -1,6 +1,6 @@
 # Pathweave — Command Reference
 
-**Purpose:** copy/paste-ready controls for Pathweave sessions. Convenience reference only; `control/00b_Project_Instructions_and_Session_Rules.md`, `control/branch_registry.yaml`, the selected canon's `07_Rules_and_System_Mechanics.md`, and for ASCENDANT the mandatory companion `07a_Communication_and_Knowledge_Invariants.md` are authoritative.
+**Purpose:** copy/paste-ready controls for Pathweave sessions. Convenience reference only; `control/00b_Project_Instructions_and_Session_Rules.md`, `control/00g_Transcript_Capture_Architecture.md`, `control/branch_registry.yaml`, the selected canon's `07_Rules_and_System_Mechanics.md`, and for ASCENDANT the mandatory companion `07a_Communication_and_Knowledge_Invariants.md` are authoritative.
 
 **Backend:** live GitHub `knownexus/Pathweave` on `main`. Current story-canon IDs are `ROOT` (legacy `MAIN`) and `ASCENDANT` (legacy `ALT`). Resolve `primary` and paths from `control/branch_registry.yaml`.
 
@@ -52,15 +52,19 @@ Creation forks from a verified durable endpoint into an independent `canons/<ID>
 /transcript
 ```
 
-Lightweight archival command. Appends the currently available, not-yet-archived **exact visible user/assistant conversation tail** to the selected canon's registry-designated active transcript spool, preserving order and the transcript rules in `00b`. It checks the existing spool/source boundary and deduplicates only proven identical overlap.
+Lightweight archival command. Captures the currently available, not-yet-archived **exact visible user/assistant conversation tail** as a new immutable `CAP-*` file under the selected canon's registered `transcript.capture_root`, and advances only the small registered `transcript.capture_manifest` boundary. It preserves source order and the transcript rules in `00b`/`00g`; deduplication is limited to provable contiguous role+SHA overlap against the manifest's bounded recent-message suffix.
 
-`/transcript` is deliberately **not** a checkpoint or sync: it does not update `00_CURRENT_STATE.md`, append or merge the live canon ledger, alter stats/relationships/timeline/glossary/character sheets, or advance the story. If exact visible text is unavailable, it records a GAP/receipt rather than reconstructing it. It must verify the transcript write by rereading the resulting GitHub file before reporting success.
+`/transcript` is deliberately **not** a checkpoint or sync: it does not update `00_CURRENT_STATE.md`, append or merge the live canon ledger, alter stats/relationships/timeline/glossary/character sheets, or advance the story. If exact visible text is unavailable, it records/retains a GAP/receipt rather than reconstructing it.
+
+For speed, independent routing reads, hashing, Git-blob creation and post-commit verification may run in parallel. The repository state transition remains one serial atomic commit/ref move using an expected-head lease. A moved `main` requires rereading the new manifest and recomputing overlap; never blind-retry an old manifest. The capture and manifest must be reread/verified before reporting success. See `control/00g_Transcript_Capture_Architecture.md`.
+
+The legacy `transcript.active` spool remains a frozen compatibility source after the immutable-capture cutover and is never the destination for new `/transcript` writes.
 
 Because double-bracket controls other than the four reserved controls are retcons, this command intentionally uses slash syntax rather than `[[transcript]]`.
 
 ### Complete transcript import (no command needed)
 
-Upload the chat export to `canons/<CANON>/transcripts/inbox/`. The import workflow packages it on `main` automatically, and the next `[[sync]]` indexes it and promotes its facts. When the live spool is rotated, the closed Part is sealed into a package the same way. `/transcript` is still useful mid-chat as a safety net, but only an export captures turns ChatGPT has already compacted.
+Upload the chat export to `canons/<CANON>/transcripts/inbox/`. The import workflow packages it on `main` automatically, and the next `[[sync]]` indexes it and promotes its facts. The same workflow asynchronously packages new immutable `CAP-*` live captures as stable `TX-*` retrieval packages without rewriting the source capture. `/transcript` remains useful mid-chat as a safety net, but only an export can recover turns ChatGPT has already compacted if those turns were never captured.
 
 ### Quick save
 
@@ -68,7 +72,7 @@ Upload the chat export to `canons/<CANON>/transcripts/inbox/`. The import workfl
 [[checkpoint]]
 ```
 
-Updates selected-canon current state, appends a PENDING ledger entry, records/guards transcript coverage, verifies the write and does **not** perform a full long-term canon merge.
+Updates selected-canon current state, appends a PENDING ledger entry, records/guards transcript coverage using the immutable live-capture path, verifies the writes and does **not** perform a full long-term canon merge.
 
 ### Full canon synchronization
 
@@ -273,7 +277,7 @@ changelog
 give me updates
 ```
 
-`save transcript` and `archive transcript tail` are natural-language equivalents of `/transcript`; they perform transcript-only capture and do not checkpoint or sync canon.
+`save transcript` and `archive transcript tail` are natural-language equivalents of `/transcript`; they perform transcript-only immutable capture and do not checkpoint or sync canon.
 
 ## 10. Fast-start recipes
 
@@ -326,7 +330,8 @@ handoff
 - Never route from `00_CANON_BRANCHES.md`; it is a deprecated compatibility note.
 - Never let Drive/Project snapshots override live GitHub.
 - Never mix ROOT and ASCENDANT mutable state.
-- `/transcript` writes only literal transcript evidence to the active selected-canon spool; it does not update canon state or ledger.
+- `/transcript` writes only literal transcript evidence to a new immutable capture plus the small live manifest; it does not update story state or ledger.
+- Legacy `transcript.active` spool files are frozen compatibility evidence after cutover; never append new captures to them.
 - `[[checkpoint]]`, `[[sync]]`, and `[[refresh]]` operate only on the active persistent canon.
 - `/noncanon` never promotes sandbox events automatically.
 - POV changes presentation only, not canon or knowledge.

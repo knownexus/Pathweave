@@ -5,21 +5,37 @@ This directory is the canonical machine-readable organization layer for ASCENDAN
 - `packages.yaml` is the package registry and chronological routing table.
 - `sessions/YYYY-MM-DD/TX-.../manifest.yaml` gives each imported transcript source a stable identity independent of its physical filenames.
 - Package payloads are immutable retrieval shards, normally targeting about **100 retained visible messages** each. Shards never split a user/assistant exchange and may drift from the target to preserve a durable control boundary or source/context boundary.
-- Each shard is an exact byte slice of the legacy archival source recorded by `legacy_path`, `legacy_byte_start`, and `legacy_byte_end`. Concatenating all shards for one legacy source reproduces that source byte-for-byte.
+- Each shard is an exact byte slice of the source recorded by `legacy_path`, `legacy_byte_start`, and `legacy_byte_end`. Concatenating all shards for one source reproduces that source byte-for-byte.
 - `gaps/` contains explicit unresolved source-gap records. A gap record is provenance only and is never substitute transcript text.
-- The active live spool remains the path routed by `control/branch_registry.yaml`; it is mutable append state, not an immutable imported package and is not automatically sharded while live. Once rotated into the registry `archive` list, `.github/workflows/import_transcripts.yml` seals it into its own `TX-*` package and the spool file becomes immutable.
+- `live/manifest.yaml` is the small mutable boundary/fingerprint manifest for new live capture.
+- `live/captures/CAP-*.md` contains immutable exact `/transcript` capture chunks. New capture writes go here under `control/00g_Transcript_Capture_Architecture.md`.
+- The registry's older `active` spool is retained as **legacy frozen** evidence after cutover. It is not a writable live-capture destination. Once frozen/archived, `.github/workflows/import_transcripts.yml` may seal it into a normal `TX-*` package.
 - `inbox/` receives complete chat exports; the same workflow packages them (see `inbox/README.md`). New packages carry `semantic_index: pending` until `[[sync]]` indexes them.
+- The importer also packages new immutable `CAP-*` chunks asynchronously without rewriting the source capture.
 - `canons/ASCENDANT/reference/transcript_callback_index/` is a derived semantic retrieval layer, not transcript evidence and not canon authority.
 
 ## Stable IDs
 
-Imported sources use `TX-ASC-YYYYMMDD-NNN`. Gaps use `GAP-ASC-YYYYMMDD-NNN`. The active spool uses `TX-ASC-LIVE-001` until routing is deliberately rotated.
+Imported/indexed sources use `TX-ASC-YYYYMMDD-NNN`. Gaps use `GAP-ASC-YYYYMMDD-NNN`. Live safety-net captures use `CAP-ASC-YYYYMMDD-NNNNNN` before/independent of asynchronous `TX-*` package registration. The historical spool route retains `TX-ASC-LIVE-001` only as a compatibility identity.
 
 Package IDs do not change when a source is repartitioned. Resolve a package ID through `packages.yaml`, then use its `manifest.yaml` to select the smallest shard covering the required message/turn range.
 
+## Live capture policy
+
+`/transcript` cost should scale with the newly visible tail, not the historical transcript size. A capture transaction therefore:
+
+- reads only the small live manifest plus current exact visible tail;
+- drops only provable contiguous role+SHA overlap;
+- creates one new immutable `CAP-*` source file;
+- advances the small manifest in the same atomic commit;
+- verifies both committed files before success;
+- allows independent reads/hashing/blob creation/verification in parallel while keeping the commit/ref transition serial.
+
+See `control/00g_Transcript_Capture_Architecture.md` for exact transaction semantics.
+
 ## Shard policy
 
-The current retrieval policy is:
+The retrieval-package policy remains:
 
 - target: approximately 100 retained visible messages;
 - preferred range: 75–125 messages when the source structure permits it;
@@ -32,4 +48,4 @@ Some already-small historical multipart imports remain below the preferred range
 
 ## Compatibility
 
-Legacy source paths remain present as forensic evidence while existing indexes and historical receipts still cite them. New indexing and search work should route through stable `TX-*` IDs and package shards rather than reopening the large legacy monoliths by default. A future cleanup may retire redundant compatibility routing only after all derived indexes have been migrated.
+Legacy source/spool paths remain present as forensic evidence while existing indexes and historical receipts still cite them. New live capture uses only the registered `capture_manifest` / `capture_root`; do not append the compatibility spool. New indexing and search work should route indexed history through stable `TX-*` IDs/package shards and unprocessed immediate live evidence through the exact `CAP-*` source when needed.

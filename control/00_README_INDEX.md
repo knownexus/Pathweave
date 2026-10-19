@@ -30,7 +30,7 @@ Do not assemble startup state from multiple moving revisions of `main`.
 
 For speed without weakening grounding, apply `control/00d_Runtime_Fast_Path.md`: reuse the pinned SHA, load only scene-relevant authority beyond the mandatory startup set, route older callbacks through the callback/package manifests, and fetch the smallest source shard that can answer the continuity question.
 
-The transcript-tail monitor is mandatory project-wide runtime behavior. At roughly 15–20 substantial visible exchanges since the last verified tail capture, or earlier for an unusually large/dense tail, emit `((Transcript tail is getting long — /transcript recommended.))`. Reset that local count only after an operation actually and verifiably captures/guards the available visible tail; see `control/00f_Transcript_Tail_Monitor.md`.
+The transcript-tail monitor is mandatory project-wide runtime behavior. At roughly 15–20 substantial visible exchanges since the last verified tail capture, or earlier for an unusually large/dense tail, emit `((Transcript tail is getting long — /transcript recommended.))`. Reset that local count only after an operation actually and verifiably captures/guards the available visible tail; see `control/00f_Transcript_Tail_Monitor.md` and `control/00g_Transcript_Capture_Architecture.md`.
 
 ## 3. Canon authority inside a selected story canon
 
@@ -59,20 +59,23 @@ The transcript callback index is likewise a retrieval router, not evidence autho
 
 Resolve transcript routing from `control/branch_registry.yaml` and the selected canon's `12_TRANSCRIPT_INDEX.md`.
 
-Imported transcript sources use stable package IDs and manifests:
+Transcript infrastructure uses:
 
 - machine package registry: `<canon-path>/transcripts/packages.yaml`;
 - package manifest: `<canon-path>/transcripts/sessions/YYYY-MM-DD/TX-.../manifest.yaml`;
 - explicit literal-source gaps: `<canon-path>/transcripts/gaps/GAP-...yaml`;
-- active live spool: the mutable path routed by `control/branch_registry.yaml`.
+- live capture boundary: the registry `transcript.capture_manifest` path;
+- immutable live capture chunks: the registry `transcript.capture_root` path;
+- legacy live spool chain: the registry `active`/`archive` paths, retained as frozen compatibility/source evidence after the immutable-capture cutover.
 
-The package ID is the stable identity. Physical filenames may be normalized inside the package. During migration, legacy archive/source-import paths remain compatibility aliases and may point at the same Git blob bytes.
+The package ID is the stable identity for indexed imported evidence. Physical filenames may be normalized inside the package. During migration, legacy archive/source-import paths remain compatibility aliases and may point at the same Git blob bytes. A verified `CAP-*` live capture is immediate exact transcript evidence before asynchronous package registration completes.
 
 - Exact visible user/assistant text and order are archival evidence, not a new authority tier.
 - Do not reconstruct missing literal text from summaries or canon prose.
 - Where exact source exists, it wins over provenance-only receipts for message wording.
 - Derived semantic/callback indexes are reference layers only; they should cite stable `TX-*` package IDs and source locators rather than becoming transcript authority themselves.
-- Immutable package manifests are the preferred shard-routing layer; do not scan an entire large transcript when the manifest identifies the needed shard.
+- Immutable package manifests are the preferred shard-routing layer for older/indexed evidence; do not scan an entire large transcript when the manifest identifies the needed shard.
+- `/transcript` writes a new immutable `CAP-*` chunk plus the small boundary manifest; it never appends the frozen legacy spool.
 - `/noncanon` transcript storage is shared at `transcripts/12b_NONCANON_RAW_TRANSCRIPT.md` and never becomes persistent canon automatically.
 
 ## 6. Shared repository areas
@@ -80,7 +83,7 @@ The package ID is the stable identity. Physical filenames may be normalized insi
 - `control/` — live operating/router documents.
 - `canons/ROOT/` — original/root persistent canon.
 - `canons/ASCENDANT/` — current primary ongoing canon at the time of Phase-0 normalization.
-- `<canon-path>/transcripts/` — stable transcript package registries, manifests, immutable payload aliases and structured gap records.
+- `<canon-path>/transcripts/` — stable transcript package registries, immutable live captures, manifests, payload aliases and structured gap records.
 - `<canon-path>/transcript_archive/` — legacy compatibility/source-evidence paths retained for provenance and older locators.
 - `chapters/` — historical narrative evidence.
 - `history/` — forensic reconstructions/reference; not a separate authority tier.
@@ -91,6 +94,7 @@ The package ID is the stable identity. Physical filenames may be normalized insi
 
 - Operating procedure: `control/00b_Project_Instructions_and_Session_Rules.md`
 - Mandatory project-wide transcript-tail monitor: `control/00f_Transcript_Tail_Monitor.md`
+- Immutable/parallel transcript-capture architecture: `control/00g_Transcript_Capture_Architecture.md`
 - Runtime speed/reliability execution aid: `control/00d_Runtime_Fast_Path.md`
 - Copy/paste commands: `control/00c_Command_Reference.md`
 - Router: `control/branch_registry.yaml`

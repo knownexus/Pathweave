@@ -13,7 +13,7 @@ packages:
 active_spool:
   id: TX-ROOT-LIVE-001
   path: canons/ROOT/12_LIVE_RAW_TRANSCRIPT.md
-  status: active
+  status: legacy_frozen
 gaps:
   - id: GAP-ROOT-20261010-001
     path: transcripts/gaps/GAP-ROOT-20261010-001.yaml

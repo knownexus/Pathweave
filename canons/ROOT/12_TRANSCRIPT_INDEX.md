@@ -15,17 +15,25 @@ Resolve each package through `transcripts/packages.yaml`, then read that package
 
 The recovered Mira package reproduces the supplied normalization byte-for-byte with combined SHA-256 `5e3c5ac7f2566913b5a846c46b7da59bc936559c2a0acb3a505d3e84893f19a5`. This verifies fidelity to the supplied normalization, not original browser/UI formatting. ASCENDANT may inherit applicable pre-fork evidence from this ROOT-owned package without duplicating the payload.
 
-## Live spool chain
+## Legacy live spool chain — frozen at immutable-capture cutover
 
-The immutable package layer does not replace the live spool chain:
+The historical spool chain remains exact transcript evidence, but it is no longer writable after the immutable live-capture cutover:
 
 1. `transcript_archive/12_LIVE_RAW_TRANSCRIPT_PART1.md` — original Drive-exported ROOT/legacy-MAIN spool through GitHub connection/setup.
 2. `transcript_archive/12_TRANSCRIPT_REPAIR_2026-10-07.md` — chronology repair for omitted visible exchanges inside Part 1.
 3. `transcript_archive/12_LIVE_RAW_TRANSCRIPT_PART2.md` — continuation beginning with `do the migration`.
 4. `transcript_archive/12_LIVE_RAW_TRANSCRIPT_PART3.md` — continuation through migration cutover instructions.
-5. `12_LIVE_RAW_TRANSCRIPT.md` — **current active ROOT spool**, routed as `TX-ROOT-LIVE-001` by `control/branch_registry.yaml`.
+5. `12_LIVE_RAW_TRANSCRIPT.md` — **legacy frozen ROOT spool**, retained under compatibility ID `TX-ROOT-LIVE-001`; it is archived/sealable evidence, not a new-write target.
 
-Append only to the registry-designated active spool. Imported `TX-*` packages are immutable evidence.
+Do **not** append to the compatibility spool. New exact live transcript evidence is captured through `transcripts/live/manifest.yaml` plus immutable files under `transcripts/live/captures/` according to `control/00g_Transcript_Capture_Architecture.md`.
+
+## Immutable live capture stream
+
+- Boundary manifest: `transcripts/live/manifest.yaml`.
+- Capture root: `transcripts/live/captures/`.
+- Capture IDs: `CAP-ROOT-YYYYMMDD-NNNNNN`.
+- Each verified capture is immediate exact transcript evidence.
+- `.github/workflows/import_transcripts.yml` asynchronously promotes unregistered captures into stable `TX-*` retrieval packages with `semantic_index: pending`; this does not rewrite the `CAP-*` source.
 
 ## Structured unresolved gaps
 
@@ -33,7 +41,7 @@ Append only to the registry-designated active spool. Imported `TX-*` packages ar
 |---|---|---|
 | `GAP-ROOT-20261010-001` | unresolved | recovered Mira source does not contain the Flirt Eve → FE2 transition |
 
-The active ROOT spool also retains its historical explicit GAP marker for the uncaptured OOC instruction-editing span at the migration boundary. Do not reconstruct that missing text from memory.
+The frozen ROOT spool also retains its historical explicit GAP marker for the uncaptured OOC instruction-editing span at the migration boundary. Do not reconstruct that missing text from memory.
 
 ## Historical compatibility sources
 
