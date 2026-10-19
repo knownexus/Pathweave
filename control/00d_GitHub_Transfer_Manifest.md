@@ -168,6 +168,6 @@ The chapter files are already stored as raw `text/markdown` in Drive and should 
 
 ## Post-cutover intent
 
-Once GitHub is authoritative, normal Pathweave maintenance should use repository commits as durable save/audit units. A checkpoint may be a small commit; a full `[[sync]]` should preferably be one atomic commit covering every affected file. Story-branch creation remains a Pathweave logical branch operation (`canons/<BRANCH_ID>/`) unless Phill explicitly chooses to redesign it around Git refs later.
+Once GitHub is authoritative, normal Pathweave maintenance should use repository commits as durable save/audit units. How checkpoints and syncs land as commits is now defined in `00b` §10–§12 (capture commit, then one checkpoint or sync commit). Story-branch creation remains a Pathweave logical branch operation (`canons/<BRANCH_ID>/`) unless Phill explicitly chooses to redesign it around Git refs later.
 
 Drive should remain untouched as a rollback/archive source until at least one fully verified GitHub session has completed.  

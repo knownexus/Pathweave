@@ -22,6 +22,16 @@ Read-only bootstrap. Pins one `main` HEAD SHA, resolves `primary`, loads current
 
 Read-only. Re-pins current `main`, reloads selected-canon state/ledger/rules/relevant canon, and reports conflicts with unsaved local events instead of overwriting them.
 
+### Pick up rule/tooling changes only
+
+```text
+/reload
+```
+
+Light, read-only version of `[[refresh]]` for when only the operating rules or tooling changed (for example after merging a pull request to `control/`). It lists the paths changed between the chat's `GROUNDING_SHA` and current `main` (one compare request), ignoring commits this chat made itself. If the selected canon changed outside its `transcripts/` folder and `12_TRANSCRIPT_INDEX.md` (state, ledger, authority files, mirrors), it stops and asks for a full `[[refresh]]`. Otherwise it re-reads only the changed `control/` files (plus any other changed file the chat already used) and moves the pin. It never changes the selected canon, does not re-read story state and gives no recap.
+
+`[[checkpoint]]` and `[[sync]]` also re-read changed `control/` files automatically before writing. `/transcript` stays lean and does not, so use `/reload` after merging a rule change. A chat grounded before `/reload` existed does not know it yet: use `[[refresh]]` once.
+
 ## 2. Canon selection / branch operations
 
 ```text
@@ -72,7 +82,7 @@ Upload the chat export to `canons/<CANON>/transcripts/inbox/`. The import workfl
 [[checkpoint]]
 ```
 
-Updates selected-canon current state, appends a PENDING ledger entry, records/guards transcript coverage using the immutable live-capture path, verifies the writes and does **not** perform a full long-term canon merge.
+Captures the visible tail first (its own commit), then updates selected-canon current state and appends a PENDING ledger entry (plus any GAP record) in **one** commit (`<CANON> checkpoint CPnnn: <scene>`), verifies the writes and does **not** perform a full long-term canon merge.
 
 ### Full canon synchronization
 
@@ -80,7 +90,7 @@ Updates selected-canon current state, appends a PENDING ledger entry, records/gu
 [[sync]]
 ```
 
-Checkpoints unsaved live changes first, merges every safe PENDING delta into its authority files, updates mirrors after higher-authority sources, verifies targets, marks only verified items MERGED, and preserves uncertain/failed items as PENDING/PARTIAL.
+Captures the visible tail first (its own commit). Then, in **one** commit (`<CANON> sync SYNCnnn: [CPnnn] <summary>`): the checkpoint for any unsaved live changes, indexing of pending transcript packages, every safe PENDING delta merged into its authority files, mirrors after their higher-authority sources, and sync metadata (a complete sync also names its SYNC ID at the top of both stat sheets). Marks only verified items MERGED and keeps uncertain/failed items PENDING/PARTIAL. A ledger/state rotation, when due, is one extra commit right after. The import bot adds its own packaging commit a few minutes later.
 
 ### Full handoff
 
@@ -295,6 +305,12 @@ Fresh chat, named canon:
 /canon root
 ```
 
+Picked up a merged rule/tooling change mid-chat:
+
+```text
+/reload
+```
+
 Check active/default status without changing canon:
 
 ```text
@@ -327,7 +343,7 @@ handoff
 
 ## 11. Safety reminders
 
-- One checkpoint/sync/maintenance operation lands on `main` as **one** commit titled per §12; never a run of one-file commits or temporary workflows.
+- One checkpoint/sync/maintenance operation lands on `main` as **one** commit titled per §12 (after its own capture commit); never a run of one-file commits or temporary workflows.
 
 - Never route from `00_CANON_BRANCHES.md`; it is a deprecated compatibility note.
 - Never let Drive/Project snapshots override live GitHub.
@@ -365,7 +381,8 @@ IDs: ALT-CP-20261019-024
 Changes:
   M canons/ASCENDANT/00_CURRENT_STATE.md
   M canons/ASCENDANT/11_LIVE_SESSION_LEDGER.md
-  A canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261019-000011.md
 ```
+
+The visible-tail capture is not in this commit: it lands just before as its own `ASCENDANT transcript: capture CAP <NNNNNN> <scene>` commit.
 
 `/transcript` uses `<CANON> transcript: capture CAP <NNNNNN> <scene, few words>`; the import bot then commits `<CANON> transcript: package CAP <NNNNNN>[-<NNNNNN>]` once per burst. History before 2026-10-19 was squashed into this format; original commit IDs quoted in older receipts resolve through tag `archive/pre-squash-20261019` and `history/PRE_SQUASH_COMMIT_MAP.md`.

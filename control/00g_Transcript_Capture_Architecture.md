@@ -94,9 +94,7 @@ Each canon's former active spool is frozen, archived and sealed into a `TX-*` pa
 ## 9. Checkpoint, sync and handoff integration
 
 - `/transcript`: the fast path above; no story-state or ledger changes.
-- `[[checkpoint]]`: save current state + PENDING ledger delta **and** run the same capture write for the available exact visible text.
-- `[[sync]]`: checkpoint first, therefore capture first; then merge safe PENDING canon and index pending `TX-*` packages.
-- `handoff`: the same durable capture requirement before declaring the handoff complete.
+- `[[checkpoint]]`, `[[sync]]`, `handoff`: capture first with the same write (its own commit), then one checkpoint or sync commit (`00b` §11–§12).
 
 A failed or partial capture does not become successful because a checkpoint's story-state files were written. Report the provenance limitation and keep the tail monitor conservative.
 

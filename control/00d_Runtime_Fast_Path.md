@@ -87,7 +87,16 @@ Every persistent write still follows `00b` transaction rules:
 6. reread the changed routing/state/authority files after the commit and verify the intended content;
 7. if the lease fails, do not retry blindly — fetch the new head, reconcile, rebuild, and verify.
 
-Do not land one operation as several sequential contents-API commits on `main`: it leaves half-written states on `main` and makes history unreadable. The only single-call write is the one-file `/transcript` capture in `00g`.
+Do not land one operation as several sequential contents-API commits on `main`: it leaves half-written states on `main` and makes history unreadable. The only single-call write is the one-file visible-tail capture in `00g`.
+
+**One commit for many files (Git data API):**
+
+1. create one blob per changed file (one call each, so no single call carries every file);
+2. create one tree with `base_tree` = the tree of `WRITE_BASE_SHA` and one entry per changed path pointing at its blob SHA (`sha: null` deletes a path; an archive copy reuses the existing blob SHA, so nothing is retyped);
+3. create one commit with that tree and parent `WRITE_BASE_SHA`;
+4. update `heads/main` to the new commit with `force: false`: a rejection is the lease failing.
+
+If the lease fails and the new commits on `main` touched only transcript files (`transcripts/`, `12_TRANSCRIPT_INDEX.md`, e.g. the import bot after your own capture), re-read those files, reapply your edits to them and rebuild the tree on the new head; never reuse the old tree SHA and never capture again.
 
 ## 8. Verification tiers
 

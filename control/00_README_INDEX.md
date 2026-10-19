@@ -103,7 +103,7 @@ The package ID is the stable identity for indexed imported evidence. Physical fi
 - `control/00_CANON_BRANCHES.md` is a deprecated compatibility note, not a router.
 - `control/00e_GitHub_Runtime_Override.md` is a retired cutover note; its runtime rules are folded into `00b`.
 
-Persistent writes should use a single verified write base where practical, prefer one atomic tree/commit for a logical multi-file operation, move `main` with an expected-head lease, and reread the changed targets before reporting success. A lease failure requires reconciliation from the new head, not a blind retry.
+Persistent writes use one verified write base, land each logical operation as one commit (`00b` §10), move `main` with an expected-head lease, and reread the changed targets before reporting success. A lease failure requires reconciliation from the new head, not a blind retry.
 
 ## 8. Historical archive guide
 
