@@ -10,7 +10,9 @@ from __future__ import annotations
 
 import hashlib
 import importlib.util
+import os
 import re
+import subprocess
 import sys
 from pathlib import Path
 
@@ -479,6 +481,16 @@ for line in read("SHA256SUMS.txt").splitlines():
     payload = target.read_bytes()
     if len(payload) != int(expected_size) or hashlib.sha256(payload).hexdigest() != expected_sha:
         error(f"SHA256SUMS.txt checksum mismatch: {rel}")
+
+# Commit convention ----------------------------------------------------------
+# control/00c_Command_Reference.md §12. Pull-request runs check out a synthetic merge
+# commit, so only pushes (and local runs) are checked. A warning, never an error.
+COMMIT_TITLE = re.compile(r"^(ASCENDANT|ROOT|repo) (checkpoint|sync|transcript|canon|reference|rules|tooling|migration)( [A-Z][A-Z0-9-]*)?: \S")
+if os.environ.get("GITHUB_EVENT_NAME") != "pull_request":
+    head_title = subprocess.run(["git", "log", "-1", "--format=%s"], cwd=ROOT, capture_output=True,
+                                text=True, check=False).stdout.strip()
+    if head_title and not COMMIT_TITLE.match(head_title):
+        warn(f"HEAD commit title does not follow 00c §12 (<SCOPE> <type> [ID]: ...): {head_title!r}")
 
 print(f"Pathweave validation complete: {len(ERRORS)} error(s), {len(WARNINGS)} warning(s).")
 if ERRORS:

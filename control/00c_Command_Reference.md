@@ -327,6 +327,8 @@ handoff
 
 ## 11. Safety reminders
 
+- One checkpoint/sync/maintenance operation lands on `main` as **one** commit titled per §12; never a run of one-file commits or temporary workflows.
+
 - Never route from `00_CANON_BRANCHES.md`; it is a deprecated compatibility note.
 - Never let Drive/Project snapshots override live GitHub.
 - Never mix ROOT and ASCENDANT mutable state.
@@ -340,3 +342,30 @@ handoff
 - Relationships/connections do not silently grant communication, perception, knowledge, permission, authority or location access.
 - Never reconstruct missing transcript text.
 - Never claim a write succeeded without rereading/verifying the resulting GitHub state.
+
+## 12. Commit message convention
+
+Every commit on `main` is one logical operation. Title (≤ 72 characters):
+
+```text
+<SCOPE> <type> [ID]: <what happened, in story or maintenance terms>
+```
+
+- `SCOPE`: `ASCENDANT`, `ROOT` or `repo` (shared control/tooling, or more than one canon).
+- `type`: `checkpoint`, `sync`, `transcript`, `canon` (retcon or fact edit), `reference`, `rules` (control docs), `tooling` (scripts/CI), `migration`.
+- `ID`: optional short operation ID such as `CP024` or `SYNC022`.
+
+Body: an `IDs:` line with every checkpoint/sync/TX/CAP/GAP ID the operation created or changed (omit when none), then `Changes:` with one `A`/`M`/`D` line per file.
+
+```text
+ASCENDANT checkpoint CP024: B-grade breakthrough and sushi lunch
+
+IDs: ALT-CP-20261019-024
+
+Changes:
+  M canons/ASCENDANT/00_CURRENT_STATE.md
+  M canons/ASCENDANT/11_LIVE_SESSION_LEDGER.md
+  A canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261019-000011.md
+```
+
+`/transcript` uses `<CANON> transcript: capture <short scene description>` with its CAP ID. History before 2026-10-19 was squashed into this format; original commit IDs quoted in older receipts resolve through tag `archive/pre-squash-20261019` and `history/PRE_SQUASH_COMMIT_MAP.md`.

@@ -51,7 +51,7 @@ jobs:
             python control/tools/check_live_transcript_captures.py --strict-manifest
             git add -A
             git commit --quiet -F - <<EOM
-          Import transcripts into immutable packages
+          repo transcript: package new transcript sources
 
           $(cat "$report")
 
