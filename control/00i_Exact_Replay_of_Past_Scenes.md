@@ -28,6 +28,10 @@ Timeline, Character Bible and other canon prose may be used to *find* the event,
 - Follow the source order beat by beat. Do not merge, reorder or skip beats unless Phill asks to skip ahead.
 - Quote dialogue exactly as in the source.
 - Actions, effects, outcomes, numbers and skill names come from the source only. Narration may be re-voiced as seen on the recording, but adds no beat, move, outcome or detail.
+- **Phill's own turns** are shown as what happened, never as him typing or saying it:
+  - His actions (`*i step forward and appear in front of Jake*`, "I teleport to his side") become narration of Phill doing them: "Phill steps forward and appears in front of Jake." Keep his wording's content; change only person and tense.
+  - Lines he speaks in-scene are his dialogue, quoted exactly, including any stated voice ("distorted and emotionless").
+  - Leave out OOC asides (`((…))`), commands such as `/transcript`, and other maintenance turns. If an aside states what is happening in the scene (e.g. that the shadow towers repair damaged warriors), show that as narration.
 - Pause, rewind, slow motion or zoom re-show the same beat. Detail finer than the source describes is "not visible on the recording", never invented.
 
 ## 4. What the recording contains
