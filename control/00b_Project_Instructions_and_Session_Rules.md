@@ -238,13 +238,13 @@ Procedure:
 
 1. Capture first (§11 steps 1–2). If the chat has unsaved live changes, also do §11 steps 3–5, but into this sync's commit, not a separate one.
 2. Resolve current `main` and re-ground every affected target.
-3. **Index new transcript packages.** For every entry marked `semantic_index: pending` in the canon's `transcripts/packages.yaml` (added by the import workflow), add or extend its callback-index chunk, resolve any GAP record the package now fills (resolved status plus `resolved_by`), and treat any canon-significant facts it contains as PENDING deltas for this sync. Then set the entry to `semantic_index: done`. Never edit package payloads or `CAP-*` source files. A capture whose package has not appeared yet (the importer runs minutes later) is indexed at the next sync; never fabricate its registration.
-4. For each PENDING item, determine the exact authority files it changes. Never broaden a delta beyond what its source supports.
+3. **Transcript packages:** follow `00h` §3. A sync never drains the indexing backlog (`/index-transcripts` does); it indexes a package only when a delta it is promoting needs it. Never edit package payloads or `CAP-*` files.
+4. Work whole PENDING entries, oldest first, as many as fit this run; the rest stay PENDING untouched and are named in the report. For each, determine the exact authority files it changes. Never broaden a delta beyond what its source supports.
 5. Update higher-authority files first: mechanics/stat sheets before mirrors; Character Bible before character-sheet portrayal mirrors; Relationship Map before relationship mirrors; then timeline/threads/rules/glossary as appropriate.
 6. Keep uncertain, unsupported or source-incomplete changes PENDING/PARTIAL.
 7. Update affected dedicated character/skill/reference mirrors only after the higher-authority targets are correct.
 8. Verify every target by rereading the proposed/resulting files and checking the intended markers/facts.
-9. Mark an entry MERGED only after every required target for that entry is verified.
+9. Mark an entry MERGED once each target on its `Targets:` line has the new fact in its canonical place and every directly contradicting current-state line found by searching that target is marked superseded; reread only the changed passages. Stale text found later is a new correction, not a reason to hold the entry.
 10. Update current-state/ledger sync metadata consistently. For a complete sync, also name the new SYNC ID in the top currentization lines of both stat sheets (CI checks it).
 11. Land everything after the capture as **one** commit, `<CANON> sync SYNCnnn: [CPnnn] <summary>`, then verify the resulting `main` commit/tree. If its lease fails because only transcript files changed (the import bot), re-read those, reapply and retry; never capture again.
 12. **Rotate when large.** If after the merge the live ledger exceeds about 30 KB or `00_CURRENT_STATE.md` exceeds about 25 KB, rotate in one following commit whose archive tree entries reuse the committed blob SHAs (exact bytes, nothing retyped):

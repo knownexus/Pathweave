@@ -84,6 +84,14 @@ Upload the chat export to `canons/<CANON>/transcripts/inbox/`. The import workfl
 
 Captures the visible tail first (its own commit), then updates selected-canon current state and appends a PENDING ledger entry (plus any GAP record) in **one** commit (`<CANON> checkpoint CPnnn: <scene>`), verifies the writes and does **not** perform a full long-term canon merge.
 
+### Index transcript packages
+
+```text
+/index-transcripts
+```
+
+Maintenance only (may run in a separate chat): semantically indexes the oldest `semantic_index: pending` transcript packages, about 40 KB of transcript per run, and records any newly found canon-significant facts as PENDING ledger entries for a later `[[sync]]`. Every run commits what it finished. See `control/00h_Transcript_Semantic_Indexing_and_Resumable_Sync.md`.
+
 ### Full canon synchronization
 
 ```text
