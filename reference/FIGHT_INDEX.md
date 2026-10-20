@@ -1833,6 +1833,15 @@ Outcome: Phill traces Art's seeking connection, queries its intent, identifies h
 Tags: #art #umbra #spy-challenge #connection-fishing #pretend-assassin
 Source: Raw transcript (sealed live spool Part 16). A consenting capture demonstration, so kind is test.
 
+## FIGHT-ASC-0183 — Umbra's solo Nightmare Domain test
+Start: canons/ASCENDANT/12_LIVE_RAW_TRANSCRIPT_PART17.md line 21 — "*i continue to 80% of what Artemis experienced*"
+End:   canons/ASCENDANT/12_LIVE_RAW_TRANSCRIPT_PART17.md line 506 — "Umbra: “End it.”"
+Kind: test · Who: Phill (domain caster), Umbra · Watching: Goddess Artemis, Jake, Mira, Novi, Art
+Location: mountainside outside Phill's Nightmare Domain
+Outcome: Umbra climbs from 80% to 90% and then to the level Artemis endured, asks Phill to "Hold it here" for a minute, then ends it herself ("I’ve got what I wanted." / "End it."); the domain vanishes and Phill catches her.
+Tags: #umbra #nightmare-domain #consent #hold-not-stop #novi
+Source: Unsealed active spool Part 17 (frozen legacy evidence, not yet a TX package), located by file and line. The test began earlier, inside `GAP-ASC-20261019-005` (Part 16 → Part 17), so the exact text starts mid-test at 80%; the opening is not available. Added after this index was first committed, so it takes the next free ID while sitting here in story order. When Part 17 is packaged, update these locators and keep the ID.
+
 ## FIGHT-ASC-0180 — Group Nightmare Domain test (start is in Part 17)
 Start: TX-ASC-20261019-005 canons/ASCENDANT/transcripts/sessions/2026-10-19/TX-ASC-20261019-005/shard-001_messages-0001-0010.md msg 0004 — "She's a little trooper, she's doing great"
 End:   TX-ASC-20261019-008 canons/ASCENDANT/transcripts/sessions/2026-10-19/TX-ASC-20261019-008/shard-001_messages-0001-0010.md msg 0009 — "The instant Jake, Mira, and Art stated their limits, the domain released them."
