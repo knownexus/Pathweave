@@ -14,7 +14,20 @@ Transcript capture must stay cheap. Semantic indexing must not be on the critica
 
 ## 2. `/index-transcripts`
 
-`/index-transcripts` is an OOC maintenance command. It may be run from a separate Pathweave chat. It never advances the story and never promotes discovered facts directly into long-term canon authority.
+`/index-transcripts` is an OOC **execution command**, not a planning, preview or batch-preparation command. It may be run from a separate Pathweave chat. It never advances the story and never promotes discovered facts directly into long-term canon authority.
+
+### Hard completion contract
+
+Once invoked, the command must continue through the selected batch's evidence read, derived changes, coherent GitHub write, and post-write verification in the **same invocation**. Merely selecting packages, reading manifests, counting messages, describing the proposed batch, or saying that the next step is to inspect shards is **not a valid stopping point**.
+
+There are only two valid terminal outcomes:
+
+1. **SUCCESS** — at least one selected pending package was actually indexed, its required outputs were committed, the package was marked `semantic_index: done`, and all changed targets were reread and verified from the resulting commit; or
+2. **FAILURE** — a concrete blocker prevented a coherent verified transaction. Report that blocker and leave every package not durably verified as `pending`.
+
+Do not return a preparation-only status. Do not ask Phill to issue a second command merely to continue work that this invocation was required to perform.
+
+### Execution procedure
 
 On invocation:
 
@@ -22,16 +35,21 @@ On invocation:
 2. Resolve the selected canon from the registry (`primary` unless Phill explicitly selected another registered canon).
 3. Select the **oldest** entries whose `semantic_index` is `pending`, in package order.
 4. Process a bounded batch: **at most 5 packages per invocation by default**. If fewer than five remain, process all remaining. Phill may explicitly request a smaller batch. Do not silently enlarge the batch to clear the backlog.
-5. Read only each selected package's manifest and the minimum shard(s) required. Never scan unrelated historical transcripts or already-indexed packages merely to gain confidence.
-6. For each package:
+5. Immediately read each selected package's manifest and the minimum shard(s) required to understand its full semantic content. A manifest/message-count read is routing only and never satisfies indexing by itself. Never scan unrelated historical transcripts or already-indexed packages merely to gain confidence.
+6. Complete the semantic work for the selected batch in this invocation. For each package:
    - add or extend the appropriate callback-index chunk using stable `TX-*` IDs and source locators;
    - resolve a GAP only when the exact package evidence actually fills it, recording `resolved_by`;
    - record newly discovered canon-significant facts as PENDING ledger deltas with precise source provenance and affected-target hints;
    - do **not** promote those facts into stat sheets, Character Bible, Relationship Map, timeline, mechanics, mirrors or other long-term authority;
-   - set that package's `semantic_index` to `done` only after its indexing outputs and any required ledger/GAP changes are verified.
-7. Land the batch as one coherent maintenance transaction on `main` under `00b` §10. Use one pinned write base and expected-head semantics; reconcile rather than blind-retry if `main` moved.
-8. Reread `packages.yaml` and every changed callback/GAP/ledger target from the resulting commit before reporting success.
-9. Report packages completed and the number still pending. A partially completed batch is not represented as complete; already verified earlier packages remain done and the next invocation resumes from the oldest remaining pending package.
+   - prepare that package's `semantic_index: done` transition only after all required derived outputs for that package are prepared.
+7. Land the selected batch as one coherent maintenance transaction on `main` under `00b` §10. The transaction must include `packages.yaml` plus every callback/GAP/ledger target changed by the batch. Use one pinned write base and expected-head semantics; reconcile rather than blind-retry if `main` moved.
+8. Reread `packages.yaml` and every changed callback/GAP/ledger target from the resulting commit. Confirm each completed selected package is actually `semantic_index: done` and its required derived output is present.
+9. Only after step 8 may the command report SUCCESS. Report packages completed and the number still pending, briefly.
+10. If any blocker prevents steps 5–8 from completing, report FAILURE with the concrete blocker. Do not call manifest inspection, batch selection, analysis, preparation, or an uncommitted change set successful indexing.
+
+### Output discipline
+
+The command should spend its execution budget on the work rather than narrating preparation. Before the transaction completes, avoid package tables, message-count summaries, progress essays, or statements such as “batch preparation completed.” Routine selection/routing details are internal maintenance steps. The normal user-visible response should be a short final SUCCESS receipt or a short FAILURE receipt naming the blocker.
 
 ### Idempotence and resumability
 
@@ -39,6 +57,7 @@ On invocation:
 - If an invocation fails before its coherent transaction lands, no selected package is considered completed by that attempt.
 - If only some work was durably committed by an older/legacy attempt, re-ground from live `main` and continue from the durable markers; do not restart the entire backlog.
 - Source-incomplete or uncertain material remains explicitly PENDING/uncertain. Do not manufacture a clean result.
+- A package containing no new canon-significant facts can still be successfully indexed: write/verify its callback-index coverage as appropriate and mark it `done`; absence of a ledger delta is not a blocker.
 
 ## 3. Revised `[[sync]]` behavior
 
