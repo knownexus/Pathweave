@@ -93,6 +93,7 @@
 | [046](046_ASCENDANT_Gap_Repair_CAP014_to_CAP015.md) | `TX-ASC-20261019-024` | gap repair GAP-ASC-20261019-007: Phill tells Artemis the weaker version was used on Umbra, full 100 only on himself | indexed |
 | [047](047_ASCENDANT_Gap_Repair_CAP015_to_CAP016.md) | `TX-ASC-20261019-025` | gap repair GAP-ASC-20261019-008: Artemis stops at 85, dome ends, anti-aggression barrier (no-Artemis zone), hot chocolate bet | indexed |
 | [048](048_ASCENDANT_Gap_Repair_Part12_to_Part13.md) | `TX-ASC-20261019-026` | gap repair GAP-ASC-20261019-001: Academy disclosure to Mira, Art, Artemis and Eve and the cover-story design, shadow-armour reveal, Jake spar, durability and phasing tests, Phill vs. Artemis (she yields), dome playback, Dominion evolution and Class 350 | indexed |
+| [049](049_ASCENDANT_Gap_Repair_Part16_to_Part17.md) | `TX-ASC-20261019-027` | gap repair GAP-ASC-20261019-005: Part 16 `/transcript` completion, Pebble Contract bedroom scenario and defender rules, Nightmare Domain offer and participants' limits, ~30% headroom above Artemis's level, Umbra's test to just below 80% | indexed |
 
 ## Retrieval categories
 

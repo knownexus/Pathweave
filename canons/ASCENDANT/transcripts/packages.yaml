@@ -218,6 +218,11 @@ packages:
     date: 2026-10-19
     manifest: transcripts/sessions/2026-10-19/TX-ASC-20261019-026/manifest.yaml
     semantic_index: done
+  - order: 046
+    id: TX-ASC-20261019-027
+    date: 2026-10-19
+    manifest: transcripts/sessions/2026-10-19/TX-ASC-20261019-027/manifest.yaml
+    semantic_index: done
 active_spool:
   id: TX-ASC-LIVE-001
   path: canons/ASCENDANT/12_LIVE_RAW_TRANSCRIPT_PART17.md
@@ -259,6 +264,10 @@ gaps:
   - id: GAP-ASC-20261019-004
     path: transcripts/gaps/GAP-ASC-20261019-004.yaml
     status: unresolved
+  - id: GAP-ASC-20261019-005
+    path: transcripts/gaps/GAP-ASC-20261019-005.yaml
+    status: resolved
+    resolved_by: TX-ASC-20261019-027
   - id: GAP-ASC-20261019-007
     path: transcripts/gaps/GAP-ASC-20261019-007.yaml
     status: resolved
