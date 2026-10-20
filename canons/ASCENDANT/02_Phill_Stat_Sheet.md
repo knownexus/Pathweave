@@ -41,7 +41,7 @@ Where sources disagree on an intermediate value, the disagreement is noted rathe
 | Field | Value |  
 |---|---|  
 | Race | Human (C) — Level 346 |  
-| Class | Relentless Hunter of Desolation — Level 349 |  
+| Class | Relentless Hunter of the Living Principle — B-grade — Level 350 |  
 | Profession | Crafter of Worthy Prey — Level 343 |  
 | Bloodline | Sovereign of the Hunt |  
 | Affinities | Shadow / Darkness; Desolation |  
@@ -53,7 +53,7 @@ Where sources disagree on an intermediate value, the disagreement is noted rathe
 
 ### 1.2 Attributes (last exact quantified pre-timeskip snapshot)
 
-**Floor 95 currentization:** the level progression to Race 346 / Class 349 / Profession 343 is explicit, but the resulting native attribute totals, resource pools and unspent Free Points were not numerically reconciled in-scene. The values below remain the last exact pre-timeskip snapshot and must not be treated as current Floor-95 totals.
+**Floor 95 currentization:** the level progression to Race 346 / Class 350 / Profession 343 is explicit, but the resulting native attribute totals, resource pools and unspent Free Points were not numerically reconciled in-scene. The values below remain the last exact pre-timeskip snapshot and must not be treated as current Floor-95 totals.
 
 | Attribute | Current value |  
 |---|---:|  
