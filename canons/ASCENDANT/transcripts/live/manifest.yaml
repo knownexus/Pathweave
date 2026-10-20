@@ -3,16 +3,16 @@
 schema: pathweave-live-capture-manifest/v2
 canon: ASCENDANT
 capture_root: canons/ASCENDANT/transcripts/live/captures
-next_sequence: 25
-total_captures: 24
-total_messages: 491
+next_sequence: 26
+total_captures: 25
+total_messages: 522
 last_capture:
-  id: CAP-ASC-20261020-000024
-  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261020-000024.md
-  sha256: 827218c6bed2ee67f20ec8aec27e5cc953b05971a90a65792097123b5bc9dab1
+  id: CAP-ASC-20261020-000025
+  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261020-000025.md
+  sha256: 45548a893d7408bc1843b54d644c284ecfe87ec7f04fbccbd425853dc867781c
   message_count: 31
   overlap_with_previous: 0
 last_message:
-  role: USER
-  starts: "/Transcript"
-  ends: "/Transcript"
+  role: ASSISTANT
+  starts: "I’m grounding the live transcript-capture procedure first, then I’ll append and verify the capture in GitHub exactly as the project rules require."
+  ends: "I’m grounding the live transcript-capture procedure first, then I’ll append and verify the capture in GitHub exactly as the project rules require."
