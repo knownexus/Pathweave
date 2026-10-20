@@ -38,11 +38,12 @@ On invocation:
 5. Immediately read each selected package's manifest and the minimum shard(s) required to understand its full semantic content. A manifest/message-count read is routing only and never satisfies indexing by itself. Never scan unrelated historical transcripts or already-indexed packages merely to gain confidence.
 6. Complete the semantic work for the selected batch in this invocation. For each package:
    - add or extend the appropriate callback-index chunk using stable `TX-*` IDs and source locators;
+   - add an entry to `reference/FIGHT_INDEX.md` for every on-page fight in the package (duel, spar, battle, monster, trial, consenting combat test, ambush), with the next free `FIGHT-*` ID and exact start/end locators, per that file's header. Phill never maintains it by hand;
    - resolve a GAP only when the exact package evidence actually fills it, recording `resolved_by`;
    - record newly discovered canon-significant facts as PENDING ledger deltas with precise source provenance and affected-target hints;
    - do **not** promote those facts into stat sheets, Character Bible, Relationship Map, timeline, mechanics, mirrors or other long-term authority;
    - prepare that package's `semantic_index: done` transition only after all required derived outputs for that package are prepared.
-7. Land the selected batch as one coherent maintenance transaction on `main` under `00b` §10. The transaction must include `packages.yaml` plus every callback/GAP/ledger target changed by the batch. Use one pinned write base and expected-head semantics; reconcile rather than blind-retry if `main` moved.
+7. Land the selected batch as one coherent maintenance transaction on `main` under `00b` §10. The transaction must include `packages.yaml` plus every callback/GAP/ledger/fight-index target changed by the batch. Use one pinned write base and expected-head semantics; reconcile rather than blind-retry if `main` moved.
 8. Reread `packages.yaml` and every changed callback/GAP/ledger target from the resulting commit. Confirm each completed selected package is actually `semantic_index: done` and its required derived output is present.
 9. Only after step 8 may the command report SUCCESS. Report packages completed and the number still pending, briefly.
 10. If any blocker prevents steps 5–8 from completing, report FAILURE with the concrete blocker. Do not call manifest inspection, batch selection, analysis, preparation, or an uncommitted change set successful indexing.
