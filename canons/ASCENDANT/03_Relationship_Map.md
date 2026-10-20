@@ -710,3 +710,16 @@ Novi chose adoption and calls Phill **Dad** and Umbra **Mum**; Phill, Umbra and 
 At the Nevermore inn, Phill introduced Umbra to Mira, Art, Artemis and Eve as his girlfriend/partner and introduced Novi as his and Umbra's daughter. They discussed supporting Novi without imposing roles or overriding her autonomy. Art entered an aunt-like dynamic; Phill expressed his trust in Art with his daughter, while Umbra retained her own parental boundaries. Jake met Umbra and Novi; Novi called him **Uncle Jake** and he accepted that family framing. Villy was subsequently introduced in family/friend context; CP022 records the corrected replay as controlling. Do not infer private knowledge, consent or settled relationships beyond what was shared.
 
 Source: `ALT-CP-20261018-022`; surviving `TX-ASC-20261018-001` shards support the events through Jake. The later Villy introduction is recorded in CP022.
+
+---
+
+## ASCENDANT relationships — ALT-SYNC-20261020-024
+
+### Phill / Umbra / Novi & Aeon Clok
+Aeon met Novi at the Nevermore family gathering and learned directly that Umbra is Phill's girlfriend and Novi is Phill and Umbra's daughter. He checked that Novi's choice of independence and family was genuinely hers, accepted it, and congratulated them. Source: `TX-ASC-20261018-003` (callback chunk 033).
+
+### Phill & Mira — domestic partnership
+They used to take turns cooking. Mira is the strong everyday cook and Phill's trusted kitchen assistant when he bakes; her baking mishaps are affectionate running jokes. Source: `TX-ASC-20261018-004` (callback chunk 033).
+
+### Phill & Villy — Nightmare Domain trust
+Villy chose to test the domain to 99% and asked to stop; Phill stopped immediately, as agreed. Consent and the right to stop held throughout. Source: CP025, `CAP-ASC-20261020-000020`.

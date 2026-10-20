@@ -108,7 +108,7 @@ Where sources disagree on an intermediate value, the disagreement is noted rathe
 
 **Per-level progression used to reconcile this total:**
 
-- Relentless Hunter of Desolation (+60 Per/+40 Agi/+35 Str/+30 End/+25 Int/+25 Wis/+20 Will, +50 Free Points/level)
+- Relentless Hunter of Desolation (+60 Per/+40 Agi/+35 Str/+30 End/+25 Int/+25 Wis/+20 Will, +50 Free Points/level) — *pre-B-grade Class; per-level bonuses of the B-grade `[Relentless Hunter of the Living Principle]` (CP024) are not established.*
 - Crafter of Worthy Prey (+45 Wis/+40 Int/+35 Per/+30 Will/+25 Str/+20 Tough, +35 Free Points/level)
 - Human (C) (+18 all, +45 Free Points/level).
 
@@ -232,7 +232,9 @@ Phill cannot pull or tax arrows while they remain inside Jake's enchanted soulbo
 
 these are conservative mechanical deltas from ALT-CP-20261004-003. The checkpoint has a known exact-transcript coverage gap, so ALT-SYNC-20261004-003 is partial even though these recorded deltas are merged.
 
-### 1.4 Class skills — Relentless Hunter of Desolation
+### 1.4 Class skills — Relentless Hunter of the Living Principle (B-grade; evolved from Relentless Hunter of Desolation at CP024)
+
+**ALT-SYNC-20261020-024:** rows below are current except where marked as evolved. Full CP024 detail: section "CP024 verified current progression" near the end of this file.
 
 | Skill | Rarity | Function |  
 |---|---|---|  
@@ -245,11 +247,12 @@ these are conservative mechanical deltas from ALT-CP-20261004-003. The checkpoin
 | [Stride Through Cause and Connection] | TRANSCENDENT | Live ALT evolution of Divine [Stride Along the Paths Between]. Genuine relational connections remain valid movement routes, and sufficiently understood self-generated event/consequence relationships may also be deferred, relocated or routed through valid connections. Retained-source events may reconcile Phill to an established endpoint; sufficiently established severed-source consequences may persist independently. Does not create nonexistent action/force/consequence or bypass superior Records/authority, contradiction, non-separability or insufficient understanding. “A path is still not permission.” |
 | [Instincts of the Unwritten Hunt] | TRANSCENDENT | Evolved from its Mythical form during the post-Floor-100 Artemis support-hunt. Within what Phill can legitimately perceive, understand, process or know, observations, established principles, causal information, relational structures, active models, contradictions, uncertainties and sufficiently grounded predictions may organize into a continuously self-revising instinctive architecture. Relevant information can be prioritized/deprioritized, compared across models, distributed among cognitive processes, compressed into actionable instinct, and returned to deeper review when contradiction, uncertainty or changed context makes compression unreliable. Contradictory interpretations may remain simultaneously viable until evidence distinguishes them, and previously processed information may be recontextualized when relevance changes. It does **not** create knowledge, make false models true, add raw cognitive capacity, convert uncertainty into certainty, determine another person's choices, or read uncommitted choices. |  
 | [Unseen Hunter Beyond Notice] | MYTHICAL | Concealment separately attacks different observer/evidence channels (sight, mana, sound, scent, disturbance, continuity, informational priority); may generate plausible false evidence. Not absolute invisibility. |  
-| [Predator Without a Prescribed Hunt] | MYTHICAL | Preserves combat continuity across range/weapon/movement/stealth/magic/direct confrontation/environmental manipulation. The hunt determines the tool, not vice versa. |  
+| [The Hunt Has No Prescribed Form] | DIVINE | Evolved at CP024 from [Predator Without a Prescribed Hunt] (Mythical), the final C-grade choice. The Class may express a skill through a genuinely compatible combat medium where the original form is not fundamental; real prerequisites, authority, Records, relationships and load paths remain. |  
+| [The Hunt Proves Its Own Reach] | DIVINE | CP024: the missed level-320 choice [The Greater Prey Draws the Hunter Higher] (Sacred), selected and immediately evolved. Successful interactions with stronger prey can establish specific Proofs of Reach; demonstrated possibility is not automatic repeated success, and prey may adapt, defend or overpower. |  
 | [Desolation of the Supporting Link] | MYTHICAL | Evolved from [Desolation's Answer]. Given sufficient understanding, identifies relationships supporting a hostile phenomenon and shapes Desolation toward those dependencies. |  
 | [Continuity of the Hunt] | LEGENDARY | Evolved from [Seamless Hunt]. Reduces loss of timing/rhythm/intent/tactical continuity when switching weapons/Shadow/magic/stealth/direct combat. |  
 | [Wounds the Soul Remembers] | TRANSCENDENT | Evolved from [Wounds Without Belonging]. Makes a sufficiently established genuine wound part of the target's soulshape/restorative definition; see Section 1.3 for full limits and healing interaction. |  
-| [Night Without Horizon] | LEGENDARY | Broad Shadow battlefield shroud hostile to light, outside perception, foreign mana structures, and persistent hostile effects. |  
+| [Dominion of the Horizonless Hunt] | MYTHICAL | Evolved at CP024 from [Night Without Horizon] (Legendary: broad Shadow battlefield shroud hostile to light, outside perception, foreign mana structures and persistent hostile effects). The System catching up to manual shadow manipulation Phill had already developed; it did not create that manual work retroactively. |  
 | [Desolate Arcana] | LEGENDARY | Advanced manipulation/shaping of Desolation; powerful and flexible, still short of complete mastery of the concept. |  
 | [Arrow of Desolation] | LEGENDARY | Physical arrow as carrier for concentrated Desolation. |  
 | [Fangs of Desolation] | LEGENDARY | Contact-timed Desolation through the paired short swords; effective against compromised structures, reinforcement, wounds, linked chains. |  
@@ -651,7 +654,7 @@ Phill established persistent quasi-Soulbound set-synergy relationships and persi
 - F
 
 ### ALT-SYNC-20261003-001 — Floor 100 / post-run imported mechanics  
-- Phill remains Race **Human (C) 346**, Class **Relentless Hunter of Desolation 349**, Profession **Crafter of Worthy Prey 343**. No exact post-timeskip attribute/resource/free-point reconciliation is supplied by the promoted source.  
+- *(Superseded for Class by CP024: B-grade **Relentless Hunter of the Living Principle 350**.)* Phill remains Race **Human (C) 346**, Class **Relentless Hunter of Desolation 349**, Profession **Crafter of Worthy Prey 343**. No exact post-timeskip attribute/resource/free-point reconciliation is supplied by the promoted source.  
 - Confirmed Transcendence count remains **7**. No new Transcendence was granted on Floor 100; [Instincts of the Unwritten Hunt] remains Mythical.  
 - Floor 100 demonstrated additional **applications** of existing tools rather than granting new named skills: relational interception, broader Desolation projection, temporary sight/hearing→processing disruption, using [The Hunt Takes What Is Returned] with defensive commitment as leverage, and a finite collision-force redirection circuit with [Desolation of Connection]. These are techniques/applications unless a later System event explicitly names/evolves them.  
 - [Wounds the Soul Remembers] was successfully combined with real wounds created during Floor 100; no expansion beyond its existing genuine-wound/soulshape limits is inferred.  
@@ -705,7 +708,7 @@ loor-95 timeskip progression: Class **349**, Profession **343**, Race **346**.
 - Phill's comfortable consensual Eve/Nevermore weave bandwidth is approximately **0.10%** of Nevermore's total concurrent awareness. He may sort/hold a voluntarily shared slice without taking decision authority; Eve's choices remain Eve's. This is not passive dungeon access, omniscience, or authority over Nevermore.
 
 ## ALT-SYNC-20261012-013 — Scout/Tavian Floor-26 mechanical currentization
-- Phill's authoritative real progression remains **Human (C) 346 / Relentless Hunter of Desolation 349 / Crafter of Worthy Prey 343**, with **9 confirmed Transcendences** and **1,024 stable demonstrated cognitive threads**. No real Phill level, attribute, title, rarity, Free Point, resource-pool or Transcendence change is established by CP015.
+- *(Superseded for Class by CP024: B-grade **Relentless Hunter of the Living Principle 350**.)* Phill's authoritative real progression remains **Human (C) 346 / Relentless Hunter of Desolation 349 / Crafter of Worthy Prey 343**, with **9 confirmed Transcendences** and **1,024 stable demonstrated cognitive threads**. No real Phill level, attribute, title, rarity, Free Point, resource-pool or Transcendence change is established by CP015.
 - During the Floor-26 mouse cover, `[Shroud of the Primordial]` now presents **`Field mouse — Level 6`**. This is presentation-layer substitution only; the apparent promotion from Level 5 to Level 6 is not actual progression.
 - **Palimpsest Arcana — demonstrated structural vocabulary expansion:** after directly observing and understanding Tavian's Force structures, Phill reproduced bounded Force-like *behaviors* with his own Arcane mana: compact barriers, tiny floating planes/platforms, vector redirection, guided/curved projectiles, relative-position planes and low-force control effects. This is the existing learn-the-structure principle in action; it does **not** grant Force or Air affinity, Tavian's skill, staff conditioning, Records, conceptual dominion or authority.
 - Current mouse-scale equipment includes **Trailmouse Mantle — Rare** and **Trailmouse Provision Pouch — Uncommon**. The mantle is a self-sizing weather-resistant cloak with mild environmental protection, subtle anti-fall anchoring/grip, tiny inner pocket and Scout-chosen Liora ranger insignia. The pouch keeps a small quantity of ordinary food/gathered materials dry/fresh and has mild anti-loss anchoring. Neither is established as a meaningful C-grade combat amplifier.

@@ -11,9 +11,9 @@
 - Parent fork: ROOT (legacy `MAIN`) at `CP-20261002-004 / SYNC-20261002-003`
 - Last checkpoint ID: `ALT-CP-20261020-025`
 - Last successful **complete** safe-canon sync ID: `ALT-SYNC-20261018-020`
-- Latest sync attempt: `ALT-SYNC-20261020-023` (`PARTIAL — CP024/current-state and transcript routing durable; long-term mechanical/authority promotion intentionally pending where safe verified patching was not completed`)
+- Latest sync attempt: `ALT-SYNC-20261020-024` (`PARTIAL — CP023 Part-7/8 facts, CP024 and CP025 merged; ALT-INDEX-20261020-001 discoveries and GAP-bound CP023 items remain PENDING`)
 - Next checkpoint sequence: `026`
-- Pending/PARTIAL ASCENDANT checkpoints: `2` (`ALT-CP-20261018-023`, `ALT-CP-20261019-024`)
+- Pending/PARTIAL ASCENDANT checkpoints: `1` (`ALT-CP-20261018-023`, GAP-bound items only)
 - Pending coverage-repair items tracked by ledger: `8`
 - Pending coverage repairs: `ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVERAGE-REPAIR-20261007-002`, `ALT-COVERAGE-REPAIR-20261011-005` (older entries archived), `ALT-COVERAGE-REPAIR-20261018-010`, `ALT-COVERAGE-REPAIR-20261018-011`, `ALT-COVERAGE-REPAIR-20261018-012`, `ALT-COVERAGE-REPAIR-20261019-013`, `ALT-COVERAGE-REPAIR-20261019-014`.
 
@@ -36,8 +36,8 @@ Do not promote or elaborate without exact repair source:
 - Prototype intent-locked phasing armour demonstrated selective covered-region phasing; exact final name/rarity/set/costs remain unset.
 - A secure voluntary Court family-day concept was proposed and supported in principle with strict privacy/operational separation; it is not implemented policy.
 
-### Exact Part-7/8 facts still PENDING higher-authority promotion
-Exact source exists, but higher-authority files were not safely currentized in sync021 and remain pending rather than being silently treated as absent:
+### Exact Part-7/8 facts — MERGED via `ALT-SYNC-20261020-024`
+Promoted to the Character Bible living-state block, Relationship Map and Timeline:
 - `TX-ASC-20261018-003`: Aeon met Novi, learned directly that Umbra is Phill's girlfriend and Novi is Phill/Umbra's daughter, and checked/accepted that Novi's independence/family choice was genuinely hers rather than coerced.
 - `TX-ASC-20261018-004`: established Phill/Mira domestic cooking/baking history, French omelette and cinnamon-roll habits, Mira's strong ordinary cooking/chaotic baking and kitchen-assistant role, and sourdough succession **Jerry → Michel → Geoffrey Osmund Omberton III**, with GOO 3 representing roughly eight years of iteration and a written reproducible recipe/process.
 
@@ -79,7 +79,7 @@ Exact literal text after Part 13's final recoverable transcript-progress message
 
 ## ALT-CP-20261019-024 — B-grade breakthrough, flight/proxy architecture and sushi lunch
 **Date/session label:** 2026-10-19 post-Artemis spar / progression / flight-race / lunch continuation
-**Status:** `PARTIAL` under `ALT-SYNC-20261019-022`
+**Status:** `MERGED` via `ALT-SYNC-20261020-024` (previously PARTIAL under `ALT-SYNC-20261019-022`)
 **Previous checkpoint:** `ALT-CP-20261018-023` (PARTIAL)
 **Current-state authority:** `00_CURRENT_STATE.md` contains the durable resume state and the exact changed-field overrides until safe long-term promotion is completed.
 **Transcript evidence:** Part 13 is exact through the final-C selection and `/transcript` progress messages; `GAP-ASC-20261019-002` covers the unavailable literal middle span; Part 14 resumes exact at the restaurant-door turn and preserves the lunch tail through `[[sync]]`.
@@ -188,7 +188,7 @@ This sync is **PARTIAL, not COMPLETE**. The current endpoint, CP024 semantics, t
 ---
 
 ## ALT-CP-20261020-025 — Villy domain testing and recovery-room endpoint
-**Status:** PENDING / PARTIAL. **Transcript:** verified CAP-ASC-20261020-000020; preceding exact text not fully available in this chat. **Current state:** latest 00_CURRENT_STATE.md endpoint. Villy voluntarily tested Phill's Nightmare Domain up to 99% and requested stop, which Phill honored immediately. Artemis voluntarily stopped at 85%. Phill disclosed to those present that he alone self-tested 100% for three subjective days, motivated by building an experiential safeguard against future vengeance; only Artemis knows the detailed 100% effect. The last in-character exchange is Villy asking Phill to elaborate on the “final boss Phill” origin. Preserve the knowledge boundary and no invented backstory. **Targets:** current state, Character Bible/relationship knowledge boundaries if relevant, domain mechanics reference, timeline. Pending safe promotion.
+**Status:** MERGED via `ALT-SYNC-20261020-024`. **Transcript:** verified CAP-ASC-20261020-000020; preceding exact text not fully available in this chat. **Current state:** latest 00_CURRENT_STATE.md endpoint. Villy voluntarily tested Phill's Nightmare Domain up to 99% and requested stop, which Phill honored immediately. Artemis voluntarily stopped at 85%. Phill disclosed to those present that he alone self-tested 100% for three subjective days, motivated by building an experiential safeguard against future vengeance; only Artemis knows the detailed 100% effect. The last in-character exchange is Villy asking Phill to elaborate on the “final boss Phill” origin. Preserve the knowledge boundary and no invented backstory. **Targets:** current state, Character Bible/relationship knowledge boundaries if relevant, domain mechanics reference, timeline. Pending safe promotion.
 
 ## ALT-SYNC-20261020-023 — synchronization attempt
 **Status:** PARTIAL. Verified immutable transcript capture CAP-ASC-20261020-000020 and checkpoint state/ledger; long-term authority promotion and pending transcript-package semantic indexing are not represented as complete. Preserve prior CP023 and CP024 PARTIAL entries and all provenance gaps. Do not mark entries MERGED without source-level verified updates.
@@ -199,3 +199,22 @@ The explicit CP024 B-grade Class level, Race/Profession levels, skill evolutions
 
 ## ALT-INDEX-20261020-001 — transcript-index discoveries
 **Status:** PENDING. Indexing of the 28-package backlog (`TX-ASC-20261018-005` … `TX-ASC-20261020-001`; callback chunks 034–045) found 109 canon-significant facts not yet recorded anywhere. They are listed with exact source locators and target files in `transcripts/index_discoveries/ALT-INDEX-20261020-001.md`, which is part of this entry. Promote them through `[[sync]]` under `00b` §12 (whole items, authority order, MERGED per step 9); items marked uncertain need their source reopened first. No item is promoted by this entry.
+
+## ALT-SYNC-20261020-024 — CP023 Part 7/8, CP024 and CP025 promotion
+**Status:** `PARTIAL` (bounded run under `00b` §12 steps 4 and 9).
+
+**MERGED in this sync:**
+- **CP023 exact Part-7/8 facts:** Aeon/Novi and the Phill/Mira domestic history. These are now in the Character Bible living-state block, the Relationship Map and the Timeline. CP023 itself stays PARTIAL for its GAP-bound items only.
+- **ALT-CP-20261019-024:** the stat sheet, `07b` and the Timeline already carried the facts (SYNC023). This sync replaced or superseded the stale current-state lines found by searching:
+  - the File 02 class-skill table (evolved rows) and two older "remains 349" notes;
+  - the Character Bible Phill status;
+  - the `07b` Desolation note;
+  - Phill's mirror sheet.
+- **ALT-CP-20261020-025:** domain facts were already in `07b` and the Timeline. The knowledge boundaries (self-test known to those present; precise 100% effect known only to Artemis), Villy's 99% test and Artemis's 85% stop are now in the Character Bible and Relationship Map.
+
+**Still PENDING:**
+- `ALT-INDEX-20261020-001` (109 indexed discoveries);
+- CP023's GAP-bound glaive, armour, Caleb and family-day items;
+- the coverage repairs listed in the metadata.
+
+`ALT-SYNC-20261018-020` remains the last complete sync.
