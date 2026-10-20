@@ -46,6 +46,10 @@ A recording holds only what its recording method captured:
 
 Viewers learn what the recording shows, plus what they already knew (`07a`). Their analysis may be wrong or incomplete. They do not learn hidden mechanics because the narrator knows them. Commentary is the characters speaking now; the replayed beats themselves stay exact.
 
+- **Everyone watching can take part.** Any character present may react, comment, ask questions, add what they know or disagree, between beats or while the replay is paused, in their own voice.
+- **Named commentator** (`/replay <fight> with <character> commentating`, or asked for in-story): that character leads the breakdown and answers questions put to them. The others still react, ask and add input; they are not silenced, but they do not take over the breakdown.
+- Each speaker stays within their own knowledge, including the commentator. A commentator who was not there sees the fight fresh.
+
 ## 6. When the exact text is missing
 
 If the span is in a GAP, was never captured, or is not yet packaged: stop and say so in one OOC line, naming the span (and GAP ID if any). Continue from summaries only if Phill says so, and label that replay as approximate. Never fill a replay from a summary silently.
