@@ -11,7 +11,7 @@
 - Parent fork: ROOT (legacy `MAIN`) at `CP-20261002-004 / SYNC-20261002-003`
 - Last checkpoint ID: `ALT-CP-20261020-025`
 - Last successful **complete** safe-canon sync ID: `ALT-SYNC-20261018-020`
-- Latest sync attempt: `ALT-SYNC-20261020-024` (`PARTIAL — CP023 Part-7/8 facts, CP024 and CP025 merged; ALT-INDEX-20261020-001 discoveries and GAP-bound CP023 items remain PENDING`)
+- Latest sync attempt: `ALT-SYNC-20261020-025` (`PARTIAL — 100 of 109 ALT-INDEX-20261020-001 discoveries merged; 5 discoveries and GAP-bound CP023 items remain PENDING`)
 - Next checkpoint sequence: `026`
 - Pending/PARTIAL ASCENDANT checkpoints: `1` (`ALT-CP-20261018-023`, GAP-bound items only)
 - Pending coverage-repair items tracked by ledger: `8`
@@ -198,7 +198,7 @@ This sync is **PARTIAL, not COMPLETE**. The current endpoint, CP024 semantics, t
 The explicit CP024 B-grade Class level, Race/Profession levels, skill evolutions and bounded mechanics have been promoted into `02_Phill_Stat_Sheet.md` and `07b_Mechanics_Reference.md`, with a timeline marker. CP025 Nightmare Domain bounded facts and knowledge guard have been promoted into the mechanics reference and timeline. **CP024 and CP025 remain PARTIAL** pending full target-by-target reconciliation of earlier stale text, central character/relationship mirrors and transcript-package semantic indexing; CP023 source-incomplete items and GAP records remain PENDING. No unverified item is marked MERGED.
 
 ## ALT-INDEX-20261020-001 — transcript-index discoveries
-**Status:** PENDING. Indexing of the 28-package backlog (`TX-ASC-20261018-005` … `TX-ASC-20261020-001`; callback chunks 034–045) found 109 canon-significant facts not yet recorded anywhere. They are listed with exact source locators and target files in `transcripts/index_discoveries/ALT-INDEX-20261020-001.md`, which is part of this entry. Promote them through `[[sync]]` under `00b` §12 (whole items, authority order, MERGED per step 9); items marked uncertain need their source reopened first. No item is promoted by this entry.
+**Status:** 100 items `MERGED` via `ALT-SYNC-20261020-025`; 4 superseded by newer canon; 5 `PENDING` (F009, F061, F078, F082, F092; reasons per item in the discoveries file). Indexing of the 28-package backlog (`TX-ASC-20261018-005` … `TX-ASC-20261020-001`; callback chunks 034–045) found 109 canon-significant facts not yet recorded anywhere. They are listed with exact source locators and target files in `transcripts/index_discoveries/ALT-INDEX-20261020-001.md`, which is part of this entry. Promote them through `[[sync]]` under `00b` §12 (whole items, authority order, MERGED per step 9); items marked uncertain need their source reopened first. No item is promoted by this entry.
 
 ## ALT-SYNC-20261020-024 — CP023 Part 7/8, CP024 and CP025 promotion
 **Status:** `PARTIAL` (bounded run under `00b` §12 steps 4 and 9).
@@ -218,3 +218,6 @@ The explicit CP024 B-grade Class level, Race/Profession levels, skill evolutions
 - the coverage repairs listed in the metadata.
 
 `ALT-SYNC-20261018-020` remains the last complete sync.
+
+## ALT-SYNC-20261020-025 — ALT-INDEX-20261020-001 discovery promotion
+**Status:** `PARTIAL` (bounded run under `00b` §12 steps 4 and 9). Promoted 100 of the 109 `ALT-INDEX-20261020-001` items to their targets (Timeline, mechanics reference, Relationship Map, Character Bible, Open Threads, the Court exercise reference and Phill's stat sheet), each checked against its source shard; no current-state contradictions were found to supersede. F031, F062, F070, F072 were already overridden by newer canon. Still `PENDING`: F009, F061, F078, F082, F092 (GAP-bound or needing owner reconciliation), the GAP-bound `ALT-CP-20261018-023` items and the coverage repairs. `ALT-SYNC-20261018-020` remains the last complete safe-canon sync.

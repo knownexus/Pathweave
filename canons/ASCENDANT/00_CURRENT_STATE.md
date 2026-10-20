@@ -3,7 +3,7 @@
 **BRANCH GUARD:** ASCENDANT persistent canon only. Never use this state to update ROOT.
 
 **Current checkpoint:** `ALT-CP-20261020-025`  
-**Latest sync attempt:** `ALT-SYNC-20261020-024` — `PARTIAL` (CP024/CP025 and CP023 Part-7/8 merged)  
+**Latest sync attempt:** `ALT-SYNC-20261020-025` — `PARTIAL` (100 of 109 index discoveries merged)  
 **Last complete safe-canon sync:** `ALT-SYNC-20261018-020`  
 **Scene status:** paused OOC by `[[sync]]`; do not advance the story as part of maintenance.  
 **Transcript capture:** immutable `CAP-*` files under `transcripts/live/captures/` (legacy spools are frozen).
@@ -220,17 +220,9 @@ Do not silently promote or elaborate the compacted Part8→Part9 facts without e
 
 The exact source-complete undercover Court Academy plan is already promoted separately in `reference/Court_of_Shadows_Undercover_Recruit_Exercise.md`.
 
-### Exact Part7/8 facts awaiting higher-authority promotion
+### Promoted since this checkpoint
 
-Exact sources exist for:
-- Aeon's meeting with Novi and direct learning that Umbra is Phill's girlfriend and Novi is Phill/Umbra's daughter, including Aeon's autonomy check;
-- Phill/Mira domestic cooking/baking history and the sourdough line `Jerry → Michel → Geoffrey Osmund Omberton III`.
-
-If not yet promoted to their higher-authority long-term files, preserve these as pending rather than treating them as absent or inventing detail beyond the exact sources.
-
-### Current-session long-term mechanical promotion
-
-The new B-grade Class/current skill facts above are durable at this checkpoint. Until `02_Phill_Stat_Sheet.md` and the relevant mechanics reference are safely updated and verified, this current state / PENDING ledger entry overrides their stale exact rows for the fields changed here.
+The exact Part 7/8 facts and the B-grade Class/skill rows were merged into their long-term files by `ALT-SYNC-20261020-024`; transcript-index discoveries by `ALT-SYNC-20261020-025` (remaining items: `transcripts/index_discoveries/ALT-INDEX-20261020-001.md`).
 
 ## Transcript provenance
 
