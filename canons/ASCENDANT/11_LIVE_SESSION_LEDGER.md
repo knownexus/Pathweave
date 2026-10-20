@@ -9,10 +9,10 @@
 ## Ledger Metadata
 - Branch ID: `ASCENDANT` (legacy ID: `ALT`)
 - Parent fork: ROOT (legacy `MAIN`) at `CP-20261002-004 / SYNC-20261002-003`
-- Last checkpoint ID: `ALT-CP-20261019-024`
+- Last checkpoint ID: `ALT-CP-20261020-025`
 - Last successful **complete** safe-canon sync ID: `ALT-SYNC-20261018-020`
-- Latest sync attempt: `ALT-SYNC-20261019-022` (`PARTIAL — CP024/current-state and transcript routing durable; long-term mechanical/authority promotion intentionally pending where safe verified patching was not completed`)
-- Next checkpoint sequence: `025`
+- Latest sync attempt: `ALT-SYNC-20261020-023` (`PARTIAL — CP024/current-state and transcript routing durable; long-term mechanical/authority promotion intentionally pending where safe verified patching was not completed`)
+- Next checkpoint sequence: `026`
 - Pending/PARTIAL ASCENDANT checkpoints: `2` (`ALT-CP-20261018-023`, `ALT-CP-20261019-024`)
 - Pending coverage-repair items tracked by ledger: `8`
 - Pending coverage repairs: `ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVERAGE-REPAIR-20261007-002`, `ALT-COVERAGE-REPAIR-20261011-005` (older entries archived), `ALT-COVERAGE-REPAIR-20261018-010`, `ALT-COVERAGE-REPAIR-20261018-011`, `ALT-COVERAGE-REPAIR-20261018-012`, `ALT-COVERAGE-REPAIR-20261019-013`, `ALT-COVERAGE-REPAIR-20261019-014`.
@@ -183,3 +183,12 @@ Do not mark CP024 fully MERGED until those targets are safely written and reread
 
 ### Classification
 This sync is **PARTIAL, not COMPLETE**. The current endpoint, CP024 semantics, transcript provenance/routing and maintenance ledger are durable; uncertain/source-incomplete items are preserved rather than laundered into authority, and broad higher-authority mechanical/relationship/timeline files are not claimed current without safe write-and-reread verification.
+
+
+---
+
+## ALT-CP-20261020-025 — Villy domain testing and recovery-room endpoint
+**Status:** PENDING / PARTIAL. **Transcript:** verified CAP-ASC-20261020-000020; preceding exact text not fully available in this chat. **Current state:** latest 00_CURRENT_STATE.md endpoint. Villy voluntarily tested Phill's Nightmare Domain up to 99% and requested stop, which Phill honored immediately. Artemis voluntarily stopped at 85%. Phill disclosed to those present that he alone self-tested 100% for three subjective days, motivated by building an experiential safeguard against future vengeance; only Artemis knows the detailed 100% effect. The last in-character exchange is Villy asking Phill to elaborate on the “final boss Phill” origin. Preserve the knowledge boundary and no invented backstory. **Targets:** current state, Character Bible/relationship knowledge boundaries if relevant, domain mechanics reference, timeline. Pending safe promotion.
+
+## ALT-SYNC-20261020-023 — synchronization attempt
+**Status:** PARTIAL. Verified immutable transcript capture CAP-ASC-20261020-000020 and checkpoint state/ledger; long-term authority promotion and pending transcript-package semantic indexing are not represented as complete. Preserve prior CP023 and CP024 PARTIAL entries and all provenance gaps. Do not mark entries MERGED without source-level verified updates.
