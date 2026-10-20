@@ -4,7 +4,20 @@ canon: ASCENDANT
 status: unresolved
 date_recorded: 2026-10-19
 coverage_repair: ALT-COVERAGE-REPAIR-20261019-013
-meaning: Exact visible text of the prior /transcript operation's final assistant completion message is unavailable. Part 12 ends with the preceding visible capture-progress message; Part 13 begins with a provenance receipt and then resumes exact text at the next user message.
+meaning: The substantive literal bridge between frozen legacy transcript Parts 12 and 13 has now been recovered from an owner-supplied exact chat export. The recovered source begins with Phill departing Caleb and returning to the Nevermore inn, preserves the Academy memory-restriction discussion plus the Jake and Artemis shadow-armour fights/debrief, and ends with Phill reaching class level 350, the evolution challenge completing, and [Night Without Horizon] evolving immediately before Part 13 resumes. This GAP remains formally unresolved only until the recovered source is promoted to a stable TX package and its exact boundary/overlap is registered during sync.
 source_receipt: canons/ASCENDANT/12_LIVE_RAW_TRANSCRIPT_PART13.md
 first_exact_recoverable_text: "I think that was the skill catching up..."
-repair_rule: Import only a later exact chat export/source that contains the missing assistant completion message and its surrounding order. Never reconstruct literal text from runtime summaries, checkpoint prose, commit summaries or canon memory.
+source_recovered: true
+recovered_source_receipt: canons/ASCENDANT/transcript_archive/source_imports/2026-10-19/README_Write_Academy_Boundaries_Part12_to_Part13.md
+recovered_source_parts:
+  - canons/ASCENDANT/transcript_archive/source_imports/2026-10-19/Write_Academy_Boundaries_Part12_to_Part13.md.xz.b64.part01
+  - canons/ASCENDANT/transcript_archive/source_imports/2026-10-19/Write_Academy_Boundaries_Part12_to_Part13.md.xz.b64.part02
+  - canons/ASCENDANT/transcript_archive/source_imports/2026-10-19/Write_Academy_Boundaries_Part12_to_Part13.md.xz.b64.part03
+  - canons/ASCENDANT/transcript_archive/source_imports/2026-10-19/Write_Academy_Boundaries_Part12_to_Part13.md.xz.b64.part04
+  - canons/ASCENDANT/transcript_archive/source_imports/2026-10-19/Write_Academy_Boundaries_Part12_to_Part13.md.xz.b64.part05
+  - canons/ASCENDANT/transcript_archive/source_imports/2026-10-19/Write_Academy_Boundaries_Part12_to_Part13.md.xz.b64.part06
+recovered_source_raw_sha256: bc34d9fd82df331a6d83d691273c67197196623aa55a74a1e7c28f94caf4fd31
+recovered_source_raw_bytes: 151951
+recovered_source_declared_messages: 366
+package_status: pending
+repair_rule: Promote only this exact owner-supplied source (or a fuller exact source with proven overlap) into stable transcript packaging. Never reconstruct literal text from runtime summaries, checkpoint prose, commit summaries or canon memory.
