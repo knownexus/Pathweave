@@ -1,0 +1,20 @@
+# 050 — ASCENDANT: Shadow-armour fight replay and Artemis commentary (20 October 2026)
+
+Source: immutable transcript packages `TX-ASC-20261020-002` (messages 0001–0032), `TX-ASC-20261020-003` (0001–0022), `TX-ASC-20261020-004` (0001–0026). Each package has one `shard-001_messages-0001-XXXX.md` under `canons/ASCENDANT/transcripts/sessions/2026-10-20/<TX-ID>/`. These are recorded replay/commentary, **not** evidence of a new live combat event; exact wording belongs to the source shards. The replay may contain narration distinct from the original historical fight; do not treat replay embellishment as independent historical fact.
+
+## Callback routes
+
+- **Jake's first shadow-armour rounds and tactical analysis** — `TX-ASC-20261020-002`, messages 0001–0016. Jake tests range, gets cratered, adjusts to shadow-stepping, armour spikes, layered arrival threats and spatial denial. Jake, Villy, Mira, Umbra, Novi, Art and Artemis comment. Retrieve source for exact blow order or dialogue.
+- **Phill's playful escalation / Jake commentary** — `TX-ASC-20261020-002`, messages 0017–0028. Phill responds to Jake's challenges, smiles, and teases the forthcoming Artemis fight; Villy learns the context.
+- **Replay routing and Artemis volunteering** — `TX-ASC-20261020-002`, messages 0029–0050 (within package's 32 messages: the actual ordinal span is 0015–0025). A `/reload` and `/replay FIGHT-ASC-0176` select the historical replay with Artemis commentating. The replay is the cited evidence, not a newly performed fight.
+- **Artemis replay, shadow pillars and bow duplicate** — `TX-ASC-20261020-002`, messages 0025–0032; `TX-ASC-20261020-003`, messages 0012–0022. Artemis confronts multiple shadow warriors, regenerative pillars, a bow-wielding duplicate and layered threats. She shifts from reacting to attacks toward attacking the fight's structure.
+- **Mutual enthusiasm and rematch banter** — `TX-ASC-20261020-003`, messages 0002–0012. Phill says this was an exciting new kind of fight; Artemis agrees, enjoys the challenge, and wants a rematch where both adapt.
+- **Artemis versus causality/phasing and battlefield authority** — `TX-ASC-20261020-003`, messages 0013–0022; `TX-ASC-20261020-004`, messages 0008–0020. Replay includes a phased greatsword, wound persistence, shadow-domain attacks, Artemis's attempts to understand the rules and resist the domain. Consult original fight source for literal historical accuracy.
+- **Phill identifies Artemis's test-theory habit** — `TX-ASC-20261020-004`, messages 0002–0008. Phill explains that after an unexpected attack Artemis seeks to verify her new model, creating an opening for him to change the problem; Artemis accepts the observation and explicitly intends to correct the tactical habit. Phill says he offers criticism to improve future fights, not mock or exploit her.
+- **Recording-visibility correction** — `TX-ASC-20261020-004`, messages 0010–0012. Phill clarifies that current replay viewers can see Artemis inside the dark dome even though original spectators could not. This is a playback-only visibility distinction.
+- **Domain finish, surrender and recovery** — `TX-ASC-20261020-004`, messages 0012–0022. Replay commentary describes escalating domain pressure, Artemis conceding, removal of the wound effect, and post-fight concern and embrace.
+- **Post-replay affection** — `TX-ASC-20261020-004`, messages 0023–0026. Phill kisses Artemis and calls her silly, brave and battle-crazed Luthien; Artemis returns the affection and concedes the humour in asking to repeat the greatsword impalement.
+
+## Scope and uncertainty
+
+This index is a retrieval aid. Dialogue in replay and current-room commentary should not be conflated; mechanically extravagant replay details require corroboration from the original fight and authority files before promotion. The tactical observation, replay-visibility correction and affectionate banter are directly visible in the indexed packages. No GAP is marked resolved by these three captures because no specific GAP coverage was independently established.
