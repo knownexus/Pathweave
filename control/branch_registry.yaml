@@ -2,6 +2,8 @@ project: Pathweave
 primary: ASCENDANT
 repository: knownexus/Pathweave
 canonical_ref: main
+maintenance:
+  transcript_indexing_and_resumable_sync: control/00h_Transcript_Semantic_Indexing_and_Resumable_Sync.md
 branches:
   ROOT:
     path: canons/ROOT
