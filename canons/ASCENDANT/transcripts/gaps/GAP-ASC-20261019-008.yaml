@@ -1,0 +1,16 @@
+schema: pathweave-transcript-gap/v1
+gap_id: GAP-ASC-20261019-008
+canon: ASCENDANT
+status: resolved
+date_recorded: 2026-10-20
+coverage_repair: none (never registered before repair; found by ALT-INDEX-20261020-001 items F082b and F092)
+meaning: Story text after Artemis's "recreational staring enthusiast" line (TX-ASC-20261019-019, CAP-ASC-20261019-000015) and before Phill's "*i take a few steps towards the scones*" (TX-ASC-20261019-020 msg 0001, CAP-ASC-20261019-000016). Covers the end of the 85% domain test and the anti-aggression barrier's activation. The reply to the user's final "Try again" /transcript request in CAP15 is maintenance and is not part of this repair.
+last_exact_before_gap: "Though I suppose I should be concerned that apparently I have been dating a recreational staring enthusiast."
+first_exact_recoverable_text: "*i take a few steps towards the scones*"
+resolution_rule: exact source only; never reconstruct missing literal text from canon prose, summaries, memory, or plausibility
+resolved_by: TX-ASC-20261019-025
+resolved_source: canons/ASCENDANT/transcripts/sessions/2026-10-19/TX-ASC-20261019-025/manifest.yaml
+resolution_note: |
+  Owner-supplied chat export (2026-10-20), 12 messages from "((resuming))" to Artemis's "Because I am
+  suddenly very comfortable waiting." The copy flattened assistant line breaks and italics, and the
+  first message's "**You**:" label was added on import; the wording is exact.

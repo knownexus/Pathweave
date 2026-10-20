@@ -91,6 +91,7 @@
 | [044](044_ASCENDANT_Live_Capture_CAP018.md) | `TX-ASC-20261019-022` | Villy first language, whatever the fuck language Villy uses, Abyssal exam, Draconic, Fus Ro Dah, Skyrim, comparative phonology, fangs to teeth, Draconic dialect | indexed |
 | [045](045_ASCENDANT_Live_Captures_CAP019_to_CAP020.md) | `TX-ASC-20261019-023`, `TX-ASC-20261020-001` | Villy, Nightmare Domain, Phill's output percentage, first big step, 70 limit Jake/Mira/Art, 75 cliff, 80 blindness, 85, 90 total sensory loss | indexed |
 | [046](046_ASCENDANT_Gap_Repair_CAP014_to_CAP015.md) | `TX-ASC-20261019-024` | gap repair GAP-ASC-20261019-007: Phill tells Artemis the weaker version was used on Umbra, full 100 only on himself | indexed |
+| [047](047_ASCENDANT_Gap_Repair_CAP015_to_CAP016.md) | `TX-ASC-20261019-025` | gap repair GAP-ASC-20261019-008: Artemis stops at 85, dome ends, anti-aggression barrier (no-Artemis zone), hot chocolate bet | indexed |
 
 ## Retrieval categories
 
