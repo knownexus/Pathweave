@@ -63,6 +63,8 @@ High-value common-ancestry package:
 | 043 | `TX-ASC-20261019-024` | 2026-10-19 | ASCENDANT gap repair CAP-ASC-20261019-000014 to 000015 (Artemis, 100% use on Umbra) | 2 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; fills `GAP-ASC-20261019-007`; semantic index done (callback chunk 046) |
 | 044 | `TX-ASC-20261019-025` | 2026-10-19 | ASCENDANT gap repair CAP-ASC-20261019-000015 to 000016 (domain ends, anti-aggression barrier) | 12 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; fills `GAP-ASC-20261019-008`; semantic index done (callback chunk 047) |
 
+Recovered exact source awaiting stable TX-package promotion: `transcript_archive/source_imports/2026-10-19/README_Write_Academy_Boundaries_Part12_to_Part13.md` records the owner-supplied `Write Academy Boundaries` export that bridges Parts 12→13 and supplies the substantive literal span tracked by `GAP-ASC-20261019-001`.
+
 Resolve each package through `transcripts/packages.yaml`, then read that package's `manifest.yaml`. The package manifest is the source-of-truth for normalized payload filenames, original/source paths, ordering, byte sizes and integrity metadata.
 
 ## Legacy live spool chain — frozen at immutable-capture cutover
@@ -81,8 +83,8 @@ The historical spool chain remains exact transcript evidence. At the immutable l
 10. `12_LIVE_RAW_TRANSCRIPT_PART9.md` — preserved prior active spool. It begins with `GAP-ASC-20261018-001` provenance and preserves the exact recoverable Court-academy undercover-recruit discussion.
 11. `12_LIVE_RAW_TRANSCRIPT_PART10.md` — preserved prior active spool.
 12. `12_LIVE_RAW_TRANSCRIPT_PART11.md` — preserved prior active spool.
-13. `12_LIVE_RAW_TRANSCRIPT_PART12.md` — preserved prior active spool.
-14. `12_LIVE_RAW_TRANSCRIPT_PART13.md` — preserved prior active spool. It begins after `GAP-ASC-20261019-001`, resumes exact text at `I think that was the skill catching up...`, preserves the exact final-C skill-selection sequence including `[The Hunt Proves Its Own Reach] (DIVINE)`, and ends with the visible `/transcript` capture-progress message. The unavailable completion message is not reconstructed.
+13. `12_LIVE_RAW_TRANSCRIPT_PART12.md` — preserved prior active spool. The exact owner-supplied bridge after its recoverable tail is archived under `transcript_archive/source_imports/2026-10-19/README_Write_Academy_Boundaries_Part12_to_Part13.md` pending stable TX-package promotion.
+14. `12_LIVE_RAW_TRANSCRIPT_PART13.md` — preserved prior active spool. Its leading `GAP-ASC-20261019-001` receipt is retained as historical provenance, but the substantive Parts 12→13 bridge is now available from the recovered `Write Academy Boundaries` exact source. Part 13 itself resumes exact text at `I think that was the skill catching up...`, preserves the exact final-C skill-selection sequence including `[The Hunt Proves Its Own Reach] (DIVINE)`, and ends with the visible `/transcript` capture-progress message.
 15. `12_LIVE_RAW_TRANSCRIPT_PART14.md` — preserved prior active spool. It begins with `GAP-ASC-20261019-002` provenance, resumes exact text at `*i walk through the door, holding Artemis' hand*`, and preserves the recoverable sushi-restaurant, Sylphie-race and mobile-spectator tail through the second visible `/transcript` capture-progress boundary.
 16. `12_LIVE_RAW_TRANSCRIPT_PART15.md` — preserved prior active spool. It begins after `GAP-ASC-20261019-003`, resumes exact text at `*i active my boosting skill to full*`, and preserves the recoverable Jake mountain-impact / causal-perception-sharing scene through the prior `/transcript` maintenance progress boundary.
 17. `12_LIVE_RAW_TRANSCRIPT_PART16.md` — preserved prior active spool. It begins after `GAP-ASC-20261019-004`, resumes exact text at `*with everyone able to now see, I do a series of demonstrations...*`, and preserves the recoverable causal-perception demonstrations, anti-assassin discussion and live Court infiltration-training proposal through the prior `/transcript` maintenance progress messages.
@@ -113,7 +115,7 @@ Each verified `CAP-*` file is immediate immutable transcript evidence. `/transcr
 | `GAP-ASC-20261016-001` | **resolved by `TX-ASC-20261016-001`** | formerly missing CP016→CP017 compacted intervals |
 | `GAP-ASC-20261018-001` | unresolved | `ALT-COVERAGE-REPAIR-20261018-011`: compacted continuation between final captured Part-8 boundary and first exact Part-9 message |
 | `GAP-ASC-20261018-002` | unresolved | `ALT-COVERAGE-REPAIR-20261018-012`: compacted continuation between Part-6 `/transcript` boundary and first exact Part-7 message |
-| `GAP-ASC-20261019-001` | unresolved | `ALT-COVERAGE-REPAIR-20261019-013`: exact visible final completion message from the prior `/transcript` operation is unavailable; Part 13 resumes at the next exact user message |
+| `GAP-ASC-20261019-001` | **exact source recovered; TX promotion pending** | `ALT-COVERAGE-REPAIR-20261019-013`: owner-supplied `Write Academy Boundaries` export supplies the substantive Parts 12→13 bridge; source archived and hashed, pending stable package/overlap registration at sync |
 | `GAP-ASC-20261019-002` | unresolved | `ALT-COVERAGE-REPAIR-20261019-014`: exact visible span after Part 13 and before the first exact Part-14 restaurant message is unavailable; semantic checkpoint facts may be used as canon, but literal dialogue/narration may not be reconstructed |
 | `GAP-ASC-20261019-003` | unresolved | `ALT-COVERAGE-REPAIR-20261019-015`: exact visible span after Part 14's final recoverable `/transcript` progress message and before the first exact Part-15 message is unavailable; it includes the prior completion confirmation plus two subsequent RP exchanges and must not be reconstructed |
 | `GAP-ASC-20261019-004` | unresolved | `ALT-COVERAGE-REPAIR-20261019-016`: exact visible text after Part 15's final recoverable `/transcript` progress message and before the first exact Part-16 message is unavailable; the missing span is the prior `/transcript` completion confirmation and must not be reconstructed |
@@ -124,7 +126,7 @@ Gap records live under `transcripts/gaps/`. A gap record is provenance only and 
 
 Former CP009→CP010 and CP010→CP011 GAP markers are repaired by `TX-ASC-20261010-001`; the former CP015→CP016 / Floor 27–31 gap is repaired by `TX-ASC-20261015-001`; the former CP016→CP017 intervals are repaired by `TX-ASC-20261016-001`; and the later `ALT-COVERAGE-REPAIR-20261017-009` source-availability gap is repaired by `TX-ASC-20261018-002`.
 
-`GAP-ASC-20261018-001`, `GAP-ASC-20261018-002`, `GAP-ASC-20261019-001`, `GAP-ASC-20261019-002`, `GAP-ASC-20261019-003`, `GAP-ASC-20261019-004`, and `GAP-ASC-20261019-005` remain unresolved. They may be repaired only by exact sources/exports covering their respective missing spans; checkpoint summaries, canon prose and generated memory must never be used to reconstruct literal dialogue.
+`GAP-ASC-20261018-001`, `GAP-ASC-20261018-002`, `GAP-ASC-20261019-002`, `GAP-ASC-20261019-003`, `GAP-ASC-20261019-004`, and `GAP-ASC-20261019-005` still lack exact recovered source. `GAP-ASC-20261019-001` now has exact owner-supplied source archived and hashed, but remains formally open until stable TX packaging and proven boundary/overlap registration occur during sync. Checkpoint summaries, canon prose and generated memory must never be used to reconstruct literal dialogue.
 
 ## Compatibility layer
 
