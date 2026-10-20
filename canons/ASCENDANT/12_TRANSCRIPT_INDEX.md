@@ -64,6 +64,7 @@ High-value common-ancestry package:
 | 044 | `TX-ASC-20261019-025` | 2026-10-19 | ASCENDANT gap repair CAP-ASC-20261019-000015 to 000016 (domain ends, anti-aggression barrier) | 12 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; fills `GAP-ASC-20261019-008`; semantic index done (callback chunk 047) |
 | 045 | `TX-ASC-20261019-026` | 2026-10-19 | ASCENDANT gap repair Part 12 to Part 13 (Academy plan, shadow-armour spars with Jake and Artemis) | 154 retained messages in 2 shard(s); auto-imported export; 0 immediate repeats removed; fills `GAP-ASC-20261019-001`; semantic index done (callback chunk 048) |
 | 046 | `TX-ASC-20261019-027` | 2026-10-19 | ASCENDANT gap repair Part 16 to Part 17 (bedroom-infiltration scenario, Umbra enters the Nightmare Domain) | 19 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; fills `GAP-ASC-20261019-005`; semantic index done (callback chunk 049) |
+| 047 | `TX-ASC-20261020-002` | 2026-10-20 | Live capture CAP-ASC-20261020-000021 | 32 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
 
 Recovered exact source, packaged as `TX-ASC-20261019-026`: `transcript_archive/source_imports/2026-10-19/README_Write_Academy_Boundaries_Part12_to_Part13.md` records the owner-supplied `Write Academy Boundaries` export that bridges Parts 12→13 and supplies the substantive literal span tracked by `GAP-ASC-20261019-001`.
 
