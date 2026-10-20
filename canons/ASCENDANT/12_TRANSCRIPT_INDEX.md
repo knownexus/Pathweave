@@ -60,6 +60,7 @@ High-value common-ancestry package:
 | 040 | `TX-ASC-20261019-022` | 2026-10-19 | Live capture CAP-ASC-20261019-000018 | 58 retained messages in 1 shard(s); immutable live capture chunk; semantic index done (callback chunk 044) |
 | 041 | `TX-ASC-20261019-023` | 2026-10-19 | Live capture CAP-ASC-20261019-000019 | 39 retained messages in 1 shard(s); immutable live capture chunk; semantic index done (callback chunk 045) |
 | 042 | `TX-ASC-20261020-001` | 2026-10-20 | Live capture CAP-ASC-20261020-000020 | 7 retained messages in 1 shard(s); immutable live capture chunk; semantic index done (callback chunk 045) |
+| 043 | `TX-ASC-20261019-024` | 2026-10-19 | ASCENDANT gap repair CAP-ASC-20261019-000014 to 000015 (Artemis, 100% use on Umbra) | 2 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; fills `GAP-ASC-20261019-007`; semantic index done (callback chunk 046) |
 
 Resolve each package through `transcripts/packages.yaml`, then read that package's `manifest.yaml`. The package manifest is the source-of-truth for normalized payload filenames, original/source paths, ordering, byte sizes and integrity metadata.
 

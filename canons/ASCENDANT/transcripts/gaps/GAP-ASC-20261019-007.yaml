@@ -1,0 +1,16 @@
+schema: pathweave-transcript-gap/v1
+gap_id: GAP-ASC-20261019-007
+canon: ASCENDANT
+status: resolved
+date_recorded: 2026-10-20
+coverage_repair: none (never registered before repair; found by ALT-INDEX-20261020-001 item F082a)
+meaning: Story text after Artemis's question "Have you ever used one hundred percent on someone?" (TX-ASC-20261019-017, CAP-ASC-20261019-000013) and before Phill's reply beginning "Because 1:" (TX-ASC-20261019-019 msg 0001, CAP-ASC-20261019-000015). CAP-ASC-20261019-000014 (TX-ASC-20261019-018) holds only maintenance messages; the /transcript write for this span was blocked.
+last_exact_before_gap: "Have you ever used one hundred percent on someone?"
+first_exact_recoverable_text: "Because 1: I wanted to know if I could break out of it."
+resolution_rule: exact source only; never reconstruct missing literal text from canon prose, summaries, memory, or plausibility
+resolved_by: TX-ASC-20261019-024
+resolved_source: canons/ASCENDANT/transcripts/sessions/2026-10-19/TX-ASC-20261019-024/manifest.yaml
+resolution_note: |
+  Owner-supplied chat export (2026-10-20) of the only two messages in the span: Phill's answer and
+  Artemis's reply ending "Why did you use one hundred percent on yourself?". The copy flattened the
+  assistant message's line breaks and italics; the wording is exact.
