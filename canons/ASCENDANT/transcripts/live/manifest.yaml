@@ -3,16 +3,16 @@
 schema: pathweave-live-capture-manifest/v2
 canon: ASCENDANT
 capture_root: canons/ASCENDANT/transcripts/live/captures
-next_sequence: 26
-total_captures: 25
-total_messages: 522
+next_sequence: 27
+total_captures: 26
+total_messages: 552
 last_capture:
-  id: CAP-ASC-20261020-000025
-  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261020-000025.md
-  sha256: 45548a893d7408bc1843b54d644c284ecfe87ec7f04fbccbd425853dc867781c
-  message_count: 31
+  id: CAP-ASC-20261020-000026
+  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261020-000026.md
+  sha256: 51d29dbafa774efa689d0bd417f3c57882f32ad894d41ae5a3e61eb0f67e30a9
+  message_count: 30
   overlap_with_previous: 0
 last_message:
   role: ASSISTANT
-  starts: "I’m grounding the live transcript-capture procedure first, then I’ll append and verify the capture in GitHub exactly as the project rules require."
-  ends: "I’m grounding the live transcript-capture procedure first, then I’ll append and verify the capture in GitHub exactly as the project rules require."
+  starts: "I’m capturing the live tail now, then I’ll verify the GitHub write before I call it saved."
+  ends: "I’m capturing the live tail now, then I’ll verify the GitHub write before I call it saved."
