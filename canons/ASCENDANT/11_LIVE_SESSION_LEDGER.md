@@ -77,7 +77,8 @@ The older pending coverage repairs `ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVE
 
 - **F001 — MERGED via `ALT-SYNC-20261021-028`.** Pre-entry Academy disclosure to Mira/Art/Artemis/Eve, absolute current-consent rule, independent restoration routes, Novi honesty boundary and no forced fiction were promoted into `reference/Court_of_Shadows_Undercover_Recruit_Exercise.md`.
 - **F002 — MERGED via `ALT-SYNC-20261021-028`.** Revised simplified/non-reconstructable restricted autobiography was promoted into the same authoritative exercise reference.
-- **F003–F007 — PENDING.** Armour knowledge boundaries, demonstrated armour behavior, B-grade Evolution Challenge record, Jake spar/recording event and remote-causal-cut/Wounds/Kneel mechanics still require their listed authority targets to be safely reconciled. Exact details and source locators remain in `transcripts/index_discoveries/ALT-INDEX-20261020-002.md`.
+- **F005 — MERGED** (stat sheet 1.1 and progression entry 94; `07b` CP024 clarification). B-grade Evolution Challenge record.
+- **F003, F004, F006, F007 — PENDING.** Armour knowledge boundaries, demonstrated armour behavior, Jake spar/recording event and remote-causal-cut/Wounds/Kneel mechanics still require their listed authority targets to be safely reconciled. Exact details and source locators remain in `transcripts/index_discoveries/ALT-INDEX-20261020-002.md`.
 
 ---
 

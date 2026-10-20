@@ -4,7 +4,7 @@
 
 **Purpose:** A load-bearing living mechanical reference for Phill (Mirael "Mira" Fen's partner). **Section 1 is maintained as the actual current mechanical state; Section 2 preserves chronological progression/history.** Future sessions should not need to layer later sync addenda over a stale Section 1.
 
-**Currentization:** Section 1 is verified current through ALT-CP-20261018-022 / ALT-SYNC-20261018-020 in ASCENDANT. Sync020 adds only a bounded clarification of Novi’s independent outcome; no numeric or formal System mechanics changed. The ALT- prefix is retained as the historical durable-ID namespace from before the story-canon rename. This sync integrates exact-source non-System cognition/memory-partitioning, voluntary usable-limit, willing-subject and mindscape novice-perspective mechanics from `TX-ASC-20261018-002`. No Race/Class/Profession levels, native attributes, resources, Free Points, Transcendence count or stable demonstrated cognition-thread count changed; no new formal System skill name is established. Older checkpoint/sync/coverage labels below remain audit history and do not cap Section 1's current state.
+**Currentization:** Identity and progression (1.1) and Class skills (1.4) are current through the B-grade evolution, ALT-CP-20261019-024 / ALT-SYNC-20261020-024, plus the Evolution Challenge from `TX-ASC-20261019-026`. The rest of Section 1 was last fully verified through ALT-CP-20261018-022 / ALT-SYNC-20261018-020 in ASCENDANT. Sync020 adds only a bounded clarification of Novi’s independent outcome; no numeric or formal System mechanics changed. The ALT- prefix is retained as the historical durable-ID namespace from before the story-canon rename. This sync integrates exact-source non-System cognition/memory-partitioning, voluntary usable-limit, willing-subject and mindscape novice-perspective mechanics from `TX-ASC-20261018-002`. No Race/Class/Profession levels, native attributes, resources, Free Points, Transcendence count or stable demonstrated cognition-thread count changed; no new formal System skill name is established. Older checkpoint/sync/coverage labels below remain audit history and do not cap Section 1's current state.
 
 **Coverage:** Historical progression begins with Chapters 1–44c and continues through later New Canon, live checkpoints, the Floor-95 fork baseline, and the safe canon deltas recorded in **ALT-CP-20261004-003 / ALT-SYNC-20261004-003 (PARTIAL — SOURCE COVERAGE INCOMPLETE)**. **Section 1 is the living ASCENDANT mechanical state.** Current Race/Class/Profession remain Human(C) 346 / Class 349 / Profession 343; exact post-timeskip native attributes/resources/free points remain unreconciled. Phill has **nine confirmed Transcendences**, with [Instincts of the Unwritten Hunt] now the eighth, plus the persistent equipment-state layer, `[Bearer of the Unworn]`, seven stored set frameworks, the non-divine Phill↔Artemis Covenant, `[Elves]`, and the demonstrated consequence-routing/death-denial/morphology research applications. The partial-sync label reflects an unresolved raw-source coverage gap, not uncertainty about these recorded mechanical deltas. Section 2 remains chronological audit history.
 
@@ -22,7 +22,7 @@ Where sources disagree on an intermediate value, the disagreement is noted rathe
   - [Identity and progression](#11-identity-and-progression)
   - [Attributes and resources](#12-attributes-last-exact-quantified-pre-timeskip-snapshot)
   - [Transcendent abilities](#13-transcendent-abilities-confirmed-count-9--precognative-analysis-sixth-wounds-the-soul-remembers-seventh-instincts-of-the-unwritten-hunt-eighth-stride-through-cause-and-connection-ninth)
-  - [Class skills](#14-class-skills--relentless-hunter-of-desolation)
+  - [Class skills](#14-class-skills--relentless-hunter-of-the-living-principle-b-grade-evolved-from-relentless-hunter-of-desolation-at-cp024)
   - [Profession skills](#15-profession-skills--crafter-of-worthy-prey)
   - [Titles](#16-titles)
   - [Bloodline](#17-bloodline)
@@ -41,7 +41,9 @@ Where sources disagree on an intermediate value, the disagreement is noted rathe
 | Field | Value |  
 |---|---|  
 | Race | Human (C) — Level 346 |  
-| Class | Relentless Hunter of the Living Principle — B-grade — Level 350 |  
+| Class | Relentless Hunter of the Living Principle — B-grade — Level 350 (evolved from Relentless Hunter of Desolation at CP024) |  
+| B-grade Evolution Challenge | **Complete** — credited retroactively to the Nevermore Endless Labyrinth Section 275 victory over a True Peak B-grade |  
+| Latest Class skill gains | [The Hunt Has No Prescribed Form] (DIVINE) and [The Hunt Proves Its Own Reach] (DIVINE), CP024; [Dominion of the Horizonless Hunt] (Mythical) evolution, CP024 |  
 | Profession | Crafter of Worthy Prey — Level 343 |  
 | Bloodline | Sovereign of the Hunt |  
 | Affinities | Shadow / Darkness; Desolation |  
@@ -763,6 +765,13 @@ No checkpoint in this sync establishes new Race/Class/Profession levels or a new
 This section supersedes stale pre-B-grade rows above only for the explicit changed fields recorded in ALT-CP-20261019-024. Race: Human (C) level 346; Class: **[Relentless Hunter of the Living Principle] (B-grade), level 350**; Profession: **[Crafter of Worthy Prey], level 343**; confirmed Transcendences: **9**; stable demonstrated cognition: **1,024 concurrent threads**. Exact native attributes, resource pools and Free Points are unreconciled and must not be inferred.
 
 Class skill evolutions: **[Night Without Horizon] (Legendary) → [Dominion of the Horizonless Hunt] (Mythical)**; **[Predator Without a Prescribed Hunt] → [The Hunt Has No Prescribed Form] (DIVINE)**; missed level-320 choice **[The Greater Prey Draws the Hunter Higher] (Sacred) → [The Hunt Proves Its Own Reach] (DIVINE)**. The first evolution did not create prior manual shadow manipulation retroactively. Form independence requires genuinely compatible media and intact prerequisites. Proofs of Reach establish only demonstrated interactions with stronger prey, not guaranteed future success. See CP024 and the mechanics reference for bounds.
+
+### Progression-log continuation — CP024
+
+94. **After the Artemis spar (`TX-ASC-20261019-026` msg 0154)** — **Skill Evolution: [Night Without Horizon] (Legendary) → [Dominion of the Horizonless Hunt] (Mythical).** **Class Level: [Relentless Hunter of Desolation] 349 → 350**, reaching the C-grade Class threshold: final C-grade skill selection available, B-grade evolution available once outstanding selections are made. **Evolution Challenge COMPLETE**: "Demonstrate that the Hunt can overcome prey belonging unquestionably to the next Grade while the Hunter remains C-grade", credited retroactively to the Section 275 True Peak B-grade victory. Phill then says the skill was catching up with manual shadow work (`TX-ASC-20261019-001` msg 0001). Race remains Human (C).  
+95. **CP024 (`TX-ASC-20261019-001` msg 0015)** — **Final C-grade Class skill selection: [Predator Without a Prescribed Hunt] (Mythical) → [The Hunt Has No Prescribed Form] (DIVINE).** "Final C-grade Class Skill Selection Complete."  
+96. **CP024 (`TX-ASC-20261019-001` msgs 0018–0025)** — **Missed level-320 selection recovered.** The System found it unlocked during the deferred reconciliation that took the Class 297 → 324, retained rather than forfeited. Phill chose **[The Greater Prey Draws the Hunter Higher] (Sacred)**, which immediately evolved into **[The Hunt Proves Its Own Reach] (DIVINE)**. "All outstanding C-grade Class skill selections complete."  
+97. **CP024 (exact text inside `GAP-ASC-20261019-002`)** — **B-grade Class Evolution: [Relentless Hunter of Desolation] → [Relentless Hunter of the Living Principle] (B-grade), Level 350.** Recorded from the checkpoint; the evolution screen, any options offered and per-level bonuses are not in an exact source and are not inferred.
 
 ## ASCENDANT index discoveries — ALT-SYNC-20261020-025
 
