@@ -2,13 +2,23 @@
 
 **BRANCH GUARD:** ASCENDANT persistent canon only. Never use this state to update ROOT.
 
-**Current checkpoint:** `ALT-CP-20261019-024`  
-**Latest sync attempt:** `ALT-SYNC-20261019-022` — `PARTIAL`  
+**Current checkpoint:** `ALT-CP-20261020-025`  
+**Latest sync attempt:** `ALT-SYNC-20261020-023` — `PARTIAL`  
 **Last complete safe-canon sync:** `ALT-SYNC-20261018-020`  
 **Scene status:** paused OOC by `[[sync]]`; do not advance the story as part of maintenance.  
 **Active transcript spool:** `12_LIVE_RAW_TRANSCRIPT_PART14.md`.
 
-## Exact resume endpoint
+## Latest checkpoint — 2026-10-20 (ALT-CP-20261020-025)
+
+**Exact live scene endpoint (supersedes the older sushi-table resume endpoint below):** Phill, Villy, Jake, Artemis, Umbra, Mira, Art and Novi are in a comfortable recovery-room setting with couches, tea and snacks after consensual Nightmare Domain testing. Villy has completed his voluntarily bounded test through 99% output; he requested stop, and Phill immediately stopped and returned him to a couch. Villy described the experience as deeply unpleasant and fascinating. Phill disclosed he had tested 100% on himself, not as punishment, but to ensure experiential memory could counter a future temptation to use it in vengeance. The group understands that motivation, but Artemis alone knows the full details of the 100% effect; do not leak them to others. Phill joked that even gods dislike the lower levels, then said Villy had not seen the earlier “final boss Phill” that inspired the domain. Jake recognized the reference. **The exact last in-character exchange** was Villy, curious and suspicious, saying: **“You are going to have to elaborate on that sentence, mate.”** Phill has not answered yet. Do not invent the earlier final-boss incident; consult exact prior source before elaborating.
+
+**Domain constraints:** Percentages refer to Phill's output, not the victim's personal percentage. The domain imposes pressure and sensory/action suppression without attacks. Villy stopped at 99, never experienced 100. Artemis voluntarily stopped at 85. Full 100 was used only on Phill himself, who reported three especially unpleasant subjective days and a failsafe-thread escape; the full effect is qualitatively different and its precise content is known to Artemis, not the rest of the group. No other participant is to be inferred to know the secret details. Umbra's earlier second-duel bounded cognitive trap was not full 100.
+
+**Provenance:** Exact visible post-CAP-000019 tail through the latest user maintenance request is verified in `transcripts/live/captures/CAP-ASC-20261020-000020.md`. Some preceding conversation is available only as conversational summary, not verbatim capture. Preserve provenance uncertainty; do not fabricate missing text. The older restaurant checkpoint remains below as historical mechanical context, not current location.
+
+---
+
+## Previous durable resume endpoint (superseded)
 
 Phill, Jake, Umbra, Goddess Artemis, Novi, Mira and Art are together at a nice rotating-belt sushi restaurant after the mountain flight race.
 
