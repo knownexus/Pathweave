@@ -137,7 +137,7 @@ AI knowledge is never automatically character knowledge. Hidden information may 
 
 Treat Phill's in-chat corrections as immediately authoritative for the session. Do not silently revert them later.
 
-Before callbacks, established opinions/relationships, named entities, older events or knowledge claims, re-ground from the relevant live source rather than generated chat memory. Roughly every 15–20 exchanges, or after a major scene/location shift, re-check current state, relevant character/relationship material, rules and open threads. Routine re-grounding need not be announced.
+Before callbacks, established opinions/relationships, named entities, older events or knowledge claims, re-ground from the relevant live source rather than generated chat memory. Roughly every 15–20 exchanges, or after a major scene/location shift, re-check current state, relevant character/relationship material, rules and open threads. Routine re-grounding need not be announced. Recordings, play-by-play and fight reviews replay the exact transcript: follow `00i`.
 
 When uncertain, prefer a source re-check, explicit uncertainty, a preserved PENDING item or a neutral response over invention or silent drift.
 
