@@ -22,7 +22,7 @@ Once invoked, the command must continue through the selected batch's evidence re
 
 There are only two valid terminal outcomes:
 
-1. **SUCCESS** — at least one selected pending package was actually indexed, its required outputs were committed, the package was marked `semantic_index: done`, and all changed targets were reread and verified from the resulting commit; or
+1. **SUCCESS** — at least one selected pending package (or the next message range of a large one) was actually indexed, its required outputs were committed, the package was marked `semantic_index: done` (or its `indexed_through` advanced), and all changed targets were reread and verified from the resulting commit; or
 2. **FAILURE** — a concrete blocker prevented a coherent verified transaction. Report that blocker and leave every package not durably verified as `pending`.
 
 Do not return a preparation-only status. Do not ask Phill to issue a second command merely to continue work that this invocation was required to perform.
@@ -34,7 +34,7 @@ On invocation:
 1. Read live `main:control/00_README_INDEX.md` first, resolve and pin current `main`, read `control/branch_registry.yaml`, this file, and the selected canon's `transcripts/packages.yaml`.
 2. Resolve the selected canon from the registry (`primary` unless Phill explicitly selected another registered canon).
 3. Select the **oldest** entries whose `semantic_index` is `pending`, in package order.
-4. Process a bounded batch: **at most 5 packages per invocation by default**. If fewer than five remain, process all remaining. Phill may explicitly request a smaller batch. Do not silently enlarge the batch to clear the backlog.
+4. Process a batch bounded **by size**: the oldest pending packages until about **40 KB of shard text** has been read, always at least one package. A package larger than ~40 KB is indexed one shard or message range per run: add `indexed_through: <last indexed message>` under its `packages.yaml` entry and keep it `pending` until its final message is indexed, then replace the line with `semantic_index: done`. Phill may request a smaller batch. Do not enlarge the batch to clear the backlog: a run that commits one small slice is a success, a run that tries everything and commits nothing is not.
 5. Immediately read each selected package's manifest and the minimum shard(s) required to understand its full semantic content. A manifest/message-count read is routing only and never satisfies indexing by itself. Never scan unrelated historical transcripts or already-indexed packages merely to gain confidence.
 6. Complete the semantic work for the selected batch in this invocation. For each package:
    - add or extend the appropriate callback-index chunk using stable `TX-*` IDs and source locators;
@@ -69,7 +69,8 @@ For `[[sync]]`:
 2. Re-ground from current `main` and load the known PENDING/PARTIAL ledger work and affected authority targets.
 3. Do **not** iterate every `semantic_index: pending` package. Outstanding transcript packages mean that additional undiscovered deltas may exist; they do not invalidate or block promotion of already-known, adequately sourced safe deltas.
 4. If a particular pending package is directly required to verify a canon delta being promoted, `[[sync]]` may index **that specific package only** using the rules above. It must not turn this exception into a general backlog drain.
-5. Promote safe known deltas higher-authority-first, then mirrors, with source-scoped verification exactly as required by `00b`.
+5. Promote safe known deltas higher-authority-first, then mirrors, with source-scoped verification exactly as required by `00b`. An entry is MERGED under `00b` §12 step 9: the new fact written in its canonical place in each named target and contradicting current-state lines found by search superseded. Never reread or rewrite a whole giant authority file to prove there is no stale text left anywhere.
+5a. Work whole entries, oldest first, as many as fit one run, landed as the sync's single commit. Unfinished entries stay PENDING untouched and are named in the report, so the next `[[sync]]` resumes from them.
 6. Treat each ledger delta/target set as resumable work. A target already safely promoted and reread does not need to be rewritten merely because another unrelated item remains pending.
 7. Keep unsupported, source-incomplete, failed or genuinely unresolved items PENDING/PARTIAL without preventing unrelated safe items from completing.
 8. `[[sync]]` may report **COMPLETE FOR KNOWN SAFE CANON** while transcript semantic indexing remains queued, provided all currently known safe PENDING canon deltas intended for that sync were promoted and verified. The report must separately state the remaining transcript-index backlog and unresolved provenance/PENDING items; it must not imply that unindexed packages were semantically reviewed.
