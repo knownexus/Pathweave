@@ -1,7 +1,7 @@
 schema: pathweave-transcript-gap/v1
 gap_id: GAP-ASC-20261019-005
 canon: ASCENDANT
-status: unresolved
+status: resolved
 date_recorded: 2026-10-19
 coverage_repair: ALT-COVERAGE-REPAIR-20261019-017
 meaning: Exact visible text after Part 16's final recoverable /transcript progress message and before the first currently recoverable message in Part 17 is unavailable in the active chat runtime. The missing literal span includes the prior /transcript completion confirmation and subsequent roleplay turns that were compacted out of literal runtime context. Their exact bodies are not reconstructed from generated summaries.
@@ -9,3 +9,15 @@ source_receipt: canons/ASCENDANT/12_LIVE_RAW_TRANSCRIPT_PART17.md
 last_exact_before_gap: "Part 15 is already a large spool, so I’m rotating it unchanged to archive status and starting Part 16. The new gap will cover only the unavailable previous completion confirmation; the full roleplay tail you can still see will be preserved verbatim after it."
 first_exact_recoverable_text: "*i continue to 80% of what Artemis experienced*"
 repair_rule: Import only a later exact chat export/source that contains the missing span and surrounding order. Verify chronology and deduplicate proven overlap. Never reconstruct literal dialogue/narration from checkpoint summaries, semantic canon, generated memory or this gap description.
+resolved_by: TX-ASC-20261019-027
+resolved_source: canons/ASCENDANT/transcripts/sessions/2026-10-19/TX-ASC-20261019-027/manifest.yaml
+resolution_note: |
+  Owner-supplied chat copy (2026-10-20) of 21 messages, from "/transcript" to "*i continue to 80% of
+  what Artemis experienced*". Proven overlap at both ends was removed before import: the first message
+  is Part 16's final "/transcript" request (TX-ASC-20261019-004, last user message) and the last is
+  Part 17's first exact line (12_LIVE_RAW_TRANSCRIPT_PART17.md line 21). The package holds the 19
+  messages between them: the missing /transcript completion message ("Transcript captured and
+  verified.") and the roleplay that followed (the Pebble Contract bedroom scenario, Phill's offer of the
+  Nightmare Domain, the participants' limits, and Umbra's test up to just below 80%). The copy
+  flattened assistant line breaks and italics, and the import added a gap-repair title; the wording is
+  exact.
