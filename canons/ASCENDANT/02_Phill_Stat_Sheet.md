@@ -753,3 +753,10 @@ Small triangular devices have demonstrated threshold momentum removal and, in a 
 ### Values preserved
 No checkpoint in this sync establishes new Race/Class/Profession levels or a new Transcendence count. Existing explicit stat-sheet values remain controlling. Stable demonstrated cognition remains **1,024 threads**.
 
+
+
+## CP024 verified current progression — authority correction (2026-10-20)
+
+This section supersedes stale pre-B-grade rows above only for the explicit changed fields recorded in ALT-CP-20261019-024. Race: Human (C) level 346; Class: **[Relentless Hunter of the Living Principle] (B-grade), level 350**; Profession: **[Crafter of Worthy Prey], level 343**; confirmed Transcendences: **9**; stable demonstrated cognition: **1,024 concurrent threads**. Exact native attributes, resource pools and Free Points are unreconciled and must not be inferred.
+
+Class skill evolutions: **[Night Without Horizon] (Legendary) → [Dominion of the Horizonless Hunt] (Mythical)**; **[Predator Without a Prescribed Hunt] → [The Hunt Has No Prescribed Form] (DIVINE)**; missed level-320 choice **[The Greater Prey Draws the Hunter Higher] (Sacred) → [The Hunt Proves Its Own Reach] (DIVINE)**. The first evolution did not create prior manual shadow manipulation retroactively. Form independence requires genuinely compatible media and intact prerequisites. Proofs of Reach establish only demonstrated interactions with stronger prey, not guaranteed future success. See CP024 and the mechanics reference for bounds.

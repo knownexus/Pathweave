@@ -1471,3 +1471,8 @@ Chronological source order is `TX-ASC-20261018-002` **before** `TX-ASC-20261018-
 5. The current endpoint is the Nevermore inn gathering after that corrected introduction. Subsequent continuity discussion was OOC and is not an in-world event.
 
 Source: `ALT-CP-20261018-022`; surviving `TX-ASC-20261018-001` shards provide literal evidence through the invitation to Villy. CP022 preserves the subsequent correction and endpoint; no removed source text is reconstructed.
+
+
+## 2026-10-19–20 — CP024/CP025 currentization
+
+Phill's consensual Artemis spar ended in Artemis yielding, followed by B-grade Class evolution to [Relentless Hunter of the Living Principle] level 350, form-independence/proof skill evolutions, delegated maintained flight and person-hosted Stride demonstrations, a 30-km flight race and sushi lunch with Jake, Umbra, Artemis, Novi, Mira and Art. Later, in a recovery-room setting, Villy voluntarily tested Phill's Nightmare Domain up to 99%, requested stop and was immediately released. Phill disclosed that he alone had self-tested 100% to establish a firsthand counterweight against using it in vengeance. Artemis alone knows the precise 100% effects. The live scene ends with Villy asking Phill to explain an earlier “final boss Phill” reference; do not fabricate that event. CP024 and CP025 provide exact boundaries and provenance.

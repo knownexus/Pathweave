@@ -192,3 +192,7 @@ This sync is **PARTIAL, not COMPLETE**. The current endpoint, CP024 semantics, t
 
 ## ALT-SYNC-20261020-023 — synchronization attempt
 **Status:** PARTIAL. Verified immutable transcript capture CAP-ASC-20261020-000020 and checkpoint state/ledger; long-term authority promotion and pending transcript-package semantic indexing are not represented as complete. Preserve prior CP023 and CP024 PARTIAL entries and all provenance gaps. Do not mark entries MERGED without source-level verified updates.
+
+
+### ALT-SYNC-20261020-023 — authority promotion verification note
+The explicit CP024 B-grade Class level, Race/Profession levels, skill evolutions and bounded mechanics have been promoted into `02_Phill_Stat_Sheet.md` and `07b_Mechanics_Reference.md`, with a timeline marker. CP025 Nightmare Domain bounded facts and knowledge guard have been promoted into the mechanics reference and timeline. **CP024 and CP025 remain PARTIAL** pending full target-by-target reconciliation of earlier stale text, central character/relationship mirrors and transcript-package semantic indexing; CP023 source-incomplete items and GAP records remain PENDING. No unverified item is marked MERGED.
