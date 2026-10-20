@@ -144,3 +144,17 @@ This plan does **not** currently establish:
 - a right for Phill to enter a girlfriend's room without her consent simply because stealth practice is amusing.
 
 The experiment is meant to create genuine novice learning under controlled, reversible conditions—not to erase identity, remove agency or turn high status into hidden immunity from consequences.
+
+## ASCENDANT index discoveries — ALT-SYNC-20261020-025
+
+Promoted from `ALT-INDEX-20261020-001` (transcripts `TX-ASC-20261018-005` … `TX-ASC-20261020-001`). Every bullet was checked against its cited source shard; quotes are exact.
+
+- **Caleb** joined on conditions that **Umbra** accepted: no manipulating instructors into favorable treatment, no using hidden authority to alter outcomes, and no quietly overriding consequences because one of them dislikes a lesson. If the false identities are ever in danger of causing an actual security problem, the exercise ends; Umbra answered "Yes." Caleb also reserved "the right to object if either of you becomes unbearable", telling Phill "Especially you." (`TX-ASC-20261018-005` msg 0002)
+- **Jake's** restriction is meant to deny learned combat experience only. Umbra: "The point would be denying access to learned combat experience, not rewriting temperament, intelligence, judgment outside the targeted domain, or personal relationships." (`TX-ASC-20261018-005` msg 0008)
+- **Restricted Phill** relearns shadow manipulation as a real beginner: "No reconstructing techniques from inaccessible experience." If he starts deriving the whole discipline from first principles in lesson one, **Umbra** will make him "finish the beginner exercise before indulging whatever catastrophe you are inventing." (`TX-ASC-20261018-005` msg 0018)
+- **Umbra**: "We are absolutely documenting his first successful shadow manipulation." When Jake raised restricted Phill asking why shadows behave the way they do, she said: "I am making the instructor answer him." (`TX-ASC-20261018-005` msg 0020)
+- **Restricted Phill** keeps his ordinary life memories "unless they directly reveal the concealed capabilities". Umbra: "You may even know that we convinced you to attend assassin training with us." (`TX-ASC-20261018-005` msg 0020)
+- On-site trainee living is preferred because, per **Umbra**, a restricted Phill who went home every evening would be "surrounded by people and circumstances capable of giving away far too much." (`TX-ASC-20261018-005` msg 0022)
+- **Jake** will not help restricted Phill evade ordinary Academy discipline. If Phill is caught sneaking through the dormitory for cuddles, "Your detention is your own fucking problem", though Jake would visit afterward. If academy Phill is genuinely in trouble rather than facing ordinary consequences: "Then obviously I’m coming." (`TX-ASC-20261018-006` msg 0006–0010)
+- **Umbra** told the group: "Our particular exercise does not yet have a fixed duration. We agreed to enter as genuine recruits, not that we must remain restricted until some arbitrary calendar date." (`TX-ASC-20261018-008` msg 0007)
+- **Phill, Jake, Novi** and Caleb heard the normal Academy pacing, leave, recovery-day and visiting rules directly from Umbra and Caleb. Umbra stressed that visiting family goes through the Registrar, that girlfriends get no unrestricted trainee-dormitory access, and that being related to or dating a trainee bypasses no Academy security. (`TX-ASC-20261018-008` msg 0006–0013)

@@ -595,3 +595,27 @@ This overlay records current post-CP012 status for threads materially changed si
 - **Transcript package repair `ALT-COVERAGE-REPAIR-20261018-010` — PENDING separately.** Phill has said he removed the sixth shard and instructed that it be ignored for this merge. Do not reconstruct it or claim the import candidate is a complete immutable package.
 
 Source: `ALT-CP-20261018-022` and surviving `TX-ASC-20261018-001` shards.
+
+## ASCENDANT index discoveries — ALT-SYNC-20261020-025
+
+Promoted from `ALT-INDEX-20261020-001` (transcripts `TX-ASC-20261018-005` … `TX-ASC-20261020-001`). Every bullet was checked against its cited source shard; quotes are exact.
+
+- **Jake / Goddess Artemis — children question — PRIVATE / UNKNOWN.** Jake said that if he ever seriously wanted to know, he would ask Artemis what she wants. Phill then Vex-messaged both of them "jake had a question for you", and Artemis replied "Go on, Jake. I’m listening." At Jake's request Phill, Novi, Caleb and Umbra faced away while he messaged her privately. The content is not on-page and is unknown to Phill, Umbra, Caleb and Novi. No Jake/Artemis child plan or answer is established. (`TX-ASC-20261018-006` msg 0035–0042)
+- **Phill** said he would "quite like being an uncle". **Jake** said that was a much nicer way to put it than "your time is coming", and when Novi said "Uncle Phill", he answered "We are not naming hypothetical family roles yet." Phill added that he would be "the fun uncle". This is a hypothetical preference only. It creates no child plan, no change to the deferred future-children threads, and no uncle or godfather commitment. (`TX-ASC-20261018-006` msg 0043–0045)
+- **Caleb — cinnamon-roll promises — OPEN.** To Jake: "I will make sure they know you made them." To Phill: "I’ll tell you whether they liked them." Jake also set a joking condition: "next batch, you’re making half." (`TX-ASC-20261018-007` msg 0022; `TX-ASC-20261018-008` msg 0005)
+- **Sylphie group flying / Phill–Sylphie race rematch — OPEN, nothing agreed.**
+  - Jake predicts Sylphie will expect group flying on every visit and then "demand" it. Novi said "We should do this again.", and Sylphie answered "REE!".
+  - Phill said "But I'll improve!" about his flying.
+  - After the too-close return race, Artemis said it "may require another race", and Jake said "You just sentenced us to this all afternoon."
+  - Novi read Sylphie as proposing best of three. That is Novi's reading, not an agreement. The Jake–Sylphie race that followed was not a Phill–Sylphie rematch. (`TX-ASC-20261019-002` msg 0128–0173)
+- **“Pebble Contract” Court training exercise — OPEN / proposed, not run.** **Phill** proposed, and **Umbra** accepted in principle, a live Court exercise that Jake named “The legendary Pebble Contract”. Her assassins would try to take an ordinary-looking shiny rock from Phill's spatial storage, which he can leave on his bedside table wherever he is staying. The terms, as Umbra restated them:
+  - Touching the rock is irrelevant. Success requires both the assassin and the rock to leave the property.
+  - Once they cross that boundary with it, Phill does not pursue them for the exercise.
+  - The rock must be returned to Umbra as proof.
+  - Being caught before extraction means immediate return to the Court (by Phill's “movement skill”).
+  - Unnecessary property damage is billable to the Court, and demolishing the property to bypass the exercise is explicitly prohibited.
+  - The location is whatever property Phill genuinely happens to be staying at, with no guarantee that it is convenient.
+  - The prize is Phill's phase gloves, with permanent ownership (File 02). Umbra will not reveal the prize until the rules are established.
+  - Umbra would run individuals first, then pairs, then teams, each only if Phill agrees to the format. Phill never explicitly answered her question whether detection alone eliminates a participant or only actual capture.
+  - No Court member has been briefed. Novi and Jake expressed interest. Umbra told Jake he is not one of her assassins and gave Novi no yes or no. This exercise is separate from the undercover-recruit exercise (`reference/Court_of_Shadows_Undercover_Recruit_Exercise.md`). (`TX-ASC-20261019-004` msg 0029–0034)
+- **Draconic ↔ Villy's first language — OPEN research thread, NOT PROVEN.** **Phill** says he learned Draconic partly to look for links to **Villy**'s first language. They compared about a dozen pairs. Phill's hypothesis is that a mouth with fangs shifting to a mouth with teeth explains the sound shift. Villy found forms Phill had missed because whoever taught Phill Draconic flattened a distinction that older dialects keep. Some of Phill's examples were strengthened and a few were downgraded as probably coincidental. Villy said “Now I want records.” and “I would not call it proven.”, but called it “worth investigating”. His provisional conclusion: “I am no longer willing to dismiss this as coincidence.” The direction is unknown: a shared ancestor, borrowing either way, or older contact. No records search or follow-up is established. (`TX-ASC-20261019-022` msg 0014–0019)
