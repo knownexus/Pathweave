@@ -3,16 +3,16 @@
 schema: pathweave-live-capture-manifest/v2
 canon: ASCENDANT
 capture_root: canons/ASCENDANT/transcripts/live/captures
-next_sequence: 22
-total_captures: 21
-total_messages: 412
+next_sequence: 23
+total_captures: 22
+total_messages: 434
 last_capture:
-  id: CAP-ASC-20261020-000021
-  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261020-000021.md
-  sha256: ce9a0d393ac12df4b00c6031410ce7cf0820cdb3814fff48e363e97e5b37cf09
-  message_count: 32
+  id: CAP-ASC-20261020-000022
+  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261020-000022.md
+  sha256: 389f40273fa0a7712799f9da70f29103ffd5ff330181662314e839d654cfd9bc
+  message_count: 22
   overlap_with_previous: 0
 last_message:
-  role: ASSISTANT
-  starts: "I’m capturing the exact visible tail only—no checkpoint or canon merge. I’ll use the live capture manifest to find the boundary, create one immutable `CAP-*`, t"
-  ends: "visible tail only—no checkpoint or canon merge. I’ll use the live capture manifest to find the boundary, create one immutable `CAP-*`, then reread it to verify."
+  role: USER
+  starts: "/transcript"
+  ends: "/transcript"
