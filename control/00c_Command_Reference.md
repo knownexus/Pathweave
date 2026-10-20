@@ -244,6 +244,15 @@ relationship != communication != perception != knowledge != permission != author
 
 Do not convert one into another without a canon-established mechanism that actually performs that transfer. This applies across Vex, Covenant traffic, divine/Chosen bonds, private-auditory bells, relational pathing, Directional Authority, protected-space access, Nevermore permissions, sensory routing, Blue's perceptibility, historical-message replay, POV/narration, System/GM knowledge, confidential disclosures and consent-scoped relationship mechanics.
 
+### Replay a past scene exactly
+
+```text
+/replay Phill vs. Jake, Chapter 8
+/replay Phill's second fight with Umbra, from the domain trap
+```
+
+Plays back a past event beat by beat from the exact transcript (`00i`), not from summaries. No command is needed in-story: watching a recording, a play-by-play or a fight review applies the same rule automatically. Pause, rewind and slow motion re-show the same beats; anything the source does not describe is "not visible on the recording".
+
 ## 8. OOC / actions / retcons
 
 ### Character action / narration
