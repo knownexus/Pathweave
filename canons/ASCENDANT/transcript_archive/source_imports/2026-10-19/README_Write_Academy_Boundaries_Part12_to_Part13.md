@@ -18,3 +18,4 @@
 - Stable TX-package and semantic-index promotion may occur during a later `[[sync]]`; this archived source is exact source evidence immediately.
 
 The export itself states that order was verified by available runtime turn indexes/positions. No missing message body has been reconstructed from canon summaries, checkpoint prose, model memory, or inference.
+- Packaged as `TX-ASC-20261019-026` (154 messages, 2 shards; callback chunk 048) from the same export, pasted into the inbox as `2026-10-19_Part12_to_Part13_gap_repair.md`; its message bodies are byte-identical to this archive apart from one trailing `---` separator. `GAP-ASC-20261019-001` records the overlap.
