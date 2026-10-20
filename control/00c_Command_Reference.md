@@ -252,7 +252,7 @@ Do not convert one into another without a canon-established mechanism that actua
 /replay FIGHT-ASC-0012
 ```
 
-Plays back a past event beat by beat from the exact transcript (`00i`), not from summaries. A fight can be named by its ID from `reference/FIGHT_INDEX.md`. No command is needed in-story: watching a recording, a play-by-play or a fight review applies the same rule automatically. Pause, rewind and slow motion re-show the same beats; anything the source does not describe is "not visible on the recording".
+Plays back a past event beat by beat from the exact transcript (`00i`), not from summaries. A fight can be named by its ID from the repo-root `reference/FIGHT_INDEX.md`. No command is needed in-story: watching a recording, a play-by-play or a fight review applies the same rule automatically. Pause, rewind and slow motion re-show the same beats; anything the source does not describe is "not visible on the recording".
 
 ## 8. OOC / actions / retcons
 

@@ -27,7 +27,7 @@ For callbacks, old interactions, established opinions, promises, jokes, recurrin
 
 1. current authority/PENDING ledger for present truth;
 2. `reference/00_REVERSE_PROVENANCE_MAP.md` when the query is phrased as a canon topic/fact;
-3. `reference/transcript_callback_index/00_TRANSCRIPT_CALLBACK_INDEX.md` for semantic/event routing;
+3. `reference/transcript_callback_index/00_TRANSCRIPT_CALLBACK_INDEX.md` for semantic/event routing; for a fight, first the repo-root `reference/FIGHT_INDEX.md`, whose entry gives the exact start/end locators (`00i`);
 4. `reference/00_CALLBACK_KNOWLEDGE_BOUNDARIES.md` when the callback involves privacy, identity, consent, relationship status, hidden mechanics, protected access, or restricted disclosure;
 5. stable `TX-*` package ID in `transcripts/packages.yaml`;
 6. that package's `manifest.yaml`;

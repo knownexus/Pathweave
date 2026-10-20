@@ -16,7 +16,7 @@ Phill can also ask for one explicitly with `/replay` (`00c` §5).
 ## 2. Find the exact source
 
 1. **Visible in this chat:** use the chat text itself.
-2. **A fight:** look it up first in `reference/FIGHT_INDEX.md` (by `FIGHT-*` ID, name, opponent or tag). Its entry gives the exact start and end locators; where a fight has both a chapter and a transcript source, replay from the transcript. Fall back to step 3 if it is not listed.
+2. **A fight:** look it up first in the repo-root `reference/FIGHT_INDEX.md` (not the canon's own `reference/` folder; search by `FIGHT-*` ID, name, opponent or tag). Its entry gives the exact start and end locators; where a fight has both a chapter and a transcript source, replay from the transcript. Fall back to step 3 if it is not listed.
 3. **Otherwise:** find the event in the canon's callback index (`reference/transcript_callback_index/00_TRANSCRIPT_CALLBACK_INDEX.md` and its chunks' search keys), which gives the `TX-*` package and message range. A canon without a callback index uses `12_TRANSCRIPT_INDEX.md` and `transcripts/packages.yaml` to find the package.
 4. **Original chapters** (events before the transcript packages): the repo-root `chapters/Chapter_NN_*.md` files. `04_Timeline.md` chapter headings map an event to its chapter number.
 5. **Open only that range:** `transcripts/sessions/<date>/<TX>/shard-*.md`. For a long fight, load the next range as playback reaches it rather than everything at once.
