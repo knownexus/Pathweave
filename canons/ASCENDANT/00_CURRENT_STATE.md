@@ -2,23 +2,21 @@
 
 **BRANCH GUARD:** ASCENDANT persistent canon only. Never use this state to update ROOT.
 
-**Current checkpoint:** `ALT-CP-20261021-027`  
-**Latest sync attempt:** `ALT-SYNC-20261021-028` — `PARTIAL` (Academy live state currentized; two source-complete safeguard discoveries promoted; unresolved transcript/provenance and older discovery work remains)  
+**Current checkpoint:** `ALT-CP-20261021-029`  
+**Latest sync attempt:** `ALT-SYNC-20261021-029` — `PARTIAL` (Academy Room 214 endpoint currentized; older pending work remains)  
 **Last complete safe-canon sync:** `ALT-SYNC-20261018-020`  
-**Scene status:** paused OOC by `[[checkpoint]]`; do not advance the story as part of maintenance.  
-**Transcript capture:** latest verified exact tail is `CAP-ASC-20261021-000034`; `GAP-ASC-20261021-001` records the compacted literal span between CAP30 and CAP31.
+**Scene status:** paused OOC by `[[sync]]`; do not advance the story as part of maintenance.  
+**Transcript capture:** latest verified partial tail is `CAP-ASC-20261021-000035`; `GAP-ASC-20261021-001` records the compacted literal span between CAP30 and CAP31.
 
 ## Exact present endpoint
 
-The four undercover trainees **Jake** (restricted Phill), **Vi/Vierna** (Umbra), **Charlie** (Jake Thayne) and **Eli/Elias** (Caleb Thayne) are seated at a quieter **window table in the Court of Shadows Training Academy dining hall**, finishing their first-evening meal. Jake, Charlie and Eli chose beef/root-vegetable stew; Vi chose mushroom/barley stew, with warm bread. Jake and Vi have been affectionate and playful. The final in-story line was Vi: **"Well, permission or not, this has been a lovely first evening."** None has left the table. DOUG hovers nearby. All restricted identity/knowledge safeguards remain in force; formal instruction has not started.
+**Active identities:** Jake = restricted Phill; Vi/Vierna = Umbra; Charlie = Jake Thayne; Eli/Elias = Caleb Thayne. These are the same four original people, not new characters. The three companions retain their established underlying identities and appropriate knowledge; restricted Phill does not know the undercover exercise or his real identity. Characterization, relationships, and knowledge boundaries remain grounded in their underlying canon.
 
-Earlier, the four explored tomorrow's classes, met friendly older trainees **Nessa** (second year) and **Corin** (third year), and shared cookies. First two periods: **Observation Galleries, Gallery 3**, instructor **Keith Varun**. Movement class: **Quiet Hall**, upper west corridor of training wing. Two more class locations were visited but their names were not established in the available exact record.
+**Scene:** Academy first evening, Jake's Room 214. After dinner, Jake, Vi, Charlie and Eli returned to the residence. The shadow fox and Charlie's duck plush were on Jake's pillow. Charlie reclaimed his duck and departed with Eli. Jake invited Vi inside; she accepted, sat on the bed and invited him to join her. Her last in-story line was: "Come sit with me, love. We've been surrounded by people all evening. It'll be nice to have a little time together." The story has not advanced since; OOC maintenance follows.
 
-Jake demonstrated **DOUG** (Detailed Observation Utility Gadget), a small spherical flying observation gadget with autonomous navigation, mapping/projection, configured recognition/highlighting and occlusion/closed-door limits. Its playful Charlie-specific darting, booping and mild-shock functions and seat guarding were demonstrated. DOUG delivered Jake's warm homemade cookies to neighbouring couple **Lysa and Daren**, with the note **"best when shared with loved ones"**; they enjoyed the cookies and thanked Jake. DOUG returned.
+**Dinner developments:** Jake shared pastries/cakes and befriended Lysa and Daren. A Sunday afternoon picnic with the four trainees was proposed, subject to timetable coordination. Charlie expects fresh white, brown and sourdough bread. Jake briefly displayed a prepared hog roast and returned it to storage. Academy kitchen staff expressed interest in Jake's proposed food-preservation storage ring, including separated compartments and 300:1 time dilation, subject to expert review. Kitchen access is still pending supervised assessment and safety/allergen requirements; no permission, funding or ring mechanics were granted.
 
-Charlie looks forward to Jake's conditional offer of homemade "friendship bread" **if** kitchen permission is granted. The kitchen application and safety signoff remain pending, not approved.
-
-**Transcript provenance:** CAP-ASC-20261021-000033 contains the exact later visible dinner tail; CAP-ASC-20261021-000034 captures the subsequent OOC maintenance conversation. The earlier post-CAP32 scene span was compacted and cannot be reproduced verbatim; its semantic facts above are continuity only, not fabricated transcript.
+**Provenance:** CAP-ASC-20261021-000035 is a verified but incomplete literal capture of this chat's later user turns. The full intermediate scene is available here as conversation context, not a complete verified transcript. GAP-ASC-20261021-001 remains unresolved.
 
 ## Academy execution state
 
