@@ -3,16 +3,16 @@
 schema: pathweave-live-capture-manifest/v2
 canon: ASCENDANT
 capture_root: canons/ASCENDANT/transcripts/live/captures
-next_sequence: 33
-total_captures: 32
-total_messages: 820
+next_sequence: 34
+total_captures: 33
+total_messages: 831
 last_capture:
-  id: CAP-ASC-20261021-000032
-  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261021-000032.md
-  sha256: f58e73f1328fa1e66d07071def35aeb19e6967785757b16750761afd7d80cd4e
-  message_count: 47
+  id: CAP-ASC-20261021-000033
+  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261021-000033.md
+  sha256: e11788eab012cef2f7a7b5e56eca20238b5644473e325fd1cb21c41efe15eab3
+  message_count: 11
   overlap_with_previous: 0
 last_message:
-  role: ASSISTANT
-  starts: "I’m running the full ASCENDANT sync: first I’ll checkpoint the uncaptured live tail, then merge every safe pending change into authoritative canon, verify each "
-  ends: " checkpoint the uncaptured live tail, then merge every safe pending change into authoritative canon, verify each write, and leave anything uncertain as PENDING."
+  role: USER
+  starts: "/transcript"
+  ends: "/transcript"
