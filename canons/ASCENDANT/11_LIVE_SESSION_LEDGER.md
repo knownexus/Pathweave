@@ -249,3 +249,10 @@ The explicit CP024 B-grade Class level, Race/Profession levels, skill evolutions
 
 ## ALT-SYNC-20261020-027 — Umbra's first bounded domain trial
 **Status:** PARTIAL. Promoted `ALT-INDEX-20261020-003` F003 into `04_Timeline.md` from the exact package and Part17 evidence, then marked it MERGED. All three discoveries in this gap-repair index are now MERGED; other PENDING indexed discoveries, incomplete CP023 items and unresolved provenance work remain untouched. No story advancement or complete-safe-canon claim.
+
+
+## ALT-INDEX-20261021-004 — cookie-assassin Academy intake discussion
+**Status:** PENDING (transcript-index discovery only; no canon promotion).
+**Source:** `TX-ASC-20261020-008` shard-001 msgs 0001–0026, exact live capture `CAP-ASC-20261020-000027`.
+**Facts to reconcile:** At the inn dinner with Mira, Art, Eve, Artemis, Novi, Umbra, Jake and Caleb, Phill presented his prospective school attendance through the restricted persona's simplified understanding, emphasizing vulnerability testing, infiltration and surveillance, cookies for trainees, and the freedom to return. Novi and the partners expressed support conditional on choice, ordinary visits and the absolute right to stop. Umbra described rolling cohorts and a tailored/nonstandard intake based on Phill's known crafting/professional background rather than a fixed enrollment date; Phill proposed enjoying dinner, baking cookies and going before cold feet. The group spent the evening together and dispersed to rooms. This transcript contains a visible retcon that Artemis was present throughout. **Knowledge warning:** This package's spoken explanation is in the restricted-persona framing; do not infer the Academy memory restriction was activated, or that a one-on-one exception supersedes the previously agreed ordinary-recruit safeguards without explicit reconciliation.
+**Targets for later [[sync]]:** `04_Timeline.md`, `reference/Court_of_Shadows_Undercover_Recruit_Exercise.md`, `01_Character_Bible.md` knowledge boundaries if relevant. No on-page combat/test occurred; no Fight Index entry is needed. No structured GAP is resolved by this package alone.
