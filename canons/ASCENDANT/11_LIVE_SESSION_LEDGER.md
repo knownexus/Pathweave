@@ -9,11 +9,11 @@
 ## Ledger Metadata
 - Branch ID: `ASCENDANT` (legacy ID: `ALT`)
 - Parent fork: ROOT (legacy `MAIN`) at `CP-20261002-004 / SYNC-20261002-003`
-- Last checkpoint ID: `ALT-CP-20261021-026`
+- Last checkpoint ID: `ALT-CP-20261021-027`
 - Last successful **complete** safe-canon sync ID: `ALT-SYNC-20261018-020`
 - Latest sync attempt: `ALT-SYNC-20261021-028` (`PARTIAL — Academy live state currentized; ALT-INDEX-20261020-002 F001/F002 merged; unresolved gaps and indexed work remain`)
-- Next checkpoint sequence: `027`
-- Pending/PARTIAL ASCENDANT checkpoints: `2` (`ALT-CP-20261018-023` GAP-bound items; `ALT-CP-20261021-026` remaining long-term reconciliation/provenance)
+- Next checkpoint sequence: `028`
+- Pending/PARTIAL ASCENDANT checkpoints: `3` (`ALT-CP-20261018-023` GAP-bound items; `ALT-CP-20261021-026` remaining long-term reconciliation/provenance)
 - Pending coverage-repair items tracked by ledger: `9`
 - Pending coverage repairs: `ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVERAGE-REPAIR-20261007-002`, `ALT-COVERAGE-REPAIR-20261011-005`, `ALT-COVERAGE-REPAIR-20261018-010`, `ALT-COVERAGE-REPAIR-20261018-011`, `ALT-COVERAGE-REPAIR-20261018-012`, `ALT-COVERAGE-REPAIR-20261019-013`, `ALT-COVERAGE-REPAIR-20261019-014`, `ALT-COVERAGE-REPAIR-20261021-015`.
 
@@ -189,3 +189,18 @@ No Fight Index entry is needed.
 **Source:** `TX-ASC-20261020-010` shard-001 msgs 0001–0050 (`CAP-ASC-20261020-000029`).
 **Observed:** A trainee's Academy observation-and-decision assessment progresses through choosing between doors, questioning an instructor, manipulating a wooden token with a chair, and inspecting a corridor with an observation aperture, access panel, pressure strip and additional anomalies. The instructor concludes the observation/decision portion and introduces a physical baseline. **Identity inconsistency:** USER action is unprefixed Phill-controlled speech/action but the ASSISTANT repeatedly narrates and names the actor **Jake**; this cannot safely establish Jake's or Phill's assessed performance without an explicit continuity resolution. Preserve both the raw evidence and uncertainty. No combat-like opponent encounter occurs within msgs 0001–0050; the physical baseline begins afterward. No GAP resolution established.
 **Potential later target:** Academy exercise continuity and Timeline only after actor identity is resolved; no canon promotion during indexing.
+
+---
+
+## ALT-CP-20261021-027 — Academy exploration and dining-hall evening
+**Status:** PENDING — quick save only; no long-term canon merge.
+**Previous checkpoint:** ALT-CP-20261021-026.
+**Transcript:** CAP-ASC-20261021-000033 and CAP-ASC-20261021-000034 preserve exact later visible text. Earlier post-CAP32 live-scene text is unavailable verbatim; do not reconstruct.
+**Later authority targets:** 04_Timeline.md; 05_Open_Threads_and_Unfinished_Business.md; relevant Academy, DOUG and character mirrors after authority review.
+
+- Jake, Vi, Charlie and Eli explored tomorrow's classrooms, met Nessa (second year) and Corin (third year), and shared cookies. Observation Galleries Gallery 3 / Keith Varun and Quiet Hall movement location were established; two additional classroom locations were found but not named in the available record.
+- Jake demonstrated DOUG, his autonomous spherical observation/mapping gadget with configurable highlighting and occlusion limits, including playful Charlie-specific boop, darting and mild shock and guarding the group's seats. Do not invent additional mechanics.
+- At dinner the four shared stew and bread. Jake and Vi exchanged affection; neighbouring Lysa and Daren received Jake's warm cookies via DOUG, with a note saying "best when shared with loved ones".
+- Jake conditionally promised Charlie homemade bread if kitchen access is approved; kitchen approval and safety signoff remain pending.
+- Paused endpoint: window table in Academy dining hall; Vi's final line was "Well, permission or not, this has been a lovely first evening."
+- Earlier unavailable literal scene span and all older PENDING/PARTIAL and provenance items remain unresolved.

@@ -2,31 +2,23 @@
 
 **BRANCH GUARD:** ASCENDANT persistent canon only. Never use this state to update ROOT.
 
-**Current checkpoint:** `ALT-CP-20261021-026`  
+**Current checkpoint:** `ALT-CP-20261021-027`  
 **Latest sync attempt:** `ALT-SYNC-20261021-028` — `PARTIAL` (Academy live state currentized; two source-complete safeguard discoveries promoted; unresolved transcript/provenance and older discovery work remains)  
 **Last complete safe-canon sync:** `ALT-SYNC-20261018-020`  
-**Scene status:** paused OOC by `[[sync]]`; do not advance the story as part of maintenance.  
-**Transcript capture:** latest verified exact tail is `CAP-ASC-20261021-000032`; `GAP-ASC-20261021-001` records the compacted literal span between CAP30 and CAP31.
+**Scene status:** paused OOC by `[[checkpoint]]`; do not advance the story as part of maintenance.  
+**Transcript capture:** latest verified exact tail is `CAP-ASC-20261021-000034`; `GAP-ASC-20261021-001` records the compacted literal span between CAP30 and CAP31.
 
 ## Exact present endpoint
 
-The active scene is the **Court of Shadows Training Academy residential wing, Room 214**, on the group's first intake day after baseline assessment, placement review, room assignment and timetable issue.
+The four undercover trainees **Jake** (restricted Phill), **Vi/Vierna** (Umbra), **Charlie** (Jake Thayne) and **Eli/Elias** (Caleb Thayne) are seated at a quieter **window table in the Court of Shadows Training Academy dining hall**, finishing their first-evening meal. Jake, Charlie and Eli chose beef/root-vegetable stew; Vi chose mushroom/barley stew, with warm bread. Jake and Vi have been affectionate and playful. The final in-story line was Vi: **"Well, permission or not, this has been a lovely first evening."** None has left the table. DOUG hovers nearby. All restricted identity/knowledge safeguards remain in force; formal instruction has not started.
 
-Restricted Phill is currently living under the cover identity **Jake** and does **not** know that this is an alias, that his appearance is a disguise, or that his combat history and the Academy meta-experiment are concealed from him. The other three participants are likewise using their durable cover identities and appearances around him:
+Earlier, the four explored tomorrow's classes, met friendly older trainees **Nessa** (second year) and **Corin** (third year), and shared cookies. First two periods: **Observation Galleries, Gallery 3**, instructor **Keith Varun**. Movement class: **Quiet Hall**, upper west corridor of training wing. Two more class locations were visited but their names were not established in the available exact record.
 
-- **Vi / Vierna** — Umbra.
-- **Charlie** — Jake Thayne.
-- **Elias / Eli** — Caleb Thayne.
+Jake demonstrated **DOUG** (Detailed Observation Utility Gadget), a small spherical flying observation gadget with autonomous navigation, mapping/projection, configured recognition/highlighting and occlusion/closed-door limits. Its playful Charlie-specific darting, booping and mild-shock functions and seat guarding were demonstrated. DOUG delivered Jake's warm homemade cookies to neighbouring couple **Lysa and Daren**, with the note **"best when shared with loved ones"**; they enjoyed the cookies and thanked Jake. DOUG returned.
 
-When restricted Jake is present, narration/dialogue must use these cover names rather than the real identities unless the story itself legitimately reveals them.
+Charlie looks forward to Jake's conditional offer of homemade "friendship bread" **if** kitchen permission is granted. The kitchen application and safety signoff remain pending, not approved.
 
-The four are together in Jake's room after unpacking. Jake has made Room 214 feel lived-in with clothes, books, crafting supplies/tools, camping gear and design schematics on the board. He placed a small shadow-fox plush resembling Shadow Vex on his pillow and gifted:
-
-- a matching shadow-fox plush to Vi, who intends to keep it on her pillow;
-- a small duck plush with boots and judgmental eyebrows to Charlie;
-- an axolotl plush to Eli whose expression resembles Eli's look when Charlie says something foolish.
-
-The scene ended quietly after Jake said making the rooms feel more like home had been the hope. No further in-story action occurred before `[[sync]]`.
+**Transcript provenance:** CAP-ASC-20261021-000033 contains the exact later visible dinner tail; CAP-ASC-20261021-000034 captures the subsequent OOC maintenance conversation. The earlier post-CAP32 scene span was compacted and cannot be reproduced verbatim; its semantic facts above are continuity only, not fabricated transcript.
 
 ## Academy execution state
 
@@ -103,4 +95,4 @@ Do not silently promote or elaborate source-incomplete material:
 
 ## Resume instruction
 
-Resume **inside Room 214** with Jake, Vi, Charlie and Eli together after the plush-gift exchange. The Academy's first formal scheduled instruction has not begun yet. Do not recap unless Phill asks.
+Resume **at the dining-hall window table** with Jake, Vi, Charlie and Eli, just after Vi called it a lovely first evening. The Academy's first formal scheduled instruction has not begun yet. Do not recap unless Phill asks.
