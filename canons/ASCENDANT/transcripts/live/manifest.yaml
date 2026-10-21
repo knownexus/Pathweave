@@ -3,16 +3,16 @@
 schema: pathweave-live-capture-manifest/v2
 canon: ASCENDANT
 capture_root: canons/ASCENDANT/transcripts/live/captures
-next_sequence: 29
-total_captures: 28
-total_messages: 603
+next_sequence: 30
+total_captures: 29
+total_messages: 721
 last_capture:
-  id: CAP-ASC-20261020-000028
-  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261020-000028.md
-  sha256: e226861b1e5b06d2b9640089e1b47747a5987f1bf07fc8373b17844248b84997
-  message_count: 25
+  id: CAP-ASC-20261020-000029
+  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261020-000029.md
+  sha256: 0c417692b0378c030d02384d391d274c3c660d6702d4e1f2223f9135325b61b1
+  message_count: 118
   overlap_with_previous: 0
 last_message:
-  role: ASSISTANT
-  starts: "I’m capturing this tail as an immutable transcript segment and verifying the write before I reset the transcript monitor."
-  ends: "I’m capturing this tail as an immutable transcript segment and verifying the write before I reset the transcript monitor."
+  role: USER
+  starts: "/transcript"
+  ends: "/transcript"
