@@ -3,16 +3,16 @@
 schema: pathweave-live-capture-manifest/v2
 canon: ASCENDANT
 capture_root: canons/ASCENDANT/transcripts/live/captures
-next_sequence: 30
-total_captures: 29
-total_messages: 721
+next_sequence: 31
+total_captures: 30
+total_messages: 749
 last_capture:
-  id: CAP-ASC-20261020-000029
-  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261020-000029.md
-  sha256: 0c417692b0378c030d02384d391d274c3c660d6702d4e1f2223f9135325b61b1
-  message_count: 118
+  id: CAP-ASC-20261021-000030
+  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261021-000030.md
+  sha256: ffc68f86f58cbc009e333a1c1b54463f8e7f13e081f37cbd36a2f9bce0bca18b
+  message_count: 28
   overlap_with_previous: 0
 last_message:
-  role: USER
-  starts: "/transcript"
-  ends: "/transcript"
+  role: ASSISTANT
+  starts: "I’m capturing this session segment into the immutable ASCENDANT transcript log, then I’ll verify the saved file before I call it complete."
+  ends: "I’m capturing this session segment into the immutable ASCENDANT transcript log, then I’ll verify the saved file before I call it complete."
