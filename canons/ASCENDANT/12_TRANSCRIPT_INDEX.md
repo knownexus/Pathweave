@@ -78,6 +78,7 @@ High-value common-ancestry package:
 | 058 | `TX-ASC-20261021-003` | 2026-10-21 | Live capture CAP-ASC-20261021-000032 | 47 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
 | 059 | `TX-ASC-20261021-004` | 2026-10-21 | Live capture CAP-ASC-20261021-000033 | 11 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
 | 060 | `TX-ASC-20261021-005` | 2026-10-21 | Live capture CAP-ASC-20261021-000034 | 6 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
+| 061 | `TX-ASC-20261021-006` | 2026-10-21 | Live capture CAP-ASC-20261021-000035 | 7 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
 
 Recovered exact source, packaged as `TX-ASC-20261019-026`: `transcript_archive/source_imports/2026-10-19/README_Write_Academy_Boundaries_Part12_to_Part13.md` records the owner-supplied `Write Academy Boundaries` export that bridges Parts 12→13 and supplies the substantive literal span tracked by `GAP-ASC-20261019-001`.
 
