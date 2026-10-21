@@ -211,3 +211,19 @@ No Fight Index entry is needed.
 **Source:** `TX-ASC-20261020-010` shard-001 msgs 0051–0118 (`CAP-ASC-20261020-000029`).
 **Observed:** The Academy instructor takes the trainee through walking/balance, timed movement and padded-post reactions, then three deliberately slow padded-knife close-range response tests (avoid, create space, disengage). The trainee evades or redirects attacks, with an improvised escape roll judged clumsy but effective. The instructor says the trainee shows sound judgment, decent natural coordination and no obvious trained combat habits. The trainee offers the instructor a cookie only after assessment, then rejoins Charlie, Elias and Vi at intake. Charlie and Elias have not yet done their assessments; Charlie is called next. The group exchanges cookies, encouragement and jokes about detention and a baking module. The trainee kisses Vi's cheek and rests against her. **Actor ambiguity carried forward:** USER's unprefixed actions denote Phill, but ASSISTANT persistently calls the trainee Jake, including 'Likewise, Jake' from instructor; do not silently assert Jake performed Phill's actions. This is a transcript contradiction needing explicit resolution, not a new canon relationship. Also do not infer skill/level gains from baseline assessment.
 **Target hints for later [[sync]]:** Academy continuity, timeline and knowledge boundaries, only after identity ambiguity resolution. **Fight Index:** `FIGHT-ASC-0184` for the bounded padded-knife instructor test, with identity caveat. No GAP resolution established.
+
+
+## ALT-CP-20261021-029 — Academy picnic and Room 214
+**Status:** PENDING — checkpointed into current state, not yet merged into long-term authority.
+**Previous checkpoint:** ALT-CP-20261021-027.
+**Evidence:** verified partial literal capture CAP-ASC-20261021-000035 and current visible conversation; omitted assistant dialogue must not be represented as verbatim captured evidence.
+**Targets:** 04_Timeline.md; 05_Open_Threads_and_Unfinished_Business.md; relevant Academy, storage-ring and character mirrors after authority checks.
+- Lysa and Daren befriended at dinner; tentative Sunday picnic with the four trainees; white, brown and sourdough bread discussed.
+- Jake displayed a prepared hog roast and described preservation-ring design; kitchen access remains subject to approval, safety and supervised assessment.
+- Charlie and Eli departed with the duck plush; Vi entered Jake's Room 214 and invited Jake to sit with her. Scene pauses before his reply.
+- Underlying identities are Phill/Umbra/Jake Thayne/Caleb Thayne; covers do not establish new personalities or knowledge.
+
+## ALT-SYNC-20261021-029 — bounded Academy currentization
+**Status:** PARTIAL — new endpoint checkpointed; no older pending authority entry marked MERGED.
+**Capture:** CAP-ASC-20261021-000035 (partial).
+**Remaining:** ALT-CP-20261021-027 and older PENDING/PARTIAL entries, ALT-CP-20261021-029 authority targets, GAP-ASC-20261021-001 and transcript-index backlog.
