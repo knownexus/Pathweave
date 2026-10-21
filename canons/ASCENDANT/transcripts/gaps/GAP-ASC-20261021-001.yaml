@@ -1,0 +1,11 @@
+schema: pathweave-transcript-gap/v1
+gap_id: GAP-ASC-20261021-001
+canon: ASCENDANT
+status: unresolved
+date_recorded: 2026-10-21
+coverage_repair: ALT-COVERAGE-REPAIR-20261021-015
+meaning: Exact visible text after CAP-ASC-20261021-000030's final recoverable /transcript progress message and before the first message preserved by CAP-ASC-20261021-000031 is unavailable in the active chat runtime. The missing literal span covers the first residential-room-number/room-inspection sequence, nearby trainee introductions and common-room cookie socializing that led into the Cookie Assassin note. Those semantic continuity facts are checkpointed from the active session, but literal dialogue/narration is not reconstructed.
+source_receipt: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261021-000030.md -> canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261021-000031.md
+last_exact_before_gap: "I’m capturing this session segment into the immutable ASCENDANT transcript log, then I’ll verify the saved file before I call it complete."
+first_exact_recoverable_text: "I'll just leave a note saying \"enjoy the cookies - cookie assassin\" "
+repair_rule: Import only a later exact chat export/source that contains the missing span and surrounding order. Verify chronology and deduplicate proven overlap. Never reconstruct literal dialogue/narration from current-state summaries, semantic canon, generated memory or this gap description.

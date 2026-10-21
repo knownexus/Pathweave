@@ -2,233 +2,105 @@
 
 **BRANCH GUARD:** ASCENDANT persistent canon only. Never use this state to update ROOT.
 
-**Current checkpoint:** `ALT-CP-20261020-025`  
-**Latest sync attempt:** `ALT-SYNC-20261020-027` — `PARTIAL` (gap-repair discovery F003 promoted; other work remains)  
+**Current checkpoint:** `ALT-CP-20261021-026`  
+**Latest sync attempt:** `ALT-SYNC-20261021-028` — `PARTIAL` (Academy live state currentized; two source-complete safeguard discoveries promoted; unresolved transcript/provenance and older discovery work remains)  
 **Last complete safe-canon sync:** `ALT-SYNC-20261018-020`  
 **Scene status:** paused OOC by `[[sync]]`; do not advance the story as part of maintenance.  
-**Transcript capture:** immutable `CAP-*` files under `transcripts/live/captures/` (legacy spools are frozen).
+**Transcript capture:** latest verified exact tail is `CAP-ASC-20261021-000032`; `GAP-ASC-20261021-001` records the compacted literal span between CAP30 and CAP31.
 
-## Latest checkpoint — 2026-10-20 (ALT-CP-20261020-025)
+## Exact present endpoint
 
-**Exact live scene endpoint (supersedes the older sushi-table resume endpoint below):** Phill, Villy, Jake, Artemis, Umbra, Mira, Art and Novi are in a comfortable recovery-room setting with couches, tea and snacks after consensual Nightmare Domain testing. Villy has completed his voluntarily bounded test through 99% output; he requested stop, and Phill immediately stopped and returned him to a couch. Villy described the experience as deeply unpleasant and fascinating. Phill disclosed he had tested 100% on himself, not as punishment, but to ensure experiential memory could counter a future temptation to use it in vengeance. The group understands that motivation, but Artemis alone knows the full details of the 100% effect; do not leak them to others. Phill joked that even gods dislike the lower levels, then said Villy had not seen the earlier “final boss Phill” that inspired the domain. Jake recognized the reference. **The exact last in-character exchange** was Villy, curious and suspicious, saying: **“You are going to have to elaborate on that sentence, mate.”** Phill has not answered yet. Do not invent the earlier final-boss incident; consult exact prior source before elaborating.
+The active scene is the **Court of Shadows Training Academy residential wing, Room 214**, on the group's first intake day after baseline assessment, placement review, room assignment and timetable issue.
 
-**Domain constraints:** Percentages refer to Phill's output, not the victim's personal percentage. The domain imposes pressure and sensory/action suppression without attacks. Villy stopped at 99, never experienced 100. Artemis voluntarily stopped at 85. Full 100 was used only on Phill himself (Umbra experienced part of the additional 100% effect, which ended their second fight), who reported three especially unpleasant subjective days and a failsafe-thread escape; the full effect is qualitatively different and its precise content is known to Artemis, not the rest of the group. No other participant is to be inferred to know the secret details. Umbra's earlier second-duel bounded cognitive trap was not full 100.
+Restricted Phill is currently living under the cover identity **Jake** and does **not** know that this is an alias, that his appearance is a disguise, or that his combat history and the Academy meta-experiment are concealed from him. The other three participants are likewise using their durable cover identities and appearances around him:
 
-**Provenance:** Exact visible post-CAP-000019 tail through the latest user maintenance request is verified in `transcripts/live/captures/CAP-ASC-20261020-000020.md`. Some preceding conversation is available only as conversational summary, not verbatim capture. Preserve provenance uncertainty; do not fabricate missing text. The older restaurant checkpoint remains below as historical mechanical context, not current location.
+- **Vi / Vierna** — Umbra.
+- **Charlie** — Jake Thayne.
+- **Elias / Eli** — Caleb Thayne.
 
----
+When restricted Jake is present, narration/dialogue must use these cover names rather than the real identities unless the story itself legitimately reveals them.
 
-## Previous durable resume endpoint (superseded)
+The four are together in Jake's room after unpacking. Jake has made Room 214 feel lived-in with clothes, books, crafting supplies/tools, camping gear and design schematics on the board. He placed a small shadow-fox plush resembling Shadow Vex on his pillow and gifted:
 
-Phill, Jake, Umbra, Goddess Artemis, Novi, Mira and Art are together at a nice rotating-belt sushi restaurant after the mountain flight race.
+- a matching shadow-fox plush to Vi, who intends to keep it on her pillow;
+- a small duck plush with boots and judgmental eyebrows to Charlie;
+- an axolotl plush to Eli whose expression resembles Eli's look when Charlie says something foolish.
 
-Lunch has reached the comfortable, overfull stage. The most recent in-story exchange before `[[sync]]` was:
+The scene ended quietly after Jake said making the rooms feel more like home had been the hope. No further in-story action occurred before `[[sync]]`.
 
-- Art said they should preserve at least one social convention and pay before doing anything else.
-- Artemis agreed: **“Payment first.”** She then said they could decide whether the afternoon involved more flying or more testing.
-- Umbra added **“Or corrective aviation training.”**
-- Jake replied **“Cake has ruined both of you.”**
+## Academy execution state
 
-No payment, departure, afternoon activity or further decision has happened yet. Resume from the table after the sync finishes.
+The undercover recruit exercise is **active**.
 
-## Present people / immediate relationship context
+### Covers and residence
 
-- **Phill** — player-controlled.
-- **Jake Thayne** — Phill's brother-like best friend/chosen family; competent friendly rival.
-- **Umbra** — Phill's girlfriend; Novi's Mum; Mistress/founder of the Court of Shadows.
-- **Goddess Artemis** — Phill's girlfriend and separately Jake's secure long-term partner; full Godqueen, not C-grade.
-- **Novi** — age 17; independently existing adopted daughter of Phill and Umbra; calls Phill Dad, Umbra Mum and Jake Uncle Jake.
-- **Mira** — Phill's girlfriend.
-- **Art** — Phill's girlfriend.
+- Restricted Phill cover: **Jake** — Room **214**.
+- Jake Thayne cover: **Charlie** — Room **211**.
+- Umbra cover: **Vierna / Vi** — Room **217**.
+- Caleb Thayne cover: **Elias / Eli** — Room **219**.
+- All four use sustained physical disguises suitable for long residential training and are housed in the same nearby residential section without a special contiguous block.
+- Ordinary residence/security rules apply; relationships/status do not grant unrestricted room or restricted-area access.
 
-The group knows the specific mechanics Phill openly demonstrated/explained during the current progression experiments. Private System text remains private unless Phill read it aloud or otherwise shared it.
+Nearby trainees established in the live session include **Sera** in Room 215 and **Tomas** in Room 216. No age is established for Sera; do not infer one.
 
-## Phill — current explicit progression
+### Restricted Jake's active knowledge/profile
 
-The following current-session progression overrides the stale long-term stat-sheet rows for these exact fields until `02_Phill_Stat_Sheet.md` is safely currentized:
+Restricted Jake believes he is a **Crafter with no meaningful combat-training history**. His learned combat instincts and combat/assassin-relevant autobiographical dataset are inaccessible.
 
-- **Race:** Human (C) — Level **346**. No new explicit Race update occurred; do not recalculate it.
-- **Class:** **[Relentless Hunter of the Living Principle] — B-grade — Level 350**.
-- **Profession:** [Crafter of Worthy Prey] — Level **343**.
-- **Confirmed Transcendences:** **9**. No tenth Transcendence was established.
-- **Stable demonstrated cognition:** **1,024 concurrent threads**.
-- Exact current native attributes, resource pools and Free Points remain unreconciled; do not invent them.
+He retains:
+- personality, values and ordinary relationship knowledge unless a memory would directly expose concealed capability;
+- crafting knowledge and interests;
+- pre-System computer-security, surveillance, infiltration and vulnerability-testing experience;
+- ordinary affection/relationship continuity;
+- usable spatial storage, which he has demonstrated openly during intake.
 
-### Current-session Class progression
+He does **not** know:
+- that his name/appearance are a cover;
+- the real Academy exercise plan;
+- that memory/combat access was deliberately restricted;
+- his actual combat history/capability;
+- the meta-experiment being run around him.
 
-1. Phill's Class reached **350** after the consensual Artemis spar.
-2. `[Night Without Horizon] (Legendary)` evolved to **`[Dominion of the Horizonless Hunt] (Mythical)`**. Phill immediately clarified that this was the System catching up to shadow manipulation he had already developed manually. The skill did not retroactively create the manual shadow constructs/domain work used in the spar.
-3. Phill completed the final ordinary C-grade Class choice by evolving `[Predator Without a Prescribed Hunt]` into **`[The Hunt Has No Prescribed Form] (DIVINE)`**.
-4. Phill recovered the missed level-320 choice, selected `[The Greater Prey Draws the Hunter Higher] (Sacred)`, and it immediately reconciled/evolved into **`[The Hunt Proves Its Own Reach] (DIVINE)`**. The selection/evolution is preserved literally in Part 13.
-5. Phill then completed his B-grade Class evolution: **`[Relentless Hunter of Desolation]` → `[Relentless Hunter of the Living Principle]`**.
+Current consent remains controlling. If restricted Jake says stop, the exercise stops; Umbra, Jake Thayne and Caleb retain independent restoration/emergency paths, with no vote required.
 
-### `[The Hunt Has No Prescribed Form] (DIVINE)` — current demonstrated rule
+### Baseline and placement
 
-The Class no longer treats its skills as married to their original weapon/combat form where that form is not fundamental to the underlying principle.
+Jake completed an individual baseline assessment that found strong observation, information discipline, objective awareness and risk assessment, with good reactions for an untrained recruit and no obvious trained combat habits. His placement note included: **“Highly social. Do not mistake friendliness for lack of caution.”**
 
-A Class skill may express through a **genuinely compatible combat medium Phill currently uses**, provided the real prerequisites of the underlying skill remain satisfied. The skill does not make incompatible media compatible merely by naming them so and does not delete intrinsic requirements, authority limits, Record limits, source requirements, genuine relationships, load paths or causal structure.
+Initial emphasis: ordinary fundamentals with early focus on surveillance, counter-surveillance, entry assessment, movement and close-action survival.
 
-Current demonstrated/examples include:
-- archery conditional/projectile logic through a pebble, dirt/grains, cooperative living projectiles and Phill's own launched body;
-- Class movement through projectile/attack media where a legitimate Stride path exists;
-- Desolation principles through non-original contact or weapon forms where the relevant contact/carrier relationship genuinely exists;
-- reinforcement through the body or a controlled extension where a valid load path exists.
+Charlie, Vi and Eli also completed their baselines under the same ordinary-recruit treatment. Their accumulated trained combat layer remains restricted under their separate agreements.
 
-Useful shorthand established in play:
-- **“The form is negotiable. The principle is not.”**
-- **“The Hunt determines the tool. The tool does not determine the Hunt.”**
+### Timetables
 
-### `[The Hunt Proves Its Own Reach] (DIVINE)` — current rule
+The four have received their initial Academy schedules. They share most instruction, study and free time, with limited paired/path-specific splits. The daily frame includes breakfast **06:30–08:00**, cohort notices **08:00–08:20**, then instruction from **08:30**. Monday/Wednesday evening study and Sunday protected recovery remain part of the schedule framework.
 
-Against meaningfully stronger prey, genuine successful interactions establish **Proofs of Reach**: specific demonstrated facts that Phill really can interact with that prey/structure in the proven way.
+The issued schedule supersedes the older planning-only statement that no timetable had yet been issued. Individual baseline placement and later Academy changes can still alter specific sessions.
 
-Abstract superiority alone can no longer be sufficient reason to invalidate an interaction Phill has genuinely demonstrated against that same hunt/prey. This is not automatic future success. The prey may adapt, defend differently, overpower Phill, change the structure/problem or otherwise defeat the actual technique.
+### Social / food continuity
 
-### `[Relentless Hunter of the Living Principle]` — B-grade Class Path
+Jake spent substantial time introducing himself around the nearby residential section with boxes of five cookies. The running joke/name **“Cookie Assassin”** has begun; Jake left/was planning a note signed “cookie assassin” for the communal cookies.
 
-The B-grade Class preferentially evaluates what demonstrated techniques reveal about **transferable hunting principles** rather than merely the surface form used to perform them.
+Jake intends to make breakfast for his friends when possible, with sausage, bacon, egg and toast as his first idea and occasional requests/variation later.
 
-A sufficiently understood genuine principle may influence later Class skill selections, evolutions, applications, adaptations or synthesis where it really translates. Superficial resemblance does not qualify and existing prerequisites remain real.
+Jake located the dining hall and asked kitchen staff about baking/cooking access. Kitchen staff directed him to Registrar **Anira Pell**. Jake submitted the requested form; Anira will route the morning-service request to the kitchen supervisor and marked him for a basic kitchen-safety signoff. **Regular morning kitchen access is not yet approved.** Ordinary baking access appears easier but remains subject to Academy/kitchen rules.
 
-High-resonance principles identified during the current discussion include:
-- Continuity
-- Commitment
-- Relationship
-- Adaptation
-- Distributed agency
-- Demonstrated possibility
-- Form independence
+## Transcript / provenance guard
 
-Phill's own framing became the working Path insight: at C-grade he found strange interactions; at B-grade the Class learns **why** an interaction worked, so he can ask what a thing really is and reuse the underlying rule where it genuinely translates.
+- `CAP-ASC-20261021-000030` is exact through the group's movement down the residential corridor to find their rooms and the following `/transcript` progress message.
+- A later portion of the visible chat compacted before CAP31 could preserve it verbatim. `GAP-ASC-20261021-001` covers that literal span. Semantic continuity establishes the room numbers, first room inspection, nearby trainee introductions and common-room cookie socializing, but exact missing dialogue/narration must never be reconstructed from this state.
+- `CAP-ASC-20261021-000031` resumes exactly at Jake's Cookie Assassin note and continues through the timetable discussion and `/transcript` command.
+- `CAP-ASC-20261021-000032` preserves the exact visible tail from the CAP31 completion message through kitchen-access requests, unpacking, plush gifts and the current `[[sync]]` maintenance request.
 
-## Artemis spar immediately before progression
+## Still-open maintenance boundaries
 
-The spar was consensual. Artemis explicitly invited Phill to push harder/faster/heavier/more complex and answered in kind. Blades were allowed; neither side was deliberately trying to maim, sever or kill.
+Do not silently promote or elaborate source-incomplete material:
 
-Artemis remained a Godqueen deliberately operating at bounded output: broadly high-C at first, serious exchanges into low-B, with brief raw output around the mid-B neighborhood; her durability was higher and she used some divine authority, nowhere near unrestricted/full Godqueen power.
+- `ALT-CP-20261018-023` remains PARTIAL for its GAP-bound Caleb/glaive/prototype-armour/family-day items.
+- Existing coverage-repair gaps remain unresolved unless an exact authorized source repairs them.
+- `GAP-ASC-20261021-001` is unresolved literal provenance only; semantic current-state facts above remain usable for continuity, but it is not evidence for invented exact wording.
+- Remaining transcript-index discoveries listed as PENDING in `11_LIVE_SESSION_LEDGER.md` require their normal authority review before promotion.
 
-Noteworthy demonstrated sequence included phased attacks, armour spikes, manual shadow columns/warriors/archers, a bow clone, phasing claymore work, traps, force routing, clone swaps, causal placement, `[Night Without Horizon]`, `[Wounds the Soul Remembers]`, domain-like everywhere/nowhere pressure, remote/transferred cuts, soul-linked wound reopening, domain contraction, an Authority **“Kneel”** exchange, leg cuts and a throat cut. Artemis yielded. Phill then removed the soul-affecting wound relationships and ordinary healing could resolve the injuries.
+## Resume instruction
 
-**Critical correction:** all unusual shadow constructs/domain manipulations in that fight were Phill's manual shadow manipulation unless a separately established skill explicitly says otherwise.
-
-## Form-independence experiments after evolution
-
-### Projectile media
-
-- A pebble was accepted as an archery projectile and received trajectory correction.
-- A handful of dirt was treated as many small projectile media; exact scaling/particle limits were not established.
-- **Art** explicitly consented to being used as a cooperative living projectile under reasonable-force/safe-correction/Jake-can-catch-or-dodge conditions. Phill tossed her at Jake; she retained agency and Jake caught her.
-- **Umbra** explicitly consented under reasonable-force/body-control/abort-if-unsafe-or-uninteresting conditions. Phill tossed her; the projectile expression guided the route while Umbra retained agency and could act/use shadow movement in flight. She reached Jake in a mock assassination delivery.
-- Phill applied the archery structure to himself, jumped and was accepted as his own launched projectile with midair guidance.
-
-### Flight through self-maintained projectile state
-
-Phill formed bounded archery conditionals over his own airborne state, including stop/start, acceleration/deceleration, curvature, rotation and timing. While the unresolved structure remains coherent and legitimately expressible through `[Archery of the Unwritten Hunt]`, he can maintain altitude, translate horizontally, stop/restart, curve, rotate and ascend/descend.
-
-This is **flight through a maintained projectile-state**, not generic telekinesis. “Stop” need not end the shot if valid unresolved continuation remains.
-
-Phill carried Jake while flying; this shows the tested carried mass worked, not an unlimited mass rule.
-
-### Delegated flight
-
-Phill repeated the flight architecture for Jake, then Umbra, Novi, Mira, Art and Artemis, using each person's **own deliberate intent** as the control input. Phill was not reading desired destinations from their minds or puppeting them. Each recipient retained agency while Phill maintained the skill expression.
-
-This is temporary maintained expression, not permanent skill transfer.
-
-## Stride through alternate media and maintained proxies
-
-### Projectile-hosted Stride
-
-`[The Hunt Has No Prescribed Form]` allowed the movement principle of `[Stride Through Cause and Connection]` to be hosted by individual arrows where each arrow had a legitimate relational/causal route. The arrows could traverse valid paths and continue their unresolved flight afterward.
-
-This does **not** create arbitrary teleport coordinates. All existing Stride rules remain: a genuine reachable path must exist, causal traversal needs sufficiently established real event/consequence structure, and Records/authority/protected space/contradiction/non-separability/insufficient understanding may resist or block it. **A path is still not permission.**
-
-### Person-hosted / proxy Stride
-
-Phill then applied maintained attack-carrier expressions to Umbra and subsequently Jake, Art, Mira, Novi and Artemis.
-
-Current bounded interpretation:
-- the Transcendent skill is **not copied or permanently transferred** to the recipients;
-- the recipient is the moving subject / execution context of Phill's maintained skill expression;
-- movement choices may be delegated to that recipient's own deliberate intent, so Phill does not need to approve every activation individually;
-- while maintained, the recipient may invoke valid Stride routes through that proxy;
-- the underlying power, Records, resource burden and skill ownership remain Phill's;
-- all native Stride route, authority and separability limits remain in force.
-
-The group jokingly described this as skill proxies/APIs/hosting another execution context. Those metaphors do not expand the mechanic beyond the above bounds.
-
-### Persistent attack-carrier loop and shutdown
-
-Phill later clarified that he had **not assigned a target** to the maintained attack loops. There is therefore no terminal hit-state for ordinary contact to satisfy. Sitting in a chair, touching the table or otherwise contacting ordinary surroundings does not by itself complete the invocation.
-
-The six recipients therefore remain active attack media until Phill stops maintaining their connections/structures.
-
-The exit branch is intentionally safe for flight:
-- the subject knows when termination begins;
-- controlled flight remains available for about **30 seconds** after disconnection begins so the subject can land/reach a safe state;
-- the proxy terminates afterward.
-
-At the current checkpoint Phill has **not** explicitly ended these maintained structures. Treat them as still active at resume unless Phill says otherwise.
-
-## Thirty-kilometre flight race
-
-The group held a flight race to a mountain roughly thirty kilometres away.
-
-Rules established for this race:
-- no instantaneous movement-skill / direct causal relocation to the finish;
-- skills were otherwise allowed for legitimate propulsion, boosting, recoil, wind/environmental interaction, body positioning, drafting/wake use and similar movement;
-- no attacks, sabotage, restraint or interference aimed at another racer.
-
-Phill initially remained still while the others launched. He then routed the real air-resistance/drag consequence into forward thrust and increased the reaction generated by his wake, creating a self-reinforcing propulsion architecture from real interactions. In the story this accelerated him through approximately Mach 1, Mach 2 and Mach 3 and he overtook the group.
-
-Do **not** turn the user's “exponential drag” phrasing into a universal real-world physics rule or free-force engine. The demonstrated fiction mechanic is bounded consequence/force routing of interactions that actually exist.
-
-Near the mountain Phill used the self-projectile flight state's **STOP** behavior to remove his own forward movement essentially immediately. The already-generated pressure/shock/wake continued into the mountain/environment. Phill touched the destination shelf first and won.
-
-The key practical limiter was explicitly discussed: at such speed Phill must still perceive/think/trigger the stop before impact or pre-program sufficiently reliable conditions. His 1,024-thread architecture and predictive/parallel tools help him manage that problem; they do not make collision risk nonexistent.
-
-## Sushi arrival and lunch — current local continuity
-
-From the mountain, Phill chose a nice sushi restaurant and used the maintained/proxied Stride architecture to bring the group there through a **real route the skill could resolve**. This was not proof that desire alone creates a causal destination.
-
-Umbra and Novi initially played with skipping the door; Art and Mira used it; Jake also skipped it. Phill deliberately walked through the door normally while holding Artemis's hand.
-
-### Maintained-attack lunch demonstration
-
-Because the group were still active attack media, Phill demonstrated moving pieces of sushi through the hosted movement architecture while concealing his intervention. This became a running mock “sushi theft” trial around Jake. The demonstration showed that a carried object can participate in the maintained carrier architecture where the actual relationships/medium support it; it does not establish unrestricted movement of every object anyone touches.
-
-### Affection / callback beats
-
-- Phill said his favorite sushi is probably octopus, though he likes most kinds.
-- Artemis and Phill affectionately fed each other sushi and kissed; both were openly enjoying the interaction.
-- Phill invited Umbra into the joke and recreated the established first-date **airplane cake** routine using sushi. The historical cake callback is exact-source grounded in `TX-ASC-20261011-001/shard-010_messages-0887-0984.md`.
-- Umbra recognized the swooping “flight pattern,” joined in, requested survivors and continued the aviation terminology while Phill fed her several pieces. The exchange remained affectionate and playful.
-- Phill later ate mochi quietly while the meal wound down.
-- A toast was made **“to loved ones.”**
-
-No new relationship status, exclusivity, commitment or consent boundary is inferred from the affectionate lunch beyond the already-established partner relationships.
-
-## Open / unresolved maintenance boundaries
-
-### CP023 source-incomplete facts remain PENDING
-
-Do not silently promote or elaborate the compacted Part8→Part9 facts without exact repair source:
-- Caleb's joking **provisional Thayne-adjacent** boundary and the timing of his knowledge that Phill/Umbra love each other;
-- Pretty Neat Glaive ownership/mechanics;
-- prototype phasing armour details;
-- Court family-day proposal.
-
-The exact source-complete undercover Court Academy plan is already promoted separately in `reference/Court_of_Shadows_Undercover_Recruit_Exercise.md`.
-
-### Promoted since this checkpoint
-
-The exact Part 7/8 facts and the B-grade Class/skill rows were merged into their long-term files by `ALT-SYNC-20261020-024`; transcript-index discoveries by `ALT-SYNC-20261020-025` (remaining items: `transcripts/index_discoveries/ALT-INDEX-20261020-001.md`).
-
-## Transcript provenance
-
-- `12_LIVE_RAW_TRANSCRIPT_PART13.md` contains exact recoverable text for the final-C selection sequence through the `/transcript` progress messages.
-- `GAP-ASC-20261019-001` / `ALT-COVERAGE-REPAIR-20261019-013` tracks the unavailable final assistant completion message from that prior transcript operation.
-- `GAP-ASC-20261019-002` / `ALT-COVERAGE-REPAIR-20261019-014` tracks the unavailable literal span containing the later B-grade evolution, form/media tests, flight/proxies, race and sushi arrival.
-- `12_LIVE_RAW_TRANSCRIPT_PART14.md` resumes exact visible text at `*i walk through the door, holding Artemis' hand*` and preserves the recoverable restaurant tail through this `[[sync]]` operation.
-
-Literal transcript gaps must never be reconstructed from this semantic state. Semantic checkpoint facts are valid for continuity; exact dialogue requires exact transcript evidence.
+Resume **inside Room 214** with Jake, Vi, Charlie and Eli together after the plush-gift exchange. The Academy's first formal scheduled instruction has not begun yet. Do not recap unless Phill asks.
