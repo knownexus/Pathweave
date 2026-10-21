@@ -3,7 +3,7 @@
 **BRANCH GUARD:** ASCENDANT persistent canon only. Never use this state to update ROOT.
 
 **Current checkpoint:** `ALT-CP-20261020-025`  
-**Latest sync attempt:** `ALT-SYNC-20261020-026` — `PARTIAL` (gap-repair discoveries F001/F002 promoted; other work remains)  
+**Latest sync attempt:** `ALT-SYNC-20261020-027` — `PARTIAL` (gap-repair discovery F003 promoted; other work remains)  
 **Last complete safe-canon sync:** `ALT-SYNC-20261018-020`  
 **Scene status:** paused OOC by `[[sync]]`; do not advance the story as part of maintenance.  
 **Transcript capture:** immutable `CAP-*` files under `transcripts/live/captures/` (legacy spools are frozen).

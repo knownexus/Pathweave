@@ -198,7 +198,7 @@ This sync is **PARTIAL, not COMPLETE**. The current endpoint, CP024 semantics, t
 The explicit CP024 B-grade Class level, Race/Profession levels, skill evolutions and bounded mechanics have been promoted into `02_Phill_Stat_Sheet.md` and `07b_Mechanics_Reference.md`, with a timeline marker. CP025 Nightmare Domain bounded facts and knowledge guard have been promoted into the mechanics reference and timeline. **CP024 and CP025 remain PARTIAL** pending full target-by-target reconciliation of earlier stale text, central character/relationship mirrors and transcript-package semantic indexing; CP023 source-incomplete items and GAP records remain PENDING. No unverified item is marked MERGED.
 
 ## ALT-INDEX-20261020-003 — gap-repair index discoveries
-**Status:** F001/F002 MERGED via ALT-SYNC-20261020-026; F003 PENDING. Owner copy `TX-ASC-20261019-027` (callback chunk 049) fills `GAP-ASC-20261019-005`: the Part 16→17 span (Pebble Contract bedroom scenario, Nightmare Domain offer and limits, Umbra's test). Items: `transcripts/index_discoveries/ALT-INDEX-20261020-003.md`. Promote through `[[sync]]`.
+**Status:** F001/F002 MERGED via ALT-SYNC-20261020-026; F003 MERGED via ALT-SYNC-20261020-027. Owner copy `TX-ASC-20261019-027` (callback chunk 049) fills `GAP-ASC-20261019-005`: the Part 16→17 span (Pebble Contract bedroom scenario, Nightmare Domain offer and limits, Umbra's test). Items: `transcripts/index_discoveries/ALT-INDEX-20261020-003.md`. Promote through `[[sync]]`.
 
 ## ALT-INDEX-20261020-002 — gap-repair index discoveries
 **Status:** 7 items `PENDING`. Owner export `TX-ASC-20261019-026` (callback chunk 048) fills `GAP-ASC-20261019-001`: the Part 12→13 story span (Academy disclosure to Mira/Art/Artemis/Eve, Jake and Artemis shadow-armour spars, Class 350). Items with locators and targets: `transcripts/index_discoveries/ALT-INDEX-20261020-002.md`. Promote through `[[sync]]`.
@@ -245,3 +245,7 @@ The explicit CP024 B-grade Class level, Race/Profession levels, skill evolutions
 
 ## ALT-SYNC-20261020-026 — bounded gap-repair discovery promotion
 **Status:** PARTIAL. Verified `ALT-INDEX-20261020-003` F001 in the Pebble Contract open thread and F002 in `07b_Mechanics_Reference.md` against `TX-ASC-20261019-027` shard-001; their discovery statuses are MERGED. F003 (Umbra's complete first test) and all other unresolved discoveries/CP items remain PENDING. This run did not capture new in-story dialogue, change the scene endpoint, or assert a complete safe-canon sync.
+
+
+## ALT-SYNC-20261020-027 — Umbra's first bounded domain trial
+**Status:** PARTIAL. Promoted `ALT-INDEX-20261020-003` F003 into `04_Timeline.md` from the exact package and Part17 evidence, then marked it MERGED. All three discoveries in this gap-repair index are now MERGED; other PENDING indexed discoveries, incomplete CP023 items and unresolved provenance work remain untouched. No story advancement or complete-safe-canon claim.
