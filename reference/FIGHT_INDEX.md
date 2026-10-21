@@ -1868,3 +1868,13 @@ Location: Inside Phill's Nightmare Domain dome, watched by the group through a S
 Outcome: Villy climbs to 90% and holds there by his own choice at the end of the retained text; a later package (TX-ASC-20261020-001) has him say he voluntarily spent time at 99%.
 Tags: #villy #nightmare-domain #hold-not-stop #ninety #consent
 Source: Raw transcript (CAP-018 to CAP-019). Retained only to 90%: the climb to 99% and Villy's stop are not in any package, and no GAP record covers that span (CP025 says the exact text is unavailable). Only Phill hears Villy inside the dome.
+
+
+## FIGHT-ASC-0184 — Academy padded-knife close-range baseline
+Start: TX-ASC-20261020-010 canons/ASCENDANT/transcripts/sessions/2026-10-20/TX-ASC-20261020-010/shard-001_messages-0001-0118.md msg 0068 — "*He raised one padded training knife.*"
+End:   TX-ASC-20261020-010 canons/ASCENDANT/transcripts/sessions/2026-10-20/TX-ASC-20261020-010/shard-001_messages-0001-0118.md msg 0082 — "The padded knife had never reached him."
+Kind: test · Who: Academy instructor vs trainee (actor identity disputed: USER actions Phill-controlled; ASSISTANT names Jake)
+Location: Academy physical-baseline training room
+Outcome: Three slow, telegraphed padded-knife attacks are avoided or redirected; final escape roll creates space, though technique needs improvement. No serious injury. Instructor emphasizes survival and disengagement over winning.
+Tags: #academy #assessment #padded-knife #identity-ambiguity
+Source: `TX-ASC-20261020-010` shard-001 msgs 0068–0082; source names Jake in ASSISTANT despite unprefixed USER actions being Phill-controlled. Do not silently resolve.

@@ -204,3 +204,10 @@ No Fight Index entry is needed.
 - Jake conditionally promised Charlie homemade bread if kitchen access is approved; kitchen approval and safety signoff remain pending.
 - Paused endpoint: window table in Academy dining hall; Vi's final line was "Well, permission or not, this has been a lovely first evening."
 - Earlier unavailable literal scene span and all older PENDING/PARTIAL and provenance items remain unresolved.
+
+
+## ALT-INDEX-20261021-007 — physical baseline and Academy intake continuation
+**Status:** PENDING discovery; `TX-ASC-20261020-010` indexed fully through msg 0118; no long-term canon promotion.
+**Source:** `TX-ASC-20261020-010` shard-001 msgs 0051–0118 (`CAP-ASC-20261020-000029`).
+**Observed:** The Academy instructor takes the trainee through walking/balance, timed movement and padded-post reactions, then three deliberately slow padded-knife close-range response tests (avoid, create space, disengage). The trainee evades or redirects attacks, with an improvised escape roll judged clumsy but effective. The instructor says the trainee shows sound judgment, decent natural coordination and no obvious trained combat habits. The trainee offers the instructor a cookie only after assessment, then rejoins Charlie, Elias and Vi at intake. Charlie and Elias have not yet done their assessments; Charlie is called next. The group exchanges cookies, encouragement and jokes about detention and a baking module. The trainee kisses Vi's cheek and rests against her. **Actor ambiguity carried forward:** USER's unprefixed actions denote Phill, but ASSISTANT persistently calls the trainee Jake, including 'Likewise, Jake' from instructor; do not silently assert Jake performed Phill's actions. This is a transcript contradiction needing explicit resolution, not a new canon relationship. Also do not infer skill/level gains from baseline assessment.
+**Target hints for later [[sync]]:** Academy continuity, timeline and knowledge boundaries, only after identity ambiguity resolution. **Fight Index:** `FIGHT-ASC-0184` for the bounded padded-knife instructor test, with identity caveat. No GAP resolution established.
