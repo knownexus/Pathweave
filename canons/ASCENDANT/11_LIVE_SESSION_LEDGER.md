@@ -175,3 +175,10 @@ No Fight Index entry is needed.
 - CP026's remaining Timeline/mirror/family-timetable reconciliation.
 
 `ALT-SYNC-20261018-020` remains the last complete safe-canon sync. No unresolved/source-incomplete item is marked MERGED.
+
+
+## ALT-INDEX-20261021-005 — undercover Academy intake and baseline assessment
+**Status:** PENDING — transcript-index discovery only, not promoted to long-term canon.
+**Source:** `TX-ASC-20261020-009` shard-001 msgs 0001–0025; immutable capture `CAP-ASC-20261020-000028`.
+**Scoped facts:** An explicit in-chat rollback discards the initial undisguised Academy-arrival sequence. The retained continuation establishes the four false recruit identities: Phill as **Jake**, Umbra as **Vierna/Vi**, Jake Thayne as **Charlie**, Caleb as **Elias/Eli**; sustained disguises and the undercover exercise are active, with Phill's combat history sealed and restricted Phill unaware of the exercise. They enter as ordinary recruits without rank privileges. At intake, Phill/Jake shares fresh cookies socially, submits a form describing crafting/technical experience and no meaningful combat training, and proceeds to individual baseline assessment. His first assessment is room observation and choosing a safer exit while distinguishing observation from inference; the package ends before his door choice. **Do not canonize the rolled-back arrival, or treat a future two-year duration as fixed.**
+**Targets for later [[sync]]:** `00_CURRENT_STATE.md` (only after reconciling subsequent captures), `04_Timeline.md`, `reference/Court_of_Shadows_Undercover_Recruit_Exercise.md`, `01_Character_Bible.md` (restricted-knowledge boundary), and relevant dedicated character mirrors. No combat or consenting combat test occurs; no Fight Index entry. No exact-source GAP resolved by this capture alone.
