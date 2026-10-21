@@ -268,6 +268,7 @@ packages:
     date: 2026-10-20
     manifest: transcripts/sessions/2026-10-20/TX-ASC-20261020-010/manifest.yaml
     semantic_index: pending
+    indexed_through: '0050'
   - order: 056
     id: TX-ASC-20261021-001
     date: 2026-10-21
