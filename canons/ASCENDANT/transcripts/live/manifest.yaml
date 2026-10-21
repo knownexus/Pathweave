@@ -3,16 +3,16 @@
 schema: pathweave-live-capture-manifest/v2
 canon: ASCENDANT
 capture_root: canons/ASCENDANT/transcripts/live/captures
-next_sequence: 31
-total_captures: 30
-total_messages: 749
+next_sequence: 32
+total_captures: 31
+total_messages: 773
 last_capture:
-  id: CAP-ASC-20261021-000030
-  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261021-000030.md
-  sha256: ffc68f86f58cbc009e333a1c1b54463f8e7f13e081f37cbd36a2f9bce0bca18b
-  message_count: 28
+  id: CAP-ASC-20261021-000031
+  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261021-000031.md
+  sha256: c6b1df96ca773b222aad356f3406d342fcb04162a1a751d4b99f382d4edaada5
+  message_count: 24
   overlap_with_previous: 0
 last_message:
   role: ASSISTANT
-  starts: "I’m capturing this session segment into the immutable ASCENDANT transcript log, then I’ll verify the saved file before I call it complete."
-  ends: "I’m capturing this session segment into the immutable ASCENDANT transcript log, then I’ll verify the saved file before I call it complete."
+  starts: "I’m capturing the live tail exactly as a transcript and then I’ll verify the saved file before I treat the monitor as reset."
+  ends: "I’m capturing the live tail exactly as a transcript and then I’ll verify the saved file before I treat the monitor as reset."
