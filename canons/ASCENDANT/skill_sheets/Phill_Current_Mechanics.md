@@ -44,3 +44,8 @@ Do not infer mechanics from descriptive prose when File 02 has an explicit value
 ## ALT-SYNC-20261012-012 additions
 - **Palimpsest Arcana:** personal Arcane-affinity formation that learns understood mana-structural patterns, not copied affinities or authority. Current supported behavior is only asynchronous internal progression in Phill-owned mana structures.
 - **Eve/Nevermore weave:** ~0.10% comfortable voluntary awareness bandwidth; support/sorting is consensual and does not grant Phill decision authority or passive access.
+
+## ALT-SYNC-20261022-032 additions
+- **Shadow armour:** manual shadow skill (not equipment): plate armour formed from shadow, with spikes, blunt/sharp lashes and threshold durability.
+- **Phasing armour:** separate equipment worn under it; unnamed, no stated rarity; intent-locked selective covered-region / point-of-contact phasing.
+- B-grade Class [Relentless Hunter of the Living Principle] 350 and the completed Evolution Challenge: see `02_Phill_Stat_Sheet.md`.

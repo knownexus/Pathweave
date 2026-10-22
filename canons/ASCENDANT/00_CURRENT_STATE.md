@@ -3,8 +3,8 @@
 **BRANCH GUARD:** ASCENDANT persistent canon only. Never use this state to update ROOT.
 
 **Current checkpoint:** `ALT-CP-20261021-029`  
-**Latest sync attempt:** `ALT-SYNC-20261022-031` — `COMPLETE FOR KNOWN SAFE CANON` (all source-supported pending entries merged; GAP-bound CP023 items and coverage repairs remain)  
-**Last complete safe-canon sync:** `ALT-SYNC-20261018-020`  
+**Latest sync attempt:** `ALT-SYNC-20261022-032` — `COMPLETE` (no pending story entries; coverage repairs remain)  
+**Last complete safe-canon sync:** `ALT-SYNC-20261022-032`  
 **Scene status:** paused OOC by `[[sync]]`; do not advance the story as part of maintenance.  
 **Transcript capture:** latest verified partial tail is `CAP-ASC-20261021-000035`; `GAP-ASC-20261021-001` records the compacted literal span between CAP30 and CAP31.
 
@@ -86,10 +86,10 @@ Jake located the dining hall and asked kitchen staff about baking/cooking access
 
 Do not silently promote or elaborate source-incomplete material:
 
-- `ALT-CP-20261018-023` remains PARTIAL for its GAP-bound Caleb/glaive/prototype-armour/family-day items.
+- `ALT-CP-20261018-023` was merged in `ALT-SYNC-20261022-032` on the owner's confirmation; its literal span (`GAP-ASC-20261018-001`) stays unresolved.
 - Existing coverage-repair gaps remain unresolved unless an exact authorized source repairs them.
 - `GAP-ASC-20261021-001` is unresolved literal provenance only; semantic current-state facts above remain usable for continuity, but it is not evidence for invented exact wording.
-- Remaining transcript-index discoveries listed as PENDING in `11_LIVE_SESSION_LEDGER.md` require their normal authority review before promotion.
+- No transcript-index discoveries are PENDING; the semantic-index backlog is empty.
 
 ## Resume instruction
 

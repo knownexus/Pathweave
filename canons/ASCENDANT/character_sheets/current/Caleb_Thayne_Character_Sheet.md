@@ -38,3 +38,7 @@
 
 ## Currentization — ALT-SYNC-20261022-031 (Academy)
 - At the Academy: Room 219; dry veto on Charlie's naming; owns an axolotl plush with his own flat look, which he uses against Charlie.
+
+## Currentization — ALT-SYNC-20261022-032 (CP023, owner-confirmed)
+- Owns the **Pretty Neat Glaive (Mythical)**, a gift from Phill (selective phasing; a counter including the Authority assertion "tangible"; exact mechanics not established).
+- Grants Phill only a joking provisional Thayne-adjacent status; knows Phill and Umbra love each other.

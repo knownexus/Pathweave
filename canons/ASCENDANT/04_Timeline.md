@@ -1559,3 +1559,13 @@ Identities in the Academy: **Jake** = restricted Phill, **Vi/Vierna** = Umbra, *
 10. **First dinner.** Stew and bread in the dining hall (Jake and Charlie beef and root vegetable, Vi mushroom). DOUG delivered warm cookies to neighbouring trainees **Lysa and Daren** with a note "best when shared with loved ones"; Charlie named the approach "Cookies and Connections". Jake promised Charlie bread if kitchen access is approved. (`TX-ASC-20261021-004`; `ALT-CP-20261021-027`)
 11. **Later at dinner (checkpoint-sourced).** Jake shared pastries and cakes and befriended Lysa and Daren; a Sunday afternoon picnic with the four was proposed, subject to timetables; Charlie expects white, brown and sourdough bread. Jake briefly showed a prepared hog roast and returned it to storage. Kitchen staff were interested in his proposed food-preservation storage ring (separated compartments, 300:1 time dilation), subject to expert review; nothing was granted. (`ALT-CP-20261021-029`)
 12. **Room 214 endpoint.** Back at the residence Charlie reclaimed his duck plush and left with Eli. Jake invited Vi in; she sat on the bed and invited him to sit with her. Current paused endpoint. (`ALT-CP-20261021-029`; `TX-ASC-20261021-006`)
+
+## 2026-10-18 — Nevermore gathering, Part 8→9 span (ALT-SYNC-20261022-032, owner-confirmed)
+
+The literal transcript for this span is missing (`GAP-ASC-20261018-001`); these facts are owner-confirmed, not quoted.
+
+- Caleb accepted a joking provisional Thayne-adjacent status for Phill and learned that Phill and Umbra love each other.
+- Phill gave Caleb the **Pretty Neat Glaive (Mythical)** and demonstrated it (selective phasing; a counter including the Authority assertion "tangible").
+- Phill demonstrated his prototype intent-locked **phasing armour** (selective covered-region phasing), the equipment he later wears under his shadow armour.
+- A secure, voluntary Court family-day concept with strict privacy and operational separation was proposed and supported in principle. It is not implemented policy.
+- The Academy undercover plan followed: "Umbra and I are going to get false identities, artificially restrict our access to our combat experience, and join the court as new recruits."

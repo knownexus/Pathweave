@@ -728,13 +728,12 @@ Promoted from `ALT-INDEX-20261020-001` (transcripts `TX-ASC-20261018-005` … `T
 
 Promoted from `ALT-INDEX-20261020-002` F004 and F007 (`TX-ASC-20261019-026`, gap repair of `GAP-ASC-20261019-001`). Every bullet was checked against its cited source shard; quotes are exact.
 
-- **Phill's shadow armour — demonstrated behaviour** (no formal item name, rarity or cost established):
-  - The combined set is the durable training-exercise armour with the phasing armour underneath (OOC, msg 0025).
+- **Phill's shadow armour and phasing armour — demonstrated behaviour.** Owner correction (`ALT-SYNC-20261022-032`): the **shadow armour is a manual shadow skill**, not equipment; the **phasing armour is separate equipment** worn underneath it (unnamed, no stated rarity). Msg 0025 (OOC) describes the combination: the very durable training-exercise armour "with the phasing armour underneath".
   - Grabbing the armour triggers shadow spikes (msg 0037).
   - A serious arrow from Jake explodes on the chestplate without harm (msg 0065). A full-strength shot drives Phill back one step and leaves a small crack that quickly closes (msg 0069). Artemis: "it establishes a threshold rather than invulnerability."
   - The armour's shadow lashes can be blunt or sharp (msgs 0055–0058): a blunt lash leaves a crushed crater, a sharp one "carves several meters into the ground". The Jake spar used blunt lashes.
-  - The armour can phase at the point of contact so an arrow passes through (msgs 0075–0076).
-  - This does not settle the CP023 PENDING prototype phasing-armour details (Parts 8→9, `GAP-ASC-20261018-001`).
+  - The **phasing armour** phases at the point of contact so an arrow passes straight through (msgs 0075–0076). It is the prototype intent-locked, selective covered-region phasing armour from `ALT-CP-20261018-023` (owner-confirmed).
+  - Spikes, lashes and the damage threshold belong to the shadow armour.
 - **Remote causal cuts (Phill's statements in the Artemis replay):** a conjured shadow blade's cutting consequence is applied to the target instead of the blade crossing the distance, while Phill was "blended with the shadows entirely". Counterplay: the attack can be prevented by disrupting Phill before the connection forms; "effecting the supporting structure or using authority? No." / "Aeon tried and failed". Artemis withdrew her claim that she could contest it. Umbra: "The attack is still real." (shard-002 msgs 0131–0134)
   - The evolved [Dominion of the Horizonless Hunt] text itself says the skill "does not independently make attacks causally unavoidable"; that effect depends on the separate abilities involved.
 - **[Wounds the Soul Remembers] — prerequisite:** "I don't need to make the wound, there just has to be one." If he can establish a genuine wound, he can force the soulshape to accept it as correct, and further healing is impossible until the soul shape is restored. Consistent with the existing "real and belong to the target" entry. (shard-002 msgs 0137–0138)

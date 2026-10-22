@@ -10,24 +10,23 @@
 - Branch ID: `ASCENDANT` (legacy ID: `ALT`)
 - Parent fork: ROOT (legacy `MAIN`) at `CP-20261002-004 / SYNC-20261002-003`
 - Last checkpoint ID: `ALT-CP-20261021-029`
-- Last successful **complete** safe-canon sync ID: `ALT-SYNC-20261018-020`
-- Latest sync attempt: `ALT-SYNC-20261022-031` (`COMPLETE FOR KNOWN SAFE CANON — every source-supported PENDING entry merged; only GAP-bound CP023 items and coverage repairs remain`)
+- Last successful **complete** safe-canon sync ID: `ALT-SYNC-20261022-032`
+- Latest sync attempt: `ALT-SYNC-20261022-032` (`COMPLETE — no PENDING/PARTIAL story entries; only coverage repairs remain`)
 - Next checkpoint sequence: `030`
-- Pending/PARTIAL ASCENDANT checkpoints: `1` (`ALT-CP-20261018-023` GAP-bound items)
+- Pending/PARTIAL ASCENDANT checkpoints: `0`
 - Pending coverage-repair items tracked by ledger: `10`
 - Pending coverage repairs: `ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVERAGE-REPAIR-20261007-002`, `ALT-COVERAGE-REPAIR-20261011-005`, `ALT-COVERAGE-REPAIR-20261018-010`, `ALT-COVERAGE-REPAIR-20261018-011`, `ALT-COVERAGE-REPAIR-20261018-012`, `ALT-COVERAGE-REPAIR-20261019-013`, `ALT-COVERAGE-REPAIR-20261019-014`, `ALT-COVERAGE-REPAIR-20261021-015`, `ALT-COVERAGE-REPAIR-20261022-016`.
 
 ## Durable prior boundary
-- `ALT-CP-20261018-022 / ALT-SYNC-20261018-020` remains the last fully merged safe-canon checkpoint/sync.
+- `ALT-CP-20261021-029 / ALT-SYNC-20261022-032` is the last fully merged safe-canon checkpoint/sync (previously `ALT-CP-20261018-022 / ALT-SYNC-20261018-020`).
 - Merged/partial historical work through `ALT-SYNC-20261020-027` is preserved in `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_SYNC027.md` and earlier ledger archives.
 
 ---
 
 ## ALT-CP-20261018-023 — remaining open boundaries
-**Status:** `PARTIAL`.
+**Status:** `MERGED` via `ALT-SYNC-20261022-032` on the owner's explicit confirmation (2026-10-22). Rulings: (1) confirmed; (2) confirmed, mechanics not established; (3) the prototype phasing armour is unnamed with no stated rarity, is the equipment Phill wears under his shadow armour, and is distinct from the shadow armour, which is a manual skill; (4) correct. `GAP-ASC-20261018-001` stays unresolved as literal provenance.
 
-### Still PENDING because literal source is inside `GAP-ASC-20261018-001`
-Do not promote or elaborate without exact repair source:
+### Facts as recorded at CP023 (now merged per the rulings above)
 - Caleb accepted only a joking **provisional Thayne-adjacent status**, not full brother/family acceptance; he learned in that scene that Phill and Umbra love each other.
 - Phill gifted Caleb **Pretty Neat Glaive — Mythical**; demonstrated selective phasing and a counter including Authority assertion **“tangible”**. No exact cost/cooldown/duration/resistance package is established.
 - Prototype intent-locked phasing armour demonstrated selective covered-region phasing; exact final name/rarity/set/costs remain unset.
@@ -257,4 +256,10 @@ No Fight Index entry is needed.
 **Merged:** `ALT-INDEX-20261021-004`; `ALT-CP-20261021-026` remainder; `ALT-INDEX-20261021-005`–`007`; `ALT-CP-20261021-027`; `ALT-CP-20261021-029`; `ALT-INDEX-20261022-008`.
 **Targets changed:** `04_Timeline.md` (Academy section), `01_Character_Bible.md` (restricted-Jake knowledge boundary, Academy NPCs), `05_Open_Threads_and_Unfinished_Business.md`, `reference/Court_of_Shadows_Undercover_Recruit_Exercise.md` (§9 residence rules, §10 curriculum, §11 first evening), `reference/Court_of_Shadows_Training_Academy_Family_Intake_Timetables.md` (status superseded), mirrors for Phill, Jake Thayne, Umbra and Caleb.
 **Not changed:** `ALT-SYNC-20261018-020` remains the last *complete* sync in the strict sense because CP023's GAP-bound facts cannot be merged without exact source; the stat-sheet currentization header is therefore unchanged.
+
+## ALT-SYNC-20261022-032 — CP023 owner rulings and armour correction
+**Status:** `COMPLETE`. No PENDING or PARTIAL story entry remains; only coverage repairs (literal-provenance gaps) stay open.
+**Merged:** `ALT-CP-20261018-023` on the owner's confirmation.
+**Correction:** SYNC030 had recorded the shadow armour as equipment. Per the owner, the **shadow armour is a manual shadow skill** and the **phasing armour is separate equipment** worn under it (unnamed, no stated rarity). Corrected in `02_Phill_Stat_Sheet.md`, `07b_Mechanics_Reference.md`, `01_Character_Bible.md`, the index-discovery file and the Phill, Mira and Artemis mirrors.
+**Targets changed:** `01_Character_Bible.md`, `02_Phill_Stat_Sheet.md`, `02b_Mira_Stat_Sheet.md` (header only), `03_Relationship_Map.md`, `04_Timeline.md`, `05_Open_Threads_and_Unfinished_Business.md`, `07b_Mechanics_Reference.md`, `00_CURRENT_STATE.md`, Caleb/Phill/Mira/Artemis mirrors, `skill_sheets/Phill_Current_Mechanics.md`.
 

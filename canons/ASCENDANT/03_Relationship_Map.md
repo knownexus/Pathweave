@@ -768,3 +768,7 @@ Promoted from `ALT-INDEX-20261020-001` (transcripts `TX-ASC-20261018-005` … `T
 - **Phill & Mira — circle challenge:** a bounded boss-fight test of his shadow armour, which Mira conceded, objecting to "the methodology". Affectionate rivalry, no change in status. (`TX-ASC-20261020-005`–`006`)
 - **Novi & Fen (shadow fox):** Novi had wanted to befriend the tiny training-mission fox; she met him as Fen and is friends with him ("Dad, he's perfect."). (`TX-ASC-20261020-006` msgs 0020–0021)
 - **Caleb & the Academy agreement:** Caleb accepted the cover name Elias and asked for one restoration clause to be tightened before signing; Jake calls him "Reliable Eli". (`TX-ASC-20261020-007` msgs 0008–0010, 0027–0028)
+
+## ASCENDANT relationship updates — ALT-SYNC-20261022-032 (CP023, owner-confirmed)
+
+- **Phill & Caleb Thayne:** Caleb grants Phill only a joking **provisional Thayne-adjacent status**, not full brother/family acceptance. Phill gave him the Pretty Neat Glaive (Mythical). Caleb knows Phill and Umbra love each other. (owner-confirmed 2026-10-22 (`ALT-SYNC-20261022-032`); literal source is inside unresolved `GAP-ASC-20261018-001`)

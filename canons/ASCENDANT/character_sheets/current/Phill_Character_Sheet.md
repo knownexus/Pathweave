@@ -79,7 +79,7 @@
 Novi chose adoption and independence and calls Phill Dad and Umbra Mum. Phill's disclosed childhood background includes teacher Mr Jackson, peer teaching with Andrew and Elliot, and two teacher parents. He said neither parent told him “I'm proud of you” or “I love you” before their deaths; do not infer their feelings. Source: File 01 and CP022.
 
 ## Currentization — ALT-SYNC-20261022-030
-- Fights in a shadow armour (training armour over phasing armour; spikes, blunt/sharp lashes, threshold durability, point-of-contact phasing). Details: `07b_Mechanics_Reference.md`.
+- Fights in his **shadow armour** (a manual shadow skill: spikes, blunt/sharp lashes, threshold durability) over his **phasing armour** (separate unnamed equipment, no stated rarity; point-of-contact phasing). Details: `07b_Mechanics_Reference.md`.
 - B-grade Evolution Challenge recorded complete via Section 275 (True Peak B-grade).
 - Commands shadow foxes Fen and Jen (his "alpha team") and their mother Nora.
 - Passed Umbra's pre-restriction baseline; now active in the Academy as restricted **Jake** (see the undercover-exercise reference).

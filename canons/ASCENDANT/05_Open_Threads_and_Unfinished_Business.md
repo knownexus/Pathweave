@@ -638,3 +638,9 @@ Promoted from `ALT-INDEX-20261020-001` (transcripts `TX-ASC-20261018-005` … `T
 - **Food-preservation storage ring — PROPOSAL ONLY.** Kitchen staff interested subject to expert review; no permission, funding or mechanics. (`ALT-CP-20261021-029`)
 - **Cookie Assassin — running joke.** The communal-cookie note may become a corridor mystery; Charlie may "explore after hours". (`TX-ASC-20261021-001`–`002`)
 - **Room 214 scene — PAUSED** with Vi inviting Jake to sit with her. (`00_CURRENT_STATE.md`)
+
+## ASCENDANT Open-Thread Update — ALT-SYNC-20261022-032
+
+- **Court family day — SUPPORTED IN PRINCIPLE, not implemented.** Secure and voluntary, with strict privacy and operational separation. No date or policy. (owner-confirmed 2026-10-22 (`ALT-SYNC-20261022-032`); literal source is inside unresolved `GAP-ASC-20261018-001`)
+- **Pretty Neat Glaive mechanics — UNESTABLISHED.** Do not invent cost, cooldown, duration or resistance.
+- **Phasing armour — unnamed, no stated rarity.** Distinct from the shadow armour (a manual skill).
