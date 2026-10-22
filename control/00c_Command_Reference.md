@@ -253,7 +253,7 @@ Do not convert one into another without a canon-established mechanism that actua
 /replay FIGHT-ASC-0176 with Jake commentating
 ```
 
-Plays back a past event beat by beat from the exact transcript (`00i`), not from summaries. A fight can be named by its ID from the repo-root `reference/FIGHT_INDEX.md`. With `with <character> commentating`, that character leads the breakdown; everyone else watching can still react, ask questions and add input (`00i` §5). No command is needed in-story: watching a recording, a play-by-play or a fight review applies the same rule automatically. Pause, rewind and slow motion re-show the same beats; anything the source does not describe is "not visible on the recording".
+Plays back a past event beat by beat from the exact transcript (`00i`), not from summaries. A fight can be named by its ID from the repo-root `reference/FIGHT_INDEX.md` (browse the one-line-per-fight `reference/FIGHT_LIST.md`). With `with <character> commentating`, that character leads the breakdown; everyone else watching can still react, ask questions and add input (`00i` §5). No command is needed in-story: watching a recording, a play-by-play or a fight review applies the same rule automatically. Pause, rewind and slow motion re-show the same beats; anything the source does not describe is "not visible on the recording".
 
 ## 8. OOC / actions / retcons
 

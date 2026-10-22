@@ -2,6 +2,7 @@ name: Import transcripts
 
 # Upload a chat export, commit an immutable live capture chunk, or freeze a legacy
 # spool in control/branch_registry.yaml and this packages the evidence on main.
+# It also rebuilds reference/FIGHT_LIST.md whenever reference/FIGHT_INDEX.md changes.
 on:
   push:
     branches:
@@ -10,6 +11,8 @@ on:
       - 'canons/*/transcripts/inbox/**'
       - 'canons/*/transcripts/live/captures/**'
       - 'control/branch_registry.yaml'
+      - 'reference/FIGHT_INDEX.md'
+      - 'control/tools/build_fight_list.py'
   workflow_dispatch:
 
 permissions:
@@ -46,6 +49,8 @@ jobs:
             : > "$report"
             python control/tools/import_transcripts.py --apply | tee -a "$report"
             python control/tools/import_live_transcript_captures.py --apply | tee -a "$report"
+            imported="$(git status --porcelain)"
+            python control/tools/build_fight_list.py
             if [ -z "$(git status --porcelain)" ]; then
               exit 0
             fi
@@ -56,7 +61,12 @@ jobs:
             python control/tools/check_transcript_packages.py
             python control/tools/check_live_transcript_captures.py --strict-manifest
             git add -A
-            title=$(python control/tools/import_live_transcript_captures.py --commit-title "$report")
+            if [ -n "$imported" ]; then
+              title=$(python control/tools/import_live_transcript_captures.py --commit-title "$report")
+            else
+              title="repo reference: rebuild fight list"
+              echo "reference/FIGHT_LIST.md rebuilt from reference/FIGHT_INDEX.md" > "$report"
+            fi
             git commit --quiet -F - <<EOM
           $title
 
