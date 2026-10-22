@@ -10,7 +10,8 @@ source_original_name: CAP-ASC-20261020-000023.md
 source_sha256: b4445caccec3e2768a56426ee01b0a13e5cd9283989dc7ac01843b050033d145
 notes: |
   Immutable transcript-only /transcript capture chunk.
-  The CAP file is the exact evidence source; packaging does not rewrite it.
+  The CAP file was the exact evidence source; it was retired after packaging
+  (see live/retired.yaml) and this byte-identical shard is now the exact source.
   overlap_with_previous: 0 (leading messages proven byte-identical to the end of the previous capture stream; index from the next message)
 sharding:
   target_messages: 100
@@ -22,7 +23,7 @@ sharding:
 parts:
   - sequence: 001
     file: shard-001_messages-0001-0026.md
-    legacy_path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261020-000023.md
+    legacy_path: canons/ASCENDANT/transcripts/sessions/2026-10-20/TX-ASC-20261020-004/shard-001_messages-0001-0026.md
     legacy_byte_start: 0
     legacy_byte_end: 34501
     git_blob: 55b0c6f3353d22fcc9684a7470e46e4360285d4f

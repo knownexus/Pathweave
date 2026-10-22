@@ -4,15 +4,7 @@ schema: pathweave-live-capture-manifest/v2
 canon: ASCENDANT
 capture_root: canons/ASCENDANT/transcripts/live/captures
 next_sequence: 37
-total_captures: 36
-total_messages: 861
-last_capture:
-  id: CAP-ASC-20261022-000036
-  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261022-000036.md
-  sha256: 1ceb3b97d31a8111a5fc467108ebd8341d5d05bfe32d1e48675df29ab6916bcf
-  message_count: 17
-  overlap_with_previous: 0
-last_message:
-  role: ASSISTANT
-  starts: "**Court of Shadows Academy — 14:08** *Umbra looks up at you, her expression immediately softening.* **Umbra:** \"Of course, darling.\" *She gives your hand a gent"
-  ends: "y intertwined with yours.* *Once you're out of easy earshot, she turns toward you, giving you her full attention.* **Umbra:** \"What's on your mind, sweetheart?\""
+total_captures: 0
+total_messages: 0
+last_capture: null
+last_message: null

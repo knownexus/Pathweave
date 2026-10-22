@@ -8,7 +8,8 @@ This directory is the canonical machine-readable organization layer for ASCENDAN
 - Each shard is an exact byte slice of the source recorded by `legacy_path`, `legacy_byte_start`, and `legacy_byte_end`. Concatenating all shards for one source reproduces that source byte-for-byte.
 - `gaps/` contains explicit unresolved source-gap records. A gap record is provenance only and is never substitute transcript text.
 - `live/manifest.yaml` is the small boundary manifest derived from the captures by CI; `/transcript` only reads it.
-- `live/captures/CAP-*.md` contains immutable exact `/transcript` capture chunks. New capture writes go here under `control/00g_Transcript_Capture_Architecture.md`.
+- `live/captures/CAP-*.md` contains immutable exact `/transcript` capture chunks. New capture writes go here under `control/00g_Transcript_Capture_Architecture.md`. Once packaged, a capture may be retired (deleted) on the owner's request; `live/retired.yaml` records it and its package shard becomes the exact source.
+- `../transcript_archive/live_spools/` holds every legacy `12_LIVE_RAW_TRANSCRIPT*` spool (registry `spool_dir`); each is sealed as a `TX-*` package.
 - The registry's older `active` spool is retained as **legacy frozen** evidence after cutover. It is not a writable live-capture destination. Once frozen/archived, `.github/workflows/import_transcripts.yml` may seal it into a normal `TX-*` package.
 - `inbox/` receives complete chat exports; the same workflow packages them (see `inbox/README.md`). New packages carry `semantic_index: pending` until `[[sync]]` indexes them.
 - The importer also packages new immutable `CAP-*` chunks asynchronously without rewriting the source capture.

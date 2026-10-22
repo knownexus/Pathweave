@@ -298,11 +298,6 @@ packages:
     date: 2026-10-21
     manifest: transcripts/sessions/2026-10-21/TX-ASC-20261021-006/manifest.yaml
     semantic_index: pending
-  - order: 062
-    id: TX-ASC-20261022-001
-    date: 2026-10-22
-    manifest: transcripts/sessions/2026-10-22/TX-ASC-20261022-001/manifest.yaml
-    semantic_index: pending
   - order: 063
     id: TX-ASC-20261020-011
     date: 2026-10-20

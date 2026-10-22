@@ -49,7 +49,7 @@ source: exact-visible-chat-tail
 
 Message blocks are the exact visible `### USER` / `### ASSISTANT` turns in source order, including visible OOC/maintenance messages. Hidden instructions, reasoning and tool internals are excluded. Do not add hash, count, sequence or previous-capture fields.
 
-Once committed, a capture is immutable transcript evidence. Never edit, merge, rewrite or delete one; CI rejects any change to an existing `CAP-*` file. Missing literal text is represented by a GAP/receipt, never reconstruction.
+Once committed, a capture is immutable transcript evidence. Never edit, merge, rewrite or delete one from chat; CI rejects any change to an existing `CAP-*` file except an owner-requested **retirement**: a capture whose exact bytes are already held by its `TX-*` shard (or by a complete chat export the owner imports) may be deleted when it is recorded in `transcripts/live/retired.yaml`. Retired sequence numbers are never reused. Missing literal text is represented by a GAP/receipt, never reconstruction.
 
 v1 captures stay valid; their header errors are in `transcripts/live/errata.yaml` (the bytes win).
 
@@ -103,7 +103,7 @@ A failed or partial capture does not become successful because a checkpoint's st
 Never:
 
 - write the manifest, hashes or counts from chat;
-- mutate, delete or overwrite an existing `CAP-*` file;
+- mutate, delete or overwrite an existing `CAP-*` file (retirement in §2 is owner-requested maintenance, not `/transcript`);
 - deduplicate on semantic similarity;
 - reconstruct unavailable text;
 - claim capture success before rereading the committed file;

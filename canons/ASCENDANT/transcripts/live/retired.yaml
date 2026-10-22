@@ -1,0 +1,189 @@
+schema: pathweave-live-capture-retired/v1
+canon: ASCENDANT
+# Live captures deleted after their exact bytes were held elsewhere. Their sequence numbers are
+# never reused: the manifest's next_sequence starts after retired_through_sequence.
+#   packaged             -> the TX package shard is byte-identical to the retired CAP file.
+#   superseded_by_export -> the capture overlapped a complete chat export the owner holds for
+#                           inbox import; its TX package was removed so the export is not duplicated.
+retired_through_sequence: 36
+entries:
+  - capture_id: CAP-ASC-20261019-000001
+    sha256: d670efb3ec217795f006b939d77a762ec305aaf67ff1b0f6cc8b2ce29673535d
+    disposition: packaged
+    package: TX-ASC-20261019-005
+    retired: 2026-10-22
+  - capture_id: CAP-ASC-20261019-000002
+    sha256: 1a221a077aea62347aa92a9720b99a11fb22c3e4f18e5779a42e66f701f650cd
+    disposition: packaged
+    package: TX-ASC-20261019-006
+    retired: 2026-10-22
+  - capture_id: CAP-ASC-20261019-000003
+    sha256: ec099d5b6d60981d4b0364674b84483f4b2651052943962c1699909a735da430
+    disposition: packaged
+    package: TX-ASC-20261019-007
+    retired: 2026-10-22
+  - capture_id: CAP-ASC-20261019-000004
+    sha256: cfb448ef0216ba1b922abbd30020820d46ed6f09ee7cf63c065b185e1fe06607
+    disposition: packaged
+    package: TX-ASC-20261019-008
+    retired: 2026-10-22
+  - capture_id: CAP-ASC-20261019-000005
+    sha256: 215fbccc80853b33d6b65f15e344555eced5d0f91ff34034c956fa0fb11f9aa1
+    disposition: packaged
+    package: TX-ASC-20261019-009
+    retired: 2026-10-22
+  - capture_id: CAP-ASC-20261019-000006
+    sha256: c65481b3f6c13e0fc1e461bc841cd2cd880600cefebb0de9147ef9837f0ae812
+    disposition: packaged
+    package: TX-ASC-20261019-010
+    retired: 2026-10-22
+  - capture_id: CAP-ASC-20261019-000007
+    sha256: 01287822ff3c0edfa35fd914c8fe347fc020a7b57b90e4ca35d1621c93de4566
+    disposition: packaged
+    package: TX-ASC-20261019-011
+    retired: 2026-10-22
+  - capture_id: CAP-ASC-20261019-000008
+    sha256: 8e594111fa9a1c5fdcef089334f76fc4fcbd6cb51f36322590166b86e6eddbe5
+    disposition: packaged
+    package: TX-ASC-20261019-012
+    retired: 2026-10-22
+  - capture_id: CAP-ASC-20261019-000009
+    sha256: 7f8aeb185e8162d93587445cb19c270cd706ce3bb44bb1dbeb165ef50f069271
+    disposition: packaged
+    package: TX-ASC-20261019-013
+    retired: 2026-10-22
+  - capture_id: CAP-ASC-20261019-000010
+    sha256: 052caf81742a6d7ab0047c92968eb06f3889f95029058acccfcc45b06c7b8e99
+    disposition: packaged
+    package: TX-ASC-20261019-014
+    retired: 2026-10-22
+  - capture_id: CAP-ASC-20261019-000011
+    sha256: 118ffc03e3a693f26dbc7b301f74abab6b84264574308b6394385ec14463f474
+    disposition: packaged
+    package: TX-ASC-20261019-015
+    retired: 2026-10-22
+  - capture_id: CAP-ASC-20261019-000012
+    sha256: 0975f94531b9a146bc7e4106b7a78ebd5d89ef9069735d346770df47edeec0ab
+    disposition: packaged
+    package: TX-ASC-20261019-016
+    retired: 2026-10-22
+  - capture_id: CAP-ASC-20261019-000013
+    sha256: 3281008e02ecf8e8e8343a298419b22c04d9d7ea234bdab8fea1af3d8710c628
+    disposition: packaged
+    package: TX-ASC-20261019-017
+    retired: 2026-10-22
+  - capture_id: CAP-ASC-20261019-000014
+    sha256: 2f360081679c29ee88fd8457cee0a443f89e0a7a7da5bb63f3d96bdf66a61977
+    disposition: packaged
+    package: TX-ASC-20261019-018
+    retired: 2026-10-22
+  - capture_id: CAP-ASC-20261019-000015
+    sha256: 9fa09262cbe24adf8671a2cb0e3339eac06201ebbc80911097c5a6ee2a702381
+    disposition: packaged
+    package: TX-ASC-20261019-019
+    retired: 2026-10-22
+  - capture_id: CAP-ASC-20261019-000016
+    sha256: 100718ebad6dd009660f552801d11835c72989ee465dbac95e0a5dbab3179ab8
+    disposition: packaged
+    package: TX-ASC-20261019-020
+    retired: 2026-10-22
+  - capture_id: CAP-ASC-20261019-000017
+    sha256: d7f06213d3a3f0e65d0d83ea8f950a9c86c5439b4acca48caa8a13e87a379273
+    disposition: packaged
+    package: TX-ASC-20261019-021
+    retired: 2026-10-22
+  - capture_id: CAP-ASC-20261019-000018
+    sha256: a839d842eea4eb70bb34f57e74abb2227089aa6eb9c55e17f2ab07c59411461a
+    disposition: packaged
+    package: TX-ASC-20261019-022
+    retired: 2026-10-22
+  - capture_id: CAP-ASC-20261019-000019
+    sha256: 7ae9402648988da79c434eb5a00e9ae062ba92314e89a5e5476333a100bac638
+    disposition: packaged
+    package: TX-ASC-20261019-023
+    retired: 2026-10-22
+  - capture_id: CAP-ASC-20261020-000020
+    sha256: fc891ca3c51301043795fd428d5b8d899eb271023a204281e20ac1fce0cc9f72
+    disposition: packaged
+    package: TX-ASC-20261020-001
+    retired: 2026-10-22
+  - capture_id: CAP-ASC-20261020-000021
+    sha256: ce9a0d393ac12df4b00c6031410ce7cf0820cdb3814fff48e363e97e5b37cf09
+    disposition: packaged
+    package: TX-ASC-20261020-002
+    retired: 2026-10-22
+  - capture_id: CAP-ASC-20261020-000022
+    sha256: 389f40273fa0a7712799f9da70f29103ffd5ff330181662314e839d654cfd9bc
+    disposition: packaged
+    package: TX-ASC-20261020-003
+    retired: 2026-10-22
+  - capture_id: CAP-ASC-20261020-000023
+    sha256: b4445caccec3e2768a56426ee01b0a13e5cd9283989dc7ac01843b050033d145
+    disposition: packaged
+    package: TX-ASC-20261020-004
+    retired: 2026-10-22
+  - capture_id: CAP-ASC-20261020-000024
+    sha256: 827218c6bed2ee67f20ec8aec27e5cc953b05971a90a65792097123b5bc9dab1
+    disposition: packaged
+    package: TX-ASC-20261020-005
+    retired: 2026-10-22
+  - capture_id: CAP-ASC-20261020-000025
+    sha256: 45548a893d7408bc1843b54d644c284ecfe87ec7f04fbccbd425853dc867781c
+    disposition: packaged
+    package: TX-ASC-20261020-006
+    retired: 2026-10-22
+  - capture_id: CAP-ASC-20261020-000026
+    sha256: 51d29dbafa774efa689d0bd417f3c57882f32ad894d41ae5a3e61eb0f67e30a9
+    disposition: packaged
+    package: TX-ASC-20261020-007
+    retired: 2026-10-22
+  - capture_id: CAP-ASC-20261020-000027
+    sha256: a9ed90949377c17f3f5db32bbd1a64c356bc97f367978a9b4201cd329167943f
+    disposition: packaged
+    package: TX-ASC-20261020-008
+    retired: 2026-10-22
+  - capture_id: CAP-ASC-20261020-000028
+    sha256: e226861b1e5b06d2b9640089e1b47747a5987f1bf07fc8373b17844248b84997
+    disposition: packaged
+    package: TX-ASC-20261020-009
+    retired: 2026-10-22
+  - capture_id: CAP-ASC-20261020-000029
+    sha256: 0c417692b0378c030d02384d391d274c3c660d6702d4e1f2223f9135325b61b1
+    disposition: packaged
+    package: TX-ASC-20261020-010
+    retired: 2026-10-22
+  - capture_id: CAP-ASC-20261021-000030
+    sha256: ffc68f86f58cbc009e333a1c1b54463f8e7f13e081f37cbd36a2f9bce0bca18b
+    disposition: packaged
+    package: TX-ASC-20261021-001
+    retired: 2026-10-22
+  - capture_id: CAP-ASC-20261021-000031
+    sha256: c6b1df96ca773b222aad356f3406d342fcb04162a1a751d4b99f382d4edaada5
+    disposition: packaged
+    package: TX-ASC-20261021-002
+    retired: 2026-10-22
+  - capture_id: CAP-ASC-20261021-000032
+    sha256: f58e73f1328fa1e66d07071def35aeb19e6967785757b16750761afd7d80cd4e
+    disposition: packaged
+    package: TX-ASC-20261021-003
+    retired: 2026-10-22
+  - capture_id: CAP-ASC-20261021-000033
+    sha256: e11788eab012cef2f7a7b5e56eca20238b5644473e325fd1cb21c41efe15eab3
+    disposition: packaged
+    package: TX-ASC-20261021-004
+    retired: 2026-10-22
+  - capture_id: CAP-ASC-20261021-000034
+    sha256: 570de57b91a42e1d9ea2c1f7e61679ddcd4572764a990997128f2504974fff98
+    disposition: packaged
+    package: TX-ASC-20261021-005
+    retired: 2026-10-22
+  - capture_id: CAP-ASC-20261021-000035
+    sha256: c94c9da49934a09bfada952ac37e074d3b472580aa8c8abb5c3e7712593e2a2f
+    disposition: packaged
+    package: TX-ASC-20261021-006
+    retired: 2026-10-22
+  - capture_id: CAP-ASC-20261022-000036
+    sha256: 1ceb3b97d31a8111a5fc467108ebd8341d5d05bfe32d1e48675df29ab6916bcf
+    disposition: superseded_by_export
+    superseded_by: "Startup state update" chat export (exported 2026-10-22T17:19:11Z, 1004 messages; this capture = export messages 843-857)
+    retired: 2026-10-22

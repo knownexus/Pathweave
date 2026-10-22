@@ -79,7 +79,6 @@ High-value common-ancestry package:
 | 059 | `TX-ASC-20261021-004` | 2026-10-21 | Live capture CAP-ASC-20261021-000033 | 11 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
 | 060 | `TX-ASC-20261021-005` | 2026-10-21 | Live capture CAP-ASC-20261021-000034 | 6 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
 | 061 | `TX-ASC-20261021-006` | 2026-10-21 | Live capture CAP-ASC-20261021-000035 | 7 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
-| 062 | `TX-ASC-20261022-001` | 2026-10-22 | Live capture CAP-ASC-20261022-000036 | 17 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
 | 063 | `TX-ASC-20261020-011` | 2026-10-20 | Sealed live spool 12_LIVE_RAW_TRANSCRIPT_THROUGH_CP006.md | 13 retained messages in 1 shard(s); sealed rotated live spool; GAP receipts inside are provenance only; semantic index pending (`[[sync]]`) |
 | 064 | `TX-ASC-20261020-012` | 2026-10-20 | Sealed live spool 12_LIVE_RAW_TRANSCRIPT.md | 132 retained messages in 2 shard(s); sealed rotated live spool; GAP receipts inside are provenance only; semantic index pending (`[[sync]]`) |
 | 065 | `TX-ASC-20261020-013` | 2026-10-20 | Sealed live spool 12_LIVE_RAW_TRANSCRIPT_PART2.md | 13 retained messages in 1 shard(s); sealed rotated live spool; GAP receipts inside are provenance only; semantic index pending (`[[sync]]`) |

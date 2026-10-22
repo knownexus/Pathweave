@@ -39,9 +39,20 @@ jobs:
             echo "::warning::could not fetch base $BASE; skipping capture immutability check"
             exit 0
           fi
+          # A deletion is allowed only for a capture recorded in its canon's live/retired.yaml.
           changed=$(git diff --name-status --no-renames "$BASE" HEAD -- 'canons/*/transcripts/live/captures/CAP-*.md' | grep -v '^A' || true)
-          if [[ -n "$changed" ]]; then
-            printf 'Committed CAP-* captures are immutable; only additions are allowed:\n%s\n' "$changed" >&2
+          bad=""
+          while IFS=$'\t' read -r status path; do
+            [[ -z "$status" ]] && continue
+            retired="${path%/captures/*}/retired.yaml"
+            id=$(basename "$path" .md)
+            if [[ "$status" == D && -f "$retired" ]] && grep -qx "  - capture_id: $id" "$retired"; then
+              continue
+            fi
+            bad+="$status	$path"$'\n'
+          done <<< "$changed"
+          if [[ -n "$bad" ]]; then
+            printf 'Committed CAP-* captures are immutable; only additions and retirements recorded in live/retired.yaml are allowed:\n%s' "$bad" >&2
             exit 1
           fi
       - name: Run tool tests

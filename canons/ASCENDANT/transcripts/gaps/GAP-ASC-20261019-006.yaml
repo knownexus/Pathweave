@@ -5,7 +5,7 @@ status: unresolved
 date_recorded: 2026-10-19
 coverage_repair: ALT-COVERAGE-REPAIR-20261019-018
 meaning: Exact visible text after CAP-ASC-20261019-000009's final recoverable /transcript progress message and before the first currently recoverable message in CAP-ASC-20261019-000010 is unavailable in the active chat runtime. The missing literal span consists of the remaining progress/completion messages from that prior /transcript operation, which compacted out of literal runtime context after the capture commit. Their exact bodies are not reconstructed from generated summaries.
-source_receipt: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261019-000010.md
+source_receipt: canons/ASCENDANT/transcripts/sessions/2026-10-19/TX-ASC-20261019-014/shard-001_messages-0001-0034.md
 last_exact_before_gap: "I’m using the new immutable capture path from the refreshed repo state. I’ll pin live `main`, capture the exact visible tail after the frozen Part 17 boundary, and verify the new `CAP-*` chunk plus rolling manifest together—no story-state changes."
 first_exact_recoverable_text: "*into the void* acknowledged. Increasing now\n*i increase it to 85%*"
 repair_rule: Import only a later exact chat export/source that contains the missing span and surrounding order. Verify chronology and deduplicate proven overlap. Never reconstruct literal dialogue/narration from checkpoint summaries, semantic canon, generated memory or this gap description.
