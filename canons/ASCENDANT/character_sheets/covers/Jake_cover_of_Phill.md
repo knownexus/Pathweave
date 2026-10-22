@@ -4,6 +4,7 @@
 
 ## Current status — `ALT-SYNC-20261022-033`
 
+- **Threads at the Academy:** his cognitive threads are part of him (bloodline), not magic, a skill or an ability (owner ruling, 2026-10-22), so class bans on magic/System abilities do not cover them. Instructors do not know about the threads; he refused to explain his bloodline to the movement instructor (`TX-ASC-20261022-001` msgs 0741–0750).
 - **Supersedes the knowledge guard in §1 below.** Since the forest episode (`TX-ASC-20261022-001` msgs 0415–0442) the wearer knows his real name is Phill, that Jake is an alias, the exercise, all four real identities and that Novi is real. His combat memories, instincts and techniques remain sealed.
 - He chose to continue as a trainee under the cover, as himself (msgs 0567–0568). Narration may now use "Phill"; Academy dialogue still uses "Jake".
 - Relearned: connection-movement (teleport), an inherent trait the restriction only hides from perception (msgs 0517–0530, 0553, 0884–0887). Threads fully active again (msgs 0747–0796, 0817).
