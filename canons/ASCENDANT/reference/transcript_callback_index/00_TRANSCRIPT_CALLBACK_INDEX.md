@@ -24,8 +24,8 @@
 2. ROOT imported package `TX-ROOT-20261010-001` — recovered Mira source. **Callback coverage complete through message 1789.**
 3. ROOT/common-ancestry live-spool chain — archived Parts 1–3, chronology repair, and current active ROOT spool. **Callback pass complete through the current captured endpoint; explicit uncaptured spans remain GAPs and were not reconstructed.**
 4. ASCENDANT post-fork immutable packages, in `transcripts/packages.yaml` order. **Packages 001–008 now covered. Package 008 (`TX-ASC-20261016-001`) supplies exact CP016→CP017 source and is scene-level indexed through message 0934.**
-5. ASCENDANT live-spool chain. **Historical through-CP006 spool and Parts 1–6 have retrieval coverage at their retained endpoints. Parts 5 and 6 are indexed by chunks 029–030; Part 6 still contains explicit GAPs. Part-4's former CP015→CP016 GAP is retained only as historical provenance; exact recovered scene retrieval now routes through `TX-ASC-20261015-001`. Continue from the registry-designated active spool, and reopen raw sources before callbacks.**
-6. ASCENDANT sealed live spools Parts 9–16 and immutable live captures CAP-000001–000020 (`TX-ASC-20261018-005` … `TX-ASC-20261020-001`). **Indexed 2026-10-20 by chunks 034–045.** Part 17 is frozen legacy evidence and is not yet a sealed package.
+5. ASCENDANT live-spool chain (now sealed: through-CP006 `TX-ASC-20261020-011`, original spool `-012`, Part 2 `-013`, Part 3 `-014`, Part 17 `-015`; ROOT Parts 1–3 and the frozen ROOT spool are `TX-ROOT-20261020-001`…`-004`). **Historical through-CP006 spool and Parts 1–6 have retrieval coverage at their retained endpoints. Parts 5 and 6 are indexed by chunks 029–030; Part 6 still contains explicit GAPs. Part-4's former CP015→CP016 GAP is retained only as historical provenance; exact recovered scene retrieval now routes through `TX-ASC-20261015-001`. Continue from the registry-designated active spool, and reopen raw sources before callbacks.**
+6. ASCENDANT sealed live spools Parts 9–16 and immutable live captures CAP-000001–000020 (`TX-ASC-20261018-005` … `TX-ASC-20261020-001`). **Indexed 2026-10-20 by chunks 034–045.** Part 17 is sealed as `TX-ASC-20261020-015` and indexed by chunk 056.
 
 ## Chunk manifest
 
@@ -94,6 +94,13 @@
 | [047](047_ASCENDANT_Gap_Repair_CAP015_to_CAP016.md) | `TX-ASC-20261019-025` | gap repair GAP-ASC-20261019-008: Artemis stops at 85, dome ends, anti-aggression barrier (no-Artemis zone), hot chocolate bet | indexed |
 | [048](048_ASCENDANT_Gap_Repair_Part12_to_Part13.md) | `TX-ASC-20261019-026` | gap repair GAP-ASC-20261019-001: Academy disclosure to Mira, Art, Artemis and Eve and the cover-story design, shadow-armour reveal, Jake spar, durability and phasing tests, Phill vs. Artemis (she yields), dome playback, Dominion evolution and Class 350 | indexed |
 | [049](049_ASCENDANT_Gap_Repair_Part16_to_Part17.md) | `TX-ASC-20261019-027` | gap repair GAP-ASC-20261019-005: Part 16 `/transcript` completion, Pebble Contract bedroom scenario and defender rules, Nightmare Domain offer and participants' limits, ~30% headroom above Artemis's level, Umbra's test to just below 80% | indexed |
+| [050](050_ASCENDANT_20261020_Shadow_Armour_Replay_Artemis_Commentary.md) | `TX-ASC-20261020-002`–`TX-ASC-20261020-004` | shadow-armour fight replay, Artemis commentary, model-confirmation habit, rematch rivalry | indexed |
+| [051](051_ASCENDANT_20261020_Mira_Circle_Foxes_Umbra_Baseline.md) | `TX-ASC-20261020-005`–`TX-ASC-20261020-007` | Mira circle challenge, Fen/Jen/Nora foxes, Caleb contract clause, Umbra pre-restriction baseline | indexed |
+| [052](052_ASCENDANT_20261020_Cookie_Assassin_Inn_Evening.md) | `TX-ASC-20261020-008` | Cookie Assassin nickname, assassin-school discussion, inn evening | indexed |
+| [053](053_ASCENDANT_20261020_Undercover_Academy_Intake.md) | `TX-ASC-20261020-009` | rolled-back arrival, cover identities, intake forms, observation assessment | indexed |
+| [054](054_ASCENDANT_20261020_Academy_Assessment_Partial.md) | `TX-ASC-20261020-010` | observation/decision assessment, physical baseline, padded-knife test (Jake = Phill's cover) | indexed |
+| [055](055_ASCENDANT_20261021_Academy_Placement_Residence_Kitchen_Plushes.md) | `TX-ASC-20261021-001`–`TX-ASC-20261021-006` | placement summaries, "do not mistake friendliness for lack of caution", residence rules, timetables, kitchen access, Room 214, shadow-fox/duck/axolotl plushes, Cookies and Connections, friendship bread | indexed |
+| [056](056_ASCENDANT_Sealed_Live_Spool_Part17.md) | `TX-ASC-20261020-015` | Umbra's Nightmare Domain to Artemis's level, "End it", group domain setup, recovery lounge, tickling under review | indexed |
 
 ## Retrieval categories
 

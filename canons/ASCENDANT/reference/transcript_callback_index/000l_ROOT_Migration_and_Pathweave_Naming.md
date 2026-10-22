@@ -1,5 +1,6 @@
 # Transcript Callback Index — ROOT Chunk 000l
 
+**Sealed packages (2026-10-22):** Part 2 is `TX-ROOT-20261020-002`, Part 3 is `TX-ROOT-20261020-003` (the chronology repair file is not a spool and stays unpackaged). Content coverage below is unchanged.
 **Transcript route:** `TX-ROOT-LIVE-001` historical chain  
 **Sources:** `canons/ROOT/transcript_archive/live_spools/12_LIVE_RAW_TRANSCRIPT_PART2.md`, `12_TRANSCRIPT_REPAIR_2026-10-07.md`, and `12_LIVE_RAW_TRANSCRIPT_PART3.md`  
 **Coverage:** migration/cutover and exact chronology-repair material. Primarily OOC/project-history evidence.  

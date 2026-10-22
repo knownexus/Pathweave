@@ -227,3 +227,16 @@ No Fight Index entry is needed.
 **Status:** PARTIAL — new endpoint checkpointed; no older pending authority entry marked MERGED.
 **Capture:** CAP-ASC-20261021-000035 (partial).
 **Remaining:** ALT-CP-20261021-027 and older PENDING/PARTIAL entries, ALT-CP-20261021-029 authority targets, GAP-ASC-20261021-001 and transcript-index backlog.
+
+## ALT-INDEX-20261022-008 — Academy placement, residence, kitchen and plush details; sealed legacy spools
+**Status:** PENDING discovery; packages `TX-ASC-20261021-001`–`006` and `TX-ASC-20261020-011`–`015` (plus ROOT `TX-ROOT-20261020-001`–`004`) indexed `done`; callback chunks 055–056; no long-term canon promotion.
+**Source:** `TX-ASC-20261021-001` msgs 0001–0024, `TX-ASC-20261021-002` msgs 0001–0024, `TX-ASC-20261021-003` msgs 0002–0041, `TX-ASC-20261021-004` msgs 0001–0010, `TX-ASC-20261021-006` msgs 0001–0006.
+**Not yet represented in long-term authority:**
+- Residence rules: token-controlled access; visitors via the Registrar's office; leave signed out; no single curfew (be where the schedule requires, respect quiet periods); partners/family grant no dormitory access; overnights elsewhere must be cleared; personal spatial storage must stay within Academy rules and declared access limits.
+- Opening curriculum: Court purpose and obligations, mission reading, evidence vs inference, operational recordkeeping, communication, movement, medical basics, introductory shadow work, mana control, Court structure, Court Etiquette & Conduct, conditioning; Jake has extra beginner shadow practice and foundational movement.
+- Kitchen access via Registrar Anira Pell: approved-use hours, basic kitchen-safety signoff, clean-up; morning service has priority and kitchen staff assign where he works; ordinary baking outside service is easier; the 06:30 breakfast request is routed to the kitchen supervisor. Jake gave cookies to a kitchen worker (whole tray) and Pell (one plus a box of five).
+- Plush gifts in Room 214: Jake's own shadow-fox plush resembling Shadow Vex; a matching shadow-fox plush for Vi; a duck plush with boots and judgemental eyebrows for Charlie; an axolotl plush with Eli's flat look for Eli.
+- Breakfast intent: Jake rises at 06:30 and plans to cook for the four (sausage, bacon, egg, toast; varied, occasional requests), subject to kitchen approval.
+**Resolution note for `ALT-INDEX-20261021-006`/`007`:** the "actor ambiguity" is resolved by established canon: Jake is restricted Phill's cover name and Charlie is Jake Thayne's (`ALT-CP-20261021-026`, exercise reference). The assessed trainee and `FIGHT-ASC-0184` are Phill.
+**Legacy spools:** chunks 016–019 and 000k–000m already cover the sealed through-CP006, original, Part 2, Part 3 and ROOT spools; Part 17 (chunk 056) adds no facts beyond the merged Nightmare Domain timeline entries. Fight Index: `FIGHT-ASC-0123`, `0180` and `0183` re-pointed from spool lines to package messages; no new fights. No GAP resolved.
+**Targets for later [[sync]]:** `reference/Court_of_Shadows_Undercover_Recruit_Exercise.md` §§9–11, `04_Timeline.md`, relevant character mirrors.

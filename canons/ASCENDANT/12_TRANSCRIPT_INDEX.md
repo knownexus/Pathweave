@@ -64,26 +64,26 @@ High-value common-ancestry package:
 | 044 | `TX-ASC-20261019-025` | 2026-10-19 | ASCENDANT gap repair CAP-ASC-20261019-000015 to 000016 (domain ends, anti-aggression barrier) | 12 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; fills `GAP-ASC-20261019-008`; semantic index done (callback chunk 047) |
 | 045 | `TX-ASC-20261019-026` | 2026-10-19 | ASCENDANT gap repair Part 12 to Part 13 (Academy plan, shadow-armour spars with Jake and Artemis) | 154 retained messages in 2 shard(s); auto-imported export; 0 immediate repeats removed; fills `GAP-ASC-20261019-001`; semantic index done (callback chunk 048) |
 | 046 | `TX-ASC-20261019-027` | 2026-10-19 | ASCENDANT gap repair Part 16 to Part 17 (bedroom-infiltration scenario, Umbra enters the Nightmare Domain) | 19 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; fills `GAP-ASC-20261019-005`; semantic index done (callback chunk 049) |
-| 047 | `TX-ASC-20261020-002` | 2026-10-20 | Live capture CAP-ASC-20261020-000021 | 32 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
-| 048 | `TX-ASC-20261020-003` | 2026-10-20 | Live capture CAP-ASC-20261020-000022 | 22 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
-| 049 | `TX-ASC-20261020-004` | 2026-10-20 | Live capture CAP-ASC-20261020-000023 | 26 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
-| 050 | `TX-ASC-20261020-005` | 2026-10-20 | Live capture CAP-ASC-20261020-000024 | 31 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
-| 051 | `TX-ASC-20261020-006` | 2026-10-20 | Live capture CAP-ASC-20261020-000025 | 31 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
-| 052 | `TX-ASC-20261020-007` | 2026-10-20 | Live capture CAP-ASC-20261020-000026 | 30 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
-| 053 | `TX-ASC-20261020-008` | 2026-10-20 | Live capture CAP-ASC-20261020-000027 | 26 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
-| 054 | `TX-ASC-20261020-009` | 2026-10-20 | Live capture CAP-ASC-20261020-000028 | 25 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
-| 055 | `TX-ASC-20261020-010` | 2026-10-20 | Live capture CAP-ASC-20261020-000029 | 118 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
-| 056 | `TX-ASC-20261021-001` | 2026-10-21 | Live capture CAP-ASC-20261021-000030 | 28 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
-| 057 | `TX-ASC-20261021-002` | 2026-10-21 | Live capture CAP-ASC-20261021-000031 | 24 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
-| 058 | `TX-ASC-20261021-003` | 2026-10-21 | Live capture CAP-ASC-20261021-000032 | 47 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
-| 059 | `TX-ASC-20261021-004` | 2026-10-21 | Live capture CAP-ASC-20261021-000033 | 11 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
-| 060 | `TX-ASC-20261021-005` | 2026-10-21 | Live capture CAP-ASC-20261021-000034 | 6 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
-| 061 | `TX-ASC-20261021-006` | 2026-10-21 | Live capture CAP-ASC-20261021-000035 | 7 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
-| 063 | `TX-ASC-20261020-011` | 2026-10-20 | Sealed live spool 12_LIVE_RAW_TRANSCRIPT_THROUGH_CP006.md | 13 retained messages in 1 shard(s); sealed rotated live spool; GAP receipts inside are provenance only; semantic index pending (`[[sync]]`) |
-| 064 | `TX-ASC-20261020-012` | 2026-10-20 | Sealed live spool 12_LIVE_RAW_TRANSCRIPT.md | 132 retained messages in 2 shard(s); sealed rotated live spool; GAP receipts inside are provenance only; semantic index pending (`[[sync]]`) |
-| 065 | `TX-ASC-20261020-013` | 2026-10-20 | Sealed live spool 12_LIVE_RAW_TRANSCRIPT_PART2.md | 13 retained messages in 1 shard(s); sealed rotated live spool; GAP receipts inside are provenance only; semantic index pending (`[[sync]]`) |
-| 066 | `TX-ASC-20261020-014` | 2026-10-20 | Sealed live spool 12_LIVE_RAW_TRANSCRIPT_PART3.md | 4 retained messages in 1 shard(s); sealed rotated live spool; GAP receipts inside are provenance only; semantic index pending (`[[sync]]`) |
-| 067 | `TX-ASC-20261020-015` | 2026-10-20 | Sealed live spool 12_LIVE_RAW_TRANSCRIPT_PART17.md | 27 retained messages in 1 shard(s); sealed rotated live spool; GAP receipts inside are provenance only; semantic index pending (`[[sync]]`) |
+| 047 | `TX-ASC-20261020-002` | 2026-10-20 | Live capture CAP-ASC-20261020-000021 | 32 retained messages in 1 shard(s); immutable live capture chunk; semantic index done |
+| 048 | `TX-ASC-20261020-003` | 2026-10-20 | Live capture CAP-ASC-20261020-000022 | 22 retained messages in 1 shard(s); immutable live capture chunk; semantic index done |
+| 049 | `TX-ASC-20261020-004` | 2026-10-20 | Live capture CAP-ASC-20261020-000023 | 26 retained messages in 1 shard(s); immutable live capture chunk; semantic index done |
+| 050 | `TX-ASC-20261020-005` | 2026-10-20 | Live capture CAP-ASC-20261020-000024 | 31 retained messages in 1 shard(s); immutable live capture chunk; semantic index done |
+| 051 | `TX-ASC-20261020-006` | 2026-10-20 | Live capture CAP-ASC-20261020-000025 | 31 retained messages in 1 shard(s); immutable live capture chunk; semantic index done |
+| 052 | `TX-ASC-20261020-007` | 2026-10-20 | Live capture CAP-ASC-20261020-000026 | 30 retained messages in 1 shard(s); immutable live capture chunk; semantic index done |
+| 053 | `TX-ASC-20261020-008` | 2026-10-20 | Live capture CAP-ASC-20261020-000027 | 26 retained messages in 1 shard(s); immutable live capture chunk; semantic index done |
+| 054 | `TX-ASC-20261020-009` | 2026-10-20 | Live capture CAP-ASC-20261020-000028 | 25 retained messages in 1 shard(s); immutable live capture chunk; semantic index done |
+| 055 | `TX-ASC-20261020-010` | 2026-10-20 | Live capture CAP-ASC-20261020-000029 | 118 retained messages in 1 shard(s); immutable live capture chunk; semantic index done |
+| 056 | `TX-ASC-20261021-001` | 2026-10-21 | Live capture CAP-ASC-20261021-000030 | 28 retained messages in 1 shard(s); immutable live capture chunk; semantic index done |
+| 057 | `TX-ASC-20261021-002` | 2026-10-21 | Live capture CAP-ASC-20261021-000031 | 24 retained messages in 1 shard(s); immutable live capture chunk; semantic index done |
+| 058 | `TX-ASC-20261021-003` | 2026-10-21 | Live capture CAP-ASC-20261021-000032 | 47 retained messages in 1 shard(s); immutable live capture chunk; semantic index done |
+| 059 | `TX-ASC-20261021-004` | 2026-10-21 | Live capture CAP-ASC-20261021-000033 | 11 retained messages in 1 shard(s); immutable live capture chunk; semantic index done |
+| 060 | `TX-ASC-20261021-005` | 2026-10-21 | Live capture CAP-ASC-20261021-000034 | 6 retained messages in 1 shard(s); immutable live capture chunk; semantic index done |
+| 061 | `TX-ASC-20261021-006` | 2026-10-21 | Live capture CAP-ASC-20261021-000035 | 7 retained messages in 1 shard(s); immutable live capture chunk; semantic index done |
+| 063 | `TX-ASC-20261020-011` | 2026-10-20 | Sealed live spool 12_LIVE_RAW_TRANSCRIPT_THROUGH_CP006.md | 13 retained messages in 1 shard(s); sealed rotated live spool; GAP receipts inside are provenance only; semantic index done |
+| 064 | `TX-ASC-20261020-012` | 2026-10-20 | Sealed live spool 12_LIVE_RAW_TRANSCRIPT.md | 132 retained messages in 2 shard(s); sealed rotated live spool; GAP receipts inside are provenance only; semantic index done |
+| 065 | `TX-ASC-20261020-013` | 2026-10-20 | Sealed live spool 12_LIVE_RAW_TRANSCRIPT_PART2.md | 13 retained messages in 1 shard(s); sealed rotated live spool; GAP receipts inside are provenance only; semantic index done |
+| 066 | `TX-ASC-20261020-014` | 2026-10-20 | Sealed live spool 12_LIVE_RAW_TRANSCRIPT_PART3.md | 4 retained messages in 1 shard(s); sealed rotated live spool; GAP receipts inside are provenance only; semantic index done |
+| 067 | `TX-ASC-20261020-015` | 2026-10-20 | Sealed live spool 12_LIVE_RAW_TRANSCRIPT_PART17.md | 27 retained messages in 1 shard(s); sealed rotated live spool; GAP receipts inside are provenance only; semantic index done |
 
 Recovered exact source, packaged as `TX-ASC-20261019-026`: `transcript_archive/source_imports/2026-10-19/README_Write_Academy_Boundaries_Part12_to_Part13.md` records the owner-supplied `Write Academy Boundaries` export that bridges Parts 12→13 and supplies the substantive literal span tracked by `GAP-ASC-20261019-001`.
 

@@ -10,10 +10,10 @@
 |---:|---|---|---|---|
 | 001 | `TX-ROOT-20260927-001` | 2026-09-27 | New Canon literal export | two ordered literal parts; Part 2 is the unique continuation after the proven two-message overlap |
 | 002 | `TX-ROOT-20261010-001` | 2026-10-10 | recovered Mira canon source | five message-boundary parts, messages 0001–1789 in normalized Markdown |
-| 003 | `TX-ROOT-20261020-001` | 2026-10-20 | Sealed live spool 12_LIVE_RAW_TRANSCRIPT_PART1.md | 206 retained messages in 2 shard(s); sealed rotated live spool; GAP receipts inside are provenance only; semantic index pending (`[[sync]]`) |
-| 004 | `TX-ROOT-20261020-002` | 2026-10-20 | Sealed live spool 12_LIVE_RAW_TRANSCRIPT_PART2.md | 27 retained messages in 1 shard(s); sealed rotated live spool; GAP receipts inside are provenance only; semantic index pending (`[[sync]]`) |
-| 005 | `TX-ROOT-20261020-003` | 2026-10-20 | Sealed live spool 12_LIVE_RAW_TRANSCRIPT_PART3.md | 3 retained messages in 1 shard(s); sealed rotated live spool; GAP receipts inside are provenance only; semantic index pending (`[[sync]]`) |
-| 006 | `TX-ROOT-20261020-004` | 2026-10-20 | Sealed live spool 12_LIVE_RAW_TRANSCRIPT.md | 5 retained messages in 1 shard(s); sealed rotated live spool; GAP receipts inside are provenance only; semantic index pending (`[[sync]]`) |
+| 003 | `TX-ROOT-20261020-001` | 2026-10-20 | Sealed live spool 12_LIVE_RAW_TRANSCRIPT_PART1.md | 206 retained messages in 2 shard(s); sealed rotated live spool; GAP receipts inside are provenance only; semantic index done |
+| 004 | `TX-ROOT-20261020-002` | 2026-10-20 | Sealed live spool 12_LIVE_RAW_TRANSCRIPT_PART2.md | 27 retained messages in 1 shard(s); sealed rotated live spool; GAP receipts inside are provenance only; semantic index done |
+| 005 | `TX-ROOT-20261020-003` | 2026-10-20 | Sealed live spool 12_LIVE_RAW_TRANSCRIPT_PART3.md | 3 retained messages in 1 shard(s); sealed rotated live spool; GAP receipts inside are provenance only; semantic index done |
+| 006 | `TX-ROOT-20261020-004` | 2026-10-20 | Sealed live spool 12_LIVE_RAW_TRANSCRIPT.md | 5 retained messages in 1 shard(s); sealed rotated live spool; GAP receipts inside are provenance only; semantic index done |
 
 Resolve each package through `transcripts/packages.yaml`, then read that package's `manifest.yaml`. The manifest is the source-of-truth for normalized payload filenames, original/legacy paths, ordering, byte sizes and integrity metadata.
 

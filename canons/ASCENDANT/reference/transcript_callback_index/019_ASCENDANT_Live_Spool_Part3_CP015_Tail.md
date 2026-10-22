@@ -1,5 +1,6 @@
 # Transcript Callback Index — ASCENDANT Chunk 019
 
+**Sealed package (2026-10-22):** `TX-ASC-20261020-014` holds this spool byte-for-byte; open its shards in `transcripts/sessions/` for retrieval. Content coverage below is unchanged.
 **Source route:** ASCENDANT live-spool chain, `12_LIVE_RAW_TRANSCRIPT_PART3.md`
 **Coverage:** exact CP015 visible tail immediately after `TX-ASC-20261012-002` message 0232 / Liora: `You're in the party.`
 **Status:** retrieval reference; not canon authority. This is a very short exact tail followed by `[[sync]]`.

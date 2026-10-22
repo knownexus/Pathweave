@@ -1,5 +1,6 @@
 # Transcript Callback Index — ASCENDANT Chunk 017
 
+**Sealed package (2026-10-22):** `TX-ASC-20261020-012` holds this spool byte-for-byte; open its shards in `transcripts/sessions/` for retrieval. Content coverage below is unchanged.
 **Source route:** ASCENDANT live-spool chain, `12_LIVE_RAW_TRANSCRIPT.md`
 **Coverage:** imported-source receipts around CP007 plus the exact visible local continuation preserved before `ALT-CP-20261007-008`.
 **Status:** retrieval reference; not canon authority.

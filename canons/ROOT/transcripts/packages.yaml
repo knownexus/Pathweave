@@ -14,22 +14,22 @@ packages:
     id: TX-ROOT-20261020-001
     date: 2026-10-20
     manifest: transcripts/sessions/2026-10-20/TX-ROOT-20261020-001/manifest.yaml
-    semantic_index: pending
+    semantic_index: done
   - order: 004
     id: TX-ROOT-20261020-002
     date: 2026-10-20
     manifest: transcripts/sessions/2026-10-20/TX-ROOT-20261020-002/manifest.yaml
-    semantic_index: pending
+    semantic_index: done
   - order: 005
     id: TX-ROOT-20261020-003
     date: 2026-10-20
     manifest: transcripts/sessions/2026-10-20/TX-ROOT-20261020-003/manifest.yaml
-    semantic_index: pending
+    semantic_index: done
   - order: 006
     id: TX-ROOT-20261020-004
     date: 2026-10-20
     manifest: transcripts/sessions/2026-10-20/TX-ROOT-20261020-004/manifest.yaml
-    semantic_index: pending
+    semantic_index: done
 active_spool:
   id: TX-ROOT-LIVE-001
   path: canons/ROOT/transcript_archive/live_spools/12_LIVE_RAW_TRANSCRIPT.md

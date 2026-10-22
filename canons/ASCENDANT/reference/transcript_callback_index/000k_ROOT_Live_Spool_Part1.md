@@ -1,5 +1,6 @@
 # Transcript Callback Index — ROOT Chunk 000k
 
+**Sealed package (2026-10-22):** `TX-ROOT-20261020-001` holds this spool byte-for-byte; open its shards in `transcripts/sessions/` for retrieval. Content coverage below is unchanged.
 **Transcript route:** `TX-ROOT-LIVE-001` historical chain  
 **Primary source:** `canons/ROOT/transcript_archive/live_spools/12_LIVE_RAW_TRANSCRIPT_PART1.md`  
 **Chronology repair companion:** `canons/ROOT/transcript_archive/12_TRANSCRIPT_REPAIR_2026-10-07.md` applies at its declared insertion boundary.  
