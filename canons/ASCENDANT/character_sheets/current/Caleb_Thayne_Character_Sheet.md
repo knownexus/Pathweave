@@ -42,3 +42,7 @@
 ## Currentization — ALT-SYNC-20261022-032 (CP023, owner-confirmed)
 - Owns the **Pretty Neat Glaive (Mythical)**, a gift from Phill (selective phasing; a counter including the Authority assertion "tangible"; exact mechanics not established).
 - Grants Phill only a joking provisional Thayne-adjacent status; knows Phill and Umbra love each other.
+
+## Cross-relationship continuity guard (current)
+
+Apply the current Character Bible and Relationship Map identity/relationship locks across **all** bonds. Academy Jake is restricted Phill, Vi is Umbra, Charlie is Jake Thayne, Eli is Caleb; memory restriction and aliases do not make replacement people or reset existing romantic, familial, platonic or professional relationships. Thread Phill is a projection, not an independent romantic partner. Preserve this person's full established voice, agency, opinions, relationships and knowledge boundaries rather than reducing the cover to a trope. Latest relationship-specific status wins over older historical descriptions; never infer transferred consent, confidential knowledge or memories.
