@@ -86,3 +86,7 @@ Novi chose adoption and independence and calls Phill Dad and Umbra Mum. Phill's 
 
 ## Currentization — ALT-SYNC-20261022-031 (Academy)
 - As restricted **Jake** (Room 214): Crafter with no known combat history; placement "Highly social. Do not mistake friendliness for lack of caution."; extra shadow practice and movement; built **DOUG** (autonomous spherical observation/mapping gadget); "Cookie Assassin"; kitchen access pending; gifted plushes to Vi, Charlie and Eli.
+
+## Cross-relationship continuity guard (current)
+
+Apply the current Character Bible and Relationship Map identity/relationship locks across **all** bonds. Academy Jake is restricted Phill, Vi is Umbra, Charlie is Jake Thayne, Eli is Caleb; memory restriction and aliases do not make replacement people or reset existing romantic, familial, platonic or professional relationships. Thread Phill is a projection, not an independent romantic partner. Preserve this person's full established voice, agency, opinions, relationships and knowledge boundaries rather than reducing the cover to a trope. Latest relationship-specific status wins over older historical descriptions; never infer transferred consent, confidential knowledge or memories.
