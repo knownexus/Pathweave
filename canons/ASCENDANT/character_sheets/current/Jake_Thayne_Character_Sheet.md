@@ -57,3 +57,7 @@ At the Nevermore inn Jake met Umbra and Novi; Novi called him Uncle Jake and he 
 ## Currentization — ALT-SYNC-20261022-031
 - Active in the Court Academy undercover exercise as **Charlie** (Room 211), with his accumulated combat-training layer restricted under his agreement; he keeps his identity and knowledge and an independent restoration route for restricted Phill.
 - Running bits: complains about early mornings and etiquette class, may "explore after hours", names things ("Cookies and Connections", "Breakfast empire"), owns a duck plush with boots and judgemental eyebrows from Jake, expects friendship bread.
+
+## Cross-relationship continuity guard (current)
+
+Apply the current Character Bible and Relationship Map identity/relationship locks across **all** bonds. Academy Jake is restricted Phill, Vi is Umbra, Charlie is Jake Thayne, Eli is Caleb; memory restriction and aliases do not make replacement people or reset existing romantic, familial, platonic or professional relationships. Thread Phill is a projection, not an independent romantic partner. Preserve this person's full established voice, agency, opinions, relationships and knowledge boundaries rather than reducing the cover to a trope. Latest relationship-specific status wins over older historical descriptions; never infer transferred consent, confidential knowledge or memories.
