@@ -66,7 +66,7 @@ Lightweight archival command. Writes the currently available, not-yet-archived *
 
 `/transcript` is deliberately **not** a checkpoint or sync: it does not update `00_CURRENT_STATE.md`, append or merge the live canon ledger, alter stats/relationships/timeline/glossary/character sheets, or advance the story. If exact visible text is unavailable, it records/retains a GAP/receipt rather than reconstructing it.
 
-Fast path: find the boundary (this chat's last capture, or the manifest's `last_message`), create the file, reread it, report in one line. Creating an existing path fails; that is the lock, so take the next sequence number. The new capture must be reread before reporting success. See `control/00g_Transcript_Capture_Architecture.md`.
+Fast path: verify the coverage-start boundary (this chat's last verified capture, or the manifest's role plus `last_message` markers), create the file, reread it, then report its coverage status in one line. A manifest text match is not enough when it is ambiguous or unavailable: capture from the earliest retained visible message, report `PARTIAL` or `UNKNOWN` coverage and the required GAP/receipt, and do not call that a complete tail capture. Creating an existing path fails; that is the lock, so take the next sequence number. The new capture must be reread before reporting its result. See `control/00g_Transcript_Capture_Architecture.md`.
 
 The legacy `transcript.active` spool remains a frozen compatibility source after the immutable-capture cutover and is never the destination for new `/transcript` writes.
 

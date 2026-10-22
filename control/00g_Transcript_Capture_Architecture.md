@@ -4,10 +4,10 @@
 
 ## Fast path (the whole `/transcript` in four steps)
 
-1. **Boundary.** Start right after this chat's last verified capture. If this chat has none, read the selected canon's small `transcript.capture_manifest` and find its `last_message` in the visible chat. Unsure? Start a few messages earlier — CI drops proven overlap.
+1. **Boundary.** Start right after this chat's last **coverage-verified** capture. If this chat has none, read the selected canon's small `transcript.capture_manifest` and verify its `last_message` against the visible chat by role and both retained text markers; a similar or ambiguous match is not proof. If the boundary cannot be verified, start at the earliest retained visible message (not a guessed later point), mark coverage before it `PARTIAL` or `UNKNOWN`, and retain/report the required GAP/receipt. Starting a few messages earlier is safe — CI drops only proven overlap.
 2. **One write.** One create-file call (contents API, no `sha`) for a new `CAP-*` file in the §2 format under `transcript.capture_root`, on `main`, with commit message `<CANON> transcript: capture CAP <NNNNNN> <scene, few words>`. Nothing else is written: no manifest, hashes, tree/commit/ref steps or temporary branch. One file per run; split into consecutive files only if one call is rejected as too large. Any other refusal means nothing was captured: say so and leave the counter unreset.
-3. **Verify.** Reread that file at the returned commit; confirm the capture ID and the first and last message bodies. Then reset the tail monitor.
-4. **Report.** One short completion line. No progress messages before or during the capture.
+3. **Verify.** Reread that file at the returned commit; confirm the capture ID and the first and last message bodies. A reread proves the file's exact span, not that its first message is the preceding coverage boundary. Reset the tail monitor only when that boundary was verified.
+4. **Report.** One short result line. State `COMPLETE` only when the start boundary was verified; otherwise state `PARTIAL` or `UNKNOWN` coverage and identify the GAP/receipt. No progress messages before or during the capture.
 
 The text is typed exactly once. Do not hash it, count it, stage it in Python, or retype it to verify — CI derives every integrity field from the committed bytes.
 
@@ -63,7 +63,7 @@ A create-file call without `sha` fails when the path already exists. That failur
 
 `transcripts/live/manifest.yaml` is rebuilt from the captures by `control/tools/import_live_transcript_captures.py`. It holds `next_sequence`, totals, the last capture's ID/path/SHA-256, and `last_message` — the last captured message's role plus its first and last 160 characters as plain text, for locating the boundary in the visible chat.
 
-It may lag a just-pushed capture until the workflow runs. A lag is harmless: the sequence rule in §3 and CI overlap removal cover it. Never edit the manifest from chat.
+It may lag a just-pushed capture until the workflow runs. A lag is harmless for sequencing: the sequence rule in §3 and CI overlap removal cover it. It does not prove a chat's missing coverage boundary; verify the role and both text markers in the visible chat before relying on it for a `COMPLETE` report. Never edit the manifest from chat.
 
 ## 5. Overlap and deduplication
 
@@ -96,7 +96,7 @@ Each canon's former active spool is frozen, archived and sealed into a `TX-*` pa
 - `/transcript`: the fast path above; no story-state or ledger changes.
 - `[[checkpoint]]`, `[[sync]]`, `handoff`: capture first with the same write (its own commit), then one checkpoint or sync commit (`00b` §11–§12).
 
-A failed or partial capture does not become successful because a checkpoint's story-state files were written. Report the provenance limitation and keep the tail monitor conservative.
+A failed, partial or unknown-coverage capture does not become successful because a checkpoint's story-state files were written. Report the provenance limitation and GAP/receipt, and keep the tail monitor conservative.
 
 ## 10. Invariants
 
@@ -107,4 +107,5 @@ Never:
 - deduplicate on semantic similarity;
 - reconstruct unavailable text;
 - claim capture success before rereading the committed file;
+- call a successfully written `CAP-*` file complete-tail coverage without a verified start boundary;
 - treat the asynchronous package workflow as a substitute for that reread.

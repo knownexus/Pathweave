@@ -32,7 +32,7 @@ Do not assemble startup state from multiple moving revisions of `main`.
 
 For speed without weakening grounding, apply `control/00d_Runtime_Fast_Path.md`: reuse the pinned SHA, load only scene-relevant authority beyond the mandatory startup set, route older callbacks through the callback/package manifests, and fetch the smallest source shard that can answer the continuity question.
 
-The transcript-tail monitor is mandatory project-wide runtime behavior. At roughly 8–10 substantial visible exchanges since the last verified tail capture, or once the tail passes ~20 KB, emit `((Transcript tail is getting long — /transcript recommended.))`. Reset that local count only after an operation actually and verifiably captures/guards the available visible tail; see `control/00f_Transcript_Tail_Monitor.md` and `control/00g_Transcript_Capture_Architecture.md`.
+The transcript-tail monitor is mandatory project-wide runtime behavior. At roughly 8–10 substantial visible exchanges since the last verified tail capture, or once the tail passes ~20 KB, emit `((Transcript tail is getting long — /transcript recommended.))`; if the local count or capture boundary is uncertain, remind conservatively earlier. Reset that local count only after an operation actually and verifiably captures/guards the available visible tail. A successful `CAP-*` write by itself does not prove complete tail coverage; partial/unknown coverage must be reported with its GAP/receipt. See `control/00f_Transcript_Tail_Monitor.md` and `control/00g_Transcript_Capture_Architecture.md`.
 
 ## 3. Canon authority inside a selected story canon
 
@@ -77,7 +77,7 @@ The package ID is the stable identity for indexed imported evidence. Physical fi
 - Where exact source exists, it wins over provenance-only receipts for message wording.
 - Derived semantic/callback indexes are reference layers only; they should cite stable `TX-*` package IDs and source locators rather than becoming transcript authority themselves.
 - Immutable package manifests are the preferred shard-routing layer for older/indexed evidence; do not scan an entire large transcript when the manifest identifies the needed shard.
-- `/transcript` writes one new immutable `CAP-*` file in a single create-file call; CI derives hashes, overlap and the boundary manifest. It never appends the frozen legacy spool.
+- `/transcript` writes one new immutable `CAP-*` file in a single create-file call; CI derives hashes, overlap and the boundary manifest. It never appends the frozen legacy spool. The write preserves the exact supplied span, but is complete-tail coverage only when its start boundary is verified.
 - `/noncanon` transcript storage is shared at `transcripts/12b_NONCANON_RAW_TRANSCRIPT.md` and never becomes persistent canon automatically.
 
 ## 6. Shared repository areas

@@ -84,7 +84,7 @@ Literal transcript requirements:
 - deduplicate only source-proven duplicate capture rows or **proven contiguous role+SHA overlap**, which CI computes from committed captures under `00g` (never in chat);
 - when exact text is unavailable, record an explicit GAP/receipt instead of reconstructing dialogue or narration from memory, summaries or canon prose.
 
-A verified `CAP-*` file is immediate exact evidence; the importer's later `TX-*` package never rewrites it and is not needed for durability.
+A verified `CAP-*` file is immediate exact evidence for the message blocks it contains; the importer's later `TX-*` package never rewrites it and is not needed for durability. It does not by itself prove that the capture began at the prior coverage boundary: `/transcript` must verify that boundary, explicitly report partial or unknown coverage and its GAP/receipt when it cannot, and leave the tail monitor conservative.
 
 Transcript/source evidence is archival evidence, not a higher canon tier.
 
@@ -216,7 +216,7 @@ Before any persistent write:
 6. Story-canon selection remains directory-based regardless of which temporary Git branch carries the transaction.
 7. After the write/merge, re-read the resulting commit/tree and every changed target before claiming success.
 
-The visible-tail capture (`/transcript`, and the first step of checkpoint/sync/handoff) is the one-file exception in `00g`: a single create-file call adds a new immutable `CAP-*` path to `main`. A create that fails because the path exists means another writer took that sequence number; take the next one. No lease, manifest write or temporary branch is involved.
+The visible-tail capture (`/transcript`, and the first step of checkpoint/sync/handoff) is the one-file exception in `00g`: a single create-file call adds a new immutable `CAP-*` path to `main`. A create that fails because the path exists means another writer took that sequence number; take the next one. No lease, manifest write or temporary branch is involved. A successful create and reread verifies only the new file; it is not a complete-tail capture unless the start boundary was verified under `00g`.
 
 If any target is uncertain or verification fails, do not mark the corresponding ledger item MERGED.
 
