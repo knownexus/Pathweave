@@ -29,3 +29,7 @@
 
 - Exercise rules and status: `reference/Court_of_Shadows_Undercover_Recruit_Exercise.md` (§14 is the current status).
 - Live endpoint: `00_CURRENT_STATE.md`.
+
+## Cross-relationship continuity guard (current)
+
+Apply the current Character Bible and Relationship Map identity/relationship locks across **all** bonds. Academy Jake is restricted Phill, Vi is Umbra, Charlie is Jake Thayne, Eli is Caleb; memory restriction and aliases do not make replacement people or reset existing romantic, familial, platonic or professional relationships. Thread Phill is a projection, not an independent romantic partner. Preserve this person's full established voice, agency, opinions, relationships and knowledge boundaries rather than reducing the cover to a trope. Latest relationship-specific status wins over older historical descriptions; never infer transferred consent, confidential knowledge or memories.
