@@ -11,11 +11,11 @@
 - Parent fork: ROOT (legacy `MAIN`) at `CP-20261002-004 / SYNC-20261002-003`
 - Last checkpoint ID: `ALT-CP-20261021-027`
 - Last successful **complete** safe-canon sync ID: `ALT-SYNC-20261018-020`
-- Latest sync attempt: `ALT-SYNC-20261021-028` (`PARTIAL — Academy live state currentized; ALT-INDEX-20261020-002 F001/F002 merged; unresolved gaps and indexed work remain`)
+- Latest sync attempt: `ALT-SYNC-20261022-030` (`PARTIAL — 20 October index discoveries merged; Academy entries and GAP-bound items remain`)
 - Next checkpoint sequence: `028`
 - Pending/PARTIAL ASCENDANT checkpoints: `3` (`ALT-CP-20261018-023` GAP-bound items; `ALT-CP-20261021-026` remaining long-term reconciliation/provenance)
-- Pending coverage-repair items tracked by ledger: `9`
-- Pending coverage repairs: `ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVERAGE-REPAIR-20261007-002`, `ALT-COVERAGE-REPAIR-20261011-005`, `ALT-COVERAGE-REPAIR-20261018-010`, `ALT-COVERAGE-REPAIR-20261018-011`, `ALT-COVERAGE-REPAIR-20261018-012`, `ALT-COVERAGE-REPAIR-20261019-013`, `ALT-COVERAGE-REPAIR-20261019-014`, `ALT-COVERAGE-REPAIR-20261021-015`.
+- Pending coverage-repair items tracked by ledger: `10`
+- Pending coverage repairs: `ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVERAGE-REPAIR-20261007-002`, `ALT-COVERAGE-REPAIR-20261011-005`, `ALT-COVERAGE-REPAIR-20261018-010`, `ALT-COVERAGE-REPAIR-20261018-011`, `ALT-COVERAGE-REPAIR-20261018-012`, `ALT-COVERAGE-REPAIR-20261019-013`, `ALT-COVERAGE-REPAIR-20261019-014`, `ALT-COVERAGE-REPAIR-20261021-015`, `ALT-COVERAGE-REPAIR-20261022-016`.
 
 ## Durable prior boundary
 - `ALT-CP-20261018-022 / ALT-SYNC-20261018-020` remains the last fully merged safe-canon checkpoint/sync.
@@ -68,21 +68,26 @@ The unavailable literal span includes the B-grade evolution, form/media experime
 **Structured gap:** `GAP-ASC-20261021-001`.
 CAP30 ends exactly at the `/transcript` progress message while the group is locating residential rooms. CAP31 resumes exactly at Jake's Cookie Assassin note. The missing literal span includes the room-number/room-inspection sequence, nearby trainee introductions and common-room cookie socializing. Semantic continuity is checkpointed; exact dialogue/narration must not be reconstructed.
 
+### ALT-COVERAGE-REPAIR-20261022-016 — CAP25→CAP26 Mira-fight span
+**Status:** `PENDING`.  
+**Structured gap:** `GAP-ASC-20261022-001`.
+`TX-ASC-20261020-006` opens mid-fight, so the opening and body of Mira's circle-boundary fight (`FIGHT-ASC-0185`) are not in the retained transcript. Only an exact later export may repair it.
+
 The older pending coverage repairs `ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVERAGE-REPAIR-20261007-002` and `ALT-COVERAGE-REPAIR-20261011-005` remain open in their archived ledger/source records and are still counted above.
 
 ---
 
 ## ALT-INDEX-20261020-002 — gap-repair discoveries from `TX-ASC-20261019-026`
-**Status:** `PARTIAL`.
+**Status:** `MERGED` (F001–F002 via `ALT-SYNC-20261021-028`; F003–F007 via `ALT-SYNC-20261022-030`).
 
 - **F001 — MERGED via `ALT-SYNC-20261021-028`.** Pre-entry Academy disclosure to Mira/Art/Artemis/Eve, absolute current-consent rule, independent restoration routes, Novi honesty boundary and no forced fiction were promoted into `reference/Court_of_Shadows_Undercover_Recruit_Exercise.md`.
 - **F002 — MERGED via `ALT-SYNC-20261021-028`.** Revised simplified/non-reconstructable restricted autobiography was promoted into the same authoritative exercise reference.
-- **F003–F007 — PENDING.** Armour knowledge boundaries, demonstrated armour behavior, B-grade Evolution Challenge record, Jake spar/recording event and remote-causal-cut/Wounds/Kneel mechanics still require their listed authority targets to be safely reconciled. Exact details and source locators remain in `transcripts/index_discoveries/ALT-INDEX-20261020-002.md`.
+- **F003–F007 — MERGED via `ALT-SYNC-20261022-030`.** Armour knowledge boundary (Character Bible), demonstrated armour behaviour (07b, stat sheet), B-grade Evolution Challenge record (stat sheet), Jake spar/recording (Timeline, Open Threads) and remote-causal-cut/Wounds/Kneel statements (07b). Details remain in `transcripts/index_discoveries/ALT-INDEX-20261020-002.md`.
 
 ---
 
 ## ALT-INDEX-20261020-002 — replay commentary discoveries (`TX-ASC-20261020-002–004`)
-**Status:** `PENDING`.
+**Status:** `MERGED` via `ALT-SYNC-20261022-030` (Character Bible, Relationship Map, Artemis mirror, Timeline, Open Threads).
 
 **ID-collision note:** this older index entry shares an identifier with the gap-repair discovery file above. Treat it by source/title, not as the same discovery set.
 
@@ -97,7 +102,7 @@ Targets: Character Bible, Relationship Map and Artemis mirror only if not alread
 ---
 
 ## ALT-INDEX-20261020-003 — Circle challenge, fox identities, Caleb agreement and Umbra baseline
-**Status:** `PENDING`.
+**Status:** `MERGED` via `ALT-SYNC-20261022-030` (Timeline, Character Bible, Relationship Map, Open Threads, Mira/Umbra/Caleb/Phill mirrors; new `FIGHT-ASC-0185`/`0186`; new `GAP-ASC-20261022-001` for the missing middle of Mira's fight). The shadow fox Fen is recorded as distinct from Artemis's fox companion Fen.
 
 **ID-collision note:** this is distinct from the already-merged gap-repair `ALT-INDEX-20261020-003` preserved in the prior ledger archive.
 
@@ -240,3 +245,10 @@ No Fight Index entry is needed.
 **Resolution note for `ALT-INDEX-20261021-006`/`007`:** the "actor ambiguity" is resolved by established canon: Jake is restricted Phill's cover name and Charlie is Jake Thayne's (`ALT-CP-20261021-026`, exercise reference). The assessed trainee and `FIGHT-ASC-0184` are Phill.
 **Legacy spools:** chunks 016–019 and 000k–000m already cover the sealed through-CP006, original, Part 2, Part 3 and ROOT spools; Part 17 (chunk 056) adds no facts beyond the merged Nightmare Domain timeline entries. Fight Index: `FIGHT-ASC-0123`, `0180` and `0183` re-pointed from spool lines to package messages; no new fights. No GAP resolved.
 **Targets for later [[sync]]:** `reference/Court_of_Shadows_Undercover_Recruit_Exercise.md` §§9–11, `04_Timeline.md`, relevant character mirrors.
+
+## ALT-SYNC-20261022-030 — 20 October index discoveries
+**Status:** `PARTIAL` (bounded run under `00b` §12 / `00h` §3; no story advancement).
+**Merged:** `ALT-INDEX-20261020-002` F003–F007; replay-commentary `ALT-INDEX-20261020-002`; circle/fox/Caleb/Umbra-baseline `ALT-INDEX-20261020-003`.
+**Targets changed:** `01_Character_Bible.md`, `02_Phill_Stat_Sheet.md`, `03_Relationship_Map.md`, `04_Timeline.md`, `05_Open_Threads_and_Unfinished_Business.md`, `07b_Mechanics_Reference.md`; mirrors for Phill, Artemis, Mira, Umbra and Caleb; `reference/FIGHT_INDEX.md` (`FIGHT-ASC-0185` Mira's circle challenge, `FIGHT-ASC-0186` Umbra's baseline); new `GAP-ASC-20261022-001` / `ALT-COVERAGE-REPAIR-20261022-016`.
+**Left PENDING:** `ALT-CP-20261018-023` GAP-bound items; all coverage repairs; `ALT-INDEX-20261021-004`; CP026 remainder; `ALT-INDEX-20261021-005`–`007`; `ALT-CP-20261021-027`; `ALT-CP-20261021-029`; `ALT-INDEX-20261022-008`.
+

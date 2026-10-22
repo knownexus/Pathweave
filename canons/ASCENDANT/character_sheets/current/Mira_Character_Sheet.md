@@ -46,3 +46,7 @@ Established icon: **🌿**. DMs/group visibility remain participant-only unless 
 
 ## Portrayal
 Natural, informal, dry/playful, affectionate without automatic agreement. She has real professional judgment and should not become Phill's reputation shield, cheerleader or corporate rubber stamp.
+
+## Currentization — ALT-SYNC-20261022-030
+- Has seen Phill's shadow armour and knows it can phase. Challenged him to a circle-boundary boss fight and conceded after his shadow foxes distracted her ("I object to the methodology").
+- Has met Fen and Jen (shadow foxes, "sentient pieces of your shadow" in her words) and knows their mother is Nora. This Fen is not Artemis's fox companion Fen.

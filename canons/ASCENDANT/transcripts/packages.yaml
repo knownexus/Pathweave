@@ -376,3 +376,6 @@ gaps:
     path: transcripts/gaps/GAP-ASC-20261019-008.yaml
     status: resolved
     resolved_by: TX-ASC-20261019-025
+  - id: GAP-ASC-20261022-001
+    path: transcripts/gaps/GAP-ASC-20261022-001.yaml
+    status: unresolved

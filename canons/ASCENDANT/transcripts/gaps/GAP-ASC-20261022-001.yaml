@@ -1,0 +1,11 @@
+schema: pathweave-transcript-gap/v1
+gap_id: GAP-ASC-20261022-001
+canon: ASCENDANT
+status: unresolved
+date_recorded: 2026-10-22
+coverage_repair: ALT-COVERAGE-REPAIR-20261022-016
+meaning: Exact visible text after the /transcript request that ends CAP-ASC-20261020-000025 (package TX-ASC-20261020-005, msg 0031) and before the first message of CAP-ASC-20261020-000026 (package TX-ASC-20261020-006, msg 0001) is not in the retained transcript. TX-ASC-20261020-006 opens with an assistant message in the middle of Mira's circle-boundary fight, so the fight's opening and body (FIGHT-ASC-0185) and the /transcript completion message are missing. Found during ALT-SYNC-20261022-030; the literal span is not reconstructed.
+source_receipt: canons/ASCENDANT/transcripts/sessions/2026-10-20/TX-ASC-20261020-005/shard-001_messages-0001-0031.md -> canons/ASCENDANT/transcripts/sessions/2026-10-20/TX-ASC-20261020-006/shard-001_messages-0001-0031.md
+last_exact_before_gap: "/Transcript"
+first_exact_recoverable_text: "*Mira barely had the arrow in hand before the fox darted forward.*"
+repair_rule: Import only a later exact chat export/source that contains the missing span and surrounding order. Verify chronology and deduplicate proven overlap. Never reconstruct literal dialogue/narration from current-state summaries, semantic canon, generated memory or this gap description.

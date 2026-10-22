@@ -3,7 +3,7 @@
 **BRANCH GUARD:** ASCENDANT persistent canon only. Never use this state to update ROOT.
 
 **Current checkpoint:** `ALT-CP-20261021-029`  
-**Latest sync attempt:** `ALT-SYNC-20261021-029` — `PARTIAL` (Academy Room 214 endpoint currentized; older pending work remains)  
+**Latest sync attempt:** `ALT-SYNC-20261022-030` — `PARTIAL` (20 October index discoveries merged; Academy entries and GAP-bound items remain)  
 **Last complete safe-canon sync:** `ALT-SYNC-20261018-020`  
 **Scene status:** paused OOC by `[[sync]]`; do not advance the story as part of maintenance.  
 **Transcript capture:** latest verified partial tail is `CAP-ASC-20261021-000035`; `GAP-ASC-20261021-001` records the compacted literal span between CAP30 and CAP31.

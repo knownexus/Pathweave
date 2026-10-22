@@ -1870,6 +1870,24 @@ Tags: #villy #nightmare-domain #hold-not-stop #ninety #consent
 Source: Raw transcript (CAP-018 to CAP-019). Retained only to 90%: the climb to 99% and Villy's stop are not in any package, and no GAP record covers that span (CP025 says the exact text is unavailable). Only Phill hears Villy inside the dome.
 
 
+## FIGHT-ASC-0185 — Phill (shadow armour) vs. Mira — circle-boundary boss fight
+Start: TX-ASC-20261020-005 canons/ASCENDANT/transcripts/sessions/2026-10-20/TX-ASC-20261020-005/shard-001_messages-0001-0031.md msg 0030 — "Mira: “Whenever you’re ready.”"
+End:   TX-ASC-20261020-006 canons/ASCENDANT/transcripts/sessions/2026-10-20/TX-ASC-20261020-006/shard-001_messages-0001-0031.md msg 0013 — "Mira: “...Yes.”"
+Kind: test · Who: Phill (shadow armour, shadow foxes), Mira · Watching: Jake, Art, Artemis, Umbra, Novi
+Location: Nevermore inn grounds, inside a circle Mira drew herself
+Outcome: Mira, pinned in shadow, is licked by Phill's shadow fox; two tiny foxes (Fen and Jen) emerge and playfight in front of her, and she concedes ("I want it on record that I object to the methodology."). She reappears bruised; the armour melts back into Phill.
+Tags: #mira #shadow-armour #circle-challenge #fen #jen #shadow-fox #concession
+Source: Raw transcript. Rules set at `TX-ASC-20261020-005` msgs 0017–0030 (Mira wins if any part of Phill crosses the circle or she genuinely breaches the armour; the edge is fixed in space even if the line is destroyed). The body of the fight between msg 0030 and `TX-ASC-20261020-006` msg 0001 is not in the retained transcript (`GAP-ASC-20261022-001`); never reconstruct it. A bounded consenting test, so kind is test.
+
+## FIGHT-ASC-0186 — Umbra's pre-restriction baseline assessment of Phill
+Start: TX-ASC-20261020-007 canons/ASCENDANT/transcripts/sessions/2026-10-20/TX-ASC-20261020-007/shard-001_messages-0001-0030.md msg 0016 — "*Umbra moved first.*"
+End:   TX-ASC-20261020-007 canons/ASCENDANT/transcripts/sessions/2026-10-20/TX-ASC-20261020-007/shard-001_messages-0001-0030.md msg 0026 — "Umbra: “You pass.”"
+Kind: test · Who: Umbra, Phill · Watching: Jen (on Phill's shoulder)
+Location: a quieter training space away from the Nevermore inn
+Outcome: Phill answers Umbra's escalating knife feints with Valdemar-style minimal mana redirection and early interruption, then adds [Instincts of the Unwritten Hunt], "the Hunt takes what is given" (user's wording) and [Convergence of the Relentless Hunt]. Umbra passes him and names the limit: "Your efficiency is bounded by your map."
+Tags: #umbra #baseline #academy-prep #valdemar-technique #pre-memory-restriction
+Source: Raw transcript. Intercut with Jake briefing Caleb on the contract (msgs 0007–0010). Before the memory restriction; not evidence that it had happened.
+
 ## FIGHT-ASC-0184 — Academy padded-knife close-range baseline
 Start: TX-ASC-20261020-010 canons/ASCENDANT/transcripts/sessions/2026-10-20/TX-ASC-20261020-010/shard-001_messages-0001-0118.md msg 0068 — "*He raised one padded training knife.*"
 End:   TX-ASC-20261020-010 canons/ASCENDANT/transcripts/sessions/2026-10-20/TX-ASC-20261020-010/shard-001_messages-0001-0118.md msg 0082 — "The padded knife had never reached him."

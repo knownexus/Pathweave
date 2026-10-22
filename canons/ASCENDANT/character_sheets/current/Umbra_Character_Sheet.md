@@ -90,3 +90,8 @@ During Phill's ongoing 150:1 mindscape infiltration exercise, Umbra recognized h
 ## CP022 currentization — ALT-SYNC-20261018-020
 
 Umbra and Novi completed the facility exercise successfully; simulation injuries were cleared. Novi chose adoption, calls Umbra Mum and Phill Dad, and is now an independently stable person. Umbra verified the source-memory reference point as 17. Umbra retains her own parental boundaries and Novi her agency. Umbra and Novi have met Phill's partners, Jake and Villy at the Nevermore inn. The corrected Villy arrival controls. See Files 01 and 03 for authority.
+
+## Currentization — ALT-SYNC-20261022-030
+- Ran Phill's pre-restriction baseline assessment and passed him: "Your efficiency is bounded by your map."
+- Knew before the others that Phill's armour phases. Confirmed Fen was the training-mission fox with the document; wants to "say hello" to Nora, who impaled her ribs, but does not hold Fen responsible.
+- Now active in the Academy as **Vi/Vierna** (see `reference/Court_of_Shadows_Undercover_Recruit_Exercise.md`).

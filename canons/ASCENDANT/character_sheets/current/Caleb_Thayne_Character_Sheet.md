@@ -31,3 +31,7 @@
 
 ## Knowledge safeguard
 - Caleb **does not know** the later private banana-contract joke. An assistant line implying otherwise was corrected immediately and is not story knowledge.
+
+## Currentization — ALT-SYNC-20261022-030
+- Until Jake told him, did not know Phill can give people skills.
+- Accepted the cover name **Elias/Eli** and read the Academy agreement; asked for one restoration clause to be tightened before signing (signing not on-page). Now active in the Academy as Eli (see the undercover-exercise reference).

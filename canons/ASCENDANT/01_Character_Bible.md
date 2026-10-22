@@ -2,6 +2,20 @@
 
 # Character Bible
 
+## ASCENDANT Current Living-State Update — ALT-SYNC-20261022-030 (index discoveries)
+
+Promoted from `ALT-INDEX-20261020-002` F003 and replay commentary, and `ALT-INDEX-20261020-003`. Every bullet was checked against its cited source shard; quotes are exact.
+
+- **Knowledge boundary: Phill's shadow armour.** **Mira, Art and Eve** first saw Phill's shadow armour at the inn field (`TX-ASC-20261019-026` msgs 0019–0020). Before the durability test only **Umbra** and **Jake** knew it can phase (OOC, msg 0071). At msgs 0075–0076 **Mira, Art, Novi and Artemis** watched an arrow pass through the phased point of contact, with Eve present on the field. Mira: "You knew?" Umbra: "Yes."
+- **Goddess Artemis — tactical habit, acknowledged.** Watching the recording of their fight, **Phill** told her that when he does something unexpected she wants to understand it and then test that understanding, which gives him "a window to do something different" so she ends up "solving the wrong problem". **Artemis** accepted it ("That is fair."), described the cycle herself (reveal → identify the principle → build a response → test it while he changes the problem) and said she now has "no excuse for staying that way". (`TX-ASC-20261020-004` msgs 0002–0007)
+- **Phill — why he points out mistakes:** "I point out people's mistakes, not so I can exploit or make fun of them. But to make the next fight more interesting." Artemis: "You were showing me where the answer stopped being good enough." (`TX-ASC-20261020-004` msgs 0006–0007)
+- **Replay visibility:** the recording shows Artemis clearly inside the dark dome, although the original spectators could not see through it. This is a playback property only; it gives no one retroactive knowledge of what they saw live. (`TX-ASC-20261020-004` msgs 0010–0011)
+- **Fen, Jen and Nora (Phill's "alpha team").** Two tiny shadow foxes, **Fen** (spiral pattern on his back) and **Jen**, came out of Phill's larger shadow fox during Mira's circle challenge. Phill says they were wandering in Umbra's training mission and that **Fen is the fox who carried the document**; Umbra confirmed "That one had the document." Their mother is **Nora**, the fox who dropped from Novi's pouch and made a portal for Phill, and who impaled Umbra's ribs. Novi had wanted to befriend the tiny fox and now has. Umbra: "I'm not holding her son responsible." (`TX-ASC-20261020-006` msgs 0016–0029)
+  - **Name collision:** this shadow fox Fen is **not** Artemis's tiny persistent fox companion **Fen** (the reward Phill made and Artemis named). Mira's "That Fen?" refers to the training-mission fox. Keep the two distinct.
+  - Mira called them "two sentient pieces of your shadow"; their mechanics, independence and persistence are not otherwise established.
+- **Caleb Thayne — Academy contract.** From Jake's perspective, Caleb did not know Phill can give people skills ("Since when can Phill give people skills?"). He accepted the cover name Elias and read the agreement, then said: "I want one restoration clause tightened before I sign." The signing itself is not on-page. (`TX-ASC-20261020-007` msgs 0007–0010, 0027–0028)
+- **Umbra's assessment of unrestricted Phill (pre-restriction baseline):** he passes. Umbra: "disciplined, economical, adaptive, and very good at exploiting what is already present", and "dangerously efficient inside a framework you understand"; "Your efficiency is bounded by your map." Phill's own statement: "I'm efficient, but only in the things I know exist." This was before the memory restriction. (`TX-ASC-20261020-007` msgs 0016–0026)
+
 ## ASCENDANT Current Living-State Update — ALT-SYNC-20261020-025 (index discoveries)
 
 Promoted from `ALT-INDEX-20261020-001` (transcripts `TX-ASC-20261018-005` … `TX-ASC-20261020-001`). Every bullet was checked against its cited source shard; quotes are exact.
