@@ -5,7 +5,7 @@ status: unresolved
 date_recorded: 2026-10-19
 coverage_repair: ALT-COVERAGE-REPAIR-20261019-015
 meaning: Exact visible text after Part 14's final recoverable /transcript progress message and before the first currently recoverable post-race message is unavailable in the active chat runtime. The missing literal span includes the prior /transcript completion confirmation plus two subsequent user/assistant roleplay exchanges. Those exact bodies are no longer available and are not reconstructed from generated summaries.
-source_receipt: canons/ASCENDANT/12_LIVE_RAW_TRANSCRIPT_PART15.md
+source_receipt: canons/ASCENDANT/transcript_archive/live_spools/12_LIVE_RAW_TRANSCRIPT_PART15.md
 last_exact_before_gap: "The write base is pinned to current `main` (`a46e4a31…`), and the active spool blob is unchanged from the verified boundary. I’m committing this as a pure append with a branch-head lease, then I’ll inspect the resulting diff to make sure nothing earlier in Part 14 moved."
 first_exact_recoverable_text: "*i active my boosting skill to full*\nBye.."
 repair_rule: Import only a later exact chat export/source that contains the missing span and surrounding order. Verify chronology and deduplicate proven overlap. Never reconstruct literal dialogue/narration from checkpoint summaries, semantic canon, generated memory or this gap description.

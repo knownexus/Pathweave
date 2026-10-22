@@ -1,6 +1,6 @@
 # Transcript Callback Index — ASCENDANT Chunk 016
 
-**Source route:** ASCENDANT live-spool chain, historical file `transcript_archive/12_LIVE_RAW_TRANSCRIPT_THROUGH_CP006.md`
+**Source route:** ASCENDANT live-spool chain, historical file `transcript_archive/live_spools/12_LIVE_RAW_TRANSCRIPT_THROUGH_CP006.md`
 **Coverage:** exact captured live continuation at the start of the spool plus source-promotion / coverage receipts through CP006.
 **Status:** retrieval reference; not canon authority.
 

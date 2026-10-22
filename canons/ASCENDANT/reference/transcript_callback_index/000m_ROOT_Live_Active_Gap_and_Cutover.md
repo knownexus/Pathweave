@@ -1,7 +1,7 @@
 # Transcript Callback Index — ROOT Chunk 000m
 
 **Transcript route:** `TX-ROOT-LIVE-001`  
-**Source:** `canons/ROOT/12_LIVE_RAW_TRANSCRIPT.md`  
+**Source:** `canons/ROOT/transcript_archive/live_spools/12_LIVE_RAW_TRANSCRIPT.md`  
 **Coverage:** current ROOT live-spool contents at indexing time.  
 **Status:** retrieval reference; not canon authority.
 

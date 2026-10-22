@@ -23,11 +23,11 @@ The recovered Mira package reproduces the supplied normalization byte-for-byte w
 
 The historical spool chain remains exact transcript evidence, but it is no longer writable after the immutable live-capture cutover:
 
-1. `transcript_archive/12_LIVE_RAW_TRANSCRIPT_PART1.md` — original Drive-exported ROOT/legacy-MAIN spool through GitHub connection/setup.
+1. `transcript_archive/live_spools/12_LIVE_RAW_TRANSCRIPT_PART1.md` — original Drive-exported ROOT/legacy-MAIN spool through GitHub connection/setup.
 2. `transcript_archive/12_TRANSCRIPT_REPAIR_2026-10-07.md` — chronology repair for omitted visible exchanges inside Part 1.
-3. `transcript_archive/12_LIVE_RAW_TRANSCRIPT_PART2.md` — continuation beginning with `do the migration`.
-4. `transcript_archive/12_LIVE_RAW_TRANSCRIPT_PART3.md` — continuation through migration cutover instructions.
-5. `12_LIVE_RAW_TRANSCRIPT.md` — **legacy frozen ROOT spool**, retained under compatibility ID `TX-ROOT-LIVE-001`; it is archived/sealable evidence, not a new-write target.
+3. `transcript_archive/live_spools/12_LIVE_RAW_TRANSCRIPT_PART2.md` — continuation beginning with `do the migration`.
+4. `transcript_archive/live_spools/12_LIVE_RAW_TRANSCRIPT_PART3.md` — continuation through migration cutover instructions.
+5. `transcript_archive/live_spools/12_LIVE_RAW_TRANSCRIPT.md` — **legacy frozen ROOT spool**, retained under compatibility ID `TX-ROOT-LIVE-001`; it is archived/sealable evidence, not a new-write target.
 
 Do **not** append to the compatibility spool. New exact live transcript evidence is captured through `transcripts/live/manifest.yaml` plus immutable files under `transcripts/live/captures/` according to `control/00g_Transcript_Capture_Architecture.md`.
 

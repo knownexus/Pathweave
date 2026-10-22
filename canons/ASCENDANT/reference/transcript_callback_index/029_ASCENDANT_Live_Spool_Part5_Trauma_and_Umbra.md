@@ -1,6 +1,6 @@
 # Transcript Callback Index — ASCENDANT Chunk 029
 
-**Source:** `canons/ASCENDANT/12_LIVE_RAW_TRANSCRIPT_PART5.md` (historical live-spool segment)
+**Source:** `canons/ASCENDANT/transcript_archive/live_spools/12_LIVE_RAW_TRANSCRIPT_PART5.md` (historical live-spool segment)
 **Coverage:** retained tail after the explicit Part-4→Part-5 GAP, through the `/transcript` request at the end of Part 5.
 **Status:** retrieval reference; not canon authority. Exact preceding wording is unavailable across the recorded GAP; this index covers only retained source.
 

@@ -1,7 +1,7 @@
 # Transcript Callback Index — ROOT Chunk 000l
 
 **Transcript route:** `TX-ROOT-LIVE-001` historical chain  
-**Sources:** `canons/ROOT/transcript_archive/12_LIVE_RAW_TRANSCRIPT_PART2.md`, `12_TRANSCRIPT_REPAIR_2026-10-07.md`, and `12_LIVE_RAW_TRANSCRIPT_PART3.md`  
+**Sources:** `canons/ROOT/transcript_archive/live_spools/12_LIVE_RAW_TRANSCRIPT_PART2.md`, `12_TRANSCRIPT_REPAIR_2026-10-07.md`, and `12_LIVE_RAW_TRANSCRIPT_PART3.md`  
 **Coverage:** migration/cutover and exact chronology-repair material. Primarily OOC/project-history evidence.  
 **Status:** retrieval reference; not story-canon authority.
 

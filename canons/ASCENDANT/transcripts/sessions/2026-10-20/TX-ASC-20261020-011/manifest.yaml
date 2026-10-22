@@ -21,7 +21,7 @@ sharding:
 parts:
   - sequence: 001
     file: shard-001_messages-0001-0013.md
-    legacy_path: canons/ASCENDANT/transcript_archive/12_LIVE_RAW_TRANSCRIPT_THROUGH_CP006.md
+    legacy_path: canons/ASCENDANT/transcript_archive/live_spools/12_LIVE_RAW_TRANSCRIPT_THROUGH_CP006.md
     legacy_byte_start: 0
     legacy_byte_end: 21053
     git_blob: 54f67d1f53bc70aa2d0180305b46e34f5f179949

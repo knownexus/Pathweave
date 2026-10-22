@@ -68,7 +68,7 @@ Transcript infrastructure uses:
 - explicit literal-source gaps: `<canon-path>/transcripts/gaps/GAP-...yaml`;
 - live capture boundary: the registry `transcript.capture_manifest` path;
 - immutable live capture chunks: the registry `transcript.capture_root` path;
-- legacy live spool chain: the registry `active`/`archive` paths, retained as frozen compatibility/source evidence after the immutable-capture cutover.
+- legacy live spool chain: every spool in the registry `spool_dir` (`transcript_archive/live_spools/`), each sealed as a `TX-*` package and retained as frozen compatibility/source evidence after the immutable-capture cutover.
 
 The package ID is the stable identity for indexed imported evidence. Physical filenames may be normalized inside the package. During migration, legacy archive/source-import paths remain compatibility aliases and may point at the same Git blob bytes. A verified `CAP-*` live capture is immediate exact transcript evidence before asynchronous package registration completes.
 

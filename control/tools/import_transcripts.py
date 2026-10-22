@@ -6,8 +6,8 @@ Two sources per registered canon:
 * inbox exports: ``<canon-path>/transcripts/inbox/*.md`` (``**You**:`` / ``**ChatGPT**:``
   blocks). The raw upload is preserved under the canon's ``legacy_source_root``;
   only immediately repeated byte-identical message blocks are removed.
-* sealed spools: every registry ``archive`` spool not yet referenced by a package
-  manifest. Messages are ``### USER`` / ``### ASSISTANT`` blocks, or for older spools any
+* sealed spools: every registry ``archive`` spool and every ``*.md`` spool in the
+  registry ``spool_dir`` (README.md excepted) not yet referenced by a package manifest. Messages are ``### USER`` / ``### ASSISTANT`` blocks, or for older spools any
   legacy role heading (``USER:``, ``### User``, ``**User**``, backslash-escaped ``### User``); a
   spool with no role headings at all is packaged as one unstructured unit. The active
   spool is sealed only once the registry marks it ``legacy_frozen``.
@@ -56,12 +56,15 @@ def load_registry(root: Path) -> dict[str, dict]:
             found = re.search(rf'^      {key}:\s*(\S+)\s*$', part, re.M)
             return found.group(1) if found else None
         archive = re.search(r'^      archive:\s*\n((?:        - \S+\s*\n)+)', part, re.M)
+        spool_dir = one('spool_dir')
         canons[m.group(1)] = {
             'path': re.search(r'^    path:\s*(\S+)\s*$', part, re.M).group(1),
             'active': one('active'),
             'active_status': one('active_status'),
             'legacy_source_root': one('legacy_source_root'),
-            'archive': re.findall(r'- (\S+)', archive.group(1)) if archive else [],
+            'archive': (re.findall(r'- (\S+)', archive.group(1)) if archive else []) + (
+                sorted(p.relative_to(root).as_posix() for p in (root / spool_dir).glob('*.md')
+                       if p.name != 'README.md') if spool_dir else []),
         }
     return canons
 

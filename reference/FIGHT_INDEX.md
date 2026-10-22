@@ -1317,14 +1317,14 @@ Tags: #aeon-clok #mirror-boss #sealed-prediction #second-tuesday #villy-commenta
 Source: Replay from the transcript (Pre-fork shared history (New Canon export, retold in chapters) -> ASC. Message numbers count `## USER`/`## ASSISTANT` blocks (the manifest's retained-visible-message ordinal).) Chapter: compressed chapter; the fight is watched on a live arena feed, with the commentary, 'second Tuesday' and redaction scenes interleaved.
 
 ## FIGHT-ASC-0123 — Phill vs. peak-C Sim-Jake, bespoke Eve encounter
-Start: canons/ROOT/transcript_archive/12_LIVE_RAW_TRANSCRIPT_PART1.md line 4619 — "Eve: “Encounter active.”"
-End:   canons/ROOT/transcript_archive/12_LIVE_RAW_TRANSCRIPT_PART1.md line 4989 — "Eve: “Encounter concluded.”"
+Start: canons/ROOT/transcript_archive/live_spools/12_LIVE_RAW_TRANSCRIPT_PART1.md line 4619 — "Eve: “Encounter active.”"
+End:   canons/ROOT/transcript_archive/live_spools/12_LIVE_RAW_TRANSCRIPT_PART1.md line 4989 — "Eve: “Encounter concluded.”"
 Kind: duel · Who: Phill, Sim-Jake (peak-C extrapolation) · Watching: Jake, Mira, Art, Eve, Villy
 Location: Eve-built ruined city at night (Nevermore)
 Recorded by: Eve projection to spectators
 Outcome: With empathy suppressed, Phill severs Sim-Jake's Bloodline integration, then his sight-to-processing link, and kills him with an arrow under the jaw.
 Tags: #sim-jake #eve #severance #empathy
-Source: Raw legacy live spool (not a sealed package): canons/ROOT/transcript_archive/12_LIVE_RAW_TRANSCRIPT_PART1.md, lines given. Sits between CP-20261002-002 and CP-20261002-003, i.e. before the ASCENDANT fork at CP-20261002-004 -> pre-fork, ASC; the ASC timeline (04_Timeline.md) carries it. Not in chapters 1-72. Aftermath (empathy restored, The Hunter's Answer) follows to ~line 5650.
+Source: Raw legacy live spool (not a sealed package): canons/ROOT/transcript_archive/live_spools/12_LIVE_RAW_TRANSCRIPT_PART1.md, lines given. Sits between CP-20261002-002 and CP-20261002-003, i.e. before the ASCENDANT fork at CP-20261002-004 -> pre-fork, ASC; the ASC timeline (04_Timeline.md) carries it. Not in chapters 1-72. Aftermath (empathy restored, The Hunter's Answer) follows to ~line 5650.
 
 ## FIGHT-ASC-0124 — Phill vs. Valdemar — 512-thread unarmed training spar (week-long)
 Start: TX-ASC-20261007-001 canons/ASCENDANT/transcripts/sessions/2026-10-07/TX-ASC-20261007-001/shard-001_messages-0001-0092.md msg 0024 — "Valdemar crossed the distance with the same brutal economy"
@@ -1835,7 +1835,7 @@ Source: Raw transcript (sealed live spool Part 16). A consenting capture demonst
 
 ## FIGHT-ASC-0183 — Umbra's solo Nightmare Domain test
 Start: TX-ASC-20261019-027 canons/ASCENDANT/transcripts/sessions/2026-10-19/TX-ASC-20261019-027/shard-001_messages-0001-0019.md msg 0014 — "*the world around umbra vanishes into darkness, every connection to movement or action suppressed entirely"
-End:   canons/ASCENDANT/12_LIVE_RAW_TRANSCRIPT_PART17.md line 506 — "Umbra: “End it.”"
+End:   canons/ASCENDANT/transcript_archive/live_spools/12_LIVE_RAW_TRANSCRIPT_PART17.md line 506 — "Umbra: “End it.”"
 Kind: test · Who: Phill (domain caster), Umbra · Watching: Goddess Artemis, Jake, Mira, Novi, Art, Sylphie
 Location: mountainside outside Phill's Nightmare Domain
 Outcome: Umbra climbs in steps from light pressure (60% of Artemis's level at msg 0016) through 80% and 90% to the level Artemis endured, asks Phill to "Hold it here" for a minute, then ends it herself ("I’ve got what I wanted." / "End it."); the domain vanishes and Phill catches her.
@@ -1849,7 +1849,7 @@ Kind: test · Who: Phill (domain caster), Jake, Mira, Art, Goddess Artemis, Novi
 Location: Mountainside recovery area, inside Phill's Nightmare Domain dome
 Outcome: Novi stops early and Phill walks her out; Jake, Mira and Art reach the old 100% step (Artemis's earlier yield level, rescaled at TX-008 msg 0010 to official 70%), state their limits and are released at once onto the futon, while Artemis chooses to continue.
 Tags: #nightmare-domain #consent #novi #jake #qualitative-change
-Source: Raw transcript (live captures CAP-000001 to 000004, TX-ASC-20261019-005 to -008). The test begins earlier, in the unsealed live spool canons/ASCENDANT/12_LIVE_RAW_TRANSCRIPT_PART17.md at line 1221 ("Okay, 3,2,1, nightmare domain"); that file is not a sealed package, so the stated start is the first sealed message. Novi's run ends in TX-ASC-20261019-007 msgs 0006–0009. The percentages before TX-008 msg 0010 are on the old informal scale.
+Source: Raw transcript (live captures CAP-000001 to 000004, TX-ASC-20261019-005 to -008). The test begins earlier, in the unsealed live spool canons/ASCENDANT/transcript_archive/live_spools/12_LIVE_RAW_TRANSCRIPT_PART17.md at line 1221 ("Okay, 3,2,1, nightmare domain"); that file is not a sealed package, so the stated start is the first sealed message. Novi's run ends in TX-ASC-20261019-007 msgs 0006–0009. The percentages before TX-008 msg 0010 are on the old informal scale.
 
 ## FIGHT-ASC-0181 — Artemis's solo Nightmare Domain test to 85%
 Start: TX-ASC-20261019-008 canons/ASCENDANT/transcripts/sessions/2026-10-19/TX-ASC-20261019-008/shard-001_messages-0001-0010.md msg 0010 — "This is officially 70% the next will be 75%"

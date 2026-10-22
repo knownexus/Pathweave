@@ -5,7 +5,7 @@ status: unresolved
 date_recorded: 2026-10-19
 coverage_repair: ALT-COVERAGE-REPAIR-20261019-016
 meaning: Exact visible text after Part 15's final recoverable /transcript progress message and before the first currently recoverable message in Part 16 is unavailable in the active chat runtime. The missing literal span is the prior /transcript completion confirmation. Its exact body is no longer available and is not reconstructed from generated summaries.
-source_receipt: canons/ASCENDANT/12_LIVE_RAW_TRANSCRIPT_PART16.md
+source_receipt: canons/ASCENDANT/transcript_archive/live_spools/12_LIVE_RAW_TRANSCRIPT_PART16.md
 last_exact_before_gap: "The atomic tree endpoint was rejected by the connector before anything changed on `main`. I’m using the repo’s safer fallback now: stage the four transcript-routing changes on a temporary Git branch, verify them there, then fast-forward `main` once with an expected-head lease."
 first_exact_recoverable_text: "*with everyone able to now see, I do a series of demonstrations. I show the same things I showed to umbra and Jake with how I could suppress important connections. How attacks form and appear. How magic works. How a skill vs a manual manipulation of the same effect differ. And others*"
 repair_rule: Import only a later exact chat export/source that contains the missing span and surrounding order. Verify chronology and deduplicate proven overlap. Never reconstruct literal dialogue/narration from checkpoint summaries, semantic canon, generated memory or this gap description.

@@ -32,7 +32,7 @@ packages:
     semantic_index: pending
 active_spool:
   id: TX-ROOT-LIVE-001
-  path: canons/ROOT/12_LIVE_RAW_TRANSCRIPT.md
+  path: canons/ROOT/transcript_archive/live_spools/12_LIVE_RAW_TRANSCRIPT.md
   status: legacy_frozen
 gaps:
   - id: GAP-ROOT-20261010-001

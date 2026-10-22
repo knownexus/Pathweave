@@ -94,24 +94,24 @@ Resolve each package through `transcripts/packages.yaml`, then read that package
 
 The historical spool chain remains exact transcript evidence. At the immutable live-capture cutover, Part 17 is frozen and no spool in this chain is writable:
 
-1. `transcript_archive/12_LIVE_RAW_TRANSCRIPT_THROUGH_CP006.md` — historical legacy-ALT spool/receipts through CP006.
-2. `12_LIVE_RAW_TRANSCRIPT.md` — historical ASCENDANT live-chat segment plus receipts.
-3. `12_LIVE_RAW_TRANSCRIPT_PART2.md` — preserved historical segment with legacy headers/GAP markers.
-4. `12_LIVE_RAW_TRANSCRIPT_PART3.md` — preserved historical segment.
-5. `12_LIVE_RAW_TRANSCRIPT_PART4.md` — preserved historical segment; later sealed as package 010.
-6. `12_LIVE_RAW_TRANSCRIPT_PART5.md` — preserved historical segment; later sealed as package 011.
-7. `12_LIVE_RAW_TRANSCRIPT_PART6.md` — preserved historical segment; later sealed as package 012.
-8. `12_LIVE_RAW_TRANSCRIPT_PART7.md` — preserved historical segment; later sealed as package 013.
-9. `12_LIVE_RAW_TRANSCRIPT_PART8.md` — preserved historical segment; later sealed as package 014.
-10. `12_LIVE_RAW_TRANSCRIPT_PART9.md` — preserved prior active spool. It begins with `GAP-ASC-20261018-001` provenance and preserves the exact recoverable Court-academy undercover-recruit discussion.
-11. `12_LIVE_RAW_TRANSCRIPT_PART10.md` — preserved prior active spool.
-12. `12_LIVE_RAW_TRANSCRIPT_PART11.md` — preserved prior active spool.
-13. `12_LIVE_RAW_TRANSCRIPT_PART12.md` — preserved prior active spool. The exact owner-supplied bridge after its recoverable tail is archived under `transcript_archive/source_imports/2026-10-19/README_Write_Academy_Boundaries_Part12_to_Part13.md` and packaged as `TX-ASC-20261019-026`.
-14. `12_LIVE_RAW_TRANSCRIPT_PART13.md` — preserved prior active spool. Its leading `GAP-ASC-20261019-001` receipt is retained as historical provenance, but the substantive Parts 12→13 bridge is now available from the recovered `Write Academy Boundaries` exact source (`TX-ASC-20261019-026`). Part 13 itself resumes exact text at `I think that was the skill catching up...`, preserves the exact final-C skill-selection sequence including `[The Hunt Proves Its Own Reach] (DIVINE)`, and ends with the visible `/transcript` capture-progress message.
-15. `12_LIVE_RAW_TRANSCRIPT_PART14.md` — preserved prior active spool. It begins with `GAP-ASC-20261019-002` provenance, resumes exact text at `*i walk through the door, holding Artemis' hand*`, and preserves the recoverable sushi-restaurant, Sylphie-race and mobile-spectator tail through the second visible `/transcript` capture-progress boundary.
-16. `12_LIVE_RAW_TRANSCRIPT_PART15.md` — preserved prior active spool. It begins after `GAP-ASC-20261019-003`, resumes exact text at `*i active my boosting skill to full*`, and preserves the recoverable Jake mountain-impact / causal-perception-sharing scene through the prior `/transcript` maintenance progress boundary.
-17. `12_LIVE_RAW_TRANSCRIPT_PART16.md` — preserved prior active spool. It begins after `GAP-ASC-20261019-004`, resumes exact text at `*with everyone able to now see, I do a series of demonstrations...*`, and preserves the recoverable causal-perception demonstrations, anti-assassin discussion and live Court infiltration-training proposal through the prior `/transcript` maintenance progress messages.
-18. `12_LIVE_RAW_TRANSCRIPT_PART17.md` — **legacy frozen cutover spool**, retained under compatibility ID `TX-ASC-LIVE-001`. It begins after `GAP-ASC-20261019-005` (now filled by `TX-ASC-20261019-027`), resumes exact text at `*i continue to 80% of what Artemis experienced*`, and preserves the recoverable Umbra-domain escalation/recovery and shared group-domain experiment through the final pre-cutover `/transcript` maintenance tail.
+1. `transcript_archive/live_spools/12_LIVE_RAW_TRANSCRIPT_THROUGH_CP006.md` — historical legacy-ALT spool/receipts through CP006.
+2. `transcript_archive/live_spools/12_LIVE_RAW_TRANSCRIPT.md` — historical ASCENDANT live-chat segment plus receipts.
+3. `transcript_archive/live_spools/12_LIVE_RAW_TRANSCRIPT_PART2.md` — preserved historical segment with legacy headers/GAP markers.
+4. `transcript_archive/live_spools/12_LIVE_RAW_TRANSCRIPT_PART3.md` — preserved historical segment.
+5. `transcript_archive/live_spools/12_LIVE_RAW_TRANSCRIPT_PART4.md` — preserved historical segment; later sealed as package 010.
+6. `transcript_archive/live_spools/12_LIVE_RAW_TRANSCRIPT_PART5.md` — preserved historical segment; later sealed as package 011.
+7. `transcript_archive/live_spools/12_LIVE_RAW_TRANSCRIPT_PART6.md` — preserved historical segment; later sealed as package 012.
+8. `transcript_archive/live_spools/12_LIVE_RAW_TRANSCRIPT_PART7.md` — preserved historical segment; later sealed as package 013.
+9. `transcript_archive/live_spools/12_LIVE_RAW_TRANSCRIPT_PART8.md` — preserved historical segment; later sealed as package 014.
+10. `transcript_archive/live_spools/12_LIVE_RAW_TRANSCRIPT_PART9.md` — preserved prior active spool. It begins with `GAP-ASC-20261018-001` provenance and preserves the exact recoverable Court-academy undercover-recruit discussion.
+11. `transcript_archive/live_spools/12_LIVE_RAW_TRANSCRIPT_PART10.md` — preserved prior active spool.
+12. `transcript_archive/live_spools/12_LIVE_RAW_TRANSCRIPT_PART11.md` — preserved prior active spool.
+13. `transcript_archive/live_spools/12_LIVE_RAW_TRANSCRIPT_PART12.md` — preserved prior active spool. The exact owner-supplied bridge after its recoverable tail is archived under `transcript_archive/source_imports/2026-10-19/README_Write_Academy_Boundaries_Part12_to_Part13.md` and packaged as `TX-ASC-20261019-026`.
+14. `transcript_archive/live_spools/12_LIVE_RAW_TRANSCRIPT_PART13.md` — preserved prior active spool. Its leading `GAP-ASC-20261019-001` receipt is retained as historical provenance, but the substantive Parts 12→13 bridge is now available from the recovered `Write Academy Boundaries` exact source (`TX-ASC-20261019-026`). Part 13 itself resumes exact text at `I think that was the skill catching up...`, preserves the exact final-C skill-selection sequence including `[The Hunt Proves Its Own Reach] (DIVINE)`, and ends with the visible `/transcript` capture-progress message.
+15. `transcript_archive/live_spools/12_LIVE_RAW_TRANSCRIPT_PART14.md` — preserved prior active spool. It begins with `GAP-ASC-20261019-002` provenance, resumes exact text at `*i walk through the door, holding Artemis' hand*`, and preserves the recoverable sushi-restaurant, Sylphie-race and mobile-spectator tail through the second visible `/transcript` capture-progress boundary.
+16. `transcript_archive/live_spools/12_LIVE_RAW_TRANSCRIPT_PART15.md` — preserved prior active spool. It begins after `GAP-ASC-20261019-003`, resumes exact text at `*i active my boosting skill to full*`, and preserves the recoverable Jake mountain-impact / causal-perception-sharing scene through the prior `/transcript` maintenance progress boundary.
+17. `transcript_archive/live_spools/12_LIVE_RAW_TRANSCRIPT_PART16.md` — preserved prior active spool. It begins after `GAP-ASC-20261019-004`, resumes exact text at `*with everyone able to now see, I do a series of demonstrations...*`, and preserves the recoverable causal-perception demonstrations, anti-assassin discussion and live Court infiltration-training proposal through the prior `/transcript` maintenance progress messages.
+18. `transcript_archive/live_spools/12_LIVE_RAW_TRANSCRIPT_PART17.md` — **legacy frozen cutover spool**, retained under compatibility ID `TX-ASC-LIVE-001`. It begins after `GAP-ASC-20261019-005` (now filled by `TX-ASC-20261019-027`), resumes exact text at `*i continue to 80% of what Artemis experienced*`, and preserves the recoverable Umbra-domain escalation/recovery and shared group-domain experiment through the final pre-cutover `/transcript` maintenance tail.
 
 For semantic retrieval, use callback chunks `029_ASCENDANT_Live_Spool_Part5_Trauma_and_Umbra.md`, `030_ASCENDANT_Live_Spool_Part6_Current_Tail.md`, `031_ASCENDANT_20261018_Umbra_Overnight_Cognition_Facility.md`, `032_ASCENDANT_Sealed_Live_Spools_Parts4_to6.md`, and `033_ASCENDANT_Sealed_Live_Spools_Parts7_to8.md`. Packages 010–014 are semantically indexed. Parts 9–16 (sealed) and live captures CAP-000001–000020 are indexed by chunks `034`–`045`; Part 17 remains frozen spool evidence pending sealed-package registration/indexing. Reopen the cited raw passage/package shard before relying on a callback.
 

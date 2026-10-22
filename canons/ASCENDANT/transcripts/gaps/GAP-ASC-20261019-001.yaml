@@ -5,7 +5,7 @@ status: resolved
 date_recorded: 2026-10-19
 coverage_repair: ALT-COVERAGE-REPAIR-20261019-013
 meaning: The substantive literal bridge between frozen legacy transcript Parts 12 and 13 has now been recovered from an owner-supplied exact chat export. The recovered source begins with Phill departing Caleb and returning to the Nevermore inn, preserves the Academy memory-restriction discussion plus the Jake and Artemis shadow-armour fights/debrief, and ends with Phill reaching class level 350, the evolution challenge completing, and [Night Without Horizon] evolving immediately before Part 13 resumes. (The original record described only the missing /transcript completion message; the story span was missing too.)
-source_receipt: canons/ASCENDANT/12_LIVE_RAW_TRANSCRIPT_PART13.md
+source_receipt: canons/ASCENDANT/transcript_archive/live_spools/12_LIVE_RAW_TRANSCRIPT_PART13.md
 last_exact_before_gap: "The Part 11 boundary is clean and the full next tail is still available, so no new GAP is needed this time. I’m rotating to Part 12 and preserving Part 11 unchanged."
 first_exact_recoverable_text: "I think that was the skill catching up..."
 source_recovered: true

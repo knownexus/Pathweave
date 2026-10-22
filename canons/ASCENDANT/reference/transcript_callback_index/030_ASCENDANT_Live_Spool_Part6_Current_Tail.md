@@ -1,6 +1,6 @@
 # Transcript Callback Index — ASCENDANT Chunk 030
 
-**Source:** `canons/ASCENDANT/12_LIVE_RAW_TRANSCRIPT_PART6.md` — active spool `TX-ASC-LIVE-001`
+**Source:** `canons/ASCENDANT/transcript_archive/live_spools/12_LIVE_RAW_TRANSCRIPT_PART6.md` — active spool `TX-ASC-LIVE-001`
 **Coverage:** retained 2026-10-16/17 exact-tail captures plus the latest OOC transcript-integration request and preceding visible assistant maintenance exchange appended in `ALT-SYNC-20261017-017`.
 **Status:** retrieval reference; not canon authority. Part 6 contains multiple explicit GAPs; no dialogue or event order is invented across them.
 

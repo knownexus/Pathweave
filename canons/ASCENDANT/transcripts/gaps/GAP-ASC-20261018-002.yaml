@@ -5,7 +5,7 @@ status: unresolved
 date_recorded: 2026-10-18
 coverage_repair: ALT-COVERAGE-REPAIR-20261018-012
 meaning: Exact visible chat after the Part-6 /transcript boundary and before the first retained Part-7 message is unavailable; the live spool contains only a provenance receipt for that compacted startup/resume span.
-source_receipt: canons/ASCENDANT/12_LIVE_RAW_TRANSCRIPT_PART7.md
+source_receipt: canons/ASCENDANT/transcript_archive/live_spools/12_LIVE_RAW_TRANSCRIPT_PART7.md
 source_package: TX-ASC-20261018-003
 first_exact_recoverable_text: "Yes sweetheart *i smile*"
 repair_rule: Import only a later exact chat export/source that covers the missing span; verify source order and deduplicate proven overlap. Never reconstruct literal dialogue from runtime summaries, checkpoint prose or canon memory.

@@ -5,6 +5,6 @@ status: unresolved
 date_recorded: 2026-10-18
 coverage_repair: ALT-COVERAGE-REPAIR-20261018-011
 meaning: Exact visible chat between the final captured Part-8 boundary and the first recoverable Part-9 message is unavailable because the earlier continuation was compacted in the active chat runtime.
-source_receipt: canons/ASCENDANT/12_LIVE_RAW_TRANSCRIPT_PART9.md
+source_receipt: canons/ASCENDANT/transcript_archive/live_spools/12_LIVE_RAW_TRANSCRIPT_PART9.md
 first_exact_recoverable_text: "Umbra and I are going to get false identities, artificially restrict our access to our combat experience, and join the court as new recruits."
 repair_rule: Import only a later exact complete chat export/source that covers the missing span; verify source order and deduplicate proven overlap. Never reconstruct literal dialogue from checkpoint summaries, model memory or canon prose.

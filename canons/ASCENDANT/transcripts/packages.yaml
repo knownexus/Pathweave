@@ -330,7 +330,7 @@ packages:
     semantic_index: pending
 active_spool:
   id: TX-ASC-LIVE-001
-  path: canons/ASCENDANT/12_LIVE_RAW_TRANSCRIPT_PART17.md
+  path: canons/ASCENDANT/transcript_archive/live_spools/12_LIVE_RAW_TRANSCRIPT_PART17.md
   status: legacy_frozen
 gaps:
   - id: GAP-ASC-20261007-001

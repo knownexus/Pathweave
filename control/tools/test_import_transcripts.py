@@ -124,6 +124,17 @@ class ImportTests(unittest.TestCase):
         self.assertIn('message_count: 4\n', part1)
         self.assertIn('PART3.md', ''.join(m.read_text() for m in self.manifests()))
 
+    def test_spool_dir_spools_are_sealed(self):
+        spools = self.canon / 'transcript_archive/live_spools'
+        spools.mkdir(parents=True)
+        (spools / 'README.md').write_text('# not a spool\n')
+        (spools / '12_LIVE_RAW_TRANSCRIPT_PART9.md').write_bytes(spool(3))
+        registry = self.root / 'control/branch_registry.yaml'
+        registry.write_text(REGISTRY.replace('      archive:', '      spool_dir: canons/ASCENDANT/transcript_archive/live_spools\n      archive:'))
+        report = importer.run(self.root, apply=True, today='2026-10-19')
+        self.assertEqual(len(report), 3, report)  # PART1, PART2 and the spool_dir spool, not README
+        self.assertIn('live_spools/12_LIVE_RAW_TRANSCRIPT_PART9.md', ''.join(m.read_text() for m in self.manifests()))
+
     def test_rerun_and_duplicate_upload_are_noops(self):
         upload = export(20)
         (self.canon / 'transcripts/inbox/Scene.md').write_bytes(upload)
