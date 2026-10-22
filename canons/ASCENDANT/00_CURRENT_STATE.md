@@ -6,7 +6,7 @@
 **Latest sync attempt:** `ALT-SYNC-20261022-032` — `COMPLETE` (no pending story entries; coverage repairs remain)  
 **Last complete safe-canon sync:** `ALT-SYNC-20261022-032`  
 **Scene status:** paused OOC by `[[sync]]`; do not advance the story as part of maintenance.  
-**Transcript capture:** latest verified partial tail is `CAP-ASC-20261021-000035`; `GAP-ASC-20261021-001` records the compacted literal span between CAP30 and CAP31.
+**Transcript capture:** owner-designated canonical transcript `TX-ASC-20261022-001` continues from this endpoint (not yet checkpointed; see ledger `ALT-IMPORT-20261022-001`); before it, the latest verified partial tail is `CAP-ASC-20261021-000035`; `GAP-ASC-20261021-001` records the compacted literal span between CAP30 and CAP31.
 
 ## Exact present endpoint
 

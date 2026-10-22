@@ -1,0 +1,146 @@
+schema: pathweave-transcript-package/v1
+transcript_id: TX-ASC-20261022-001
+canon: ASCENDANT
+date: 2026-10-22
+title: Startup state update — continuity reconstruction
+classification: exact
+status: immutable
+canon_effect: evidence_only
+source_original_name: 2026-10-22_Startup_state_update.md
+source_sha256: 031a9fe5a2d921f71a8853286481df8fb5e9401012b380be4ba84bc8bbbc1d93
+notes: |
+  Imported from upload 2026-10-22_Startup_state_update.md; 0 immediately repeated byte-identical message blocks removed.
+  Raw upload preserved at canons/ASCENDANT/transcript_archive/source_imports/2026-10-22/2026-10-22_Startup_state_update.md.
+  OWNER DESIGNATION (2026-10-22): Phill designated this export, including his revisions to some
+  assistant turns, as the canonical ASCENDANT transcript for its span. Its own header line ("not
+  literal transcript evidence or persistent canon") predates that designation and no longer applies.
+  Span: from the [[start]] after ALT-CP-20261021-029 (Room 214) onward. Messages 843-857 replace
+  the retired CAP-ASC-20261022-000036; this ID was briefly used by that capture's removed package.
+sharding:
+  target_messages: 100
+  preferred_min_messages: 75
+  preferred_max_messages: 125
+  hard_max_messages: 130
+  preserve_user_assistant_exchange: true
+  range_basis: retained-visible-message-ordinal
+parts:
+  - sequence: 001
+    file: shard-001_messages-0001-0099.md
+    legacy_path: canons/ASCENDANT/transcript_archive/source_imports/2026-10-22/2026-10-22_Startup_state_update.md
+    legacy_byte_start: 0
+    legacy_byte_end: 64750
+    git_blob: 5df4bd520b2d2c2b6536e11a87f9c7cd01248cca
+    bytes: 64750
+    sha256: f99c49058e80204af409136a5291ffb01c8d4bf718a5e271dec4c06583ecc472
+    message_count: 99
+    messages_start: 0001
+    messages_end: 0099
+    boundary_reason: user-message-boundary
+  - sequence: 002
+    file: shard-002_messages-0100-0199.md
+    legacy_path: canons/ASCENDANT/transcript_archive/source_imports/2026-10-22/2026-10-22_Startup_state_update.md
+    legacy_byte_start: 64750
+    legacy_byte_end: 173902
+    git_blob: ae949a277c3782939921199ed14ef63786501b0d
+    bytes: 109152
+    sha256: b5925d2b3edb9651049ac2a51c0e05cdcba022ff8521330d2002911ac643cbb6
+    message_count: 100
+    messages_start: 0100
+    messages_end: 0199
+    boundary_reason: user-message-boundary
+  - sequence: 003
+    file: shard-003_messages-0200-0299.md
+    legacy_path: canons/ASCENDANT/transcript_archive/source_imports/2026-10-22/2026-10-22_Startup_state_update.md
+    legacy_byte_start: 173902
+    legacy_byte_end: 286113
+    git_blob: 9deb3d592d66b753a7df75fb213d74252ff641cf
+    bytes: 112211
+    sha256: f5d9d5b75ba62b0a5f55897b1bd8546899c2adbfd729288a13999c16de4b3c99
+    message_count: 100
+    messages_start: 0200
+    messages_end: 0299
+    boundary_reason: user-message-boundary
+  - sequence: 004
+    file: shard-004_messages-0300-0398.md
+    legacy_path: canons/ASCENDANT/transcript_archive/source_imports/2026-10-22/2026-10-22_Startup_state_update.md
+    legacy_byte_start: 286113
+    legacy_byte_end: 401287
+    git_blob: e40050f51f70bce24247028fbb85ffc454cd3688
+    bytes: 115174
+    sha256: cb7158f179e7c693945e663f3ee1a2843f9d236c7cb11bcfd23d10d9952ee0f2
+    message_count: 99
+    messages_start: 0300
+    messages_end: 0398
+    boundary_reason: user-message-boundary
+  - sequence: 005
+    file: shard-005_messages-0399-0498.md
+    legacy_path: canons/ASCENDANT/transcript_archive/source_imports/2026-10-22/2026-10-22_Startup_state_update.md
+    legacy_byte_start: 401287
+    legacy_byte_end: 489810
+    git_blob: 060ad6891709cae51771c5df06f1a247c3755924
+    bytes: 88523
+    sha256: 1daf365189eca9cec33ca3b790be4c491bdea3be1b369b848a74e1c50789c1ce
+    message_count: 100
+    messages_start: 0399
+    messages_end: 0498
+    boundary_reason: user-message-boundary
+  - sequence: 006
+    file: shard-006_messages-0499-0598.md
+    legacy_path: canons/ASCENDANT/transcript_archive/source_imports/2026-10-22/2026-10-22_Startup_state_update.md
+    legacy_byte_start: 489810
+    legacy_byte_end: 589977
+    git_blob: 9697500ee380d85ca5bce3daf7ebcb04a1396aad
+    bytes: 100167
+    sha256: c15b399450777c70faad7d4f24ca26bab5057ee3739c2d1944a8f54b112bdf32
+    message_count: 100
+    messages_start: 0499
+    messages_end: 0598
+    boundary_reason: user-message-boundary
+  - sequence: 007
+    file: shard-007_messages-0599-0698.md
+    legacy_path: canons/ASCENDANT/transcript_archive/source_imports/2026-10-22/2026-10-22_Startup_state_update.md
+    legacy_byte_start: 589977
+    legacy_byte_end: 670922
+    git_blob: 1308149c8fdfb44c78edb4bf37babf0d47059a9a
+    bytes: 80945
+    sha256: 969d9795ad92618611cbae4d343ee7f90de09ae72ced9a9778a8ac60e68f43d3
+    message_count: 100
+    messages_start: 0599
+    messages_end: 0698
+    boundary_reason: user-message-boundary
+  - sequence: 008
+    file: shard-008_messages-0699-0798.md
+    legacy_path: canons/ASCENDANT/transcript_archive/source_imports/2026-10-22/2026-10-22_Startup_state_update.md
+    legacy_byte_start: 670922
+    legacy_byte_end: 761206
+    git_blob: 31c31dd5a628b78e86e7beb3bb6e4d0648ca059d
+    bytes: 90284
+    sha256: 7a928dad66235f1a4fe673bd9bca6da8ca82a8d28c82b76de7b770540f97a1d7
+    message_count: 100
+    messages_start: 0699
+    messages_end: 0798
+    boundary_reason: user-message-boundary
+  - sequence: 009
+    file: shard-009_messages-0799-0898.md
+    legacy_path: canons/ASCENDANT/transcript_archive/source_imports/2026-10-22/2026-10-22_Startup_state_update.md
+    legacy_byte_start: 761206
+    legacy_byte_end: 869256
+    git_blob: 450375eb42fda4414c1df5cadf34b45c360f3fd3
+    bytes: 108050
+    sha256: 363d9ddc5f8068fec0d34302064eaf670e196691af77dc7b366173f3609a63b4
+    message_count: 100
+    messages_start: 0799
+    messages_end: 0898
+    boundary_reason: user-message-boundary
+  - sequence: 010
+    file: shard-010_messages-0899-1004.md
+    legacy_path: canons/ASCENDANT/transcript_archive/source_imports/2026-10-22/2026-10-22_Startup_state_update.md
+    legacy_byte_start: 869256
+    legacy_byte_end: 965756
+    git_blob: a8efeeefcc47245a4538efa7d1710816ebe31c32
+    bytes: 96500
+    sha256: 549b3eced6a7c70dce7331b1f73a56277e8ab67017d55f751eb4aad85d12458b
+    message_count: 106
+    messages_start: 0899
+    messages_end: 1004
+    boundary_reason: source-end
