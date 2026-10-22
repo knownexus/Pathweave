@@ -16,6 +16,12 @@ Promoted from `ALT-INDEX-20261020-002` F003 and replay commentary, and `ALT-INDE
 - **Caleb Thayne — Academy contract.** From Jake's perspective, Caleb did not know Phill can give people skills ("Since when can Phill give people skills?"). He accepted the cover name Elias and read the agreement, then said: "I want one restoration clause tightened before I sign." The signing itself is not on-page. (`TX-ASC-20261020-007` msgs 0007–0010, 0027–0028)
 - **Umbra's assessment of unrestricted Phill (pre-restriction baseline):** he passes. Umbra: "disciplined, economical, adaptive, and very good at exploiting what is already present", and "dangerously efficient inside a framework you understand"; "Your efficiency is bounded by your map." Phill's own statement: "I'm efficient, but only in the things I know exist." This was before the memory restriction. (`TX-ASC-20261020-007` msgs 0016–0026)
 
+## ASCENDANT Current Living-State Update — ALT-SYNC-20261022-031 (Academy)
+
+- **Restricted Phill ("Jake") — knowledge boundary while the undercover exercise is active.** He believes he is a Crafter with no meaningful combat-training history and does not know that his name and appearance are a cover, that Vi, Charlie and Eli are Umbra, Jake Thayne and Caleb, that his combat memory was deliberately restricted, or that an exercise is running. He keeps his personality, values, relationship continuity, crafting, pre-System security/infiltration experience and spatial storage. Use Jake/Vi/Charlie/Eli in his presence. Full rules: `reference/Court_of_Shadows_Undercover_Recruit_Exercise.md` §§1–3.
+- **Umbra, Jake Thayne and Caleb** keep their underlying identities and knowledge under their covers; their accumulated combat-training layers are restricted under their own agreements, and they retain independent restoration routes. The owner's instruction stands: they are "all still Umbra, Phill, Jake and Caleb". (`TX-ASC-20261021-006` msg 0005)
+- **Academy NPCs established:** Registrar **Anira Pell**; trainees **Sera** (Room 215; age not established), **Tomas** (216), **Lysa** and **Daren**, **Nessa** (second year), **Corin** (third year); **Keith Varun** (Gallery 3). No further personality or role detail is established.
+
 ## ASCENDANT Current Living-State Update — ALT-SYNC-20261020-025 (index discoveries)
 
 Promoted from `ALT-INDEX-20261020-001` (transcripts `TX-ASC-20261018-005` … `TX-ASC-20261020-001`). Every bullet was checked against its cited source shard; quotes are exact.

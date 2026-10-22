@@ -53,3 +53,7 @@ Established icon: **🦋**. Private-message visibility remains participant-only 
 ## CP022 family introduction
 
 At the Nevermore inn Jake met Umbra and Novi; Novi called him Uncle Jake and he accepted the family framing. See File 03 and `ALT-CP-20261018-022`.
+
+## Currentization — ALT-SYNC-20261022-031
+- Active in the Court Academy undercover exercise as **Charlie** (Room 211), with his accumulated combat-training layer restricted under his agreement; he keeps his identity and knowledge and an independent restoration route for restricted Phill.
+- Running bits: complains about early mornings and etiquette class, may "explore after hours", names things ("Cookies and Connections", "Breakfast empire"), owns a duck plush with boots and judgemental eyebrows from Jake, expects friendship bread.

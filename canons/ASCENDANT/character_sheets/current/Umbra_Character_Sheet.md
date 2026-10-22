@@ -95,3 +95,6 @@ Umbra and Novi completed the facility exercise successfully; simulation injuries
 - Ran Phill's pre-restriction baseline assessment and passed him: "Your efficiency is bounded by your map."
 - Knew before the others that Phill's armour phases. Confirmed Fen was the training-mission fox with the document; wants to "say hello" to Nora, who impaled her ribs, but does not hold Fen responsible.
 - Now active in the Academy as **Vi/Vierna** (see `reference/Court_of_Shadows_Undercover_Recruit_Exercise.md`).
+
+## Currentization — ALT-SYNC-20261022-031 (Academy)
+- At the Academy as Vi: Room 217; favourite class so far Court Etiquette & Conduct; owns a matching shadow-fox plush from Jake ("when we are allowed out, I'm still hugging the real one").

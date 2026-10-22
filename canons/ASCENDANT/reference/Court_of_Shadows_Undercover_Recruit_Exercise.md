@@ -196,7 +196,15 @@ Nearby trainees established in live play include **Sera** in Room 215 and **Toma
 
 The rooms are standard single-occupancy trainee rooms. No en-suite was established; nearby shared wash/bathing facilities use private lockable stalls.
 
-Room access and visitor rules remain ordinary Academy rules.
+Room access and visitor rules remain ordinary Academy rules, as the registrar set them out (`TX-ASC-20261021-001` msgs 0015–0020):
+
+- residence access is controlled by token, which opens only assigned areas;
+- visitors go through registration at the Registrar's office;
+- leave is signed out;
+- restricted areas stay restricted "regardless of who you know";
+- there is no single curfew rule: trainees must be where their schedule requires and respect quiet periods;
+- partners, spouses and family do not grant dormitory access, and spending the night outside assigned accommodation must be cleared;
+- personal spatial storage must stay within Academy rules and declared access limits.
 
 ---
 
@@ -213,7 +221,9 @@ Current schedule structure established in play:
 - breakfast: **06:30–08:00**;
 - cohort notices / schedule changes / safety brief if needed: **08:00–08:20**;
 - first instruction: **08:30**;
-- Monday and Wednesday evening assigned study remains part of the timetable framework;
+- Monday and Wednesday evening assigned study in the residential common room remains part of the timetable framework;
+- the opening block is fundamentals rather than combat: Court purpose and obligations, mission reading, evidence vs inference, operational recordkeeping, communication, movement, medical basics, introductory shadow work, mana control, Court structure, **Court Etiquette & Conduct** and conditioning;
+- Jake's timetable adds extra beginner shadow practice and foundational movement;
 - Sunday is protected recovery.
 
 The family-intake timetable reference remains a planning/issued-framework aid, but actual baseline placement and later Academy changes control any specific conflict.
@@ -250,6 +260,14 @@ He has a small shadow-fox plush resembling Shadow Vex on his pillow and made:
 - an axolotl plush for Eli with Eli's familiar judgmental expression toward Charlie.
 
 These are ordinary personal possessions, not magical equipment unless later explicitly established otherwise.
+
+### First evening (ALT-CP-20261021-027 / 029)
+
+- The four explored the next day's classrooms and met **Nessa** (second year) and **Corin** (third year). Observation Galleries **Gallery 3** (Keith Varun) and the **Quiet Hall** movement location are established; two further classrooms are unnamed.
+- Jake demonstrated **DOUG**, his autonomous spherical observation/mapping gadget (configurable highlighting, occlusion limits; boops, darts at and mildly shocks Charlie; guards seats). Do not invent further mechanics.
+- At dinner DOUG delivered warm cookies to **Lysa and Daren**, whom Jake then befriended; a Sunday afternoon picnic with the four was proposed, subject to timetables. Jake promised Charlie bread if kitchen access is approved.
+- Jake showed a prepared hog roast and described a food-preservation storage ring (separated compartments, 300:1 time dilation); kitchen staff were interested subject to expert review. No permission, funding or ring mechanics were granted.
+- Current endpoint: Room 214, Vi invited in and asking Jake to sit with her.
 
 ---
 

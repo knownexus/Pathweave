@@ -9,11 +9,11 @@
 ## Ledger Metadata
 - Branch ID: `ASCENDANT` (legacy ID: `ALT`)
 - Parent fork: ROOT (legacy `MAIN`) at `CP-20261002-004 / SYNC-20261002-003`
-- Last checkpoint ID: `ALT-CP-20261021-027`
+- Last checkpoint ID: `ALT-CP-20261021-029`
 - Last successful **complete** safe-canon sync ID: `ALT-SYNC-20261018-020`
-- Latest sync attempt: `ALT-SYNC-20261022-030` (`PARTIAL — 20 October index discoveries merged; Academy entries and GAP-bound items remain`)
-- Next checkpoint sequence: `028`
-- Pending/PARTIAL ASCENDANT checkpoints: `3` (`ALT-CP-20261018-023` GAP-bound items; `ALT-CP-20261021-026` remaining long-term reconciliation/provenance)
+- Latest sync attempt: `ALT-SYNC-20261022-031` (`COMPLETE FOR KNOWN SAFE CANON — every source-supported PENDING entry merged; only GAP-bound CP023 items and coverage repairs remain`)
+- Next checkpoint sequence: `030`
+- Pending/PARTIAL ASCENDANT checkpoints: `1` (`ALT-CP-20261018-023` GAP-bound items)
 - Pending coverage-repair items tracked by ledger: `10`
 - Pending coverage repairs: `ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVERAGE-REPAIR-20261007-002`, `ALT-COVERAGE-REPAIR-20261011-005`, `ALT-COVERAGE-REPAIR-20261018-010`, `ALT-COVERAGE-REPAIR-20261018-011`, `ALT-COVERAGE-REPAIR-20261018-012`, `ALT-COVERAGE-REPAIR-20261019-013`, `ALT-COVERAGE-REPAIR-20261019-014`, `ALT-COVERAGE-REPAIR-20261021-015`, `ALT-COVERAGE-REPAIR-20261022-016`.
 
@@ -117,7 +117,7 @@ Do not treat seven-loss teasing as an authoritative numeric stat.
 ---
 
 ## ALT-INDEX-20261021-004 — cookie-assassin Academy intake discussion
-**Status:** `PENDING / PARTIALLY REPRESENTED`.
+**Status:** `MERGED` via `ALT-SYNC-20261022-031` (Timeline item 1; restricted-knowledge line in the Character Bible).
 
 The source-complete pre-entry dinner facts and later live Academy execution are now reflected in `reference/Court_of_Shadows_Undercover_Recruit_Exercise.md`, including partner support, current-consent safeguards, rolling intake logic and the active restricted-persona framing.
 
@@ -131,7 +131,7 @@ No Fight Index entry is needed.
 
 ## ALT-CP-20261021-026 — Court Academy first-day intake, residence and settling-in
 **Date/session label:** 2026-10-20→2026-10-21 Academy-entry continuation
-**Status:** `PARTIAL` via `ALT-SYNC-20261021-028`.
+**Status:** `MERGED` via `ALT-SYNC-20261022-031` (Timeline, mirrors and family-intake timetable reconciliation done). Literal repair of `GAP-ASC-20261021-001` stays with `ALT-COVERAGE-REPAIR-20261021-015`.
 **Previous checkpoint:** `ALT-CP-20261020-025`.
 **Transcript evidence:** exact captures `CAP-ASC-20261020-000027` through `CAP-ASC-20261021-000032` where available; `GAP-ASC-20261021-001` records the compacted literal CAP30→CAP31 span.
 
@@ -183,14 +183,14 @@ No Fight Index entry is needed.
 
 
 ## ALT-INDEX-20261021-005 — undercover Academy intake and baseline assessment
-**Status:** PENDING — transcript-index discovery only, not promoted to long-term canon.
+**Status:** MERGED via `ALT-SYNC-20261022-031` (Timeline item 2, Character Bible, exercise reference).
 **Source:** `TX-ASC-20261020-009` shard-001 msgs 0001–0025; immutable capture `CAP-ASC-20261020-000028`.
 **Scoped facts:** An explicit in-chat rollback discards the initial undisguised Academy-arrival sequence. The retained continuation establishes the four false recruit identities: Phill as **Jake**, Umbra as **Vierna/Vi**, Jake Thayne as **Charlie**, Caleb as **Elias/Eli**; sustained disguises and the undercover exercise are active, with Phill's combat history sealed and restricted Phill unaware of the exercise. They enter as ordinary recruits without rank privileges. At intake, Phill/Jake shares fresh cookies socially, submits a form describing crafting/technical experience and no meaningful combat training, and proceeds to individual baseline assessment. His first assessment is room observation and choosing a safer exit while distinguishing observation from inference; the package ends before his door choice. **Do not canonize the rolled-back arrival, or treat a future two-year duration as fixed.**
 **Targets for later [[sync]]:** `00_CURRENT_STATE.md` (only after reconciling subsequent captures), `04_Timeline.md`, `reference/Court_of_Shadows_Undercover_Recruit_Exercise.md`, `01_Character_Bible.md` (restricted-knowledge boundary), and relevant dedicated character mirrors. No combat or consenting combat test occurs; no Fight Index entry. No exact-source GAP resolved by this capture alone.
 
 
 ## ALT-INDEX-20261021-006 — partial assessment transcript indexing
-**Status:** PENDING discovery; package `TX-ASC-20261020-010` indexed through message 0050 only (still `semantic_index: pending`).
+**Status:** MERGED via `ALT-SYNC-20261022-031` (Timeline item 3). The "identity inconsistency" below is resolved: Jake is restricted Phill's cover name (see `ALT-INDEX-20261022-008`). Package now fully indexed.
 **Source:** `TX-ASC-20261020-010` shard-001 msgs 0001–0050 (`CAP-ASC-20261020-000029`).
 **Observed:** A trainee's Academy observation-and-decision assessment progresses through choosing between doors, questioning an instructor, manipulating a wooden token with a chair, and inspecting a corridor with an observation aperture, access panel, pressure strip and additional anomalies. The instructor concludes the observation/decision portion and introduces a physical baseline. **Identity inconsistency:** USER action is unprefixed Phill-controlled speech/action but the ASSISTANT repeatedly narrates and names the actor **Jake**; this cannot safely establish Jake's or Phill's assessed performance without an explicit continuity resolution. Preserve both the raw evidence and uncertainty. No combat-like opponent encounter occurs within msgs 0001–0050; the physical baseline begins afterward. No GAP resolution established.
 **Potential later target:** Academy exercise continuity and Timeline only after actor identity is resolved; no canon promotion during indexing.
@@ -198,7 +198,7 @@ No Fight Index entry is needed.
 ---
 
 ## ALT-CP-20261021-027 — Academy exploration and dining-hall evening
-**Status:** PENDING — quick save only; no long-term canon merge.
+**Status:** MERGED via `ALT-SYNC-20261022-031` (Timeline items 9–10, exercise reference, Open Threads, Character Bible NPC line, Phill mirror; literal pre-CAP33 text remains unretained).
 **Previous checkpoint:** ALT-CP-20261021-026.
 **Transcript:** CAP-ASC-20261021-000033 and CAP-ASC-20261021-000034 preserve exact later visible text. Earlier post-CAP32 live-scene text is unavailable verbatim; do not reconstruct.
 **Later authority targets:** 04_Timeline.md; 05_Open_Threads_and_Unfinished_Business.md; relevant Academy, DOUG and character mirrors after authority review.
@@ -212,14 +212,14 @@ No Fight Index entry is needed.
 
 
 ## ALT-INDEX-20261021-007 — physical baseline and Academy intake continuation
-**Status:** PENDING discovery; `TX-ASC-20261020-010` indexed fully through msg 0118; no long-term canon promotion.
+**Status:** MERGED via `ALT-SYNC-20261022-031` (Timeline item 3; `FIGHT-ASC-0184` caveat resolved: the trainee is Phill as Jake).
 **Source:** `TX-ASC-20261020-010` shard-001 msgs 0051–0118 (`CAP-ASC-20261020-000029`).
 **Observed:** The Academy instructor takes the trainee through walking/balance, timed movement and padded-post reactions, then three deliberately slow padded-knife close-range response tests (avoid, create space, disengage). The trainee evades or redirects attacks, with an improvised escape roll judged clumsy but effective. The instructor says the trainee shows sound judgment, decent natural coordination and no obvious trained combat habits. The trainee offers the instructor a cookie only after assessment, then rejoins Charlie, Elias and Vi at intake. Charlie and Elias have not yet done their assessments; Charlie is called next. The group exchanges cookies, encouragement and jokes about detention and a baking module. The trainee kisses Vi's cheek and rests against her. **Actor ambiguity carried forward:** USER's unprefixed actions denote Phill, but ASSISTANT persistently calls the trainee Jake, including 'Likewise, Jake' from instructor; do not silently assert Jake performed Phill's actions. This is a transcript contradiction needing explicit resolution, not a new canon relationship. Also do not infer skill/level gains from baseline assessment.
 **Target hints for later [[sync]]:** Academy continuity, timeline and knowledge boundaries, only after identity ambiguity resolution. **Fight Index:** `FIGHT-ASC-0184` for the bounded padded-knife instructor test, with identity caveat. No GAP resolution established.
 
 
 ## ALT-CP-20261021-029 — Academy picnic and Room 214
-**Status:** PENDING — checkpointed into current state, not yet merged into long-term authority.
+**Status:** MERGED via `ALT-SYNC-20261022-031` (Timeline items 11–12, exercise reference, Open Threads).
 **Previous checkpoint:** ALT-CP-20261021-027.
 **Evidence:** verified partial literal capture CAP-ASC-20261021-000035 and current visible conversation; omitted assistant dialogue must not be represented as verbatim captured evidence.
 **Targets:** 04_Timeline.md; 05_Open_Threads_and_Unfinished_Business.md; relevant Academy, storage-ring and character mirrors after authority checks.
@@ -234,7 +234,7 @@ No Fight Index entry is needed.
 **Remaining:** ALT-CP-20261021-027 and older PENDING/PARTIAL entries, ALT-CP-20261021-029 authority targets, GAP-ASC-20261021-001 and transcript-index backlog.
 
 ## ALT-INDEX-20261022-008 — Academy placement, residence, kitchen and plush details; sealed legacy spools
-**Status:** PENDING discovery; packages `TX-ASC-20261021-001`–`006` and `TX-ASC-20261020-011`–`015` (plus ROOT `TX-ROOT-20261020-001`–`004`) indexed `done`; callback chunks 055–056; no long-term canon promotion.
+**Status:** MERGED via `ALT-SYNC-20261022-031` (exercise reference §§9–11, Timeline items 4–8, mirrors). Packages `TX-ASC-20261021-001`–`006` and `TX-ASC-20261020-011`–`015` (plus ROOT `TX-ROOT-20261020-001`–`004`) indexed `done`; callback chunks 055–056.
 **Source:** `TX-ASC-20261021-001` msgs 0001–0024, `TX-ASC-20261021-002` msgs 0001–0024, `TX-ASC-20261021-003` msgs 0002–0041, `TX-ASC-20261021-004` msgs 0001–0010, `TX-ASC-20261021-006` msgs 0001–0006.
 **Not yet represented in long-term authority:**
 - Residence rules: token-controlled access; visitors via the Registrar's office; leave signed out; no single curfew (be where the schedule requires, respect quiet periods); partners/family grant no dormitory access; overnights elsewhere must be cleared; personal spatial storage must stay within Academy rules and declared access limits.
@@ -251,4 +251,10 @@ No Fight Index entry is needed.
 **Merged:** `ALT-INDEX-20261020-002` F003–F007; replay-commentary `ALT-INDEX-20261020-002`; circle/fox/Caleb/Umbra-baseline `ALT-INDEX-20261020-003`.
 **Targets changed:** `01_Character_Bible.md`, `02_Phill_Stat_Sheet.md`, `03_Relationship_Map.md`, `04_Timeline.md`, `05_Open_Threads_and_Unfinished_Business.md`, `07b_Mechanics_Reference.md`; mirrors for Phill, Artemis, Mira, Umbra and Caleb; `reference/FIGHT_INDEX.md` (`FIGHT-ASC-0185` Mira's circle challenge, `FIGHT-ASC-0186` Umbra's baseline); new `GAP-ASC-20261022-001` / `ALT-COVERAGE-REPAIR-20261022-016`.
 **Left PENDING:** `ALT-CP-20261018-023` GAP-bound items; all coverage repairs; `ALT-INDEX-20261021-004`; CP026 remainder; `ALT-INDEX-20261021-005`–`007`; `ALT-CP-20261021-027`; `ALT-CP-20261021-029`; `ALT-INDEX-20261022-008`.
+
+## ALT-SYNC-20261022-031 — Academy arc currentization
+**Status:** `COMPLETE FOR KNOWN SAFE CANON` (`00h` §3 step 8). Every source-supported PENDING entry is now MERGED. Still open, by design: `ALT-CP-20261018-023` GAP-bound items (need an exact repair source) and the ten coverage repairs. Transcript semantic-index backlog: 0 packages.
+**Merged:** `ALT-INDEX-20261021-004`; `ALT-CP-20261021-026` remainder; `ALT-INDEX-20261021-005`–`007`; `ALT-CP-20261021-027`; `ALT-CP-20261021-029`; `ALT-INDEX-20261022-008`.
+**Targets changed:** `04_Timeline.md` (Academy section), `01_Character_Bible.md` (restricted-Jake knowledge boundary, Academy NPCs), `05_Open_Threads_and_Unfinished_Business.md`, `reference/Court_of_Shadows_Undercover_Recruit_Exercise.md` (§9 residence rules, §10 curriculum, §11 first evening), `reference/Court_of_Shadows_Training_Academy_Family_Intake_Timetables.md` (status superseded), mirrors for Phill, Jake Thayne, Umbra and Caleb.
+**Not changed:** `ALT-SYNC-20261018-020` remains the last *complete* sync in the strict sense because CP023's GAP-bound facts cannot be merged without exact source; the stat-sheet currentization header is therefore unchanged.
 

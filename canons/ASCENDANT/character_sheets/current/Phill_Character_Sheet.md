@@ -83,3 +83,6 @@ Novi chose adoption and independence and calls Phill Dad and Umbra Mum. Phill's 
 - B-grade Evolution Challenge recorded complete via Section 275 (True Peak B-grade).
 - Commands shadow foxes Fen and Jen (his "alpha team") and their mother Nora.
 - Passed Umbra's pre-restriction baseline; now active in the Academy as restricted **Jake** (see the undercover-exercise reference).
+
+## Currentization — ALT-SYNC-20261022-031 (Academy)
+- As restricted **Jake** (Room 214): Crafter with no known combat history; placement "Highly social. Do not mistake friendliness for lack of caution."; extra shadow practice and movement; built **DOUG** (autonomous spherical observation/mapping gadget); "Cookie Assassin"; kitchen access pending; gifted plushes to Vi, Charlie and Eli.

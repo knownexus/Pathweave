@@ -35,3 +35,6 @@
 ## Currentization — ALT-SYNC-20261022-030
 - Until Jake told him, did not know Phill can give people skills.
 - Accepted the cover name **Elias/Eli** and read the Academy agreement; asked for one restoration clause to be tightened before signing (signing not on-page). Now active in the Academy as Eli (see the undercover-exercise reference).
+
+## Currentization — ALT-SYNC-20261022-031 (Academy)
+- At the Academy: Room 219; dry veto on Charlie's naming; owns an axolotl plush with his own flat look, which he uses against Charlie.

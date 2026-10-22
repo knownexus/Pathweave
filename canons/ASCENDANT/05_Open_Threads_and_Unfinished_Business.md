@@ -628,3 +628,13 @@ Promoted from `ALT-INDEX-20261020-001` (transcripts `TX-ASC-20261018-005` … `T
 - **Phill / Artemis rematch — OPEN.** Both want a rematch where both adapt. Not scheduled. (`TX-ASC-20261020-003` msgs 0002–0012)
 - **Caleb's restoration clause — OPEN on-page.** Caleb asked for one restoration clause to be tightened before signing. The revised clause and signing are not on-page, although he later entered the Academy as Eli. (`TX-ASC-20261020-007` msg 0028)
 - **Umbra wants to say hello to Nora — OPEN.** "I would love to say hello to Nora." "Mostly" not threatening. (`TX-ASC-20261020-006` msg 0029)
+
+## ASCENDANT Open-Thread Update — ALT-SYNC-20261022-031 (Academy)
+
+- **Undercover recruit exercise — ACTIVE.** Rules, safeguards and restoration routes: `reference/Court_of_Shadows_Undercover_Recruit_Exercise.md`. No fixed end date.
+- **Kitchen access — PENDING.** Ordinary baking needs approved-use hours and basic kitchen-safety signoff; Jake's 06:30 morning-service request is with the kitchen supervisor. Not approved. (`TX-ASC-20261021-003`)
+- **Breakfast and bread promises — OPEN, conditional on kitchen access.** Jake plans to cook the group breakfast (sausage, bacon, egg, toast; varied) and promised Charlie bread; Charlie expects white, brown and sourdough. (`TX-ASC-20261021-002`–`004`; `ALT-CP-20261021-029`)
+- **Sunday picnic with Lysa and Daren — TENTATIVE**, subject to timetables. (`ALT-CP-20261021-029`)
+- **Food-preservation storage ring — PROPOSAL ONLY.** Kitchen staff interested subject to expert review; no permission, funding or mechanics. (`ALT-CP-20261021-029`)
+- **Cookie Assassin — running joke.** The communal-cookie note may become a corridor mystery; Charlie may "explore after hours". (`TX-ASC-20261021-001`–`002`)
+- **Room 214 scene — PAUSED** with Vi inviting Jake to sit with her. (`00_CURRENT_STATE.md`)
