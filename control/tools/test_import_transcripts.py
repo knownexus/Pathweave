@@ -96,7 +96,7 @@ class ImportTests(unittest.TestCase):
     def test_import_inbox_and_seal_archived_spool(self):
         (self.canon / 'transcripts/inbox/Test_Scene.md').write_bytes(export(70, repeat_every=10))
         report = importer.run(self.root, apply=True, today='2026-10-19')
-        self.assertEqual(len(report), 2, report)
+        self.assertEqual(len(report), 3, report)  # export, spool, receipt-only spool as one unit
         self.assertFalse((self.canon / 'transcripts/inbox/Test_Scene.md').exists())
         source = self.canon / 'transcript_archive/source_imports/2026-10-18'
         self.assertEqual((source / 'Test_Scene.md').read_bytes(), export(70, repeat_every=10))
@@ -107,7 +107,22 @@ class ImportTests(unittest.TestCase):
         self.assertLess(packages.index('TX-ASC-20261018-001'), packages.index('active_spool:'))
         self.assertIn('12_LIVE_RAW_TRANSCRIPT_PART2.md', ''.join(m.read_text() for m in self.manifests()))
         self.assertNotIn('PART3', ''.join(m.read_text() for m in self.manifests()))  # active spool untouched
-        self.assertEqual((self.canon / '12_TRANSCRIPT_INDEX.md').read_text().count('| `TX-ASC-'), 2)
+        self.assertEqual((self.canon / '12_TRANSCRIPT_INDEX.md').read_text().count('| `TX-ASC-'), 3)
+        unstructured = next(m.read_text() for m in self.manifests() if 'PART1.md' in m.read_text())
+        self.assertIn('message_count: 1\n', unstructured)
+        self.assertIn('one unstructured unit', unstructured)
+
+    def test_seal_legacy_headings_and_frozen_active(self):
+        legacy = '# Old spool\n\nUSER:\nhi\n\nASSISTANT:  \nhello\n\n\\#\\#\\# User  \nagain\n\n**Assistant**\nyes\n'
+        (self.canon / '12_LIVE_RAW_TRANSCRIPT_PART1.md').write_text(legacy)
+        registry = self.root / 'control/branch_registry.yaml'
+        registry.write_text(REGISTRY.replace('      archive:', '      active_status: legacy_frozen\n      archive:').replace(
+            '_PART2.md\n', '_PART2.md\n        - canons/ASCENDANT/12_LIVE_RAW_TRANSCRIPT_PART3.md\n'))
+        report = importer.run(self.root, apply=True, today='2026-10-19')
+        self.assertEqual(len(report), 3, report)  # PART1, PART2 and the frozen active PART3
+        part1 = next(m.read_text() for m in self.manifests() if 'PART1.md' in m.read_text())
+        self.assertIn('message_count: 4\n', part1)
+        self.assertIn('PART3.md', ''.join(m.read_text() for m in self.manifests()))
 
     def test_rerun_and_duplicate_upload_are_noops(self):
         upload = export(20)
@@ -116,7 +131,7 @@ class ImportTests(unittest.TestCase):
         (self.canon / 'transcripts/inbox/Scene_again.md').write_bytes(upload)
         report = importer.run(self.root, apply=True, today='2026-10-19')
         self.assertEqual(report, ['Scene_again.md: already imported; removed from inbox'])
-        self.assertEqual(len(self.manifests()), 2)
+        self.assertEqual(len(self.manifests()), 3)
         self.assertEqual(importer.run(self.root, apply=True, today='2026-10-19'), [])
 
     def test_id_skips_unregistered_candidate(self):

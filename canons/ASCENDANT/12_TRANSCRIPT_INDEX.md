@@ -80,6 +80,11 @@ High-value common-ancestry package:
 | 060 | `TX-ASC-20261021-005` | 2026-10-21 | Live capture CAP-ASC-20261021-000034 | 6 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
 | 061 | `TX-ASC-20261021-006` | 2026-10-21 | Live capture CAP-ASC-20261021-000035 | 7 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
 | 062 | `TX-ASC-20261022-001` | 2026-10-22 | Live capture CAP-ASC-20261022-000036 | 17 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
+| 063 | `TX-ASC-20261020-011` | 2026-10-20 | Sealed live spool 12_LIVE_RAW_TRANSCRIPT_THROUGH_CP006.md | 13 retained messages in 1 shard(s); sealed rotated live spool; GAP receipts inside are provenance only; semantic index pending (`[[sync]]`) |
+| 064 | `TX-ASC-20261020-012` | 2026-10-20 | Sealed live spool 12_LIVE_RAW_TRANSCRIPT.md | 132 retained messages in 2 shard(s); sealed rotated live spool; GAP receipts inside are provenance only; semantic index pending (`[[sync]]`) |
+| 065 | `TX-ASC-20261020-013` | 2026-10-20 | Sealed live spool 12_LIVE_RAW_TRANSCRIPT_PART2.md | 13 retained messages in 1 shard(s); sealed rotated live spool; GAP receipts inside are provenance only; semantic index pending (`[[sync]]`) |
+| 066 | `TX-ASC-20261020-014` | 2026-10-20 | Sealed live spool 12_LIVE_RAW_TRANSCRIPT_PART3.md | 4 retained messages in 1 shard(s); sealed rotated live spool; GAP receipts inside are provenance only; semantic index pending (`[[sync]]`) |
+| 067 | `TX-ASC-20261020-015` | 2026-10-20 | Sealed live spool 12_LIVE_RAW_TRANSCRIPT_PART17.md | 27 retained messages in 1 shard(s); sealed rotated live spool; GAP receipts inside are provenance only; semantic index pending (`[[sync]]`) |
 
 Recovered exact source, packaged as `TX-ASC-20261019-026`: `transcript_archive/source_imports/2026-10-19/README_Write_Academy_Boundaries_Part12_to_Part13.md` records the owner-supplied `Write Academy Boundaries` export that bridges Parts 12→13 and supplies the substantive literal span tracked by `GAP-ASC-20261019-001`.
 

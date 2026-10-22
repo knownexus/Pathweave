@@ -7,8 +7,10 @@ Two sources per registered canon:
   blocks). The raw upload is preserved under the canon's ``legacy_source_root``;
   only immediately repeated byte-identical message blocks are removed.
 * sealed spools: every registry ``archive`` spool not yet referenced by a package
-  manifest and containing ``### USER`` / ``### ASSISTANT`` messages. The active
-  spool is never sealed.
+  manifest. Messages are ``### USER`` / ``### ASSISTANT`` blocks, or for older spools any
+  legacy role heading (``USER:``, ``### User``, ``**User**``, backslash-escaped ``### User``); a
+  spool with no role headings at all is packaged as one unstructured unit. The active
+  spool is sealed only once the registry marks it ``legacy_frozen``.
 
 Each package is sharded into exact byte slices of its legacy source (~100 messages,
 hard max 130, cuts only before a user message), registered in ``packages.yaml`` with
@@ -30,6 +32,8 @@ import sys
 TARGET, PREFERRED_MIN, PREFERRED_MAX, HARD_MAX = 100, 75, 125, 130
 EXPORT_ROLE = re.compile(rb'^\*\*(You|User|ChatGPT|Assistant)\*\*:[ \t]*\r?$', re.M)
 SPOOL_ROLE = re.compile(rb'^### (USER|ASSISTANT)[ \t]*\r?$', re.M)
+LEGACY_ROLE = re.compile(rb'^(?:### |\\#\\#\\# |\*\*|\\\*\\\*)?(USER|ASSISTANT|User|Assistant)'
+                         rb'(?::|\*\*|\\\*\\\*)?[ \t]*\r?$', re.M)
 USER_ROLES = {b'You', b'User', b'USER'}
 TRAILING_SEPARATOR = re.compile(rb'\s*(?:^-{3,}[ \t]*\r?$\s*)*\Z', re.M)
 PREFIXES = {'ASCENDANT': 'ASC', 'ROOT': 'ROOT'}
@@ -55,6 +59,7 @@ def load_registry(root: Path) -> dict[str, dict]:
         canons[m.group(1)] = {
             'path': re.search(r'^    path:\s*(\S+)\s*$', part, re.M).group(1),
             'active': one('active'),
+            'active_status': one('active_status'),
             'legacy_source_root': one('legacy_source_root'),
             'archive': re.findall(r'- (\S+)', archive.group(1)) if archive else [],
         }
@@ -133,8 +138,8 @@ def write_package(root: Path, canon: str, canon_path: str, legacy_rel: str, *, d
                   classification: str, source_name: str, source_sha256: str, notes: str, summary: str) -> str:
     canon_root = root / canon_path
     legacy = (root / legacy_rel).read_bytes()
-    pattern = EXPORT_ROLE if EXPORT_ROLE.search(legacy) else SPOOL_ROLE
-    msgs = messages(legacy, pattern)
+    pattern = next((p for p in (EXPORT_ROLE, SPOOL_ROLE, LEGACY_ROLE) if p.search(legacy)), None)
+    msgs = messages(legacy, pattern) if pattern else [(0, True)]  # unstructured: one unit
     shards = plan_shards(legacy, msgs)
     tid = next_id(canon, canon_root, date)
     package_dir = canon_root / 'transcripts/sessions' / date / tid
@@ -268,12 +273,12 @@ def seal_spools(root: Path, canon: str, info: dict, today: str, apply: bool) -> 
     referenced = '\n'.join(existing_manifests(canon_root))
     report = []
     for rel in info['archive']:
-        if rel == info['active'] or f'legacy_path: {rel}\n' in referenced or not (root / rel).is_file():
+        frozen = info['active_status'] == 'legacy_frozen'
+        if (rel == info['active'] and not frozen) or f'legacy_path: {rel}\n' in referenced or not (root / rel).is_file():
             continue
         data = (root / rel).read_bytes()
-        count = len(messages(data, SPOOL_ROLE))
-        if count == 0:
-            continue  # receipt-only historical spool; nothing message-structured to package
+        pattern = SPOOL_ROLE if SPOOL_ROLE.search(data) else LEGACY_ROLE
+        count = len(messages(data, pattern))
         if not apply:
             report.append(f'{rel}: would seal ({count} messages)')
             continue
@@ -281,7 +286,8 @@ def seal_spools(root: Path, canon: str, info: dict, today: str, apply: bool) -> 
             root, canon, info['path'], rel, date=last_commit_date(root, rel, today), title=f'Sealed live spool {Path(rel).name}',
             classification='live_spool_capture', source_name=Path(rel).name, source_sha256=hashlib.sha256(data).hexdigest(),
             notes='Sealed rotated live spool; exact bytes of the spool file, which is now immutable.\n'
-                  'GAP / receipt sections inside it are provenance only, never transcript text.',
+                  'GAP / receipt sections inside it are provenance only, never transcript text.'
+                  + ('' if count else '\nNo role headings found; packaged as one unstructured unit (message_count 1).'),
             summary='sealed rotated live spool; GAP receipts inside are provenance only'))
     return report
 
