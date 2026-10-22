@@ -6,6 +6,7 @@
 
 ## How to search
 
+- To browse: [`FIGHT_LIST.md`](FIGHT_LIST.md) has one line per fight (ID, name, kind, who, where). CI rebuilds it from this file; never edit it by hand.
 - By ID: search for `FIGHT-ASC-0012`; `/replay FIGHT-ASC-0012` replays it (`control/00c`).
 - By name, opponent, place or tag: search the headings, `Who:` lines or `Tags:` (e.g. `#jake`, `#arena-7-c`).
 - `Start:` and `End:` give the file, the `##` heading (chapters) or the `TX-*` package, shard and message number (transcripts), and the exact opening words of the first and last line. Open only that span.

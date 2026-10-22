@@ -1,0 +1,196 @@
+# Pathweave Fight List
+
+**For browsing.** One line per fight, in index order, generated from [`FIGHT_INDEX.md`](FIGHT_INDEX.md) by `control/tools/build_fight_list.py`; do not edit by hand. Use the ID with `/replay`, e.g. `/replay FIGHT-ASC-0012`. Exact start/end lines, outcome and tags are in the index under the same ID.
+
+**Where:** the chapter (`Ch 08`) and/or transcript package and message (`TX-ASC-20261019-003 #0030`) where the fight starts.
+
+| ID | Fight | Kind | Who | Where |
+|---|---|---|---|---|
+| FIGHT-ASC-0001 | Phill & Mira vs. the Blightroot Devourer | monster | Phill, Mira | Ch 01 · TX-ROOT-20261010-001 #0155 |
+| FIGHT-ASC-0002 | Phill vs. Mira, sparring round one | spar | Phill, Mira | Ch 03 · TX-ROOT-20261010-001 #0431 |
+| FIGHT-ASC-0003 | Phill vs. Mira, sparring round two | spar | Phill, Mira | Ch 03 · TX-ROOT-20261010-001 #0443 |
+| FIGHT-ASC-0004 | Phill vs. Mira, sparring round three | spar | Phill, Mira | Ch 03 · TX-ROOT-20261010-001 #0474 |
+| FIGHT-ASC-0005 | Mira vs. Blue Mira, soul-space hunt | duel | Mira, Blue Mira | Ch 04 · TX-ROOT-20261010-001 #0514 |
+| FIGHT-ASC-0006 | Phill vs. Mira & Blue Mira, 2v1 hunt | spar | Phill, Mira, Blue Mira | Ch 04 · TX-ROOT-20261010-001 #0541 |
+| FIGHT-ASC-0007 | Mira vs. Phill combat clone, inverted cube | spar | Mira, Phill's combat clone | Ch 05 · TX-ROOT-20261010-001 #0703 |
+| FIGHT-ASC-0008 | Mira vs. training construct, causality/probability cube | trial | Mira, training construct | Ch 06 · TX-ROOT-20261010-001 #0734 |
+| FIGHT-ASC-0009 | Blue Mira vs. padded construct, spatial-relationship setting | trial | Blue Mira, padded training construct | TX-ROOT-20261010-001 #0740 |
+| FIGHT-ASC-0010 | Mira's new armour, live-fire test | test | Phill, Mira | Ch 07 · TX-ROOT-20261010-001 #0787 |
+| FIGHT-ASC-0011 | Phill vs. Artemis (C-grade incarnation), forest spar | spar | Phill, Artemis (C-grade incarnation) | Ch 07 · TX-ROOT-20261010-001 #0854 |
+| FIGHT-ASC-0012 | Phill vs. Jake, C-grade duel | duel | Phill, Jake | Ch 07 · TX-ROOT-20261010-001 #0880 |
+| FIGHT-ASC-0013 | Phill vs. Villy, the punch-up fight | duel | Phill, Villy (C-grade incarnation) | Ch 10a · TX-ROOT-20261010-001 #1016 |
+| FIGHT-ASC-0014 | Party vs. demonic cultists, Floor 32 | battle | Phill, Mira, Jake, Billy | Ch 12 · TX-ROOT-20261010-001 #1157 |
+| FIGHT-ASC-0015 | Party vs. Demon Lord Gubrothas, Floor 35 | monster | Phill, Mira, Jake, Billy, Demon Lord Gubrothas | Ch 12 · TX-ROOT-20261010-001 #1157 |
+| FIGHT-ASC-0016 | Party vs. Minaga, Floor 40 split arena | monster | Phill, Mira, Jake, Billy, Minaga (Level 275 boss and his split clones) | Ch 12 · TX-ROOT-20261010-001 #1159 |
+| FIGHT-ASC-0017 | Morenaga vs. Section 20 combat room | trial | Morenaga | TX-ROOT-20261010-001 #1221 |
+| FIGHT-ASC-0018 | Morenaga vs. Section 203 gatekeeper | trial | Morenaga, Section 203 gatekeeper | Ch 13 · TX-ROOT-20261010-001 #1223 |
+| FIGHT-ASC-0019 | Morenaga vs. Section 214 second gatekeeper | trial | Morenaga, Section 214 second gatekeeper | Ch 13 · TX-ROOT-20261010-001 #1223 |
+| FIGHT-ASC-0020 | Morenaga vs. the Silver Knight, Section 215 | trial | Morenaga, the Silver Knight | Ch 13 · TX-ROOT-20261010-001 #1225 |
+| FIGHT-ASC-0021 | Morenaga vs. Section 215 mandatory combat room | trial | Morenaga | TX-ROOT-20261010-001 #1233 |
+| FIGHT-ASC-0022 | Morenaga vs. Section 215 final guardian | trial | Morenaga, Section 215 final guardian | Ch 13 · TX-ROOT-20261010-001 #1233 |
+| FIGHT-ASC-0023 | Phill vs. Section 202 blocking enemy | trial | Phill | TX-ROOT-20261010-001 #1253 |
+| FIGHT-ASC-0024 | Phill vs. aquatic predator, Section 220 | monster | Phill, aquatic predator | Ch 14 · TX-ROOT-20261010-001 #1263 |
+| FIGHT-ASC-0025 | Phill vs. two-enemy room | trial | Phill, two enemies | Ch 14 · TX-ROOT-20261010-001 #1275 |
+| FIGHT-ASC-0026 | Phill vs. three switch-enemies, Section 250 | trial | Phill, three switch-enemies | Ch 14 · TX-ROOT-20261010-001 #1277 |
+| FIGHT-ASC-0027 | Phill vs. armored exit-locker, Section 251 | trial | Phill, heavily armored exit-locker | Ch 14 · TX-ROOT-20261010-001 #1277 |
+| FIGHT-ASC-0028 | Phill vs. bridge duelist, Section 253 | duel | Phill, bridge duelist | Ch 14 · TX-ROOT-20261010-001 #1277 |
+| FIGHT-ASC-0029 | Phill vs. the peak B-grade, Section 275 | trial | Phill, the unidentified peak B-grade | Ch 14 · TX-ROOT-20261010-001 #1287 |
+| FIGHT-ASC-0030 | Phill vs. D-grade hunter, Sections 284–289 | trial | Phill, D-grade hunter | Ch 17 · TX-ROOT-20261010-001 #1351 |
+| FIGHT-ASC-0031 | Phill vs. coordinated monster pack, Section 290 | monster | Phill, coordinated monster pack | Ch 17 · TX-ROOT-20261010-001 #1351 |
+| FIGHT-ASC-0032 | Phill vs. C-grade opponent, Section 295 | trial | Phill, C-grade opponent | Ch 17 · TX-ROOT-20261010-001 #1351 |
+| FIGHT-ASC-0033 | Phill vs. door-guarding beast, Section 300 | monster | Phill, beast | TX-ROOT-20261010-001 #1367 |
+| FIGHT-ASC-0034 | Phill vs. C-grade guardian, Section 304 | trial | Phill, C-grade guardian | Ch 18b · TX-ROOT-20261010-001 #1369 |
+| FIGHT-ASC-0035 | Phill vs. replayed combat echoes, Section 310 | other | Phill, replayed combat echoes | Ch 18b · TX-ROOT-20261010-001 #1371 |
+| FIGHT-ASC-0036 | Phill vs. three coordinated C-grades, Section 315 | battle | Phill, three coordinated C-grades (shield, caster, striker) | Ch 18b · TX-ROOT-20261010-001 #1373 |
+| FIGHT-ASC-0037 | Phill vs. behavioral-model construct, Section 321 | trial | Phill, behavioral-model construct | Ch 19a · TX-ROOT-20261010-001 #1375 |
+| FIGHT-ASC-0038 | Phill vs. the kidnapper, Test of Character | other | Phill, D-grade kidnapper | Ch 19b · TX-ROOT-20261010-001 #1393 |
+| FIGHT-ASC-0039 | Phill vs. spear-and-shield New Blood — first Colosseum match | duel | Phill, unnamed spear-and-shield New Blood | Ch 21 · TX-ROOT-20261010-001 #1445 |
+| FIGHT-ASC-0040 | Jake vs. a spearman — first match as "Doomshot" | duel | Jake Thayne, unnamed spearman | Ch 21 · TX-ROOT-20261010-001 #1447 |
+| FIGHT-ASC-0041 | Jake vs. a swordswoman — no-kick match | duel | Jake Thayne, unnamed swordswoman | Ch 21 · TX-ROOT-20261010-001 #1447 |
+| FIGHT-ASC-0042 | Jake vs. a mage — interruption without a hit | duel | Jake Thayne, unnamed mage | Ch 21 · TX-ROOT-20261010-001 #1447 |
+| FIGHT-ASC-0043 | Jake vs. armored shield-fighter — New Blood Promotion Match | duel | Jake Thayne, unnamed heavily armored shield-fighter | Ch 21 · TX-ROOT-20261010-001 #1447 |
+| FIGHT-ASC-0044 | Phill vs. orc shield-bearer, third New Blood match | trial | Phill, orc | TX-ROOT-20261010-001 #1449 |
+| FIGHT-ASC-0045 | Phill vs. beastkin swordsman — broken transition | duel | Phill, unnamed beastkin swordsman | Ch 22a · TX-ROOT-20261010-001 #1449 |
+| FIGHT-ASC-0046 | Phill vs. spearwoman, Journeyman-Veteran bout | trial | Phill, spearwoman | TX-ROOT-20261010-001 #1449 |
+| FIGHT-ASC-0047 | Phill vs. Expert-tier axe fighter — broken forearm | duel | Phill, unnamed Expert-tier axe fighter | Ch 22a |
+| FIGHT-ASC-0048 | Phill vs. longsword duelist — Expert Fighter Promotion Match | duel | Phill, unnamed longsword duelist | Ch 22a · TX-ROOT-20261010-001 #1449 |
+| FIGHT-ASC-0049 | Phill vs. projectile-deflecting duelist — Show Match | duel | Phill, unnamed projectile-deflection specialist | Ch 22a · TX-ROOT-20261010-001 #1465 |
+| FIGHT-ASC-0050 | Jake vs. the Iron Vine | trial | Jake, Iron Vine | TX-ROOT-20261010-001 #1469 |
+| FIGHT-ASC-0051 | Jake vs. dark elf, Gladiator Promotion Match | trial | Jake, dark elf knife fighter | TX-ROOT-20261010-001 #1469 |
+| FIGHT-ASC-0052 | Phill vs. redundancy fighter, official Gladiator match | trial | Phill, spear-and-sword Gladiator | TX-ROOT-20261010-001 #1481 |
+| FIGHT-ASC-0053 | Phill's half-second phantom — Champion-tier promotion push | trial | Phill, three unnamed opponents | Ch 22a |
+| FIGHT-ASC-0054 | Phill vs. the Examiner — Champion Promotion Match | duel | Phill, the Examiner | Ch 22b · TX-ROOT-20261010-001 #1493 |
+| FIGHT-ASC-0055 | Phill vs. spear-and-grapple Champion — the laughing fit | duel | Phill, unnamed Champion-tier spear-and-grapple specialist | Ch 22b · TX-ROOT-20261010-001 #1497 |
+| FIGHT-ASC-0056 | Phill vs. momentum-based armored fighter | duel | Phill, unnamed momentum-based armored fighter | Ch 22b · TX-ROOT-20261010-001 #1503 |
+| FIGHT-ASC-0057 | Phill vs. precision spear fighter | duel | Phill, unnamed precision spear fighter | Ch 22b · TX-ROOT-20261010-001 #1503 |
+| FIGHT-ASC-0058 | Phill vs. sound-manipulating Champion | duel | Phill, unnamed sound-manipulating Champion | Ch 22b · TX-ROOT-20261010-001 #1503 |
+| FIGHT-ASC-0059 | Phill vs. Champion who changed her defensive reliance | duel | Phill, unnamed Champion | Ch 22b |
+| FIGHT-ASC-0060 | Phill vs. large-shield user | duel | Phill, unnamed shield-user | Ch 22b · TX-ROOT-20261010-001 #1503 |
+| FIGHT-ASC-0061 | Phill vs. paired-blade Champion — first clean loss | duel | Phill, unnamed paired-blade Champion | Ch 22b · TX-ROOT-20261010-001 #1503 |
+| FIGHT-ASC-0062 | Phill vs. Record Echo of his pre-Colosseum self — Promotion Match | duel | Phill, Record Echo of Phill (System-packaged, no Bloodline/Truesoul/Transcendence) | Ch 22b · TX-ROOT-20261010-001 #1505 |
+| FIGHT-ASC-0063 | Phill vs. Colosseum Artemis-image — Gauntlet challenge 1/7 | duel | Phill, Artemis-image (Colosseum Champion) | Ch 23 · TX-ROOT-20261010-001 #1523 |
+| FIGHT-ASC-0064 | Artemis-image vs. Phill — "Hit me" woods hunt | spar | Phill, Artemis-image | Ch 23 |
+| FIGHT-ASC-0065 | Artemis-image vs. Phill — melee transition spar | spar | Phill, Artemis-image | Ch 24a |
+| FIGHT-ASC-0066 | Phill vs. Artemis-image — no-rules forest hunt rematch | duel | Phill, Artemis-image | Ch 24a |
+| FIGHT-ASC-0067 | Phill vs. the Lightning Monarch — Gauntlet challenge 2/7 | duel | Phill, the Lightning Monarch | Ch 24a · TX-ROOT-20261010-001 #1569 |
+| FIGHT-ASC-0068 | Phill vs. Artemis-image — four-hour night hunt (draw) | duel | Phill, Artemis-image | Ch 24a |
+| FIGHT-ASC-0069 | Phill vs. the Archmage — Gauntlet challenge 3/7 | duel | Phill, the Archmage | Ch 24b · TX-ROOT-20261010-001 #1609 |
+| FIGHT-ASC-0070 | Phill vs. the Phoenix Queen — Gauntlet challenge 4/7 | duel | Phill, the Phoenix Queen | Ch 24b · TX-ROOT-20261010-001 #1613 |
+| FIGHT-ASC-0071 | Phill vs. the Warmaster — Gauntlet challenge 5/7 | duel | Phill, the Warmaster | Ch 24b · TX-ROOT-20261010-001 #1613 |
+| FIGHT-ASC-0072 | Phill vs. Umbra, Mistress of Shadows — final Gauntlet challenge | duel | Phill, Umbra (Mistress of Shadows) | Ch 24b · TX-ROOT-20261010-001 #1615 |
+| FIGHT-ASC-0073 | Phill vs. Valdemar — Grand Champion match | duel | Phill, Valdemar (Colosseum Grand Champion image, 'The Warrior') | Ch 25 · TX-ROOT-20261010-001 #1631 |
+| FIGHT-ASC-0074 | Goddess Artemis vs. Jake — iERO ground-fighting spar (three rounds) | spar | Goddess Artemis (real), Jake Thayne | Ch 27 · TX-ROOT-20261010-001 #1751 |
+| FIGHT-ASC-0075 | Phill vs. Mira, iERO grappling (three rounds) | spar | Phill, Mira | TX-ROOT-20261010-001 #1753 |
+| FIGHT-ASC-0076 | Phill vs. Artemis (independent), iERO grappling round | spar | Phill, Artemis (independent, formerly Colosseum image) | TX-ROOT-20261010-001 #1755 |
+| FIGHT-ASC-0077 | Story-Phill, story-Mira and Artemis vs. a B-grade predator (Test of Character) | monster | Artemis (independent, inhabiting her story), story-Phill, story-Mira, unnamed B-grade predator | Ch 28a · TX-ROOT-20261010-001 #1761 |
+| FIGHT-ASC-0078 | Party vs. twilight-forest predators | monster | Phill, Mira, Jake Thayne, Artemis (independent), Blue, Billy, Morenaga, camouflaged predators | Ch 28b · TX-ROOT-20261010-001 #1777 |
+| FIGHT-ASC-0079 | Party vs. siege — holding the eastern gate | battle | Phill, Mira, Jake Thayne, Artemis (independent), Blue, Billy, Morenaga, besieging forces | Ch 28b · TX-ROOT-20261010-001 #1777 |
+| FIGHT-ASC-0080 | Vex vs. Jake — workshop stealth hunt | spar | Phill (as Vex, fox form), Jake Thayne | Ch 29a |
+| FIGHT-ASC-0081 | Vex vs. Artemis — stealth war (head-step, afterimage, lasso, brush) | spar | Phill (as Vex, fox form), Artemis (independent), Mira (shielding Vex in the two-on-one stretch) | Ch 29a |
+| FIGHT-ASC-0082 | Fox Artemis vs. Vex — wrestling match | spar | Artemis (independent, fox form), Phill (as Vex) | Ch 29a |
+| FIGHT-ASC-0083 | Vex vs. fox Artemis — training bout broken off (instinct cascade) | spar | Phill (as Vex), Artemis (independent, fox form) | Ch 29a |
+| FIGHT-ASC-0084 | Coalition foxes vs. Jake — Fox War | spar | Phill (as Vex), Artemis (fox), Mira (fox), Blue (fox), Jake Thayne, Morenaga (joins mid-skirmish) | Ch 29b |
+| FIGHT-ASC-0085 | Coalition snack-theft brawl | other | Phill (as Vex), Artemis, Mira, Blue, Morenaga, Billy (snake), Jake (butterfly), Valdemar (fox), Villy (fox), the Wyrmgod (fox) | Ch 30b |
+| FIGHT-ASC-0086 | Party vs. the March of Stone — Kharast statues and the First Memorial | battle | Phill, Mira, Young Artemis, Jake ('Flutter', butterfly), Billy, Morenaga, the marching statues, the First Memorial | Ch 31 |
+| FIGHT-ASC-0087 | Party vs. hostile butterfly wave — wetland floor | monster | Phill, Mira, Young Artemis, Jake ('Flutter'), Billy, Morenaga, hostile butterfly combatants | Ch 32 |
+| FIGHT-ASC-0088 | Jake (Flutter) vs. the Sovereign of a Thousand Flights | monster | Jake Thayne ('Flutter', butterfly), the Sovereign of a Thousand Flights | Ch 33 |
+| FIGHT-ASC-0089 | Mira vs. the Veiled Monarch | monster | Mira, the Veiled Monarch | Ch 33 |
+| FIGHT-ASC-0090 | Phill vs. the Bastion Skipper | monster | Phill, the Bastion Skipper | Ch 33 |
+| FIGHT-ASC-0091 | Party vs. the Final Imago — wetland floor boss | monster | Phill, Mira, Young Artemis, Jake ('Flutter'), Billy, Morenaga, Blue, the Final Imago | Ch 34a |
+| FIGHT-ASC-0092 | Young Artemis vs. the Mirror Without Reflection | trial | Young Artemis, the Mirror Without Reflection | Ch 34a |
+| FIGHT-ASC-0093 | Jake (Flutter) vs. the Mirror Without Reflection | trial | Jake Thayne ('Flutter', butterfly), the Mirror Without Reflection | Ch 34a |
+| FIGHT-ASC-0094 | Phill vs. the Mirror Without Reflection | trial | Phill, the Mirror Without Reflection | Ch 34a |
+| FIGHT-ASC-0095 | Young Artemis vs. the False Hydra — first sighting | monster | Young Artemis, the False Hydra (one head) | Ch 35b |
+| FIGHT-ASC-0096 | Phill (deafened) vs. the False Hydra — isolation test | monster | Phill, the False Hydra | Ch 35b |
+| FIGHT-ASC-0097 | Party vs. the Nevermore-enhanced False Hydra of North Watch | monster | Phill, Mira, Young Artemis, Billy, Morenaga, Jake ('Flutter'), Blue (soul-space), Eve (soul-space), Vex (Phill's soul-space fox), the Archive Rabbit, the False Hydra | Ch 35b |
+| FIGHT-ASC-0098 | Jake vs. Phill, "Flappy" flight-training chase | other | Phill, Jake (winged) | Ch 37 |
+| FIGHT-ASC-0099 | Phill vs. Jake, tattoo wager finale | other | Phill, Jake | Ch 42a |
+| FIGHT-ASC-0100 | Vex vs. wolf-Artemis, restaurant chase-and-tackle | spar | Vex (Phill in fox form), Goddess Artemis (wolf form) | Ch 47 · TX-ROOT-20260927-001 #0119 |
+| FIGHT-ASC-0101 | Vex vs. fox-Mira & wolf-Artemis | spar | Vex (Phill in fox form), Mira (fox form), Goddess Artemis (wolf form) | Ch 47 · TX-ROOT-20260927-001 #0136 |
+| FIGHT-ASC-0102 | Vex vs. Jake, fox-archery forehead toks | spar | Vex (Phill in fox form), Jake, Mira (fox form), Goddess Artemis (wolf form) | Ch 47 · TX-ROOT-20260927-001 #0142 |
+| FIGHT-ASC-0103 | Mira, Artemis & Vex vs. Jake, three-on-one hunt | spar | Jake, Mira (fox form), Goddess Artemis (wolf form), Vex (Phill in fox form) | Ch 47 · TX-ROOT-20260927-001 #0157 |
+| FIGHT-ASC-0104 | The Tic-Tok Incident, Vex & co. vs. Aeon | other | Vex (Phill in fox form), Mira (fox form), Goddess Artemis (wolf form), Aeon Clok | Ch 48 · TX-ROOT-20260927-001 #0159 |
+| FIGHT-ASC-0105 | Vex vs. Jake, retaken shot & catch severance | test | Vex (Phill in fox form), Jake | Ch 48 · TX-ROOT-20260927-001 #0163 |
+| FIGHT-ASC-0106 | Aeon vs. Jake, Phill shielding | other | Aeon Clok, Jake, Vex (Phill in fox form, shielding) | Ch 48 · TX-ROOT-20260927-001 #0178 |
+| FIGHT-ASC-0107 | Jake vs. Vex, punch-inversion test | test | Jake, Vex (Phill in fox form) | Ch 49a · TX-ROOT-20260927-001 #0192 |
+| FIGHT-ASC-0108 | Wolf-Artemis vs. Vex, swipe-inversion test | test | Goddess Artemis (wolf form), Vex (Phill in fox form) | Ch 49a · TX-ROOT-20260927-001 #0192 |
+| FIGHT-ASC-0109 | Jake vs. Vex, bank-shot kick routed to Villy | test | Jake, Vex (Phill in fox form), Villy (unwitting recipient) | Ch 49a · TX-ROOT-20260927-001 #0194 |
+| FIGHT-ASC-0110 | Jake shoots Phill, arrow-inversion series | test | Jake, Phill | Ch 49b · TX-ROOT-20260927-001 #0219 |
+| FIGHT-ASC-0111 | Jake vs. Phill, target-redirect tug-of-war | test | Jake, Phill | Ch 49b · TX-ROOT-20260927-001 #0222 |
+| FIGHT-ASC-0112 | Phill vs. Jake's bow, designation severance | test | Phill, Jake | Ch 49b · TX-ROOT-20260927-001 #0222 |
+| FIGHT-ASC-0113 | "DNS-poisoned" archery tests | test | Phill, Jake | Ch 50 · TX-ROOT-20260927-001 #0222 |
+| FIGHT-ASC-0114 | Phill punches Jake, armor misdirection | test | Phill, Jake | Ch 50 · TX-ROOT-20260927-001 #0227 |
+| FIGHT-ASC-0115 | Phill punches Jake, counterforce routing | test | Phill, Jake | Ch 50 · TX-ROOT-20260927-001 #0229 |
+| FIGHT-ASC-0116 | Phill vs. Jake, arena round one ("the Flywheel") | spar | Phill, Jake | Ch 51 · TX-ROOT-20260927-001 #0234 |
+| FIGHT-ASC-0117 | Phill vs. Jake, arena round two ("Textile Casualties") | spar | Phill, Jake | Ch 52a · TX-ROOT-20260927-001 #0237 |
+| FIGHT-ASC-0118 | Phill vs. Young Artemis, first-date archery wager (owner call) | other | Phill, Young Artemis | Ch 56b · TX-ROOT-20260927-001 #0435 |
+| FIGHT-ASC-0119 | Phill vs. Young Artemis, moving-target wager (owner call) | other | Phill, Young Artemis | Ch 57 · TX-ROOT-20260927-001 #0461 |
+| FIGHT-ASC-0120 | Phill vs. Young Artemis, arrow-catch challenge (owner call) | other | Phill, Young Artemis | Ch 57 · TX-ROOT-20260927-001 #0466 |
+| FIGHT-ASC-0121 | Phill vs. Jake, Arena 7-C duel (recorded) | duel | Phill, Jake | Ch 59 · TX-ROOT-20260927-001 #0573 |
+| FIGHT-ASC-0122 | Aeon Clok vs. Mirror Boss, blind prediction test | monster | Aeon Clok, the Mirror Boss | Ch 66a · TX-ROOT-20260927-001 #0741 |
+| FIGHT-ASC-0123 | Phill vs. peak-C Sim-Jake, bespoke Eve encounter | duel | Phill, Sim-Jake (peak-C extrapolation) | TX-ROOT-20261020-001 #0166 |
+| FIGHT-ASC-0124 | Phill vs. Valdemar — 512-thread unarmed training spar (week-long) | spar | Phill, Valdemar | TX-ASC-20261007-001 #0024 |
+| FIGHT-ASC-0125 | Phill vs. Jake — three-objective drill into extended spar (Derek, tarp, mana circle) | spar | Phill, Jake | TX-ASC-20261007-001 #0074 |
+| FIGHT-ASC-0126 | Phill vs. Mira, Art & Artemis — affectionate 3v1 spar (kisses and cuddles only) | spar | Phill, Mira, Art, Artemis | TX-ASC-20261007-002 #0072 |
+| FIGHT-ASC-0127 | Phill vs. Villy's Domain — consented forced-entry breach and persistence test | test | Phill, Villy (his Domain) | TX-ASC-20261010-001 #0252 |
+| FIGHT-ASC-0128 | Phill vs. Artemis's Divine Realm — hostile breach, persistence and 'foundations' | test | Phill, Artemis (her Divine Realm) | TX-ASC-20261010-001 #0396 |
+| FIGHT-ASC-0129 | Phill hunts Artemis inside her own Realm — chase and tackle | spar | Phill, Artemis | TX-ASC-20261010-001 #0432 |
+| FIGHT-ASC-0130 | Artemis evicts Phill from her Realm — resisted eviction test | test | Artemis, Phill | TX-ASC-20261010-001 #0594 |
+| FIGHT-ASC-0131 | Phill vs. Villy's active Domain — stalemate, then the hunt for the Malefic Viper | test | Phill, Villy | TX-ASC-20261010-001 #0628 |
+| FIGHT-ASC-0132 | Phill traps Jake in a covert illusion ("the Aizen shit") | test | Phill, Jake | TX-ASC-20261010-001 #1293 |
+| FIGHT-ASC-0133 | Illusion endurance test on Villy (informed, actively resisting) | test | Phill, Villy | TX-ASC-20261010-001 #1368 |
+| FIGHT-ASC-0134 | Phill vs. Villy's soulshape — router-defense attack test (vipers and drill) | test | Phill, Villy | TX-ASC-20261010-001 #1540 |
+| FIGHT-ASC-0135 | Phill vs. Umbra — bounded Divine-Realm breach test | test | Phill, Umbra | TX-ASC-20261011-001 #0694 |
+| FIGHT-ASC-0136 | Phill vs. Umbra — assassination-hunt spar, round one (knife wager) | spar | Phill, Umbra | TX-ASC-20261011-001 #0784 |
+| FIGHT-ASC-0137 | Phill vs. Umbra — round two, "use everything" (equipment active) | spar | Phill, Umbra | TX-ASC-20261011-001 #0792 |
+| FIGHT-ASC-0138 | Floor 26 ambush — Liora's party vs. three flanking predators | ambush | Liora (the ranger, not yet named), Frontliner, Caster (Tavian, not yet named), Support, Scout (Phill as a mouse; spotting only), three low-bodied predators | TX-ASC-20261012-001 #0982 |
+| FIGHT-ASC-0139 | Liora's party vs. Rootmaw Burrower (Level 234) | monster | Liora (the ranger), Frontliner, Caster (Tavian), Support, Rootmaw Burrower | TX-ASC-20261012-001 #1218 |
+| FIGHT-ASC-0140 | Floor 26 rescue — two parties vs. two burrowers | monster | Liora (the ranger), Frontliner, Caster (Tavian), Support, Human Vanguard (Lv 226), Unknown Fighter and injured companion (rescued party), Scout (Phill as a mouse; warning only), two burrowing predators | TX-ASC-20261012-001 #1248 |
+| FIGHT-ASC-0141 | Scout vs. Tavian — teaching "mage duel" | spar | Scout (Phill as a mouse), Tavian | TX-ASC-20261012-002 #0152 |
+| FIGHT-ASC-0142 | Party vs. three Floodjaw Lurkers — Floor 27 drowned courtyard | ambush | Scout (Phill in mouse form), Liora, Tavian, Frontliner, Support | TX-ASC-20261015-001 #0056 |
+| FIGHT-ASC-0143 | Party vs. the Siegeborn Colossus — Floor 30 boss (squeak resolution) | monster | Scout (Phill in mouse form), Liora, Tavian, Frontliner, Support | TX-ASC-20261015-001 #0146 |
+| FIGHT-ASC-0144 | Party vs. the Observed Echoes — Minaga labyrinth mirror room | trial | Scout (Phill in mouse form), Liora, Tavian, Frontliner, Support | TX-ASC-20261015-001 #0271 |
+| FIGHT-ASC-0145 | Party vs. the Gilded Mawbeast — labyrinth health-bar puzzle | monster | Scout (Phill in mouse form), Liora, Tavian, Frontliner, Support | TX-ASC-20261015-001 #0275 |
+| FIGHT-ASC-0146 | Party vs. three Labyrinth Wardens — Mage subfloor 2 sixth room (montage) | monster | Scout (Phill in mouse form), Liora, Tavian, Frontliner, Support | TX-ASC-20261015-001 #0312 |
+| FIGHT-ASC-0147 | Party vs. the Labyrinth Executioner — Archmage subfloor 3 | monster | Scout (Phill in mouse form), Liora, Tavian, Frontliner, Support | TX-ASC-20261015-001 #0316 |
+| FIGHT-ASC-0148 | Party vs. five Resonant Fanglings — "squeak duel" | monster | Scout (Phill in mouse form), Liora, Tavian, Frontliner, Support | TX-ASC-20261015-001 #0320 |
+| FIGHT-ASC-0149 | Party vs. the Archmage Composite Challenge (Labyrinth Pursuer and constructs) | trial | Scout (Phill in mouse form), Liora, Tavian, Frontliner, Support | TX-ASC-20261015-001 #0340 |
+| FIGHT-ASC-0150 | Party vs. the Labyrinth Arbiter — Archmage subfloor 6 | trial | Scout (Phill in mouse form), Liora, Tavian, Frontliner, Support | TX-ASC-20261015-001 #0422 |
+| FIGHT-ASC-0151 | Party vs. three Labyrinth Hounds — under the POWER suppression | monster | Scout (Phill in mouse form), Liora, Tavian, Frontliner, Support | TX-ASC-20261015-001 #0424 |
+| FIGHT-ASC-0152 | Party vs. the Labyrinth Mimic-Knight — Archmage subfloor 7 | monster | Liora, Tavian, Frontliner, Support, Scout (Phill in mouse form) | TX-ASC-20261015-001 #0450 |
+| FIGHT-ASC-0153 | Scout vs. the Labyrinth Tyrant — morale-bar humiliation | monster | Scout (Phill in mouse form), Labyrinth Tyrant | TX-ASC-20261015-001 #0474 |
+| FIGHT-ASC-0154 | Party vs. three Labyrinth Interdictors (Scout asleep) | monster | Liora, Tavian, Frontliner, Support | TX-ASC-20261015-001 #0502 |
+| FIGHT-ASC-0155 | Party vs. the illusory battlefield — "save all three" banners | battle | Scout (Phill in mouse form), Liora, Tavian, Frontliner, Support | TX-ASC-20261015-001 #0508 |
+| FIGHT-ASC-0156 | Party vs. the Archmage Breaker — Archmage subfloor 9 (summary) | monster | Scout (Phill in mouse form), Liora, Tavian, Frontliner, Support | TX-ASC-20261015-001 #0558 |
+| FIGHT-ASC-0157 | Party vs. the role-constructs — Archmage Capstone | trial | Scout (Phill in mouse form), Liora, Tavian, Frontliner, Support | TX-ASC-20261015-001 #0560 |
+| FIGHT-ASC-0158 | Party vs. Boss Minaga — final encounter won by diplomacy | monster | Scout (Phill in mouse form), Liora, Tavian, Frontliner, Support, Boss Minaga | TX-ASC-20261015-001 #0562 |
+| FIGHT-ASC-0159 | Liora vs. Mira — blunt-arrow ranger spar | spar | Liora, Mira | TX-ASC-20261015-001 #0863 |
+| FIGHT-ASC-0160 | Scout vs. Mira — moving-target shooting rounds | spar | Scout (Phill in mouse form), Mira | TX-ASC-20261015-001 #0873 |
+| FIGHT-ASC-0161 | Mira vs. Scout — dodging rounds ("SWAP!") | spar | Mira, Scout (Phill in mouse form) | TX-ASC-20261015-001 #0918 |
+| FIGHT-ASC-0162 | Phill vs. Scout — scaled ranger-course archery competition | other | Phill, Scout (Phill's independently persisting thread) | TX-ASC-20261015-001 #1213 |
+| FIGHT-ASC-0163 | Phill vs. Mira & Art — interference race | other | Phill, Mira, Art | TX-ASC-20261015-001 #1693 |
+| FIGHT-ASC-0164 | Phill & Jake vs. Mira, Art & Artemis — team pursuit | other | Phill, Jake, Mira, Art, Artemis | TX-ASC-20261015-001 #1711 |
+| FIGHT-ASC-0165 | Phill vs. Art — frictionless unarmed spar | spar | Phill, Art | TX-ASC-20261015-001 #1759 |
+| FIGHT-ASC-0166 | Phill (remote moving bow) vs. Jake — archery comparison | other | Phill, Jake | TX-ASC-20261016-001 #0021 |
+| FIGHT-ASC-0167 | Phill vs. Artemis — first Authority contest (Eggbert orbit) | test | Phill, Artemis (C-grade-restricted) | TX-ASC-20261016-001 #0378 |
+| FIGHT-ASC-0168 | Phill vs. Artemis — second Authority contest ("A path is not permission") | test | Phill, Artemis (C-grade-restricted) | TX-ASC-20261016-001 #0390 |
+| FIGHT-ASC-0169 | Umbra vs. Phill's containment rods — "Umbra in a box" | test | Umbra, Phill | TX-ASC-20261016-001 #0712 |
+| FIGHT-ASC-0170 | Umbra vs. five bladed shadow hunters — facility exercise | battle | Umbra, five shadow hunters (Phill constructs) | TX-ASC-20261018-002 #0475 |
+| FIGHT-ASC-0171 | Shadow-spike ambush on Umbra — pouch-shadow tracker | ambush | Phill (hidden shadow construct), Umbra, Novi | TX-ASC-20261018-002 #0537 |
+| FIGHT-ASC-0172 | Phill (fox, then human) vs. Umbra & Novi — corridor fight | duel | Phill, Umbra, Novi | TX-ASC-20261018-001 #0060 |
+| FIGHT-ASC-0173 | Phill (shadow armour) vs. Umbra & Novi — escape to the treeline | duel | Phill, Umbra, Novi | TX-ASC-20261018-001 #0110 |
+| FIGHT-ASC-0174 | Phill vs. Jake — shadow-armour spar | spar | Phill, Jake | TX-ASC-20261019-026 #0030 |
+| FIGHT-ASC-0175 | Shadow-armour durability and phasing test | test | Jake (shooting), Phill | TX-ASC-20261019-026 #0063 |
+| FIGHT-ASC-0176 | Phill vs. Goddess Artemis — shadow-armour spar, three phases | spar | Phill, Goddess Artemis | TX-ASC-20261019-026 #0084 |
+| FIGHT-ASC-0177 | Causal-sight attack demonstration on Umbra | test | Phill, Umbra | TX-ASC-20261019-003 #0030 |
+| FIGHT-ASC-0178 | Attack-relationship suppression on Jake and Umbra | test | Phill, Jake, Umbra | TX-ASC-20261019-003 #0038 |
+| FIGHT-ASC-0179 | Pretend-assassin capture of Art | test | Phill, Art (pretend assassin) | TX-ASC-20261019-004 #0007 |
+| FIGHT-ASC-0183 | Umbra's solo Nightmare Domain test | test | Phill (domain caster), Umbra | TX-ASC-20261019-027 #0014 |
+| FIGHT-ASC-0180 | Group Nightmare Domain test (start is in Part 17) | test | Phill (domain caster), Jake, Mira, Art, Goddess Artemis, Novi (separate inner dome, gentler curve) | TX-ASC-20261020-015 #0017 |
+| FIGHT-ASC-0181 | Artemis's solo Nightmare Domain test to 85% | test | Phill (domain caster), Goddess Artemis | TX-ASC-20261019-008 #0010 |
+| FIGHT-ASC-0182 | Villy's Nightmare Domain test (retained to 90%) | test | Phill (domain caster), Villy | TX-ASC-20261019-022 #0024 |
+| FIGHT-ASC-0185 | Phill (shadow armour) vs. Mira — circle-boundary boss fight | test | Phill (shadow armour, shadow foxes), Mira | TX-ASC-20261020-005 #0030 |
+| FIGHT-ASC-0186 | Umbra's pre-restriction baseline assessment of Phill | test | Umbra, Phill | TX-ASC-20261020-007 #0016 |
+| FIGHT-ASC-0184 | Academy padded-knife close-range baseline | test | Academy instructor vs Phill as "Jake" (his undercover-exercise cover name) | TX-ASC-20261020-010 #0068 |
+
+186 fights.
