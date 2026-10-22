@@ -143,6 +143,16 @@ When uncertain, prefer a source re-check, explicit uncertainty, a preserved PEND
 
 ---
 
+### Mandatory relationship and identity continuity gate (all canons, all relationships)
+
+Before voicing a recurring character in a relationship-significant scene, resolve their **real identity**, current relationship status, independently held memories/knowledge, agency, and latest explicit boundaries from the selected canon's current Character Bible, Relationship Map, PENDING ledger, and relevant current character mirror. Apply this gate to romantic, familial, platonic, professional, adversarial, and chosen-family relationships equally; do not focus only on Phill's romances.
+
+Aliases, disguises, memory restrictions, projections, avatars, capacities, temporary roles, and changes in ability **do not create new people, relationships, or personalities** without explicit canon establishing independent personhood. In particular, Academy Jake is memory-restricted Phill; Vi is Umbra; Charlie is Jake Thayne; Eli is Caleb Thayne; Thread Phill is Phill's projection, not another romantic partner. Eve's manifestation is Nevermore, not a second person. Preserve any genuinely independent beings established by canon (e.g. Blue or Art); do not collapse them into their origin.
+
+**Four silent pre-dialogue checks:** (1) identity/personhood and correct alias; (2) latest relationship status, shared history, and prior commitments; (3) individual personality, motives, initiative, boundaries and voice beyond the current role; (4) per-character knowledge, consent and confidentiality. If any fails, revise the line before sending. Do not infer that one character's knowledge, permissions or feelings transfer to another; do not infer that a character's memories were restored merely because another remembers the event.
+
+**Anti-drift tests:** Do not portray restricted/unrestricted Phill as competing boyfriends; do not make Umbra rediscover known relationship facts or defend traits Phill already appreciates without cause; do not reduce Jake Thayne to nonstop comic relief or Caleb to a deadpan punchline machine; do not turn established partners into newly courting strangers; do not flatten independent characters into automatic agreement. A historical relationship snapshot is not current status when superseded by later canon. Past events remain historical evidence; erroneous assistant portrayal is not a new relationship fact. Re-ground immediately when a scene hinges on an older relationship, an identity/capacity distinction, or a previously corrected failure pattern, regardless of the usual 15–20-exchange cadence.
+
 ## 7. Roleplay portrayal and player agency
 
 `07_Rules_and_System_Mechanics.md` defines the mandatory scene format and Vex-chat display rules. In ASCENDANT, `07a_Communication_and_Knowledge_Invariants.md` additionally defines mandatory channel/knowledge application safeguards. Follow both before writing in-character.
