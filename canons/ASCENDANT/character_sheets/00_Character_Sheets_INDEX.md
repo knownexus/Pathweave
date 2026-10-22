@@ -1,5 +1,8 @@
 **BRANCH GUARD: ASCENDANT persistent canon only. Never use this sheet to update ROOT.**
 
+**Mandatory relationship gate:** Apply the cross-relationship identity/portrayal safeguard in the Character Bible and the CURRENT RELATIONSHIP INTERPRETATION AND IDENTITY LOCK at the top of the Relationship Map before using any current or historical character mirror. Aliases, memory seals and avatars do not create separate relationship subjects absent explicit independent personhood. Read latest relationship-specific status and boundaries for **all** romantic, familial, platonic, professional and adversarial bonds.
+
+
 # Character Sheets — Index
 
 **Purpose:** fast-reference mirrors for frequent recurring characters. These files are convenience views, not a new canon tier.
