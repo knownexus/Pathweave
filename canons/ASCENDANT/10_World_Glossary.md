@@ -484,3 +484,16 @@
 **Trailmouse Mantle — Rare** — Tiny self-sizing weather-resistant cloak with hood, mild environmental protection, subtle anti-fall anchoring/grip, a tiny inner pocket and an owner-chosen emblem. Scout chose Liora's ranger insignia. No meaningful C-grade combat amplification established.
 
 **Trailmouse Provision Pouch — Uncommon** — Mouse-sized self-sizing travel pouch worn beneath Scout's mantle. Keeps a small quantity of ordinary food/gathered material dry/fresh and provides mild anchoring against accidental loss. No meaningful combat amplification established.
+
+## ASCENDANT Academy first instruction day — ALT-SYNC-20261022-033
+
+From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback chunks 057–061). Names: "Jake (Phill)" is Phill under his cover, never Jake Thayne; cover-only Academy detail is in `character_sheets/covers/`.
+
+- Jake (Phill) bowed and called Vi (Umbra) 'My confectionery queen', presenting a chocolate cupcake; Vi named him Royal Confectioner and decreed one kiss per cupcake, retroactively. (`TX-ASC-20261022-001` msgs 0024–0025)
+- Vi (Umbra) presented her shadow-fox plush as her 'security detail' specialising in detecting cookie theft, and called it their first official Academy sleepover. (`TX-ASC-20261022-001` msgs 0051–0053)
+- Both shadow-fox plushes were tucked into bed; Vi (Umbra) used Jake (Phill) as her pillow and adopted joke titles such as Queen of Comfort and Supreme Commander of Cuddles. (`TX-ASC-20261022-001` msgs 0066–0069)
+- In the forest Phill found a stream and a carved signpost pointing downstream to Millford, 6 km, and heard wooden wheels on a possible road. (`TX-ASC-20261022-001` msgs 0423–0424)
+- Phill's real workshop at Mira's home holds many weapons, made for himself and people he cares about; Mira states he was always a crafter but never only a crafter. (`TX-ASC-20261022-001` msgs 0467–0468)
+- New nickname: Phill calls Umbra "my mistress of cuddles". Umbra says the title is Phill's alone to use; Jake Thayne answers with "Your Snuggliness", and Umbra steals the top slice of his sandwich with a shadow tendril. (`TX-ASC-20261022-001` msgs 0645–0646)
+- Umbra's private nickname from Phill is "Umby"; she allowed restricted Phill to use it (in private). (`TX-ASC-20261022-001` msgs 0897–0900)
+- Running joke: House Duckington ("Charlie Duckington", "Lord Jake Duckington"; Eli's coat of arms of two ducks and a loaf of bread). Charlie's threatened surname "Quack" backfired, and Vi now calls Jake (Phill) "Jake Quack" / "Lord Quack". (`TX-ASC-20261022-001` msgs 0996–1000)

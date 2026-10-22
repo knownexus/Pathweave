@@ -9,10 +9,10 @@
 ## Ledger Metadata
 - Branch ID: `ASCENDANT` (legacy ID: `ALT`)
 - Parent fork: ROOT (legacy `MAIN`) at `CP-20261002-004 / SYNC-20261002-003`
-- Last checkpoint ID: `ALT-CP-20261021-029`
-- Last successful **complete** safe-canon sync ID: `ALT-SYNC-20261022-032`
-- Latest sync attempt: `ALT-SYNC-20261022-032` (`COMPLETE — no PENDING/PARTIAL story entries; only coverage repairs remain`)
-- Next checkpoint sequence: `030`
+- Last checkpoint ID: `ALT-CP-20261022-030`
+- Last successful **complete** safe-canon sync ID: `ALT-SYNC-20261022-033`
+- Latest sync attempt: `ALT-SYNC-20261022-033` (`COMPLETE — no PENDING/PARTIAL story entries; only coverage repairs remain`)
+- Next checkpoint sequence: `031`
 - Pending/PARTIAL ASCENDANT checkpoints: `0`
 - Pending coverage-repair items tracked by ledger: `10`
 - Pending coverage repairs: `ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVERAGE-REPAIR-20261007-002`, `ALT-COVERAGE-REPAIR-20261011-005`, `ALT-COVERAGE-REPAIR-20261018-010`, `ALT-COVERAGE-REPAIR-20261018-011`, `ALT-COVERAGE-REPAIR-20261018-012`, `ALT-COVERAGE-REPAIR-20261019-013`, `ALT-COVERAGE-REPAIR-20261019-014`, `ALT-COVERAGE-REPAIR-20261021-015`, `ALT-COVERAGE-REPAIR-20261022-016`.
@@ -264,4 +264,11 @@ No Fight Index entry is needed.
 **Targets changed:** `01_Character_Bible.md`, `02_Phill_Stat_Sheet.md`, `02b_Mira_Stat_Sheet.md` (header only), `03_Relationship_Map.md`, `04_Timeline.md`, `05_Open_Threads_and_Unfinished_Business.md`, `07b_Mechanics_Reference.md`, `00_CURRENT_STATE.md`, Caleb/Phill/Mira/Artemis mirrors, `skill_sheets/Phill_Current_Mechanics.md`.
 
 ## ALT-IMPORT-20261022-001 — owner-designated canonical transcript
-**Status:** `PENDING` (semantic indexing and canon promotion). Phill designated his revised "Startup state update" export (2026-10-22, 1004 messages) as the canonical transcript from the `ALT-CP-20261021-029` Room 214 endpoint on; it is package `TX-ASC-20261022-001` and replaces the retired CAP-ASC-20261022-000036 (export messages 843–857). Its header's "not literal transcript evidence or persistent canon" line predates the designation. None of its story is checkpointed yet: the next `[[checkpoint]]`/`[[sync]]` must take facts from this package, not from earlier drafts of the same chat.
+**Status:** `MERGED` via `ALT-SYNC-20261022-033` (indexed as callback chunks 057–061). Phill designated his revised "Startup state update" export (2026-10-22, 1004 messages) as the canonical transcript from the `ALT-CP-20261021-029` Room 214 endpoint on; it is package `TX-ASC-20261022-001` and replaces the retired CAP-ASC-20261022-000036 (export messages 843–857). Its header's "not literal transcript evidence or persistent canon" line predates the designation. None of its story is checkpointed yet: the next `[[checkpoint]]`/`[[sync]]` must take facts from this package, not from earlier drafts of the same chat.
+
+## ALT-CP-20261022-030 — Academy first instruction day (from the canonical transcript)
+**Status:** `MERGED` via `ALT-SYNC-20261022-033`. **Source:** `TX-ASC-20261022-001` msgs 0001–1004 (owner-designated canonical export; some assistant replies absent). **Endpoint:** about 15:40, ground-floor corridor of the residence; Jake (Phill), Vi (Umbra), Charlie (Jake Thayne) and Eli (Caleb) heading to the Academy entrance to meet Tessa; duck silent in Charlie's bag. **Key changes:** restricted Phill learned his identity and the exercise, chose to continue under cover with combat memories sealed, relearned connection-movement, recovered his black storage ring, activated Thread Phill; kitchen access recommended (supervised); two revenge coalitions (Mira + Novi, Art + Artemis). **Targets:** current state, Character Bible, Relationship Map, Timeline, Open Threads, mechanics reference, glossary, exercise reference §14, new cover records.
+
+## ALT-SYNC-20261022-033 — Academy first instruction day and cover records
+**Status:** `COMPLETE FOR KNOWN SAFE CANON`. Indexed `TX-ASC-20261022-001` (chunks 057–061; no on-page fights) and promoted all 271 facts drawn from it, each quote-checked against the source: real-person facts to their canon targets, cover-only facts to the new per-cover records in `character_sheets/covers/` (74 cover-only, 52 on both). Superseded the exercise reference's knowledge guard (§1 note, new §14). Still open, by design: coverage-repair gaps; `TX-ASC-20261022-001`'s absent assistant replies are not reconstructed.
+
