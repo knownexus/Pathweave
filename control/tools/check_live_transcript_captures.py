@@ -53,6 +53,10 @@ def validate(root: Path, strict: bool) -> None:
             continue
         if len(captures) != len(files):
             continue
+        retired_through, retired_ids = live.load_retired(root, info)
+        for cap in captures:
+            if cap['id'] in retired_ids or cap['sequence'] <= retired_through:
+                fail(f"{cap['path']} uses retired capture ID or sequence (retired through {retired_through})")
         if not manifest_path.is_file():
             fail(f"missing live capture manifest: {info['capture_manifest']}")
             continue
@@ -62,7 +66,7 @@ def validate(root: Path, strict: bool) -> None:
             fail(f"{info['capture_manifest']} has no next_sequence")
             continue
         covered = captures if strict else [c for c in captures if c['sequence'] < int(next_seq.group(1))]
-        if text != live.render_manifest(canon, info, covered):
+        if text != live.render_manifest(canon, info, covered, retired_through):
             fail(f"{info['capture_manifest']} does not match the rebuild from "
                  f"{'all' if strict else 'its covered'} captures; run import_live_transcript_captures.py --apply")
 

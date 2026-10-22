@@ -124,6 +124,24 @@ def load_errata(root: Path, info: dict[str, str]) -> dict[str, tuple[str, str]]:
         r'    declared:\s*([0-9a-f]{64})\s*\n    actual:\s*([0-9a-f]{64})\s*$', text, re.M)}
 
 
+def retired_path(info: dict[str, str]) -> str:
+    return f"{Path(info['capture_manifest']).parent.as_posix()}/retired.yaml"
+
+
+def load_retired(root: Path, info: dict[str, str]) -> tuple[int, set[str]]:
+    """(retired_through_sequence, retired capture IDs) from the canon's retirement record.
+
+    Retired captures were deleted after their bytes were held elsewhere (a TX package shard or
+    an imported chat export); their sequence numbers are never reused."""
+    path = root / retired_path(info)
+    if not path.is_file():
+        return 0, set()
+    text = path.read_text(encoding='utf-8')
+    through = re.search(r'^retired_through_sequence:\s*(\d+)\s*$', text, re.M)
+    return (int(through.group(1)) if through else 0,
+            set(re.findall(r'^  - capture_id:\s*(\S+)\s*$', text, re.M)))
+
+
 def parse_capture(data: bytes, rel: str, canon: str, errata: dict[str, tuple[str, str]]) -> dict:
     """Parse and check one capture. Everything before the first role heading is header."""
     try:
@@ -206,7 +224,7 @@ def excerpt(body: bytes) -> tuple[str, str]:
     return text[:EXCERPT_CHARS], text[-EXCERPT_CHARS:]
 
 
-def render_manifest(canon: str, info: dict[str, str], captures: list[dict]) -> str:
+def render_manifest(canon: str, info: dict[str, str], captures: list[dict], retired_through: int = 0) -> str:
     """The CI-owned boundary manifest for linked ``captures``. Writers only ever read it."""
     lines = [
         '# Derived from the CAP-* files by control/tools/import_live_transcript_captures.py',
@@ -214,7 +232,7 @@ def render_manifest(canon: str, info: dict[str, str], captures: list[dict]) -> s
         f'schema: {MANIFEST_SCHEMA}',
         f'canon: {canon}',
         f"capture_root: {info['capture_root']}",
-        f"next_sequence: {captures[-1]['sequence'] + 1 if captures else 1}",
+        f"next_sequence: {max(captures[-1]['sequence'] if captures else 0, retired_through) + 1}",
         f'total_captures: {len(captures)}',
         f"total_messages: {sum(len(c['messages']) - c['overlap'] for c in captures)}",
     ]
@@ -259,7 +277,7 @@ def plan(root: Path, canon: str, input_bytes: bytes, captured_at: str) -> dict:
         when = dt.datetime.fromisoformat(captured_at.replace('Z', '+00:00'))
     except ValueError as exc:
         raise CaptureError(f'invalid --captured-at: {captured_at}') from exc
-    seq = captures[-1]['sequence'] + 1 if captures else 1
+    seq = max(captures[-1]['sequence'] if captures else 0, load_retired(root, info)[0]) + 1
     capture_id = f"CAP-{PREFIXES.get(canon, canon)}-{when.date().strftime('%Y%m%d')}-{seq:06d}"
     rel = f"{info['capture_root'].rstrip('/')}/{capture_id}.md"
     if (root / rel).exists():

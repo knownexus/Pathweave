@@ -49,7 +49,7 @@ def run(root: Path, apply: bool, only: str | None = None) -> list[str]:
                 summary='immutable live capture chunk'))
             referenced += f'\nlegacy_path: {rel}\n'
         manifest = root / info['capture_manifest']
-        text = live.render_manifest(canon, info, captures)
+        text = live.render_manifest(canon, info, captures, live.load_retired(root, info)[0])
         if not manifest.is_file() or manifest.read_text(encoding='utf-8') != text:
             if apply:
                 manifest.parent.mkdir(parents=True, exist_ok=True)
