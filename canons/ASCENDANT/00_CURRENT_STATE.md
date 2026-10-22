@@ -2,95 +2,70 @@
 
 **BRANCH GUARD:** ASCENDANT persistent canon only. Never use this state to update ROOT.
 
-**Current checkpoint:** `ALT-CP-20261021-029`  
-**Latest sync attempt:** `ALT-SYNC-20261022-032` — `COMPLETE` (no pending story entries; coverage repairs remain)  
-**Last complete safe-canon sync:** `ALT-SYNC-20261022-032`  
+**Current checkpoint:** `ALT-CP-20261022-030`  
+**Latest sync attempt:** `ALT-SYNC-20261022-033` — `COMPLETE` (no pending story entries; coverage repairs remain)  
+**Last complete safe-canon sync:** `ALT-SYNC-20261022-033`  
 **Scene status:** paused OOC by `[[sync]]`; do not advance the story as part of maintenance.  
-**Transcript capture:** owner-designated canonical transcript `TX-ASC-20261022-001` continues from this endpoint (not yet checkpointed; see ledger `ALT-IMPORT-20261022-001`); before it, the latest verified partial tail is `CAP-ASC-20261021-000035`; `GAP-ASC-20261021-001` records the compacted literal span between CAP30 and CAP31.
+**Transcript capture:** owner-designated canonical transcript `TX-ASC-20261022-001` (export messages 1–1004) is the exact source from the Room 214 endpoint to this endpoint; callback chunks `057`–`061`.
+
+## Names — read before writing any Academy scene
+
+The four covers are the same people, not new characters. Each cover has its own record in `character_sheets/covers/`; keep cover facts there and real-person facts on the real person's records.
+
+| Cover (spoken at the Academy) | Real person | Room |
+|---|---|---|
+| **Jake** | **Phill** (memory-restricted) — never Jake Thayne | 214 |
+| **Vi / Vierna** | Umbra | 217 |
+| **Charlie** | Jake Thayne | 211 |
+| **Eli / Elias** | Caleb Thayne | 219 |
+
+- **Dialogue** in public uses the covers. **Narration** may use real names now that Phill knows them, but must never let "Jake" be ambiguous: when both could be meant, write "Charlie (Jake Thayne)" or "Jake (Phill)".
+- Jake Thayne and Caleb are biological brothers; Phill is their chosen brother. **Thread Phill** is Phill's contingency projection, not a separate person.
+- Phill chose all four aliases. His guesses about why (Elias from a book antagonist, Vierna because it sounded pretty) are unconfirmed hypotheses.
 
 ## Exact present endpoint
 
-**Active identities:** Jake = restricted Phill; Vi/Vierna = Umbra; Charlie = Jake Thayne; Eli/Elias = Caleb Thayne. These are the same four original people, not new characters. The three companions retain their established underlying identities and appropriate knowledge; restricted Phill does not know the undercover exercise or his real identity. Characterization, relationships, and knowledge boundaries remain grounded in their underlying canon.
+**When/where:** Court of Shadows Academy, first full instruction day, about **15:40**, the free period after movement class. Ground-floor corridor of the residential building, just down the dormitory stairwell.
 
-**Scene:** Academy first evening, Jake's Room 214. After dinner, Jake, Vi, Charlie and Eli returned to the residence. The shadow fox and Charlie's duck plush were on Jake's pillow. Charlie reclaimed his duck and departed with Eli. Jake invited Vi inside; she accepted, sat on the bed and invited him to join her. Her last in-story line was: "Come sit with me, love. We've been surrounded by people all evening. It'll be nice to have a little time together." The story has not advanced since; OOC maintenance follows.
+**Who:** Jake (Phill), Vi (Umbra) with her arm around his waist, Charlie (Jake Thayne) and Eli (Caleb). Thread Phill is connected to Phill, speaking only privately, with **no visible projection**.
 
-**Dinner developments:** Jake shared pastries/cakes and befriended Lysa and Daren. A Sunday afternoon picnic with the four trainees was proposed, subject to timetable coordination. Charlie expects fresh white, brown and sourdough bread. Jake briefly displayed a prepared hog roast and returned it to storage. Academy kitchen staff expressed interest in Jake's proposed food-preservation storage ring, including separated compartments and 300:1 time dilation, subject to expert review. Kitchen access is still pending supervised assessment and safety/allergen requirements; no permission, funding or ring mechanics were granted.
+**What is happening:** the four are heading toward the Academy entrance to meet **Tessa** (a trainee from movement class who knows only the covers) and explore the grounds. The House Duckington joke has just run; Charlie's threatened surname "Quack" backfired and Vi now calls Jake "Jake Quack" / "Lord Quack". Charlie said "Fine! Yes! Let's go!" and is striding ahead.
 
-**Provenance:** CAP-ASC-20261021-000035 is a verified but incomplete literal capture of this chat's later user turns. The full intermediate scene is available here as conversation context, not a complete verified transcript. GAP-ASC-20261021-001 remains unresolved.
+**Objects:** Charlie's duck plush sits **silently** (no squeaker) in Charlie's bag, where Jake teleported it; Charlie has not discovered it, and when he does is Phill's call. The bread loaf is partly eaten; Charlie stored the rest. Jake's Academy uniform was torn in the forest earlier; whether he changed is not established.
 
-## Academy execution state
+## Exercise state (changed today)
 
-The undercover recruit exercise is **active**.
+- **Phill knows.** Since the forest episode he knows his real name, that Jake is an alias, the four-way exercise, all four real identities, and that Novi is real. His combat memories, instincts and techniques **remain sealed**.
+- **Continuing by his choice.** The others declared the experiment over after he vanished; restricted Phill then chose to continue at the Academy as himself, with memories still restricted. Covers continue; nobody pretends otherwise in private.
+- **Relearned ability.** He taught himself his connection-movement (teleport) from his own journal in about twenty minutes. It is an inherent trait; the restriction only blocks his perception of it. He can reach a known connection without searching. Uses it freely, including in the dormitories.
+- **Threads** are fully active again: they are his bloodline and how his brain works, not a skill or magic. His threadless obstacle run made him unwell; his second run with threads was clean.
+- **Equipment:** he recovered his black storage ring (catalogued arsenal and journals) from his lockbox at Mira's home.
+- **Consent and restoration:** present consent overrides earlier consent; Umbra, Charlie and Eli each hold an independent restoration route; the restriction is reversible; no fixed duration. Restricted Phill fears restoration would end him and wants to continue as himself. Umbra promised not to restore him merely because she misses Phill, and wants the restoration process re-examined with Charlie and Eli.
+- **Thread Phill:** left in the contingency record by pre-split Phill for a crisis of consent; activated by restricted Phill. Incorporeal; follows mental commands; sees events since activation but not thoughts; no veto; will explain homework but not give answers from sealed experience. Untested: one connection vs reacquisition, Academy wards, long-term stability. Charlie and Eli know a Phill projection exists, not how it was made.
+- **Who knows the truth:** Umbra, Jake Thayne, Caleb, Mira, Novi, Art and Artemis. Academy staff and trainees (including Tessa) know only the covers. Real names were spoken aloud in movement class and Eli once called Charlie "Jake"; no NPC reaction is shown.
 
-### Covers and residence
+## Academy record so far
 
-- Restricted Phill cover: **Jake** — Room **214**.
-- Jake Thayne cover: **Charlie** — Room **211**.
-- Umbra cover: **Vierna / Vi** — Room **217**.
-- Caleb Thayne cover: **Elias / Eli** — Room **219**.
-- All four use sustained physical disguises suitable for long residential training and are housed in the same nearby residential section without a special contiguous block.
-- Ordinary residence/security rules apply; relationships/status do not grant unrestricted room or restricted-area access.
+- **Morning:** kitchen assessment passed (verbal plan, mushrooms and spinach served, rolls baked); the supervisor recommends supervised access to the kitchen coordinator. Until approved, Jake needs a duty chef's permission. His shadows are "on probation": clean utensils and unwashed ingredients only.
+- **Observation class** (unnamed woman instructor, Training Wing): Jake holds the class's joke post; the "cupboard conspiracy"; cookie chain of custody (`C-CoS-186`, storage compartment 118B); trainee **Tomas** (Room 216) in class. The four missed the rest of the morning after Jake vanished.
+- **Movement class** (unnamed instructor): walk-and-turn, partner mirroring (Jake–Vi, Charlie–Eli), obstacle course. Charlie needed four beam attempts; Vi ran clean.
 
-Nearby trainees established in the live session include **Sera** in Room 215 and **Tomas** in Room 216. No age is established for Sera; do not infer one.
+Fuller cover detail: `character_sheets/covers/`.
 
-### Restricted Jake's active knowledge/profile
+## Open threads from today
 
-Restricted Jake believes he is a **Crafter with no meaningful combat-training history**. His learned combat instincts and combat/assassin-relevant autobiographical dataset are inaccessible.
-
-He retains:
-- personality, values and ordinary relationship knowledge unless a memory would directly expose concealed capability;
-- crafting knowledge and interests;
-- pre-System computer-security, surveillance, infiltration and vulnerability-testing experience;
-- ordinary affection/relationship continuity;
-- usable spatial storage, which he has demonstrated openly during intake.
-
-He does **not** know:
-- that his name/appearance are a cover;
-- the real Academy exercise plan;
-- that memory/combat access was deliberately restricted;
-- his actual combat history/capability;
-- the meta-experiment being run around him.
-
-Current consent remains controlling. If restricted Jake says stop, the exercise stops; Umbra, Jake Thayne and Caleb retain independent restoration/emergency paths, with no vote required.
-
-### Baseline and placement
-
-Jake completed an individual baseline assessment that found strong observation, information discipline, objective awareness and risk assessment, with good reactions for an untrained recruit and no obvious trained combat habits. His placement note included: **“Highly social. Do not mistake friendliness for lack of caution.”**
-
-Initial emphasis: ordinary fundamentals with early focus on surveillance, counter-surveillance, entry assessment, movement and close-action survival.
-
-Charlie, Vi and Eli also completed their baselines under the same ordinary-recruit treatment. Their accumulated trained combat layer remains restricted under their separate agreements.
-
-### Timetables
-
-The four have received their initial Academy schedules. They share most instruction, study and free time, with limited paired/path-specific splits. The daily frame includes breakfast **06:30–08:00**, cohort notices **08:00–08:20**, then instruction from **08:30**. Monday/Wednesday evening study and Sunday protected recovery remain part of the schedule framework.
-
-The issued schedule supersedes the older planning-only statement that no timetable had yet been issued. Individual baseline placement and later Academy changes can still alter specific sessions.
-
-### Social / food continuity
-
-Jake spent substantial time introducing himself around the nearby residential section with boxes of five cookies. The running joke/name **“Cookie Assassin”** has begun; Jake left/was planning a note signed “cookie assassin” for the communal cookies.
-
-Jake intends to make breakfast for his friends when possible, with sausage, bacon, egg and toast as his first idea and occasional requests/variation later.
-
-Jake located the dining hall and asked kitchen staff about baking/cooking access. Kitchen staff directed him to Registrar **Anira Pell**. Jake submitted the requested form; Anira will route the morning-service request to the kitchen supervisor and marked him for a basic kitchen-safety signoff. **Regular morning kitchen access is not yet approved.** Ordinary baking access appears easier but remains subject to Academy/kitchen rules.
-
-## Transcript / provenance guard
-
-- `CAP-ASC-20261021-000030` is exact through the group's movement down the residential corridor to find their rooms and the following `/transcript` progress message.
-- A later portion of the visible chat compacted before CAP31 could preserve it verbatim. `GAP-ASC-20261021-001` covers that literal span. Semantic continuity establishes the room numbers, first room inspection, nearby trainee introductions and common-room cookie socializing, but exact missing dialogue/narration must never be reconstructed from this state.
-- `CAP-ASC-20261021-000031` resumes exactly at Jake's Cookie Assassin note and continues through the timetable discussion and `/transcript` command.
-- `CAP-ASC-20261021-000032` preserves the exact visible tail from the CAP31 completion message through kitchen-access requests, unpacking, plush gifts and the current `[[sync]]` maintenance request.
+- Revenge coalitions against Phill: **Mira + Novi** (baking and plotting) and **Art + Artemis**; Art also expects a rematch after restoration. Artemis expects him home for a proper cuddle.
+- Umbra: private Irish-dance lessons (a date); recurring cuddle appointment and lazy-morning policy.
+- Matching enchanted pajamas for all four (Jake's project).
+- Charlie's revenge vows and watch on "the suspects"; the duck discovery.
+- Thread Phill tests; restoration review; Tessa and the grounds.
 
 ## Still-open maintenance boundaries
 
-Do not silently promote or elaborate source-incomplete material:
-
-- `ALT-CP-20261018-023` was merged in `ALT-SYNC-20261022-032` on the owner's confirmation; its literal span (`GAP-ASC-20261018-001`) stays unresolved.
-- Existing coverage-repair gaps remain unresolved unless an exact authorized source repairs them.
-- `GAP-ASC-20261021-001` is unresolved literal provenance only; semantic current-state facts above remain usable for continuity, but it is not evidence for invented exact wording.
+- `GAP-ASC-20261018-001` and the other coverage-repair gaps stay unresolved unless an exact authorized source repairs them; never reconstruct their wording.
+- `TX-ASC-20261022-001` lacks some assistant replies (consecutive user turns, e.g. msgs 0054–0056, 0429–0431); do not reconstruct them.
 - No transcript-index discoveries are PENDING; the semantic-index backlog is empty.
 
 ## Resume instruction
 
-Resume **at the dining-hall window table** with Jake, Vi, Charlie and Eli, just after Vi called it a lovely first evening. The Academy's first formal scheduled instruction has not begun yet. Do not recap unless Phill asks.
+Resume in the ground-floor corridor as the four head for the Academy entrance to meet Tessa. Do not recap unless Phill asks.

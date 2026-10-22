@@ -101,6 +101,11 @@
 | [054](054_ASCENDANT_20261020_Academy_Assessment_Partial.md) | `TX-ASC-20261020-010` | observation/decision assessment, physical baseline, padded-knife test (Jake = Phill's cover) | indexed |
 | [055](055_ASCENDANT_20261021_Academy_Placement_Residence_Kitchen_Plushes.md) | `TX-ASC-20261021-001`–`TX-ASC-20261021-006` | placement summaries, "do not mistake friendliness for lack of caution", residence rules, timetables, kitchen access, Room 214, shadow-fox/duck/axolotl plushes, Cookies and Connections, friendship bread | indexed |
 | [056](056_ASCENDANT_Sealed_Live_Spool_Part17.md) | `TX-ASC-20261020-015` | Umbra's Nightmare Domain to Artemis's level, "End it", group domain setup, recovery lounge, tickling under review | indexed |
+| [057](057_ASCENDANT_20261022_Room_214_Evening_Overnight_Registration_Fox.md) | `TX-ASC-20261022-001` msgs 0001–0199 | Room 214 evening, overnight registration, fox pajamas, kitchen assessment and first observation class | indexed |
+| [058](058_ASCENDANT_20261022_First_Observation_Class_The_Cupboard_Conspiracy.md) | `TX-ASC-20261022-001` msgs 0200–0398 | First observation class, the cupboard conspiracy, the cookie lineup and the "Phill?" slip | indexed |
+| [059](059_ASCENDANT_20261022_Phill_Learns_The_Truth_Stride_Escape.md) | `TX-ASC-20261022-001` msgs 0399–0598 | Phill learns the truth, Stride escape, Mira's sanctuary, journals, reconciliation and the BOO tour | indexed |
+| [060](060_ASCENDANT_20261022_Teleport_Boo_Tour_Mistress_Of_Cuddles.md) | `TX-ASC-20261022-001` msgs 0599–0798 | Teleport "BOO" tour, Mistress of Cuddles, Movement class and the thread restraint | indexed |
+| [061](061_ASCENDANT_20261022_Movement_Class_Aftermath_The_Restoration_Question.md) | `TX-ASC-20261022-001` msgs 0799–1004 | Movement-class aftermath, the restoration question, Thread Phill, Operation Haunted Duck and House Duckington | indexed |
 
 ## Retrieval categories
 

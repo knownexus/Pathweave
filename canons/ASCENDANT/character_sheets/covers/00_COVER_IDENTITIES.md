@@ -1,0 +1,31 @@
+# Academy cover identities — index and rules
+
+**BRANCH GUARD:** ASCENDANT persistent canon only. Never use this file to update ROOT.
+
+**Purpose:** the four Court of Shadows Academy covers each have their own record so cover facts never bleed into the real characters, and "Jake" (Phill) is never confused with Jake Thayne. The covers are the **same people, not new characters** (owner rulings: `TX-ASC-20261021-006` msgs 0005–0006; `TX-ASC-20261022-001` msgs 0981–0982). Phill chose all four aliases (`TX-ASC-20261022-001` msg 0991).
+
+| Cover | Worn by | Room | Record |
+|---|---|---|---|
+| **Jake** | **Phill** (memory-restricted) — **not** Jake Thayne | 214 | [Jake_cover_of_Phill.md](Jake_cover_of_Phill.md) |
+| **Vi / Vierna** | Umbra | 217 | [Vi_cover_of_Umbra.md](Vi_cover_of_Umbra.md) |
+| **Charlie** | Jake Thayne | 211 | [Charlie_cover_of_Jake_Thayne.md](Charlie_cover_of_Jake_Thayne.md) |
+| **Eli / Elias** | Caleb Thayne | 219 | [Eli_cover_of_Caleb_Thayne.md](Eli_cover_of_Caleb_Thayne.md) |
+
+## Which record a fact goes on
+
+- **Cover record only:** what the Academy sees, records or believes about the cover (assessments, instructor notes, kitchen status, room, schedule), cover backstory claims, and relationships formed under the cover name with Academy people (e.g. Tessa, Morgan, instructors).
+- **Real person's records only** (`01_Character_Bible.md`, `03_Relationship_Map.md`, stat sheets, `character_sheets/current/`): anything true of the person regardless of the cover — real relationships between the four, real abilities and their status, promises between the real people, owner rulings about who they are.
+- **Both:** a real change that also shows up in the cover's Academy record (e.g. restricted Phill using his threads in class). Write it on both, each in its own terms.
+- Never copy a cover claim (e.g. "Crafter with no meaningful combat training") onto the real person as a fact.
+
+## Naming in scenes
+
+- **Dialogue** at the Academy uses the covers. **Narration** may use real names when the point of view knows them (Phill has known since `TX-ASC-20261022-001` msg 0442), but must never leave "Jake" ambiguous: write "Jake (Phill)" or "Charlie (Jake Thayne)" whenever both could be meant.
+- Jake Thayne and Caleb are biological brothers; Phill is their chosen brother. Thread Phill is Phill's contingency projection, not a separate person.
+- Real-name slips in front of Academy people have happened (`TX-ASC-20261022-001` msgs 0707–0738, 0990) with no NPC reaction shown; do not invent one.
+- "Charlie" is also the name of Phill's Floor-100 deer and of one of his pre-System pet ducks; neither is this cover.
+
+## Related
+
+- Exercise rules and status: `reference/Court_of_Shadows_Undercover_Recruit_Exercise.md` (§14 is the current status).
+- Live endpoint: `00_CURRENT_STATE.md`.

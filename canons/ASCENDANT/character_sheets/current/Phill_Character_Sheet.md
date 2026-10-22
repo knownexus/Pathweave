@@ -17,7 +17,7 @@
 ## Current roles / status
 - Founder Director of Vex Inc. Morenaga holds operational Finance; Arnold heads R&D. Finance & Audit Director remains vacant unless newer authority says otherwise.
 - Vex-chat icon: **🦊**.
-- Current persistent scene: defer to `00_CURRENT_STATE.md` (CP025: recovery room after consensual Nightmare Domain testing, with Villy, Jake, Artemis, Umbra, Mira, Art and Novi).
+- Current persistent scene: defer to `00_CURRENT_STATE.md` (CP030: Court of Shadows Academy, memory-restricted, under the cover "Jake"). Cover-only Academy facts live in `character_sheets/covers/Jake_cover_of_Phill.md`, not here.
 - Current mechanics: defer to File 02. Stable anchors are **Human (C) 346 / B-grade Relentless Hunter of the Living Principle 350 / Crafter of Worthy Prey 343**, **9 Transcendences**, and **1,024 stable demonstrated cognitive threads** (CP024, promoted under ALT-SYNC-20261020-024).
 
 ## Current relationship context
