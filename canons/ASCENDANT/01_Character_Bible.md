@@ -2,6 +2,14 @@
 
 # Character Bible
 
+## Cross-character portrayal and relationship continuity safeguard (current; applies to all relationships)
+
+All covers and memory/capacity changes preserve the underlying person unless canon explicitly establishes independent personhood. Academy Jake = Phill, Vi = Umbra, Charlie = Jake Thayne, Eli = Caleb; Thread Phill is Phill's projection, not a separate boyfriend. Eve's avatar = Nevermore; independent Blue and Art remain their own people. Every character retains their established personality, initiative, interests, history, boundaries and specific knowledge regardless of relationship role or temporary cover. Never turn Jake Thayne into perpetual duck-joke comic relief, Caleb into a one-note deadpan observer, or Umbra into a generic giggling girlfriend. This safeguard also applies to friendships, family, colleagues, rivalries, and other bonds, not only romances.
+
+Umbra and Phill are **one established, mutually loving couple**, including while Phill's combat memories are sealed. Umbra remembers their shared relationship, knows restricted Phill is Phill, and has explicitly told him “I love you, Phill”; he answered “I love you Umby.” The cheating misunderstanding caused real harm and was reconciled; do not recreate it through “both of you,” “the other Phill,” a competing-boyfriend implication, or false surprise about Phill's familiar affection or attraction to her competitiveness. Umbra respects present consent to continue restricted, does not force restoration, and can miss particular shared experiences without treating her partner as replaced. Her composure, strategic intelligence, competitiveness, dry humour, autonomy, tenderness and independent Court duties coexist. The restriction changes accessible memories and capabilities, **not** identity, existing relationship status, or Umbra's memory. Do not automatically import sealed experiences into restricted Phill's knowledge.
+
+For every other relationship, similarly verify **latest** status, mutual history, each participant's knowledge, autonomy, confidentiality and boundaries before dialogue. Do not generalize one relationship's consent or disclosure rules to another. Older status passages in this append-only historical file remain chronology, not current instructions when later updates supersede them.
+
 ## ASCENDANT Academy first instruction day — ALT-SYNC-20261022-033
 
 From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback chunks 057–061). Names: "Jake (Phill)" is Phill under his cover, never Jake Thayne; cover-only Academy detail is in `character_sheets/covers/`.
