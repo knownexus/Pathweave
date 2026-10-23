@@ -3,7 +3,9 @@ from __future__ import annotations
 from contextlib import redirect_stderr, redirect_stdout
 import io
 import json
+import os
 from pathlib import Path
+import subprocess
 import sys
 import tempfile
 import unittest
@@ -18,6 +20,36 @@ from pathweave_runtime.evals import parse_drift_cases
 
 
 CASES_PATH = "tests/continuity/cases/historical_drift.json"
+
+
+def synthetic_commit_same_tree(repo: Path) -> str:
+    tree = subprocess.run(
+        ["git", "rev-parse", "HEAD^{tree}"],
+        cwd=repo,
+        text=True,
+        stdout=subprocess.PIPE,
+        check=True,
+    ).stdout.strip()
+    env = dict(os.environ)
+    env.update(
+        {
+            "GIT_AUTHOR_NAME": "Pathweave Tests",
+            "GIT_AUTHOR_EMAIL": "tests@example.invalid",
+            "GIT_COMMITTER_NAME": "Pathweave Tests",
+            "GIT_COMMITTER_EMAIL": "tests@example.invalid",
+            "GIT_AUTHOR_DATE": "2001-01-01T00:00:00Z",
+            "GIT_COMMITTER_DATE": "2001-01-01T00:00:00Z",
+        }
+    )
+    return subprocess.run(
+        ["git", "commit-tree", tree],
+        cwd=repo,
+        env=env,
+        input="synthetic alternate grounding commit\n",
+        text=True,
+        stdout=subprocess.PIPE,
+        check=True,
+    ).stdout.strip()
 
 
 class EvalExchangeCliIntegrationTests(unittest.TestCase):
@@ -108,6 +140,8 @@ class EvalExchangeCliIntegrationTests(unittest.TestCase):
             self.assertEqual(report["corrected_clean_rate"], 1.0)
             self.assertEqual(report["critic_failure_count"], 0)
 
+            alternate_sha = synthetic_commit_same_tree(ROOT)
+            self.assertNotEqual(alternate_sha, snapshot.sha)
             stdout = io.StringIO()
             stderr = io.StringIO()
             with redirect_stdout(stdout), redirect_stderr(stderr):
@@ -116,7 +150,7 @@ class EvalExchangeCliIntegrationTests(unittest.TestCase):
                         "--repo",
                         str(ROOT),
                         "--ref",
-                        "HEAD^",
+                        alternate_sha,
                         "--responses",
                         str(responses_path),
                     ]
