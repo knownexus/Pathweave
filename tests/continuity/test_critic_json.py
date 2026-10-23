@@ -18,7 +18,7 @@ from pathweave_runtime.critic_json import (
 )
 from pathweave_runtime.evals import load_drift_cases
 from pathweave_runtime.generation import GenerationCandidate
-from pathweave_runtime.validation import DraftContract
+from pathweave_runtime.validation import DraftContract, KnowledgeUse
 
 
 class CriticJsonTests(unittest.TestCase):
@@ -34,7 +34,16 @@ class CriticJsonTests(unittest.TestCase):
             global_anti_drift=("Do not make Umbra rediscover known relationship facts.",),
         )
         self.candidate = GenerationCandidate(
-            "Umbra asks Phill the same established preference again.", DraftContract()
+            "Umbra asks Phill the same established preference again.",
+            DraftContract(
+                knowledge_uses=(
+                    KnowledgeUse(
+                        "UMBRA",
+                        "KQ-FOX",
+                        query="Phill's established fox association",
+                    ),
+                )
+            ),
         )
 
     def test_prompt_requests_review_not_rewrite_and_contains_runtime(self):
@@ -43,6 +52,10 @@ class CriticJsonTests(unittest.TestCase):
         self.assertIn("KNOWN_INFORMATION_REASK", payload["allowed_categories"])
         self.assertEqual(payload["runtime"]["grounding_sha"], "a" * 40)
         self.assertEqual(payload["runtime"]["draft_text"], self.candidate.text)
+        self.assertEqual(
+            payload["runtime"]["draft_contract"]["knowledge_uses"][0]["query"],
+            "Phill's established fox association",
+        )
         self.assertTrue(any("do not rewrite" in rule.casefold() for rule in payload["rules"]))
 
     def test_valid_json_maps_to_semantic_report(self):

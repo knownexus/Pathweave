@@ -16,7 +16,10 @@ from pathweave_runtime.evidence import EvidencePacket, EvidenceWindow
 from pathweave_runtime.generation import (
     GenerationCandidate, GenerationOrchestrator, GenerationStatus,
 )
-from pathweave_runtime.knowledge import KnowledgeMatrix
+from pathweave_runtime.knowledge import (
+    KnowledgeAssertion, KnowledgeMatrix, KnowledgeState,
+)
+from pathweave_runtime.knowledge_retrieval import KnowledgeEvidencePacket
 from pathweave_runtime.retrieval import ProvenanceRoute, RetrievalResult
 from pathweave_runtime.validation import (
     CallbackUse, DeterministicValidator, DraftContract, IdentityAssertion,
@@ -24,9 +27,12 @@ from pathweave_runtime.validation import (
 )
 
 
+SHA = "e" * 40
+
+
 def context() -> SceneContext:
     return SceneContext(
-        grounding_sha="e" * 40,
+        grounding_sha=SHA,
         canon_id="ASCENDANT",
         canon_path="canons/ASCENDANT",
         location="fixture",
@@ -107,7 +113,7 @@ class FakeEvidenceResolver:
         self.calls += 1
         return EvidencePacket(
             query=query,
-            grounding_sha="e" * 40,
+            grounding_sha=SHA,
             routes=sensitive_result(),
             windows=(
                 EvidenceWindow(
@@ -123,6 +129,34 @@ class FakeEvidenceResolver:
                 ),
             ),
             exact_source_verified=True,
+        )
+
+
+class FakeKnowledgeResolver:
+    def __init__(self, state: KnowledgeState):
+        self.state = state
+        self.calls = 0
+
+    def resolve(self, scene_context, *, entity_id, fact_id, query):
+        self.calls += 1
+        matched = None
+        if self.state != KnowledgeState.UNRESOLVED:
+            matched = KnowledgeAssertion(
+                fact_id="KF-SOURCE",
+                entity_id=entity_id,
+                state=self.state,
+                statement=query,
+                source_path="fixture-current-mirror.md",
+                grounding_sha=scene_context.grounding_sha,
+            )
+        return KnowledgeEvidencePacket(
+            entity_id=entity_id,
+            fact_id=fact_id,
+            query=query,
+            state=self.state,
+            grounding_sha=scene_context.grounding_sha,
+            matched_assertion=matched,
+            supporting_excerpts=(),
         )
 
 
@@ -156,13 +190,17 @@ class GenerationTests(unittest.TestCase):
         self.assertEqual(len(outcome.receipt.attempts), 2)
         self.assertIn("IDENTITY_MISMATCH", generator.requests[1].feedback[0])
 
-    def test_unresolved_noncallback_retrieval_is_never_emitted(self):
+    def test_unresolved_noncallback_retrieval_is_never_emitted_without_resolver(self):
         generator = SequenceGenerator(
             [
                 GenerationCandidate(
                     "guess",
                     DraftContract(
-                        knowledge_uses=(KnowledgeUse("PHILL", "KF-UNKNOWN"),)
+                        knowledge_uses=(
+                            KnowledgeUse(
+                                "PHILL", "KF-UNKNOWN", query="the unresolved fact"
+                            ),
+                        )
                     ),
                 )
             ]
@@ -173,6 +211,68 @@ class GenerationTests(unittest.TestCase):
         self.assertEqual(outcome.status, GenerationStatus.NEEDS_RETRIEVAL)
         self.assertIsNone(outcome.text)
         self.assertFalse(outcome.emittable)
+
+    def test_known_knowledge_retrieval_augments_context_then_regenerates(self):
+        use = KnowledgeUse(
+            "UMBRA", "KQ-FOX", query="Phill's established fox association"
+        )
+        generator = SequenceGenerator(
+            [
+                GenerationCandidate("re-ask", DraftContract(knowledge_uses=(use,))),
+                GenerationCandidate("familiar response", DraftContract(knowledge_uses=(use,))),
+            ]
+        )
+        resolver = FakeKnowledgeResolver(KnowledgeState.KNOWN)
+        outcome = GenerationOrchestrator(
+            generator,
+            DeterministicValidator(graph(), KnowledgeMatrix()),
+            knowledge_resolver=resolver,
+        ).run(context(), "continue")
+        self.assertEqual(outcome.status, GenerationStatus.EMIT)
+        self.assertEqual(outcome.text, "familiar response")
+        self.assertEqual(resolver.calls, 1)
+        self.assertEqual(len(outcome.knowledge_evidence_packets), 1)
+        second_request = generator.requests[1]
+        self.assertEqual(
+            second_request.context.knowledge.state("UMBRA", "KQ-FOX"),
+            KnowledgeState.KNOWN,
+        )
+        self.assertTrue(second_request.knowledge_evidence_packets[0].deterministically_resolved)
+        self.assertIn("KNOWLEDGE_RESOLVED_KNOWN", second_request.feedback[0])
+        self.assertIn(
+            "UMBRA:KQ-FOX=KNOWN",
+            outcome.receipt.attempts[1].resolved_knowledge_facts,
+        )
+
+    def test_unknown_knowledge_retrieval_turns_ambiguity_into_block(self):
+        use = KnowledgeUse("UMBRA", "KQ-PRIVATE", query="the private partner wording")
+        generator = SequenceGenerator(
+            [GenerationCandidate("leak", DraftContract(knowledge_uses=(use,)))]
+        )
+        outcome = GenerationOrchestrator(
+            generator,
+            DeterministicValidator(graph(), KnowledgeMatrix()),
+            knowledge_resolver=FakeKnowledgeResolver(KnowledgeState.UNKNOWN),
+            max_attempts=2,
+        ).run(context(), "continue")
+        self.assertEqual(outcome.status, GenerationStatus.BLOCKED)
+        self.assertEqual(outcome.validation.issues[0].code, "KNOWLEDGE_LEAK")
+        self.assertIn("KNOWLEDGE_RESOLVED_UNKNOWN", generator.requests[1].feedback[0])
+
+    def test_unresolved_knowledge_evidence_stays_fail_closed(self):
+        use = KnowledgeUse("UMBRA", "KQ-MISSING", query="an unsupported private fact")
+        generator = SequenceGenerator(
+            [GenerationCandidate("guess", DraftContract(knowledge_uses=(use,)))]
+        )
+        outcome = GenerationOrchestrator(
+            generator,
+            DeterministicValidator(graph(), KnowledgeMatrix()),
+            knowledge_resolver=FakeKnowledgeResolver(KnowledgeState.UNRESOLVED),
+        ).run(context(), "continue")
+        self.assertEqual(outcome.status, GenerationStatus.NEEDS_RETRIEVAL)
+        self.assertIsNone(outcome.text)
+        self.assertEqual(len(outcome.knowledge_evidence_packets), 1)
+        self.assertFalse(outcome.knowledge_evidence_packets[0].deterministically_resolved)
 
     def test_exact_callback_retrieval_ignores_candidate_self_certification(self):
         generator = SequenceGenerator(

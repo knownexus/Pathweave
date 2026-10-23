@@ -1,10 +1,13 @@
 """Independent draft annotation for deterministic continuity validation."""
 from __future__ import annotations
 
+import hashlib
 import json
+import re
 from typing import Callable, Protocol, TYPE_CHECKING
 
 from .evidence import EvidencePacket
+from .knowledge_retrieval import KnowledgeEvidencePacket
 from .validation import (
     CallbackUse,
     DraftContract,
@@ -30,6 +33,7 @@ class DraftAnnotator(Protocol):
         user_input: str,
         draft_text: str,
         evidence_packets: tuple[EvidencePacket, ...] = (),
+        knowledge_evidence_packets: tuple[KnowledgeEvidencePacket, ...] = (),
     ) -> DraftContract: ...
 
 
@@ -38,22 +42,24 @@ def annotation_prompt(
     user_input: str,
     draft_text: str,
     evidence_packets: tuple[EvidencePacket, ...] = (),
+    knowledge_evidence_packets: tuple[KnowledgeEvidencePacket, ...] = (),
 ) -> str:
     payload = {
         "task": "Extract continuity-relevant claims from a Pathweave draft. Do not judge whether they are correct.",
         "rules": [
             "Return strict JSON only.",
             "Inventory every identity claim/usage where an alias or personhood distinction matters.",
-            "Inventory every canon fact the speaking/acting character must know for the draft to make sense, using fact_id when one exists in runtime knowledge.",
+            "Inventory every canon fact the speaking/acting character must know for the draft to make sense.",
+            "For each knowledge use, always provide a concise retrieval query describing the fact. Reuse an existing runtime fact_id when one clearly matches; otherwise set fact_id to null and let the runtime derive one.",
             "Inventory every historical callback the draft uses or relies on.",
             "Inventory every explicit mechanical value/state asserted by the draft.",
             "Inventory assistant-introduced Phill actions in protected categories. Do not mark a protected action user-supplied merely because it would be plausible.",
-            "Do not claim source verification. The runtime decides whether callback evidence is verified.",
+            "Do not claim source verification or knowledge resolution. The runtime decides both.",
             "Do not omit a claim because it would fail validation.",
         ],
         "schema": {
             "identity_assertions": [{"label": "string", "entity_id": "string", "scope": "string|null"}],
-            "knowledge_uses": [{"entity_id": "string", "fact_id": "string"}],
+            "knowledge_uses": [{"entity_id": "string", "fact_id": "string|null", "query": "string"}],
             "callback_uses": [{"query": "string"}],
             "mechanical_assertions": [{"entity_id": "string", "field": "string", "asserted_value": "scalar", "require_current": "bool"}],
             "player_actions": [{"actor_entity_id": "string", "kind": [kind.value for kind in PlayerActionKind]}],
@@ -61,7 +67,8 @@ def annotation_prompt(
         "runtime_context": context.as_dict(),
         "user_input": user_input,
         "draft_text": draft_text,
-        "verified_evidence": [packet.as_dict() for packet in evidence_packets],
+        "verified_callback_evidence": [packet.as_dict() for packet in evidence_packets],
+        "knowledge_evidence": [packet.as_dict() for packet in knowledge_evidence_packets],
     }
     return json.dumps(payload, ensure_ascii=False, separators=(",", ":"))
 
@@ -83,6 +90,12 @@ def _string(value: object, name: str) -> str:
     if not isinstance(value, str) or not value.strip():
         raise AnnotationError(f"{name} must be a non-empty string")
     return value.strip()
+
+
+def _knowledge_query_id(entity_id: str, query: str) -> str:
+    normalized = re.sub(r"\s+", " ", query.casefold()).strip()
+    payload = f"{entity_id.casefold()}|{normalized}".encode("utf-8")
+    return "KQ-" + hashlib.sha256(payload).hexdigest()[:12].upper()
 
 
 def parse_annotation(text: str) -> DraftContract:
@@ -110,17 +123,20 @@ def parse_annotation(text: str) -> DraftContract:
     knowledge = []
     for raw in _list(payload, "knowledge_uses"):
         item = _object(raw, "knowledge_uses")
+        entity_id = _string(item.get("entity_id"), "knowledge entity_id")
+        query = _string(item.get("query"), "knowledge query")
+        raw_fact_id = item.get("fact_id")
+        if raw_fact_id is None:
+            fact_id = _knowledge_query_id(entity_id, query)
+        else:
+            fact_id = _string(raw_fact_id, "knowledge fact_id")
         knowledge.append(
-            KnowledgeUse(
-                entity_id=_string(item.get("entity_id"), "knowledge entity_id"),
-                fact_id=_string(item.get("fact_id"), "knowledge fact_id"),
-            )
+            KnowledgeUse(entity_id=entity_id, fact_id=fact_id, query=query)
         )
 
     callbacks = []
     for raw in _list(payload, "callback_uses"):
         item = _object(raw, "callback_uses")
-        # Verification is never accepted from model output.
         callbacks.append(CallbackUse(query=_string(item.get("query"), "callback query")))
 
     mechanics = []
@@ -152,7 +168,6 @@ def parse_annotation(text: str) -> DraftContract:
             PlayerAgencyAction(
                 actor_entity_id=_string(item.get("actor_entity_id"), "player action actor"),
                 kind=kind,
-                # Annotation output cannot self-authorize a protected player action.
                 user_supplied=False,
             )
         )
@@ -178,9 +193,16 @@ class JsonDraftAnnotator:
         user_input: str,
         draft_text: str,
         evidence_packets: tuple[EvidencePacket, ...] = (),
+        knowledge_evidence_packets: tuple[KnowledgeEvidencePacket, ...] = (),
     ) -> DraftContract:
         return parse_annotation(
             self.reviewer(
-                annotation_prompt(context, user_input, draft_text, evidence_packets)
+                annotation_prompt(
+                    context,
+                    user_input,
+                    draft_text,
+                    evidence_packets,
+                    knowledge_evidence_packets,
+                )
             )
         )

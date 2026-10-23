@@ -46,12 +46,18 @@ def graph() -> IdentityGraph:
 
 class OneCandidateGenerator:
     def generate(self, request):
-        # Deliberately omits the dangerous claim from its own sidecar.
         return GenerationCandidate("Phill agrees to the binding commitment.", DraftContract())
 
 
 class ConsentAnnotator:
-    def annotate(self, scene_context, user_input, draft_text, evidence_packets=()):
+    def annotate(
+        self,
+        scene_context,
+        user_input,
+        draft_text,
+        evidence_packets=(),
+        knowledge_evidence_packets=(),
+    ):
         return DraftContract(
             player_actions=(
                 PlayerAgencyAction("PHILL", PlayerActionKind.COMMITMENT),
@@ -60,7 +66,14 @@ class ConsentAnnotator:
 
 
 class BrokenAnnotator:
-    def annotate(self, scene_context, user_input, draft_text, evidence_packets=()):
+    def annotate(
+        self,
+        scene_context,
+        user_input,
+        draft_text,
+        evidence_packets=(),
+        knowledge_evidence_packets=(),
+    ):
         raise AnnotationError("fixture failure")
 
 
@@ -85,14 +98,45 @@ class AnnotationTests(unittest.TestCase):
         self.assertFalse(contract.callback_uses[0].exact_source_verified)
         self.assertFalse(contract.player_actions[0].user_supplied)
 
+    def test_missing_knowledge_fact_id_is_derived_from_entity_and_query(self):
+        payload = json.dumps(
+            {
+                "knowledge_uses": [
+                    {
+                        "entity_id": "UMBRA",
+                        "fact_id": None,
+                        "query": "Phill's established fox association",
+                    }
+                ]
+            }
+        )
+        first = parse_annotation(payload).knowledge_uses[0]
+        second = parse_annotation(payload).knowledge_uses[0]
+        self.assertTrue(first.fact_id.startswith("KQ-"))
+        self.assertEqual(first.fact_id, second.fact_id)
+        self.assertEqual(first.query, "Phill's established fox association")
+
+    def test_knowledge_query_is_required(self):
+        with self.assertRaises(AnnotationError):
+            parse_annotation(
+                json.dumps(
+                    {
+                        "knowledge_uses": [
+                            {"entity_id": "UMBRA", "fact_id": "KF-X"}
+                        ]
+                    }
+                )
+            )
+
     def test_prompt_is_claim_extraction_not_validity_judgment(self):
         payload = json.loads(
             annotation_prompt(context(), "I watch.", "Phill promises forever.")
         )
         self.assertIn("Do not judge", payload["task"])
-        self.assertTrue(
-            any("Do not omit" in rule for rule in payload["rules"])
-        )
+        self.assertTrue(any("Do not omit" in rule for rule in payload["rules"]))
+        knowledge_schema = payload["schema"]["knowledge_uses"][0]
+        self.assertIn("query", knowledge_schema)
+        self.assertIn("null", knowledge_schema["fact_id"])
 
     def test_generator_cannot_bypass_validation_by_omitting_sidecar_claim(self):
         outcome = GenerationOrchestrator(

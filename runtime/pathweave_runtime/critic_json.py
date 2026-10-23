@@ -74,7 +74,11 @@ def semantic_review_payload(
                 for item in candidate.contract.identity_assertions
             ],
             "knowledge_uses": [
-                {"entity_id": item.entity_id, "fact_id": item.fact_id}
+                {
+                    "entity_id": item.entity_id,
+                    "fact_id": item.fact_id,
+                    "query": item.query,
+                }
                 for item in candidate.contract.knowledge_uses
             ],
             "callback_queries": [
