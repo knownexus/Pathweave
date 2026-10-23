@@ -36,6 +36,10 @@ from .mechanics import (
     MechanicalFact, MechanicalStatus, MechanicsCompiler, MechanicsRegistry,
     normalize_mechanical_value,
 )
+from .model_adapter import (
+    ModelAdapterError, ModelCandidateGenerator, ModelDispatcher, ModelRuntimeAdapter,
+    callable_dispatcher, generation_payload, generation_prompt,
+)
 from .relationships import RelationshipBundle, RelationshipCompiler
 from .retrieval import (
     CallbackChunk, KnowledgeGuard, ProvenanceRoute, RetrievalResult, RetrievalRouter,
@@ -58,14 +62,16 @@ __all__ = [
     "KnowledgeEvidencePacket", "KnowledgeEvidenceResolver", "KnowledgeGuard", "KnowledgeMatrix",
     "KnowledgeSourceExcerpt", "KnowledgeState", "KnowledgeUse", "LedgerEntry",
     "MechanicalAssertion", "MechanicalFact", "MechanicalStatus", "MechanicsCompiler",
-    "MechanicsRegistry", "PackagePart", "PlayerActionKind", "PlayerAgencyAction",
+    "MechanicsRegistry", "ModelAdapterError", "ModelCandidateGenerator", "ModelDispatcher",
+    "ModelRuntimeAdapter", "PackagePart", "PlayerActionKind", "PlayerAgencyAction",
     "ProvenanceRoute", "Registry", "RegistryError", "RelationshipBundle",
     "RelationshipCompiler", "RetrievalResult", "RetrievalRouter", "RuntimeReceipt",
     "RuntimeRulesBundle", "RuntimeRulesCompiler", "SceneContext", "SceneContextCompiler",
     "SemanticCategory", "SemanticCritic", "SemanticCriticReport", "SemanticIssue",
     "SourceExcerpt", "UnknownIdentity", "ValidationDisposition", "ValidationIssue",
-    "ValidationReport", "academy_cover_graph", "annotation_prompt", "character_index_graph",
-    "load_drift_cases", "normalize_mechanical_value", "parse_annotation", "parse_ledger",
+    "ValidationReport", "academy_cover_graph", "annotation_prompt", "callable_dispatcher",
+    "character_index_graph", "generation_payload", "generation_prompt", "load_drift_cases",
+    "normalize_mechanical_value", "parse_annotation", "parse_ledger",
     "parse_semantic_review", "pending_story_entries", "semantic_review_payload",
     "semantic_review_prompt",
 ]
