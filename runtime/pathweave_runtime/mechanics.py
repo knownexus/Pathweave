@@ -316,6 +316,43 @@ class MechanicsCompiler:
                     )
                 )
 
+        # Section 1 labels this block as the active percentage stack. Copy the
+        # literal multipliers only; do not derive percentages or apply them to any
+        # attribute/resource value.
+        active_stack = re.search(
+            r"\*\*Active percentage stack after the Aeon True Blessing:\*\*"
+            r"(?P<body>.*?)(?=\n\*\*Per-level progression|\Z)",
+            attributes,
+            re.IGNORECASE | re.DOTALL,
+        )
+        if active_stack:
+            multiplier_fields = {
+                "normal attributes": "Normal attribute multiplier",
+                "vitality": "Vitality multiplier",
+                "wisdom": "Wisdom multiplier",
+                "willpower": "Willpower multiplier",
+            }
+            for label, value in re.findall(
+                r"^\s*-\s*(Normal attributes|Vitality|Wisdom|Willpower)\s+×\s*([0-9]+(?:\.[0-9]+)?)\b",
+                active_stack.group("body"),
+                re.IGNORECASE | re.MULTILINE,
+            ):
+                facts.append(
+                    MechanicalFact(
+                        entity_id=entity_id,
+                        field=multiplier_fields[label.casefold()],
+                        value=value,
+                        status=MechanicalStatus.CURRENT,
+                        source_path=source_path,
+                        grounding_sha=self.canon.snapshot.sha,
+                        note=(
+                            "Copied verbatim from the explicitly labelled active "
+                            "percentage stack in Section 1; no percentage conversion "
+                            "or stat arithmetic was performed."
+                        ),
+                    )
+                )
+
         if re.search(
             r"per-level bonuses of the B-grade\s+\[[^\]]+\]\s*\([^)]*\)\s*are not established",
             attributes_plain,

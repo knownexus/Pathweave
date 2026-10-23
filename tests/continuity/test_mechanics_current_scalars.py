@@ -44,11 +44,24 @@ The values below remain the last exact pre-timeskip snapshot and must not be tre
 |---|---:|
 | Strength | 42,313 |
 
+Historical note only: Normal attributes ×9.99 was never a current active stack.
+
 **Persistent equipment-derived attributes (last explicitly confirmed; not revoked during the timeskip):**
 
 - Strength +8,462
 - Agility +10,103
 - Willpower +10,302 — **+60,217 total**, the current System equipment cap.
+
+**Active percentage stack after the Aeon True Blessing:**
+
+- Normal attributes ×1.55
+- Vitality ×1.65
+- Wisdom ×1.56
+- Willpower ×1.56 (additive percentage modifiers expressed as final multipliers).
+
+**Per-level progression used to reconcile this total:**
+
+- Old progression text.
 
 ### 1.3 Transcendent abilities (confirmed count: 9 — examples)
 
@@ -123,6 +136,38 @@ class CurrentScalarMechanicsTests(unittest.TestCase):
         )
         self.assertEqual(report.disposition, ValidationDisposition.BLOCK)
         self.assertEqual(report.issues[0].code, "MECHANIC_MISMATCH")
+
+    def test_explicit_active_percentage_stack_is_exposed_as_literal_current_multipliers(self):
+        registry = mechanics()
+        expected = {
+            "Normal attribute multiplier": "1.55",
+            "Vitality multiplier": "1.65",
+            "Wisdom multiplier": "1.56",
+            "Willpower multiplier": "1.56",
+        }
+        for field, value in expected.items():
+            fact = registry.fact("PHILL", field)
+            self.assertIsNotNone(fact)
+            self.assertEqual(fact.status, MechanicalStatus.CURRENT)
+            self.assertEqual(fact.value, value)
+            self.assertIn("no percentage conversion", fact.note)
+
+    def test_active_multiplier_parser_is_scoped_to_explicit_active_stack(self):
+        fact = mechanics().fact("PHILL", "Normal attribute multiplier")
+        self.assertEqual(fact.value, "1.55")
+        self.assertNotEqual(fact.value, "9.99")
+
+    def test_current_multiplier_can_be_validated(self):
+        report = DeterministicValidator(
+            graph(), KnowledgeMatrix(), mechanics=mechanics()
+        ).validate(
+            DraftContract(
+                mechanical_assertions=(
+                    MechanicalAssertion("PHILL", "Vitality multiplier", 1.65),
+                )
+            )
+        )
+        self.assertEqual(report.disposition, ValidationDisposition.PASS)
 
 
 if __name__ == "__main__":
