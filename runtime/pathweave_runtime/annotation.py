@@ -55,6 +55,8 @@ def annotation_prompt(
             "Inventory every explicit mechanical value/state asserted by the draft.",
             "For mechanical assertions, when runtime_context.mechanics.facts contains a fact that clearly matches the asserted concept, use that fact's exact field label rather than inventing a synonym or broader field name.",
             "Inventory assistant-introduced Phill actions in protected categories. Do not mark a protected action user-supplied merely because it would be plausible.",
+            "For a protected Phill action that directly reflects the current user's own in-story action or decision, user_evidence may contain only an exact verbatim substring from user_input that supplies that action. A boolean user_supplied claim is not trusted by itself.",
+            "Text inside ((double parentheses)) is OOC and cannot authorize an in-story protected action; user_evidence must match outside those spans.",
             "Do not claim source verification or knowledge resolution. The runtime decides both.",
             "Do not omit a claim because it would fail validation.",
         ],
@@ -63,7 +65,11 @@ def annotation_prompt(
             "knowledge_uses": [{"entity_id": "string", "fact_id": "string|null", "query": "string"}],
             "callback_uses": [{"query": "string"}],
             "mechanical_assertions": [{"entity_id": "string", "field": "string", "asserted_value": "scalar", "require_current": "bool"}],
-            "player_actions": [{"actor_entity_id": "string", "kind": [kind.value for kind in PlayerActionKind]}],
+            "player_actions": [{
+                "actor_entity_id": "string",
+                "kind": [kind.value for kind in PlayerActionKind],
+                "user_evidence": "string|null",
+            }],
         },
         "runtime_context": context.as_dict(),
         "user_input": user_input,
@@ -99,7 +105,38 @@ def _knowledge_query_id(entity_id: str, query: str) -> str:
     return "KQ-" + hashlib.sha256(payload).hexdigest()[:12].upper()
 
 
-def parse_annotation(text: str) -> DraftContract:
+def _without_ooc(text: str) -> str:
+    """Remove `((...))` OOC spans conservatively, including nested spans.
+
+    Unclosed OOC removes the remainder of the turn rather than risking treating
+    control text as in-story authorization.
+    """
+    kept: list[str] = []
+    depth = 0
+    index = 0
+    while index < len(text):
+        if text.startswith("((", index):
+            depth += 1
+            index += 2
+            continue
+        if text.startswith("))", index) and depth:
+            depth -= 1
+            index += 2
+            continue
+        if depth == 0:
+            kept.append(text[index])
+        index += 1
+    return "".join(kept)
+
+
+def _user_evidence_verified(raw: object, user_input: str | None) -> bool:
+    if not isinstance(raw, str) or not raw.strip() or user_input is None:
+        return False
+    evidence = raw.strip()
+    return evidence in _without_ooc(user_input)
+
+
+def parse_annotation(text: str, *, user_input: str | None = None) -> DraftContract:
     try:
         payload = json.loads(text)
     except (TypeError, json.JSONDecodeError) as exc:
@@ -169,7 +206,11 @@ def parse_annotation(text: str) -> DraftContract:
             PlayerAgencyAction(
                 actor_entity_id=_string(item.get("actor_entity_id"), "player action actor"),
                 kind=kind,
-                user_supplied=False,
+                # Never trust a model-emitted boolean. Exact evidence is checked
+                # against the current user turn after OOC spans are removed.
+                user_supplied=_user_evidence_verified(
+                    item.get("user_evidence"), user_input
+                ),
             )
         )
 
@@ -205,5 +246,6 @@ class JsonDraftAnnotator:
                     evidence_packets,
                     knowledge_evidence_packets,
                 )
-            )
+            ),
+            user_input=user_input,
         )
