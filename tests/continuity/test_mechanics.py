@@ -68,6 +68,8 @@ MIRA_STATS = """# Mira
 | Profession | [Naturalist Field Alchemist] — Level 349 |
 | Bloodline | None |
 
+**Current level status:** Race/Class/Profession **349/349/349** remains the last and current confirmed ASCENDANT state. Mira deliberately remained at the C-grade ceiling through Floors 81–94, and no B-grade evolution is established.
+
 ### 1.2 Path skills — [The Living Hunt]
 
 | Skill | Rarity (as originally listed) | Function |
@@ -77,6 +79,30 @@ MIRA_STATS = """# Mira
 ## SECTION 2 — Chronological Progression Log
 Old history.
 """
+
+MIRA_STATS_WITHOUT_SHARED_GRADE = """# Mira
+
+## SECTION 1 — Current Mechanical State (live canon)
+
+### 1.1 Identity and progression
+
+| Field | Value |
+|---|---|
+| Race | [Wood Elf (C)] — Level 349 |
+| Class | [Huntress of the Living Wilds] — Level 349 |
+| Profession | [Naturalist Field Alchemist] — Level 349 |
+
+### 1.2 Path skills — [The Living Hunt]
+No grade statement.
+
+## SECTION 2 — Chronological Progression Log
+Old history.
+"""
+
+MIRA_STATS_WITH_MISMATCHED_SHARED_GRADE = MIRA_STATS.replace(
+    "Race/Class/Profession **349/349/349**",
+    "Race/Class/Profession **348/349/349**",
+)
 
 
 class FakeSnapshot:
@@ -91,11 +117,15 @@ class FakeSnapshot:
             raise FileNotFoundError(path) from exc
 
 
-def registry(entity_ids: tuple[str, ...] = ("PHILL",)):
+def registry(
+    entity_ids: tuple[str, ...] = ("PHILL",),
+    *,
+    mira_stats: str = MIRA_STATS,
+):
     files = {
         "control/branch_registry.yaml": REGISTRY,
         "canons/ASCENDANT/02_Phill_Stat_Sheet.md": PHILL_STATS,
-        "canons/ASCENDANT/02b_Mira_Stat_Sheet.md": MIRA_STATS,
+        "canons/ASCENDANT/02b_Mira_Stat_Sheet.md": mira_stats,
     }
     canon = CanonAccess.resolve(FakeSnapshot(files))
     return MechanicsCompiler(canon).compile(entity_ids)
@@ -133,12 +163,33 @@ class MechanicsTests(unittest.TestCase):
             MechanicalStatus.CURRENT,
         )
 
-    def test_literal_grade_markers_expose_narrow_grade_scalars(self):
+    def test_literal_or_explicit_shared_grade_markers_expose_narrow_grade_scalars(self):
         mechanics = registry(("PHILL", "MIRA"))
         self.assertEqual(mechanics.fact("PHILL", "Race grade").value, "C-grade")
         self.assertEqual(mechanics.fact("PHILL", "Class grade").value, "B-grade")
         self.assertEqual(mechanics.fact("MIRA", "Race grade").value, "C-grade")
+        self.assertEqual(mechanics.fact("MIRA", "Class grade").value, "C-grade")
+        self.assertEqual(mechanics.fact("MIRA", "Profession grade").value, "C-grade")
+        self.assertIn(
+            "no grade inference",
+            mechanics.fact("MIRA", "Class grade").note,
+        )
+
+    def test_shared_grade_is_not_inferred_without_explicit_status_sentence(self):
+        mechanics = registry(
+            ("MIRA",), mira_stats=MIRA_STATS_WITHOUT_SHARED_GRADE
+        )
+        self.assertEqual(mechanics.fact("MIRA", "Race grade").value, "C-grade")
         self.assertIsNone(mechanics.fact("MIRA", "Class grade"))
+        self.assertIsNone(mechanics.fact("MIRA", "Profession grade"))
+
+    def test_stale_shared_grade_sentence_is_rejected_when_levels_do_not_match_table(self):
+        mechanics = registry(
+            ("MIRA",), mira_stats=MIRA_STATS_WITH_MISMATCHED_SHARED_GRADE
+        )
+        self.assertEqual(mechanics.fact("MIRA", "Race grade").value, "C-grade")
+        self.assertIsNone(mechanics.fact("MIRA", "Class grade"))
+        self.assertIsNone(mechanics.fact("MIRA", "Profession grade"))
 
     def test_current_level_scalar_mechanical_match_passes(self):
         report = DeterministicValidator(

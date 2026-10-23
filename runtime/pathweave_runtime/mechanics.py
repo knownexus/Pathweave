@@ -118,6 +118,11 @@ def _two_column_table(text: str, first_header: str, second_header: str) -> tuple
     return ()
 
 
+def _fact_exists(facts: list[MechanicalFact], field: str) -> bool:
+    key = _field_key(field)
+    return any(_field_key(fact.field) == key for fact in facts)
+
+
 class MechanicsRegistry:
     def __init__(self, facts: tuple[MechanicalFact, ...] = ()):
         self.facts = facts
@@ -153,6 +158,7 @@ class MechanicsCompiler:
             return ()
         source_path = f"{self.canon.canon_path}/{relative_path}"
         facts: list[MechanicalFact] = []
+        progression_levels: dict[str, str] = {}
 
         identity = _subsection(current, "1.1")
         for field, value in _two_column_table(identity, "Field", "Value"):
@@ -176,6 +182,7 @@ class MechanicsCompiler:
             if folded_field in {"race", "class", "profession"}:
                 level = re.search(r"\bLevel\s+([0-9,]+)\b", value, re.IGNORECASE)
                 if level:
+                    progression_levels[folded_field] = level.group(1).replace(",", "")
                     facts.append(
                         MechanicalFact(
                             entity_id=entity_id,
@@ -229,6 +236,49 @@ class MechanicsCompiler:
                                 "Normalized only the explicit '(X)' race-grade marker "
                                 "from the current Race row to 'X-grade'; no evolution "
                                 "or progression inference was performed."
+                            ),
+                        )
+                    )
+
+        # Some authoritative sheets state one current grade ceiling for all three
+        # progression tracks in prose even when the Class/Profession table rows do
+        # not repeat the grade marker. Accept that statement only when its literal
+        # Race/Class/Profession levels exactly agree with the current table. This
+        # avoids inferring grade from a level number or trusting stale prose.
+        current_plain = _plain(current)
+        shared_grade = re.search(
+            r"Current level status:\s*Race/Class/Profession\s+"
+            r"([0-9,]+)/([0-9,]+)/([0-9,]+)\s+remains\s+the\s+last\s+and\s+current\s+"
+            r"confirmed\b[^.]*\.\s*[^.]*\b([A-Z])-grade ceiling\b",
+            current_plain,
+            re.IGNORECASE,
+        )
+        if shared_grade:
+            stated_levels = tuple(
+                shared_grade.group(index).replace(",", "") for index in (1, 2, 3)
+            )
+            table_levels = tuple(
+                progression_levels.get(name) for name in ("race", "class", "profession")
+            )
+            if table_levels == stated_levels:
+                grade = f"{shared_grade.group(4).upper()}-grade"
+                for field in ("Race grade", "Class grade", "Profession grade"):
+                    if _fact_exists(facts, field):
+                        continue
+                    facts.append(
+                        MechanicalFact(
+                            entity_id=entity_id,
+                            field=field,
+                            value=grade,
+                            status=MechanicalStatus.CURRENT,
+                            source_path=source_path,
+                            grounding_sha=self.canon.snapshot.sha,
+                            note=(
+                                "Copied from the explicit current-level-status statement "
+                                "that Race/Class/Profession remain at the stated grade "
+                                "ceiling, after verifying its three literal levels match "
+                                "the current table; no grade inference from level numbers "
+                                "was performed."
                             ),
                         )
                     )
