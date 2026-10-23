@@ -5,7 +5,9 @@ from dataclasses import dataclass
 import re
 
 from .canon import CanonAccess
+from .characters import CharacterBundle, CharacterBundleCompiler, SourceExcerpt
 from .entities import IdentityGraph, UnknownIdentity, academy_cover_graph
+from .ledger import LedgerEntry, pending_story_entries
 
 
 @dataclass(frozen=True)
@@ -17,6 +19,10 @@ class SceneContext:
     participants_raw: str | None
     participant_entity_ids: tuple[str, ...]
     active_scopes: tuple[str, ...]
+    global_authority_excerpts: tuple[SourceExcerpt, ...] = ()
+    global_anti_drift: tuple[str, ...] = ()
+    pending_story_overrides: tuple[LedgerEntry, ...] = ()
+    character_bundles: tuple[CharacterBundle, ...] = ()
 
     def as_dict(self) -> dict[str, object]:
         return {
@@ -29,6 +35,14 @@ class SceneContext:
                 "participant_entity_ids": list(self.participant_entity_ids),
                 "active_scopes": list(self.active_scopes),
             },
+            "global_authority_excerpts": [
+                source.as_dict() for source in self.global_authority_excerpts
+            ],
+            "global_anti_drift": list(self.global_anti_drift),
+            "pending_story_overrides": [
+                entry.as_dict() for entry in self.pending_story_overrides
+            ],
+            "characters": [bundle.as_dict() for bundle in self.character_bundles],
         }
 
 
@@ -94,6 +108,27 @@ class SceneContextCompiler:
                         except UnknownIdentity:
                             continue
 
+        try:
+            ledger_text = self.canon.live_ledger()
+        except FileNotFoundError:
+            ledger_text = ""
+        pending = pending_story_entries(
+            ledger_text,
+            source=(
+                f"{self.canon.canon_path}/11_LIVE_SESSION_LEDGER.md"
+                f"@{self.canon.snapshot.sha}"
+            ),
+        )
+
+        bundle_compiler = CharacterBundleCompiler(
+            self.canon, graph, active_scopes=scopes
+        )
+        global_sources = bundle_compiler.global_authority_sources()
+        bundles = tuple(
+            bundle_compiler.compile(entity_id, include_global_authority=False)
+            for entity_id in sorted(participant_ids)
+        )
+
         return SceneContext(
             grounding_sha=self.canon.snapshot.sha,
             canon_id=self.canon.canon_id,
@@ -102,4 +137,8 @@ class SceneContextCompiler:
             participants_raw=participants_raw,
             participant_entity_ids=tuple(sorted(participant_ids)),
             active_scopes=scopes,
+            global_authority_excerpts=global_sources,
+            global_anti_drift=bundle_compiler.global_anti_drift(),
+            pending_story_overrides=pending,
+            character_bundles=bundles,
         )

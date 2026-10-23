@@ -48,6 +48,7 @@ class IdentityGraph:
     records: dict[str, EntityRecord] = field(default_factory=dict)
     _canonical_labels: dict[str, str] = field(default_factory=dict)
     _aliases: dict[tuple[str | None, str], set[str]] = field(default_factory=dict)
+    _alias_display: dict[tuple[str | None, str], str] = field(default_factory=dict)
 
     def add_entity(self, record: EntityRecord) -> None:
         if record.entity_id in self.records and self.records[record.entity_id] != record:
@@ -62,12 +63,19 @@ class IdentityGraph:
         self._canonical_labels[label] = record.entity_id
 
     def add_alias(
-        self, label: str, entity_id: str, *, scope: str | None = None, source: str | None = None
+        self,
+        label: str,
+        entity_id: str,
+        *,
+        scope: str | None = None,
+        source: str | None = None,
     ) -> None:
         if entity_id not in self.records:
             raise UnknownIdentity(f"cannot bind alias to unknown entity: {entity_id}")
         normalized_scope = _key(scope) if scope else None
-        self._aliases.setdefault((normalized_scope, _key(label)), set()).add(entity_id)
+        key = (normalized_scope, _key(label))
+        self._aliases.setdefault(key, set()).add(entity_id)
+        self._alias_display.setdefault(key, label.strip())
 
     def resolve(self, label: str, *, scope: str | None = None) -> EntityRecord:
         normalized = _key(label)
@@ -118,8 +126,9 @@ class IdentityGraph:
         normalized_scope = _key(scope) if scope else None
         for (binding_scope, label), entity_ids in self._aliases.items():
             if binding_scope == normalized_scope:
+                display = self._alias_display.get((binding_scope, label), label)
                 for entity_id in entity_ids:
-                    yield AliasBinding(label=label, entity_id=entity_id, scope=scope)
+                    yield AliasBinding(label=display, entity_id=entity_id, scope=scope)
 
 
 def _strip_md(value: str) -> str:

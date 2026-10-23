@@ -10,18 +10,29 @@ explicit runtime input with provenance. Canon authority remains defined by
 
 ## Current slice
 
-The first implementation provides:
+The implementation currently provides:
 
 - pinned Git snapshot reads;
 - deterministic `branch_registry.yaml` resolution;
 - an identity/personhood graph with scoped aliases;
 - extraction of the Academy cover identities from the existing cover index;
-- a minimal current-scene compiler;
+- PENDING-ledger parsing that separates story-delta candidates from coverage
+  repairs and PARTIAL sync summaries;
+- provenance-bearing character runtime bundles built from current authority
+  safeguards and current character mirrors;
+- explicit anti-drift constraints extracted only from canon text;
+- a compact scene-context compiler that deduplicates global authority excerpts
+  instead of repeating them once per active character;
 - continuity regression tests.
 
 Scoped aliases are deliberate. `Charlie`, for example, is an Academy cover for
 Jake Thayne but is also used elsewhere in canon for unrelated entities. A cover
-name therefore must not become a global alias.
+name therefore must not become a global alias. For the same reason, scoped
+aliases alone are not strong enough to attribute a PENDING ledger fact to a real
+person when the alias could collide with another entity.
+
+Coverage-repair PENDING entries are evidence-state records, not story facts, and
+are never emitted as story override candidates.
 
 ## Running the tests
 
@@ -31,13 +42,13 @@ From the repository root:
 python -m unittest discover -s tests/continuity -p 'test_*.py'
 ```
 
-The package is intentionally standard-library-only for this initial slice.
+The package is intentionally standard-library-only for this initial phase.
 
 ## Next slices
 
-1. PENDING-ledger override extraction.
-2. Character runtime bundles with source locators and anti-drift rules.
-3. Relationship and per-character knowledge resolution.
-4. Callback/provenance retrieval.
-5. Deterministic and semantic continuity validation.
-6. Generation/regeneration orchestration.
+1. Relationship-specific runtime resolution beyond the global relationship lock.
+2. Per-character knowledge states (`KNOWN`, `UNKNOWN`, `UNRESOLVED`).
+3. Callback/provenance retrieval through existing Pathweave indexes.
+4. Deterministic continuity validation.
+5. Semantic characterization/relationship validation.
+6. Generation/regeneration orchestration and runtime receipts.

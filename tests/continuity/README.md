@@ -2,17 +2,25 @@
 
 These tests turn observed Pathweave drift into permanent executable checks.
 
-The initial suite focuses on deterministic identity handling because alias and
-personhood errors have repeatedly cascaded into relationship/personality drift.
+The suite currently focuses on deterministic identity handling, PENDING-state
+classification, and construction of compact character/scene runtime packets.
 
 Current cases verify that:
 
 - Academy cover names are the same people as their real identities;
 - cover aliases are scoped rather than globally replacing unrelated names;
+- alias display labels retain their canonical capitalization;
 - a non-independent projection resolves to its origin person;
 - current-scene compilation deduplicates real names and cover names;
-- canon selection comes from `branch_registry.yaml`.
+- canon selection comes from `branch_registry.yaml`;
+- coverage-repair PENDING entries are not treated as story overrides;
+- PARTIAL sync summaries are not treated as direct story overrides;
+- character bundles retain source provenance and explicit anti-drift constraints;
+- an ambiguous cover alias alone cannot assign a PENDING fact to the wrong real
+  person;
+- global Character Bible / Relationship Map safeguards are emitted once per scene
+  rather than duplicated in every character bundle.
 
 As later runtime layers land, add regressions for known-information repetition,
-knowledge leakage, relationship regression, player agency, mechanics, and
-character caricature.
+knowledge leakage, relationship regression, player agency, mechanics, unsupported
+callbacks, and long-scene character caricature.
