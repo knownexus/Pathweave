@@ -26,6 +26,7 @@ This directory contains the executable continuity layer between Pathweave's GitH
 - resolved knowledge is injected back into the retry scene packet with its winning provenance/precedence so generator, annotator, validator and semantic critic share the same state;
 - semantic critic interface plus strict JSON review contract, including the same PENDING bodies, active-cover context, save-state and mechanics registry used by generation; the reviewer evaluates drift across the bounded `session_tail` plus the current draft rather than only line-by-line;
 - provider-neutral model adapter with separate `generate`, `annotate` and `critic` purposes;
+- optional OpenAI Responses API examples under `runtime/examples/`, including strict Structured Outputs for annotation/critic roles, disabled response storage, and an independent blind-exchange runner; these examples do not add an SDK dependency to the continuity core;
 - `PathweaveRuntime` end-to-end assembly from one pinned `CanonAccess`;
 - local CLI with a subprocess model bridge and fail-closed exit statuses;
 - scene-packet diagnostics (`--context-stats`) reporting exact compact-JSON size, source-family character load, counts and largest contributors without changing selection;
@@ -47,7 +48,7 @@ PENDING story entries override stale long-term canon only for the exact facts th
 
 Narrative generation is gated on the actual rule-source authorities being present in the scene packet. For ASCENDANT this means `project_session_rules`, `core_roleplay_rules`, and `communication_knowledge_invariants`; setting a boolean completeness flag without those pinned sources is insufficient.
 
-The recent session tail is runtime evidence, not a new canon file. It is chronological, includes the current user turn, and defaults to 40 messages (about 20 ordinary exchanges). Later user corrections/instructions in the tail control the exact session facts they explicitly change. OOC text remains OOC. Only emitted assistant output is recorded; drafts rejected by deterministic validation, unresolved retrieval, or bounded failure never enter later model context. The semantic critic is explicitly instructed to evaluate portrayal and relationship drift across `session_tail + draft`, allowing repeated one-note behavior to be flagged even when each isolated line might be individually plausible.
+The recent session tail is runtime evidence, not a new canon file. It is chronological, includes the current user turn, and defaults to 40 messages (about 20 ordinary exchanges). Later user corrections/instructions in the tail control the session facts they explicitly change. OOC text remains OOC. Only emitted assistant output is recorded; drafts rejected by deterministic validation, unresolved retrieval, or bounded failure never enter later model context. The semantic critic is explicitly instructed to evaluate portrayal and relationship drift across `session_tail + draft`, allowing repeated one-note behavior to be flagged even when each isolated line might be individually plausible.
 
 `PathweaveSession` defaults to requiring a re-ground after 16 emitted assistant turns, or earlier when the host marks a major scene/location boundary. A refresh accepts an already-verified `CanonAccess`, builds the replacement runtime first, and swaps only after successful assembly. The bounded live tail is preserved by default—even when the new verified snapshot has the same SHA—so re-reading authority never discards unsynced local conversation. A failed refresh leaves the previous verified runtime and tail untouched.
 
@@ -156,4 +157,3 @@ Regression specs live at `tests/continuity/cases/historical_drift.json`; held-ou
 1. Run both the regression and held-out exchange against candidate model/prompt configurations and record raw response JSONL plus scored reports.
 2. Continue auditing `MECHANIC_UNRESOLVED` cases, adding resolution only where the current authoritative stat/mechanics files state an exact value without calculation or inference.
 3. Use `--context-stats` plus model evals to test any proposed context pruning; do not trim relationship/anti-drift context merely because it is repetitive.
-4. Add an optional provider package/bridge example outside the standard-library continuity core.
