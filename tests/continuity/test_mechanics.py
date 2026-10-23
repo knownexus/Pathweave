@@ -55,6 +55,29 @@ The values below remain the last exact pre-timeskip snapshot and must not be tre
 Old history.
 """
 
+MIRA_STATS = """# Mira
+
+## SECTION 1 — Current Mechanical State (live canon)
+
+### 1.1 Identity and progression
+
+| Field | Value |
+|---|---|
+| Race | [Wood Elf (C)] — Level 349 |
+| Class | [Huntress of the Living Wilds] — Level 349 |
+| Profession | [Naturalist Field Alchemist] — Level 349 |
+| Bloodline | None |
+
+### 1.2 Path skills — [The Living Hunt]
+
+| Skill | Rarity (as originally listed) | Function |
+|---|---|---|
+| [Living Trail] | Epic | Tracks living beings. |
+
+## SECTION 2 — Chronological Progression Log
+Old history.
+"""
+
 
 class FakeSnapshot:
     def __init__(self, files: dict[str, str]):
@@ -68,13 +91,14 @@ class FakeSnapshot:
             raise FileNotFoundError(path) from exc
 
 
-def registry():
+def registry(entity_ids: tuple[str, ...] = ("PHILL",)):
     files = {
         "control/branch_registry.yaml": REGISTRY,
         "canons/ASCENDANT/02_Phill_Stat_Sheet.md": PHILL_STATS,
+        "canons/ASCENDANT/02b_Mira_Stat_Sheet.md": MIRA_STATS,
     }
     canon = CanonAccess.resolve(FakeSnapshot(files))
-    return MechanicsCompiler(canon).compile(("PHILL",))
+    return MechanicsCompiler(canon).compile(entity_ids)
 
 
 def identity_graph():
@@ -95,6 +119,31 @@ class MechanicsTests(unittest.TestCase):
             mechanics.fact("PHILL", "Stable demonstrated cognition threads").value,
             "1,024",
         )
+
+    def test_explicit_identity_rows_expose_exact_level_scalars_without_calculation(self):
+        mechanics = registry(("PHILL", "MIRA"))
+        self.assertEqual(mechanics.fact("PHILL", "Race level").value, "346")
+        self.assertEqual(mechanics.fact("PHILL", "Class level").value, "350")
+        self.assertEqual(mechanics.fact("PHILL", "Profession level").value, "343")
+        self.assertEqual(mechanics.fact("MIRA", "Race level").value, "349")
+        self.assertEqual(mechanics.fact("MIRA", "Class level").value, "349")
+        self.assertEqual(mechanics.fact("MIRA", "Profession level").value, "349")
+        self.assertEqual(
+            mechanics.fact("MIRA", "Class level").status,
+            MechanicalStatus.CURRENT,
+        )
+
+    def test_current_level_scalar_mechanical_match_passes(self):
+        report = DeterministicValidator(
+            identity_graph(), KnowledgeMatrix(), mechanics=registry()
+        ).validate(
+            DraftContract(
+                mechanical_assertions=(
+                    MechanicalAssertion("PHILL", "Class level", 350),
+                )
+            )
+        )
+        self.assertEqual(report.disposition, ValidationDisposition.PASS)
 
     def test_current_mechanical_match_passes(self):
         report = DeterministicValidator(

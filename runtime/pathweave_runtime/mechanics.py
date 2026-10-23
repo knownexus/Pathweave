@@ -149,6 +149,30 @@ class MechanicsCompiler:
                 )
             )
 
+            # Annotators naturally inventory an explicit statement such as
+            # "Class level 350" as a scalar field. Preserve that exact scalar
+            # without requiring them to reproduce the full class-name row. This
+            # is substring extraction from the authoritative row, not arithmetic
+            # or a derived progression calculation.
+            if field.casefold() in {"race", "class", "profession"}:
+                level = re.search(r"\bLevel\s+([0-9,]+)\b", value, re.IGNORECASE)
+                if level:
+                    facts.append(
+                        MechanicalFact(
+                            entity_id=entity_id,
+                            field=f"{field} level",
+                            value=level.group(1),
+                            status=MechanicalStatus.CURRENT,
+                            source_path=source_path,
+                            grounding_sha=self.canon.snapshot.sha,
+                            note=(
+                                "Extracted verbatim from the explicit 'Level N' token "
+                                "in the current identity/progression row; no arithmetic "
+                                "or progression inference was performed."
+                            ),
+                        )
+                    )
+
         attributes = _subsection(current, "1.2")
         if re.search(r"last exact.*snapshot", attributes, re.IGNORECASE | re.DOTALL):
             for field, value in _two_column_table(attributes, "Attribute", "Current value"):
