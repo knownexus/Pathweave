@@ -4,6 +4,7 @@ from __future__ import annotations
 from dataclasses import dataclass, field, replace
 from enum import Enum
 import hashlib
+import json
 from typing import Protocol
 
 from .annotation import AnnotationError, DraftAnnotator
@@ -50,6 +51,7 @@ class CandidateGenerator(Protocol):
 @dataclass(frozen=True)
 class AttemptReceipt:
     attempt: int
+    context_sha256: str
     candidate_sha256: str
     deterministic_disposition: str
     deterministic_issue_codes: tuple[str, ...]
@@ -60,6 +62,7 @@ class AttemptReceipt:
     def as_dict(self) -> dict[str, object]:
         return {
             "attempt": self.attempt,
+            "context_sha256": self.context_sha256,
             "candidate_sha256": self.candidate_sha256,
             "deterministic_disposition": self.deterministic_disposition,
             "deterministic_issue_codes": list(self.deterministic_issue_codes),
@@ -102,6 +105,17 @@ class GenerationOutcome:
 
 def _candidate_hash(text: str) -> str:
     return hashlib.sha256(text.encode("utf-8")).hexdigest()
+
+
+def _context_hash(context: SceneContext) -> str:
+    """Hash the exact creative/annotation context without storing its prose."""
+    payload = json.dumps(
+        context.as_dict(include_anti_drift=False),
+        ensure_ascii=False,
+        sort_keys=True,
+        separators=(",", ":"),
+    )
+    return hashlib.sha256(payload.encode("utf-8")).hexdigest()
 
 
 def _deterministic_feedback(report: ValidationReport) -> tuple[str, ...]:
@@ -168,6 +182,7 @@ class GenerationOrchestrator:
     def _receipt(
         self,
         attempt: int,
+        runtime_context: SceneContext,
         candidate: GenerationCandidate,
         validation: ValidationReport,
         semantic: SemanticCriticReport | None,
@@ -176,6 +191,7 @@ class GenerationOrchestrator:
     ) -> AttemptReceipt:
         return AttemptReceipt(
             attempt=attempt,
+            context_sha256=_context_hash(runtime_context),
             candidate_sha256=_candidate_hash(candidate.text),
             deterministic_disposition=validation.disposition.value,
             deterministic_issue_codes=tuple(issue.code for issue in validation.issues),
@@ -334,6 +350,7 @@ class GenerationOrchestrator:
                     receipts.append(
                         self._receipt(
                             attempt,
+                            runtime_context,
                             candidate,
                             validation,
                             None,
@@ -368,6 +385,7 @@ class GenerationOrchestrator:
                 receipts.append(
                     self._receipt(
                         attempt,
+                        runtime_context,
                         candidate,
                         validation,
                         None,
@@ -419,6 +437,7 @@ class GenerationOrchestrator:
                 receipts.append(
                     self._receipt(
                         attempt,
+                        runtime_context,
                         candidate,
                         validation,
                         None,
@@ -438,6 +457,7 @@ class GenerationOrchestrator:
             receipts.append(
                 self._receipt(
                     attempt,
+                    runtime_context,
                     candidate,
                     validation,
                     semantic,
