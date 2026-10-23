@@ -10,6 +10,7 @@ from dataclasses import dataclass
 
 from .context import SceneContext
 from .entities import IdentityGraph
+from .ledger import LedgerEntry
 
 
 @dataclass(frozen=True)
@@ -208,5 +209,50 @@ def validate_scene_context(
                 f"Mechanical fact belongs to non-participant {fact.entity_id}.",
                 f"{fact.entity_id}:{fact.field}",
             )
+
+    expected_ledger_source = (
+        f"{context.canon_path}/11_LIVE_SESSION_LEDGER.md@{expected_sha}"
+    )
+    seen_pending: dict[str, tuple[str, str, str, str, str | None]] = {}
+
+    def check_pending(entry: LedgerEntry, location: str) -> None:
+        if entry.source != expected_ledger_source:
+            issue(
+                "PENDING_PROVENANCE_MISMATCH",
+                (
+                    f"PENDING entry {entry.entry_id} at {location} is sourced from "
+                    f"{entry.source or '<missing>'}; expected {expected_ledger_source}."
+                ),
+                entry.entry_id,
+            )
+        signature = (
+            entry.title,
+            entry.status,
+            entry.kind,
+            entry.body,
+            entry.source,
+        )
+        previous = seen_pending.get(entry.entry_id)
+        if previous is None:
+            seen_pending[entry.entry_id] = signature
+        elif previous != signature:
+            issue(
+                "PENDING_ENTRY_CONFLICT",
+                (
+                    f"PENDING entry {entry.entry_id} has inconsistent projections "
+                    "inside the compiled scene packet."
+                ),
+                entry.entry_id,
+            )
+
+    for entry in context.pending_story_overrides:
+        check_pending(entry, "pending_story_overrides")
+    for bundle in context.character_bundles:
+        for entry in bundle.pending_overrides:
+            check_pending(entry, f"character:{bundle.entity_id}")
+    for relationship in context.relationships:
+        pair = f"{relationship.left_id}<->{relationship.right_id}"
+        for entry in relationship.pending_overrides:
+            check_pending(entry, f"relationship:{pair}")
 
     return ContextInvariantReport(tuple(issues))

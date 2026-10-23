@@ -19,6 +19,7 @@ from pathweave_runtime.context_invariants import (
 )
 from pathweave_runtime.entities import EntityRecord, IdentityGraph
 from pathweave_runtime.knowledge import KnowledgeAssertion, KnowledgeMatrix, KnowledgeState
+from pathweave_runtime.ledger import LedgerEntry
 from pathweave_runtime.mechanics import MechanicalFact, MechanicalStatus, MechanicsRegistry
 from pathweave_runtime.relationships import RelationshipBundle
 from pathweave_runtime.rules import RuntimeRulesBundle
@@ -26,10 +27,27 @@ from pathweave_runtime.session import PathweaveRuntime, RuntimeAssemblyError
 
 
 SHA = "a" * 40
+LEDGER_SOURCE = f"canons/ASCENDANT/11_LIVE_SESSION_LEDGER.md@{SHA}"
 
 
 def source(authority: str, path: str, *, sha: str = SHA, text: str = "x") -> SourceExcerpt:
     return SourceExcerpt(path=path, grounding_sha=sha, authority=authority, text=text)
+
+
+def pending(
+    *,
+    entry_id: str = "ALT-CP-TEST-001",
+    body: str = "**Status:** PENDING\n- Phill knows the fixture fact.",
+    source_path: str | None = LEDGER_SOURCE,
+) -> LedgerEntry:
+    return LedgerEntry(
+        entry_id=entry_id,
+        title="Fixture pending delta",
+        status="PENDING",
+        body=body,
+        kind="checkpoint",
+        source=source_path,
+    )
 
 
 def graph() -> IdentityGraph:
@@ -221,6 +239,30 @@ class ContextInvariantTests(unittest.TestCase):
         )
         report = validate_scene_context(context, graph())
         self.assertIn("COVER_WITHOUT_ACTIVE_ALIAS", {item.code for item in report.issues})
+
+    def test_pending_entry_must_come_from_pinned_live_ledger(self):
+        context = replace(
+            valid_context(),
+            pending_story_overrides=(pending(source_path="canons/ASCENDANT/11_LIVE_SESSION_LEDGER.md@stale"),),
+        )
+        report = validate_scene_context(context, graph())
+        self.assertIn("PENDING_PROVENANCE_MISMATCH", {item.code for item in report.issues})
+
+    def test_pending_entry_projections_must_be_identical(self):
+        first = pending()
+        second = pending(body="**Status:** PENDING\n- Contradictory projection body.")
+        context = valid_context()
+        bundle = replace(
+            context.character_bundles[0],
+            pending_overrides=(second,),
+        )
+        context = replace(
+            context,
+            pending_story_overrides=(first,),
+            character_bundles=(bundle,),
+        )
+        report = validate_scene_context(context, graph())
+        self.assertIn("PENDING_ENTRY_CONFLICT", {item.code for item in report.issues})
 
     def test_runtime_build_fails_before_model_on_context_invariant_error(self):
         dispatcher = Dispatcher()
