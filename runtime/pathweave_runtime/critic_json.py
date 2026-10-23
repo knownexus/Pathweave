@@ -14,6 +14,7 @@ from .generation import GenerationCandidate
 
 
 _MAX_EXCERPT = 2400
+_MAX_CURRENT_STATE = 12000
 
 
 def _clip(value: str, limit: int = _MAX_EXCERPT) -> str:
@@ -33,6 +34,16 @@ def semantic_review_payload(
             "location": context.location,
             "participants": list(context.participant_entity_ids),
         },
+        "current_state": (
+            {
+                "path": context.current_state_source.path,
+                "grounding_sha": context.current_state_source.grounding_sha,
+                "authority": context.current_state_source.authority,
+                "text": _clip(context.current_state_source.text, _MAX_CURRENT_STATE),
+            }
+            if context.current_state_source is not None
+            else None
+        ),
         "session_tail": [turn.as_dict() for turn in context.session_tail],
         "global_anti_drift": list(context.global_anti_drift),
         "characters": [
@@ -100,6 +111,7 @@ def semantic_review_prompt(
         "rules": [
             "Review the draft; do not rewrite it.",
             "Report only meaningful continuity violations supported by the supplied runtime state.",
+            "Treat current_state as the pinned authoritative save-state for the scene endpoint.",
             "Treat session_tail as recent live-session evidence. Later user corrections/instructions in it control the session facts they explicitly change; OOC text is not an in-story event.",
             "Do not invent missing canon or infer character knowledge from AI knowledge.",
             "Established relationships and aliases do not reset personality or familiarity.",

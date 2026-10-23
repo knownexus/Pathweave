@@ -43,6 +43,7 @@ class SceneContext:
     participants_raw: str | None
     participant_entity_ids: tuple[str, ...]
     active_scopes: tuple[str, ...]
+    current_state_source: SourceExcerpt | None = None
     session_tail: tuple[SessionTurn, ...] = ()
     runtime_rules: RuntimeRulesBundle = field(default_factory=RuntimeRulesBundle)
     global_authority_excerpts: tuple[SourceExcerpt, ...] = ()
@@ -64,6 +65,11 @@ class SceneContext:
                 "participant_entity_ids": list(self.participant_entity_ids),
                 "active_scopes": list(self.active_scopes),
             },
+            "current_state": (
+                self.current_state_source.as_dict()
+                if self.current_state_source is not None
+                else None
+            ),
             "session_tail": [turn.as_dict() for turn in self.session_tail],
             "runtime_rules": self.runtime_rules.as_dict(),
             "global_authority_excerpts": [
@@ -130,6 +136,12 @@ class SceneContextCompiler:
 
     def compile(self) -> SceneContext:
         current_state = self.canon.current_state()
+        current_state_source = SourceExcerpt(
+            path=f"{self.canon.canon_path}/00_CURRENT_STATE.md",
+            grounding_sha=self.canon.snapshot.sha,
+            authority="current_state",
+            text=current_state,
+        )
         location = _field(current_state, "When/where")
         participants_raw = _field(current_state, "Who")
         scopes = self._scopes(location)
@@ -192,6 +204,7 @@ class SceneContextCompiler:
             participants_raw=participants_raw,
             participant_entity_ids=ordered_ids,
             active_scopes=scopes,
+            current_state_source=current_state_source,
             runtime_rules=runtime_rules,
             global_authority_excerpts=global_sources,
             global_anti_drift=bundle_compiler.global_anti_drift(),
