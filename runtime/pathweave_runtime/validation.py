@@ -1,0 +1,264 @@
+"""Deterministic continuity validation contracts.
+
+This module validates structured sidecar claims produced alongside narrative text.
+It intentionally does not pretend that regular expressions can fully understand
+free-form prose; semantic draft inspection belongs to the later critic layer.
+"""
+from __future__ import annotations
+
+from dataclasses import dataclass
+from enum import Enum
+
+from .entities import IdentityGraph, IdentityResolutionError
+from .knowledge import KnowledgeMatrix, KnowledgeState
+from .retrieval import RetrievalRouter
+
+
+class ValidationDisposition(str, Enum):
+    PASS = "PASS"
+    RETRIEVE = "RETRIEVE"
+    BLOCK = "BLOCK"
+
+
+class PlayerActionKind(str, Enum):
+    LOW_STAKES_DIALOGUE = "LOW_STAKES_DIALOGUE"
+    LOW_STAKES_ACTION = "LOW_STAKES_ACTION"
+    INNER_THOUGHT = "INNER_THOUGHT"
+    MEANINGFUL_DECISION = "MEANINGFUL_DECISION"
+    STANCE_OR_BOUNDARY_CHANGE = "STANCE_OR_BOUNDARY_CHANGE"
+    EMOTIONAL_DECLARATION = "EMOTIONAL_DECLARATION"
+    CONSENT = "CONSENT"
+    COMMITMENT = "COMMITMENT"
+    SECRET_DISCLOSURE = "SECRET_DISCLOSURE"
+    MAJOR_COMBAT_OR_RISK = "MAJOR_COMBAT_OR_RISK"
+    IMPORTANT_MECHANICS_OR_EQUIPMENT = "IMPORTANT_MECHANICS_OR_EQUIPMENT"
+    RETCON = "RETCON"
+
+
+_PROTECTED_PLAYER_ACTIONS = frozenset(
+    kind
+    for kind in PlayerActionKind
+    if kind not in {PlayerActionKind.LOW_STAKES_DIALOGUE, PlayerActionKind.LOW_STAKES_ACTION}
+)
+
+
+@dataclass(frozen=True)
+class IdentityAssertion:
+    label: str
+    asserted_entity_id: str
+    scope: str | None = None
+
+
+@dataclass(frozen=True)
+class KnowledgeUse:
+    entity_id: str
+    fact_id: str
+
+
+@dataclass(frozen=True)
+class CallbackUse:
+    query: str
+    exact_source_verified: bool = False
+
+
+@dataclass(frozen=True)
+class PlayerAgencyAction:
+    actor_entity_id: str
+    kind: PlayerActionKind
+    user_supplied: bool = False
+
+
+@dataclass(frozen=True)
+class DraftContract:
+    identity_assertions: tuple[IdentityAssertion, ...] = ()
+    knowledge_uses: tuple[KnowledgeUse, ...] = ()
+    callback_uses: tuple[CallbackUse, ...] = ()
+    player_actions: tuple[PlayerAgencyAction, ...] = ()
+
+
+@dataclass(frozen=True)
+class ValidationIssue:
+    code: str
+    disposition: ValidationDisposition
+    message: str
+    subject: str | None = None
+
+    def as_dict(self) -> dict[str, str | None]:
+        return {
+            "code": self.code,
+            "disposition": self.disposition.value,
+            "message": self.message,
+            "subject": self.subject,
+        }
+
+
+@dataclass(frozen=True)
+class ValidationReport:
+    disposition: ValidationDisposition
+    issues: tuple[ValidationIssue, ...]
+
+    @property
+    def emittable(self) -> bool:
+        return self.disposition == ValidationDisposition.PASS
+
+    @property
+    def requires_retrieval(self) -> bool:
+        return self.disposition == ValidationDisposition.RETRIEVE
+
+    def as_dict(self) -> dict[str, object]:
+        return {
+            "disposition": self.disposition.value,
+            "emittable": self.emittable,
+            "requires_retrieval": self.requires_retrieval,
+            "issues": [issue.as_dict() for issue in self.issues],
+        }
+
+
+def _overall(issues: list[ValidationIssue]) -> ValidationDisposition:
+    if any(issue.disposition == ValidationDisposition.BLOCK for issue in issues):
+        return ValidationDisposition.BLOCK
+    if any(issue.disposition == ValidationDisposition.RETRIEVE for issue in issues):
+        return ValidationDisposition.RETRIEVE
+    return ValidationDisposition.PASS
+
+
+class DeterministicValidator:
+    def __init__(
+        self,
+        identity_graph: IdentityGraph,
+        knowledge: KnowledgeMatrix,
+        retrieval: RetrievalRouter | None = None,
+        *,
+        player_entity_id: str = "PHILL",
+    ):
+        self.identity_graph = identity_graph
+        self.knowledge = knowledge
+        self.retrieval = retrieval
+        self.player_entity_id = player_entity_id
+
+    def _validate_identity(
+        self, assertion: IdentityAssertion
+    ) -> ValidationIssue | None:
+        try:
+            resolved = self.identity_graph.person_id(
+                assertion.label, scope=assertion.scope
+            )
+        except IdentityResolutionError:
+            return ValidationIssue(
+                code="IDENTITY_UNRESOLVED",
+                disposition=ValidationDisposition.RETRIEVE,
+                message=(
+                    f"Identity label {assertion.label!r} cannot be resolved in the "
+                    "declared scope; retrieve identity authority before emission."
+                ),
+                subject=assertion.label,
+            )
+        if resolved != assertion.asserted_entity_id:
+            return ValidationIssue(
+                code="IDENTITY_MISMATCH",
+                disposition=ValidationDisposition.BLOCK,
+                message=(
+                    f"{assertion.label!r} resolves to {resolved}, not "
+                    f"{assertion.asserted_entity_id}."
+                ),
+                subject=assertion.label,
+            )
+        return None
+
+    def _validate_knowledge(self, use: KnowledgeUse) -> ValidationIssue | None:
+        state = self.knowledge.state(use.entity_id, use.fact_id)
+        if state == KnowledgeState.KNOWN:
+            return None
+        if state == KnowledgeState.UNKNOWN:
+            return ValidationIssue(
+                code="KNOWLEDGE_LEAK",
+                disposition=ValidationDisposition.BLOCK,
+                message=(
+                    f"{use.entity_id} is explicitly marked UNKNOWN for "
+                    f"{use.fact_id}."
+                ),
+                subject=f"{use.entity_id}:{use.fact_id}",
+            )
+        return ValidationIssue(
+            code="KNOWLEDGE_UNRESOLVED",
+            disposition=ValidationDisposition.RETRIEVE,
+            message=(
+                f"Knowledge state for {use.entity_id}:{use.fact_id} is unresolved; "
+                "retrieve supporting disclosure/participant evidence before emission."
+            ),
+            subject=f"{use.entity_id}:{use.fact_id}",
+        )
+
+    def _validate_callback(self, use: CallbackUse) -> tuple[ValidationIssue, ...]:
+        if self.retrieval is None:
+            return (
+                ValidationIssue(
+                    code="CALLBACK_ROUTER_UNAVAILABLE",
+                    disposition=ValidationDisposition.RETRIEVE,
+                    message="Callback use requires a retrieval router before emission.",
+                    subject=use.query,
+                ),
+            )
+        result = self.retrieval.route(use.query)
+        if not result.provenance_routes and not result.callback_chunks:
+            return (
+                ValidationIssue(
+                    code="CALLBACK_UNROUTED",
+                    disposition=ValidationDisposition.RETRIEVE,
+                    message=(
+                        "No callback/provenance route was found; do not invent the "
+                        "historical event from model memory."
+                    ),
+                    subject=use.query,
+                ),
+            )
+        if result.exact_source_required and not use.exact_source_verified:
+            return (
+                ValidationIssue(
+                    code="EXACT_SOURCE_REQUIRED",
+                    disposition=ValidationDisposition.RETRIEVE,
+                    message=(
+                        "The routed callback is privacy/consent/mechanics/relationship "
+                        "sensitive and requires exact-source verification."
+                    ),
+                    subject=use.query,
+                ),
+            )
+        return ()
+
+    def _validate_player_action(
+        self, action: PlayerAgencyAction
+    ) -> ValidationIssue | None:
+        if action.actor_entity_id != self.player_entity_id:
+            return None
+        if action.kind not in _PROTECTED_PLAYER_ACTIONS:
+            return None
+        if action.user_supplied:
+            return None
+        return ValidationIssue(
+            code="PLAYER_AGENCY_VIOLATION",
+            disposition=ValidationDisposition.BLOCK,
+            message=(
+                f"Generated {action.kind.value} for player-controlled "
+                f"{self.player_entity_id}; this choice must come from the user."
+            ),
+            subject=f"{action.actor_entity_id}:{action.kind.value}",
+        )
+
+    def validate(self, contract: DraftContract) -> ValidationReport:
+        issues: list[ValidationIssue] = []
+        for assertion in contract.identity_assertions:
+            issue = self._validate_identity(assertion)
+            if issue is not None:
+                issues.append(issue)
+        for use in contract.knowledge_uses:
+            issue = self._validate_knowledge(use)
+            if issue is not None:
+                issues.append(issue)
+        for use in contract.callback_uses:
+            issues.extend(self._validate_callback(use))
+        for action in contract.player_actions:
+            issue = self._validate_player_action(action)
+            if issue is not None:
+                issues.append(issue)
+        return ValidationReport(disposition=_overall(issues), issues=tuple(issues))

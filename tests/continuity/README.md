@@ -4,35 +4,35 @@ These tests turn observed Pathweave drift into permanent executable checks.
 
 The suite currently covers deterministic identity handling, PENDING-state
 classification, relationship routing, conservative knowledge state, callback
-routing/guard propagation, and construction of compact character/scene runtime
-packets.
+routing/guard propagation, player-agency locks, deterministic draft validation,
+and construction of compact character/scene runtime packets.
 
 Current cases verify that:
 
-- Academy cover names are the same people as their real identities;
-- cover aliases are scoped rather than globally replacing unrelated names;
-- alias display labels retain their canonical capitalization;
-- a non-independent projection resolves to its origin person;
+- Academy cover names resolve to the same underlying people without becoming
+  global aliases;
+- alias display labels retain canonical capitalization and projections can resolve
+  to their origin person;
 - current-scene compilation deduplicates real names and cover names;
 - canon selection comes from `branch_registry.yaml`;
-- coverage-repair PENDING entries are not treated as story overrides;
-- PARTIAL sync summaries are not treated as direct story overrides;
+- coverage-repair PENDING entries and PARTIAL sync summaries are not treated as
+  story overrides;
 - character bundles retain source provenance and explicit anti-drift constraints;
-- an ambiguous cover alias alone cannot assign a PENDING fact to the wrong real
-  person;
-- global Character Bible / Relationship Map safeguards are emitted once per scene
-  rather than duplicated in every character bundle;
-- relationship-specific map sections are attached only to the relevant active
-  pair;
-- explicit `Knows ...` / `does not know ...` mirror statements produce `KNOWN`
-  and `UNKNOWN`, while missing facts remain `UNRESOLVED`;
-- sensitive callback routing carries its present-authority pointer, callback chunk,
-  exact-source route and knowledge-boundary guard together;
-- callback indexes remain explicitly marked `router_only` / `guard_only` and do
-  not become character knowledge;
-- blank visual separators inside the long callback manifest do not truncate later
-  rows.
+- ambiguous cover aliases cannot assign a PENDING fact to the wrong real person;
+- global Character Bible / Relationship Map safeguards are emitted once per scene;
+- relationship-specific map sections attach only to the relevant active pair;
+- explicit knowledge statements produce `KNOWN` / `UNKNOWN`, with missing facts
+  remaining `UNRESOLVED`;
+- sensitive callback routing carries authority pointers, callback chunks,
+  exact-source routes and knowledge-boundary guards together;
+- callback indexes remain `router_only` / `guard_only`, and blank visual separators
+  do not truncate the long callback manifest;
+- wrong identity assertions and explicit knowledge leaks are hard-blocked;
+- unresolved knowledge and unverified sensitive callbacks request retrieval rather
+  than being guessed;
+- assistant-generated protected Phill actions (including consent) are hard-blocked,
+  while low-stakes or explicitly user-supplied actions pass.
 
-As later runtime layers land, add regressions for generated known-information
-repetition, private-channel leakage, player agency, mechanics, unsupported
-callbacks, and long-scene character caricature.
+Later regressions should add current-mechanics mismatches, semantic character
+caricature, relationship regression, generated known-information repetition, and
+full generation/regeneration behavior.

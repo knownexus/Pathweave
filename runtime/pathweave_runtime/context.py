@@ -77,7 +77,8 @@ class SceneContextCompiler:
             scopes.append("academy")
         return tuple(scopes)
 
-    def _identity_graph(self) -> IdentityGraph:
+    def identity_graph(self) -> IdentityGraph:
+        """Return the same pinned identity graph used by scene compilation."""
         path = "character_sheets/covers/00_COVER_IDENTITIES.md"
         try:
             text = self.canon.read(path)
@@ -92,7 +93,7 @@ class SceneContextCompiler:
         location = _field(current_state, "When/where")
         participants_raw = _field(current_state, "Who")
         scopes = self._scopes(location)
-        graph = self._identity_graph()
+        graph = self.identity_graph()
 
         participant_ids: set[str] = set()
         if participants_raw:

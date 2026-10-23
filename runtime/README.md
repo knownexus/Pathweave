@@ -12,32 +12,30 @@ explicit runtime input with provenance. Canon authority remains defined by
 
 The implementation currently provides:
 
-- pinned Git snapshot reads;
-- deterministic `branch_registry.yaml` resolution;
-- an identity/personhood graph with scoped aliases;
-- extraction of the Academy cover identities from the existing cover index;
-- PENDING-ledger parsing that separates story-delta candidates from coverage
-  repairs and PARTIAL sync summaries;
-- provenance-bearing character runtime bundles built from current authority
-  safeguards and current character mirrors;
-- explicit anti-drift constraints extracted only from canon text;
-- relationship-specific bundles routed from `03_Relationship_Map.md`, with
-  pair excerpts bounded so large historical sections cannot flood a scene packet;
-- conservative per-character knowledge assertions with explicit `KNOWN`,
-  `UNKNOWN`, and default `UNRESOLVED` states;
-- callback/provenance retrieval over the existing reverse-provenance map,
-  callback manifest and callback knowledge-boundary guard index;
+- pinned Git snapshot reads and deterministic `branch_registry.yaml` resolution;
+- an identity/personhood graph with scoped aliases derived from existing canon;
+- PENDING-ledger classification that separates story deltas from coverage repairs
+  and PARTIAL maintenance summaries;
+- provenance-bearing current character bundles and explicit anti-drift constraints;
+- relationship-specific bundles from `03_Relationship_Map.md`;
+- conservative per-character knowledge assertions with `KNOWN`, `UNKNOWN`, and
+  default `UNRESOLVED` states;
+- callback/provenance routing over the reverse-provenance map, callback manifest
+  and callback knowledge-boundary guard index;
 - propagation of private/consent/mechanics cautions and exact-source requirements
-  without promoting any retrieval index to canon authority or character knowledge;
-- a compact scene-context compiler that deduplicates global authority excerpts
-  instead of repeating them once per active character;
+  without promoting routing indexes to canon authority or character knowledge;
+- a deterministic validation contract for identity assertions, explicit knowledge
+  use, callback source requirements, and player-agency locks;
+- a compact scene-context compiler that deduplicates global authority excerpts;
 - continuity regression tests.
+
+## Safety model
 
 Scoped aliases are deliberate. `Charlie`, for example, is an Academy cover for
 Jake Thayne but is also used elsewhere in canon for unrelated entities. A cover
-name therefore must not become a global alias. For the same reason, scoped
-aliases alone are not strong enough to attribute a PENDING ledger fact to a real
-person when the alias could collide with another entity.
+name therefore must not become a global alias. Scoped aliases alone are also not
+strong enough to attribute a PENDING ledger fact to a real person when the alias
+could collide with another entity.
 
 Coverage-repair PENDING entries are evidence-state records, not story facts, and
 are never emitted as story override candidates.
@@ -47,9 +45,15 @@ statements such as `Knows ...` or `does not know ...` become assertions. Anythin
 not explicitly resolved by the runtime remains `UNRESOLVED`; absence is never
 silently promoted to knowledge.
 
-Retrieval indexes are likewise routers only. A callback hit can identify current
-authority to check, a callback chunk, an exact-source route and a knowledge guard,
-but it cannot itself establish present truth or grant that callback to a character.
+Retrieval indexes are routers only. A callback hit can identify current authority
+to check, a callback chunk, an exact-source route and a knowledge guard, but it
+cannot itself establish present truth or grant that callback to a character.
+
+The deterministic validator consumes a hidden structured sidecar produced beside
+a draft. It can block objective contradictions (wrong identity, explicit
+knowledge leakage, assistant-invented protected Phill choices) or return
+`RETRIEVE` when evidence is unresolved. It does not claim to semantically inspect
+arbitrary prose; that remains the job of the later critic layer.
 
 ## Running the tests
 
@@ -63,8 +67,7 @@ The package is intentionally standard-library-only for this initial phase.
 
 ## Next slices
 
-1. Deterministic continuity validation for identity, explicit knowledge and
-   unsupported state transitions.
-2. Player-agency and mechanics validation contracts.
-3. Semantic characterization/relationship validation.
-4. Generation/regeneration orchestration and runtime receipts.
+1. Current-mechanics extraction and explicit mechanical assertion validation.
+2. Semantic characterization/relationship critic contract.
+3. Generation/regeneration orchestration and runtime receipts.
+4. Evaluation harness over historical drift incidents.
