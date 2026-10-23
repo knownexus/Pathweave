@@ -15,6 +15,7 @@ import subprocess
 import sys
 
 from .canon import CanonAccess, GitSnapshot
+from .context_invariants import validate_scene_context
 from .diagnostics import diagnose_context
 from .generation import GenerationStatus
 from .model_adapter import ModelAdapterError
@@ -126,6 +127,10 @@ def _write_receipt(path: str | None, payload: dict[str, object]) -> None:
     )
 
 
+def _invariant_error(report) -> str:
+    return "; ".join(f"{item.code}: {item.message}" for item in report.issues)
+
+
 def main(argv: list[str] | None = None) -> int:
     args = _parser().parse_args(argv)
     repo = Path(args.repo)
@@ -140,7 +145,14 @@ def main(argv: list[str] | None = None) -> int:
         from .context import SceneContextCompiler
 
         try:
-            context = SceneContextCompiler(canon).compile()
+            compiler = SceneContextCompiler(canon)
+            context = compiler.compile()
+            report = validate_scene_context(context, compiler.identity_graph())
+            if not report.passed:
+                raise RuntimeError(
+                    "compiled scene context failed structural invariants: "
+                    + _invariant_error(report)
+                )
         except (OSError, RuntimeError, ValueError) as exc:
             print(f"pathweave: unable to compile context: {exc}", file=sys.stderr)
             return 2

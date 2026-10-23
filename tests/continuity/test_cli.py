@@ -9,11 +9,13 @@ import subprocess
 import sys
 import tempfile
 import unittest
+from unittest.mock import patch
 
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "runtime"))
 
 from pathweave_runtime.cli import SubprocessModelDispatcher, main
+from pathweave_runtime.context_invariants import ContextInvariantIssue, ContextInvariantReport
 
 
 REGISTRY = """project: Pathweave
@@ -133,6 +135,31 @@ class CliTests(unittest.TestCase):
             payload = json.loads(out.getvalue())
             self.assertEqual(payload["grounding_sha"], sha)
             self.assertTrue(payload["runtime_rules"]["complete"])
+
+    def test_context_only_refuses_structurally_invalid_packet(self):
+        with tempfile.TemporaryDirectory() as directory:
+            repo = Path(directory)
+            make_repo(repo)
+            forced = ContextInvariantReport(
+                (
+                    ContextInvariantIssue(
+                        "CLI_CONTEXT_FAILURE",
+                        "fixture structural failure",
+                        "fixture",
+                    ),
+                )
+            )
+            out = io.StringIO()
+            err = io.StringIO()
+            with patch(
+                "pathweave_runtime.cli.validate_scene_context",
+                return_value=forced,
+            ), redirect_stdout(out), redirect_stderr(err):
+                code = main(["--repo", str(repo), "--context-only"])
+            self.assertEqual(code, 2)
+            self.assertEqual(out.getvalue(), "")
+            self.assertIn("CLI_CONTEXT_FAILURE", err.getvalue())
+            self.assertIn("structural invariants", err.getvalue())
 
     def test_run_mode_executes_generate_annotate_critic_without_emitting_receipt(self):
         with tempfile.TemporaryDirectory() as directory:
