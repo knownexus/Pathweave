@@ -108,7 +108,10 @@ def _currentize_cover_sections(
         and "real identities" in status
     )
     narration_uses_real_name = "narration may now use" in status
-    if not knows_real_identities and not narration_uses_real_name:
+    private_real_names = bool(
+        re.search(r"\bin private (?:they|we) use real names\b", status)
+    )
+    if not knows_real_identities and not narration_uses_real_name and not private_real_names:
         return sections
 
     filtered_sections: list[str] = []
@@ -131,6 +134,13 @@ def _currentize_cover_sections(
             if narration_uses_real_name and "narration in her presence uses" in folded:
                 continue
             if narration_uses_real_name and "narration in their presence uses" in folded:
+                continue
+            if (
+                private_real_names
+                and "none of these are spoken of as" in folded
+                and "in front of" in folded
+                and "retained continuity" in folded
+            ):
                 continue
             kept.append(raw_line)
         block = "\n".join(kept).strip()
