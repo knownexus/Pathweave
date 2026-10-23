@@ -45,6 +45,7 @@ from .retrieval import (
     CallbackChunk, KnowledgeGuard, ProvenanceRoute, RetrievalResult, RetrievalRouter,
 )
 from .rules import RuntimeRulesBundle, RuntimeRulesCompiler
+from .session import PathweaveRuntime, RuntimeAssemblyError
 from .validation import (
     CallbackUse, DeterministicValidator, DraftContract, IdentityAssertion, KnowledgeUse,
     MechanicalAssertion, PlayerActionKind, PlayerAgencyAction, ValidationDisposition,
@@ -63,15 +64,15 @@ __all__ = [
     "KnowledgeSourceExcerpt", "KnowledgeState", "KnowledgeUse", "LedgerEntry",
     "MechanicalAssertion", "MechanicalFact", "MechanicalStatus", "MechanicsCompiler",
     "MechanicsRegistry", "ModelAdapterError", "ModelCandidateGenerator", "ModelDispatcher",
-    "ModelRuntimeAdapter", "PackagePart", "PlayerActionKind", "PlayerAgencyAction",
-    "ProvenanceRoute", "Registry", "RegistryError", "RelationshipBundle",
-    "RelationshipCompiler", "RetrievalResult", "RetrievalRouter", "RuntimeReceipt",
-    "RuntimeRulesBundle", "RuntimeRulesCompiler", "SceneContext", "SceneContextCompiler",
-    "SemanticCategory", "SemanticCritic", "SemanticCriticReport", "SemanticIssue",
-    "SourceExcerpt", "UnknownIdentity", "ValidationDisposition", "ValidationIssue",
-    "ValidationReport", "academy_cover_graph", "annotation_prompt", "callable_dispatcher",
-    "character_index_graph", "generation_payload", "generation_prompt", "load_drift_cases",
-    "normalize_mechanical_value", "parse_annotation", "parse_ledger",
+    "ModelRuntimeAdapter", "PackagePart", "PathweaveRuntime", "PlayerActionKind",
+    "PlayerAgencyAction", "ProvenanceRoute", "Registry", "RegistryError", "RelationshipBundle",
+    "RelationshipCompiler", "RetrievalResult", "RetrievalRouter", "RuntimeAssemblyError",
+    "RuntimeReceipt", "RuntimeRulesBundle", "RuntimeRulesCompiler", "SceneContext",
+    "SceneContextCompiler", "SemanticCategory", "SemanticCritic", "SemanticCriticReport",
+    "SemanticIssue", "SourceExcerpt", "UnknownIdentity", "ValidationDisposition",
+    "ValidationIssue", "ValidationReport", "academy_cover_graph", "annotation_prompt",
+    "callable_dispatcher", "character_index_graph", "generation_payload", "generation_prompt",
+    "load_drift_cases", "normalize_mechanical_value", "parse_annotation", "parse_ledger",
     "parse_semantic_review", "pending_story_entries", "semantic_review_payload",
     "semantic_review_prompt",
 ]
