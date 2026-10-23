@@ -149,12 +149,13 @@ class MechanicsCompiler:
                 )
             )
 
-            # Annotators naturally inventory an explicit statement such as
-            # "Class level 350" as a scalar field. Preserve that exact scalar
-            # without requiring them to reproduce the full class-name row. This
-            # is substring extraction from the authoritative row, not arithmetic
-            # or a derived progression calculation.
-            if field.casefold() in {"race", "class", "profession"}:
+            # Expose only scalar fragments that are literally encoded in the
+            # authoritative progression row. This avoids forcing the annotator to
+            # reproduce a full class/race string when the draft asserts just a
+            # level or grade, while still avoiding arithmetic or progression
+            # inference.
+            folded_field = field.casefold()
+            if folded_field in {"race", "class", "profession"}:
                 level = re.search(r"\bLevel\s+([0-9,]+)\b", value, re.IGNORECASE)
                 if level:
                     facts.append(
@@ -168,6 +169,47 @@ class MechanicsCompiler:
                             note=(
                                 "Extracted verbatim from the explicit 'Level N' token "
                                 "in the current identity/progression row; no arithmetic "
+                                "or progression inference was performed."
+                            ),
+                        )
+                    )
+
+            if folded_field == "class":
+                class_grade = re.search(r"\b([A-Z])-grade\b", value, re.IGNORECASE)
+                if class_grade:
+                    facts.append(
+                        MechanicalFact(
+                            entity_id=entity_id,
+                            field="Class grade",
+                            value=f"{class_grade.group(1).upper()}-grade",
+                            status=MechanicalStatus.CURRENT,
+                            source_path=source_path,
+                            grounding_sha=self.canon.snapshot.sha,
+                            note=(
+                                "Copied from the literal '<letter>-grade' marker in "
+                                "the current Class row; no grade inference was performed."
+                            ),
+                        )
+                    )
+
+            if folded_field == "race":
+                race_grade = re.search(
+                    r"\(([A-Z])\)\s*(?:—|-)\s*Level\b",
+                    value,
+                    re.IGNORECASE,
+                )
+                if race_grade:
+                    facts.append(
+                        MechanicalFact(
+                            entity_id=entity_id,
+                            field="Race grade",
+                            value=f"{race_grade.group(1).upper()}-grade",
+                            status=MechanicalStatus.CURRENT,
+                            source_path=source_path,
+                            grounding_sha=self.canon.snapshot.sha,
+                            note=(
+                                "Normalized only the explicit '(X)' race-grade marker "
+                                "from the current Race row to 'X-grade'; no evolution "
                                 "or progression inference was performed."
                             ),
                         )

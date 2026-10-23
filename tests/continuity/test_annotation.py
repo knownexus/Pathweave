@@ -134,6 +134,13 @@ class AnnotationTests(unittest.TestCase):
         )
         self.assertIn("Do not judge", payload["task"])
         self.assertTrue(any("Do not omit" in rule for rule in payload["rules"]))
+        self.assertTrue(
+            any(
+                "mechanical assertions" in rule.casefold()
+                and "exact field label" in rule.casefold()
+                for rule in payload["rules"]
+            )
+        )
         knowledge_schema = payload["schema"]["knowledge_uses"][0]
         self.assertIn("query", knowledge_schema)
         self.assertIn("null", knowledge_schema["fact_id"])

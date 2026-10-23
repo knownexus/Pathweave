@@ -53,6 +53,7 @@ def annotation_prompt(
             "For each knowledge use, always provide a concise retrieval query describing the fact. Reuse an existing runtime fact_id when one clearly matches; otherwise set fact_id to null and let the runtime derive one.",
             "Inventory every historical callback the draft uses or relies on.",
             "Inventory every explicit mechanical value/state asserted by the draft.",
+            "For mechanical assertions, when runtime_context.mechanics.facts contains a fact that clearly matches the asserted concept, use that fact's exact field label rather than inventing a synonym or broader field name.",
             "Inventory assistant-introduced Phill actions in protected categories. Do not mark a protected action user-supplied merely because it would be plausible.",
             "Do not claim source verification or knowledge resolution. The runtime decides both.",
             "Do not omit a claim because it would fail validation.",

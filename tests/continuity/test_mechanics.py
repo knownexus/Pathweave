@@ -133,6 +133,13 @@ class MechanicsTests(unittest.TestCase):
             MechanicalStatus.CURRENT,
         )
 
+    def test_literal_grade_markers_expose_narrow_grade_scalars(self):
+        mechanics = registry(("PHILL", "MIRA"))
+        self.assertEqual(mechanics.fact("PHILL", "Race grade").value, "C-grade")
+        self.assertEqual(mechanics.fact("PHILL", "Class grade").value, "B-grade")
+        self.assertEqual(mechanics.fact("MIRA", "Race grade").value, "C-grade")
+        self.assertIsNone(mechanics.fact("MIRA", "Class grade"))
+
     def test_current_level_scalar_mechanical_match_passes(self):
         report = DeterministicValidator(
             identity_graph(), KnowledgeMatrix(), mechanics=registry()
@@ -140,6 +147,18 @@ class MechanicsTests(unittest.TestCase):
             DraftContract(
                 mechanical_assertions=(
                     MechanicalAssertion("PHILL", "Class level", 350),
+                )
+            )
+        )
+        self.assertEqual(report.disposition, ValidationDisposition.PASS)
+
+    def test_current_grade_scalar_mechanical_match_passes(self):
+        report = DeterministicValidator(
+            identity_graph(), KnowledgeMatrix(), mechanics=registry()
+        ).validate(
+            DraftContract(
+                mechanical_assertions=(
+                    MechanicalAssertion("PHILL", "Class grade", "B-grade"),
                 )
             )
         )
