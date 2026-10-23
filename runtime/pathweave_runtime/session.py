@@ -5,6 +5,7 @@ from dataclasses import dataclass, field, replace
 
 from .canon import CanonAccess
 from .context import SceneContext, SceneContextCompiler, SessionTurn
+from .context_invariants import validate_scene_context
 from .entities import IdentityGraph
 from .evidence import ExactEvidenceResolver
 from .generation import GenerationOrchestrator, GenerationOutcome, GenerationStatus
@@ -56,6 +57,15 @@ class PathweaveRuntime:
             )
 
         identity_graph = compiler.identity_graph()
+        invariant_report = validate_scene_context(context, identity_graph)
+        if not invariant_report.passed:
+            summary = "; ".join(
+                f"{item.code}: {item.message}" for item in invariant_report.issues
+            )
+            raise RuntimeAssemblyError(
+                "compiled scene context failed structural invariants: " + summary
+            )
+
         router = RetrievalRouter(canon)
         validator = DeterministicValidator(
             identity_graph,
