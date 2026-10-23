@@ -3,8 +3,9 @@
 These tests turn observed Pathweave drift into permanent executable checks.
 
 The suite currently covers deterministic identity handling, PENDING-state
-classification, relationship routing, conservative knowledge state, and
-construction of compact character/scene runtime packets.
+classification, relationship routing, conservative knowledge state, callback
+routing/guard propagation, and construction of compact character/scene runtime
+packets.
 
 Current cases verify that:
 
@@ -24,8 +25,14 @@ Current cases verify that:
 - relationship-specific map sections are attached only to the relevant active
   pair;
 - explicit `Knows ...` / `does not know ...` mirror statements produce `KNOWN`
-  and `UNKNOWN`, while missing facts remain `UNRESOLVED`.
+  and `UNKNOWN`, while missing facts remain `UNRESOLVED`;
+- sensitive callback routing carries its present-authority pointer, callback chunk,
+  exact-source route and knowledge-boundary guard together;
+- callback indexes remain explicitly marked `router_only` / `guard_only` and do
+  not become character knowledge;
+- blank visual separators inside the long callback manifest do not truncate later
+  rows.
 
-As later runtime layers land, add regressions for callback retrieval,
-known-information repetition, private-channel leakage, player agency, mechanics,
-unsupported callbacks, and long-scene character caricature.
+As later runtime layers land, add regressions for generated known-information
+repetition, private-channel leakage, player agency, mechanics, unsupported
+callbacks, and long-scene character caricature.

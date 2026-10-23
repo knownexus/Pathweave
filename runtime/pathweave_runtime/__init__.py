@@ -14,9 +14,17 @@ from .entities import (
 from .knowledge import KnowledgeAssertion, KnowledgeCompiler, KnowledgeMatrix, KnowledgeState
 from .ledger import LedgerEntry, parse_ledger, pending_story_entries
 from .relationships import RelationshipBundle, RelationshipCompiler
+from .retrieval import (
+    CallbackChunk,
+    KnowledgeGuard,
+    ProvenanceRoute,
+    RetrievalResult,
+    RetrievalRouter,
+)
 
 __all__ = [
     "AmbiguousIdentity",
+    "CallbackChunk",
     "CanonAccess",
     "CharacterBundle",
     "CharacterBundleCompiler",
@@ -26,13 +34,17 @@ __all__ = [
     "IdentityResolutionError",
     "KnowledgeAssertion",
     "KnowledgeCompiler",
+    "KnowledgeGuard",
     "KnowledgeMatrix",
     "KnowledgeState",
     "LedgerEntry",
+    "ProvenanceRoute",
     "Registry",
     "RegistryError",
     "RelationshipBundle",
     "RelationshipCompiler",
+    "RetrievalResult",
+    "RetrievalRouter",
     "SceneContext",
     "SceneContextCompiler",
     "SourceExcerpt",

@@ -25,6 +25,10 @@ The implementation currently provides:
   pair excerpts bounded so large historical sections cannot flood a scene packet;
 - conservative per-character knowledge assertions with explicit `KNOWN`,
   `UNKNOWN`, and default `UNRESOLVED` states;
+- callback/provenance retrieval over the existing reverse-provenance map,
+  callback manifest and callback knowledge-boundary guard index;
+- propagation of private/consent/mechanics cautions and exact-source requirements
+  without promoting any retrieval index to canon authority or character knowledge;
 - a compact scene-context compiler that deduplicates global authority excerpts
   instead of repeating them once per active character;
 - continuity regression tests.
@@ -43,6 +47,10 @@ statements such as `Knows ...` or `does not know ...` become assertions. Anythin
 not explicitly resolved by the runtime remains `UNRESOLVED`; absence is never
 silently promoted to knowledge.
 
+Retrieval indexes are likewise routers only. A callback hit can identify current
+authority to check, a callback chunk, an exact-source route and a knowledge guard,
+but it cannot itself establish present truth or grant that callback to a character.
+
 ## Running the tests
 
 From the repository root:
@@ -55,8 +63,8 @@ The package is intentionally standard-library-only for this initial phase.
 
 ## Next slices
 
-1. Callback/provenance retrieval through existing Pathweave indexes.
-2. Knowledge-boundary guard routing for private channels, consent and secrets.
-3. Deterministic continuity validation.
-4. Semantic characterization/relationship validation.
-5. Generation/regeneration orchestration and runtime receipts.
+1. Deterministic continuity validation for identity, explicit knowledge and
+   unsupported state transitions.
+2. Player-agency and mechanics validation contracts.
+3. Semantic characterization/relationship validation.
+4. Generation/regeneration orchestration and runtime receipts.
