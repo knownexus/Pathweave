@@ -16,7 +16,9 @@ from pathweave_runtime.entities import (
     UnknownIdentity,
     academy_cover_graph,
 )
+from pathweave_runtime.knowledge import KnowledgeCompiler, KnowledgeState
 from pathweave_runtime.ledger import parse_ledger, pending_story_entries
+from pathweave_runtime.relationships import RelationshipCompiler
 
 
 REGISTRY = """project: Pathweave
@@ -57,6 +59,12 @@ RELATIONSHIPS = """# Relationship Map
 ## CURRENT RELATIONSHIP INTERPRETATION AND IDENTITY LOCK — applies to every bond
 Vi is Umbra. A cover does not split a person. Umbra and Phill are not a new courtship.
 
+## Phill & Umbra
+**Current status:** established mutually loving partners.
+
+## Phill & Jake Thayne
+**Current status:** best friends and chosen brothers; non-romantic.
+
 ## Older
 Historical material.
 """
@@ -68,10 +76,20 @@ UMBRA_MIRROR = """# Umbra
 - Affection never means automatic agreement.
 
 ## Knowledge boundaries
-- Does not know private wording unless told.
+- Knows Phill has multiple partners.
+- Does not know private partner-chat wording unless told.
 
 ## Cross-relationship continuity guard (current)
 Never reduce the cover to a trope.
+"""
+
+CALEB_MIRROR = """# Caleb Thayne
+
+## Portrayal
+- Calm, observant and dry.
+
+## Knowledge safeguard
+- Caleb **does not know** the later private banana-contract joke.
 """
 
 LEDGER = """# ledger
@@ -174,6 +192,7 @@ class CharacterBundleTests(unittest.TestCase):
             "canons/ASCENDANT/01_Character_Bible.md": BIBLE,
             "canons/ASCENDANT/03_Relationship_Map.md": RELATIONSHIPS,
             "canons/ASCENDANT/character_sheets/current/Umbra_Character_Sheet.md": UMBRA_MIRROR,
+            "canons/ASCENDANT/character_sheets/current/Caleb_Thayne_Character_Sheet.md": CALEB_MIRROR,
         }
         canon = CanonAccess.resolve(FakeSnapshot(files))
         graph = academy_cover_graph(COVERS, source="fixture")
@@ -213,6 +232,60 @@ Jake Thayne learned the blue-door password.
         self.assertEqual(bundle.pending_overrides, ())
 
 
+class RelationshipTests(unittest.TestCase):
+    def test_pair_compiler_uses_relationship_specific_sections(self):
+        files = {
+            "control/branch_registry.yaml": REGISTRY,
+            "canons/ASCENDANT/03_Relationship_Map.md": RELATIONSHIPS,
+            "canons/ASCENDANT/11_LIVE_SESSION_LEDGER.md": LEDGER,
+        }
+        canon = CanonAccess.resolve(FakeSnapshot(files))
+        graph = academy_cover_graph(COVERS, source="fixture")
+        bundles = RelationshipCompiler(canon, graph).compile_for(
+            ("PHILL", "UMBRA", "JAKE_THAYNE")
+        )
+        pairs = {(bundle.left_id, bundle.right_id) for bundle in bundles}
+        self.assertIn(tuple(sorted(("PHILL", "UMBRA"))), pairs)
+        self.assertIn(tuple(sorted(("PHILL", "JAKE_THAYNE"))), pairs)
+        self.assertTrue(all(bundle.excerpts for bundle in bundles))
+
+
+class KnowledgeTests(unittest.TestCase):
+    def test_explicit_known_unknown_and_unresolved_states(self):
+        files = {
+            "control/branch_registry.yaml": REGISTRY,
+            "canons/ASCENDANT/11_LIVE_SESSION_LEDGER.md": LEDGER,
+            "canons/ASCENDANT/character_sheets/current/Umbra_Character_Sheet.md": UMBRA_MIRROR,
+            "canons/ASCENDANT/character_sheets/current/Caleb_Thayne_Character_Sheet.md": CALEB_MIRROR,
+        }
+        canon = CanonAccess.resolve(FakeSnapshot(files))
+        graph = academy_cover_graph(COVERS, source="fixture")
+        compiler = CharacterBundleCompiler(canon, graph, active_scopes=("academy",))
+        matrix = KnowledgeCompiler().compile(
+            (
+                compiler.compile("UMBRA", include_global_authority=False),
+                compiler.compile("CALEB_THAYNE", include_global_authority=False),
+            )
+        )
+        self.assertTrue(
+            any(
+                assertion.entity_id == "UMBRA"
+                and assertion.state == KnowledgeState.KNOWN
+                for assertion in matrix.assertions
+            )
+        )
+        self.assertTrue(
+            any(
+                assertion.entity_id == "CALEB_THAYNE"
+                and assertion.state == KnowledgeState.UNKNOWN
+                for assertion in matrix.assertions
+            )
+        )
+        self.assertEqual(
+            matrix.state("UMBRA", "KF-NOT-PRESENT"), KnowledgeState.UNRESOLVED
+        )
+
+
 class ContextCompilerTests(unittest.TestCase):
     def test_academy_scene_compiles_runtime_packet(self):
         files = {
@@ -228,6 +301,7 @@ class ContextCompilerTests(unittest.TestCase):
             "canons/ASCENDANT/03_Relationship_Map.md": RELATIONSHIPS,
             "canons/ASCENDANT/character_sheets/covers/00_COVER_IDENTITIES.md": COVERS,
             "canons/ASCENDANT/character_sheets/current/Umbra_Character_Sheet.md": UMBRA_MIRROR,
+            "canons/ASCENDANT/character_sheets/current/Caleb_Thayne_Character_Sheet.md": CALEB_MIRROR,
         }
         snapshot = FakeSnapshot(files)
         canon = CanonAccess.resolve(snapshot)
@@ -252,6 +326,8 @@ class ContextCompilerTests(unittest.TestCase):
             {"character_bible", "relationship_map"},
         )
         self.assertTrue(packet.global_anti_drift)
+        self.assertTrue(packet.relationships)
+        self.assertTrue(packet.knowledge.assertions)
         for bundle in packet.character_bundles:
             self.assertNotIn(
                 "character_bible", {source.authority for source in bundle.source_excerpts}

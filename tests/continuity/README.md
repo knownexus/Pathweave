@@ -2,8 +2,9 @@
 
 These tests turn observed Pathweave drift into permanent executable checks.
 
-The suite currently focuses on deterministic identity handling, PENDING-state
-classification, and construction of compact character/scene runtime packets.
+The suite currently covers deterministic identity handling, PENDING-state
+classification, relationship routing, conservative knowledge state, and
+construction of compact character/scene runtime packets.
 
 Current cases verify that:
 
@@ -19,8 +20,12 @@ Current cases verify that:
 - an ambiguous cover alias alone cannot assign a PENDING fact to the wrong real
   person;
 - global Character Bible / Relationship Map safeguards are emitted once per scene
-  rather than duplicated in every character bundle.
+  rather than duplicated in every character bundle;
+- relationship-specific map sections are attached only to the relevant active
+  pair;
+- explicit `Knows ...` / `does not know ...` mirror statements produce `KNOWN`
+  and `UNKNOWN`, while missing facts remain `UNRESOLVED`.
 
-As later runtime layers land, add regressions for known-information repetition,
-knowledge leakage, relationship regression, player agency, mechanics, unsupported
-callbacks, and long-scene character caricature.
+As later runtime layers land, add regressions for callback retrieval,
+known-information repetition, private-channel leakage, player agency, mechanics,
+unsupported callbacks, and long-scene character caricature.

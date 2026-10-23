@@ -11,7 +11,9 @@ from .entities import (
     UnknownIdentity,
     academy_cover_graph,
 )
+from .knowledge import KnowledgeAssertion, KnowledgeCompiler, KnowledgeMatrix, KnowledgeState
 from .ledger import LedgerEntry, parse_ledger, pending_story_entries
+from .relationships import RelationshipBundle, RelationshipCompiler
 
 __all__ = [
     "AmbiguousIdentity",
@@ -22,9 +24,15 @@ __all__ = [
     "GitSnapshot",
     "IdentityGraph",
     "IdentityResolutionError",
+    "KnowledgeAssertion",
+    "KnowledgeCompiler",
+    "KnowledgeMatrix",
+    "KnowledgeState",
     "LedgerEntry",
     "Registry",
     "RegistryError",
+    "RelationshipBundle",
+    "RelationshipCompiler",
     "SceneContext",
     "SceneContextCompiler",
     "SourceExcerpt",

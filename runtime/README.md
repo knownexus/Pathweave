@@ -21,6 +21,10 @@ The implementation currently provides:
 - provenance-bearing character runtime bundles built from current authority
   safeguards and current character mirrors;
 - explicit anti-drift constraints extracted only from canon text;
+- relationship-specific bundles routed from `03_Relationship_Map.md`, with
+  pair excerpts bounded so large historical sections cannot flood a scene packet;
+- conservative per-character knowledge assertions with explicit `KNOWN`,
+  `UNKNOWN`, and default `UNRESOLVED` states;
 - a compact scene-context compiler that deduplicates global authority excerpts
   instead of repeating them once per active character;
 - continuity regression tests.
@@ -34,6 +38,11 @@ person when the alias could collide with another entity.
 Coverage-repair PENDING entries are evidence-state records, not story facts, and
 are never emitted as story override candidates.
 
+Knowledge extraction is intentionally conservative. Only explicit current-mirror
+statements such as `Knows ...` or `does not know ...` become assertions. Anything
+not explicitly resolved by the runtime remains `UNRESOLVED`; absence is never
+silently promoted to knowledge.
+
 ## Running the tests
 
 From the repository root:
@@ -46,9 +55,8 @@ The package is intentionally standard-library-only for this initial phase.
 
 ## Next slices
 
-1. Relationship-specific runtime resolution beyond the global relationship lock.
-2. Per-character knowledge states (`KNOWN`, `UNKNOWN`, `UNRESOLVED`).
-3. Callback/provenance retrieval through existing Pathweave indexes.
-4. Deterministic continuity validation.
-5. Semantic characterization/relationship validation.
-6. Generation/regeneration orchestration and runtime receipts.
+1. Callback/provenance retrieval through existing Pathweave indexes.
+2. Knowledge-boundary guard routing for private channels, consent and secrets.
+3. Deterministic continuity validation.
+4. Semantic characterization/relationship validation.
+5. Generation/regeneration orchestration and runtime receipts.

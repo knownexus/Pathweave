@@ -1,13 +1,15 @@
 """Compile a compact scene packet from pinned canon state."""
 from __future__ import annotations
 
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 import re
 
 from .canon import CanonAccess
 from .characters import CharacterBundle, CharacterBundleCompiler, SourceExcerpt
 from .entities import IdentityGraph, UnknownIdentity, academy_cover_graph
+from .knowledge import KnowledgeCompiler, KnowledgeMatrix
 from .ledger import LedgerEntry, pending_story_entries
+from .relationships import RelationshipBundle, RelationshipCompiler
 
 
 @dataclass(frozen=True)
@@ -23,6 +25,8 @@ class SceneContext:
     global_anti_drift: tuple[str, ...] = ()
     pending_story_overrides: tuple[LedgerEntry, ...] = ()
     character_bundles: tuple[CharacterBundle, ...] = ()
+    relationships: tuple[RelationshipBundle, ...] = ()
+    knowledge: KnowledgeMatrix = field(default_factory=KnowledgeMatrix)
 
     def as_dict(self) -> dict[str, object]:
         return {
@@ -43,6 +47,8 @@ class SceneContext:
                 entry.as_dict() for entry in self.pending_story_overrides
             ],
             "characters": [bundle.as_dict() for bundle in self.character_bundles],
+            "relationships": [bundle.as_dict() for bundle in self.relationships],
+            "knowledge": self.knowledge.as_dict(),
         }
 
 
@@ -90,14 +96,9 @@ class SceneContextCompiler:
 
         participant_ids: set[str] = set()
         if participants_raw:
-            # Canonical names are safe globally.
             for record in graph.records.values():
                 if _contains_label(participants_raw, record.canonical_name):
                     participant_ids.add(record.entity_id)
-
-            # Scoped aliases are only considered when the current scene activates
-            # their scope. This prevents an Academy "Charlie" from globally
-            # shadowing unrelated Charlies in canon.
             for scope in scopes:
                 for binding in graph.aliases_for_scope(scope):
                     if _contains_label(participants_raw, binding.label):
@@ -120,14 +121,17 @@ class SceneContextCompiler:
             ),
         )
 
+        ordered_ids = tuple(sorted(participant_ids))
         bundle_compiler = CharacterBundleCompiler(
             self.canon, graph, active_scopes=scopes
         )
         global_sources = bundle_compiler.global_authority_sources()
         bundles = tuple(
             bundle_compiler.compile(entity_id, include_global_authority=False)
-            for entity_id in sorted(participant_ids)
+            for entity_id in ordered_ids
         )
+        relationships = RelationshipCompiler(self.canon, graph).compile_for(ordered_ids)
+        knowledge = KnowledgeCompiler().compile(bundles)
 
         return SceneContext(
             grounding_sha=self.canon.snapshot.sha,
@@ -135,10 +139,12 @@ class SceneContextCompiler:
             canon_path=self.canon.canon_path,
             location=location,
             participants_raw=participants_raw,
-            participant_entity_ids=tuple(sorted(participant_ids)),
+            participant_entity_ids=ordered_ids,
             active_scopes=scopes,
             global_authority_excerpts=global_sources,
             global_anti_drift=bundle_compiler.global_anti_drift(),
             pending_story_overrides=pending,
             character_bundles=bundles,
+            relationships=relationships,
+            knowledge=knowledge,
         )
