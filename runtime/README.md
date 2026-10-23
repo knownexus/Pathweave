@@ -8,21 +8,26 @@ This directory contains the executable continuity layer between Pathweave's GitH
 - the full pinned `00_CURRENT_STATE.md` carried as first-class save-state authority, including the exact endpoint, active objects/status, knowledge disclosures, open threads and resume instruction;
 - recurring-character identity graph with layered global and scene-scoped aliases;
 - explicit non-person projection invariants such as `Thread Phill is Phill's ... projection, not a separate person`, resolved to the origin person without creating a second relationship subject;
-- PENDING-ledger classification, character/relationship bundles and conservative tri-state knowledge;
+- PENDING-ledger classification, with actual override bodies carried into the scene packet rather than metadata-only markers;
+- character/relationship bundles and conservative tri-state knowledge;
+- explicit PENDING knowledge precedence: only canonical-name statements shaped like `X now knows ...`, `X knows ...`, or `X does not know ...` become high-confidence knowledge deltas; ambiguous cover shorthand remains unresolved;
+- model-facing knowledge payloads containing both raw provenance assertions and a compact effective-state view after precedence resolution;
 - callback routing plus immutable, SHA-256-verified exact transcript evidence;
-- authoritative current-vs-snapshot mechanics without recalculation;
+- authoritative current-vs-snapshot mechanics without recalculation, including explicitly labelled current scalars such as Phill's System equipment attribute cap;
 - mandatory runtime-rule bundles sourced from pinned `00b`, File 07, and ASCENDANT `07a`, with an explicit completeness flag;
 - bounded recent live-session history (`SessionTurn`), visible to generation, annotation and semantic review without promoting it into persistent canon;
 - `PathweaveSession` multi-turn guard with periodic re-ground cadence, explicit scene-boundary blocking, atomic re-pin/refresh and preservation of the bounded unsynced live tail;
 - independent draft annotation so continuity-sensitive claims are extracted from prose by a separate reviewer rather than trusted from the generator;
 - deterministic validation for identity, knowledge, callbacks, mechanics and player agency;
 - automatic evidence-fed regeneration for sensitive callbacks and explicit unresolved knowledge;
-- conservative knowledge retrieval: only an already-explicit `KnowledgeAssertion` can deterministically resolve `KNOWN`/`UNKNOWN`; broader canon/transcript material remains supporting evidence;
-- resolved knowledge is injected back into the retry scene packet so generator, annotator, validator and semantic critic share the same provenance-bearing state;
-- semantic critic interface plus strict JSON review contract;
+- conservative knowledge retrieval: only an effective explicit `KnowledgeAssertion` can deterministically resolve `KNOWN`/`UNKNOWN`; broader canon/transcript material remains supporting evidence;
+- resolved knowledge is injected back into the retry scene packet with its winning provenance/precedence so generator, annotator, validator and semantic critic share the same state;
+- semantic critic interface plus strict JSON review contract, including the same PENDING bodies and save-state used by generation;
 - provider-neutral model adapter with separate `generate`, `annotate` and `critic` purposes;
 - `PathweaveRuntime` end-to-end assembly from one pinned `CanonAccess`;
 - local CLI with a subprocess model bridge and fail-closed exit statuses;
+- scene-packet diagnostics (`--context-stats`) reporting exact compact-JSON size, source-family character load, counts and largest contributors without changing selection;
+- CI reporting of live context composition so context growth is observable before any pruning heuristic is introduced;
 - executable historical drift evaluator with pinned benchmark/authority inputs, bad-vs-corrected paired controls, exact/detection scoring and per-category precision/recall;
 - bounded generation/rewrite orchestration and hash-only runtime receipts.
 
@@ -32,6 +37,8 @@ Aliases are layered, not flattened. Coverage-repair ledger entries are evidence-
 
 `00_CURRENT_STATE.md` is not reduced to a location/participant hint: its pinned bytes travel with the scene packet. Later live-session turns may explicitly change those local facts, but generated prose does not silently rewrite the save-state. This closes a major failure mode where the narrator knew who was present while losing the actual endpoint, hidden objects, active restrictions or resume instruction.
 
+PENDING story entries override stale long-term canon only for the exact facts they change. Their bodies therefore travel with generation, annotation and semantic review. For knowledge, ordinary PENDING prose remains supporting evidence only; deterministic promotion requires an explicit canonical-person knowledge sentence. Winning PENDING knowledge has higher precedence than stale mirror assertions, while equal-authority contradictions remain `UNRESOLVED`. The model packet exposes both source assertions and the effective state so precedence does not need to be reconstructed probabilistically.
+
 Narrative generation is gated on the actual rule-source authorities being present in the scene packet. For ASCENDANT this means `project_session_rules`, `core_roleplay_rules`, and `communication_knowledge_invariants`; setting a boolean completeness flag without those pinned sources is insufficient.
 
 The recent session tail is runtime evidence, not a new canon file. It is chronological, includes the current user turn, and defaults to 40 messages (about 20 ordinary exchanges). Later user corrections/instructions in the tail control the exact session facts they explicitly change. OOC text remains OOC. Only emitted assistant output is recorded; drafts rejected by deterministic validation, unresolved retrieval, or bounded failure never enter later model context.
@@ -39,6 +46,8 @@ The recent session tail is runtime evidence, not a new canon file. It is chronol
 `PathweaveSession` defaults to requiring a re-ground after 16 emitted assistant turns, or earlier when the host marks a major scene/location boundary. A refresh accepts an already-verified `CanonAccess`, builds the replacement runtime first, and swaps only after successful assembly. The bounded live tail is preserved by default—even when the new verified snapshot has the same SHA—so re-reading authority never discards unsynced local conversation. A failed refresh leaves the previous verified runtime and tail untouched.
 
 Identity resolution remains deliberately narrow. Current-sheet names, unambiguous short names, explicit Academy covers and explicit non-person projection statements are deterministic. Looser avatar/projection wording or a plausible nickname does not create a binding. If identity authority is not explicit enough, `IDENTITY_UNRESOLVED` is preferable to invention.
+
+Mechanics follow the same rule: the runtime copies explicit current values and marks explicit historical snapshots, but does not derive totals merely because the arithmetic appears possible. A value such as the System equipment cap is eligible only when the authoritative current section itself labels the value as current.
 
 The production flow is:
 
@@ -49,7 +58,7 @@ pinned current save-state + scene packet + mandatory rules + bounded live-sessio
   → deterministic validator
   → targeted callback / knowledge evidence retrieval when required
   → resolved evidence is fed into a fresh scene packet and regenerated
-  → semantic critic checks the same save-state / tail / character / relationship context
+  → semantic critic checks the same save-state / PENDING / tail / character / relationship context
   → emit or bounded regenerate
   → record only the user turn + emitted assistant reply into the bounded session tail
   → periodically or at a major scene boundary, atomically re-ground before further generation
@@ -71,6 +80,14 @@ From the repository root:
 PYTHONPATH=runtime python -m pathweave_runtime \
   --repo . \
   --context-only
+```
+
+To inspect context composition without altering selection:
+
+```bash
+PYTHONPATH=runtime python -m pathweave_runtime \
+  --repo . \
+  --context-stats
 ```
 
 To run generation through an external model bridge:
@@ -110,13 +127,13 @@ Add `--require-strict` to return exit code `5` unless every bad/corrected pair p
 python -m unittest discover -s tests/continuity -p 'test_*.py'
 ```
 
-The runtime remains standard-library-only. `.github/workflows/continuity_runtime.yml` runs compile checks, the complete continuity regression suite and a context-CLI smoke test on Python 3.11 and 3.12 for feature-branch pushes and relevant pull requests. `tests/continuity/CI.md` documents the executable signal. A committed test is not considered passing until the corresponding workflow succeeds.
+The runtime remains standard-library-only. `.github/workflows/continuity_runtime.yml` runs compile checks, the complete continuity regression suite, a context-CLI smoke test, and live context-composition reporting on Python 3.11/3.12 for feature-branch pushes and relevant pull requests. `tests/continuity/CI.md` documents the executable signal. A committed test is not considered passing until the corresponding workflow succeeds.
 
 Historical regression specs live at `tests/continuity/cases/historical_drift.json`.
 
 ## Next
 
 1. Run the historical eval corpus against candidate model/prompt configurations and record baseline reports.
-2. Audit remaining `MECHANIC_UNRESOLVED` cases and only add targeted resolution where an explicit current stat/mechanics authority can answer without calculation or inference.
-3. Add context-size/source diagnostics and then tune relationship/character selection only if measurements show ensemble packets are bloating.
+2. Continue auditing `MECHANIC_UNRESOLVED` cases, adding resolution only where the current authoritative stat/mechanics files state an exact value without calculation or inference.
+3. Use `--context-stats` plus model evals to test any proposed context pruning; do not trim relationship/anti-drift context merely because it is repetitive.
 4. Add an optional provider package/bridge example outside the standard-library continuity core.
