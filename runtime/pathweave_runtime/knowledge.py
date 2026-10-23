@@ -71,6 +71,38 @@ def _parse_line(entity_name: str, line: str) -> tuple[KnowledgeState, str] | Non
     return None
 
 
+def _parse_active_cover_line(
+    canonical_name: str, line: str
+) -> tuple[KnowledgeState, str] | None:
+    """Parse only explicitly wearer-attributed knowledge from an active cover record.
+
+    Dedicated cover files can contain cross-character facts, so an arbitrary
+    sentence mentioning knowledge is not enough. Accepted subjects are the full
+    canonical wearer name, `Restricted <canonical name>`, or the explicit
+    dedicated-record subject `the wearer`.
+    """
+    text = _plain(line)
+    if not text or text.startswith("#"):
+        return None
+    folded = text.casefold()
+    subjects = (
+        canonical_name.casefold(),
+        f"restricted {canonical_name.casefold()}",
+        "the wearer",
+        "wearer",
+    )
+    for subject in subjects:
+        prefixes = (
+            (f"{subject} now knows ", KnowledgeState.KNOWN),
+            (f"{subject} knows ", KnowledgeState.KNOWN),
+            (f"{subject} does not know ", KnowledgeState.UNKNOWN),
+        )
+        for prefix, state in prefixes:
+            if folded.startswith(prefix):
+                return state, text[len(prefix) :].strip()
+    return None
+
+
 def _parse_pending_line(
     canonical_name: str, line: str
 ) -> tuple[KnowledgeState, str] | None:
@@ -164,10 +196,14 @@ class KnowledgeCompiler:
 
         for bundle in bundles:
             for source in bundle.source_excerpts:
-                if source.authority != "current_character_mirror":
+                if source.authority == "current_character_mirror":
+                    parser = _parse_line
+                elif source.authority == "active_cover_record":
+                    parser = _parse_active_cover_line
+                else:
                     continue
                 for line in source.text.splitlines():
-                    parsed = _parse_line(bundle.canonical_name, line)
+                    parsed = parser(bundle.canonical_name, line)
                     if parsed is None:
                         continue
                     state, statement = parsed
