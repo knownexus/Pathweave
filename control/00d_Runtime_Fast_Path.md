@@ -149,3 +149,9 @@ If a fast route fails, fall back safely:
 - unavailable live GitHub → do not resume or mutate persistent roleplay.
 
 **Shorthand:** authority first, reverse-map/callback route second, smallest exact source third; check knowledge before speaking; pin once, write with a lease, verify what changed.
+
+## Fact-targeted pre-dialogue lookup
+
+For a reply involving established knowledge, preference, relationship or prior event, search the smallest relevant passage at the pinned `GROUNDING_SHA` before drafting. Check current conversation and PENDING ledger changes first; use character/relationship authority and dedicated sheets, then callback index and exact source when necessary. Avoid rereading whole giant files when a targeted excerpt resolves the question. A recent refresh or file fetch alone does not establish that the specific fact was examined.
+
+Before sending, reject drafts that unknowingly re-ask answered questions, borrow someone else's defining preference, erase a shared event, flatten a character to a trope, or give them inaccessible knowledge. Preserve unknowns rather than inventing a canonical answer. Do not add repetitive dialogue explaining checks. Test with Phill's fox association, the four Academy identities, Umbra's established relationship knowledge, Novi's independence, and Jake/Caleb's distinct voices.

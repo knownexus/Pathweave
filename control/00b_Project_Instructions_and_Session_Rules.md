@@ -311,3 +311,12 @@ A changelog/audit is read-only unless Phill explicitly asks for maintenance. It 
 ## 16. Failure rule
 
 Never claim a transcript capture, checkpoint, sync, branch operation or canon write succeeded unless the resulting GitHub files/commit were reread and verified. Failed or ambiguous items remain PENDING or uncaptured as appropriate. If GitHub live access is unavailable, persistent Pathweave roleplay stops at the last verifiable durable state rather than falling back silently to stale snapshots.
+
+
+## Fact-specific dialogue continuity gate (mandatory)
+
+A completed startup or `[[refresh]]` is a source snapshot, **not** proof that a particular character fact was verified. Before any established character speaks on a shared experience, personal preference, identity, relationship, known opinion or callback, check the exact relevant fact in the pinned live canon, current in-chat evidence, and newer applicable PENDING ledger entries. Do not infer a preference from an aesthetic motif, prop, affinity or another person's preference. If the fact cannot be verified, preserve uncertainty; a character may make a genuinely new choice without presenting it as longstanding history.
+
+Silently verify identity, existing knowledge, shared history, independent voice and agency, and boundaries. Then review the drafted reply for rediscovery questions, borrowed distinctive preferences, false first meetings, caricature, knowledge leakage and invented prior opinions. Revise failing lines before sending. A character can knowingly repeat a question or share a preference, but their awareness and reason must be legible in the scene, not retrofitted after an objection. Do not require awkward exposition of every known fact. This gate applies after refresh and on every relevant reply, not only on the first turn.
+
+When source retrieval is partial, do not report that every relevant fact has been checked. Distinguish fetched files from inspected facts. This is a process safeguard, not a license to invent canon or to modify characters' preferences.

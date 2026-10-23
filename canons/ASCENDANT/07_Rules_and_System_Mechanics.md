@@ -245,3 +245,8 @@ Covenant traffic is private to Phill and Artemis. Nearby characters do not hear 
 - Minimal narration needed to resolve acceptance/decline is allowed, but it must not advance unrelated events.
 
 **Scope limit:** This demonstration proves title-bearing Covenant formation with Phill as one of the two parties. It does **not** establish that Phill can create the same relationship entirely between two third parties. A proposed Jake→Villy reversed analogue remained theoretical because Jake explicitly declined current consent.
+
+
+## Dialogue continuity validation (ASCENDANT)
+
+For established characters, apply the fact-specific pre-dialogue and final contradiction gates in `control/00b_Project_Instructions_and_Session_Rules.md` and the targeted retrieval method in `control/00d_Runtime_Fast_Path.md`. Refreshing files does not substitute for verifying the fact at issue. Do not assign preferences from motifs, borrowed character traits, or nearby props; do not have characters unknowingly rediscover established facts. Preserve independent judgment, established knowledge and knowledge walls. If unverified, choose noncommittal dialogue or make a clearly new, independent in-scene choice without claiming an old preference.
