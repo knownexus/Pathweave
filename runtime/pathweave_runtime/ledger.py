@@ -67,6 +67,9 @@ class LedgerEntry:
         return False
 
     def as_dict(self) -> dict[str, object]:
+        # PENDING story entries override stale long-term canon for the exact facts
+        # they change. The body therefore has to travel with the runtime packet;
+        # metadata alone is not enough for generation/annotation to apply it.
         return {
             "entry_id": self.entry_id,
             "title": self.title,
@@ -74,6 +77,7 @@ class LedgerEntry:
             "kind": self.kind,
             "story_override_candidate": self.is_story_override_candidate,
             "source": self.source,
+            "body": self.body,
         }
 
 
