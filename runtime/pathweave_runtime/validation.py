@@ -8,6 +8,7 @@ from __future__ import annotations
 
 from dataclasses import dataclass
 from enum import Enum
+from typing import AbstractSet
 
 from .entities import IdentityGraph, IdentityResolutionError
 from .knowledge import KnowledgeMatrix, KnowledgeState
@@ -194,7 +195,11 @@ class DeterministicValidator:
             subject=f"{use.entity_id}:{use.fact_id}",
         )
 
-    def _validate_callback(self, use: CallbackUse) -> tuple[ValidationIssue, ...]:
+    def _validate_callback(
+        self,
+        use: CallbackUse,
+        verified_callback_queries: AbstractSet[str],
+    ) -> tuple[ValidationIssue, ...]:
         if self.retrieval is None:
             return (
                 ValidationIssue(
@@ -217,7 +222,8 @@ class DeterministicValidator:
                     subject=use.query,
                 ),
             )
-        if result.exact_source_required and not use.exact_source_verified:
+        verified = use.exact_source_verified or use.query in verified_callback_queries
+        if result.exact_source_required and not verified:
             return (
                 ValidationIssue(
                     code="EXACT_SOURCE_REQUIRED",
@@ -288,7 +294,12 @@ class DeterministicValidator:
             subject=f"{action.actor_entity_id}:{action.kind.value}",
         )
 
-    def validate(self, contract: DraftContract) -> ValidationReport:
+    def validate(
+        self,
+        contract: DraftContract,
+        *,
+        verified_callback_queries: AbstractSet[str] = frozenset(),
+    ) -> ValidationReport:
         issues: list[ValidationIssue] = []
         for assertion in contract.identity_assertions:
             issue = self._validate_identity(assertion)
@@ -299,7 +310,7 @@ class DeterministicValidator:
             if issue is not None:
                 issues.append(issue)
         for use in contract.callback_uses:
-            issues.extend(self._validate_callback(use))
+            issues.extend(self._validate_callback(use, verified_callback_queries))
         for assertion in contract.mechanical_assertions:
             issue = self._validate_mechanics(assertion)
             if issue is not None:

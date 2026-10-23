@@ -8,6 +8,7 @@ from typing import Protocol
 
 from .context import SceneContext
 from .critic import SemanticCritic, SemanticCriticReport
+from .evidence import EvidencePacket, ExactEvidenceResolver
 from .validation import (
     DeterministicValidator,
     DraftContract,
@@ -34,6 +35,7 @@ class GenerationRequest:
     context: SceneContext
     attempt: int
     feedback: tuple[str, ...] = ()
+    evidence_packets: tuple[EvidencePacket, ...] = ()
 
 
 class CandidateGenerator(Protocol):
@@ -47,6 +49,7 @@ class AttemptReceipt:
     deterministic_disposition: str
     deterministic_issue_codes: tuple[str, ...]
     semantic_issue_categories: tuple[str, ...]
+    verified_callback_queries: tuple[str, ...] = ()
 
     def as_dict(self) -> dict[str, object]:
         return {
@@ -55,6 +58,7 @@ class AttemptReceipt:
             "deterministic_disposition": self.deterministic_disposition,
             "deterministic_issue_codes": list(self.deterministic_issue_codes),
             "semantic_issue_categories": list(self.semantic_issue_categories),
+            "verified_callback_queries": list(self.verified_callback_queries),
         }
 
 
@@ -81,6 +85,7 @@ class GenerationOutcome:
     receipt: RuntimeReceipt
     validation: ValidationReport | None = None
     semantic: SemanticCriticReport | None = None
+    evidence_packets: tuple[EvidencePacket, ...] = ()
 
     @property
     def emittable(self) -> bool:
@@ -100,7 +105,7 @@ def _semantic_feedback(report: SemanticCriticReport) -> tuple[str, ...]:
 
 
 class GenerationOrchestrator:
-    """Generate, validate, and rewrite while refusing to emit unresolved state."""
+    """Generate, validate, retrieve exact evidence, and rewrite fail-closed."""
 
     def __init__(
         self,
@@ -108,6 +113,7 @@ class GenerationOrchestrator:
         validator: DeterministicValidator,
         *,
         critic: SemanticCritic | None = None,
+        evidence_resolver: ExactEvidenceResolver | None = None,
         max_attempts: int = 3,
     ):
         if max_attempts < 1:
@@ -115,11 +121,72 @@ class GenerationOrchestrator:
         self.generator = generator
         self.validator = validator
         self.critic = critic
+        self.evidence_resolver = evidence_resolver
         self.max_attempts = max_attempts
+
+    def _receipt(
+        self,
+        attempt: int,
+        candidate: GenerationCandidate,
+        validation: ValidationReport,
+        semantic: SemanticCriticReport | None,
+        verified: set[str],
+    ) -> AttemptReceipt:
+        return AttemptReceipt(
+            attempt=attempt,
+            candidate_sha256=_candidate_hash(candidate.text),
+            deterministic_disposition=validation.disposition.value,
+            deterministic_issue_codes=tuple(issue.code for issue in validation.issues),
+            semantic_issue_categories=tuple(
+                issue.category.value for issue in (semantic.issues if semantic else ())
+            ),
+            verified_callback_queries=tuple(sorted(verified)),
+        )
+
+    def _resolve_exact_callbacks(
+        self,
+        candidate: GenerationCandidate,
+        validation: ValidationReport,
+        verified: set[str],
+        packets: list[EvidencePacket],
+    ) -> tuple[bool, tuple[str, ...]]:
+        """Resolve only the deterministic exact-source callback requirement.
+
+        Other RETRIEVE classes (unknown character knowledge, mechanics, missing
+        identity authority, unrouted callback) stay fail-closed for a specialized
+        resolver instead of being papered over here.
+        """
+        codes = {issue.code for issue in validation.issues}
+        if not codes or codes - {"EXACT_SOURCE_REQUIRED"}:
+            return False, ()
+        if self.evidence_resolver is None:
+            return False, ()
+
+        feedback: list[str] = []
+        unresolved = False
+        for use in candidate.contract.callback_uses:
+            if use.exact_source_verified or use.query in verified:
+                continue
+            packet = self.evidence_resolver.resolve(use.query)
+            packets.append(packet)
+            if not packet.exact_source_verified:
+                unresolved = True
+                continue
+            verified.add(use.query)
+            evidence_paths = ", ".join(
+                window.shard_path for window in packet.windows if window.hash_verified
+            )
+            feedback.append(
+                f"EXACT_SOURCE_VERIFIED: {use.query} via {evidence_paths}. "
+                "Use the supplied EvidencePacket; preserve all routed knowledge/consent guards."
+            )
+        return (not unresolved and bool(feedback)), tuple(feedback)
 
     def run(self, context: SceneContext, user_input: str) -> GenerationOutcome:
         feedback: tuple[str, ...] = ()
         receipts: list[AttemptReceipt] = []
+        evidence_packets: list[EvidencePacket] = []
+        verified_callback_queries: set[str] = set()
         last_validation: ValidationReport | None = None
         last_semantic: SemanticCriticReport | None = None
 
@@ -130,23 +197,30 @@ class GenerationOrchestrator:
                     context=context,
                     attempt=attempt,
                     feedback=feedback,
+                    evidence_packets=tuple(evidence_packets),
                 )
             )
-            validation = self.validator.validate(candidate.contract)
+            validation = self.validator.validate(
+                candidate.contract,
+                verified_callback_queries=verified_callback_queries,
+            )
             last_validation = validation
 
             if validation.disposition == ValidationDisposition.RETRIEVE:
                 receipts.append(
-                    AttemptReceipt(
-                        attempt=attempt,
-                        candidate_sha256=_candidate_hash(candidate.text),
-                        deterministic_disposition=validation.disposition.value,
-                        deterministic_issue_codes=tuple(
-                            issue.code for issue in validation.issues
-                        ),
-                        semantic_issue_categories=(),
+                    self._receipt(
+                        attempt, candidate, validation, None, verified_callback_queries
                     )
                 )
+                resolved, retrieval_feedback = self._resolve_exact_callbacks(
+                    candidate,
+                    validation,
+                    verified_callback_queries,
+                    evidence_packets,
+                )
+                if resolved and attempt < self.max_attempts:
+                    feedback = retrieval_feedback
+                    continue
                 receipt = RuntimeReceipt(
                     grounding_sha=context.grounding_sha,
                     canon_id=context.canon_id,
@@ -158,18 +232,13 @@ class GenerationOrchestrator:
                     text=None,
                     receipt=receipt,
                     validation=validation,
+                    evidence_packets=tuple(evidence_packets),
                 )
 
             if validation.disposition == ValidationDisposition.BLOCK:
                 receipts.append(
-                    AttemptReceipt(
-                        attempt=attempt,
-                        candidate_sha256=_candidate_hash(candidate.text),
-                        deterministic_disposition=validation.disposition.value,
-                        deterministic_issue_codes=tuple(
-                            issue.code for issue in validation.issues
-                        ),
-                        semantic_issue_categories=(),
+                    self._receipt(
+                        attempt, candidate, validation, None, verified_callback_queries
                     )
                 )
                 feedback = _deterministic_feedback(validation)
@@ -182,14 +251,8 @@ class GenerationOrchestrator:
             )
             last_semantic = semantic
             receipts.append(
-                AttemptReceipt(
-                    attempt=attempt,
-                    candidate_sha256=_candidate_hash(candidate.text),
-                    deterministic_disposition=validation.disposition.value,
-                    deterministic_issue_codes=tuple(issue.code for issue in validation.issues),
-                    semantic_issue_categories=tuple(
-                        issue.category.value for issue in semantic.issues
-                    ),
+                self._receipt(
+                    attempt, candidate, validation, semantic, verified_callback_queries
                 )
             )
 
@@ -209,6 +272,7 @@ class GenerationOrchestrator:
                 receipt=receipt,
                 validation=validation,
                 semantic=semantic,
+                evidence_packets=tuple(evidence_packets),
             )
 
         receipt = RuntimeReceipt(
@@ -223,4 +287,5 @@ class GenerationOrchestrator:
             receipt=receipt,
             validation=last_validation,
             semantic=last_semantic,
+            evidence_packets=tuple(evidence_packets),
         )
