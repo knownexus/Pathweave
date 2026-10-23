@@ -28,6 +28,9 @@ from .generation import (
     GenerationOutcome, GenerationRequest, GenerationStatus, RuntimeReceipt,
 )
 from .knowledge import KnowledgeAssertion, KnowledgeCompiler, KnowledgeMatrix, KnowledgeState
+from .knowledge_retrieval import (
+    KnowledgeEvidencePacket, KnowledgeEvidenceResolver, KnowledgeSourceExcerpt,
+)
 from .ledger import LedgerEntry, parse_ledger, pending_story_entries
 from .mechanics import (
     MechanicalFact, MechanicalStatus, MechanicsCompiler, MechanicsRegistry,
@@ -51,7 +54,8 @@ __all__ = [
     "GenerationOrchestrator", "GenerationOutcome", "GenerationRequest", "GenerationStatus",
     "GitSnapshot", "IdentityAssertion", "IdentityGraph", "IdentityResolutionError",
     "JsonDraftAnnotator", "JsonSemanticCritic", "KnowledgeAssertion", "KnowledgeCompiler",
-    "KnowledgeGuard", "KnowledgeMatrix", "KnowledgeState", "KnowledgeUse", "LedgerEntry",
+    "KnowledgeEvidencePacket", "KnowledgeEvidenceResolver", "KnowledgeGuard", "KnowledgeMatrix",
+    "KnowledgeSourceExcerpt", "KnowledgeState", "KnowledgeUse", "LedgerEntry",
     "MechanicalAssertion", "MechanicalFact", "MechanicalStatus", "MechanicsCompiler",
     "MechanicsRegistry", "PackagePart", "PlayerActionKind", "PlayerAgencyAction",
     "ProvenanceRoute", "Registry", "RegistryError", "RelationshipBundle",

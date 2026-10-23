@@ -107,12 +107,44 @@ class ValidationTests(unittest.TestCase):
     def test_unresolved_knowledge_demands_retrieval(self):
         report = DeterministicValidator(graph(), matrix()).validate(
             DraftContract(
-                knowledge_uses=(KnowledgeUse("PHILL", "KF-NOT-RESOLVED"),)
+                knowledge_uses=(
+                    KnowledgeUse(
+                        "PHILL", "KF-NOT-RESOLVED", query="Phill knows the old code"
+                    ),
+                )
             )
         )
         self.assertEqual(report.disposition, ValidationDisposition.RETRIEVE)
         self.assertTrue(report.requires_retrieval)
         self.assertEqual(report.issues[0].code, "KNOWLEDGE_UNRESOLVED")
+        self.assertIn("old code", report.issues[0].message)
+
+    def test_runtime_resolved_known_state_can_satisfy_unresolved_fact(self):
+        report = DeterministicValidator(graph(), matrix()).validate(
+            DraftContract(
+                knowledge_uses=(
+                    KnowledgeUse("PHILL", "KF-RUNTIME", query="runtime-resolved fact"),
+                )
+            ),
+            resolved_knowledge_states={
+                ("PHILL", "KF-RUNTIME"): KnowledgeState.KNOWN,
+            },
+        )
+        self.assertEqual(report.disposition, ValidationDisposition.PASS)
+
+    def test_runtime_resolved_unknown_state_blocks(self):
+        report = DeterministicValidator(graph(), matrix()).validate(
+            DraftContract(
+                knowledge_uses=(
+                    KnowledgeUse("PHILL", "KF-RUNTIME", query="private fact"),
+                )
+            ),
+            resolved_knowledge_states={
+                ("PHILL", "KF-RUNTIME"): KnowledgeState.UNKNOWN,
+            },
+        )
+        self.assertEqual(report.disposition, ValidationDisposition.BLOCK)
+        self.assertEqual(report.issues[0].code, "KNOWLEDGE_LEAK")
 
     def test_sensitive_callback_requires_exact_source(self):
         validator = DeterministicValidator(

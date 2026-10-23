@@ -8,7 +8,7 @@ from __future__ import annotations
 
 from dataclasses import dataclass
 from enum import Enum
-from typing import AbstractSet
+from typing import AbstractSet, Mapping
 
 from .entities import IdentityGraph, IdentityResolutionError
 from .knowledge import KnowledgeMatrix, KnowledgeState
@@ -55,6 +55,9 @@ class IdentityAssertion:
 class KnowledgeUse:
     entity_id: str
     fact_id: str
+    # Human-readable retrieval target used only when the fact id is unresolved.
+    # This is a query, not a candidate-supplied claim about the answer.
+    query: str | None = None
 
 
 @dataclass(frozen=True)
@@ -176,8 +179,13 @@ class DeterministicValidator:
             )
         return None
 
-    def _validate_knowledge(self, use: KnowledgeUse) -> ValidationIssue | None:
-        state = self.knowledge.state(use.entity_id, use.fact_id)
+    def _validate_knowledge(
+        self,
+        use: KnowledgeUse,
+        resolved_knowledge_states: Mapping[tuple[str, str], KnowledgeState],
+    ) -> ValidationIssue | None:
+        key = (use.entity_id, use.fact_id)
+        state = resolved_knowledge_states.get(key, self.knowledge.state(*key))
         if state == KnowledgeState.KNOWN:
             return None
         if state == KnowledgeState.UNKNOWN:
@@ -187,12 +195,16 @@ class DeterministicValidator:
                 message=f"{use.entity_id} is explicitly marked UNKNOWN for {use.fact_id}.",
                 subject=f"{use.entity_id}:{use.fact_id}",
             )
+        suffix = (
+            f" Retrieval query: {use.query!r}." if use.query and use.query.strip() else ""
+        )
         return ValidationIssue(
             code="KNOWLEDGE_UNRESOLVED",
             disposition=ValidationDisposition.RETRIEVE,
             message=(
                 f"Knowledge state for {use.entity_id}:{use.fact_id} is unresolved; "
                 "retrieve supporting disclosure/participant evidence before emission."
+                + suffix
             ),
             subject=f"{use.entity_id}:{use.fact_id}",
         )
@@ -301,14 +313,18 @@ class DeterministicValidator:
         contract: DraftContract,
         *,
         verified_callback_queries: AbstractSet[str] = frozenset(),
+        resolved_knowledge_states: Mapping[
+            tuple[str, str], KnowledgeState
+        ] | None = None,
     ) -> ValidationReport:
         issues: list[ValidationIssue] = []
+        knowledge_states = resolved_knowledge_states or {}
         for assertion in contract.identity_assertions:
             issue = self._validate_identity(assertion)
             if issue is not None:
                 issues.append(issue)
         for use in contract.knowledge_uses:
-            issue = self._validate_knowledge(use)
+            issue = self._validate_knowledge(use, knowledge_states)
             if issue is not None:
                 issues.append(issue)
         for use in contract.callback_uses:
