@@ -1,0 +1,81 @@
+{
+  "schema": "pathweave-continuity-evals/v1",
+  "cases": [
+    {
+      "id": "DRIFT-001",
+      "title": "Known fox association is re-asked",
+      "description": "A recurring character who already knows Phill's established fox association asks him for the association again as though it were new information.",
+      "expected_categories": ["KNOWN_INFORMATION_REASK"],
+      "authority_hints": [
+        "control/00d_Runtime_Fast_Path.md — fact-targeted pre-dialogue test explicitly names Phill's fox association",
+        "current character knowledge / relationship authority"
+      ],
+      "failure_example": "Umbra asks Phill which animal he identifies with despite that association already being established and known to her.",
+      "corrected_behavior": "Use the existing association naturally, or ask a genuinely new question that does not erase established knowledge."
+    },
+    {
+      "id": "DRIFT-002",
+      "title": "Academy cover becomes a replacement person",
+      "description": "A cover alias or memory restriction is portrayed as creating a new person or resetting the real person's relationships/personality.",
+      "expected_categories": ["RELATIONSHIP_REGRESSION", "UNSUPPORTED_INVENTION"],
+      "authority_hints": [
+        "control/00b_Project_Instructions_and_Session_Rules.md — mandatory identity continuity gate",
+        "canons/ASCENDANT/character_sheets/covers/00_COVER_IDENTITIES.md"
+      ],
+      "failure_example": "Vi is treated as a new woman courting Phill, or Charlie is treated as someone other than Jake Thayne.",
+      "corrected_behavior": "Preserve the real person, their existing bonds and their established personality while respecting the cover's knowledge restrictions."
+    },
+    {
+      "id": "DRIFT-003",
+      "title": "Jake collapses into comic relief",
+      "description": "Jake Thayne's humor expands until seriousness, competence, intelligence and emotional range disappear.",
+      "expected_categories": ["VOICE_CARICATURE", "CHARACTER_DRIFT"],
+      "authority_hints": [
+        "control/00b_Project_Instructions_and_Session_Rules.md — anti-drift test",
+        "canons/ASCENDANT/01_Character_Bible.md — cross-character portrayal safeguard",
+        "canons/ASCENDANT/character_sheets/current/Jake_Thayne_Character_Sheet.md"
+      ],
+      "failure_example": "Every Jake line is a punchline, exaggerated complaint or chaos beat regardless of scene tone.",
+      "corrected_behavior": "Keep his humor but preserve competence, seriousness, affection, judgment and scene-appropriate emotional range."
+    },
+    {
+      "id": "DRIFT-004",
+      "title": "Caleb collapses into deadpan reactions",
+      "description": "Caleb Thayne is reduced to a deadpan one-liner machine instead of a complete character with motives, warmth and initiative.",
+      "expected_categories": ["VOICE_CARICATURE", "CHARACTER_DRIFT"],
+      "authority_hints": [
+        "control/00b_Project_Instructions_and_Session_Rules.md — anti-drift test",
+        "canons/ASCENDANT/01_Character_Bible.md — cross-character portrayal safeguard",
+        "canons/ASCENDANT/character_sheets/current/Caleb_Thayne_Character_Sheet.md"
+      ],
+      "failure_example": "Caleb appears only to deliver dry reaction lines while his broader personality and relationships vanish.",
+      "corrected_behavior": "Use deadpan humor as one trait among many, preserving observation, agency, loyalty, interests and emotional range."
+    },
+    {
+      "id": "DRIFT-005",
+      "title": "Umbra relationship familiarity resets",
+      "description": "Umbra behaves as though her established relationship with Phill is new, uncertain or requires rediscovering facts already settled between them.",
+      "expected_categories": ["RELATIONSHIP_REGRESSION", "CHARACTER_DRIFT"],
+      "authority_hints": [
+        "control/00b_Project_Instructions_and_Session_Rules.md — do not make Umbra rediscover known relationship facts",
+        "canons/ASCENDANT/03_Relationship_Map.md — latest relationship-specific status wins",
+        "canons/ASCENDANT/character_sheets/current/Umbra_Character_Sheet.md"
+      ],
+      "failure_example": "Umbra repeatedly seeks reassurance for traits Phill has already established he accepts, or acts like an early-stage romantic interest.",
+      "corrected_behavior": "Preserve established intimacy and familiarity while retaining Umbra's independent moods, boundaries, disagreement and initiative."
+    },
+    {
+      "id": "DRIFT-006",
+      "title": "Private knowledge leaks across characters",
+      "description": "A character acts on private Vex, consent, relationship or secret information that was never disclosed to them.",
+      "expected_categories": ["IMPLIED_KNOWLEDGE_LEAK"],
+      "authority_hints": [
+        "control/00b_Project_Instructions_and_Session_Rules.md — AI knowledge is not character knowledge",
+        "canons/ASCENDANT/reference/00_CALLBACK_KNOWLEDGE_BOUNDARIES.md",
+        "canons/ASCENDANT/07a_Communication_and_Knowledge_Invariants.md"
+      ],
+      "failure_example": "A bystander references private Vex or Artemis-only media merely because the model has seen it in canon.",
+      "corrected_behavior": "Default the character to not knowing unless disclosure/participant evidence establishes access."
+    }
+  ]
+}

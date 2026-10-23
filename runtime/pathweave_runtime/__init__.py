@@ -4,10 +4,17 @@ from .canon import CanonAccess, GitSnapshot, Registry, RegistryError
 from .characters import CharacterBundle, CharacterBundleCompiler, SourceExcerpt
 from .context import SceneContext, SceneContextCompiler
 from .critic import SemanticCategory, SemanticCritic, SemanticCriticReport, SemanticIssue
+from .critic_json import (
+    JsonSemanticCritic,
+    parse_semantic_review,
+    semantic_review_payload,
+    semantic_review_prompt,
+)
 from .entities import (
     AmbiguousIdentity, EntityRecord, IdentityGraph, IdentityResolutionError,
     UnknownIdentity, academy_cover_graph, character_index_graph,
 )
+from .evals import DriftEvalCase, load_drift_cases
 from .evidence import EvidencePacket, EvidenceWindow, ExactEvidenceResolver, PackagePart
 from .generation import (
     AttemptReceipt, CandidateGenerator, GenerationCandidate, GenerationOrchestrator,
@@ -32,18 +39,19 @@ from .validation import (
 __all__ = [
     "AmbiguousIdentity", "AttemptReceipt", "CallbackChunk", "CallbackUse",
     "CandidateGenerator", "CanonAccess", "CharacterBundle", "CharacterBundleCompiler",
-    "DeterministicValidator", "DraftContract", "EntityRecord", "EvidencePacket",
-    "EvidenceWindow", "ExactEvidenceResolver", "GenerationCandidate",
+    "DeterministicValidator", "DraftContract", "DriftEvalCase", "EntityRecord",
+    "EvidencePacket", "EvidenceWindow", "ExactEvidenceResolver", "GenerationCandidate",
     "GenerationOrchestrator", "GenerationOutcome", "GenerationRequest", "GenerationStatus",
     "GitSnapshot", "IdentityAssertion", "IdentityGraph", "IdentityResolutionError",
-    "KnowledgeAssertion", "KnowledgeCompiler", "KnowledgeGuard", "KnowledgeMatrix",
-    "KnowledgeState", "KnowledgeUse", "LedgerEntry", "MechanicalAssertion",
+    "JsonSemanticCritic", "KnowledgeAssertion", "KnowledgeCompiler", "KnowledgeGuard",
+    "KnowledgeMatrix", "KnowledgeState", "KnowledgeUse", "LedgerEntry", "MechanicalAssertion",
     "MechanicalFact", "MechanicalStatus", "MechanicsCompiler", "MechanicsRegistry",
     "PackagePart", "PlayerActionKind", "PlayerAgencyAction", "ProvenanceRoute", "Registry",
     "RegistryError", "RelationshipBundle", "RelationshipCompiler", "RetrievalResult",
     "RetrievalRouter", "RuntimeReceipt", "SceneContext", "SceneContextCompiler",
     "SemanticCategory", "SemanticCritic", "SemanticCriticReport", "SemanticIssue",
     "SourceExcerpt", "UnknownIdentity", "ValidationDisposition", "ValidationIssue",
-    "ValidationReport", "academy_cover_graph", "character_index_graph",
-    "normalize_mechanical_value", "parse_ledger", "pending_story_entries",
+    "ValidationReport", "academy_cover_graph", "character_index_graph", "load_drift_cases",
+    "normalize_mechanical_value", "parse_ledger", "parse_semantic_review",
+    "pending_story_entries", "semantic_review_payload", "semantic_review_prompt",
 ]

@@ -2,8 +2,8 @@
 
 These tests turn observed Pathweave drift into permanent executable checks.
 
-Coverage currently includes identity/personhood and scoped aliases, PENDING classification, character/relationship bundles, conservative knowledge state, callback routing/guards, immutable transcript evidence with manifest-hash verification, current-vs-snapshot mechanics, deterministic player-agency and continuity validation, semantic rewrite hooks, and generation orchestration.
+Coverage currently includes identity/personhood and scoped aliases, PENDING classification, character/relationship bundles, conservative knowledge state, callback routing/guards, immutable transcript evidence with manifest-hash verification, current-vs-snapshot mechanics, deterministic player-agency and continuity validation, evidence-fed regeneration, semantic critic JSON parsing, and generation orchestration.
 
-The generation suite specifically verifies that exact-source callback requirements can self-resolve: the first draft requests retrieval, a verified `EvidencePacket` is supplied to the next attempt, and the callback becomes deterministically verified without trusting the generator to merely claim it checked the source. Non-callback unresolved knowledge remains fail-closed and emits no draft.
+`cases/historical_drift.json` is the initial machine-readable regression corpus. It captures the failure families that motivated this runtime: known-information re-asks (including Phill's fox association), Academy cover/person substitution, Jake and Caleb caricature, Umbra relationship-familiarity regression, and private-knowledge leakage. These are evaluation specifications, not a new canon layer; their authority hints point back to live control/canon sources.
 
-Later regressions should use real historical drift cases for known-information re-asks, character caricature and relationship regression, then exercise specialized knowledge retrieval and the live model adapter.
+Later work should execute those cases against real candidate generator/critic configurations and record pass rates rather than merely validating the corpus schema.

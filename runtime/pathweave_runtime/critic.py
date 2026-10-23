@@ -1,4 +1,4 @@
-"""Structured contract for the later semantic continuity critic."""
+"""Structured contract for the semantic continuity critic."""
 from __future__ import annotations
 
 from dataclasses import dataclass
@@ -18,6 +18,7 @@ class SemanticCategory(str, Enum):
     UNSUPPORTED_INVENTION = "UNSUPPORTED_INVENTION"
     IMPLIED_KNOWLEDGE_LEAK = "IMPLIED_KNOWLEDGE_LEAK"
     CALLBACK_MISUSE = "CALLBACK_MISUSE"
+    CRITIC_FAILURE = "CRITIC_FAILURE"
 
 
 @dataclass(frozen=True)
