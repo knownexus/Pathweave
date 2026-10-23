@@ -100,7 +100,11 @@ class FakeRouter:
 
 
 class FakeEvidenceResolver:
+    def __init__(self):
+        self.calls = 0
+
     def resolve(self, query):
+        self.calls += 1
         return EvidencePacket(
             query=query,
             grounding_sha="e" * 40,
@@ -170,12 +174,18 @@ class GenerationTests(unittest.TestCase):
         self.assertIsNone(outcome.text)
         self.assertFalse(outcome.emittable)
 
-    def test_exact_callback_retrieval_self_resolves_then_regenerates(self):
+    def test_exact_callback_retrieval_ignores_candidate_self_certification(self):
         generator = SequenceGenerator(
             [
                 GenerationCandidate(
                     "first",
-                    DraftContract(callback_uses=(CallbackUse("private callback"),)),
+                    DraftContract(
+                        callback_uses=(
+                            CallbackUse(
+                                "private callback", exact_source_verified=True
+                            ),
+                        )
+                    ),
                 ),
                 GenerationCandidate(
                     "source-aware second",
@@ -183,15 +193,17 @@ class GenerationTests(unittest.TestCase):
                 ),
             ]
         )
+        resolver = FakeEvidenceResolver()
         outcome = GenerationOrchestrator(
             generator,
             DeterministicValidator(
                 graph(), KnowledgeMatrix(), retrieval=FakeRouter()
             ),
-            evidence_resolver=FakeEvidenceResolver(),
+            evidence_resolver=resolver,
         ).run(context(), "continue")
         self.assertEqual(outcome.status, GenerationStatus.EMIT)
         self.assertEqual(outcome.text, "source-aware second")
+        self.assertEqual(resolver.calls, 1)
         self.assertEqual(len(outcome.evidence_packets), 1)
         self.assertTrue(generator.requests[1].evidence_packets[0].exact_source_verified)
         self.assertIn("EXACT_SOURCE_VERIFIED", generator.requests[1].feedback[0])

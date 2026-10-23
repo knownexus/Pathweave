@@ -165,7 +165,7 @@ class GenerationOrchestrator:
         feedback: list[str] = []
         unresolved = False
         for use in candidate.contract.callback_uses:
-            if use.exact_source_verified or use.query in verified:
+            if use.query in verified:
                 continue
             packet = self.evidence_resolver.resolve(use.query)
             packets.append(packet)

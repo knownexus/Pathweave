@@ -124,6 +124,20 @@ class ValidationTests(unittest.TestCase):
         self.assertEqual(report.disposition, ValidationDisposition.RETRIEVE)
         self.assertEqual(report.issues[0].code, "EXACT_SOURCE_REQUIRED")
 
+    def test_candidate_cannot_self_certify_exact_source(self):
+        validator = DeterministicValidator(
+            graph(), matrix(), retrieval=FakeRouter(sensitive_result())
+        )
+        report = validator.validate(
+            DraftContract(
+                callback_uses=(
+                    CallbackUse("private callback", exact_source_verified=True),
+                )
+            )
+        )
+        self.assertEqual(report.disposition, ValidationDisposition.RETRIEVE)
+        self.assertEqual(report.issues[0].code, "EXACT_SOURCE_REQUIRED")
+
     def test_generated_player_consent_blocks(self):
         report = DeterministicValidator(graph(), matrix()).validate(
             DraftContract(
@@ -148,7 +162,7 @@ class ValidationTests(unittest.TestCase):
         )
         self.assertEqual(report.disposition, ValidationDisposition.PASS)
 
-    def test_verified_known_contract_passes(self):
+    def test_runtime_registered_verified_contract_passes(self):
         validator = DeterministicValidator(
             graph(), matrix(), retrieval=FakeRouter(sensitive_result())
         )
@@ -158,10 +172,9 @@ class ValidationTests(unittest.TestCase):
                     IdentityAssertion("Charlie", "JAKE_THAYNE", scope="academy"),
                 ),
                 knowledge_uses=(KnowledgeUse("PHILL", "KF-KNOWN"),),
-                callback_uses=(
-                    CallbackUse("private callback", exact_source_verified=True),
-                ),
-            )
+                callback_uses=(CallbackUse("private callback"),),
+            ),
+            verified_callback_queries={"private callback"},
         )
         self.assertEqual(report.disposition, ValidationDisposition.PASS)
         self.assertTrue(report.emittable)

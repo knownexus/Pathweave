@@ -60,6 +60,8 @@ class KnowledgeUse:
 @dataclass(frozen=True)
 class CallbackUse:
     query: str
+    # Legacy compatibility only. Candidate-supplied verification is never trusted;
+    # only runtime-registered verified_callback_queries can satisfy the validator.
     exact_source_verified: bool = False
 
 
@@ -222,7 +224,7 @@ class DeterministicValidator:
                     subject=use.query,
                 ),
             )
-        verified = use.exact_source_verified or use.query in verified_callback_queries
+        verified = use.query in verified_callback_queries
         if result.exact_source_required and not verified:
             return (
                 ValidationIssue(
@@ -230,7 +232,7 @@ class DeterministicValidator:
                     disposition=ValidationDisposition.RETRIEVE,
                     message=(
                         "The routed callback is privacy/consent/mechanics/relationship "
-                        "sensitive and requires exact-source verification."
+                        "sensitive and requires runtime-verified exact-source evidence."
                     ),
                     subject=use.query,
                 ),
