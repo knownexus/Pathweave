@@ -167,6 +167,30 @@ class MechanicsCompiler:
                     )
                 )
 
+        # This value is safe to expose as current only because the authoritative
+        # Section 1 text literally labels it "the current System equipment cap".
+        # The compiler does not sum the individual equipment bonuses itself.
+        equipment_cap = re.search(
+            r"\+([0-9,]+)\s+total,\s+the current System equipment cap",
+            _plain(attributes),
+            re.IGNORECASE,
+        )
+        if equipment_cap:
+            facts.append(
+                MechanicalFact(
+                    entity_id=entity_id,
+                    field="System equipment attribute cap",
+                    value=equipment_cap.group(1),
+                    status=MechanicalStatus.CURRENT,
+                    source_path=source_path,
+                    grounding_sha=self.canon.snapshot.sha,
+                    note=(
+                        "Copied from the explicit 'current System equipment cap' "
+                        "statement in Section 1; no arithmetic was performed."
+                    ),
+                )
+            )
+
         count = re.search(
             r"Transcendent abilities\s*\(confirmed count:\s*([0-9]+)",
             current,
