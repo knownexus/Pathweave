@@ -1,13 +1,10 @@
 # ROOT — 11_LIVE_SESSION_LEDGER
 
 **BRANCH GUARD:** ROOT persistent canon only. Never write ASCENDANT events here and never use ROOT entries to update ASCENDANT.
-
-**Legacy naming note:** this canon was named `MAIN` before the 2026-10-10 story-canon rename. Historical checkpoint/sync/coverage identifiers are preserved unchanged.
-
-**Purpose:** compact active ledger for ROOT. Full ledger history through the CP004 source-recovery repair immediately before Phase-0 normalization is preserved byte-for-byte at `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_CP004_PRE_PHASE0.md` and in Git history.
+**Purpose:** compact active bridge from live ROOT play to durable canon.
+**Prior durable boundary:** exact pre-rotation ledger bytes are archived at `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_SYNC-20261002-003.md`. Older full history remains at `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_CP004_PRE_PHASE0.md`.
 
 ## Ledger Metadata
-
 - Branch ID: `ROOT` (legacy ID: `MAIN`)
 - Last checkpoint ID: `CP-20261002-004`
 - Last successful safe-canon sync ID: `SYNC-20261002-003`
@@ -15,8 +12,7 @@
 - Pending ROOT story checkpoints: `0`
 - Pending coverage-repair items: `2`
 - Pending coverage repairs: `COVERAGE-REPAIR-20261001-003`, `COVERAGE-REPAIR-20261002-001`
-- Resolved by the CP004 recovered ordered export: `COVERAGE-REPAIR-20261002-002`
-- Durable story endpoint: unchanged at Nevermore Floor 95 arrival/start; CP004/SYNC003 were source-recovery maintenance and did not advance the story.
+- Durable story endpoint: Nevermore Floor 95 arrival/start; CP004/SYNC003 did not advance story.
 
 ## Active pending coverage repairs
 
@@ -75,9 +71,3 @@ CP004 records an order-verified recovered export for the CP-20261002-002 → CP-
 ### Remaining uncertainty
 
 This reconstruction verifies the repository's already-recorded maintenance state; it does not manufacture missing literal transcript text. The two older coverage repairs remain unresolved until their required source evidence is supplied and verified normally.
-
----
-
-## Active-ledger invariant
-
-Append future ROOT checkpoints/syncs here. Do not edit the archived pre-Phase-0 ledger except for an explicit forensic correction. PENDING entries override stale long-term canon only for the exact facts they change; MERGED entries do not. Preserve uncertainty rather than reconstructing unsupported material.
