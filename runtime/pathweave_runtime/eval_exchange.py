@@ -37,6 +37,7 @@ class EvalExchangeRequest:
 @dataclass(frozen=True)
 class EvalExchangeResponse:
     request_id: str
+    prompt_sha256: str
     response: str
 
 
@@ -100,6 +101,7 @@ def parse_response_jsonl(text: str) -> tuple[EvalExchangeResponse, ...]:
         if not isinstance(item, dict):
             raise ValueError(f"response line {line_number} must be an object")
         request_id = item.get("request_id")
+        prompt_sha256 = item.get("prompt_sha256")
         response = item.get("response")
         if not isinstance(request_id, str) or not request_id.strip():
             raise ValueError(
@@ -108,12 +110,26 @@ def parse_response_jsonl(text: str) -> tuple[EvalExchangeResponse, ...]:
         request_id = request_id.strip()
         if request_id in seen:
             raise ValueError(f"duplicate response request_id: {request_id}")
+        if (
+            not isinstance(prompt_sha256, str)
+            or len(prompt_sha256.strip()) != 64
+            or any(ch not in "0123456789abcdefABCDEF" for ch in prompt_sha256.strip())
+        ):
+            raise ValueError(
+                f"response line {line_number} has no valid prompt_sha256"
+            )
         if not isinstance(response, str) or not response.strip():
             raise ValueError(
                 f"response line {line_number} has no model response text"
             )
         seen.add(request_id)
-        responses.append(EvalExchangeResponse(request_id, response))
+        responses.append(
+            EvalExchangeResponse(
+                request_id=request_id,
+                prompt_sha256=prompt_sha256.strip().lower(),
+                response=response,
+            )
+        )
     return tuple(responses)
 
 
@@ -131,9 +147,15 @@ def score_exchange_responses(
             raise ValueError(
                 f"duplicate response request_id: {response.request_id}"
             )
-        if response.request_id not in request_by_id:
+        request = request_by_id.get(response.request_id)
+        if request is None:
             raise ValueError(
                 f"response request_id is not in this pinned exchange: {response.request_id}"
+            )
+        if response.prompt_sha256 != request.prompt_sha256:
+            raise ValueError(
+                "response prompt_sha256 does not match the pinned request: "
+                + response.request_id
             )
         response_by_id[response.request_id] = response
 

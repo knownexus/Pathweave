@@ -9,7 +9,8 @@ The exchange preserves the existing evaluator's blind-test guarantees:
 - expected categories, case title/description and correction guidance are not exported;
 - portable request rows omit the internal `failure` / `corrected` variant marker;
 - every prompt carries a SHA-256 digest and an opaque request ID;
-- scoring rejects missing, duplicate or unknown response IDs;
+- response rows must echo both the opaque request ID and the exact prompt SHA-256;
+- scoring rejects missing, duplicate, unknown, wrong-commit or altered-prompt responses;
 - malformed model JSON becomes `CRITIC_FAILURE` rather than silently passing.
 
 ## 1. Export the blind requests
@@ -35,19 +36,19 @@ Send **each `prompt` independently** to the candidate critic model. Do not give 
 
 ## 2. Capture model responses
 
-Write one response row per request:
+Write one response row per request, copying the request ID and prompt hash exactly from the exported row:
 
 ```json
-{"request_id":"EVAL-...","response":"{\"issues\":[{\"category\":\"KNOWN_INFORMATION_REASK\",\"message\":\"...\",\"entity_id\":\"UMBRA\"}]}"}
+{"request_id":"EVAL-...","prompt_sha256":"...","response":"{\"issues\":[{\"category\":\"KNOWN_INFORMATION_REASK\",\"message\":\"...\",\"entity_id\":\"UMBRA\"}]}"}
 ```
 
 `response` is the model's raw JSON-text answer to the exported prompt. An empty pass is:
 
 ```json
-{"request_id":"EVAL-...","response":"{\"issues\":[]}"}
+{"request_id":"EVAL-...","prompt_sha256":"...","response":"{\"issues\":[]}"}
 ```
 
-Order does not matter. Request IDs do.
+Order does not matter. Request IDs and prompt hashes do.
 
 ## 3. Score the returned responses
 
@@ -60,7 +61,7 @@ PYTHONPATH=runtime python -m pathweave_runtime.eval_exchange_cli \
   --require-strict
 ```
 
-The scorer rebuilds the request set from the pinned commit before accepting responses, then uses the same `DriftEvalRunner` result and metric logic as the direct subprocess evaluator.
+The scorer rebuilds the request set from the pinned commit before accepting responses. The opaque request ID is commit-bound, and the echoed prompt hash must match the exact prompt regenerated from that commit. Only then does scoring use the same `DriftEvalRunner` result and metric logic as the direct subprocess evaluator.
 
 `--require-strict` returns exit code `5` unless every bad example receives exactly the expected category set and every corrected control is clean. Setup/exchange errors return `2`.
 

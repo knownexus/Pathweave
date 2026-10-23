@@ -79,6 +79,16 @@ def issue(category: str) -> str:
     )
 
 
+def response_row(request, response: str, *, prompt_sha256: str | None = None) -> str:
+    return json.dumps(
+        {
+            "request_id": request.request_id,
+            "prompt_sha256": prompt_sha256 or request.prompt_sha256,
+            "response": response,
+        }
+    )
+
+
 class EvalExchangeTests(unittest.TestCase):
     def test_export_has_two_blind_requests_with_hashes(self):
         requests = build_exchange_requests(canon(), (case(),))
@@ -107,11 +117,7 @@ class EvalExchangeTests(unittest.TestCase):
                 if request.variant == "failure"
                 else '{"issues":[]}'
             )
-            rows.append(
-                json.dumps(
-                    {"request_id": request.request_id, "response": response}
-                )
-            )
+            rows.append(response_row(request, response))
         parsed = parse_response_jsonl("\n".join(rows) + "\n")
         report = score_exchange_responses(canon(), (item,), parsed)
         self.assertEqual(report.strict_accuracy, 1.0)
@@ -122,12 +128,7 @@ class EvalExchangeTests(unittest.TestCase):
     def test_missing_response_fails_closed(self):
         requests = build_exchange_requests(canon(), (case(),))
         parsed = parse_response_jsonl(
-            json.dumps(
-                {
-                    "request_id": requests[0].request_id,
-                    "response": issue("KNOWN_INFORMATION_REASK"),
-                }
-            )
+            response_row(requests[0], issue("KNOWN_INFORMATION_REASK"))
         )
         with self.assertRaisesRegex(ValueError, "missing eval responses"):
             score_exchange_responses(canon(), (case(),), parsed)
@@ -136,18 +137,38 @@ class EvalExchangeTests(unittest.TestCase):
         request = build_exchange_requests(canon(), (case(),))[0]
         duplicate = "\n".join(
             [
-                json.dumps({"request_id": request.request_id, "response": '{"issues":[]}'}),
-                json.dumps({"request_id": request.request_id, "response": '{"issues":[]}'}),
+                response_row(request, '{"issues":[]}'),
+                response_row(request, '{"issues":[]}'),
             ]
         )
         with self.assertRaisesRegex(ValueError, "duplicate response request_id"):
             parse_response_jsonl(duplicate)
 
         unknown = parse_response_jsonl(
-            json.dumps({"request_id": "EVAL-NOT-MINE", "response": '{"issues":[]}'})
+            json.dumps(
+                {
+                    "request_id": "EVAL-NOT-MINE",
+                    "prompt_sha256": "a" * 64,
+                    "response": '{"issues":[]}',
+                }
+            )
         )
         with self.assertRaisesRegex(ValueError, "not in this pinned exchange"):
             score_exchange_responses(canon(), (case(),), unknown)
+
+    def test_prompt_hash_mismatch_is_rejected_before_scoring(self):
+        requests = build_exchange_requests(canon(), (case(),))
+        rows = [
+            response_row(
+                request,
+                '{"issues":[]}',
+                prompt_sha256="0" * 64 if index == 0 else None,
+            )
+            for index, request in enumerate(requests)
+        ]
+        responses = parse_response_jsonl("\n".join(rows))
+        with self.assertRaisesRegex(ValueError, "prompt_sha256 does not match"):
+            score_exchange_responses(canon(), (case(),), responses)
 
     def test_malformed_model_json_becomes_critic_failure(self):
         item = case()
@@ -155,11 +176,9 @@ class EvalExchangeTests(unittest.TestCase):
         rows = []
         for request in requests:
             rows.append(
-                json.dumps(
-                    {
-                        "request_id": request.request_id,
-                        "response": "not json" if request.variant == "failure" else '{"issues":[]}',
-                    }
+                response_row(
+                    request,
+                    "not json" if request.variant == "failure" else '{"issues":[]}',
                 )
             )
         report = score_exchange_responses(
