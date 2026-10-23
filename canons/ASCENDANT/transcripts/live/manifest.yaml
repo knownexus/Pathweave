@@ -3,16 +3,16 @@
 schema: pathweave-live-capture-manifest/v2
 canon: ASCENDANT
 capture_root: canons/ASCENDANT/transcripts/live/captures
-next_sequence: 40
-total_captures: 3
-total_messages: 50
+next_sequence: 41
+total_captures: 4
+total_messages: 114
 last_capture:
-  id: CAP-ASC-20261023-000039
-  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261023-000039.md
-  sha256: 191435ea6ef0bcf246d38fd28d8c0ef338cca8d6ea7cf78f28a9ac068de028b5
-  message_count: 28
+  id: CAP-ASC-20261024-000040
+  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261024-000040.md
+  sha256: 4aea9090b91b2cf54bfe57624e0bc27170a107f49ad92b7ab1885bf3321ab3e2
+  message_count: 64
   overlap_with_previous: 0
 last_message:
   role: ASSISTANT
-  starts: "I’m checking the live Pathweave transcript procedure first, then I’ll capture this chat exactly if the current interface gives me enough verbatim history to do "
-  ends: "ng the live Pathweave transcript procedure first, then I’ll capture this chat exactly if the current interface gives me enough verbatim history to do it safely."
+  starts: "I’m capturing the recoverable visible tail now and will verify the new immutable capture before I report status."
+  ends: "I’m capturing the recoverable visible tail now and will verify the new immutable capture before I report status."
