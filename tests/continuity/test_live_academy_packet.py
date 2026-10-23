@@ -21,10 +21,13 @@ class LiveAcademyPacketTests(unittest.TestCase):
             CanonAccess.resolve(snapshot, "ASCENDANT")
         ).compile()
 
-    def _cover_text(self, entity_id: str) -> str:
-        bundle = next(
+    def _bundle(self, entity_id: str):
+        return next(
             item for item in self.context.character_bundles if item.entity_id == entity_id
         )
+
+    def _cover_text(self, entity_id: str) -> str:
+        bundle = self._bundle(entity_id)
         cover_sources = [
             source
             for source in bundle.source_excerpts
@@ -32,6 +35,16 @@ class LiveAcademyPacketTests(unittest.TestCase):
         ]
         self.assertEqual(len(cover_sources), 1)
         return cover_sources[0].text
+
+    def _mirror_text(self, entity_id: str) -> str:
+        bundle = self._bundle(entity_id)
+        mirror_sources = [
+            source
+            for source in bundle.source_excerpts
+            if source.authority == "current_character_mirror"
+        ]
+        self.assertEqual(len(mirror_sources), 1)
+        return mirror_sources[0].text
 
     def test_live_scene_is_academy_and_resolves_four_real_people(self):
         self.assertIn("academy", self.context.active_scopes)
@@ -41,9 +54,7 @@ class LiveAcademyPacketTests(unittest.TestCase):
         )
 
     def test_phill_cover_packet_keeps_current_identity_state_and_drops_stale_bleedover(self):
-        bundle = next(
-            item for item in self.context.character_bundles if item.entity_id == "PHILL"
-        )
+        bundle = self._bundle("PHILL")
         cover = self._cover_text("PHILL")
 
         self.assertIn("wearer knows his real name is Phill", cover)
@@ -86,6 +97,24 @@ class LiveAcademyPacketTests(unittest.TestCase):
         # The stale pre-reveal sentence exists in the source file's unselected
         # 'Who knows the truth' section. It must never enter the live packet.
         self.assertNotIn("Jake (Phill) does not", cover)
+
+    def test_live_character_mirrors_keep_positive_distinct_portrayal_anchors(self):
+        jake = self._mirror_text("JAKE_THAYNE")
+        self.assertIn("exceptional alchemist", jake)
+        self.assertIn("elite hunter/archer with his own agency and expertise", jake)
+        self.assertIn("best friend and explicitly brother-like/chosen-family", jake)
+
+        caleb = self._mirror_text("CALEB_THAYNE")
+        self.assertIn("Judge of the Court of Shadows", caleb)
+        self.assertIn("Calm, observant, security-minded and dry", caleb)
+        self.assertIn("Competent first; understated humor", caleb)
+
+        umbra = self._mirror_text("UMBRA")
+        self.assertIn("Founder of the Court of Shadows / Mistress of Shadows", umbra)
+        self.assertIn("Composed, terse, analytical, high-status", umbra)
+        self.assertIn("competitive and actively resistant", umbra)
+        self.assertIn("never means automatic agreement, obedience or loss of agency", umbra)
+        self.assertIn("playful/affectionate in private", umbra)
 
     def test_live_current_state_and_cover_mechanics_agree_on_sealed_combat(self):
         state = self.context.current_state_source.text
