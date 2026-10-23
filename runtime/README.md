@@ -10,10 +10,10 @@ This directory contains the executable continuity layer between Pathweave's GitH
 - explicit non-person projection invariants such as `Thread Phill is Phill's ... projection, not a separate person`, resolved to the origin person without creating a second relationship subject;
 - PENDING-ledger classification, with actual override bodies carried into the scene packet rather than metadata-only markers;
 - character/relationship bundles and conservative tri-state knowledge;
-- explicit PENDING knowledge precedence: only canonical-name statements shaped like `X now knows ...`, `X knows ...`, or `X does not know ...` become high-confidence knowledge deltas; ambiguous cover shorthand remains unresolved;
+- explicit knowledge precedence across current mirrors, active-cover records, `00_CURRENT_STATE.md`, and PENDING ledger deltas; only tightly attributed statements are promoted, while ambiguous cover shorthand and generic group wording remain unresolved;
 - model-facing knowledge payloads containing both raw provenance assertions and a compact effective-state view after precedence resolution;
 - callback routing plus immutable, SHA-256-verified exact transcript evidence;
-- authoritative current-vs-snapshot mechanics without recalculation, including explicitly labelled current scalars such as Phill's System equipment attribute cap;
+- authoritative current-vs-snapshot mechanics without recalculation, including explicitly labelled current scalars such as Phill's System equipment attribute cap and literal `Race/Class/Profession level` values extracted from authoritative `Level N` tokens;
 - mandatory runtime-rule bundles sourced from pinned `00b`, File 07, and ASCENDANT `07a`, with an explicit completeness flag;
 - bounded recent live-session history (`SessionTurn`), visible to generation, annotation and semantic review without promoting it into persistent canon;
 - `PathweaveSession` multi-turn guard with periodic re-ground cadence, explicit scene-boundary blocking, atomic re-pin/refresh and preservation of the bounded unsynced live tail;
@@ -22,13 +22,13 @@ This directory contains the executable continuity layer between Pathweave's GitH
 - automatic evidence-fed regeneration for sensitive callbacks and explicit unresolved knowledge;
 - conservative knowledge retrieval: only an effective explicit `KnowledgeAssertion` can deterministically resolve `KNOWN`/`UNKNOWN`; broader canon/transcript material remains supporting evidence;
 - resolved knowledge is injected back into the retry scene packet with its winning provenance/precedence so generator, annotator, validator and semantic critic share the same state;
-- semantic critic interface plus strict JSON review contract, including the same PENDING bodies and save-state used by generation;
+- semantic critic interface plus strict JSON review contract, including the same PENDING bodies, active-cover context and save-state used by generation;
 - provider-neutral model adapter with separate `generate`, `annotate` and `critic` purposes;
 - `PathweaveRuntime` end-to-end assembly from one pinned `CanonAccess`;
 - local CLI with a subprocess model bridge and fail-closed exit statuses;
 - scene-packet diagnostics (`--context-stats`) reporting exact compact-JSON size, source-family character load, counts and largest contributors without changing selection;
 - CI reporting of live context composition so context growth is observable before any pruning heuristic is introduced;
-- executable historical drift evaluator with pinned benchmark/authority inputs, bad-vs-corrected paired controls, exact/detection scoring and per-category precision/recall;
+- executable historical drift evaluator with pinned benchmark/authority inputs, bad-vs-corrected paired controls, exact/detection scoring and per-category precision/recall; the corpus includes an explicit regression that recovered identity knowledge must not silently restore sealed combat capability;
 - bounded generation/rewrite orchestration and hash-only runtime receipts.
 
 ## Safety model
@@ -37,7 +37,9 @@ Aliases are layered, not flattened. Coverage-repair ledger entries are evidence-
 
 `00_CURRENT_STATE.md` is not reduced to a location/participant hint: its pinned bytes travel with the scene packet. Later live-session turns may explicitly change those local facts, but generated prose does not silently rewrite the save-state. This closes a major failure mode where the narrator knew who was present while losing the actual endpoint, hidden objects, active restrictions or resume instruction.
 
-PENDING story entries override stale long-term canon only for the exact facts they change. Their bodies therefore travel with generation, annotation and semantic review. For knowledge, ordinary PENDING prose remains supporting evidence only; deterministic promotion requires an explicit canonical-person knowledge sentence. Winning PENDING knowledge has higher precedence than stale mirror assertions, while equal-authority contradictions remain `UNRESOLVED`. The model packet exposes both source assertions and the effective state so precedence does not need to be reconstructed probabilistically.
+Knowledge promotion is deliberately syntax- and attribution-sensitive. Current mirrors provide the baseline; active-cover records can add wearer-specific local knowledge while the cover is active; explicit current-state knowledge outranks stale mirrors; and exact canonical-person PENDING deltas outrank both. Every current-state subject must resolve through the active identity graph before promotion, so generic phrases such as `Academy staff and trainees know ...` are not partially assigned to whichever named participant happens to match. Equal-precedence contradictions remain `UNRESOLVED`.
+
+PENDING story entries override stale long-term canon only for the exact facts they change. Their bodies therefore travel with generation, annotation and semantic review. For knowledge, ordinary PENDING prose remains supporting evidence only; deterministic promotion requires an explicit canonical-person knowledge sentence. Winning PENDING knowledge has higher precedence than stale mirror/current-state assertions, while equal-authority contradictions remain `UNRESOLVED`. The model packet exposes both source assertions and the effective state so precedence does not need to be reconstructed probabilistically.
 
 Narrative generation is gated on the actual rule-source authorities being present in the scene packet. For ASCENDANT this means `project_session_rules`, `core_roleplay_rules`, and `communication_knowledge_invariants`; setting a boolean completeness flag without those pinned sources is insufficient.
 
@@ -47,7 +49,7 @@ The recent session tail is runtime evidence, not a new canon file. It is chronol
 
 Identity resolution remains deliberately narrow. Current-sheet names, unambiguous short names, explicit Academy covers and explicit non-person projection statements are deterministic. Looser avatar/projection wording or a plausible nickname does not create a binding. If identity authority is not explicit enough, `IDENTITY_UNRESOLVED` is preferable to invention.
 
-Mechanics follow the same rule: the runtime copies explicit current values and marks explicit historical snapshots, but does not derive totals merely because the arithmetic appears possible. A value such as the System equipment cap is eligible only when the authoritative current section itself labels the value as current.
+Mechanics follow the same rule: the runtime copies explicit current values and marks explicit historical snapshots, but does not derive totals merely because the arithmetic appears possible. A value such as the System equipment cap is eligible only when the authoritative current section itself labels the value as current. `Race level`, `Class level` and `Profession level` are permitted because the compiler copies the literal `Level N` substring from the authoritative current progression row; it does not calculate progression or infer a missing level.
 
 The production flow is:
 
@@ -67,6 +69,8 @@ pinned current save-state + scene packet + mandatory rules + bounded live-sessio
 The independent annotator cannot mark a callback source as verified, cannot self-authorize a protected Phill action, and cannot declare a knowledge query resolved. For knowledge claims it supplies a human-readable retrieval query; the runtime derives a stable synthetic fact ID when no existing fact ID is known. Malformed annotation is fail-closed (`ANNOTATION_FAILURE`).
 
 A `KNOWN` resolution tells regeneration to preserve familiarity rather than re-ask/re-discover the fact. An `UNKNOWN` resolution converts ambiguity into a deterministic knowledge-leak block. If targeted evidence cannot safely resolve the state, the runtime returns `NEEDS_RETRIEVAL` and emits no best-guess draft.
+
+The semantic critic uses `UNSUPPORTED_INVENTION` for an invented capability, fact, event or state contradicted by supplied authority when no more specific category applies. This gives capability-state failures—such as treating recovered identity as restored sealed combat training—a stable evaluation label rather than collapsing them into generic portrayal drift.
 
 `ModelRuntimeAdapter` is provider-neutral. The host injects a purpose-aware `ModelDispatcher`; the runtime owns prompt construction and routes `generate`, `annotate`, and `critic` separately. The local CLI supplies a simple subprocess implementation: each call receives the prompt on stdin and `PATHWEAVE_MODEL_PURPOSE=generate|annotate|critic` in its environment.
 
@@ -108,6 +112,8 @@ For genuinely multi-turn use, prefer one `PathweaveSession` instance and call `r
 ## Historical drift evaluation
 
 The benchmark definition and its cited authority are read from the **same pinned Git commit**. For each case the critic is evaluated twice against the same authority: once on the known-bad historical pattern and once on a corrected control. The critic never receives `expected_categories` or the correction guidance. A strict case pass therefore requires both the expected bad-example labels and a clean corrected example; an overzealous critic that flags everything fails the pair.
+
+The current corpus includes seven paired regressions covering known-information re-asking, cover/person identity collapse, Jake and Caleb caricature drift, Umbra relationship-regression, private-knowledge leakage, and the distinction between recovered identity knowledge and still-sealed combat capability.
 
 Reports include exact-label accuracy, at-least-one-expected-category detection rate, corrected-control clean rate, critic failures, missed/unexpected labels, and per-category precision/recall.
 
