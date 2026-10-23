@@ -7,3 +7,9 @@ After the first-day Academy checkpoint, Phill (undercover alias Jake), Umbra (Vi
 **OOC continuity correction:** msgs 0033–0041 include the user objecting to an erroneous relationship portrayal and directing cross-relationship safeguards. This is OOC maintenance, not a new in-story relationship fact. Do not promote the assistant's earlier mistaken depiction into canon. **No on-page combat** in this indexed range; the stair race is not a fight.
 
 **Source locators:** `canons/ASCENDANT/transcripts/sessions/2026-10-23/TX-ASC-20261023-002/shard-001_messages-0001-0100.md` msgs 0001–0060.
+
+## Continuation — msgs 0061–0100
+
+At the old courtyard, Phill deploys DOUG to scan the surviving stone markings, constructs non-destructive shadow replicas using [shadow assembly], and tests reconstructed mana-thread pathways under different input patterns, including variations in two and three dimensions. Results suggest possibilities but **do not identify the courtyard's original function**; physical markings remain undisturbed. Phill retains the exploratory designs. The group goes to the Academy dining hall with Tessa. Phill mentions his multiple girlfriends, Novi (17), and supporting Novi's autonomy; Tessa learns limited facts about the group's blessings, while Charlie explicitly declines details of his own. Preserve undercover aliases and the boundary between what Tessa hears and what she knows about the group's real identities. **No fight.**
+
+**Source:** `TX-ASC-20261023-002` shard-001 msgs 0061–0100. Next unindexed message: 0101.
