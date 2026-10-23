@@ -134,6 +134,7 @@ def semantic_review_prompt(
             "Established relationships and aliases do not reset personality or familiarity.",
             "Use CHARACTER_DRIFT for broad portrayal contradiction; VOICE_CARICATURE when a multidimensional character is flattened to a repeated trope.",
             "Use KNOWN_INFORMATION_REASK when a character asks/discovers a fact the supplied state establishes they already know.",
+            "Use UNSUPPORTED_INVENTION when the draft grants a capability, fact, event, or state contradicted by supplied authority and no more specific category applies.",
             "Return strict JSON only: {\"issues\":[{\"category\":...,\"message\":...,\"entity_id\":...}]}",
             "An empty issues array means pass.",
         ],

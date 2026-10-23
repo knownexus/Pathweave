@@ -73,6 +73,13 @@ class CriticJsonTests(unittest.TestCase):
         )
         self.assertTrue(any("do not rewrite" in rule.casefold() for rule in payload["rules"]))
         self.assertTrue(any("session_tail" in rule for rule in payload["rules"]))
+        self.assertTrue(
+            any(
+                "unsupported_invention" in rule.casefold()
+                and "capability" in rule.casefold()
+                for rule in payload["rules"]
+            )
+        )
 
     def test_valid_json_maps_to_semantic_report(self):
         report = parse_semantic_review(
@@ -106,7 +113,8 @@ class DriftEvalSchemaTests(unittest.TestCase):
         cases = load_drift_cases(
             ROOT / "tests" / "continuity" / "cases" / "historical_drift.json"
         )
-        self.assertGreaterEqual(len(cases), 6)
+        self.assertGreaterEqual(len(cases), 7)
+        self.assertIn("DRIFT-007", {case.case_id for case in cases})
         categories = {
             category
             for case in cases
@@ -116,6 +124,7 @@ class DriftEvalSchemaTests(unittest.TestCase):
         self.assertIn(SemanticCategory.VOICE_CARICATURE, categories)
         self.assertIn(SemanticCategory.RELATIONSHIP_REGRESSION, categories)
         self.assertIn(SemanticCategory.IMPLIED_KNOWLEDGE_LEAK, categories)
+        self.assertIn(SemanticCategory.UNSUPPORTED_INVENTION, categories)
 
     def test_loader_rejects_duplicate_ids(self):
         payload = {
@@ -128,6 +137,7 @@ class DriftEvalSchemaTests(unittest.TestCase):
                     "authority_hints": [],
                     "failure_example": "bad",
                     "corrected_behavior": "good",
+                    "corrected_example": "good example",
                 },
                 {
                     "id": "X",
@@ -137,6 +147,7 @@ class DriftEvalSchemaTests(unittest.TestCase):
                     "authority_hints": [],
                     "failure_example": "bad",
                     "corrected_behavior": "good",
+                    "corrected_example": "good example",
                 },
             ]
         }

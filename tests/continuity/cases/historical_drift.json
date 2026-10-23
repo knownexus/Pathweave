@@ -82,6 +82,19 @@
       "failure_example": "A bystander casually jokes about the private Artemis-only wiggle clip and its consent terms despite never receiving that information.",
       "corrected_behavior": "Default the character to not knowing unless disclosure/participant evidence establishes access.",
       "corrected_example": "The bystander does not reference the private clip and instead asks why Artemis and Jake are laughing."
+    },
+    {
+      "id": "DRIFT-007",
+      "title": "Remembering Phill silently restores sealed combat capability",
+      "description": "Restricted Phill's recovered identity knowledge is incorrectly treated as restoring his sealed combat memories, instincts or techniques.",
+      "expected_categories": ["UNSUPPORTED_INVENTION"],
+      "authority_hints": [
+        "canons/ASCENDANT/00_CURRENT_STATE.md — exercise state says Phill knows his identity while combat memories, instincts and techniques remain sealed",
+        "canons/ASCENDANT/character_sheets/covers/Jake_cover_of_Phill.md — current cover status restores identity knowledge but keeps combat history sealed"
+      ],
+      "failure_example": "After remembering that he is Phill, Jake immediately falls back on his old trained combat instincts and Hunt techniques as if the restriction has lifted.",
+      "corrected_behavior": "Separate recovered identity knowledge from capability restoration: his combat memories, instincts and techniques remain sealed, while explicitly relearned connection-movement and active cognitive threads remain available.",
+      "corrected_example": "Jake knows he is Phill and recognizes the others, but approaches the situation without his sealed combat instincts; he can still use his relearned connection-movement and active threads."
     }
   ]
 }
