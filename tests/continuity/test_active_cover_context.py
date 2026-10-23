@@ -41,7 +41,7 @@ COVER = """# Cover record — Jake = Phill
 
 ## Current status — latest
 - The wearer now knows his real name is Phill and that Jake is an alias.
-- His combat memories remain sealed.
+- His combat memories, instincts and techniques remain sealed.
 
 ## 1. Who wears it
 - STALE_GUARD: the wearer does not know Jake is an alias.
@@ -110,6 +110,18 @@ class ActiveCoverContextTests(unittest.TestCase):
         self.assertTrue(
             any("separate person" in rule for rule in bundle.anti_drift)
         )
+        self.assertEqual(
+            context.mechanics.fact("PHILL", "Combat memories state").value,
+            "sealed",
+        )
+        self.assertEqual(
+            context.mechanics.fact("PHILL", "Combat instincts state").value,
+            "sealed",
+        )
+        self.assertEqual(
+            context.mechanics.fact("PHILL", "Combat techniques state").value,
+            "sealed",
+        )
 
     def test_cover_record_is_not_loaded_outside_active_academy_scope(self):
         context = SceneContextCompiler(
@@ -120,6 +132,9 @@ class ActiveCoverContextTests(unittest.TestCase):
             any(source.authority == "active_cover_record" for source in bundle.source_excerpts)
         )
         self.assertEqual(bundle.active_aliases, ())
+        self.assertIsNone(context.mechanics.fact("PHILL", "Combat memories state"))
+        self.assertIsNone(context.mechanics.fact("PHILL", "Combat instincts state"))
+        self.assertIsNone(context.mechanics.fact("PHILL", "Combat techniques state"))
 
     def test_semantic_critic_receives_active_cover_layer(self):
         context = SceneContextCompiler(
@@ -131,7 +146,10 @@ class ActiveCoverContextTests(unittest.TestCase):
         )
         phill = next(item for item in payload["characters"] if item["entity_id"] == "PHILL")
         self.assertEqual(len(phill["active_cover_record"]), 1)
-        self.assertIn("combat memories remain sealed", phill["active_cover_record"][0])
+        self.assertIn(
+            "combat memories, instincts and techniques remain sealed",
+            phill["active_cover_record"][0],
+        )
         self.assertNotIn("STALE_GUARD", phill["active_cover_record"][0])
 
 

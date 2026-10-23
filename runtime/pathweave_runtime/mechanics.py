@@ -4,8 +4,12 @@ from __future__ import annotations
 from dataclasses import dataclass
 from enum import Enum
 import re
+from typing import TYPE_CHECKING
 
 from .canon import CanonAccess
+
+if TYPE_CHECKING:
+    from .characters import CharacterBundle
 
 
 class MechanicalStatus(str, Enum):
@@ -73,6 +77,20 @@ def _subsection(text: str, number: str) -> str:
     if not heading:
         return ""
     later = re.search(r"^###\s+", text[heading.end() :], re.MULTILINE)
+    stop = heading.end() + later.start() if later else len(text)
+    return text[heading.start() : stop]
+
+
+def _current_status_section(text: str) -> str:
+    """Return only a cover record's explicit Current status block."""
+    heading = re.search(
+        r"^##\s+Current status\b.*$",
+        text,
+        re.MULTILINE | re.IGNORECASE,
+    )
+    if not heading:
+        return ""
+    later = re.search(r"^##\s+", text[heading.end() :], re.MULTILINE)
     stop = heading.end() + later.start() if later else len(text)
     return text[heading.start() : stop]
 
@@ -292,10 +310,57 @@ class MechanicsCompiler:
             )
         return tuple(facts)
 
-    def compile(self, entity_ids: tuple[str, ...] | None = None) -> MechanicsRegistry:
+    def _compile_active_cover(
+        self,
+        bundle: "CharacterBundle",
+    ) -> tuple[MechanicalFact, ...]:
+        """Compile exact current restriction state from an already-active cover layer."""
+        facts: list[MechanicalFact] = []
+        for source in bundle.source_excerpts:
+            if source.authority != "active_cover_record":
+                continue
+            current = _current_status_section(source.text)
+            if not current:
+                continue
+            if re.search(
+                r"\bcombat memories,\s*instincts and techniques remain sealed\b",
+                _plain(current),
+                re.IGNORECASE,
+            ):
+                for field in (
+                    "Combat memories state",
+                    "Combat instincts state",
+                    "Combat techniques state",
+                ):
+                    facts.append(
+                        MechanicalFact(
+                            entity_id=bundle.entity_id,
+                            field=field,
+                            value="sealed",
+                            status=MechanicalStatus.CURRENT,
+                            source_path=source.path,
+                            grounding_sha=source.grounding_sha,
+                            note=(
+                                "Copied from the explicit Current status sentence in "
+                                "the active cover record; this fact exists only while "
+                                "that cover layer is active."
+                            ),
+                        )
+                    )
+        return tuple(facts)
+
+    def compile(
+        self,
+        entity_ids: tuple[str, ...] | None = None,
+        *,
+        character_bundles: tuple["CharacterBundle", ...] = (),
+    ) -> MechanicsRegistry:
         wanted = set(entity_ids) if entity_ids is not None else set(self.SHEETS)
         facts: list[MechanicalFact] = []
         for entity_id, path in self.SHEETS.items():
             if entity_id in wanted:
                 facts.extend(self._compile_sheet(entity_id, path))
+        for bundle in character_bundles:
+            if bundle.entity_id in wanted:
+                facts.extend(self._compile_active_cover(bundle))
         return MechanicsRegistry(tuple(facts))

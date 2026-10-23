@@ -219,7 +219,10 @@ class SceneContextCompiler:
             identity_graph=graph,
             active_scope=active_scope,
         )
-        mechanics = MechanicsCompiler(self.canon).compile(ordered_ids)
+        mechanics = MechanicsCompiler(self.canon).compile(
+            ordered_ids,
+            character_bundles=bundles,
+        )
         runtime_rules = RuntimeRulesCompiler(self.canon).compile()
 
         return SceneContext(
