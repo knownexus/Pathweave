@@ -45,6 +45,16 @@ def semantic_review_payload(
             else None
         ),
         "session_tail": [turn.as_dict() for turn in context.session_tail],
+        "pending_story_overrides": [
+            {
+                "entry_id": entry.entry_id,
+                "title": entry.title,
+                "status": entry.status,
+                "source": entry.source,
+                "body": _clip(entry.body),
+            }
+            for entry in context.pending_story_overrides
+        ],
         "global_anti_drift": list(context.global_anti_drift),
         "characters": [
             {
@@ -112,6 +122,7 @@ def semantic_review_prompt(
             "Review the draft; do not rewrite it.",
             "Report only meaningful continuity violations supported by the supplied runtime state.",
             "Treat current_state as the pinned authoritative save-state for the scene endpoint.",
+            "Apply PENDING story overrides before stale long-term excerpts, but only for the exact facts their supplied bodies change.",
             "Treat session_tail as recent live-session evidence. Later user corrections/instructions in it control the session facts they explicitly change; OOC text is not an in-story event.",
             "Do not invent missing canon or infer character knowledge from AI knowledge.",
             "Established relationships and aliases do not reset personality or familiarity.",
