@@ -48,7 +48,10 @@ from .retrieval import (
     CallbackChunk, KnowledgeGuard, ProvenanceRoute, RetrievalResult, RetrievalRouter,
 )
 from .rules import RuntimeRulesBundle, RuntimeRulesCompiler
-from .session import PathweaveRuntime, RuntimeAssemblyError
+from .session import (
+    PathweaveRuntime, PathweaveSession, RegroundRequired, RuntimeAssemblyError,
+    SessionRefreshReceipt,
+)
 from .validation import (
     CallbackUse, DeterministicValidator, DraftContract, IdentityAssertion, KnowledgeUse,
     MechanicalAssertion, PlayerActionKind, PlayerAgencyAction, ValidationDisposition,
@@ -68,12 +71,13 @@ __all__ = [
     "KnowledgeMatrix", "KnowledgeSourceExcerpt", "KnowledgeState", "KnowledgeUse", "LedgerEntry",
     "MechanicalAssertion", "MechanicalFact", "MechanicalStatus", "MechanicsCompiler",
     "MechanicsRegistry", "ModelAdapterError", "ModelCandidateGenerator", "ModelDispatcher",
-    "ModelRuntimeAdapter", "PackagePart", "PathweaveRuntime", "PlayerActionKind",
-    "PlayerAgencyAction", "ProvenanceRoute", "Registry", "RegistryError", "RelationshipBundle",
-    "RelationshipCompiler", "RetrievalResult", "RetrievalRouter", "RuntimeAssemblyError",
-    "RuntimeReceipt", "RuntimeRulesBundle", "RuntimeRulesCompiler", "SceneContext",
-    "SceneContextCompiler", "SemanticCategory", "SemanticCritic", "SemanticCriticReport",
-    "SemanticIssue", "SessionTurn", "SourceExcerpt", "UnknownIdentity", "ValidationDisposition",
+    "ModelRuntimeAdapter", "PackagePart", "PathweaveRuntime", "PathweaveSession",
+    "PlayerActionKind", "PlayerAgencyAction", "ProvenanceRoute", "RegroundRequired", "Registry",
+    "RegistryError", "RelationshipBundle", "RelationshipCompiler", "RetrievalResult",
+    "RetrievalRouter", "RuntimeAssemblyError", "RuntimeReceipt", "RuntimeRulesBundle",
+    "RuntimeRulesCompiler", "SceneContext", "SceneContextCompiler", "SemanticCategory",
+    "SemanticCritic", "SemanticCriticReport", "SemanticIssue", "SessionRefreshReceipt",
+    "SessionTurn", "SourceExcerpt", "UnknownIdentity", "ValidationDisposition",
     "ValidationIssue", "ValidationReport", "academy_cover_graph", "annotation_prompt",
     "callable_dispatcher", "character_index_graph", "generation_payload", "generation_prompt",
     "load_drift_cases", "normalize_mechanical_value", "parse_annotation", "parse_drift_cases",

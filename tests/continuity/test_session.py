@@ -11,7 +11,12 @@ sys.path.insert(0, str(ROOT / "runtime"))
 from pathweave_runtime.canon import CanonAccess
 from pathweave_runtime.context import SessionTurn
 from pathweave_runtime.generation import GenerationStatus
-from pathweave_runtime.session import PathweaveRuntime, RuntimeAssemblyError
+from pathweave_runtime.session import (
+    PathweaveRuntime,
+    PathweaveSession,
+    RegroundRequired,
+    RuntimeAssemblyError,
+)
 
 
 REGISTRY = """project: Pathweave
@@ -66,9 +71,9 @@ INDEX = """# Character sheets
 
 
 class FakeSnapshot:
-    def __init__(self, files: dict[str, str]):
+    def __init__(self, files: dict[str, str], *, sha: str = "c" * 40):
         self.files = files
-        self.sha = "c" * 40
+        self.sha = sha
 
     def read_text(self, path: str) -> str:
         try:
@@ -77,19 +82,24 @@ class FakeSnapshot:
             raise FileNotFoundError(path) from exc
 
 
-def canon(*, communication: bool = True) -> CanonAccess:
+def canon(
+    *,
+    communication: bool = True,
+    sha: str = "c" * 40,
+    location: str = "Court lounge.",
+) -> CanonAccess:
     files = {
         "control/branch_registry.yaml": REGISTRY,
         "control/00b_Project_Instructions_and_Session_Rules.md": CONTROL,
         "canons/ASCENDANT/00_CURRENT_STATE.md": (
-            "# State\n\n**When/where:** Court lounge.\n**Who:** Phill.\n"
+            f"# State\n\n**When/where:** {location}\n**Who:** Phill.\n"
         ),
         "canons/ASCENDANT/07_Rules_and_System_Mechanics.md": CORE,
         "canons/ASCENDANT/character_sheets/00_Character_Sheets_INDEX.md": INDEX,
     }
     if communication:
         files["canons/ASCENDANT/07a_Communication_and_Knowledge_Invariants.md"] = COMM
-    return CanonAccess.resolve(FakeSnapshot(files))
+    return CanonAccess.resolve(FakeSnapshot(files, sha=sha))
 
 
 class Dispatcher:
@@ -211,6 +221,85 @@ class SessionTests(unittest.TestCase):
             SessionTurn("system", "x")
         with self.assertRaises(ValueError):
             SessionTurn("user", "   ")
+
+    def test_periodic_reground_blocks_before_next_generation_and_preserves_tail(self):
+        dispatcher = Dispatcher(['A1', 'A2', 'A3'])
+        session = PathweaveSession.build(
+            canon(), dispatcher, reground_interval=2, tail_messages=6
+        )
+        self.assertEqual(session.run("U1").status, GenerationStatus.EMIT)
+        self.assertEqual(session.run("U2").status, GenerationStatus.EMIT)
+        self.assertTrue(session.reground_due)
+        calls_before = list(dispatcher.calls)
+        with self.assertRaises(RegroundRequired):
+            session.run("U3")
+        self.assertEqual(dispatcher.calls, calls_before)
+
+        receipt = session.refresh(canon(), reason="cadence")
+        self.assertFalse(receipt.changed_sha)
+        self.assertEqual(receipt.preserved_turns, 4)
+        self.assertEqual(
+            session.runtime.recent_history,
+            (
+                SessionTurn("user", "U1"),
+                SessionTurn("assistant", "A1"),
+                SessionTurn("user", "U2"),
+                SessionTurn("assistant", "A2"),
+            ),
+        )
+        self.assertEqual(session.turns_since_grounding, 0)
+        self.assertFalse(session.reground_due)
+        self.assertEqual(session.run("U3").status, GenerationStatus.EMIT)
+        third_tail = dispatcher.generate_payloads[-1]["runtime_context"]["session_tail"]
+        self.assertEqual(third_tail[-1], {"role": "user", "text": "U3"})
+        self.assertIn({"role": "assistant", "text": "A2"}, third_tail)
+
+    def test_scene_boundary_requires_refresh_and_new_sha_updates_context(self):
+        dispatcher = Dispatcher(['A1', 'A2'])
+        session = PathweaveSession.build(canon(), dispatcher, reground_interval=20)
+        session.run("U1")
+        session.mark_scene_boundary("moved to academy grounds")
+        with self.assertRaisesRegex(RegroundRequired, "academy grounds"):
+            session.run("U2")
+
+        receipt = session.refresh(
+            canon(sha="d" * 40, location="Academy grounds."),
+            reason="scene boundary",
+        )
+        self.assertTrue(receipt.changed_sha)
+        self.assertEqual(receipt.old_sha, "c" * 40)
+        self.assertEqual(receipt.new_sha, "d" * 40)
+        self.assertEqual(receipt.new_location, "Academy grounds.")
+        self.assertEqual(receipt.preserved_turns, 2)
+        self.assertEqual(session.runtime.context.location, "Academy grounds.")
+        self.assertEqual(
+            session.runtime.recent_history,
+            (SessionTurn("user", "U1"), SessionTurn("assistant", "A1")),
+        )
+        self.assertFalse(session.reground_due)
+
+    def test_failed_refresh_leaves_previous_runtime_and_history_intact(self):
+        dispatcher = Dispatcher(['A1'])
+        session = PathweaveSession.build(canon(), dispatcher)
+        session.run("U1")
+        old_runtime = session.runtime
+        old_history = session.runtime.recent_history
+        with self.assertRaises(RuntimeAssemblyError):
+            session.refresh(
+                canon(communication=False, sha="d" * 40),
+                reason="broken refresh",
+            )
+        self.assertIs(session.runtime, old_runtime)
+        self.assertEqual(session.grounding_sha, "c" * 40)
+        self.assertEqual(session.runtime.recent_history, old_history)
+
+    def test_refresh_can_explicitly_drop_history(self):
+        dispatcher = Dispatcher(['A1'])
+        session = PathweaveSession.build(canon(), dispatcher)
+        session.run("U1")
+        receipt = session.refresh(canon(), preserve_history=False)
+        self.assertEqual(receipt.preserved_turns, 0)
+        self.assertEqual(session.runtime.recent_history, ())
 
 
 if __name__ == "__main__":
