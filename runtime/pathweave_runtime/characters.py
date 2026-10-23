@@ -84,6 +84,61 @@ def _matching_sections(text: str, keywords: tuple[str, ...]) -> tuple[str, ...]:
     return tuple(selected)
 
 
+def _compact_space(text: str) -> str:
+    return re.sub(r"\s+", " ", text).strip()
+
+
+def _currentize_cover_sections(
+    current_status: str | None,
+    sections: tuple[str, ...],
+) -> tuple[str, ...]:
+    """Suppress lower-section cover lines explicitly superseded by current status.
+
+    Cover files intentionally retain historical/superseded material. Selection is
+    already section-scoped, but a legacy line can still survive inside an otherwise
+    useful bleedover/presentation section. Current status wins only for the exact
+    facts it explicitly changes; unrelated guards remain untouched.
+    """
+    if not current_status:
+        return sections
+
+    status = _compact_space(current_status).casefold()
+    knows_real_identities = bool(
+        re.search(r"\bwearer knows (?:his|her|their) real name\b", status)
+        and "real identities" in status
+    )
+    narration_uses_real_name = "narration may now use" in status
+    if not knows_real_identities and not narration_uses_real_name:
+        return sections
+
+    filtered_sections: list[str] = []
+    for section in sections:
+        if re.match(r"^#{2,4}\s+Current status\b", section, re.IGNORECASE):
+            filtered_sections.append(section)
+            continue
+
+        kept: list[str] = []
+        for raw_line in section.splitlines():
+            folded = _compact_space(raw_line).casefold()
+            if knows_real_identities and (
+                "never imply he knows real identities" in folded
+                or "never imply she knows real identities" in folded
+                or "never imply they know real identities" in folded
+            ):
+                continue
+            if narration_uses_real_name and "narration in his presence uses" in folded:
+                continue
+            if narration_uses_real_name and "narration in her presence uses" in folded:
+                continue
+            if narration_uses_real_name and "narration in their presence uses" in folded:
+                continue
+            kept.append(raw_line)
+        block = "\n".join(kept).strip()
+        if block:
+            filtered_sections.append(block)
+    return tuple(filtered_sections)
+
+
 def anti_drift_constraints(texts: Iterable[str]) -> tuple[str, ...]:
     markers = (
         "do not ", "don't ", "never ", "must not ", "not a second",
@@ -255,6 +310,7 @@ class CharacterBundleCompiler:
             # knowledge sections. Load only the current status plus local
             # presentation/relationship/bleedover constraints. Exact current
             # scene events still come from 00_CURRENT_STATE.md and session tail.
+            current_status = _markdown_section(text, "current status")
             relevant = _matching_sections(
                 text,
                 (
@@ -264,6 +320,7 @@ class CharacterBundleCompiler:
                     "bleedover guards",
                 ),
             )
+            relevant = _currentize_cover_sections(current_status, relevant)
             if relevant:
                 source = SourceExcerpt(
                     path=f"{self.canon.canon_path}/{path}",

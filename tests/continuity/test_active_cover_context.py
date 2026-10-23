@@ -40,8 +40,9 @@ Phill remains technically curious and socially warm.
 COVER = """# Cover record — Jake = Phill
 
 ## Current status — latest
-- The wearer now knows his real name is Phill and that Jake is an alias.
+- Supersedes the older knowledge guard below. The wearer knows his real name is Phill, that Jake is an alias, and all four real identities.
 - His combat memories, instincts and techniques remain sealed.
+- Narration may now use "Phill"; Academy dialogue still uses "Jake".
 
 ## 1. Who wears it
 - STALE_GUARD: the wearer does not know Jake is an alias.
@@ -57,6 +58,7 @@ COVER = """# Cover record — Jake = Phill
 - STALE_TRUTH_SECTION: Jake does not know the real identities.
 
 ## 6. Bleedover guards
+- Narration in his presence uses Jake, Vi, Charlie, Eli; never imply he knows real identities.
 - Do not restore sealed combat history merely because the real person is Phill.
 - Do not treat Jake as a separate person.
 
@@ -102,13 +104,21 @@ class ActiveCoverContextTests(unittest.TestCase):
         self.assertIn("## 2. Cover presentation", cover)
         self.assertIn("## 4. Cover-name relationships", cover)
         self.assertIn("## 6. Bleedover guards", cover)
-        self.assertIn("now knows his real name is Phill", cover)
+        self.assertIn("knows his real name is Phill", cover)
+        self.assertIn('Narration may now use "Phill"', cover)
         self.assertNotIn("STALE_GUARD", cover)
         self.assertNotIn("STALE_TRUTH_SECTION", cover)
         self.assertNotIn("HISTORICAL_DETAIL_NOT_SELECTED", cover)
+        self.assertNotIn("Narration in his presence uses Jake", cover)
+        self.assertNotIn("never imply he knows real identities", cover)
+        self.assertIn("Do not restore sealed combat history", cover)
+        self.assertIn("Do not treat Jake as a separate person", cover)
 
         self.assertTrue(
             any("separate person" in rule for rule in bundle.anti_drift)
+        )
+        self.assertFalse(
+            any("never imply he knows real identities" in rule for rule in bundle.anti_drift)
         )
         self.assertEqual(
             context.mechanics.fact("PHILL", "Combat memories state").value,
@@ -136,7 +146,7 @@ class ActiveCoverContextTests(unittest.TestCase):
         self.assertIsNone(context.mechanics.fact("PHILL", "Combat instincts state"))
         self.assertIsNone(context.mechanics.fact("PHILL", "Combat techniques state"))
 
-    def test_semantic_critic_receives_active_cover_layer(self):
+    def test_semantic_critic_receives_currentized_active_cover_layer(self):
         context = SceneContextCompiler(
             CanonAccess.resolve(FakeSnapshot("Academy grounds."))
         ).compile()
@@ -145,12 +155,14 @@ class ActiveCoverContextTests(unittest.TestCase):
             GenerationCandidate("Jake remembers all of his sealed combat history.", DraftContract()),
         )
         phill = next(item for item in payload["characters"] if item["entity_id"] == "PHILL")
-        self.assertEqual(len(phill["active_cover_record"]), 1)
+        cover = phill["active_cover_record"][0]
         self.assertIn(
             "combat memories, instincts and techniques remain sealed",
-            phill["active_cover_record"][0],
+            cover,
         )
-        self.assertNotIn("STALE_GUARD", phill["active_cover_record"][0])
+        self.assertIn('Narration may now use "Phill"', cover)
+        self.assertNotIn("STALE_GUARD", cover)
+        self.assertNotIn("never imply he knows real identities", cover)
 
 
 if __name__ == "__main__":
