@@ -91,6 +91,7 @@ def semantic_review_payload(
             for relationship in context.relationships
         ],
         "knowledge": context.knowledge.as_dict(),
+        "mechanics": context.mechanics.as_dict(),
         "draft_contract": {
             "identity_assertions": [
                 {
@@ -110,6 +111,15 @@ def semantic_review_payload(
             ],
             "callback_queries": [
                 item.query for item in candidate.contract.callback_uses
+            ],
+            "mechanical_assertions": [
+                {
+                    "entity_id": item.entity_id,
+                    "field": item.field,
+                    "asserted_value": item.asserted_value,
+                    "require_current": item.require_current,
+                }
+                for item in candidate.contract.mechanical_assertions
             ],
         },
         "draft_text": candidate.text,
@@ -131,6 +141,7 @@ def semantic_review_prompt(
             "Treat an active_cover_record as a local layer on the same real person, never as a replacement identity. Use its current-status and bleedover restrictions only while that cover is active.",
             "Treat session_tail as recent live-session evidence. Later user corrections/instructions in it control the session facts they explicitly change; OOC text is not an in-story event.",
             "Evaluate portrayal and relationship drift across session_tail plus draft, not only within the current draft. A repeated one-note pattern across several turns can be VOICE_CARICATURE or CHARACTER_DRIFT even when any single line would be acceptable in isolation.",
+            "Treat mechanics facts with status CURRENT as authoritative current scalars/states. Facts marked SNAPSHOT may be used only when the draft presents them as historical/snapshot rather than current. Do not recalculate missing mechanics.",
             "Do not invent missing canon or infer character knowledge from AI knowledge.",
             "Established relationships and aliases do not reset personality or familiarity.",
             "Use CHARACTER_DRIFT for broad portrayal contradiction; VOICE_CARICATURE when a multidimensional character is flattened to a repeated trope.",
