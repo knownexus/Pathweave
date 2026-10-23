@@ -28,6 +28,7 @@ class ContextDiagnostics:
     grounding_sha: str
     canon_id: str
     serialized_context_chars: int
+    serialized_generation_context_chars: int
     participant_count: int
     session_turn_count: int
     character_bundle_count: int
@@ -47,6 +48,10 @@ class ContextDiagnostics:
             )
         )
 
+    @property
+    def generation_context_saved_chars(self) -> int:
+        return self.serialized_context_chars - self.serialized_generation_context_chars
+
     def as_dict(self, *, largest_limit: int = 20) -> dict[str, object]:
         largest = self.largest_contributions
         if largest_limit >= 0:
@@ -55,6 +60,8 @@ class ContextDiagnostics:
             "grounding_sha": self.grounding_sha,
             "canon_id": self.canon_id,
             "serialized_context_chars": self.serialized_context_chars,
+            "serialized_generation_context_chars": self.serialized_generation_context_chars,
+            "generation_context_saved_chars": self.generation_context_saved_chars,
             "counts": {
                 "participants": self.participant_count,
                 "session_turns": self.session_turn_count,
@@ -74,11 +81,14 @@ def _text_chars(value: str | None) -> int:
 
 
 def diagnose_context(context: SceneContext) -> ContextDiagnostics:
-    """Return exact serialized size plus text-bearing source composition.
+    """Return serialized sizes plus text-bearing source composition.
 
-    `serialized_context_chars` is the compact JSON size of `SceneContext.as_dict()`.
-    Family/source sizes count actual text fields supplied to the models; they are
-    diagnostic and intentionally do not pretend to be tokenizer-specific tokens.
+    `serialized_context_chars` is the compact JSON size of the full canonical/debug
+    `SceneContext.as_dict()`. `serialized_generation_context_chars` is the compact
+    JSON size actually sent inside generation/annotation prompts, where verbatim
+    anti-drift highlight arrays are omitted because those lines already exist in
+    the source excerpts. Family/source sizes remain lossless diagnostics of the
+    full compiled context and intentionally are not tokenizer-specific tokens.
     """
     contributions: list[ContextContribution] = []
 
@@ -177,10 +187,16 @@ def diagnose_context(context: SceneContext) -> ContextDiagnostics:
     compact = json.dumps(
         context.as_dict(), ensure_ascii=False, separators=(",", ":")
     )
+    generation_compact = json.dumps(
+        context.as_dict(include_anti_drift=False),
+        ensure_ascii=False,
+        separators=(",", ":"),
+    )
     return ContextDiagnostics(
         grounding_sha=context.grounding_sha,
         canon_id=context.canon_id,
         serialized_context_chars=len(compact),
+        serialized_generation_context_chars=len(generation_compact),
         participant_count=len(context.participant_entity_ids),
         session_turn_count=len(context.session_tail),
         character_bundle_count=len(context.character_bundles),

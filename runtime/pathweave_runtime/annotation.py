@@ -71,7 +71,10 @@ def annotation_prompt(
                 "user_evidence": "string|null",
             }],
         },
-        "runtime_context": context.as_dict(),
+        # Anti-drift sentences already remain inside the supplied source excerpts.
+        # Claim extraction does not need the duplicated highlight arrays used by
+        # the semantic critic.
+        "runtime_context": context.as_dict(include_anti_drift=False),
         "user_input": user_input,
         "draft_text": draft_text,
         "verified_callback_evidence": [packet.as_dict() for packet in evidence_packets],

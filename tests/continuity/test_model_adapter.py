@@ -9,7 +9,7 @@ import unittest
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "runtime"))
 
-from pathweave_runtime.characters import SourceExcerpt
+from pathweave_runtime.characters import CharacterBundle, SourceExcerpt
 from pathweave_runtime.context import SceneContext, SessionTurn
 from pathweave_runtime.entities import EntityRecord, IdentityGraph
 from pathweave_runtime.generation import GenerationOrchestrator, GenerationRequest, GenerationStatus
@@ -44,6 +44,27 @@ def context(*, complete_rules: bool = True, all_sources: bool = True) -> SceneCo
     )
     if not all_sources:
         sources = sources[:2]
+    character_source = SourceExcerpt(
+        path="fixture/phill.md",
+        grounding_sha=SHA,
+        authority="current_character_mirror",
+        text="Phill remains multidimensional. Do not flatten him.",
+    )
+    character = CharacterBundle(
+        entity_id="PHILL",
+        canonical_name="Phill",
+        global_aliases=(),
+        active_aliases=(),
+        source_excerpts=(character_source,),
+        anti_drift=("Do not flatten him.",),
+        pending_overrides=(),
+    )
+    global_source = SourceExcerpt(
+        path="fixture/global.md",
+        grounding_sha=SHA,
+        authority="character_bible",
+        text="Global safeguard. Never reset established relationships.",
+    )
     return SceneContext(
         grounding_sha=SHA,
         canon_id="ASCENDANT",
@@ -56,6 +77,9 @@ def context(*, complete_rules: bool = True, all_sources: bool = True) -> SceneCo
             sources=sources,
             complete=complete_rules,
         ),
+        global_authority_excerpts=(global_source,),
+        global_anti_drift=("Never reset established relationships.",),
+        character_bundles=(character,),
     )
 
 
@@ -95,17 +119,25 @@ class ModelAdapterTests(unittest.TestCase):
             feedback=("KNOWN_INFORMATION_REASK: preserve familiarity",),
         )
         payload = generation_payload(request)
-        self.assertEqual(payload["runtime_context"]["grounding_sha"], SHA)
-        self.assertTrue(payload["runtime_context"]["runtime_rules"]["complete"])
-        self.assertEqual(len(payload["runtime_context"]["runtime_rules"]["sources"]), 3)
+        runtime = payload["runtime_context"]
+        self.assertEqual(runtime["grounding_sha"], SHA)
+        self.assertTrue(runtime["runtime_rules"]["complete"])
+        self.assertEqual(len(runtime["runtime_rules"]["sources"]), 3)
         self.assertEqual(
-            payload["runtime_context"]["session_tail"],
+            runtime["session_tail"],
             [
                 {
                     "role": "user",
                     "text": "((Correction: Umbra already knows that.))",
                 }
             ],
+        )
+        self.assertNotIn("global_anti_drift", runtime)
+        self.assertNotIn("anti_drift", runtime["characters"][0])
+        self.assertIn("Do not flatten him.", runtime["characters"][0]["source_excerpts"][0]["text"])
+        self.assertIn(
+            "Never reset established relationships.",
+            runtime["global_authority_excerpts"][0]["text"],
         )
         self.assertEqual(payload["attempt"], 2)
         self.assertIn("preserve familiarity", payload["feedback"][0])
@@ -140,7 +172,7 @@ class ModelAdapterTests(unittest.TestCase):
             )
         self.assertEqual(dispatcher.calls, [])
 
-    def test_adapter_routes_three_roles_through_explicit_purposes(self):
+    def test_adapter_routes_roles_with_deduped_generation_annotation_and_full_critic(self):
         dispatcher = RecordingDispatcher()
         adapter = ModelRuntimeAdapter(dispatcher)
         outcome = GenerationOrchestrator(
@@ -161,6 +193,24 @@ class ModelAdapterTests(unittest.TestCase):
         self.assertEqual(generation["task"], "Continue the Pathweave roleplay from the exact supplied endpoint.")
         self.assertIn("Extract continuity-relevant claims", annotation["task"])
         self.assertEqual(critique["task"], "Pathweave semantic continuity review")
+
+        for runtime in (generation["runtime_context"], annotation["runtime_context"]):
+            self.assertNotIn("global_anti_drift", runtime)
+            self.assertNotIn("anti_drift", runtime["characters"][0])
+            self.assertIn(
+                "Do not flatten him.",
+                runtime["characters"][0]["source_excerpts"][0]["text"],
+            )
+
+        critic_runtime = critique["runtime"]
+        self.assertEqual(
+            critic_runtime["global_anti_drift"],
+            ["Never reset established relationships."],
+        )
+        self.assertEqual(
+            critic_runtime["characters"][0]["anti_drift"],
+            ["Do not flatten him."],
+        )
 
     def test_callable_dispatcher_keeps_provider_functions_separate(self):
         calls = []

@@ -128,6 +128,8 @@ jobs:
           stats = json.loads(Path('/tmp/pathweave-context-stats.json').read_text())
           report = {
               'serialized_context_chars': stats['serialized_context_chars'],
+              'serialized_generation_context_chars': stats['serialized_generation_context_chars'],
+              'generation_context_saved_chars': stats['generation_context_saved_chars'],
               'counts': stats['counts'],
               'family_chars': stats['family_chars'],
               'largest_contributions': stats['largest_contributions'][:10],

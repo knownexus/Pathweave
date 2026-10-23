@@ -55,8 +55,15 @@ class SceneContext:
     knowledge: KnowledgeMatrix = field(default_factory=KnowledgeMatrix)
     mechanics: MechanicsRegistry = field(default_factory=MechanicsRegistry)
 
-    def as_dict(self) -> dict[str, object]:
-        return {
+    def as_dict(self, *, include_anti_drift: bool = True) -> dict[str, object]:
+        characters: list[dict[str, object]] = []
+        for bundle in self.character_bundles:
+            item = bundle.as_dict()
+            if not include_anti_drift:
+                item.pop("anti_drift", None)
+            characters.append(item)
+
+        payload: dict[str, object] = {
             "grounding_sha": self.grounding_sha,
             "canon_id": self.canon_id,
             "canon_path": self.canon_path,
@@ -76,15 +83,17 @@ class SceneContext:
             "global_authority_excerpts": [
                 source.as_dict() for source in self.global_authority_excerpts
             ],
-            "global_anti_drift": list(self.global_anti_drift),
             "pending_story_overrides": [
                 entry.as_dict() for entry in self.pending_story_overrides
             ],
-            "characters": [bundle.as_dict() for bundle in self.character_bundles],
+            "characters": characters,
             "relationships": [bundle.as_dict() for bundle in self.relationships],
             "knowledge": self.knowledge.as_dict(),
             "mechanics": self.mechanics.as_dict(),
         }
+        if include_anti_drift:
+            payload["global_anti_drift"] = list(self.global_anti_drift)
+        return payload
 
 
 def _field(text: str, label: str) -> str | None:

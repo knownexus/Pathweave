@@ -50,7 +50,11 @@ def generation_payload(request: GenerationRequest) -> dict[str, object]:
             "Verified callback evidence and knowledge evidence are retrieval support only; preserve their guards and uncertainty.",
             "If the scene reaches a meaningful Phill decision point, stop before deciding it for him.",
         ],
-        "runtime_context": request.context.as_dict(),
+        # The full source excerpts already contain every anti-drift sentence. Do
+        # not repeat those same negative lines in separate anti_drift arrays for
+        # the creative model; the canonical/debug context and semantic critic
+        # retain them as a highlighted review layer.
+        "runtime_context": request.context.as_dict(include_anti_drift=False),
         "user_input": request.user_input,
         "attempt": request.attempt,
         "feedback": list(request.feedback),

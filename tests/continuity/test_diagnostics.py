@@ -19,7 +19,7 @@ from pathweave_runtime.rules import RuntimeRulesBundle
 
 
 class DiagnosticsTests(unittest.TestCase):
-    def test_diagnostics_measure_serialized_packet_and_text_families(self):
+    def test_diagnostics_measure_full_and_generation_packets_and_text_families(self):
         pending = LedgerEntry(
             entry_id="ALT-CP-1",
             title="pending",
@@ -44,7 +44,7 @@ class DiagnosticsTests(unittest.TestCase):
             path="character.md",
             grounding_sha="a" * 40,
             authority="current_character_mirror",
-            text="CHARACTER PORTRAYAL TEXT",
+            text="CHARACTER PORTRAYAL TEXT\ndo not flatten",
         )
         character = CharacterBundle(
             entity_id="PHILL",
@@ -104,7 +104,7 @@ class DiagnosticsTests(unittest.TestCase):
                     path="01_Character_Bible.md",
                     grounding_sha="a" * 40,
                     authority="character_bible",
-                    text="GLOBAL AUTHORITY",
+                    text="GLOBAL AUTHORITY\nglobal guard",
                 ),
             ),
             global_anti_drift=("global guard",),
@@ -119,7 +119,23 @@ class DiagnosticsTests(unittest.TestCase):
         expected_serialized = len(
             json.dumps(context.as_dict(), ensure_ascii=False, separators=(",", ":"))
         )
+        expected_generation = len(
+            json.dumps(
+                context.as_dict(include_anti_drift=False),
+                ensure_ascii=False,
+                separators=(",", ":"),
+            )
+        )
         self.assertEqual(diagnostics.serialized_context_chars, expected_serialized)
+        self.assertEqual(
+            diagnostics.serialized_generation_context_chars,
+            expected_generation,
+        )
+        self.assertEqual(
+            diagnostics.generation_context_saved_chars,
+            expected_serialized - expected_generation,
+        )
+        self.assertGreater(diagnostics.generation_context_saved_chars, 0)
         self.assertEqual(diagnostics.participant_count, 2)
         self.assertEqual(diagnostics.session_turn_count, 2)
         self.assertEqual(diagnostics.character_bundle_count, 1)
@@ -134,6 +150,8 @@ class DiagnosticsTests(unittest.TestCase):
         self.assertEqual(families["session_tail"], len("hello") + len("hi"))
         self.assertIn("relationship_excerpts", families)
         self.assertIn("character_sources", families)
+        self.assertIn("global_anti_drift", families)
+        self.assertIn("character_anti_drift", families)
         self.assertIn("pending_story_overrides", families)
         self.assertIn("character_pending_overrides", families)
         self.assertIn("relationship_pending_overrides", families)
@@ -142,6 +160,13 @@ class DiagnosticsTests(unittest.TestCase):
 
         payload = diagnostics.as_dict(largest_limit=3)
         self.assertEqual(payload["counts"]["participants"], 2)
+        self.assertEqual(
+            payload["serialized_generation_context_chars"], expected_generation
+        )
+        self.assertEqual(
+            payload["generation_context_saved_chars"],
+            expected_serialized - expected_generation,
+        )
         self.assertEqual(len(payload["largest_contributions"]), 3)
         self.assertGreaterEqual(
             payload["largest_contributions"][0]["chars"],
