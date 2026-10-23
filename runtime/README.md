@@ -30,7 +30,9 @@ This directory contains the executable continuity layer between Pathweave's GitH
 - local CLI with a subprocess model bridge and fail-closed exit statuses;
 - scene-packet diagnostics (`--context-stats`) reporting exact compact-JSON size, source-family character load, counts and largest contributors without changing selection;
 - CI reporting of live context composition so context growth is observable before any pruning heuristic is introduced;
-- executable historical drift evaluator with pinned benchmark/authority inputs, bad-vs-corrected paired controls, exact/detection scoring and per-category precision/recall; the corpus includes an explicit regression that recovered identity knowledge must not silently restore sealed combat capability;
+- executable historical drift evaluator with pinned benchmark/authority inputs, bad-vs-corrected paired controls, exact/detection scoring and per-category precision/recall; the regression corpus includes an explicit case that recovered identity knowledge must not silently restore sealed combat capability;
+- provider-neutral blind eval exchange with commit-bound request IDs, exact prompt-hash binding, fail-closed response import, and scoring through the same public `DriftEvalRunner.run()` path as direct model execution;
+- separate seven-case tuned regression and four-case held-out transfer suites so model-selection evidence is not conflated with cases already used to shape the runtime;
 - bounded generation/rewrite orchestration and hash-only runtime receipts.
 
 ## Safety model
@@ -123,7 +125,9 @@ For genuinely multi-turn use, prefer one `PathweaveSession` instance and call `r
 
 The benchmark definition and its cited authority are read from the **same pinned Git commit**. For each case the critic is evaluated twice against the same authority: once on the known-bad historical pattern and once on a corrected control. The critic never receives `expected_categories` or the correction guidance. A strict case pass therefore requires both the expected bad-example labels and a clean corrected example; an overzealous critic that flags everything fails the pair.
 
-The current corpus includes seven paired regressions covering known-information re-asking, cover/person identity collapse, Jake and Caleb caricature drift, Umbra relationship-regression, private-knowledge leakage, and the distinction between recovered identity knowledge and still-sealed combat capability.
+`tests/continuity/cases/historical_drift.json` contains seven tuned regression cases covering known-information re-asking, cover/person identity collapse, Jake and Caleb caricature drift, Umbra relationship-regression, private-knowledge leakage, and the distinction between recovered identity knowledge and still-sealed combat capability. Because those cases have already influenced runtime/critic design, they are must-not-regress gates rather than untouched model-selection evidence.
+
+`tests/continuity/cases/heldout_drift.json` contains four separate held-out transfer cases. If a held-out case is used to tune prompts/runtime behavior, it should be promoted to regression status and replaced before future held-out reporting. `runtime/EVAL_EXCHANGE.md` documents the blind provider-neutral export/import workflow for both suites.
 
 Reports include exact-label accuracy, at-least-one-expected-category detection rate, corrected-control clean rate, critic failures, missed/unexpected labels, and per-category precision/recall.
 
@@ -143,13 +147,13 @@ Add `--require-strict` to return exit code `5` unless every bad/corrected pair p
 python -m unittest discover -s tests/continuity -p 'test_*.py'
 ```
 
-The runtime remains standard-library-only. `.github/workflows/continuity_runtime.yml` runs compile checks, the complete continuity regression suite, a context-CLI smoke test, and live context-composition reporting on Python 3.11/3.12 for feature-branch pushes and relevant pull requests. `tests/continuity/CI.md` documents the executable signal. A committed test is not considered passing until the corresponding workflow succeeds.
+The runtime remains standard-library-only. The existing `.github/workflows/validate_pathweave.yml` workflow contains a dedicated `continuity-tests` matrix job on Python 3.11/3.12. That job runs compile checks, the complete continuity regression suite, a context-CLI smoke test, and live context-composition reporting while preserving Pathweave's invariant that the active GitHub Actions surface contains only the validator and permanent transcript importer. `tests/continuity/CI.md` documents the executable signal. A committed test is not considered passing until the matrix succeeds.
 
-Historical regression specs live at `tests/continuity/cases/historical_drift.json`.
+Regression specs live at `tests/continuity/cases/historical_drift.json`; held-out transfer specs live at `tests/continuity/cases/heldout_drift.json`.
 
 ## Next
 
-1. Run the historical eval corpus against candidate model/prompt configurations and record baseline reports.
+1. Run both the regression and held-out exchange against candidate model/prompt configurations and record raw response JSONL plus scored reports.
 2. Continue auditing `MECHANIC_UNRESOLVED` cases, adding resolution only where the current authoritative stat/mechanics files state an exact value without calculation or inference.
 3. Use `--context-stats` plus model evals to test any proposed context pruning; do not trim relationship/anti-drift context merely because it is repetitive.
 4. Add an optional provider package/bridge example outside the standard-library continuity core.
