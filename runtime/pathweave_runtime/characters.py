@@ -31,6 +31,7 @@ class SourceExcerpt:
 class CharacterBundle:
     entity_id: str
     canonical_name: str
+    global_aliases: tuple[str, ...]
     active_aliases: tuple[str, ...]
     source_excerpts: tuple[SourceExcerpt, ...]
     anti_drift: tuple[str, ...]
@@ -40,6 +41,7 @@ class CharacterBundle:
         return {
             "entity_id": self.entity_id,
             "canonical_name": self.canonical_name,
+            "global_aliases": list(self.global_aliases),
             "active_aliases": list(self.active_aliases),
             "source_excerpts": [source.as_dict() for source in self.source_excerpts],
             "anti_drift": list(self.anti_drift),
@@ -83,19 +85,10 @@ def _matching_sections(text: str, keywords: tuple[str, ...]) -> tuple[str, ...]:
 
 
 def anti_drift_constraints(texts: Iterable[str]) -> tuple[str, ...]:
-    """Extract explicit negative portrayal constraints without inventing any."""
     markers = (
-        "do not ",
-        "don't ",
-        "never ",
-        "must not ",
-        "not a second",
-        "not constant",
-        "not permanent",
-        "without reducing",
-        "rather than pure comic",
-        "not automatically",
-        "not a new courtship",
+        "do not ", "don't ", "never ", "must not ", "not a second",
+        "not constant", "not permanent", "without reducing",
+        "rather than pure comic", "not automatically", "not a new courtship",
         "not a separate",
     )
     found: list[str] = []
@@ -113,8 +106,6 @@ def _slug(value: str) -> str:
 
 
 class CharacterBundleCompiler:
-    """Compile current-character context from authority + mirrors at one SHA."""
-
     def __init__(
         self,
         canon: CanonAccess,
@@ -126,13 +117,19 @@ class CharacterBundleCompiler:
         self.graph = graph
         self.active_scopes = active_scopes
 
-    def _aliases(self, entity_id: str) -> tuple[str, ...]:
+    def _active_aliases(self, entity_id: str) -> tuple[str, ...]:
         labels: set[str] = set()
         for scope in self.active_scopes:
             for binding in self.graph.aliases_for_scope(scope):
                 if binding.entity_id == entity_id:
                     labels.add(binding.label)
         return tuple(sorted(labels, key=str.casefold))
+
+    def _global_aliases(self, entity_id: str) -> tuple[str, ...]:
+        canonical = self.graph.records[entity_id].canonical_name
+        return tuple(
+            label for label in self.graph.global_labels(entity_id) if label != canonical
+        )
 
     def _read_optional(self, path: str) -> str | None:
         try:
@@ -193,15 +190,12 @@ class CharacterBundleCompiler:
         return tuple(sources)
 
     def global_anti_drift(self) -> tuple[str, ...]:
-        return anti_drift_constraints(
-            source.text for source in self.global_authority_sources()
-        )
+        return anti_drift_constraints(source.text for source in self.global_authority_sources())
 
     def compile(
         self, entity_id: str, *, include_global_authority: bool = True
     ) -> CharacterBundle:
         record = self.graph.records[entity_id]
-        aliases = self._aliases(entity_id)
         global_sources = self.global_authority_sources()
         sources = list(global_sources if include_global_authority else ())
         mirror_sources: list[SourceExcerpt] = []
@@ -212,12 +206,8 @@ class CharacterBundleCompiler:
             relevant = _matching_sections(
                 text,
                 (
-                    "portrayal",
-                    "relationship",
-                    "knowledge",
-                    "boundary",
-                    "identity / role",
-                    "skills / portrayal",
+                    "portrayal", "relationship", "knowledge", "boundary",
+                    "identity / role", "skills / portrayal",
                     "cross-relationship continuity guard",
                 ),
             )
@@ -235,10 +225,6 @@ class CharacterBundleCompiler:
             ledger_text = self.canon.live_ledger()
         except FileNotFoundError:
             ledger_text = ""
-
-        # Use the canonical real-person name for ledger attribution. Scoped cover
-        # aliases can collide with other entities (notably Academy "Jake"), so an
-        # alias-only hit is not strong enough to assign a PENDING delta to a person.
         overrides = tuple(
             entry
             for entry in pending_story_entries(
@@ -255,10 +241,9 @@ class CharacterBundleCompiler:
         return CharacterBundle(
             entity_id=entity_id,
             canonical_name=record.canonical_name,
-            active_aliases=aliases,
+            global_aliases=self._global_aliases(entity_id),
+            active_aliases=self._active_aliases(entity_id),
             source_excerpts=tuple(sources),
-            anti_drift=anti_drift_constraints(
-                source.text for source in constraint_sources
-            ),
+            anti_drift=anti_drift_constraints(source.text for source in constraint_sources),
             pending_overrides=overrides,
         )

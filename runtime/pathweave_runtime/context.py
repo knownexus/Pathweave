@@ -6,7 +6,12 @@ import re
 
 from .canon import CanonAccess
 from .characters import CharacterBundle, CharacterBundleCompiler, SourceExcerpt
-from .entities import IdentityGraph, UnknownIdentity, academy_cover_graph
+from .entities import (
+    IdentityGraph,
+    UnknownIdentity,
+    academy_cover_graph,
+    character_index_graph,
+)
 from .knowledge import KnowledgeCompiler, KnowledgeMatrix
 from .ledger import LedgerEntry, pending_story_entries
 from .mechanics import MechanicsCompiler, MechanicsRegistry
@@ -81,14 +86,26 @@ class SceneContextCompiler:
         return tuple(scopes)
 
     def identity_graph(self) -> IdentityGraph:
-        """Return the same pinned identity graph used by scene compilation."""
-        path = "character_sheets/covers/00_COVER_IDENTITIES.md"
+        """Build the pinned base entity registry, then layer scoped covers."""
+        index_path = "character_sheets/00_Character_Sheets_INDEX.md"
         try:
-            text = self.canon.read(path)
+            index_text = self.canon.read(index_path)
+            graph = character_index_graph(
+                index_text,
+                source=f"{self.canon.canon_path}/{index_path}@{self.canon.snapshot.sha}",
+            )
         except FileNotFoundError:
-            return IdentityGraph()
+            graph = IdentityGraph()
+
+        cover_path = "character_sheets/covers/00_COVER_IDENTITIES.md"
+        try:
+            cover_text = self.canon.read(cover_path)
+        except FileNotFoundError:
+            return graph
         return academy_cover_graph(
-            text, source=f"{self.canon.canon_path}/{path}@{self.canon.snapshot.sha}"
+            cover_text,
+            source=f"{self.canon.canon_path}/{cover_path}@{self.canon.snapshot.sha}",
+            base=graph,
         )
 
     def compile(self) -> SceneContext:
@@ -96,6 +113,7 @@ class SceneContextCompiler:
         location = _field(current_state, "When/where")
         participants_raw = _field(current_state, "Who")
         scopes = self._scopes(location)
+        active_scope = scopes[0] if len(scopes) == 1 else None
         graph = self.identity_graph()
 
         participant_ids: set[str] = set()
@@ -103,15 +121,24 @@ class SceneContextCompiler:
             for record in graph.records.values():
                 if _contains_label(participants_raw, record.canonical_name):
                     participant_ids.add(record.entity_id)
+
+            # Resolve global labels through the active scope so a cover binding can
+            # override a global shorthand without creating a second participant.
+            alias_bindings = list(graph.aliases_for_scope(None))
             for scope in scopes:
-                for binding in graph.aliases_for_scope(scope):
-                    if _contains_label(participants_raw, binding.label):
-                        try:
-                            participant_ids.add(
-                                graph.person_id(binding.label, scope=scope)
-                            )
-                        except UnknownIdentity:
-                            continue
+                alias_bindings.extend(graph.aliases_for_scope(scope))
+            seen_labels: set[str] = set()
+            for binding in alias_bindings:
+                key = binding.label.casefold()
+                if key in seen_labels or not _contains_label(participants_raw, binding.label):
+                    continue
+                seen_labels.add(key)
+                try:
+                    participant_ids.add(
+                        graph.person_id(binding.label, scope=active_scope)
+                    )
+                except UnknownIdentity:
+                    continue
 
         try:
             ledger_text = self.canon.live_ledger()

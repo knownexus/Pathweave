@@ -30,19 +30,11 @@ class RelationshipBundle:
         }
 
 
-def _name_labels(name: str) -> tuple[str, ...]:
-    labels = [name]
-    parts = name.split()
-    if len(parts) > 1:
-        labels.append(parts[0])
-    return tuple(dict.fromkeys(labels))
-
-
-def _heading_mentions(title: str, name: str) -> bool:
-    for label in _name_labels(name):
-        if re.search(rf"(?<![\w]){re.escape(label)}(?![\w])", title, re.IGNORECASE):
-            return True
-    return False
+def _heading_mentions(title: str, labels: tuple[str, ...]) -> bool:
+    return any(
+        re.search(rf"(?<![\w]){re.escape(label)}(?![\w])", title, re.IGNORECASE)
+        for label in labels
+    )
 
 
 def _compact_section(section: str, limit: int = 3500) -> str:
@@ -53,12 +45,19 @@ def _compact_section(section: str, limit: int = 3500) -> str:
     return section[:head].rstrip() + "\n\n[...middle omitted by runtime...]\n\n" + section[-tail:].lstrip()
 
 
-def _pair_sections(text: str, left_name: str, right_name: str) -> tuple[str, ...]:
+def _pair_sections(
+    text: str,
+    left_labels: tuple[str, ...],
+    right_labels: tuple[str, ...],
+) -> tuple[str, ...]:
     headings = list(re.finditer(r"^##\s+(.+?)\s*$", text, re.MULTILINE))
     result: list[str] = []
     for index, heading in enumerate(headings):
         title = heading.group(1)
-        if not (_heading_mentions(title, left_name) and _heading_mentions(title, right_name)):
+        if not (
+            _heading_mentions(title, left_labels)
+            and _heading_mentions(title, right_labels)
+        ):
             continue
         end = headings[index + 1].start() if index + 1 < len(headings) else len(text)
         result.append(_compact_section(text[heading.start():end].strip()))
@@ -90,7 +89,13 @@ class RelationshipCompiler:
             return None
         left = self.graph.records[left_id]
         right = self.graph.records[right_id]
-        excerpts = _pair_sections(self.map_text, left.canonical_name, right.canonical_name)
+        excerpts = _pair_sections(
+            self.map_text,
+            self.graph.global_labels(left_id),
+            self.graph.global_labels(right_id),
+        )
+        # PENDING attribution remains conservative: only canonical real-person
+        # names count here, not shorthand aliases that could occur in unrelated text.
         overrides = tuple(
             entry
             for entry in self.pending

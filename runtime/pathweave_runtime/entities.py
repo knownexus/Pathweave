@@ -51,8 +51,21 @@ class IdentityGraph:
     _alias_display: dict[tuple[str | None, str], str] = field(default_factory=dict)
 
     def add_entity(self, record: EntityRecord) -> None:
-        if record.entity_id in self.records and self.records[record.entity_id] != record:
-            raise IdentityResolutionError(f"conflicting entity id: {record.entity_id}")
+        existing = self.records.get(record.entity_id)
+        if existing is not None:
+            identity_shape = (
+                existing.canonical_name,
+                existing.independent_personhood,
+                existing.origin_id,
+            )
+            new_shape = (
+                record.canonical_name,
+                record.independent_personhood,
+                record.origin_id,
+            )
+            if identity_shape != new_shape:
+                raise IdentityResolutionError(f"conflicting entity id: {record.entity_id}")
+            return
         label = _key(record.canonical_name)
         previous = self._canonical_labels.get(label)
         if previous and previous != record.entity_id:
@@ -83,10 +96,13 @@ class IdentityGraph:
         if canonical:
             return self.records[canonical]
 
+        # Scoped bindings deliberately override global aliases. This is what lets
+        # global Jake=Jake Thayne coexist with Academy Jake=Phill.
         candidates: set[str] = set()
         if scope:
-            candidates |= self._aliases.get((_key(scope), normalized), set())
-        candidates |= self._aliases.get((None, normalized), set())
+            candidates = set(self._aliases.get((_key(scope), normalized), set()))
+        if not candidates:
+            candidates = set(self._aliases.get((None, normalized), set()))
 
         if not candidates:
             raise UnknownIdentity(label)
@@ -130,6 +146,14 @@ class IdentityGraph:
                 for entity_id in entity_ids:
                     yield AliasBinding(label=display, entity_id=entity_id, scope=scope)
 
+    def global_labels(self, entity_id: str) -> tuple[str, ...]:
+        record = self.records[entity_id]
+        labels = [record.canonical_name]
+        for binding in self.aliases_for_scope(None):
+            if binding.entity_id == entity_id and binding.label not in labels:
+                labels.append(binding.label)
+        return tuple(labels)
+
 
 def _strip_md(value: str) -> str:
     return value.replace("**", "").replace("`", "").strip()
@@ -142,13 +166,69 @@ def _wearer_name(cell: str) -> str:
     return re.sub(r"\s+", " ", value).strip()
 
 
-def academy_cover_graph(index_text: str, *, source: str | None = None) -> IdentityGraph:
-    """Build scoped Academy aliases from the canonical cover-identity table.
+def _sheet_names(index_text: str) -> tuple[str, ...]:
+    paths = re.findall(
+        r"(?:current/)?([A-Za-z0-9_]+)_Character_Sheet\.md", index_text
+    )
+    names: list[str] = []
+    for stem in paths:
+        name = stem.replace("_", " ")
+        if name not in names:
+            names.append(name)
+    return tuple(names)
 
-    This intentionally derives the mapping from canon rather than hardcoding
-    Jake/Vi/Charlie/Eli inside generation logic.
-    """
+
+_HONORIFICS = {
+    "goddess", "god", "lord", "lady", "king", "queen", "emperor", "empress",
+}
+
+
+def character_index_graph(index_text: str, *, source: str | None = None) -> IdentityGraph:
+    """Build a base recurring-character graph from the maintained sheet index."""
     graph = IdentityGraph()
+    names = _sheet_names(index_text)
+    for name in names:
+        graph.add_entity(
+            EntityRecord(
+                entity_id=_entity_id(name),
+                canonical_name=name,
+                source=source,
+            )
+        )
+
+    # Add only unambiguous one-token shorthands from multi-token current names.
+    # Honorifics are not aliases: "the Goddess" alone must not silently mean
+    # Artemis merely because she currently has the only goddess-titled sheet.
+    candidates: dict[str, set[str]] = {}
+    display: dict[str, str] = {}
+    for record in graph.records.values():
+        parts = record.canonical_name.split()
+        if len(parts) <= 1:
+            continue
+        labels = [parts[-1]]
+        if parts[0].casefold() not in _HONORIFICS:
+            labels.append(parts[0])
+        for label in labels:
+            key = _key(label)
+            candidates.setdefault(key, set()).add(record.entity_id)
+            display.setdefault(key, label)
+    for key, entity_ids in candidates.items():
+        if len(entity_ids) == 1:
+            entity_id = next(iter(entity_ids))
+            canonical_owner = graph._canonical_labels.get(key)
+            if canonical_owner is None or canonical_owner == entity_id:
+                graph.add_alias(display[key], entity_id, source=source)
+    return graph
+
+
+def academy_cover_graph(
+    index_text: str,
+    *,
+    source: str | None = None,
+    base: IdentityGraph | None = None,
+) -> IdentityGraph:
+    """Layer scoped Academy aliases from the canonical cover-identity table."""
+    graph = base if base is not None else IdentityGraph()
     rows = []
     for line in index_text.splitlines():
         if not line.startswith("|") or line.startswith("|---"):
@@ -168,17 +248,17 @@ def academy_cover_graph(index_text: str, *, source: str | None = None) -> Identi
 
     for wearer, _ in rows:
         entity_id = _entity_id(wearer)
-        graph.add_entity(
-            EntityRecord(
-                entity_id=entity_id,
-                canonical_name=wearer,
-                source=source,
+        if entity_id not in graph.records:
+            graph.add_entity(
+                EntityRecord(
+                    entity_id=entity_id,
+                    canonical_name=wearer,
+                    source=source,
+                )
             )
-        )
 
     for wearer, aliases in rows:
         entity_id = _entity_id(wearer)
         for alias in aliases:
             graph.add_alias(alias, entity_id, scope="academy", source=source)
-
     return graph

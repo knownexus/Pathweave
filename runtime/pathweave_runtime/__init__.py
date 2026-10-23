@@ -10,6 +10,7 @@ from .entities import (
     IdentityResolutionError,
     UnknownIdentity,
     academy_cover_graph,
+    character_index_graph,
 )
 from .knowledge import KnowledgeAssertion, KnowledgeCompiler, KnowledgeMatrix, KnowledgeState
 from .ledger import LedgerEntry, parse_ledger, pending_story_entries
@@ -85,6 +86,7 @@ __all__ = [
     "ValidationIssue",
     "ValidationReport",
     "academy_cover_graph",
+    "character_index_graph",
     "normalize_mechanical_value",
     "parse_ledger",
     "pending_story_entries",
