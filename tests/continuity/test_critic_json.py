@@ -9,7 +9,7 @@ import unittest
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "runtime"))
 
-from pathweave_runtime.context import SceneContext
+from pathweave_runtime.context import SceneContext, SessionTurn
 from pathweave_runtime.critic import SemanticCategory
 from pathweave_runtime.critic_json import (
     JsonSemanticCritic,
@@ -31,6 +31,12 @@ class CriticJsonTests(unittest.TestCase):
             participants_raw="Phill, Umbra",
             participant_entity_ids=("PHILL", "UMBRA"),
             active_scopes=(),
+            session_tail=(
+                SessionTurn(
+                    "user",
+                    "((Correction: Umbra already knows Phill's fox association.))",
+                ),
+            ),
             global_anti_drift=("Do not make Umbra rediscover known relationship facts.",),
         )
         self.candidate = GenerationCandidate(
@@ -56,7 +62,17 @@ class CriticJsonTests(unittest.TestCase):
             payload["runtime"]["draft_contract"]["knowledge_uses"][0]["query"],
             "Phill's established fox association",
         )
+        self.assertEqual(
+            payload["runtime"]["session_tail"],
+            [
+                {
+                    "role": "user",
+                    "text": "((Correction: Umbra already knows Phill's fox association.))",
+                }
+            ],
+        )
         self.assertTrue(any("do not rewrite" in rule.casefold() for rule in payload["rules"]))
+        self.assertTrue(any("session_tail" in rule for rule in payload["rules"]))
 
     def test_valid_json_maps_to_semantic_report(self):
         report = parse_semantic_review(

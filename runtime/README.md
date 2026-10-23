@@ -1,6 +1,6 @@
 # Pathweave continuity runtime
 
-This directory contains the executable continuity layer between Pathweave's GitHub canon and narrative generation. It does **not** create a second canon: every resolved value is tied to a pinned repository snapshot, current conversation state, or explicit runtime input with provenance.
+This directory contains the executable continuity layer between Pathweave's GitHub canon and narrative generation. It does **not** create a second canon: every resolved value is tied to a pinned repository snapshot, recent live conversation input, or explicit runtime evidence with provenance.
 
 ## Implemented
 
@@ -10,6 +10,7 @@ This directory contains the executable continuity layer between Pathweave's GitH
 - callback routing plus immutable, SHA-256-verified exact transcript evidence;
 - authoritative current-vs-snapshot mechanics without recalculation;
 - mandatory runtime-rule bundles sourced from pinned `00b`, File 07, and ASCENDANT `07a`, with an explicit completeness flag;
+- bounded recent live-session history (`SessionTurn`), visible to generation, annotation and semantic review without promoting it into persistent canon;
 - independent draft annotation so continuity-sensitive claims are extracted from prose by a separate reviewer rather than trusted from the generator;
 - deterministic validation for identity, knowledge, callbacks, mechanics and player agency;
 - automatic evidence-fed regeneration for sensitive callbacks and explicit unresolved knowledge;
@@ -28,10 +29,12 @@ Aliases are layered, not flattened. Coverage-repair ledger entries are evidence-
 
 Narrative generation is gated on the actual rule-source authorities being present in the scene packet. For ASCENDANT this means `project_session_rules`, `core_roleplay_rules`, and `communication_knowledge_invariants`; setting a boolean completeness flag without those pinned sources is insufficient.
 
+The recent session tail is runtime evidence, not a new canon file. It is chronological, includes the current user turn, and defaults to 40 messages (about 20 ordinary exchanges). Later user corrections/instructions in the tail control the exact session facts they explicitly change. OOC text remains OOC. Only emitted assistant output is recorded; drafts rejected by deterministic validation, unresolved retrieval, or bounded failure never enter later model context.
+
 The production flow is:
 
 ```text
-pinned scene packet + mandatory rules
+pinned scene packet + mandatory rules + bounded live-session tail
   → generator model produces draft prose
   → independent annotator inventories identity / knowledge / callback / mechanics / player-agency claims
   → deterministic validator
@@ -39,6 +42,7 @@ pinned scene packet + mandatory rules
   → resolved evidence is fed into a fresh scene packet and regenerated
   → semantic critic
   → emit or bounded regenerate
+  → record only the user turn + emitted assistant reply into the bounded session tail
 ```
 
 The independent annotator cannot mark a callback source as verified, cannot self-authorize a protected Phill action, and cannot declare a knowledge query resolved. For knowledge claims it supplies a human-readable retrieval query; the runtime derives a stable synthetic fact ID when no existing fact ID is known. Malformed annotation is fail-closed (`ANNOTATION_FAILURE`).
@@ -72,6 +76,8 @@ PYTHONPATH=runtime python -m pathweave_runtime \
 
 The bridge reads one prompt from stdin and writes only its role response to stdout. Run-mode exit codes are `0` for emitted text, `3` for `NEEDS_RETRIEVAL`, `4` for bounded blocking, and `2` for setup/model/runtime errors. Failed drafts are never printed. Receipts contain hashes/issue metadata rather than draft prose.
 
+For genuinely multi-turn use, keep one `PathweaveRuntime` instance alive and call `run(...)` repeatedly. The one-shot CLI intentionally does not pretend to persist a chat session across separate processes.
+
 ## Historical drift evaluation
 
 The benchmark definition and its cited authority are read from the **same pinned Git commit**. The critic sees the historical failure example and authority evidence, but not `expected_categories` or `corrected_behavior`. Reports include exact-label accuracy, at-least-one-expected-category detection rate, critic failures, missed/unexpected labels, and per-category precision/recall.
@@ -100,5 +106,5 @@ Historical regression specs live at `tests/continuity/cases/historical_drift.jso
 
 1. Run the historical eval corpus against candidate model/prompt configurations and record baseline reports.
 2. Add targeted resolvers for remaining `IDENTITY_UNRESOLVED` / `MECHANIC_UNRESOLVED` cases where current authority can safely answer them.
-3. Add a session-level integration harness that exercises refresh/re-ground behavior across multiple generated turns.
+3. Add an explicit re-pin/refresh API that can swap to a newer verified Git snapshot while preserving the bounded live-session tail.
 4. Add an optional provider package/bridge example outside the standard-library continuity core.

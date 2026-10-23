@@ -9,7 +9,7 @@ from .annotation import (
 )
 from .canon import CanonAccess, GitSnapshot, Registry, RegistryError
 from .characters import CharacterBundle, CharacterBundleCompiler, SourceExcerpt
-from .context import SceneContext, SceneContextCompiler
+from .context import SceneContext, SceneContextCompiler, SessionTurn
 from .critic import SemanticCategory, SemanticCritic, SemanticCriticReport, SemanticIssue
 from .critic_json import (
     JsonSemanticCritic,
@@ -73,7 +73,7 @@ __all__ = [
     "RelationshipCompiler", "RetrievalResult", "RetrievalRouter", "RuntimeAssemblyError",
     "RuntimeReceipt", "RuntimeRulesBundle", "RuntimeRulesCompiler", "SceneContext",
     "SceneContextCompiler", "SemanticCategory", "SemanticCritic", "SemanticCriticReport",
-    "SemanticIssue", "SourceExcerpt", "UnknownIdentity", "ValidationDisposition",
+    "SemanticIssue", "SessionTurn", "SourceExcerpt", "UnknownIdentity", "ValidationDisposition",
     "ValidationIssue", "ValidationReport", "academy_cover_graph", "annotation_prompt",
     "callable_dispatcher", "character_index_graph", "generation_payload", "generation_prompt",
     "load_drift_cases", "normalize_mechanical_value", "parse_annotation", "parse_drift_cases",

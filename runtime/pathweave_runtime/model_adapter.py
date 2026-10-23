@@ -40,6 +40,7 @@ def generation_payload(request: GenerationRequest) -> dict[str, object]:
         "rules": [
             "Return only the user-visible roleplay reply; no analysis, JSON, audit notes or source citations.",
             "Treat runtime_context as pinned authority for this generation attempt.",
+            "runtime_context.session_tail is the recent live conversation in chronological order. Later user corrections/instructions in that tail control the session facts they explicitly change; OOC text remains OOC and never becomes an in-story event.",
             "Follow runtime_context.runtime_rules exactly, including scripted dialogue, player agency, Vex/channel rendering and knowledge boundaries.",
             "Preserve established identity, relationship familiarity, personality, competence and known facts; do not re-ask or rediscover them without an in-story reason.",
             "Do not invent hidden knowledge, shared history, consent, permissions, mechanics or callbacks.",

@@ -20,6 +20,21 @@ from .rules import RuntimeRulesBundle, RuntimeRulesCompiler
 
 
 @dataclass(frozen=True)
+class SessionTurn:
+    role: str
+    text: str
+
+    def __post_init__(self) -> None:
+        if self.role not in {"user", "assistant"}:
+            raise ValueError("session turn role must be user or assistant")
+        if not isinstance(self.text, str) or not self.text.strip():
+            raise ValueError("session turn text must be non-empty")
+
+    def as_dict(self) -> dict[str, str]:
+        return {"role": self.role, "text": self.text}
+
+
+@dataclass(frozen=True)
 class SceneContext:
     grounding_sha: str
     canon_id: str
@@ -28,6 +43,7 @@ class SceneContext:
     participants_raw: str | None
     participant_entity_ids: tuple[str, ...]
     active_scopes: tuple[str, ...]
+    session_tail: tuple[SessionTurn, ...] = ()
     runtime_rules: RuntimeRulesBundle = field(default_factory=RuntimeRulesBundle)
     global_authority_excerpts: tuple[SourceExcerpt, ...] = ()
     global_anti_drift: tuple[str, ...] = ()
@@ -48,6 +64,7 @@ class SceneContext:
                 "participant_entity_ids": list(self.participant_entity_ids),
                 "active_scopes": list(self.active_scopes),
             },
+            "session_tail": [turn.as_dict() for turn in self.session_tail],
             "runtime_rules": self.runtime_rules.as_dict(),
             "global_authority_excerpts": [
                 source.as_dict() for source in self.global_authority_excerpts

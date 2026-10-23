@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+import json
 from pathlib import Path
 import sys
 import unittest
@@ -8,6 +9,7 @@ ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "runtime"))
 
 from pathweave_runtime.canon import CanonAccess
+from pathweave_runtime.context import SessionTurn
 from pathweave_runtime.generation import GenerationStatus
 from pathweave_runtime.session import PathweaveRuntime, RuntimeAssemblyError
 
@@ -91,17 +93,37 @@ def canon(*, communication: bool = True) -> CanonAccess:
 
 
 class Dispatcher:
-    def __init__(self):
+    def __init__(self, responses=None):
         self.calls = []
+        self.generate_payloads = []
+        self.responses = list(responses or ['Phill: "Okay."'])
+        self.generate_count = 0
 
     def __call__(self, purpose, prompt):
         self.calls.append(purpose)
         if purpose == "generate":
-            return 'Phill: "Okay."'
+            payload = json.loads(prompt)
+            self.generate_payloads.append(payload)
+            index = min(self.generate_count, len(self.responses) - 1)
+            self.generate_count += 1
+            return self.responses[index]
         if purpose == "annotate":
             return '{"identity_assertions":[],"knowledge_uses":[],"callback_uses":[],"mechanical_assertions":[],"player_actions":[]}'
         if purpose == "critic":
             return '{"issues":[]}'
+        raise AssertionError(purpose)
+
+
+class BlockingDispatcher(Dispatcher):
+    def __call__(self, purpose, prompt):
+        self.calls.append(purpose)
+        if purpose == "generate":
+            self.generate_payloads.append(json.loads(prompt))
+            return 'Phill: "I consent."'
+        if purpose == "annotate":
+            return '{"identity_assertions":[],"knowledge_uses":[],"callback_uses":[],"mechanical_assertions":[],"player_actions":[{"actor_entity_id":"PHILL","kind":"CONSENT"}]}'
+        if purpose == "critic":
+            raise AssertionError("critic must not run after deterministic block")
         raise AssertionError(purpose)
 
 
@@ -122,6 +144,73 @@ class SessionTests(unittest.TestCase):
         with self.assertRaises(RuntimeAssemblyError):
             PathweaveRuntime.build(canon(communication=False), dispatcher)
         self.assertEqual(dispatcher.calls, [])
+
+    def test_second_turn_receives_recent_live_conversation_in_order(self):
+        dispatcher = Dispatcher(['Phill: "One."', 'Phill: "Two."'])
+        runtime = PathweaveRuntime.build(canon(), dispatcher, tail_messages=40)
+        first = runtime.run("first user turn")
+        second = runtime.run("second user turn")
+        self.assertTrue(first.emittable)
+        self.assertTrue(second.emittable)
+        self.assertEqual(
+            dispatcher.generate_payloads[0]["runtime_context"]["session_tail"],
+            [{"role": "user", "text": "first user turn"}],
+        )
+        self.assertEqual(
+            dispatcher.generate_payloads[1]["runtime_context"]["session_tail"],
+            [
+                {"role": "user", "text": "first user turn"},
+                {"role": "assistant", "text": 'Phill: "One."'},
+                {"role": "user", "text": "second user turn"},
+            ],
+        )
+        self.assertEqual(
+            runtime.recent_history,
+            (
+                SessionTurn("user", "first user turn"),
+                SessionTurn("assistant", 'Phill: "One."'),
+                SessionTurn("user", "second user turn"),
+                SessionTurn("assistant", 'Phill: "Two."'),
+            ),
+        )
+
+    def test_tail_is_bounded_by_message_count(self):
+        dispatcher = Dispatcher(['A1', 'A2', 'A3'])
+        runtime = PathweaveRuntime.build(canon(), dispatcher, tail_messages=3)
+        runtime.run("U1")
+        runtime.run("U2")
+        runtime.run("U3")
+        self.assertEqual(len(runtime.recent_history), 3)
+        self.assertEqual(
+            runtime.recent_history,
+            (
+                SessionTurn("assistant", "A2"),
+                SessionTurn("user", "U3"),
+                SessionTurn("assistant", "A3"),
+            ),
+        )
+        third_tail = dispatcher.generate_payloads[2]["runtime_context"]["session_tail"]
+        self.assertEqual(len(third_tail), 3)
+        self.assertEqual(third_tail[-1], {"role": "user", "text": "U3"})
+
+    def test_blocked_draft_never_enters_session_history(self):
+        dispatcher = BlockingDispatcher()
+        runtime = PathweaveRuntime.build(
+            canon(), dispatcher, max_attempts=1, tail_messages=40
+        )
+        outcome = runtime.run("Do you consent?")
+        self.assertEqual(outcome.status, GenerationStatus.BLOCKED)
+        self.assertEqual(
+            runtime.recent_history,
+            (SessionTurn("user", "Do you consent?"),),
+        )
+        self.assertNotIn("I consent", " ".join(turn.text for turn in runtime.recent_history))
+
+    def test_session_turn_rejects_invalid_roles_and_empty_text(self):
+        with self.assertRaises(ValueError):
+            SessionTurn("system", "x")
+        with self.assertRaises(ValueError):
+            SessionTurn("user", "   ")
 
 
 if __name__ == "__main__":

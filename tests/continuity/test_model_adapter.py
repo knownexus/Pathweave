@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+from dataclasses import replace
 import json
 from pathlib import Path
 import sys
@@ -9,7 +10,7 @@ ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "runtime"))
 
 from pathweave_runtime.characters import SourceExcerpt
-from pathweave_runtime.context import SceneContext
+from pathweave_runtime.context import SceneContext, SessionTurn
 from pathweave_runtime.entities import EntityRecord, IdentityGraph
 from pathweave_runtime.generation import GenerationOrchestrator, GenerationRequest, GenerationStatus
 from pathweave_runtime.knowledge import KnowledgeMatrix
@@ -80,10 +81,16 @@ class RecordingDispatcher:
 
 
 class ModelAdapterTests(unittest.TestCase):
-    def test_generation_payload_contains_pinned_context_feedback_and_rules(self):
+    def test_generation_payload_contains_pinned_context_feedback_rules_and_session_tail(self):
+        scene = replace(
+            context(),
+            session_tail=(
+                SessionTurn("user", "((Correction: Umbra already knows that.))"),
+            ),
+        )
         request = GenerationRequest(
             user_input="continue",
-            context=context(),
+            context=scene,
             attempt=2,
             feedback=("KNOWN_INFORMATION_REASK: preserve familiarity",),
         )
@@ -91,11 +98,21 @@ class ModelAdapterTests(unittest.TestCase):
         self.assertEqual(payload["runtime_context"]["grounding_sha"], SHA)
         self.assertTrue(payload["runtime_context"]["runtime_rules"]["complete"])
         self.assertEqual(len(payload["runtime_context"]["runtime_rules"]["sources"]), 3)
+        self.assertEqual(
+            payload["runtime_context"]["session_tail"],
+            [
+                {
+                    "role": "user",
+                    "text": "((Correction: Umbra already knows that.))",
+                }
+            ],
+        )
         self.assertEqual(payload["attempt"], 2)
         self.assertIn("preserve familiarity", payload["feedback"][0])
         self.assertTrue(
             any("meaningful Phill decision" in rule for rule in payload["rules"])
         )
+        self.assertTrue(any("session_tail" in rule for rule in payload["rules"]))
 
     def test_generation_refuses_incomplete_runtime_rules_before_model_call(self):
         dispatcher = RecordingDispatcher()
