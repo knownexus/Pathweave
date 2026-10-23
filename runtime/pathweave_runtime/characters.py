@@ -105,6 +105,10 @@ def _slug(value: str) -> str:
     return re.sub(r"[^a-z0-9]+", "_", value.casefold()).strip("_")
 
 
+def _file_component(value: str) -> str:
+    return re.sub(r"[^A-Za-z0-9]+", "_", value).strip("_")
+
+
 class CharacterBundleCompiler:
     def __init__(
         self,
@@ -161,6 +165,29 @@ class CharacterBundleCompiler:
                 return path, text
         return None
 
+    def _active_cover_record(
+        self, entity_id: str, canonical_name: str
+    ) -> tuple[str, str] | None:
+        """Resolve only the current scene's explicit cover record.
+
+        The cover is a layer on the real person, never a replacement character.
+        We try the active aliases deterministically and only accept an existing
+        dedicated cover file.
+        """
+        if "academy" not in {scope.casefold() for scope in self.active_scopes}:
+            return None
+        canonical_component = _file_component(canonical_name)
+        for alias in self._active_aliases(entity_id):
+            alias_component = _file_component(alias)
+            path = (
+                "character_sheets/covers/"
+                f"{alias_component}_cover_of_{canonical_component}.md"
+            )
+            text = self._read_optional(path)
+            if text is not None:
+                return path, text
+        return None
+
     def global_authority_sources(self) -> tuple[SourceExcerpt, ...]:
         sources: list[SourceExcerpt] = []
         definitions = (
@@ -198,7 +225,7 @@ class CharacterBundleCompiler:
         record = self.graph.records[entity_id]
         global_sources = self.global_authority_sources()
         sources = list(global_sources if include_global_authority else ())
-        mirror_sources: list[SourceExcerpt] = []
+        local_sources: list[SourceExcerpt] = []
 
         mirror = self._current_mirror(record.canonical_name)
         if mirror:
@@ -219,7 +246,33 @@ class CharacterBundleCompiler:
                     text="\n\n".join(relevant),
                 )
                 sources.append(source)
-                mirror_sources.append(source)
+                local_sources.append(source)
+
+        cover = self._active_cover_record(entity_id, record.canonical_name)
+        if cover:
+            path, text = cover
+            # Older cover files intentionally preserve historical/superseded
+            # knowledge sections. Load only the current status plus local
+            # presentation/relationship/bleedover constraints. Exact current
+            # scene events still come from 00_CURRENT_STATE.md and session tail.
+            relevant = _matching_sections(
+                text,
+                (
+                    "current status",
+                    "cover presentation",
+                    "cover-name relationships",
+                    "bleedover guards",
+                ),
+            )
+            if relevant:
+                source = SourceExcerpt(
+                    path=f"{self.canon.canon_path}/{path}",
+                    grounding_sha=self.canon.snapshot.sha,
+                    authority="active_cover_record",
+                    text="\n\n".join(relevant),
+                )
+                sources.append(source)
+                local_sources.append(source)
 
         try:
             ledger_text = self.canon.live_ledger()
@@ -237,7 +290,7 @@ class CharacterBundleCompiler:
             if entry.mentions_any((record.canonical_name,))
         )
 
-        constraint_sources = sources if include_global_authority else mirror_sources
+        constraint_sources = sources if include_global_authority else local_sources
         return CharacterBundle(
             entity_id=entity_id,
             canonical_name=record.canonical_name,

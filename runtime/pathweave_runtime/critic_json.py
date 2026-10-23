@@ -68,6 +68,11 @@ def semantic_review_payload(
                     for source in bundle.source_excerpts
                     if source.authority == "current_character_mirror"
                 ],
+                "active_cover_record": [
+                    _clip(source.text)
+                    for source in bundle.source_excerpts
+                    if source.authority == "active_cover_record"
+                ],
                 "pending_override_text": [
                     _clip(entry.body) for entry in bundle.pending_overrides
                 ],
@@ -123,6 +128,7 @@ def semantic_review_prompt(
             "Report only meaningful continuity violations supported by the supplied runtime state.",
             "Treat current_state as the pinned authoritative save-state for the scene endpoint.",
             "Apply PENDING story overrides before stale long-term excerpts, but only for the exact facts their supplied bodies change.",
+            "Treat an active_cover_record as a local layer on the same real person, never as a replacement identity. Use its current-status and bleedover restrictions only while that cover is active.",
             "Treat session_tail as recent live-session evidence. Later user corrections/instructions in it control the session facts they explicitly change; OOC text is not an in-story event.",
             "Do not invent missing canon or infer character knowledge from AI knowledge.",
             "Established relationships and aliases do not reset personality or familiarity.",
