@@ -72,6 +72,7 @@ def validate_scene_context(
             "grounding_sha",
         )
 
+    expected_state_path = f"{context.canon_path}/00_CURRENT_STATE.md"
     state = context.current_state_source
     if state is None:
         issue(
@@ -87,6 +88,28 @@ def validate_scene_context(
                 "Current-state source does not carry current_state authority.",
                 state.path,
             )
+        if state.path != expected_state_path:
+            issue(
+                "CURRENT_STATE_PATH_MISMATCH",
+                (
+                    f"Current-state source path is {state.path}; expected "
+                    f"{expected_state_path}."
+                ),
+                state.path,
+            )
+
+    if not isinstance(context.location, str) or not context.location.strip():
+        issue(
+            "SCENE_LOCATION_MISSING",
+            "Compiled scene has no resolved **When/where:** value.",
+            "scene.location",
+        )
+    if not isinstance(context.participants_raw, str) or not context.participants_raw.strip():
+        issue(
+            "PARTICIPANTS_FIELD_MISSING",
+            "Compiled scene has no resolved **Who:** value.",
+            "scene.participants_raw",
+        )
 
     required_rules = {"project_session_rules", "core_roleplay_rules"}
     if context.canon_id == "ASCENDANT":
@@ -98,14 +121,28 @@ def validate_scene_context(
             "Mandatory runtime-rule authorities are incomplete for the selected canon.",
             "runtime_rules",
         )
+    seen_rule_authorities: set[str] = set()
     for source in context.runtime_rules.sources:
         check_sha(source.grounding_sha, source.path)
+        if source.authority in seen_rule_authorities:
+            issue(
+                "DUPLICATE_RUNTIME_RULE_AUTHORITY",
+                f"Runtime-rule authority {source.authority} appears more than once.",
+                source.authority,
+            )
+        seen_rule_authorities.add(source.authority)
 
     for source in context.global_authority_excerpts:
         check_sha(source.grounding_sha, source.path)
 
     participant_ids = tuple(context.participant_entity_ids)
     participant_set = set(participant_ids)
+    if not participant_set:
+        issue(
+            "NO_RESOLVED_PARTICIPANTS",
+            "Compiled scene contains no resolved participant entities.",
+            "participants",
+        )
     if len(participant_ids) != len(participant_set):
         issue(
             "DUPLICATE_PARTICIPANT",
@@ -134,9 +171,20 @@ def validate_scene_context(
                 bundle.entity_id,
             )
         has_cover = False
+        seen_source_authorities: set[str] = set()
         for source in bundle.source_excerpts:
             check_sha(source.grounding_sha, source.path)
             has_cover = has_cover or source.authority == "active_cover_record"
+            if source.authority in seen_source_authorities:
+                issue(
+                    "DUPLICATE_CHARACTER_SOURCE_AUTHORITY",
+                    (
+                        f"Character {bundle.entity_id} has more than one "
+                        f"{source.authority} source."
+                    ),
+                    bundle.entity_id,
+                )
+            seen_source_authorities.add(source.authority)
         if has_cover and not bundle.active_aliases:
             issue(
                 "COVER_WITHOUT_ACTIVE_ALIAS",

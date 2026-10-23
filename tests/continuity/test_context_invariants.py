@@ -95,7 +95,9 @@ def valid_context() -> SceneContext:
         participants_raw="Phill",
         participant_entity_ids=("PHILL",),
         active_scopes=(),
-        current_state_source=source("current_state", "00_CURRENT_STATE.md"),
+        current_state_source=source(
+            "current_state", "canons/ASCENDANT/00_CURRENT_STATE.md"
+        ),
         runtime_rules=rules,
         character_bundles=(character,),
         mechanics=mechanics,
@@ -192,6 +194,61 @@ class ContextInvariantTests(unittest.TestCase):
         report = validate_scene_context(context, graph())
         self.assertFalse(report.passed)
         self.assertIn("MIXED_GROUNDING", {item.code for item in report.issues})
+
+    def test_current_state_source_must_match_selected_canon_path(self):
+        context = replace(
+            valid_context(),
+            current_state_source=source("current_state", "canons/ROOT/00_CURRENT_STATE.md"),
+        )
+        report = validate_scene_context(context, graph())
+        self.assertIn("CURRENT_STATE_PATH_MISMATCH", {item.code for item in report.issues})
+
+    def test_scene_requires_location(self):
+        report = validate_scene_context(replace(valid_context(), location=None), graph())
+        self.assertIn("SCENE_LOCATION_MISSING", {item.code for item in report.issues})
+
+    def test_scene_requires_at_least_one_resolved_participant(self):
+        context = replace(
+            valid_context(),
+            participants_raw="Unmodelled NPC",
+            participant_entity_ids=(),
+            character_bundles=(),
+            mechanics=MechanicsRegistry(),
+        )
+        report = validate_scene_context(context, graph())
+        self.assertIn("NO_RESOLVED_PARTICIPANTS", {item.code for item in report.issues})
+
+    def test_runtime_rule_authorities_must_be_unique(self):
+        context = valid_context()
+        duplicate = source("project_session_rules", "control/duplicate.md")
+        context = replace(
+            context,
+            runtime_rules=RuntimeRulesBundle(
+                sources=(*context.runtime_rules.sources, duplicate),
+                complete=True,
+            ),
+        )
+        report = validate_scene_context(context, graph())
+        self.assertIn(
+            "DUPLICATE_RUNTIME_RULE_AUTHORITY",
+            {item.code for item in report.issues},
+        )
+
+    def test_character_source_authorities_must_be_unique(self):
+        context = valid_context()
+        bundle = context.character_bundles[0]
+        duplicate = source("current_character_mirror", "phill-duplicate.md")
+        context = replace(
+            context,
+            character_bundles=(
+                replace(bundle, source_excerpts=(*bundle.source_excerpts, duplicate)),
+            ),
+        )
+        report = validate_scene_context(context, graph())
+        self.assertIn(
+            "DUPLICATE_CHARACTER_SOURCE_AUTHORITY",
+            {item.code for item in report.issues},
+        )
 
     def test_participant_must_have_exactly_one_character_bundle(self):
         context = replace(valid_context(), character_bundles=())
