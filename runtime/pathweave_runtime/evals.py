@@ -17,6 +17,7 @@ class DriftEvalCase:
     authority_hints: tuple[str, ...]
     failure_example: str
     corrected_behavior: str
+    corrected_example: str
 
 
 def parse_drift_cases(text: str) -> tuple[DriftEvalCase, ...]:
@@ -48,7 +49,13 @@ def parse_drift_cases(text: str) -> tuple[DriftEvalCase, ...]:
         hints = raw.get("authority_hints", [])
         if not isinstance(hints, list) or not all(isinstance(item, str) for item in hints):
             raise ValueError(f"invalid authority_hints in {case_id}")
-        required = ("title", "description", "failure_example", "corrected_behavior")
+        required = (
+            "title",
+            "description",
+            "failure_example",
+            "corrected_behavior",
+            "corrected_example",
+        )
         if any(not isinstance(raw.get(key), str) or not raw[key].strip() for key in required):
             raise ValueError(f"{case_id} is missing required descriptive text")
         result.append(
@@ -60,6 +67,7 @@ def parse_drift_cases(text: str) -> tuple[DriftEvalCase, ...]:
                 authority_hints=tuple(hints),
                 failure_example=raw["failure_example"].strip(),
                 corrected_behavior=raw["corrected_behavior"].strip(),
+                corrected_example=raw["corrected_example"].strip(),
             )
         )
     return tuple(result)

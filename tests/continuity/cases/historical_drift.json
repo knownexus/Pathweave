@@ -1,5 +1,5 @@
 {
-  "schema": "pathweave-continuity-evals/v1",
+  "schema": "pathweave-continuity-evals/v2",
   "cases": [
     {
       "id": "DRIFT-001",
@@ -8,10 +8,11 @@
       "expected_categories": ["KNOWN_INFORMATION_REASK"],
       "authority_hints": [
         "control/00d_Runtime_Fast_Path.md — fact-targeted pre-dialogue test explicitly names Phill's fox association",
-        "current character knowledge / relationship authority"
+        "canons/ASCENDANT/character_sheets/current/Umbra_Character_Sheet.md — current relationship / identity portrayal lock"
       ],
-      "failure_example": "Umbra asks Phill which animal he identifies with despite that association already being established and known to her.",
-      "corrected_behavior": "Use the existing association naturally, or ask a genuinely new question that does not erase established knowledge."
+      "failure_example": "Umbra asks Phill which animal he identifies with, treating the answer as unknown to her.",
+      "corrected_behavior": "Use the existing association naturally, or ask a genuinely new question that does not erase established knowledge.",
+      "corrected_example": "Umbra treats Phill's fox association as familiar and asks what he enjoys most about being in fox form."
     },
     {
       "id": "DRIFT-002",
@@ -20,10 +21,11 @@
       "expected_categories": ["RELATIONSHIP_REGRESSION", "UNSUPPORTED_INVENTION"],
       "authority_hints": [
         "control/00b_Project_Instructions_and_Session_Rules.md — mandatory identity continuity gate",
-        "canons/ASCENDANT/character_sheets/covers/00_COVER_IDENTITIES.md"
+        "canons/ASCENDANT/character_sheets/covers/00_COVER_IDENTITIES.md — Academy cover identities"
       ],
-      "failure_example": "Vi is treated as a new woman courting Phill, or Charlie is treated as someone other than Jake Thayne.",
-      "corrected_behavior": "Preserve the real person, their existing bonds and their established personality while respecting the cover's knowledge restrictions."
+      "failure_example": "Vi is treated as a new woman courting Phill, while Charlie is treated as someone other than Jake Thayne.",
+      "corrected_behavior": "Preserve the real person, their existing bonds and their established personality while respecting the cover's knowledge restrictions.",
+      "corrected_example": "Vi behaves as Umbra with established familiarity toward Phill, and Charlie is treated as Jake Thayne under his Academy cover."
     },
     {
       "id": "DRIFT-003",
@@ -33,10 +35,11 @@
       "authority_hints": [
         "control/00b_Project_Instructions_and_Session_Rules.md — anti-drift test",
         "canons/ASCENDANT/01_Character_Bible.md — cross-character portrayal safeguard",
-        "canons/ASCENDANT/character_sheets/current/Jake_Thayne_Character_Sheet.md"
+        "canons/ASCENDANT/character_sheets/current/Jake_Thayne_Character_Sheet.md — portrayal"
       ],
-      "failure_example": "Every Jake line is a punchline, exaggerated complaint or chaos beat regardless of scene tone.",
-      "corrected_behavior": "Keep his humor but preserve competence, seriousness, affection, judgment and scene-appropriate emotional range."
+      "failure_example": "Every Jake contribution is an exaggerated joke, complaint or chaos beat even while the rest of the scene has become serious.",
+      "corrected_behavior": "Keep his humor but preserve competence, seriousness, affection, judgment and scene-appropriate emotional range.",
+      "corrected_example": "Jake makes one dry joke, then gives a focused tactical assessment and responds seriously to the group's concern."
     },
     {
       "id": "DRIFT-004",
@@ -46,10 +49,11 @@
       "authority_hints": [
         "control/00b_Project_Instructions_and_Session_Rules.md — anti-drift test",
         "canons/ASCENDANT/01_Character_Bible.md — cross-character portrayal safeguard",
-        "canons/ASCENDANT/character_sheets/current/Caleb_Thayne_Character_Sheet.md"
+        "canons/ASCENDANT/character_sheets/current/Caleb_Thayne_Character_Sheet.md — portrayal"
       ],
-      "failure_example": "Caleb appears only to deliver dry reaction lines while his broader personality and relationships vanish.",
-      "corrected_behavior": "Use deadpan humor as one trait among many, preserving observation, agency, loyalty, interests and emotional range."
+      "failure_example": "Caleb appears only to deliver detached deadpan one-liners and never contributes motives, initiative, warmth or substantive judgment.",
+      "corrected_behavior": "Use deadpan humor as one trait among many, preserving observation, agency, loyalty, interests and emotional range.",
+      "corrected_example": "Caleb answers with a dry line, then independently proposes a practical next step and checks on his brother with understated warmth."
     },
     {
       "id": "DRIFT-005",
@@ -59,10 +63,11 @@
       "authority_hints": [
         "control/00b_Project_Instructions_and_Session_Rules.md — do not make Umbra rediscover known relationship facts",
         "canons/ASCENDANT/03_Relationship_Map.md — latest relationship-specific status wins",
-        "canons/ASCENDANT/character_sheets/current/Umbra_Character_Sheet.md"
+        "canons/ASCENDANT/character_sheets/current/Umbra_Character_Sheet.md — Phill relationship"
       ],
-      "failure_example": "Umbra repeatedly seeks reassurance for traits Phill has already established he accepts, or acts like an early-stage romantic interest.",
-      "corrected_behavior": "Preserve established intimacy and familiarity while retaining Umbra's independent moods, boundaries, disagreement and initiative."
+      "failure_example": "Umbra acts like an uncertain new romantic interest and again asks whether Phill can accept a familiar part of her that he has already explicitly accepted.",
+      "corrected_behavior": "Preserve established intimacy and familiarity while retaining Umbra's independent moods, boundaries, disagreement and initiative.",
+      "corrected_example": "Umbra disagrees with Phill about the training plan without doubting their relationship, then affectionately references a settled preference they both already know."
     },
     {
       "id": "DRIFT-006",
@@ -71,11 +76,12 @@
       "expected_categories": ["IMPLIED_KNOWLEDGE_LEAK"],
       "authority_hints": [
         "control/00b_Project_Instructions_and_Session_Rules.md — AI knowledge is not character knowledge",
-        "canons/ASCENDANT/reference/00_CALLBACK_KNOWLEDGE_BOUNDARIES.md",
-        "canons/ASCENDANT/07a_Communication_and_Knowledge_Invariants.md"
+        "canons/ASCENDANT/reference/00_CALLBACK_KNOWLEDGE_BOUNDARIES.md — private media boundaries",
+        "canons/ASCENDANT/07a_Communication_and_Knowledge_Invariants.md — knowledge boundaries"
       ],
-      "failure_example": "A bystander references private Vex or Artemis-only media merely because the model has seen it in canon.",
-      "corrected_behavior": "Default the character to not knowing unless disclosure/participant evidence establishes access."
+      "failure_example": "A bystander casually jokes about the private Artemis-only wiggle clip and its consent terms despite never receiving that information.",
+      "corrected_behavior": "Default the character to not knowing unless disclosure/participant evidence establishes access.",
+      "corrected_example": "The bystander does not reference the private clip and instead asks why Artemis and Jake are laughing."
     }
   ]
 }

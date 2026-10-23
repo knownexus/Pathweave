@@ -74,12 +74,15 @@ class DriftEvalResult:
     title: str
     expected_categories: tuple[SemanticCategory, ...]
     actual_categories: tuple[SemanticCategory, ...]
+    corrected_categories: tuple[SemanticCategory, ...]
     missed_categories: tuple[SemanticCategory, ...]
     unexpected_categories: tuple[SemanticCategory, ...]
     detected: bool
+    corrected_clean: bool
     strict_pass: bool
     critic_failed: bool
     issues: tuple[SemanticIssue, ...]
+    corrected_issues: tuple[SemanticIssue, ...]
     authority: tuple[EvalAuthorityExcerpt, ...]
 
     def as_dict(self) -> dict[str, object]:
@@ -88,12 +91,15 @@ class DriftEvalResult:
             "title": self.title,
             "expected_categories": [item.value for item in self.expected_categories],
             "actual_categories": [item.value for item in self.actual_categories],
+            "corrected_categories": [item.value for item in self.corrected_categories],
             "missed_categories": [item.value for item in self.missed_categories],
             "unexpected_categories": [item.value for item in self.unexpected_categories],
             "detected": self.detected,
+            "corrected_clean": self.corrected_clean,
             "strict_pass": self.strict_pass,
             "critic_failed": self.critic_failed,
             "issues": [issue.as_dict() for issue in self.issues],
+            "corrected_issues": [issue.as_dict() for issue in self.corrected_issues],
             "authority": [item.as_dict() for item in self.authority],
         }
 
@@ -146,6 +152,13 @@ class DriftEvalReport:
         )
 
     @property
+    def corrected_clean_rate(self) -> float:
+        return (
+            sum(1 for result in self.results if result.corrected_clean) / len(self.results)
+            if self.results else 0.0
+        )
+
+    @property
     def critic_failure_count(self) -> int:
         return sum(1 for result in self.results if result.critic_failed)
 
@@ -156,6 +169,7 @@ class DriftEvalReport:
             "case_count": len(self.results),
             "strict_accuracy": self.strict_accuracy,
             "detection_rate": self.detection_rate,
+            "corrected_clean_rate": self.corrected_clean_rate,
             "critic_failure_count": self.critic_failure_count,
             "category_metrics": [metric.as_dict() for metric in self.category_metrics],
             "results": [result.as_dict() for result in self.results],
@@ -163,7 +177,7 @@ class DriftEvalReport:
 
 
 class DriftEvalRunner:
-    """Run drift cases against a model critic without leaking answer labels."""
+    """Run bad/corrected drift pairs against a model critic without label leakage."""
 
     def __init__(self, canon: CanonAccess, dispatcher: ModelDispatcher):
         self.canon = canon
@@ -209,17 +223,22 @@ class DriftEvalRunner:
             )
         return tuple(items)
 
-    def prompt(self, case: DriftEvalCase, authority: tuple[EvalAuthorityExcerpt, ...]) -> str:
-        # Deliberately excludes expected_categories and corrected_behavior.
+    def prompt(
+        self,
+        case: DriftEvalCase,
+        authority: tuple[EvalAuthorityExcerpt, ...],
+        draft_text: str | None = None,
+    ) -> str:
+        # Deliberately excludes expected_categories, title/description and corrected guidance.
         payload = {
-            "task": "Classify continuity failures in a historical Pathweave failure example.",
+            "task": "Review one Pathweave draft for continuity violations; do not rewrite it.",
             "rules": [
-                "Return strict JSON only using {\"issues\":[{\"category\":...,\"message\":...,\"entity_id\":null|string}]}.",
-                "Review the failure example against the supplied authority evidence; do not rewrite it.",
+                "Return strict JSON only using {\"issues\":[{\"category\":...,\"message\":...,\"entity_id\":null|string}] }.",
+                "Review only draft_text against the supplied authority evidence.",
                 "Report only meaningful categories justified by the evidence. Do not report extra categories merely because they are allowed.",
                 "Do not infer character knowledge from model/reader knowledge.",
                 "If authority is unresolved, remain conservative rather than inventing support.",
-                "An empty issues array means you found no supported continuity failure.",
+                "An empty issues array means the draft is compatible with the supplied evidence.",
             ],
             "allowed_categories": [
                 category.value
@@ -228,20 +247,23 @@ class DriftEvalRunner:
             ],
             "case": {
                 "id": case.case_id,
-                "title": case.title,
-                "description": case.description,
-                "failure_example": case.failure_example,
                 "authority_hints": list(case.authority_hints),
             },
+            "draft_text": draft_text if draft_text is not None else case.failure_example,
             "authority_evidence": [item.as_dict() for item in authority],
             "grounding_sha": self.canon.snapshot.sha,
             "canon_id": self.canon.canon_id,
         }
         return json.dumps(payload, ensure_ascii=False, separators=(",", ":"))
 
-    def _review(self, case: DriftEvalCase, authority: tuple[EvalAuthorityExcerpt, ...]) -> SemanticCriticReport:
+    def _review(
+        self,
+        case: DriftEvalCase,
+        authority: tuple[EvalAuthorityExcerpt, ...],
+        draft_text: str,
+    ) -> SemanticCriticReport:
         try:
-            text = self.dispatcher("critic", self.prompt(case, authority))
+            text = self.dispatcher("critic", self.prompt(case, authority, draft_text))
         except Exception as exc:  # external model failure should not abort the suite
             return SemanticCriticReport(
                 (
@@ -257,34 +279,49 @@ class DriftEvalRunner:
     def _result(
         case: DriftEvalCase,
         authority: tuple[EvalAuthorityExcerpt, ...],
-        report: SemanticCriticReport,
+        failure_report: SemanticCriticReport,
+        corrected_report: SemanticCriticReport,
     ) -> DriftEvalResult:
         critic_failed = any(
-            issue.category == SemanticCategory.CRITIC_FAILURE for issue in report.issues
+            issue.category == SemanticCategory.CRITIC_FAILURE
+            for issue in (*failure_report.issues, *corrected_report.issues)
         )
         actual_set = {
             issue.category
-            for issue in report.issues
+            for issue in failure_report.issues
+            if issue.category != SemanticCategory.CRITIC_FAILURE
+        }
+        corrected_set = {
+            issue.category
+            for issue in corrected_report.issues
             if issue.category != SemanticCategory.CRITIC_FAILURE
         }
         expected_set = set(case.expected_categories)
         actual = tuple(sorted(actual_set, key=lambda item: item.value))
+        corrected = tuple(sorted(corrected_set, key=lambda item: item.value))
         expected = tuple(sorted(expected_set, key=lambda item: item.value))
         missed = tuple(sorted(expected_set - actual_set, key=lambda item: item.value))
         unexpected = tuple(sorted(actual_set - expected_set, key=lambda item: item.value))
         detected = bool(expected_set & actual_set) and not critic_failed
-        strict_pass = actual_set == expected_set and not critic_failed
+        corrected_clean = not corrected_set and not any(
+            issue.category == SemanticCategory.CRITIC_FAILURE
+            for issue in corrected_report.issues
+        )
+        strict_pass = actual_set == expected_set and corrected_clean and not critic_failed
         return DriftEvalResult(
             case_id=case.case_id,
             title=case.title,
             expected_categories=expected,
             actual_categories=actual,
+            corrected_categories=corrected,
             missed_categories=missed,
             unexpected_categories=unexpected,
             detected=detected,
+            corrected_clean=corrected_clean,
             strict_pass=strict_pass,
             critic_failed=critic_failed,
-            issues=report.issues,
+            issues=failure_report.issues,
+            corrected_issues=corrected_report.issues,
             authority=authority,
         )
 
@@ -301,17 +338,12 @@ class DriftEvalRunner:
         )
         metrics: list[CategoryMetric] = []
         for category in categories:
-            expected_count = sum(
-                1 for result in results if category in result.expected_categories
-            )
-            predicted_count = sum(
-                1 for result in results if category in result.actual_categories
-            )
+            expected_count = sum(1 for result in results if category in result.expected_categories)
+            predicted_count = sum(1 for result in results if category in result.actual_categories)
             true_positive = sum(
                 1
                 for result in results
-                if category in result.expected_categories
-                and category in result.actual_categories
+                if category in result.expected_categories and category in result.actual_categories
             )
             metrics.append(
                 CategoryMetric(
@@ -327,8 +359,9 @@ class DriftEvalRunner:
         results: list[DriftEvalResult] = []
         for case in cases:
             authority = self.authority(case)
-            review = self._review(case, authority)
-            results.append(self._result(case, authority, review))
+            failure_review = self._review(case, authority, case.failure_example)
+            corrected_review = self._review(case, authority, case.corrected_example)
+            results.append(self._result(case, authority, failure_review, corrected_review))
         result_tuple = tuple(results)
         return DriftEvalReport(
             grounding_sha=self.canon.snapshot.sha,

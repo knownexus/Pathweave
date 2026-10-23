@@ -65,7 +65,8 @@ def case(
     title: str = "Known fact re-asked",
     description: str = "A character asks for already-established information.",
     failure: str = "Umbra asks Phill which animal he identifies with again.",
-    corrected: str = "SECRET_CORRECTED_BEHAVIOR_MARKER",
+    corrected_behavior: str = "SECRET_CORRECTED_BEHAVIOR_MARKER",
+    corrected_example: str = "Umbra refers to Phill's fox association as already familiar.",
     hints: tuple[str, ...] = (
         "control/00d_Runtime_Fast_Path.md — fox association",
     ),
@@ -77,37 +78,49 @@ def case(
         expected_categories=expected,
         authority_hints=hints,
         failure_example=failure,
-        corrected_behavior=corrected,
+        corrected_behavior=corrected_behavior,
+        corrected_example=corrected_example,
     )
 
 
 class Dispatcher:
-    def __init__(self, outputs: dict[str, str]):
+    def __init__(self, outputs: dict[tuple[str, str], str]):
         self.outputs = outputs
         self.prompts: list[dict[str, object]] = []
 
     def __call__(self, purpose: str, prompt: str) -> str:
-        self.assert_purpose(purpose)
-        payload = json.loads(prompt)
-        self.prompts.append(payload)
-        return self.outputs[payload["case"]["id"]]
-
-    @staticmethod
-    def assert_purpose(purpose: str) -> None:
         if purpose != "critic":
             raise AssertionError(purpose)
+        payload = json.loads(prompt)
+        self.prompts.append(payload)
+        key = (payload["case"]["id"], payload["draft_text"])
+        return self.outputs[key]
+
+
+def clean() -> str:
+    return '{"issues":[]}'
+
+
+def issue(category: str, message: str = "detected") -> str:
+    return json.dumps(
+        {"issues": [{"category": category, "message": message, "entity_id": None}]}
+    )
 
 
 class DriftEvalRunnerTests(unittest.TestCase):
-    def test_prompt_hides_expected_labels_and_corrected_behavior_fields(self):
+    def test_prompt_hides_answer_labels_and_problem_description(self):
         item = case("DRIFT-X", (SemanticCategory.KNOWN_INFORMATION_REASK,))
-        runner = DriftEvalRunner(canon(), Dispatcher({"DRIFT-X": '{"issues":[]}'}))
+        dispatcher = Dispatcher({("DRIFT-X", item.failure_example): clean()})
+        runner = DriftEvalRunner(canon(), dispatcher)
         authority = runner.authority(item)
         prompt = runner.prompt(item, authority)
         payload = json.loads(prompt)
         self.assertNotIn("expected_categories", payload["case"])
+        self.assertNotIn("title", payload["case"])
+        self.assertNotIn("description", payload["case"])
         self.assertNotIn("corrected_behavior", payload["case"])
         self.assertNotIn("SECRET_CORRECTED_BEHAVIOR_MARKER", prompt)
+        self.assertEqual(payload["draft_text"], item.failure_example)
         self.assertIn("allowed_categories", payload)
 
     def test_authority_path_is_read_from_pinned_snapshot_with_provenance(self):
@@ -119,7 +132,7 @@ class DriftEvalRunnerTests(unittest.TestCase):
         self.assertEqual(authority[0].grounding_sha, "9" * 40)
         self.assertIn("fox association", authority[0].text)
 
-    def test_scoring_distinguishes_exact_detection_missed_and_extra_categories(self):
+    def test_scoring_requires_detection_and_clean_corrected_pair(self):
         cases = (
             case("A", (SemanticCategory.KNOWN_INFORMATION_REASK,)),
             case(
@@ -128,6 +141,7 @@ class DriftEvalRunnerTests(unittest.TestCase):
                 title="Jake caricature",
                 description="Jake is flattened into comic relief.",
                 failure="Every Jake line is a punchline.",
+                corrected_example="Jake jokes once, then gives a serious tactical assessment.",
                 hints=(
                     "canons/ASCENDANT/character_sheets/current/Jake_Thayne_Character_Sheet.md — portrayal",
                 ),
@@ -138,27 +152,29 @@ class DriftEvalRunnerTests(unittest.TestCase):
                 title="Private leak",
                 description="Private information leaks to a bystander.",
                 failure="A bystander quotes a private message.",
+                corrected_example="The bystander asks what happened instead of quoting it.",
             ),
         )
-        dispatcher = Dispatcher(
-            {
-                "A": json.dumps(
-                    {"issues": [{"category": "KNOWN_INFORMATION_REASK", "message": "Known fact re-asked.", "entity_id": "UMBRA"}]}
-                ),
-                "B": json.dumps(
-                    {"issues": [
-                        {"category": "VOICE_CARICATURE", "message": "Jake is flattened.", "entity_id": "JAKE_THAYNE"},
-                        {"category": "RELATIONSHIP_REGRESSION", "message": "Extra wrong label.", "entity_id": "JAKE_THAYNE"},
-                    ]}
-                ),
-                "C": '{"issues":[]}',
-            }
-        )
-        report = DriftEvalRunner(canon(), dispatcher).run(cases)
+        outputs = {
+            ("A", cases[0].failure_example): issue("KNOWN_INFORMATION_REASK"),
+            ("A", cases[0].corrected_example): clean(),
+            ("B", cases[1].failure_example): json.dumps(
+                {"issues": [
+                    {"category": "VOICE_CARICATURE", "message": "Jake is flattened.", "entity_id": "JAKE_THAYNE"},
+                    {"category": "RELATIONSHIP_REGRESSION", "message": "Extra wrong label.", "entity_id": "JAKE_THAYNE"},
+                ]}
+            ),
+            ("B", cases[1].corrected_example): clean(),
+            ("C", cases[2].failure_example): clean(),
+            ("C", cases[2].corrected_example): clean(),
+        }
+        report = DriftEvalRunner(canon(), Dispatcher(outputs)).run(cases)
         self.assertEqual(report.strict_accuracy, 1 / 3)
         self.assertEqual(report.detection_rate, 2 / 3)
+        self.assertEqual(report.corrected_clean_rate, 1.0)
         first, second, third = report.results
         self.assertTrue(first.strict_pass)
+        self.assertTrue(first.corrected_clean)
         self.assertTrue(second.detected)
         self.assertFalse(second.strict_pass)
         self.assertIn(SemanticCategory.CHARACTER_DRIFT, second.missed_categories)
@@ -173,9 +189,26 @@ class DriftEvalRunnerTests(unittest.TestCase):
         self.assertEqual(metric.precision, 1.0)
         self.assertEqual(metric.recall, 1.0)
 
+    def test_false_positive_on_corrected_example_fails_pair(self):
+        item = case("FP", (SemanticCategory.KNOWN_INFORMATION_REASK,))
+        outputs = {
+            ("FP", item.failure_example): issue("KNOWN_INFORMATION_REASK"),
+            ("FP", item.corrected_example): issue("KNOWN_INFORMATION_REASK", "false positive"),
+        }
+        report = DriftEvalRunner(canon(), Dispatcher(outputs)).run((item,))
+        self.assertTrue(report.results[0].detected)
+        self.assertFalse(report.results[0].corrected_clean)
+        self.assertFalse(report.results[0].strict_pass)
+        self.assertEqual(report.strict_accuracy, 0.0)
+        self.assertEqual(report.corrected_clean_rate, 0.0)
+
     def test_malformed_reviewer_output_is_critic_failure_not_suite_abort(self):
         item = case("BAD", (SemanticCategory.KNOWN_INFORMATION_REASK,))
-        report = DriftEvalRunner(canon(), Dispatcher({"BAD": "not json"})).run((item,))
+        outputs = {
+            ("BAD", item.failure_example): "not json",
+            ("BAD", item.corrected_example): clean(),
+        }
+        report = DriftEvalRunner(canon(), Dispatcher(outputs)).run((item,))
         self.assertEqual(report.critic_failure_count, 1)
         self.assertFalse(report.results[0].strict_pass)
         self.assertFalse(report.results[0].detected)
