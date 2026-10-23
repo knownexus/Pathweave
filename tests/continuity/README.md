@@ -4,20 +4,17 @@ These tests turn observed Pathweave drift into permanent executable checks.
 
 Coverage currently includes:
 
-- recurring-character discovery from the maintained character-sheet index;
-- global shorthand versus scene-scoped cover aliases (`Jake`/`Charlie` etc.);
-- projection/personhood resolution and current-scene participant canonicalization;
+- recurring-character discovery and global-vs-scoped identity resolution;
+- projection/personhood and scene participant canonicalization;
 - PENDING story-delta classification versus coverage/maintenance state;
-- provenance-bearing character bundles and anti-drift constraints;
-- relationship routing using current identity labels;
+- character bundles, anti-drift constraints and relationship routing;
 - `KNOWN` / `UNKNOWN` / `UNRESOLVED` knowledge state;
 - callback/provenance routing, exact-source requirements and knowledge guards;
+- immutable transcript evidence resolution with package/manifest routing and shard SHA-256 verification;
 - current-vs-snapshot stat-sheet mechanics;
 - deterministic blocking of wrong identities, explicit knowledge leaks, stale/wrong mechanics and protected assistant-generated Phill choices;
 - retrieval requests for unresolved knowledge or sensitive unverified callbacks;
 - bounded regeneration after deterministic or semantic failures;
-- fail-closed `NEEDS_RETRIEVAL` outcomes that never expose the draft;
-- semantic critic rewrites for categories such as caricature/relationship drift;
-- runtime receipts containing hashes and issue metadata rather than candidate prose.
+- fail-closed `NEEDS_RETRIEVAL` outcomes and hash-only runtime receipts.
 
-Later regressions should use real historical drift cases for known-information re-asks, character caricature and relationship regression, then exercise the exact-evidence resolver and full live adapter.
+Later regressions should use real historical drift cases for known-information re-asks, character caricature and relationship regression, then exercise evidence-fed regeneration and the live model adapter.
