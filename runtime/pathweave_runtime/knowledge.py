@@ -7,12 +7,17 @@ import hashlib
 import re
 
 from .characters import CharacterBundle
+from .ledger import LedgerEntry
 
 
 class KnowledgeState(str, Enum):
     KNOWN = "KNOWN"
     UNKNOWN = "UNKNOWN"
     UNRESOLVED = "UNRESOLVED"
+
+
+_MIRROR_PRECEDENCE = 10
+_PENDING_PRECEDENCE = 100
 
 
 @dataclass(frozen=True)
@@ -23,8 +28,9 @@ class KnowledgeAssertion:
     statement: str
     source_path: str
     grounding_sha: str
+    precedence: int = 0
 
-    def as_dict(self) -> dict[str, str]:
+    def as_dict(self) -> dict[str, object]:
         return {
             "fact_id": self.fact_id,
             "entity_id": self.entity_id,
@@ -32,6 +38,7 @@ class KnowledgeAssertion:
             "statement": self.statement,
             "source_path": self.source_path,
             "grounding_sha": self.grounding_sha,
+            "precedence": self.precedence,
         }
 
 
@@ -47,6 +54,7 @@ def _fact_id(statement: str) -> str:
 
 
 def _parse_line(entity_name: str, line: str) -> tuple[KnowledgeState, str] | None:
+    """Parse knowledge bullets inside an already-attributed character mirror."""
     text = _plain(line)
     if not text or text.startswith("#"):
         return None
@@ -63,22 +71,59 @@ def _parse_line(entity_name: str, line: str) -> tuple[KnowledgeState, str] | Non
     return None
 
 
+def _parse_pending_line(
+    canonical_name: str, line: str
+) -> tuple[KnowledgeState, str] | None:
+    """Parse only canonically attributed knowledge deltas from a PENDING entry.
+
+    Cover aliases and shortened names are intentionally not accepted here: a live
+    ledger line saying "Jake knows ..." is ambiguous during the Academy exercise,
+    while "Jake Thayne knows ..." is not.
+    """
+    text = _plain(line)
+    if not text or text.startswith("#"):
+        return None
+    folded = text.casefold()
+    label = canonical_name.casefold()
+    prefixes = (
+        (f"{label} now knows ", KnowledgeState.KNOWN),
+        (f"{label} knows ", KnowledgeState.KNOWN),
+        (f"{label} does not know ", KnowledgeState.UNKNOWN),
+    )
+    for prefix, state in prefixes:
+        if folded.startswith(prefix):
+            return state, text[len(prefix) :].strip()
+    return None
+
+
 class KnowledgeMatrix:
     def __init__(self, assertions: tuple[KnowledgeAssertion, ...] = ()):
         self.assertions = assertions
-        self._by_entity: dict[str, dict[str, KnowledgeState]] = {}
+        self._by_entity: dict[str, dict[str, tuple[KnowledgeState, int]]] = {}
         for assertion in assertions:
             states = self._by_entity.setdefault(assertion.entity_id, {})
             previous = states.get(assertion.fact_id)
-            if previous is not None and previous != assertion.state:
-                states[assertion.fact_id] = KnowledgeState.UNRESOLVED
-            else:
-                states[assertion.fact_id] = assertion.state
+            if previous is None:
+                states[assertion.fact_id] = (assertion.state, assertion.precedence)
+                continue
+            previous_state, previous_precedence = previous
+            if assertion.precedence > previous_precedence:
+                states[assertion.fact_id] = (assertion.state, assertion.precedence)
+            elif assertion.precedence < previous_precedence:
+                continue
+            elif previous_state != assertion.state:
+                states[assertion.fact_id] = (
+                    KnowledgeState.UNRESOLVED,
+                    assertion.precedence,
+                )
 
     def state(self, entity_id: str, fact_id: str) -> KnowledgeState:
-        return self._by_entity.get(entity_id, {}).get(
-            fact_id, KnowledgeState.UNRESOLVED
-        )
+        resolved = self._by_entity.get(entity_id, {}).get(fact_id)
+        return resolved[0] if resolved is not None else KnowledgeState.UNRESOLVED
+
+    def precedence(self, entity_id: str, fact_id: str) -> int | None:
+        resolved = self._by_entity.get(entity_id, {}).get(fact_id)
+        return resolved[1] if resolved is not None else None
 
     def as_dict(self) -> dict[str, object]:
         return {
@@ -88,11 +133,18 @@ class KnowledgeMatrix:
 
 
 class KnowledgeCompiler:
-    """Extract only high-confidence explicit knowledge lines from current mirrors."""
+    """Extract only high-confidence explicit knowledge lines from pinned sources."""
 
-    def compile(self, bundles: tuple[CharacterBundle, ...]) -> KnowledgeMatrix:
+    def compile(
+        self,
+        bundles: tuple[CharacterBundle, ...],
+        *,
+        pending_story_overrides: tuple[LedgerEntry, ...] = (),
+        grounding_sha: str | None = None,
+    ) -> KnowledgeMatrix:
         assertions: list[KnowledgeAssertion] = []
-        seen: set[tuple[str, str, KnowledgeState]] = set()
+        seen: set[tuple[str, str, KnowledgeState, int, str]] = set()
+
         for bundle in bundles:
             for source in bundle.source_excerpts:
                 if source.authority != "current_character_mirror":
@@ -103,7 +155,13 @@ class KnowledgeCompiler:
                         continue
                     state, statement = parsed
                     fact_id = _fact_id(statement)
-                    key = (bundle.entity_id, fact_id, state)
+                    key = (
+                        bundle.entity_id,
+                        fact_id,
+                        state,
+                        _MIRROR_PRECEDENCE,
+                        source.path,
+                    )
                     if key in seen:
                         continue
                     seen.add(key)
@@ -115,6 +173,41 @@ class KnowledgeCompiler:
                             statement=statement,
                             source_path=source.path,
                             grounding_sha=source.grounding_sha,
+                            precedence=_MIRROR_PRECEDENCE,
                         )
                     )
+
+        if pending_story_overrides:
+            pending_sha = grounding_sha or ""
+            for entry in pending_story_overrides:
+                source_path = entry.source or "live-ledger"
+                for bundle in bundles:
+                    for line in entry.body.splitlines():
+                        parsed = _parse_pending_line(bundle.canonical_name, line)
+                        if parsed is None:
+                            continue
+                        state, statement = parsed
+                        fact_id = _fact_id(statement)
+                        key = (
+                            bundle.entity_id,
+                            fact_id,
+                            state,
+                            _PENDING_PRECEDENCE,
+                            source_path,
+                        )
+                        if key in seen:
+                            continue
+                        seen.add(key)
+                        assertions.append(
+                            KnowledgeAssertion(
+                                fact_id=fact_id,
+                                entity_id=bundle.entity_id,
+                                state=state,
+                                statement=statement,
+                                source_path=source_path,
+                                grounding_sha=pending_sha,
+                                precedence=_PENDING_PRECEDENCE,
+                            )
+                        )
+
         return KnowledgeMatrix(tuple(assertions))

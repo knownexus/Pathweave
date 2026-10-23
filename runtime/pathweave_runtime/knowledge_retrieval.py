@@ -96,14 +96,14 @@ class KnowledgeEvidencePacket:
             "retrieval": self.retrieval.as_dict() if self.retrieval else None,
             "exact_evidence": self.exact_evidence.as_dict() if self.exact_evidence else None,
             "rule": (
-                "Only an explicit KnowledgeAssertion may deterministically resolve state; "
+                "Only an effective explicit KnowledgeAssertion may deterministically resolve state; "
                 "other retrieved material is evidence for source-aware review, not an automatic knowledge grant."
             ),
         }
 
 
 class KnowledgeEvidenceResolver:
-    """Find explicit knowledge assertions first; attach broader evidence second."""
+    """Find effective explicit knowledge assertions first; attach broader evidence second."""
 
     def __init__(
         self,
@@ -115,30 +115,61 @@ class KnowledgeEvidenceResolver:
         self.exact_evidence = exact_evidence
 
     @staticmethod
+    def _effective_assertions(
+        context: SceneContext, entity_id: str
+    ) -> tuple[KnowledgeAssertion, ...]:
+        grouped: dict[str, list[KnowledgeAssertion]] = {}
+        for assertion in context.knowledge.assertions:
+            if assertion.entity_id == entity_id:
+                grouped.setdefault(assertion.fact_id, []).append(assertion)
+
+        effective: list[KnowledgeAssertion] = []
+        for fact_id, assertions in grouped.items():
+            state = context.knowledge.state(entity_id, fact_id)
+            precedence = context.knowledge.precedence(entity_id, fact_id)
+            if state == KnowledgeState.UNRESOLVED or precedence is None:
+                continue
+            candidates = [
+                assertion
+                for assertion in assertions
+                if assertion.precedence == precedence and assertion.state == state
+            ]
+            if not candidates:
+                continue
+            # Multiple same-state assertions at the winning authority level are
+            # equivalent for resolution; keep the newest appended provenance item.
+            effective.append(candidates[-1])
+        return tuple(effective)
+
+    @classmethod
     def _assertion_match(
-        context: SceneContext, entity_id: str, fact_id: str, query: str
+        cls, context: SceneContext, entity_id: str, fact_id: str, query: str
     ) -> KnowledgeAssertion | None:
+        effective = cls._effective_assertions(context, entity_id)
         direct = [
-            assertion
-            for assertion in context.knowledge.assertions
-            if assertion.entity_id == entity_id and assertion.fact_id == fact_id
+            assertion for assertion in effective if assertion.fact_id == fact_id
         ]
         if len(direct) == 1:
             return direct[0]
 
         candidates: list[tuple[int, KnowledgeAssertion]] = []
         minimum = _minimum_score(query)
-        for assertion in context.knowledge.assertions:
-            if assertion.entity_id != entity_id:
-                continue
+        for assertion in effective:
             score = _score(query, assertion.statement)
             if score >= minimum:
                 candidates.append((score, assertion))
         if not candidates:
             return None
-        candidates.sort(key=lambda item: item[0], reverse=True)
+        candidates.sort(
+            key=lambda item: (item[0], item[1].precedence), reverse=True
+        )
         top_score = candidates[0][0]
-        top = [assertion for score, assertion in candidates if score == top_score]
+        top_precedence = candidates[0][1].precedence
+        top = [
+            assertion
+            for score, assertion in candidates
+            if score == top_score and assertion.precedence == top_precedence
+        ]
         if len(top) != 1:
             return None
         return top[0]
@@ -149,10 +180,12 @@ class KnowledgeEvidenceResolver:
     ) -> tuple[KnowledgeSourceExcerpt, ...]:
         minimum = _minimum_score(query)
         items: list[KnowledgeSourceExcerpt] = []
+        canonical_name: str | None = None
 
         for bundle in context.character_bundles:
             if bundle.entity_id != entity_id:
                 continue
+            canonical_name = bundle.canonical_name
             for source in bundle.source_excerpts:
                 score = _score(query, source.text)
                 if score >= minimum:
@@ -197,6 +230,25 @@ class KnowledgeEvidenceResolver:
                         KnowledgeSourceExcerpt(
                             source_path=entry.source or "live-ledger",
                             authority="pending_relationship_override",
+                            text=_clip(entry.body),
+                            score=score,
+                        )
+                    )
+
+        if canonical_name:
+            label_pattern = re.compile(
+                rf"(?<![\w]){re.escape(canonical_name)}(?![\w])",
+                re.IGNORECASE,
+            )
+            for entry in context.pending_story_overrides:
+                if not label_pattern.search(entry.body):
+                    continue
+                score = _score(query, entry.body)
+                if score >= minimum:
+                    items.append(
+                        KnowledgeSourceExcerpt(
+                            source_path=entry.source or "live-ledger",
+                            authority="pending_story_override",
                             text=_clip(entry.body),
                             score=score,
                         )

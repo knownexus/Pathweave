@@ -210,6 +210,7 @@ class GenerationOrchestrator:
                 statement=packet.query,
                 source_path=matched.source_path,
                 grounding_sha=matched.grounding_sha,
+                precedence=matched.precedence,
             )
             key = (item.entity_id, item.fact_id, item.state, item.statement)
             if key not in existing:

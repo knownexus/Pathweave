@@ -210,7 +210,11 @@ class SceneContextCompiler:
             for entity_id in ordered_ids
         )
         relationships = RelationshipCompiler(self.canon, graph).compile_for(ordered_ids)
-        knowledge = KnowledgeCompiler().compile(bundles)
+        knowledge = KnowledgeCompiler().compile(
+            bundles,
+            pending_story_overrides=pending,
+            grounding_sha=self.canon.snapshot.sha,
+        )
         mechanics = MechanicsCompiler(self.canon).compile(ordered_ids)
         runtime_rules = RuntimeRulesCompiler(self.canon).compile()
 
