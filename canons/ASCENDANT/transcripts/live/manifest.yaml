@@ -3,16 +3,16 @@
 schema: pathweave-live-capture-manifest/v2
 canon: ASCENDANT
 capture_root: canons/ASCENDANT/transcripts/live/captures
-next_sequence: 39
-total_captures: 2
-total_messages: 22
+next_sequence: 40
+total_captures: 3
+total_messages: 50
 last_capture:
-  id: CAP-ASC-20261023-000038
-  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261023-000038.md
-  sha256: 39240965833656858a1171fd9788ed055b8166cc5a42f469b442e816bb69c24b
-  message_count: 13
+  id: CAP-ASC-20261023-000039
+  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261023-000039.md
+  sha256: 191435ea6ef0bcf246d38fd28d8c0ef338cca8d6ea7cf78f28a9ac068de028b5
+  message_count: 28
   overlap_with_previous: 0
 last_message:
-  role: USER
-  starts: "/transcript"
-  ends: "/transcript"
+  role: ASSISTANT
+  starts: "I’m checking the live Pathweave transcript procedure first, then I’ll capture this chat exactly if the current interface gives me enough verbatim history to do "
+  ends: "ng the live Pathweave transcript procedure first, then I’ll capture this chat exactly if the current interface gives me enough verbatim history to do it safely."
