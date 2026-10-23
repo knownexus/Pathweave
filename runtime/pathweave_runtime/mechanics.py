@@ -194,7 +194,7 @@ class MechanicsCompiler:
 
             if folded_field == "race":
                 race_grade = re.search(
-                    r"\(([A-Z])\)\s*(?:—|-)\s*Level\b",
+                    r"\(([A-Z])\)\]?\s*(?:—|-)\s*Level\b",
                     value,
                     re.IGNORECASE,
                 )
