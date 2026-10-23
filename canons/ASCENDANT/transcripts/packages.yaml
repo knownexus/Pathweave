@@ -332,12 +332,12 @@ packages:
     id: TX-ASC-20261022-002
     date: 2026-10-22
     manifest: transcripts/sessions/2026-10-22/TX-ASC-20261022-002/manifest.yaml
-    semantic_index: pending
+    semantic_index: done
   - order: 070
     id: TX-ASC-20261023-001
     date: 2026-10-23
     manifest: transcripts/sessions/2026-10-23/TX-ASC-20261023-001/manifest.yaml
-    semantic_index: pending
+    semantic_index: done
   - order: 071
     id: TX-ASC-20261023-002
     date: 2026-10-23
