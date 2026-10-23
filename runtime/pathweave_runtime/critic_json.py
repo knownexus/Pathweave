@@ -130,6 +130,7 @@ def semantic_review_prompt(
             "Apply PENDING story overrides before stale long-term excerpts, but only for the exact facts their supplied bodies change.",
             "Treat an active_cover_record as a local layer on the same real person, never as a replacement identity. Use its current-status and bleedover restrictions only while that cover is active.",
             "Treat session_tail as recent live-session evidence. Later user corrections/instructions in it control the session facts they explicitly change; OOC text is not an in-story event.",
+            "Evaluate portrayal and relationship drift across session_tail plus draft, not only within the current draft. A repeated one-note pattern across several turns can be VOICE_CARICATURE or CHARACTER_DRIFT even when any single line would be acceptable in isolation.",
             "Do not invent missing canon or infer character knowledge from AI knowledge.",
             "Established relationships and aliases do not reset personality or familiarity.",
             "Use CHARACTER_DRIFT for broad portrayal contradiction; VOICE_CARICATURE when a multidimensional character is flattened to a repeated trope.",
