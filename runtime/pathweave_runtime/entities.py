@@ -96,8 +96,6 @@ class IdentityGraph:
         if canonical:
             return self.records[canonical]
 
-        # Scoped bindings deliberately override global aliases. This is what lets
-        # global Jake=Jake Thayne coexist with Academy Jake=Phill.
         candidates: set[str] = set()
         if scope:
             candidates = set(self._aliases.get((_key(scope), normalized), set()))
@@ -196,9 +194,6 @@ def character_index_graph(index_text: str, *, source: str | None = None) -> Iden
             )
         )
 
-    # Add only unambiguous one-token shorthands from multi-token current names.
-    # Honorifics are not aliases: "the Goddess" alone must not silently mean
-    # Artemis merely because she currently has the only goddess-titled sheet.
     candidates: dict[str, set[str]] = {}
     display: dict[str, str] = {}
     for record in graph.records.values():
@@ -261,4 +256,65 @@ def academy_cover_graph(
         entity_id = _entity_id(wearer)
         for alias in aliases:
             graph.add_alias(alias, entity_id, scope="academy", source=source)
+    return graph
+
+
+def apply_projection_invariants(
+    graph: IdentityGraph,
+    text: str,
+    *,
+    source: str | None = None,
+) -> IdentityGraph:
+    """Apply only explicit `X is Y's ... projection, not a separate person` facts.
+
+    This intentionally does not infer personhood from looser avatar/projection wording.
+    Conflicts with an existing identity binding fail closed.
+    """
+    pattern = re.compile(
+        r"^(?P<label>[A-Z][A-Za-z0-9]*(?:\s+[A-Z]?[A-Za-z0-9]+){0,3})\s+"
+        r"is\s+(?P<origin>[A-Z][A-Za-z0-9]*(?:\s+[A-Z]?[A-Za-z0-9]+){0,3})'s\s+"
+        r"[^.]*\bprojection\b[^.]*\bnot\s+a\s+separate\s+person\b",
+        re.IGNORECASE,
+    )
+    for raw_line in text.splitlines():
+        plain = _strip_md(raw_line).lstrip("- ").strip()
+        for sentence in re.split(r"(?<=[.!?])\s+", plain):
+            match = pattern.match(sentence.strip())
+            if not match:
+                continue
+            label = re.sub(r"\s+", " ", match.group("label")).strip()
+            origin_label = re.sub(r"\s+", " ", match.group("origin")).strip()
+            try:
+                origin_id = graph.person_id(origin_label)
+            except IdentityResolutionError as exc:
+                raise IdentityResolutionError(
+                    f"projection origin {origin_label!r} is unresolved"
+                ) from exc
+
+            try:
+                existing_person = graph.person_id(label)
+            except UnknownIdentity:
+                existing_person = None
+            if existing_person is not None:
+                if existing_person != origin_id:
+                    raise IdentityResolutionError(
+                        f"explicit projection invariant for {label!r} conflicts with "
+                        f"existing person {existing_person}"
+                    )
+                continue
+
+            entity_id = _entity_id(label)
+            if entity_id == origin_id:
+                raise IdentityResolutionError(
+                    f"projection invariant for {label!r} collapses onto its origin id"
+                )
+            graph.add_entity(
+                EntityRecord(
+                    entity_id=entity_id,
+                    canonical_name=label,
+                    independent_personhood=False,
+                    origin_id=origin_id,
+                    source=source,
+                )
+            )
     return graph

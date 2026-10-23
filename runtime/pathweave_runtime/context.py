@@ -10,6 +10,7 @@ from .entities import (
     IdentityGraph,
     UnknownIdentity,
     academy_cover_graph,
+    apply_projection_invariants,
     character_index_graph,
 )
 from .knowledge import KnowledgeCompiler, KnowledgeMatrix
@@ -111,8 +112,8 @@ class SceneContextCompiler:
             scopes.append("academy")
         return tuple(scopes)
 
-    def identity_graph(self) -> IdentityGraph:
-        """Build the pinned base entity registry, then layer scoped covers."""
+    def identity_graph(self, current_state_text: str | None = None) -> IdentityGraph:
+        """Build the pinned base entity registry, then layer explicit identity state."""
         index_path = "character_sheets/00_Character_Sheets_INDEX.md"
         try:
             index_text = self.canon.read(index_path)
@@ -127,12 +128,29 @@ class SceneContextCompiler:
         try:
             cover_text = self.canon.read(cover_path)
         except FileNotFoundError:
-            return graph
-        return academy_cover_graph(
-            cover_text,
-            source=f"{self.canon.canon_path}/{cover_path}@{self.canon.snapshot.sha}",
-            base=graph,
-        )
+            cover_text = None
+        if cover_text is not None:
+            graph = academy_cover_graph(
+                cover_text,
+                source=f"{self.canon.canon_path}/{cover_path}@{self.canon.snapshot.sha}",
+                base=graph,
+            )
+
+        if current_state_text is None:
+            try:
+                current_state_text = self.canon.current_state()
+            except FileNotFoundError:
+                current_state_text = None
+        if current_state_text:
+            graph = apply_projection_invariants(
+                graph,
+                current_state_text,
+                source=(
+                    f"{self.canon.canon_path}/00_CURRENT_STATE.md"
+                    f"@{self.canon.snapshot.sha}"
+                ),
+            )
+        return graph
 
     def compile(self) -> SceneContext:
         current_state = self.canon.current_state()
@@ -146,13 +164,13 @@ class SceneContextCompiler:
         participants_raw = _field(current_state, "Who")
         scopes = self._scopes(location)
         active_scope = scopes[0] if len(scopes) == 1 else None
-        graph = self.identity_graph()
+        graph = self.identity_graph(current_state)
 
         participant_ids: set[str] = set()
         if participants_raw:
             for record in graph.records.values():
                 if _contains_label(participants_raw, record.canonical_name):
-                    participant_ids.add(record.entity_id)
+                    participant_ids.add(graph.person_id(record.canonical_name))
 
             alias_bindings = list(graph.aliases_for_scope(None))
             for scope in scopes:

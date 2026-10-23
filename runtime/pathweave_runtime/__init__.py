@@ -19,7 +19,8 @@ from .critic_json import (
 )
 from .entities import (
     AmbiguousIdentity, EntityRecord, IdentityGraph, IdentityResolutionError,
-    UnknownIdentity, academy_cover_graph, character_index_graph,
+    UnknownIdentity, academy_cover_graph, apply_projection_invariants,
+    character_index_graph,
 )
 from .eval_runner import (
     CategoryMetric, DriftEvalReport, DriftEvalResult, DriftEvalRunner, EvalAuthorityExcerpt,
@@ -79,8 +80,9 @@ __all__ = [
     "SemanticCritic", "SemanticCriticReport", "SemanticIssue", "SessionRefreshReceipt",
     "SessionTurn", "SourceExcerpt", "UnknownIdentity", "ValidationDisposition",
     "ValidationIssue", "ValidationReport", "academy_cover_graph", "annotation_prompt",
-    "callable_dispatcher", "character_index_graph", "generation_payload", "generation_prompt",
-    "load_drift_cases", "normalize_mechanical_value", "parse_annotation", "parse_drift_cases",
-    "parse_ledger", "parse_semantic_review", "pending_story_entries",
-    "semantic_review_payload", "semantic_review_prompt",
+    "apply_projection_invariants", "callable_dispatcher", "character_index_graph",
+    "generation_payload", "generation_prompt", "load_drift_cases",
+    "normalize_mechanical_value", "parse_annotation", "parse_drift_cases", "parse_ledger",
+    "parse_semantic_review", "pending_story_entries", "semantic_review_payload",
+    "semantic_review_prompt",
 ]
