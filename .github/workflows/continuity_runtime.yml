@@ -39,3 +39,22 @@ jobs:
         env:
           PYTHONPATH: runtime
         run: python -m pathweave_runtime --repo . --ref HEAD --context-only >/tmp/pathweave-context.json
+      - name: Report live context composition
+        if: matrix.python-version == '3.12'
+        env:
+          PYTHONPATH: runtime
+        run: |
+          python -m pathweave_runtime --repo . --ref HEAD --context-stats >/tmp/pathweave-context-stats.json
+          python - <<'PY'
+          import json
+          from pathlib import Path
+
+          stats = json.loads(Path('/tmp/pathweave-context-stats.json').read_text())
+          report = {
+              'serialized_context_chars': stats['serialized_context_chars'],
+              'counts': stats['counts'],
+              'family_chars': stats['family_chars'],
+              'largest_contributions': stats['largest_contributions'][:10],
+          }
+          print(json.dumps(report, indent=2))
+          PY
