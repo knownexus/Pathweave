@@ -11,6 +11,7 @@ from enum import Enum
 
 from .entities import IdentityGraph, IdentityResolutionError
 from .knowledge import KnowledgeMatrix, KnowledgeState
+from .mechanics import MechanicalStatus, MechanicsRegistry, normalize_mechanical_value
 from .retrieval import RetrievalRouter
 
 
@@ -62,6 +63,14 @@ class CallbackUse:
 
 
 @dataclass(frozen=True)
+class MechanicalAssertion:
+    entity_id: str
+    field: str
+    asserted_value: object
+    require_current: bool = True
+
+
+@dataclass(frozen=True)
 class PlayerAgencyAction:
     actor_entity_id: str
     kind: PlayerActionKind
@@ -73,6 +82,7 @@ class DraftContract:
     identity_assertions: tuple[IdentityAssertion, ...] = ()
     knowledge_uses: tuple[KnowledgeUse, ...] = ()
     callback_uses: tuple[CallbackUse, ...] = ()
+    mechanical_assertions: tuple[MechanicalAssertion, ...] = ()
     player_actions: tuple[PlayerAgencyAction, ...] = ()
 
 
@@ -128,21 +138,19 @@ class DeterministicValidator:
         identity_graph: IdentityGraph,
         knowledge: KnowledgeMatrix,
         retrieval: RetrievalRouter | None = None,
+        mechanics: MechanicsRegistry | None = None,
         *,
         player_entity_id: str = "PHILL",
     ):
         self.identity_graph = identity_graph
         self.knowledge = knowledge
         self.retrieval = retrieval
+        self.mechanics = mechanics
         self.player_entity_id = player_entity_id
 
-    def _validate_identity(
-        self, assertion: IdentityAssertion
-    ) -> ValidationIssue | None:
+    def _validate_identity(self, assertion: IdentityAssertion) -> ValidationIssue | None:
         try:
-            resolved = self.identity_graph.person_id(
-                assertion.label, scope=assertion.scope
-            )
+            resolved = self.identity_graph.person_id(assertion.label, scope=assertion.scope)
         except IdentityResolutionError:
             return ValidationIssue(
                 code="IDENTITY_UNRESOLVED",
@@ -173,10 +181,7 @@ class DeterministicValidator:
             return ValidationIssue(
                 code="KNOWLEDGE_LEAK",
                 disposition=ValidationDisposition.BLOCK,
-                message=(
-                    f"{use.entity_id} is explicitly marked UNKNOWN for "
-                    f"{use.fact_id}."
-                ),
+                message=f"{use.entity_id} is explicitly marked UNKNOWN for {use.fact_id}.",
                 subject=f"{use.entity_id}:{use.fact_id}",
             )
         return ValidationIssue(
@@ -226,14 +231,52 @@ class DeterministicValidator:
             )
         return ()
 
-    def _validate_player_action(
-        self, action: PlayerAgencyAction
-    ) -> ValidationIssue | None:
+    def _validate_mechanics(self, assertion: MechanicalAssertion) -> ValidationIssue | None:
+        subject = f"{assertion.entity_id}:{assertion.field}"
+        if self.mechanics is None:
+            return ValidationIssue(
+                code="MECHANICS_UNAVAILABLE",
+                disposition=ValidationDisposition.RETRIEVE,
+                message="Mechanical assertions require the current stat-sheet registry.",
+                subject=subject,
+            )
+        fact = self.mechanics.fact(assertion.entity_id, assertion.field)
+        if fact is None or fact.status == MechanicalStatus.UNRESOLVED:
+            return ValidationIssue(
+                code="MECHANIC_UNRESOLVED",
+                disposition=ValidationDisposition.RETRIEVE,
+                message=(
+                    f"No explicit resolved mechanical fact exists for {subject}; "
+                    "do not calculate or invent one."
+                ),
+                subject=subject,
+            )
+        if assertion.require_current and fact.status == MechanicalStatus.SNAPSHOT:
+            return ValidationIssue(
+                code="STALE_MECHANIC_USED_AS_CURRENT",
+                disposition=ValidationDisposition.BLOCK,
+                message=(
+                    f"{subject} is explicitly a historical/snapshot value and cannot "
+                    "be presented as current."
+                ),
+                subject=subject,
+            )
+        if normalize_mechanical_value(assertion.asserted_value) != normalize_mechanical_value(fact.value):
+            return ValidationIssue(
+                code="MECHANIC_MISMATCH",
+                disposition=ValidationDisposition.BLOCK,
+                message=(
+                    f"Mechanical assertion for {subject} does not match the explicit "
+                    "authoritative value."
+                ),
+                subject=subject,
+            )
+        return None
+
+    def _validate_player_action(self, action: PlayerAgencyAction) -> ValidationIssue | None:
         if action.actor_entity_id != self.player_entity_id:
             return None
-        if action.kind not in _PROTECTED_PLAYER_ACTIONS:
-            return None
-        if action.user_supplied:
+        if action.kind not in _PROTECTED_PLAYER_ACTIONS or action.user_supplied:
             return None
         return ValidationIssue(
             code="PLAYER_AGENCY_VIOLATION",
@@ -257,6 +300,10 @@ class DeterministicValidator:
                 issues.append(issue)
         for use in contract.callback_uses:
             issues.extend(self._validate_callback(use))
+        for assertion in contract.mechanical_assertions:
+            issue = self._validate_mechanics(assertion)
+            if issue is not None:
+                issues.append(issue)
         for action in contract.player_actions:
             issue = self._validate_player_action(action)
             if issue is not None:

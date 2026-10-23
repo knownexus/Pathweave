@@ -13,6 +13,13 @@ from .entities import (
 )
 from .knowledge import KnowledgeAssertion, KnowledgeCompiler, KnowledgeMatrix, KnowledgeState
 from .ledger import LedgerEntry, parse_ledger, pending_story_entries
+from .mechanics import (
+    MechanicalFact,
+    MechanicalStatus,
+    MechanicsCompiler,
+    MechanicsRegistry,
+    normalize_mechanical_value,
+)
 from .relationships import RelationshipBundle, RelationshipCompiler
 from .retrieval import (
     CallbackChunk,
@@ -27,6 +34,7 @@ from .validation import (
     DraftContract,
     IdentityAssertion,
     KnowledgeUse,
+    MechanicalAssertion,
     PlayerActionKind,
     PlayerAgencyAction,
     ValidationDisposition,
@@ -55,6 +63,11 @@ __all__ = [
     "KnowledgeState",
     "KnowledgeUse",
     "LedgerEntry",
+    "MechanicalAssertion",
+    "MechanicalFact",
+    "MechanicalStatus",
+    "MechanicsCompiler",
+    "MechanicsRegistry",
     "PlayerActionKind",
     "PlayerAgencyAction",
     "ProvenanceRoute",
@@ -72,6 +85,7 @@ __all__ = [
     "ValidationIssue",
     "ValidationReport",
     "academy_cover_graph",
+    "normalize_mechanical_value",
     "parse_ledger",
     "pending_story_entries",
 ]

@@ -9,6 +9,7 @@ from .characters import CharacterBundle, CharacterBundleCompiler, SourceExcerpt
 from .entities import IdentityGraph, UnknownIdentity, academy_cover_graph
 from .knowledge import KnowledgeCompiler, KnowledgeMatrix
 from .ledger import LedgerEntry, pending_story_entries
+from .mechanics import MechanicsCompiler, MechanicsRegistry
 from .relationships import RelationshipBundle, RelationshipCompiler
 
 
@@ -27,6 +28,7 @@ class SceneContext:
     character_bundles: tuple[CharacterBundle, ...] = ()
     relationships: tuple[RelationshipBundle, ...] = ()
     knowledge: KnowledgeMatrix = field(default_factory=KnowledgeMatrix)
+    mechanics: MechanicsRegistry = field(default_factory=MechanicsRegistry)
 
     def as_dict(self) -> dict[str, object]:
         return {
@@ -49,6 +51,7 @@ class SceneContext:
             "characters": [bundle.as_dict() for bundle in self.character_bundles],
             "relationships": [bundle.as_dict() for bundle in self.relationships],
             "knowledge": self.knowledge.as_dict(),
+            "mechanics": self.mechanics.as_dict(),
         }
 
 
@@ -133,6 +136,7 @@ class SceneContextCompiler:
         )
         relationships = RelationshipCompiler(self.canon, graph).compile_for(ordered_ids)
         knowledge = KnowledgeCompiler().compile(bundles)
+        mechanics = MechanicsCompiler(self.canon).compile(ordered_ids)
 
         return SceneContext(
             grounding_sha=self.canon.snapshot.sha,
@@ -148,4 +152,5 @@ class SceneContextCompiler:
             character_bundles=bundles,
             relationships=relationships,
             knowledge=knowledge,
+            mechanics=mechanics,
         )

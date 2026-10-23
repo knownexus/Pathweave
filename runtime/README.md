@@ -22,10 +22,11 @@ The implementation currently provides:
   default `UNRESOLVED` states;
 - callback/provenance routing over the reverse-provenance map, callback manifest
   and callback knowledge-boundary guard index;
-- propagation of private/consent/mechanics cautions and exact-source requirements
-  without promoting routing indexes to canon authority or character knowledge;
+- conservative current-mechanics extraction from the authoritative stat sheets,
+  preserving the distinction between current values and explicitly stale/snapshot
+  values rather than recalculating anything;
 - a deterministic validation contract for identity assertions, explicit knowledge
-  use, callback source requirements, and player-agency locks;
+  use, callback source requirements, mechanical assertions and player-agency locks;
 - a compact scene-context compiler that deduplicates global authority excerpts;
 - continuity regression tests.
 
@@ -49,11 +50,17 @@ Retrieval indexes are routers only. A callback hit can identify current authorit
 to check, a callback chunk, an exact-source route and a knowledge guard, but it
 cannot itself establish present truth or grant that callback to a character.
 
+Mechanics extraction follows the stat sheets' own temporal labels. Section 1
+identity/progression values are current. Explicitly labelled historical snapshots
+remain snapshots even if their numbers are exact. For example, Phill's retained
+pre-timeskip attribute table cannot pass a claim that those values are his current
+Floor-95 totals. The runtime never derives missing current stats from level gains.
+
 The deterministic validator consumes a hidden structured sidecar produced beside
-a draft. It can block objective contradictions (wrong identity, explicit
-knowledge leakage, assistant-invented protected Phill choices) or return
-`RETRIEVE` when evidence is unresolved. It does not claim to semantically inspect
-arbitrary prose; that remains the job of the later critic layer.
+a draft. It can block objective contradictions (wrong identity, explicit knowledge
+leakage, stale/wrong mechanics, assistant-invented protected Phill choices) or
+return `RETRIEVE` when evidence is unresolved. It does not claim to semantically
+inspect arbitrary prose; that remains the job of the later critic layer.
 
 ## Running the tests
 
@@ -67,7 +74,8 @@ The package is intentionally standard-library-only for this initial phase.
 
 ## Next slices
 
-1. Current-mechanics extraction and explicit mechanical assertion validation.
+1. Expand the general entity graph beyond the current Academy-cover bootstrap so
+   all recurring current characters can be compiled deterministically.
 2. Semantic characterization/relationship critic contract.
 3. Generation/regeneration orchestration and runtime receipts.
 4. Evaluation harness over historical drift incidents.

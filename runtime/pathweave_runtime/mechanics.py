@@ -1,0 +1,211 @@
+"""Conservative extraction of explicit current mechanical facts."""
+from __future__ import annotations
+
+from dataclasses import dataclass
+from enum import Enum
+import re
+
+from .canon import CanonAccess
+
+
+class MechanicalStatus(str, Enum):
+    CURRENT = "CURRENT"
+    SNAPSHOT = "SNAPSHOT"
+    UNRESOLVED = "UNRESOLVED"
+
+
+@dataclass(frozen=True)
+class MechanicalFact:
+    entity_id: str
+    field: str
+    value: str
+    status: MechanicalStatus
+    source_path: str
+    grounding_sha: str
+    note: str | None = None
+
+    def as_dict(self) -> dict[str, str | None]:
+        return {
+            "entity_id": self.entity_id,
+            "field": self.field,
+            "value": self.value,
+            "status": self.status.value,
+            "source_path": self.source_path,
+            "grounding_sha": self.grounding_sha,
+            "note": self.note,
+        }
+
+
+def _plain(value: str) -> str:
+    value = value.replace("**", "").replace("`", "").strip()
+    return re.sub(r"\s+", " ", value)
+
+
+def normalize_mechanical_value(value: object) -> str:
+    text = _plain(str(value)).casefold()
+    text = text.replace("[", "").replace("]", "")
+    text = text.replace(",", "")
+    text = re.sub(r"\s+", " ", text).strip()
+    return text
+
+
+def _field_key(value: str) -> str:
+    return re.sub(r"[^a-z0-9]+", " ", value.casefold()).strip()
+
+
+def _section_one(text: str) -> str:
+    start = re.search(r"^##\s+SECTION 1\b.*$", text, re.MULTILINE | re.IGNORECASE)
+    if not start:
+        return ""
+    end = re.search(
+        r"^##\s+SECTION 2\b.*$",
+        text[start.end() :],
+        re.MULTILINE | re.IGNORECASE,
+    )
+    stop = start.end() + end.start() if end else len(text)
+    return text[start.start() : stop]
+
+
+def _subsection(text: str, number: str) -> str:
+    heading = re.search(
+        rf"^###\s+{re.escape(number)}\b.*$", text, re.MULTILINE | re.IGNORECASE
+    )
+    if not heading:
+        return ""
+    later = re.search(r"^###\s+", text[heading.end() :], re.MULTILINE)
+    stop = heading.end() + later.start() if later else len(text)
+    return text[heading.start() : stop]
+
+
+def _two_column_table(text: str, first_header: str, second_header: str) -> tuple[tuple[str, str], ...]:
+    lines = text.splitlines()
+    for index, line in enumerate(lines):
+        if not line.strip().startswith("|"):
+            continue
+        cells = tuple(_plain(cell) for cell in line.strip().strip("|").split("|"))
+        if tuple(cell.casefold() for cell in cells[:2]) != (
+            first_header.casefold(),
+            second_header.casefold(),
+        ):
+            continue
+        rows: list[tuple[str, str]] = []
+        for candidate in lines[index + 2 :]:
+            stripped = candidate.strip()
+            if not stripped.startswith("|"):
+                break
+            values = tuple(_plain(cell) for cell in stripped.strip("|").split("|"))
+            if len(values) >= 2 and values[0] and values[1]:
+                rows.append((values[0], values[1]))
+        return tuple(rows)
+    return ()
+
+
+class MechanicsRegistry:
+    def __init__(self, facts: tuple[MechanicalFact, ...] = ()):
+        self.facts = facts
+        self._by_key: dict[tuple[str, str], MechanicalFact] = {}
+        for fact in facts:
+            self._by_key[(fact.entity_id, _field_key(fact.field))] = fact
+
+    def fact(self, entity_id: str, field: str) -> MechanicalFact | None:
+        return self._by_key.get((entity_id, _field_key(field)))
+
+    def as_dict(self) -> dict[str, object]:
+        return {"facts": [fact.as_dict() for fact in self.facts]}
+
+
+class MechanicsCompiler:
+    """Compile explicit current scalars without recalculating or inferring values."""
+
+    SHEETS = {
+        "PHILL": "02_Phill_Stat_Sheet.md",
+        "MIRA": "02b_Mira_Stat_Sheet.md",
+    }
+
+    def __init__(self, canon: CanonAccess):
+        self.canon = canon
+
+    def _compile_sheet(self, entity_id: str, relative_path: str) -> tuple[MechanicalFact, ...]:
+        try:
+            text = self.canon.read(relative_path)
+        except FileNotFoundError:
+            return ()
+        current = _section_one(text)
+        if not current:
+            return ()
+        source_path = f"{self.canon.canon_path}/{relative_path}"
+        facts: list[MechanicalFact] = []
+
+        identity = _subsection(current, "1.1")
+        for field, value in _two_column_table(identity, "Field", "Value"):
+            facts.append(
+                MechanicalFact(
+                    entity_id=entity_id,
+                    field=field,
+                    value=value,
+                    status=MechanicalStatus.CURRENT,
+                    source_path=source_path,
+                    grounding_sha=self.canon.snapshot.sha,
+                )
+            )
+
+        attributes = _subsection(current, "1.2")
+        if re.search(r"last exact.*snapshot", attributes, re.IGNORECASE | re.DOTALL):
+            for field, value in _two_column_table(attributes, "Attribute", "Current value"):
+                facts.append(
+                    MechanicalFact(
+                        entity_id=entity_id,
+                        field=field,
+                        value=value,
+                        status=MechanicalStatus.SNAPSHOT,
+                        source_path=source_path,
+                        grounding_sha=self.canon.snapshot.sha,
+                        note=(
+                            "Explicitly retained as the last exact pre-timeskip snapshot; "
+                            "the stat sheet says not to treat it as the current total."
+                        ),
+                    )
+                )
+
+        count = re.search(
+            r"Transcendent abilities\s*\(confirmed count:\s*([0-9]+)",
+            current,
+            re.IGNORECASE,
+        )
+        if count:
+            facts.append(
+                MechanicalFact(
+                    entity_id=entity_id,
+                    field="Transcendence count",
+                    value=count.group(1),
+                    status=MechanicalStatus.CURRENT,
+                    source_path=source_path,
+                    grounding_sha=self.canon.snapshot.sha,
+                )
+            )
+
+        cognition = re.search(
+            r"stable demonstrated cognition remains\s+([0-9,]+)\s+concurrent threads",
+            current,
+            re.IGNORECASE,
+        )
+        if cognition:
+            facts.append(
+                MechanicalFact(
+                    entity_id=entity_id,
+                    field="Stable demonstrated cognition threads",
+                    value=cognition.group(1),
+                    status=MechanicalStatus.CURRENT,
+                    source_path=source_path,
+                    grounding_sha=self.canon.snapshot.sha,
+                )
+            )
+        return tuple(facts)
+
+    def compile(self, entity_ids: tuple[str, ...] | None = None) -> MechanicsRegistry:
+        wanted = set(entity_ids) if entity_ids is not None else set(self.SHEETS)
+        facts: list[MechanicalFact] = []
+        for entity_id, path in self.SHEETS.items():
+            if entity_id in wanted:
+                facts.extend(self._compile_sheet(entity_id, path))
+        return MechanicsRegistry(tuple(facts))
