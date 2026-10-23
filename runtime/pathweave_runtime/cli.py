@@ -15,6 +15,7 @@ import subprocess
 import sys
 
 from .canon import CanonAccess, GitSnapshot
+from .diagnostics import diagnose_context
 from .generation import GenerationStatus
 from .model_adapter import ModelAdapterError
 from .session import PathweaveRuntime, RuntimeAssemblyError
@@ -81,10 +82,19 @@ def _parser() -> argparse.ArgumentParser:
     parser.add_argument("--repo", required=True, help="Path to a local Pathweave Git checkout")
     parser.add_argument("--ref", default="HEAD", help="Git ref/commit to pin (default: HEAD)")
     parser.add_argument("--canon", help="Explicit registered story canon; defaults to registry primary")
-    parser.add_argument(
+    inspect_group = parser.add_mutually_exclusive_group()
+    inspect_group.add_argument(
         "--context-only",
         action="store_true",
         help="Print the compiled scene packet as JSON and do not call a model",
+    )
+    inspect_group.add_argument(
+        "--context-stats",
+        action="store_true",
+        help=(
+            "Print scene-packet size/source diagnostics as JSON without changing "
+            "selection or calling a model"
+        ),
     )
     parser.add_argument(
         "--model-command",
@@ -126,7 +136,7 @@ def main(argv: list[str] | None = None) -> int:
         print(f"pathweave: unable to pin canon: {exc}", file=sys.stderr)
         return 2
 
-    if args.context_only:
+    if args.context_only or args.context_stats:
         from .context import SceneContextCompiler
 
         try:
@@ -134,11 +144,19 @@ def main(argv: list[str] | None = None) -> int:
         except (OSError, RuntimeError, ValueError) as exc:
             print(f"pathweave: unable to compile context: {exc}", file=sys.stderr)
             return 2
-        print(json.dumps(context.as_dict(), ensure_ascii=False, indent=2))
+        payload = (
+            diagnose_context(context).as_dict()
+            if args.context_stats
+            else context.as_dict()
+        )
+        print(json.dumps(payload, ensure_ascii=False, indent=2))
         return 0
 
     if not args.model_command:
-        print("pathweave: --model-command is required outside --context-only", file=sys.stderr)
+        print(
+            "pathweave: --model-command is required outside --context-only/--context-stats",
+            file=sys.stderr,
+        )
         return 2
     user_input = args.input if args.input is not None else sys.stdin.read()
     if not user_input.strip():

@@ -17,6 +17,7 @@ from .critic_json import (
     semantic_review_payload,
     semantic_review_prompt,
 )
+from .diagnostics import ContextContribution, ContextDiagnostics, diagnose_context
 from .entities import (
     AmbiguousIdentity, EntityRecord, IdentityGraph, IdentityResolutionError,
     UnknownIdentity, academy_cover_graph, apply_projection_invariants,
@@ -62,11 +63,11 @@ from .validation import (
 __all__ = [
     "AmbiguousIdentity", "AnnotationError", "AttemptReceipt", "CallbackChunk", "CallbackUse",
     "CandidateGenerator", "CanonAccess", "CategoryMetric", "CharacterBundle",
-    "CharacterBundleCompiler", "DeterministicValidator", "DraftAnnotator", "DraftContract",
-    "DriftEvalCase", "DriftEvalReport", "DriftEvalResult", "DriftEvalRunner", "EntityRecord",
-    "EvalAuthorityExcerpt", "EvidencePacket", "EvidenceWindow", "ExactEvidenceResolver",
-    "GenerationCandidate", "GenerationOrchestrator", "GenerationOutcome", "GenerationRequest",
-    "GenerationStatus", "GitSnapshot", "IdentityAssertion", "IdentityGraph",
+    "CharacterBundleCompiler", "ContextContribution", "ContextDiagnostics", "DeterministicValidator",
+    "DraftAnnotator", "DraftContract", "DriftEvalCase", "DriftEvalReport", "DriftEvalResult",
+    "DriftEvalRunner", "EntityRecord", "EvalAuthorityExcerpt", "EvidencePacket", "EvidenceWindow",
+    "ExactEvidenceResolver", "GenerationCandidate", "GenerationOrchestrator", "GenerationOutcome",
+    "GenerationRequest", "GenerationStatus", "GitSnapshot", "IdentityAssertion", "IdentityGraph",
     "IdentityResolutionError", "JsonDraftAnnotator", "JsonSemanticCritic", "KnowledgeAssertion",
     "KnowledgeCompiler", "KnowledgeEvidencePacket", "KnowledgeEvidenceResolver", "KnowledgeGuard",
     "KnowledgeMatrix", "KnowledgeSourceExcerpt", "KnowledgeState", "KnowledgeUse", "LedgerEntry",
@@ -81,7 +82,7 @@ __all__ = [
     "SessionTurn", "SourceExcerpt", "UnknownIdentity", "ValidationDisposition",
     "ValidationIssue", "ValidationReport", "academy_cover_graph", "annotation_prompt",
     "apply_projection_invariants", "callable_dispatcher", "character_index_graph",
-    "generation_payload", "generation_prompt", "load_drift_cases",
+    "diagnose_context", "generation_payload", "generation_prompt", "load_drift_cases",
     "normalize_mechanical_value", "parse_annotation", "parse_drift_cases", "parse_ledger",
     "parse_semantic_review", "pending_story_entries", "semantic_review_payload",
     "semantic_review_prompt",
