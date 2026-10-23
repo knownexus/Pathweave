@@ -16,6 +16,7 @@ from .knowledge import KnowledgeCompiler, KnowledgeMatrix
 from .ledger import LedgerEntry, pending_story_entries
 from .mechanics import MechanicsCompiler, MechanicsRegistry
 from .relationships import RelationshipBundle, RelationshipCompiler
+from .rules import RuntimeRulesBundle, RuntimeRulesCompiler
 
 
 @dataclass(frozen=True)
@@ -27,6 +28,7 @@ class SceneContext:
     participants_raw: str | None
     participant_entity_ids: tuple[str, ...]
     active_scopes: tuple[str, ...]
+    runtime_rules: RuntimeRulesBundle = field(default_factory=RuntimeRulesBundle)
     global_authority_excerpts: tuple[SourceExcerpt, ...] = ()
     global_anti_drift: tuple[str, ...] = ()
     pending_story_overrides: tuple[LedgerEntry, ...] = ()
@@ -46,6 +48,7 @@ class SceneContext:
                 "participant_entity_ids": list(self.participant_entity_ids),
                 "active_scopes": list(self.active_scopes),
             },
+            "runtime_rules": self.runtime_rules.as_dict(),
             "global_authority_excerpts": [
                 source.as_dict() for source in self.global_authority_excerpts
             ],
@@ -122,8 +125,6 @@ class SceneContextCompiler:
                 if _contains_label(participants_raw, record.canonical_name):
                     participant_ids.add(record.entity_id)
 
-            # Resolve global labels through the active scope so a cover binding can
-            # override a global shorthand without creating a second participant.
             alias_bindings = list(graph.aliases_for_scope(None))
             for scope in scopes:
                 alias_bindings.extend(graph.aliases_for_scope(scope))
@@ -164,6 +165,7 @@ class SceneContextCompiler:
         relationships = RelationshipCompiler(self.canon, graph).compile_for(ordered_ids)
         knowledge = KnowledgeCompiler().compile(bundles)
         mechanics = MechanicsCompiler(self.canon).compile(ordered_ids)
+        runtime_rules = RuntimeRulesCompiler(self.canon).compile()
 
         return SceneContext(
             grounding_sha=self.canon.snapshot.sha,
@@ -173,6 +175,7 @@ class SceneContextCompiler:
             participants_raw=participants_raw,
             participant_entity_ids=ordered_ids,
             active_scopes=scopes,
+            runtime_rules=runtime_rules,
             global_authority_excerpts=global_sources,
             global_anti_drift=bundle_compiler.global_anti_drift(),
             pending_story_overrides=pending,

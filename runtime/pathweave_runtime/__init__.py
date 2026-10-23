@@ -40,6 +40,7 @@ from .relationships import RelationshipBundle, RelationshipCompiler
 from .retrieval import (
     CallbackChunk, KnowledgeGuard, ProvenanceRoute, RetrievalResult, RetrievalRouter,
 )
+from .rules import RuntimeRulesBundle, RuntimeRulesCompiler
 from .validation import (
     CallbackUse, DeterministicValidator, DraftContract, IdentityAssertion, KnowledgeUse,
     MechanicalAssertion, PlayerActionKind, PlayerAgencyAction, ValidationDisposition,
@@ -60,11 +61,11 @@ __all__ = [
     "MechanicsRegistry", "PackagePart", "PlayerActionKind", "PlayerAgencyAction",
     "ProvenanceRoute", "Registry", "RegistryError", "RelationshipBundle",
     "RelationshipCompiler", "RetrievalResult", "RetrievalRouter", "RuntimeReceipt",
-    "SceneContext", "SceneContextCompiler", "SemanticCategory", "SemanticCritic",
-    "SemanticCriticReport", "SemanticIssue", "SourceExcerpt", "UnknownIdentity",
-    "ValidationDisposition", "ValidationIssue", "ValidationReport", "academy_cover_graph",
-    "annotation_prompt", "character_index_graph", "load_drift_cases",
-    "normalize_mechanical_value", "parse_annotation", "parse_ledger",
+    "RuntimeRulesBundle", "RuntimeRulesCompiler", "SceneContext", "SceneContextCompiler",
+    "SemanticCategory", "SemanticCritic", "SemanticCriticReport", "SemanticIssue",
+    "SourceExcerpt", "UnknownIdentity", "ValidationDisposition", "ValidationIssue",
+    "ValidationReport", "academy_cover_graph", "annotation_prompt", "character_index_graph",
+    "load_drift_cases", "normalize_mechanical_value", "parse_annotation", "parse_ledger",
     "parse_semantic_review", "pending_story_entries", "semantic_review_payload",
     "semantic_review_prompt",
 ]
