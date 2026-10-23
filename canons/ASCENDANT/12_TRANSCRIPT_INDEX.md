@@ -87,6 +87,11 @@ High-value common-ancestry package:
 | 067 | `TX-ASC-20261022-001` | 2026-10-22 | Startup state update — continuity reconstruction | 1004 retained messages in 10 shard(s); owner-designated canonical transcript (owner-revised export, 2026-10-22) from the Room 214 endpoint on; 0 immediate repeats removed; semantic index done (callback chunks 057–061) |
 | 068 | `TX-ASC-20261022-002` | 2026-10-22 | Live capture CAP-ASC-20261022-000037 | 9 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
 | 069 | `TX-ASC-20261023-001` | 2026-10-23 | Live capture CAP-ASC-20261023-000038 | 13 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
+| 070 | `TX-ASC-20261023-002` | 2026-10-23 | Academy Grounds Exploration | 176 retained messages in 2 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 071 | `TX-ASC-20261023-003` | 2026-10-23 | Academy_Grounds_Exploration_2026-10-23T20-45-05-646Z_part_02_of_05 | 98 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 072 | `TX-ASC-20261023-004` | 2026-10-23 | Academy_Grounds_Exploration_2026-10-23T20-45-05-646Z_part_03_of_05 | 167 retained messages in 2 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 073 | `TX-ASC-20261023-005` | 2026-10-23 | Academy_Grounds_Exploration_2026-10-23T20-45-05-646Z_part_04_of_05 | 172 retained messages in 2 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 074 | `TX-ASC-20261023-006` | 2026-10-23 | Academy_Grounds_Exploration_2026-10-23T20-45-05-646Z_part_05_of_05 | 146 retained messages in 2 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
 
 Recovered exact source, packaged as `TX-ASC-20261019-026`: `transcript_archive/source_imports/2026-10-19/README_Write_Academy_Boundaries_Part12_to_Part13.md` records the owner-supplied `Write Academy Boundaries` export that bridges Parts 12→13 and supplies the substantive literal span tracked by `GAP-ASC-20261019-001`.
 

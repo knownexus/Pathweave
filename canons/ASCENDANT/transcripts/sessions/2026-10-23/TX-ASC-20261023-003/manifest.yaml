@@ -1,0 +1,33 @@
+schema: pathweave-transcript-package/v1
+transcript_id: TX-ASC-20261023-003
+canon: ASCENDANT
+date: 2026-10-23
+title: Academy_Grounds_Exploration_2026-10-23T20-45-05-646Z_part_02_of_05
+classification: exact
+status: immutable
+canon_effect: evidence_only
+source_original_name: Academy_Grounds_Exploration_2026-10-23T20-45-05-646Z_part_02_of_05.md
+source_sha256: 20121fc26a4d859a34cb4dc62fcd2e04d3329f7770a13cb1908c695860346777
+notes: |
+  Imported from upload Academy_Grounds_Exploration_2026-10-23T20-45-05-646Z_part_02_of_05.md; 0 immediately repeated byte-identical message blocks removed.
+  Raw upload preserved at canons/ASCENDANT/transcript_archive/source_imports/2026-10-23/Academy_Grounds_Exploration_2026-10-23T20-45-05-646Z_part_02_of_05.md.
+sharding:
+  target_messages: 100
+  preferred_min_messages: 75
+  preferred_max_messages: 125
+  hard_max_messages: 130
+  preserve_user_assistant_exchange: true
+  range_basis: retained-visible-message-ordinal
+parts:
+  - sequence: 001
+    file: shard-001_messages-0001-0098.md
+    legacy_path: canons/ASCENDANT/transcript_archive/source_imports/2026-10-23/Academy_Grounds_Exploration_2026-10-23T20-45-05-646Z_part_02_of_05.md
+    legacy_byte_start: 0
+    legacy_byte_end: 122523
+    git_blob: 365e653c2124cbfbe93ec5ed34c36983b92b90ab
+    bytes: 122523
+    sha256: 20121fc26a4d859a34cb4dc62fcd2e04d3329f7770a13cb1908c695860346777
+    message_count: 98
+    messages_start: 0001
+    messages_end: 0098
+    boundary_reason: source-end

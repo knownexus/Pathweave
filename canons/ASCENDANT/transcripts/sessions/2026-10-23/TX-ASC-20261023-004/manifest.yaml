@@ -1,0 +1,45 @@
+schema: pathweave-transcript-package/v1
+transcript_id: TX-ASC-20261023-004
+canon: ASCENDANT
+date: 2026-10-23
+title: Academy_Grounds_Exploration_2026-10-23T20-45-05-646Z_part_03_of_05
+classification: exact
+status: immutable
+canon_effect: evidence_only
+source_original_name: Academy_Grounds_Exploration_2026-10-23T20-45-05-646Z_part_03_of_05.md
+source_sha256: c4ad9d0f0388d6fe5fe779e3f185be3122846cd4a4d1e1da7dab9aa0dc23076a
+notes: |
+  Imported from upload Academy_Grounds_Exploration_2026-10-23T20-45-05-646Z_part_03_of_05.md; 0 immediately repeated byte-identical message blocks removed.
+  Raw upload preserved at canons/ASCENDANT/transcript_archive/source_imports/2026-10-23/Academy_Grounds_Exploration_2026-10-23T20-45-05-646Z_part_03_of_05.md.
+sharding:
+  target_messages: 100
+  preferred_min_messages: 75
+  preferred_max_messages: 125
+  hard_max_messages: 130
+  preserve_user_assistant_exchange: true
+  range_basis: retained-visible-message-ordinal
+parts:
+  - sequence: 001
+    file: shard-001_messages-0001-0099.md
+    legacy_path: canons/ASCENDANT/transcript_archive/source_imports/2026-10-23/Academy_Grounds_Exploration_2026-10-23T20-45-05-646Z_part_03_of_05.md
+    legacy_byte_start: 0
+    legacy_byte_end: 70763
+    git_blob: d1ca07b11dd5205ece043c9abfbf66f03165faea
+    bytes: 70763
+    sha256: 57ddc0a09ee876d5558585442abdf312a347236aa5092bc3e503134ee96a2f8e
+    message_count: 99
+    messages_start: 0001
+    messages_end: 0099
+    boundary_reason: user-message-boundary
+  - sequence: 002
+    file: shard-002_messages-0100-0167.md
+    legacy_path: canons/ASCENDANT/transcript_archive/source_imports/2026-10-23/Academy_Grounds_Exploration_2026-10-23T20-45-05-646Z_part_03_of_05.md
+    legacy_byte_start: 70763
+    legacy_byte_end: 124347
+    git_blob: a720f44edfd3367a8d6ece8c76b243dd927f2063
+    bytes: 53584
+    sha256: 51fbe45e29f27c7b8f8bbd3b0cebd9b02650fe0150d01161d187a331314af857
+    message_count: 68
+    messages_start: 0100
+    messages_end: 0167
+    boundary_reason: source-end
