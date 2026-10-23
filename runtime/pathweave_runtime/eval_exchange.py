@@ -7,7 +7,6 @@ import json
 from typing import Iterable
 
 from .canon import CanonAccess
-from .critic_json import parse_semantic_review
 from .eval_runner import DriftEvalReport, DriftEvalRunner
 from .evals import DriftEvalCase
 
@@ -138,6 +137,7 @@ def score_exchange_responses(
     cases: Iterable[DriftEvalCase],
     responses: Iterable[EvalExchangeResponse],
 ) -> DriftEvalReport:
+    """Score portable responses through the same public runner path as live evals."""
     cases = tuple(cases)
     requests = build_exchange_requests(canon, cases)
     request_by_id = {request.request_id: request for request in requests}
@@ -165,26 +165,32 @@ def score_exchange_responses(
             "missing eval responses for request ids: " + ", ".join(missing)
         )
 
-    runner = DriftEvalRunner(canon, lambda _purpose, _prompt: "")
-    results = []
-    by_case_variant = {
-        (request.case_id, request.variant): response_by_id[request.request_id]
-        for request in requests
-    }
-    for case in cases:
-        authority = runner.authority(case)
-        failure = parse_semantic_review(
-            by_case_variant[(case.case_id, "failure")].response
-        )
-        corrected = parse_semantic_review(
-            by_case_variant[(case.case_id, "corrected")].response
-        )
-        results.append(runner._result(case, authority, failure, corrected))
+    response_by_prompt_hash: dict[str, str] = {}
+    for request in requests:
+        if request.prompt_sha256 in response_by_prompt_hash:
+            raise ValueError(
+                "pinned eval exchange contains a duplicate prompt hash: "
+                + request.prompt_sha256
+            )
+        response_by_prompt_hash[request.prompt_sha256] = response_by_id[
+            request.request_id
+        ].response
 
-    result_tuple = tuple(results)
-    return DriftEvalReport(
-        grounding_sha=canon.snapshot.sha,
-        canon_id=canon.canon_id,
-        results=result_tuple,
-        category_metrics=runner._metrics(result_tuple),
-    )
+    def dispatcher(purpose: str, prompt: str) -> str:
+        if purpose != "critic":
+            raise ValueError(
+                f"eval exchange dispatcher only supports critic calls, got {purpose!r}"
+            )
+        prompt_hash = _prompt_hash(prompt)
+        try:
+            return response_by_prompt_hash[prompt_hash]
+        except KeyError as exc:
+            raise ValueError(
+                "runner generated a prompt outside the validated pinned exchange: "
+                + prompt_hash
+            ) from exc
+
+    # Reuse the runner's public execution/scoring path rather than coupling the
+    # exchange layer to its private scoring helpers. This also guarantees that
+    # direct subprocess evals and imported exchange responses are scored alike.
+    return DriftEvalRunner(canon, dispatcher).run(cases)

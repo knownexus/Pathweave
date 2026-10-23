@@ -23,6 +23,15 @@ from .entities import (
     UnknownIdentity, academy_cover_graph, apply_projection_invariants,
     character_index_graph,
 )
+from .eval_exchange import (
+    EXCHANGE_SCHEMA,
+    EvalExchangeRequest,
+    EvalExchangeResponse,
+    build_exchange_requests,
+    parse_response_jsonl,
+    render_request_jsonl,
+    score_exchange_responses,
+)
 from .eval_runner import (
     CategoryMetric, DriftEvalReport, DriftEvalResult, DriftEvalRunner, EvalAuthorityExcerpt,
 )
@@ -65,7 +74,8 @@ __all__ = [
     "CandidateGenerator", "CanonAccess", "CategoryMetric", "CharacterBundle",
     "CharacterBundleCompiler", "ContextContribution", "ContextDiagnostics", "DeterministicValidator",
     "DraftAnnotator", "DraftContract", "DriftEvalCase", "DriftEvalReport", "DriftEvalResult",
-    "DriftEvalRunner", "EntityRecord", "EvalAuthorityExcerpt", "EvidencePacket", "EvidenceWindow",
+    "DriftEvalRunner", "EntityRecord", "EvalAuthorityExcerpt", "EvalExchangeRequest",
+    "EvalExchangeResponse", "EvidencePacket", "EvidenceWindow", "EXCHANGE_SCHEMA",
     "ExactEvidenceResolver", "GenerationCandidate", "GenerationOrchestrator", "GenerationOutcome",
     "GenerationRequest", "GenerationStatus", "GitSnapshot", "IdentityAssertion", "IdentityGraph",
     "IdentityResolutionError", "JsonDraftAnnotator", "JsonSemanticCritic", "KnowledgeAssertion",
@@ -81,9 +91,10 @@ __all__ = [
     "SemanticCritic", "SemanticCriticReport", "SemanticIssue", "SessionRefreshReceipt",
     "SessionTurn", "SourceExcerpt", "UnknownIdentity", "ValidationDisposition",
     "ValidationIssue", "ValidationReport", "academy_cover_graph", "annotation_prompt",
-    "apply_projection_invariants", "callable_dispatcher", "character_index_graph",
-    "diagnose_context", "generation_payload", "generation_prompt", "load_drift_cases",
-    "normalize_mechanical_value", "parse_annotation", "parse_drift_cases", "parse_ledger",
-    "parse_semantic_review", "pending_story_entries", "semantic_review_payload",
+    "apply_projection_invariants", "build_exchange_requests", "callable_dispatcher",
+    "character_index_graph", "diagnose_context", "generation_payload", "generation_prompt",
+    "load_drift_cases", "normalize_mechanical_value", "parse_annotation", "parse_drift_cases",
+    "parse_ledger", "parse_response_jsonl", "parse_semantic_review", "pending_story_entries",
+    "render_request_jsonl", "score_exchange_responses", "semantic_review_payload",
     "semantic_review_prompt",
 ]
