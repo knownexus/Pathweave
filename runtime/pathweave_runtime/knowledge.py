@@ -7,6 +7,7 @@ import hashlib
 import re
 
 from .characters import CharacterBundle
+from .entities import IdentityGraph, IdentityResolutionError
 from .ledger import LedgerEntry
 
 
@@ -17,6 +18,7 @@ class KnowledgeState(str, Enum):
 
 
 _MIRROR_PRECEDENCE = 10
+_CURRENT_STATE_PRECEDENCE = 50
 _PENDING_PRECEDENCE = 100
 
 
@@ -128,6 +130,63 @@ def _parse_pending_line(
     return None
 
 
+def _current_state_knowledge(
+    graph: IdentityGraph,
+    text: str,
+    *,
+    active_scope: str | None = None,
+) -> tuple[tuple[str, KnowledgeState, str], ...]:
+    """Parse only explicitly attributed knowledge statements from current state.
+
+    Every subject in the sentence must resolve through the active identity graph;
+    otherwise the whole line is skipped. This prevents partial attribution from
+    generic phrases such as "Academy staff and trainees know ...".
+    """
+    found: list[tuple[str, KnowledgeState, str]] = []
+    pattern = re.compile(
+        r"^(?P<subjects>.+?)\s+(?P<verb>does not know|now knows|knows|know)(?:\.|\s+)\s*(?P<statement>.+)$",
+        re.IGNORECASE,
+    )
+    for raw_line in text.splitlines():
+        line = _plain(raw_line)
+        if not line or line.startswith("#"):
+            continue
+        match = pattern.match(line)
+        if not match:
+            continue
+        subject_text = match.group("subjects").strip()
+        statement = match.group("statement").strip()
+        if not statement:
+            continue
+        state = (
+            KnowledgeState.UNKNOWN
+            if match.group("verb").casefold() == "does not know"
+            else KnowledgeState.KNOWN
+        )
+        labels = [
+            item.strip()
+            for item in re.split(r"\s*,\s*|\s+and\s+", subject_text)
+            if item.strip()
+        ]
+        if not labels:
+            continue
+        resolved: list[str] = []
+        failed = False
+        for label in labels:
+            try:
+                entity_id = graph.person_id(label, scope=active_scope)
+            except IdentityResolutionError:
+                failed = True
+                break
+            if entity_id not in resolved:
+                resolved.append(entity_id)
+        if failed or not resolved:
+            continue
+        for entity_id in resolved:
+            found.append((entity_id, state, statement))
+    return tuple(found)
+
+
 class KnowledgeMatrix:
     def __init__(self, assertions: tuple[KnowledgeAssertion, ...] = ()):
         self.assertions = assertions
@@ -190,9 +249,39 @@ class KnowledgeCompiler:
         *,
         pending_story_overrides: tuple[LedgerEntry, ...] = (),
         grounding_sha: str | None = None,
+        current_state_text: str | None = None,
+        current_state_source: str | None = None,
+        identity_graph: IdentityGraph | None = None,
+        active_scope: str | None = None,
     ) -> KnowledgeMatrix:
         assertions: list[KnowledgeAssertion] = []
         seen: set[tuple[str, str, KnowledgeState, int, str]] = set()
+
+        def append_assertion(
+            *,
+            entity_id: str,
+            state: KnowledgeState,
+            statement: str,
+            source_path: str,
+            sha: str,
+            precedence: int,
+        ) -> None:
+            fact_id = _fact_id(statement)
+            key = (entity_id, fact_id, state, precedence, source_path)
+            if key in seen:
+                return
+            seen.add(key)
+            assertions.append(
+                KnowledgeAssertion(
+                    fact_id=fact_id,
+                    entity_id=entity_id,
+                    state=state,
+                    statement=statement,
+                    source_path=source_path,
+                    grounding_sha=sha,
+                    precedence=precedence,
+                )
+            )
 
         for bundle in bundles:
             for source in bundle.source_excerpts:
@@ -207,28 +296,31 @@ class KnowledgeCompiler:
                     if parsed is None:
                         continue
                     state, statement = parsed
-                    fact_id = _fact_id(statement)
-                    key = (
-                        bundle.entity_id,
-                        fact_id,
-                        state,
-                        _MIRROR_PRECEDENCE,
-                        source.path,
+                    append_assertion(
+                        entity_id=bundle.entity_id,
+                        state=state,
+                        statement=statement,
+                        source_path=source.path,
+                        sha=source.grounding_sha,
+                        precedence=_MIRROR_PRECEDENCE,
                     )
-                    if key in seen:
-                        continue
-                    seen.add(key)
-                    assertions.append(
-                        KnowledgeAssertion(
-                            fact_id=fact_id,
-                            entity_id=bundle.entity_id,
-                            state=state,
-                            statement=statement,
-                            source_path=source.path,
-                            grounding_sha=source.grounding_sha,
-                            precedence=_MIRROR_PRECEDENCE,
-                        )
-                    )
+
+        if current_state_text and identity_graph is not None:
+            state_source = current_state_source or "00_CURRENT_STATE.md"
+            state_sha = grounding_sha or ""
+            for entity_id, state, statement in _current_state_knowledge(
+                identity_graph,
+                current_state_text,
+                active_scope=active_scope,
+            ):
+                append_assertion(
+                    entity_id=entity_id,
+                    state=state,
+                    statement=statement,
+                    source_path=state_source,
+                    sha=state_sha,
+                    precedence=_CURRENT_STATE_PRECEDENCE,
+                )
 
         if pending_story_overrides:
             pending_sha = grounding_sha or ""
@@ -240,27 +332,13 @@ class KnowledgeCompiler:
                         if parsed is None:
                             continue
                         state, statement = parsed
-                        fact_id = _fact_id(statement)
-                        key = (
-                            bundle.entity_id,
-                            fact_id,
-                            state,
-                            _PENDING_PRECEDENCE,
-                            source_path,
-                        )
-                        if key in seen:
-                            continue
-                        seen.add(key)
-                        assertions.append(
-                            KnowledgeAssertion(
-                                fact_id=fact_id,
-                                entity_id=bundle.entity_id,
-                                state=state,
-                                statement=statement,
-                                source_path=source_path,
-                                grounding_sha=pending_sha,
-                                precedence=_PENDING_PRECEDENCE,
-                            )
+                        append_assertion(
+                            entity_id=bundle.entity_id,
+                            state=state,
+                            statement=statement,
+                            source_path=source_path,
+                            sha=pending_sha,
+                            precedence=_PENDING_PRECEDENCE,
                         )
 
         return KnowledgeMatrix(tuple(assertions))

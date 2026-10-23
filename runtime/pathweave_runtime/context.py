@@ -214,6 +214,10 @@ class SceneContextCompiler:
             bundles,
             pending_story_overrides=pending,
             grounding_sha=self.canon.snapshot.sha,
+            current_state_text=current_state,
+            current_state_source=current_state_source.path,
+            identity_graph=graph,
+            active_scope=active_scope,
         )
         mechanics = MechanicsCompiler(self.canon).compile(ordered_ids)
         runtime_rules = RuntimeRulesCompiler(self.canon).compile()
