@@ -125,9 +125,26 @@ class KnowledgeMatrix:
         resolved = self._by_entity.get(entity_id, {}).get(fact_id)
         return resolved[1] if resolved is not None else None
 
+    def effective(self) -> tuple[dict[str, object], ...]:
+        """Expose the resolved state after precedence, without discarding provenance assertions."""
+        result: list[dict[str, object]] = []
+        for entity_id in sorted(self._by_entity):
+            for fact_id in sorted(self._by_entity[entity_id]):
+                state, precedence = self._by_entity[entity_id][fact_id]
+                result.append(
+                    {
+                        "entity_id": entity_id,
+                        "fact_id": fact_id,
+                        "state": state.value,
+                        "precedence": precedence,
+                    }
+                )
+        return tuple(result)
+
     def as_dict(self) -> dict[str, object]:
         return {
             "assertions": [assertion.as_dict() for assertion in self.assertions],
+            "effective": list(self.effective()),
             "default": KnowledgeState.UNRESOLVED.value,
         }
 
