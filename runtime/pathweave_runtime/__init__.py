@@ -21,7 +21,10 @@ from .entities import (
     AmbiguousIdentity, EntityRecord, IdentityGraph, IdentityResolutionError,
     UnknownIdentity, academy_cover_graph, character_index_graph,
 )
-from .evals import DriftEvalCase, load_drift_cases
+from .eval_runner import (
+    CategoryMetric, DriftEvalReport, DriftEvalResult, DriftEvalRunner, EvalAuthorityExcerpt,
+)
+from .evals import DriftEvalCase, load_drift_cases, parse_drift_cases
 from .evidence import EvidencePacket, EvidenceWindow, ExactEvidenceResolver, PackagePart
 from .generation import (
     AttemptReceipt, CandidateGenerator, GenerationCandidate, GenerationOrchestrator,
@@ -54,14 +57,15 @@ from .validation import (
 
 __all__ = [
     "AmbiguousIdentity", "AnnotationError", "AttemptReceipt", "CallbackChunk", "CallbackUse",
-    "CandidateGenerator", "CanonAccess", "CharacterBundle", "CharacterBundleCompiler",
-    "DeterministicValidator", "DraftAnnotator", "DraftContract", "DriftEvalCase", "EntityRecord",
-    "EvidencePacket", "EvidenceWindow", "ExactEvidenceResolver", "GenerationCandidate",
-    "GenerationOrchestrator", "GenerationOutcome", "GenerationRequest", "GenerationStatus",
-    "GitSnapshot", "IdentityAssertion", "IdentityGraph", "IdentityResolutionError",
-    "JsonDraftAnnotator", "JsonSemanticCritic", "KnowledgeAssertion", "KnowledgeCompiler",
-    "KnowledgeEvidencePacket", "KnowledgeEvidenceResolver", "KnowledgeGuard", "KnowledgeMatrix",
-    "KnowledgeSourceExcerpt", "KnowledgeState", "KnowledgeUse", "LedgerEntry",
+    "CandidateGenerator", "CanonAccess", "CategoryMetric", "CharacterBundle",
+    "CharacterBundleCompiler", "DeterministicValidator", "DraftAnnotator", "DraftContract",
+    "DriftEvalCase", "DriftEvalReport", "DriftEvalResult", "DriftEvalRunner", "EntityRecord",
+    "EvalAuthorityExcerpt", "EvidencePacket", "EvidenceWindow", "ExactEvidenceResolver",
+    "GenerationCandidate", "GenerationOrchestrator", "GenerationOutcome", "GenerationRequest",
+    "GenerationStatus", "GitSnapshot", "IdentityAssertion", "IdentityGraph",
+    "IdentityResolutionError", "JsonDraftAnnotator", "JsonSemanticCritic", "KnowledgeAssertion",
+    "KnowledgeCompiler", "KnowledgeEvidencePacket", "KnowledgeEvidenceResolver", "KnowledgeGuard",
+    "KnowledgeMatrix", "KnowledgeSourceExcerpt", "KnowledgeState", "KnowledgeUse", "LedgerEntry",
     "MechanicalAssertion", "MechanicalFact", "MechanicalStatus", "MechanicsCompiler",
     "MechanicsRegistry", "ModelAdapterError", "ModelCandidateGenerator", "ModelDispatcher",
     "ModelRuntimeAdapter", "PackagePart", "PathweaveRuntime", "PlayerActionKind",
@@ -72,7 +76,7 @@ __all__ = [
     "SemanticIssue", "SourceExcerpt", "UnknownIdentity", "ValidationDisposition",
     "ValidationIssue", "ValidationReport", "academy_cover_graph", "annotation_prompt",
     "callable_dispatcher", "character_index_graph", "generation_payload", "generation_prompt",
-    "load_drift_cases", "normalize_mechanical_value", "parse_annotation", "parse_ledger",
-    "parse_semantic_review", "pending_story_entries", "semantic_review_payload",
-    "semantic_review_prompt",
+    "load_drift_cases", "normalize_mechanical_value", "parse_annotation", "parse_drift_cases",
+    "parse_ledger", "parse_semantic_review", "pending_story_entries",
+    "semantic_review_payload", "semantic_review_prompt",
 ]

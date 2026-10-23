@@ -19,8 +19,8 @@ class DriftEvalCase:
     corrected_behavior: str
 
 
-def load_drift_cases(path: str | Path) -> tuple[DriftEvalCase, ...]:
-    payload = json.loads(Path(path).read_text(encoding="utf-8"))
+def parse_drift_cases(text: str) -> tuple[DriftEvalCase, ...]:
+    payload = json.loads(text)
     if not isinstance(payload, dict) or not isinstance(payload.get("cases"), list):
         raise ValueError("drift eval file must contain a cases array")
     result: list[DriftEvalCase] = []
@@ -43,6 +43,8 @@ def load_drift_cases(path: str | Path) -> tuple[DriftEvalCase, ...]:
             raise ValueError(f"invalid semantic category in {case_id}") from exc
         if not categories:
             raise ValueError(f"{case_id} must declare at least one expected category")
+        if SemanticCategory.CRITIC_FAILURE in categories:
+            raise ValueError(f"{case_id} cannot expect CRITIC_FAILURE")
         hints = raw.get("authority_hints", [])
         if not isinstance(hints, list) or not all(isinstance(item, str) for item in hints):
             raise ValueError(f"invalid authority_hints in {case_id}")
@@ -61,3 +63,7 @@ def load_drift_cases(path: str | Path) -> tuple[DriftEvalCase, ...]:
             )
         )
     return tuple(result)
+
+
+def load_drift_cases(path: str | Path) -> tuple[DriftEvalCase, ...]:
+    return parse_drift_cases(Path(path).read_text(encoding="utf-8"))

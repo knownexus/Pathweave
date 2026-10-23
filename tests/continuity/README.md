@@ -2,7 +2,7 @@
 
 These tests turn observed Pathweave drift into permanent executable checks.
 
-Coverage currently includes identity/personhood and scoped aliases, PENDING classification, character/relationship bundles, conservative tri-state knowledge, targeted knowledge evidence, callback routing/guards, immutable transcript evidence with manifest-hash verification, current-vs-snapshot mechanics, mandatory runtime-rule grounding, independent draft annotation, deterministic player-agency and continuity validation, evidence-fed regeneration, semantic critic JSON parsing, provider-neutral model-role routing, end-to-end runtime assembly, local Git pinning/CLI behavior, and generation orchestration.
+Coverage currently includes identity/personhood and scoped aliases, PENDING classification, character/relationship bundles, conservative tri-state knowledge, targeted knowledge evidence, callback routing/guards, immutable transcript evidence with manifest-hash verification, current-vs-snapshot mechanics, mandatory runtime-rule grounding, independent draft annotation, deterministic player-agency and continuity validation, evidence-fed regeneration, semantic critic JSON parsing, provider-neutral model-role routing, end-to-end runtime assembly, local Git pinning/CLI behavior, executable historical drift scoring, and generation orchestration.
 
 The independent-annotation regressions prove that a generator cannot bypass hard validation by omitting a dangerous claim from its own sidecar. Knowledge annotations must carry a human retrieval query; when no existing fact ID is known, the parser derives a stable synthetic `KQ-*` ID rather than trusting a model-invented identifier.
 
@@ -11,6 +11,8 @@ Knowledge-retrieval regressions enforce the key boundary: semantically equivalen
 Rule-bundle regressions verify that ordinary generation receives pinned project-session rules, File-07 roleplay formatting/continuity rules and ASCENDANT communication invariants; missing mandatory sources leave the bundle incomplete. Model-adapter regressions additionally reject a manually asserted completeness flag when the required source authorities are absent.
 
 Session/CLI regressions assemble a full runtime from a pinned canon fixture, refuse missing mandatory rules before any model call, create a real temporary Git commit to verify the reported grounding SHA, and exercise the subprocess `generate → annotate → critic` path without printing receipts or failed drafts as narrative output.
+
+Eval-runner regressions verify that expected labels and corrected behavior are withheld from the critic prompt, explicit authority paths are read at the pinned SHA, malformed reviewer output becomes `CRITIC_FAILURE` rather than aborting the suite, exact-category scoring penalizes both missed and extra labels, and per-category precision/recall is computed from the full corpus. Eval-CLI regressions dirty the working-tree benchmark after committing it and prove the requested commit's case definition is still used.
 
 Callback regressions prove that candidate/model output cannot self-certify exact-source verification; only runtime-registered, hash-verified evidence can satisfy the deterministic gate.
 

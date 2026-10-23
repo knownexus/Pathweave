@@ -19,7 +19,7 @@ This directory contains the executable continuity layer between Pathweave's GitH
 - provider-neutral model adapter with separate `generate`, `annotate` and `critic` purposes;
 - `PathweaveRuntime` end-to-end assembly from one pinned `CanonAccess`;
 - local CLI with a subprocess model bridge and fail-closed exit statuses;
-- historical drift eval corpus;
+- executable historical drift evaluator with pinned benchmark/authority inputs, exact/detection scoring and per-category precision/recall;
 - bounded generation/rewrite orchestration and hash-only runtime receipts.
 
 ## Safety model
@@ -72,19 +72,33 @@ PYTHONPATH=runtime python -m pathweave_runtime \
 
 The bridge reads one prompt from stdin and writes only its role response to stdout. Run-mode exit codes are `0` for emitted text, `3` for `NEEDS_RETRIEVAL`, `4` for bounded blocking, and `2` for setup/model/runtime errors. Failed drafts are never printed. Receipts contain hashes/issue metadata rather than draft prose.
 
-## Tests
+## Historical drift evaluation
+
+The benchmark definition and its cited authority are read from the **same pinned Git commit**. The critic sees the historical failure example and authority evidence, but not `expected_categories` or `corrected_behavior`. Reports include exact-label accuracy, at-least-one-expected-category detection rate, critic failures, missed/unexpected labels, and per-category precision/recall.
+
+```bash
+PYTHONPATH=runtime python -m pathweave_runtime.eval_cli \
+  --repo . \
+  --ref <verified-commit-sha> \
+  --model-command 'python /path/to/model_bridge.py' \
+  --output /tmp/pathweave-drift-report.json
+```
+
+Add `--require-strict` to return exit code `5` unless every case is an exact category match with no critic failure. This is useful for regression gates; normal benchmark runs return `0` after producing a report even when the model misses cases.
+
+## Tests and CI
 
 ```bash
 python -m unittest discover -s tests/continuity -p 'test_*.py'
 ```
 
-The runtime remains standard-library-only. Feature-branch pushes currently have no PR-triggered GitHub Actions run, so CI status must not be inferred merely from committed test files.
+The runtime remains standard-library-only. `.github/workflows/continuity_runtime.yml` runs compile checks, the complete continuity regression suite and a context-CLI smoke test on Python 3.11 and 3.12 for feature-branch pushes and relevant pull requests. `tests/continuity/CI.md` documents the executable signal. A committed test is not considered passing until the corresponding workflow succeeds.
 
 Historical regression specs live at `tests/continuity/cases/historical_drift.json`.
 
 ## Next
 
-1. Run the historical eval corpus against candidate model/prompt configurations and record baseline scores.
+1. Run the historical eval corpus against candidate model/prompt configurations and record baseline reports.
 2. Add targeted resolvers for remaining `IDENTITY_UNRESOLVED` / `MECHANIC_UNRESOLVED` cases where current authority can safely answer them.
 3. Add a session-level integration harness that exercises refresh/re-ground behavior across multiple generated turns.
 4. Add an optional provider package/bridge example outside the standard-library continuity core.
