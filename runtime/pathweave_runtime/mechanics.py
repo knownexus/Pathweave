@@ -284,6 +284,59 @@ class MechanicsCompiler:
                     )
 
         attributes = _subsection(current, "1.2")
+        attributes_plain = _plain(attributes)
+
+        # Represent explicit known-unknowns as current *state* facts rather than
+        # fabricating the absent values themselves. This lets a draft correctly
+        # say that a value is unreconciled while a concrete invented value remains
+        # unresolved and therefore fail-closed in deterministic validation.
+        if re.search(
+            r"resulting native attribute totals, resource pools and unspent Free Points "
+            r"were not numerically reconciled",
+            attributes_plain,
+            re.IGNORECASE,
+        ):
+            for field in (
+                "Native attribute totals reconciliation state",
+                "Resource pools reconciliation state",
+                "Unspent Free Points reconciliation state",
+            ):
+                facts.append(
+                    MechanicalFact(
+                        entity_id=entity_id,
+                        field=field,
+                        value="not numerically reconciled",
+                        status=MechanicalStatus.CURRENT,
+                        source_path=source_path,
+                        grounding_sha=self.canon.snapshot.sha,
+                        note=(
+                            "Copied from the explicit currentization statement; this "
+                            "records the current uncertainty state, not a derived value."
+                        ),
+                    )
+                )
+
+        if re.search(
+            r"per-level bonuses of the B-grade\s+\[[^\]]+\]\s*\([^)]*\)\s*are not established",
+            attributes_plain,
+            re.IGNORECASE,
+        ):
+            facts.append(
+                MechanicalFact(
+                    entity_id=entity_id,
+                    field="B-grade Class per-level bonuses state",
+                    value="not established",
+                    status=MechanicalStatus.CURRENT,
+                    source_path=source_path,
+                    grounding_sha=self.canon.snapshot.sha,
+                    note=(
+                        "Copied from the explicit Section 1 statement that the current "
+                        "B-grade Class per-level bonuses are not established; no bonus "
+                        "values were inferred from the pre-B-grade Class."
+                    ),
+                )
+            )
+
         if re.search(r"last exact.*snapshot", attributes, re.IGNORECASE | re.DOTALL):
             for field, value in _two_column_table(attributes, "Attribute", "Current value"):
                 facts.append(
@@ -306,7 +359,7 @@ class MechanicsCompiler:
         # The compiler does not sum the individual equipment bonuses itself.
         equipment_cap = re.search(
             r"\+([0-9,]+)\s+total,\s+the current System equipment cap",
-            _plain(attributes),
+            attributes_plain,
             re.IGNORECASE,
         )
         if equipment_cap:

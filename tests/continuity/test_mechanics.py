@@ -40,12 +40,16 @@ PHILL_STATS = """# Phill
 
 ### 1.2 Attributes (last exact quantified pre-timeskip snapshot)
 
-The values below remain the last exact pre-timeskip snapshot and must not be treated as current totals.
+**Floor 95 currentization:** the level progression is explicit, but the resulting native attribute totals, resource pools and unspent Free Points were not numerically reconciled in-scene. The values below remain the last exact pre-timeskip snapshot and must not be treated as current totals.
 
 | Attribute | Current value |
 |---|---:|
 | Strength | 42,313 |
 | Agility | 50,515 |
+
+**Per-level progression used to reconcile this total:**
+
+- Relentless Hunter of Desolation (+60 Per/+40 Agi, +50 Free Points/level) — *pre-B-grade Class; per-level bonuses of the B-grade `[Relentless Hunter of the Living Principle]` (CP024) are not established.*
 
 ### 1.3 Transcendent abilities (confirmed count: 9 — examples)
 
@@ -190,6 +194,59 @@ class MechanicsTests(unittest.TestCase):
         self.assertEqual(mechanics.fact("MIRA", "Race grade").value, "C-grade")
         self.assertIsNone(mechanics.fact("MIRA", "Class grade"))
         self.assertIsNone(mechanics.fact("MIRA", "Profession grade"))
+
+    def test_explicit_current_uncertainty_states_are_first_class_facts(self):
+        mechanics = registry()
+        for field in (
+            "Native attribute totals reconciliation state",
+            "Resource pools reconciliation state",
+            "Unspent Free Points reconciliation state",
+        ):
+            fact = mechanics.fact("PHILL", field)
+            self.assertIsNotNone(fact)
+            self.assertEqual(fact.status, MechanicalStatus.CURRENT)
+            self.assertEqual(fact.value, "not numerically reconciled")
+            self.assertIn("not a derived value", fact.note)
+
+        bonuses = mechanics.fact("PHILL", "B-grade Class per-level bonuses state")
+        self.assertIsNotNone(bonuses)
+        self.assertEqual(bonuses.status, MechanicalStatus.CURRENT)
+        self.assertEqual(bonuses.value, "not established")
+        self.assertIn("no bonus values were inferred", bonuses.note)
+
+    def test_uncertainty_state_can_be_validated_without_inventing_missing_value(self):
+        report = DeterministicValidator(
+            identity_graph(), KnowledgeMatrix(), mechanics=registry()
+        ).validate(
+            DraftContract(
+                mechanical_assertions=(
+                    MechanicalAssertion(
+                        "PHILL",
+                        "Resource pools reconciliation state",
+                        "not numerically reconciled",
+                    ),
+                    MechanicalAssertion(
+                        "PHILL",
+                        "B-grade Class per-level bonuses state",
+                        "not established",
+                    ),
+                )
+            )
+        )
+        self.assertEqual(report.disposition, ValidationDisposition.PASS)
+
+    def test_invented_current_resource_pool_still_fails_closed(self):
+        report = DeterministicValidator(
+            identity_graph(), KnowledgeMatrix(), mechanics=registry()
+        ).validate(
+            DraftContract(
+                mechanical_assertions=(
+                    MechanicalAssertion("PHILL", "Resource pools", "999,999"),
+                )
+            )
+        )
+        self.assertEqual(report.disposition, ValidationDisposition.RETRIEVE)
+        self.assertEqual(report.issues[0].code, "MECHANIC_UNRESOLVED")
 
     def test_current_level_scalar_mechanical_match_passes(self):
         report = DeterministicValidator(
