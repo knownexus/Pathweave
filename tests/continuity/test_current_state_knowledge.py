@@ -22,6 +22,7 @@ branches:
 
 INDEX = """# Character sheets
 - `current/Phill_Character_Sheet.md`
+- `current/Umbra_Character_Sheet.md`
 - `current/Jake_Thayne_Character_Sheet.md`
 - `current/Caleb_Thayne_Character_Sheet.md`
 """
@@ -29,6 +30,7 @@ INDEX = """# Character sheets
 COVERS = """| Cover | Worn by | Room | Record |
 |---|---|---|---|
 | **Jake** | **Phill** (memory-restricted) — **not** Jake Thayne | 214 | x |
+| **Vi / Vierna** | Umbra | 217 | x |
 | **Charlie** | Jake Thayne | 211 | x |
 | **Eli / Elias** | Caleb Thayne | 219 | x |
 """
@@ -41,12 +43,13 @@ PHILL = """# Phill
 STATE = """# Current state
 
 **When/where:** Court of Shadows Academy, corridor.
-**Who:** Jake (Phill), Charlie (Jake Thayne), Eli (Caleb).
+**Who:** Jake (Phill), Vi (Umbra), Charlie (Jake Thayne), Eli (Caleb).
 
 ## Exercise state
 - **Phill knows.** Since the forest episode he knows his real name, that Jake is an alias, and all four real identities.
 - Phill knows the hidden code.
 - Charlie and Eli know a Phill projection exists, not how it was made.
+- All four wearers know the four cover-name/real-identity mappings.
 - Academy staff and trainees know only the covers.
 """
 
@@ -84,28 +87,20 @@ class CurrentStateKnowledgeTests(unittest.TestCase):
         self.assertEqual(matches[0].precedence, 50)
         self.assertTrue(matches[0].source_path.endswith("00_CURRENT_STATE.md"))
 
-    def test_current_state_overrides_stale_mirror_but_not_pending_level(self):
+    def test_current_state_overrides_stale_mirror(self):
         relevant = [
             item for item in self.context.knowledge.assertions
-            if item.entity_id == "PHILL" and item.statement == "the hidden code."
+            if item.entity_id == "PHILL" and "hidden code" in item.statement
         ]
-        # Mirror punctuation differs, so find both by normalized visible phrase.
-        if not relevant:
-            relevant = [
-                item for item in self.context.knowledge.assertions
-                if item.entity_id == "PHILL" and "hidden code" in item.statement
-            ]
         self.assertEqual(len(relevant), 2)
         fact_ids = {item.fact_id for item in relevant}
-        # Exact statement normalization should converge after punctuation-free fixture
-        # if the source statements are identical. Verify the winning assertion directly.
-        winning = max(relevant, key=lambda item: item.precedence)
-        self.assertEqual(winning.state, KnowledgeState.KNOWN)
-        self.assertEqual(winning.precedence, 50)
+        self.assertEqual(len(fact_ids), 1)
+        fact_id = next(iter(fact_ids))
         self.assertEqual(
-            self.context.knowledge.state("PHILL", winning.fact_id),
+            self.context.knowledge.state("PHILL", fact_id),
             KnowledgeState.KNOWN,
         )
+        self.assertEqual(self.context.knowledge.precedence("PHILL", fact_id), 50)
 
     def test_multi_subject_cover_names_resolve_to_real_people(self):
         statements = [
@@ -118,6 +113,18 @@ class CurrentStateKnowledgeTests(unittest.TestCase):
         )
         self.assertTrue(all(item.precedence == 50 for item in statements))
         self.assertTrue(all(item.state == KnowledgeState.KNOWN for item in statements))
+
+    def test_exact_four_wearer_group_expands_from_active_cover_registry(self):
+        statements = [
+            item for item in self.context.knowledge.assertions
+            if "four cover-name/real-identity mappings" in item.statement
+        ]
+        self.assertEqual(
+            {item.entity_id for item in statements},
+            {"PHILL", "UMBRA", "JAKE_THAYNE", "CALEB_THAYNE"},
+        )
+        self.assertEqual(len(statements), 4)
+        self.assertTrue(all(item.precedence == 50 for item in statements))
 
     def test_unmodelled_subject_group_is_skipped_entirely(self):
         self.assertFalse(

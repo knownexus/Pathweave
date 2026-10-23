@@ -130,6 +130,45 @@ def _parse_pending_line(
     return None
 
 
+def _resolve_current_state_subjects(
+    graph: IdentityGraph,
+    subject_text: str,
+    *,
+    active_scope: str | None,
+) -> tuple[str, ...]:
+    """Resolve explicit current-state subjects, including one tightly defined group.
+
+    `all/the four wearers` is accepted only when the active scope itself contains
+    exactly four unique wearer persons. No other generic group phrase is expanded.
+    """
+    folded = subject_text.casefold().strip()
+    if folded in {"all four wearers", "the four wearers"}:
+        if not active_scope:
+            return ()
+        wearer_ids = {
+            graph.person_id(binding.label, scope=active_scope)
+            for binding in graph.aliases_for_scope(active_scope)
+        }
+        return tuple(sorted(wearer_ids)) if len(wearer_ids) == 4 else ()
+
+    labels = [
+        item.strip()
+        for item in re.split(r"\s*,\s*|\s+and\s+", subject_text)
+        if item.strip()
+    ]
+    if not labels:
+        return ()
+    resolved: list[str] = []
+    for label in labels:
+        try:
+            entity_id = graph.person_id(label, scope=active_scope)
+        except IdentityResolutionError:
+            return ()
+        if entity_id not in resolved:
+            resolved.append(entity_id)
+    return tuple(resolved)
+
+
 def _current_state_knowledge(
     graph: IdentityGraph,
     text: str,
@@ -139,8 +178,8 @@ def _current_state_knowledge(
     """Parse only explicitly attributed knowledge statements from current state.
 
     Every subject in the sentence must resolve through the active identity graph;
-    otherwise the whole line is skipped. This prevents partial attribution from
-    generic phrases such as "Academy staff and trainees know ...".
+    otherwise the whole line is skipped. The only group expansion is the exact
+    Academy `all/the four wearers` phrase when four unique wearers are registered.
     """
     found: list[tuple[str, KnowledgeState, str]] = []
     pattern = re.compile(
@@ -154,7 +193,6 @@ def _current_state_knowledge(
         match = pattern.match(line)
         if not match:
             continue
-        subject_text = match.group("subjects").strip()
         statement = match.group("statement").strip()
         if not statement:
             continue
@@ -163,24 +201,12 @@ def _current_state_knowledge(
             if match.group("verb").casefold() == "does not know"
             else KnowledgeState.KNOWN
         )
-        labels = [
-            item.strip()
-            for item in re.split(r"\s*,\s*|\s+and\s+", subject_text)
-            if item.strip()
-        ]
-        if not labels:
-            continue
-        resolved: list[str] = []
-        failed = False
-        for label in labels:
-            try:
-                entity_id = graph.person_id(label, scope=active_scope)
-            except IdentityResolutionError:
-                failed = True
-                break
-            if entity_id not in resolved:
-                resolved.append(entity_id)
-        if failed or not resolved:
+        resolved = _resolve_current_state_subjects(
+            graph,
+            match.group("subjects").strip(),
+            active_scope=active_scope,
+        )
+        if not resolved:
             continue
         for entity_id in resolved:
             found.append((entity_id, state, statement))
