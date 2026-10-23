@@ -11,6 +11,10 @@
 
 The text is typed exactly once. Do not hash it, count it, stage it in Python, or retype it to verify — CI derives every integrity field from the committed bytes.
 
+### Partial-capture recovery (mandatory)
+
+Missing earlier exact turns are **not** a reason to abandon an otherwise possible capture. If context compaction, a missing boundary, or an inaccessible prior chat prevents complete coverage, save **every exact, currently retained visible turn** from the earliest accessible turn onward, in chronological order. Never synthesize unavailable turns from a summary, and never silently narrow the tail to the last few messages. Verify the new CAP file normally; report `PARTIAL` (known earlier missing span) or `UNKNOWN` (unproven boundary), identify the earliest captured message and the missing/uncertain preceding span, and retain a concrete GAP/receipt for later reconciliation with an original chat export. A GAP/receipt may be reported in the completion response and registered by the next appropriate maintenance transaction; do not add a second GitHub write to the one-file `/transcript` fast path. The tail monitor **must not reset** for unresolved coverage. If even the recoverable exact tail is inaccessible, report `NOT SAVED` and why; do not claim an archive exists.
+
 ## 1. Design goal
 
 A fast safety-net capture of the exact visible tail whose cost scales only with the new tail; everything mechanical runs in `.github/workflows/import_transcripts.yml`.

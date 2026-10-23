@@ -51,6 +51,10 @@ The reminder recommends **transcript-only capture**, not a checkpoint or canon s
 
 If the user ignores the reminder, continue normally while keeping the monitor active. Repeat only after enough additional substantial conversation makes another reminder useful.
 
+## Partial-tail fallback
+
+If some earlier exact turns are no longer accessible, do not refuse to archive the recoverable tail solely because the history is incomplete. Capture from the earliest exact retained visible message under `00g`, report `PARTIAL`/`UNKNOWN` and a GAP/receipt, and keep the reminder counter conservative. A verified partial capture protects its exact span but does **not** clear the unresolved-coverage reminder. Recommend importing the original chat export to repair missing text.
+
 ## 7. Failure-safe rule
 
 If uncertain whether the visible tail has already been captured, check the **small live capture manifest's `last_message`** before claiming a reset. Verify the message role and both retained text markers against the visible chat; a similar or ambiguous text match is not a boundary proof. This is intentionally cheaper than scanning the historical transcript chain. If that check is impractical during ordinary play, keep the local counter conservative and remind rather than silently assuming coverage.
