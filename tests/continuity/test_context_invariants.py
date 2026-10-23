@@ -18,6 +18,7 @@ from pathweave_runtime.context_invariants import (
     validate_scene_context,
 )
 from pathweave_runtime.entities import EntityRecord, IdentityGraph
+from pathweave_runtime.knowledge import KnowledgeAssertion, KnowledgeMatrix, KnowledgeState
 from pathweave_runtime.mechanics import MechanicalFact, MechanicalStatus, MechanicsRegistry
 from pathweave_runtime.relationships import RelationshipBundle
 from pathweave_runtime.rules import RuntimeRulesBundle
@@ -191,6 +192,24 @@ class ContextInvariantTests(unittest.TestCase):
         context = replace(valid_context(), relationships=(relationship,))
         report = validate_scene_context(context, graph())
         self.assertIn("RELATIONSHIP_OUTSIDE_SCENE", {item.code for item in report.issues})
+
+    def test_knowledge_cannot_reference_nonparticipant(self):
+        knowledge = KnowledgeMatrix(
+            (
+                KnowledgeAssertion(
+                    fact_id="KF-OFFSCENE",
+                    entity_id="UMBRA",
+                    state=KnowledgeState.KNOWN,
+                    statement="an off-scene secret",
+                    source_path="00_CURRENT_STATE.md",
+                    grounding_sha=SHA,
+                    precedence=50,
+                ),
+            )
+        )
+        context = replace(valid_context(), knowledge=knowledge)
+        report = validate_scene_context(context, graph())
+        self.assertIn("KNOWLEDGE_OUTSIDE_SCENE", {item.code for item in report.issues})
 
     def test_active_cover_requires_an_active_alias(self):
         context = valid_context()

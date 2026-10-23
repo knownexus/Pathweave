@@ -190,6 +190,15 @@ def validate_scene_context(
 
     for assertion in context.knowledge.assertions:
         check_sha(assertion.grounding_sha, assertion.source_path)
+        if assertion.entity_id not in participant_set:
+            issue(
+                "KNOWLEDGE_OUTSIDE_SCENE",
+                (
+                    "Knowledge assertion belongs to a non-participant; keep live "
+                    "model context scoped to characters who can act/speak in this scene."
+                ),
+                f"{assertion.entity_id}:{assertion.fact_id}",
+            )
 
     for fact in context.mechanics.facts:
         check_sha(fact.grounding_sha, fact.source_path)
