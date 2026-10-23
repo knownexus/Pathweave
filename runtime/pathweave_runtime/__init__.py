@@ -1,5 +1,12 @@
 """Pathweave's deterministic continuity runtime."""
 
+from .annotation import (
+    AnnotationError,
+    DraftAnnotator,
+    JsonDraftAnnotator,
+    annotation_prompt,
+    parse_annotation,
+)
 from .canon import CanonAccess, GitSnapshot, Registry, RegistryError
 from .characters import CharacterBundle, CharacterBundleCompiler, SourceExcerpt
 from .context import SceneContext, SceneContextCompiler
@@ -37,21 +44,23 @@ from .validation import (
 )
 
 __all__ = [
-    "AmbiguousIdentity", "AttemptReceipt", "CallbackChunk", "CallbackUse",
+    "AmbiguousIdentity", "AnnotationError", "AttemptReceipt", "CallbackChunk", "CallbackUse",
     "CandidateGenerator", "CanonAccess", "CharacterBundle", "CharacterBundleCompiler",
-    "DeterministicValidator", "DraftContract", "DriftEvalCase", "EntityRecord",
+    "DeterministicValidator", "DraftAnnotator", "DraftContract", "DriftEvalCase", "EntityRecord",
     "EvidencePacket", "EvidenceWindow", "ExactEvidenceResolver", "GenerationCandidate",
     "GenerationOrchestrator", "GenerationOutcome", "GenerationRequest", "GenerationStatus",
     "GitSnapshot", "IdentityAssertion", "IdentityGraph", "IdentityResolutionError",
-    "JsonSemanticCritic", "KnowledgeAssertion", "KnowledgeCompiler", "KnowledgeGuard",
-    "KnowledgeMatrix", "KnowledgeState", "KnowledgeUse", "LedgerEntry", "MechanicalAssertion",
-    "MechanicalFact", "MechanicalStatus", "MechanicsCompiler", "MechanicsRegistry",
-    "PackagePart", "PlayerActionKind", "PlayerAgencyAction", "ProvenanceRoute", "Registry",
-    "RegistryError", "RelationshipBundle", "RelationshipCompiler", "RetrievalResult",
-    "RetrievalRouter", "RuntimeReceipt", "SceneContext", "SceneContextCompiler",
-    "SemanticCategory", "SemanticCritic", "SemanticCriticReport", "SemanticIssue",
-    "SourceExcerpt", "UnknownIdentity", "ValidationDisposition", "ValidationIssue",
-    "ValidationReport", "academy_cover_graph", "character_index_graph", "load_drift_cases",
-    "normalize_mechanical_value", "parse_ledger", "parse_semantic_review",
-    "pending_story_entries", "semantic_review_payload", "semantic_review_prompt",
+    "JsonDraftAnnotator", "JsonSemanticCritic", "KnowledgeAssertion", "KnowledgeCompiler",
+    "KnowledgeGuard", "KnowledgeMatrix", "KnowledgeState", "KnowledgeUse", "LedgerEntry",
+    "MechanicalAssertion", "MechanicalFact", "MechanicalStatus", "MechanicsCompiler",
+    "MechanicsRegistry", "PackagePart", "PlayerActionKind", "PlayerAgencyAction",
+    "ProvenanceRoute", "Registry", "RegistryError", "RelationshipBundle",
+    "RelationshipCompiler", "RetrievalResult", "RetrievalRouter", "RuntimeReceipt",
+    "SceneContext", "SceneContextCompiler", "SemanticCategory", "SemanticCritic",
+    "SemanticCriticReport", "SemanticIssue", "SourceExcerpt", "UnknownIdentity",
+    "ValidationDisposition", "ValidationIssue", "ValidationReport", "academy_cover_graph",
+    "annotation_prompt", "character_index_graph", "load_drift_cases",
+    "normalize_mechanical_value", "parse_annotation", "parse_ledger",
+    "parse_semantic_review", "pending_story_entries", "semantic_review_payload",
+    "semantic_review_prompt",
 ]

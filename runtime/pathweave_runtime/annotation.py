@@ -1,0 +1,186 @@
+"""Independent draft annotation for deterministic continuity validation."""
+from __future__ import annotations
+
+import json
+from typing import Callable, Protocol, TYPE_CHECKING
+
+from .evidence import EvidencePacket
+from .validation import (
+    CallbackUse,
+    DraftContract,
+    IdentityAssertion,
+    KnowledgeUse,
+    MechanicalAssertion,
+    PlayerActionKind,
+    PlayerAgencyAction,
+)
+
+if TYPE_CHECKING:
+    from .context import SceneContext
+
+
+class AnnotationError(ValueError):
+    pass
+
+
+class DraftAnnotator(Protocol):
+    def annotate(
+        self,
+        context: "SceneContext",
+        user_input: str,
+        draft_text: str,
+        evidence_packets: tuple[EvidencePacket, ...] = (),
+    ) -> DraftContract: ...
+
+
+def annotation_prompt(
+    context: "SceneContext",
+    user_input: str,
+    draft_text: str,
+    evidence_packets: tuple[EvidencePacket, ...] = (),
+) -> str:
+    payload = {
+        "task": "Extract continuity-relevant claims from a Pathweave draft. Do not judge whether they are correct.",
+        "rules": [
+            "Return strict JSON only.",
+            "Inventory every identity claim/usage where an alias or personhood distinction matters.",
+            "Inventory every canon fact the speaking/acting character must know for the draft to make sense, using fact_id when one exists in runtime knowledge.",
+            "Inventory every historical callback the draft uses or relies on.",
+            "Inventory every explicit mechanical value/state asserted by the draft.",
+            "Inventory assistant-introduced Phill actions in protected categories. Do not mark a protected action user-supplied merely because it would be plausible.",
+            "Do not claim source verification. The runtime decides whether callback evidence is verified.",
+            "Do not omit a claim because it would fail validation.",
+        ],
+        "schema": {
+            "identity_assertions": [{"label": "string", "entity_id": "string", "scope": "string|null"}],
+            "knowledge_uses": [{"entity_id": "string", "fact_id": "string"}],
+            "callback_uses": [{"query": "string"}],
+            "mechanical_assertions": [{"entity_id": "string", "field": "string", "asserted_value": "scalar", "require_current": "bool"}],
+            "player_actions": [{"actor_entity_id": "string", "kind": [kind.value for kind in PlayerActionKind]}],
+        },
+        "runtime_context": context.as_dict(),
+        "user_input": user_input,
+        "draft_text": draft_text,
+        "verified_evidence": [packet.as_dict() for packet in evidence_packets],
+    }
+    return json.dumps(payload, ensure_ascii=False, separators=(",", ":"))
+
+
+def _list(payload: dict[str, object], name: str) -> list[object]:
+    value = payload.get(name, [])
+    if not isinstance(value, list):
+        raise AnnotationError(f"{name} must be an array")
+    return value
+
+
+def _object(value: object, name: str) -> dict[str, object]:
+    if not isinstance(value, dict):
+        raise AnnotationError(f"{name} entry must be an object")
+    return value
+
+
+def _string(value: object, name: str) -> str:
+    if not isinstance(value, str) or not value.strip():
+        raise AnnotationError(f"{name} must be a non-empty string")
+    return value.strip()
+
+
+def parse_annotation(text: str) -> DraftContract:
+    try:
+        payload = json.loads(text)
+    except (TypeError, json.JSONDecodeError) as exc:
+        raise AnnotationError("annotator returned malformed JSON") from exc
+    if not isinstance(payload, dict):
+        raise AnnotationError("annotator response must be an object")
+
+    identities = []
+    for raw in _list(payload, "identity_assertions"):
+        item = _object(raw, "identity_assertions")
+        scope = item.get("scope")
+        if scope is not None and not isinstance(scope, str):
+            raise AnnotationError("identity scope must be string or null")
+        identities.append(
+            IdentityAssertion(
+                label=_string(item.get("label"), "identity label"),
+                asserted_entity_id=_string(item.get("entity_id"), "identity entity_id"),
+                scope=scope.strip() if isinstance(scope, str) and scope.strip() else None,
+            )
+        )
+
+    knowledge = []
+    for raw in _list(payload, "knowledge_uses"):
+        item = _object(raw, "knowledge_uses")
+        knowledge.append(
+            KnowledgeUse(
+                entity_id=_string(item.get("entity_id"), "knowledge entity_id"),
+                fact_id=_string(item.get("fact_id"), "knowledge fact_id"),
+            )
+        )
+
+    callbacks = []
+    for raw in _list(payload, "callback_uses"):
+        item = _object(raw, "callback_uses")
+        # Verification is never accepted from model output.
+        callbacks.append(CallbackUse(query=_string(item.get("query"), "callback query")))
+
+    mechanics = []
+    for raw in _list(payload, "mechanical_assertions"):
+        item = _object(raw, "mechanical_assertions")
+        require_current = item.get("require_current", True)
+        if not isinstance(require_current, bool):
+            raise AnnotationError("mechanical require_current must be boolean")
+        asserted = item.get("asserted_value")
+        if asserted is None or isinstance(asserted, (dict, list)):
+            raise AnnotationError("mechanical asserted_value must be scalar")
+        mechanics.append(
+            MechanicalAssertion(
+                entity_id=_string(item.get("entity_id"), "mechanical entity_id"),
+                field=_string(item.get("field"), "mechanical field"),
+                asserted_value=asserted,
+                require_current=require_current,
+            )
+        )
+
+    actions = []
+    for raw in _list(payload, "player_actions"):
+        item = _object(raw, "player_actions")
+        try:
+            kind = PlayerActionKind(_string(item.get("kind"), "player action kind"))
+        except ValueError as exc:
+            raise AnnotationError("unsupported player action kind") from exc
+        actions.append(
+            PlayerAgencyAction(
+                actor_entity_id=_string(item.get("actor_entity_id"), "player action actor"),
+                kind=kind,
+                # Annotation output cannot self-authorize a protected player action.
+                user_supplied=False,
+            )
+        )
+
+    return DraftContract(
+        identity_assertions=tuple(identities),
+        knowledge_uses=tuple(knowledge),
+        callback_uses=tuple(callbacks),
+        mechanical_assertions=tuple(mechanics),
+        player_actions=tuple(actions),
+    )
+
+
+class JsonDraftAnnotator:
+    """Adapter around an independent synchronous claim-extraction reviewer."""
+
+    def __init__(self, reviewer: Callable[[str], str]):
+        self.reviewer = reviewer
+
+    def annotate(
+        self,
+        context: "SceneContext",
+        user_input: str,
+        draft_text: str,
+        evidence_packets: tuple[EvidencePacket, ...] = (),
+    ) -> DraftContract:
+        return parse_annotation(
+            self.reviewer(
+                annotation_prompt(context, user_input, draft_text, evidence_packets)
+            )
+        )

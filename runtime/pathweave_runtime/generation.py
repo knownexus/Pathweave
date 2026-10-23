@@ -1,11 +1,12 @@
 """Generation / validation orchestration without binding the runtime to one model API."""
 from __future__ import annotations
 
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 from enum import Enum
 import hashlib
 from typing import Protocol
 
+from .annotation import AnnotationError, DraftAnnotator
 from .context import SceneContext
 from .critic import SemanticCritic, SemanticCriticReport
 from .evidence import EvidencePacket, ExactEvidenceResolver
@@ -13,6 +14,7 @@ from .validation import (
     DeterministicValidator,
     DraftContract,
     ValidationDisposition,
+    ValidationIssue,
     ValidationReport,
 )
 
@@ -26,7 +28,7 @@ class GenerationStatus(str, Enum):
 @dataclass(frozen=True)
 class GenerationCandidate:
     text: str
-    contract: DraftContract
+    contract: DraftContract = field(default_factory=DraftContract)
 
 
 @dataclass(frozen=True)
@@ -104,14 +106,29 @@ def _semantic_feedback(report: SemanticCriticReport) -> tuple[str, ...]:
     return tuple(f"{issue.category.value}: {issue.message}" for issue in report.issues)
 
 
+def _annotation_failure(message: str) -> ValidationReport:
+    return ValidationReport(
+        disposition=ValidationDisposition.BLOCK,
+        issues=(
+            ValidationIssue(
+                code="ANNOTATION_FAILURE",
+                disposition=ValidationDisposition.BLOCK,
+                message=message,
+                subject="draft-contract",
+            ),
+        ),
+    )
+
+
 class GenerationOrchestrator:
-    """Generate, validate, retrieve exact evidence, and rewrite fail-closed."""
+    """Generate, independently annotate, validate, retrieve evidence and rewrite."""
 
     def __init__(
         self,
         generator: CandidateGenerator,
         validator: DeterministicValidator,
         *,
+        annotator: DraftAnnotator | None = None,
         critic: SemanticCritic | None = None,
         evidence_resolver: ExactEvidenceResolver | None = None,
         max_attempts: int = 3,
@@ -120,6 +137,7 @@ class GenerationOrchestrator:
             raise ValueError("max_attempts must be >= 1")
         self.generator = generator
         self.validator = validator
+        self.annotator = annotator
         self.critic = critic
         self.evidence_resolver = evidence_resolver
         self.max_attempts = max_attempts
@@ -150,12 +168,6 @@ class GenerationOrchestrator:
         verified: set[str],
         packets: list[EvidencePacket],
     ) -> tuple[bool, tuple[str, ...]]:
-        """Resolve only the deterministic exact-source callback requirement.
-
-        Other RETRIEVE classes (unknown character knowledge, mechanics, missing
-        identity authority, unrouted callback) stay fail-closed for a specialized
-        resolver instead of being papered over here.
-        """
         codes = {issue.code for issue in validation.issues}
         if not codes or codes - {"EXACT_SOURCE_REQUIRED"}:
             return False, ()
@@ -165,6 +177,7 @@ class GenerationOrchestrator:
         feedback: list[str] = []
         unresolved = False
         for use in candidate.contract.callback_uses:
+            # Candidate/annotator source self-certification is never trusted.
             if use.query in verified:
                 continue
             packet = self.evidence_resolver.resolve(use.query)
@@ -200,6 +213,44 @@ class GenerationOrchestrator:
                     evidence_packets=tuple(evidence_packets),
                 )
             )
+
+            if self.annotator is not None:
+                try:
+                    independent_contract = self.annotator.annotate(
+                        context,
+                        user_input,
+                        candidate.text,
+                        tuple(evidence_packets),
+                    )
+                except (AnnotationError, ValueError, TypeError) as exc:
+                    validation = _annotation_failure(
+                        f"Independent draft annotation failed: {exc}"
+                    )
+                    last_validation = validation
+                    receipts.append(
+                        self._receipt(
+                            attempt,
+                            candidate,
+                            validation,
+                            None,
+                            verified_callback_queries,
+                        )
+                    )
+                    receipt = RuntimeReceipt(
+                        grounding_sha=context.grounding_sha,
+                        canon_id=context.canon_id,
+                        status=GenerationStatus.BLOCKED,
+                        attempts=tuple(receipts),
+                    )
+                    return GenerationOutcome(
+                        status=GenerationStatus.BLOCKED,
+                        text=None,
+                        receipt=receipt,
+                        validation=validation,
+                        evidence_packets=tuple(evidence_packets),
+                    )
+                candidate = GenerationCandidate(candidate.text, independent_contract)
+
             validation = self.validator.validate(
                 candidate.contract,
                 verified_callback_queries=verified_callback_queries,
