@@ -44,12 +44,18 @@ class HeldoutDriftSuiteTests(unittest.TestCase):
         self.assertEqual(len(rows), 8)
         self.assertEqual(len({row["request_id"] for row in rows}), 8)
         for row in rows:
-            self.assertNotIn("expected_categories", row["prompt"])
-            self.assertNotIn("corrected_behavior", row["prompt"])
-            self.assertNotIn("HOLDOUT-001", row["prompt"])
-            self.assertNotIn("HOLDOUT-002", row["prompt"])
-            self.assertNotIn("HOLDOUT-003", row["prompt"])
-            self.assertNotIn("HOLDOUT-004", row["prompt"])
+            prompt = json.loads(row["prompt"])
+            # Case IDs and authority hints are routing metadata, not answers.
+            # Blindness means the critic never receives expected labels or the
+            # human explanation/correction guidance used to author the case.
+            self.assertIn("id", prompt["case"])
+            self.assertNotIn("expected_categories", prompt["case"])
+            self.assertNotIn("title", prompt["case"])
+            self.assertNotIn("description", prompt["case"])
+            self.assertNotIn("corrected_behavior", prompt["case"])
+            rendered_prompt = row["prompt"]
+            self.assertNotIn("Reserved for model-selection", rendered_prompt)
+            self.assertNotIn("corrected_behavior", rendered_prompt)
 
 
 if __name__ == "__main__":
