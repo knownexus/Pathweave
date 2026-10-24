@@ -1,0 +1,5 @@
+# ASCENDANT callback — Umbra's private quarters, hat wager and Shadow Realm (partial)
+
+**Package:** `TX-ASC-20261023-005` (Academy Grounds Exploration part 04/05), shard-001 msgs **0001–0060**. Partial; resume at **0061**.
+
+Phill and Umbra cuddle in her private quarters while Phill privately messages Jake about a possible bust of Caleb to serve as a tricorn hat stand. The playful wager continues; whether Jake truly volunteered is a point of interpretation, not a settled outcome. Phill calls Umbra 'Umby'; OOC correction emphasizes this is an established affectionate nickname and should be recognised without reintroduction. They joke about 'Phibra', potential combined power, and the Court's paperwork; Phill supports Umbra attending to some duties while they spend time together. Phill asks to see her Shadow Realm. Umbra discusses Phill's blocked memories and describes past combat feats, including alleged victories over her and Artemis and shadow-armour use. **Do not promote unverified historic combat claims from this dialogue**: cross-check fights, chapters and stat sheets. OOC prompts explicitly request historical verification. No on-page combat in this range.
