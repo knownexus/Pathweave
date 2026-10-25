@@ -11,7 +11,7 @@
 - Parent fork: ROOT (legacy `MAIN`) at `CP-20261002-004 / SYNC-20261002-003`
 - Last checkpoint ID: `ALT-CP-20261022-030`
 - Last successful **complete** safe-canon sync ID: `ALT-SYNC-20261022-033`
-- Latest sync attempt: `ALT-SYNC-20261025-040` (`PARTIAL — all discovery entries promoted except the Shadowed Assembly upgrade claim (ALT-INDEX-20261025-023); coverage repairs remain`)
+- Latest sync attempt: `ALT-SYNC-20261025-041` (`PARTIAL — all discovery entries promoted except the Shadowed Assembly upgrade claim (ALT-INDEX-20261025-023); coverage repairs remain`)
 - Next checkpoint sequence: `031`
 - Pending/PARTIAL ASCENDANT checkpoints: `0`
 - Pending coverage-repair items tracked by ledger: `10`
@@ -79,5 +79,28 @@ The older pending coverage repairs `ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVE
 ## ALT-SYNC-20261025-039 — Remaining discovery entries promoted
 **Status:** PARTIAL; no story advancement or checkpoint. **Merged:** `ALT-INDEX-20261025-007`–`015`, `017`, `019`–`022`, `024`; `016`, `018` reviewed (nothing durable); `023` partly. Checked against `TX-ASC-20261023-007`, `TX-ASC-20261024-001`–`005`, `TX-ASC-20261025-001`–`004`, with spot-checks of names, Tessa's boundary and the translator (not a full reread). **Targets:** Character Bible, Relationship Map, Timeline, Open Threads, ledger. **Left PENDING:** Shadowed Assembly upgrade claim, existing coverage repairs.
 
+## ALT-INDEX-20261025-026 — Guardian danger and Court founders (live capture package)
+**Status:** MERGED via `ALT-SYNC-20261025-041` (bounded promotion; simulations and OOC rulings not promoted).
+**Source:** `TX-ASC-20261025-006` (callback chunk 086).
+
+
+## ALT-INDEX-20261025-027 — Court interview, Guardian questions and assessments
+**Status:** MERGED via `ALT-SYNC-20261025-041` (bounded promotion; simulations and OOC rulings not promoted).
+**Source:** `TX-ASC-20261025-007` (callback chunk 087).
+
+
+## ALT-INDEX-20261025-028 — Interview discussion, Operational Review Associate offer and senior-meeting plan
+**Status:** MERGED via `ALT-SYNC-20261025-041` (bounded promotion; simulations and OOC rulings not promoted).
+**Source:** `TX-ASC-20261025-008` (callback chunk 088).
+
+
+## ALT-INDEX-20261025-029 — Next morning, kitchen service and breakfast
+**Status:** MERGED via `ALT-SYNC-20261025-041` (bounded promotion; simulations and OOC rulings not promoted).
+**Source:** `TX-ASC-20261025-009` (callback chunk 089).
+
+
 ## ALT-SYNC-20261025-040 — Latest transcript added, indexed and promoted
 **Status:** PARTIAL; no story advancement or checkpoint. Imported `TX-ASC-20261025-005` (36 msgs, supplied by Phill as an export; raw file named without milliseconds), indexed it (chunk 085, `ALT-INDEX-20261025-025`) and promoted it to the Character Bible and Timeline. `00_CURRENT_STATE.md` provisional endpoint moved to its last message. **Left PENDING:** Shadowed Assembly upgrade claim, coverage repairs.
+
+## ALT-SYNC-20261025-041 — "Refresh status" export and CAP 000043 added, indexed and promoted
+**Status:** PARTIAL; no story advancement or checkpoint. Imported the three-part export (`TX-ASC-20261025-007`–`009`) beside the already packaged `CAP-ASC-20261025-000043` (`-006`), indexed all four (chunks 086–089, `ALT-INDEX-20261025-026`–`029`), promoted to Relationship Map, Timeline, Open Threads, and moved the provisional endpoint in `00_CURRENT_STATE.md`. `-006` and `-007` msgs 0025–0036 are the same exchange (count once). The export's part 3 header states 7 messages while 44 role blocks parse; the raw files are unchanged. The CAP receipt itself reports PARTIAL coverage. **Left PENDING:** Shadowed Assembly upgrade claim, coverage repairs.

@@ -1664,3 +1664,7 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 
 ## Recruit role-play ends — ALT-SYNC-20261025-040
 - Phill promised Umbra updates on his authority. In the role-play Umbra judged him worthy of her Court, then ended the exercise with about five quiet minutes seated opposite each other and an exchange about her pride in the Court. The package ends there; no later scene is recorded. Source: `TX-ASC-20261025-005` msgs 0001–0036.
+
+## Court interview and the following morning — ALT-SYNC-20261025-041
+- That evening: the Court role-play interview and its assessments (Guardian Q&A, three simulations, Operational Review Associate offer), then a night together. Source: `TX-ASC-20261025-007`, `-008`.
+- Next morning: Umbra stayed in bed; Phill (as Jake) helped Academy kitchen prep and the opening rush under the duty chef, then cooked a full cooked breakfast for four; Vi, Charlie and Eli sat down with him. Source: `TX-ASC-20261025-009`. The senior meeting is that afternoon.

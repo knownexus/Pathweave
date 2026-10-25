@@ -3,11 +3,11 @@
 **BRANCH GUARD:** ASCENDANT persistent canon only. Never use this state to update ROOT.
 
 **Current checkpoint:** `ALT-CP-20261022-030`  
-**Latest sync attempt:** `ALT-SYNC-20261025-040` — `PARTIAL` (all discovery entries promoted except the Shadowed Assembly upgrade claim; coverage repairs remain)  
+**Latest sync attempt:** `ALT-SYNC-20261025-041` — `PARTIAL` (all discovery entries promoted except the Shadowed Assembly upgrade claim; coverage repairs remain)  
 **Last complete safe-canon sync:** `ALT-SYNC-20261022-033`  
-**Provisional endpoint (sync-derived, NOT a verified checkpoint):** the end of `TX-ASC-20261025-005`, below. Ground it with a real `[[checkpoint]]` from the live chat.  
+**Provisional endpoint (sync-derived, NOT a verified checkpoint):** the end of `TX-ASC-20261025-009`, below. Ground it with a real `[[checkpoint]]` from the live chat.  
 **Scene status:** paused OOC by `[[sync]]`; do not advance the story as part of maintenance.  
-**Transcript capture:** `TX-ASC-20261022-001` (msgs 1–1004) is the exact source to the 22 October corridor endpoint; `TX-ASC-20261022-002` through `TX-ASC-20261025-005` (all indexed, callback chunks to `085`) carry the story after it.
+**Transcript capture:** `TX-ASC-20261022-001` (msgs 1–1004) is the exact source to the 22 October corridor endpoint; `TX-ASC-20261022-002` through `TX-ASC-20261025-009` (all indexed, callback chunks to `089`) carry the story after it.
 
 ## Names — read before writing any Academy scene
 
@@ -26,13 +26,15 @@ The four covers are the same people, not new characters. Each cover has its own 
 
 ## Exact present endpoint (provisional)
 
-**When/where:** the evening after the Academy pool night, in a private room (Phill's, by the last scene change in `TX-ASC-20261025-003`; the room is not restated in `-004`/`-005`, and the chairs in use are in the room). Time of day is not established. The 22 October corridor endpoint is superseded.
+**When/where:** the morning after the Court role-play interview (the evening before), in the Court of Shadows Academy dining hall at breakfast service. The senior Court meeting is **this afternoon**.
 
-**Who:** Phill (as Jake, memory-restricted) and Umbra (as Vi; elf form here, owl form in public). Nobody else is present.
+**Who:** Phill (as Jake, memory-restricted, in Academy uniform), Vi (Umbra, dressed for class), Charlie (Jake Thayne) and Eli (Caleb), seated at a table the kitchen staff prepared. Kitchen staff are nearby. Thread Phill is not active.
 
-**What is happening:** the recruit role-play has ended. Umbra tested Phill as a fresh Court recruit, taught him how to keep a shadow construct stable against mana, intent and authority, and learned he has a personal authority (its uses are in the Relationship Map). He promised to keep her updated and she asked to hear any "impossible" application first. In the role-play she said she would admit him to her Court, in-role only. They then sat opposite each other in chairs for about five quiet minutes, and Phill told her she should be proud of the Court: a place for assassins, operatives and security experts to learn and be safe. She said she is proud, rarely says so, and that it mattered. Her last line: "You used my attention well, recruit." Phill's next move is open, and both are still at ease in the role-play tone (Umbra calls him "recruit").
+**What is happening:** Phill got up early, worked vegetable prep and the opening rush under the duty chef (assessment passed; supervised kitchen access recommended but not yet approved; shadows limited to cleaning utensils and unwashed produce), and was given a station to cook a full breakfast for the four of them: sausages, bacon, mushrooms, grilled tomatoes, black pudding and his own fresh bread. The four have just started eating. Charlie asked, "Are you planning to do this regularly?" (Eli: let him finish his first breakfast); Vi praised the mushrooms and tomatoes and asked how his kitchen morning went. Phill's reply is open. Umbra plans to attend classes as well.
 
-**Recent changes since 22 October (full detail in canon files):** Tessa (Block Four, 2nd floor) was told Phill is committed to Vi and accepted; she likes Jake privately. The group won't reveal Umbra as Owlbra. Umbra offered Phill a private Shadow Adviser role (no authority to give orders; announcement and seal pending). The two met Ori and Vey, aware shadows, and made Shadowchat; Phill built the Shadownet translator and gave it to Umbra for Court testing. They plan a senior-officials briefing "in a few days" and may restore Phill's memories shortly beforehand, his choice.
+**What was agreed last night:** after an in-role Court interview (Umbra playing herself as if she had not met him; simulated artefact, mechanism and containment assessments), Umbra offered a provisional three-month **Operational Review Associate** trial (oversight and planning; reviews; removable on risk; subject to administrative approval; nothing signed). At the already scheduled senior meeting this afternoon Umbra will introduce Phill as her partner first, then raise the trial. Phill will attend after his first classes, possibly in his shadow skin, and wants his **memories restored beforehand**; Umbra agreed in principle and wants time to settle afterwards. Not yet done as far as the record shows.
+
+**Recent changes since 22 October (full detail in canon files):** Tessa (Block Four, 2nd floor) was told Phill is committed to Vi and accepted; she likes Jake privately. The group will not reveal Umbra as Owlbra. Umbra offered a private Shadow Adviser role (no authority to give orders; announcement and seal pending). Ori and Vey (aware shadows) joined Shadowchat; Phill built the Shadownet translator and gave it to Umbra. Phill told Umbra about his personal authority and instant relocation of connected people.
 
 ## Exercise state (changed today)
 
@@ -55,9 +57,9 @@ Fuller cover detail: `character_sheets/covers/`.
 
 ## Open threads
 
-- Senior-officials briefing about Phill and Umbra; whether Phill's memories are restored beforehand; Shadow Adviser announcement and seal; Court policy on aware shadows; Shadownet testing.
+- **This afternoon's senior meeting:** Phill's memory restoration beforehand, the introduction as Umbra's partner, the Operational Review Associate trial, and the separate Shadow Adviser role; Court policy on aware shadows; Shadownet testing.
 - Tessa: lesson with Phill "tomorrow"; she must not learn Vi or Owlbra's identity; old-courtyard markings (maintenance-register lead); registrar query.
-- Umbra's offered authority lessons; the old Academy threads below still stand.
+- Umbra's offered authority lessons; Charlie's question about regular breakfasts; kitchen-coordinator approval.
 - Revenge coalitions against Phill: **Mira + Novi** and **Art + Artemis**; matching enchanted pajamas; Charlie's duck discovery (may have occurred; not recorded); Irish-dance date; recurring cuddle appointment.
 
 ## Still-open maintenance boundaries
@@ -65,8 +67,9 @@ Fuller cover detail: `character_sheets/covers/`.
 - The coverage-repair gaps (`GAP-ASC-20261018-001`, `-002`, `GAP-ASC-20261019-001`/`-002`, `GAP-ASC-20261021-001`, `GAP-ASC-20261022-001` and the older ones) stay unresolved unless an exact authorized source repairs them; never reconstruct their wording.
 - The narrated Shadowed Assembly Ancient to Legendary upgrade (`ALT-INDEX-20261025-023`) is unverified: check the stat sheet before treating it as true.
 - `TX-ASC-20261022-001` lacks some assistant replies; do not reconstruct them.
+- `CAP-ASC-20261025-000043`'s receipt reports partial coverage and overlaps `TX-ASC-20261025-007`; the export is the fuller source.
 - The semantic-index backlog is empty.
 
 ## Resume instruction
 
-Resume in the quiet after Umbra's "You used my attention well, recruit." with Phill about to reply. This endpoint was derived from transcripts, not saved from the live chat: if the chat shows a later point, trust the chat and run `[[checkpoint]]`.
+Resume at the Academy breakfast table with Phill about to answer Vi and Charlie, the senior meeting still ahead. This endpoint was derived from transcripts, not saved from the live chat: if the chat shows a later point, trust the chat and run `[[checkpoint]]`.
