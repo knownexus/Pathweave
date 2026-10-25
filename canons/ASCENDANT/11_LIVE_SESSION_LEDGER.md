@@ -202,3 +202,10 @@ The older pending coverage repairs `ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVE
 **Source:** `TX-ASC-20261023-005` shard-002 msgs 0149–0172.
 **Observations:** Phill and Umbra, in fox and owl forms, joke over private Vex-chat about Owlbra avoiding mundane Court meetings, substituting an ordinary owl, and potentially outfitting wildlife with transformation collars. These are playful hypotheticals, not actual Court policy, appointments, devices built, or implemented plans. Umbra retains her own judgement, explicitly values consent and competent administration, and says Caleb must freely choose whether to join any future animal-form meeting. Phill proposes a voice-capable collar and an eventual meeting involving Vex, Owlbra and Caleb, but no such device or meeting is created here. They return to human/elf forms to continue Umbra's private Shadow Realm tour; Umbra indicates interest in later being pampered as Owlbra, while choosing to finish the walk first. The final assistant message 0172 is empty in this export. No fight, combat test, or proven GAP closure.
 **Target hints:** Umbra agency and Court responsibilities, private Vex-chat visibility, temporary animal transformations, proposed future collar and meeting, Shadow Realm visit. Distinguish plans and jokes from completed events.
+
+
+## ALT-INDEX-20261025-003 — Shadow Realm resonance
+**Status:** PENDING discovery; TX-ASC-20261023-006 indexed through 0045.
+**Source:** TX-ASC-20261023-006 shard-001 messages 0001–0045.
+**Observations:** Umbra shows Phill her private garden pool. Phill meditates and aligns his shadow affinity and cognitive threads with the Realm's resonance; shadows form a seamless covering and his perception changes. He shares the harmony with Umbra, and they dance together. Do not infer a new skill or permanent mechanical change. No fight or GAP closure.
+**Target hints:** Phill mechanics; Umbra's Realm; relationship continuity.
