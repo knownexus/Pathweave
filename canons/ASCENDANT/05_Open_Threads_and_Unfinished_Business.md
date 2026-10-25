@@ -710,3 +710,10 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 
 ## Court disclosure and memory restoration — ALT-SYNC-20261025-038
 - **Senior-officials briefing:** planned "in a few days" by Umbra; not held. Open: whether Phill's restricted memories are restored beforehand (his choice; Thread Phill's account is that restoration would not simply revert everything), conflicts of interest, and keeping Vex Inc and Court membership distinct. Phill's living-shadow covering outside the Realm is an experiment, not a settled capability. `TX-ASC-20261023-006` shard-001 msgs 0001–0099, shard-002 msgs 0100–0146.
+
+## Shadows, Shadownet and Academy social threads — ALT-SYNC-20261025-039
+- **Aware shadows (Ori, Vey):** Umbra agreed Phill may attend a future senior-officials discussion on treating aware shadows with dignity. Welcome signs, reception and migration are speculative; no Court policy exists. Voluntary shadow reconnaissance was proposed; Umbra distinguishes Court intelligence from arbitrary intrusion and Caleb refused his room as a test.
+- **Shadownet translator:** built and handed to Umbra for Court testing; results unknown. A narrated rarity upgrade of Shadowed Assembly is **not** promoted; verify against the sheet and System text first.
+- **Tessa:** group gathering/cards-or-pool plans were carried out as the pool evening; Tessa's planned lesson with Phill "tomorrow" has not occurred; she must not learn Vi/Owlbra identity.
+- **Jake best-man hypothetical and Minaga contract jokes:** hypothetical only, no engagement.
+- **Umbra's authority lessons:** open invitation, she asked to be warned before an authority contest.

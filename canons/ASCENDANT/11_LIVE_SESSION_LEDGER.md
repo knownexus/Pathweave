@@ -11,7 +11,7 @@
 - Parent fork: ROOT (legacy `MAIN`) at `CP-20261002-004 / SYNC-20261002-003`
 - Last checkpoint ID: `ALT-CP-20261022-030`
 - Last successful **complete** safe-canon sync ID: `ALT-SYNC-20261022-033`
-- Latest sync attempt: `ALT-SYNC-20261025-038` (`PARTIAL — discovery entries through ALT-INDEX-20261025-006 promoted; later entries and coverage repairs remain PENDING`)
+- Latest sync attempt: `ALT-SYNC-20261025-039` (`PARTIAL — all discovery entries reviewed; only the Shadowed Assembly upgrade (ALT-INDEX-20261025-023) and coverage repairs remain PENDING`)
 - Next checkpoint sequence: `031`
 - Pending/PARTIAL ASCENDANT checkpoints: `0`
 - Pending coverage-repair items tracked by ledger: `10`
@@ -233,112 +233,112 @@ The older pending coverage repairs `ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVE
 
 
 ## ALT-INDEX-20261025-007 — Jake's hypothetical best-man request and Owlbra plan
-**Status:** PENDING discovery only; TX-ASC-20261023-007 fully indexed msgs 0001–0028. No canon promotion.
+**Status:** MERGED via `ALT-SYNC-20261025-039` (bounded promotion; OOC notes, jokes, private-scene details and unverified mechanics not promoted).
 **Source:** TX-ASC-20261023-007 shard-001_messages-0001-0028.md, live capture CAP-ASC-20261023-000039.
 **Observations:** Phill privately messages Jake over Vex-chat with a deliberately hypothetical request that Jake serve as best man; Jake repeatedly says yes while suspecting hidden context. Umbra establishes a boundary against exploiting Jake's affection or allowing genuine distress; Phill agrees. Umbra and Thread Phill discuss a future senior-officials briefing about Phill and Umbra's relationship, independence from Court membership, Vex Inc separation, advisor-role clarity, and optional temporary memory restoration before the meeting. These remain plans, not completed announcements or memory restoration. Thread Phill is released from projection. Phill and Umbra plan to surprise Caleb with Umbra in owl form on Phill's shoulder, choosing Phill's normal appearance; the visit and transformation have not yet occurred in this capture. Phill catches Umbra with an owl/who pun. No fight or GAP closure.
 **Target hints:** Jake relationship and private Vex-chat, Umbra's agency and Court boundaries, Thread Phill and memory safeguard, proposed public disclosure, Owlbra plan. Distinguish hypothetical wedding and best-man request from engagement.
 
 
 ## ALT-INDEX-20261025-008 — Shadow-blade dummy test and Owlbra dinner queue
-**Status:** PENDING discovery only; TX-ASC-20261024-001 fully indexed msgs 0001–0064. No long-term canon promotion.
+**Status:** MERGED via `ALT-SYNC-20261025-039` (bounded promotion; OOC notes, jokes, private-scene details and unverified mechanics not promoted).
 **Source:** TX-ASC-20261024-001 shard-001_messages-0001-0064.md (CAP-ASC-20261024-000040).
 **Observations:** Phill demonstrates his newly acquired shadow covering and affinity-infused voice to Jake and Caleb while Umbra is perched on his shoulder in owl form. He shapes the shadow covering into an arm blade, tests passive versus actively channeled stability against a training dummy, penetrates and slices the dummy, and briefly tries rapid blade extension. Umbra calls a halt to indoor experimentation. This is an equipment/construct test on an inert dummy, not a duel or combat with an opponent; no skill upgrade is announced. They proceed to the Academy dining queue, Phill retracts the shadow covering, and presents Umbra publicly as an owl called Owlbra. Tessa and other trainees react without learning the owl's true identity in the visible excerpt. Preserve character knowledge boundaries and Umbra's independent consent and limits.
 **Target hints:** Phill shadow resonance and construct mechanics; Jake/Caleb witness knowledge; Umbra owl-form concealment; Academy dining interactions and Tessa knowledge. No proven GAP closure.
 
 
 ## ALT-INDEX-20261025-009 — Owlbra at dinner and Tessa's Block Four residence
-**Status:** PENDING discovery only; TX-ASC-20261024-002 fully indexed msgs 0001–0024. No canon promotion.
+**Status:** MERGED via `ALT-SYNC-20261025-039` (bounded promotion; OOC notes, jokes, private-scene details and unverified mechanics not promoted).
 **Source:** TX-ASC-20261024-002 shard-001_messages-0001-0024.md, CAP-ASC-20261024-000041.
 **Observations:** At Academy dinner, Umbra remains in owl form, speaking only through the private teamShadow Vex group with Phill, Jake, Caleb and Umbra. Tessa sees an expressive owl and is not informed of Umbra's identity or Vex messages. User explicitly authorizes establishing Tessa's residence, and Tessa states Block Four, second floor. Phill proposes a casual group gathering with cards or pool; Tessa offers to check visitor and gathering rules and shared Academy space. These are plans, not a booked gathering. Charlie participates in the conversation and likes pool. Umbra privately jokes about her pampering and possible participation in classes. Preserve Vex group visibility and no spoken owl dialogue.
 **Target hints:** Tessa residence and knowledge boundaries, Academy social plans, teamShadow membership and private messaging, Umbra's owl portrayal. No fight or GAP closure.
 
 
 ## ALT-INDEX-20261025-010 — Academy dinner banter and Tessa's upcoming lesson
-**Status:** PENDING discovery only; TX-ASC-20261024-003 fully indexed msgs 0001–0024. No canon promotion.
+**Status:** MERGED via `ALT-SYNC-20261025-039` (bounded promotion; OOC notes, jokes, private-scene details and unverified mechanics not promoted).
 **Source:** TX-ASC-20261024-003 shard-001_messages-0001-0024.md (CAP-ASC-20261024-000042).
 **Observations:** At Academy dinner, Phill, Tessa and Charlie (Jake Thayne's Academy alias) banter about dramatic behaviour, snacks for a possible group hangout, and Owlbra's supposed opinions. Umbra remains in owl form, making ordinary hoots and communicating intelligible remarks privately through Vex-chat. Tessa comments on the owl's apparent intelligence and appreciation of praise, without learning Umbra's identity. Tessa refers to a teaching session planned for the next day and teases Phill about believing she intends to harm him; the lesson does not occur in this capture. No new character identity, relationship shift, fight, or GAP closure.
 **Target hints:** Charlie/Jake alias continuity; Tessa's lesson and character portrayal; Umbra owl-form Vex-chat privacy; Academy hangout remains prospective.
 
 
 ## ALT-INDEX-20261025-011 — Tessa's invitation, clarification and Block Four pool night
-**Status:** PENDING discovery only; TX-ASC-20261024-004 indexed msgs 0001–0100 of 0394; package remains pending. No canon promotion.
+**Status:** MERGED via `ALT-SYNC-20261025-039` (bounded promotion; OOC notes, jokes, private-scene details and unverified mechanics not promoted).
 **Source:** TX-ASC-20261024-004 shard-001_messages-0001-0100.md.
 **Observations:** Tessa invites Phill for a one-on-one walk and frames it as a date. Phill initially misses the romantic implication; privately discusses it with Umbra and Jake/Caleb through Vex-chat. Phill subsequently clarifies respectfully to Tessa that he intended a platonic walk, values their friendship, and does not want to lead her on. Tessa accepts the clarification. They inspect Block Four second-floor common room for a group gathering and confirm its availability, then Jake (alias Charlie) and Caleb (alias Eli) join for pool. User supplies a historical callback to playing pool with Jake and Villy in Artemis's realm, but Umbra had not met Phill then and must not be given knowledge of that history. A [[refresh]] occurs in the source. An assistant alias error calling Phill by his real name in front of Tessa is explicitly corrected OOC: Eli should use Phill's Academy alias Jake. Preserve all alias and character knowledge boundaries; treat the correction as authoritative, not the mistaken line. No fight or proven GAP closure.
 **Target hints:** Tessa boundaries and friendship, Academy Block Four common room, Jake/Charlie and Caleb/Eli aliases, private Vex-chat, Umbra knowledge limits, pool-game callbacks.
 
 
 ## ALT-INDEX-20261025-012 — Owlbra's nap and Block Four pool games
-**Status:** PENDING discovery only; TX-ASC-20261024-004 indexed msgs 0101–0200 of 0394; package remains pending. No canon promotion.
+**Status:** MERGED via `ALT-SYNC-20261025-039` (bounded promotion; OOC notes, jokes, private-scene details and unverified mechanics not promoted).
 **Source:** TX-ASC-20261024-004 shard-002_messages-0101-0200.md.
 **Observations:** In Block Four's common room, Tessa defeats Charlie (Jake Thayne) at pool after extended friendly teasing; the user explicitly requests that the scene stop stalling before the result. Umbra, still publicly Owlbra, falls asleep in Phill's arms; Phill makes a small bed and blanket with shadow crafting and tucks her in. Phill then plays pool against Eli (Caleb). He deliberately performs below his true ability; user OOC specifies only Jake has seen him play before and can recognize the deliberate restraint. A private Vex-chat chess joke to Jake occurs during the match. No actual combat, skill upgrade or GAP closure. Preserve Owlbra identity concealment and Academy aliases.
 **Target hints:** Pool-game result, Phill's intentionally concealed skill, Jake/Charlie knowledge, Caleb/Eli and Tessa ignorance, Umbra owl-form care and shadow crafting.
 
 
 ## ALT-INDEX-20261025-013 — Eli defeats Phill at pool after tactical endgame
-**Status:** PENDING discovery only; TX-ASC-20261024-004 indexed msgs 0201–0300 of 0394; package remains pending. No canon promotion.
+**Status:** MERGED via `ALT-SYNC-20261025-039` (bounded promotion; OOC notes, jokes, private-scene details and unverified mechanics not promoted).
 **Source:** TX-ASC-20261024-004 shard-003_messages-0201-0300.md.
 **Observations:** Phill and Eli (Caleb) play a tactical pool match with defensive safeties, a foul and two-visit recovery under the rules used in-scene. Phill calls the top-left corner for the eight ball, but it hangs on the pocket lip; Eli subsequently finishes and wins. Phill congratulates Eli and accepts the loss. Tessa previously defeated Charlie (Jake), and the group jokes about comparative rankings and whether Tessa and Eli should play. The user corrects assistant misunderstandings of pool turn order and stalemate rules; preserve those corrections, not the erroneous claims. A private Vex exchange between Phill and Jake revisits older pool games without establishing Umbra's knowledge of them. No combat, System advancement or proven GAP closure.
 **Target hints:** Pool game outcome and sportsmanship, Caleb/Eli competitiveness, Jake/Charlie teasing and private messages, pool-rule corrections.
 
 
 ## ALT-INDEX-20261025-014 — Pool tournament concludes and Team Owl farewell
-**Status:** PENDING discovery only; TX-ASC-20261024-004 fully indexed msgs 0301–0394 (all 0394). No canon promotion.
+**Status:** MERGED via `ALT-SYNC-20261025-039` (bounded promotion; OOC notes, jokes, private-scene details and unverified mechanics not promoted).
 **Source:** TX-ASC-20261024-004 shard-004_messages-0301-0394.md.
 **Observations:** In Block Four's common room, the group jokes about Charlie's (Jake Thayne's) pool losses and awards a shadow-crafted novelty trophy for being 'most better than Charlie.' Tessa and Eli (Caleb) play additional games and split them one win each; no single champion is established. Owlbra (Umbra in concealed owl form) wakes after sleeping in a shadow-crafted bed and is designated temporary custodian of the trophy, which Phill then stores. The group agrees to end the evening; Tessa returns to her room after saying goodnight to Phill under his Academy alias Jake. Phill, Jake/Charlie, Caleb/Eli and Umbra privately discuss how Phill handled Tessa's earlier romantic invitation, maintaining the platonic boundary. User OOC explicitly notes Tessa already knows Vi from an afternoon group meeting; do not erase that acquaintance or infer she knows Vi's secret identity. Owlbra's intelligible remarks remain private Vex-chat, not public owl speech. No fight, skill upgrade or GAP closure.
 **Target hints:** Tessa and Vi acquaintance, Academy aliases and privacy, Tessa's platonic relationship with Phill, pool tournament outcome, temporary trophy custody, Umbra's owl-form agency.
 
 
 ## ALT-INDEX-20261025-015 — Dorm return and Owlbra evening
-**Status:** PENDING discovery only; TX-ASC-20261024-005 messages 0001–0100 of 0247 indexed; no canon promotion.
+**Status:** MERGED via `ALT-SYNC-20261025-039` (bounded promotion; OOC notes, jokes, private-scene details and unverified mechanics not promoted).
 **Source:** TX-ASC-20261024-005 shard-001_messages-0001-0100.md.
 **Observations:** After pool, the group jokes about romantic communication, a hypothetical best-man question and a deliberately impossible Minaga contract. These are hypothetical jokes, not actual events. Umbra elects to remain in owl form when the group reaches the dorm corridor. Tessa privately reflects on her attraction to Phill's Academy persona Jake while respecting his stated platonic boundary; this is not information Phill knows. After a short goodnight Vex exchange, Phill goes to his room with Owlbra. They share affection and discuss an imagined future scenario, not enacted. Preserve aliases, knowledge boundaries, and Umbra's agency. No combat or GAP closure.
 
 
 ## ALT-INDEX-20261025-016 — Umbra and Phill discuss boundaries, past, and future-sight claim
-**Status:** PENDING discovery only; TX-ASC-20261024-005 messages 0101–0199 of 0247 indexed. No canon promotion.
+**Status:** REVIEWED via `ALT-SYNC-20261025-039`: private preference/consent content not promoted; precognition claim recorded in Relationship Map only.
 **Source:** TX-ASC-20261024-005 shard-002_messages-0101-0199.md.
 **Observations:** In private, Phill and Umbra discuss hypothetical adult roleplay preferences, autonomy, boundaries, stop signals and aftercare; they separately complete and exchange preference questionnaires. The exact questionnaire contents must be checked in source before future callbacks and are not independently validated by this discovery note. They discuss extreme fictional scenarios without enacting them. Phill and Umbra discuss the moral complexity of her history, her agency, and a future of candid partnership rather than demanding a sanitized account. They joke about hypothetical Court contract efficiency and Phill not actually working for the Court. Near the end Phill tells Umbra that he can see the future with perfect accuracy given the right question, and says Aeon has tested this; treat this as a character claim requiring mechanical canon verification, not a new confirmed skill. Umbra reacts seriously. No actual combat or skill upgrade.
 
 
 ## ALT-INDEX-20261025-017 — Precognition demonstration and privacy promise
-**Status:** PENDING discovery only; TX-ASC-20261024-005 messages 0200–0247 indexed; package complete. No canon promotion.
+**Status:** MERGED via `ALT-SYNC-20261025-039` (bounded promotion; OOC notes, jokes, private-scene details and unverified mechanics not promoted).
 **Source:** TX-ASC-20261024-005 shard-003_messages-0200-0247.md.
 **Observations:** Phill demonstrates his claimed exact-answer precognition to Umbra using twelve d20 dice and her next spoken sentence, then asks about a Court contract target's future vulnerability. The scene supplies an eleven-day, four-hour, twenty-seven-minute offset and a thirty-eight-second window; these are transcript-local details, not a newly verified canonical timetable. He gives Umbra a written note; she intends to contact the contract handler. They discuss secrecy, strategic use and offering three candidate answers with one correct. Phill promises not to use precognition to bypass his partners' emotional privacy, arguments, secrets or decisions; Umbra explicitly values this. They discuss possible exam cheating, viewing future causal paths and concerns about restored combat memories. A further die test appears to self-correct to the predicted face despite deliberate intervention; Phill reports Aeon previously tested similar effects with stopped time. Mechanical scope and Aeon history require authoritative verification before canon promotion. No combat, skill upgrade or GAP closure.
 
 
 ## ALT-INDEX-20261025-018 — Phill and Umbra review preferences in private
-**Status:** PENDING discovery only; TX-ASC-20261025-001 messages 0001–0027 fully indexed. No canon promotion.
+**Status:** REVIEWED via `ALT-SYNC-20261025-039`: private consent-scoped scene; nothing promoted.
 **Source:** TX-ASC-20261025-001 shard-001_messages-0001-0027.md.
 **Observations:** Phill and Umbra clarify that a preference questionnaire describes general openness rather than perpetual consent; Umbra separately affirms interest in intimacy at that moment. They privately explore preferences, with Umbra voicing adjustments and retaining her agency. Afterwards they joke about peer review, express affection and tease each other about playful power dynamics. Do not infer blanket consent, permanent preferences or unrecorded acts. No combat, advancement or GAP closure.
 
 
 ## ALT-INDEX-20261025-019 — Shadow realm resonance exploration
-**Status:** PENDING discovery only. Source TX-ASC-20261025-002, messages 0001–0099 of 0331. No canon promotion.
+**Status:** MERGED via `ALT-SYNC-20261025-039` (bounded promotion; OOC notes, jokes, private-scene details and unverified mechanics not promoted).
 **Observations:** Phill and Umbra discuss hypothetical family plans, Court organization, and music. Umbra recounts a theatre performance; they sing together. Phill experiments with entering Umbra's shadow realm and asks its resonance to create a return doorway. A small shadow coil responds to Phill's attempts to mirror its patterns with pure mana. Phill uses threads to analyze the exchange and begins testing communication without assuming human-like cognition. Mechanical implications require higher-authority canon verification. No combat or confirmed advancement.
 
 
 ## ALT-INDEX-20261025-020 — Ori
-**Status:** PENDING discovery only. TX-ASC-20261025-002 messages 0100–0199. No canon promotion.
+**Status:** MERGED via `ALT-SYNC-20261025-039` (bounded promotion; OOC notes, jokes, private-scene details and unverified mechanics not promoted).
 **Observations:** Phill and Umbra establish communication with a responsive shadow, which chooses the name Ori. Phill creates the Vex group Shadowchat. The conversation explores intent, resonance, and experimental shadow-skin hearing. Phill respects Umbra's boundaries; she welcomes the discovery. Confirm mechanics separately. No combat or advancement.
 
 
 ## ALT-INDEX-20261025-021 — Ori and Vey
-**Status:** PENDING discovery only. TX-ASC-20261025-002 messages 0200–0299. No canon promotion.
+**Status:** MERGED via `ALT-SYNC-20261025-039` (bounded promotion; OOC notes, jokes, private-scene details and unverified mechanics not promoted).
 **Observations:** Ori voluntarily stays within Phill's shadow skin, and Phill checks comfort. Phill and Umbra introduce Ori to Jake and Caleb using Shadowchat. A second responsive shadow at Caleb's doorway joins Shadowchat after an invitation and chooses the name Vey. Vey likes the doorway. Shadow ontology and mechanics require canon verification. No combat or advancement.
 
 
 ## ALT-INDEX-20261025-022 — Court shadow welfare and Shadownet proposal
-**Status:** PENDING discovery only. TX-ASC-20261025-002 messages 0300–0331; package complete. No canon promotion.
+**Status:** MERGED via `ALT-SYNC-20261025-039` (bounded promotion; OOC notes, jokes, private-scene details and unverified mechanics not promoted).
 **Observations:** Phill, Umbra, Jake and Caleb discuss treating aware shadows with dignity, possible Court announcements and suitable accommodations. Ori and Vey describe preferences including safety and stability. Ideas about welcome signs, reception and migration are speculative, not implemented policy. Umbra agrees Phill may attend a future discussion with senior officials. Phill proposes a resonance-to-text translator because Vex loses nuances; he suggests the name Shadownet. No device has been built in this package. No combat or advancement.
 
 
 ## ALT-INDEX-20261025-023 — Shadownet translator and subsequent private scene
-**Status:** PENDING discovery only. TX-ASC-20261025-003 messages 0001–0110 fully indexed. No canon promotion.
+**Status:** PARTIAL via `ALT-SYNC-20261025-039`: translator and reconnaissance discussion promoted; **Shadowed Assembly Ancient→Legendary upgrade remains PENDING** (needs sheet/System verification).
 **Observations:** Phill builds a shadow-resonance translator and receives a narrated rarity upgrade for Shadowed Assembly from Ancient to Legendary; verify the authoritative stat sheet and exact System mechanics before adopting. He gives Umbra the device for Court testing. Phill proposes voluntary shadow reconnaissance; Umbra distinguishes Court intelligence practices from arbitrary intrusion, while Caleb rejects using his room as a test. Ori and Vey remain present in Shadowchat. After returning to Phill's room, Phill and Umbra engage in a private consensual authority-role exercise; this is contextual, not a permanent shift in relationship boundaries. No combat or GAP closure.
 
 
 ## ALT-INDEX-20261025-024 — Recruit role-play and Umbra's authority lesson
-**Status:** PENDING discovery only. TX-ASC-20261025-004 messages 0001–0082 fully indexed. No canon promotion.
+**Status:** MERGED via `ALT-SYNC-20261025-039` (bounded promotion; OOC notes, jokes, private-scene details and unverified mechanics not promoted).
 **Observations:** After a prior private authority-role scene, Phill proposes a Court-recruit role-play and Umbra questions the persona on loyalty, refusing orders and reporting breaches; the persona is a game, not a new character. In the lesson, Umbra explains that a shadow construct resists hostile mana by pressure, intent by coherence and authority by identity, and demonstrates this with shadow blades. Phill forms a blade from overlapping definitions backed by his personal authority; Umbra's mana, intent, redefinition and authority pressure does not break it, and she recognises a claim of ownership she did not teach. Phill then tells her it is his personal authority, practised with a friend, and lists uses including resisting a god-queen's authority-backed dismantling until suppressed (the action resumed afterwards). Umbra concludes his authority survives losing a contest and advises studying legitimacy of claims, varied objections and keeping records. Phill's OOC note says Umbra did not previously know his training or that he has a personal authority.
 **Target hints:** Relationship Map and Character Bible (Umbra's new knowledge of Phill's personal authority, with its extent limited to what Phill told her), Phill stat sheet/mechanics (only if authoritative sheets do not already record these uses; do not adopt Umbra's inferences as mechanics), Open Threads (Umbra's offered teaching, her request to be warned before authority contests). Verify the sheet before adding; Umbra's interpretation is not mechanics. No fight entry (lesson exercise), no GAP closure.
 
@@ -357,3 +357,6 @@ The older pending coverage repairs `ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVE
 
 ## ALT-SYNC-20261025-038 — Shadow resonance and disclosure planning promotion
 **Status:** PARTIAL; no story advancement or checkpoint. **Merged:** `ALT-INDEX-20261025-003`–`006`, checked against `TX-ASC-20261023-006`. **Targets:** Relationship Map, Timeline, Open Threads, ledger. **Not promoted:** details of the private intimate experimentation; any stat-sheet change (no upgrade shown). **Left PENDING:** `ALT-INDEX-20261025-007` onward, coverage repairs, unverified mechanics.
+
+## ALT-SYNC-20261025-039 — Remaining discovery entries promoted
+**Status:** PARTIAL; no story advancement or checkpoint. **Merged:** `ALT-INDEX-20261025-007`–`015`, `017`, `019`–`022`, `024`; `016`, `018` reviewed (nothing durable); `023` partly. Checked against `TX-ASC-20261023-007`, `TX-ASC-20261024-001`–`005`, `TX-ASC-20261025-001`–`004`, with spot-checks of names, Tessa's boundary and the translator (not a full reread). **Targets:** Character Bible, Relationship Map, Timeline, Open Threads, ledger. **Left PENDING:** Shadowed Assembly upgrade claim, existing coverage repairs.
