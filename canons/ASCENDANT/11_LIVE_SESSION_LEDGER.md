@@ -251,3 +251,10 @@ The older pending coverage repairs `ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVE
 **Source:** TX-ASC-20261024-002 shard-001_messages-0001-0024.md, CAP-ASC-20261024-000041.
 **Observations:** At Academy dinner, Umbra remains in owl form, speaking only through the private teamShadow Vex group with Phill, Jake, Caleb and Umbra. Tessa sees an expressive owl and is not informed of Umbra's identity or Vex messages. User explicitly authorizes establishing Tessa's residence, and Tessa states Block Four, second floor. Phill proposes a casual group gathering with cards or pool; Tessa offers to check visitor and gathering rules and shared Academy space. These are plans, not a booked gathering. Charlie participates in the conversation and likes pool. Umbra privately jokes about her pampering and possible participation in classes. Preserve Vex group visibility and no spoken owl dialogue.
 **Target hints:** Tessa residence and knowledge boundaries, Academy social plans, teamShadow membership and private messaging, Umbra's owl portrayal. No fight or GAP closure.
+
+
+## ALT-INDEX-20261025-010 — Academy dinner banter and Tessa's upcoming lesson
+**Status:** PENDING discovery only; TX-ASC-20261024-003 fully indexed msgs 0001–0024. No canon promotion.
+**Source:** TX-ASC-20261024-003 shard-001_messages-0001-0024.md (CAP-ASC-20261024-000042).
+**Observations:** At Academy dinner, Phill, Tessa and Charlie (Jake Thayne's Academy alias) banter about dramatic behaviour, snacks for a possible group hangout, and Owlbra's supposed opinions. Umbra remains in owl form, making ordinary hoots and communicating intelligible remarks privately through Vex-chat. Tessa comments on the owl's apparent intelligence and appreciation of praise, without learning Umbra's identity. Tessa refers to a teaching session planned for the next day and teases Phill about believing she intends to harm him; the lesson does not occur in this capture. No new character identity, relationship shift, fight, or GAP closure.
+**Target hints:** Charlie/Jake alias continuity; Tessa's lesson and character portrayal; Umbra owl-form Vex-chat privacy; Academy hangout remains prospective.
