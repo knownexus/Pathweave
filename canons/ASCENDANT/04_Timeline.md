@@ -1655,3 +1655,9 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 
 ## Shadow resonance and disclosure planning — ALT-SYNC-20261025-038
 - Phill and Umbra attuned to the Realm's resonance, left the Realm still partly covered, tested the effect in her room, and began planning a senior-officials briefing about their relationship. Details in the Relationship Map. Source: `TX-ASC-20261023-006` shard-001 msgs 0001–0099, shard-002 msgs 0100–0146.
+
+## 24–25 October 2026 evenings — ALT-SYNC-20261025-039
+- Phill demonstrated his shadow-covering arm blade on a training dummy before Jake and Caleb and was stopped by Umbra from further indoor experiments; dinner with Tessa and Charlie, Tessa in Block Four, second floor. (`TX-ASC-20261024-001`–`003`)
+- Block Four common-room pool evening (Tessa beat Charlie; Eli beat Phill, who played below his ability and was recognised only by Jake; Tessa/Eli split games; novelty trophy), then goodnight. (`TX-ASC-20261024-004`)
+- Phill and Umbra's private night, precognition demonstration and discussion. (`TX-ASC-20261024-005`)
+- Shadow Realm: Ori and Vey named, Shadowchat created, Phill proposed and then built a resonance-to-text translator, "Shadownet", and gave it to Umbra for Court testing; then the recruit role-play and authority lesson. (`TX-ASC-20261025-001`–`004`)
