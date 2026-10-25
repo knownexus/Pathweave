@@ -310,3 +310,8 @@ The older pending coverage repairs `ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVE
 **Status:** PENDING discovery only; TX-ASC-20261025-001 messages 0001–0027 fully indexed. No canon promotion.
 **Source:** TX-ASC-20261025-001 shard-001_messages-0001-0027.md.
 **Observations:** Phill and Umbra clarify that a preference questionnaire describes general openness rather than perpetual consent; Umbra separately affirms interest in intimacy at that moment. They privately explore preferences, with Umbra voicing adjustments and retaining her agency. Afterwards they joke about peer review, express affection and tease each other about playful power dynamics. Do not infer blanket consent, permanent preferences or unrecorded acts. No combat, advancement or GAP closure.
+
+
+## ALT-INDEX-20261025-019 — Shadow realm resonance exploration
+**Status:** PENDING discovery only. Source TX-ASC-20261025-002, messages 0001–0099 of 0331. No canon promotion.
+**Observations:** Phill and Umbra discuss hypothetical family plans, Court organization, and music. Umbra recounts a theatre performance; they sing together. Phill experiments with entering Umbra's shadow realm and asks its resonance to create a return doorway. A small shadow coil responds to Phill's attempts to mirror its patterns with pure mana. Phill uses threads to analyze the exchange and begins testing communication without assuming human-like cognition. Mechanical implications require higher-authority canon verification. No combat or confirmed advancement.
