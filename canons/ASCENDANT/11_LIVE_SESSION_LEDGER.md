@@ -315,3 +315,8 @@ The older pending coverage repairs `ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVE
 ## ALT-INDEX-20261025-019 — Shadow realm resonance exploration
 **Status:** PENDING discovery only. Source TX-ASC-20261025-002, messages 0001–0099 of 0331. No canon promotion.
 **Observations:** Phill and Umbra discuss hypothetical family plans, Court organization, and music. Umbra recounts a theatre performance; they sing together. Phill experiments with entering Umbra's shadow realm and asks its resonance to create a return doorway. A small shadow coil responds to Phill's attempts to mirror its patterns with pure mana. Phill uses threads to analyze the exchange and begins testing communication without assuming human-like cognition. Mechanical implications require higher-authority canon verification. No combat or confirmed advancement.
+
+
+## ALT-INDEX-20261025-020 — Ori
+**Status:** PENDING discovery only. TX-ASC-20261025-002 messages 0100–0199. No canon promotion.
+**Observations:** Phill and Umbra establish communication with a responsive shadow, which chooses the name Ori. Phill creates the Vex group Shadowchat. The conversation explores intent, resonance, and experimental shadow-skin hearing. Phill respects Umbra's boundaries; she welcomes the discovery. Confirm mechanics separately. No combat or advancement.
