@@ -330,3 +330,8 @@ The older pending coverage repairs `ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVE
 ## ALT-INDEX-20261025-022 — Court shadow welfare and Shadownet proposal
 **Status:** PENDING discovery only. TX-ASC-20261025-002 messages 0300–0331; package complete. No canon promotion.
 **Observations:** Phill, Umbra, Jake and Caleb discuss treating aware shadows with dignity, possible Court announcements and suitable accommodations. Ori and Vey describe preferences including safety and stability. Ideas about welcome signs, reception and migration are speculative, not implemented policy. Umbra agrees Phill may attend a future discussion with senior officials. Phill proposes a resonance-to-text translator because Vex loses nuances; he suggests the name Shadownet. No device has been built in this package. No combat or advancement.
+
+
+## ALT-INDEX-20261025-023 — Shadownet translator and subsequent private scene
+**Status:** PENDING discovery only. TX-ASC-20261025-003 messages 0001–0110 fully indexed. No canon promotion.
+**Observations:** Phill builds a shadow-resonance translator and receives a narrated rarity upgrade for Shadowed Assembly from Ancient to Legendary; verify the authoritative stat sheet and exact System mechanics before adopting. He gives Umbra the device for Court testing. Phill proposes voluntary shadow reconnaissance; Umbra distinguishes Court intelligence practices from arbitrary intrusion, while Caleb rejects using his room as a test. Ori and Vey remain present in Shadowchat. After returning to Phill's room, Phill and Umbra engage in a private consensual authority-role exercise; this is contextual, not a permanent shift in relationship boundaries. No combat or GAP closure.
