@@ -11,7 +11,7 @@
 - Parent fork: ROOT (legacy `MAIN`) at `CP-20261002-004 / SYNC-20261002-003`
 - Last checkpoint ID: `ALT-CP-20261022-030`
 - Last successful **complete** safe-canon sync ID: `ALT-SYNC-20261022-033`
-- Latest sync attempt: `ALT-SYNC-20261022-033` (`COMPLETE — no PENDING/PARTIAL story entries; only coverage repairs remain`)
+- Latest sync attempt: `ALT-SYNC-20261025-034` (`PARTIAL — first indexed discovery promoted; later entries and coverage repairs remain PENDING`)
 - Next checkpoint sequence: `031`
 - Pending/PARTIAL ASCENDANT checkpoints: `0`
 - Pending coverage-repair items tracked by ledger: `10`
@@ -109,7 +109,7 @@ The older pending coverage repairs `ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVE
 
 
 ## ALT-INDEX-20261023-001 — Academy training invitation and Umbra's personal freedom discussion
-**Status:** PENDING transcript discovery only; no long-term canon promotion.
+**Status:** MERGED via `ALT-SYNC-20261025-034` (bounded source-verified promotion; no new mechanics or policy).
 **Evidence:** `TX-ASC-20261022-002` shard-001 msgs 0001–0009 (CAP-ASC-20261022-000037), and `TX-ASC-20261023-001` shard-001 msgs 0001–0013 (CAP-ASC-20261023-000038).
 **Observations:** In Academy dining-hall dialogue, Tessa proposes beginner movement/awareness exercises and eventual light sparring with the undercover trainee, mutually agreeing on serious but safe practice and suggesting a beginner practice room after the next training session. The scene uses 'Jake' as the trainee alias; don't conflate this with Jake Thayne/Charlie. In a later private room scene, Umbra speaks at length to Phill about the Court's institutional pressures, how authority discourages candid disagreement, her desire for more unclaimed personal time and independently chosen interests. Phill offers listening without unsolicited solutions. Umbra explicitly values retaining agency and personal interests beyond Phill and Court responsibilities. Her thoughts are personal reflections, not formal policy changes or settled plans.
 **Target hints:** Character Bible (Umbra portrayal), Relationship Map (only already-supported nuance), Academy open threads/timeline (tentative Tessa practice invitation), after checking stronger authority and later developments. Do not infer a completed spar, new Academy policy, or permanent Umbra decision. No on-page combat in either package; no proven GAP repair.
@@ -335,3 +335,7 @@ The older pending coverage repairs `ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVE
 ## ALT-INDEX-20261025-023 — Shadownet translator and subsequent private scene
 **Status:** PENDING discovery only. TX-ASC-20261025-003 messages 0001–0110 fully indexed. No canon promotion.
 **Observations:** Phill builds a shadow-resonance translator and receives a narrated rarity upgrade for Shadowed Assembly from Ancient to Legendary; verify the authoritative stat sheet and exact System mechanics before adopting. He gives Umbra the device for Court testing. Phill proposes voluntary shadow reconnaissance; Umbra distinguishes Court intelligence practices from arbitrary intrusion, while Caleb rejects using his room as a test. Ori and Vey remain present in Shadowchat. After returning to Phill's room, Phill and Umbra engage in a private consensual authority-role exercise; this is contextual, not a permanent shift in relationship boundaries. No combat or GAP closure.
+
+
+## ALT-SYNC-20261025-034 — Bounded Academy and Umbra discovery promotion
+**Status:** PARTIAL; no story advancement or checkpoint. **Merged:** `ALT-INDEX-20261023-001` only, source-verified against `TX-ASC-20261022-002` msgs 0001–0009 and `TX-ASC-20261023-001` msgs 0001–0013. **Targets:** Character Bible, Timeline, Open Threads, ledger. **Left PENDING:** all subsequent discovery entries (`ALT-INDEX-20261023-002` onward), transcript package `TX-ASC-20261025-004`, existing literal-source coverage repairs and unverified mechanics. No completed Tessa spar, Court policy change, or permanent personal decision inferred.

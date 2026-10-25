@@ -692,3 +692,8 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 - Thread Phill's homework rule: he will help restricted Phill understand things but won't hand over answers from sealed experience. (`TX-ASC-20261022-001` msg 0914)
 - A loaf of bread was in Charlie's (Jake Thayne's) top drawer. Jake (Phill) teleported it to the second drawer with his movement skill. Charlie kept the bread and announced he would watch them until someone slips up. (`TX-ASC-20261022-001` msgs 0957–0961)
 - Jake (Phill) teleported Charlie's duck plush into Charlie's bag; per the owner-accepted correction it sits there silent and undiscovered. (`TX-ASC-20261022-001` msgs 0971, 1002)
+
+
+## Academy follow-on — source-verified in ALT-SYNC-20261025-034
+- **Tessa training invitation:** Tessa and Phill (Academy alias Jake) agreed to try basic movement/awareness exercises and possibly light sparring; she suggested a beginner practice room after the next training session. It remains tentative: do not narrate the practice as already completed or invent a fixed date. `TX-ASC-20261022-002` shard-001 msgs 0001–0009.
+- **Umbra's personal freedom:** In private she explored wanting more unclaimed time, independent interests and candid Court conversations; this is a continuing personal reflection, not an enacted Court reform or fixed commitment. `TX-ASC-20261023-001` shard-001 msgs 0001–0013.

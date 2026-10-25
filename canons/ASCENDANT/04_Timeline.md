@@ -1632,3 +1632,8 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 - Charlie (Jake Thayne) ended the bread inquiry by eating the evidence. (`TX-ASC-20261022-001` msg 0969)
 - Jake (Phill) teleported Charlie's duck plush into Charlie's bag; per the owner-accepted correction it sits there silent and undiscovered. (`TX-ASC-20261022-001` msgs 0971, 1002)
 - Owner-accepted continuity correction at package end: the four are heading to the Academy entrance to meet Tessa. The duck stays unnoticed in Charlie's bag; the bread is partly eaten with the remainder stored by Charlie; Thread Phill is still connected with no visible projection. (`TX-ASC-20261022-001` msgs 1003–1004)
+
+
+## Academy follow-on discoveries — ALT-SYNC-20261025-034
+- After the first-day saved endpoint, Tessa and Phill (undercover as Academy trainee **Jake**, not Jake Thayne) agreed in principle to practise beginner movement and awareness, then possibly light sparring. Tessa proposed a beginner practice room after their next training session. This is an invitation, not a completed session or scheduled fixed appointment. Source: `TX-ASC-20261022-002` shard-001 msgs 0001–0009.
+- In a subsequent private conversation, Umbra described her ambivalence about the Court's pressures, her wish for candid disagreement and for freely chosen personal interests. Phill listened without unsolicited solutions; no policy change or settled plan resulted. Source: `TX-ASC-20261023-001` shard-001 msgs 0001–0013.

@@ -1450,3 +1450,7 @@ Personal relationship does not transfer Court information, professional permissi
 - **Villy portrayal:** Phill explicitly discarded the first generated arrival and requested a restart from Villy arriving. The replay controls. Villy has never established “brat” as a form of address for Phill; do not portray it as an established habit.
 
 Sources: `ALT-CP-20261018-022` and surviving `TX-ASC-20261018-001` import-candidate shards. The Villy-arrival correction and resulting endpoint are preserved from CP022; the removed sixth shard is not reconstructed.
+
+
+## ASCENDANT bounded discovery — ALT-SYNC-20261025-034
+- **Umbra's own agency and interests (private Academy conversation):** Umbra is proud of the Court she founded yet troubled by how authority can discourage candid disagreement and make her own time feel perpetually owed to others. She has expressed interest in independently chosen leisure and curiosities, including pursuits not involving Phill. She has not committed to a particular new hobby, policy reform or life plan. Phill offered to listen without imposing solutions. Preserve this nuance without turning it into a single defining trait. Source: `TX-ASC-20261023-001` shard-001 msgs 0001–0013; `ALT-INDEX-20261023-001`.
