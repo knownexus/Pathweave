@@ -707,3 +707,6 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 
 ## Owlbra plans — ALT-SYNC-20261025-037
 - **Owlbra surprise for Caleb / Court meetings:** proposed only. Umbra later wants to be pampered as Owlbra. Do not assume a collar upgrade, wildlife collars or a meeting occurred. `TX-ASC-20261023-005` shard-001 msgs 0001–0099, shard-002 msgs 0100–0172.
+
+## Court disclosure and memory restoration — ALT-SYNC-20261025-038
+- **Senior-officials briefing:** planned "in a few days" by Umbra; not held. Open: whether Phill's restricted memories are restored beforehand (his choice; Thread Phill's account is that restoration would not simply revert everything), conflicts of interest, and keeping Vex Inc and Court membership distinct. Phill's living-shadow covering outside the Realm is an experiment, not a settled capability. `TX-ASC-20261023-006` shard-001 msgs 0001–0099, shard-002 msgs 0100–0146.

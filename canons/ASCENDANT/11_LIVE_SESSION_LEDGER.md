@@ -11,7 +11,7 @@
 - Parent fork: ROOT (legacy `MAIN`) at `CP-20261002-004 / SYNC-20261002-003`
 - Last checkpoint ID: `ALT-CP-20261022-030`
 - Last successful **complete** safe-canon sync ID: `ALT-SYNC-20261022-033`
-- Latest sync attempt: `ALT-SYNC-20261025-037` (`PARTIAL — discovery entries through ALT-INDEX-20261025-002 promoted; later entries and coverage repairs remain PENDING`)
+- Latest sync attempt: `ALT-SYNC-20261025-038` (`PARTIAL — discovery entries through ALT-INDEX-20261025-006 promoted; later entries and coverage repairs remain PENDING`)
 - Next checkpoint sequence: `031`
 - Pending/PARTIAL ASCENDANT checkpoints: `0`
 - Pending coverage-repair items tracked by ledger: `10`
@@ -205,28 +205,28 @@ The older pending coverage repairs `ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVE
 
 
 ## ALT-INDEX-20261025-003 — Shadow Realm resonance
-**Status:** PENDING discovery; TX-ASC-20261023-006 indexed through 0045.
+**Status:** MERGED via `ALT-SYNC-20261025-038` (bounded source-verified promotion; no new skill or permanent mechanic adopted).
 **Source:** TX-ASC-20261023-006 shard-001 messages 0001–0045.
 **Observations:** Umbra shows Phill her private garden pool. Phill meditates and aligns his shadow affinity and cognitive threads with the Realm's resonance; shadows form a seamless covering and his perception changes. He shares the harmony with Umbra, and they dance together. Do not infer a new skill or permanent mechanical change. No fight or GAP closure.
 **Target hints:** Phill mechanics; Umbra's Realm; relationship continuity.
 
 
 ## ALT-INDEX-20261025-004 — Shadow form, privacy and relationship discussion
-**Status:** PENDING discovery only; TX-ASC-20261023-006 indexed through msg 0084. Package remains pending; no canon promotion.
+**Status:** MERGED via `ALT-SYNC-20261025-038` (bounded source-verified promotion; no new skill or permanent mechanic adopted).
 **Source:** TX-ASC-20261023-006 shard-001 msgs 0046–0084.
 **Observations:** Phill and Umbra discuss whether their private shared resonance experience could demonstrate compatibility when their relationship becomes public, including likely scrutiny of Phill's C-grade status. They continue dancing and joking about their shadow-covered appearances. Phill hopes to reproduce his temporary living-shadow appearance outside the Realm for his advisory role; this is an aspiration, not a demonstrated capability. The shadows also cover Umbra closely and respond to her direction, leading to consensual private experimentation with the appearance and tactile properties of the covering. The pair explicitly negotiate comfort and permission for further touch. Preserve Umbra's agency and privacy. No System skill upgrade, combat encounter, or proven GAP closure.
 **Target hints:** Phill/Umbra relationship and boundaries, Shadow Realm resonance, advisor role, mechanical limitations of temporary shadow covering. Do not treat speculation as demonstrated permanent powers.
 
 
 ## ALT-INDEX-20261025-005 — Shadow resonance persists beyond the Realm
-**Status:** PENDING discovery only; TX-ASC-20261023-006 indexed through msg 0113, package remains pending. No canon promotion.
+**Status:** MERGED via `ALT-SYNC-20261025-038` (bounded source-verified promotion; no new skill or permanent mechanic adopted).
 **Source:** TX-ASC-20261023-006 shard-001 msgs 0085–0099 and shard-002 msgs 0100–0113.
 **Observations:** Phill and Umbra privately explore the living-shadow second-skin effect with explicitly negotiated consent. Their shared affection and comfort are expressed, and they prepare to leave Umbra's private garden. Phill restores his clothes via storage ring. They leave the Shadow Realm for Umbra's room; Phill's living-shadow covering and altered voice persist at first outside the Realm, although his perception of connections diminishes. Umbra's covering flows back to Phill on contact. They extinguish the room lights to compare resonance and voice effects, and Phill reports richer connections in darkness, still less than inside the Realm. These are observed experiments, not evidence of a new named skill, permanent upgrade or unrestricted capability. No fight or proven GAP closure.
 **Target hints:** Shadow resonance and environmental dependence, Phill's cognitive-thread mechanics, Umbra's personal agency, consensual intimacy. Recheck higher-authority stat/rule canon before promotion.
 
 
 ## ALT-INDEX-20261025-006 — Shadow resonance tests and proposed Court disclosure
-**Status:** PENDING discovery only; TX-ASC-20261023-006 fully indexed through msg 0146. No canon promotion.
+**Status:** MERGED via `ALT-SYNC-20261025-038` (bounded source-verified promotion; no new skill or permanent mechanic adopted).
 **Source:** TX-ASC-20261023-006 shard-002 msgs 0114–0146.
 **Observations:** Outside the Shadow Realm, Phill quiets the resonance, then uses cognitive threads to reawaken the shadow covering under ordinary lighting and experiments with channeling shadow affinity through speech. These are demonstrated temporary effects, not a named skill upgrade. Phill and Umbra discuss making their relationship public through a planned senior-Court briefing, and potential conflict-of-interest boundaries. Phill considers temporarily restoring his separated memories so he can participate as himself. He activates the contingency Thread Phill, who discusses established restoration routes; user OOC explicitly corrects that Thread Phill retains all memories until separation and flags assistant uncertainty incorrectly assigned to Phill. Umbra proposes arranging the officials' meeting in several days; this is planning, not a completed announcement, restoration or meeting. The final message explicitly identifies Vex Inc affiliations and clarifies that partnership does not automatically confer Court membership. No fight or proven GAP closure.
 **Target hints:** Phill's resonance mechanics, memory separation and Thread Phill knowledge, Court disclosure and conflicts of interest, character knowledge boundaries. Validate against stat sheets, retcons and later session before promotion.
@@ -354,3 +354,6 @@ The older pending coverage repairs `ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVE
 
 ## ALT-SYNC-20261025-037 — Realm garden and Owlbra promotion
 **Status:** PARTIAL; no story advancement or checkpoint. **Merged:** `ALT-INDEX-20261024-006`, `007`, `ALT-INDEX-20261025-001`, `002`, checked against `TX-ASC-20261023-005`. **Targets:** Relationship Map, Timeline, Open Threads, ledger. **Not promoted:** wager, remembered-combat and grade claims (need fight-index/sheet verification), OOC continuity corrections. **Left PENDING:** `ALT-INDEX-20261025-003` onward, coverage repairs, unverified mechanics.
+
+## ALT-SYNC-20261025-038 — Shadow resonance and disclosure planning promotion
+**Status:** PARTIAL; no story advancement or checkpoint. **Merged:** `ALT-INDEX-20261025-003`–`006`, checked against `TX-ASC-20261023-006`. **Targets:** Relationship Map, Timeline, Open Threads, ledger. **Not promoted:** details of the private intimate experimentation; any stat-sheet change (no upgrade shown). **Left PENDING:** `ALT-INDEX-20261025-007` onward, coverage repairs, unverified mechanics.
