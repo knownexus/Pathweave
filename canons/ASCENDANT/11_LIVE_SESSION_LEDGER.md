@@ -320,3 +320,8 @@ The older pending coverage repairs `ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVE
 ## ALT-INDEX-20261025-020 — Ori
 **Status:** PENDING discovery only. TX-ASC-20261025-002 messages 0100–0199. No canon promotion.
 **Observations:** Phill and Umbra establish communication with a responsive shadow, which chooses the name Ori. Phill creates the Vex group Shadowchat. The conversation explores intent, resonance, and experimental shadow-skin hearing. Phill respects Umbra's boundaries; she welcomes the discovery. Confirm mechanics separately. No combat or advancement.
+
+
+## ALT-INDEX-20261025-021 — Ori and Vey
+**Status:** PENDING discovery only. TX-ASC-20261025-002 messages 0200–0299. No canon promotion.
+**Observations:** Ori voluntarily stays within Phill's shadow skin, and Phill checks comfort. Phill and Umbra introduce Ori to Jake and Caleb using Shadowchat. A second responsive shadow at Caleb's doorway joins Shadowchat after an invitation and chooses the name Vey. Vey likes the doorway. Shadow ontology and mechanics require canon verification. No combat or advancement.
