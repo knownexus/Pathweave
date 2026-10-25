@@ -104,6 +104,9 @@ High-value common-ancestry package:
 | 084 | `TX-ASC-20261025-004` | 2026-10-25 | Branch · Bootstrapping | 82 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
 | 085 | `TX-ASC-20261025-005` | 2026-10-25 | Branch · Bootstrapping | 36 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
 | 086 | `TX-ASC-20261025-006` | 2026-10-25 | Live capture CAP-ASC-20261025-000043 | 13 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
+| 087 | `TX-ASC-20261025-007` | 2026-10-25 | Refresh status | 108 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 088 | `TX-ASC-20261025-008` | 2026-10-25 | Refresh status | 118 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 089 | `TX-ASC-20261025-009` | 2026-10-25 | Refresh status | 44 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
 
 Recovered exact source, packaged as `TX-ASC-20261019-026`: `transcript_archive/source_imports/2026-10-19/README_Write_Academy_Boundaries_Part12_to_Part13.md` records the owner-supplied `Write Academy Boundaries` export that bridges Parts 12→13 and supplies the substantive literal span tracked by `GAP-ASC-20261019-001`.
 
