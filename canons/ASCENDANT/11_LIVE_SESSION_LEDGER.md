@@ -11,7 +11,7 @@
 - Parent fork: ROOT (legacy `MAIN`) at `CP-20261002-004 / SYNC-20261002-003`
 - Last checkpoint ID: `ALT-CP-20261022-030`
 - Last successful **complete** safe-canon sync ID: `ALT-SYNC-20261022-033`
-- Latest sync attempt: `ALT-SYNC-20261025-039` (`PARTIAL — all discovery entries reviewed; only the Shadowed Assembly upgrade (ALT-INDEX-20261025-023) and coverage repairs remain PENDING`)
+- Latest sync attempt: `ALT-SYNC-20261025-040` (`PARTIAL — all discovery entries promoted except the Shadowed Assembly upgrade claim (ALT-INDEX-20261025-023); coverage repairs remain`)
 - Next checkpoint sequence: `031`
 - Pending/PARTIAL ASCENDANT checkpoints: `0`
 - Pending coverage-repair items tracked by ledger: `10`
@@ -71,5 +71,13 @@ The older pending coverage repairs `ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVE
 **Observations:** Phill builds a shadow-resonance translator and receives a narrated rarity upgrade for Shadowed Assembly from Ancient to Legendary; verify the authoritative stat sheet and exact System mechanics before adopting. He gives Umbra the device for Court testing. Phill proposes voluntary shadow reconnaissance; Umbra distinguishes Court intelligence practices from arbitrary intrusion, while Caleb rejects using his room as a test. Ori and Vey remain present in Shadowchat. After returning to Phill's room, Phill and Umbra engage in a private consensual authority-role exercise; this is contextual, not a permanent shift in relationship boundaries. No combat or GAP closure.
 
 
+## ALT-INDEX-20261025-025 — Recruit role-play conclusion and quiet time
+**Status:** MERGED via `ALT-SYNC-20261025-040` (bounded promotion).
+**Source:** `TX-ASC-20261025-005` msgs 0001–0036 (callback chunk 085). Continues `TX-ASC-20261025-004`. In-role admission to the Court and Umbra's pride in it; five quiet minutes seated. No fight, no GAP closure.
+
+
 ## ALT-SYNC-20261025-039 — Remaining discovery entries promoted
 **Status:** PARTIAL; no story advancement or checkpoint. **Merged:** `ALT-INDEX-20261025-007`–`015`, `017`, `019`–`022`, `024`; `016`, `018` reviewed (nothing durable); `023` partly. Checked against `TX-ASC-20261023-007`, `TX-ASC-20261024-001`–`005`, `TX-ASC-20261025-001`–`004`, with spot-checks of names, Tessa's boundary and the translator (not a full reread). **Targets:** Character Bible, Relationship Map, Timeline, Open Threads, ledger. **Left PENDING:** Shadowed Assembly upgrade claim, existing coverage repairs.
+
+## ALT-SYNC-20261025-040 — Latest transcript added, indexed and promoted
+**Status:** PARTIAL; no story advancement or checkpoint. Imported `TX-ASC-20261025-005` (36 msgs, supplied by Phill as an export; raw file named without milliseconds), indexed it (chunk 085, `ALT-INDEX-20261025-025`) and promoted it to the Character Bible and Timeline. `00_CURRENT_STATE.md` provisional endpoint moved to its last message. **Left PENDING:** Shadowed Assembly upgrade claim, coverage repairs.
