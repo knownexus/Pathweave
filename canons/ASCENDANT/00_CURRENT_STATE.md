@@ -3,10 +3,11 @@
 **BRANCH GUARD:** ASCENDANT persistent canon only. Never use this state to update ROOT.
 
 **Current checkpoint:** `ALT-CP-20261022-030`  
-**Latest sync attempt:** `ALT-SYNC-20261022-033` — `COMPLETE` (no pending story entries; coverage repairs remain)  
+**Latest sync attempt:** `ALT-SYNC-20261025-039` — `PARTIAL` (all discovery entries promoted except the Shadowed Assembly upgrade claim; coverage repairs remain)  
 **Last complete safe-canon sync:** `ALT-SYNC-20261022-033`  
+**Provisional endpoint (sync-derived, NOT a verified checkpoint):** the end of `TX-ASC-20261025-004`, below. Ground it with a real `[[checkpoint]]` from the live chat.  
 **Scene status:** paused OOC by `[[sync]]`; do not advance the story as part of maintenance.  
-**Transcript capture:** owner-designated canonical transcript `TX-ASC-20261022-001` (export messages 1–1004) is the exact source from the Room 214 endpoint to this endpoint; callback chunks `057`–`061`.
+**Transcript capture:** `TX-ASC-20261022-001` (msgs 1–1004) is the exact source to the 22 October corridor endpoint; `TX-ASC-20261022-002` through `TX-ASC-20261025-004` (all indexed, callback chunks to `084`) carry the story after it.
 
 ## Names — read before writing any Academy scene
 
@@ -23,15 +24,15 @@ The four covers are the same people, not new characters. Each cover has its own 
 - Jake Thayne and Caleb are biological brothers; Phill is their chosen brother. **Thread Phill** is Phill's contingency projection, not a separate person.
 - Phill chose all four aliases. His guesses about why (Elias from a book antagonist, Vierna because it sounded pretty) are unconfirmed hypotheses.
 
-## Exact present endpoint
+## Exact present endpoint (provisional)
 
-**When/where:** Court of Shadows Academy, first full instruction day, about **15:40**, the free period after movement class. Ground-floor corridor of the residential building, just down the dormitory stairwell.
+**When/where:** the evening after the Academy pool night, in a private room (Phill's, by the last scene change in `TX-ASC-20261025-003`; the exact room is not restated in `-004`). Time of day is not established. The 22 October corridor endpoint is superseded.
 
-**Who:** Jake (Phill), Vi (Umbra) with her arm around his waist, Charlie (Jake Thayne) and Eli (Caleb). Thread Phill is connected to Phill, speaking only privately, with **no visible projection**.
+**Who:** Phill (as Jake, memory-restricted) and Umbra (as Vi; she has been in owl form "Owlbra" in public, but is in elf form here). Others are not present in the last scene.
 
-**What is happening:** the four are heading toward the Academy entrance to meet **Tessa** (a trainee from movement class who knows only the covers) and explore the grounds. The House Duckington joke has just run; Charlie's threatened surname "Quack" backfired and Vi now calls Jake "Jake Quack" / "Lord Quack". Charlie said "Fine! Yes! Let's go!" and is striding ahead.
+**What is happening:** after a private authority role-play, Phill played a fresh Court recruit and Umbra, as Mistress of Shadows, tested him. He then asked her how to keep a shadow construct stable under hostile mana, intent and authority. She demonstrated with shadow blades. Phill built a blade from overlapping definitions backed by his personal authority; she could not break it and recognised an ownership claim she had not taught. He told her it is his personal authority and what he has used it for. Her last words were advice: study what the authority treats as a legitimate claim, test varied objections, keep records, and treat it as something to investigate. Phill's reply is not yet written.
 
-**Objects:** Charlie's duck plush sits **silently** (no squeaker) in Charlie's bag, where Jake teleported it; Charlie has not discovered it, and when he does is Phill's call. The bread loaf is partly eaten; Charlie stored the rest. Jake's Academy uniform was torn in the forest earlier; whether he changed is not established.
+**Recent changes since 22 October (full detail in canon files):** Tessa (Block Four, 2nd floor) was told Phill is committed to Vi and accepted; she likes Jake privately. The group won't reveal Umbra as Owlbra. Umbra offered Phill a private Shadow Adviser role (no authority to give orders; announcement and seal pending). The two met Ori and Vey, aware shadows, and made Shadowchat; Phill built the Shadownet translator and gave it to Umbra for Court testing. They plan a senior-officials briefing "in a few days" and may restore Phill's memories shortly beforehand, his choice.
 
 ## Exercise state (changed today)
 
@@ -44,7 +45,7 @@ The four covers are the same people, not new characters. Each cover has its own 
 - **Thread Phill:** left in the contingency record by pre-split Phill for a crisis of consent; activated by restricted Phill. Incorporeal; follows mental commands; sees events since activation but not thoughts; no veto; will explain homework but not give answers from sealed experience. Untested: one connection vs reacquisition, Academy wards, long-term stability. Charlie and Eli know a Phill projection exists, not how it was made.
 - **Who knows the truth:** Umbra, Jake Thayne, Caleb, Mira, Novi, Art and Artemis. Academy staff and trainees (including Tessa) know only the covers. Real names were spoken aloud in movement class and Eli once called Charlie "Jake"; no NPC reaction is shown.
 
-## Academy record so far
+## Academy record (22 October)
 
 - **Morning:** kitchen assessment passed (verbal plan, mushrooms and spinach served, rolls baked); the supervisor recommends supervised access to the kitchen coordinator. Until approved, Jake needs a duty chef's permission. His shadows are "on probation": clean utensils and unwashed ingredients only.
 - **Observation class** (unnamed woman instructor, Training Wing): Jake holds the class's joke post; the "cupboard conspiracy"; cookie chain of custody (`C-CoS-186`, storage compartment 118B); trainee **Tomas** (Room 216) in class. The four missed the rest of the morning after Jake vanished.
@@ -52,20 +53,20 @@ The four covers are the same people, not new characters. Each cover has its own 
 
 Fuller cover detail: `character_sheets/covers/`.
 
-## Open threads from today
+## Open threads
 
-- Revenge coalitions against Phill: **Mira + Novi** (baking and plotting) and **Art + Artemis**; Art also expects a rematch after restoration. Artemis expects him home for a proper cuddle.
-- Umbra: private Irish-dance lessons (a date); recurring cuddle appointment and lazy-morning policy.
-- Matching enchanted pajamas for all four (Jake's project).
-- Charlie's revenge vows and watch on "the suspects"; the duck discovery.
-- Thread Phill tests; restoration review; Tessa and the grounds.
+- Senior-officials briefing about Phill and Umbra; whether Phill's memories are restored beforehand; Shadow Adviser announcement and seal; Court policy on aware shadows; Shadownet testing.
+- Tessa: lesson with Phill "tomorrow"; she must not learn Vi or Owlbra's identity; old-courtyard markings (maintenance-register lead); registrar query.
+- Umbra's offered authority lessons; the old Academy threads below still stand.
+- Revenge coalitions against Phill: **Mira + Novi** and **Art + Artemis**; matching enchanted pajamas; Charlie's duck discovery (may have occurred; not recorded); Irish-dance date; recurring cuddle appointment.
 
 ## Still-open maintenance boundaries
 
-- `GAP-ASC-20261018-001` and the other coverage-repair gaps stay unresolved unless an exact authorized source repairs them; never reconstruct their wording.
-- `TX-ASC-20261022-001` lacks some assistant replies (consecutive user turns, e.g. msgs 0054–0056, 0429–0431); do not reconstruct them.
-- No transcript-index discoveries are PENDING; the semantic-index backlog is empty.
+- The coverage-repair gaps (`GAP-ASC-20261018-001`, `-002`, `GAP-ASC-20261019-001`/`-002`, `GAP-ASC-20261021-001`, `GAP-ASC-20261022-001` and the older ones) stay unresolved unless an exact authorized source repairs them; never reconstruct their wording.
+- The narrated Shadowed Assembly Ancient to Legendary upgrade (`ALT-INDEX-20261025-023`) is unverified: check the stat sheet before treating it as true.
+- `TX-ASC-20261022-001` lacks some assistant replies; do not reconstruct them.
+- The semantic-index backlog is empty.
 
 ## Resume instruction
 
-Resume in the ground-floor corridor as the four head for the Academy entrance to meet Tessa. Do not recap unless Phill asks.
+Resume after Umbra's authority-development advice, with Phill about to reply. This endpoint was derived from transcripts, not saved from the live chat: if the chat shows a later point, trust the chat and run `[[checkpoint]]`.
