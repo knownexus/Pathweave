@@ -1652,3 +1652,6 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 ## Shadow Realm garden and first owl form — ALT-SYNC-20261025-037
 - Umbra's private-quarters scene, Realm visit, garden, statuettes and owl transformation as recorded in the Relationship Map. Phill and Umbra then returned to human/elf form to finish her Realm tour; the source ends before it concludes. Source: `TX-ASC-20261023-005` shard-001 msgs 0001–0099, shard-002 msgs 0100–0172.
 - Claims in this stretch about Phill's blocked combat memories, past spars and stats were dialogue only and were not verified against the fight index or sheets; none were promoted.
+
+## Shadow resonance and disclosure planning — ALT-SYNC-20261025-038
+- Phill and Umbra attuned to the Realm's resonance, left the Realm still partly covered, tested the effect in her room, and began planning a senior-officials briefing about their relationship. Details in the Relationship Map. Source: `TX-ASC-20261023-006` shard-001 msgs 0001–0099, shard-002 msgs 0100–0146.
