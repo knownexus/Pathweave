@@ -1648,3 +1648,7 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 - Phill asked the librarian about the Court's founding and Central Archive; librarian statements are in-story testimony, not archive policy. Source: same, msgs 0001–0060.
 - The group ended the library visit; Phill and Umbra (as Jake and Vi) spent quiet time in her room, where she spoke of wanting more self-directed time (already recorded in `ALT-SYNC-20261025-034`; the same conversation as `TX-ASC-20261023-001`, not a second one). Source: `TX-ASC-20261023-003` msgs 0061–0098.
 - Umbra's private offer of the Shadow Adviser role (see Relationship Map) was made in her room; Phill then teleported them to her private accommodation. Source: `TX-ASC-20261023-004` msgs 0045–0167.
+
+## Shadow Realm garden and first owl form — ALT-SYNC-20261025-037
+- Umbra's private-quarters scene, Realm visit, garden, statuettes and owl transformation as recorded in the Relationship Map. Phill and Umbra then returned to human/elf form to finish her Realm tour; the source ends before it concludes. Source: `TX-ASC-20261023-005` shard-001 msgs 0001–0099, shard-002 msgs 0100–0172.
+- Claims in this stretch about Phill's blocked combat memories, past spars and stats were dialogue only and were not verified against the fight index or sheets; none were promoted.

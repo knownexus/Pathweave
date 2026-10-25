@@ -11,7 +11,7 @@
 - Parent fork: ROOT (legacy `MAIN`) at `CP-20261002-004 / SYNC-20261002-003`
 - Last checkpoint ID: `ALT-CP-20261022-030`
 - Last successful **complete** safe-canon sync ID: `ALT-SYNC-20261022-033`
-- Latest sync attempt: `ALT-SYNC-20261025-036` (`PARTIAL — discovery entries through ALT-INDEX-20261024-005 promoted; later entries and coverage repairs remain PENDING`)
+- Latest sync attempt: `ALT-SYNC-20261025-037` (`PARTIAL — discovery entries through ALT-INDEX-20261025-002 promoted; later entries and coverage repairs remain PENDING`)
 - Next checkpoint sequence: `031`
 - Pending/PARTIAL ASCENDANT checkpoints: `0`
 - Pending coverage-repair items tracked by ledger: `10`
@@ -177,28 +177,28 @@ The older pending coverage repairs `ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVE
 
 
 ## ALT-INDEX-20261024-006 — Umbra private quarters: wager, affection and remembered combat claims
-**Status:** PENDING discovery only; `TX-ASC-20261023-005` indexed through msg 0060, package remains pending. No long-term canon promotion.
+**Status:** MERGED via `ALT-SYNC-20261025-037` (bounded source-verified promotion; OOC portrayal notes, jokes and unverified combat claims not promoted).
 **Source:** `TX-ASC-20261023-005` shard-001 msgs 0001–0060 (Academy Grounds Exploration export part 04/05).
 **Observations:** In Umbra's private accommodation, Phill exchanges private Vex messages with Jake about a tricorn hat and a proposed bust of Caleb; Jake responds and expresses interest in the idea, leading Phill and Umbra to discuss the playful wager from the preceding package. Do not infer Jake definitively volunteered for a bust without reviewing the exact wording; the wager's outcome is contested in dialogue. Phill and Umbra exchange affection; user OOC flags that Umbra should recognise the established nickname 'Umby'. They jokingly call their combined hypothetical power 'Phibra' and tease about Court work while cuddling; no actual multiversal conquest or financial report occurs. Phill offers to accommodate Umbra reading work documents during shared time and asks to see her Shadow Realm. Umbra makes claims about Phill's blocked combat memories, earlier spars against her and Artemis, shadow armour and combat techniques. **Treat these as dialogue claims requiring verification against the fight index, stat sheets and chapters before canon promotion; user OOC specifically requests reviewing the fight history and warns Phill has beaten more than Umbra.** Phill expresses surprise about early B-grade and blessings; do not overwrite explicit stat sheet mechanics based on conversation alone. No new on-page fight in this range.
 **Target hints:** Umbra/Phill portrayal, 'Umby' nickname, private Vex visibility, wager, future Shadow Realm visit, historic fight claims only after source re-grounding. Resume at msg 0061.
 
 
 ## ALT-INDEX-20261024-007 — First Shadow Realm visit and Umbra's private garden
-**Status:** PENDING discovery only; `TX-ASC-20261023-005` indexed through msg 0099, package remains pending. No long-term canon promotion.
+**Status:** MERGED via `ALT-SYNC-20261025-037` (bounded source-verified promotion; OOC portrayal notes, jokes and unverified combat claims not promoted).
 **Source:** `TX-ASC-20261023-005` shard-001 msgs 0061–0099.
 **Observations:** Phill and Umbra continue discussing remembered combat history, shadow armour, grades and blessings; the user explicitly requests verifying fights and mechanics, so dialogue claims are not independent proof of specific victories, skill names or current stats. Umbra opens passage to her Shadow Realm and brings Phill inside. Phill admires its living quality and gently interacts with a small curious shadow wisp, which follows and curls around his finger/wrist. Umbra describes access as governed by her and identifies places unsuitable for guests, including experiments and personal spaces; her descriptions are character testimony, not a blanket system rule. Phill promises to respect areas she wishes private, including not pressing for explanations. Umbra voluntarily invites him to a more personal, quiet garden with a pond and reading space, which he appreciates as peaceful rather than grand. Phill suggests a small statue depicting Umbra reading as a person rather than a sovereign; he explains it as recognition of her own desires and identity. Umbra begins responding at msg 0099. **No statue has been created or installed** in this indexed range. No fight or proven GAP closure.
 **Target hints:** Umbra's personal spaces, agency and privacy; Phill/Umbra relationship; shadow-wisp encounter; review actual mechanics and combat sources before promoting claims. Resume at msg 0100.
 
 
 ## ALT-INDEX-20261025-001 — Shadow garden statuettes, continuity correction and first owl transformation
-**Status:** PENDING discovery only; `TX-ASC-20261023-005` indexed through msg 0148, package remains pending. No long-term canon promotion.
+**Status:** MERGED via `ALT-SYNC-20261025-037` (bounded source-verified promotion; OOC portrayal notes, jokes and unverified combat claims not promoted).
 **Source:** `TX-ASC-20261023-005` shard-002 msgs 0100–0148 (Academy Grounds Exploration export part 04/05).
 **Observations:** Phill creates two shadow statuettes in Umbra's private garden: one of Umbra reading contentedly in his arms, another of a happy group gathering at the inn with Novi, Artemis, Jake and partners. Umbra accepts both as gifts and chooses to keep them in the garden; the exchange emphasizes her independent private space and both characters' enjoyment of companionship. OOC corrections identify serious portrayal drift: Umbra was made to forget Phill's established fox preference and then assigned that preference herself without grounded evidence, despite a recent refresh. The assistant retracts the unsupported fox answer and discusses a targeted fact-specific pre-dialogue continuity gate; do not treat the erroneous dialogue as character canon. On renewed questioning, Umbra chooses an owl; Phill supplies a Vex transformation collar and explains that skills and affinities persist in animal form. Umbra voluntarily transforms into a charcoal/silver barn owl, learns owl flight, and Phill transforms into his familiar fox form (Vex). They play affectionately and exchange private Vex messages; the owl form is nicknamed Owlbra. No fight, combat test, or proven GAP closure in this indexed range. Subsequent meeting and wildlife proposals remain beyond this indexed boundary.
 **Target hints:** Umbra and Phill character/relationship portrayal; garden gifts; transformation collar capabilities and consent; owl form and nickname; targeted continuity-check procedure. Confirm exact mechanics and any later retcons before promotion.
 
 
 ## ALT-INDEX-20261025-002 — Owlbra's Court-meeting joke and continued Realm tour
-**Status:** PENDING discovery only; `TX-ASC-20261023-005` fully indexed through msg 0172. No long-term canon promotion.
+**Status:** MERGED via `ALT-SYNC-20261025-037` (bounded source-verified promotion; OOC portrayal notes, jokes and unverified combat claims not promoted).
 **Source:** `TX-ASC-20261023-005` shard-002 msgs 0149–0172.
 **Observations:** Phill and Umbra, in fox and owl forms, joke over private Vex-chat about Owlbra avoiding mundane Court meetings, substituting an ordinary owl, and potentially outfitting wildlife with transformation collars. These are playful hypotheticals, not actual Court policy, appointments, devices built, or implemented plans. Umbra retains her own judgement, explicitly values consent and competent administration, and says Caleb must freely choose whether to join any future animal-form meeting. Phill proposes a voice-capable collar and an eventual meeting involving Vex, Owlbra and Caleb, but no such device or meeting is created here. They return to human/elf forms to continue Umbra's private Shadow Realm tour; Umbra indicates interest in later being pampered as Owlbra, while choosing to finish the walk first. The final assistant message 0172 is empty in this export. No fight, combat test, or proven GAP closure.
 **Target hints:** Umbra agency and Court responsibilities, private Vex-chat visibility, temporary animal transformations, proposed future collar and meeting, Shadow Realm visit. Distinguish plans and jokes from completed events.
@@ -351,3 +351,6 @@ The older pending coverage repairs `ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVE
 
 ## ALT-SYNC-20261025-036 — Library formation and Shadow Adviser promotion
 **Status:** PARTIAL; no story advancement or checkpoint. **Merged:** `ALT-INDEX-20261024-001`–`005`, checked against `TX-ASC-20261023-003` and `-004`. **Targets:** Relationship Map, Timeline, Open Threads, ledger. **Not promoted:** joke departments/staff, kiss and wager terms, OOC corrections, the hypothetical step-down discussion. **Left PENDING:** `ALT-INDEX-20261024-006` onward (and `ALT-INDEX-20261025-001`…`024`), coverage repairs, unverified mechanics.
+
+## ALT-SYNC-20261025-037 — Realm garden and Owlbra promotion
+**Status:** PARTIAL; no story advancement or checkpoint. **Merged:** `ALT-INDEX-20261024-006`, `007`, `ALT-INDEX-20261025-001`, `002`, checked against `TX-ASC-20261023-005`. **Targets:** Relationship Map, Timeline, Open Threads, ledger. **Not promoted:** wager, remembered-combat and grade claims (need fight-index/sheet verification), OOC continuity corrections. **Left PENDING:** `ALT-INDEX-20261025-003` onward, coverage repairs, unverified mechanics.
