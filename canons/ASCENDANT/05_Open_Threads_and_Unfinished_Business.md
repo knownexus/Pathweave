@@ -697,3 +697,7 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 ## Academy follow-on — source-verified in ALT-SYNC-20261025-034
 - **Tessa training invitation:** Tessa and Phill (Academy alias Jake) agreed to try basic movement/awareness exercises and possibly light sparring; she suggested a beginner practice room after the next training session. It remains tentative: do not narrate the practice as already completed or invent a fixed date. `TX-ASC-20261022-002` shard-001 msgs 0001–0009.
 - **Umbra's personal freedom:** In private she explored wanting more unclaimed time, independent interests and candid Court conversations; this is a continuing personal reflection, not an enacted Court reform or fixed commitment. `TX-ASC-20261023-001` shard-001 msgs 0001–0013.
+
+## Academy old-courtyard markings — source-verified in ALT-SYNC-20261025-035
+- **Old courtyard markings:** purpose and age unknown. Open leads: the maintenance-register reference to a paving inspection; the librarian's check of eastern-grounds survey references and the original survey behind a catalogue reference Tessa found; a diagram of intersecting channels with distinctive line endings (Tessa/Eli). DOUG's scan and Phill's retained designs exist. Do not announce a conclusion or a function without new play. `TX-ASC-20261023-002` shard-002 msgs 0145–0176.
+- **Tessa's registrar query:** she planned to ask her registrar about visitor arrangements for family; no answer is recorded. `TX-ASC-20261023-002` shard-002 msgs 0101–0144.
