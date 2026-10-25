@@ -717,3 +717,8 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 - **Tessa:** group gathering/cards-or-pool plans were carried out as the pool evening; Tessa's planned lesson with Phill "tomorrow" has not occurred; she must not learn Vi/Owlbra identity.
 - **Jake best-man hypothetical and Minaga contract jokes:** hypothetical only, no engagement.
 - **Umbra's authority lessons:** open invitation, she asked to be warned before an authority contest.
+
+## Senior meeting and Court role — ALT-SYNC-20261025-041
+- **Senior meeting (afternoon of the morning above):** Umbra introduces Phill as her partner, then discusses the provisional Operational Review Associate trial; Phill attends after his first classes; **memory restoration beforehand** was agreed in principle (his choice, before the meeting, with time to settle). Open: whether it was done, what the officers said, any decision. Supersedes the earlier "in a few days" timing. Reconcile with the Shadow Adviser thread: both are Court roles for Phill; the trial title is separate and nothing is final. `TX-ASC-20261025-006`–`-009`.
+- **Kitchen:** the duty chef allowed Jake a station for breakfast; his shadows remain restricted to cleaning utensils and unwashed produce; supervised-access approval is still pending.
+- **Breakfast scene:** Charlie asked whether Phill will cook regularly; Vi asked about his kitchen morning; unanswered.
