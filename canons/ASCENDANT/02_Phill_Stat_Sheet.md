@@ -41,7 +41,9 @@ Where sources disagree on an intermediate value, the disagreement is noted rathe
 | Field | Value |  
 |---|---|  
 | Race | Human (C) — Level 346 |  
-| Class | Relentless Hunter of the Living Principle — B-grade — Level 350 |  
+| Class | Relentless Hunter of the Living Principle — B-grade — Level 350 (evolved from Relentless Hunter of Desolation at CP024) |  
+| B-grade Evolution Challenge | **Complete** — credited retroactively to the Nevermore Endless Labyrinth Section 275 victory over a True Peak B-grade |  
+| Latest Class skill gains | [The Hunt Has No Prescribed Form] (DIVINE) and [The Hunt Proves Its Own Reach] (DIVINE), CP024; [Dominion of the Horizonless Hunt] (Mythical) evolution, CP024 |  
 | Profession | Crafter of Worthy Prey — Level 343 |  
 | Bloodline | Sovereign of the Hunt |  
 | Affinities | Shadow / Darkness; Desolation |  
@@ -647,6 +649,10 @@ Phill established persistent quasi-Soulbound set-synergy relationships and persi
 
 ### Progression-log continuation  
 93. **CP-20261001-005 — non-divine Chooser/Chosen Covenant.** Phill uses [Covenants of Living Connection] to establish the bounded non-divine Phill↔Artemis Chooser/Chosen relationship described above. The System recognizes Artemis as [Chosen by Phill], but Phill gains no new title/stat/skill and the relationship creates no divine authority. Third-party-only title-bearing Covenant creation remains untested.  
+94. **After the Artemis spar (`TX-ASC-20261019-026` msg 0154)** — **Skill Evolution: [Night Without Horizon] (Legendary) → [Dominion of the Horizonless Hunt] (Mythical).** **Class Level: [Relentless Hunter of Desolation] 349 → 350**, reaching the C-grade Class threshold: final C-grade skill selection available, B-grade evolution available once outstanding selections are made. **Evolution Challenge COMPLETE**: "Demonstrate that the Hunt can overcome prey belonging unquestionably to the next Grade while the Hunter remains C-grade", credited retroactively to the Section 275 True Peak B-grade victory. Phill then says the skill was catching up with manual shadow work (`TX-ASC-20261019-001` msg 0001). Race remains Human (C).  
+95. **CP024 (`TX-ASC-20261019-001` msg 0015)** — **Final C-grade Class skill selection: [Predator Without a Prescribed Hunt] (Mythical) → [The Hunt Has No Prescribed Form] (DIVINE).** "Final C-grade Class Skill Selection Complete."  
+96. **CP024 (`TX-ASC-20261019-001` msgs 0018–0025)** — **Missed level-320 selection recovered.** The System found it unlocked during the deferred reconciliation that took the Class 297 → 324, retained rather than forfeited. Phill chose **[The Greater Prey Draws the Hunter Higher] (Sacred)**, which immediately evolved into **[The Hunt Proves Its Own Reach] (DIVINE)**. "All outstanding C-grade Class skill selections complete."  
+97. **CP024 (exact text inside `GAP-ASC-20261019-002`)** — **B-grade Class Evolution: [Relentless Hunter of Desolation] → [Relentless Hunter of the Living Principle] (B-grade), Level 350.** Recorded from the checkpoint; the evolution screen, any options offered and per-level bonuses are not in an exact source and are not inferred.
 .
 
 ---  
