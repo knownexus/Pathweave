@@ -3,16 +3,16 @@
 schema: pathweave-live-capture-manifest/v2
 canon: ASCENDANT
 capture_root: canons/ASCENDANT/transcripts/live/captures
-next_sequence: 43
-total_captures: 6
-total_messages: 162
+next_sequence: 44
+total_captures: 7
+total_messages: 175
 last_capture:
-  id: CAP-ASC-20261024-000042
-  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261024-000042.md
-  sha256: 18b52497fd75394d279c2d1c5f882b3749fb47e838e223f1c303506197a5baf5
-  message_count: 24
+  id: CAP-ASC-20261025-000043
+  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261025-000043.md
+  sha256: 706f0c6d3956f9e5949e15de308c0e6fa936c3b492f35df4ab29aecbba81b52d
+  message_count: 13
   overlap_with_previous: 0
 last_message:
-  role: ASSISTANT
-  starts: "I’m capturing the currently visible Pathweave tail exactly and verifying the write against live `main`. I’ll preserve any boundary uncertainty rather than recon"
-  ends: "rrently visible Pathweave tail exactly and verifying the write against live `main`. I’ll preserve any boundary uncertainty rather than reconstruct missing text."
+  role: USER
+  starts: "/transcript"
+  ends: "/transcript"
