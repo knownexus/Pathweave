@@ -325,3 +325,8 @@ The older pending coverage repairs `ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVE
 ## ALT-INDEX-20261025-021 — Ori and Vey
 **Status:** PENDING discovery only. TX-ASC-20261025-002 messages 0200–0299. No canon promotion.
 **Observations:** Ori voluntarily stays within Phill's shadow skin, and Phill checks comfort. Phill and Umbra introduce Ori to Jake and Caleb using Shadowchat. A second responsive shadow at Caleb's doorway joins Shadowchat after an invitation and chooses the name Vey. Vey likes the doorway. Shadow ontology and mechanics require canon verification. No combat or advancement.
+
+
+## ALT-INDEX-20261025-022 — Court shadow welfare and Shadownet proposal
+**Status:** PENDING discovery only. TX-ASC-20261025-002 messages 0300–0331; package complete. No canon promotion.
+**Observations:** Phill, Umbra, Jake and Caleb discuss treating aware shadows with dignity, possible Court announcements and suitable accommodations. Ori and Vey describe preferences including safety and stability. Ideas about welcome signs, reception and migration are speculative, not implemented policy. Umbra agrees Phill may attend a future discussion with senior officials. Phill proposes a resonance-to-text translator because Vex loses nuances; he suggests the name Shadownet. No device has been built in this package. No combat or advancement.
