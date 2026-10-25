@@ -3,11 +3,11 @@
 **BRANCH GUARD:** ASCENDANT persistent canon only. Never use this state to update ROOT.
 
 **Current checkpoint:** `ALT-CP-20261022-030`  
-**Latest sync attempt:** `ALT-SYNC-20261025-039` — `PARTIAL` (all discovery entries promoted except the Shadowed Assembly upgrade claim; coverage repairs remain)  
+**Latest sync attempt:** `ALT-SYNC-20261025-040` — `PARTIAL` (all discovery entries promoted except the Shadowed Assembly upgrade claim; coverage repairs remain)  
 **Last complete safe-canon sync:** `ALT-SYNC-20261022-033`  
-**Provisional endpoint (sync-derived, NOT a verified checkpoint):** the end of `TX-ASC-20261025-004`, below. Ground it with a real `[[checkpoint]]` from the live chat.  
+**Provisional endpoint (sync-derived, NOT a verified checkpoint):** the end of `TX-ASC-20261025-005`, below. Ground it with a real `[[checkpoint]]` from the live chat.  
 **Scene status:** paused OOC by `[[sync]]`; do not advance the story as part of maintenance.  
-**Transcript capture:** `TX-ASC-20261022-001` (msgs 1–1004) is the exact source to the 22 October corridor endpoint; `TX-ASC-20261022-002` through `TX-ASC-20261025-004` (all indexed, callback chunks to `084`) carry the story after it.
+**Transcript capture:** `TX-ASC-20261022-001` (msgs 1–1004) is the exact source to the 22 October corridor endpoint; `TX-ASC-20261022-002` through `TX-ASC-20261025-005` (all indexed, callback chunks to `085`) carry the story after it.
 
 ## Names — read before writing any Academy scene
 
@@ -26,11 +26,11 @@ The four covers are the same people, not new characters. Each cover has its own 
 
 ## Exact present endpoint (provisional)
 
-**When/where:** the evening after the Academy pool night, in a private room (Phill's, by the last scene change in `TX-ASC-20261025-003`; the exact room is not restated in `-004`). Time of day is not established. The 22 October corridor endpoint is superseded.
+**When/where:** the evening after the Academy pool night, in a private room (Phill's, by the last scene change in `TX-ASC-20261025-003`; the room is not restated in `-004`/`-005`, and the chairs in use are in the room). Time of day is not established. The 22 October corridor endpoint is superseded.
 
-**Who:** Phill (as Jake, memory-restricted) and Umbra (as Vi; she has been in owl form "Owlbra" in public, but is in elf form here). Others are not present in the last scene.
+**Who:** Phill (as Jake, memory-restricted) and Umbra (as Vi; elf form here, owl form in public). Nobody else is present.
 
-**What is happening:** after a private authority role-play, Phill played a fresh Court recruit and Umbra, as Mistress of Shadows, tested him. He then asked her how to keep a shadow construct stable under hostile mana, intent and authority. She demonstrated with shadow blades. Phill built a blade from overlapping definitions backed by his personal authority; she could not break it and recognised an ownership claim she had not taught. He told her it is his personal authority and what he has used it for. Her last words were advice: study what the authority treats as a legitimate claim, test varied objections, keep records, and treat it as something to investigate. Phill's reply is not yet written.
+**What is happening:** the recruit role-play has ended. Umbra tested Phill as a fresh Court recruit, taught him how to keep a shadow construct stable against mana, intent and authority, and learned he has a personal authority (its uses are in the Relationship Map). He promised to keep her updated and she asked to hear any "impossible" application first. In the role-play she said she would admit him to her Court, in-role only. They then sat opposite each other in chairs for about five quiet minutes, and Phill told her she should be proud of the Court: a place for assassins, operatives and security experts to learn and be safe. She said she is proud, rarely says so, and that it mattered. Her last line: "You used my attention well, recruit." Phill's next move is open, and both are still at ease in the role-play tone (Umbra calls him "recruit").
 
 **Recent changes since 22 October (full detail in canon files):** Tessa (Block Four, 2nd floor) was told Phill is committed to Vi and accepted; she likes Jake privately. The group won't reveal Umbra as Owlbra. Umbra offered Phill a private Shadow Adviser role (no authority to give orders; announcement and seal pending). The two met Ori and Vey, aware shadows, and made Shadowchat; Phill built the Shadownet translator and gave it to Umbra for Court testing. They plan a senior-officials briefing "in a few days" and may restore Phill's memories shortly beforehand, his choice.
 
@@ -69,4 +69,4 @@ Fuller cover detail: `character_sheets/covers/`.
 
 ## Resume instruction
 
-Resume after Umbra's authority-development advice, with Phill about to reply. This endpoint was derived from transcripts, not saved from the live chat: if the chat shows a later point, trust the chat and run `[[checkpoint]]`.
+Resume in the quiet after Umbra's "You used my attention well, recruit." with Phill about to reply. This endpoint was derived from transcripts, not saved from the live chat: if the chat shows a later point, trust the chat and run `[[checkpoint]]`.

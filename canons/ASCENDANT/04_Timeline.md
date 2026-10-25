@@ -1661,3 +1661,6 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 - Block Four common-room pool evening (Tessa beat Charlie; Eli beat Phill, who played below his ability and was recognised only by Jake; Tessa/Eli split games; novelty trophy), then goodnight. (`TX-ASC-20261024-004`)
 - Phill and Umbra's private night, precognition demonstration and discussion. (`TX-ASC-20261024-005`)
 - Shadow Realm: Ori and Vey named, Shadowchat created, Phill proposed and then built a resonance-to-text translator, "Shadownet", and gave it to Umbra for Court testing; then the recruit role-play and authority lesson. (`TX-ASC-20261025-001`–`004`)
+
+## Recruit role-play ends — ALT-SYNC-20261025-040
+- Phill promised Umbra updates on his authority. In the role-play Umbra judged him worthy of her Court, then ended the exercise with about five quiet minutes seated opposite each other and an exchange about her pride in the Court. The package ends there; no later scene is recorded. Source: `TX-ASC-20261025-005` msgs 0001–0036.
