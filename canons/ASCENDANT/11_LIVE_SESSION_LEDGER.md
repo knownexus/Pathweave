@@ -209,3 +209,10 @@ The older pending coverage repairs `ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVE
 **Source:** TX-ASC-20261023-006 shard-001 messages 0001–0045.
 **Observations:** Umbra shows Phill her private garden pool. Phill meditates and aligns his shadow affinity and cognitive threads with the Realm's resonance; shadows form a seamless covering and his perception changes. He shares the harmony with Umbra, and they dance together. Do not infer a new skill or permanent mechanical change. No fight or GAP closure.
 **Target hints:** Phill mechanics; Umbra's Realm; relationship continuity.
+
+
+## ALT-INDEX-20261025-004 — Shadow form, privacy and relationship discussion
+**Status:** PENDING discovery only; TX-ASC-20261023-006 indexed through msg 0084. Package remains pending; no canon promotion.
+**Source:** TX-ASC-20261023-006 shard-001 msgs 0046–0084.
+**Observations:** Phill and Umbra discuss whether their private shared resonance experience could demonstrate compatibility when their relationship becomes public, including likely scrutiny of Phill's C-grade status. They continue dancing and joking about their shadow-covered appearances. Phill hopes to reproduce his temporary living-shadow appearance outside the Realm for his advisory role; this is an aspiration, not a demonstrated capability. The shadows also cover Umbra closely and respond to her direction, leading to consensual private experimentation with the appearance and tactile properties of the covering. The pair explicitly negotiate comfort and permission for further touch. Preserve Umbra's agency and privacy. No System skill upgrade, combat encounter, or proven GAP closure.
+**Target hints:** Phill/Umbra relationship and boundaries, Shadow Realm resonance, advisor role, mechanical limitations of temporary shadow covering. Do not treat speculation as demonstrated permanent powers.
