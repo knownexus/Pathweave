@@ -66,3 +66,6 @@ Chunk references are `<number> <date>` (see the note in `00_CALLBACK_KNOWLEDGE_B
 | Kitchen breakfast / self-defence class / tournament notice | `reference/Court_of_Shadows_Training_Academy.md` §23 | `089`–`091` | `TX-ASC-20261025-009`, `-010`, `-011`; `TX-ASC-20261027-001` | Cover-scoped Academy facts. |
 | Memory-seal release / dance demo | `02_Phill_Stat_Sheet.md`; `07b_Mechanics_Reference.md` | `092 20261027` | `TX-ASC-20261027-002` | Phill unsealed; others sealed. |
 | Arbiter proposal / Realm passage / thread relay / Blue | `03_Relationship_Map.md`; `07b_Mechanics_Reference.md` | `093`–`095 20261027` | `TX-ASC-20261027-003`–`-005` | Proposal and demonstrated behaviour only. |
+
+## Addition — ALT-SYNC-20261027-045
+| Second senior meeting / review process / Arbiter presentation | `03_Relationship_Map.md`; `05_Open_Threads_and_Unfinished_Business.md` | `096 20261027` | `TX-ASC-20261027-006` | Officials/Umbra/Phill only; no decision recorded. |

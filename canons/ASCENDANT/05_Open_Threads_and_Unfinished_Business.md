@@ -731,3 +731,7 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 - **Blue match:** Phill offered after the meeting to let Umbra fight a model of her ("Blue") through his body; not held.
 - **Charlie:** potatoes in the Academy kitchen; Eli and the punch jokes; Jake's System title [Long-Suffering Companion] (+50 Toughness, +50 Willpower per the text Phill showed) was shown to Umbra; now recorded on Jake's current sheet (`ALT-SYNC-20261027-044`).
 - **Unanswered at the breakfast table:** Charlie's regular-breakfast question (now past).
+
+## Second senior meeting — update ALT-SYNC-20261027-045
+- **Operational Review Associate trial:** still undecided; an official asked whether it should run under existing administration with a possible later transfer to an Arbiter office, or wait for that office; Phill's answer is the next beat. Umbra will not let the trial become a back door.
+- **Office of the Arbiter:** now presented to the senior officials (not just sketched); open questions: board selection and removal, two-thirds suspension threshold, which powers belong to the Arbiter, the board and existing authorities, and how leadership including Umbra can be challenged without retaliation (Umbra asked for proposals, separate from Phill's appointment). `TX-ASC-20261027-006` msgs 0001–0016.
