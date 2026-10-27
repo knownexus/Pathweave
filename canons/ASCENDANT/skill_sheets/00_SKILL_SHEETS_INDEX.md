@@ -15,6 +15,7 @@ If a skill sheet conflicts with File 02/02b, a newer PENDING ledger entry, or an
 - `Phill_Current_Mechanics.md` — current high-value mechanical snapshot, Transcendence count, stable cognition and title changes.
 - `Phill_Transcendences_and_Core_Path_Skills.md` — fast reference for current high-impact Path/Transcendent mechanics relevant to recent ASCENDANT play.
 - `Phill_Cognitive_Architecture.md` — current demonstrated thread capacity/architecture and modeling safeguards.
+- `Phill_and_Umbra_Shadow_Armour_Skin_and_Travel.md` — shadow armour combined with shadow skin, the shadow-strand control experiments and the shadow-connection travel and passage experiments.
 - `Phill_Causal_Rejection_and_Save_State.md` — extent of causal rejection (severing causal past events to undo injuries and broken objects) and the modular save state, with tested range and untested limits.
 
 ## Scope rule

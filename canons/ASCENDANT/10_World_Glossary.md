@@ -526,3 +526,7 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 ## Glossary note — ALT-SYNC-20261027-047
 - **Thread speed** — every one of Phill's threads is about twice as fast as before 27 October; survives the memory re-block (the knowledge of how and why does not). (Owner ruling.)
 - **Causal rejection / save state** — full extent in `skill_sheets/Phill_Causal_Rejection_and_Save_State.md`.
+
+## Glossary note — ALT-SYNC-20261027-049
+- **Shadow skin** — Phill's living-shadow covering; combined with shadow armour (armour seated on the skin) or worn under or over ordinary armour; see `skill_sheets/Phill_and_Umbra_Shadow_Armour_Skin_and_Travel.md`.
+- **Worn path (trace of a closed passage)** — the faint structure left in Umbra's Realm by a closed passage that she and Phill used to rebuild it. (`TX-ASC-20261027-004`, `-005`)

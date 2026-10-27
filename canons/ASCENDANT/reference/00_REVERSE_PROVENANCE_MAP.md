@@ -81,3 +81,6 @@ Chunk references are `<number> <date>` (see the note in `00_CALLBACK_KNOWLEDGE_B
 | Causal rejection / save state / mana accumulator | `07b_Mechanics_Reference.md` | `099`, `100 20261027` | `TX-ASC-20261027-009`, `-010` | Observed behaviour, not skills. |
 | Soul pressure / [The Soul That Refused to Tire] | `02_Phill_Stat_Sheet.md`; `FIGHT-ASC-0192` | `100 20261027` | `TX-ASC-20261027-010` msgs 0031–0142 | Villy/Umbra/healer present. |
 | 2,048 threads / re-block plan | `skill_sheets/Phill_Cognitive_Architecture.md`; `00_CURRENT_STATE.md` | `101 20261027` | `TX-ASC-20261027-011` | Phill/Umbra only. |
+
+## Addition — ALT-SYNC-20261027-049
+| Shadow armour with shadow skin / shadow strand control / Realm passage and trace experiments | `skill_sheets/Phill_and_Umbra_Shadow_Armour_Skin_and_Travel.md`; `07b_Mechanics_Reference.md` | `092`, `094`, `095`, `097 20261027` | `TX-ASC-20261027-002`, `-004`, `-005`, `-007` | Observed behaviour; courtyard seen by operatives, passage experiments private to Phill and Umbra. |
