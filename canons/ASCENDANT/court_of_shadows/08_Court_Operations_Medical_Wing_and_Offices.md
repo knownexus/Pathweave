@@ -40,7 +40,7 @@ Villy (the Malefic Viper to the Court) visited as an **invited guest only**: no 
 
 - Phill has **no automatic access** to records or meetings; observer status only by invitation.
 - Guests (Villy, Phill's partners) enter only by Umbra's permission and are not to snoop.
-- The Veil of Shadows and Central Archive enquiries go through the Guardian and historical archives respectively; a supervised enquiry is the offered route.
+- Enquiries into the Court's founders go through the historical archives; a supervised enquiry is the offered route. (The Guardian of the Veil is Phill's own Vex form.)
 - Discretion: the exercise is secret from most of the Academy; Court affairs are secret from Jake (Charlie), Eli, Tessa (`09_`).
 
 ## Court-level facts about Phill's presence
