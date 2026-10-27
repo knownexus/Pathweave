@@ -110,3 +110,6 @@ Apply the current Character Bible and Relationship Map identity/relationship loc
 
 ## Authority — ALT-SYNC-20261027-048
 - Personal Authority now includes a **causal authority** aspect (owner: "a trace of causality"); the stat sheet (File 02) holds the consolidated record of what his Authority can do and its boundaries (standing, consent, understanding first). Not a named skill.
+
+## Private preferences — ALT-SYNC-20261027-052
+- Phill's completed "Yes · No · Maybe" form is recorded in full in `reference/Phill_Yes_No_Maybe_Private_Preferences.md` (restricted: Phill and Umbra only). Headline: aftercare and return to baseline essential; age-play as the parental/carer position; blood play only with healing and no excess damage; breath play within safe limits; collars as contextual roleplay of ownership; consent contextual and revisable.

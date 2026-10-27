@@ -90,3 +90,6 @@ Chunk references are `<number> <date>` (see the note in `00_CALLBACK_KNOWLEDGE_B
 
 ## Addition — ALT-SYNC-20261027-051
 | Umbra's completed "Yes · No · Maybe" form | `reference/Umbra_Yes_No_Maybe_Private_Preferences.md`; `character_sheets/current/Umbra_Character_Sheet.md` | `076 20261024`, `078 20261025` | owner-supplied file `Umbra_YesNoMaybe.odt` (27 Oct); scene `TX-ASC-20261024-005` shard-002 msgs 0101–0199 | Restricted private reference; owner-authored in Umbra's voice. |
+
+## Addition — ALT-SYNC-20261027-052
+| Phill's completed "Yes · No · Maybe" form | `reference/Phill_Yes_No_Maybe_Private_Preferences.md`; `character_sheets/current/Phill_Character_Sheet.md` | `076 20261024` | owner-supplied `Phill_YesNoMaybe.odt`; scene `TX-ASC-20261024-005` shard-002 msgs 0101–0199 | Restricted private reference; owner-authored. |
