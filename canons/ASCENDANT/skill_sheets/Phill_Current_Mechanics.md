@@ -9,7 +9,7 @@
 ## Current high-value snapshot
 
 - Confirmed Transcendences: **9**.
-- Stable demonstrated concurrent cognition: **1,024 cognitive threads**.
+- Stable demonstrated concurrent cognition: **1,024 cognitive threads**. *(Superseded 27 October, `ALT-SYNC-20261027-046`: comfortable capacity is now 2,048 threads, each about twice as fast; 1,024 was his earlier comfortable configuration.)*
 - Current System title added in the latest arc: **`[Cuddlebound]`**.
 - Current Vex-chat display identity: **🦊** (presentation identity, not a combat mechanic).
 
@@ -30,7 +30,7 @@ Classification: **title only**. It did not create a new skill, Transcendence, le
 
 - `[Stride Through Cause and Connection]` is current and is Phill's **ninth confirmed Transcendence** according to current File 02/current ASCENDANT canon.
 - `[Instincts of the Unwritten Hunt]` remains current as the **eighth confirmed Transcendence**; do not accidentally replace/erase it when updating later evolution text.
-- Phill's 1,024-thread state is a demonstrated stable operating point. Do not silently reinterpret it as an infinite or absolute ceiling/floor beyond what File 02 says.
+- Phill's 1,024-thread state is a demonstrated stable operating point. Do not silently reinterpret it as an infinite or absolute ceiling/floor beyond what File 02 says. *(Superseded 27 October, `ALT-SYNC-20261027-046`: comfortable capacity is now 2,048 threads, each about twice as fast; 1,024 was his earlier comfortable configuration.)*
 - The transcript's extensive temporal/causal experiments are source evidence for how existing skills interact; they do not automatically create a new named System skill without a System notification/explicit canon entry.
 
 ## Safety against drift
@@ -53,7 +53,7 @@ Do not infer mechanics from descriptive prose when File 02 has an explicit value
 ## ALT-SYNC-20261027-043 additions
 - **Memory seal:** currently released (reversible, temporary); see `07b_Mechanics_Reference.md`.
 - **Shadow skin:** living-shadow covering from Realm resonance; can sit under or over his armour; resonant voice. Observed behaviour only, no System skill name.
-- **Thread relay to Umbra:** 1,000 of his 1,024 threads can be lent to a consenting partner as a compartmentalised relay; capability does not imply permission.
+- **Thread relay to Umbra:** 1,000 of his threads (1,024 at the time) can be lent to a consenting partner as a compartmentalised relay; capability does not imply permission.
 - **[Shadowed Assembly]** is LEGENDARY (upgraded from ANCIENT on building the Shadownet translator; `ALT-SYNC-20261027-044`).
 
 ## ALT-SYNC-20261027-046 additions

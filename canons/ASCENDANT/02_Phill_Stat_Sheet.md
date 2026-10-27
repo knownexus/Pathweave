@@ -117,7 +117,7 @@ Where sources disagree on an intermediate value, the disagreement is noted rathe
 ### 1.3 Transcendent abilities (confirmed count: 9 — [Precognative Analysis] sixth; [Wounds the Soul Remembers] seventh; [Instincts of the Unwritten Hunt] eighth; [Stride Through Cause and Connection] ninth)
 
 #### ALT Current Mechanical Update — ALT-SYNC-20261010-009
-- Confirmed Transcendences remain **9**; stable demonstrated cognition remains **1,024 concurrent threads**.
+- Confirmed Transcendences remain **9**; stable demonstrated cognition remains **1,024 concurrent threads**. *(Superseded 27 October, `ALT-SYNC-20261027-046`: comfortable capacity is now 2,048 threads, each about twice as fast; 1,024 was his earlier comfortable configuration.)*
 - **Title earned: `[Cuddlebound]`** — +5% comfort gained from consensual physical affection; minor resistance to discomfort from remaining in the same position for extended periods while cuddling; those sharing a strong mutual bond find it slightly easier to tell when Phill needs affection rather than advice. Bonus `[Solidarity in Suffering]` fulfilled. Title only; no other progression attached.
 
 
@@ -704,7 +704,7 @@ loor-95 timeskip progression: Class **349**, Profession **343**, Race **346**.
 - `[Precognative Analysis]` delivered a concrete 15-second result incorporating Aeon's later safe stasis attempt to falsify it; the delivered facts remained true. This reinforces prediction as information rather than choice-authority/compulsion and later temporal manipulation as part of realized history.
 
 ### ALT-SYNC-20261009-008 — cognition / Shroud / alchemy currentization
-- Current stable demonstrated cognitive capacity is **1,024 concurrent threads**, superseding the earlier 512 stable point; no System progression event accompanied it.
+- Current stable demonstrated cognitive capacity is **1,024 concurrent threads**, superseding the earlier 512 stable point; no System progression event accompanied it. *(Superseded 27 October, `ALT-SYNC-20261027-046`: comfortable capacity is now 2,048 threads, each about twice as fast; 1,024 was his earlier comfortable configuration.)*
 - Manual cognitive-illusion technique uses accelerated concurrent thought threads as a medium; it is not time dilation, does not puppet choices, is not a System skill, and is not generalized to Eve/Nevermore. Phill's Path oath bars use on friends outside agreed situations.
 - Shroud can be used as the presentation endpoint for Record-view attempts while Phill severs its direct connection to himself; this changes access/presentation, not underlying Records.
 - Several weeks of first-principles alchemy produced learned methodology and basic mana-potion formulation competence, but no new System alchemy skill/profession evolution/level/title/rarity.
@@ -796,7 +796,7 @@ Promoted from `ALT-INDEX-20261020-002` F004–F005 (`TX-ASC-20261019-026`). Quot
 
 ## Currentization note — ALT-SYNC-20261027-043
 
-Between 22 and 27 October no Race, Class, Profession, attribute, Transcendence-count, equipment or 1,024-thread change is established. Demonstrated-capability detail (shadow skin, shadow-connection travel, thread relay, combat models, memory-seal release) is recorded in `07b_Mechanics_Reference.md` under ALT-SYNC-20261027-043 and is not a stat change. [Shadowed Assembly] is now recorded as LEGENDARY (upgraded from ANCIENT, `ALT-SYNC-20261027-044`). Phill's memories and abilities are currently **unsealed** (Umbra released the temporary seal, `TX-ASC-20261027-002`).
+Between 22 and 27 October no Race, Class, Profession, attribute, Transcendence-count, or equipment change is established (the thread count did change; see below). Demonstrated-capability detail (shadow skin, shadow-connection travel, thread relay, combat models, memory-seal release) is recorded in `07b_Mechanics_Reference.md` under ALT-SYNC-20261027-043 and is not a stat change. [Shadowed Assembly] is now recorded as LEGENDARY (upgraded from ANCIENT, `ALT-SYNC-20261027-044`). Phill's memories and abilities are currently **unsealed** (Umbra released the temporary seal, `TX-ASC-20261027-002`).
 
 ## Currentization note — ALT-SYNC-20261027-046
 
