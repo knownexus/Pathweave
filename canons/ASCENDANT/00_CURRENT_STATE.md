@@ -3,7 +3,7 @@
 **BRANCH GUARD:** ASCENDANT persistent canon only. Never use this state to update ROOT.
 
 **Current checkpoint:** `ALT-CP-20261022-030`  
-**Latest sync attempt:** `ALT-SYNC-20261027-054` — `PARTIAL` (all discovery entries promoted; coverage repairs remain)  
+**Latest sync attempt:** `ALT-SYNC-20261027-055` — `PARTIAL` (all discovery entries promoted; coverage repairs remain)  
 **Last complete safe-canon sync:** `ALT-SYNC-20261022-033`  
 **Provisional endpoint (sync-derived, NOT a verified checkpoint):** the end of `TX-ASC-20261027-011`, below. Ground it with a real `[[checkpoint]]` from the live chat.  
 **Scene status:** paused OOC by `[[sync]]`; do not advance the story as part of maintenance.  
@@ -22,6 +22,7 @@ The four covers are the same people, not new characters. Each cover has its own 
 
 - **Dialogue** in public uses the covers. **Narration** may use real names now that Phill knows them, but must never let "Jake" be ambiguous: when both could be meant, write "Charlie (Jake Thayne)" or "Jake (Phill)".
 - Jake Thayne and Caleb are biological brothers; Phill is their chosen brother. **Thread Phill** is Phill's contingency projection, not a separate person.
+- **"Umby"** (Phill's nickname for Umbra) is established and accepted since 16 Oct, re-affirmed 22 Oct; Phill only, private by default; never treat it as new or unconfirmed (`07a`).
 - Phill chose all four aliases. His guesses about why (Elias from a book antagonist, Vierna because it sounded pretty) are unconfirmed hypotheses.
 
 ## Exact present endpoint (provisional)

@@ -495,7 +495,7 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 - In the forest Phill found a stream and a carved signpost pointing downstream to Millford, 6 km, and heard wooden wheels on a possible road. (`TX-ASC-20261022-001` msgs 0423–0424)
 - Phill's real workshop at Mira's home holds many weapons, made for himself and people he cares about; Mira states he was always a crafter but never only a crafter. (`TX-ASC-20261022-001` msgs 0467–0468)
 - New nickname: Phill calls Umbra "my mistress of cuddles". Umbra says the title is Phill's alone to use; Jake Thayne answers with "Your Snuggliness", and Umbra steals the top slice of his sandwich with a shadow tendril. (`TX-ASC-20261022-001` msgs 0645–0646)
-- Umbra's private nickname from Phill is "Umby"; she allowed restricted Phill to use it (in private). (`TX-ASC-20261022-001` msgs 0897–0900)
+- **Umby** — Umbra's established, accepted private nickname from Phill (accepted 16 Oct; re-affirmed to restricted Phill 22 Oct, `TX-ASC-20261022-001` msgs 0892–0902). Phill only; never new or unconfirmed (`07a`).
 - Running joke: House Duckington ("Charlie Duckington", "Lord Jake Duckington"; Eli's coat of arms of two ducks and a loaf of bread). Charlie's threatened surname "Quack" backfired, and Vi now calls Jake (Phill) "Jake Quack" / "Lord Quack". (`TX-ASC-20261022-001` msgs 0996–1000)
 
 ## ASCENDANT Glossary Additions — ALT-SYNC-20261027-043 (22–27 October)

@@ -4,7 +4,7 @@
 
 ## Current status — `ALT-SYNC-20261022-033`; days 2–3 added by `ALT-SYNC-20261027-043` (section 8)
 
-- Restricted Phill now knows Vi is Umbra (`TX-ASC-20261022-001` msg 0432 onward). In private they use real names; "Umby" is her private nickname from Phill, allowed to restricted Phill in private (msgs 0897–0900).
+- Restricted Phill now knows Vi is Umbra (`TX-ASC-20261022-001` msg 0432 onward). In private they use real names; "Umby" is her established private nickname from Phill (accepted 16 Oct), re-affirmed to restricted Phill in private (msgs 0892–0902); not new.
 - She likes being Vi: a student without everyone watching the Mistress of Shadows (msgs 0593–0594, 0655–0656). No founder privilege.
 - Classes attended: observation (morning, paired with Jake as observer/recorder) and movement (afternoon; ran the obstacle course clean).
 
