@@ -231,3 +231,6 @@ Cover-layer facts from the owner-designated canonical transcript, in story order
 - **Self-defence class:** with combat skills, memories and instincts sealed he drilled balance and safe falling and partnered Vi; the Autumn Sparring Tournament notice (Saturday 7 November) interests the four (`TX-ASC-20261027-001`). Another trainee watched the terrace waltz demo, to whom he said he used to dance.
 - **Memory seal released** at the end of day 3 by Umbra in a courtyard; Phill left the Academy for the Court. His Jake persona resumes when the seal is re-applied (`TX-ASC-20261027-002`).
 - **Bleedover guards:** Tessa knows only that Jake is committed to Vi; she does not know Phill, Umbra, the Court meetings, the memory release, Owlbra's identity or Vi's disguise. Do not let Jake's Academy persona carry Phill's Court plans.
+
+## 9. Return to the cover — ALT-SYNC-20261027-046
+- At the end of day 3 (27 October) Phill planned to re-apply the memory restriction before returning to the Academy as Jake the next morning. His accumulated gains stay; knowledge, instincts, techniques and autobiographical context are suppressed; the outward expression of his ambient presence must also be suppressed so Jake does not lean on others. Jake should not know about the Court trial, the causal-rejection work or the 2,048 threads. (`TX-ASC-20261027-011` msgs 0040–0051.)

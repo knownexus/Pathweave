@@ -137,3 +137,7 @@ Phill remains user-controlled for meaningful decisions, and cognition expands pr
 - 1,024 threads: hundreds track muscle and tendons (Phill's figure 310), 12 hold surroundings (target, near-field directions, floor, ceiling, corridor, three scanning for threats), one standing thread asks whether he has the **right** to do something and nothing is approved until it says yes, and at least one always dissents. He can assign threads to run combat models (Blue began as one) and set threads against each other (used when deciding on Aeon as patron).
 - He can lend 1,000 threads to a consenting partner as a relay; her thoughts stay separate, his memories stay private; speed and conative-skill extension are narrated as a temporary overlay, not a transfer.
 - His introduction meeting used about 20 threads.
+
+## ALT-SYNC-20261027-046 additions (`TX-ASC-20261027-011`)
+- Comfortable capacity tested to **2,048 threads**: first faint resistance near 1,300, mild strain around 1,350–1,600; each thread about twice as fast, about four times the practical throughput; a single thread would be unpleasant but probably survivable. Only Eve knew 1,024 was not his maximum.
+- Up to 1,000 threads map a full state snapshot (blood, mana, muscle, organs, neurological state, soulshape); a thread cluster handles fatigue refresh while the rest work on the task. Phill's threads are internal and invisible to other characters (owner correction).

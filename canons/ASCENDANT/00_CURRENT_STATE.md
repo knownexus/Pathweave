@@ -3,11 +3,11 @@
 **BRANCH GUARD:** ASCENDANT persistent canon only. Never use this state to update ROOT.
 
 **Current checkpoint:** `ALT-CP-20261022-030`  
-**Latest sync attempt:** `ALT-SYNC-20261027-045` — `PARTIAL` (all discovery entries promoted; coverage repairs remain)  
+**Latest sync attempt:** `ALT-SYNC-20261027-046` — `PARTIAL` (all discovery entries promoted; coverage repairs remain)  
 **Last complete safe-canon sync:** `ALT-SYNC-20261022-033`  
-**Provisional endpoint (sync-derived, NOT a verified checkpoint):** the end of `TX-ASC-20261027-006`, below. Ground it with a real `[[checkpoint]]` from the live chat.  
+**Provisional endpoint (sync-derived, NOT a verified checkpoint):** the end of `TX-ASC-20261027-011`, below. Ground it with a real `[[checkpoint]]` from the live chat.  
 **Scene status:** paused OOC by `[[sync]]`; do not advance the story as part of maintenance.  
-**Transcript capture:** `TX-ASC-20261022-001` (msgs 1–1004) is the exact source to the 22 October corridor endpoint; `TX-ASC-20261022-002` through `TX-ASC-20261027-006` (all indexed, callback chunks to `096`) carry the story after it.
+**Transcript capture:** `TX-ASC-20261022-001` (msgs 1–1004) is the exact source to the 22 October corridor endpoint; `TX-ASC-20261022-002` through `TX-ASC-20261027-011` (all indexed, callback chunks to `101`) carry the story after it.
 
 ## Names — read before writing any Academy scene
 
@@ -26,15 +26,15 @@ The four covers are the same people, not new characters. Each cover has its own 
 
 ## Exact present endpoint (provisional)
 
-**When/where:** the afternoon of the second Academy day, in the Court of Shadows' senior meeting chamber in Umbra's Court, at the start of a senior-staff meeting. The 22 October corridor endpoint and the breakfast table are superseded.
+**When/where:** night of the second Academy day, in Umbra's private rooms in her Court residence (Phill teleported them onto her bed). The Court meetings and the day in the medical wing are over. The earlier endpoints (corridor, breakfast, senior chamber) are superseded.
 
-**Who:** Umbra (her own appearance; the Vi disguise is dropped) seated at the head of the table; Phill (**memories and abilities unsealed**; combat armour and weapons worn, shadow skin retracted into ordinary clothing, his shadow-resonance voice available) standing or seated beside her in a stoic, professional manner; Court senior officials around the table; an administrator. Jake (Charlie) and Caleb (Eli) are at the Academy and do not know about the restoration or the meeting.
+**Who:** Phill (memories and abilities currently **unsealed**; undressed to rest by Umbra, arms round her) and Umbra (her own appearance) in bed. Nobody else. Villy has left; he was a guest for most of the day. Thread Phill is not active. Ori is with Phill in his shadow skin.
 
-**What is happening:** the second senior meeting is well advanced. Phill has described his review process (set out issues, check with the policy's authors, escalate conventionally, never compel cooperation; he will step down gladly if he finds nothing), his test for changing a policy (risk to operative welfare or unjustifiable waste, otherwise cost-benefit), and his process if Umbra or senior staff are at fault. Asked how he would protect people who vote against Umbra, he said he could not guarantee it; Umbra agreed and asked for proposals to let senior leadership including her be challenged safely. She then introduced the **Office of the Arbiter** to the officials as a separate proposal, and Phill outlined it (outside the normal chain, formal responses and tracked corrective action, an oversight board that can suspend by two-thirds, fair selection). The senior official asked whether the three-month trial runs under existing administration with a possible later transfer to an Arbiter office, or must wait for that office. Umbra said the trial must not become a back door and **gave Phill the floor**; his answer is next. No decision on either proposal.
+**What is happening:** they are talking before sleep. Phill has just told Umbra his thread count is **not 1,024**: it was only his last comfortably sustained configuration, only Eve knew, and testing now shows first faint resistance near 1,300, mild strain around 1,350–1,600 and a comfortable **2,048 threads**, each about twice as fast (about four times the practical throughput; one thread would now be unpleasant but probably survivable). Umbra's last line: "You are going to be very strange at school tomorrow." Next, he plans to **re-block his memories** so he can go back to the Academy as Jake in the morning; Umbra will keep his gains (soul tempering, cognition, causal growth) and suppress knowledge, instincts, techniques and the outward expression of his new ambient presence, so Jake does not lean on those around him; he reserves the right to work it out again. Phill's reply and the re-block are next.
 
-**Earlier today:** after breakfast and the self-defence class (all four friends are novices; the Autumn Sparring Tournament on Saturday 7 November was noticed), Umbra released Phill's seal; the first senior meeting (Phill's interview) went well, with formal terms to follow; they sketched an Office of the Arbiter (proposal, separate from the trial); they experimented with shadow-connection travel and a Realm passage Umbra built herself; Phill lent Umbra 1,000 threads for a short time and offered a Blue match after the meeting. Umbra has dropped the Vi disguise; the Academy covers continue for Jake (Charlie) and Caleb (Eli), and Phill resumes his Jake persona when he returns.
+**Today at the Court (full detail in canon files):** the second senior meeting ended well (trial approved in principle; Shadow Adviser is a personal designation; Arbiter office to a separate working session; aware-shadow working group; Shadownet controlled testing; a chess game with a senior official). After he booped her nose Umbra chased him through the Court and they spared in a courtyard before about twenty operatives (his collar and her reversal); the operatives learned he is C-grade, has nine Transcendent abilities, is dating Umbra, Artemis and Nevermore and is friends with several Primordials. Villy visited as an invited guest, helped test causal containment and, in the medical wing, Phill's new **causal rejection** (severing the connection that keeps an injury true, tested on himself including an amputation) and a modular **save state**; Villy trained him with graduated soul pressure for hours (new title [The Soul That Refused to Tire]; Villy now rates his passive spiritual resistance mid A-grade). He can restore mana, stamina and fatigue by importing only that part of his saved state and therefore does not tire.
 
-**Recent changes since 22 October (full detail in canon files):** Tessa (Block Four, 2nd floor) was told Phill is committed to Vi and accepted; she likes Jake privately. The group will not reveal Umbra as Owlbra. Umbra offered a private Shadow Adviser role; the trial and an Arbiter office are separate Court proposals; Ori and Vey joined Shadowchat; Phill built the Shadownet translator.
+**Recent changes since 22 October (full detail in canon files):** Tessa (Block Four, 2nd floor) was told Phill is committed to Vi and accepted; she likes Jake privately. The group will not reveal Umbra as Owlbra. Ori and Vey joined Shadowchat; Phill built the Shadownet translator ([Shadowed Assembly] upgraded to Legendary). Phill told Umbra about his personal authority and thread architecture.
 
 ## Exercise state (partly superseded)
 
@@ -59,19 +59,19 @@ Fuller cover detail: `character_sheets/covers/`.
 
 ## Open threads
 
-- **Current meeting:** whether the trial proceeds under existing administration or waits for the Arbiter office; the Arbiter proposal's board, threshold and powers; safeguards for challenging senior leadership including Umbra; the separate Shadow Adviser role; Court policy on aware shadows; Shadownet testing.
-- Academy: sparring tournament (Saturday 7 November, registration closes Wednesday 4 November, supervised assessment); Tessa (lesson with Phill, must not learn Vi or Owlbra's identity); old-courtyard markings; kitchen-coordinator approval; Charlie's potatoes.
-- Phill: re-blocking his memories later; the Blue match offer to Umbra; Umbra's offered authority lessons.
+- **Court:** formal terms for the Operational Review Associate trial; Arbiter working session; Shadow Adviser designation to be documented and disclosed; aware-shadow principles and working group; controlled Shadownet testing; chess with a senior official; a first assignment alongside an experienced officer.
+- **Phill:** memory re-block tonight with the ambient presence suppressed; medical-wing training and occasional field-medic duty; the "Phill timeout box" Villy is to design; limits of save state, mana and cognitive load not found; Umbra's offered Blue match.
+- **Academy:** sparring tournament (Saturday 7 November, registration closes Wednesday 4 November, supervised assessment); Tessa (lesson with Phill, must not learn Vi or Owlbra's identity); old-courtyard markings; kitchen-coordinator approval; Jake, Caleb and Umbra's skills stay sealed.
 - Revenge coalitions against Phill: **Mira + Novi** and **Art + Artemis**; matching enchanted pajamas; Charlie's duck discovery (may have occurred; not recorded); Irish-dance date; recurring cuddle appointment.
 
 ## Still-open maintenance boundaries
 
 - The coverage-repair gaps (`GAP-ASC-20261018-001`, `-002`, `GAP-ASC-20261019-001`/`-002`, `GAP-ASC-20261021-001`, `GAP-ASC-20261022-001` and the older ones) stay unresolved unless an exact authorized source repairs them; never reconstruct their wording.
 - `TX-ASC-20261022-001` lacks some assistant replies; do not reconstruct them.
-- The Court meeting detail was drawn from transcripts, not a live checkpoint; the last message may differ from the chat.
+- The Court, courtyard and medical-wing detail was drawn from transcripts, not a live checkpoint; the last message may differ from the chat.
 - `CAP-ASC-20261025-000043`'s receipt reports partial coverage and overlaps `TX-ASC-20261025-007`; the export is the fuller source.
 - The semantic-index backlog is empty.
 
 ## Resume instruction
 
-Resume mid-meeting in the Court's senior chamber: Phill has the floor to answer whether the trial runs under existing administration or waits for the Arbiter office. This endpoint was derived from transcripts, not saved from the live chat: if the chat shows a later point, trust the chat and run `[[checkpoint]]`.
+Resume in Umbra's bed at night: Phill is about to answer her "You are going to be very strange at school tomorrow" and have his memories re-blocked for the Academy. This endpoint was derived from transcripts, not saved from the live chat: if the chat shows a later point, trust the chat and run `[[checkpoint]]`.

@@ -99,3 +99,8 @@ Apply the current Character Bible and Relationship Map identity/relationship loc
 
 ## Currentization — ALT-SYNC-20261027-044
 - [Shadowed Assembly] upgraded from ANCIENT to LEGENDARY on building the Shadownet translator (owner-confirmed, `TX-ASC-20261025-003`); see File 02 and `07b_Mechanics_Reference.md`.
+
+## Currentization — ALT-SYNC-20261027-046 (27 October)
+- Cognition 2,048 comfortable threads; title [The Soul That Refused to Tire]; authority with a trace of causality; Villy rates his passive spiritual resistance solid to mid A-grade (benchmark). Memories are released; re-block planned the same night, keeping the gains and suppressing his ambient presence while Jake.
+- Court: second senior meeting approved the Operational Review Associate trial in principle; Shadow Adviser recognised as a personal designation; Arbiter proposal to a separate working session; chess game with a senior official to be arranged.
+- Medical wing: tested causal rejection on himself and plans to train with the Court's healers and volunteer as an occasional field medic.

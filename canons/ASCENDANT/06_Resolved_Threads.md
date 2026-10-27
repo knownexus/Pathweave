@@ -333,3 +333,8 @@ Exact normalized package `TX-ASC-20261015-001` supplies the previously missing C
 - **Tessa's one-on-one "walk" ambiguity:** resolved; Phill told her kindly he is committed to Vi; Tessa accepted (`TX-ASC-20261024-004`).
 - **Tessa's training/group hangout invitations:** the group hangout became the Block Four pool night (`TX-ASC-20261024-004`); her planned lesson with Phill remains open.
 - **Umbra and Phill's role-play recruit exercise:** concluded (`TX-ASC-20261025-005`).
+
+## ALT-SYNC-20261027-046 — resolved on 27 October
+- **Second senior meeting:** concluded; the trial was approved in principle; the Shadow Adviser ambiguity was resolved (personal designation, not an office) and is to be disclosed to the senior group.
+- **Phill's memory restriction:** released earlier (see `ALT-SYNC-20261027-042`); re-block planned for the night of 27 October.
+- **Villy's "new assessment" offer:** Villy visited and gave one (mid A-grade passive resistance).

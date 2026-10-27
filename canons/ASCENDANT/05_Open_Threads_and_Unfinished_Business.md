@@ -735,3 +735,15 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 ## Second senior meeting — update ALT-SYNC-20261027-045
 - **Operational Review Associate trial:** still undecided; an official asked whether it should run under existing administration with a possible later transfer to an Arbiter office, or wait for that office; Phill's answer is the next beat. Umbra will not let the trial become a back door.
 - **Office of the Arbiter:** now presented to the senior officials (not just sketched); open questions: board selection and removal, two-thirds suspension threshold, which powers belong to the Arbiter, the board and existing authorities, and how leadership including Umbra can be challenged without retaliation (Umbra asked for proposals, separate from Phill's appointment). `TX-ASC-20261027-006` msgs 0001–0016.
+
+## Court roles, medical work and Phill's abilities — ALT-SYNC-20261027-046
+- **Trial terms:** Operational Review Associate trial approved in principle; draft terms, administrative approval and a first assignment alongside an experienced officer are pending. Supersedes "mid-discussion" in `ALT-SYNC-20261027-045`.
+- **Arbiter office:** to a separate working session (board selection, powers, threshold, leadership accountability including Umbra) — not started.
+- **Shadow Adviser:** recognised personal designation to be documented and disclosed to the senior group; seal commissioning pending.
+- **Aware shadows:** working group and principles (voluntary participation, environmental accommodation, training others to communicate, Ori's motion language); controlled Shadownet testing with a continuous confidence display.
+- **Chess:** Phill vs a senior official, availability to be sent.
+- **Medical wing:** formal testing of causal rejection (organ damage and systemic conditions next; true death not to be tested next), training with the healers, occasional field-medic deployment with integration rules.
+- **Phill timeout box:** Villy to design it; Phill to try to escape; terms agreed.
+- **Memory re-block:** planned before the Academy tomorrow; keep gains, suppress ambient presence expression; he reserves the right to work it out again.
+- **Villy's new assessment:** invited again if Phill asks and Umbra allows (guest terms only).
+- **Unlimited-limit tests:** save-state, mana restoration and cognitive load limits not found; keep testing.

@@ -294,7 +294,8 @@ these are conservative mechanical deltas from ALT-CP-20261004-003. The checkpoin
 | [Perfect Evolution (D-grade)] | +220 all attributes (embedded in baseline). |  
 | [Evolution (C-grade)] | Established C-grade evolution title (not Perfect Evolution). |  
 | [Transcendent] | Reflects Transcendent attainment. |  
-| [Myth Originator] | For bringing a Mythical-rarity weapon into existence while D-grade. |  
+| [Myth Originator] | For bringing a Mythical-rarity weapon into existence while D-grade. |
+| [The Soul That Refused to Tire] | Increased resistance to spiritual fatigue; improved efficiency adapting to sustained, non-destructive spiritual strain; recovery from spiritual exhaustion moderately improved; beneficial soul-tempering adaptations less likely to be diminished by restoratives that remove fatigue without restoring the underlying soul-state. Earned 27 October under Villy's graduated soul-pressure training (`TX-ASC-20261027-010` msg 0049). |  
 | [Nevermore All-Star Challenger] | +300 all stats, +5% all stats. Occupies the current Nevermore Challenge Dungeon title slot. |  
 | [Crafter of the Unique] | Record-based; numeric reward unspecified. |  
 | [Scion of Desolation] | Record-based; numeric reward unspecified. |  
@@ -796,3 +797,10 @@ Promoted from `ALT-INDEX-20261020-002` F004–F005 (`TX-ASC-20261019-026`). Quot
 ## Currentization note — ALT-SYNC-20261027-043
 
 Between 22 and 27 October no Race, Class, Profession, attribute, Transcendence-count, equipment or 1,024-thread change is established. Demonstrated-capability detail (shadow skin, shadow-connection travel, thread relay, combat models, memory-seal release) is recorded in `07b_Mechanics_Reference.md` under ALT-SYNC-20261027-043 and is not a stat change. [Shadowed Assembly] is now recorded as LEGENDARY (upgraded from ANCIENT, `ALT-SYNC-20261027-044`). Phill's memories and abilities are currently **unsealed** (Umbra released the temporary seal, `TX-ASC-20261027-002`).
+
+## Currentization note — ALT-SYNC-20261027-046
+
+- **Cognition:** comfortable thread capacity is now **2,048 threads**, each roughly twice as fast as before (tested 27 October, `TX-ASC-20261027-011`); the earlier "1,024 stable" statements above were his last comfortably sustained configuration, not a maximum. No Transcendence-count change (9).
+- **Title earned:** [The Soul That Refused to Tire] (row added to 1.6).
+- **Authority:** gained a trace of causality; observed behaviour (causal rejection, save state, mana and fatigue refresh) is in `07b_Mechanics_Reference.md` under ALT-SYNC-20261027-046. No Race/Class/Profession level, attribute or equipment change is established.
+- **Passive spiritual resistance:** Villy estimates solid to mid A-grade after the training (benchmark only, not a grade change; Phill remains B-grade Human in the sheet).

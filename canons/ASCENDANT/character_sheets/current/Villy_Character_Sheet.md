@@ -54,3 +54,8 @@ Never have Villy casually expose protected Bloodline/private-memory details mere
 ## CP022 portrayal correction
 
 Phill discarded the first generated Villy arrival; the corrected replay controls. Villy has never established “brat” as a form of address for Phill. See Files 01 and 08 and `ALT-CP-20261018-022`.
+
+## Currentization — ALT-SYNC-20261027-046 (27 October)
+- Visited the Court of Shadows as an invited guest of Phill (Umbra approved: no unrestricted access, no snooping), arriving by Vex request and staying most of a day. Court operatives know him as the Malefic Viper; the nickname "Villy" is used only by Phill and Jake.
+- Helped test Phill's damage negation, discussed containing his causal movement, agreed to design a "Phill timeout box" (Phill may try to escape; Villy may occasionally use it if he cannot), supervised causal-rejection tests in the Court medical wing, and trained Phill with graduated non-destructive soul pressure for hours (title [The Soul That Refused to Tire]; benchmark: good B-grade to mid A-grade passive spiritual resistance). Confirmed Jake once tested a health potion by repeated self-injury, and that he was the primordial who watched Phill and Jake's brutal training fight (Phill's "intervention" after Jake accepted losing as foregone).
+- Corrections: Villy is not awkward about Phill and Umbra's affection; and operatives cannot know of the "silly silly snake" incident (`TX-ASC-20261027-008` msg 0112).

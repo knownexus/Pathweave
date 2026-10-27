@@ -55,3 +55,9 @@ Do not infer mechanics from descriptive prose when File 02 has an explicit value
 - **Shadow skin:** living-shadow covering from Realm resonance; can sit under or over his armour; resonant voice. Observed behaviour only, no System skill name.
 - **Thread relay to Umbra:** 1,000 of his 1,024 threads can be lent to a consenting partner as a compartmentalised relay; capability does not imply permission.
 - **[Shadowed Assembly]** is LEGENDARY (upgraded from ANCIENT on building the Shadownet translator; `ALT-SYNC-20261027-044`).
+
+## ALT-SYNC-20261027-046 additions
+- **Cognition:** 2,048 comfortable threads, each roughly twice as fast (supersedes the 1,024 anchor above; 1,024 was a prior comfortable configuration).
+- **Title:** [The Soul That Refused to Tire].
+- **Authority:** trace of causality; causal rejection, modular save state, mana/stamina/fatigue refresh and passive ambient presence are observed behaviours, not System skills (see `07b_Mechanics_Reference.md`).
+- **Memory seal:** currently released; re-block planned, preserving gains and suppressing expression of his ambient presence.
