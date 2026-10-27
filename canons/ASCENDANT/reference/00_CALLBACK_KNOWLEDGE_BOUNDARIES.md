@@ -68,3 +68,9 @@ Chunk references are `<number> <date>`: callback files `057`–`061` exist for b
 | Villy's visit and soul-pressure training — `098`, `100 20261027` | **Scene participants:** Phill, Umbra, Villy, the senior healer and medics; Villy's guest terms apply (no unrestricted access). |
 | Causal rejection / save state / thread capacity — `099`–`101 20261027` | **Phill-restricted detail:** Umbra, Villy and medical staff saw effects; only Umbra (and Eve for the thread count) know 2,048 threads; other characters cannot see his cognitive threads. |
 | Memory re-block plan — `101 20261027` | Phill and Umbra only. |
+
+## Addition — ALT-SYNC-20261027-047
+
+| Callback | Guard |
+|---|---|
+| Thread speed doubling and the causal techniques — `099`–`101 20261027` | The speed (every thread) and the capacity survive the memory re-block; the knowledge of **how and why** the speed increased is suppressed (owner ruling): Jake does not know. Per Umbra's re-block plan, knowledge of the techniques also stays suppressed. |

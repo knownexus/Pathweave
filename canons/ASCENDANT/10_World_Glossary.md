@@ -522,3 +522,7 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 - **Phill timeout box** — Villy's proposed containment for Phill; see `07b_Mechanics_Reference.md`. (`TX-ASC-20261027-008`)
 - **Participation** (aware shadows) — wording the senior officials chose instead of "deployment" for voluntary shadow involvement. (`TX-ASC-20261027-007`)
 - **Medical wing** — the Court's medical facility where Phill's causal rejection is tested under a senior healer. (`TX-ASC-20261027-009`)
+
+## Glossary note — ALT-SYNC-20261027-047
+- **Thread speed** — every one of Phill's threads is about twice as fast as before 27 October; survives the memory re-block (the knowledge of how and why does not). (Owner ruling.)
+- **Causal rejection / save state** — full extent in `skill_sheets/Phill_Causal_Rejection_and_Save_State.md`.

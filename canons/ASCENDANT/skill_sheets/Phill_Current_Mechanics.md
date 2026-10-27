@@ -61,3 +61,6 @@ Do not infer mechanics from descriptive prose when File 02 has an explicit value
 - **Title:** [The Soul That Refused to Tire].
 - **Authority:** trace of causality; causal rejection, modular save state, mana/stamina/fatigue refresh and passive ambient presence are observed behaviours, not System skills (see `07b_Mechanics_Reference.md`).
 - **Memory seal:** currently released; re-block planned, preserving gains and suppressing expression of his ambient presence.
+
+## ALT-SYNC-20261027-047 owner rulings
+- Thread speed doubling applies to every thread and survives the memory re-block; knowledge of how and why it increased does not. Extent of causal rejection and the save state: `Phill_Causal_Rejection_and_Save_State.md`.

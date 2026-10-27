@@ -153,4 +153,3 @@ Like Section 2, this is **not a question Phill can answer**. It is a documented 
 - Where is the limit of causal rejection (true death, organ removal, other people's injuries without consent)?
 - What will the medical wing's integration rules be, and when does Phill's training start?
 - What did Phill's authority gain (a trace of causality) change in its resistance or scope?
-- Does the doubled thread speed (2,048 threads, each about twice as fast) apply to every thread or only to those carrying active load, and does it hold after the memory re-block?

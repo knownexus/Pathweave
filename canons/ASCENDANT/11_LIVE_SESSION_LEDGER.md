@@ -11,7 +11,7 @@
 - Parent fork: ROOT (legacy `MAIN`) at `CP-20261002-004 / SYNC-20261002-003`
 - Last checkpoint ID: `ALT-CP-20261022-030`
 - Last successful **complete** safe-canon sync ID: `ALT-SYNC-20261022-033`
-- Latest sync attempt: `ALT-SYNC-20261027-046` (`PARTIAL — all discovery entries promoted, mirrors and indexes currentized; only coverage repairs remain`)
+- Latest sync attempt: `ALT-SYNC-20261027-047` (`PARTIAL — all discovery entries promoted, mirrors and indexes currentized; only coverage repairs remain`)
 - Next checkpoint sequence: `031`
 - Pending/PARTIAL ASCENDANT checkpoints: `0`
 - Pending coverage-repair items tracked by ledger: `10`
@@ -179,3 +179,6 @@ The older pending coverage repairs `ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVE
 
 ## ALT-SYNC-20261027-046 — "Refresh canon status" export indexed and promoted
 **Status:** PARTIAL; no story advancement or checkpoint. Imported the five-part export (`TX-ASC-20261027-007`–`011`, 734 messages), indexed all five (chunks 097–101, `ALT-INDEX-20261027-008`–`012`), promoted to Relationship Map, Character Bible, Timeline, Open Threads, resolved/corrections/questions, glossary, 07b, File 02 (title, 2,048 threads), skill sheets, Phill/Umbra/Villy/Jake mirrors, Jake cover, callback guards and provenance map, added `FIGHT-ASC-0189`–`0192`, and moved the provisional endpoint. Promotion drew on a digest of all messages plus full reads of the key passages, not a line-by-line reread. **Left PENDING:** coverage repairs only.
+
+## ALT-SYNC-20261027-047 — extent of causal rejection and save state; thread rulings
+**Status:** PARTIAL; no story advancement or checkpoint. Owner added: every thread is about twice as fast, it survives the memory re-block, and the knowledge of how and why it increased does not. Recorded the full extent (mechanism, difficulty, consent effects, tested range, untested limits) of causal rejection and the modular save state in the new `skill_sheets/Phill_Causal_Rejection_and_Save_State.md`, with rulings in File 02, `07b`, both Phill skill sheets, the Phill mirror, Jake's cover, glossary, callback guard, open questions and state. **Left PENDING:** coverage repairs only.

@@ -141,3 +141,6 @@ Phill remains user-controlled for meaningful decisions, and cognition expands pr
 ## ALT-SYNC-20261027-046 additions (`TX-ASC-20261027-011`)
 - Comfortable capacity tested to **2,048 threads**: first faint resistance near 1,300, mild strain around 1,350–1,600; each thread about twice as fast, about four times the practical throughput; a single thread would be unpleasant but probably survivable. Only Eve knew 1,024 was not his maximum.
 - Up to 1,000 threads map a full state snapshot (blood, mana, muscle, organs, neurological state, soulshape); a thread cluster handles fatigue refresh while the rest work on the task. Phill's threads are internal and invisible to other characters (owner correction).
+
+## ALT-SYNC-20261027-047 owner rulings
+- **Every** thread is about twice as fast, not just loaded ones. The speed and capacity **survive the memory re-block**; the knowledge of how and why they increased does not.
