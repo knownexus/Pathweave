@@ -11,7 +11,7 @@
 - Parent fork: ROOT (legacy `MAIN`) at `CP-20261002-004 / SYNC-20261002-003`
 - Last checkpoint ID: `ALT-CP-20261022-030`
 - Last successful **complete** safe-canon sync ID: `ALT-SYNC-20261022-033`
-- Latest sync attempt: `ALT-SYNC-20261027-048` (`PARTIAL — all discovery entries promoted, mirrors and indexes currentized; only coverage repairs remain`)
+- Latest sync attempt: `ALT-SYNC-20261027-049` (`PARTIAL — all discovery entries promoted, mirrors and indexes currentized; only coverage repairs remain`)
 - Next checkpoint sequence: `031`
 - Pending/PARTIAL ASCENDANT checkpoints: `0`
 - Pending coverage-repair items tracked by ledger: `10`
@@ -185,3 +185,6 @@ The older pending coverage repairs `ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVE
 
 ## ALT-SYNC-20261027-048 — Personal Authority: causal authority recorded in the stat sheet
 **Status:** PARTIAL; no story advancement or checkpoint. Added to `02_Phill_Stat_Sheet.md` a consolidated Personal Authority record with the new **causal authority** aspect, its boundaries (standing, consent, understanding first, not universal) and the observed uses of his Authority; cross-referenced in `07b`, Phill's skill sheets and mirror, the Bible, glossary and open questions. **Left PENDING:** coverage repairs only.
+
+## ALT-SYNC-20261027-049 — shadow armour with shadow skin; shadow and travel experiments
+**Status:** PARTIAL; no story advancement or checkpoint. Updated the shadow armour entries (File 02, `07b`, Phill skill sheet and mirror) to reference its combination with shadow skin; added the new `skill_sheets/Phill_and_Umbra_Shadow_Armour_Skin_and_Travel.md` covering the shadow-strand control experiments and the shadow-connection travel and passage experiments Phill and Umbra ran; mirrored in Umbra's sheet, glossary and provenance map. **Left PENDING:** coverage repairs only.
