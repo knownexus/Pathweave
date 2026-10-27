@@ -743,7 +743,29 @@ Durable principle boundaries:
 - defeat does not erase agency;
 - power is not proof.
 
-Phill may contest foreign assertions through Standing, Relevance, Scope, Premise and Choice. This is **not** universal anti-Authority, immunity to superior standing, universal jurisdiction, a requirement that impersonal physics obtain consent, a right to reject disliked consequences, or proof Phill's own assertions are legitimate.
+Phill may contest foreign assertions through Standing, Relevance, Scope, Premise and Choice. This is **not** universal anti-Authority, immunity to superior standing, universal jurisdiction, a requirement that impersonal physics obtain consent, a right to reject disliked consequences (see the narrow standing-based causal-authority exception below), or proof Phill's own assertions are legitimate.
+
+### Personal Authority — consolidated record and **causal authority** (ALT-SYNC-20261027-048)
+
+Phill's Nascent Personal Authority (above) is unchanged in principle. On 27 October it gained a **causal aspect ("causal authority")**: owner out-of-character, "my authority grew slightly, now including a trace of causality". It is **not** a new named System skill, Title, level or attribute change, and it does not replace [Stride Through Cause and Connection] or [Precognative Analysis]. It appeared while he severed the causal connection that kept a snapped stick broken (the connection resisted more than ordinary ones; understanding first, then authority). Owner rulings: the gains survive the memory re-block; the knowledge of how and why the thread speed rose does not.
+
+**What the causal aspect adds.** Authority can now act on the causal relationship that makes a present consequence true, not only on a physical connection or object. He severs that relationship; the event stays true, the consequence stops being true, and reality resolves to the unharmed state (injuries, broken objects, poisoning, fatigue). It is also what lets him route a later causal event into a stored state (the save state). Full extent, difficulty scaling, consent effects, tested range and untested limits: `skill_sheets/Phill_Causal_Rejection_and_Save_State.md` and `07b_Mechanics_Reference.md` (ALT-SYNC-20261027-048).
+
+**Boundaries that apply to causal authority.**
+- Standing: it works on his own state by asserting jurisdiction ("this is my body; this injury does not get to remain true") and is easier than treating it as permission; on another person's state it is harder and is eased by their consent and most by their own active rejection of the injury. This is a narrow standing-based exception to the earlier note that Authority is not a general right to reject disliked consequences: it is **not** universal, not a right to unwind anything he dislikes, and not tested on unwilling targets.
+- It remains bounded by understanding, competing Authority, superior Records and System restrictions, and scales with the downstream causal chain.
+- Not tested: true death, organ removal, soul injury, large objects, staleness or distance of a save state, and attacks on the save state.
+
+**Consolidated record of what his Authority has been shown to do** (observed behaviour; earlier items are as already recorded above and in the progression log):
+- Friction, gravity, inertia, order and entropy: removes the connection between an object and the force (for example no friction under a person by altering the ground, not the person); lets his hand pass through a tree by dropping electromagnetic interaction; cuts the link between light and a shadow. (`TX-ASC-20261027-008` msgs 0117–0133.)
+- Moving items bypassing ordinary space; animating instructs; reinforcing skills (told to Umbra, `TX-ASC-20261025-004` msg 0071).
+- Resisting an authority-backed attempt to dismantle one of his actions by a god-queen until her full authority suppressed it; the action resumed afterwards (`TX-ASC-20261025-004` msgs 0071–0075).
+- Anchoring constructs to a claim: a blade defined by overlapping definitions plus ownership; a competing authority has to contest his claim as well as the construct (`TX-ASC-20261025-004`, `FIGHT-ASC-0187`).
+- Persistent hunter/prey condition: a collar carrying "my prey" persisted until Umbra changed what the relationship meant (`FIGHT-ASC-0189`).
+- Negating damage: a blade across his throat left no wound (`FIGHT-ASC-0191`).
+- Tenfold gravity from authority while in integrated shadow armour (`TX-ASC-20261027-007` msgs 0144–0148).
+- Causal aspect (new): causal rejection and the save state (above).
+
 
 ### Crystallised intent
 Phill has a completed years-developed technique/project called **crystallised intent**. It stores pre-decided intent for later application to a target. A demonstrated `return` marble shattered on a tossed book and caused the book to freeze/return to hand. The intent fails if the requested action requires more than it can supply; it is not freely rewritten after crystallisation, though another crystallised intent or the user's own intent may layer with it. Arrows/throwing knives are plausible applications.
@@ -802,7 +824,7 @@ Between 22 and 27 October no Race, Class, Profession, attribute, Transcendence-c
 
 - **Cognition:** comfortable thread capacity is now **2,048 threads**, each roughly twice as fast as before (every thread; survives the memory re-block, but not the knowledge of how or why) (tested 27 October, `TX-ASC-20261027-011`); the earlier "1,024 stable" statements above were his last comfortably sustained configuration, not a maximum. No Transcendence-count change (9).
 - **Title earned:** [The Soul That Refused to Tire] (row added to 1.6).
-- **Authority:** gained a trace of causality; observed behaviour (causal rejection, save state, mana and fatigue refresh) is in `07b_Mechanics_Reference.md` under ALT-SYNC-20261027-046. No Race/Class/Profession level, attribute or equipment change is established.
+- **Authority:** gained a **causal aspect ("causal authority")**, recorded in the Personal Authority section above; observed behaviour (causal rejection, save state, mana and fatigue refresh) is in `07b_Mechanics_Reference.md` under ALT-SYNC-20261027-046. No Race/Class/Profession level, attribute or equipment change is established.
 - **Passive spiritual resistance:** Villy estimates solid to mid A-grade after the training (benchmark only, not a grade change; Phill remains B-grade Human in the sheet).
 
 ## Owner rulings — ALT-SYNC-20261027-047

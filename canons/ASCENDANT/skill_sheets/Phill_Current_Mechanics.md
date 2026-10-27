@@ -64,3 +64,6 @@ Do not infer mechanics from descriptive prose when File 02 has an explicit value
 
 ## ALT-SYNC-20261027-047 owner rulings
 - Thread speed doubling applies to every thread and survives the memory re-block; knowledge of how and why it increased does not. Extent of causal rejection and the save state: `Phill_Causal_Rejection_and_Save_State.md`.
+
+## ALT-SYNC-20261027-048 — Authority
+- **Personal Authority (Nascent, principle-bound) now has a causal aspect ("causal authority")** — see `02_Phill_Stat_Sheet.md` for the consolidated record and boundaries, and `Phill_Causal_Rejection_and_Save_State.md` for causal rejection and the save state. Not a named System skill.
