@@ -138,3 +138,11 @@ Like Section 2, this is **not a question Phill can answer**. It is a documented 
 **Related (not a gap):** The start of export 2 was checked against the end of export 1. The two exports overlap by exactly one exchange (identical message IDs, byte-identical text), which closes Chapter 67 and is not narrated again in Chapter 68. Nothing is missing between them.
 
 **Recommendation:** If Phill supplies a later export that continues past turn 89, check its first exchange against this point before extracting.  
+
+## ALT-SYNC-20261027-043 — open questions (from play, not yet answered)
+- Did the second senior meeting approve the Operational Review Associate trial, and on what terms? Is the Arbiter office put to the board?
+- When will Phill re-block his memories, and what happens to Academy attendance (Jake persona) now that he has been unsealed?
+- Will Umbra's offered Blue match be held, and is Blue present?
+- Does Jake's [Long-Suffering Companion] title exist on his sheet, and is Umbra eligible for a comparable title?
+- Is the Shadowed Assembly rarity upgrade real (needs the System text)?
+- What does Tessa's lesson with Phill cover, and when? Will anyone enter the sparring tournament (registration closes 4 November)?

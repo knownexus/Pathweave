@@ -49,3 +49,9 @@ Do not infer mechanics from descriptive prose when File 02 has an explicit value
 - **Shadow armour:** manual shadow skill (not equipment): plate armour formed from shadow, with spikes, blunt/sharp lashes and threshold durability.
 - **Phasing armour:** separate equipment worn under it; unnamed, no stated rarity; intent-locked selective covered-region / point-of-contact phasing.
 - B-grade Class [Relentless Hunter of the Living Principle] 350 and the completed Evolution Challenge: see `02_Phill_Stat_Sheet.md`.
+
+## ALT-SYNC-20261027-043 additions
+- **Memory seal:** currently released (reversible, temporary); see `07b_Mechanics_Reference.md`.
+- **Shadow skin:** living-shadow covering from Realm resonance; can sit under or over his armour; resonant voice. Observed behaviour only, no System skill name.
+- **Thread relay to Umbra:** 1,000 of his 1,024 threads can be lent to a consenting partner as a compartmentalised relay; capability does not imply permission.
+- **Unverified:** the narrated Shadowed Assembly upgrade; do not adopt.

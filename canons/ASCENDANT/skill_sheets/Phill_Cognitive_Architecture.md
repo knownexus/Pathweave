@@ -132,3 +132,8 @@ Phill remains user-controlled for meaningful decisions, and cognition expands pr
 ## ALT-SYNC-20261012-012 — voluntary Nevermore-weave support
 - At approximately 0.10% of Nevermore's total concurrent awareness bandwidth, Phill can use his threads to sort, hold apart, and ease a voluntarily shared slice without resolving Eve's decisions for her.
 - This is context-specific relational support, not an independent control layer, permanent access channel, or universal processing benchmark.
+
+## ALT-SYNC-20261027-043 additions (told to Umbra, `TX-ASC-20261027-005`)
+- 1,024 threads: hundreds track muscle and tendons (Phill's figure 310), 12 hold surroundings (target, near-field directions, floor, ceiling, corridor, three scanning for threats), one standing thread asks whether he has the **right** to do something and nothing is approved until it says yes, and at least one always dissents. He can assign threads to run combat models (Blue began as one) and set threads against each other (used when deciding on Aeon as patron).
+- He can lend 1,000 threads to a consenting partner as a relay; her thoughts stay separate, his memories stay private; speed and conative-skill extension are narrated as a temporary overlay, not a transfer.
+- His introduction meeting used about 20 threads.

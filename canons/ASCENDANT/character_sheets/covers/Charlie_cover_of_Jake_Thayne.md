@@ -2,7 +2,7 @@
 
 **BRANCH GUARD:** ASCENDANT persistent canon only. Never use this file to update ROOT. **Same person, not a new character:** this file holds only what belongs to the cover "Charlie" worn by **Jake Thayne**. Facts true of Jake Thayne regardless of the cover go on Jake Thayne's own records; see `00_COVER_IDENTITIES.md` for the layer rules.
 
-## Current status — `ALT-SYNC-20261022-033`
+## Current status — `ALT-SYNC-20261022-033`; days 2–3 added by `ALT-SYNC-20261027-043` (section 8)
 
 - **"Charlie" is Jake Thayne. In Academy scenes "Jake" is Phill, never him.** Restricted Phill has known since `TX-ASC-20261022-001` msg 0441 that Charlie is Jake Thayne.
 - He enjoys being Charlie "Because nobody expects me to do anything impressive." (msgs 0655–0656). Combat-training layer still restricted.
@@ -108,3 +108,11 @@ Cover-layer facts from the owner-designated canonical transcript, in story order
 - Jake (Phill) teleported Charlie's duck plush into Charlie's bag; per the owner-accepted correction it sits there silent and undiscovered. (`TX-ASC-20261022-001` msgs 0971, 1002) *(also on the real-person record)*
 - In the dormitory stairwell Caleb (Eli) slipped and called Charlie "Jake"; Jake Thayne told him not to use that name there. (`TX-ASC-20261022-001` msg 0990)
 - Running joke: House Duckington ("Charlie Duckington", "Lord Jake Duckington"; Eli's coat of arms of two ducks and a loaf of bread). Charlie's threatened surname "Quack" backfired, and Vi now calls Jake (Phill) "Jake Quack" / "Lord Quack". (`TX-ASC-20261022-001` msgs 0996–1000) *(also on the real-person record)*
+
+## 8. Academy days after the first (22–27 October) — `ALT-SYNC-20261027-043`
+
+- **Block Four pool night:** Charlie lost to Tessa; a shadow-crafted novelty trophy "most better than Charlie" was awarded in jest; Owlbra (Umbra) was its temporary custodian (`TX-ASC-20261024-004`).
+- **Kitchen:** volunteered to peel potatoes with the duty chef (class at 08:30; Phill fetches him at 08:15) after learning the prep staff would welcome help (`TX-ASC-20261025-011`, `TX-ASC-20261027-001`).
+- **Dance:** Phill taught him to waltz earlier and he demonstrated it on the terrace; he then led Eli (`TX-ASC-20261027-002`).
+- **Sparring tournament:** wants the individual novice event; team entry has three places for four friends (`TX-ASC-20261027-001`).
+- **Bleedover guards:** Charlie did not know about Phill's memory release or the Court meetings; keep the Jake Thayne [Long-Suffering Companion] title on the real-person record only.

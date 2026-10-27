@@ -318,3 +318,12 @@ The source-coverage defect noted under ALT-SYNC-20261004-003 was repaired from t
 ## ALT-SYNC-20261018-020 — Villy arrival and address correction
 
 Phill explicitly discarded the first generated Villy arrival and requested a restart from Villy arriving; the replayed arrival is the controlling sequence. Do not use the discarded version for callbacks. Phill also corrected that Villy had never called him “brat”; do not establish it as Villy's form of address for Phill. Source: `ALT-CP-20261018-022`. The literal removed sixth source shard is not reconstructed.
+
+## ALT-SYNC-20261027-043 — corrections observed 22–27 October
+
+Portrayal corrections the owner issued in play; the corrected version is controlling and the erroneous lines are not facts.
+- **Character knowledge:** characters cannot know Phill's private thoughts, soul-space simulations or intended actions; Umbra cannot react to what she has not seen or been told (`TX-ASC-20261025-007` msg 0086).
+- **Identity/alias:** Eli addresses Phill as "Jake" at the Academy (`TX-ASC-20261024-004`). Umbra remembers earlier shared visits even though Phill's memory is restricted. Umbra was told Phill's nickname "Umby" is accepted.
+- **Fox preference:** Umbra's fox preference was wrongly reassigned in an earlier draft; the unsupported answer was retracted (`TX-ASC-20261023-005`). Umbra did not know of Phill's training with Artemis, Wymgod, Villy and Aeon, or of his personal authority, before the role-play lesson (`TX-ASC-20261025-004` OOC note).
+- **Rules:** pool turn-order and stalemate corrections (`TX-ASC-20261024-004`); characters need not keep asking Phill's permission (`TX-ASC-20261023-002`).
+- **Capture reliability:** CAP-ASC-20261025-000043 reports PARTIAL coverage and one transcription discrepancy; the export `TX-ASC-20261025-007` is the fuller source.

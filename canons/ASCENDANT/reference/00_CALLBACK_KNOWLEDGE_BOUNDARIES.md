@@ -44,3 +44,18 @@ Identity continuity does **not** erase established information-bandwidth, consen
 ## Maintenance trigger
 
 Add a guard when a callback contains any of: private messaging/media, secret disclosure, identity concealment/reveal, Bloodline/Transcendence information, consent negotiation, intimacy, relationship-status discussion, protected-space access, security testing, memory/sensory access, or mechanics whose demonstrated scope is narrower than their plausible interpretation.
+
+## Additions — ALT-SYNC-20261027-043
+
+Chunk references are `<number> <date>`: callback files `057`–`061` exist for both 22 and 23 October, so use the full filename in `transcript_callback_index/`.
+
+| Callback | Guard |
+|---|---|
+| Owlbra / Umbra's owl form — `061 20261023`, `062 20261023`, `068`–`075 20261024` | **Restricted.** Known to Phill, Jake Thayne, Caleb and Umbra; Tessa and other trainees see only an owl; owl speech is via private Vex only. |
+| Phill's personal authority told to Umbra — `084 20261025` | **Restricted to Phill and Umbra.** She did not know before the lesson; do not assign it to Jake, Caleb, Tessa or Court officials. |
+| Phill's thread relay / combat models / Blue origin — `095 20261027` | **Restricted to Phill and Umbra** (Blue knows her own origin); the relay is consensual and compartmentalised, not a mind-merge. |
+| Role-play interview and simulated assessments — `086`–`088 20261025` | **Exercise content only.** Umbra played herself as if she had not met Phill; do not treat simulated artefact/containment outcomes as real events. |
+| Court meetings and Arbiter sketch — `092`, `093`, `095 20261027` | **Senior-officials/Umbra/Phill only.** Jake (Charlie) and Caleb (Eli) were not told; Tessa certainly not. |
+| Memory-seal release — `092 20261027` | Phill and Umbra only; the other three keep sealed skills. Phill's Academy memories were marked for later separation. |
+| Tessa's private feelings for Jake — `071`–`075 20261024` | **Tessa-private**; Phill does not know. |
+| Jake's [Long-Suffering Companion] title — `094 20261027` | Shown to Umbra by Phill; not an Academy fact. |

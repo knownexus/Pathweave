@@ -1339,3 +1339,15 @@ This document intentionally does **not** establish:
 - that any particular trainee has shadow affinity, or that the Shadow Arts and Arcane Craft strands grant System skills, affinities or Shadow Realm access.
 
 When one of these points matters in a future scene, establish it separately rather than inferring it from the Academy's existence.
+
+## 23. Observed Academy operations, 23–27 October (ALT-SYNC-20261027-043)
+
+Facts observed in play; they supplement, and do not replace, the rules above.
+
+- **Residence and common space:** Tessa lives in Block Four (second floor); its common room has a pool table and was available for an evening group gathering after she checked rules. Visitor-pass rules for family are with the registrar (not answered). (`TX-ASC-20261024-002`, `-004`, `TX-ASC-20261023-002`)
+- **Library and records:** the library has a general collection, study rooms, and a separate historical section; a librarian can help with archival references and an architectural catalogue; a maintenance register shows a past inspection covering the old courtyard paving. (`TX-ASC-20261023-002`)
+- **Kitchen:** trainee help is welcomed by prep staff (potato peeling, vegetable prep, opening rush); a duty chef can allocate a station for a trainee's own breakfast; shadow help is restricted. Class start time 08:30. (`TX-ASC-20261025-009`, `-011`, `TX-ASC-20261027-001`)
+- **Self-defence class:** an instructor (name not given) teaches stance, balance under pressure, partner balance drills and safe falling; students are told they will lose many exchanges and should adjust without frustration. (`TX-ASC-20261027-001`)
+- **Autumn Sparring Tournament:** Saturday 7 November in the Training Hall; novice, intermediate and advanced by months of instruction; novice rules and registration/assessment requirements are in the glossary. (`TX-ASC-20261027-001`)
+- **Dining hall:** a punch station is offered most days with a rotating flavour; the server welcomes suggestions. (`TX-ASC-20261027-001`)
+- **Not established:** the instructor's name, the tournament's assessment date, whether a team substitute is allowed, or Academy policy on a trainee leaving for Court business.

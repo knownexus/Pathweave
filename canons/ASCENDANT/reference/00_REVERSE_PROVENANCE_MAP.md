@@ -48,3 +48,21 @@ Use exact evidence for quotes, consent/boundaries, private knowledge, promises, 
 ## Maintenance rule
 
 Add a row when a callback is likely to be searched by **canon concept rather than remembered quote**, especially for relationships, promises, boundaries, unusual mechanics, private disclosures, recurring objects/nicknames, or events with multiple competing source layers. Do not add rows for every mundane scene beat.
+
+## Additions — ALT-SYNC-20261027-043
+
+Chunk references are `<number> <date>` (see the note in `00_CALLBACK_KNOWLEDGE_BOUNDARIES.md`).
+
+| Topic / retrieval key | Present authority to check first | Callback | Exact source route | Knowledge / caution |
+|---|---|---|---|---|
+| Courtyard markings / library investigation / Tessa acquaintance and training invitation | `04_Timeline.md`; `05_Open_Threads_and_Unfinished_Business.md` | `055 20261022`, `057`, `058 20261023` | `TX-ASC-20261022-002`; `TX-ASC-20261023-002` shards 001–002 | Cover-scoped; Tessa knows only the covers. |
+| Umbra's personal freedom / Shadow Adviser offer | `03_Relationship_Map.md` | `056`, `059 20261023` | `TX-ASC-20261023-001`; `TX-ASC-20261023-004` | **Phill/Umbra private**; announcement and seal pending. |
+| Realm garden / statuettes / Owlbra | `03_Relationship_Map.md`; `character_sheets/current/Umbra_Character_Sheet.md` | `060`–`062 20261023` | `TX-ASC-20261023-005` | Private garden; owl form restricted. |
+| Shadow resonance / shadow skin | `07b_Mechanics_Reference.md` | `063`–`066 20261023`, `079 20261025`, `092 20261027` | `TX-ASC-20261023-006`; `TX-ASC-20261025-002`; `TX-ASC-20261027-002` | Observed behaviour, not a System skill. |
+| Ori / Vey / Shadowchat / Shadownet | `character_sheets/current/Ori_and_Vey_Character_Sheet.md` | `080`–`083 20261025` | `TX-ASC-20261025-002`, `-003` | Independent beings; mechanics unverified. |
+| Tessa pool night / Block Four / Owlbra dinners | `character_sheets/current/Tessa_Character_Sheet.md` | `068`–`075 20261024` | `TX-ASC-20261024-001`–`-005` | Cover-scoped; Tessa's feelings private. |
+| Recruit role-play / authority lesson / Umbra's pride | `03_Relationship_Map.md`; Character Bible | `084`, `085 20261025` | `TX-ASC-20261025-004`, `-005` | Role-play framing; Umbra now knows his personal authority. |
+| Court interview / Operational Review Associate / senior meetings | `03_Relationship_Map.md`; `05_Open_Threads_and_Unfinished_Business.md` | `086`–`088 20261025`, `092`, `095 20261027` | `TX-ASC-20261025-007`, `-008`; `TX-ASC-20261027-002`, `-005` | Simulations are exercises; trial not signed. |
+| Kitchen breakfast / self-defence class / tournament notice | `reference/Court_of_Shadows_Training_Academy.md` §23 | `089`–`091` | `TX-ASC-20261025-009`, `-010`, `-011`; `TX-ASC-20261027-001` | Cover-scoped Academy facts. |
+| Memory-seal release / dance demo | `02_Phill_Stat_Sheet.md`; `07b_Mechanics_Reference.md` | `092 20261027` | `TX-ASC-20261027-002` | Phill unsealed; others sealed. |
+| Arbiter proposal / Realm passage / thread relay / Blue | `03_Relationship_Map.md`; `07b_Mechanics_Reference.md` | `093`–`095 20261027` | `TX-ASC-20261027-003`–`-005` | Proposal and demonstrated behaviour only. |

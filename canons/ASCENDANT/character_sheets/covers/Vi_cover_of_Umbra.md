@@ -2,7 +2,7 @@
 
 **BRANCH GUARD:** ASCENDANT persistent canon only. Never use this file to update ROOT. **Same person, not a new character:** this file holds only what belongs to the cover "Vi / Vierna" worn by **Umbra**. Facts true of Umbra regardless of the cover go on Umbra's own records; see `00_COVER_IDENTITIES.md` for the layer rules.
 
-## Current status — `ALT-SYNC-20261022-033`
+## Current status — `ALT-SYNC-20261022-033`; days 2–3 added by `ALT-SYNC-20261027-043` (section 8)
 
 - Restricted Phill now knows Vi is Umbra (`TX-ASC-20261022-001` msg 0432 onward). In private they use real names; "Umby" is her private nickname from Phill, allowed to restricted Phill in private (msgs 0897–0900).
 - She likes being Vi: a student without everyone watching the Mistress of Shadows (msgs 0593–0594, 0655–0656). No founder privilege.
@@ -124,3 +124,11 @@ Cover-layer facts from the owner-designated canonical transcript, in story order
 - Jake (Phill) teleported himself and Vi (Umbra) mid-kiss to the outdoor table outside the dormitories, where Charlie, Eli and Tessa were waiting; the pair had been gone about an hour. (`TX-ASC-20261022-001` msgs 0924–0925)
 - The group (Jake, Vi, Charlie, Eli, Tessa) agreed to change out of training clothes and meet back at the table in fifteen minutes to explore the grounds. (`TX-ASC-20261022-001` msgs 0930–0931)
 - Running joke: House Duckington ("Charlie Duckington", "Lord Jake Duckington"; Eli's coat of arms of two ducks and a loaf of bread). Charlie's threatened surname "Quack" backfired, and Vi now calls Jake (Phill) "Jake Quack" / "Lord Quack". (`TX-ASC-20261022-001` msgs 0996–1000) *(also on the real-person record)*
+
+## 8. Academy days after the first (22–27 October) — `ALT-SYNC-20261027-043`
+
+- **Public acquaintance with Tessa:** Tessa already knows Vi from an afternoon group meeting; she does not know Vi's real identity (`TX-ASC-20261024-004`, OOC note).
+- **Owlbra:** while Vi's cover is in place Umbra also appears as a barn owl "Owlbra", speaking only through private Vex groups; Vi and Owlbra are never shown together to Tessa (`TX-ASC-20261024-002`).
+- **Self-defence class and dance:** Vi partnered Jake (Phill) in balance drills, learned to avoid crossed feet, practised falls, and waltzed with him on the terrace before a crowd (`TX-ASC-20261027-001`, `-002`).
+- **Disguise dropped:** at the end of day 3 Umbra released Phill's seal, they teleported to her Court office, and she dismissed the Vi disguise; she said she enjoyed being Vi and "might even be persuaded to go on another date with Jake" (`TX-ASC-20261027-002` msg 0088).
+- **Bleedover guards:** Umbra's Court actions (senior meetings, Shadow Adviser offer, trial, Arbiter, Realm passage) are real-person facts, not Vi's.

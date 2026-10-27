@@ -61,3 +61,8 @@ At the Nevermore inn Jake met Umbra and Novi; Novi called him Uncle Jake and he 
 ## Cross-relationship continuity guard (current)
 
 Apply the current Character Bible and Relationship Map identity/relationship locks across **all** bonds. Academy Jake is restricted Phill, Vi is Umbra, Charlie is Jake Thayne, Eli is Caleb; memory restriction and aliases do not make replacement people or reset existing romantic, familial, platonic or professional relationships. Thread Phill is a projection, not an independent romantic partner. Preserve this person's full established voice, agency, opinions, relationships and knowledge boundaries rather than reducing the cover to a trope. Latest relationship-specific status wins over older historical descriptions; never infer transferred consent, confidential knowledge or memories.
+
+## Currentization — ALT-SYNC-20261027-043 (22–27 October)
+- As **Charlie** (Room 211): lost to Tessa at pool in the Block Four common room, volunteered for Academy kitchen potato peeling, learned the waltz from Phill earlier and danced it on the terrace (and later led Eli); wants to try the individual sparring event.
+- Phill sent him a hypothetical best-man request over Vex (hypothetical only; Jake guessed hidden context and said yes). Phill showed Umbra Jake's System title **[Long-Suffering Companion]** (+50 Toughness, +50 Willpower, resistance to exasperation caused by allies; verification of this sheet is open). Jake did not know about Phill's memory release or the Court meetings.
+- Skills and instincts stay sealed in the exercise, with an independent restoration route for Phill.

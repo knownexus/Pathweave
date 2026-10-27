@@ -46,3 +46,7 @@
 ## Cross-relationship continuity guard (current)
 
 Apply the current Character Bible and Relationship Map identity/relationship locks across **all** bonds. Academy Jake is restricted Phill, Vi is Umbra, Charlie is Jake Thayne, Eli is Caleb; memory restriction and aliases do not make replacement people or reset existing romantic, familial, platonic or professional relationships. Thread Phill is a projection, not an independent romantic partner. Preserve this person's full established voice, agency, opinions, relationships and knowledge boundaries rather than reducing the cover to a trope. Latest relationship-specific status wins over older historical descriptions; never infer transferred consent, confidential knowledge or memories.
+
+## Currentization — ALT-SYNC-20261027-043 (22–27 October)
+- As **Eli** (Room 219): beat Phill at pool in a tactical eight-ball endgame, split games with Tessa, ran into Phill's punch-bowl gag (reputation as the punch devotee), learned the waltz from Charlie, and keeps the sparring tournament in view. Caleb refused to have his room used as a test for voluntary shadow reconnaissance; Vey, a second aware shadow, chose his doorway.
+- Skills and instincts stay sealed; he did not know about Phill's memory release or the Court meetings.

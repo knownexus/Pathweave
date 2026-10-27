@@ -11,7 +11,7 @@
 - Parent fork: ROOT (legacy `MAIN`) at `CP-20261002-004 / SYNC-20261002-003`
 - Last checkpoint ID: `ALT-CP-20261022-030`
 - Last successful **complete** safe-canon sync ID: `ALT-SYNC-20261022-033`
-- Latest sync attempt: `ALT-SYNC-20261027-042` (`PARTIAL — all discovery entries promoted except the Shadowed Assembly upgrade claim (ALT-INDEX-20261025-023); coverage repairs remain`)
+- Latest sync attempt: `ALT-SYNC-20261027-043` (`PARTIAL — all discovery entries promoted and character/reference mirrors currentized; Shadowed Assembly upgrade claim and coverage repairs remain`)
 - Next checkpoint sequence: `031`
 - Pending/PARTIAL ASCENDANT checkpoints: `0`
 - Pending coverage-repair items tracked by ledger: `10`
@@ -137,3 +137,6 @@ The older pending coverage repairs `ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVE
 
 ## ALT-SYNC-20261027-042 — "Startup verification status" export and CAP 000044/000045 indexed and promoted
 **Status:** PARTIAL; no story advancement or checkpoint. Imported the five-part export (`TX-ASC-20261027-001`–`005`, 762 messages) beside the already packaged `CAP-ASC-20261025-000044`/`000045` (`TX-ASC-20261025-010`/`-011`), indexed all seven (chunks 090–095, `ALT-INDEX-20261027-001`–`006`), promoted to Relationship Map, Timeline, Open Threads and Character Bible, and moved the provisional endpoint in `00_CURRENT_STATE.md`. The two captures duplicate `TX-ASC-20261027-001` msgs 0003–0040 (count once). **Left PENDING:** Shadowed Assembly upgrade claim, Jake's [Long-Suffering Companion] title sheet check, coverage repairs. Promotion drew on a digest read plus full reads of the key passages, not a line-by-line reread of 762 messages.
+
+## ALT-SYNC-20261027-043 — Mirrors, sheets and indexes currentized to 27 October
+**Status:** PARTIAL; no story advancement or checkpoint. Folded the 22–27 October promotions into the lower layers: `07b_Mechanics_Reference.md`, `02_Phill_Stat_Sheet.md` (no stat change), both Phill skill sheets, the current mirrors for Phill, Umbra, Jake Thayne and Caleb Thayne, new current sheets for Tessa and for Ori and Vey (index updated), all four Academy cover records (section 8), the glossary, `reference/Court_of_Shadows_Training_Academy.md` §23 and the calendar, the callback knowledge-boundary guard and reverse provenance map, `06`/`08`/`09`, superseded markers on stale `03`/`05` lines, and `reference/FIGHT_INDEX.md` (`FIGHT-ASC-0187`, `-0188`). **Not changed:** Mira, Art, Artemis and other mirrors (no new facts), Vex Inc files, visual identity locks (no new appearance facts beyond the barn-owl and shadow skin forms already noted as unlocked). **Left PENDING:** Shadowed Assembly upgrade claim, Jake's title sheet check, coverage repairs.
