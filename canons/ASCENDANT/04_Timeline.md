@@ -1668,3 +1668,7 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 ## Court interview and the following morning — ALT-SYNC-20261025-041
 - That evening: the Court role-play interview and its assessments (Guardian Q&A, three simulations, Operational Review Associate offer), then a night together. Source: `TX-ASC-20261025-007`, `-008`.
 - Next morning: Umbra stayed in bed; Phill (as Jake) helped Academy kitchen prep and the opening rush under the duty chef, then cooked a full cooked breakfast for four; Vi, Charlie and Eli sat down with him. Source: `TX-ASC-20261025-009`. The senior meeting is that afternoon.
+
+## Second Academy day and the Court meetings — ALT-SYNC-20261027-042
+- **Morning:** breakfast Phill cooked; Charlie volunteered to peel potatoes with the duty chef (class at 08:30, Phill fetches him at 08:15); noticeboard showed the Autumn Sparring Tournament (Saturday 7 November; novice, intermediate, advanced divisions; skills banned in novice; optional three-person team; registration closes Wednesday 4 November; supervised assessment required). Self-defence class: balance under pressure and safe falling. Source: `TX-ASC-20261025-010`/`-011` and `TX-ASC-20261027-001`–`-005`.
+- **Lunch and afternoon:** dancing demo on the terrace; Umbra released Phill's memory seal; they teleported to her office; first senior meeting with the representatives; office scenes; the Arbiter sketch; administrative office pranks; Shadow Realm passage experiments; the second senior meeting began. Source: `TX-ASC-20261027-002`–`-005`.

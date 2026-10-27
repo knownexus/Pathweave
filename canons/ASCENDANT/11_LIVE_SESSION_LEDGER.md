@@ -11,7 +11,7 @@
 - Parent fork: ROOT (legacy `MAIN`) at `CP-20261002-004 / SYNC-20261002-003`
 - Last checkpoint ID: `ALT-CP-20261022-030`
 - Last successful **complete** safe-canon sync ID: `ALT-SYNC-20261022-033`
-- Latest sync attempt: `ALT-SYNC-20261025-041` (`PARTIAL — all discovery entries promoted except the Shadowed Assembly upgrade claim (ALT-INDEX-20261025-023); coverage repairs remain`)
+- Latest sync attempt: `ALT-SYNC-20261027-042` (`PARTIAL — all discovery entries promoted except the Shadowed Assembly upgrade claim (ALT-INDEX-20261025-023); coverage repairs remain`)
 - Next checkpoint sequence: `031`
 - Pending/PARTIAL ASCENDANT checkpoints: `0`
 - Pending coverage-repair items tracked by ledger: `10`
@@ -99,8 +99,41 @@ The older pending coverage repairs `ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVE
 **Source:** `TX-ASC-20261025-009` (callback chunk 089).
 
 
+## ALT-INDEX-20261027-001 — Breakfast banter and noticeboards (live capture packages)
+**Status:** MERGED via `ALT-SYNC-20261027-042` (bounded promotion; jokes, intimacy detail and simulations not promoted).
+**Source:** `TX-ASC-20261025-010`, `-011` (callback chunk 090).
+
+
+## ALT-INDEX-20261027-002 — Breakfast end, noticeboard and first balance class
+**Status:** MERGED via `ALT-SYNC-20261027-042` (bounded promotion; jokes, intimacy detail and simulations not promoted).
+**Source:** `TX-ASC-20261027-001` (callback chunk 091).
+
+
+## ALT-INDEX-20261027-003 — Lunch, dance demo, memory release and the first senior meeting
+**Status:** MERGED via `ALT-SYNC-20261027-042` (bounded promotion; jokes, intimacy detail and simulations not promoted).
+**Source:** `TX-ASC-20261027-002` (callback chunk 092).
+
+
+## ALT-INDEX-20261027-004 — Observer access and Arbiter proposal
+**Status:** MERGED via `ALT-SYNC-20261027-042` (bounded promotion; jokes, intimacy detail and simulations not promoted).
+**Source:** `TX-ASC-20261027-003` (callback chunk 093).
+
+
+## ALT-INDEX-20261027-005 — Office pranks, System title for Jake, Realm passage
+**Status:** MERGED via `ALT-SYNC-20261027-042` (bounded promotion; jokes, intimacy detail and simulations not promoted).
+**Source:** `TX-ASC-20261027-004` (callback chunk 094).
+
+
+## ALT-INDEX-20261027-006 — Passage test, shared threads, second senior meeting
+**Status:** MERGED via `ALT-SYNC-20261027-042` (bounded promotion; jokes, intimacy detail and simulations not promoted).
+**Source:** `TX-ASC-20261027-005` (callback chunk 095).
+
+
 ## ALT-SYNC-20261025-040 — Latest transcript added, indexed and promoted
 **Status:** PARTIAL; no story advancement or checkpoint. Imported `TX-ASC-20261025-005` (36 msgs, supplied by Phill as an export; raw file named without milliseconds), indexed it (chunk 085, `ALT-INDEX-20261025-025`) and promoted it to the Character Bible and Timeline. `00_CURRENT_STATE.md` provisional endpoint moved to its last message. **Left PENDING:** Shadowed Assembly upgrade claim, coverage repairs.
 
 ## ALT-SYNC-20261025-041 — "Refresh status" export and CAP 000043 added, indexed and promoted
 **Status:** PARTIAL; no story advancement or checkpoint. Imported the three-part export (`TX-ASC-20261025-007`–`009`) beside the already packaged `CAP-ASC-20261025-000043` (`-006`), indexed all four (chunks 086–089, `ALT-INDEX-20261025-026`–`029`), promoted to Relationship Map, Timeline, Open Threads, and moved the provisional endpoint in `00_CURRENT_STATE.md`. `-006` and `-007` msgs 0025–0036 are the same exchange (count once). The export's part 3 header states 7 messages while 44 role blocks parse; the raw files are unchanged. The CAP receipt itself reports PARTIAL coverage. **Left PENDING:** Shadowed Assembly upgrade claim, coverage repairs.
+
+## ALT-SYNC-20261027-042 — "Startup verification status" export and CAP 000044/000045 indexed and promoted
+**Status:** PARTIAL; no story advancement or checkpoint. Imported the five-part export (`TX-ASC-20261027-001`–`005`, 762 messages) beside the already packaged `CAP-ASC-20261025-000044`/`000045` (`TX-ASC-20261025-010`/`-011`), indexed all seven (chunks 090–095, `ALT-INDEX-20261027-001`–`006`), promoted to Relationship Map, Timeline, Open Threads and Character Bible, and moved the provisional endpoint in `00_CURRENT_STATE.md`. The two captures duplicate `TX-ASC-20261027-001` msgs 0003–0040 (count once). **Left PENDING:** Shadowed Assembly upgrade claim, Jake's [Long-Suffering Companion] title sheet check, coverage repairs. Promotion drew on a digest read plus full reads of the key passages, not a line-by-line reread of 762 messages.
