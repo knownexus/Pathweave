@@ -13,6 +13,6 @@
 - No Court policy exists on aware shadows; welcome signs, reception and migration are speculation.
 - Phill proposed voluntary shadow reconnaissance; Umbra distinguishes Court intelligence from arbitrary intrusion; Caleb refused his room as a test.
 - Shadownet was handed to Umbra for Court testing; results unknown.
-- The narrated Shadowed Assembly rarity upgrade tied to the translator is unverified.
+- Building the translator upgraded Phill's [Shadowed Assembly] from Ancient to Legendary (owner-confirmed; see File 02).
 
 Sources: `TX-ASC-20261025-002`, `-003`.
