@@ -11,7 +11,7 @@
 - Parent fork: ROOT (legacy `MAIN`) at `CP-20261002-004 / SYNC-20261002-003`
 - Last checkpoint ID: `ALT-CP-20261022-030`
 - Last successful **complete** safe-canon sync ID: `ALT-SYNC-20261022-033`
-- Latest sync attempt: `ALT-SYNC-20261027-044` (`PARTIAL — all discovery entries promoted, mirrors and indexes currentized; only coverage repairs remain`)
+- Latest sync attempt: `ALT-SYNC-20261027-045` (`PARTIAL — all discovery entries promoted, mirrors and indexes currentized; only coverage repairs remain`)
 - Next checkpoint sequence: `031`
 - Pending/PARTIAL ASCENDANT checkpoints: `0`
 - Pending coverage-repair items tracked by ledger: `10`
@@ -129,6 +129,11 @@ The older pending coverage repairs `ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVE
 **Source:** `TX-ASC-20261027-005` (callback chunk 095).
 
 
+## ALT-INDEX-20261027-007 — Second senior meeting: review process, retaliation and the Arbiter proposal
+**Status:** MERGED via `ALT-SYNC-20261027-045` (bounded promotion).
+**Source:** `TX-ASC-20261027-006` (callback chunk 096). Continues `TX-ASC-20261027-005`; ends mid-meeting.
+
+
 ## ALT-SYNC-20261025-040 — Latest transcript added, indexed and promoted
 **Status:** PARTIAL; no story advancement or checkpoint. Imported `TX-ASC-20261025-005` (36 msgs, supplied by Phill as an export; raw file named without milliseconds), indexed it (chunk 085, `ALT-INDEX-20261025-025`) and promoted it to the Character Bible and Timeline. `00_CURRENT_STATE.md` provisional endpoint moved to its last message. **Left PENDING:** Shadowed Assembly upgrade claim, coverage repairs.
 
@@ -143,3 +148,6 @@ The older pending coverage repairs `ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVE
 
 ## ALT-SYNC-20261027-044 — Shadowed Assembly upgrade and Jake's title confirmed
 **Status:** PARTIAL; no story advancement or checkpoint. Owner pointed to the transcripts: `TX-ASC-20261025-003` carries Phill's out-of-character confirmation that [Shadowed Assembly] upgraded (Ancient → Legendary, on building the Shadownet translator), and `TX-ASC-20261027-004` carries the System text of Jake's [Long-Suffering Companion] title. Recorded in `02_Phill_Stat_Sheet.md`, `07b_Mechanics_Reference.md`, Phill skill sheet and mirror, Jake's current sheet, glossary, Open Threads, Open Questions and `00_CURRENT_STATE.md`; `ALT-INDEX-20261025-023` marked MERGED. **Left PENDING:** coverage repairs only.
+
+## ALT-SYNC-20261027-045 — Transcript added to the end, indexed and promoted
+**Status:** PARTIAL; no story advancement or checkpoint. Imported `TX-ASC-20261027-006` (16 msgs, a continuation export), indexed it (chunk 096, `ALT-INDEX-20261027-007`), promoted it to Relationship Map, Timeline, Open Threads, Umbra mirror, glossary and provenance map, and moved the provisional endpoint in `00_CURRENT_STATE.md`. **Left PENDING:** coverage repairs only.

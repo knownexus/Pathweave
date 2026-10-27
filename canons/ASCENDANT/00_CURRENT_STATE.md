@@ -3,11 +3,11 @@
 **BRANCH GUARD:** ASCENDANT persistent canon only. Never use this state to update ROOT.
 
 **Current checkpoint:** `ALT-CP-20261022-030`  
-**Latest sync attempt:** `ALT-SYNC-20261027-044` — `PARTIAL` (all discovery entries promoted; coverage repairs remain)  
+**Latest sync attempt:** `ALT-SYNC-20261027-045` — `PARTIAL` (all discovery entries promoted; coverage repairs remain)  
 **Last complete safe-canon sync:** `ALT-SYNC-20261022-033`  
-**Provisional endpoint (sync-derived, NOT a verified checkpoint):** the end of `TX-ASC-20261027-005`, below. Ground it with a real `[[checkpoint]]` from the live chat.  
+**Provisional endpoint (sync-derived, NOT a verified checkpoint):** the end of `TX-ASC-20261027-006`, below. Ground it with a real `[[checkpoint]]` from the live chat.  
 **Scene status:** paused OOC by `[[sync]]`; do not advance the story as part of maintenance.  
-**Transcript capture:** `TX-ASC-20261022-001` (msgs 1–1004) is the exact source to the 22 October corridor endpoint; `TX-ASC-20261022-002` through `TX-ASC-20261027-005` (all indexed, callback chunks to `095`) carry the story after it.
+**Transcript capture:** `TX-ASC-20261022-001` (msgs 1–1004) is the exact source to the 22 October corridor endpoint; `TX-ASC-20261022-002` through `TX-ASC-20261027-006` (all indexed, callback chunks to `096`) carry the story after it.
 
 ## Names — read before writing any Academy scene
 
@@ -30,7 +30,7 @@ The four covers are the same people, not new characters. Each cover has its own 
 
 **Who:** Umbra (her own appearance; the Vi disguise is dropped) seated at the head of the table; Phill (**memories and abilities unsealed**; combat armour and weapons worn, shadow skin retracted into ordinary clothing, his shadow-resonance voice available) standing or seated beside her in a stoic, professional manner; Court senior officials around the table; an administrator. Jake (Charlie) and Caleb (Eli) are at the Academy and do not know about the restoration or the meeting.
 
-**What is happening:** Umbra opened by asking the officials to disagree candidly, then presented the proposed three-month **Operational Review Associate** trial (oversight and planning, not an executive post; subject to administrative approval; removable on risk). Phill, invited to speak, said the role is to examine operations, find weaknesses and recommend; no taking over departments or issuing orders; recommendations must be evidence-based and challengeable; the post needs oversight, defined access and termination; capability does not mean right. Officials asked about a reporting process, confidential access, and reviewing legitimacy versus efficiency; Umbra said legitimacy review needs particular care. The discussion is mid-way, with no decision.
+**What is happening:** the second senior meeting is well advanced. Phill has described his review process (set out issues, check with the policy's authors, escalate conventionally, never compel cooperation; he will step down gladly if he finds nothing), his test for changing a policy (risk to operative welfare or unjustifiable waste, otherwise cost-benefit), and his process if Umbra or senior staff are at fault. Asked how he would protect people who vote against Umbra, he said he could not guarantee it; Umbra agreed and asked for proposals to let senior leadership including her be challenged safely. She then introduced the **Office of the Arbiter** to the officials as a separate proposal, and Phill outlined it (outside the normal chain, formal responses and tracked corrective action, an oversight board that can suspend by two-thirds, fair selection). The senior official asked whether the three-month trial runs under existing administration with a possible later transfer to an Arbiter office, or must wait for that office. Umbra said the trial must not become a back door and **gave Phill the floor**; his answer is next. No decision on either proposal.
 
 **Earlier today:** after breakfast and the self-defence class (all four friends are novices; the Autumn Sparring Tournament on Saturday 7 November was noticed), Umbra released Phill's seal; the first senior meeting (Phill's interview) went well, with formal terms to follow; they sketched an Office of the Arbiter (proposal, separate from the trial); they experimented with shadow-connection travel and a Realm passage Umbra built herself; Phill lent Umbra 1,000 threads for a short time and offered a Blue match after the meeting. Umbra has dropped the Vi disguise; the Academy covers continue for Jake (Charlie) and Caleb (Eli), and Phill resumes his Jake persona when he returns.
 
@@ -59,7 +59,7 @@ Fuller cover detail: `character_sheets/covers/`.
 
 ## Open threads
 
-- **Current meeting:** the Operational Review Associate trial decision and its terms; the Arbiter proposal; the separate Shadow Adviser role; Court policy on aware shadows; Shadownet testing.
+- **Current meeting:** whether the trial proceeds under existing administration or waits for the Arbiter office; the Arbiter proposal's board, threshold and powers; safeguards for challenging senior leadership including Umbra; the separate Shadow Adviser role; Court policy on aware shadows; Shadownet testing.
 - Academy: sparring tournament (Saturday 7 November, registration closes Wednesday 4 November, supervised assessment); Tessa (lesson with Phill, must not learn Vi or Owlbra's identity); old-courtyard markings; kitchen-coordinator approval; Charlie's potatoes.
 - Phill: re-blocking his memories later; the Blue match offer to Umbra; Umbra's offered authority lessons.
 - Revenge coalitions against Phill: **Mira + Novi** and **Art + Artemis**; matching enchanted pajamas; Charlie's duck discovery (may have occurred; not recorded); Irish-dance date; recurring cuddle appointment.
@@ -74,4 +74,4 @@ Fuller cover detail: `character_sheets/covers/`.
 
 ## Resume instruction
 
-Resume mid-meeting in the Court's senior chamber with the officials discussing the trial's reporting, access and legitimacy-review questions. This endpoint was derived from transcripts, not saved from the live chat: if the chat shows a later point, trust the chat and run `[[checkpoint]]`.
+Resume mid-meeting in the Court's senior chamber: Phill has the floor to answer whether the trial runs under existing administration or waits for the Arbiter office. This endpoint was derived from transcripts, not saved from the live chat: if the chat shows a later point, trust the chat and run `[[checkpoint]]`.

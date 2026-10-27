@@ -510,3 +510,6 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 - **Autumn Sparring Tournament** — Academy event, Saturday 7 November, Training Hall; novice (under three months instruction), intermediate, advanced; novice rules ban skills, abilities, external enhancement and shadow manipulation; optional three-person team event; registration closes Wednesday 4 November; a supervised sparring assessment is required. (`TX-ASC-20261027-001`)
 - **[Long-Suffering Companion]** — System title shown for Jake Thayne: +50 Toughness, +50 Willpower, resistance to exasperation caused by allies; now recorded on Jake's current sheet; earning event not shown. (`TX-ASC-20261027-004`)
 - **Phill's thread relay** — lending 1,000 of his 1,024 threads to a consenting partner as a compartmentalised processor; see `07b_Mechanics_Reference.md`. (`TX-ASC-20261027-005`)
+
+## Glossary note — ALT-SYNC-20261027-045
+- **Office of the Arbiter** (update): presented to the Court's senior officials at the second senior meeting; no decision. Questions raised: board selection and removal, the two-thirds suspension threshold, and splitting investigation, findings, recommendations and enforcement. (`TX-ASC-20261027-006`)
