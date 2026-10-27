@@ -11,7 +11,7 @@
 - Parent fork: ROOT (legacy `MAIN`) at `CP-20261002-004 / SYNC-20261002-003`
 - Last checkpoint ID: `ALT-CP-20261022-030`
 - Last successful **complete** safe-canon sync ID: `ALT-SYNC-20261022-033`
-- Latest sync attempt: `ALT-SYNC-20261027-053` (`PARTIAL — all discovery entries promoted, mirrors and indexes currentized; only coverage repairs remain`)
+- Latest sync attempt: `ALT-SYNC-20261027-054` (`PARTIAL — all discovery entries promoted, mirrors and indexes currentized; only coverage repairs remain`)
 - Next checkpoint sequence: `031`
 - Pending/PARTIAL ASCENDANT checkpoints: `0`
 - Pending coverage-repair items tracked by ledger: `10`
@@ -200,3 +200,6 @@ The older pending coverage repairs `ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVE
 
 ## ALT-SYNC-20261027-053 — Yes/No/Maybe indicator legend
 **Status:** PARTIAL; no story advancement. Owner supplied the indicator legend (T = top/giver, B = bottom/receiver, X = never tried, ! = favourite/very interested); added to both private preference references. **Left PENDING:** coverage repairs only.
+
+## ALT-SYNC-20261027-054 — standing rule: Adult Intimacy and Romance
+**Status:** PARTIAL; no story advancement. Owner added a standing narration rule (no automatic fade-to-black for consenting adults; stay present, non-graphic detail, keep characterisation, remain in the aftermath) to `07_Rules_and_System_Mechanics.md`, refining B.1 item 2. **Left PENDING:** coverage repairs only.

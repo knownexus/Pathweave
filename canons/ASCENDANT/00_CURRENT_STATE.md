@@ -3,7 +3,7 @@
 **BRANCH GUARD:** ASCENDANT persistent canon only. Never use this state to update ROOT.
 
 **Current checkpoint:** `ALT-CP-20261022-030`  
-**Latest sync attempt:** `ALT-SYNC-20261027-053` — `PARTIAL` (all discovery entries promoted; coverage repairs remain)  
+**Latest sync attempt:** `ALT-SYNC-20261027-054` — `PARTIAL` (all discovery entries promoted; coverage repairs remain)  
 **Last complete safe-canon sync:** `ALT-SYNC-20261022-033`  
 **Provisional endpoint (sync-derived, NOT a verified checkpoint):** the end of `TX-ASC-20261027-011`, below. Ground it with a real `[[checkpoint]]` from the live chat.  
 **Scene status:** paused OOC by `[[sync]]`; do not advance the story as part of maintenance.  

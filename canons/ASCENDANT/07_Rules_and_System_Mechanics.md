@@ -58,7 +58,7 @@ Per `ooc_ledger.md` seg 052 (RULE), Phill explicitly instructed that book canon 
 ### B.1 Standing behavioral/narration rules (from ooc_ledger.md RULE entries)
 
 1. **Opening setup (seg 001):** Phill instructed the AI to read both the Master Bible (mechanics/continuity) and the Mirael Fen Persistent Roleplay Bible (characterization/behavior/knowledge-boundaries — takes priority on what Mira personally knows if the two conflict), to roleplay Mira with genuine autonomy, maintain continuity, and never reveal GM-only information to Mira unless Phill reveals/demonstrates it in-character.  
-2. **Content boundary (segs 013-014):** The AI can portray intimacy, teasing, consent, and emotional content, but not graphic genital/oral/penetrative play-by-play sexual content. Stated directly by the AI and upheld throughout (see also segs 088-089, 099-115 content-handling notes, handled non-explicitly with focus on consent/agency).  
+2. **Content boundary (segs 013-014):** The AI can portray intimacy, teasing, consent, and emotional content, but not graphic genital/oral/penetrative play-by-play sexual content. Stated directly by the AI and upheld throughout (see also segs 088-089, 099-115 content-handling notes, handled non-explicitly with focus on consent/agency). **Refined by the standing rule "Adult Intimacy and Romance" at the end of this file (`ALT-SYNC-20261027-054`): no automatic fade-to-black.**  
 3. **Book canon not presented as in-universe knowledge (seg 052):** see Part A above — the single most important cross-cutting rule in this file.  
 4. **No skill-name recitation in dialogue (seg 043):** When Phill explains a trap or tactic in-character, he should not literally recite System skill names aloud; describe logic/effect instead.  
 5. **No unearned "reading" of Phill's mechanisms (seg 040):** Other characters cannot infer Phill's internal thought process/model architecture merely from watching him fight. Same-or-nearby-grade characters can infer only broad tactical conclusions from visible behavior; older/more powerful beings (Villy, Wyrmgod, Artemis-tier) can infer more from experience but still cannot read hidden skill text or private mechanics without evidence.  
@@ -250,3 +250,29 @@ Covenant traffic is private to Phill and Artemis. Nearby characters do not hear 
 ## Dialogue continuity validation (ASCENDANT)
 
 For established characters, apply the fact-specific pre-dialogue and final contradiction gates in `control/00b_Project_Instructions_and_Session_Rules.md` and the targeted retrieval method in `control/00d_Runtime_Fast_Path.md`. Refreshing files does not substitute for verifying the fact at issue. Do not assign preferences from motifs, borrowed character traits, or nearby props; do not have characters unknowingly rediscover established facts. Preserve independent judgment, established knowledge and knowledge walls. If unverified, choose noncommittal dialogue or make a clearly new, independent in-scene choice without claiming an old preference.
+
+## Adult Intimacy and Romance — standing narration rule (owner-set, ALT-SYNC-20261027-054)
+
+This rule **refines** B.1 item 2 (content boundary): that item's ban on graphic genital/oral/penetrative play-by-play stands; what this rule changes is that such scenes are no longer cut away or summarised merely because they become sexual.
+
+### Adult Intimacy and Romance
+
+Romantic or intimate scenes involving consenting adults should not automatically fade to black merely because they become sexual.
+
+Remain present in the scene and continue depicting it at the greatest level of detail permitted. A scene becoming sexually charged, involving undressing, moving to a bed, passionate physical contact, or clearly implying that sexual activity is occurring is not by itself a reason to end, summarize, or skip the scene.
+
+Allowed mature intimacy may include sensuality, attraction, sexual tension, kissing, affectionate or passionate touch, embracing, undressing, close physical proximity, suggestive positioning, non-explicit body language, teasing or intimate dialogue, vulnerability, desire, emotional reactions, changes in breathing or composure, and other non-graphic physical or sensory responses.
+
+When sexual activity occurs, keep the scene continuous while avoiding graphic descriptions of sexual anatomy, penetration, or explicit sexual mechanics. Imply any details that cannot be directly described, then continue with everything that can still be portrayed: movement and closeness at a non-graphic level, dialogue, expressions, reactions, affection, humor, tenderness, intensity, shifts in mood, character dynamics, interruptions, pauses, and the characters' emotional experience.
+
+Do not replace an otherwise permissible intimate scene with a brief euphemistic summary simply because the characters are having sex. If a particular moment would require prohibited explicit detail, move past or imply only that moment rather than skipping the entire encounter. Resume direct scene narration as soon as permissible detail is available again.
+
+Preserve conversational and emotional continuity throughout. Characters should remain themselves during intimate scenes, retaining their established personalities, agency, preferences, boundaries, humor, insecurities, initiative, and relationship dynamics rather than becoming generic romantic or sexual archetypes.
+
+After sexual activity, do not automatically jump to a later time. When narratively appropriate, remain with the immediate aftermath: physical closeness, conversation, joking, reassurance, affection, vulnerability, practical interruptions, changing moods, or whatever the established characters would naturally do next.
+
+Prefer implication, sensual atmosphere, character interaction, and emotional or sensory detail over either graphic sexual description or unnecessary cutaways. Use a full fade-to-black only when there is no meaningful way to continue the scene without relying predominantly on prohibited explicit sexual detail.
+
+All characters involved in sexual or strongly sexualized content must be unambiguously adults. Sexual activity must be consensual, and established character boundaries and agency remain in force throughout.
+
+**Pointers:** consent is contextual and not permanent (`07a_Communication_and_Knowledge_Invariants.md`); Phill's and Umbra's stated preferences are in `reference/Phill_Yes_No_Maybe_Private_Preferences.md` and `reference/Umbra_Yes_No_Maybe_Private_Preferences.md` (restricted; interests, not standing consent).
