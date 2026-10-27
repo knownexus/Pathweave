@@ -1,0 +1,45 @@
+schema: pathweave-transcript-package/v1
+transcript_id: TX-ASC-20261027-009
+canon: ASCENDANT
+date: 2026-10-27
+title: Refresh canon status
+classification: exact
+status: immutable
+canon_effect: evidence_only
+source_original_name: Refresh_canon_status_2026-10-27T22-40-25-912Z_part-003-of-005.md
+source_sha256: 0918b8edcd392f6ea006b790952eebb1f733f66936ba6ac258b813473079b526
+notes: |
+  Imported from upload Refresh_canon_status_2026-10-27T22-40-25-912Z_part-003-of-005.md; 0 immediately repeated byte-identical message blocks removed.
+  Raw upload preserved at canons/ASCENDANT/transcript_archive/source_imports/2026-10-27/Refresh_canon_status_2026-10-27T22-40-25-912Z_part-003-of-005.md.
+sharding:
+  target_messages: 100
+  preferred_min_messages: 75
+  preferred_max_messages: 125
+  hard_max_messages: 130
+  preserve_user_assistant_exchange: true
+  range_basis: retained-visible-message-ordinal
+parts:
+  - sequence: 001
+    file: shard-001_messages-0001-0099.md
+    legacy_path: canons/ASCENDANT/transcript_archive/source_imports/2026-10-27/Refresh_canon_status_2026-10-27T22-40-25-912Z_part-003-of-005.md
+    legacy_byte_start: 0
+    legacy_byte_end: 62280
+    git_blob: eb5e1ae828413fef28184c735dec9da25813e8c6
+    bytes: 62280
+    sha256: 69b427b81d9dd02e7898a90e2bfad94a572aa203c94a3743aa2d665bc90adc31
+    message_count: 99
+    messages_start: 0001
+    messages_end: 0099
+    boundary_reason: user-message-boundary
+  - sequence: 002
+    file: shard-002_messages-0100-0204.md
+    legacy_path: canons/ASCENDANT/transcript_archive/source_imports/2026-10-27/Refresh_canon_status_2026-10-27T22-40-25-912Z_part-003-of-005.md
+    legacy_byte_start: 62280
+    legacy_byte_end: 131614
+    git_blob: 6d3ea7f936969b896fe147b4a8ac162ebdc3308b
+    bytes: 69334
+    sha256: cdbb784d02b73b6006abb6812d053b8218f99f1016b349812ec0c00eccea0115
+    message_count: 105
+    messages_start: 0100
+    messages_end: 0204
+    boundary_reason: source-end
