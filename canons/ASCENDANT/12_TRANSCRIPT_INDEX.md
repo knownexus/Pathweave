@@ -109,6 +109,11 @@ High-value common-ancestry package:
 | 089 | `TX-ASC-20261025-009` | 2026-10-25 | Refresh status | 44 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
 | 090 | `TX-ASC-20261025-010` | 2026-10-25 | Live capture CAP-ASC-20261025-000044 | 9 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
 | 091 | `TX-ASC-20261025-011` | 2026-10-25 | Live capture CAP-ASC-20261025-000045 | 29 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
+| 092 | `TX-ASC-20261027-001` | 2026-10-27 | Startup verification status | 168 retained messages in 2 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 093 | `TX-ASC-20261027-002` | 2026-10-27 | Startup verification status | 149 retained messages in 2 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 094 | `TX-ASC-20261027-003` | 2026-10-27 | Startup verification status | 148 retained messages in 2 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 095 | `TX-ASC-20261027-004` | 2026-10-27 | Startup verification status | 174 retained messages in 2 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 096 | `TX-ASC-20261027-005` | 2026-10-27 | Startup verification status | 123 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
 
 Recovered exact source, packaged as `TX-ASC-20261019-026`: `transcript_archive/source_imports/2026-10-19/README_Write_Academy_Boundaries_Part12_to_Part13.md` records the owner-supplied `Write Academy Boundaries` export that bridges Parts 12→13 and supplies the substantive literal span tracked by `GAP-ASC-20261019-001`.
 
