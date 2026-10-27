@@ -11,7 +11,7 @@
 - Parent fork: ROOT (legacy `MAIN`) at `CP-20261002-004 / SYNC-20261002-003`
 - Last checkpoint ID: `ALT-CP-20261022-030`
 - Last successful **complete** safe-canon sync ID: `ALT-SYNC-20261022-033`
-- Latest sync attempt: `ALT-SYNC-20261027-047` (`PARTIAL — all discovery entries promoted, mirrors and indexes currentized; only coverage repairs remain`)
+- Latest sync attempt: `ALT-SYNC-20261027-048` (`PARTIAL — all discovery entries promoted, mirrors and indexes currentized; only coverage repairs remain`)
 - Next checkpoint sequence: `031`
 - Pending/PARTIAL ASCENDANT checkpoints: `0`
 - Pending coverage-repair items tracked by ledger: `10`
@@ -182,3 +182,6 @@ The older pending coverage repairs `ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVE
 
 ## ALT-SYNC-20261027-047 — extent of causal rejection and save state; thread rulings
 **Status:** PARTIAL; no story advancement or checkpoint. Owner added: every thread is about twice as fast, it survives the memory re-block, and the knowledge of how and why it increased does not. Recorded the full extent (mechanism, difficulty, consent effects, tested range, untested limits) of causal rejection and the modular save state in the new `skill_sheets/Phill_Causal_Rejection_and_Save_State.md`, with rulings in File 02, `07b`, both Phill skill sheets, the Phill mirror, Jake's cover, glossary, callback guard, open questions and state. **Left PENDING:** coverage repairs only.
+
+## ALT-SYNC-20261027-048 — Personal Authority: causal authority recorded in the stat sheet
+**Status:** PARTIAL; no story advancement or checkpoint. Added to `02_Phill_Stat_Sheet.md` a consolidated Personal Authority record with the new **causal authority** aspect, its boundaries (standing, consent, understanding first, not universal) and the observed uses of his Authority; cross-referenced in `07b`, Phill's skill sheets and mirror, the Bible, glossary and open questions. **Left PENDING:** coverage repairs only.

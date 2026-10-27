@@ -107,3 +107,6 @@ Apply the current Character Bible and Relationship Map identity/relationship loc
 
 ## Owner rulings — ALT-SYNC-20261027-047
 - Every thread is about twice as fast, and that (with the other gains) survives the memory re-block; Jake keeps the speed but not the knowledge of how or why it increased. Causal rejection and the save state: see `skill_sheets/Phill_Causal_Rejection_and_Save_State.md`.
+
+## Authority — ALT-SYNC-20261027-048
+- Personal Authority now includes a **causal authority** aspect (owner: "a trace of causality"); the stat sheet (File 02) holds the consolidated record of what his Authority can do and its boundaries (standing, consent, understanding first). Not a named skill.

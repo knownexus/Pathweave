@@ -5,7 +5,7 @@
 **Mirror only. `02_Phill_Stat_Sheet.md` and `07b_Mechanics_Reference.md` control exact mechanics.** Currentized through `ALT-SYNC-20261027-047`. Sources: `TX-ASC-20261027-009` and `-010` (callback chunks `099`, `100 20261027`), `TX-ASC-20261027-011`.
 
 ## What these are
-Two techniques Phill developed on 27 October after his authority gained a **trace of causality** (owner out-of-character: "my authority grew slightly, now including a trace of causality"). Neither is a named System skill; no level, attribute or Transcendence change. Both survive the memory re-block as capability; see the knowledge ruling at the end.
+Two techniques Phill developed on 27 October after his Personal Authority gained a **causal aspect ("causal authority")**, recorded with its boundaries in `02_Phill_Stat_Sheet.md` (owner out-of-character: "my authority grew slightly, now including a trace of causality"). Neither is a named System skill; no level, attribute or Transcendence change. Both survive the memory re-block as capability; see the knowledge ruling at the end.
 
 ## 1. Causal rejection (severing causal past events to undo an injury or a broken state)
 
