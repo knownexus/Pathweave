@@ -11,7 +11,7 @@
 - Parent fork: ROOT (legacy `MAIN`) at `CP-20261002-004 / SYNC-20261002-003`
 - Last checkpoint ID: `ALT-CP-20261022-030`
 - Last successful **complete** safe-canon sync ID: `ALT-SYNC-20261022-033`
-- Latest sync attempt: `ALT-SYNC-20261027-043` (`PARTIAL — all discovery entries promoted and character/reference mirrors currentized; Shadowed Assembly upgrade claim and coverage repairs remain`)
+- Latest sync attempt: `ALT-SYNC-20261027-044` (`PARTIAL — all discovery entries promoted, mirrors and indexes currentized; only coverage repairs remain`)
 - Next checkpoint sequence: `031`
 - Pending/PARTIAL ASCENDANT checkpoints: `0`
 - Pending coverage-repair items tracked by ledger: `10`
@@ -67,7 +67,7 @@ The older pending coverage repairs `ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVE
 **Status:** `MERGED` via `ALT-SYNC-20261022-033`. **Source:** `TX-ASC-20261022-001` msgs 0001–1004 (owner-designated canonical export; some assistant replies absent). **Endpoint:** about 15:40, ground-floor corridor of the residence; Jake (Phill), Vi (Umbra), Charlie (Jake Thayne) and Eli (Caleb) heading to the Academy entrance to meet Tessa; duck silent in Charlie's bag. **Key changes:** restricted Phill learned his identity and the exercise, chose to continue under cover with combat memories sealed, relearned connection-movement, recovered his black storage ring, activated Thread Phill; kitchen access recommended (supervised); two revenge coalitions (Mira + Novi, Art + Artemis). **Targets:** current state, Character Bible, Relationship Map, Timeline, Open Threads, mechanics reference, glossary, exercise reference §14, new cover records.
 
 ## ALT-INDEX-20261025-023 — Shadownet translator and subsequent private scene
-**Status:** PARTIAL via `ALT-SYNC-20261025-039`: translator and reconnaissance discussion promoted; **Shadowed Assembly Ancient→Legendary upgrade remains PENDING** (needs sheet/System verification).
+**Status:** MERGED via `ALT-SYNC-20261027-044` (the Shadowed Assembly upgrade Ancient → Legendary is owner-confirmed in `TX-ASC-20261025-003` and recorded in File 02; the private scene is not promoted).
 **Observations:** Phill builds a shadow-resonance translator and receives a narrated rarity upgrade for Shadowed Assembly from Ancient to Legendary; verify the authoritative stat sheet and exact System mechanics before adopting. He gives Umbra the device for Court testing. Phill proposes voluntary shadow reconnaissance; Umbra distinguishes Court intelligence practices from arbitrary intrusion, while Caleb rejects using his room as a test. Ori and Vey remain present in Shadowchat. After returning to Phill's room, Phill and Umbra engage in a private consensual authority-role exercise; this is contextual, not a permanent shift in relationship boundaries. No combat or GAP closure.
 
 
@@ -140,3 +140,6 @@ The older pending coverage repairs `ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVE
 
 ## ALT-SYNC-20261027-043 — Mirrors, sheets and indexes currentized to 27 October
 **Status:** PARTIAL; no story advancement or checkpoint. Folded the 22–27 October promotions into the lower layers: `07b_Mechanics_Reference.md`, `02_Phill_Stat_Sheet.md` (no stat change), both Phill skill sheets, the current mirrors for Phill, Umbra, Jake Thayne and Caleb Thayne, new current sheets for Tessa and for Ori and Vey (index updated), all four Academy cover records (section 8), the glossary, `reference/Court_of_Shadows_Training_Academy.md` §23 and the calendar, the callback knowledge-boundary guard and reverse provenance map, `06`/`08`/`09`, superseded markers on stale `03`/`05` lines, and `reference/FIGHT_INDEX.md` (`FIGHT-ASC-0187`, `-0188`). **Not changed:** Mira, Art, Artemis and other mirrors (no new facts), Vex Inc files, visual identity locks (no new appearance facts beyond the barn-owl and shadow skin forms already noted as unlocked). **Left PENDING:** Shadowed Assembly upgrade claim, Jake's title sheet check, coverage repairs.
+
+## ALT-SYNC-20261027-044 — Shadowed Assembly upgrade and Jake's title confirmed
+**Status:** PARTIAL; no story advancement or checkpoint. Owner pointed to the transcripts: `TX-ASC-20261025-003` carries Phill's out-of-character confirmation that [Shadowed Assembly] upgraded (Ancient → Legendary, on building the Shadownet translator), and `TX-ASC-20261027-004` carries the System text of Jake's [Long-Suffering Companion] title. Recorded in `02_Phill_Stat_Sheet.md`, `07b_Mechanics_Reference.md`, Phill skill sheet and mirror, Jake's current sheet, glossary, Open Threads, Open Questions and `00_CURRENT_STATE.md`; `ALT-INDEX-20261025-023` marked MERGED. **Left PENDING:** coverage repairs only.

@@ -3,7 +3,7 @@
 **BRANCH GUARD:** ASCENDANT persistent canon only. Never use this state to update ROOT.
 
 **Current checkpoint:** `ALT-CP-20261022-030`  
-**Latest sync attempt:** `ALT-SYNC-20261027-043` — `PARTIAL` (all discovery entries promoted except the Shadowed Assembly upgrade claim; coverage repairs remain)  
+**Latest sync attempt:** `ALT-SYNC-20261027-044` — `PARTIAL` (all discovery entries promoted; coverage repairs remain)  
 **Last complete safe-canon sync:** `ALT-SYNC-20261022-033`  
 **Provisional endpoint (sync-derived, NOT a verified checkpoint):** the end of `TX-ASC-20261027-005`, below. Ground it with a real `[[checkpoint]]` from the live chat.  
 **Scene status:** paused OOC by `[[sync]]`; do not advance the story as part of maintenance.  
@@ -61,13 +61,12 @@ Fuller cover detail: `character_sheets/covers/`.
 
 - **Current meeting:** the Operational Review Associate trial decision and its terms; the Arbiter proposal; the separate Shadow Adviser role; Court policy on aware shadows; Shadownet testing.
 - Academy: sparring tournament (Saturday 7 November, registration closes Wednesday 4 November, supervised assessment); Tessa (lesson with Phill, must not learn Vi or Owlbra's identity); old-courtyard markings; kitchen-coordinator approval; Charlie's potatoes.
-- Phill: re-blocking his memories later; the Blue match offer to Umbra; Umbra's offered authority lessons; Jake's title [Long-Suffering Companion] to verify on his sheet.
+- Phill: re-blocking his memories later; the Blue match offer to Umbra; Umbra's offered authority lessons.
 - Revenge coalitions against Phill: **Mira + Novi** and **Art + Artemis**; matching enchanted pajamas; Charlie's duck discovery (may have occurred; not recorded); Irish-dance date; recurring cuddle appointment.
 
 ## Still-open maintenance boundaries
 
 - The coverage-repair gaps (`GAP-ASC-20261018-001`, `-002`, `GAP-ASC-20261019-001`/`-002`, `GAP-ASC-20261021-001`, `GAP-ASC-20261022-001` and the older ones) stay unresolved unless an exact authorized source repairs them; never reconstruct their wording.
-- The narrated Shadowed Assembly Ancient to Legendary upgrade (`ALT-INDEX-20261025-023`) is unverified: check the stat sheet before treating it as true.
 - `TX-ASC-20261022-001` lacks some assistant replies; do not reconstruct them.
 - The Court meeting detail was drawn from transcripts, not a live checkpoint; the last message may differ from the chat.
 - `CAP-ASC-20261025-000043`'s receipt reports partial coverage and overlaps `TX-ASC-20261025-007`; the export is the fuller source.
