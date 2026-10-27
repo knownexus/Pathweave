@@ -96,3 +96,6 @@ Apply the current Character Bible and Relationship Map identity/relationship loc
 - Court: private Shadow Adviser offer; in-role interview; first senior meeting positive; proposed three-month **Operational Review Associate** trial (second meeting in progress); proposed Office of the Arbiter. See Relationship Map. Nothing is signed.
 - Told Umbra about his personal authority and thread architecture; lent her 1,000 threads once. Shadow skin and a resonant voice are available (see `07b_Mechanics_Reference.md`).
 - Dance background: competitive ballroom/Latin family; favourite to dance with Umbra: tango; favourite to just do: the Charleston. He enjoys kitchen prep and cooking full breakfasts for friends.
+
+## Currentization — ALT-SYNC-20261027-044
+- [Shadowed Assembly] upgraded from ANCIENT to LEGENDARY on building the Shadownet translator (owner-confirmed, `TX-ASC-20261025-003`); see File 02 and `07b_Mechanics_Reference.md`.

@@ -54,4 +54,4 @@ Do not infer mechanics from descriptive prose when File 02 has an explicit value
 - **Memory seal:** currently released (reversible, temporary); see `07b_Mechanics_Reference.md`.
 - **Shadow skin:** living-shadow covering from Realm resonance; can sit under or over his armour; resonant voice. Observed behaviour only, no System skill name.
 - **Thread relay to Umbra:** 1,000 of his 1,024 threads can be lent to a consenting partner as a compartmentalised relay; capability does not imply permission.
-- **Unverified:** the narrated Shadowed Assembly upgrade; do not adopt.
+- **[Shadowed Assembly]** is LEGENDARY (upgraded from ANCIENT on building the Shadownet translator; `ALT-SYNC-20261027-044`).

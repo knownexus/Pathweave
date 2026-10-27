@@ -713,7 +713,7 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 
 ## Shadows, Shadownet and Academy social threads — ALT-SYNC-20261025-039
 - **Aware shadows (Ori, Vey):** Umbra agreed Phill may attend a future senior-officials discussion on treating aware shadows with dignity. Welcome signs, reception and migration are speculative; no Court policy exists. Voluntary shadow reconnaissance was proposed; Umbra distinguishes Court intelligence from arbitrary intrusion and Caleb refused his room as a test.
-- **Shadownet translator:** built and handed to Umbra for Court testing; results unknown. A narrated rarity upgrade of Shadowed Assembly is **not** promoted; verify against the sheet and System text first.
+- **Shadownet translator:** built and handed to Umbra for Court testing; results unknown. [Shadowed Assembly] was upgraded Ancient → Legendary on building it (owner-confirmed; recorded in File 02, `ALT-SYNC-20261027-044`).
 - **Tessa:** group gathering/cards-or-pool plans were carried out as the pool evening; Tessa's planned lesson with Phill "tomorrow" has not occurred; she must not learn Vi/Owlbra identity.
 - **Jake best-man hypothetical and Minaga contract jokes:** hypothetical only, no engagement.
 - **Umbra's authority lessons:** open invitation, she asked to be warned before an authority contest.
@@ -729,5 +729,5 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 - **Memory block:** Phill is currently **unsealed**; re-blocking and separating the Academy memories later is his plan. Jake (Charlie), Caleb (Eli) and Umbra's skills stay sealed in the Academy exercise.
 - **Tournament:** novice registration closes Wednesday 4 November (Academy local), tournament Saturday 7 November; Charlie wants the individual event; nobody has registered; an assessment is required; four friends vs three team places.
 - **Blue match:** Phill offered after the meeting to let Umbra fight a model of her ("Blue") through his body; not held.
-- **Charlie:** potatoes in the Academy kitchen; Eli and the punch jokes; Jake's System title [Long-Suffering Companion] (+50 Toughness, +50 Willpower per the text Phill showed) was shown to Umbra; not yet on Jake's sheet, verify.
+- **Charlie:** potatoes in the Academy kitchen; Eli and the punch jokes; Jake's System title [Long-Suffering Companion] (+50 Toughness, +50 Willpower per the text Phill showed) was shown to Umbra; now recorded on Jake's current sheet (`ALT-SYNC-20261027-044`).
 - **Unanswered at the breakfast table:** Charlie's regular-breakfast question (now past).

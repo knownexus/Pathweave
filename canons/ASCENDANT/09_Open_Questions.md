@@ -143,6 +143,5 @@ Like Section 2, this is **not a question Phill can answer**. It is a documented 
 - Did the second senior meeting approve the Operational Review Associate trial, and on what terms? Is the Arbiter office put to the board?
 - When will Phill re-block his memories, and what happens to Academy attendance (Jake persona) now that he has been unsealed?
 - Will Umbra's offered Blue match be held, and is Blue present?
-- Does Jake's [Long-Suffering Companion] title exist on his sheet, and is Umbra eligible for a comparable title?
-- Is the Shadowed Assembly rarity upgrade real (needs the System text)?
+- Is Umbra eligible for a title comparable to Jake's [Long-Suffering Companion] (the System says requirements are not disclosed)? How did Jake earn it?
 - What does Tessa's lesson with Phill cover, and when? Will anyone enter the sparring tournament (registration closes 4 November)?

@@ -280,7 +280,7 @@ these are conservative mechanical deltas from ALT-CP-20261004-003. The checkpoin
 | [Repair Through Continuity] | LEGENDARY | Repairs an item through continuity between surviving structure, compatible material, and the Records defining what the item has become. |  
 | [Appraisal of Form, Record, Path, and Function] | MYTHICAL | Evidence-grounded appraisal of form, Records, developmental Path, functional properties, compatibility and relevant interactions; during genuine observed use/reaction can distinguish roles such as substrate, catalyst, carrier, active property, contaminant, affinity pressure, stabilizer and consequential dependency. Repeated exposure can refine functional profiles. Does not grant unknown recipes, inaccessible Records or unsupported properties; inference remains inference. |  
 | [Perfect Harvest of Worthy Prey] | ANCIENT | Harvests useful components while preserving important magical/Record-bearing qualities. |  
-| [Shadowed Assembly] | ANCIENT | Shadow-oriented subtle/precise assembly and crafting. |
+| [Shadowed Assembly] | LEGENDARY | Shadow-oriented subtle/precise assembly and crafting. **Upgraded from ANCIENT** on building the Shadownet translator (a shadow device carrying intent as resonance and tuned to Umbra's Shadow Realm so it needs no operator), ALT-SYNC-20261027-044; owner-confirmed in play, exact System notification text not shown, no new effect beyond the evolved concept established. (`TX-ASC-20261025-003`) |
 
 ### 1.6 Titles (active)
 
@@ -795,4 +795,4 @@ Promoted from `ALT-INDEX-20261020-002` F004–F005 (`TX-ASC-20261019-026`). Quot
 
 ## Currentization note — ALT-SYNC-20261027-043
 
-Between 22 and 27 October no Race, Class, Profession, attribute, Transcendence-count, equipment or 1,024-thread change is established. Demonstrated-capability detail (shadow skin, shadow-connection travel, thread relay, combat models, memory-seal release) is recorded in `07b_Mechanics_Reference.md` under ALT-SYNC-20261027-043 and is not a stat change. The Shadowed Assembly rarity claim in `ALT-INDEX-20261025-023` remains PENDING until verified against the System text; this sheet's Shadowed Assembly row stands. Phill's memories and abilities are currently **unsealed** (Umbra released the temporary seal, `TX-ASC-20261027-002`).
+Between 22 and 27 October no Race, Class, Profession, attribute, Transcendence-count, equipment or 1,024-thread change is established. Demonstrated-capability detail (shadow skin, shadow-connection travel, thread relay, combat models, memory-seal release) is recorded in `07b_Mechanics_Reference.md` under ALT-SYNC-20261027-043 and is not a stat change. [Shadowed Assembly] is now recorded as LEGENDARY (upgraded from ANCIENT, `ALT-SYNC-20261027-044`). Phill's memories and abilities are currently **unsealed** (Umbra released the temporary seal, `TX-ASC-20261027-002`).
