@@ -722,3 +722,12 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 - **Senior meeting (afternoon of the morning above):** Umbra introduces Phill as her partner, then discusses the provisional Operational Review Associate trial; Phill attends after his first classes; **memory restoration beforehand** was agreed in principle (his choice, before the meeting, with time to settle). Open: whether it was done, what the officers said, any decision. Supersedes the earlier "in a few days" timing. Reconcile with the Shadow Adviser thread: both are Court roles for Phill; the trial title is separate and nothing is final. `TX-ASC-20261025-006`–`-009`.
 - **Kitchen:** the duty chef allowed Jake a station for breakfast; his shadows remain restricted to cleaning utensils and unwashed produce; supervised-access approval is still pending.
 - **Breakfast scene:** Charlie asked whether Phill will cook regularly; Vi asked about his kitchen morning; unanswered.
+
+## Court trial, Arbiter and Academy tournament — ALT-SYNC-20261027-042
+- **Operational Review Associate trial:** the first senior meeting reacted positively; the second meeting is **in progress** (questions on reporting process, confidential access, departmental challenge, and whether reviews of legitimacy as well as efficiency are in scope). No decision recorded. Supersedes "senior meeting this afternoon" in `ALT-SYNC-20261025-041`.
+- **Office of the Arbiter:** proposal only, separate from the trial; not presented to officials yet as far as recorded.
+- **Memory block:** Phill is currently **unsealed**; re-blocking and separating the Academy memories later is his plan. Jake (Charlie), Caleb (Eli) and Umbra's skills stay sealed in the Academy exercise.
+- **Tournament:** novice registration closes Wednesday 4 November (Academy local), tournament Saturday 7 November; Charlie wants the individual event; nobody has registered; an assessment is required; four friends vs three team places.
+- **Blue match:** Phill offered after the meeting to let Umbra fight a model of her ("Blue") through his body; not held.
+- **Charlie:** potatoes in the Academy kitchen; Eli and the punch jokes; Jake's System title [Long-Suffering Companion] (+50 Toughness, +50 Willpower per the text Phill showed) was shown to Umbra; not yet on Jake's sheet, verify.
+- **Unanswered at the breakfast table:** Charlie's regular-breakfast question (now past).

@@ -1464,3 +1464,7 @@ Sources: `ALT-CP-20261018-022` and surviving `TX-ASC-20261018-001` import-candid
 
 ## ASCENDANT bounded discovery — ALT-SYNC-20261025-040
 - **Umbra's pride in the Court:** told by Phill that the Court gives assassins, operatives and security experts a place to learn and be safe, she said she built it so people who work in shadows need not apologise for what they are, with competence respected, loyalty meaningful and none of hers standing alone. She is proud of it, rarely says so, and was moved to hear a member say it makes them feel safer. In the recruit role-play she said she would admit Phill (honest answers, loyalty with judgment, clarify and challenge before leaving); this was in-role, not a real appointment. Source: `TX-ASC-20261025-005` msgs 0001–0036; `ALT-INDEX-20261025-025`.
+
+## ASCENDANT bounded discovery — ALT-SYNC-20261027-042
+- **Umbra on the Court's accountability:** she wants disagreement and refuses to protect Phill from legitimate consequences, supports an independent investigative body even if it sits beyond her direct authority provided its authority is legitimised and accountable, and treats "who reviews the reviewer" as a core design question. Source: `TX-ASC-20261027-002`, `-003`, `-005`; `ALT-INDEX-20261027-003`–`006`.
+- **Phill's self-limits:** capability is not permission; a standing thread asks whether he has the right before any action; he will not impose help or a fallback that makes consent meaningless; he is exploring his role as an investigator, not an executive. Same sources.

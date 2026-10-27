@@ -442,37 +442,37 @@ packages:
     id: TX-ASC-20261025-010
     date: 2026-10-25
     manifest: transcripts/sessions/2026-10-25/TX-ASC-20261025-010/manifest.yaml
-    semantic_index: pending
+    semantic_index: done
   - order: 092
     id: TX-ASC-20261025-011
     date: 2026-10-25
     manifest: transcripts/sessions/2026-10-25/TX-ASC-20261025-011/manifest.yaml
-    semantic_index: pending
+    semantic_index: done
   - order: 093
     id: TX-ASC-20261027-001
     date: 2026-10-27
     manifest: transcripts/sessions/2026-10-27/TX-ASC-20261027-001/manifest.yaml
-    semantic_index: pending
+    semantic_index: done
   - order: 094
     id: TX-ASC-20261027-002
     date: 2026-10-27
     manifest: transcripts/sessions/2026-10-27/TX-ASC-20261027-002/manifest.yaml
-    semantic_index: pending
+    semantic_index: done
   - order: 095
     id: TX-ASC-20261027-003
     date: 2026-10-27
     manifest: transcripts/sessions/2026-10-27/TX-ASC-20261027-003/manifest.yaml
-    semantic_index: pending
+    semantic_index: done
   - order: 096
     id: TX-ASC-20261027-004
     date: 2026-10-27
     manifest: transcripts/sessions/2026-10-27/TX-ASC-20261027-004/manifest.yaml
-    semantic_index: pending
+    semantic_index: done
   - order: 097
     id: TX-ASC-20261027-005
     date: 2026-10-27
     manifest: transcripts/sessions/2026-10-27/TX-ASC-20261027-005/manifest.yaml
-    semantic_index: pending
+    semantic_index: done
 active_spool:
   id: TX-ASC-LIVE-001
   path: canons/ASCENDANT/transcript_archive/live_spools/12_LIVE_RAW_TRANSCRIPT_PART17.md

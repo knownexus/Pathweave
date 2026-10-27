@@ -1,0 +1,11 @@
+# Passage test, shared threads, second senior meeting
+
+TX-ASC-20261027-005 messages 0001-0123. Package complete. Final part of the "Startup verification status" export; its last message is the endpoint.
+
+0001-0013: They walk through the passage together; Phill tests whether Umbra can close and reopen it before the meeting; he teleports away ("See you at the meeting") and severs her perception of him so she tries alone (he watches from nearby) and succeeds.
+0014-0043: Phill explains why he did not help (a fallback can be detrimental, her success should be hers). He tells Umbra she has a tell (nose quiver) and shares details of his 1,024 cognition threads (hundreds on muscles, 12 on awareness, a thread that argues against each decision, one that asks whether he has the right).
+0044-0101: Phill explains the threads can run combat models; Blue began as a combat model of Mira. He offers, after the meeting, to let her fight "Blue" (a model of her) through his body. With consent he gives Umbra 1,000 threads for a time as relay and processor (no memory shared), then at combat speed, then with his conative skills, precognition and transcendent skills; he stresses that capability is not permission and keeps a thread asking whether he has the right. He eases her back.
+0102-0117: Banter about his introduction meeting (about 20 threads used) and a door handle illusion.
+0118-0123: At the Court's senior meeting Umbra opens by asking for candour, presents the proposed three-month Operational Review Associate trial (oversight and planning, not an executive post, subject to administrative approval, removable on risk), then asks Phill to outline the role and what powers it must not have. He says: examine operations, identify weaknesses, recommend; no taking over departments or issuing orders; evidence-based, challengeable recommendations; oversight, defined access and termination possible; capability does not mean right. Officials raise reporting process, confidential access and the difference between efficiency review and reviewing whether policies are legitimate; Umbra says she will treat the second with particular care. The package ends mid-discussion.
+
+Discovery only. No fight (a Blue match is offered, not held).
