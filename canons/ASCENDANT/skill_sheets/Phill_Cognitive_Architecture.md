@@ -8,7 +8,7 @@
 
 ## Current demonstrated operating point
 
-- **1,024 concurrent cognitive threads stable** in current ASCENDANT canon.
+- **1,024 concurrent cognitive threads stable** in current ASCENDANT canon. *(Superseded 27 October, `ALT-SYNC-20261027-046`: comfortable capacity is now 2,048 threads, each about twice as fast; 1,024 was his earlier comfortable configuration.)*
 - Earlier durable state: 512 stable distinct threads, with higher counts possible at increasing cost before later advancement.
 - CP021 does **not** establish a higher stable thread count.
 - Thread count is not itself a named System skill/title unless an explicit System notification says otherwise.
@@ -134,7 +134,7 @@ Phill remains user-controlled for meaningful decisions, and cognition expands pr
 - This is context-specific relational support, not an independent control layer, permanent access channel, or universal processing benchmark.
 
 ## ALT-SYNC-20261027-043 additions (told to Umbra, `TX-ASC-20261027-005`)
-- 1,024 threads: hundreds track muscle and tendons (Phill's figure 310), 12 hold surroundings (target, near-field directions, floor, ceiling, corridor, three scanning for threats), one standing thread asks whether he has the **right** to do something and nothing is approved until it says yes, and at least one always dissents. He can assign threads to run combat models (Blue began as one) and set threads against each other (used when deciding on Aeon as patron).
+- Of his threads (1,024 at the time of telling): hundreds track muscle and tendons (Phill's figure 310), 12 hold surroundings (target, near-field directions, floor, ceiling, corridor, three scanning for threats), one standing thread asks whether he has the **right** to do something and nothing is approved until it says yes, and at least one always dissents. He can assign threads to run combat models (Blue began as one) and set threads against each other (used when deciding on Aeon as patron).
 - He can lend 1,000 threads to a consenting partner as a relay; her thoughts stay separate, his memories stay private; speed and conative-skill extension are narrated as a temporary overlay, not a transfer.
 - His introduction meeting used about 20 threads.
 

@@ -18,7 +18,7 @@
 - Founder Director of Vex Inc. Morenaga holds operational Finance; Arnold heads R&D. Finance & Audit Director remains vacant unless newer authority says otherwise.
 - Vex-chat icon: **🦊**.
 - Current persistent scene: defer to `00_CURRENT_STATE.md` (CP030: Court of Shadows Academy, memory-restricted, under the cover "Jake"). Cover-only Academy facts live in `character_sheets/covers/Jake_cover_of_Phill.md`, not here.
-- Current mechanics: defer to File 02. Stable anchors are **Human (C) 346 / B-grade Relentless Hunter of the Living Principle 350 / Crafter of Worthy Prey 343**, **9 Transcendences**, and **1,024 stable demonstrated cognitive threads** (CP024, promoted under ALT-SYNC-20261020-024).
+- Current mechanics: defer to File 02. Stable anchors are **Human (C) 346 / B-grade Relentless Hunter of the Living Principle 350 / Crafter of Worthy Prey 343**, **9 Transcendences**, and **2,048 comfortable cognitive threads, each about twice as fast as before** (tested 27 October, `ALT-SYNC-20261027-046`; the earlier 1,024 figure from CP024 was his previous comfortable configuration).
 
 ## Current relationship context
 - Established romantic/intimate partners include Mira, Art, Artemis, Eve/Nevermore and Umbra.
@@ -101,6 +101,6 @@ Apply the current Character Bible and Relationship Map identity/relationship loc
 - [Shadowed Assembly] upgraded from ANCIENT to LEGENDARY on building the Shadownet translator (owner-confirmed, `TX-ASC-20261025-003`); see File 02 and `07b_Mechanics_Reference.md`.
 
 ## Currentization — ALT-SYNC-20261027-046 (27 October)
-- Cognition 2,048 comfortable threads; title [The Soul That Refused to Tire]; authority with a trace of causality; Villy rates his passive spiritual resistance solid to mid A-grade (benchmark). Memories are released; re-block planned the same night, keeping the gains and suppressing his ambient presence while Jake.
+- Cognition: **2,048 comfortable threads, each roughly twice as fast as before** (about four times the practical throughput; a single thread would be unpleasant but probably survivable); title [The Soul That Refused to Tire]; authority with a trace of causality; Villy rates his passive spiritual resistance solid to mid A-grade (benchmark). Memories are released; re-block planned the same night, keeping the gains and suppressing his ambient presence while Jake.
 - Court: second senior meeting approved the Operational Review Associate trial in principle; Shadow Adviser recognised as a personal designation; Arbiter proposal to a separate working session; chess game with a senior official to be arranged.
 - Medical wing: tested causal rejection on himself and plans to train with the Court's healers and volunteer as an occasional field medic.
