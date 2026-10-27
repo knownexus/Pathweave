@@ -74,3 +74,6 @@ Chunk references are `<number> <date>`: callback files `057`–`061` exist for b
 | Callback | Guard |
 |---|---|
 | Thread speed doubling and the causal techniques — `099`–`101 20261027` | The speed (every thread) and the capacity survive the memory re-block; the knowledge of **how and why** the speed increased is suppressed (owner ruling): Jake does not know. Per Umbra's re-block plan, knowledge of the techniques also stays suppressed. |
+
+## Addition — ALT-SYNC-20261027-051
+| Umbra's "Yes · No · Maybe" form — `076 20261024`, `078 20261025`; file `reference/Umbra_Yes_No_Maybe_Private_Preferences.md` | **Phill and Umbra only.** Jake (Charlie), Caleb (Eli), Tessa, Court officials, operatives and all Academy personas do not know it. Consent is contextual; no blanket or permanent consent. |

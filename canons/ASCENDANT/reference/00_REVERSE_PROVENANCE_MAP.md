@@ -87,3 +87,6 @@ Chunk references are `<number> <date>` (see the note in `00_CALLBACK_KNOWLEDGE_B
 
 ## Addition — ALT-SYNC-20261027-050
 | Dedicated Court of Shadows folder (Court, Academy, classes, officials, Phill's role, Arbiter, aware shadows, operations) | `court_of_shadows/` (index `00_COURT_OF_SHADOWS_INDEX.md`) | `084`–`101` (25–27 Oct) and the 20–24 Oct school chunks | `TX-ASC-20261020-009` … `TX-ASC-20261027-011` | Consolidation of existing canon plus owner-requested **provisional names** (not from transcripts). |
+
+## Addition — ALT-SYNC-20261027-051
+| Umbra's completed "Yes · No · Maybe" form | `reference/Umbra_Yes_No_Maybe_Private_Preferences.md`; `character_sheets/current/Umbra_Character_Sheet.md` | `076 20261024`, `078 20261025` | owner-supplied file `Umbra_YesNoMaybe.odt` (27 Oct); scene `TX-ASC-20261024-005` shard-002 msgs 0101–0199 | Restricted private reference; owner-authored in Umbra's voice. |
