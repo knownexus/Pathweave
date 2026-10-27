@@ -194,5 +194,9 @@
 | FIGHT-ASC-0184 | Academy padded-knife close-range baseline | test | Academy instructor vs Phill as "Jake" (his undercover-exercise cover name) | TX-ASC-20261020-010 #0068 |
 | FIGHT-ASC-0187 | Umbra's shadow-construct authority test of Phill's blade | test | Umbra, Phill (as a Court "recruit" in the role-play) | TX-ASC-20261025-004 #0065 |
 | FIGHT-ASC-0188 | Academy self-defence class: balance-under-pressure partner drills | test | Phill (as "Jake", skills/instincts sealed) vs instructor, then Phill and Vi (Umbra) as partners | TX-ASC-20261027-001 #0056 |
+| FIGHT-ASC-0189 | Phill vs. Umbra: courtyard shadow-control spar before Court operatives | spar | Phill (shadow skin, then integrated shadow armour), Umbra | TX-ASC-20261027-007 #0108 |
+| FIGHT-ASC-0190 | Basic no-abilities spar: Phill vs. a Court operative | spar | Phill, one Court operative (unnamed) | TX-ASC-20261027-008 #0018 |
+| FIGHT-ASC-0191 | "Kill me": operatives' attempts on Phill | test | Phill vs a Court operative with a blade (others offered) | TX-ASC-20261027-008 #0066 |
+| FIGHT-ASC-0192 | Villy's graduated soul-pressure training of Phill | test | Villy (the Malefic Viper, applying non-destructive pressure), Phill | TX-ASC-20261027-010 #0033 |
 
-188 fights.
+192 fights.
