@@ -10,7 +10,7 @@
 - **Consent is contextual, not permanent.** A "Yes" is an interest, not blanket or standing consent; safewords, prior limits and aftercare always apply. Where a note says "spontaneous" it requires explicit standing permission from a trusted partner inside an established relationship. Actual consent stays absolute inside consensual non-consent fiction.
 - **Do not extrapolate** unshown acts or mechanical consequences; do not use this file to narrate scenes the transcript did not show.
 - **Knowledge boundary:** Phill and Umbra only (other partners know only what they were told themselves; Jake Thayne, Caleb, Tessa, Court officials, operatives and all Academy personas do not).
-- **Reading the form.** Single rating per item: *Yes – Into*, *Yes – Willing*, *Maybe*, *No* (Sex & Kink) and *Often / Sometimes / Never* (Language, Feelings). Indicators (T, B, X, !) are reproduced as given; the form's legend was not supplied, so do not decode them. Blank Notes mean no note was written.
+- **Reading the form.** Single rating per item: *Yes – Into*, *Yes – Willing*, *Maybe*, *No* (Sex & Kink) and *Often / Sometimes / Never* (Language, Feelings). Indicators: **T** = Top/giver; **B** = Bottom/receiver; **X** = never tried; **!** = favourite / very interested (owner-supplied legend, `ALT-SYNC-20261027-053`). Blank Notes mean no note was written.
 - **Summary:** aftercare, decompression and a return to baseline are essential; age-play for Phill is the parental/carer position; blood play only with appropriate healing and without excess damage; breath play within safe limits; collars are contextual roleplay of ownership, not true ownership; the feelings section keeps real love, safety, trust and being wanted underneath any negotiated dynamic.
 
 
