@@ -192,5 +192,7 @@
 | FIGHT-ASC-0185 | Phill (shadow armour) vs. Mira — circle-boundary boss fight | test | Phill (shadow armour, shadow foxes), Mira | TX-ASC-20261020-005 #0030 |
 | FIGHT-ASC-0186 | Umbra's pre-restriction baseline assessment of Phill | test | Umbra, Phill | TX-ASC-20261020-007 #0016 |
 | FIGHT-ASC-0184 | Academy padded-knife close-range baseline | test | Academy instructor vs Phill as "Jake" (his undercover-exercise cover name) | TX-ASC-20261020-010 #0068 |
+| FIGHT-ASC-0187 | Umbra's shadow-construct authority test of Phill's blade | test | Umbra, Phill (as a Court "recruit" in the role-play) | TX-ASC-20261025-004 #0065 |
+| FIGHT-ASC-0188 | Academy self-defence class: balance-under-pressure partner drills | test | Phill (as "Jake", skills/instincts sealed) vs instructor, then Phill and Vi (Umbra) as partners | TX-ASC-20261027-001 #0056 |
 
-186 fights.
+188 fights.
