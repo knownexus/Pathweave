@@ -323,7 +323,7 @@ Phill explicitly discarded the first generated Villy arrival and requested a res
 
 Portrayal corrections the owner issued in play; the corrected version is controlling and the erroneous lines are not facts.
 - **Character knowledge:** characters cannot know Phill's private thoughts, soul-space simulations or intended actions; Umbra cannot react to what she has not seen or been told (`TX-ASC-20261025-007` msg 0086).
-- **Identity/alias:** Eli addresses Phill as "Jake" at the Academy (`TX-ASC-20261024-004`). Umbra remembers earlier shared visits even though Phill's memory is restricted. Umbra was told Phill's nickname "Umby" is accepted.
+- **Identity/alias:** Eli addresses Phill as "Jake" at the Academy (`TX-ASC-20261024-004`). Umbra remembers earlier shared visits even though Phill's memory is restricted. Umbra was told Phill's nickname "Umby" is accepted — it has been accepted since 16 Oct and is not unconfirmed (`07a`, ALT-SYNC-20261027-055).
 - **Fox preference:** Umbra's fox preference was wrongly reassigned in an earlier draft; the unsupported answer was retracted (`TX-ASC-20261023-005`). Umbra did not know of Phill's training with Artemis, Wymgod, Villy and Aeon, or of his personal authority, before the role-play lesson (`TX-ASC-20261025-004` OOC note).
 - **Rules:** pool turn-order and stalemate corrections (`TX-ASC-20261024-004`); characters need not keep asking Phill's permission (`TX-ASC-20261023-002`).
 - **Capture reliability:** CAP-ASC-20261025-000043 reports PARTIAL coverage and one transcription discrepancy; the export `TX-ASC-20261025-007` is the fuller source.

@@ -11,7 +11,7 @@
 - Parent fork: ROOT (legacy `MAIN`) at `CP-20261002-004 / SYNC-20261002-003`
 - Last checkpoint ID: `ALT-CP-20261022-030`
 - Last successful **complete** safe-canon sync ID: `ALT-SYNC-20261022-033`
-- Latest sync attempt: `ALT-SYNC-20261027-054` (`PARTIAL — all discovery entries promoted, mirrors and indexes currentized; only coverage repairs remain`)
+- Latest sync attempt: `ALT-SYNC-20261027-055` (`PARTIAL — all discovery entries promoted, mirrors and indexes currentized; only coverage repairs remain`)
 - Next checkpoint sequence: `031`
 - Pending/PARTIAL ASCENDANT checkpoints: `0`
 - Pending coverage-repair items tracked by ledger: `10`
@@ -203,3 +203,6 @@ The older pending coverage repairs `ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVE
 
 ## ALT-SYNC-20261027-054 — standing rule: Adult Intimacy and Romance
 **Status:** PARTIAL; no story advancement. Owner added a standing narration rule (no automatic fade-to-black for consenting adults; stay present, non-graphic detail, keep characterisation, remain in the aftermath) to `07_Rules_and_System_Mechanics.md`, refining B.1 item 2. **Left PENDING:** coverage repairs only.
+
+## ALT-SYNC-20261027-055 — "Umby" recorded as established
+**Status:** PARTIAL; no story advancement. Cause of repeated "new/unconfirmed" treatment: the nickname was absent from every startup-loaded rule/state file and appeared only in scattered Relationship Map/Glossary/Retcons lines worded as "allowed restricted Phill" (the 22 Oct re-affirmation), plus an 11 Oct chunk caveat about negotiation. Added an authoritative "Established address terms" section to `07a` with the full history (11 Oct proposal; 16 Oct acceptance; 22 Oct re-affirmation; ongoing use) and scope, a line in `00_CURRENT_STATE.md`, and reworded the misleading entries. **Left PENDING:** coverage repairs only.

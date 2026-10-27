@@ -139,5 +139,5 @@ buttons along the way; real loot; Morenaga motive; nothing is innocent; lever; h
 - Phill’s current movement/connection/Desolation capabilities must come from current stat/mechanics authority, not reconstructed from this scene.
 - Court security weaknesses described here are historical findings and may have been changed afterward.
 - Umbra’s Divine-Realm exercise was explicitly negotiated and consented to. It does not establish blanket permission to enter her Realm later.
-- The “Umby” nickname is negotiated specifically between Phill and Umbra; it is not a universal nickname license.
+- The “Umby” nickname is negotiated specifically between Phill and Umbra; it is not a universal nickname license. (This is the 11 Oct beginning only: it was accepted 16 Oct and is established; see `07a`.)
 - Earth’s emotional meaning is explicitly corrected by Phill in-source; do not turn this visit into a grand homecoming without later evidence.
