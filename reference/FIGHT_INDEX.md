@@ -1915,3 +1915,39 @@ Location: Academy training wing, self-defence classroom mats
 Outcome: Phill learns to recover balance by relying on the stumble-catch instinct and his threads; he then guides Vi, finds and exploits her mistakes (feet too close, weight over-committed), and she improves; he kisses her when she falls (a joke promise). Safe, unskilled, no serious injury.
 Tags: #academy #self-defence #balance #vi #novice #sparring-prep
 Source: `TX-ASC-20261027-001` msgs 0049–0103. The class also covers safe falling (msgs 0101–0168) which is not scored here.
+
+## FIGHT-ASC-0189 — Phill vs. Umbra: courtyard shadow-control spar before Court operatives
+Start: TX-ASC-20261027-007 canons/ASCENDANT/transcripts/sessions/2026-10-27/TX-ASC-20261027-007/shard-002_messages-0101-0169.md msg 0108 — "*I wrap myself in shadow skin, and steal control of the shadows from her and send them back towards her."
+End:   TX-ASC-20261027-008 canons/ASCENDANT/transcripts/sessions/2026-10-27/TX-ASC-20261027-008/shard-001_messages-0001-0099.md msg 0013 — "Umbra gives him a short nod.Umbra: "Agreed."She turns toward the courtyard"
+Kind: spar · Who: Phill (shadow skin, then integrated shadow armour), Umbra · Watching: about twenty Court operatives and Court members (a courtyard cleared by Umbra)
+Location: a courtyard inside the Court of Shadows
+Outcome: Phill matches and redirects her shadow strands, binds her and kisses her nose; she flattens the courtyard's shadows and he dodges; he challenges her to fight as Umbra and, in armour with tenfold gravity from his authority, captures her arm, spikes her throat and collars her with a hunter/prey condition. Umbra concedes that exchange, then reverses the condition by changing what the relationship means (entering control voluntarily, pinning him), and the two call it and reopen the courtyard. Used as a lesson for the operatives.
+Tags: #umbra #phill #shadow-control #authority #collar #lesson #operatives #shadow-armour
+Source: `TX-ASC-20261027-007` msgs 0076–0169 (chase from 0076, spar from 0108); `TX-ASC-20261027-008` msgs 0001–0013. The collar is a real, state-dependent condition, not decoration.
+
+## FIGHT-ASC-0190 — Basic no-abilities spar: Phill vs. a Court operative
+Start: TX-ASC-20261027-008 canons/ASCENDANT/transcripts/sessions/2026-10-27/TX-ASC-20261027-008/shard-001_messages-0001-0099.md msg 0018 — "*I take a stance* Whenever you're ready"
+End:   TX-ASC-20261027-008 canons/ASCENDANT/transcripts/sessions/2026-10-27/TX-ASC-20261027-008/shard-001_messages-0001-0099.md msg 0021 — "The operative settles into the rhythm Phill gives him."
+Kind: spar · Who: Phill, one Court operative (unnamed) · Watching: Umbra, other operatives
+Location: the same Court courtyard
+Outcome: With no skills, shadows, authority or equipment tricks, Phill lets the operative set the rhythm, yields and checks conventionally, teaches him to rely on contact, then steps round an over-committed cross into a held rear choke without cranking it; the lesson is structure, expectation and over-commitment. No injury.
+Tags: #court-operative #basic-spar #no-abilities #structure #lesson
+Source: `TX-ASC-20261027-008` msgs 0017–0022.
+
+## FIGHT-ASC-0191 — "Kill me": operatives' attempts on Phill
+Start: TX-ASC-20261027-008 canons/ASCENDANT/transcripts/sessions/2026-10-27/TX-ASC-20261027-008/shard-001_messages-0001-0099.md msg 0066 — "Good.  You will not be harmed in any way. This isn't clever wordplay or a t"
+End:   TX-ASC-20261027-008 canons/ASCENDANT/transcripts/sessions/2026-10-27/TX-ASC-20261027-008/shard-001_messages-0001-0099.md msg 0069 — "The operative with the blade studies Phill for one last moment.Then they move."
+Kind: test · Who: Phill vs a Court operative with a blade (others offered) · Watching: Umbra, operatives
+Location: the Court courtyard
+Outcome: Phill, at full combat speed, negates damage connections; a blade across his throat cuts but leaves no wound, blood or consequence. The demonstration is stopped there; Umbra agreed not to retaliate and Phill would not allow her to. He later says Villy told him he could destroy his body and probably his true soul but would not trust that as final.
+Tags: #court-operative #negation #damage-immunity #consent #demonstration #causal-rejection
+Source: `TX-ASC-20261027-008` msgs 0064–0075. Only a knife attempt is on the page.
+
+## FIGHT-ASC-0192 — Villy's graduated soul-pressure training of Phill
+Start: TX-ASC-20261027-010 canons/ASCENDANT/transcripts/sessions/2026-10-27/TX-ASC-20261027-010/shard-001_messages-0001-0099.md msg 0033 — "The senior healer gives Phill a look of pure professional innocence."
+End:   TX-ASC-20261027-010 canons/ASCENDANT/transcripts/sessions/2026-10-27/TX-ASC-20261027-010/shard-002_messages-0100-0142.md msg 0118 — "The Malefic Viper lets the pressure fade completely this time."
+Kind: test · Who: Villy (the Malefic Viper, applying non-destructive pressure), Phill · Watching: Umbra, a senior healer and medics
+Location: the Court's medical wing
+Outcome: Over many hours Villy raises spiritual pressure in increments; Phill clears only the fatigue and keeps the strain, learns counter-pressure, a passive ambient presence and localised pressure nodes; he gains the title [The Soul That Refused to Tire]. Villy's estimate of his passive spiritual resistance rises from good B-grade to solid or mid A-grade. Never damaging; Phill ends it ("Shall we move onto other areas for now?").
+Tags: #villy #soul-pressure #soul-tempering #ambient-presence #title #medical-wing #consent
+Source: `TX-ASC-20261027-010` msgs 0031–0142. The hours between are summarised in the scene.

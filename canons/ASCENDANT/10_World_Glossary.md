@@ -513,3 +513,12 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 
 ## Glossary note — ALT-SYNC-20261027-045
 - **Office of the Arbiter** (update): presented to the Court's senior officials at the second senior meeting; no decision. Questions raised: board selection and removal, the two-thirds suspension threshold, and splitting investigation, findings, recommendations and enforcement. (`TX-ASC-20261027-006`)
+
+## ASCENDANT Glossary Additions — ALT-SYNC-20261027-046 (27 October)
+- **Causal rejection** — Phill's use of a trace of causality in his authority to sever the connection that keeps an injury or condition true so it resolves to the uninjured state; behaviour, not a named System skill. (`TX-ASC-20261027-009`)
+- **Save state** — Phill's modular reference of his own validated state (blood, mana, muscle, organs, neurology, soulshape) he can restore wholly or by module; can also steer a later causal event instead of reverting a bad state. (`TX-ASC-20261027-009`, `-010`)
+- **Ambient presence** — Phill's passive resting spiritual field trained under Villy; to be suppressed when he is re-blocked as Jake. (`TX-ASC-20261027-010`)
+- **[The Soul That Refused to Tire]** — System title earned by clearing only fatigue under sustained soul pressure; effects in File 02 and `07b_Mechanics_Reference.md`. (`TX-ASC-20261027-010` msg 0049)
+- **Phill timeout box** — Villy's proposed containment for Phill; see `07b_Mechanics_Reference.md`. (`TX-ASC-20261027-008`)
+- **Participation** (aware shadows) — wording the senior officials chose instead of "deployment" for voluntary shadow involvement. (`TX-ASC-20261027-007`)
+- **Medical wing** — the Court's medical facility where Phill's causal rejection is tested under a senior healer. (`TX-ASC-20261027-009`)

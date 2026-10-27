@@ -11,7 +11,7 @@
 - Parent fork: ROOT (legacy `MAIN`) at `CP-20261002-004 / SYNC-20261002-003`
 - Last checkpoint ID: `ALT-CP-20261022-030`
 - Last successful **complete** safe-canon sync ID: `ALT-SYNC-20261022-033`
-- Latest sync attempt: `ALT-SYNC-20261027-045` (`PARTIAL — all discovery entries promoted, mirrors and indexes currentized; only coverage repairs remain`)
+- Latest sync attempt: `ALT-SYNC-20261027-046` (`PARTIAL — all discovery entries promoted, mirrors and indexes currentized; only coverage repairs remain`)
 - Next checkpoint sequence: `031`
 - Pending/PARTIAL ASCENDANT checkpoints: `0`
 - Pending coverage-repair items tracked by ledger: `10`
@@ -134,6 +134,31 @@ The older pending coverage repairs `ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVE
 **Source:** `TX-ASC-20261027-006` (callback chunk 096). Continues `TX-ASC-20261027-005`; ends mid-meeting.
 
 
+## ALT-INDEX-20261027-008 — Second meeting conclusion and courtyard chase
+**Status:** MERGED via `ALT-SYNC-20261027-046` (bounded promotion).
+**Source:** `TX-ASC-20261027-007` (callback chunk 097).
+
+
+## ALT-INDEX-20261027-009 — Courtyard fight result, operatives and Villy
+**Status:** MERGED via `ALT-SYNC-20261027-046` (bounded promotion).
+**Source:** `TX-ASC-20261027-008` (callback chunk 098).
+
+
+## ALT-INDEX-20261027-010 — Causal rejection experiments and medical wing
+**Status:** MERGED via `ALT-SYNC-20261027-046` (bounded promotion).
+**Source:** `TX-ASC-20261027-009` (callback chunk 099).
+
+
+## ALT-INDEX-20261027-011 — Save state, mana, soul pressure and title
+**Status:** MERGED via `ALT-SYNC-20261027-046` (bounded promotion).
+**Source:** `TX-ASC-20261027-010` (callback chunk 100).
+
+
+## ALT-INDEX-20261027-012 — Night, 2,048 threads and re-block plan
+**Status:** MERGED via `ALT-SYNC-20261027-046` (bounded promotion).
+**Source:** `TX-ASC-20261027-011` (callback chunk 101).
+
+
 ## ALT-SYNC-20261025-040 — Latest transcript added, indexed and promoted
 **Status:** PARTIAL; no story advancement or checkpoint. Imported `TX-ASC-20261025-005` (36 msgs, supplied by Phill as an export; raw file named without milliseconds), indexed it (chunk 085, `ALT-INDEX-20261025-025`) and promoted it to the Character Bible and Timeline. `00_CURRENT_STATE.md` provisional endpoint moved to its last message. **Left PENDING:** Shadowed Assembly upgrade claim, coverage repairs.
 
@@ -151,3 +176,6 @@ The older pending coverage repairs `ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVE
 
 ## ALT-SYNC-20261027-045 — Transcript added to the end, indexed and promoted
 **Status:** PARTIAL; no story advancement or checkpoint. Imported `TX-ASC-20261027-006` (16 msgs, a continuation export), indexed it (chunk 096, `ALT-INDEX-20261027-007`), promoted it to Relationship Map, Timeline, Open Threads, Umbra mirror, glossary and provenance map, and moved the provisional endpoint in `00_CURRENT_STATE.md`. **Left PENDING:** coverage repairs only.
+
+## ALT-SYNC-20261027-046 — "Refresh canon status" export indexed and promoted
+**Status:** PARTIAL; no story advancement or checkpoint. Imported the five-part export (`TX-ASC-20261027-007`–`011`, 734 messages), indexed all five (chunks 097–101, `ALT-INDEX-20261027-008`–`012`), promoted to Relationship Map, Character Bible, Timeline, Open Threads, resolved/corrections/questions, glossary, 07b, File 02 (title, 2,048 threads), skill sheets, Phill/Umbra/Villy/Jake mirrors, Jake cover, callback guards and provenance map, added `FIGHT-ASC-0189`–`0192`, and moved the provisional endpoint. Promotion drew on a digest of all messages plus full reads of the key passages, not a line-by-line reread. **Left PENDING:** coverage repairs only.

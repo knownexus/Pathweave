@@ -145,3 +145,11 @@ Like Section 2, this is **not a question Phill can answer**. It is a documented 
 - Will Umbra's offered Blue match be held, and is Blue present?
 - Is Umbra eligible for a title comparable to Jake's [Long-Suffering Companion] (the System says requirements are not disclosed)? How did Jake earn it?
 - What does Tessa's lesson with Phill cover, and when? Will anyone enter the sparring tournament (registration closes 4 November)?
+
+## ALT-SYNC-20261027-046 — open questions (27 October)
+- Will the trial's formal terms and the Arbiter working session proceed as planned?
+- How will Jake (restricted Phill) behave with a 2,048-thread mind and A-grade passive resistance, given the plan to suppress outward expression? Which knowledge is suppressed?
+- Does [The Soul That Refused to Tire] interact with soul tempering gains if fatigue is cleared?
+- Where is the limit of causal rejection (true death, organ removal, other people's injuries without consent)?
+- What will the medical wing's integration rules be, and when does Phill's training start?
+- What did Phill's authority gain (a trace of causality) change in its resistance or scope?

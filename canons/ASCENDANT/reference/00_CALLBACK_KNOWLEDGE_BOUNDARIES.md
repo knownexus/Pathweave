@@ -59,3 +59,12 @@ Chunk references are `<number> <date>`: callback files `057`–`061` exist for b
 | Memory-seal release — `092 20261027` | Phill and Umbra only; the other three keep sealed skills. Phill's Academy memories were marked for later separation. |
 | Tessa's private feelings for Jake — `071`–`075 20261024` | **Tessa-private**; Phill does not know. |
 | Jake's [Long-Suffering Companion] title — `094 20261027` | Shown to Umbra by Phill; not an Academy fact. |
+
+## Additions — ALT-SYNC-20261027-046
+
+| Callback | Guard |
+|---|---|
+| Courtyard spar and operatives' questions — `097`, `098 20261027` | **Scene witnesses:** about twenty Court operatives and Court members saw the spar, the kill-me demonstration, the kisses and Phill's reveals (C-grade, nine Transcendents, friends with several Primordials). They do **not** know the Villy nickname or the silly-snake incident. Officials in the meeting did not see the courtyard. |
+| Villy's visit and soul-pressure training — `098`, `100 20261027` | **Scene participants:** Phill, Umbra, Villy, the senior healer and medics; Villy's guest terms apply (no unrestricted access). |
+| Causal rejection / save state / thread capacity — `099`–`101 20261027` | **Phill-restricted detail:** Umbra, Villy and medical staff saw effects; only Umbra (and Eve for the thread count) know 2,048 threads; other characters cannot see his cognitive threads. |
+| Memory re-block plan — `101 20261027` | Phill and Umbra only. |

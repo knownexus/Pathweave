@@ -327,3 +327,10 @@ Portrayal corrections the owner issued in play; the corrected version is control
 - **Fox preference:** Umbra's fox preference was wrongly reassigned in an earlier draft; the unsupported answer was retracted (`TX-ASC-20261023-005`). Umbra did not know of Phill's training with Artemis, Wymgod, Villy and Aeon, or of his personal authority, before the role-play lesson (`TX-ASC-20261025-004` OOC note).
 - **Rules:** pool turn-order and stalemate corrections (`TX-ASC-20261024-004`); characters need not keep asking Phill's permission (`TX-ASC-20261023-002`).
 - **Capture reliability:** CAP-ASC-20261025-000043 reports PARTIAL coverage and one transcription discrepancy; the export `TX-ASC-20261025-007` is the fuller source.
+
+## ALT-SYNC-20261027-046 — corrections observed 27 October
+- **Umbra's expertise:** she is a god-queen and elite assassin; never write her as learning basic presence or pressure concepts from Villy (`TX-ASC-20261027-010` msg 0004).
+- **Villy's reaction:** not prudish or awkward about Phill and Umbra's affection (`TX-ASC-20261027-009` msg 0047).
+- **Knowledge:** operatives cannot know of the "silly silly snake" incident (retracted, `TX-ASC-20261027-008` msg 0112); other characters cannot see Phill's cognitive threads (`TX-ASC-20261027-011` msg 0001); Umbra cannot know Phill's private soul-space simulations (see earlier).
+- **Nickname:** only Phill and Jake call the Malefic Viper "Villy"; Court staff do not.
+- **Transcript tails:** the assistant twice stalled waiting for Phill on a governance question posed to Umbra (`TX-ASC-20261027-007` msg 0023); do not stall the scene for a choice that is not Phill's.

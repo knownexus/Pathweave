@@ -69,3 +69,6 @@ Apply the current Character Bible and Relationship Map identity/relationship loc
 
 ## Titles — ALT-SYNC-20261027-044
 - **[Long-Suffering Companion]** (System title, a stat-bearing title Phill described as 'system accepted friend'): +50 Toughness, +50 Willpower, slightly improves mental resistance to exasperation caused by allies. Exact text in `TX-ASC-20261027-004` msgs 0081–0082. How and when he earned it is not shown. The System states title requirements are not disclosed and comparable experience does not guarantee the same title. Jake's other mechanics are unchanged.
+
+## Currentization — ALT-SYNC-20261027-046
+- Recalled in play (confirmed by Villy): Jake once repeatedly mutilated himself for several hours to test a new potion; and treated the Court's assassination attempt as his patron's training. Jake did not take part in the 27 October events (he was at the Academy as Charlie).

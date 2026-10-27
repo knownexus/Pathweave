@@ -69,3 +69,15 @@ Chunk references are `<number> <date>` (see the note in `00_CALLBACK_KNOWLEDGE_B
 
 ## Addition — ALT-SYNC-20261027-045
 | Second senior meeting / review process / Arbiter presentation | `03_Relationship_Map.md`; `05_Open_Threads_and_Unfinished_Business.md` | `096 20261027` | `TX-ASC-20261027-006` | Officials/Umbra/Phill only; no decision recorded. |
+
+## Additions — ALT-SYNC-20261027-046
+
+| Topic / retrieval key | Present authority to check first | Callback | Exact source route | Knowledge / caution |
+|---|---|---|---|---|
+| Second meeting conclusion / Shadow Adviser designation / Ori at the table | `03_Relationship_Map.md`; `05_Open_Threads_and_Unfinished_Business.md` | `097 20261027` | `TX-ASC-20261027-007` msgs 0001–0075 | Officials/Umbra/Phill; Ori present in Phill's shadow skin. |
+| Courtyard spar / collar condition | `07b_Mechanics_Reference.md`; `FIGHT-ASC-0189` | `097`, `098 20261027` | `TX-ASC-20261027-007` msgs 0101–0169; `-008` msgs 0001–0013 | Operatives witnessed. |
+| Basic spar / kill-me test / reveals | `FIGHT-ASC-0190`, `-0191`; `03_Relationship_Map.md` | `098 20261027` | `TX-ASC-20261027-008` | Operatives know C-grade and friends. |
+| Villy visit / timeout box | `character_sheets/current/Villy_Character_Sheet.md` | `098 20261027` | `TX-ASC-20261027-008` msgs 0072–0099 | Guest terms; nickname private. |
+| Causal rejection / save state / mana accumulator | `07b_Mechanics_Reference.md` | `099`, `100 20261027` | `TX-ASC-20261027-009`, `-010` | Observed behaviour, not skills. |
+| Soul pressure / [The Soul That Refused to Tire] | `02_Phill_Stat_Sheet.md`; `FIGHT-ASC-0192` | `100 20261027` | `TX-ASC-20261027-010` msgs 0031–0142 | Villy/Umbra/healer present. |
+| 2,048 threads / re-block plan | `skill_sheets/Phill_Cognitive_Architecture.md`; `00_CURRENT_STATE.md` | `101 20261027` | `TX-ASC-20261027-011` | Phill/Umbra only. |

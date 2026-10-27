@@ -1675,3 +1675,8 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 
 ## Second senior meeting continues — ALT-SYNC-20261027-045
 - The meeting moved from the trial's reporting and access questions to Phill's escalation process, safeguards for those who challenge leadership, and the first presentation of the Office of the Arbiter. It ended (in the record) with the senior official asking whether the trial runs under existing administration or waits for the Arbiter office, and Umbra giving Phill the floor. Source: `TX-ASC-20261027-006` msgs 0001–0016.
+
+## 27 October — meeting ends, courtyard, medical wing, night — ALT-SYNC-20261027-046
+- **Afternoon:** the second senior meeting ended (trial approved in principle; Shadow Adviser as a personal designation; aware-shadow working group; Shadownet controlled testing). Phill booped Umbra and fled; chase through the Court; courtyard spar before operatives; question session; the "kill me" demonstration; Villy arrived as a guest and left after most of the day. (`TX-ASC-20261027-007`, `-008`)
+- **Evening and night:** causal-rejection experiments on himself, first in the courtyard and then in the Court's medical wing; modular save state; mana-accumulator tests; hours of soul-pressure training and title [The Soul That Refused to Tire]; a mass-casualty cognitive-load simulation; Villy left; Phill and Umbra to her rooms, where Phill found his thread capacity is 2,048. (`TX-ASC-20261027-009`–`-011`)
+- **Next:** back to the Academy as Jake after re-blocking his memories.

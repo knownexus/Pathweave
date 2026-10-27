@@ -113,3 +113,7 @@ Umbra and Novi completed the facility exercise successfully; simulation injuries
 
 ## Currentization — ALT-SYNC-20261027-045
 - At the second senior meeting she asked the officials to challenge her, rejected "trust my intentions" as an accountability model, asked for proposals on how senior leadership including her can be challenged safely, and presented Phill's Office of the Arbiter proposal as separate from the trial, saying she will consider placing it outside her chain if its independence is real (`TX-ASC-20261027-006`).
+
+## Currentization — ALT-SYNC-20261027-046 (27 October)
+- Chased Phill through the Court after he booped her nose, then spared with him in a courtyard before Court operatives; she lost the first exchange to his collar, reversed the hunt by changing what the relationship meant, and told him not to give her a win. She taught the operatives while fighting (deny clean exchanges, fight the condition that makes a technique useful). Corrected: Umbra is a god-queen and elite assassin, never portrayed as unaware of presence and pressure concepts.
+- Told operatives and officials she treats Phill's role as separate from their relationship, and allowed Villy as an invited guest only (not unrestricted access). Took Phill to her rooms after the day and prefers to suppress the outward expression of his new ambient presence when his memories are re-blocked.
