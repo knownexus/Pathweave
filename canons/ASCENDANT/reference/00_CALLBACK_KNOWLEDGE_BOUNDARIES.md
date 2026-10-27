@@ -77,3 +77,6 @@ Chunk references are `<number> <date>`: callback files `057`–`061` exist for b
 
 ## Addition — ALT-SYNC-20261027-051
 | Umbra's "Yes · No · Maybe" form — `076 20261024`, `078 20261025`; file `reference/Umbra_Yes_No_Maybe_Private_Preferences.md` | **Phill and Umbra only.** Jake (Charlie), Caleb (Eli), Tessa, Court officials, operatives and all Academy personas do not know it. Consent is contextual; no blanket or permanent consent. |
+
+## Addition — ALT-SYNC-20261027-052
+| Phill's "Yes · No · Maybe" form — `076 20261024`; file `reference/Phill_Yes_No_Maybe_Private_Preferences.md` | **Phill and Umbra only** (other partners know only what they were told). Not known to Jake (Charlie), Caleb (Eli), Tessa, officials, operatives or Academy personas. |
