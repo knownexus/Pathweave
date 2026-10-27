@@ -2,7 +2,7 @@
 
 **BRANCH GUARD:** ASCENDANT persistent canon only. Never use this file to update ROOT. **Same person, not a new character:** this file holds only what belongs to the cover "Eli / Elias" worn by **Caleb Thayne**. Facts true of Caleb Thayne regardless of the cover go on Caleb Thayne's own records; see `00_COVER_IDENTITIES.md` for the layer rules.
 
-## Current status — `ALT-SYNC-20261022-033`
+## Current status — `ALT-SYNC-20261022-033`; days 2–3 added by `ALT-SYNC-20261027-043` (section 8)
 
 - Restricted Phill has known since `TX-ASC-20261022-001` msg 0441 that Eli is Caleb Thayne, a real Judge of the Court. As Eli he holds **no** Judge authority; combat-training layer still restricted.
 - He set a discreet perimeter without calling Academy security when Phill vanished, to protect the exercise (msg 0426). Once slipped and called Charlie "Jake" in the stairwell (msg 0990).
@@ -99,3 +99,10 @@ Cover-layer facts from the owner-designated canonical transcript, in story order
 - The group (Jake, Vi, Charlie, Eli, Tessa) agreed to change out of training clothes and meet back at the table in fifteen minutes to explore the grounds. (`TX-ASC-20261022-001` msgs 0930–0931)
 - In the dormitory stairwell Caleb (Eli) slipped and called Charlie "Jake"; Jake Thayne told him not to use that name there. (`TX-ASC-20261022-001` msg 0990)
 - Running joke: House Duckington ("Charlie Duckington", "Lord Jake Duckington"; Eli's coat of arms of two ducks and a loaf of bread). Charlie's threatened surname "Quack" backfired, and Vi now calls Jake (Phill) "Jake Quack" / "Lord Quack". (`TX-ASC-20261022-001` msgs 0996–1000) *(also on the real-person record)*
+
+## 8. Academy days after the first (22–27 October) — `ALT-SYNC-20261027-043`
+
+- **Block Four pool night:** Eli beat Phill in a tactical eight-ball endgame (Phill played below his ability; only Jake Thayne could tell) and split games with Tessa (`TX-ASC-20261024-004`).
+- **Punch bowl:** Phill's improvised "punch guy" cover-story joke made Eli the group's punch devotee; the lunch server offered to take flavour suggestions (`TX-ASC-20261027-001`).
+- **Dance and tournament:** learned the waltz from Charlie (`TX-ASC-20261027-002`); open to individual and team novice events (`TX-ASC-20261027-001`).
+- **Bleedover guards:** Eli did not know about Phill's memory release or the Court meetings. In Academy dialogue always call Phill "Jake" (corrected in `TX-ASC-20261024-004`).

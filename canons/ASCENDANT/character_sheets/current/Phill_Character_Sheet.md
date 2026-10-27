@@ -90,3 +90,9 @@ Novi chose adoption and independence and calls Phill Dad and Umbra Mum. Phill's 
 ## Cross-relationship continuity guard (current)
 
 Apply the current Character Bible and Relationship Map identity/relationship locks across **all** bonds. Academy Jake is restricted Phill, Vi is Umbra, Charlie is Jake Thayne, Eli is Caleb; memory restriction and aliases do not make replacement people or reset existing romantic, familial, platonic or professional relationships. Thread Phill is a projection, not an independent romantic partner. Preserve this person's full established voice, agency, opinions, relationships and knowledge boundaries rather than reducing the cover to a trope. Latest relationship-specific status wins over older historical descriptions; never infer transferred consent, confidential knowledge or memories.
+
+## Currentization — ALT-SYNC-20261027-043 (22–27 October)
+- Memories and abilities are **unsealed** (Umbra released the temporary seal); Academy memories marked so he can separate them again. As Jake he completed Academy kitchen work, the self-defence class and a dance demo.
+- Court: private Shadow Adviser offer; in-role interview; first senior meeting positive; proposed three-month **Operational Review Associate** trial (second meeting in progress); proposed Office of the Arbiter. See Relationship Map. Nothing is signed.
+- Told Umbra about his personal authority and thread architecture; lent her 1,000 threads once. Shadow skin and a resonant voice are available (see `07b_Mechanics_Reference.md`).
+- Dance background: competitive ballroom/Latin family; favourite to dance with Umbra: tango; favourite to just do: the Charleston. He enjoys kitchen prep and cooking full breakfasts for friends.

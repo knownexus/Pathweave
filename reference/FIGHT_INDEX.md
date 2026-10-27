@@ -1897,3 +1897,21 @@ Location: Academy physical-baseline training room
 Outcome: Three slow, telegraphed padded-knife attacks are avoided or redirected; final escape roll creates space, though technique needs improvement. No serious injury. Instructor emphasizes survival and disengagement over winning.
 Tags: #academy #assessment #padded-knife #undercover-exercise
 Source: `TX-ASC-20261020-010` shard-001 msgs 0068–0082. "Jake" is restricted Phill's cover name in the active exercise (Jake Thayne is "Charlie"), so the trainee is Phill.
+
+## FIGHT-ASC-0187 — Umbra's shadow-construct authority test of Phill's blade
+Start: TX-ASC-20261025-004 canons/ASCENDANT/transcripts/sessions/2026-10-25/TX-ASC-20261025-004/shard-001_messages-0001-0082.md msg 0065 — "Thank you mistress *i take the blade, study it, and form my own"
+End:   TX-ASC-20261025-004 canons/ASCENDANT/transcripts/sessions/2026-10-25/TX-ASC-20261025-004/shard-001_messages-0001-0082.md msg 0068 — "Umbra watches the construct again as Phill reinforces it"
+Kind: test · Who: Umbra, Phill (as a Court "recruit" in the role-play) · Watching: nobody
+Location: a private room (Phill's by the last stated scene change)
+Outcome: Phill forms a shadow blade from overlapping definitions backed by his personal authority; Umbra presses with shadow mana, intent ("Become dull"), redefinition ("Tool", "Decoration", "Object") and authority, and the blade holds; she recognises an ownership claim she had not taught and stops. Bounded consenting construct-stability exercise, no harm.
+Tags: #umbra #phill #authority #shadow-blade #construct-stability #role-play
+Source: `TX-ASC-20261025-004` msgs 0061–0082 (Umbra's demonstration at 0064). Umbra learns of his personal authority only after the test (msgs 0069–0076).
+
+## FIGHT-ASC-0188 — Academy self-defence class: balance-under-pressure partner drills
+Start: TX-ASC-20261027-001 canons/ASCENDANT/transcripts/sessions/2026-10-27/TX-ASC-20261027-001/shard-001_messages-0001-0100.md msg 0056 — "The instructor nodded.Instructor: “Good. Keep your knees relaxed.”"
+End:   TX-ASC-20261027-001 canons/ASCENDANT/transcripts/sessions/2026-10-27/TX-ASC-20261027-001/shard-002_messages-0101-0168.md msg 0103 — "Vi accepted Phill's hand and rose to her feet"
+Kind: test · Who: Phill (as "Jake", skills/instincts sealed) vs instructor, then Phill and Vi (Umbra) as partners · Watching: Charlie, Eli, other Academy students
+Location: Academy training wing, self-defence classroom mats
+Outcome: Phill learns to recover balance by relying on the stumble-catch instinct and his threads; he then guides Vi, finds and exploits her mistakes (feet too close, weight over-committed), and she improves; he kisses her when she falls (a joke promise). Safe, unskilled, no serious injury.
+Tags: #academy #self-defence #balance #vi #novice #sparring-prep
+Source: `TX-ASC-20261027-001` msgs 0049–0103. The class also covers safe falling (msgs 0101–0168) which is not scored here.

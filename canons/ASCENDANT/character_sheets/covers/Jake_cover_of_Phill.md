@@ -2,7 +2,7 @@
 
 **BRANCH GUARD:** ASCENDANT persistent canon only. Never use this file to update ROOT. **Same person, not a new character:** this file holds only what belongs to the cover "Jake" worn by **Phill**. Facts true of Phill regardless of the cover go on Phill's own records; see `00_COVER_IDENTITIES.md` for the layer rules.
 
-## Current status — `ALT-SYNC-20261022-033`
+## Current status — `ALT-SYNC-20261022-033`; days 2–3 added by `ALT-SYNC-20261027-043` (section 8)
 
 - **Threads at the Academy:** his cognitive threads are part of him (bloodline), not magic, a skill or an ability (owner ruling, 2026-10-22), so class bans on magic/System abilities do not cover them. Instructors do not know about the threads; he refused to explain his bloodline to the movement instructor (`TX-ASC-20261022-001` msgs 0741–0750).
 - **Supersedes the knowledge guard in §1 below.** Since the forest episode (`TX-ASC-20261022-001` msgs 0415–0442) the wearer knows his real name is Phill, that Jake is an alias, the exercise, all four real identities and that Novi is real. His combat memories, instincts and techniques remain sealed.
@@ -221,3 +221,13 @@ Cover-layer facts from the owner-designated canonical transcript, in story order
 - A loaf of bread was in Charlie's (Jake Thayne's) top drawer. Jake (Phill) teleported it to the second drawer with his movement skill. Charlie kept the bread and announced he would watch them until someone slips up. (`TX-ASC-20261022-001` msgs 0957–0961) *(also on the real-person record)*
 - Jake (Phill) teleported Charlie's duck plush into Charlie's bag; per the owner-accepted correction it sits there silent and undiscovered. (`TX-ASC-20261022-001` msgs 0971, 1002) *(also on the real-person record)*
 - Running joke: House Duckington ("Charlie Duckington", "Lord Jake Duckington"; Eli's coat of arms of two ducks and a loaf of bread). Charlie's threatened surname "Quack" backfired, and Vi now calls Jake (Phill) "Jake Quack" / "Lord Quack". (`TX-ASC-20261022-001` msgs 0996–1000) *(also on the real-person record)*
+
+## 8. Academy days after the first (22–27 October) — `ALT-SYNC-20261027-043`
+
+- **Courtyard and library:** Jake (Phill) mapped the old courtyard's worn grooves with DOUG, built non-destructive shadow-assembly replicas, left the markings undisturbed, and in the library drew a paper levitation formation from principles he derived (`TX-ASC-20261023-002`, `-003`).
+- **Tessa:** told her about his partners, Novi and his blessing in cover (Charlie declined details); later, when she invited him on a one-on-one walk he took as friendly, he told her kindly he is in a committed relationship with Vi and valued her as a friend; she accepted. She does not know his real identity (`TX-ASC-20261024-004`).
+- **Owlbra:** Umbra attended dinners and the pool night as a barn owl; Tessa sees only an intelligent owl (`TX-ASC-20261024-002`, `-003`).
+- **Kitchen:** passed his assessment earlier; the duty chef allows vegetable prep and the opening rush, a station for a friends' breakfast, shadows only for cleaning utensils and unwashed produce; supervised-access approval from the coordinator still pending. He cooked a full breakfast for four and introduced Charlie to the duty chef for potato peeling (`TX-ASC-20261025-009`, `-011`, `TX-ASC-20261027-001`).
+- **Self-defence class:** with combat skills, memories and instincts sealed he drilled balance and safe falling and partnered Vi; the Autumn Sparring Tournament notice (Saturday 7 November) interests the four (`TX-ASC-20261027-001`). Another trainee watched the terrace waltz demo, to whom he said he used to dance.
+- **Memory seal released** at the end of day 3 by Umbra in a courtyard; Phill left the Academy for the Court. His Jake persona resumes when the seal is re-applied (`TX-ASC-20261027-002`).
+- **Bleedover guards:** Tessa knows only that Jake is committed to Vi; she does not know Phill, Umbra, the Court meetings, the memory release, Owlbra's identity or Vi's disguise. Do not let Jake's Academy persona carry Phill's Court plans.

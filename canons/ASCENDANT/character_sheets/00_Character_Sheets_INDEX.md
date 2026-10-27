@@ -37,6 +37,8 @@ The `current/` directory is the **single fast-reference route for present portra
 - `current/Tavian_Character_Sheet.md`
 - `current/Wyrmgod_Character_Sheet.md`
 - `current/System_Entity_Character_Sheet.md`
+- `current/Tessa_Character_Sheet.md` — Academy trainee; knows only the covers.
+- `current/Ori_and_Vey_Character_Sheet.md` — aware shadows; independent beings, mechanics unverified.
 
 The older root-level sheets retain long-form history/portrayal material and remain useful where not superseded by newer current facts. **When a `current/` mirror exists, never select the root-level duplicate merely because code search returns it first.**
 

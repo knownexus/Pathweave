@@ -497,3 +497,16 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 - New nickname: Phill calls Umbra "my mistress of cuddles". Umbra says the title is Phill's alone to use; Jake Thayne answers with "Your Snuggliness", and Umbra steals the top slice of his sandwich with a shadow tendril. (`TX-ASC-20261022-001` msgs 0645–0646)
 - Umbra's private nickname from Phill is "Umby"; she allowed restricted Phill to use it (in private). (`TX-ASC-20261022-001` msgs 0897–0900)
 - Running joke: House Duckington ("Charlie Duckington", "Lord Jake Duckington"; Eli's coat of arms of two ducks and a loaf of bread). Charlie's threatened surname "Quack" backfired, and Vi now calls Jake (Phill) "Jake Quack" / "Lord Quack". (`TX-ASC-20261022-001` msgs 0996–1000)
+
+## ASCENDANT Glossary Additions — ALT-SYNC-20261027-043 (22–27 October)
+
+- **Owlbra** — Umbra's barn-owl form made with Phill's transformation collar; publicly an owl at the Academy; speaks only via private Vex groups. (`TX-ASC-20261023-005`)
+- **Shadow skin** — Phill's living-shadow covering from Realm resonance; can sit under or over armour; gives a resonant voice. Observed behaviour, not a named System skill. (`07b_Mechanics_Reference.md`)
+- **Shadow Adviser** — Umbra's private, personal appointment of Phill: counsel and invited attendance only, no authority to give orders in her name; announcement and seal pending. (`TX-ASC-20261023-004`)
+- **Operational Review Associate** — the proposed three-month trial title for Phill: oversight and planning, no executive authority, removable on risk, subject to administrative approval; discussed at two senior meetings. (`TX-ASC-20261025-008`, `TX-ASC-20261027-005`)
+- **Office of the Arbiter** — proposed independent Court office (investigates, establishes findings, requires formal responses, tracks corrective action) answerable to an oversight board (two-thirds majority to suspend); separate from the trial; proposal only. (`TX-ASC-20261027-003`)
+- **Ori / Vey** — aware shadows who chose their own names; see `character_sheets/current/Ori_and_Vey_Character_Sheet.md`. **Shadowchat** — the Vex group with them. **Shadownet** — Phill's resonance-to-text translator, handed to Umbra for Court testing. (`TX-ASC-20261025-002`, `-003`)
+- **Block Four** — Academy residence block where Tessa lives (second floor common room with a pool table). (`TX-ASC-20261024-002`, `-004`)
+- **Autumn Sparring Tournament** — Academy event, Saturday 7 November, Training Hall; novice (under three months instruction), intermediate, advanced; novice rules ban skills, abilities, external enhancement and shadow manipulation; optional three-person team event; registration closes Wednesday 4 November; a supervised sparring assessment is required. (`TX-ASC-20261027-001`)
+- **[Long-Suffering Companion]** — System title shown for Jake Thayne: +50 Toughness, +50 Willpower, resistance to exasperation caused by allies; verification open. (`TX-ASC-20261027-004`)
+- **Phill's thread relay** — lending 1,000 of his 1,024 threads to a consenting partner as a compartmentalised processor; see `07b_Mechanics_Reference.md`. (`TX-ASC-20261027-005`)

@@ -684,3 +684,10 @@ This file does **not** establish:
 - exact local-world calendar names beyond the seven-day scheduling shorthand used here.
 
 Where any of those matters, establish it separately rather than inferring it from the normal timetable.
+
+## Observed timetable notes, 23–27 October (ALT-SYNC-20261027-043)
+
+- Breakfast service runs before morning classes; kitchen volunteers start prep early; a morning class starts at 08:30 (self-defence lesson two, the morning after lesson one).
+- Self-defence was attended by Jake (Phill), Vi (Umbra), Charlie and Eli together; lunch follows, then free time (dance demo on the terrace). (`TX-ASC-20261027-001`, `-002`)
+- Dates: Autumn Sparring Tournament Saturday 7 November; registration closes Wednesday 4 November; registration needs a supervised sparring assessment. No class schedule for the assessment is given. Treat these as Academy-calendar facts, not as the story date.
+- Phill left the Academy in the afternoon for two Court senior meetings; Academy attendance after that is not established.

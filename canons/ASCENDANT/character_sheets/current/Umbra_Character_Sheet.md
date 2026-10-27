@@ -103,3 +103,10 @@ Umbra and Novi completed the facility exercise successfully; simulation injuries
 
 ## Currentization — ALT-SYNC-20261022-031 (Academy)
 - At the Academy as Vi: Room 217; favourite class so far Court Etiquette & Conduct; owns a matching shadow-fox plush from Jake ("when we are allowed out, I'm still hugging the real one").
+
+## Currentization — ALT-SYNC-20261027-043 (22–27 October)
+- **Owlbra:** Umbra's barn-owl form (charcoal/silver), made with Phill's transformation collar; she keeps her abilities and chooses when to use it. Publicly "Owlbra" at the Academy; she speaks only through private Vex groups (teamShadow, later Shadowchat). Tessa and other trainees do not know who she is.
+- **Realm:** has a private, quiet garden (pond, bench, reading space) in her Shadow Realm that she has not made a Court destination; Phill's two shadow statuettes sit there. She built a passage out of the Realm on her own from his resonance path.
+- **Court:** told Phill she is proud of the Court she founded and rarely says so; offered him a private **Shadow Adviser** role and, after an in-role interview in which she played herself as if they had not met, proposed a three-month **Operational Review Associate** trial (oversight and planning, no authority to give orders) and supports an independent **Office of the Arbiter** if it is legitimate and accountable. She opened the second senior meeting by asking officials to disagree with her. She will not shield Phill from legitimate consequences.
+- **Knowledge:** learned in role that Phill has a personal authority, Transcendent Identify and instant relocation of connected people, and was told about his 1,024 threads; she accepted a temporary 1,000-thread relay with consent. She released Phill's memory seal, dropped the Vi disguise afterwards, and remembers prior shared visits even when Phill's memory is restricted.
+- **Tell:** her nose quivers slightly when displeased (Phill's observation).
