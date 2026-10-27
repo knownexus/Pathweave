@@ -84,3 +84,6 @@ Chunk references are `<number> <date>` (see the note in `00_CALLBACK_KNOWLEDGE_B
 
 ## Addition — ALT-SYNC-20261027-049
 | Shadow armour with shadow skin / shadow strand control / Realm passage and trace experiments | `skill_sheets/Phill_and_Umbra_Shadow_Armour_Skin_and_Travel.md`; `07b_Mechanics_Reference.md` | `092`, `094`, `095`, `097 20261027` | `TX-ASC-20261027-002`, `-004`, `-005`, `-007` | Observed behaviour; courtyard seen by operatives, passage experiments private to Phill and Umbra. |
+
+## Addition — ALT-SYNC-20261027-050
+| Dedicated Court of Shadows folder (Court, Academy, classes, officials, Phill's role, Arbiter, aware shadows, operations) | `court_of_shadows/` (index `00_COURT_OF_SHADOWS_INDEX.md`) | `084`–`101` (25–27 Oct) and the 20–24 Oct school chunks | `TX-ASC-20261020-009` … `TX-ASC-20261027-011` | Consolidation of existing canon plus owner-requested **provisional names** (not from transcripts). |

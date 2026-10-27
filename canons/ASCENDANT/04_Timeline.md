@@ -1680,3 +1680,6 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 - **Afternoon:** the second senior meeting ended (trial approved in principle; Shadow Adviser as a personal designation; aware-shadow working group; Shadownet controlled testing). Phill booped Umbra and fled; chase through the Court; courtyard spar before operatives; question session; the "kill me" demonstration; Villy arrived as a guest and left after most of the day. (`TX-ASC-20261027-007`, `-008`)
 - **Evening and night:** causal-rejection experiments on himself, first in the courtyard and then in the Court's medical wing; modular save state; mana-accumulator tests; hours of soul-pressure training and title [The Soul That Refused to Tire]; a mass-casualty cognitive-load simulation; Villy left; Phill and Umbra to her rooms, where Phill found his thread capacity is 2,048 comfortable threads, each about twice as fast as before. (`TX-ASC-20261027-009`–`-011`)
 - **Next:** back to the Academy as Jake after re-blocking his memories.
+
+## Court of Shadows reference folder — ALT-SYNC-20261027-050
+- No story advancement. Added `court_of_shadows/` as a consolidated reference for the Court, the Academy, the senior officials, Phill's role, the Office of the Arbiter and aware shadows (owner request). Provisional names flagged; see the folder index.

@@ -1351,3 +1351,6 @@ Facts observed in play; they supplement, and do not replace, the rules above.
 - **Autumn Sparring Tournament:** Saturday 7 November in the Training Hall; novice, intermediate and advanced by months of instruction; novice rules and registration/assessment requirements are in the glossary. (`TX-ASC-20261027-001`)
 - **Dining hall:** a punch station is offered most days with a rotating flavour; the server welcomes suggestions. (`TX-ASC-20261027-001`)
 - **Not established:** the instructor's name, the tournament's assessment date, whether a team substitute is allowed, or Academy policy on a trainee leaving for Court business.
+
+## 24. Dedicated Court of Shadows folder (ALT-SYNC-20261027-050)
+A consolidated, story-side reference now lives in `../court_of_shadows/` (index `00_COURT_OF_SHADOWS_INDEX.md`): the Court and Umbra, the Academy and student life, classes and lecturers (including provisional names for instructors unnamed on page), senior officials and administration, Phill's role, the Office of the Arbiter, aware shadows and Shadownet, operations and the medical wing, and open items. This file remains authoritative for curriculum, facilities and rules; the folder adds nothing that overrides it.
