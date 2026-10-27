@@ -11,7 +11,7 @@
 - Aware-shadow principles and working group; controlled Shadownet testing with a confidence display (`07_`).
 - Chess game with the senior official (provisionally Isolde Quen).
 - Phill's field-medic training and integration with the medical wing; the "Phill timeout box".
-- The Guardian of the Veil: a polite, snack-supported introduction; historical-archive enquiry on other founders.
+- Historical-archive enquiry on other Court founders (supervised enquiry offered). The Guardian of the Veil is Phill's Vex form, not a separate figure.
 - Phill's question about missions against someone of his kind — raised privately, no policy recorded.
 
 **Academy / school**
@@ -22,7 +22,7 @@
 - Jake (Charlie), Caleb (Eli) and Umbra's skills stay sealed.
 
 **Names to confirm on first appearance on page**
-All `PROVISIONAL-NAME` entries in `03_` and `04_` (Tamsin Orde, Bryn Calloway, Halden Marsh, Brannoch Teale, Quillon Rae, Cassian Verrow, Maren Oskeld, Corvane Ashgrove, Isolde Quen, Dravik Holm, Tobiah Wren, Halcyra Dunmere, Osric Fenn, Marisol Venn, Sorrel Vane).
+All `PROVISIONAL-NAME` entries in `03_` and `04_` (Tamsin Orde, Bryn Calloway, Halden Marsh, Brannoch Teale, Quillon Rae, Cassian Verrow, Maren Oskeld, Corvane Ashgrove, Isolde Quen, Dravik Holm, Tobiah Wren, Halcyra Dunmere, Osric Fenn, Marisol Venn).
 
 ## Who knows what
 

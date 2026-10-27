@@ -30,7 +30,7 @@ Pronouns: Corvane is they/them as in the transcript; all others are as stated ab
 | **(unnamed)** | **Meeting organiser** | Umbra asks the organiser about observer access for Phill. Keep unnamed. |
 | **Marisol Venn** | **Senior Healer, Court Medical Wing** | The senior healer who ran Phill's controlled injury sequence (abdominal stab, partial tendon, fracture, nerve injury, tendon severance, clean upper-arm amputation) and kept the dictated notes. (`TX-ASC-20261027-009` msgs 0100–0152) Distinct from Academy Healer-in-Charge **Saela Rhun**. |
 | **(unnamed)** | **Medics** | Assist in the medical wing. Keep unnamed. |
-| **Sorrel Vane** | **Guardian of the Veil of Shadows** (fox) | Head of the Office of the Veil of Shadows; judgmental; trusted by Umbra, who knows the Guardian personally. Phill plans a polite approach with snacks. Appears only in description; **not yet met**. |
+| **Phill, as Vex** (no separate person; **not renamed**) | **Guardian of the Veil of Shadows** | The title is Umbra's joke for Phill's fox form Vex; the office is administrative scaffolding around it (`01_`). Do not invent a separate Guardian. |
 | **(unnamed)** | **Attendant** | Seen in the Court corridors during the chase. Keep unnamed. |
 | **(unnamed)** | **Operatives (about twenty)** | Courtyard witnesses; one knife-test participant and one sparring partner. Individuals unnamed. |
 
@@ -46,7 +46,7 @@ Umbra — Mistress of Shadows, founder
  │    Doctrine & Ops · Personnel & Appointments · Presiding · Intel Assurance
  │    Field Ops · Welfare & Conduct · Resources & Logistics
  ├─ Administrator (Osric Fenn) ── administrative office, meeting organiser
- ├─ Office of the Veil of Shadows — Guardian (Sorrel Vane, fox)
+ ├─ Office of the Veil of Shadows — Guardian = Phill's Vex form
  ├─ Medical Wing — Senior Healer (Marisol Venn)
  ├─ Academy — Warden of Training, Keeper of Lessons, Registrar, Healer-in-Charge, Quartermaster
  ├─ Judges (incl. Caleb Thayne)

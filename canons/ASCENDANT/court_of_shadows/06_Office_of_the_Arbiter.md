@@ -33,7 +33,7 @@ Phill's own caveat: he cannot guarantee protection against an offended god-queen
 ## Open design questions (not answered on page)
 
 - Who sits on the oversight board; how many; term lengths; conflicts of interest.
-- What an Arbiter may compel (documents, testimony, access) and what stays outside their reach (Umbra's personal authority, the Guardian, Judges).
+- What an Arbiter may compel (documents, testimony, access) and what stays outside their reach (Umbra's personal authority, Phill's Vex/Guardian office, Judges).
 - Appeal and recusal; confidentiality of complainants; sanctions and their enforcement.
 - Whether the Arbiter investigates policy legitimacy as well as operational efficiency (the distinction Umbra said she would treat with particular care).
 - Whether any Arbiter is permanently resident or Arbiters are appointed per matter; how many (the fez joke implies more than one).
