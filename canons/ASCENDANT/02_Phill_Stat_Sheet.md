@@ -800,7 +800,11 @@ Between 22 and 27 October no Race, Class, Profession, attribute, Transcendence-c
 
 ## Currentization note — ALT-SYNC-20261027-046
 
-- **Cognition:** comfortable thread capacity is now **2,048 threads**, each roughly twice as fast as before (tested 27 October, `TX-ASC-20261027-011`); the earlier "1,024 stable" statements above were his last comfortably sustained configuration, not a maximum. No Transcendence-count change (9).
+- **Cognition:** comfortable thread capacity is now **2,048 threads**, each roughly twice as fast as before (every thread; survives the memory re-block, but not the knowledge of how or why) (tested 27 October, `TX-ASC-20261027-011`); the earlier "1,024 stable" statements above were his last comfortably sustained configuration, not a maximum. No Transcendence-count change (9).
 - **Title earned:** [The Soul That Refused to Tire] (row added to 1.6).
 - **Authority:** gained a trace of causality; observed behaviour (causal rejection, save state, mana and fatigue refresh) is in `07b_Mechanics_Reference.md` under ALT-SYNC-20261027-046. No Race/Class/Profession level, attribute or equipment change is established.
 - **Passive spiritual resistance:** Villy estimates solid to mid A-grade after the training (benchmark only, not a grade change; Phill remains B-grade Human in the sheet).
+
+## Owner rulings — ALT-SYNC-20261027-047
+- Every thread is about twice as fast as before; this and the other gains survive the memory re-block. The knowledge of how and why the speed increased does not (Jake does not know it). Under Umbra's re-block plan the techniques' knowledge also stays suppressed; that is the plan, not a separate ruling.
+- Extent of causal rejection and the save state: `skill_sheets/Phill_Causal_Rejection_and_Save_State.md`.

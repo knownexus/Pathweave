@@ -104,3 +104,6 @@ Apply the current Character Bible and Relationship Map identity/relationship loc
 - Cognition: **2,048 comfortable threads, each roughly twice as fast as before** (about four times the practical throughput; a single thread would be unpleasant but probably survivable); title [The Soul That Refused to Tire]; authority with a trace of causality; Villy rates his passive spiritual resistance solid to mid A-grade (benchmark). Memories are released; re-block planned the same night, keeping the gains and suppressing his ambient presence while Jake.
 - Court: second senior meeting approved the Operational Review Associate trial in principle; Shadow Adviser recognised as a personal designation; Arbiter proposal to a separate working session; chess game with a senior official to be arranged.
 - Medical wing: tested causal rejection on himself and plans to train with the Court's healers and volunteer as an occasional field medic.
+
+## Owner rulings — ALT-SYNC-20261027-047
+- Every thread is about twice as fast, and that (with the other gains) survives the memory re-block; Jake keeps the speed but not the knowledge of how or why it increased. Causal rejection and the save state: see `skill_sheets/Phill_Causal_Rejection_and_Save_State.md`.
