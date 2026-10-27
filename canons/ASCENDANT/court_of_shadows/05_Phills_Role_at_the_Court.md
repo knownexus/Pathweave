@@ -1,0 +1,58 @@
+**BRANCH GUARD: ASCENDANT persistent canon only.** Folder index and status labels: `00_COURT_OF_SHADOWS_INDEX.md`.
+
+# Phill's Role at the Court
+
+Nothing here is signed. Terms are **to be drafted**. Governing records: `../03_Relationship_Map.md`, `../05_Open_Threads_and_Unfinished_Business.md`, `../character_sheets/current/Phill_Character_Sheet.md`.
+
+## Two separate things (`ESTABLISHED`)
+
+| | **Shadow Adviser** | **Operational Review Associate** |
+|---|---|---|
+| Nature | A **personal designation**, not an office | A **three-month trial** post (oversight and planning, not executive) |
+| Authority | None over command; attendance by invitation limited to the matter; **no automatic access** to records or meetings | None to take over departments or issue orders; defined access; evidence-based, challengeable recommendations |
+| Origin | Umbra offered it privately in her room (23 Oct, `TX-ASC-20261023-004`); she suggested a narrower title until trust is earned (`TX-ASC-20261025-008` 0089–0118) | Umbra suggested "oversight and planning" as his best fit; terms agreed in the interview; presented to the officials on 27 Oct |
+| Status | Recognised as a personal designation at the second meeting (`TX-ASC-20261027-007`, `-011`) | **Approved in principle**; formal terms to be drafted |
+| Relationship | Separate from the trial and from the Arbiter proposal | Must not become a back door to an unapproved office (Umbra) |
+
+Umbra also invented unofficial titles that imply no authority; those are jokes, not office.
+
+## How he got there
+
+1. **Offer (23 Oct).** Private Shadow Adviser offer in Umbra's room. (`TX-ASC-20261023-004`)
+2. **Recruit role-play (25 Oct).** Umbra interviewed him as if they had not met: unusual opportunity (shadows, experimentation) and unusual risk (unexplained personal authority). Risk handling: research, consult, contain, supervise, willingness to stop. Three assessments: unidentified artefact (Identify, concealment bypass); stabilisation mechanism (threads, appraisal, continuity repair — he revised mid-repair); containment crisis (he suspended retrieval, offered the operative an informed choice, withdrew rather than risk lives, apologised; lesson: do not become attached to a solution). (`TX-ASC-20261025-004`, `-005`, `-007`, `-008`)
+3. **Terms from the interview.** Three-month trial; regular reviews; clear responsibilities; mutual feedback; removable if risk or unsuitability; first assignment alongside an experienced officer; subject to administrative review; provisional professional title **Operational Review Associate**. (`TX-ASC-20261025-008` msgs 0040–0067)
+4. **First senior meeting (27 Oct).** Phill introduced himself in combat armour with shadow skin over it, then let the skin retract to ordinary clothing. Questions: reviewing an inherited procedure; disagreeing with an officer; whether favouritism could influence him; whose job a problem is; what he wants to learn about loss of life and policy. Outcome: positive; independent assessment, confidential feedback, clear split between Umbra's relationship and his duties; an unfavourable assessment is not automatic dismissal. (`TX-ASC-20261027-002`)
+5. **Second senior meeting (27 Oct).** Umbra asked for candour and presented the trial; Phill outlined the role and what powers it must not have; officials raised reporting, confidential access, and efficiency review vs legitimacy review. Phill described his review process and the process for findings against Umbra. Outcome: trial approved in principle; Arbiter office to a separate working session; aware-shadow working group; Shadownet testing; a chess game. (`TX-ASC-20261027-005`–`-007`, `-011`)
+
+## The role as Phill described it (`ESTABLISHED`)
+
+- **Remit:** examine operations, identify weaknesses, recommend.
+- **Must not:** take over departments, issue orders, or treat capability as permission ("capability does not mean right").
+- **Review process:** draft an alternative or set out issues and options → speak to the policy's authors to check his understanding → raise it at a meeting → if the department won't engage, go to the head and up the chain, never compelling cooperation.
+- **When to change a policy:** if it risks operative welfare or wastes unjustifiable time or resources; otherwise cost-benefit analysis. Umbra: "our people are not interchangeable resources."
+- **Findings against Umbra or senior staff:** document findings; hear the involved party; add their view as a bias-checked source; re-review; then a senior meeting where they may explain before leaving while the decision is made.
+- **Departure:** he will step down if he finds nothing; findings make the value self-evident.
+- **Access:** observer first; asks for an agenda, planning notes, protection from suspension for inconvenient findings, and a path to present findings. A department's "consent" is not real if it thinks he could override it.
+- **Retaliation:** he cannot guarantee protection for people who vote against Umbra; at most anonymity and procedures. Hence the Arbiter proposal (`06_`).
+
+## Medical and field duty (`ESTABLISHED`)
+
+- Phill offered occasional **field-medic duty**; Umbra will take him up on it **with training and integration**. Anything beyond proof of concept for causal rejection goes through the medical wing; the department decides how his method is integrated and may not refuse it arbitrarily if reliability, consent and no hidden dependency are established. (`TX-ASC-20261027-009`, `-010`)
+- Reporting standard for a restored injury: operative lost arm; Phill rejected the causal state; arm restored; the report must let the next person use it; an injury does not prove consent or medical necessity. (`TX-ASC-20261027-009` msgs 0001–0015)
+- Mechanics: `../skill_sheets/Phill_Causal_Rejection_and_Save_State.md`.
+
+## Boundaries Phill set himself
+
+- Will not impose healing without consent; tests on himself first; accepts medical supervision.
+- Capability is not permission. He keeps a thread asking whether he has the right.
+- He asked Umbra privately what the policy would be on sending someone on a mission against a person of his kind; she treated it seriously. No answer is recorded.
+- He told the officials he will not promise protection against retaliation by Umbra.
+
+## Relationship to Umbra
+
+- Umbra introduced Phill as her partner first, then raised the provisional appointment. Transparency inside the Court about the relationship (not public) is her preference. She will not shield him from legitimate consequences. (`TX-ASC-20261025-008`, `TX-ASC-20261027-002`)
+- Daily cuddle "ransom" and similar are private jokes, not policy.
+
+## Still to be drafted / open
+
+Formal trial terms; first assignment and the experienced officer paired with him; the reporting channel; his title on paper; his schedule alongside Academy classes (he returns to class as Jake tomorrow with memories re-blocked); access scopes; the "Phill timeout box" (Villy's design; `08_`).

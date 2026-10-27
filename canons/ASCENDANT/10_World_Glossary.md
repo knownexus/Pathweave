@@ -530,3 +530,7 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 ## Glossary note — ALT-SYNC-20261027-049
 - **Shadow skin** — Phill's living-shadow covering; combined with shadow armour (armour seated on the skin) or worn under or over ordinary armour; see `skill_sheets/Phill_and_Umbra_Shadow_Armour_Skin_and_Travel.md`.
 - **Worn path (trace of a closed passage)** — the faint structure left in Umbra's Realm by a closed passage that she and Phill used to rebuild it. (`TX-ASC-20261027-004`, `-005`)
+
+## Glossary note — ALT-SYNC-20261027-050
+- **Court of Shadows folder** — dedicated reference folder `court_of_shadows/` (index `00_COURT_OF_SHADOWS_INDEX.md`) consolidating the Court, Academy, classes and lecturers, senior officials, Phill's role, Office of the Arbiter, aware shadows and Court operations. It carries **provisional invented names** for officials and instructors who were unnamed on page (flagged `PROVISIONAL-NAME`); established facts are separately labelled.
+- **Senior Table** — provisional collective name for the senior officials (not used on page).

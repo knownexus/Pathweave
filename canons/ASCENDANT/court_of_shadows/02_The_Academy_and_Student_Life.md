@@ -1,0 +1,41 @@
+**BRANCH GUARD: ASCENDANT persistent canon only.** Folder index and status labels: `00_COURT_OF_SHADOWS_INDEX.md`.
+
+# The Academy and Student Life
+
+Curriculum, facilities and rules in depth: `../reference/Court_of_Shadows_Training_Academy.md` (and calendar/timetable/family-intake companions). This file is the **story-side** view of the school: what it is like for the four undercover trainees and what has actually been seen.
+
+## What the Academy is (`ESTABLISHED`)
+
+- The flagship training school of the Court of Shadows, attached to Umbra's principal headquarters. Rolling cohorts with tailored placement rather than a fixed intake date (Umbra at the inn, `TX-ASC-20261020-008`).
+- Trains assassins, operatives and security experts; the philosophy is serious training without misery as proof of professionalism; recovery and unstructured time are built in. (`reference/…_Academy.md` §13)
+- Governance: Warden of Training **Vaelith Serr**; Keeper of Lessons **Seris Veyra**; Registrar & Residence Warden **Anira Pell**; Healer-in-Charge **Saela Rhun**; Quartermaster **Jorren Vale**. Full staff: `03_`.
+
+## The undercover exercise in one paragraph (`ESTABLISHED`)
+
+Phill (as **Jake**), Umbra (**Vi**), Jake Thayne (**Charlie**) and Caleb (**Eli**) entered as ordinary recruits under sustained disguises on 20–21 October. Phill's memories and combat ability were restricted and he did not know who he was; the exercise was declared over on 22 October when Charlie and Vi disclosed the truth, after which Phill (knowing his name but with restrictions in place) chose to continue as Jake. Memories were released on 27 October for the Court meetings and are to be re-blocked before he returns to class. Rules and the pre-entry disclosures: `../reference/Court_of_Shadows_Undercover_Recruit_Exercise.md`.
+
+## Daily life as observed
+
+| Aspect | Detail | Source |
+|---|---|---|
+| **Entry** | Cookies to the registrar; forms processed; each recruit sent to an individual baseline assessment (observation, decisions, balance, padded-knife close range). Jake's profile: strong observation, information discipline, objective awareness, risk assessment; novice physical fundamentals; "Highly social. Do not mistake friendliness for lack of caution." | `TX-ASC-20261020-009`, `-010`; `TX-ASC-20261021-001` |
+| **Rooms** | Residence rooms issued by Anira Pell: Charlie 211, Jake 214, Vi 217, Eli 219; neighbours Sera (215) and Tomas (216). Tessa lives in Block Four, second floor, whose common room has a pool table. | `TX-ASC-20261021-001`; `TX-ASC-20261024-002` |
+| **Timetable** | Same cohort section, mostly shared, fundamentals-heavy, two study evenings, protected Sunday recovery. Jake has extra beginner shadow practice and foundational movement. | `TX-ASC-20261021-002` |
+| **Kitchen** | Jake's access form: approved-use hours, basic kitchen-safety signoff, clean-up, morning service priority. Later assessment passed; supervised access recommended; shadows limited to cleaning utensils and unwashed produce. He cooked breakfast for four after helping with the opening rush under the duty chef. | `TX-ASC-20261021-003`; `TX-ASC-20261025-009` |
+| **Dining hall** | Stew and bread at first dinner; a punch station with a rotating flavour (the server welcomes suggestions); breakfast at the dining hall; class at 08:30. | `TX-ASC-20261021-004`; `TX-ASC-20261027-001` |
+| **Library** | General collection, study rooms, historical section, a librarian who helps with archive and architectural references; a maintenance register shows a past inspection covering the old courtyard paving. | `TX-ASC-20261023-002`, `-003` |
+| **Grounds** | Fountain Garden, Observation Gallery 3, the Quiet Hall, upper terrace, an older disused practice courtyard with unidentified worn markings (left undisturbed), the Training Hall, a secluded courtyard where Umbra released Phill's seal. | `ALT-CP-20261021-027`, `TX-ASC-20261023-002`, `TX-ASC-20261027-002` |
+| **Notice boards** | The Autumn Sparring Tournament (below). | `TX-ASC-20261027-001` |
+| **Social web** | Second-year **Nessa**, third-year **Corin**, neighbours **Lysa** and **Daren**, **Sera**, **Tomas**; and **Tessa** (see her sheet). The "Cookies and Connections" approach. Phill's pocket gadget **DOUG** maps and observes. | `ALT-CP-20261021-027`, -029 |
+
+## Autumn Sparring Tournament (`ESTABLISHED`)
+
+Saturday **7 November**, Training Hall. Divisions: Novice (under three months of formal instruction), Intermediate, Advanced. Novice rules: padded weapons or unarmed, no skills, abilities, external enhancement or shadow manipulation; win by scoring, clean disarm or stoppage. Optional team event of three. Registration closes Wednesday **4 November**; a supervised sparring assessment is required. Not established: the assessment date, team substitution, or whether Court business excuses absence. (`TX-ASC-20261027-001`)
+
+## Limits and rules for the four undercover trainees
+
+- Jake (Phill), Charlie and Eli are **novices** with sealed skills in class; Vi (Umbra) likewise. Phill's combat memories were sealed in class and are not currently applied while he is in class as Jake.
+- Court affairs (senior meetings, the trial, the Arbiter, aware-shadow groundwork) are **not** known to Charlie (Jake Thayne) or Eli (Caleb) and certainly not to Tessa. See `09_`.
+- Tessa is a trainee friend who likes Jake privately; she accepted that Phill is committed to Vi. She must **not** learn Vi or Owlbra's identity.
+- Family visits: the registrar controls visitor passes; the question was raised and not answered. Family-intake detail: `../reference/Court_of_Shadows_Training_Academy_Family_Intake_Timetables.md`.
+- Owlbra is a social cover (an owl) used at dinner and on occasion; the group will not reveal Umbra as Owlbra.

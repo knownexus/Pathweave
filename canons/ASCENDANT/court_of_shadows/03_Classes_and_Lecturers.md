@@ -1,0 +1,67 @@
+**BRANCH GUARD: ASCENDANT persistent canon only.** Folder index and status labels: `00_COURT_OF_SHADOWS_INDEX.md`.
+
+# Classes and Lecturers
+
+Full syllabus text (blocks, course codes, assessments, facilities) stays in `../reference/Court_of_Shadows_Training_Academy.md`. This file is the quick roster and a log of **classes actually attended in play**.
+
+## Academy leadership (`ESTABLISHED`)
+
+| Name | Post | Notes |
+|---|---|---|
+| **Vaelith Serr** | Warden of Training | Runs instruction; may remove a rotating instructor from teaching without contesting their field competence. |
+| **Seris Veyra** | Keeper of Lessons | Intellectual heart of the Academy; owns the Lessons Archive; teaches Court Life with Ilsa Marrow. |
+| **Anira Pell** | Registrar & Residence Warden | Met by the four on entry; issues room slips and timetables; takes the kitchen-access form. Accepts cookies. |
+| **Saela Rhun** | Healer-in-Charge | Academy Medical Station. |
+| **Jorren Vale** | Quartermaster | Armory & Equipment Stores. |
+
+## Senior instructors (`ESTABLISHED`, from the Academy reference)
+
+| Master | Discipline | Where | Signature |
+|---|---|---|---|
+| **Keth Varun** | Observation & Counterintelligence | Observation Galleries (Gallery 3), Counterintelligence Suite | "What do you know, and what have you merely explained?" *(The 21 Oct timeline writes "Keith Varun" from checkpoint text; spelling is **Keth**.)* |
+| **Dorian Kest** | Entry & Structures | Entry Workshop, Mock District | Spends as much time on *not entering* a bad route. |
+| **Ilyra Senn** | Faces & Social Infiltration | Faces Rooms | Being liked is not access; access is not permission to know. |
+| **Orven Ral** | Close Action | Close Action Hall | Close combat so a plan can survive going wrong, not to make duelists. |
+| **Maelis Thorn** | Distance & Overwatch | Ranged Court, Roofline Tower | — |
+| **Vesra Kain** | Preparations | Preparations Laboratory | — |
+| **Teren Voss** | Extraction & Field Survival | Field exercises | Fails brilliant plans that spend three sentences on getting home. |
+| **Sylas Orrin** | Shadow Arts (strand SHD) | Penumbra Hall | Keeps the First Shadow log; patient and strict about fundamentals. |
+| **Talwyn Asher** | Arcane Craft (strand ARC) | Warded Casting Rooms | A spell that succeeds but announces the caster is a failure. |
+| **Ilsa Marrow** | Court Custom & Signs (strand COS) | Instruction Hall | Quiet is a social skill; shadowhand and field cant. |
+
+Guest teachers (`ESTABLISHED`): **Umbra** (master level, when she chooses); **Judge Caleb Thayne** (recurring guest lecturer/examiner on contracts, conflicts of interest and what an assassin is authorised to do — **not** full-time faculty; presently undercover as Eli); rotating field instructors from active Court staff.
+
+## Instructors seen in play but unnamed on page (`PROVISIONAL-NAME`)
+
+| Role in play | Provisional name | Where seen |
+|---|---|---|
+| Baseline assessor (observation/decision test, padded-knife close range, escape roll; praised judgment, noted "no obvious trained combat habits") | **Instructor Tamsin Orde** | `TX-ASC-20261020-010` |
+| Movement & balance instructor (walk-and-turn, obstacle course; praised Jake for asking for clarification; "I haven't even started the lesson"; let Vi and Jake use an adjoining room) | **Instructor Bryn Calloway** | `TX-ASC-20261022-001` msgs 0665–0840 |
+| Self-defence instructor (stance, balance under pressure, safe falling; "you will lose many exchanges") | **Instructor Halden Marsh** | `TX-ASC-20261027-001` |
+| Duty chef (kitchen) | **Duty Chef Brannoch Teale** | `TX-ASC-20261025-009`, `-011` |
+| Librarian | **Librarian Quillon Rae** | `TX-ASC-20261023-002`, `-003` |
+
+If a later page names any of them, use the on-page name and log a retcon note.
+
+## Classes Phill has actually attended (as Jake)
+
+| Date | Class | Taught by | What happened |
+|---|---|---|---|
+| 20 Oct | Baseline assessment | Tamsin Orde (prov.) | Observation and decision problems; balance; three slow padded-knife tests which he avoided/redirected; clumsy but effective roll. Fight record `FIGHT-ASC-0184`. |
+| 21 Oct | Timetable issue; exploration of classrooms | Anira Pell | Locations: Gallery 3 (Keth Varun's class), the Quiet Hall (movement). |
+| 22 Oct | **Movement** (obstacle course) | Bryn Calloway (prov.) | He quieted his threads to run it, struggled, then ran it again with 1,000+ threads and no faults. Umbra beat Charlie's time. The threads breakdown became the emotional turn of the day. |
+| 23 Oct | Library research (self-study, with librarian) | Quillon Rae (prov.) | Levitation formation from derived principles; old-courtyard markings. |
+| 25–27 Oct | Kitchen work-experience | Brannoch Teale (prov.) | Opening rush; own breakfast. Not a class. |
+| 27 Oct | **Self-defence** (balance under pressure, safe falling) | Halden Marsh (prov.) | All four novices; Phill relied on instinct to catch his fall; analysed Vi's fall with a dozen threads. |
+| (various) | Extra beginner shadow practice and foundational movement | Sylas Orrin (SHD) for shadow; movement instructor | Timetable only; sessions mostly not on page. |
+
+## Curriculum in brief (reference, not new canon)
+
+- **Block 0 — Baseline & Professional Orientation**; **Block I — Foundation Fieldcraft**; Blocks II–IV advance through entry, faces, close action, distance, preparations, extraction; advanced electives (§8).
+- **Strands** alongside the blocks: Shadow Arts (SHD-100/110/120), Arcane Craft (ARC-100/110/120), Court Life (COS-060 to COS-090, taught by Ilsa Marrow, Seris Veyra and guest Judges).
+- Assessment doctrine (§9) values judgment under pressure over technique display; signature exercises (§10) include the Mock District and the Black House. Strand modules teach technique and understanding but grant no System skills, Classes, affinities or titles.
+- **Phill's training plan** (§17): his own assassination training at the Academy; his shadow practice is mostly self-directed and now a professional interest (Shadow Adviser) as well.
+
+## Not established
+
+Names of the sparring-tournament officials, the instructors above, and which master first noticed Phill's profile. Do not infer grades or Classes for staff other than Caleb.

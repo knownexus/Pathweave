@@ -747,3 +747,6 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 - **Memory re-block:** planned before the Academy tomorrow; keep gains, suppress ambient presence expression; he reserves the right to work it out again.
 - **Villy's new assessment:** invited again if Phill asks and Umbra allows (guest terms only).
 - **Unlimited-limit tests:** save-state, mana restoration and cognitive load limits not found; keep testing.
+
+## Court of Shadows folder — ALT-SYNC-20261027-050
+- Provisional names for unnamed officials/instructors (`court_of_shadows/03_`, `04_`) are placeholders: use an on-page name when one appears and log the change in `08_Retcons_and_Corrections.md`. Open Court items are collected in `court_of_shadows/09_Open_Items_and_Knowledge_Boundaries.md`.
