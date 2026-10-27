@@ -11,7 +11,7 @@
 - Parent fork: ROOT (legacy `MAIN`) at `CP-20261002-004 / SYNC-20261002-003`
 - Last checkpoint ID: `ALT-CP-20261022-030`
 - Last successful **complete** safe-canon sync ID: `ALT-SYNC-20261022-033`
-- Latest sync attempt: `ALT-SYNC-20261027-052` (`PARTIAL — all discovery entries promoted, mirrors and indexes currentized; only coverage repairs remain`)
+- Latest sync attempt: `ALT-SYNC-20261027-053` (`PARTIAL — all discovery entries promoted, mirrors and indexes currentized; only coverage repairs remain`)
 - Next checkpoint sequence: `031`
 - Pending/PARTIAL ASCENDANT checkpoints: `0`
 - Pending coverage-repair items tracked by ledger: `10`
@@ -197,3 +197,6 @@ The older pending coverage repairs `ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVE
 
 ## ALT-SYNC-20261027-052 — Phill's Yes/No/Maybe form recorded
 **Status:** PARTIAL; no story advancement or checkpoint. Added the owner-supplied completed form as the restricted reference `reference/Phill_Yes_No_Maybe_Private_Preferences.md` (companion to Umbra's), with a pointer in Phill's sheet, knowledge guard and provenance row. Consent stays contextual. **Left PENDING:** coverage repairs only.
+
+## ALT-SYNC-20261027-053 — Yes/No/Maybe indicator legend
+**Status:** PARTIAL; no story advancement. Owner supplied the indicator legend (T = top/giver, B = bottom/receiver, X = never tried, ! = favourite/very interested); added to both private preference references. **Left PENDING:** coverage repairs only.
