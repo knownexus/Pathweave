@@ -12,7 +12,7 @@
 - **Likes:** belly rubs, jerky, sausage, roast meat, chasing balls, her forehead perch on Umbra, Phill's attention. She recognised Phill's fox form as familiar and played with him.
 
 ## Who knows her
-Phill, Umbra, Charlie (Jake Thayne), Eli, Lysa, Daren and Professor Vale have seen her. The Academy's staff have not been shown reacting. She is not a person-level character: no System record, rarity or stats are established.
+Phill, Umbra, Charlie (Jake Thayne), Eli, Lysa, Daren and Keth Varun have seen her. The Academy's staff have not been shown reacting. She is not a person-level character: no System record, rarity or stats are established.
 
 ## Boundaries
 - Not a surveillance tool; no hidden capabilities have been established (Phill said an ordinary fox who understands simple commands).
