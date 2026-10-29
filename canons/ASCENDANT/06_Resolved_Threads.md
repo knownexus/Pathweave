@@ -338,3 +338,6 @@ Exact normalized package `TX-ASC-20261015-001` supplies the previously missing C
 - **Second senior meeting:** concluded; the trial was approved in principle; the Shadow Adviser ambiguity was resolved (personal designation, not an office) and is to be disclosed to the senior group.
 - **Phill's memory restriction:** released earlier (see `ALT-SYNC-20261027-042`); re-block planned for the night of 27 October.
 - **Villy's "new assessment" offer:** Villy visited and gave one (mid A-grade passive resistance).
+
+## ALT-SYNC-20261029-059 — owner ruling, 29 October
+- **Bruce's equipment line:** made off-screen (owner ruling). Flight harness, reinforced chest guard, aerodynamic helmet and mounting point as sketched in Ch. 2; no stats, enchantments or "Mecha Bruce" mana-tech are established. Formerly `05_Open_Threads…` (b) item 4.
