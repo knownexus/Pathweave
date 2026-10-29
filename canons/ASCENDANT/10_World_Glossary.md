@@ -539,8 +539,11 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 - **Sable** — Phill's small shadow fox, Umbra's companion; moving tattoo or independent fox; animal intelligence, simple spoken commands, memory. (`TX-ASC-20261029-001` msgs 0135-0157)
 - **Crescent mark** — small shadow crescent Umbra gave Phill under his collarbone; kept in his save state. (msgs 0011-0017)
 - **Phillip Andrew** — Phill's full name; Andrew is his middle name; only Umbra knows. (msgs 0102-0122)
-- **Professor Aldren Vale** — Academy teacher of Reasoning Under Uncertainty; wintermint-and-elderflower mouthwash; agreed to the retirement tea.
+- **Keth Varun** — Master of Observation & Counterintelligence; ran Reasoning Under Uncertainty on 29 Oct (the raw play's "Professor Aldren Vale" is a void assistant name); wintermint-and-elderflower mouthwash; agreed to the retirement tea.
 - **Professor of Fox** — Charlie's unofficial title for Jake after the breakfast court.
 - **Cakes for All Occasions, Section VI** — Phill's pocket cake book; Section VI lists 31 absurd occasions (in-fiction document). (`TX-ASC-20261029-004` msg 0074)
 - **Cognition — A More Thoughtful Process** — Phill's draft book for average adventurers; reviewers Wyrmgod, Aeon Clok and Minaga.
-- **Retirement from careless hypothetical declarations** — Vale's joke; tea and cake tomorrow.
+- **Retirement from careless hypothetical declarations** — Varun's joke; tea and cake tomorrow.
+
+## Glossary note — ALT-SYNC-20261029-057
+- **Mock District (class use)** — Response to Compromise is held there; stone streets, shops and offices with no residents. **Teren Voss** — instructor of Response to Compromise; pale scar over one eyebrow. (`TX-ASC-20261029-006`)

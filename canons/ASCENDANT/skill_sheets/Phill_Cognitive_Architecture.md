@@ -147,5 +147,5 @@ Phill remains user-controlled for meaningful decisions, and cognition expands pr
 
 ## ALT-SYNC-20261029-056 — thread tests and perception sharing
 - **Thread-reduction handstand:** with the re-blocked Jake, a one-handed handstand holds down to 64 threads and fails at 63 (no learning allowed; each thread is about twice as fast; normal working cap 1,024; comfortable maximum 2,048).
-- **Overflow sharing:** ten of Phill's threads, compartmentalised, can carry the processing for another person's perception (Professor Vale) for three seconds with no thought exchange; a narrowed shared view is about 0.1% of what Phill continually perceives. Consent and withdrawal were explicit.
+- **Overflow sharing:** ten of Phill's threads, compartmentalised, can carry the processing for another person's perception (Keth Varun) for three seconds with no thought exchange; a narrowed shared view is about 0.1% of what Phill continually perceives. Consent and withdrawal were explicit.
 - Crafting is noticeably faster; muscle-control threads let him hold unfamiliar movements (the handstand) without learning them.

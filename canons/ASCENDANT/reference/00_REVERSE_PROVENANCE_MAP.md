@@ -97,5 +97,8 @@ Chunk references are `<number> <date>` (see the note in `00_CALLBACK_KNOWLEDGE_B
 ## Addition — ALT-SYNC-20261029-056
 | Crescent mark / Sable / Umbra's three things / Phillip Andrew / role-play | `01_Character_Bible.md`; `03_Relationship_Map.md`; `character_sheets/current/Sable_Character_Sheet.md` | `102 20261029` | `TX-ASC-20261029-001` | Phill/Umbra only for the private scene. |
 | Re-block, thread test, corridor job reveal, Sable's court, fox form | `00_CURRENT_STATE.md`; `02_Phill_Stat_Sheet.md`; covers | `102`, `103 20261029` | `TX-ASC-20261029-001`/`-002` | Public dialogue uses cover names. |
-| Reasoning class, shared perception, favour, taught class, tea, book | `03_Relationship_Map.md`; `court_of_shadows/03_`; Vale sheet | `103`–`105 20261029` | `TX-ASC-20261029-002`–`-004` | Class witnesses. |
+| Reasoning class, shared perception, favour, taught class, tea, book | `03_Relationship_Map.md`; `court_of_shadows/03_`; `character_sheets/current/Keth_Varun_Character_Sheet.md` | `103`–`105 20261029` | `TX-ASC-20261029-002`–`-004` | Class witnesses. |
 | Lunch, decision method, books/Nevermore, identity correction | `00_CURRENT_STATE.md`; `08_Retcons_and_Corrections.md` | `105`, `106 20261029` | `TX-ASC-20261029-004`/`-005` | Lunch table. |
+
+## Addition — ALT-SYNC-20261029-057
+| Vex Inc lines of business / Vex-chat invites / Response to Compromise opening / Keth Varun correction | `00_CURRENT_STATE.md`; `08_Retcons_and_Corrections.md`; `vex_inc/00_VEX_INC_INDEX.md` | `107 20261029` | `TX-ASC-20261029-006` | Lunch table, then class. |

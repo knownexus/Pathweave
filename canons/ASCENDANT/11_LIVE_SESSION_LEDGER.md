@@ -11,7 +11,7 @@
 - Parent fork: ROOT (legacy `MAIN`) at `CP-20261002-004 / SYNC-20261002-003`
 - Last checkpoint ID: `ALT-CP-20261022-030`
 - Last successful **complete** safe-canon sync ID: `ALT-SYNC-20261022-033`
-- Latest sync attempt: `ALT-SYNC-20261029-056` (`PARTIAL — all discovery entries promoted, mirrors and indexes currentized; only coverage repairs remain`)
+- Latest sync attempt: `ALT-SYNC-20261029-057` (`PARTIAL — all discovery entries promoted, mirrors and indexes currentized; only coverage repairs remain`)
 - Next checkpoint sequence: `031`
 - Pending/PARTIAL ASCENDANT checkpoints: `0`
 - Pending coverage-repair items tracked by ledger: `10`
@@ -228,4 +228,11 @@ The older pending coverage repairs `ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVE
 **Source:** `TX-ASC-20261029-005` (callback chunk 106).
 
 ## ALT-SYNC-20261029-056 — 29 Oct "Branch · Pathweave refresh" export indexed and promoted
-**Status:** PARTIAL; no story advancement or checkpoint. Imported `TX-ASC-20261029-001`–`-005` (607 msgs), indexed them (chunks 102–106, `ALT-INDEX-20261029-013`…`017`) and promoted them to the Character Bible, stat sheet, Relationship Map, Timeline, Open Threads, Retcons, Open Questions, glossary, character mirrors (Phill, Umbra, Jake Thayne, Caleb; new Sable, Professor Aldren Vale, Lysa and Daren), covers, skill sheets, `07b`, the Court folder, the Academy reference and `00_CURRENT_STATE.md` (provisional endpoint: lunch in the dining hall). Owner ruling recorded: Umbra cannot manipulate memories (stale lines marked). **Left PENDING:** coverage repairs only.
+**Status:** PARTIAL; no story advancement or checkpoint. Imported `TX-ASC-20261029-001`–`-005` (607 msgs), indexed them (chunks 102–106, `ALT-INDEX-20261029-013`…`017`) and promoted them to the Character Bible, stat sheet, Relationship Map, Timeline, Open Threads, Retcons, Open Questions, glossary, character mirrors (Phill, Umbra, Jake Thayne, Caleb; new Sable, Keth Varun, Lysa and Daren), covers, skill sheets, `07b`, the Court folder, the Academy reference and `00_CURRENT_STATE.md` (provisional endpoint: lunch in the dining hall). Owner ruling recorded: Umbra cannot manipulate memories (stale lines marked). **Left PENDING:** coverage repairs only.
+
+## ALT-INDEX-20261029-018 — Vex Inc, Vex-chat invites, start of Response to Compromise
+**Status:** MERGED via `ALT-SYNC-20261029-057` (bounded promotion).
+**Source:** `TX-ASC-20261029-006` (callback chunk 107).
+
+## ALT-SYNC-20261029-057 — Owner corrections and the sixth 29 Oct package
+**Status:** PARTIAL; no story advancement or checkpoint. Imported `TX-ASC-20261029-006` (14 msgs, chunk 107, `ALT-INDEX-20261029-018`) and promoted it. Applied owner corrections: Umbra cannot manipulate memories but restores them via the emergency-restoration routes (so the 27 Oct release by Umbra stands; the earlier "Corrected" markers reworded); Lysa's attraction to Jake is canon again; the Reasoning Under Uncertainty instructor is **Keth Varun**, not the assistant's "Professor Aldren Vale" (renamed throughout, sheet renamed `Keth_Varun_Character_Sheet.md`); Charlie and Eli's knowledge of the job confirmed. **Left PENDING:** coverage repairs only.

@@ -125,6 +125,7 @@ High-value common-ancestry package:
 | 105 | `TX-ASC-20261029-003` | 2026-10-29 | Branch · Pathweave refresh | 131 retained messages in 2 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
 | 106 | `TX-ASC-20261029-004` | 2026-10-29 | Branch · Pathweave refresh | 130 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
 | 107 | `TX-ASC-20261029-005` | 2026-10-29 | Branch · Pathweave refresh | 7 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 108 | `TX-ASC-20261029-006` | 2026-10-29 | Branch · Pathweave refresh | 14 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
 
 Recovered exact source, packaged as `TX-ASC-20261019-026`: `transcript_archive/source_imports/2026-10-19/README_Write_Academy_Boundaries_Part12_to_Part13.md` records the owner-supplied `Write Academy Boundaries` export that bridges Parts 12→13 and supplies the substantive literal span tracked by `GAP-ASC-20261019-001`.
 

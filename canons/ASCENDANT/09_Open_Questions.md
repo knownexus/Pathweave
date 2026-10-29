@@ -155,10 +155,8 @@ Like Section 2, this is **not a question Phill can answer**. It is a documented 
 - How far does causal authority extend beyond his own state and consenting patients (unwilling targets, objects owned by others, true death, large-scale causal chains)?
 
 ## Open questions — ALT-SYNC-20261029-056
-- Is Lysa's private attraction to Jake canon (owner-directed in scene; the assistant once labelled it "non-canon exploration"), and where is it meant to go given Daren and Phill's commitment to Vi?
-- Does the "Umbra cannot manipulate memories" ruling also change the exercise's emergency-restoration routes held by Umbra, Jake Thayne and Caleb?
-- What is the dietary information for Vale's tea, and what did Phill decide to bake for Umbra?
-- Professor Vale's relation, if any, to Quartermaster Jorren Vale (same surname; not stated).
+- What is the dietary information for Varun's tea, and what did Phill decide to bake for Umbra?
 - What does Phill's company do, as he will answer Lysa; what is the Nevermore deal's status?
 - How will the Academy treat a shadow fox (Sable) in classrooms and dining halls?
 - Umbra "ninety-one eras" (owner statement): what is an era?
+- *(Resolved ALT-SYNC-20261029-057)* Lysa's attraction to Jake is canon (owner); the restoration routes are unaffected by the memory-manipulation ruling.

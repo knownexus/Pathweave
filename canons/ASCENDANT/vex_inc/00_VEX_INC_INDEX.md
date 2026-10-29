@@ -60,3 +60,6 @@ General Operations and Production & Manufacturing executive leadership are not c
 ## Core invariant
 
 Authority attaches to the **role and accepted delegation**, not to friendship, romance, ownership, reputation, divinity or proximity to Phill. Compensation, ownership, employment and governance authority are separate unless a specific accepted agreement combines them.
+
+## Public description to the Academy friends — ALT-SYNC-20261029-057
+Phill described Vex Inc to Lysa, Daren, Charlie, Eli and Vi on 29 Oct as producing books, security consultation, training courses, waterparks, weapons and armour manufacturing, infrastructure design and a social network (Vex-chat). Informal statement, not a charter change (`TX-ASC-20261029-006`).

@@ -1356,5 +1356,8 @@ Facts observed in play; they supplement, and do not replace, the rules above.
 A consolidated, story-side reference now lives in `../court_of_shadows/` (index `00_COURT_OF_SHADOWS_INDEX.md`): the Court and Umbra, the Academy and student life, classes and lecturers (including provisional names for instructors unnamed on page), senior officials and administration, Phill's role, the Office of the Arbiter, aware shadows and Shadownet, operations and the medical wing, and open items. This file remains authoritative for curriculum, facilities and rules; the folder adds nothing that overrides it.
 
 ## 25. Observed Academy operations, the day after the Court day (ALT-SYNC-20261029-056)
-- **Reasoning Under Uncertainty** is a double period taught by **Professor Aldren Vale**; **Response to Compromise** is the second double period that day. A medic class was held the previous day (Charlie and Eli attended).
-- A trainee may teach a class at an instructor's invitation (Vale's agreement to let Jake teach his next intermediate class, with supervision). A faculty common room hosts staff tea. Dining-hall attendants will serve an animal companion plain food. (`TX-ASC-20261029-002`–`-004`)
+- **Reasoning Under Uncertainty** is a double period taught by **Keth Varun**; **Response to Compromise** is the second double period that day. A medic class was held the previous day (Charlie and Eli attended).
+- A trainee may teach a class at an instructor's invitation (Varun's agreement to let Jake teach his next intermediate class, with supervision). A faculty common room hosts staff tea. Dining-hall attendants will serve an animal companion plain food. (`TX-ASC-20261029-002`–`-004`)
+
+## 26. Response to Compromise (ALT-SYNC-20261029-057)
+- Taught by **Teren Voss** in the Mock District (13:15-17:00, per the intake timetable); opens with a question about what has actually been compromised and a pair exercise (observer and support). The Mock District is described on page as stone-fronted streets, shops, residences and offices, with shuttered windows and no residents. (`TX-ASC-20261029-006`)

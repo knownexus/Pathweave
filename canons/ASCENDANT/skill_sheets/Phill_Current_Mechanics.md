@@ -73,3 +73,6 @@ Do not infer mechanics from descriptive prose when File 02 has an explicit value
 - **Fox form (Vex) with shadow skin** can imitate Sable at fox size; senses and instincts change, thinking little.
 - **Moving shadow tattoos:** Umbra's fox (Sable), Jake's and Artemis's (a butterfly that flies around her).
 - Identify Beyond Names (Transcendent) used with intent and authority on a mundane coin; results shared with name and rarity removed.
+
+## ALT-SYNC-20261029-057
+- Vex-chat display names can be set per recipient (Phill set the four identities to the cover names for Lysa and Daren's invitations).

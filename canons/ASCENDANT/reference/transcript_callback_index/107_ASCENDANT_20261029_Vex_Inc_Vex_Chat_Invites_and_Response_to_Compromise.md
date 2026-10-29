@@ -1,0 +1,12 @@
+# Lunch end: Vex Inc, Vex-chat invites, and the start of Response to Compromise
+
+TX-ASC-20261029-006 messages 0001-0014. Package complete. Supplied by the owner as a separate export ("Branch · Pathweave refresh", exported 09:10:05); continues `TX-ASC-20261029-005` (chunk 106). Retrieval aid only.
+
+0001-0002: Phill says **Vex Inc** produces books, security consultation, training courses, waterparks, weapons and armour manufacturing, infrastructure design and runs a social network. Lysa is most struck by the waterparks ("Waterparks are fun"); Daren asks about infrastructure.
+0003-0004: Phill invites Lysa and Daren to **Vex-chat**, first changing the display names of Jake Thayne, Caleb, Umbra and himself so they appear to Lysa and Daren as **Jake, Vi, Charlie and Eli** (nothing reveals the identities behind them). Both accept; Eli looks at his own interface.
+0005-0006: Phill gives Sable attention instead of answering more questions; Sable abandons her ball.
+0007-0010: "We all have Response to Compromise next?" Phill's instructor is **Teren Voss**; Vi checks timetables.
+0011-0012: owner OOC: check the Family Intake Timetables. Assistant (live repo check): all four have the same schedule on the Thursday of intake week 1: 08:30-12:00 **Reasoning Under Uncertainty, Keth Varun, Counterintelligence Suite**; lunch 12:00-13:15; 13:15-17:00 **Response to Compromise, Teren Voss, Mock District**. The file is a planning reference superseded by issued in-story schedules. (This also fixes the earlier invented instructor name: the morning class was run by **Keth Varun**.) The assistant called the scene "noncanon" in this note; the owner is importing it as canon.
+0013-0014: the group walks to the **Mock District**; Vi carries Sable (with her ball). Description: stone-fronted streets, shops, residences, offices, shuttered windows, no residents. **Teren Voss** (practical dark training clothes, closely cropped hair, a pale scar across one eyebrow, clipboard) opens Response to Compromise: compromise often begins small (a missed signal, unexpected behaviour, information appearing where it should not); the aim is to recognise the change, protect what matters and make a defensible decision. First exercise (pairs: observer inside a two-storey building twenty minutes, two missed check-ins, no evidence of hostility). He asks the room: **"What, precisely, has been compromised?"** The package ends there.
+
+Discovery only. No fight. Endpoint: Mock District courtyard, Teren Voss waiting for an answer.

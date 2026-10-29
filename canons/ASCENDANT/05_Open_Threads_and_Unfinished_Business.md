@@ -752,12 +752,16 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 - Provisional names for unnamed officials/instructors (`court_of_shadows/03_`, `04_`) are placeholders: use an on-page name when one appears and log the change in `08_Retcons_and_Corrections.md`. Open Court items are collected in `court_of_shadows/09_Open_Items_and_Knowledge_Boundaries.md`.
 
 ## Academy day after the Court day — ALT-SYNC-20261029-056
-- **Vale's retirement tea (tomorrow afternoon, faculty common room):** Phill bakes a chocolate cake; dietary requirements outstanding.
-- **Phill teaches Vale's intermediate class** (18 students) on entering a hostile location with unknown security; consult on the simulation; reduced pain; adapt Novi's scenario.
-- **Book:** Vale to review *Cognition — A More Thoughtful Process* and discuss; Lysa reads as an ordinary reader; Aeon asked for a finished copy; other books under Phill's company; Nevermore distribution deal under negotiation (nothing signed).
-- **Lysa's favour** (one, unspecified, terms agreed; Vale adjudicates) is unclaimed.
+- **Varun's retirement tea (tomorrow afternoon, faculty common room):** Phill bakes a chocolate cake; dietary requirements outstanding.
+- **Phill teaches Varun's intermediate class** (18 students) on entering a hostile location with unknown security; consult on the simulation; reduced pain; adapt Novi's scenario.
+- **Book:** Varun to review *Cognition — A More Thoughtful Process* and discuss; Lysa reads as an ordinary reader; Aeon asked for a finished copy; other books under Phill's company; Nevermore distribution deal under negotiation (nothing signed).
+- **Lysa's favour** (one, unspecified, terms agreed; Varun adjudicates) is unclaimed.
 - **Medical:** Eli will go through the missed medic class after lessons; Phill wants to relearn "rejecting reality" (as a medic skill).
-- **Lysa's private attraction** is unacknowledged and unresolved; owner-directed. Daren has noticed.
+- **Lysa's private attraction** is unacknowledged and unresolved; owner-directed and confirmed **canon**. Daren has noticed.
 - **Umbra:** tell Novi about the curious girl she was; Phill's red velvet or dark chocolate cake for her (ask or surprise); Sable's training (distinguish summon from invite; a command to return to skin).
 - **Jake's other moving tattoo** is a surprise for Umbra; Artemis has a flying butterfly.
 - **Sable at the Academy:** staff reaction to a shadow fox is not shown.
+
+## Response to Compromise — ALT-SYNC-20261029-057
+- Answer Voss's opening question and the first pair exercise (observer missing two check-ins); who partners whom is not yet decided.
+- Lysa and Daren are in Vex-chat under the cover names; the Vex Inc public description (waterparks included) invites more questions; Lysa still wants her answers about the Nevermore deal and the books.

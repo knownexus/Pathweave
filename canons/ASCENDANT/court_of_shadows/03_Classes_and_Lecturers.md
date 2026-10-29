@@ -67,5 +67,8 @@ If a later page names any of them, use the on-page name and log a retcon note.
 Names of the sparring-tournament officials, the instructors above, and which master first noticed Phill's profile. Do not infer grades or Classes for staff other than Caleb.
 
 ## On-page addition — ALT-SYNC-20261029-056
-- **Professor Aldren Vale** (named on page, not provisional): Reasoning Under Uncertainty (double period); intermediate group of 18 second-years and advanced first-years. His next intermediate class will be taught by Jake (Phill) under supervision on entering a hostile location with unknown security. Character mirror: `character_sheets/current/Professor_Aldren_Vale_Character_Sheet.md`. Surname shared with Quartermaster Jorren Vale; no relation stated.
+- **Keth Varun** ran Reasoning Under Uncertainty (double period, Counterintelligence Suite, per the intake timetable); owner correction: the raw play's "Professor Aldren Vale" is void. He also teaches an intermediate group of 18 second-years and advanced first-years. His next intermediate class will be taught by Jake (Phill) under supervision on entering a hostile location with unknown security. Character mirror: `character_sheets/current/Keth_Varun_Character_Sheet.md`.
 - **Classes attended:** Reasoning Under Uncertainty (coin/envelope, causal tracing and shared perception, the sealed box, the hypothetical reconnaissance scenario); Response to Compromise (still to attend); medic class (missed; Eli's notes). Instructor "Tamsin Orde" etc. remain provisional (not in these packages).
+
+## On-page addition — ALT-SYNC-20261029-057
+- **Teren Voss** (Master of Extraction & Field Survival): ran Response to Compromise in the Mock District; appearance on page: practical dark clothes, closely cropped hair, a pale scar across one eyebrow; style: compromise starts small; recognise the change, protect what matters, make a defensible decision.

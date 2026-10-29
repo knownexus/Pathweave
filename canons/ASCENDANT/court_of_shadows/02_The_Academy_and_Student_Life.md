@@ -42,6 +42,9 @@ Saturday **7 November**, Training Hall. Divisions: Novice (under three months of
 
 ## The day after the Court day — ALT-SYNC-20261029-056
 - **Breakfast:** Jake dressed and re-applied his disguise instantly with his ring, teleported himself and Vi to their rooms, told Charlie and Eli about his proposed job at the corridor (not Lysa and Daren), skipped his kitchen shift ("back tomorrow"), and fed Sable at the table. The breakfast court: Daren presided, Lysa defended Sable, Eli complained; Phill showed his fox form to Charlie, Eli, Vi, Lysa and Daren; Charlie named him "Professor of Fox".
-- **Timetable:** Reasoning Under Uncertainty (double period, Professor Aldren Vale), then Response to Compromise (double period). Eli has notes from the missed medic class.
+- **Timetable:** Reasoning Under Uncertainty (double period, Keth Varun), then Response to Compromise (double period). Eli has notes from the missed medic class.
 - **Lunch:** the attendant brought Sable plain roast meat on a saucer; Charlie and Eli joined; Lysa and Daren stayed.
-- **Tomorrow:** afternoon tea for Vale's "retirement" in the faculty common room, with Phill's chocolate cake.
+- **Tomorrow:** afternoon tea for Varun's "retirement" in the faculty common room, with Phill's chocolate cake.
+
+## Afternoon after the Court day — ALT-SYNC-20261029-057
+- Lysa and Daren were invited to Vex-chat with the cover names. Response to Compromise began in the Mock District with Teren Voss. (`TX-ASC-20261029-006`)
