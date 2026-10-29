@@ -106,3 +106,6 @@ Cover-layer facts from the owner-designated canonical transcript, in story order
 - **Punch bowl:** Phill's improvised "punch guy" cover-story joke made Eli the group's punch devotee; the lunch server offered to take flavour suggestions (`TX-ASC-20261027-001`).
 - **Dance and tournament:** learned the waltz from Charlie (`TX-ASC-20261027-002`); open to individual and team novice events (`TX-ASC-20261027-001`).
 - **Bleedover guards:** Eli did not know about Phill's memory release or the Court meetings. In Academy dialogue always call Phill "Jake" (corrected in `TX-ASC-20261024-004`).
+
+## ALT-SYNC-20261029-056 (29 Oct sources)
+- Told of Jake's proposed job; Sable nipped his ear; complainant at the breakfast court; offers medic-class tutoring; name Elias confirmed by the owner.

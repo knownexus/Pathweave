@@ -15,7 +15,7 @@
 - Phill's question about missions against someone of his kind — raised privately, no policy recorded.
 
 **Academy / school**
-- Memory re-block tonight (gains preserved; ambient presence suppressed) so Jake can return to class.
+- Memory re-block: done by Phill himself (Umbra cannot touch memories); gains kept, presence suppressed; Jake is back in class.
 - Autumn Sparring Tournament (7 Nov; registration closes Wed 4 Nov; assessment date not given).
 - Tessa's lesson with Phill; she must not learn Vi's or Owlbra's identity.
 - Old-courtyard markings; kitchen-coordinator approval; family-visit pass question.
@@ -29,7 +29,7 @@ All `PROVISIONAL-NAME` entries in `03_` and `04_` (Tamsin Orde, Bryn Calloway, H
 | Knowledge | Phill | Umbra | Jake (Charlie) | Caleb (Eli) | Tessa | Senior officials | Operatives |
 |---|---|---|---|---|---|---|---|
 | Phill's real identity / exercise | ✔ (partly restricted) | ✔ | ✔ | ✔ | ✘ | partly | partly |
-| Court meetings, trial, Arbiter, Shadow Adviser | ✔ | ✔ | ✘ | ✘ | ✘ | ✔ | trial only |
+| Court meetings, trial, Arbiter, Shadow Adviser | ✔ | ✔ | job only (proposed trial) | job only (proposed trial) | ✘ | ✔ | trial only |
 | Causal rejection / save state | ✔ | ✔ (witnessed) | ✘ | ✘ | ✘ | ✘ | ✘ |
 | Thread count 2,048 and ×2 speed | ✔ | ✔ | ✘ | ✘ | ✘ | ✘ | ✘ |
 | Phill's nine Transcendents, C-grade, partners, friends | ✔ | ✔ | partly | partly | ✘ | ✘ | ✔ (told in courtyard) |
@@ -47,3 +47,7 @@ All `PROVISIONAL-NAME` entries in `03_` and `04_` (Tamsin Orde, Bryn Calloway, H
 - Do not let invented names appear in dialogue as if known before they appear on page; log the on-page name when they do.
 - Do not let Jake (Charlie), Eli or Tessa react as if they know Court affairs.
 - Keep the Court's culture of candour, consent and "capability is not permission".
+
+## Additions — ALT-SYNC-20261029-056
+- Charlie and Eli know Phill's proposed job (told by Jake at the corridor); they do not know the Arbiter proposal or Shadow Adviser details. Lysa, Daren and Professor Vale know only that a job exists and Phill cannot discuss it.
+- Memory control is Phill's alone (owner ruling). Lysa's private attraction, Vale's tea and the taught class are open (see `05_Open_Threads_and_Unfinished_Business.md`).

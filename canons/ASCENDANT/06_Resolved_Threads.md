@@ -328,7 +328,7 @@ Umbra supplied the personal history behind the Court: ordinary Second-Era dark-e
 Exact normalized package `TX-ASC-20261015-001` supplies the previously missing CP015→CP016 span. Historical GAP receipts remain audit evidence only.
 
 ## ALT-SYNC-20261027-043 — resolved between 22 and 27 October
-- **Memory restoration before the senior meeting:** done. Umbra released Phill's temporary seal on the second Academy day; he is unsealed (`TX-ASC-20261027-002`). Re-blocking later is a new open item.
+- **Memory restoration before the senior meeting:** done. Umbra released Phill's temporary seal on the second Academy day; he is unsealed (`TX-ASC-20261027-002`). Re-blocking later is a new open item. *(Corrected `ALT-SYNC-20261029-056`: owner ruling 29 Oct — Umbra cannot manipulate Phill's memories; memory blocking, unblocking and separation are Phill's own work. Read this as Phill's own act with her agreement and presence. The separate emergency-restoration routes in the exercise design are unaffected unless the owner says otherwise.)*
 - **First senior-officials meeting about Phill and Umbra:** held; positive; formal terms to follow (`TX-ASC-20261027-002`). Separate follow-ups stay open in `05_Open_Threads_and_Unfinished_Business.md`.
 - **Tessa's one-on-one "walk" ambiguity:** resolved; Phill told her kindly he is committed to Vi; Tessa accepted (`TX-ASC-20261024-004`).
 - **Tessa's training/group hangout invitations:** the group hangout became the Block Four pool night (`TX-ASC-20261024-004`); her planned lesson with Phill remains open.

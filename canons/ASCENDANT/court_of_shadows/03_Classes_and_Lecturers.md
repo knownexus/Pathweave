@@ -65,3 +65,7 @@ If a later page names any of them, use the on-page name and log a retcon note.
 ## Not established
 
 Names of the sparring-tournament officials, the instructors above, and which master first noticed Phill's profile. Do not infer grades or Classes for staff other than Caleb.
+
+## On-page addition — ALT-SYNC-20261029-056
+- **Professor Aldren Vale** (named on page, not provisional): Reasoning Under Uncertainty (double period); intermediate group of 18 second-years and advanced first-years. His next intermediate class will be taught by Jake (Phill) under supervision on entering a hostile location with unknown security. Character mirror: `character_sheets/current/Professor_Aldren_Vale_Character_Sheet.md`. Surname shared with Quartermaster Jorren Vale; no relation stated.
+- **Classes attended:** Reasoning Under Uncertainty (coin/envelope, causal tracing and shared perception, the sealed box, the hypothetical reconnaissance scenario); Response to Compromise (still to attend); medic class (missed; Eli's notes). Instructor "Tamsin Orde" etc. remain provisional (not in these packages).

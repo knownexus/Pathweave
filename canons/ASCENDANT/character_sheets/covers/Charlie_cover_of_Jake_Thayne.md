@@ -116,3 +116,6 @@ Cover-layer facts from the owner-designated canonical transcript, in story order
 - **Dance:** Phill taught him to waltz earlier and he demonstrated it on the terrace; he then led Eli (`TX-ASC-20261027-002`).
 - **Sparring tournament:** wants the individual novice event; team entry has three places for four friends (`TX-ASC-20261027-001`).
 - **Bleedover guards:** Charlie did not know about Phill's memory release or the Court meetings; keep the Jake Thayne [Long-Suffering Companion] title on the real-person record only.
+
+## ALT-SYNC-20261029-056 (29 Oct sources)
+- Told of Jake's proposed job; saw Sable and the breakfast court; knows the books and the Nevermore deal; calls Jake 'Professor of Fox'.

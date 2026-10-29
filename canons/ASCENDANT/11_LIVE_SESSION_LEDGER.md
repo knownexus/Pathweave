@@ -11,7 +11,7 @@
 - Parent fork: ROOT (legacy `MAIN`) at `CP-20261002-004 / SYNC-20261002-003`
 - Last checkpoint ID: `ALT-CP-20261022-030`
 - Last successful **complete** safe-canon sync ID: `ALT-SYNC-20261022-033`
-- Latest sync attempt: `ALT-SYNC-20261027-055` (`PARTIAL — all discovery entries promoted, mirrors and indexes currentized; only coverage repairs remain`)
+- Latest sync attempt: `ALT-SYNC-20261029-056` (`PARTIAL — all discovery entries promoted, mirrors and indexes currentized; only coverage repairs remain`)
 - Next checkpoint sequence: `031`
 - Pending/PARTIAL ASCENDANT checkpoints: `0`
 - Pending coverage-repair items tracked by ledger: `10`
@@ -206,3 +206,26 @@ The older pending coverage repairs `ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVE
 
 ## ALT-SYNC-20261027-055 — "Umby" recorded as established
 **Status:** PARTIAL; no story advancement. Cause of repeated "new/unconfirmed" treatment: the nickname was absent from every startup-loaded rule/state file and appeared only in scattered Relationship Map/Glossary/Retcons lines worded as "allowed restricted Phill" (the 22 Oct re-affirmation), plus an 11 Oct chunk caveat about negotiation. Added an authoritative "Established address terms" section to `07a` with the full history (11 Oct proposal; 16 Oct acceptance; 22 Oct re-affirmation; ongoing use) and scope, a line in `00_CURRENT_STATE.md`, and reworded the misleading entries. **Left PENDING:** coverage repairs only.
+
+## ALT-INDEX-20261029-013 — Last night, marks, Sable, re-block
+**Status:** MERGED via `ALT-SYNC-20261029-056` (bounded promotion).
+**Source:** `TX-ASC-20261029-001` (callback chunk 102).
+
+## ALT-INDEX-20261029-014 — Thread test, breakfast, Sable's court
+**Status:** MERGED via `ALT-SYNC-20261029-056` (bounded promotion).
+**Source:** `TX-ASC-20261029-002` (callback chunk 103).
+
+## ALT-INDEX-20261029-015 — Shared perception, favour, taught class
+**Status:** MERGED via `ALT-SYNC-20261029-056` (bounded promotion).
+**Source:** `TX-ASC-20261029-003` (callback chunk 104).
+
+## ALT-INDEX-20261029-016 — Hypothetical mission, cabinet, cake, book
+**Status:** MERGED via `ALT-SYNC-20261029-056` (bounded promotion).
+**Source:** `TX-ASC-20261029-004` (callback chunk 105).
+
+## ALT-INDEX-20261029-017 — Lunch, decision method, identity correction
+**Status:** MERGED via `ALT-SYNC-20261029-056` (bounded promotion).
+**Source:** `TX-ASC-20261029-005` (callback chunk 106).
+
+## ALT-SYNC-20261029-056 — 29 Oct "Branch · Pathweave refresh" export indexed and promoted
+**Status:** PARTIAL; no story advancement or checkpoint. Imported `TX-ASC-20261029-001`–`-005` (607 msgs), indexed them (chunks 102–106, `ALT-INDEX-20261029-013`…`017`) and promoted them to the Character Bible, stat sheet, Relationship Map, Timeline, Open Threads, Retcons, Open Questions, glossary, character mirrors (Phill, Umbra, Jake Thayne, Caleb; new Sable, Professor Aldren Vale, Lysa and Daren), covers, skill sheets, `07b`, the Court folder, the Academy reference and `00_CURRENT_STATE.md` (provisional endpoint: lunch in the dining hall). Owner ruling recorded: Umbra cannot manipulate memories (stale lines marked). **Left PENDING:** coverage repairs only.

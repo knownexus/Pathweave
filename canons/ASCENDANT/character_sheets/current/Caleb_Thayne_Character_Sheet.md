@@ -50,3 +50,6 @@ Apply the current Character Bible and Relationship Map identity/relationship loc
 ## Currentization — ALT-SYNC-20261027-043 (22–27 October)
 - As **Eli** (Room 219): beat Phill at pool in a tactical eight-ball endgame, split games with Tessa, ran into Phill's punch-bowl gag (reputation as the punch devotee), learned the waltz from Charlie, and keeps the sparring tournament in view. Caleb refused to have his room used as a test for voluntary shadow reconnaissance; Vey, a second aware shadow, chose his doorway.
 - Skills and instincts stay sealed; he did not know about Phill's memory release or the Court meetings.
+
+## Academy — ALT-SYNC-20261029-056
+- As Eli: told of Jake's proposed job and teased about an audit of Caleb Thayne's security (improve, do not embarrass); offered to tutor the missed medic class; Sable nipped his ear; complainant at the breakfast court; apology accepted; says Elias is his cover name. The sheet covers the real person; Court meetings and the Arbiter proposal were not told to him.

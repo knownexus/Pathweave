@@ -23,3 +23,6 @@ If a skill sheet conflicts with File 02/02b, a newer PENDING ledger entry, or an
 These are intentionally selective mirrors of current/high-use mechanics rather than a replacement copy of the entire stat sheet. If a skill is not listed here, that does **not** mean Phill lacks it. Consult File 02.
 
 **Currentized through:** ASCENDANT current state `ALT-CP-20261011-013`, with safe canon merged through `ALT-SYNC-20261011-011`. The `ALT-` prefix is retained because these are historical durable checkpoint/sync identifiers from before the story-canon rename.
+
+## ALT-SYNC-20261029-056
+- Updated: `Phill_Cognitive_Architecture.md` (thread test, overflow sharing), `Phill_Current_Mechanics.md` (Sable, fox form, moving tattoos), `Phill_and_Umbra_Shadow_Armour_Skin_and_Travel.md` (marks and Sable). New character mirrors: Sable, Professor Aldren Vale, Lysa and Daren.
