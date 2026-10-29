@@ -11,7 +11,7 @@
 - Parent fork: ROOT (legacy `MAIN`) at `CP-20261002-004 / SYNC-20261002-003`
 - Last checkpoint ID: `ALT-CP-20261022-030`
 - Last successful **complete** safe-canon sync ID: `ALT-SYNC-20261022-033`
-- Latest sync attempt: `ALT-SYNC-20261029-058` (`PARTIAL — all discovery entries promoted, mirrors and indexes currentized; only coverage repairs remain`)
+- Latest sync attempt: `ALT-SYNC-20261029-059` (`PARTIAL — owner ruling recorded; only coverage repairs remain`)
 - Next checkpoint sequence: `031`
 - Pending/PARTIAL ASCENDANT checkpoints: `0`
 - Pending coverage-repair items tracked by ledger: `10`
@@ -95,3 +95,6 @@ The older pending coverage repairs `ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVE
 
 ## ALT-SYNC-20261029-058 — ledger rotation
 **Status:** PARTIAL; no story advancement. Rotated the merged `ALT-CP-20261022-030`, `ALT-INDEX-20261025-023`…`ALT-INDEX-20261027-012` and `ALT-SYNC-20261025-039`…`ALT-SYNC-20261027-055` entries to `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261027-055.md` (verbatim). ASCENDANT startup core set 149,278 → about 133,000 bytes. **Left PENDING:** coverage repairs only.
+
+## ALT-SYNC-20261029-059 — owner ruling and crafting reference
+**Status:** PARTIAL; no story advancement. Owner ruling (29 Oct): Bruce's equipment line was made off-screen; recorded in Open Threads (now RESOLVED), Resolved Threads and Character Bible notes. Owner correction to a chat summary only (canon was already right): Art's bespoke bow was made by an unnamed bowyer, commissioned and paid for by Mira and Jake Thayne; Phill did not make it. `reference/Phill_Crafting_Projects.md` (owner-committed) is the crafting/writing reference; `00h` §3 step 5 now keeps it current. **Left PENDING:** coverage repairs only.

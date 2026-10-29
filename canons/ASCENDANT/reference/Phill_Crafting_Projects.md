@@ -49,7 +49,7 @@
 | Bruce's equipment line | **Done off-screen** (owner ruling, 29 Oct) | Flight harness, reinforced chest guard, aerodynamic helmet and mounting point, as sketched (Ch. 2). Made off-screen; nothing beyond the sketched line (stats, enchantments, "Mecha Bruce" mana-tech) is established. | owner ruling, `ALT-SYNC-20261029-059`; `02_Phill_Stat_Sheet.md` (Bruce) |
 | DOUG | Done | Autonomous spherical observation/mapping gadget; configurable highlighting, occlusion limits. | `character_sheets/covers/Jake_cover_of_Phill.md`; `04_Timeline.md` (Academy) |
 | Prototype Vex Plush Number One | Done | Personally Mira's under her compensation agreement. | `vex_inc/07_DIVISIONS_BRAND_AND_IP.md` |
-| Leonard's enchanted helmet | Done | Made in Ch. 1–2 alongside his enclosure. | `04_Timeline.md` Ch. 1–2 |
+| Leonard's enchanted helmet | Done | Phill designed it (Mira approved one design); Leonard wears the finished helmet with two hidden single-charge enchantments (a shield on serious damage, a fear-triggered shadow-step escape). | `chapters/Chapter_02_leonard-bruce-and-the-secret-interface.md` § Leonard's Housewarming |
 | Villy's Hat of the Silly Silly Snake | Done | Mythical, Nascent-Path; its sealed severance charge is an open thread, not the crafting. | `05_Open_Threads…` (b) item 1 |
 
 ## Not Phill's to make
