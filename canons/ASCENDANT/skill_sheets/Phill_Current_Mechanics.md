@@ -67,3 +67,9 @@ Do not infer mechanics from descriptive prose when File 02 has an explicit value
 
 ## ALT-SYNC-20261027-048 — Authority
 - **Personal Authority (Nascent, principle-bound) now has a causal aspect ("causal authority")** — see `02_Phill_Stat_Sheet.md` for the consolidated record and boundaries, and `Phill_Causal_Rejection_and_Save_State.md` for causal rejection and the save state. Not a named System skill.
+
+## ALT-SYNC-20261029-056
+- **Sable:** shadow-assembly fox companion (`character_sheets/current/Sable_Character_Sheet.md`).
+- **Fox form (Vex) with shadow skin** can imitate Sable at fox size; senses and instincts change, thinking little.
+- **Moving shadow tattoos:** Umbra's fox (Sable), Jake's and Artemis's (a butterfly that flies around her).
+- Identify Beyond Names (Transcendent) used with intent and authority on a mundane coin; results shared with name and rarity removed.

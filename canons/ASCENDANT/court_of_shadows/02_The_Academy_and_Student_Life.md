@@ -39,3 +39,9 @@ Saturday **7 November**, Training Hall. Divisions: Novice (under three months of
 - Tessa is a trainee friend who likes Jake privately; she accepted that Phill is committed to Vi. She must **not** learn Vi or Owlbra's identity.
 - Family visits: the registrar controls visitor passes; the question was raised and not answered. Family-intake detail: `../reference/Court_of_Shadows_Training_Academy_Family_Intake_Timetables.md`.
 - Owlbra is a social cover (an owl) used at dinner and on occasion; the group will not reveal Umbra as Owlbra.
+
+## The day after the Court day — ALT-SYNC-20261029-056
+- **Breakfast:** Jake dressed and re-applied his disguise instantly with his ring, teleported himself and Vi to their rooms, told Charlie and Eli about his proposed job at the corridor (not Lysa and Daren), skipped his kitchen shift ("back tomorrow"), and fed Sable at the table. The breakfast court: Daren presided, Lysa defended Sable, Eli complained; Phill showed his fox form to Charlie, Eli, Vi, Lysa and Daren; Charlie named him "Professor of Fox".
+- **Timetable:** Reasoning Under Uncertainty (double period, Professor Aldren Vale), then Response to Compromise (double period). Eli has notes from the missed medic class.
+- **Lunch:** the attendant brought Sable plain roast meat on a saucer; Charlie and Eli joined; Lysa and Daren stayed.
+- **Tomorrow:** afternoon tea for Vale's "retirement" in the faculty common room, with Phill's chocolate cake.

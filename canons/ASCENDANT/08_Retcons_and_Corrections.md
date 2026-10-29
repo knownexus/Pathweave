@@ -334,3 +334,13 @@ Portrayal corrections the owner issued in play; the corrected version is control
 - **Knowledge:** operatives cannot know of the "silly silly snake" incident (retracted, `TX-ASC-20261027-008` msg 0112); other characters cannot see Phill's cognitive threads (`TX-ASC-20261027-011` msg 0001); Umbra cannot know Phill's private soul-space simulations (see earlier).
 - **Nickname:** only Phill and Jake call the Malefic Viper "Villy"; Court staff do not.
 - **Transcript tails:** the assistant twice stalled waiting for Phill on a governance question posed to Umbra (`TX-ASC-20261027-007` msg 0023); do not stall the scene for a choice that is not Phill's.
+
+## Corrections of the next morning — ALT-SYNC-20261029-056
+- **Memory control (owner ruling):** Umbra cannot manipulate Phill's memories; Phill alone blocks, unblocks and separates them. Stale statements that Umbra released the 27 Oct seal or would re-block him are marked (see Relationship Map, Timeline, Resolved Threads, `07b`, sheets and guards). The emergency-restoration routes in the exercise design are unchanged unless the owner says otherwise.
+- **Sable's origin:** she began as a shadow tattoo; the assistant allowed her to leave Umbra's shoulder; owner accepted the retcon (`TX-ASC-20261029-001` msg 0143).
+- **Umbra and Novi:** Umbra's reflection on her childhood initially ignored Novi; the assistant called it a continuity failure, not an in-story lapse (msg 0105).
+- **Umbra's knowledge:** she is not restricted by Phill's memory block; she must not act ignorant (msg 0169).
+- **Lysa and Daren:** they are a couple with earlier history (cookies, pastries, picnic); the assistant had forgotten (`TX-ASC-20261029-002` msg 0087; `-003` msg 0044).
+- **Names:** Eli's cover name is Elias (owner, msg 0103). In `TX-ASC-20261029-004` the assistant used "Jake"/"Caleb" as speaker labels for Charlie and Eli and had Charlie say "Phill" before Lysa and Daren; corrected in `-005` msg 0004: public dialogue uses cover names; no real identity was exposed.
+- **Charlie's knowledge:** he already knows about the books; he should not react with surprise (`-005`).
+- **Lysa's attraction:** the assistant at one point called it a "non-canon exploration"; the owner directed it in scene. Status unconfirmed (see `09_Open_Questions.md`).

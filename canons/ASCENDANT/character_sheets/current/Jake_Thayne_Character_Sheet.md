@@ -72,3 +72,6 @@ Apply the current Character Bible and Relationship Map identity/relationship loc
 
 ## Currentization — ALT-SYNC-20261027-046
 - Recalled in play (confirmed by Villy): Jake once repeatedly mutilated himself for several hours to test a new potion; and treated the Court's assassination attempt as his patron's training. Jake did not take part in the 27 October events (he was at the Academy as Charlie).
+
+## Academy — ALT-SYNC-20261029-056
+- As Charlie: told by Jake that Phill has a proposed Court job; heard Phill's thread claim; saw Sable and the breakfast court; calls Phill 'Professor of Fox'; knows the books and Nevermore deal already (no surprise). The sheet covers the real person; Court meetings and the Arbiter proposal were not told to him.

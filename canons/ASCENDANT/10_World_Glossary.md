@@ -534,3 +534,13 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 ## Glossary note — ALT-SYNC-20261027-050
 - **Court of Shadows folder** — dedicated reference folder `court_of_shadows/` (index `00_COURT_OF_SHADOWS_INDEX.md`) consolidating the Court, Academy, classes and lecturers, senior officials, Phill's role, Office of the Arbiter, aware shadows and Court operations. It carries **provisional invented names** for officials and instructors who were unnamed on page (flagged `PROVISIONAL-NAME`); established facts are separately labelled.
 - **Senior Table** — provisional collective name for the senior officials (not used on page).
+
+## Glossary note — ALT-SYNC-20261029-056
+- **Sable** — Phill's small shadow fox, Umbra's companion; moving tattoo or independent fox; animal intelligence, simple spoken commands, memory. (`TX-ASC-20261029-001` msgs 0135-0157)
+- **Crescent mark** — small shadow crescent Umbra gave Phill under his collarbone; kept in his save state. (msgs 0011-0017)
+- **Phillip Andrew** — Phill's full name; Andrew is his middle name; only Umbra knows. (msgs 0102-0122)
+- **Professor Aldren Vale** — Academy teacher of Reasoning Under Uncertainty; wintermint-and-elderflower mouthwash; agreed to the retirement tea.
+- **Professor of Fox** — Charlie's unofficial title for Jake after the breakfast court.
+- **Cakes for All Occasions, Section VI** — Phill's pocket cake book; Section VI lists 31 absurd occasions (in-fiction document). (`TX-ASC-20261029-004` msg 0074)
+- **Cognition — A More Thoughtful Process** — Phill's draft book for average adventurers; reviewers Wyrmgod, Aeon Clok and Minaga.
+- **Retirement from careless hypothetical declarations** — Vale's joke; tea and cake tomorrow.

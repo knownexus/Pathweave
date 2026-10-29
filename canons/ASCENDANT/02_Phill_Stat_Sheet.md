@@ -831,3 +831,14 @@ Between 22 and 27 October no Race, Class, Profession, attribute, Transcendence-c
 ## Owner rulings — ALT-SYNC-20261027-047
 - Every thread is about twice as fast as before; this and the other gains survive the memory re-block. The knowledge of how and why the speed increased does not (Jake does not know it). Under Umbra's re-block plan the techniques' knowledge also stays suppressed; that is the plan, not a separate ruling.
 - Extent of causal rejection and the save state: `skill_sheets/Phill_Causal_Rejection_and_Save_State.md`.
+
+## Currentization — the night of 27 Oct and the next morning (ALT-SYNC-20261029-056)
+
+No Race, Class, Profession, attribute, Transcendence-count or equipment change is established. Observed in play:
+- **Memory control** is Phill's alone (owner ruling); he re-blocked himself, keeping the thread gains, causal perception, authority and the crescent mark. Umbra cannot manipulate his memories.
+- **Cognition (as Jake, restricted stats):** normal working use up to 1,024 threads; each is about twice as fast, so crafting is noticeably faster and a handstand he could not manage is easy; with threads reduced (512, 384, 256, 192, 128, 96, 64) a one-handed handstand holds until **63**. His physical attributes remain C-grade.
+- **Sable** is a shadow construct made with [Shadowed Assembly] (Legendary): small fox, fox-level instincts, understands simple spoken instructions, has a form of memory and learns commands; independent, but returns to skin on intent and can be directed. Mechanics not otherwise specified; no new skill.
+- **Fox form:** Phill's Vex form with shadow skin can imitate Sable at fox size; he says senses and instincts change, thinking hardly does, and he is "both". Witnessed by Charlie, Eli, Vi, Lysa and Daren.
+- **Causal perception sharing** (consensual, thread-based): a narrowed view showed Professor Vale about 0.1% of what Phill perceives continually; a three-second full view used **ten of Phill's threads as a compartmentalised overflow** with no thought exchange. Phill treats the perception as background noise and says his divine patron (Aeon Clok) validated its accuracy and method.
+- **Identify Beyond Names (Transcendent)** used on a coin; Phill showed the result with name and rarity removed; it returns identity and recoverable records but not a complete timestamped chain.
+- **Moving shadow tattoos:** Phill's art; Jake and Artemis have some (Artemis a butterfly that flies around her).

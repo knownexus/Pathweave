@@ -56,7 +56,7 @@ Chunk references are `<number> <date>`: callback files `057`–`061` exist for b
 | Phill's thread relay / combat models / Blue origin — `095 20261027` | **Restricted to Phill and Umbra** (Blue knows her own origin); the relay is consensual and compartmentalised, not a mind-merge. |
 | Role-play interview and simulated assessments — `086`–`088 20261025` | **Exercise content only.** Umbra played herself as if she had not met Phill; do not treat simulated artefact/containment outcomes as real events. |
 | Court meetings and Arbiter sketch — `092`, `093`, `095 20261027` | **Senior-officials/Umbra/Phill only.** Jake (Charlie) and Caleb (Eli) were not told; Tessa certainly not. |
-| Memory-seal release — `092 20261027` | Phill and Umbra only; the other three keep sealed skills. Phill's Academy memories were marked for later separation. |
+| Memory-seal release — `092 20261027` | Phill and Umbra only; the other three keep sealed skills. Phill's Academy memories were marked for later separation. | *(Corrected `ALT-SYNC-20261029-056`: owner ruling 29 Oct — Umbra cannot manipulate Phill's memories; memory blocking, unblocking and separation are Phill's own work. Read this as Phill's own act with her agreement and presence. The separate emergency-restoration routes in the exercise design are unaffected unless the owner says otherwise.)*
 | Tessa's private feelings for Jake — `071`–`075 20261024` | **Tessa-private**; Phill does not know. |
 | Jake's [Long-Suffering Companion] title — `094 20261027` | Shown to Umbra by Phill; not an Academy fact. |
 
@@ -80,3 +80,12 @@ Chunk references are `<number> <date>`: callback files `057`–`061` exist for b
 
 ## Addition — ALT-SYNC-20261027-052
 | Phill's "Yes · No · Maybe" form — `076 20261024`; file `reference/Phill_Yes_No_Maybe_Private_Preferences.md` | **Phill and Umbra only** (other partners know only what they were told). Not known to Jake (Charlie), Caleb (Eli), Tessa, officials, operatives or Academy personas. |
+
+## Addition — ALT-SYNC-20261029-056
+| Last night: crescent mark, the role-play, Umbra's three things, "Phillip Andrew", the marriage thought — `102 20261029` | **Phill and Umbra only.** The middle name is known to Umbra alone. The marriage thought is Phill's alone. |
+| Sable — `102`, `103 20261029` | Known to Phill, Umbra, Charlie, Eli, Lysa, Daren, Professor Vale. Staff have not been shown reacting. |
+| Fox form shown — `103 20261029` | Seen by Charlie, Eli, Vi, Lysa and Daren. They do not know Phill's real name. |
+| Memory control — `102 20261029` | Phill's alone; Umbra cannot touch memories. Umbra is not restricted. |
+| Job told at the corridor — `103 20261029` | Charlie and Eli know the proposed Operational Review Associate job. Lysa, Daren and Vale do not (Phill declined). |
+| Class disclosures — `104`, `105 20261029` | Vale, Lysa and Daren heard: Aeon Clok validated Phill's causal reading; Wyrmgod, Aeon Clok and Minaga reviewed his book; Artemis, the Malefic Viper and Umbra reviewed his cakes; he has a daughter (Novi) and a company (Vex Inc documents in a cabinet). They do not know his real name. |
+| Lysa's attraction — `104`, `105 20261029` | Known only to Lysa (Daren has noticed distraction). Phill and Vi are unaware. |

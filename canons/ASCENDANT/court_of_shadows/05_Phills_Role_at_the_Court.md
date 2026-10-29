@@ -56,3 +56,6 @@ Umbra also invented unofficial titles that imply no authority; those are jokes, 
 ## Still to be drafted / open
 
 Formal trial terms; first assignment and the experienced officer paired with him; the reporting channel; his title on paper; his schedule alongside Academy classes (he returns to class as Jake tomorrow with memories re-blocked); access scopes; the "Phill timeout box" (Villy's design; `08_`).
+
+## Telling the Academy friends — ALT-SYNC-20261029-056
+- Phill told Charlie and Eli at the corridor that he is the Court's "official auditor, pending paperwork"; Vi corrected to the proposed Operational Review Associate trial. In class he did not disclose it (Vi signalled not here). The description of the structure Vi gave: small independent review function beneath senior leadership, outside departmental hierarchy; formal findings to a senior oversight panel whose appointment Umbra retains; review is not command; judges' administrative procedures and operational safeguards in scope, judicial independence protected; trial appointment as an associate; no direct reports; paperwork stays Phill's. (`TX-ASC-20261029-002` msgs 0017-0036; decided in scene at the owner's instruction.)
