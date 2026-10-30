@@ -56,3 +56,6 @@ Apply the current Character Bible and Relationship Map identity/relationship loc
 
 ## Currentization — ALT-SYNC-20261030-059 (afternoon and evening)
 - Felt Phill's spiritual pressure (about 14% of his maximum) and asked for a hold; was the target of the "respiratory weapon" experiment (cancelled); Phill's death check on him was "very, very difficult" (hardest to date); asks for observation vs inference; noticed Lysa; received a courier-kiss on the cheek (three stars).
+
+## Currentization — ALT-SYNC-20261030-060
+- Plays as Eli; got a lightning-marked seven; rebought chips at full price; analysed Arthur's plans (a sequence: Umbra, then Caleb, Jake kept as leverage); noted the decoy containment.

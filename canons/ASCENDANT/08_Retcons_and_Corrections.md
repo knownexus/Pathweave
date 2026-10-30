@@ -356,3 +356,8 @@ Portrayal corrections the owner issued in play; the corrected version is control
 - **Names:** in public the two brothers are Charlie and Eli; a lapse where Jake Thayne shouted "CALEB!" and Phill answered "Eli!" on the circuit (`-011` msgs 0041-0043) was seen by one trainee, with no follow-up; the assistant's speaker labels use real names in the private room.
 - **Provisional name now on page:** Marisol Venn (Court medical head) was named in play by Umbra (`-008`); Phill called the head "his team" while Umbra said "her", a pronoun conflict.
 - **Trailing inputs:** `TX-ASC-20261029-012` ends with five user messages without replies; they are not events.
+
+## Corrections — ALT-SYNC-20261030-060
+- **Sable (owner, `TX-ASC-20261030-002` msgs 0011-0013):** Sable is a living tattoo on Umbra's left shoulder by default; the earlier answer "elsewhere" (`TX-ASC-20261030-001`) is wrong.
+- **Assistant errors (play):** skipped Charlie's turn (`-002` msg 0203, `-003` msg 0078); changed Umbra's Vex icon (fixed to 🌑); leaked OOC information into character knowledge (the asterisk actions in `-004` msg 0012, and the Sim-Jake fight outcome to Umbra in `-004` msg 0078); misjudged a showdown (`-005` msg 0008). Hand counts were accepted by the owner as canon.
+- **Names:** the assistant's labels drift between Jake/Caleb and Charlie/Eli; in public use Charlie and Eli.

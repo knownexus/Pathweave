@@ -124,3 +124,26 @@ The older pending coverage repairs `ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVE
 **Status:** PARTIAL; no story advancement or checkpoint. The owner supplied a JSON export (6 parts, 606 messages); converted to the usual message format (raw JSON preserved in `transcript_archive/source_imports/2026-10-29/`), imported as `TX-ASC-20261029-007`–`-012`, indexed (chunks 108–113, `ALT-INDEX-20261030-019`…`024`) and promoted to the authority files, mirrors (Phill, Umbra, Jake Thayne, Caleb; new Teren Voss), covers, skill sheets, `07b`, the Court folder, the Academy reference, knowledge guards, provenance map and `00_CURRENT_STATE.md` (provisional endpoint: evening run). **Left PENDING:** coverage repairs only.
 ## ALT-SYNC-20261029-059 — owner ruling and crafting reference
 **Status:** PARTIAL; no story advancement. Owner ruling (29 Oct): Bruce's equipment line was made off-screen; recorded in Open Threads (now RESOLVED), Resolved Threads and Character Bible notes. Owner correction to a chat summary only (canon was already right): Art's bespoke bow was made by an unnamed bowyer, commissioned and paid for by Mira and Jake Thayne; Phill did not make it. `reference/Phill_Crafting_Projects.md` (owner-committed) is the crafting/writing reference; `00h` §3 step 5 now keeps it current. **Left PENDING:** coverage repairs only.
+
+## ALT-INDEX-20261030-025 — Capture CAP-000046: Sable question
+**Status:** MERGED via `ALT-SYNC-20261030-060` (bounded promotion).
+**Source:** `TX-ASC-20261030-001` (callback chunk 114).
+
+## ALT-INDEX-20261030-026 — Carry back, Sable correction, Cheat game
+**Status:** MERGED via `ALT-SYNC-20261030-060` (bounded promotion).
+**Source:** `TX-ASC-20261030-002` (callback chunk 115).
+
+## ALT-INDEX-20261030-027 — Personalised sevens, LittleMoon, backstory and Arthur
+**Status:** MERGED via `ALT-SYNC-20261030-060` (bounded promotion).
+**Source:** `TX-ASC-20261030-003` (callback chunk 116).
+
+## ALT-INDEX-20261030-028 — Arthur containment, history, poker setup
+**Status:** MERGED via `ALT-SYNC-20261030-060` (bounded promotion).
+**Source:** `TX-ASC-20261030-004` (callback chunk 117).
+
+## ALT-INDEX-20261030-029 — Poker night, Vex Casinos, Academy casino idea
+**Status:** MERGED via `ALT-SYNC-20261030-060` (bounded promotion).
+**Source:** `TX-ASC-20261030-005` (callback chunk 118).
+
+## ALT-SYNC-20261030-060 — Capture CAP-000046 and "Enable Autotranscript" export indexed and promoted
+**Status:** PARTIAL; no story advancement or checkpoint. Imported `TX-ASC-20261030-001`–`-005`, indexed (chunks 114–118, `ALT-INDEX-20261030-025`…`029`) and promoted to the authority files, mirrors (Phill, Umbra, Jake Thayne, Caleb, Sable; new Arthur), skill sheets, `07b`, Court folder, knowledge guards, provenance map and `00_CURRENT_STATE.md` (endpoint: common-area poker table). Owner Sable correction recorded. **Left PENDING:** coverage repairs only (CAP-000046 reported coverage unknown).

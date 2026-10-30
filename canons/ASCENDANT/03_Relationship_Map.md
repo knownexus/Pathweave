@@ -918,3 +918,8 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 - **Lysa.** Jake Thayne, Caleb and Umbra independently noticed her flustered reactions to Phill; Umbra: not confirmed attraction; Caleb: no story about Daren. Canon thread, unacknowledged. Source: `-009`.
 - **Artemis, Jake and Phill.** Shared Vex chat; Artemis asked Phill to kiss Jake; Phill did (cheek); Jake carries a kiss for Artemis and, at Phill's request, delivered one to Caleb's cheek. Source: `-011`/`-012`.
 - **Umbra and Phill.** Public affection as Vi and Jake on the circuit (carried, kissed). Source: `-011`.
+
+## Currentization — ALT-SYNC-20261030-060
+- **Phill and Umbra.** Nickname **LittleMoon** (private Vex chat); she is proud of him; they share the crescent marks; she met Arthur. Source: `TX-ASC-20261030-003`/`-004`.
+- **Phill and Jake Thayne / Caleb.** The brothers learned Phill's backstory and Arthur; Jake heard the William comparison and the Sim-Jake simulation (only Jake saw that fight). Friendly bets (dares/favours). Source: `-003`–`-005`.
+- **Phill and Arthur.** Contained, hostile, dependent on Phill's decisions; Arthur considers himself the better planner. Source: `-003`/`-004`.

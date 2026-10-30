@@ -169,3 +169,9 @@ Like Section 2, this is **not a question Phill can answer**. It is a documented 
 - Whether the one-time mind-access exception is ever repeated (Phill says no).
 - Does Charlie's/Eli's pyjama enchantment need the Academy's permission?
 - How did the nearby trainee react to "Caleb"/"Eli" on the circuit?
+
+## Open questions — ALT-SYNC-20261030-060
+- How long did Arthur have control (the owner says about five years) and when exactly was the drowning attempt? Pre-System details are unspecified.
+- Does the "vault" prison have a lock the Academy seal affects?
+- What does Arthur's "already breaking out" mean in mechanics?
+- Whether Phill tells the Court or Villy about Arthur.

@@ -98,3 +98,6 @@ Chunk references are `<number> <date>`: callback files `057`–`061` exist for b
 | Spiritual pressure, thread loan, mind access, causal tricks, death checks — `110`, `111 20261029` | Phill, Jake Thayne, Caleb, Umbra (witnesses). Jake alone had the loan and the mind access. |
 | Pajamas, the run, Vex chat with Artemis — `112`, `113 20261029` | The four; Artemis knows what was messaged. A nearby trainee heard "Caleb"/"Eli" on the circuit. |
 | Response to Compromise exercises — `108`, `109 20261029` | The class (Voss, students incl. Lysa, Daren, Adrian Vale). |
+
+## Addition — ALT-SYNC-20261030-060
+| Cheat, poker, backstory, Arthur — `114`-`118 20261030` | Phill, Umbra, Jake Thayne, Caleb; Sable present. Nobody else knows Arthur or the dare. |

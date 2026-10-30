@@ -153,3 +153,6 @@ Phill remains user-controlled for meaningful decisions, and cognition expands pr
 ## ALT-SYNC-20261030-059 — thread loans and replays
 - Loans to Jake Thayne: 50, 100, 200, 300, 400, then 512 with Phill's cognitive skills; each thread is a full independent mind (disagrees with others); gradual wind-down is required (an abrupt cut causes backlash). Replacing a borrower's threads with prepared ones, storing the borrower's own for return, is possible. A "master" model of a person can be shared as a conversational figure that admits its limits. One-time thought-directed access to what Phill knows (conscious and unconscious) was given once to Jake Thayne and ended.
 - Spend guide: about 50 threads while admiring Umbra, about 20 for Jake Thayne, 128 now (256 earlier) predicting Jake in a spar.
+
+## Currentization — ALT-SYNC-20261030-060
+- The first thread is Arthur (a former personality). Containment: soul-space prison, preset warnings, a decoy (256-thread maximum). He briefly took 50 threads. 512 threads each on three people for tells. See `Arthur_Character_Sheet.md`.

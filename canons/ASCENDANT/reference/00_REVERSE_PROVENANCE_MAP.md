@@ -108,3 +108,5 @@ Chunk references are `<number> <date>` (see the note in `00_CALLBACK_KNOWLEDGE_B
 | Changed restriction; Court-day disclosures | `00_CURRENT_STATE.md`; `02_Phill_Stat_Sheet.md`; `03_Relationship_Map.md` | `109 20261029` | `TX-ASC-20261029-008` | The four only. |
 | Spiritual pressure; thread loans; mind access; causal tricks; death checks | `02_Phill_Stat_Sheet.md`; `skill_sheets/Phill_Causal_Rejection_and_Save_State.md`; `skill_sheets/Phill_Cognitive_Architecture.md` | `110`, `111 20261029` | `TX-ASC-20261029-009`/`-010` | Jake Thayne, Caleb, Umbra. |
 | Evening run; Vex chat with Artemis | `03_Relationship_Map.md`; `10_World_Glossary.md` | `112`, `113 20261029` | `TX-ASC-20261029-011`/`-012` | The four; Artemis. |
+
+| Arthur; Phill's backstory; poker night; LittleMoon | `character_sheets/current/Arthur_Character_Sheet.md`; `02_Phill_Stat_Sheet.md`; `03_Relationship_Map.md`; `08_Retcons_and_Corrections.md` | `114`-`118 20261030` | `TX-ASC-20261030-001`–`-005` | The four. |

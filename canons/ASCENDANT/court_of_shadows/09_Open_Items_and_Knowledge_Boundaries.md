@@ -54,3 +54,6 @@ All `PROVISIONAL-NAME` entries in `03_` and `04_` (Tamsin Orde, Bryn Calloway, H
 
 ## Additions — ALT-SYNC-20261030-059
 - Jake Thayne and Caleb now know Phill's Court-day abilities (immortality/healing, field-medic offer, timeout box, 2,048 threads, spiritual pressure). They do not know the Arbiter or Shadow Adviser details.
+
+## Additions — ALT-SYNC-20261030-060
+- Arthur and Phill's backstory are known only to Phill, Umbra, Jake Thayne and Caleb. The Court does not know. Charlie's dare is private to the four.

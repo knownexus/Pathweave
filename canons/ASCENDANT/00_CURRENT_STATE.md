@@ -3,11 +3,11 @@
 **BRANCH GUARD:** ASCENDANT persistent canon only. Never use this state to update ROOT.
 
 **Current checkpoint:** `ALT-CP-20261022-030`  
-**Latest sync attempt:** `ALT-SYNC-20261030-059` — `PARTIAL` (all discovery entries promoted; coverage repairs remain)  
+**Latest sync attempt:** `ALT-SYNC-20261030-060` — `PARTIAL` (all discovery entries promoted; coverage repairs remain)  
 **Last complete safe-canon sync:** `ALT-SYNC-20261022-033`  
-**Provisional endpoint (sync-derived, NOT a verified checkpoint):** the end of `TX-ASC-20261029-012`, below. Ground it with a real `[[checkpoint]]` from the live chat.  
+**Provisional endpoint (sync-derived, NOT a verified checkpoint):** the end of `TX-ASC-20261030-005`, below. Ground it with a real `[[checkpoint]]` from the live chat.  
 **Scene status:** paused OOC by `[[sync]]`; do not advance the story as part of maintenance.  
-**Transcript capture:** `TX-ASC-20261022-001` (msgs 1–1004) is the exact source to the 22 October corridor endpoint; `TX-ASC-20261022-002` through `TX-ASC-20261029-012` (all indexed, callback chunks to `113`) carry the story after it.
+**Transcript capture:** `TX-ASC-20261022-001` (msgs 1–1004) is the exact source to the 22 October corridor endpoint; `TX-ASC-20261022-002` through `TX-ASC-20261030-005` (all indexed, callback chunks to `118`) carry the story after it.
 
 ## Names — read before writing any Academy scene
 
@@ -28,15 +28,15 @@ The four covers are the same people, not new characters. Each cover has its own 
 
 ## Exact present endpoint (provisional)
 
-**When/where:** evening of the day after the Court day (third Academy day by the earlier count), the Academy's outdoor running circuit, nearing the end of a lap. Present: Phill (as Jake), Umbra (as Vi), Jake Thayne (Charlie) and Caleb (Eli), jogging hand in hand in a line. Sable and the classmates are not present. Response to Compromise (Teren Voss, Mock District) is over.
+**When/where:** night of the day after the Court day, the Academy dorms' common area. Present: Phill (as Jake), Umbra (as Vi), Jake Thayne (Charlie) and Caleb (Eli), at a table playing **Texas Hold'em** (no limit), after Cheat. Sable (finger-sized, tattoo by default on Umbra's left shoulder) is perched on the one chip she was given. Umbra, eliminated early, bought back in at half price. Stacks at Hand 10: Phill 4,249; Umbra 1,020; Charlie 630; Eli 0 (rebuying); Sable 1 chip. Dares (blue, 100) and favours (red, 200) are wagered in the pot; **Charlie lost a dare to Phill** (raise his hand in the next lecture and ask to go to the toilet) and is still owed. Phill is discussing an **Academy casino** (a supervised simulation venue) he may petition for.
 
-**What happened this afternoon and evening:** two Response to Compromise exercises (Phill commanded, then served under a student commander, **Adrian Vale**). In their rooms Phill, with the others' agreement, **changed his restriction**: all factual and autobiographical memories (identity, relationships, level, titles, known skills) are restored; combat experiential and procedural memory and instincts stay sealed. Vi released "the usual safeguard" (her restoration route) and Phill re-set the new boundaries himself. He told Jake Thayne and Caleb about his Court-day abilities (functional immortality and healing, field-medic offer, Villy's timeout box, the 2,048 threads), demonstrated his spiritual pressure, lent Jake **up to 512 threads plus his cognitive skills (precognition)**, replayed their arena duel, gave Jake a one-time thought-directed view of what Phill knows, and ran consensual causal-event tricks (moved and copied an impact, the bacon-taste loop). Killing checks on Caleb ("very, very difficult") and on Jake (exhausting) both stopped at resistance. The brothers and Umbra all noticed Lysa's reactions to Phill. At the end Phill messaged Artemis in a shared Vex chat with Jake Thayne, exchanged kisses by "delivery", and jogged with Umbra.
+**What happened this night:** Phill carried Umbra back; **owner correction:** Sable lives as a tattoo on Umbra's left shoulder by default, not "elsewhere". Game of Cheat (Phill, who spectated the second game, watching with 512 threads each; he privately noticed a tell in Umbra's eyes and will tell her in private). Phill changed Umbra's Vex-chat nickname to **LittleMoon** and gave out personalised sevens (bow, lightning, crescent; a fox for Sable). He then told the three about his childhood, his drowning attempt and the first thread, and let them meet **Arthur** (his first thread: cold, no empathy, "emotions are pointless"). Arthur said he is breaking out and had briefly considered killing Umbra, then Caleb (holding Jake hostage); Phill returned him to the prison in his soul space. Phill let Arthur believe his maximum is 256 threads (he took 50). All three now know Arthur, his threat and Phill's backstory.
 
-**Memory state:** Phill holds his full personal history; his combat instincts remain sealed. Umbra, Jake Thayne and Caleb keep their memories with their skills sealed, as before. The ambient presence and some abilities are used in private rooms; the nature of the skill boundary is not fully stated (see `09_Open_Questions.md`).
+**Memory state:** unchanged: factual and autobiographical memory restored; combat experiential memory sealed; skills still usable (precognition was used in the card game).
 
-**Commitments:** Vale's "retirement" tea tomorrow afternoon with Phill's chocolate cake (Keth Varun sends dietary needs); Phill teaches Varun's intermediate class; Varun reviews *Cognition — A More Thoughtful Process* and Lysa reads it; Eli tutors the missed medic class; Lysa's unclaimed favour; Adrian Vale asked to partner again; the enchanted pajamas (designed, not yet made); Jake Thayne owes Artemis two kisses; a no-holds fight with Jake Thayne once combat is unsealed; Villy's timeout box; Phill returns to the kitchen tomorrow.
+**Commitments:** the lecture dare; Vale's "retirement" tea tomorrow afternoon with Phill's chocolate cake; Phill teaches Varun's intermediate class; the book review; Eli tutors the missed medic class; the enchanted pajamas; a fight with Jake Thayne once combat is unsealed; Villy's timeout box; the Academy casino proposal; Artemis is owed two kisses by Jake.
 
-**Earlier (27 Oct, full detail in canon files):** the second senior meeting approved the trial in principle; courtyard spar before operatives; causal rejection and save state in the medical wing; [The Soul That Refused to Tire]. The night: Umbra's crescent, Sable, the role-play, and Phill's middle name (Phillip Andrew) known to Umbra alone.
+**Earlier (27-29 Oct, full detail in canon files):** the second senior meeting approved the trial in principle; the Response to Compromise exercises; the restriction change; the evening run and Vex-chat kisses.
 
 ## Exercise state (partly superseded)
 
@@ -62,8 +62,9 @@ Fuller cover detail: `character_sheets/covers/`.
 ## Open threads
 
 - **Court:** formal terms for the Operational Review Associate trial; Arbiter working session; Shadow Adviser designation; aware-shadow working group; Shadownet testing; chess with a senior official; first assignment. Jake Thayne and Caleb know the job and the Court-day abilities, not the Arbiter or Shadow Adviser detail.
-- **Phill:** tomorrow's tea and cake; teaching Varun's class; the book review; medic notes with Eli; Umbra's cake; timeout box; pajamas to make; a fight with Jake Thayne; Phill's own death check set off extreme warnings; Jake Thayne's and Caleb's futures are causally "expensive" (not proof of destiny).
-- **Academy:** sparring tournament (Saturday 7 November, registration closes Wednesday 4 November); Tessa; old-courtyard markings; kitchen-coordinator approval; Lysa's attraction to Jake (canon; Jake Thayne, Caleb and Umbra noticed; unacknowledged); Adrian Vale.
+- **Phill and Arthur:** Arthur claims he is "already breaking out" and wants control; Phill's containment uses a decoy (256 threads, 50 taken); contingency discussed: Phill would surrender control to save friends; Umbra, Charlie and Eli want no repeat meetings until understood. A casino for the Academy; the lecture dare for Charlie.
+- **Phill:** tomorrow's tea and cake; teaching Varun's class; medic notes with Eli; timeout box; pajamas to make; a fight with Jake Thayne; Umbra's cake; his death check set off extreme warnings.
+- **Academy:** sparring tournament (Saturday 7 November, registration closes Wednesday 4 November); Tessa; old-courtyard markings; kitchen-coordinator approval; Lysa's attraction to Jake (canon; unacknowledged); Adrian Vale.
 - Revenge coalitions against Phill: **Mira + Novi** and **Art + Artemis**; Irish-dance date; recurring cuddle appointment.
 
 ## Still-open maintenance boundaries
@@ -76,4 +77,4 @@ Fuller cover detail: `character_sheets/covers/`.
 
 ## Resume instruction
 
-Resume on the Academy running circuit at evening: Phill, Umbra, Jake Thayne and Caleb are finishing a hand-holding jog; Umbra wants a proper kiss when they stop. This endpoint was derived from transcripts, not saved from the live chat: if the chat shows a later point, trust the chat and run `[[checkpoint]]`.
+Resume at the common-area poker table: Phill and Umbra side by side, Jake Thayne and Caleb across, Sable on her chip; Charlie owes the lecture dare; the Academy casino idea is being discussed. This endpoint was derived from transcripts, not saved from the live chat: if the chat shows a later point, trust the chat and run `[[checkpoint]]`.
