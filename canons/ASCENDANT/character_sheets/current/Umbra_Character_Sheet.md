@@ -134,3 +134,6 @@ Umbra and Novi completed the facility exercise successfully; simulation injuries
 
 ## Currentization — ALT-SYNC-20261030-059 (afternoon and evening)
 - Released "the usual safeguard" on Phill when he changed his restriction; remains unrestricted; named Marisol Venn and described Phill's medical and soul-defence training; noticed Lysa's reactions; carried and kissed by Phill on the circuit as Vi; accepted that Phill's regained memory includes their night.
+
+## Currentization — ALT-SYNC-20261030-060 (night)
+- Carried by Phill, Sable on her left shoulder; challenged Charlie's ace in Cheat; nicknamed **LittleMoon** by Phill in Vex chat (she loves it); told him she is proud of him. Heard his backstory, met Arthur, called him by name and spoke with him, answered that Phill would surrender control to save someone, and asked Phill to be more careful with repeat meetings. Bought back in at half price after elimination.

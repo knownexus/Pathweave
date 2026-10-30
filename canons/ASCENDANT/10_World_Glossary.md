@@ -557,3 +557,8 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 - **Thread loan / hijack** — Phill lends or replaces another person's cognition with threads; gradual wind-down. (`-009`/`-010`)
 - **Causal event copy** — copying and re-attaching an event; cost includes all downstream consequences. (`-010`)
 - **Vex-chat group "Artemis, Jake"** — shared Vex conversation with Phill, Jake Thayne and Artemis; emojis 🦊 🦋 🏹. (`-011`)
+
+- **Arthur** — Phill's first thread and former personality; see his sheet. (`TX-ASC-20261030-003`)
+- **LittleMoon** — Phill's Vex-chat nickname for Umbra. (`-003`)
+- **Cheat / Hold'em favours and dares** — blue plaque = dare (100), red = favour (200). (`-004`)
+- **Personalised sevens** — bow (Jake Thayne), lightning (Caleb), crescent (Umbra), fox (Sable). (`-003`)

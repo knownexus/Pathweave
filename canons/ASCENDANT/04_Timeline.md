@@ -1697,3 +1697,6 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 - Response to Compromise (Teren Voss, Mock District): the missing-observer exercise (Jake commands) and the role-swapped witness-transport exercise (Adrian Vale commands). (`TX-ASC-20261029-007`/`-008`)
 - In their rooms: the restriction changed (Vi's safeguard released; Phill re-set the boundary); Phill's disclosures; spiritual-pressure demonstration; thread loan to Jake Thayne; duel replay; mind-access; causal-event experiments and death checks. (`-008`–`-010`)
 - Evening: enchanted-pajamas update; the hand-holding run; Vex chat with Artemis; kiss deliveries; the circuit ends. (`-010`–`-012`)
+
+## Night — ALT-SYNC-20261030-060
+- Phill carries Umbra back; Sable's tattoo correction; Cheat and Texas Hold'em in the common area; Phill's backstory; Arthur's visit; Charlie loses a dare; the Academy casino idea. (`TX-ASC-20261030-001`–`-005`)

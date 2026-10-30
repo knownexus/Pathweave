@@ -567,27 +567,27 @@ packages:
     id: TX-ASC-20261030-001
     date: 2026-10-30
     manifest: transcripts/sessions/2026-10-30/TX-ASC-20261030-001/manifest.yaml
-    semantic_index: pending
+    semantic_index: done
   - order: 117
     id: TX-ASC-20261030-002
     date: 2026-10-30
     manifest: transcripts/sessions/2026-10-30/TX-ASC-20261030-002/manifest.yaml
-    semantic_index: pending
+    semantic_index: done
   - order: 118
     id: TX-ASC-20261030-003
     date: 2026-10-30
     manifest: transcripts/sessions/2026-10-30/TX-ASC-20261030-003/manifest.yaml
-    semantic_index: pending
+    semantic_index: done
   - order: 119
     id: TX-ASC-20261030-004
     date: 2026-10-30
     manifest: transcripts/sessions/2026-10-30/TX-ASC-20261030-004/manifest.yaml
-    semantic_index: pending
+    semantic_index: done
   - order: 120
     id: TX-ASC-20261030-005
     date: 2026-10-30
     manifest: transcripts/sessions/2026-10-30/TX-ASC-20261030-005/manifest.yaml
-    semantic_index: pending
+    semantic_index: done
 active_spool:
   id: TX-ASC-LIVE-001
   path: canons/ASCENDANT/transcript_archive/live_spools/12_LIVE_RAW_TRANSCRIPT_PART17.md

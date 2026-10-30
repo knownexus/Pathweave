@@ -17,3 +17,6 @@ Phill, Umbra, Charlie (Jake Thayne), Eli, Lysa, Daren and Keth Varun have seen h
 ## Boundaries
 - Not a surveillance tool; no hidden capabilities have been established (Phill said an ordinary fox who understands simple commands).
 - Keep her to fox-level reasoning; do not let her speak, reason abstractly or carry messages unless the owner establishes it.
+
+## Currentization — ALT-SYNC-20261030-060
+- Owner correction: default transport state is the tattoo on Umbra's left shoulder; she steps out only by Umbra's will. At the poker table she is finger-sized, golden-eyed, received a chip and sat on it; drum-roll reacts. Phill produced a fox-marked seven for her.

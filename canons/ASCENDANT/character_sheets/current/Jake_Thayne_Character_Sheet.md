@@ -78,3 +78,6 @@ Apply the current Character Bible and Relationship Map identity/relationship loc
 
 ## Currentization — ALT-SYNC-20261030-059 (afternoon and evening)
 - Learned Phill's Court-day abilities and the timeout box; felt Phill's spiritual pressure (about 32% of his current maximum); took 50 → 400 → 512 threads and Phill's cognitive skills; saw the arena duel replay and the master-Jake model; had a one-time thought-directed view of what Phill knows (kept what he learned; chose not to dig); experienced the ball and bacon tricks and Phill's death check (an exhausting resistance), and felt his Bloodline refuse a causal suicide ("ABSOLUTELY NOT"). Noticed Lysa's reactions. Holds hands on a jog, delivers kisses by courier joke. Does not have threads of his own.
+
+## Currentization — ALT-SYNC-20261030-060
+- Plays Phill's card games as Charlie; lost a dare (lecture toilet request) and gave Phill 10,000 credits for a rebuy; kept the bow-marked seven. Learned Phill's backstory and Arthur; angry at Arthur's threat to Caleb and to him as hostage; thinks of William's tutorial comparison seriously.

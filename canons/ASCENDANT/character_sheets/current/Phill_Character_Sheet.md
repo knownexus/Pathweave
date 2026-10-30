@@ -125,3 +125,8 @@ Apply the current Character Bible and Relationship Map identity/relationship loc
 - Disclosed to the brothers: functional immortality, healing for others (active maintenance), medical training, field-medic offer, the timeout box, spiritual pressure, 2,048 threads at double speed, causal sharing. Lent Jake Thayne threads and skills; gave him a one-time mind-access exception.
 - Led and served in Response to Compromise (Voss); partnered with Adrian Vale informally; Lysa's attraction noticed by others.
 - Messaged Artemis in the shared Vex chat; kissed Jake Thayne's cheek on her request; ran with Umbra, Jake and Caleb; enchanted pajamas still to make.
+
+## Currentization — ALT-SYNC-20261030-060 (night, card and poker night)
+- Carried Umbra back; **Sable lives as a tattoo on Umbra's left shoulder by default** (owner correction). Gave Umbra the Vex-chat nickname **LittleMoon**; her icon remains 🌑. Touched the crescent mark she gave him.
+- Played Cheat (observed the others with 512 threads each and noticed Umbra's eye-tension tell, kept private) and Texas Hold'em (won big; rebuys at 10 credits per chip; dares 100, favours 200). Handed out personalised sevens: bow (Jake Thayne), lightning (Caleb), crescent (Umbra), fox (Sable). Won a dare from Charlie. Proposes an Academy casino.
+- Told Umbra, Jake Thayne and Caleb his childhood story (three pet mallards; parents' neglect and lack of affection), that the obligation to help broke him, a drowning attempt, and the five years under his first thread. Let them meet **Arthur**, then returned him to the prison in his soul space. See `character_sheets/current/Arthur_Character_Sheet.md`.

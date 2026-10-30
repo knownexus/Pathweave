@@ -1500,3 +1500,11 @@ Sources: `ALT-CP-20261018-022` and surviving `TX-ASC-20261018-001` import-candid
 **Adrian Vale** (student, named in play at the owner's request): reflective, accepts correction, shares a surname with Quartermaster Jorren Vale (relation unstated; he does not know the Quartermaster personally).
 
 Source: `TX-ASC-20261029-007`–`-012`.
+
+## 30 October night — Cheat, poker, backstory and Arthur (ALT-SYNC-20261030-060)
+
+**Phill (as Jake).** In a relaxed card night with the three he trusts, he chose to disclose his childhood and the origin of his first thread (the obligation to help broke him; the attempt to drown himself; about five years under another personality, Arthur, who gradually became the first cognitive thread). He told them calmly, with humour about his pet mallards (Charlie, Jake and Lucy; Tikka the chicken hatched two). He keeps Arthur imprisoned in his soul space, uses a decoy (256 threads) and preset warnings, and does not like sharing his existence because Arthur's manipulation pattern could describe their friendship from outside. His emotional recovery began in a forest when a bird landed on his leg; his girlfriend helped name the feeling. He distrusts comfort that results from his emotion (stops crying if it helps him). He kept the gift of Umbra's crescent mark and the nickname LittleMoon.
+
+**Arthur.** First thread; no empathy; sees power as law; considered killing Umbra then Caleb and taking Jake Thayne hostage before relinquishing control; says he is already breaking out. See `character_sheets/current/Arthur_Character_Sheet.md`.
+
+**Umbra.** Warm to Phill's disclosure, firm with Arthur: no repeat experiment until they understand how he gained 50 threads unnoticed. Has Sable on her shoulder.

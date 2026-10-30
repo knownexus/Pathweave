@@ -775,3 +775,9 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 - **Jake Thayne's and Caleb's futures:** causal cost very high for Caleb, near-exhausting for Jake; undetermined meaning.
 - **Phill's own causal self-warning:** extreme perception warnings when touching his own death connection; do not repeat.
 - **Exercise boundary:** skills clearly usable; combat instincts sealed; owner to clarify scope.
+
+## Open threads — ALT-SYNC-20261030-060
+- **Arthur:** Phill wants no repeat of the meeting; keep the 256-thread decoy; Umbra, Charlie and Eli want to understand how he gained 50 threads unnoticed.
+- **Charlie's lecture dare:** raise his hand and say he needs the toilet in the next lecture.
+- **Academy casino:** Phill may petition for a supervised simulation venue.
+- **Tell notes:** Phill will tell Umbra her eye-tension tell in private.

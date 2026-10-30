@@ -844,3 +844,6 @@ Full detail, sources and untested limits: `skill_sheets/Phill_and_Umbra_Shadow_A
 - **Spiritual pressure** and ambient presence; thresholds for Caleb and Jake Thayne (assistant estimates).
 - **Thread loans** up to 512 with cognitive skills including precognition; replacement and replay; a master model; one-time mind-access exception.
 - **Causal events:** copy/move/attach; cost includes downstream consequences; death checks as information; Phill's own death connection triggers perception warnings.
+
+## ALT-SYNC-20261030-060
+- Arthur and the decoy containment, [Precognative Analysis] bluff query, card magic. See `02_Phill_Stat_Sheet.md`.
