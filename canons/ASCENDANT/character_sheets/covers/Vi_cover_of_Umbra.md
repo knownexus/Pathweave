@@ -135,3 +135,6 @@ Cover-layer facts from the owner-designated canonical transcript, in story order
 
 ## ALT-SYNC-20261029-056 (29 Oct sources)
 - At the Academy after the Court day: described the proposed job to Charlie and Eli, advised Jake to withhold it from Lysa and Daren, carried Sable, and knows everything (not restricted). Cannot manipulate memories, only restore them through the emergency-restoration routes.
+
+## ALT-SYNC-20261030-059 (30 Oct)
+- Released the safeguard for Phill's changed restriction; carried and kissed on the circuit; unrestricted.

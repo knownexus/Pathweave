@@ -837,3 +837,10 @@ Full detail, sources and untested limits: `skill_sheets/Phill_and_Umbra_Shadow_A
 - **Perception sharing:** thread-linked, consensual; narrowed view about 0.1% of Phill's constant perception; three seconds at full view using ten threads as a compartmentalised overflow.
 - **Memory control:** owner ruling: Umbra cannot manipulate (edit, block or separate) Phill's memories, but she can restore them through the emergency-restoration routes, which is how she released the 27 Oct seal; Phill alone does the blocking and separation.
 - **Fox form:** Vex form with shadow skin can mimic Sable at fox size; senses and instincts change.
+
+## 29/30 October afternoon and evening — ALT-SYNC-20261030-059
+- **Restriction:** factual/autobiographical memory restored; combat experiential memory sealed; Umbra's safeguard released it, Phill re-set the boundary.
+- **Functional immortality / healing for others** (active maintenance); inexhaustible resources by restoration before 1% is spent; instant lethal damage can bypass.
+- **Spiritual pressure** and ambient presence; thresholds for Caleb and Jake Thayne (assistant estimates).
+- **Thread loans** up to 512 with cognitive skills including precognition; replacement and replay; a master model; one-time mind-access exception.
+- **Causal events:** copy/move/attach; cost includes downstream consequences; death checks as information; Phill's own death connection triggers perception warnings.

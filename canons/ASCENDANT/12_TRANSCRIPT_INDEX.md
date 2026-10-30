@@ -126,6 +126,12 @@ High-value common-ancestry package:
 | 106 | `TX-ASC-20261029-004` | 2026-10-29 | Branch · Pathweave refresh | 130 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
 | 107 | `TX-ASC-20261029-005` | 2026-10-29 | Branch · Pathweave refresh | 7 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
 | 108 | `TX-ASC-20261029-006` | 2026-10-29 | Branch · Pathweave refresh | 14 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 109 | `TX-ASC-20261029-007` | 2026-10-29 | Refresh story position | 103 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 110 | `TX-ASC-20261029-008` | 2026-10-29 | Refresh story position | 113 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 111 | `TX-ASC-20261029-009` | 2026-10-29 | Refresh story position | 99 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 112 | `TX-ASC-20261029-010` | 2026-10-29 | Refresh story position | 110 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 113 | `TX-ASC-20261029-011` | 2026-10-29 | Refresh story position | 147 retained messages in 2 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 114 | `TX-ASC-20261029-012` | 2026-10-29 | Refresh story position | 34 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
 
 Recovered exact source, packaged as `TX-ASC-20261019-026`: `transcript_archive/source_imports/2026-10-19/README_Write_Academy_Boundaries_Part12_to_Part13.md` records the owner-supplied `Write Academy Boundaries` export that bridges Parts 12→13 and supplies the substantive literal span tracked by `GAP-ASC-20261019-001`.
 

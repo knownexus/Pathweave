@@ -109,3 +109,6 @@ Cover-layer facts from the owner-designated canonical transcript, in story order
 
 ## ALT-SYNC-20261029-056 (29 Oct sources)
 - Told of Jake's proposed job; Sable nipped his ear; complainant at the breakfast court; offers medic-class tutoring; name Elias confirmed by the owner.
+
+## ALT-SYNC-20261030-059 (30 Oct)
+- Heard Phill's Court-day abilities; felt the spiritual pressure; "respiratory weapon" test; received a courier kiss; asked precise questions on causal cost.

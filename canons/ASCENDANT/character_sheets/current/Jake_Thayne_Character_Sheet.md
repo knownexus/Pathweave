@@ -75,3 +75,6 @@ Apply the current Character Bible and Relationship Map identity/relationship loc
 
 ## Academy — ALT-SYNC-20261029-056
 - As Charlie: told by Jake that Phill has a proposed Court job; heard Phill's thread claim; saw Sable and the breakfast court; calls Phill 'Professor of Fox'; knows the books and Nevermore deal already (no surprise). The sheet covers the real person; Court meetings and the Arbiter proposal were not told to him.
+
+## Currentization — ALT-SYNC-20261030-059 (afternoon and evening)
+- Learned Phill's Court-day abilities and the timeout box; felt Phill's spiritual pressure (about 32% of his current maximum); took 50 → 400 → 512 threads and Phill's cognitive skills; saw the arena duel replay and the master-Jake model; had a one-time thought-directed view of what Phill knows (kept what he learned; chose not to dig); experienced the ball and bacon tricks and Phill's death check (an exhausting resistance), and felt his Bloodline refuse a causal suicide ("ABSOLUTELY NOT"). Noticed Lysa's reactions. Holds hands on a jog, delivers kisses by courier joke. Does not have threads of his own.

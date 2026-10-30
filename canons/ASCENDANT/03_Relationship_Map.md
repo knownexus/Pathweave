@@ -910,3 +910,11 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 ## Lunch end and Response to Compromise — ALT-SYNC-20261029-057
 - Phill listed Vex Inc's lines of business to Lysa, Daren, Charlie, Eli and Vi and invited Lysa and Daren to **Vex-chat**, with his, Umbra's, Jake Thayne's and Caleb's display names set to Jake, Vi, Charlie and Eli. Lysa and Daren now have a Vex-chat link to the four academy identities. Source: `TX-ASC-20261029-006` msgs 0001-0004.
 - Response to Compromise (Teren Voss, Mock District, 13:15) begins with the four, Lysa and Daren together. Vi carries Sable. Source: msgs 0007-0014.
+
+## 29/30 October afternoon and evening — the brothers, Umbra and the Academy (ALT-SYNC-20261030-059)
+- **Teren Voss and classmates.** Phill led, then followed, in Response to Compromise; Lysa offered an alternative approach; Daren joked; Adrian Vale invited Phill to partner on a future practical. Source: `TX-ASC-20261029-007`/`-008`.
+- **The brothers and Umbra (private).** Agreed and carried out the change to Phill's restriction; Phill told Jake Thayne and Caleb his Court-day abilities; the brothers learned about the timeout box and the field-medic offer. Source: `-008`.
+- **Phill and Jake Thayne.** Thread loan, duel replay, master-model conversation, the one-time mind-access exception, the ball and bacon experiments, the death checks, and affectionate banter ("aggressively platonic"). Jake gave Phill a sober, honest assessment of how he is viewed. Source: `-009`/`-010`.
+- **Lysa.** Jake Thayne, Caleb and Umbra independently noticed her flustered reactions to Phill; Umbra: not confirmed attraction; Caleb: no story about Daren. Canon thread, unacknowledged. Source: `-009`.
+- **Artemis, Jake and Phill.** Shared Vex chat; Artemis asked Phill to kiss Jake; Phill did (cheek); Jake carries a kiss for Artemis and, at Phill's request, delivered one to Caleb's cheek. Source: `-011`/`-012`.
+- **Umbra and Phill.** Public affection as Vi and Jake on the circuit (carried, kissed). Source: `-011`.

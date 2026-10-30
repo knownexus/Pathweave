@@ -237,3 +237,6 @@ Cover-layer facts from the owner-designated canonical transcript, in story order
 
 ## ALT-SYNC-20261029-056 (29 Oct sources)
 - Re-blocked himself the morning after the Court day; breakfast; fox form; Reasoning Under Uncertainty with Keth Varun; Lysa and Daren; Sable; lunch (`TX-ASC-20261029-001`–`-005`, callback `102`–`106`). Public identity never exposes the real name; one assistant lapse was corrected.
+
+## ALT-SYNC-20261030-059 (30 Oct)
+- Afternoon: Response to Compromise (Teren Voss); in the rooms the restriction was changed (factual and autobiographical memory restored, combat experiential memory sealed); evening run (`TX-ASC-20261029-007`–`-012`, callback `108`–`113`). One lapse: Jake Thayne shouted a real name and Phill replied "Eli!"; a trainee glanced over.

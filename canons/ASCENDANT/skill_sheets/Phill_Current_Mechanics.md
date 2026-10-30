@@ -76,3 +76,6 @@ Do not infer mechanics from descriptive prose when File 02 has an explicit value
 
 ## ALT-SYNC-20261029-057
 - Vex-chat display names can be set per recipient (Phill set the four identities to the cover names for Lysa and Daren's invitations).
+
+## ALT-SYNC-20261030-059
+- Directed spiritual pressure (Caleb about 14%, Jake Thayne about 32% of Phill's maximum sustainable active pressure; assistant estimates), ambient presence, functional immortality for himself, active maintenance for others.

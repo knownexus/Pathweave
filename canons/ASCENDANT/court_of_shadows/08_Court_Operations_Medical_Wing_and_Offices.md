@@ -26,7 +26,7 @@ Phill removed friction under a person (by altering the ground, not the person) a
 
 ## The medical wing in detail
 
-- **Senior Healer:** Marisol Venn (`PROVISIONAL-NAME`; `04_`). Medics assist; Umbra and Villy supervise.
+- **Senior Healer:** Marisol Venn (named on page by Umbra, `TX-ASC-20261029-008`; was provisional). Medics assist; Umbra and Villy supervise.
 - **Controlled sequence (consented):** abdominal stab; partial tendon; fracture; nerve injury; complete tendon severance; clean upper-arm amputation (Umbra held the arm) — each rejected and function confirmed; notes dictated; next steps: organ damage then systemic conditions.
 - **Standard:** complexity before severity; anything past proof-of-concept continues in the medical wing; consent as permission is weaker than the patient's own active rejection; enjoyment is not consent to an injury persisting.
 - **Mechanics:** `../skill_sheets/Phill_Causal_Rejection_and_Save_State.md`.

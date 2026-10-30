@@ -44,3 +44,8 @@ Two techniques Phill developed on 27 October after his Personal Authority gained
 - Every thread is now about twice as fast as before, not only threads carrying active load (comfortable capacity 2,048 threads; about four times the practical throughput).
 - The faster threads and the gains **survive the memory re-block**.
 - What does **not** survive is the knowledge of **how and why** the speed increased. (Under Umbra's re-block plan the restriction also keeps knowledge, instincts, techniques and autobiographical context suppressed while preserving gains, so Jake is not expected to know these techniques either; that part is the plan, not a separate ruling.)
+
+## ALT-SYNC-20261030-059 — causal events: copy, move, cost, checks
+- Events can be copied (part or whole) and attached to another trigger; the copy is an absolute event, so sensory ones do not stack; the trigger condition must remain possible; he can edit a copy in proportion to his understanding. Impact events can be moved earlier or later (the ball), and an earlier impact can be re-attached to a later event (Caleb breathing), then cancelled.
+- Cost accounts for every consequence of the changed event. A low cost does not mean safe. Using the check as information: killing Caleb as the next event was the hardest alteration so far; killing Jake Thayne exhausted him (fatigue restored). Phill's own death connection sets off extreme warnings; do not repeat. Shared experience of the self-kill attempt made Jake Thayne's Bloodline refuse.
+- Used to study healing and injury reversal.

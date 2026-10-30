@@ -11,7 +11,7 @@
 - Parent fork: ROOT (legacy `MAIN`) at `CP-20261002-004 / SYNC-20261002-003`
 - Last checkpoint ID: `ALT-CP-20261022-030`
 - Last successful **complete** safe-canon sync ID: `ALT-SYNC-20261022-033`
-- Latest sync attempt: `ALT-SYNC-20261029-058` (`PARTIAL — all discovery entries promoted, mirrors and indexes currentized; only coverage repairs remain`)
+- Latest sync attempt: `ALT-SYNC-20261030-059` (`PARTIAL — all discovery entries promoted, mirrors and indexes currentized; only coverage repairs remain`)
 - Next checkpoint sequence: `031`
 - Pending/PARTIAL ASCENDANT checkpoints: `0`
 - Pending coverage-repair items tracked by ledger: `10`
@@ -95,3 +95,30 @@ The older pending coverage repairs `ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVE
 
 ## ALT-SYNC-20261029-058 — ledger rotation
 **Status:** PARTIAL; no story advancement. Rotated the merged `ALT-CP-20261022-030`, `ALT-INDEX-20261025-023`…`ALT-INDEX-20261027-012` and `ALT-SYNC-20261025-039`…`ALT-SYNC-20261027-055` entries to `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261027-055.md` (verbatim). ASCENDANT startup core set 149,278 → about 133,000 bytes. **Left PENDING:** coverage repairs only.
+
+## ALT-INDEX-20261030-019 — Response to Compromise: missing observer exercise
+**Status:** MERGED via `ALT-SYNC-20261030-059` (bounded promotion).
+**Source:** `TX-ASC-20261029-007` (callback chunk 108).
+
+## ALT-INDEX-20261030-020 — Role-swap exercise, changed restriction, Court-day disclosures
+**Status:** MERGED via `ALT-SYNC-20261030-059` (bounded promotion).
+**Source:** `TX-ASC-20261029-008` (callback chunk 109).
+
+## ALT-INDEX-20261030-021 — Spiritual pressure, thread loan, duel replay, mind access
+**Status:** MERGED via `ALT-SYNC-20261030-059` (bounded promotion).
+**Source:** `TX-ASC-20261029-009` (callback chunk 110).
+
+## ALT-INDEX-20261030-022 — Causal event copying, cost and death checks
+**Status:** MERGED via `ALT-SYNC-20261030-059` (bounded promotion).
+**Source:** `TX-ASC-20261029-010` (callback chunk 111).
+
+## ALT-INDEX-20261030-023 — Evening run, pajamas, Vex chat
+**Status:** MERGED via `ALT-SYNC-20261030-059` (bounded promotion).
+**Source:** `TX-ASC-20261029-011` (callback chunk 112).
+
+## ALT-INDEX-20261030-024 — Vex-chat kiss delivery and unanswered inputs
+**Status:** MERGED via `ALT-SYNC-20261030-059` (bounded promotion).
+**Source:** `TX-ASC-20261029-012` (callback chunk 113).
+
+## ALT-SYNC-20261030-059 — "Refresh story position" export indexed and promoted
+**Status:** PARTIAL; no story advancement or checkpoint. The owner supplied a JSON export (6 parts, 606 messages); converted to the usual message format (raw JSON preserved in `transcript_archive/source_imports/2026-10-29/`), imported as `TX-ASC-20261029-007`–`-012`, indexed (chunks 108–113, `ALT-INDEX-20261030-019`…`024`) and promoted to the authority files, mirrors (Phill, Umbra, Jake Thayne, Caleb; new Teren Voss), covers, skill sheets, `07b`, the Court folder, the Academy reference, knowledge guards, provenance map and `00_CURRENT_STATE.md` (provisional endpoint: evening run). **Left PENDING:** coverage repairs only.

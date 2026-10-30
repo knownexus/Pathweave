@@ -22,7 +22,7 @@
 - Jake (Charlie), Caleb (Eli) and Umbra's skills stay sealed.
 
 **Names to confirm on first appearance on page**
-All `PROVISIONAL-NAME` entries in `03_` and `04_` (Tamsin Orde, Bryn Calloway, Halden Marsh, Brannoch Teale, Quillon Rae, Cassian Verrow, Maren Oskeld, Corvane Ashgrove, Isolde Quen, Dravik Holm, Tobiah Wren, Halcyra Dunmere, Osric Fenn, Marisol Venn).
+All `PROVISIONAL-NAME` entries in `03_` and `04_` (Tamsin Orde, Bryn Calloway, Halden Marsh, Brannoch Teale, Quillon Rae, Cassian Verrow, Maren Oskeld, Corvane Ashgrove, Isolde Quen, Dravik Holm, Tobiah Wren, Halcyra Dunmere, Osric Fenn). Marisol Venn is now on page.
 
 ## Who knows what
 
@@ -30,8 +30,8 @@ All `PROVISIONAL-NAME` entries in `03_` and `04_` (Tamsin Orde, Bryn Calloway, H
 |---|---|---|---|---|---|---|---|
 | Phill's real identity / exercise | ✔ (partly restricted) | ✔ | ✔ | ✔ | ✘ | partly | partly |
 | Court meetings, trial, Arbiter, Shadow Adviser | ✔ | ✔ | job only (proposed trial) | job only (proposed trial) | ✘ | ✔ | trial only |
-| Causal rejection / save state | ✔ | ✔ (witnessed) | ✘ | ✘ | ✘ | ✘ | ✘ |
-| Thread count 2,048 and ×2 speed | ✔ | ✔ | ✘ | ✘ | ✘ | ✘ | ✘ |
+| Causal rejection / save state | ✔ | ✔ (witnessed) | partly (told he can undo damage) | partly | ✘ | ✘ | ✘ |
+| Thread count 2,048 and ×2 speed | ✔ | ✔ | ✔ | ✔ | ✘ | ✘ | ✘ |
 | Phill's nine Transcendents, C-grade, partners, friends | ✔ | ✔ | partly | partly | ✘ | ✘ | ✔ (told in courtyard) |
 | Villy nickname / silly-snake incident | ✔ | ? | ✔ | ? | ✘ | ✘ | ✘ |
 | Ori and Vey | ✔ | ✔ | ✔ | ✔ | ✘ | topic only | ✘ |
@@ -51,3 +51,6 @@ All `PROVISIONAL-NAME` entries in `03_` and `04_` (Tamsin Orde, Bryn Calloway, H
 ## Additions — ALT-SYNC-20261029-056
 - Charlie and Eli know Phill's proposed job (told by Jake at the corridor); they do not know the Arbiter proposal or Shadow Adviser details. Lysa, Daren and Keth Varun know only that a job exists and Phill cannot discuss it.
 - Memory blocking and separating are Phill's alone; Umbra can only restore via the emergency-restoration routes (owner ruling). Lysa's private attraction, Varun's tea and the taught class are open (see `05_Open_Threads_and_Unfinished_Business.md`).
+
+## Additions — ALT-SYNC-20261030-059
+- Jake Thayne and Caleb now know Phill's Court-day abilities (immortality/healing, field-medic offer, timeout box, 2,048 threads, spiritual pressure). They do not know the Arbiter or Shadow Adviser details.

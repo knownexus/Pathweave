@@ -48,3 +48,6 @@ Saturday **7 November**, Training Hall. Divisions: Novice (under three months of
 
 ## Afternoon after the Court day — ALT-SYNC-20261029-057
 - Lysa and Daren were invited to Vex-chat with the cover names. Response to Compromise began in the Mock District with Teren Voss. (`TX-ASC-20261029-006`)
+
+## Evening after the Court day — ALT-SYNC-20261030-059
+- In their rooms the four changed Phill's restriction; later they ran the outdoor circuit; the Academy's outdoor grounds are used for evening exercise. (`TX-ASC-20261029-008`, `-011`)

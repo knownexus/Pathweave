@@ -119,3 +119,6 @@ Cover-layer facts from the owner-designated canonical transcript, in story order
 
 ## ALT-SYNC-20261029-056 (29 Oct sources)
 - Told of Jake's proposed job; saw Sable and the breakfast court; knows the books and the Nevermore deal; calls Jake 'Professor of Fox'.
+
+## ALT-SYNC-20261030-059 (30 Oct)
+- Heard Phill's Court-day abilities; thread loan (up to 512), duel replay, one-time mind access; felt his Bloodline refuse a causal suicide; hand-holding run; owes Artemis two kisses.

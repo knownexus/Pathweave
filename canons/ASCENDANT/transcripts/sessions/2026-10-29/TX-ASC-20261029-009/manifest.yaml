@@ -1,0 +1,33 @@
+schema: pathweave-transcript-package/v1
+transcript_id: TX-ASC-20261029-009
+canon: ASCENDANT
+date: 2026-10-29
+title: Refresh story position
+classification: exact
+status: immutable
+canon_effect: evidence_only
+source_original_name: Refresh_story_position_2026-10-29T23-58-53-253Z_part-003-of-006.md
+source_sha256: 87eca0e6497feddf58d630cd927d43269362b6bb5f33febd4d48e392cb5f9fc4
+notes: |
+  Imported from upload Refresh_story_position_2026-10-29T23-58-53-253Z_part-003-of-006.md; 0 immediately repeated byte-identical message blocks removed.
+  Raw upload preserved at canons/ASCENDANT/transcript_archive/source_imports/2026-10-29/Refresh_story_position_2026-10-29T23-58-53-253Z_part-003-of-006.md.
+sharding:
+  target_messages: 100
+  preferred_min_messages: 75
+  preferred_max_messages: 125
+  hard_max_messages: 130
+  preserve_user_assistant_exchange: true
+  range_basis: retained-visible-message-ordinal
+parts:
+  - sequence: 001
+    file: shard-001_messages-0001-0099.md
+    legacy_path: canons/ASCENDANT/transcript_archive/source_imports/2026-10-29/Refresh_story_position_2026-10-29T23-58-53-253Z_part-003-of-006.md
+    legacy_byte_start: 0
+    legacy_byte_end: 95846
+    git_blob: f1ac51b72dec5e18237f9ddf8ac7f5593caddb61
+    bytes: 95846
+    sha256: 87eca0e6497feddf58d630cd927d43269362b6bb5f33febd4d48e392cb5f9fc4
+    message_count: 99
+    messages_start: 0001
+    messages_end: 0099
+    boundary_reason: source-end

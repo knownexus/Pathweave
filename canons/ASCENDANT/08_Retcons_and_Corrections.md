@@ -345,3 +345,14 @@ Portrayal corrections the owner issued in play; the corrected version is control
 - **Charlie's knowledge:** he already knows about the books; he should not react with surprise (`-005`).
 - **Lysa's attraction:** the assistant at one point called it a "non-canon exploration"; the owner then confirmed (`ALT-SYNC-20261029-057`) that the thread is **canon again**.
 - **Reasoning Under Uncertainty instructor (owner correction, `ALT-SYNC-20261029-057`):** the class was run by **Keth Varun**, not "Professor Aldren Vale" (an assistant-invented name in `TX-ASC-20261029-002`–`-005`). Raw transcripts keep the wrong label; canon uses Keth Varun. The planned timetable has Varun in the Counterintelligence Suite and Teren Voss for Response to Compromise in the Mock District.
+
+## 29/30 October corrections — ALT-SYNC-20261030-059
+- **Scenario vs reality (owner, `TX-ASC-20261029-007` msg 0037):** in a class simulation the support roles are students and the stealth operative is imaginary; do not treat them as real operatives.
+- **Jake Thayne's characterisation (owner, `-008` msg 0079, 0089):** follows his Primal Hunter relationship with Villy (patron, close friend); not a comic-relief exclamatory voice. The Order of the Malefic Viper is not the Court of Shadows.
+- **Umbra's knowledge:** she knows what was in the medical wing (owner, `-008`); she does not announce it for no reason.
+- **Threads (owner, `-009` msg 0034):** a thread is an entire independent cognitive process, not a subroutine; every thread is about twice as fast.
+- **Jake Thayne has no threads of his own (owner, `-010` msg 0099).**
+- **Vex rendering (owner, `-011`):** blockquote with the sender's emoji and bold name.
+- **Names:** in public the two brothers are Charlie and Eli; a lapse where Jake Thayne shouted "CALEB!" and Phill answered "Eli!" on the circuit (`-011` msgs 0041-0043) was seen by one trainee, with no follow-up; the assistant's speaker labels use real names in the private room.
+- **Provisional name now on page:** Marisol Venn (Court medical head) was named in play by Umbra (`-008`); Phill called the head "his team" while Umbra said "her", a pronoun conflict.
+- **Trailing inputs:** `TX-ASC-20261029-012` ends with five user messages without replies; they are not events.

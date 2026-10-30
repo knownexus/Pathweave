@@ -92,3 +92,9 @@ Chunk references are `<number> <date>`: callback files `057`–`061` exist for b
 
 ## Addition — ALT-SYNC-20261029-057
 | Vex Inc public description and Vex-chat invites — `107 20261029` | Lysa and Daren (and the four) heard the business lines; Lysa and Daren see only the cover names in Vex-chat. They do not know the real identities. |
+
+## Addition — ALT-SYNC-20261030-059
+| Changed restriction; Court-day abilities told to the brothers — `109 20261029` | Phill, Umbra, Jake Thayne and Caleb only (private room). Lysa, Daren, Tessa, staff do not know. |
+| Spiritual pressure, thread loan, mind access, causal tricks, death checks — `110`, `111 20261029` | Phill, Jake Thayne, Caleb, Umbra (witnesses). Jake alone had the loan and the mind access. |
+| Pajamas, the run, Vex chat with Artemis — `112`, `113 20261029` | The four; Artemis knows what was messaged. A nearby trainee heard "Caleb"/"Eli" on the circuit. |
+| Response to Compromise exercises — `108`, `109 20261029` | The class (Voss, students incl. Lysa, Daren, Adrian Vale). |

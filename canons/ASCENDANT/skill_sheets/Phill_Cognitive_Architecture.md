@@ -149,3 +149,7 @@ Phill remains user-controlled for meaningful decisions, and cognition expands pr
 - **Thread-reduction handstand:** with the re-blocked Jake, a one-handed handstand holds down to 64 threads and fails at 63 (no learning allowed; each thread is about twice as fast; normal working cap 1,024; comfortable maximum 2,048).
 - **Overflow sharing:** ten of Phill's threads, compartmentalised, can carry the processing for another person's perception (Keth Varun) for three seconds with no thought exchange; a narrowed shared view is about 0.1% of what Phill continually perceives. Consent and withdrawal were explicit.
 - Crafting is noticeably faster; muscle-control threads let him hold unfamiliar movements (the handstand) without learning them.
+
+## ALT-SYNC-20261030-059 — thread loans and replays
+- Loans to Jake Thayne: 50, 100, 200, 300, 400, then 512 with Phill's cognitive skills; each thread is a full independent mind (disagrees with others); gradual wind-down is required (an abrupt cut causes backlash). Replacing a borrower's threads with prepared ones, storing the borrower's own for return, is possible. A "master" model of a person can be shared as a conversational figure that admits its limits. One-time thought-directed access to what Phill knows (conscious and unconscious) was given once to Jake Thayne and ended.
+- Spend guide: about 50 threads while admiring Umbra, about 20 for Jake Thayne, 128 now (256 earlier) predicting Jake in a spar.
