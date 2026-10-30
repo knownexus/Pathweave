@@ -1,0 +1,45 @@
+schema: pathweave-transcript-package/v1
+transcript_id: TX-ASC-20261030-003
+canon: ASCENDANT
+date: 2026-10-30
+title: Enable Autotranscript
+classification: exact
+status: immutable
+canon_effect: evidence_only
+source_original_name: Enable_Autotranscript_2026-10-30T19-47-38-604Z_part-002-of-004.md
+source_sha256: eb4e7c048110b58422cd783730e253f9cf9ae75f3b8432f24db42828626d7948
+notes: |
+  Imported from upload Enable_Autotranscript_2026-10-30T19-47-38-604Z_part-002-of-004.md; 0 immediately repeated byte-identical message blocks removed.
+  Raw upload preserved at canons/ASCENDANT/transcript_archive/source_imports/2026-10-30/Enable_Autotranscript_2026-10-30T19-47-38-604Z_part-002-of-004.md.
+sharding:
+  target_messages: 100
+  preferred_min_messages: 75
+  preferred_max_messages: 125
+  hard_max_messages: 130
+  preserve_user_assistant_exchange: true
+  range_basis: retained-visible-message-ordinal
+parts:
+  - sequence: 001
+    file: shard-001_messages-0001-0100.md
+    legacy_path: canons/ASCENDANT/transcript_archive/source_imports/2026-10-30/Enable_Autotranscript_2026-10-30T19-47-38-604Z_part-002-of-004.md
+    legacy_byte_start: 0
+    legacy_byte_end: 69441
+    git_blob: ee64c57d4ccddb8309f0932f401b6c0b5e4cc8ea
+    bytes: 69441
+    sha256: 1708264d93b24824a12f174d3aa1905c8bc6a753f711ac2d4297c5c1eac3c917
+    message_count: 100
+    messages_start: 0001
+    messages_end: 0100
+    boundary_reason: user-message-boundary
+  - sequence: 002
+    file: shard-002_messages-0101-0176.md
+    legacy_path: canons/ASCENDANT/transcript_archive/source_imports/2026-10-30/Enable_Autotranscript_2026-10-30T19-47-38-604Z_part-002-of-004.md
+    legacy_byte_start: 69441
+    legacy_byte_end: 132177
+    git_blob: aeb771dfd8d217872f57095ea6a450d3a65d9127
+    bytes: 62736
+    sha256: 5f3226d06a64760e7f88cffbf9eddea6f8f68b908f20f6be2b5ca05812aee5fc
+    message_count: 76
+    messages_start: 0101
+    messages_end: 0176
+    boundary_reason: source-end
