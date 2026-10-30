@@ -46,7 +46,7 @@ Statuses used: **OPEN** (actively unresolved, likely to matter), **STALLED** (no
 
 3. **Blue's armor chest piece for Mira (Leonard-blazon).** Status: **STALLED.** Started/last touched ch.2 (seg004). Phill designed it, Mira approved and asked him to make it; never shown crafted anywhere in the subsequent 140 segments.
 
-4. **Bruce the bat's equipment (flight harness, chest guard, helmet) / "Mecha Bruce"/"Project Battle Bat."** Status: **STALLED.** Started ch.2 (seg004), escalated into a semi-serious mana-tech concept ch. area seg021-024, "nothing built yet." No further mention afterward.
+4. **Bruce the bat's equipment (flight harness, chest guard, helmet) / "Mecha Bruce"/"Project Battle Bat."** Status: **RESOLVED — made off-screen (owner ruling, 29 Oct, `ALT-SYNC-20261029-059`).** The sketched line (flight harness, reinforced chest guard, aerodynamic helmet, mounting point) exists; nothing beyond it (stats, enchantments, "Mecha Bruce" mana-tech) is established. *Earlier status:* STALLED. Started ch.2 (seg004), escalated into a semi-serious mana-tech concept ch. area seg021-024, "nothing built yet." No further mention afterward.
 
 5. **Basilisk-hide crafting requests (quiver reinforcement, shoulder guard, Thornback-spine arrows).** Status: **STALLED.** Started/last touched ch.1 (seg001). Materials harvested, never shown crafted.
 
