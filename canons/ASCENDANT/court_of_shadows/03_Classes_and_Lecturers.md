@@ -72,3 +72,6 @@ Names of the sparring-tournament officials, the instructors above, and which mas
 
 ## On-page addition — ALT-SYNC-20261029-057
 - **Teren Voss** (Master of Extraction & Field Survival): ran Response to Compromise in the Mock District; appearance on page: practical dark clothes, closely cropped hair, a pale scar across one eyebrow; style: compromise starts small; recognise the change, protect what matters, make a defensible decision.
+
+## On-page addition — ALT-SYNC-20261030-059
+- **Teren Voss** class log: two exercises (missing observer; witness transport with roles swapped). Mirror: `character_sheets/current/Teren_Voss_Character_Sheet.md`. Student **Adrian Vale** (surname shared with Quartermaster Jorren Vale; relation unstated).

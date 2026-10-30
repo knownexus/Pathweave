@@ -547,3 +547,13 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 
 ## Glossary note — ALT-SYNC-20261029-057
 - **Mock District (class use)** — Response to Compromise is held there; stone streets, shops and offices with no residents. **Teren Voss** — instructor of Response to Compromise; pale scar over one eyebrow. (`TX-ASC-20261029-006`)
+
+## Glossary note — ALT-SYNC-20261030-059
+- **Adrian Vale** — student commander in the second Response to Compromise exercise; same surname as Quartermaster Jorren Vale (relation unstated). (`TX-ASC-20261029-008`)
+- **Teren Voss (on page)** — Response to Compromise instructor; pale scar over one eyebrow. (`-006`)
+- **Percussive entry specialist** — Phill and Jake Thayne's joke title for Phill's possible breaching role on a mission.
+- **Phill's timeout box** — see Villy's cube agreement: win condition defined; moving the box does not count.
+- **Master Jake model** — Phill's conversational model of everything he knows about Jake Thayne. (`-009`)
+- **Thread loan / hijack** — Phill lends or replaces another person's cognition with threads; gradual wind-down. (`-009`/`-010`)
+- **Causal event copy** — copying and re-attaching an event; cost includes all downstream consequences. (`-010`)
+- **Vex-chat group "Artemis, Jake"** — shared Vex conversation with Phill, Jake Thayne and Artemis; emojis 🦊 🦋 🏹. (`-011`)

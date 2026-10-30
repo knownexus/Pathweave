@@ -53,3 +53,6 @@ Apply the current Character Bible and Relationship Map identity/relationship loc
 
 ## Academy — ALT-SYNC-20261029-056
 - As Eli: told of Jake's proposed job and teased about an audit of Caleb Thayne's security (improve, do not embarrass); offered to tutor the missed medic class; Sable nipped his ear; complainant at the breakfast court; apology accepted; says Elias is his cover name. The sheet covers the real person; Court meetings and the Arbiter proposal were not told to him.
+
+## Currentization — ALT-SYNC-20261030-059 (afternoon and evening)
+- Felt Phill's spiritual pressure (about 14% of his maximum) and asked for a hold; was the target of the "respiratory weapon" experiment (cancelled); Phill's death check on him was "very, very difficult" (hardest to date); asks for observation vs inference; noticed Lysa; received a courier-kiss on the cheek (three stars).

@@ -160,3 +160,12 @@ Like Section 2, this is **not a question Phill can answer**. It is a documented 
 - How will the Academy treat a shadow fox (Sable) in classrooms and dining halls?
 - Umbra "ninety-one eras" (owner statement): what is an era?
 - *(Resolved ALT-SYNC-20261029-057)* Lysa's attraction to Jake is canon (owner); the restoration routes are unaffected by the memory-manipulation ruling.
+
+## Open questions — ALT-SYNC-20261030-059
+- Which of Phill's skills are sealed under the new boundary? He used many abilities, so only combat instincts and experiential combat memory appear sealed.
+- Marisol Venn's pronouns (Phill: "his team"; Umbra: "her medical team").
+- Is Adrian Vale related to Quartermaster Jorren Vale?
+- What happens to Jake Thayne's and Caleb's causal "weight" (very hard to kill) and does Phill tell anyone else?
+- Whether the one-time mind-access exception is ever repeated (Phill says no).
+- Does Charlie's/Eli's pyjama enchantment need the Academy's permission?
+- How did the nearby trainee react to "Caleb"/"Eli" on the circuit?

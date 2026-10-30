@@ -765,3 +765,13 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 ## Response to Compromise — ALT-SYNC-20261029-057
 - Answer Voss's opening question and the first pair exercise (observer missing two check-ins); who partners whom is not yet decided.
 - Lysa and Daren are in Vex-chat under the cover names; the Vex Inc public description (waterparks included) invites more questions; Lysa still wants her answers about the Nevermore deal and the books.
+
+## Afternoon and evening — ALT-SYNC-20261030-059
+- **Fight with Jake Thayne** once combat seals are lifted (limbs can be lost; Phill will restore); both agreed boundaries first.
+- **Timeout box** (Villy): win condition defined; moving the box does not count; Phill's sign for any imprisoned Primordial.
+- **Enchanted pajamas** for Charlie (duck, snack pockets) and Eli (axolotl, temperature regulation): designs done, making outstanding.
+- **Adrian Vale** wants another paired practical; relation to Quartermaster Jorren Vale unstated.
+- **Artemis:** Jake owes her two kisses (one for Phill); Phill's delivery joke; she wants to see the four together.
+- **Jake Thayne's and Caleb's futures:** causal cost very high for Caleb, near-exhausting for Jake; undetermined meaning.
+- **Phill's own causal self-warning:** extreme perception warnings when touching his own death connection; do not repeat.
+- **Exercise boundary:** skills clearly usable; combat instincts sealed; owner to clarify scope.

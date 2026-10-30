@@ -1361,3 +1361,6 @@ A consolidated, story-side reference now lives in `../court_of_shadows/` (index 
 
 ## 26. Response to Compromise (ALT-SYNC-20261029-057)
 - Taught by **Teren Voss** in the Mock District (13:15-17:00, per the intake timetable); opens with a question about what has actually been compromised and a pair exercise (observer and support). The Mock District is described on page as stone-fronted streets, shops, residences and offices, with shuttered windows and no residents. (`TX-ASC-20261029-006`)
+
+## 27. Response to Compromise exercises and the evening circuit (ALT-SYNC-20261030-059)
+- Response to Compromise (Teren Voss, Mock District) used pair and role exercises with students in the specialist roles; roles can be swapped between exercises. The Academy's outdoor grounds have a worn running circuit used by trainees in the evening. (`TX-ASC-20261029-007`–`-012`)

@@ -102,3 +102,9 @@ Chunk references are `<number> <date>` (see the note in `00_CALLBACK_KNOWLEDGE_B
 
 ## Addition — ALT-SYNC-20261029-057
 | Vex Inc lines of business / Vex-chat invites / Response to Compromise opening / Keth Varun correction | `00_CURRENT_STATE.md`; `08_Retcons_and_Corrections.md`; `vex_inc/00_VEX_INC_INDEX.md` | `107 20261029` | `TX-ASC-20261029-006` | Lunch table, then class. |
+
+## Addition — ALT-SYNC-20261030-059
+| Response to Compromise exercises; Teren Voss; Adrian Vale | `character_sheets/current/Teren_Voss_Character_Sheet.md`; `court_of_shadows/03_` | `108`, `109 20261029` | `TX-ASC-20261029-007`/`-008` | Class witnesses. |
+| Changed restriction; Court-day disclosures | `00_CURRENT_STATE.md`; `02_Phill_Stat_Sheet.md`; `03_Relationship_Map.md` | `109 20261029` | `TX-ASC-20261029-008` | The four only. |
+| Spiritual pressure; thread loans; mind access; causal tricks; death checks | `02_Phill_Stat_Sheet.md`; `skill_sheets/Phill_Causal_Rejection_and_Save_State.md`; `skill_sheets/Phill_Cognitive_Architecture.md` | `110`, `111 20261029` | `TX-ASC-20261029-009`/`-010` | Jake Thayne, Caleb, Umbra. |
+| Evening run; Vex chat with Artemis | `03_Relationship_Map.md`; `10_World_Glossary.md` | `112`, `113 20261029` | `TX-ASC-20261029-011`/`-012` | The four; Artemis. |

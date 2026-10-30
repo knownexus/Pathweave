@@ -1486,3 +1486,17 @@ Sources: `ALT-CP-20261018-022` and surviving `TX-ASC-20261018-001` import-candid
 **Sable.** Phill's creation: a small shadow fox with an ordinary fox's instincts and an animal's understanding of simple spoken instructions (a kind of memory; trainable); personality given as how he imagines Umbra as a fox (curious, independent, affectionate on her own terms, playful biting). She can stay as a moving tattoo anywhere on Umbra's or Phill's skin, or leave it as a 3D fox, by intent. Owner retcon: she began as a shadow tattoo and the assistant allowed her to become independent. Umbra's companion. Learns roll over, paw, come; can be sent at a target ("attack" nipped Eli's ear). See `character_sheets/current/Sable_Character_Sheet.md`.
 
 **Academy.** Charlie and Eli were told by Jake at the corridor that he has a proposed job reviewing Court departments and, administratively, judges; Vi described it as a trial associate position beneath senior leadership, outside the departmental hierarchy, with no reports. Phill proposed auditing Caleb Thayne's security (Eli: improve, do not embarrass). The classmates **Lysa** and **Daren** (a couple) saw Jake's fox form and heard him say he has been a fox as long as he has been human-shaped. **Keth Varun** teaches Reasoning Under Uncertainty (see `character_sheets/current/Keth_Varun_Character_Sheet.md`). Lysa privately feels an unexplained attraction to Jake (owner-directed and confirmed canon; unresolved; Daren has noticed she is distracted). Source: `TX-ASC-20261029-002`–`-005`.
+
+## 29/30 October — Response to Compromise, the changed restriction, the brothers (ALT-SYNC-20261030-059)
+
+**Phill (as Jake).** Commanded and then served in Teren Voss's exercises; judged competent but dependency-prone as a commander. Proposed and carried through a change to his restriction (factual and autobiographical memory restored, combat experiential memory sealed) with Umbra, Jake Thayne and Caleb agreeing a boundary first. Told the brothers he is functionally immortal (see stat sheet), offered the Court his services as field medic, and showed his spiritual pressure and causal tricks. Afraid of nothing in the demonstrations except misusing them: he declines to tease about private events the brothers did not consent to hear, makes every test consensual, and tells Jake plainly that "access isn't permission".
+
+**Jake Thayne.** Treated as Villy's Chosen and Phill's closest friend, not as comic relief (owner correction). Took 512 threads and precognition well, kept his own judgement, refused to dig through Phill's mind beyond how Phill sees their friendship, and treats Phill's death-cost check ("exhausting") with sober humour. Aggressively platonic affection with Phill; plays a kiss "courier" for Artemis and Caleb.
+
+**Caleb.** Analytical; asked the precise questions (maintenance vs independent effect; cost vs destiny); asked Phill to separate observation from inference; enjoyed the "respiratory weapon" briefly and asked for it to be removed.
+
+**Umbra.** Released the safeguard on request, confirmed Phill's medical training with Marisol Venn, noticed Lysa too, and joined the run, accepting a carry and kisses in public as Vi.
+
+**Adrian Vale** (student, named in play at the owner's request): reflective, accepts correction, shares a surname with Quartermaster Jorren Vale (relation unstated; he does not know the Quartermaster personally).
+
+Source: `TX-ASC-20261029-007`–`-012`.

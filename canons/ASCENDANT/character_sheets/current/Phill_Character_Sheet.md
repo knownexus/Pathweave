@@ -119,3 +119,9 @@ Apply the current Character Bible and Relationship Map identity/relationship loc
 - Marks: Umbra's small shadow **crescent** below his collarbone (kept in his save state); his shadow fox on her shoulder became **Sable** (`character_sheets/current/Sable_Character_Sheet.md`). Jake and Artemis also have moving tattoos by him.
 - Name: **Phillip Andrew**; Umbra alone knows the middle name; his surname died with his family. Privately wants to marry Umbra (unspoken).
 - As Jake: told Charlie and Eli about his proposed job; offered to relearn rejecting reality as a medic skill; thread test (1,024 normal use; one-handed handstand to 63 threads); fox form shown to classmates; taught the breakfast court; shared causal perception with Keth Varun; agreed to teach Varun's next class and bake a chocolate cake for his tea; draft book *Cognition — A More Thoughtful Process*; Lysa's favour owed. Details: Relationship Map, Timeline, `court_of_shadows/`.
+
+## Currentization — ALT-SYNC-20261030-059 (afternoon and evening)
+- **Restriction changed:** factual/autobiographical memory restored (including the Court day); combat experiential memory and instincts sealed; re-set by Phill after Umbra released the safeguard; Jake Thayne and Caleb agreed the boundary.
+- Disclosed to the brothers: functional immortality, healing for others (active maintenance), medical training, field-medic offer, the timeout box, spiritual pressure, 2,048 threads at double speed, causal sharing. Lent Jake Thayne threads and skills; gave him a one-time mind-access exception.
+- Led and served in Response to Compromise (Voss); partnered with Adrian Vale informally; Lysa's attraction noticed by others.
+- Messaged Artemis in the shared Vex chat; kissed Jake Thayne's cheek on her request; ran with Umbra, Jake and Caleb; enchanted pajamas still to make.

@@ -1,0 +1,17 @@
+# Jake at 512 threads with cognitive skills, causal event tricks, the cost of killing
+
+TX-ASC-20261029-010 messages 0001-0110. Package complete. Fourth part of the "Refresh story position" export. Continuation of chunk 110. Retrieval aid only.
+
+0001-0012: Umbra and Caleb on Phill's flirting-as-tactics (Phill: "I'm very likable"; Art's kiss; Jake as the friend without the kissing). 
+0013-0016: owner OOC corrections: Jake already has 400 threads and the connection; this is an expansion to **512 plus Phill's activated cognitive skills including precognition**. Phill ends the mind-access connection first.
+0017-0024: Jake receives precognitive information alongside his own calculation; catches a ball; Caleb throws a ball and Jake calls "left shoulder"; Phill lets it hit and catches the rebound.
+0025-0034: Phill **moves the causal event of being hit** to halfway through the ball's flight ("asking the wrong question": when will the ball *impact* me, not *hit*); then **copies the earlier impact event and attaches it to the next causal event (Caleb breathing)**, repeatedly; he cancels the association.
+0035-0044: explanation: a copy of the event is repeated; Phill can edit it "to some degree" by understanding and skill; he can copy the part he understands or the whole; copies let him study events, which is how he studied healing.
+0045-0058: consensual "harmless experiment": the causal event of **tasting bacon** attached as a recurring response to Jake tasting anything (a self-reinforcing loop at the speed Jake's senses register; it does not stack because the sensory event is absolute); disconnected.
+0059-0066: limits: the condition must remain possible (a pen picked up and put down cannot be repeated; one dropped can); causal repercussions set the cost ("Jake tastes bacon for a couple of minutes: cheap; obliterating a person and everything they were going to do: very expensive"); causality knows all consequences of an event in advance.
+0067-0080: **cost as information:** Phill tries to make the next causal event Caleb's death and stops at the resistance: "very, very difficult"; interpretation: either a spectacularly interesting three minutes or a long reasonably impactful life; known fact: nothing about his future will be boring; "the hardest thing I've tried to change by a decent margin." For **Jake Thayne** the attempt took Phill straight to exhaustion (restored); "whatever you're going to do in the future isn't small." Low cost would not mean safe (a resurrector might walk past).
+0081-0094: Phill's earlier attempt on himself: touching the connection set off extreme warnings in his perception. He suspects "killing someone who can manipulate causality before they're meant to die pisses off causality". He **passes the experience to Jake**: Jake's Bloodline answers "ABSOLUTELY THE FUCK NOT" (felt as a refusal from within, not an external cost).
+0095-0100: Phill withdraws his skills and steps Jake back down to **one thread** ("I feel fucking stupid"); Jake keeps the conclusions and the memory of precognition. Owner OOC at 0099: Jake never had 400 threads of his own. Phill links this to his own one-thread obstacle run (`TX-ASC-20261022-001` msgs 0756-0774).
+0101-0110: they go for a run; Phill changes with his ring; goes with Umbra to her room to change.
+
+Discovery only. No fight. All demonstrations were consensual and harmless; the death tests were checks that stopped at resistance.
