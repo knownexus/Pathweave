@@ -3,16 +3,16 @@
 schema: pathweave-live-capture-manifest/v2
 canon: ASCENDANT
 capture_root: canons/ASCENDANT/transcripts/live/captures
-next_sequence: 50
-total_captures: 13
-total_messages: 256
+next_sequence: 51
+total_captures: 14
+total_messages: 272
 last_capture:
-  id: CAP-ASC-20261031-000049
-  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261031-000049.md
-  sha256: 05f81ca614f51791d1b7ec45775f6c2e77243478776016a64c08a8db01af2c13
-  message_count: 18
+  id: CAP-ASC-20261031-000050
+  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261031-000050.md
+  sha256: 89b7990bbec099fad0a7584756c385ed25e26ec18d66e96b6030a98b6463adc3
+  message_count: 16
   overlap_with_previous: 0
 last_message:
-  role: USER
-  starts: "I think it was a decent model. Charlie, let's stay on theme 30 seconds of telling sable how pretty and smart she is. And include specifics"
-  ends: "I think it was a decent model. Charlie, let's stay on theme 30 seconds of telling sable how pretty and smart she is. And include specifics"
+  role: ASSISTANT
+  starts: "*Vi listens through the whole pitch without interrupting. At “fall fowl,” Charlie’s eyes flick toward her, but she ignores him.* Vi: “That would actually work.”"
+  ends: "we’re back to him.” *Charlie adjusts slightly beneath Sable and gives me a wary look.* Charlie: “Right. Second round. Try not to look so pleased with yourself.”"
