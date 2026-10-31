@@ -158,3 +158,18 @@ The older pending coverage repairs `ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVE
 
 ## ALT-SYNC-20261031-061 — CAP-000047 and "Pathweave Connected" export indexed and promoted
 **Status:** PARTIAL; no story advancement or checkpoint. Indexed `TX-ASC-20261030-006` and `TX-ASC-20261031-001` (chunks 119-120, `ALT-INDEX-20261031-001`/`002`) and promoted to the authority files, mirrors (Phill, Umbra, Jake Thayne, Caleb, Sable, Eve), Court folder, knowledge guards, provenance map and `00_CURRENT_STATE.md` (endpoint: quail egg on the common-area table). **Left PENDING:** coverage repairs only (CAP-000047 coverage unknown).
+
+
+## ALT-CP-20261031-031 — Academy dorm common area — dare game checkpoint after Umbra's nickname dare
+**Status:** PENDING
+**Checkpoint request:** checkpoint-20261031-daregame-001
+**Recorded:** 2026-10-31T16:44:30.102Z
+**Capture:** CAP-ASC-20261031-000054 — canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261031-000054.md at 0d2ada1c2dc57ccc6b806812c42260189e39b157
+**Transcript coverage:** UNKNOWN — GAP-ASC-20261031-001
+
+- [correction] The live dare-game turn order is explicitly corrected to Caleb → Jake Thayne → Phill → Umbra → Caleb. Earlier assistant attempts to advance the wrong participant are not the controlling order. (capture messages 1, 2, 7, 8) | affected targets: canons/ASCENDANT/00_CURRENT_STATE.md
+- [scene] Caleb's dare to Jake Thayne was completed: Jake had to give Phill a sincere compliment whose first half sounded insulting. Jake called Phill “one of the most irritating people I know” and then explained that Phill notices things Jake would rather get away with, remembers things Jake would rather he forgot, cares enough to call him on both, and is a very good friend. (capture messages 4, 5, 6) | affected targets: canons/ASCENDANT/03_Relationship_Map.md, canons/ASCENDANT/character_sheets/current/Jake_Thayne_Character_Sheet.md
+- [scene] Jake Thayne's dare to Phill was completed: Phill had to sell an obviously bad Academy rule. Phill proposed that trainees late to a lecture must spend one of the next day's kitchen shifts peeling, cleaning or carrying things; his stated pitch was that it would be funny, the likely affected members of the group would not care, and the kitchen gets help. Jake marked it complete. (capture messages 8, 9, 10, 11, 12, 13, 14, 15, 16) | affected targets: canons/ASCENDANT/00_CURRENT_STATE.md
+- [scene] Phill dared Umbra to invent a new cute nickname for everyone, including herself, with no existing nickname allowed. Umbra chose Troublebug for Phill, Foxling for Jake Thayne, Button for Caleb, and Shadelet for herself. Phill responded, “I love it.” These are established outputs of the dare; the capture does not by itself establish permanent everyday usage beyond the scene. (capture messages 17, 18, 19) | affected targets: canons/ASCENDANT/00_CURRENT_STATE.md, canons/ASCENDANT/character_sheets/current/Umbra_Character_Sheet.md, canons/ASCENDANT/character_sheets/current/Jake_Thayne_Character_Sheet.md, canons/ASCENDANT/character_sheets/current/Caleb_Thayne_Character_Sheet.md, canons/ASCENDANT/character_sheets/current/Phill_Character_Sheet.md
+- [scene] Checkpoint endpoint: paused immediately after Phill says he loves Umbra's nickname set. By the corrected circuit, Umbra is next and should dare Caleb. (capture messages 1, 2, 17, 18, 19) | affected targets: canons/ASCENDANT/00_CURRENT_STATE.md
+- [uncertainty] Transcript coverage before the earliest retained exact message is unverified after compaction. The checkpoint capture is UNKNOWN coverage; missing earlier wording must be repaired from exact source if available and must never be reconstructed. (capture messages 1) | affected targets: canons/ASCENDANT/00_CURRENT_STATE.md
