@@ -923,3 +923,7 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 - **Phill and Umbra.** Nickname **LittleMoon** (private Vex chat); she is proud of him; they share the crescent marks; she met Arthur. Source: `TX-ASC-20261030-003`/`-004`.
 - **Phill and Jake Thayne / Caleb.** The brothers learned Phill's backstory and Arthur; Jake heard the William comparison and the Sim-Jake simulation (only Jake saw that fight). Friendly bets (dares/favours). Source: `-003`–`-005`.
 - **Phill and Arthur.** Contained, hostile, dependent on Phill's decisions; Arthur considers himself the better planner. Source: `-003`/`-004`.
+
+## Currentization — ALT-SYNC-20261031-061
+- **Phill and Eve.** Vex-chat check-in; mutual "I love you"; Eve knows Phill has most of his memories and learned of the Academy experiment as Jake. She coordinates the Nevermore publishing deal and the Court security partnership. Source: `TX-ASC-20261031-001` msgs 0013-0030.
+- **Sable and Charlie.** Sable won Charlie's dare and chose him as carriage for the evening. Source: `-001` msgs 0191-0202.

@@ -75,3 +75,6 @@ Names of the sparring-tournament officials, the instructors above, and which mas
 
 ## On-page addition — ALT-SYNC-20261030-059
 - **Teren Voss** class log: two exercises (missing observer; witness transport with roles swapped). Mirror: `character_sheets/current/Teren_Voss_Character_Sheet.md`. Student **Adrian Vale** (surname shared with Quartermaster Jorren Vale; relation unstated).
+
+## Addition — ALT-SYNC-20261031-061
+- **The Three Shadows Case** (next lecture): assassins A, B and C hit one target separately with partial information and died; students reconstruct the picture from fragmented reports and preserve the sources. Run by **Seris Veyra**; Phill, Umbra, Jake Thayne and Caleb are on one analysis team.

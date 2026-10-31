@@ -59,3 +59,6 @@ Apply the current Character Bible and Relationship Map identity/relationship loc
 
 ## Currentization — ALT-SYNC-20261030-060
 - Plays as Eli; got a lightning-marked seven; rebought chips at full price; analysed Arthur's plans (a sequence: Umbra, then Caleb, Jake kept as leverage); noted the decoy containment.
+
+## Currentization — ALT-SYNC-20261031-061
+- Paid the promotion (1,002 chips); folded a flush draw correctly; noted Academy-owned casino structure.

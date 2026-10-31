@@ -101,3 +101,6 @@ Chunk references are `<number> <date>`: callback files `057`–`061` exist for b
 
 ## Addition — ALT-SYNC-20261030-060
 | Cheat, poker, backstory, Arthur — `114`-`118 20261030` | Phill, Umbra, Jake Thayne, Caleb; Sable present. Nobody else knows Arthur or the dare. |
+
+## Addition — ALT-SYNC-20261031-061
+| Eve's Vex chat; poker bounty; Sable's chips; Three Shadows briefing; quail egg — `119`, `120 20261031` | The four; Eve knows the chat. Seris Veyra's role is known to Umbra only so far. |

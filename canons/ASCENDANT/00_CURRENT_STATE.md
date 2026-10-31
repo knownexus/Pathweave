@@ -3,11 +3,11 @@
 **BRANCH GUARD:** ASCENDANT persistent canon only. Never use this state to update ROOT.
 
 **Current checkpoint:** `ALT-CP-20261022-030`  
-**Latest sync attempt:** `ALT-SYNC-20261030-060` — `PARTIAL` (all discovery entries promoted; coverage repairs remain)  
+**Latest sync attempt:** `ALT-SYNC-20261031-061` — `PARTIAL` (all discovery entries promoted; coverage repairs remain)  
 **Last complete safe-canon sync:** `ALT-SYNC-20261022-033`  
-**Provisional endpoint (sync-derived, NOT a verified checkpoint):** the end of `TX-ASC-20261030-005`, below. Ground it with a real `[[checkpoint]]` from the live chat.  
+**Provisional endpoint (sync-derived, NOT a verified checkpoint):** the end of `TX-ASC-20261031-001`, below. Ground it with a real `[[checkpoint]]` from the live chat.  
 **Scene status:** paused OOC by `[[sync]]`; do not advance the story as part of maintenance.  
-**Transcript capture:** `TX-ASC-20261022-001` (msgs 1–1004) is the exact source to the 22 October corridor endpoint; `TX-ASC-20261022-002` through `TX-ASC-20261030-005` (all indexed, callback chunks to `118`) carry the story after it.
+**Transcript capture:** `TX-ASC-20261022-001` (msgs 1–1004) is the exact source to the 22 October corridor endpoint; `TX-ASC-20261022-002` through `TX-ASC-20261031-001` (all indexed, callback chunks to `120`) carry the story after it.
 
 ## Names — read before writing any Academy scene
 
@@ -28,15 +28,15 @@ The four covers are the same people, not new characters. Each cover has its own 
 
 ## Exact present endpoint (provisional)
 
-**When/where:** night of the day after the Court day, the Academy dorms' common area. Present: Phill (as Jake), Umbra (as Vi), Jake Thayne (Charlie) and Caleb (Eli). The four sit at a table playing a no-limit card game (poker, after an earlier round of the bluffing game). Sable (finger-sized, tattoo by default on Umbra's left shoulder) is perched on the one chip she was given. Umbra, eliminated early, bought back in at half price. Stacks at Hand 10: Phill 4,249; Umbra 1,020; Charlie 630; Eli 0 (rebuying); Sable 1 chip. Dares (blue, 100) and favours (red, 200) are wagered in the pot; **Charlie lost a dare to Phill** (raise his hand in the next lecture and ask to go to the toilet) and is still owed. Phill is discussing an **Academy casino** (a supervised simulation venue) he may petition for.
+**When/where:** late night of the day after the Court day, the Academy dorms' common area. Present: Phill (as Jake), Umbra (as Vi), Jake Thayne (Charlie) and Caleb (Eli). The poker game is over. Phill gave Sable his entire winnings, **8,300 chips (83,000 credits)**; she sits behind a wall of chips. She won Charlie's blue dare plaque and spent it: Charlie is her **carriage for the evening** and she rides on his shoulder. Phill has just taken a **quail egg** out of storage, placed it on the table and is watching it; nobody has been told what it is for. Umbra has asked what they are waiting for.
 
-**What happened this night:** Phill carried Umbra back; **owner correction:** Sable lives as a tattoo on Umbra's left shoulder by default, not "elsewhere". Game of Cheat (Phill, who spectated the second game, watching with 512 threads each; he privately noticed a tell in Umbra's eyes and will tell her in private). Phill changed Umbra's Vex-chat nickname to **LittleMoon** and gave out personalised sevens (bow, lightning, crescent; a fox for Sable). He then told the three about his childhood, his drowning attempt and the first thread, and let them meet **Arthur** (his first thread: cold, no empathy, "emotions are pointless"). Arthur said he is breaking out and had briefly considered killing Umbra, then Caleb (holding Jake hostage); Phill returned him to the prison in his soul space. Phill let Arthur believe his maximum is 256 threads (he took 50). All three now know Arthur, his threat and Phill's backstory.
+**What happened:** Phill pitched the Academy casino as a rotating-role training venue (Academy-owned, Vex Inc. providing scenarios and independent assessment). Over Vex chat Eve approved a **Court security training and penetration-testing partnership** in principle (Jake Thayne leads operations as Operations and Risk Director; start with a defined programme and a scoped assessment; documented formal discussions; Umbra routes it without bypassing review) and gave a status on the Nevermore publishing partnership (distribution only, no deal yet). Phill told Eve about the Academy; she knows he has most of his memories. Poker: Phill bought a favour from Umbra for 200 chips, offered a showdown bounty (100 chips per value of the winning hand, ends if he is wiped out), won the pot on the final hand with a heart flush, and gave the winnings to Sable.
 
-**Memory state:** unchanged: factual and autobiographical memory restored; combat experiential memory sealed; skills still usable (precognition was used in the card game).
+**Memory state:** unchanged: factual and autobiographical memory restored; combat experiential memory sealed.
 
-**Commitments:** the lecture dare; Vale's "retirement" tea tomorrow afternoon with Phill's chocolate cake; Phill teaches Varun's intermediate class; the book review; Eli tutors the missed medic class; the enchanted pajamas; a fight with Jake Thayne once combat is unsealed; Villy's timeout box; the Academy casino proposal; Artemis is owed two kisses by Jake.
+**Commitments (tomorrow):** the **Three Shadows** analysis lesson (run by Seris Veyra; all four are on the same team); Charlie's lecture dare (raise his hand and ask to go to the toilet); Vale's "retirement" tea and Phill's chocolate cake (Eve wants a picture); Phill teaches Varun's intermediate class; the Vex Inc. services proposal for the Court (Jake Thayne leads); a follow-up Three Shadows exercise with partial information; a fight with Jake Thayne once combat is unsealed; the pajamas; Villy's timeout box.
 
-**Earlier (27-29 Oct, full detail in canon files):** the second senior meeting approved the trial in principle; the Response to Compromise exercises; the restriction change; the evening run and Vex-chat kisses.
+**Earlier (27-30 Oct, full detail in canon files):** senior meeting approved the trial in principle; Response to Compromise; restriction change; the evening run; Cheat, Arthur and Phill's disclosures.
 
 ## Exercise state (partly superseded)
 
@@ -62,6 +62,7 @@ Fuller cover detail: `character_sheets/covers/`.
 ## Open threads
 
 - **Court:** formal terms for the Operational Review Associate trial; Arbiter working session; Shadow Adviser designation; aware-shadow working group; Shadownet testing; chess with a senior official; first assignment. Jake Thayne and Caleb know the job and the Court-day abilities, not the Arbiter or Shadow Adviser detail.
+- **Vex Inc. and the Court:** security training and penetration-testing partnership agreed in principle (Eve); Jake Thayne drafts the services proposal; Umbra routes it; the Academy casino is a separate idea (Academy-owned, Vex Inc. advisory).
 - **Phill and Arthur:** Arthur claims he is "already breaking out" and wants control; Phill's containment uses a decoy (256 threads, 50 taken); contingency discussed: Phill would surrender control to save friends; Umbra, Charlie and Eli want no repeat meetings until understood. A casino for the Academy; the lecture dare for Charlie.
 - **Phill:** tomorrow's tea and cake; teaching Varun's class; medic notes with Eli; timeout box; pajamas to make; a fight with Jake Thayne; Umbra's cake; his death check set off extreme warnings.
 - **Academy:** sparring tournament (Saturday 7 November, registration closes Wednesday 4 November); Tessa; old-courtyard markings; kitchen-coordinator approval; Lysa's attraction to Jake (canon; unacknowledged); Adrian Vale.
@@ -77,4 +78,4 @@ Fuller cover detail: `character_sheets/covers/`.
 
 ## Resume instruction
 
-Resume at the common-area poker table: Phill and Umbra side by side, Jake Thayne and Caleb across, Sable on her chip; Charlie owes the lecture dare; the Academy casino idea is being discussed. This endpoint was derived from transcripts, not saved from the live chat: if the chat shows a later point, trust the chat and run `[[checkpoint]]`.
+Resume at the common-area table: the quail egg on the table, Phill watching it, Sable on Charlie's shoulder behind her chip fortress. This endpoint was derived from transcripts, not saved from the live chat: if the chat shows a later point, trust the chat and run `[[checkpoint]]`.

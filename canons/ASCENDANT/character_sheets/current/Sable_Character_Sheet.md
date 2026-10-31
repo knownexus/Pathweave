@@ -20,3 +20,6 @@ Phill, Umbra, Charlie (Jake Thayne), Eli, Lysa, Daren and Keth Varun have seen h
 
 ## Currentization — ALT-SYNC-20261030-060
 - Owner correction: default transport state is the tattoo on Umbra's left shoulder; she steps out only by Umbra's will. At the poker table she is finger-sized, golden-eyed, received a chip and sat on it; drum-roll reacts. Phill produced a fox-marked seven for her.
+
+## Currentization — ALT-SYNC-20261031-061
+- Received 8,300 chips (83,000 credits) from Phill; won Charlie's dare and used it to ride his shoulder for the evening; watches the quail egg.
