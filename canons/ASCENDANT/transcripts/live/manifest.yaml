@@ -3,16 +3,16 @@
 schema: pathweave-live-capture-manifest/v2
 canon: ASCENDANT
 capture_root: canons/ASCENDANT/transcripts/live/captures
-next_sequence: 53
-total_captures: 16
-total_messages: 307
+next_sequence: 54
+total_captures: 17
+total_messages: 328
 last_capture:
-  id: CAP-ASC-20261031-000052
-  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261031-000052.md
-  sha256: c4184378b19bdfc8d251c6a7a0cc522634ebe28ca760856eed16fd542d9f87a6
-  message_count: 19
+  id: CAP-ASC-20261031-000053
+  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261031-000053.md
+  sha256: 682c9667e6c1be139133bafdbf021bed427fd3408c85aad0e829b4ca87cd5609
+  message_count: 21
   overlap_with_previous: 0
 last_message:
   role: USER
-  starts: "My dare was just \"hey Jake, bullshit me for 15 seconds\" Love playing to my skills"
-  ends: "My dare was just \"hey Jake, bullshit me for 15 seconds\" Love playing to my skills"
+  starts: "Everything is branding with appropriate framing *i grin* What do you two think of the suit? It's the one I wore to my date with umbra"
+  ends: "Everything is branding with appropriate framing *i grin* What do you two think of the suit? It's the one I wore to my date with umbra"
