@@ -3,16 +3,16 @@
 schema: pathweave-live-capture-manifest/v2
 canon: ASCENDANT
 capture_root: canons/ASCENDANT/transcripts/live/captures
-next_sequence: 55
-total_captures: 18
-total_messages: 348
+next_sequence: 56
+total_captures: 19
+total_messages: 364
 last_capture:
-  id: CAP-ASC-20261031-000054
-  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261031-000054.md
-  sha256: c487c14c1b72443c5d4a1f63b0ba2c57f0e885187fd4d866c282871cf26e5543
-  message_count: 20
+  id: CAP-ASC-20261031-000055
+  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261031-000055.md
+  sha256: 87b6996cc56780cdfce606e7edf94cb085b29556dc73bfd328e4796cbd429c8b
+  message_count: 16
   overlap_with_previous: 0
 last_message:
-  role: ASSISTANT
-  starts: "I’m checkpointing the live dare-game state now, including the corrected turn order and the new nickname dare, then I’ll verify the save against GitHub."
-  ends: "I’m checkpointing the live dare-game state now, including the corrected turn order and the new nickname dare, then I’ll verify the save against GitHub."
+  role: USER
+  starts: "Excellent work"
+  ends: "Excellent work"
