@@ -4,8 +4,8 @@
 **Purpose:** durable image-generation and prose-visual continuity for Umbra and Novi.  
 **Authority:** visual-reference layer only. Higher-authority character/mechanical canon, explicit retcons, and newer PENDING ledger facts win on conflict. Where higher-authority canon is silent, the user-approved visual locks recorded here are the ASCENDANT standard until explicitly changed.
 
-**Approved by Phill:** 2026-10-18; Umbra visual refresh approved 2026-10-31.  
-**Source basis:** Phill-supplied approved visual references for Umbra and Novi plus explicit in-chat rulings: Umbra is **170 cm** tall with **amber-gold eyes**; Novi is **155 cm** tall, has the **same amber-gold eyes**, and is visually a **younger version of Umbra**. The current primary Umbra face/fieldwear reference is the multi-view image supplied by Phill on **2026-10-31**. Where visible appearance in that image conflicts with older descriptive wording, the newer approved image controls Umbra's visual presentation; explicit numerical/story facts remain authoritative.
+**Approved by Phill:** 2026-10-18; Umbra visual refresh approved 2026-10-31; weapon correction approved 2026-10-31.  
+**Source basis:** Phill-supplied approved visual references for Umbra and Novi plus explicit in-chat rulings: Umbra is **170 cm** tall with **amber-gold eyes**; Novi is **155 cm** tall, has the **same amber-gold eyes**, and is visually a **younger version of Umbra**. The current primary Umbra face/fieldwear reference is the multi-view image supplied by Phill on **2026-10-31**. Where visible appearance in that image conflicts with older descriptive wording, the newer approved image controls Umbra's visual presentation; explicit numerical/story facts and newer explicit Phill corrections remain authoritative. **The bow and quiver visible in the 2026-10-31 reference are not part of Umbra's equipment or visual identity and must be ignored. Umbra uses dual knives/daggers.**
 
 The original images do not need to remain available for this file to function. The textual locks below are intended to reproduce the same recognizable people reliably.
 
@@ -40,7 +40,7 @@ Do **not** solve the distinction by changing Novi's eye colour, skin colour, spe
 
 # 2. Umbra / Mistress of Shadows — IMAGE LOCKED
 
-**Lock status:** APPROVED / IMAGE-READY — refreshed from Phill's 2026-10-31 multi-view reference  
+**Lock status:** APPROVED / IMAGE-READY — refreshed from Phill's 2026-10-31 multi-view reference, with weapon correction  
 **Height:** **170 cm**  
 **Eyes:** **amber-gold**
 
@@ -58,7 +58,7 @@ Her recognizable combination is:
 - a narrow, softly angular heart-to-diamond face with high cheekbones and a tapered jaw;
 - a slim, wiry, assassin-functional frame;
 - fitted black/dark-brown leather fieldwear with an oxblood/burgundy cowl or cloak accent;
-- practical light weapons, especially daggers, with a compact bow/quiver also appropriate field equipment.
+- **dual knives/daggers** as her default weapon silhouette.
 
 The overall impression should be **quiet competence**. Umbra looks like someone who can remain perfectly still, move very quickly when required, and has no need to advertise how dangerous she is.
 
@@ -104,7 +104,7 @@ Umbra should not default to a theatrical scowl. Much of her danger comes from re
 - Narrow, agile silhouette with visibly capable shoulders and arms but no bulky mass.
 - Natural feminine proportions; no exaggerated hourglass redesign.
 - Long, clean limb lines and economical posture suit her visual read, without making her fashion-model delicate or physically frail.
-- Should look fully comfortable with climbing, stalking, archery, ambush, acrobatics and precise close violence.
+- Should look fully comfortable with climbing, stalking, ambush, acrobatics and precise close violence.
 
 Her poses should usually feel **economical and balanced**: crouched on a ledge, resting against stone, seated with one knee raised, standing in profile while watching something, or otherwise appearing relaxed without ever looking careless.
 
@@ -112,7 +112,7 @@ Her poses should usually feel **economical and balanced**: crouched on a ledge, 
 
 Umbra's normal presentation should read as a **professional master assassin**, not a ceremonial dark-elf monarch and not fetishized fantasy armour.
 
-Preferred visual language, grounded directly in the 2026-10-31 reference:
+Preferred visual language, grounded directly in the 2026-10-31 reference plus Phill's explicit weapon correction:
 
 - black, charcoal and very dark brown as the dominant palette;
 - subdued **oxblood / burgundy / shadow-red** scarf, cowl or short weathered cloak as her strongest colour accent;
@@ -122,17 +122,18 @@ Preferred visual language, grounded directly in the 2026-10-31 reference:
 - long fitted bracers and practical gloves, including fingerless gloves when appropriate;
 - tall, fitted, quiet leather boots rather than heavy plated footwear;
 - belts, concealed pouches and low-profile reinforcement;
-- daggers or light blades at the hip/hand;
-- a compact dark bow and quiver are **visually approved field equipment**, but are not mandatory signature items and do not imply a new mechanical ability by themselves.
+- **a paired set of knives/daggers**, worn and used as dual weapons, at the hips or in hand.
 
 Materials should be matte, worn and functional rather than glossy, ornamental or pristine. Buckles and hardware are small and practical.
 
-Her **three legendary shadow daggers** remain appropriate signature equipment when a scene benefits from unmistakable identification, but they are not required in every image.
+Her **three legendary shadow daggers** remain appropriate signature equipment when a scene benefits from unmistakable identification. They are an established special set; the default visual shorthand remains Umbra fighting with two knives at once.
+
+**Do not give Umbra a bow or quiver.** Their presence in the supplied reference image is non-canonical visual noise, not equipment.
 
 ## 2.7 Umbra identity-lock prompt
 
 ```text
-Umbra / Mistress of Shadows — recurring original character. Preserve the same facial identity, proportions and recognizable silhouette across every generation. Use the approved 2026-10-31 multi-view visual reference as the primary facial and fieldwear anchor.
+Umbra / Mistress of Shadows — recurring original character. Preserve the same facial identity, proportions and recognizable silhouette across every generation. Use the approved 2026-10-31 multi-view visual reference as the primary facial and fieldwear anchor, but ignore the bow and quiver shown in that image.
 
 Youthful-adult dark-elf woman, height exactly 170 cm. Slim, lean, agile, lightly athletic assassin build with functional strength and natural proportions. She should read as controlled, self-possessed, predatory and highly experienced rather than bulky, regal, overtly villainous or heavily armoured.
 
@@ -146,10 +147,10 @@ EARS — HIGHEST PRIORITY:
 Long narrow elegant pointed dark-elf ears projecting strongly outward/laterally with only a slight upward angle, fine tapered tips, clearly visible in silhouette but not oversized or vertical.
 
 SIGNATURE SILHOUETTE:
-170 cm dark-elf master assassin; short messy black pixie hair; amber-gold eyes; cool slate-gray skin with muted violet undertone; freckles; long lateral pointed ears; slim lean athletic frame; dark fitted practical assassin gear with a restrained burgundy/oxblood cowl or cloak accent.
+170 cm dark-elf master assassin; short messy black pixie hair; amber-gold eyes; cool slate-gray skin with muted violet undertone; freckles; long lateral pointed ears; slim lean athletic frame; dark fitted practical assassin gear with a restrained burgundy/oxblood cowl or cloak accent; dual knives/daggers.
 
 CLOTHING / GEAR:
-Layered black, charcoal and dark-brown fitted assassin clothing with practical matte leather reinforcement, small belts and buckles, fitted dark trousers, thigh/knee strapping where useful, long bracers, practical gloves, tall quiet fitted boots, and a weathered oxblood/burgundy scarf, cowl or short asymmetrical cloak. Light daggers are appropriate. A compact dark bow and quiver are approved optional field equipment. The three legendary shadow daggers may appear as signature equipment when useful.
+Layered black, charcoal and dark-brown fitted assassin clothing with practical matte leather reinforcement, small belts and buckles, fitted dark trousers, thigh/knee strapping where useful, long bracers, practical gloves, tall quiet fitted boots, and a weathered oxblood/burgundy scarf, cowl or short asymmetrical cloak. She uses a paired set of knives/daggers as dual weapons. The three legendary shadow daggers may appear as signature equipment when useful. No bow and no quiver.
 
 POSE / PRESENCE:
 Economical balanced posture and contained movement. She may crouch on stone, sit with one knee raised, lean against a wall, or stand in profile while watching her surroundings. Relaxed does not mean careless; she should look continuously aware of the space around her.
@@ -158,7 +159,7 @@ RENDERING:
 Cinematic realism, nocturnal or shadow-rich lighting when appropriate, believable skin texture, matte worn leather and cloth, realistic practical hardware, restrained fantasy styling and natural proportions.
 
 NEGATIVE / IDENTITY DRIFT:
-No long glamorous hair; no blonde, silver, bright-red or vivid fantasy hair; no blue or green eyes; no warm human-tan skin; no bright purple skin; no bulky musculature; no exaggerated hourglass body; no giant vertical elf ears; no queenly gown as her default; no ornate heavy plate armour; no glossy fetish-leather redesign; no generic evil-dark-elf-queen redesign; no excessive glowing ornamentation; do not change the face to make an individual image more conventionally glamorous.
+No bow; no quiver; no long glamorous hair; no blonde, silver, bright-red or vivid fantasy hair; no blue or green eyes; no warm human-tan skin; no bright purple skin; no bulky musculature; no exaggerated hourglass body; no giant vertical elf ears; no queenly gown as her default; no ornate heavy plate armour; no glossy fetish-leather redesign; no generic evil-dark-elf-queen redesign; no excessive glowing ornamentation; do not change the face to make an individual image more conventionally glamorous.
 ```
 
 ---
@@ -300,7 +301,7 @@ Do not change her eye colour away from amber-gold. Do not recolour her skin to d
 | Presence | Controlled, still, predatory, fully professional | Alert, curious, less hardened |
 | Default role silhouette | Master assassin / Mistress of Shadows | Apprentice / trainee field operative |
 | Wardrobe palette | Black, charcoal, dark brown, restrained burgundy/oxblood accent | Olive, moss, brown, off-white, dark leather |
-| Gear density | Concealed professional assassin kit; daggers; optional bow/quiver | Travel/scouting/training kit |
+| Gear density | Concealed professional assassin kit; **dual knives/daggers** | Travel/scouting/training kit |
 | Signature weapons | Three legendary shadow daggers when appropriate | No mandatory signature weapon established by this document |
 
 ---
@@ -323,7 +324,7 @@ When generating Umbra and Novi together, apply all of the following:
 ```text
 Create a matched character-reference image of Umbra and Novi standing on the same ground plane in comparable neutral poses and lighting.
 
-Umbra: 170 cm dark-elf master assassin, slim lean athletic build, cool slate-gray / charcoal-gray complexion with a muted violet-mauve undertone, short tousled near-black pixie hair, fine freckles over the nose bridge and upper cheeks, long narrow ears projecting strongly outward/laterally, amber-gold almond eyes, narrow softly angular heart-to-diamond face, high prominent cheekbones, tapered jaw, controlled still predatory presence, dark fitted assassin layers with a restrained burgundy/oxblood cowl or cloak accent and practical shadow-toned gear.
+Umbra: 170 cm dark-elf master assassin, slim lean athletic build, cool slate-gray / charcoal-gray complexion with a muted violet-mauve undertone, short tousled near-black pixie hair, fine freckles over the nose bridge and upper cheeks, long narrow ears projecting strongly outward/laterally, amber-gold almond eyes, narrow softly angular heart-to-diamond face, high prominent cheekbones, tapered jaw, controlled still predatory presence, dark fitted assassin layers with a restrained burgundy/oxblood cowl or cloak accent, practical shadow-toned gear, and dual knives/daggers. No bow or quiver.
 
 Novi: exactly 155 cm and visibly a younger version of Umbra. Preserve Umbra's core facial lineage, same amber-gold eye colour, same complexion family, same lateral ear-geometry family, same short dark messy hair family and freckles. Age-shift the face younger: softer cheeks, gentler jaw, slightly less pronounced cheekbones, more open and reactive expression. Dress Novi in practical muted olive/brown/off-white apprentice-traveler fieldwear with pouches and travel gear.
 
@@ -342,7 +343,6 @@ This visual document establishes appearance only. It does **not** establish, by 
 - identical skills, Classes, levels, equipment or fighting capability;
 - identical tastes, personality, emotional responses or opinions;
 - that Novi owns copies of Umbra's three legendary daggers;
-- that the approved bow/quiver creates or proves any new skill, Class ability, equipment ownership or mechanical capability beyond being visually appropriate field equipment;
 - that either character wears the pictured/default outfit at every moment;
 - exact hidden measurements beyond the stated heights and broad body guidance;
 - a new age number if one is not established elsewhere by higher-authority canon.
@@ -361,4 +361,4 @@ For future image generation and prose visualization:
 4. Apply the shared-lineage and paired-comparison rules here.
 5. Vary scene, clothing, pose, lighting and expression only after identity is preserved.
 
-If a generated result makes Novi look unrelated to Umbra, changes either character's amber-gold eyes, loses the established heights, changes Umbra away from the approved slate-gray/near-black-haired/lateral-eared facial identity, or substitutes generic dark-elf faces, treat that as **visual drift**, not a valid redesign.
+If a generated result makes Novi look unrelated to Umbra, changes either character's amber-gold eyes, loses the established heights, changes Umbra away from the approved slate-gray/near-black-haired/lateral-eared facial identity, gives Umbra a bow or quiver, or substitutes generic dark-elf faces, treat that as **visual drift**, not a valid redesign.
