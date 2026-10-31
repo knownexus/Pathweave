@@ -3,16 +3,16 @@
 schema: pathweave-live-capture-manifest/v2
 canon: ASCENDANT
 capture_root: canons/ASCENDANT/transcripts/live/captures
-next_sequence: 48
-total_captures: 11
-total_messages: 223
+next_sequence: 49
+total_captures: 12
+total_messages: 238
 last_capture:
-  id: CAP-ASC-20261030-000047
-  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261030-000047.md
-  sha256: 2d3dc0bd5b57917dbbbaa07e875ffb1735dd31c5b7129541cb8b2c723def502d
-  message_count: 7
+  id: CAP-ASC-20261031-000048
+  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261031-000048.md
+  sha256: f8cf9a230bb3c2d39f302257443f4f59c465d4fdefc9b500b423f23279840652
+  message_count: 15
   overlap_with_previous: 0
 last_message:
   role: USER
-  starts: "/transcript"
-  ends: "/transcript"
+  starts: "I was curious about how you'd all react if I did something entirely random"
+  ends: "I was curious about how you'd all react if I did something entirely random"
