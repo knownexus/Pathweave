@@ -562,3 +562,7 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 - **LittleMoon** — Phill's Vex-chat nickname for Umbra. (`-003`)
 - **Cheat / Hold'em favours and dares** — blue plaque = dare (100), red = favour (200). (`-004`)
 - **Personalised sevens** — bow (Jake Thayne), lightning (Caleb), crescent (Umbra), fox (Sable). (`-003`)
+
+- **The Three Shadows Case** — failure of three assassins with partial information; founding-era case taught as an analysis exercise (Seris Veyra). (`TX-ASC-20261031-001`)
+- **Showdown bounty** — Phill pays 100 chips per value of the winning hand to anyone who beats him at showdown. (`-001`)
+- **Carriage dare** — a spent dare: Charlie carries Sable for the evening. (`-001`)

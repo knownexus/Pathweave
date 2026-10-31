@@ -57,3 +57,6 @@ All `PROVISIONAL-NAME` entries in `03_` and `04_` (Tamsin Orde, Bryn Calloway, H
 
 ## Additions — ALT-SYNC-20261030-060
 - Arthur and Phill's backstory are known only to Phill, Umbra, Jake Thayne and Caleb. The Court does not know. Charlie's dare is private to the four.
+
+## Additions — ALT-SYNC-20261031-061
+- Eve, Phill, Umbra, Jake Thayne and Caleb know the security-partnership outline. The Court does not yet (no proposal sent).

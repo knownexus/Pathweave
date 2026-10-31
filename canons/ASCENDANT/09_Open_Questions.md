@@ -175,3 +175,8 @@ Like Section 2, this is **not a question Phill can answer**. It is a documented 
 - Does the "vault" prison have a lock the Academy seal affects?
 - What does Arthur's "already breaking out" mean in mechanics?
 - Whether Phill tells the Court or Villy about Arthur.
+
+## Open questions — ALT-SYNC-20261031-061
+- What is the quail egg?
+- Is "Seris Veyra" the Three Shadows lecturer (title unspecified in the timetable)?
+- Does the Court security partnership need Villy's approval or Umbra's office?

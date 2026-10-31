@@ -1508,3 +1508,11 @@ Source: `TX-ASC-20261029-007`–`-012`.
 **Arthur.** First thread; no empathy; sees power as law; considered killing Umbra then Caleb and taking Jake Thayne hostage before relinquishing control; says he is already breaking out. See `character_sheets/current/Arthur_Character_Sheet.md`.
 
 **Umbra.** Warm to Phill's disclosure, firm with Arthur: no repeat experiment until they understand how he gained 50 threads unnoticed. Has Sable on her shoulder.
+
+## 30/31 October late night — Eve, the Court partnership, poker bounty (ALT-SYNC-20261031-061)
+
+**Phill (as Jake).** Handles business by Vex chat between hands: asked Eve to coordinate with Jake Thayne on Court security work, and was told it needs documented, scoped steps. Plays poker generously (a showdown bounty, a bought favour, then giving all 83,000 credits of winnings to Sable). Sets a new surprise: a quail egg taken from storage and watched in silence.
+
+**Eve.** Warm and businesslike: Nevermore partnership (distribution only; Vex Publishing keeps ownership and editorial control); approves the Court security training and penetration testing in principle; prefers documented formal approvals because of the personal connections to the Court's leadership (Umbra). Wants a cake picture.
+
+**Jake Thayne.** Phill's Operations and Risk Director at Vex Inc.; leads the operational side of the Court proposal; says he knows the head of the Court (Villy).

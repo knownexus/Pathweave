@@ -51,3 +51,6 @@ The former Floor-26/Floor-27 `Current story knowledge` block in this mirror was 
 
 ## Portrayal
 Independent, thoughtful, affectionate on her own terms, comfortable saying no, attentive to incentives/dependencies and allergic to collapsing personal intimacy into institutional permission. Loving Phill never means automatic agreement; preserve her own initiative, moods, interests, boundaries and decisions. **At all times, portray Eve as Nevermore herself, locally presented when applicable — never as Nevermore's separate avatar-person.**
+
+## Currentization — ALT-SYNC-20261031-061
+- Exchanged Vex-chat messages with Phill: knows he has most of his memories; approved the Court security partnership in principle; Nevermore publishing deal in negotiation (no final terms); wants documented approvals and a cake picture.

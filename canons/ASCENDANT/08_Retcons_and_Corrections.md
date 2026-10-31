@@ -361,3 +361,7 @@ Portrayal corrections the owner issued in play; the corrected version is control
 - **Sable (owner, `TX-ASC-20261030-002` msgs 0011-0013):** Sable is a living tattoo on Umbra's left shoulder by default; the earlier answer "elsewhere" (`TX-ASC-20261030-001`) is wrong.
 - **Assistant errors (play):** skipped Charlie's turn (`-002` msg 0203, `-003` msg 0078); changed Umbra's Vex icon (fixed to 🌑); leaked OOC information into character knowledge (the asterisk actions in `-004` msg 0012, and the Sim-Jake fight outcome to Umbra in `-004` msg 0078); misjudged a showdown (`-005` msg 0008). Hand counts were accepted by the owner as canon.
 - **Names:** the assistant's labels drift between Jake/Caleb and Charlie/Eli; in public use Charlie and Eli.
+
+## Corrections — ALT-SYNC-20261031-061
+- **Assistant-generated card files:** the poker hand files and SHA commitments live in the chat tool, not this repo. The assistant compressed scenes once (owner: "you have made everything shorter") and misjudged a showdown earlier (`-005`); owner corrected.
+- **Charlie's "I know the head of the Court":** Jake Thayne knows Villy; keep consistent.

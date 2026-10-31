@@ -1700,3 +1700,6 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 
 ## Night — ALT-SYNC-20261030-060
 - Phill carries Umbra back; Sable's tattoo correction; Cheat and Texas Hold'em in the common area; Phill's backstory; Arthur's visit; Charlie loses a dare; the Academy casino idea. (`TX-ASC-20261030-001`–`-005`)
+
+## Late night — ALT-SYNC-20261031-061
+- Casino pitch; Eve's approval of the Court security partnership; poker bounty and big pots; Phill gives 8,300 chips to Sable; Three Shadows lesson briefed; the quail egg. (`TX-ASC-20261030-006`, `TX-ASC-20261031-001`)

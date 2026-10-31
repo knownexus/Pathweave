@@ -781,3 +781,11 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 - **Charlie's lecture dare:** raise his hand and say he needs the toilet in the next lecture.
 - **Academy casino:** Phill may petition for a supervised simulation venue.
 - **Tell notes:** Phill will tell Umbra her eye-tension tell in private.
+
+## Open threads — ALT-SYNC-20261031-061
+- **Quail egg:** purpose unstated; Phill is watching it.
+- **Court security services proposal:** Jake Thayne drafts; Umbra routes; Eve handles commercial structure.
+- **Three Shadows lesson** tomorrow (Seris Veyra; all four on one team) and a partial-information follow-up exercise.
+- **Sable's 8,300 chips** (83,000 credits): a joke or real funds; unresolved.
+- **Phill's favour from Umbra** (200 chips): unclaimed, content unspecified.
+- **Eve's cake picture** after the retirement tea.

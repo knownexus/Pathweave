@@ -147,3 +147,14 @@ The older pending coverage repairs `ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVE
 
 ## ALT-SYNC-20261030-060 — Capture CAP-000046 and "Enable Autotranscript" export indexed and promoted
 **Status:** PARTIAL; no story advancement or checkpoint. Imported `TX-ASC-20261030-001`–`-005`, indexed (chunks 114–118, `ALT-INDEX-20261030-025`…`029`) and promoted to the authority files, mirrors (Phill, Umbra, Jake Thayne, Caleb, Sable; new Arthur), skill sheets, `07b`, Court folder, knowledge guards, provenance map and `00_CURRENT_STATE.md` (endpoint: common-area poker table). Owner Sable correction recorded. **Left PENDING:** coverage repairs only (CAP-000046 reported coverage unknown).
+
+## ALT-INDEX-20261031-001 — Capture CAP-000047: casino proposal structure
+**Status:** MERGED via `ALT-SYNC-20261031-061` (bounded promotion).
+**Source:** `TX-ASC-20261030-006` (callback chunk 119).
+
+## ALT-INDEX-20261031-002 — Eve partnership, poker bounty, Sable, Three Shadows, egg
+**Status:** MERGED via `ALT-SYNC-20261031-061` (bounded promotion).
+**Source:** `TX-ASC-20261031-001` (callback chunk 120).
+
+## ALT-SYNC-20261031-061 — CAP-000047 and "Pathweave Connected" export indexed and promoted
+**Status:** PARTIAL; no story advancement or checkpoint. Indexed `TX-ASC-20261030-006` and `TX-ASC-20261031-001` (chunks 119-120, `ALT-INDEX-20261031-001`/`002`) and promoted to the authority files, mirrors (Phill, Umbra, Jake Thayne, Caleb, Sable, Eve), Court folder, knowledge guards, provenance map and `00_CURRENT_STATE.md` (endpoint: quail egg on the common-area table). **Left PENDING:** coverage repairs only (CAP-000047 coverage unknown).
