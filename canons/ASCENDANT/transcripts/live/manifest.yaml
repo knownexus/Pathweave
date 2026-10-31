@@ -3,16 +3,16 @@
 schema: pathweave-live-capture-manifest/v2
 canon: ASCENDANT
 capture_root: canons/ASCENDANT/transcripts/live/captures
-next_sequence: 51
-total_captures: 14
-total_messages: 272
+next_sequence: 52
+total_captures: 15
+total_messages: 288
 last_capture:
-  id: CAP-ASC-20261031-000050
-  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261031-000050.md
-  sha256: 89b7990bbec099fad0a7584756c385ed25e26ec18d66e96b6030a98b6463adc3
+  id: CAP-ASC-20261031-000051
+  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261031-000051.md
+  sha256: adb309bec39ebbc6f1303a304165c991859660c0ce1be34f064646804026f2ba
   message_count: 16
   overlap_with_previous: 0
 last_message:
-  role: ASSISTANT
-  starts: "*Vi listens through the whole pitch without interrupting. At “fall fowl,” Charlie’s eyes flick toward her, but she ignores him.* Vi: “That would actually work.”"
-  ends: "we’re back to him.” *Charlie adjusts slightly beneath Sable and gives me a wary look.* Charlie: “Right. Second round. Try not to look so pleased with yourself.”"
+  role: USER
+  starts: "((continue))"
+  ends: "((continue))"
