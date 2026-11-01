@@ -3,16 +3,16 @@
 schema: pathweave-live-capture-manifest/v2
 canon: ASCENDANT
 capture_root: canons/ASCENDANT/transcripts/live/captures
-next_sequence: 58
-total_captures: 21
-total_messages: 388
+next_sequence: 59
+total_captures: 22
+total_messages: 398
 last_capture:
-  id: CAP-ASC-20261101-000057
-  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261101-000057.md
-  sha256: 4a224467b3cee7cfb972c54cb2f24e250f52377474b4dc9f982883d0baa2bebb
-  message_count: 3
-  overlap_with_previous: 0
+  id: CAP-ASC-20261101-000058
+  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261101-000058.md
+  sha256: 972fd8d4d8e476925f08302e7d1afd7c78ed08f0a09f6e70dbdbc74766651d07
+  message_count: 11
+  overlap_with_previous: 1
 last_message:
-  role: USER
-  starts: "Nope. It's a new bow *i smile* *i pick up the new bow, test it's grip, test it's draw - significantly stronger then my previous bow. Comfortable, but not easy w"
-  ends: "mfortable, but not easy with my 60k+ strength. I create a target in the distance, then I create an arrow from shadows, Nock it, draw and loose it at the target*"
+  role: ASSISTANT
+  starts: "I’m archiving the exact visible tail only—no checkpoint, no canon merge. I’ll anchor it to the last verified capture so overlap is safe and nothing gets reconst"
+  ends: "hiving the exact visible tail only—no checkpoint, no canon merge. I’ll anchor it to the last verified capture so overlap is safe and nothing gets reconstructed."
