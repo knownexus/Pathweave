@@ -2,12 +2,12 @@
 
 **BRANCH GUARD:** ASCENDANT persistent canon only. Never use this state to update ROOT.
 
-**Current checkpoint:** ALT-CP-20261031-031 — Academy dorm common area — dare game checkpoint after Umbra's nickname dare
-**Latest sync attempt:** `ALT-SYNC-20261101-064` — `PARTIAL` (all discovery entries promoted; coverage repairs remain)  
+**Current checkpoint:** ALT-CP-20261101-032 — soul-space workshop — Troublebug tested and [Inheritance Without Possession] shared
+**Latest sync attempt:** `ALT-SYNC-20261101-073` — `PARTIAL` (current live endpoint durably checkpointed; successor-bow/skill package remains PENDING for full mechanical promotion because the earlier B-grade Race/Bloodline span lacks an exact retained source and B-grade Profession per-level gains are unestablished)  
 **Last complete safe-canon sync:** `ALT-SYNC-20261022-033`  
-**Saved endpoint:** ALT-CP-20261031-031 (after Umbra's nickname dare); **provisional endpoint (sync-derived, NOT a checkpoint):** the end of `TX-ASC-20261101-004`, below.  
-**Scene status:** paused OOC by `[[checkpoint]]`; do not advance the story as part of maintenance.  
-**Transcript capture:** `TX-ASC-20261022-001` (msgs 1–1004) is the exact source to the 22 October corridor endpoint; `TX-ASC-20261022-002` through `TX-ASC-20261101-004` (all indexed, callback chunks to `133`) carry the story after it.
+**Saved endpoint:** ALT-CP-20261101-032.  
+**Scene status:** paused OOC by `[[sync]]`; do not advance the story as part of maintenance.  
+**Transcript capture:** current exact tail is preserved in `CAP-ASC-20261101-000059` at commit `675f8ca8a7aa9ad2122ea9dc7ab8d2a347f8d044`; coverage is **UNKNOWN** with structured gap `GAP-ASC-20261101-001`. The earlier exact craft is in `CAP-ASC-20261101-000057` / `TX-ASC-20261101-005`; bow testing/name continuation is in `CAP-ASC-20261101-000058`. Never reconstruct unavailable wording before their verified boundaries.
 
 ## Names — read before writing any Academy scene
 
@@ -22,66 +22,66 @@ The four covers are the same people, not new characters. Each cover has its own 
 
 - **Dialogue** in public uses the covers. **Narration** may use real names now that Phill knows them, but must never let "Jake" be ambiguous: when both could be meant, write "Charlie (Jake Thayne)" or "Jake (Phill)".
 - Jake Thayne and Caleb are biological brothers; Phill is their chosen brother. **Thread Phill** is Phill's contingency projection, not a separate person.
-- **"Umby"** (Phill's nickname for Umbra) is established and accepted since 16 Oct, re-affirmed 22 Oct; Phill only, private by default; never treat it as new or unconfirmed (`07a`).
-- **Sable** is Phill's shadow-fox creation, Umbra's companion (see her sheet). Charlie and Eli, Lysa, Daren and Keth Varun have met her; Lysa and Daren (trainees, a couple) have also seen Jake's fox form. Public dialogue never uses real names (an assistant lapse on 29 Oct was corrected).
-- Phill chose all four aliases. His guesses about why (Elias from a book antagonist, Vierna because it sounded pretty) are unconfirmed hypotheses.
+- **"Umby"** is Phill's established private nickname for Umbra.
+- **Sable** is Phill's shadow-fox creation and Umbra's companion. Sable remains Jake Thayne's passenger from the carriage dare.
 
-## Exact present endpoint (provisional, after checkpoint ALT-CP-20261031-031)
+## Exact present endpoint — ALT-CP-20261101-032
 
-**When/where:** late night of the day after the Court day; Phill's soul space (reached from the Academy dorms' common area after his private simulated spaces).
+**When/where:** late night of the day after the Court day; Phill's soul-space workshop/range.
 
-**Who:** Phill, Umbra, Jake Thayne, Caleb, Eve, Artemis, Mira, Art.
+**Who:** Phill, Umbra, Jake Thayne, Caleb Thayne, Eve/Nevermore, Artemis, Mira, Art.
 
-Present: Phill (as Jake), Umbra (as Vi), Jake Thayne (Charlie), Caleb (Eli), Eve, Artemis, Mira, Art. Eve appears as Nevermore in a localised form; Eve, Artemis, Mira and Art were invited for Phill's Profession evolution. Sable remains Jake Thayne's passenger (carriage dare).
+Present: Phill, Umbra, Jake Thayne, Caleb, Eve in a localized Nevermore form, Artemis, Mira and Art. This is private soul-space, so use real names rather than Academy covers in dialogue.
 
-**What happened since the dare game:** Caleb completed the hobnob dare by using the sims as furniture; Jake's dare from Caleb (get Phill to voluntarily give him a possession) ended with Phill tossing Jake a cube of iron-man-style nano-armour. In Phill's simulation, Jake learned to fly it and fought simulated C- and B-grade monsters with its true AI (Phill's voice and humour); Phill unlocked **restriction level 0** (adds [Precognative Analysis]). The armour is **[Aegis of the Unseen Horizon]**, Transcendent Path-Bound equipment, **bound to Jake Thayne** (standby form: glove). System: title **[Armourer of the Unbound Path]** (+500 all stats, +30% all stats); Originator effect **[The Craft Does Not Own the Bearer]**; [Crafter of Worthy Prey] reached **Level 350** (B-grade Profession evolution threshold; the scene text "300" was an error); stat sheet reconciled at `ALT-SYNC-20261101-064`. With the others' help Phill chose **[Interface Without Assimilation]** (Divine) as his final C-grade Profession skill, rejecting the signature skill [Craft of the Unbound Becoming] on principle. Evolution accepted; five options listed; Mira, Art, Artemis and Eve favour **[Crafter of Unbound Worth]**.
+### Immediate live sequence
 
-**Pending decision:** Phill's B-grade Profession evolution: [Grand Crafter of the Worthy Hunt] 680, [Architect of Enduring Legacies] 700, [Covenant Artificer of the Unbound] 710, [Artificer of Separate Concord] 710, [Crafter of Unbound Worth] 720. **Do not choose for him.** Race evolution is not triggered.
+- Phill's B-grade Profession is explicitly established by the exact craft source as **[Crafter of Unbound Worth]**. After the successor-bow craft, Phill OOC-corrected that he gained his **first new Profession level**, putting the Profession at **Level 351**. The B-grade Profession's per-level attribute/Free-Point gains have not been established, so do **not** invent or recalculate current numerical stats from this level.
+- `[Perfect Harvest of Worthy Prey]` had been corrected by the earlier rarity audit to **Epic**. During the successor-bow craft it evolved **Epic → Sacred [Inheritance Without Possession]** by guiding a separable legacy directly from the damaged old bow into a compatible successor without first possessing it.
+- `[Inheritance Without Possession]` preserves transferable qualities/principles/affinities/Record-bearing truths/developmental tendencies/unresolved purpose only where they are genuinely separable and compatible. It does **not** copy souls, Paths, skills, identities, ownership, authority, relationships or other inseparable/exclusive Records; it creates neither consent nor compatibility and cannot preserve what no longer exists.
+- The transferred legacy was **Proven Continuity Through Remaking**: authentic continuity can survive genuine repair/reforge/component replacement/development without being anchored to original form. The successor inherits that precedent, not the old bow's identity, hunts, ownership or bearer relationship. The damaged old Mythical bow remains intact, badly damaged, and itself.
+- Phill created a distinct **Sacred, B-grade successor hunting bow** from remaining carapace and silk of the same spider-like Unique Lifeform as the original bow. Phill subsequently named the new bow **Troublebug**. This is separate from Umbra's dare nickname "Troublebug" for Phill.
+- Troublebug's identified traits are **Inherited Legacy — Proven Continuity Through Remaking**, **Living Tension Architecture**, **Separated Conduction**, and **Path-Open Attunement**. It is built for Phill's extreme draw, Shadow/Desolation use and bow/paired-blade transitions, but generates neither affinity and copies no Class skill.
+- Shadow test: the bow's draw was significantly heavier than Phill's old bow and still required genuine effort at his 60k+ effective Strength; it routed supplied Shadow with little visible bleed, reduced informational disturbance, released cleanly, and drove the disposable Shadow arrow through the target into the reinforced backstop without structural damage to the bow.
+- Desolation test: Phill repaired the soul-space target, formed another generic arrow and threaded Desolation into it. Troublebug routed the destructive pressure through its dedicated conduction path; the shot produced a narrow deep channel and local grey-black crumbling rather than the Shadow shot's broad physical throw. The bow did not crack or continue being eaten by residual Desolation; the residue drained from the conduction route with only faint after-vibration.
+- After the tests, Phill grinned and told the group he had upgraded "that stupid epic skill," OOC clarified the first new Profession level, and shared the new skill description. The group read and discussed the Sacred skill. The last spoken line before `[[sync]]` was Jake: **“Epic to Sacred is a hell of an upgrade for a skill you were calling stupid.”**
 
-**Memory state:** unchanged for Phill, Umbra and Caleb: factual and autobiographical memory restored; combat experiential memory sealed. **Jake Thayne's Academy seal was removed by Phill with his approval when he put on the Aegis.** The Aegis AI has no name yet; Jake will be prompted to name it when next activated.
+### Mechanical synchronization boundary
 
-**Commitments (tomorrow):** the Three Shadows lesson (Seris Veyra); Charlie's lecture dare; Vale's tea and Phill's cake; Phill teaches Varun's class (Kobayashi Maru assessment); the Vex Inc. Court proposal; a reverse biscuit dare; a fight with Jake Thayne once combat is unsealed; the pajamas; Villy's timeout box.
+The active chat progressed through additional B-grade Race/Bloodline processing before `CAP-ASC-20261101-000057`, but the exact retained source for that span is not presently available in live GitHub search. Do **not** restore stale C-grade Race facts as though the active chat had not progressed, and do **not** reconstruct the missing Race/Bloodline choices or numerical effects from summaries/model memory. Those details remain PENDING exact-source reconciliation. Likewise, the authoritative stat sheet's numerical attributes are the last exact pre-Level-351 values until the B-grade Profession per-level gains are established.
 
-**Earlier (27-31 Oct, full detail in canon files):** see the Bible and Timeline.
+## Memory state
 
-## Exercise state (partly superseded)
+- Phill, Umbra and Caleb: factual/autobiographical memory restored; combat experiential memories remain sealed.
+- Jake Thayne's Academy seal was removed by Phill with Jake's approval when he put on the Aegis.
+- The Aegis AI is still unnamed; Jake will be prompted to name it when next activated.
 
-- **Superseded in part (`ALT-SYNC-20261030-059`):** that afternoon Phill's restriction changed again (factual and autobiographical memory restored; combat experiential memory still sealed). Earlier **update (`ALT-SYNC-20261029-056`):** Phill re-blocked his own memories the next morning (blocking and separating is his alone; Umbra cannot manipulate memories, but can restore them through the emergency-restoration routes, which is how she released the 27 Oct seal) and is back at the Academy as Jake. He was unsealed from the second Academy day to that morning. Jake, Caleb and Umbra's own skills and instincts remain sealed. Everything below describes the 22 October state.
+## Commitments (tomorrow)
 
-- **Phill knows.** Since the forest episode he knows his real name, that Jake is an alias, the four-way exercise, all four real identities, and that Novi is real. His combat memories, instincts and techniques **remain sealed**.
-- **Continuing by his choice.** The others declared the experiment over after he vanished; restricted Phill then chose to continue at the Academy as himself, with memories still restricted. Covers continue; nobody pretends otherwise in private.
-- **Relearned ability.** He taught himself his connection-movement (teleport) from his own journal in about twenty minutes. It is an inherent trait; the restriction only blocks his perception of it. He can reach a known connection without searching. Uses it freely, including in the dormitories.
-- **Threads** are fully active again: they are his bloodline and how his brain works, not a skill or magic. His threadless obstacle run made him unwell; his second run with threads was clean.
-- **Equipment:** he recovered his black storage ring (catalogued arsenal and journals) from his lockbox at Mira's home.
-- **Consent and restoration:** present consent overrides earlier consent; Umbra, Charlie and Eli each hold an independent restoration route; the restriction is reversible; no fixed duration. Restricted Phill fears restoration would end him and wants to continue as himself. Umbra promised not to restore him merely because she misses Phill, and wants the restoration process re-examined with Charlie and Eli.
-- **Thread Phill:** left in the contingency record by pre-split Phill for a crisis of consent; activated by restricted Phill. Incorporeal; follows mental commands; sees events since activation but not thoughts; no veto; will explain homework but not give answers from sealed experience. Untested: one connection vs reacquisition, Academy wards, long-term stability. Charlie and Eli know a Phill projection exists, not how it was made.
-- **Who knows the truth:** Umbra, Jake Thayne, Caleb, Mira, Novi, Art and Artemis. Academy staff and trainees (including Tessa) know only the covers. Real names were spoken aloud in movement class and Eli once called Charlie "Jake"; no NPC reaction is shown.
-
-## Academy record (22 October)
-
-- **Morning:** kitchen assessment passed (verbal plan, mushrooms and spinach served, rolls baked); the supervisor recommends supervised access to the kitchen coordinator. Until approved, Jake needs a duty chef's permission. His shadows are "on probation": clean utensils and unwashed ingredients only.
-- **Observation class** (unnamed woman instructor, Training Wing): Jake holds the class's joke post; the "cupboard conspiracy"; cookie chain of custody (`C-CoS-186`, storage compartment 118B); trainee **Tomas** (Room 216) in class. The four missed the rest of the morning after Jake vanished.
-- **Movement class** (unnamed instructor): walk-and-turn, partner mirroring (Jake–Vi, Charlie–Eli), obstacle course. Charlie needed four beam attempts; Vi ran clean.
-
-Fuller cover detail: `character_sheets/covers/`.
+- Three Shadows lesson (Seris Veyra).
+- Charlie's lecture dare.
+- Vale's tea and Phill's cake.
+- Phill teaches Varun's class using the Kobayashi Maru assessment.
+- Vex Inc. Court proposal.
+- Reverse biscuit dare.
+- Phill/Jake fight after unsealing combat experience.
+- Matching pajamas.
+- Villy's timeout box.
 
 ## Open threads
 
-- **Court:** formal terms for the Operational Review Associate trial; Arbiter working session; Shadow Adviser designation; aware-shadow working group; Shadownet testing; chess with a senior official; first assignment. Jake Thayne and Caleb know the job and the Court-day abilities, not the Arbiter or Shadow Adviser detail.
-- **Vex Inc. and the Court:** security training and penetration-testing partnership agreed in principle (Eve); Jake Thayne drafts the services proposal; Umbra routes it; the Academy casino is a separate idea (Academy-owned, Vex Inc. advisory).
-- **Phill and Arthur:** Arthur claims he is "already breaking out" and wants control; Phill's containment uses a decoy (256 threads, 50 taken); contingency discussed: Phill would surrender control to save friends; Umbra, Charlie and Eli want no repeat meetings until understood. A casino for the Academy; the lecture dare for Charlie.
-- **Phill:** tomorrow's tea and cake; teaching Varun's class; medic notes with Eli; timeout box; pajamas to make; a fight with Jake Thayne; Umbra's cake; his death check set off extreme warnings.
-- **Academy:** sparring tournament (Saturday 7 November, registration closes Wednesday 4 November); Tessa; old-courtyard markings; kitchen-coordinator approval; Lysa's attraction to Jake (canon; unacknowledged); Adrian Vale.
+- **Court:** formal Operational Review Associate terms; Arbiter working session; Shadow Adviser designation; aware-shadow working group; Shadownet testing; chess with a senior official; first assignment. Jake Thayne and Caleb know the job and Court-day abilities, not the Arbiter/Shadow Adviser detail.
+- **Vex Inc. and Court:** security training / penetration-testing partnership agreed in principle; Jake Thayne drafts the services proposal; Umbra routes it. Academy casino remains separate.
+- **Phill and Arthur:** Arthur's containment/decoy and contingency remain active; Umbra, Jake and Caleb want no repeat meetings until better understood.
+- **Academy:** sparring tournament Saturday 7 November (registration closes Wednesday 4 November); Tessa; old-courtyard markings; kitchen-coordinator approval; Lysa's attraction to Jake (canon; unacknowledged); Adrian Vale.
 - Revenge coalitions against Phill: **Mira + Novi** and **Art + Artemis**; Irish-dance date; recurring cuddle appointment.
+- **Mechanical reconciliation:** exact earlier B-grade Race/Bloodline source; B-grade Profession per-level gains; current post-Level-351 numerical stat reconciliation; full promotion of `ALT-INDEX-20261101-014` and `ALT-CP-20261101-032` into stat/crafting authority and mirrors.
 
 ## Still-open maintenance boundaries
 
-- The coverage-repair gaps (`GAP-ASC-20261018-001`, `-002`, `GAP-ASC-20261019-001`/`-002`, `GAP-ASC-20261021-001`, `GAP-ASC-20261022-001` and the older ones) stay unresolved unless an exact authorized source repairs them; never reconstruct their wording.
-- `TX-ASC-20261022-001` lacks some assistant replies; do not reconstruct them.
-- The Court, courtyard and medical-wing detail was drawn from transcripts, not a live checkpoint; the last message may differ from the chat.
-- `CAP-ASC-20261025-000043`'s receipt reports partial coverage and overlaps `TX-ASC-20261025-007`; the export is the fuller source.
-- The semantic-index backlog is empty.
+- Historical coverage repairs remain unresolved unless an exact authorized source repairs them; never reconstruct missing literal wording.
+- `GAP-ASC-20261101-001` remains open for the unverified CAP57→CAP59 visible-tail boundary. A verified partial/unknown capture protects its exact span but does not prove the earlier boundary.
+- The earlier B-grade Race/Bloodline span is not to be reconstructed from generated summaries.
 
 ## Resume instruction
 
-Resume in Phill's soul space: five B-grade Profession evolutions are on offer, Eve, Artemis, Mira and Art have given their views, and the choice is Phill's. The saved checkpoint (ALT-CP-20261031-031) is earlier; this endpoint was derived from transcripts, not saved from the live chat: if the chat shows a later point, trust the chat and run `[[checkpoint]]`.
+Resume in Phill's soul-space workshop immediately after Jake's line about the Epic→Sacred upgrade. `[[sync]]` is OOC only and did not advance the scene. Troublebug is in Phill's possession; the old bow remains intact and damaged. Do not recap unless asked.

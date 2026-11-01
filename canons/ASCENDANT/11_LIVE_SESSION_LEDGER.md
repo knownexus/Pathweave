@@ -4,22 +4,23 @@
 
 **Legacy naming note:** this canon was named `ALT` before 2026-10-10. Historical checkpoint/sync/coverage IDs retain their original prefixes.
 
-**Ledger rotation note (latest):** exact ledger entries `ALT-CP-20261022-030`, `ALT-INDEX-20261025-023`…`ALT-INDEX-20261027-012` and `ALT-SYNC-20261025-039`…`ALT-SYNC-20261027-055` are preserved verbatim at `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261027-055.md`. Earlier rotations: exact ledger content through `ALT-SYNC-20261025-039`, including the merged `ALT-INDEX-*` discovery entries and `ALT-SYNC-20261021-028`…`038` records, is preserved at `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261025-039.md` (same blob). Earlier rotation:  exact prior active-ledger content through `ALT-SYNC-20261022-033` is preserved at `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_SYNC033.md` (same blob). Earlier archives remain in place. This active ledger carries only the metadata, still-open coverage repairs, PARTIAL sync records and the latest checkpoint/sync.
+**Ledger rotation note (latest):** the exact active ledger as it stood immediately before `ALT-SYNC-20261101-073` is preserved verbatim at `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261101-072_PRE_SYNC.md` using the exact pre-sync blob. Earlier archives remain authoritative for their exact historical spans. This compact active ledger carries current metadata, still-open coverage repairs, unresolved/PENDING checkpoint material and the latest synchronization boundary.
 
 ## Ledger Metadata
 - Branch ID: `ASCENDANT` (legacy ID: `ALT`)
 - Parent fork: ROOT (legacy `MAIN`) at `CP-20261002-004 / SYNC-20261002-003`
-- Last checkpoint ID: `ALT-CP-20261022-030`
+- Last checkpoint ID: `ALT-CP-20261101-032`
 - Last successful **complete** safe-canon sync ID: `ALT-SYNC-20261022-033`
-- Latest sync attempt: `ALT-SYNC-20261030-059` (`PARTIAL — all discovery entries promoted, mirrors and indexes currentized; only coverage repairs remain`)
-- Next checkpoint sequence: `031`
-- Pending/PARTIAL ASCENDANT checkpoints: `0`
-- Pending coverage-repair items tracked by ledger: `10`
-- Pending coverage repairs: `ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVERAGE-REPAIR-20261007-002`, `ALT-COVERAGE-REPAIR-20261011-005`, `ALT-COVERAGE-REPAIR-20261018-010`, `ALT-COVERAGE-REPAIR-20261018-011`, `ALT-COVERAGE-REPAIR-20261018-012`, `ALT-COVERAGE-REPAIR-20261019-013`, `ALT-COVERAGE-REPAIR-20261019-014`, `ALT-COVERAGE-REPAIR-20261021-015`, `ALT-COVERAGE-REPAIR-20261022-016`.
+- Latest sync attempt: `ALT-SYNC-20261101-073` (`PARTIAL — exact live endpoint checkpointed; successor-bow/skill facts preserved PENDING; full mechanics promotion awaits exact Race/Bloodline source and B-grade Profession per-level gains`)
+- Next checkpoint sequence: `033`
+- Pending/PARTIAL ASCENDANT checkpoints: `2` (`ALT-CP-20261031-031`, `ALT-CP-20261101-032`)
+- Pending named coverage-repair items tracked here: `11`
+- Pending named coverage repairs: `ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVERAGE-REPAIR-20261007-002`, `ALT-COVERAGE-REPAIR-20261011-005`, `ALT-COVERAGE-REPAIR-20261018-010`, `ALT-COVERAGE-REPAIR-20261018-011`, `ALT-COVERAGE-REPAIR-20261018-012`, `ALT-COVERAGE-REPAIR-20261019-013`, `ALT-COVERAGE-REPAIR-20261019-014`, `ALT-COVERAGE-REPAIR-20261021-015`, `ALT-COVERAGE-REPAIR-20261022-016`, `ALT-COVERAGE-REPAIR-20261101-017`.
 
 ## Durable prior boundary
-- `ALT-CP-20261022-030 / ALT-SYNC-20261022-033` is the last fully merged safe-canon checkpoint/sync (previously `ALT-CP-20261021-029 / ALT-SYNC-20261022-032`).
-- Merged historical work through `ALT-SYNC-20261022-033` (including `ALT-CP-20261018-023`, the CP026–CP029 checkpoints, the ALT-INDEX entries and `ALT-IMPORT-20261022-001`) is preserved verbatim in `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_SYNC033.md`; earlier work in the older ledger archives.
+- `ALT-CP-20261022-030 / ALT-SYNC-20261022-033` remains the last fully merged safe-canon checkpoint/sync.
+- Exact historical ledger material before this compact live file remains in `ledger_archive/`; the newest pre-sync archive is `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261101-072_PRE_SYNC.md`.
+- PARTIAL sync records `ALT-SYNC-20261029-056` through `ALT-SYNC-20261101-072` remain historical PARTIAL records because their stated coverage-repair boundaries were never converted into false COMPLETE status. See the exact pre-sync archive for their verbatim bodies.
 
 ---
 
@@ -32,7 +33,7 @@ The user explicitly removed the declared sixth shard of the older candidate sour
 ### ALT-COVERAGE-REPAIR-20261018-011 — Part8→Part9 compacted visible-tail gap
 **Status:** `PENDING`.  
 **Structured gap:** `GAP-ASC-20261018-001`.
-Only an exact later export may repair the missing literal span. CP023's compacted glaive/armour/Caleb/family-day facts therefore remain pending.
+Only an exact later export may repair the missing literal span.
 
 ### ALT-COVERAGE-REPAIR-20261018-012 — Part6→Part7 compacted visible-tail gap
 **Status:** `PENDING`.  
@@ -42,226 +43,83 @@ Package `TX-ASC-20261018-003` preserves exact text from the first recoverable me
 ### ALT-COVERAGE-REPAIR-20261019-013 — prior `/transcript` completion-message gap
 **Status:** `PENDING`.  
 **Structured gap:** `GAP-ASC-20261019-001`.
-The exact final assistant completion message at the Part12→13 boundary remains unavailable verbatim. Never reconstruct it from summaries or commit prose.
+The exact final assistant completion message at the Part12→13 boundary remains unavailable verbatim.
 
 ### ALT-COVERAGE-REPAIR-20261019-014 — Part13→Part14 compacted story gap
 **Status:** `PENDING`.  
 **Structured gap:** `GAP-ASC-20261019-002`.
-The unavailable literal span includes the B-grade evolution, form/media experiments, flight/proxy work, race and restaurant arrival. Semantic canon may preserve established facts; literal repair requires exact source.
+The unavailable literal span includes B-grade evolution, form/media experiments, flight/proxy work, race and restaurant arrival. Semantic canon may preserve established facts; literal repair requires exact source.
 
 ### ALT-COVERAGE-REPAIR-20261021-015 — CAP30→CAP31 compacted residential span
 **Status:** `PENDING`.  
 **Structured gap:** `GAP-ASC-20261021-001`.
-CAP30 ends exactly at the `/transcript` progress message while the group is locating residential rooms. CAP31 resumes exactly at Jake's Cookie Assassin note. The missing literal span includes the room-number/room-inspection sequence, nearby trainee introductions and common-room cookie socializing. Semantic continuity is checkpointed; exact dialogue/narration must not be reconstructed.
+The missing literal span includes room-number/room-inspection, nearby trainee introductions and common-room cookie socializing. Exact dialogue/narration must not be reconstructed.
 
 ### ALT-COVERAGE-REPAIR-20261022-016 — CAP25→CAP26 Mira-fight span
 **Status:** `PENDING`.  
 **Structured gap:** `GAP-ASC-20261022-001`.
-`TX-ASC-20261020-006` opens mid-fight, so the opening and body of Mira's circle-boundary fight (`FIGHT-ASC-0185`) are not in the retained transcript. Only an exact later export may repair it.
+`TX-ASC-20261020-006` opens mid-fight. Only an exact later export may repair the opening/body of the fight.
 
-The older pending coverage repairs `ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVERAGE-REPAIR-20261007-002` and `ALT-COVERAGE-REPAIR-20261011-005` remain open in their archived ledger/source records and are still counted above.
+### ALT-COVERAGE-REPAIR-20261101-017 — CAP57→CAP59 boundary unavailable after chat compaction
+**Status:** `PENDING`.  
+**Structured gap:** `GAP-ASC-20261101-001`.
+`CAP-ASC-20261101-000059` was created from the earliest exact retained visible turn after the prior CAP57 boundary receipt/messages were no longer available in chat context. The captured span is exact, but start coverage is UNKNOWN. Never reconstruct any intervening wording from summaries.
+
+The older pending coverage repairs `ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVERAGE-REPAIR-20261007-002` and `ALT-COVERAGE-REPAIR-20261011-005` remain open in archived ledger/source records and are counted above.
 
 ---
 
-## ALT-INDEX-20261029-013 — Last night, marks, Sable, re-block
-**Status:** MERGED via `ALT-SYNC-20261029-056` (bounded promotion).
-**Source:** `TX-ASC-20261029-001` (callback chunk 102).
-
-## ALT-INDEX-20261029-014 — Thread test, breakfast, Sable's court
-**Status:** MERGED via `ALT-SYNC-20261029-056` (bounded promotion).
-**Source:** `TX-ASC-20261029-002` (callback chunk 103).
-
-## ALT-INDEX-20261029-015 — Shared perception, favour, taught class
-**Status:** MERGED via `ALT-SYNC-20261029-056` (bounded promotion).
-**Source:** `TX-ASC-20261029-003` (callback chunk 104).
-
-## ALT-INDEX-20261029-016 — Hypothetical mission, cabinet, cake, book
-**Status:** MERGED via `ALT-SYNC-20261029-056` (bounded promotion).
-**Source:** `TX-ASC-20261029-004` (callback chunk 105).
-
-## ALT-INDEX-20261029-017 — Lunch, decision method, identity correction
-**Status:** MERGED via `ALT-SYNC-20261029-056` (bounded promotion).
-**Source:** `TX-ASC-20261029-005` (callback chunk 106).
-
-## ALT-SYNC-20261029-056 — 29 Oct "Branch · Pathweave refresh" export indexed and promoted
-**Status:** PARTIAL; no story advancement or checkpoint. Imported `TX-ASC-20261029-001`–`-005` (607 msgs), indexed them (chunks 102–106, `ALT-INDEX-20261029-013`…`017`) and promoted them to the Character Bible, stat sheet, Relationship Map, Timeline, Open Threads, Retcons, Open Questions, glossary, character mirrors (Phill, Umbra, Jake Thayne, Caleb; new Sable, Keth Varun, Lysa and Daren), covers, skill sheets, `07b`, the Court folder, the Academy reference and `00_CURRENT_STATE.md` (provisional endpoint: lunch in the dining hall). Owner ruling recorded: Umbra cannot manipulate memories (stale lines marked). **Left PENDING:** coverage repairs only.
-
-## ALT-INDEX-20261029-018 — Vex Inc, Vex-chat invites, start of Response to Compromise
-**Status:** MERGED via `ALT-SYNC-20261029-057` (bounded promotion).
-**Source:** `TX-ASC-20261029-006` (callback chunk 107).
-
-## ALT-SYNC-20261029-057 — Owner corrections and the sixth 29 Oct package
-**Status:** PARTIAL; no story advancement or checkpoint. Imported `TX-ASC-20261029-006` (14 msgs, chunk 107, `ALT-INDEX-20261029-018`) and promoted it. Applied owner corrections: Umbra cannot manipulate memories but restores them via the emergency-restoration routes (so the 27 Oct release by Umbra stands; the earlier "Corrected" markers reworded); Lysa's attraction to Jake is canon again; the Reasoning Under Uncertainty instructor is **Keth Varun**, not the assistant's "Professor Aldren Vale" (renamed throughout, sheet renamed `Keth_Varun_Character_Sheet.md`); Charlie and Eli's knowledge of the job confirmed. **Left PENDING:** coverage repairs only.
-
-## ALT-SYNC-20261029-058 — ledger rotation
-**Status:** PARTIAL; no story advancement. Rotated the merged `ALT-CP-20261022-030`, `ALT-INDEX-20261025-023`…`ALT-INDEX-20261027-012` and `ALT-SYNC-20261025-039`…`ALT-SYNC-20261027-055` entries to `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261027-055.md` (verbatim). ASCENDANT startup core set 149,278 → about 133,000 bytes. **Left PENDING:** coverage repairs only.
-
-## ALT-INDEX-20261030-019 — Response to Compromise: missing observer exercise
-**Status:** MERGED via `ALT-SYNC-20261030-059` (bounded promotion).
-**Source:** `TX-ASC-20261029-007` (callback chunk 108).
-
-## ALT-INDEX-20261030-020 — Role-swap exercise, changed restriction, Court-day disclosures
-**Status:** MERGED via `ALT-SYNC-20261030-059` (bounded promotion).
-**Source:** `TX-ASC-20261029-008` (callback chunk 109).
-
-## ALT-INDEX-20261030-021 — Spiritual pressure, thread loan, duel replay, mind access
-**Status:** MERGED via `ALT-SYNC-20261030-059` (bounded promotion).
-**Source:** `TX-ASC-20261029-009` (callback chunk 110).
-
-## ALT-INDEX-20261030-022 — Causal event copying, cost and death checks
-**Status:** MERGED via `ALT-SYNC-20261030-059` (bounded promotion).
-**Source:** `TX-ASC-20261029-010` (callback chunk 111).
-
-## ALT-INDEX-20261030-023 — Evening run, pajamas, Vex chat
-**Status:** MERGED via `ALT-SYNC-20261030-059` (bounded promotion).
-**Source:** `TX-ASC-20261029-011` (callback chunk 112).
-
-## ALT-INDEX-20261030-024 — Vex-chat kiss delivery and unanswered inputs
-**Status:** MERGED via `ALT-SYNC-20261030-059` (bounded promotion).
-**Source:** `TX-ASC-20261029-012` (callback chunk 113).
-
-## ALT-SYNC-20261030-059 — "Refresh story position" export indexed and promoted
-**Status:** PARTIAL; no story advancement or checkpoint. The owner supplied a JSON export (6 parts, 606 messages); converted to the usual message format (raw JSON preserved in `transcript_archive/source_imports/2026-10-29/`), imported as `TX-ASC-20261029-007`–`-012`, indexed (chunks 108–113, `ALT-INDEX-20261030-019`…`024`) and promoted to the authority files, mirrors (Phill, Umbra, Jake Thayne, Caleb; new Teren Voss), covers, skill sheets, `07b`, the Court folder, the Academy reference, knowledge guards, provenance map and `00_CURRENT_STATE.md` (provisional endpoint: evening run). **Left PENDING:** coverage repairs only.
-## ALT-SYNC-20261029-059 — owner ruling and crafting reference
-**Status:** PARTIAL; no story advancement. Owner ruling (29 Oct): Bruce's equipment line was made off-screen; recorded in Open Threads (now RESOLVED), Resolved Threads and Character Bible notes. Owner correction to a chat summary only (canon was already right): Art's bespoke bow was made by an unnamed bowyer, commissioned and paid for by Mira and Jake Thayne; Phill did not make it. `reference/Phill_Crafting_Projects.md` (owner-committed) is the crafting/writing reference; `00h` §3 step 5 now keeps it current. **Left PENDING:** coverage repairs only.
-
-## ALT-INDEX-20261030-025 — Capture CAP-000046: Sable question
-**Status:** MERGED via `ALT-SYNC-20261030-060` (bounded promotion).
-**Source:** `TX-ASC-20261030-001` (callback chunk 114).
-
-## ALT-INDEX-20261030-026 — Carry back, Sable correction, Cheat game
-**Status:** MERGED via `ALT-SYNC-20261030-060` (bounded promotion).
-**Source:** `TX-ASC-20261030-002` (callback chunk 115).
-
-## ALT-INDEX-20261030-027 — Personalised sevens, LittleMoon, backstory and Arthur
-**Status:** MERGED via `ALT-SYNC-20261030-060` (bounded promotion).
-**Source:** `TX-ASC-20261030-003` (callback chunk 116).
-
-## ALT-INDEX-20261030-028 — Arthur containment, history, poker setup
-**Status:** MERGED via `ALT-SYNC-20261030-060` (bounded promotion).
-**Source:** `TX-ASC-20261030-004` (callback chunk 117).
-
-## ALT-INDEX-20261030-029 — Poker night, Vex Casinos, Academy casino idea
-**Status:** MERGED via `ALT-SYNC-20261030-060` (bounded promotion).
-**Source:** `TX-ASC-20261030-005` (callback chunk 118).
-
-## ALT-SYNC-20261030-060 — Capture CAP-000046 and "Enable Autotranscript" export indexed and promoted
-**Status:** PARTIAL; no story advancement or checkpoint. Imported `TX-ASC-20261030-001`–`-005`, indexed (chunks 114–118, `ALT-INDEX-20261030-025`…`029`) and promoted to the authority files, mirrors (Phill, Umbra, Jake Thayne, Caleb, Sable; new Arthur), skill sheets, `07b`, Court folder, knowledge guards, provenance map and `00_CURRENT_STATE.md` (endpoint: common-area poker table). Owner Sable correction recorded. **Left PENDING:** coverage repairs only (CAP-000046 reported coverage unknown).
-
-## ALT-INDEX-20261031-001 — Capture CAP-000047: casino proposal structure
-**Status:** MERGED via `ALT-SYNC-20261031-061` (bounded promotion).
-**Source:** `TX-ASC-20261030-006` (callback chunk 119).
-
-## ALT-INDEX-20261031-002 — Eve partnership, poker bounty, Sable, Three Shadows, egg
-**Status:** MERGED via `ALT-SYNC-20261031-061` (bounded promotion).
-**Source:** `TX-ASC-20261031-001` (callback chunk 120).
-
-## ALT-SYNC-20261031-061 — CAP-000047 and "Pathweave Connected" export indexed and promoted
-**Status:** PARTIAL; no story advancement or checkpoint. Indexed `TX-ASC-20261030-006` and `TX-ASC-20261031-001` (chunks 119-120, `ALT-INDEX-20261031-001`/`002`) and promoted to the authority files, mirrors (Phill, Umbra, Jake Thayne, Caleb, Sable, Eve), Court folder, knowledge guards, provenance map and `00_CURRENT_STATE.md` (endpoint: quail egg on the common-area table). **Left PENDING:** coverage repairs only (CAP-000047 coverage unknown).
-
-
 ## ALT-CP-20261031-031 — Academy dorm common area — dare game checkpoint after Umbra's nickname dare
-**Status:** PENDING
-**Checkpoint request:** checkpoint-20261031-daregame-001
-**Recorded:** 2026-10-31T16:44:30.102Z
-**Capture:** CAP-ASC-20261031-000054 — canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261031-000054.md at 0d2ada1c2dc57ccc6b806812c42260189e39b157
-**Transcript coverage:** UNKNOWN — GAP-ASC-20261031-001
+**Status:** PENDING (historical checkpoint; later exact sources and `ALT-SYNC-20261101-062` promoted much of this span, but this checkpoint has not been reclassified wholesale because its original UNKNOWN-coverage provenance must remain explicit).
+**Capture:** `CAP-ASC-20261031-000054`; original exact body preserved in the pre-sync ledger archive.
+**Key retained facts:** corrected dare order Caleb → Jake Thayne → Phill → Umbra → Caleb; Jake's sincere insult-first compliment to Phill; Phill's deliberately bad Academy-rule sales dare; Umbra's dare nicknames Troublebug/Foxling/Button/Shadelet. The provisional endpoint from this checkpoint is superseded by later live play.
 
-- [correction] The live dare-game turn order is explicitly corrected to Caleb → Jake Thayne → Phill → Umbra → Caleb. Earlier assistant attempts to advance the wrong participant are not the controlling order. (capture messages 1, 2, 7, 8) | affected targets: canons/ASCENDANT/00_CURRENT_STATE.md
-- [scene] Caleb's dare to Jake Thayne was completed: Jake had to give Phill a sincere compliment whose first half sounded insulting. Jake called Phill “one of the most irritating people I know” and then explained that Phill notices things Jake would rather get away with, remembers things Jake would rather he forgot, cares enough to call him on both, and is a very good friend. (capture messages 4, 5, 6) | affected targets: canons/ASCENDANT/03_Relationship_Map.md, canons/ASCENDANT/character_sheets/current/Jake_Thayne_Character_Sheet.md
-- [scene] Jake Thayne's dare to Phill was completed: Phill had to sell an obviously bad Academy rule. Phill proposed that trainees late to a lecture must spend one of the next day's kitchen shifts peeling, cleaning or carrying things; his stated pitch was that it would be funny, the likely affected members of the group would not care, and the kitchen gets help. Jake marked it complete. (capture messages 8, 9, 10, 11, 12, 13, 14, 15, 16) | affected targets: canons/ASCENDANT/00_CURRENT_STATE.md
-- [scene] Phill dared Umbra to invent a new cute nickname for everyone, including herself, with no existing nickname allowed. Umbra chose Troublebug for Phill, Foxling for Jake Thayne, Button for Caleb, and Shadelet for herself. Phill responded, “I love it.” These are established outputs of the dare; the capture does not by itself establish permanent everyday usage beyond the scene. (capture messages 17, 18, 19) | affected targets: canons/ASCENDANT/00_CURRENT_STATE.md, canons/ASCENDANT/character_sheets/current/Umbra_Character_Sheet.md, canons/ASCENDANT/character_sheets/current/Jake_Thayne_Character_Sheet.md, canons/ASCENDANT/character_sheets/current/Caleb_Thayne_Character_Sheet.md, canons/ASCENDANT/character_sheets/current/Phill_Character_Sheet.md
-- [scene] Checkpoint endpoint: paused immediately after Phill says he loves Umbra's nickname set. By the corrected circuit, Umbra is next and should dare Caleb. (capture messages 1, 2, 17, 18, 19) | affected targets: canons/ASCENDANT/00_CURRENT_STATE.md
-- [uncertainty] Transcript coverage before the earliest retained exact message is unverified after compaction. The checkpoint capture is UNKNOWN coverage; missing earlier wording must be repaired from exact source if available and must never be reconstructed. (capture messages 1) | affected targets: canons/ASCENDANT/00_CURRENT_STATE.md
-
-## ALT-INDEX-20261101-001 — CAP-000048 egg put away
-**Status:** MERGED via `ALT-SYNC-20261101-062` (bounded promotion).
-**Source:** `TX-ASC-20261031-002` (callback chunk 121).
-
-## ALT-INDEX-20261101-002 — CAP-000049 dare rules
-**Status:** MERGED via `ALT-SYNC-20261101-062` (bounded promotion).
-**Source:** `TX-ASC-20261031-003` (callback chunk 122).
-
-## ALT-INDEX-20261101-003 — CAP-000050 duck defence simulation
-**Status:** MERGED via `ALT-SYNC-20261101-062` (bounded promotion).
-**Source:** `TX-ASC-20261031-004` (callback chunk 123).
-
-## ALT-INDEX-20261101-004 — CAP-000051 waterfowl procedure
-**Status:** MERGED via `ALT-SYNC-20261101-062` (bounded promotion).
-**Source:** `TX-ASC-20261031-005` (callback chunk 124).
-
-## ALT-INDEX-20261101-005 — CAP-000052 archive guard and breakfast rule
-**Status:** MERGED via `ALT-SYNC-20261101-062` (bounded promotion).
-**Source:** `TX-ASC-20261031-006` (callback chunk 125).
-
-## ALT-INDEX-20261101-006 — CAP-000053 gala and symposium
-**Status:** MERGED via `ALT-SYNC-20261101-062` (bounded promotion).
-**Source:** `TX-ASC-20261031-007` (callback chunk 126).
-
-## ALT-INDEX-20261101-007 — CAP-000054 turn order and nicknames
-**Status:** MERGED via `ALT-SYNC-20261101-062` (bounded promotion).
-**Source:** `TX-ASC-20261031-008` (callback chunk 127).
-
-## ALT-INDEX-20261101-008 — CAP-000055 refresh and Vex nicknames
-**Status:** MERGED via `ALT-SYNC-20261101-062` (bounded promotion).
-**Source:** `TX-ASC-20261031-009` (callback chunk 128).
-
-## ALT-INDEX-20261101-009 — CAP-000056 chip tower and apprentice dismissal
-**Status:** MERGED via `ALT-SYNC-20261101-062` (bounded promotion).
-**Source:** `TX-ASC-20261031-010` (callback chunk 129).
-
-## ALT-INDEX-20261101-010 — Dare game export part 1
-**Status:** MERGED via `ALT-SYNC-20261101-062` (bounded promotion).
-**Source:** `TX-ASC-20261101-001` (callback chunk 130).
-
-## ALT-INDEX-20261101-011 — Kobayashi Maru and biscuit fortress
-**Status:** MERGED via `ALT-SYNC-20261101-062` (bounded promotion).
-**Source:** `TX-ASC-20261101-002` (callback chunk 131).
-
-## ALT-SYNC-20261101-062 — Dare-game captures and "Pathweave ready" export indexed and promoted
-**Status:** PARTIAL; no story advancement or checkpoint (the live checkpoint ALT-CP-20261031-031 is earlier than the provisional endpoint). Indexed `TX-ASC-20261031-002`–`-010` (CAP-000048…056) and `TX-ASC-20261101-001`/`-002` (owner export) into chunks 121–131 (`ALT-INDEX-20261101-001`…`011`); promoted to authority files, mirrors, Court folder, guards, provenance map and `00_CURRENT_STATE.md` (endpoint: biscuit fortress). `GAP-ASC-20261031-001` repaired by the owner export. **Left PENDING:** coverage repairs only.
-
-## ALT-INDEX-20261101-012 — Hobnob dare ends, Aegis created and bound, final skill options
-**Status:** MERGED via `ALT-SYNC-20261101-063` (bounded promotion).
-**Source:** `TX-ASC-20261101-003` (callback chunk 132).
-
-## ALT-INDEX-20261101-013 — Interface Without Assimilation chosen; five B-grade options
-**Status:** MERGED via `ALT-SYNC-20261101-063` (bounded promotion).
-**Source:** `TX-ASC-20261101-004` (callback chunk 133).
-
-## ALT-SYNC-20261101-063 — "Pathweave Status" export indexed and promoted
-**Status:** PARTIAL; no story advancement or checkpoint. Imported `TX-ASC-20261101-003`/`-004` (filename order fixed so part 1 precedes part 2), indexed (chunks 132-133, `ALT-INDEX-20261101-012`/`013`), promoted to authority files, mirrors, `07b`, crafting reference, guards, provenance map and `00_CURRENT_STATE.md` (endpoint: pending B-grade Profession choice). **Left PENDING:** coverage repairs only; Profession level conflict (300 vs 343) logged in `08`/`09`.
-
-## ALT-SYNC-20261101-064 — Owner corrections and Phill stat reconciliation
-**Status:** PARTIAL; no story advancement. Owner corrections (1 Nov): Profession reached 350, not 300; the Aegis AI is unnamed (Jake names it on next activation); Jake Thayne's Academy seal was removed by Phill with his approval. Phill's stat sheet reconciled (Race 346 / Class 350 / Profession 350; total 506,895; 2,320 Free Points unspent; new title [Armourer of the Unbound Path]).
-
-## ALT-SYNC-20261101-065 — Free Point allocation
-**Status:** PARTIAL; no story advancement. Owner-requested: Phill's 2,320 Free Points allocated to the lowest stats using the stat percentage titles: +1,979 Vitality, +341 Toughness. Totals: native 511,384; effective 571,601; Health 462,640.
-
-## ALT-SYNC-20261101-066 — Free Point allocation revised against effective stats
-**Status:** PARTIAL; no story advancement. Owner-requested: stats now shown with a separate equipment column; allocation redone on effective (native + equipment) values, so all 2,320 Free Points go to Vitality. Native 511,419; effective 571,636; Health 469,290.
-
-## ALT-SYNC-20261101-067 — Equipment points redistributed for parity
-**Status:** PARTIAL; no story advancement. Owner-requested: the +60,217 equipment attributes were redistributed to level the lowest effective stats (Vitality had received 0); effective total unchanged at 571,636.
-
-## ALT-SYNC-20261101-068 — Phill stat sheet reorganised
-**Status:** PARTIAL; no story advancement. `02_Phill_Stat_Sheet.md` now opens with Part A, a one-page current quick reference (levels, attributes with native/equipment/effective columns, titles with numbers, skills, equipment, pending items, section index); the old header notes moved to §1.13. No values changed.
-
-## ALT-SYNC-20261101-069 — Phill stat sheet history archived
-**Status:** PARTIAL; no story advancement. The chronological log and older live syncs (old Section 2 through ALT-SYNC-20261012-013) moved verbatim to `reference/Phill_Stat_Sheet_History.md`; `02_Phill_Stat_Sheet.md` keeps Part A, Section 1 and the later addenda. No values changed.
-
-## ALT-SYNC-20261101-070 — System profiles for the main group
-**Status:** PARTIAL; no story advancement. Owner-requested review: new `character_sheets/system_profiles/` with levels, attributes, titles, skills and equipment. Jake Thayne from his canon level-349 status (Primal Hunter Ch. 1269) plus story changes ([Hubris], the Aegis, upgraded [Arcane Powershot] and [Protean Arrow of Avaricious Horizons], [Long-Suffering Companion]); Caleb and Miranda from canon at the matching time; Mira, Art, Blue, Billy, Morenaga and Arnold's numbers invented at peak C-grade; gods and Eve get canon/story facts only, no stats. Sources marked [C]/[S]/[I] in each file.
-
-## ALT-SYNC-20261101-071 — Phill's creations consolidated
-**Status:** PARTIAL; no story advancement. `reference/Phill_Crafting_Projects.md` rebuilt as the single list of Phill's creations and projects (quick index; own gear; items for others with rarities and features; living creations; devices; tattoos and gifts; scenarios; projects in progress; books; not-his; rewards held), drawn from existing canon only.
-
-## ALT-SYNC-20261101-072 — State roster format fix
-**Status:** PARTIAL; no story advancement. `00_CURRENT_STATE.md` endpoint now has an explicit `**When/where:**` line, a `**Who:**` roster and a `Present:` list of participants only, so the `[[start]]` scene-context gate (which returned `SCENE_UNRESOLVED`) can resolve them. No canon changed.
-
+---
 
 ## ALT-INDEX-20261101-014 — Sacred successor bow and direct legacy inheritance
-**Status:** PENDING discovery only; `TX-ASC-20261101-005` msgs 0001–0003 fully indexed; no canon promotion or story advancement.
-**Source:** `TX-ASC-20261101-005` shard-001 msgs 0001–0003, capture `CAP-ASC-20261101-000057` (2026-11-01). Callback `134_ASCENDANT_20261101_Successor_Bow_and_Inheritance_Without_Possession.md`.
-**Observations:** User requests a B-grade successor to Phill's damaged Mythical signature bow from spare carapace and silk of the same spider-like Unique Lifeform, informed by new B-grade Class [Relentless Hunter of the Living Principle], Profession [Crafter of Unbound Worth], Shadow/Desolation and existing skills, with no invented materials. Assistant explicitly corrects starting [Perfect Harvest of Worthy Prey] rarity to **Epic** following an earlier rarity audit, despite the user's Ancient premise. The narrated craft produces a **new, distinct Sacred B-grade bow**, using the spare materials and the old bow's Record precedent, not replacing the old bow's identity or copying its hunts. The original damaged bow remains intact. The transferable precedent is 'Proven Continuity Through Remaking'; a direct old-bow → successor transfer is achieved with [Perfect Harvest of Worthy Prey] doing the conceptual act, evolving **Epic → Sacred [Inheritance Without Possession]**. Assistant supplies skill scope/limits and the new bow's identified traits: Inherited Legacy—Proven Continuity Through Remaking; Living Tension Architecture; Separated Conduction; Path-Open Attunement. Bow is explicitly **unnamed** at this endpoint, and Jake remarks it is not a repair. Phill replies 'Nope. It's a new bow' and picks it up, draws with 60k+ Strength, creates a distant target and Shadow arrow and releases a test shot. **The shot's result is not shown in this package.** Do not infer later naming, additional test results, or consume the old bow. Before promotion reconcile with newer live state, stat sheet, skill audit and any subsequent captures; exact skill and equipment values must follow authoritative stat sheet.
-**Target hints:** `02_Phill_Stat_Sheet.md` skills/equipment and rarity; `reference/Phill_Crafting_Projects.md`; active current state/ledger; crafting mechanics and bow lineage; verify later messages before concluding tests or name.
+**Status:** PENDING discovery; source package fully indexed, but full mechanical/crafting promotion remains incomplete.
+**Source:** `TX-ASC-20261101-005` shard-001 msgs 0001–0003, exact capture `CAP-ASC-20261101-000057`; callback `134_ASCENDANT_20261101_Successor_Bow_and_Inheritance_Without_Possession.md`.
+
+**Safe exact observations retained:**
+- Phill explicitly works from his current B-grade Class `[Relentless Hunter of the Living Principle]` and newly evolved B-grade Profession `[Crafter of Unbound Worth]`.
+- Same-source spare carapace and spider silk from the Unique Lifeform that supplied the original signature bow are used; no invented rare material is introduced.
+- The damaged old Mythical bow is a conceptual/Record source, remains intact and distinct, and is not consumed or stripped of identity/history.
+- `[Perfect Harvest of Worthy Prey]` is corrected to **Epic** following the preceding rarity audit and evolves **Epic → Sacred [Inheritance Without Possession]**.
+- The transferable legacy is **Proven Continuity Through Remaking**: precedent that genuine remaking can preserve authentic continuity without original-form fixation. The successor inherits the precedent, not the old bow's identity, history, ownership or bearer relationship.
+- The new bow is a distinct **Sacred B-grade successor hunting bow** with traits **Inherited Legacy — Proven Continuity Through Remaking**, **Living Tension Architecture**, **Separated Conduction**, and **Path-Open Attunement**.
+- `[Inheritance Without Possession]` can guide sufficiently established/separable legacy into a compatible successor without first possessing it; souls, Paths, skills, identities, ownership, authority, relationships and other inseparable/exclusive Records cannot be copied merely because valuable; the skill creates neither consent nor compatibility.
+
+**Still required before MERGED:** update `02_Phill_Stat_Sheet.md`, `reference/Phill_Crafting_Projects.md`, appropriate mechanics reference/mirrors, and reconcile against the exact earlier B-grade Race/Bloodline progression source plus the first B-grade Profession level.
+
+---
+
+## ALT-CP-20261101-032 — soul-space workshop — Troublebug tested and [Inheritance Without Possession] shared
+**Status:** PENDING
+**Checkpoint request:** sync-20261101-live-checkpoint-032
+**Recorded:** 2026-11-01 (during explicit `[[sync]]`)
+**Captures:** `CAP-ASC-20261101-000057` (craft); `CAP-ASC-20261101-000058` (tests/name); `CAP-ASC-20261101-000059` (latest retained tail, commit `675f8ca8a7aa9ad2122ea9dc7ab8d2a347f8d044`).
+**Transcript coverage:** latest capture UNKNOWN — `GAP-ASC-20261101-001`; CAP57's earlier start boundary was also not available after chat compaction. Exact captured spans are authoritative for their text; missing spans must not be reconstructed.
+
+- [mechanics] The exact craft source establishes Phill's B-grade Profession as `[Crafter of Unbound Worth]`. In the latest user turn before sync Phill explicitly states OOC that he gained his **first new Profession level** after the evolution; Profession is therefore **Level 351**. B-grade Profession per-level attribute/Free-Point gains are not established, so numeric stats are not recalculated. | targets: `02_Phill_Stat_Sheet.md`, `character_sheets/current/Phill_Character_Sheet.md`, `00_CURRENT_STATE.md`
+- [mechanics] `[Perfect Harvest of Worthy Prey]` (Epic after rarity audit) evolved to **[Inheritance Without Possession] (Sacred)**. Exact scope/limits are sourced by CAP57/TX-005: separable compatible legacy may pass without possession; inseparable/exclusive soul/Path/skill/identity/ownership/authority/relationship Records are not copyable by worth alone; no consent/compatibility is created. | targets: `02_Phill_Stat_Sheet.md`, `07b_Mechanics_Reference.md`, `character_sheets/current/Phill_Character_Sheet.md`
+- [mechanics/equipment] The new **Sacred B-grade** successor bow is distinct from the damaged old bow, shares the original Unique-Lifeform material lineage, and carries the transferred precedent **Proven Continuity Through Remaking**. The old bow remains intact, badly damaged and itself. | targets: `02_Phill_Stat_Sheet.md`, `reference/Phill_Crafting_Projects.md`
+- [equipment] Phill names the new bow **Troublebug**. Its established traits are Inherited Legacy — Proven Continuity Through Remaking; Living Tension Architecture; Separated Conduction; Path-Open Attunement. The bow generates neither Shadow nor Desolation and copies no Class skill. | targets: `02_Phill_Stat_Sheet.md`, `reference/Phill_Crafting_Projects.md`, `character_sheets/current/Phill_Character_Sheet.md`
+- [scene/mechanics] Shadow test: markedly heavier draw than the prior bow, still genuine effort at Phill's 60k+ effective Strength; clean Shadow routing, reduced disturbance, centre hit through target into reinforced backstop, no structural failure. Desolation test: generic Desolation-threaded arrow routed down dedicated conduction path; narrow deep destructive channel/local crumbling; no continued self-eating/cracks in bow; residue drains with faint after-vibration. | targets: `00_CURRENT_STATE.md`, `reference/Phill_Crafting_Projects.md`
+- [scene] Endpoint: Phill grins that he upgraded “that stupid epic skill,” OOC clarifies the first new Profession level, shares the Sacred description, and the group discusses it. Last line before `[[sync]]`: Jake says, “Epic to Sacred is a hell of an upgrade for a skill you were calling stupid.” | target: `00_CURRENT_STATE.md`
+- [uncertainty] The active conversation progressed through additional B-grade Race/Bloodline processing before CAP57, but an exact retained source for that span is not currently searchable in live GitHub. Do not regress the story to stale pre-evolution Race state, and do not reconstruct the missing Race/Bloodline choices/effects from generated summaries. | targets: `02_Phill_Stat_Sheet.md`, `00_CURRENT_STATE.md`, `11_LIVE_SESSION_LEDGER.md`
+
+---
+
+## ALT-SYNC-20261101-073 — live evolution/craft checkpoint and bounded synchronization
+**Status:** PARTIAL; no story advancement.
+
+**Actions completed:**
+- Verified live ASCENDANT authority and latest main before write.
+- Captured the exact retained visible tail as `CAP-ASC-20261101-000059`; coverage is UNKNOWN and `GAP-ASC-20261101-001` remains explicit.
+- Reopened exact sources `CAP-ASC-20261101-000057`, `CAP-ASC-20261101-000058`, `TX-ASC-20261101-004` and `TX-ASC-20261101-005` as available; did not reconstruct the missing pre-CAP57 evolution span.
+- Wrote the current live endpoint into `00_CURRENT_STATE.md` as `ALT-CP-20261101-032`, including Profession 351, Sacred `[Inheritance Without Possession]`, Troublebug's established identity/traits/tests, and the exact pause point.
+- Rotated the oversized live ledger by preserving the exact pre-sync blob at `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261101-072_PRE_SYNC.md` and compacting the active ledger around unresolved/PENDING work.
+
+**Not marked MERGED:** `ALT-INDEX-20261101-014` and `ALT-CP-20261101-032` remain PENDING because the authoritative mechanical bundle has not yet been fully reconciled into `02_Phill_Stat_Sheet.md`, the crafting reference and mirrors. The earlier B-grade Race/Bloodline source is missing from the exact retained/indexed corpus currently available, and B-grade Profession per-level gains are unestablished. No numerical stat effects were invented.
+
+**Left PENDING:** all historical coverage repairs, `GAP-ASC-20261101-001`, historical `ALT-CP-20261031-031`, `ALT-INDEX-20261101-014`, and `ALT-CP-20261101-032` mechanical/crafting promotion.
