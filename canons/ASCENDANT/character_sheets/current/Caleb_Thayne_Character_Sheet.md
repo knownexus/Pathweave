@@ -62,3 +62,6 @@ Apply the current Character Bible and Relationship Map identity/relationship loc
 
 ## Currentization — ALT-SYNC-20261031-061
 - Paid the promotion (1,002 chips); folded a flush draw correctly; noted Academy-owned casino structure.
+
+## Currentization — ALT-SYNC-20261101-062
+- Nicknamed "Button"; made Jake laugh; won the "Button" dare in eight seconds; attempting the hobnob fortress; his sitting-room wall is pale grey (Jake dislikes it).

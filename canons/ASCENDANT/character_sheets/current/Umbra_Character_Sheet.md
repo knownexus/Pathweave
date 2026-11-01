@@ -140,3 +140,6 @@ Umbra and Novi completed the facility exercise successfully; simulation injuries
 
 ## Currentization — ALT-SYNC-20261031-061
 - Sold Phill a favour (200 chips); will route the Vex Inc. proposal through Court review; explained the Three Shadows case; wants a coordinator follow-up exercise.
+
+## Currentization — ALT-SYNC-20261101-062
+- Named Troublebug, Foxling, Button, Shadelet; dismissed Charlie in a roleplay; completed the Kobayashi Maru assessment 100/100; gave genuine dislikes; her private Vex name in play: LittleMoon / Shadelet exchange.

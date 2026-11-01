@@ -1,9 +1,13 @@
 schema: pathweave-transcript-gap/v1
 gap_id: GAP-ASC-20261031-001
 canon: ASCENDANT
-status: unresolved
+status: resolved
 date_recorded: 2026-10-31
 meaning: "Previous verified capture boundary is unavailable in the retained chat context after compaction. Capturing from the earliest exact retained visible message; no earlier wording is reconstructed."
 source_receipt: "canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261031-000054.md at 0d2ada1c2dc57ccc6b806812c42260189e39b157"
 first_exact_recoverable_text: "((That isn't the turn order))"
 repair_rule: "Import missing exact source text when available; never reconstruct missing dialogue."
+resolved_by: TX-ASC-20261101-001
+resolved_source: canons/ASCENDANT/transcripts/sessions/2026-11-01/TX-ASC-20261101-001/manifest.yaml
+resolution_note: |
+  Owner-supplied chat export (2026-11-01) covers the full span from [[start]] through the checkpoint; exact wording.

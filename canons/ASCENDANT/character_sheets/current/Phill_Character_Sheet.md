@@ -133,3 +133,6 @@ Apply the current Character Bible and Relationship Map identity/relationship loc
 
 ## Currentization — ALT-SYNC-20261031-061
 - Messaged Eve about the Court security partnership; offered a poker bounty; bought a favour from Umbra (200 chips); gave 83,000 credits of winnings to Sable; set a quail egg on the table.
+
+## Currentization — ALT-SYNC-20261101-062
+- Dare game: ran Umbra's duck plan exactly (ducks won), built gala, symposium, goat classroom and biscuit-fortress simulations, designed the Kobayashi Maru assessment (Umbra 100/100), stacked twelve chips, argued Troublebug and the water cup; called "Troublebug" by Umbra; promised to try to notice when he spends himself.

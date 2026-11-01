@@ -112,3 +112,5 @@ Chunk references are `<number> <date>` (see the note in `00_CALLBACK_KNOWLEDGE_B
 | Arthur; Phill's backstory; poker night; LittleMoon | `character_sheets/current/Arthur_Character_Sheet.md`; `02_Phill_Stat_Sheet.md`; `03_Relationship_Map.md`; `08_Retcons_and_Corrections.md` | `114`-`118 20261030` | `TX-ASC-20261030-001`–`-005` | The four. |
 
 | Court security partnership; poker bounty; Sable's chips; Three Shadows; quail egg | `00_CURRENT_STATE.md`; `court_of_shadows/03_`, `05_`; `character_sheets/current/Nevermore_Eve_Character_Sheet.md` | `119`, `120 20261031` | `TX-ASC-20261030-006`, `TX-ASC-20261031-001` | The four; Eve. |
+
+| Dare game rules; nicknames; Kobayashi Maru assessment; biscuit fortress | `00_CURRENT_STATE.md`; `03_Relationship_Map.md`; `court_of_shadows/03_`; character mirrors | `121`-`131` | `TX-ASC-20261031-002`–`-010`, `TX-ASC-20261101-001`/`-002` | The four. |

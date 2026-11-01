@@ -789,3 +789,9 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 - **Sable's 8,300 chips** (83,000 credits): a joke or real funds; unresolved.
 - **Phill's favour from Umbra** (200 chips): unclaimed, content unspecified.
 - **Eve's cake picture** after the retirement tea.
+
+## Open threads — ALT-SYNC-20261101-062
+- **Biscuit-fortress dare** (Caleb negotiating); a reverse dare with Caleb inside.
+- **Phill's lesson:** use the Kobayashi Maru assessment (criteria stated, mandatory debrief, "Umbra scored 100/100").
+- **Phill's habit of spending himself:** he promised to try noticing it; the others will say when they see it.
+- **The invented 08:30 breakfast-room history and pilot proposal:** a joke from the dare game, not a real Academy proposal.

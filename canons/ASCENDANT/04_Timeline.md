@@ -1703,3 +1703,6 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 
 ## Late night — ALT-SYNC-20261031-061
 - Casino pitch; Eve's approval of the Court security partnership; poker bounty and big pots; Phill gives 8,300 chips to Sable; Three Shadows lesson briefed; the quail egg. (`TX-ASC-20261030-006`, `TX-ASC-20261031-001`)
+
+## Late night, continued — ALT-SYNC-20261101-062
+- Quail egg put away; dare game rules; duck-defence simulation; gala and symposium sims; nickname dare; checkpoint ALT-CP-20261031-031; Kobayashi Maru assessment; biscuit fortress. (`TX-ASC-20261031-002`–`-010`, `TX-ASC-20261101-001`/`-002`)

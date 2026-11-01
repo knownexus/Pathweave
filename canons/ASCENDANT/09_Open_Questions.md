@@ -180,3 +180,8 @@ Like Section 2, this is **not a question Phill can answer**. It is a documented 
 - What is the quail egg?
 - Is "Seris Veyra" the Three Shadows lecturer (title unspecified in the timetable)?
 - Does the Court security partnership need Villy's approval or Umbra's office?
+
+## Open questions — ALT-SYNC-20261101-062
+- Who are Ressa and Dalen (Academy staff or assessment constructs)?
+- Does the quail egg have any later role?
+- Is a Phill-run Kobayashi Maru lesson approved by the Academy?

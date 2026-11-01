@@ -173,3 +173,50 @@ The older pending coverage repairs `ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVE
 - [scene] Phill dared Umbra to invent a new cute nickname for everyone, including herself, with no existing nickname allowed. Umbra chose Troublebug for Phill, Foxling for Jake Thayne, Button for Caleb, and Shadelet for herself. Phill responded, “I love it.” These are established outputs of the dare; the capture does not by itself establish permanent everyday usage beyond the scene. (capture messages 17, 18, 19) | affected targets: canons/ASCENDANT/00_CURRENT_STATE.md, canons/ASCENDANT/character_sheets/current/Umbra_Character_Sheet.md, canons/ASCENDANT/character_sheets/current/Jake_Thayne_Character_Sheet.md, canons/ASCENDANT/character_sheets/current/Caleb_Thayne_Character_Sheet.md, canons/ASCENDANT/character_sheets/current/Phill_Character_Sheet.md
 - [scene] Checkpoint endpoint: paused immediately after Phill says he loves Umbra's nickname set. By the corrected circuit, Umbra is next and should dare Caleb. (capture messages 1, 2, 17, 18, 19) | affected targets: canons/ASCENDANT/00_CURRENT_STATE.md
 - [uncertainty] Transcript coverage before the earliest retained exact message is unverified after compaction. The checkpoint capture is UNKNOWN coverage; missing earlier wording must be repaired from exact source if available and must never be reconstructed. (capture messages 1) | affected targets: canons/ASCENDANT/00_CURRENT_STATE.md
+
+## ALT-INDEX-20261101-001 — CAP-000048 egg put away
+**Status:** MERGED via `ALT-SYNC-20261101-062` (bounded promotion).
+**Source:** `TX-ASC-20261031-002` (callback chunk 121).
+
+## ALT-INDEX-20261101-002 — CAP-000049 dare rules
+**Status:** MERGED via `ALT-SYNC-20261101-062` (bounded promotion).
+**Source:** `TX-ASC-20261031-003` (callback chunk 122).
+
+## ALT-INDEX-20261101-003 — CAP-000050 duck defence simulation
+**Status:** MERGED via `ALT-SYNC-20261101-062` (bounded promotion).
+**Source:** `TX-ASC-20261031-004` (callback chunk 123).
+
+## ALT-INDEX-20261101-004 — CAP-000051 waterfowl procedure
+**Status:** MERGED via `ALT-SYNC-20261101-062` (bounded promotion).
+**Source:** `TX-ASC-20261031-005` (callback chunk 124).
+
+## ALT-INDEX-20261101-005 — CAP-000052 archive guard and breakfast rule
+**Status:** MERGED via `ALT-SYNC-20261101-062` (bounded promotion).
+**Source:** `TX-ASC-20261031-006` (callback chunk 125).
+
+## ALT-INDEX-20261101-006 — CAP-000053 gala and symposium
+**Status:** MERGED via `ALT-SYNC-20261101-062` (bounded promotion).
+**Source:** `TX-ASC-20261031-007` (callback chunk 126).
+
+## ALT-INDEX-20261101-007 — CAP-000054 turn order and nicknames
+**Status:** MERGED via `ALT-SYNC-20261101-062` (bounded promotion).
+**Source:** `TX-ASC-20261031-008` (callback chunk 127).
+
+## ALT-INDEX-20261101-008 — CAP-000055 refresh and Vex nicknames
+**Status:** MERGED via `ALT-SYNC-20261101-062` (bounded promotion).
+**Source:** `TX-ASC-20261031-009` (callback chunk 128).
+
+## ALT-INDEX-20261101-009 — CAP-000056 chip tower and apprentice dismissal
+**Status:** MERGED via `ALT-SYNC-20261101-062` (bounded promotion).
+**Source:** `TX-ASC-20261031-010` (callback chunk 129).
+
+## ALT-INDEX-20261101-010 — Dare game export part 1
+**Status:** MERGED via `ALT-SYNC-20261101-062` (bounded promotion).
+**Source:** `TX-ASC-20261101-001` (callback chunk 130).
+
+## ALT-INDEX-20261101-011 — Kobayashi Maru and biscuit fortress
+**Status:** MERGED via `ALT-SYNC-20261101-062` (bounded promotion).
+**Source:** `TX-ASC-20261101-002` (callback chunk 131).
+
+## ALT-SYNC-20261101-062 — Dare-game captures and "Pathweave ready" export indexed and promoted
+**Status:** PARTIAL; no story advancement or checkpoint (the live checkpoint ALT-CP-20261031-031 is earlier than the provisional endpoint). Indexed `TX-ASC-20261031-002`–`-010` (CAP-000048…056) and `TX-ASC-20261101-001`/`-002` (owner export) into chunks 121–131 (`ALT-INDEX-20261101-001`…`011`); promoted to authority files, mirrors, Court folder, guards, provenance map and `00_CURRENT_STATE.md` (endpoint: biscuit fortress). `GAP-ASC-20261031-001` repaired by the owner export. **Left PENDING:** coverage repairs only.

@@ -1516,3 +1516,11 @@ Source: `TX-ASC-20261029-007`–`-012`.
 **Eve.** Warm and businesslike: Nevermore partnership (distribution only; Vex Publishing keeps ownership and editorial control); approves the Court security training and penetration testing in principle; prefers documented formal approvals because of the personal connections to the Court's leadership (Umbra). Wants a cake picture.
 
 **Jake Thayne.** Phill's Operations and Risk Director at Vex Inc.; leads the operational side of the Court proposal; says he knows the head of the Court (Villy).
+
+## 31 October / 1 November — dare game, simulations, Kobayashi Maru (ALT-SYNC-20261101-062)
+
+**Phill (as Jake).** Uses his soul-space simulations as a safe stage for dares (a gala, a symposium, a classroom with a goat, a biscuit fortress with sims of the four); keeps outputs honest (runs Umbra's duck plan exactly as stated); designs scenarios that test judgement, not cleverness (owner correction: a Kobayashi Maru has a fixed no-win condition). Admits he does not know how to stop spending himself on interesting problems ("I'll try..."). Sets up a symmetrical dare game with vetoes. Calls Umbra "Little moon" in Vex chat.
+
+**Umbra.** Wins the assessment 100/100 by reading the compound's doctrine before acting, sending both operatives out and accepting the loss herself; says "unwinnable under your definition is not impossible". Names Troublebug, Foxling, Button and Shadelet in a dare. Gives genuine criticism when asked.
+
+**Jake Thayne** ("Foxling") and **Caleb** ("Button"). Jake: stoic, compresses opinions; Caleb: observer who often wins by letting the target defeat itself.

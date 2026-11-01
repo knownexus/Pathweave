@@ -927,3 +927,7 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 ## Currentization — ALT-SYNC-20261031-061
 - **Phill and Eve.** Vex-chat check-in; mutual "I love you"; Eve knows Phill has most of his memories and learned of the Academy experiment as Jake. She coordinates the Nevermore publishing deal and the Court security partnership. Source: `TX-ASC-20261031-001` msgs 0013-0030.
 - **Sable and Charlie.** Sable won Charlie's dare and chose him as carriage for the evening. Source: `-001` msgs 0191-0202.
+
+## Currentization — ALT-SYNC-20261101-062
+- **Nicknames inside the group:** Umbra → Phill "Troublebug", Jake Thayne "Foxling", Caleb "Button", herself "Shadelet"; Phill → Umbra "Little moon"; used consistently thereafter. Source: `TX-ASC-20261101-001`/`-002`.
+- **Umbra and Phill.** "Hottest academic scoring": Phill finds Umbra scoring 100/100 on his scenario attractive. Source: `-002`.

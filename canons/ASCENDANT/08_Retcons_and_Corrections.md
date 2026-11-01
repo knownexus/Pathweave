@@ -365,3 +365,9 @@ Portrayal corrections the owner issued in play; the corrected version is control
 ## Corrections — ALT-SYNC-20261031-061
 - **Assistant-generated card files:** the poker hand files and SHA commitments live in the chat tool, not this repo. The assistant compressed scenes once (owner: "you have made everything shorter") and misjudged a showdown earlier (`-005`); owner corrected.
 - **Charlie's "I know the head of the Court":** Jake Thayne knows Villy; keep consistent.
+
+## Corrections — ALT-SYNC-20261101-062
+- **Kobayashi Maru (owner, `TX-ASC-20261101-002` msg 0017):** the first assistant version read Umbra's intentions and spawned counters; the rebuilt scenario uses a fixed protocol and a structural no-win condition. The rebuilt scenario is the canon one.
+- **Turn order (owner, `TX-ASC-20261101-001` msg 0153):** after the redraw the order is Caleb → Jake Thayne → Phill → Umbra; one dare was done out of order and does not advance the circuit.
+- **Nicknames:** the checkpoint ledger treated them as scene outputs; later play uses them freely, so they are established in play.
+- **Gap `GAP-ASC-20261031-001`:** repaired by the owner export `TX-ASC-20261101-001` (exact source).
