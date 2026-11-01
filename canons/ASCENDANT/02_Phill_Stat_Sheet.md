@@ -2,35 +2,91 @@
 
 # Phill — Stat Sheet & Progression Log
 
-**Purpose:** A load-bearing living mechanical reference for Phill (Mirael "Mira" Fen's partner). **Section 1 is maintained as the actual current mechanical state; Section 2 preserves chronological progression/history.** Future sessions should not need to layer later sync addenda over a stale Section 1.
+**Use this file:** Part A is a one-page current reference (read this first). Section 1 is the full current mechanical state. Section 2 is the chronological log. If a number in Part A and a number elsewhere disagree, Part A and §1.2 are current; older figures are marked historical.
 
-**Currentization:** **ALT-SYNC-20261022-033 (complete sync):** no new Race/Class/Profession levels; the Academy first instruction day (connection-movement relearned under restriction, threads) is recorded in `07b_Mechanics_Reference.md`, the current state and `character_sheets/covers/`. **ALT-SYNC-20261022-032 (complete sync):** later currentization is in the dated ASCENDANT sections at the end of this file (CP024 progression, SYNC025, SYNC030, SYNC032); the shadow armour is a manual skill and the phasing armour separate equipment. Section 1 was verified current through ALT-CP-20261018-022 / ALT-SYNC-20261018-020 in ASCENDANT. Sync020 adds only a bounded clarification of Novi’s independent outcome; no numeric or formal System mechanics changed. The ALT- prefix is retained as the historical durable-ID namespace from before the story-canon rename. This sync integrates exact-source non-System cognition/memory-partitioning, voluntary usable-limit, willing-subject and mindscape novice-perspective mechanics from `TX-ASC-20261018-002`. No Race/Class/Profession levels, native attributes, resources, Free Points, Transcendence count or stable demonstrated cognition-thread count changed; no new formal System skill name is established. Older checkpoint/sync/coverage labels below remain audit history and do not cap Section 1's current state.
+## Part A — Quick reference (current)
 
-**Coverage:** Historical progression begins with Chapters 1–44c and continues through later New Canon, live checkpoints, the Floor-95 fork baseline, and the safe canon deltas recorded in **ALT-CP-20261004-003 / ALT-SYNC-20261004-003 (PARTIAL — SOURCE COVERAGE INCOMPLETE)**. **Section 1 is the living ASCENDANT mechanical state.** Current Race/Class/Profession are Human(C) 346 / Class 350 (B-grade) / Profession 350 (owner correction 1 Nov: the Profession reached 350, prompting its evolution); the native attributes, resources and free points were reconciled in 1.2 at `ALT-SYNC-20261101-064`. Phill has **nine confirmed Transcendences**, with [Instincts of the Unwritten Hunt] now the eighth, plus the persistent equipment-state layer, `[Bearer of the Unworn]`, seven stored set frameworks, the non-divine Phill↔Artemis Covenant, `[Elves]`, and the demonstrated consequence-routing/death-denial/morphology research applications. The partial-sync label reflects an unresolved raw-source coverage gap, not uncertainty about these recorded mechanical deltas. Section 2 remains chronological audit history.
+### A1. Levels and identity
 
-**Source priority used to build this file** (per project instruction, highest to lowest):  
-1. `Phill_Current_Skill_Sheet_AI_Reference.md` — authoritative for the END STATE (Section 1). Every explicit value there is treated as canon and was not recalculated.  
-2. `stats_ledger.md` — used to build the chronological progression log (Section 2).  
-3. `bible_delta_log.md` — used to attach precise chapter references to the major deltas (Transcendence count, skill-evolution chains, Aeon Clok Blessing, new titles); this file is already fully sourced to segment numbers.  
-4. `Phill_Mirael_Primal_Hunter_Master_Bible.md` — lowest priority; used only for the Chapter 1 starting point and for equipment/psychology material the other three sources don't cover.
+| Field | Value |
+|---|---|
+| Race | Human (C) — Level 346 |
+| Class | Relentless Hunter of the Living Principle — B-grade — Level 350 |
+| Profession | Crafter of Worthy Prey — Level 350 (B-grade evolution accepted; **option not chosen yet**: Grand Crafter of the Worthy Hunt 680 / Architect of Enduring Legacies 700 / Covenant Artificer of the Unbound 710 / Artificer of Separate Concord 710 / Crafter of Unbound Worth 720) |
+| Bloodline | Sovereign of the Hunt |
+| Blessing / Divine | True Blessing of Aeon Clok; Chosen of Aeon Clok |
+| Affinities | Shadow / Darkness; Desolation |
+| Combat profile | Bow and paired short swords, about 50/50 |
+| Transcendences | 9 (Hunter's Answer, Desolation of Connection, Convergence of the Relentless Hunt, Precognative Analysis, Wounds the Soul Remembers, Identify Beyond Names, The Hunt Takes What Is Returned, Instincts of the Unwritten Hunt, Stride Through Cause and Connection) |
+| Cognition | 2,048 comfortable threads, each about twice as fast (see §1.3, ALT-SYNC-20261027-046) |
+| Unspent Free Points | 0 |
 
-Where sources disagree on an intermediate value, the disagreement is noted rather than silently resolved. The original Current Skill Sheet remains authoritative for the explicit values it established at its endpoint; **later verified live-canon checkpoints/syncs override it only for facts that changed afterward. Section 1 below is the reconciled current state.**
+### A2. Attributes
 
-## Quick navigation
+| Attribute | Native | Equipment | **Effective** | Multiplier |
+|---|---:|---:|---:|---:|
+| Strength | 54,051 | +7,672 | **61,723** | ×1.85 |
+| Agility | 63,082 | +0 | **63,082** | ×1.85 |
+| Endurance | 52,224 | +9,498 | **61,722** | ×1.85 |
+| Vitality | 46,929 | +14,793 | **61,722** | ×1.95 |
+| Toughness | 45,635 | +16,087 | **61,722** | ×1.85 |
+| Wisdom | 61,651 | +71 | **61,722** | ×1.86 |
+| Intelligence | 49,626 | +12,096 | **61,722** | ×1.85 |
+| Perception | 73,552 | +0 | **73,552** | ×1.85 |
+| Willpower | 64,669 | +0 | **64,669** | ×1.86 |
+| **Total** | **511,419** | **+60,217** | **571,636** | |
 
-- [Current mechanical state](#section-1--current-mechanical-state-live-canon)
-  - [Identity and progression](#11-identity-and-progression)
-  - [Attributes and resources](#12-attributes-last-exact-quantified-pre-timeskip-snapshot)
-  - [Transcendent abilities](#13-transcendent-abilities-confirmed-count-9--precognative-analysis-sixth-wounds-the-soul-remembers-seventh-instincts-of-the-unwritten-hunt-eighth-stride-through-cause-and-connection-ninth)
-  - [Class skills](#14-class-skills--relentless-hunter-of-desolation)
-  - [Profession skills](#15-profession-skills--crafter-of-worthy-prey)
-  - [Titles](#16-titles)
-  - [Bloodline](#17-bloodline)
-  - [Divine and Covenant relationships](#18-divine-relationship--aeon-clok)
-  - [Equipment](#19-equipment--current-state)
-  - [Companions](#110-companions)
-  - [Known weaknesses / limitations](#111-known-weaknesses--limitations)
-- [Chronological progression log](#section-2--chronological-progression-log)
+Pools (native only): Health 469,290 (Vitality ×10); Mana 770,638 (Wisdom ×12.5); Stamina 600,576 (Endurance ×11.5). Equipment attributes are not multiplied by the percentage stack. Method and history: §1.2.
+
+### A3. Titles with numbers
+
+| Title | Effect |
+|---|---|
+| [Armourer of the Unbound Path] (1 Nov) | +500 all, +30% all |
+| [Divine Prodigy] | +1,000 all, +30% all |
+| [Nevermore All-Star Challenger] | +300 all, +5% all |
+| [Holder of a Primordial's True Blessing] | +5 all, +10% all |
+| [Prodigious Slayer of the Mighty] | +10% all |
+| [Bloodline Patriarch] | +15 Vitality, +10% Vitality |
+| [Challenger of Primordials] | +250 Per, +250 Will, +200 Wis, +150 Agi, +150 Tough |
+| [Namer of the Unique] | +200 Per, +200 Wis, +200 Will |
+| [A Promise Made Structural] | +150 Will, +100 End, +100 Vit, +1% Will |
+| [Maker of a Door for Two] | +100 Wis, +100 Int, +100 Will, +75 Per, +1% Wis |
+| [Catalyst of the Unbound Legacy] | +150 Wis, +100 Per, +100 Will |
+| Others (no or small numbers) | Full list in §1.6 |
+
+Percentage stack: normal ×1.85 (10 + 30 + 10 + 5 + 30 percent), Vitality ×1.95, Wisdom ×1.86, Willpower ×1.86.
+
+### A4. Skills at a glance
+
+- **Class (B-grade)**: 22 skills; Divine [The Hunt Has No Prescribed Form], [The Hunt Proves Its Own Reach]; Transcendent [Convergence of the Relentless Hunt], [Stride Through Cause and Connection], [Instincts of the Unwritten Hunt], [Wounds the Soul Remembers]; Mythical [The Hunt Does Not End], [Desolate Horizon], [Reinforcement of the Living Hunt], [Archery of the Unwritten Hunt], [Unseen Hunter Beyond Notice], [Desolation of the Supporting Link], [Dominion of the Horizonless Hunt]. Full table §1.4.
+- **Profession**: Sacred [Equipment That Walks Beside the Path], [Covenants of Living Connection]; Mythical [Legacy of Worthy Prey], [Workshop of the Unbound Maker], [Records of the Worthy Hunt], [Form Follows the Living Legacy], [Perfect Desolate Separation], [Appraisal of Form, Record, Path, and Function]; plus Legendary and Ancient crafting skills; final C-grade pick **[Interface Without Assimilation]** (Divine, 1 Nov). Full table §1.5.
+- **Divine**: [Shroud of the Primordial] (§1.8); non-divine Covenant with Artemis (§1.8b).
+
+### A5. Equipment and creations
+
+- Seven stored set frameworks, all **ON** (list in §1.9). Equipment attributes +60,217 total, redistributed for parity (§1.2). Signature bow (name open), paired short swords, lightweight C-grade armour.
+- Made for others: Aegis of the Unseen Horizon (Jake Thayne, Transcendent Path-Bound, bound); Umbra's gifts; Hat of the Silly Silly Snake (Vilastramoz). See `reference/Phill_Crafting_Projects.md`.
+- Companions: Leonard, Bruce, Blue (§1.10).
+
+### A6. Pending / not yet applied
+
+- B-grade Profession evolution choice and its per-level bonuses; Race evolution; B-grade Class per-level bonuses (not established).
+- The restriction: factual and autobiographical memory restored; combat experiential memory and instincts sealed (Jake Thayne's seal removed by Phill with his approval). Skills are usable.
+- Arthur (first thread) is contained in the soul space; decoy of 256 threads.
+
+### A7. Where to find things
+
+| Need | Section |
+|---|---|
+| Full attribute method and history | §1.2 |
+| Transcendent skill detail | §1.3 |
+| Class and Profession skill tables | §1.4, §1.5 |
+| All titles | §1.6 |
+| Bloodline, Divine, Covenant | §1.7, §1.8, §1.8b |
+| Equipment, companions, limits | §1.9, §1.10, §1.11 |
+| Sheet history, source priority | §1.13 |
+| Chronological log and later sync notes | Section 2 |
 
 ---
 
@@ -453,6 +509,25 @@ At Miranda's Haven meeting Phill deliberately used existing presentation/illusio
 - Multiple simultaneous independent perspectives are difficult. Phill enabled direct Umbra↔Novi telepathy for the exercise; that facilitated arrangement alone did not establish permanent personhood. Subsequently, Novi chose the final step of a consent- and privacy-bounded independence procedure and was confirmed independently stable. This specific outcome does not establish a general power, new System skill, stat change or unrestricted access to another person's Records.
 - The demonstrated facility scenario ran at approximately **150:1 relative time for that scenario**. Do not generalize this as a universal mindscape ratio, maximum or minimum.
 - Phill described the underlying cognition/mindscape capability in-session as Transcendent in quality, but **no formal System skill name was established**. Stable demonstrated cognition remains **1,024 threads**.
+
+### 1.13 Sheet notes, coverage and source priority (moved from the top of the file at `ALT-SYNC-20261101-068`)
+
+**Purpose:** A load-bearing living mechanical reference for Phill (Mirael "Mira" Fen's partner). **Section 1 is maintained as the actual current mechanical state; Section 2 preserves chronological progression/history.** Future sessions should not need to layer later sync addenda over a stale Section 1.
+
+**Currentization:** **ALT-SYNC-20261022-033 (complete sync):** no new Race/Class/Profession levels; the Academy first instruction day (connection-movement relearned under restriction, threads) is recorded in `07b_Mechanics_Reference.md`, the current state and `character_sheets/covers/`. **ALT-SYNC-20261022-032 (complete sync):** later currentization is in the dated ASCENDANT sections at the end of this file (CP024 progression, SYNC025, SYNC030, SYNC032); the shadow armour is a manual skill and the phasing armour separate equipment. Section 1 was verified current through ALT-CP-20261018-022 / ALT-SYNC-20261018-020 in ASCENDANT. Sync020 adds only a bounded clarification of Novi’s independent outcome; no numeric or formal System mechanics changed. The ALT- prefix is retained as the historical durable-ID namespace from before the story-canon rename. This sync integrates exact-source non-System cognition/memory-partitioning, voluntary usable-limit, willing-subject and mindscape novice-perspective mechanics from `TX-ASC-20261018-002`. No Race/Class/Profession levels, native attributes, resources, Free Points, Transcendence count or stable demonstrated cognition-thread count changed; no new formal System skill name is established. Older checkpoint/sync/coverage labels below remain audit history and do not cap Section 1's current state.
+
+**Coverage:** Historical progression begins with Chapters 1–44c and continues through later New Canon, live checkpoints, the Floor-95 fork baseline, and the safe canon deltas recorded in **ALT-CP-20261004-003 / ALT-SYNC-20261004-003 (PARTIAL — SOURCE COVERAGE INCOMPLETE)**. **Section 1 is the living ASCENDANT mechanical state.** Current Race/Class/Profession are Human(C) 346 / Class 350 (B-grade) / Profession 350 (owner correction 1 Nov: the Profession reached 350, prompting its evolution); the native attributes, resources and free points were reconciled in 1.2 at `ALT-SYNC-20261101-064`. Phill has **nine confirmed Transcendences**, with [Instincts of the Unwritten Hunt] now the eighth, plus the persistent equipment-state layer, `[Bearer of the Unworn]`, seven stored set frameworks, the non-divine Phill↔Artemis Covenant, `[Elves]`, and the demonstrated consequence-routing/death-denial/morphology research applications. The partial-sync label reflects an unresolved raw-source coverage gap, not uncertainty about these recorded mechanical deltas. Section 2 remains chronological audit history.
+
+**Source priority used to build this file** (per project instruction, highest to lowest):  
+1. `Phill_Current_Skill_Sheet_AI_Reference.md` — authoritative for the END STATE (Section 1). Every explicit value there is treated as canon and was not recalculated.  
+2. `stats_ledger.md` — used to build the chronological progression log (Section 2).  
+3. `bible_delta_log.md` — used to attach precise chapter references to the major deltas (Transcendence count, skill-evolution chains, Aeon Clok Blessing, new titles); this file is already fully sourced to segment numbers.  
+4. `Phill_Mirael_Primal_Hunter_Master_Bible.md` — lowest priority; used only for the Chapter 1 starting point and for equipment/psychology material the other three sources don't cover.
+
+Where sources disagree on an intermediate value, the disagreement is noted rather than silently resolved. The original Current Skill Sheet remains authoritative for the explicit values it established at its endpoint; **later verified live-canon checkpoints/syncs override it only for facts that changed afterward. Section 1 below is the reconciled current state.**
+
+
+---
 
 ## SECTION 2 — Chronological Progression Log
 

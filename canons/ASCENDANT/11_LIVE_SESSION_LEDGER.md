@@ -243,3 +243,6 @@ The older pending coverage repairs `ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVE
 
 ## ALT-SYNC-20261101-067 — Equipment points redistributed for parity
 **Status:** PARTIAL; no story advancement. Owner-requested: the +60,217 equipment attributes were redistributed to level the lowest effective stats (Vitality had received 0); effective total unchanged at 571,636.
+
+## ALT-SYNC-20261101-068 — Phill stat sheet reorganised
+**Status:** PARTIAL; no story advancement. `02_Phill_Stat_Sheet.md` now opens with Part A, a one-page current quick reference (levels, attributes with native/equipment/effective columns, titles with numbers, skills, equipment, pending items, section index); the old header notes moved to §1.13. No values changed.
