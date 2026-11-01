@@ -104,3 +104,6 @@ Chunk references are `<number> <date>`: callback files `057`–`061` exist for b
 
 ## Addition — ALT-SYNC-20261031-061
 | Eve's Vex chat; poker bounty; Sable's chips; Three Shadows briefing; quail egg — `119`, `120 20261031` | The four; Eve knows the chat. Seris Veyra's role is known to Umbra only so far. |
+
+## Addition — ALT-SYNC-20261101-062
+| Dare game, simulations, Kobayashi Maru assessment — `121`-`131 20261031/20261101` | The four. Phill's soul-space simulations are visible only to him unless projected. |

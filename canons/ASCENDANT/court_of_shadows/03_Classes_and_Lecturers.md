@@ -78,3 +78,6 @@ Names of the sparring-tournament officials, the instructors above, and which mas
 
 ## Addition — ALT-SYNC-20261031-061
 - **The Three Shadows Case** (next lecture): assassins A, B and C hit one target separately with partial information and died; students reconstruct the picture from fragmented reports and preserve the sources. Run by **Seris Veyra**; Phill, Umbra, Jake Thayne and Caleb are on one analysis team.
+
+## Addition — ALT-SYNC-20261101-062
+- **Phill's planned assessment:** a Kobayashi Maru-style compound assignment (fixed lockdown protocol; scored on judgement, command and personnel preservation). Sample score: Umbra 100/100 (pass 70). Operatives in the demonstration: Ressa and Dalen.

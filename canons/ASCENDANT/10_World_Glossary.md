@@ -566,3 +566,8 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 - **The Three Shadows Case** — failure of three assassins with partial information; founding-era case taught as an analysis exercise (Seris Veyra). (`TX-ASC-20261031-001`)
 - **Showdown bounty** — Phill pays 100 chips per value of the winning hand to anyone who beats him at showdown. (`-001`)
 - **Carriage dare** — a spent dare: Charlie carries Sable for the evening. (`-001`)
+
+- **Troublebug / Foxling / Button / Shadelet** — Umbra's dare nicknames for Phill / Jake Thayne / Caleb / herself. (`TX-ASC-20261101-001`)
+- **Dare game veto rules** — three vetoes each, one per turn, replacement dare; genuine failure counts. (`-001`)
+- **Kobayashi Maru assessment (Academy)** — predesigned no-win compound assassination scenario scored on decisions after objectives conflict; Umbra scored 100/100. (`-002`)
+- **Biscuit fortress** — Phill's simulation: sims without powers or combat skills guard a hobnob. (`-002`)

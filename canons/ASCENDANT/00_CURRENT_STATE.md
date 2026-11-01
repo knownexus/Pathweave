@@ -3,11 +3,11 @@
 **BRANCH GUARD:** ASCENDANT persistent canon only. Never use this state to update ROOT.
 
 **Current checkpoint:** ALT-CP-20261031-031 — Academy dorm common area — dare game checkpoint after Umbra's nickname dare
-**Latest sync attempt:** `ALT-SYNC-20261031-061` — `PARTIAL` (all discovery entries promoted; coverage repairs remain)  
+**Latest sync attempt:** `ALT-SYNC-20261101-062` — `PARTIAL` (all discovery entries promoted; coverage repairs remain)  
 **Last complete safe-canon sync:** `ALT-SYNC-20261022-033`  
-**Saved endpoint:** live dare-game state described below, grounded by the current `[[checkpoint]]` capture.  
+**Saved endpoint:** ALT-CP-20261031-031 (after Umbra's nickname dare); **provisional endpoint (sync-derived, NOT a checkpoint):** the end of `TX-ASC-20261101-002`, below.  
 **Scene status:** paused OOC by `[[checkpoint]]`; do not advance the story as part of maintenance.  
-**Transcript capture:** `TX-ASC-20261022-001` (msgs 1–1004) is the exact source to the 22 October corridor endpoint; `TX-ASC-20261022-002` through `TX-ASC-20261031-001` (all indexed, callback chunks to `120`) carry the story after it.
+**Transcript capture:** `TX-ASC-20261022-001` (msgs 1–1004) is the exact source to the 22 October corridor endpoint; `TX-ASC-20261022-002` through `TX-ASC-20261101-002` (all indexed, callback chunks to `131`) carry the story after it.
 
 ## Names — read before writing any Academy scene
 
@@ -26,19 +26,19 @@ The four covers are the same people, not new characters. Each cover has its own 
 - **Sable** is Phill's shadow-fox creation, Umbra's companion (see her sheet). Charlie and Eli, Lysa, Daren and Keth Varun have met her; Lysa and Daren (trainees, a couple) have also seen Jake's fox form. Public dialogue never uses real names (an assistant lapse on 29 Oct was corrected).
 - Phill chose all four aliases. His guesses about why (Elias from a book antagonist, Vierna because it sounded pretty) are unconfirmed hypotheses.
 
-## Exact present endpoint (checkpointed)
+## Exact present endpoint (provisional, after checkpoint ALT-CP-20261031-031)
 
-**When/where:** late night of the day after the Court day, the Academy dorms' common area. Present: Phill (as Jake), Umbra (as Vi), Jake Thayne (Charlie) and Caleb (Eli). The poker game is over. Sable's previously established carriage dare remains in force unless later changed: Jake Thayne is her carriage for the evening. The prior quail-egg endpoint has been overtaken by the live dare game; this capture does not establish the egg's later disposition, so do not invent one.
+**When/where:** late night of the day after the Court day, the Academy dorms' common area, then Phill's private simulation of a small fortress. Present: Phill (as Jake), Umbra (as Vi), Jake Thayne (Charlie) and Caleb (Eli). Sable remains Jake Thayne's passenger (carriage dare for the evening). The quail egg was put back in storage with no effect.
 
-**Dare-game endpoint:** the turn order was explicitly corrected in-session to **Caleb → Jake Thayne → Phill → Umbra → Caleb**. In the captured segment, Caleb dared Jake Thayne to give Phill a sincere compliment whose first half would sound insulting; Jake called Phill “one of the most irritating people I know” before explaining that Phill notices what Jake would rather get away with, remembers what Jake would rather he forgot, cares enough to call him on both, and is a very good friend. Jake then dared Phill to sell an obviously bad Academy rule; Phill proposed that trainees late to a lecture must spend one of the next day's kitchen shifts peeling, cleaning or carrying things, arguing that it would be funny and the kitchen would get help. Jake marked the dare complete. Phill then dared Umbra to invent a new cute nickname for everyone, including herself, without using an existing nickname. Umbra chose **Troublebug** for Phill, **Foxling** for Jake Thayne, **Button** for Caleb, and **Shadelet** for herself. Phill said, “I love it.” The story is paused immediately after that response. **Next in the corrected circuit: Umbra dares Caleb.**
+**Dare game (rules agreed this night):** symmetrical dares; **three vetoes each for the whole game, one per turn**; a vetoed dare gets a replacement, and the original may be done if the replacement is worse; a genuine attempt that fails counts; deliberately failing (agreed by the other three) means redo or out. Order after the redraw: **Caleb → Jake Thayne → Phill → Umbra → Caleb**. Established nicknames from Umbra's dare: **Troublebug** (Phill), **Foxling** (Jake Thayne), **Button** (Caleb), **Shadelet** (Umbra); in use since by Umbra, Jake and Caleb; Phill still calls her "Little moon" in Vex chat.
 
-**What happened before this checkpoint:** Phill pitched the Academy casino as a rotating-role training venue (Academy-owned, Vex Inc. providing scenarios and independent assessment). Over Vex chat Eve approved a **Court security training and penetration-testing partnership** in principle (Jake Thayne leads operations as Operations and Risk Director; start with a defined programme and a scoped assessment; documented formal discussions; Umbra routes it without bypassing review) and gave a status on the Nevermore publishing partnership (distribution only, no deal yet). Phill told Eve about the Academy; she knows he has most of his memories. Poker: Phill bought a favour from Umbra for 200 chips, offered a showdown bounty (100 chips per value of the winning hand, ends if he is wiped out), won the pot on the final hand with a heart flush, and gave the winnings to Sable.
+**Latest dares (after the checkpoint):** Caleb's make-Jake-laugh dare completed; Jake stacked six chips; Phill built a twelve-chip tower; Phill's apprentice roleplay (Umbra dismisses Charlie); Caleb disguised Jake with a throw, glasses and a cushion collar; Jake's award speech; Phill defended "Troublebug" as an Academy title; **Umbra performed Phill's Kobayashi Maru assessment (100/100)**; Caleb made Jake say "Button" in eight seconds; Phill argued water is the most dangerous object; Umbra named a dislike for each (Phill spends himself too easily; Jake compresses opinions into "fine"; Caleb stays unreadable) and Phill said he will try. **Current dare:** Umbra dared Caleb to steal a hobnob from a small fortress (Phill's simulation) guarded by sims of Phill, Umbra and Jake Thayne without their powers, skills or combat experience (same personalities). Phill can reverse any harm. Caleb's first attempt was caught by Sim-Umbra; his second attempt is a negotiation at the entrance using a second hobnob.
 
 **Memory state:** unchanged: factual and autobiographical memory restored; combat experiential memory sealed.
 
-**Commitments (tomorrow):** the **Three Shadows** analysis lesson (run by Seris Veyra; all four are on the same team); Charlie's lecture dare (raise his hand and ask to go to the toilet); Vale's "retirement" tea and Phill's chocolate cake (Eve wants a picture); Phill teaches Varun's intermediate class; the Vex Inc. services proposal for the Court (Jake Thayne leads); a follow-up Three Shadows exercise with partial information; a fight with Jake Thayne once combat is unsealed; the pajamas; Villy's timeout box.
+**Commitments (tomorrow):** the **Three Shadows** analysis lesson (Seris Veyra; all four on one team); Charlie's lecture dare; Vale's "retirement" tea and Phill's chocolate cake (Eve wants a picture); Phill teaches Varun's intermediate class and plans to use the Kobayashi Maru assessment (state the criteria first, debrief, say Umbra scored 100/100, do not reveal her route); the Vex Inc. services proposal for the Court; a reverse biscuit dare (Caleb inside, three of them steal); a fight with Jake Thayne once combat is unsealed; the pajamas; Villy's timeout box.
 
-**Earlier (27-30 Oct, full detail in canon files):** senior meeting approved the trial in principle; Response to Compromise; restriction change; the evening run; Cheat, Arthur and Phill's disclosures.
+**Earlier (27-31 Oct, full detail in canon files):** Court trial approved in principle; Response to Compromise; restriction change; Cheat, Arthur and Phill's backstory; the casino pitch, Eve's Court partnership approval, poker bounty.
 
 ## Exercise state (partly superseded)
 
@@ -80,4 +80,4 @@ Fuller cover detail: `character_sheets/covers/`.
 
 ## Resume instruction
 
-Resume in the Academy dorm common area immediately after Phill says he loves Umbra's four new dare nicknames: **Troublebug** (Phill), **Foxling** (Jake Thayne), **Button** (Caleb), and **Shadelet** (Umbra). The corrected circuit is **Caleb → Jake Thayne → Phill → Umbra → Caleb**, so **Umbra now dares Caleb**. Do not advance the story as part of checkpoint maintenance.
+Resume in Phill's simulated fortress with Caleb at the entrance bargaining for the hobnob (second attempt) while Sim-Phill, Sim-Umbra and Sim-Jake Thayne guard it and the real Phill, Umbra and Jake Thayne watch through panes. The saved checkpoint (ALT-CP-20261031-031) is earlier; this endpoint was derived from transcripts, not saved from the live chat: if the chat shows a later point, trust the chat and run `[[checkpoint]]`.
