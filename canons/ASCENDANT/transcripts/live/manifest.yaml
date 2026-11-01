@@ -3,16 +3,16 @@
 schema: pathweave-live-capture-manifest/v2
 canon: ASCENDANT
 capture_root: canons/ASCENDANT/transcripts/live/captures
-next_sequence: 57
-total_captures: 20
-total_messages: 385
+next_sequence: 58
+total_captures: 21
+total_messages: 388
 last_capture:
-  id: CAP-ASC-20261031-000056
-  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261031-000056.md
-  sha256: 8db100ea1de98445a98cb5708d7c6ee75f16ac498ec3cfab94f6297366a766ff
-  message_count: 21
+  id: CAP-ASC-20261101-000057
+  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261101-000057.md
+  sha256: 4a224467b3cee7cfb972c54cb2f24e250f52377474b4dc9f982883d0baa2bebb
+  message_count: 3
   overlap_with_previous: 0
 last_message:
   role: USER
-  starts: "Umbra. You have heard that trainees have been complaining that a new academy scenario assessment which you designed part of is \"basically impossible\", and are r"
-  ends: "to indicate injury or kills are used)) ((unknown to umbra, this is a form of Kobayashi Maru, where it is designed for her teammates and potentially her to die))"
+  starts: "Nope. It's a new bow *i smile* *i pick up the new bow, test it's grip, test it's draw - significantly stronger then my previous bow. Comfortable, but not easy w"
+  ends: "mfortable, but not easy with my 60k+ strength. I create a target in the distance, then I create an arrow from shadows, Nock it, draw and loose it at the target*"
