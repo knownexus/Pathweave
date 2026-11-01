@@ -11,7 +11,7 @@
 - Parent fork: ROOT (legacy `MAIN`) at `CP-20261002-004 / SYNC-20261002-003`
 - Last checkpoint ID: `ALT-CP-20261101-032`
 - Last successful **complete** safe-canon sync ID: `ALT-SYNC-20261022-033`
-- Latest sync attempt: `ALT-SYNC-20261101-074` (`PARTIAL — exact B-grade Race/Bloodline/rarity-audit source recovered from branch as CAP60/TX008 and promoted into live PENDING authority; full long-term mechanics promotion still awaits B-grade Profession per-level gains and post-Level-351 numerical reconciliation`)
+- Latest sync attempt: `ALT-SYNC-20261101-075` (`PARTIAL — exact B-grade Race/Bloodline/rarity-audit source recovered and exact [Crafter of Unbound Worth] per-level growth re-grounded; live PENDING authority corrected; long-term mechanics/crafting/mirror promotion and aggregate stat reconciliation remain pending`)
 - Next checkpoint sequence: `033`
 - Pending/PARTIAL ASCENDANT checkpoints: `2` (`ALT-CP-20261031-031`, `ALT-CP-20261101-032`)
 - Pending named coverage-repair items tracked here: `12`
@@ -20,7 +20,7 @@
 ## Durable prior boundary
 - `ALT-CP-20261022-030 / ALT-SYNC-20261022-033` remains the last fully merged safe-canon checkpoint/sync.
 - Exact historical ledger material before this compact live file remains in `ledger_archive/`; the newest pre-sync archive is `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261101-072_PRE_SYNC.md`.
-- PARTIAL sync records `ALT-SYNC-20261029-056` through `ALT-SYNC-20261101-072` remain historical PARTIAL records because their stated coverage-repair boundaries were never converted into false COMPLETE status. See the exact pre-sync archive for their verbatim bodies.
+- PARTIAL sync records `ALT-SYNC-20261029-056` through `ALT-SYNC-20261101-075` remain historical PARTIAL records unless/until a later sync explicitly merges their safe PENDING deltas. See the exact archives and live entries for their preserved bodies.
 
 ---
 
@@ -94,7 +94,7 @@ The older pending coverage repairs `ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVE
 - The new bow is a distinct **Sacred B-grade successor hunting bow** with traits **Inherited Legacy — Proven Continuity Through Remaking**, **Living Tension Architecture**, **Separated Conduction**, and **Path-Open Attunement**.
 - `[Inheritance Without Possession]` can guide sufficiently established/separable legacy into a compatible successor without first possessing it; souls, Paths, skills, identities, ownership, authority, relationships and other inseparable/exclusive Records cannot be copied merely because valuable; the skill creates neither consent nor compatibility.
 
-**Still required before MERGED:** update `02_Phill_Stat_Sheet.md`, `reference/Phill_Crafting_Projects.md`, appropriate mechanics reference/mirrors, and reconcile the now-recovered exact B-grade Race/Bloodline/audit source against the still-unestablished B-grade Profession per-level gains and first B-grade Profession level.
+**Still required before MERGED:** update `02_Phill_Stat_Sheet.md`, `reference/Phill_Crafting_Projects.md`, appropriate mechanics reference/mirrors, and reconcile the recovered B-grade Race/Bloodline/audit source plus the now-established `[Crafter of Unbound Worth]` Level-351 growth into authoritative mechanics. Aggregate numerical totals remain a separate stat-sheet reconciliation.
 
 ---
 
@@ -105,13 +105,13 @@ The older pending coverage repairs `ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVE
 **Captures:** `CAP-ASC-20261101-000057` (craft); `CAP-ASC-20261101-000058` (tests/name); `CAP-ASC-20261101-000059` (latest retained endpoint tail, commit `675f8ca8a7aa9ad2122ea9dc7ab8d2a347f8d044`).
 **Transcript coverage:** endpoint-tail start coverage UNKNOWN — `GAP-ASC-20261101-001`; CAP57's earlier start boundary was also not available after chat compaction. Exact captured spans are authoritative for their text; missing spans must not be reconstructed. The separate historical B-grade Race/Bloodline/audit source previously missing from this checkpoint has since been recovered exactly as `CAP-ASC-20261101-000060` / `TX-ASC-20261101-008` by `ALT-SYNC-20261101-074`.
 
-- [mechanics] The exact craft source establishes Phill's B-grade Profession as `[Crafter of Unbound Worth]`. In the latest user turn before sync Phill explicitly states OOC that he gained his **first new Profession level** after the evolution; Profession is therefore **Level 351**. B-grade Profession per-level attribute/Free-Point gains are not established, so numeric stats are not recalculated. | targets: `02_Phill_Stat_Sheet.md`, `character_sheets/current/Phill_Character_Sheet.md`, `00_CURRENT_STATE.md`
+- [mechanics — corrected by ALT-SYNC-20261101-075] The exact craft source establishes Phill's B-grade Profession as `[Crafter of Unbound Worth]`. In the latest user turn before sync Phill explicitly states OOC that he gained his **first new Profession level** after the evolution; Profession is therefore **Level 351**. The prior-session Profession evolution source establishes per-level growth as **+150 Wisdom, +145 Intelligence, +135 Willpower, +115 Perception, +70 Toughness, +55 Strength, +50 Free Points (720 total)**. Aggregate current stats are not recalculated here; `02_Phill_Stat_Sheet.md` controls explicit totals until deliberate reconciliation. | targets: `02_Phill_Stat_Sheet.md`, `character_sheets/current/Phill_Character_Sheet.md`, `00_CURRENT_STATE.md`
 - [mechanics] `[Perfect Harvest of Worthy Prey]` (Epic after rarity audit) evolved to **[Inheritance Without Possession] (Sacred)**. Exact scope/limits are sourced by CAP57/TX-005: separable compatible legacy may pass without possession; inseparable/exclusive soul/Path/skill/identity/ownership/authority/relationship Records are not copyable by worth alone; no consent/compatibility is created. | targets: `02_Phill_Stat_Sheet.md`, `07b_Mechanics_Reference.md`, `character_sheets/current/Phill_Character_Sheet.md`
 - [mechanics/equipment] The new **Sacred B-grade** successor bow is distinct from the damaged old bow, shares the original Unique-Lifeform material lineage, and carries the transferred precedent **Proven Continuity Through Remaking**. The old bow remains intact, badly damaged and itself. | targets: `02_Phill_Stat_Sheet.md`, `reference/Phill_Crafting_Projects.md`
 - [equipment] Phill names the new bow **Troublebug**. Its established traits are Inherited Legacy — Proven Continuity Through Remaking; Living Tension Architecture; Separated Conduction; Path-Open Attunement. The bow generates neither Shadow nor Desolation and copies no Class skill. | targets: `02_Phill_Stat_Sheet.md`, `reference/Phill_Crafting_Projects.md`, `character_sheets/current/Phill_Character_Sheet.md`
 - [scene/mechanics] Shadow test: markedly heavier draw than the prior bow, still genuine effort at Phill's 60k+ effective Strength; clean Shadow routing, reduced disturbance, centre hit through target into reinforced backstop, no structural failure. Desolation test: generic Desolation-threaded arrow routed down dedicated conduction path; narrow deep destructive channel/local crumbling; no continued self-eating/cracks in bow; residue drains with faint after-vibration. | targets: `00_CURRENT_STATE.md`, `reference/Phill_Crafting_Projects.md`
 - [scene] Endpoint: Phill grins that he upgraded “that stupid epic skill,” OOC clarifies the first new Profession level, shares the Sacred description, and the group discusses it. Last line before `[[sync]]`: Jake says, “Epic to Sacred is a hell of an upgrade for a skill you were calling stupid.” | target: `00_CURRENT_STATE.md`
-- [uncertainty — superseded in part by ALT-SYNC-20261101-074] At CP032 time, the active conversation had progressed through additional B-grade Race/Bloodline processing before CAP57 but the exact retained source was not searchable in live GitHub. That source is now recovered exactly as CAP60/TX008. The remaining uncertainty is numerical reconciliation because B-grade Profession per-level gains are still unestablished. | targets: `02_Phill_Stat_Sheet.md`, `00_CURRENT_STATE.md`, `11_LIVE_SESSION_LEDGER.md`
+- [uncertainty — superseded by ALT-SYNC-20261101-074/075 for source availability] At CP032 time, the B-grade Race/Bloodline source was not searchable and the Profession growth was treated as unestablished. CAP60/TX008 now repairs the former; the prior-session Profession evolution source and existing repo option data repair the latter. Remaining uncertainty is the authoritative aggregate numerical reconciliation and unmerged target files. | targets: `02_Phill_Stat_Sheet.md`, `00_CURRENT_STATE.md`, `11_LIVE_SESSION_LEDGER.md`
 
 ---
 
@@ -125,7 +125,7 @@ The older pending coverage repairs `ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVE
 - Wrote the current live endpoint into `00_CURRENT_STATE.md` as `ALT-CP-20261101-032`, including Profession 351, Sacred `[Inheritance Without Possession]`, Troublebug's established identity/traits/tests, and the exact pause point.
 - Rotated the oversized live ledger by preserving the exact pre-sync blob at `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261101-072_PRE_SYNC.md` and compacting the active ledger around unresolved/PENDING work.
 
-**Not marked MERGED:** `ALT-INDEX-20261101-014` and `ALT-CP-20261101-032` remain PENDING because the authoritative mechanical bundle has not yet been fully reconciled into `02_Phill_Stat_Sheet.md`, the crafting reference and mirrors. At this historical sync point the earlier B-grade Race/Bloodline source was missing from the exact retained/indexed corpus then available, and B-grade Profession per-level gains were unestablished. No numerical stat effects were invented.
+**Not marked MERGED:** `ALT-INDEX-20261101-014` and `ALT-CP-20261101-032` remain PENDING because the authoritative mechanical bundle has not yet been fully reconciled into `02_Phill_Stat_Sheet.md`, the crafting reference and mirrors. At this historical sync point the earlier B-grade Race/Bloodline source was missing from the exact retained/indexed corpus then available, and B-grade Profession per-level gains were treated as unestablished. No numerical stat effects were invented.
 
 **Left PENDING:** all historical coverage repairs, `GAP-ASC-20261101-001`, historical `ALT-CP-20261031-031`, `ALT-INDEX-20261101-014`, and `ALT-CP-20261101-032` mechanical/crafting promotion.
 
@@ -148,8 +148,30 @@ The older pending coverage repairs `ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVE
 - [mechanics] B-grade Class rarity audit preserves functionality while reducing **[Arrow of Desolation] Legendary→Ancient**, **[Fangs of Desolation] Legendary→Ancient**, and **[Relentless Hunt] Legendary→Ancient**. Other Class skills explicitly listed in the audit retain their displayed rarities. | targets: `02_Phill_Stat_Sheet.md`, `character_sheets/current/Phill_Character_Sheet.md`
 - [mechanics] B-grade Profession rarity audit preserves functionality while reducing **[Perfect Harvest of Worthy Prey] Ancient→Epic**; other explicitly listed Profession skills retain their displayed rarities and **[Interface Without Assimilation] is Divine**. The later exact successor-bow source remains controlling for the subsequent **Epic→Sacred [Inheritance Without Possession]** evolution. | targets: `02_Phill_Stat_Sheet.md`, `07b_Mechanics_Reference.md`, `character_sheets/current/Phill_Character_Sheet.md`
 
-**Remaining uncertainty / why this sync is PARTIAL:**
-- B-grade Profession per-level attribute and Free-Point gains are still unestablished.
+**Remaining uncertainty / why this sync is PARTIAL (historical at ALT-SYNC-074):**
+- At this sync point, B-grade Profession per-level attribute and Free-Point gains were still treated as unestablished.
 - Profession subsequently reached Level 351.
-- Therefore the old exact numerical attribute table is a pre-reconciliation snapshot and no single current post-evolution numerical table is asserted here.
-- `02_Phill_Stat_Sheet.md`, `07b_Mechanics_Reference.md`, the Phill mirror, crafting reference and the successor-bow package still require a later safe long-term promotion pass. Until then, these exact PENDING deltas override stale long-term canon only for the facts they change.
+- Therefore the old exact numerical attribute table was retained as a pre-reconciliation snapshot and no single current post-evolution numerical table was asserted.
+- `02_Phill_Stat_Sheet.md`, `07b_Mechanics_Reference.md`, the Phill mirror, crafting reference and the successor-bow package still required a later safe long-term promotion pass.
+
+---
+
+## ALT-SYNC-20261101-075 — Profession-growth source correction after ALT-SYNC-074
+**Status:** PARTIAL; no story advancement.
+
+**Owner correction:** Phill pointed out that the B-grade Profession numbers were already present in the previous session transcript and should already be in the repo. Re-checking the live sources confirms this.
+
+**Verified exact Profession growth:**
+- `[Crafter of Unbound Worth]`'s prior-session evolution option establishes **+150 Wisdom, +145 Intelligence, +135 Willpower, +115 Perception, +70 Toughness, +55 Strength, +50 Free Points per Profession level — 720 total**.
+- Source: `TX-ASC-20261101-004` shard-001 msgs 0001–0015; the same option total was already carried in `02_Phill_Stat_Sheet.md`'s pending evolution-option list.
+- Phill's later OOC correction after the successor-bow craft establishes the first post-evolution Profession level: **[Crafter of Unbound Worth] Level 351**.
+
+**Correction to prior uncertainty:**
+- The statement in ALT-SYNC-074 that the B-grade Profession per-level gains were unestablished is superseded by this exact-source re-grounding.
+- The Race/Bloodline/rarity-audit source is likewise no longer missing because CAP60/TX008 repaired it.
+- What remains unresolved is **aggregate numerical stat reconciliation in the authoritative stat sheet**, not the component growth formulas. Per project authority rules, this sync does not replace explicit stat-sheet totals by freshly calculated totals.
+
+**Still PENDING before MERGED:**
+- Promote Human(B) 350, Adaptive/Curious Spirit, `[Evolution (B)]`, evolved `[Sovereign of the Hunt]`, the rarity audits, `[Crafter of Unbound Worth]` 351 growth, Sacred `[Inheritance Without Possession]`, and Troublebug into `02_Phill_Stat_Sheet.md`, `07b_Mechanics_Reference.md`, `reference/Phill_Crafting_Projects.md`, and affected mirrors.
+- Reconcile aggregate post-evolution numerical attributes only through the authoritative stat-sheet workflow; do not infer them from arithmetic in runtime prose.
+- Unrelated transcript gaps `GAP-ASC-20261101-001` and `GAP-ASC-20261101-002` remain unchanged.
