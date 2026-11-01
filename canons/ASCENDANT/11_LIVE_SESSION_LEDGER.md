@@ -240,3 +240,6 @@ The older pending coverage repairs `ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVE
 
 ## ALT-SYNC-20261101-066 — Free Point allocation revised against effective stats
 **Status:** PARTIAL; no story advancement. Owner-requested: stats now shown with a separate equipment column; allocation redone on effective (native + equipment) values, so all 2,320 Free Points go to Vitality. Native 511,419; effective 571,636; Health 469,290.
+
+## ALT-SYNC-20261101-067 — Equipment points redistributed for parity
+**Status:** PARTIAL; no story advancement. Owner-requested: the +60,217 equipment attributes were redistributed to level the lowest effective stats (Vitality had received 0); effective total unchanged at 571,636.

@@ -61,23 +61,23 @@ Where sources disagree on an intermediate value, the disagreement is noted rathe
 
 | Attribute | Old native (330/332/330) | Base after levels and +500 (+ Free Points) | Multiplier | **Native** | **Equipment** | **Effective (native + equipment)** |
 |---|---:|---:|---:|---:|---:|---:|
-| Strength | 42,313 | 29,217 | ×1.85 | 54,051 | +8,462 | **62,513** |
-| Agility | 50,515 | 34,098 | ×1.85 | 63,082 | +10,103 | **73,185** |
-| Endurance | 41,697 | 28,229 | ×1.85 | 52,224 | +8,339 | **60,563** |
-| Vitality | 34,581 | 21,746 + 2,320 = 24,066 | ×1.95 | 46,929 | +0 | **46,929** |
-| Toughness | 36,393 | 24,667 | ×1.85 | 45,635 | +1,809 | **47,444** |
-| Wisdom | 48,372 | 33,146 | ×1.86 | 61,651 | +9,674 | **71,325** |
-| Intelligence | 38,420 | 26,825 | ×1.85 | 49,626 | +0 | **49,626** |
-| Perception | 57,644 | 39,758 | ×1.85 | 73,552 | +11,528 | **85,080** |
-| Willpower | 51,512 | 34,769 | ×1.86 | 64,669 | +10,302 | **74,971** |
-| **Total** | 401,447 | | | **511,419** | **+60,217** | **571,636** |
+| Strength | 42,313 | 29,217 | ×1.85 | 54,051 | +7,672 | **61,723** |
+| Agility | 50,515 | 34,098 | ×1.85 | 63,082 | +0 | **63,082** |
+| Endurance | 41,697 | 28,229 | ×1.85 | 52,224 | +9,498 | **61,722** |
+| Vitality | 34,581 | 21,746 + 2,320 = 24,066 | ×1.95 | 46,929 | +14,793 | **61,722** |
+| Toughness | 36,393 | 24,667 | ×1.85 | 45,635 | +16,087 | **61,722** |
+| Wisdom | 48,372 | 33,146 | ×1.86 | 61,651 | +71 | **61,722** |
+| Intelligence | 38,420 | 26,825 | ×1.85 | 49,626 | +12,096 | **61,722** |
+| Perception | 57,644 | 39,758 | ×1.85 | 73,552 | +0 | **73,552** |
+| Willpower | 51,512 | 34,769 | ×1.86 | 64,669 | +0 | **64,669** |
+| **Total** | 401,447 | | | **511,419** | **+60,217** (redistributed) | **571,636** |
 | **Unspent Free Points** | 0 | | | **0** (2,320 earned: 16×45 + 18×50 + 20×35; allocated below) | | |
 
 **Resource pools (current):** Health 469,290 (Vitality ×10); Mana 770,638 (Wisdom ×12.5, rounded); Stamina 600,576 (Endurance ×11.5).
 
-**Equipment:** the persistent equipment-derived attributes (cap +60,217) are unchanged and appear in their own column above; they do not receive percentage amplifiers. Effective total **571,636**. (The earlier note that Phill has never used attribute-granting equipment stands: treat the equipment column as the cap, not as a confirmed item set.)
+**Equipment (redistributed at `ALT-SYNC-20261101-067`):** the cap of **+60,217** equipment-derived attributes is unchanged in total but was **redistributed** to follow the same parity logic. Equipment points are not multiplied by the percentage stack, so they are placed where they close gaps most directly. Water-filling the effective stats gives a common level of about **61,722** for Endurance, Vitality, Toughness, Wisdom and Intelligence (Strength 61,723), while Agility (63,082), Willpower (64,669) and Perception (73,552) are already above it and receive none. Old distribution (Str +8,462, Agi +10,103, End +8,339, Tough +1,809, Wis +9,674, Per +11,528, Will +10,302, Vit and Int 0) is retained in the historical sections; it was never tied to a confirmed item set. Pools (Health, Mana, Stamina) use native values only, as before. Effective total **571,636**.
 
-**Free Point allocation (owner request, revised at `ALT-SYNC-20261101-066`):** goal: bring the lowest stats toward parity as efficiently as possible, measured on the **effective** values (native + equipment), because equipment is a fixed addition that does not receive the percentage stack. Each Free Point added to the base is multiplied by that stat's stack, so Vitality (×1.95 from [Bloodline Patriarch]) gains 1.95 per point against 1.85 for most stats. Vitality has no equipment bonus and is the lowest effective stat (42,405, against Toughness 47,444 and Intelligence 49,626), and even after +2,320 points (46,929) it is still the lowest, so **all 2,320 went to Vitality**. This replaces the earlier native-only split (+1,979 Vitality, +341 Toughness). The next stats to lift are Toughness (47,444) and Intelligence (49,626).
+**Free Point allocation (owner request, revised at `ALT-SYNC-20261101-066`):** goal: bring the lowest stats toward parity as efficiently as possible, measured on the **effective** values (native + equipment), because equipment is a fixed addition that does not receive the percentage stack. Each Free Point added to the base is multiplied by that stat's stack, so Vitality (×1.95 from [Bloodline Patriarch]) gains 1.95 per point against 1.85 for most stats. Vitality has no equipment bonus and is the lowest effective stat (42,405, against Toughness 47,444 and Intelligence 49,626), and even after +2,320 points (46,929) it is still the lowest, so **all 2,320 went to Vitality** (highest multiplier, lowest stat). This replaces the earlier native-only split (+1,979 Vitality, +341 Toughness). The equipment points are then distributed to level the remaining low stats (see Equipment above). The next stats to lift are Toughness (47,444) and Intelligence (49,626).
 
 **Not applied:** the pending B-grade Profession evolution's per-level bonuses (up to 720 per level at the selection) and Race evolution; any B-grade Class per-level bonus of [Relentless Hunter of the Living Principle] (not established). Treat these as the next reconciliation.
 

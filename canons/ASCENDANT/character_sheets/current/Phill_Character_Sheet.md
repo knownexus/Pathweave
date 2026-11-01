@@ -142,3 +142,6 @@ Apply the current Character Bible and Relationship Map identity/relationship loc
 
 ## Currentization — ALT-SYNC-20261101-064
 - Reconciled native attributes (Str 54,051 / Agi 63,082 / End 52,224 / Vit 46,929 / Tough 45,635 / Wis 61,651 / Int 49,626 / Per 73,552 / Will 64,669; total 511,419 native, +60,217 equipment, 571,636 effective; Free Points 0 (all 2,320 allocated to Vitality)); title [Armourer of the Unbound Path] (+500, +30%). Detail in `02_Phill_Stat_Sheet.md` §1.2.
+
+## Currentization — ALT-SYNC-20261101-067
+- Equipment-derived attributes (+60,217 total) redistributed for parity: Str +7,672 / End +9,498 / Vit +14,793 / Tough +16,087 / Wis +71 / Int +12,096 (Agi, Per, Will 0). Effective: Str 61,723; Agi 63,082; End 61,722; Vit 61,722; Tough 61,722; Wis 61,722; Int 61,722; Per 73,552; Will 64,669 (total 571,636).
