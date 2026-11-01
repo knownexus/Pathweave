@@ -28,7 +28,11 @@ The four covers are the same people, not new characters. Each cover has its own 
 
 ## Exact present endpoint (provisional, after checkpoint ALT-CP-20261031-031)
 
-**When/where:** late night of the day after the Court day, the Academy dorms' common area, then Phill's private simulated spaces, and now Phill's **soul space**. Present in the soul space: Phill, Umbra, Jake Thayne and Caleb, plus Eve (as Nevermore in a localised form), Artemis, Mira and Art, invited for Phill's Profession evolution. Sable remains Jake Thayne's passenger (carriage dare).
+**When/where:** late night of the day after the Court day; Phill's soul space (reached from the Academy dorms' common area after his private simulated spaces).
+
+**Who:** Phill, Umbra, Jake Thayne, Caleb, Eve, Artemis, Mira, Art.
+
+Present: Phill (as Jake), Umbra (as Vi), Jake Thayne (Charlie), Caleb (Eli), Eve, Artemis, Mira, Art. Eve appears as Nevermore in a localised form; Eve, Artemis, Mira and Art were invited for Phill's Profession evolution. Sable remains Jake Thayne's passenger (carriage dare).
 
 **What happened since the dare game:** Caleb completed the hobnob dare by using the sims as furniture; Jake's dare from Caleb (get Phill to voluntarily give him a possession) ended with Phill tossing Jake a cube of iron-man-style nano-armour. In Phill's simulation, Jake learned to fly it and fought simulated C- and B-grade monsters with its true AI (Phill's voice and humour); Phill unlocked **restriction level 0** (adds [Precognative Analysis]). The armour is **[Aegis of the Unseen Horizon]**, Transcendent Path-Bound equipment, **bound to Jake Thayne** (standby form: glove). System: title **[Armourer of the Unbound Path]** (+500 all stats, +30% all stats); Originator effect **[The Craft Does Not Own the Bearer]**; [Crafter of Worthy Prey] reached **Level 350** (B-grade Profession evolution threshold; the scene text "300" was an error); stat sheet reconciled at `ALT-SYNC-20261101-064`. With the others' help Phill chose **[Interface Without Assimilation]** (Divine) as his final C-grade Profession skill, rejecting the signature skill [Craft of the Unbound Becoming] on principle. Evolution accepted; five options listed; Mira, Art, Artemis and Eve favour **[Crafter of Unbound Worth]**.
 

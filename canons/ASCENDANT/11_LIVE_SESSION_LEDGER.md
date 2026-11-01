@@ -255,3 +255,6 @@ The older pending coverage repairs `ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVE
 
 ## ALT-SYNC-20261101-071 — Phill's creations consolidated
 **Status:** PARTIAL; no story advancement. `reference/Phill_Crafting_Projects.md` rebuilt as the single list of Phill's creations and projects (quick index; own gear; items for others with rarities and features; living creations; devices; tattoos and gifts; scenarios; projects in progress; books; not-his; rewards held), drawn from existing canon only.
+
+## ALT-SYNC-20261101-072 — State roster format fix
+**Status:** PARTIAL; no story advancement. `00_CURRENT_STATE.md` endpoint now has an explicit `**When/where:**` line, a `**Who:**` roster and a `Present:` list of participants only, so the `[[start]]` scene-context gate (which returned `SCENE_UNRESOLVED`) can resolve them. No canon changed.
