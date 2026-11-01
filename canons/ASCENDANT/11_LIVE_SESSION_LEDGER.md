@@ -252,3 +252,6 @@ The older pending coverage repairs `ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVE
 
 ## ALT-SYNC-20261101-070 — System profiles for the main group
 **Status:** PARTIAL; no story advancement. Owner-requested review: new `character_sheets/system_profiles/` with levels, attributes, titles, skills and equipment. Jake Thayne from his canon level-349 status (Primal Hunter Ch. 1269) plus story changes ([Hubris], the Aegis, upgraded [Arcane Powershot] and [Protean Arrow of Avaricious Horizons], [Long-Suffering Companion]); Caleb and Miranda from canon at the matching time; Mira, Art, Blue, Billy, Morenaga and Arnold's numbers invented at peak C-grade; gods and Eve get canon/story facts only, no stats. Sources marked [C]/[S]/[I] in each file.
+
+## ALT-SYNC-20261101-071 — Phill's creations consolidated
+**Status:** PARTIAL; no story advancement. `reference/Phill_Crafting_Projects.md` rebuilt as the single list of Phill's creations and projects (quick index; own gear; items for others with rarities and features; living creations; devices; tattoos and gifts; scenarios; projects in progress; books; not-his; rewards held), drawn from existing canon only.
