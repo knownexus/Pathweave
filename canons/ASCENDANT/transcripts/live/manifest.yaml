@@ -3,16 +3,16 @@
 schema: pathweave-live-capture-manifest/v2
 canon: ASCENDANT
 capture_root: canons/ASCENDANT/transcripts/live/captures
-next_sequence: 57
-total_captures: 20
-total_messages: 385
+next_sequence: 58
+total_captures: 21
+total_messages: 400
 last_capture:
-  id: CAP-ASC-20261031-000056
-  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261031-000056.md
-  sha256: 8db100ea1de98445a98cb5708d7c6ee75f16ac498ec3cfab94f6297366a766ff
-  message_count: 21
+  id: CAP-ASC-20261101-000057
+  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261101-000057.md
+  sha256: f4966bf450719036765801b01e5fc0fd7761714c4fdf0940112634f43faf376b
+  message_count: 15
   overlap_with_previous: 0
 last_message:
   role: USER
-  starts: "Umbra. You have heard that trainees have been complaining that a new academy scenario assessment which you designed part of is \"basically impossible\", and are r"
-  ends: "to indicate injury or kills are used)) ((unknown to umbra, this is a form of Kobayashi Maru, where it is designed for her teammates and potentially her to die))"
+  starts: "She's also cute"
+  ends: "She's also cute"
