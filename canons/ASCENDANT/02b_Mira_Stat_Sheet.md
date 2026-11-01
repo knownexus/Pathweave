@@ -14,6 +14,8 @@
 
 ---
 
+**Stats, titles and gear added at review `ALT-SYNC-20261101-070`:** see `character_sheets/system_profiles/Mira_System_Profile.md` (attributes, titles, reviewed skill rarities, named bow). The tables below keep the original listings.
+
 ## SECTION 1 — Current Mechanical State (live canon)
 
 ### 1.1 Identity and progression

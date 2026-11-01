@@ -1,0 +1,49 @@
+**BRANCH GUARD:** ASCENDANT persistent canon only.
+
+# Caleb Thayne — System Profile (ASCENDANT)
+
+**Source key:** **[C]** = Primal Hunter canon; **[S]** = established in this story; **[I]** = invented at the owner-requested review (`ALT-SYNC-20261101-070`), believable placeholder that later play may revise.
+
+**Basis:** canon at the same point as Jake's level 349 (between canon level 300+, Chapter 1159, and 350+, Chapter 1351), so **peak C-grade**. Canon gives his Legacy, Blessing, title and a few skills but no full status screen; the rest is [I].
+
+## Levels
+| Field | Value |
+|---|---|
+| Race | Human (C) — Level 349 [C-timing, I exact] |
+| Class | Legacy Class of Tenlucis (C-grade) — Level 349 [C]; the exact C-grade class name is not given in the sources consulted |
+| Profession | Citylord (Skyggen) — Level 349 [C profession, I level] |
+| Blessing | Divine Blessing of Umbra [C] |
+| Legacy | The Dark Heavens of Tenlucis: consumes and assimilates Records, constantly tempering his magic; forces him to keep earning Records or lose skills [C] |
+| Notable trait | Exceptional aura resistance (stands upright before gods) [C] |
+| Court role | Judge of the Court of Shadows (Earth) [C/S] |
+
+## Attributes [I]
+| Attribute | Value |
+|---|---:|
+| Strength | 21,600 |
+| Agility | 34,800 |
+| Endurance | 24,300 |
+| Vitality | 26,900 |
+| Toughness | 22,100 |
+| Wisdom | 51,200 |
+| Intelligence | 54,700 |
+| Perception | 38,900 |
+| Willpower | 58,400 |
+| **Total** | **332,900** |
+| Free Points | 0 |
+
+Caster build: Willpower, Intelligence and Wisdom lead (the Dark Heavens pressure his mind and soul); modest physical stats.
+
+## Titles
+- [C] Forerunner of the New World.
+- [I] Perfect Evolution (D-grade); Evolution (C-grade); Holder of a God's Divine Blessing; Nobility: Count (as Citylord of Skyggen); Unshaken Before the Divine (aura resistance; no numbers).
+
+## Skills
+- [C] Black Lightning (orbs and bolts); Mana Barrier; Dark Lightning Bolt (Uncommon, early); Ascension of Tenlucis; Thundershadow Vault of Tenlucis (Ancient).
+- [I] Dark Heavens Mandate (Mythical, Legacy core: Records assimilation, scaling dark-lightning potency); Judgement of the Silent Court (Legendary, verdict-bound shadow restraint); Stormshroud Step (Legendary, shadow-lightning movement); Citylord's Ledger (Legendary profession: city defence arrays, authority over Skyggen's wards); Voice of the Judge (Ancient profession: calm-inducing authority aura).
+
+## Equipment [I]
+- Judge's mantle of layered shadow silk (Legendary; dampens presence, stores one prepared lightning circuit).
+- Twin conductive focus rings (Ancient; +300 Intelligence, +300 Willpower each).
+- Skyggen defensive artifacts for family and city (barriers that auto-deploy) [C].
+- In the Academy exercise his skills and experience remain sealed [S].

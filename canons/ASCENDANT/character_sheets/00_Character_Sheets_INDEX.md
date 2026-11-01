@@ -88,3 +88,6 @@ The authoritative display rule lives in `07_Rules_and_System_Mechanics.md`.
 - The AI renders displayed Vex messages as Markdown blockquotes, e.g. `> 🦋 **Jake:** message text`.  
 - Use each character's canon-established Vex emoji. If none is established, show the bolded name without inventing one.  
 - Current established identities: 🦊 Phill; 🌿 Mira; 🏹 Art; 🦋 Jake; 🐺 Goddess Artemis; 🐦 Sylphie; 🐍 Villy. Minaga has **no established icon**.
+
+## System profiles (`ALT-SYNC-20261101-070`)
+Mechanical profiles for the main group (Jake Thayne, Caleb, Mira, Art, Blue, Billy, Morenaga, Miranda, Arnold; canon-and-story-only notes for Villy, Artemis, Umbra and Eve) are in `system_profiles/` (index: `system_profiles/00_SYSTEM_PROFILES_INDEX.md`).

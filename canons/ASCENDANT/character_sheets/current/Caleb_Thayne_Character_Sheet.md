@@ -1,5 +1,7 @@
 # Caleb Thayne — Current Character Mirror (ASCENDANT)
 
+**System profile (levels, stats, titles, skills, equipment):** `../system_profiles/Caleb_Thayne_System_Profile.md` (`ALT-SYNC-20261101-070`).
+
 **Authority:** fast-reference mirror only. Higher-authority ASCENDANT canon wins.
 
 **Currentized through:** ALT-CP-20261011-012 / ALT-SYNC-20261011-010.
@@ -18,7 +20,7 @@
 ## Identity / role
 - Jake Thayne's younger brother.
 - **Judge of the Court of Shadows.**
-- No exact grade, System power set or further Court rank/title is established here.
+- Grade, System power set and equipment are now set in his System profile (owner-requested review); no further Court rank/title is established.
 
 ## Portrayal
 - Calm, observant, security-minded and dry.

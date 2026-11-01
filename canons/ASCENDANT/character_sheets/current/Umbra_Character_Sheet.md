@@ -1,5 +1,7 @@
 # Umbra / Mistress of Shadows — Current Character Mirror (ASCENDANT)
 
+**System profile (levels, stats, titles, skills, equipment):** `../system_profiles/Gods_and_Entities_System_Profile.md` (`ALT-SYNC-20261101-070`).
+
 ## Current relationship / identity portrayal lock
 
 Vi/Vierna is Umbra; Academy Jake is Phill under a memory restriction, **not a second boyfriend**. Phill and Umbra remain one mutually loving, established couple. She remembers their Court-business, spars, dates, domestic intimacy and reconciliation; he currently lacks sealed combat memories. She explicitly said “I love you, Phill” to restricted Phill and he answered “I love you Umby.” Do not imply competing partners, make her rediscover his familiar traits, or regress their relationship to new courtship. She respects his present choice to remain restricted and will not restore him merely because she misses unrestricted experiences. Her independence, Court leadership, strategic judgment, competitiveness, dry humour, affection, and boundaries remain active together. Follow current Character Bible and Relationship Map if any historical mirror differs. All other bonds receive the same identity, agency and knowledge-boundary checks.

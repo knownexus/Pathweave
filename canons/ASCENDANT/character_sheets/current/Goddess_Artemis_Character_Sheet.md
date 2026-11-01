@@ -1,5 +1,7 @@
 # Goddess Artemis — Current Character Mirror (ALT)
 
+**System profile (levels, stats, titles, skills, equipment):** `../system_profiles/Gods_and_Entities_System_Profile.md` (`ALT-SYNC-20261101-070`).
+
 **Authority:** fast-reference mirror only; higher-authority ALT canon wins.
 
 **Currentized through:** ALT-CP-20261010-011 / ALT-SYNC-20261010-009.

@@ -249,3 +249,6 @@ The older pending coverage repairs `ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVE
 
 ## ALT-SYNC-20261101-069 — Phill stat sheet history archived
 **Status:** PARTIAL; no story advancement. The chronological log and older live syncs (old Section 2 through ALT-SYNC-20261012-013) moved verbatim to `reference/Phill_Stat_Sheet_History.md`; `02_Phill_Stat_Sheet.md` keeps Part A, Section 1 and the later addenda. No values changed.
+
+## ALT-SYNC-20261101-070 — System profiles for the main group
+**Status:** PARTIAL; no story advancement. Owner-requested review: new `character_sheets/system_profiles/` with levels, attributes, titles, skills and equipment. Jake Thayne from his canon level-349 status (Primal Hunter Ch. 1269) plus story changes ([Hubris], the Aegis, upgraded [Arcane Powershot] and [Protean Arrow of Avaricious Horizons], [Long-Suffering Companion]); Caleb and Miranda from canon at the matching time; Mira, Art, Blue, Billy, Morenaga and Arnold's numbers invented at peak C-grade; gods and Eve get canon/story facts only, no stats. Sources marked [C]/[S]/[I] in each file.

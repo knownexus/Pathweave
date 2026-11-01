@@ -1,5 +1,7 @@
 # Miranda — Current Character / Knowledge Mirror (ASCENDANT)
 
+**System profile (levels, stats, titles, skills, equipment):** `../system_profiles/Miranda_Wells_System_Profile.md` (`ALT-SYNC-20261101-070`).
+
 **Authority:** fast-reference mirror only. `01_Character_Bible.md` controls portrayal/knowledge and `03_Relationship_Map.md` controls relationships; newer PENDING corrections win. This mirror intentionally avoids inventing unestablished mechanics or personality detail.
 
 **Currentized through:** ALT-CP-20261012-014 / ALT-SYNC-20261012-012.
