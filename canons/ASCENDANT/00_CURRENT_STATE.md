@@ -3,11 +3,11 @@
 **BRANCH GUARD:** ASCENDANT persistent canon only. Never use this state to update ROOT.
 
 **Current checkpoint:** ALT-CP-20261031-031 — Academy dorm common area — dare game checkpoint after Umbra's nickname dare
-**Latest sync attempt:** `ALT-SYNC-20261101-062` — `PARTIAL` (all discovery entries promoted; coverage repairs remain)  
+**Latest sync attempt:** `ALT-SYNC-20261101-064` — `PARTIAL` (all discovery entries promoted; coverage repairs remain)  
 **Last complete safe-canon sync:** `ALT-SYNC-20261022-033`  
-**Saved endpoint:** ALT-CP-20261031-031 (after Umbra's nickname dare); **provisional endpoint (sync-derived, NOT a checkpoint):** the end of `TX-ASC-20261101-002`, below.  
+**Saved endpoint:** ALT-CP-20261031-031 (after Umbra's nickname dare); **provisional endpoint (sync-derived, NOT a checkpoint):** the end of `TX-ASC-20261101-004`, below.  
 **Scene status:** paused OOC by `[[checkpoint]]`; do not advance the story as part of maintenance.  
-**Transcript capture:** `TX-ASC-20261022-001` (msgs 1–1004) is the exact source to the 22 October corridor endpoint; `TX-ASC-20261022-002` through `TX-ASC-20261101-002` (all indexed, callback chunks to `131`) carry the story after it.
+**Transcript capture:** `TX-ASC-20261022-001` (msgs 1–1004) is the exact source to the 22 October corridor endpoint; `TX-ASC-20261022-002` through `TX-ASC-20261101-004` (all indexed, callback chunks to `133`) carry the story after it.
 
 ## Names — read before writing any Academy scene
 
@@ -28,17 +28,17 @@ The four covers are the same people, not new characters. Each cover has its own 
 
 ## Exact present endpoint (provisional, after checkpoint ALT-CP-20261031-031)
 
-**When/where:** late night of the day after the Court day, the Academy dorms' common area, then Phill's private simulation of a small fortress. Present: Phill (as Jake), Umbra (as Vi), Jake Thayne (Charlie) and Caleb (Eli). Sable remains Jake Thayne's passenger (carriage dare for the evening). The quail egg was put back in storage with no effect.
+**When/where:** late night of the day after the Court day, the Academy dorms' common area, then Phill's private simulated spaces, and now Phill's **soul space**. Present in the soul space: Phill, Umbra, Jake Thayne and Caleb, plus Eve (as Nevermore in a localised form), Artemis, Mira and Art, invited for Phill's Profession evolution. Sable remains Jake Thayne's passenger (carriage dare).
 
-**Dare game (rules agreed this night):** symmetrical dares; **three vetoes each for the whole game, one per turn**; a vetoed dare gets a replacement, and the original may be done if the replacement is worse; a genuine attempt that fails counts; deliberately failing (agreed by the other three) means redo or out. Order after the redraw: **Caleb → Jake Thayne → Phill → Umbra → Caleb**. Established nicknames from Umbra's dare: **Troublebug** (Phill), **Foxling** (Jake Thayne), **Button** (Caleb), **Shadelet** (Umbra); in use since by Umbra, Jake and Caleb; Phill still calls her "Little moon" in Vex chat.
+**What happened since the dare game:** Caleb completed the hobnob dare by using the sims as furniture; Jake's dare from Caleb (get Phill to voluntarily give him a possession) ended with Phill tossing Jake a cube of iron-man-style nano-armour. In Phill's simulation, Jake learned to fly it and fought simulated C- and B-grade monsters with its true AI (Phill's voice and humour); Phill unlocked **restriction level 0** (adds [Precognative Analysis]). The armour is **[Aegis of the Unseen Horizon]**, Transcendent Path-Bound equipment, **bound to Jake Thayne** (standby form: glove). System: title **[Armourer of the Unbound Path]** (+500 all stats, +30% all stats); Originator effect **[The Craft Does Not Own the Bearer]**; [Crafter of Worthy Prey] reached **Level 350** (B-grade Profession evolution threshold; the scene text "300" was an error); stat sheet reconciled at `ALT-SYNC-20261101-064`. With the others' help Phill chose **[Interface Without Assimilation]** (Divine) as his final C-grade Profession skill, rejecting the signature skill [Craft of the Unbound Becoming] on principle. Evolution accepted; five options listed; Mira, Art, Artemis and Eve favour **[Crafter of Unbound Worth]**.
 
-**Latest dares (after the checkpoint):** Caleb's make-Jake-laugh dare completed; Jake stacked six chips; Phill built a twelve-chip tower; Phill's apprentice roleplay (Umbra dismisses Charlie); Caleb disguised Jake with a throw, glasses and a cushion collar; Jake's award speech; Phill defended "Troublebug" as an Academy title; **Umbra performed Phill's Kobayashi Maru assessment (100/100)**; Caleb made Jake say "Button" in eight seconds; Phill argued water is the most dangerous object; Umbra named a dislike for each (Phill spends himself too easily; Jake compresses opinions into "fine"; Caleb stays unreadable) and Phill said he will try. **Current dare:** Umbra dared Caleb to steal a hobnob from a small fortress (Phill's simulation) guarded by sims of Phill, Umbra and Jake Thayne without their powers, skills or combat experience (same personalities). Phill can reverse any harm. Caleb's first attempt was caught by Sim-Umbra; his second attempt is a negotiation at the entrance using a second hobnob.
+**Pending decision:** Phill's B-grade Profession evolution: [Grand Crafter of the Worthy Hunt] 680, [Architect of Enduring Legacies] 700, [Covenant Artificer of the Unbound] 710, [Artificer of Separate Concord] 710, [Crafter of Unbound Worth] 720. **Do not choose for him.** Race evolution is not triggered.
 
-**Memory state:** unchanged: factual and autobiographical memory restored; combat experiential memory sealed.
+**Memory state:** unchanged for Phill, Umbra and Caleb: factual and autobiographical memory restored; combat experiential memory sealed. **Jake Thayne's Academy seal was removed by Phill with his approval when he put on the Aegis.** The Aegis AI has no name yet; Jake will be prompted to name it when next activated.
 
-**Commitments (tomorrow):** the **Three Shadows** analysis lesson (Seris Veyra; all four on one team); Charlie's lecture dare; Vale's "retirement" tea and Phill's chocolate cake (Eve wants a picture); Phill teaches Varun's intermediate class and plans to use the Kobayashi Maru assessment (state the criteria first, debrief, say Umbra scored 100/100, do not reveal her route); the Vex Inc. services proposal for the Court; a reverse biscuit dare (Caleb inside, three of them steal); a fight with Jake Thayne once combat is unsealed; the pajamas; Villy's timeout box.
+**Commitments (tomorrow):** the Three Shadows lesson (Seris Veyra); Charlie's lecture dare; Vale's tea and Phill's cake; Phill teaches Varun's class (Kobayashi Maru assessment); the Vex Inc. Court proposal; a reverse biscuit dare; a fight with Jake Thayne once combat is unsealed; the pajamas; Villy's timeout box.
 
-**Earlier (27-31 Oct, full detail in canon files):** Court trial approved in principle; Response to Compromise; restriction change; Cheat, Arthur and Phill's backstory; the casino pitch, Eve's Court partnership approval, poker bounty.
+**Earlier (27-31 Oct, full detail in canon files):** see the Bible and Timeline.
 
 ## Exercise state (partly superseded)
 
@@ -80,4 +80,4 @@ Fuller cover detail: `character_sheets/covers/`.
 
 ## Resume instruction
 
-Resume in Phill's simulated fortress with Caleb at the entrance bargaining for the hobnob (second attempt) while Sim-Phill, Sim-Umbra and Sim-Jake Thayne guard it and the real Phill, Umbra and Jake Thayne watch through panes. The saved checkpoint (ALT-CP-20261031-031) is earlier; this endpoint was derived from transcripts, not saved from the live chat: if the chat shows a later point, trust the chat and run `[[checkpoint]]`.
+Resume in Phill's soul space: five B-grade Profession evolutions are on offer, Eve, Artemis, Mira and Art have given their views, and the choice is Phill's. The saved checkpoint (ALT-CP-20261031-031) is earlier; this endpoint was derived from transcripts, not saved from the live chat: if the chat shows a later point, trust the chat and run `[[checkpoint]]`.

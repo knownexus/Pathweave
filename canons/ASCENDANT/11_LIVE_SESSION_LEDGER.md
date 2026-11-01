@@ -220,3 +220,32 @@ The older pending coverage repairs `ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVE
 
 ## ALT-SYNC-20261101-062 — Dare-game captures and "Pathweave ready" export indexed and promoted
 **Status:** PARTIAL; no story advancement or checkpoint (the live checkpoint ALT-CP-20261031-031 is earlier than the provisional endpoint). Indexed `TX-ASC-20261031-002`–`-010` (CAP-000048…056) and `TX-ASC-20261101-001`/`-002` (owner export) into chunks 121–131 (`ALT-INDEX-20261101-001`…`011`); promoted to authority files, mirrors, Court folder, guards, provenance map and `00_CURRENT_STATE.md` (endpoint: biscuit fortress). `GAP-ASC-20261031-001` repaired by the owner export. **Left PENDING:** coverage repairs only.
+
+## ALT-INDEX-20261101-012 — Hobnob dare ends, Aegis created and bound, final skill options
+**Status:** MERGED via `ALT-SYNC-20261101-063` (bounded promotion).
+**Source:** `TX-ASC-20261101-003` (callback chunk 132).
+
+## ALT-INDEX-20261101-013 — Interface Without Assimilation chosen; five B-grade options
+**Status:** MERGED via `ALT-SYNC-20261101-063` (bounded promotion).
+**Source:** `TX-ASC-20261101-004` (callback chunk 133).
+
+## ALT-SYNC-20261101-063 — "Pathweave Status" export indexed and promoted
+**Status:** PARTIAL; no story advancement or checkpoint. Imported `TX-ASC-20261101-003`/`-004` (filename order fixed so part 1 precedes part 2), indexed (chunks 132-133, `ALT-INDEX-20261101-012`/`013`), promoted to authority files, mirrors, `07b`, crafting reference, guards, provenance map and `00_CURRENT_STATE.md` (endpoint: pending B-grade Profession choice). **Left PENDING:** coverage repairs only; Profession level conflict (300 vs 343) logged in `08`/`09`.
+
+## ALT-SYNC-20261101-064 — Owner corrections and Phill stat reconciliation
+**Status:** PARTIAL; no story advancement. Owner corrections (1 Nov): Profession reached 350, not 300; the Aegis AI is unnamed (Jake names it on next activation); Jake Thayne's Academy seal was removed by Phill with his approval. Phill's stat sheet reconciled (Race 346 / Class 350 / Profession 350; total 506,895; 2,320 Free Points unspent; new title [Armourer of the Unbound Path]).
+
+## ALT-SYNC-20261101-065 — Free Point allocation
+**Status:** PARTIAL; no story advancement. Owner-requested: Phill's 2,320 Free Points allocated to the lowest stats using the stat percentage titles: +1,979 Vitality, +341 Toughness. Totals: native 511,384; effective 571,601; Health 462,640.
+
+## ALT-SYNC-20261101-066 — Free Point allocation revised against effective stats
+**Status:** PARTIAL; no story advancement. Owner-requested: stats now shown with a separate equipment column; allocation redone on effective (native + equipment) values, so all 2,320 Free Points go to Vitality. Native 511,419; effective 571,636; Health 469,290.
+
+## ALT-SYNC-20261101-067 — Equipment points redistributed for parity
+**Status:** PARTIAL; no story advancement. Owner-requested: the +60,217 equipment attributes were redistributed to level the lowest effective stats (Vitality had received 0); effective total unchanged at 571,636.
+
+## ALT-SYNC-20261101-068 — Phill stat sheet reorganised
+**Status:** PARTIAL; no story advancement. `02_Phill_Stat_Sheet.md` now opens with Part A, a one-page current quick reference (levels, attributes with native/equipment/effective columns, titles with numbers, skills, equipment, pending items, section index); the old header notes moved to §1.13. No values changed.
+
+## ALT-SYNC-20261101-069 — Phill stat sheet history archived
+**Status:** PARTIAL; no story advancement. The chronological log and older live syncs (old Section 2 through ALT-SYNC-20261012-013) moved verbatim to `reference/Phill_Stat_Sheet_History.md`; `02_Phill_Stat_Sheet.md` keeps Part A, Section 1 and the later addenda. No values changed.

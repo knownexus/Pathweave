@@ -73,3 +73,6 @@
 | **Original Minaga satire manuscript** | Shelved | Earlier humorous project, 229+ sections before pivot to the practical labyrinth guide. Distinct from the spoiler-free edition; no confirmed standalone publication. | `chapters/Chapter_14_Derek_the_Chair.md` |
 
 **Scope caution:** Book titles and statuses are grounded in the cited story sources, not inferred from Vex Inc's later publishing negotiations. Publication dates, contracts and distribution terms are not established by this reference.
+
+## Completed — Aegis of the Unseen Horizon (ALT-SYNC-20261101-063)
+- Nano-armour cube, true AI (Phill's voice), flight, repulsors, katars, bow, 50% augmentation (2 hours on/off), Jake-Protocol-Omega, restriction level 0 with [Precognative Analysis]; bound to Jake Thayne. Made over the weeks since they met; finished "last week". Source: `TX-ASC-20261101-003`.

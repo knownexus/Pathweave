@@ -65,3 +65,6 @@ Apply the current Character Bible and Relationship Map identity/relationship loc
 
 ## Currentization — ALT-SYNC-20261101-062
 - Nicknamed "Button"; made Jake laugh; won the "Button" dare in eight seconds; attempting the hobnob fortress; his sitting-room wall is pale grey (Jake dislikes it).
+
+## Currentization — ALT-SYNC-20261101-063
+- Completed the hobnob dare by using the defenders as moving furniture; proposed the possession dare for Jake.

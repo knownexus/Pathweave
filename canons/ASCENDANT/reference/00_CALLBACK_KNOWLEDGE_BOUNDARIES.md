@@ -107,3 +107,6 @@ Chunk references are `<number> <date>`: callback files `057`–`061` exist for b
 
 ## Addition — ALT-SYNC-20261101-062
 | Dare game, simulations, Kobayashi Maru assessment — `121`-`131 20261031/20261101` | The four. Phill's soul-space simulations are visible only to him unless projected. |
+
+## Addition — ALT-SYNC-20261101-063
+| Aegis, title, skill selection, Eve's interface consent — `132`, `133 20261101` | Phill, Umbra, Jake Thayne, Caleb; soul-space attendees Eve, Artemis, Mira, Art. The Academy does not know. |

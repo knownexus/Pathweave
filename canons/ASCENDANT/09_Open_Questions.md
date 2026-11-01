@@ -185,3 +185,7 @@ Like Section 2, this is **not a question Phill can answer**. It is a documented 
 - Who are Ressa and Dalen (Academy staff or assessment constructs)?
 - Does the quail egg have any later role?
 - Is a Phill-run Kobayashi Maru lesson approved by the Academy?
+
+## Open questions — ALT-SYNC-20261101-063
+- Which B-grade Profession evolution does Phill choose?
+- Is Jake Thayne's Academy seal restored after the Aegis session, or does it stay removed? (Owner retcon: removed with his approval when he put the suit on.)

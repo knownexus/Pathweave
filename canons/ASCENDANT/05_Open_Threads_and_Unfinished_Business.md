@@ -795,3 +795,9 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 - **Phill's lesson:** use the Kobayashi Maru assessment (criteria stated, mandatory debrief, "Umbra scored 100/100").
 - **Phill's habit of spending himself:** he promised to try noticing it; the others will say when they see it.
 - **The invented 08:30 breakfast-room history and pilot proposal:** a joke from the dare game, not a real Academy proposal.
+
+## Open threads — ALT-SYNC-20261101-063
+- **Pending B-grade Profession evolution** (five options; Phill undecided).
+- **Phill's Race evolution** (not yet triggered).
+- **A bounded interface with Eve** (terms to define together).
+- **Aegis follow-ups:** Jake's testing; the AI's name; Phill may update restriction levels.

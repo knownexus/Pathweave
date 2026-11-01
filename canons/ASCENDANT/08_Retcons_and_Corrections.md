@@ -371,3 +371,9 @@ Portrayal corrections the owner issued in play; the corrected version is control
 - **Turn order (owner, `TX-ASC-20261101-001` msg 0153):** after the redraw the order is Caleb → Jake Thayne → Phill → Umbra; one dare was done out of order and does not advance the circuit.
 - **Nicknames:** the checkpoint ledger treated them as scene outputs; later play uses them freely, so they are established in play.
 - **Gap `GAP-ASC-20261031-001`:** repaired by the owner export `TX-ASC-20261101-001` (exact source).
+
+## Corrections — ALT-SYNC-20261101-063
+- **Profession level (owner, 1 Nov):** the scene text "reached Level 300" (`TX-ASC-20261101-003` msg 0120, `-004` msg 0013) was a mistake; the Profession reached **350**, prompting the evolution. The stat sheet is updated (`ALT-SYNC-20261101-064`).
+- **Academy seal on Jake Thayne (owner retcon, 1 Nov):** Phill removed the seal on Jake Thayne, with Jake's approval, when Jake put the Aegis on so he could enjoy it. Umbra's and Caleb's seals are unchanged.
+- **Aegis AI name (owner):** the AI has no name; Jake will be prompted to name it the next time he activates the armour.
+- **Owner OOC:** characters are real personalities, not comic relief; the first title reward was undervalued (raised to +500/+30%); the first final-skill menu was wasteful and was rebuilt (one evolution option, four new skills, one signature).

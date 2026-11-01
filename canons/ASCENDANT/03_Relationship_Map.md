@@ -931,3 +931,7 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 ## Currentization — ALT-SYNC-20261101-062
 - **Nicknames inside the group:** Umbra → Phill "Troublebug", Jake Thayne "Foxling", Caleb "Button", herself "Shadelet"; Phill → Umbra "Little moon"; used consistently thereafter. Source: `TX-ASC-20261101-001`/`-002`.
 - **Umbra and Phill.** "Hottest academic scoring": Phill finds Umbra scoring 100/100 on his scenario attractive. Source: `-002`.
+
+## Currentization — ALT-SYNC-20261101-063
+- **Phill and Jake Thayne.** Phill gave Jake a Transcendent Path-bound suit; Jake accepted the binding; Jake remarks that Phill's Transcendent skill "suited" him.
+- **Phill and Eve.** Eve consented in principle to a bounded interface with her; Phill asked privately and later disclosed the exchange with her permission.

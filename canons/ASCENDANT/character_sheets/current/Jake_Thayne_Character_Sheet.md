@@ -87,3 +87,9 @@ Apply the current Character Bible and Relationship Map identity/relationship loc
 
 ## Currentization — ALT-SYNC-20261101-062
 - Nicknamed "Foxling"; wore a disguise; gave a fictional award speech; said "Button" in eight seconds; told Caleb he hates the pale grey wall; praised Phill as a very good friend.
+
+## Currentization — ALT-SYNC-20261101-063
+- Bearer of [Aegis of the Unseen Horizon] (glove standby; Transcendent Path-Bound; restriction level 0 unlocked).
+
+## Currentization — ALT-SYNC-20261101-064
+- Academy seal removed by Phill with Jake's approval when he put on the Aegis (owner retcon). The Aegis AI is unnamed; Jake will be prompted to name it when next activated.
