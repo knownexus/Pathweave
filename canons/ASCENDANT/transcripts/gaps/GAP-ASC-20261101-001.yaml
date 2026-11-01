@@ -1,0 +1,9 @@
+schema: pathweave-transcript-gap/v1
+gap_id: GAP-ASC-20261101-001
+canon: ASCENDANT
+status: unresolved
+date_recorded: 2026-11-01
+coverage_repair: ALT-COVERAGE-REPAIR-20261101-017
+meaning: CAP-ASC-20261101-000059 was captured from the earliest exact retained visible turn after the prior live-tail boundary receipt/messages were no longer available in chat context. Exact text preserved in CAP-ASC-20261101-000057, CAP-ASC-20261101-000058 and CAP-ASC-20261101-000059 remains authoritative for each retained span, but continuity into the start of CAP-ASC-20261101-000059 was not verified. The missing or overlapping boundary wording must not be reconstructed from summaries.
+source_receipt: CAP-ASC-20261101-000057 / CAP-ASC-20261101-000058 -> CAP-ASC-20261101-000059
+repair_rule: Import only an exact later chat export/source that proves the missing boundary and surrounding order. Deduplicate only proven byte-identical overlap. Never reconstruct literal dialogue/narration from current-state summaries, semantic canon, generated memory or this gap description.

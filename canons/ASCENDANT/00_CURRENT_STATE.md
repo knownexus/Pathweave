@@ -3,11 +3,11 @@
 **BRANCH GUARD:** ASCENDANT persistent canon only. Never use this state to update ROOT.
 
 **Current checkpoint:** ALT-CP-20261101-032 — soul-space workshop — Troublebug tested and [Inheritance Without Possession] shared
-**Latest sync attempt:** `ALT-SYNC-20261101-073` — `PARTIAL` (current live endpoint durably checkpointed; successor-bow/skill package remains PENDING for full mechanical promotion because the earlier B-grade Race/Bloodline span lacks an exact retained source and B-grade Profession per-level gains are unestablished)  
+**Latest sync attempt:** `ALT-SYNC-20261101-074` — `PARTIAL` (the previously missing exact B-grade Race/Bloodline/rarity-audit source has been recovered from this branch as `CAP-ASC-20261101-000060` / `TX-ASC-20261101-008` and promoted into live PENDING authority; full long-term mechanical promotion remains pending because B-grade Profession per-level gains and the resulting post-Level-351 numerical reconciliation are still unestablished)  
 **Last complete safe-canon sync:** `ALT-SYNC-20261022-033`  
 **Saved endpoint:** ALT-CP-20261101-032.  
 **Scene status:** paused OOC by `[[sync]]`; do not advance the story as part of maintenance.  
-**Transcript capture:** current exact tail is preserved in `CAP-ASC-20261101-000059` at commit `675f8ca8a7aa9ad2122ea9dc7ab8d2a347f8d044`; coverage is **UNKNOWN** with structured gap `GAP-ASC-20261101-001`. The earlier exact craft is in `CAP-ASC-20261101-000057` / `TX-ASC-20261101-005`; bow testing/name continuation is in `CAP-ASC-20261101-000058`. Never reconstruct unavailable wording before their verified boundaries.
+**Transcript capture:** the present endpoint tail remains preserved in `CAP-ASC-20261101-000059` at commit `675f8ca8a7aa9ad2122ea9dc7ab8d2a347f8d044`; its start coverage is **UNKNOWN** and is tracked by `GAP-ASC-20261101-001`. The earlier exact craft is in `CAP-ASC-20261101-000057` / `TX-ASC-20261101-005`; bow testing/name continuation is in `CAP-ASC-20261101-000058`. The previously missing B-grade Race/Bloodline/rarity-audit span is now preserved exactly in targeted repair capture `CAP-ASC-20261101-000060` and package `TX-ASC-20261101-008`; that capture is **PARTIAL only with respect to branched-chat text before its first supplied exact message**, tracked separately by `GAP-ASC-20261101-002`. Its supplied evolution/audit span is exact. Never reconstruct wording outside verified capture boundaries.
 
 ## Names — read before writing any Academy scene
 
@@ -35,6 +35,11 @@ Present: Phill, Umbra, Jake Thayne, Caleb, Eve in a localized Nevermore form, Ar
 
 ### Immediate live sequence
 
+- The repaired exact evolution source (`CAP-ASC-20261101-000060` / `TX-ASC-20261101-008`) establishes Phill's Race as **[Human (B)] — Level 350**. Phill explicitly corrected the racial progression rule in-session: Race level increases to the average of Class and Profession; with both at 350 during the evolution, Race reconciled to 350 and evolved from Human (C) to Human (B).
+- Human (B) base racial growth is **+54 all stats and +135 Free Points per Race level**. Phill selected **[Adaptive Spirit of Man] (Unique)** and **[Curious Spirit of Man] (Unique)**. Adaptive specializes Endurance/Vitality/Agility, grants **+10%** to those three attributes, and makes genuine lived exposure more productive for future adaptation; Curious specializes Perception/Intelligence/Willpower, grants **+10%** to those three attributes, and rewards genuine investigation/understanding. Each establishes **+15** B-grade racial growth per level to its three specialized attributes, **+10** retroactive C-grade growth per level, and **+5** retroactive earlier-grade growth per level. There is no specialization overlap.
+- Phill received ordinary **[Evolution (B)]**, granting **+1,800 all stats**. **Perfect Evolution (B) was explicitly not granted.** The exact current post-evolution numerical attribute table is still unreconciled because the B-grade Profession's per-level gains remain unestablished and Profession later reached 351.
+- **[Sovereign of the Hunt]** retained its name and Unique Bloodline status but evolved at B-grade. Adaptations earned through genuine lived exposure may leave dormant adaptive imprints; sufficiently analogous later problems can reactivate compatible imprints faster, and mutually compatible earned imprints may combine. Understanding improves adaptation precision but does not replace exposure; truly novel threats remain novel. The Bloodline does not copy foreign abilities, manufacture unsupported immunities, or guarantee survival/adaptation before death. The source explicitly distinguishes this from [The Hunter's Answer] and recognizes separate synergy with both new Human racial skills.
+- The B-grade skill-rarity audit preserved functionality while reducing **[Arrow of Desolation] Legendary → Ancient**, **[Fangs of Desolation] Legendary → Ancient**, **[Relentless Hunt] Legendary → Ancient**, and **[Perfect Harvest of Worthy Prey] Ancient → Epic**. Other Class/Profession skills explicitly listed in the audit retained their displayed rarities. The later successor-bow craft subsequently evolved [Perfect Harvest of Worthy Prey] from Epic into Sacred [Inheritance Without Possession].
 - Phill's B-grade Profession is explicitly established by the exact craft source as **[Crafter of Unbound Worth]**. After the successor-bow craft, Phill OOC-corrected that he gained his **first new Profession level**, putting the Profession at **Level 351**. The B-grade Profession's per-level attribute/Free-Point gains have not been established, so do **not** invent or recalculate current numerical stats from this level.
 - `[Perfect Harvest of Worthy Prey]` had been corrected by the earlier rarity audit to **Epic**. During the successor-bow craft it evolved **Epic → Sacred [Inheritance Without Possession]** by guiding a separable legacy directly from the damaged old bow into a compatible successor without first possessing it.
 - `[Inheritance Without Possession]` preserves transferable qualities/principles/affinities/Record-bearing truths/developmental tendencies/unresolved purpose only where they are genuinely separable and compatible. It does **not** copy souls, Paths, skills, identities, ownership, authority, relationships or other inseparable/exclusive Records; it creates neither consent nor compatibility and cannot preserve what no longer exists.
@@ -47,7 +52,7 @@ Present: Phill, Umbra, Jake Thayne, Caleb, Eve in a localized Nevermore form, Ar
 
 ### Mechanical synchronization boundary
 
-The active chat progressed through additional B-grade Race/Bloodline processing before `CAP-ASC-20261101-000057`, but the exact retained source for that span is not presently available in live GitHub search. Do **not** restore stale C-grade Race facts as though the active chat had not progressed, and do **not** reconstruct the missing Race/Bloodline choices or numerical effects from summaries/model memory. Those details remain PENDING exact-source reconciliation. Likewise, the authoritative stat sheet's numerical attributes are the last exact pre-Level-351 values until the B-grade Profession per-level gains are established.
+The previously missing B-grade Race/Bloodline/rarity-audit span has now been repaired from exact visible branch text and is preserved in `CAP-ASC-20261101-000060` / `TX-ASC-20261101-008`; the Race/Bloodline choices and audit results above are therefore source-backed rather than reconstructed from memory. The authoritative stat sheet's existing numerical attribute table remains the last exact pre-reconciliation snapshot: B-grade Profession per-level attribute/Free-Point gains are still unestablished, Profession subsequently reached Level 351, and the newly restored Race/title/racial-skill modifiers have not yet been folded into a single verified current numerical table. Do not invent the unresolved Profession progression or silently present the old table as post-evolution totals.
 
 ## Memory state
 
@@ -74,13 +79,14 @@ The active chat progressed through additional B-grade Race/Bloodline processing 
 - **Phill and Arthur:** Arthur's containment/decoy and contingency remain active; Umbra, Jake and Caleb want no repeat meetings until better understood.
 - **Academy:** sparring tournament Saturday 7 November (registration closes Wednesday 4 November); Tessa; old-courtyard markings; kitchen-coordinator approval; Lysa's attraction to Jake (canon; unacknowledged); Adrian Vale.
 - Revenge coalitions against Phill: **Mira + Novi** and **Art + Artemis**; Irish-dance date; recurring cuddle appointment.
-- **Mechanical reconciliation:** exact earlier B-grade Race/Bloodline source; B-grade Profession per-level gains; current post-Level-351 numerical stat reconciliation; full promotion of `ALT-INDEX-20261101-014` and `ALT-CP-20261101-032` into stat/crafting authority and mirrors.
+- **Mechanical reconciliation:** B-grade Profession per-level gains; current post-Level-351 numerical stat reconciliation; full long-term promotion of the repaired `CAP-ASC-20261101-000060` / `TX-ASC-20261101-008` Race/Bloodline/audit facts plus `ALT-INDEX-20261101-014` and `ALT-CP-20261101-032` into stat/mechanics/crafting authority and mirrors. The earlier exact B-grade Race/Bloodline source itself is no longer missing.
 
 ## Still-open maintenance boundaries
 
 - Historical coverage repairs remain unresolved unless an exact authorized source repairs them; never reconstruct missing literal wording.
 - `GAP-ASC-20261101-001` remains open for the unverified CAP57→CAP59 visible-tail boundary. A verified partial/unknown capture protects its exact span but does not prove the earlier boundary.
-- The earlier B-grade Race/Bloodline span is not to be reconstructed from generated summaries.
+- `GAP-ASC-20261101-002` records only the unknown branched-chat text before the first exact message supplied to targeted repair capture CAP60. It does **not** invalidate the exact B-grade evolution/audit messages preserved inside CAP60/TX008.
+- The earlier B-grade Race/Bloodline span is now recovered exactly in `CAP-ASC-20261101-000060` / `TX-ASC-20261101-008`; use that source rather than generated summaries.
 
 ## Resume instruction
 

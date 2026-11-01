@@ -1,0 +1,10 @@
+schema: pathweave-transcript-gap/v1
+gap_id: GAP-ASC-20261101-002
+canon: ASCENDANT
+status: unresolved
+date_recorded: 2026-11-01
+coverage_repair: ALT-COVERAGE-REPAIR-20261101-018
+meaning: CAP-ASC-20261101-000060 is a targeted exact-source repair captured from a branched chat. Its first supplied retained message and all 11 retained messages are exact and recover the B-grade Race/Bloodline/rarity-audit span that was unavailable during ALT-SYNC-20261101-073. The capture does not claim complete coverage of any earlier branched-chat text before its first supplied message. During checkpoint preparation the capture helper proposed the already-reserved GAP-ASC-20261101-001 identifier for this separate pre-start uncertainty; maintenance deliberately preserves GAP-001 for the established CAP57→CAP59 boundary and records this distinct uncertainty as GAP-002 instead.
+source_receipt: CAP-ASC-20261101-000060 / TX-ASC-20261101-008
+first_exact_recoverable_text: "Done, I'm now a Crafter of unbound worth apparently"
+repair_rule: Treat the supplied CAP60/TX008 messages as exact evidence for their span. Repair only any unknown text before the first retained message from a later exact source/export; never infer that missing pre-start text from summaries or from the recovered messages themselves.
