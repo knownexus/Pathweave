@@ -1,28 +1,112 @@
 **BRANCH GUARD:** ASCENDANT persistent canon only. Never use this file to update ROOT.
 
-# Phill's Crafting Projects and Books
+# Phill's Creations and Projects
 
-**Purpose:** one place to see what Phill is making, has promised, has designed or has finished, plus his writing projects. A reference layer, not a new authority tier: the canon files cited on each line win any conflict. Do not invent stats, names, rarities, mechanics or publication status.
+**Purpose:** the single list of everything Phill has made, designed, promised or written, with each item's rarity, stats and features where canon gives them. A reference layer, not a new authority tier: the canon files cited on each line win any conflict. **Do not invent** stats, names, rarities or mechanics here; "not established" means the story has not said.
 
-**Maintenance:** a `[[checkpoint]]`/`[[sync]]` that starts, changes or finishes a crafting or writing project updates this file in the same commit, after authoritative canon is updated (`control/00h` §3). Phill never maintains it by hand.
+**Maintenance:** a `[[checkpoint]]`/`[[sync]]` that starts, changes or finishes a creation or project updates this file in the same commit, after authoritative canon is updated (`control/00h` §3). Phill never maintains it by hand. Reorganised into one file at `ALT-SYNC-20261101-071`.
 
-**Status words:** **Active** (being worked on or in testing) · **Promised** (agreed, not started) · **Proposed** (idea or design only) · **Stalled** (started long ago, never shown finished) · **Done** (finished on page) · **Done off-screen** (finished by owner ruling, no on-page scene).
+**Status words:** **Done** (finished on page) · **Done off-screen** (owner ruling) · **Active** (being worked on or tested) · **Promised** · **Proposed** · **Stalled**.
 
-**Crafting snapshot:** supplied document current through `ALT-SYNC-20261029-059`. Writing references below include older transcript and chapter evidence; do not assume all statuses are current without checking later canon.
+## Part 1 — Quick index
 
-## Active
+| Creation | Made for / held by | Rarity | Status |
+|---|---|---|---|
+| Signature bow (name open) | Phill | Mythical, still evolving | Done |
+| Paired short swords | Phill | Not established | Done |
+| Lightweight C-grade hunting armour | Phill | C-grade, rarity not established | Done |
+| Phasing armour (prototype) | Phill | Not established | Done |
+| Aegis of the Unseen Horizon | Jake Thayne | **Transcendent, Path-Bound** | Done (1 Nov) |
+| Hubris | Jake Thayne | **Sacred** bow, soulbound | Done |
+| Hat of the Silly Silly Snake | Villy | Mythical, Nascent-Path | Done |
+| Vest of the Verdant Companion | Sylphie | Mythical, soulbound | Done |
+| Three legendary shadow daggers | Umbra | Legendary (each) | Done |
+| Leonard-motif hunting armour | Mira | Not established | Done |
+| Artemis' Continuance | Art | Unique, Subject-Bound | Done |
+| Blue's Continuity Choker | Blue | Unique, Soul-Bound | Done |
+| Blue's continuity-substrate cube | Blue | Not established | Done |
+| Prey Seeker's Helm (Leonard's helmet) | Leonard | Equipment Path (Nascent-Stable) | Done |
+| Bruce's equipment line | Bruce | Not established | Done off-screen |
+| Sable (living shadow-fox tattoo) | Umbra | Not a System item | Done |
+| Fen (fox companion) | Artemis | Not a System item | Done |
+| Shadownet translator | Umbra / the Court | Not established | Active (Court testing) |
+| Transformation collars (Vex, Artemis, Owlbra) | Phill, Artemis, Umbra | Not established | Done |
+| DOUG | Phill | Not established | Done |
+| Desolation containment devices | Phill | Not established | Done (tested) |
+| Derek the chair | Phill | Mana construct | Done |
+| Tattoos (Artemis's Flutters, Jake's wager tattoos) | Artemis, Jake Thayne | Not System items | Done |
+| Translucent plates (nine) | Phill and eight friends | Not established | Done |
+| Personalised sevens | Jake Thayne, Caleb, Umbra, Sable | Card illusions on real cards | Done |
+| Prototype Vex Plush Number One | Mira | Not established | Done |
+| Kobayashi Maru assessment | Phill's lesson | Scenario design | Done (Umbra 100/100) |
+| Time-perware | Phill (with Aeon, Mira) | Not established | Stalled |
+| Enchanted pajamas | Phill, Umbra, Jake Thayne, Caleb | Not established | Promised |
+| Chocolate cake for Varun's tea | Keth Varun's tea | — | Promised |
+
+## Part 2 — Equipment and items
+
+### Phill's own gear
+- **Signature bow** (name intentionally left open) — made at E-grade from the remains of a Unique Lifeform (earned [Crafter of the Unique]); reforged through D-grade into **Mythical** (earned [Myth Originator]); keeps evolving through C-grade. Extreme draw strength. It was badly damaged during the Floor-100 period and Phill said he needs a new bow; no replacement is named. Source: `02_Phill_Stat_Sheet.md` §1.9; ALT-SYNC-20261005-004.
+- **Paired short swords** — personally crafted, complementary: one Desolation-oriented (magical reinforcement, armour, barriers, persistent effects, regeneration), one Shadow-oriented (speed, misdirection, concealed attacks, unusual angles); built for fast bow/blade switching. Source: `02_Phill_Stat_Sheet.md` §1.9.
+- **Hunting armour** — personally crafted, lightweight C-grade; priority mobility > magical resistance > environmental resistance > physical protection. Source: §1.9.
+- **Phasing armour** — separate equipment worn under his shadow armour (the shadow armour itself is a manual skill); a prototype intent-locked, selective covered-region phasing armour that phases at the point of contact so an arrow passes through. Unnamed, no rarity. Source: `07b_Mechanics_Reference.md` (ALT-SYNC-20261022-032, ALT-CP-20261018-023).
+- Phill has never used attribute-granting equipment; the seven stored set frameworks were **purchased**, not made (§1.9).
+
+### Made for others
+- **[Aegis of the Unseen Horizon]** — Transcendent, Path-Bound, bound to Jake Thayne (1 Nov). Nano-armour that deploys from a cube or any chosen standby shape (Jake chose a glove); fits any humanoid of reasonable size. Features: adaptive armour; morphic standby form; Hunter's Shroud (invisibility for the suit or suit and wearer); a **true AI** (not a thread) speaking in Phill's voice with his humour, currently unnamed (Jake names it on next activation); powered flight; repulsors; energy katars; energy bow; **+50% reaction speed, speed and strength** while fully deployed, bypassing System equipment limits (about 2 hours on, 2 hours off); adaptive synchronisation that never overrides the bearer; **Jake-Protocol-Omega** (360-degree analysis pulse calibrated to Jake's Bloodline); **restriction level 0** (authorisation Thayne18496Alpha) adds [Precognative Analysis] to the feed; pre-System Earth music archive. Made with Phill's Transcendent skill; built since he met Jake, finished "last week". Earned Phill [Armourer of the Unbound Path] (+500 all, +30% all) and the Originator effect [The Craft Does Not Own the Bearer]. Source: `TX-ASC-20261101-003`.
+- **[Hubris]** — **Sacred** bow, soulbound to Jake Thayne. Project name "Project Nibble Bones"; built from Villy's and Billy's stolen fangs with both provenances preserved. Reconciles to Jake's current morphology; manifests unprompted to pulse at compliments. Exact fang count is an open question. Source: `10_World_Glossary.md`; `07b`.
+- **[Hat of the Silly Silly Snake]** — **Mythical, Nascent-Path** equipment for Villy. Holds one sealed, single-use, bearer-sovereign charge of Phill's [Desolation of Connection] (no predetermined target) and a boopable embroidered snake; Villy holds full sovereignty over its development. Crafting it took the Profession 327 → 330. The sealed charge is an open thread. Source: glossary; `05_Open_Threads…` (b) item 1.
+- **[Vest of the Verdant Companion]** — **Mythical** companion equipment for Sylphie, designed before meeting her; voluntarily soulbound; large attribute bonuses (exact numbers not established) and **Windborne Continuity**, so its bonuses persist through her wind-elemental transformation. Source: glossary.
+- **Three legendary shadow daggers** — **Legendary** set gifted to Umbra at dinner. Each can turn selectively intangible, pass through shields, armour and barriers that cannot stop intangible objects, and stop at a chosen depth; the wielder decides each use whether it interacts physically; with a Shadow affinity a thrown dagger recalls to the hand. Separate from the older wager knives. Source: `02_Phill_Stat_Sheet.md` Section 2 gift record; `TX-ASC-20261016-001`.
+- **Mira's Leonard-motif hunting armour** — green, made to her spec (mobility-first, impact distribution, stealth-compatible, hidden pockets, no obvious wards); secretly enchanted with Wind-Woven Deflection, Kinetic Reclamation, self-repair, spatial pockets, a hidden last-resort emergency enchantment (vital-area failure only, no cost to Mira, mechanism never disclosed) and a joke profanity-censor collar. Field-tested against mundane and Desolation arrows. Rarity not established. Source: `02b_Mira_Stat_Sheet.md` §1.5.
+- **[Artemis' Continuance]** — **Unique, Soul-Compatible/Subject-Bound**: a dark-metal pendant built around the [Keystone of the Continuing Self], engraved with one broken-and-rejoined line, no symbol of the real Artemis; gives Art a fully solid, controllable body whose form follows her current self-expression. Source: glossary; `06_Resolved_Threads.md` item 15.
+- **[Blue's Continuity Choker]** — **Unique, Soul-Bound**: physical anchor of the relational sigil linking Blue's soul-space perspective to a System-recognised Continuity Arbitration reference, later to her external body. Its creation chain raised the Profession 290 → 292. Source: glossary.
+- **Blue's continuity-substrate cube** — non-combat device that stores Records and supports, without forcing, her forming an independent Truesoul through four voluntary stages ending in "Independent anchoring"; co-designed with Blue; Phill removed from review authority. Led to her Unique Lifeform status and his titles [Namer of the Unique] and [Catalyst of the Unbound Legacy]. Source: glossary; Stat Sheet History item 46.
+- **Prey Seeker's Helm** — Leonard's redesigned helmet; the first confirmed Equipment Path (Nascent-Stable), named from Leonard's own preferences. The earlier helmet carried two hidden single-charge enchantments (a damage shield; a fear-triggered shadow-step escape). Source: glossary; `chapters/Chapter_02…`.
+- **Bruce's equipment line** — flight harness, reinforced chest guard, aerodynamic helmet and mounting point; made off-screen (owner ruling, 29 Oct); no stats. Source: `ALT-SYNC-20261029-059`.
+
+## Part 3 — Living creations and constructs
+- **Sable** — living shadow-fox tattoo made for Umbra; default state is the tattoo on Umbra's **left shoulder**; steps off as a finger-sized 3D fox by Umbra's will (golden eyes); fox-level instincts, learns simple commands (roll over, paw, come, attack). Not a System item or person. Source: `character_sheets/current/Sable_Character_Sheet.md`; `08` (Sable correction).
+- **Fen** — tiny persistent fox companion made as Artemis's promised reward, named by her; not a copy of Phill; functions without him while ambient mana exists. Source: `01_Character_Bible.md`.
+- **Shadow foxes Fen, Jen and Nora** — Phill's shadow constructs from the Court training (Nora is the "mother"; this Fen is not Artemis's Fen). Source: Umbra and Court records.
+- **The Aegis AI** — a true artificial intelligence inside the Aegis (see above).
+- **Blue's manifestation architecture** — the safe external-manifestation design that earned [Maker of a Door for Two]; with Blue, the stable "one soul, two perspectives" rebuild ([A Promise Made Structural]). Source: Stat Sheet History items 23-27.
+
+## Part 4 — Devices and gadgets
+- **Shadownet translator** — **Active**, built and in Court testing. Shadow device carrying intent as resonance, tuned to Umbra's Shadow Realm so it needs no operator; converts speech to resonance and back for the aware shadows; given to Umbra. Building it upgraded [Shadowed Assembly] Ancient → Legendary. Source: `court_of_shadows/07_…`; `07b`.
+- **Transformation collars** — Blue designed the original VEX fox-transformation platform; Phill substantially improved it (staged proprioception handoff, wearer-governed instinct channels, anti-emotional-inference clause, Dynamic Instinct Governor, selectable Embodiment Depth: Form / Integrated / Native). Versions: Phill's Vex fox form; Artemis's collar (form-only for grade purposes); Umbra's barn-owl form "Owlbra". Source: `07b`; `01_Character_Bible.md`.
+- **DOUG** — autonomous spherical observation and mapping gadget (configurable highlighting, occlusion limits); boops, darts at and mildly shocks Charlie, guards seats, delivers cookies. Source: covers; `04_Timeline.md`.
+- **Desolation containment devices** — small triangular devices: threshold momentum removal; a four-device square contained Umbra's attempted escape (including a shadow-realm transition). Release passphrase "please". Hidden mechanics not established. Source: `02_Phill_Stat_Sheet.md` Section 2.
+- **Derek the chair** — mana-constructed chair from Minaga's Labyrinth, named and carried; upgraded with storage pockets and a shadow-lined quick-release sling. Source: glossary.
+
+## Part 5 — Tattoos, gifts and keepsakes
+- **Tattoos** — Phill creates visual and moving tattoos directly on skin (about 1 second to 5 minutes), removable at range by severing the connection. Artemis kept two (public collarbone Flutter and mobile Flutter) with ownership transferred to her; Jake kept several from the tattoo wager by choice. Source: `07b`; `06_Resolved_Threads.md` items 26, 70.
+- **Nine translucent plates** — chosen in a neutral-hub workshop; combinations form images; associated with Phill, Blue, Mira, Art, Jake, Billy, Morenaga, Goddess Artemis and Villy. Blue, Billy and Morenaga's plates form a library scene; Phill kept one. Source: `04_Timeline.md`.
+- **Personalised sevens** — card magic on real cards (the faces' appearance altered, cards unchanged): bow seven (Jake Thayne), lightning seven (Caleb), crescent seven (Umbra), fox seven (Sable). Source: `TX-ASC-20261030-003`.
+- **Prototype Vex Plush Number One** — personally Mira's under her compensation agreement. Source: `vex_inc/07_DIVISIONS_BRAND_AND_IP.md`.
+- **THOK-AGEDON** — video montage of Vex hitting Jake in the forehead with arrows. Source: glossary.
+
+## Part 6 — Scenarios and designs
+- **Kobayashi Maru assessment** — a fixed no-win compound assassination scenario (predesigned lockdown protocol; scored on judgement, command and personnel preservation; pass 70). Umbra scored 100/100. Phill plans to use it in the lesson he teaches. Source: `TX-ASC-20261101-002`.
+- **Soul-space simulations** used in dares (duck defence, gala, symposium, goat classroom, biscuit fortress) — temporary, not lasting creations. Source: chunks 130-132.
+
+
+## Part 7 — Projects in progress
+
+### Active
 
 | Project | Status | Notes | Source |
 |---|---|---|---|
 | Shadownet translator (resonance-to-text) | Active — built, in Court testing | Shadow device that carries intent as resonance, tuned to Umbra's Shadow Realm so it needs no operator; given to Umbra. Controlled testing with a continuous confidence display; results unknown. Building it upgraded [Shadowed Assembly] Ancient → Legendary. | `court_of_shadows/07_Aware_Shadows_and_Shadownet.md`; `05_Open_Threads…` (SYNC-039, -046); File 02 (`ALT-SYNC-20261027-044`) |
 
-## Promised
+### Promised
 
 | Project | Status | Notes | Source |
 |---|---|---|---|
 | Matching enchanted pajamas for Jake (Phill), Vi (Umbra), Charlie (Jake Thayne) and Eli (Caleb) | Promised | Fox set exists for Phill and Umbra (Vi's gift). Proposed: Charlie a duck pattern, Eli an axolotl among foxes. Charlie wants enchanted snack pockets; Eli wants temperature regulation, durability and easy cleaning. | `05_Open_Threads…` (SYNC-033); `TX-ASC-20261022-001` msgs 0086–0090 |
+| Chocolate cake for Keth Varun's "retirement" tea | Promised | Phill bakes it; Varun sends dietary needs; Eve wants a picture. | `00_CURRENT_STATE.md` |
 
-## Proposed
+### Proposed
 
 | Project | Status | Notes | Source |
 |---|---|---|---|
@@ -34,7 +118,7 @@
 | Art's interactive Vex tattoo | Proposed | Art wants one someday; no design or placement. | `05_Open_Threads…` item 12 |
 | Cross-species bowmaking courses; free bowcraft / bow-maintenance teaching | Proposed | Teaching ideas, including commission-as-teaching pieces. | `05_Open_Threads…` items 14 / 16 and the free-bowcraft line |
 
-## Stalled
+### Stalled
 
 | Project | Status | Notes | Source |
 |---|---|---|---|
@@ -42,27 +126,8 @@
 | Blue's armour chest piece for Mira (Leonard blazon) | Stalled | Designed by Phill and approved by Mira (Ch. 2); never shown made. | `05_Open_Threads…` (b) item 3 |
 | Basilisk-hide pieces | Stalled | Quiver reinforcement, shoulder guard, Thornback-spine arrows (Ch. 1). Materials harvested; never shown made. | `05_Open_Threads…` (b) item 5 |
 
-## Done
+## Part 8 — Books and manuscripts
 
-| Project | Status | Notes | Source |
-|---|---|---|---|
-| Bruce's equipment line | **Done off-screen** (owner ruling, 29 Oct) | Flight harness, reinforced chest guard, aerodynamic helmet and mounting point, as sketched (Ch. 2). Made off-screen; nothing beyond the sketched line (stats, enchantments, "Mecha Bruce" mana-tech) is established. | owner ruling, `ALT-SYNC-20261029-059`; `02_Phill_Stat_Sheet.md` (Bruce) |
-| DOUG | Done | Autonomous spherical observation/mapping gadget; configurable highlighting, occlusion limits. | `character_sheets/covers/Jake_cover_of_Phill.md`; `04_Timeline.md` (Academy) |
-| Prototype Vex Plush Number One | Done | Personally Mira's under her compensation agreement. | `vex_inc/07_DIVISIONS_BRAND_AND_IP.md` |
-| Leonard's enchanted helmet | Done | Phill designed it (Mira approved one design); Leonard wears the finished helmet with two hidden single-charge enchantments (a shield on serious damage, a fear-triggered shadow-step escape). | `chapters/Chapter_02_leonard-bruce-and-the-secret-interface.md` § Leonard's Housewarming |
-| Villy's Hat of the Silly Silly Snake | Done | Mythical, Nascent-Path; its sealed severance charge is an open thread, not the crafting. | `05_Open_Threads…` (b) item 1 |
-
-## Not Phill's to make
-
-| Item | Who | Phill's part | Source |
-|---|---|---|---|
-| Art's bespoke livingwood bow | An unnamed bowyer, commissioned and paid for by **Mira and Jake Thayne** as their gift | He found a small asymmetry the bowyer corrected before finishing, and secretly matched their payment (private Phill↔bowyer knowledge). **Phill did not make it.** | `06_Resolved_Threads.md` item 56; `01_Character_Bible.md`; `03_Relationship_Map.md` |
-| "Phill timeout box" | Villy designs it | Phill tries to escape it. | `court_of_shadows/08_…`; `07b` "Containment" |
-| Leonard's Malefic Order guest token | Villy | None. Never shown delivered. | `05_Open_Threads…` (b) item 8 |
-| Project One (space-capable vessel) | Arnold, Vex Inc R&D | Founder; 8m Credit authorization. Research and schematics only; no vessel or R&D facility built. | `vex_inc/08_OPEN_CORPORATE_ITEMS.md` |
-| Employee time-dilation rest area | Art leads the design (Vex Inc) | None stated. Design only, not built. | `vex_inc/08_OPEN_CORPORATE_ITEMS.md` |
-
-## Phill's books and manuscripts
 
 | Book / manuscript | Status (last verified) | Notes | Source |
 |---|---|---|---|
@@ -74,5 +139,18 @@
 
 **Scope caution:** Book titles and statuses are grounded in the cited story sources, not inferred from Vex Inc's later publishing negotiations. Publication dates, contracts and distribution terms are not established by this reference.
 
-## Completed — Aegis of the Unseen Horizon (ALT-SYNC-20261101-063)
-- Nano-armour cube, true AI (Phill's voice), flight, repulsors, katars, bow, 50% augmentation (2 hours on/off), Jake-Protocol-Omega, restriction level 0 with [Precognative Analysis]; bound to Jake Thayne. Made over the weeks since they met; finished "last week". Source: `TX-ASC-20261101-003`.
+## Part 9 — Not Phill's to make
+
+
+| Item | Who | Phill's part | Source |
+|---|---|---|---|
+| Art's bespoke livingwood bow | An unnamed bowyer, commissioned and paid for by **Mira and Jake Thayne** as their gift | He found a small asymmetry the bowyer corrected before finishing, and secretly matched their payment (private Phill↔bowyer knowledge). **Phill did not make it.** | `06_Resolved_Threads.md` item 56; `01_Character_Bible.md`; `03_Relationship_Map.md` |
+| "Phill timeout box" | Villy designs it | Phill tries to escape it. | `court_of_shadows/08_…`; `07b` "Containment" |
+| Leonard's Malefic Order guest token | Villy | None. Never shown delivered. | `05_Open_Threads…` (b) item 8 |
+| Project One (space-capable vessel) | Arnold, Vex Inc R&D | Founder; 8m Credit authorization. Research and schematics only; no vessel or R&D facility built. | `vex_inc/08_OPEN_CORPORATE_ITEMS.md` |
+| Employee time-dilation rest area | Art leads the design (Vex Inc) | None stated. Design only, not built. | `vex_inc/08_OPEN_CORPORATE_ITEMS.md` |
+
+## Part 10 — Rewards he holds (not made by him)
+- **[Keystone of the Continuing Self]** — Unique, Unattuned Colosseum reward; "capacity, not the path"; now the core of Artemis' Continuance.
+- **[Witness of the Unclaimed Past]** — Mythical False Hydra reward; holds deliberately recorded "witnessed states" with protected provenance.
+- **Shard of Qualified Knowing** — Archive of Partial Truths reward; resists imposed certainty, improves provenance retention.
