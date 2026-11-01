@@ -237,3 +237,6 @@ The older pending coverage repairs `ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVE
 
 ## ALT-SYNC-20261101-065 — Free Point allocation
 **Status:** PARTIAL; no story advancement. Owner-requested: Phill's 2,320 Free Points allocated to the lowest stats using the stat percentage titles: +1,979 Vitality, +341 Toughness. Totals: native 511,384; effective 571,601; Health 462,640.
+
+## ALT-SYNC-20261101-066 — Free Point allocation revised against effective stats
+**Status:** PARTIAL; no story advancement. Owner-requested: stats now shown with a separate equipment column; allocation redone on effective (native + equipment) values, so all 2,320 Free Points go to Vitality. Native 511,419; effective 571,636; Health 469,290.

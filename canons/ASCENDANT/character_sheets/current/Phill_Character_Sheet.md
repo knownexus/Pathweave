@@ -141,4 +141,4 @@ Apply the current Character Bible and Relationship Map identity/relationship loc
 - Made and bound the Aegis for Jake Thayne; title [Armourer of the Unbound Path]; chose [Interface Without Assimilation]; B-grade Profession evolution pending.
 
 ## Currentization — ALT-SYNC-20261101-064
-- Reconciled native attributes (Str 54,051 / Agi 63,082 / End 52,224 / Vit 46,264 / Tough 46,265 / Wis 61,651 / Int 49,626 / Per 73,552 / Will 64,669; total 511,384; Free Points 0 (2,320 allocated: +1,979 Vitality, +341 Toughness)); title [Armourer of the Unbound Path] (+500, +30%). Detail in `02_Phill_Stat_Sheet.md` §1.2.
+- Reconciled native attributes (Str 54,051 / Agi 63,082 / End 52,224 / Vit 46,929 / Tough 45,635 / Wis 61,651 / Int 49,626 / Per 73,552 / Will 64,669; total 511,419 native, +60,217 equipment, 571,636 effective; Free Points 0 (all 2,320 allocated to Vitality)); title [Armourer of the Unbound Path] (+500, +30%). Detail in `02_Phill_Stat_Sheet.md` §1.2.

@@ -59,25 +59,25 @@ Where sources disagree on an intermediate value, the disagreement is noted rathe
 
 **Percentage stack (active):** normal attributes ×1.85 (+10% [Prodigious Slayer of the Mighty], +30% [Divine Prodigy], +10% [Holder of a Primordial's True Blessing], +5% [Nevermore All-Star Challenger], **+30% [Armourer of the Unbound Path]**); Vitality ×1.95 (+10% [Bloodline Patriarch]); Wisdom ×1.86 (+1% [Maker of a Door for Two]); Willpower ×1.86 (+1% [A Promise Made Structural]).
 
-| Attribute | Old (330/332/330) | Base after levels and +500 | Multiplier | **Current native value** |
-|---|---:|---:|---:|---:|
-| Strength | 42,313 | 29,217 | ×1.85 | **54,051** |
-| Agility | 50,515 | 34,098 | ×1.85 | **63,082** |
-| Endurance | 41,697 | 28,229 | ×1.85 | **52,224** |
-| Vitality | 34,581 | 21,746 +1,979 = 23,725 | ×1.95 | **46,264** |
-| Toughness | 36,393 | 24,667 +341 = 25,008 | ×1.85 | **46,265** |
-| Wisdom | 48,372 | 33,146 | ×1.86 | **61,651** |
-| Intelligence | 38,420 | 26,825 | ×1.85 | **49,626** |
-| Perception | 57,644 | 39,758 | ×1.85 | **73,552** |
-| Willpower | 51,512 | 34,769 | ×1.86 | **64,669** |
-| **Total** | 401,447 | | | **511,384** |
-| **Unspent Free Points** | 0 | | | **0** (2,320 earned: 16×45 + 18×50 + 20×35; allocated below) |
+| Attribute | Old native (330/332/330) | Base after levels and +500 (+ Free Points) | Multiplier | **Native** | **Equipment** | **Effective (native + equipment)** |
+|---|---:|---:|---:|---:|---:|---:|
+| Strength | 42,313 | 29,217 | ×1.85 | 54,051 | +8,462 | **62,513** |
+| Agility | 50,515 | 34,098 | ×1.85 | 63,082 | +10,103 | **73,185** |
+| Endurance | 41,697 | 28,229 | ×1.85 | 52,224 | +8,339 | **60,563** |
+| Vitality | 34,581 | 21,746 + 2,320 = 24,066 | ×1.95 | 46,929 | +0 | **46,929** |
+| Toughness | 36,393 | 24,667 | ×1.85 | 45,635 | +1,809 | **47,444** |
+| Wisdom | 48,372 | 33,146 | ×1.86 | 61,651 | +9,674 | **71,325** |
+| Intelligence | 38,420 | 26,825 | ×1.85 | 49,626 | +0 | **49,626** |
+| Perception | 57,644 | 39,758 | ×1.85 | 73,552 | +11,528 | **85,080** |
+| Willpower | 51,512 | 34,769 | ×1.86 | 64,669 | +10,302 | **74,971** |
+| **Total** | 401,447 | | | **511,419** | **+60,217** | **571,636** |
+| **Unspent Free Points** | 0 | | | **0** (2,320 earned: 16×45 + 18×50 + 20×35; allocated below) | | |
 
-**Resource pools (current):** Health 462,640 (Vitality ×10); Mana 770,638 (Wisdom ×12.5, rounded); Stamina 600,576 (Endurance ×11.5).
+**Resource pools (current):** Health 469,290 (Vitality ×10); Mana 770,638 (Wisdom ×12.5, rounded); Stamina 600,576 (Endurance ×11.5).
 
-**Equipment-included effective values (equipment cap unchanged at +60,217):** Strength 62,513; Agility 73,185; Endurance 60,563; Vitality 46,264; Toughness 48,074; Wisdom 71,325; Intelligence 49,626; Perception 85,080; Willpower 74,971; **effective total 571,601**. Equipment-derived attributes do not receive percentage amplifiers. (The earlier note that Phill has never used attribute-granting equipment stands: treat the equipment line as the cap, not as a confirmed item set.)
+**Equipment:** the persistent equipment-derived attributes (cap +60,217) are unchanged and appear in their own column above; they do not receive percentage amplifiers. Effective total **571,636**. (The earlier note that Phill has never used attribute-granting equipment stands: treat the equipment column as the cap, not as a confirmed item set.)
 
-**Free Point allocation (owner request, ALT-SYNC-20261101-065):** goal: bring the lowest stats toward parity as efficiently as possible, using the percentage titles. Each point added to the base is multiplied by that stat's stack, so a point in Vitality (×1.95) is worth 1.95 displayed Vitality, a point in Toughness 1.85. Vitality (lowest, and the only one with a +10% title) received **+1,979** and Toughness **+341**, which levels the two lowest stats at about 46,265 (each point went to whichever stat was lowest at that moment). Intelligence (49,626) is the next lowest; the pool was not large enough to reach it. Wisdom and Willpower carry +1% titles but are already far above the lowest stats, so they received nothing.
+**Free Point allocation (owner request, revised at `ALT-SYNC-20261101-066`):** goal: bring the lowest stats toward parity as efficiently as possible, measured on the **effective** values (native + equipment), because equipment is a fixed addition that does not receive the percentage stack. Each Free Point added to the base is multiplied by that stat's stack, so Vitality (×1.95 from [Bloodline Patriarch]) gains 1.95 per point against 1.85 for most stats. Vitality has no equipment bonus and is the lowest effective stat (42,405, against Toughness 47,444 and Intelligence 49,626), and even after +2,320 points (46,929) it is still the lowest, so **all 2,320 went to Vitality**. This replaces the earlier native-only split (+1,979 Vitality, +341 Toughness). The next stats to lift are Toughness (47,444) and Intelligence (49,626).
 
 **Not applied:** the pending B-grade Profession evolution's per-level bonuses (up to 720 per level at the selection) and Race evolution; any B-grade Class per-level bonus of [Relentless Hunter of the Living Principle] (not established). Treat these as the next reconciliation.
 
