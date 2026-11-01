@@ -189,4 +189,3 @@ Like Section 2, this is **not a question Phill can answer**. It is a documented 
 ## Open questions — ALT-SYNC-20261101-063
 - Which B-grade Profession evolution does Phill choose?
 - Is Jake Thayne's Academy seal restored after the Aegis session, or does it stay removed? (Owner retcon: removed with his approval when he put the suit on.)
-- How should Phill's 2,320 unspent Free Points be allocated?

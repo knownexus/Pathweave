@@ -55,7 +55,7 @@ Where sources disagree on an intermediate value, the disagreement is noted rathe
 
 ### 1.2 Attributes (reconciled current values — ALT-SYNC-20261101-064)
 
-**Reconciliation method (owner-requested, 1 Nov).** Starting from the last exact snapshot (Race 330 / Class 332 / Profession 330, total 401,447, 0 Free Points; shown as the historical table below), the displayed values were treated as final values after the percentage stack (the resource pools are computed from them). Each was divided by its old multiplier to get base values, then the level gains and new flat title were added, and the new multiplier applied. Gains: **Race +16 levels, Class +18, Profession +20** at the established per-level bonuses (Human C +18 all; Desolation Class +60 Per/+40 Agi/+35 Str/+30 End/+25 Int/+25 Wis/+20 Will; Worthy Prey +45 Wis/+40 Int/+35 Per/+30 Will/+25 Str/+20 Tough). **Assumptions:** B-grade Class and Profession per-level bonuses are not applied (the Class evolved at 350; the Profession evolution is unchosen); no equipment attributes were added to the native values; flat title bonuses are multiplied by percentage titles; unspent Free Points are not allocated.
+**Reconciliation method (owner-requested, 1 Nov).** Starting from the last exact snapshot (Race 330 / Class 332 / Profession 330, total 401,447, 0 Free Points; shown as the historical table below), the displayed values were treated as final values after the percentage stack (the resource pools are computed from them). Each was divided by its old multiplier to get base values, then the level gains and new flat title were added, and the new multiplier applied. Gains: **Race +16 levels, Class +18, Profession +20** at the established per-level bonuses (Human C +18 all; Desolation Class +60 Per/+40 Agi/+35 Str/+30 End/+25 Int/+25 Wis/+20 Will; Worthy Prey +45 Wis/+40 Int/+35 Per/+30 Will/+25 Str/+20 Tough). **Assumptions:** B-grade Class and Profession per-level bonuses are not applied (the Class evolved at 350; the Profession evolution is unchosen); no equipment attributes were added to the native values; flat title bonuses are multiplied by percentage titles; the 2,320 Free Points were then allocated as described next.
 
 **Percentage stack (active):** normal attributes ×1.85 (+10% [Prodigious Slayer of the Mighty], +30% [Divine Prodigy], +10% [Holder of a Primordial's True Blessing], +5% [Nevermore All-Star Challenger], **+30% [Armourer of the Unbound Path]**); Vitality ×1.95 (+10% [Bloodline Patriarch]); Wisdom ×1.86 (+1% [Maker of a Door for Two]); Willpower ×1.86 (+1% [A Promise Made Structural]).
 
@@ -64,20 +64,22 @@ Where sources disagree on an intermediate value, the disagreement is noted rathe
 | Strength | 42,313 | 29,217 | ×1.85 | **54,051** |
 | Agility | 50,515 | 34,098 | ×1.85 | **63,082** |
 | Endurance | 41,697 | 28,229 | ×1.85 | **52,224** |
-| Vitality | 34,581 | 21,746 | ×1.95 | **42,405** |
-| Toughness | 36,393 | 24,667 | ×1.85 | **45,635** |
+| Vitality | 34,581 | 21,746 +1,979 = 23,725 | ×1.95 | **46,264** |
+| Toughness | 36,393 | 24,667 +341 = 25,008 | ×1.85 | **46,265** |
 | Wisdom | 48,372 | 33,146 | ×1.86 | **61,651** |
 | Intelligence | 38,420 | 26,825 | ×1.85 | **49,626** |
 | Perception | 57,644 | 39,758 | ×1.85 | **73,552** |
 | Willpower | 51,512 | 34,769 | ×1.86 | **64,669** |
-| **Total** | 401,447 | | | **506,895** |
-| **Unspent Free Points** | 0 | | | **2,320** (16×45 + 18×50 + 20×35, unallocated) |
+| **Total** | 401,447 | | | **511,384** |
+| **Unspent Free Points** | 0 | | | **0** (2,320 earned: 16×45 + 18×50 + 20×35; allocated below) |
 
-**Resource pools (current):** Health 424,050 (Vitality ×10); Mana 770,638 (Wisdom ×12.5, rounded); Stamina 600,576 (Endurance ×11.5).
+**Resource pools (current):** Health 462,640 (Vitality ×10); Mana 770,638 (Wisdom ×12.5, rounded); Stamina 600,576 (Endurance ×11.5).
 
-**Equipment-included effective values (equipment cap unchanged at +60,217):** Strength 62,513; Agility 73,185; Endurance 60,563; Vitality 42,405; Toughness 47,444; Wisdom 71,325; Intelligence 49,626; Perception 85,080; Willpower 74,971; **effective total 567,112**. Equipment-derived attributes do not receive percentage amplifiers. (The earlier note that Phill has never used attribute-granting equipment stands: treat the equipment line as the cap, not as a confirmed item set.)
+**Equipment-included effective values (equipment cap unchanged at +60,217):** Strength 62,513; Agility 73,185; Endurance 60,563; Vitality 46,264; Toughness 48,074; Wisdom 71,325; Intelligence 49,626; Perception 85,080; Willpower 74,971; **effective total 571,601**. Equipment-derived attributes do not receive percentage amplifiers. (The earlier note that Phill has never used attribute-granting equipment stands: treat the equipment line as the cap, not as a confirmed item set.)
 
-**Not applied:** the pending B-grade Profession evolution's per-level bonuses (up to 720 per level at the selection) and Race evolution; allocation of the 2,320 Free Points; any B-grade Class per-level bonus of [Relentless Hunter of the Living Principle] (not established). Treat these as the next reconciliation.
+**Free Point allocation (owner request, ALT-SYNC-20261101-065):** goal: bring the lowest stats toward parity as efficiently as possible, using the percentage titles. Each point added to the base is multiplied by that stat's stack, so a point in Vitality (×1.95) is worth 1.95 displayed Vitality, a point in Toughness 1.85. Vitality (lowest, and the only one with a +10% title) received **+1,979** and Toughness **+341**, which levels the two lowest stats at about 46,265 (each point went to whichever stat was lowest at that moment). Intelligence (49,626) is the next lowest; the pool was not large enough to reach it. Wisdom and Willpower carry +1% titles but are already far above the lowest stats, so they received nothing.
+
+**Not applied:** the pending B-grade Profession evolution's per-level bonuses (up to 720 per level at the selection) and Race evolution; any B-grade Class per-level bonus of [Relentless Hunter of the Living Principle] (not established). Treat these as the next reconciliation.
 
 #### Historical snapshot (last exact pre-timeskip values — superseded by the table above)
 

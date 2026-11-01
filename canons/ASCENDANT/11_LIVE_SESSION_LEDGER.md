@@ -234,3 +234,6 @@ The older pending coverage repairs `ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVE
 
 ## ALT-SYNC-20261101-064 — Owner corrections and Phill stat reconciliation
 **Status:** PARTIAL; no story advancement. Owner corrections (1 Nov): Profession reached 350, not 300; the Aegis AI is unnamed (Jake names it on next activation); Jake Thayne's Academy seal was removed by Phill with his approval. Phill's stat sheet reconciled (Race 346 / Class 350 / Profession 350; total 506,895; 2,320 Free Points unspent; new title [Armourer of the Unbound Path]).
+
+## ALT-SYNC-20261101-065 — Free Point allocation
+**Status:** PARTIAL; no story advancement. Owner-requested: Phill's 2,320 Free Points allocated to the lowest stats using the stat percentage titles: +1,979 Vitality, +341 Toughness. Totals: native 511,384; effective 571,601; Health 462,640.
