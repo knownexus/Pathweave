@@ -246,3 +246,6 @@ The older pending coverage repairs `ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVE
 
 ## ALT-SYNC-20261101-068 — Phill stat sheet reorganised
 **Status:** PARTIAL; no story advancement. `02_Phill_Stat_Sheet.md` now opens with Part A, a one-page current quick reference (levels, attributes with native/equipment/effective columns, titles with numbers, skills, equipment, pending items, section index); the old header notes moved to §1.13. No values changed.
+
+## ALT-SYNC-20261101-069 — Phill stat sheet history archived
+**Status:** PARTIAL; no story advancement. The chronological log and older live syncs (old Section 2 through ALT-SYNC-20261012-013) moved verbatim to `reference/Phill_Stat_Sheet_History.md`; `02_Phill_Stat_Sheet.md` keeps Part A, Section 1 and the later addenda. No values changed.
