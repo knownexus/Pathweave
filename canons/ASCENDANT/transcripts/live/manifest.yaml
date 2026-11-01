@@ -3,16 +3,16 @@
 schema: pathweave-live-capture-manifest/v2
 canon: ASCENDANT
 capture_root: canons/ASCENDANT/transcripts/live/captures
-next_sequence: 59
-total_captures: 22
-total_messages: 398
+next_sequence: 60
+total_captures: 23
+total_messages: 403
 last_capture:
-  id: CAP-ASC-20261101-000058
-  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261101-000058.md
-  sha256: 972fd8d4d8e476925f08302e7d1afd7c78ed08f0a09f6e70dbdbc74766651d07
-  message_count: 11
-  overlap_with_previous: 1
+  id: CAP-ASC-20261101-000059
+  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261101-000059.md
+  sha256: 383c37e93df45f7c24d0e0570d3fcf8ca75fb382f38e6b4f5a618eb02cac9029
+  message_count: 5
+  overlap_with_previous: 0
 last_message:
-  role: ASSISTANT
-  starts: "I’m archiving the exact visible tail only—no checkpoint, no canon merge. I’ll anchor it to the last verified capture so overlap is safe and nothing gets reconst"
-  ends: "hiving the exact visible tail only—no checkpoint, no canon merge. I’ll anchor it to the last verified capture so overlap is safe and nothing gets reconstructed."
+  role: USER
+  starts: "[[sync]]"
+  ends: "[[sync]]"
