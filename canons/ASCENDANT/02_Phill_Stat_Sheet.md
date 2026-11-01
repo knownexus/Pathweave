@@ -6,7 +6,7 @@
 
 **Currentization:** **ALT-SYNC-20261022-033 (complete sync):** no new Race/Class/Profession levels; the Academy first instruction day (connection-movement relearned under restriction, threads) is recorded in `07b_Mechanics_Reference.md`, the current state and `character_sheets/covers/`. **ALT-SYNC-20261022-032 (complete sync):** later currentization is in the dated ASCENDANT sections at the end of this file (CP024 progression, SYNC025, SYNC030, SYNC032); the shadow armour is a manual skill and the phasing armour separate equipment. Section 1 was verified current through ALT-CP-20261018-022 / ALT-SYNC-20261018-020 in ASCENDANT. Sync020 adds only a bounded clarification of Novi’s independent outcome; no numeric or formal System mechanics changed. The ALT- prefix is retained as the historical durable-ID namespace from before the story-canon rename. This sync integrates exact-source non-System cognition/memory-partitioning, voluntary usable-limit, willing-subject and mindscape novice-perspective mechanics from `TX-ASC-20261018-002`. No Race/Class/Profession levels, native attributes, resources, Free Points, Transcendence count or stable demonstrated cognition-thread count changed; no new formal System skill name is established. Older checkpoint/sync/coverage labels below remain audit history and do not cap Section 1's current state.
 
-**Coverage:** Historical progression begins with Chapters 1–44c and continues through later New Canon, live checkpoints, the Floor-95 fork baseline, and the safe canon deltas recorded in **ALT-CP-20261004-003 / ALT-SYNC-20261004-003 (PARTIAL — SOURCE COVERAGE INCOMPLETE)**. **Section 1 is the living ASCENDANT mechanical state.** Current Race/Class/Profession remain Human(C) 346 / Class 349 / Profession 343; exact post-timeskip native attributes/resources/free points remain unreconciled. Phill has **nine confirmed Transcendences**, with [Instincts of the Unwritten Hunt] now the eighth, plus the persistent equipment-state layer, `[Bearer of the Unworn]`, seven stored set frameworks, the non-divine Phill↔Artemis Covenant, `[Elves]`, and the demonstrated consequence-routing/death-denial/morphology research applications. The partial-sync label reflects an unresolved raw-source coverage gap, not uncertainty about these recorded mechanical deltas. Section 2 remains chronological audit history.
+**Coverage:** Historical progression begins with Chapters 1–44c and continues through later New Canon, live checkpoints, the Floor-95 fork baseline, and the safe canon deltas recorded in **ALT-CP-20261004-003 / ALT-SYNC-20261004-003 (PARTIAL — SOURCE COVERAGE INCOMPLETE)**. **Section 1 is the living ASCENDANT mechanical state.** Current Race/Class/Profession are Human(C) 346 / Class 350 (B-grade) / Profession 350 (owner correction 1 Nov: the Profession reached 350, prompting its evolution); the native attributes, resources and free points were reconciled in 1.2 at `ALT-SYNC-20261101-064`. Phill has **nine confirmed Transcendences**, with [Instincts of the Unwritten Hunt] now the eighth, plus the persistent equipment-state layer, `[Bearer of the Unworn]`, seven stored set frameworks, the non-divine Phill↔Artemis Covenant, `[Elves]`, and the demonstrated consequence-routing/death-denial/morphology research applications. The partial-sync label reflects an unresolved raw-source coverage gap, not uncertainty about these recorded mechanical deltas. Section 2 remains chronological audit history.
 
 **Source priority used to build this file** (per project instruction, highest to lowest):  
 1. `Phill_Current_Skill_Sheet_AI_Reference.md` — authoritative for the END STATE (Section 1). Every explicit value there is treated as canon and was not recalculated.  
@@ -44,7 +44,7 @@ Where sources disagree on an intermediate value, the disagreement is noted rathe
 | Class | Relentless Hunter of the Living Principle — B-grade — Level 350 (evolved from Relentless Hunter of Desolation at CP024) |  
 | B-grade Evolution Challenge | **Complete** — credited retroactively to the Nevermore Endless Labyrinth Section 275 victory over a True Peak B-grade |  
 | Latest Class skill gains | [The Hunt Has No Prescribed Form] (DIVINE) and [The Hunt Proves Its Own Reach] (DIVINE), CP024; [Dominion of the Horizonless Hunt] (Mythical) evolution, CP024 |  
-| Profession | Crafter of Worthy Prey — Level 343 |  
+| Profession | Crafter of Worthy Prey — Level 350 (B-grade evolution threshold reached 1 Nov; **evolution quest complete, option not yet chosen**) |  
 | Bloodline | Sovereign of the Hunt |  
 | Affinities | Shadow / Darkness; Desolation |  
 | Combat profile | Bow / paired short swords, approximately 50/50 |  
@@ -53,9 +53,35 @@ Where sources disagree on an intermediate value, the disagreement is noted rathe
 | Primary attribute bias | Perception > Agility > Willpower > Wisdom |  
 | Path | The Path that a “path is not permission” — see [Stride Through Cause and Connection] |
 
-### 1.2 Attributes (last exact quantified pre-timeskip snapshot)
+### 1.2 Attributes (reconciled current values — ALT-SYNC-20261101-064)
 
-**Floor 95 currentization:** the level progression to Race 346 / Class 350 / Profession 343 is explicit, but the resulting native attribute totals, resource pools and unspent Free Points were not numerically reconciled in-scene. The values below remain the last exact pre-timeskip snapshot and must not be treated as current Floor-95 totals.
+**Reconciliation method (owner-requested, 1 Nov).** Starting from the last exact snapshot (Race 330 / Class 332 / Profession 330, total 401,447, 0 Free Points; shown as the historical table below), the displayed values were treated as final values after the percentage stack (the resource pools are computed from them). Each was divided by its old multiplier to get base values, then the level gains and new flat title were added, and the new multiplier applied. Gains: **Race +16 levels, Class +18, Profession +20** at the established per-level bonuses (Human C +18 all; Desolation Class +60 Per/+40 Agi/+35 Str/+30 End/+25 Int/+25 Wis/+20 Will; Worthy Prey +45 Wis/+40 Int/+35 Per/+30 Will/+25 Str/+20 Tough). **Assumptions:** B-grade Class and Profession per-level bonuses are not applied (the Class evolved at 350; the Profession evolution is unchosen); no equipment attributes were added to the native values; flat title bonuses are multiplied by percentage titles; unspent Free Points are not allocated.
+
+**Percentage stack (active):** normal attributes ×1.85 (+10% [Prodigious Slayer of the Mighty], +30% [Divine Prodigy], +10% [Holder of a Primordial's True Blessing], +5% [Nevermore All-Star Challenger], **+30% [Armourer of the Unbound Path]**); Vitality ×1.95 (+10% [Bloodline Patriarch]); Wisdom ×1.86 (+1% [Maker of a Door for Two]); Willpower ×1.86 (+1% [A Promise Made Structural]).
+
+| Attribute | Old (330/332/330) | Base after levels and +500 | Multiplier | **Current native value** |
+|---|---:|---:|---:|---:|
+| Strength | 42,313 | 29,217 | ×1.85 | **54,051** |
+| Agility | 50,515 | 34,098 | ×1.85 | **63,082** |
+| Endurance | 41,697 | 28,229 | ×1.85 | **52,224** |
+| Vitality | 34,581 | 21,746 | ×1.95 | **42,405** |
+| Toughness | 36,393 | 24,667 | ×1.85 | **45,635** |
+| Wisdom | 48,372 | 33,146 | ×1.86 | **61,651** |
+| Intelligence | 38,420 | 26,825 | ×1.85 | **49,626** |
+| Perception | 57,644 | 39,758 | ×1.85 | **73,552** |
+| Willpower | 51,512 | 34,769 | ×1.86 | **64,669** |
+| **Total** | 401,447 | | | **506,895** |
+| **Unspent Free Points** | 0 | | | **2,320** (16×45 + 18×50 + 20×35, unallocated) |
+
+**Resource pools (current):** Health 424,050 (Vitality ×10); Mana 770,638 (Wisdom ×12.5, rounded); Stamina 600,576 (Endurance ×11.5).
+
+**Equipment-included effective values (equipment cap unchanged at +60,217):** Strength 62,513; Agility 73,185; Endurance 60,563; Vitality 42,405; Toughness 47,444; Wisdom 71,325; Intelligence 49,626; Perception 85,080; Willpower 74,971; **effective total 567,112**. Equipment-derived attributes do not receive percentage amplifiers. (The earlier note that Phill has never used attribute-granting equipment stands: treat the equipment line as the cap, not as a confirmed item set.)
+
+**Not applied:** the pending B-grade Profession evolution's per-level bonuses (up to 720 per level at the selection) and Race evolution; allocation of the 2,320 Free Points; any B-grade Class per-level bonus of [Relentless Hunter of the Living Principle] (not established). Treat these as the next reconciliation.
+
+#### Historical snapshot (last exact pre-timeskip values — superseded by the table above)
+
+**Floor 95 currentization (historical, superseded by the reconciled table above):** the level progression to Race 346 / Class 350 / Profession 343 is explicit, but the resulting native attribute totals, resource pools and unspent Free Points were not numerically reconciled in-scene. The values below remain the last exact pre-timeskip snapshot and must not be treated as current Floor-95 totals.
 
 | Attribute | Current value |  
 |---|---:|  
@@ -308,6 +334,7 @@ these are conservative mechanical deltas from ALT-CP-20261004-003. The checkpoin
 | [Challenger of Primordials] | +250 Perception, +250 Willpower, +200 Wisdom, +150 Agility, +150 Toughness. |  
 | [Holder of a Primordial's True Blessing] | +5 all stats, +10% all stats; grants [Shroud of the Primordial (Divine)]. |  
 | [Overprotective Friend] *(newly confirmed, post-original-skill-sheet)* | +5 Perception. Evolved from [Comforting Friend] (Ch. 48, new canon — see Section 2 item 70); explicitly replaces [Comforting Friend]'s benefits rather than stacking with them. |  
+| [Armourer of the Unbound Path] | +500 all stats, +30% all stats. Earned 1 Nov for creating and binding Transcendent Path-Bound equipment (the Aegis of the Unseen Horizon) for Jake Thayne while still C-grade; accompanied by the Originator effect [The Craft Does Not Own the Bearer] (`TX-ASC-20261101-003`). |
 | [Bearer of the Unworn] | No attributes. Improves clarity when perceiving Phill's own equipment/attunement/ownership/set-synergy/attribute-grant relationships; Phill-established quasi-Soulbound equipment relations resist accidental disruption more, without bypassing equipment caps or legitimate deliberate severance. |
 | [Elves] | **Improved relations with elves.** Genuine System recognition during the ALT post-Floor-100 branch; Eve checked and did not create it. No numeric modifier, threshold, next tier, cap, or additional hidden effect is established. |
 
@@ -861,6 +888,6 @@ No Race, Class, Profession, attribute, Transcendence-count or equipment change i
 
 ## Currentization — ALT-SYNC-20261101-063: Profession progression (1 Nov)
 - **Title:** [Armourer of the Unbound Path] (+500 all stats, +30% all stats) for creating and binding Transcendent Path-Bound equipment for another; Originator effect [The Craft Does Not Own the Bearer] (bearer-specific creations form Path relationships more readily; independent development returns stronger Records).
-- **Profession:** the scene shows [Crafter of Worthy Prey] "reached Level 300" and the B-grade evolution threshold, which conflicts with this sheet's Level 343; Profession evolution quest complete and evolution accepted; **selection pending** (see Open Questions).
+- **Profession:** [Crafter of Worthy Prey] reached **Level 350** (owner correction: the scene text "Level 300" was an error), the B-grade evolution threshold; evolution quest complete and the evolution accepted; **selection pending**.
 - **Final C-grade Profession skill:** [Interface Without Assimilation] — Divine. Builds interfaces between fundamentally distinct systems (incompatible magic, souls and artificial systems, Record frameworks, permission models) without homogenising them; cannot grant permission, affinity or knowledge that does not exist. Rejected options: [The Worth of What Remains] (Sacred), [A Craft Left Open] (Sacred), [Lessons of the Living Work] (Sacred), [Provision for the Unwritten Need] (Divine), signature [Craft of the Unbound Becoming] (Divine). Next B-grade pick might be Provision if offered again.
 - **Equipment made:** [Aegis of the Unseen Horizon] bound to Jake Thayne (glove standby). Phill's own Transcendent skill and the equipment AI (true AI) are involved.

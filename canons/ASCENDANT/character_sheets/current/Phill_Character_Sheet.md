@@ -18,7 +18,7 @@
 - Founder Director of Vex Inc. Morenaga holds operational Finance; Arnold heads R&D. Finance & Audit Director remains vacant unless newer authority says otherwise.
 - Vex-chat icon: **🦊**.
 - Current persistent scene: defer to `00_CURRENT_STATE.md` (CP030: Court of Shadows Academy, memory-restricted, under the cover "Jake"). Cover-only Academy facts live in `character_sheets/covers/Jake_cover_of_Phill.md`, not here.
-- Current mechanics: defer to File 02. Stable anchors are **Human (C) 346 / B-grade Relentless Hunter of the Living Principle 350 / Crafter of Worthy Prey 343**, **9 Transcendences**, and **2,048 comfortable cognitive threads, each about twice as fast as before** (tested 27 October, `ALT-SYNC-20261027-046`; the earlier 1,024 figure from CP024 was his previous comfortable configuration).
+- Current mechanics: defer to File 02. Stable anchors are **Human (C) 346 / B-grade Relentless Hunter of the Living Principle 350 / Crafter of Worthy Prey 350 (B-grade evolution pending)**, **9 Transcendences**, and **2,048 comfortable cognitive threads, each about twice as fast as before** (tested 27 October, `ALT-SYNC-20261027-046`; the earlier 1,024 figure from CP024 was his previous comfortable configuration).
 
 ## Current relationship context
 - Established romantic/intimate partners include Mira, Art, Artemis, Eve/Nevermore and Umbra.
@@ -139,3 +139,6 @@ Apply the current Character Bible and Relationship Map identity/relationship loc
 
 ## Currentization — ALT-SYNC-20261101-063
 - Made and bound the Aegis for Jake Thayne; title [Armourer of the Unbound Path]; chose [Interface Without Assimilation]; B-grade Profession evolution pending.
+
+## Currentization — ALT-SYNC-20261101-064
+- Reconciled native attributes (Str 54,051 / Agi 63,082 / End 52,224 / Vit 42,405 / Tough 45,635 / Wis 61,651 / Int 49,626 / Per 73,552 / Will 64,669; total 506,895; 2,320 Free Points unspent); title [Armourer of the Unbound Path] (+500, +30%). Detail in `02_Phill_Stat_Sheet.md` §1.2.

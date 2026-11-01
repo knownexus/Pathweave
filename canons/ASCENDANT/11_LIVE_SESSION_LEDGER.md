@@ -231,3 +231,6 @@ The older pending coverage repairs `ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVE
 
 ## ALT-SYNC-20261101-063 — "Pathweave Status" export indexed and promoted
 **Status:** PARTIAL; no story advancement or checkpoint. Imported `TX-ASC-20261101-003`/`-004` (filename order fixed so part 1 precedes part 2), indexed (chunks 132-133, `ALT-INDEX-20261101-012`/`013`), promoted to authority files, mirrors, `07b`, crafting reference, guards, provenance map and `00_CURRENT_STATE.md` (endpoint: pending B-grade Profession choice). **Left PENDING:** coverage repairs only; Profession level conflict (300 vs 343) logged in `08`/`09`.
+
+## ALT-SYNC-20261101-064 — Owner corrections and Phill stat reconciliation
+**Status:** PARTIAL; no story advancement. Owner corrections (1 Nov): Profession reached 350, not 300; the Aegis AI is unnamed (Jake names it on next activation); Jake Thayne's Academy seal was removed by Phill with his approval. Phill's stat sheet reconciled (Race 346 / Class 350 / Profession 350; total 506,895; 2,320 Free Points unspent; new title [Armourer of the Unbound Path]).
