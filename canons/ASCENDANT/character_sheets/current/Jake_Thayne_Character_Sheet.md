@@ -1,5 +1,7 @@
 # Jake Thayne — Current Character Mirror (ALT)
 
+**System profile (levels, stats, titles, skills, equipment):** `../system_profiles/Jake_Thayne_System_Profile.md` (`ALT-SYNC-20261101-070`).
+
 **Authority:** fast-reference mirror only; higher-authority ALT canon wins.
 
 **Currentized through:** ALT-CP-20261011-013 / ALT-SYNC-20261011-011. Safe current canon merged; CP012→CP013 literal transcript provenance remains a separate coverage-repair item.

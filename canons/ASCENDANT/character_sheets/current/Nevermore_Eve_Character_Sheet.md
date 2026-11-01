@@ -1,5 +1,7 @@
 # Eve / Nevermore — Current Character Mirror (ASCENDANT)
 
+**System profile (levels, stats, titles, skills, equipment):** `../system_profiles/Gods_and_Entities_System_Profile.md` (`ALT-SYNC-20261101-070`).
+
 **Authority:** fast-reference mirror only; higher-authority ASCENDANT canon wins.
 
 **Status note:** this mirror's detailed operational/Vex Inc facts were last comprehensively currentized through ALT-CP-20261012-015 / ALT-SYNC-20261012-013 and must not override newer Character Bible, Relationship Map, current state, or PENDING ledger facts. The identity invariant below is current and matches the higher-authority Character Bible.

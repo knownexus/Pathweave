@@ -1,5 +1,7 @@
 **BRANCH GUARD: ASCENDANT persistent canon only. Never use this sheet to update ROOT.**
 
+**System profile (levels, stats, titles, skills, equipment):** `system_profiles/Blue_System_Profile.md` (`ALT-SYNC-20261101-070`).
+
 # Blue Character Sheet.md — Dedicated Character Sheet
 
 **Purpose:** quick-reference character sheet derived from the canonical Mira project sources. It does not outrank them. If this sheet conflicts with 02/02b mechanical sheets, 01_Character_Bible.md, 03_Relationship_Map.md, a newer PENDING ledger entry, or an explicit retcon, the higher-priority/newer source wins.

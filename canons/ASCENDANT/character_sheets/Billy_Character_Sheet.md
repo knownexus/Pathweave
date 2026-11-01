@@ -1,5 +1,7 @@
 **BRANCH GUARD: ASCENDANT persistent canon only. Never use this sheet to update ROOT.**
 
+**System profile (levels, stats, titles, skills, equipment):** `system_profiles/Billy_System_Profile.md` (`ALT-SYNC-20261101-070`).
+
 # Billy Character Sheet.md — Dedicated Character Sheet
 
 **Purpose:** quick-reference character sheet derived from canonical Mira sources. It is subordinate to the project's normal source priority; newer PENDING ledger entries and explicit retcons override stale text here.

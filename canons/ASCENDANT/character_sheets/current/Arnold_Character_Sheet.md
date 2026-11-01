@@ -1,5 +1,7 @@
 # Arnold — Current Pathweave Character Mirror (ASCENDANT)
 
+**System profile (levels, stats, titles, skills, equipment):** `../system_profiles/Arnold_System_Profile.md` (`ALT-SYNC-20261101-070`).
+
 **Authority:** fast-reference mirror only. The long-form `../Arnold_Character_Sheet.md` controls source-canon portrayal/history subject to its timeline guard; higher-authority ASCENDANT canon controls Pathweave-specific events/knowledge.
 
 **Currentized through:** ALT-CP-20261011-012 / ALT-SYNC-20261011-010.

@@ -1,0 +1,47 @@
+**BRANCH GUARD:** ASCENDANT persistent canon only.
+
+# Mira (Mirael Fen) — System Profile (ASCENDANT)
+
+**Source key:** **[C]** = Primal Hunter canon; **[S]** = established in this story; **[I]** = invented at the owner-requested review (`ALT-SYNC-20261101-070`), believable placeholder that later play may revise.
+
+**Basis:** Mira does not exist in Primal Hunter canon. Levels and skills from `../../02b_Mira_Stat_Sheet.md` [S]; numbers, titles, rarity updates and gear details are [I]. Her stat sheet keeps her history.
+
+## Levels [S]
+| Field | Value |
+|---|---|
+| Race | Wood Elf (C) — Level 349 |
+| Class | Huntress of the Living Wilds — Level 349 |
+| Profession | Naturalist Field Alchemist — Level 349 |
+| Path | The Living Hunt (Find → Observe → Understand → Predict → Position → Kill) |
+| Blessing | Divine Blessing of Artemis (Godqueen) |
+| Magic | Wind (very high), Nature (high), Life (moderate to high) |
+
+## Attributes [I]
+| Attribute | Value |
+|---|---:|
+| Strength | 27,800 |
+| Agility | 46,900 |
+| Endurance | 28,400 |
+| Vitality | 26,200 |
+| Toughness | 19,600 |
+| Wisdom | 36,800 |
+| Intelligence | 24,100 |
+| Perception | 63,500 |
+| Willpower | 30,200 |
+| **Total** | **303,500** |
+| Free Points | 0 |
+
+Archer build: Perception and Agility lead, Wisdom supports wind magic; low Toughness (mobility-first armour).
+
+## Titles [I]
+Holder of a Godqueen's Divine Blessing; Evolution (D-grade); Perfect Evolution (C-grade); Dungeoneer XII; Dungeon Pioneer IV; Prodigious Slayer of the Mighty (+10% all); Nevermore Challenger (Floor 100 run).
+
+## Skills (rarity reviewed for peak C-grade [I]; original listing in 02b)
+- Class: Understanding of the Living Quarry (Mythical); Living Trail (Legendary); Patient Predator (Legendary); Predator's Quiet (Legendary); Archery of the Patient Hunt (Mythical); Arrow Riding the Gale (Legendary); Nature's Passage (Ancient); Heartseeker's Stillness (Legendary); One Arrow Ends the Hunt (Mythical).
+- Profession: Naturalist's Herbology (Ancient); Field Concoction (Legendary); Hand of the Living Physician (Legendary); Merciful Venom (Legendary).
+- Race [I]: Wood Elf's Kinship with the Wilds (Unique); Identify (Rare); Grove-Heart Meditation (Legendary).
+
+## Equipment
+- Green, Leonard-motif hunting armour by Phill [S]: mobility-first, impact distribution, stealth-compatible, hidden pockets, secretly wind-warded; rarity [I] Legendary.
+- Bow [I]: **Gale-Thread Recurve** (Mythical; livingwood limbs, wind-channel string; +1,000 Perception, +800 Agility).
+- Quiver [I]: field quiver of renewing arrows (Legendary). Alchemy kit [I]: portable naturalist's satchel (Ancient).
