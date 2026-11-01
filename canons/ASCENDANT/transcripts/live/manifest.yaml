@@ -3,16 +3,16 @@
 schema: pathweave-live-capture-manifest/v2
 canon: ASCENDANT
 capture_root: canons/ASCENDANT/transcripts/live/captures
-next_sequence: 60
-total_captures: 23
-total_messages: 403
+next_sequence: 61
+total_captures: 24
+total_messages: 414
 last_capture:
-  id: CAP-ASC-20261101-000059
-  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261101-000059.md
-  sha256: 383c37e93df45f7c24d0e0570d3fcf8ca75fb382f38e6b4f5a618eb02cac9029
-  message_count: 5
+  id: CAP-ASC-20261101-000060
+  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261101-000060.md
+  sha256: 82e4d1363e3990bf0ec7f8c8f0efa05660fb9f2aeb6ff0af912e4eaf119a76fc
+  message_count: 11
   overlap_with_previous: 0
 last_message:
   role: USER
-  starts: "[[sync]]"
-  ends: "[[sync]]"
+  starts: "((this branch contains the content missing from my latest sync. Can you try to add it?))"
+  ends: "((this branch contains the content missing from my latest sync. Can you try to add it?))"
