@@ -1524,3 +1524,9 @@ Source: `TX-ASC-20261029-007`–`-012`.
 **Umbra.** Wins the assessment 100/100 by reading the compound's doctrine before acting, sending both operatives out and accepting the loss herself; says "unwinnable under your definition is not impossible". Names Troublebug, Foxling, Button and Shadelet in a dare. Gives genuine criticism when asked.
 
 **Jake Thayne** ("Foxling") and **Caleb** ("Button"). Jake: stoic, compresses opinions; Caleb: observer who often wins by letting the target defeat itself.
+
+## 1 November — the Aegis, title, Interface Without Assimilation (ALT-SYNC-20261101-063)
+
+**Phill (as Jake).** Gave Jake Thayne a Transcendent Path-Bound suit he had been building since they met: it enhances the hunter "without replacing the hunt", never overrides his judgement, and carries a true AI in Phill's voice. Crying with joy at watching Jake fight with it. Chose [Interface Without Assimilation] after asking his partners to try to dissuade him; his principle: authority given to someone must be genuinely theirs, not contingent on his goodwill (he cited letting Umbra, Jake and Caleb disconnect a memory block). Rejected a signature skill that would reward him for a creation's independent development. Eve consented to a bounded interface with her, with revocation on her side and no hidden persistence.
+
+**Jake Thayne.** Bound bearer of [Aegis of the Unseen Horizon]; reacts to its precognition as "obscene"; does not want a hidden "Dad Mode" safety clause in his armour. **Caleb.** Won the hobnob dare by using the defenders as moving furniture. **Umbra.** Says Phill's real flaw is spending himself; drops hierarchy on the evolution choice; favours Crafter of Unbound Worth. **Eve, Artemis, Mira, Art** joined the soul-space deliberation.

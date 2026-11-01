@@ -220,3 +220,14 @@ The older pending coverage repairs `ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVE
 
 ## ALT-SYNC-20261101-062 — Dare-game captures and "Pathweave ready" export indexed and promoted
 **Status:** PARTIAL; no story advancement or checkpoint (the live checkpoint ALT-CP-20261031-031 is earlier than the provisional endpoint). Indexed `TX-ASC-20261031-002`–`-010` (CAP-000048…056) and `TX-ASC-20261101-001`/`-002` (owner export) into chunks 121–131 (`ALT-INDEX-20261101-001`…`011`); promoted to authority files, mirrors, Court folder, guards, provenance map and `00_CURRENT_STATE.md` (endpoint: biscuit fortress). `GAP-ASC-20261031-001` repaired by the owner export. **Left PENDING:** coverage repairs only.
+
+## ALT-INDEX-20261101-012 — Hobnob dare ends, Aegis created and bound, final skill options
+**Status:** MERGED via `ALT-SYNC-20261101-063` (bounded promotion).
+**Source:** `TX-ASC-20261101-003` (callback chunk 132).
+
+## ALT-INDEX-20261101-013 — Interface Without Assimilation chosen; five B-grade options
+**Status:** MERGED via `ALT-SYNC-20261101-063` (bounded promotion).
+**Source:** `TX-ASC-20261101-004` (callback chunk 133).
+
+## ALT-SYNC-20261101-063 — "Pathweave Status" export indexed and promoted
+**Status:** PARTIAL; no story advancement or checkpoint. Imported `TX-ASC-20261101-003`/`-004` (filename order fixed so part 1 precedes part 2), indexed (chunks 132-133, `ALT-INDEX-20261101-012`/`013`), promoted to authority files, mirrors, `07b`, crafting reference, guards, provenance map and `00_CURRENT_STATE.md` (endpoint: pending B-grade Profession choice). **Left PENDING:** coverage repairs only; Profession level conflict (300 vs 343) logged in `08`/`09`.

@@ -1706,3 +1706,6 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 
 ## Late night, continued — ALT-SYNC-20261101-062
 - Quail egg put away; dare game rules; duck-defence simulation; gala and symposium sims; nickname dare; checkpoint ALT-CP-20261031-031; Kobayashi Maru assessment; biscuit fortress. (`TX-ASC-20261031-002`–`-010`, `TX-ASC-20261101-001`/`-002`)
+
+## Night, continued — ALT-SYNC-20261101-063
+- Hobnob dare finished; nano-armour handed to Jake; Aegis created and bound; title and Profession threshold; soul-space council; Interface Without Assimilation chosen; five B-grade Profession options. (`TX-ASC-20261101-003`/`-004`)

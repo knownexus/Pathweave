@@ -371,3 +371,7 @@ Portrayal corrections the owner issued in play; the corrected version is control
 - **Turn order (owner, `TX-ASC-20261101-001` msg 0153):** after the redraw the order is Caleb → Jake Thayne → Phill → Umbra; one dare was done out of order and does not advance the circuit.
 - **Nicknames:** the checkpoint ledger treated them as scene outputs; later play uses them freely, so they are established in play.
 - **Gap `GAP-ASC-20261031-001`:** repaired by the owner export `TX-ASC-20261101-001` (exact source).
+
+## Corrections — ALT-SYNC-20261101-063
+- **Profession level (`TX-ASC-20261101-003` msg 0120, `-004` msg 0013):** the scene says [Crafter of Worthy Prey] "reached Level 300" and that the B-grade threshold is 300 as a local divergence; the stat sheet recorded Level 343 and Class B-grade 350. Unresolved; do not overwrite the sheet silently.
+- **Owner OOC:** characters are real personalities, not comic relief; the first title reward was undervalued (raised to +500/+30%); the first final-skill menu was wasteful and was rebuilt (one evolution option, four new skills, one signature).

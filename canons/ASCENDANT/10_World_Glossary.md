@@ -571,3 +571,8 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 - **Dare game veto rules** — three vetoes each, one per turn, replacement dare; genuine failure counts. (`-001`)
 - **Kobayashi Maru assessment (Academy)** — predesigned no-win compound assassination scenario scored on decisions after objectives conflict; Umbra scored 100/100. (`-002`)
 - **Biscuit fortress** — Phill's simulation: sims without powers or combat skills guard a hobnob. (`-002`)
+
+- **Aegis of the Unseen Horizon** — Transcendent Path-Bound suit made by Phill for Jake Thayne; true AI; glove standby. (`TX-ASC-20261101-003`)
+- **Interface Without Assimilation** — Divine Profession skill Phill chose for the final C-grade selection. (`-004`)
+- **Armourer of the Unbound Path** — title for creating and binding Path-Bound equipment. (`-003`)
+- **Jake-Protocol-Omega** — Bloodline-calibrated 360-degree analysis pulse in the Aegis. (`-003`)

@@ -847,3 +847,6 @@ Full detail, sources and untested limits: `skill_sheets/Phill_and_Umbra_Shadow_A
 
 ## ALT-SYNC-20261030-060
 - Arthur and the decoy containment, [Precognative Analysis] bluff query, card magic. See `02_Phill_Stat_Sheet.md`.
+
+## ALT-SYNC-20261101-063
+- Transcendent Path-Bound equipment: Aegis; bearer-specific Records; Originator effect [The Craft Does Not Own the Bearer]; skill-selection rules used in play (one Divine/Sacred capstone; signature offered).

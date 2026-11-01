@@ -185,3 +185,9 @@ Like Section 2, this is **not a question Phill can answer**. It is a documented 
 - Who are Ressa and Dalen (Academy staff or assessment constructs)?
 - Does the quail egg have any later role?
 - Is a Phill-run Kobayashi Maru lesson approved by the Academy?
+
+## Open questions — ALT-SYNC-20261101-063
+- What is Phill's actual Profession level (300 in scene versus 343 on the sheet)?
+- Which B-grade Profession evolution does Phill choose?
+- Does the Aegis AI have a name?
+- Do Jake Thayne's own skills remain sealed while using the Aegis in combat? (The sim did not test the Academy seal.)
