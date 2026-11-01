@@ -124,15 +124,28 @@ When an exact source later repairs a GAP:
 
 Classify unresolved gaps explicitly as boundary ambiguity, partially supported, genuinely missing, or superseded/repaired rather than treating every historical receipt as equally missing.
 
-## 10. Session-local reuse
+## 10. Single-pass turn grounding and session-local reuse
 
-Within one pinned grounding transaction, reuse already-read immutable manifests, rules, indexes and unchanged authority passages instead of fetching them again. Re-read when:
+Within one pinned grounding transaction, reuse already-read immutable manifests, rules, indexes and unchanged authority passages instead of fetching them again.
 
-- `main` deliberately changes for a write/refresh;
-- the relevant file is mutable and may have changed;
-- a contradiction appears;
-- the scene crosses a major location/character/continuity boundary;
+For an ordinary roleplay turn, perform at most one grounding pass before drafting. Once the current scene, relevant mechanic, character state, relationship state, knowledge boundary or other needed fact has been successfully grounded at the active `GROUNDING_SHA`, treat that result as valid for the remainder of the turn and subsequent ordinary scene-continuation turns until a re-ground trigger below occurs.
+
+The active visible conversation is authoritative for unsaved events that just occurred in this chat. Do not query GitHub, transcript packages or callback infrastructure merely to rediscover actions, dialogue, outcomes, equipment changes or scene developments already visible in the current conversation. Persistent GitHub canon remains authoritative when it conflicts with conversational/model memory; this rule only prevents redundant retrieval of the immediately available live scene.
+
+Transcript infrastructure is not a prerequisite for ordinary immediately-following narration. Use transcript evidence when exact historical wording, an older callback, disputed provenance, replay, or another continuity-sensitive historical fact actually requires it.
+
+After enough evidence exists to resolve the current turn safely, stop retrieving and draft the response. Do not reopen a source within the same turn merely to reconfirm an already-established fact.
+
+Re-read or re-ground when:
+
+- `main` deliberately changes for a write, `[[refresh]]`, `/reload`, or other explicit maintenance operation;
+- a concrete needed fact was not previously grounded or the relevant mutable file may have changed;
+- a contradiction, ambiguity or integrity problem appears;
+- the scene crosses a major location, cast, character, relationship or continuity boundary;
+- an older callback, exact quote, hidden-knowledge issue, consent/boundary issue, mechanic/equipment claim or other continuity-sensitive fact requires fresh evidence;
 - the normal 15–20-exchange re-grounding cadence calls for it.
+
+A speculative “maybe I should check again” is not a re-ground trigger. Retrieval must answer a concrete unresolved question.
 
 The goal is fewer redundant calls, not weaker grounding.
 

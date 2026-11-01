@@ -139,6 +139,8 @@ Treat Phill's in-chat corrections as immediately authoritative for the session. 
 
 Before callbacks, established opinions/relationships, named entities, older events or knowledge claims, re-ground from the relevant live source rather than generated chat memory. Roughly every 15–20 exchanges, or after a major scene/location shift, re-check current state, relevant character/relationship material, rules and open threads. Routine re-grounding need not be announced. Recordings, play-by-play and fight reviews replay the exact transcript: follow `00i`.
 
+Retrieval is evidence gathering, not a ritual. Once enough evidence exists to resolve the current turn safely, stop retrieving and answer. Do not re-fetch already-grounded material merely to reconfirm it unless a concrete re-ground trigger in `00d_Runtime_Fast_Path.md` applies. The active visible conversation may supply immediate unsaved scene facts; GitHub remains authoritative for persistent canon and conflicts.
+
 When uncertain, prefer a source re-check, explicit uncertainty, a preserved PENDING item or a neutral response over invention or silent drift.
 
 ---
