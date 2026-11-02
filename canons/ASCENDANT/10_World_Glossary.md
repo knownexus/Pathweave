@@ -18,6 +18,8 @@
 
 **Colosseum of Mortals** — *Challenge Dungeon.* Ch. 21. The last of Nevermore's five C-grade Challenge Dungeons; strips participants to a mortal baseline (Bloodline and Truesoul untouched) and tracks a combat-rank ladder from New Blood up to Champion, with an optional "Gauntlet of the Grand Champion" against all seven current Champions. Full rules in `07_Rules_and_System_Mechanics.md`.
 
+**Battlemaster** — *NPC (Colosseum of Mortals).* Ch. 21. The Colosseum registrar who signs Phill up at New Blood rank and is unimpressed by his first win ("One victory and already smiling like that?"). Source: `TX-ROOT-20261010-001` shard 030, msg 1445.
+
 **Home (the Coalition compound)** — *Place, House of the Architect.* Ch. 30b. The name (member-voted, proposed by independent Artemis) for the Coalition of Independent Foxes' fort-turned-multi-species settlement inside the House of the Architect; preserved beyond its cycle by explicit House ruling.
 
 **The House of the Architect** — *Challenge Dungeon.* Ch. 13 (named)/Ch. 29a (entered). Nevermore's "Create" Challenge Dungeon, themed "Creation, Design, Adaptation, Worth." Ruled by an entity distinct from the Wyrmgod — the Architect ("Eve"/Nevermore herself) — who has independent authority inside it that even the Wyrmgod cannot override. Full entry rules in `07_Rules_and_System_Mechanics.md`.
