@@ -3,16 +3,16 @@
 schema: pathweave-live-capture-manifest/v2
 canon: ASCENDANT
 capture_root: canons/ASCENDANT/transcripts/live/captures
-next_sequence: 71
-total_captures: 34
-total_messages: 584
+next_sequence: 72
+total_captures: 35
+total_messages: 604
 last_capture:
-  id: CAP-ASC-20261102-000070
-  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261102-000070.md
-  sha256: 37956d769a85edad46d6ea31b272018c2d844f9ca62388f5e7ada887a596b53b
-  message_count: 18
-  overlap_with_previous: 2
+  id: CAP-ASC-20261102-000071
+  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261102-000071.md
+  sha256: 621f5d874fdd910917e4c2b9750e4506ddf4def8336fd2a2552c889280635f5d
+  message_count: 21
+  overlap_with_previous: 1
 last_message:
   role: USER
-  starts: "Good luck sweetie, it's worth it"
-  ends: "Good luck sweetie, it's worth it"
+  starts: "*i turn to umbra* you?"
+  ends: "*i turn to umbra* you?"
