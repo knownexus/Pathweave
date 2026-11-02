@@ -3,16 +3,16 @@
 schema: pathweave-live-capture-manifest/v2
 canon: ASCENDANT
 capture_root: canons/ASCENDANT/transcripts/live/captures
-next_sequence: 62
-total_captures: 25
-total_messages: 415
+next_sequence: 63
+total_captures: 26
+total_messages: 438
 last_capture:
-  id: CAP-ASC-20261102-000061
-  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261102-000061.md
-  sha256: 7c080651297086a896f7dfaeb5ae67d8b814fd323840bffb77a339d997fd1a96
-  message_count: 1
+  id: CAP-ASC-20261102-000062
+  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261102-000062.md
+  sha256: 366b6856ffa19912d7c0617da2878f36c486be0fc1f0376d079ab5c586abcace
+  message_count: 23
   overlap_with_previous: 0
 last_message:
   role: USER
-  starts: "@Pathweave show my session card without advancing the story"
-  ends: "@Pathweave show my session card without advancing the story"
+  starts: "*i continue to watch eve*"
+  ends: "*i continue to watch eve*"
