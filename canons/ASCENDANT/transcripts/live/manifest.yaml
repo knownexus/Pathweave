@@ -3,16 +3,16 @@
 schema: pathweave-live-capture-manifest/v2
 canon: ASCENDANT
 capture_root: canons/ASCENDANT/transcripts/live/captures
-next_sequence: 66
-total_captures: 29
-total_messages: 491
+next_sequence: 67
+total_captures: 30
+total_messages: 506
 last_capture:
-  id: CAP-ASC-20261102-000065
-  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261102-000065.md
-  sha256: eb8c32dd44d85450c89dba1c09748f628776c68f33d75c2be8752c4d99caf8d3
-  message_count: 18
+  id: CAP-ASC-20261102-000066
+  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261102-000066.md
+  sha256: d11b14385ed6c8cbe157fbcd495673f70db9847d7df0bfab437d0d3a05508268
+  message_count: 15
   overlap_with_previous: 0
 last_message:
   role: USER
-  starts: "FYI, that's a functional AI. Try not to kill it"
-  ends: "FYI, that's a functional AI. Try not to kill it"
+  starts: "You're a smart bean art! You got this!"
+  ends: "You're a smart bean art! You got this!"
