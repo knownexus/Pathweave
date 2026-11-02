@@ -116,3 +116,5 @@ Chunk references are `<number> <date>` (see the note in `00_CALLBACK_KNOWLEDGE_B
 | Dare game rules; nicknames; Kobayashi Maru assessment; biscuit fortress | `00_CURRENT_STATE.md`; `03_Relationship_Map.md`; `court_of_shadows/03_`; character mirrors | `121`-`131` | `TX-ASC-20261031-002`–`-010`, `TX-ASC-20261101-001`/`-002` | The four. |
 
 | Aegis of the Unseen Horizon; Interface Without Assimilation; Profession evolution options | `02_Phill_Stat_Sheet.md`; `reference/Phill_Crafting_Projects.md`; `07b_Mechanics_Reference.md` | `132`, `133 20261101` | `TX-ASC-20261101-003`/`-004` | Phill, Umbra, Jake Thayne, Caleb, Eve, Artemis, Mira, Art. |
+
+| Soul-space dare game: tiny-Phill spoon dare; rotating obstacle course; training cube; Phill's garden and the joint poison garden; network-synchronisation AI room | `00_CURRENT_STATE.md`; `03_Relationship_Map.md`; `04_Timeline.md`; `05_Open_Threads_and_Unfinished_Business.md`; `08_Retcons_and_Corrections.md`; `10_World_Glossary.md`; character mirrors | `135`–`137 20261102` | `TX-ASC-20261102-006`–`-008` (supersede `TX-ASC-20261102-002`–`-005` for retrieval) | Phill, Umbra, Jake Thayne, Caleb, Mira, Art, Artemis, Eve. |

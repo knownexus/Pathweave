@@ -576,3 +576,10 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 - **Interface Without Assimilation** — Divine Profession skill Phill chose for the final C-grade selection. (`-004`)
 - **Armourer of the Unbound Path** — title for creating and binding Path-Bound equipment. (`-003`)
 - **Jake-Protocol-Omega** — Bloodline-calibrated 360-degree analysis pulse in the Aegis. (`-003`)
+
+- **Tiny Phills** — the hundred small simulated Phill replicas with spoons in Mira's dare to Umbra; limited behavioural echoes of Phill, not comic relief. (`TX-ASC-20261102-006`)
+- **Soul-space obstacle course** — the rotating dare game: one runner, seven sections built live by the others, ten minutes, the timer pauses between sections, ring the bell. (`-006`)
+- **Training cube** — Phill's reality-altering soul-space cube (Chapter 6), upgraded with his causal understanding; it randomises effects and reacts to how the runner adapts. (`-006`)
+- **"Appreciate the scenery" garden** — Phill's soul-space garden (fox family, pond with fish and ducks, butterflies), left standing; the course also used a "don't appreciate the scenery" version. (`TX-ASC-20261102-007`)
+- **Joint poison garden / danger picnic** — Phill and Umbra's blended garden design with a two-chair terrace, planned for the Court; a "danger picnic" is Phill's name for a picnic there. (`-007`)
+- **Press-and-hold rooms** — Phill's nested button rooms; the exit opens by pressing and holding the door itself. (`-007`)

@@ -377,3 +377,14 @@ Portrayal corrections the owner issued in play; the corrected version is control
 - **Academy seal on Jake Thayne (owner retcon, 1 Nov):** Phill removed the seal on Jake Thayne, with Jake's approval, when Jake put the Aegis on so he could enjoy it. Umbra's and Caleb's seals are unchanged.
 - **Aegis AI name (owner):** the AI has no name; Jake will be prompted to name it the next time he activates the armour.
 - **Owner OOC:** characters are real personalities, not comic relief; the first title reward was undervalued (raised to +500/+30%); the first final-skill menu was wasteful and was rebuilt (one evolution option, four new skills, one signature).
+
+## Corrections — ALT-SYNC-20261102-076
+- **Phill/Jake fight date (scene, `TX-ASC-20261102-006` msgs 0013–0016):** Jake made up "tomorrow"; the fight is agreed for once his combat seal is off, with no date set. Supersedes the "tomorrow" commitment in the CP032 state.
+- **Phill replicas (owner, `-006` msgs 0039–0042):** a replica or simulation of Phill keeps his competence and behavioural core; reduced memories, skills or intelligence reduce capability, not personality; humour is one texture, not the purpose. Applies retroactively to the sim-Phill in Caleb's biscuit dare (`TX-ASC-20261101-002`).
+- **The training cube (owner, `-006` msg 0079):** check what the original cube did (Chapter 6) instead of inventing or working from summaries. Phill does not explain his rooms' internals to the group.
+- **Knowledge (owner, `-006` msg 0099):** characters must not react to things they have no way to know.
+- **Mira and the garden (owner, `-007` msg 0046):** Mira raced the course to reach the garden; she does not treat it as a chore.
+- **Owner-designed rooms (owner, `-007` msgs 0110–0128 and 0218):** follow the owner's stated mechanism exactly and add no mechanics he did not specify; keep one continuous timer, counting every press, missed window and transition. Caleb failed Phill's room at 00:00; the restarted 01:26 clock was an error.
+- **Hidden truth versus belief (owner, `TX-ASC-20261102-008` msgs 0012–0015):** an OOC change to a puzzle's hidden solution does not change what a character has already concluded; Eve keeps her conclusion.
+- **Art's corridor (owner, `-006` msg 0133):** Jake worked out the inverted-intent rule too quickly.
+- **Runtime (owner, `-006` msgs 0009–0020):** ordinary same-scene turns should use the existing fast path (`control/00d_Runtime_Fast_Path.md` §10) rather than reloading; the owner asked for it to be done, not promised. No rule change was needed.

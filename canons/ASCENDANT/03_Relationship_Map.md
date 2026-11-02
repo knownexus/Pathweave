@@ -935,3 +935,9 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 ## Currentization — ALT-SYNC-20261101-063
 - **Phill and Jake Thayne.** Phill gave Jake a Transcendent Path-bound suit; Jake accepted the binding; Jake remarks that Phill's Transcendent skill "suited" him.
 - **Phill and Eve.** Eve consented in principle to a bounded interface with her; Phill asked privately and later disclosed the exchange with her permission.
+
+## Currentization — ALT-SYNC-20261102-076
+- **Phill and Umbra.** Designed a joint poison garden in his soul space and plan to plant a real one at the Court together; Umbra added a two-chair terrace for the two of them ("Somewhere we can actually disappear to without leaving"). Source: `TX-ASC-20261102-007` msgs 0010–0017.
+- **Phill with Art, Mira, Artemis and Eve.** Established affection in front of the group: Art carried and kissed ("my good little elf", "good girl"); Phill and Mira say "I love you"; Artemis calls him "my love"; Eve, "Hello, trouble". Phill "offers" Art to Mira, who hugs her ("Sold."). Source: `TX-ASC-20261102-006`, `-007`.
+- **Phill and Jake Thayne.** Private Vex-chat banter during Eve's run. Their fight is agreed for once Jake's combat seal is off, with no date set. Source: `-006` msgs 0013–0016; `-007` msgs 0162–0167.
+- **Caleb and Umbra.** "Lady Umbra" / "Judge Thayne" in play; Umbra calls her section "an unscheduled performance review". Source: `-007` msgs 0102–0105.

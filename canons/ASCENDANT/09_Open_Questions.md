@@ -189,3 +189,8 @@ Like Section 2, this is **not a question Phill can answer**. It is a documented 
 ## Open questions — ALT-SYNC-20261101-063
 - Which B-grade Profession evolution does Phill choose?
 - Is Jake Thayne's Academy seal restored after the Aegis session, or does it stay removed? (Owner retcon: removed with his approval when he put the suit on.)
+
+## Open questions — ALT-SYNC-20261102-076
+- Nevermore duration: Phill says his party "finished nevermore with decades to spare" (`TX-ASC-20261102-007` msg 0140), while his Vex message calls it Jake's "half a century in nevermore" (`-007` msg 0166). How do these fit the roughly ten-year working run noted in `04_Timeline.md`?
+- What is the AI in Phill's network room: an existing creation of his, or one made for the room? Is it a true AI like the Aegis's?
+- Where does the dare circuit stand: does the obstacle course count as one dare or several, and who dares next?

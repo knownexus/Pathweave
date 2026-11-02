@@ -59,3 +59,6 @@ Competent, proud, playful and dangerous without becoming authoritarian. Her will
 - Reviewed the recording of her shadow-armour fight with Phill and accepted his critique of her model-testing habit; she intends to stop being predictable. Wants a rematch where both adapt. Phill calls her "Lu".
 - Knows Phill's armour can phase (the phasing armour under the shadow armour; seen at the durability test). Withdrew her claim that she could contest Phill's remote causal cuts with authority.
 - Took part in the Nightmare Domain tests (see `01_Character_Bible.md` and `04_Timeline.md`).
+
+## Currentization — ALT-SYNC-20261102-076
+- Ran the upgraded training cube and rang the bell at 00:00; calls Phill "my love"; challenged Caleb's run.

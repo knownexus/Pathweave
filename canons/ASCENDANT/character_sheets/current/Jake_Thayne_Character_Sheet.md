@@ -95,3 +95,6 @@ Apply the current Character Bible and Relationship Map identity/relationship loc
 
 ## Currentization — ALT-SYNC-20261101-064
 - Academy seal removed by Phill with Jake's approval when he put on the Aegis (owner retcon). The Aegis AI is unnamed; Jake will be prompted to name it when next activated.
+
+## Currentization — ALT-SYNC-20261102-076
+- Finished the course with 00:51 left; his fight with Phill is agreed for once his combat seal is off, with no date set; means to re-seal his combat experience before they go back.

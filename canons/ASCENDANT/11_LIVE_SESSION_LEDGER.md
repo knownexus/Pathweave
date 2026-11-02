@@ -9,10 +9,10 @@
 ## Ledger Metadata
 - Branch ID: `ASCENDANT` (legacy ID: `ALT`)
 - Parent fork: ROOT (legacy `MAIN`) at `CP-20261002-004 / SYNC-20261002-003`
-- Last checkpoint ID: `ALT-CP-20261101-032`
+- Last checkpoint ID: `ALT-CP-20261102-033`
 - Last successful **complete** safe-canon sync ID: `ALT-SYNC-20261022-033`
-- Latest sync attempt: `ALT-SYNC-20261101-075` (`PARTIAL — exact B-grade Race/Bloodline/rarity-audit source recovered and exact [Crafter of Unbound Worth] per-level growth re-grounded; live PENDING authority corrected; long-term mechanics/crafting/mirror promotion and aggregate stat reconciliation remain pending`)
-- Next checkpoint sequence: `033`
+- Latest sync attempt: `ALT-SYNC-20261102-076` (`PARTIAL — owner export TX-ASC-20261102-006..008 imported and indexed; CP033 promoted; the CP032 B-grade mechanics/crafting/mirror promotion and aggregate stat reconciliation remain pending`)
+- Next checkpoint sequence: `034`
 - Pending/PARTIAL ASCENDANT checkpoints: `2` (`ALT-CP-20261031-031`, `ALT-CP-20261101-032`)
 - Pending named coverage-repair items tracked here: `12`
 - Pending named coverage repairs: `ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVERAGE-REPAIR-20261007-002`, `ALT-COVERAGE-REPAIR-20261011-005`, `ALT-COVERAGE-REPAIR-20261018-010`, `ALT-COVERAGE-REPAIR-20261018-011`, `ALT-COVERAGE-REPAIR-20261018-012`, `ALT-COVERAGE-REPAIR-20261019-013`, `ALT-COVERAGE-REPAIR-20261019-014`, `ALT-COVERAGE-REPAIR-20261021-015`, `ALT-COVERAGE-REPAIR-20261022-016`, `ALT-COVERAGE-REPAIR-20261101-017`, `ALT-COVERAGE-REPAIR-20261101-018`.
@@ -20,7 +20,7 @@
 ## Durable prior boundary
 - `ALT-CP-20261022-030 / ALT-SYNC-20261022-033` remains the last fully merged safe-canon checkpoint/sync.
 - Exact historical ledger material before this compact live file remains in `ledger_archive/`; the newest pre-sync archive is `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261101-072_PRE_SYNC.md`.
-- PARTIAL sync records `ALT-SYNC-20261029-056` through `ALT-SYNC-20261101-075` remain historical PARTIAL records unless/until a later sync explicitly merges their safe PENDING deltas. See the exact archives and live entries for their preserved bodies.
+- PARTIAL sync records `ALT-SYNC-20261029-056` through `ALT-SYNC-20261102-076` remain historical PARTIAL records unless/until a later sync explicitly merges their safe PENDING deltas. See the exact archives and live entries for their preserved bodies.
 
 ---
 
@@ -175,3 +175,30 @@ The older pending coverage repairs `ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVE
 - Promote Human(B) 350, Adaptive/Curious Spirit, `[Evolution (B)]`, evolved `[Sovereign of the Hunt]`, the rarity audits, `[Crafter of Unbound Worth]` 351 growth, Sacred `[Inheritance Without Possession]`, and Troublebug into `02_Phill_Stat_Sheet.md`, `07b_Mechanics_Reference.md`, `reference/Phill_Crafting_Projects.md`, and affected mirrors.
 - Reconcile aggregate post-evolution numerical attributes only through the authoritative stat-sheet workflow; do not infer them from arithmetic in runtime prose.
 - Unrelated transcript gaps `GAP-ASC-20261101-001` and `GAP-ASC-20261101-002` remain unchanged.
+
+---
+
+## ALT-CP-20261102-033 — Phill's soul space — rotating obstacle-course dare game; Eve in Phill's network-synchronisation room
+**Status:** MERGED by `ALT-SYNC-20261102-076`.
+**Recorded:** 2026-11-02 from the owner's export (maintenance; no live chat).
+**Source:** `TX-ASC-20261102-006`–`-008` (exact, continuous from `[[start]]`; contains CAP-000062–065); callback chunks `135`–`137`. Coverage COMPLETE for this chat; `GAP-ASC-20261101-001`/`-002` unaffected.
+
+- [scene] Mira, Art, Artemis and Eve join the dare game; redraw order Mira → Umbra → Artemis → Caleb → Phill → Art → Jake → Eve (`-006` 0021–0024). Mira's tiny-Phill spoon dare: Umbra wins (0027–0048; `FIGHT-ASC-0193`). Umbra's obstacle-course dare becomes a rotating game: Artemis 00:00, Phill's cube 1:43, Jake 00:51 left, Mira 00:31, Caleb failed; Eve mid-run at 01:31 in Phill's network room. | targets: `00_CURRENT_STATE.md`, `04_Timeline.md`
+- [character] In his upgraded training cube, in total sensory void, Phill navigates by connections and causal effects without sensory proof (`-006` 0093–0112); soul-space sims cannot cause permanent injury (0025); he wants rooms that make him work (`-007` 0140). | targets: `01_Character_Bible.md`, `character_sheets/current/Phill_Character_Sheet.md`
+- [relationship/thread] Phill and Umbra design a joint poison garden with a two-chair terrace of their own and plan to plant a real one at the Court (`-007` 0010–0017, 0046–0049). | targets: `03_Relationship_Map.md`, `05_Open_Threads_and_Unfinished_Business.md`, `character_sheets/current/Umbra_Character_Sheet.md`
+- [place] Phill's soul-space garden stays, beside the joint poison garden (`-007` 0008–0009, 0016–0017). | target: `10_World_Glossary.md`
+- [correction] Jake made up "tomorrow" for the Phill/Jake fight: it is agreed for once his combat seal is off, with no date set. Jake means to re-seal his combat experience before they go back (`-006` 0008, 0013–0016). | targets: `00_CURRENT_STATE.md`, `05_Open_Threads_and_Unfinished_Business.md`, `08_Retcons_and_Corrections.md`
+- [owner OOC] Phill replicas keep his competence and core (retroactive to the biscuit-dare sim; `-006` 0039–0042); check sources, not summaries (0079); no impossible knowledge (0099); follow owner mechanisms exactly, one continuous timer (`-007` 0110–0128, 0218); hidden-truth changes do not change beliefs (`-008` 0012–0015). | target: `08_Retcons_and_Corrections.md`
+- [knowledge] Eve knows neither the backup nor the true intermediate solution; she believes the messy network is the reference and infers a safety layer. The Phill↔Jake Vex-chat (`-007` 0162–0167) is private. | targets: `00_CURRENT_STATE.md`, `reference/00_CALLBACK_KNOWLEDGE_BOUNDARIES.md`
+- [thread] Room post-mortem promised; Art and Umbra not yet run; Phill last, rooms designed "for him" (`-007` 0136–0145). | targets: `00_CURRENT_STATE.md`, `05_Open_Threads_and_Unfinished_Business.md`
+- [uncertainty] Phill says the party "finished nevermore with decades to spare" (`-007` 0140); his Vex message calls it Jake's "half a century in nevermore" (`-007` 0166). Unreconciled. | target: `09_Open_Questions.md`
+- [mechanics — no change] Mira is 349 in all three and waiting for [The Living Hunt] to feel finished (`-006` 0004), consistent with `02b_Mira_Stat_Sheet.md`. | targets: `00_CURRENT_STATE.md`, `01_Character_Bible.md`
+
+---
+
+## ALT-SYNC-20261102-076 — owner export import, indexing and CP033 promotion
+**Status:** PARTIAL; no story advancement.
+
+**Actions:** export imported as `TX-ASC-20261102-006`–`-008` (preceding commit); `TX-ASC-20261102-001`–`-008` indexed (chunks `135`–`137`; capture mapping in `137`) and marked done; `FIGHT-ASC-0193` added; CP033 promoted to `01`, `03`, `04`, `05`, `08`, `09`, `10`, provenance references and mirrors; `00_CURRENT_STATE.md` rotated (prior state in `state_archive/00_CURRENT_STATE_THROUGH_ALT-CP-20261101-032.md`); the last-complete-sync reference restored near the top of `02_Phill_Stat_Sheet.md` (pushed past the validator's 5,000-byte window by Part A, `ALT-SYNC-20261101-068`; no stat changed).
+
+**Left PENDING:** `ALT-CP-20261031-031`; `ALT-INDEX-20261101-014` and the CP032 mechanical/crafting promotion (the reason this sync is PARTIAL); all coverage repairs incl. `GAP-ASC-20261101-001`/`-002`; index backlog `TX-ASC-20261101-006`–`-008`.

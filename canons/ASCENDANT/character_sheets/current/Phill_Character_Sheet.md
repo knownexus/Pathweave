@@ -145,3 +145,6 @@ Apply the current Character Bible and Relationship Map identity/relationship loc
 
 ## Currentization — ALT-SYNC-20261101-067
 - Equipment-derived attributes (+60,217 total) redistributed for parity: Str +7,672 / End +9,498 / Vit +14,793 / Tough +16,087 / Wis +71 / Int +12,096 (Agi, Per, Will 0). Effective: Str 61,723; Agi 63,082; End 61,722; Vit 61,722; Tough 61,722; Wis 61,722; Int 61,722; Per 73,552; Will 64,669 (total 571,636).
+
+## Currentization — ALT-SYNC-20261102-076
+- Hosted the soul-space obstacle course; ran his upgraded training cube in 1:43 (in total sensory void he navigated by causality); built the garden, press-and-hold and network rooms; plans a Court poison garden with Umbra; the fight with Jake has no date yet. Replicas of Phill keep his competence and core (owner).

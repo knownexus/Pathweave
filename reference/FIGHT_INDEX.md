@@ -1951,3 +1951,12 @@ Location: the Court's medical wing
 Outcome: Over many hours Villy raises spiritual pressure in increments; Phill clears only the fatigue and keeps the strain, learns counter-pressure, a passive ambient presence and localised pressure nodes; he gains the title [The Soul That Refused to Tire]. Villy's estimate of his passive spiritual resistance rises from good B-grade to solid or mid A-grade. Never damaging; Phill ends it ("Shall we move onto other areas for now?").
 Tags: #villy #soul-pressure #soul-tempering #ambient-presence #title #medical-wing #consent
 Source: `TX-ASC-20261027-010` msgs 0031–0142. The hours between are summarised in the scene.
+
+## FIGHT-ASC-0193 — Umbra vs. one hundred tiny Phills — Mira's wooden-spoon dare
+Start: TX-ASC-20261102-006 canons/ASCENDANT/transcripts/sessions/2026-11-02/TX-ASC-20261102-006/shard-001_messages-0001-0100.md msg 0030 — "The common room sprang into being in an instant"
+End:   TX-ASC-20261102-006 canons/ASCENDANT/transcripts/sessions/2026-11-02/TX-ASC-20261102-006/shard-001_messages-0001-0100.md msg 0048 — "The simulation registered the room cleared."
+Kind: other · Who: Umbra (no skills or weapons; a wooden spoon) vs. one hundred simulated tiny Phills with tiny spoons · Watching: Phill, Mira, Jake Thayne, Caleb, Art, Artemis, Eve (on screens)
+Location: a simulated common room with mouseholes in Phill's soul space
+Outcome: The replicas develop crude doctrine, then quiet trial-and-error tactics; a rug pull puts Umbra on one knee under twenty of them and she switches the spoon to her other hand. She funnels them with furniture and clears all one hundred; the last sets down his spoon ("Reasonable.").
+Tags: #umbra #tiny-phills #dare #wooden-spoon #simulation #soul-space #mira
+Source: `TX-ASC-20261102-006` msgs 0027–0048 (Mira's dare 0028; owner OOC on replica portrayal 0039–0042: the replicas are limited behavioural echoes of Phill, not comic relief). A dare inside Phill's soul space, where no permanent injury is possible.
