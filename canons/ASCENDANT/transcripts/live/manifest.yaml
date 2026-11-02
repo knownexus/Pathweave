@@ -3,16 +3,16 @@
 schema: pathweave-live-capture-manifest/v2
 canon: ASCENDANT
 capture_root: canons/ASCENDANT/transcripts/live/captures
-next_sequence: 79
-total_captures: 42
-total_messages: 730
+next_sequence: 80
+total_captures: 43
+total_messages: 744
 last_capture:
-  id: CAP-ASC-20261102-000078
-  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261102-000078.md
-  sha256: 81a0ecd5f9ed7b2129c42f48b8bc956d57edce3e350c20f081a3fff61f73c55b
-  message_count: 18
-  overlap_with_previous: 2
+  id: CAP-ASC-20261102-000079
+  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261102-000079.md
+  sha256: 2d3fd8aa8ae70e91a58ad4a29ed7e0eeded6bb94933186ca0441530c6ce2c64c
+  message_count: 15
+  overlap_with_previous: 1
 last_message:
   role: USER
-  starts: "Because I analysed the entire thing, I only found 2 exploits and one of them i wasn't confident in. If that lever hadn't been there, based on the security syste"
-  ends: " exploits and one of them i wasn't confident in. If that lever hadn't been there, based on the security systems I could see, I would have been there for minutes"
+  starts: "Oh umbra! Introduce Eve, Art, Artemis and Mira to Sable!"
+  ends: "Oh umbra! Introduce Eve, Art, Artemis and Mira to Sable!"
