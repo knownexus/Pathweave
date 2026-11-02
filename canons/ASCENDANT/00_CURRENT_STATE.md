@@ -2,12 +2,12 @@
 
 **BRANCH GUARD:** ASCENDANT persistent canon only. Never use this state to update ROOT.
 
-**Current checkpoint:** ALT-CP-20261102-033 — Phill's soul space — rotating obstacle-course dare game; Eve in Phill's network-synchronisation room
-**Latest sync attempt:** `ALT-SYNC-20261102-077` — `PARTIAL` (further exports indexed, two gaps repaired, endpoint advanced; the CP032 B-grade mechanical bundle still awaits stat-sheet reconciliation)  
+**Current checkpoint:** ALT-CP-20261102-033 — Phill's soul space — rotating obstacle-course dare game; Eve has solved Phill's network room and the Aegis AI is named Horizon
+**Latest sync attempt:** `ALT-SYNC-20261102-080` — `PARTIAL` (the CP032 B-grade bundle is now fully promoted: stat sheet, `07b`, crafting reference, Phill sheet)  
 **Last complete safe-canon sync:** `ALT-SYNC-20261022-033`  
 **Saved endpoint:** ALT-CP-20261102-033.  
 **Scene status:** paused for maintenance; do not advance the story as part of maintenance.  
-**Transcript source:** owner exports `TX-ASC-20261102-006`–`-008` (the dare game) and `-011` (Activation; repairs `GAP-ASC-20261101-001`/`-002` and runs 6 messages past `-008`; endpoint = `-011` msg 0058); chunks `135`–`138`.  
+**Transcript source:** owner exports `TX-ASC-20261102-006`–`-008` (the dare game), `-011` (Activation; repairs `GAP-ASC-20261101-001`/`-002`) and `-012` (endpoint = `-012` msg 0015); chunks `135`–`139`.  
 **Rotation note:** the exact CP032 state is in `state_archive/00_CURRENT_STATE_THROUGH_ALT-CP-20261101-032.md`.
 
 ## Names — read before writing any Academy scene
@@ -36,15 +36,15 @@ The four covers are the same people, not new characters. Each cover has its own 
 
 - Mira, Art, Artemis and Eve have joined the dare game. Turn order after the redraw: **Mira → Umbra → Artemis → Caleb → Phill → Art → Jake → Eve**. Mira dared Umbra (one hundred tiny Phills, wooden spoon; Umbra won). Umbra dared Artemis to cross an obstacle course. Phill can simulate anything here with no chance of permanent injury.
 - The course is now a rotating game: one runner, seven sections built live by the others (no skills, weapons or divine authority; every section physically possible; nothing changed once the runner commits; ten minutes; the timer pauses between sections; ring the bell).
-- Results: **Artemis** rang the bell at 00:00; **Phill** ran only his cube (1:43); **Jake** 00:51 left; **Mira** 00:31 left; **Caleb failed** in Phill's press-and-hold room. **Eve is in the last room.** Art and Umbra have not run; Phill runs last, against rooms designed "for him".
+- Results: **Artemis** rang the bell at 00:00; **Phill** ran only his cube (1:43); **Jake** 00:51 left; **Mira** 00:31 left; **Caleb failed** in Phill's press-and-hold room. **Eve solved Phill's room** with 00:20 left. Art and Umbra have not run; Phill runs last, against rooms designed "for him".
 - A post-mortem is promised at the end: worst and best final room, and which designer they hate most (Caleb: Phill leads).
 
-### Live sequence at the pause
+### Live sequence at the pause (Horizon named)
 
-- Eve cleared the sections by Artemis, Jake, Mira, Art, Caleb and Umbra and is in **Phill's final room**: a computer lab with two large orbs (a neat network and a tangled one) and a control panel reading "UNSYNCRONISED NETWORKS DETECTED. PLEASE RESOLVE. TIME UNTIL STRUCTURAL COLLAPSE". RESET, or SCAN while the networks are wrong, resets the room.
-- Phill told her it is **one functional AI, part of it unstable: "Try not to kill it."** Hidden from Eve: a backup system under the unit prevents true harm; and the correct state is **an intermediate configuration where both networks align** (neither starting state).
-- After one failed SCAN Eve concluded the messy network was the reference; Phill's "Would 'i' do that?" led her to infer some safety layer (she does not know the backup).
-- Then (`TX-ASC-20261102-011` 0053-0058): Phill said it was a lapse in her judgement, not his; at 01:15 he told her the AI is "the closest thing here to your Kin" and she was doing it wrong. Eve realised the task is to **synchronise, not replace**, altered both networks toward each other until they matched, and **pressed SCAN at 00:21** ("If this resets, I'm throwing you into your own course."). **No result has been shown.**
+- Eve cleared the sections by Artemis, Jake, Mira, Art, Caleb and Umbra and finished **Phill's final room**: a computer lab with two orbs (a neat network and a tangled one) and a panel "UNSYNCRONISED NETWORKS DETECTED". Phill told her it was one functional AI, part of it unstable ("Try not to kill it"); RESET, or SCAN while wrong, resets.
+- Eve first took the messy network as the reference. Told it was a lapse in her judgement, not Phill's, then (01:15) that the AI is "the closest thing here to your Kin", she saw the task is to **synchronise, not replace**, converged both, and pressed SCAN at 00:21: **NETWORKS SYNCHRONISED**, paused at **00:20** (her room took 5:23). She withdrew "emotional blackmail" but kept "bastard".
+- Phill then showed her the console with a **synchronised system backup identical to hers**: the AI was never at risk. The backup is no longer hidden from Eve.
+- The AI is the **Suit AI of Jake's Aegis**, now speaking from the console in Phill's voice (emergent, "competent"; Jake asked to mute it within thirty seconds of meeting it). **Jake named it Horizon** ("Aegis is the suit. Horizon is you"); it approves and had veto rights. Eve, Art, Mira and Artemis did **not** know about Jake's suit before this (owner: it was already a glove when they arrived); they learn of it now. Eve: "I liked you better before you had a name."
 
 ### Soul-space features now standing
 
@@ -53,13 +53,13 @@ The four covers are the same people, not new characters. Each cover has its own 
 
 ## Mechanical synchronization boundary
 
-Still PENDING, not yet in long-term authority (ledger `ALT-CP-20261101-032`, `ALT-INDEX-20261101-014`, `ALT-SYNC-20261101-074`/`-075`): Human (B) 350 with [Adaptive Spirit of Man] and [Curious Spirit of Man]; [Evolution (B)]; the evolved [Sovereign of the Hunt]; the B-grade rarity audit; [Crafter of Unbound Worth] Level 351 and its +720-per-level growth; Sacred [Inheritance Without Possession]; the Sacred B-grade bow Troublebug. These PENDING facts override stale stat-sheet rows only for the exact facts they change. The explicit aggregate table in `02_Phill_Stat_Sheet.md` controls until it is deliberately reconciled; do not infer replacement totals by arithmetic. Troublebug is in Phill's possession; the old Mythical bow remains intact and damaged. Mira is still 349/349/349 and waiting for [The Living Hunt] to feel finished before she evolves.
+Reconciled into `02_Phill_Stat_Sheet.md` at `ALT-SYNC-20261102-079`: Human (B) 350, [Adaptive Spirit of Man]/[Curious Spirit of Man], [Evolution (B)], the evolved [Sovereign of the Hunt], the B-grade audit, [Crafter of Unbound Worth] 351, Sacred [Inheritance Without Possession], Troublebug, and the attribute totals (native 594,917; effective 655,134; §1.2). Also promoted into `07b_Mechanics_Reference.md` and `reference/Phill_Crafting_Projects.md` at `ALT-SYNC-20261102-080`. B-grade Class per-level bonuses are not established. Troublebug is in Phill's possession; the old Mythical bow remains intact and damaged. Mira is still 349/349/349, waiting for [The Living Hunt] to feel finished.
 
 ## Memory state
 
 - Phill, Umbra and Caleb: factual/autobiographical memory restored; combat experiential memories remain sealed.
 - Jake Thayne's Academy seal was removed by Phill with Jake's approval when he put on the Aegis. Jake means to re-seal his combat experience before they go back, then take it off again for his fight with Phill.
-- The Aegis AI is still unnamed; Jake will be prompted to name it when next activated.
+- The Aegis AI is **Horizon** (named by Jake, 2 November). The Aegis is the suit; Horizon is the AI.
 
 ## Commitments (tomorrow)
 
@@ -92,4 +92,4 @@ The **Phill/Jake fight** is agreed for once Jake's combat seal is off, but **no 
 
 ## Resume instruction
 
-Resume in Phill's soul space with Eve having just pressed SCAN at 00:21 with the two networks converged; the outcome is not yet narrated. She now suspects a safety layer and knows the AI is "closest to her Kin", but not the backup system. Do not recap unless asked.
+Resume in Phill's soul space immediately after Eve's "Hello, Horizon" / Horizon's "Identity appears to be functioning correctly." Eve's room is complete; Art and Umbra have not run, and Phill runs last. Do not recap unless asked.

@@ -812,3 +812,7 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 
 ## Open threads — ALT-SYNC-20261102-077
 - **Eve's SCAN** at 00:21 with both networks converged: result not yet narrated. She knows the AI is "closest to her Kin"; the backup is still hidden from her.
+
+## Open threads — ALT-SYNC-20261102-078
+- Eve's SCAN is resolved (see `06_`). Art, Umbra and Phill have not yet run; Art, Mira, Artemis and Eve are learning about Jake's Aegis and Horizon.
+- **Horizon:** Jake's AI companion; its voice is Phill's. Still open: Jake's testing, and whether Phill updates restriction levels.

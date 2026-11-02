@@ -116,3 +116,6 @@ Chunk references are `<number> <date>`: callback files `057`–`061` exist for b
 
 ## Addition — ALT-SYNC-20261102-077
 | Eve's convergence and SCAN — `138 20261102` | As `137`. Eve now infers a safety layer and that the AI is near her Kin; she still does not know the backup. |
+
+## Addition — ALT-SYNC-20261102-078
+| Eve's SCAN, the backup, Horizon — `139 20261102` | All eight present. Art, Mira, Artemis and Eve learn of Jake's suit and Horizon only here (owner). The Academy does not know. |

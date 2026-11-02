@@ -62,3 +62,6 @@ Independent, thoughtful, affectionate on her own terms, comfortable saying no, a
 
 ## Currentization — ALT-SYNC-20261102-076
 - Mid-run in Phill's network-synchronisation room at 01:31; believes the messy network is the reference; inferred a safety layer but knows neither the backup nor the true solution.
+
+## Currentization — ALT-SYNC-20261102-078
+- Solved Phill's network room by synchronising both networks (SCAN held at 00:20). Learned of the backup, of Jake's suit and of Horizon; withdrew "emotional blackmail", kept "bastard".

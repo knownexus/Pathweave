@@ -941,3 +941,6 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 - **Phill with Art, Mira, Artemis and Eve.** Established affection in front of the group: Art carried and kissed ("my good little elf", "good girl"); Phill and Mira say "I love you"; Artemis calls him "my love"; Eve, "Hello, trouble". Phill "offers" Art to Mira, who hugs her ("Sold."). Source: `TX-ASC-20261102-006`, `-007`.
 - **Phill and Jake Thayne.** Private Vex-chat banter during Eve's run. Their fight is agreed for once Jake's combat seal is off, with no date set. Source: `-006` msgs 0013–0016; `-007` msgs 0162–0167.
 - **Caleb and Umbra.** "Lady Umbra" / "Judge Thayne" in play; Umbra calls her section "an unscheduled performance review". Source: `-007` msgs 0102–0105.
+
+## Currentization — ALT-SYNC-20261102-078
+- **Jake Thayne and Horizon.** Jake named his AI companion Horizon and gave it veto rights over the name; Horizon teases him (the mute request). **Eve and Horizon:** Eve likes it; it thanked her for "ceasing the neurological vandalism". Source: `TX-ASC-20261102-012` 0013-0015.
