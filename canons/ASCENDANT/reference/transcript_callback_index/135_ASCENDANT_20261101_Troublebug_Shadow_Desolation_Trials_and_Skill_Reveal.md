@@ -1,0 +1,5 @@
+# Callback 135 — Troublebug trials and skill reveal
+
+**Sources:** `TX-ASC-20261101-006` shard-001 msgs 0001–0011, `TX-ASC-20261101-007` shard-001 msgs 0001–0005. Both indexed completely. Package 007 repeats the Desolation shot from package 006; it is **one event**, not two.
+
+Phill tests the Sacred B-grade successor bow with a Shadow arrow: centre hit, target penetrated and displaced, reinforced backstop pierced, minimal visible Shadow disturbance. He repairs the target and tests a Desolation arrow: a narrow destructive channel erodes material around the impact, while the bow itself suffers no visible damage and drains residual Desolation safely. These are **stationary target tests, not fights**. Phill names the bow **Troublebug**; companions acknowledge the name. Phill then shares the newly evolved [Inheritance Without Possession] skill description with Jake, Caleb, Eve, Mira, Artemis, Art and Umbra; they discuss the ethical exclusions around identity, ownership, consent and compatibility. Phill OOC notes gaining his first new Profession level, but no exact level value is shown here. /reload and /transcript are OOC controls, not story actions.
