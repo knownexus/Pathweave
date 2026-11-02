@@ -30,7 +30,7 @@ The four covers are the same people, not new characters. Each cover has its own 
 
 **When/where:** still the late night of the day after the Court day; Phill's soul space, after the rotating obstacle course.
 
-**Who:** Phill, Umbra, Jake Thayne, Caleb Thayne, Eve, Artemis, Mira, Art (with Horizon, Jake's Aegis AI, speaking from the console). Private soul space: real names in dialogue.
+**Who:** Phill, Umbra, Jake Thayne, Caleb Thayne, Eve, Artemis, Mira, and Art are physically present in Phill's soul space. **Horizon**, Jake Thayne's Aegis AI, is also participating in the conversation through the console but is not physically present as a separate person. Private soul space: real names in dialogue.
 
 - **The course is over.** Every runner has now gone: Artemis, Jake, Mira, Caleb, Eve, **Art** (cleared Phill's glass maze with nothing broken), **Umbra** (cleared with 3:07 left) and **Phill** (all seven sections in **two minutes exactly**, bell at 8:00; fastest 7 s on Umbra's security room by holding its reset lever midway, slowest 29 s on Mira's cups). Group verdicts: best puzzle Eve's mutable-control room; worst Phill's press-and-hold room for Caleb; hardest solved Phill's sync room for Eve (5:23). Phill rates Umbra's security room hardest; his rerun without the lever took 2:18.74.
 - Phill's cognitive threads are internal cognition, **not a skill**, and are allowed under "no skills". Other characters must not know what he sees with them.
