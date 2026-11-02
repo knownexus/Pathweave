@@ -4,6 +4,8 @@
 
 This index supplements `canons/ROOT/12_TRANSCRIPT_INDEX.md` with surviving pre-live-spool source evidence.
 
+**Start-of-story chunk index:** `canons/ROOT/START_OF_STORY_CHUNK_INDEX.md` — per-chunk message ranges, sizes, speakers and contents for `TX-ROOT-20261010-001` (47 shards) and `TX-ROOT-20260927-001` (18 shards), re-sharded 2026-11-02 to ~100–150 KB.
+
 ## Recovered Mira — Canon source
 
 1. `reference/source_recovery/MIRA_CANON_INGEST_2026-10-10.md` — verified recovery receipt for the newly supplied `Mira_Transcript_Repository_Ingest.md` source.

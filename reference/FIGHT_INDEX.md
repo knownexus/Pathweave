@@ -27,8 +27,8 @@
 ---
 
 ## FIGHT-ASC-0001 — Phill & Mira vs. the Blightroot Devourer
-Start: TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-002_messages-0097-0192.md msg 0155 — "*Phill: i grin, then vanish into the shadows, stepping out on a tree"
-End:   TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-002_messages-0097-0192.md msg 0176 — "Mira: Now it’s dead."
+Start: TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-002_messages-0131-0260.md msg 0155 — "*Phill: i grin, then vanish into the shadows, stepping out on a tree"
+End:   TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-002_messages-0131-0260.md msg 0176 — "Mira: Now it’s dead."
 Chapter: chapters/Chapter_01_the-blightroot-devourer.md § The Fight — "Phill opened with a full combination: **[Desolate Horizon]** to strip away any ground-based defenses"
      to: chapters/Chapter_01_the-blightroot-devourer.md § It's Not Dead Yet — "The pulse in Mira's mark spasmed twice, then stopped."
 Kind: monster · Who: Phill, Mira
@@ -38,8 +38,8 @@ Tags: #blightroot-devourer #mira #stride-through-the-desolate-veil #desolation #
 Source: Replay from the transcript (Pre-fork shared history (Mira canon source, retold in chapters) -> ASC. Preceded by Phill probing the nodes with arrows (msgs 0127-0154); Mira declares "You can fight it now" at end of 0154. Stride Between Shadows evolves mid-fight (0166).) Chapter: compressed chapter.
 
 ## FIGHT-ASC-0002 — Phill vs. Mira, sparring round one
-Start: TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-005_messages-0384-0479.md msg 0431 — "*Phill: i decide not to use any damaging abilities, just movement, observation"
-End:   TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-005_messages-0384-0479.md msg 0432 — "Narration: 02:17 — Loss condition met."
+Start: TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-004_messages-0391-0444.md msg 0431 — "*Phill: i decide not to use any damaging abilities, just movement, observation"
+End:   TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-004_messages-0391-0444.md msg 0432 — "Narration: 02:17 — Loss condition met."
 Chapter: chapters/Chapter_03_three-sparring-rounds.md § Round One: The Pattern That Was Real — "Mira opened cautious, refusing to commit to movement until Phill's arrows actually left the bow"
      to: chapters/Chapter_03_three-sparring-rounds.md § Round One: The Pattern That Was Real — "From there he refused every bait she offered, occupying the positions she needed"
 Kind: spar · Who: Phill, Mira
@@ -49,8 +49,8 @@ Tags: #mira #sparring #prediction #journal-panes
 Source: Replay from the transcript (Pre-fork shared history (Mira canon source, retold in chapters) -> ASC. Live parallel journals; comparison follows in 0436.) Chapter: compressed chapter.
 
 ## FIGHT-ASC-0003 — Phill vs. Mira, sparring round two
-Start: TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-005_messages-0384-0479.md msg 0443 — "*Phill: continuing to improve, i add all the new data to my fighting model."
-End:   TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-005_messages-0384-0479.md msg 0462 — "04:35 — Loss condition."
+Start: TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-004_messages-0391-0444.md msg 0443 — "*Phill: continuing to improve, i add all the new data to my fighting model."
+End:   TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-005_messages-0445-0482.md msg 0462 — "04:35 — Loss condition."
 Chapter: chapters/Chapter_03_three-sparring-rounds.md § Round Two: Reducing the Options — "The second round began with Phill visibly tracking not what Mira would do"
      to: chapters/Chapter_03_three-sparring-rounds.md § Round Two: Reducing the Options — "She dropped to one knee as a final, deliberately inefficient option"
 Kind: spar · Who: Phill, Mira
@@ -60,8 +60,8 @@ Tags: #mira #sparring #prediction #deception
 Source: Replay from the transcript (Pre-fork shared history (Mira canon source, retold in chapters) -> ASC. Includes the fake-stumble and feigned-hurt exchanges.) Chapter: compressed chapter.
 
 ## FIGHT-ASC-0004 — Phill vs. Mira, sparring round three
-Start: TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-005_messages-0384-0479.md msg 0474 — "No elaborate setup. No attempt to poison the opening."
-End:   TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-006_messages-0480-0575.md msg 0482 — "02:47.22 — Sword at throat."
+Start: TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-005_messages-0445-0482.md msg 0474 — "No elaborate setup. No attempt to poison the opening."
+End:   TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-005_messages-0445-0482.md msg 0482 — "02:47.22 — Sword at throat."
 Chapter: chapters/Chapter_03_three-sparring-rounds.md § Round Three: The Ending Chosen First — "This time, when Phill's visible pane began mirroring her private journal entries"
      to: chapters/Chapter_03_three-sparring-rounds.md § Round Three: The Ending Chosen First — "02:47.22 — Sword at throat. No damaging strike."
 Kind: spar · Who: Phill, Mira
@@ -71,8 +71,8 @@ Tags: #mira #sparring #get-fucked-phill #stride-through-the-desolate-veil
 Source: Replay from the transcript (Pre-fork shared history (Mira canon source, retold in chapters) -> ASC. Round is opened by "Hunt." at end of 0472; Phill lets her arrow hit him (0477).) Chapter: compressed chapter.
 
 ## FIGHT-ASC-0005 — Mira vs. Blue Mira, soul-space hunt
-Start: TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-006_messages-0480-0575.md msg 0514 — "The world drops out from under me before I can tell you"
-End:   TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-006_messages-0480-0575.md msg 0534 — "The soul-space construct goes still beneath me."
+Start: TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-006_messages-0483-0534.md msg 0514 — "The world drops out from under me before I can tell you"
+End:   TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-006_messages-0483-0534.md msg 0534 — "The soul-space construct goes still beneath me."
 Chapter: chapters/Chapter_04_blue-mira.md § The First Hunt — "Mira landed, deliberately declined to immediately go hunting for Blue Mira's location"
      to: chapters/Chapter_04_blue-mira.md § The Duel — ""Kill," Mira agreed, and drove it home."
 Kind: duel · Who: Mira, Blue Mira · Watching: Phill
@@ -82,8 +82,8 @@ Tags: #blue-mira #mira #soul-space #perception-of-the-relentless-hunt
 Source: Replay from the transcript (Pre-fork shared history (Mira canon source, retold in chapters) -> ASC. Interleaved with Phill's skill work above the forest (0519-0528, Perception evolution, possibility severance). Speaker label "Blue: Kill." at 0534 is a normalization artifact.) Chapter: compressed chapter.
 
 ## FIGHT-ASC-0006 — Phill vs. Mira & Blue Mira, 2v1 hunt
-Start: TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-006_messages-0480-0575.md msg 0541 — "*Phill: i decide not to use my transendence, but I will definitely be using all"
-End:   TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-006_messages-0480-0575.md msg 0566 — "The black coffin becomes translucent as the soul-space starts treating the damage as terminal."
+Start: TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-007_messages-0535-0574.md msg 0541 — "*Phill: i decide not to use my transendence, but I will definitely be using all"
+End:   TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-007_messages-0535-0574.md msg 0566 — "The black coffin becomes translucent as the soul-space starts treating the damage as terminal."
 Chapter: chapters/Chapter_04_blue-mira.md § The 2v1 — "Phill declined to use his Transcendence this round, relying only on his skills"
      to: chapters/Chapter_04_blue-mira.md § The 2v1 — "She held both blades for a moment, testing whether the doorway had any exploitable depth"
 Kind: spar · Who: Phill, Mira, Blue Mira
@@ -93,8 +93,8 @@ Tags: #blue-mira #mira #2v1 #shadow-coffin #soul-space
 Source: Replay from the transcript (Pre-fork shared history (Mira canon source, retold in chapters) -> ASC. No Transcendence used.) Chapter: compressed chapter.
 
 ## FIGHT-ASC-0007 — Mira vs. Phill combat clone, inverted cube
-Start: TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-008_messages-0671-0766.md msg 0703 — "*Phill: i create a clone of myself to spar with Mira and"
-End:   TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-008_messages-0671-0766.md msg 0704 — "Then I hook its neck with my bowstring from behind and use"
+Start: TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-009_messages-0663-0716.md msg 0703 — "*Phill: i create a clone of myself to spar with Mira and"
+End:   TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-009_messages-0663-0716.md msg 0704 — "Then I hook its neck with my bowstring from behind and use"
 Chapter: chapters/Chapter_05_the-reward.md § Reality, Restricted Only By Choice — "The actual test came next: Phill inverted all of Mira's senses and actions inside the cube"
      to: chapters/Chapter_05_the-reward.md § Reality, Restricted Only By Choice — "She sparred a combat clone of Phill inside the inverted space"
 Kind: spar · Who: Mira, Phill's combat clone · Watching: Phill
@@ -104,8 +104,8 @@ Tags: #mira #training-cube #inversion #combat-clone
 Source: Replay from the transcript (Pre-fork shared history (Mira canon source, retold in chapters) -> ASC. Chapter 05 compresses this to one sentence. The obstacle course continues without combat after the clone dissolves.) Chapter: compressed chapter; one-sentence bout, owner call.
 
 ## FIGHT-ASC-0008 — Mira vs. training construct, causality/probability cube
-Start: TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-008_messages-0671-0766.md msg 0734 — "Then I spawn a straightforward training construct."
-End:   TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-008_messages-0671-0766.md msg 0738 — "Then the construct punches her because she got distracted."
+Start: TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-010_messages-0717-0792.md msg 0734 — "Then I spawn a straightforward training construct."
+End:   TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-010_messages-0717-0792.md msg 0738 — "Then the construct punches her because she got distracted."
 Chapter: chapters/Chapter_06_the-training-cube.md § Phill Reveals the Panel — "The causality test used a plain training construct with a wooden practice sword and one changed rule"
      to: chapters/Chapter_06_the-training-cube.md § Phill Reveals the Panel — "Mira adapted again — not by dodging better (perfect execution didn't reduce accidents)"
 Kind: trial · Who: Mira, training construct · Watching: Phill, Blue
@@ -115,8 +115,8 @@ Tags: #mira #training-cube #causality #probability #blue
 Source: Replay from the transcript (Pre-fork shared history (Mira canon source, retold in chapters) -> ASC. DISCREPANCY: chapter 06 (FIGHT-ASC-0008) has MIRA facing the construct with Blue/Phill operating; in the transcript it is Blue inside the cube with Mira on the panel. Transcript is the replay source.) Chapter: compressed chapter.
 
 ## FIGHT-ASC-0009 — Blue Mira vs. padded construct, spatial-relationship setting
-Start: TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-008_messages-0671-0766.md msg 0740 — "Then create a padded training construct thirty meters from Blue."
-End:   TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-008_messages-0671-0766.md msg 0740 — "Once she physically establishes contact, I try changing the spatial relationship."
+Start: TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-010_messages-0717-0792.md msg 0740 — "Then create a padded training construct thirty meters from Blue."
+End:   TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-010_messages-0717-0792.md msg 0740 — "Once she physically establishes contact, I try changing the spatial relationship."
 Kind: trial · Who: Blue Mira, padded training construct · Watching: Mira (operating panel), Phill
 Location: Training cube in Phill's soul space
 Outcome: Blue learns to defend across multiple spatial mappings and finally closes and grips the construct, removing distance as a variable.
@@ -124,8 +124,8 @@ Tags: #training-cube #blue-mira #spatial #construct
 Source: Pre-fork shared history (Mira canon source, retold in chapters) -> ASC. Not told as its own fight in chapter 06 (only the causality/probability drill is).
 
 ## FIGHT-ASC-0010 — Mira's new armour, live-fire test
-Start: TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-009_messages-0767-0862.md msg 0787 — "*Phill: I ask, loosing an arrow at her midriff*"
-End:   TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-009_messages-0767-0862.md msg 0798 — "Mira: And this test is over. I’m not deliberately burning a last"
+Start: TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-010_messages-0717-0792.md msg 0787 — "*Phill: I ask, loosing an arrow at her midriff*"
+End:   TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-011_messages-0793-0862.md msg 0798 — "Mira: And this test is over. I’m not deliberately burning a last"
 Chapter: chapters/Chapter_07_a-godqueen-at-the-table.md § Testing the Ward — "Phill and Mira ran a live-fire test."
      to: chapters/Chapter_07_a-godqueen-at-the-table.md § Testing the Ward — "Mira was uninjured, with only a small damage mark on the armour where it had struck."
 Kind: test · Who: Phill, Mira
@@ -135,8 +135,8 @@ Tags: #mira #armour #live-fire #causality-sigil #profanity-ward
 Source: Replay from the transcript (Pre-fork shared history (Mira canon source, retold in chapters) -> ASC.) Chapter: compressed chapter.
 
 ## FIGHT-ASC-0011 — Phill vs. Artemis (C-grade incarnation), forest spar
-Start: TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-009_messages-0767-0862.md msg 0854 — "She rolls one shoulder, tests the string once, and looks at you."
-End:   TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-009_messages-0767-0862.md msg 0862 — "Your sword stops against Artemis's throat."
+Start: TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-011_messages-0793-0862.md msg 0854 — "She rolls one shoulder, tests the string once, and looks at you."
+End:   TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-011_messages-0793-0862.md msg 0862 — "Your sword stops against Artemis's throat."
 Chapter: chapters/Chapter_07_a-godqueen-at-the-table.md § The Spar — "The spar (narrated with speaker tags per Phill's explicit request mid-fight) took place"
      to: chapters/Chapter_07_a-godqueen-at-the-table.md § The Spar — "His blade reached her throat first. She yielded."
 Kind: spar · Who: Phill, Artemis (C-grade incarnation) · Watching: Mira, Artemis (true form)
@@ -146,8 +146,8 @@ Tags: #artemis #badump #forest-spar #information-denial
 Source: Replay from the transcript (Pre-fork shared history (Mira canon source, retold in chapters) -> ASC. Speaker tags added mid-fight at Phill's request (0857).) Chapter: compressed chapter.
 
 ## FIGHT-ASC-0012 — Phill vs. Jake, C-grade duel
-Start: TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-010_messages-0863-0957.md msg 0880 — "Jake: “But you don’t get to choose which lesson I teach.”"
-End:   TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-010_messages-0863-0957.md msg 0894 — "Jake: He looks at the fang resting against his throat, then at"
+Start: TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-012_messages-0863-0890.md msg 0880 — "Jake: “But you don’t get to choose which lesson I teach.”"
+End:   TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-013_messages-0891-0930.md msg 0894 — "Jake: He looks at the fang resting against his throat, then at"
 Chapter: chapters/Chapter_07_a-godqueen-at-the-table.md § Sizing Each Other Up — "Jake opened the fight using missed/near-miss arrows as environment-shaping"
      to: chapters/Chapter_08_phill-vs-jake.md § The Combined Hunt — "The fight ended with Phill's fang at Jake's throat and Jake's knife pressed too low and too late"
 Kind: duel · Who: Phill, Jake · Watching: Mira, Artemis
@@ -157,8 +157,8 @@ Tags: #jake #c-grade-duel #ecdysis #bow-breaks #steering
 Source: Replay from the transcript (Pre-fork shared history (Mira canon source, retold in chapters) -> ASC. Fight starts as Jake vanishes after this line.) Chapter: compressed chapter; spans Ch 07 → Ch 08 (Ch 07 covers only the opening exchange).
 
 ## FIGHT-ASC-0013 — Phill vs. Villy, the punch-up fight
-Start: TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-011_messages-0958-1052.md msg 1016 — "*Phill: I ready my channels to redirect [Touch of the malefic viper] immediately"
-End:   TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-012_messages-1053-1146.md msg 1075 — "Jake: “HE SAID THE THING AND CONCEDED.”"
+Start: TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-016_messages-1014-1041.md msg 1016 — "*Phill: I ready my channels to redirect [Touch of the malefic viper] immediately"
+End:   TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-017_messages-1042-1083.md msg 1075 — "Jake: “HE SAID THE THING AND CONCEDED.”"
 Chapter: chapters/Chapter_10a_the-villy-fight.md § The Punch-Up Begins — "A coin flip (Artemis officiating over Jake's protest to be allowed to) gave Phill the first strike."
      to: chapters/Chapter_10b_the-villy-fight.md § The Reversal — "He crossed the distance, closed a hand around Villy's throat, and put a shadow-blade to his jaw"
 Kind: duel · Who: Phill, Villy (C-grade incarnation) · Watching: Mira, Jake, Artemis (arbiter)
@@ -168,8 +168,8 @@ Tags: #villy #punch-up #nibble-bones #causality-severance #silly-silly-snake #bi
 Source: Replay from the transcript (Pre-fork shared history (Mira canon source, retold in chapters) -> ASC. Coin flip and terms in 1015. Villy's fangs taken and eyes made human mid-fight.) Chapter: compressed chapter; spans Ch 10a → Ch 10b. On-page retcon: an early exchange showing Villy landing several punches in a row was corrected to a single punch (Ch 10a, 'The Retconned Exchange'), keeping the one-punch-per-turn rule; the outcome follows the corrected version.
 
 ## FIGHT-ASC-0014 — Party vs. demonic cultists, Floor 32
-Start: TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-013_messages-1147-1241.md msg 1157 — "On the thirty-second floor, Minaga has populated the labyrinth with demonic cultists and rituals."
-End:   TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-013_messages-1147-1241.md msg 1157 — "Jake kills them while they’re arguing with their altar."
+Start: TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-019_messages-1130-1161.md msg 1157 — "On the thirty-second floor, Minaga has populated the labyrinth with demonic cultists and rituals."
+End:   TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-019_messages-1130-1161.md msg 1157 — "Jake kills them while they’re arguing with their altar."
 Chapter: chapters/Chapter_12_Minagas_Labyrinth.md § Jake's Loophole, and Thirty-One Through Thirty-Nine — "nine ritual sites tied to demonic cultists. Phill's approach"
      to: chapters/Chapter_12_Minagas_Labyrinth.md § Jake's Loophole, and Thirty-One Through Thirty-Nine — "left cultists chanting at altars no longer metaphysically listening, which Jake mopped up"
 Kind: battle · Who: Phill, Mira, Jake, Billy
@@ -179,8 +179,8 @@ Tags: #minagas-labyrinth #cultists #ritual-sabotage #party
 Source: Replay from the transcript (Pre-fork shared history (Mira canon source, retold in chapters) -> ASC. Montage-compressed in source too.) Chapter: compressed chapter; the fight is a single montage line in the chapter (Floor 32 bullet).
 
 ## FIGHT-ASC-0015 — Party vs. Demon Lord Gubrothas, Floor 35
-Start: TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-013_messages-1147-1241.md msg 1157 — "No normal difficulty selection this time—just the enormous castle and Demon Lord Gubrothas"
-End:   TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-013_messages-1147-1241.md msg 1157 — "You model Gubrothas, force responses, abandon models when he invalidates them"
+Start: TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-019_messages-1130-1161.md msg 1157 — "No normal difficulty selection this time—just the enormous castle and Demon Lord Gubrothas"
+End:   TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-019_messages-1130-1161.md msg 1157 — "You model Gubrothas, force responses, abandon models when he invalidates them"
 Chapter: chapters/Chapter_12_Minagas_Labyrinth.md § Jake's Loophole, and Thirty-One Through Thirty-Nine — "the true fight the labyrinth had been building toward — Demon Lord Gubrothas's castle"
      to: chapters/Chapter_12_Minagas_Labyrinth.md § Jake's Loophole, and Thirty-One Through Thirty-Nine — "When Gubrothas fell, Minaga's grudging verdict was"
 Kind: monster · Who: Phill, Mira, Jake, Billy, Demon Lord Gubrothas · Watching: Minaga (labyrinth host)
@@ -190,8 +190,8 @@ Tags: #minagas-labyrinth #gubrothas #demon-lord #party
 Source: Replay from the transcript (Pre-fork shared history (Mira canon source, retold in chapters) -> ASC. Summary-level narration; source contains stray web-citation residue ("readernovel.net").) Chapter: compressed chapter; the fight is a single montage line in the chapter (Floor 35 bullet).
 
 ## FIGHT-ASC-0016 — Party vs. Minaga, Floor 40 split arena
-Start: TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-013_messages-1147-1241.md msg 1159 — "Narration: I loose my first arrow before either of them can continue."
-End:   TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-013_messages-1147-1241.md msg 1175 — "When the light clears, Minaga is on his back."
+Start: TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-019_messages-1130-1161.md msg 1159 — "Narration: I loose my first arrow before either of them can continue."
+End:   TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-020_messages-1162-1195.md msg 1175 — "When the light clears, Minaga is on his back."
 Chapter: chapters/Chapter_12_Minagas_Labyrinth.md § The Split-Arena Fight — "Floor 40 opened into a cathedral-scale chamber."
      to: chapters/Chapter_12_Minagas_Labyrinth.md § Reconciliation, and a Transcendent Evolution — "Four converging attacks ended it: Phill's blade at his throat"
 Kind: monster · Who: Phill, Mira, Jake, Billy, Minaga (Level 275 boss and his split clones)
@@ -201,8 +201,8 @@ Tags: #minaga #split-arena #convergence-of-the-relentless-hunt #party #boss
 Source: Replay from the transcript (Pre-fork shared history (Mira canon source, retold in chapters) -> ASC. Skill-sheet export OOC turns 1176-1181 interrupt after the fight.) Chapter: compressed chapter.
 
 ## FIGHT-ASC-0017 — Morenaga vs. Section 20 combat room
-Start: TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-013_messages-1147-1241.md msg 1221 — "The maze forces him through an actual combat room."
-End:   TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-013_messages-1147-1241.md msg 1221 — "The room lasts substantially less time than the designers presumably hoped."
+Start: TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-021_messages-1196-1241.md msg 1221 — "The maze forces him through an actual combat room."
+End:   TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-021_messages-1196-1241.md msg 1221 — "The room lasts substantially less time than the designers presumably hoped."
 Kind: trial · Who: Morenaga · Watching: Phill, Mira, Jake, Billy, Manynaga
 Location: Minaga's Endless Labyrinth, Section 20 (watched on screen)
 Outcome: Morenaga clears the unavoidable combat room quickly.
@@ -210,8 +210,8 @@ Tags: #morenaga #endless-labyrinth #combat-room #one-beat
 Source: Pre-fork shared history (Mira canon source, retold in chapters) -> ASC. Borderline: very compressed on-page bout. Not told as its own fight in chapter 13.
 
 ## FIGHT-ASC-0018 — Morenaga vs. Section 203 gatekeeper
-Start: TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-013_messages-1147-1241.md msg 1223 — "203 nearly kills him in a gatekeeper room where his usual infrastructure read is useless"
-End:   TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-013_messages-1147-1241.md msg 1223 — "He spends three minutes learning exactly which kinds of taunts make the gatekeeper overcommit."
+Start: TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-021_messages-1196-1241.md msg 1223 — "203 nearly kills him in a gatekeeper room where his usual infrastructure read is useless"
+End:   TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-021_messages-1196-1241.md msg 1223 — "He spends three minutes learning exactly which kinds of taunts make the gatekeeper overcommit."
 Chapter: chapters/Chapter_13_Morenagas_Record.md § The Climb — "203 nearly killed him in a gatekeeper room"
      to: chapters/Chapter_13_Morenagas_Record.md § The Climb — "he won by talking, deliberately learning which taunts made the gatekeeper overcommit"
 Kind: trial · Who: Morenaga, Section 203 gatekeeper · Watching: Phill, Mira, Billy, Jake, Manynaga, Villy, the Wyrmgod
@@ -222,8 +222,8 @@ Tags: #morenaga #endless-labyrinth #gatekeeper #taunts
 Source: Replay from the transcript (Pre-fork shared history (Mira canon source, retold in chapters) -> ASC.) Chapter: compressed chapter; one sentence within the Section 201–214 climb summary.
 
 ## FIGHT-ASC-0019 — Morenaga vs. Section 214 second gatekeeper
-Start: TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-013_messages-1147-1241.md msg 1223 — "A compound maze with two gatekeepers and a time-pressure mechanic that punishes hesitation."
-End:   TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-013_messages-1147-1241.md msg 1223 — "Then realizes the second is guarding the wrong thing."
+Start: TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-021_messages-1196-1241.md msg 1223 — "A compound maze with two gatekeepers and a time-pressure mechanic that punishes hesitation."
+End:   TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-021_messages-1196-1241.md msg 1223 — "Then realizes the second is guarding the wrong thing."
 Chapter: chapters/Chapter_13_Morenagas_Record.md § The Climb — "required Morenaga to abandon a fight against its second gatekeeper entirely"
      to: chapters/Chapter_13_Morenagas_Record.md § The Climb — "and instead sprint for the real progression trigger elsewhere"
 Kind: trial · Who: Morenaga, Section 214 second gatekeeper · Watching: Phill, Mira, Billy, Jake, Manynaga, Villy, the Wyrmgod
@@ -234,8 +234,8 @@ Tags: #morenaga #endless-labyrinth #gatekeeper #jakes-record
 Source: Replay from the transcript (Pre-fork shared history (Mira canon source, retold in chapters) -> ASC. Both gatekeepers treated as one entry (one section, continuous).) Chapter: compressed chapter; one sentence within the climb summary.
 
 ## FIGHT-ASC-0020 — Morenaga vs. the Silver Knight, Section 215
-Start: TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-013_messages-1147-1241.md msg 1225 — "The Silver Knight hits Morenaga once."
-End:   TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-013_messages-1147-1241.md msg 1227 — "The Knight hits it from the other side."
+Start: TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-021_messages-1196-1241.md msg 1225 — "The Silver Knight hits Morenaga once."
+End:   TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-021_messages-1196-1241.md msg 1227 — "The Knight hits it from the other side."
 Chapter: chapters/Chapter_13_Morenagas_Record.md § The Silver Knight and Section 215 — "Morenaga's first exchanges confirmed it brutally"
      to: chapters/Chapter_13_Morenagas_Record.md § The Silver Knight and Section 215 — "On a final baited charge, he let the Knight's own momentum carry it fully out of position"
 Kind: trial · Who: Morenaga, the Silver Knight · Watching: Phill, Mira, Billy, Jake, Manynaga, Villy, the Wyrmgod
@@ -246,8 +246,8 @@ Tags: #morenaga #silver-knight #spatial-lock #retcon
 Source: Replay from the transcript (Pre-fork shared history (Mira canon source, retold in chapters) -> ASC. RETCON: the earlier draft in 1223 (from "Section 215 is different." onward, Morenaga out-learning the Knight) was retconned by Phill at 1224 and is NOT canon; a second correction (1228-1231) says bypassing the Knight does not clear 215.) Chapter: compressed chapter. On-page retcon (Ch 13): an initial draft had Morenaga out-fighting the Knight; that is marked not canon. Canon: he is no match for it and bypasses it by exploiting its spatial-lock role.
 
 ## FIGHT-ASC-0021 — Morenaga vs. Section 215 mandatory combat room
-Start: TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-013_messages-1147-1241.md msg 1233 — "He reaches a mandatory combat room."
-End:   TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-013_messages-1147-1241.md msg 1233 — "Then finishes it only after the environment has done most of the work."
+Start: TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-021_messages-1196-1241.md msg 1233 — "He reaches a mandatory combat room."
+End:   TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-021_messages-1196-1241.md msg 1233 — "Then finishes it only after the environment has done most of the work."
 Kind: trial · Who: Morenaga · Watching: Phill, Mira, Jake, Billy, Manynaga
 Location: Endless Labyrinth, Section 215 (watched on screen)
 Outcome: Morenaga makes the room beat the enemy (trap zones, mana conduit) and finishes it.
@@ -255,8 +255,8 @@ Tags: #morenaga #section-215 #environment #endless-labyrinth
 Source: Pre-fork shared history (Mira canon source, retold in chapters) -> ASC. Not told as its own fight in chapter 13.
 
 ## FIGHT-ASC-0022 — Morenaga vs. Section 215 final guardian
-Start: TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-013_messages-1147-1241.md msg 1233 — "Jake: “Now he actually has to fight.”"
-End:   TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-013_messages-1147-1241.md msg 1233 — "Then Morenaga falls through the far doorway."
+Start: TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-021_messages-1196-1241.md msg 1233 — "Jake: “Now he actually has to fight.”"
+End:   TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-021_messages-1196-1241.md msg 1233 — "Then Morenaga falls through the far doorway."
 Chapter: chapters/Chapter_13_Morenagas_Record.md § The Silver Knight and Section 215 — "Morenaga reached a final chamber with a genuinely dangerous non-Knight-tier guardian"
      to: chapters/Chapter_13_Morenagas_Record.md § The Silver Knight and Section 215 — "fought it with no tricks and no spare mana, and crossed the exit threshold"
 Kind: trial · Who: Morenaga, Section 215 final guardian · Watching: Phill, Mira, Billy, Jake, Manynaga, Villy, the Wyrmgod
@@ -267,8 +267,8 @@ Tags: #morenaga #endless-labyrinth #section-215 #retcon
 Source: Replay from the transcript (Pre-fork shared history (Mira canon source, retold in chapters) -> ASC.) Chapter: compressed chapter. On-page retcon, locked canon: the Silver Knight was never Section 215's mandatory boss, so Morenaga still had to clear the rest of 215 before its timer ran out.
 
 ## FIGHT-ASC-0023 — Phill vs. Section 202 blocking enemy
-Start: TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-014_messages-1242-1357.md msg 1253 — "202 forces a real fight."
-End:   TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-014_messages-1242-1357.md msg 1253 — "You kill only one enemy—the one whose position makes bypass impossible."
+Start: TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-022_messages-1242-1271.md msg 1253 — "202 forces a real fight."
+End:   TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-022_messages-1242-1271.md msg 1253 — "You kill only one enemy—the one whose position makes bypass impossible."
 Kind: trial · Who: Phill · Watching: Mira, Jake, Billy, Morenaga, Manynaga
 Location: Endless Labyrinth, Section 202
 Outcome: Phill kills the single enemy that blocks the bypass.
@@ -276,8 +276,8 @@ Tags: #endless-labyrinth #phill-run #one-beat #minimum-force
 Source: Pre-fork shared history (Mira canon source, retold in chapters) -> ASC. Borderline: two-line on-page bout inside a run montage. Not told as its own fight in chapters.
 
 ## FIGHT-ASC-0024 — Phill vs. aquatic predator, Section 220
-Start: TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-014_messages-1242-1357.md msg 1263 — "Soon you're running across a chain of temporary mana platforms like stepping stones."
-End:   TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-014_messages-1242-1357.md msg 1263 — "You fly across half the flooded chamber."
+Start: TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-022_messages-1242-1271.md msg 1263 — "Soon you're running across a chain of temporary mana platforms like stepping stones."
+End:   TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-022_messages-1242-1271.md msg 1263 — "You fly across half the flooded chamber."
 Chapter: chapters/Chapter_14_Derek_the_Chair.md § A Chair, a Slide, and a Boat Made of Insult — "Section 220's flooded chamber gave the constructs a genuinely combative edge"
      to: chapters/Chapter_14_Derek_the_Chair.md § A Chair, a Slide, and a Boat Made of Insult — "its own head becoming a springboard for a Predator's-Surge launch across half the chamber"
 Kind: monster · Who: Phill, aquatic predator · Watching: Mira, Jake, Billy, Morenaga, Manynaga, Villy, the Wyrmgod, collective Minaga
@@ -288,8 +288,8 @@ Tags: #endless-labyrinth #mana-constructs #predators-surge #boat-made-of-insult
 Source: Replay from the transcript (Pre-fork shared history (Mira canon source, retold in chapters) -> ASC. Evasion rather than combat; kept to match the chapter entry.) Chapter: compressed chapter; a short paragraph in a traversal montage.
 
 ## FIGHT-ASC-0025 — Phill vs. two-enemy room
-Start: TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-014_messages-1242-1357.md msg 1275 — "Inside, Section 249 produces another encounter."
-End:   TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-014_messages-1242-1357.md msg 1275 — "You hit hard enough to break its stance—"
+Start: TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-023_messages-1272-1295.md msg 1275 — "Inside, Section 249 produces another encounter."
+End:   TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-023_messages-1272-1295.md msg 1275 — "You hit hard enough to break its stance—"
 Chapter: chapters/Chapter_14_Derek_the_Chair.md § Section 249 and the Combat Edition — "tested live against an unavoidable two-enemy room"
      to: chapters/Chapter_14_Derek_the_Chair.md § Section 249 and the Combat Edition — "resolved by breaking one enemy's stance rather than killing either"
 Kind: trial · Who: Phill, two enemies · Watching: Mira, Jake, Billy, Morenaga, Manynaga, Villy, the Wyrmgod, collective Minaga
@@ -300,8 +300,8 @@ Tags: #endless-labyrinth #combat-edition #minimum-effort
 Source: Replay from the transcript (Pre-fork shared history (Mira canon source, retold in chapters) -> ASC.) Chapter: compressed chapter; the fight is a single montage line in the chapter (Combat Edition, Chapter 3 bullet).
 
 ## FIGHT-ASC-0026 — Phill vs. three switch-enemies, Section 250
-Start: TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-014_messages-1242-1357.md msg 1277 — "The corridor opens into a broad hexagonal chamber. Six exits. Three enemies."
-End:   TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-014_messages-1242-1357.md msg 1277 — "You look back at the three enemies."
+Start: TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-023_messages-1272-1295.md msg 1277 — "The corridor opens into a broad hexagonal chamber. Six exits. Three enemies."
+End:   TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-023_messages-1272-1295.md msg 1277 — "You look back at the three enemies."
 Chapter: chapters/Chapter_14_Derek_the_Chair.md § Section 249 and the Combat Edition — "tested against Section 250's shape-shifting hexagonal chamber"
      to: chapters/Chapter_14_Derek_the_Chair.md § Section 249 and the Combat Edition — "disabling one via a hidden mana plate under its heel"
 Kind: trial · Who: Phill, three switch-enemies · Watching: Mira, Jake, Billy, Morenaga, Manynaga, Villy, the Wyrmgod, collective Minaga
@@ -312,8 +312,8 @@ Tags: #endless-labyrinth #combat-edition #terrain
 Source: Replay from the transcript (Pre-fork shared history (Mira canon source, retold in chapters) -> ASC.) Chapter: compressed chapter; the fight is a single montage line in the chapter (Combat Edition, Chapter 5 bullet).
 
 ## FIGHT-ASC-0027 — Phill vs. armored exit-locker, Section 251
-Start: TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-014_messages-1242-1357.md msg 1277 — "Instead, it gives you one enemy."
-End:   TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-014_messages-1242-1357.md msg 1277 — "The enemy searches where a fleeing target should be."
+Start: TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-023_messages-1272-1295.md msg 1277 — "Instead, it gives you one enemy."
+End:   TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-023_messages-1272-1295.md msg 1277 — "The enemy searches where a fleeing target should be."
 Chapter: chapters/Chapter_14_Derek_the_Chair.md § Section 249 and the Combat Edition — "developed against Section 251's single unavoidable heavily-armored enemy"
      to: chapters/Chapter_14_Derek_the_Chair.md § Section 249 and the Combat Edition — "laying a false trail, then simply *stopping* until the dungeon's engagement-state logic gave up"
 Kind: trial · Who: Phill, heavily armored exit-locker · Watching: Mira, Jake, Billy, Morenaga, Manynaga, Villy, the Wyrmgod, collective Minaga
@@ -324,8 +324,8 @@ Tags: #endless-labyrinth #combat-edition #disengagement
 Source: Replay from the transcript (Pre-fork shared history (Mira canon source, retold in chapters) -> ASC.) Chapter: compressed chapter; the fight is a single montage line in the chapter (Combat Edition, Chapter 6 bullet).
 
 ## FIGHT-ASC-0028 — Phill vs. bridge duelist, Section 253
-Start: TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-014_messages-1242-1357.md msg 1277 — "The section gives you a narrow stone bridge over a void."
-End:   TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-014_messages-1242-1357.md msg 1277 — "Just into the bridge rail hard enough to break stance and create the opening."
+Start: TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-023_messages-1272-1295.md msg 1277 — "The section gives you a narrow stone bridge over a void."
+End:   TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-023_messages-1272-1295.md msg 1277 — "Just into the bridge rail hard enough to break stance and create the opening."
 Chapter: chapters/Chapter_14_Derek_the_Chair.md § Section 249 and the Combat Edition — "A genuine fight, when Section 253 finally offered one with no bypass"
      to: chapters/Chapter_14_Derek_the_Chair.md § Section 249 and the Combat Edition — "then baiting a deep overcommitment and displacing past rather than through the enemy"
 Kind: duel · Who: Phill, bridge duelist · Watching: Mira, Jake, Billy, Morenaga, Manynaga, Villy, the Wyrmgod, collective Minaga
@@ -336,8 +336,8 @@ Tags: #endless-labyrinth #combat-edition #learn-enough-to-stop
 Source: Replay from the transcript (Pre-fork shared history (Mira canon source, retold in chapters) -> ASC.) Chapter: compressed chapter; the fight is a single montage line in the chapter.
 
 ## FIGHT-ASC-0029 — Phill vs. the peak B-grade, Section 275
-Start: TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-014_messages-1242-1357.md msg 1287 — "The arrow leaves your bow cleanly."
-End:   TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-014_messages-1242-1357.md msg 1341 — "The sealed door behind it unlocks with a deep mechanical sound."
+Start: TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-023_messages-1272-1295.md msg 1287 — "The arrow leaves your bow cleanly."
+End:   TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-025_messages-1318-1341.md msg 1341 — "The sealed door behind it unlocks with a deep mechanical sound."
 Chapter: chapters/Chapter_14_Derek_the_Chair.md § Section 275 — "Twenty minutes of stillness later, he sent a shadow probe toward the exit"
      to: chapters/Chapter_17_Section_275_Part_Three.md § The Severance — "The arena's pressure vanished. The sealed door unlocked."
 Kind: trial · Who: Phill, the unidentified peak B-grade · Watching: Mira, Jake, Billy, Morenaga, Manynaga, Villy, the Wyrmgod, Control-Room Minaga
@@ -348,8 +348,8 @@ Tags: #section-275 #peak-b-grade #severance #desolation #endless-labyrinth
 Source: Replay from the transcript (Pre-fork shared history (Mira canon source, retold in chapters) -> ASC. Many OOC/continuation turns (1294 knowledge-boundary instruction, 1334/1336 exports) inside the span. Phill enters at 1280.) Chapter: compressed chapter; spans Ch 14 → Ch 17, through Ch 15 (Section 275 Part One) and Ch 16 (Part Two).
 
 ## FIGHT-ASC-0030 — Phill vs. D-grade hunter, Sections 284–289
-Start: TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-014_messages-1242-1357.md msg 1351 — "Which means you do not overcomplicate it."
-End:   TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-014_messages-1242-1357.md msg 1351 — "You spend longer recovering the arrow than killing the opponent."
+Start: TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-026_messages-1342-1361.md msg 1351 — "Which means you do not overcomplicate it."
+End:   TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-026_messages-1342-1361.md msg 1351 — "You spend longer recovering the arrow than killing the opponent."
 Chapter: chapters/Chapter_17_Section_275_Part_Three.md § Sections 277–298: The Long Middle — "a genuinely easy D-grade hunter fight finished in three minutes"
      to: chapters/Chapter_17_Section_275_Part_Three.md § Sections 277–298: The Long Middle — "Do not use a thirty-hour solution for a three-minute problem"
 Kind: trial · Who: Phill, D-grade hunter · Watching: Mira, Jake, Billy, Morenaga, Manynaga, Villy, the Wyrmgod, Control-Room Minaga
@@ -360,8 +360,8 @@ Tags: #endless-labyrinth #montage #minimum-sufficient-violence
 Source: Replay from the transcript (Pre-fork shared history (Mira canon source, retold in chapters) -> ASC. Montage-compressed.) Chapter: compressed chapter; the fight is a single montage line in the chapter (Sections 284–289 bullet).
 
 ## FIGHT-ASC-0031 — Phill vs. coordinated monster pack, Section 290
-Start: TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-014_messages-1242-1357.md msg 1351 — "They communicate through scent, vibration, and line-of-sight signals."
-End:   TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-014_messages-1242-1357.md msg 1351 — "Then kill only what remains necessary."
+Start: TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-026_messages-1342-1361.md msg 1351 — "They communicate through scent, vibration, and line-of-sight signals."
+End:   TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-026_messages-1342-1361.md msg 1351 — "Then kill only what remains necessary."
 Chapter: chapters/Chapter_17_Section_275_Part_Three.md § Sections 277–298: The Long Middle — "a coordinated monster pack; rather than kill them individually"
      to: chapters/Chapter_17_Section_275_Part_Three.md § Sections 277–298: The Long Middle — "to fracture their coordination before finishing what remained"
 Kind: monster · Who: Phill, coordinated monster pack · Watching: Mira, Jake, Billy, Morenaga, Manynaga, Villy, the Wyrmgod, Control-Room Minaga
@@ -372,8 +372,8 @@ Tags: #endless-labyrinth #montage #coordination
 Source: Replay from the transcript (Pre-fork shared history (Mira canon source, retold in chapters) -> ASC. Montage-compressed.) Chapter: compressed chapter; the fight is a single montage line in the chapter (Section 290 bullet).
 
 ## FIGHT-ASC-0032 — Phill vs. C-grade opponent, Section 295
-Start: TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-014_messages-1242-1357.md msg 1351 — "Uses a polearm and layered defensive magic."
-End:   TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-014_messages-1242-1357.md msg 1351 — "Find the defensive spell refresh seam."
+Start: TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-026_messages-1342-1361.md msg 1351 — "Uses a polearm and layered defensive magic."
+End:   TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-026_messages-1342-1361.md msg 1351 — "Find the defensive spell refresh seam."
 Chapter: chapters/Chapter_17_Section_275_Part_Three.md § Sections 277–298: The Long Middle — "a genuinely dangerous C-grade fight he ended in eleven minutes"
      to: chapters/Chapter_17_Section_275_Part_Three.md § Sections 277–298: The Long Middle — "because there was nothing worth thirty hours in it"
 Kind: trial · Who: Phill, C-grade opponent · Watching: Mira, Jake, Billy, Morenaga, Manynaga, Villy, the Wyrmgod, Control-Room Minaga
@@ -384,8 +384,8 @@ Tags: #endless-labyrinth #montage #minimum-sufficient-violence
 Source: Replay from the transcript (Pre-fork shared history (Mira canon source, retold in chapters) -> ASC. Fight closes four lines after the end quote ("Finished." / "Eleven minutes.").) Chapter: compressed chapter; the fight is a single montage line in the chapter (Section 295 bullet).
 
 ## FIGHT-ASC-0033 — Phill vs. door-guarding beast, Section 300
-Start: TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-015_messages-1358-1473.md msg 1367 — "A huge beast guards a narrow doorway."
-End:   TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-015_messages-1358-1473.md msg 1367 — "Book lesson preserved rather than worshipped:"
+Start: TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-027_messages-1362-1383.md msg 1367 — "A huge beast guards a narrow doorway."
+End:   TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-027_messages-1362-1383.md msg 1367 — "Book lesson preserved rather than worshipped:"
 Kind: monster · Who: Phill, beast · Watching: Mira, Jake, Billy, Morenaga, Manynaga
 Location: Endless Labyrinth, Section 300 milestone
 Outcome: Finding no hidden function, Phill simply kills it quickly and the door opens.
@@ -393,8 +393,8 @@ Tags: #endless-labyrinth #section-300 #do-you-need-to-fight #one-beat
 Source: Pre-fork shared history (Mira canon source, retold in chapters) -> ASC. Short on-page bout; chapter 18b covers Section 300 without telling this fight.
 
 ## FIGHT-ASC-0034 — Phill vs. C-grade guardian, Section 304
-Start: TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-015_messages-1358-1473.md msg 1369 — "And something feels strange within the first thirty seconds."
-End:   TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-015_messages-1358-1473.md msg 1369 — "Before leaving, you look back at the defeated guardian."
+Start: TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-027_messages-1362-1383.md msg 1369 — "And something feels strange within the first thirty seconds."
+End:   TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-027_messages-1362-1383.md msg 1369 — "Before leaving, you look back at the defeated guardian."
 Chapter: chapters/Chapter_18b_The_Black_Sphere.md § Sections 301–320: Integration, Not Escalation — "a fair C-grade guardian fight, forty-one minutes"
      to: chapters/Chapter_18b_The_Black_Sphere.md § Sections 301–320: Integration, Not Escalation — "the evolved Reversal now simply part of how he read commitment"
 Kind: trial · Who: Phill, C-grade guardian · Watching: Mira, Jake, Billy, Morenaga, Manynaga, Villy, Artemis, the Wyrmgod, Control-Room Minaga
@@ -405,8 +405,8 @@ Tags: #endless-labyrinth #integration #hunters-reversal
 Source: Replay from the transcript (Pre-fork shared history (Mira canon source, retold in chapters) -> ASC.) Chapter: compressed chapter; the fight is a single montage line in the chapter (Section 304 bullet).
 
 ## FIGHT-ASC-0035 — Phill vs. replayed combat echoes, Section 310
-Start: TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-015_messages-1358-1473.md msg 1371 — "A small mana plane appears in the path of the replayed spear."
-End:   TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-015_messages-1358-1473.md msg 1371 — "Do not distrust truth simply because falsehood exists."
+Start: TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-027_messages-1362-1383.md msg 1371 — "A small mana plane appears in the path of the replayed spear."
+End:   TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-027_messages-1362-1383.md msg 1371 — "Do not distrust truth simply because falsehood exists."
 Chapter: chapters/Chapter_18b_The_Black_Sphere.md § Sections 301–320: Integration, Not Escalation — "a blood-soaked amphitheatre of embedded weapons and an already-open door"
      to: chapters/Chapter_18b_The_Black_Sphere.md § Sections 301–320: Integration, Not Escalation — "let a final, genuine echo of a past successful exit demonstrate the true route"
 Kind: other · Who: Phill, replayed combat echoes · Watching: Mira, Jake, Billy, Morenaga, Manynaga, Villy, Artemis, the Wyrmgod, Control-Room Minaga
@@ -417,8 +417,8 @@ Tags: #endless-labyrinth #combat-echoes #minimum-sufficient-information
 Source: Replay from the transcript (Pre-fork shared history (Mira canon source, retold in chapters) -> ASC. Crossing happens ~7 lines after the end quote ("You cross the threshold.").) Chapter: compressed chapter; the fight is a single montage line in the chapter (Section 310 bullet); kind is other because Phill wins by not engaging the replayed echoes.
 
 ## FIGHT-ASC-0036 — Phill vs. three coordinated C-grades, Section 315
-Start: TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-015_messages-1358-1473.md msg 1373 — "You identify the arrangement without pretending the categories tell you everything."
-End:   TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-015_messages-1358-1473.md msg 1373 — "Then the fight becomes three smaller problems instead of one coordinated one."
+Start: TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-027_messages-1362-1383.md msg 1373 — "You identify the arrangement without pretending the categories tell you everything."
+End:   TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-027_messages-1362-1383.md msg 1373 — "Then the fight becomes three smaller problems instead of one coordinated one."
 Chapter: chapters/Chapter_18b_The_Black_Sphere.md § Choosing the Ending — "three C-grade opponents whose roles mutually supported each other"
      to: chapters/Chapter_18b_The_Black_Sphere.md § Choosing the Ending — "turning one coordinated fight into three small ones"
 Kind: battle · Who: Phill, three coordinated C-grades (shield, caster, striker) · Watching: Mira, Jake, Billy, Morenaga, Manynaga, Villy, Artemis, the Wyrmgod, Control-Room Minaga
@@ -429,8 +429,8 @@ Tags: #endless-labyrinth #formation-breaking #montage
 Source: Replay from the transcript (Pre-fork shared history (Mira canon source, retold in chapters) -> ASC. Section 320 "Fight twice." is a mention only - excluded.) Chapter: compressed chapter; the fight is a single montage line in the chapter (Section 315 bullet).
 
 ## FIGHT-ASC-0037 — Phill vs. behavioral-model construct, Section 321
-Start: TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-015_messages-1358-1473.md msg 1375 — "It's already comparing your current action to predicted behavior."
-End:   TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-015_messages-1358-1473.md msg 1379 — "Behavioral-model construct defeated by objective completion."
+Start: TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-027_messages-1362-1383.md msg 1375 — "It's already comparing your current action to predicted behavior."
+End:   TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-027_messages-1362-1383.md msg 1379 — "Behavioral-model construct defeated by objective completion."
 Chapter: chapters/Chapter_19a_Section_321.md § Attacking the Dataset — "The construct opened by testing shadow-anchors and post-release velocity changes"
      to: chapters/Chapter_19a_Section_321.md § Overlaying Models — "Accepting one non-lethal arrow wound to the arm (Mira-model: not lethal"
 Kind: trial · Who: Phill, behavioral-model construct · Watching: Mira, Jake, Billy, Morenaga, Manynaga, Villy, Artemis, the Wyrmgod, Control-Room Minaga
@@ -441,8 +441,8 @@ Tags: #section-321 #running-jake #convergence-of-the-relentless-hunt #endless-la
 Source: Replay from the transcript (Pre-fork shared history (Mira canon source, retold in chapters) -> ASC.) Chapter: compressed chapter.
 
 ## FIGHT-ASC-0038 — Phill vs. the kidnapper, Test of Character
-Start: TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-015_messages-1358-1473.md msg 1393 — "—and you emerge thirty meters ahead of the fleeing man."
-End:   TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-015_messages-1358-1473.md msg 1393 — "Your forehead hits his face."
+Start: TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-028_messages-1384-1409.md msg 1393 — "—and you emerge thirty meters ahead of the fleeing man."
+End:   TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-028_messages-1384-1409.md msg 1393 — "Your forehead hits his face."
 Chapter: chapters/Chapter_19b_Test_of_Character.md § The Rescue — "The man skidded to a stop: human, mid D-grade"
      to: chapters/Chapter_19b_Test_of_Character.md § The Kick — "Phill pulled the child behind him, drove his forehead into the man's face once"
 Kind: other · Who: Phill, D-grade kidnapper · Watching: Artemis, Villy, the Wyrmgod, Control-Room Minaga
@@ -453,8 +453,8 @@ Tags: #test-of-character #nobody-dies #blue #rescue
 Source: Replay from the transcript (Pre-fork shared history (Mira canon source, retold in chapters) -> ASC.) Chapter: compressed chapter; kind is other (a rescue inside the Test of Character).
 
 ## FIGHT-ASC-0039 — Phill vs. spear-and-shield New Blood — first Colosseum match
-Start: TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-015_messages-1358-1473.md msg 1445 — "Your first opponent stands opposite you."
-End:   TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-015_messages-1358-1473.md msg 1445 — "One short sword against the gap beneath his chin."
+Start: TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-030_messages-1428-1449.md msg 1445 — "Your first opponent stands opposite you."
+End:   TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-030_messages-1428-1449.md msg 1445 — "One short sword against the gap beneath his chin."
 Chapter: chapters/Chapter_21_Project_Nibble_Bones_Begins.md § First matches — "His first opponent was a nervous but reasonably trained spear-and-shield fighter."
      to: chapters/Chapter_21_Project_Nibble_Bones_Begins.md § First matches — "and won by turning the spear aside, dropping low under a shield strike"
 Kind: duel · Who: Phill, unnamed spear-and-shield New Blood · Watching: Blue (internal), arena crowd and announcer
@@ -464,8 +464,8 @@ Tags: #colosseum #new-blood #mortal-baseline #phill
 Source: Replay from the transcript (Pre-fork shared history (Mira canon source, retold in chapters) -> ASC.) Chapter: compressed chapter. Start and end are sentences inside one paragraph.
 
 ## FIGHT-ASC-0040 — Jake vs. a spearman — first match as "Doomshot"
-Start: TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-015_messages-1358-1473.md msg 1447 — "Jake looks across the sand at his opponent."
-End:   TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-015_messages-1358-1473.md msg 1447 — "Then at the three arrows describing, in retrospect, a very clear conversation."
+Start: TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-030_messages-1428-1449.md msg 1447 — "Jake looks across the sand at his opponent."
+End:   TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-030_messages-1428-1449.md msg 1447 — "Then at the three arrows describing, in retrospect, a very clear conversation."
 Chapter: chapters/Chapter_21_Project_Nibble_Bones_Begins.md § Jake, this time without Doomfoot — "Against a spearman, he used three arrows as a structured conversation"
      to: chapters/Chapter_21_Project_Nibble_Bones_Begins.md § Jake, this time without Doomfoot — "ending it with a fourth aimed at the man's face and a demand to surrender"
 Kind: duel · Who: Jake Thayne, unnamed spearman · Watching: arena crowd and announcer
@@ -475,8 +475,8 @@ Tags: #jake #colosseum #doomshot #new-blood
 Source: Replay from the transcript (Pre-fork shared history (Mira canon source, retold in chapters) -> ASC. Jake's parallel run, directed by Phill's prompt.) Chapter: compressed chapter. Jake's four bouts in this section share one paragraph block; each is a separate entry.
 
 ## FIGHT-ASC-0041 — Jake vs. a swordswoman — no-kick match
-Start: TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-015_messages-1358-1473.md msg 1447 — "His second opponent is a swordswoman."
-End:   TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-015_messages-1358-1473.md msg 1447 — "The arrow hits her sword arm."
+Start: TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-030_messages-1428-1449.md msg 1447 — "His second opponent is a swordswoman."
+End:   TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-030_messages-1428-1449.md msg 1447 — "The arrow hits her sword arm."
 Chapter: chapters/Chapter_21_Project_Nibble_Bones_Begins.md § Jake, this time without Doomfoot — "Against a swordswoman, Jake deliberately avoided kicking range even when convenient"
      to: chapters/Chapter_21_Project_Nibble_Bones_Begins.md § Jake, this time without Doomfoot — "before finishing her with two more arrows"
 Kind: duel · Who: Jake Thayne, unnamed swordswoman · Watching: arena crowd and announcer
@@ -486,8 +486,8 @@ Tags: #jake #colosseum #doomshot #no-kicks
 Source: Replay from the transcript (Pre-fork shared history (Mira canon source, retold in chapters) -> ASC.) Chapter: compressed chapter.
 
 ## FIGHT-ASC-0042 — Jake vs. a mage — interruption without a hit
-Start: TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-015_messages-1358-1473.md msg 1447 — "Last time Jake simply walked forward, dodged, and eventually terrorized the caster"
-End:   TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-015_messages-1358-1473.md msg 1447 — "Then fires during the mage's relief at finally completing the spell."
+Start: TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-030_messages-1428-1449.md msg 1447 — "Last time Jake simply walked forward, dodged, and eventually terrorized the caster"
+End:   TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-030_messages-1428-1449.md msg 1447 — "Then fires during the mage's relief at finally completing the spell."
 Chapter: chapters/Chapter_21_Project_Nibble_Bones_Begins.md § Jake, this time without Doomfoot — "Against a mage, he abandoned his old approach of simply closing distance"
      to: chapters/Chapter_21_Project_Nibble_Bones_Begins.md § Jake, this time without Doomfoot — "proving interruption didn't require a hit"
 Kind: duel · Who: Jake Thayne, unnamed mage · Watching: arena crowd and announcer
@@ -497,8 +497,8 @@ Tags: #jake #colosseum #doomshot #spell-interruption
 Source: Replay from the transcript (Pre-fork shared history (Mira canon source, retold in chapters) -> ASC.) Chapter: compressed chapter. The chapter does not state the bout's end explicitly; the climb continues to his Promotion Match.
 
 ## FIGHT-ASC-0043 — Jake vs. armored shield-fighter — New Blood Promotion Match
-Start: TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-015_messages-1358-1473.md msg 1447 — "By the Promotion Match, Jake has made another decision."
-End:   TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-015_messages-1358-1473.md msg 1447 — "Three dozen kilos of armor, momentum, and indignation do the rest."
+Start: TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-030_messages-1428-1449.md msg 1447 — "By the Promotion Match, Jake has made another decision."
+End:   TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-030_messages-1428-1449.md msg 1447 — "Three dozen kilos of armor, momentum, and indignation do the rest."
 Chapter: chapters/Chapter_21_Project_Nibble_Bones_Begins.md § Jake, this time without Doomfoot — "By his Promotion Match against a heavily armored shield-fighter who mocked the idea"
      to: chapters/Chapter_21_Project_Nibble_Bones_Begins.md § Jake, this time without Doomfoot — "Jake finished with an arrow point resting under the fallen man's helmet"
 Kind: duel · Who: Jake Thayne, unnamed heavily armored shield-fighter · Watching: arena crowd and announcer, Villy (watching from outside the dungeon)
@@ -508,8 +508,8 @@ Tags: #jake #colosseum #doomshot #promotion-match
 Source: Replay from the transcript (Pre-fork shared history (Mira canon source, retold in chapters) -> ASC.) Chapter: compressed chapter.
 
 ## FIGHT-ASC-0044 — Phill vs. orc shield-bearer, third New Blood match
-Start: TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-015_messages-1358-1473.md msg 1449 — "During your third match, an orc catches one of your arrows on"
-End:   TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-015_messages-1358-1473.md msg 1449 — "The orc remains considerably less enthusiastic about science."
+Start: TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-030_messages-1428-1449.md msg 1449 — "During your third match, an orc catches one of your arrows on"
+End:   TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-030_messages-1428-1449.md msg 1449 — "The orc remains considerably less enthusiastic about science."
 Kind: trial · Who: Phill, orc · Watching: Blue (in soul)
 Location: Colosseum of Mortals
 Outcome: Phill tests "Power" vs "Penetrate" intent on the orc's shield and eventually wins.
@@ -517,8 +517,8 @@ Tags: #colosseum #intent-arrows #orc #montage
 Source: Pre-fork shared history (Mira canon source, retold in chapters) -> ASC. Montage beat; the chapters have no separate entry for it.
 
 ## FIGHT-ASC-0045 — Phill vs. beastkin swordsman — broken transition
-Start: TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-015_messages-1358-1473.md msg 1449 — "A beastkin swordsman cuts your side because you try to transition to melee too elegantly."
-End:   TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-015_messages-1358-1473.md msg 1449 — "You kill the fancy sequence."
+Start: TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-030_messages-1428-1449.md msg 1449 — "A beastkin swordsman cuts your side because you try to transition to melee too elegantly."
+End:   TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-030_messages-1428-1449.md msg 1449 — "You kill the fancy sequence."
 Chapter: chapters/Chapter_22a_Rebuilding_From_Nothing.md § The daily grind of New Blood through Expert Fighter — "A beastkin swordsman punched through an elegant three-step transition Phill had built"
      to: chapters/Chapter_22a_Rebuilding_From_Nothing.md § The daily grind of New Blood through Expert Fighter — "reminding him of Minaga's oldest lesson: a good model of a fight"
 Kind: duel · Who: Phill, unnamed beastkin swordsman · Watching: Blue (internal)
@@ -528,8 +528,8 @@ Tags: #colosseum #phill #beastkin #model-vs-fight
 Source: Replay from the transcript (Pre-fork shared history (Mira canon source, retold in chapters) -> ASC.) Chapter: compressed chapter. One-sentence bout (judgement call, like FIGHT-ASC-0007). The orc 'repeat test subject' and the stealth near-stabbing in the same section are too vague to index.
 
 ## FIGHT-ASC-0046 — Phill vs. spearwoman, Journeyman-Veteran bout
-Start: TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-015_messages-1358-1473.md msg 1449 — "A spearwoman nearly gets you."
-End:   TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-015_messages-1358-1473.md msg 1449 — "You don't need Transcendence to exploit gravity."
+Start: TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-030_messages-1428-1449.md msg 1449 — "A spearwoman nearly gets you."
+End:   TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-030_messages-1428-1449.md msg 1449 — "You don't need Transcendence to exploit gravity."
 Kind: trial · Who: Phill, spearwoman · Watching: Blue (in soul)
 Location: Colosseum of Mortals
 Outcome: Phill repeats an entry pattern until she steps on a planted "remain relevant" arrow; sword at throat, victory.
@@ -546,8 +546,8 @@ Tags: #colosseum #phill #bloodline #injury
 Source: compressed chapter. A transcript copy may exist at TX-ROOT-20261010-001 msg 1449; its boundaries have not been checked.
 
 ## FIGHT-ASC-0048 — Phill vs. longsword duelist — Expert Fighter Promotion Match
-Start: TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-015_messages-1358-1473.md msg 1449 — "Your Promotion Match opponent walks out wearing layered medium armor and carrying a longsword."
-End:   TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-015_messages-1358-1473.md msg 1449 — "He releases his weapon."
+Start: TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-030_messages-1428-1449.md msg 1449 — "Your Promotion Match opponent walks out wearing layered medium armor and carrying a longsword."
+End:   TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-030_messages-1428-1449.md msg 1449 — "He releases his weapon."
 Chapter: chapters/Chapter_22a_Rebuilding_From_Nothing.md § The daily grind of New Blood through Expert Fighter — "By his Expert Fighter Promotion Match"
      to: chapters/Chapter_22a_Rebuilding_From_Nothing.md § The daily grind of New Blood through Expert Fighter — "He won by dropping his own sword mid-exchange to catch the duelist's wrist"
 Kind: duel · Who: Phill, unnamed longsword duelist · Watching: Blue (internal), control room: Minaga, Villy, Goddess Artemis (real), the Wyrmgod
@@ -557,8 +557,8 @@ Tags: #colosseum #phill #promotion-match #i-am-hunting-you
 Source: Replay from the transcript (Pre-fork shared history (Mira canon source, retold in chapters) -> ASC.) Chapter: compressed chapter.
 
 ## FIGHT-ASC-0049 — Phill vs. projectile-deflecting duelist — Show Match
-Start: TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-015_messages-1358-1473.md msg 1465 — "Your opponent carries a slender sword and a small reinforced buckler."
-End:   TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-015_messages-1358-1473.md msg 1465 — "Duelist: “I fucking hate archers.”"
+Start: TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-031_messages-1450-1473.md msg 1465 — "Your opponent carries a slender sword and a small reinforced buckler."
+End:   TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-031_messages-1450-1473.md msg 1465 — "Duelist: “I fucking hate archers.”"
 Chapter: chapters/Chapter_22a_Rebuilding_From_Nothing.md § The reckless test and "Phantom Blade" — "Applying observer-specific timing tricks to a live Show Match"
      to: chapters/Chapter_22a_Rebuilding_From_Nothing.md § The reckless test and "Phantom Blade" — "He won, but discovered the technique collapsed under melee cognitive load"
 Kind: duel · Who: Phill, unnamed projectile-deflection specialist · Watching: Blue (internal), control room: Minaga, Villy, Goddess Artemis (real), the Wyrmgod
@@ -568,8 +568,8 @@ Tags: #colosseum #phill #show-match #perception-delay
 Source: Replay from the transcript (Pre-fork shared history (Mira canon source, retold in chapters) -> ASC.) Chapter: compressed chapter.
 
 ## FIGHT-ASC-0050 — Jake vs. the Iron Vine
-Start: TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-015_messages-1358-1473.md msg 1469 — "His current opponent is an Expert Fighter known as the Iron Vine."
-End:   TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-015_messages-1358-1473.md msg 1469 — "Jake draws another arrow while practically shoulder-to-shoulder with her."
+Start: TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-031_messages-1450-1473.md msg 1469 — "His current opponent is an Expert Fighter known as the Iron Vine."
+End:   TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-031_messages-1450-1473.md msg 1469 — "Jake draws another arrow while practically shoulder-to-shoulder with her."
 Kind: trial · Who: Jake, Iron Vine · Watching: crowd
 Location: Colosseum of Mortals (Jake's run)
 Outcome: Jake keeps it archery at grappling range and holds an arrow under her ribs; she surrenders.
@@ -577,8 +577,8 @@ Tags: #jake #colosseum #iron-vine #archery
 Source: Pre-fork shared history (Mira canon source, retold in chapters) -> ASC. No matching chapter entry.
 
 ## FIGHT-ASC-0051 — Jake vs. dark elf, Gladiator Promotion Match
-Start: TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-015_messages-1358-1473.md msg 1469 — "Across from him stands a dark elf."
-End:   TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-015_messages-1358-1473.md msg 1469 — "Bow drawn from what any respectable archer would describe as an insult to the profession."
+Start: TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-031_messages-1450-1473.md msg 1469 — "Across from him stands a dark elf."
+End:   TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-031_messages-1450-1473.md msg 1469 — "Bow drawn from what any respectable archer would describe as an insult to the profession."
 Kind: trial · Who: Jake, dark elf knife fighter · Watching: crowd
 Location: Colosseum of Mortals (Jake's run)
 Outcome: Flat on the sand, Jake stops a weak arrow at her throat; she laughs and surrenders. Promotion achieved.
@@ -586,8 +586,8 @@ Tags: #jake #colosseum #promotion #dark-elf
 Source: Pre-fork shared history (Mira canon source, retold in chapters) -> ASC. No matching chapter entry.
 
 ## FIGHT-ASC-0052 — Phill vs. redundancy fighter, official Gladiator match
-Start: TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-016_messages-1474-1572.md msg 1481 — "Across from you stands a lean human man somewhere in his thirties by appearance."
-End:   TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-016_messages-1474-1572.md msg 1481 — "Your sword touches his throat."
+Start: TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-032_messages-1474-1493.md msg 1481 — "Across from you stands a lean human man somewhere in his thirties by appearance."
+End:   TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-032_messages-1474-1493.md msg 1481 — "Your sword touches his throat."
 Kind: trial · Who: Phill, spear-and-sword Gladiator · Watching: crowd, Blue (in soul), Minaga, Wyrmgod
 Location: Colosseum of Mortals
 Outcome: A late reinforcement burst lengthens the final step; sword at his throat and he surrenders.
@@ -604,8 +604,8 @@ Tags: #colosseum #phill #phantom-blade #perception-delay
 Source: compressed chapter. 'Three opponents' may be three bouts in one push; kept as one entry because the chapter gives no per-bout detail. Rank ladder in the chapter is slightly inconsistent ('Champion-tier promotion push' while still below Champion). A transcript copy may exist at TX-ROOT-20261010-001 msgs ~1469-1471; its boundaries have not been checked.
 
 ## FIGHT-ASC-0054 — Phill vs. the Examiner — Champion Promotion Match
-Start: TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-016_messages-1474-1572.md msg 1493 — "The arrow leaves her bow before the thought has fully finished."
-End:   TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-016_messages-1474-1572.md msg 1493 — "But your blade is already touching skin."
+Start: TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-032_messages-1474-1493.md msg 1493 — "The arrow leaves her bow before the thought has fully finished."
+End:   TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-032_messages-1474-1493.md msg 1493 — "But your blade is already touching skin."
 Chapter: chapters/Chapter_22b_Rebuilding_From_Nothing.md § The Examiner, and a genuinely cohesive style — "Phill's Promotion Match to Champion was arranged, per Colosseum design"
      to: chapters/Chapter_22b_Rebuilding_From_Nothing.md § The Examiner, and a genuinely cohesive style — "The final exchange lasted three seconds and ended with his blade at her throat"
 Kind: duel · Who: Phill, the Examiner · Watching: Blue (internal), arena crowd and announcer, control room: Minaga, Villy, Goddess Artemis (real), the Wyrmgod
@@ -615,8 +615,8 @@ Tags: #colosseum #phill #examiner #promotion-match #integrated-style
 Source: Replay from the transcript (Pre-fork shared history (Mira canon source, retold in chapters) -> ASC. Examiner introduced at end of 1491.) Chapter: compressed chapter.
 
 ## FIGHT-ASC-0055 — Phill vs. spear-and-grapple Champion — the laughing fit
-Start: TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-016_messages-1474-1572.md msg 1497 — "The realization came halfway through a Champion match against a man using"
-End:   TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-016_messages-1474-1572.md msg 1497 — "Your blade stopped beneath his chin."
+Start: TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-033_messages-1494-1509.md msg 1497 — "The realization came halfway through a Champion match against a man using"
+End:   TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-033_messages-1494-1509.md msg 1497 — "Your blade stopped beneath his chin."
 Chapter: chapters/Chapter_22b_Rebuilding_From_Nothing.md § Classification, subconscious fluency, and the laughing fit — "The full payoff arrived mid-fight against a Champion-tier spear-and-grapple specialist"
      to: chapters/Chapter_22b_Rebuilding_From_Nothing.md § Classification, subconscious fluency, and the laughing fit — "He won the fight (the opponent, sportingly, conceded"
 Kind: duel · Who: Phill, unnamed Champion-tier spear-and-grapple specialist · Watching: Blue (internal)
@@ -626,8 +626,8 @@ Tags: #colosseum #phill #integration #champion-tier
 Source: Replay from the transcript (Pre-fork shared history (Mira canon source, retold in chapters) -> ASC. Speaker labels "Mira:" in this message are normalization artifacts (Blue/opponent lines).) Chapter: compressed chapter.
 
 ## FIGHT-ASC-0056 — Phill vs. momentum-based armored fighter
-Start: TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-016_messages-1474-1572.md msg 1503 — "Your first serious post-promotion match was against a heavily armored woman"
-End:   TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-016_messages-1474-1572.md msg 1503 — "You won a minute later."
+Start: TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-033_messages-1494-1509.md msg 1503 — "Your first serious post-promotion match was against a heavily armored woman"
+End:   TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-033_messages-1494-1509.md msg 1503 — "You won a minute later."
 Chapter: chapters/Chapter_22b_Rebuilding_From_Nothing.md § A Beginner's Guide to Concepts — "Against a momentum-based armored fighter: *"Do not ask what the strongest part"
      to: chapters/Chapter_22b_Rebuilding_From_Nothing.md § A Beginner's Guide to Concepts — "Plus a corollary about not attacking every candidate dependency at once out of excitement."
 Kind: duel · Who: Phill, unnamed momentum-based armored fighter · Watching: Blue (internal)
@@ -637,8 +637,8 @@ Tags: #colosseum #phill #champion-tier #beginners-guide
 Source: Replay from the transcript (Pre-fork shared history (Mira canon source, retold in chapters) -> ASC. Montage-compressed.) Chapter: compressed chapter. One bullet in a list of Champion-tier matches told as book lessons; brief bout, outcome not stated (judgement call: indexed because the opponent and the fight's key beat are on the page).
 
 ## FIGHT-ASC-0057 — Phill vs. precision spear fighter
-Start: TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-016_messages-1474-1572.md msg 1503 — "A spear fighter with ridiculous precision gave you an obvious dependency within thirty seconds."
-End:   TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-016_messages-1474-1572.md msg 1503 — "You barely avoided having the spear put through your stomach because"
+Start: TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-033_messages-1494-1509.md msg 1503 — "A spear fighter with ridiculous precision gave you an obvious dependency within thirty seconds."
+End:   TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-033_messages-1494-1509.md msg 1503 — "You barely avoided having the spear put through your stomach because"
 Chapter: chapters/Chapter_22b_Rebuilding_From_Nothing.md § A Beginner's Guide to Concepts — "Against a precision spear fighter who abandoned his signature grip"
      to: chapters/Chapter_22b_Rebuilding_From_Nothing.md § A Beginner's Guide to Concepts — "If prey can abandon the thing you are attacking, account for abandonment."
 Kind: duel · Who: Phill, unnamed precision spear fighter · Watching: Blue (internal)
@@ -648,8 +648,8 @@ Tags: #colosseum #phill #champion-tier #beginners-guide
 Source: Replay from the transcript (Pre-fork shared history (Mira canon source, retold in chapters) -> ASC. Montage-compressed; result of the bout not given.) Chapter: compressed chapter. One bullet in a list of Champion-tier matches told as book lessons; brief bout, outcome not stated (judgement call: indexed because the opponent and the fight's key beat are on the page).
 
 ## FIGHT-ASC-0058 — Phill vs. sound-manipulating Champion
-Start: TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-016_messages-1474-1572.md msg 1503 — "One particularly unpleasant Champion helped with it."
-End:   TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-016_messages-1474-1572.md msg 1503 — "You won with a sword at his throat."
+Start: TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-033_messages-1494-1509.md msg 1503 — "One particularly unpleasant Champion helped with it."
+End:   TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-033_messages-1494-1509.md msg 1503 — "You won with a sword at his throat."
 Chapter: chapters/Chapter_22b_Rebuilding_From_Nothing.md § A Beginner's Guide to Concepts — "Against a sound-manipulating Champion (who redirected real sound rather than fabricating"
      to: chapters/Chapter_22b_Rebuilding_From_Nothing.md § A Beginner's Guide to Concepts — "Always ask what information the effect needs in order to exist."
 Kind: duel · Who: Phill, unnamed sound-manipulating Champion · Watching: Blue (internal)
@@ -668,8 +668,8 @@ Tags: #colosseum #phill #champion-tier #beginners-guide
 Source: compressed chapter. One bullet in a list of Champion-tier matches told as book lessons; brief bout, outcome not stated (judgement call: indexed because the opponent and the fight's key beat are on the page). A transcript copy may exist at TX-ROOT-20261010-001 msg 1503; its boundaries have not been checked.
 
 ## FIGHT-ASC-0060 — Phill vs. large-shield user
-Start: TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-016_messages-1474-1572.md msg 1503 — "What was unusual was how little she cared about being tricked."
-End:   TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-016_messages-1474-1572.md msg 1503 — "You nearly laughed yourself into getting hit."
+Start: TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-033_messages-1494-1509.md msg 1503 — "What was unusual was how little she cared about being tricked."
+End:   TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-033_messages-1494-1509.md msg 1503 — "You nearly laughed yourself into getting hit."
 Chapter: chapters/Chapter_22b_Rebuilding_From_Nothing.md § A Beginner's Guide to Concepts — "Against a shield-user immune to every perceptual trick"
      to: chapters/Chapter_22b_Rebuilding_From_Nothing.md § A Beginner's Guide to Concepts — "you have not transcended sufficiently large pieces of metal"
 Kind: duel · Who: Phill, unnamed shield-user · Watching: Blue (internal), arena attendant "T"
@@ -679,8 +679,8 @@ Tags: #colosseum #phill #champion-tier #beginners-guide
 Source: Replay from the transcript (Pre-fork shared history (Mira canon source, retold in chapters) -> ASC. Result not stated. The "outdated assumption" and knife-user bouts nearby are bare mentions - excluded.) Chapter: compressed chapter. One bullet in a list of Champion-tier matches told as book lessons; brief bout, outcome not stated (judgement call: indexed because the opponent and the fight's key beat are on the page).
 
 ## FIGHT-ASC-0061 — Phill vs. paired-blade Champion — first clean loss
-Start: TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-016_messages-1474-1572.md msg 1503 — "A Champion using paired blades figured out your information-management rhythm"
-End:   TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-016_messages-1474-1572.md msg 1503 — "You ended the fight on your back with a blade against your throat."
+Start: TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-033_messages-1494-1509.md msg 1503 — "A Champion using paired blades figured out your information-management rhythm"
+End:   TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-033_messages-1494-1509.md msg 1503 — "You ended the fight on your back with a blade against your throat."
 Chapter: chapters/Chapter_22b_Rebuilding_From_Nothing.md § A Beginner's Guide to Concepts — "After his first clean loss — to a paired-blade Champion who deliberately fed him"
      to: chapters/Chapter_22b_Rebuilding_From_Nothing.md § A Beginner's Guide to Concepts — "The opponent, walking past afterward and noticing him already writing about her"
 Kind: duel · Who: Phill, unnamed paired-blade Champion · Watching: Blue (internal)
@@ -690,8 +690,8 @@ Tags: #colosseum #phill #champion-tier #first-loss
 Source: Replay from the transcript (Pre-fork shared history (Mira canon source, retold in chapters) -> ASC.) Chapter: compressed chapter. One bullet in a list of Champion-tier matches told as book lessons; brief bout, outcome stated (a loss) (judgement call: indexed because the opponent and the fight's key beat are on the page).
 
 ## FIGHT-ASC-0062 — Phill vs. Record Echo of his pre-Colosseum self — Promotion Match
-Start: TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-016_messages-1474-1572.md msg 1505 — "The echo drew first."
-End:   TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-016_messages-1474-1572.md msg 1505 — "The System ended the fight before either of you could move again."
+Start: TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-033_messages-1494-1509.md msg 1505 — "The echo drew first."
+End:   TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-033_messages-1494-1509.md msg 1505 — "The System ended the fight before either of you could move again."
 Chapter: chapters/Chapter_22b_Rebuilding_From_Nothing.md § The Record Echo, and beating an earlier version of himself — "His Promotion opponent turned out to be exactly that hypothesis made literal"
      to: chapters/Chapter_22b_Rebuilding_From_Nothing.md § The Record Echo, and beating an earlier version of himself — "His blade reached the echo's throat first."
 Kind: duel · Who: Phill, Record Echo of Phill (System-packaged, no Bloodline/Truesoul/Transcendence) · Watching: Blue (internal), control room: Minaga, Villy, Goddess Artemis (real), the Wyrmgod
@@ -701,8 +701,8 @@ Tags: #colosseum #phill #record-echo #promotion-match #self-mirror
 Source: Replay from the transcript (Pre-fork shared history (Mira canon source, retold in chapters) -> ASC.) Chapter: compressed chapter.
 
 ## FIGHT-ASC-0063 — Phill vs. Colosseum Artemis-image — Gauntlet challenge 1/7
-Start: TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-016_messages-1474-1572.md msg 1523 — "Across the arena, Artemis nocked an arrow."
-End:   TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-016_messages-1474-1572.md msg 1533 — "Then her hand slapped the ground once."
+Start: TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-034_messages-1510-1525.md msg 1523 — "Across the arena, Artemis nocked an arrow."
+End:   TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-035_messages-1526-1545.md msg 1533 — "Then her hand slapped the ground once."
 Chapter: chapters/Chapter_23_The_Gauntlet_Begins.md § Challenge 1/7: Artemis — "The fight opened as pure archery, and it was immediately, humblingly clear"
      to: chapters/Chapter_23_The_Gauntlet_Begins.md § Challenge 1/7: Artemis — "took the resulting clinch to a throw, and secured a losing position"
 Kind: duel · Who: Phill, Artemis-image (Colosseum Champion) · Watching: Blue (internal), control room: Goddess Artemis (real), Minaga, Villy, the Wyrmgod
@@ -739,8 +739,8 @@ Tags: #artemis-image #rematch #archery-duel #phill
 Source: compressed chapter. No arena, no audience on the page (the chapter header says the control room observes throughout). Retcons on the page ('Knowledge boundaries'): the image never met Phill before Ch 23; the dinner 'I love her' exchange and a 'we live together' reveal are retconned out. A transcript copy may exist at TX-ROOT-20261010-001 msgs ~1545-1567; its boundaries have not been checked.
 
 ## FIGHT-ASC-0067 — Phill vs. the Lightning Monarch — Gauntlet challenge 2/7
-Start: TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-016_messages-1474-1572.md msg 1569 — "The Lightning Monarch was already moving."
-End:   TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-016_messages-1474-1572.md msg 1569 — "The Lightning Monarch lay still for a moment."
+Start: TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-037_messages-1568-1593.md msg 1569 — "The Lightning Monarch was already moving."
+End:   TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-037_messages-1568-1593.md msg 1569 — "The Lightning Monarch lay still for a moment."
 Chapter: chapters/Chapter_24a_The_Artemis-Image.md § The Lightning Monarch (Gauntlet 2/7) — "The fight was comparatively straightforward. The Monarch's electrical affinity let him"
      to: chapters/Chapter_24a_The_Artemis-Image.md § The Lightning Monarch (Gauntlet 2/7) — "a mistimed close-range engagement, where Phill deliberately degraded the stability"
 Kind: duel · Who: Phill, the Lightning Monarch · Watching: control room: Minaga, Villy, Goddess Artemis (real), the Wyrmgod
@@ -759,8 +759,8 @@ Tags: #artemis-image #night-hunt #draw #the-kiss
 Source: compressed chapter. Retcons on the page ('Knowledge boundaries'): the image never met Phill before Ch 23; the dinner 'I love her' exchange and a 'we live together' reveal are retconned out. A transcript copy may exist at TX-ROOT-20261010-001 msgs ~1575-1585; its boundaries have not been checked.
 
 ## FIGHT-ASC-0069 — Phill vs. the Archmage — Gauntlet challenge 3/7
-Start: TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-017_messages-1573-1671.md msg 1609 — "The Archmage removed three crystalline spheres from his belt."
-End:   TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-017_messages-1573-1671.md msg 1611 — "The Archmage looked at the arrow touching his chest, then at you."
+Start: TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-038_messages-1594-1617.md msg 1609 — "The Archmage removed three crystalline spheres from his belt."
+End:   TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-038_messages-1594-1617.md msg 1611 — "The Archmage looked at the arrow touching his chest, then at you."
 Chapter: chapters/Chapter_24b_The_Artemis-Image.md § Three quieter Gauntlet fights, and a genuinely dangerous one — "presented Phill's first opponent who wasn't one coherent problem"
      to: chapters/Chapter_24b_The_Artemis-Image.md § Three quieter Gauntlet fights, and a genuinely dangerous one — "Victory came via constant interruption rather than elegant analysis"
 Kind: duel · Who: Phill, the Archmage · Watching: control room: Minaga, Villy, Goddess Artemis (real), the Wyrmgod
@@ -770,8 +770,8 @@ Tags: #colosseum #gauntlet #archmage #interruption
 Source: Replay from the transcript (Pre-fork shared history (Mira canon source, retold in chapters) -> ASC.) Chapter: compressed chapter. Gauntlet count is inconsistent on the page: seven Champions are listed (incl. Necromancer and Lord of the Hunt) but only six are fought on page; Umbra is '6/7 or 7/7 depending on count'.
 
 ## FIGHT-ASC-0070 — Phill vs. the Phoenix Queen — Gauntlet challenge 4/7
-Start: TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-017_messages-1573-1671.md msg 1613 — "The Phoenix Queen forced you to respect attrition and recovery."
-End:   TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-017_messages-1573-1671.md msg 1613 — "The Phoenix Queen forced you to respect attrition and recovery."
+Start: TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-038_messages-1594-1617.md msg 1613 — "The Phoenix Queen forced you to respect attrition and recovery."
+End:   TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-038_messages-1594-1617.md msg 1613 — "The Phoenix Queen forced you to respect attrition and recovery."
 Chapter: chapters/Chapter_24b_The_Artemis-Image.md § Three quieter Gauntlet fights, and a genuinely dangerous one — "The Phoenix Queen and the Warmaster (Gauntlet 4/7 and 5/7)"
      to: chapters/Chapter_24b_The_Artemis-Image.md § Three quieter Gauntlet fights, and a genuinely dangerous one — "The Phoenix Queen taught Phill not to treat a successful hit as invalidated"
 Kind: duel · Who: Phill, the Phoenix Queen · Watching: control room: Minaga, Villy, Goddess Artemis (real), the Wyrmgod
@@ -781,8 +781,8 @@ Tags: #colosseum #gauntlet #phoenix-queen #montage
 Source: Replay from the transcript (Pre-fork shared history (Mira canon source, retold in chapters) -> ASC. Borderline: summary narration (Phill's prompt 1612 asked to compress). Single-line span.) Chapter: compressed chapter. Montage: told in one sentence; shares a line with FIGHT-ASC-0071. Gauntlet count is inconsistent on the page: seven Champions are listed (incl. Necromancer and Lord of the Hunt) but only six are fought on page; Umbra is '6/7 or 7/7 depending on count'.
 
 ## FIGHT-ASC-0071 — Phill vs. the Warmaster — Gauntlet challenge 5/7
-Start: TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-017_messages-1573-1671.md msg 1613 — "The Warmaster was almost the opposite."
-End:   TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-017_messages-1573-1671.md msg 1613 — "You won anyway."
+Start: TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-038_messages-1594-1617.md msg 1613 — "The Warmaster was almost the opposite."
+End:   TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-038_messages-1594-1617.md msg 1613 — "You won anyway."
 Chapter: chapters/Chapter_24b_The_Artemis-Image.md § Three quieter Gauntlet fights, and a genuinely dangerous one — "the Warmaster, whose strength was an unusually well-integrated mundane mastery"
      to: chapters/Chapter_24b_The_Artemis-Image.md § Three quieter Gauntlet fights, and a genuinely dangerous one — "was simply outshot repeatedly until he stopped finding it funny"
 Kind: duel · Who: Phill, the Warmaster · Watching: control room: Minaga, Villy, Goddess Artemis (real), the Wyrmgod
@@ -792,8 +792,8 @@ Tags: #colosseum #gauntlet #warmaster #montage
 Source: Replay from the transcript (Pre-fork shared history (Mira canon source, retold in chapters) -> ASC. Borderline: summary narration.) Chapter: compressed chapter. Montage. Gauntlet count is inconsistent on the page: seven Champions are listed (incl. Necromancer and Lord of the Hunt) but only six are fought on page; Umbra is '6/7 or 7/7 depending on count'.
 
 ## FIGHT-ASC-0072 — Phill vs. Umbra, Mistress of Shadows — final Gauntlet challenge
-Start: TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-017_messages-1573-1671.md msg 1615 — "Umbra emerged from the shadow behind one of the pillars"
-End:   TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-017_messages-1573-1671.md msg 1617 — "For one brief second, she looked up at the arrow aimed directly at her chest."
+Start: TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-038_messages-1594-1617.md msg 1615 — "Umbra emerged from the shadow behind one of the pillars"
+End:   TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-038_messages-1594-1617.md msg 1617 — "For one brief second, she looked up at the arrow aimed directly at her chest."
 Chapter: chapters/Chapter_24b_The_Artemis-Image.md § Three quieter Gauntlet fights, and a genuinely dangerous one — "was the most dangerous fight of the stretch. Her Abyssal Shadow ability"
      to: chapters/Chapter_24b_The_Artemis-Image.md § Three quieter Gauntlet fights, and a genuinely dangerous one — "The fight ended with Umbra momentarily fully corporeal for a finishing strike"
 Kind: duel · Who: Phill, Umbra (Mistress of Shadows) · Watching: control room: Minaga, Villy, Goddess Artemis (real), the Wyrmgod
@@ -803,8 +803,8 @@ Tags: #colosseum #gauntlet #umbra #abyssal-shadow
 Source: Replay from the transcript (Pre-fork shared history (Mira canon source, retold in chapters) -> ASC. Fight begins at the countdown ("She disappeared.", 1615).) Chapter: compressed chapter. Gauntlet count is inconsistent on the page: seven Champions are listed (incl. Necromancer and Lord of the Hunt) but only six are fought on page; Umbra is '6/7 or 7/7 depending on count'.
 
 ## FIGHT-ASC-0073 — Phill vs. Valdemar — Grand Champion match
-Start: TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-017_messages-1573-1671.md msg 1631 — "Valdemar did not adopt an elaborate guard."
-End:   TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-017_messages-1573-1671.md msg 1635 — "Valdemar looked at the arrow protruding from his skull."
+Start: TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-039_messages-1618-1633.md msg 1631 — "Valdemar did not adopt an elaborate guard."
+End:   TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-040_messages-1634-1655.md msg 1635 — "Valdemar looked at the arrow protruding from his skull."
 Chapter: chapters/Chapter_25_Grand_Champion.md § The Grand Champion: Valdemar — "Valdemar fought with total, honest commitment"
      to: chapters/Chapter_25_Grand_Champion.md § The Grand Champion: Valdemar — "Valdemar's hand closed around Phill's throat in a last, nearly-successful death grip"
 Kind: duel · Who: Phill, Valdemar (Colosseum Grand Champion image, 'The Warrior') · Watching: Blue (internal), control room: Minaga, Villy, Goddess Artemis (real), the Wyrmgod, the real Valdemar
@@ -815,8 +815,8 @@ Tags: #colosseum #valdemar #grand-champion #force-redirection #ten-lives
 Source: Replay from the transcript (Pre-fork shared history (Mira canon source, retold in chapters) -> ASC. Later replayed with Blue commentary at 1703 (replay excluded).) Chapter: compressed chapter. The Ch 27 replay ('The Replay') differs slightly: there the throat grip comes before the arrow (sword dropped for the bow) and the wound is the collarbone. Ch 26b retcon: Mira is not told about this fight at the reunion.
 
 ## FIGHT-ASC-0074 — Goddess Artemis vs. Jake — iERO ground-fighting spar (three rounds)
-Start: TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-018_messages-1672-1789.md msg 1751 — "Artemis closed distance with the same vicious economy she brought to hunting"
-End:   TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-018_messages-1672-1789.md msg 1751 — "Her free hand hit the mat once."
+Start: TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-045_messages-1734-1753.md msg 1751 — "Artemis closed distance with the same vicious economy she brought to hunting"
+End:   TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-045_messages-1734-1753.md msg 1751 — "Her free hand hit the mat once."
 Chapter: chapters/Chapter_27_Aftermath_and_ERO.md § The iERO Field Test — "she and Jake sparred three rounds — two wins for Artemis, one for Jake"
      to: chapters/Chapter_27_Aftermath_and_ERO.md § The iERO Field Test — "Artemis kept the wristband afterward without returning it."
 Kind: spar · Who: Goddess Artemis (real), Jake Thayne · Watching: Phill (allowed one summary metric)
@@ -826,8 +826,8 @@ Tags: #jake #goddess-artemis #iero #grappling
 Source: Replay from the transcript (Pre-fork shared history (Mira canon source, retold in chapters) -> ASC.) Chapter: compressed chapter. Three rounds told in one sentence; kept as one entry. The Colosseum Valdemar replay in this chapter is excluded (replay of FIGHT-ASC-0073).
 
 ## FIGHT-ASC-0075 — Phill vs. Mira, iERO grappling (three rounds)
-Start: TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-018_messages-1672-1789.md msg 1753 — "So of course she attacked first."
-End:   TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-018_messages-1672-1789.md msg 1753 — "You settled across her hips and controlled one arm."
+Start: TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-045_messages-1734-1753.md msg 1753 — "So of course she attacked first."
+End:   TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-045_messages-1734-1753.md msg 1753 — "You settled across her hips and controlled one arm."
 Kind: spar · Who: Phill, Mira · Watching: Jake, Goddess Artemis, Artemis, Morenaga, Billy, Blue
 Location: Nevermore rest area training mat
 Recorded by: iERO telemetry bands
@@ -836,8 +836,8 @@ Tags: #iero #grappling #mira #horizontal-mode
 Source: Pre-fork shared history (Mira canon source, retold in chapters) -> ASC. Not told as its own fight in chapters 21–36.
 
 ## FIGHT-ASC-0076 — Phill vs. Artemis (independent), iERO grappling round
-Start: TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-018_messages-1672-1789.md msg 1755 — "Your forearm braced across her shoulder as she turned under it."
-End:   TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-018_messages-1672-1789.md msg 1755 — "You finally caught her in a position where her right shoulder was controlled"
+Start: TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-046_messages-1754-1767.md msg 1755 — "Your forearm braced across her shoulder as she turned under it."
+End:   TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-046_messages-1754-1767.md msg 1755 — "You finally caught her in a position where her right shoulder was controlled"
 Kind: spar · Who: Phill, Artemis (independent, formerly Colosseum image) · Watching: Mira, Jake, Goddess Artemis, Blue
 Location: Nevermore rest area training mat
 Recorded by: iERO telemetry band (Artemis's local archive)
@@ -846,8 +846,8 @@ Tags: #iero #grappling #artemis #telemetry
 Source: Pre-fork shared history (Mira canon source, retold in chapters) -> ASC. Not told as its own fight in chapters 21–36.
 
 ## FIGHT-ASC-0077 — Story-Phill, story-Mira and Artemis vs. a B-grade predator (Test of Character)
-Start: TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-018_messages-1672-1789.md msg 1761 — "Then, nearly a year into the story, the B-grade predator appeared."
-End:   TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-018_messages-1672-1789.md msg 1761 — "They killed the predator."
+Start: TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-046_messages-1754-1767.md msg 1761 — "Then, nearly a year into the story, the B-grade predator appeared."
+End:   TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-046_messages-1754-1767.md msg 1761 — "They killed the predator."
 Chapter: chapters/Chapter_28a_Becoming_Vex.md § Second Story: Years With Phill and Mira — "Nearly a year in, a B-grade predator outmatched all three of them"
      to: chapters/Chapter_28a_Becoming_Vex.md § Second Story: Years With Phill and Mira — "It struck Mira through the torso before anyone could stop it."
 Kind: monster · Who: Artemis (independent, inhabiting her story), story-Phill, story-Mira, unnamed B-grade predator
@@ -857,8 +857,8 @@ Tags: #test-of-character #artemis #mira-death #simulation
 Source: Replay from the transcript (Pre-fork shared history (Mira canon source, retold in chapters) -> ASC. Dungeon-constructed story (not real Phill/Mira); summary-level narration.) Chapter: compressed chapter. Fight inside a Challenge-Dungeon story life, two sentences long (judgement call). No one in the party witnessed it.
 
 ## FIGHT-ASC-0078 — Party vs. twilight-forest predators
-Start: TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-018_messages-1672-1789.md msg 1777 — "The first predator attacked before anyone could respond."
-End:   TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-018_messages-1672-1789.md msg 1777 — "Phill crossed the intervening distance and killed it once its geometry stopped lying"
+Start: TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-047_messages-1768-1789.md msg 1777 — "The first predator attacked before anyone could respond."
+End:   TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-047_messages-1768-1789.md msg 1777 — "Phill crossed the intervening distance and killed it once its geometry stopped lying"
 Chapter: chapters/Chapter_28b_Becoming_Vex.md § Three Ordinary Floors — "a twilight forest of translucent trees and camouflaged predators"
      to: chapters/Chapter_28b_Becoming_Vex.md § Three Ordinary Floors — "as a scheduling problem rather than a threat"
 Kind: monster · Who: Phill, Mira, Jake Thayne, Artemis (independent), Blue, Billy, Morenaga, camouflaged predators
@@ -868,8 +868,8 @@ Tags: #nevermore-floor #party #predators #floor-clear
 Source: Replay from the transcript (Pre-fork shared history (Mira canon source, retold in chapters) -> ASC.) Chapter: compressed chapter. One sentence; party roster taken from the chapter's cast list. The third floor (construct ruin) is excluded: solved by petition, not combat.
 
 ## FIGHT-ASC-0079 — Party vs. siege — holding the eastern gate
-Start: TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-018_messages-1672-1789.md msg 1777 — "There were too many attackers for clean elimination, a mixture of C-grade soldiers"
-End:   TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-018_messages-1672-1789.md msg 1777 — "The gate remained functional all night."
+Start: TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-047_messages-1768-1789.md msg 1777 — "There were too many attackers for clean elimination, a mixture of C-grade soldiers"
+End:   TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-047_messages-1768-1789.md msg 1777 — "The gate remained functional all night."
 Chapter: chapters/Chapter_28b_Becoming_Vex.md § Three Ordinary Floors — "A siege floor followed, with an objective worded carefully"
      to: chapters/Chapter_28b_Becoming_Vex.md § Three Ordinary Floors — "FLOOR COMPLETE. Eastern gate functionality preserved."
 Kind: battle · Who: Phill, Mira, Jake Thayne, Artemis (independent), Blue, Billy, Morenaga, besieging forces
@@ -1061,8 +1061,8 @@ Tags: #jake #tattoo-wager #pink #chibi-tattoos #bffs
 Source: compressed chapter; a tattoo wager contest, kind other.
 
 ## FIGHT-ASC-0100 — Vex vs. wolf-Artemis, restaurant chase-and-tackle
-Start: TX-ROOT-20260927-001 canons/ROOT/transcripts/sessions/2026-09-27/TX-ROOT-20260927-001/shard-002_messages-0103-0202.md msg 0119 — "*i chase after her, taking advantage of my comfort in the form"
-End:   TX-ROOT-20260927-001 canons/ROOT/transcripts/sessions/2026-09-27/TX-ROOT-20260927-001/shard-002_messages-0103-0202.md msg 0124 — "Artemis pins you gently with one foreleg across your chest."
+Start: TX-ROOT-20260927-001 canons/ROOT/transcripts/sessions/2026-09-27/TX-ROOT-20260927-001/shard-003_messages-0071-0138.md msg 0119 — "*i chase after her, taking advantage of my comfort in the form"
+End:   TX-ROOT-20260927-001 canons/ROOT/transcripts/sessions/2026-09-27/TX-ROOT-20260927-001/shard-003_messages-0071-0138.md msg 0124 — "Artemis pins you gently with one foreleg across your chest."
 Chapter: chapters/Chapter_47_Forehead_Tok.md § The Chase — "Wolf-Artemis gave a low playful wuff, darted forward in a feint"
      to: chapters/Chapter_47_Forehead_Tok.md § The Chase — "The chase escalated — feints chained into feints, false openings"
 Kind: spar · Who: Vex (Phill in fox form), Goddess Artemis (wolf form) · Watching: Jake, Mira (fox form), Blue, Billy, Morenaga, Sylphie, Aeon Clok, Villy
@@ -1072,8 +1072,8 @@ Tags: #vex #wolf-artemis #badum #fox-form #chase
 Source: Replay from the transcript (Pre-fork shared history (New Canon export, retold in chapters) -> ASC. Message numbers count `## USER`/`## ASSISTANT` blocks (the manifest's retained-visible-message ordinal).) Chapter: compressed chapter.
 
 ## FIGHT-ASC-0101 — Vex vs. fox-Mira & wolf-Artemis
-Start: TX-ROOT-20260927-001 canons/ROOT/transcripts/sessions/2026-09-27/TX-ROOT-20260927-001/shard-002_messages-0103-0202.md msg 0136 — "Fox-Mira launches directly at you."
-End:   TX-ROOT-20260927-001 canons/ROOT/transcripts/sessions/2026-09-27/TX-ROOT-20260927-001/shard-002_messages-0103-0202.md msg 0140 — "Jake goes over sideways with the chair."
+Start: TX-ROOT-20260927-001 canons/ROOT/transcripts/sessions/2026-09-27/TX-ROOT-20260927-001/shard-003_messages-0071-0138.md msg 0136 — "Fox-Mira launches directly at you."
+End:   TX-ROOT-20260927-001 canons/ROOT/transcripts/sessions/2026-09-27/TX-ROOT-20260927-001/shard-004_messages-0139-0170.md msg 0140 — "Jake goes over sideways with the chair."
 Chapter: chapters/Chapter_47_Forehead_Tok.md § Petting Coach — "Fox-Mira bowed, yipped a challenge, and launched at Vex directly."
      to: chapters/Chapter_47_Forehead_Tok.md § Petting Coach — "Goal three required routing both hunters toward Jake's chair"
 Kind: spar · Who: Vex (Phill in fox form), Mira (fox form), Goddess Artemis (wolf form) · Watching: Jake, Blue, Billy, Morenaga, Sylphie, Aeon Clok, Villy
@@ -1083,8 +1083,8 @@ Tags: #vex #fox-mira #wolf-artemis #jakes-chair
 Source: Replay from the transcript (Pre-fork shared history (New Canon export, retold in chapters) -> ASC. Message numbers count `## USER`/`## ASSISTANT` blocks (the manifest's retained-visible-message ordinal).) Chapter: compressed chapter.
 
 ## FIGHT-ASC-0102 — Vex vs. Jake, fox-archery forehead toks
-Start: TX-ROOT-20260927-001 canons/ROOT/transcripts/sessions/2026-09-27/TX-ROOT-20260927-001/shard-002_messages-0103-0202.md msg 0142 — "Jake sees the grin first."
-End:   TX-ROOT-20260927-001 canons/ROOT/transcripts/sessions/2026-09-27/TX-ROOT-20260927-001/shard-002_messages-0103-0202.md msg 0148 — "And three hunters completely ignore him."
+Start: TX-ROOT-20260927-001 canons/ROOT/transcripts/sessions/2026-09-27/TX-ROOT-20260927-001/shard-004_messages-0139-0170.md msg 0142 — "Jake sees the grin first."
+End:   TX-ROOT-20260927-001 canons/ROOT/transcripts/sessions/2026-09-27/TX-ROOT-20260927-001/shard-004_messages-0139-0170.md msg 0148 — "And three hunters completely ignore him."
 Chapter: chapters/Chapter_47_Forehead_Tok.md § Petting Coach — "Jake, deeply offended, declared a new goal of his own: catch the fox."
      to: chapters/Chapter_47_Forehead_Tok.md § Relational Arrows — "A single arrow chained through three separate connections in sequence"
 Kind: spar · Who: Vex (Phill in fox form), Jake, Mira (fox form), Goddess Artemis (wolf form) · Watching: Blue, Billy, Morenaga, Sylphie, Aeon Clok, Villy
@@ -1094,8 +1094,8 @@ Tags: #vex #jake #forehead-tok #fox-archery #relational-arrows
 Source: Replay from the transcript (Pre-fork shared history (New Canon export, retold in chapters) -> ASC. Message numbers count `## USER`/`## ASSISTANT` blocks (the manifest's retained-visible-message ordinal). Fox/wolf archery lessons and further toks on Jake continue 0149-0156.) Chapter: compressed chapter. Retcon RC-21 (Phill's ruling 2026-09-28): where this chapter names Sacred [Stride Through Connected Paths] or shows Stride evolving into it, that is non-canon; Stride stays Divine [Stride Along the Paths Between] and the relational movement is an application of it.
 
 ## FIGHT-ASC-0103 — Mira, Artemis & Vex vs. Jake, three-on-one hunt
-Start: TX-ROOT-20260927-001 canons/ROOT/transcripts/sessions/2026-09-27/TX-ROOT-20260927-001/shard-002_messages-0103-0202.md msg 0157 — "(jake considers the situation. He is a hunter, famously talented"
-End:   TX-ROOT-20260927-001 canons/ROOT/transcripts/sessions/2026-09-27/TX-ROOT-20260927-001/shard-002_messages-0103-0202.md msg 0158 — "He slowly lifts both hands."
+Start: TX-ROOT-20260927-001 canons/ROOT/transcripts/sessions/2026-09-27/TX-ROOT-20260927-001/shard-004_messages-0139-0170.md msg 0157 — "(jake considers the situation. He is a hunter, famously talented"
+End:   TX-ROOT-20260927-001 canons/ROOT/transcripts/sessions/2026-09-27/TX-ROOT-20260927-001/shard-004_messages-0139-0170.md msg 0158 — "He slowly lifts both hands."
 Chapter: chapters/Chapter_47_Forehead_Tok.md § The Hunted Becomes the Hunter, Briefly — "Jake, a famously talented hunter, one of the best of the current era"
      to: chapters/Chapter_47_Forehead_Tok.md § The Hunted Becomes the Hunter, Briefly — "Cornered, surrounded, three bows raised, Jake raised both hands"
 Kind: spar · Who: Jake, Mira (fox form), Goddess Artemis (wolf form), Vex (Phill in fox form) · Watching: Blue, Billy, Morenaga, Sylphie, Aeon Clok, Villy
@@ -1105,8 +1105,8 @@ Tags: #jake #three-on-one #vex #hunt
 Source: Replay from the transcript (Pre-fork shared history (New Canon export, retold in chapters) -> ASC. Message numbers count `## USER`/`## ASSISTANT` blocks (the manifest's retained-visible-message ordinal).) Chapter: compressed chapter.
 
 ## FIGHT-ASC-0104 — The Tic-Tok Incident, Vex & co. vs. Aeon
-Start: TX-ROOT-20260927-001 canons/ROOT/transcripts/sessions/2026-09-27/TX-ROOT-20260927-001/shard-002_messages-0103-0202.md msg 0159 — "(Aeon suddenly gets a very bad feeling)"
-End:   TX-ROOT-20260927-001 canons/ROOT/transcripts/sessions/2026-09-27/TX-ROOT-20260927-001/shard-002_messages-0103-0202.md msg 0162 — "Aeon: “I gave a True Blessing to a menace.”"
+Start: TX-ROOT-20260927-001 canons/ROOT/transcripts/sessions/2026-09-27/TX-ROOT-20260927-001/shard-004_messages-0139-0170.md msg 0159 — "(Aeon suddenly gets a very bad feeling)"
+End:   TX-ROOT-20260927-001 canons/ROOT/transcripts/sessions/2026-09-27/TX-ROOT-20260927-001/shard-004_messages-0139-0170.md msg 0162 — "Aeon: “I gave a True Blessing to a menace.”"
 Chapter: chapters/Chapter_48_The_Tic_Tok_Incident.md § Prime Target — "Aeon Clok stopped smiling the instant he understood where three armed hunters"
      to: chapters/Chapter_48_The_Tic_Tok_Incident.md § The Hunter's Answer — "Aeon started laughing — he had time to, because he understood"
 Kind: other · Who: Vex (Phill in fox form), Mira (fox form), Goddess Artemis (wolf form), Aeon Clok · Watching: Jake, Blue, Billy, Morenaga, Sylphie, Villy
@@ -1116,8 +1116,8 @@ Tags: #aeon-clok #tic-tok-incident #hunters-answer #clocky #vex
 Source: Replay from the transcript (Pre-fork shared history (New Canon export, retold in chapters) -> ASC. Message numbers count `## USER`/`## ASSISTANT` blocks (the manifest's retained-visible-message ordinal).) Chapter: compressed chapter; a prank fight, kind other.
 
 ## FIGHT-ASC-0105 — Vex vs. Jake, retaken shot & catch severance
-Start: TX-ROOT-20260927-001 canons/ROOT/transcripts/sessions/2026-09-27/TX-ROOT-20260927-001/shard-002_messages-0103-0202.md msg 0163 — "(Aeon considers things for a long moment."
-End:   TX-ROOT-20260927-001 canons/ROOT/transcripts/sessions/2026-09-27/TX-ROOT-20260927-001/shard-002_messages-0103-0202.md msg 0172 — "Because now there is a second fascinating relationship in the room:"
+Start: TX-ROOT-20260927-001 canons/ROOT/transcripts/sessions/2026-09-27/TX-ROOT-20260927-001/shard-004_messages-0139-0170.md msg 0163 — "(Aeon considers things for a long moment."
+End:   TX-ROOT-20260927-001 canons/ROOT/transcripts/sessions/2026-09-27/TX-ROOT-20260927-001/shard-005_messages-0171-0206.md msg 0172 — "Because now there is a second fascinating relationship in the room:"
 Chapter: chapters/Chapter_48_The_Tic_Tok_Incident.md § Enter Continuity Here, Exit There — "Aiming at Jake, Vex refined the technique one final time."
      to: chapters/Chapter_48_The_Tic_Tok_Incident.md § Sever the Consequence, Not the Event — "Vex reached for the arrow's own historical self-connection and exited"
 Kind: test · Who: Vex (Phill in fox form), Jake · Watching: Aeon Clok, Mira (fox form), Goddess Artemis (wolf form), Blue, Billy, Morenaga, Sylphie, Villy
@@ -1127,8 +1127,8 @@ Tags: #vex #jake #historical-continuity #catch-severance
 Source: Replay from the transcript (Pre-fork shared history (New Canon export, retold in chapters) -> ASC. Message numbers count `## USER`/`## ASSISTANT` blocks (the manifest's retained-visible-message ordinal). Boundary between FIGHT-ASC-0104 and FIGHT-ASC-0105 drawn at Aeon's reversal (0163).) Chapter: compressed chapter.
 
 ## FIGHT-ASC-0106 — Aeon vs. Jake, Phill shielding
-Start: TX-ROOT-20260927-001 canons/ROOT/transcripts/sessions/2026-09-27/TX-ROOT-20260927-001/shard-002_messages-0103-0202.md msg 0178 — "The faint temporal distortion around Aeon sharpens."
-End:   TX-ROOT-20260927-001 canons/ROOT/transcripts/sessions/2026-09-27/TX-ROOT-20260927-001/shard-002_messages-0103-0202.md msg 0182 — "The temporal shimmer around Jake fades as Aeon lets the latest experiment end."
+Start: TX-ROOT-20260927-001 canons/ROOT/transcripts/sessions/2026-09-27/TX-ROOT-20260927-001/shard-005_messages-0171-0206.md msg 0178 — "The faint temporal distortion around Aeon sharpens."
+End:   TX-ROOT-20260927-001 canons/ROOT/transcripts/sessions/2026-09-27/TX-ROOT-20260927-001/shard-005_messages-0171-0206.md msg 0182 — "The temporal shimmer around Jake fades as Aeon lets the latest experiment end."
 Chapter: chapters/Chapter_48_The_Tic_Tok_Incident.md § "Erm, Phill, Can You Sever the Consequences of What I Just Said?" — "Aeon, testing precisely that distinction, raised a hand and delivered"
      to: chapters/Chapter_48_The_Tic_Tok_Incident.md § Reflecting the Ping — "Jake's world snapped back into sync. Aeon's did not."
 Kind: other · Who: Aeon Clok, Jake, Vex (Phill in fox form, shielding) · Watching: Villy, Goddess Artemis (wolf form), Mira (fox form), Blue, Billy, Morenaga, Sylphie
@@ -1138,8 +1138,8 @@ Tags: #aeon-clok #directional-severance #directional-authority #jake
 Source: Replay from the transcript (Pre-fork shared history (New Canon export, retold in chapters) -> ASC. Message numbers count `## USER`/`## ASSISTANT` blocks (the manifest's retained-visible-message ordinal).) Chapter: compressed chapter; kind other (Phill shields Jake from Aeon's retaliation).
 
 ## FIGHT-ASC-0107 — Jake vs. Vex, punch-inversion test
-Start: TX-ROOT-20260927-001 canons/ROOT/transcripts/sessions/2026-09-27/TX-ROOT-20260927-001/shard-002_messages-0103-0202.md msg 0192 — "Just enough to make it clear he's about to test the stupidest possible interpretation"
-End:   TX-ROOT-20260927-001 canons/ROOT/transcripts/sessions/2026-09-27/TX-ROOT-20260927-001/shard-002_messages-0103-0202.md msg 0192 — "Jake: “That felt like punching myself.”"
+Start: TX-ROOT-20260927-001 canons/ROOT/transcripts/sessions/2026-09-27/TX-ROOT-20260927-001/shard-005_messages-0171-0206.md msg 0192 — "Just enough to make it clear he's about to test the stupidest possible interpretation"
+End:   TX-ROOT-20260927-001 canons/ROOT/transcripts/sessions/2026-09-27/TX-ROOT-20260927-001/shard-005_messages-0171-0206.md msg 0192 — "Jake: “That felt like punching myself.”"
 Chapter: chapters/Chapter_49a_Distributed_Sensory_Network.md § Tank — "Jake, testing the simplest possible interpretation of the idea, proposed"
      to: chapters/Chapter_49a_Distributed_Sensory_Network.md § Tank — "The testing escalated with Jake's full enthusiasm, because he was Jake"
 Kind: test · Who: Jake, Vex (Phill in fox form) · Watching: Aeon Clok, Goddess Artemis (wolf form), Mira (fox form), Blue, Billy, Morenaga, Sylphie, Villy
@@ -1149,8 +1149,8 @@ Tags: #jake #vex #force-inversion #tank
 Source: Replay from the transcript (Pre-fork shared history (New Canon export, retold in chapters) -> ASC. Message numbers count `## USER`/`## ASSISTANT` blocks (the manifest's retained-visible-message ordinal).) Chapter: compressed chapter.
 
 ## FIGHT-ASC-0108 — Wolf-Artemis vs. Vex, swipe-inversion test
-Start: TX-ROOT-20260927-001 canons/ROOT/transcripts/sessions/2026-09-27/TX-ROOT-20260927-001/shard-002_messages-0103-0202.md msg 0192 — "Artemis steps forward in wolf form."
-End:   TX-ROOT-20260927-001 canons/ROOT/transcripts/sessions/2026-09-27/TX-ROOT-20260927-001/shard-002_messages-0103-0202.md msg 0192 — "She changes her center of mass before the consequence fully resolves."
+Start: TX-ROOT-20260927-001 canons/ROOT/transcripts/sessions/2026-09-27/TX-ROOT-20260927-001/shard-005_messages-0171-0206.md msg 0192 — "Artemis steps forward in wolf form."
+End:   TX-ROOT-20260927-001 canons/ROOT/transcripts/sessions/2026-09-27/TX-ROOT-20260927-001/shard-005_messages-0171-0206.md msg 0192 — "She changes her center of mass before the consequence fully resolves."
 Chapter: chapters/Chapter_49a_Distributed_Sensory_Network.md § Tank — "Artemis wanted something harder — whether the inversion could preserve"
      to: chapters/Chapter_49a_Distributed_Sensory_Network.md § Tank — ""You reflected the consequence. I used it.""
 Kind: test · Who: Goddess Artemis (wolf form), Vex (Phill in fox form) · Watching: Jake, Aeon Clok, Mira (fox form), Blue, Billy, Villy
@@ -1160,8 +1160,8 @@ Tags: #wolf-artemis #vex #force-inversion #tank
 Source: Replay from the transcript (Pre-fork shared history (New Canon export, retold in chapters) -> ASC. Message numbers count `## USER`/`## ASSISTANT` blocks (the manifest's retained-visible-message ordinal).) Chapter: compressed chapter.
 
 ## FIGHT-ASC-0109 — Jake vs. Vex, bank-shot kick routed to Villy
-Start: TX-ROOT-20260927-001 canons/ROOT/transcripts/sessions/2026-09-27/TX-ROOT-20260927-001/shard-002_messages-0103-0202.md msg 0194 — "The next kick comes in."
-End:   TX-ROOT-20260927-001 canons/ROOT/transcripts/sessions/2026-09-27/TX-ROOT-20260927-001/shard-002_messages-0103-0202.md msg 0194 — "Villy: “You used my Chosen as a conceptual bank shot.”"
+Start: TX-ROOT-20260927-001 canons/ROOT/transcripts/sessions/2026-09-27/TX-ROOT-20260927-001/shard-005_messages-0171-0206.md msg 0194 — "The next kick comes in."
+End:   TX-ROOT-20260927-001 canons/ROOT/transcripts/sessions/2026-09-27/TX-ROOT-20260927-001/shard-005_messages-0171-0206.md msg 0194 — "Villy: “You used my Chosen as a conceptual bank shot.”"
 Chapter: chapters/Chapter_49a_Distributed_Sensory_Network.md § The Bank Shot — "Testing kicks, Vex tried something new: instead of letting a flipped"
      to: chapters/Chapter_49a_Distributed_Sensory_Network.md § The Bank Shot — "Villy, delighted, immediately wanted to know whether it went both ways"
 Kind: test · Who: Jake, Vex (Phill in fox form), Villy (unwitting recipient) · Watching: Aeon Clok, Goddess Artemis (wolf form), Mira (fox form), Blue, Billy, Morenaga, Sylphie
@@ -1171,8 +1171,8 @@ Tags: #bank-shot #villy #jake #vex #consequence-routing
 Source: Replay from the transcript (Pre-fork shared history (New Canon export, retold in chapters) -> ASC. Message numbers count `## USER`/`## ASSISTANT` blocks (the manifest's retained-visible-message ordinal).) Chapter: compressed chapter.
 
 ## FIGHT-ASC-0110 — Jake shoots Phill, arrow-inversion series
-Start: TX-ROOT-20260927-001 canons/ROOT/transcripts/sessions/2026-09-27/TX-ROOT-20260927-001/shard-003_messages-0203-0304.md msg 0219 — "Also jake. Shoot me with an arrow"
-End:   TX-ROOT-20260927-001 canons/ROOT/transcripts/sessions/2026-09-27/TX-ROOT-20260927-001/shard-003_messages-0203-0304.md msg 0220 — "Jake's bow gets hit by his own arrow."
+Start: TX-ROOT-20260927-001 canons/ROOT/transcripts/sessions/2026-09-27/TX-ROOT-20260927-001/shard-006_messages-0207-0234.md msg 0219 — "Also jake. Shoot me with an arrow"
+End:   TX-ROOT-20260927-001 canons/ROOT/transcripts/sessions/2026-09-27/TX-ROOT-20260927-001/shard-006_messages-0207-0234.md msg 0220 — "Jake's bow gets hit by his own arrow."
 Chapter: chapters/Chapter_49b_Distributed_Sensory_Network.md § Shoot Me With an Arrow — "Phill turned to Jake. "Also — shoot me with an arrow.""
      to: chapters/Chapter_49b_Distributed_Sensory_Network.md § Shoot Me With an Arrow — "Phill varied the timing deliberately from there — immediate reversal"
 Kind: test · Who: Jake, Phill · Watching: Aeon Clok, Goddess Artemis (wolf form), Mira, Blue, Billy, Morenaga, Villy
@@ -1182,8 +1182,8 @@ Tags: #jake #arrow-inversion #directional-authority #shoot-me-with-an-arrow
 Source: Replay from the transcript (Pre-fork shared history (New Canon export, retold in chapters) -> ASC. Message numbers count `## USER`/`## ASSISTANT` blocks (the manifest's retained-visible-message ordinal).) Chapter: compressed chapter.
 
 ## FIGHT-ASC-0111 — Jake vs. Phill, target-redirect tug-of-war
-Start: TX-ROOT-20260927-001 canons/ROOT/transcripts/sessions/2026-09-27/TX-ROOT-20260927-001/shard-003_messages-0203-0304.md msg 0222 — "“Change targets after release.”"
-End:   TX-ROOT-20260927-001 canons/ROOT/transcripts/sessions/2026-09-27/TX-ROOT-20260927-001/shard-003_messages-0203-0304.md msg 0222 — "“Flipping the target doesn't steal control.”"
+Start: TX-ROOT-20260927-001 canons/ROOT/transcripts/sessions/2026-09-27/TX-ROOT-20260927-001/shard-006_messages-0207-0234.md msg 0222 — "“Change targets after release.”"
+End:   TX-ROOT-20260927-001 canons/ROOT/transcripts/sessions/2026-09-27/TX-ROOT-20260927-001/shard-006_messages-0207-0234.md msg 0222 — "“Flipping the target doesn't steal control.”"
 Chapter: chapters/Chapter_49b_Distributed_Sensory_Network.md § Changing Targets, Retaining Control — "Jake proposed the next test himself: what if he changed the arrow's target"
      to: chapters/Chapter_49b_Distributed_Sensory_Network.md § Changing Targets, Retaining Control — "A third round turned into an outright tug-of-war"
 Kind: test · Who: Jake, Phill · Watching: Aeon Clok, Goddess Artemis (wolf form), Mira, Blue, Billy, Morenaga, Villy
@@ -1193,8 +1193,8 @@ Tags: #jake #target-redirect #tug-of-war #control
 Source: Replay from the transcript (Pre-fork shared history (New Canon export, retold in chapters) -> ASC. Message numbers count `## USER`/`## ASSISTANT` blocks (the manifest's retained-visible-message ordinal).) Chapter: compressed chapter.
 
 ## FIGHT-ASC-0112 — Phill vs. Jake's bow, designation severance
-Start: TX-ROOT-20260927-001 canons/ROOT/transcripts/sessions/2026-09-27/TX-ROOT-20260927-001/shard-003_messages-0203-0304.md msg 0222 — "“What happens if I stop the bow from launching it?”"
-End:   TX-ROOT-20260927-001 canons/ROOT/transcripts/sessions/2026-09-27/TX-ROOT-20260927-001/shard-003_messages-0203-0304.md msg 0222 — "Then falls vertically at Jake’s feet."
+Start: TX-ROOT-20260927-001 canons/ROOT/transcripts/sessions/2026-09-27/TX-ROOT-20260927-001/shard-006_messages-0207-0234.md msg 0222 — "“What happens if I stop the bow from launching it?”"
+End:   TX-ROOT-20260927-001 canons/ROOT/transcripts/sessions/2026-09-27/TX-ROOT-20260927-001/shard-006_messages-0207-0234.md msg 0222 — "Then falls vertically at Jake’s feet."
 Chapter: chapters/Chapter_49b_Distributed_Sensory_Network.md § String, Force, and What Makes an Arrow an Arrow — "Next: could he stop the bow from ever launching the arrow"
      to: chapters/Chapter_49b_Distributed_Sensory_Network.md § String, Force, and What Makes an Arrow an Arrow — "The deepest test, targeting *this object → arrow as a Record-supported"
 Kind: test · Who: Phill, Jake · Watching: Aeon Clok, Goddess Artemis (wolf form), Mira, Blue, Billy, Morenaga, Villy
@@ -1204,8 +1204,8 @@ Tags: #jake #designation #severance #arrow-identity
 Source: Replay from the transcript (Pre-fork shared history (New Canon export, retold in chapters) -> ASC. Message numbers count `## USER`/`## ASSISTANT` blocks (the manifest's retained-visible-message ordinal).) Chapter: compressed chapter.
 
 ## FIGHT-ASC-0113 — "DNS-poisoned" archery tests
-Start: TX-ROOT-20260927-001 canons/ROOT/transcripts/sessions/2026-09-27/TX-ROOT-20260927-001/shard-003_messages-0203-0304.md msg 0222 — "“What makes this an arrow?”"
-End:   TX-ROOT-20260927-001 canons/ROOT/transcripts/sessions/2026-09-27/TX-ROOT-20260927-001/shard-003_messages-0203-0304.md msg 0226 — "The arrow is not a bow."
+Start: TX-ROOT-20260927-001 canons/ROOT/transcripts/sessions/2026-09-27/TX-ROOT-20260927-001/shard-006_messages-0207-0234.md msg 0222 — "“What makes this an arrow?”"
+End:   TX-ROOT-20260927-001 canons/ROOT/transcripts/sessions/2026-09-27/TX-ROOT-20260927-001/shard-006_messages-0207-0234.md msg 0226 — "The arrow is not a bow."
 Chapter: chapters/Chapter_50_DNS-Poisoned_Archery.md § The Arrow That Wasn't — "He pointed at the arrow in Jake's hand."
      to: chapters/Chapter_50_DNS-Poisoned_Archery.md § The Arrow That Wasn't — "Artemis pushed one final variant — could the bow satisfy"
 Kind: test · Who: Phill, Jake · Watching: Aeon Clok, Artemis, Mira, Blue, Billy, Villy
@@ -1215,8 +1215,8 @@ Tags: #jake #dns-poisoned #skill-validation #component-routing
 Source: Replay from the transcript (Pre-fork shared history (New Canon export, retold in chapters) -> ASC. Message numbers count `## USER`/`## ASSISTANT` blocks (the manifest's retained-visible-message ordinal).) Chapter: compressed chapter. The chapter header lists 'Young Artemis' as the Artemis present.
 
 ## FIGHT-ASC-0114 — Phill punches Jake, armor misdirection
-Start: TX-ROOT-20260927-001 canons/ROOT/transcripts/sessions/2026-09-27/TX-ROOT-20260927-001/shard-003_messages-0203-0304.md msg 0227 — "*after a bit, more training, I have another idea. Armour."
-End:   TX-ROOT-20260927-001 canons/ROOT/transcripts/sessions/2026-09-27/TX-ROOT-20260927-001/shard-003_messages-0203-0304.md msg 0228 — "The armour does exactly what armour should."
+Start: TX-ROOT-20260927-001 canons/ROOT/transcripts/sessions/2026-09-27/TX-ROOT-20260927-001/shard-006_messages-0207-0234.md msg 0227 — "*after a bit, more training, I have another idea. Armour."
+End:   TX-ROOT-20260927-001 canons/ROOT/transcripts/sessions/2026-09-27/TX-ROOT-20260927-001/shard-006_messages-0207-0234.md msg 0228 — "The armour does exactly what armour should."
 Chapter: chapters/Chapter_50_DNS-Poisoned_Archery.md § The Punch and the Breeze — ""Hey Jake, let me punch you.""
      to: chapters/Chapter_50_DNS-Poisoned_Archery.md § The Punch and the Breeze — "Artemis offered a sharper distinction: could Phill make the armor"
 Kind: test · Who: Phill, Jake · Watching: Aeon Clok, Artemis, Mira, Blue, Billy, Villy
@@ -1226,8 +1226,8 @@ Tags: #jake #armor-misdirection #directional-authority #punch
 Source: Replay from the transcript (Pre-fork shared history (New Canon export, retold in chapters) -> ASC. Message numbers count `## USER`/`## ASSISTANT` blocks (the manifest's retained-visible-message ordinal).) Chapter: compressed chapter. The chapter header lists 'Young Artemis' as the Artemis present.
 
 ## FIGHT-ASC-0115 — Phill punches Jake, counterforce routing
-Start: TX-ROOT-20260927-001 canons/ROOT/transcripts/sessions/2026-09-27/TX-ROOT-20260927-001/shard-003_messages-0203-0304.md msg 0229 — "*then another idea hits. Punch -> armour -> distribute force through armour."
-End:   TX-ROOT-20260927-001 canons/ROOT/transcripts/sessions/2026-09-27/TX-ROOT-20260927-001/shard-003_messages-0203-0304.md msg 0230 — "Jake shoots backward.Not violently enough"
+Start: TX-ROOT-20260927-001 canons/ROOT/transcripts/sessions/2026-09-27/TX-ROOT-20260927-001/shard-006_messages-0207-0234.md msg 0229 — "*then another idea hits. Punch -> armour -> distribute force through armour."
+End:   TX-ROOT-20260927-001 canons/ROOT/transcripts/sessions/2026-09-27/TX-ROOT-20260927-001/shard-006_messages-0207-0234.md msg 0230 — "Jake shoots backward.Not violently enough"
 Chapter: chapters/Chapter_50_DNS-Poisoned_Archery.md § Weaponizing His Own Armor — "Phill punched Jake's chestplate again, this time letting the armor"
      to: chapters/Chapter_50_DNS-Poisoned_Archery.md § Weaponizing His Own Armor — "BOOM. Jake launched several metres backward, caught midair by Artemis"
 Kind: test · Who: Phill, Jake · Watching: Aeon Clok, Artemis, Mira, Blue, Billy, Villy
@@ -1237,8 +1237,8 @@ Tags: #jake #counterforce #my-armour-just-hit-me #reaction-reversal
 Source: Replay from the transcript (Pre-fork shared history (New Canon export, retold in chapters) -> ASC. Message numbers count `## USER`/`## ASSISTANT` blocks (the manifest's retained-visible-message ordinal).) Chapter: compressed chapter. The chapter header lists 'Young Artemis' as the Artemis present.
 
 ## FIGHT-ASC-0116 — Phill vs. Jake, arena round one ("the Flywheel")
-Start: TX-ROOT-20260927-001 canons/ROOT/transcripts/sessions/2026-09-27/TX-ROOT-20260927-001/shard-003_messages-0203-0304.md msg 0234 — "The arena gives a soft tone."
-End:   TX-ROOT-20260927-001 canons/ROOT/transcripts/sessions/2026-09-27/TX-ROOT-20260927-001/shard-003_messages-0203-0304.md msg 0236 — "Jake leaves the ground."
+Start: TX-ROOT-20260927-001 canons/ROOT/transcripts/sessions/2026-09-27/TX-ROOT-20260927-001/shard-006_messages-0207-0234.md msg 0234 — "The arena gives a soft tone."
+End:   TX-ROOT-20260927-001 canons/ROOT/transcripts/sessions/2026-09-27/TX-ROOT-20260927-001/shard-007_messages-0235-0268.md msg 0236 — "Jake leaves the ground."
 Chapter: chapters/Chapter_51_The_Hunt_Takes_What_Is_Returned.md § The First Exchange — "Jake fired instantly — not one arrow, three, on different trajectories"
      to: chapters/Chapter_51_The_Hunt_Takes_What_Is_Returned.md § The Flywheel — "BOOOOM. Jake left the ground, twisted midair, landed feet-first"
 Also told: chapters/Chapter_52a_Textile_Casualties.md § Full Commitment — "Phill marked him — [Mark of the Relentless Hunter], the relationship"
@@ -1250,8 +1250,8 @@ Tags: #jake #flywheel #the-hunt-takes-what-is-returned #arena-spar
 Source: Replay from the transcript (Pre-fork shared history (New Canon export, retold in chapters) -> ASC. Message numbers count `## USER`/`## ASSISTANT` blocks (the manifest's retained-visible-message ordinal). Also retold in 52a.) Chapter: compressed chapter. Retcon RC-21 (Phill's ruling 2026-09-28): where this chapter names Sacred [Stride Through Connected Paths] or shows Stride evolving into it, that is non-canon; Stride stays Divine [Stride Along the Paths Between] and the relational movement is an application of it. The chapter header lists 'Young Artemis', but the text shows Goddess Artemis in wolf form (Jake's girlfriend, tail and claws). Also told in chapters/Chapter_52a_Textile_Casualties.md: compressed chapter. This is a retelling of FIGHT-ASC-0116 (the same arena round one, told again in Ch 52a's 'Full Commitment'). Retcon RC-21 (Phill's ruling 2026-09-28): where this chapter names Sacred [Stride Through Connected Paths] or shows Stride evolving into it, that is non-canon; Stride stays Divine [Stride Along the Paths Between] and the relational movement is an application of it.
 
 ## FIGHT-ASC-0117 — Phill vs. Jake, arena round two ("Textile Casualties")
-Start: TX-ROOT-20260927-001 canons/ROOT/transcripts/sessions/2026-09-27/TX-ROOT-20260927-001/shard-003_messages-0203-0304.md msg 0237 — "Okay. Let's see what I can actually do."
-End:   TX-ROOT-20260927-001 canons/ROOT/transcripts/sessions/2026-09-27/TX-ROOT-20260927-001/shard-003_messages-0203-0304.md msg 0258 — "He taps the sword lightly with one finger."
+Start: TX-ROOT-20260927-001 canons/ROOT/transcripts/sessions/2026-09-27/TX-ROOT-20260927-001/shard-007_messages-0235-0268.md msg 0237 — "Okay. Let's see what I can actually do."
+End:   TX-ROOT-20260927-001 canons/ROOT/transcripts/sessions/2026-09-27/TX-ROOT-20260927-001/shard-007_messages-0235-0268.md msg 0258 — "He taps the sword lightly with one finger."
 Chapter: chapters/Chapter_52a_Textile_Casualties.md § The Wolf in the Audience — "Phill saw an opening and took it without hesitation — converting a dodged punch"
      to: chapters/Chapter_52b_Textile_Casualties.md § Artemis-Echo: Jake — "Jake tapped the sword lightly with one finger."
 Kind: spar · Who: Phill, Jake · Watching: Goddess Artemis (wolf form), Mira, Blue, Billy, Villy, Aeon Clok
@@ -1261,8 +1261,8 @@ Tags: #jake #textile-casualties #artemis-echo #historical-continuity #arena-spar
 Source: Replay from the transcript (Pre-fork shared history (New Canon export, retold in chapters) -> ASC. Message numbers count `## USER`/`## ASSISTANT` blocks (the manifest's retained-visible-message ordinal).) Chapter: compressed chapter; spans Ch 52a → Ch 52b. Retcon RC-21 (Phill's ruling 2026-09-28): where this chapter names Sacred [Stride Through Connected Paths] or shows Stride evolving into it, that is non-canon; Stride stays Divine [Stride Along the Paths Between] and the relational movement is an application of it. The chapter header lists 'Young Artemis', but the text shows Goddess Artemis in wolf form (Jake's girlfriend, tail and claws).
 
 ## FIGHT-ASC-0118 — Phill vs. Young Artemis, first-date archery wager (owner call)
-Start: TX-ROOT-20260927-001 canons/ROOT/transcripts/sessions/2026-09-27/TX-ROOT-20260927-001/shard-005_messages-0407-0507.md msg 0435 — "I can make you swear in other ways"
-End:   TX-ROOT-20260927-001 canons/ROOT/transcripts/sessions/2026-09-27/TX-ROOT-20260927-001/shard-005_messages-0407-0507.md msg 0458 — "One boot comes off."
+Start: TX-ROOT-20260927-001 canons/ROOT/transcripts/sessions/2026-09-27/TX-ROOT-20260927-001/shard-010_messages-0381-0456.md msg 0435 — "I can make you swear in other ways"
+End:   TX-ROOT-20260927-001 canons/ROOT/transcripts/sessions/2026-09-27/TX-ROOT-20260927-001/shard-011_messages-0457-0535.md msg 0458 — "One boot comes off."
 Chapter: chapters/Chapter_56b_The_Fainting_Incident.md § Wagers — "That set the tone for what followed: a real archery duel laced with real flirting."
      to: chapters/Chapter_56b_The_Fainting_Incident.md § Wagers — "She surrendered her boots with theatrical, affectionate resignation"
 Kind: other · Who: Phill, Young Artemis
@@ -1272,8 +1272,8 @@ Tags: #young-artemis #first-date #archery-wager #flirting
 Source: Replay from the transcript (Pre-fork shared history (New Canon export, retold in chapters) -> ASC. Message numbers count `## USER`/`## ASSISTANT` blocks (the manifest's retained-visible-message ordinal). Owner judgement call (contest, not combat), as for FIGHT-ASC-0118.) Chapter: compressed chapter; owner call: archery contest, kind other. As written, the text has her surrender her boots after both the shirt-staked wager and the final belt-staked wager.
 
 ## FIGHT-ASC-0119 — Phill vs. Young Artemis, moving-target wager (owner call)
-Start: TX-ROOT-20260927-001 canons/ROOT/transcripts/sessions/2026-09-27/TX-ROOT-20260927-001/shard-005_messages-0407-0507.md msg 0461 — "You shoot first *i grin, preparing to transform into Vex"
-End:   TX-ROOT-20260927-001 canons/ROOT/transcripts/sessions/2026-09-27/TX-ROOT-20260927-001/shard-005_messages-0407-0507.md msg 0464 — "Then down at her own belt."
+Start: TX-ROOT-20260927-001 canons/ROOT/transcripts/sessions/2026-09-27/TX-ROOT-20260927-001/shard-011_messages-0457-0535.md msg 0461 — "You shoot first *i grin, preparing to transform into Vex"
+End:   TX-ROOT-20260927-001 canons/ROOT/transcripts/sessions/2026-09-27/TX-ROOT-20260927-001/shard-011_messages-0457-0535.md msg 0464 — "Then down at her own belt."
 Chapter: chapters/Chapter_57_Art.md § Mistress of the Hunt — "She led him barefoot through the grass to a cluster of trees"
      to: chapters/Chapter_57_Art.md § Two Seconds Late — "She surrendered her belt with theatrical resignation"
 Kind: other · Who: Phill, Young Artemis
@@ -1283,8 +1283,8 @@ Tags: #young-artemis #vex #two-seconds-late #archery-wager
 Source: Replay from the transcript (Pre-fork shared history (New Canon export, retold in chapters) -> ASC. Message numbers count `## USER`/`## ASSISTANT` blocks (the manifest's retained-visible-message ordinal). Owner judgement call.) Chapter: compressed chapter; owner call: archery contest, kind other.
 
 ## FIGHT-ASC-0120 — Phill vs. Young Artemis, arrow-catch challenge (owner call)
-Start: TX-ROOT-20260927-001 canons/ROOT/transcripts/sessions/2026-09-27/TX-ROOT-20260927-001/shard-005_messages-0407-0507.md msg 0466 — "“You catch it before it touches the ground.”"
-End:   TX-ROOT-20260927-001 canons/ROOT/transcripts/sessions/2026-09-27/TX-ROOT-20260927-001/shard-005_messages-0407-0507.md msg 0468 — "You catch the shaft less than a handspan from the ground."
+Start: TX-ROOT-20260927-001 canons/ROOT/transcripts/sessions/2026-09-27/TX-ROOT-20260927-001/shard-011_messages-0457-0535.md msg 0466 — "“You catch it before it touches the ground.”"
+End:   TX-ROOT-20260927-001 canons/ROOT/transcripts/sessions/2026-09-27/TX-ROOT-20260927-001/shard-011_messages-0457-0535.md msg 0468 — "You catch the shaft less than a handspan from the ground."
 Chapter: chapters/Chapter_57_Art.md § Catch It — "The next challenge had no skills, no sensory tricks, no Bloodline cleverness allowed at all"
      to: chapters/Chapter_57_Art.md § Catch It — "His hand moved, fast and clean, catching the shaft a handspan from the ground"
 Kind: other · Who: Phill, Young Artemis
@@ -1294,8 +1294,8 @@ Tags: #young-artemis #arrow-catch #archery-wager #connection-sense
 Source: Replay from the transcript (Pre-fork shared history (New Canon export, retold in chapters) -> ASC. Message numbers count `## USER`/`## ASSISTANT` blocks (the manifest's retained-visible-message ordinal). Owner judgement call.) Chapter: compressed chapter; owner call: archery contest, kind other.
 
 ## FIGHT-ASC-0121 — Phill vs. Jake, Arena 7-C duel (recorded)
-Start: TX-ROOT-20260927-001 canons/ROOT/transcripts/sessions/2026-09-27/TX-ROOT-20260927-001/shard-006_messages-0508-0609.md msg 0573 — "The chief healer looks between the two of you one last time"
-End:   TX-ROOT-20260927-001 canons/ROOT/transcripts/sessions/2026-09-27/TX-ROOT-20260927-001/shard-006_messages-0508-0609.md msg 0595 — "The chief healer immediately shouts:“GOOD. MATCH OVER."
+Start: TX-ROOT-20260927-001 canons/ROOT/transcripts/sessions/2026-09-27/TX-ROOT-20260927-001/shard-012_messages-0536-0587.md msg 0573 — "The chief healer looks between the two of you one last time"
+End:   TX-ROOT-20260927-001 canons/ROOT/transcripts/sessions/2026-09-27/TX-ROOT-20260927-001/shard-013_messages-0588-0635.md msg 0595 — "The chief healer immediately shouts:“GOOD. MATCH OVER."
 Chapter: chapters/Chapter_59_Wake_the_Fuck_Up.md § Begin — "The chief healer raised one hand."
      to: chapters/Chapter_60_The_Half-Second_Lie.md § You Win — "The chief healer shouted the match over immediately, and Phill released him."
 Kind: duel · Who: Phill, Jake · Watching: Goddess Artemis, Villy, the chief healer, Nevermore medical team
@@ -1306,8 +1306,8 @@ Tags: #jake #arena-7-c #sensory-manipulation #half-second-lie #wake-the-fuck-up
 Source: Replay from the transcript (Pre-fork shared history (New Canon export, retold in chapters) -> ASC. Message numbers count `## USER`/`## ASSISTANT` blocks (the manifest's retained-visible-message ordinal).) Chapter: compressed chapter; spans Ch 59 → Ch 60.
 
 ## FIGHT-ASC-0122 — Aeon Clok vs. Mirror Boss, blind prediction test
-Start: TX-ROOT-20260927-001 canons/ROOT/transcripts/sessions/2026-09-27/TX-ROOT-20260927-001/shard-008_messages-0710-0811.md msg 0741 — "The mirror is copying form, timing tendencies, decision structure"
-End:   TX-ROOT-20260927-001 canons/ROOT/transcripts/sessions/2026-09-27/TX-ROOT-20260927-001/shard-008_messages-0710-0811.md msg 0757 — "Then the entire construct fractures into silver-grey temporal residue"
+Start: TX-ROOT-20260927-001 canons/ROOT/transcripts/sessions/2026-09-27/TX-ROOT-20260927-001/shard-015_messages-0704-0745.md msg 0741 — "The mirror is copying form, timing tendencies, decision structure"
+End:   TX-ROOT-20260927-001 canons/ROOT/transcripts/sessions/2026-09-27/TX-ROOT-20260927-001/shard-016_messages-0746-0811.md msg 0757 — "Then the entire construct fractures into silver-grey temporal residue"
 Chapter: chapters/Chapter_66a_The_Mirror_and_the_Watchmaker.md § The Commentary — "The Mirror Boss opened by copying Aeon's form and timing tendencies"
      to: chapters/Chapter_66a_The_Mirror_and_the_Watchmaker.md § The Final Lesson — "The construct flickered twice, then fractured into silver-grey temporal residue."
 Kind: monster · Who: Aeon Clok, the Mirror Boss · Watching: Phill, Villy, Jake, Goddess Artemis, Mira, Art, Eve, Billy, Blue

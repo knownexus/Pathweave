@@ -1,7 +1,7 @@
 # Transcript Callback Index — ROOT Chunk 000f
 
 **Transcript package:** `TX-ROOT-20261010-001`  
-**Source shards:** `shard-010_messages-0863-0957.md` through `shard-013_messages-1147-1241.md`  
+**Source shards:** `shard-012_messages-0863-0890.md` through `shard-021_messages-1196-1241.md`  
 **Coverage:** messages 0863–1241.  
 **Inheritance:** common-ancestry ROOT evidence applicable to ASCENDANT subject to later retcons/current authority.  
 **Status:** retrieval reference; not canon authority.

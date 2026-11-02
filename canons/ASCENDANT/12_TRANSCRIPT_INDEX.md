@@ -14,6 +14,8 @@ High-value common-ancestry package:
 |---|---|---|
 | `TX-ROOT-20261010-001` | recovered Mira canon source | exact normalized evidence; five immutable parts |
 
+**Start-of-story chunk index:** `canons/ROOT/START_OF_STORY_CHUNK_INDEX.md` — per-chunk message ranges, sizes, speakers and contents for `TX-ROOT-20261010-001` (47 shards) and `TX-ROOT-20260927-001` (18 shards), re-sharded 2026-11-02 to ~100–150 KB.
+
 ## Imported ASCENDANT packages
 
 | Order | Package ID | Date | Source | Coverage / note |
