@@ -101,3 +101,9 @@ Apply the current Character Bible and Relationship Map identity/relationship loc
 
 ## Currentization — ALT-SYNC-20261102-078
 - Named the Aegis AI **Horizon**; his AI companion. Revealed the suit to Art, Mira, Artemis and Eve.
+
+## Currentization — ALT-SYNC-20261102-081
+- Alchemy challenge room; stabilised venom suspension claim; Horizon is sarcastic; bad at poker "especially Jake" (Phill).
+
+## Currentization — ALT-SYNC-20261102-082
+- Sable rode his shoulder all evening; lost to Phill's pair of 2s after folding the stronger hand; rebuy count "classified".

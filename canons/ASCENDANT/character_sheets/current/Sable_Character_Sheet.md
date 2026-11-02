@@ -26,3 +26,6 @@ Phill, Umbra, Charlie (Jake Thayne), Eli, Lysa, Daren and Keth Varun have seen h
 
 ## Currentization — ALT-SYNC-20261101-062
 - Remains on Jake Thayne's shoulder for the evening; Phill presented a mock threat briefing on her as an infiltration asset (size, speed, escape, investigation).
+
+## Currentization — ALT-SYNC-20261102-082
+- Introduced by Umbra to Eve, Art, Artemis and Mira; rode Jake's shoulder all evening; owns 8,300 chips; climbed onto Alibi's head; Caleb "tried to sue" her (`TX-ASC-20261102-029`).

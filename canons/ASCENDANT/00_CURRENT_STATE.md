@@ -2,13 +2,13 @@
 
 **BRANCH GUARD:** ASCENDANT persistent canon only. Never use this state to update ROOT.
 
-**Current checkpoint:** ALT-CP-20261102-033 — Phill's soul space — rotating obstacle-course dare game; Eve has solved Phill's network room and the Aegis AI is named Horizon
-**Latest sync attempt:** `ALT-SYNC-20261102-080` — `PARTIAL` (the CP032 B-grade bundle is now fully promoted: stat sheet, `07b`, crafting reference, Phill sheet)  
+**Current checkpoint:** ALT-CP-20261102-034 — Phill's soul space — rotating obstacle course finished and debriefed; Art's Alibi; poker reveal
+**Latest sync attempt:** `ALT-SYNC-20261102-082` — `PARTIAL` (exports `TX-ASC-20261102-026`/`-027`/`-029` indexed and promoted; B-grade Class per-level bonuses not established)  
 **Last complete safe-canon sync:** `ALT-SYNC-20261022-033`  
-**Saved endpoint:** ALT-CP-20261102-033.  
+**Saved endpoint:** ALT-CP-20261102-034.  
 **Scene status:** paused for maintenance; do not advance the story as part of maintenance.  
-**Transcript source:** owner exports `TX-ASC-20261102-006`–`-008` (the dare game), `-011` (Activation; repairs `GAP-ASC-20261101-001`/`-002`) and `-012` (endpoint = `-012` msg 0015); chunks `135`–`139`.  
-**Rotation note:** the exact CP032 state is in `state_archive/00_CURRENT_STATE_THROUGH_ALT-CP-20261101-032.md`.
+**Transcript source:** owner export `TX-ASC-20261102-026`/`-027` (266 msgs, exact, continuous from `[[start]]` after `TX-ASC-20261102-012`; then `-029` (8 msgs; endpoint = `-029` msg 0008); contains CAP-ASC-20261102-000066..079); chunks `140`–`143`.  
+**Rotation note:** the exact CP033 state is in `state_archive/00_CURRENT_STATE_THROUGH_ALT-CP-20261102-033.md`.
 
 ## Names — read before writing any Academy scene
 
@@ -26,34 +26,24 @@ The four covers are the same people, not new characters. Each cover has its own 
 - **"Umby"** is Phill's established private nickname for Umbra.
 - **Sable** is Phill's shadow-fox creation and Umbra's companion. Sable remains Jake Thayne's passenger from the carriage dare.
 
-## Exact present endpoint — ALT-CP-20261102-033
+## Exact present endpoint — ALT-CP-20261102-034
 
-**When/where:** still the late night of the day after the Court day; a simulated obstacle-course chamber in Phill's soul space (continuing from the workshop/range).
+**When/where:** still the late night of the day after the Court day; Phill's soul space, after the rotating obstacle course.
 
-**Who:** Phill, Umbra, Jake Thayne, Caleb Thayne, Eve (localised Nevermore form), Artemis, Mira, Art. Private soul space: real names in dialogue.
+**Who:** Phill, Umbra, Jake Thayne, Caleb Thayne, Eve, Artemis, Mira, Art (with Horizon, Jake's Aegis AI, speaking from the console). Private soul space: real names in dialogue.
 
-### Dare game and obstacle course
-
-- Mira, Art, Artemis and Eve have joined the dare game. Turn order after the redraw: **Mira → Umbra → Artemis → Caleb → Phill → Art → Jake → Eve**. Mira dared Umbra (one hundred tiny Phills, wooden spoon; Umbra won). Umbra dared Artemis to cross an obstacle course. Phill can simulate anything here with no chance of permanent injury.
-- The course is now a rotating game: one runner, seven sections built live by the others (no skills, weapons or divine authority; every section physically possible; nothing changed once the runner commits; ten minutes; the timer pauses between sections; ring the bell).
-- Results: **Artemis** rang the bell at 00:00; **Phill** ran only his cube (1:43); **Jake** 00:51 left; **Mira** 00:31 left; **Caleb failed** in Phill's press-and-hold room. **Eve solved Phill's room** with 00:20 left. Art and Umbra have not run; Phill runs last, against rooms designed "for him".
-- A post-mortem is promised at the end: worst and best final room, and which designer they hate most (Caleb: Phill leads).
-
-### Live sequence at the pause (Horizon named)
-
-- Eve cleared the sections by Artemis, Jake, Mira, Art, Caleb and Umbra and finished **Phill's final room**: a computer lab with two orbs (a neat network and a tangled one) and a panel "UNSYNCRONISED NETWORKS DETECTED". Phill told her it was one functional AI, part of it unstable ("Try not to kill it"); RESET, or SCAN while wrong, resets.
-- Eve first took the messy network as the reference. Told it was a lapse in her judgement, not Phill's, then (01:15) that the AI is "the closest thing here to your Kin", she saw the task is to **synchronise, not replace**, converged both, and pressed SCAN at 00:21: **NETWORKS SYNCHRONISED**, paused at **00:20** (her room took 5:23). She withdrew "emotional blackmail" but kept "bastard".
-- Phill then showed her the console with a **synchronised system backup identical to hers**: the AI was never at risk. The backup is no longer hidden from Eve.
-- The AI is the **Suit AI of Jake's Aegis**, now speaking from the console in Phill's voice (emergent, "competent"; Jake asked to mute it within thirty seconds of meeting it). **Jake named it Horizon** ("Aegis is the suit. Horizon is you"); it approves and had veto rights. Eve, Art, Mira and Artemis did **not** know about Jake's suit before this (owner: it was already a glove when they arrived); they learn of it now. Eve: "I liked you better before you had a name."
-
-### Soul-space features now standing
-
-- Phill's garden (a winding path, flowers, a fox family, a pond with fish and ducks, butterflies) stays in his soul space. Beside it is the joint poison garden Phill and Umbra designed, with a two-chair stone terrace that is theirs. They plan to plant a real version at the Court.
-- Phill's training cube is upgraded with the causal understanding he lacked when Mira ran it.
+- **The course is over.** Every runner has now gone: Artemis, Jake, Mira, Caleb, Eve, **Art** (cleared Phill's glass maze with nothing broken), **Umbra** (cleared with 3:07 left) and **Phill** (all seven sections in **two minutes exactly**, bell at 8:00; fastest 7 s on Umbra's security room by holding its reset lever midway, slowest 29 s on Mira's cups). Group verdicts: best puzzle Eve's mutable-control room; worst Phill's press-and-hold room for Caleb; hardest solved Phill's sync room for Eve (5:23). Phill rates Umbra's security room hardest; his rerun without the lever took 2:18.74.
+- Phill's cognitive threads are internal cognition, **not a skill**, and are allowed under "no skills". Other characters must not know what he sees with them.
+- **Art:** Phill's glass-maze gift was a large Vex fox teddy and chocolates; the teddy plays a recorded telepathic "I love you, Art" and she named it **Alibi**. She cried; Phill promised to say it more and send her random messages. **Phill will stay the night with Art tonight.** Art may try pottery; the first thing she is proud of is Phill's mug (ugly on purpose).
+- **Umbra:** her revenge debts stand: Mira ("Later") and Art (the padded arm). Mira may not use "Shadelette" (Phill may). She threatens to rebuild Phill's course using all his crafting materials.
+- **Poker (told to the four newcomers):** a 1,000-chip buy-in each; Umbra ended with about 400, Phill with over 7,000 (so Jake rebought; the count is "classified"); Phill beat Jake for several hundred chips with a pair of 2s after a fake bluff tell. Jake, Caleb and Umbra, "especially Jake", are bad at poker.
+- **Sable** was introduced by Umbra to Eve, Art, Artemis and Mira: Phill made her for Umbra; she normally rides as a shadow mark on Umbra's skin (all evening, on Jake's shoulder); she owns **8,300 chips**; she climbed onto Alibi's head; Eve and Sable mirrored head tilts.
+- **Last exchange:** Phill said **Caleb "tried to sue" Sable**; Caleb disputes the wording; Umbra told him to sue Phill. The lawsuit story is not yet told.
+- Standing in the soul space: Phill's garden beside the joint poison garden with Umbra, and the upgraded training cube.
 
 ## Mechanical synchronization boundary
 
-Reconciled into `02_Phill_Stat_Sheet.md` at `ALT-SYNC-20261102-079`: Human (B) 350, [Adaptive Spirit of Man]/[Curious Spirit of Man], [Evolution (B)], the evolved [Sovereign of the Hunt], the B-grade audit, [Crafter of Unbound Worth] 351, Sacred [Inheritance Without Possession], Troublebug, and the attribute totals (native 594,917; effective 655,134; §1.2). Also promoted into `07b_Mechanics_Reference.md` and `reference/Phill_Crafting_Projects.md` at `ALT-SYNC-20261102-080`. B-grade Class per-level bonuses are not established. Troublebug is in Phill's possession; the old Mythical bow remains intact and damaged. Mira is still 349/349/349, waiting for [The Living Hunt] to feel finished.
+All 1 Nov B-grade facts (Human (B) 350, Adaptive/Curious Spirit of Man, [Evolution (B)], evolved [Sovereign of the Hunt], the rarity audit, [Crafter of Unbound Worth] 351, Sacred [Inheritance Without Possession], Troublebug) are in `02_Phill_Stat_Sheet.md` (§1.2: native 594,917, effective 655,134), `07b_Mechanics_Reference.md` and `reference/Phill_Crafting_Projects.md`. B-grade Class per-level bonuses are not established. Mira is still 349/349/349, waiting for [The Living Hunt] to feel finished.
 
 ## Memory state
 
@@ -61,18 +51,11 @@ Reconciled into `02_Phill_Stat_Sheet.md` at `ALT-SYNC-20261102-079`: Human (B) 3
 - Jake Thayne's Academy seal was removed by Phill with Jake's approval when he put on the Aegis. Jake means to re-seal his combat experience before they go back, then take it off again for his fight with Phill.
 - The Aegis AI is **Horizon** (named by Jake, 2 November). The Aegis is the suit; Horizon is the AI.
 
-## Commitments (tomorrow)
+## Commitments
 
-- Three Shadows lesson (Seris Veyra).
-- Charlie's lecture dare.
-- Vale's tea and Phill's cake.
-- Phill teaches Varun's class using the Kobayashi Maru assessment.
-- Vex Inc. Court proposal.
-- Reverse biscuit dare.
-- Matching pajamas.
-- Villy's timeout box.
-
-The **Phill/Jake fight** is agreed for once Jake's combat seal is off, but **no date is set**: Jake admitted he made up "tomorrow".
+- **Tonight:** Phill stays the night with Art.
+- **Tomorrow:** Three Shadows lesson (Seris Veyra); Charlie's lecture dare; Vale's tea and Phill's cake; Phill teaches Varun's class using the Kobayashi Maru assessment; Vex Inc. Court proposal; reverse biscuit dare; matching pajamas; Villy's timeout box.
+- The **Phill/Jake fight** is agreed for once Jake's combat seal is off; **no date is set**.
 
 ## Open threads
 
@@ -80,16 +63,15 @@ The **Phill/Jake fight** is agreed for once Jake's combat seal is off, but **no 
 - **Vex Inc. and Court:** security training / penetration-testing partnership agreed in principle; Jake Thayne drafts the services proposal; Umbra routes it. Academy casino remains separate.
 - **Phill and Arthur:** Arthur's containment/decoy and contingency remain active; Umbra, Jake and Caleb want no repeat meetings until better understood.
 - **Academy:** sparring tournament Saturday 7 November (registration closes Wednesday 4 November); Tessa; old-courtyard markings; kitchen-coordinator approval; Lysa's attraction to Jake (canon; unacknowledged); Adrian Vale.
-- Revenge coalitions against Phill: **Mira + Novi** and **Art + Artemis**; Irish-dance date; recurring cuddle appointment.
-- **Court poison garden** with Umbra (from the soul-space design).
-- **Mechanical reconciliation:** see the boundary above.
+- Revenge coalitions against Phill: **Mira + Novi** and **Art + Artemis**; Irish-dance date; recurring cuddle appointment. Umbra's debts to Mira and Art.
+- **Court poison garden** with Umbra. **Art's pottery** and Phill's mug. **Horizon:** Jake's testing and restriction levels.
 
 ## Still-open maintenance boundaries
 
 - Historical coverage repairs remain unresolved unless an exact authorized source repairs them; never reconstruct missing literal wording.
-- `GAP-ASC-20261101-001` and `-002` are RESOLVED by `TX-ASC-20261102-011`.
-- Semantic-index backlog: `TX-ASC-20261101-006`–`-008` (CAP58–CAP60) remain `pending`; `-011` covers their content.
+- Semantic-index backlog: `TX-ASC-20261101-006`–`-008` remain `pending` (their content is covered by `TX-ASC-20261102-011`).
+- Chunk numbers `135`–`137` are used twice in `reference/transcript_callback_index/` (parallel indexing sessions); both sets are valid.
 
 ## Resume instruction
 
-Resume in Phill's soul space immediately after Eve's "Hello, Horizon" / Horizon's "Identity appears to be functioning correctly." Eve's room is complete; Art and Umbra have not run, and Phill runs last. Do not recap unless asked.
+Resume in Phill's soul space immediately after Umbra's "You should sue him." / Jake starting to laugh; Caleb has just asked that Phill's version be noted as likely defamation. The course and post-mortem are finished. Do not recap unless asked.

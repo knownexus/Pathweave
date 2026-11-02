@@ -944,3 +944,13 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 
 ## Currentization — ALT-SYNC-20261102-078
 - **Jake Thayne and Horizon.** Jake named his AI companion Horizon and gave it veto rights over the name; Horizon teases him (the mute request). **Eve and Horizon:** Eve likes it; it thanked her for "ceasing the neurological vandalism". Source: `TX-ASC-20261102-012` 0013-0015.
+
+## Currentization — ALT-SYNC-20261102-081
+- **Phill and Art.** Deep emotional exchange: Art hides tears behind the plush fox **Alibi** (Phill's glass-maze gift with a recorded "I love you, Art"); Phill promises to say it more and send random messages; Art says she has missed just being "your Art". **Phill stays the night with Art tonight** (a "date"). Art may take up pottery; the first thing she is proud of will be Phill's mug. Source: `TX-ASC-20261102-026` msgs 0083, 0127-0153.
+- **Phill and his partners.** Phill's taxonomy: Art chaos, Mira nature and patience, Eve logic and systems, Artemis hunting and fighting, Umbra protecting people/exploits/paperwork/reading; he has no time for another partner. Artemis would enjoy learning bowmaking. Source: `-026` msgs 0071-0079.
+- **Umbra and Mira / Art.** Umbra's debts: Mira ("Later") and Art (the padded arm). Umbra to Mira: "You don't get to use it" ("Shadelette", Phill's use). Source: `-026` msgs 0121-0124, 0159-0166.
+- **Phill and Umbra.** The preserved-books room ("Proud of you love"): she is angry but softened. Source: `-026` msgs 0171-0181.
+
+## Currentization — ALT-SYNC-20261102-082
+- **Sable and the four newcomers.** Eve, Art, Artemis and Mira meet Sable (Art and Alibi first; Eve mirrors head tilts; Mira passes inspection). Source: `TX-ASC-20261102-029` msgs 0005-0006.
+- **Caleb and Phill.** Caleb "tried to sue" Sable; Umbra tells him to sue Phill. Source: `-029` msgs 0007-0008.

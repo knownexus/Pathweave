@@ -73,3 +73,9 @@ Apply the current Character Bible and Relationship Map identity/relationship loc
 
 ## Currentization — ALT-SYNC-20261102-076
 - Built the paperwork section (the door was never locked); failed Phill's press-and-hold room at 00:00; "Judge Thayne" to Umbra's "Lady Umbra".
+
+## Currentization — ALT-SYNC-20261102-081
+- Logistics (plates/weights) room and the FAST/SAFE/CERTAIN room; bad at poker.
+
+## Currentization — ALT-SYNC-20261102-082
+- "Tried to sue" Sable (disputes the wording).

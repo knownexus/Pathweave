@@ -120,3 +120,7 @@ Chunk references are `<number> <date>` (see the note in `00_CALLBACK_KNOWLEDGE_B
 | Soul-space dare game: tiny-Phill spoon dare; rotating obstacle course; training cube; Phill's garden and the joint poison garden; network-synchronisation AI room | `00_CURRENT_STATE.md`; `03_Relationship_Map.md`; `04_Timeline.md`; `05_Open_Threads_and_Unfinished_Business.md`; `08_Retcons_and_Corrections.md`; `10_World_Glossary.md`; character mirrors | `135`–`137 20261102` | `TX-ASC-20261102-006`–`-008` (supersede `TX-ASC-20261102-002`–`-005` for retrieval) | Phill, Umbra, Jake Thayne, Caleb, Mira, Art, Artemis, Eve. |
 
 | Eve's network room solved; backup; Aegis AI Horizon | `00_CURRENT_STATE.md`; `06_Resolved_Threads.md`; `10_World_Glossary.md`; `character_sheets/current/Jake_Thayne_Character_Sheet.md` | `139 20261102` | `TX-ASC-20261102-012` | All eight. |
+
+| Rotating course finishes; Alibi; preserved books; Phill's two-minute clear; poker reveal | `00_CURRENT_STATE.md`; `03_Relationship_Map.md`; `06_Resolved_Threads.md`; `10_World_Glossary.md`; mirrors | `140`–`142 20261102` | `TX-ASC-20261102-026`/`-027` | All eight. |
+
+| Poker tally; Sable introduced to the four newcomers; Caleb's lawsuit | `00_CURRENT_STATE.md`; `03_Relationship_Map.md`; `character_sheets/current/Sable_Character_Sheet.md` | `143 20261102` | `TX-ASC-20261102-029` | All eight. |

@@ -2,16 +2,15 @@ schema: pathweave-transcript-package/v1
 transcript_id: TX-ASC-20261102-026
 canon: ASCENDANT
 date: 2026-11-02
-title: Live capture CAP-ASC-20261102-000079
-classification: live_capture_chunk
+title: Pathweave Status Update
+classification: exact
 status: immutable
 canon_effect: evidence_only
-source_original_name: CAP-ASC-20261102-000079.md
-source_sha256: 2d3fd8aa8ae70e91a58ad4a29ed7e0eeded6bb94933186ca0441530c6ce2c64c
+source_original_name: d1-Pathweave_Status_Update_2026-11-02T22-59-57-282Z_part-001-of-002.md
+source_sha256: a0c5d26b702044821bb3aa9a9ff7fb36a31ad3c89a5061aa43bb1fb7d1726b86
 notes: |
-  Immutable transcript-only /transcript capture chunk.
-  The CAP file is the exact evidence source; packaging does not rewrite it.
-  overlap_with_previous: 1 (leading messages proven byte-identical to the end of the previous capture stream; index from the next message)
+  Imported from upload d1-Pathweave_Status_Update_2026-11-02T22-59-57-282Z_part-001-of-002.md; 0 immediately repeated byte-identical message blocks removed.
+  Raw upload preserved at canons/ASCENDANT/transcript_archive/source_imports/2026-11-02/d1-Pathweave_Status_Update_2026-11-02T22-59-57-282Z_part-001-of-002.md.
 sharding:
   target_messages: 100
   preferred_min_messages: 75
@@ -21,14 +20,26 @@ sharding:
   range_basis: retained-visible-message-ordinal
 parts:
   - sequence: 001
-    file: shard-001_messages-0001-0015.md
-    legacy_path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261102-000079.md
+    file: shard-001_messages-0001-0100.md
+    legacy_path: canons/ASCENDANT/transcript_archive/source_imports/2026-11-02/d1-Pathweave_Status_Update_2026-11-02T22-59-57-282Z_part-001-of-002.md
     legacy_byte_start: 0
-    legacy_byte_end: 15775
-    git_blob: d9dd513a880a1f85fcf67866b4032a4add8d5f98
-    bytes: 15775
-    sha256: 2d3fd8aa8ae70e91a58ad4a29ed7e0eeded6bb94933186ca0441530c6ce2c64c
-    message_count: 15
+    legacy_byte_end: 43571
+    git_blob: bb54392176915330b4e3df5c0757d897bf9d2bec
+    bytes: 43571
+    sha256: f86dfb5edcd3d1f48753337e04c192219f18f8245701dd0721a7e1a4a41e460b
+    message_count: 100
     messages_start: 0001
-    messages_end: 0015
+    messages_end: 0100
+    boundary_reason: user-message-boundary
+  - sequence: 002
+    file: shard-002_messages-0101-0219.md
+    legacy_path: canons/ASCENDANT/transcript_archive/source_imports/2026-11-02/d1-Pathweave_Status_Update_2026-11-02T22-59-57-282Z_part-001-of-002.md
+    legacy_byte_start: 43571
+    legacy_byte_end: 131807
+    git_blob: 55dbfa4b647b8388c0c9ab775ee976d5340b2f8b
+    bytes: 88236
+    sha256: 6b441d6efb2a76a3532e1ccde8da9fbde0ca53f9709794684004fa3c4dc80e5c
+    message_count: 119
+    messages_start: 0101
+    messages_end: 0219
     boundary_reason: source-end

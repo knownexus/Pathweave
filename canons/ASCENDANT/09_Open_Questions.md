@@ -198,3 +198,11 @@ Like Section 2, this is **not a question Phill can answer**. It is a documented 
 ## Open questions — ALT-SYNC-20261102-078
 - Answered: the Aegis AI is named **Horizon** (`TX-ASC-20261102-012` 0015).
 - Do Eve, Art, Mira and Artemis keep the Aegis secret from the Academy? (They learned of it on 2 November.)
+
+## Open questions — ALT-SYNC-20261102-081
+- Where does Phill stay with Art (her Academy room?), and does anyone else know?
+- Does Art begin pottery, and who teaches her (Phill, or someone he finds)?
+- Does Umbra carry out her threat to rebuild Phill's course using all his crafting materials?
+
+## Open questions — ALT-SYNC-20261102-082
+- How many rebuys did Jake make, and how do Phill's "over 7,000" and the 8,300 chips he gave Sable fit together (`TX-ASC-20261102-029` msgs 0001-0006)?

@@ -62,3 +62,9 @@ Competent, proud, playful and dangerous without becoming authoritarian. Her will
 
 ## Currentization — ALT-SYNC-20261102-076
 - Ran the upgraded training cube and rang the bell at 00:00; calls Phill "my love"; challenged Caleb's run.
+
+## Currentization — ALT-SYNC-20261102-081
+- Built the plates, the hunting ground and the quarry room; would enjoy learning bowmaking.
+
+## Currentization — ALT-SYNC-20261102-082
+- Met Sable ("more companion than construct").

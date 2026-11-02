@@ -152,3 +152,9 @@ Apply the current Character Bible and Relationship Map identity/relationship loc
 ## Currentization — ALT-SYNC-20261102-079
 - B-grade reconciled in `02_Phill_Stat_Sheet.md` (controls): Race Human (B) 350 with Unique [Adaptive Spirit of Man] and [Curious Spirit of Man]; Class [Relentless Hunter of the Living Principle] 350; Profession [Crafter of Unbound Worth] 351; title [Evolution (B)] (+1,800 all). Native 594,917 / effective 655,134 (Str 69,432, Agi 75,107, End 69,432, Vit 69,432, Tough 69,432, Wis 69,431, Int 69,431, Per 86,367, Will 77,070); Health 590,490, Mana 818,488, Stamina 732,113.
 - [Sovereign of the Hunt] evolved (dormant adaptive imprints). Audit: [Arrow of Desolation], [Fangs of Desolation], [Relentless Hunt] Legendary→Ancient. [Perfect Harvest of Worthy Prey] → Epic → Sacred [Inheritance Without Possession]. Wields the Sacred bow **Troublebug**; the damaged Mythical original is kept.
+
+## Currentization — ALT-SYNC-20261102-081
+- Ran all seven sections in exactly two minutes; gave Art Alibi; staying the night with her; his cognitive threads are internal cognition, not a skill.
+
+## Currentization — ALT-SYNC-20261102-082
+- Ended the poker night with over 7,000 chips (1,000 buy-in).
