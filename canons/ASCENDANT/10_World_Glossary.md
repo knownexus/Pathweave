@@ -583,3 +583,5 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 - **"Appreciate the scenery" garden** — Phill's soul-space garden (fox family, pond with fish and ducks, butterflies), left standing; the course also used a "don't appreciate the scenery" version. (`TX-ASC-20261102-007`)
 - **Joint poison garden / danger picnic** — Phill and Umbra's blended garden design with a two-chair terrace, planned for the Court; a "danger picnic" is Phill's name for a picnic there. (`-007`)
 - **Press-and-hold rooms** — Phill's nested button rooms; the exit opens by pressing and holding the door itself. (`-007`)
+
+- **Horizon** — the Aegis's Suit AI, named by Jake ("Aegis is the suit. Horizon is you."); speaks in Phill's voice; Jake's AI companion. (`TX-ASC-20261102-012`)

@@ -4,14 +4,14 @@
 
 **Legacy naming note:** this canon was named `ALT` before 2026-10-10. Historical checkpoint/sync/coverage IDs retain their original prefixes.
 
-**Ledger rotation note (latest):** the exact active ledger as it stood immediately before `ALT-SYNC-20261101-073` is preserved verbatim at `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261101-072_PRE_SYNC.md` using the exact pre-sync blob. Earlier archives remain authoritative for their exact historical spans. This compact active ledger carries current metadata, still-open coverage repairs, unresolved/PENDING checkpoint material and the latest synchronization boundary.
+**Ledger rotation note (latest):** the exact active ledger as it stood after `ALT-SYNC-20261102-077` (before this rotation) is preserved verbatim at `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261102-077.md`; it holds the resolved repairs `ALT-COVERAGE-REPAIR-20261101-017`/`-018` and `ALT-SYNC-20261101-073` in full. The ledger as it stood before `ALT-SYNC-20261101-073` is at `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261101-072_PRE_SYNC.md`. Earlier archives remain authoritative for their exact historical spans. This compact active ledger carries current metadata, still-open coverage repairs, unresolved/PENDING checkpoint material and the latest synchronization boundary.
 
 ## Ledger Metadata
 - Branch ID: `ASCENDANT` (legacy ID: `ALT`)
 - Parent fork: ROOT (legacy `MAIN`) at `CP-20261002-004 / SYNC-20261002-003`
 - Last checkpoint ID: `ALT-CP-20261102-033`
 - Last successful **complete** safe-canon sync ID: `ALT-SYNC-20261022-033`
-- Latest sync attempt: `ALT-SYNC-20261102-077` (`PARTIAL — exports TX-ASC-20261102-006..011 indexed; GAP-001/-002 repaired; the CP032 B-grade mechanics/crafting/mirror promotion and aggregate stat reconciliation remain pending`)
+- Latest sync attempt: `ALT-SYNC-20261102-078` (`PARTIAL — exports TX-ASC-20261102-006..012 indexed; GAP-001/-002 repaired; endpoint advanced; the CP032 B-grade mechanics/crafting/mirror promotion and aggregate stat reconciliation remain pending`)
 - Next checkpoint sequence: `034`
 - Pending/PARTIAL ASCENDANT checkpoints: `2` (`ALT-CP-20261031-031`, `ALT-CP-20261101-032`)
 - Pending named coverage-repair items tracked here: `10`
@@ -20,7 +20,7 @@
 ## Durable prior boundary
 - `ALT-CP-20261022-030 / ALT-SYNC-20261022-033` remains the last fully merged safe-canon checkpoint/sync.
 - Exact historical ledger material before this compact live file remains in `ledger_archive/`; the newest pre-sync archive is `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261101-072_PRE_SYNC.md`.
-- PARTIAL sync records `ALT-SYNC-20261029-056` through `ALT-SYNC-20261102-076` remain historical PARTIAL records unless/until a later sync explicitly merges their safe PENDING deltas. See the exact archives and live entries for their preserved bodies.
+- PARTIAL sync records `ALT-SYNC-20261029-056` through `ALT-SYNC-20261102-078` remain historical PARTIAL records unless/until a later sync explicitly merges their safe PENDING deltas. See the exact archives and live entries for their preserved bodies.
 
 ---
 
@@ -59,16 +59,6 @@ The missing literal span includes room-number/room-inspection, nearby trainee in
 **Status:** `PENDING`.  
 **Structured gap:** `GAP-ASC-20261022-001`.
 `TX-ASC-20261020-006` opens mid-fight. Only an exact later export may repair the opening/body of the fight.
-
-### ALT-COVERAGE-REPAIR-20261101-017 — CAP57→CAP59 boundary unavailable after chat compaction
-**Status:** `RESOLVED` by `TX-ASC-20261102-011` (`ALT-SYNC-20261102-077`).  
-**Structured gap:** `GAP-ASC-20261101-001`.
-`CAP-ASC-20261101-000059` was created from the earliest exact retained visible turn after the prior CAP57 boundary receipt/messages were no longer available in chat context. The captured span is exact, but start coverage is UNKNOWN. Never reconstruct any intervening wording from summaries.
-
-### ALT-COVERAGE-REPAIR-20261101-018 — targeted branch-repair capture starts after unknown earlier branch text
-**Status:** `RESOLVED` by `TX-ASC-20261102-011` (`ALT-SYNC-20261102-077`).  
-**Structured gap:** `GAP-ASC-20261101-002`.
-`CAP-ASC-20261101-000060` / `TX-ASC-20261101-008` is a targeted exact-source repair supplied from a branched chat. Its first retained message is exact and the 11-message evolution/audit span is authoritative; the capture does not claim complete coverage of any earlier text in that branch before its first supplied message. This gap concerns only that unknown pre-start branch text and does not invalidate the recovered B-grade source.
 
 The older pending coverage repairs `ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVERAGE-REPAIR-20261007-002` and `ALT-COVERAGE-REPAIR-20261011-005` remain open in archived ledger/source records and are counted above.
 
@@ -112,22 +102,6 @@ The older pending coverage repairs `ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVE
 - [scene/mechanics] Shadow test: markedly heavier draw than the prior bow, still genuine effort at Phill's 60k+ effective Strength; clean Shadow routing, reduced disturbance, centre hit through target into reinforced backstop, no structural failure. Desolation test: generic Desolation-threaded arrow routed down dedicated conduction path; narrow deep destructive channel/local crumbling; no continued self-eating/cracks in bow; residue drains with faint after-vibration. | targets: `00_CURRENT_STATE.md`, `reference/Phill_Crafting_Projects.md`
 - [scene] Endpoint: Phill grins that he upgraded “that stupid epic skill,” OOC clarifies the first new Profession level, shares the Sacred description, and the group discusses it. Last line before `[[sync]]`: Jake says, “Epic to Sacred is a hell of an upgrade for a skill you were calling stupid.” | target: `00_CURRENT_STATE.md`
 - [uncertainty — superseded by ALT-SYNC-20261101-074/075 for source availability] At CP032 time, the B-grade Race/Bloodline source was not searchable and the Profession growth was treated as unestablished. CAP60/TX008 now repairs the former; the prior-session Profession evolution source and existing repo option data repair the latter. Remaining uncertainty is the authoritative aggregate numerical reconciliation and unmerged target files. | targets: `02_Phill_Stat_Sheet.md`, `00_CURRENT_STATE.md`, `11_LIVE_SESSION_LEDGER.md`
-
----
-
-## ALT-SYNC-20261101-073 — live evolution/craft checkpoint and bounded synchronization
-**Status:** PARTIAL; no story advancement.
-
-**Actions completed:**
-- Verified live ASCENDANT authority and latest main before write.
-- Captured the exact retained visible tail as `CAP-ASC-20261101-000059`; coverage is UNKNOWN and `GAP-ASC-20261101-001` remains explicit.
-- Reopened exact sources `CAP-ASC-20261101-000057`, `CAP-ASC-20261101-000058`, `TX-ASC-20261101-004` and `TX-ASC-20261101-005` as available; did not reconstruct the missing pre-CAP57 evolution span.
-- Wrote the current live endpoint into `00_CURRENT_STATE.md` as `ALT-CP-20261101-032`, including Profession 351, Sacred `[Inheritance Without Possession]`, Troublebug's established identity/traits/tests, and the exact pause point.
-- Rotated the oversized live ledger by preserving the exact pre-sync blob at `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261101-072_PRE_SYNC.md` and compacting the active ledger around unresolved/PENDING work.
-
-**Not marked MERGED:** `ALT-INDEX-20261101-014` and `ALT-CP-20261101-032` remain PENDING because the authoritative mechanical bundle has not yet been fully reconciled into `02_Phill_Stat_Sheet.md`, the crafting reference and mirrors. At this historical sync point the earlier B-grade Race/Bloodline source was missing from the exact retained/indexed corpus then available, and B-grade Profession per-level gains were treated as unestablished. No numerical stat effects were invented.
-
-**Left PENDING:** all historical coverage repairs, `GAP-ASC-20261101-001`, historical `ALT-CP-20261031-031`, `ALT-INDEX-20261101-014`, and `ALT-CP-20261101-032` mechanical/crafting promotion.
 
 ---
 
@@ -213,3 +187,12 @@ The older pending coverage repairs `ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVE
 **Endpoint advance (CP033, not a new checkpoint):** `-011` msgs 0053-0058 run 6 messages past `-008`. Phill: it was a lapse in her judgement, not his; at 01:15 the AI is "the closest thing here to your Kin"; Eve realises the task is to synchronise, converges both networks and presses SCAN at 00:21. No result shown. Eve still does not know the backup. | targets: `00_CURRENT_STATE.md`, `05_Open_Threads_and_Unfinished_Business.md`
 
 **Left PENDING:** as `ALT-SYNC-20261102-076`, minus the two repaired gaps.
+
+---
+
+## ALT-SYNC-20261102-078 — Eve's room solved, Horizon named
+**Status:** PARTIAL; no story advancement. Ledger rotated (archive `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261102-077.md`).
+
+**Actions:** imported/indexed `TX-ASC-20261102-012` (chunk `139`); advanced the CP033 endpoint, which moves past the `ALT-SYNC-20261102-077` endpoint. Eve's SCAN holds (00:20); the backup is revealed; the Aegis AI is named **Horizon**; Art, Mira, Artemis and Eve did not know of Jake's suit (owner). | targets: `00_CURRENT_STATE.md`, `06_Resolved_Threads.md`, `08_Retcons_and_Corrections.md`, `10_World_Glossary.md`, mirrors
+
+**Left PENDING:** as `ALT-SYNC-20261102-077`.

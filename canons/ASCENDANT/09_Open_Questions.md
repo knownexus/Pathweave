@@ -194,3 +194,7 @@ Like Section 2, this is **not a question Phill can answer**. It is a documented 
 - Nevermore duration: Phill says his party "finished nevermore with decades to spare" (`TX-ASC-20261102-007` msg 0140), while his Vex message calls it Jake's "half a century in nevermore" (`-007` msg 0166). How do these fit the roughly ten-year working run noted in `04_Timeline.md`?
 - What is the AI in Phill's network room: an existing creation of his, or one made for the room? Is it a true AI like the Aegis's?
 - Where does the dare circuit stand: does the obstacle course count as one dare or several, and who dares next?
+
+## Open questions — ALT-SYNC-20261102-078
+- Answered: the Aegis AI is named **Horizon** (`TX-ASC-20261102-012` 0015).
+- Do Eve, Art, Mira and Artemis keep the Aegis secret from the Academy? (They learned of it on 2 November.)

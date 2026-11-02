@@ -388,3 +388,7 @@ Portrayal corrections the owner issued in play; the corrected version is control
 - **Hidden truth versus belief (owner, `TX-ASC-20261102-008` msgs 0012–0015):** an OOC change to a puzzle's hidden solution does not change what a character has already concluded; Eve keeps her conclusion.
 - **Art's corridor (owner, `-006` msg 0133):** Jake worked out the inverted-intent rule too quickly.
 - **Runtime (owner, `-006` msgs 0009–0020):** ordinary same-scene turns should use the existing fast path (`control/00d_Runtime_Fast_Path.md` §10) rather than reloading; the owner asked for it to be done, not promised. No rule change was needed.
+
+## Corrections — ALT-SYNC-20261102-078
+- **Who knows about Jake's suit (owner, `TX-ASC-20261102-012` msg 0012):** Art, Mira, Artemis and Eve did not know about it; it was already a glove when they arrived. Earlier scene text where they discuss the armour (`TX-ASC-20261101-004`, `TX-ASC-20261102-011` 0007) is superseded by this ruling for their knowledge.
+- **Aegis AI name:** now Horizon (supersedes "unnamed", `ALT-SYNC-20261101-063`).

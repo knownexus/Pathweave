@@ -1712,3 +1712,6 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 
 ## Night, continued — ALT-SYNC-20261102-076
 - `[[start]]` in a new chat; Mira, Art, Artemis and Eve join the dare game; turn-order redraw; Mira's tiny-Phill spoon dare (Umbra wins); Umbra's obstacle-course dare (Artemis rings the bell at 00:00); Phill runs his training cube (1:43). The course becomes a rotating game: Jake finishes with 00:51 left, Mira with 00:31, Caleb fails, and Eve's run reaches 01:31 in Phill's network room (checkpoint ALT-CP-20261102-033). Phill and Umbra design a joint poison garden. (`TX-ASC-20261102-006`–`-008`)
+
+## Night, continued — ALT-SYNC-20261102-078
+- Eve's SCAN holds (paused at 00:20); the backup is revealed; Phill reveals the Aegis AI to Art, Mira, Artemis and Eve; Jake names it Horizon. (`TX-ASC-20261102-012`)

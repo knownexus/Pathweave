@@ -341,3 +341,7 @@ Exact normalized package `TX-ASC-20261015-001` supplies the previously missing C
 
 ## ALT-SYNC-20261029-059 — owner ruling, 29 October
 - **Bruce's equipment line:** made off-screen (owner ruling). Flight harness, reinforced chest guard, aerodynamic helmet and mounting point as sketched in Ch. 2; no stats, enchantments or "Mecha Bruce" mana-tech are established. Formerly `05_Open_Threads…` (b) item 4.
+
+## ALT-SYNC-20261102-078
+- **Eve's run in Phill's network room:** solved by synchronising (not replacing) the two networks; SCAN held at 00:20. The backup is revealed. (`TX-ASC-20261102-012` 0008-0011)
+- **Name of the Aegis AI:** Jake named it **Horizon** (`-012` 0015). Supersedes "the AI has no name" in `08_Retcons_and_Corrections.md` (`ALT-SYNC-20261101-063`).
