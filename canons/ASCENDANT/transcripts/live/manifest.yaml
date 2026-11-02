@@ -3,16 +3,16 @@
 schema: pathweave-live-capture-manifest/v2
 canon: ASCENDANT
 capture_root: canons/ASCENDANT/transcripts/live/captures
-next_sequence: 68
-total_captures: 31
-total_messages: 520
+next_sequence: 69
+total_captures: 32
+total_messages: 534
 last_capture:
-  id: CAP-ASC-20261102-000067
-  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261102-000067.md
-  sha256: 8605685ead5edc8686cd4f7e4ab644a06e65e9cf4a69ea1decab90f3bead40d0
+  id: CAP-ASC-20261102-000068
+  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261102-000068.md
+  sha256: cfd8340b0f2e2df1d6c13ec0d8f0d65b1a2a9e833cb993a5712d233153305732
   message_count: 16
   overlap_with_previous: 2
 last_message:
   role: USER
-  starts: "Indeed. An adorable bean too... Look at her concentration face"
-  ends: "Indeed. An adorable bean too... Look at her concentration face"
+  starts: "She's so cute when she celebrates. I wanna squish her"
+  ends: "She's so cute when she celebrates. I wanna squish her"
