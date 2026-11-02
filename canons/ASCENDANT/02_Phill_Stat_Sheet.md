@@ -4,7 +4,7 @@
 
 **Use this file:** Part A is a one-page current reference (read this first). Section 1 is the full current mechanical state. Section 2 holds the later addenda; the older chronological log is in `reference/Phill_Stat_Sheet_History.md`. If a number in Part A and a number elsewhere disagree, Part A and §1.2 are current; older figures are marked historical.
 
-**Sync status:** last complete safe-canon sync `ALT-SYNC-20261022-033`. Later syncs through `ALT-SYNC-20261102-076` are PARTIAL: the B-grade Race/Bloodline/audit, [Crafter of Unbound Worth] 351, [Inheritance Without Possession] and Troublebug facts are PENDING in the ledger (`ALT-CP-20261101-032`) and are not yet reconciled into this sheet.
+**Sync status:** last complete safe-canon sync `ALT-SYNC-20261022-033`. Later syncs are PARTIAL for other reasons. **The B-grade Race/Bloodline/audit, [Crafter of Unbound Worth] 351, [Inheritance Without Possession] and Troublebug facts, and the attribute totals, were reconciled into this sheet at `ALT-SYNC-20261102-079`** (§1.2); the other targets of `ALT-CP-20261101-032` (`07b_Mechanics_Reference.md`, `reference/Phill_Crafting_Projects.md`) are still PENDING.
 
 ## Part A — Quick reference (current)
 
@@ -12,10 +12,10 @@
 
 | Field | Value |
 |---|---|
-| Race | Human (C) — Level 346 |
+| Race | Human (B) — Level 350 (evolved from Human (C) 1 Nov) |
 | Class | Relentless Hunter of the Living Principle — B-grade — Level 350 |
-| Profession | Crafter of Worthy Prey — Level 350 (B-grade evolution accepted; **option not chosen yet**: Grand Crafter of the Worthy Hunt 680 / Architect of Enduring Legacies 700 / Covenant Artificer of the Unbound 710 / Artificer of Separate Concord 710 / Crafter of Unbound Worth 720) |
-| Bloodline | Sovereign of the Hunt |
+| Profession | Crafter of Unbound Worth — B-grade — Level 351 (evolved from Crafter of Worthy Prey 1 Nov; first new level 351) |
+| Bloodline | Sovereign of the Hunt (B-grade evolved, 1 Nov) |
 | Blessing / Divine | True Blessing of Aeon Clok; Chosen of Aeon Clok |
 | Affinities | Shadow / Darkness; Desolation |
 | Combat profile | Bow and paired short swords, about 50/50 |
@@ -27,23 +27,24 @@
 
 | Attribute | Native | Equipment | **Effective** | Multiplier |
 |---|---:|---:|---:|---:|
-| Strength | 54,051 | +7,672 | **61,723** | ×1.85 |
-| Agility | 63,082 | +0 | **63,082** | ×1.85 |
-| Endurance | 52,224 | +9,498 | **61,722** | ×1.85 |
-| Vitality | 46,929 | +14,793 | **61,722** | ×1.95 |
-| Toughness | 45,635 | +16,087 | **61,722** | ×1.85 |
-| Wisdom | 61,651 | +71 | **61,722** | ×1.86 |
-| Intelligence | 49,626 | +12,096 | **61,722** | ×1.85 |
-| Perception | 73,552 | +0 | **73,552** | ×1.85 |
-| Willpower | 64,669 | +0 | **64,669** | ×1.86 |
-| **Total** | **511,419** | **+60,217** | **571,636** | |
+| Strength | 57,683 | +11,749 | **69,432** | ×1.85 |
+| Agility | 75,107 | +0 | **75,107** | ×1.95 |
+| Endurance | 63,662 | +5,770 | **69,432** | ×1.95 |
+| Vitality | 59,049 | +10,383 | **69,432** | ×2.05 |
+| Toughness | 49,294 | +20,138 | **69,432** | ×1.85 |
+| Wisdom | 65,479 | +3,952 | **69,431** | ×1.86 |
+| Intelligence | 61,206 | +8,225 | **69,431** | ×1.95 |
+| Perception | 86,367 | +0 | **86,367** | ×1.95 |
+| Willpower | 77,070 | +0 | **77,070** | ×1.96 |
+| **Total** | **594,917** | **+60,217** | **655,134** | |
 
-Pools (native only): Health 469,290 (Vitality ×10); Mana 770,638 (Wisdom ×12.5); Stamina 600,576 (Endurance ×11.5). Equipment attributes are not multiplied by the percentage stack. Method and history: §1.2.
+Pools (native only): Health 590,490 (Vitality ×10); Mana 818,488 (Wisdom ×12.5); Stamina 732,113 (Endurance ×11.5). Equipment attributes are not multiplied by the percentage stack. Method, assumptions and history: §1.2 (reconciled `ALT-SYNC-20261102-079`).
 
 ### A3. Titles with numbers
 
 | Title | Effect |
 |---|---|
+| [Evolution (B)] (1 Nov) | +1,800 all (no percentage; ordinary, not Perfect Evolution) |
 | [Armourer of the Unbound Path] (1 Nov) | +500 all, +30% all |
 | [Divine Prodigy] | +1,000 all, +30% all |
 | [Nevermore All-Star Challenger] | +300 all, +5% all |
@@ -57,23 +58,24 @@ Pools (native only): Health 469,290 (Vitality ×10); Mana 770,638 (Wisdom ×12.5
 | [Catalyst of the Unbound Legacy] | +150 Wis, +100 Per, +100 Will |
 | Others (no or small numbers) | Full list in §1.6 |
 
-Percentage stack: normal ×1.85 (10 + 30 + 10 + 5 + 30 percent), Vitality ×1.95, Wisdom ×1.86, Willpower ×1.86.
+Percentage stack: base ×1.85 (10 + 30 + 10 + 5 + 30 percent). Racial skills add +10% to six attributes: Agility, Endurance, Intelligence, Perception ×1.95; Vitality ×2.05 (also [Bloodline Patriarch]); Willpower ×1.96 (also [A Promise Made Structural]); Wisdom ×1.86; Strength and Toughness ×1.85.
 
 ### A4. Skills at a glance
 
-- **Class (B-grade)**: 22 skills; Divine [The Hunt Has No Prescribed Form], [The Hunt Proves Its Own Reach]; Transcendent [Convergence of the Relentless Hunt], [Stride Through Cause and Connection], [Instincts of the Unwritten Hunt], [Wounds the Soul Remembers]; Mythical [The Hunt Does Not End], [Desolate Horizon], [Reinforcement of the Living Hunt], [Archery of the Unwritten Hunt], [Unseen Hunter Beyond Notice], [Desolation of the Supporting Link], [Dominion of the Horizonless Hunt]. Full table §1.4.
-- **Profession**: Sacred [Equipment That Walks Beside the Path], [Covenants of Living Connection]; Mythical [Legacy of Worthy Prey], [Workshop of the Unbound Maker], [Records of the Worthy Hunt], [Form Follows the Living Legacy], [Perfect Desolate Separation], [Appraisal of Form, Record, Path, and Function]; plus Legendary and Ancient crafting skills; final C-grade pick **[Interface Without Assimilation]** (Divine, 1 Nov). Full table §1.5.
+- **Class (B-grade)**: 22 skills; Divine [The Hunt Has No Prescribed Form], [The Hunt Proves Its Own Reach]; Transcendent [Convergence of the Relentless Hunt], [Stride Through Cause and Connection], [Instincts of the Unwritten Hunt], [Wounds the Soul Remembers]; Mythical [The Hunt Does Not End], [Desolate Horizon], [Reinforcement of the Living Hunt], [Archery of the Unwritten Hunt], [Unseen Hunter Beyond Notice], [Desolation of the Supporting Link], [Dominion of the Horizonless Hunt]. B-grade audit (1 Nov): [Arrow of Desolation], [Fangs of Desolation], [Relentless Hunt] Legendary→Ancient. Full table §1.4.
+- **Profession** ([Crafter of Unbound Worth]): Divine [Interface Without Assimilation]; Sacred [Inheritance Without Possession] (evolved from [Perfect Harvest of Worthy Prey], Ancient→Epic at the audit, then Epic→Sacred), [Equipment That Walks Beside the Path], [Covenants of Living Connection]; Mythical [Legacy of Worthy Prey], [Workshop of the Unbound Maker], [Records of the Worthy Hunt], [Form Follows the Living Legacy], [Perfect Desolate Separation], [Appraisal of Form, Record, Path, and Function]; plus Legendary crafting skills. Full table §1.5.
+- **Race** (Human (B)): Unique [Adaptive Spirit of Man] and [Curious Spirit of Man] (§1.5b).
 - **Divine**: [Shroud of the Primordial] (§1.8); non-divine Covenant with Artemis (§1.8b).
 
 ### A5. Equipment and creations
 
-- Seven stored set frameworks, all **ON** (list in §1.9). Equipment attributes +60,217 total, redistributed for parity (§1.2). Signature bow (name open), paired short swords, lightweight C-grade armour.
+- Seven stored set frameworks, all **ON** (list in §1.9). Equipment attributes +60,217 total, redistributed for parity (§1.2). **Troublebug** (Sacred B-grade successor bow, 1 Nov; the damaged Mythical original is kept intact), paired short swords, lightweight C-grade armour.
 - Made for others: Aegis of the Unseen Horizon (Jake Thayne, Transcendent Path-Bound, bound); Umbra's gifts; Hat of the Silly Silly Snake (Vilastramoz). See `reference/Phill_Crafting_Projects.md`.
 - Companions: Leonard, Bruce, Blue (§1.10).
 
 ### A6. Pending / not yet applied
 
-- B-grade Profession evolution choice and its per-level bonuses; Race evolution; B-grade Class per-level bonuses (not established).
+- Not established: B-grade **Class** per-level bonuses (Class is level 350; none applied). Pending in other files: `07b_Mechanics_Reference.md` and `reference/Phill_Crafting_Projects.md` promotion of the 1 Nov B-grade facts.
 - The restriction: factual and autobiographical memory restored; combat experiential memory and instincts sealed (Jake Thayne's seal removed by Phill with his approval). Skills are usable.
 - Arthur (first thread) is contained in the soul space; decoy of 256 threads.
 
@@ -99,12 +101,12 @@ Percentage stack: normal ×1.85 (10 + 30 + 10 + 5 + 30 percent), Vitality ×1.95
 
 | Field | Value |  
 |---|---|  
-| Race | Human (C) — Level 346 |  
+| Race | Human (B) — Level 350 (evolved from Human (C) 1 Nov) |  
 | Class | Relentless Hunter of the Living Principle — B-grade — Level 350 (evolved from Relentless Hunter of Desolation at CP024) |  
 | B-grade Evolution Challenge | **Complete** — credited retroactively to the Nevermore Endless Labyrinth Section 275 victory over a True Peak B-grade |  
 | Latest Class skill gains | [The Hunt Has No Prescribed Form] (DIVINE) and [The Hunt Proves Its Own Reach] (DIVINE), CP024; [Dominion of the Horizonless Hunt] (Mythical) evolution, CP024 |  
-| Profession | Crafter of Worthy Prey — Level 350 (B-grade evolution threshold reached 1 Nov; **evolution quest complete, option not yet chosen**) |  
-| Bloodline | Sovereign of the Hunt |  
+| Profession | Crafter of Unbound Worth — B-grade — Level 351 (evolved from Crafter of Worthy Prey 1 Nov; first new level 351) |  
+| Bloodline | Sovereign of the Hunt (B-grade evolved, 1 Nov) |  
 | Affinities | Shadow / Darkness; Desolation |  
 | Combat profile | Bow / paired short swords, approximately 50/50 |  
 | Blessing | True Blessing of Aeon Clok (Blessing – True) |  
@@ -112,7 +114,40 @@ Percentage stack: normal ×1.85 (10 + 30 + 10 + 5 + 30 percent), Vitality ×1.95
 | Primary attribute bias | Perception > Agility > Willpower > Wisdom |  
 | Path | The Path that a “path is not permission” — see [Stride Through Cause and Connection] |
 
-### 1.2 Attributes (reconciled current values — ALT-SYNC-20261101-064)
+### 1.2 Attributes (reconciled current values — ALT-SYNC-20261102-079)
+
+**Reconciliation 2 (`ALT-SYNC-20261102-079`, owner-requested, 2 Nov).** Same method as the 1 Nov reconciliation below: each previous native value was divided by its previous multiplier to get a base; the new level gains and flat title were added to the base; the new multiplier was applied; Free Points were allocated on the effective values; the fixed equipment pool was re-levelled.
+
+**Gains added to the base (all in attributes before the multiplier):**
+- **Race Human (C) 346→349 and Human (B) 350:** levels 347–349 at the C-grade rate (+18 all and +45 Free Points each); level 350 at the B-grade rate (+54 all, +135 Free Points). Total **+108 all** and **270 Free Points**.
+- **[Adaptive Spirit of Man]** (Endurance, Vitality, Agility) and **[Curious Spirit of Man]** (Perception, Intelligence, Willpower): +15 B-grade growth for level 350, +10 retroactive for each of the **150** C-grade Race levels (200–349) and +5 for each of the **199** earlier-grade levels (1–199) = **+2,510 to each of those six attributes**. They also add **+10%** each (additive to the stack). Neither overlaps.
+- **[Evolution (B)]** (ordinary, not Perfect Evolution): **+1,800 all** (flat, multiplied like the 1 Nov flat titles).
+- **Profession [Crafter of Unbound Worth] level 351** (one B-grade level; 720-option rate): +150 Wisdom, +145 Intelligence, +135 Willpower, +115 Perception, +70 Toughness, +55 Strength and 50 Free Points.
+- **Free Points:** 270 (Race) + 50 (Profession) = **320**, all to Vitality (highest multiplier, 2.05, among the lowest effective stats), as at `ALT-SYNC-20261101-066`. Unspent: 0.
+- **Not applied:** B-grade Class per-level bonuses (not established; Class stays level 350); Perfect Evolution (B); any equipment attributes for [Troublebug]. Sovereign of the Hunt, the rarity audit and [Inheritance Without Possession] carry no stat numbers.
+
+**Assumptions (flag if wrong):** Phill's Race grade boundaries match canon Human (levels 1–99 E, 100–199 D, 200–349 C, B from 350); Race level 350 receives the B-grade growth on reaching it; racial-skill percentages add to the stack like title percentages; the +60,217 equipment total is unchanged and was re-levelled to the new natives (Aegis is Jake's, not Phill's).
+
+**Percentage stack (active):** base ×1.85 (+10% [Prodigious Slayer of the Mighty], +30% [Divine Prodigy], +10% [Holder of a Primordial's True Blessing], +5% [Nevermore All-Star Challenger], +30% [Armourer of the Unbound Path]); +10% from [Adaptive Spirit of Man] (Agility, Endurance, Vitality) and from [Curious Spirit of Man] (Perception, Intelligence, Willpower); Vitality +10% [Bloodline Patriarch]; Wisdom +1% [Maker of a Door for Two]; Willpower +1% [A Promise Made Structural].
+
+| Attribute | Previous native | Base gains | Multiplier | **Native** | **Equipment** | **Effective** |
+|---|---:|---:|---:|---:|---:|---:|
+| Strength | 54,051 | +1,963 | ×1.85 | 57,683 | +11,749 | **69,432** |
+| Agility | 63,082 | +4,418 | ×1.95 | 75,107 | +0 | **75,107** |
+| Endurance | 52,224 | +4,418 | ×1.95 | 63,662 | +5,770 | **69,432** |
+| Vitality | 46,929 | +4,738 (incl. 320 Free Points) | ×2.05 | 59,049 | +10,383 | **69,432** |
+| Toughness | 45,635 | +1,978 | ×1.85 | 49,294 | +20,138 | **69,432** |
+| Wisdom | 61,651 | +2,058 | ×1.86 | 65,479 | +3,952 | **69,431** |
+| Intelligence | 49,626 | +4,563 | ×1.95 | 61,206 | +8,225 | **69,431** |
+| Perception | 73,552 | +4,533 | ×1.95 | 86,367 | +0 | **86,367** |
+| Willpower | 64,669 | +4,553 | ×1.96 | 77,070 | +0 | **77,070** |
+| **Total** | 511,419 | | | **594,917** | **+60,217** | **655,134** |
+
+**Resource pools (current, native only):** Health 590,490 (Vitality ×10); Mana 818,488 (Wisdom ×12.5, rounded); Stamina 732,113 (Endurance ×11.5).
+
+**Equipment re-levelled:** the +60,217 total is unchanged. Water-filling the effective values gives a common level of about 69,432 for Strength, Endurance, Vitality, Toughness, Wisdom and Intelligence (Wisdom and Intelligence are 1 lower by rounding); Agility, Perception and Willpower are already above it and get none.
+
+#### Previous reconciliation (`ALT-SYNC-20261101-064`/`-067`) — superseded by the table above; kept for method and history
 
 **Reconciliation method (owner-requested, 1 Nov).** Starting from the last exact snapshot (Race 330 / Class 332 / Profession 330, total 401,447, 0 Free Points; shown as the historical table below), the displayed values were treated as final values after the percentage stack (the resource pools are computed from them). Each was divided by its old multiplier to get base values, then the level gains and new flat title were added, and the new multiplier applied. Gains: **Race +16 levels, Class +18, Profession +20** at the established per-level bonuses (Human C +18 all; Desolation Class +60 Per/+40 Agi/+35 Str/+30 End/+25 Int/+25 Wis/+20 Will; Worthy Prey +45 Wis/+40 Int/+35 Per/+30 Will/+25 Str/+20 Tough). **Assumptions:** B-grade Class and Profession per-level bonuses are not applied (the Class evolved at 350; the Profession evolution is unchosen); no equipment attributes were added to the native values; flat title bonuses are multiplied by percentage titles; the 2,320 Free Points were then allocated as described next.
 
@@ -345,14 +380,16 @@ these are conservative mechanical deltas from ALT-CP-20261004-003. The checkpoin
 | [Wounds the Soul Remembers] | TRANSCENDENT | Evolved from [Wounds Without Belonging]. Makes a sufficiently established genuine wound part of the target's soulshape/restorative definition; see Section 1.3 for full limits and healing interaction. |  
 | [Dominion of the Horizonless Hunt] | MYTHICAL | Evolved at CP024 from [Night Without Horizon] (Legendary: broad Shadow battlefield shroud hostile to light, outside perception, foreign mana structures and persistent hostile effects). The System catching up to manual shadow manipulation Phill had already developed; it did not create that manual work retroactively. |  
 | [Desolate Arcana] | LEGENDARY | Advanced manipulation/shaping of Desolation; powerful and flexible, still short of complete mastery of the concept. |  
-| [Arrow of Desolation] | LEGENDARY | Physical arrow as carrier for concentrated Desolation. |  
-| [Fangs of Desolation] | LEGENDARY | Contact-timed Desolation through the paired short swords; effective against compromised structures, reinforcement, wounds, linked chains. |  
+| [Arrow of Desolation] | ANCIENT | Physical arrow as carrier for concentrated Desolation. |  
+| [Fangs of Desolation] | ANCIENT | Contact-timed Desolation through the paired short swords; effective against compromised structures, reinforcement, wounds, linked chains. |  
 | [Mark of the Relentless Hunter] | LEGENDARY | Tracks designated prey's individual existence beyond ordinary mana-signature tracking. |  
-| [Relentless Hunt] | LEGENDARY | Builds Hunting Momentum through genuine pursuit; improves tracking/navigation/efficiency/sustained pressure without free raw power. |  
+| [Relentless Hunt] | ANCIENT | Builds Hunting Momentum through genuine pursuit; improves tracking/navigation/efficiency/sustained pressure without free raw power. *(Arrow, Fangs and Relentless Hunt: Legendary→Ancient at the B-grade audit, 1 Nov; function unchanged.)* |  
 | [Arsenal of the Desolate Hunter] | ANCIENT | Recognizes bow and paired blades as equally legitimate tools; rapid transitions among Shadow/Desolation/mixed/mundane combat. |  
 | [Twin Fangs of the Relentless Hunt] | ANCIENT | Adaptive paired-short-sword combat framework — complementary blades, rapid exploitation/transition/pressure. |
 
-### 1.5 Profession skills — Crafter of Worthy Prey
+### 1.5 Profession skills — Crafter of Unbound Worth (B-grade; evolved from Crafter of Worthy Prey, 1 Nov)
+
+B-grade evolution chosen 1 Nov: [Crafter of Unbound Worth] (720 per level: +150 Wisdom, +145 Intelligence, +135 Willpower, +115 Perception, +70 Toughness, +55 Strength, +50 Free Points). Chosen over [Grand Crafter of the Worthy Hunt] 680, [Architect of Enduring Legacies] 700, [Covenant Artificer of the Unbound] 710 and [Artificer of Separate Concord] 710. The B-grade audit reduced only [Perfect Harvest of Worthy Prey] (Ancient→Epic); other listed skills kept their rarities. Sources: `TX-ASC-20261101-004`, `-008`, `TX-ASC-20261102-011`.
 
 | Skill | Rarity | Function |  
 |---|---|---|  
@@ -366,8 +403,20 @@ these are conservative mechanical deltas from ALT-CP-20261004-003. The checkpoin
 | [Harmonization of Material and Record] | LEGENDARY | Integrates materials through physical/magical compatibility and Record-expression. |  
 | [Repair Through Continuity] | LEGENDARY | Repairs an item through continuity between surviving structure, compatible material, and the Records defining what the item has become. |  
 | [Appraisal of Form, Record, Path, and Function] | MYTHICAL | Evidence-grounded appraisal of form, Records, developmental Path, functional properties, compatibility and relevant interactions; during genuine observed use/reaction can distinguish roles such as substrate, catalyst, carrier, active property, contaminant, affinity pressure, stabilizer and consequential dependency. Repeated exposure can refine functional profiles. Does not grant unknown recipes, inaccessible Records or unsupported properties; inference remains inference. |  
-| [Perfect Harvest of Worthy Prey] | ANCIENT | Harvests useful components while preserving important magical/Record-bearing qualities. |  
+| [Inheritance Without Possession] | SACRED | Evolved Epic→Sacred on 1 Nov from [Perfect Harvest of Worthy Prey] (Ancient→Epic at the audit) while crafting [Troublebug]. Recognises a sufficiently established, separable legacy in a valid source and guides it directly into a compatible creation without the crafter claiming it first and without the inheritor becoming the source's continuation. May preserve proven qualities, functional principles, affinities, Record-bearing truths, developmental tendencies or unresolved purpose; the source may remain intact, relinquish what is passed on, or be consumed for a deeper inheritance. Souls, Paths, skills, identities, ownership, authority, relationships and other inseparable or exclusive Records cannot be copied merely because they have worth; it creates neither consent nor compatibility and cannot preserve what no longer exists. What is inherited becomes part of the successor on the successor's terms. |
+| [Interface Without Assimilation] | DIVINE | Final C-grade Profession pick (1 Nov). Builds interfaces between fundamentally distinct systems (incompatible magic, souls and artificial systems, Record frameworks, permission models) without making either adopt the other's rules; cannot grant permission, affinity or knowledge that does not exist. |  
 | [Shadowed Assembly] | LEGENDARY | Shadow-oriented subtle/precise assembly and crafting. **Upgraded from ANCIENT** on building the Shadownet translator (a shadow device carrying intent as resonance and tuned to Umbra's Shadow Realm so it needs no operator), ALT-SYNC-20261027-044; owner-confirmed in play, exact System notification text not shown, no new effect beyond the evolved concept established. (`TX-ASC-20261025-003`) |
+
+### 1.5b Race skills — Human (B) (1 Nov)
+
+Human (B) growth: **+54 all stats and +135 Free Points per Race level**. Phill chose two of ten Spirit of Man aspects (no attribute overlap):
+
+| Skill | Rarity | Effect |
+|---|---|---|
+| [Adaptive Spirit of Man] | UNIQUE | Endurance · Vitality · Agility: +10%, +15 growth per B-grade Race level, +10 retroactive per C-grade level, +5 per earlier-grade level. Genuine lived exposure to unfamiliar environments, conditions or threats becomes more productive for future adaptation; no automatic immunity. |
+| [Curious Spirit of Man] | UNIQUE | Perception · Intelligence · Willpower: same +10% and growth pattern. Genuine investigation and understanding of unknown things becomes more productive; improves the precision of [Sovereign of the Hunt]. |
+
+Human racial skills are exempt from rarity reduction. Sources: `TX-ASC-20261101-008`, `TX-ASC-20261102-011`.
 
 ### 1.6 Titles (active)
 
@@ -395,6 +444,7 @@ these are conservative mechanical deltas from ALT-CP-20261004-003. The checkpoin
 | [Challenger of Primordials] | +250 Perception, +250 Willpower, +200 Wisdom, +150 Agility, +150 Toughness. |  
 | [Holder of a Primordial's True Blessing] | +5 all stats, +10% all stats; grants [Shroud of the Primordial (Divine)]. |  
 | [Overprotective Friend] *(newly confirmed, post-original-skill-sheet)* | +5 Perception. Evolved from [Comforting Friend] (Ch. 48, new canon — see Section 2 item 70); explicitly replaces [Comforting Friend]'s benefits rather than stacking with them. |  
+| [Evolution (B)] | +1,800 all stats (flat; no percentage). Granted by the ordinary B-grade evolution on 1 Nov; **Perfect Evolution (B) was not granted** (Race, Class and Profession were not all held at the C-grade peak together). |
 | [Armourer of the Unbound Path] | +500 all stats, +30% all stats. Earned 1 Nov for creating and binding Transcendent Path-Bound equipment (the Aegis of the Unseen Horizon) for Jake Thayne while still C-grade; accompanied by the Originator effect [The Craft Does Not Own the Bearer] (`TX-ASC-20261101-003`). |
 | [Bearer of the Unworn] | No attributes. Improves clarity when perceiving Phill's own equipment/attunement/ownership/set-synergy/attribute-grant relationships; Phill-established quasi-Soulbound equipment relations resist accidental disruption more, without bypassing equipment caps or legitimate deliberate severance. |
 | [Elves] | **Improved relations with elves.** Genuine System recognition during the ALT post-Floor-100 branch; Eve checked and did not create it. No numeric modifier, threshold, next tier, cap, or additional hidden effect is established. |
@@ -405,7 +455,9 @@ these are conservative mechanical deltas from ALT-CP-20261004-003. The checkpoin
 
 #### Core Bloodline
 
-**[Sovereign of the Hunt]** — *"There is no prey that may forever remain beyond the reach of the hunter."* When Phill faces an opponent/environment/phenomenon/force beyond his present ability, the Bloodline develops problem-specific adaptations to endure, perceive, resist, or contend with it — it does not copy abilities, hand him technique, or grant generic stats. Temporary adaptations commonly recede; extreme survived encounters can leave permanent efficiencies, resistances, tolerances, instincts, and compatibilities. Adaptation requires survival — Phill can die before an adequate answer develops. He has also drawn conceptually on "change" itself when building new techniques, without a separately named Bloodline evolution.
+**[Sovereign of the Hunt]** — *"There is no prey that may forever remain beyond the reach of the hunter."* When Phill faces an opponent/environment/phenomenon/force beyond his present ability, the Bloodline develops problem-specific adaptations to endure, perceive, resist, or contend with it — it does not copy abilities, hand him technique, or grant generic stats. Temporary adaptations commonly recede; extreme survived encounters can leave permanent efficiencies, resistances, tolerances, instincts, and compatibilities. Adaptation requires survival — Phill can die before an adequate answer develops. He has also drawn conceptually on "change" itself when building new techniques.
+
+**B-grade evolution (1 Nov):** [Sovereign of the Hunt] evolved at the Race evolution, keeping its name and Unique status. Adaptations earned through genuine lived exposure may now leave **dormant adaptive imprints**; a sufficiently analogous later problem can reactivate compatible imprints much faster than rebuilding from nothing, and mutually compatible earned imprints may combine. Understanding improves the precision of adaptation but does not replace exposure; a truly novel threat remains novel. It still copies no abilities, grants no foreign techniques, manufactures no unsupported immunities and guarantees nothing before death. Distinct from [The Hunter's Answer]; synergy recognised with [Adaptive Spirit of Man] and [Curious Spirit of Man]. (`TX-ASC-20261101-008`)
 
 #### Historical-continuity / play-state adaptations
 
@@ -466,7 +518,8 @@ The raw persistent equipment allocation is the **+60,217** listed in Section 1.2
 
 **Signature worn/carried baseline (latest explicitly described line-item state):**
 
-- **Primary bow** (name intentionally left open) — signature weapon, created in E-grade from the remains of a Unique Lifeform (earning [Crafter of the Unique]), reforged through D-grade into Mythical rarity (earning [Myth Originator]), continuing to evolve into and through C-grade. Extreme draw strength built around Phill's actual Strength; exceptional Desolation conduction; Shadow conduction for signature suppression; adaptive construction (major components replaceable without destroying the bow's central Record); strictly limited legacy integration.  
+- **Primary bow (the original; damaged Mythical, kept; successor above)** — signature weapon, created in E-grade from the remains of a Unique Lifeform (earning [Crafter of the Unique]), reforged through D-grade into Mythical rarity (earning [Myth Originator]), continuing to evolve into and through C-grade. Extreme draw strength built around Phill's actual Strength; exceptional Desolation conduction; Shadow conduction for signature suppression; adaptive construction (major components replaceable without destroying the bow's central Record); strictly limited legacy integration.  
+- **[Troublebug]** (1 Nov) — Sacred B-grade successor hunting bow made from the same spider-like Unique Lifeform's spare carapace and silk; a distinct item descended from the original, which stays intact and badly damaged. Traits: **Inherited Legacy — Proven Continuity Through Remaking** (via [Inheritance Without Possession]); **Living Tension Architecture** (draw heavier than the old bow, still genuine effort at 60k+ Strength); **Separated Conduction** (Shadow and Desolation on separate internal routes; generates neither); **Path-Open Attunement** (develops with Phill, imposes no Path). Tested with a Shadow arrow and a Desolation arrow with no damage to the bow. No equipment attributes are established for it. (`TX-ASC-20261101-005`, `-006`)
 - **Paired short swords**, personally crafted, deliberately complementary rather than identical: one Desolation-oriented (magical reinforcement/armour/barriers/persistent effects/regeneration), one Shadow-oriented (speed/misdirection/concealed attacks/unusual angles). Both support rapid bow/melee switching.  
 - **Armour** — personally crafted, lightweight C-grade hunting armour; priority mobility > magical resistance > environmental resistance > physical protection.  
 - As Sacred [Equipment That Walks Beside the Path] and [Covenants of Living Connection] both developed later in the archive (see Section 2), Phill's own gear is understood to have continued developing alongside him; no later source gives an updated line-item description of the bow/swords/armour themselves, so this remains the last explicitly described baseline. **Not resolved further — flagged rather than invented.**
@@ -676,3 +729,8 @@ No Race, Class, Profession, attribute, Transcendence-count or equipment change i
 - **Profession:** [Crafter of Worthy Prey] reached **Level 350** (owner correction: the scene text "Level 300" was an error), the B-grade evolution threshold; evolution quest complete and the evolution accepted; **selection pending**.
 - **Final C-grade Profession skill:** [Interface Without Assimilation] — Divine. Builds interfaces between fundamentally distinct systems (incompatible magic, souls and artificial systems, Record frameworks, permission models) without homogenising them; cannot grant permission, affinity or knowledge that does not exist. Rejected options: [The Worth of What Remains] (Sacred), [A Craft Left Open] (Sacred), [Lessons of the Living Work] (Sacred), [Provision for the Unwritten Need] (Divine), signature [Craft of the Unbound Becoming] (Divine). Next B-grade pick might be Provision if offered again.
 - **Equipment made:** [Aegis of the Unseen Horizon] bound to Jake Thayne (glove standby). Phill's own Transcendent skill and the equipment AI (true AI) are involved.
+
+## Currentization — ALT-SYNC-20261102-079: B-grade reconciliation (2 Nov)
+- **Reconciled** (owner request): Race Human (B) 350, Profession [Crafter of Unbound Worth] 351, [Evolution (B)] +1,800, [Adaptive Spirit of Man]/[Curious Spirit of Man], 320 Free Points to Vitality, equipment re-levelled. Native **594,917**, equipment **+60,217**, effective **655,134**; Health 590,490, Mana 818,488, Stamina 732,113. Method, assumptions and per-attribute table in §1.2.
+- **Supersedes** the "evolution pending/not chosen" and Level 346/350 rows in §1.1 and Part A, the Perfect Harvest row in the old Profession table, and the 1 Nov "Next B-grade pick might be Provision if offered again" note (Interface was chosen at C-grade; [Crafter of Unbound Worth] at B-grade).
+- **Still open:** B-grade Class per-level bonuses (not established); the Race-boundary assumption; `07b_Mechanics_Reference.md` and `reference/Phill_Crafting_Projects.md` promotion.

@@ -11,7 +11,7 @@
 - Parent fork: ROOT (legacy `MAIN`) at `CP-20261002-004 / SYNC-20261002-003`
 - Last checkpoint ID: `ALT-CP-20261102-033`
 - Last successful **complete** safe-canon sync ID: `ALT-SYNC-20261022-033`
-- Latest sync attempt: `ALT-SYNC-20261102-078` (`PARTIAL — exports TX-ASC-20261102-006..012 indexed; GAP-001/-002 repaired; endpoint advanced; the CP032 B-grade mechanics/crafting/mirror promotion and aggregate stat reconciliation remain pending`)
+- Latest sync attempt: `ALT-SYNC-20261102-079` (`PARTIAL — B-grade stats reconciled into 02_Phill_Stat_Sheet.md; exports TX-ASC-20261102-006..012 indexed; GAP-001/-002 repaired; the CP032 B-grade mechanics/crafting/mirror promotion and aggregate stat reconciliation remain pending`)
 - Next checkpoint sequence: `034`
 - Pending/PARTIAL ASCENDANT checkpoints: `2` (`ALT-CP-20261031-031`, `ALT-CP-20261101-032`)
 - Pending named coverage-repair items tracked here: `10`
@@ -20,7 +20,7 @@
 ## Durable prior boundary
 - `ALT-CP-20261022-030 / ALT-SYNC-20261022-033` remains the last fully merged safe-canon checkpoint/sync.
 - Exact historical ledger material before this compact live file remains in `ledger_archive/`; the newest pre-sync archive is `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261101-072_PRE_SYNC.md`.
-- PARTIAL sync records `ALT-SYNC-20261029-056` through `ALT-SYNC-20261102-078` remain historical PARTIAL records unless/until a later sync explicitly merges their safe PENDING deltas. See the exact archives and live entries for their preserved bodies.
+- PARTIAL sync records `ALT-SYNC-20261029-056` through `ALT-SYNC-20261102-079` remain historical PARTIAL records unless/until a later sync explicitly merges their safe PENDING deltas. See the exact archives and live entries for their preserved bodies.
 
 ---
 
@@ -196,3 +196,12 @@ The older pending coverage repairs `ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVE
 **Actions:** imported/indexed `TX-ASC-20261102-012` (chunk `139`); advanced the CP033 endpoint, which moves past the `ALT-SYNC-20261102-077` endpoint. Eve's SCAN holds (00:20); the backup is revealed; the Aegis AI is named **Horizon**; Art, Mira, Artemis and Eve did not know of Jake's suit (owner). | targets: `00_CURRENT_STATE.md`, `06_Resolved_Threads.md`, `08_Retcons_and_Corrections.md`, `10_World_Glossary.md`, mirrors
 
 **Left PENDING:** as `ALT-SYNC-20261102-077`.
+
+---
+
+## ALT-SYNC-20261102-079 — B-grade stat reconciliation
+**Status:** PARTIAL; no story advancement.
+
+**Done (owner request):** `02_Phill_Stat_Sheet.md` and `character_sheets/current/Phill_Character_Sheet.md` now carry the `ALT-CP-20261101-032` / `ALT-INDEX-20261101-014` / `ALT-SYNC-20261101-074`/`-075` mechanics: Human (B) 350, [Adaptive Spirit of Man]/[Curious Spirit of Man], [Evolution (B)], evolved [Sovereign of the Hunt], rarity audit, [Crafter of Unbound Worth] 351, Sacred [Inheritance Without Possession], Troublebug. Attributes reconciled: native 594,917 (was 511,419), equipment +60,217 re-levelled, effective 655,134 (was 571,636); Health 590,490, Mana 818,488, Stamina 732,113; 320 Free Points to Vitality; method and assumptions in stat sheet §1.2.
+
+**Left PENDING:** those entries' remaining targets, `07b_Mechanics_Reference.md` and `reference/Phill_Crafting_Projects.md`, so `ALT-CP-20261101-032` and `ALT-INDEX-20261101-014` stay PENDING for those two files only; B-grade Class per-level bonuses (not established); `ALT-CP-20261031-031`; the other coverage repairs; index backlog `TX-ASC-20261101-006`–`-008`.
