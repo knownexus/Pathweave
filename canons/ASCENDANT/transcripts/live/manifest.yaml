@@ -3,16 +3,16 @@
 schema: pathweave-live-capture-manifest/v2
 canon: ASCENDANT
 capture_root: canons/ASCENDANT/transcripts/live/captures
-next_sequence: 63
-total_captures: 26
-total_messages: 438
+next_sequence: 64
+total_captures: 27
+total_messages: 455
 last_capture:
-  id: CAP-ASC-20261102-000062
-  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261102-000062.md
-  sha256: 366b6856ffa19912d7c0617da2878f36c486be0fc1f0376d079ab5c586abcace
-  message_count: 23
+  id: CAP-ASC-20261102-000063
+  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261102-000063.md
+  sha256: dc44990af6ad8632d70ffcc7b5824b1bd70ebed20a60ce1dcda0708a9c1ad531
+  message_count: 17
   overlap_with_previous: 0
 last_message:
   role: USER
-  starts: "*i continue to watch eve*"
-  ends: "*i continue to watch eve*"
+  starts: "Have fun love! Try not to get too wet"
+  ends: "Have fun love! Try not to get too wet"
