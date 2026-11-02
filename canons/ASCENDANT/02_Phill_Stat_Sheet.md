@@ -4,7 +4,7 @@
 
 **Use this file:** Part A is a one-page current reference (read this first). Section 1 is the full current mechanical state. Section 2 holds the later addenda; the older chronological log is in `reference/Phill_Stat_Sheet_History.md`. If a number in Part A and a number elsewhere disagree, Part A and §1.2 are current; older figures are marked historical.
 
-**Sync status:** last complete safe-canon sync `ALT-SYNC-20261022-033`. Later syncs are PARTIAL for other reasons. **The B-grade Race/Bloodline/audit, [Crafter of Unbound Worth] 351, [Inheritance Without Possession] and Troublebug facts, and the attribute totals, were reconciled into this sheet at `ALT-SYNC-20261102-079`** (§1.2); the other targets of `ALT-CP-20261101-032` (`07b_Mechanics_Reference.md`, `reference/Phill_Crafting_Projects.md`) are still PENDING.
+**Sync status:** last complete safe-canon sync `ALT-SYNC-20261022-033`. Later syncs are PARTIAL for other reasons. **The B-grade Race/Bloodline/audit, [Crafter of Unbound Worth] 351, [Inheritance Without Possession] and Troublebug facts, and the attribute totals, were reconciled into this sheet at `ALT-SYNC-20261102-079`** (§1.2); the other targets of `ALT-CP-20261101-032` (`07b_Mechanics_Reference.md`, `reference/Phill_Crafting_Projects.md`) were promoted at `ALT-SYNC-20261102-080`.
 
 ## Part A — Quick reference (current)
 
@@ -75,7 +75,7 @@ Percentage stack: base ×1.85 (10 + 30 + 10 + 5 + 30 percent). Racial skills add
 
 ### A6. Pending / not yet applied
 
-- Not established: B-grade **Class** per-level bonuses (Class is level 350; none applied). Pending in other files: `07b_Mechanics_Reference.md` and `reference/Phill_Crafting_Projects.md` promotion of the 1 Nov B-grade facts.
+- Not established: B-grade **Class** per-level bonuses (Class is level 350; none applied). The 1 Nov B-grade facts are also in `07b_Mechanics_Reference.md` and `reference/Phill_Crafting_Projects.md` (`ALT-SYNC-20261102-080`).
 - The restriction: factual and autobiographical memory restored; combat experiential memory and instincts sealed (Jake Thayne's seal removed by Phill with his approval). Skills are usable.
 - Arthur (first thread) is contained in the soul space; decoy of 256 threads.
 
@@ -733,4 +733,4 @@ No Race, Class, Profession, attribute, Transcendence-count or equipment change i
 ## Currentization — ALT-SYNC-20261102-079: B-grade reconciliation (2 Nov)
 - **Reconciled** (owner request): Race Human (B) 350, Profession [Crafter of Unbound Worth] 351, [Evolution (B)] +1,800, [Adaptive Spirit of Man]/[Curious Spirit of Man], 320 Free Points to Vitality, equipment re-levelled. Native **594,917**, equipment **+60,217**, effective **655,134**; Health 590,490, Mana 818,488, Stamina 732,113. Method, assumptions and per-attribute table in §1.2.
 - **Supersedes** the "evolution pending/not chosen" and Level 346/350 rows in §1.1 and Part A, the Perfect Harvest row in the old Profession table, and the 1 Nov "Next B-grade pick might be Provision if offered again" note (Interface was chosen at C-grade; [Crafter of Unbound Worth] at B-grade).
-- **Still open:** B-grade Class per-level bonuses (not established); the Race-boundary assumption; `07b_Mechanics_Reference.md` and `reference/Phill_Crafting_Projects.md` promotion.
+- **Still open:** B-grade Class per-level bonuses (not established); the Race-boundary assumption.

@@ -11,7 +11,7 @@
 - Parent fork: ROOT (legacy `MAIN`) at `CP-20261002-004 / SYNC-20261002-003`
 - Last checkpoint ID: `ALT-CP-20261102-033`
 - Last successful **complete** safe-canon sync ID: `ALT-SYNC-20261022-033`
-- Latest sync attempt: `ALT-SYNC-20261102-079` (`PARTIAL — B-grade stats reconciled into 02_Phill_Stat_Sheet.md; exports TX-ASC-20261102-006..012 indexed; GAP-001/-002 repaired; the CP032 B-grade mechanics/crafting/mirror promotion and aggregate stat reconciliation remain pending`)
+- Latest sync attempt: `ALT-SYNC-20261102-080` (`PARTIAL — CP032 B-grade bundle fully promoted (stat sheet, 07b, crafting reference); exports TX-ASC-20261102-006..012 indexed; GAP-001/-002 repaired; the CP032 B-grade mechanics/crafting/mirror promotion and aggregate stat reconciliation remain pending`)
 - Next checkpoint sequence: `034`
 - Pending/PARTIAL ASCENDANT checkpoints: `2` (`ALT-CP-20261031-031`, `ALT-CP-20261101-032`)
 - Pending named coverage-repair items tracked here: `10`
@@ -20,7 +20,7 @@
 ## Durable prior boundary
 - `ALT-CP-20261022-030 / ALT-SYNC-20261022-033` remains the last fully merged safe-canon checkpoint/sync.
 - Exact historical ledger material before this compact live file remains in `ledger_archive/`; the newest pre-sync archive is `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261101-072_PRE_SYNC.md`.
-- PARTIAL sync records `ALT-SYNC-20261029-056` through `ALT-SYNC-20261102-079` remain historical PARTIAL records unless/until a later sync explicitly merges their safe PENDING deltas. See the exact archives and live entries for their preserved bodies.
+- PARTIAL sync records `ALT-SYNC-20261029-056` through `ALT-SYNC-20261102-080` remain historical PARTIAL records unless/until a later sync explicitly merges their safe PENDING deltas. See the exact archives and live entries for their preserved bodies.
 
 ---
 
@@ -72,7 +72,7 @@ The older pending coverage repairs `ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVE
 ---
 
 ## ALT-INDEX-20261101-014 — Sacred successor bow and direct legacy inheritance
-**Status:** PENDING discovery; source package fully indexed, but full mechanical/crafting promotion remains incomplete.
+**Status:** MERGED by `ALT-SYNC-20261102-080`; source package fully indexed.
 **Source:** `TX-ASC-20261101-005` shard-001 msgs 0001–0003, exact capture `CAP-ASC-20261101-000057`; callback `134_ASCENDANT_20261101_Successor_Bow_and_Inheritance_Without_Possession.md`.
 
 **Safe exact observations retained:**
@@ -89,7 +89,7 @@ The older pending coverage repairs `ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVE
 ---
 
 ## ALT-CP-20261101-032 — soul-space workshop — Troublebug tested and [Inheritance Without Possession] shared
-**Status:** PENDING
+**Status:** MERGED by `ALT-SYNC-20261102-080` (stat sheet, `07b`, crafting reference, Phill sheet)
 **Checkpoint request:** sync-20261101-live-checkpoint-032
 **Recorded:** 2026-11-01 (during explicit `[[sync]]`)
 **Captures:** `CAP-ASC-20261101-000057` (craft); `CAP-ASC-20261101-000058` (tests/name); `CAP-ASC-20261101-000059` (latest retained endpoint tail, commit `675f8ca8a7aa9ad2122ea9dc7ab8d2a347f8d044`).
@@ -205,3 +205,12 @@ The older pending coverage repairs `ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVE
 **Done (owner request):** `02_Phill_Stat_Sheet.md` and `character_sheets/current/Phill_Character_Sheet.md` now carry the `ALT-CP-20261101-032` / `ALT-INDEX-20261101-014` / `ALT-SYNC-20261101-074`/`-075` mechanics: Human (B) 350, [Adaptive Spirit of Man]/[Curious Spirit of Man], [Evolution (B)], evolved [Sovereign of the Hunt], rarity audit, [Crafter of Unbound Worth] 351, Sacred [Inheritance Without Possession], Troublebug. Attributes reconciled: native 594,917 (was 511,419), equipment +60,217 re-levelled, effective 655,134 (was 571,636); Health 590,490, Mana 818,488, Stamina 732,113; 320 Free Points to Vitality; method and assumptions in stat sheet §1.2.
 
 **Left PENDING:** those entries' remaining targets, `07b_Mechanics_Reference.md` and `reference/Phill_Crafting_Projects.md`, so `ALT-CP-20261101-032` and `ALT-INDEX-20261101-014` stay PENDING for those two files only; B-grade Class per-level bonuses (not established); `ALT-CP-20261031-031`; the other coverage repairs; index backlog `TX-ASC-20261101-006`–`-008`.
+
+---
+
+## ALT-SYNC-20261102-080 — 07b and crafting reference promotion
+**Status:** PARTIAL; no story advancement.
+
+**Done (owner request):** `07b_Mechanics_Reference.md` (B-grade evolution mechanics section) and `reference/Phill_Crafting_Projects.md` (Troublebug, the kept original bow, Horizon, the obstacle-course rooms, the Court poison garden) now carry the facts. With `ALT-SYNC-20261102-079`, every target of `ALT-CP-20261101-032` and `ALT-INDEX-20261101-014` is done; both are MERGED.
+
+**Left PENDING:** B-grade Class per-level bonuses (not established); `ALT-CP-20261031-031`; the other coverage repairs; index backlog `TX-ASC-20261101-006`–`-008`.

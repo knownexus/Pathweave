@@ -3,7 +3,7 @@
 **BRANCH GUARD:** ASCENDANT persistent canon only. Never use this state to update ROOT.
 
 **Current checkpoint:** ALT-CP-20261102-033 — Phill's soul space — rotating obstacle-course dare game; Eve has solved Phill's network room and the Aegis AI is named Horizon
-**Latest sync attempt:** `ALT-SYNC-20261102-079` — `PARTIAL` (B-grade stats reconciled into the Phill stat sheet; `07b` and the crafting reference still pending)  
+**Latest sync attempt:** `ALT-SYNC-20261102-080` — `PARTIAL` (the CP032 B-grade bundle is now fully promoted: stat sheet, `07b`, crafting reference, Phill sheet)  
 **Last complete safe-canon sync:** `ALT-SYNC-20261022-033`  
 **Saved endpoint:** ALT-CP-20261102-033.  
 **Scene status:** paused for maintenance; do not advance the story as part of maintenance.  
@@ -53,7 +53,7 @@ The four covers are the same people, not new characters. Each cover has its own 
 
 ## Mechanical synchronization boundary
 
-Reconciled into `02_Phill_Stat_Sheet.md` at `ALT-SYNC-20261102-079`: Human (B) 350, [Adaptive Spirit of Man]/[Curious Spirit of Man], [Evolution (B)], the evolved [Sovereign of the Hunt], the B-grade audit, [Crafter of Unbound Worth] 351, Sacred [Inheritance Without Possession], Troublebug, and the attribute totals (native 594,917; effective 655,134; §1.2). Still PENDING: promotion into `07b_Mechanics_Reference.md` and `reference/Phill_Crafting_Projects.md`; B-grade Class per-level bonuses are not established. Troublebug is in Phill's possession; the old Mythical bow remains intact and damaged. Mira is still 349/349/349, waiting for [The Living Hunt] to feel finished.
+Reconciled into `02_Phill_Stat_Sheet.md` at `ALT-SYNC-20261102-079`: Human (B) 350, [Adaptive Spirit of Man]/[Curious Spirit of Man], [Evolution (B)], the evolved [Sovereign of the Hunt], the B-grade audit, [Crafter of Unbound Worth] 351, Sacred [Inheritance Without Possession], Troublebug, and the attribute totals (native 594,917; effective 655,134; §1.2). Also promoted into `07b_Mechanics_Reference.md` and `reference/Phill_Crafting_Projects.md` at `ALT-SYNC-20261102-080`. B-grade Class per-level bonuses are not established. Troublebug is in Phill's possession; the old Mythical bow remains intact and damaged. Mira is still 349/349/349, waiting for [The Living Hunt] to feel finished.
 
 ## Memory state
 
