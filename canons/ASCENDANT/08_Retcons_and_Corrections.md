@@ -399,3 +399,6 @@ Portrayal corrections the owner issued in play; the corrected version is control
 - **Cognitive threads (owner, `-026` msg 0189):** threads are established internal parallel cognition, not a System skill; they are permitted under a "no skills" rule. **Knowledge (owner, msg 0219):** other characters cannot know what Phill sees with them unless they have a reason; at most they guess what he is looking for.
 - **Books (owner, `-026` msg 0179):** Umbra did not individually sort hundreds of books in two minutes; she burned most in armfuls and sorted only those she recognised (entered with 5:42, left with about 3:50).
 - **Mira and Phill's speed (owner, `-026` msg 0203):** Mira does not know Phill's increased processing speed.
+
+## Corrections — ALT-SYNC-20261102-082
+- **Package IDs:** the CI importer gave the CAP-079 capture package the ID `TX-ASC-20261102-026`, already used for the owner export on this branch; the capture package was renumbered `TX-ASC-20261102-028`. Anything citing `-026` means the owner export.

@@ -1718,3 +1718,6 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 
 ## Night, continued — ALT-SYNC-20261102-081
 - The rotating obstacle course finishes: Art's run (Alibi gift), Umbra's run (library, 3:07 left) and Phill's run (all seven sections in exactly two minutes). Debrief, Phill's rerun of Umbra's security room (2:18.74), and the poker reveal. Phill goes to stay the night with Art (checkpoint ALT-CP-20261102-034). (`TX-ASC-20261102-026`/`-027`)
+
+## Night, continued — ALT-SYNC-20261102-082
+- Phill tells the four newcomers the poker tally (Umbra about 400, Phill over 7,000, a pair of 2s against Jake); Umbra introduces Sable to Eve, Art, Artemis and Mira; Phill says Caleb "tried to sue" her. (`TX-ASC-20261102-029`)

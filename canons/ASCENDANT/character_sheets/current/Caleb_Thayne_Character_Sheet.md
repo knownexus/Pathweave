@@ -76,3 +76,6 @@ Apply the current Character Bible and Relationship Map identity/relationship loc
 
 ## Currentization — ALT-SYNC-20261102-081
 - Logistics (plates/weights) room and the FAST/SAFE/CERTAIN room; bad at poker.
+
+## Currentization — ALT-SYNC-20261102-082
+- "Tried to sue" Sable (disputes the wording).

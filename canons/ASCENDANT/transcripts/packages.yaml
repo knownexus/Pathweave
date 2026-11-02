@@ -822,12 +822,12 @@ packages:
     id: TX-ASC-20261102-028
     date: 2026-11-02
     manifest: transcripts/sessions/2026-11-02/TX-ASC-20261102-028/manifest.yaml
-    semantic_index: pending
+    semantic_index: done
   - order: 168
     id: TX-ASC-20261102-029
     date: 2026-11-02
     manifest: transcripts/sessions/2026-11-02/TX-ASC-20261102-029/manifest.yaml
-    semantic_index: pending
+    semantic_index: done
 active_spool:
   id: TX-ASC-LIVE-001
   path: canons/ASCENDANT/transcript_archive/live_spools/12_LIVE_RAW_TRANSCRIPT_PART17.md

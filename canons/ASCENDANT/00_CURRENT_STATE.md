@@ -3,11 +3,11 @@
 **BRANCH GUARD:** ASCENDANT persistent canon only. Never use this state to update ROOT.
 
 **Current checkpoint:** ALT-CP-20261102-034 — Phill's soul space — rotating obstacle course finished and debriefed; Art's Alibi; poker reveal
-**Latest sync attempt:** `ALT-SYNC-20261102-081` — `PARTIAL` (export `TX-ASC-20261102-026`/`-027` indexed and promoted; B-grade Class per-level bonuses not established)  
+**Latest sync attempt:** `ALT-SYNC-20261102-082` — `PARTIAL` (exports `TX-ASC-20261102-026`/`-027`/`-029` indexed and promoted; B-grade Class per-level bonuses not established)  
 **Last complete safe-canon sync:** `ALT-SYNC-20261022-033`  
 **Saved endpoint:** ALT-CP-20261102-034.  
 **Scene status:** paused for maintenance; do not advance the story as part of maintenance.  
-**Transcript source:** owner export `TX-ASC-20261102-026`/`-027` (266 msgs, exact, continuous from `[[start]]` after `TX-ASC-20261102-012`; endpoint = `-027` msg 0047; contains CAP-ASC-20261102-000066..078); chunks `140`–`142`.  
+**Transcript source:** owner export `TX-ASC-20261102-026`/`-027` (266 msgs, exact, continuous from `[[start]]` after `TX-ASC-20261102-012`; then `-029` (8 msgs; endpoint = `-029` msg 0008); contains CAP-ASC-20261102-000066..079); chunks `140`–`143`.  
 **Rotation note:** the exact CP033 state is in `state_archive/00_CURRENT_STATE_THROUGH_ALT-CP-20261102-033.md`.
 
 ## Names — read before writing any Academy scene
@@ -36,7 +36,9 @@ The four covers are the same people, not new characters. Each cover has its own 
 - Phill's cognitive threads are internal cognition, **not a skill**, and are allowed under "no skills". Other characters must not know what he sees with them.
 - **Art:** Phill's glass-maze gift was a large Vex fox teddy and chocolates; the teddy plays a recorded telepathic "I love you, Art" and she named it **Alibi**. She cried; Phill promised to say it more and send her random messages. **Phill will stay the night with Art tonight.** Art may try pottery; the first thing she is proud of is Phill's mug (ugly on purpose).
 - **Umbra:** her revenge debts stand: Mira ("Later") and Art (the padded arm). Mira may not use "Shadelette" (Phill may). She threatens to rebuild Phill's course using all his crafting materials.
-- **Last exchange:** Phill kissed Umbra's cheek, called it enough antics for one evening, and told Art, Mira, Eve and Artemis that Jake, Caleb and Umbra, "especially Jake", are bad at poker (Jake: Phill announced a fake bluff tell, blinked while holding garbage, and used their noticing).
+- **Poker (told to the four newcomers):** a 1,000-chip buy-in each; Umbra ended with about 400, Phill with over 7,000 (so Jake rebought; the count is "classified"); Phill beat Jake for several hundred chips with a pair of 2s after a fake bluff tell. Jake, Caleb and Umbra, "especially Jake", are bad at poker.
+- **Sable** was introduced by Umbra to Eve, Art, Artemis and Mira: Phill made her for Umbra; she normally rides as a shadow mark on Umbra's skin (all evening, on Jake's shoulder); she owns **8,300 chips**; she climbed onto Alibi's head; Eve and Sable mirrored head tilts.
+- **Last exchange:** Phill said **Caleb "tried to sue" Sable**; Caleb disputes the wording; Umbra told him to sue Phill. The lawsuit story is not yet told.
 - Standing in the soul space: Phill's garden beside the joint poison garden with Umbra, and the upgraded training cube.
 
 ## Mechanical synchronization boundary
@@ -72,4 +74,4 @@ All 1 Nov B-grade facts (Human (B) 350, Adaptive/Curious Spirit of Man, [Evoluti
 
 ## Resume instruction
 
-Resume in Phill's soul space immediately after Umbra's "Provided we preserve 'especially Jake.'" / Jake's "Absolutely not." The course and post-mortem are finished. Do not recap unless asked.
+Resume in Phill's soul space immediately after Umbra's "You should sue him." / Jake starting to laugh; Caleb has just asked that Phill's version be noted as likely defamation. The course and post-mortem are finished. Do not recap unless asked.

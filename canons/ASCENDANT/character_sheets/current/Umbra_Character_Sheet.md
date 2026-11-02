@@ -154,3 +154,6 @@ Umbra and Novi completed the facility exercise successfully; simulation injuries
 
 ## Currentization — ALT-SYNC-20261102-081
 - Cleared the course with 3:07 left (burned and sorted her books in the library; Phill preserved them); her debts to Mira and Art; guards "Shadelette" as Phill-only.
+
+## Currentization — ALT-SYNC-20261102-082
+- Introduced Sable to the four newcomers; ended the poker night with about 400 chips.

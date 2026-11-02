@@ -950,3 +950,7 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 - **Phill and his partners.** Phill's taxonomy: Art chaos, Mira nature and patience, Eve logic and systems, Artemis hunting and fighting, Umbra protecting people/exploits/paperwork/reading; he has no time for another partner. Artemis would enjoy learning bowmaking. Source: `-026` msgs 0071-0079.
 - **Umbra and Mira / Art.** Umbra's debts: Mira ("Later") and Art (the padded arm). Umbra to Mira: "You don't get to use it" ("Shadelette", Phill's use). Source: `-026` msgs 0121-0124, 0159-0166.
 - **Phill and Umbra.** The preserved-books room ("Proud of you love"): she is angry but softened. Source: `-026` msgs 0171-0181.
+
+## Currentization — ALT-SYNC-20261102-082
+- **Sable and the four newcomers.** Eve, Art, Artemis and Mira meet Sable (Art and Alibi first; Eve mirrors head tilts; Mira passes inspection). Source: `TX-ASC-20261102-029` msgs 0005-0006.
+- **Caleb and Phill.** Caleb "tried to sue" Sable; Umbra tells him to sue Phill. Source: `-029` msgs 0007-0008.

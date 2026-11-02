@@ -822,3 +822,7 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 - **Phill stays the night with Art** (tonight). **Art's pottery** and Phill's mug. **Phill sends Art random "I love you" messages.**
 - **Umbra's revenge debts:** Mira and Art; her threat to rebuild Phill's course with all his crafting materials.
 - **Poker:** Phill told Art, Mira, Eve and Artemis that Jake, Caleb and Umbra ("especially Jake") are bad at poker.
+
+## Open threads — ALT-SYNC-20261102-082
+- **The story of Caleb trying to sue Sable** is about to be told to Eve, Art, Artemis and Mira (Caleb disputes Phill's version).
+- **Sable's 8,300 chips:** Umbra confirms Sable "currently owns" them (earlier thread: a joke or real funds; still unresolved).
