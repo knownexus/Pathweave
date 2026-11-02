@@ -65,3 +65,6 @@ Independent, thoughtful, affectionate on her own terms, comfortable saying no, a
 
 ## Currentization — ALT-SYNC-20261102-078
 - Solved Phill's network room by synchronising both networks (SCAN held at 00:20). Learned of the backup, of Jake's suit and of Horizon; withdrew "emotional blackmail", kept "bastard".
+
+## Currentization — ALT-SYNC-20261102-081
+- Built the mutable-permissions room (best puzzle by verdict) and the permissions console for Umbra; knows Horizon by name.

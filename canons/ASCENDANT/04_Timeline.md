@@ -1715,3 +1715,6 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 
 ## Night, continued — ALT-SYNC-20261102-078
 - Eve's SCAN holds (paused at 00:20); the backup is revealed; Phill reveals the Aegis AI to Art, Mira, Artemis and Eve; Jake names it Horizon. (`TX-ASC-20261102-012`)
+
+## Night, continued — ALT-SYNC-20261102-081
+- The rotating obstacle course finishes: Art's run (Alibi gift), Umbra's run (library, 3:07 left) and Phill's run (all seven sections in exactly two minutes). Debrief, Phill's rerun of Umbra's security room (2:18.74), and the poker reveal. Phill goes to stay the night with Art (checkpoint ALT-CP-20261102-034). (`TX-ASC-20261102-026`/`-027`)

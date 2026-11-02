@@ -61,3 +61,6 @@ Warm and affectionate but not soft-headed; practical about painful decisions, at
 
 ## Currentization — ALT-SYNC-20261102-076
 - Built the inverted-intent corridor (Phill's idea) and machine sections; carried by Phill much of the evening ("my good little elf", "good girl"); "sold" to Mira.
+
+## Currentization — ALT-SYNC-20261102-081
+- Gift from Phill: the Vex fox plush **Alibi** (recorded "I love you, Art"); cried, asked Phill to say it more and to send random messages; wants to try pottery (Phill's mug); Phill stays the night with her tonight.

@@ -392,3 +392,10 @@ Portrayal corrections the owner issued in play; the corrected version is control
 ## Corrections — ALT-SYNC-20261102-078
 - **Who knows about Jake's suit (owner, `TX-ASC-20261102-012` msg 0012):** Art, Mira, Artemis and Eve did not know about it; it was already a glove when they arrived. Earlier scene text where they discuss the armour (`TX-ASC-20261101-004`, `TX-ASC-20261102-011` 0007) is superseded by this ruling for their knowledge.
 - **Aegis AI name:** now Horizon (supersedes "unnamed", `ALT-SYNC-20261101-063`).
+
+## Corrections — ALT-SYNC-20261102-081
+- **Style (owner, `TX-ASC-20261102-026` msgs 0055, 0057, 0061):** stop the "I liked you better..." joke, the "good" followed by "better" exchange, and "there it is / there he is" reactions; vary phrasing naturally.
+- **Independent agency (owner, `-026` msg 0031):** characters may invent things Phill does not control (Jake's last creation: six vials of stabilised venom suspension, two nights ago, two given to Caleb).
+- **Cognitive threads (owner, `-026` msg 0189):** threads are established internal parallel cognition, not a System skill; they are permitted under a "no skills" rule. **Knowledge (owner, msg 0219):** other characters cannot know what Phill sees with them unless they have a reason; at most they guess what he is looking for.
+- **Books (owner, `-026` msg 0179):** Umbra did not individually sort hundreds of books in two minutes; she burned most in armfuls and sorted only those she recognised (entered with 5:42, left with about 3:50).
+- **Mira and Phill's speed (owner, `-026` msg 0203):** Mira does not know Phill's increased processing speed.

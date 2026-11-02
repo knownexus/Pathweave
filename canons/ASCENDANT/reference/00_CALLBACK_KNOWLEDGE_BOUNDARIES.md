@@ -119,3 +119,6 @@ Chunk references are `<number> <date>`: callback files `057`–`061` exist for b
 
 ## Addition — ALT-SYNC-20261102-078
 | Eve's SCAN, the backup, Horizon — `139 20261102` | All eight present. Art, Mira, Artemis and Eve learn of Jake's suit and Horizon only here (owner). The Academy does not know. |
+
+## Addition — ALT-SYNC-20261102-081
+| Art's Alibi, the preserved books, the course results, the poker reveal — `140`–`142 20261102` | All eight present in Phill's soul space. The recorded message is for Art alone. Mira does not know Phill's increased processing speed. The Academy does not know. |

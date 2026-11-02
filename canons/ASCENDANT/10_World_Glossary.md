@@ -585,3 +585,7 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 - **Press-and-hold rooms** — Phill's nested button rooms; the exit opens by pressing and holding the door itself. (`-007`)
 
 - **Horizon** — the Aegis's Suit AI, named by Jake ("Aegis is the suit. Horizon is you."); speaks in Phill's voice; Jake's AI companion. (`TX-ASC-20261102-012`)
+
+- **Alibi** — Art's large Vex fox plush (Phill's gift); squeezing a hidden spot plays a recorded telepathic "I love you, Art" in Phill's voice. (`TX-ASC-20261102-026`)
+- **Rotating obstacle course** — the soul-space dare game in which seven sections are built live for one runner; results and verdicts are in `06_Resolved_Threads.md`. (`-026`, `-027`)
+- **Shadelette** — Phill's spelling of Umbra's nickname Shadelet in play; Umbra tells Mira she may not use it. (`-026`)

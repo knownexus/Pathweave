@@ -816,3 +816,9 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 ## Open threads — ALT-SYNC-20261102-078
 - Eve's SCAN is resolved (see `06_`). Art, Umbra and Phill have not yet run; Art, Mira, Artemis and Eve are learning about Jake's Aegis and Horizon.
 - **Horizon:** Jake's AI companion; its voice is Phill's. Still open: Jake's testing, and whether Phill updates restriction levels.
+
+## Open threads — ALT-SYNC-20261102-081
+- Resolved: Art and Umbra have now run; Phill ran last (see `06_`).
+- **Phill stays the night with Art** (tonight). **Art's pottery** and Phill's mug. **Phill sends Art random "I love you" messages.**
+- **Umbra's revenge debts:** Mira and Art; her threat to rebuild Phill's course with all his crafting materials.
+- **Poker:** Phill told Art, Mira, Eve and Artemis that Jake, Caleb and Umbra ("especially Jake") are bad at poker.

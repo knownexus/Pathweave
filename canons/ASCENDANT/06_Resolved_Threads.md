@@ -345,3 +345,7 @@ Exact normalized package `TX-ASC-20261015-001` supplies the previously missing C
 ## ALT-SYNC-20261102-078
 - **Eve's run in Phill's network room:** solved by synchronising (not replacing) the two networks; SCAN held at 00:20. The backup is revealed. (`TX-ASC-20261102-012` 0008-0011)
 - **Name of the Aegis AI:** Jake named it **Horizon** (`-012` 0015). Supersedes "the AI has no name" in `08_Retcons_and_Corrections.md` (`ALT-SYNC-20261101-063`).
+
+## ALT-SYNC-20261102-081
+- **Obstacle-course dare game:** completed by all runners; Phill's full clear took two minutes; verdicts: best Eve's mutable-control room; worst Phill's press-and-hold room; hardest by Phill's view Umbra's security room (rerun without the lever 2:18.74). (`TX-ASC-20261102-026`/`-027`)
+- **Art's and Umbra's runs, and the post-mortem** promised earlier are done.

@@ -151,3 +151,6 @@ Umbra and Novi completed the facility exercise successfully; simulation injuries
 
 ## Currentization — ALT-SYNC-20261102-076
 - Won the tiny-Phill spoon dare; set the course rule that Phill may not personally become the machine; designed a joint poison garden with Phill, with a two-chair terrace for the two of them, to plant at the Court.
+
+## Currentization — ALT-SYNC-20261102-081
+- Cleared the course with 3:07 left (burned and sorted her books in the library; Phill preserved them); her debts to Mira and Art; guards "Shadelette" as Phill-only.
