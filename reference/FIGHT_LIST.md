@@ -198,5 +198,6 @@
 | FIGHT-ASC-0190 | Basic no-abilities spar: Phill vs. a Court operative | spar | Phill, one Court operative (unnamed) | TX-ASC-20261027-008 #0018 |
 | FIGHT-ASC-0191 | "Kill me": operatives' attempts on Phill | test | Phill vs a Court operative with a blade (others offered) | TX-ASC-20261027-008 #0066 |
 | FIGHT-ASC-0192 | Villy's graduated soul-pressure training of Phill | test | Villy (the Malefic Viper, applying non-destructive pressure), Phill | TX-ASC-20261027-010 #0033 |
+| FIGHT-ASC-0193 | Umbra vs. one hundred tiny Phills — Mira's wooden-spoon dare | other | Umbra (no skills or weapons; a wooden spoon) vs. one hundred simulated tiny Phills with tiny spoons | TX-ASC-20261102-006 #0030 |
 
-192 fights.
+193 fights.

@@ -161,6 +161,16 @@ High-value common-ancestry package:
 | 141 | `TX-ASC-20261102-003` | 2026-11-02 | Live capture CAP-ASC-20261102-000063 | 17 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
 | 142 | `TX-ASC-20261102-004` | 2026-11-02 | Live capture CAP-ASC-20261102-000064 | 18 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
 | 143 | `TX-ASC-20261102-005` | 2026-11-02 | Live capture CAP-ASC-20261102-000065 | 18 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
+| 144 | `TX-ASC-20261102-006` | 2026-11-02 | Show session card | 141 retained messages in 2 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 145 | `TX-ASC-20261102-007` | 2026-11-02 | Show session card | 218 retained messages in 2 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 146 | `TX-ASC-20261102-008` | 2026-11-02 | Show session card | 21 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 147 | `TX-ASC-20261102-009` | 2026-11-02 | Pathweave Status | 141 retained messages in 2 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 148 | `TX-ASC-20261102-010` | 2026-11-02 | Pathweave Status | 17 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 149 | `TX-ASC-20261102-011` | 2026-11-02 | Pathweave Activation | 58 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+
+Latest exact source (indexed by `ALT-SYNC-20261102-076`): the owner export "Show session card" (2026-11-02T13:39:21Z, three parts, 380 messages) is packaged as `TX-ASC-20261102-006` (export msgs 0001–0141), `-007` (0142–0359) and `-008` (0360–0380); the raw parts are kept in `transcript_archive/source_imports/2026-11-02/`. It runs continuously from `[[start]]` after `ALT-CP-20261101-032` to the `ALT-CP-20261102-033` endpoint. It contains the text of live captures CAP-000062–000065 (`TX-ASC-20261102-002`–`-005`), but not CAP-000061's single message, and is the only exact source for export msgs 0001–0286, 0310 and 0362–0380. Callback chunks `135`–`137`; the capture-to-export mapping table is in chunk `137`.
+
+Further exports (indexed by `ALT-SYNC-20261102-077`, chunk `138`): "Pathweave Status" re-export `TX-ASC-20261102-009`/`-010` (155 of 158 messages duplicate `TX-ASC-20261101-003`/`-004`) and "Pathweave Activation" `TX-ASC-20261102-011` (58 messages). `-011` repairs `GAP-ASC-20261101-001` and `-002` and runs 6 messages past the `TX-ASC-20261102-008` endpoint.
 
 Recovered exact source, packaged as `TX-ASC-20261019-026`: `transcript_archive/source_imports/2026-10-19/README_Write_Academy_Boundaries_Part12_to_Part13.md` records the owner-supplied `Write Academy Boundaries` export that bridges Parts 12→13 and supplies the substantive literal span tracked by `GAP-ASC-20261019-001`.
 

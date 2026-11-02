@@ -2,12 +2,13 @@
 
 **BRANCH GUARD:** ASCENDANT persistent canon only. Never use this state to update ROOT.
 
-**Current checkpoint:** ALT-CP-20261101-032 — soul-space workshop — Troublebug tested and [Inheritance Without Possession] shared
-**Latest sync attempt:** `ALT-SYNC-20261101-075` — `PARTIAL` (the B-grade Race/Bloodline/rarity-audit source is recovered exactly and `[Crafter of Unbound Worth]`'s exact per-level growth has now been re-grounded from the prior-session transcript/repo; live PENDING authority is corrected, while long-term stat/mechanics/crafting/mirror promotion and aggregate numerical reconciliation remain pending)  
+**Current checkpoint:** ALT-CP-20261102-033 — Phill's soul space — rotating obstacle-course dare game; Eve in Phill's network-synchronisation room
+**Latest sync attempt:** `ALT-SYNC-20261102-077` — `PARTIAL` (further exports indexed, two gaps repaired, endpoint advanced; the CP032 B-grade mechanical bundle still awaits stat-sheet reconciliation)  
 **Last complete safe-canon sync:** `ALT-SYNC-20261022-033`  
-**Saved endpoint:** ALT-CP-20261101-032.  
-**Scene status:** paused OOC by `[[sync]]`; do not advance the story as part of maintenance.  
-**Transcript capture:** the present endpoint tail remains preserved in `CAP-ASC-20261101-000059` at commit `675f8ca8a7aa9ad2122ea9dc7ab8d2a347f8d044`; its start coverage is **UNKNOWN** and is tracked by `GAP-ASC-20261101-001`. The earlier exact craft is in `CAP-ASC-20261101-000057` / `TX-ASC-20261101-005`; bow testing/name continuation is in `CAP-ASC-20261101-000058`. The previously missing B-grade Race/Bloodline/rarity-audit span is now preserved exactly in targeted repair capture `CAP-ASC-20261101-000060` and package `TX-ASC-20261101-008`; that capture is **PARTIAL only with respect to branched-chat text before its first supplied exact message**, tracked separately by `GAP-ASC-20261101-002`. Its supplied evolution/audit span is exact. Never reconstruct wording outside verified capture boundaries.
+**Saved endpoint:** ALT-CP-20261102-033.  
+**Scene status:** paused for maintenance; do not advance the story as part of maintenance.  
+**Transcript source:** owner exports `TX-ASC-20261102-006`–`-008` (the dare game) and `-011` (Activation; repairs `GAP-ASC-20261101-001`/`-002` and runs 6 messages past `-008`; endpoint = `-011` msg 0058); chunks `135`–`138`.  
+**Rotation note:** the exact CP032 state is in `state_archive/00_CURRENT_STATE_THROUGH_ALT-CP-20261101-032.md`.
 
 ## Names — read before writing any Academy scene
 
@@ -25,39 +26,39 @@ The four covers are the same people, not new characters. Each cover has its own 
 - **"Umby"** is Phill's established private nickname for Umbra.
 - **Sable** is Phill's shadow-fox creation and Umbra's companion. Sable remains Jake Thayne's passenger from the carriage dare.
 
-## Exact present endpoint — ALT-CP-20261101-032
+## Exact present endpoint — ALT-CP-20261102-033
 
-**When/where:** late night of the day after the Court day; Phill's soul-space workshop/range.
+**When/where:** still the late night of the day after the Court day; a simulated obstacle-course chamber in Phill's soul space (continuing from the workshop/range).
 
-**Who:** Phill, Umbra, Jake Thayne, Caleb Thayne, Eve/Nevermore, Artemis, Mira, Art.
+**Who:** Phill, Umbra, Jake Thayne, Caleb Thayne, Eve (localised Nevermore form), Artemis, Mira, Art. Private soul space: real names in dialogue.
 
-Present: Phill, Umbra, Jake Thayne, Caleb, Eve in a localized Nevermore form, Artemis, Mira and Art. This is private soul-space, so use real names rather than Academy covers in dialogue.
+### Dare game and obstacle course
 
-### Immediate live sequence
+- Mira, Art, Artemis and Eve have joined the dare game. Turn order after the redraw: **Mira → Umbra → Artemis → Caleb → Phill → Art → Jake → Eve**. Mira dared Umbra (one hundred tiny Phills, wooden spoon; Umbra won). Umbra dared Artemis to cross an obstacle course. Phill can simulate anything here with no chance of permanent injury.
+- The course is now a rotating game: one runner, seven sections built live by the others (no skills, weapons or divine authority; every section physically possible; nothing changed once the runner commits; ten minutes; the timer pauses between sections; ring the bell).
+- Results: **Artemis** rang the bell at 00:00; **Phill** ran only his cube (1:43); **Jake** 00:51 left; **Mira** 00:31 left; **Caleb failed** in Phill's press-and-hold room. **Eve is in the last room.** Art and Umbra have not run; Phill runs last, against rooms designed "for him".
+- A post-mortem is promised at the end: worst and best final room, and which designer they hate most (Caleb: Phill leads).
 
-- The repaired exact evolution source (`CAP-ASC-20261101-000060` / `TX-ASC-20261101-008`) establishes Phill's Race as **[Human (B)] — Level 350**. Phill explicitly corrected the racial progression rule in-session: Race level increases to the average of Class and Profession; with both at 350 during the evolution, Race reconciled to 350 and evolved from Human (C) to Human (B).
-- Human (B) base racial growth is **+54 all stats and +135 Free Points per Race level**. Phill selected **[Adaptive Spirit of Man] (Unique)** and **[Curious Spirit of Man] (Unique)**. Adaptive specializes Endurance/Vitality/Agility, grants **+10%** to those three attributes, and makes genuine lived exposure more productive for future adaptation; Curious specializes Perception/Intelligence/Willpower, grants **+10%** to those three attributes, and rewards genuine investigation/understanding. Each establishes **+15** B-grade racial growth per level to its three specialized attributes, **+10** retroactive C-grade growth per level, and **+5** retroactive earlier-grade growth per level. There is no specialization overlap.
-- Phill received ordinary **[Evolution (B)]**, granting **+1,800 all stats**. **Perfect Evolution (B) was explicitly not granted.** The exact aggregate post-evolution numerical attribute table is still unreconciled; do not replace the explicit stat-sheet totals by independently applying these deltas.
-- **[Sovereign of the Hunt]** retained its name and Unique Bloodline status but evolved at B-grade. Adaptations earned through genuine lived exposure may leave dormant adaptive imprints; sufficiently analogous later problems can reactivate compatible imprints faster, and mutually compatible earned imprints may combine. Understanding improves adaptation precision but does not replace exposure; truly novel threats remain novel. The Bloodline does not copy foreign abilities, manufacture unsupported immunities, or guarantee survival/adaptation before death. The source explicitly distinguishes this from [The Hunter's Answer] and recognizes separate synergy with both new Human racial skills.
-- The B-grade skill-rarity audit preserved functionality while reducing **[Arrow of Desolation] Legendary → Ancient**, **[Fangs of Desolation] Legendary → Ancient**, **[Relentless Hunt] Legendary → Ancient**, and **[Perfect Harvest of Worthy Prey] Ancient → Epic**. Other Class/Profession skills explicitly listed in the audit retained their displayed rarities. The later successor-bow craft subsequently evolved [Perfect Harvest of Worthy Prey] from Epic into Sacred [Inheritance Without Possession].
-- Phill's B-grade Profession is **[Crafter of Unbound Worth]**. Its exact prior-session evolution option is already present in the repo and establishes per-level growth as **+150 Wisdom, +145 Intelligence, +135 Willpower, +115 Perception, +70 Toughness, +55 Strength, +50 Free Points — 720 total**. After the successor-bow craft, Phill OOC-corrected that he gained his **first new Profession level**, putting the Profession at **Level 351**. These per-level gains are established; aggregate current numerical stats remain unreconciled in `02_Phill_Stat_Sheet.md` and must not be silently recalculated.
-- `[Perfect Harvest of Worthy Prey]` had been corrected by the earlier rarity audit to **Epic**. During the successor-bow craft it evolved **Epic → Sacred [Inheritance Without Possession]** by guiding a separable legacy directly from the damaged old bow into a compatible successor without first possessing it.
-- `[Inheritance Without Possession]` preserves transferable qualities/principles/affinities/Record-bearing truths/developmental tendencies/unresolved purpose only where they are genuinely separable and compatible. It does **not** copy souls, Paths, skills, identities, ownership, authority, relationships or other inseparable/exclusive Records; it creates neither consent nor compatibility and cannot preserve what no longer exists.
-- The transferred legacy was **Proven Continuity Through Remaking**: authentic continuity can survive genuine repair/reforge/component replacement/development without being anchored to original form. The successor inherits that precedent, not the old bow's identity, hunts, ownership or bearer relationship. The damaged old Mythical bow remains intact, badly damaged, and itself.
-- Phill created a distinct **Sacred, B-grade successor hunting bow** from remaining carapace and silk of the same spider-like Unique Lifeform as the original bow. Phill subsequently named the new bow **Troublebug**. This is separate from Umbra's dare nickname "Troublebug" for Phill.
-- Troublebug's identified traits are **Inherited Legacy — Proven Continuity Through Remaking**, **Living Tension Architecture**, **Separated Conduction**, and **Path-Open Attunement**. It is built for Phill's extreme draw, Shadow/Desolation use and bow/paired-blade transitions, but generates neither affinity and copies no Class skill.
-- Shadow test: the bow's draw was significantly heavier than Phill's old bow and still required genuine effort at his 60k+ effective Strength; it routed supplied Shadow with little visible bleed, reduced informational disturbance, released cleanly, and drove the disposable Shadow arrow through the target into the reinforced backstop without structural damage to the bow.
-- Desolation test: Phill repaired the soul-space target, formed another generic arrow and threaded Desolation into it. Troublebug routed the destructive pressure through its dedicated conduction path; the shot produced a narrow deep channel and local grey-black crumbling rather than the Shadow shot's broad physical throw. The bow did not crack or continue being eaten by residual Desolation; the residue drained from the conduction route with only faint after-vibration.
-- After the tests, Phill grinned and told the group he had upgraded "that stupid epic skill," OOC clarified the first new Profession level, and shared the new skill description. The group read and discussed the Sacred skill. The last spoken line before `[[sync]]` was Jake: **“Epic to Sacred is a hell of an upgrade for a skill you were calling stupid.”**
+### Live sequence at the pause
 
-### Mechanical synchronization boundary
+- Eve cleared the sections by Artemis, Jake, Mira, Art, Caleb and Umbra and is in **Phill's final room**: a computer lab with two large orbs (a neat network and a tangled one) and a control panel reading "UNSYNCRONISED NETWORKS DETECTED. PLEASE RESOLVE. TIME UNTIL STRUCTURAL COLLAPSE". RESET, or SCAN while the networks are wrong, resets the room.
+- Phill told her it is **one functional AI, part of it unstable: "Try not to kill it."** Hidden from Eve: a backup system under the unit prevents true harm; and the correct state is **an intermediate configuration where both networks align** (neither starting state).
+- After one failed SCAN Eve concluded the messy network was the reference; Phill's "Would 'i' do that?" led her to infer some safety layer (she does not know the backup).
+- Then (`TX-ASC-20261102-011` 0053-0058): Phill said it was a lapse in her judgement, not his; at 01:15 he told her the AI is "the closest thing here to your Kin" and she was doing it wrong. Eve realised the task is to **synchronise, not replace**, altered both networks toward each other until they matched, and **pressed SCAN at 00:21** ("If this resets, I'm throwing you into your own course."). **No result has been shown.**
 
-The previously missing B-grade Race/Bloodline/rarity-audit span is now exact-source backed by `CAP-ASC-20261101-000060` / `TX-ASC-20261101-008`. The second stale blocker from `ALT-SYNC-20261101-074` is also repaired: `TX-ASC-20261101-004` and the existing Profession-option data establish `[Crafter of Unbound Worth]`'s exact +720-per-level distribution listed above. Long-term authoritative files are not yet fully promoted, so these newer PENDING facts override their stale rows only for the exact changed facts. The explicit aggregate stat table in `02_Phill_Stat_Sheet.md` remains controlling until deliberately reconciled; do not infer a replacement total by arithmetic. `GAP-ASC-20261101-001` remains open for the separate CAP57→CAP59 literal transcript boundary.
+### Soul-space features now standing
+
+- Phill's garden (a winding path, flowers, a fox family, a pond with fish and ducks, butterflies) stays in his soul space. Beside it is the joint poison garden Phill and Umbra designed, with a two-chair stone terrace that is theirs. They plan to plant a real version at the Court.
+- Phill's training cube is upgraded with the causal understanding he lacked when Mira ran it.
+
+## Mechanical synchronization boundary
+
+Still PENDING, not yet in long-term authority (ledger `ALT-CP-20261101-032`, `ALT-INDEX-20261101-014`, `ALT-SYNC-20261101-074`/`-075`): Human (B) 350 with [Adaptive Spirit of Man] and [Curious Spirit of Man]; [Evolution (B)]; the evolved [Sovereign of the Hunt]; the B-grade rarity audit; [Crafter of Unbound Worth] Level 351 and its +720-per-level growth; Sacred [Inheritance Without Possession]; the Sacred B-grade bow Troublebug. These PENDING facts override stale stat-sheet rows only for the exact facts they change. The explicit aggregate table in `02_Phill_Stat_Sheet.md` controls until it is deliberately reconciled; do not infer replacement totals by arithmetic. Troublebug is in Phill's possession; the old Mythical bow remains intact and damaged. Mira is still 349/349/349 and waiting for [The Living Hunt] to feel finished before she evolves.
 
 ## Memory state
 
 - Phill, Umbra and Caleb: factual/autobiographical memory restored; combat experiential memories remain sealed.
-- Jake Thayne's Academy seal was removed by Phill with Jake's approval when he put on the Aegis.
+- Jake Thayne's Academy seal was removed by Phill with Jake's approval when he put on the Aegis. Jake means to re-seal his combat experience before they go back, then take it off again for his fight with Phill.
 - The Aegis AI is still unnamed; Jake will be prompted to name it when next activated.
 
 ## Commitments (tomorrow)
@@ -68,9 +69,10 @@ The previously missing B-grade Race/Bloodline/rarity-audit span is now exact-sou
 - Phill teaches Varun's class using the Kobayashi Maru assessment.
 - Vex Inc. Court proposal.
 - Reverse biscuit dare.
-- Phill/Jake fight after unsealing combat experience.
 - Matching pajamas.
 - Villy's timeout box.
+
+The **Phill/Jake fight** is agreed for once Jake's combat seal is off, but **no date is set**: Jake admitted he made up "tomorrow".
 
 ## Open threads
 
@@ -79,15 +81,15 @@ The previously missing B-grade Race/Bloodline/rarity-audit span is now exact-sou
 - **Phill and Arthur:** Arthur's containment/decoy and contingency remain active; Umbra, Jake and Caleb want no repeat meetings until better understood.
 - **Academy:** sparring tournament Saturday 7 November (registration closes Wednesday 4 November); Tessa; old-courtyard markings; kitchen-coordinator approval; Lysa's attraction to Jake (canon; unacknowledged); Adrian Vale.
 - Revenge coalitions against Phill: **Mira + Novi** and **Art + Artemis**; Irish-dance date; recurring cuddle appointment.
-- **Mechanical reconciliation:** current post-Level-351 aggregate stat reconciliation; full long-term promotion of the repaired Race/Bloodline/audit facts, established `[Crafter of Unbound Worth]` per-level growth, Sacred `[Inheritance Without Possession]`, and Troublebug into stat/mechanics/crafting authority and mirrors. The earlier Race/Bloodline source and Profession per-level distribution are no longer missing.
+- **Court poison garden** with Umbra (from the soul-space design).
+- **Mechanical reconciliation:** see the boundary above.
 
 ## Still-open maintenance boundaries
 
 - Historical coverage repairs remain unresolved unless an exact authorized source repairs them; never reconstruct missing literal wording.
-- `GAP-ASC-20261101-001` remains open for the unverified CAP57→CAP59 visible-tail boundary. A verified partial/unknown capture protects its exact span but does not prove the earlier boundary.
-- `GAP-ASC-20261101-002` records only the unknown branched-chat text before the first exact message supplied to targeted repair capture CAP60. It does **not** invalidate the exact B-grade evolution/audit messages preserved inside CAP60/TX008.
-- The earlier B-grade Race/Bloodline span is now recovered exactly in `CAP-ASC-20261101-000060` / `TX-ASC-20261101-008`; use that source rather than generated summaries.
+- `GAP-ASC-20261101-001` and `-002` are RESOLVED by `TX-ASC-20261102-011`.
+- Semantic-index backlog: `TX-ASC-20261101-006`–`-008` (CAP58–CAP60) remain `pending`; `-011` covers their content.
 
 ## Resume instruction
 
-Resume in Phill's soul-space workshop immediately after Jake's line about the Epic→Sacred upgrade. `[[sync]]` is OOC only and did not advance the scene. Troublebug is in Phill's possession; the old bow remains intact and damaged. Do not recap unless asked.
+Resume in Phill's soul space with Eve having just pressed SCAN at 00:21 with the two networks converged; the outcome is not yet narrated. She now suspects a safety layer and knows the AI is "closest to her Kin", but not the backup system. Do not recap unless asked.

@@ -801,3 +801,14 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 - **Phill's Race evolution** (not yet triggered).
 - **A bounded interface with Eve** (terms to define together).
 - **Aegis follow-ups:** Jake's testing; the AI's name; Phill may update restriction levels.
+
+## Open threads — ALT-SYNC-20261102-076
+- **Eve's run in Phill's network room:** 01:31 left. She believes the messy network is the reference; the true solution is an intermediate state where both align; a backup she does not know about protects the AI.
+- **Remaining runs:** Art and Umbra have not run; Phill runs last, against rooms designed "for him".
+- **Obstacle-course post-mortem:** worst and best final room, and which designer they hate most.
+- **Court poison garden:** Phill and Umbra plan to plant a real version of their joint design at the Court, including her two-chair corner.
+- **Phill/Jake fight:** agreed for once Jake's combat seal is off; no date set (Jake made up "tomorrow"). Jake means to re-seal his combat experience before they go back.
+- **Mira's evolution:** still waiting for [The Living Hunt] to feel finished.
+
+## Open threads — ALT-SYNC-20261102-077
+- **Eve's SCAN** at 00:21 with both networks converged: result not yet narrated. She knows the AI is "closest to her Kin"; the backup is still hidden from her.

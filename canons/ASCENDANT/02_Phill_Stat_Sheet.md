@@ -4,6 +4,8 @@
 
 **Use this file:** Part A is a one-page current reference (read this first). Section 1 is the full current mechanical state. Section 2 holds the later addenda; the older chronological log is in `reference/Phill_Stat_Sheet_History.md`. If a number in Part A and a number elsewhere disagree, Part A and §1.2 are current; older figures are marked historical.
 
+**Sync status:** last complete safe-canon sync `ALT-SYNC-20261022-033`. Later syncs through `ALT-SYNC-20261102-076` are PARTIAL: the B-grade Race/Bloodline/audit, [Crafter of Unbound Worth] 351, [Inheritance Without Possession] and Troublebug facts are PENDING in the ledger (`ALT-CP-20261101-032`) and are not yet reconciled into this sheet.
+
 ## Part A — Quick reference (current)
 
 ### A1. Levels and identity

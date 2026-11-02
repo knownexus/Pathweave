@@ -52,3 +52,6 @@ Natural, informal, dry/playful, affectionate without automatic agreement. She ha
 ## Currentization — ALT-SYNC-20261022-030
 - Has seen Phill's shadow armour and knows his armour can phase (the phasing armour worn underneath). Challenged him to a circle-boundary boss fight and conceded after his shadow foxes distracted her ("I object to the methodology").
 - Has met Fen and Jen (shadow foxes, "sentient pieces of your shadow" in her words) and knows their mother is Nora. This Fen is not Artemis's fox companion Fen.
+
+## Currentization — ALT-SYNC-20261102-076
+- Still 349 in all three, waiting for [The Living Hunt] to feel finished. Recognised Phill's training cube; finished the course with 00:31 left after the "don't appreciate the scenery" garden; kept the fox's flower.
