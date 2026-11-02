@@ -3,16 +3,16 @@
 schema: pathweave-live-capture-manifest/v2
 canon: ASCENDANT
 capture_root: canons/ASCENDANT/transcripts/live/captures
-next_sequence: 77
-total_captures: 40
-total_messages: 684
+next_sequence: 78
+total_captures: 41
+total_messages: 714
 last_capture:
-  id: CAP-ASC-20261102-000076
-  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261102-000076.md
-  sha256: db37f6f459cd59912467ee924b6d03c6549949a42593b764700c6a149b0e9557
-  message_count: 16
-  overlap_with_previous: 2
+  id: CAP-ASC-20261102-000077
+  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261102-000077.md
+  sha256: 84c4e70484b64abd01d30d942f6902ea6ccaa605f26b42d4ffc3066c4c4fa3b6
+  message_count: 31
+  overlap_with_previous: 1
 last_message:
   role: USER
-  starts: "Go for it love *i watch the designing carefully*"
-  ends: "Go for it love *i watch the designing carefully*"
+  starts: "Well, this one is for you my love. *i smile* *i dash to the levers and and start on the 3rd option. Universal control*"
+  ends: "Well, this one is for you my love. *i smile* *i dash to the levers and and start on the 3rd option. Universal control*"
