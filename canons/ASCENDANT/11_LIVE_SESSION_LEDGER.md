@@ -11,11 +11,11 @@
 - Parent fork: ROOT (legacy `MAIN`) at `CP-20261002-004 / SYNC-20261002-003`
 - Last checkpoint ID: `ALT-CP-20261102-033`
 - Last successful **complete** safe-canon sync ID: `ALT-SYNC-20261022-033`
-- Latest sync attempt: `ALT-SYNC-20261102-076` (`PARTIAL — owner export TX-ASC-20261102-006..008 imported and indexed; CP033 promoted; the CP032 B-grade mechanics/crafting/mirror promotion and aggregate stat reconciliation remain pending`)
+- Latest sync attempt: `ALT-SYNC-20261102-077` (`PARTIAL — exports TX-ASC-20261102-006..011 indexed; GAP-001/-002 repaired; the CP032 B-grade mechanics/crafting/mirror promotion and aggregate stat reconciliation remain pending`)
 - Next checkpoint sequence: `034`
 - Pending/PARTIAL ASCENDANT checkpoints: `2` (`ALT-CP-20261031-031`, `ALT-CP-20261101-032`)
-- Pending named coverage-repair items tracked here: `12`
-- Pending named coverage repairs: `ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVERAGE-REPAIR-20261007-002`, `ALT-COVERAGE-REPAIR-20261011-005`, `ALT-COVERAGE-REPAIR-20261018-010`, `ALT-COVERAGE-REPAIR-20261018-011`, `ALT-COVERAGE-REPAIR-20261018-012`, `ALT-COVERAGE-REPAIR-20261019-013`, `ALT-COVERAGE-REPAIR-20261019-014`, `ALT-COVERAGE-REPAIR-20261021-015`, `ALT-COVERAGE-REPAIR-20261022-016`, `ALT-COVERAGE-REPAIR-20261101-017`, `ALT-COVERAGE-REPAIR-20261101-018`.
+- Pending named coverage-repair items tracked here: `10`
+- Pending named coverage repairs: `ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVERAGE-REPAIR-20261007-002`, `ALT-COVERAGE-REPAIR-20261011-005`, `ALT-COVERAGE-REPAIR-20261018-010`, `ALT-COVERAGE-REPAIR-20261018-011`, `ALT-COVERAGE-REPAIR-20261018-012`, `ALT-COVERAGE-REPAIR-20261019-013`, `ALT-COVERAGE-REPAIR-20261019-014`, `ALT-COVERAGE-REPAIR-20261021-015`, `ALT-COVERAGE-REPAIR-20261022-016`.
 
 ## Durable prior boundary
 - `ALT-CP-20261022-030 / ALT-SYNC-20261022-033` remains the last fully merged safe-canon checkpoint/sync.
@@ -61,12 +61,12 @@ The missing literal span includes room-number/room-inspection, nearby trainee in
 `TX-ASC-20261020-006` opens mid-fight. Only an exact later export may repair the opening/body of the fight.
 
 ### ALT-COVERAGE-REPAIR-20261101-017 — CAP57→CAP59 boundary unavailable after chat compaction
-**Status:** `PENDING`.  
+**Status:** `RESOLVED` by `TX-ASC-20261102-011` (`ALT-SYNC-20261102-077`).  
 **Structured gap:** `GAP-ASC-20261101-001`.
 `CAP-ASC-20261101-000059` was created from the earliest exact retained visible turn after the prior CAP57 boundary receipt/messages were no longer available in chat context. The captured span is exact, but start coverage is UNKNOWN. Never reconstruct any intervening wording from summaries.
 
 ### ALT-COVERAGE-REPAIR-20261101-018 — targeted branch-repair capture starts after unknown earlier branch text
-**Status:** `PENDING` for literal pre-start coverage only.  
+**Status:** `RESOLVED` by `TX-ASC-20261102-011` (`ALT-SYNC-20261102-077`).  
 **Structured gap:** `GAP-ASC-20261101-002`.
 `CAP-ASC-20261101-000060` / `TX-ASC-20261101-008` is a targeted exact-source repair supplied from a branched chat. Its first retained message is exact and the 11-message evolution/audit span is authoritative; the capture does not claim complete coverage of any earlier text in that branch before its first supplied message. This gap concerns only that unknown pre-start branch text and does not invalidate the recovered B-grade source.
 
@@ -202,3 +202,14 @@ The older pending coverage repairs `ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVE
 **Actions:** export imported as `TX-ASC-20261102-006`–`-008` (preceding commit); `TX-ASC-20261102-001`–`-008` indexed (chunks `135`–`137`; capture mapping in `137`) and marked done; `FIGHT-ASC-0193` added; CP033 promoted to `01`, `03`, `04`, `05`, `08`, `09`, `10`, provenance references and mirrors; `00_CURRENT_STATE.md` rotated (prior state in `state_archive/00_CURRENT_STATE_THROUGH_ALT-CP-20261101-032.md`); the last-complete-sync reference restored near the top of `02_Phill_Stat_Sheet.md` (pushed past the validator's 5,000-byte window by Part A, `ALT-SYNC-20261101-068`; no stat changed).
 
 **Left PENDING:** `ALT-CP-20261031-031`; `ALT-INDEX-20261101-014` and the CP032 mechanical/crafting promotion (the reason this sync is PARTIAL); all coverage repairs incl. `GAP-ASC-20261101-001`/`-002`; index backlog `TX-ASC-20261101-006`–`-008`.
+
+---
+
+## ALT-SYNC-20261102-077 — further exports, gap repairs, endpoint advance
+**Status:** PARTIAL; no story advancement.
+
+**Actions:** imported `TX-ASC-20261102-009`/`-010` ("Pathweave Status" re-export; 155 of 158 messages duplicate `TX-ASC-20261101-003`/`-004`) and `-011` ("Pathweave Activation"); indexed (chunk `138`); `GAP-ASC-20261101-001`/`-002` resolved by `-011` (coverage repairs `-017`/`-018`).
+
+**Endpoint advance (CP033, not a new checkpoint):** `-011` msgs 0053-0058 run 6 messages past `-008`. Phill: it was a lapse in her judgement, not his; at 01:15 the AI is "the closest thing here to your Kin"; Eve realises the task is to synchronise, converges both networks and presses SCAN at 00:21. No result shown. Eve still does not know the backup. | targets: `00_CURRENT_STATE.md`, `05_Open_Threads_and_Unfinished_Business.md`
+
+**Left PENDING:** as `ALT-SYNC-20261102-076`, minus the two repaired gaps.

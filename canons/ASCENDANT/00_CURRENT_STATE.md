@@ -3,11 +3,11 @@
 **BRANCH GUARD:** ASCENDANT persistent canon only. Never use this state to update ROOT.
 
 **Current checkpoint:** ALT-CP-20261102-033 — Phill's soul space — rotating obstacle-course dare game; Eve in Phill's network-synchronisation room
-**Latest sync attempt:** `ALT-SYNC-20261102-076` — `PARTIAL` (owner export imported as `TX-ASC-20261102-006`–`-008`, indexed and promoted as CP033; the CP032 B-grade mechanical bundle still awaits stat-sheet reconciliation)  
+**Latest sync attempt:** `ALT-SYNC-20261102-077` — `PARTIAL` (further exports indexed, two gaps repaired, endpoint advanced; the CP032 B-grade mechanical bundle still awaits stat-sheet reconciliation)  
 **Last complete safe-canon sync:** `ALT-SYNC-20261022-033`  
 **Saved endpoint:** ALT-CP-20261102-033.  
 **Scene status:** paused for maintenance; do not advance the story as part of maintenance.  
-**Transcript source:** owner export `TX-ASC-20261102-006`–`-008` (exact, continuous from `[[start]]`; endpoint = `-008` msg 0021; contains CAP-000062–065); chunks `135`–`137`.  
+**Transcript source:** owner exports `TX-ASC-20261102-006`–`-008` (the dare game) and `-011` (Activation; repairs `GAP-ASC-20261101-001`/`-002` and runs 6 messages past `-008`; endpoint = `-011` msg 0058); chunks `135`–`138`.  
 **Rotation note:** the exact CP032 state is in `state_archive/00_CURRENT_STATE_THROUGH_ALT-CP-20261101-032.md`.
 
 ## Names — read before writing any Academy scene
@@ -36,15 +36,15 @@ The four covers are the same people, not new characters. Each cover has its own 
 
 - Mira, Art, Artemis and Eve have joined the dare game. Turn order after the redraw: **Mira → Umbra → Artemis → Caleb → Phill → Art → Jake → Eve**. Mira dared Umbra (one hundred tiny Phills, wooden spoon; Umbra won). Umbra dared Artemis to cross an obstacle course. Phill can simulate anything here with no chance of permanent injury.
 - The course is now a rotating game: one runner, seven sections built live by the others (no skills, weapons or divine authority; every section physically possible; nothing changed once the runner commits; ten minutes; the timer pauses between sections; ring the bell).
-- Results: **Artemis** rang the bell at 00:00; **Phill** ran only his cube (1:43); **Jake** 00:51 left; **Mira** 00:31 left; **Caleb failed** in Phill's press-and-hold room. **Eve is mid-run.** Art and Umbra have not run; Phill runs last, against rooms designed "for him".
+- Results: **Artemis** rang the bell at 00:00; **Phill** ran only his cube (1:43); **Jake** 00:51 left; **Mira** 00:31 left; **Caleb failed** in Phill's press-and-hold room. **Eve is in the last room.** Art and Umbra have not run; Phill runs last, against rooms designed "for him".
 - A post-mortem is promised at the end: worst and best final room, and which designer they hate most (Caleb: Phill leads).
 
 ### Live sequence at the pause
 
-- Eve has cleared the sections by Artemis, Jake, Mira, Art, Caleb and Umbra and is in **Phill's final room**: a computer lab with two large orbs (a neat network and a tangled one) and a control panel reading "UNSYNCRONISED NETWORKS DETECTED. PLEASE RESOLVE. TIME UNTIL STRUCTURAL COLLAPSE". RESET, or SCAN while the networks are wrong, resets the room.
+- Eve cleared the sections by Artemis, Jake, Mira, Art, Caleb and Umbra and is in **Phill's final room**: a computer lab with two large orbs (a neat network and a tangled one) and a control panel reading "UNSYNCRONISED NETWORKS DETECTED. PLEASE RESOLVE. TIME UNTIL STRUCTURAL COLLAPSE". RESET, or SCAN while the networks are wrong, resets the room.
 - Phill told her it is **one functional AI, part of it unstable: "Try not to kill it."** Hidden from Eve: a backup system under the unit prevents true harm; and the correct state is **an intermediate configuration where both networks align** (neither starting state).
-- Eve's current belief: after one failed SCAN she concluded the messy network is the reference, and she is converting the clean one toward it. OOC changes to the hidden truth did not change her belief.
-- Phill asked, "Would 'i' do that?" Eve concluded he would not stake a sapient AI's life on a dare, so some safety layer must exist (she does not know what it is), and she is now less afraid to experiment. **Her timer: 01:31.** Last line, Eve: "You asshole. I've been doing brain surgery with oven mitts because I trusted the threat display."
+- After one failed SCAN Eve concluded the messy network was the reference; Phill's "Would 'i' do that?" led her to infer some safety layer (she does not know the backup).
+- Then (`TX-ASC-20261102-011` 0053-0058): Phill said it was a lapse in her judgement, not his; at 01:15 he told her the AI is "the closest thing here to your Kin" and she was doing it wrong. Eve realised the task is to **synchronise, not replace**, altered both networks toward each other until they matched, and **pressed SCAN at 00:21** ("If this resets, I'm throwing you into your own course."). **No result has been shown.**
 
 ### Soul-space features now standing
 
@@ -87,9 +87,9 @@ The **Phill/Jake fight** is agreed for once Jake's combat seal is off, but **no 
 ## Still-open maintenance boundaries
 
 - Historical coverage repairs remain unresolved unless an exact authorized source repairs them; never reconstruct missing literal wording.
-- `GAP-ASC-20261101-001` (unverified CAP57→CAP59 boundary) and `GAP-ASC-20261101-002` (CAP60's unknown pre-start branch text) remain open. The new export starts in a new chat and repairs neither.
-- Semantic-index backlog: `TX-ASC-20261101-006`–`-008` (CAP58–CAP60) remain `pending`.
+- `GAP-ASC-20261101-001` and `-002` are RESOLVED by `TX-ASC-20261102-011`.
+- Semantic-index backlog: `TX-ASC-20261101-006`–`-008` (CAP58–CAP60) remain `pending`; `-011` covers their content.
 
 ## Resume instruction
 
-Resume in Phill's soul space with Eve at the network panel, 01:31 on her timer, immediately after her "oven mitts" line. She believes the messy network is the reference and that some safety layer exists; she knows neither the backup system nor the true intermediate solution. Do not recap unless asked.
+Resume in Phill's soul space with Eve having just pressed SCAN at 00:21 with the two networks converged; the outcome is not yet narrated. She now suspects a safety layer and knows the AI is "closest to her Kin", but not the backup system. Do not recap unless asked.

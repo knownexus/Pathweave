@@ -34,6 +34,6 @@ TX-ASC-20261102-007 messages 0146-0218 (shard-002; export ordinal = package ordi
 | CAP-ASC-20261102-000065 / TX-ASC-20261102-005 | 0344 (tail only)-0361 | TX-007 0203-0218; TX-008 0001-0002 | its first block is the tail of export 0344, so its first two blocks repeat the end of CAP-064 (not byte-identical, so CI kept them) |
 | — | 0362-0380 | TX-008 0003-0021 | export only |
 
-The captures' "coverage UNKNOWN" receipts are answered for this chat: the export is continuous from `[[start]]` through the endpoint. It starts in a new chat, so it does not repair `GAP-ASC-20261101-001` or `-002` (previous chat).
+The captures' "coverage UNKNOWN" receipts are answered for this chat: the export is continuous from `[[start]]` through the endpoint. It starts in a new chat, so it does not itself repair `GAP-ASC-20261101-001`/`-002`; those are repaired by `TX-ASC-20261102-011` (chunk 138), which also continues past this endpoint.
 
 No fight. The Phill/Jake Vex-chat is private to them. Eve knows neither the backup system nor the true intermediate solution.

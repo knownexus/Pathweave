@@ -113,3 +113,6 @@ Chunk references are `<number> <date>`: callback files `057`–`061` exist for b
 
 ## Addition — ALT-SYNC-20261102-076
 | Soul-space dare game and obstacle course — `135`–`137 20261102` | All eight present in Phill's soul space; the Academy knows none of it. The Phill↔Jake Vex-chat during Eve's run is private to them. Eve does not know about the AI unit's backup system or the room's true solution (an intermediate state where both networks align); she only infers that some safety layer exists. Caleb knew none of the press-and-hold mechanics. |
+
+## Addition — ALT-SYNC-20261102-077
+| Eve's convergence and SCAN — `138 20261102` | As `137`. Eve now infers a safety layer and that the AI is near her Kin; she still does not know the backup. |

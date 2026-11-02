@@ -809,3 +809,6 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 - **Court poison garden:** Phill and Umbra plan to plant a real version of their joint design at the Court, including her two-chair corner.
 - **Phill/Jake fight:** agreed for once Jake's combat seal is off; no date set (Jake made up "tomorrow"). Jake means to re-seal his combat experience before they go back.
 - **Mira's evolution:** still waiting for [The Living Hunt] to feel finished.
+
+## Open threads — ALT-SYNC-20261102-077
+- **Eve's SCAN** at 00:21 with both networks converged: result not yet narrated. She knows the AI is "closest to her Kin"; the backup is still hidden from her.
