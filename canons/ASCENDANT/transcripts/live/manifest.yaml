@@ -3,16 +3,16 @@
 schema: pathweave-live-capture-manifest/v2
 canon: ASCENDANT
 capture_root: canons/ASCENDANT/transcripts/live/captures
-next_sequence: 76
-total_captures: 39
-total_messages: 670
+next_sequence: 77
+total_captures: 40
+total_messages: 684
 last_capture:
-  id: CAP-ASC-20261102-000075
-  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261102-000075.md
-  sha256: 11ba3ef4c1b50a028b2d1412573a5bdb219f787068796147ae96f263e1b9f718
-  message_count: 15
-  overlap_with_previous: 0
+  id: CAP-ASC-20261102-000076
+  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261102-000076.md
+  sha256: db37f6f459cd59912467ee924b6d03c6549949a42593b764700c6a149b0e9557
+  message_count: 16
+  overlap_with_previous: 2
 last_message:
   role: USER
-  starts: "*i dash forward and latch my threads onto every connection and mana pathway available. I rapidly activate each lever in turn, cataloguing what each does and how"
-  ends: "each lever in turn, cataloguing what each does and how they interact. Then search for the correct configuration by running hundreds of simultaneous simulations*"
+  starts: "Go for it love *i watch the designing carefully*"
+  ends: "Go for it love *i watch the designing carefully*"
