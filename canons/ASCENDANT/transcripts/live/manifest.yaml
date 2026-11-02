@@ -3,16 +3,16 @@
 schema: pathweave-live-capture-manifest/v2
 canon: ASCENDANT
 capture_root: canons/ASCENDANT/transcripts/live/captures
-next_sequence: 65
-total_captures: 28
-total_messages: 473
+next_sequence: 66
+total_captures: 29
+total_messages: 491
 last_capture:
-  id: CAP-ASC-20261102-000064
-  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261102-000064.md
-  sha256: 0178b8c6e56333b1cfe2219e4356f803e3857471c6517de6f09bc3e3867633dc
+  id: CAP-ASC-20261102-000065
+  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261102-000065.md
+  sha256: eb8c32dd44d85450c89dba1c09748f628776c68f33d75c2be8752c4d99caf8d3
   message_count: 18
   overlap_with_previous: 0
 last_message:
   role: USER
-  starts: "See *i grin* ((art has no idea how this makes sense))"
-  ends: "See *i grin* ((art has no idea how this makes sense))"
+  starts: "FYI, that's a functional AI. Try not to kill it"
+  ends: "FYI, that's a functional AI. Try not to kill it"
