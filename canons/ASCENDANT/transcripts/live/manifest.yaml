@@ -3,16 +3,16 @@
 schema: pathweave-live-capture-manifest/v2
 canon: ASCENDANT
 capture_root: canons/ASCENDANT/transcripts/live/captures
-next_sequence: 70
-total_captures: 33
-total_messages: 568
+next_sequence: 71
+total_captures: 34
+total_messages: 584
 last_capture:
-  id: CAP-ASC-20261102-000069
-  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261102-000069.md
-  sha256: f3d954f499dd9fe3acf35b5bbd356e8b7d1a655e4386fe264a25c779ba23969c
-  message_count: 36
+  id: CAP-ASC-20261102-000070
+  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261102-000070.md
+  sha256: 37956d769a85edad46d6ea31b272018c2d844f9ca62388f5e7ada887a596b53b
+  message_count: 18
   overlap_with_previous: 2
 last_message:
   role: USER
-  starts: "*i lean forward and kiss her, long and passionately* Art, my love. I adore you. If you make me something, I will smile whenever I use it. So if you make me a mu"
-  ends: " her hands in mine and look her in the eyes with sincerity* i will love it, because it will remind me of you and it'll carry a little bit of our love inside it."
+  starts: "Good luck sweetie, it's worth it"
+  ends: "Good luck sweetie, it's worth it"
