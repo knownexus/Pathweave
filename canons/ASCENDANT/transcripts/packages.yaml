@@ -747,17 +747,17 @@ packages:
     id: TX-ASC-20261102-013
     date: 2026-11-02
     manifest: transcripts/sessions/2026-11-02/TX-ASC-20261102-013/manifest.yaml
-    semantic_index: pending
+    semantic_index: done
   - order: 153
     id: TX-ASC-20261102-014
     date: 2026-11-02
     manifest: transcripts/sessions/2026-11-02/TX-ASC-20261102-014/manifest.yaml
-    semantic_index: pending
+    semantic_index: done
   - order: 154
     id: TX-ASC-20261102-015
     date: 2026-11-02
     manifest: transcripts/sessions/2026-11-02/TX-ASC-20261102-015/manifest.yaml
-    semantic_index: pending
+    semantic_index: done
   - order: 155
     id: TX-ASC-20261102-016
     date: 2026-11-02
