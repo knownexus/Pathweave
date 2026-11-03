@@ -3,16 +3,16 @@
 schema: pathweave-live-capture-manifest/v2
 canon: ASCENDANT
 capture_root: canons/ASCENDANT/transcripts/live/captures
-next_sequence: 82
-total_captures: 45
-total_messages: 789
+next_sequence: 83
+total_captures: 46
+total_messages: 803
 last_capture:
-  id: CAP-ASC-20261103-000081
-  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261103-000081.md
-  sha256: f056803e34e0d8f733f965dede912e054e1ebfec7f0a4ba2cac229cc2be768d0
-  message_count: 28
+  id: CAP-ASC-20261103-000082
+  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261103-000082.md
+  sha256: 823d9c1e0abb0086d642d1290e4c07eff901351e6f694a0ccb438f89954641df
+  message_count: 16
   overlap_with_previous: 2
 last_message:
   role: USER
-  starts: "*i allow her to remove my shirt as I continue to unhurriedly kiss her neck and collarbone where it's exposed*"
-  ends: "*i allow her to remove my shirt as I continue to unhurriedly kiss her neck and collarbone where it's exposed*"
+  starts: "Me too my love"
+  ends: "Me too my love"
