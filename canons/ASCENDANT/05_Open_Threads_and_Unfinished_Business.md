@@ -830,9 +830,15 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 
 ## Open threads — ALT-SYNC-20261103-084
 - ~~**Art's Nessa cover and admissions:** Art has gone alone to inquire about Academy enrollment; no acceptance, registration or placement is established.~~ **Resolved at `ALT-SYNC-20261103-085`** — registered; see below.
-- **Adrian Vale retirement cake:** chocolate cake baked and cooling; filling, ganache, tempered swirls and 'Happy Retirement' plaque prepared; assembly, decoration and delivery not yet depicted.
-- **Academy kitchen:** Phill's cover Jake is approved for eight supervised shadow arms (maximum two simultaneous cutting tools; safety and stop orders mandatory). Supervisor conditionally permits twelve for the next service if the current one stays smooth. Phill offered further teaching after classes; supervisor has not responded on page. Evidence TX-ASC-20261103-008 through -011.
+- ~~**Adrian Vale retirement cake (at SYNC084):** baked/cooling, finishing parts prepared; assembly and delivery pending.~~ **Updated ALT-SYNC-20261103-087:** cake decorated and assembled; **delivery/retirement tea still pending**.
+- **Academy kitchen:** Phill's cover Jake is approved for eight supervised shadow arms (maximum two simultaneous cutting tools; safety and stop orders mandatory); next service's twelve-shadow permission remains conditional. ~~His teaching offer was not answered at the end of TX-ASC-20261103-011.~~ **Updated ALT-SYNC-20261103-087:** supervisor **Bram** accepted a culinary course for staff after classes, before dinner; not yet taught. Literal source after CAP090 remains incomplete (GAP-ASC-20261103-001).
 
 ## Open threads — ALT-SYNC-20261103-085 (owner ruling, `ALT-SYNC-20261103-085`)
 - **Nessa (Art) at the Academy:** registered and attending independently (Room 224; experienced-transfer pathway; same intake). Only Phill and Art know. Open: her first lecture alongside the group (she sits apart); whether and when anyone else learns her identity; her own Academy acquaintances; private Phill/Art meetings under cover; whether she enters the Autumn Sparring Tournament (registration closes Wednesday 4 November).
 - ~~**Name clash:** a pre-existing trainee Nessa (second year)~~ **Resolved at `ALT-SYNC-20261103-086`:** that trainee is renamed **Brynn**.
+
+## Open threads — ALT-SYNC-20261103-087
+- **Immediate classroom:** Seris Veyra's Three Shadows founding lecture has not begun. Jake, Vi, Charlie and Eli have chosen the front row; Nessa (Art) independently attends the cohort but must not sit or act with them. Her arrival has not yet been depicted; only Phill and Art know who she is.
+- **Kitchen:** Phill's promised culinary course for Bram's staff after classes; not yet taught. Shadow limit next service conditionally twelve with supervision and safety safeguards.
+- **Retirement:** Adrian Vale's decorated chocolate cake ready; delivery and tea pending.
+- **Evidence boundary:** CAP090→CAP091 gap and one non-verbatim assistant message in CAP091 (GAP-ASC-20261103-001). Exact chat export needed for literal repair.

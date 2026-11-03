@@ -2,12 +2,12 @@
 
 **BRANCH GUARD:** ASCENDANT persistent canon only. Never use this state to update ROOT.
 
-**Current checkpoint:** ALT-CP-20261102-034 — Phill's soul space — rotating obstacle course finished and debriefed; Art's Alibi; poker reveal
-**Latest sync attempt:** `ALT-SYNC-20261103-084` — PARTIAL.
+**Current checkpoint:** ALT-CP-20261103-035 — Academy breakfast, retirement cake, and pre-lecture seating
+**Latest sync attempt:** `ALT-SYNC-20261103-087` — PARTIAL (safe scene facts merged; literal coverage repair still pending).
 **Last complete safe-canon sync:** `ALT-SYNC-20261022-033`  
-**Saved endpoint:** Academy kitchen, TX-ASC-20261103-011 final user line.
-**Scene status:** paused for maintenance; do not advance the story as part of maintenance.  
-**Transcript source:** owner export `TX-ASC-20261102-026`/`-027` (266 msgs, exact, continuous from `[[start]]` after `TX-ASC-20261102-012`; then `-029` (8 msgs; endpoint = `-029` msg 0008); contains CAP-ASC-20261102-000066..079); chunks `140`–`143`.  
+**Saved endpoint:** Academy Instruction Hall, before Seris Veyra's Three Shadows founding lecture. The four covers (Jake, Vi, Charlie, Eli) have agreed to sit at the front; Nessa is an independent enrollee and must sit separately.
+**Scene status:** paused for `[[sync]]` at the pre-lecture seating endpoint; no story advancement during maintenance.  
+**Transcript source:** prior source owner export `TX-ASC-20261102-026`/`-027` (266 messages, continuing `-029`); Academy morning exact archive through `CAP-ASC-20261103-000090` / `TX-ASC-20261103-011`. Subsequent breakfast and classroom exchanges were not captured verbatim. `CAP-ASC-20261103-000091` is PARTIAL and includes one non-verbatim assistant timetable message; **not a complete exact-source record**. Structured `GAP-ASC-20261103-001`.  
 **Rotation note:** the exact CP033 state is in `state_archive/00_CURRENT_STATE_THROUGH_ALT-CP-20261102-033.md`.
 
 ## Names — read before writing any Academy scene
@@ -56,7 +56,7 @@ All 1 Nov B-grade facts (Human (B) 350, Adaptive/Curious Spirit of Man, [Evoluti
 ## Commitments
 
 - **Tonight:** Phill stays the night with Art.
-- **Tomorrow:** Three Shadows lesson (Seris Veyra); Charlie's lecture dare; Vale's tea and Phill's cake; Phill teaches Varun's class using the Kobayashi Maru assessment; Vex Inc. Court proposal; reverse biscuit dare; matching pajamas; Villy's timeout box.
+- **Today (Academy):** Three Shadows founding lecture (Seris Veyra, not begun); Charlie's lecture dare pending; Vale's tea and Phill's completed but undelivered cake; Phill's planned Varun Kobayashi Maru class; after-class culinary course accepted by Bram. Vex Inc./Court proposal, reverse biscuit dare, matching pajamas and Villy's timeout box remain open, not silently completed.
 - The **Phill/Jake fight** is agreed for once Jake's combat seal is off; **no date is set**.
 
 ## Open threads
@@ -71,9 +71,14 @@ All 1 Nov B-grade facts (Human (B) 350, Adaptive/Curious Spirit of Man, [Evoluti
 ## Still-open maintenance boundaries
 
 - Historical coverage repairs remain unresolved unless an exact authorized source repairs them; never reconstruct missing literal wording.
+- `GAP-ASC-20261103-001`: CAP090→CAP091 missing literal breakfast and classroom turns, and one CAP091 assistant timetable message is not verbatim. Original exact export needed.
 - Semantic-index backlog: `TX-ASC-20261101-006`–`-008` remain `pending` (their content is covered by `TX-ASC-20261102-011`).
 - Chunk numbers `135`–`137` are used twice in `reference/transcript_callback_index/` (parallel indexing sessions); both sets are valid.
 
-## Resume instruction — ALT-SYNC-20261103-084
+## Resume instruction — ALT-SYNC-20261103-087
 
-Academy breakfast kitchen. Phill, using cover Jake, has just offered to return after classes and before dinner to teach staff more cooking techniques. The supervisor has not responded. Eight supervised shadows are working; twelve are conditionally offered for the next service. Adrian Vale's chocolate cake is cooling and its finishing components are prepared, but assembly and delivery remain pending. Art, under cover name Nessa, has successfully registered and will attend (owner ruling `ALT-SYNC-20261103-085`): Room 224, same intake, independent of the group; only Phill and Art know. In the next classroom scene the four sit near the front and Nessa (Art) arrives separately and sits elsewhere. Resume without recap.
+Academy Instruction Hall, just before Seris Veyra's **Three Shadows founding lecture**. Phill (cover Jake), Umbra (Vi), Jake Thayne (Charlie) and Caleb (Eli) have eaten breakfast and agreed to sit near the front. They are present under their Academy covers; the lecture has **not begun**. Nessa (Art) is enrolled as an independent experienced-transfer trainee in Room 224 and may enter the same lecture **separately**, sit elsewhere and publicly treat the four as strangers. Publicly she has met only Jake briefly at admissions over a cookie. **Only Phill and Art know Nessa's real identity**; Vi, Charlie and Eli must not recognise her or know that Art enrolled. Nessa's physical arrival in this room has not yet been narrated.
+
+In the kitchen, supervisor **Bram** accepted Phill's after-class culinary lesson for staff; staff get priority. Phill's shadow assistants finished decorating Adrian Vale's chocolate retirement cake (ganache, tempered swirls and 'Happy Retirement' plaque). The cake is **not delivered**; the retirement tea is pending. Phill served a lavish four-person breakfast: beef fillet, layered potato pavé, poached eggs, browned-butter hollandaise, mushrooms/asparagus/tomatoes, mini brioche French toast and drinks. Eight shadows were permitted this service; twelve are conditionally allowed next service subject to kitchen safety, supervision and stop orders.
+
+**Provenance:** the above recent scene facts are visible-conversation continuity, not an exact transcript reconstruction. The literal capture between CAP090 and CAP091 is incomplete. CAP091 only preserves a later OOC suffix and contains one non-verbatim assistant timetable response; see `GAP-ASC-20261103-001`. Other older PENDING coverage and partial sync items remain unresolved. Resume at this pre-lecture endpoint without recap.

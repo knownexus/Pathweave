@@ -23,7 +23,7 @@
 
 ### ASCENDANT audit result
 
-One structured gap is repaired (`20261015-001`). Three remain unresolved: one is primarily a boundary/adjacency ambiguity, and two contain genuinely unavailable literal coverage. No unresolved record should be described as fully repaired unless exact source or exact boundary proof is added.
+The October audit described one repaired and three unresolved records at that time; the structured gap directory has since grown and controls current statuses. **GAP-ASC-20261103-001**, added at ALT-SYNC-20261103-087, tracks the CAP090→CAP091 missing literal span and one non-verbatim assistant timetable message in CAP091. Repair requires an original exact conversation export; no unresolved record is fully repaired without exact source or boundary proof.
 
 ## ROOT
 

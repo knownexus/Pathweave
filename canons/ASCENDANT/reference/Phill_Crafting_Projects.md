@@ -160,5 +160,5 @@
 - **Shard of Qualified Knowing** — Archive of Partial Truths reward; resists imposed certainty, improves provenance retention.
 
 
-## Adrian Vale retirement cake — ALT-SYNC-20261103-084
-**Status:** IN PROGRESS, not delivered. During Academy breakfast Phill (cover Jake) baked the chocolate cake and removed it intact to cool. His supervised shadow assistants prepared chocolate filling, ganache, tempered swirls and a 'Happy Retirement' plaque; final assembly and decoration have not yet been shown. The kitchen workstation was kept spotless. No project completion, delivery or new equipment is established. Evidence TX-ASC-20261103-008 through -011.
+## Adrian Vale retirement cake — updated ALT-SYNC-20261103-087 (supersedes SYNC084 status)
+**Status:** ASSEMBLED AND DECORATED; **delivery/retirement tea pending**. During Academy breakfast Phill (cover Jake) baked the cake, removed it to cool, then completed the chocolate filling, glossy ganache, tempered swirls and 'Happy Retirement' plaque through supervised shadow assistance. Completion is an active-conversation fact after TX-ASC-20261103-011; the intervening literal capture is incomplete (GAP-ASC-20261103-001). No cake delivery, serving, new equipment or mechanical change is established.

@@ -1,0 +1,19 @@
+schema: pathweave-transcript-gap/v1
+gap_id: GAP-ASC-20261103-001
+canon: ASCENDANT
+status: unresolved
+date_recorded: 2026-11-03
+coverage_repair: ALT-SYNC-20261103-087
+meaning: |
+  CAP-ASC-20261103-000090 / TX-ASC-20261103-011 ends at Phill's kitchen-teaching offer.
+  The intervening exact breakfast, cake-completion and front-row classroom messages are absent
+  from CAP-ASC-20261103-000091, which captured only the later OOC timetable/approval suffix.
+  One CAP091 assistant timetable message is an abbreviated reconstruction, not verbatim original text,
+  and must not be treated as literal evidence of what was displayed. The user's Nessa placement
+  and secrecy corrections and approval are retained as written, but do not repair the gap.
+source_receipt: CAP-ASC-20261103-000090 to CAP-ASC-20261103-000091; checkpoint CP035
+first_exact_recoverable_text: "((generate a timetable, room number/location for Art, considering she joined the same week"
+repair_rule: |
+  Preserve both immutable captures unchanged. Import a faithful original chat export to repair
+  the missing span and non-verbatim assistant timetable block. Never reconstruct exact dialogue
+  from canon summaries or treat CAP091 as complete coverage.
