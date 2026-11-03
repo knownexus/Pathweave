@@ -3,16 +3,16 @@
 schema: pathweave-live-capture-manifest/v2
 canon: ASCENDANT
 capture_root: canons/ASCENDANT/transcripts/live/captures
-next_sequence: 84
-total_captures: 47
-total_messages: 819
+next_sequence: 85
+total_captures: 48
+total_messages: 840
 last_capture:
-  id: CAP-ASC-20261103-000083
-  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261103-000083.md
-  sha256: ad2d1271eaee190743ba35b21de0b54fccb4acbd08e4192313b2939b2a731805
-  message_count: 18
+  id: CAP-ASC-20261103-000084
+  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261103-000084.md
+  sha256: a3b8e26ecf81c09e295627b4cf5f3875ab4c2e0df054cd664a9ce3fa35d9e410
+  message_count: 23
   overlap_with_previous: 2
 last_message:
   role: USER
-  starts: "Yes, still good"
-  ends: "Yes, still good"
+  starts: "Hi *i smile* I love you too Art. *i wrap my arms around her, still inside* The naughty little elf was indeed a rousing success"
+  ends: "Hi *i smile* I love you too Art. *i wrap my arms around her, still inside* The naughty little elf was indeed a rousing success"
