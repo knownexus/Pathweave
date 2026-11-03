@@ -51,7 +51,7 @@ Source key (all paths under `canons/ASCENDANT/`): **UE** = `reference/Court_of_S
 - Eli (Caleb): constant sparring partner in banter ("Fuck you, Eli."); Eli uses the axolotl plush's flat look against him; left Room 214 with Eli after reclaiming the duck (TX-ASC-20261020-009 msg 0007; CBI-055; CS "Scene").
 - Note: in real life Caleb is Jake Thayne's ("canon") little brother (TX-ASC-20261020-007 msg 0001); this sibling relation is not stated as part of the covers.
 - Vi (Umbra): friend/fellow recruit (CBI-055).
-- Anira Pell, Sera, Tomas, Nessa, Corin, Lysa, Daren: met as part of the group; no individual relationship established (CB "Academy NPCs").
+- Anira Pell, Sera, Tomas, Brynn (second year), Corin, Lysa, Daren: met as part of the group; no individual relationship established (CB "Academy NPCs").
 
 ## 5. Who knows the truth
 
@@ -122,3 +122,6 @@ Cover-layer facts from the owner-designated canonical transcript, in story order
 
 ## ALT-SYNC-20261030-059 (30 Oct)
 - Heard Phill's Court-day abilities; thread loan (up to 512), duel replay, one-time mind access; felt his Bloodline refuse a causal suicide; hand-holding run; owes Artemis two kisses.
+
+## ALT-SYNC-20261103-085 — Nessa (Art)
+- A new-intake trainee **Nessa** (Room 224) is Art under cover (owner ruling, `ALT-SYNC-20261103-085`). This cover's wearer does **not** know that; publicly Nessa is a complete stranger. Do not let the wearer recognise, react to or treat her familiarly. See `Nessa_cover_of_Art.md`.

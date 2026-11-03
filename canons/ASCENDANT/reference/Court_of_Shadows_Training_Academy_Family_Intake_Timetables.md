@@ -8,6 +8,8 @@
 
 **Derived from:** `reference/Court_of_Shadows_Undercover_Recruit_Exercise.md` (the authoritative record of this exercise's participants, restrictions, restoration and consent rules; it wins any conflict with this file), `reference/Court_of_Shadows_Training_Academy.md` (curriculum, including the §7A Shadow Arts, Arcane Craft and Court Life strands; staff; facilities; admissions) and `reference/Court_of_Shadows_Training_Academy_Calendar_and_Timetables.md` (block durations, daily rhythm, workload, night training). Where this file conflicts with either parent, the parent wins. Higher-authority character, mechanics and current-state facts win over both.
 
+**Nessa (Art):** her timetable, built on the same framework, is `reference/Court_of_Shadows_Training_Academy_Nessa_Timetable.md`. She is not part of the four's section arrangements, pairs or teams. **All five at a glance:** `reference/Academy_Timetables_Quick_Reference.md`.
+
 ---
 
 ## 1. How the four timetables fit together

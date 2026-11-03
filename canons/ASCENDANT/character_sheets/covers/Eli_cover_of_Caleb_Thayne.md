@@ -46,7 +46,7 @@ Source key (all paths under `canons/ASCENDANT/`): **UE** = `reference/Court_of_S
 - Charlie (Jake Thayne): steady deadpan foil; deploys the axolotl plush's look against him; left Room 214 with Charlie (CBI-055; CS "Scene").
 - Jake (Phill): friend; received the axolotl plush; predicted the Cookie Assassin note would make people speculate (CBI-055 "Cookie Assassin note").
 - Vi (Umbra): friend/fellow recruit (CBI-055).
-- Anira Pell and trainees Sera, Tomas, Nessa, Corin, Lysa, Daren: met as part of the group; no individual relationship established (CB "Academy NPCs").
+- Anira Pell and trainees Sera, Tomas, Brynn (second year), Corin, Lysa, Daren: met as part of the group; no individual relationship established (CB "Academy NPCs").
 
 ## 5. Who knows the truth
 
@@ -112,3 +112,6 @@ Cover-layer facts from the owner-designated canonical transcript, in story order
 
 ## ALT-SYNC-20261030-059 (30 Oct)
 - Heard Phill's Court-day abilities; felt the spiritual pressure; "respiratory weapon" test; received a courier kiss; asked precise questions on causal cost.
+
+## ALT-SYNC-20261103-085 — Nessa (Art)
+- A new-intake trainee **Nessa** (Room 224) is Art under cover (owner ruling, `ALT-SYNC-20261103-085`). This cover's wearer does **not** know that; publicly Nessa is a complete stranger. Do not let the wearer recognise, react to or treat her familiarly. See `Nessa_cover_of_Art.md`.

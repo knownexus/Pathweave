@@ -294,3 +294,6 @@ Art welcomed Phill to her own home and bedroom following the soul-space course. 
 
 ## Live Mirror — ALT-SYNC-20261103-084
 After the private evening with Phill, Art dresses, travels near Academy admissions with him and adopts the undercover trainee name **Nessa**, explicitly not Tessa (a different existing trainee). She convincingly treats Phill's cover Jake as a stranger, accepts a cookie and enters admissions alone to ask about enrollment. No admission result is yet known. Preserve cover identity and knowledge boundaries. Evidence TX-ASC-20261103-008 through -010.
+
+## Live Mirror — ALT-SYNC-20261103-085
+Art's admissions succeed: she is registered and attending as **Nessa** (owner ruling, `ALT-SYNC-20261103-085`) — Room 224, same intake, experienced-transfer pathway, own seating, independent of the four. She remains herself with full memories and abilities; only Phill and Art know who Nessa is. Publicly she knows Jake (Phill) only from the admissions cookie and treats Vi, Charlie and Eli as strangers. See `covers/Nessa_cover_of_Art.md`.

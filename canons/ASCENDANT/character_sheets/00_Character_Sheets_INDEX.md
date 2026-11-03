@@ -16,7 +16,7 @@ Dedicated sheets are **current mirrors**, not append-only journals. Persistent c
 
 The `current/` directory is the **single fast-reference route for present portrayal/status whenever a current mirror exists**. Do not treat a same-named root-level long-form sheet as a competing current-status source. Root-level sheets are deeper historical/voice context only; newer current mirrors supersede their stale status blocks as convenience references, while higher-authority canon still wins both.
 
-**Academy covers:** `covers/` holds one record per Court of Shadows Academy cover identity (Jake = Phill, Vi = Umbra, Charlie = Jake Thayne, Eli = Caleb Thayne), separate from the real characters' sheets to prevent bleedover. Start at `covers/00_COVER_IDENTITIES.md`.
+**Academy covers:** `covers/` holds one record per Court of Shadows Academy cover identity (Jake = Phill, Vi = Umbra, Charlie = Jake Thayne, Eli = Caleb Thayne, Nessa = Art — independent cover known only to Phill and Art), separate from the real characters' sheets to prevent bleedover. Start at `covers/00_COVER_IDENTITIES.md`.
 
 - `current/Phill_Character_Sheet.md`
 - `current/Villy_Character_Sheet.md`

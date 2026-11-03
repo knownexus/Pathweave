@@ -228,6 +228,8 @@ Current schedule structure established in play:
 - Jake's timetable adds extra beginner shadow practice and foundational movement;
 - Sunday is protected recovery.
 
+Nessa (Art), an independent trainee outside this exercise, has her own timetable on the same framework: `reference/Court_of_Shadows_Training_Academy_Nessa_Timetable.md`; all five at a glance: `reference/Academy_Timetables_Quick_Reference.md` (`ALT-SYNC-20261103-086`).
+
 The family-intake timetable reference remains a planning/issued-framework aid, but actual baseline placement and later Academy changes control any specific conflict.
 
 The exercise has no arbitrary fixed duration. They entered as genuine recruits; they are not obligated to remain restricted until a predetermined calendar date.
@@ -265,7 +267,7 @@ These are ordinary personal possessions, not magical equipment unless later expl
 
 ### First evening (ALT-CP-20261021-027 / 029)
 
-- The four explored the next day's classrooms and met **Nessa** (second year) and **Corin** (third year). Observation Galleries **Gallery 3** (Keith Varun) and the **Quiet Hall** movement location are established; two further classrooms are unnamed.
+- The four explored the next day's classrooms and met **Brynn** (second year; recorded as Nessa until renamed at `ALT-SYNC-20261103-086`) and **Corin** (third year). Observation Galleries **Gallery 3** (Keith Varun) and the **Quiet Hall** movement location are established; two further classrooms are unnamed.
 - Jake demonstrated **DOUG**, his autonomous spherical observation/mapping gadget (configurable highlighting, occlusion limits; boops, darts at and mildly shocks Charlie; guards seats). Do not invent further mechanics.
 - At dinner DOUG delivered warm cookies to **Lysa and Daren**, whom Jake then befriended; a Sunday afternoon picnic with the four was proposed, subject to timetables. Jake promised Charlie bread if kitchen access is approved.
 - Jake showed a prepared hog roast and described a food-preservation storage ring (separated compartments, 300:1 time dilation); kitchen staff were interested subject to expert review. No permission, funding or ring mechanics were granted.
