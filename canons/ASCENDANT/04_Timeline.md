@@ -1721,3 +1721,7 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 
 ## Night, continued — ALT-SYNC-20261102-082
 - Phill tells the four newcomers the poker tally (Umbra about 400, Phill over 7,000, a pair of 2s against Jake); Umbra introduces Sable to Eve, Art, Artemis and Mira; Phill says Caleb "tried to sue" her. (`TX-ASC-20261102-029`)
+
+
+## Night continuation — ALT-SYNC-20261103-083
+After the obstacle-course gathering, Phill and Art go to Art's home. Art shows Phill her personal bedroom. They affirm love and mutual choice, spend their first intimate night together, and exchange affectionate teasing afterward. The last archived user line in this sequence is Phill's 'Oh Mira definitely knows', responding to Art's joke about Mira knowing her affectionate side. Evidence: TX-ASC-20261103-001 through -007; callbacks 138–140. This later scene supersedes the prior soul-space endpoint for resumption.

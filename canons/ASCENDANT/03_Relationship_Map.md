@@ -954,3 +954,7 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 ## Currentization — ALT-SYNC-20261102-082
 - **Sable and the four newcomers.** Eve, Art, Artemis and Mira meet Sable (Art and Alibi first; Eve mirrors head tilts; Mira passes inspection). Source: `TX-ASC-20261102-029` msgs 0005-0006.
 - **Caleb and Phill.** Caleb "tried to sue" Sable; Umbra tells him to sue Phill. Source: `-029` msgs 0007-0008.
+
+
+## Currentization — ALT-SYNC-20261103-083
+- Phill and Art spend a private evening at Art's home following the soul-space course. They affirm their love and freely chosen relationship, share their first intimate night together, and remain affectionate and playful afterward. Art explicitly emphasizes that being his girlfriend is her own choice, not a claim of ownership. This event is not automatically known to others. Evidence: TX-ASC-20261103-001 through -007, callback indexes 138–140.

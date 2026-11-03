@@ -266,3 +266,7 @@ Current baseline:
 - Art was not hurt by that choice and prefers their existing jointly chosen romantic relationship. This does not alter private, separately negotiated roleplay dynamics or create standing consent.  
 - Art observed the completed Jake/Artemis outfit-distraction trial; no new Art-specific mechanical or relationship change resulted.  
 .  
+
+
+## Live Mirror — ALT-SYNC-20261103-083
+Art welcomed Phill to her own home and bedroom following the soul-space course. They affirmed love, mutually chose to deepen their relationship and shared their first intimate night. Art was independently playful, assertive, affectionate and attentive to consent. She emphasized that being Phill's girlfriend is her deliberate choice. They remained close and joked about her affectionate reputation and Mira. These details remain private unless learned in-story. Evidence: TX-ASC-20261103-001 through -007; callback indexes 138–140.

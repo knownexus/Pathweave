@@ -3,9 +3,9 @@
 **BRANCH GUARD:** ASCENDANT persistent canon only. Never use this state to update ROOT.
 
 **Current checkpoint:** ALT-CP-20261102-034 — Phill's soul space — rotating obstacle course finished and debriefed; Art's Alibi; poker reveal
-**Latest sync attempt:** `ALT-SYNC-20261102-082` — `PARTIAL` (exports `TX-ASC-20261102-026`/`-027`/`-029` indexed and promoted; B-grade Class per-level bonuses not established)  
+**Latest sync attempt:** `ALT-SYNC-20261103-083` — `PARTIAL` (indexed private-evening discoveries integrated; older unresolved work remains).
 **Last complete safe-canon sync:** `ALT-SYNC-20261022-033`  
-**Saved endpoint:** ALT-CP-20261102-034.  
+**Saved endpoint:** latest archived Art/Phill private scene, `TX-ASC-20261103-007` message 0015 (supersedes earlier CP034 scene endpoint).
 **Scene status:** paused for maintenance; do not advance the story as part of maintenance.  
 **Transcript source:** owner export `TX-ASC-20261102-026`/`-027` (266 msgs, exact, continuous from `[[start]]` after `TX-ASC-20261102-012`; then `-029` (8 msgs; endpoint = `-029` msg 0008); contains CAP-ASC-20261102-000066..079); chunks `140`–`143`.  
 **Rotation note:** the exact CP033 state is in `state_archive/00_CURRENT_STATE_THROUGH_ALT-CP-20261102-033.md`.
@@ -26,7 +26,7 @@ The four covers are the same people, not new characters. Each cover has its own 
 - **"Umby"** is Phill's established private nickname for Umbra.
 - **Sable** is Phill's shadow-fox creation and Umbra's companion. Sable remains Jake Thayne's passenger from the carriage dare.
 
-## Exact present endpoint — ALT-CP-20261102-034
+## Earlier checkpoint endpoint — ALT-CP-20261102-034 (superseded for resumption)
 
 **When/where:** still the late night of the day after the Court day; Phill's soul space, after the rotating obstacle course.
 
@@ -72,6 +72,6 @@ All 1 Nov B-grade facts (Human (B) 350, Adaptive/Curious Spirit of Man, [Evoluti
 - Semantic-index backlog: `TX-ASC-20261101-006`–`-008` remain `pending` (their content is covered by `TX-ASC-20261102-011`).
 - Chunk numbers `135`–`137` are used twice in `reference/transcript_callback_index/` (parallel indexing sessions); both sets are valid.
 
-## Resume instruction
+## Resume instruction — ALT-SYNC-20261103-083
 
-Resume in Phill's soul space immediately after Umbra's "You should sue him." / Jake starting to laugh; Caleb has just asked that Phill's version be noted as likely defamation. The course and post-mortem are finished. Do not recap unless asked.
+Resume at Art's home, following her and Phill's first intimate night and affectionate teasing. The latest archived line is Phill saying 'Oh Mira definitely knows' after Art jokes that Mira knows her affectionate side. No response from Art to this line is captured. Keep the private scene's knowledge boundaries intact; no recap unless asked.
