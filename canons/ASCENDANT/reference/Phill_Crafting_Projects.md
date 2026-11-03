@@ -42,7 +42,7 @@
 | Kobayashi Maru assessment | Phill's lesson | Scenario design | Done (Umbra 100/100) |
 | Time-perware | Phill (with Aeon, Mira) | Not established | Stalled |
 | Enchanted pajamas | Phill, Umbra, Jake Thayne, Caleb | Not established | Promised |
-| Chocolate cake for Varun's tea | Keth Varun's tea | — | Promised |
+| Chocolate cake for Varun's tea | Keth Varun's tea | — | Decorated; delivery pending |
 
 ## Part 2 — Equipment and items
 
@@ -107,7 +107,7 @@
 | Project | Status | Notes | Source |
 |---|---|---|---|
 | Matching enchanted pajamas for Jake (Phill), Vi (Umbra), Charlie (Jake Thayne) and Eli (Caleb) | Promised | Fox set exists for Phill and Umbra (Vi's gift). Proposed: Charlie a duck pattern, Eli an axolotl among foxes. Charlie wants enchanted snack pockets; Eli wants temperature regulation, durability and easy cleaning. | `05_Open_Threads…` (SYNC-033); `TX-ASC-20261022-001` msgs 0086–0090 |
-| Chocolate cake for Keth Varun's "retirement" tea | Promised | Phill bakes it; Varun sends dietary needs; Eve wants a picture. | `00_CURRENT_STATE.md` |
+| Chocolate cake for Keth Varun's "retirement" tea | Decorated; delivery pending | Baked and decorated at Academy breakfast (see below). Phill bakes it; Varun sends dietary needs; Eve wants a picture. | `00_CURRENT_STATE.md` |
 
 ### Proposed
 
@@ -160,5 +160,6 @@
 - **Shard of Qualified Knowing** — Archive of Partial Truths reward; resists imposed certainty, improves provenance retention.
 
 
-## Adrian Vale retirement cake — updated ALT-SYNC-20261103-087 (supersedes SYNC084 status)
+## Keth Varun "retirement" cake — updated ALT-SYNC-20261103-087; recipient corrected ALT-SYNC-20261103-088
+**Recipient:** Keth Varun (mock retirement from careless hypothetical declarations, `TX-ASC-20261029-004`; instructor name per owner correction `ALT-SYNC-20261029-057`). Earlier SYNC084/087 text naming student Adrian Vale followed an assistant narration error in CAP-ASC-20261103-000088 and is superseded.
 **Status:** ASSEMBLED AND DECORATED; **delivery/retirement tea pending**. During Academy breakfast Phill (cover Jake) baked the cake, removed it to cool, then completed the chocolate filling, glossy ganache, tempered swirls and 'Happy Retirement' plaque through supervised shadow assistance. Completion is an active-conversation fact after TX-ASC-20261103-011; the intervening literal capture is incomplete (GAP-ASC-20261103-001). No cake delivery, serving, new equipment or mechanical change is established.

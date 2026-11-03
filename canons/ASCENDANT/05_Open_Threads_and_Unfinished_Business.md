@@ -830,7 +830,7 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 
 ## Open threads — ALT-SYNC-20261103-084
 - ~~**Art's Nessa cover and admissions:** Art has gone alone to inquire about Academy enrollment; no acceptance, registration or placement is established.~~ **Resolved at `ALT-SYNC-20261103-085`** — registered; see below.
-- ~~**Adrian Vale retirement cake (at SYNC084):** baked/cooling, finishing parts prepared; assembly and delivery pending.~~ **Updated ALT-SYNC-20261103-087:** cake decorated and assembled; **delivery/retirement tea still pending**.
+- ~~**Retirement cake (at SYNC084; misattributed to Adrian Vale, corrected to Keth Varun at `ALT-SYNC-20261103-088`):** baked/cooling, finishing parts prepared; assembly and delivery pending.~~ **Updated ALT-SYNC-20261103-087:** cake decorated and assembled; **delivery/retirement tea still pending**.
 - **Academy kitchen:** Phill's cover Jake is approved for eight supervised shadow arms (maximum two simultaneous cutting tools; safety and stop orders mandatory); next service's twelve-shadow permission remains conditional. ~~His teaching offer was not answered at the end of TX-ASC-20261103-011.~~ **Updated ALT-SYNC-20261103-087:** supervisor **Bram** accepted a culinary course for staff after classes, before dinner; not yet taught. Literal source after CAP090 remains incomplete (GAP-ASC-20261103-001).
 
 ## Open threads — ALT-SYNC-20261103-085 (owner ruling, `ALT-SYNC-20261103-085`)
@@ -840,5 +840,5 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 ## Open threads — ALT-SYNC-20261103-087
 - **Immediate classroom:** Seris Veyra's Three Shadows founding lecture has not begun. Jake, Vi, Charlie and Eli have chosen the front row; Nessa (Art) independently attends the cohort but must not sit or act with them. Her arrival has not yet been depicted; only Phill and Art know who she is.
 - **Kitchen:** Phill's promised culinary course for Bram's staff after classes; not yet taught. Shadow limit next service conditionally twelve with supervision and safety safeguards.
-- **Retirement:** Adrian Vale's decorated chocolate cake ready; delivery and tea pending.
+- **Retirement:** decorated chocolate cake for Keth Varun's "retirement" tea (faculty common room) ready; delivery and tea pending.
 - **Evidence boundary:** CAP090→CAP091 gap and one non-verbatim assistant message in CAP091 (GAP-ASC-20261103-001). Exact chat export needed for literal repair.
