@@ -3,16 +3,16 @@
 schema: pathweave-live-capture-manifest/v2
 canon: ASCENDANT
 capture_root: canons/ASCENDANT/transcripts/live/captures
-next_sequence: 81
-total_captures: 44
-total_messages: 763
+next_sequence: 82
+total_captures: 45
+total_messages: 789
 last_capture:
-  id: CAP-ASC-20261103-000080
-  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261103-000080.md
-  sha256: 07cf77ad964396cb5dbeb3f0e633be0cdadfc0c943143cf44915d30c35e223f8
-  message_count: 19
-  overlap_with_previous: 0
+  id: CAP-ASC-20261103-000081
+  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261103-000081.md
+  sha256: f056803e34e0d8f733f965dede912e054e1ebfec7f0a4ba2cac229cc2be768d0
+  message_count: 28
+  overlap_with_previous: 2
 last_message:
   role: USER
-  starts: "Definitely 5 star accommodation I may need to find an alternative rating system to take the welcoming committee higher than 5 though *i hold her against me and "
-  ends: "ay need to find an alternative rating system to take the welcoming committee higher than 5 though *i hold her against me and lean down to kiss her passionately*"
+  starts: "*i allow her to remove my shirt as I continue to unhurriedly kiss her neck and collarbone where it's exposed*"
+  ends: "*i allow her to remove my shirt as I continue to unhurriedly kiss her neck and collarbone where it's exposed*"
