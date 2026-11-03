@@ -2,7 +2,7 @@
 
 **BRANCH GUARD:** ASCENDANT persistent canon only. Never use this file to update ROOT.
 
-**Purpose:** the four Court of Shadows Academy covers each have their own record so cover facts never bleed into the real characters, and "Jake" (Phill) is never confused with Jake Thayne. The covers are the **same people, not new characters** (owner rulings: `TX-ASC-20261021-006` msgs 0005–0006; `TX-ASC-20261022-001` msgs 0981–0982). Phill chose all four aliases (`TX-ASC-20261022-001` msg 0991).
+**Purpose:** the Court of Shadows Academy covers each have their own record so cover facts never bleed into the real characters, and "Jake" (Phill) is never confused with Jake Thayne. The covers are the **same people, not new characters** (owner rulings: `TX-ASC-20261021-006` msgs 0005–0006; `TX-ASC-20261022-001` msgs 0981–0982). Phill chose all four aliases (`TX-ASC-20261022-001` msg 0991).
 
 | Cover | Worn by | Room | Record |
 |---|---|---|---|
@@ -10,6 +10,14 @@
 | **Vi / Vierna** | Umbra | 217 | [Vi_cover_of_Umbra.md](Vi_cover_of_Umbra.md) |
 | **Charlie** | Jake Thayne | 211 | [Charlie_cover_of_Jake_Thayne.md](Charlie_cover_of_Jake_Thayne.md) |
 | **Eli / Elias** | Caleb Thayne | 219 | [Eli_cover_of_Caleb_Thayne.md](Eli_cover_of_Caleb_Thayne.md) |
+| **Nessa** | **Art** (unrestricted; independent — not part of the four's exercise or group) | 224 | [Nessa_cover_of_Art.md](Nessa_cover_of_Art.md) |
+
+## Nessa (Art) — independent cover (owner ruling, `ALT-SYNC-20261103-085`)
+
+- Nessa follows the same layer rules as the four covers: same person, not a new character; cover facts on the cover record, real facts on Art's records.
+- Differences: Art is **not** memory- or ability-restricted, is **not** a party to the exercise agreement, and is at the Academy **independently** of the four. Publicly she and the four are strangers, apart from her brief admissions meeting with Jake (Phill) and his cookie.
+- **Only Phill and Art know** Nessa is Art. Vi (Umbra), Charlie (Jake Thayne), Eli (Caleb), Mira, Artemis, Eve, Novi and all Academy people do not. Her unfamiliarity is a deliberate performance, not amnesia.
+- **Name clash:** "Nessa (second year)", met during exploration (`ALT-CP-20261021-027`), is a different, pre-existing trainee. Write "Nessa (Art)" or "Nessa (second year)" whenever both could be meant.
 
 ## Which record a fact goes on
 
@@ -32,4 +40,4 @@
 
 ## Cross-relationship continuity guard (current)
 
-Apply the current Character Bible and Relationship Map identity/relationship locks across **all** bonds. Academy Jake is restricted Phill, Vi is Umbra, Charlie is Jake Thayne, Eli is Caleb; memory restriction and aliases do not make replacement people or reset existing romantic, familial, platonic or professional relationships. Thread Phill is a projection, not an independent romantic partner. Preserve this person's full established voice, agency, opinions, relationships and knowledge boundaries rather than reducing the cover to a trope. Latest relationship-specific status wins over older historical descriptions; never infer transferred consent, confidential knowledge or memories.
+Apply the current Character Bible and Relationship Map identity/relationship locks across **all** bonds. Academy Jake is restricted Phill, Vi is Umbra, Charlie is Jake Thayne, Eli is Caleb, Nessa (new intake, Room 224) is Art; memory restriction and aliases do not make replacement people or reset existing romantic, familial, platonic or professional relationships. Thread Phill is a projection, not an independent romantic partner. Preserve this person's full established voice, agency, opinions, relationships and knowledge boundaries rather than reducing the cover to a trope. Latest relationship-specific status wins over older historical descriptions; never infer transferred consent, confidential knowledge or memories.

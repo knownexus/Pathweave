@@ -74,7 +74,7 @@ Source key (all paths under `canons/ASCENDANT/`): **UE** = `reference/Court_of_S
 - Eli: friend; Jake gave him an axolotl plush with Eli's flat "Charlie said something stupid" look (CBI-055; UE §11).
 - Registrar **Anira Pell**: processed kitchen form; received a cookie and a box of five (CBI-055 "Kitchen-access form").
 - Assessing instructor (unnamed in CBI-054/TL): received a cookie after assessment (TL item 3).
-- Trainees: **Sera** (Room 215, age not established), **Tomas** (216), **Nessa** (second year), **Corin** (third year), **Lysa** and **Daren** (befriended at dinner; tentative Sunday picnic) (CB "Academy NPCs"; UE §9, §11; OT).
+- Trainees: **Sera** (Room 215, age not established), **Tomas** (216), **Nessa** (second year — not Art's cover), **Corin** (third year), **Lysa** and **Daren** (befriended at dinner; tentative Sunday picnic) (CB "Academy NPCs"; UE §9, §11; OT).
 - Instructor at Gallery 3: **Keith Varun** (spelling as in CB/TL; see COVER_SOURCES.md) (CB "Academy NPCs").
 
 ## 5. Who knows the truth
@@ -240,3 +240,6 @@ Cover-layer facts from the owner-designated canonical transcript, in story order
 
 ## ALT-SYNC-20261030-059 (30 Oct)
 - Afternoon: Response to Compromise (Teren Voss); in the rooms the restriction was changed (factual and autobiographical memory restored, combat experiential memory sealed); evening run (`TX-ASC-20261029-007`–`-012`, callback `108`–`113`). One lapse: Jake Thayne shouted a real name and Phill replied "Eli!"; a trainee glanced over.
+
+## ALT-SYNC-20261103-085 — Nessa (Art)
+- Art is registered and attending as **Nessa** (Room 224, same intake) (owner ruling, `ALT-SYNC-20261103-085`). **Phill knows** Nessa is Art; Vi, Charlie and Eli do not. Publicly Jake and Nessa met once near admissions, where he introduced himself and gave her a cookie — nothing more. In public he calls her Nessa, she sits apart, and any private meeting must preserve the cover; they drop the act only in genuine privacy. Their real relationship is unchanged. See `Nessa_cover_of_Art.md`.

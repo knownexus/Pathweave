@@ -12,7 +12,7 @@
 
 ## Names — read before writing any Academy scene
 
-The four covers are the same people, not new characters. Each cover has its own record in `character_sheets/covers/`; keep cover facts there and real-person facts on the real person's records.
+The covers are the same people, not new characters. Each cover has its own record in `character_sheets/covers/`; keep cover facts there and real-person facts on the real person's records.
 
 | Cover (spoken at the Academy) | Real person | Room |
 |---|---|---|
@@ -20,9 +20,11 @@ The four covers are the same people, not new characters. Each cover has its own 
 | **Vi / Vierna** | Umbra | 217 |
 | **Charlie** | Jake Thayne | 211 |
 | **Eli / Elias** | Caleb Thayne | 219 |
+| **Nessa** | **Art** — independent; known only to Phill and Art | 224 |
 
 - **Dialogue** in public uses the covers. **Narration** may use real names now that Phill knows them, but must never let "Jake" be ambiguous: when both could be meant, write "Charlie (Jake Thayne)" or "Jake (Phill)".
 - Jake Thayne and Caleb are biological brothers; Phill is their chosen brother. **Thread Phill** is Phill's contingency projection, not a separate person.
+- **Nessa (Art)** is registered and attending, independently of the four (owner ruling, `ALT-SYNC-20261103-085`). Experienced-transfer pathway after excellent entrance assessments; same intake; most core classes overlap; she chooses her own seat. Publicly she and the four are strangers, except her brief admissions introduction to Jake (Phill), who gave her a cookie. **Only Phill and Art know** — Vi, Charlie, Eli, Mira, Artemis, Eve, Novi and all Academy people do not. Her memories and abilities are fully retained; her unfamiliarity is a performance, not amnesia. She drops the act only in genuine privacy with Phill. Not the same person as **Nessa (second year)**. Record: `character_sheets/covers/Nessa_cover_of_Art.md`.
 - **"Umby"** is Phill's established private nickname for Umbra.
 - **Sable** is Phill's shadow-fox creation and Umbra's companion. Sable remains Jake Thayne's passenger from the carriage dare.
 
@@ -74,4 +76,4 @@ All 1 Nov B-grade facts (Human (B) 350, Adaptive/Curious Spirit of Man, [Evoluti
 
 ## Resume instruction — ALT-SYNC-20261103-084
 
-Academy breakfast kitchen. Phill, using cover Jake, has just offered to return after classes and before dinner to teach staff more cooking techniques. The supervisor has not responded. Eight supervised shadows are working; twelve are conditionally offered for the next service. Adrian Vale's chocolate cake is cooling and its finishing components are prepared, but assembly and delivery remain pending. Art, under cover name Nessa, has gone to admissions; no enrollment result is known. Resume without recap.
+Academy breakfast kitchen. Phill, using cover Jake, has just offered to return after classes and before dinner to teach staff more cooking techniques. The supervisor has not responded. Eight supervised shadows are working; twelve are conditionally offered for the next service. Adrian Vale's chocolate cake is cooling and its finishing components are prepared, but assembly and delivery remain pending. Art, under cover name Nessa, has successfully registered and will attend (owner ruling `ALT-SYNC-20261103-085`): Room 224, same intake, independent of the group; only Phill and Art know. In the next classroom scene the four sit near the front and Nessa (Art) arrives separately and sits elsewhere. Resume without recap.

@@ -829,6 +829,10 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 
 
 ## Open threads — ALT-SYNC-20261103-084
-- **Art's Nessa cover and admissions:** Art has gone alone to inquire about Academy enrollment; no acceptance, registration or placement is established.
+- ~~**Art's Nessa cover and admissions:** Art has gone alone to inquire about Academy enrollment; no acceptance, registration or placement is established.~~ **Resolved at `ALT-SYNC-20261103-085`** — registered; see below.
 - **Adrian Vale retirement cake:** chocolate cake baked and cooling; filling, ganache, tempered swirls and 'Happy Retirement' plaque prepared; assembly, decoration and delivery not yet depicted.
 - **Academy kitchen:** Phill's cover Jake is approved for eight supervised shadow arms (maximum two simultaneous cutting tools; safety and stop orders mandatory). Supervisor conditionally permits twelve for the next service if the current one stays smooth. Phill offered further teaching after classes; supervisor has not responded on page. Evidence TX-ASC-20261103-008 through -011.
+
+## Open threads — ALT-SYNC-20261103-085 (owner ruling, `ALT-SYNC-20261103-085`)
+- **Nessa (Art) at the Academy:** registered and attending independently (Room 224; experienced-transfer pathway; same intake). Only Phill and Art know. Open: her first lecture alongside the group (she sits apart); whether and when anyone else learns her identity; her own Academy acquaintances; private Phill/Art meetings under cover; whether she enters the Autumn Sparring Tournament (registration closes Wednesday 4 November).
+- **Name clash:** a pre-existing trainee **Nessa (second year)** was met during exploration; how the Academy distinguishes the two is not established.

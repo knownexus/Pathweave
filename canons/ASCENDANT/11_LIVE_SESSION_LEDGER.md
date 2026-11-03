@@ -11,7 +11,7 @@
 - Parent fork: ROOT (legacy `MAIN`) at `CP-20261002-004 / SYNC-20261002-003`
 - Last checkpoint ID: `ALT-CP-20261102-034`
 - Last successful **complete** safe-canon sync ID: `ALT-SYNC-20261022-033`
-- Latest sync attempt: `ALT-SYNC-20261103-084` (`PARTIAL — Academy arrival and kitchen discoveries promoted; older unresolved work remains`)
+- Latest sync attempt: `ALT-SYNC-20261103-085` (`OWNER RULING — Art registered at the Academy as Nessa; older unresolved work remains`)
 - Next checkpoint sequence: `035`
 - Pending/PARTIAL ASCENDANT checkpoints: `1` (`ALT-CP-20261031-031`)
 - Pending named coverage-repair items tracked here: `10`
@@ -141,3 +141,9 @@ The older pending coverage repairs `ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVE
 
 ## ALT-SYNC-20261103-084 — Academy arrival, breakfast kitchen and retirement cake
 **Status:** PARTIAL; both Academy discoveries promoted into timeline, threads, Art mirror, current state and Phill's crafting-project reference. Original duplicate ledger ID for the second discovery disambiguated as ALT-INDEX-20261103-005. No new in-character activity or checkpoint. Older unresolved coverage, provenance and class-bonus matters remain PENDING. Sources TX-ASC-20261103-008 through -011.
+
+## ALT-SYNC-20261103-085 — Owner ruling: Art registered at the Academy as Nessa
+**Status:** MERGED (owner canon ruling, 3 November; no new transcript). **Resolves:** OT `ALT-SYNC-20261103-084` "Art's Nessa cover and admissions". **Supersedes:** the proposed Room 218 and shared-seating arrangement (never canon).
+**Ruling:** Art's admissions succeed; she is registered and will attend as **Nessa**, independently — not joining Phill, Umbra, Jake Thayne and Caleb's group. Her relationship with Phill and her familiarity with the others are concealed. **Only Phill and Art know.** Placement: Room **224** (same residential wing, further down the corridor; not between Vi 217 and Eli 219); same intake; experienced-transfer pathway after excellent entrance assessments; most core classes overlap; seating independently chosen; publicly strangers except her brief admissions introduction to Jake (Phill) and his cookie; memories and abilities fully retained, no artificial restriction. Art knows exactly who everyone is; her unfamiliarity is a deliberate performance, not amnesia. In genuine privacy she may drop the act with Phill; their relationship is unchanged. Immediate scene: the four sit near the front; Nessa, enrolled in the same lecture, arrives separately and sits elsewhere without approaching them, exchanging familiar looks or showing interest in Phill.
+**Identity rule:** Nessa follows the same cover-layer rules as Jake/Vi/Charlie/Eli — same person, not a new character; cover facts on `character_sheets/covers/Nessa_cover_of_Art.md`, real facts on Art's records. Not the pre-existing trainee **Nessa (second year)** (`ALT-CP-20261021-027`).
+**Targets updated:** `00_CURRENT_STATE.md`, `01_Character_Bible.md`, `03_Relationship_Map.md`, `04_Timeline.md`, `05_Open_Threads_and_Unfinished_Business.md`, `character_sheets/00_Character_Sheets_INDEX.md`, `character_sheets/covers/` (new Nessa record, index and the four cover records), both Art sheets, `court_of_shadows/02_The_Academy_and_Student_Life.md`, `control/00b_Project_Instructions_and_Session_Rules.md`.

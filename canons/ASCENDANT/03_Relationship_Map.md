@@ -958,3 +958,8 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 
 ## Currentization — ALT-SYNC-20261103-083
 - Phill and Art spend a private evening at Art's home following the soul-space course. They affirm their love and freely chosen relationship, share their first intimate night together, and remain affectionate and playful afterward. Art explicitly emphasizes that being his girlfriend is her own choice, not a claim of ownership. This event is not automatically known to others. Evidence: TX-ASC-20261103-001 through -007, callback indexes 138–140.
+
+## Currentization — ALT-SYNC-20261103-085 (owner ruling, `ALT-SYNC-20261103-085`)
+- **Phill & Art — Academy concealment.** Art attends the Academy as **Nessa**, independently. Their relationship is **unchanged** but concealed: publicly Nessa and Jake (Phill) are near-strangers who met once near admissions (cookie). Private encounters must preserve the undercover arrangement; they may drop the act only in genuine privacy. Only Phill and Art know.
+- **Art & Umbra / Jake Thayne / Caleb.** Their real familiarity is unchanged, but none of the three knows Art is at the Academy. Publicly Nessa and Vi, Charlie and Eli are complete strangers. Do not let any of the three recognise or react to her.
+- **Art & Mira / Artemis / Eve.** Not told of the enrollment; their real relationships with Art are unchanged.
