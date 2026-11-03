@@ -3,16 +3,16 @@
 schema: pathweave-live-capture-manifest/v2
 canon: ASCENDANT
 capture_root: canons/ASCENDANT/transcripts/live/captures
-next_sequence: 86
-total_captures: 49
-total_messages: 856
+next_sequence: 87
+total_captures: 50
+total_messages: 870
 last_capture:
-  id: CAP-ASC-20261103-000085
-  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261103-000085.md
-  sha256: de9c12541de860c571454c8c8bce2f5c0e1a411f3413fe0a8c974a5891781e79
-  message_count: 16
-  overlap_with_previous: 0
+  id: CAP-ASC-20261103-000086
+  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261103-000086.md
+  sha256: 0031c4211efe2910257179bc480ad4c2cfe1e3d43beaf339b29a5c4cf1152193
+  message_count: 15
+  overlap_with_previous: 1
 last_message:
   role: USER
-  starts: "Absolutely not, shes my naughty elf. I'm not recommending her to anyone. I'm allowed to be a little greedy sometimes..."
-  ends: "Absolutely not, shes my naughty elf. I'm not recommending her to anyone. I'm allowed to be a little greedy sometimes..."
+  starts: "Oh Mira definitely knows"
+  ends: "Oh Mira definitely knows"
