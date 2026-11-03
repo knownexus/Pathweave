@@ -3,16 +3,16 @@
 schema: pathweave-live-capture-manifest/v2
 canon: ASCENDANT
 capture_root: canons/ASCENDANT/transcripts/live/captures
-next_sequence: 87
-total_captures: 50
-total_messages: 870
+next_sequence: 88
+total_captures: 51
+total_messages: 885
 last_capture:
-  id: CAP-ASC-20261103-000086
-  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261103-000086.md
-  sha256: 0031c4211efe2910257179bc480ad4c2cfe1e3d43beaf339b29a5c4cf1152193
+  id: CAP-ASC-20261103-000087
+  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261103-000087.md
+  sha256: 1721006903fe8aa39991872cf027118cf1a4bbf74cd80dab47f6084ded32f93f
   message_count: 15
-  overlap_with_previous: 1
+  overlap_with_previous: 0
 last_message:
   role: USER
-  starts: "Oh Mira definitely knows"
-  ends: "Oh Mira definitely knows"
+  starts: "*I look at the time - 6:10* Great, time to help with breakfast and bake a cake"
+  ends: "*I look at the time - 6:10* Great, time to help with breakfast and bake a cake"
