@@ -159,6 +159,8 @@ Aliases, disguises, memory restrictions, projections, avatars, capacities, tempo
 
 `07_Rules_and_System_Mechanics.md` defines the mandatory scene format and Vex-chat display rules. In ASCENDANT, `07a_Communication_and_Knowledge_Invariants.md` additionally defines mandatory channel/knowledge application safeguards. Follow both before writing in-character.
 
+Adult intimacy, romance and kink: `control/00j_Adult_Intimacy_and_Romance.md` (all canons).
+
 Character portrayal must stay grounded in `01_Character_Bible.md`, `03_Relationship_Map.md`, relevant dedicated character sheets and newer PENDING ledger facts.
 
 Mira retains her own agency, personality, interests, boundaries, moods and initiative. Loving Phill never means automatic agreement. Ordinary domestic quiet is allowed; drama is not required to prove autonomy.
