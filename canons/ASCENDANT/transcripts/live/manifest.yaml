@@ -3,16 +3,16 @@
 schema: pathweave-live-capture-manifest/v2
 canon: ASCENDANT
 capture_root: canons/ASCENDANT/transcripts/live/captures
-next_sequence: 91
-total_captures: 54
-total_messages: 939
+next_sequence: 92
+total_captures: 55
+total_messages: 946
 last_capture:
-  id: CAP-ASC-20261103-000090
-  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261103-000090.md
-  sha256: 93053f7071ece237d638bf45f6ca45584dcfb339bdd3b1eb28349eac52e8b3b2
-  message_count: 16
-  overlap_with_previous: 2
+  id: CAP-ASC-20261103-000091
+  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261103-000091.md
+  sha256: 4962819c4e01ae1aa2adeb8821426d0c6c9d830ad076d178f7ebb62d7e7ed3ff
+  message_count: 7
+  overlap_with_previous: 0
 last_message:
   role: USER
-  starts: "I'm happy to come back after classes but before dinner and do some more teaching *I smile brightly*"
-  ends: "I'm happy to come back after classes but before dinner and do some more teaching *I smile brightly*"
+  starts: "[[sync]]"
+  ends: "[[sync]]"
