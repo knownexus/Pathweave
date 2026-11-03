@@ -3,16 +3,16 @@
 schema: pathweave-live-capture-manifest/v2
 canon: ASCENDANT
 capture_root: canons/ASCENDANT/transcripts/live/captures
-next_sequence: 90
-total_captures: 53
-total_messages: 925
+next_sequence: 91
+total_captures: 54
+total_messages: 939
 last_capture:
-  id: CAP-ASC-20261103-000089
-  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261103-000089.md
-  sha256: 497e1ac8e970970834d39cee623f2f97b9ddd418ee10cfe45dfc6cf454e3404e
-  message_count: 22
-  overlap_with_previous: 0
+  id: CAP-ASC-20261103-000090
+  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261103-000090.md
+  sha256: 93053f7071ece237d638bf45f6ca45584dcfb339bdd3b1eb28349eac52e8b3b2
+  message_count: 16
+  overlap_with_previous: 2
 last_message:
   role: USER
-  starts: "*without moving or even glancing over, my eyes widen* Ooh, cakes ready *I send the second shadow to take the cake out and move it to a cooling rack, expertly re"
-  ends: "expertly removing it from the cake tin by acting as a perfectly fine, flexible blade, leaving nothing behind. The probe shadow turns off the oven and cleans it*"
+  starts: "I'm happy to come back after classes but before dinner and do some more teaching *I smile brightly*"
+  ends: "I'm happy to come back after classes but before dinner and do some more teaching *I smile brightly*"
