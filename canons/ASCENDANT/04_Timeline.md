@@ -1725,3 +1725,7 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 
 ## Night continuation — ALT-SYNC-20261103-083
 After the obstacle-course gathering, Phill and Art go to Art's home. Art shows Phill her personal bedroom. They affirm love and mutual choice, spend their first intimate night together, and exchange affectionate teasing afterward. The last archived user line in this sequence is Phill's 'Oh Mira definitely knows', responding to Art's joke about Mira knowing her affectionate side. Evidence: TX-ASC-20261103-001 through -007; callbacks 138–140. This later scene supersedes the prior soul-space endpoint for resumption.
+
+
+## Academy morning — ALT-SYNC-20261103-084
+Art takes the cover name **Nessa** (not Tessa), meets Phill's Academy cover Jake as a supposed stranger, accepts a cookie and enters admissions to inquire about enrollment; no outcome is captured. At 06:10 Phill joins the Academy kitchen, is approved to use eight shadow arms under safety supervision and bakes a chocolate retirement cake for Adrian Vale. The cake is removed to cool and filling, ganache, tempered swirls and 'Happy Retirement' plaque are prepared; final assembly and delivery remain unshown. Phill teaches egg cookery, scrambled eggs, French omelettes and omurice; staff improve, and the supervisor conditionally offers twelve arms next service if today's service remains smooth. Phill offers to return after classes to teach; no response captured. Evidence TX-ASC-20261103-008 through -011.

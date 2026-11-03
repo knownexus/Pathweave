@@ -290,3 +290,7 @@ Current baseline:
 
 ## Live Mirror — ALT-SYNC-20261103-083
 Art welcomed Phill to her own home and bedroom following the soul-space course. They affirmed love, mutually chose to deepen their relationship and shared their first intimate night. Art was independently playful, assertive, affectionate and attentive to consent. She emphasized that being Phill's girlfriend is her deliberate choice. They remained close and joked about her affectionate reputation and Mira. These details remain private unless learned in-story. Evidence: TX-ASC-20261103-001 through -007; callback indexes 138–140.
+
+
+## Live Mirror — ALT-SYNC-20261103-084
+After the private evening with Phill, Art dresses, travels near Academy admissions with him and adopts the undercover trainee name **Nessa**, explicitly not Tessa (a different existing trainee). She convincingly treats Phill's cover Jake as a stranger, accepts a cookie and enters admissions alone to ask about enrollment. No admission result is yet known. Preserve cover identity and knowledge boundaries. Evidence TX-ASC-20261103-008 through -010.

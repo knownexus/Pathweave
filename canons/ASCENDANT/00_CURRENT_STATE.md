@@ -3,9 +3,9 @@
 **BRANCH GUARD:** ASCENDANT persistent canon only. Never use this state to update ROOT.
 
 **Current checkpoint:** ALT-CP-20261102-034 — Phill's soul space — rotating obstacle course finished and debriefed; Art's Alibi; poker reveal
-**Latest sync attempt:** `ALT-SYNC-20261103-083` — `PARTIAL` (indexed private-evening discoveries integrated; older unresolved work remains).
+**Latest sync attempt:** `ALT-SYNC-20261103-084` — PARTIAL.
 **Last complete safe-canon sync:** `ALT-SYNC-20261022-033`  
-**Saved endpoint:** latest archived Art/Phill private scene, `TX-ASC-20261103-007` message 0015 (supersedes earlier CP034 scene endpoint).
+**Saved endpoint:** Academy kitchen, TX-ASC-20261103-011 final user line.
 **Scene status:** paused for maintenance; do not advance the story as part of maintenance.  
 **Transcript source:** owner export `TX-ASC-20261102-026`/`-027` (266 msgs, exact, continuous from `[[start]]` after `TX-ASC-20261102-012`; then `-029` (8 msgs; endpoint = `-029` msg 0008); contains CAP-ASC-20261102-000066..079); chunks `140`–`143`.  
 **Rotation note:** the exact CP033 state is in `state_archive/00_CURRENT_STATE_THROUGH_ALT-CP-20261102-033.md`.
@@ -72,6 +72,6 @@ All 1 Nov B-grade facts (Human (B) 350, Adaptive/Curious Spirit of Man, [Evoluti
 - Semantic-index backlog: `TX-ASC-20261101-006`–`-008` remain `pending` (their content is covered by `TX-ASC-20261102-011`).
 - Chunk numbers `135`–`137` are used twice in `reference/transcript_callback_index/` (parallel indexing sessions); both sets are valid.
 
-## Resume instruction — ALT-SYNC-20261103-083
+## Resume instruction — ALT-SYNC-20261103-084
 
-Resume at Art's home, following her and Phill's first intimate night and affectionate teasing. The latest archived line is Phill saying 'Oh Mira definitely knows' after Art jokes that Mira knows her affectionate side. No response from Art to this line is captured. Keep the private scene's knowledge boundaries intact; no recap unless asked.
+Academy breakfast kitchen. Phill, using cover Jake, has just offered to return after classes and before dinner to teach staff more cooking techniques. The supervisor has not responded. Eight supervised shadows are working; twelve are conditionally offered for the next service. Adrian Vale's chocolate cake is cooling and its finishing components are prepared, but assembly and delivery remain pending. Art, under cover name Nessa, has gone to admissions; no enrollment result is known. Resume without recap.

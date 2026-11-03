@@ -826,3 +826,9 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 ## Open threads — ALT-SYNC-20261102-082
 - **The story of Caleb trying to sue Sable** is about to be told to Eve, Art, Artemis and Mira (Caleb disputes Phill's version).
 - **Sable's 8,300 chips:** Umbra confirms Sable "currently owns" them (earlier thread: a joke or real funds; still unresolved).
+
+
+## Open threads — ALT-SYNC-20261103-084
+- **Art's Nessa cover and admissions:** Art has gone alone to inquire about Academy enrollment; no acceptance, registration or placement is established.
+- **Adrian Vale retirement cake:** chocolate cake baked and cooling; filling, ganache, tempered swirls and 'Happy Retirement' plaque prepared; assembly, decoration and delivery not yet depicted.
+- **Academy kitchen:** Phill's cover Jake is approved for eight supervised shadow arms (maximum two simultaneous cutting tools; safety and stop orders mandatory). Supervisor conditionally permits twelve for the next service if the current one stays smooth. Phill offered further teaching after classes; supervisor has not responded on page. Evidence TX-ASC-20261103-008 through -011.
