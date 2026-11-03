@@ -3,16 +3,16 @@
 schema: pathweave-live-capture-manifest/v2
 canon: ASCENDANT
 capture_root: canons/ASCENDANT/transcripts/live/captures
-next_sequence: 85
-total_captures: 48
-total_messages: 840
+next_sequence: 86
+total_captures: 49
+total_messages: 856
 last_capture:
-  id: CAP-ASC-20261103-000084
-  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261103-000084.md
-  sha256: a3b8e26ecf81c09e295627b4cf5f3875ab4c2e0df054cd664a9ce3fa35d9e410
-  message_count: 23
-  overlap_with_previous: 2
+  id: CAP-ASC-20261103-000085
+  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261103-000085.md
+  sha256: de9c12541de860c571454c8c8bce2f5c0e1a411f3413fe0a8c974a5891781e79
+  message_count: 16
+  overlap_with_previous: 0
 last_message:
   role: USER
-  starts: "Hi *i smile* I love you too Art. *i wrap my arms around her, still inside* The naughty little elf was indeed a rousing success"
-  ends: "Hi *i smile* I love you too Art. *i wrap my arms around her, still inside* The naughty little elf was indeed a rousing success"
+  starts: "Absolutely not, shes my naughty elf. I'm not recommending her to anyone. I'm allowed to be a little greedy sometimes..."
+  ends: "Absolutely not, shes my naughty elf. I'm not recommending her to anyone. I'm allowed to be a little greedy sometimes..."
