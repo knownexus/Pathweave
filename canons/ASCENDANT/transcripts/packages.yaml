@@ -847,17 +847,17 @@ packages:
     id: TX-ASC-20261103-004
     date: 2026-11-03
     manifest: transcripts/sessions/2026-11-03/TX-ASC-20261103-004/manifest.yaml
-    semantic_index: pending
+    semantic_index: done
   - order: 173
     id: TX-ASC-20261103-005
     date: 2026-11-03
     manifest: transcripts/sessions/2026-11-03/TX-ASC-20261103-005/manifest.yaml
-    semantic_index: pending
+    semantic_index: done
   - order: 174
     id: TX-ASC-20261103-006
     date: 2026-11-03
     manifest: transcripts/sessions/2026-11-03/TX-ASC-20261103-006/manifest.yaml
-    semantic_index: pending
+    semantic_index: done
   - order: 175
     id: TX-ASC-20261103-007
     date: 2026-11-03
