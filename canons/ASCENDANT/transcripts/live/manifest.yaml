@@ -3,16 +3,16 @@
 schema: pathweave-live-capture-manifest/v2
 canon: ASCENDANT
 capture_root: canons/ASCENDANT/transcripts/live/captures
-next_sequence: 88
-total_captures: 51
-total_messages: 885
+next_sequence: 89
+total_captures: 52
+total_messages: 903
 last_capture:
-  id: CAP-ASC-20261103-000087
-  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261103-000087.md
-  sha256: 1721006903fe8aa39991872cf027118cf1a4bbf74cd80dab47f6084ded32f93f
-  message_count: 15
+  id: CAP-ASC-20261103-000088
+  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261103-000088.md
+  sha256: 4def00ac6b2f13148d391134a7ae319b514674db3d957de9a714dbe171406cda
+  message_count: 18
   overlap_with_previous: 0
 last_message:
   role: USER
-  starts: "*I look at the time - 6:10* Great, time to help with breakfast and bake a cake"
-  ends: "*I look at the time - 6:10* Great, time to help with breakfast and bake a cake"
+  starts: "*two of the shadows finish their task and travel up, along the ceiling and down to the baking area, and begin to prep the cake as though i were doing it persona"
+  ends: " travel up, along the ceiling and down to the baking area, and begin to prep the cake as though i were doing it personally. Then I continue with breakfast prep*"
