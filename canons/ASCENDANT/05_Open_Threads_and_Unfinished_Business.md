@@ -835,4 +835,4 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 
 ## Open threads — ALT-SYNC-20261103-085 (owner ruling, `ALT-SYNC-20261103-085`)
 - **Nessa (Art) at the Academy:** registered and attending independently (Room 224; experienced-transfer pathway; same intake). Only Phill and Art know. Open: her first lecture alongside the group (she sits apart); whether and when anyone else learns her identity; her own Academy acquaintances; private Phill/Art meetings under cover; whether she enters the Autumn Sparring Tournament (registration closes Wednesday 4 November).
-- **Name clash:** a pre-existing trainee **Nessa (second year)** was met during exploration; how the Academy distinguishes the two is not established.
+- ~~**Name clash:** a pre-existing trainee Nessa (second year)~~ **Resolved at `ALT-SYNC-20261103-086`:** that trainee is renamed **Brynn**.

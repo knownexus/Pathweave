@@ -46,7 +46,7 @@ Source key (all paths under `canons/ASCENDANT/`): **UE** = `reference/Court_of_S
 - Charlie (Jake Thayne): steady deadpan foil; deploys the axolotl plush's look against him; left Room 214 with Charlie (CBI-055; CS "Scene").
 - Jake (Phill): friend; received the axolotl plush; predicted the Cookie Assassin note would make people speculate (CBI-055 "Cookie Assassin note").
 - Vi (Umbra): friend/fellow recruit (CBI-055).
-- Anira Pell and trainees Sera, Tomas, Nessa (second year — not Art's cover), Corin, Lysa, Daren: met as part of the group; no individual relationship established (CB "Academy NPCs").
+- Anira Pell and trainees Sera, Tomas, Brynn (second year), Corin, Lysa, Daren: met as part of the group; no individual relationship established (CB "Academy NPCs").
 
 ## 5. Who knows the truth
 

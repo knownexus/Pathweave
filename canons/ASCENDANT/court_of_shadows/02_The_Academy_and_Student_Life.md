@@ -26,7 +26,7 @@ Phill (as **Jake**), Umbra (**Vi**), Jake Thayne (**Charlie**) and Caleb (**Eli*
 | **Library** | General collection, study rooms, historical section, a librarian who helps with archive and architectural references; a maintenance register shows a past inspection covering the old courtyard paving. | `TX-ASC-20261023-002`, `-003` |
 | **Grounds** | Fountain Garden, Observation Gallery 3, the Quiet Hall, upper terrace, an older disused practice courtyard with unidentified worn markings (left undisturbed), the Training Hall, a secluded courtyard where Umbra released Phill's seal. | `ALT-CP-20261021-027`, `TX-ASC-20261023-002`, `TX-ASC-20261027-002` |
 | **Notice boards** | The Autumn Sparring Tournament (below). | `TX-ASC-20261027-001` |
-| **Social web** | Second-year **Nessa** (not Art's cover), third-year **Corin**, neighbours **Lysa** and **Daren**, **Sera**, **Tomas**; and **Tessa** (see her sheet). The "Cookies and Connections" approach. Phill's pocket gadget **DOUG** maps and observes. | `ALT-CP-20261021-027`, -029 |
+| **Social web** | Second-year **Brynn** (formerly recorded as Nessa), third-year **Corin**, neighbours **Lysa** and **Daren**, **Sera**, **Tomas**; and **Tessa** (see her sheet). The "Cookies and Connections" approach. Phill's pocket gadget **DOUG** maps and observes. | `ALT-CP-20261021-027`, -029 |
 
 ## Autumn Sparring Tournament (`ESTABLISHED`)
 

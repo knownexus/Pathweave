@@ -414,3 +414,6 @@ Portrayal corrections the owner issued in play; the corrected version is control
 
 ## Corrections — ALT-SYNC-20261102-082
 - **Package IDs:** the CI importer gave the CAP-079 capture package the ID `TX-ASC-20261102-026`, already used for the owner export on this branch; the capture package was renumbered `TX-ASC-20261102-028`. Anything citing `-026` means the owner export.
+
+## Corrections — ALT-SYNC-20261103-086
+- **Second-year trainee renamed (owner, 3 November):** the second-year trainee met during the first-evening classroom exploration (`ALT-CP-20261021-027`) is now **Brynn**, not Nessa, so that "Nessa" refers only to Art's Academy cover. This supersedes "Nessa (second year)" wherever it appears in transcripts, ledger archives and older ledger entries (`ALT-SYNC-20261103-085`); those sources are left unchanged as evidence. Nothing else about the trainee changes.

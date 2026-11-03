@@ -2,7 +2,7 @@
 
 **BRANCH GUARD:** ASCENDANT persistent canon only. Never use this file to update ROOT. **Same person, not a new character:** this file holds only what belongs to the cover "Nessa" worn by **Art**. Facts true of Art regardless of the cover go on Art's own records (`01_Character_Bible.md`, `03_Relationship_Map.md`, `character_sheets/current/Art_Character_Sheet.md`, `character_sheets/system_profiles/Art_System_Profile.md`); see `00_COVER_IDENTITIES.md` for the layer rules.
 
-**Name clash guard:** a **different, pre-existing** trainee called **Nessa (second year)** was met by the four during exploration (`ALT-CP-20261021-027`; CB "Academy NPCs"). That trainee is **not Art** and has no connection to this cover. Art's cover is a **new intake** trainee in the same intake as Phill, Umbra, Jake Thayne and Caleb. When both could be meant, write "Nessa (Art)" or "Nessa (second year)". Art chose Nessa after OOC rejected **Tessa**, an existing trainee (`TX-ASC-20261103-008`–`-010`).
+**Name note:** the second-year trainee the four met during exploration (`ALT-CP-20261021-027`) was originally recorded as Nessa and was **renamed Brynn** by owner ruling (`ALT-SYNC-20261103-086`). Brynn is not Art and has no connection to this cover. "Nessa" at the Academy now means Art's cover only: a **new intake** trainee in the same intake as Phill, Umbra, Jake Thayne and Caleb. Art chose Nessa after OOC rejected **Tessa**, an existing trainee (`TX-ASC-20261103-008`–`-010`).
 
 ## Current status — owner ruling, 3 November (`ALT-SYNC-20261103-085`)
 
@@ -36,7 +36,7 @@ Source key (all paths under `canons/ASCENDANT/`): **UE** = `reference/Court_of_S
 | Dorm room | **224** — same residential wing as the four, further down the corridor |
 | Training cohort | Same intake as Phill, Umbra, Jake Thayne and Caleb |
 | Academic placement | Experienced-transfer pathway, following excellent entrance assessments |
-| Classes | Most core classes overlap naturally with the group |
+| Classes | Most core classes overlap naturally with the group. Full timetable: `reference/Court_of_Shadows_Training_Academy_Nessa_Timetable.md`; all five at a glance: `reference/Academy_Timetables_Quick_Reference.md` |
 | Seating | Independently chosen, not with the four |
 | Public relationship | Strangers, except for her brief introduction to Jake (Phill) at admissions |
 | Memories and abilities | Fully retained; no artificial restrictions |
@@ -68,10 +68,16 @@ Source key (all paths under `canons/ASCENDANT/`): **UE** = `reference/Court_of_S
 - Art's real relationship with Phill (girlfriend; love, intimacy, private language such as "My Art" / "Your Art") stays on her real records and must **not** surface publicly through Nessa (RM; AS).
 - Art's real familiarity with Umbra, Jake Thayne and Caleb (e.g. the soul-space course, poker, revenge coalitions) must not surface through Nessa. In particular, Umbra's debts to Art and the Art + Artemis revenge coalition are invisible at the Academy.
 - Nessa's unrestricted abilities are real, but she is still bound by Academy rules (e.g. tournament Novice rules); her excellent entrance assessments explain her placement. Do not narrate her drawing attention by displaying power beyond what a strong experienced transfer would plausibly show unless the scene calls for it.
-- Do not merge Nessa (Art) with **Nessa (second year)**.
+- Do not merge Nessa (Art) with **Brynn (second year)**, the trainee formerly recorded as Nessa.
 - Never copy a cover claim onto Art as a real fact.
 
 ## 8. History
 
 - **3 November (`TX-ASC-20261103-008`–`-010`):** after the private evening, Art and Phill dressed and teleported near admissions. Art adopted the name Nessa, convincingly played a stranger to Jake (Phill), accepted a cookie and went alone into admissions.
 - **Owner ruling, 3 November (`ALT-SYNC-20261103-085`):** registration succeeded; placement as in §3. In the next classroom scene the four sit near the front; Nessa arrives separately, enrolled in the same lecture, and sits elsewhere without approaching the group.
+
+## 9. Timetable — `ALT-SYNC-20261103-086`
+- Same cohort section for core classes; a seat she chose herself. Her ◐ split periods are with cohort or transfer trainees, never with the four. In team exercises she is on a different cohort team. Mon/Wed assigned study is at her own table.
+- Her weekly path-specific slot is **transfer-pathway advanced-standing practice** (Observation Galleries / Quiet Hall), away from the four's slots in Penumbra Hall and the Warded Casting Rooms.
+- Her entrance assessments, sat individually at admissions, stand in for the Week-1 baselines. Individual slots: Week 3 Thu records feedback 15:20; Week 4 Fri Warden interview 14:55.
+- Grids: `reference/Court_of_Shadows_Training_Academy_Nessa_Timetable.md` (images `reference/images/family_intake_timetables/nessa_*.png`).

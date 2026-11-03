@@ -17,7 +17,7 @@
 - Nessa follows the same layer rules as the four covers: same person, not a new character; cover facts on the cover record, real facts on Art's records.
 - Differences: Art is **not** memory- or ability-restricted, is **not** a party to the exercise agreement, and is at the Academy **independently** of the four. Publicly she and the four are strangers, apart from her brief admissions meeting with Jake (Phill) and his cookie.
 - **Only Phill and Art know** Nessa is Art. Vi (Umbra), Charlie (Jake Thayne), Eli (Caleb), Mira, Artemis, Eve, Novi and all Academy people do not. Her unfamiliarity is a deliberate performance, not amnesia.
-- **Name clash:** "Nessa (second year)", met during exploration (`ALT-CP-20261021-027`), is a different, pre-existing trainee. Write "Nessa (Art)" or "Nessa (second year)" whenever both could be meant.
+- **Name clash resolved:** the second-year trainee met during exploration (`ALT-CP-20261021-027`) was renamed **Brynn** at `ALT-SYNC-20261103-086`. "Nessa" at the Academy now means Art's cover only.
 
 ## Which record a fact goes on
 

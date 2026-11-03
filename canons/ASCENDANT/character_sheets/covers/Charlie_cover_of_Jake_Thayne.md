@@ -51,7 +51,7 @@ Source key (all paths under `canons/ASCENDANT/`): **UE** = `reference/Court_of_S
 - Eli (Caleb): constant sparring partner in banter ("Fuck you, Eli."); Eli uses the axolotl plush's flat look against him; left Room 214 with Eli after reclaiming the duck (TX-ASC-20261020-009 msg 0007; CBI-055; CS "Scene").
 - Note: in real life Caleb is Jake Thayne's ("canon") little brother (TX-ASC-20261020-007 msg 0001); this sibling relation is not stated as part of the covers.
 - Vi (Umbra): friend/fellow recruit (CBI-055).
-- Anira Pell, Sera, Tomas, Nessa (second year — not Art's cover), Corin, Lysa, Daren: met as part of the group; no individual relationship established (CB "Academy NPCs").
+- Anira Pell, Sera, Tomas, Brynn (second year), Corin, Lysa, Daren: met as part of the group; no individual relationship established (CB "Academy NPCs").
 
 ## 5. Who knows the truth
 

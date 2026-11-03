@@ -71,7 +71,7 @@ Promoted from `ALT-INDEX-20261020-002` F003 and replay commentary, and `ALT-INDE
 
 - **Restricted Phill ("Jake") — knowledge boundary while the undercover exercise is active.** He believes he is a Crafter with no meaningful combat-training history and does not know that his name and appearance are a cover, that Vi, Charlie and Eli are Umbra, Jake Thayne and Caleb, that his combat memory was deliberately restricted, or that an exercise is running. He keeps his personality, values, relationship continuity, crafting, pre-System security/infiltration experience and spatial storage. Use Jake/Vi/Charlie/Eli in his presence. Full rules: `reference/Court_of_Shadows_Undercover_Recruit_Exercise.md` §§1–3.
 - **Umbra, Jake Thayne and Caleb** keep their underlying identities and knowledge under their covers; their accumulated combat-training layers are restricted under their own agreements, and they retain independent restoration routes. The owner's instruction stands: they are "all still Umbra, Phill, Jake and Caleb". (`TX-ASC-20261021-006` msg 0005)
-- **Academy NPCs established:** Registrar **Anira Pell**; trainees **Sera** (Room 215; age not established), **Tomas** (216), **Lysa** and **Daren**, **Nessa** (second year — a different person from Art's cover Nessa, see `character_sheets/covers/Nessa_cover_of_Art.md`), **Corin** (third year); **Keith Varun** (Gallery 3). No further personality or role detail is established.
+- **Academy NPCs established:** Registrar **Anira Pell**; trainees **Sera** (Room 215; age not established), **Tomas** (216), **Lysa** and **Daren**, **Brynn** (second year) (renamed from Nessa at `ALT-SYNC-20261103-086`), **Corin** (third year); **Keith Varun** (Gallery 3). No further personality or role detail is established.
 
 ## ASCENDANT Current Living-State Update — ALT-SYNC-20261020-025 (index discoveries)
 
@@ -1578,5 +1578,5 @@ Art has **successfully registered** at the Court of Shadows Academy under the co
 - **Placement:** Room **224** (same residential wing, further down the corridor); same intake; experienced-transfer pathway after excellent entrance assessments; most core classes overlap; seating independently chosen.
 - **Knowledge boundary:** **only Phill and Art know** Nessa is Art. Umbra, Jake Thayne, Caleb, Mira, Artemis, Eve, Novi and all Academy people do not. Art knows exactly who everyone is; her unfamiliarity is a deliberate performance, not amnesia.
 - **Portrayal:** publicly she treats Jake (Phill) only as the friendly trainee who introduced himself and gave her a cookie near admissions, and Vi, Charlie and Eli as strangers. She keeps her own routine, acquaintances and interests, does not gravitate to the group in class, and drops the act only where privacy with Phill is genuine.
-- Not to be confused with the pre-existing trainee **Nessa (second year)**.
+- The second-year trainee once recorded as Nessa is now **Brynn** (`ALT-SYNC-20261103-086`); there is only one Nessa at the Academy.
 - Cover record: `character_sheets/covers/Nessa_cover_of_Art.md`.

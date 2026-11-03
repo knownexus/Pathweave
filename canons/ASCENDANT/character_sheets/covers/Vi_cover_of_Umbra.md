@@ -48,7 +48,7 @@ Source key (all paths under `canons/ASCENDANT/`): **UE** = `reference/Court_of_S
 - Jake: his girlfriend in his understanding; she checked his disguise sat naturally; at intake he kissed her cheek and rested against her; endpoint: in Room 214 on his bed, "Come sit with me, love." (TX-ASC-20261020-009 msg 0007; LSL ALT-INDEX-20261021-007; CS "Scene").
 - Valued that Jake did not make himself the centre of Lysa and Daren's moment (CBI-055 "Dinner economics").
 - Charlie and Eli: friends/fellow recruits; teases Charlie ("If the timetable gods are kind, Charlie gets dawn conditioning.") (TX-ASC-20261021-002 msg 0006).
-- Registrar Anira Pell, trainees Sera, Tomas, Nessa (second year — not Art's cover), Corin, Lysa, Daren: met as part of the group; no individual Vi relationship established (CB "Academy NPCs"; UE §9, §11).
+- Registrar Anira Pell, trainees Sera, Tomas, Brynn (second year), Corin, Lysa, Daren: met as part of the group; no individual Vi relationship established (CB "Academy NPCs"; UE §9, §11).
 
 ## 5. Who knows the truth
 
