@@ -47,8 +47,8 @@ These values are identity-level visual canon where explicitly established.
 | **Mira / Mirael Fen** | **160 cm** | LOCKED | Petite wood-elf hunter |
 | **Blue** | **160 cm** | DERIVED-LOCKED | Physically Mira except blue hair/eyes |
 | **Novi** | **155 cm** | DERIVED-LOCKED | Younger visual version of Umbra |
-| **Art** | not numerically fixed | LOCKED | Canon says petite/short; do not invent a number |
-| **Artemis** | not numerically fixed | PARTIAL / DERIVED BASE | Generally resembles Art; long hair is established |
+| **Art** | **164 cm** | LOCKED | Petite proportionate adult wood elf; natural silver-white short pixie |
+| **Artemis** | **164 cm** | PARTIAL / DERIVED BASE | Exactly Art's height; same appearance family; long hair |
 
 ### Group-image scale rule
 
@@ -59,6 +59,7 @@ When exact heights above are used in the same image, preserve them on the same g
 - Aeon is **5 cm shorter** than Phill/Jake.
 - Umbra is **15 cm taller** than Novi.
 - Mira/Blue are **5 cm taller** than Novi.
+- **Art and Artemis are exactly the same height: 164 cm**, 4 cm taller than Mira/Blue; do not give Artemis a taller goddess-scale silhouette by default.
 
 Do not use artistic composition as an excuse to permanently rescale identities.
 
@@ -190,21 +191,21 @@ Therefore Blue is also **160 cm**.
 
 ## 3.7 Art — LOCKED
 
-**Detailed authoritative lock:** `../character_sheets/Art_Character_Sheet.md` → **Canonical visual reference (Phill-authored, 2026-09-28)**.
+**Detailed authoritative lock:** `../character_sheets/Art_Character_Sheet.md` → **Current Art visual identity lock (Phill-approved, 2026-11-03)**. The earlier 2026-09-28 prompt there is historical and superseded where inconsistent.
 
 **Identity-critical summary:**
 - Adult wood-elf woman, early-20s visual presentation.
-- Petite, short, slim/lightly toned athletic build; exact numeric height is **not established**.
+- **164 cm**, petite, slim/lightly toned athletic build with natural adult anatomical proportions, normal neck length and realistic leg-to-torso ratio.
 - Soft rounded heart-shaped face; full rounded cheeks; delicate narrow chin.
 - Large **hazel-green eyes**.
 - Tiny short straight nose with rounded tip.
 - Small soft pink lips with fuller lower lip.
 - Warm pale ivory skin with freckles over face/shoulders/upper arms.
-- Short messy **chestnut pixie cut**.
+- Short messy naturally **silver-white pixie cut** with choppy wisps and flyaways.
 - Elegant elf ears with only slight upward taper.
 - Bow/back quiver are recognizable ranger equipment when appropriate.
 
-**Key separation from Mira:** Art = chestnut hair + hazel-green eyes; Mira = light-brown hair + warm-brown eyes.
+**Key separation from Mira:** Art = silver-white hair + hazel-green eyes + 164 cm; Mira = light-brown hair + warm-brown eyes + 160 cm.
 
 ---
 
@@ -262,7 +263,7 @@ Umbra
 └── Novi = younger Umbra visual stage + 155 cm + softer maturity/presence
 
 Art
-└── Artemis = same general appearance family, but long hair is established
+└── Artemis = same general appearance family and 164 cm height, but long hair is established
              (still PARTIAL until Artemis-specific lock details are approved)
 ```
 
@@ -292,7 +293,7 @@ All four are tall human-presenting men and can easily collapse into a generic fa
 All three can read as petite freckled wood-elven women.
 
 - **Mira:** light-brown hair, warm-brown eyes, 160 cm, shaggy short bob/pixie, compact hunter read.
-- **Art:** chestnut pixie, hazel-green eyes, rounded softer heart-shaped face, exact height not numerically fixed.
+- **Art:** natural silver-white pixie, hazel-green eyes, softer rounded heart-shaped face, **164 cm**; keep realistic neck/legs and consistent facial identity.
 - **Blue:** exactly Mira's face/body/height, but blue hair + blue eyes.
 
 Do not use eye/hair colour alone as permission to change facial geometry.
@@ -308,9 +309,9 @@ They should look clearly connected **and** clearly different in age-stage and st
 
 ## 5.4 Art / Artemis
 
-Current established rule: Artemis has the **same general appearance family as Art**, with the clearest established difference being **long hair for Artemis vs short hair for Art**.
+Current established rule: Artemis has the **same general appearance family and exact 164 cm height as Art**, with the clearest established difference being **long hair for Artemis vs short silver-white pixie hair for Art**.
 
-This is not yet a complete Artemis lock. Do not invent her exact hair length/style, numeric height or other unestablished specifics just to finish a prompt.
+This is not yet a complete Artemis lock. Do not invent Artemis's exact long-hair length/style/colour or other unestablished specifics merely to finish a prompt. Both are 164 cm at normal scale.
 
 ---
 
@@ -320,7 +321,7 @@ This is not yet a complete Artemis lock. Do not invent her exact hair length/sty
 
 Clothing may change naturally unless a scene explicitly fixes it. Do not make an approved reference outfit into a permanent uniform unless canon says it is.
 
-Current explicit variable-wardrobe characters include Phill, Jake, Caleb and Aeon; the same general principle applies elsewhere unless a specific uniform/equipment state is canonically required.
+Current explicit variable-wardrobe characters include Phill, Jake, Caleb, Aeon and Art; Art's cosy lightweight homewear and functional ranger layers are situational examples, not canonized fixed possessions or a uniform.
 
 ## 6.2 Equipment is not automatically identity
 

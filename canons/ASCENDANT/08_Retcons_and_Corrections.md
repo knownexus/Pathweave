@@ -10,6 +10,18 @@
 
 ---
 
+## Phill-approved character visual correction — Art / Artemis (2026-11-03)
+
+**Scope:** visual portrayal and image-generation continuity only, not a new in-story transformation, event, item grant or change of skills.
+
+- **Previous Art visual reference (2026-09-28):** short messy chestnut pixie; petite stature without a numeric height. Artemis was generally similar with long hair, height unspecified.
+- **Current corrected Art appearance (Phill, 2026-11-03):** **164 cm**, petite and naturally proportioned adult wood elf, **naturally white / silver-white short tousled pixie**, soft round heart-shaped freckled face, large hazel-green eyes, gentle outward-pointing ears, realistic neck, torso and leg proportions. Keep the same recognizable face and anatomy across high-quality cinematic domestic and hunting depictions.
+- **Current corrected Artemis height:** **164 cm exactly**, equal to Art; Artemis retains **long** hair. This does not independently lock its precise style or colour.
+- **Clothing / poses:** Art can wear soft, smooth lightweight opaque home fabrics and comfortable knits, or practical flexible ranger/hunting layers and bow/quiver when appropriate. Her clothing and poses are scene-dependent, not permanent possessions, behaviours or facts implied by illustrative reference images. Preserve believable body geometry in sitting, curled, crouching, standing and archery positions.
+- **Authority:** the current visual lock in `01_Character_Bible.md` and the updated `reference/Character_Visual_Identity_Bible.md`; dedicated Art and Artemis sheets mirror these. The original 2026-09-28 Art prompt is preserved for provenance and is **superseded wherever it conflicts**.
+
+---
+
 ### RC-01 — Segment 035: "Moreanga" → "Morenaga"  
 - **Draft/old version:** The independent Minaga's joke nickname was written as "Moreanga."  
 - **Corrected canon:** The nickname is "Morenaga," retconned throughout.  
