@@ -3,16 +3,16 @@
 schema: pathweave-live-capture-manifest/v2
 canon: ASCENDANT
 capture_root: canons/ASCENDANT/transcripts/live/captures
-next_sequence: 83
-total_captures: 46
-total_messages: 803
+next_sequence: 84
+total_captures: 47
+total_messages: 819
 last_capture:
-  id: CAP-ASC-20261103-000082
-  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261103-000082.md
-  sha256: 823d9c1e0abb0086d642d1290e4c07eff901351e6f694a0ccb438f89954641df
-  message_count: 16
+  id: CAP-ASC-20261103-000083
+  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261103-000083.md
+  sha256: ad2d1271eaee190743ba35b21de0b54fccb4acbd08e4192313b2939b2a731805
+  message_count: 18
   overlap_with_previous: 2
 last_message:
   role: USER
-  starts: "Me too my love"
-  ends: "Me too my love"
+  starts: "Yes, still good"
+  ends: "Yes, still good"
