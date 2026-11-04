@@ -13,10 +13,10 @@
 | Creation | Made for / held by | Rarity | Status |
 |---|---|---|---|
 | **Troublebug** (successor bow) | Phill | **Sacred**, B-grade | Done (1 Nov) |
-| Original signature bow (name open) | Phill | Mythical, badly damaged, kept | Done (superseded as primary) |
+| Original signature bow ("my bow"; unnamed) | Phill | Mythical, badly damaged, kept | Done (superseded as primary); repair planned |
 | Paired short swords | Phill | Not established | Done |
 | Lightweight C-grade hunting armour | Phill | C-grade, rarity not established | Done |
-| Phasing armour (prototype) | Phill | Not established | Done |
+| Phasing armour (finished; prototype earlier) | Phill | **Divine** | Done |
 | Aegis of the Unseen Horizon | Jake Thayne | **Transcendent, Path-Bound** | Done (1 Nov) |
 | Hubris | Jake Thayne | **Sacred** bow, soulbound | Done |
 | Hat of the Silly Silly Snake | Villy | Mythical, Nascent-Path | Done |
@@ -33,7 +33,7 @@
 | Shadownet translator | Umbra / the Court | Not established | Active (Court testing) |
 | Transformation collars (Vex, Artemis, Owlbra) | Phill, Artemis, Umbra | Not established | Done |
 | DOUG | Phill | Not established | Done |
-| Desolation containment devices | Phill | Not established | Done (tested) |
+| Desolation containment devices ([Assassin Trap]; [Friendly Assassin Trap]) | Phill | Mythical (each) | Done (tested) |
 | Derek the chair | Phill | Mana construct | Done |
 | Tattoos (Artemis's Flutters, Jake's wager tattoos) | Artemis, Jake Thayne | Not System items | Done |
 | Translucent plates (nine) | Phill and eight friends | Not established | Done |
@@ -48,10 +48,10 @@
 
 ### Phill's own gear
 - **[Troublebug]** — **Sacred**, B-grade successor hunting bow, made 1 Nov from the spare laminated carapace and fresh spider silk of the same spider-like Unique Lifeform as the original (no other rare material was used), with the damaged original as the Record source. During the craft Phill pushed [Perfect Harvest of Worthy Prey] (Epic after the audit) to guide a legacy directly from the old bow into the new one without possessing it, and the skill evolved into Sacred [Inheritance Without Possession]; [Appraisal of Form, Record, Path, and Function], [Perfect Desolate Separation], [Interface Without Assimilation] (a temporary controlled interface keeping the two bows distinct) and [Harmonization of Material and Record] supported it. Inherited legacy: **Proven Continuity Through Remaking** (the precedent, not the old bow's identity, history, ownership or bearer relationship). Traits: **Inherited Legacy**; **Living Tension Architecture** (heavier draw than the old bow, still real effort at Phill's 60k+ Strength; later reforging can retune it); **Separated Conduction** (Shadow and Desolation on separate internal routes; the bow generates neither and copies no Class skill); **Path-Open Attunement** (develops with Phill; imposes no Path). Tests: a Shadow arrow punched through the target into the reinforced backstop with little visible bleed and a clean release; a Desolation arrow cut a narrow deep channel with local crumbling, left no crack, and the residue drained from the conduction path with faint after-vibration. Named by Phill (distinct from Umbra's dare nickname "Troublebug" for him). No attribute numbers established. Source: `TX-ASC-20261101-005`, `-006`; `02_Phill_Stat_Sheet.md` §1.9.
-- **Original signature bow** (name intentionally left open) — made at E-grade from the remains of a Unique Lifeform (earned [Crafter of the Unique]); reforged through D-grade into **Mythical** (earned [Myth Originator]); keeps evolving through C-grade. Extreme draw strength. It was badly damaged during the Floor-100 period; Phill's successor is [Troublebug] (above), and this bow was kept intact, badly damaged and itself, not consumed. Source: `02_Phill_Stat_Sheet.md` §1.9; ALT-SYNC-20261005-004.
+- **Original signature bow** (name intentionally left open) — made at E-grade from the remains of a Unique Lifeform (earned [Crafter of the Unique]); reforged through D-grade into **Mythical** (earned [Myth Originator]); keeps evolving through C-grade. Extreme draw strength. It was badly damaged during the Floor-100 period; Phill's successor is [Troublebug] (above), and this bow was kept intact, badly damaged and itself, not consumed. **Repair plan (ALT-SYNC-20261104-089):** restore it as itself, keep the visible damage and history, make it whole again and give it a place in his workshop; never named ("my bow" for about 50 years when Charlie asked). Not started. Source: `02_Phill_Stat_Sheet.md` §1.9; ALT-SYNC-20261005-004.
 - **Paired short swords** — personally crafted, complementary: one Desolation-oriented (magical reinforcement, armour, barriers, persistent effects, regeneration), one Shadow-oriented (speed, misdirection, concealed attacks, unusual angles); built for fast bow/blade switching. Source: `02_Phill_Stat_Sheet.md` §1.9.
 - **Hunting armour** — personally crafted, lightweight C-grade; priority mobility > magical resistance > environmental resistance > physical protection. Source: §1.9.
-- **Phasing armour** — separate equipment worn under his shadow armour (the shadow armour itself is a manual skill); a prototype intent-locked, selective covered-region phasing armour that phases at the point of contact so an arrow passes through. Unnamed, no rarity. Source: `07b_Mechanics_Reference.md` (ALT-SYNC-20261022-032, ALT-CP-20261018-023).
+- **Phasing armour** — separate equipment worn under his shadow armour (the shadow armour itself is a manual skill); a prototype intent-locked, selective covered-region phasing armour that phases at the point of contact so an arrow passes through. **Now finished and Divine** (owner, `ALT-SYNC-20261104-089`): worn daily under his clothes; principle survival; reacts to intent; unnamed. Demonstration for Vale pending at the CP036 endpoint. Source: `07b_Mechanics_Reference.md` (ALT-SYNC-20261022-032, ALT-CP-20261018-023).
 - Phill has never used attribute-granting equipment; the seven stored set frameworks were **purchased**, not made (§1.9).
 
 ### Made for others
@@ -78,7 +78,7 @@
 - **Shadownet translator** — **Active**, built and in Court testing. Shadow device carrying intent as resonance, tuned to Umbra's Shadow Realm so it needs no operator; converts speech to resonance and back for the aware shadows; given to Umbra. Building it upgraded [Shadowed Assembly] Ancient → Legendary. Source: `court_of_shadows/07_…`; `07b`.
 - **Transformation collars** — Blue designed the original VEX fox-transformation platform; Phill substantially improved it (staged proprioception handoff, wearer-governed instinct channels, anti-emotional-inference clause, Dynamic Instinct Governor, selectable Embodiment Depth: Form / Integrated / Native). Versions: Phill's Vex fox form; Artemis's collar (form-only for grade purposes); Umbra's barn-owl form "Owlbra". Source: `07b`; `01_Character_Bible.md`.
 - **DOUG** — autonomous spherical observation and mapping gadget (configurable highlighting, occlusion limits); boops, darts at and mildly shocks Charlie, guards seats, delivers cookies. Source: covers; `04_Timeline.md`.
-- **Desolation containment devices** — small triangular devices: threshold momentum removal; a four-device square contained Umbra's attempted escape (including a shadow-realm transition). Release passphrase "please". Hidden mechanics not established. Source: `02_Phill_Stat_Sheet.md` Section 2.
+- **Desolation containment devices = [Assassin Trap] (Mythical)** (owner name/rarity, `ALT-SYNC-20261104-089`): lock round a target and project a field negating force, movement and energy; remote or passcode release; secondary Desolation flood only on Phill's activation and safety bypass, mechanically inert otherwise. **[Friendly Assassin Trap] (Mythical)**: version with no Desolation, which he uses for training; one is with Quartermaster Vale for inspection. Earlier description: small triangular devices: threshold momentum removal; a four-device square contained Umbra's attempted escape (including a shadow-realm transition). Release passphrase "please". Hidden mechanics not established. Source: `02_Phill_Stat_Sheet.md` Section 2.
 - **Derek the chair** — mana-constructed chair from Minaga's Labyrinth, named and carried; upgraded with storage pockets and a shadow-lined quick-release sling. Source: glossary.
 
 ## Part 5 — Tattoos, gifts and keepsakes
@@ -163,3 +163,13 @@
 ## Keth Varun "retirement" cake — updated ALT-SYNC-20261103-087; recipient corrected ALT-SYNC-20261103-088
 **Recipient:** Keth Varun (mock retirement from careless hypothetical declarations, `TX-ASC-20261029-004`; instructor name per owner correction `ALT-SYNC-20261029-057`). Earlier SYNC084/087 text naming student Adrian Vale followed an assistant narration error in CAP-ASC-20261103-000088 and is superseded.
 **Status:** ASSEMBLED AND DECORATED; **delivery/retirement tea pending**. During Academy breakfast Phill (cover Jake) baked the cake, removed it to cool, then completed the chocolate filling, glossy ganache, tempered swirls and 'Happy Retirement' plaque through supervised shadow assistance. Completion is an active-conversation fact after TX-ASC-20261103-011; the intervening literal capture is incomplete (GAP-ASC-20261103-001). No cake delivery, serving, new equipment or mechanical change is established.
+
+## Lesson-day creations and projects — ALT-SYNC-20261104-089
+- **Quill** — persistent shadow kitten folded from his shadow greatsword; untethered, sustained by ambient mana; given to Sylas Orrin, who named him. Done.
+- **Shadow workshop models** — two permanent shadow miniatures (Vale's workshop as it is and Phill's redesign), left with Vale. Done.
+- **Archive proposal** — 9 pages, "Communal, vetted and catalogued Information archive" plus governance; with Seris Veyra for review. Done (writing).
+- **Duck-family drawing** (card symbols for the group) — kept by Vi. Done.
+- **Cookie waiver, preference form and subscription form** — Vale signed; weekly Friday delivery by Noodle at ingredient cost. Active.
+- **Mantle of the Unbroken Retreat collaboration** — Vale's Legendary mantle: stress-following reinforcement, passive safety layer, adaptive responses; Mythical not promised. Proposed/agreed.
+- **Phill's Academy outer garment** — co-design with Vale: dark charcoal, no snagging, see-through hood, mounts for 2 short swords, a bow and 2 daggers; enchantments off for training. Active.
+- **Old bow repair** and **phasing armour** status: see above.

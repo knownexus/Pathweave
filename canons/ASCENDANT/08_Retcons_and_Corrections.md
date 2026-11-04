@@ -420,3 +420,9 @@ Portrayal corrections the owner issued in play; the corrected version is control
 
 ## Corrections — ALT-SYNC-20261103-088
 - **Retirement-cake recipient (maintenance correction, evidence-based; owner may override):** the chocolate cake Phill (cover Jake) baked and decorated at Academy breakfast is for **Keth Varun's** mock "retirement" (from careless hypothetical declarations) tea in the faculty common room, promised in `TX-ASC-20261029-004` to the instructor whom owner correction `ALT-SYNC-20261029-057` names Keth Varun. The assistant narration line "Then Adrian Vale was getting a proper cake." in `CAP-ASC-20261103-000088` conflated the raw-transcript label "Professor Vale" with student **Adrian Vale**; the user never named a recipient in `TX-ASC-20261103-008`–`-012`. SYNC084/087 text naming Adrian Vale is superseded in live canon (current state, timeline, open threads, Jake cover record, crafting projects, callback index 141). Immutable captures and older ledger entries keep the original wording as evidence. Adrian Vale remains a student; no retirement is established for him.
+
+## Corrections — ALT-SYNC-20261104-089
+- **Charlie (Jake Thayne) drift (owner, `TX-ASC-20261104-002` msgs 0024–0025):** his "kiss from Jake" lines (msg 0023) are superseded. He is brotherly with Phill and loves Artemis; keep him sharp and substantive, not a running punchline.
+- **Vale's credulity (owner, `-005` msg 0002):** Vale must not casually accept extraordinary crafting claims (a Sacred item in an hour); he verifies.
+- **Phasing armour status (owner, `-003` msg 0042; `-005` msg 0046):** the phasing armour is **finished and Divine**. Supersedes "prototype, no rarity" in live records.
+- **Containment devices (owner, `-003` msgs 0048, 0054):** the triangular Desolation containment device is the **Assassin Trap [Mythical]**; a no-Desolation **Friendly Assassin Trap [Mythical]** exists.

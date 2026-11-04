@@ -81,3 +81,11 @@ Names of the sparring-tournament officials, the instructors above, and which mas
 
 ## Addition — ALT-SYNC-20261101-062
 - **Phill's planned assessment:** a Kobayashi Maru-style compound assignment (fixed lockdown protocol; scored on judgement, command and personnel preservation). Sample score: Umbra 100/100 (pass 70). Operatives in the demonstration: Ressa and Dalen.
+
+## Classes attended — ALT-SYNC-20261104-089 (`TX-ASC-20261104-001`–`-005`)
+| Class | Taught by | What happened |
+|---|---|---|
+| **COS: Three Shadows founding lesson** | Seris Veyra | Fragments A/B/C plus the hidden D (post-event inspection, eleven days after). Jake: recon not assassination; operative alone decides to proceed; "to exist"; 9-page archive/governance proposal handed in for review. Nessa sat apart and answered once. |
+| **Baseline: Mana & shadow affinity** | Talwyn Asher, Sylas Orrin | Private disclosure room. Jake: combined reading with Ori consenting; exceptional stability; Desolation disclosed to Talwyn only, not tested; manual shaping, full armour, nascent Authority, causal negation; gave Sylas the kitten **Quill**. Recorded as "demonstrably beyond introductory level". Vi: six-thread control; precision contest with Jake (moving targets, then live decoys). Charlie: alchemist droplet control. |
+| **Communication baseline** | Unnamed instructor | Screened partner diagrams. Jake/Vi passed: excellent accuracy, appropriate clarification, one noted procedural violation (ducks). |
+| **Quartermaster fitting (15:20)** | Jorren Vale | Katie's hood; mantle collaboration; issue-register loopholes fixed; trousers/egg dispute; kit signed. |

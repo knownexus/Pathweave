@@ -838,7 +838,19 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 - ~~**Name clash:** a pre-existing trainee Nessa (second year)~~ **Resolved at `ALT-SYNC-20261103-086`:** that trainee is renamed **Brynn**.
 
 ## Open threads — ALT-SYNC-20261103-087
-- **Immediate classroom:** Seris Veyra's Three Shadows founding lecture has not begun. Jake, Vi, Charlie and Eli have chosen the front row; Nessa (Art) independently attends the cohort but must not sit or act with them. Her arrival has not yet been depicted; only Phill and Art know who she is.
+- ~~**Immediate classroom:**~~ *(Superseded at `ALT-SYNC-20261104-089`: the lecture took place.)* Seris Veyra's Three Shadows founding lecture has not begun. Jake, Vi, Charlie and Eli have chosen the front row; Nessa (Art) independently attends the cohort but must not sit or act with them. Her arrival has not yet been depicted; only Phill and Art know who she is.
 - **Kitchen:** Phill's promised culinary course for Bram's staff after classes; not yet taught. Shadow limit next service conditionally twelve with supervision and safety safeguards.
 - **Retirement:** decorated chocolate cake for Keth Varun's "retirement" tea (faculty common room) ready; delivery and tea pending.
 - **Evidence boundary:** CAP090→CAP091 gap and one non-verbatim assistant message in CAP091 (GAP-ASC-20261103-001). Exact chat export needed for literal repair.
+
+## Open threads — ALT-SYNC-20261104-089
+- **Immediate:** demonstration of Phill's Divine phasing armour for Vale (Vi present); not begun. *(Supersedes the ALT-SYNC-20261103-087 "Immediate classroom" item: the lecture happened.)*
+- **Vale:** collaboration to develop the Legendary [Mantle of the Unbroken Retreat] (adaptive response, passive safety layer; Mythical not promised); Phill's own custom outer garment (hood, mounts for 2 short swords, bow, 2 daggers); review of Phill's two permanent shadow workshop models; inspection of the Friendly Assassin Trap (no activation without Phill); revised issue/return/dispute procedures; standing welcome to the workshop.
+- **Cookies:** Vale's weekly Friday subscription at ingredient cost via Noodle; upper-years want more ("the cookie guy").
+- **Vex couriers:** Vale wants the sales contact; Phill-summoned couriers bypass Court wards (Noodle reported it); Phill will raise ward hardening with Umbra in a meeting; possible ward-scan security package. See `vex_inc/08_OPEN_CORPORATE_ITEMS.md`.
+- **Seris Veyra** is reviewing Jake's archive/governance proposal. **Talwyn Asher:** specialist safety review before any Desolation assessment; wants to study Quill's construction. **Sylas Orrin** wants to talk shadow technique in a future lesson; Umbra will introduce Sable to Quill.
+- **Old bow:** repair it as itself without hiding the damage and give it a place in Phill's workshop. Vale wants to discuss how the repair interacts with its Record.
+- **Vi's daggers:** she wants to name them eventually. *(Count discrepancy: see `09_Open_Questions.md`.)*
+- **Pond ideas (not ordered):** an assassin assigned to feed the ducks; Phill's three-week reassign-and-recruit test.
+- **Charlie** wants a precision test that suits him. Vi plans to beat Phill next time.
+- Still pending from earlier today: Keth Varun's "retirement" tea and Phill's cake; Phill teaching Varun's class; Bram's after-class culinary lesson; Charlie's lecture dare.
