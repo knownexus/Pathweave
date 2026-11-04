@@ -850,7 +850,12 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 - **Vex couriers:** Vale wants the sales contact; Phill-summoned couriers bypass Court wards (Noodle reported it); Phill will raise ward hardening with Umbra in a meeting; possible ward-scan security package. See `vex_inc/08_OPEN_CORPORATE_ITEMS.md`.
 - **Seris Veyra** is reviewing Jake's archive/governance proposal. **Talwyn Asher:** specialist safety review before any Desolation assessment; wants to study Quill's construction. **Sylas Orrin** wants to talk shadow technique in a future lesson; Umbra will introduce Sable to Quill.
 - **Old bow:** repair it as itself without hiding the damage and give it a place in Phill's workshop. Vale wants to discuss how the repair interacts with its Record.
-- **Vi's daggers:** she wants to name them eventually. *(Count discrepancy: see `09_Open_Questions.md`.)*
+- **Vi's daggers:** she wants to name her **three** Legendary daggers eventually (count confirmed by the owner, `ALT-SYNC-20261104-090`).
 - **Pond ideas (not ordered):** an assassin assigned to feed the ducks; Phill's three-week reassign-and-recruit test.
 - **Charlie** wants a precision test that suits him. Vi plans to beat Phill next time.
 - Still pending from earlier today: Keth Varun's "retirement" tea and Phill's cake; Phill teaching Varun's class; Bram's after-class culinary lesson; Charlie's lecture dare.
+
+## Owner ruling — ALT-SYNC-20261104-090
+- **Next after the armour demonstration:** Keth Varun's "retirement" tea with Phill's cake, **then** Bram's after-class cooking lesson.
+- **Phill teaching Varun's class (Kobayashi Maru):** in one of Phill's free periods; date and period not set.
+- **Charlie's lecture dare:** Charlie forgot to do it during the Three Shadows lecture; someone will bring it up. Don't treat it as done or abandoned.

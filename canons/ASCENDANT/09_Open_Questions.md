@@ -208,6 +208,6 @@ Like Section 2, this is **not a question Phill can answer**. It is a documented 
 - How many rebuys did Jake make, and how do Phill's "over 7,000" and the 8,300 chips he gave Sable fit together (`TX-ASC-20261102-029` msgs 0001-0006)?
 
 ## Open questions — ALT-SYNC-20261104-089
-- **Umbra's daggers:** canon and the on-page narration (`TX-ASC-20261104-005` msg 0019) have **three** Legendary daggers gifted at dinner, but the owner's OOC prompt (msg 0018) said "the 2 knives I gave her on our date". Three, or does "2 knives" mean something else (the older wager knives)? Canon left at three.
+- ~~**Umbra's daggers:**~~ **Resolved (owner, `ALT-SYNC-20261104-090`): three is correct; "2 knives" was a slip.** Canon and the on-page narration (`TX-ASC-20261104-005` msg 0019) have **three** Legendary daggers gifted at dinner, but the owner's OOC prompt (msg 0018) said "the 2 knives I gave her on our date". Three, or does "2 knives" mean something else (the older wager knives)? Canon left at three.
 - What does Phill's Divine phasing armour demonstration show Vale, and does it get a name?
 - Does Umbra actually assign an assassin to the ducks?

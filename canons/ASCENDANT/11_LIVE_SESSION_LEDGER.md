@@ -11,7 +11,7 @@
 - Parent fork: ROOT (legacy `MAIN`) at `CP-20261002-004 / SYNC-20261002-003`
 - Last checkpoint ID: `ALT-CP-20261104-036`
 - Last successful **complete** safe-canon sync ID: `ALT-SYNC-20261022-033`
-- Latest sync attempt: `ALT-SYNC-20261104-089` (`PARTIAL — owner export TX-ASC-20261104-001–-005 indexed and merged; GAP-ASC-20261103-001 and older unresolved work remain`)
+- Latest sync attempt: `ALT-SYNC-20261104-090` (`OWNER RULING — dagger count, Vex courier product record, post-scene schedule; older unresolved work remains`)
 - Next checkpoint sequence: `037`
 - Pending/PARTIAL ASCENDANT checkpoints: `1` (`ALT-CP-20261031-031`)
 - Pending named coverage-repair items tracked here: `10`
@@ -115,4 +115,11 @@ The older pending coverage repairs `ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVE
 
 ## ALT-SYNC-20261104-089 — Owner export: Academy lesson day
 **Status:** PARTIAL (all safe known facts from this export merged; older items remain). **Targets updated:** `00_CURRENT_STATE.md`, `01_Character_Bible.md`, `02_Phill_Stat_Sheet.md` (phasing armour Divine; Assassin Trap naming), `03_Relationship_Map.md`, `04_Timeline.md`, `05_Open_Threads_and_Unfinished_Business.md` (CP035 "Immediate classroom" superseded), `08_Retcons_and_Corrections.md`, `09_Open_Questions.md`, `character_sheets/covers/Jake_cover_of_Phill.md`, `character_sheets/covers/Nessa_cover_of_Art.md`, `court_of_shadows/02_The_Academy_and_Student_Life.md`, `court_of_shadows/03_Classes_and_Lecturers.md`, `vex_inc/08_OPEN_CORPORATE_ITEMS.md`, `reference/Phill_Crafting_Projects.md`, callbacks `146`–`149`, `transcripts/packages.yaml` (`TX-ASC-20261104-001`–`-005` done). **Open / owner questions:** Umbra's dagger count (three in canon vs OOC "2 knives"); the Vex courier product line needs a corporate write-up. **Still open from before:** `GAP-ASC-20261103-001`, older coverage repairs, `ALT-CP-20261031-031` provenance, currentization bonus question. Semantic-index backlog: zero.
+
+## ALT-SYNC-20261104-090 — Owner rulings after SYNC089
+**Status:** MERGED (owner, 4 November; no new transcript).
+- **Daggers:** Umbra has **three** Legendary daggers; the OOC "2 knives" was a slip. Closes the `ALT-SYNC-20261104-089` open question; canon unchanged.
+- **Vex courier service:** product record written from on-page facts (`TX-ASC-20261104-004`), with unestablished items marked: `vex_inc/07_DIVISIONS_BRAND_AND_IP.md` → Product lines (also water slides); `vex_inc/08_OPEN_CORPORATE_ITEMS.md` points to it.
+- **Schedule:** after the current Vale scene → Keth Varun's tea and cake → Bram's cooking lesson. Phill's Varun class falls in one of his free periods (unscheduled). Charlie forgot the lecture dare; it will be brought up.
+**Targets updated:** `00_CURRENT_STATE.md`, `05_Open_Threads_and_Unfinished_Business.md`, `09_Open_Questions.md`, `vex_inc/07_DIVISIONS_BRAND_AND_IP.md`, `vex_inc/08_OPEN_CORPORATE_ITEMS.md`.
 

@@ -16,6 +16,23 @@ Status: **active internal division of Vex Inc**.
 
 Existing obligations/roles survive restructuring. Vex-chat's communication privacy/visibility rules remain governed by the project/system canon; incorporation does not make DMs visible to corporate personnel who were not participants.
 
+## Product lines (not divisions)
+
+### Vex courier service (courier snakes) — recorded `ALT-SYNC-20261104-090`
+Status: **active product** sold by Vex Inc (on page, `TX-ASC-20261104-004` msgs 0076–0091). It is **not** a separately created division; the charter caution below applies.
+
+- **What it is:** small segmented courier snakes, each a **bounded courier construct** assigned to delivery and transaction handling. Phill makes them. They are related in kind to **Sid**, the internal memo/task-snake prototype (`03_EXECUTIVE_POSITIONS_AND_RESPONSIBILITIES.md`), but Sid stays internal-only and is not part of this product.
+- **Registry:** each unit has a designation (`VEX-CR-nnn`) and a friendly name; the friendly-name field exists **at Art's insistence** (People Executive). Known unit: **VEX-CR-017 "Noodle"**.
+- **Offer:** subscription covering the courier construct, training on its use, maintenance and support. Payment for a delivery is made to the snake through the System interface, as to a merchant. Phill called it in by a short intricate whistle.
+- **Access rule (product safeguard):** on routine jobs a courier must get permission from someone who holds ward authority over the destination, and refuses the work if it can't. Before crossing, it scans the wards to find a reachable route (e.g. a recipient just outside them) and deletes the scan data once the assessment is done.
+- **Founder capability, not product capability:** couriers **Phill** calls can bypass wards (Noodle reported the Court's wards were easy). Under the Founder-override principle ("Just because Phill did it, doesn't mean it was allowed"; override is accountable and recorded) this is a capability, not a permitted product feature, and is not offered to customers.
+- **Customers on page:** Quartermaster **Jorren Vale** (Court Academy), weekly Friday cookie delivery by Noodle; he wants a sales contact for a workshop subscription.
+- **Ideas only (not products):** a ward-scan **security package**; "espionage snakes" without the restriction. Both would touch Security & Risk (Artemis) and the Vex–Court security-testing partnership.
+- **Not established:** price or tiers; owning executive or department (Commercial: Eve; Production & Manufacturing: vacant); unit count and production method; launch date; written terms of service.
+
+### Water slides — recorded `ALT-SYNC-20261104-090`
+Phill told Vale that Vex sells water slides and named the **Goddess Artemis** and the **Malefic Viper** as customers willing to give references (both had slide networks built for their homes: `reference/Divine_Realm_Homes.md`, Villy's sheet) and **Nevermore** as a prospective client with paperwork in progress. He referred enquiries to "marketing" (Mira). Pricing, terms and whether past builds were sales are not established.
+
 ## Future/possible divisions
 
 The charter allows future internal divisions including recreation/amusement operations, transportation and other authorized ventures. Their inclusion in charter examples is **not** evidence that those divisions have already been created.
