@@ -1,6 +1,6 @@
 # Callback 149 — Troublebug, the old bow, Hubris, and the Divine armour demonstration
 
-**Source:** `TX-ASC-20261104-005` shard-001, msgs 0001–0047 (owner export part 5; ends the export). No on-page fight.
+**Source:** `TX-ASC-20261104-005` shard-001, msgs 0001–0045 (owner export part 5; ends the export; the final two messages were removed at owner request, `ALT-SYNC-20261104-091`). No on-page fight.
 
 - **0001** Vale: he offered to collaborate on the mantle and promised no rarity, but won't rule out Mythical.
 - **0002–0007** Phill mentions making a Sacred item in an hour "last night" (OOC: his new post-B-grade bow; Vale must not accept it casually). Vale identifies it non-invasively as **[Troublebug] — Sacred, B-grade**: living tension architecture, separate conduction, inherited **Proven Continuity Through Remaking**. He can't resolve the whole mechanism.
@@ -8,4 +8,4 @@
 - **0018–0019** Vi has not named the daggers Phill gave her at dinner. On page she says **three Legendary daggers** (matches canon), but the user's OOC prompt said "2 knives". She wants a name that feels like hers, "more intimidating than an insect".
 - **0020–0033 philosophy.** Rarity matters less than what does the best job; choice, not options; restraint should serve freedom; equipment made for its wearer; Vale defends adjustable kit for beginners. Phill made Jake's Sacred bow from Jake's list of what it must not be: his bow, not Phill's.
 - **0034–0045 Hubris.** Jake smiled when he used it; the pseudo-aware, arrogant bow judged him "acceptable" (arrogance agreed beforehand) and calls other bows firewood. Jake insulted and threatened it back and named it **Hubris**; it liked the name and "raised its eyebrow" at Phill. A personality for Troublebug would be a polite smile and nod towards Hubris.
-- **0046–0047 endpoint.** Phill offers to demonstrate his **Divine armour, worn now** (OOC: the finished Phasing armour, as clarified earlier). Vale clears space with precautions (no damage, no danger, explain before he touches it) and wants to see what it lets the wearer do, not just how well it protects. Vi watches. **The demonstration has not begun.**
+- **Endpoint (0045).** Vi asks Phill not to encourage Troublebug to annoy Hubris if it ever develops a personality: "I want to see whether it happens naturally." *(Msgs 0046–0047, an offer to demonstrate the Divine armour and Vale's acceptance, were not meant to be captured; removed at owner request.)*

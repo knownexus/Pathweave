@@ -7,9 +7,10 @@ classification: exact
 status: immutable
 canon_effect: evidence_only
 source_original_name: Pathweave_Status_Update_2026-11-04T22-32-39-284Z_part-005-of-005.md
-source_sha256: 91d535bc575306fb5563a8676a2f4bdb9a342d3932c3e2be37c4a290607c82c0
+source_sha256: a88b3591e57ab59d416a515dddec26e7fede6d4778fc47f24348ab4dfbbbba43
 notes: |
   Imported from upload Pathweave_Status_Update_2026-11-04T22-32-39-284Z_part-005-of-005.md; 0 immediately repeated byte-identical message blocks removed.
+  Owner-requested trim (2026-11-04, ALT-SYNC-20261104-091): the final two messages of the upload (user msg 0046 offering a Divine-armour demonstration with OOC notes, and assistant reply 0047) were not meant to be captured and were removed from this shard and the preserved raw upload; original upload sha256 91d535bc575306fb5563a8676a2f4bdb9a342d3932c3e2be37c4a290607c82c0, 67073 bytes, 47 messages. The export header's 'Messages in this chunk: 47' / 'Total messages: 499' is original exporter metadata, left unchanged. Retained messages: 45 (export total 497).
   Raw upload preserved at canons/ASCENDANT/transcript_archive/source_imports/2026-11-04/Pathweave_Status_Update_2026-11-04T22-32-39-284Z_part-005-of-005.md.
 sharding:
   target_messages: 100
@@ -20,14 +21,14 @@ sharding:
   range_basis: retained-visible-message-ordinal
 parts:
   - sequence: 001
-    file: shard-001_messages-0001-0047.md
+    file: shard-001_messages-0001-0045.md
     legacy_path: canons/ASCENDANT/transcript_archive/source_imports/2026-11-04/Pathweave_Status_Update_2026-11-04T22-32-39-284Z_part-005-of-005.md
     legacy_byte_start: 0
-    legacy_byte_end: 67073
-    git_blob: 0c0a277335a7eda7cacb98e61776a4881f94cab6
-    bytes: 67073
-    sha256: 91d535bc575306fb5563a8676a2f4bdb9a342d3932c3e2be37c4a290607c82c0
-    message_count: 47
+    legacy_byte_end: 64443
+    git_blob: 4b09c18f60f275682d80ef50aaa0cb320a1f6633
+    bytes: 64443
+    sha256: a88b3591e57ab59d416a515dddec26e7fede6d4778fc47f24348ab4dfbbbba43
+    message_count: 45
     messages_start: 0001
-    messages_end: 0047
+    messages_end: 0045
     boundary_reason: source-end

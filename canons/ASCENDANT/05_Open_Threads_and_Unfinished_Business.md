@@ -844,7 +844,7 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 - **Evidence boundary:** CAP090→CAP091 gap and one non-verbatim assistant message in CAP091 (GAP-ASC-20261103-001). Exact chat export needed for literal repair.
 
 ## Open threads — ALT-SYNC-20261104-089
-- **Immediate:** demonstration of Phill's Divine phasing armour for Vale (Vi present); not begun. *(Supersedes the ALT-SYNC-20261103-087 "Immediate classroom" item: the lecture happened.)*
+- **Immediate:** Vale's workshop conversation after Troublebug and Hubris (Vi and Katie present). *(The armour-demonstration offer was removed at owner request, `ALT-SYNC-20261104-091`; no demonstration is pending.)* *(Supersedes the ALT-SYNC-20261103-087 "Immediate classroom" item: the lecture happened.)*
 - **Vale:** collaboration to develop the Legendary [Mantle of the Unbroken Retreat] (adaptive response, passive safety layer; Mythical not promised); Phill's own custom outer garment (hood, mounts for 2 short swords, bow, 2 daggers); review of Phill's two permanent shadow workshop models; inspection of the Friendly Assassin Trap (no activation without Phill); revised issue/return/dispute procedures; standing welcome to the workshop.
 - **Cookies:** Vale's weekly Friday subscription at ingredient cost via Noodle; upper-years want more ("the cookie guy").
 - **Vex couriers:** Vale wants the sales contact; Phill-summoned couriers bypass Court wards (Noodle reported it); Phill will raise ward hardening with Umbra in a meeting; possible ward-scan security package. See `vex_inc/08_OPEN_CORPORATE_ITEMS.md`.
@@ -856,6 +856,6 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 - Still pending from earlier today: Keth Varun's "retirement" tea and Phill's cake; Phill teaching Varun's class; Bram's after-class culinary lesson; Charlie's lecture dare.
 
 ## Owner ruling — ALT-SYNC-20261104-090
-- **Next after the armour demonstration:** Keth Varun's "retirement" tea with Phill's cake, **then** Bram's after-class cooking lesson.
+- **Next after the current Vale scene:** Keth Varun's "retirement" tea with Phill's cake, **then** Bram's after-class cooking lesson.
 - **Phill teaching Varun's class (Kobayashi Maru):** in one of Phill's free periods; date and period not set.
 - **Charlie's lecture dare:** Charlie forgot to do it during the Three Shadows lecture; someone will bring it up. Don't treat it as done or abandoned.

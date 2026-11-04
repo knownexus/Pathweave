@@ -209,5 +209,5 @@ Like Section 2, this is **not a question Phill can answer**. It is a documented 
 
 ## Open questions — ALT-SYNC-20261104-089
 - ~~**Umbra's daggers:**~~ **Resolved (owner, `ALT-SYNC-20261104-090`): three is correct; "2 knives" was a slip.** Canon and the on-page narration (`TX-ASC-20261104-005` msg 0019) have **three** Legendary daggers gifted at dinner, but the owner's OOC prompt (msg 0018) said "the 2 knives I gave her on our date". Three, or does "2 knives" mean something else (the older wager knives)? Canon left at three.
-- What does Phill's Divine phasing armour demonstration show Vale, and does it get a name?
+- Does Phill's Divine phasing armour get a name? (No demonstration is pending; the offer was removed at owner request, `ALT-SYNC-20261104-091`.)
 - Does Umbra actually assign an assassin to the ducks?
