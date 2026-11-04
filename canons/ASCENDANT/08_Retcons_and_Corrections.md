@@ -424,5 +424,8 @@ Portrayal corrections the owner issued in play; the corrected version is control
 ## Corrections — ALT-SYNC-20261104-089
 - **Charlie (Jake Thayne) drift (owner, `TX-ASC-20261104-002` msgs 0024–0025):** his "kiss from Jake" lines (msg 0023) are superseded. He is brotherly with Phill and loves Artemis; keep him sharp and substantive, not a running punchline.
 - **Vale's credulity (owner, `-005` msg 0002):** Vale must not casually accept extraordinary crafting claims (a Sacred item in an hour); he verifies.
-- **Phasing armour status (owner, `-003` msg 0042; `-005` msg 0046):** the phasing armour is **finished and Divine**. Supersedes "prototype, no rarity" in live records.
+- **Phasing armour status (owner, `-003` msg 0042):** the phasing armour is **finished and Divine**. Supersedes "prototype, no rarity" in live records.
 - **Containment devices (owner, `-003` msgs 0048, 0054):** the triangular Desolation containment device is the **Assassin Trap [Mythical]**; a no-Desolation **Friendly Assassin Trap [Mythical]** exists.
+
+## Corrections — ALT-SYNC-20261104-092
+- **Phasing armour named (owner):** the finished Divine phasing armour is the **[Odyssey Suit] (Divine; Soulbound)**. This supersedes "unnamed, no stated rarity" in the stat sheet, `07b`, Phill's character sheet, the current-mechanics sheet and open threads. Record: `reference/Phill_Crafting_Projects.md` → Odyssey Suit.

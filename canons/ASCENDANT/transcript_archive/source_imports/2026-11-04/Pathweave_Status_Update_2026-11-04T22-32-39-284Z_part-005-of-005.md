@@ -306,17 +306,3 @@ Vi considers the image for approximately two seconds.Then she starts laughing.Vi
 
 ---
 
-**You**:
-
-Regarding my divine armour, I'm actually wearing it now of you'd like a demonstration of how it achieves it's goal
-((my finished phasing armour))
-((please check back in this conversation, I already clarified this to you, and explained context, including your own responses to it))
-
----
-
-**ChatGPT**:
-
-Vale is still smiling at the discussion of Hubris when your offer registers.His expression changes.Vale: "Your Divine armour?"He looks you over, taking in your ordinary recruit clothing.Vale: "You're wearing Divine-grade equipment. Right now. In my workshop."He puts down his chalk.Vale: "...Of course you are."Vi smiles at his reaction.Vi: "It's rather less conspicuous than you might expect, sir."Vale: "Evidently!"He studies you with renewed professional interest.Vale: "And you're offering to demonstrate it in the context of what we've just been discussing? Freedom, restraint, and equipment that doesn't dictate how its wearer behaves?"Vi nods thoughtfully.Vi: "It's an interesting example, actually. The armour's phasing isn't simply a conventional defensive barrier. Its interactions can be controlled selectively."She glances towards you.Vi: "But I'll let Jake explain his own work."Vale considers this, then clears a space beside his workbench.Vale: "I'd be delighted to see it."He raises one finger.Vale: "With a few precautions. Nothing that damages the workshop, nothing that endangers anyone, and I'd prefer to understand what you're demonstrating before attempting to interact with it myself."His eyes brighten.Vale: "I've examined phasing enchantments before, but never a finished Divine-grade suit built around that principle."He pauses, looking at you with an increasingly familiar expression of professional disbelief.Vale: "Jake, when I asked you to help me improve my Legendary mantle, I was expecting an interesting discussion with a talented craftsman."He gestures towards Troublebug.Vale: "You've since shown me a Sacred bow made in an hour, told me about another Sacred bow with an appalling attitude, and now you're apparently wearing Divine armour beneath your recruit uniform."Vi gives him an innocent smile.Vi: "It's been a productive equipment fitting."Vale: "Recruit Vi, this stopped being an equipment fitting several hours ago."He looks back at you.Vale: "All right. Show me."His expression grows intent.Vale: "I particularly want to understand what your armour allows you to do that a conventional protective enchantment would prevent. Not simply how well it protects you."Vi steps beside him, folding her arms with a small, interested smile.Vi: "That should be worth watching."
-
----
-
