@@ -643,7 +643,7 @@ Promoted from `ALT-INDEX-20261020-001` (transcripts `TX-ASC-20261018-005` … `T
 
 - **Court family day — SUPPORTED IN PRINCIPLE, not implemented.** Secure and voluntary, with strict privacy and operational separation. No date or policy. (owner-confirmed 2026-10-22 (`ALT-SYNC-20261022-032`); literal source is inside unresolved `GAP-ASC-20261018-001`)
 - **Pretty Neat Glaive mechanics — UNESTABLISHED.** Do not invent cost, cooldown, duration or resistance.
-- **Phasing armour — unnamed, no stated rarity.** Distinct from the shadow armour (a manual skill).
+- ~~**Phasing armour — unnamed, no stated rarity.**~~ **Resolved (owner, `ALT-SYNC-20261104-092`):** **[Odyssey Suit] (Divine, Soulbound)**. Distinct from the shadow armour (a manual skill).
 
 ## ASCENDANT Academy first instruction day — ALT-SYNC-20261022-033
 

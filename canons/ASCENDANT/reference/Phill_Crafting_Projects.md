@@ -16,7 +16,7 @@
 | Original signature bow ("my bow"; unnamed) | Phill | Mythical, badly damaged, kept | Done (superseded as primary); repair planned |
 | Paired short swords | Phill | Not established | Done |
 | Lightweight C-grade hunting armour | Phill | C-grade, rarity not established | Done |
-| Phasing armour (finished; prototype earlier) | Phill | **Divine** | Done |
+| **Odyssey Suit** (finished phasing armour; prototype earlier) | Phill | **Divine**, Soulbound | Done |
 | Aegis of the Unseen Horizon | Jake Thayne | **Transcendent, Path-Bound** | Done (1 Nov) |
 | Hubris | Jake Thayne | **Sacred** bow, soulbound | Done |
 | Hat of the Silly Silly Snake | Villy | Mythical, Nascent-Path | Done |
@@ -51,7 +51,7 @@
 - **Original signature bow** (name intentionally left open) — made at E-grade from the remains of a Unique Lifeform (earned [Crafter of the Unique]); reforged through D-grade into **Mythical** (earned [Myth Originator]); keeps evolving through C-grade. Extreme draw strength. It was badly damaged during the Floor-100 period; Phill's successor is [Troublebug] (above), and this bow was kept intact, badly damaged and itself, not consumed. **Repair plan (ALT-SYNC-20261104-089):** restore it as itself, keep the visible damage and history, make it whole again and give it a place in his workshop; never named ("my bow" for about 50 years when Charlie asked). Not started. Source: `02_Phill_Stat_Sheet.md` §1.9; ALT-SYNC-20261005-004.
 - **Paired short swords** — personally crafted, complementary: one Desolation-oriented (magical reinforcement, armour, barriers, persistent effects, regeneration), one Shadow-oriented (speed, misdirection, concealed attacks, unusual angles); built for fast bow/blade switching. Source: `02_Phill_Stat_Sheet.md` §1.9.
 - **Hunting armour** — personally crafted, lightweight C-grade; priority mobility > magical resistance > environmental resistance > physical protection. Source: §1.9.
-- **Phasing armour** — separate equipment worn under his shadow armour (the shadow armour itself is a manual skill); a prototype intent-locked, selective covered-region phasing armour that phases at the point of contact so an arrow passes through. **Now finished and Divine** (owner, `ALT-SYNC-20261104-089`): worn daily under his clothes; principle survival; reacts to intent; unnamed. No demonstration offered (an offer in the export was removed at owner request, `ALT-SYNC-20261104-091`). Source: `07b_Mechanics_Reference.md` (ALT-SYNC-20261022-032, ALT-CP-20261018-023).
+- **Phasing armour → [Odyssey Suit] (Divine, Soulbound)** — full record under "Odyssey Suit" below (owner, `ALT-SYNC-20261104-092`). Earlier history: separate equipment worn under his shadow armour (the shadow armour itself is a manual skill); a prototype intent-locked, selective covered-region phasing armour that phases at the point of contact so an arrow passes through. **Now finished and Divine** (owner, `ALT-SYNC-20261104-089`): worn daily under his clothes; principle survival; reacts to intent; unnamed. No demonstration offered (an offer in the export was removed at owner request, `ALT-SYNC-20261104-091`). Source: `07b_Mechanics_Reference.md` (ALT-SYNC-20261022-032, ALT-CP-20261018-023).
 - Phill has never used attribute-granting equipment; the seven stored set frameworks were **purchased**, not made (§1.9).
 
 ### Made for others
@@ -172,4 +172,40 @@
 - **Cookie waiver, preference form and subscription form** — Vale signed; weekly Friday delivery by Noodle at ingredient cost. Active.
 - **Mantle of the Unbroken Retreat collaboration** — Vale's Legendary mantle: stress-following reinforcement, passive safety layer, adaptive responses; Mythical not promised. Proposed/agreed.
 - **Phill's Academy outer garment** — co-design with Vale: dark charcoal, no snagging, see-through hood, mounts for 2 short swords, a bow and 2 daggers; enchantments off for training. Active.
-- **Old bow repair** and **phasing armour** status: see above.
+- **Old bow repair** status: see above. **Phasing armour:** named the Odyssey Suit; see below.
+
+## Odyssey Suit — owner record, `ALT-SYNC-20261104-092`
+**[Odyssey Suit] (Divine)**: a Divine suit of armour created by Phill. It is designed around the principle that survival should never depend upon anticipating every possible danger. Developed from his experimental phasing equipment, it combines selective intangibility, restorative state preservation, emergency stabilisation and wearer-defined contingencies into one survival system. Phill wears it daily under his clothes and under his shadow armour (the shadow armour remains a separate manual shadow skill).
+
+The armour responds to the wearer's intent without needing conscious activation. It has no independent authority to make decisions on the wearer's behalf and runs automatic responses only where they are specifically authorised.
+
+The suit keeps a protected reference of its wearer's physical condition, so it can restore damaged structures within its available capacity. An independent energy reserve powers it when the wearer's own resources are unavailable.
+
+As a final contingency, it may try to return its wearer to a previously established anchor through a valid spatial connection, provided the destination is still accessible and the transfer can overcome opposing influences.
+
+*The Odyssey Suit does not guarantee survival, but exists to preserve the possibility of it.*
+
+**Enchantments:** Selective Phasing, Remembered Form, Stasis of Harm, Emergency Reserve, Bound Contingency, Anchor of Return.
+**Requirements:** Soulbound.
+
+### Capability specifications
+- **Selective Phasing:** precisely controls which physical and magical interactions affect the wearer. Supports partial and full-body intangibility, selective tangibility of limbs and equipment, and continuous intent-driven operation. This was the original prototype's defining ability, refined to Divine quality.
+- **Remembered Form:** keeps a wearer-approved, refreshable physical-state reference. It can negate injuries by restoring the affected bodily structures towards their validated state, without rewinding memories or unrelated changes. Severe damage costs substantially more stored energy. It **cannot reverse established death or restore Truesoul damage**.
+- **Stasis of Harm:** temporarily halts or substantially slows physiological damage, bleeding, toxins and organ failure. It repairs nothing; its purpose is to buy time when restoration is unavailable or not enough.
+- **Emergency Reserve:** a protected, rechargeable energy reserve separate from the wearer's mana pool. It powers the suit when the wearer is exhausted, incapacitated or otherwise unable to. Its capacity is finite, and the wearer can set aside portions for specific emergency functions.
+- **Bound Contingency:** lets the wearer configure conditional responses: triggers, priorities, resource limits and authorised actions. It works while the wearer is unconscious or otherwise incapacitated, but **cannot invent new permissions or override the wearer's established boundaries**.
+- **Anchor of Return (last resort):** keeps a persistent connection to one or more explicitly designated safe destinations. When the wearer or an authorised contingency activates it, the suit tries to move the wearer and their worn equipment to a valid anchor. The connection must stay legitimate and traversable; spatial isolation, superior Authority or other strong enough interference can prevent the transfer. It cannot retrieve a wearer from established death. **It costs a substantial portion of the Emergency Reserve**, which keeps it a true last resort rather than a free teleport.
+
+### How the emergency systems work together
+Example: Phill is incapacitated by an attack that bypassed phasing, and a contingency he configured beforehand runs this sequence:
+1. Critical condition detected; the wearer's preconfigured criteria are met.
+2. **Stabilise:** Stasis of Harm arrests deterioration.
+3. **Restore:** Remembered Form repairs the critical injury if it can.
+4. **Anchor of Return:** attempts the authorised emergency extraction.
+
+The wearer configures this sequence in advance; the suit does not decide what is best.
+
+**Design principle:** *The Odyssey Suit does not decide whether the journey should continue. It ensures that, whenever possible, the wearer retains the opportunity to decide.*
+
+### Knowledge boundary
+Only **Phill** knows the name, the full capabilities and that it is the finished phasing armour. **Vi (Umbra)** and **Quartermaster Jorren Vale** have heard only that he has a Divine infiltration/escape armour designed around survival that responds to intent (`TX-ASC-20261104-003` msgs 0040–0047). Those who saw the prototype or its point-of-contact phasing (Umbra, Caleb, Mira, Art, Eve, Artemis) know about the phasing, not the Divine suit. Not yet established: the anchor destinations, the Emergency Reserve's capacity, and which contingencies Phill has configured.

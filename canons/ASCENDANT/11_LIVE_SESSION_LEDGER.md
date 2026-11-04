@@ -11,7 +11,7 @@
 - Parent fork: ROOT (legacy `MAIN`) at `CP-20261002-004 / SYNC-20261002-003`
 - Last checkpoint ID: `ALT-CP-20261104-036`
 - Last successful **complete** safe-canon sync ID: `ALT-SYNC-20261022-033`
-- Latest sync attempt: `ALT-SYNC-20261104-091` (`OWNER REQUEST — TX-ASC-20261104-005 final two messages removed; CP036 endpoint moved to msg 0045`)
+- Latest sync attempt: `ALT-SYNC-20261104-092` (`OWNER RULING — finished phasing armour named Odyssey Suit (Divine, Soulbound)`)
 - Next checkpoint sequence: `037`
 - Pending/PARTIAL ASCENDANT checkpoints: `1` (`ALT-CP-20261031-031`)
 - Pending named coverage-repair items tracked here: `10`
@@ -125,4 +125,7 @@ The older pending coverage repairs `ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVE
 
 ## ALT-SYNC-20261104-091 — Owner-requested trim of TX-ASC-20261104-005
 **Status:** MERGED (owner, 4 November). The last two messages of the 4 November export (user msg 0046 offering a demonstration of the Divine phasing armour, with OOC notes; assistant msg 0047, Vale accepting) **were not meant to be captured**. At the owner's explicit request they were removed from the package shard (renamed `shard-001_messages-0001-0045.md`) and from the preserved raw upload. The manifest records the original sha256, size and count; `12_TRANSCRIPT_INDEX.md` is updated. This is a deliberate owner exception to package immutability; git history keeps the original bytes. **Canon:** CP036's endpoint moves to msg 0045 (Vi: "I want to see whether it happens naturally"). No demonstration was offered or agreed. Phasing armour is still finished and Divine (source `TX-ASC-20261104-003` msg 0042, unaffected). **Targets updated:** `00_CURRENT_STATE.md`, `04_Timeline.md`, `05_Open_Threads_and_Unfinished_Business.md`, `08_Retcons_and_Corrections.md`, `09_Open_Questions.md`, `reference/Phill_Crafting_Projects.md`, callback `149`, the package manifest/shard/raw source, `12_TRANSCRIPT_INDEX.md`.
+
+## ALT-SYNC-20261104-092 — Owner ruling: the Odyssey Suit
+**Status:** MERGED (owner, 4 November; no new transcript). The finished Divine phasing armour is **[Odyssey Suit] (Divine; Soulbound)**, with six enchantments: Selective Phasing, Remembered Form, Stasis of Harm, Emergency Reserve, Bound Contingency and Anchor of Return. It responds to intent with no independent decision-making authority. Remembered Form cannot reverse established death or Truesoul damage. Anchor of Return is a last resort costing a substantial share of the Emergency Reserve and can be blocked by spatial isolation or superior Authority. Owner's design principle and full specification recorded verbatim in substance. **Knowledge:** only Phill knows the name and capabilities; Vi and Vale know only that a Divine survival/infiltration armour exists. **Targets updated:** `reference/Phill_Crafting_Projects.md` (full record), `02_Phill_Stat_Sheet.md`, `07b_Mechanics_Reference.md`, `character_sheets/current/Phill_Character_Sheet.md`, `skill_sheets/Phill_Current_Mechanics.md`, `05_Open_Threads_and_Unfinished_Business.md`, `08_Retcons_and_Corrections.md`, `09_Open_Questions.md`.
 
