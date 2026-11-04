@@ -81,3 +81,6 @@ Source key (all paths under `canons/ASCENDANT/`): **UE** = `reference/Court_of_S
 - Her weekly path-specific slot is **transfer-pathway advanced-standing practice** (Observation Galleries / Quiet Hall), away from the four's slots in Penumbra Hall and the Warded Casting Rooms.
 - Her entrance assessments, sat individually at admissions, stand in for the Week-1 baselines. Individual slots: Week 3 Thu records feedback 15:20; Week 4 Fri Warden interview 14:55.
 - Grids: `reference/Court_of_Shadows_Training_Academy_Nessa_Timetable.md` (images `reference/images/family_intake_timetables/nessa_*.png`).
+
+## 10. Three Shadows lecture — ALT-SYNC-20261104-089
+- Entered alone, sat several rows back and off to the side; Fragment B. Answered once from the back in a **slightly deeper voice** (the organisation failed: a report is not a shared understanding). Did not approach or look towards the four; Vi, Charlie and Eli paid her no special attention. Not present at the baselines, pond or fitting (`TX-ASC-20261104-001` msgs 0002, 0006, 0010).

@@ -963,3 +963,9 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 - **Phill & Art — Academy concealment.** Art attends the Academy as **Nessa**, independently. Their relationship is **unchanged** but concealed: publicly Nessa and Jake (Phill) are near-strangers who met once near admissions (cookie). Private encounters must preserve the undercover arrangement; they may drop the act only in genuine privacy. Only Phill and Art know.
 - **Art & Umbra / Jake Thayne / Caleb.** Their real familiarity is unchanged, but none of the three knows Art is at the Academy. Publicly Nessa and Vi, Charlie and Eli are complete strangers. Do not let any of the three recognise or react to her.
 - **Art & Mira / Artemis / Eve.** Not told of the enrollment; their real relationships with Art are unchanged.
+
+## Currentization — ALT-SYNC-20261104-089
+- **Phill & Umbra:** he shared memories of his childhood and of carrying others' burdens with her, with her consent and the right to stop on both sides; she now understands his reasons for helping build the Court. They exchanged "I love you". He kissed her in front of the baseline class, so trainees now read Jake and Vi as a couple. Professional line held: he won't share sensitive operational detail with "recruit" Vi in front of Vale.
+- **Phill & Jorren Vale:** new friendship between craftsmen, mutual respect and collaboration on the mantle. Vale "would describe it as a highly educational professional catastrophe."
+- **Phill & Sylas Orrin / Talwyn Asher:** warm instructor rapport. Quill was a gift to Sylas.
+- **Nessa (Art):** kept her stranger cover in the lecture; no contact with the four.

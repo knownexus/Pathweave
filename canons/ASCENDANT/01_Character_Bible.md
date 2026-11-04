@@ -1580,3 +1580,15 @@ Art has **successfully registered** at the Court of Shadows Academy under the co
 - **Portrayal:** publicly she treats Jake (Phill) only as the friendly trainee who introduced himself and gave her a cookie near admissions, and Vi, Charlie and Eli as strangers. She keeps her own routine, acquaintances and interests, does not gravitate to the group in class, and drops the act only where privacy with Phill is genuine.
 - The second-year trainee once recorded as Nessa is now **Brynn** (`ALT-SYNC-20261103-086`); there is only one Nessa at the Academy.
 - Cover record: `character_sheets/covers/Nessa_cover_of_Art.md`.
+
+## Academy lesson day — ALT-SYNC-20261104-089
+Sources: `TX-ASC-20261104-001`–`-005` (owner export, 499 msgs; callbacks 146–149).
+- **Seris Veyra** (Keeper of Lessons): dry, interested rather than reprimanding; accepted Jake's correction on who decides to proceed; holds his archive proposal for review. She will hear improvements, but restricted Court procedures need clearance.
+- **Talwyn Asher** (Arcane Craft): careful and consent-first (asks Ori, not only Jake); separates disclosures from measurements; records nothing as fact that she hasn't measured.
+- **Sylas Orrin** (Shadow Arts): openly enthusiastic, warm and funny; owns **Quill**, a black shadow kitten Phill made for him: a persistent construct with no tie to Phill, sustained by ambient mana (no suppression chambers), a kitten rather than a personality like Sable.
+- **Jorren Vale** (Quartermaster, 23 years): weary, deadpan, meticulous and fair; delighted by real craft criticism; finest work the Legendary **[Mantle of the Unbroken Retreat]**. Does not casually accept extraordinary claims (owner re-ground). Now on friendly terms with Jake, who is welcome in his workshop.
+- **Katie:** a pond duck Phill carried to the fitting; Vale made her a small charcoal hood (no dagger). Not enrolled.
+- **Noodle:** Vex courier snake **VEX-CR-017** (bounded courier construct; friendly names at Art's insistence).
+- **Knowledge boundaries (Academy):** **Talwyn alone** holds Jake's Desolation disclosure. Talwyn and Sylas know about his aware companion (Ori), the Shadow-Realm covering, a **nascent Authority**, causal negation (the dowel) and a claimed healer clearance. Vale and Vi heard of a **Divine infiltration/escape armour** (Vi did not know it was finished or Divine) and a Transcendent item. Vale knows the general nature of Jake's future Court review role, that he owns a company (couriers, water slides) and its client claims, and saw Troublebug. The class saw his armour, greatsword and kitten, and his kiss with Vi. Nessa was not present for the baselines or the fitting.
+- **Umbra:** after Phill shared his memories at the pond she understands why he wanted to help build the Court. She wants more unhurried afternoons, some with him and some for herself. Sable rides on her as a tattoo.
+- **Charlie (Jake Thayne) portrayal correction (owner OOC):** sharp, competitive and perceptive, with his own views; humour shouldn't consume him; strictly brotherly with Phill (he loves Artemis).

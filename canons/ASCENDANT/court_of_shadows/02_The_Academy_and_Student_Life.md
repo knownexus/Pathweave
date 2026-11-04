@@ -57,3 +57,11 @@ Art is registered under the cover name **Nessa** (owner ruling, `ALT-SYNC-202611
 
 ## Academy kitchen continuation — ALT-SYNC-20261103-087
 The Academy kitchen supervisor introduced himself as **Bram**. Phill (cover Jake) demonstrated egg technique (including French omelettes and omurice) and was invited to return after classes for culinary teaching before dinner; staff have priority. Phill completed the chocolate retirement cake's ganache and tempered-swirl decoration (undelivered) and served breakfast to Vi, Charlie, Eli and himself. The later supervised shadow approval of **eight** during this breakfast (conditionally **twelve** next service) **supersedes** the narrower earlier permission to clean utensils/unwashed produce only; maximum two simultaneous cutting tools, emergency-stop orders, and supervision remain in force. Later scene has incomplete literal provenance; GAP-ASC-20261103-001.
+
+## Academy lesson day — ALT-SYNC-20261104-089
+- **Reputation:** upper-years know Jake as **"the cookie guy"** (cookies passed round the common room). After the baseline kiss, trainees take Jake and Vi as a couple.
+- **Quill**, Sylas Orrin's shadow kitten (from Jake), lives at the Academy; it needs ambient mana (no suppression chambers).
+- **Katie**, a pond duck, wears a Quartermaster-made charcoal hood; she is not enrolled ("HOOD ONLY. NO DAGGER.").
+- **Quartermaster procedures** (Vale, after Jake's review): issue held until loopholes closed; routine vs urgent recall deadlines; no forced mid-Academy undressing; disputes have independent review and replacement kit; kits are better identified. Exact final wording is not on page.
+- **Quartermaster's workshop:** two permanent shadow models (current layout and Jake's redesign) on Vale's shelf; the Friendly Assassin Trap is held for inspection.
+- **Court wards:** Phill-summoned Vex couriers can bypass them (Noodle reported it); ordinary couriers need a ward-authority holder's permission.
