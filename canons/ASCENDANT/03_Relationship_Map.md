@@ -969,3 +969,9 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 - **Phill & Jorren Vale:** new friendship between craftsmen, mutual respect and collaboration on the mantle. Vale "would describe it as a highly educational professional catastrophe."
 - **Phill & Sylas Orrin / Talwyn Asher:** warm instructor rapport. Quill was a gift to Sylas.
 - **Nessa (Art):** kept her stranger cover in the lecture; no contact with the four.
+
+## Currentization — ALT-SYNC-20261105-094
+- **Phill & Umbra:** the Odyssey Suit was designed for her people ("the client was you my love"). At the tea: "It's no substitute for handing you my heart" / "you already have… and you have mine too… I love you, darling." Nose-kiss: she's promised revenge.
+- **Phill & Jorren Vale:** trust deepened through the testing; Vale wants to collaborate on suit production.
+- **Phill & Charlie (Jake Thayne):** genuinely frightened by the head-shot video, then exasperated by the teasing.
+- **Phill & Keth Varun / Teren Voss / Seris Veyra:** mutual intellectual respect; Teren and Seris are curious about Phill's qualifications and the proposal.

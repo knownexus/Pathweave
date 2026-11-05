@@ -442,3 +442,8 @@ Portrayal corrections the owner issued in play; the corrected version is control
 
 ## Corrections — ALT-SYNC-20261105-093
 - **Odyssey Suit and interference (owner clarification):** the suit resists or ignores magical interference unless it is backed by Authority. Supersedes "spatial isolation… or other sufficiently powerful interference can prevent the transfer": only Authority-backed interference (or a destination that is genuinely gone or unreachable) stops Anchor of Return.
+
+## Corrections — ALT-SYNC-20261105-094
+- **Writing style (owner, `TX-ASC-20261105-002` msgs 0016–0019):** the sitcom-like turn is superseded; characters have their own initiative; the retirement party is re-grounded from `TX-ASC-20261029-004`.
+- **Umbra's cover (owner DM, `-001` msgs 0017–0022):** in public she is Vi; "my operatives" was a slip, not a reveal.
+- **Anchor of Return cost:** "substantial portion" is now about **30%** of the Emergency Reserve; integrity overdraw over 5% needs maintenance (owner, on page).

@@ -9,10 +9,10 @@
 ## Ledger Metadata
 - Branch ID: `ASCENDANT` (legacy ID: `ALT`)
 - Parent fork: ROOT (legacy `MAIN`) at `CP-20261002-004 / SYNC-20261002-003`
-- Last checkpoint ID: `ALT-CP-20261104-036`
+- Last checkpoint ID: `ALT-CP-20261105-037`
 - Last successful **complete** safe-canon sync ID: `ALT-SYNC-20261022-033`
-- Latest sync attempt: `ALT-SYNC-20261105-093` (`OWNER CLARIFICATION — Odyssey Suit resists non-Authority magical interference`)
-- Next checkpoint sequence: `037`
+- Latest sync attempt: `ALT-SYNC-20261105-094` (`PARTIAL — owner export TX-ASC-20261105-001–-003 indexed and merged; GAP-ASC-20261103-001 and older unresolved work remain`)
+- Next checkpoint sequence: `038`
 - Pending/PARTIAL ASCENDANT checkpoints: `1` (`ALT-CP-20261031-031`)
 - Pending named coverage-repair items tracked here: `10`
 - Pending named coverage repairs: `ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVERAGE-REPAIR-20261007-002`, `ALT-COVERAGE-REPAIR-20261011-005`, `ALT-COVERAGE-REPAIR-20261018-010`, `ALT-COVERAGE-REPAIR-20261018-011`, `ALT-COVERAGE-REPAIR-20261018-012`, `ALT-COVERAGE-REPAIR-20261019-013`, `ALT-COVERAGE-REPAIR-20261019-014`, `ALT-COVERAGE-REPAIR-20261021-015`, `ALT-COVERAGE-REPAIR-20261022-016`.
@@ -131,4 +131,13 @@ The older pending coverage repairs `ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVE
 
 ## ALT-SYNC-20261105-093 — Owner clarification: Odyssey Suit and interference
 **Status:** MERGED (owner, 5 November; no new transcript). The Odyssey Suit resists or ignores magical interference unless that interference is backed by Authority; only Authority-backed interference can stop its functions, including Anchor of Return. Clarifies `ALT-SYNC-20261104-092`, where "other sufficiently powerful interference" now means interference backed by Authority. **Targets updated:** `reference/Phill_Crafting_Projects.md`, `02_Phill_Stat_Sheet.md`, `08_Retcons_and_Corrections.md`.
+
+## ALT-INDEX-20261105-001 — Odyssey Suit testing; Varun's retirement tea; envelope prediction
+**Status:** MERGED at `ALT-SYNC-20261105-094`. **Evidence:** owner export "Pathweave Connection Status" (3 parts, 223 msgs; uploaded in chat and imported locally with `control/tools/import_transcripts.py --apply`, 0 repeats removed) → `TX-ASC-20261105-001` (131), `-002` (76), `-003` (16); callbacks `150`–`152`. Continuous from `[[start]]` at the CP036 endpoint; the armour-demonstration offer removed from `TX-ASC-20261104-005` at SYNC091 appears here as msg 0003 of the new session. **No on-page fight** (consented equipment tests by apparatus), so no `FIGHT_INDEX` entries. Does not repair `GAP-ASC-20261103-001`. Discoveries: Odyssey Suit test results and mechanism details; the Umbra-cover slip; Charlie and the video; 2,048 threads disclosed to Vale and Charlie; Bram kept the cake (class in a couple of hours); owner style correction; the party re-grounded; Seris and Teren at the tea; medic approval claim; standard-issue proposal; Varun's envelope game and Phill's causal copy; Phill and Umbra's exchange; endpoint question.
+
+## ALT-CP-20261105-037 — Faculty common room, envelope mechanism question
+**Status:** MERGED by `ALT-SYNC-20261105-094`. Endpoint: `TX-ASC-20261105-003` msg 0016 (Varun's mechanism question, unanswered). Next: Bram's kitchen class.
+
+## ALT-SYNC-20261105-094 — Owner export: Odyssey Suit testing and Varun's tea
+**Status:** PARTIAL (all safe known facts from this export merged; older items remain). **Targets updated:** `00_CURRENT_STATE.md`, `01_Character_Bible.md`, `02_Phill_Stat_Sheet.md`, `03_Relationship_Map.md`, `04_Timeline.md`, `05_Open_Threads_and_Unfinished_Business.md` (CP036 immediate item and the tea superseded), `08_Retcons_and_Corrections.md`, `09_Open_Questions.md`, `character_sheets/covers/Jake_cover_of_Phill.md`, `court_of_shadows/03_Classes_and_Lecturers.md`, `vex_inc/08_OPEN_CORPORATE_ITEMS.md`, `reference/Phill_Crafting_Projects.md`, callbacks `150`–`152`, `transcripts/packages.yaml` (`TX-ASC-20261105-001`–`-003` done). **Still open:** `GAP-ASC-20261103-001`, older coverage repairs, `ALT-CP-20261031-031` provenance, the currentization bonus question. Semantic-index backlog: zero.
 

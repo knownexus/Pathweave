@@ -844,7 +844,7 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 - **Evidence boundary:** CAP090→CAP091 gap and one non-verbatim assistant message in CAP091 (GAP-ASC-20261103-001). Exact chat export needed for literal repair.
 
 ## Open threads — ALT-SYNC-20261104-089
-- **Immediate:** Vale's workshop conversation after Troublebug and Hubris (Vi and Katie present). *(The armour-demonstration offer was removed at owner request, `ALT-SYNC-20261104-091`; no demonstration is pending.)* *(Supersedes the ALT-SYNC-20261103-087 "Immediate classroom" item: the lecture happened.)*
+- ~~**Immediate:** Vale's workshop conversation after Troublebug and Hubris~~ *(Superseded at `ALT-SYNC-20261105-094`.)* (Vi and Katie present). *(The armour-demonstration offer was removed at owner request, `ALT-SYNC-20261104-091`; no demonstration is pending.)* *(Supersedes the ALT-SYNC-20261103-087 "Immediate classroom" item: the lecture happened.)*
 - **Vale:** collaboration to develop the Legendary [Mantle of the Unbroken Retreat] (adaptive response, passive safety layer; Mythical not promised); Phill's own custom outer garment (hood, mounts for 2 short swords, bow, 2 daggers); review of Phill's two permanent shadow workshop models; inspection of the Friendly Assassin Trap (no activation without Phill); revised issue/return/dispute procedures; standing welcome to the workshop.
 - **Cookies:** Vale's weekly Friday subscription at ingredient cost via Noodle; upper-years want more ("the cookie guy").
 - **Vex couriers:** Vale wants the sales contact; Phill-summoned couriers bypass Court wards (Noodle reported it); Phill will raise ward hardening with Umbra in a meeting; possible ward-scan security package. See `vex_inc/08_OPEN_CORPORATE_ITEMS.md`.
@@ -856,6 +856,17 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 - Still pending from earlier today: Keth Varun's "retirement" tea and Phill's cake; Phill teaching Varun's class; Bram's after-class culinary lesson; Charlie's lecture dare.
 
 ## Owner ruling — ALT-SYNC-20261104-090
-- **Next after the current Vale scene:** Keth Varun's "retirement" tea with Phill's cake, **then** Bram's after-class cooking lesson.
+- ~~**Next after the current Vale scene:** Keth Varun's "retirement" tea with Phill's cake~~ **(done, `ALT-SYNC-20261105-094`)**, **then** Bram's after-class cooking lesson.
 - **Phill teaching Varun's class (Kobayashi Maru):** in one of Phill's free periods; date and period not set.
 - **Charlie's lecture dare:** Charlie forgot to do it during the Three Shadows lecture; someone will bring it up. Don't treat it as done or abandoned.
+
+## Open threads — ALT-SYNC-20261105-094
+- **Immediate:** answer Varun's question about the envelope mechanism (faculty common room).
+- **Next:** Bram's kitchen class ("in a couple of hours").
+- **Odyssey Suits for the Court:** identical suits at material cost; Vex maintenance service; one every 3 days; time-dilated workshop from the Court or Phill's patron; Vale to try making base suits; quality standards and the integration bottleneck (Eli); discretion (Seris). Needs Umbra and Court approval. Nothing agreed.
+- **Seris and Teren** want to know how Phill got his Court HQ medical approval.
+- **Teren and Seris's disagreement:** is completing an objective enough if the team can't extract, and was the standard stated beforehand.
+- **Varun** has proposed three extra teaching sessions next month; Teren joked his retirement could become annual.
+- **Vi's revenge** for the nose-kiss.
+- **Charlie** has the head-shot video and the nonsense messages; he was worried first and is wary now.
+- **Vale's reports** of the testing (an incident report plus a separate one about the duck census).

@@ -89,3 +89,7 @@ Names of the sparring-tournament officials, the instructors above, and which mas
 | **Baseline: Mana & shadow affinity** | Talwyn Asher, Sylas Orrin | Private disclosure room. Jake: combined reading with Ori consenting; exceptional stability; Desolation disclosed to Talwyn only, not tested; manual shaping, full armour, nascent Authority, causal negation; gave Sylas the kitten **Quill**. Recorded as "demonstrably beyond introductory level". Vi: six-thread control; precision contest with Jake (moving targets, then live decoys). Charlie: alchemist droplet control. |
 | **Communication baseline** | Unnamed instructor | Screened partner diagrams. Jake/Vi passed: excellent accuracy, appropriate clarification, one noted procedural violation (ducks). |
 | **Quartermaster fitting (15:20)** | Jorren Vale | Katie's hood; mantle collaboration; issue-register loopholes fixed; trousers/egg dispute; kit signed. |
+
+## Faculty social — ALT-SYNC-20261105-094
+- **Keth Varun's "retirement" tea** (faculty common room): from careless hypothetical declarations, not teaching. Guests: Lysa, Daren, Jake, Vi, Charlie, Eli, Quartermaster Vale. Seris Veyra and Teren Voss arrived during the toast. Varun's envelope prediction game (callbacks 151–152). Varun has proposed three extra teaching sessions next month.
+- **Quartermaster's testing chamber:** blunt and blade apparatus, restraints, a four-stage suppression lattice, diagnostic wand and slate, an enchanted projectile launcher.

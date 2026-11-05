@@ -252,3 +252,6 @@ Cover-layer facts from the owner-designated canonical transcript, in story order
 - **Staff know about "Jake":** Seris has his archive proposal. Talwyn has his private disclosures (aware companion, covering, **Desolation**, self-reported). Talwyn and Sylas know his nascent Authority, causal negation and claimed healer clearance. Vale knows of a Divine infiltration/escape armour and a Transcendent item, that he runs a company (couriers, water slides; Artemis and the Malefic Viper as customers, Nevermore prospective) and the general nature of his future operational-review role.
 - **Public:** the class saw full armour, a greatsword and the kitten. "The cookie guy". Seen kissing Vi. Communication baseline record notes a procedural violation.
 - **Holdings:** signed training kit; custom outer garment in design with Vale. Weekly cookie delivery to Vale by Noodle.
+
+## ALT-SYNC-20261105-094 — Odyssey Suit and the tea
+- Faculty and classmates at the tea know Jake has a **Divine** survival suit that withstood a heart wound and a head shot, that he says he's a Court-HQ-approved emergency medic, and that he offered identical suits to the Court at material cost. Vale and Charlie know he has 2,048 cognitive threads. "Jake" won Varun's envelope game by writing the prediction exactly.
