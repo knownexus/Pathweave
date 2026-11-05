@@ -1,5 +1,7 @@
 # Aeon Clok — Current Character Mirror (ALT)
 
+**Deep-time/manifestation safeguard (owner 2026-11-05):** Aeon is a First-Era Primordial (92+ eras; hundreds of billions to potentially trillions of years, exact age unknown). His long research experience and time mastery are not mortal-aged; normal divine manifestations can exist, but do not invent specific active Aeon avatars, unlimited knowledge or an exact count. A time-dilated workshop's compatibility with Divine crafting remains a matter for proof, not assumption. See ../../reference/Primal_Hunter_Temporal_Scale_and_Divine_Manifestations.md.
+
 **Authority:** fast-reference mirror only; higher-authority ALT canon wins.
 
 **Currentized through:** ALT-CP-20261010-011 / ALT-SYNC-20261010-009.

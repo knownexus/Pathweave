@@ -2,6 +2,15 @@
 
 # Rules and System Mechanics — Reference (File 07b)
 
+## Primal Hunter time, rest and avatars — grounded interpretation, 2026-11-05
+
+- An era spans billions of years, varying widely (Ch. 120). No precise annual total follows from an approximate era count.
+- At D-grade+ ordinary food and sleep are not physiological requirements (Chs. 218, 1075). Chosen sleep, social eating and mental exhaustion remain real. Subjective years of practice and projects are canon-normal.
+- Time dilation changes the relationship between external clock time and subjective time; suitability for crafting, enchanting and Record processes must be verified per chamber (Ch. 578).
+- Divine avatars can be active while a true body does something else; Artemis's true body usually trains/meditates in her realm while avatars handle politics (Ch. 1209). Power, energy, duration and attention constraints vary. Valdemar uses quasi-avatar homunculi (Ch. 790).
+- Minaga has separately real clones with distinct Truesouls/Records sharing one mind (Chs. 710, 714); dungeon clones are an unusual exception. Morenaga and Art achieved independence, Eve is Nevermore in a local avatar. Do not infer generic god clone mechanics, unlimited bodies, automatic knowledge or altered consent.
+- Source/uncertainty details: reference/Primal_Hunter_Temporal_Scale_and_Divine_Manifestations.md.
+
 **Status:** mechanics catalogue split verbatim from `07_Rules_and_System_Mechanics.md` on 2026-10-18, in original order. Same authority tier as File 07; nothing here was reworded. Sections that stayed in core File 07 are marked where they were removed. Read core File 07 and `07a_Communication_and_Knowledge_Invariants.md` first.
 
 ## Part B (continued): Established in our roleplay (homebrew rules and mechanics)

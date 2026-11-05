@@ -1,5 +1,7 @@
 # Villy — Current Character Mirror (ALT)
 
+**Deep-time/manifestation safeguard (owner 2026-11-05):** Vilastramoz predates the First Era and reports 92 full eras and change (Ch. 120): hundreds of billions to potentially trillions of years, without a specific computed age. Portray deep experience, long-horizon planning, voluntary long research and capacity for divine manifestations with grounded limitations, not automatic omnipresence or a fabricated concurrent avatar. **Billy is a separate independent person in Pathweave**, not a puppet. See ../../reference/Primal_Hunter_Temporal_Scale_and_Divine_Manifestations.md.
+
 **System profile (levels, stats, titles, skills, equipment):** `../system_profiles/Gods_and_Entities_System_Profile.md` (`ALT-SYNC-20261101-070`).
 
 **Authority:** fast-reference mirror only; higher-authority ALT canon wins.

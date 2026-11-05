@@ -2,6 +2,8 @@
 
 # Gods and entities — System notes (ASCENDANT)
 
+**Chronology and manifestation reference (owner 2026-11-05; no invented stats/levels):** [C] Eras last billions of years. Villy, Aeon, Wyrmgod and Valdemar are First-Era Primordials (92+ eras); Umbra is Second-Universe (91+); Minaga is Third-Era (~90). Artemis spent over four eras at Ninth Circle, but exact age is unknown. [C] Gods can use avatars while true bodies continue other work (Artemis Ch. 1209); Valdemar uses infused homunculi; Minaga has separately real clones sharing a mind. [S] Morenaga and Art gained independence; Eve is Nevermore localized. No new avatar counts, stats, levels, visibility or knowledge. Full sources: ../../reference/Primal_Hunter_Temporal_Scale_and_Divine_Manifestations.md.
+
 **Rule (owner, review `ALT-SYNC-20261101-070`):** gods and entities get **no invented stats or levels**. Only facts from Primal Hunter canon [C] or this story [S] are recorded.
 
 ## Villy (Vilastramoz, the Malefic Viper)
