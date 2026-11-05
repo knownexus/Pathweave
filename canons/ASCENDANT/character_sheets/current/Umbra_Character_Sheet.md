@@ -1,5 +1,7 @@
 # Umbra / Mistress of Shadows — Current Character Mirror (ASCENDANT)
 
+**Deep-time/availability safeguard (owner 2026-11-05):** Umbra originates in the Second Universe, about 91+ eras old (hundreds of billions of years or more; precise age unknown). Her ancient Court leadership and autonomous professional responsibilities remain intact during time with Phill. Gods can use avatars, and one personal appearance need not consume all possible divine activity, but this does **not** establish an additional specific Umbra avatar, capacity, or automatic sharing of all observations. See ../../reference/Primal_Hunter_Temporal_Scale_and_Divine_Manifestations.md.
+
 **System profile (levels, stats, titles, skills, equipment):** `../system_profiles/Gods_and_Entities_System_Profile.md` (`ALT-SYNC-20261101-070`).
 
 ## Current relationship / identity portrayal lock

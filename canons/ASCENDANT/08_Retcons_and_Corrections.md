@@ -2,6 +2,16 @@
 
 # Retcons and Corrections
 
+## Owner correction: quartermaster tenure, deep time and avatars — 2026-11-05
+
+**ASCENDANT OOC portrayal/setting correction, not an in-world event, checkpoint, new manifestation, or stat change.**
+
+- **Jorren Vale:** 23 years means **23 years serving as quartermaster** (TX-ASC-20261104-003), not a 23-year-old. The inaccurate 5 November narration is superseded. Exact age is unknown; his veteran professional standing remains.
+- **Time:** Eras last billions of years. Villy, Aeon, Wyrmgod, Valdemar, Umbra and Minaga are of ancient multiversal ages; Artemis's exact year-age unknown. D-grade+ do not require ordinary food/sleep, though they may still experience mental exhaustion and choose rest. Long chosen projects and subjective time-dilated work should not be equated with mortal overwork. Chamber compatibility remains case-specific.
+- **Divine plurality:** Gods may employ multiple avatars while true bodies continue other work; this is not universal unlimited attention, automatic knowledge or evidence that a specific avatar is present. Valdemar's homunculi are different from conventional avatars. Minaga's real shared-mind clones differ; Morenaga and Art are independent; Eve is one continuous person with Nevermore.
+
+Detailed chapter anchors and limits: reference/Primal_Hunter_Temporal_Scale_and_Divine_Manifestations.md.
+
 **Purpose:** This document catalogues every RETCON-type entry from `ooc_ledger.md`, presenting the pre-correction (draft/old) version against the corrected (canon) version, with segment reference. **In every case below, the corrected version is the sole authoritative canon.** The old/draft version listed is included only for archival clarity — a record of what was said and then struck — and must never be treated as canon by a future reader of this archive.
 
 **Last chapter covered:** Chapter 72 (source segments through seg_144, then continuation exports nc_001-nc_029 \= Chapters 45-67 and nc2_001-nc2_004 \= Chapters 68-72). RC-18 onward come from the continuation material.

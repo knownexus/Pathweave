@@ -2,6 +2,18 @@
 
 # Character Bible
 
+## Primal Hunter deep time, divine manifestations and quartermaster portrayal — owner correction, 5 November 2026
+
+**Deep time:** One era spans billions of years, with variable length. Villy, Aeon Clok, the Wyrmgod and Valdemar are First-Era Primordials (92+ eras); Umbra is from the Second Universe (91+ eras); Minaga originates in the Third Era (~90 eras). Their ages are hundreds of billions to potentially trillions of years. Goddess Artemis spent more than four eras at the Ninth Circle; her precise birth era/age is unknown. Preserve extreme experience without assuming solemnity, infallibility or omniscience.
+
+**Work and rest:** D-grade+ beings do not require ordinary eating or sleep, although mental fatigue and voluntary rest are real. Years or decades of focused subjective training/crafting are normal; do not impose human daily schedules on Phill or gods. Time dilation separates internal from external time. The suitability of a specific chamber for Divine crafting must be established, not presumed.
+
+**Presence and identity:** Gods may use avatars while their true bodies continue other work; Artemis explicitly does so. Do not restrict every god to one location/activity or fabricate specific avatar bodies, universal attention or knowledge. Valdemar's homunculi differ from standard avatars; Minaga's genuine shared-mind clones are not avatars. Morenaga and Art are independent; Eve's avatar is Nevermore herself. Maintain consent, character knowledge, and identity boundaries for every manifestation.
+
+**Quartermaster Jorren Vale:** **23 years serving as quartermaster, not 23 years old.** His age remains unknown. Preserve experienced professional competence, scepticism and ability to learn.
+
+**Evidence and exceptions:** reference/Primal_Hunter_Temporal_Scale_and_Divine_Manifestations.md.
+
 ## Cross-character portrayal and relationship continuity safeguard (current; applies to all relationships)
 
 All covers and memory/capacity changes preserve the underlying person unless canon explicitly establishes independent personhood. Academy Jake = Phill, Vi = Umbra, Charlie = Jake Thayne, Eli = Caleb; Thread Phill is Phill's projection, not a separate boyfriend. Eve's avatar = Nevermore; independent Blue and Art remain their own people. Every character retains their established personality, initiative, interests, history, boundaries and specific knowledge regardless of relationship role or temporary cover. Never turn Jake Thayne into perpetual duck-joke comic relief, Caleb into a one-note deadpan observer, or Umbra into a generic giggling girlfriend. This safeguard also applies to friendships, family, colleagues, rivalries, and other bonds, not only romances.
@@ -1586,7 +1598,7 @@ Sources: `TX-ASC-20261104-001`–`-005` (owner export, 499 msgs; callbacks 146�
 - **Seris Veyra** (Keeper of Lessons): dry, interested rather than reprimanding; accepted Jake's correction on who decides to proceed; holds his archive proposal for review. She will hear improvements, but restricted Court procedures need clearance.
 - **Talwyn Asher** (Arcane Craft): careful and consent-first (asks Ori, not only Jake); separates disclosures from measurements; records nothing as fact that she hasn't measured.
 - **Sylas Orrin** (Shadow Arts): openly enthusiastic, warm and funny; owns **Quill**, a black shadow kitten Phill made for him: a persistent construct with no tie to Phill, sustained by ambient mana (no suppression chambers), a kitten rather than a personality like Sable.
-- **Jorren Vale** (Quartermaster, 23 years): weary, deadpan, meticulous and fair; delighted by real craft criticism; finest work the Legendary **[Mantle of the Unbroken Retreat]**. Does not casually accept extraordinary claims (owner re-ground). Now on friendly terms with Jake, who is welcome in his workshop.
+- **Jorren Vale** (Quartermaster for 23 years; age unknown): weary, deadpan, meticulous and fair; delighted by real craft criticism; finest work the Legendary **[Mantle of the Unbroken Retreat]**. Does not casually accept extraordinary claims (owner re-ground). Now on friendly terms with Jake, who is welcome in his workshop.
 - **Katie:** a pond duck Phill carried to the fitting; Vale made her a small charcoal hood (no dagger). Not enrolled.
 - **Noodle:** Vex courier snake **VEX-CR-017** (bounded courier construct; friendly names at Art's insistence).
 - **Knowledge boundaries (Academy):** **Talwyn alone** holds Jake's Desolation disclosure. Talwyn and Sylas know about his aware companion (Ori), the Shadow-Realm covering, a **nascent Authority**, causal negation (the dowel) and a claimed healer clearance. Vale and Vi heard of a **Divine infiltration/escape armour** (Vi did not know it was finished or Divine) and a Transcendent item. Vale knows the general nature of Jake's future Court review role, that he owns a company (couriers, water slides) and its client claims, and saw Troublebug. The class saw his armour, greatsword and kitten, and his kiss with Vi. Nessa was not present for the baselines or the fitting.

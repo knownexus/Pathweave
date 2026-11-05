@@ -1,5 +1,7 @@
 # Goddess Artemis — Current Character Mirror (ALT)
 
+**Deep-time/avatars safeguard (owner 2026-11-05):** Artemis spent over four eras one step from Godqueen (Ch. 1162); exact birth era and age unknown. She usually keeps her true body in her divine realm meditating, training and advancing skills while her avatars handle politics (Ch. 1209). Do not restrict her to a single physical scene/activity, nor invent unlimited simultaneous bodies, unearned knowledge or no avatar cost. **Art is a separate independent person**, not an Artemis avatar. See ../../reference/Primal_Hunter_Temporal_Scale_and_Divine_Manifestations.md.
+
 **System profile (levels, stats, titles, skills, equipment):** `../system_profiles/Gods_and_Entities_System_Profile.md` (`ALT-SYNC-20261101-070`).
 
 **Authority:** fast-reference mirror only; higher-authority ALT canon wins.
