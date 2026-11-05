@@ -211,3 +211,8 @@ Like Section 2, this is **not a question Phill can answer**. It is a documented 
 - ~~**Umbra's daggers:**~~ **Resolved (owner, `ALT-SYNC-20261104-090`): three is correct; "2 knives" was a slip.** Canon and the on-page narration (`TX-ASC-20261104-005` msg 0019) have **three** Legendary daggers gifted at dinner, but the owner's OOC prompt (msg 0018) said "the 2 knives I gave her on our date". Three, or does "2 knives" mean something else (the older wager knives)? Canon left at three.
 - ~~Does Phill's Divine phasing armour get a name?~~ **Resolved (owner, `ALT-SYNC-20261104-092`):** the **[Odyssey Suit] (Divine, Soulbound)**.
 - Does Umbra actually assign an assassin to the ducks?
+
+## Open questions — ALT-SYNC-20261105-094
+- ~~Are Court-issued Odyssey Suits Soulbound to each wearer like Phill's, or transferable?~~ **Owner (`ALT-SYNC-20261105-095`): to be settled in a Court meeting** as part of the standard-issue proposal (thread in `05_Open_Threads_and_Unfinished_Business.md`). Not decided in canon.
+- ~~Who does Phill mean by the Court HQ medical wing head who trained and approved him?~~ **Owner (`ALT-SYNC-20261105-095`): leave them unnamed for now.** Canon: an unnamed head of the Court HQ medical wing trained and approved Phill for emergency field medicine (consistent with his 27 Oct medical-wing experiments). Don't invent a name until play gives one.
+- Does the Court accept the standard-issue proposal, and does Aeon provide a time-dilated workshop?
