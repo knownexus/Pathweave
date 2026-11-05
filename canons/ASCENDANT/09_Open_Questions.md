@@ -213,6 +213,6 @@ Like Section 2, this is **not a question Phill can answer**. It is a documented 
 - Does Umbra actually assign an assassin to the ducks?
 
 ## Open questions — ALT-SYNC-20261105-094
-- Are Court-issued Odyssey Suits Soulbound to each wearer like Phill's, or transferable? The design is wearer-agnostic.
-- Who does Phill mean by the Court HQ medical wing head who trained and approved him? (Consistent with his 27 Oct medical-wing experiments; the person isn't named.)
+- ~~Are Court-issued Odyssey Suits Soulbound to each wearer like Phill's, or transferable?~~ **Owner (`ALT-SYNC-20261105-095`): to be settled in a Court meeting** as part of the standard-issue proposal (thread in `05_Open_Threads_and_Unfinished_Business.md`). Not decided in canon.
+- ~~Who does Phill mean by the Court HQ medical wing head who trained and approved him?~~ **Owner (`ALT-SYNC-20261105-095`): leave them unnamed for now.** Canon: an unnamed head of the Court HQ medical wing trained and approved Phill for emergency field medicine (consistent with his 27 Oct medical-wing experiments). Don't invent a name until play gives one.
 - Does the Court accept the standard-issue proposal, and does Aeon provide a time-dilated workshop?

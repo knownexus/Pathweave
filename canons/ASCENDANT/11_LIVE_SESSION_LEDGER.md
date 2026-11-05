@@ -11,7 +11,7 @@
 - Parent fork: ROOT (legacy `MAIN`) at `CP-20261002-004 / SYNC-20261002-003`
 - Last checkpoint ID: `ALT-CP-20261105-037`
 - Last successful **complete** safe-canon sync ID: `ALT-SYNC-20261022-033`
-- Latest sync attempt: `ALT-SYNC-20261105-094` (`PARTIAL — owner export TX-ASC-20261105-001–-003 indexed and merged; GAP-ASC-20261103-001 and older unresolved work remain`)
+- Latest sync attempt: `ALT-SYNC-20261105-095` (`OWNER RULINGS — Court-suit binding deferred to a Court meeting; medical wing head stays unnamed`)
 - Next checkpoint sequence: `038`
 - Pending/PARTIAL ASCENDANT checkpoints: `1` (`ALT-CP-20261031-031`)
 - Pending named coverage-repair items tracked here: `10`
@@ -115,4 +115,7 @@ The older pending coverage repairs `ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVE
 
 ## ALT-SYNC-20261105-094 — Owner export: Odyssey Suit testing and Varun's tea
 **Status:** PARTIAL (all safe known facts from this export merged; older items remain). **Targets updated:** `00_CURRENT_STATE.md`, `01_Character_Bible.md`, `02_Phill_Stat_Sheet.md`, `03_Relationship_Map.md`, `04_Timeline.md`, `05_Open_Threads_and_Unfinished_Business.md` (CP036 immediate item and the tea superseded), `08_Retcons_and_Corrections.md`, `09_Open_Questions.md`, `character_sheets/covers/Jake_cover_of_Phill.md`, `court_of_shadows/03_Classes_and_Lecturers.md`, `vex_inc/08_OPEN_CORPORATE_ITEMS.md`, `reference/Phill_Crafting_Projects.md`, callbacks `150`–`152`, `transcripts/packages.yaml` (`TX-ASC-20261105-001`–`-003` done). **Still open:** `GAP-ASC-20261103-001`, older coverage repairs, `ALT-CP-20261031-031` provenance, the currentization bonus question. Semantic-index backlog: zero.
+
+## ALT-SYNC-20261105-095 — Owner rulings on SYNC094 open questions
+**Status:** MERGED (owner, 5 November; no new transcript). **Court Odyssey Suits:** whether issued suits are Soulbound to each wearer or transferable will be discussed in a Court meeting; not decided. **Medical approval:** the head of the Court HQ medical wing who trained and approved Phill **stays unnamed** for now. **Targets updated:** `09_Open_Questions.md`, `05_Open_Threads_and_Unfinished_Business.md`, `reference/Phill_Crafting_Projects.md`.
 

@@ -863,8 +863,8 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 ## Open threads — ALT-SYNC-20261105-094
 - **Immediate:** answer Varun's question about the envelope mechanism (faculty common room).
 - **Next:** Bram's kitchen class ("in a couple of hours").
-- **Odyssey Suits for the Court:** identical suits at material cost; Vex maintenance service; one every 3 days; time-dilated workshop from the Court or Phill's patron; Vale to try making base suits; quality standards and the integration bottleneck (Eli); discretion (Seris). Needs Umbra and Court approval. Nothing agreed.
-- **Seris and Teren** want to know how Phill got his Court HQ medical approval.
+- **Odyssey Suits for the Court:** identical suits at material cost; Vex maintenance service; one every 3 days; time-dilated workshop from the Court or Phill's patron; Vale to try making base suits; quality standards and the integration bottleneck (Eli); discretion (Seris). Needs Umbra and Court approval. Nothing agreed. **For the Court meeting (owner, `ALT-SYNC-20261105-095`):** whether issued suits are Soulbound to each wearer or transferable.
+- **Seris and Teren** want to know how Phill got his Court HQ medical approval. The medical wing head who trained him stays **unnamed** for now (owner, `ALT-SYNC-20261105-095`).
 - **Teren and Seris's disagreement:** is completing an objective enough if the team can't extract, and was the standard stated beforehand.
 - **Varun** has proposed three extra teaching sessions next month; Teren joked his retirement could become annual.
 - **Vi's revenge** for the nose-kiss.
