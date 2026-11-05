@@ -11,7 +11,7 @@
 - Parent fork: ROOT (legacy `MAIN`) at `CP-20261002-004 / SYNC-20261002-003`
 - Last checkpoint ID: `ALT-CP-20261104-036`
 - Last successful **complete** safe-canon sync ID: `ALT-SYNC-20261022-033`
-- Latest sync attempt: `ALT-SYNC-20261104-092` (`OWNER RULING — finished phasing armour named Odyssey Suit (Divine, Soulbound)`)
+- Latest sync attempt: `ALT-SYNC-20261105-093` (`OWNER CLARIFICATION — Odyssey Suit resists non-Authority magical interference`)
 - Next checkpoint sequence: `037`
 - Pending/PARTIAL ASCENDANT checkpoints: `1` (`ALT-CP-20261031-031`)
 - Pending named coverage-repair items tracked here: `10`
@@ -128,4 +128,7 @@ The older pending coverage repairs `ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVE
 
 ## ALT-SYNC-20261104-092 — Owner ruling: the Odyssey Suit
 **Status:** MERGED (owner, 4 November; no new transcript). The finished Divine phasing armour is **[Odyssey Suit] (Divine; Soulbound)**, with six enchantments: Selective Phasing, Remembered Form, Stasis of Harm, Emergency Reserve, Bound Contingency and Anchor of Return. It responds to intent with no independent decision-making authority. Remembered Form cannot reverse established death or Truesoul damage. Anchor of Return is a last resort costing a substantial share of the Emergency Reserve and can be blocked by spatial isolation or superior Authority. Owner's design principle and full specification recorded verbatim in substance. **Knowledge:** only Phill knows the name and capabilities; Vi and Vale know only that a Divine survival/infiltration armour exists. **Targets updated:** `reference/Phill_Crafting_Projects.md` (full record), `02_Phill_Stat_Sheet.md`, `07b_Mechanics_Reference.md`, `character_sheets/current/Phill_Character_Sheet.md`, `skill_sheets/Phill_Current_Mechanics.md`, `05_Open_Threads_and_Unfinished_Business.md`, `08_Retcons_and_Corrections.md`, `09_Open_Questions.md`.
+
+## ALT-SYNC-20261105-093 — Owner clarification: Odyssey Suit and interference
+**Status:** MERGED (owner, 5 November; no new transcript). The Odyssey Suit resists or ignores magical interference unless that interference is backed by Authority; only Authority-backed interference can stop its functions, including Anchor of Return. Clarifies `ALT-SYNC-20261104-092`, where "other sufficiently powerful interference" now means interference backed by Authority. **Targets updated:** `reference/Phill_Crafting_Projects.md`, `02_Phill_Stat_Sheet.md`, `08_Retcons_and_Corrections.md`.
 
