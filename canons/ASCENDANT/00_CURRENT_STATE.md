@@ -2,12 +2,12 @@
 
 **BRANCH GUARD:** ASCENDANT persistent canon only. Never use this state to update ROOT.
 
-**Current checkpoint:** ALT-CP-20261105-037 — Faculty common room, Varun's "retirement" tea, envelope prediction explained
-**Latest sync attempt:** `ALT-SYNC-20261105-094` — PARTIAL (owner export `TX-ASC-20261105-001`–`-003` indexed and merged; `GAP-ASC-20261103-001` and older items still open).
+**Current checkpoint:** ALT-CP-20261106-038 — Academy main kitchen, start of Phill's after-class cooking lesson
+**Latest sync attempt:** `ALT-SYNC-20261106-096` — PARTIAL (owner export `TX-ASC-20261106-001`–`-006` indexed and merged; `GAP-ASC-20261103-001` and older items still open).
 **Last complete safe-canon sync:** `ALT-SYNC-20261022-033`  
-**Saved endpoint:** Academy faculty common room, Keth Varun's "retirement" tea (cake served). Varun has opened his envelope; its prediction matches Phill's paper word for word. Phill has explained that he made his next action an instance of Varun's original act of writing. **Last line:** Varun asks whether Phill reproduced the original causal event with a different participant and surface, or established a new event guaranteed to produce the same result. **Unanswered.**
-**Scene status:** paused at the export endpoint (`TX-ASC-20261105-003` msg 0016); no story advancement during maintenance.  
-**Transcript source:** owner export `TX-ASC-20261105-001`–`-003` (223 msgs, exact, continuous from `[[start]]` at the CP036 endpoint; callbacks 150–152). Before that: `TX-ASC-20261104-001`–`-005` (callbacks 146–149). `GAP-ASC-20261103-001` is still unrepaired.  
+**Saved endpoint:** Court of Shadows Academy main kitchen, after classes, before dinner. Phill (Jake), Vi (Umbra) and Eli (Caleb) have arrived for the cooking lesson; Bram has cleared space and staff are ready; Vi and Eli are in aprons. **Last line:** Bram: "So, chef. What's on the menu today?" **Unanswered.** Charlie (Jake Thayne) is **a phoenix egg in Artemis's care** until tomorrow morning.
+**Scene status:** paused at the export endpoint (`TX-ASC-20261106-006` msg 0001); no story advancement during maintenance.  
+**Transcript source:** owner export `TX-ASC-20261106-001`–`-006` (371 msgs, exact, continuous from `[[start]]` at the CP037 endpoint; callbacks 153–158). Before that: `TX-ASC-20261105-001`–`-003`. `GAP-ASC-20261103-001` is still unrepaired.  
 **Rotation note:** the exact CP033 state is in `state_archive/00_CURRENT_STATE_THROUGH_ALT-CP-20261102-033.md`.
 
 ## Names — read before writing any Academy scene
@@ -49,14 +49,14 @@ All 1 Nov B-grade facts (Human (B) 350, Adaptive/Curious Spirit of Man, [Evoluti
 
 ## Memory state
 
-- Phill, Umbra and Caleb: factual/autobiographical memory restored; combat experiential memories remain sealed.
+- Phill, Umbra and Caleb: factual/autobiographical memory restored; combat experiential memories remain sealed. **Phill lifted his own restriction (skills and full memories) in Villy's chamber (`TX-ASC-20261106-003` msg 0062) and has NOT re-applied it** (owner, `ALT-SYNC-20261106-097`): he is currently at the Academy with his skills and full memories, combat experience included. The faculty don't know; publicly "Jake" is still the restricted trainee, and his sealed/unsealed state is not public.
 - Jake Thayne's Academy seal was removed by Phill with Jake's approval when he put on the Aegis. Jake means to re-seal his combat experience before they go back, then take it off again for his fight with Phill.
 - The Aegis AI is **Horizon** (named by Jake, 2 November). The Aegis is the suit; Horizon is the AI.
 
 ## Commitments
 
 - ~~**Tonight:** Phill stays the night with Art.~~ Done (the night before this lesson day).
-- **Today (Academy):** done: Three Shadows lecture, both baselines, quartermaster fitting, Odyssey Suit testing, **Varun's retirement tea (cake delivered)**. **Next (owner):** **Bram's kitchen class**, which Phill told Bram is "in a couple of hours". **Pending:** Phill teaching Varun's class in one of his free periods; Charlie forgot his lecture dare (to be brought up); Vi has promised revenge for the nose-kiss; Vex Inc./Court proposal, reverse biscuit dare, matching pajamas and Villy's timeout box remain open.
+- **Today (Academy):** done: lecture, baselines, fitting, Odyssey Suit testing, Varun's retirement tea (envelope answered; Vhalis simulation; the Charlie/Eli bidding war; Charlie egged), and the visit to Villy and Viridia. **Now:** Bram's cooking lesson (Vi and Eli attending). **Tomorrow morning:** restore Charlie at Artemis's (warn her first; she'll be present; her "Good morning, Sir Eggward" greeting is a secret Phill keeps). **Pending:** Phill teaches Varun's class in a free period (Seris wants to attend); a ward-design session for the Order (Viridia); Charlie forgot his lecture dare; Vi's nose-kiss revenge; Vex Inc./Court proposal, reverse biscuit dare, matching pajamas and Villy's timeout box remain open.
 - The **Phill/Jake fight** is agreed for once Jake's combat seal is off; **no date is set**.
 
 ## Open threads
@@ -75,8 +75,8 @@ All 1 Nov B-grade facts (Human (B) 350, Adaptive/Curious Spirit of Man, [Evoluti
 - Semantic-index backlog: **zero** as of `ALT-SYNC-20261104-089` (all packages through `TX-ASC-20261104-005` are `semantic_index: done`).
 - Chunk numbers `135`–`137` are used twice in `reference/transcript_callback_index/` (parallel indexing sessions); both sets are valid.
 
-## Resume instruction — ALT-SYNC-20261105-094
+## Resume instruction — ALT-SYNC-20261106-096
 
-Academy faculty common room, late afternoon: Keth Varun's small, informal, affectionate "retirement" tea (from **careless hypothetical declarations**, not from teaching). Present: Varun, Seris Veyra and Teren Voss (they walked in during the toast and stayed), Quartermaster Jorren Vale (newly invited), Lysa, Daren, Charlie (Jake Thayne), Eli (Caleb), Vi (Umbra) and Jake (Phill). Phill's chocolate cake has been served and praised. Earlier, Vale tested Phill's **Odyssey Suit** in his chamber. At the tea Phill told the room about the injuries he took, said he's an emergency medic approved by the Court HQ medical wing head, and proposed identical Odyssey Suits as **standard-issue Court equipment at material cost** (one every 3 days; a time-dilated workshop would help; Vale might make the base suits). Nothing has been agreed. Everyone at the table knows the suit is Divine.
+Court of Shadows Academy main kitchen, after classes and before dinner. Phill (cover **Jake**) is about to teach Bram's kitchen staff (his second lesson; the morning's was eggs, omelettes and omurice). **Vi** (Umbra) and **Eli** (Caleb) came along and are in aprons. Bram allows extra students under the same kitchen rules; one worker thanks Jake for the omelette and temperature techniques. **Last line:** Bram: "So, chef. What's on the menu today?" **Unanswered.**
 
-Varun's envelope game: Phill used a causal copy of Varun's act of writing so his pen wrote the prediction exactly: "Jake will attempt to learn what is written in this envelope without opening it." After a long argument Varun withdrew his claim that the prediction came true. He opened the envelope (the words match) and is now asking about the mechanism. **Last line:** did Phill reproduce the original causal event with a different participant and surface, or create a new event guaranteed to produce the same result? Unanswered. Vi has promised payback for a nose-kiss. **Next:** Bram's kitchen class in a couple of hours. Write naturally: no sitcom formula, no caricatures; characters have their own thoughts and initiative (owner, msgs 147–150). Vi is still Umbra's cover (no "my operatives" in public). Resume without recap.
+This afternoon after the tea: Phill ran a simulated Court contract (Vhalis) for the faculty. Charlie paid him **200M Credits** not to kill him in a mock bidding war, and Phill paid Eli 100M on the side, which Charlie doesn't know. With consent, Phill turned **Charlie (Jake Thayne) into a phoenix egg**, "Sir Eggward Thayne", now in a nest with a silver bow in **Artemis's** care until **tomorrow morning**. Phill visited **Villy** (who couldn't locate his Chosen) in the Order's private chamber and ran the tennis-ball severance (succeeded; absolute). He met **Viridia**, Hall Master of the Order, broke her test wards, demonstrated his own ward, and agreed to teach her engineers. **Phill's Academy restriction is currently OFF** (skills and full memories, not re-applied; owner `ALT-SYNC-20261106-097`); the public cover is unchanged. **Charlie is not at the Academy**: he must not appear or speak until restored. Faculty know Charlie is temporarily an egg and has a patron; they don't know who the patron is. Use Academy cover names in public. Write naturally (owner style rule). Resume without recap.

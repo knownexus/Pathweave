@@ -98,3 +98,7 @@ Phill established a future personal choice conversation with the conscious Syste
 
 ## Court Odyssey Suit supply and maintenance — proposed at ALT-SYNC-20261105-094
 - Phill offered the Court identical Odyssey Suits at material cost, with **maintenance as an ongoing Vex service**. Production would be by Phill (Divine enchantments) with possible base-suit fabrication by Court craftsmen (Vale). Not agreed. Open: which party contracts (Phill personally or Vex), maintenance pricing, IP/licensing of the documented process, Security & Risk (Artemis) review, and how it fits the Vex–Court security partnership.
+
+## Order of the Malefic Viper leads — ALT-SYNC-20261106-096
+- **Waterpark** interest from Viridia (Hall Master): Phill referred her to marketing (Mira) and commercial (Eve). Not quoted.
+- **Ward-design teaching** for the Order: Phill personally (whether through Vex is not established); his designs remain proprietary.

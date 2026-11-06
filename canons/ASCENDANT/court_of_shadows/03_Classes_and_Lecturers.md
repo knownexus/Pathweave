@@ -93,3 +93,6 @@ Names of the sparring-tournament officials, the instructors above, and which mas
 ## Faculty social — ALT-SYNC-20261105-094
 - **Keth Varun's "retirement" tea** (faculty common room): from careless hypothetical declarations, not teaching. Guests: Lysa, Daren, Jake, Vi, Charlie, Eli, Quartermaster Vale. Seris Veyra and Teren Voss arrived during the toast. Varun's envelope prediction game (callbacks 151–152). Varun has proposed three extra teaching sessions next month.
 - **Quartermaster's testing chamber:** blunt and blade apparatus, restraints, a four-stage suppression lattice, diagnostic wand and slate, an enchanted projectile launcher.
+
+## Faculty exercise — ALT-SYNC-20261106-096
+- **Vhalis contract simulation** (informal, at Varun's tea): planning by Seris, Teren, Vale, Vi, Eli, Charlie, Lysa and Daren; failed first run, a successful run with a simulated Jake, Phill's alternative plan; lessons on testing assumptions, travel time, identity verification and hostile-intent wards. Callbacks 153–154.

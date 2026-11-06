@@ -216,3 +216,9 @@ Like Section 2, this is **not a question Phill can answer**. It is a documented 
 - ~~Are Court-issued Odyssey Suits Soulbound to each wearer like Phill's, or transferable?~~ **Owner (`ALT-SYNC-20261105-095`): to be settled in a Court meeting** as part of the standard-issue proposal (thread in `05_Open_Threads_and_Unfinished_Business.md`). Not decided in canon.
 - ~~Who does Phill mean by the Court HQ medical wing head who trained and approved him?~~ **Owner (`ALT-SYNC-20261105-095`): leave them unnamed for now.** Canon: an unnamed head of the Court HQ medical wing trained and approved Phill for emergency field medicine (consistent with his 27 Oct medical-wing experiments). Don't invent a name until play gives one.
 - Does the Court accept the standard-issue proposal, and does Aeon provide a time-dilated workshop?
+
+## Open questions — ALT-SYNC-20261106-096
+- ~~Did Phill re-apply his Academy memory/skill restriction?~~ **Owner (`ALT-SYNC-20261106-097`): no.** It is still off.
+- Does Jake Thayne receive a System title for the egg experience? **Owner (`ALT-SYNC-20261106-097`): not known yet**; decide at or after the restoration.
+- ~~Where is the tennis ball now, and will Phill restore its broad severance?~~ **Owner (`ALT-SYNC-20261106-097`):** it keeps the broad `Ball → influenced by Vilastramoz` severance and **is still with Viridia**.
+- Does Eli actually pay Charlie the 15M? **Owner (`ALT-SYNC-20261106-097`): not yet.** The contract stands unpaid.
