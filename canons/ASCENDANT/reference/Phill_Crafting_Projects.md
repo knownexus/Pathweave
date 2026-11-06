@@ -225,3 +225,8 @@ Phill offered the Court **identical Odyssey Suits** (with Court customisations) 
 
 ### Knowledge boundary
 Only **Phill** knows every capability in full. **Vi (Umbra)** and **Vale** watched the full test series and saw the **"ODYSSEY SUIT"** diagnostic panel. **Charlie** has the head-shot video. At the tea, **Varun, Seris, Teren, Lysa, Daren, Eli and Charlie** heard about the injuries survived and that the suit is **Divine**; the proposal was discussed openly. Those who saw the prototype or its point-of-contact phasing (Umbra, Caleb, Mira, Art, Eve, Artemis) know about the phasing, not the Divine suit. Not yet established: the anchor destinations, the Emergency Reserve's capacity, and which contingencies Phill has configured.
+
+## Afternoon of ALT-SYNC-20261106-096
+- **Phill's demonstration ward** (owner spec "Adaptive Causal Tessellation Ward"): placed anchor objects and a programming/control crystal; separate sensing, decision and enforcement; out-of-band authorisation; **quorum of 2 independent seals**; one-way channels with fault breakers; tessellated cells; five containment states (SECURE / DEGRADED_SECURE / CONTAINMENT_UNVERIFIED / CONTAINMENT_COMPROMISED / STRUCTURAL_COLLAPSE). Demonstrated and tested by Villy in the Order; components collected; designs remain Phill's proprietary IP. Done (demonstrated).
+- **Phoenix-egg causal state** copied from a phoenix egg in his crafting inventory for Jake Thayne's transformation.
+- **Vhalis simulation** (an autonomous simulated city and operatives) and a multi-perspective briefing document. Done.

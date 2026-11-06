@@ -9,10 +9,10 @@
 ## Ledger Metadata
 - Branch ID: `ASCENDANT` (legacy ID: `ALT`)
 - Parent fork: ROOT (legacy `MAIN`) at `CP-20261002-004 / SYNC-20261002-003`
-- Last checkpoint ID: `ALT-CP-20261105-037`
+- Last checkpoint ID: `ALT-CP-20261106-038`
 - Last successful **complete** safe-canon sync ID: `ALT-SYNC-20261022-033`
-- Latest sync attempt: `ALT-SYNC-20261105-095` (`OWNER RULINGS — Court-suit binding deferred to a Court meeting; medical wing head stays unnamed`)
-- Next checkpoint sequence: `038`
+- Latest sync attempt: `ALT-SYNC-20261106-096` (`PARTIAL — owner export TX-ASC-20261106-001–-006 indexed and merged; GAP-ASC-20261103-001 and older unresolved work remain`)
+- Next checkpoint sequence: `039`
 - Pending/PARTIAL ASCENDANT checkpoints: `1` (`ALT-CP-20261031-031`)
 - Pending named coverage-repair items tracked here: `10`
 - Pending named coverage repairs: `ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVERAGE-REPAIR-20261007-002`, `ALT-COVERAGE-REPAIR-20261011-005`, `ALT-COVERAGE-REPAIR-20261018-010`, `ALT-COVERAGE-REPAIR-20261018-011`, `ALT-COVERAGE-REPAIR-20261018-012`, `ALT-COVERAGE-REPAIR-20261019-013`, `ALT-COVERAGE-REPAIR-20261019-014`, `ALT-COVERAGE-REPAIR-20261021-015`, `ALT-COVERAGE-REPAIR-20261022-016`.
@@ -118,4 +118,13 @@ The older pending coverage repairs `ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVE
 
 ## ALT-SYNC-20261105-095 — Owner rulings on SYNC094 open questions
 **Status:** MERGED (owner, 5 November; no new transcript). **Court Odyssey Suits:** whether issued suits are Soulbound to each wearer or transferable will be discussed in a Court meeting; not decided. **Medical approval:** the head of the Court HQ medical wing who trained and approved Phill **stays unnamed** for now. **Targets updated:** `09_Open_Questions.md`, `05_Open_Threads_and_Unfinished_Business.md`, `reference/Phill_Crafting_Projects.md`.
+
+## ALT-INDEX-20261106-001 — Varun's tea continued; Vhalis simulation; Sir Eggward; Villy, the tennis ball and Viridia
+**Status:** MERGED at `ALT-SYNC-20261106-096`. **Evidence:** owner export "Pathweave connection status" (6 parts, 371 msgs; uploaded to the inbox and packaged by CI at `aadbd5a`, 0 repeats removed) → `TX-ASC-20261106-001` (50), `-002` (118), `-003` (65), `-004` (63), `-005` (74), `-006` (1); callbacks `153`–`158`. Continuous from `[[start]]` at the CP037 endpoint. **No on-page fight** (a simulated operation and consented tests), so no `FIGHT_INDEX` entries. Does not repair `GAP-ASC-20261103-001`. The owner's 5 November mechanics (`07b` identity/manifestation and absolute severance) were written during this session; this sync adds transcript provenance and the ball adjudication. Credits: Charlie → Phill 200M; Phill → Caleb 100M.
+
+## ALT-CP-20261106-038 — Academy kitchen, cooking lesson begins
+**Status:** MERGED by `ALT-SYNC-20261106-096`. Endpoint: `TX-ASC-20261106-006` msg 0001 (Bram: "So, chef. What's on the menu today?"). Charlie is a phoenix egg with Artemis until tomorrow morning.
+
+## ALT-SYNC-20261106-096 — Owner export: Vhalis, Sir Eggward, Villy and Viridia
+**Status:** PARTIAL (all safe known facts merged; older items remain). **Targets updated:** `00_CURRENT_STATE.md`, `01_Character_Bible.md`, `03_Relationship_Map.md`, `04_Timeline.md`, `05_Open_Threads_and_Unfinished_Business.md`, `07b_Mechanics_Reference.md` (ball adjudicated; egg provenance), `08_Retcons_and_Corrections.md`, `09_Open_Questions.md`, character sheets (Jake Thayne, Villy, Artemis), `character_sheets/covers/Jake_cover_of_Phill.md`, `court_of_shadows/03_Classes_and_Lecturers.md`, `vex_inc/08_OPEN_CORPORATE_ITEMS.md`, `reference/Phill_Crafting_Projects.md`, callbacks `153`–`158`, `transcripts/packages.yaml`. **Owner questions:** whether Phill's Academy restriction was re-applied; Jake's possible title; the ball; Eli's 15M. **Still open:** `GAP-ASC-20261103-001`, older coverage repairs, `ALT-CP-20261031-031` provenance, the currentization bonus question. Semantic-index backlog: zero.
 

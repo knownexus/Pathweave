@@ -975,3 +975,11 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 - **Phill & Jorren Vale:** trust deepened through the testing; Vale wants to collaborate on suit production.
 - **Phill & Charlie (Jake Thayne):** genuinely frightened by the head-shot video, then exasperated by the teasing.
 - **Phill & Keth Varun / Teren Voss / Seris Veyra:** mutual intellectual respect; Teren and Seris are curious about Phill's qualifications and the proposal.
+
+## Currentization — ALT-SYNC-20261106-096
+- **Phill & Jake Thayne:** deep mutual trust: Jake agreed to be an egg overnight ("I'm choosing to trust him"). Mock contract banter; Charlie paid 200M.
+- **Phill & Caleb:** a quiet conspiracy: 100M paid for dropping the contract, kept secret from Charlie.
+- **Phill & Artemis:** playful and loving over the Chosen Covenant; she trusts him with the egg photos and he deleted his copies.
+- **Jake Thayne & Artemis:** she's caring for him as Sir Eggward until morning.
+- **Phill & Villy:** collegial research partners; Villy enjoys being experimented with.
+- **Phill & Viridia:** new, warm professional rapport; she'll arrange his ward lecture.

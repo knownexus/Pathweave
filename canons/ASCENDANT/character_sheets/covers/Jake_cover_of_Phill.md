@@ -255,3 +255,6 @@ Cover-layer facts from the owner-designated canonical transcript, in story order
 
 ## ALT-SYNC-20261105-094 — Odyssey Suit and the tea
 - Faculty and classmates at the tea know Jake has a **Divine** survival suit that withstood a heart wound and a head shot, that he says he's a Court-HQ-approved emergency medic, and that he offered identical suits to the Court at material cost. Vale and Charlie know he has 2,048 cognitive threads. "Jake" won Varun's envelope game by writing the prediction exactly.
+
+## ALT-SYNC-20261106-096 — tea and simulation
+- At the faculty table "Jake" built and ran a full contract simulation, played the bidding war, swapped a paper for an egg, and turned Charlie into a phoenix egg. Faculty now know he can do causal-state swaps and transformations, and that Charlie has a patron. His sealed combat state stays private.

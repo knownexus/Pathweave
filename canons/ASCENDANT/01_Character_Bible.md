@@ -1613,3 +1613,16 @@ Sources: `TX-ASC-20261105-001`–`-003` (owner export, 223 msgs; callbacks 150�
 - **Teren Voss:** remembers the missing-observer exercise and now understands Phill's "send in the tank" reasoning; values extraction.
 - **Jorren Vale:** a careful tester who chose the injuries himself; vetoed heart removal but agreed to the head shot; wants to make base suits; 23 years as quartermaster.
 - **Owner style correction (msgs 147–150):** no sitcom formula, caricature or recycled jokes; characters act on their own thoughts.
+
+## Tea, Sir Eggward, Villy and Viridia — ALT-SYNC-20261106-096
+Sources: `TX-ASC-20261106-001`–`-006` (owner export, 371 msgs; callbacks 153–158).
+- **Viridia** (new on page): Hall Master of the Order of the Malefic Viper; green hair, yellow eyes; a highly competent administrator with dry humour; loyal by choice, not compulsion; precise about definitions ("authorised" = permission from the rightful authority, given beforehand); an engineer at heart; respects intellectual property once reminded. Now on Vex-chat with Phill.
+- **Corren Vael / Vhalis:** fictitious target and city in Phill's simulation, not real canon places or people.
+- **Knowledge boundaries:**
+  - **Viridia** knows Phill's real name, B-grade, nine Transcendences, Dark Green token, his Divine Realm breaches (Villy's twice at mid-C, Artemis's), the beach house, his ward techniques, his Vex company, the ball results, and that Jake Thayne is Villy's Chosen and currently an egg.
+  - **Villy** knows the full egg mechanism and Phill's analysis.
+  - **The faculty table** (Varun, Seris, Teren, Vale, Lysa, Daren, Vi, Eli) saw the simulation, the bidding war, the paper-to-egg swap and Charlie's transformation, and heard Charlie has a patron who can normally locate him. They don't know who the patron is.
+  - **Phill's sealed combat state remains private** (owner correction).
+- **Artemis:** delighted, protective and tender with the egg; set conditions first (consent, reversibility, what was done); playful but kept the photos private; wants to be at the restoration.
+- **Villy:** worried first (alive but unlocatable), then amused; an intellectually generous teacher; this was his avatar, through which he is personally present.
+- **Jake Thayne (Charlie):** consented to a temporary phoenix-egg state and chose the phoenix. Owner corrections: no real name in public; while he's an egg he has no lines.

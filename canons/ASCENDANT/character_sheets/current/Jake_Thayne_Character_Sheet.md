@@ -107,3 +107,7 @@ Apply the current Character Bible and Relationship Map identity/relationship loc
 
 ## Currentization — ALT-SYNC-20261102-082
 - Sable rode his shoulder all evening; lost to Phill's pair of 2s after folding the stronger hand; rebuy count "classified".
+
+## Current state — ALT-SYNC-20261106-096
+- **Temporarily a phoenix egg ("Sir Eggward Thayne")** by consent, in Artemis's care until tomorrow morning. Phill holds his full scan and causal state for restoration. Records and Truesoul continuity persist; Villy's bond reports him alive but can't locate him. No memories of the egg period expected. See `07b` identity/manifestation section and callback 155.
+- Paid Phill 200M Credits; holds Eli's 15M "inconvenience Jake" contract (unpaid).
