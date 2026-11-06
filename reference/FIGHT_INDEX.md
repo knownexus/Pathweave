@@ -2,7 +2,7 @@
 
 **Purpose:** one entry per on-page fight, so a replay, play-by-play or fight review (`control/00i`) can open the exact source directly, and Phill can find a fight and its ID by hand. This file is a retrieval reference, not canon authority. It is shared across canons.
 
-**What counts:** on-page combat or a combat-like contest against an opponent — duels, spars, training bouts, battles, monster and boss fights, ambushes, arena matches, combat trials, and consenting combat tests of an attack, skill or domain (kind `test`). Recaps, replayed footage, races, pranks with no combat and training with no opponent are not listed.
+**What counts:** on-page combat or a combat-like contest against an opponent — duels, spars, training bouts, battles, monster and boss fights, ambushes, arena matches, combat trials, and consenting combat tests of an attack, skill or domain (kind `test`). Recaps, replayed footage, races, pranks with no combat and training with no opponent are not listed; experiments, tests, demonstrations, simulations and proposals without an opponent are in [`EXPERIMENT_INDEX.md`](EXPERIMENT_INDEX.md).
 
 ## How to search
 
