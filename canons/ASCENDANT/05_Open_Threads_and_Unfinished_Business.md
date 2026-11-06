@@ -874,8 +874,13 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 ## Open threads — ALT-SYNC-20261106-096
 - **Immediate:** choose and teach the cooking lesson (Bram, staff, Vi, Eli).
 - **Sir Eggward:** restore Charlie (Jake Thayne) tomorrow morning at Artemis's, with Artemis present (warn her first). Methods per `07b` (causal surgery preferred). Then: Villy wants to verify the True-Chosen bond comes back intact; Artemis's greeting secret; photos private unless Charlie approves; Eli means to ask about them "repeatedly"; a possible System title.
-- **Credits:** Charlie paid Phill 200M; Phill paid Caleb 100M (Charlie mustn't find out). Eli's 15M contract with Charlie to inconvenience Jake is unpaid on page; Charlie declined Phill's 16M one-time counter.
-- **The tennis ball:** the broad `Ball → influenced by Vilastramoz` cut is still in place (only Phill can restore it); the ball was last in Viridia's hand.
+- **Credits:** Charlie paid Phill 200M; Phill paid Caleb 100M (Charlie mustn't find out). Eli's 15M contract with Charlie to inconvenience Jake is **not yet paid** (owner, `ALT-SYNC-20261106-097`); Charlie declined Phill's 16M one-time counter.
+- **The tennis ball:** the broad `Ball → influenced by Vilastramoz` cut is still in place (only Phill can restore it); **Viridia has the ball** (owner, `ALT-SYNC-20261106-097`).
 - **Order of the Malefic Viper:** Phill's ward-design session (senior ward engineers, security officers, talented students); possible further teaching (skills, Transcendences); Viridia's waterpark interest (Mira for marketing, Eve for commercial); the Order's private-chamber wards are bypassable (Phill teleported in; four test wards broken); Villy's bottle of personal drink; Phill to examine Villy's true form and avatar relationship someday.
 - **Vhalis lessons:** Seris, Teren and Vale's learning about testing assumptions; Teren and Seris's standards debate; Umbra on real Court contract handling (DM).
 - **Varun's class:** taught by Phill in a free period; Seris wants to attend.
+
+## Owner rulings — ALT-SYNC-20261106-097
+- **Phill's Academy restriction is off.** He didn't re-apply it after Villy's chamber, so he has his skills and full memories, combat experience included. Publicly he is still the restricted trainee "Jake". Re-applying it is his choice whenever he decides.
+- **Jake Thayne's title:** not known yet.
+

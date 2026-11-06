@@ -258,3 +258,7 @@ Cover-layer facts from the owner-designated canonical transcript, in story order
 
 ## ALT-SYNC-20261106-096 — tea and simulation
 - At the faculty table "Jake" built and ran a full contract simulation, played the bidding war, swapped a paper for an egg, and turned Charlie into a phoenix egg. Faculty now know he can do causal-state swaps and transformations, and that Charlie has a patron. His sealed combat state stays private.
+
+## ALT-SYNC-20261106-097 — restriction state
+- **Behind the cover, Phill's memory/skill restriction is currently OFF** (lifted at Villy's, not re-applied; owner ruling). Public perception is unchanged: staff and trainees treat "Jake" as a restricted novice. Nobody at the Academy knows the restriction is down.
+

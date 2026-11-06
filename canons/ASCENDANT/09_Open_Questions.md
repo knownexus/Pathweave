@@ -218,7 +218,7 @@ Like Section 2, this is **not a question Phill can answer**. It is a documented 
 - Does the Court accept the standard-issue proposal, and does Aeon provide a time-dilated workshop?
 
 ## Open questions — ALT-SYNC-20261106-096
-- Did Phill re-apply his Academy memory/skill restriction after lifting it in Villy's chamber (`TX-ASC-20261106-003` msg 0062)? Not shown.
-- Does Jake Thayne receive a System title for the egg experience?
-- Where is the tennis ball now (last with Viridia), and will Phill restore its broad severance?
-- Does Eli actually pay Charlie the 15M?
+- ~~Did Phill re-apply his Academy memory/skill restriction?~~ **Owner (`ALT-SYNC-20261106-097`): no.** It is still off.
+- Does Jake Thayne receive a System title for the egg experience? **Owner (`ALT-SYNC-20261106-097`): not known yet**; decide at or after the restoration.
+- ~~Where is the tennis ball now, and will Phill restore its broad severance?~~ **Owner (`ALT-SYNC-20261106-097`):** it keeps the broad `Ball → influenced by Vilastramoz` severance and **is still with Viridia**.
+- Does Eli actually pay Charlie the 15M? **Owner (`ALT-SYNC-20261106-097`): not yet.** The contract stands unpaid.

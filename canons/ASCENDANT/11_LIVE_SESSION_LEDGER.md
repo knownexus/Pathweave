@@ -11,7 +11,7 @@
 - Parent fork: ROOT (legacy `MAIN`) at `CP-20261002-004 / SYNC-20261002-003`
 - Last checkpoint ID: `ALT-CP-20261106-038`
 - Last successful **complete** safe-canon sync ID: `ALT-SYNC-20261022-033`
-- Latest sync attempt: `ALT-SYNC-20261106-096` (`PARTIAL — owner export TX-ASC-20261106-001–-006 indexed and merged; GAP-ASC-20261103-001 and older unresolved work remain`)
+- Latest sync attempt: `ALT-SYNC-20261106-097` (`OWNER RULINGS — Phill's Academy restriction off; Jake's title unknown; ball stays severed with Viridia; Eli's 15M unpaid`)
 - Next checkpoint sequence: `039`
 - Pending/PARTIAL ASCENDANT checkpoints: `1` (`ALT-CP-20261031-031`)
 - Pending named coverage-repair items tracked here: `10`
@@ -127,4 +127,7 @@ The older pending coverage repairs `ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVE
 
 ## ALT-SYNC-20261106-096 — Owner export: Vhalis, Sir Eggward, Villy and Viridia
 **Status:** PARTIAL (all safe known facts merged; older items remain). **Targets updated:** `00_CURRENT_STATE.md`, `01_Character_Bible.md`, `03_Relationship_Map.md`, `04_Timeline.md`, `05_Open_Threads_and_Unfinished_Business.md`, `07b_Mechanics_Reference.md` (ball adjudicated; egg provenance), `08_Retcons_and_Corrections.md`, `09_Open_Questions.md`, character sheets (Jake Thayne, Villy, Artemis), `character_sheets/covers/Jake_cover_of_Phill.md`, `court_of_shadows/03_Classes_and_Lecturers.md`, `vex_inc/08_OPEN_CORPORATE_ITEMS.md`, `reference/Phill_Crafting_Projects.md`, callbacks `153`–`158`, `transcripts/packages.yaml`. **Owner questions:** whether Phill's Academy restriction was re-applied; Jake's possible title; the ball; Eli's 15M. **Still open:** `GAP-ASC-20261103-001`, older coverage repairs, `ALT-CP-20261031-031` provenance, the currentization bonus question. Semantic-index backlog: zero.
+
+## ALT-SYNC-20261106-097 — Owner rulings on SYNC096 open questions
+**Status:** MERGED (owner, 6 November; no new transcript). (1) Phill did **not** re-apply his Academy memory/skill restriction after lifting it in Villy's chamber; it is currently off; the public cover is unchanged and nobody at the Academy knows. (2) Jake Thayne's possible egg title: **unknown yet**. (3) The tennis ball **keeps** the broad severance and **is still with Viridia**. (4) Eli has **not yet** paid Charlie's 15M. **Targets updated:** `00_CURRENT_STATE.md`, `05_Open_Threads_and_Unfinished_Business.md`, `09_Open_Questions.md`, `character_sheets/covers/Jake_cover_of_Phill.md`.
 
