@@ -211,14 +211,16 @@ Therefore Blue is also **160 cm**.
 
 ## 3.8 Umbra / Mistress of Shadows — LOCKED
 
-**Full lock and comparison:** `Umbra_Novi_Visual_Identity_and_Comparison.md`
+**Primary detailed Umbra facial identity lock (Phill-approved 2026-11-07):** `Umbra_Visual_Identity_Lock.md`
+
+**Umbra/Novi shared lineage and comparison:** `Umbra_Novi_Visual_Identity_and_Comparison.md`
 
 **Identity-critical summary:**
 - Dark-elf woman, youthful-adult presentation.
 - **170 cm**.
 - Slim, compact, lightly athletic assassin build.
-- Cool muted dusky mauve-gray / taupe-gray complexion.
-- Short messy near-black / very dark-brown hair.
+- Cool slate-gray/charcoal-gray complexion with muted violet-mauve undertone.
+- Short messy **black** hair (warm highlights are lighting, not a brown base).
 - **Amber-gold eyes**.
 - Fine freckles over nose/cheeks.
 - Long elegant pointed ears, mostly outward with slight upward angle.
