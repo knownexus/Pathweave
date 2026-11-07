@@ -4,7 +4,7 @@
 
 **Legacy naming note:** this canon was named `ALT` before 2026-10-10. Historical checkpoint/sync/coverage IDs retain their original prefixes.
 
-**Ledger rotation note (latest):** the exact active ledger as it stood after `ALT-SYNC-20261105-094` (before this rotation) is preserved verbatim at `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261105-094.md`. It holds, in full, the MERGED entries rotated out here: `ALT-INDEX-20261104-001`, `ALT-CP-20261104-036`, `ALT-SYNC-20261104-090`, `ALT-SYNC-20261104-091`, `ALT-SYNC-20261104-092`, `ALT-SYNC-20261105-093`, `ALT-INDEX-20261105-001`. Earlier rotations: `…THROUGH_ALT-SYNC-20261103-088.md`, `…THROUGH_ALT-SYNC-20261102-080.md`.
+**Ledger rotation note (latest):** the exact active ledger as it stood after `ALT-SYNC-20261107-098` (before this rotation) is preserved verbatim at `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261107-098.md`. It holds, in full, the MERGED entries rotated out here: `ALT-CP-20261105-037`, `ALT-SYNC-20261105-095`, `ALT-INDEX-20261106-001`, `ALT-CP-20261106-038`, `ALT-SYNC-20261106-097`, `ALT-INDEX-20261107-001`. Earlier rotations: `…THROUGH_ALT-SYNC-20261105-094.md`, `…THROUGH_ALT-SYNC-20261103-088.md`, `…THROUGH_ALT-SYNC-20261102-080.md`.
 
 ## Ledger Metadata
 - Branch ID: `ASCENDANT` (legacy ID: `ALT`)
@@ -19,7 +19,7 @@
 
 ## Durable prior boundary
 - `ALT-CP-20261022-030 / ALT-SYNC-20261022-033` remains the last fully merged safe-canon checkpoint/sync.
-- Exact historical ledger material before this compact live file remains in `ledger_archive/`; the newest archive is `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261105-094.md`.
+- Exact historical ledger material before this compact live file remains in `ledger_archive/`; the newest archive is `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261107-098.md`.
 - PARTIAL sync records `ALT-SYNC-20261029-056` through `ALT-SYNC-20261102-082` remain historical PARTIAL records unless/until a later sync explicitly merges their safe PENDING deltas. See the exact archives and live entries for their preserved bodies.
 
 ---
@@ -110,29 +110,11 @@ The older pending coverage repairs `ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVE
 ## ALT-SYNC-20261104-089 — Owner export: Academy lesson day
 **Status:** PARTIAL (all safe known facts from this export merged; older items remain). **Targets updated:** `00_CURRENT_STATE.md`, `01_Character_Bible.md`, `02_Phill_Stat_Sheet.md` (phasing armour Divine; Assassin Trap naming), `03_Relationship_Map.md`, `04_Timeline.md`, `05_Open_Threads_and_Unfinished_Business.md` (CP035 "Immediate classroom" superseded), `08_Retcons_and_Corrections.md`, `09_Open_Questions.md`, `character_sheets/covers/Jake_cover_of_Phill.md`, `character_sheets/covers/Nessa_cover_of_Art.md`, `court_of_shadows/02_The_Academy_and_Student_Life.md`, `court_of_shadows/03_Classes_and_Lecturers.md`, `vex_inc/08_OPEN_CORPORATE_ITEMS.md`, `reference/Phill_Crafting_Projects.md`, callbacks `146`–`149`, `transcripts/packages.yaml` (`TX-ASC-20261104-001`–`-005` done). **Open / owner questions:** Umbra's dagger count (three in canon vs OOC "2 knives"); the Vex courier product line needs a corporate write-up. **Still open from before:** `GAP-ASC-20261103-001`, older coverage repairs, `ALT-CP-20261031-031` provenance, currentization bonus question. Semantic-index backlog: zero.
 
-## ALT-CP-20261105-037 — Faculty common room, envelope mechanism question
-**Status:** MERGED by `ALT-SYNC-20261105-094`. Endpoint: `TX-ASC-20261105-003` msg 0016 (Varun's mechanism question, unanswered). Next: Bram's kitchen class.
-
 ## ALT-SYNC-20261105-094 — Owner export: Odyssey Suit testing and Varun's tea
 **Status:** PARTIAL (all safe known facts from this export merged; older items remain). **Targets updated:** `00_CURRENT_STATE.md`, `01_Character_Bible.md`, `02_Phill_Stat_Sheet.md`, `03_Relationship_Map.md`, `04_Timeline.md`, `05_Open_Threads_and_Unfinished_Business.md` (CP036 immediate item and the tea superseded), `08_Retcons_and_Corrections.md`, `09_Open_Questions.md`, `character_sheets/covers/Jake_cover_of_Phill.md`, `court_of_shadows/03_Classes_and_Lecturers.md`, `vex_inc/08_OPEN_CORPORATE_ITEMS.md`, `reference/Phill_Crafting_Projects.md`, callbacks `150`–`152`, `transcripts/packages.yaml` (`TX-ASC-20261105-001`–`-003` done). **Still open:** `GAP-ASC-20261103-001`, older coverage repairs, `ALT-CP-20261031-031` provenance, the currentization bonus question. Semantic-index backlog: zero.
 
-## ALT-SYNC-20261105-095 — Owner rulings on SYNC094 open questions
-**Status:** MERGED (owner, 5 November; no new transcript). **Court Odyssey Suits:** whether issued suits are Soulbound to each wearer or transferable will be discussed in a Court meeting; not decided. **Medical approval:** the head of the Court HQ medical wing who trained and approved Phill **stays unnamed** for now. **Targets updated:** `09_Open_Questions.md`, `05_Open_Threads_and_Unfinished_Business.md`, `reference/Phill_Crafting_Projects.md`.
-
-## ALT-INDEX-20261106-001 — Varun's tea continued; Vhalis simulation; Sir Eggward; Villy, the tennis ball and Viridia
-**Status:** MERGED at `ALT-SYNC-20261106-096`. **Evidence:** owner export "Pathweave connection status" (6 parts, 371 msgs; uploaded to the inbox and packaged by CI at `aadbd5a`, 0 repeats removed) → `TX-ASC-20261106-001` (50), `-002` (118), `-003` (65), `-004` (63), `-005` (74), `-006` (1); callbacks `153`–`158`. Continuous from `[[start]]` at the CP037 endpoint. **No on-page fight** (a simulated operation and consented tests), so no `FIGHT_INDEX` entries. Does not repair `GAP-ASC-20261103-001`. The owner's 5 November mechanics (`07b` identity/manifestation and absolute severance) were written during this session; this sync adds transcript provenance and the ball adjudication. Credits: Charlie → Phill 200M; Phill → Caleb 100M.
-
-## ALT-CP-20261106-038 — Academy kitchen, cooking lesson begins
-**Status:** MERGED by `ALT-SYNC-20261106-096`. Endpoint: `TX-ASC-20261106-006` msg 0001 (Bram: "So, chef. What's on the menu today?"). Charlie is a phoenix egg with Artemis until tomorrow morning.
-
 ## ALT-SYNC-20261106-096 — Owner export: Vhalis, Sir Eggward, Villy and Viridia
 **Status:** PARTIAL (all safe known facts merged; older items remain). **Targets updated:** `00_CURRENT_STATE.md`, `01_Character_Bible.md`, `03_Relationship_Map.md`, `04_Timeline.md`, `05_Open_Threads_and_Unfinished_Business.md`, `07b_Mechanics_Reference.md` (ball adjudicated; egg provenance), `08_Retcons_and_Corrections.md`, `09_Open_Questions.md`, character sheets (Jake Thayne, Villy, Artemis), `character_sheets/covers/Jake_cover_of_Phill.md`, `court_of_shadows/03_Classes_and_Lecturers.md`, `vex_inc/08_OPEN_CORPORATE_ITEMS.md`, `reference/Phill_Crafting_Projects.md`, callbacks `153`–`158`, `transcripts/packages.yaml`. **Owner questions:** whether Phill's Academy restriction was re-applied; Jake's possible title; the ball; Eli's 15M. **Still open:** `GAP-ASC-20261103-001`, older coverage repairs, `ALT-CP-20261031-031` provenance, the currentization bonus question. Semantic-index backlog: zero.
-
-## ALT-SYNC-20261106-097 — Owner rulings on SYNC096 open questions
-**Status:** MERGED (owner, 6 November; no new transcript). (1) Phill did **not** re-apply his Academy memory/skill restriction after lifting it in Villy's chamber; it is currently off; the public cover is unchanged and nobody at the Academy knows. (2) Jake Thayne's possible egg title: **unknown yet**. (3) The tennis ball **keeps** the broad severance and **is still with Viridia**. (4) Eli has **not yet** paid Charlie's 15M. **Targets updated:** `00_CURRENT_STATE.md`, `05_Open_Threads_and_Unfinished_Business.md`, `09_Open_Questions.md`, `character_sheets/covers/Jake_cover_of_Phill.md`.
-
-## ALT-INDEX-20261107-001 — Pastry lesson; pond; Shadow Realm evening; hug and sensation experiments; Professor Duck
-**Status:** MERGED at `ALT-SYNC-20261107-098`. **Evidence:** owner export "Kitchen Menu Planning" (5 parts, 447 msgs; packaged by CI at `41af3bd`, 0 repeats removed) → `TX-ASC-20261107-001` (120), `-002` (92), `-003` (106), `-004` (90), `-005` (39); callbacks `159`–`162`; experiments `EXP-ASC-0103`–`0110`. Continuous from `[[start]]` at the CP038 endpoint. **No on-page fight.** **Exporter contamination:** `-004` msgs 0042, 0045, 0048, 0051, 0054, 0057 duplicate `TX-ASC-20261106-005` msgs 0064–0074 and are ignored; packages are unmodified. Adult content is recorded at relationship level only (`00j`; private by in-story agreement). Does not repair `GAP-ASC-20261103-001`.
 
 ## ALT-CP-20261107-039 — Common room, chess analysis
 **Status:** MERGED by `ALT-SYNC-20261107-098`. Endpoint: `TX-ASC-20261107-005` msg 0039. Phill is a duck in Umbra's lap; puppet Jake and the senior trainee are analysing their game.
