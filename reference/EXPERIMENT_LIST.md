@@ -1,0 +1,112 @@
+# Pathweave Experiment List
+
+**For browsing.** One line per experiment, test, demonstration, research thread, simulation, assessment or proposal, in index order, generated from [`EXPERIMENT_INDEX.md`](EXPERIMENT_INDEX.md) by `control/tools/build_experiment_list.py`; do not edit by hand. Use the ID with `/replay`, e.g. `/replay EXP-ASC-0069`. Exact start/end lines, question, result and tags are in the index under the same ID. Fights are in [`FIGHT_LIST.md`](FIGHT_LIST.md).
+
+**Where:** the chapter (`Ch 08`) and/or transcript package and message (`TX-ASC-20261019-003 #0030`) where it starts; `LSS-013` marks an export not yet packaged.
+
+| ID | Event | Kind | Status | Who | Where |
+|---|---|---|---|---|---|
+| EXP-ASC-0001 | Phill repeats basilisk petrification "for science" | ability-test | completed | Phill (recounted to Mira) | TX-ROOT-20261010-001 #0009 |
+| EXP-ASC-0002 | Blightroot Devourer: probing what the roots react to | experiment | completed | Phill, Mira | Ch 01 |
+| EXP-ASC-0003 | Fake System notification reveals an editable interface | experiment | completed | Phill, Mira | Ch 02 · TX-ROOT-20261010-001 #0351 |
+| EXP-ASC-0004 | Memory as reviewable data: the split-stream observation method | research | completed | Phill, Mira | Ch 02 |
+| EXP-ASC-0005 | The training cube: a year of manufactured adversity | research | completed | Phill; Blue, Mira | Ch 06 |
+| EXP-ASC-0006 | Leonard's helmet redesign and System bearer-preference test | experiment | completed | Phill, Villy, Mira, Artemis; Leonard | Ch 09b |
+| EXP-ASC-0007 | [The Hunter's Answer] invoked before the fight | ability-test | completed | Phill; Villy | Ch 09b |
+| EXP-ASC-0008 | Villy's eyes: a tiny cosmetic Change | experiment | completed | Phill, Villy | Ch 10b |
+| EXP-ASC-0009 | First mana constructs in Minaga's Labyrinth (shadow bridge, chair, slide, boat) | demonstration | completed | Phill; Manynaga and the control room watching | Ch 14 |
+| EXP-ASC-0010 | Blue's choker: forming-sigil and the System tether experiment | experiment | completed | Phill, Blue, Mira | Ch 20b |
+| EXP-ASC-0011 | Colosseum mortal baseline: rebuilding skills from concepts | research | completed | Phill | Ch 21 |
+| EXP-ASC-0012 | A systematic method for conceptual growth | research | completed | Phill | Ch 22a |
+| EXP-ASC-0013 | The reckless test: observer timing tricks ("Phantom Blade") | ability-test | partial | Phill | Ch 22a |
+| EXP-ASC-0014 | Rediscovering Desolation from first principles | research | completed | Phill | Ch 22b |
+| EXP-ASC-0015 | Refining the cognitive architecture | research | completed | Phill | Ch 22b |
+| EXP-ASC-0016 | Generalising concepts into technique (bows, stealth, mana, poison) | research | completed | Phill | Ch 23 |
+| EXP-ASC-0017 | Perception experiment matrix (observers, delay, state complexity) | research | completed | Phill | Ch 24b |
+| EXP-ASC-0018 | Keystone migration: testing continuity across time | experiment | completed | Phill, Artemis-image, Blue, Minaga | Ch 25 |
+| EXP-ASC-0019 | Final contradiction test before severance | experiment | completed | Phill, Artemis-image | TX-ROOT-20261010-001 #1674 |
+| EXP-ASC-0020 | Art's pendant body: testing the limits | ability-test | completed | Art (the newly independent Artemis-image), Phill | Ch 26b |
+| EXP-ASC-0021 | ERO and the iERO field test | experiment | completed | Phill, Jake, Blue, Mira, Art | Ch 27 |
+| EXP-ASC-0022 | Jake's prototype bow, first draw | ability-test | completed | Jake; Phill watching | Ch 27 |
+| EXP-ASC-0023 | First fox transformation (Vex collar) | ability-test | completed | Phill; Blue, party | Ch 28b |
+| EXP-ASC-0024 | Fox-form Embodiment Depth incident (the heat) | experiment | completed | Artemis, Phill, Blue | Ch 29a |
+| EXP-ASC-0025 | Phill's thread offered to Nevermore (the tether) | proposal | ongoing | Phill, Nevermore (Eve) | Ch 30c |
+| EXP-ASC-0026 | Jake's butterfly form nears permanence | ability-test | completed | Jake; Phill | Ch 37 |
+| EXP-ASC-0027 | Blue's continuity-substrate cube and Independent Anchoring | experiment | completed | Blue, Phill; party | Ch 39 |
+| EXP-ASC-0028 | Sealing a Transcendence charge into an item | experiment | completed | Phill, Villy | Ch 40a |
+| EXP-ASC-0029 | Bangle of the Sylphian Hawk (proposed) | proposal | proposed | Phill, Sylphie, Jake | Ch 43 |
+| EXP-ASC-0030 | Adversarial peer review with acting (Aeon's offer) | assessment | completed | Phill, Jake, Mira, Blue, Billy, Morenaga | Ch 44a · TX-ROOT-20260927-001 #0001 |
+| EXP-ASC-0031 | Phill's refusal test of Aeon | assessment | completed | Phill, Aeon | Ch 44c |
+| EXP-ASC-0032 | First experiments with [Shroud of the Primordial] | ability-test | completed | Phill, Jake | Ch 45 |
+| EXP-ASC-0033 | Relational arrows | ability-test | completed | Vex (Phill), Mira, Artemis, Jake | Ch 47 |
+| EXP-ASC-0034 | Severing consequences, not events | experiment | completed | Vex (Phill), Jake, Aeon | Ch 48 |
+| EXP-ASC-0035 | Distributed sensory network (duplicate, filter, demote, remap) | experiment | completed | Vex (Phill), Mira, Jake, Villy, Aeon | Ch 49a · TX-ROOT-20260927-001 #0196 |
+| EXP-ASC-0036 | Sensory swap of Jake and Villy (abandoned) | experiment | abandoned | Vex (Phill), Jake, Villy, Aeon | Ch 49a |
+| EXP-ASC-0037 | Bow-redirect idea (identity plus connection rerouting) | proposal | proposed | Phill | Ch 49b |
+| EXP-ASC-0038 | Time-perware and temporal friction | research | partial | Phill, Aeon, Mira, Villy | Ch 54 |
+| EXP-ASC-0039 | Sample size four: the liberation sample | research | completed | Phill, Billy, Mira, Art, Jake, Villy | Ch 63 |
+| EXP-ASC-0040 | Wood elf affection and chocolate study | research | completed | Phill, Mira, Art, Goddess Artemis, Jake, Blue | Ch 64a |
+| EXP-ASC-0041 | Sealed prediction experiments | experiment | completed | Phill, Aeon, Billy, Jake, Villy, Eve | Ch 65 · TX-ROOT-20260927-001 #0715 |
+| EXP-ASC-0042 | The blind test: "a second Tuesday" | experiment | completed | Phill, Villy, Aeon, Billy | Ch 66a |
+| EXP-ASC-0043 | Meira's consent-first study protocol | research | completed | Meira, Phill, Billy, Eve, Jake | Ch 68 |
+| EXP-ASC-0044 | High Elf ear study (the Konami code) | research | completed | Meira, Phill; Jake | Ch 72 |
+| EXP-ASC-0045 | Dream-Alice reconstructed in Phill's soul space | simulation | completed | Phill, Eve |  |
+| EXP-ASC-0046 | Connection-based cognition: dependency chains, not faster time | experiment | completed | Phill, Aeon | TX-ASC-20261010-001 #0063 |
+| EXP-ASC-0047 | Realm experiment: research paper versus dinner story | research | completed | Phill, Artemis | TX-ASC-20261010-001 #0251 |
+| EXP-ASC-0048 | Selective release of Bloodline knowledge (with Villy) | experiment | completed | Phill, Villy | TX-ASC-20261010-001 #0707 |
+| EXP-ASC-0049 | Aeon's final interview test: bury the record | assessment | completed | Phill, Aeon | TX-ASC-20261010-001 #1046 |
+| EXP-ASC-0050 | Causal Fuckery Mode slide demonstration | demonstration | completed | Phill, Minaga | TX-ASC-20261011-001 #0035 |
+| EXP-ASC-0051 | Court of Shadows infiltration as a penetration test | assessment | completed | Phill, Caleb; the Court | TX-ASC-20261011-001 #0612 |
+| EXP-ASC-0052 | Rick's companion-plant research | research | completed | Rick, Phill | TX-ASC-20261012-001 #0124 |
+| EXP-ASC-0053 | Scout continuity experiment | experiment | completed | Phill (as Scout), Liora's party | TX-ASC-20261015-001 |
+| EXP-ASC-0054 | Breakfast Authority laboratory (Eggbert) | experiment | completed | Phill, Jake, Art, Mira | TX-ASC-20261016-001 #0196 |
+| EXP-ASC-0055 | Cognition partitioning and Novi | experiment | completed | Phill, Umbra | TX-ASC-20261018-002 #0200 |
+| EXP-ASC-0056 | Observer exercise and recognition test | assessment | completed | Novi, Umbra, Phill | TX-ASC-20261018-002 #0313 |
+| EXP-ASC-0057 | Tiny Jake / Hubris mount backlash experiment | experiment | completed | Phill, Jake | TX-ASC-20261020-011 |
+| EXP-ASC-0058 | Academy memory-restriction design | research | completed | Phill, Umbra, Artemis | TX-ASC-20261019-026 #0009 |
+| EXP-ASC-0059 | Owlbra: Umbra tries the transformation collar | ability-test | completed | Umbra, Phill | TX-ASC-20261023-005 #0123 |
+| EXP-ASC-0060 | Owl delegation and voice-capable animal collar (proposed) | proposal | proposed | Phill, Umbra | TX-ASC-20261023-005 #0149 |
+| EXP-ASC-0061 | Shadow covering: voice and form tests | ability-test | completed | Phill | TX-ASC-20261023-006 #0104 |
+| EXP-ASC-0062 | Shadow blade on a training dummy | ability-test | completed | Phill; Jake, Caleb, Umbra (owl) | TX-ASC-20261024-001 #0015 |
+| EXP-ASC-0063 | Precognition demonstrated to Umbra | demonstration | completed | Phill, Umbra | TX-ASC-20261024-005 #0194 |
+| EXP-ASC-0064 | Shadow skin and resonance eardrum coverings | ability-test | completed | Phill, Umbra, Ori | TX-ASC-20261025-002 #0146 |
+| EXP-ASC-0065 | Shadownet translator: proposal to Court testing | experiment | ongoing | Phill, Umbra, the aware shadows | TX-ASC-20261025-002 #0328 |
+| EXP-ASC-0066 | Court recruitment assessments (three simulated tasks) | assessment | completed | Phill, Umbra | TX-ASC-20261025-007 #0039 |
+| EXP-ASC-0067 | Shadow-connection travel in Umbra's Realm | ability-test | completed | Phill, Umbra | TX-ASC-20261027-004 #0101 |
+| EXP-ASC-0068 | Reality-bending demonstrations for the operatives | demonstration | completed | Phill, Villy, Umbra, operatives | TX-ASC-20261027-008 #0100 |
+| EXP-ASC-0069 | Causal rejection self-tests | experiment | completed | Phill; Umbra, Villy, a senior healer | TX-ASC-20261027-009 #0020 |
+| EXP-ASC-0070 | Save state: snapshots and modular restoration | experiment | completed | Phill; Umbra, Villy | TX-ASC-20261027-009 #0153 |
+| EXP-ASC-0071 | Thread capacity test | ability-test | completed | Phill | TX-ASC-20261027-011 #0052 |
+| EXP-ASC-0072 | Restricted-stats handstand test | ability-test | completed | Phill (as Jake) | TX-ASC-20261029-001 #0174 |
+| EXP-ASC-0073 | Reasoning Under Uncertainty: three proposed envelope tests | proposal | proposed | Phill (as Jake), Keth Varun | TX-ASC-20261029-002 #0142 |
+| EXP-ASC-0074 | Spiritual pressure tests on Jake and Caleb | experiment | completed | Phill, Jake Thayne, Caleb | TX-ASC-20261029-009 #0005 |
+| EXP-ASC-0075 | Thread loan and duel replay for Jake | experiment | completed | Phill, Jake Thayne | TX-ASC-20261029-009 #0023 |
+| EXP-ASC-0076 | Causal event copying and the bacon loop | experiment | completed | Phill, Jake Thayne, Caleb | TX-ASC-20261029-010 #0035 |
+| EXP-ASC-0077 | Death-cost checks | experiment | completed | Phill; Jake Thayne, Caleb | TX-ASC-20261029-010 #0059 |
+| EXP-ASC-0078 | Reading tells with 512 threads each (Cheat) | experiment | completed | Phill; Charlie, Eli, Vi | TX-ASC-20261030-002 #0121 |
+| EXP-ASC-0079 | [Precognative Analysis] as a bluff detector | ability-test | completed | Phill; Umbra, Eli | TX-ASC-20261030-003 #0066 |
+| EXP-ASC-0080 | Academy casino as a training venue (proposed) | proposal | proposed | Phill, Umbra, Jake Thayne, Caleb | TX-ASC-20261030-005 #0128 |
+| EXP-ASC-0081 | Court security and penetration-testing partnership (proposed) | proposal | proposed | Phill, Eve, Jake Thayne, Umbra | TX-ASC-20261031-001 #0013 |
+| EXP-ASC-0082 | The quail egg: will they invent a test? | experiment | completed | Phill; Vi, Charlie, Eli | TX-ASC-20261031-001 #0211 |
+| EXP-ASC-0083 | Duck-defence simulation | simulation | completed | Phill, Umbra; Charlie, Eli | TX-ASC-20261101-001 #0041 |
+| EXP-ASC-0084 | Simulated classroom with a goat | simulation | completed | Phill, Caleb (as instructor), Umbra, Jake Thayne | TX-ASC-20261101-001 #0101 |
+| EXP-ASC-0085 | Gala reception simulation | simulation | completed | Umbra, Phill | TX-ASC-20261101-001 #0111 |
+| EXP-ASC-0086 | Kobayashi Maru assessment | simulation | completed | Umbra, Phill; simulated operatives Ressa and Dalen; trainees and instructors | TX-ASC-20261101-002 #0017 |
+| EXP-ASC-0087 | Biscuit fortress simulation | simulation | completed | Caleb; sims of Phill, Umbra and Jake Thayne | TX-ASC-20261101-002 #0071 |
+| EXP-ASC-0088 | Aegis flight and combat trial | ability-test | completed | Jake Thayne, Phill | TX-ASC-20261101-003 #0053 |
+| EXP-ASC-0089 | Designer-runner obstacle course | simulation | completed | The group (rotating runners and designers) | TX-ASC-20261102-006 #0061 |
+| EXP-ASC-0090 | Shadow armour, Authority and causal negation for the Academy | demonstration | completed | Phill (as Jake), Sylas Orrin, Talwyn Asher | TX-ASC-20261104-001 #0081 |
+| EXP-ASC-0091 | Duck-feeding assassin assignment (proposed) | proposal | proposed | Phill, Umbra | TX-ASC-20261104-002 #0096 |
+| EXP-ASC-0092 | Divine phasing armour demonstration (the bullet) | demonstration | completed | Phill (as Jake), Quartermaster Vale, Vi | TX-ASC-20261105-001 #0003 |
+| EXP-ASC-0093 | Phasing armour as standard-issue Court equipment (proposed) | proposal | proposed | Phill, Vale, Varun and guests | TX-ASC-20261105-002 #0041 |
+| EXP-ASC-0094 | Vhalis city simulation: staff plan versus Phill's plan | simulation | completed | Phill, Charlie, Eli, Vi | TX-ASC-20261106-001 #0010 |
+| EXP-ASC-0095 | Causal location swap (paper and egg) | demonstration | completed | Phill | TX-ASC-20261106-002 #0110 |
+| EXP-ASC-0096 | Charlie becomes a phoenix egg | experiment | completed | Jake Thayne (Charlie), Phill, Artemis | TX-ASC-20261106-003 #0001 |
+| EXP-ASC-0097 | Villy's True Dragon transformation, tracked | demonstration | completed | Villy, Phill | TX-ASC-20261106-003 #0050 |
+| EXP-ASC-0098 | Token pass-through test (Viridia) | experiment | completed | Phill, Viridia, Villy | TX-ASC-20261106-004 #0027 |
+| EXP-ASC-0099 | Order wards versus Phill's ward design | demonstration | completed | Phill, Viridia, Villy | TX-ASC-20261106-005 #0018 |
+| EXP-ASC-0100 | Blessing-freeze hypothesis (suppressing a Chosen connection) | proposal | proposed | Phill and those present (see LSS-013) | LSS-013 |
+| EXP-ASC-0101 | Shield and counterforce iteration with Valdemar | ability-test | completed | Phill, Valdemar | LSS-013 |
+| EXP-ASC-0102 | Independent review of other Chosen candidates (proposed) | proposal | proposed | Phill and those present (see LSS-013) | LSS-013 |
+
+102 entries.
