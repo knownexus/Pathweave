@@ -872,7 +872,7 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 - **Vale's reports** of the testing (an incident report plus a separate one about the duck census).
 
 ## Open threads — ALT-SYNC-20261106-096
-- **Immediate:** choose and teach the cooking lesson (Bram, staff, Vi, Eli).
+- ~~**Immediate:** choose and teach the cooking lesson~~ *(done, `ALT-SYNC-20261107-098`)*.
 - **Sir Eggward:** restore Charlie (Jake Thayne) tomorrow morning at Artemis's, with Artemis present (warn her first). Methods per `07b` (causal surgery preferred). Then: Villy wants to verify the True-Chosen bond comes back intact; Artemis's greeting secret; photos private unless Charlie approves; Eli means to ask about them "repeatedly"; a possible System title.
 - **Credits:** Charlie paid Phill 200M; Phill paid Caleb 100M (Charlie mustn't find out). Eli's 15M contract with Charlie to inconvenience Jake is **not yet paid** (owner, `ALT-SYNC-20261106-097`); Charlie declined Phill's 16M one-time counter.
 - **The tennis ball:** the broad `Ball → influenced by Vilastramoz` cut is still in place (only Phill can restore it); **Viridia has the ball** (owner, `ALT-SYNC-20261106-097`).
@@ -884,3 +884,10 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 - **Phill's Academy restriction is off.** He didn't re-apply it after Villy's chamber, so he has his skills and full memories, combat experience included. Publicly he is still the restricted trainee "Jake". Re-applying it is his choice whenever he decides.
 - **Jake Thayne's title:** not known yet.
 
+## Open threads — ALT-SYNC-20261107-098
+- **Immediate:** post-game chess analysis with the senior trainee (puppet Jake), with the duck in Vi's lap and Eli beside them.
+- **Strategy club:** "Professor Duck" agreed to teach (the club meets twice a week; an extra session pending Academy approval). Jake ↔ Professor Duck correspondence game. One trainee knows the duck as "Professor Phill" and wants another corridor lesson.
+- **Kitchen:** Bram's staff practise the pasty for the lunch menu; Phill to taste and judge.
+- **Umbra:** her **insignia of favour** (wear it or keep it cased; people may test it); her reserved second wish; a possible role-reversal scene; the avatar-threesome conversation; sensation-buffer proposals (gradual first, safeguards for anything overwhelming); Odyssey Suit years must stay Phill's choice, not owed to the Court.
+- **Caleb:** brothers; drinks with Jake once he's human; the untold "met myself because a joke went on too long" story.
+- **Story owed:** chess with Villy, then the Go games that produced a new branch of mathematics.

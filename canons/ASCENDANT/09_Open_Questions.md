@@ -222,3 +222,7 @@ Like Section 2, this is **not a question Phill can answer**. It is a documented 
 - Does Jake Thayne receive a System title for the egg experience? **Owner (`ALT-SYNC-20261106-097`): not known yet**; decide at or after the restoration.
 - ~~Where is the tennis ball now, and will Phill restore its broad severance?~~ **Owner (`ALT-SYNC-20261106-097`):** it keeps the broad `Ball → influenced by Vilastramoz` severance and **is still with Viridia**.
 - Does Eli actually pay Charlie the 15M? **Owner (`ALT-SYNC-20261106-097`): not yet.** The contract stands unpaid.
+
+## Open questions — ALT-SYNC-20261107-098
+- How long does Phill stay a duck tonight, and does "Professor Phill" get noticed by staff?
+- When, and in what form, does Umbra use the reserved wish?

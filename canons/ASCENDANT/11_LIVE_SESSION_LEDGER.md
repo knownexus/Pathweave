@@ -9,10 +9,10 @@
 ## Ledger Metadata
 - Branch ID: `ASCENDANT` (legacy ID: `ALT`)
 - Parent fork: ROOT (legacy `MAIN`) at `CP-20261002-004 / SYNC-20261002-003`
-- Last checkpoint ID: `ALT-CP-20261106-038`
+- Last checkpoint ID: `ALT-CP-20261107-039`
 - Last successful **complete** safe-canon sync ID: `ALT-SYNC-20261022-033`
-- Latest sync attempt: `ALT-SYNC-20261106-097` (`OWNER RULINGS — Phill's Academy restriction off; Jake's title unknown; ball stays severed with Viridia; Eli's 15M unpaid`)
-- Next checkpoint sequence: `039`
+- Latest sync attempt: `ALT-SYNC-20261107-098` (`PARTIAL — owner export TX-ASC-20261107-001–-005 indexed and merged; GAP-ASC-20261103-001 and older unresolved work remain`)
+- Next checkpoint sequence: `040`
 - Pending/PARTIAL ASCENDANT checkpoints: `1` (`ALT-CP-20261031-031`)
 - Pending named coverage-repair items tracked here: `10`
 - Pending named coverage repairs: `ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVERAGE-REPAIR-20261007-002`, `ALT-COVERAGE-REPAIR-20261011-005`, `ALT-COVERAGE-REPAIR-20261018-010`, `ALT-COVERAGE-REPAIR-20261018-011`, `ALT-COVERAGE-REPAIR-20261018-012`, `ALT-COVERAGE-REPAIR-20261019-013`, `ALT-COVERAGE-REPAIR-20261019-014`, `ALT-COVERAGE-REPAIR-20261021-015`, `ALT-COVERAGE-REPAIR-20261022-016`.
@@ -130,4 +130,13 @@ The older pending coverage repairs `ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVE
 
 ## ALT-SYNC-20261106-097 — Owner rulings on SYNC096 open questions
 **Status:** MERGED (owner, 6 November; no new transcript). (1) Phill did **not** re-apply his Academy memory/skill restriction after lifting it in Villy's chamber; it is currently off; the public cover is unchanged and nobody at the Academy knows. (2) Jake Thayne's possible egg title: **unknown yet**. (3) The tennis ball **keeps** the broad severance and **is still with Viridia**. (4) Eli has **not yet** paid Charlie's 15M. **Targets updated:** `00_CURRENT_STATE.md`, `05_Open_Threads_and_Unfinished_Business.md`, `09_Open_Questions.md`, `character_sheets/covers/Jake_cover_of_Phill.md`.
+
+## ALT-INDEX-20261107-001 — Pastry lesson; pond; Shadow Realm evening; hug and sensation experiments; Professor Duck
+**Status:** MERGED at `ALT-SYNC-20261107-098`. **Evidence:** owner export "Kitchen Menu Planning" (5 parts, 447 msgs; packaged by CI at `41af3bd`, 0 repeats removed) → `TX-ASC-20261107-001` (120), `-002` (92), `-003` (106), `-004` (90), `-005` (39); callbacks `159`–`162`; experiments `EXP-ASC-0103`–`0110`. Continuous from `[[start]]` at the CP038 endpoint. **No on-page fight.** **Exporter contamination:** `-004` msgs 0042, 0045, 0048, 0051, 0054, 0057 duplicate `TX-ASC-20261106-005` msgs 0064–0074 and are ignored; packages are unmodified. Adult content is recorded at relationship level only (`00j`; private by in-story agreement). Does not repair `GAP-ASC-20261103-001`.
+
+## ALT-CP-20261107-039 — Common room, chess analysis
+**Status:** MERGED by `ALT-SYNC-20261107-098`. Endpoint: `TX-ASC-20261107-005` msg 0039. Phill is a duck in Umbra's lap; puppet Jake and the senior trainee are analysing their game.
+
+## ALT-SYNC-20261107-098 — Owner export: pastries, Shadow Realm, Professor Duck
+**Status:** PARTIAL (all safe known facts merged; older items remain). **Targets updated:** `00_CURRENT_STATE.md`, `01_Character_Bible.md`, `03_Relationship_Map.md`, `04_Timeline.md`, `05_Open_Threads_and_Unfinished_Business.md`, `08_Retcons_and_Corrections.md`, `09_Open_Questions.md`, `character_sheets/covers/Jake_cover_of_Phill.md`, `court_of_shadows/02_The_Academy_and_Student_Life.md`, `reference/Phill_Crafting_Projects.md`, callbacks `159`–`162`, repo `reference/EXPERIMENT_INDEX.md` (+ CI-built list), `transcripts/packages.yaml`. **Still open:** `GAP-ASC-20261103-001`, older coverage repairs, `ALT-CP-20261031-031` provenance, the currentization bonus question. Semantic-index backlog: zero.
 

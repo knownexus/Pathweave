@@ -1626,3 +1626,11 @@ Sources: `TX-ASC-20261106-001`–`-006` (owner export, 371 msgs; callbacks 153�
 - **Artemis:** delighted, protective and tender with the egg; set conditions first (consent, reversibility, what was done); playful but kept the photos private; wants to be at the restoration.
 - **Villy:** worried first (alive but unlocatable), then amused; an intellectually generous teacher; this was his avatar, through which he is personally present.
 - **Jake Thayne (Charlie):** consented to a temporary phoenix-egg state and chose the phoenix. Owner corrections: no real name in public; while he's an egg he has no lines.
+
+## Pastries, Shadow Realm, Professor Duck — ALT-SYNC-20261107-098
+Sources: `TX-ASC-20261107-001`–`-005` (owner export, 447 msgs; callbacks 159–162; `EXP-ASC-0103`–`0110`).
+- **Phill:** his home town and the family pasty shop "Ye Olde Pastie Shoppe" were wiped out at integration; he has long since processed it. Pre-System chess Elo in the high 2000s (owner). His last human chess game was against Villy, then Go games that invented a new branch of mathematics (his account). He refuses precognitive analysis on friends (revealing a choice removes it). On partners: elves "get" him; Eve is his only non-elf partner, and her form, drawn from his preferences, came out elf-like.
+- **Umbra:** at the Academy in her **true body** (she uses avatars elsewhere; the Court runs without her). Black hair (owner correction to narration). She gave Phill her **personal insignia of favour** (Court-recognisable; not rank or authority) alongside the private crescent. She asked him to keep their evening private, and he agreed.
+- **Caleb:** dry, rigorous and fond; gave a precise character reference for Umbra; calls Phill a brother.
+- **New NPCs (unnamed):** the **senior trainee**, the Academy strategy club's strongest player (regional tournament winner), lost to the duck and then to puppet Jake; three strategy-club trainees; the **corridor trainee** who attended the quack lecture and knows the duck as "Professor Phill".
+- **Knowledge boundaries:** that trainee (and anyone they tell) knows a hat-wearing duck called "Phill" visits with Vi and Eli. Nobody links it to Jake. The common room thinks Jake (a puppet) played the senior trainee. The private evening is known only to Phill and Umbra.

@@ -981,3 +981,75 @@ Question: Should candidates for Chosen status be reviewed independently?
 Result: Phill pushed for independent review; no process established.
 Tags: #chosen #review #proposal
 Source: Same source as the Blessing-freeze entry.
+
+## EXP-ASC-0103 — Compression-threshold severance hug
+Start: TX-ASC-20261107-003 canons/ASCENDANT/transcripts/sessions/2026-11-07/TX-ASC-20261107-003/shard-001_messages-0001-0106.md msg 0014 — "You definitely talk more than any statue I've ever met... Though I'd l"
+End:   TX-ASC-20261107-003 canons/ASCENDANT/transcripts/sessions/2026-11-07/TX-ASC-20261107-003/shard-001_messages-0001-0106.md msg 0021 — "Umbra looked at his smile, then down at her arms.Vi: 'Attempting?'One "
+Kind: ability-test · Status: completed · Who: Phill, Umbra
+Location: Umbra's Shadow Realm (private chamber)
+Question: Can he keep the feel of being hugged while removing a Primordial's crushing force?
+Result: He severed `Umbra's force on him → compression` above a firm-hug threshold; she squeezed up to combat-level force and he felt only a firm hug.
+Tags: #severance #umbra #consent #force
+
+## EXP-ASC-0104 — Reaction-force loop hug
+Start: TX-ASC-20261107-003 canons/ASCENDANT/transcripts/sessions/2026-11-07/TX-ASC-20261107-003/shard-001_messages-0001-0106.md msg 0022 — "Hang on... I have another experiment you might enjoy"
+End:   TX-ASC-20261107-003 canons/ASCENDANT/transcripts/sessions/2026-11-07/TX-ASC-20261107-003/shard-001_messages-0001-0106.md msg 0035 — "((Found it. The exact scene is in Last_Scene_Summary_2026-09-29T10-52-"
+Kind: ability-test · Status: completed · Who: Phill, Umbra
+Location: Umbra's Shadow Realm
+Question: How does his reaction-force loop feel used as a hug against a Primordial?
+Result: Her own resistance fed each loop, so the hug kept growing; she had to make a genuine effort; he stopped instantly at her signal. Same technique as the Valdemar shield demonstration. Related: EXP-ASC-0101.
+Tags: #force #redirection #umbra #valdemar
+
+## EXP-ASC-0105 — Sensation buffer touch
+Start: TX-ASC-20261107-003 canons/ASCENDANT/transcripts/sessions/2026-11-07/TX-ASC-20261107-003/shard-001_messages-0001-0106.md msg 0040 — "I was considering that if I effectively detached the event and subsequ"
+End:   TX-ASC-20261107-003 canons/ASCENDANT/transcripts/sessions/2026-11-07/TX-ASC-20261107-003/shard-001_messages-0001-0106.md msg 0047 — "Umbra watched his smile, then returned it with one of her own.Vi: 'Now"
+Kind: experiment · Status: completed · Who: Phill, Umbra
+Location: Umbra's Shadow Realm
+Question: Can a sensation be caught in a causal buffer and released later, stronger?
+Result: A light touch felt normal, then released seconds later as much richer and more intense with no change in contact (water-into-jug analogy).
+Tags: #sensation #causal #umbra #consent
+
+## EXP-ASC-0106 — Accumulated-pleasure buffering (proposed)
+Start: TX-ASC-20261107-003 canons/ASCENDANT/transcripts/sessions/2026-11-07/TX-ASC-20261107-003/shard-001_messages-0001-0106.md msg 0036 — "There are other things I've considered regarding romance, but I've bee"
+End:   TX-ASC-20261107-003 canons/ASCENDANT/transcripts/sessions/2026-11-07/TX-ASC-20261107-003/shard-001_messages-0001-0106.md msg 0053 — "Umbra regarded his grin for a moment.Then her own smile slowly widened"
+Kind: proposal · Status: proposed · Who: Phill, Umbra
+Location: Umbra's Shadow Realm
+Question: Could he hold back and accumulate sensation for her, released gradually, overwhelmingly or at random moments?
+Result: Proposed with consent design (gradual until she says enough, safeguards for an overwhelming version, random small releases); Umbra interested with conditions; not done.
+Tags: #sensation #intimacy #proposal #consent
+
+## EXP-ASC-0107 — Duck form: severance from Umbra with explicit restorations
+Start: TX-ASC-20261107-003 canons/ASCENDANT/transcripts/sessions/2026-11-07/TX-ASC-20261107-003/shard-001_messages-0001-0106.md msg 0078 — "Quack *I flap* *I then make the same change to causality that I did ag"
+End:   TX-ASC-20261107-003 canons/ASCENDANT/transcripts/sessions/2026-11-07/TX-ASC-20261107-003/shard-001_messages-0001-0106.md msg 0084 — "*happy quack*"
+Kind: experiment · Status: completed · Who: Phill (as a duck), Umbra, later Caleb
+Location: Umbra's Shadow Realm → Caleb's room 219
+Question: Can he exclude one person's influence on him entirely, then restore only chosen interactions?
+Result: Defaulted to no connection; he restored sound, then the interactions he classes as affectionate (hugs yes, throwing no); others unaffected; classifications are fixed and explicit, not judged live (`-004` 0001–0002).
+Tags: #severance #duck #umbra #caleb #consent
+
+## EXP-ASC-0108 — Quack-only lecture on intent and explicit meaning
+Start: TX-ASC-20261107-004 canons/ASCENDANT/transcripts/sessions/2026-11-07/TX-ASC-20261107-004/shard-001_messages-0001-0090.md msg 0032 — "*I look the trainee in the eyes with all the seriousness a duck can mu"
+End:   TX-ASC-20261107-004 canons/ASCENDANT/transcripts/sessions/2026-11-07/TX-ASC-20261107-004/shard-001_messages-0001-0090.md msg 0067 — "The trainee's face lit up.Trainee: 'Goodbye, Professor!'They returned "
+Kind: demonstration · Status: completed · Who: Phill (as "the Professor"), a trainee, Umbra, Caleb
+Location: Academy residence corridor
+Question: Can a lesson on intent vs explicit meaning and the limits of spoken language be taught with no shared words?
+Result: The trainee reconstructed the lesson from demonstrations and agreed signals ("consent to one thing isn't consent to everything") and wants another. Stray contamination messages inside this span (0042–0057) are ignored.
+Tags: #teaching #communication #duck #consent
+
+## EXP-ASC-0109 — Duck chess versus the strategy club
+Start: TX-ASC-20261107-004 canons/ASCENDANT/transcripts/sessions/2026-11-07/TX-ASC-20261107-004/shard-001_messages-0001-0090.md msg 0080 — "-umbra, caleb: common room. I want to beat some trainees at chess"
+End:   TX-ASC-20261107-005 canons/ASCENDANT/transcripts/sessions/2026-11-07/TX-ASC-20261107-005/shard-001_messages-0001-0039.md msg 0017 — "Umbra's expression melted as Phill nuzzled against her.Vi: 'Oh, sweeth"
+Kind: demonstration · Status: completed · Who: Phill (duck), four trainees incl. the strategy club's senior trainee, Umbra, Caleb
+Location: Academy common room
+Question: How does 2,048-thread analysis play against Academy players?
+Result: Beat three trainees, solved the senior trainee's endgame study, then beat her; agreed to teach the club.
+Tags: #chess #threads #duck #strategy-club
+
+## EXP-ASC-0110 — Causal puppet "Jake" at the chessboard
+Start: TX-ASC-20261107-005 canons/ASCENDANT/transcripts/sessions/2026-11-07/TX-ASC-20261107-005/shard-001_messages-0001-0039.md msg 0024 — "-umbra, caleb: I'll explain when I'm human ((design and run a series o"
+End:   TX-ASC-20261107-005 canons/ASCENDANT/transcripts/sessions/2026-11-07/TX-ASC-20261107-005/shard-001_messages-0001-0039.md msg 0039 — "The senior trainee's expression brightened immediately.Senior Trainee:"
+Kind: demonstration · Status: completed · Who: Phill (duck, operating), puppet Jake, the senior trainee, Umbra, Caleb
+Location: Academy common room
+Question: Can a fully causally consistent illusion of his human self (door, sight, sound, weight, shadows, touch) play chess and shake hands?
+Result: Nobody noticed. The puppet played and the handshake redirected her own grip force back to her. The analysis continues at the export end.
+Tags: #causal #illusion #chess #duck

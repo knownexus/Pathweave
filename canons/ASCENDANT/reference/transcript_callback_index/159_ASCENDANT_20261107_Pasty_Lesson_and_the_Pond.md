@@ -1,0 +1,10 @@
+# Callback 159 — Bram's pastry lesson; the pond; Umbra's true body; proposals
+
+**Source:** `TX-ASC-20261107-001` msgs 0001–0050 (owner export "Kitchen Menu Planning", part 1 of 5; 447 msgs total). Continuous from `[[start]]` at the CP038 endpoint. No fight.
+
+- **0002–0020 cooking lesson.** Requests: pastry (a young cook who keeps opening the oven), something savoury (Vi), a versatile sauce (Eli). Phill wears the **Legendary Apron of Myriad Recipes** and uses eight shadows. Three pastry types, then a fourth: **a pasty from his home town**, an old family recipe from one shop, **"Ye Olde Pastie Shoppe"**, that people travelled for. The method rubs the fats in fully and kneads the dough deliberately. He gives the cook a copy of the recipe. **His whole town is gone**, wiped out when his world was integrated into the multiverse; he processed that long ago. Bram will practise and put the pasties on the **lunch menu**, as Phill's recreation, not the family's original. Eli takes the sauce home.
+- **0021–0030** OOC: Art (Nessa) is still at the Academy; don't forget her. Eli leaves to study. At the pond Katie still wears her hood; peas.
+- **0031–0034 the Odyssey Suit.** OOC: check her earlier reaction properly. Umbra: she knew his plan; what struck her was watching tests that would kill most of her operatives, and him offering the same protection at material cost. Her real worry is the **Court treating his years as owed** or him feeling obliged. Years of work are normal; "few years in a time-dilation chamber" is fine if it's his choice.
+- **0035–0042 true body.** Umbra is at the Academy **in her true body**, not an avatar (she uses avatars, but chose to come herself; the Court runs without her). She wanted to be a student, to share it with Phill, and didn't do it to prove anything.
+- **0043–0047** Proposal: a threesome with Umbra and her own avatar (from the preference sheets). She's **open to exploring it**; it's for a later conversation.
+- **0048–0050** A discreet bench idea is declined (others could walk by and become unwitting participants); she offers her Shadow Realm instead.

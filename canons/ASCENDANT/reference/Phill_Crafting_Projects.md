@@ -230,3 +230,8 @@ Only **Phill** knows every capability in full. **Vi (Umbra)** and **Vale** watch
 - **Phill's demonstration ward** (owner spec "Adaptive Causal Tessellation Ward"): placed anchor objects and a programming/control crystal; separate sensing, decision and enforcement; out-of-band authorisation; **quorum of 2 independent seals**; one-way channels with fault breakers; tessellated cells; five containment states (SECURE / DEGRADED_SECURE / CONTAINMENT_UNVERIFIED / CONTAINMENT_COMPROMISED / STRUCTURAL_COLLAPSE). Demonstrated and tested by Villy in the Order; components collected; designs remain Phill's proprietary IP. Done (demonstrated).
 - **Phoenix-egg causal state** copied from a phoenix egg in his crafting inventory for Jake Thayne's transformation.
 - **Vhalis simulation** (an autonomous simulated city and operatives) and a multi-perspective briefing document. Done.
+
+## ALT-SYNC-20261107-098
+- **Pasty recipe** ("Ye Olde Pastie Shoppe", his home town's family recipe): Phill's recreation, copied to Bram's kitchen. Done (shared).
+- **Causal puppet "Jake"**: a fully causally consistent illusion of his human self (door, sight, sound, weight, shadows, touch; his grip force redirected for handshakes) that plays chess. Done (demonstrated).
+- **Received:** Umbra's personal **insignia of favour** (black metal, silver crescent in the Court insignia, her divine presence; velvet case) and the **magistrate's hat** she made for his duck form. Not his makes.
