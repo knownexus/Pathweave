@@ -983,3 +983,8 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 - **Jake Thayne & Artemis:** she's caring for him as Sir Eggward until morning.
 - **Phill & Villy:** collegial research partners; Villy enjoys being experimented with.
 - **Phill & Viridia:** new, warm professional rapport; she'll arrange his ward lecture.
+
+## Currentization — ALT-SYNC-20261107-098
+- **Phill & Umbra:** a private, consensual Mistress/servant evening in her Shadow Realm (details private by mutual agreement). She gave him her **insignia of favour**. "Mine" / "Yours… and you, my darling, are mine." She'll ask rather than legislate. Affection with Phill as a duck ("emotional support duck"). She worries for him without making his choices.
+- **Phill & Caleb:** explicitly brothers; plans for drinks with Jake.
+- **Phill & Bram and the kitchen staff:** warm; the pasty recipe was entrusted to them.

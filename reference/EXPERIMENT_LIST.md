@@ -108,5 +108,13 @@
 | EXP-ASC-0100 | Blessing-freeze hypothesis (suppressing a Chosen connection) | proposal | proposed | Phill and those present (see LSS-013) | LSS-013 |
 | EXP-ASC-0101 | Shield and counterforce iteration with Valdemar | ability-test | completed | Phill, Valdemar | LSS-013 |
 | EXP-ASC-0102 | Independent review of other Chosen candidates (proposed) | proposal | proposed | Phill and those present (see LSS-013) | LSS-013 |
+| EXP-ASC-0103 | Compression-threshold severance hug | ability-test | completed | Phill, Umbra | TX-ASC-20261107-003 #0014 |
+| EXP-ASC-0104 | Reaction-force loop hug | ability-test | completed | Phill, Umbra | TX-ASC-20261107-003 #0022 |
+| EXP-ASC-0105 | Sensation buffer touch | experiment | completed | Phill, Umbra | TX-ASC-20261107-003 #0040 |
+| EXP-ASC-0106 | Accumulated-pleasure buffering (proposed) | proposal | proposed | Phill, Umbra | TX-ASC-20261107-003 #0036 |
+| EXP-ASC-0107 | Duck form: severance from Umbra with explicit restorations | experiment | completed | Phill (as a duck), Umbra, later Caleb | TX-ASC-20261107-003 #0078 |
+| EXP-ASC-0108 | Quack-only lecture on intent and explicit meaning | demonstration | completed | Phill (as "the Professor"), a trainee, Umbra, Caleb | TX-ASC-20261107-004 #0032 |
+| EXP-ASC-0109 | Duck chess versus the strategy club | demonstration | completed | Phill (duck), four trainees incl. the strategy club's senior trainee, Umbra, Caleb | TX-ASC-20261107-004 #0080 |
+| EXP-ASC-0110 | Causal puppet "Jake" at the chessboard | demonstration | completed | Phill (duck, operating), puppet Jake, the senior trainee, Umbra, Caleb | TX-ASC-20261107-005 #0024 |
 
-102 entries.
+110 entries.

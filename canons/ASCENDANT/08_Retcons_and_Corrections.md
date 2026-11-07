@@ -460,3 +460,11 @@ Portrayal corrections the owner issued in play; the corrected version is control
 - **Charlie's location (owner, `-005` msgs 0070–0071):** Charlie's lines in the faculty lounge (msg 0069) are void; he is an egg with Artemis.
 - **Severance resistance narration (`-004` msg 0010):** "authority-level links resisted… post-severance" framing is superseded by the owner's absolute-severance rule (`-004` msgs 0015–0016; `07b`).
 - **Thread count narration (`-003` msg 0063):** "1,024 cognitive threads" is narration error; canon is 2,048 comfortable threads.
+
+## Corrections — ALT-SYNC-20261107-098
+- **Umbra's hair (owner, `TX-ASC-20261107-004` msg 0070):** black, not silver; narration across this export that says "silver hair/eyes" is superseded (see the 7 Nov visual-identity lock).
+- **"Little moon" (owner, same message):** Phill's nickname for Umbra, not hers for him; her "little moon" line is void.
+- **Caleb's role (owner, `-003` msg 0088):** at the Academy he is Eli, an undercover trainee, not acting as a Judge.
+- **Odyssey Suit reaction (owner, `-001` msg 0031):** re-grounded against the transcript; her concern is the Court treating his years as owed, not surprise at his plan.
+- **Exporter contamination:** `-004` msgs 0042/0045/0048/0051/0054/0057 are stray copies of `TX-ASC-20261106-005` user messages and carry no events.
+- **Intimacy pacing (owner, `-001` msgs 0112–0133):** skipped or summarised scenes are superseded per `control/00j`.

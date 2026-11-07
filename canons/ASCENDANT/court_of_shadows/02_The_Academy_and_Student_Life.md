@@ -65,3 +65,8 @@ The Academy kitchen supervisor introduced himself as **Bram**. Phill (cover Jake
 - **Quartermaster procedures** (Vale, after Jake's review): issue held until loopholes closed; routine vs urgent recall deadlines; no forced mid-Academy undressing; disputes have independent review and replacement kit; kits are better identified. Exact final wording is not on page.
 - **Quartermaster's workshop:** two permanent shadow models (current layout and Jake's redesign) on Vale's shelf; the Friendly Assassin Trap is held for inspection.
 - **Court wards:** Phill-summoned Vex couriers can bypass them (Noodle reported it); ordinary couriers need a ward-authority holder's permission.
+
+## Evening — ALT-SYNC-20261107-098
+- **Kitchen:** after Phill's lesson, the pasty (his home-town recipe) will go on the lunch menu once the staff can make it consistently.
+- **Strategy club:** meets twice a week; its senior trainee is the Academy's strongest player. "Professor Duck" (Phill) beat four members and agreed to teach.
+- **"Professor Phill":** a hat-wearing duck seen with Vi and Eli, who gave a quack-only lecture in a residence corridor.

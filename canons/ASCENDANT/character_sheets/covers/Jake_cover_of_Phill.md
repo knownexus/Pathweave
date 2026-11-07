@@ -262,3 +262,5 @@ Cover-layer facts from the owner-designated canonical transcript, in story order
 ## ALT-SYNC-20261106-097 — restriction state
 - **Behind the cover, Phill's memory/skill restriction is currently OFF** (lifted at Villy's, not re-applied; owner ruling). Public perception is unchanged: staff and trainees treat "Jake" as a restricted novice. Nobody at the Academy knows the restriction is down.
 
+## ALT-SYNC-20261107-098 — evening
+- The common room watched "Jake" (actually a causal puppet) beat the strategy club's senior trainee; he told her he works in the kitchens and is open to a correspondence game. The duck "Professor Phill" is publicly unconnected to Jake. Umbra's insignia of favour is kept cased while he plays the ordinary recruit.
