@@ -3,16 +3,16 @@
 schema: pathweave-live-capture-manifest/v2
 canon: ASCENDANT
 capture_root: canons/ASCENDANT/transcripts/live/captures
-next_sequence: 92
-total_captures: 55
-total_messages: 946
+next_sequence: 93
+total_captures: 56
+total_messages: 963
 last_capture:
-  id: CAP-ASC-20261103-000091
-  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261103-000091.md
-  sha256: 4962819c4e01ae1aa2adeb8821426d0c6c9d830ad076d178f7ebb62d7e7ed3ff
-  message_count: 7
+  id: CAP-ASC-20261108-000092
+  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261108-000092.md
+  sha256: 05cedf1b3e4c86bf784e73583b39919e20b594b26edc8d15ce682deaf4e40d87
+  message_count: 17
   overlap_with_previous: 0
 last_message:
   role: USER
-  starts: "[[sync]]"
-  ends: "[[sync]]"
+  starts: "*i create a mana thread and manipulate one of its relational connections to make it appear red, then I send it in a wide arc over the ward.* ((The colour immedi"
+  ends: "it appear red, then I send it in a wide arc over the ward.* ((The colour immediately begins moving with the flow, and 7 different eddys appear across the ward))"
