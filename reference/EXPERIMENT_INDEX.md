@@ -1221,3 +1221,23 @@ Location: Court of Shadows Academy, Ranged Court, fifteen-metre shooting lanes
 Question: Which of the two inexperienced/restricted trainees will be first to hit a stationary marked target using identical supervised training bows?
 Result: A 1,000,000-credit wager is accepted, and instructor authorises a first marked-target hit challenge. Both receive matching reinforced bows after beginner bows prove inappropriately light for their Strength. Phill consciously reconstructs archery fundamentals from remembered lessons, uses split-finger draw and careful elevation; his first shot strikes the target's upper-left marked area. Charlie's first shot goes right of the target. **Phill wins the wager**; payment is not captured. Release mechanics remain imperfect; no formal System skill is gained.
 Tags: #archery #academy #phill #charlie #wager #training #first-shot #conscious-technique
+
+## EXP-ASC-0129 — Bow release, nocking geometry and sling trials
+Start: TX-ASC-20261108-016 canons/ASCENDANT/transcripts/sessions/2026-11-08/TX-ASC-20261108-016/shard-001_messages-0001-0015.md msg 0003 — "Absolutely, I'm happy to keep going until my body catches up with my brain"
+End:   TX-ASC-20261108-016 canons/ASCENDANT/transcripts/sessions/2026-11-08/TX-ASC-20261108-016/shard-001_messages-0001-0015.md msg 0014 — "*Charlie looked across from his lane."
+Kind: experiment · Status: completed · Who: Phill (Jake cover), ranged instructor; Charlie (Jake Thayne) practising alongside, Vi and Eli watching
+Location: Court of Shadows Academy Ranged Court, fifteen-metre stationary targets
+Question: Can careful changes to release synchronisation, nocking point and bow-hand follow-through improve accuracy and grouping when learned movement is sealed?
+Result: A more even finger release reduces visible arrow disturbance; shifting to the marked nocking point brings impacts lower; relaxing the bow hand changes leftward bias but catching the grip risks torque. A finger sling allows continuous release and an inner-ring strike about one centimetre left of bullseye. Later repetition grows more fluid. Instructor notes these observations are suggestive, not a controlled proof of one isolated causal factor.
+Related: EXP-ASC-0128, EXP-ASC-0130
+Tags: #archery #phill #academy #nocking #release #finger-sling #experimentation
+
+## EXP-ASC-0130 — Fresh motor learning despite sealed prior archery habits
+Start: TX-ASC-20261108-016 canons/ASCENDANT/transcripts/sessions/2026-11-08/TX-ASC-20261108-016/shard-001_messages-0001-0015.md msg 0015 — "Okay..."
+End:   TX-ASC-20261108-017 canons/ASCENDANT/transcripts/sessions/2026-11-08/TX-ASC-20261108-017/shard-001_messages-0001-0015.md msg 0012 — "*Charlie glanced over, looking genuinely pleased by the encouragement."
+Kind: assessment · Status: completed · Who: Phill (Jake cover), Charlie (Jake Thayne), ranged instructor; Vi (Umbra) and Eli (Caleb) watching
+Location: Court of Shadows Academy Ranged Court, fifteen-metre stationary targets
+Question: Can trainees build a repeatable new physical shooting pattern while their earlier trained instincts and muscle memory remain sealed?
+Result: Phill retains strength and baseline coordination, allowing freshly repeated movements to become fluid without restoring old skills. A deliberate contraction/relaxation experiment first destabilises his draw, then correction of necessary back tension yields near-centre arrows; four later arrows cluster tightly near bullseye, while the instructor cautions against overclaiming the cause. Charlie independently improves his alignment and lands his second of a predicted pair inside the inner scoring ring. Both demonstrate practice-based progress, with no System skill or returned old muscle memory.
+Related: EXP-ASC-0128, EXP-ASC-0129
+Tags: #archery #academy #motor-learning #skill-seal #phill #charlie #assessment
