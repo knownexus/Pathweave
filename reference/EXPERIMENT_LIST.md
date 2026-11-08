@@ -124,7 +124,9 @@
 | EXP-ASC-0116 | Diplomatic reception confidential exercise | simulation | completed | Phill (Deputy Diplomatic Liaison), Vi, Charlie, Eli; exercise roles Lady Serane, Lady Maris, Envoy Halren | TX-ASC-20261108-004 #0017 |
 | EXP-ASC-0117 | Causal replay of a cheek-lick sensation | experiment | completed | Phill, Vi | TX-ASC-20261108-005 #0046 |
 | EXP-ASC-0118 | Vex Act-As spoof and admin audit | demonstration | completed | Phill, Charlie, Seris Veyra | TX-ASC-20261108-006 #0012 |
-| EXP-ASC-0119 | Training-ward analysis on the orientation walk | assessment | ongoing | Phill, the orientation guide, Charlie, Vi, Eli | TX-ASC-20261108-006 #0056 |
+| EXP-ASC-0119 | Training-ward analysis on the orientation walk | assessment | partial | Phill, the orientation guide, Charlie, Vi, Eli | TX-ASC-20261108-006 #0056 |
 | EXP-ASC-0120 | Vex emergency "arrive regardless" delivery (proposed) | proposal | proposed | Phill, Umbra | TX-ASC-20261108-006 #0052 |
+| EXP-ASC-0121 | Red mana-thread tracer reveals seven ward eddies | demonstration | completed | Phill (Jake), the orientation guide, Vi (Umbra), Charlie (Jake Thayne), Eli (Caleb Thayne), warding instructor | TX-ASC-20261108-007 #0017 |
+| EXP-ASC-0122 | Observation-gallery infiltration and reflective sightline | assessment | completed | Academy infiltration trainee, two guarding trainees, supervising instructor; observed by Phill, Vi, Charlie, Eli and the guide | TX-ASC-20261108-009 #0010 |
 
-120 entries.
+122 entries.
