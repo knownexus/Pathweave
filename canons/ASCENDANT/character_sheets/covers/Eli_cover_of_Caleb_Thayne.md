@@ -115,3 +115,6 @@ Cover-layer facts from the owner-designated canonical transcript, in story order
 
 ## ALT-SYNC-20261103-085 — Nessa (Art)
 - A new-intake trainee **Nessa** (Room 224) is Art under cover (owner ruling, `ALT-SYNC-20261103-085`). This cover's wearer does **not** know that; publicly Nessa is a complete stranger. Do not let the wearer recognise, react to or treat her familiarly. See `Nessa_cover_of_Art.md`.
+
+## Gallery and training debrief, 8 November — ALT-SYNC-20261108-100 (sources `TX-ASC-20261108-007`–`-022`, callbacks 167–173)
+- Eli/Caleb was detected in gallery stealth after an unexpected guard stop forced a wooden-partition knock despite careful route/footstep planning; his older movement habits remained sealed. He wished to practise again and contributed thoughtful analysis of cover/communication risks, the Ranged Court archery lesson and second-year debrief. He was an Academy trainee, **not acting with Judge authority**.

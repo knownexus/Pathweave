@@ -103,3 +103,8 @@ Names of the sparring-tournament officials, the instructors above, and which mas
 | **Court Etiquette** | **Instructor Maerith** (new) | Paired exercises (operative request, audit, unreasonable superior, authority to carry out an order) and a confidential **reception exercise** (Jake as Deputy Diplomatic Liaison; Vi pursuing an intelligence-sharing safeguards consultation; Charlie's sculpture). Debrief; extra paperwork. |
 | **Court Structure & Departments (COS-060)** | Ilsa Marrow | Advisers: influence vs authority; departmental boundaries; informant risk; independent review; Jake's answers praised. |
 | **Ward orientation walk (13:15)** | Unnamed guide | Training containment wards; Jake's analysis (callback 166). In progress. |
+
+## Ward and observation-tour instruction — ALT-SYNC-20261108-100 (sources `TX-ASC-20261108-007`–`-022`, callbacks 167–173)
+- Ward orientation instructor observed seven flawed recirculation eddies in Phill's low-input tracer. Room closed to inspect; instructor glanced at his private schematic without copying it and suggested an unscheduled cross-department talk (`-007`–`-008`).
+- Gallery stealth instructor supervised no-detection/no-guard-engagement exercises (Phill and Vi passed; Charlie and Eli detected), then a Ranged Court instructor gave novice bow lessons with matched reinforced bows and 15 m targets (`-010`–`-017`).
+- Practical observation/infiltration facility instructor terminated the second-year team's failed objective and conducted an invited debrief. Follow-up revised plan due tomorrow; no completed repeat or formal enrolment inferred (`-019`–`-022`).

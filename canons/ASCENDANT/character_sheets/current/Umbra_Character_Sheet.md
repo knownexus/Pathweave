@@ -161,3 +161,9 @@ Umbra and Novi completed the facility exercise successfully; simulation injuries
 
 ## Currentization — ALT-SYNC-20261102-082
 - Introduced Sable to the four newcomers; ended the poker night with about 400 chips.
+
+## Currentization — ALT-SYNC-20261108-100 (sources `TX-ASC-20261108-007`–`-022`, callbacks 167–173)
+- No invented generic Vi opinions that Phill would forget the stealth objective or resent a long wait: owner rejected them. Umbra still has independent professional judgement. She would recruit/train Phill for systems insight but respects his conditional moral veto, and some jobs she might approve would not suit him.
+- Passed undetected gallery stealth by consciously applying theory, patrol displacement and careful door control; old automatic movement habits remain sealed.
+- Privately appreciated Phill's praise of the Mistress's intellect and institution. In the failed-operation debrief argued for **any operative's emergency halt** (not uncommunicated mission abandonment), informed risk and distinguishing brave volunteering from expendability; disagreed with Phill on whether all extreme single-person risks can be avoided.
+- Keeps Phill's harmless beep/boop cube, and insists *genuinely dangerous* surprises require disclosure; promises playful payback. No new rank, contract or organisational doctrine.

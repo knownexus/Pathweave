@@ -478,3 +478,9 @@ Portrayal corrections the owner issued in play; the corrected version is control
 - **Charlie's ward expertise (owner, `-006` msg 0061):** he isn't a ward specialist.
 - **Vex privacy (owner, `-006` msg 0030):** Vex chat isn't visible to others unless shared.
 - **Restriction:** the SYNC097 "restriction off" ruling is superseded from `-002` msg 0020, when Phill reinstated his combat-experience block.
+
+## Academy corrections — ALT-SYNC-20261108-100 (sources `TX-ASC-20261108-007`–`-022`, callbacks 167–173)
+- **Owner `TX-ASC-20261108-009`:** invented Vi/Umbra claims that Phill would forget the stealth objective or dislike a long wait are not established opinions. Ground her judgement in her actual prior professional assessment and independent agency.
+- **Owner `TX-ASC-20261108-013` msg 0009:** all four undercover participants have the *usual movement knowledge, instincts and muscle memory* sealed. Phill uses separately tasked cognitive threads to reconstruct movements; Umbra consciously applies retained theoretical knowledge; Charlie/Jake Thayne and Eli/Caleb have neither automatic compensator. Knowing movement theory does not instantly confer flawless execution.
+- **Owner `TX-ASC-20261108-016` msg 0015:** Phill's underlying strength and general coordination persist; the seal does not prevent **new** movement patterns being learned through repetition. New novice archery practice is **not restoration** of prior muscle memory or acquisition of a System skill.
+- `ALT-INDEX-20261108-008` **remains PENDING**: owner says Jake Thayne Strength 45,000 while earlier level-349 system profile lists 45,477. Exact scope/rounding is not resolved by this sync.

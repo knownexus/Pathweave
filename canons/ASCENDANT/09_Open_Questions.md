@@ -230,3 +230,7 @@ Like Section 2, this is **not a question Phill can answer**. It is a documented 
 ## Open questions — ALT-SYNC-20261108-099
 - What does the guide conclude about the conductive stick, and does Phill demonstrate it?
 - Does the Court or the Academy take ownership of the CoS Academy Vex domain?
+
+## Source boundaries — ALT-SYNC-20261108-100 (sources `TX-ASC-20261108-007`–`-022`, callbacks 167–173)
+- Darkwood Chimera example in `TX-ASC-20261108-010` is a character's anecdote; exact external-source details have not been verified and must not be promoted as historical objective facts.
+- `ALT-INDEX-20261108-008`: Jake Thayne Strength owner line **45,000** conflicts with the existing level-349 system profile **45,477**; precise current-vs-rounded scope remains unresolved and the profile is unchanged.

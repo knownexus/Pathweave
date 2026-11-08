@@ -75,3 +75,11 @@ The Academy kitchen supervisor introduced himself as **Bram**. Phill (cover Jake
 - **Kitchen:** Bram commands 4 of Jake's persistent shadows (via interface); the pasties are on the menu (Mara).
 - **Vex:** the CoS Academy domain is administered by Phill; Seris holds the Auditor role and is drafting a handover; the @everyone "Ambassador Wiggles" fox incident (Brynn and Tessa replied).
 - **Training containment wards:** basic designs meant for accidents, not intrusion (Jake's assessment).
+
+## 8 November tour continuation — ALT-SYNC-20261108-100 (sources `TX-ASC-20261108-007`–`-022`, callbacks 167–173)
+- Ward tracer identified seven recirculation faults; room closed for inspection, related wards to be checked. No destructive ward test; principle discussion proposed only.
+- Gallery course: reach objective unseen, without guard engagement. Phill and Umbra/Vi passed; Charlie and Eli detected. Their old trained movement habits remained sealed, but deliberate reasoning and fresh practice remained possible.
+- Ranged Court at 15 metres: identical supervised reinforced bows; Phill's first hit beat Charlie's miss for a **1M-credit wager** (payment not shown). Both made progress with new lessons; Phill approached technique as physics, used a sling and improved his grouping, Charlie reached an inner ring. No System skill and no immediate formal enrolment implied.
+- Instructor did **not** know the Mistress's archery skill. Guide wished to ask her about Academy training's purpose, and intends a letter, not sent.
+- Blue orb described by Phill to induce slow mana-frequency drift on simple wards (estimated ~80%) remains **untested**, no Court-ward use and no authorised demonstration yet.
+- A three-person second-year infiltration simulation ended **objective incomplete and cover compromised**. The visitors joined the constructive debrief, discussing acceptable risk, communication, mission halts, withdrawal and leader responsibility. Instructors gave the trainees a revised-plan assignment for tomorrow; the group was still touring. Final captured user line asks guide for next stop and tea and biscuits (`-022`).

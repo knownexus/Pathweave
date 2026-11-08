@@ -995,3 +995,8 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 - **Phill & Jake Thayne / Villy:** trust confirmed through the restoration; Villy grateful Phill put Jake's safety first.
 - **Phill & Seris:** honest admin dealings; she's trusted with the audit role.
 - **Phill & Bram:** trusted collaborator; Bram enjoys being corrected by the shadows.
+
+## Currentization — ALT-SYNC-20261108-100 (sources `TX-ASC-20261108-007`–`-022`, callbacks 167–173)
+- **Phill and Umbra:** Umbra, independently evaluating Phill for Court assassin work, would consider training him for discipline, adaptability and systems insight, not immediately assigning contracts. Phill is conditionally interested only if free to choose missions and refuse unjustified slaughter; she accepts his boundary but some contracts she approves would not suit him. **No employment or role** followed (`-009`–`-010`).
+- Phill admires the Mistress's institution-building, judgement and intellect as well as skill; under Vi cover Umbra is privately moved by his words (`-018`). In the debrief they constructively disagree about emergency halt authority, risk, consent, single-operative dependence and situations in which unavoidable extreme risks remain. They do not automatically agree or make new Court policy (`-020`–`-022`).
+- Phill gave Vi a **harmless** red-button cube: successive beeps, with the twelfth press a **boop**. Umbra keeps it and promises a playful return. She explicitly regards undisclosed *genuinely dangerous* gifts as a breach of reciprocal trust (`-019`, `-022`).

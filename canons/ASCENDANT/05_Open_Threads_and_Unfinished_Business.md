@@ -899,3 +899,14 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 - **Charlie and the duck:** a chess match arranged through the strategy club; "if you lose at archery, you retire from hunting" (Villy would make sure); photos.
 - **Art:** her private agreement with Phill continues; publicly Nessa; Professor Phill Quack gossip.
 - **Etiquette follow-ups:** Maerith's assessment of Jake's reception approach; Phill's ward-disruption work (he says it's already solved).
+
+## Open and closed matters — ALT-SYNC-20261108-100 (sources `TX-ASC-20261108-007`–`-022`, callbacks 167–173)
+- **Ward safety (OPEN):** seven tracer-observed flaws prompted room closure/inspection; related-ward review and suggested interdepartmental schematic discussion remain unverified/unscheduled. No catastrophic test (`-007`–`-008`).
+- **Conditional Court work (OPEN):** Umbra thinks Phill worthy of training, but he reserves mission choice/moral refusal; neither employment nor contract offered or signed. Darkwood Chimera anecdote historical details unverified (`-009`–`-010`).
+- **Stealth gallery (DONE):** two successful (Phill, Vi), two detected (Charlie, Eli); optional further practice not yet scheduled (`-010`–`-013`).
+- **Archery wager (DECIDED, PAYMENT OPEN):** Phill beat Charlie at first marked hit for **1M credits**, payment not shown; do not conflate with any separately discussed Professor Duck wager. Optional supervised practice remains possible (`-014`–`-017`).
+- **Guide's question (OPEN):** intends a letter asking whether the Academy teaches purpose as well as technique; not yet delivered or answered (`-018`).
+- **Ward-orb (UNTESTED):** blue frequency-drift prototype and ~80% estimate are **claims**; an authorised trial and team deployment remain suggestions; orb returned to Phill (`-018`–`-019`).
+- **Second-year team (FIRST RUN FAILED; NEXT WORK OPEN):** after compromised cover and failed objective, revised plan/recording review assigned for **tomorrow**; no repeat yet. The abort/halt discussion was not enacted as Court doctrine (`-019`–`-022`).
+- **Vi's cube (HELD BY VI):** the twelfth press booped; harmless; she promises a playful future response (not depicted).
+- **Most recent transcript endpoint supersedes older immediate ward-staff conversation:** Phill asks guide for next stop and tea/biscuits at `-022` msg 0013; answer not captured.

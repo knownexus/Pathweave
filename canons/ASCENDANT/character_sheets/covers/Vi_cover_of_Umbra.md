@@ -141,3 +141,7 @@ Cover-layer facts from the owner-designated canonical transcript, in story order
 
 ## ALT-SYNC-20261103-085 — Nessa (Art)
 - A new-intake trainee **Nessa** (Room 224) is Art under cover (owner ruling, `ALT-SYNC-20261103-085`). This cover's wearer does **not** know that; publicly Nessa is a complete stranger. Do not let the wearer recognise, react to or treat her familiarly. See `Nessa_cover_of_Art.md`.
+
+## Academy tour continuation — ALT-SYNC-20261108-100 (sources `TX-ASC-20261108-007`–`-022`, callbacks 167–173)
+- Vi/Umbra passed stealth-gallery objective using conscious theory and careful improvisation while old trained movement instincts remained sealed. Her true identity as the Mistress is **not** revealed to instructors or trainees during their questions about her.
+- Professionally considers Phill worth training, not instantly contracting; argues individual emergency halt authority, informed risk and leader responsibility independently of his position. Keeps the **harmless** beep/boop metal cube (twelfth press boops), vows playful payback, and requires disclosure of any truly hazardous gift.

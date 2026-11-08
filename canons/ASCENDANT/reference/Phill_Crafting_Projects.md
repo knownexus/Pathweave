@@ -12,6 +12,8 @@
 
 | Creation | Made for / held by | Rarity | Status |
 |---|---|---|---|
+| Blue ward-frequency drift orb | Phill (returned by Vi) | Not established | Active, untested claims |
+| Red-button beep/boop cube | Umbra (Vi) | Not established | Done, demonstrated |
 | **Troublebug** (successor bow) | Phill | **Sacred**, B-grade | Done (1 Nov) |
 | Original signature bow ("my bow"; unnamed) | Phill | Mythical, badly damaged, kept | Done (superseded as primary); repair planned |
 | Paired short swords | Phill | Not established | Done |
@@ -240,3 +242,7 @@ Only **Phill** knows every capability in full. **Vi (Umbra)** and **Vale** watch
 - **Bram's persistent shadows** (4, via [Interface Without Assimilation]): Bram commands them, can dismiss or disconnect them, and they flag his mistakes. Phill keeps ownership and can reconnect them. Active.
 - **"Vex wiggle" fox GIF**: made in the Vex admin panel and posted to the Academy group. Done.
 - **The Second Jug**: the interface-controlled sensation buffer given to Umbra (private). Done (demonstrated).
+
+## ALT-SYNC-20261108-100: new items shown during the Academy tour
+- **Blue ward-frequency drift orb** — Active prototype, **untested claim**. Small blue orb physically shown to Vi; Phill says it matches single-layer non-modulating ward frequencies then alters them over ~5 minutes, with estimated ~80% applicability. No observed test, working claim, grade, rarity or System description; Phill expressly says no Court ward test. Vi requested controlled trials; the device was returned to Phill (`TX-ASC-20261108-018`–`-019`, `EXP-ASC-0131`).
+- **Red-button beep/boop cube** — Done, shown. Ordinary presses beep, twelfth press boops, following press beeps. No dangerous secondary effect or stats; Vi keeps it permanently (`TX-ASC-20261108-019`, `-022`, `EXP-ASC-0132`).

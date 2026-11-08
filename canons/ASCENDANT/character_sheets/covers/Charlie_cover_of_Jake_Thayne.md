@@ -125,3 +125,6 @@ Cover-layer facts from the owner-designated canonical transcript, in story order
 
 ## ALT-SYNC-20261103-085 — Nessa (Art)
 - A new-intake trainee **Nessa** (Room 224) is Art under cover (owner ruling, `ALT-SYNC-20261103-085`). This cover's wearer does **not** know that; publicly Nessa is a complete stranger. Do not let the wearer recognise, react to or treat her familiarly. See `Nessa_cover_of_Art.md`.
+
+## Gallery and Ranged Court, 8 November — ALT-SYNC-20261108-100 (sources `TX-ASC-20261108-007`–`-022`, callbacks 167–173)
+- Charlie/Jake Thayne was detected in a stealth test after an audible heel step and unnoticed reflection. Familiar trained habits sealed; not incompetent generally. Remembered enjoying pre-System archery but not its embodied execution under the seal. Lost the **1M** first marked-hit wager to Phill (payment not observed), but improved to an inner-ring shot through supervised fresh practice. He and Eli observed the second-year debrief and cube prank.

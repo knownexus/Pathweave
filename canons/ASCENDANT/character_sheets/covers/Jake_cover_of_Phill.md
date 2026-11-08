@@ -267,3 +267,7 @@ Cover-layer facts from the owner-designated canonical transcript, in story order
 
 ## ALT-SYNC-20261108-099
 - Combat-experience block **reinstated**. Publicly: excellent in Court Etiquette (reception exercise; party blower; two-second reports); the Academy chat saw the fox "from Charlie". Seris knows the truth. Bram's kitchen relies on "Jake's" persistent shadows.
+
+## Academy tour continuation — ALT-SYNC-20261108-100 (sources `TX-ASC-20261108-007`–`-022`, callbacks 167–173)
+- Under Jake cover, Phill passed the stealth corridor through deliberate cognitive-thread observation, won the 1M-credit first marked-hit bow wager against Charlie (payment unshown), then built a near-centre novice archery grouping through practice and a sling. No new System skill or restored prior bodily habits; Strength/general physical coordination remain.
+- Values ethical autonomy in Court work, accessible leadership, reflective debrief and safe planning. Blue ward-frequency orb remains untested and returned to him. The latest durable transcript ends with him asking guide for next stop and tea/biscuits. No confirmed enrolment.
