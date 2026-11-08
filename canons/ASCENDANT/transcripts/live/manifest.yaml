@@ -3,16 +3,16 @@
 schema: pathweave-live-capture-manifest/v2
 canon: ASCENDANT
 capture_root: canons/ASCENDANT/transcripts/live/captures
-next_sequence: 104
-total_captures: 67
-total_messages: 1125
+next_sequence: 105
+total_captures: 68
+total_messages: 1139
 last_capture:
-  id: CAP-ASC-20261108-000103
-  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261108-000103.md
-  sha256: 7e781ab9b7acb1354df7f16fa89545eee722e31f4c8b4ef4491ae85ba16ff841
+  id: CAP-ASC-20261108-000104
+  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261108-000104.md
+  sha256: 76adc72e38100e2555f2681528bd837581221fd2df964262df7b3a4759dd6a33
   message_count: 15
   overlap_with_previous: 1
 last_message:
   role: USER
-  starts: "Not against the courts wards, no. And how do i prevent the wards regulation from noticing the drift? I don't have to. Mana frequencies drift over time, that's f"
-  ends: "ble by the time you're back. You'd only know if you were actively monitoring the ward frequency, but that isn't a standard metric that security stations monitor"
+  starts: "*I indicate the team* by letting them fuck up"
+  ends: "*I indicate the team* by letting them fuck up"
