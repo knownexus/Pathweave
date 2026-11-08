@@ -138,6 +138,7 @@
 | EXP-ASC-0130 | Fresh motor learning despite sealed prior archery habits | assessment | completed | Phill (Jake cover), Charlie (Jake Thayne), ranged instructor; Vi (Umbra) and Eli (Caleb) watching | TX-ASC-20261108-016 #0015 |
 | EXP-ASC-0131 | Blue orb ward-frequency drift proposal, untested | proposal | proposed / not tested on page | Phill (Jake cover), Vi (Umbra), Eli, Charlie, Academy guide | TX-ASC-20261108-018 #0013 |
 | EXP-ASC-0132 | Harmless red-button beeping cube demonstration | demonstration | completed | Phill (maker/owner), Vi (Umbra; presses button), Charlie, Eli, Academy guide nearby | TX-ASC-20261108-019 #0007 |
-| EXP-ASC-0133 | Observation assessment: second-year infiltration team's unplanned patrol | assessment | ongoing at captured endpoint | unnamed three-person second-year infiltration team, training guards/control, Academy guide; Phill, Vi, Charlie and Eli observe | TX-ASC-20261108-019 #0008 |
+| EXP-ASC-0133 | Observation assessment: second-year infiltration team's unplanned patrol | assessment | completed — failed objective / cover compromised | unnamed three-person second-year infiltration team, training guards/control, Academy guide; Phill, Vi, Charlie and Eli observe | TX-ASC-20261108-019 #0008 |
+| EXP-ASC-0134 | Second-year infiltration-team debrief and contingency assessment | assessment | debrief completed, abort-authority question open | unnamed second-year three-person infiltration team, floor instructor; visitors Phill (Jake), Vi (Umbra), Charlie (Jake Thayne), Eli (Caleb Thayne), guide | TX-ASC-20261108-020 #0003 |
 
-133 entries.
+134 entries.
