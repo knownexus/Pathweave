@@ -3,16 +3,16 @@
 schema: pathweave-live-capture-manifest/v2
 canon: ASCENDANT
 capture_root: canons/ASCENDANT/transcripts/live/captures
-next_sequence: 102
-total_captures: 65
-total_messages: 1097
+next_sequence: 103
+total_captures: 66
+total_messages: 1111
 last_capture:
-  id: CAP-ASC-20261108-000101
-  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261108-000101.md
-  sha256: 64472eb7f8e783e6823b64d806ebdabe20290694adbd294e00e5dd9f59b12a93
+  id: CAP-ASC-20261108-000102
+  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261108-000102.md
+  sha256: b3ee3eadb5baf3cfe936d38b181eb177f4552d5673dbf1486e854b15454c277a
   message_count: 15
   overlap_with_previous: 1
 last_message:
   role: USER
-  starts: "Okay... *i let myself relax. I dont have access to my instincts or my learned memory. But my muscles haven't lost their trained strength and physical coordinati"
-  ends: "ost their trained strength and physical coordination. So I begin the motion, and let my body settle into a comfortable position, and complete the process again*"
+  starts: "Oh sir *I look at the instructor* Is the mistress good at archery?"
+  ends: "Oh sir *I look at the instructor* Is the mistress good at archery?"
