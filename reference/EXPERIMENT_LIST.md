@@ -128,5 +128,8 @@
 | EXP-ASC-0120 | Vex emergency "arrive regardless" delivery (proposed) | proposal | proposed | Phill, Umbra | TX-ASC-20261108-006 #0052 |
 | EXP-ASC-0121 | Red mana-thread tracer reveals seven ward eddies | demonstration | completed | Phill (Jake), the orientation guide, Vi (Umbra), Charlie (Jake Thayne), Eli (Caleb Thayne), warding instructor | TX-ASC-20261108-007 #0017 |
 | EXP-ASC-0122 | Observation-gallery infiltration and reflective sightline | assessment | completed | Academy infiltration trainee, two guarding trainees, supervising instructor; observed by Phill, Vi, Charlie, Eli and the guide | TX-ASC-20261108-009 #0010 |
+| EXP-ASC-0123 | Second corridor attempt: detection and successful extraction | assessment | completed | unnamed Academy infiltrating trainee, two guarding trainees, supervising instructor; observed by Phill, Vi, Charlie, Eli and guide | TX-ASC-20261108-010 #0010 |
+| EXP-ASC-0124 | Phill's timed-window, noncombat stealth assessment | assessment | completed | Phill (Jake cover), two guarding trainees, supervising instructor; Vi (Umbra), Charlie, Eli watching | TX-ASC-20261108-011 #0005 |
+| EXP-ASC-0125 | Umbra's controlled-diversion stealth assessment | assessment | completed | Umbra (Vi cover), two guarding trainees, supervising instructor; Phill, Charlie and Eli watching | TX-ASC-20261108-012 #0006 |
 
-122 entries.
+125 entries.
