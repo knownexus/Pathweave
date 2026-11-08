@@ -1192,3 +1192,32 @@ Question: Can Umbra reach the objective unseen, using a different route from Phi
 Result: Umbra stays off the reflective sightline, turns the guards' mutual line-of-sight checks into a controllable distraction with a faint tap, and crosses when one guard checks on the other. She spots a dragging door via a scrape, relieves the hinge pressure and enters silently. Instructor confirms undetected success, no guard engagement.
 Related: EXP-ASC-0124
 Tags: #academy #umbra #stealth #misdirection #hinge #assessment
+
+## EXP-ASC-0126 — Charlie's first Academy stealth-corridor attempt
+Start: TX-ASC-20261108-013 canons/ASCENDANT/transcripts/sessions/2026-11-08/TX-ASC-20261108-013/shard-001_messages-0001-0019.md msg 0008 — "*Vi accepted the kiss with a pleased little hum."
+End:   TX-ASC-20261108-013 canons/ASCENDANT/transcripts/sessions/2026-11-08/TX-ASC-20261108-013/shard-001_messages-0001-0019.md msg 0012 — "*Charlie moved quickly towards the left-hand crates."
+Kind: assessment · Status: completed · Who: Charlie (Jake Thayne cover), two guarding trainees, floor instructor; watched by Phill (Jake), Vi (Umbra), Eli (Caleb)
+Location: Court of Shadows Academy, gallery mock-corridor stealth course
+Question: Can Charlie enter undetected without his usual trained movement instincts or muscle memory?
+Result: Charlie finds plausible cover but produces a heel click on weight transfer and misses the polished panel's reflected sightline. Guard identifies him and instructor declares detection. He successfully tries a quieter practice step afterwards and requests future practice. No guard engagement; no combat result.
+Related: EXP-ASC-0122, EXP-ASC-0124
+Tags: #charlie #jake-thayne #academy #stealth #detected #movement-restriction
+
+## EXP-ASC-0127 — Eli's first Academy stealth-corridor attempt
+Start: TX-ASC-20261108-013 canons/ASCENDANT/transcripts/sessions/2026-11-08/TX-ASC-20261108-013/shard-001_messages-0001-0019.md msg 0014 — "*Vi tilted her head into the kiss, a soft smile touching her lips."
+End:   TX-ASC-20261108-013 canons/ASCENDANT/transcripts/sessions/2026-11-08/TX-ASC-20261108-013/shard-001_messages-0001-0019.md msg 0016 — "*Charlie glanced sideways at Jake."
+Kind: assessment · Status: completed · Who: Eli (Caleb Thayne cover), two guarding trainees, floor instructor; watched by Phill (Jake), Vi (Umbra), Charlie (Jake Thayne)
+Location: Court of Shadows Academy, gallery mock-corridor stealth course
+Question: Can Eli enter undetected after observing Charlie's failure, with habitual trained movement sealed?
+Result: Eli chooses a more careful route and keeps his steps quiet but divides attention poorly between detailed foot control and the guards' changing patrol. A guard stops while Eli follows behind him, forcing an awkward stop and knock against a partition; guards flank and detect him. Instructor praises the route planning but rules detection. He wishes to practise more.
+Related: EXP-ASC-0126, EXP-ASC-0124, EXP-ASC-0125
+Tags: #eli #caleb #academy #stealth #detected #movement-restriction
+
+## EXP-ASC-0128 — First-target archery wager in the Ranged Court
+Start: TX-ASC-20261108-014 canons/ASCENDANT/transcripts/sessions/2026-11-08/TX-ASC-20261108-014/shard-001_messages-0001-0015.md msg 0007 — "Bet you 1 million I hit the target first"
+End:   TX-ASC-20261108-015 canons/ASCENDANT/transcripts/sessions/2026-11-08/TX-ASC-20261108-015/shard-001_messages-0001-0015.md msg 0015 — "It's all physics"
+Kind: assessment · Status: completed · Who: Phill (Jake cover), Charlie (Jake Thayne), ranged instructor; Vi and Eli observing
+Location: Court of Shadows Academy, Ranged Court, fifteen-metre shooting lanes
+Question: Which of the two inexperienced/restricted trainees will be first to hit a stationary marked target using identical supervised training bows?
+Result: A 1,000,000-credit wager is accepted, and instructor authorises a first marked-target hit challenge. Both receive matching reinforced bows after beginner bows prove inappropriately light for their Strength. Phill consciously reconstructs archery fundamentals from remembered lessons, uses split-finger draw and careful elevation; his first shot strikes the target's upper-left marked area. Charlie's first shot goes right of the target. **Phill wins the wager**; payment is not captured. Release mechanics remain imperfect; no formal System skill is gained.
+Tags: #archery #academy #phill #charlie #wager #training #first-shot #conscious-technique
