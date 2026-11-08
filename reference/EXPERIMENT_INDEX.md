@@ -1254,12 +1254,12 @@ Tags: #ward #mana-frequency #proposal #phill #prototype #untested #academy
 
 ## EXP-ASC-0132 — Harmless red-button beeping cube demonstration
 Start: TX-ASC-20261108-019 canons/ASCENDANT/transcripts/sessions/2026-11-08/TX-ASC-20261108-019/shard-001_messages-0001-0015.md msg 0007 — "Absolutely, I'd love to watch"
-End:   TX-ASC-20261108-019 canons/ASCENDANT/transcripts/sessions/2026-11-08/TX-ASC-20261108-019/shard-001_messages-0001-0015.md msg 0008 — "*Vi accepted the little metal cube automatically"
-Kind: demonstration · Status: completed · Who: Phill (maker/owner), Vi (Umbra; presses button), Charlie, Eli, Academy guide nearby
-Location: Academy practical observation gallery
-Question: What does the small metal cube with one red button do when pressed?
-Result: The owner establishes OOC that pressing it makes only a beep. Vi initially handles it cautiously; repeated presses give audible beeps and nothing else. She laughs, calls Phill a menace, later says she will keep it; a later beep in the gallery catches the guide's attention. No dangerous effect, ward action, attack or secondary function shown.
-Tags: #prank #beep #cube #umbra #phill #item-demo #academy
+End:   TX-ASC-20261108-022 canons/ASCENDANT/transcripts/sessions/2026-11-08/TX-ASC-20261108-022/shard-001_messages-0001-0013.md msg 0012 — "*Vi regarded Jake's innocent smile with profound suspicion."
+Kind: demonstration · Status: completed · Who: Phill (giver/owner), Vi (Umbra; presses button), Charlie, Eli, Academy guide nearby
+Location: Academy practical observation gallery and subsequent corridor walk
+Question: What does the harmless red-button metal cube do, especially on the twelfth press?
+Result: Repeated presses initially produce only audible beeps. Phill's explicit owner OOC at TX-ASC-20261108-022 msg 0011 establishes that **the twelfth press boops instead of beeping**; in msg 0012 the twelfth press audibly goes "Boop!", and a subsequent press returns to "Beep!". No dangerous, explosive, or covert side effect is displayed. Vi laughs, retains the cube, and promises a playful response. Her caution about receiving *genuinely* dangerous items without disclosed risk is a relationship boundary, not a property of this cube.
+Tags: #prank #beep #boop #cube #umbra #phill #item-demo #academy
 
 ## EXP-ASC-0133 — Observation assessment: second-year infiltration team's unplanned patrol
 Start: TX-ASC-20261108-019 canons/ASCENDANT/transcripts/sessions/2026-11-08/TX-ASC-20261108-019/shard-001_messages-0001-0015.md msg 0008 — "*Vi accepted the little metal cube automatically"
@@ -1273,10 +1273,10 @@ Tags: #academy #infiltration #observation #assessment #cover-story #contingency 
 
 ## EXP-ASC-0134 — Second-year infiltration-team debrief and contingency assessment
 Start: TX-ASC-20261108-020 canons/ASCENDANT/transcripts/sessions/2026-11-08/TX-ASC-20261108-020/shard-001_messages-0001-0011.md msg 0003 — "I ask them to explain what happened"
-End:   TX-ASC-20261108-020 canons/ASCENDANT/transcripts/sessions/2026-11-08/TX-ASC-20261108-020/shard-001_messages-0001-0011.md msg 0010 — "*The lead trainee listened, his arms gradually unfolding"
-Kind: assessment · Status: debrief completed, abort-authority question open · Who: unnamed second-year three-person infiltration team, floor instructor; visitors Phill (Jake), Vi (Umbra), Charlie (Jake Thayne), Eli (Caleb Thayne), guide
+End:   TX-ASC-20261108-022 canons/ASCENDANT/transcripts/sessions/2026-11-08/TX-ASC-20261108-022/shard-001_messages-0001-0013.md msg 0008 — "*The lead trainee looked towards Jake, apparently surprised"
+Kind: assessment · Status: completed debrief; follow-up exercise assigned but not yet performed · Who: unnamed second-year three-person infiltration team, floor instructor; visitors Phill (Jake), Vi (Umbra), Charlie (Jake Thayne), Eli (Caleb Thayne), guide
 Location: Court of Shadows Academy, simulated administrative facility debriefing room
-Question: Which planning and communication failures caused the team to lose cover during an unscheduled guard encounter, and how should recruits respond to uncertain intel?
-Result: Instructor challenges the team's initial blame of stale patrol intelligence. Phill recommends realistic contingencies and thresholds for adapting, regrouping/reassessing, or aborting; Vi stresses judgment over mechanical decision trees and considering teammates' risks. Team acknowledges improvised hiding, communication breakdown, and failing to treat cover preservation as a mission requirement; lead trainee revises his earlier position. A follow-up training exercise is assigned, not yet performed. Instructor then raises who should have abort authority; discussion remains unresolved. Duplicate package TX-ASC-20261108-021 msgs 0003–0010 records the same discussion, not another event.
+Question: Which planning, risk assessment, delegation and communication failures compromised the simulated infiltration team, and how should abort authority operate?
+Result: Instructor challenges the team's blame of stale patrol intelligence. Phill recommends agreed contingencies and flexible adapt/reassess/abort thresholds; Vi stresses individual judgement and teammate risk. The team acknowledges failed communication, weak cover and poor planning. In TX-ASC-20261108-022 msgs 0002–0006 Vi argues any operative can halt an immediate dangerous escalation, distinct from abandoning the whole mission; Phill insists on communicating objections where possible and avoiding single-point dependence. Vi maintains that extraordinary risk cannot always be avoided and that informed acceptance differs from expendability. The trainees revise their thinking, not a Court-wide doctrine; instructor asks them to review recordings and defend a new plan **tomorrow**, without any completed follow-up shown. TX-ASC-20261108-021 msgs 0003–0010 duplicate the prior -020 discussion, not another debrief.
 Related: EXP-ASC-0133
-Tags: #academy #infiltration #debrief #assessment #uncertain-intel #abort-criteria #teamwork
+Tags: #academy #infiltration #debrief #assessment #abort-authority #team-safety #contingency #teamwork
