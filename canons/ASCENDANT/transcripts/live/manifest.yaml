@@ -3,16 +3,16 @@
 schema: pathweave-live-capture-manifest/v2
 canon: ASCENDANT
 capture_root: canons/ASCENDANT/transcripts/live/captures
-next_sequence: 108
-total_captures: 71
-total_messages: 1173
+next_sequence: 109
+total_captures: 72
+total_messages: 1185
 last_capture:
-  id: CAP-ASC-20261108-000107
-  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261108-000107.md
-  sha256: 33d802b65b5b986cf3dbf54482327e2b57e45809468732922d7ca3cfefb7e0be
+  id: CAP-ASC-20261108-000108
+  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261108-000108.md
+  sha256: 1a3fcac02a095c923376dd2a7deb33b15153fe15af6bc81b92c4edef42af8290
   message_count: 13
-  overlap_with_previous: 0
+  overlap_with_previous: 1
 last_message:
   role: USER
-  starts: "Yes my love *I follow the guide* Where next sir? And do we have time for tea and biscuits?"
-  ends: "Yes my love *I follow the guide* Where next sir? And do we have time for tea and biscuits?"
+  starts: "I'd develop a solution, release that, then announce the exploit"
+  ends: "I'd develop a solution, release that, then announce the exploit"
