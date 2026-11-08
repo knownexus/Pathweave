@@ -3,16 +3,16 @@
 schema: pathweave-live-capture-manifest/v2
 canon: ASCENDANT
 capture_root: canons/ASCENDANT/transcripts/live/captures
-next_sequence: 95
-total_captures: 58
-total_messages: 995
+next_sequence: 96
+total_captures: 59
+total_messages: 1009
 last_capture:
-  id: CAP-ASC-20261108-000094
-  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261108-000094.md
-  sha256: 952fc64c3a365d42bf987ebef55a51085f98555e11285f56bfb45a4a3836d1cd
-  message_count: 19
+  id: CAP-ASC-20261108-000095
+  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261108-000095.md
+  sha256: 74bb254c491d70d67611bab681abcf21053286633051f42b53367ff008f5a36c
+  message_count: 15
   overlap_with_previous: 1
 last_message:
   role: USER
-  starts: "*i squeeze her hand gently* If you took my preference out of the equation, and you were assessing me purely based on my abilities. Would you want me to be one o"
-  ends: "nd gently* If you took my preference out of the equation, and you were assessing me purely based on my abilities. Would you want me to be one of your assassins?"
+  starts: "Is the goal to not be detected, or to not raise the alarm? If I knock them both out, no alarm"
+  ends: "Is the goal to not be detected, or to not raise the alarm? If I knock them both out, no alarm"
