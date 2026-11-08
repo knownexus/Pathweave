@@ -134,5 +134,7 @@
 | EXP-ASC-0126 | Charlie's first Academy stealth-corridor attempt | assessment | completed | Charlie (Jake Thayne cover), two guarding trainees, floor instructor; watched by Phill (Jake), Vi (Umbra), Eli (Caleb) | TX-ASC-20261108-013 #0008 |
 | EXP-ASC-0127 | Eli's first Academy stealth-corridor attempt | assessment | completed | Eli (Caleb Thayne cover), two guarding trainees, floor instructor; watched by Phill (Jake), Vi (Umbra), Charlie (Jake Thayne) | TX-ASC-20261108-013 #0014 |
 | EXP-ASC-0128 | First-target archery wager in the Ranged Court | assessment | completed | Phill (Jake cover), Charlie (Jake Thayne), ranged instructor; Vi and Eli observing | TX-ASC-20261108-014 #0007 |
+| EXP-ASC-0129 | Bow release, nocking geometry and sling trials | experiment | completed | Phill (Jake cover), ranged instructor; Charlie (Jake Thayne) practising alongside, Vi and Eli watching | TX-ASC-20261108-016 #0003 |
+| EXP-ASC-0130 | Fresh motor learning despite sealed prior archery habits | assessment | completed | Phill (Jake cover), Charlie (Jake Thayne), ranged instructor; Vi (Umbra) and Eli (Caleb) watching | TX-ASC-20261108-016 #0015 |
 
-128 entries.
+130 entries.
