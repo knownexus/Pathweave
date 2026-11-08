@@ -1072,12 +1072,12 @@ packages:
     id: TX-ASC-20261108-018
     date: 2026-11-08
     manifest: transcripts/sessions/2026-11-08/TX-ASC-20261108-018/manifest.yaml
-    semantic_index: pending
+    semantic_index: done
   - order: 218
     id: TX-ASC-20261108-019
     date: 2026-11-08
     manifest: transcripts/sessions/2026-11-08/TX-ASC-20261108-019/manifest.yaml
-    semantic_index: pending
+    semantic_index: done
   - order: 219
     id: TX-ASC-20261108-020
     date: 2026-11-08

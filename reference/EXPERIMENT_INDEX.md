@@ -1241,3 +1241,31 @@ Question: Can trainees build a repeatable new physical shooting pattern while th
 Result: Phill retains strength and baseline coordination, allowing freshly repeated movements to become fluid without restoring old skills. A deliberate contraction/relaxation experiment first destabilises his draw, then correction of necessary back tension yields near-centre arrows; four later arrows cluster tightly near bullseye, while the instructor cautions against overclaiming the cause. Charlie independently improves his alignment and lands his second of a predicted pair inside the inner scoring ring. Both demonstrate practice-based progress, with no System skill or returned old muscle memory.
 Related: EXP-ASC-0128, EXP-ASC-0129
 Tags: #archery #academy #motor-learning #skill-seal #phill #charlie #assessment
+
+## EXP-ASC-0131 — Blue orb ward-frequency drift proposal, untested
+Start: TX-ASC-20261108-018 canons/ASCENDANT/transcripts/sessions/2026-11-08/TX-ASC-20261108-018/shard-001_messages-0001-0015.md msg 0013 — "*I grin at her*"
+End:   TX-ASC-20261108-019 canons/ASCENDANT/transcripts/sessions/2026-11-08/TX-ASC-20261108-019/shard-001_messages-0001-0015.md msg 0004 — "*Vi's smile changed."
+Kind: proposal · Status: proposed / not tested on page · Who: Phill (Jake cover), Vi (Umbra), Eli, Charlie, Academy guide
+Location: Academy tour walkway near Ranged Court
+Question: Could an unattended small orb gradually change the accepted frequency of a single-layer non-modulating ward without triggering normal security indications?
+Result: Phill displays the physical orb and describes a roughly five-minute frequency-drift method; asserts it would apply to about 80% of wards but explicitly has not tried it against Court wards. Vi warns that coverage and reliability are unverified; recommends controlled trials, failure-condition analysis and possibly authorising a training-ward demonstration. No ward is contacted, tested, bypassed or retuned in this transcript. Vi returns orb to Phill in TX-ASC-20261108-019 msg 0006.
+Related: EXP-ASC-0119, EXP-ASC-0121
+Tags: #ward #mana-frequency #proposal #phill #prototype #untested #academy
+
+## EXP-ASC-0132 — Harmless red-button beeping cube demonstration
+Start: TX-ASC-20261108-019 canons/ASCENDANT/transcripts/sessions/2026-11-08/TX-ASC-20261108-019/shard-001_messages-0001-0015.md msg 0007 — "Absolutely, I'd love to watch"
+End:   TX-ASC-20261108-019 canons/ASCENDANT/transcripts/sessions/2026-11-08/TX-ASC-20261108-019/shard-001_messages-0001-0015.md msg 0008 — "*Vi accepted the little metal cube automatically"
+Kind: demonstration · Status: completed · Who: Phill (maker/owner), Vi (Umbra; presses button), Charlie, Eli, Academy guide nearby
+Location: Academy practical observation gallery
+Question: What does the small metal cube with one red button do when pressed?
+Result: The owner establishes OOC that pressing it makes only a beep. Vi initially handles it cautiously; repeated presses give audible beeps and nothing else. She laughs, calls Phill a menace, later says she will keep it; a later beep in the gallery catches the guide's attention. No dangerous effect, ward action, attack or secondary function shown.
+Tags: #prank #beep #cube #umbra #phill #item-demo #academy
+
+## EXP-ASC-0133 — Observation assessment: second-year infiltration team's unplanned patrol
+Start: TX-ASC-20261108-019 canons/ASCENDANT/transcripts/sessions/2026-11-08/TX-ASC-20261108-019/shard-001_messages-0001-0015.md msg 0008 — "*Vi accepted the little metal cube automatically"
+End:   TX-ASC-20261108-019 canons/ASCENDANT/transcripts/sessions/2026-11-08/TX-ASC-20261108-019/shard-001_messages-0001-0015.md msg 0015 — "*I indicate the team* by letting them fuck up"
+Kind: assessment · Status: ongoing at captured endpoint · Who: unnamed three-person second-year infiltration team, training guards/control, Academy guide; Phill, Vi, Charlie and Eli observe
+Location: Court of Shadows Academy practical observation gallery, simulated administrative complex
+Question: Can the trainee team retrieve a document without exposing involvement after instructors deliberately change a patrol?
+Result: An unexpected guard sees one trainee, who improvises an incorrect records-office explanation. The guard verifies with control, learns there are no authorised visitors, and additional security patrols move to investigate. Phill identifies missing cover contingencies and heightened alert status; guide prompts a discussion of training discipline. **No final objective verdict or completed extraction** has occurred by msg 0015.
+Tags: #academy #infiltration #observation #assessment #cover-story #contingency #ongoing
