@@ -131,5 +131,8 @@
 | EXP-ASC-0123 | Second corridor attempt: detection and successful extraction | assessment | completed | unnamed Academy infiltrating trainee, two guarding trainees, supervising instructor; observed by Phill, Vi, Charlie, Eli and guide | TX-ASC-20261108-010 #0010 |
 | EXP-ASC-0124 | Phill's timed-window, noncombat stealth assessment | assessment | completed | Phill (Jake cover), two guarding trainees, supervising instructor; Vi (Umbra), Charlie, Eli watching | TX-ASC-20261108-011 #0005 |
 | EXP-ASC-0125 | Umbra's controlled-diversion stealth assessment | assessment | completed | Umbra (Vi cover), two guarding trainees, supervising instructor; Phill, Charlie and Eli watching | TX-ASC-20261108-012 #0006 |
+| EXP-ASC-0126 | Charlie's first Academy stealth-corridor attempt | assessment | completed | Charlie (Jake Thayne cover), two guarding trainees, floor instructor; watched by Phill (Jake), Vi (Umbra), Eli (Caleb) | TX-ASC-20261108-013 #0008 |
+| EXP-ASC-0127 | Eli's first Academy stealth-corridor attempt | assessment | completed | Eli (Caleb Thayne cover), two guarding trainees, floor instructor; watched by Phill (Jake), Vi (Umbra), Charlie (Jake Thayne) | TX-ASC-20261108-013 #0014 |
+| EXP-ASC-0128 | First-target archery wager in the Ranged Court | assessment | completed | Phill (Jake cover), Charlie (Jake Thayne), ranged instructor; Vi and Eli observing | TX-ASC-20261108-014 #0007 |
 
-125 entries.
+128 entries.
