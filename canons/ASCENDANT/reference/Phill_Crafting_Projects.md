@@ -235,3 +235,8 @@ Only **Phill** knows every capability in full. **Vi (Umbra)** and **Vale** watch
 - **Pasty recipe** ("Ye Olde Pastie Shoppe", his home town's family recipe): Phill's recreation, copied to Bram's kitchen. Done (shared).
 - **Causal puppet "Jake"**: a fully causally consistent illusion of his human self (door, sight, sound, weight, shadows, touch; his grip force redirected for handshakes) that plays chess. Done (demonstrated).
 - **Received:** Umbra's personal **insignia of favour** (black metal, silver crescent in the Court insignia, her divine presence; velvet case) and the **magistrate's hat** she made for his duck form. Not his makes.
+
+## ALT-SYNC-20261108-099
+- **Bram's persistent shadows** (4, via [Interface Without Assimilation]): Bram commands them, can dismiss or disconnect them, and they flag his mistakes. Phill keeps ownership and can reconnect them. Active.
+- **"Vex wiggle" fox GIF**: made in the Vex admin panel and posted to the Academy group. Done.
+- **The Second Jug**: the interface-controlled sensation buffer given to Umbra (private). Done (demonstrated).

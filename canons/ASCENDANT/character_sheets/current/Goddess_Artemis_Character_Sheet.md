@@ -73,3 +73,6 @@ Competent, proud, playful and dangerous without becoming authoritarian. Her will
 
 ## ALT-SYNC-20261106-096 — Sir Eggward
 - Caring for Jake Thayne as a phoenix egg in a nest with a silver bow until tomorrow morning; named him "Sir Eggward Thayne". Will be present at the restoration and plans to greet him with "Good morning, Sir Eggward. You've hatched beautifully." Holds the private photos (Phill deleted his copies).
+
+## ALT-SYNC-20261108-099
+- Hosted the restoration; gave Villy bounded, visit-only entry to her house; showed Jake the photos and asked his consent before giving Phill a copy.

@@ -96,3 +96,10 @@ Names of the sparring-tournament officials, the instructors above, and which mas
 
 ## Faculty exercise — ALT-SYNC-20261106-096
 - **Vhalis contract simulation** (informal, at Varun's tea): planning by Seris, Teren, Vale, Vi, Eli, Charlie, Lysa and Daren; failed first run, a successful run with a simulated Jake, Phill's alternative plan; lessons on testing assumptions, travel time, identity verification and hostile-intent wards. Callbacks 153–154.
+
+## Classes attended — 8 Nov (ALT-SYNC-20261108-099)
+| Class | Taught by | What happened |
+|---|---|---|
+| **Court Etiquette** | **Instructor Maerith** (new) | Paired exercises (operative request, audit, unreasonable superior, authority to carry out an order) and a confidential **reception exercise** (Jake as Deputy Diplomatic Liaison; Vi pursuing an intelligence-sharing safeguards consultation; Charlie's sculpture). Debrief; extra paperwork. |
+| **Court Structure & Departments (COS-060)** | Ilsa Marrow | Advisers: influence vs authority; departmental boundaries; informant risk; independent review; Jake's answers praised. |
+| **Ward orientation walk (13:15)** | Unnamed guide | Training containment wards; Jake's analysis (callback 166). In progress. |

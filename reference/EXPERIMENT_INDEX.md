@@ -1053,3 +1053,93 @@ Location: Academy common room
 Question: Can a fully causally consistent illusion of his human self (door, sight, sound, weight, shadows, touch) play chess and shake hands?
 Result: Nobody noticed. The puppet played and the handshake redirected her own grip force back to her. The analysis continues at the export end.
 Tags: #causal #illusion #chess #duck
+
+## EXP-ASC-0111 — The Second Jug: pleasure buffer handed over through an interface
+Start: TX-ASC-20261108-001 canons/ASCENDANT/transcripts/sessions/2026-11-08/TX-ASC-20261108-001/shard-002_messages-0100-0176.md msg 0114 — "It does seem like a good use *I smile, falling into a steady rhythm, o"
+End:   TX-ASC-20261108-001 canons/ASCENDANT/transcripts/sessions/2026-11-08/TX-ASC-20261108-001/shard-002_messages-0100-0176.md msg 0133 — "As their kiss deepened, Vi's hand slid to the back of Phill's neck, ho"
+Kind: experiment · Status: completed · Who: Phill, Umbra
+Location: Room 217, Academy residence (private)
+Question: Can the agreed sensation buffer be given to Umbra to control directly?
+Result: He built the loop and gave her an [Interface Without Assimilation] to it; she set the level herself and named the pool "the Second Jug". Private details are not recorded (`00j`). Related: EXP-ASC-0105, EXP-ASC-0106.
+Tags: #sensation #interface #umbra #consent
+
+## EXP-ASC-0112 — De-egging Jake Thayne by causal surgery
+Start: TX-ASC-20261108-001 canons/ASCENDANT/transcripts/sessions/2026-11-08/TX-ASC-20261108-001/shard-002_messages-0100-0176.md msg 0156 — "*I carefully look at the connections that had been formed during his t"
+End:   TX-ASC-20261108-001 canons/ASCENDANT/transcripts/sessions/2026-11-08/TX-ASC-20261108-001/shard-002_messages-0100-0176.md msg 0159 — "The final cuts were precise.One by one, the dependencies requiring Jak"
+Kind: experiment · Status: completed · Who: Phill, Jake Thayne, Artemis, Villy (observing)
+Location: Artemis's Divine Realm house
+Question: Can the egg state be removed while keeping its history and Jake's identity intact?
+Result: He severed only the dependencies keeping the egg state active; the transformation's history stays in Jake's Records; the preserved embodiment became active; Villy's bond resolved normally; no title shown. Related: EXP-ASC-0096.
+Tags: #causal #identity #jake #villy #artemis
+
+## EXP-ASC-0113 — Delegated shadow control for Bram
+Start: TX-ASC-20261108-002 canons/ASCENDANT/transcripts/sessions/2026-11-08/TX-ASC-20261108-002/shard-001_messages-0001-0128.md msg 0030 — "Sure thing Bram, that's fine. Each one can independently follow instru"
+End:   TX-ASC-20261108-002 canons/ASCENDANT/transcripts/sessions/2026-11-08/TX-ASC-20261108-002/shard-001_messages-0001-0128.md msg 0037 — "Bram followed the disconnected shadow with his eyes as it resumed work"
+Kind: demonstration · Status: completed · Who: Phill, Bram, Mara
+Location: Academy main kitchen
+Question: Can someone else command Phill's shadows without access to Phill?
+Result: Through [Interface Without Assimilation] Bram commands 4 persistent shadows, can dismiss or disconnect them (Phill reconnects), and has no contact with Phill; the shadows flag his mistakes.
+Tags: #interface #shadows #kitchen #bram
+
+## EXP-ASC-0114 — Professor Phill Quack causal illusion at breakfast
+Start: TX-ASC-20261108-002 canons/ASCENDANT/transcripts/sessions/2026-11-08/TX-ASC-20261108-002/shard-001_messages-0001-0128.md msg 0114 — "*I decide to flex my cognitive muscles again and build a professor Phi"
+End:   TX-ASC-20261108-002 canons/ASCENDANT/transcripts/sessions/2026-11-08/TX-ASC-20261108-002/shard-001_messages-0001-0128.md msg 0124 — "*I wait until Charlie is back at the table* You alright mate? *I make "
+Kind: demonstration · Status: completed · Who: Phill (operating), Charlie, strategy-club trainee
+Location: Academy dining hall
+Question: Can he run the duck as an illusion in public while eating as Jake?
+Result: The duck waddled in, ate, nodded to Charlie, shook his hand with a wing, declined a money bet and agreed a chess match; nobody suspected. Related: EXP-ASC-0110.
+Tags: #causal #illusion #duck
+
+## EXP-ASC-0115 — Court Etiquette paired role exercises
+Start: TX-ASC-20261108-003 canons/ASCENDANT/transcripts/sessions/2026-11-08/TX-ASC-20261108-003/shard-001_messages-0001-0055.md msg 0022 — "I want Eli *I grin* I want to see what happens when you and Charlie ar"
+End:   TX-ASC-20261108-004 canons/ASCENDANT/transcripts/sessions/2026-11-08/TX-ASC-20261108-004/shard-001_messages-0001-0059.md msg 0016 — "Vi stares at the back of Phill's head.Her mouth opens slightly.Closes."
+Kind: assessment · Status: completed · Who: Phill, Eli, Vi, Charlie; Instructor Maerith
+Location: Court Etiquette classroom
+Question: How do trainees handle authority, audits and orders in role?
+Result: Auditor scenario, cornering an unreasonable superior, refusing an unauthorised order while reporting the restriction; Vi hooked by a ward-breaking question Phill had already solved.
+Tags: #etiquette #authority #audit #maerith
+
+## EXP-ASC-0116 — Diplomatic reception confidential exercise
+Start: TX-ASC-20261108-004 canons/ASCENDANT/transcripts/sessions/2026-11-08/TX-ASC-20261108-004/shard-001_messages-0001-0059.md msg 0017 — "Yes darling *I smile and go collect my instructions*"
+End:   TX-ASC-20261108-005 canons/ASCENDANT/transcripts/sessions/2026-11-08/TX-ASC-20261108-005/shard-001_messages-0001-0070.md msg 0037 — "Vi looks down at the post-it.Then up at Phill.For a moment, her expres"
+Kind: simulation · Status: completed · Who: Phill (Deputy Diplomatic Liaison), Vi, Charlie, Eli; exercise roles Lady Serane, Lady Maris, Envoy Halren
+Location: Court Etiquette classroom (simulated reception)
+Question: Can trainees pursue confidential objectives at a formal reception without causing an incident?
+Result: Phill surfaced and routed the delegation's grievance to a formal consultation; Charlie's concealed-compartment sculpture was moved to a separate unveiling after inspection; debrief with Maerith.
+Tags: #diplomacy #etiquette #simulation
+
+## EXP-ASC-0117 — Causal replay of a cheek-lick sensation
+Start: TX-ASC-20261108-005 canons/ASCENDANT/transcripts/sessions/2026-11-08/TX-ASC-20261108-005/shard-001_messages-0001-0070.md msg 0046 — "*as marrow turns around, I lean over to vi, and lick her cheek quickly"
+End:   TX-ASC-20261108-005 canons/ASCENDANT/transcripts/sessions/2026-11-08/TX-ASC-20261108-005/shard-001_messages-0001-0070.md msg 0052 — "*i write on the back: 'Cease fire accepted' and pass it back*"
+Kind: experiment · Status: completed · Who: Phill, Vi
+Location: COS-060 classroom
+Question: Can a felt sensation be cloned and replayed later without contact?
+Result: He replayed the sensation twice after Marrow turned away; Vi called a ceasefire at three. Related: EXP-ASC-0105.
+Tags: #sensation #causal #prank #umbra
+
+## EXP-ASC-0118 — Vex Act-As spoof and admin audit
+Start: TX-ASC-20261108-006 canons/ASCENDANT/transcripts/sessions/2026-11-08/TX-ASC-20261108-006/shard-001_messages-0001-0063.md msg 0012 — "*i open up my Vex admin panel and, without anyone being able to see wh"
+End:   TX-ASC-20261108-006 canons/ASCENDANT/transcripts/sessions/2026-11-08/TX-ASC-20261108-006/shard-001_messages-0001-0063.md msg 0045 — "Charlie listens, and some of the mischief leaves his expression.Charli"
+Kind: demonstration · Status: completed · Who: Phill, Charlie, Seris Veyra
+Location: Academy dining hall / Vex
+Question: What does an admin Act-As message look like to users and in the logs?
+Result: Charlie's history showed the @everyone message; the admin log records it as an Act-As by Phill; logs can't be deleted, redaction needs two admins to reverse; Seris given the Auditor role and requesting a domain handover.
+Tags: #vex #admin #audit #seris
+
+## EXP-ASC-0119 — Training-ward analysis on the orientation walk
+Start: TX-ASC-20261108-006 canons/ASCENDANT/transcripts/sessions/2026-11-08/TX-ASC-20261108-006/shard-001_messages-0001-0063.md msg 0056 — "Can I break it?"
+End:   TX-ASC-20261108-006 canons/ASCENDANT/transcripts/sessions/2026-11-08/TX-ASC-20261108-006/shard-001_messages-0001-0063.md msg 0063 — "The guide opens his mouth to answer.Then stops.His eyes move towards t"
+Kind: assessment · Status: ongoing · Who: Phill, the orientation guide, Charlie, Vi, Eli
+Location: Academy containment wards
+Question: How robust are the Academy's training containment wards?
+Result: About 10 weaknesses identified; the containment would collapse before the anchors are damaged; energy pulses about 300 times a second; the conductive-stick question is unanswered at the export end. Related: EXP-ASC-0099.
+Tags: #wards #academy #analysis
+
+## EXP-ASC-0120 — Vex emergency "arrive regardless" delivery (proposed)
+Start: TX-ASC-20261108-006 canons/ASCENDANT/transcripts/sessions/2026-11-08/TX-ASC-20261108-006/shard-001_messages-0001-0063.md msg 0052 — "Vex can only exist because of me. It would outlive me, and isn't depen"
+End:   TX-ASC-20261108-006 canons/ASCENDANT/transcripts/sessions/2026-11-08/TX-ASC-20261108-006/shard-001_messages-0001-0063.md msg 0055 — "Vi's expression brightens immediately.Vi: 'Oh, now that's interesting."
+Kind: proposal · Status: proposed · Who: Phill, Umbra
+Location: Academy (walking to the orientation)
+Question: Could Vex messages be forced through to an unconscious or trapped operative?
+Result: An optional emergency mode is proposed; Umbra prefers opt-in; not built.
+Tags: #vex #proposal #court

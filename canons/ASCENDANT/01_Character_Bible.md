@@ -1634,3 +1634,14 @@ Sources: `TX-ASC-20261107-001`–`-005` (owner export, 447 msgs; callbacks 159�
 - **Caleb:** dry, rigorous and fond; gave a precise character reference for Umbra; calls Phill a brother.
 - **New NPCs (unnamed):** the **senior trainee**, the Academy strategy club's strongest player (regional tournament winner), lost to the duck and then to puppet Jake; three strategy-club trainees; the **corridor trainee** who attended the quack lecture and knows the duck as "Professor Phill".
 - **Knowledge boundaries:** that trainee (and anyone they tell) knows a hat-wearing duck called "Phill" visits with Vi and Eli. Nobody links it to Jake. The common room thinks Jake (a puppet) played the senior trainee. The private evening is known only to Phill and Umbra.
+
+## 8 November — ALT-SYNC-20261108-099
+Sources: `TX-ASC-20261108-001`–`-006` (owner export, 551 msgs; callbacks 163–166; `EXP-ASC-0111`–`0120`).
+- **Instructor Maerith** (new): teaches Court Etiquette; reserved and precise; rewards students who defend considered positions; dryly tolerant of party blowers.
+- **Mara** (new): a cook in Bram's kitchen, in charge of the pasty batches.
+- **Exercise roles (not real people):** Lady Serane, Envoy Halren (visiting delegation), Lady Maris (Senior Diplomatic Liaison), a ceremonial official.
+- **Umbra:** came up with "Shadelet"; Phill's spelling "Shadelette" is his alone. She calls him "Troublebug"; he calls her "my little moon". Visual lock: short messy black pixie cut, amber-gold eyes, slate-grey skin, 170 cm.
+- **Jake Thayne:** restored and himself; mortified by Artemis's photos (consented); wants to play the duck at chess. Charlie isn't a ward specialist (owner).
+- **Villy:** considered a "multiversal Jake hunt" and asked Phill first; values having been told Jake was safe before anything else.
+- **Seris Veyra:** now holds the Vex **Auditor** role for the CoS Academy domain; asked for a domain handover; knows Phill sent the Act-As fox.
+- **Knowledge boundaries:** Bram thinks the shadows need daily refreshing (white lie) and knows Jake can make persistent shadows. Vi knows how Vex messages are delivered (causal and relational, keyed to the recipient). Academy chat users saw a fox @everyone "from Charlie"; only Seris (and the four) know Phill sent it.

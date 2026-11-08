@@ -264,3 +264,6 @@ Cover-layer facts from the owner-designated canonical transcript, in story order
 
 ## ALT-SYNC-20261107-098 — evening
 - The common room watched "Jake" (actually a causal puppet) beat the strategy club's senior trainee; he told her he works in the kitchens and is open to a correspondence game. The duck "Professor Phill" is publicly unconnected to Jake. Umbra's insignia of favour is kept cased while he plays the ordinary recruit.
+
+## ALT-SYNC-20261108-099
+- Combat-experience block **reinstated**. Publicly: excellent in Court Etiquette (reception exercise; party blower; two-second reports); the Academy chat saw the fox "from Charlie". Seris knows the truth. Bram's kitchen relies on "Jake's" persistent shadows.

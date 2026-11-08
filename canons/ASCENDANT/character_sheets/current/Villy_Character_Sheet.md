@@ -66,3 +66,6 @@ Phill discarded the first generated Villy arrival; the corrected replay controls
 
 ## ALT-SYNC-20261106-096 — Sir Eggward and the tennis ball
 - Sensed his True-Chosen alive but unlocatable while Jake was an egg. Hosted Phill in his private chamber in the Order (an avatar, personally present). Demonstrated slow, fast and constrained dragon transformations. Took part in the tennis-ball test (the broad cut held; he was compelled-arm tested and bonked). Introduced Viridia. Promised Phill a bottle of his personal blend.
+
+## ALT-SYNC-20261108-099
+- Attended Jake's restoration at Artemis's house by her bounded invitation; his bond resolved normally. In the group chat he thinks a judge-hatted chess duck "has ambition".

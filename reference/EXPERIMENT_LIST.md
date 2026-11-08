@@ -116,5 +116,15 @@
 | EXP-ASC-0108 | Quack-only lecture on intent and explicit meaning | demonstration | completed | Phill (as "the Professor"), a trainee, Umbra, Caleb | TX-ASC-20261107-004 #0032 |
 | EXP-ASC-0109 | Duck chess versus the strategy club | demonstration | completed | Phill (duck), four trainees incl. the strategy club's senior trainee, Umbra, Caleb | TX-ASC-20261107-004 #0080 |
 | EXP-ASC-0110 | Causal puppet "Jake" at the chessboard | demonstration | completed | Phill (duck, operating), puppet Jake, the senior trainee, Umbra, Caleb | TX-ASC-20261107-005 #0024 |
+| EXP-ASC-0111 | The Second Jug: pleasure buffer handed over through an interface | experiment | completed | Phill, Umbra | TX-ASC-20261108-001 #0114 |
+| EXP-ASC-0112 | De-egging Jake Thayne by causal surgery | experiment | completed | Phill, Jake Thayne, Artemis, Villy (observing) | TX-ASC-20261108-001 #0156 |
+| EXP-ASC-0113 | Delegated shadow control for Bram | demonstration | completed | Phill, Bram, Mara | TX-ASC-20261108-002 #0030 |
+| EXP-ASC-0114 | Professor Phill Quack causal illusion at breakfast | demonstration | completed | Phill (operating), Charlie, strategy-club trainee | TX-ASC-20261108-002 #0114 |
+| EXP-ASC-0115 | Court Etiquette paired role exercises | assessment | completed | Phill, Eli, Vi, Charlie; Instructor Maerith | TX-ASC-20261108-003 #0022 |
+| EXP-ASC-0116 | Diplomatic reception confidential exercise | simulation | completed | Phill (Deputy Diplomatic Liaison), Vi, Charlie, Eli; exercise roles Lady Serane, Lady Maris, Envoy Halren | TX-ASC-20261108-004 #0017 |
+| EXP-ASC-0117 | Causal replay of a cheek-lick sensation | experiment | completed | Phill, Vi | TX-ASC-20261108-005 #0046 |
+| EXP-ASC-0118 | Vex Act-As spoof and admin audit | demonstration | completed | Phill, Charlie, Seris Veyra | TX-ASC-20261108-006 #0012 |
+| EXP-ASC-0119 | Training-ward analysis on the orientation walk | assessment | ongoing | Phill, the orientation guide, Charlie, Vi, Eli | TX-ASC-20261108-006 #0056 |
+| EXP-ASC-0120 | Vex emergency "arrive regardless" delivery (proposed) | proposal | proposed | Phill, Umbra | TX-ASC-20261108-006 #0052 |
 
-110 entries.
+120 entries.

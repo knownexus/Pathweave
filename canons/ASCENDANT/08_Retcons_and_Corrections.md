@@ -468,3 +468,13 @@ Portrayal corrections the owner issued in play; the corrected version is control
 - **Odyssey Suit reaction (owner, `-001` msg 0031):** re-grounded against the transcript; her concern is the Court treating his years as owed, not surprise at his plan.
 - **Exporter contamination:** `-004` msgs 0042/0045/0048/0051/0054/0057 are stray copies of `TX-ASC-20261106-005` user messages and carry no events.
 - **Intimacy pacing (owner, `-001` msgs 0112–0133):** skipped or summarised scenes are superseded per `control/00j`.
+
+## Corrections — ALT-SYNC-20261108-099
+- **Contamination:** `TX-ASC-20261108-001` msgs 0005/0008/0011/0014 are unrelated messages from another conversation; they carry no events and their content is not recorded.
+- **Umbra's appearance (owner, `-002` msg 0080):** short messy black pixie cut per the visual lock; narration giving her longer hair is superseded.
+- **Shadelette (owner, `-001` msg 0053):** Umbra coined "Shadelet"; "Shadelette" is Phill's spelling, reserved for him.
+- **Art on the dorm floor (owner, `-001` msg 0029):** Nessa (Art) is in Room 224 on the same floor; only Phill and Art know.
+- **Knowledge (owner, `-001` msg 0164):** Artemis has no knowledge of what Phill learned with Villy.
+- **Charlie's ward expertise (owner, `-006` msg 0061):** he isn't a ward specialist.
+- **Vex privacy (owner, `-006` msg 0030):** Vex chat isn't visible to others unless shared.
+- **Restriction:** the SYNC097 "restriction off" ruling is superseded from `-002` msg 0020, when Phill reinstated his combat-experience block.

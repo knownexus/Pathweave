@@ -988,3 +988,10 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 - **Phill & Umbra:** a private, consensual Mistress/servant evening in her Shadow Realm (details private by mutual agreement). She gave him her **insignia of favour**. "Mine" / "Yours… and you, my darling, are mine." She'll ask rather than legislate. Affection with Phill as a duck ("emotional support duck"). She worries for him without making his choices.
 - **Phill & Caleb:** explicitly brothers; plans for drinks with Jake.
 - **Phill & Bram and the kitchen staff:** warm; the pasty recipe was entrusted to them.
+
+## Currentization — ALT-SYNC-20261108-099
+- **Phill & Umbra:** a night together and a private morning (the Second Jug, under her control); "squeeze me when you're stressed" works both ways; playful sparring in class (the cheek-lick ceasefire, "— Vi ♡").
+- **Phill & Art:** their private dynamic and 24/7 agreement continue ("good girl" / "Yes, sir"); publicly strangers (Nessa).
+- **Phill & Jake Thayne / Villy:** trust confirmed through the restoration; Villy grateful Phill put Jake's safety first.
+- **Phill & Seris:** honest admin dealings; she's trusted with the audit role.
+- **Phill & Bram:** trusted collaborator; Bram enjoys being corrected by the shadows.
