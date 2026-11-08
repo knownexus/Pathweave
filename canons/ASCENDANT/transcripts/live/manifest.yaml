@@ -3,16 +3,16 @@
 schema: pathweave-live-capture-manifest/v2
 canon: ASCENDANT
 capture_root: canons/ASCENDANT/transcripts/live/captures
-next_sequence: 107
-total_captures: 70
-total_messages: 1160
+next_sequence: 108
+total_captures: 71
+total_messages: 1173
 last_capture:
-  id: CAP-ASC-20261108-000106
-  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261108-000106.md
-  sha256: fb1019336bc31f5389153794ba05768d656bd86ad3987a92ef5e490f3a2af9a0
-  message_count: 11
+  id: CAP-ASC-20261108-000107
+  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261108-000107.md
+  sha256: 33d802b65b5b986cf3dbf54482327e2b57e45809468732922d7ca3cfefb7e0be
+  message_count: 13
   overlap_with_previous: 0
 last_message:
   role: USER
-  starts: "*I turn to vi with a smile* On?"
-  ends: "*I turn to vi with a smile* On?"
+  starts: "Yes my love *I follow the guide* Where next sir? And do we have time for tea and biscuits?"
+  ends: "Yes my love *I follow the guide* Where next sir? And do we have time for tea and biscuits?"
