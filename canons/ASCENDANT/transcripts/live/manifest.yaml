@@ -3,16 +3,16 @@
 schema: pathweave-live-capture-manifest/v2
 canon: ASCENDANT
 capture_root: canons/ASCENDANT/transcripts/live/captures
-next_sequence: 99
-total_captures: 62
-total_messages: 1055
+next_sequence: 100
+total_captures: 63
+total_messages: 1069
 last_capture:
-  id: CAP-ASC-20261108-000098
-  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261108-000098.md
-  sha256: 57d3f334da14c213b69ebdbce1aa2eec17b6d3ddde8a5393efef902eb69befae
-  message_count: 19
+  id: CAP-ASC-20261108-000099
+  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261108-000099.md
+  sha256: 4cfdfb0c4fb6fd515781f319a45bc3c81821edfbc1b0b5b658d99bf2708d86c5
+  message_count: 15
   overlap_with_previous: 1
 last_message:
   role: USER
-  starts: "Dosa this one have weapons?"
-  ends: "Dosa this one have weapons?"
+  starts: "In my defense love, strength is my dump stat"
+  ends: "In my defense love, strength is my dump stat"
