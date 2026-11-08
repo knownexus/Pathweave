@@ -3,16 +3,16 @@
 schema: pathweave-live-capture-manifest/v2
 canon: ASCENDANT
 capture_root: canons/ASCENDANT/transcripts/live/captures
-next_sequence: 100
-total_captures: 63
-total_messages: 1069
+next_sequence: 101
+total_captures: 64
+total_messages: 1083
 last_capture:
-  id: CAP-ASC-20261108-000099
-  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261108-000099.md
-  sha256: 4cfdfb0c4fb6fd515781f319a45bc3c81821edfbc1b0b5b658d99bf2708d86c5
+  id: CAP-ASC-20261108-000100
+  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261108-000100.md
+  sha256: f865dced59041850da9ddb23c67f613241b7585861d07d914688676ef10b5090
   message_count: 15
   overlap_with_previous: 1
 last_message:
   role: USER
-  starts: "In my defense love, strength is my dump stat"
-  ends: "In my defense love, strength is my dump stat"
+  starts: "It's all physics Unfortunately my body wasn't willing to cooperate, otherwise I might have gotten closer to the center"
+  ends: "It's all physics Unfortunately my body wasn't willing to cooperate, otherwise I might have gotten closer to the center"
