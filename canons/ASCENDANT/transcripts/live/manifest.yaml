@@ -3,16 +3,16 @@
 schema: pathweave-live-capture-manifest/v2
 canon: ASCENDANT
 capture_root: canons/ASCENDANT/transcripts/live/captures
-next_sequence: 96
-total_captures: 59
-total_messages: 1009
+next_sequence: 97
+total_captures: 60
+total_messages: 1023
 last_capture:
-  id: CAP-ASC-20261108-000095
-  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261108-000095.md
-  sha256: 74bb254c491d70d67611bab681abcf21053286633051f42b53367ff008f5a36c
+  id: CAP-ASC-20261108-000096
+  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261108-000096.md
+  sha256: 437efc6581b058c132d8582ebce6b289fdc2f501710fbf910973e2ace963337a
   message_count: 15
   overlap_with_previous: 1
 last_message:
   role: USER
-  starts: "Is the goal to not be detected, or to not raise the alarm? If I knock them both out, no alarm"
-  ends: "Is the goal to not be detected, or to not raise the alarm? If I knock them both out, no alarm"
+  starts: "*i took it*"
+  ends: "*i took it*"
