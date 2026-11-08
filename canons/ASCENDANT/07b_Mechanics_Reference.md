@@ -895,7 +895,11 @@ Source: `TX-ASC-20261101-004`, `-008`, `TX-ASC-20261102-011`; stat consequences 
 - A valid relationship to a continuing identity, an active body/location, the ability to resolve that identity into its active manifestation, and an authorised communication/navigation path to it are **separate questions**. A route from a familiar name/form to a location may fail when the manifestation attribution changes without the underlying bond failing. This is a **consistent working explanation** of the observed True-Chosen anomaly, **not** an established readout of the inner workings of Villy's divine bond or a universal rule that shapeshifting disables Chosen tracking.
 - Do not silently upgrade a Truesoul/Records link into automatic perception, telepathy, remote control, coordinates, physical access or permission; follow File 07a.
 
-### Restoring the same individual — proposed methods, not yet executed on Charlie
+### Restoring the same individual — **executed by causal surgery at `ALT-SYNC-20261108-099`** (`TX-ASC-20261108-001` msgs 0156–0159, `EXP-ASC-0112`)
+
+**Outcome:** with Artemis present and Villy observing (bounded entry granted by Artemis), Phill used method 1: he severed only the dependencies keeping the egg state active. The transformation's history remains in Jake's Records, his identity and attribution were untouched, and the preserved embodiment became his active manifestation. Villy's True-Chosen bond resolved normally again. **No System title is shown** (owner: unknown yet). The proposals below are kept as written.
+
+#### Original proposals (pre-restoration)
 
 **Transcript provenance (`ALT-SYNC-20261106-096`):** the egg experiment and the Villy analysis are now in exact export packages `TX-ASC-20261106-002`–`-004` (callbacks 154–156). Charlie explicitly consented to a temporary egg state and restoration the next morning; Phill retains his original-state reference and causal-state copy. In the current live scene Charlie is **still** a phoenix egg; no restoration, new title, or further physical effect has yet been established.
 

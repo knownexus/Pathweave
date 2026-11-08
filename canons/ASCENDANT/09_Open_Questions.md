@@ -219,10 +219,14 @@ Like Section 2, this is **not a question Phill can answer**. It is a documented 
 
 ## Open questions — ALT-SYNC-20261106-096
 - ~~Did Phill re-apply his Academy memory/skill restriction?~~ **Owner (`ALT-SYNC-20261106-097`): no.** It is still off.
-- Does Jake Thayne receive a System title for the egg experience? **Owner (`ALT-SYNC-20261106-097`): not known yet**; decide at or after the restoration.
+- Does Jake Thayne receive a System title for the egg experience? **Owner (`ALT-SYNC-20261106-097`): not known yet**; decide at or after the restoration. *(Restoration done at `ALT-SYNC-20261108-099`; no title shown on page; still open.)*
 - ~~Where is the tennis ball now, and will Phill restore its broad severance?~~ **Owner (`ALT-SYNC-20261106-097`):** it keeps the broad `Ball → influenced by Vilastramoz` severance and **is still with Viridia**.
 - Does Eli actually pay Charlie the 15M? **Owner (`ALT-SYNC-20261106-097`): not yet.** The contract stands unpaid.
 
 ## Open questions — ALT-SYNC-20261107-098
 - How long does Phill stay a duck tonight, and does "Professor Phill" get noticed by staff?
 - When, and in what form, does Umbra use the reserved wish?
+
+## Open questions — ALT-SYNC-20261108-099
+- What does the guide conclude about the conductive stick, and does Phill demonstrate it?
+- Does the Court or the Academy take ownership of the CoS Academy Vex domain?

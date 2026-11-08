@@ -111,3 +111,6 @@ Apply the current Character Bible and Relationship Map identity/relationship loc
 ## Current state — ALT-SYNC-20261106-096
 - **Temporarily a phoenix egg ("Sir Eggward Thayne")** by consent, in Artemis's care until tomorrow morning. Phill holds his full scan and causal state for restoration. Records and Truesoul continuity persist; Villy's bond reports him alive but can't locate him. No memories of the egg period expected. See `07b` identity/manifestation section and callback 155.
 - Paid Phill 200M Credits; holds Eli's 15M "inconvenience Jake" contract (unpaid).
+
+## Restored — ALT-SYNC-20261108-099
+- **No longer an egg.** Restored on the morning of 8 Nov by Phill's causal surgery at Artemis's (Villy present). The egg period is in his Records; he has no memory of it; Villy's bond is normal; no title shown (owner: unknown yet). He has seen Artemis's photos and Phill has a copy (Jake agreed).

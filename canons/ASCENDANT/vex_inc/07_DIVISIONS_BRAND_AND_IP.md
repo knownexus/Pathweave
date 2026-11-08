@@ -16,6 +16,12 @@ Status: **active internal division of Vex Inc**.
 
 Existing obligations/roles survive restructuring. Vex-chat's communication privacy/visibility rules remain governed by the project/system canon; incorporation does not make DMs visible to corporate personnel who were not participants.
 
+**Architecture and admin (on page, `ALT-SYNC-20261108-099`, `TX-ASC-20261108-006` msgs 0024–0055):**
+- **Delivery:** messages are end-to-end encrypted and delivered through causal and relational connections keyed to the recipient. Interception would mean interfering with the recipient's own experience. They can't be conventionally jammed, only bypassed by Phill (with his Transcendent skill) or by authority sealing off everything around the user.
+- **Dependence on Phill:** Vex would outlive Phill but couldn't be updated without that skill. Messages arrive and wait to be viewed; an opt-in emergency mode is proposed.
+- **Admin:** domain admins manage rules, groups, announcements and timetables, with full moderation and domain deletion. An **Act-As** debug function exists and is logged as `[admin-X] : {Act-As - [Y]} -> target`. Logs can't be deleted, only archived. Any admin can redact; un-redacting needs two admins. The **Auditor** role is scoped to a domain's logs (metadata only).
+- **The CoS Academy domain** is administered by Phill personally. Seris Veyra holds Auditor and has asked for a handover.
+
 ## Product lines (not divisions)
 
 ### Vex courier service (courier snakes) — recorded `ALT-SYNC-20261104-090`

@@ -84,3 +84,6 @@ Source key (all paths under `canons/ASCENDANT/`): **UE** = `reference/Court_of_S
 
 ## 10. Three Shadows lecture — ALT-SYNC-20261104-089
 - Entered alone, sat several rows back and off to the side; Fragment B. Answered once from the back in a **slightly deeper voice** (the organisation failed: a report is not a shared understanding). Did not approach or look towards the four; Vi, Charlie and Eli paid her no special attention. Not present at the baselines, pond or fitting (`TX-ASC-20261104-001` msgs 0002, 0006, 0010).
+
+## 11. Second day — ALT-SYNC-20261108-099
+- Room 224 is on the same floor as the four. Phill visited her in private in the morning (she told him about her first day; their private dynamic continues). In the corridor she greeted him as "Jake… from admissions". She hasn't yet heard of "Professor Phill Quack".

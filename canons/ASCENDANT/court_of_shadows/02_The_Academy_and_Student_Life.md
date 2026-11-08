@@ -70,3 +70,8 @@ The Academy kitchen supervisor introduced himself as **Bram**. Phill (cover Jake
 - **Kitchen:** after Phill's lesson, the pasty (his home-town recipe) will go on the lunch menu once the staff can make it consistently.
 - **Strategy club:** meets twice a week; its senior trainee is the Academy's strongest player. "Professor Duck" (Phill) beat four members and agreed to teach.
 - **"Professor Phill":** a hat-wearing duck seen with Vi and Eli, who gave a quack-only lecture in a residence corridor.
+
+## 8 November — ALT-SYNC-20261108-099
+- **Kitchen:** Bram commands 4 of Jake's persistent shadows (via interface); the pasties are on the menu (Mara).
+- **Vex:** the CoS Academy domain is administered by Phill; Seris holds the Auditor role and is drafting a handover; the @everyone "Ambassador Wiggles" fox incident (Brynn and Tessa replied).
+- **Training containment wards:** basic designs meant for accidents, not intrusion (Jake's assessment).

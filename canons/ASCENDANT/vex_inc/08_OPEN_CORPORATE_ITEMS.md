@@ -102,3 +102,7 @@ Phill established a future personal choice conversation with the conscious Syste
 ## Order of the Malefic Viper leads — ALT-SYNC-20261106-096
 - **Waterpark** interest from Viridia (Hall Master): Phill referred her to marketing (Mira) and commercial (Eve). Not quoted.
 - **Ward-design teaching** for the Order: Phill personally (whether through Vex is not established); his designs remain proprietary.
+
+## Vex-Chat items — ALT-SYNC-20261108-099
+- **CoS Academy domain handover** to the Academy (Seris drafting the proposal; separate permissions recommended). Whether the domain belongs to the Court or the Academy is not settled.
+- **Court operative comms** on Vex (idea) and the opt-in **emergency delivery mode** (proposed).

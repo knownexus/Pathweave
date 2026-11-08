@@ -9,10 +9,10 @@
 ## Ledger Metadata
 - Branch ID: `ASCENDANT` (legacy ID: `ALT`)
 - Parent fork: ROOT (legacy `MAIN`) at `CP-20261002-004 / SYNC-20261002-003`
-- Last checkpoint ID: `ALT-CP-20261107-039`
+- Last checkpoint ID: `ALT-CP-20261108-040`
 - Last successful **complete** safe-canon sync ID: `ALT-SYNC-20261022-033`
-- Latest sync attempt: `ALT-SYNC-20261107-098` (`PARTIAL — owner export TX-ASC-20261107-001–-005 indexed and merged; GAP-ASC-20261103-001 and older unresolved work remain`)
-- Next checkpoint sequence: `040`
+- Latest sync attempt: `ALT-SYNC-20261108-099` (`PARTIAL — owner export TX-ASC-20261108-001–-006 indexed and merged; GAP-ASC-20261103-001 and older unresolved work remain`)
+- Next checkpoint sequence: `041`
 - Pending/PARTIAL ASCENDANT checkpoints: `1` (`ALT-CP-20261031-031`)
 - Pending named coverage-repair items tracked here: `10`
 - Pending named coverage repairs: `ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVERAGE-REPAIR-20261007-002`, `ALT-COVERAGE-REPAIR-20261011-005`, `ALT-COVERAGE-REPAIR-20261018-010`, `ALT-COVERAGE-REPAIR-20261018-011`, `ALT-COVERAGE-REPAIR-20261018-012`, `ALT-COVERAGE-REPAIR-20261019-013`, `ALT-COVERAGE-REPAIR-20261019-014`, `ALT-COVERAGE-REPAIR-20261021-015`, `ALT-COVERAGE-REPAIR-20261022-016`.
@@ -121,4 +121,13 @@ The older pending coverage repairs `ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVE
 
 ## ALT-SYNC-20261107-098 — Owner export: pastries, Shadow Realm, Professor Duck
 **Status:** PARTIAL (all safe known facts merged; older items remain). **Targets updated:** `00_CURRENT_STATE.md`, `01_Character_Bible.md`, `03_Relationship_Map.md`, `04_Timeline.md`, `05_Open_Threads_and_Unfinished_Business.md`, `08_Retcons_and_Corrections.md`, `09_Open_Questions.md`, `character_sheets/covers/Jake_cover_of_Phill.md`, `court_of_shadows/02_The_Academy_and_Student_Life.md`, `reference/Phill_Crafting_Projects.md`, callbacks `159`–`162`, repo `reference/EXPERIMENT_INDEX.md` (+ CI-built list), `transcripts/packages.yaml`. **Still open:** `GAP-ASC-20261103-001`, older coverage repairs, `ALT-CP-20261031-031` provenance, the currentization bonus question. Semantic-index backlog: zero.
+
+## ALT-INDEX-20261108-001 — Night with Umbra; Jake restored; Art; Bram's shadows; Etiquette and Structure classes; Vex fox; ward walk
+**Status:** MERGED at `ALT-SYNC-20261108-099`. **Evidence:** owner export "Pathweave Status Check" (6 parts, 551 msgs; packaged by CI at `a7a305c`) → `TX-ASC-20261108-001` (176, 2 shards), `-002` (128), `-003` (55), `-004` (59), `-005` (70), `-006` (63); callbacks `163`–`166`; experiments `EXP-ASC-0111`–`0120`. Continuous from `[[start]]` at the CP039 endpoint. **No on-page fight.** **Contamination:** `-001` msgs 0005, 0008, 0011, 0014 are unrelated messages from another conversation; ignored and not recorded; packages unmodified. Adult content is recorded at relationship level only (`00j`). Does not repair `GAP-ASC-20261103-001`.
+
+## ALT-CP-20261108-040 — Ward orientation walk
+**Status:** MERGED by `ALT-SYNC-20261108-099`. Endpoint: `TX-ASC-20261108-006` msg 0063 (the guide begins reasoning about the conductive stick).
+
+## ALT-SYNC-20261108-099 — Owner export: Jake restored, classes, Vex fox, wards
+**Status:** PARTIAL (all safe known facts merged; older items remain). **Targets updated:** `00_CURRENT_STATE.md`, `01_Character_Bible.md`, `03_Relationship_Map.md`, `04_Timeline.md`, `05_Open_Threads_and_Unfinished_Business.md`, `07b_Mechanics_Reference.md` (restoration executed), `08_Retcons_and_Corrections.md`, `09_Open_Questions.md`, character sheets (Jake Thayne, Artemis, Villy), covers (Jake, Nessa), `court_of_shadows/02_…` and `03_…`, `vex_inc/07_…` and `08_…`, `reference/Phill_Crafting_Projects.md`, callbacks `163`–`166`, repo `reference/EXPERIMENT_INDEX.md` (+ list), `transcripts/packages.yaml`. **Still open:** `GAP-ASC-20261103-001`, older coverage repairs, `ALT-CP-20261031-031` provenance, the currentization bonus question, Jake's title. Semantic-index backlog: zero.
 

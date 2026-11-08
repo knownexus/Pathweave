@@ -873,7 +873,7 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 
 ## Open threads — ALT-SYNC-20261106-096
 - ~~**Immediate:** choose and teach the cooking lesson~~ *(done, `ALT-SYNC-20261107-098`)*.
-- **Sir Eggward:** restore Charlie (Jake Thayne) tomorrow morning at Artemis's, with Artemis present (warn her first). Methods per `07b` (causal surgery preferred). Then: Villy wants to verify the True-Chosen bond comes back intact; Artemis's greeting secret; photos private unless Charlie approves; Eli means to ask about them "repeatedly"; a possible System title.
+- ~~**Sir Eggward:**~~ **Done (`ALT-SYNC-20261108-099`): Jake restored by causal surgery; bond normal; no title shown.** Original: restore Charlie (Jake Thayne) tomorrow morning at Artemis's, with Artemis present (warn her first). Methods per `07b` (causal surgery preferred). Then: Villy wants to verify the True-Chosen bond comes back intact; Artemis's greeting secret; photos private unless Charlie approves; Eli means to ask about them "repeatedly"; a possible System title.
 - **Credits:** Charlie paid Phill 200M; Phill paid Caleb 100M (Charlie mustn't find out). Eli's 15M contract with Charlie to inconvenience Jake is **not yet paid** (owner, `ALT-SYNC-20261106-097`); Charlie declined Phill's 16M one-time counter.
 - **The tennis ball:** the broad `Ball → influenced by Vilastramoz` cut is still in place (only Phill can restore it); **Viridia has the ball** (owner, `ALT-SYNC-20261106-097`).
 - **Order of the Malefic Viper:** Phill's ward-design session (senior ward engineers, security officers, talented students); possible further teaching (skills, Transcendences); Viridia's waterpark interest (Mira for marketing, Eve for commercial); the Order's private-chamber wards are bypassable (Phill teleported in; four test wards broken); Villy's bottle of personal drink; Phill to examine Villy's true form and avatar relationship someday.
@@ -885,9 +885,17 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 - **Jake Thayne's title:** not known yet.
 
 ## Open threads — ALT-SYNC-20261107-098
-- **Immediate:** post-game chess analysis with the senior trainee (puppet Jake), with the duck in Vi's lap and Eli beside them.
+- ~~**Immediate:** post-game chess analysis~~ *(done, `ALT-SYNC-20261108-099`)*.
 - **Strategy club:** "Professor Duck" agreed to teach (the club meets twice a week; an extra session pending Academy approval). Jake ↔ Professor Duck correspondence game. One trainee knows the duck as "Professor Phill" and wants another corridor lesson.
 - **Kitchen:** Bram's staff practise the pasty for the lunch menu; Phill to taste and judge.
 - **Umbra:** her **insignia of favour** (wear it or keep it cased; people may test it); her reserved second wish; a possible role-reversal scene; the avatar-threesome conversation; sensation-buffer proposals (gradual first, safeguards for anything overwhelming); Odyssey Suit years must stay Phill's choice, not owed to the Court.
 - **Caleb:** brothers; drinks with Jake once he's human; the untold "met myself because a joke went on too long" story.
 - **Story owed:** chess with Villy, then the Go games that produced a new branch of mathematics.
+
+## Open threads — ALT-SYNC-20261108-099
+- **Immediate:** the guide's answer about the conductive stick; the rest of the ward orientation walk.
+- **Vex / Academy:** Seris (now Auditor for the CoS Academy domain) is writing a proposal to hand the domain to the Academy; permissions should be separated (publishing a timetable ≠ deleting the domain). Ideas: Court operatives using Vex for silent comms; an opt-in emergency "arrive regardless" delivery. Charlie owes Phill revenge for the fox.
+- **Kitchen:** Bram's 4 persistent shadows (he believes they need a daily refresh, which is a white lie); they correct him; Mara keeps refining the pasties.
+- **Charlie and the duck:** a chess match arranged through the strategy club; "if you lose at archery, you retire from hunting" (Villy would make sure); photos.
+- **Art:** her private agreement with Phill continues; publicly Nessa; Professor Phill Quack gossip.
+- **Etiquette follow-ups:** Maerith's assessment of Jake's reception approach; Phill's ward-disruption work (he says it's already solved).
