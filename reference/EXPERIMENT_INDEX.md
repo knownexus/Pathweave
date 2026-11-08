@@ -1263,9 +1263,20 @@ Tags: #prank #beep #cube #umbra #phill #item-demo #academy
 
 ## EXP-ASC-0133 — Observation assessment: second-year infiltration team's unplanned patrol
 Start: TX-ASC-20261108-019 canons/ASCENDANT/transcripts/sessions/2026-11-08/TX-ASC-20261108-019/shard-001_messages-0001-0015.md msg 0008 — "*Vi accepted the little metal cube automatically"
-End:   TX-ASC-20261108-019 canons/ASCENDANT/transcripts/sessions/2026-11-08/TX-ASC-20261108-019/shard-001_messages-0001-0015.md msg 0015 — "*I indicate the team* by letting them fuck up"
-Kind: assessment · Status: ongoing at captured endpoint · Who: unnamed three-person second-year infiltration team, training guards/control, Academy guide; Phill, Vi, Charlie and Eli observe
+End:   TX-ASC-20261108-020 canons/ASCENDANT/transcripts/sessions/2026-11-08/TX-ASC-20261108-020/shard-001_messages-0001-0011.md msg 0002 — "*The guide blinked, then laughed."
+Kind: assessment · Status: completed — failed objective / cover compromised · Who: unnamed three-person second-year infiltration team, training guards/control, Academy guide; Phill, Vi, Charlie and Eli observe
 Location: Court of Shadows Academy practical observation gallery, simulated administrative complex
 Question: Can the trainee team retrieve a document without exposing involvement after instructors deliberately change a patrol?
-Result: An unexpected guard sees one trainee, who improvises an incorrect records-office explanation. The guard verifies with control, learns there are no authorised visitors, and additional security patrols move to investigate. Phill identifies missing cover contingencies and heightened alert status; guide prompts a discussion of training discipline. **No final objective verdict or completed extraction** has occurred by msg 0015.
-Tags: #academy #infiltration #observation #assessment #cover-story #contingency #ongoing
+Result: An unexpected guard sees one trainee, who improvises an incorrect records-office explanation. Security verification exposes the cover story and extra patrols deploy. When two team members try withdrawing, officers stop and challenge them; Exercise Control announces "**Scenario terminated. Objective incomplete. Operational cover compromised.**" The third member remains near the service entrance. No real injury or completed document retrieval. The team enters debrief afterwards. TX-ASC-20261108-021 msgs 0001–0002 repeat the same outcome (not a separate assessment).
+Related: EXP-ASC-0134
+Tags: #academy #infiltration #observation #assessment #cover-story #contingency #failed
+
+## EXP-ASC-0134 — Second-year infiltration-team debrief and contingency assessment
+Start: TX-ASC-20261108-020 canons/ASCENDANT/transcripts/sessions/2026-11-08/TX-ASC-20261108-020/shard-001_messages-0001-0011.md msg 0003 — "I ask them to explain what happened"
+End:   TX-ASC-20261108-020 canons/ASCENDANT/transcripts/sessions/2026-11-08/TX-ASC-20261108-020/shard-001_messages-0001-0011.md msg 0010 — "*The lead trainee listened, his arms gradually unfolding"
+Kind: assessment · Status: debrief completed, abort-authority question open · Who: unnamed second-year three-person infiltration team, floor instructor; visitors Phill (Jake), Vi (Umbra), Charlie (Jake Thayne), Eli (Caleb Thayne), guide
+Location: Court of Shadows Academy, simulated administrative facility debriefing room
+Question: Which planning and communication failures caused the team to lose cover during an unscheduled guard encounter, and how should recruits respond to uncertain intel?
+Result: Instructor challenges the team's initial blame of stale patrol intelligence. Phill recommends realistic contingencies and thresholds for adapting, regrouping/reassessing, or aborting; Vi stresses judgment over mechanical decision trees and considering teammates' risks. Team acknowledges improvised hiding, communication breakdown, and failing to treat cover preservation as a mission requirement; lead trainee revises his earlier position. A follow-up training exercise is assigned, not yet performed. Instructor then raises who should have abort authority; discussion remains unresolved. Duplicate package TX-ASC-20261108-021 msgs 0003–0010 records the same discussion, not another event.
+Related: EXP-ASC-0133
+Tags: #academy #infiltration #debrief #assessment #uncertain-intel #abort-criteria #teamwork
