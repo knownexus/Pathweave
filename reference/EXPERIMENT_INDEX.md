@@ -1162,3 +1162,33 @@ Location: Court of Shadows Academy, observation gallery and mock corridor below
 Question: Could a trainee cross a two-guard mock corridor unseen?
 Result: A trainee avoided direct guard sightlines but was noticed through a polished reflective panel in the second guard's view; the instructor halted the attempt. The orientation group observed and discussed how guards can see through indirect sightlines.
 Tags: #academy #infiltration #training #reflections #observation
+
+## EXP-ASC-0123 — Second corridor attempt: detection and successful extraction
+Start: TX-ASC-20261108-010 canons/ASCENDANT/transcripts/sessions/2026-11-08/TX-ASC-20261108-010/shard-001_messages-0001-0015.md msg 0010 — "*The trainee began again from the marked entrance."
+End:   TX-ASC-20261108-010 canons/ASCENDANT/transcripts/sessions/2026-11-08/TX-ASC-20261108-010/shard-001_messages-0001-0015.md msg 0012 — "*The second guard acknowledged the signal with an almost imperceptible nod"
+Kind: assessment · Status: completed · Who: unnamed Academy infiltrating trainee, two guarding trainees, supervising instructor; observed by Phill, Vi, Charlie, Eli and guide
+Location: Court of Shadows Academy, gallery mock corridor
+Question: Can the trainee reach the objective without detection after her earlier reflective sightline failure?
+Result: She uses the panel for indirect observation, but guards signal and move to intercept; after noticing a shadow that reveals the trap, she abandons the objective and escapes. Instructor rules "Objective failed. Detection occurred. Extraction successful" and praises her decision not to fight a compromised position.
+Related: EXP-ASC-0122
+Tags: #academy #infiltration #stealth #observation #extraction #training
+
+## EXP-ASC-0124 — Phill's timed-window, noncombat stealth assessment
+Start: TX-ASC-20261108-011 canons/ASCENDANT/transcripts/sessions/2026-11-08/TX-ASC-20261108-011/shard-001_messages-0001-0015.md msg 0005 — "*i shadow step to the training floor*"
+End:   TX-ASC-20261108-012 canons/ASCENDANT/transcripts/sessions/2026-11-08/TX-ASC-20261108-012/shard-001_messages-0001-0015.md msg 0004 — "*The instructor listened without interrupting."
+Kind: assessment · Status: completed · Who: Phill (Jake cover), two guarding trainees, supervising instructor; Vi (Umbra), Charlie, Eli watching
+Location: Court of Shadows Academy, mock corridor and objective room
+Question: Can Phill cross the route undetected and without engaging guards, while his learned hunting/combat habits remain restricted?
+Result: Phill takes a legitimate start, observes patrol timing, reflections, noise and shadow with his independent cognitive threads, and traverses the course by condition-based movement windows. A guard's sleeve adjustment changes the patrol synchronisation; he rejects a tempting uncertain crossing and waits for stronger evidence. He reaches the marker undetected, with no guard engagement; instructor explicitly confirms success and praises patience. Shadow step was used only to reach the staging floor, not to bypass the assessment.
+Related: EXP-ASC-0122, EXP-ASC-0123
+Tags: #academy #phill #stealth #cognitive-threads #patience #assessment
+
+## EXP-ASC-0125 — Umbra's controlled-diversion stealth assessment
+Start: TX-ASC-20261108-012 canons/ASCENDANT/transcripts/sessions/2026-11-08/TX-ASC-20261108-012/shard-001_messages-0001-0015.md msg 0006 — "*Vi accepted the kiss, then gave Jake a slow, sidelong look."
+End:   TX-ASC-20261108-012 canons/ASCENDANT/transcripts/sessions/2026-11-08/TX-ASC-20261108-012/shard-001_messages-0001-0015.md msg 0014 — "*Vi watched the gesture from below."
+Kind: assessment · Status: completed · Who: Umbra (Vi cover), two guarding trainees, supervising instructor; Phill, Charlie and Eli watching
+Location: Court of Shadows Academy, mock corridor and objective room
+Question: Can Umbra reach the objective unseen, using a different route from Phill's?
+Result: Umbra stays off the reflective sightline, turns the guards' mutual line-of-sight checks into a controllable distraction with a faint tap, and crosses when one guard checks on the other. She spots a dragging door via a scrape, relieves the hinge pressure and enters silently. Instructor confirms undetected success, no guard engagement.
+Related: EXP-ASC-0124
+Tags: #academy #umbra #stealth #misdirection #hinge #assessment
