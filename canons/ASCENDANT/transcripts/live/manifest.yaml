@@ -3,16 +3,16 @@
 schema: pathweave-live-capture-manifest/v2
 canon: ASCENDANT
 capture_root: canons/ASCENDANT/transcripts/live/captures
-next_sequence: 103
-total_captures: 66
-total_messages: 1111
+next_sequence: 104
+total_captures: 67
+total_messages: 1125
 last_capture:
-  id: CAP-ASC-20261108-000102
-  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261108-000102.md
-  sha256: b3ee3eadb5baf3cfe936d38b181eb177f4552d5673dbf1486e854b15454c277a
+  id: CAP-ASC-20261108-000103
+  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261108-000103.md
+  sha256: 7e781ab9b7acb1354df7f16fa89545eee722e31f4c8b4ef4491ae85ba16ff841
   message_count: 15
   overlap_with_previous: 1
 last_message:
   role: USER
-  starts: "Oh sir *I look at the instructor* Is the mistress good at archery?"
-  ends: "Oh sir *I look at the instructor* Is the mistress good at archery?"
+  starts: "Not against the courts wards, no. And how do i prevent the wards regulation from noticing the drift? I don't have to. Mana frequencies drift over time, that's f"
+  ends: "ble by the time you're back. You'd only know if you were actively monitoring the ward frequency, but that isn't a standard metric that security stations monitor"
