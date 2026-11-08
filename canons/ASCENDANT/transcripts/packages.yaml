@@ -1017,17 +1017,17 @@ packages:
     id: TX-ASC-20261108-007
     date: 2026-11-08
     manifest: transcripts/sessions/2026-11-08/TX-ASC-20261108-007/manifest.yaml
-    semantic_index: pending
+    semantic_index: done
   - order: 207
     id: TX-ASC-20261108-008
     date: 2026-11-08
     manifest: transcripts/sessions/2026-11-08/TX-ASC-20261108-008/manifest.yaml
-    semantic_index: pending
+    semantic_index: done
   - order: 208
     id: TX-ASC-20261108-009
     date: 2026-11-08
     manifest: transcripts/sessions/2026-11-08/TX-ASC-20261108-009/manifest.yaml
-    semantic_index: pending
+    semantic_index: done
   - order: 209
     id: TX-ASC-20261108-010
     date: 2026-11-08

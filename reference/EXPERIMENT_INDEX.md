@@ -1128,12 +1128,12 @@ Tags: #vex #admin #audit #seris
 
 ## EXP-ASC-0119 — Training-ward analysis on the orientation walk
 Start: TX-ASC-20261108-006 canons/ASCENDANT/transcripts/sessions/2026-11-08/TX-ASC-20261108-006/shard-001_messages-0001-0063.md msg 0056 — "Can I break it?"
-End:   TX-ASC-20261108-006 canons/ASCENDANT/transcripts/sessions/2026-11-08/TX-ASC-20261108-006/shard-001_messages-0001-0063.md msg 0063 — "The guide opens his mouth to answer.Then stops.His eyes move towards t"
-Kind: assessment · Status: ongoing · Who: Phill, the orientation guide, Charlie, Vi, Eli
-Location: Academy containment wards
-Question: How robust are the Academy's training containment wards?
-Result: About 10 weaknesses identified; the containment would collapse before the anchors are damaged; energy pulses about 300 times a second; the conductive-stick question is unanswered at the export end. Related: EXP-ASC-0099.
-Tags: #wards #academy #analysis
+End:   TX-ASC-20261108-007 canons/ASCENDANT/transcripts/sessions/2026-11-08/TX-ASC-20261108-007/shard-001_messages-0001-0017.md msg 0016 — "*The guide considered that, his expression easing from alarm into professional interest.*"
+Kind: assessment · Status: partial · Who: Phill, the orientation guide, Charlie, Vi, Eli
+Location: Academy training containment wards
+Question: How robust are the Academy's training containment wards, and how might interference alter the mana flow?
+Result: Phill identifies roughly ten vulnerabilities, ~300 repair pulses/second and containment failure before anchor damage. He predicts that a conductive rod could carry a dangerous discharge, or a conductive block could accumulate energy; those are untested hypotheses, not observed failures. Misoriented sigils produce recirculating eddies and possible overload at a chest-height junction; he identifies seven suspect configurations and proposes a minimal, non-destructive tracer. No destructive or overload test is performed. The tracer demonstration follows in EXP-ASC-0121. Related: EXP-ASC-0099.
+Tags: #wards #academy #analysis #sigils #mana-flow
 
 ## EXP-ASC-0120 — Vex emergency "arrive regardless" delivery (proposed)
 Start: TX-ASC-20261108-006 canons/ASCENDANT/transcripts/sessions/2026-11-08/TX-ASC-20261108-006/shard-001_messages-0001-0063.md msg 0052 — "Vex can only exist because of me. It would outlive me, and isn't depen"
@@ -1143,3 +1143,22 @@ Location: Academy (walking to the orientation)
 Question: Could Vex messages be forced through to an unconscious or trapped operative?
 Result: An optional emergency mode is proposed; Umbra prefers opt-in; not built.
 Tags: #vex #proposal #court
+
+## EXP-ASC-0121 — Red mana-thread tracer reveals seven ward eddies
+Start: TX-ASC-20261108-007 canons/ASCENDANT/transcripts/sessions/2026-11-08/TX-ASC-20261108-007/shard-001_messages-0001-0017.md msg 0017 — "*i create a mana thread and manipulate one of its relational connections to make it appear red"
+End:   TX-ASC-20261108-008 canons/ASCENDANT/transcripts/sessions/2026-11-08/TX-ASC-20261108-008/shard-001_messages-0001-0015.md msg 0014 — "*As Jake withdrew the thread, the red colour drained away from the ward."
+Kind: demonstration · Status: completed · Who: Phill (Jake), the orientation guide, Vi (Umbra), Charlie (Jake Thayne), Eli (Caleb Thayne), warding instructor
+Location: Court of Shadows Academy, containment-ward doorway
+Question: Can a tiny, non-loading visual tracer verify Phill's predicted mana-flow eddies without stress-testing the ward?
+Result: The red tracer follows the existing current and visibly reveals seven circulating eddies, including one across the identified chest-height sigil. A warding instructor confirms the circulation anomaly warrants a safety inspection, not that a hypothesised explosion has been experimentally proven. The room is closed and related wards will be examined. Phill maintains and then withdraws the tracer without damage.
+Related: EXP-ASC-0119
+Tags: #ward-tracer #mana-flow #academy #sigils #safety #demonstration
+
+## EXP-ASC-0122 — Observation-gallery infiltration and reflective sightline
+Start: TX-ASC-20261108-009 canons/ASCENDANT/transcripts/sessions/2026-11-08/TX-ASC-20261108-009/shard-001_messages-0001-0019.md msg 0010 — "*The guide led them through a set of double doors and onto a gallery"
+End:   TX-ASC-20261108-009 canons/ASCENDANT/transcripts/sessions/2026-11-08/TX-ASC-20261108-009/shard-001_messages-0001-0019.md msg 0010 — "*The guide led them through a set of double doors and onto a gallery"
+Kind: assessment · Status: completed · Who: Academy infiltration trainee, two guarding trainees, supervising instructor; observed by Phill, Vi, Charlie, Eli and the guide
+Location: Court of Shadows Academy, observation gallery and mock corridor below
+Question: Could a trainee cross a two-guard mock corridor unseen?
+Result: A trainee avoided direct guard sightlines but was noticed through a polished reflective panel in the second guard's view; the instructor halted the attempt. The orientation group observed and discussed how guards can see through indirect sightlines.
+Tags: #academy #infiltration #training #reflections #observation
