@@ -1325,3 +1325,12 @@ Location: Recreation complex billiards room
 Question: How does pre-System pool mastery translate, and can it be taught quickly?
 Result: Table clearances from the break, a spin-curved two-contact pot on Eli's layout, a swerve past five blockers, a massé circle back to the spot; then top, back and side spin taught and the full-length calibration drill.
 Tags: #billiards #teaching #physics
+
+## EXP-ASC-0140 — Personal family-home teleport connection for Caleb (proposal)
+Start: TX-ASC-20261109-006 canons/ASCENDANT/transcripts/sessions/2026-11-09/TX-ASC-20261109-006/shard-001_messages-0001-0017.md msg 0011 — "You know, I could set up a connection if you like"
+End:   TX-ASC-20261109-006 canons/ASCENDANT/transcripts/sessions/2026-11-09/TX-ASC-20261109-006/shard-001_messages-0001-0017.md msg 0016 — "Eli's expression softened into a genuine smile."
+Kind: proposal · Status: conditional agreement in principle; not constructed or tested · Who: Phill (proposer, Academy cover Jake) and Caleb Thayne (prospective user, Academy cover Eli)
+Location: Court of Shadows Academy recreation complex billiards room, low-voiced conversation
+Question: Could Caleb gain independently controlled, secure, personally keyed transport between his duties and family home, without Phill sending him each time?
+Result: Phill *claims* he can make an autonomous connection he could key to Caleb, permitting travel without Phill present, ordinary-use exclusion/follower protection and Caleb-controlled permanent closure, while bypassing even powerful wards. Those are **proposed properties not demonstrated or security-authorised in this exchange**. Caleb expresses definite interest **subject to family consent and Court/Academy approvals**, which he intends to seek. No permission is granted on page; no endpoint, teleport link, object or test is created. Do not infer permission from possible nondetection.
+Tags: #teleport #family #caleb #phill #proposal #consent #approval #untested

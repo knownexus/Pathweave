@@ -1132,17 +1132,17 @@ packages:
     id: TX-ASC-20261109-006
     date: 2026-11-09
     manifest: transcripts/sessions/2026-11-09/TX-ASC-20261109-006/manifest.yaml
-    semantic_index: pending
+    semantic_index: done
   - order: 230
     id: TX-ASC-20261109-007
     date: 2026-11-09
     manifest: transcripts/sessions/2026-11-09/TX-ASC-20261109-007/manifest.yaml
-    semantic_index: pending
+    semantic_index: done
   - order: 231
     id: TX-ASC-20261109-008
     date: 2026-11-09
     manifest: transcripts/sessions/2026-11-09/TX-ASC-20261109-008/manifest.yaml
-    semantic_index: pending
+    semantic_index: done
   - order: 232
     id: TX-ASC-20261109-009
     date: 2026-11-09
