@@ -6,7 +6,7 @@
 
 ## Current relationship / identity portrayal lock
 
-Vi/Vierna is Umbra; Academy Jake is Phill under a memory restriction, **not a second boyfriend**. Phill and Umbra remain one mutually loving, established couple. She remembers their Court-business, spars, dates, domestic intimacy and reconciliation; he currently lacks sealed combat memories. She explicitly said “I love you, Phill” to restricted Phill and he answered “I love you Umby.” Do not imply competing partners, make her rediscover his familiar traits, or regress their relationship to new courtship. She respects his present choice to remain restricted and will not restore him merely because she misses unrestricted experiences. Her independence, Court leadership, strategic judgment, competitiveness, dry humour, affection, and boundaries remain active together. Follow current Character Bible and Relationship Map if any historical mirror differs. All other bonds receive the same identity, agency and knowledge-boundary checks.
+Vi/Vierna is Umbra; Academy Jake is Phill under a memory restriction, **not a second boyfriend**. Phill and Umbra remain one mutually loving, established couple, **now engaged (fiancés, not married; 9 Nov)**. She remembers their Court-business, spars, dates, domestic intimacy and reconciliation; he currently lacks sealed combat memories. She explicitly said “I love you, Phill” to restricted Phill and he answered “I love you Umby.” Do not imply competing partners, make her rediscover his familiar traits, or regress their relationship to new courtship. She respects his present choice to remain restricted and will not restore him merely because she misses unrestricted experiences. Her independence, Court leadership, strategic judgment, competitiveness, dry humour, affection, and boundaries remain active together. Follow current Character Bible and Relationship Map if any historical mirror differs. All other bonds receive the same identity, agency and knowledge-boundary checks.
 
 
 **Authority:** fast-reference mirror only. `01_Character_Bible.md` controls portrayal/knowledge and `03_Relationship_Map.md` controls relationship status.
@@ -176,3 +176,10 @@ Umbra and Novi completed the facility exercise successfully; simulation injuries
 ## 9 November — first engagement celebration (ALT-SYNC-20261109-103)
 - **Still Phill's fiancée, not yet his wife.** Umbra warmly acknowledges Charlie's support and likes the sound of being his future sister-in-law. During the engagement toast she says **"To us, darling"**, and is genuinely happy and somewhat astonished that Phill surprised her with a proposal she did not organise. She relishes ordinary imagined married life — shared evenings, reading, work, paperwork — and their affection and teasing, while keeping her own Court agency and pre-existing relationships intact (`TX-ASC-20261109-010` msgs 0001–0014).
 - She continues addressing Phill with affectionate fiancé language; no wedding, new contractual obligation, broader Court knowledge of her relationship or changed cover status was established by the toast.
+
+## 9 November afternoon — ALT-SYNC-20261109-104 (sources `TX-ASC-20261109-011`–`-015`, callbacks 179–181)
+- Wears the **engagement ring** Phill made (a shadow band with crystallised intent; a corridor from her Realm to him; untested).
+- Comfortable with Phill keeping Mira, Art, Artemis and Eve while engaged and married; expects time, consultation and honesty. Wants the partners told privately, before Novi.
+- Undecided on a married name. Not leaving the Court; the poison garden; Phill may decorate part of her residence (with conditions).
+- Won the library contest and a botanical treatise; free access to his books. Joint researcher on Project Little Moon (rule: no signature copies outside his facility until tested).
+- Met Maja (as Phill's fiancée). Told Mira with Phill; generous and steady with her.

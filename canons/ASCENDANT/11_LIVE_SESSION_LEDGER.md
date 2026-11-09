@@ -9,10 +9,10 @@
 ## Ledger Metadata
 - Branch ID: `ASCENDANT` (legacy ID: `ALT`)
 - Parent fork: ROOT (legacy `MAIN`) at `CP-20261002-004 / SYNC-20261002-003`
-- Last checkpoint ID: `ALT-CP-20261109-041`
+- Last checkpoint ID: `ALT-CP-20261109-042`
 - Last successful **complete** safe-canon sync ID: `ALT-SYNC-20261022-033`
-- Latest sync attempt: `ALT-SYNC-20261109-103` (`PARTIAL — both new 9 Nov index entries merged, older checkpoint provenance and coverage repairs remain unresolved`)
-- Next checkpoint sequence: `042`
+- Latest sync attempt: `ALT-SYNC-20261109-104` (`PARTIAL — 9 Nov export overlap-indexed against CAP 000110–000114; new facts merged; older provenance/coverage remain unresolved`)
+- Next checkpoint sequence: `043`
 - Pending/PARTIAL ASCENDANT checkpoints: `1` (`ALT-CP-20261031-031`)
 - Pending named coverage-repair items tracked here: `10`
 - Pending named coverage repairs: `ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVERAGE-REPAIR-20261007-002`, `ALT-COVERAGE-REPAIR-20261011-005`, `ALT-COVERAGE-REPAIR-20261018-010`, `ALT-COVERAGE-REPAIR-20261018-011`, `ALT-COVERAGE-REPAIR-20261018-012`, `ALT-COVERAGE-REPAIR-20261019-013`, `ALT-COVERAGE-REPAIR-20261019-014`, `ALT-COVERAGE-REPAIR-20261021-015`, `ALT-COVERAGE-REPAIR-20261022-016`.
@@ -161,3 +161,26 @@ The older pending coverage repairs `ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVE
 **Updated targets:** `01_Character_Bible.md`, `03_Relationship_Map.md`, `04_Timeline.md`, `05_Open_Threads_and_Unfinished_Business.md`, `00_CURRENT_STATE.md`, Court Academy student-life file, real-person mirrors Phill/Umbra/Caleb/Jake Thayne and their Academy cover records Jake/Vi/Eli/Charlie. High-authority relationship facts added before corresponding portrayal mirrors.
 **Result:** Phill and Umbra remain **fiancés**, not married; Charlie's warm witness support, a delivered **Last Word**, and engagement toast are documented, **no payment completed on page**. Phill announced to Charlie that Caleb had officially accepted Phill as a brother too. This establishes the announcement and Phill's claim of chosen-brother acceptance, not the exact original conversation, a new legal/biological relationship, or Charlie's response.
 **Still PENDING:** `ALT-CP-20261031-031` original UNKNOWN provenance, pre-existing coverage repair/GAP issues. Unverified third-party cover recognition, Caleb family-home connection approval, wedding details/other-partner notifications remain open in long-term threads; no invented resolution.
+
+## ALT-INDEX-20261109-009 — Export overlap; pool finale; ring; Phill's facility; Maja; gossip competition; telling Mira
+**Status:** MERGED by `ALT-SYNC-20261109-104`.
+**Sources:** `TX-ASC-20261109-011`–`-015` (callbacks 179–181).
+- **Overlap:** `-011` 0003–0033, 0080–0091, 0106–0124 and 0128–0142 = captures `-006`–`-010` (already merged by SYNC102/103, not re-indexed). New: `-011` 0035–0079, 0093–0105, 0126–0127, and `-012` 0001 – `-015` 0081. No fights. Experiments `EXP-ASC-0141`–`0143`.
+- [relationship] Engaged couple: the ring; Umbra's stance on his other partners; names (Phill Thayne); home plans; Mira told (future talk agreed); Art, Artemis, Eve and Novi still to be told. Marriage is not a hierarchy (owner).
+- [place/craft] Phill's private library and research facility; new record `reference/Phill_Private_Library_and_Research_Facility.md`.
+- [family] Maja confirmed as Caleb's wife; family suite; Jake's lab.
+- [rulings] Real-name labels and dialogue (owner); Caleb addresses Phill directly; Legacy books are full; the Lotus shadow is not the crescent; owner-delegated designs accepted.
+
+## ALT-CP-20261109-042 — Mira's living room, telling Mira
+**Status:** MERGED by `ALT-SYNC-20261109-104`. Endpoint: `TX-ASC-20261109-015` msg 0077 (Mira asks what exactly Phill told Artemis).
+
+## ALT-SYNC-20261109-104 — Owner export: ring, Phill's facility, Maja, telling Mira
+**Status:** PARTIAL (all safe known facts merged; older items remain).
+**Targets updated:**
+- `00_CURRENT_STATE.md` (including the naming rule), `01_Character_Bible.md`, `03_Relationship_Map.md` (the Phill ↔ Umbra current lock now says engaged), `04_Timeline.md`, `05_Open_Threads_and_Unfinished_Business.md`, `07b_Mechanics_Reference.md`, `08_Retcons_and_Corrections.md`, `09_Open_Questions.md`;
+- the new `reference/Phill_Private_Library_and_Research_Facility.md`, plus `reference/Phill_Crafting_Projects.md`;
+- current sheets for Phill, Umbra, Caleb, Jake Thayne and Mira; covers for Jake and Vi; `court_of_shadows/02_…`;
+- callbacks `179`–`181`; repo `reference/EXPERIMENT_INDEX.md` (and the list);
+- `transcripts/packages.yaml` (`TX-ASC-20261109-011`–`-015` done).
+
+**Still open:** `GAP-ASC-20261103-001`, older coverage repairs, `ALT-CP-20261031-031` provenance, the currentization bonus question, Jake's title. Semantic-index backlog: zero.

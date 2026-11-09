@@ -167,3 +167,9 @@ Apply the current Character Bible and Relationship Map identity/relationship loc
 ## 9 November — engagement toast and brotherhood news (ALT-SYNC-20261109-103)
 - As new fiancé of Umbra, Phill thanked Jake Thayne/Charlie for witnessing their happy engagement, called Umbra his future wife and accepted Charlie's invitation to a celebratory first round. Charlie chose a **Last Word** cocktail, delivered to Phill; the group toasted **"To us"**. No wedding occurred, and the tab was not shown settled (`TX-ASC-20261109-010` msgs 0001–0006).
 - After affection and quiet companionship, Phill **told Charlie**, with Caleb/Eli present: **"Eli has officially accepted me as his brother too."** This confirms his expressed understanding of Caleb's chosen-brother acceptance and directed disclosure, but the precise original acceptance exchange is not shown in this capture. He did not adopt a surname or acquire legal relation on page (`-010` msg 0015).
+
+## 9 November afternoon — ALT-SYNC-20261109-104 (sources `TX-ASC-20261109-011`–`-015`, callbacks 179–181)
+- **Engaged to Umbra**; made her ring. Will be **Phill Thayne** outside the Academy and "Jake" at it.
+- Showed his private facility (`reference/Phill_Private_Library_and_Research_Facility.md`); gave Jake a lab and Caleb's family a suite; met Maja.
+- Told Mira of the engagement (no hierarchy; a future talk agreed). Art, Artemis, Eve and Novi not told yet.
+- Gossip competition with Aeon as judge (not started).

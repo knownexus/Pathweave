@@ -1,0 +1,147 @@
+**BRANCH GUARD:** ASCENDANT persistent canon only. Never use this file to update ROOT.
+
+# Phill's private library and research facility ("home away from home")
+
+**Authority:** the reference record for this place. It was first shown on page on 9 November, at `ALT-SYNC-20261109-104`. Sources: callbacks 180–181, i.e. `TX-ASC-20261109-012` msgs 0075–0096, `TX-ASC-20261109-013` 0001–0060, `TX-ASC-20261109-014` 0001–0058 and `TX-ASC-20261109-015` 0036–0038. Where the owner delegated a design to the assistant (marked *owner-delegated*), the owner accepted it in play, so it is canon. Do not add rooms, stock, stats or capabilities that are not listed here.
+
+**Name:** none given. Phill calls it his book storage space and his "home away from home". It is the only one of his storage spaces that a person can physically enter.
+
+## Access and cover
+- It is opened by **a portal**: Phill flows mana into **one of his rings**. On 9 Nov he opened it beside a tree in the Court of Shadows Academy gardens.
+- **Cover story** (in public while undercover): an expensive spatial-storage artifact that a rich scion could plausibly own. Don't say Phill designed it.
+- **Who has seen it** (as of `-015`): Umbra, Jake Thayne and Caleb. Maja saw the family suite over Caleb's comms link. Nobody else is known to.
+- **Who has access:**
+  - **Umbra:** full freedom to read his books.
+  - **Jake:** his own lab.
+  - **Caleb and Maja:** the family suite, plus library browsing and borrowing (look after the books; message Phill before taking any outside).
+  - **Restricted books:** on request only.
+- **Built:** a project over a few years, **begun in Nevermore**. Construction and refinement took a few months of cumulative time. The **two labs at Villy's beach house** were based on a **simplified version** of its labs.
+
+## Time
+- **The library runs at 300:1.** One hour outside is 300 hours (12.5 days) inside. It is a recent addition, coming from Phill's training and experiments with "save states".
+- **Ageing:** on leaving, a person has aged by the **outside** time, not the inside time. The reconciliation happens automatically on exit. Someone who stays inside long enough to start ageing can walk out and back in to reset it.
+- **Temporal residue:** none. Phill reports that his tests can't distinguish anything that spent time inside from anything that didn't, apart from analysing the causal connections themselves. Nor does the System treat anything differently because of the time it spent inside. Phill leaves the technical explanation to Aeon or Villy.
+- **Per-room clocks:** each research room has its own temporal system, adjustable from **300:1 to 0:1**. A pause is possible but very mana-expensive.
+- **Manual:** there is a facility manual covering:
+  - temporal configuration;
+  - spatial stability;
+  - biological reconciliation;
+  - emergency procedures;
+  - access permissions;
+  - a training facilities section that Phill jokingly says "doesn't exist".
+
+  He gave the copy to Caleb.
+
+## The library
+- **Size:** about **830,000 books** (Phill's latest count). It is possibly larger than the Academy's own library and records (owner).
+- **Phill** knows where practically everything is, because he remembers the questions that brought each book to its shelf.
+- **Catalogue:** tablets. Phill handed out three.
+- **Restricted books** don't appear on the shelves. They are listed under "restricted" in the catalogue, and Phill considers requests to see them.
+- **Organisation: the Atlas of Inquiry** (*owner-delegated*, `-013` 0001). Books are shelved by the **questions** they help answer, not by subject.
+  - **Progression within each field:** foundations, then questions, investigations, failures and contradictions, revisions, and finally applications and new questions.
+  - **Evidence metadata** on each entry: provenance, evidence quality, reproducibility, confidence and limits. It separates fact, hypothesis, contradiction and Phill's own unproven beliefs, and his theories get no preference.
+  - **Junctions** connect fields that share an underlying principle. The catalogue can generate a route through the collection for a given question.
+  - **The human element:** fiction, poetry, philosophy, history and personal accounts are arranged by the experiences and questions they explore.
+  - **Guiding questions:** *What do we know? How do we know it? What can we discover next?*
+  - **Every major field has a place for evidence that contradicts its current conclusions.**
+
+  A side effect: looking for one book almost always turns up another that interests you. Umbra solved the system in the 9 Nov contest.
+- **The Legacy sanctum:** at the centre, behind a sophisticated ward, two books stand on pedestals.
+  - **[Legacy of the Relentless Hunter of the Living Principle]:** B-grade, a **Class** book.
+  - **[Legacy of the Crafter of Unbound Worth]:** B-grade, a **Profession** book.
+  - **What they are:** full Legacy books. They can **bestow** the Path and **guide** the inheritor through it (owner, `-012` 0084).
+  - **Phill's intent:** that someone will one day walk his path and improve on it. He would pass one on to the right person now, without waiting until he has stopped learning.
+  - **Candidates:** the only person he would consider today is **Blue**, and for the **Profession** book rather than the Class. Nothing has been offered. Blue doesn't know, and she would be free to refuse.
+- **Living areas:** a **bedroom** in a side area off the library, **next to Phill's study**. There is also a side room from which a book flew to his hand.
+
+## Research corridor (downstairs from the library)
+Every room on the corridor shares these systems:
+- **Clock:** its own adjustable time, from 300:1 to 0:1.
+- **Causal separation from outside.** Opening the door creates a temporary causal link to the corridor.
+- **Door panel:** shows the inside first, so you can check whether something has gone wrong before you open the door.
+- **Emergency evacuation teleport** inside each room, entirely isolated from every other system. It has been used for real: Phill has blown up his lab **six times**.
+- **Purge button:** clears everything in the room except the equipment. It needs **two independent confirmations**. If there is something inside you care about, get Phill to clear it by hand instead.
+
+| Door | Room |
+|---|---|
+| 1 | **Phill's alchemy lab** |
+| 2 (opposite) | **Jake's alchemy lab** ("Project Little Bro") |
+| 3 | **Botanical garden**, really a hydroponics room ("not pretty, it's efficient") |
+| 4 | **Training room** |
+| End (large door) | **Workshop** |
+
+### Phill's alchemy lab
+- **Fit-out:** every feature Phill could invent or implement (owner). Workstations are isolated by layered wards and retractable barriers. There is climate-sealed ingredient storage, mana-stabilised mixing chambers, variable-atmosphere test cabinets, a ceiling monitoring lattice, redundant suppression, isolated venting, contamination washdown, and analysis kept separate from synthesis.
+- **Suspended reaction sphere.** It can be causally detached from time: a reaction runs for months at normal speed and is then reintegrated a few seconds later. This avoids accelerated-time distortion of the reagents, and **prevents mana contamination**.
+- **Records:** comparison batches and their records are kept there. Phill gave Jake the latest batch and its notes.
+
+### Jake's alchemy lab — "Project Little Bro"
+*Owner-delegated design* (`-013` 0039). It has the same base as Phill's lab, including a reaction sphere, plus:
+- a **venom research array**: hundreds of sealed chambers, each with its own environment and clock;
+- **parallel formulation testing**: dozens of causally isolated microchambers;
+- a **biological research suite**, so no live-subject trials are needed;
+- a **counteragent and antidote array**;
+- a shielded **alchemical archery test range**, for coating consistency, retention in flight and release on impact;
+- a **documentation station** linked to the Atlas;
+- an ordinary desk with shelves and a comfortable chair.
+
+Everything can be reconfigured. Jake may change anything, designing it with Phill, and wants to contribute techniques of his own. The project journal, if there is one, is unconfirmed.
+
+### Botanical garden (hydroponics)
+- **Stock** (owner): plants, fungi and other flora for **healing, stat boosts, antidotes and poisons**. The toxic and enhancement stocks are under heavy isolation.
+- **Systems:** sections can be partitioned, purged, sterilised or temporally separated. Reproduction systems keep each line going. Monitoring covers growth, contamination, mana density and cross-exposure.
+- **The Eclipseheart Asphodel.** It sits in a sealed, normally opaque chamber that simulates its native environment.
+  - **Grade and use** (owner): **peak A-grade**; a core ingredient in **true resurrection**; famously almost impossible to cultivate outside its native environment.
+  - **Name and description** are *owner-delegated*: [Eclipseheart Asphodel], with dual root systems keeping Life, Death and Continuity in balance. Its mature heart is a foundational ingredient, not a resurrection on its own.
+  - **History:** Phill has had it **16 years**. It has completed **one full cycle** and produced **one seed**.
+- **Filo** ("my baby"): a **second-generation** Eclipseheart Asphodel, the first known to have germinated outside its native environment.
+  - **Growth:** seed moved 12 months ago; germinated 7 months ago. It has two true leaves and an established dual-root system. It is growing naturally, not artificially aged, and **appears perfectly normal**.
+  - **Enclosure:** a separate one in a wall recess.
+  - **Rules:** Jake may study Filo **non-invasively only**: no samples, and no changes to the environment without Phill's approval. His passive observation project will use copied readings. **Tell nobody except Villy.** Umbra advises keeping Filo out of any catalogue that unauthorised visitors can read.
+- **The Umbral Lotus chamber**, behind an airlock that keeps the dark-affinity mana away from the other plants. It holds a black pool and an **Umbral Lotus**.
+  - **Origin** (*owner-delegated*): an **independent specimen**, not taken from Caleb's Lotus beneath Skyggen. Phill grew it from an unrelated deep-shadow lotus.
+  - **Inputs:** a dense, purified, continuously replenished dark-mana reservoir, and a substrate in which the roots form their own relationship with the mana.
+  - **The shadow above it:** a suspended **shadow structure carrying Umbra's shadow signature**.
+  - **Owner correction:** this structure is **not** the crescent Umbra gave him, which is still on his chest where she placed it. Phill matched her shadow frequency and "figured out how to make more", so the conversion was easy once the shadow had taken hold.
+  - **Limits:** it does not drain Umbra, create a Blessing, or open her Shadow Realm.
+  - **Untested:** whether such a construct could fool Umbra's own shadows, or respond to them. Phill's design separates the resonance from the relationships attached to it, which should in theory stop it interacting with her shadows directly.
+  - **Umbra's rule:** no further copies of her shadow signature **outside this facility** until it has been tested.
+  - **Project: Little Moon:** Phill's research and design journal, now a joint project with Umbra, with Caleb helping on authentication tests. See `EXP-ASC-0142`.
+
+### Training room and workshop
+- Both exist. Their contents have not been shown.
+- Phill joked that the training area "definitely doesn't exist". Jake now knows about it.
+
+## Visitors wing — the family suite (Caleb, Maja and their child)
+*Owner-delegated design* (`-014` 0045), behind a side door marked **VISITORS**.
+
+**Rooms:**
+- a sitting room with a hearth and a dining table, and a safe play corner;
+- a full family kitchen with a pantry and a breakfast nook;
+- a main bedroom with its own bath;
+- a nursery or child's room;
+- a guest room or study;
+- a utility room, a second washroom, and a small private office for Caleb.
+
+**Garden:**
+- an enclosed garden with a **real artificial sun of the kind used for ingredient gardens, so planted things grow**;
+- a realistic breeze, lawns, paths, reading alcoves, an orchard edge, wildflowers, a stream, a terrace and a hammock;
+- a **day/night control**: sunset, then a moon, stars and constellations.
+
+**Controls:**
+- **Clock:** the suite can be **excluded from the dilation** while the family is away, so plants grow at an ordinary pace.
+- **Access:** zones are controlled by a tablet that Phill gave Caleb. Hazardous wings are closed in the family configuration. Changes need confirmation from an authorised user.
+- **Maja** will be given an equal **biometric profile** when she visits in person.
+
+**Stock:** about **2 years** of food and ingredients.
+
+**Status:**
+- Caleb and Maja accept, subject to Caleb's Court paperwork.
+- Maja's first visit will be in person and **without their child**. They will furnish it themselves, and Maja would like to plant something.
+- A double-date dinner is planned there.
+- Phill may later separate the suite into a space of its own; Maja would rather use it first.
+
+## Knowledge and security boundaries
+- Filo and the Asphodel's seed are secret. Jake and Umbra know their value; Villy may be told.
+- Project Little Moon's implications (possibly spoofing a divine signature) are known only to Phill, Umbra, Jake and Caleb.
+- There is no Court or Academy approval yet for Caleb's family use.

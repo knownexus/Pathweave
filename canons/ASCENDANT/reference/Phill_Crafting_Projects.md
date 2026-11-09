@@ -12,6 +12,12 @@
 
 | Creation | Made for / held by | Rarity | Status |
 |---|---|---|---|
+| **Engagement ring** (crystallised intent in a shadow band) | Umbra | Not established | Done (9 Nov); corridor function untested |
+| **Private library and research facility** ("home away from home") | Phill; access for Umbra, Jake, Caleb's family | Not established | Done (built over years from Nevermore); see `Phill_Private_Library_and_Research_Facility.md` |
+| [Legacy of the Relentless Hunter of the Living Principle]; [Legacy of the Crafter of Unbound Worth] | Phill (Legacy books) | B-grade (each) | Done; no inheritor |
+| Jake's alchemy lab ("Project Little Bro") | Jake Thayne | Not established | Done (gifted 9 Nov) |
+| Caleb family suite (visitors wing) | Caleb, Maja and child | Not established | Done; Court approval pending |
+| Project Little Moon (Umbra-signature shadow construct) | Phill and Umbra (joint) | Not established | Active; tests planned |
 | Caleb independent family-home teleport link | Caleb Thayne (conditional recipient) | Not established | Proposed — unbuilt, approval pending |
 | Blue ward-frequency drift orb | Phill (returned by Vi) | Not established | Active, untested claims |
 | Red-button beep/boop cube | Umbra (Vi) | Not established | Done, demonstrated |
@@ -250,3 +256,12 @@ Only **Phill** knows every capability in full. **Vi (Umbra)** and **Vale** watch
 
 ## ALT-SYNC-20261109-102 — Caleb family-home teleport link, proposal only
 - **Independent family-home connection for Caleb Thayne — Proposed, not constructed.** Phill says he could set up an exclusively Caleb-keyed, self-activated route to his family and back, under his own control, without Phill accompanying each trip; he claims ordinary nonfollowing, on-demand use, Caleb-controlled irreversible closure until Phill reinstates it, and ward/Divine-boundary bypass. These are **design and capability assertions in conversation**, not the result of a new controlled test or a working installed connection. Caleb wants it **only after consulting his family and establishing secure endpoints, terms and Court/Academy authorisation**, and specifically rejects secret use merely because bypass might go undetected. None of those approvals, the construction, a test or travel occurs in the captured conversation. Source `TX-ASC-20261109-006` msgs 0011–0016, `EXP-ASC-0140`. This note does not supersede or alter any previously established teleport mechanics.
+
+## ALT-SYNC-20261109-104 — ring, facility, Legacy books, labs (sources `TX-ASC-20261109-011`–`-015`, callbacks 179–181)
+- **Engagement ring (Umbra):** a tiny cut-diamond-shaped **crystallised intent** gem (intent plus authority, amplifying shadow resonance), mounted on a band of pure shadow made with [Shadowed Assembly] and attuned to Phill's shadow frequency. It is meant to let Umbra form a corridor from her Shadow Realm to Phill's location at any distance; it resized itself to her finger. Made on the spot at the Academy bar (`-012` 0020–0023). Untested.
+- **Private library and research facility:** full record in `reference/Phill_Private_Library_and_Research_Facility.md`. It holds the library (about 830,000 books, the Atlas of Inquiry), the Legacy sanctum, 300:1 dilation, two alchemy labs, the hydroponics/botanical room (Eclipseheart Asphodel, Filo, Umbral Lotus), the training room, the workshop, Phill's study and bedroom, and the visitors' family suite.
+- **Legacy books:** [Legacy of the Relentless Hunter of the Living Principle] (B-grade Class) and [Legacy of the Crafter of Unbound Worth] (B-grade Profession); full Legacies.
+- **Jake's lab ("Project Little Bro")** and **Caleb's family suite**: gifted 9 Nov; designs as in the facility record.
+- **Project Little Moon:** the shadow-signature construct over the Umbral Lotus; journal handed to Umbra; joint project (`EXP-ASC-0142`).
+- **Bowyer records:** three indexed tomes, plus an experiment-reports volume (e.g. EXP-017) and an incident-reports volume; failed entries have red page edges (e.g. V2-F03, the mixed-material limb recovery mismatch).
+- **Offered, not made:** protective jewellery for Maja; ward designs for Caleb's family and parents' homes.

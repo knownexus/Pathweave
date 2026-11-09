@@ -282,3 +282,6 @@ Cover-layer facts from the owner-designated canonical transcript, in story order
 ## 9 November — fiancé toast and brotherhood statement (ALT-SYNC-20261109-103)
 - Under Academy cover **Jake**, Phill thanks **Charlie** for witnessing his accepted proposal to **Vi** and joins a toast. Charlie offers to pay for a round and orders a **Last Word**, delivered to Phill; Eli toasts **"Jake and Vi"**. The couple remain **engaged, not married**; no payment completion, wedding arrangements or public-cover exposure confirmed (`TX-ASC-20261109-010` msgs 0001–0014).
 - Phill tells Charlie with Eli present that **Eli has officially accepted Phill as his brother too**. This is an actual announcement by Phill, while the details of the underlying acceptance and Charlie's reply are not captured (`-010` msg 0015).
+
+## ALT-SYNC-20261109-104 (sources `TX-ASC-20261109-011`–`-015`, callbacks 179–181)
+- At the Academy he stays **Jake**; outside it he styles himself **Phill Thayne**. "Jake and Vi" are engaged as covers too. In-public cover story for his portal: a rich scion's storage artifact.

@@ -493,3 +493,17 @@ Portrayal corrections the owner issued in play; the corrected version is control
 - **Owner `-005` 0006:** personalities re-grounded (no drift into generic characterisation).
 - **Owner `-005` 0026:** Eli didn't know Phill's pool history.
 - **Owner `-005` 0038:** "ten years" means ten years of nightly pool before the System, not ten years with Umbra.
+
+## Corrections and rulings — ALT-SYNC-20261109-104 (sources `TX-ASC-20261109-011`–`-015`, callbacks 179–181)
+- **Overlap (index once):** export `TX-ASC-20261109-011` matches captures `-006`–`-010` at 0003–0033, 0080–0091, 0106–0124 and 0128–0142. Don't count those twice. The export lacks the assistant replies at 0080–0091; the capture has them.
+- **Callback 177's missing Artemis visit** is now available: `-011` 0093–0101 (a mock eulogy; Jake alive; Artemis played along).
+- **Owner `-015` 0078–0081, naming:** use real names (Jake for Jake Thayne, Phill for Phill) whenever the characters know the identities and no cover is needed. **Dialogue labels and Vex-chat sender names always use real names.** Aliases appear only when characters address each other that way in-story for the undercover context. This supersedes the earlier "dialogue in public uses covers" wording in `00`.
+- **Owner `-014` 0024:** Caleb (and everyone) addresses Phill directly when he's present, not in the third person.
+- **Owner `-015` 0052:** don't exclude further marriages, but don't suggest them. **Marrying Umbra doesn't make that relationship more than the others**; it's another form of expression.
+- **Owner `-013` 0046:** re-ground knowledge: Jake is an alchemical genius; Umbra is "trillions of years old"; both recognise what they see.
+- **Owner `-012` 0084:** the two Legacy books are full Legacy books (bestow and guide).
+- **Owner `-014` 0004 (in character):** the Lotus's shadow is a structure based on Umbra's shadows, **not** the crescent she gave him.
+- **Owner-delegated designs accepted as canon:** the Atlas of Inquiry; the Eclipseheart Asphodel's name and profile; Filo's timeline; Jake's lab; the Umbral Lotus method; the family suite. Don't extend them beyond `reference/Phill_Private_Library_and_Research_Facility.md`.
+- **Skill name:** the owner's "[shadow assembly]" is Phill's **[Shadowed Assembly]** (Legendary).
+- **Maja:** now confirmed as Caleb's wife (replacing "relationship not stated").
+- **"Little Moon":** also the name of Phill's shadow-signature research project, in addition to his nickname for Umbra.

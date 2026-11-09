@@ -152,3 +152,6 @@ Cover-layer facts from the owner-designated canonical transcript, in story order
 
 ## 9 November — Vi's first engagement toast (ALT-SYNC-20261109-103)
 - Vi/Umbra relishes her new status as Phill/Jake's **fiancée**, warmly thanks Charlie, likes the joke that she'll be his future sister-in-law, and toasts **"To us, darling"**. She tells Phill she is amazed by how happy the unexpected proposal makes her, looks forward to unremarkable days together, and values being surprised without needing to organise everything. She remains independent, **not yet married**, and did not reveal herself as the Mistress to any identified Academy outsider in this capture (`TX-ASC-20261109-010` msgs 0001–0014).
+
+## ALT-SYNC-20261109-104 (sources `TX-ASC-20261109-011`–`-015`, callbacks 179–181)
+- **"Jake and Vi are engaged"**, just as Phill and Umbra are. Wears the engagement ring. Won the pool match against Charlie.
