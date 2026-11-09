@@ -118,3 +118,7 @@ Cover-layer facts from the owner-designated canonical transcript, in story order
 
 ## Gallery and training debrief, 8 November — ALT-SYNC-20261108-100 (sources `TX-ASC-20261108-007`–`-022`, callbacks 167–173)
 - Eli/Caleb was detected in gallery stealth after an unexpected guard stop forced a wooden-partition knock despite careful route/footstep planning; his older movement habits remained sealed. He wished to practise again and contributed thoughtful analysis of cover/communication risks, the Ranged Court archery lesson and second-year debrief. He was an Academy trainee, **not acting with Judge authority**.
+
+## 9 November — proposal witness and family-link discussion (ALT-SYNC-20261109-102)
+- Eli (Caleb) was Phill's quiet confidant about his hopes for marriage with Umbra; he spoke about his own wife, child and desire for protected family time. Phill offered a personally keyed independent teleport link to and from Caleb's home; Caleb is interested **only after** family consultation and Court/Academy security approval. No actual link/permission/test.
+- Eli directly witnessed Phill's later **real** proposal to Vi/Umbra at a bar and her acceptance. He knows they are **engaged**; his knowledge of the earlier talk should not be transferred to others. Charlie's funeral was a fictional pool joke that made him laugh, not a real death.

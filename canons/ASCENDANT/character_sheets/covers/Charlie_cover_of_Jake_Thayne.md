@@ -128,3 +128,7 @@ Cover-layer facts from the owner-designated canonical transcript, in story order
 
 ## Gallery and Ranged Court, 8 November — ALT-SYNC-20261108-100 (sources `TX-ASC-20261108-007`–`-022`, callbacks 167–173)
 - Charlie/Jake Thayne was detected in a stealth test after an audible heel step and unnoticed reflection. Familiar trained habits sealed; not incompetent generally. Remembered enjoying pre-System archery but not its embodied execution under the seal. Lost the **1M** first marked-hit wager to Phill (payment not observed), but improved to an inner-ring shot through supervised fresh practice. He and Eli observed the second-year debrief and cube prank.
+
+## 9 November — pool loss and proposal witness (ALT-SYNC-20261109-102)
+- Charlie (Jake Thayne) lost a pool match to Vi/Umbra, endured Phill's flamboyant **fictional** memorial services for his pool career and remained alive to complain about them. The group later reached a bar with Oren Thale.
+- At the bar Charlie, alongside Eli, **directly witnessed** his chosen brother Phill/Jake kneel and ask Vi/Umbra to marry him; she accepted. Charlie knows they are **fiancés, not married**. This does not reveal earlier whispered dialogue between Phill and Eli, Art's Nessa cover or any unconfirmed bystander identity exposure.

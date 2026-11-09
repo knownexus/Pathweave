@@ -274,3 +274,7 @@ Cover-layer facts from the owner-designated canonical transcript, in story order
 
 ## ALT-SYNC-20261109-101 (sources `TX-ASC-20261108-023`/`-024` and `TX-ASC-20261109-004`/`-005`, callbacks 174–175)
 - Fully enrolled (owner). Under Jake cover he solved IA-017 and IA-042, will be recommended to the intelligence-analysis instructors, and revealed his billiards history (three-time European champion before integration) to Oren, Vi, Charlie and Eli. Told Eli privately that he thinks of marriage with Vi.
+
+## 9 November — private hopes to actual engagement (ALT-SYNC-20261109-102)
+- Jake is **Phill's Academy cover**. Initially Phill privately told Eli/Caleb that he imagined marrying Vi/Umbra and enjoying ordinary home/work life. Umbra heard through goddess-level perception and later told Phill; he then asked hypothetically, before kneeling and **actually proposing in the bar**. The answer was **yes**: Phill and Umbra are **fiancés**, not married (`TX-ASC-20261109-009` msgs 0017–0019). Charlie and Eli explicitly witness. Phill mouthed Umbra's true name (not said aloud) while Umbra did **say** "Phill" in her response; whether bystanders recognised him is **unknown**. Public Academy identity is still Jake absent later evidence.
+- Phill offered Caleb a *proposed* independent home teleport link, subject to household consent and Court/Academy authorisation, not built. Pool-room faux eulogies about Charlie's career were jokes, not a real death.

@@ -158,3 +158,8 @@ Apply the current Character Bible and Relationship Map identity/relationship loc
 
 ## Currentization — ALT-SYNC-20261102-082
 - Ended the poker night with over 7,000 chips (1,000 buy-in).
+
+## Engagement and Caleb's offer — ALT-SYNC-20261109-102 (`TX-ASC-20261109-006`–`-009`)
+- **Now engaged to Umbra.** Phill told Eli/Caleb privately that he could imagine Umbra as wife and himself as husband because even an ordinary, independent shared existence with her makes him happy — no diminution of his love for Artemis, Art, Mira or Eve. After Umbra revealed she had overheard, Phill confirmed the feeling, asked hypothetically, then **actually proposed on one knee before both brothers**, silently mouthing "umbra". Umbra said yes, and they kissed. He is her **fiancé, not yet husband**. No ring, ceremony/date, binding marriage conditions or other-partner notifications have occurred on this evidence.
+- Offered Eli a new autonomous family-home teleport link, with personally keyed access and alleged ward bypass, to allow more time with his family. **Only proposed and discussed**; Eli wants household consent and official permissions first. No device/link created or demonstrated here.
+- In billiards he delivered theatrical fictional funeral speeches about Charlie's pool defeat. Charlie remained alive; Phill privately contacted Artemis via Chosen Covenant, and initiated a shadow trip with Umbra and Jake Thayne in the earlier capture, but intervening visit dialogue is not preserved by the following bar capture.

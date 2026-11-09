@@ -12,6 +12,7 @@
 
 | Creation | Made for / held by | Rarity | Status |
 |---|---|---|---|
+| Caleb independent family-home teleport link | Caleb Thayne (conditional recipient) | Not established | Proposed — unbuilt, approval pending |
 | Blue ward-frequency drift orb | Phill (returned by Vi) | Not established | Active, untested claims |
 | Red-button beep/boop cube | Umbra (Vi) | Not established | Done, demonstrated |
 | **Troublebug** (successor bow) | Phill | **Sacred**, B-grade | Done (1 Nov) |
@@ -246,3 +247,6 @@ Only **Phill** knows every capability in full. **Vi (Umbra)** and **Vale** watch
 ## ALT-SYNC-20261108-100: new items shown during the Academy tour
 - **Blue ward-frequency drift orb** — Active prototype, **untested claim**. Small blue orb physically shown to Vi; Phill says it matches single-layer non-modulating ward frequencies then alters them over ~5 minutes, with estimated ~80% applicability. No observed test, working claim, grade, rarity or System description; Phill expressly says no Court ward test. Vi requested controlled trials; the device was returned to Phill (`TX-ASC-20261108-018`–`-019`, `EXP-ASC-0131`).
 - **Red-button beep/boop cube** — Done, shown. Ordinary presses beep, twelfth press boops, following press beeps. No dangerous secondary effect or stats; Vi keeps it permanently (`TX-ASC-20261108-019`, `-022`, `EXP-ASC-0132`).
+
+## ALT-SYNC-20261109-102 — Caleb family-home teleport link, proposal only
+- **Independent family-home connection for Caleb Thayne — Proposed, not constructed.** Phill says he could set up an exclusively Caleb-keyed, self-activated route to his family and back, under his own control, without Phill accompanying each trip; he claims ordinary nonfollowing, on-demand use, Caleb-controlled irreversible closure until Phill reinstates it, and ward/Divine-boundary bypass. These are **design and capability assertions in conversation**, not the result of a new controlled test or a working installed connection. Caleb wants it **only after consulting his family and establishing secure endpoints, terms and Court/Academy authorisation**, and specifically rejects secret use merely because bypass might go undetected. None of those approvals, the construction, a test or travel occurs in the captured conversation. Source `TX-ASC-20261109-006` msgs 0011–0016, `EXP-ASC-0140`. This note does not supersede or alter any previously established teleport mechanics.

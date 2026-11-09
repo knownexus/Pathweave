@@ -114,3 +114,7 @@ Apply the current Character Bible and Relationship Map identity/relationship loc
 
 ## Restored — ALT-SYNC-20261108-099
 - **No longer an egg.** Restored on the morning of 8 Nov by Phill's causal surgery at Artemis's (Villy present). The egg period is in his Records; he has no memory of it; Villy's bond is normal; no title shown (owner: unknown yet). He has seen Artemis's photos and Phill has a copy (Jake agreed).
+
+## 9 November — billiards and brother's engagement (ALT-SYNC-20261109-102)
+- As Charlie, Jake Thayne played Vi/Umbra at pool and **lost** (she states she won), after which Phill delivered ridiculous mock funeral/eulogy speeches about Charlie's pool career; Charlie was alive throughout. They kept the joke running at a social bar after the group had arranged a private Artemis visit. Do not invent a new phoenix-egg death, resurrection or religious encounter from the prank.
+- Jake Thayne, together with Caleb, **witnessed** Phill proposing to Umbra in the bar and her explicit acceptance. He knows they are **engaged**, but does not thereby learn other private confidential conversations or Art/Nessa's real identity. His own relationships and interests remain intact.

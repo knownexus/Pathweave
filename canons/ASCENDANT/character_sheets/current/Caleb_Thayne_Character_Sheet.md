@@ -79,3 +79,8 @@ Apply the current Character Bible and Relationship Map identity/relationship loc
 
 ## Currentization — ALT-SYNC-20261102-082
 - "Tried to sue" Sable (disputes the wording).
+
+## 9 November — confidant, transport offer and witnessed engagement (ALT-SYNC-20261109-102)
+- As Eli at billiards, Caleb heard Phill's private hopes for domestic married life with Umbra, responding as someone who is **married and has a child**: shared ordinary time and protected family time matter, even alongside extraordinary duties. He did not make a marriage decision on either partner's behalf. Umbra overheard independently; Caleb did not become aware of her hidden reaction merely by standing nearby.
+- Phill offered to establish an independent, self-controlled family-home teleport connection for Caleb; Caleb is **interested on conditions**: speak with family, specify safety/security and closure, and obtain Court/Academy approval first. He rejected bypassing security rules in secret. No approval, construction or transit has occurred (`EXP-ASC-0140`).
+- At a later bar, Caleb **directly witnessed** Phill's formal kneeling proposal and Umbra's freely given yes; he knows they are **engaged, not married**. He also laughed at the entirely fictional funeral of his living brother Jake Thayne/Charlie.
