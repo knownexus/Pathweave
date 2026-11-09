@@ -233,7 +233,7 @@ Like Section 2, this is **not a question Phill can answer**. It is a documented 
 
 ## Source boundaries — ALT-SYNC-20261108-100 (sources `TX-ASC-20261108-007`–`-022`, callbacks 167–173)
 - Darkwood Chimera example in `TX-ASC-20261108-010` is a character's anecdote; exact external-source details have not been verified and must not be promoted as historical objective facts.
-- `ALT-INDEX-20261108-008`: Jake Thayne Strength owner line **45,000** conflicts with the existing level-349 system profile **45,477**; precise current-vs-rounded scope remains unresolved and the profile is unchanged.
+- ~~`ALT-INDEX-20261108-008`: Jake Thayne Strength 45,000 vs 45,477~~ **Answered (owner, 9 Nov):** 45,477 is correct; 45,000 was a simplification.
 
 ## Open questions — ALT-SYNC-20261109-101 (sources `TX-ASC-20261108-023`/`-024` and `TX-ASC-20261109-004`/`-005`, callbacks 174–175)
 - How does Eli finish his reply, and does Phill ever tell Vi what he said about marriage?

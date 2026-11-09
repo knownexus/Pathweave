@@ -3,7 +3,7 @@
 **BRANCH GUARD:** ASCENDANT persistent canon only. Never use this state to update ROOT.
 
 **Current checkpoint:** ALT-CP-20261109-041 — Academy recreation complex billiards room, after the intelligence-and-analysis section and the pool
-**Latest sync attempt:** `ALT-SYNC-20261109-101` — PARTIAL (owner export of 9 Nov indexed against already-synced captures; all safe new facts promoted; Jake Strength conflict and older coverage remain PENDING).
+**Latest sync attempt:** `ALT-SYNC-20261109-101` — PARTIAL (owner export of 9 Nov indexed against already-synced captures; all safe new facts promoted; older coverage remains PENDING; Jake Thayne Strength 45,477 confirmed by owner).
 **Last complete safe-canon sync:** `ALT-SYNC-20261022-033`  
 **Saved endpoint:** `TX-ASC-20261109-005` msg 0069, in the billiards room of the Academy recreation complex. Vi (Umbra) and Charlie (Jake Thayne) are playing pool; Oren Thale (the guide) is present. Phill (cover **Jake**) has just told Eli (Caleb) quietly that Vi feels different and **"if I think about something like marriage? It's her I think of."** Eli is answering thoughtfully (love isn't identical just because it's equally strong; don't explain it away because the relationship is young; no need to act on it tomorrow). **The export ends mid-reply**; nothing after it is captured.
 **Scene status:** paused at the latest indexed evidence; new checkpoint `ALT-CP-20261109-041` set at that endpoint.

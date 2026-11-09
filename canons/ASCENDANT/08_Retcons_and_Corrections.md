@@ -484,6 +484,7 @@ Portrayal corrections the owner issued in play; the corrected version is control
 - **Owner `TX-ASC-20261108-013` msg 0009:** all four undercover participants have the *usual movement knowledge, instincts and muscle memory* sealed. Phill uses separately tasked cognitive threads to reconstruct movements; Umbra consciously applies retained theoretical knowledge; Charlie/Jake Thayne and Eli/Caleb have neither automatic compensator. Knowing movement theory does not instantly confer flawless execution.
 - **Owner `TX-ASC-20261108-016` msg 0015:** Phill's underlying strength and general coordination persist; the seal does not prevent **new** movement patterns being learned through repetition. New novice archery practice is **not restoration** of prior muscle memory or acquisition of a System skill.
 - `ALT-INDEX-20261108-008` **remains PENDING**: owner says Jake Thayne Strength 45,000 while earlier level-349 system profile lists 45,477. Exact scope/rounding is not resolved by this sync.
+  - **RESOLVED (owner, 9 Nov):** Jake Thayne Strength is **45,477** as in his system profile; "45,000" (and Charlie's "forty-five thousand") was a simplification, not a correction.
 
 ## Corrections — ALT-SYNC-20261109-101 (sources `TX-ASC-20261108-023`/`-024` and `TX-ASC-20261109-004`/`-005`, callbacks 174–175)
 - **Overlap (index once):** export `TX-ASC-20261109-001`–`-005` msgs 3–237 are the same events as `TX-ASC-20261108-007`–`-024`; never count them twice. The `-020`/`-021` duplicate debrief appears once in the export.
