@@ -3,16 +3,16 @@
 schema: pathweave-live-capture-manifest/v2
 canon: ASCENDANT
 capture_root: canons/ASCENDANT/transcripts/live/captures
-next_sequence: 113
-total_captures: 76
-total_messages: 1248
+next_sequence: 114
+total_captures: 77
+total_messages: 1267
 last_capture:
-  id: CAP-ASC-20261109-000112
-  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261109-000112.md
-  sha256: 077d4770b536af8c34f3b97cc124f62076732ff6e33618a9b206bb71b4880b6e
-  message_count: 17
+  id: CAP-ASC-20261109-000113
+  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261109-000113.md
+  sha256: 1b1ee8b85f2d5dc4624a39aa31a76b914e0f26ce0f00242c5866e9a1a0c00c67
+  message_count: 19
   overlap_with_previous: 0
 last_message:
   role: USER
-  starts: "*I use shadows to make contact with Jake and Umbra, and teleport us to Artemis*"
-  ends: "*I use shadows to make contact with Jake and Umbra, and teleport us to Artemis*"
+  starts: "Me too *I smile widely and genuinely, and kiss her*"
+  ends: "Me too *I smile widely and genuinely, and kiss her*"
