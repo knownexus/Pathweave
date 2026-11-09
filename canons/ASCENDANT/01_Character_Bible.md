@@ -1645,3 +1645,10 @@ Sources: `TX-ASC-20261108-001`–`-006` (owner export, 551 msgs; callbacks 163�
 - **Villy:** considered a "multiversal Jake hunt" and asked Phill first; values having been told Jake was safe before anything else.
 - **Seris Veyra:** now holds the Vex **Auditor** role for the CoS Academy domain; asked for a domain handover; knows Phill sent the Act-As fox.
 - **Knowledge boundaries:** Bram thinks the shadows need daily refreshing (white lie) and knows Jake can make persistent shadows. Vi knows how Vex messages are delivered (causal and relational, keyed to the recipient). Academy chat users saw a fox @everyone "from Charlie"; only Seris (and the four) know Phill sent it.
+
+## 9 November sync — ALT-SYNC-20261109-101 (sources `TX-ASC-20261108-023`/`-024` and `TX-ASC-20261109-004`/`-005`, callbacks 174–175)
+- **Oren Thale** (new name): the Academy tour guide for the four since the ward walk; introduces himself by name at the pool (`TX-ASC-20261109-005` 0007–0023). Thoughtful, retitles reports to "high-confidence assessments", plays billiards, will recommend Phill to the intelligence-analysis instructors.
+- **Phill — billiards:** ten years of nightly pool before the System (**not** ten years with Umbra, owner correction); six-week summers in Turkey with at least 4 hours of pool a day; **three-time European champion before integration**. Eli didn't know (Phill had gone easy on him). Charlie remembers losing to him when Phill was a fox (paws, then his tail).
+- **Phill — analysis:** with 2,048 threads at doubled speed a case packet takes him about 3 seconds (owner pacing ruling). Prefers "strongly evidenced" over "fact".
+- **Vi (Umbra):** calls only Phill "darling", never Charlie (owner).
+- **Analysis-case roles (not real people):** the clerk "Renn" (IA-017), the IA-042 senior analyst.

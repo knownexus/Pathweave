@@ -140,5 +140,10 @@
 | EXP-ASC-0132 | Harmless red-button beeping cube demonstration | demonstration | completed | Phill (giver/owner), Vi (Umbra; presses button), Charlie, Eli, Academy guide nearby | TX-ASC-20261108-019 #0007 |
 | EXP-ASC-0133 | Observation assessment: second-year infiltration team's unplanned patrol | assessment | completed — failed objective / cover compromised | unnamed three-person second-year infiltration team, training guards/control, Academy guide; Phill, Vi, Charlie and Eli observe | TX-ASC-20261108-019 #0008 |
 | EXP-ASC-0134 | Second-year infiltration-team debrief and contingency assessment | assessment | completed debrief; follow-up exercise assigned but not yet performed | unnamed second-year three-person infiltration team, floor instructor; visitors Phill (Jake), Vi (Umbra), Charlie (Jake Thayne), Eli (Caleb Thayne), guide | TX-ASC-20261108-020 #0003 |
+| EXP-ASC-0135 | Ward-obsolescence disclosure dilemma | assessment | completed | Phill, the guide (Oren Thale), Vi, Charlie, Eli | TX-ASC-20261109-003 #0045 |
+| EXP-ASC-0136 | "Strongly evidenced": fact versus assumption | assessment | completed | Phill, Oren Thale, Vi | TX-ASC-20261109-004 #0006 |
+| EXP-ASC-0137 | IA-017 Missing Cipher Case dossier | assessment | completed | Phill (all threads), Oren Thale | TX-ASC-20261109-004 #0012 |
+| EXP-ASC-0138 | IA-042 Silent Network assessment | assessment | completed | Phill, Vi, Charlie, Eli, Oren Thale | TX-ASC-20261109-004 #0018 |
+| EXP-ASC-0139 | Billiards demonstrations and spin crash course | demonstration | completed | Phill, Eli, Charlie, Vi, Oren Thale | TX-ASC-20261109-005 #0046 |
 
-134 entries.
+139 entries.

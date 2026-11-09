@@ -91,3 +91,7 @@ System registration establishes provenance/claims/authorized derivatives within 
 - Complete/verify explicit parent-level Tiny Vex IP transfer/registration.
 - Maintain a registry distinguishing company-owned IP, creator-owned IP, licensed use and personally transferred physical items.
 - Future division derivatives should record their relationship to the parent identity rather than relying on assumption.
+
+## As described by Phill at the Academy — ALT-SYNC-20261109-101 (`TX-ASC-20261108-023`/`-024`, callback 174)
+- Phill's summary of Vex Inc: publishing (technical and combat guides), security consultancy and training, weapons and armour manufacturing, infrastructure design, engineering, and Vex-Chat. Purpose: **"sharing knowledge and capability with the multiverse."**
+- **Disclosure principle (stated, not adopted policy):** for an exploit that breaks most conventional wards, "develop a solution, release that, then announce the exploit"; "I publish when disclosure makes people safer than secrecy. Until then, I help the other half upgrade." This is Phill's stated approach in conversation, not a board resolution.

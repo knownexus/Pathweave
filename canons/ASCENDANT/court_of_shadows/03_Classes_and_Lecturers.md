@@ -108,3 +108,6 @@ Names of the sparring-tournament officials, the instructors above, and which mas
 - Ward orientation instructor observed seven flawed recirculation eddies in Phill's low-input tracer. Room closed to inspect; instructor glanced at his private schematic without copying it and suggested an unscheduled cross-department talk (`-007`–`-008`).
 - Gallery stealth instructor supervised no-detection/no-guard-engagement exercises (Phill and Vi passed; Charlie and Eli detected), then a Ranged Court instructor gave novice bow lessons with matched reinforced bows and 15 m targets (`-010`–`-017`).
 - Practical observation/infiltration facility instructor terminated the second-year team's failed objective and conducted an invited debrief. Follow-up revised plan due tomorrow; no completed repeat or formal enrolment inferred (`-019`–`-022`).
+
+## Intelligence and analysis — ALT-SYNC-20261109-101 (sources `TX-ASC-20261108-023`/`-024` and `TX-ASC-20261109-004`/`-005`, callbacks 174–175)
+- Oren Thale (guide) will recommend Phill (Jake) to the **intelligence-analysis instructors** as willing to teach (Vi: teach students to challenge their own conclusions). No instructor named or met yet.

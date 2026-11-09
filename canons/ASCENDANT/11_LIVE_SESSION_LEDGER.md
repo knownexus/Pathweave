@@ -9,10 +9,10 @@
 ## Ledger Metadata
 - Branch ID: `ASCENDANT` (legacy ID: `ALT`)
 - Parent fork: ROOT (legacy `MAIN`) at `CP-20261002-004 / SYNC-20261002-003`
-- Last checkpoint ID: `ALT-CP-20261108-040`
+- Last checkpoint ID: `ALT-CP-20261109-041`
 - Last successful **complete** safe-canon sync ID: `ALT-SYNC-20261022-033`
-- Latest sync attempt: `ALT-SYNC-20261108-100` (`PARTIAL — 15 November 8 source-index entries merged; index 008, older provenance/coverage remain unresolved`)
-- Next checkpoint sequence: `041`
+- Latest sync attempt: `ALT-SYNC-20261109-101` (`PARTIAL — 9 Nov export overlap-indexed; new facts merged; index 008, older provenance/coverage remain unresolved`)
+- Next checkpoint sequence: `042`
 - Pending/PARTIAL ASCENDANT checkpoints: `1` (`ALT-CP-20261031-031`)
 - Pending named coverage-repair items tracked here: `10`
 - Pending named coverage repairs: `ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVERAGE-REPAIR-20261007-002`, `ALT-COVERAGE-REPAIR-20261011-005`, `ALT-COVERAGE-REPAIR-20261018-010`, `ALT-COVERAGE-REPAIR-20261018-011`, `ALT-COVERAGE-REPAIR-20261018-012`, `ALT-COVERAGE-REPAIR-20261019-013`, `ALT-COVERAGE-REPAIR-20261019-014`, `ALT-COVERAGE-REPAIR-20261021-015`, `ALT-COVERAGE-REPAIR-20261022-016`.
@@ -125,7 +125,7 @@ The older pending coverage repairs `ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVE
 **Status:** PARTIAL (all safe known facts merged; older items remain). **Targets updated:** `00_CURRENT_STATE.md`, `01_Character_Bible.md`, `03_Relationship_Map.md`, `04_Timeline.md`, `05_Open_Threads_and_Unfinished_Business.md`, `07b_Mechanics_Reference.md` (restoration executed), `08_Retcons_and_Corrections.md`, `09_Open_Questions.md`, character sheets (Jake Thayne, Artemis, Villy), covers (Jake, Nessa), `court_of_shadows/02_…` and `03_…`, `vex_inc/07_…` and `08_…`, `reference/Phill_Crafting_Projects.md`, callbacks `163`–`166`, repo `reference/EXPERIMENT_INDEX.md` (+ list), `transcripts/packages.yaml`. **Still open:** `GAP-ASC-20261103-001`, older coverage repairs, `ALT-CP-20261031-031` provenance, the currentization bonus question, Jake's title. Semantic-index backlog: zero.
 
 ## ALT-INDEX-20261108-008 — Owner Jake Thayne Strength correction requiring stat reconciliation
-**Status:** PENDING (specific owner correction; conflicting existing profile retained until a source-scoped sync).
+**Status:** RESOLVED (owner ruling, 9 Nov, after `ALT-SYNC-20261109-101`): the profile's **45,477** is correct; "45,000" was the owner simplifying. No stat change.
 **Source:** `TX-ASC-20261108-014` msg 0013: owner OOC `Jakes is 45,000`; subsequent msg 0014 has Charlie report "Forty-five thousand".
 - [mechanics/correction] Owner directly gives **Jake Thayne Strength = 45,000**, while `character_sheets/system_profiles/Jake_Thayne_System_Profile.md` currently lists **45,477** (older level-349 profile). Preserve this exact conflict for reconciliation rather than silently changing a historical/status snapshot or overriding the owner's in-chat correction. No changes to Phill's authoritative stats. Targets: `character_sheets/system_profiles/Jake_Thayne_System_Profile.md` if this is meant as new current Strength, `08_Retcons_and_Corrections.md` if a correction is confirmed; check established stat scope and whether this was an approximation during `[[sync]]`.
 
@@ -135,3 +135,15 @@ The older pending coverage repairs `ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVE
 **Sources:** `TX-ASC-20261108-007`–`-022` (callbacks 167–173). No transcript payloads or package statuses altered. No external source facts silently assumed.
 **Still PENDING:** `ALT-INDEX-20261108-008` (Jake Thayne Strength owner 45,000 vs older profile 45,477, unresolved scope), `ALT-CP-20261031-031` evidence status, older named GAP/coverage-repair items. Later transcript-index backlog remains independent.
 **Boundaries:** no 1M credit payment observed, new Court contract, tested ward-orb effectiveness, formal Academy enrolment, new System skill, future exercise completion or answer to latest tea/next-stop question. Current checkpoint CP040 retained; live endpoint currentized from indexed source without a new capture.
+
+## ALT-INDEX-20261109-001 — Owner export overlap, tea break, analysis section, pool and billiards
+**Status:** MERGED by `ALT-SYNC-20261109-101`.
+**Sources:** `TX-ASC-20261108-023`/`-024` (callback 174) and `TX-ASC-20261109-001`–`-005` (callbacks 174–175). Export msgs 3–211 = `TX-ASC-20261108-007`–`-022` (already merged by SYNC100, not re-indexed); 211–237 = `-023`/`-024`; 239–322 new. No fights. Experiments `EXP-ASC-0135`–`0139`.
+- [story] Tea break and Vex Inc explanation; disclosure dilemma; "strongly evidenced"; IA-017 and IA-042; analysis-instructor recommendation; pool; guide named Oren Thale; billiards; Phill's private marriage remark to Eli.
+- [corrections] pacing (~3 s), "darling" only for Phill, all four fully enrolled, no room-number recitation, ten years = nightly pool.
+
+## ALT-CP-20261109-041 — Billiards room, recreation complex
+**Status:** MERGED by `ALT-SYNC-20261109-101`. Endpoint: `TX-ASC-20261109-005` msg 0069 (Eli mid-reply to Phill's marriage remark).
+
+## ALT-SYNC-20261109-101 — Owner export: tea, analysis cases, pool and billiards
+**Status:** PARTIAL (all safe known facts merged; older items remain). **Targets updated:** `00_CURRENT_STATE.md`, `01_Character_Bible.md`, `03_Relationship_Map.md`, `04_Timeline.md`, `05_Open_Threads_and_Unfinished_Business.md`, `08_Retcons_and_Corrections.md`, `09_Open_Questions.md`, `character_sheets/covers/Jake_cover_of_Phill.md`, `court_of_shadows/02_…` and `03_…`, `vex_inc/07_…`, callbacks `174`–`175`, repo `reference/EXPERIMENT_INDEX.md` (+ list), `transcripts/packages.yaml` (`TX-ASC-20261108-023`/`-024`, `TX-ASC-20261109-001`–`-005` done). **Still open:** `GAP-ASC-20261103-001`, older coverage repairs, `ALT-CP-20261031-031` provenance, the currentization bonus question, Jake's title. Semantic-index backlog: zero.

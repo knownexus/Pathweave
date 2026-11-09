@@ -2,12 +2,12 @@
 
 **BRANCH GUARD:** ASCENDANT persistent canon only. Never use this state to update ROOT.
 
-**Current checkpoint:** ALT-CP-20261108-040 — Academy ward orientation walk, after Court Etiquette and Court Structure classes
-**Latest sync attempt:** `ALT-SYNC-20261108-100` — PARTIAL (15 safe November 8 index deltas promoted; Jake Strength conflict and older coverage remain PENDING).
+**Current checkpoint:** ALT-CP-20261109-041 — Academy recreation complex billiards room, after the intelligence-and-analysis section and the pool
+**Latest sync attempt:** `ALT-SYNC-20261109-101` — PARTIAL (owner export of 9 Nov indexed against already-synced captures; all safe new facts promoted; older coverage remains PENDING; Jake Thayne Strength 45,477 confirmed by owner).
 **Last complete safe-canon sync:** `ALT-SYNC-20261022-033`  
-**Saved endpoint:** Latest indexed durable transcript at `TX-ASC-20261108-022` msg 0013, after ward review, stealth gallery, Ranged Court and second-year infiltration debrief. Phill (Academy cover **Jake**) follows the guide, asking **"Where next sir? And do we have time for tea and biscuits?"** Vi (Umbra), Charlie (Jake Thayne) and Eli (Caleb) are present. **No reply/next stop captured.** Last formal checkpoint remains `ALT-CP-20261108-040` at earlier ward orientation.
-**Scene status:** paused at latest indexed evidence; this sync did **not** advance story or invent a new checkpoint.
-**Transcript source:** `TX-ASC-20261108-007`–`-022`, callbacks 167–173. `TX-ASC-20261108-020`/`-021` duplicate a debrief except for final word; one occurrence only. Earlier `-001`–`-006` owner export contamination and `GAP-ASC-20261103-001` remain as previously recorded.
+**Saved endpoint:** `TX-ASC-20261109-005` msg 0069, in the billiards room of the Academy recreation complex. Vi (Umbra) and Charlie (Jake Thayne) are playing pool; Oren Thale (the guide) is present. Phill (cover **Jake**) has just told Eli (Caleb) quietly that Vi feels different and **"if I think about something like marriage? It's her I think of."** Eli is answering thoughtfully (love isn't identical just because it's equally strong; don't explain it away because the relationship is young; no need to act on it tomorrow). **The export ends mid-reply**; nothing after it is captured.
+**Scene status:** paused at the latest indexed evidence; new checkpoint `ALT-CP-20261109-041` set at that endpoint.
+**Transcript source:** owner export `TX-ASC-20261109-001`–`-005` (322 msgs) **overlaps** already-synced material: export msgs 3–211 = `TX-ASC-20261108-007`–`-022` (SYNC100, callbacks 167–173); msgs 211–237 = live captures `TX-ASC-20261108-023`/`-024` (callback 174); msgs 239–322 (`-004` 0014 – `-005` 0069) are new (callback 175). Each event is indexed once. Earlier `-001`–`-006` contamination and `GAP-ASC-20261103-001` remain as recorded.
 **Rotation note:** the exact CP033 state is in `state_archive/00_CURRENT_STATE_THROUGH_ALT-CP-20261102-033.md`.
 
 ## Names — read before writing any Academy scene
@@ -56,7 +56,7 @@ All 1 Nov B-grade facts (Human (B) 350, Adaptive/Curious Spirit of Man, [Evoluti
 ## Commitments
 
 - ~~**Tonight:** Phill stays the night with Art.~~ Done (the night before this lesson day).
-- **Today (Academy, 8 Nov):** after ward orientation, Phill showed a tracer and untested orb, passed gallery stealth with Vi (Charlie/Eli detected), won Charlie's 1M first-hit archery wager (payment unknown), joined the failed second-year infiltration debrief, and gave Vi a harmless beep/boop cube. Latest scene: seeking next tour stop and tea/biscuits. Older unrelated commitments remain.
+- **Today (Academy, 8 Nov):** after ward orientation, Phill showed a tracer and untested orb, passed gallery stealth with Vi (Charlie/Eli detected), won Charlie's 1M first-hit archery wager (payment unknown), joined the failed second-year infiltration debrief, gave Vi a beep/boop cube, had tea while explaining Vex Inc, solved the IA-017 and IA-042 analysis cases (Oren will recommend him to the intelligence-analysis instructors), swam with Vi in the recreation-complex pool, and is now in the billiards room. **All four are fully enrolled** (owner). Older unrelated commitments remain.
 - The **Phill/Jake fight** is agreed for once Jake's combat seal is off; **no date is set**.
 
 ## Open threads
@@ -75,6 +75,6 @@ All 1 Nov B-grade facts (Human (B) 350, Adaptive/Curious Spirit of Man, [Evoluti
 - Semantic-index backlog: **zero** as of `ALT-SYNC-20261104-089` (all packages through `TX-ASC-20261104-005` are `semantic_index: done`).
 - Chunk numbers `135`–`137` are used twice in `reference/transcript_callback_index/` (parallel indexing sessions); both sets are valid.
 
-## Resume instruction — ALT-SYNC-20261108-100
+## Resume instruction — ALT-SYNC-20261109-101
 
-Court of Shadows Academy, 8 November: four prospective students (Phill as Jake, Umbra as Vi, Jake Thayne as Charlie, Caleb as Eli) have finished observing the second-year infiltration debrief after ward/stealth/archery tour segments. This same day's gallery stealth results: **Phill and Vi passed**, Charlie and Eli detected; old trained motor instincts still sealed, physical baseline/new learning intact. Phill won a **1M-credit** first-hit bow wager against Charlie; **payment not depicted**. His blue mana-frequency orb was only **described, not proven**; returned to him. Vi keeps a **harmless** red-button cube (twelfth press **boop**) and promises playful payback. **Exact latest user message** `TX-ASC-20261108-022` msg 0013: "Yes my love" then follows the guide and asks **"Where next sir? And do we have time for tea and biscuits?"** No guide response yet. They are on a **tour**; formal enrolment not established. Nessa is Art under a separate cover known only to Phill and Art, not Vi/Charlie/Eli. Keep cover names in public, no recap or advancement until RP resumes.
+Court of Shadows Academy, 8 November, recreation complex billiards room. The four students (**fully enrolled**, owner ruling) are Phill as Jake, Umbra as Vi, Jake Thayne as Charlie and Caleb as Eli. The guide is **Oren Thale**. Earlier today: tour, stealth, archery, debrief, tea (Vex Inc: "sharing knowledge and capability with the multiverse"), the disclosure dilemma, "strongly evidenced", case IA-017 (4-page dossier) and IA-042 (correlated observations treated as independent). Oren will recommend Phill to the intelligence-analysis instructors. At the pool Phill pushed Vi in and she pulled him in ("I love you too, Phill", private). In billiards (no magic in recreational matches) Phill cleared from the break against Oren, ran racks, and taught spin and a calibration drill; he was a **three-time European champion** before integration (ten years of nightly pool; Turkish summers). **Exact endpoint** `TX-ASC-20261109-005` msg 0069: Phill quietly told Eli that when he thinks of marriage, he thinks of Vi; Eli is mid-reply. Vi and Charlie are playing. Vi calls only Phill "darling". Keep covers in public; don't recite room numbers; no recap or advancement until RP resumes.
