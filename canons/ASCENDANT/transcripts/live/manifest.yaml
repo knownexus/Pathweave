@@ -3,16 +3,16 @@
 schema: pathweave-live-capture-manifest/v2
 canon: ASCENDANT
 capture_root: canons/ASCENDANT/transcripts/live/captures
-next_sequence: 111
-total_captures: 74
-total_messages: 1216
+next_sequence: 112
+total_captures: 75
+total_messages: 1231
 last_capture:
-  id: CAP-ASC-20261109-000110
-  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261109-000110.md
-  sha256: 7b57d953456335df6dc8bb96f39f6319c65a720a0d01243866e1370efe5a1f7d
-  message_count: 17
+  id: CAP-ASC-20261109-000111
+  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261109-000111.md
+  sha256: 64fb389ce3521c1f29a8f4066411e044203e4125b545d6dcde2ea9a37ec25150
+  message_count: 15
   overlap_with_previous: 0
 last_message:
   role: USER
-  starts: "*I grin and go back to watching the game* ((meanwhile Umbra, having heard every word due to being a goddess stood about 3 meters away, is doing an excellent job"
-  ends: "while Umbra, having heard every word due to being a goddess stood about 3 meters away, is doing an excellent job of not reacting externally to what Phill said))"
+  starts: "*I lean over* he's about to miss by 2cm"
+  ends: "*I lean over* he's about to miss by 2cm"
