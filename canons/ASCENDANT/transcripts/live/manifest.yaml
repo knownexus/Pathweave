@@ -3,16 +3,16 @@
 schema: pathweave-live-capture-manifest/v2
 canon: ASCENDANT
 capture_root: canons/ASCENDANT/transcripts/live/captures
-next_sequence: 112
-total_captures: 75
-total_messages: 1231
+next_sequence: 113
+total_captures: 76
+total_messages: 1248
 last_capture:
-  id: CAP-ASC-20261109-000111
-  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261109-000111.md
-  sha256: 64fb389ce3521c1f29a8f4066411e044203e4125b545d6dcde2ea9a37ec25150
-  message_count: 15
+  id: CAP-ASC-20261109-000112
+  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261109-000112.md
+  sha256: 077d4770b536af8c34f3b97cc124f62076732ff6e33618a9b206bb71b4880b6e
+  message_count: 17
   overlap_with_previous: 0
 last_message:
   role: USER
-  starts: "*I lean over* he's about to miss by 2cm"
-  ends: "*I lean over* he's about to miss by 2cm"
+  starts: "*I use shadows to make contact with Jake and Umbra, and teleport us to Artemis*"
+  ends: "*I use shadows to make contact with Jake and Umbra, and teleport us to Artemis*"
