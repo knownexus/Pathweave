@@ -146,5 +146,8 @@
 | EXP-ASC-0138 | IA-042 Silent Network assessment | assessment | completed | Phill, Vi, Charlie, Eli, Oren Thale | TX-ASC-20261109-004 #0018 |
 | EXP-ASC-0139 | Billiards demonstrations and spin crash course | demonstration | completed | Phill, Eli, Charlie, Vi, Oren Thale | TX-ASC-20261109-005 #0046 |
 | EXP-ASC-0140 | Personal family-home teleport connection for Caleb (proposal) | proposal | conditional agreement in principle; not constructed or tested | Phill (proposer, Academy cover Jake) and Caleb Thayne (prospective user, Academy cover Eli) | TX-ASC-20261109-006 #0011 |
+| EXP-ASC-0141 | Predicting pool shots from cue angle and ball positions | demonstration | confirmed on page | Phill (Academy cover Jake), observed by Caleb (Eli); shots by Umbra (Vi) and Jake Thayne (Charlie) | TX-ASC-20261109-011 #0035 |
+| EXP-ASC-0142 | Project Little Moon: Umbra-signature shadow construct (testing planned) | research project | built and working as a cultivation condition; spoofing and interaction tests not run | Phill (designer), Umbra (joint researcher, source of the signature), Caleb (authentication-test design), Jake Thayne (observer) | TX-ASC-20261109-014 #0003 |
+| EXP-ASC-0143 | Suspended reaction sphere and facility time reintegration (reported results) | prior test series (reported) | results reported by Phill; records handed to Jake; not repeated on page | Phill (researcher), Jake Thayne and Caleb (reviewers) | TX-ASC-20261109-013 #0032 |
 
-140 entries.
+143 entries.

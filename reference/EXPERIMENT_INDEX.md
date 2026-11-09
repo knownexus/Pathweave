@@ -1334,3 +1334,30 @@ Location: Court of Shadows Academy recreation complex billiards room, low-voiced
 Question: Could Caleb gain independently controlled, secure, personally keyed transport between his duties and family home, without Phill sending him each time?
 Result: Phill *claims* he can make an autonomous connection he could key to Caleb, permitting travel without Phill present, ordinary-use exclusion/follower protection and Caleb-controlled permanent closure, while bypassing even powerful wards. Those are **proposed properties not demonstrated or security-authorised in this exchange**. Caleb expresses definite interest **subject to family consent and Court/Academy approvals**, which he intends to seek. No permission is granted on page; no endpoint, teleport link, object or test is created. Do not infer permission from possible nondetection.
 Tags: #teleport #family #caleb #phill #proposal #consent #approval #untested
+
+## EXP-ASC-0141 — Predicting pool shots from cue angle and ball positions
+Start: TX-ASC-20261109-011 canons/ASCENDANT/transcripts/sessions/2026-11-09/TX-ASC-20261109-011/shard-001_messages-0001-0100.md msg 0035 — "I calculated it, the tables are perfect..."
+End:   TX-ASC-20261109-011 canons/ASCENDANT/transcripts/sessions/2026-11-09/TX-ASC-20261109-011/shard-001_messages-0001-0100.md msg 0036 — "came to rest a little over five centimetres from the red."
+Kind: demonstration · Status: confirmed on page · Who: Phill (Academy cover Jake), observed by Caleb (Eli); shots by Umbra (Vi) and Jake Thayne (Charlie)
+Location: Court of Shadows Academy recreation complex, billiards room
+Question: Can Phill predict, mid-shot, where the object and cue balls will finish from the cue position, angle and layout?
+Result: He had already predicted Charlie's 2 cm miss (`TX-ASC-20261109-007` 0015). He then predicted that Vi would pot and that the white would stop about 5 cm from the red; it stopped a little over 5 cm away. Eli: "To within a centimetre or so." Phill's limits (0037): against an equal player he can predict most choices until they miss, but he can't know a miss until the stroke; Charlie's inconsistency makes him harder to predict. No skill is involved; this is calculation.
+Tags: #billiards #prediction #physics #phill #demonstration
+
+## EXP-ASC-0142 — Project Little Moon: Umbra-signature shadow construct (testing planned)
+Start: TX-ASC-20261109-014 canons/ASCENDANT/transcripts/sessions/2026-11-09/TX-ASC-20261109-014/shard-001_messages-0001-0058.md msg 0003 — "Above the lotus, suspended within a carefully structured arrangement of causal anchors, hung a tiny crescent of darkness."
+End:   TX-ASC-20261109-014 canons/ASCENDANT/transcripts/sessions/2026-11-09/TX-ASC-20261109-014/shard-001_messages-0001-0058.md msg 0013 — "Then we have a useful hypothesis to test."
+Kind: research project · Status: built and working as a cultivation condition; spoofing and interaction tests not run · Who: Phill (designer), Umbra (joint researcher, source of the signature), Caleb (authentication-test design), Jake Thayne (observer)
+Location: Phill's private facility, Umbral Lotus chamber
+Question: Does Phill's independent structure reproduce only the environmental properties of Umbra's shadow, or also her authority and relationships? Could it fool her own shadows?
+Result: Established: an Umbral Lotus accepts the construct as Umbra's shadow, and it grew an independent Lotus from a deep-shadow lotus. It is not the crescent Umbra gave him, which is still on his chest. Phill's design separates the resonance from the relationships attached to it, which should in theory stop it interacting with her shadows directly; he is not sure, and hadn't considered spoofing. Agreed plan: passive recognition first, then response to instructions, with no Realm, Court or authentication systems involved, and with stopping conditions. Umbra's rule: no copies of her signature outside the facility meanwhile. No test was run on page.
+Tags: #shadow #umbra #resonance #construct #authentication #project-little-moon #untested
+
+## EXP-ASC-0143 — Suspended reaction sphere and facility time reintegration (reported results)
+Start: TX-ASC-20261109-013 canons/ASCENDANT/transcripts/sessions/2026-11-09/TX-ASC-20261109-013/shard-001_messages-0001-0060.md msg 0032 — "It can be causally seperate from time."
+End:   TX-ASC-20261109-013 canons/ASCENDANT/transcripts/sessions/2026-11-09/TX-ASC-20261109-013/shard-001_messages-0001-0060.md msg 0036 — "The latest batch of experiments and the notes and results of all of them"
+Kind: prior test series (reported) · Status: results reported by Phill; records handed to Jake; not repeated on page · Who: Phill (researcher), Jake Thayne and Caleb (reviewers)
+Location: Phill's private facility, Phill's alchemy lab
+Question: Can a reaction be detached from time, run for months at its own natural rate, and be reintegrated seconds later with no temporal residue or mana contamination? Does the same hold for the whole 300:1 facility?
+Result: Phill reports he can't distinguish reintegrated products from ones that weren't detached, other than by analysing the causal connections themselves. The System does not discriminate between them, and nothing in the facility produces residue. Comparison batches with controls, and failed runs, are documented; the latest batch and its records went to Jake. Caleb notes that finding no detectable residue is not proof that none exists. The mechanism is to be discussed with Aeon or Villy.
+Tags: #temporal #alchemy #causality #reaction-sphere #phill #reported

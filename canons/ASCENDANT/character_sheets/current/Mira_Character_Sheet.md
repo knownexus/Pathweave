@@ -61,3 +61,6 @@ Natural, informal, dry/playful, affectionate without automatic agreement. She ha
 
 ## Currentization — ALT-SYNC-20261102-082
 - Met Sable (passed inspection); "the fox is richer than Umbra".
+
+## 9 November afternoon — ALT-SYNC-20261109-104 (sources `TX-ASC-20261109-011`–`-015`, callbacks 179–181)
+- Told of Phill and Umbra's engagement in her living room. Happy, and a little jealous and wobbly; cried; cuddles and comfort cookies. Wants a talk about her own future with Phill ("I just need it to look like us"). Her rule: announcements come with baked goods.

@@ -239,3 +239,14 @@ Like Section 2, this is **not a question Phill can answer**. It is a documented 
 - How does Eli finish his reply, and does Phill ever tell Vi what he said about marriage?
 - Does the intelligence-analysis department take up Oren's recommendation?
 - Is Oren Thale staff, a senior trainee or something else? (Role not stated beyond guide.)
+
+## Open questions — ALT-SYNC-20261109-104 (sources `TX-ASC-20261109-011`–`-015`, callbacks 179–181)
+- How will Art, Artemis and Eve react to the engagement, and how will Novi?
+- What is the memory that Novi giggled about?
+- Will Umbra take a married name? (Her choice; undecided.)
+- Does the ring's corridor work as intended?
+- Can the Little Moon construct interact with or spoof Umbra's shadows?
+- What is in the training room and the workshop?
+- Will Court approval be given for Caleb's family to use the suite?
+- What will Aeon's gossip rubric be?
+- Will Blue ever be offered the Profession Legacy?

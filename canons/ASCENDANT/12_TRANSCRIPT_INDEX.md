@@ -250,6 +250,11 @@ High-value common-ancestry package:
 | 230 | `TX-ASC-20261109-008` | 2026-11-09 | Live capture CAP-ASC-20261109-000112 | 17 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
 | 231 | `TX-ASC-20261109-009` | 2026-11-09 | Live capture CAP-ASC-20261109-000113 | 19 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
 | 232 | `TX-ASC-20261109-010` | 2026-11-09 | Live capture CAP-ASC-20261109-000114 | 15 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
+| 233 | `TX-ASC-20261109-011` | 2026-11-09 | Pathweave Status Update | 142 retained messages in 2 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 234 | `TX-ASC-20261109-012` | 2026-11-09 | Pathweave Status Update | 96 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 235 | `TX-ASC-20261109-013` | 2026-11-09 | Pathweave Status Update | 60 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 236 | `TX-ASC-20261109-014` | 2026-11-09 | Pathweave Status Update | 58 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 237 | `TX-ASC-20261109-015` | 2026-11-09 | Pathweave Status Update | 81 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
 
 Latest exact source (indexed by `ALT-SYNC-20261102-076`): the owner export "Show session card" (2026-11-02T13:39:21Z, three parts, 380 messages) is packaged as `TX-ASC-20261102-006` (export msgs 0001–0141), `-007` (0142–0359) and `-008` (0360–0380); the raw parts are kept in `transcript_archive/source_imports/2026-11-02/`. It runs continuously from `[[start]]` after `ALT-CP-20261101-032` to the `ALT-CP-20261102-033` endpoint. It contains the text of live captures CAP-000062–000065 (`TX-ASC-20261102-002`–`-005`), but not CAP-000061's single message, and is the only exact source for export msgs 0001–0286, 0310 and 0362–0380. Callback chunks `135`–`137`; the capture-to-export mapping table is in chunk `137`.
 

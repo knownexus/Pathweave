@@ -930,3 +930,18 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 - **Engagement celebrations (RECORDED, not a wedding):** Charlie offered to cover the first round and ordered Phill a delivered Last Word; both brothers toasted Phill and Umbra, who are still **fiancés**. The **bill was not shown paid**. No wedding date, ring, ceremony or formal announcement to the Court or other partners on this source (`TX-ASC-20261109-010` msgs 0001–0014).
 - **Chosen-family announcement (SPOKEN, reply OPEN):** Phill told Charlie, with Caleb present, that **Eli had officially accepted Phill as a brother too**. Only the announcement and Phill's understanding are captured; the original exact acceptance exchange and Charlie's response remain outside these messages. Do not invent a legal Thayne adoption or surname change (`-010` msg 0015).
 - **Current story endpoint:** Phill finishes saying the above to Charlie in the bar, after a few minutes of quietly enjoying everyone's company. Next response is not in the indexed package. Existing Caleb family-link permission, other-partner conversations and Academy identity uncertainty remain open separately.
+
+## Open and closed matters — ALT-SYNC-20261109-104 (sources `TX-ASC-20261109-011`–`-015`, callbacks 179–181)
+- **Telling partners (OPEN):** Mira done (`-015`). Still to tell: **Art, Artemis, Eve**, in person, together where possible; **then Novi**, so she doesn't announce it first.
+- **Mira's future talk (OPEN):** about their own future; Phill to bring his own wants.
+- **Engagement ring corridor (UNTESTED):** Umbra wants to examine the resonance and test the corridor privately.
+- **Project Little Moon (OPEN, `EXP-ASC-0142`):** staged tests (passive recognition, then response to instructions; Caleb designs the authentication tests). No signature copies outside the facility meanwhile.
+- **Home plans (OPEN):** the Court poison garden, with nightshade separated from the paths and Jake consulting; Phill's decoration of part of Umbra's residence (proposals needed; reading corner; guest room); Umbra's prize book for the garden design. Married names undecided (Umbra's choice).
+- **Caleb's family suite (OPEN):** Court paperwork by Caleb; Maja's in-person visit without the child; her biometric profile; furnishing and planting; time-exclusion setting; a double-date dinner (Phill, Umbra, Caleb, Maja), with Jake on another evening. Possible later separation into its own space.
+- **Gifts offered to Caleb's family (OPEN):** protective jewellery for Maja (Caleb will ask her); wards for their home and the parents' homes (consent first). Villy wants Phill's wards around the Order.
+- **Gossip competition / FIB (NOT STARTED):** Aeon's rubric pending; one submission each; no contacting sources before the start. Leads: Villy on Jake, Maja on Caleb, Novi's giggled memory on Umbra (Umbra wants to hear it from Novi herself).
+- **Filo and the Asphodel (ONGOING):** Jake's passive observation project; tell only Villy; keep out of catalogues that visitors can see.
+- **Legacy books (OPEN):** possible future offer, the Profession book to Blue; nothing offered.
+- **Jake's lab (OPEN):** first experiments; joint redesign with Phill; Jake to contribute techniques.
+- **Pool:** Charlie wants a rematch with Vi.
+- **Telling Mira what happened with Artemis:** Phill is mid-explanation at the endpoint.
