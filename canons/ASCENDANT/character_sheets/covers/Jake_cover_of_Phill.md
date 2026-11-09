@@ -271,3 +271,6 @@ Cover-layer facts from the owner-designated canonical transcript, in story order
 ## Academy tour continuation — ALT-SYNC-20261108-100 (sources `TX-ASC-20261108-007`–`-022`, callbacks 167–173)
 - Under Jake cover, Phill passed the stealth corridor through deliberate cognitive-thread observation, won the 1M-credit first marked-hit bow wager against Charlie (payment unshown), then built a near-centre novice archery grouping through practice and a sling. No new System skill or restored prior bodily habits; Strength/general physical coordination remain.
 - Values ethical autonomy in Court work, accessible leadership, reflective debrief and safe planning. Blue ward-frequency orb remains untested and returned to him. The latest durable transcript ends with him asking guide for next stop and tea/biscuits. No confirmed enrolment.
+
+## ALT-SYNC-20261109-101 (sources `TX-ASC-20261108-023`/`-024` and `TX-ASC-20261109-004`/`-005`, callbacks 174–175)
+- Fully enrolled (owner). Under Jake cover he solved IA-017 and IA-042, will be recommended to the intelligence-analysis instructors, and revealed his billiards history (three-time European champion before integration) to Oren, Vi, Charlie and Eli. Told Eli privately that he thinks of marriage with Vi.

@@ -910,3 +910,11 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 - **Second-year team (FIRST RUN FAILED; NEXT WORK OPEN):** after compromised cover and failed objective, revised plan/recording review assigned for **tomorrow**; no repeat yet. The abort/halt discussion was not enacted as Court doctrine (`-019`–`-022`).
 - **Vi's cube (HELD BY VI):** the twelfth press booped; harmless; she promises a playful future response (not depicted).
 - **Most recent transcript endpoint supersedes older immediate ward-staff conversation:** Phill asks guide for next stop and tea/biscuits at `-022` msg 0013; answer not captured.
+
+## Open and closed matters — ALT-SYNC-20261109-101 (sources `TX-ASC-20261108-023`/`-024` and `TX-ASC-20261109-004`/`-005`, callbacks 174–175)
+- ~~**Tea and biscuits / next stop:**~~ **Done:** tea break, then the intelligence-and-analysis section and recreation complex.
+- **Analysis-instructor recommendation (OPEN):** Oren Thale will recommend Phill (Jake) to the intelligence-analysis instructors as someone willing to teach; no meeting or appointment yet.
+- **Phill's marriage feelings about Vi (PRIVATE, OPEN):** told only to Eli, quietly; Eli's reply is mid-way at the endpoint. Vi does not know. No proposal or plan exists.
+- **Billiards (OPEN):** Phill offered a handicap/proper games and teaching; Eli wants him to play properly; Vi and Charlie are mid-game. No result recorded.
+- **Vi's payback for the pool push:** she already pulled him in; any further revenge is not established.
+- Still open from SYNC100: 1M archery payment, ward-orb test, second-year revised plan, the guide's letter, Vi's cube payback.

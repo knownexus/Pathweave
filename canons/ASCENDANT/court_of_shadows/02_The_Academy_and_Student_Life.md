@@ -83,3 +83,8 @@ The Academy kitchen supervisor introduced himself as **Bram**. Phill (cover Jake
 - Instructor did **not** know the Mistress's archery skill. Guide wished to ask her about Academy training's purpose, and intends a letter, not sent.
 - Blue orb described by Phill to induce slow mana-frequency drift on simple wards (estimated ~80%) remains **untested**, no Court-ward use and no authorised demonstration yet.
 - A three-person second-year infiltration simulation ended **objective incomplete and cover compromised**. The visitors joined the constructive debrief, discussing acceptable risk, communication, mission halts, withdrawal and leader responsibility. Instructors gave the trainees a revised-plan assignment for tomorrow; the group was still touring. Final captured user line asks guide for next stop and tea and biscuits (`-022`).
+
+## Intelligence-and-analysis section and recreation complex — ALT-SYNC-20261109-101 (sources `TX-ASC-20261108-023`/`-024` and `TX-ASC-20261109-004`/`-005`, callbacks 174–175)
+- The tour guide is **Oren Thale**. All four undercover students are **fully enrolled** (owner).
+- **Intelligence and analysis:** training packets such as **IA-017 "The Missing Cipher Case"** (sealed case K-74 missing; a junior clerk suspected; a 45-minute exercise) and **IA-042 "The Silent Network"** (a seven-person network with three silent nodes). Sample reports carry a heading the guide retitled "HIGH-CONFIDENCE ASSESSMENTS — EVIDENCE ATTACHED".
+- **Recreation complex:** a six-lane swimming pool plus a leisure pool; changing rooms with **DRY, CLEAN, REFRESH** runes. **Billiards:** two tables in the recreation complex and one in the Block Four common room; magic is kept out of recreational matches.

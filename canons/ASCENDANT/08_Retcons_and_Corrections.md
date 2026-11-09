@@ -484,3 +484,11 @@ Portrayal corrections the owner issued in play; the corrected version is control
 - **Owner `TX-ASC-20261108-013` msg 0009:** all four undercover participants have the *usual movement knowledge, instincts and muscle memory* sealed. Phill uses separately tasked cognitive threads to reconstruct movements; Umbra consciously applies retained theoretical knowledge; Charlie/Jake Thayne and Eli/Caleb have neither automatic compensator. Knowing movement theory does not instantly confer flawless execution.
 - **Owner `TX-ASC-20261108-016` msg 0015:** Phill's underlying strength and general coordination persist; the seal does not prevent **new** movement patterns being learned through repetition. New novice archery practice is **not restoration** of prior muscle memory or acquisition of a System skill.
 - `ALT-INDEX-20261108-008` **remains PENDING**: owner says Jake Thayne Strength 45,000 while earlier level-349 system profile lists 45,477. Exact scope/rounding is not resolved by this sync.
+
+## Corrections — ALT-SYNC-20261109-101 (sources `TX-ASC-20261108-023`/`-024` and `TX-ASC-20261109-004`/`-005`, callbacks 174–175)
+- **Overlap (index once):** export `TX-ASC-20261109-001`–`-005` msgs 3–237 are the same events as `TX-ASC-20261108-007`–`-024`; never count them twice. The `-020`/`-021` duplicate debrief appears once in the export.
+- **Owner `TX-ASC-20261109-004` 0024–0026:** pacing. With 2,048 threads at doubled speed Phill finishes a packet in about 3 seconds while others are still on page one. Vi calls only Phill "darling", not Charlie. Don't overgenerate scenario data.
+- **Owner `-005` 0004:** **all four are fully enrolled**. The guide's "if you choose to enrol" was assistant error; this supersedes SYNC100's "formal enrolment not established". Don't have Vi recite room numbers.
+- **Owner `-005` 0006:** personalities re-grounded (no drift into generic characterisation).
+- **Owner `-005` 0026:** Eli didn't know Phill's pool history.
+- **Owner `-005` 0038:** "ten years" means ten years of nightly pool before the System, not ten years with Umbra.

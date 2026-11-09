@@ -1280,3 +1280,48 @@ Question: Which planning, risk assessment, delegation and communication failures
 Result: Instructor challenges the team's blame of stale patrol intelligence. Phill recommends agreed contingencies and flexible adapt/reassess/abort thresholds; Vi stresses individual judgement and teammate risk. The team acknowledges failed communication, weak cover and poor planning. In TX-ASC-20261108-022 msgs 0002–0006 Vi argues any operative can halt an immediate dangerous escalation, distinct from abandoning the whole mission; Phill insists on communicating objections where possible and avoiding single-point dependence. Vi maintains that extraordinary risk cannot always be avoided and that informed acceptance differs from expendability. The trainees revise their thinking, not a Court-wide doctrine; instructor asks them to review recordings and defend a new plan **tomorrow**, without any completed follow-up shown. TX-ASC-20261108-021 msgs 0003–0010 duplicate the prior -020 discussion, not another debrief.
 Related: EXP-ASC-0133
 Tags: #academy #infiltration #debrief #assessment #abort-authority #team-safety #contingency #teamwork
+
+## EXP-ASC-0135 — Ward-obsolescence disclosure dilemma
+Start: TX-ASC-20261109-003 canons/ASCENDANT/transcripts/sessions/2026-11-09/TX-ASC-20261109-003/shard-001_messages-0001-0049.md msg 0045 — "Depends on the question my good sir *I take another sip* Do you have o"
+End:   TX-ASC-20261109-004 canons/ASCENDANT/transcripts/sessions/2026-11-09/TX-ASC-20261109-004/shard-001_messages-0001-0028.md msg 0001 — "Jake sets his teacup down with extraordinary solemnity, straightens hi"
+Kind: assessment · Status: completed · Who: Phill, the guide (Oren Thale), Vi, Charlie, Eli
+Location: Academy tea break
+Question: What should Vex do if it finds a cheap technique that defeats most conventional wards?
+Result: Develop and release the fix first, then announce the exploit; "I publish when disclosure makes people safer than secrecy." Related: same events as `TX-ASC-20261108-023`/`-024` (CAP 000108–000109).
+Tags: #disclosure #wards #vex #ethics
+
+## EXP-ASC-0136 — "Strongly evidenced": fact versus assumption
+Start: TX-ASC-20261109-004 canons/ASCENDANT/transcripts/sessions/2026-11-09/TX-ASC-20261109-004/shard-001_messages-0001-0028.md msg 0006 — "Truth"
+End:   TX-ASC-20261109-004 canons/ASCENDANT/transcripts/sessions/2026-11-09/TX-ASC-20261109-004/shard-001_messages-0001-0028.md msg 0011 — "The guide considers Jake's answer for several seconds.Then a slow smil"
+Kind: assessment · Status: completed · Who: Phill, Oren Thale, Vi
+Location: Intelligence and analysis section
+Question: Should analysts label conclusions as fact?
+Result: Phill: a "fact" that proves false was a well-dressed assumption; write "strongly evidenced". The guide retitles a sample report heading. Related: `TX-ASC-20261108-024`.
+Tags: #analysis #epistemology #intelligence
+
+## EXP-ASC-0137 — IA-017 Missing Cipher Case dossier
+Start: TX-ASC-20261109-004 canons/ASCENDANT/transcripts/sessions/2026-11-09/TX-ASC-20261109-004/shard-001_messages-0001-0028.md msg 0012 — "*I use all of my available cognitive threads to analyse the content on"
+End:   TX-ASC-20261109-004 canons/ASCENDANT/transcripts/sessions/2026-11-09/TX-ASC-20261109-004/shard-001_messages-0001-0028.md msg 0017 — "The guide looks at Jake.Then at the four-page dossier.Then at the orig"
+Kind: assessment · Status: completed · Who: Phill (all threads), Oren Thale
+Location: Intelligence and analysis section
+Question: What does the evidence actually support about the missing sealed case K-74?
+Result: A 4-page evidenced dossier with confidence-weighted assumptions; the accusation against the clerk is unsupported and would distort the investigation; a 45-minute exercise done near-instantly.
+Tags: #analysis #threads #intelligence
+
+## EXP-ASC-0138 — IA-042 Silent Network assessment
+Start: TX-ASC-20261109-004 canons/ASCENDANT/transcripts/sessions/2026-11-09/TX-ASC-20261109-004/shard-001_messages-0001-0028.md msg 0018 — "Sounds fun"
+End:   TX-ASC-20261109-005 canons/ASCENDANT/transcripts/sessions/2026-11-09/TX-ASC-20261109-005/shard-001_messages-0001-0069.md msg 0001 — "Jake smiles and places the packet back on the table.Jake: 'Well, sir, "
+Kind: assessment · Status: completed · Who: Phill, Vi, Charlie, Eli, Oren Thale
+Location: Intelligence and analysis section
+Question: Is a silent seven-person network under coordinated attack?
+Result: Phill finished in about 3 seconds: three silent nodes share one failing relay and the distress signals share its distortion, so correlated observations were treated as independent; the guide will recommend him to the instructors. OOC pacing correction recorded.
+Tags: #analysis #threads #intelligence
+
+## EXP-ASC-0139 — Billiards demonstrations and spin crash course
+Start: TX-ASC-20261109-005 canons/ASCENDANT/transcripts/sessions/2026-11-09/TX-ASC-20261109-005/shard-001_messages-0001-0069.md msg 0046 — "*I look at the table, not bothering to use extra threads, analyse the "
+End:   TX-ASC-20261109-005 canons/ASCENDANT/transcripts/sessions/2026-11-09/TX-ASC-20261109-005/shard-001_messages-0001-0069.md msg 0063 — "Vi pauses with the triangle in her hands, considering the suggestion.V"
+Kind: demonstration · Status: completed · Who: Phill, Eli, Charlie, Vi, Oren Thale
+Location: Recreation complex billiards room
+Question: How does pre-System pool mastery translate, and can it be taught quickly?
+Result: Table clearances from the break, a spin-curved two-contact pot on Eli's layout, a swerve past five blockers, a massé circle back to the spot; then top, back and side spin taught and the full-length calibration drill.
+Tags: #billiards #teaching #physics
