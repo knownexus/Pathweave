@@ -3,16 +3,16 @@
 schema: pathweave-live-capture-manifest/v2
 canon: ASCENDANT
 capture_root: canons/ASCENDANT/transcripts/live/captures
-next_sequence: 114
-total_captures: 77
-total_messages: 1267
+next_sequence: 115
+total_captures: 78
+total_messages: 1282
 last_capture:
-  id: CAP-ASC-20261109-000113
-  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261109-000113.md
-  sha256: 1b1ee8b85f2d5dc4624a39aa31a76b914e0f26ce0f00242c5866e9a1a0c00c67
-  message_count: 19
+  id: CAP-ASC-20261109-000114
+  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261109-000114.md
+  sha256: a046ca3c74bee08137e288021b7354e20e3f9ca98997a5ef88316e5143213932
+  message_count: 15
   overlap_with_previous: 0
 last_message:
   role: USER
-  starts: "Me too *I smile widely and genuinely, and kiss her*"
-  ends: "Me too *I smile widely and genuinely, and kiss her*"
+  starts: "*I squeeze her hand gently and just enjoy the company for a few minutes* ((afterwards)) *I turn to eli and Charlie* There's also some other news Charlie, which "
+  ends: "s also some other news Charlie, which eli and I were waiting for a decent time with drinks to discuss *I grin* Eli has officially accepted me as his brother too"
