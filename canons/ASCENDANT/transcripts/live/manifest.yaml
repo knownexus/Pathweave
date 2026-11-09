@@ -3,16 +3,16 @@
 schema: pathweave-live-capture-manifest/v2
 canon: ASCENDANT
 capture_root: canons/ASCENDANT/transcripts/live/captures
-next_sequence: 110
-total_captures: 73
-total_messages: 1199
+next_sequence: 111
+total_captures: 74
+total_messages: 1216
 last_capture:
-  id: CAP-ASC-20261108-000109
-  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261108-000109.md
-  sha256: 4d95f7d2b4499444886b206a99654f90fe67239a048d9cfa98f1cf458980e64e
-  message_count: 15
-  overlap_with_previous: 1
+  id: CAP-ASC-20261109-000110
+  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261109-000110.md
+  sha256: 7b57d953456335df6dc8bb96f39f6319c65a720a0d01243866e1370efe5a1f7d
+  message_count: 17
+  overlap_with_previous: 0
 last_message:
   role: USER
-  starts: "*I use all of my available cognitive threads to analyse the content once they're revealed* ((produce a multiple page dossier containing all strongly evidenced i"
-  ends: " of any evidence, unknown due to insufficient or contradictory evidence, or believed to be false. Then use shadow writing to produce this all in a few seconds))"
+  starts: "*I grin and go back to watching the game* ((meanwhile Umbra, having heard every word due to being a goddess stood about 3 meters away, is doing an excellent job"
+  ends: "while Umbra, having heard every word due to being a goddess stood about 3 meters away, is doing an excellent job of not reacting externally to what Phill said))"
