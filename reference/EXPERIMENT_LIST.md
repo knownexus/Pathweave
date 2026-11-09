@@ -145,5 +145,6 @@
 | EXP-ASC-0137 | IA-017 Missing Cipher Case dossier | assessment | completed | Phill (all threads), Oren Thale | TX-ASC-20261109-004 #0012 |
 | EXP-ASC-0138 | IA-042 Silent Network assessment | assessment | completed | Phill, Vi, Charlie, Eli, Oren Thale | TX-ASC-20261109-004 #0018 |
 | EXP-ASC-0139 | Billiards demonstrations and spin crash course | demonstration | completed | Phill, Eli, Charlie, Vi, Oren Thale | TX-ASC-20261109-005 #0046 |
+| EXP-ASC-0140 | Personal family-home teleport connection for Caleb (proposal) | proposal | conditional agreement in principle; not constructed or tested | Phill (proposer, Academy cover Jake) and Caleb Thayne (prospective user, Academy cover Eli) | TX-ASC-20261109-006 #0011 |
 
-139 entries.
+140 entries.
