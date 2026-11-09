@@ -122,3 +122,7 @@ Cover-layer facts from the owner-designated canonical transcript, in story order
 ## 9 November — proposal witness and family-link discussion (ALT-SYNC-20261109-102)
 - Eli (Caleb) was Phill's quiet confidant about his hopes for marriage with Umbra; he spoke about his own wife, child and desire for protected family time. Phill offered a personally keyed independent teleport link to and from Caleb's home; Caleb is interested **only after** family consultation and Court/Academy security approval. No actual link/permission/test.
 - Eli directly witnessed Phill's later **real** proposal to Vi/Umbra at a bar and her acceptance. He knows they are **engaged**; his knowledge of the earlier talk should not be transferred to others. Charlie's funeral was a fictional pool joke that made him laugh, not a real death.
+
+## 9 November — toast and chosen-brother announcement (ALT-SYNC-20261109-103)
+- Under **Eli** cover, Caleb proposes an engagement toast and says **"To Jake and Vi"** while the brothers celebrate, preserving Academy cover names. Charlie offered the first round; no payment shown (`TX-ASC-20261109-010` msgs 0001–0006).
+- Phill, with Caleb present, announces to Charlie that **"Eli has officially accepted me as his brother too."** This is a source-backed announcement, **not** a transcript of the original acceptance or a legal family change. Caleb's reply and Charlie's response are not captured (`-010` msg 0015).

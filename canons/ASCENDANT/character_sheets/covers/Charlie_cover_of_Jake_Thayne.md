@@ -132,3 +132,7 @@ Cover-layer facts from the owner-designated canonical transcript, in story order
 ## 9 November — pool loss and proposal witness (ALT-SYNC-20261109-102)
 - Charlie (Jake Thayne) lost a pool match to Vi/Umbra, endured Phill's flamboyant **fictional** memorial services for his pool career and remained alive to complain about them. The group later reached a bar with Oren Thale.
 - At the bar Charlie, alongside Eli, **directly witnessed** his chosen brother Phill/Jake kneel and ask Vi/Umbra to marry him; she accepted. Charlie knows they are **fiancés, not married**. This does not reveal earlier whispered dialogue between Phill and Eli, Art's Nessa cover or any unconfirmed bystander identity exposure.
+
+## 9 November — engagement toast and news from Phill (ALT-SYNC-20261109-103)
+- Charlie/Jake Thayne warmly supports Phill/Jake and Vi/Umbra's engagement, enjoys joking about a future sister-in-law, offers to pay for the first round (not proven paid), orders Phill a delivered **Last Word** cocktail, and toasts the happy couple (`TX-ASC-20261109-010` msgs 0001–0006).
+- Phill then directs a further announcement to Charlie: **Eli has officially accepted Phill as a chosen brother too**. Charlie has heard the announcement; the package ends without his reaction. Do not infer Caleb and Phill became biological/legal brothers or that other listeners learned the original acceptance details (`-010` msg 0015).

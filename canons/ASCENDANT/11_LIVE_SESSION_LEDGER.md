@@ -11,7 +11,7 @@
 - Parent fork: ROOT (legacy `MAIN`) at `CP-20261002-004 / SYNC-20261002-003`
 - Last checkpoint ID: `ALT-CP-20261109-041`
 - Last successful **complete** safe-canon sync ID: `ALT-SYNC-20261022-033`
-- Latest sync attempt: `ALT-SYNC-20261109-102` (`PARTIAL — five source-grounded 9 Nov deltas merged; prior checkpoint-provenance and named coverage repairs remain unresolved`)
+- Latest sync attempt: `ALT-SYNC-20261109-103` (`PARTIAL — both new 9 Nov index entries merged, older checkpoint provenance and coverage repairs remain unresolved`)
 - Next checkpoint sequence: `042`
 - Pending/PARTIAL ASCENDANT checkpoints: `1` (`ALT-CP-20261031-031`)
 - Pending named coverage-repair items tracked here: `10`
@@ -145,11 +145,19 @@ The older pending coverage repairs `ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVE
 **Checkpoint boundary:** no fresh formal checkpoint or transcript captured in this OOC maintenance chat; `ALT-CP-20261109-041` remains the last formal checkpoint while `00_CURRENT_STATE.md` is currentized to `TX-ASC-20261109-009` msg 0019.
 
 ## ALT-INDEX-20261109-007 — Engagement first toast, Last Word cocktail and Umbra's happy surprise
-**Status:** PENDING (source indexed; no long-term-canon promotion).
+**Status:** MERGED at `ALT-SYNC-20261109-103` (source indexed; no long-term-canon promotion).
 **Source:** `TX-ASC-20261109-010` msgs 0001–0014; callback `178`; predecessor `TX-ASC-20261109-009` msgs 0017–0019.
 - [relationship/scene] Immediately after Umbra accepts Phill's proposal, both call each other fiancé/fiancée and anticipate being married in future; **status stays engaged, not married**. Charlie warmly thanks them as a witness and anticipates Vi as his future sister-in-law; Eli offers a toast. Charlie says first round is on him, then orders Phill a **Last Word** cocktail, which bartender brings. Charlie toasts the couple's long, happy marriage, Eli uses Academy cover names **"Jake and Vi"**, and the four raise/clink glasses. No bill-payment completion is evidenced. Vi is genuinely delighted and mildly stunned that Phill surprised her and she need not orchestrate everything; they trade tenderness and jokes about future shared evenings, paperwork and kisses. No wedding date, ring, celebration beyond scene, legal name, status change to other partners or newly conferred ability. Targets: `03_Relationship_Map.md`, `04_Timeline.md`, `01_Character_Bible.md` only if portrayal clarification needed; relevant Phill/Umbra/Jake Thayne/Caleb mirrors and Academy cover mirrors after higher-authority update.
 
 ## ALT-INDEX-20261109-008 — Phill announces Caleb has accepted him as a brother
-**Status:** PENDING (announcement indexed; original prior acceptance exchange not shown in this package).
+**Status:** MERGED at `ALT-SYNC-20261109-103` (announcement indexed; original prior acceptance exchange not shown in this package).
 **Source:** `TX-ASC-20261109-010` msg **0015**; callback `178`.
 - [family/knowledge] After several quiet minutes Phill turns to Eli/Caleb and Charlie/Jake Thayne and says there is further news they had been waiting to tell Charlie: **"Eli has officially accepted me as his brother too."** It is an explicit statement of a chosen-brother relationship, consistent with the prior canon's chosen-family framing, **not** new biological or legal kinship. Phill's utterance and directed revelation to Charlie are shown; the **original act of Caleb's acceptance and Charlie's response are not on page here** and must not be reconstructed. Do not assume surname adoption, signed agreement, Court rank, or other effects. Targets: `03_Relationship_Map.md`, `04_Timeline.md`, `05_Open_Threads_and_Unfinished_Business.md` if needed, Caleb/Jake Thayne/Phill mirrors and cover references (only after authority update). Latest captured endpoint is Phill's announcement.
+
+## ALT-SYNC-20261109-103 — engagement toast and accepted-brother announcement
+**Status:** PARTIAL (all two new indexed entries safe-merged; legacy coverage and checkpoint provenance remain unresolved).
+**Merged:** ALT-INDEX-20261109-007, ALT-INDEX-20261109-008.
+**Sources:** `TX-ASC-20261109-010` msgs 0001–0015, callback 178; prior actual accepted engagement `TX-ASC-20261109-009`. No alteration to immutable transcripts/packages; no formal checkpoint or story advancement from this maintenance conversation.
+**Updated targets:** `01_Character_Bible.md`, `03_Relationship_Map.md`, `04_Timeline.md`, `05_Open_Threads_and_Unfinished_Business.md`, `00_CURRENT_STATE.md`, Court Academy student-life file, real-person mirrors Phill/Umbra/Caleb/Jake Thayne and their Academy cover records Jake/Vi/Eli/Charlie. High-authority relationship facts added before corresponding portrayal mirrors.
+**Result:** Phill and Umbra remain **fiancés**, not married; Charlie's warm witness support, a delivered **Last Word**, and engagement toast are documented, **no payment completed on page**. Phill announced to Charlie that Caleb had officially accepted Phill as a brother too. This establishes the announcement and Phill's claim of chosen-brother acceptance, not the exact original conversation, a new legal/biological relationship, or Charlie's response.
+**Still PENDING:** `ALT-CP-20261031-031` original UNKNOWN provenance, pre-existing coverage repair/GAP issues. Unverified third-party cover recognition, Caleb family-home connection approval, wedding details/other-partner notifications remain open in long-term threads; no invented resolution.
