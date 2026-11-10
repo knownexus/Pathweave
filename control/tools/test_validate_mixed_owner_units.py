@@ -30,12 +30,15 @@ class MixedOwnerUnitTests(unittest.TestCase):
         self.assertEqual(sum(x["fully_reconciled_sections"] for x in reports.values()), 0)
 
     def test_route_requires_explicit_label_and_preview_mode(self):
-        for domain in DOMAINS:
-            answer = route(ROOT, domain, "relationships/phill_umbra", 30)
+        for domain, hint in (
+            ("character_bible", "characters/umbra"),
+            ("relationship_map", "relationships/phill_umbra"),
+        ):
+            answer = route(ROOT, domain, hint, 30)
             self.assertGreater(answer["matches"], 0)
             self.assertTrue(all(x["authority_mode"] == "preview_only" for x in answer["results"]))
             self.assertTrue(all(x["label"] for x in answer["results"]))
-            self.assertTrue(all(x["proposed_hint"] == "relationships/phill_umbra"
+            self.assertTrue(all(x["proposed_hint"] == hint
                                 for x in answer["results"]))
 
     def test_ambiguous_jake_is_not_an_alias(self):
