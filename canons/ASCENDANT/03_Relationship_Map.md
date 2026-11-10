@@ -1048,3 +1048,15 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 - **Phill ↔ Viridia:** warm and teasing ("Viri dear"); she keeps the tennis ball.
 - **Eve ↔ Villy/Viridia:** first collaboration, via the Specimen 001 exhibit (by Vex).
 - **Still to be told of the engagement:** Art, Artemis and Novi.
+
+## Currentization — ALT-SYNC-20261110-107 (sources `TX-ASC-20261110-007`–`-011`, callbacks 188–190)
+- **Phill ↔ Villy:**
+  - Deep trust. Villy volunteered to be imprisoned by Phill's security, and Phill carefully preserved Villy's Chosen bond with Jake.
+  - He let Villy audit and erase the Abyss capture under their old sealed-partition protocol.
+  - **The 7 Oct listening offer** (`TX-ASC-20261007-002` msgs 0053–0060; private, in Villy's lab after class) **is now taken up: Villy asked for a private, non-experimental conversation inside the dome.**
+  - Keep Phill non-intrusive: Villy sets the topic.
+- **Phill ↔ Viridia:** warm; she now knows the engagement, the facility security, the Legacies and the Transcendence-cost handling.
+- **Phill ↔ Jake:** the duck prank, and "the better catastrophe" rivalry.
+- **Filo knowledge** (SYNC106 repair): Jake, Caleb, Umbra, Villy, Viridia and Eve. Keep the list short.
+- **Phill ↔ Blue:** the only person Phill would consider for his Profession Legacy if she asked. She does not know.
+- **Phill ↔ Rick:** acquaintance via Jake (`TX-ASC-20261012-001` 0112–0118).

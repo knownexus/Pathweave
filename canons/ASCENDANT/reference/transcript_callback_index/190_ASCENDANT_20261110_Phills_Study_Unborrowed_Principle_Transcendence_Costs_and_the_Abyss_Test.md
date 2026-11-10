@@ -1,0 +1,55 @@
+# Callback 190 — Phill's study; the simulated Transcendence [The Unborrowed Principle]; how Phill dealt with his Transcendence costs; Identify tests; [The Abyss That Remembers You] on Villy; Villy asks for the private talk
+
+**Sources:** `TX-ASC-20261110-010` msgs 0003–0024 (`canons/ASCENDANT/transcripts/sessions/2026-11-10/TX-ASC-20261110-010/shard-001_messages-0001-0024.md`) and `TX-ASC-20261110-011` msgs 0001–0022 (`canons/ASCENDANT/transcripts/sessions/2026-11-10/TX-ASC-20261110-011/shard-001_messages-0001-0022.md`). No fight. Experiments `EXP-ASC-0156`–`0158`. **Endpoint `ALT-CP-20261110-044`.**
+
+- **`-010` 0003–0010 — the study.**
+  - A large circular room with books around the walls and a central round bookshelf (**several hundred** books: notes, logs, reports, plans, schematics), plus writing desks.
+  - **Section XIX** holds the notes on his Legacies: **10 volumes, room for about 50**.
+  - Villy **asks permission** before taking one ("They're your notes").
+  - **Method details:**
+    - when an avatar finds something, its simulation continues independently and a new simulation is spun up with the discovery;
+    - Phill simulates receiving the information **as an inheritor would through the Legacy**, so he can compare what was learned with what he meant to teach.
+- **`-010` 0011–0018 — [The Unborrowed Principle] (simulation only)** (`EXP-ASC-0156`).
+  - Around page 140, a restricted avatar developed a skill **the System would undoubtedly recognise as Transcendent**. It was Profession-based, and not one of Phill's.
+  - The full text is in `-010` 0014; summary: the Crafter can **establish a genuinely new functional Record** in their own creation, absent from every material, skill, blueprint and source Record. The Crafter must understand the principle, devise a method and prove it by crafting.
+  - **Cost:** each success permanently consumes crafting Records in proportion to the novelty, including the mastery needed to reproduce it, which must be relearned.
+  - **Limits:** no creating matter, mana, souls, Paths, ownership or authority without a source. "What is born belongs to the creation, not its maker."
+  - **First manifestation, in simulation: the Unfinished Token**, a plain ceramic disc. Its Record leaves room for **a future crafter to establish one original function** of their own. Two artisans in the simulation made different functions, each permanent. The avatar lost the mastery to remake the disc.
+  - **Phill wants it** and is working to recreate it himself. Villy will help "tear the evidence apart"; Eve doesn't want his first real test to cost something he can't afford.
+- **`-010` 0019–0024 — creating first, paying second.**
+  - Phill asks what happens if a Transcendent ability can't take its price. **Owner OOC:** Villy's own Transcendence costs him memories, but his Bloodline means he can't lose them.
+  - Phill's reading of the simulation: the skill creates the Records first and takes payment afterwards, so a failed or interrupted craft doesn't cost Records.
+  - Villy and Viridia separate "Records formed" from "Records irrevocably established"; it is untested whether blocking the collection would undo the result.
+- **`-010` 0023 – `-011` 0008 — Phill's Transcendence costs, told for the first time.**
+  - **Owner OOC (0023):** Phill has never told anyone. Few know what Transcendences cost, and those who do took his casual use for "Phill things".
+  - **[Desolation of Connection]** came with a price: **every time he severs a connection, a random connection of equivalent value is severed from him.** The first thing he ever did with it was **sever its connection to its own cost**. It cut the connection, went to extract the price, "hit nothing and fizzled". (Canon already records [Price of Severance] as severed; this is its first disclosure, and what it was.)
+  - **He has had 8 more Transcendences since (9 total).**
+    - **Price after the effect:** he severed it.
+    - **Price before:** he removed it and "made a little loop", so for some of them **the cost is that he activates them**. Viridia: "You made the cost of activating a Transcendence... activating the Transcendence." Jake: "That's not a price. That's a receipt."
+  - Villy is annoyed with himself for never asking what Desolation cost. The skill-by-skill split (severed or looped) is not stated.
+- **`-011` 0007–0008 — Identify returns nothing** (`EXP-ASC-0157`).
+  - **Owner OOC (0007):** years ago, after getting [Shroud of the Primordial], Phill redirected every connection an Identify makes, divine-level ones included, to Shroud. He then fed Shroud's connection to his Records back into itself, so he can either give a set answer or **let the Identify not resolve at all**. Here he does the latter.
+  - **Villy, Jake and Viridia** all get **no result at all**, not even a blocked one. Phill: "apparently no-one ever identifies me anymore".
+- **`-011` 0009–0022 — [The Abyss That Remembers You] on Villy** (`EXP-ASC-0158`).
+  - **Owner canon insertion (0009):** the full skill text, recorded in `02_Phill_Stat_Sheet.md` §1.5b. 0010 confirms it was committed.
+  - Villy Identifies gently, then deeper: static, pressure behind the eyes, and fragments that feel familiar. He recognises his own Records passed off as Phill's, and stops. "Oh, you vicious little bastard."
+  - **Phill (0011): he sees the observer's records "cleanly"**, roughly like an unprotected Identify. The result is **compartmentalised and unread**.
+  - Eve: discouraging scrutiny is different from quietly learning what someone keeps private.
+  - Villy asks for the compartment to be erased unopened. Phill offers the **sealed-partition protocol** from their earlier private Bloodline experiment (callback `006`). Villy wants to inspect it privately first.
+  - **The audit.**
+    - Phill raises a **Desolation dome** like the Vex Inc interviews; Villy confirms nothing gets through.
+    - Phill connects a cognitive thread to the partition without being able to see inside.
+    - **Villy's verdict:** more invasive than expected. It holds coherent Records, including some an outside Identify wouldn't normally get so cleanly, though not everything. He doesn't describe them.
+    - Phill then **erases the partition**, contents first and then the partition itself.
+  - **Mechanism (Phill, 0021):** it piggybacks on the observer's own Identify.
+    - A first Identify gets Phill nothing; it sends back a "cognitive virus" with the observer's result, which gathers data.
+    - A second Identify brings the virus back. That gives Phill what he needs to feed more convincing false data, and "the whole picture".
+- **`-011` 0022 — endpoint (`ALT-CP-20261110-044`).**
+  - Villy asks whether the **collector sent into him** is gone too, or whether another Identify could bring something back. **Unanswered.**
+  - Then: **"Earlier, you offered me a private conversation… I'd like to. Not as another experiment, and not with an audience… there is something I'd like to talk to you about."** Jake, Viridia and Eve are outside the dome.
+  - **This links to the 7 Oct offer** (`TX-ASC-20261007-002` msgs 0053–0060, in Villy's lab after the alchemy class):
+    - while fully connected to Eve/Nevermore "the other night", Phill had seen Villy's expression through her perception and faintly felt what he felt;
+    - he told Villy privately, in a hug, offered to listen whenever Villy wanted, and promised never to raise it unless Villy did;
+    - Villy refused an NDA or memory extraction ("Don't offer pieces of yourself as collateral"), and confirmed what Phill saw was real without explaining;
+    - Jake overheard only the shape of the offer (0060). Villy's private reflection afterwards (0062, Villy's POV) is not known to Phill.
+  - **Owner OOC 0021** points back to this. **This is the first time Villy has initiated.** The topic is still unknown, so do not invent it. The original Eve-perception moment is not in the indexed transcripts; it is known from Phill's account at 0055.

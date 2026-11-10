@@ -156,3 +156,18 @@ Everything can be reconfigured. Jake may change anything, designing it with Phil
 - **Hydroponics lab:** Villy, Viridia, Jake and Eve were shown in. Phill revealed the **Eclipseheart Asphodel**, then took **Filo** from the side panel; Filo was put back afterwards.
 - **Filo is Phill's first submission** in the Phill–Villy alchemy competition. Villy's mark is provisional: a very strong opening entry, with the final score waiting on the records, the failure modes, how much the method depends on Phill personally, and verification of Filo's development.
 - **Notes:** a thick book of cultivation notes, including documented failures, is kept in a **hidden drawer beneath Filo's panel**. That book is a **copy**; the original records stay in the facility (Viridia's advice). Phill has offered to lend the copy to Villy; his answer is not captured.
+
+## Update — ALT-SYNC-20261110-107 (sources `TX-ASC-20261110-007`–`-011`, callbacks 188–190)
+- **Security, intruder storage** (`EXP-ASC-0155`):
+  - **What it does:** severs an intruder's every connection to acting on the world; the walls causally reject passage; position is causally locked.
+  - **Modes:** unknown-intruder mode spares bonds; hostile mode would try to sever them.
+  - **Permission:** controlled by a metaphysical relationship Phill grants, revocable instantly. The tablet is only an interface.
+- **Jake's lab:** a scorch mark from his first blow-up (contained). A lab-coated duck plush on his desk.
+- **Umbral Lotus chamber:** behind an airlock; a pool of purified, replenished dark mana; above it, a shadow with Umbra's signature, isolated from her relationships.
+- **Library:** about 830,000 books, bought; Phill has read about half. Villy and Viridia now know its size.
+- **Legacy sanctum:** the ward far outclasses the earlier security ward (owner). Shown to Villy and Viridia.
+- **Study:** a circular room with several hundred working volumes and writing desks. **Section XIX** holds the Legacy notes (10 volumes, room for about 50), including the restricted-avatar simulations and [The Unborrowed Principle] (around page 140).
+- **Knowledge:**
+  - the Legacies are now known to Villy and Viridia (and to Jake, Umbra and Caleb from 9 Nov);
+  - Eve's prior knowledge of the sanctum is not stated;
+  - the Lotus shadow is known to Villy, Viridia and Eve.

@@ -1460,3 +1460,39 @@ Location: Villy's private chambers
 Question: Can an interface make plain saline act as a replacement state for any poison, venom or toxin in the drinker?
 Result: Phill applies [Interface Without Assimilation] and a triggered relational connection so the saline replaces harmful substances (owner: only harmful ones, not those natural to the drinker) and makes twelve causally identical copies. Villy calls it a potentially universal antidote and starts tests; Phill calls it "just a flex", not alchemy, and not his entry for their competition.
 Tags: #antidote #interface #causality #villy #alchemy-competition #phill
+
+## EXP-ASC-0155 — Facility intruder-storage test on Villy
+Start: TX-ASC-20261110-008 canons/ASCENDANT/transcripts/sessions/2026-11-10/TX-ASC-20261110-008/shard-001_messages-0001-0036.md msg 0025 — "Would anyone like to volunteer to be considered a hostile?"
+End:   TX-ASC-20261110-008 canons/ASCENDANT/transcripts/sessions/2026-11-10/TX-ASC-20261110-008/shard-001_messages-0001-0036.md msg 0036 — "The red light vanishes."
+Kind: security test · Status: completed (unknown-intruder mode; hostile mode not shown) · Who: Villy (volunteer subject), Phill · Watching: Viridia, Jake Thayne, Eve
+Location: Jake's alchemy lab, Phill's facility
+Question: Can the facility's intruder response hold a resisting Primordial without damaging anything?
+Result: With Villy marked as an intruder: red lights and assassin-trap energy in the panel seams; every connection between Villy and his ability to act (move, speak, use mana, touch) severed; the walls causally reject his passage; his position causally locked; the walls' capacity to be affected by Villy or his Authority severed at their end. Jake's Chosen bond was deliberately left intact so they could talk. Villy tried mana, Authority and the boundary itself and found nothing to push against. Permissions follow a metaphysical relationship granted by Phill, not the tablet, and can be severed instantly. Speech and hearing were restored, then Villy was marked friendly. The full hostile mode would try to sever bonds.
+Tags: #security #desolation #causality #facility #villy #phill
+
+## EXP-ASC-0156 — Restricted-avatar simulation produces a Transcendence: [The Unborrowed Principle] and the Unfinished Token (reported, simulation only)
+Start: TX-ASC-20261110-010 canons/ASCENDANT/transcripts/sessions/2026-11-10/TX-ASC-20261110-010/shard-001_messages-0001-0024.md msg 0011 — "Yes, at around page 140 a"
+End:   TX-ASC-20261110-010 canons/ASCENDANT/transcripts/sessions/2026-11-10/TX-ASC-20261110-010/shard-001_messages-0001-0024.md msg 0018 — "Villy studies Phill's face."
+Kind: prior simulation series (reported) · Status: simulation only; Phill is attempting a real recreation · Who: Phill (researcher) · Reviewing: Villy, Viridia, Jake Thayne, Eve
+Location: Phill's study (section XIX), Phill's facility
+Question: Can avatars stripped of Phill's Transcendences, Bloodline and the habits they formed find a teachable Path for the Legacies?
+Result: Several avatars have produced new concepts or skills. Around page 140 of the XIX notes, one developed a Profession-based skill the System would recognise as Transcendent: [The Unborrowed Principle], which establishes a genuinely new functional Record in one's own creation, at the cost of crafting Records and mastery in proportion to the novelty. Its first simulated product, the Unfinished Token, is a ceramic disc holding room for a later crafter to set one original function of their own; the avatar lost the mastery to remake it. Phill reads it as creating first and paying second. Whether blocking the payment would undo the result is untested.
+Tags: #legacy #simulation #transcendence #crafting #records #phill #reported
+
+## EXP-ASC-0157 — Identify returns no result (Shroud loop)
+Start: TX-ASC-20261110-011 canons/ASCENDANT/transcripts/sessions/2026-11-10/TX-ASC-20261110-011/shard-001_messages-0001-0022.md msg 0007 — "I severed each of the ones where the price came after."
+End:   TX-ASC-20261110-011 canons/ASCENDANT/transcripts/sessions/2026-11-10/TX-ASC-20261110-011/shard-001_messages-0001-0022.md msg 0008 — "Viridia opens her mouth, then closes it again."
+Kind: demonstration · Status: completed · Who: Phill (target); Villy, Jake Thayne, Viridia (identifiers) · Watching: Eve
+Location: Phill's study
+Question: What does Identify return against Phill's years-old rerouting of Identify connections through [Shroud of the Primordial]?
+Result: Owner: every connection an Identify makes, divine-level ones included, is redirected to Shroud, and Shroud's link to his Records is fed into itself, so he can answer with a set reply or let the attempt not resolve. In 'not resolve' mode, Villy, Jake and Viridia each get no result at all, not even a blocked one, though Phill is plainly visible.
+Tags: #identify #shroud #records #phill #villy
+
+## EXP-ASC-0158 — [The Abyss That Remembers You] tested on Villy; sealed-partition audit and erasure
+Start: TX-ASC-20261110-011 canons/ASCENDANT/transcripts/sessions/2026-11-10/TX-ASC-20261110-011/shard-001_messages-0001-0022.md msg 0009 — "I have another thing i've worked on"
+End:   TX-ASC-20261110-011 canons/ASCENDANT/transcripts/sessions/2026-11-10/TX-ASC-20261110-011/shard-001_messages-0001-0022.md msg 0022 — "Villy watches the contents vanish"
+Kind: experiment · Status: completed (the collector's persistence in Villy is unanswered) · Who: Villy (volunteer observer), Phill · Watching: Jake Thayne, Viridia, Eve (outside the dome for the audit)
+Location: Phill's study; inside a Desolation privacy dome
+Question: What does persistent Identify against Phill's Divine racial counter-identification skill do to the observer, and what does Phill get back?
+Result: Villy's escalating Identify meets static, pressure and familiar fragments, which turn out to be his own Records passed off as Phill's, and he stops. Phill receives a clean, compartmentalised record set (roughly an unprotected Identify), which he leaves unread. Under the earlier sealed-partition protocol, inside a Desolation dome, Villy inspects it alone: more invasive than he expected, coherent, not complete. Phill then erases it, contents first and then the partition. Phill's explanation: the first Identify sends a 'cognitive virus' back with the result; a second brings it home with fuller data.
+Tags: #identify #counter-identification #records #partition #privacy #villy #phill

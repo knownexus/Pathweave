@@ -349,3 +349,7 @@ Exact normalized package `TX-ASC-20261015-001` supplies the previously missing C
 ## ALT-SYNC-20261102-081
 - **Obstacle-course dare game:** completed by all runners; Phill's full clear took two minutes; verdicts: best Eve's mutable-control room; worst Phill's press-and-hold room; hardest by Phill's view Umbra's security room (rerun without the lever 2:18.74). (`TX-ASC-20261102-026`/`-027`)
 - **Art's and Umbra's runs, and the post-mortem** promised earlier are done.
+
+## ALT-SYNC-20261110-107 (sources `TX-ASC-20261110-007`–`-011`, callbacks 188–190)
+- **Mira's question about what Phill told Artemis** (open at `ALT-CP-20261109-042`) was answered at `TX-ASC-20261110-001` 0005–0010: Phill replayed the mock wake for her. *(Missed by SYNC105.)*
+- **Villy's Filo journal loan** settled as a private loan: no copies, no sharing, returned on request; kept outside Order records (`TX-ASC-20261110-007` 0022).

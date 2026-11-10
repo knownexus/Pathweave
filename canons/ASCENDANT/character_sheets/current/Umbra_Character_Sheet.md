@@ -188,3 +188,7 @@ Umbra and Novi completed the facility exercise successfully; simulation injuries
 - Received a second, "excessive" proposal in her own Realm. Children only if both truly want them; nothing decided.
 - Her ring can open a corridor from her Realm directly to Phill (untested).
 - She likes Phill's voice.
+
+## 10 November (continued) — ALT-SYNC-20261110-107 (sources `TX-ASC-20261110-007`–`-011`, callbacks 188–190)
+- Villy and Viridia now know of the engagement (Viridia sends her best).
+- The Umbral Lotus shadow carries her isolated signature. She knows, and wants to learn how. A controlled test with her real shadows is open.

@@ -160,5 +160,9 @@
 | EXP-ASC-0152 | The delayed-beep cube | experiment | ongoing | Jake Thayne, Villy, Viridia, Phill | TX-ASC-20261110-005 #0014 |
 | EXP-ASC-0153 | Relationship-routed teleport of Eve's frying pan | demonstration | completed | Phill | TX-ASC-20261110-005 #0036 |
 | EXP-ASC-0154 | Interface antidote vial | demonstration | partial (Villy testing; he keeps one) | Phill, Villy | TX-ASC-20261110-005 #0046 |
+| EXP-ASC-0155 | Facility intruder-storage test on Villy | security test | completed (unknown-intruder mode; hostile mode not shown) | Villy (volunteer subject), Phill | TX-ASC-20261110-008 #0025 |
+| EXP-ASC-0156 | Restricted-avatar simulation produces a Transcendence: [The Unborrowed Principle] and the Unfinished Token (reported, simulation only) | prior simulation series (reported) | simulation only; Phill is attempting a real recreation | Phill (researcher) | TX-ASC-20261110-010 #0011 |
+| EXP-ASC-0157 | Identify returns no result (Shroud loop) | demonstration | completed | Phill (target); Villy, Jake Thayne, Viridia (identifiers) | TX-ASC-20261110-011 #0007 |
+| EXP-ASC-0158 | [The Abyss That Remembers You] tested on Villy; sealed-partition audit and erasure | experiment | completed (the collector's persistence in Villy is unanswered) | Villy (volunteer observer), Phill | TX-ASC-20261110-011 #0009 |
 
-154 entries.
+158 entries.

@@ -90,3 +90,8 @@ Do not infer mechanics from descriptive prose when File 02 has an explicit value
 
 ## ALT-SYNC-20261030-059
 - Directed spiritual pressure (Caleb about 14%, Jake Thayne about 32% of Phill's maximum sustainable active pressure; assistant estimates), ambient presence, functional immortality for himself, active maintenance for others.
+
+## Transcendence costs and the Abyss in use — ALT-SYNC-20261110-107
+- **Transcendence costs:** [Price of Severance] was a random equivalent connection severed from Phill; his first use severed it. For his 8 later Transcendences, costs collected afterwards were severed and costs taken beforehand were looped into activation. Authority: `02_Phill_Stat_Sheet.md` (Desolation entry).
+- **Identify routing:** an Identify can be left wholly unresolved (Shroud loop; `EXP-ASC-0157`).
+- **[The Abyss That Remembers You]:** Phill gets a clean compartmentalised capture; it is two-stage (first Identify plants, second retrieves). Villy test: `EXP-ASC-0158`.

@@ -91,3 +91,6 @@ Apply the current Character Bible and Relationship Map identity/relationship loc
 
 ## 9 November afternoon — ALT-SYNC-20261109-104 (sources `TX-ASC-20261109-011`–`-015`, callbacks 179–181)
 - **Maja is his wife.** Phill met her by comms; the family suite in Phill's facility is accepted, subject to Court approval (Caleb is doing the paperwork). Their child's name and gender stay private. Caleb hugged Phill ("very glad you're my brother") and apologised for blaming him; they have a mutual-embarrassment pact. He holds the facility manual and the suite's control tablet.
+
+## 10 November (continued) — ALT-SYNC-20261110-107 (sources `TX-ASC-20261110-007`–`-011`, callbacks 188–190)
+- **SYNC105/106 repair:** Jake plans to try the 1-in-250 beep cube on him. He is one of the few who know about Filo.

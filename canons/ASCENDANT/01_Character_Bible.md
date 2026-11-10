@@ -1718,3 +1718,36 @@ Sources: `TX-ASC-20261108-001`–`-006` (owner export, 551 msgs; callbacks 163�
 - **Viridia (Hall Master):** treats security as covering knowledge, method and location as well as access; promises no Order record of Filo without Phill's agreement.
 - **Eve:** understands why Filo is Phill's "baby".
 - **Phill:** calls Filo "my baby, and the culmination of a shit ton of effort"; keeps a copy of the notes beside the plant and the original elsewhere in the facility.
+
+## 10 November, Phill's facility tour (continued) — ALT-SYNC-20261110-107 (sources `TX-ASC-20261110-007`–`-011`, callbacks 188–190)
+- **Phill:**
+  - Told Villy and Viridia he and Umbra are engaged.
+  - Pranked Jake with a lab-coated duck plush.
+  - Has blown up his own lab six times (once nearly taking off the door).
+  - Demonstrated the facility's intruder storage on Villy.
+  - Bought his ~830,000 books and has read "about half".
+  - **First disclosure of how he dealt with his Transcendence costs:** Desolation's price (a random equivalent connection severed from him) was cut on his first use. For the other 8, a price after the effect was severed; a price before was looped into activation.
+  - Wants to recreate the simulated Transcendence [The Unborrowed Principle].
+  - Runs restricted-avatar simulations of himself.
+  - Showed Villy [The Abyss That Remembers You], left the captured data unread, and erased it.
+- **Villy:**
+  - Accepted the Filo journal as a private loan (no copies).
+  - Congratulated Phill warmly on the engagement.
+  - Volunteered for the intruder test and was impressed by it.
+  - Is grateful Phill left his Chosen bond with Jake alone.
+  - Always asks before touching Phill's notes.
+  - Was annoyed with himself for never asking what Desolation cost.
+  - Was more unsettled by the Abyss capture than he expected, and handled it through the sealed-partition protocol.
+  - **Now asks Phill for the private conversation** offered on 7 Oct (`TX-ASC-20261007-002` msgs 0053–0060). Topic unknown.
+- **Viridia:**
+  - Has no wish to try the hostile security mode.
+  - Sends Umbra her best.
+  - Keeps raising consent and privacy questions (the Lotus construct, the Abyss data).
+- **Jake Thayne:**
+  - Kept the duck ("the coat's pretty good").
+  - "You're the better catastrophe."
+  - Confirms the Academy memory sealing is voluntary and differs per person.
+- **Eve:**
+  - Already knew of the engagement.
+  - Was cautious about the Unborrowed Principle's cost and about the Abyss quietly learning private things.
+- **Rick:** Jake's **gardening troll**. He lives in and tends the grove near the Undergrowth dungeon entrance after being freed from the dungeon's binding (Sultan did the severing). Phill met him at `TX-ASC-20261012-001` msgs 0112–0118 ("guardener"). He is Phill's inspiration for taking up gardening.
