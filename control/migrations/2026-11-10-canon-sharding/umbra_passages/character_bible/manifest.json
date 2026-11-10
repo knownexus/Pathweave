@@ -22,7 +22,8 @@
         "character_bible-run-0001",
         "character_bible-run-0002",
         "character_bible-run-0003"
-      ]
+      ],
+      "source_blob_sha": "ca343c4ead31b2db4434afc35d0fbf62cdbf2d26"
     },
     {
       "path": "umbra_passages/character_bible/parts/part-001.md",
@@ -31,14 +32,16 @@
         "character_bible-run-0004",
         "character_bible-run-0005",
         "character_bible-run-0006"
-      ]
+      ],
+      "source_blob_sha": "6fbfa74e83a6a88b7e9abb78cdfc50b7fb97fb52"
     },
     {
       "path": "umbra_passages/character_bible/parts/part-002.md",
       "chars": 10704,
       "run_ids": [
         "character_bible-run-0007"
-      ]
+      ],
+      "source_blob_sha": "0f1ddf45ab70e80a6e16af3e4b04dc335e83b899"
     },
     {
       "path": "umbra_passages/character_bible/parts/part-003.md",
@@ -56,7 +59,8 @@
         "character_bible-run-0017",
         "character_bible-run-0018",
         "character_bible-run-0019"
-      ]
+      ],
+      "source_blob_sha": "8fe936f10cb08f9c119910b716ab92a3b4d7377a"
     },
     {
       "path": "umbra_passages/character_bible/parts/part-004.md",
@@ -76,7 +80,8 @@
         "character_bible-run-0031",
         "character_bible-run-0032",
         "character_bible-run-0033"
-      ]
+      ],
+      "source_blob_sha": "09df2ecc4611a0d7d52196d578bbed8bdc81aaed"
     },
     {
       "path": "umbra_passages/character_bible/parts/part-005.md",
@@ -102,7 +107,8 @@
         "character_bible-run-0051",
         "character_bible-run-0052",
         "character_bible-run-0053"
-      ]
+      ],
+      "source_blob_sha": "42e013942e3386ef95411a81bcfbdcda5fcf52a4"
     },
     {
       "path": "umbra_passages/character_bible/parts/part-006.md",
@@ -114,7 +120,8 @@
         "character_bible-run-0057",
         "character_bible-run-0058",
         "character_bible-run-0059"
-      ]
+      ],
+      "source_blob_sha": "6805e9b38a71dede039bf69b227dd7bfc3ce2405"
     },
     {
       "path": "umbra_passages/character_bible/parts/part-007.md",
@@ -124,7 +131,8 @@
         "character_bible-run-0061",
         "character_bible-run-0062",
         "character_bible-run-0063"
-      ]
+      ],
+      "source_blob_sha": "ae0e41d18ff064f0e7c37dd8ce306665e9854c04"
     }
   ],
   "paragraphs": [

@@ -33,21 +33,24 @@
         "relationship_map-run-0012",
         "relationship_map-run-0013",
         "relationship_map-run-0014"
-      ]
+      ],
+      "source_blob_sha": "5310fd3e10842790a4fa42e6f0548c2a5009ae06"
     },
     {
       "path": "umbra_passages/relationship_map/parts/part-001.md",
       "chars": 346,
       "run_ids": [
         "relationship_map-run-0015"
-      ]
+      ],
+      "source_blob_sha": "4f1d32d3081ac94e8da2d27e738126dd2c333974"
     },
     {
       "path": "umbra_passages/relationship_map/parts/part-002.md",
       "chars": 11842,
       "run_ids": [
         "relationship_map-run-0016"
-      ]
+      ],
+      "source_blob_sha": "f1a703673bcdc8a184d9c05f73e8cd958ad969ef"
     },
     {
       "path": "umbra_passages/relationship_map/parts/part-003.md",
@@ -55,14 +58,16 @@
       "run_ids": [
         "relationship_map-run-0017",
         "relationship_map-run-0018"
-      ]
+      ],
+      "source_blob_sha": "2ba2ffaee9495da03ec19f9aae497ef301941608"
     },
     {
       "path": "umbra_passages/relationship_map/parts/part-004.md",
       "chars": 11948,
       "run_ids": [
         "relationship_map-run-0019"
-      ]
+      ],
+      "source_blob_sha": "ac7e7944fa0b0293451a844a7405769c8d570098"
     },
     {
       "path": "umbra_passages/relationship_map/parts/part-005.md",
@@ -74,7 +79,8 @@
         "relationship_map-run-0023",
         "relationship_map-run-0024",
         "relationship_map-run-0025"
-      ]
+      ],
+      "source_blob_sha": "8690c540265ff1c3ec78674d5d89f4fde323da34"
     },
     {
       "path": "umbra_passages/relationship_map/parts/part-006.md",
@@ -85,7 +91,8 @@
         "relationship_map-run-0028",
         "relationship_map-run-0029",
         "relationship_map-run-0030"
-      ]
+      ],
+      "source_blob_sha": "27699fe028221649a5d9aa9d7d615c4fffcbac20"
     },
     {
       "path": "umbra_passages/relationship_map/parts/part-007.md",
@@ -104,7 +111,8 @@
         "relationship_map-run-0041",
         "relationship_map-run-0042",
         "relationship_map-run-0043"
-      ]
+      ],
+      "source_blob_sha": "6bb1908b9ade25fb89d09e1e037e9f66d1d6fd26"
     },
     {
       "path": "umbra_passages/relationship_map/parts/part-008.md",
@@ -114,7 +122,8 @@
         "relationship_map-run-0045",
         "relationship_map-run-0046",
         "relationship_map-run-0047"
-      ]
+      ],
+      "source_blob_sha": "1c577bcdde54140885f0c6c33ce0d2b656ff4eaa"
     }
   ],
   "paragraphs": [
