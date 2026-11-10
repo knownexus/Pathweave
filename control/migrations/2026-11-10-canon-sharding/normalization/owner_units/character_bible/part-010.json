@@ -1,0 +1,84 @@
+{
+  "schema": 1,
+  "domain": "character_bible",
+  "authority_mode": "preview_only",
+  "units": [
+    {
+      "sid": "character_bible-section-074",
+      "s": 301260,
+      "e": 301302,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-074",
+      "s": 301302,
+      "e": 301349,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-074",
+      "s": 301349,
+      "e": 301405,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-074",
+      "s": 301405,
+      "e": 301480,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-074",
+      "s": 301480,
+      "e": 301495,
+      "k": "explicit_label",
+      "l": "Viridia:",
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-074",
+      "s": 301495,
+      "e": 301591,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-074",
+      "s": 301591,
+      "e": 301676,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": [
+        "knowledge_privacy",
+        "conditional"
+      ]
+    },
+    {
+      "sid": "character_bible-section-074",
+      "s": 301676,
+      "e": 301777,
+      "k": "explicit_label",
+      "l": "Mira:",
+      "h": "characters/mira",
+      "r": [
+        "conditional"
+      ]
+    }
+  ]
+}

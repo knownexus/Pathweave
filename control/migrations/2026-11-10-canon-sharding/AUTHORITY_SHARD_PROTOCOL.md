@@ -104,3 +104,7 @@ The non-authoritative `umbra_passages/character_bible/manifest.json` and `umbra_
 The selection criterion is **literal alias `Umbra`/`Mistress of Shadows` or an explicitly Umbra-scoped heading**, not semantic identification. In particular, `Vi` and pronouns are deliberately not inferred without specific canon support, so this index is never a complete source of Umbra's knowledge or all her appearances.
 
 Validation recomputes every paragraph boundary, selected/omitted disposition and copy run from the SHA-pinned source; Git-blob checks confirm exact file bytes and offsets. `control/tools/validate_umbra_passages.py find "engagement" --domain relationship_map` returns candidate source routes, never present truth. The active-story authority hierarchy, PENDING-ledger override and private-knowledge rules are unchanged.
+
+## Phase 3a: mixed-section source unit hints (preview only)
+
+All 116 unresolved sections have exact, contiguous Unicode source-unit ranges derived from physical newline and explicitly bold-labeled inline-bullet boundaries. A fixed leading-label map offers 94 candidate hints; remaining units have no owner and all 116 sections stay unresolved. Hints cannot determine current fact, secret knowledge, consent, time precedence or an authoritative home without human-source review. The validator recomputes every unit and refuses changed source/markers. Live main has advanced since this frozen baseline; rebase/regenerate before cutover.

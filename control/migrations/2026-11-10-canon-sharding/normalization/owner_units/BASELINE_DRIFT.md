@@ -1,0 +1,13 @@
+# HARD CUTOVER BLOCKER — live main moved after source snapshot
+
+This is a dated migration-engineering observation. It is not a replacement for checking **live main at the actual cutover time**.
+
+Frozen migration source baseline: 8a014271b84085fb27a954bf012f9b9fc0f20807.
+Observed main SHA during phase 3a: 6fc31cfb871a5ed7ced7d0f3d734a26432b45fbe.
+Engineering branch at audit start: 18addbbb65846fa90df1c76a89230a15a769c70f.
+
+Live main had advanced by **four commits**, with material updates to ASCENDANT's Character Bible, Phill stat sheet, Timeline, Open Threads, current state, live ledger, transcript references and dedicated fast-reference mirrors. The Relationship Map was unchanged in that *specific* comparison; do not assume it remains unchanged in future.
+
+**Source-version fidelity of the frozen preview is not evidence of currency.** No cutover is authorized until all newly authoritative updates and PENDING ledger facts are reconciled, affected source blobs and sharded indexes regenerated, and the startup/sync/runtime contracts validated.
+
+Required gate: pin latest main; compare and account for every affected document; preserve all newer facts and immutable transcripts; rebuild source-pinned previews; reconcile historical/current contradictions at fact granularity; verify each fact has one current owner; test ROOT isolation, 00_CURRENT_STATE, PENDING ledger, stats, character knowledge and relationship boundaries; land any final authority cutover atomically with expected main-head lease and post-write readback. Until then, every new owner-unit hint is preview-only.

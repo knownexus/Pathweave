@@ -1,0 +1,353 @@
+{
+  "schema": 1,
+  "domain": "relationship_map",
+  "authority_mode": "preview_only",
+  "units": [
+    {
+      "sid": "relationship_map-section-077",
+      "s": 191760,
+      "e": 192160,
+      "k": "explicit_label",
+      "l": "Charlie/Jake Thayne and family humour:",
+      "h": null,
+      "r": [
+        "mechanics_authority"
+      ]
+    },
+    {
+      "sid": "relationship_map-section-077",
+      "s": 192160,
+      "e": 192161,
+      "k": "blank",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-078",
+      "s": 192161,
+      "e": 192242,
+      "k": "heading",
+      "l": null,
+      "h": null,
+      "r": [
+        "mechanics_authority"
+      ]
+    },
+    {
+      "sid": "relationship_map-section-078",
+      "s": 192242,
+      "e": 192828,
+      "k": "explicit_label",
+      "l": "Phill & Umbra (fiancés):",
+      "h": null,
+      "r": [
+        "conditional"
+      ]
+    },
+    {
+      "sid": "relationship_map-section-078",
+      "s": 192828,
+      "e": 193346,
+      "k": "explicit_label",
+      "l": "The brothers and the toast:",
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-078",
+      "s": 193346,
+      "e": 194014,
+      "k": "explicit_label",
+      "l": "Phill & Caleb — chosen brothers:",
+      "h": null,
+      "r": [
+        "mechanics_authority"
+      ]
+    },
+    {
+      "sid": "relationship_map-section-078",
+      "s": 194014,
+      "e": 194015,
+      "k": "blank",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-079",
+      "s": 194015,
+      "e": 194115,
+      "k": "heading",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-079",
+      "s": 194115,
+      "e": 194215,
+      "k": "explicit_label",
+      "l": "Phill & Umbra: engaged.",
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-079",
+      "s": 194215,
+      "e": 194451,
+      "k": "explicit_label",
+      "l": "Ring:",
+      "h": null,
+      "r": [
+        "knowledge_privacy"
+      ]
+    },
+    {
+      "sid": "relationship_map-section-079",
+      "s": 194451,
+      "e": 194778,
+      "k": "explicit_label",
+      "l": "Her stance (`-012` 0017):",
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-079",
+      "s": 194778,
+      "e": 194917,
+      "k": "explicit_label",
+      "l": "Telling the others:",
+      "h": null,
+      "r": [
+        "knowledge_privacy"
+      ]
+    },
+    {
+      "sid": "relationship_map-section-079",
+      "s": 194917,
+      "e": 195055,
+      "k": "explicit_label",
+      "l": "Names:",
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-079",
+      "s": 195055,
+      "e": 195284,
+      "k": "explicit_label",
+      "l": "Home:",
+      "h": null,
+      "r": [
+        "mechanics_authority"
+      ]
+    },
+    {
+      "sid": "relationship_map-section-079",
+      "s": 195284,
+      "e": 195562,
+      "k": "explicit_label",
+      "l": "Shared work and books:",
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-079",
+      "s": 195562,
+      "e": 195825,
+      "k": "explicit_label",
+      "l": "Marriage and the other partners (owner ruling `-015` 0052):",
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-079",
+      "s": 195825,
+      "e": 195894,
+      "k": "explicit_label",
+      "l": "Phill & Mira:",
+      "h": "relationships/phill_mira",
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-079",
+      "s": 195894,
+      "e": 196103,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-079",
+      "s": 196103,
+      "e": 196257,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-079",
+      "s": 196257,
+      "e": 196392,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-079",
+      "s": 196392,
+      "e": 196502,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-079",
+      "s": 196502,
+      "e": 196590,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-079",
+      "s": 196590,
+      "e": 196746,
+      "k": "explicit_label",
+      "l": "Phill & Art, Artemis, Eve:",
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-079",
+      "s": 196746,
+      "e": 196994,
+      "k": "explicit_label",
+      "l": "Phill & Jake Thayne:",
+      "h": "relationships/phill_jake_thayne",
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-079",
+      "s": 196994,
+      "e": 197335,
+      "k": "explicit_label",
+      "l": "Phill & Caleb:",
+      "h": null,
+      "r": [
+        "knowledge_privacy"
+      ]
+    },
+    {
+      "sid": "relationship_map-section-079",
+      "s": 197335,
+      "e": 197594,
+      "k": "explicit_label",
+      "l": "Phill & Maja (Caleb's wife):",
+      "h": null,
+      "r": [
+        "knowledge_privacy"
+      ]
+    },
+    {
+      "sid": "relationship_map-section-079",
+      "s": 197594,
+      "e": 197658,
+      "k": "explicit_label",
+      "l": "Umbra & Maja:",
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-079",
+      "s": 197658,
+      "e": 197659,
+      "k": "blank",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-080",
+      "s": 197659,
+      "e": 197759,
+      "k": "heading",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-080",
+      "s": 197759,
+      "e": 198010,
+      "k": "explicit_label",
+      "l": "Phill ↔ Umbra:",
+      "h": "relationships/phill_umbra",
+      "r": [
+        "conditional"
+      ]
+    },
+    {
+      "sid": "relationship_map-section-080",
+      "s": 198010,
+      "e": 198322,
+      "k": "explicit_label",
+      "l": "Phill ↔ Eve:",
+      "h": "relationships/phill_eve",
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-080",
+      "s": 198322,
+      "e": 198434,
+      "k": "explicit_label",
+      "l": "Phill ↔ Mira:",
+      "h": "relationships/phill_mira",
+      "r": [
+        "conditional"
+      ]
+    },
+    {
+      "sid": "relationship_map-section-080",
+      "s": 198434,
+      "e": 198624,
+      "k": "explicit_label",
+      "l": "Phill ↔ Villy:",
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-080",
+      "s": 198624,
+      "e": 198706,
+      "k": "explicit_label",
+      "l": "Phill ↔ Viridia:",
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-080",
+      "s": 198706,
+      "e": 198793,
+      "k": "explicit_label",
+      "l": "Eve ↔ Villy/Viridia:",
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-080",
+      "s": 198793,
+      "e": 198858,
+      "k": "explicit_label",
+      "l": "Still to be told of the engagement:",
+      "h": null,
+      "r": []
+    }
+  ]
+}

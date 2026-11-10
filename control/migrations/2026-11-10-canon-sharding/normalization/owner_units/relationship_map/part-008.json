@@ -1,0 +1,780 @@
+{
+  "schema": 1,
+  "domain": "relationship_map",
+  "authority_mode": "preview_only",
+  "units": [
+    {
+      "sid": "relationship_map-section-063",
+      "s": 179370,
+      "e": 179412,
+      "k": "heading",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-063",
+      "s": 179412,
+      "e": 179575,
+      "k": "explicit_label",
+      "l": "Phill and Jake Thayne.",
+      "h": "relationships/phill_jake_thayne",
+      "r": [
+        "mechanics_authority"
+      ]
+    },
+    {
+      "sid": "relationship_map-section-063",
+      "s": 179575,
+      "e": 179732,
+      "k": "explicit_label",
+      "l": "Phill and Eve.",
+      "h": null,
+      "r": [
+        "knowledge_privacy"
+      ]
+    },
+    {
+      "sid": "relationship_map-section-063",
+      "s": 179732,
+      "e": 179733,
+      "k": "blank",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-064",
+      "s": 179733,
+      "e": 179775,
+      "k": "heading",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-064",
+      "s": 179775,
+      "e": 180057,
+      "k": "explicit_label",
+      "l": "Phill and Umbra.",
+      "h": "relationships/phill_umbra",
+      "r": [
+        "conditional"
+      ]
+    },
+    {
+      "sid": "relationship_map-section-064",
+      "s": 180057,
+      "e": 180383,
+      "k": "explicit_label",
+      "l": "Phill with Art, Mira, Artemis and Eve.",
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-064",
+      "s": 180383,
+      "e": 180584,
+      "k": "explicit_label",
+      "l": "Phill and Jake Thayne.",
+      "h": "relationships/phill_jake_thayne",
+      "r": [
+        "knowledge_privacy"
+      ]
+    },
+    {
+      "sid": "relationship_map-section-064",
+      "s": 180584,
+      "e": 180738,
+      "k": "explicit_label",
+      "l": "Caleb and Umbra.",
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-064",
+      "s": 180738,
+      "e": 180739,
+      "k": "blank",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-065",
+      "s": 180739,
+      "e": 180781,
+      "k": "heading",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-065",
+      "s": 180781,
+      "e": 181059,
+      "k": "explicit_label",
+      "l": "Jake Thayne and Horizon.",
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-065",
+      "s": 181059,
+      "e": 181060,
+      "k": "blank",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-066",
+      "s": 181060,
+      "e": 181102,
+      "k": "heading",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-066",
+      "s": 181102,
+      "e": 181544,
+      "k": "explicit_label",
+      "l": "Phill and Art.",
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-066",
+      "s": 181544,
+      "e": 181841,
+      "k": "explicit_label",
+      "l": "Phill and his partners.",
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-066",
+      "s": 181841,
+      "e": 182037,
+      "k": "explicit_label",
+      "l": "Umbra and Mira / Art.",
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-066",
+      "s": 182037,
+      "e": 182166,
+      "k": "explicit_label",
+      "l": "Phill and Umbra.",
+      "h": "relationships/phill_umbra",
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-066",
+      "s": 182166,
+      "e": 182167,
+      "k": "blank",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-067",
+      "s": 182167,
+      "e": 182209,
+      "k": "heading",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-067",
+      "s": 182209,
+      "e": 182400,
+      "k": "explicit_label",
+      "l": "Sable and the four newcomers.",
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-067",
+      "s": 182400,
+      "e": 182512,
+      "k": "explicit_label",
+      "l": "Caleb and Phill.",
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-067",
+      "s": 182512,
+      "e": 182513,
+      "k": "blank",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-067",
+      "s": 182513,
+      "e": 182514,
+      "k": "blank",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-068",
+      "s": 182514,
+      "e": 182556,
+      "k": "heading",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-068",
+      "s": 182556,
+      "e": 183004,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": [
+        "knowledge_privacy",
+        "mechanics_authority"
+      ]
+    },
+    {
+      "sid": "relationship_map-section-068",
+      "s": 183004,
+      "e": 183005,
+      "k": "blank",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-069",
+      "s": 183005,
+      "e": 183087,
+      "k": "heading",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-069",
+      "s": 183087,
+      "e": 183455,
+      "k": "explicit_label",
+      "l": "Phill & Art — Academy concealment.",
+      "h": null,
+      "r": [
+        "knowledge_privacy"
+      ]
+    },
+    {
+      "sid": "relationship_map-section-069",
+      "s": 183455,
+      "e": 183702,
+      "k": "explicit_label",
+      "l": "Art & Umbra / Jake Thayne / Caleb.",
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-069",
+      "s": 183702,
+      "e": 183813,
+      "k": "explicit_label",
+      "l": "Art & Mira / Artemis / Eve.",
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-069",
+      "s": 183813,
+      "e": 183814,
+      "k": "blank",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-070",
+      "s": 183814,
+      "e": 183856,
+      "k": "heading",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-070",
+      "s": 183856,
+      "e": 184295,
+      "k": "explicit_label",
+      "l": "Phill & Umbra:",
+      "h": "relationships/phill_umbra",
+      "r": [
+        "knowledge_privacy"
+      ]
+    },
+    {
+      "sid": "relationship_map-section-070",
+      "s": 184295,
+      "e": 184479,
+      "k": "explicit_label",
+      "l": "Phill & Jorren Vale:",
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-070",
+      "s": 184479,
+      "e": 184573,
+      "k": "explicit_label",
+      "l": "Phill & Sylas Orrin / Talwyn Asher:",
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-070",
+      "s": 184573,
+      "e": 184658,
+      "k": "explicit_label",
+      "l": "Nessa (Art):",
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-070",
+      "s": 184658,
+      "e": 184659,
+      "k": "blank",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-071",
+      "s": 184659,
+      "e": 184701,
+      "k": "heading",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-071",
+      "s": 184701,
+      "e": 184958,
+      "k": "explicit_label",
+      "l": "Phill & Umbra:",
+      "h": "relationships/phill_umbra",
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-071",
+      "s": 184958,
+      "e": 185067,
+      "k": "explicit_label",
+      "l": "Phill & Jorren Vale:",
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-071",
+      "s": 185067,
+      "e": 185182,
+      "k": "explicit_label",
+      "l": "Phill & Charlie (Jake Thayne):",
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-071",
+      "s": 185182,
+      "e": 185339,
+      "k": "explicit_label",
+      "l": "Phill & Keth Varun / Teren Voss / Seris Veyra:",
+      "h": null,
+      "r": [
+        "conditional"
+      ]
+    },
+    {
+      "sid": "relationship_map-section-071",
+      "s": 185339,
+      "e": 185340,
+      "k": "blank",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-072",
+      "s": 185340,
+      "e": 185382,
+      "k": "heading",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-072",
+      "s": 185382,
+      "e": 185535,
+      "k": "explicit_label",
+      "l": "Phill & Jake Thayne:",
+      "h": "relationships/phill_jake_thayne",
+      "r": [
+        "conditional"
+      ]
+    },
+    {
+      "sid": "relationship_map-section-072",
+      "s": 185535,
+      "e": 185639,
+      "k": "explicit_label",
+      "l": "Phill & Caleb:",
+      "h": null,
+      "r": [
+        "knowledge_privacy",
+        "conditional"
+      ]
+    },
+    {
+      "sid": "relationship_map-section-072",
+      "s": 185639,
+      "e": 185769,
+      "k": "explicit_label",
+      "l": "Phill & Artemis:",
+      "h": null,
+      "r": [
+        "mechanics_authority"
+      ]
+    },
+    {
+      "sid": "relationship_map-section-072",
+      "s": 185769,
+      "e": 185849,
+      "k": "explicit_label",
+      "l": "Jake Thayne & Artemis:",
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-072",
+      "s": 185849,
+      "e": 185937,
+      "k": "explicit_label",
+      "l": "Phill & Villy:",
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-072",
+      "s": 185937,
+      "e": 186025,
+      "k": "explicit_label",
+      "l": "Phill & Viridia:",
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-072",
+      "s": 186025,
+      "e": 186026,
+      "k": "blank",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-073",
+      "s": 186026,
+      "e": 186068,
+      "k": "heading",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-073",
+      "s": 186068,
+      "e": 186426,
+      "k": "explicit_label",
+      "l": "Phill & Umbra:",
+      "h": "relationships/phill_umbra",
+      "r": [
+        "knowledge_privacy"
+      ]
+    },
+    {
+      "sid": "relationship_map-section-073",
+      "s": 186426,
+      "e": 186496,
+      "k": "explicit_label",
+      "l": "Phill & Caleb:",
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-073",
+      "s": 186496,
+      "e": 186584,
+      "k": "explicit_label",
+      "l": "Phill & Bram and the kitchen staff:",
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-073",
+      "s": 186584,
+      "e": 186585,
+      "k": "blank",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-074",
+      "s": 186585,
+      "e": 186627,
+      "k": "heading",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-074",
+      "s": 186627,
+      "e": 186839,
+      "k": "explicit_label",
+      "l": "Phill & Umbra:",
+      "h": "relationships/phill_umbra",
+      "r": [
+        "knowledge_privacy",
+        "mechanics_authority"
+      ]
+    },
+    {
+      "sid": "relationship_map-section-074",
+      "s": 186839,
+      "e": 186964,
+      "k": "explicit_label",
+      "l": "Phill & Art:",
+      "h": null,
+      "r": [
+        "knowledge_privacy"
+      ]
+    },
+    {
+      "sid": "relationship_map-section-074",
+      "s": 186964,
+      "e": 187086,
+      "k": "explicit_label",
+      "l": "Phill & Jake Thayne / Villy:",
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-074",
+      "s": 187086,
+      "e": 187165,
+      "k": "explicit_label",
+      "l": "Phill & Seris:",
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-074",
+      "s": 187165,
+      "e": 187251,
+      "k": "explicit_label",
+      "l": "Phill & Bram:",
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-074",
+      "s": 187251,
+      "e": 187252,
+      "k": "blank",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-075",
+      "s": 187252,
+      "e": 187352,
+      "k": "heading",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-075",
+      "s": 187352,
+      "e": 187782,
+      "k": "explicit_label",
+      "l": "Phill and Umbra:",
+      "h": "relationships/phill_umbra",
+      "r": [
+        "conditional"
+      ]
+    },
+    {
+      "sid": "relationship_map-section-075",
+      "s": 187782,
+      "e": 188191,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": [
+        "knowledge_privacy",
+        "mechanics_authority"
+      ]
+    },
+    {
+      "sid": "relationship_map-section-075",
+      "s": 188191,
+      "e": 188451,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": [
+        "knowledge_privacy"
+      ]
+    },
+    {
+      "sid": "relationship_map-section-075",
+      "s": 188451,
+      "e": 188452,
+      "k": "blank",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-076",
+      "s": 188452,
+      "e": 188585,
+      "k": "heading",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-076",
+      "s": 188585,
+      "e": 188832,
+      "k": "explicit_label",
+      "l": "Phill and Umbra:",
+      "h": "relationships/phill_umbra",
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-076",
+      "s": 188832,
+      "e": 189307,
+      "k": "explicit_label",
+      "l": "Phill on Vi (private at that time, told to Eli):",
+      "h": null,
+      "r": [
+        "knowledge_privacy",
+        "conditional"
+      ]
+    },
+    {
+      "sid": "relationship_map-section-076",
+      "s": 189307,
+      "e": 189495,
+      "k": "explicit_label",
+      "l": "Phill and Caleb (Eli):",
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-076",
+      "s": 189495,
+      "e": 189595,
+      "k": "explicit_label",
+      "l": "Phill and Jake Thayne (Charlie):",
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-076",
+      "s": 189595,
+      "e": 189596,
+      "k": "blank",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-077",
+      "s": 189596,
+      "e": 189663,
+      "k": "heading",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-077",
+      "s": 189663,
+      "e": 190447,
+      "k": "explicit_label",
+      "l": "Current status: fiancés (engaged), NOT married.",
+      "h": null,
+      "r": [
+        "knowledge_privacy",
+        "conditional"
+      ]
+    },
+    {
+      "sid": "relationship_map-section-077",
+      "s": 190447,
+      "e": 190916,
+      "k": "explicit_label",
+      "l": "Actual proposal:",
+      "h": null,
+      "r": [
+        "knowledge_privacy",
+        "conditional"
+      ]
+    },
+    {
+      "sid": "relationship_map-section-077",
+      "s": 190916,
+      "e": 191404,
+      "k": "explicit_label",
+      "l": "Knowledge/cover:",
+      "h": null,
+      "r": [
+        "knowledge_privacy",
+        "conditional"
+      ]
+    },
+    {
+      "sid": "relationship_map-section-077",
+      "s": 191404,
+      "e": 191760,
+      "k": "explicit_label",
+      "l": "Phill and Caleb:",
+      "h": null,
+      "r": [
+        "knowledge_privacy",
+        "conditional"
+      ]
+    }
+  ]
+}

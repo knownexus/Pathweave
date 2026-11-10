@@ -1,0 +1,834 @@
+{
+  "schema": 1,
+  "domain": "relationship_map",
+  "authority_mode": "preview_only",
+  "units": [
+    {
+      "sid": "relationship_map-section-045",
+      "s": 136539,
+      "e": 137139,
+      "k": "explicit_label",
+      "l": "Phill & Artemis / Jake:",
+      "h": null,
+      "r": [
+        "knowledge_privacy"
+      ]
+    },
+    {
+      "sid": "relationship_map-section-045",
+      "s": 137139,
+      "e": 137404,
+      "k": "explicit_label",
+      "l": "Phill ↔ Villy:",
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-045",
+      "s": 137404,
+      "e": 137772,
+      "k": "explicit_label",
+      "l": "Phill ↔ Villy (privacy):",
+      "h": null,
+      "r": [
+        "knowledge_privacy"
+      ]
+    },
+    {
+      "sid": "relationship_map-section-045",
+      "s": 137772,
+      "e": 138473,
+      "k": "explicit_label",
+      "l": "Artemis ↔ Villy (Nightmare Domain record):",
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-045",
+      "s": 138473,
+      "e": 138685,
+      "k": "explicit_label",
+      "l": "Novi → Villy:",
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-045",
+      "s": 138685,
+      "e": 139149,
+      "k": "explicit_label",
+      "l": "Artemis",
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-045",
+      "s": 139149,
+      "e": 139580,
+      "k": "explicit_label",
+      "l": "Phill / Artemis — deferred idea:",
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-045",
+      "s": 139580,
+      "e": 139581,
+      "k": "blank",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-046",
+      "s": 139581,
+      "e": 139639,
+      "k": "heading",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-046",
+      "s": 139639,
+      "e": 139640,
+      "k": "blank",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-046",
+      "s": 139640,
+      "e": 140224,
+      "k": "explicit_label",
+      "l": "Phill & Artemis — fight review and rematch rivalry:",
+      "h": null,
+      "r": [
+        "conditional"
+      ]
+    },
+    {
+      "sid": "relationship_map-section-046",
+      "s": 140224,
+      "e": 140437,
+      "k": "explicit_label",
+      "l": "Phill & Mira — circle challenge:",
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-046",
+      "s": 140437,
+      "e": 140633,
+      "k": "explicit_label",
+      "l": "Novi & Fen (shadow fox):",
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-046",
+      "s": 140633,
+      "e": 140856,
+      "k": "explicit_label",
+      "l": "Caleb & the Academy agreement:",
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-046",
+      "s": 140856,
+      "e": 140857,
+      "k": "blank",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-047",
+      "s": 140857,
+      "e": 140940,
+      "k": "heading",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-047",
+      "s": 140940,
+      "e": 140941,
+      "k": "blank",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-047",
+      "s": 140941,
+      "e": 141288,
+      "k": "explicit_label",
+      "l": "Phill & Caleb Thayne:",
+      "h": null,
+      "r": [
+        "source_gap",
+        "conditional"
+      ]
+    },
+    {
+      "sid": "relationship_map-section-047",
+      "s": 141288,
+      "e": 141289,
+      "k": "blank",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-048",
+      "s": 141289,
+      "e": 141356,
+      "k": "heading",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-048",
+      "s": 141356,
+      "e": 141357,
+      "k": "blank",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-048",
+      "s": 141357,
+      "e": 141580,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-048",
+      "s": 141580,
+      "e": 141581,
+      "k": "blank",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-048",
+      "s": 141581,
+      "e": 141799,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-048",
+      "s": 141799,
+      "e": 142132,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-048",
+      "s": 142132,
+      "e": 142356,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-048",
+      "s": 142356,
+      "e": 142577,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-048",
+      "s": 142577,
+      "e": 142797,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": [
+        "knowledge_privacy"
+      ]
+    },
+    {
+      "sid": "relationship_map-section-048",
+      "s": 142797,
+      "e": 143008,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-048",
+      "s": 143008,
+      "e": 143221,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-048",
+      "s": 143221,
+      "e": 143397,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-048",
+      "s": 143397,
+      "e": 143699,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-048",
+      "s": 143699,
+      "e": 143859,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": [
+        "conditional"
+      ]
+    },
+    {
+      "sid": "relationship_map-section-048",
+      "s": 143859,
+      "e": 144104,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-048",
+      "s": 144104,
+      "e": 144401,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-048",
+      "s": 144401,
+      "e": 144748,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-048",
+      "s": 144748,
+      "e": 144940,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": [
+        "mechanics_authority"
+      ]
+    },
+    {
+      "sid": "relationship_map-section-048",
+      "s": 144940,
+      "e": 145144,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-048",
+      "s": 145144,
+      "e": 145370,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-048",
+      "s": 145370,
+      "e": 145585,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-048",
+      "s": 145585,
+      "e": 145869,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-048",
+      "s": 145869,
+      "e": 146069,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-048",
+      "s": 146069,
+      "e": 146360,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-048",
+      "s": 146360,
+      "e": 146576,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-048",
+      "s": 146576,
+      "e": 146744,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-048",
+      "s": 146744,
+      "e": 146897,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": [
+        "knowledge_privacy"
+      ]
+    },
+    {
+      "sid": "relationship_map-section-048",
+      "s": 146897,
+      "e": 147100,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": [
+        "knowledge_privacy"
+      ]
+    },
+    {
+      "sid": "relationship_map-section-048",
+      "s": 147100,
+      "e": 147338,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": [
+        "knowledge_privacy"
+      ]
+    },
+    {
+      "sid": "relationship_map-section-048",
+      "s": 147338,
+      "e": 147500,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-048",
+      "s": 147500,
+      "e": 147723,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-048",
+      "s": 147723,
+      "e": 147873,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-048",
+      "s": 147873,
+      "e": 148073,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-048",
+      "s": 148073,
+      "e": 148198,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-048",
+      "s": 148198,
+      "e": 148359,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-048",
+      "s": 148359,
+      "e": 148542,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-048",
+      "s": 148542,
+      "e": 148724,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-048",
+      "s": 148724,
+      "e": 148935,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": [
+        "conditional"
+      ]
+    },
+    {
+      "sid": "relationship_map-section-048",
+      "s": 148935,
+      "e": 149093,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-048",
+      "s": 149093,
+      "e": 149317,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-048",
+      "s": 149317,
+      "e": 149496,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": [
+        "mechanics_authority"
+      ]
+    },
+    {
+      "sid": "relationship_map-section-048",
+      "s": 149496,
+      "e": 149770,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-048",
+      "s": 149770,
+      "e": 149942,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-048",
+      "s": 149942,
+      "e": 150225,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-048",
+      "s": 150225,
+      "e": 150318,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-048",
+      "s": 150318,
+      "e": 150542,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-048",
+      "s": 150542,
+      "e": 150827,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-048",
+      "s": 150827,
+      "e": 151066,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-048",
+      "s": 151066,
+      "e": 151275,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-048",
+      "s": 151275,
+      "e": 151512,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-048",
+      "s": 151512,
+      "e": 151826,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-048",
+      "s": 151826,
+      "e": 152086,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-048",
+      "s": 152086,
+      "e": 152258,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-048",
+      "s": 152258,
+      "e": 152395,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": [
+        "knowledge_privacy"
+      ]
+    },
+    {
+      "sid": "relationship_map-section-048",
+      "s": 152395,
+      "e": 152752,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-048",
+      "s": 152752,
+      "e": 153032,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-048",
+      "s": 153032,
+      "e": 153307,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": [
+        "knowledge_privacy"
+      ]
+    },
+    {
+      "sid": "relationship_map-section-048",
+      "s": 153307,
+      "e": 153529,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-048",
+      "s": 153529,
+      "e": 153748,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-048",
+      "s": 153748,
+      "e": 153925,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-048",
+      "s": 153925,
+      "e": 154152,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": [
+        "knowledge_privacy"
+      ]
+    },
+    {
+      "sid": "relationship_map-section-048",
+      "s": 154152,
+      "e": 154360,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": [
+        "knowledge_privacy"
+      ]
+    },
+    {
+      "sid": "relationship_map-section-048",
+      "s": 154360,
+      "e": 154577,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": [
+        "knowledge_privacy",
+        "conditional"
+      ]
+    },
+    {
+      "sid": "relationship_map-section-048",
+      "s": 154577,
+      "e": 154842,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": [
+        "knowledge_privacy"
+      ]
+    },
+    {
+      "sid": "relationship_map-section-048",
+      "s": 154842,
+      "e": 155081,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": [
+        "knowledge_privacy"
+      ]
+    },
+    {
+      "sid": "relationship_map-section-048",
+      "s": 155081,
+      "e": 155318,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": [
+        "knowledge_privacy"
+      ]
+    },
+    {
+      "sid": "relationship_map-section-048",
+      "s": 155318,
+      "e": 155564,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-048",
+      "s": 155564,
+      "e": 155720,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": [
+        "knowledge_privacy"
+      ]
+    }
+  ]
+}

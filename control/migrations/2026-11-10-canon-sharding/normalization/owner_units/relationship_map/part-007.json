@@ -1,0 +1,818 @@
+{
+  "schema": 1,
+  "domain": "relationship_map",
+  "authority_mode": "preview_only",
+  "units": [
+    {
+      "sid": "relationship_map-section-048",
+      "s": 155720,
+      "e": 155926,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-048",
+      "s": 155926,
+      "e": 156226,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": [
+        "mechanics_authority"
+      ]
+    },
+    {
+      "sid": "relationship_map-section-048",
+      "s": 156226,
+      "e": 156321,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-048",
+      "s": 156321,
+      "e": 156601,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-048",
+      "s": 156601,
+      "e": 156602,
+      "k": "blank",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-049",
+      "s": 156602,
+      "e": 156674,
+      "k": "heading",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-049",
+      "s": 156674,
+      "e": 157897,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": [
+        "knowledge_privacy",
+        "conditional"
+      ]
+    },
+    {
+      "sid": "relationship_map-section-049",
+      "s": 157897,
+      "e": 157898,
+      "k": "blank",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-050",
+      "s": 157898,
+      "e": 157975,
+      "k": "heading",
+      "l": null,
+      "h": null,
+      "r": [
+        "knowledge_privacy"
+      ]
+    },
+    {
+      "sid": "relationship_map-section-050",
+      "s": 157975,
+      "e": 158743,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": [
+        "knowledge_privacy"
+      ]
+    },
+    {
+      "sid": "relationship_map-section-050",
+      "s": 158743,
+      "e": 159194,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": [
+        "knowledge_privacy",
+        "conditional"
+      ]
+    },
+    {
+      "sid": "relationship_map-section-050",
+      "s": 159194,
+      "e": 159195,
+      "k": "blank",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-051",
+      "s": 159195,
+      "e": 159286,
+      "k": "heading",
+      "l": null,
+      "h": null,
+      "r": [
+        "knowledge_privacy"
+      ]
+    },
+    {
+      "sid": "relationship_map-section-051",
+      "s": 159286,
+      "e": 159845,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": [
+        "knowledge_privacy"
+      ]
+    },
+    {
+      "sid": "relationship_map-section-051",
+      "s": 159845,
+      "e": 160211,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": [
+        "mechanics_authority"
+      ]
+    },
+    {
+      "sid": "relationship_map-section-051",
+      "s": 160211,
+      "e": 161113,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": [
+        "knowledge_privacy",
+        "conditional"
+      ]
+    },
+    {
+      "sid": "relationship_map-section-051",
+      "s": 161113,
+      "e": 161114,
+      "k": "blank",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-052",
+      "s": 161114,
+      "e": 161203,
+      "k": "heading",
+      "l": null,
+      "h": null,
+      "r": [
+        "mechanics_authority"
+      ]
+    },
+    {
+      "sid": "relationship_map-section-052",
+      "s": 161203,
+      "e": 161488,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": [
+        "knowledge_privacy"
+      ]
+    },
+    {
+      "sid": "relationship_map-section-052",
+      "s": 161488,
+      "e": 161992,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": [
+        "knowledge_privacy",
+        "conditional"
+      ]
+    },
+    {
+      "sid": "relationship_map-section-052",
+      "s": 161992,
+      "e": 162518,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": [
+        "mechanics_authority"
+      ]
+    },
+    {
+      "sid": "relationship_map-section-052",
+      "s": 162518,
+      "e": 162937,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": [
+        "knowledge_privacy",
+        "mechanics_authority"
+      ]
+    },
+    {
+      "sid": "relationship_map-section-052",
+      "s": 162937,
+      "e": 162938,
+      "k": "blank",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-053",
+      "s": 162938,
+      "e": 163048,
+      "k": "heading",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-053",
+      "s": 163048,
+      "e": 163611,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": [
+        "mechanics_authority"
+      ]
+    },
+    {
+      "sid": "relationship_map-section-053",
+      "s": 163611,
+      "e": 164306,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": [
+        "knowledge_privacy",
+        "mechanics_authority",
+        "conditional"
+      ]
+    },
+    {
+      "sid": "relationship_map-section-053",
+      "s": 164306,
+      "e": 164940,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": [
+        "conditional"
+      ]
+    },
+    {
+      "sid": "relationship_map-section-053",
+      "s": 164940,
+      "e": 164941,
+      "k": "blank",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-054",
+      "s": 164941,
+      "e": 165051,
+      "k": "heading",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-054",
+      "s": 165051,
+      "e": 166191,
+      "k": "explicit_label",
+      "l": "Memory seal released.",
+      "h": null,
+      "r": [
+        "mechanics_authority"
+      ]
+    },
+    {
+      "sid": "relationship_map-section-054",
+      "s": 166191,
+      "e": 167185,
+      "k": "explicit_label",
+      "l": "First senior meeting (Phill's interview).",
+      "h": null,
+      "r": [
+        "knowledge_privacy",
+        "conditional"
+      ]
+    },
+    {
+      "sid": "relationship_map-section-054",
+      "s": 167185,
+      "e": 167920,
+      "k": "explicit_label",
+      "l": "Office of the Arbiter (proposal only).",
+      "h": null,
+      "r": [
+        "knowledge_privacy",
+        "conditional"
+      ]
+    },
+    {
+      "sid": "relationship_map-section-054",
+      "s": 167920,
+      "e": 168415,
+      "k": "explicit_label",
+      "l": "Shadow Realm passage.",
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-054",
+      "s": 168415,
+      "e": 169074,
+      "k": "explicit_label",
+      "l": "Shared threads.",
+      "h": null,
+      "r": [
+        "knowledge_privacy",
+        "mechanics_authority"
+      ]
+    },
+    {
+      "sid": "relationship_map-section-054",
+      "s": 169074,
+      "e": 169075,
+      "k": "blank",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-055",
+      "s": 169075,
+      "e": 169183,
+      "k": "heading",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-055",
+      "s": 169183,
+      "e": 169878,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-055",
+      "s": 169878,
+      "e": 170427,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": [
+        "mechanics_authority",
+        "conditional"
+      ]
+    },
+    {
+      "sid": "relationship_map-section-055",
+      "s": 170427,
+      "e": 171101,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": [
+        "conditional"
+      ]
+    },
+    {
+      "sid": "relationship_map-section-055",
+      "s": 171101,
+      "e": 171102,
+      "k": "blank",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-056",
+      "s": 171102,
+      "e": 171216,
+      "k": "heading",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-056",
+      "s": 171216,
+      "e": 171835,
+      "k": "explicit_label",
+      "l": "Meeting outcome.",
+      "h": null,
+      "r": [
+        "mechanics_authority",
+        "conditional"
+      ]
+    },
+    {
+      "sid": "relationship_map-section-056",
+      "s": 171835,
+      "e": 172344,
+      "k": "explicit_label",
+      "l": "Chase and spar.",
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-056",
+      "s": 172344,
+      "e": 172800,
+      "k": "explicit_label",
+      "l": "Operatives' knowledge.",
+      "h": null,
+      "r": [
+        "knowledge_privacy",
+        "mechanics_authority"
+      ]
+    },
+    {
+      "sid": "relationship_map-section-056",
+      "s": 172800,
+      "e": 173163,
+      "k": "explicit_label",
+      "l": "Villy.",
+      "h": "characters/villy",
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-056",
+      "s": 173163,
+      "e": 173582,
+      "k": "explicit_label",
+      "l": "Medical role.",
+      "h": null,
+      "r": [
+        "knowledge_privacy"
+      ]
+    },
+    {
+      "sid": "relationship_map-section-056",
+      "s": 173582,
+      "e": 174089,
+      "k": "explicit_label",
+      "l": "Night.",
+      "h": null,
+      "r": [
+        "conditional"
+      ]
+    },
+    {
+      "sid": "relationship_map-section-056",
+      "s": 174089,
+      "e": 174090,
+      "k": "blank",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-057",
+      "s": 174090,
+      "e": 174168,
+      "k": "heading",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-057",
+      "s": 174168,
+      "e": 174429,
+      "k": "explicit_label",
+      "l": "Marks.",
+      "h": null,
+      "r": [
+        "mechanics_authority"
+      ]
+    },
+    {
+      "sid": "relationship_map-section-057",
+      "s": 174429,
+      "e": 174873,
+      "k": "explicit_label",
+      "l": "Private scene.",
+      "h": null,
+      "r": [
+        "knowledge_privacy"
+      ]
+    },
+    {
+      "sid": "relationship_map-section-057",
+      "s": 174873,
+      "e": 175086,
+      "k": "explicit_label",
+      "l": "Morning.",
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-057",
+      "s": 175086,
+      "e": 175448,
+      "k": "explicit_label",
+      "l": "Charlie and Eli (Jake Thayne and Caleb).",
+      "h": null,
+      "r": [
+        "conditional"
+      ]
+    },
+    {
+      "sid": "relationship_map-section-057",
+      "s": 175448,
+      "e": 175718,
+      "k": "explicit_label",
+      "l": "Keth Varun.",
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-057",
+      "s": 175718,
+      "e": 175987,
+      "k": "explicit_label",
+      "l": "Lysa and Daren.",
+      "h": null,
+      "r": [
+        "knowledge_privacy",
+        "conditional"
+      ]
+    },
+    {
+      "sid": "relationship_map-section-057",
+      "s": 175987,
+      "e": 175988,
+      "k": "blank",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-058",
+      "s": 175988,
+      "e": 176052,
+      "k": "heading",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-058",
+      "s": 176052,
+      "e": 176386,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-058",
+      "s": 176386,
+      "e": 176535,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-058",
+      "s": 176535,
+      "e": 176536,
+      "k": "blank",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-059",
+      "s": 176536,
+      "e": 176637,
+      "k": "heading",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-059",
+      "s": 176637,
+      "e": 176872,
+      "k": "explicit_label",
+      "l": "Teren Voss and classmates.",
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-059",
+      "s": 176872,
+      "e": 177114,
+      "k": "explicit_label",
+      "l": "The brothers and Umbra (private).",
+      "h": null,
+      "r": [
+        "knowledge_privacy"
+      ]
+    },
+    {
+      "sid": "relationship_map-section-059",
+      "s": 177114,
+      "e": 177420,
+      "k": "explicit_label",
+      "l": "Phill and Jake Thayne.",
+      "h": "relationships/phill_jake_thayne",
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-059",
+      "s": 177420,
+      "e": 177625,
+      "k": "explicit_label",
+      "l": "Lysa.",
+      "h": null,
+      "r": [
+        "knowledge_privacy"
+      ]
+    },
+    {
+      "sid": "relationship_map-section-059",
+      "s": 177625,
+      "e": 177838,
+      "k": "explicit_label",
+      "l": "Artemis, Jake and Phill.",
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-059",
+      "s": 177838,
+      "e": 177943,
+      "k": "explicit_label",
+      "l": "Umbra and Phill.",
+      "h": "relationships/phill_umbra",
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-059",
+      "s": 177943,
+      "e": 177944,
+      "k": "blank",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-060",
+      "s": 177944,
+      "e": 177986,
+      "k": "heading",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-060",
+      "s": 177986,
+      "e": 178159,
+      "k": "explicit_label",
+      "l": "Phill and Umbra.",
+      "h": "relationships/phill_umbra",
+      "r": [
+        "knowledge_privacy"
+      ]
+    },
+    {
+      "sid": "relationship_map-section-060",
+      "s": 178159,
+      "e": 178391,
+      "k": "explicit_label",
+      "l": "Phill and Jake Thayne / Caleb.",
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-060",
+      "s": 178391,
+      "e": 178535,
+      "k": "explicit_label",
+      "l": "Phill and Arthur.",
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-060",
+      "s": 178535,
+      "e": 178536,
+      "k": "blank",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-061",
+      "s": 178536,
+      "e": 178578,
+      "k": "heading",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-061",
+      "s": 178578,
+      "e": 178855,
+      "k": "explicit_label",
+      "l": "Phill and Eve.",
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-061",
+      "s": 178855,
+      "e": 178979,
+      "k": "explicit_label",
+      "l": "Sable and Charlie.",
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-061",
+      "s": 178979,
+      "e": 178980,
+      "k": "blank",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-062",
+      "s": 178980,
+      "e": 179022,
+      "k": "heading",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-062",
+      "s": 179022,
+      "e": 179240,
+      "k": "explicit_label",
+      "l": "Nicknames inside the group:",
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-062",
+      "s": 179240,
+      "e": 179369,
+      "k": "explicit_label",
+      "l": "Umbra and Phill.",
+      "h": "relationships/phill_umbra",
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-062",
+      "s": 179369,
+      "e": 179370,
+      "k": "blank",
+      "l": null,
+      "h": null,
+      "r": []
+    }
+  ]
+}

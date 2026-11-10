@@ -1,0 +1,589 @@
+{
+  "schema": 1,
+  "kind": "NON_AUTHORITY_MIXED_SECTION_SOURCE_UNITS",
+  "authority_mode": "preview_only",
+  "canon": "ASCENDANT",
+  "domain": "relationship_map",
+  "source_ref": "8a014271b84085fb27a954bf012f9b9fc0f20807",
+  "source_path": "canons/ASCENDANT/03_Relationship_Map.md",
+  "source_blob_sha": "2c3d9d2093b9d36f99a15538f27164f8eec00414",
+  "owner_preview_manifest": "control/migrations/2026-11-10-canon-sharding/normalization/ownership.json",
+  "boundaries": "newline_and_explicit_bold_inline_bullet",
+  "status": "review_only_no_owners_activated",
+  "rules": {
+    "hint_policy": "exact_explicit_leading_labels_only",
+    "candidate_labels": {
+      "Umbra": "characters/umbra",
+      "Umbra (as Vi)": "characters/umbra",
+      "Umbra / Mistress of Shadows": "characters/umbra",
+      "Phill": "characters/phill",
+      "Phill (as Jake)": "characters/phill",
+      "Jake (Phill)": "characters/phill",
+      "Mira": "characters/mira",
+      "Art": "characters/art",
+      "Goddess Artemis": "characters/goddess_artemis",
+      "Jake Thayne": "characters/jake_thayne",
+      "Caleb Thayne": "characters/caleb_thayne",
+      "Caleb": "characters/caleb_thayne",
+      "Eve": "characters/eve",
+      "Villy": "characters/villy",
+      "Novi": "characters/novi",
+      "Sylphie": "characters/sylphie",
+      "Phill & Umbra": "relationships/phill_umbra",
+      "Phill and Umbra": "relationships/phill_umbra",
+      "Umbra and Phill": "relationships/phill_umbra",
+      "Phill ↔ Umbra": "relationships/phill_umbra",
+      "Phill & Mira": "relationships/phill_mira",
+      "Phill ↔ Mira": "relationships/phill_mira",
+      "Phill & Eve": "relationships/phill_eve",
+      "Phill ↔ Eve": "relationships/phill_eve",
+      "Phill and Jake Thayne": "relationships/phill_jake_thayne",
+      "Phill & Jake Thayne": "relationships/phill_jake_thayne"
+    },
+    "flags": "literal_keywords_not_current_fact_claims"
+  },
+  "parts": [
+    {
+      "path": "control/migrations/2026-11-10-canon-sharding/normalization/owner_units/relationship_map/part-000.json",
+      "unit_count": 88
+    },
+    {
+      "path": "control/migrations/2026-11-10-canon-sharding/normalization/owner_units/relationship_map/part-001.json",
+      "unit_count": 90
+    },
+    {
+      "path": "control/migrations/2026-11-10-canon-sharding/normalization/owner_units/relationship_map/part-002.json",
+      "unit_count": 86
+    },
+    {
+      "path": "control/migrations/2026-11-10-canon-sharding/normalization/owner_units/relationship_map/part-003.json",
+      "unit_count": 81
+    },
+    {
+      "path": "control/migrations/2026-11-10-canon-sharding/normalization/owner_units/relationship_map/part-004.json",
+      "unit_count": 88
+    },
+    {
+      "path": "control/migrations/2026-11-10-canon-sharding/normalization/owner_units/relationship_map/part-005.json",
+      "unit_count": 87
+    },
+    {
+      "path": "control/migrations/2026-11-10-canon-sharding/normalization/owner_units/relationship_map/part-006.json",
+      "unit_count": 87
+    },
+    {
+      "path": "control/migrations/2026-11-10-canon-sharding/normalization/owner_units/relationship_map/part-007.json",
+      "unit_count": 81
+    },
+    {
+      "path": "control/migrations/2026-11-10-canon-sharding/normalization/owner_units/relationship_map/part-008.json",
+      "unit_count": 80
+    },
+    {
+      "path": "control/migrations/2026-11-10-canon-sharding/normalization/owner_units/relationship_map/part-009.json",
+      "unit_count": 36
+    }
+  ],
+  "review_sections": [
+    {
+      "sid": "relationship_map-section-008",
+      "start": 34982,
+      "end": 38079,
+      "units": 14,
+      "labels": 3,
+      "hints": 1
+    },
+    {
+      "sid": "relationship_map-section-019",
+      "start": 62012,
+      "end": 64963,
+      "units": 10,
+      "labels": 5,
+      "hints": 0
+    },
+    {
+      "sid": "relationship_map-section-021",
+      "start": 67524,
+      "end": 71553,
+      "units": 20,
+      "labels": 0,
+      "hints": 0
+    },
+    {
+      "sid": "relationship_map-section-022",
+      "start": 71553,
+      "end": 73223,
+      "units": 17,
+      "labels": 0,
+      "hints": 0
+    },
+    {
+      "sid": "relationship_map-section-023",
+      "start": 73223,
+      "end": 78484,
+      "units": 48,
+      "labels": 1,
+      "hints": 0
+    },
+    {
+      "sid": "relationship_map-section-024",
+      "start": 78484,
+      "end": 82564,
+      "units": 37,
+      "labels": 1,
+      "hints": 0
+    },
+    {
+      "sid": "relationship_map-section-025",
+      "start": 82564,
+      "end": 87892,
+      "units": 53,
+      "labels": 3,
+      "hints": 0
+    },
+    {
+      "sid": "relationship_map-section-026",
+      "start": 87892,
+      "end": 90898,
+      "units": 38,
+      "labels": 2,
+      "hints": 0
+    },
+    {
+      "sid": "relationship_map-section-027",
+      "start": 90898,
+      "end": 95633,
+      "units": 41,
+      "labels": 0,
+      "hints": 0
+    },
+    {
+      "sid": "relationship_map-section-028",
+      "start": 95633,
+      "end": 97880,
+      "units": 16,
+      "labels": 9,
+      "hints": 2
+    },
+    {
+      "sid": "relationship_map-section-029",
+      "start": 97880,
+      "end": 99733,
+      "units": 12,
+      "labels": 4,
+      "hints": 0
+    },
+    {
+      "sid": "relationship_map-section-030",
+      "start": 99733,
+      "end": 101493,
+      "units": 8,
+      "labels": 6,
+      "hints": 1
+    },
+    {
+      "sid": "relationship_map-section-031",
+      "start": 101493,
+      "end": 104058,
+      "units": 11,
+      "labels": 6,
+      "hints": 0
+    },
+    {
+      "sid": "relationship_map-section-032",
+      "start": 104058,
+      "end": 106857,
+      "units": 9,
+      "labels": 6,
+      "hints": 0
+    },
+    {
+      "sid": "relationship_map-section-033",
+      "start": 106857,
+      "end": 106909,
+      "units": 2,
+      "labels": 0,
+      "hints": 0
+    },
+    {
+      "sid": "relationship_map-section-034",
+      "start": 106909,
+      "end": 108917,
+      "units": 13,
+      "labels": 6,
+      "hints": 0
+    },
+    {
+      "sid": "relationship_map-section-035",
+      "start": 108917,
+      "end": 109697,
+      "units": 6,
+      "labels": 0,
+      "hints": 0
+    },
+    {
+      "sid": "relationship_map-section-036",
+      "start": 109697,
+      "end": 112372,
+      "units": 21,
+      "labels": 0,
+      "hints": 0
+    },
+    {
+      "sid": "relationship_map-section-037",
+      "start": 112372,
+      "end": 114589,
+      "units": 14,
+      "labels": 0,
+      "hints": 0
+    },
+    {
+      "sid": "relationship_map-section-038",
+      "start": 114589,
+      "end": 115599,
+      "units": 5,
+      "labels": 3,
+      "hints": 0
+    },
+    {
+      "sid": "relationship_map-section-039",
+      "start": 115599,
+      "end": 117491,
+      "units": 20,
+      "labels": 0,
+      "hints": 0
+    },
+    {
+      "sid": "relationship_map-section-040",
+      "start": 117491,
+      "end": 120145,
+      "units": 26,
+      "labels": 3,
+      "hints": 0
+    },
+    {
+      "sid": "relationship_map-section-041",
+      "start": 120145,
+      "end": 121311,
+      "units": 7,
+      "labels": 0,
+      "hints": 0
+    },
+    {
+      "sid": "relationship_map-section-042",
+      "start": 121311,
+      "end": 123669,
+      "units": 21,
+      "labels": 1,
+      "hints": 0
+    },
+    {
+      "sid": "relationship_map-section-043",
+      "start": 123669,
+      "end": 124809,
+      "units": 10,
+      "labels": 0,
+      "hints": 0
+    },
+    {
+      "sid": "relationship_map-section-044",
+      "start": 124809,
+      "end": 125698,
+      "units": 11,
+      "labels": 0,
+      "hints": 0
+    },
+    {
+      "sid": "relationship_map-section-045",
+      "start": 125698,
+      "end": 139581,
+      "units": 38,
+      "labels": 26,
+      "hints": 3
+    },
+    {
+      "sid": "relationship_map-section-046",
+      "start": 139581,
+      "end": 140857,
+      "units": 7,
+      "labels": 4,
+      "hints": 0
+    },
+    {
+      "sid": "relationship_map-section-047",
+      "start": 140857,
+      "end": 141289,
+      "units": 4,
+      "labels": 1,
+      "hints": 0
+    },
+    {
+      "sid": "relationship_map-section-048",
+      "start": 141289,
+      "end": 156602,
+      "units": 73,
+      "labels": 0,
+      "hints": 0
+    },
+    {
+      "sid": "relationship_map-section-049",
+      "start": 156602,
+      "end": 157898,
+      "units": 3,
+      "labels": 0,
+      "hints": 0
+    },
+    {
+      "sid": "relationship_map-section-050",
+      "start": 157898,
+      "end": 159195,
+      "units": 4,
+      "labels": 0,
+      "hints": 0
+    },
+    {
+      "sid": "relationship_map-section-051",
+      "start": 159195,
+      "end": 161114,
+      "units": 5,
+      "labels": 0,
+      "hints": 0
+    },
+    {
+      "sid": "relationship_map-section-052",
+      "start": 161114,
+      "end": 162938,
+      "units": 6,
+      "labels": 0,
+      "hints": 0
+    },
+    {
+      "sid": "relationship_map-section-053",
+      "start": 162938,
+      "end": 164941,
+      "units": 5,
+      "labels": 0,
+      "hints": 0
+    },
+    {
+      "sid": "relationship_map-section-054",
+      "start": 164941,
+      "end": 169075,
+      "units": 7,
+      "labels": 5,
+      "hints": 0
+    },
+    {
+      "sid": "relationship_map-section-055",
+      "start": 169075,
+      "end": 171102,
+      "units": 5,
+      "labels": 0,
+      "hints": 0
+    },
+    {
+      "sid": "relationship_map-section-056",
+      "start": 171102,
+      "end": 174090,
+      "units": 8,
+      "labels": 6,
+      "hints": 1
+    },
+    {
+      "sid": "relationship_map-section-057",
+      "start": 174090,
+      "end": 175988,
+      "units": 8,
+      "labels": 6,
+      "hints": 0
+    },
+    {
+      "sid": "relationship_map-section-058",
+      "start": 175988,
+      "end": 176536,
+      "units": 4,
+      "labels": 0,
+      "hints": 0
+    },
+    {
+      "sid": "relationship_map-section-059",
+      "start": 176536,
+      "end": 177944,
+      "units": 8,
+      "labels": 6,
+      "hints": 2
+    },
+    {
+      "sid": "relationship_map-section-060",
+      "start": 177944,
+      "end": 178536,
+      "units": 5,
+      "labels": 3,
+      "hints": 1
+    },
+    {
+      "sid": "relationship_map-section-061",
+      "start": 178536,
+      "end": 178980,
+      "units": 4,
+      "labels": 2,
+      "hints": 0
+    },
+    {
+      "sid": "relationship_map-section-062",
+      "start": 178980,
+      "end": 179370,
+      "units": 4,
+      "labels": 2,
+      "hints": 1
+    },
+    {
+      "sid": "relationship_map-section-063",
+      "start": 179370,
+      "end": 179733,
+      "units": 4,
+      "labels": 2,
+      "hints": 1
+    },
+    {
+      "sid": "relationship_map-section-064",
+      "start": 179733,
+      "end": 180739,
+      "units": 6,
+      "labels": 4,
+      "hints": 2
+    },
+    {
+      "sid": "relationship_map-section-065",
+      "start": 180739,
+      "end": 181060,
+      "units": 3,
+      "labels": 1,
+      "hints": 0
+    },
+    {
+      "sid": "relationship_map-section-066",
+      "start": 181060,
+      "end": 182167,
+      "units": 6,
+      "labels": 4,
+      "hints": 1
+    },
+    {
+      "sid": "relationship_map-section-067",
+      "start": 182167,
+      "end": 182514,
+      "units": 5,
+      "labels": 2,
+      "hints": 0
+    },
+    {
+      "sid": "relationship_map-section-068",
+      "start": 182514,
+      "end": 183005,
+      "units": 3,
+      "labels": 0,
+      "hints": 0
+    },
+    {
+      "sid": "relationship_map-section-069",
+      "start": 183005,
+      "end": 183814,
+      "units": 5,
+      "labels": 3,
+      "hints": 0
+    },
+    {
+      "sid": "relationship_map-section-070",
+      "start": 183814,
+      "end": 184659,
+      "units": 6,
+      "labels": 4,
+      "hints": 1
+    },
+    {
+      "sid": "relationship_map-section-071",
+      "start": 184659,
+      "end": 185340,
+      "units": 6,
+      "labels": 4,
+      "hints": 1
+    },
+    {
+      "sid": "relationship_map-section-072",
+      "start": 185340,
+      "end": 186026,
+      "units": 8,
+      "labels": 6,
+      "hints": 1
+    },
+    {
+      "sid": "relationship_map-section-073",
+      "start": 186026,
+      "end": 186585,
+      "units": 5,
+      "labels": 3,
+      "hints": 1
+    },
+    {
+      "sid": "relationship_map-section-074",
+      "start": 186585,
+      "end": 187252,
+      "units": 7,
+      "labels": 5,
+      "hints": 1
+    },
+    {
+      "sid": "relationship_map-section-075",
+      "start": 187252,
+      "end": 188452,
+      "units": 5,
+      "labels": 1,
+      "hints": 1
+    },
+    {
+      "sid": "relationship_map-section-076",
+      "start": 188452,
+      "end": 189596,
+      "units": 6,
+      "labels": 4,
+      "hints": 1
+    },
+    {
+      "sid": "relationship_map-section-077",
+      "start": 189596,
+      "end": 192161,
+      "units": 7,
+      "labels": 5,
+      "hints": 0
+    },
+    {
+      "sid": "relationship_map-section-078",
+      "start": 192161,
+      "end": 194015,
+      "units": 5,
+      "labels": 3,
+      "hints": 0
+    },
+    {
+      "sid": "relationship_map-section-079",
+      "start": 194015,
+      "end": 197659,
+      "units": 21,
+      "labels": 14,
+      "hints": 2
+    },
+    {
+      "sid": "relationship_map-section-080",
+      "start": 197659,
+      "end": 198858,
+      "units": 8,
+      "labels": 7,
+      "hints": 3
+    }
+  ],
+  "total_units": 804,
+  "candidate_hint_units": 28,
+  "unassigned_units": 776,
+  "explicitly_labeled_units": 192
+}

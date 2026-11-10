@@ -1,6 +1,6 @@
 # Canon sharding migration — development branch only
 
-**Status:** Source-exact shard previews, subject routes, candidate ownership, Umbra claim/history reviews and first-pass scoped source findings for all 76 Umbra-mentioned sections are staged on the engineering branch. No full-section reconciliation or live authority cutover.
+**Status:** Lossless preview shards, subject routes, candidate ownership, Umbra historical triage and 1,667 cross-domain mixed-topic source units have been staged. No active authority or runtime cutover. New live-main canon changes require reconciliation before promotion.
 
 **Development branch:** `work/canon-sharding-2026-11-10` at original parent `8a014271b84085fb27a954bf012f9b9fc0f20807`.
 
@@ -118,3 +118,13 @@ These are **scoped source findings, not 42 new current canon facts**. Findings i
 **All 76 full-section semantic reviews remain pending**, and the migration-wide 116 mixed-topic ownership review items are unchanged. The validator requires all 42 source-spans, exact Git blob quotation matches, candidate-only destination labels, and inactive review flags. No numbered authority, ledger, state or runtime router has changed.
 
 Next: reconcile complete content and conflicting currentization for every affected fact and test with primary transcript evidence, current state and PENDING ledger before any active shard promotion.
+
+## Phase 3a: complete mixed-topic source-unit review routes
+
+The 116 source sections marked `reconciliation_required` are subdivided without loss into 1,667 exact Unicode-offset line/inline-bullet units (Character Bible: 863 in 54 sections/11 index parts; Relationship Map: 804 in 62 sections/10 parts). The original text is unchanged and every unit maps to its numbered document.
+
+Of 415 units carrying explicit leading bold labels, 94 receive conservative *candidate-only* owner hints from a fixed mapping. The other 1,573 units remain **unassigned** because they are formatting, mixed context, uncertain labels or would require identity/knowledge inference. Every parent section still requires reconciliation; an owner hint grants no canon authority, new knowledge, consent or mechanics.
+
+Source-unit validator recomputes all boundaries, source SHAs, labels, hints, keyword-risk flags and coverage. CI rejects missing/modified units and attempted authority activation.
+
+**Blocking source drift:** after this project's original frozen baseline, live `main` advanced four commits, changing at least Character Bible, Phill stat sheet, current state and ledger. See `normalization/owner_units/BASELINE_DRIFT.md`; the new source versions must be integrated and all affected indexes rebuilt before any live cutover.

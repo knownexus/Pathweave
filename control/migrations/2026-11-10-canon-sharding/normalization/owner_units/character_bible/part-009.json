@@ -1,0 +1,806 @@
+{
+  "schema": 1,
+  "domain": "character_bible",
+  "authority_mode": "preview_only",
+  "units": [
+    {
+      "sid": "character_bible-section-067",
+      "s": 287900,
+      "e": 287965,
+      "k": "explicit_label",
+      "l": "Villy",
+      "h": "characters/villy",
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-067",
+      "s": 287965,
+      "e": 288225,
+      "k": "explicit_label",
+      "l": "The faculty table",
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-067",
+      "s": 288225,
+      "e": 288297,
+      "k": "explicit_label",
+      "l": "Phill's sealed combat state remains private",
+      "h": null,
+      "r": [
+        "knowledge_privacy"
+      ]
+    },
+    {
+      "sid": "character_bible-section-067",
+      "s": 288297,
+      "e": 288490,
+      "k": "explicit_label",
+      "l": "Artemis:",
+      "h": null,
+      "r": [
+        "knowledge_privacy"
+      ]
+    },
+    {
+      "sid": "character_bible-section-067",
+      "s": 288490,
+      "e": 288652,
+      "k": "explicit_label",
+      "l": "Villy:",
+      "h": "characters/villy",
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-067",
+      "s": 288652,
+      "e": 288825,
+      "k": "explicit_label",
+      "l": "Jake Thayne (Charlie):",
+      "h": null,
+      "r": [
+        "knowledge_privacy"
+      ]
+    },
+    {
+      "sid": "character_bible-section-067",
+      "s": 288825,
+      "e": 288826,
+      "k": "blank",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-068",
+      "s": 288826,
+      "e": 288892,
+      "k": "heading",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-068",
+      "s": 288892,
+      "e": 288998,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-068",
+      "s": 288998,
+      "e": 289503,
+      "k": "explicit_label",
+      "l": "Phill:",
+      "h": "characters/phill",
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-068",
+      "s": 289503,
+      "e": 289841,
+      "k": "explicit_label",
+      "l": "Umbra:",
+      "h": "characters/umbra",
+      "r": [
+        "knowledge_privacy",
+        "mechanics_authority"
+      ]
+    },
+    {
+      "sid": "character_bible-section-068",
+      "s": 289841,
+      "e": 289947,
+      "k": "explicit_label",
+      "l": "Caleb:",
+      "h": "characters/caleb_thayne",
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-068",
+      "s": 289947,
+      "e": 290241,
+      "k": "explicit_label",
+      "l": "New NPCs (unnamed):",
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-068",
+      "s": 290241,
+      "e": 290514,
+      "k": "explicit_label",
+      "l": "Knowledge boundaries:",
+      "h": null,
+      "r": [
+        "knowledge_privacy"
+      ]
+    },
+    {
+      "sid": "character_bible-section-068",
+      "s": 290514,
+      "e": 290515,
+      "k": "blank",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-069",
+      "s": 290515,
+      "e": 290553,
+      "k": "heading",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-069",
+      "s": 290553,
+      "e": 290659,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-069",
+      "s": 290659,
+      "e": 290821,
+      "k": "explicit_label",
+      "l": "Instructor Maerith",
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-069",
+      "s": 290821,
+      "e": 290897,
+      "k": "explicit_label",
+      "l": "Mara",
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-069",
+      "s": 290897,
+      "e": 291049,
+      "k": "explicit_label",
+      "l": "Exercise roles (not real people):",
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-069",
+      "s": 291049,
+      "e": 291274,
+      "k": "explicit_label",
+      "l": "Umbra:",
+      "h": "characters/umbra",
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-069",
+      "s": 291274,
+      "e": 291432,
+      "k": "explicit_label",
+      "l": "Jake Thayne:",
+      "h": "characters/jake_thayne",
+      "r": [
+        "knowledge_privacy"
+      ]
+    },
+    {
+      "sid": "character_bible-section-069",
+      "s": 291432,
+      "e": 291565,
+      "k": "explicit_label",
+      "l": "Villy:",
+      "h": "characters/villy",
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-069",
+      "s": 291565,
+      "e": 291709,
+      "k": "explicit_label",
+      "l": "Seris Veyra:",
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-069",
+      "s": 291709,
+      "e": 292029,
+      "k": "explicit_label",
+      "l": "Knowledge boundaries:",
+      "h": null,
+      "r": [
+        "knowledge_privacy"
+      ]
+    },
+    {
+      "sid": "character_bible-section-069",
+      "s": 292029,
+      "e": 292030,
+      "k": "blank",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-070",
+      "s": 292030,
+      "e": 292164,
+      "k": "heading",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-070",
+      "s": 292164,
+      "e": 292467,
+      "k": "explicit_label",
+      "l": "Oren Thale",
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-070",
+      "s": 292467,
+      "e": 292825,
+      "k": "explicit_label",
+      "l": "Phill — billiards:",
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-070",
+      "s": 292825,
+      "e": 292990,
+      "k": "explicit_label",
+      "l": "Phill — analysis:",
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-070",
+      "s": 292990,
+      "e": 293059,
+      "k": "explicit_label",
+      "l": "Vi (Umbra):",
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-070",
+      "s": 293059,
+      "e": 293158,
+      "k": "explicit_label",
+      "l": "Analysis-case roles (not real people):",
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-070",
+      "s": 293158,
+      "e": 293159,
+      "k": "blank",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-071",
+      "s": 293159,
+      "e": 293281,
+      "k": "heading",
+      "l": null,
+      "h": null,
+      "r": [
+        "knowledge_privacy"
+      ]
+    },
+    {
+      "sid": "character_bible-section-071",
+      "s": 293281,
+      "e": 293829,
+      "k": "explicit_label",
+      "l": "Phill and Umbra are now engaged (fiancés), not married.",
+      "h": null,
+      "r": [
+        "knowledge_privacy",
+        "mechanics_authority",
+        "conditional"
+      ]
+    },
+    {
+      "sid": "character_bible-section-071",
+      "s": 293829,
+      "e": 294378,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-071",
+      "s": 294378,
+      "e": 295068,
+      "k": "explicit_label",
+      "l": "Knowledge:",
+      "h": null,
+      "r": [
+        "knowledge_privacy",
+        "conditional"
+      ]
+    },
+    {
+      "sid": "character_bible-section-071",
+      "s": 295068,
+      "e": 295473,
+      "k": "explicit_label",
+      "l": "Caleb's family-home connection is only a proposal:",
+      "h": null,
+      "r": [
+        "conditional"
+      ]
+    },
+    {
+      "sid": "character_bible-section-071",
+      "s": 295473,
+      "e": 295474,
+      "k": "blank",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-072",
+      "s": 295474,
+      "e": 295560,
+      "k": "heading",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-072",
+      "s": 295560,
+      "e": 296392,
+      "k": "explicit_label",
+      "l": "Phill and Umbra's engagement celebration",
+      "h": null,
+      "r": [
+        "conditional"
+      ]
+    },
+    {
+      "sid": "character_bible-section-072",
+      "s": 296392,
+      "e": 297004,
+      "k": "explicit_label",
+      "l": "Chosen-family acknowledgement",
+      "h": null,
+      "r": [
+        "knowledge_privacy",
+        "mechanics_authority"
+      ]
+    },
+    {
+      "sid": "character_bible-section-072",
+      "s": 297004,
+      "e": 297005,
+      "k": "blank",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-073",
+      "s": 297005,
+      "e": 297111,
+      "k": "heading",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-073",
+      "s": 297111,
+      "e": 297475,
+      "k": "explicit_label",
+      "l": "Maja",
+      "h": null,
+      "r": [
+        "knowledge_privacy"
+      ]
+    },
+    {
+      "sid": "character_bible-section-073",
+      "s": 297475,
+      "e": 297488,
+      "k": "explicit_label",
+      "l": "Phill:",
+      "h": "characters/phill",
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-073",
+      "s": 297488,
+      "e": 297642,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-073",
+      "s": 297642,
+      "e": 297753,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": [
+        "knowledge_privacy"
+      ]
+    },
+    {
+      "sid": "character_bible-section-073",
+      "s": 297753,
+      "e": 297835,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-073",
+      "s": 297835,
+      "e": 297896,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-073",
+      "s": 297896,
+      "e": 297943,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-073",
+      "s": 297943,
+      "e": 298016,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-073",
+      "s": 298016,
+      "e": 298325,
+      "k": "explicit_label",
+      "l": "Umbra:",
+      "h": "characters/umbra",
+      "r": [
+        "knowledge_privacy"
+      ]
+    },
+    {
+      "sid": "character_bible-section-073",
+      "s": 298325,
+      "e": 298501,
+      "k": "explicit_label",
+      "l": "Jake Thayne:",
+      "h": "characters/jake_thayne",
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-073",
+      "s": 298501,
+      "e": 298569,
+      "k": "explicit_label",
+      "l": "Caleb:",
+      "h": "characters/caleb_thayne",
+      "r": [
+        "knowledge_privacy"
+      ]
+    },
+    {
+      "sid": "character_bible-section-073",
+      "s": 298569,
+      "e": 298695,
+      "k": "explicit_label",
+      "l": "Aeon Clok:",
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-073",
+      "s": 298695,
+      "e": 298821,
+      "k": "explicit_label",
+      "l": "Nessa (Art):",
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-073",
+      "s": 298821,
+      "e": 298880,
+      "k": "explicit_label",
+      "l": "Oren Thale:",
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-073",
+      "s": 298880,
+      "e": 298881,
+      "k": "blank",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-074",
+      "s": 298881,
+      "e": 298980,
+      "k": "heading",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-074",
+      "s": 298980,
+      "e": 298993,
+      "k": "explicit_label",
+      "l": "Phill:",
+      "h": "characters/phill",
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-074",
+      "s": 298993,
+      "e": 299255,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": [
+        "conditional"
+      ]
+    },
+    {
+      "sid": "character_bible-section-074",
+      "s": 299255,
+      "e": 299353,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-074",
+      "s": 299353,
+      "e": 299665,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-074",
+      "s": 299665,
+      "e": 299740,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-074",
+      "s": 299740,
+      "e": 300006,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-074",
+      "s": 300006,
+      "e": 300086,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-074",
+      "s": 300086,
+      "e": 300180,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-074",
+      "s": 300180,
+      "e": 300214,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-074",
+      "s": 300214,
+      "e": 300227,
+      "k": "explicit_label",
+      "l": "Umbra:",
+      "h": "characters/umbra",
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-074",
+      "s": 300227,
+      "e": 300312,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-074",
+      "s": 300312,
+      "e": 300384,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-074",
+      "s": 300384,
+      "e": 300395,
+      "k": "explicit_label",
+      "l": "Eve:",
+      "h": "characters/eve",
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-074",
+      "s": 300395,
+      "e": 300535,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-074",
+      "s": 300535,
+      "e": 300634,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-074",
+      "s": 300634,
+      "e": 300694,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-074",
+      "s": 300694,
+      "e": 300885,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": [
+        "knowledge_privacy"
+      ]
+    },
+    {
+      "sid": "character_bible-section-074",
+      "s": 300885,
+      "e": 300943,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-074",
+      "s": 300943,
+      "e": 300962,
+      "k": "explicit_label",
+      "l": "Jake Thayne:",
+      "h": "characters/jake_thayne",
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-074",
+      "s": 300962,
+      "e": 301010,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-074",
+      "s": 301010,
+      "e": 301040,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-074",
+      "s": 301040,
+      "e": 301105,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-074",
+      "s": 301105,
+      "e": 301118,
+      "k": "explicit_label",
+      "l": "Villy:",
+      "h": "characters/villy",
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-074",
+      "s": 301118,
+      "e": 301260,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": []
+    }
+  ]
+}

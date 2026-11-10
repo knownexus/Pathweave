@@ -50,3 +50,7 @@ The next phase should produce one **verified reconciled portrayal/relationship s
 ## Umbra first-pass coverage
 
 [76/76 scoped section review findings](pilots/umbra/FIRST_PASS_TRIAGE.md) are source-anchored, but all 76 complete semantic reviews remain pending and the wider 116-section ownership queue is unchanged.
+
+## Mixed-topic source owner-unit review
+
+[Owner-unit queue](owner_units/README.md) splits all 116 unresolved Character Bible and Relationship Map sections into 1,667 exact ranges, with 94 candidate-only labelled routes. [Baseline drift](owner_units/BASELINE_DRIFT.md) must be reconciled before promoting frozen previews.

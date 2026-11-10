@@ -692,6 +692,32 @@ if umbra_triage_file.is_file():
         except Exception as exc:
             error(f"Umbra first-pass review validation failed: {exc}")
 
+# Frozen mixed-section source-unit ownership preview; never active canon.
+mixed_owner_manifest = ROOT / "control/migrations/2026-11-10-canon-sharding/normalization/owner_units/character_bible/manifest.json"
+if mixed_owner_manifest.is_file():
+    mixed_owner_tool = ROOT / "control/tools/validate_mixed_owner_units.py"
+    if not mixed_owner_tool.is_file():
+        error("mixed-section owner-unit indexes have no verifier")
+    else:
+        try:
+            units_spec = importlib.util.spec_from_file_location(
+                "validate_mixed_owner_units", mixed_owner_tool
+            )
+            if units_spec is None or units_spec.loader is None:
+                raise ValueError("cannot load mixed-section unit validator")
+            if str(mixed_owner_tool.parent) not in sys.path:
+                sys.path.insert(0, str(mixed_owner_tool.parent))
+            units_mod = importlib.util.module_from_spec(units_spec)
+            units_spec.loader.exec_module(units_mod)
+            units_receipt = units_mod.validate(ROOT)
+            print(
+                "ASCENDANT mixed-section preview: "
+                f"{sum(x['source_units'] for x in units_receipt['reports'])} "
+                "original source units, no active owners"
+            )
+        except Exception as exc:
+            error(f"mixed-section owner-unit validation failed: {exc}")
+
 # Startup budget -------------------------------------------------------------
 # The core set startup_check.py emits must stay small enough for a fast,
 # reliable [[start]]. Over budget means it is time to rotate the ledger/state.

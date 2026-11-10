@@ -1,0 +1,804 @@
+{
+  "schema": 1,
+  "domain": "relationship_map",
+  "authority_mode": "preview_only",
+  "units": [
+    {
+      "sid": "relationship_map-section-027",
+      "s": 93776,
+      "e": 94019,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": [
+        "knowledge_privacy"
+      ]
+    },
+    {
+      "sid": "relationship_map-section-027",
+      "s": 94019,
+      "e": 94453,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": [
+        "knowledge_privacy",
+        "mechanics_authority"
+      ]
+    },
+    {
+      "sid": "relationship_map-section-027",
+      "s": 94453,
+      "e": 94694,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-027",
+      "s": 94694,
+      "e": 94695,
+      "k": "blank",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-027",
+      "s": 94695,
+      "e": 94716,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-027",
+      "s": 94716,
+      "e": 94890,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": [
+        "conditional"
+      ]
+    },
+    {
+      "sid": "relationship_map-section-027",
+      "s": 94890,
+      "e": 94949,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-027",
+      "s": 94949,
+      "e": 95140,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": [
+        "knowledge_privacy",
+        "conditional"
+      ]
+    },
+    {
+      "sid": "relationship_map-section-027",
+      "s": 95140,
+      "e": 95293,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-027",
+      "s": 95293,
+      "e": 95364,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-027",
+      "s": 95364,
+      "e": 95365,
+      "k": "blank",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-027",
+      "s": 95365,
+      "e": 95384,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-027",
+      "s": 95384,
+      "e": 95632,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-027",
+      "s": 95632,
+      "e": 95633,
+      "k": "blank",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-028",
+      "s": 95633,
+      "e": 95700,
+      "k": "heading",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-028",
+      "s": 95700,
+      "e": 95953,
+      "k": "explicit_label",
+      "l": "Phill ↔ Mira:",
+      "h": "relationships/phill_mira",
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-028",
+      "s": 95953,
+      "e": 96163,
+      "k": "explicit_label",
+      "l": "Phill ↔ Art:",
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-028",
+      "s": 96163,
+      "e": 96377,
+      "k": "explicit_label",
+      "l": "Phill ↔ Artemis:",
+      "h": null,
+      "r": [
+        "mechanics_authority"
+      ]
+    },
+    {
+      "sid": "relationship_map-section-028",
+      "s": 96377,
+      "e": 96508,
+      "k": "explicit_label",
+      "l": "Jake ↔ Artemis:",
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-028",
+      "s": 96508,
+      "e": 96651,
+      "k": "explicit_label",
+      "l": "Phill ↔ Jake:",
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-028",
+      "s": 96651,
+      "e": 96897,
+      "k": "explicit_label",
+      "l": "Phill ↔ Eve:",
+      "h": "relationships/phill_eve",
+      "r": [
+        "conditional"
+      ]
+    },
+    {
+      "sid": "relationship_map-section-028",
+      "s": 96897,
+      "e": 96996,
+      "k": "explicit_label",
+      "l": "Mira ↔ Art:",
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-028",
+      "s": 96996,
+      "e": 97377,
+      "k": "explicit_label",
+      "l": "Group relationship principle:",
+      "h": null,
+      "r": [
+        "knowledge_privacy",
+        "mechanics_authority"
+      ]
+    },
+    {
+      "sid": "relationship_map-section-028",
+      "s": 97377,
+      "e": 97552,
+      "k": "explicit_label",
+      "l": "Future children/family:",
+      "h": null,
+      "r": [
+        "knowledge_privacy"
+      ]
+    },
+    {
+      "sid": "relationship_map-section-028",
+      "s": 97552,
+      "e": 97681,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-028",
+      "s": 97681,
+      "e": 97758,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-028",
+      "s": 97758,
+      "e": 97759,
+      "k": "blank",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-028",
+      "s": 97759,
+      "e": 97867,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": [
+        "knowledge_privacy",
+        "mechanics_authority"
+      ]
+    },
+    {
+      "sid": "relationship_map-section-028",
+      "s": 97867,
+      "e": 97868,
+      "k": "blank",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-028",
+      "s": 97868,
+      "e": 97880,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-029",
+      "s": 97880,
+      "e": 97939,
+      "k": "heading",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-029",
+      "s": 97939,
+      "e": 98341,
+      "k": "explicit_label",
+      "l": "Phill ↔ Villy:",
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-029",
+      "s": 98341,
+      "e": 98710,
+      "k": "explicit_label",
+      "l": "Phill ↔ Jake:",
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-029",
+      "s": 98710,
+      "e": 99022,
+      "k": "explicit_label",
+      "l": "Phill ↔ Artemis / Jake ↔ Artemis:",
+      "h": null,
+      "r": [
+        "knowledge_privacy",
+        "mechanics_authority"
+      ]
+    },
+    {
+      "sid": "relationship_map-section-029",
+      "s": 99022,
+      "e": 99275,
+      "k": "explicit_label",
+      "l": "Group safety boundary:",
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-029",
+      "s": 99275,
+      "e": 99286,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-029",
+      "s": 99286,
+      "e": 99387,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": [
+        "knowledge_privacy",
+        "mechanics_authority"
+      ]
+    },
+    {
+      "sid": "relationship_map-section-029",
+      "s": 99387,
+      "e": 99388,
+      "k": "blank",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-029",
+      "s": 99388,
+      "e": 99443,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": [
+        "mechanics_authority"
+      ]
+    },
+    {
+      "sid": "relationship_map-section-029",
+      "s": 99443,
+      "e": 99565,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": [
+        "mechanics_authority"
+      ]
+    },
+    {
+      "sid": "relationship_map-section-029",
+      "s": 99565,
+      "e": 99732,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": [
+        "mechanics_authority"
+      ]
+    },
+    {
+      "sid": "relationship_map-section-029",
+      "s": 99732,
+      "e": 99733,
+      "k": "blank",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-030",
+      "s": 99733,
+      "e": 99831,
+      "k": "heading",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-030",
+      "s": 99831,
+      "e": 100061,
+      "k": "explicit_label",
+      "l": "Phill ↔ Eve:",
+      "h": "relationships/phill_eve",
+      "r": [
+        "knowledge_privacy"
+      ]
+    },
+    {
+      "sid": "relationship_map-section-030",
+      "s": 100061,
+      "e": 100523,
+      "k": "explicit_label",
+      "l": "Phill ↔ Artemis:",
+      "h": null,
+      "r": [
+        "knowledge_privacy"
+      ]
+    },
+    {
+      "sid": "relationship_map-section-030",
+      "s": 100523,
+      "e": 100899,
+      "k": "explicit_label",
+      "l": "Phill ↔ Jake:",
+      "h": null,
+      "r": [
+        "mechanics_authority"
+      ]
+    },
+    {
+      "sid": "relationship_map-section-030",
+      "s": 100899,
+      "e": 101160,
+      "k": "explicit_label",
+      "l": "Phill ↔ Villy / Phill ↔ Artemis knowledge boundary:",
+      "h": null,
+      "r": [
+        "knowledge_privacy",
+        "mechanics_authority"
+      ]
+    },
+    {
+      "sid": "relationship_map-section-030",
+      "s": 101160,
+      "e": 101455,
+      "k": "explicit_label",
+      "l": "Harold / Rupert / Gerald:",
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-030",
+      "s": 101455,
+      "e": 101487,
+      "k": "explicit_label",
+      "l": "Source caveat:",
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-030",
+      "s": 101487,
+      "e": 101493,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-031",
+      "s": 101493,
+      "e": 101550,
+      "k": "heading",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-031",
+      "s": 101550,
+      "e": 101551,
+      "k": "blank",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-031",
+      "s": 101551,
+      "e": 102329,
+      "k": "explicit_label",
+      "l": "Phill ↔ Artemis:",
+      "h": null,
+      "r": [
+        "knowledge_privacy",
+        "mechanics_authority"
+      ]
+    },
+    {
+      "sid": "relationship_map-section-031",
+      "s": 102329,
+      "e": 102830,
+      "k": "explicit_label",
+      "l": "Phill ↔ Eve / Nevermore:",
+      "h": null,
+      "r": [
+        "mechanics_authority"
+      ]
+    },
+    {
+      "sid": "relationship_map-section-031",
+      "s": 102830,
+      "e": 103099,
+      "k": "explicit_label",
+      "l": "Phill ↔ Eve / future family:",
+      "h": null,
+      "r": [
+        "knowledge_privacy"
+      ]
+    },
+    {
+      "sid": "relationship_map-section-031",
+      "s": 103099,
+      "e": 103397,
+      "k": "explicit_label",
+      "l": "Phill ↔ Aeon:",
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-031",
+      "s": 103397,
+      "e": 103715,
+      "k": "explicit_label",
+      "l": "Phill ↔ Valdemar:",
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-031",
+      "s": 103715,
+      "e": 103891,
+      "k": "explicit_label",
+      "l": "Phill ↔ Dylan:",
+      "h": null,
+      "r": [
+        "knowledge_privacy"
+      ]
+    },
+    {
+      "sid": "relationship_map-section-031",
+      "s": 103891,
+      "e": 104055,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": [
+        "conditional"
+      ]
+    },
+    {
+      "sid": "relationship_map-section-031",
+      "s": 104055,
+      "e": 104057,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-031",
+      "s": 104057,
+      "e": 104058,
+      "k": "blank",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-032",
+      "s": 104058,
+      "e": 104117,
+      "k": "heading",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-032",
+      "s": 104117,
+      "e": 104638,
+      "k": "explicit_label",
+      "l": "Phill ↔ Eve / Nevermore — shared-weave home:",
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-032",
+      "s": 104638,
+      "e": 104960,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-032",
+      "s": 104960,
+      "e": 105314,
+      "k": "explicit_label",
+      "l": "Future family remains deferred.",
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-032",
+      "s": 105314,
+      "e": 105698,
+      "k": "explicit_label",
+      "l": "Dream-derived Alice model:",
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-032",
+      "s": 105698,
+      "e": 106183,
+      "k": "explicit_label",
+      "l": "Continuity boundary:",
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-032",
+      "s": 106183,
+      "e": 106446,
+      "k": "explicit_label",
+      "l": "Exact endpoint:",
+      "h": null,
+      "r": [
+        "conditional"
+      ]
+    },
+    {
+      "sid": "relationship_map-section-032",
+      "s": 106446,
+      "e": 106856,
+      "k": "explicit_label",
+      "l": "Jake / Villy / Wyrmgod knowledge:",
+      "h": null,
+      "r": [
+        "knowledge_privacy"
+      ]
+    },
+    {
+      "sid": "relationship_map-section-032",
+      "s": 106856,
+      "e": 106857,
+      "k": "blank",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-033",
+      "s": 106857,
+      "e": 106908,
+      "k": "heading",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-033",
+      "s": 106908,
+      "e": 106909,
+      "k": "blank",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-034",
+      "s": 106909,
+      "e": 106968,
+      "k": "heading",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-034",
+      "s": 106968,
+      "e": 107224,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": [
+        "mechanics_authority"
+      ]
+    },
+    {
+      "sid": "relationship_map-section-034",
+      "s": 107224,
+      "e": 107312,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-034",
+      "s": 107312,
+      "e": 107501,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-034",
+      "s": 107501,
+      "e": 107627,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": [
+        "knowledge_privacy"
+      ]
+    },
+    {
+      "sid": "relationship_map-section-034",
+      "s": 107627,
+      "e": 107628,
+      "k": "blank",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "relationship_map-section-034",
+      "s": 107628,
+      "e": 108027,
+      "k": "explicit_label",
+      "l": "Phill ↔ Jake:",
+      "h": null,
+      "r": [
+        "knowledge_privacy",
+        "mechanics_authority",
+        "conditional"
+      ]
+    },
+    {
+      "sid": "relationship_map-section-034",
+      "s": 108027,
+      "e": 108194,
+      "k": "explicit_label",
+      "l": "Phill ↔ Aeon Clok:",
+      "h": null,
+      "r": [
+        "mechanics_authority"
+      ]
+    },
+    {
+      "sid": "relationship_map-section-034",
+      "s": 108194,
+      "e": 108455,
+      "k": "explicit_label",
+      "l": "Phill ↔ Mira / Art / Goddess Artemis:",
+      "h": null,
+      "r": []
+    }
+  ]
+}

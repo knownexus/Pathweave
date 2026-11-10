@@ -1,0 +1,529 @@
+{
+  "schema": 1,
+  "kind": "NON_AUTHORITY_MIXED_SECTION_SOURCE_UNITS",
+  "authority_mode": "preview_only",
+  "canon": "ASCENDANT",
+  "domain": "character_bible",
+  "source_ref": "8a014271b84085fb27a954bf012f9b9fc0f20807",
+  "source_path": "canons/ASCENDANT/01_Character_Bible.md",
+  "source_blob_sha": "369652f15c1378023b76f5095cab236a11a97ce9",
+  "owner_preview_manifest": "control/migrations/2026-11-10-canon-sharding/normalization/ownership.json",
+  "boundaries": "newline_and_explicit_bold_inline_bullet",
+  "status": "review_only_no_owners_activated",
+  "rules": {
+    "hint_policy": "exact_explicit_leading_labels_only",
+    "candidate_labels": {
+      "Umbra": "characters/umbra",
+      "Umbra (as Vi)": "characters/umbra",
+      "Umbra / Mistress of Shadows": "characters/umbra",
+      "Phill": "characters/phill",
+      "Phill (as Jake)": "characters/phill",
+      "Jake (Phill)": "characters/phill",
+      "Mira": "characters/mira",
+      "Art": "characters/art",
+      "Goddess Artemis": "characters/goddess_artemis",
+      "Jake Thayne": "characters/jake_thayne",
+      "Caleb Thayne": "characters/caleb_thayne",
+      "Caleb": "characters/caleb_thayne",
+      "Eve": "characters/eve",
+      "Villy": "characters/villy",
+      "Novi": "characters/novi",
+      "Sylphie": "characters/sylphie",
+      "Phill & Umbra": "relationships/phill_umbra",
+      "Phill and Umbra": "relationships/phill_umbra",
+      "Umbra and Phill": "relationships/phill_umbra",
+      "Phill ↔ Umbra": "relationships/phill_umbra",
+      "Phill & Mira": "relationships/phill_mira",
+      "Phill ↔ Mira": "relationships/phill_mira",
+      "Phill & Eve": "relationships/phill_eve",
+      "Phill ↔ Eve": "relationships/phill_eve",
+      "Phill and Jake Thayne": "relationships/phill_jake_thayne",
+      "Phill & Jake Thayne": "relationships/phill_jake_thayne"
+    },
+    "flags": "literal_keywords_not_current_fact_claims"
+  },
+  "parts": [
+    {
+      "path": "control/migrations/2026-11-10-canon-sharding/normalization/owner_units/character_bible/part-000.json",
+      "unit_count": 85
+    },
+    {
+      "path": "control/migrations/2026-11-10-canon-sharding/normalization/owner_units/character_bible/part-001.json",
+      "unit_count": 82
+    },
+    {
+      "path": "control/migrations/2026-11-10-canon-sharding/normalization/owner_units/character_bible/part-002.json",
+      "unit_count": 85
+    },
+    {
+      "path": "control/migrations/2026-11-10-canon-sharding/normalization/owner_units/character_bible/part-003.json",
+      "unit_count": 88
+    },
+    {
+      "path": "control/migrations/2026-11-10-canon-sharding/normalization/owner_units/character_bible/part-004.json",
+      "unit_count": 87
+    },
+    {
+      "path": "control/migrations/2026-11-10-canon-sharding/normalization/owner_units/character_bible/part-005.json",
+      "unit_count": 86
+    },
+    {
+      "path": "control/migrations/2026-11-10-canon-sharding/normalization/owner_units/character_bible/part-006.json",
+      "unit_count": 88
+    },
+    {
+      "path": "control/migrations/2026-11-10-canon-sharding/normalization/owner_units/character_bible/part-007.json",
+      "unit_count": 85
+    },
+    {
+      "path": "control/migrations/2026-11-10-canon-sharding/normalization/owner_units/character_bible/part-008.json",
+      "unit_count": 85
+    },
+    {
+      "path": "control/migrations/2026-11-10-canon-sharding/normalization/owner_units/character_bible/part-009.json",
+      "unit_count": 84
+    },
+    {
+      "path": "control/migrations/2026-11-10-canon-sharding/normalization/owner_units/character_bible/part-010.json",
+      "unit_count": 8
+    }
+  ],
+  "review_sections": [
+    {
+      "sid": "character_bible-section-001",
+      "start": 107,
+      "end": 1921,
+      "units": 12,
+      "labels": 5,
+      "hints": 0
+    },
+    {
+      "sid": "character_bible-section-003",
+      "start": 4216,
+      "end": 12390,
+      "units": 38,
+      "labels": 0,
+      "hints": 0
+    },
+    {
+      "sid": "character_bible-section-004",
+      "start": 12390,
+      "end": 16022,
+      "units": 14,
+      "labels": 8,
+      "hints": 0
+    },
+    {
+      "sid": "character_bible-section-005",
+      "start": 16022,
+      "end": 16808,
+      "units": 5,
+      "labels": 2,
+      "hints": 2
+    },
+    {
+      "sid": "character_bible-section-006",
+      "start": 16808,
+      "end": 18187,
+      "units": 6,
+      "labels": 3,
+      "hints": 0
+    },
+    {
+      "sid": "character_bible-section-007",
+      "start": 18187,
+      "end": 29153,
+      "units": 31,
+      "labels": 23,
+      "hints": 11
+    },
+    {
+      "sid": "character_bible-section-008",
+      "start": 29153,
+      "end": 31540,
+      "units": 10,
+      "labels": 5,
+      "hints": 4
+    },
+    {
+      "sid": "character_bible-section-009",
+      "start": 31540,
+      "end": 38417,
+      "units": 22,
+      "labels": 10,
+      "hints": 3
+    },
+    {
+      "sid": "character_bible-section-018",
+      "start": 136686,
+      "end": 143338,
+      "units": 47,
+      "labels": 3,
+      "hints": 1
+    },
+    {
+      "sid": "character_bible-section-027",
+      "start": 190287,
+      "end": 197617,
+      "units": 42,
+      "labels": 19,
+      "hints": 0
+    },
+    {
+      "sid": "character_bible-section-029",
+      "start": 198637,
+      "end": 203502,
+      "units": 16,
+      "labels": 9,
+      "hints": 0
+    },
+    {
+      "sid": "character_bible-section-030",
+      "start": 203502,
+      "end": 203763,
+      "units": 3,
+      "labels": 0,
+      "hints": 0
+    },
+    {
+      "sid": "character_bible-section-031",
+      "start": 203763,
+      "end": 205713,
+      "units": 14,
+      "labels": 6,
+      "hints": 0
+    },
+    {
+      "sid": "character_bible-section-032",
+      "start": 205713,
+      "end": 212110,
+      "units": 51,
+      "labels": 3,
+      "hints": 0
+    },
+    {
+      "sid": "character_bible-section-033",
+      "start": 212110,
+      "end": 217564,
+      "units": 52,
+      "labels": 3,
+      "hints": 0
+    },
+    {
+      "sid": "character_bible-section-034",
+      "start": 217564,
+      "end": 225142,
+      "units": 56,
+      "labels": 2,
+      "hints": 0
+    },
+    {
+      "sid": "character_bible-section-035",
+      "start": 225142,
+      "end": 230370,
+      "units": 47,
+      "labels": 1,
+      "hints": 0
+    },
+    {
+      "sid": "character_bible-section-036",
+      "start": 230370,
+      "end": 231291,
+      "units": 10,
+      "labels": 3,
+      "hints": 0
+    },
+    {
+      "sid": "character_bible-section-037",
+      "start": 231291,
+      "end": 236477,
+      "units": 40,
+      "labels": 2,
+      "hints": 0
+    },
+    {
+      "sid": "character_bible-section-038",
+      "start": 236477,
+      "end": 239745,
+      "units": 16,
+      "labels": 0,
+      "hints": 0
+    },
+    {
+      "sid": "character_bible-section-039",
+      "start": 239745,
+      "end": 239803,
+      "units": 2,
+      "labels": 0,
+      "hints": 0
+    },
+    {
+      "sid": "character_bible-section-040",
+      "start": 239803,
+      "end": 242665,
+      "units": 9,
+      "labels": 5,
+      "hints": 1
+    },
+    {
+      "sid": "character_bible-section-041",
+      "start": 242665,
+      "end": 243648,
+      "units": 7,
+      "labels": 0,
+      "hints": 0
+    },
+    {
+      "sid": "character_bible-section-044",
+      "start": 247959,
+      "end": 250653,
+      "units": 24,
+      "labels": 2,
+      "hints": 0
+    },
+    {
+      "sid": "character_bible-section-045",
+      "start": 250653,
+      "end": 255583,
+      "units": 27,
+      "labels": 0,
+      "hints": 0
+    },
+    {
+      "sid": "character_bible-section-046",
+      "start": 255583,
+      "end": 258286,
+      "units": 24,
+      "labels": 2,
+      "hints": 1
+    },
+    {
+      "sid": "character_bible-section-047",
+      "start": 258286,
+      "end": 260274,
+      "units": 10,
+      "labels": 4,
+      "hints": 1
+    },
+    {
+      "sid": "character_bible-section-048",
+      "start": 260274,
+      "end": 260958,
+      "units": 3,
+      "labels": 1,
+      "hints": 0
+    },
+    {
+      "sid": "character_bible-section-049",
+      "start": 260958,
+      "end": 261749,
+      "units": 3,
+      "labels": 1,
+      "hints": 0
+    },
+    {
+      "sid": "character_bible-section-050",
+      "start": 261749,
+      "end": 262867,
+      "units": 4,
+      "labels": 2,
+      "hints": 0
+    },
+    {
+      "sid": "character_bible-section-051",
+      "start": 262867,
+      "end": 263580,
+      "units": 3,
+      "labels": 1,
+      "hints": 0
+    },
+    {
+      "sid": "character_bible-section-052",
+      "start": 263580,
+      "end": 264318,
+      "units": 4,
+      "labels": 2,
+      "hints": 0
+    },
+    {
+      "sid": "character_bible-section-053",
+      "start": 264318,
+      "end": 265500,
+      "units": 5,
+      "labels": 3,
+      "hints": 0
+    },
+    {
+      "sid": "character_bible-section-054",
+      "start": 265500,
+      "end": 265792,
+      "units": 3,
+      "labels": 0,
+      "hints": 0
+    },
+    {
+      "sid": "character_bible-section-055",
+      "start": 265792,
+      "end": 268993,
+      "units": 10,
+      "labels": 4,
+      "hints": 2
+    },
+    {
+      "sid": "character_bible-section-056",
+      "start": 268993,
+      "end": 270899,
+      "units": 14,
+      "labels": 5,
+      "hints": 4
+    },
+    {
+      "sid": "character_bible-section-057",
+      "start": 270899,
+      "end": 272297,
+      "units": 8,
+      "labels": 3,
+      "hints": 2
+    },
+    {
+      "sid": "character_bible-section-058",
+      "start": 272297,
+      "end": 273259,
+      "units": 8,
+      "labels": 3,
+      "hints": 3
+    },
+    {
+      "sid": "character_bible-section-059",
+      "start": 273259,
+      "end": 274346,
+      "units": 8,
+      "labels": 3,
+      "hints": 3
+    },
+    {
+      "sid": "character_bible-section-060",
+      "start": 274346,
+      "end": 275602,
+      "units": 6,
+      "labels": 2,
+      "hints": 2
+    },
+    {
+      "sid": "character_bible-section-061",
+      "start": 275602,
+      "end": 278533,
+      "units": 10,
+      "labels": 4,
+      "hints": 3
+    },
+    {
+      "sid": "character_bible-section-062",
+      "start": 278533,
+      "end": 280623,
+      "units": 9,
+      "labels": 3,
+      "hints": 3
+    },
+    {
+      "sid": "character_bible-section-063",
+      "start": 280623,
+      "end": 281286,
+      "units": 3,
+      "labels": 0,
+      "hints": 0
+    },
+    {
+      "sid": "character_bible-section-064",
+      "start": 281286,
+      "end": 282843,
+      "units": 8,
+      "labels": 3,
+      "hints": 0
+    },
+    {
+      "sid": "character_bible-section-065",
+      "start": 282843,
+      "end": 285318,
+      "units": 12,
+      "labels": 9,
+      "hints": 1
+    },
+    {
+      "sid": "character_bible-section-066",
+      "start": 285318,
+      "end": 286948,
+      "units": 9,
+      "labels": 6,
+      "hints": 1
+    },
+    {
+      "sid": "character_bible-section-067",
+      "start": 286948,
+      "end": 288826,
+      "units": 13,
+      "labels": 10,
+      "hints": 2
+    },
+    {
+      "sid": "character_bible-section-068",
+      "start": 288826,
+      "end": 290515,
+      "units": 8,
+      "labels": 5,
+      "hints": 3
+    },
+    {
+      "sid": "character_bible-section-069",
+      "start": 290515,
+      "end": 292030,
+      "units": 11,
+      "labels": 8,
+      "hints": 3
+    },
+    {
+      "sid": "character_bible-section-070",
+      "start": 292030,
+      "end": 293159,
+      "units": 7,
+      "labels": 5,
+      "hints": 0
+    },
+    {
+      "sid": "character_bible-section-071",
+      "start": 293159,
+      "end": 295474,
+      "units": 6,
+      "labels": 3,
+      "hints": 0
+    },
+    {
+      "sid": "character_bible-section-072",
+      "start": 295474,
+      "end": 297005,
+      "units": 4,
+      "labels": 2,
+      "hints": 0
+    },
+    {
+      "sid": "character_bible-section-073",
+      "start": 297005,
+      "end": 298881,
+      "units": 16,
+      "labels": 8,
+      "hints": 4
+    },
+    {
+      "sid": "character_bible-section-074",
+      "start": 298881,
+      "end": 301777,
+      "units": 33,
+      "labels": 7,
+      "hints": 6
+    }
+  ],
+  "total_units": 863,
+  "candidate_hint_units": 66,
+  "unassigned_units": 797,
+  "explicitly_labeled_units": 223
+}

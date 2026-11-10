@@ -1,0 +1,841 @@
+{
+  "schema": 1,
+  "domain": "character_bible",
+  "authority_mode": "preview_only",
+  "units": [
+    {
+      "sid": "character_bible-section-031",
+      "s": 204603,
+      "e": 205078,
+      "k": "explicit_label",
+      "l": "Mira / Art / Phill — extreme-risk disclosure:",
+      "h": null,
+      "r": [
+        "knowledge_privacy"
+      ]
+    },
+    {
+      "sid": "character_bible-section-031",
+      "s": 205078,
+      "e": 205079,
+      "k": "blank",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-031",
+      "s": 205079,
+      "e": 205265,
+      "k": "explicit_label",
+      "l": "Sylphie / Vex:",
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-031",
+      "s": 205265,
+      "e": 205266,
+      "k": "blank",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-031",
+      "s": 205266,
+      "e": 205488,
+      "k": "explicit_label",
+      "l": "Valdemar:",
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-031",
+      "s": 205488,
+      "e": 205489,
+      "k": "blank",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-031",
+      "s": 205489,
+      "e": 205707,
+      "k": "explicit_label",
+      "l": "Current-edge note:",
+      "h": null,
+      "r": [
+        "conditional"
+      ]
+    },
+    {
+      "sid": "character_bible-section-031",
+      "s": 205707,
+      "e": 205713,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-032",
+      "s": 205713,
+      "e": 205754,
+      "k": "heading",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-032",
+      "s": 205754,
+      "e": 205811,
+      "k": "explicit_label",
+      "l": "Checkpoint range:",
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-032",
+      "s": 205811,
+      "e": 205812,
+      "k": "blank",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-032",
+      "s": 205812,
+      "e": 205824,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-032",
+      "s": 205824,
+      "e": 206123,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-032",
+      "s": 206123,
+      "e": 206521,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": [
+        "conditional"
+      ]
+    },
+    {
+      "sid": "character_bible-section-032",
+      "s": 206521,
+      "e": 206698,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": [
+        "knowledge_privacy"
+      ]
+    },
+    {
+      "sid": "character_bible-section-032",
+      "s": 206698,
+      "e": 206872,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-032",
+      "s": 206872,
+      "e": 206873,
+      "k": "blank",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-032",
+      "s": 206873,
+      "e": 206895,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-032",
+      "s": 206895,
+      "e": 206989,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-032",
+      "s": 206989,
+      "e": 207115,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-032",
+      "s": 207115,
+      "e": 207454,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-032",
+      "s": 207454,
+      "e": 207677,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": [
+        "conditional"
+      ]
+    },
+    {
+      "sid": "character_bible-section-032",
+      "s": 207677,
+      "e": 208212,
+      "k": "explicit_label",
+      "l": "Private current knowledge boundary:",
+      "h": null,
+      "r": [
+        "knowledge_privacy"
+      ]
+    },
+    {
+      "sid": "character_bible-section-032",
+      "s": 208212,
+      "e": 208519,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-032",
+      "s": 208519,
+      "e": 208520,
+      "k": "blank",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-032",
+      "s": 208520,
+      "e": 208530,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-032",
+      "s": 208530,
+      "e": 208740,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-032",
+      "s": 208740,
+      "e": 208994,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-032",
+      "s": 208994,
+      "e": 209113,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-032",
+      "s": 209113,
+      "e": 209351,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": [
+        "knowledge_privacy"
+      ]
+    },
+    {
+      "sid": "character_bible-section-032",
+      "s": 209351,
+      "e": 209352,
+      "k": "blank",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-032",
+      "s": 209352,
+      "e": 209363,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-032",
+      "s": 209363,
+      "e": 209663,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-032",
+      "s": 209663,
+      "e": 209907,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-032",
+      "s": 209907,
+      "e": 210026,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": [
+        "knowledge_privacy"
+      ]
+    },
+    {
+      "sid": "character_bible-section-032",
+      "s": 210026,
+      "e": 210027,
+      "k": "blank",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-032",
+      "s": 210027,
+      "e": 210038,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-032",
+      "s": 210038,
+      "e": 210242,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": [
+        "knowledge_privacy"
+      ]
+    },
+    {
+      "sid": "character_bible-section-032",
+      "s": 210242,
+      "e": 210361,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": [
+        "knowledge_privacy"
+      ]
+    },
+    {
+      "sid": "character_bible-section-032",
+      "s": 210361,
+      "e": 210362,
+      "k": "blank",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-032",
+      "s": 210362,
+      "e": 210378,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-032",
+      "s": 210378,
+      "e": 210573,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-032",
+      "s": 210573,
+      "e": 210757,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": [
+        "knowledge_privacy"
+      ]
+    },
+    {
+      "sid": "character_bible-section-032",
+      "s": 210757,
+      "e": 210758,
+      "k": "blank",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-032",
+      "s": 210758,
+      "e": 210776,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-032",
+      "s": 210776,
+      "e": 211116,
+      "k": "explicit_label",
+      "l": "New recurring character.",
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-032",
+      "s": 211116,
+      "e": 211272,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-032",
+      "s": 211272,
+      "e": 211332,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": [
+        "knowledge_privacy"
+      ]
+    },
+    {
+      "sid": "character_bible-section-032",
+      "s": 211332,
+      "e": 211451,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-032",
+      "s": 211451,
+      "e": 211452,
+      "k": "blank",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-032",
+      "s": 211452,
+      "e": 211478,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-032",
+      "s": 211478,
+      "e": 211586,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": [
+        "knowledge_privacy",
+        "conditional"
+      ]
+    },
+    {
+      "sid": "character_bible-section-032",
+      "s": 211586,
+      "e": 211694,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": [
+        "knowledge_privacy"
+      ]
+    },
+    {
+      "sid": "character_bible-section-032",
+      "s": 211694,
+      "e": 211770,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-032",
+      "s": 211770,
+      "e": 211818,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-032",
+      "s": 211818,
+      "e": 211959,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-032",
+      "s": 211959,
+      "e": 212103,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-032",
+      "s": 212103,
+      "e": 212104,
+      "k": "blank",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-032",
+      "s": 212104,
+      "e": 212110,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-033",
+      "s": 212110,
+      "e": 212151,
+      "k": "heading",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-033",
+      "s": 212151,
+      "e": 212208,
+      "k": "explicit_label",
+      "l": "Checkpoint range:",
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-033",
+      "s": 212208,
+      "e": 212209,
+      "k": "blank",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-033",
+      "s": 212209,
+      "e": 212221,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-033",
+      "s": 212221,
+      "e": 212491,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-033",
+      "s": 212491,
+      "e": 212748,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": [
+        "conditional"
+      ]
+    },
+    {
+      "sid": "character_bible-section-033",
+      "s": 212748,
+      "e": 212904,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": [
+        "knowledge_privacy"
+      ]
+    },
+    {
+      "sid": "character_bible-section-033",
+      "s": 212904,
+      "e": 213084,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-033",
+      "s": 213084,
+      "e": 213085,
+      "k": "blank",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-033",
+      "s": 213085,
+      "e": 213107,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-033",
+      "s": 213107,
+      "e": 213201,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-033",
+      "s": 213201,
+      "e": 213301,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-033",
+      "s": 213301,
+      "e": 213563,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-033",
+      "s": 213563,
+      "e": 213793,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": [
+        "conditional"
+      ]
+    },
+    {
+      "sid": "character_bible-section-033",
+      "s": 213793,
+      "e": 214191,
+      "k": "explicit_label",
+      "l": "Private current knowledge boundary:",
+      "h": null,
+      "r": [
+        "knowledge_privacy",
+        "conditional"
+      ]
+    },
+    {
+      "sid": "character_bible-section-033",
+      "s": 214191,
+      "e": 214480,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-033",
+      "s": 214480,
+      "e": 214481,
+      "k": "blank",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-033",
+      "s": 214481,
+      "e": 214491,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-033",
+      "s": 214491,
+      "e": 214627,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-033",
+      "s": 214627,
+      "e": 214805,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-033",
+      "s": 214805,
+      "e": 214898,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-033",
+      "s": 214898,
+      "e": 215123,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": [
+        "knowledge_privacy"
+      ]
+    },
+    {
+      "sid": "character_bible-section-033",
+      "s": 215123,
+      "e": 215124,
+      "k": "blank",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-033",
+      "s": 215124,
+      "e": 215135,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-033",
+      "s": 215135,
+      "e": 215430,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-033",
+      "s": 215430,
+      "e": 215649,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-033",
+      "s": 215649,
+      "e": 215744,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": [
+        "knowledge_privacy"
+      ]
+    },
+    {
+      "sid": "character_bible-section-033",
+      "s": 215744,
+      "e": 215745,
+      "k": "blank",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-033",
+      "s": 215745,
+      "e": 215756,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": []
+    }
+  ]
+}

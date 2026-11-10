@@ -29,3 +29,7 @@ Validation: `python3 control/tools/validate_canon_shard_previews.py validate` pl
 ## Completed first-pass source triage
 
 [Umbra first-pass triage](normalization/pilots/umbra/FIRST_PASS_TRIAGE.md) has exact-source scoped findings for all 76 literal-Umbra top-level source sections. None has been fully reconciled.
+
+## Cross-document mixed-topic source routing
+
+[Exact source-unit index of 116 review sections](normalization/owner_units/README.md): 1,667 units in 21 review-sized parts, 94 conservative ownership hints, every section still pending. [Live-main rebase blocker](normalization/owner_units/BASELINE_DRIFT.md).

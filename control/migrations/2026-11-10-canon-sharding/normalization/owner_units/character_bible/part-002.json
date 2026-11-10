@@ -1,0 +1,808 @@
+{
+  "schema": 1,
+  "domain": "character_bible",
+  "authority_mode": "preview_only",
+  "units": [
+    {
+      "sid": "character_bible-section-018",
+      "s": 140995,
+      "e": 141115,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": [
+        "conditional"
+      ]
+    },
+    {
+      "sid": "character_bible-section-018",
+      "s": 141115,
+      "e": 141239,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-018",
+      "s": 141239,
+      "e": 141396,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": [
+        "knowledge_privacy"
+      ]
+    },
+    {
+      "sid": "character_bible-section-018",
+      "s": 141396,
+      "e": 141860,
+      "k": "explicit_label",
+      "l": "[MAJOR, Ch. 54–55]",
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-018",
+      "s": 141860,
+      "e": 142208,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": [
+        "mechanics_authority"
+      ]
+    },
+    {
+      "sid": "character_bible-section-018",
+      "s": 142208,
+      "e": 142459,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-018",
+      "s": 142459,
+      "e": 142460,
+      "k": "blank",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-018",
+      "s": 142460,
+      "e": 142492,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-018",
+      "s": 142492,
+      "e": 142493,
+      "k": "blank",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-018",
+      "s": 142493,
+      "e": 142874,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": [
+        "conditional"
+      ]
+    },
+    {
+      "sid": "character_bible-section-018",
+      "s": 142874,
+      "e": 142875,
+      "k": "blank",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-018",
+      "s": 142875,
+      "e": 142908,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-018",
+      "s": 142908,
+      "e": 143069,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-018",
+      "s": 143069,
+      "e": 143182,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-018",
+      "s": 143182,
+      "e": 143332,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": [
+        "knowledge_privacy"
+      ]
+    },
+    {
+      "sid": "character_bible-section-018",
+      "s": 143332,
+      "e": 143333,
+      "k": "blank",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-018",
+      "s": 143333,
+      "e": 143337,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-018",
+      "s": 143337,
+      "e": 143338,
+      "k": "blank",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-027",
+      "s": 190287,
+      "e": 190307,
+      "k": "heading",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-027",
+      "s": 190307,
+      "e": 190308,
+      "k": "blank",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-027",
+      "s": 190308,
+      "e": 190588,
+      "k": "explicit_label",
+      "l": "Lessa",
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-027",
+      "s": 190588,
+      "e": 190589,
+      "k": "blank",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-027",
+      "s": 190589,
+      "e": 190920,
+      "k": "explicit_label",
+      "l": "The Examiner",
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-027",
+      "s": 190920,
+      "e": 190921,
+      "k": "blank",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-027",
+      "s": 190921,
+      "e": 191320,
+      "k": "explicit_label",
+      "l": "Record Echo (Phill)",
+      "h": null,
+      "r": [
+        "mechanics_authority"
+      ]
+    },
+    {
+      "sid": "character_bible-section-027",
+      "s": 191320,
+      "e": 191321,
+      "k": "blank",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-027",
+      "s": 191321,
+      "e": 191524,
+      "k": "explicit_label",
+      "l": "Iron Vine",
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-027",
+      "s": 191524,
+      "e": 191525,
+      "k": "blank",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-027",
+      "s": 191525,
+      "e": 191883,
+      "k": "explicit_label",
+      "l": "Lightning Monarch",
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-027",
+      "s": 191883,
+      "e": 191884,
+      "k": "blank",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-027",
+      "s": 191884,
+      "e": 192172,
+      "k": "explicit_label",
+      "l": "Archmage",
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-027",
+      "s": 192172,
+      "e": 192173,
+      "k": "blank",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-027",
+      "s": 192173,
+      "e": 192401,
+      "k": "explicit_label",
+      "l": "Phoenix Queen",
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-027",
+      "s": 192401,
+      "e": 192402,
+      "k": "blank",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-027",
+      "s": 192402,
+      "e": 192642,
+      "k": "explicit_label",
+      "l": "Warmaster",
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-027",
+      "s": 192642,
+      "e": 192643,
+      "k": "blank",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-027",
+      "s": 192643,
+      "e": 193174,
+      "k": "explicit_label",
+      "l": "Umbra (\"Mistress of Shadows\")",
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-027",
+      "s": 193174,
+      "e": 193175,
+      "k": "blank",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-027",
+      "s": 193175,
+      "e": 193518,
+      "k": "explicit_label",
+      "l": "Dungeon Minaga (host of Minaga's Endless Labyrinth)",
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-027",
+      "s": 193518,
+      "e": 193519,
+      "k": "blank",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-027",
+      "s": 193519,
+      "e": 194203,
+      "k": "explicit_label",
+      "l": "Unidentified peak B-grade (Section 275)",
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-027",
+      "s": 194203,
+      "e": 194204,
+      "k": "blank",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-027",
+      "s": 194204,
+      "e": 194355,
+      "k": "explicit_label",
+      "l": "Demon Lord Gubrothas",
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-027",
+      "s": 194355,
+      "e": 194356,
+      "k": "blank",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-027",
+      "s": 194356,
+      "e": 194527,
+      "k": "explicit_label",
+      "l": "Stormild",
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-027",
+      "s": 194527,
+      "e": 194528,
+      "k": "blank",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-027",
+      "s": 194528,
+      "e": 194814,
+      "k": "explicit_label",
+      "l": "Sword Saint",
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-027",
+      "s": 194814,
+      "e": 194815,
+      "k": "blank",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-027",
+      "s": 194815,
+      "e": 195039,
+      "k": "explicit_label",
+      "l": "Yip of Yore",
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-027",
+      "s": 195039,
+      "e": 195755,
+      "k": "explicit_label",
+      "l": "Dylan",
+      "h": null,
+      "r": [
+        "mechanics_authority"
+      ]
+    },
+    {
+      "sid": "character_bible-section-027",
+      "s": 195755,
+      "e": 195756,
+      "k": "blank",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-027",
+      "s": 195756,
+      "e": 196427,
+      "k": "explicit_label",
+      "l": "Unnamed living Sacred chair",
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-027",
+      "s": 196427,
+      "e": 196441,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-027",
+      "s": 196441,
+      "e": 196442,
+      "k": "blank",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-027",
+      "s": 196442,
+      "e": 197390,
+      "k": "explicit_label",
+      "l": "The Chief Healer (Nevermore; unnamed, female)",
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-027",
+      "s": 197390,
+      "e": 197391,
+      "k": "blank",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-027",
+      "s": 197391,
+      "e": 197611,
+      "k": "explicit_label",
+      "l": "Duskleaf",
+      "h": null,
+      "r": [
+        "mechanics_authority",
+        "conditional"
+      ]
+    },
+    {
+      "sid": "character_bible-section-027",
+      "s": 197611,
+      "e": 197612,
+      "k": "blank",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-027",
+      "s": 197612,
+      "e": 197616,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-027",
+      "s": 197616,
+      "e": 197617,
+      "k": "blank",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-029",
+      "s": 198637,
+      "e": 198683,
+      "k": "heading",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-029",
+      "s": 198683,
+      "e": 198684,
+      "k": "blank",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-029",
+      "s": 198684,
+      "e": 198851,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": [
+        "mechanics_authority",
+        "conditional"
+      ]
+    },
+    {
+      "sid": "character_bible-section-029",
+      "s": 198851,
+      "e": 198852,
+      "k": "blank",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-029",
+      "s": 198852,
+      "e": 199402,
+      "k": "explicit_label",
+      "l": "[RESOLVED, Ch. 57] Two versions of \"Artemis\" shared the same name",
+      "h": null,
+      "r": [
+        "knowledge_privacy"
+      ]
+    },
+    {
+      "sid": "character_bible-section-029",
+      "s": 199402,
+      "e": 199703,
+      "k": "explicit_label",
+      "l": "Blue's ultimate personhood ruling",
+      "h": null,
+      "r": [
+        "conditional"
+      ]
+    },
+    {
+      "sid": "character_bible-section-029",
+      "s": 199703,
+      "e": 200212,
+      "k": "explicit_label",
+      "l": "[HISTORICAL ARCHIVE STATE; LATER RESOLVED IN ALT] Eve's confession to Phill",
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-029",
+      "s": 200212,
+      "e": 200702,
+      "k": "explicit_label",
+      "l": "The exact segment/chapter of two Transcendence-chain details",
+      "h": null,
+      "r": [
+        "mechanics_authority"
+      ]
+    },
+    {
+      "sid": "character_bible-section-029",
+      "s": 200702,
+      "e": 201330,
+      "k": "explicit_label",
+      "l": "A permanent, undocumented content gap",
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-029",
+      "s": 201330,
+      "e": 202056,
+      "k": "explicit_label",
+      "l": "[NEW, Ch. 65–66] Phill's precognitive/retrocausal ability",
+      "h": null,
+      "r": [
+        "knowledge_privacy",
+        "mechanics_authority",
+        "conditional"
+      ]
+    },
+    {
+      "sid": "character_bible-section-029",
+      "s": 202056,
+      "e": 202480,
+      "k": "explicit_label",
+      "l": "[NEW, Ch. 67] Meira Dawnleaf",
+      "h": null,
+      "r": [
+        "conditional"
+      ]
+    },
+    {
+      "sid": "character_bible-section-029",
+      "s": 202480,
+      "e": 203181,
+      "k": "explicit_label",
+      "l": "[NEW, Ch. 70] Villy's \"abridged\" recap is not a source of fact.",
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-029",
+      "s": 203181,
+      "e": 203496,
+      "k": "explicit_label",
+      "l": "[NEW, Ch. 72] End of the captured record.",
+      "h": null,
+      "r": [
+        "conditional"
+      ]
+    },
+    {
+      "sid": "character_bible-section-029",
+      "s": 203496,
+      "e": 203497,
+      "k": "blank",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-029",
+      "s": 203497,
+      "e": 203501,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-029",
+      "s": 203501,
+      "e": 203502,
+      "k": "blank",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-030",
+      "s": 203502,
+      "e": 203534,
+      "k": "heading",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-030",
+      "s": 203534,
+      "e": 203762,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-030",
+      "s": 203762,
+      "e": 203763,
+      "k": "blank",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-031",
+      "s": 203763,
+      "e": 203808,
+      "k": "heading",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-031",
+      "s": 203808,
+      "e": 203809,
+      "k": "blank",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-031",
+      "s": 203809,
+      "e": 204300,
+      "k": "explicit_label",
+      "l": "Art / Phill:",
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-031",
+      "s": 204300,
+      "e": 204301,
+      "k": "blank",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-031",
+      "s": 204301,
+      "e": 204602,
+      "k": "explicit_label",
+      "l": "Blue:",
+      "h": null,
+      "r": [
+        "mechanics_authority"
+      ]
+    },
+    {
+      "sid": "character_bible-section-031",
+      "s": 204602,
+      "e": 204603,
+      "k": "blank",
+      "l": null,
+      "h": null,
+      "r": []
+    }
+  ]
+}

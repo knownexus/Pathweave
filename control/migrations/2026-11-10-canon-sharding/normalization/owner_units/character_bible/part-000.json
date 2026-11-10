@@ -1,0 +1,826 @@
+{
+  "schema": 1,
+  "domain": "character_bible",
+  "authority_mode": "preview_only",
+  "units": [
+    {
+      "sid": "character_bible-section-001",
+      "s": 107,
+      "e": 221,
+      "k": "heading",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-001",
+      "s": 221,
+      "e": 222,
+      "k": "blank",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-001",
+      "s": 222,
+      "e": 724,
+      "k": "explicit_label",
+      "l": "Deep time:",
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-001",
+      "s": 724,
+      "e": 725,
+      "k": "blank",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-001",
+      "s": 725,
+      "e": 1123,
+      "k": "explicit_label",
+      "l": "Work and rest:",
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-001",
+      "s": 1123,
+      "e": 1124,
+      "k": "blank",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-001",
+      "s": 1124,
+      "e": 1628,
+      "k": "explicit_label",
+      "l": "Presence and identity:",
+      "h": null,
+      "r": [
+        "knowledge_privacy"
+      ]
+    },
+    {
+      "sid": "character_bible-section-001",
+      "s": 1628,
+      "e": 1629,
+      "k": "blank",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-001",
+      "s": 1629,
+      "e": 1821,
+      "k": "explicit_label",
+      "l": "Quartermaster Jorren Vale:",
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-001",
+      "s": 1821,
+      "e": 1822,
+      "k": "blank",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-001",
+      "s": 1822,
+      "e": 1920,
+      "k": "explicit_label",
+      "l": "Evidence and exceptions:",
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-001",
+      "s": 1920,
+      "e": 1921,
+      "k": "blank",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-003",
+      "s": 4216,
+      "e": 4283,
+      "k": "heading",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-003",
+      "s": 4283,
+      "e": 4284,
+      "k": "blank",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-003",
+      "s": 4284,
+      "e": 4507,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-003",
+      "s": 4507,
+      "e": 4508,
+      "k": "blank",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-003",
+      "s": 4508,
+      "e": 4719,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-003",
+      "s": 4719,
+      "e": 4895,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-003",
+      "s": 4895,
+      "e": 5177,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-003",
+      "s": 5177,
+      "e": 5495,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": [
+        "knowledge_privacy"
+      ]
+    },
+    {
+      "sid": "character_bible-section-003",
+      "s": 5495,
+      "e": 5657,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-003",
+      "s": 5657,
+      "e": 5888,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-003",
+      "s": 5888,
+      "e": 6289,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-003",
+      "s": 6289,
+      "e": 6486,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-003",
+      "s": 6486,
+      "e": 6770,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-003",
+      "s": 6770,
+      "e": 6946,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": [
+        "knowledge_privacy"
+      ]
+    },
+    {
+      "sid": "character_bible-section-003",
+      "s": 6946,
+      "e": 7150,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-003",
+      "s": 7150,
+      "e": 7484,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": [
+        "knowledge_privacy"
+      ]
+    },
+    {
+      "sid": "character_bible-section-003",
+      "s": 7484,
+      "e": 7605,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-003",
+      "s": 7605,
+      "e": 7843,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": [
+        "knowledge_privacy"
+      ]
+    },
+    {
+      "sid": "character_bible-section-003",
+      "s": 7843,
+      "e": 8043,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": [
+        "knowledge_privacy"
+      ]
+    },
+    {
+      "sid": "character_bible-section-003",
+      "s": 8043,
+      "e": 8217,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-003",
+      "s": 8217,
+      "e": 8395,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-003",
+      "s": 8395,
+      "e": 8669,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": [
+        "knowledge_privacy"
+      ]
+    },
+    {
+      "sid": "character_bible-section-003",
+      "s": 8669,
+      "e": 8952,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-003",
+      "s": 8952,
+      "e": 9173,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-003",
+      "s": 9173,
+      "e": 9422,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-003",
+      "s": 9422,
+      "e": 9601,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": [
+        "mechanics_authority"
+      ]
+    },
+    {
+      "sid": "character_bible-section-003",
+      "s": 9601,
+      "e": 9985,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-003",
+      "s": 9985,
+      "e": 10265,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-003",
+      "s": 10265,
+      "e": 10419,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-003",
+      "s": 10419,
+      "e": 10701,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": [
+        "knowledge_privacy"
+      ]
+    },
+    {
+      "sid": "character_bible-section-003",
+      "s": 10701,
+      "e": 10926,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": [
+        "knowledge_privacy"
+      ]
+    },
+    {
+      "sid": "character_bible-section-003",
+      "s": 10926,
+      "e": 11212,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": [
+        "knowledge_privacy"
+      ]
+    },
+    {
+      "sid": "character_bible-section-003",
+      "s": 11212,
+      "e": 11375,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-003",
+      "s": 11375,
+      "e": 11582,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": [
+        "knowledge_privacy"
+      ]
+    },
+    {
+      "sid": "character_bible-section-003",
+      "s": 11582,
+      "e": 11863,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": [
+        "knowledge_privacy",
+        "mechanics_authority"
+      ]
+    },
+    {
+      "sid": "character_bible-section-003",
+      "s": 11863,
+      "e": 12212,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": [
+        "knowledge_privacy",
+        "mechanics_authority"
+      ]
+    },
+    {
+      "sid": "character_bible-section-003",
+      "s": 12212,
+      "e": 12389,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-003",
+      "s": 12389,
+      "e": 12390,
+      "k": "blank",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-004",
+      "s": 12390,
+      "e": 12475,
+      "k": "heading",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-004",
+      "s": 12475,
+      "e": 12476,
+      "k": "blank",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-004",
+      "s": 12476,
+      "e": 12648,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-004",
+      "s": 12648,
+      "e": 12649,
+      "k": "blank",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-004",
+      "s": 12649,
+      "e": 13120,
+      "k": "explicit_label",
+      "l": "Knowledge boundary: Phill's shadow armour.",
+      "h": null,
+      "r": [
+        "knowledge_privacy"
+      ]
+    },
+    {
+      "sid": "character_bible-section-004",
+      "s": 13120,
+      "e": 13686,
+      "k": "explicit_label",
+      "l": "Goddess Artemis — tactical habit, acknowledged.",
+      "h": null,
+      "r": [
+        "knowledge_privacy"
+      ]
+    },
+    {
+      "sid": "character_bible-section-004",
+      "s": 13686,
+      "e": 13962,
+      "k": "explicit_label",
+      "l": "Phill — why he points out mistakes:",
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-004",
+      "s": 13962,
+      "e": 14238,
+      "k": "explicit_label",
+      "l": "Replay visibility:",
+      "h": null,
+      "r": [
+        "knowledge_privacy"
+      ]
+    },
+    {
+      "sid": "character_bible-section-004",
+      "s": 14238,
+      "e": 14849,
+      "k": "explicit_label",
+      "l": "Fen, Jen and Nora (Phill's \"alpha team\").",
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-004",
+      "s": 14849,
+      "e": 15073,
+      "k": "explicit_label",
+      "l": "Name collision:",
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-004",
+      "s": 15073,
+      "e": 15209,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-004",
+      "s": 15209,
+      "e": 15577,
+      "k": "explicit_label",
+      "l": "Caleb Thayne — Academy contract.",
+      "h": null,
+      "r": [
+        "conditional"
+      ]
+    },
+    {
+      "sid": "character_bible-section-004",
+      "s": 15577,
+      "e": 16021,
+      "k": "explicit_label",
+      "l": "Umbra's assessment of unrestricted Phill (pre-restriction baseline):",
+      "h": null,
+      "r": [
+        "knowledge_privacy"
+      ]
+    },
+    {
+      "sid": "character_bible-section-004",
+      "s": 16021,
+      "e": 16022,
+      "k": "blank",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-005",
+      "s": 16022,
+      "e": 16112,
+      "k": "heading",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-005",
+      "s": 16112,
+      "e": 16113,
+      "k": "blank",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-005",
+      "s": 16113,
+      "e": 16423,
+      "k": "explicit_label",
+      "l": "Caleb Thayne",
+      "h": "characters/caleb_thayne",
+      "r": [
+        "source_gap",
+        "conditional"
+      ]
+    },
+    {
+      "sid": "character_bible-section-005",
+      "s": 16423,
+      "e": 16807,
+      "k": "explicit_label",
+      "l": "Caleb Thayne",
+      "h": "characters/caleb_thayne",
+      "r": [
+        "source_gap",
+        "mechanics_authority",
+        "conditional"
+      ]
+    },
+    {
+      "sid": "character_bible-section-005",
+      "s": 16807,
+      "e": 16808,
+      "k": "blank",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-006",
+      "s": 16808,
+      "e": 16883,
+      "k": "heading",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-006",
+      "s": 16883,
+      "e": 16884,
+      "k": "blank",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-006",
+      "s": 16884,
+      "e": 17506,
+      "k": "explicit_label",
+      "l": "Restricted Phill (\"Jake\") — knowledge boundary while the undercover exercise is active.",
+      "h": null,
+      "r": [
+        "knowledge_privacy"
+      ]
+    },
+    {
+      "sid": "character_bible-section-006",
+      "s": 17506,
+      "e": 17856,
+      "k": "explicit_label",
+      "l": "Umbra, Jake Thayne and Caleb",
+      "h": null,
+      "r": [
+        "knowledge_privacy"
+      ]
+    },
+    {
+      "sid": "character_bible-section-006",
+      "s": 17856,
+      "e": 18186,
+      "k": "explicit_label",
+      "l": "Academy NPCs established:",
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-006",
+      "s": 18186,
+      "e": 18187,
+      "k": "blank",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-007",
+      "s": 18187,
+      "e": 18272,
+      "k": "heading",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-007",
+      "s": 18272,
+      "e": 18273,
+      "k": "blank",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-007",
+      "s": 18273,
+      "e": 18448,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-007",
+      "s": 18448,
+      "e": 18449,
+      "k": "blank",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-007",
+      "s": 18449,
+      "e": 18773,
+      "k": "explicit_label",
+      "l": "Caleb Thayne",
+      "h": "characters/caleb_thayne",
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-007",
+      "s": 18773,
+      "e": 19173,
+      "k": "explicit_label",
+      "l": "Maja",
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-007",
+      "s": 19173,
+      "e": 19281,
+      "k": "explicit_label",
+      "l": "Knowledge boundary: Phill's CP024 Class selections.",
+      "h": null,
+      "r": [
+        "knowledge_privacy",
+        "mechanics_authority"
+      ]
+    },
+    {
+      "sid": "character_bible-section-007",
+      "s": 19281,
+      "e": 19484,
+      "k": "explicit_label",
+      "l": "Jake, Umbra, Artemis, Novi, Mira and Art",
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-007",
+      "s": 19484,
+      "e": 19606,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": []
+    },
+    {
+      "sid": "character_bible-section-007",
+      "s": 19606,
+      "e": 19750,
+      "k": "source_line",
+      "l": null,
+      "h": null,
+      "r": []
+    }
+  ]
+}
