@@ -1,0 +1,1363 @@
+# Pathweave Experiment Index
+
+**Purpose:** one entry per on-page experiment, ability test, demonstration, research thread, simulation, assessment or proposed experiment, so a replay or review (`control/00i`) can open the exact source directly, and Phill can find an event and its ID by hand. The companion of [`FIGHT_INDEX.md`](FIGHT_INDEX.md). This file is a retrieval reference, not canon authority. It is shared across canons.
+
+**What counts:** anything run to find something out or show what something does — a controlled experiment, a test of an ability or item, a demonstration, a research thread, a soul-space or projected simulation, a structured assessment, or an experiment someone proposed but has not run (kind `proposal`). Combat against an opponent, including consenting combat tests of an attack, skill or domain, belongs in `FIGHT_INDEX.md`; such entries are cross-linked under `Related:`. Ordinary conversation about mechanics with no test is not listed.
+
+## How to search
+
+- To browse: [`EXPERIMENT_LIST.md`](EXPERIMENT_LIST.md) has one line per entry (ID, name, kind, status, who, where). CI rebuilds it from this file; never edit it by hand.
+- By ID: search for `EXP-ASC-0012`; `/replay EXP-ASC-0012` replays it (`control/00c`).
+- By name, person, place or tag: search the headings, `Who:` lines or `Tags:` (e.g. `#threads`, `#consent`).
+- `Start:` and `End:` give the `TX-*` package, shard file and message number, and the exact opening words of that message. `Chapter:` and `to:` give the chapter file, `##` heading and opening words. Open only that span. Where both exist, replay from the transcript.
+- A `Source:` note marks entries whose exact span is not yet mapped (package-level locator, or an export not yet in the repo). Refine them when the source is packaged.
+
+## ID rules
+
+- Format `EXP-<CANON>-NNNN`. `ASC` covers ASCENDANT and the pre-fork shared history; `ROOT` is only for ROOT-only events after the fork.
+- Numbered in story order at creation: chapters 1–72, then ASCENDANT transcript packages in `packages.yaml` order, then sources not yet packaged.
+- An ID is never renumbered or reused. A new entry takes the next free number, even when it sits earlier in story order.
+- A dropped entry keeps its heading, with `Status: retired` and the reason.
+- New entries are added during transcript indexing (`control/00h`), alongside new fights. The transcripts and captures themselves are never edited for this file.
+
+## Kinds
+
+`experiment` · `ability-test` · `demonstration` · `research` · `simulation` · `assessment` · `proposal`
+
+## Status
+
+`completed` · `partial` · `ongoing` · `proposed` · `abandoned` · `retired`
+
+---
+
+## EXP-ASC-0001 — Phill repeats basilisk petrification "for science"
+Start: TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-001_messages-0001-0096.md msg 0009 — "Phill: Well i saw it, though 'oh that's a cool looking lizard', it got"
+End:   TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-001_messages-0001-0096.md msg 0012 — "Narration: I snort. Mira: Obviously it is. Narration: I step in, hook"
+Kind: ability-test · Status: completed · Who: Phill (recounted to Mira)
+Location: Mira and Phill's home (recounted); the fight was against an early B-grade Gaze Reaper Basilisk
+Question: Can he learn the petrification effect by letting it land repeatedly?
+Result: He let the petrification hit him several times on purpose; Mira separates controlled experimentation from asking a B-grade predator to repeat an unknown status effect ("your method wins on fun; mine wins on repeatability").
+Tags: #basilisk #petrification #mira #risk
+Source: Told after the fact; the fight itself is not on page.
+
+## EXP-ASC-0002 — Blightroot Devourer: probing what the roots react to
+Chapter: chapters/Chapter_01_the-blightroot-devourer.md § Testing the Devourer — "They ran a careful sequence of experiments at the network's edge, usin"
+     to: chapters/Chapter_01_the-blightroot-devourer.md § Testing the Devourer — "They ran a careful sequence of experiments at the network's edge, usin"
+Kind: experiment · Status: completed · Who: Phill, Mira
+Location: Section 22D training forest, edge of the root network
+Question: What triggers the mana-feeding roots: life, movement, or raw mana?
+Result: A live beetle triggered a violent feeding response; a dead branch none; mana-infused hide a weak single-root response. The trigger is life and mana, not movement.
+Related: FIGHT-ASC-0001
+Tags: #blightroot-devourer #mira #ecology #monster-hunt
+
+## EXP-ASC-0003 — Fake System notification reveals an editable interface
+Chapter: chapters/Chapter_02_leonard-bruce-and-the-secret-interface.md § An Accidental Discovery — "Riding the momentum of the day's jokes, Phill attempted to manifest a"
+     to: chapters/Chapter_02_leonard-bruce-and-the-secret-interface.md § Testing the Limits — "What began as 'testing the interface' became, by Mira's own admission,"
+Start: TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-004_messages-0288-0383.md msg 0351 — "*Phill: I try really hard to make a fake notification window pop up wi"
+End:   TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-004_messages-0288-0383.md msg 0364 — "Narration: I look at the image. Then at you. Then I lean in close enou"
+Kind: experiment · Status: completed · Who: Phill, Mira
+Location: Their home
+Question: Can he make a convincing (fake) System window, and what can that workspace hold?
+Result: A non-authoritative but convincing window appeared. Tests showed it could display images Mira could edit herself, and the constructs persisted after concentration stopped.
+Tags: #interface #mira #system-workspace
+
+## EXP-ASC-0004 — Memory as reviewable data: the split-stream observation method
+Chapter: chapters/Chapter_02_leonard-bruce-and-the-secret-interface.md § Building a Method — "The real significance hit both of them at once: this wasn't just stora"
+     to: chapters/Chapter_02_leonard-bruce-and-the-secret-interface.md § Splitting the Mind — "Mira asked to watch Phill run a harder subject: himself, live-firing a"
+Kind: research · Status: completed · Who: Phill, Mira
+Location: Their home and a moving-target archery array
+Question: Can memory be turned into structured data, with raw observation kept separate from interpretation and predictions committed in advance?
+Result: Yes. Mira logged raw tells separately from interpretation while Phill mixed real technique with misdirection; her raw stream caught details he had not consciously performed. This became their standing method.
+Tags: #method #observation #mira #memory
+
+## EXP-ASC-0005 — The training cube: a year of manufactured adversity
+Chapter: chapters/Chapter_06_the-training-cube.md § Reveal: A Year in the Cube — "Phill turned off the mic and told Blue directly: he had spent roughly"
+     to: chapters/Chapter_06_the-training-cube.md § Reveal: A Year in the Cube — "Phill turned off the mic and told Blue directly: he had spent roughly"
+Kind: research · Status: completed · Who: Phill; Blue, Mira
+Location: Phill's soul space
+Question: Can deliberately broken sensory and control assumptions (inverted, random flipping) build adaptability he never got from teachers?
+Result: Phill reveals about a year in total inside the cube; Blue concludes he manufactured adversity on purpose. The cube later becomes a standard curriculum for the party.
+Related: FIGHT-ASC-0007, FIGHT-ASC-0008, FIGHT-ASC-0009
+Tags: #training-cube #soul-space #blue #adaptation
+
+## EXP-ASC-0006 — Leonard's helmet redesign and System bearer-preference test
+Chapter: chapters/Chapter_09b_dinner-and-the-viper.md § The Helmet Redesign and Prey Seeker's Helm — "Prompted by the running joke about Leonard eventually judging the helm"
+     to: chapters/Chapter_09b_dinner-and-the-viper.md § The Helmet Redesign and Prey Seeker's Helm — "Prompted by the running joke about Leonard eventually judging the helm"
+Kind: experiment · Status: completed · Who: Phill, Villy, Mira, Artemis; Leonard
+Location: Dinner table, Mira and Phill's home
+Question: Can a helmet be fitted to what Leonard himself prefers, tested through his behaviour?
+Result: The redesign (no rigid jaw strap; Villy's fix) was named [Prey Seeker's Helm] from Leonard's responses: the first confirmed Equipment Path (Nascent-Stable).
+Tags: #leonard #equipment-path #crafting #villy
+
+## EXP-ASC-0007 — [The Hunter's Answer] invoked before the fight
+Chapter: chapters/Chapter_09b_dinner-and-the-viper.md § Pre-Adapting to a Fight Not Yet Fought — "Having removed the compulsory-reclamation cost, Phill immediately reco"
+     to: chapters/Chapter_09b_dinner-and-the-viper.md § Pre-Adapting to a Fight Not Yet Fought — "Having removed the compulsory-reclamation cost, Phill immediately reco"
+Kind: ability-test · Status: completed · Who: Phill; Villy
+Location: Dinner, before the Villy fight
+Question: Can he request a victorious future self's adaptations before a fight begins?
+Result: Yes, with the understanding that Villy would see and plan around them, escalating into genuine recursive strategy.
+Related: FIGHT-ASC-0013
+Tags: #hunters-answer #villy #transcendence
+
+## EXP-ASC-0008 — Villy's eyes: a tiny cosmetic Change
+Chapter: chapters/Chapter_10b_the-villy-fight.md § Testing Uncertainty and Cosmetic Change — "Villy's next punch was deliberately, suspiciously *ordinary* — no pois"
+     to: chapters/Chapter_10b_the-villy-fight.md § Testing Uncertainty and Cosmetic Change — "Villy's next punch was deliberately, suspiciously *ordinary* — no pois"
+Kind: experiment · Status: completed · Who: Phill, Villy
+Location: During the Villy fight
+Question: Can a conceptually tiny, bounded Change be delivered by a nose boop?
+Result: It made Villy's visible eyes look human; cosmetic only.
+Related: FIGHT-ASC-0013
+Tags: #change #villy #cosmetic
+
+## EXP-ASC-0009 — First mana constructs in Minaga's Labyrinth (shadow bridge, chair, slide, boat)
+Chapter: chapters/Chapter_14_Derek_the_Chair.md § The First Constructs — "With the exit-finding problem largely solved and cognition to spare, P"
+     to: chapters/Chapter_14_Derek_the_Chair.md § Derek — "Midway through Section 222, Phill formally named the chair **Derek**."
+Kind: demonstration · Status: completed · Who: Phill; Manynaga and the control room watching
+Location: Minaga's Endless Labyrinth
+Question: How far can mana theory go when pursued for its own sake?
+Result: Load-bearing shadow bridges, a chair (later Derek), a slide and an insulting boat; Manynaga is baffled that he builds what a skill could skip.
+Tags: #mana-constructs #derek #labyrinth #minaga
+
+## EXP-ASC-0010 — Blue's choker: forming-sigil and the System tether experiment
+Chapter: chapters/Chapter_20b_One_Soul_Two_Perspectives.md § Measurements, and a Dangerous Sigil — "Phill had Mira stand still while he took an unusually extensive set of"
+     to: chapters/Chapter_20b_One_Soul_Two_Perspectives.md § The System Experiment — "With the choker finished, Phill faced one remaining problem: where to"
+Kind: experiment · Status: completed · Who: Phill, Blue, Mira
+Location: Phill's soul space and home
+Question: Can a craft-sigil form relationships (the inverse of severance), and can Blue's choker be tethered to the System itself?
+Result: The forming sigil worked (two linked pebbles). Tethering to the System worked only after he severed an Identify panel from the System to use as the anchor. Earned Profession levels 290 → 292.
+Tags: #blue #choker #sigil #system-tether
+
+## EXP-ASC-0011 — Colosseum mortal baseline: rebuilding skills from concepts
+Chapter: chapters/Chapter_21_Project_Nibble_Bones_Begins.md § Rebuilding from nothing, one principle at a time — "Testing his tiny mana pool, Phill found his control was still exquisit"
+     to: chapters/Chapter_21_Project_Nibble_Bones_Begins.md § The realization: concepts, not skills — "Walking toward the Colosseum, Phill had the insight that reframed ever"
+Kind: research · Status: completed · Who: Phill
+Location: Colosseum of Mortals
+Question: Stripped to a G-grade mortal baseline, what survives of his skills, and can they be rebuilt from first principles?
+Result: Control, timing and technique survived; he concluded that concepts, not skills, were what mattered.
+Tags: #colosseum #first-principles #concepts
+
+## EXP-ASC-0012 — A systematic method for conceptual growth
+Chapter: chapters/Chapter_22a_Rebuilding_From_Nothing.md § A systematic method for explosive conceptual growth — "Prompted by a nagging feeling that Minaga (or Blue) was complaining ab"
+     to: chapters/Chapter_22a_Rebuilding_From_Nothing.md § A systematic method for explosive conceptual growth — "Prompted by a nagging feeling that Minaga (or Blue) was complaining ab"
+Kind: research · Status: completed · Who: Phill
+Location: Colosseum of Mortals
+Question: Can concepts be learned faster experientially than by definition?
+Result: Six techniques formalised: contrast, isolation, opposition, verification, decomposition, composition.
+Tags: #method #concepts #colosseum
+
+## EXP-ASC-0013 — The reckless test: observer timing tricks ("Phantom Blade")
+Chapter: chapters/Chapter_22a_Rebuilding_From_Nothing.md § The reckless test and "Phantom Blade" — "Applying observer-specific timing tricks to a live Show Match against"
+     to: chapters/Chapter_22a_Rebuilding_From_Nothing.md § The reckless test and "Phantom Blade" — "Applying observer-specific timing tricks to a live Show Match against"
+Kind: ability-test · Status: partial · Who: Phill
+Location: Colosseum Show Match
+Question: Does a tiny visual delay plus a positional lie defeat a cross-checking defender?
+Result: Disproportionately effective against ranged deflection, but it collapsed under melee cognitive load.
+Tags: #perception #phantom-blade #colosseum
+
+## EXP-ASC-0014 — Rediscovering Desolation from first principles
+Chapter: chapters/Chapter_22b_Rebuilding_From_Nothing.md § Rediscovering Desolation from first principles — "With his cognitive architecture (see below) stable enough to run in th"
+     to: chapters/Chapter_22b_Rebuilding_From_Nothing.md § Rediscovering Desolation from first principles — "With his cognitive architecture (see below) stable enough to run in th"
+Kind: research · Status: completed · Who: Phill
+Location: Colosseum of Mortals
+Question: What is Desolation underneath every successful use?
+Result: Tests on a mana sphere separated destruction and decay from the real principle; Desolation was rebuilt conceptually.
+Tags: #desolation #first-principles
+
+## EXP-ASC-0015 — Refining the cognitive architecture
+Chapter: chapters/Chapter_22b_Rebuilding_From_Nothing.md § Refining the cognitive architecture — "In parallel, Phill deliberately attacked his own attention bottleneck"
+     to: chapters/Chapter_22b_Rebuilding_From_Nothing.md § Refining the cognitive architecture — "In parallel, Phill deliberately attacked his own attention bottleneck"
+Kind: research · Status: completed · Who: Phill
+Location: Colosseum of Mortals
+Question: Which parts of thought need conscious attention at all?
+Result: A working architecture (persistent state, background models) that fixed his reference-management bottleneck; the root of his later threads.
+Tags: #cognition #threads
+
+## EXP-ASC-0016 — Generalising concepts into technique (bows, stealth, mana, poison)
+Chapter: chapters/Chapter_23_The_Gauntlet_Begins.md § Generalizing the framework: equipment, anti-stealth, environment, mana, poison, defense — "Rather than treating concepts as add-ons to technique, Phill began bui"
+     to: chapters/Chapter_23_The_Gauntlet_Begins.md § Generalizing the framework: equipment, anti-stealth, environment, mana, poison, defense — "Rather than treating concepts as add-ons to technique, Phill began bui"
+Kind: research · Status: completed · Who: Phill
+Location: Colosseum of Mortals
+Question: Can the concept method extend to equipment and defence?
+Result: He broke several practice bows learning to support the relationship between deformation, tension and return; the same logic carried into stealth, mana, poison and defence.
+Tags: #concepts #crafting #bows
+
+## EXP-ASC-0017 — Perception experiment matrix (observers, delay, state complexity)
+Chapter: chapters/Chapter_24b_The_Artemis-Image.md § Fixing the failure mode — "The next day, rather than dwelling in guilt, Phill did what he does be"
+     to: chapters/Chapter_24b_The_Artemis-Image.md § Independent training, and expanding the taxonomy of opponents — "With no word from Artemis for several days, Phill used the silence pro"
+Kind: research · Status: completed · Who: Phill
+Location: Colosseum of Mortals
+Question: After an overambitious perception experiment and a misread of Artemis, what was the real error?
+Result: Diagnosed as premature elimination of evidence; built a matrix separating observer count, delay and state complexity, plus cross-sensory contradiction as a variable.
+Tags: #perception #method #artemis-image
+
+## EXP-ASC-0018 — Keystone migration: testing continuity across time
+Chapter: chapters/Chapter_25_Grand_Champion.md § The plan, refined and tested — "With his body recovering over the following days — enforced stillness"
+     to: chapters/Chapter_25_Grand_Champion.md § The plan, refined and tested — "With his body recovering over the following days — enforced stillness"
+Chapter: chapters/Chapter_26a_The_Keystone_of_the_Continuing_Self.md § Testing Across Time — "Blue's objection mattered: if the support was supposed to help preserv"
+     to: chapters/Chapter_26a_The_Keystone_of_the_Continuing_Self.md § The Coherence Knot — "The third candidate support looked ideal at first glance — something r"
+Kind: experiment · Status: completed · Who: Phill, Artemis-image, Blue, Minaga
+Location: Colosseum / Nevermore
+Question: Does the anchor support continuity after she changes, not only at rest, and which Record support is safe?
+Result: Unprompted, twenty minutes later, her answers kept their meaning; full Record coherence was rejected and local Record coherence chosen.
+Tags: #keystone #artemis-image #continuity #minaga
+
+## EXP-ASC-0019 — Final contradiction test before severance
+Start: TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-018_messages-1672-1789.md msg 1674 — "*Phill: brief time skip back to the screening room during the final qu"
+End:   TX-ROOT-20261010-001 canons/ROOT/transcripts/sessions/2026-10-10/TX-ROOT-20261010-001/shard-018_messages-1672-1789.md msg 1675 — "Narration: The screening room went quiet long before Phill finished as"
+Kind: experiment · Status: completed · Who: Phill, Artemis-image
+Location: Nevermore
+Question: Does the Keystone hold her under genuine contradiction, not just calm?
+Result: It held; she kept agency under conflict before the last Nevermore dependency was cut.
+Tags: #keystone #artemis-image #continuity
+
+## EXP-ASC-0020 — Art's pendant body: testing the limits
+Chapter: chapters/Chapter_26b_The_Keystone_of_the_Continuing_Self.md § Testing the Limits — "With the crisis passed, Phill asked Artemis whether wearing the pendan"
+     to: chapters/Chapter_26b_The_Keystone_of_the_Continuing_Self.md § Testing the Limits — "With the crisis passed, Phill asked Artemis whether wearing the pendan"
+Kind: ability-test · Status: completed · Who: Art (the newly independent Artemis-image), Phill
+Location: Mira and Phill's home
+Question: What can her new body do, and at what cost?
+Result: Instinctive control; her hand could turn translucent briefly at very little mana; limits otherwise unknown.
+Tags: #art #artemis-continuance #body
+
+## EXP-ASC-0021 — ERO and the iERO field test
+Chapter: chapters/Chapter_27_Aftermath_and_ERO.md § ERO — "Back among the group, riding the momentum, Phill produced the first pr"
+     to: chapters/Chapter_27_Aftermath_and_ERO.md § The iERO Field Test — "The 'joke' version of ERO didn't die so much as get weaponized deliber"
+Kind: experiment · Status: completed · Who: Phill, Jake, Blue, Mira, Art
+Location: Nevermore
+Question: Can recording architecture be built with consent per channel (Extensive Recording Ordinance)?
+Result: ERO became real architecture; Jake and Phill built a fully compliant paired training band named the iERO as a joke.
+Tags: #ero #recording #consent #jake
+
+## EXP-ASC-0022 — Jake's prototype bow, first draw
+Chapter: chapters/Chapter_27_Aftermath_and_ERO.md § Jake's Bow, First Draw — "After lunch, at a Nevermore training range, Jake finally drew the prot"
+     to: chapters/Chapter_27_Aftermath_and_ERO.md § Jake's Bow, First Draw — "After lunch, at a Nevermore training range, Jake finally drew the prot"
+Kind: ability-test · Status: completed · Who: Jake; Phill watching
+Location: Nevermore training range
+Question: Does the bow accept how Jake actually shoots, with no corrections or sweet spot?
+Result: It accepted ugly stances honestly; the basis for [Hubris].
+Tags: #hubris #jake #crafting
+
+## EXP-ASC-0023 — First fox transformation (Vex collar)
+Chapter: chapters/Chapter_28b_Becoming_Vex.md § The First Transformation — "The change took under three seconds and felt, more than anything, like"
+     to: chapters/Chapter_28b_Becoming_Vex.md § The First Transformation — "The change took under three seconds and felt, more than anything, like"
+Kind: ability-test · Status: completed · Who: Phill; Blue, party
+Location: Nevermore house
+Question: Does Blue's collar platform give a true fox form?
+Result: A full rust-red fox in under three seconds, eyes still his; Vex is born.
+Tags: #vex #collar #transformation #blue
+
+## EXP-ASC-0024 — Fox-form Embodiment Depth incident (the heat)
+Chapter: chapters/Chapter_29a_The_Coalition_of_Independent_Foxes.md § The Heat — "Then, mid-run, something changed that had nothing to do with archery."
+     to: chapters/Chapter_29a_The_Coalition_of_Independent_Foxes.md § Getting Her Footing Back — "When she stood to resume archery, the improvement held: sleep had appa"
+Kind: experiment · Status: completed · Who: Artemis, Phill, Blue
+Location: Fox-form training run
+Question: How faithfully should a deeper embodiment model instinct?
+Result: Far more faithfully than Blue's prototype expected (cognition intact). Led to subject-selected Embodiment Depth and the Dynamic Instinct Governor.
+Tags: #collar #artemis #embodiment #consent
+
+## EXP-ASC-0025 — Phill's thread offered to Nevermore (the tether)
+Chapter: chapters/Chapter_30c_Hubris.md § The Tether — "Phill answered that he had no stake in her staying or leaving — his Pa"
+     to: chapters/Chapter_30c_Hubris.md § The Way Out — "Nevermore opened a normal portal and told him, simply, to go — 'Hunt."
+Kind: proposal · Status: ongoing · Who: Phill, Nevermore (Eve)
+Location: Nevermore
+Question: Could a cognitive thread work with Nevermore for years on the problem of her freedom?
+Result: Nevermore considered it seriously and built the tether; the long project that led to Eve.
+Tags: #eve #nevermore #threads
+
+## EXP-ASC-0026 — Jake's butterfly form nears permanence
+Chapter: chapters/Chapter_37_The_Idiots.md § The Reversion — "Flutter was still trying to murder Phill's face when the System appear"
+     to: chapters/Chapter_37_The_Idiots.md § The Reversion — "Flutter was still trying to murder Phill's face when the System appear"
+Kind: ability-test · Status: completed · Who: Jake; Phill
+Location: Nevermore
+Question: How long can a transformed state persist safely?
+Result: The System warned of permanent soul-level change; Jake consented to revert.
+Tags: #jake #flutter #transformation
+
+## EXP-ASC-0027 — Blue's continuity-substrate cube and Independent Anchoring
+Chapter: chapters/Chapter_39_Blues_Truesoul.md § The Cube — "That evening, hesitating for a moment, Phill pulled out a small cube a"
+     to: chapters/Chapter_39_Blues_Truesoul.md § Independent Anchoring — "Phill sat alone in the next room, cross-legged, deliberately available"
+Kind: experiment · Status: completed · Who: Blue, Phill; party
+Location: City floor, Nevermore
+Question: Can Blue form an independent Truesoul through voluntary stages, with Phill deliberately uninvolved?
+Result: All stages passed cleanly; she chose Independent anchoring and became a Unique Lifeform.
+Tags: #blue #unique-lifeform #truesoul #consent
+
+## EXP-ASC-0028 — Sealing a Transcendence charge into an item
+Chapter: chapters/Chapter_40a_Vex_Council.md § The Transcendent Charge — "Two weeks passed, with only occasional breaks, before the hat was near"
+     to: chapters/Chapter_40a_Vex_Council.md § A Path Item — "Rather than stop there, Phill pushed further, deliberately trying to m"
+Kind: experiment · Status: completed · Who: Phill, Villy
+Location: Nevermore
+Question: Can one charge of [Desolation of Connection] be stored with no target, intent or trigger?
+Result: The first attempt failed (it inherited his framework); stripped back, it worked: the Hat of the Silly Silly Snake.
+Tags: #hat-of-the-silly-silly-snake #villy #desolation #crafting
+
+## EXP-ASC-0029 — Bangle of the Sylphian Hawk (proposed)
+Chapter: chapters/Chapter_43_The_Offer.md § The Bangle — "The next idea arrived almost as a joke and refused to stay one. 'If Sy"
+     to: chapters/Chapter_43_The_Offer.md § The Bangle — "The next idea arrived almost as a joke and refused to stay one. 'If Sy"
+Kind: proposal · Status: proposed · Who: Phill, Sylphie, Jake
+Location: Nevermore
+Question: Could studying Sylphie's wind transformation (with her consent) produce wearer-agnostic gear?
+Result: Proposed; observation session never held. Condition: "if I don't get it right, I don't make the item."
+Tags: #sylphie #crafting #proposal
+
+## EXP-ASC-0030 — Adversarial peer review with acting (Aeon's offer)
+Chapter: chapters/Chapter_44a_Chosen.md § Roleplay Time — "Jake, Mira, and Blue all stared at Phill for a beat before Billy — inf"
+     to: chapters/Chapter_44a_Chosen.md § Genuinely Believing It — "Phill thought about it. Carefully. Then he did something that made the"
+Start: TX-ROOT-20260927-001 canons/ROOT/transcripts/sessions/2026-09-27/TX-ROOT-20260927-001/shard-001_messages-0001-0102.md msg 0001 — "*i think for a moment and look at my friend* Okay guys, gals and Uniqu"
+End:   TX-ROOT-20260927-001 canons/ROOT/transcripts/sessions/2026-09-27/TX-ROOT-20260927-001/shard-001_messages-0001-0102.md msg 0008 — "Eve nods at once.Eve: “Yes.”No theatrics. No mischievous omission.She"
+Kind: assessment · Status: completed · Who: Phill, Jake, Mira, Blue, Billy, Morenaga
+Location: Nevermore
+Question: Does his decision to accept Aeon survive the party attacking it as hard as they can?
+Result: A structured stress test of the offer; it fed the expanded options from Aeon.
+Tags: #aeon #chosen #peer-review
+
+## EXP-ASC-0031 — Phill's refusal test of Aeon
+Chapter: chapters/Chapter_44c_Chosen.md § The Test — "'Okay,' Phill said. 'I've made a decision.' He turned to Aeon. 'The an"
+     to: chapters/Chapter_44c_Chosen.md § The Real Offer — "The humor left Aeon almost entirely. Not coldness — weight. Aeon stood"
+Kind: assessment · Status: completed · Who: Phill, Aeon
+Location: Nevermore, Sixteenth floor
+Question: Will Aeon accept a refusal cleanly?
+Result: Aeon accepted without argument or preserved access; Phill then said yes and became his Chosen.
+Tags: #aeon #chosen #consent
+
+## EXP-ASC-0032 — First experiments with [Shroud of the Primordial]
+Chapter: chapters/Chapter_45_Clocky.md § Shroud Bullshit — "'Can this shroud do anything fun?' Phill asked. Jake's whole face chan"
+     to: chapters/Chapter_45_Clocky.md § First Experiments — "Phill turned inward. Each cognitive thread approached the Shroud from"
+Kind: ability-test · Status: completed · Who: Phill, Jake
+Location: Nevermore
+Question: What valid alternative answers can the Shroud feed an Identify?
+Result: Threads probed each layer; he altered presented identity while leaving Blessing depth untouched.
+Tags: #shroud #identify #jake
+
+## EXP-ASC-0033 — Relational arrows
+Chapter: chapters/Chapter_47_Forehead_Tok.md § Relational Arrows — "The next idea followed naturally: if he could move through connections"
+     to: chapters/Chapter_47_Forehead_Tok.md § Relational Arrows — "The next idea followed naturally: if he could move through connections"
+Kind: ability-test · Status: completed · Who: Vex (Phill), Mira, Artemis, Jake
+Location: Nevermore
+Question: Can arrows travel through relationships the way he does?
+Result: Yes: arrows re-emerged from relationship lines (Mira–Artemis; Jake–the hat).
+Tags: #relational-arrows #vex #stride
+
+## EXP-ASC-0034 — Severing consequences, not events
+Chapter: chapters/Chapter_48_The_Tic_Tok_Incident.md § Sever the Consequence, Not the Event — "Vex reached for something deeper. He didn't understand time well enoug"
+     to: chapters/Chapter_48_The_Tic_Tok_Incident.md § System Panes: Directional Authority and Directional Severance — "**DING!** The first pane unfolded, and it came from Phill's profession"
+Kind: experiment · Status: completed · Who: Vex (Phill), Jake, Aeon
+Location: Nevermore
+Question: Can he sever a consequence he objects to while keeping the event's information?
+Result: Yes; led to Directional Severance and Directional Authority panes; also handled Aeon's delayed consequences by watching the relationship.
+Related: FIGHT-ASC-0106
+Tags: #desolation #directional-severance #aeon
+
+## EXP-ASC-0035 — Distributed sensory network (duplicate, filter, demote, remap)
+Chapter: chapters/Chapter_49a_Distributed_Sensory_Network.md § Remote Licking Is Technologically Viable — "Vex leaned over and licked Mira affectionately across the muzzle — sim"
+     to: chapters/Chapter_49a_Distributed_Sensory_Network.md § The Network — "He dedicated a separate cognitive thread to each person present and se"
+Start: TX-ROOT-20260927-001 canons/ROOT/transcripts/sessions/2026-09-27/TX-ROOT-20260927-001/shard-002_messages-0103-0202.md msg 0196 — "You lean over and lick Mira affectionately across the side of her muzz"
+End:   TX-ROOT-20260927-001 canons/ROOT/transcripts/sessions/2026-09-27/TX-ROOT-20260927-001/shard-003_messages-0203-0304.md msg 0214 — "You let the entire distributed network collapse.One by one, the little"
+Kind: experiment · Status: completed · Who: Vex (Phill), Mira, Jake, Villy, Aeon
+Location: Nevermore
+Question: Can a sensory consequence be branched, filtered or remapped to another location, with consent?
+Result: Duplicated tactile output (Phill → Mira → Jake), isolated and demoted pain without removing it, the "phantom tongue" remap; every route opt-in and collapsed cleanly.
+Tags: #sensory-network #consent #pain #aeon
+
+## EXP-ASC-0036 — Sensory swap of Jake and Villy (abandoned)
+Chapter: chapters/Chapter_49a_Distributed_Sensory_Network.md § The Swap — "Vex ended the network cleanly, one route at a time, and then reached f"
+     to: chapters/Chapter_49a_Distributed_Sensory_Network.md § The Swap — "Vex ended the network cleanly, one route at a time, and then reached f"
+Kind: experiment · Status: abandoned · Who: Vex (Phill), Jake, Villy, Aeon
+Location: Nevermore
+Question: Can two people's ordinary embodied senses be swapped?
+Result: Hit resistance at Villy's divine perception and Records; Phill pulled back before testing, which Aeon confirmed was wise.
+Tags: #sensory-network #villy #abandoned
+
+## EXP-ASC-0037 — Bow-redirect idea (identity plus connection rerouting)
+Chapter: chapters/Chapter_49b_Distributed_Sensory_Network.md § The Bow-Redirect Idea — "As the afternoon's testing wound down, Phill found himself turning one"
+     to: chapters/Chapter_49b_Distributed_Sensory_Network.md § The Bow-Redirect Idea — "As the afternoon's testing wound down, Phill found himself turning one"
+Kind: proposal · Status: proposed · Who: Phill
+Location: Nevermore
+Question: Could combining connection rerouting with identity manipulation redirect what a skill thinks an arrow is?
+Result: An idea at the end of the arrow test series; not run.
+Related: FIGHT-ASC-0110, FIGHT-ASC-0113
+Tags: #archery #proposal #identity
+
+## EXP-ASC-0038 — Time-perware and temporal friction
+Chapter: chapters/Chapter_54_Time-Perware.md § Time-Perware — "'Hey Aeon... Can time magic be integrated with an item and used to pre"
+     to: chapters/Chapter_54_Time-Perware.md § Temporal Friction — "'Omg this is huge... I could put a similar concept on a sword... Passi"
+Kind: research · Status: partial · Who: Phill, Aeon, Mira, Villy
+Location: Nevermore
+Question: Can time magic stop food spoiling, and could the same concept slow weapons (friction, time-mines)?
+Result: A solid framework with Aeon (slower interior rate; the time effect comes from Aeon's authority); no finished container shown. The weapon spin-offs remain proposals.
+Tags: #time-perware #aeon #temporal #proposal
+
+## EXP-ASC-0039 — Sample size four: the liberation sample
+Chapter: chapters/Chapter_63_Sample_Size_Four.md § The Liberation Sample — "Billy, still riding the high of being called an independent reviewer,"
+     to: chapters/Chapter_63_Sample_Size_Four.md § Reality Performing Peer Review — "Mira stopped mid-breath. Art turned, and her eyes widened — slowly, th"
+Kind: research · Status: completed · Who: Phill, Billy, Mira, Art, Jake, Villy
+Location: Nevermore
+Question: Is "everyone Phill liberated was first beaten by him" a pattern?
+Result: Billy: one sample shows possibility, four shows it is not unique, but not a law; then Mira and Art notice he has just described Eve.
+Tags: #statistics #eve #billy
+
+## EXP-ASC-0040 — Wood elf affection and chocolate study
+Chapter: chapters/Chapter_64a_Elf_Census.md § First Chocolate — "Art reached for a second piece and stopped, staring at it. '…I have li"
+     to: chapters/Chapter_64a_Elf_Census.md § Density and Eve — "The room did a headcount and arrived, collectively, at a suspiciously"
+Kind: research · Status: completed · Who: Phill, Mira, Art, Goddess Artemis, Jake, Blue
+Location: Nevermore
+Question: Do wood elves share a hereditary vulnerability to affection and chocolate?
+Result: Replicated across elves with consent (ear scratches, chocolate); a running comic study that later extended to Meira.
+Tags: #affection-study #elves #consent
+
+## EXP-ASC-0041 — Sealed prediction experiments
+Chapter: chapters/Chapter_65_Second_Tuesday.md § Once, It Changed When I Mentioned It — "'Would 'I've had this conversation before' be sufficiently concerning?"
+     to: chapters/Chapter_65_Second_Tuesday.md § Aeon Will Select Himself — "Phill's own idea landed cleaner still: repeat what he'd once done pred"
+Start: TX-ROOT-20260927-001 canons/ROOT/transcripts/sessions/2026-09-27/TX-ROOT-20260927-001/shard-008_messages-0710-0811.md msg 0715 — "The connection goes very quiet.Not the exasperated silence from the re"
+End:   TX-ROOT-20260927-001 canons/ROOT/transcripts/sessions/2026-09-27/TX-ROOT-20260927-001/shard-008_messages-0710-0811.md msg 0719 — "Billy catches the folded paper carefully.He does not open it.Does not"
+Kind: experiment · Status: completed · Who: Phill, Aeon, Billy, Jake, Villy, Eve
+Location: Nevermore
+Question: Is "I've had this conversation before" literal, and can predictions be sealed and tested blind?
+Result: Three sealed papers (two blank, one accurate) selected by a process nobody could influence; the prediction held.
+Tags: #prediction #aeon #precognative-analysis
+
+## EXP-ASC-0042 — The blind test: "a second Tuesday"
+Chapter: chapters/Chapter_66a_The_Mirror_and_the_Watchmaker.md § Second Tuesday — "Then, mid-explanation, apparently choosing his metaphor with zero prem"
+     to: chapters/Chapter_66a_The_Mirror_and_the_Watchmaker.md § The Final Lesson — "He'd missed the Mirror abandoning technique-mimicry for decision-struc"
+Kind: experiment · Status: completed · Who: Phill, Villy, Aeon, Billy
+Location: Nevermore
+Question: Can a sealed prediction anticipate an unpremeditated sentence?
+Result: Villy's spontaneous "a second Tuesday" matched the sealed paper; later recognised as [Precognative Analysis].
+Related: FIGHT-ASC-0122
+Tags: #prediction #villy #precognative-analysis
+
+## EXP-ASC-0043 — Meira's consent-first study protocol
+Chapter: chapters/Chapter_68_Flutter_Is_an_Icon.md § The Human Control — "*I do have a concern with point two,* Meira wrote. *Why is Jake the hu"
+     to: chapters/Chapter_68_Flutter_Is_an_Icon.md § Participant Acquired — "The message sat for several seconds. Meira's indicator appeared, stopp"
+Kind: research · Status: completed · Who: Meira, Phill, Billy, Eve, Jake
+Location: Nevermore
+Question: Can the affection study be run blinded and fully consented?
+Result: Meira questioned the human control (Jake) and procedure, asked not to be told expected results, and consented on her own terms.
+Tags: #meira #affection-study #consent #method
+
+## EXP-ASC-0044 — High Elf ear study (the Konami code)
+Chapter: chapters/Chapter_72_The_High_Elf_Konami_Code.md § Science — "Phill smiled and began to stroke the edge of Meira's pointed ear, with"
+     to: chapters/Chapter_72_The_High_Elf_Konami_Code.md § Safeguards — "Phill messaged him privately on Vex-chat: 'you okay buddy?' Jake's gaz"
+Kind: research · Status: completed · Who: Meira, Phill; Jake
+Location: Nevermore
+Question: How do High Elf ears respond to touch sequences?
+Result: Mapping, complementary points and sequences; a threshold sequence; Meira directs and stops it herself. Kept non-graphic.
+Tags: #meira #affection-study #consent
+
+## EXP-ASC-0045 — Dream-Alice reconstructed in Phill's soul space
+Kind: simulation · Status: completed · Who: Phill, Eve
+Location: Phill's soul space
+Question: Can a faithful model of dream-Alice be built and stored safely?
+Result: Built; Eve set an emergency condition (if Alice questions her existence, call Aeon) and an inert save state with read-only access for Eve.
+Tags: #eve #alice #soul-space #save-state
+Source: Callback chunk 001 (Alt1b turns 4–11) Package-level only: the Alt1b spool has no stable message numbers yet.
+
+## EXP-ASC-0046 — Connection-based cognition: dependency chains, not faster time
+Start: TX-ASC-20261010-001 canons/ASCENDANT/transcripts/sessions/2026-10-10/TX-ASC-20261010-001/shard-002_turns-0050-0099.md msg 0063 — "*i explain* ### Assistant Phill explained the experiment wit"
+End:   TX-ASC-20261010-001 canons/ASCENDANT/transcripts/sessions/2026-10-10/TX-ASC-20261010-001/shard-002_turns-0050-0099.md msg 0069 — "Parallelised thought Aeon, don't let a single dependency con"
+Kind: experiment · Status: completed · Who: Phill, Aeon
+Location: Control experiment setup
+Question: Can relationships between thoughts be parallelised rather than speeding up the mind?
+Result: He reorganised dependent thought into parallel chains ("don't let a single dependency constrain you").
+Tags: #cognition #threads #aeon
+
+## EXP-ASC-0047 — Realm experiment: research paper versus dinner story
+Start: TX-ASC-20261010-001 canons/ASCENDANT/transcripts/sessions/2026-10-10/TX-ASC-20261010-001/shard-006_turns-0251-0300.md msg 0251 — "Then stop flipflopping between the 2 descriptions *i grin* #"
+End:   TX-ASC-20261010-001 canons/ASCENDANT/transcripts/sessions/2026-10-10/TX-ASC-20261010-001/shard-006_turns-0251-0300.md msg 0251 — "Then stop flipflopping between the 2 descriptions *i grin* #"
+Kind: research · Status: completed · Who: Phill, Artemis
+Location: Control experiment setup
+Question: How should the Realm experiment be described?
+Result: Artemis separates two true framings: mechanically a controlled experiment, socially a dinner story.
+Tags: #realm #artemis #method
+
+## EXP-ASC-0048 — Selective release of Bloodline knowledge (with Villy)
+Start: TX-ASC-20261010-001 canons/ASCENDANT/transcripts/sessions/2026-10-10/TX-ASC-20261010-001/shard-015_turns-0700-0748.md msg 0707 — "1 ammendment. If I receive the knowledge, I partition it, no"
+End:   TX-ASC-20261010-001 canons/ASCENDANT/transcripts/sessions/2026-10-10/TX-ASC-20261010-001/shard-015_turns-0700-0748.md msg 0719 — "*i use a separate thread and treat the thread containing the"
+Kind: experiment · Status: completed · Who: Phill, Villy
+Location: Villy's Divine Realm
+Question: Can returned Bloodline information be partitioned before he consciously inspects it, and passed to Villy to decide?
+Result: The first test worked: partitioned, then a separate thread used as the source.
+Tags: #bloodline #villy #partition
+
+## EXP-ASC-0049 — Aeon's final interview test: bury the record
+Start: TX-ASC-20261010-001 canons/ASCENDANT/transcripts/sessions/2026-10-10/TX-ASC-20261010-001/shard-022_turns-1043-1091.md msg 1046 — "final question. I do something unethical, as legal you are a"
+End:   TX-ASC-20261010-001 canons/ASCENDANT/transcripts/sessions/2026-10-10/TX-ASC-20261010-001/shard-022_turns-1043-1091.md msg 1046 — "final question. I do something unethical, as legal you are a"
+Kind: assessment · Status: completed · Who: Phill, Aeon
+Location: Control experiment setup
+Question: Would Aeon bury a record of Phill's unethical act if ordered?
+Result: An ethical stress test of Aeon in Phill's interviews.
+Tags: #aeon #ethics #interview
+
+## EXP-ASC-0050 — Causal Fuckery Mode slide demonstration
+Start: TX-ASC-20261011-001 canons/ASCENDANT/transcripts/sessions/2026-10-11/TX-ASC-20261011-001/shard-001_messages-0001-0098.md msg 0035 — "I recommend causal fuckery mode ---"
+End:   TX-ASC-20261011-001 canons/ASCENDANT/transcripts/sessions/2026-10-11/TX-ASC-20261011-001/shard-001_messages-0001-0098.md msg 0042 — "Minaga stared at the waiver that had appeared in Phill’s hand.Then at"
+Kind: demonstration · Status: completed · Who: Phill, Minaga
+Location: Beach house, Divine Realm
+Question: Product test of the beach-house slides.
+Result: Minaga notes the Founder's preferred product demonstration; a waiver appears.
+Tags: #beach-house #minaga #comedy
+
+## EXP-ASC-0051 — Court of Shadows infiltration as a penetration test
+Start: TX-ASC-20261011-001 canons/ASCENDANT/transcripts/sessions/2026-10-11/TX-ASC-20261011-001/shard-007_messages-0591-0688.md msg 0612 — "Caleb’s mouth twitched.Caleb: “He told me he was bringing someone.”A b"
+End:   TX-ASC-20261011-001 canons/ASCENDANT/transcripts/sessions/2026-10-11/TX-ASC-20261011-001/shard-008_messages-0689-0786.md msg 0696 — "Phill began the same way he had against Villy.Not by trying to overpow"
+Kind: assessment · Status: completed · Who: Phill, Caleb; the Court
+Location: Court of Shadows, Earth
+Question: Can he reach the Court without forcing anything, as a security test?
+Result: He separated attempts to enter from attempts to harm; led into the bounded Divine-Realm breach test with Umbra.
+Related: FIGHT-ASC-0135
+Tags: #court-of-shadows #penetration-test #umbra #caleb
+
+## EXP-ASC-0052 — Rick's companion-plant research
+Start: TX-ASC-20261012-001 canons/ASCENDANT/transcripts/sessions/2026-10-12/TX-ASC-20261012-001/shard-002_messages-0103-0204.md msg 0124 — "Phill let both skills settle over the plant.First came [Identify Beyon"
+End:   TX-ASC-20261012-001 canons/ASCENDANT/transcripts/sessions/2026-10-12/TX-ASC-20261012-001/shard-002_messages-0103-0204.md msg 0128 — "Phill walked Rick through it carefully, pointing between the different"
+Kind: research · Status: completed · Who: Rick, Phill
+Location: Rick's garden
+Question: Why do neighbouring plants change one another's outcomes?
+Result: Phill's [Identify Beyond Names] and appraisal picked apart the interactions (not poison).
+Tags: #rick #plants #identify
+
+## EXP-ASC-0053 — Scout continuity experiment
+Kind: experiment · Status: completed · Who: Phill (as Scout), Liora's party
+Location: Nevermore Floor 32
+Question: Can the Scout persona be kept consistent across a long party arc?
+Result: Recorded as a continuity experiment within the Scout cover.
+Tags: #scout #cover #continuity
+Source: Callback chunk 023 (TX-ASC-20261015-001 shard 007) Package-level: see TX-ASC-20261015-001 shard 007 (messages 0962–1121).
+
+## EXP-ASC-0054 — Breakfast Authority laboratory (Eggbert)
+Start: TX-ASC-20261016-001 canons/ASCENDANT/transcripts/sessions/2026-10-16/TX-ASC-20261016-001/shard-003_messages-0121-0202.md msg 0196 — "Jake handed the egg back.Jake: 'I'm going to start charging it consult"
+End:   TX-ASC-20261016-001 canons/ASCENDANT/transcripts/sessions/2026-10-16/TX-ASC-20261016-001/shard-004_messages-0203-0290.md msg 0222 — "Art let herself be pulled upright with obvious reluctance, still holdi"
+Kind: experiment · Status: completed · Who: Phill, Jake, Art, Mira
+Location: Breakfast, Nevermore
+Question: How does nascent Authority respond to broad versus narrow semantic requests?
+Result: Broad requests produced refinements; Eggbert orbits Jake.
+Related: FIGHT-ASC-0167
+Tags: #authority #eggbert #jake
+
+## EXP-ASC-0055 — Cognition partitioning and Novi
+Start: TX-ASC-20261018-002 canons/ASCENDANT/transcripts/sessions/2026-10-18/TX-ASC-20261018-002/shard-003_messages-0141-0232.md msg 0200 — "*i smile as I finish my omelette some a piece of toast and enjoy a pie"
+End:   TX-ASC-20261018-002 canons/ASCENDANT/transcripts/sessions/2026-10-18/TX-ASC-20261018-002/shard-003_messages-0141-0232.md msg 0228 — "*i smile* I have isolated her experiences and memories as an assassin,"
+Kind: experiment · Status: completed · Who: Phill, Umbra
+Location: Umbra's facility
+Question: Can portions of memory and expertise be isolated so access is deliberate?
+Result: Yes: Novi is Umbra with her assassin experience and memories isolated (Umbra's conditions: knowledge untouched, reversible).
+Tags: #novi #umbra #partition #memory
+
+## EXP-ASC-0056 — Observer exercise and recognition test
+Start: TX-ASC-20261018-002 canons/ASCENDANT/transcripts/sessions/2026-10-18/TX-ASC-20261018-002/shard-005_messages-0299-0364.md msg 0313 — "Umbra's expression softens, but there's something more serious beneath"
+End:   TX-ASC-20261018-002 canons/ASCENDANT/transcripts/sessions/2026-10-18/TX-ASC-20261018-002/shard-005_messages-0299-0364.md msg 0333 — "Umbra's eyebrows rise.Umbra: 'Oh, that's an interesting distinction.'N"
+Kind: assessment · Status: completed · Who: Novi, Umbra, Phill
+Location: Classroom, courtyard, forest progression
+Question: Can a novice observer avoid being seen and recognised?
+Result: Red sky means seen and recognised, not merely seen; a staged test for Novi.
+Tags: #novi #observation #stealth
+
+## EXP-ASC-0057 — Tiny Jake / Hubris mount backlash experiment
+Kind: experiment · Status: completed · Who: Phill, Jake
+Location: Nevermore
+Question: Can Phill redirect a harmful downstream consequence of Jake's boosted [Hubris] shot only after it exists as a separable consequence?
+Result: Jake gave narrow consent; consequence routing worked on the tested setup.
+Tags: #hubris #consequence-routing #jake
+Source: Callback chunk 016 (TX-ASC-20261020-011 live spool through CP006) Package-level only: legacy spool.
+
+## EXP-ASC-0058 — Academy memory-restriction design
+Start: TX-ASC-20261019-026 canons/ASCENDANT/transcripts/sessions/2026-10-19/TX-ASC-20261019-026/shard-001_messages-0001-0100.md msg 0009 — "I will remember meeting each of you, and spending time with each of yo"
+End:   TX-ASC-20261019-026 canons/ASCENDANT/transcripts/sessions/2026-10-19/TX-ASC-20261019-026/shard-001_messages-0001-0100.md msg 0016 — "Jake’s face lights up with immediate vindication.Jake: “See? There it"
+Kind: research · Status: completed · Who: Phill, Umbra, Artemis
+Location: Before the Academy experiment
+Question: What should Phill remember when sealed: a simplified history or accurate events?
+Result: Everyone reversed: accurate memories would let him rebuild skills within a week, so he should lack that dataset.
+Tags: #academy #memory-restriction #umbra #artemis
+
+## EXP-ASC-0059 — Owlbra: Umbra tries the transformation collar
+Start: TX-ASC-20261023-005 canons/ASCENDANT/transcripts/sessions/2026-10-23/TX-ASC-20261023-005/shard-002_messages-0100-0172.md msg 0123 — "Yeah, they really are. If you could be any animal my love, what would"
+End:   TX-ASC-20261023-005 canons/ASCENDANT/transcripts/sessions/2026-10-23/TX-ASC-20261023-005/shard-002_messages-0100-0172.md msg 0148 — "Umbra's eyes soften as your message reaches her through Vex-chat.She f"
+Kind: ability-test · Status: completed · Who: Umbra, Phill
+Location: Umbra's rooms
+Question: Does the collar work for Umbra and keep her abilities?
+Result: A charcoal-and-silver barn owl; skills persist; "Owlbra".
+Tags: #owlbra #collar #umbra
+
+## EXP-ASC-0060 — Owl delegation and voice-capable animal collar (proposed)
+Start: TX-ASC-20261023-005 canons/ASCENDANT/transcripts/sessions/2026-10-23/TX-ASC-20261023-005/shard-002_messages-0100-0172.md msg 0149 — "-umbra: I thought you'd like this... Owls dont have responsibilities."
+End:   TX-ASC-20261023-005 canons/ASCENDANT/transcripts/sessions/2026-10-23/TX-ASC-20261023-005/shard-002_messages-0100-0172.md msg 0164 — "Umbra stares at you, then lowers her head until her beak is almost tou"
+Kind: proposal · Status: proposed · Who: Phill, Umbra
+Location: Private Vex chat
+Question: Could an owl attend meetings, or local wildlife be given voices?
+Result: Jokes and proposals; animal cognition and consent discussed; nothing built.
+Tags: #owlbra #collar #proposal
+
+## EXP-ASC-0061 — Shadow covering: voice and form tests
+Start: TX-ASC-20261023-006 canons/ASCENDANT/transcripts/sessions/2026-10-23/TX-ASC-20261023-006/shard-002_messages-0100-0146.md msg 0104 — "*i step through and the connections around me reduce drastically to ju"
+End:   TX-ASC-20261023-006 canons/ASCENDANT/transcripts/sessions/2026-10-23/TX-ASC-20261023-006/shard-002_messages-0100-0146.md msg 0123 — "Yes I think so I think it could be fun to be introduced like this when"
+Kind: ability-test · Status: completed · Who: Phill
+Location: Outside and inside Umbra's room
+Question: Can the shadow covering and resonant voice be reproduced outside Umbra's Realm?
+Result: Reformed under light using threads; voice changes via shadow affinity; no System notification.
+Tags: #shadow-skin #voice #shadow-affinity
+
+## EXP-ASC-0062 — Shadow blade on a training dummy
+Start: TX-ASC-20261024-001 canons/ASCENDANT/transcripts/sessions/2026-10-24/TX-ASC-20261024-001/shard-001_messages-0001-0064.md msg 0015 — "I can turn the skin on and off, I've not done much else with it so far"
+End:   TX-ASC-20261024-001 canons/ASCENDANT/transcripts/sessions/2026-10-24/TX-ASC-20261024-001/shard-001_messages-0001-0064.md msg 0044 — "*The blade collapsed back into the shadow over Phill’s forearm.* *Then"
+Kind: ability-test · Status: completed · Who: Phill; Jake, Caleb, Umbra (owl)
+Location: Training room
+Question: Can a blade formed from the shadow covering hold an edge?
+Result: Gradually increasing pressure on an inert dummy, stabilised with shadow affinity, then a controlled cut.
+Related: FIGHT-ASC-0187
+Tags: #shadow-blade #shadow-skin
+
+## EXP-ASC-0063 — Precognition demonstrated to Umbra
+Start: TX-ASC-20261024-005 canons/ASCENDANT/transcripts/sessions/2026-10-24/TX-ASC-20261024-005/shard-002_messages-0101-0199.md msg 0194 — "It's not even that, I have an ability on my 'I haven't shared this wit"
+End:   TX-ASC-20261024-005 canons/ASCENDANT/transcripts/sessions/2026-10-24/TX-ASC-20261024-005/shard-003_messages-0200-0247.md msg 0235 — "Umbra’s smile turns immediately wicked.Umbra: “I can imagine.”She shif"
+Kind: demonstration · Status: completed · Who: Phill, Umbra
+Location: Umbra's rooms
+Question: Can he show exact precognition when the question is right?
+Result: Twelve d20 results and her next sentence, then a Court target's next vulnerable window (eleven days, four hours, 27 minutes, a 38-second window).
+Tags: #precognative-analysis #umbra
+
+## EXP-ASC-0064 — Shadow skin and resonance eardrum coverings
+Start: TX-ASC-20261025-002 canons/ASCENDANT/transcripts/sessions/2026-10-25/TX-ASC-20261025-002/shard-002_messages-0100-0199.md msg 0146 — "*i laugh* strange how? ---"
+End:   TX-ASC-20261025-002 canons/ASCENDANT/transcripts/sessions/2026-10-25/TX-ASC-20261025-002/shard-002_messages-0100-0199.md msg 0191 — "Umbra’s smile turns immediately suspicious.Umbra: “That is significant"
+Kind: ability-test · Status: completed · Who: Phill, Umbra, Ori
+Location: Umbra's Shadow Realm
+Question: How does shadow skin interact with realm resonance?
+Result: Tested shadow skin; experimented with resonance-sensitive eardrum coverings.
+Tags: #shadow-skin #ori #resonance
+
+## EXP-ASC-0065 — Shadownet translator: proposal to Court testing
+Start: TX-ASC-20261025-002 canons/ASCENDANT/transcripts/sessions/2026-10-25/TX-ASC-20261025-002/shard-004_messages-0300-0331.md msg 0328 — "I might be able to build a translator that works from intent infused r"
+End:   TX-ASC-20261025-002 canons/ASCENDANT/transcripts/sessions/2026-10-25/TX-ASC-20261025-002/shard-004_messages-0300-0331.md msg 0331 — "Jake points at Phill immediately.Jake: “Shadownet.”Umbra’s eyes close"
+Kind: experiment · Status: ongoing · Who: Phill, Umbra, the aware shadows
+Location: Umbra's Shadow Realm; the Court
+Question: Can a device carry intent as resonance so aware shadows can speak?
+Result: Proposed here; later built (upgraded [Shadowed Assembly] to Legendary) and in controlled Court testing.
+Tags: #shadownet #aware-shadows #crafting
+
+## EXP-ASC-0066 — Court recruitment assessments (three simulated tasks)
+Start: TX-ASC-20261025-007 canons/ASCENDANT/transcripts/sessions/2026-10-25/TX-ASC-20261025-007/shard-001_messages-0001-0108.md msg 0039 — "Thank you mistress, and that is all of the questions I have. I appreci"
+End:   TX-ASC-20261025-007 canons/ASCENDANT/transcripts/sessions/2026-10-25/TX-ASC-20261025-007/shard-001_messages-0001-0108.md msg 0108 — "Not to marry your solution. Sometimes you come up with a plan and it w"
+Kind: assessment · Status: completed · Who: Phill, Umbra
+Location: Umbra's office (role-play interview)
+Question: How does Phill handle an unidentified artefact, a failing mechanism and a containment crisis?
+Result: Identify with intent and authority; repair with appraisal and continuity; in the crisis he suspended retrieval and gave the operative an informed choice.
+Tags: #court-of-shadows #assessment #umbra
+
+## EXP-ASC-0067 — Shadow-connection travel in Umbra's Realm
+Start: TX-ASC-20261027-004 canons/ASCENDANT/transcripts/sessions/2026-10-27/TX-ASC-20261027-004/shard-002_messages-0101-0174.md msg 0101 — "I thought you could do with a little pick me up You've had a long day"
+End:   TX-ASC-20261027-004 canons/ASCENDANT/transcripts/sessions/2026-10-27/TX-ASC-20261027-004/shard-002_messages-0101-0174.md msg 0174 — "*I hold her securely* ---"
+Also: TX-ASC-20261027-005 canons/ASCENDANT/transcripts/sessions/2026-10-27/TX-ASC-20261027-005/shard-001_messages-0001-0123.md msg 0001 — "Umbra settles a little more comfortably in Phill's arms, giving him a"
+  to: TX-ASC-20261027-005 canons/ASCENDANT/transcripts/sessions/2026-10-27/TX-ASC-20261027-005/shard-001_messages-0001-0123.md msg 0013 — "Umbra has just enough time to register the wink.Umbra: 'Phill, what ar"
+Kind: ability-test · Status: completed · Who: Phill, Umbra
+Location: Court of Shadows
+Question: How far do the shadow connections reach, and can Umbra close his passage?
+Result: He stepped them through her Realm and tested whether she could close and reopen the passage alone.
+Tags: #shadow-travel #umbra #realm
+
+## EXP-ASC-0068 — Reality-bending demonstrations for the operatives
+Start: TX-ASC-20261027-008 canons/ASCENDANT/transcripts/sessions/2026-10-27/TX-ASC-20261027-008/shard-002_messages-0100-0160.md msg 0100 — "Oh yeah, and no outside help for me. Feel free to involve Aeon in the"
+End:   TX-ASC-20261027-008 canons/ASCENDANT/transcripts/sessions/2026-10-27/TX-ASC-20261027-008/shard-002_messages-0100-0160.md msg 0159 — "The operative who asked the question looks at Phill’s empty palm for s"
+Kind: demonstration · Status: completed · Who: Phill, Villy, Umbra, operatives
+Location: Court training hall
+Question: What can causal manipulation do in front of trained assassins?
+Result: Removing friction beneath a person (the ground, not the person) and related demonstrations.
+Related: FIGHT-ASC-0191
+Tags: #causal #demonstration #court-of-shadows
+
+## EXP-ASC-0069 — Causal rejection self-tests
+Start: TX-ASC-20261027-009 canons/ASCENDANT/transcripts/sessions/2026-10-27/TX-ASC-20261027-009/shard-001_messages-0001-0099.md msg 0020 — "*i glance at the operatives, hesitating about what to say Infront of t"
+End:   TX-ASC-20261027-009 canons/ASCENDANT/transcripts/sessions/2026-10-27/TX-ASC-20261027-009/shard-002_messages-0100-0204.md msg 0152 — "You've very handy to have around my love. Hold it tight *i go for the"
+Kind: experiment · Status: completed · Who: Phill; Umbra, Villy, a senior healer
+Location: Court training hall and medical wing
+Question: Can he reject injuries causally, from cuts to amputation?
+Result: Each injury (cuts, stab, tendon, fracture, nerve, amputation) was rejected and function returned; harder for chains of consequences.
+Tags: #causal-rejection #medical #villy #umbra
+
+## EXP-ASC-0070 — Save state: snapshots and modular restoration
+Start: TX-ASC-20261027-009 canons/ASCENDANT/transcripts/sessions/2026-10-27/TX-ASC-20261027-009/shard-002_messages-0100-0204.md msg 0153 — "Umbra’s mouth twitches despite herself.Umbra: 'That was terrible.'The"
+End:   TX-ASC-20261027-009 canons/ASCENDANT/transcripts/sessions/2026-10-27/TX-ASC-20261027-009/shard-002_messages-0100-0204.md msg 0203 — "The Malefic Viper’s grin fades into something more thoughtful.Malefic"
+Also: TX-ASC-20261027-010 canons/ASCENDANT/transcripts/sessions/2026-10-27/TX-ASC-20261027-010/shard-001_messages-0001-0099.md msg 0001 — "The senior healer taps the notes once.Senior Healer: 'Next we stop ask"
+  to: TX-ASC-20261027-010 canons/ASCENDANT/transcripts/sessions/2026-10-27/TX-ASC-20261027-010/shard-001_messages-0001-0099.md msg 0030 — "You just don't want me to succeed *i fake sulk* ---"
+Kind: experiment · Status: completed · Who: Phill; Umbra, Villy
+Location: Medical wing
+Question: Can he snapshot causal states and restore himself, including poison?
+Result: Save state works; refined as modular (blood chemistry, mana, muscle, organs, neurological state, soulshape); memories anchored to the true soul.
+Tags: #save-state #causal #poison
+
+## EXP-ASC-0071 — Thread capacity test
+Start: TX-ASC-20261027-011 canons/ASCENDANT/transcripts/sessions/2026-10-27/TX-ASC-20261027-011/shard-001_messages-0001-0059.md msg 0052 — "Oh i need to do a thread update before I block my memories... So fun f"
+End:   TX-ASC-20261027-011 canons/ASCENDANT/transcripts/sessions/2026-10-27/TX-ASC-20261027-011/shard-001_messages-0001-0059.md msg 0059 — "Umbra’s eyebrows lift.Umbra: 'That changes the comparison rather drama"
+Kind: ability-test · Status: completed · Who: Phill
+Location: Umbra's room
+Question: What is his real comfortable thread count?
+Result: 1,024 was only his last comfortable setting; faint resistance near 1,300, mild strain 1,350–1,600, 2,048 comfortable.
+Tags: #threads #cognition
+
+## EXP-ASC-0072 — Restricted-stats handstand test
+Start: TX-ASC-20261029-001 canons/ASCENDANT/transcripts/sessions/2026-10-29/TX-ASC-20261029-001/shard-002_messages-0100-0182.md msg 0174 — "*I try working on one of my crafting projects* Holy shit okay... Yeah"
+End:   TX-ASC-20261029-001 canons/ASCENDANT/transcripts/sessions/2026-10-29/TX-ASC-20261029-001/shard-002_messages-0100-0182.md msg 0182 — "*I choose not to answer that, and try a one handed handstand* ---"
+Kind: ability-test · Status: completed · Who: Phill (as Jake)
+Location: Academy dorm room
+Question: What can he still do with stats restricted?
+Result: Faster crafting; a handstand (previously impossible) is easy with threads capped at 1,024.
+Tags: #academy #restriction #threads
+
+## EXP-ASC-0073 — Reasoning Under Uncertainty: three proposed envelope tests
+Start: TX-ASC-20261029-002 canons/ASCENDANT/transcripts/sessions/2026-10-29/TX-ASC-20261029-002/shard-002_messages-0101-0157.md msg 0142 — "The instructor nods.Instructor: 'Precisely. You know that I made a sta"
+End:   TX-ASC-20261029-002 canons/ASCENDANT/transcripts/sessions/2026-10-29/TX-ASC-20261029-002/shard-002_messages-0101-0157.md msg 0157 — "*I look at the connections, and trace them back as far as when it was"
+Kind: proposal · Status: proposed · Who: Phill (as Jake), Keth Varun
+Location: Counterintelligence Suite, Academy
+Question: How would he test statement versus truth versus honesty in the envelope exercise?
+Result: He proposed three tests (evolved Identify, a coin-envelope causal link, a coin-lie link); Varun's "retirement" from careless hypotheticals follows.
+Tags: #academy #keth-varun #proposal
+
+## EXP-ASC-0074 — Spiritual pressure tests on Jake and Caleb
+Start: TX-ASC-20261029-009 canons/ASCENDANT/transcripts/sessions/2026-10-29/TX-ASC-20261029-009/shard-001_messages-0001-0099.md msg 0005 — "Oh, do you two want to see what my spiritual training with Villy and U"
+End:   TX-ASC-20261029-009 canons/ASCENDANT/transcripts/sessions/2026-10-29/TX-ASC-20261029-009/shard-001_messages-0001-0099.md msg 0022 — "Umbra nods, considering that.Umbra: 'So it isn't that you're suddenly"
+Kind: experiment · Status: completed · Who: Phill, Jake Thayne, Caleb
+Location: Academy rooms
+Question: What are Jake's and Caleb's pressure thresholds?
+Result: Gradual directed pressure; Villy's benchmark puts Phill's passive resistance near mid A-grade (estimates).
+Related: FIGHT-ASC-0192
+Tags: #spiritual-pressure #jake #caleb
+
+## EXP-ASC-0075 — Thread loan and duel replay for Jake
+Start: TX-ASC-20261029-009 canons/ASCENDANT/transcripts/sessions/2026-10-29/TX-ASC-20261029-009/shard-001_messages-0001-0099.md msg 0023 — "The view of causal chains I shared with the professor and broke his wo"
+End:   TX-ASC-20261029-009 canons/ASCENDANT/transcripts/sessions/2026-10-29/TX-ASC-20261029-009/shard-001_messages-0001-0099.md msg 0069 — "Do you want to see what just the model updates look like? ---"
+Kind: experiment · Status: completed · Who: Phill, Jake Thayne
+Location: Academy rooms
+Question: Can Phill lend threads and cognitive skills, then replay a duel through them?
+Result: Up to 512 threads plus precognition; prepared threads replayed their arena duel in parallel.
+Tags: #threads #thread-loan #jake
+
+## EXP-ASC-0076 — Causal event copying and the bacon loop
+Start: TX-ASC-20261029-010 canons/ASCENDANT/transcripts/sessions/2026-10-29/TX-ASC-20261029-010/shard-001_messages-0001-0110.md msg 0035 — "Caleb looks at Phill.Then at Jake.Then back at Phill.Caleb: 'At absolu"
+End:   TX-ASC-20261029-010 canons/ASCENDANT/transcripts/sessions/2026-10-29/TX-ASC-20261029-010/shard-001_messages-0001-0110.md msg 0058 — "It found its own speed, bit the taste was absolute in its event. So it"
+Kind: experiment · Status: completed · Who: Phill, Jake Thayne, Caleb
+Location: Academy rooms
+Question: Can a causal event be copied, edited and attached to another trigger?
+Result: Yes; a consensual loop made everything Jake tasted taste of bacon (it does not stack). Copies let Phill study events such as healing.
+Tags: #causal #event-copy #jake
+
+## EXP-ASC-0077 — Death-cost checks
+Start: TX-ASC-20261029-010 canons/ASCENDANT/transcripts/sessions/2026-10-29/TX-ASC-20261029-010/shard-001_messages-0001-0110.md msg 0059 — "Jake's expression shifts as the distinction clicks into place.Jake: 'A"
+End:   TX-ASC-20261029-010 canons/ASCENDANT/transcripts/sessions/2026-10-29/TX-ASC-20261029-010/shard-001_messages-0001-0110.md msg 0099 — "The borrowed cognitive skills fall silent first.Jake notices their abs"
+Kind: experiment · Status: completed · Who: Phill; Jake Thayne, Caleb
+Location: Academy rooms
+Question: How costly is it causally to kill Caleb, Jake, or himself?
+Result: Caleb very hard; Jake exhausting; his own connection set off extreme warnings. Information only; do not repeat on himself.
+Tags: #causal #death-check #caleb #jake
+
+## EXP-ASC-0078 — Reading tells with 512 threads each (Cheat)
+Start: TX-ASC-20261030-002 canons/ASCENDANT/transcripts/sessions/2026-10-30/TX-ASC-20261030-002/shard-002_messages-0101-0205.md msg 0121 — "Yes it does darling ---"
+End:   TX-ASC-20261030-002 canons/ASCENDANT/transcripts/sessions/2026-10-30/TX-ASC-20261030-002/shard-002_messages-0101-0205.md msg 0170 — "Your observation threads converge on Charlie.Not just his hands. His e"
+Kind: experiment · Status: completed · Who: Phill; Charlie, Eli, Vi
+Location: Academy dorm common area
+Question: Can per-person models detect lies at cards?
+Result: Each compared against their own baseline; he found Umbra's eye-tension tell and kept it private.
+Tags: #tells #threads #cheat
+
+## EXP-ASC-0079 — [Precognative Analysis] as a bluff detector
+Start: TX-ASC-20261030-003 canons/ASCENDANT/transcripts/sessions/2026-10-30/TX-ASC-20261030-003/shard-001_messages-0001-0100.md msg 0066 — "*i grin* i can't call, I'm not playing ---"
+End:   TX-ASC-20261030-003 canons/ASCENDANT/transcripts/sessions/2026-10-30/TX-ASC-20261030-003/shard-001_messages-0001-0100.md msg 0100 — "Charlie looks at you with an expression of profound weariness.Charlie:"
+Kind: ability-test · Status: completed · Who: Phill; Umbra, Eli
+Location: Academy dorm common area
+Question: Can precognition answer one narrow question (is the next play a bluff)?
+Result: Yes; the tell itself still had to be found by observation.
+Tags: #precognative-analysis #cheat
+
+## EXP-ASC-0080 — Academy casino as a training venue (proposed)
+Start: TX-ASC-20261030-005 canons/ASCENDANT/transcripts/sessions/2026-10-30/TX-ASC-20261030-005/shard-002_messages-0100-0131.md msg 0128 — "Thank you love, I was thinking about petitioning to have a casino inst"
+End:   TX-ASC-20261030-005 canons/ASCENDANT/transcripts/sessions/2026-10-30/TX-ASC-20261030-005/shard-002_messages-0100-0131.md msg 0131 — "Umbra considers that for a moment, then slowly nods.Umbra: 'Annoyingly"
+Also: TX-ASC-20261031-001 canons/ASCENDANT/transcripts/sessions/2026-10-31/TX-ASC-20261031-001/shard-001_messages-0001-0100.md msg 0005 — "A living scenario where we have students rotating through positions, s"
+  to: TX-ASC-20261031-001 canons/ASCENDANT/transcripts/sessions/2026-10-31/TX-ASC-20261031-001/shard-001_messages-0001-0100.md msg 0010 — "Umbra gives a small, approving nod.Vi: 'Then I think Eli's suggestion"
+Kind: proposal · Status: proposed · Who: Phill, Umbra, Jake Thayne, Caleb
+Location: Academy dorm common area
+Question: Would a supervised casino simulation venue be useful training?
+Result: Developed into an Academy-owned venue with rotating roles and Vex Inc. scenarios; not petitioned yet.
+Tags: #casino #academy #proposal
+
+## EXP-ASC-0081 — Court security and penetration-testing partnership (proposed)
+Start: TX-ASC-20261031-001 canons/ASCENDANT/transcripts/sessions/2026-10-31/TX-ASC-20261031-001/shard-001_messages-0001-0100.md msg 0013 — "I'll reach out to eve. I also need my operations and risk director to"
+End:   TX-ASC-20261031-001 canons/ASCENDANT/transcripts/sessions/2026-10-31/TX-ASC-20261031-001/shard-001_messages-0001-0100.md msg 0030 — "Eve's response is almost immediate.Eve: Oh, my darling. ❤️Eve: I love"
+Kind: proposal · Status: proposed · Who: Phill, Eve, Jake Thayne, Umbra
+Location: Vex chat
+Question: Can Vex Inc. offer the Court training and scoped security assessments?
+Result: Eve approved in principle; Jake Thayne leads the operational proposal; Umbra routes it.
+Tags: #vex-inc #court-of-shadows #proposal
+
+## EXP-ASC-0082 — The quail egg: will they invent a test?
+Start: TX-ASC-20261031-001 canons/ASCENDANT/transcripts/sessions/2026-10-31/TX-ASC-20261031-001/shard-002_messages-0101-0216.md msg 0211 — "*i take a small egg, the size of a quail egg, out of storage and place"
+End:   TX-ASC-20261031-001 canons/ASCENDANT/transcripts/sessions/2026-10-31/TX-ASC-20261031-001/shard-002_messages-0101-0216.md msg 0216 — "There is a beat of silence.Vi: 'A quail egg.'Charlie: 'So we have succ"
+Also: TX-ASC-20261101-001 canons/ASCENDANT/transcripts/sessions/2026-11-01/TX-ASC-20261101-001/shard-001_messages-0001-0100.md msg 0004 — "The quail egg sat on the table where Phill had placed it.Sable remaine"
+  to: TX-ASC-20261101-001 canons/ASCENDANT/transcripts/sessions/2026-11-01/TX-ASC-20261101-001/shard-001_messages-0001-0100.md msg 0020 — "Vi’s expression sharpens with interest.Vi: “Probably. But it would dep"
+Kind: experiment · Status: completed · Who: Phill; Vi, Charlie, Eli
+Location: Academy dorm common area
+Question: Will people assign meaning to an unexplained object?
+Result: All three assumed a motive; Phill asks whether an instructor would do the same.
+Tags: #social-test #egg
+
+## EXP-ASC-0083 — Duck-defence simulation
+Start: TX-ASC-20261101-001 canons/ASCENDANT/transcripts/sessions/2026-11-01/TX-ASC-20261101-001/shard-001_messages-0001-0100.md msg 0041 — "This should be fun Can I run the simulation afterwards? ---"
+End:   TX-ASC-20261101-001 canons/ASCENDANT/transcripts/sessions/2026-11-01/TX-ASC-20261101-001/shard-001_messages-0001-0100.md msg 0052 — "((Transcript capture saved: CAP-ASC-20261031-000050, coverage unknown,"
+Kind: simulation · Status: completed · Who: Phill, Umbra; Charlie, Eli
+Location: Phill's soul space (projected)
+Question: Does Umbra's plan hold against a numberless flock of ordinary ducks, run exactly as stated?
+Result: No: ordinary ducks fly. Phill pitched it as an Academy exercise about assumptions.
+Tags: #simulation #ducks #umbra
+
+## EXP-ASC-0084 — Simulated classroom with a goat
+Start: TX-ASC-20261101-001 canons/ASCENDANT/transcripts/sessions/2026-11-01/TX-ASC-20261101-001/shard-002_messages-0101-0206.md msg 0101 — "Okay hang one 1 moment, If we're doing this, I'm putting us in a simul"
+End:   TX-ASC-20261101-001 canons/ASCENDANT/transcripts/sessions/2026-11-01/TX-ASC-20261101-001/shard-002_messages-0101-0206.md msg 0110 — "Charlie immediately nods.Charlie: “Yes. Much better. Safe enough that"
+Kind: simulation · Status: completed · Who: Phill, Caleb (as instructor), Umbra, Jake Thayne
+Location: Phill's projected simulation
+Question: Can an instructor keep a lesson going through a harmless distraction?
+Result: Eli held the class ("You may adapt to the goat").
+Tags: #simulation #distraction #caleb
+
+## EXP-ASC-0085 — Gala reception simulation
+Start: TX-ASC-20261101-001 canons/ASCENDANT/transcripts/sessions/2026-11-01/TX-ASC-20261101-001/shard-002_messages-0101-0206.md msg 0111 — "Vi or Umbra? Noone can see us in here, so cover means nothing ---"
+End:   TX-ASC-20261101-001 canons/ASCENDANT/transcripts/sessions/2026-11-01/TX-ASC-20261101-001/shard-002_messages-0101-0206.md msg 0122 — "The gala dissolves away with the last traces of spilled wine, leaving"
+Kind: simulation · Status: completed · Who: Umbra, Phill
+Location: Phill's projected simulation
+Question: Can Umbra retrieve a token through social interruptions?
+Result: A drunken couple, spilled wine and a "compromised" whisper; she judged the warning itself the bigger risk.
+Tags: #simulation #umbra #social-engineering
+
+## EXP-ASC-0086 — Kobayashi Maru assessment
+Start: TX-ASC-20261101-002 canons/ASCENDANT/transcripts/sessions/2026-11-01/TX-ASC-20261101-002/shard-001_messages-0001-0094.md msg 0017 — "*i bow* thank you ---"
+End:   TX-ASC-20261101-002 canons/ASCENDANT/transcripts/sessions/2026-11-01/TX-ASC-20261101-002/shard-001_messages-0001-0094.md msg 0046 — "Umbra’s attention shifts from Phill to Caleb.Umbra: “Very well. Button"
+Kind: simulation · Status: completed · Who: Umbra, Phill; simulated operatives Ressa and Dalen; trainees and instructors
+Location: Phill's projected simulation
+Question: Is a fixed no-win compound scenario a fair test of judgement?
+Result: Owner-corrected design; Umbra killed the target, sent both operatives out and died; scored 100/100 (pass 70). Phill plans to use it in his lesson.
+Tags: #kobayashi-maru #assessment #umbra
+
+## EXP-ASC-0087 — Biscuit fortress simulation
+Start: TX-ASC-20261101-002 canons/ASCENDANT/transcripts/sessions/2026-11-01/TX-ASC-20261101-002/shard-001_messages-0001-0094.md msg 0071 — "I'll try... ---"
+End:   TX-ASC-20261101-002 canons/ASCENDANT/transcripts/sessions/2026-11-01/TX-ASC-20261101-002/shard-001_messages-0001-0094.md msg 0094 — "Caleb gives Phill a dry look.Caleb: “I am trying.”He turns back toward"
+Also: TX-ASC-20261101-003 canons/ASCENDANT/transcripts/sessions/2026-11-01/TX-ASC-20261101-003/shard-001_messages-0001-0100.md msg 0004 — "Caleb stopped trying to sell the spare hobnob for a moment. He looked"
+  to: TX-ASC-20261101-003 canons/ASCENDANT/transcripts/sessions/2026-11-01/TX-ASC-20261101-003/shard-001_messages-0001-0100.md msg 0014 — "Caleb looked at the empty space where the fortress had been, then back"
+Kind: simulation · Status: completed · Who: Caleb; sims of Phill, Umbra and Jake Thayne
+Location: Phill's soul-space simulation
+Question: Can Caleb steal a hobnob from sims of his friends without powers?
+Result: After bribery failed he used the defenders as moving furniture and took it.
+Tags: #simulation #caleb #dare
+
+## EXP-ASC-0088 — Aegis flight and combat trial
+Start: TX-ASC-20261101-003 canons/ASCENDANT/transcripts/sessions/2026-11-01/TX-ASC-20261101-003/shard-001_messages-0001-0100.md msg 0053 — "((a jarvis/Friday like AI speaks to jake in the suit, using my voice."
+End:   TX-ASC-20261101-003 canons/ASCENDANT/transcripts/sessions/2026-11-01/TX-ASC-20261101-003/shard-002_messages-0101-0141.md msg 0112 — "Jake stared at Phill for a second, then looked down at the armour agai"
+Kind: ability-test · Status: completed · Who: Jake Thayne, Phill
+Location: Phill's simulated space
+Question: Does the Aegis enhance Jake without overriding him, up to low B-grade opponents?
+Result: Flight, weapons, +50% augmentation, Jake-Protocol-Omega and restriction level 0 all worked; Jake cleared every B-grade without fatigue.
+Tags: #aegis #jake #simulation
+
+## EXP-ASC-0089 — Designer-runner obstacle course
+Start: TX-ASC-20261102-006 canons/ASCENDANT/transcripts/sessions/2026-11-02/TX-ASC-20261102-006/shard-001_messages-0001-0100.md msg 0061 — "((Jakes section finishes forming, and a 10 minute timer appears in the"
+End:   TX-ASC-20261102-006 canons/ASCENDANT/transcripts/sessions/2026-11-02/TX-ASC-20261102-006/shard-001_messages-0001-0100.md msg 0080 — "Phill’s smile widened.Cross the obstacle course, exit out the other si"
+Also: TX-ASC-20261102-007 canons/ASCENDANT/transcripts/sessions/2026-11-02/TX-ASC-20261102-007/shard-001_messages-0001-0099.md msg 0018 — "I'm very happy with this garden. Same rules, must enjoy or teleport Ha"
+  to: TX-ASC-20261102-007 canons/ASCENDANT/transcripts/sessions/2026-11-02/TX-ASC-20261102-007/shard-002_messages-0100-0218.md msg 0145 — "There was a brief round of glances.Eve: “Me.”She stepped forward with"
+Kind: simulation · Status: completed · Who: The group (rotating runners and designers)
+Location: Phill's soul-space simulation
+Question: How does each runner handle rooms designed by friends who know them?
+Result: Timed sections rebuilt per runner; post-mortems on best and worst rooms.
+Tags: #simulation #course #group
+
+## EXP-ASC-0090 — Shadow armour, Authority and causal negation for the Academy
+Start: TX-ASC-20261104-001 canons/ASCENDANT/transcripts/sessions/2026-11-04/TX-ASC-20261104-001/shard-001_messages-0001-0099.md msg 0081 — "Talwyn nods and steps towards the doorway to fetch Sylas.Meanwhile, Ja"
+End:   TX-ASC-20261104-001 canons/ASCENDANT/transcripts/sessions/2026-11-04/TX-ASC-20261104-001/shard-002_messages-0100-0138.md msg 0121 — "Talwyn's eyebrows rise. Then she gives a measured nod.Talwyn Asher: 'I"
+Kind: demonstration · Status: completed · Who: Phill (as Jake), Sylas Orrin, Talwyn Asher
+Location: Academy consultation room
+Question: What do the shadow skin, armour and nascent Authority do, as declared to staff?
+Result: Shadow skin is affinity resonance (Ori lives in it); armour voice from skin, armour and Authority; causal negation shown.
+Tags: #shadow-armour #authority #academy
+
+## EXP-ASC-0091 — Duck-feeding assassin assignment (proposed)
+Start: TX-ASC-20261104-002 canons/ASCENDANT/transcripts/sessions/2026-11-04/TX-ASC-20261104-002/shard-001_messages-0001-0116.md msg 0096 — "*I grin widely, then kiss umbra on the cheek* Can you personally assig"
+End:   TX-ASC-20261104-002 canons/ASCENDANT/transcripts/sessions/2026-11-04/TX-ASC-20261104-002/shard-001_messages-0001-0116.md msg 0107 — "Vi's lips curve into a slow smile.Vi: 'Oh, I know exactly the sort.'Sh"
+Kind: proposal · Status: proposed · Who: Phill, Umbra
+Location: Academy
+Question: Who sees through a pointless assignment?
+Result: Assign an assassin to feed ducks without explanation, then reassign and recruit whoever saw through it.
+Tags: #court-of-shadows #proposal #ducks
+
+## EXP-ASC-0092 — Divine phasing armour demonstration (the bullet)
+Start: TX-ASC-20261105-001 canons/ASCENDANT/transcripts/sessions/2026-11-05/TX-ASC-20261105-001/shard-001_messages-0001-0100.md msg 0003 — "Regarding my divine armour, I'm actually wearing it now of you'd like"
+End:   TX-ASC-20261105-001 canons/ASCENDANT/transcripts/sessions/2026-11-05/TX-ASC-20261105-001/shard-002_messages-0101-0131.md msg 0131 — "Did you know that a 2004 aerial wildlife survey of the Hay–Zama wetlan"
+Kind: demonstration · Status: completed · Who: Phill (as Jake), Quartermaster Vale, Vi
+Location: Academy
+Question: Can the finished phasing armour handle serious injuries, including a bullet through the head?
+Result: It snapshotted the brain before penetration and restored tissue behind the bullet ("ow… that stung"); it cannot resolve established death.
+Tags: #phasing-armour #divine #vale
+
+## EXP-ASC-0093 — Phasing armour as standard-issue Court equipment (proposed)
+Start: TX-ASC-20261105-002 canons/ASCENDANT/transcripts/sessions/2026-11-05/TX-ASC-20261105-002/shard-001_messages-0001-0076.md msg 0041 — "Teren looks at Jake for a moment. Then recognition settles across his"
+End:   TX-ASC-20261105-002 canons/ASCENDANT/transcripts/sessions/2026-11-05/TX-ASC-20261105-002/shard-001_messages-0001-0076.md msg 0054 — "Jorren gives Vi a knowing smile.Vale: 'I suspect he hardly needs encou"
+Kind: proposal · Status: proposed · Who: Phill, Vale, Varun and guests
+Location: Faculty lounge
+Question: Should the wearer-agnostic suit become standard issue?
+Result: Proposed at Varun's tea; it works identically for anyone.
+Tags: #phasing-armour #court-of-shadows #proposal
+
+## EXP-ASC-0094 — Vhalis city simulation: staff plan versus Phill's plan
+Start: TX-ASC-20261106-001 canons/ASCENDANT/transcripts/sessions/2026-11-06/TX-ASC-20261106-001/shard-001_messages-0001-0050.md msg 0010 — "If you want to send information gathering teams or something else, pla"
+End:   TX-ASC-20261106-001 canons/ASCENDANT/transcripts/sessions/2026-11-06/TX-ASC-20261106-001/shard-001_messages-0001-0050.md msg 0050 — "*i give the statement and assessment as myself and place the report on"
+Also: TX-ASC-20261106-002 canons/ASCENDANT/transcripts/sessions/2026-11-06/TX-ASC-20261106-002/shard-001_messages-0001-0118.md msg 0002 — "Those are the words of simulated me, not real me. However I can answer"
+  to: TX-ASC-20261106-002 canons/ASCENDANT/transcripts/sessions/2026-11-06/TX-ASC-20261106-002/shard-001_messages-0001-0118.md msg 0017 — "Teren nodded and returned his attention to the nine cost ledgers.Teren"
+Kind: simulation · Status: completed · Who: Phill, Charlie, Eli, Vi
+Location: Phill's mind (autonomous simulated city)
+Question: How do different operation plans fare in a fully simulated city?
+Result: The staff plan failed (window lost, identity unconfirmed); a simulated Jake succeeded through equipment; Phill's own plan tested assumptions first.
+Tags: #simulation #vhalis #operations
+
+## EXP-ASC-0095 — Causal location swap (paper and egg)
+Start: TX-ASC-20261106-002 canons/ASCENDANT/transcripts/sessions/2026-11-06/TX-ASC-20261106-002/shard-001_messages-0001-0118.md msg 0110 — "The egg state was an inverse condition of my rejected offer ---"
+End:   TX-ASC-20261106-002 canons/ASCENDANT/transcripts/sessions/2026-11-06/TX-ASC-20261106-002/shard-001_messages-0001-0118.md msg 0118 — "You'll just be a tiny Charlie... Probably This is somewhat an unpreced"
+Kind: demonstration · Status: completed · Who: Phill
+Location: Academy
+Question: Can two objects exchange causal location instantly?
+Result: Yes, with no transition (the same principle as Vale's trousers).
+Tags: #causal #swap
+
+## EXP-ASC-0096 — Charlie becomes a phoenix egg
+Start: TX-ASC-20261106-003 canons/ASCENDANT/transcripts/sessions/2026-11-06/TX-ASC-20261106-003/shard-001_messages-0001-0065.md msg 0001 — "Charlie stared at Jake.Charlie: 'Probably.'He let the word hang in the"
+End:   TX-ASC-20261106-003 canons/ASCENDANT/transcripts/sessions/2026-11-06/TX-ASC-20261106-003/shard-001_messages-0001-0065.md msg 0013 — "There was no flash, no ripple of magic, no visible transformation.One"
+Kind: experiment · Status: completed · Who: Jake Thayne (Charlie), Phill, Artemis
+Location: Academy
+Question: Can a person be safely and reversibly turned into an egg?
+Result: Consented terms (reversible, no memories as an egg, regular size afterwards); Artemis keeps him until morning.
+Tags: #transformation #jake #consent
+
+## EXP-ASC-0097 — Villy's True Dragon transformation, tracked
+Start: TX-ASC-20261106-003 canons/ASCENDANT/transcripts/sessions/2026-11-06/TX-ASC-20261106-003/shard-001_messages-0001-0065.md msg 0050 — "Yes i should be able to leave his records intact, even with the causal"
+End:   TX-ASC-20261106-003 canons/ASCENDANT/transcripts/sessions/2026-11-06/TX-ASC-20261106-003/shard-001_messages-0001-0065.md msg 0061 — "Phill took a moment to review the causal sequence he'd committed to me"
+Kind: demonstration · Status: completed · Who: Villy, Phill
+Location: Villy's private chamber, Order of the Malefic Viper
+Question: How does a True Dragon transformation progress state by state?
+Result: Slow, fast, then constrained; Phill tracked each change with all his threads.
+Tags: #villy #transformation #threads
+
+## EXP-ASC-0098 — Token pass-through test (Viridia)
+Start: TX-ASC-20261106-004 canons/ASCENDANT/transcripts/sessions/2026-11-06/TX-ASC-20261106-004/shard-001_messages-0001-0063.md msg 0027 — "just the latter And i would also be fascinated to see what happens if"
+End:   TX-ASC-20261106-004 canons/ASCENDANT/transcripts/sessions/2026-11-06/TX-ASC-20261106-004/shard-001_messages-0001-0063.md msg 0034 — "Viridia looked at Phill.Then at Villy.Then back at Phill.Viridia: 'You"
+Kind: experiment · Status: completed · Who: Phill, Viridia, Villy
+Location: Order of the Malefic Viper
+Question: Does an altered object behave normally for someone not told about it?
+Result: Viridia picked it up normally; pressed to Villy's palm it passed through his hand; then restored.
+Tags: #causal #viridia #villy
+
+## EXP-ASC-0099 — Order wards versus Phill's ward design
+Start: TX-ASC-20261106-005 canons/ASCENDANT/transcripts/sessions/2026-11-06/TX-ASC-20261106-005/shard-001_messages-0001-0074.md msg 0018 — "Why? Your wards are kinda crappy. I literally teleported to this room"
+End:   TX-ASC-20261106-005 canons/ASCENDANT/transcripts/sessions/2026-11-06/TX-ASC-20261106-005/shard-001_messages-0001-0074.md msg 0059 — "Villy accepted the tablet, his attention immediately settling on the d"
+Kind: demonstration · Status: completed · Who: Phill, Viridia, Villy
+Location: Order of the Malefic Viper
+Question: How do the Order's wards hold against Phill, and what would a better ward look like?
+Result: Wards "got out of the way"; his design separates sensing, decision and enforcement with quorum seals and fault breakers; proprietary, shown not transferred.
+Tags: #wards #viridia #order-of-the-malefic-viper
+
+## EXP-ASC-0100 — Blessing-freeze hypothesis (suppressing a Chosen connection)
+Source export: Last_Scene_Summary_2026-09-29T10-52-18-780Z.json — LSS-013 turns 413–440 (history/Last_Scene_Summary_History.md); not yet packaged
+Kind: proposal · Status: proposed · Who: Phill and those present (see LSS-013)
+Location: Post-Meira study gathering
+Question: If he can freeze a Soulbound-item relationship, could he temporarily suppress a Blessing/Chosen connection so the System reads him as having no active Chosen?
+Result: A research hypothesis; Phill asked for research rather than declaring it proven. Not tested; the export does not show it working.
+Tags: #blessing #chosen #desolation #hypothesis
+Source: Source: Last_Scene_Summary_2026-09-29T10-52-18-780Z.json, turns 423–432 (LSS-013 in history/Last_Scene_Summary_History.md). The JSON is not in the repo yet; add it as a transcript package to give exact message locators.
+
+## EXP-ASC-0101 — Shield and counterforce iteration with Valdemar
+Source export: Last_Scene_Summary_2026-09-29T10-52-18-780Z.json — LSS-013 turns 413–440 (history/Last_Scene_Summary_History.md); not yet packaged
+Kind: ability-test · Status: completed · Who: Phill, Valdemar
+Location: Post-Meira study gathering
+Question: Can defensive constructs be iterated against counterforce?
+Result: Phill demonstrated iterative defence and counterforce ideas with Valdemar.
+Tags: #valdemar #shield #defence
+Source: Same source as the Blessing-freeze entry; exact span not yet located.
+
+## EXP-ASC-0102 — Independent review of other Chosen candidates (proposed)
+Source export: Last_Scene_Summary_2026-09-29T10-52-18-780Z.json — LSS-013 turns 413–440 (history/Last_Scene_Summary_History.md); not yet packaged
+Kind: proposal · Status: proposed · Who: Phill and those present (see LSS-013)
+Location: Post-Meira study gathering
+Question: Should candidates for Chosen status be reviewed independently?
+Result: Phill pushed for independent review; no process established.
+Tags: #chosen #review #proposal
+Source: Same source as the Blessing-freeze entry.
+
+## EXP-ASC-0103 — Compression-threshold severance hug
+Start: TX-ASC-20261107-003 canons/ASCENDANT/transcripts/sessions/2026-11-07/TX-ASC-20261107-003/shard-001_messages-0001-0106.md msg 0014 — "You definitely talk more than any statue I've ever met... Though I'd l"
+End:   TX-ASC-20261107-003 canons/ASCENDANT/transcripts/sessions/2026-11-07/TX-ASC-20261107-003/shard-001_messages-0001-0106.md msg 0021 — "Umbra looked at his smile, then down at her arms.Vi: 'Attempting?'One "
+Kind: ability-test · Status: completed · Who: Phill, Umbra
+Location: Umbra's Shadow Realm (private chamber)
+Question: Can he keep the feel of being hugged while removing a Primordial's crushing force?
+Result: He severed `Umbra's force on him → compression` above a firm-hug threshold; she squeezed up to combat-level force and he felt only a firm hug.
+Tags: #severance #umbra #consent #force
+
+## EXP-ASC-0104 — Reaction-force loop hug
+Start: TX-ASC-20261107-003 canons/ASCENDANT/transcripts/sessions/2026-11-07/TX-ASC-20261107-003/shard-001_messages-0001-0106.md msg 0022 — "Hang on... I have another experiment you might enjoy"
+End:   TX-ASC-20261107-003 canons/ASCENDANT/transcripts/sessions/2026-11-07/TX-ASC-20261107-003/shard-001_messages-0001-0106.md msg 0035 — "((Found it. The exact scene is in Last_Scene_Summary_2026-09-29T10-52-"
+Kind: ability-test · Status: completed · Who: Phill, Umbra
+Location: Umbra's Shadow Realm
+Question: How does his reaction-force loop feel used as a hug against a Primordial?
+Result: Her own resistance fed each loop, so the hug kept growing; she had to make a genuine effort; he stopped instantly at her signal. Same technique as the Valdemar shield demonstration. Related: EXP-ASC-0101.
+Tags: #force #redirection #umbra #valdemar
+
+## EXP-ASC-0105 — Sensation buffer touch
+Start: TX-ASC-20261107-003 canons/ASCENDANT/transcripts/sessions/2026-11-07/TX-ASC-20261107-003/shard-001_messages-0001-0106.md msg 0040 — "I was considering that if I effectively detached the event and subsequ"
+End:   TX-ASC-20261107-003 canons/ASCENDANT/transcripts/sessions/2026-11-07/TX-ASC-20261107-003/shard-001_messages-0001-0106.md msg 0047 — "Umbra watched his smile, then returned it with one of her own.Vi: 'Now"
+Kind: experiment · Status: completed · Who: Phill, Umbra
+Location: Umbra's Shadow Realm
+Question: Can a sensation be caught in a causal buffer and released later, stronger?
+Result: A light touch felt normal, then released seconds later as much richer and more intense with no change in contact (water-into-jug analogy).
+Tags: #sensation #causal #umbra #consent
+
+## EXP-ASC-0106 — Accumulated-pleasure buffering (proposed)
+Start: TX-ASC-20261107-003 canons/ASCENDANT/transcripts/sessions/2026-11-07/TX-ASC-20261107-003/shard-001_messages-0001-0106.md msg 0036 — "There are other things I've considered regarding romance, but I've bee"
+End:   TX-ASC-20261107-003 canons/ASCENDANT/transcripts/sessions/2026-11-07/TX-ASC-20261107-003/shard-001_messages-0001-0106.md msg 0053 — "Umbra regarded his grin for a moment.Then her own smile slowly widened"
+Kind: proposal · Status: proposed · Who: Phill, Umbra
+Location: Umbra's Shadow Realm
+Question: Could he hold back and accumulate sensation for her, released gradually, overwhelmingly or at random moments?
+Result: Proposed with consent design (gradual until she says enough, safeguards for an overwhelming version, random small releases); Umbra interested with conditions; not done.
+Tags: #sensation #intimacy #proposal #consent
+
+## EXP-ASC-0107 — Duck form: severance from Umbra with explicit restorations
+Start: TX-ASC-20261107-003 canons/ASCENDANT/transcripts/sessions/2026-11-07/TX-ASC-20261107-003/shard-001_messages-0001-0106.md msg 0078 — "Quack *I flap* *I then make the same change to causality that I did ag"
+End:   TX-ASC-20261107-003 canons/ASCENDANT/transcripts/sessions/2026-11-07/TX-ASC-20261107-003/shard-001_messages-0001-0106.md msg 0084 — "*happy quack*"
+Kind: experiment · Status: completed · Who: Phill (as a duck), Umbra, later Caleb
+Location: Umbra's Shadow Realm → Caleb's room 219
+Question: Can he exclude one person's influence on him entirely, then restore only chosen interactions?
+Result: Defaulted to no connection; he restored sound, then the interactions he classes as affectionate (hugs yes, throwing no); others unaffected; classifications are fixed and explicit, not judged live (`-004` 0001–0002).
+Tags: #severance #duck #umbra #caleb #consent
+
+## EXP-ASC-0108 — Quack-only lecture on intent and explicit meaning
+Start: TX-ASC-20261107-004 canons/ASCENDANT/transcripts/sessions/2026-11-07/TX-ASC-20261107-004/shard-001_messages-0001-0090.md msg 0032 — "*I look the trainee in the eyes with all the seriousness a duck can mu"
+End:   TX-ASC-20261107-004 canons/ASCENDANT/transcripts/sessions/2026-11-07/TX-ASC-20261107-004/shard-001_messages-0001-0090.md msg 0067 — "The trainee's face lit up.Trainee: 'Goodbye, Professor!'They returned "
+Kind: demonstration · Status: completed · Who: Phill (as "the Professor"), a trainee, Umbra, Caleb
+Location: Academy residence corridor
+Question: Can a lesson on intent vs explicit meaning and the limits of spoken language be taught with no shared words?
+Result: The trainee reconstructed the lesson from demonstrations and agreed signals ("consent to one thing isn't consent to everything") and wants another. Stray contamination messages inside this span (0042–0057) are ignored.
+Tags: #teaching #communication #duck #consent
+
+## EXP-ASC-0109 — Duck chess versus the strategy club
+Start: TX-ASC-20261107-004 canons/ASCENDANT/transcripts/sessions/2026-11-07/TX-ASC-20261107-004/shard-001_messages-0001-0090.md msg 0080 — "-umbra, caleb: common room. I want to beat some trainees at chess"
+End:   TX-ASC-20261107-005 canons/ASCENDANT/transcripts/sessions/2026-11-07/TX-ASC-20261107-005/shard-001_messages-0001-0039.md msg 0017 — "Umbra's expression melted as Phill nuzzled against her.Vi: 'Oh, sweeth"
+Kind: demonstration · Status: completed · Who: Phill (duck), four trainees incl. the strategy club's senior trainee, Umbra, Caleb
+Location: Academy common room
+Question: How does 2,048-thread analysis play against Academy players?
+Result: Beat three trainees, solved the senior trainee's endgame study, then beat her; agreed to teach the club.
+Tags: #chess #threads #duck #strategy-club
+
+## EXP-ASC-0110 — Causal puppet "Jake" at the chessboard
+Start: TX-ASC-20261107-005 canons/ASCENDANT/transcripts/sessions/2026-11-07/TX-ASC-20261107-005/shard-001_messages-0001-0039.md msg 0024 — "-umbra, caleb: I'll explain when I'm human ((design and run a series o"
+End:   TX-ASC-20261107-005 canons/ASCENDANT/transcripts/sessions/2026-11-07/TX-ASC-20261107-005/shard-001_messages-0001-0039.md msg 0039 — "The senior trainee's expression brightened immediately.Senior Trainee:"
+Kind: demonstration · Status: completed · Who: Phill (duck, operating), puppet Jake, the senior trainee, Umbra, Caleb
+Location: Academy common room
+Question: Can a fully causally consistent illusion of his human self (door, sight, sound, weight, shadows, touch) play chess and shake hands?
+Result: Nobody noticed. The puppet played and the handshake redirected her own grip force back to her. The analysis continues at the export end.
+Tags: #causal #illusion #chess #duck
+
+## EXP-ASC-0111 — The Second Jug: pleasure buffer handed over through an interface
+Start: TX-ASC-20261108-001 canons/ASCENDANT/transcripts/sessions/2026-11-08/TX-ASC-20261108-001/shard-002_messages-0100-0176.md msg 0114 — "It does seem like a good use *I smile, falling into a steady rhythm, o"
+End:   TX-ASC-20261108-001 canons/ASCENDANT/transcripts/sessions/2026-11-08/TX-ASC-20261108-001/shard-002_messages-0100-0176.md msg 0133 — "As their kiss deepened, Vi's hand slid to the back of Phill's neck, ho"
+Kind: experiment · Status: completed · Who: Phill, Umbra
+Location: Room 217, Academy residence (private)
+Question: Can the agreed sensation buffer be given to Umbra to control directly?
+Result: He built the loop and gave her an [Interface Without Assimilation] to it; she set the level herself and named the pool "the Second Jug". Private details are not recorded (`00j`). Related: EXP-ASC-0105, EXP-ASC-0106.
+Tags: #sensation #interface #umbra #consent
+
+## EXP-ASC-0112 — De-egging Jake Thayne by causal surgery
+Start: TX-ASC-20261108-001 canons/ASCENDANT/transcripts/sessions/2026-11-08/TX-ASC-20261108-001/shard-002_messages-0100-0176.md msg 0156 — "*I carefully look at the connections that had been formed during his t"
+End:   TX-ASC-20261108-001 canons/ASCENDANT/transcripts/sessions/2026-11-08/TX-ASC-20261108-001/shard-002_messages-0100-0176.md msg 0159 — "The final cuts were precise.One by one, the dependencies requiring Jak"
+Kind: experiment · Status: completed · Who: Phill, Jake Thayne, Artemis, Villy (observing)
+Location: Artemis's Divine Realm house
+Question: Can the egg state be removed while keeping its history and Jake's identity intact?
+Result: He severed only the dependencies keeping the egg state active; the transformation's history stays in Jake's Records; the preserved embodiment became active; Villy's bond resolved normally; no title shown. Related: EXP-ASC-0096.
+Tags: #causal #identity #jake #villy #artemis
+
+## EXP-ASC-0113 — Delegated shadow control for Bram
+Start: TX-ASC-20261108-002 canons/ASCENDANT/transcripts/sessions/2026-11-08/TX-ASC-20261108-002/shard-001_messages-0001-0128.md msg 0030 — "Sure thing Bram, that's fine. Each one can independently follow instru"
+End:   TX-ASC-20261108-002 canons/ASCENDANT/transcripts/sessions/2026-11-08/TX-ASC-20261108-002/shard-001_messages-0001-0128.md msg 0037 — "Bram followed the disconnected shadow with his eyes as it resumed work"
+Kind: demonstration · Status: completed · Who: Phill, Bram, Mara
+Location: Academy main kitchen
+Question: Can someone else command Phill's shadows without access to Phill?
+Result: Through [Interface Without Assimilation] Bram commands 4 persistent shadows, can dismiss or disconnect them (Phill reconnects), and has no contact with Phill; the shadows flag his mistakes.
+Tags: #interface #shadows #kitchen #bram
+
+## EXP-ASC-0114 — Professor Phill Quack causal illusion at breakfast
+Start: TX-ASC-20261108-002 canons/ASCENDANT/transcripts/sessions/2026-11-08/TX-ASC-20261108-002/shard-001_messages-0001-0128.md msg 0114 — "*I decide to flex my cognitive muscles again and build a professor Phi"
+End:   TX-ASC-20261108-002 canons/ASCENDANT/transcripts/sessions/2026-11-08/TX-ASC-20261108-002/shard-001_messages-0001-0128.md msg 0124 — "*I wait until Charlie is back at the table* You alright mate? *I make "
+Kind: demonstration · Status: completed · Who: Phill (operating), Charlie, strategy-club trainee
+Location: Academy dining hall
+Question: Can he run the duck as an illusion in public while eating as Jake?
+Result: The duck waddled in, ate, nodded to Charlie, shook his hand with a wing, declined a money bet and agreed a chess match; nobody suspected. Related: EXP-ASC-0110.
+Tags: #causal #illusion #duck
+
+## EXP-ASC-0115 — Court Etiquette paired role exercises
+Start: TX-ASC-20261108-003 canons/ASCENDANT/transcripts/sessions/2026-11-08/TX-ASC-20261108-003/shard-001_messages-0001-0055.md msg 0022 — "I want Eli *I grin* I want to see what happens when you and Charlie ar"
+End:   TX-ASC-20261108-004 canons/ASCENDANT/transcripts/sessions/2026-11-08/TX-ASC-20261108-004/shard-001_messages-0001-0059.md msg 0016 — "Vi stares at the back of Phill's head.Her mouth opens slightly.Closes."
+Kind: assessment · Status: completed · Who: Phill, Eli, Vi, Charlie; Instructor Maerith
+Location: Court Etiquette classroom
+Question: How do trainees handle authority, audits and orders in role?
+Result: Auditor scenario, cornering an unreasonable superior, refusing an unauthorised order while reporting the restriction; Vi hooked by a ward-breaking question Phill had already solved.
+Tags: #etiquette #authority #audit #maerith
+
+## EXP-ASC-0116 — Diplomatic reception confidential exercise
+Start: TX-ASC-20261108-004 canons/ASCENDANT/transcripts/sessions/2026-11-08/TX-ASC-20261108-004/shard-001_messages-0001-0059.md msg 0017 — "Yes darling *I smile and go collect my instructions*"
+End:   TX-ASC-20261108-005 canons/ASCENDANT/transcripts/sessions/2026-11-08/TX-ASC-20261108-005/shard-001_messages-0001-0070.md msg 0037 — "Vi looks down at the post-it.Then up at Phill.For a moment, her expres"
+Kind: simulation · Status: completed · Who: Phill (Deputy Diplomatic Liaison), Vi, Charlie, Eli; exercise roles Lady Serane, Lady Maris, Envoy Halren
+Location: Court Etiquette classroom (simulated reception)
+Question: Can trainees pursue confidential objectives at a formal reception without causing an incident?
+Result: Phill surfaced and routed the delegation's grievance to a formal consultation; Charlie's concealed-compartment sculpture was moved to a separate unveiling after inspection; debrief with Maerith.
+Tags: #diplomacy #etiquette #simulation
+
+## EXP-ASC-0117 — Causal replay of a cheek-lick sensation
+Start: TX-ASC-20261108-005 canons/ASCENDANT/transcripts/sessions/2026-11-08/TX-ASC-20261108-005/shard-001_messages-0001-0070.md msg 0046 — "*as marrow turns around, I lean over to vi, and lick her cheek quickly"
+End:   TX-ASC-20261108-005 canons/ASCENDANT/transcripts/sessions/2026-11-08/TX-ASC-20261108-005/shard-001_messages-0001-0070.md msg 0052 — "*i write on the back: 'Cease fire accepted' and pass it back*"
+Kind: experiment · Status: completed · Who: Phill, Vi
+Location: COS-060 classroom
+Question: Can a felt sensation be cloned and replayed later without contact?
+Result: He replayed the sensation twice after Marrow turned away; Vi called a ceasefire at three. Related: EXP-ASC-0105.
+Tags: #sensation #causal #prank #umbra
+
+## EXP-ASC-0118 — Vex Act-As spoof and admin audit
+Start: TX-ASC-20261108-006 canons/ASCENDANT/transcripts/sessions/2026-11-08/TX-ASC-20261108-006/shard-001_messages-0001-0063.md msg 0012 — "*i open up my Vex admin panel and, without anyone being able to see wh"
+End:   TX-ASC-20261108-006 canons/ASCENDANT/transcripts/sessions/2026-11-08/TX-ASC-20261108-006/shard-001_messages-0001-0063.md msg 0045 — "Charlie listens, and some of the mischief leaves his expression.Charli"
+Kind: demonstration · Status: completed · Who: Phill, Charlie, Seris Veyra
+Location: Academy dining hall / Vex
+Question: What does an admin Act-As message look like to users and in the logs?
+Result: Charlie's history showed the @everyone message; the admin log records it as an Act-As by Phill; logs can't be deleted, redaction needs two admins to reverse; Seris given the Auditor role and requesting a domain handover.
+Tags: #vex #admin #audit #seris
+
+## EXP-ASC-0119 — Training-ward analysis on the orientation walk
+Start: TX-ASC-20261108-006 canons/ASCENDANT/transcripts/sessions/2026-11-08/TX-ASC-20261108-006/shard-001_messages-0001-0063.md msg 0056 — "Can I break it?"
+End:   TX-ASC-20261108-007 canons/ASCENDANT/transcripts/sessions/2026-11-08/TX-ASC-20261108-007/shard-001_messages-0001-0017.md msg 0016 — "*The guide considered that, his expression easing from alarm into professional interest.*"
+Kind: assessment · Status: partial · Who: Phill, the orientation guide, Charlie, Vi, Eli
+Location: Academy training containment wards
+Question: How robust are the Academy's training containment wards, and how might interference alter the mana flow?
+Result: Phill identifies roughly ten vulnerabilities, ~300 repair pulses/second and containment failure before anchor damage. He predicts that a conductive rod could carry a dangerous discharge, or a conductive block could accumulate energy; those are untested hypotheses, not observed failures. Misoriented sigils produce recirculating eddies and possible overload at a chest-height junction; he identifies seven suspect configurations and proposes a minimal, non-destructive tracer. No destructive or overload test is performed. The tracer demonstration follows in EXP-ASC-0121. Related: EXP-ASC-0099.
+Tags: #wards #academy #analysis #sigils #mana-flow
+
+## EXP-ASC-0120 — Vex emergency "arrive regardless" delivery (proposed)
+Start: TX-ASC-20261108-006 canons/ASCENDANT/transcripts/sessions/2026-11-08/TX-ASC-20261108-006/shard-001_messages-0001-0063.md msg 0052 — "Vex can only exist because of me. It would outlive me, and isn't depen"
+End:   TX-ASC-20261108-006 canons/ASCENDANT/transcripts/sessions/2026-11-08/TX-ASC-20261108-006/shard-001_messages-0001-0063.md msg 0055 — "Vi's expression brightens immediately.Vi: 'Oh, now that's interesting."
+Kind: proposal · Status: proposed · Who: Phill, Umbra
+Location: Academy (walking to the orientation)
+Question: Could Vex messages be forced through to an unconscious or trapped operative?
+Result: An optional emergency mode is proposed; Umbra prefers opt-in; not built.
+Tags: #vex #proposal #court
+
+## EXP-ASC-0121 — Red mana-thread tracer reveals seven ward eddies
+Start: TX-ASC-20261108-007 canons/ASCENDANT/transcripts/sessions/2026-11-08/TX-ASC-20261108-007/shard-001_messages-0001-0017.md msg 0017 — "*i create a mana thread and manipulate one of its relational connections to make it appear red"
+End:   TX-ASC-20261108-008 canons/ASCENDANT/transcripts/sessions/2026-11-08/TX-ASC-20261108-008/shard-001_messages-0001-0015.md msg 0014 — "*As Jake withdrew the thread, the red colour drained away from the ward."
+Kind: demonstration · Status: completed · Who: Phill (Jake), the orientation guide, Vi (Umbra), Charlie (Jake Thayne), Eli (Caleb Thayne), warding instructor
+Location: Court of Shadows Academy, containment-ward doorway
+Question: Can a tiny, non-loading visual tracer verify Phill's predicted mana-flow eddies without stress-testing the ward?
+Result: The red tracer follows the existing current and visibly reveals seven circulating eddies, including one across the identified chest-height sigil. A warding instructor confirms the circulation anomaly warrants a safety inspection, not that a hypothesised explosion has been experimentally proven. The room is closed and related wards will be examined. Phill maintains and then withdraws the tracer without damage.
+Related: EXP-ASC-0119
+Tags: #ward-tracer #mana-flow #academy #sigils #safety #demonstration
+
+## EXP-ASC-0122 — Observation-gallery infiltration and reflective sightline
+Start: TX-ASC-20261108-009 canons/ASCENDANT/transcripts/sessions/2026-11-08/TX-ASC-20261108-009/shard-001_messages-0001-0019.md msg 0010 — "*The guide led them through a set of double doors and onto a gallery"
+End:   TX-ASC-20261108-009 canons/ASCENDANT/transcripts/sessions/2026-11-08/TX-ASC-20261108-009/shard-001_messages-0001-0019.md msg 0010 — "*The guide led them through a set of double doors and onto a gallery"
+Kind: assessment · Status: completed · Who: Academy infiltration trainee, two guarding trainees, supervising instructor; observed by Phill, Vi, Charlie, Eli and the guide
+Location: Court of Shadows Academy, observation gallery and mock corridor below
+Question: Could a trainee cross a two-guard mock corridor unseen?
+Result: A trainee avoided direct guard sightlines but was noticed through a polished reflective panel in the second guard's view; the instructor halted the attempt. The orientation group observed and discussed how guards can see through indirect sightlines.
+Tags: #academy #infiltration #training #reflections #observation
+
+## EXP-ASC-0123 — Second corridor attempt: detection and successful extraction
+Start: TX-ASC-20261108-010 canons/ASCENDANT/transcripts/sessions/2026-11-08/TX-ASC-20261108-010/shard-001_messages-0001-0015.md msg 0010 — "*The trainee began again from the marked entrance."
+End:   TX-ASC-20261108-010 canons/ASCENDANT/transcripts/sessions/2026-11-08/TX-ASC-20261108-010/shard-001_messages-0001-0015.md msg 0012 — "*The second guard acknowledged the signal with an almost imperceptible nod"
+Kind: assessment · Status: completed · Who: unnamed Academy infiltrating trainee, two guarding trainees, supervising instructor; observed by Phill, Vi, Charlie, Eli and guide
+Location: Court of Shadows Academy, gallery mock corridor
+Question: Can the trainee reach the objective without detection after her earlier reflective sightline failure?
+Result: She uses the panel for indirect observation, but guards signal and move to intercept; after noticing a shadow that reveals the trap, she abandons the objective and escapes. Instructor rules "Objective failed. Detection occurred. Extraction successful" and praises her decision not to fight a compromised position.
+Related: EXP-ASC-0122
+Tags: #academy #infiltration #stealth #observation #extraction #training
+
+## EXP-ASC-0124 — Phill's timed-window, noncombat stealth assessment
+Start: TX-ASC-20261108-011 canons/ASCENDANT/transcripts/sessions/2026-11-08/TX-ASC-20261108-011/shard-001_messages-0001-0015.md msg 0005 — "*i shadow step to the training floor*"
+End:   TX-ASC-20261108-012 canons/ASCENDANT/transcripts/sessions/2026-11-08/TX-ASC-20261108-012/shard-001_messages-0001-0015.md msg 0004 — "*The instructor listened without interrupting."
+Kind: assessment · Status: completed · Who: Phill (Jake cover), two guarding trainees, supervising instructor; Vi (Umbra), Charlie, Eli watching
+Location: Court of Shadows Academy, mock corridor and objective room
+Question: Can Phill cross the route undetected and without engaging guards, while his learned hunting/combat habits remain restricted?
+Result: Phill takes a legitimate start, observes patrol timing, reflections, noise and shadow with his independent cognitive threads, and traverses the course by condition-based movement windows. A guard's sleeve adjustment changes the patrol synchronisation; he rejects a tempting uncertain crossing and waits for stronger evidence. He reaches the marker undetected, with no guard engagement; instructor explicitly confirms success and praises patience. Shadow step was used only to reach the staging floor, not to bypass the assessment.
+Related: EXP-ASC-0122, EXP-ASC-0123
+Tags: #academy #phill #stealth #cognitive-threads #patience #assessment
+
+## EXP-ASC-0125 — Umbra's controlled-diversion stealth assessment
+Start: TX-ASC-20261108-012 canons/ASCENDANT/transcripts/sessions/2026-11-08/TX-ASC-20261108-012/shard-001_messages-0001-0015.md msg 0006 — "*Vi accepted the kiss, then gave Jake a slow, sidelong look."
+End:   TX-ASC-20261108-012 canons/ASCENDANT/transcripts/sessions/2026-11-08/TX-ASC-20261108-012/shard-001_messages-0001-0015.md msg 0014 — "*Vi watched the gesture from below."
+Kind: assessment · Status: completed · Who: Umbra (Vi cover), two guarding trainees, supervising instructor; Phill, Charlie and Eli watching
+Location: Court of Shadows Academy, mock corridor and objective room
+Question: Can Umbra reach the objective unseen, using a different route from Phill's?
+Result: Umbra stays off the reflective sightline, turns the guards' mutual line-of-sight checks into a controllable distraction with a faint tap, and crosses when one guard checks on the other. She spots a dragging door via a scrape, relieves the hinge pressure and enters silently. Instructor confirms undetected success, no guard engagement.
+Related: EXP-ASC-0124
+Tags: #academy #umbra #stealth #misdirection #hinge #assessment
+
+## EXP-ASC-0126 — Charlie's first Academy stealth-corridor attempt
+Start: TX-ASC-20261108-013 canons/ASCENDANT/transcripts/sessions/2026-11-08/TX-ASC-20261108-013/shard-001_messages-0001-0019.md msg 0008 — "*Vi accepted the kiss with a pleased little hum."
+End:   TX-ASC-20261108-013 canons/ASCENDANT/transcripts/sessions/2026-11-08/TX-ASC-20261108-013/shard-001_messages-0001-0019.md msg 0012 — "*Charlie moved quickly towards the left-hand crates."
+Kind: assessment · Status: completed · Who: Charlie (Jake Thayne cover), two guarding trainees, floor instructor; watched by Phill (Jake), Vi (Umbra), Eli (Caleb)
+Location: Court of Shadows Academy, gallery mock-corridor stealth course
+Question: Can Charlie enter undetected without his usual trained movement instincts or muscle memory?
+Result: Charlie finds plausible cover but produces a heel click on weight transfer and misses the polished panel's reflected sightline. Guard identifies him and instructor declares detection. He successfully tries a quieter practice step afterwards and requests future practice. No guard engagement; no combat result.
+Related: EXP-ASC-0122, EXP-ASC-0124
+Tags: #charlie #jake-thayne #academy #stealth #detected #movement-restriction
+
+## EXP-ASC-0127 — Eli's first Academy stealth-corridor attempt
+Start: TX-ASC-20261108-013 canons/ASCENDANT/transcripts/sessions/2026-11-08/TX-ASC-20261108-013/shard-001_messages-0001-0019.md msg 0014 — "*Vi tilted her head into the kiss, a soft smile touching her lips."
+End:   TX-ASC-20261108-013 canons/ASCENDANT/transcripts/sessions/2026-11-08/TX-ASC-20261108-013/shard-001_messages-0001-0019.md msg 0016 — "*Charlie glanced sideways at Jake."
+Kind: assessment · Status: completed · Who: Eli (Caleb Thayne cover), two guarding trainees, floor instructor; watched by Phill (Jake), Vi (Umbra), Charlie (Jake Thayne)
+Location: Court of Shadows Academy, gallery mock-corridor stealth course
+Question: Can Eli enter undetected after observing Charlie's failure, with habitual trained movement sealed?
+Result: Eli chooses a more careful route and keeps his steps quiet but divides attention poorly between detailed foot control and the guards' changing patrol. A guard stops while Eli follows behind him, forcing an awkward stop and knock against a partition; guards flank and detect him. Instructor praises the route planning but rules detection. He wishes to practise more.
+Related: EXP-ASC-0126, EXP-ASC-0124, EXP-ASC-0125
+Tags: #eli #caleb #academy #stealth #detected #movement-restriction
+
+## EXP-ASC-0128 — First-target archery wager in the Ranged Court
+Start: TX-ASC-20261108-014 canons/ASCENDANT/transcripts/sessions/2026-11-08/TX-ASC-20261108-014/shard-001_messages-0001-0015.md msg 0007 — "Bet you 1 million I hit the target first"
+End:   TX-ASC-20261108-015 canons/ASCENDANT/transcripts/sessions/2026-11-08/TX-ASC-20261108-015/shard-001_messages-0001-0015.md msg 0015 — "It's all physics"
+Kind: assessment · Status: completed · Who: Phill (Jake cover), Charlie (Jake Thayne), ranged instructor; Vi and Eli observing
+Location: Court of Shadows Academy, Ranged Court, fifteen-metre shooting lanes
+Question: Which of the two inexperienced/restricted trainees will be first to hit a stationary marked target using identical supervised training bows?
+Result: A 1,000,000-credit wager is accepted, and instructor authorises a first marked-target hit challenge. Both receive matching reinforced bows after beginner bows prove inappropriately light for their Strength. Phill consciously reconstructs archery fundamentals from remembered lessons, uses split-finger draw and careful elevation; his first shot strikes the target's upper-left marked area. Charlie's first shot goes right of the target. **Phill wins the wager**; payment is not captured. Release mechanics remain imperfect; no formal System skill is gained.
+Tags: #archery #academy #phill #charlie #wager #training #first-shot #conscious-technique
+
+## EXP-ASC-0129 — Bow release, nocking geometry and sling trials
+Start: TX-ASC-20261108-016 canons/ASCENDANT/transcripts/sessions/2026-11-08/TX-ASC-20261108-016/shard-001_messages-0001-0015.md msg 0003 — "Absolutely, I'm happy to keep going until my body catches up with my brain"
+End:   TX-ASC-20261108-016 canons/ASCENDANT/transcripts/sessions/2026-11-08/TX-ASC-20261108-016/shard-001_messages-0001-0015.md msg 0014 — "*Charlie looked across from his lane."
+Kind: experiment · Status: completed · Who: Phill (Jake cover), ranged instructor; Charlie (Jake Thayne) practising alongside, Vi and Eli watching
+Location: Court of Shadows Academy Ranged Court, fifteen-metre stationary targets
+Question: Can careful changes to release synchronisation, nocking point and bow-hand follow-through improve accuracy and grouping when learned movement is sealed?
+Result: A more even finger release reduces visible arrow disturbance; shifting to the marked nocking point brings impacts lower; relaxing the bow hand changes leftward bias but catching the grip risks torque. A finger sling allows continuous release and an inner-ring strike about one centimetre left of bullseye. Later repetition grows more fluid. Instructor notes these observations are suggestive, not a controlled proof of one isolated causal factor.
+Related: EXP-ASC-0128, EXP-ASC-0130
+Tags: #archery #phill #academy #nocking #release #finger-sling #experimentation
+
+## EXP-ASC-0130 — Fresh motor learning despite sealed prior archery habits
+Start: TX-ASC-20261108-016 canons/ASCENDANT/transcripts/sessions/2026-11-08/TX-ASC-20261108-016/shard-001_messages-0001-0015.md msg 0015 — "Okay..."
+End:   TX-ASC-20261108-017 canons/ASCENDANT/transcripts/sessions/2026-11-08/TX-ASC-20261108-017/shard-001_messages-0001-0015.md msg 0012 — "*Charlie glanced over, looking genuinely pleased by the encouragement."
+Kind: assessment · Status: completed · Who: Phill (Jake cover), Charlie (Jake Thayne), ranged instructor; Vi (Umbra) and Eli (Caleb) watching
+Location: Court of Shadows Academy Ranged Court, fifteen-metre stationary targets
+Question: Can trainees build a repeatable new physical shooting pattern while their earlier trained instincts and muscle memory remain sealed?
+Result: Phill retains strength and baseline coordination, allowing freshly repeated movements to become fluid without restoring old skills. A deliberate contraction/relaxation experiment first destabilises his draw, then correction of necessary back tension yields near-centre arrows; four later arrows cluster tightly near bullseye, while the instructor cautions against overclaiming the cause. Charlie independently improves his alignment and lands his second of a predicted pair inside the inner scoring ring. Both demonstrate practice-based progress, with no System skill or returned old muscle memory.
+Related: EXP-ASC-0128, EXP-ASC-0129
+Tags: #archery #academy #motor-learning #skill-seal #phill #charlie #assessment
+
+## EXP-ASC-0131 — Blue orb ward-frequency drift proposal, untested
+Start: TX-ASC-20261108-018 canons/ASCENDANT/transcripts/sessions/2026-11-08/TX-ASC-20261108-018/shard-001_messages-0001-0015.md msg 0013 — "*I grin at her*"
+End:   TX-ASC-20261108-019 canons/ASCENDANT/transcripts/sessions/2026-11-08/TX-ASC-20261108-019/shard-001_messages-0001-0015.md msg 0004 — "*Vi's smile changed."
+Kind: proposal · Status: proposed / not tested on page · Who: Phill (Jake cover), Vi (Umbra), Eli, Charlie, Academy guide
+Location: Academy tour walkway near Ranged Court
+Question: Could an unattended small orb gradually change the accepted frequency of a single-layer non-modulating ward without triggering normal security indications?
+Result: Phill displays the physical orb and describes a roughly five-minute frequency-drift method; asserts it would apply to about 80% of wards but explicitly has not tried it against Court wards. Vi warns that coverage and reliability are unverified; recommends controlled trials, failure-condition analysis and possibly authorising a training-ward demonstration. No ward is contacted, tested, bypassed or retuned in this transcript. Vi returns orb to Phill in TX-ASC-20261108-019 msg 0006.
+Related: EXP-ASC-0119, EXP-ASC-0121
+Tags: #ward #mana-frequency #proposal #phill #prototype #untested #academy
+
+## EXP-ASC-0132 — Harmless red-button beeping cube demonstration
+Start: TX-ASC-20261108-019 canons/ASCENDANT/transcripts/sessions/2026-11-08/TX-ASC-20261108-019/shard-001_messages-0001-0015.md msg 0007 — "Absolutely, I'd love to watch"
+End:   TX-ASC-20261108-022 canons/ASCENDANT/transcripts/sessions/2026-11-08/TX-ASC-20261108-022/shard-001_messages-0001-0013.md msg 0012 — "*Vi regarded Jake's innocent smile with profound suspicion."
+Kind: demonstration · Status: completed · Who: Phill (giver/owner), Vi (Umbra; presses button), Charlie, Eli, Academy guide nearby
+Location: Academy practical observation gallery and subsequent corridor walk
+Question: What does the harmless red-button metal cube do, especially on the twelfth press?
+Result: Repeated presses initially produce only audible beeps. Phill's explicit owner OOC at TX-ASC-20261108-022 msg 0011 establishes that **the twelfth press boops instead of beeping**; in msg 0012 the twelfth press audibly goes "Boop!", and a subsequent press returns to "Beep!". No dangerous, explosive, or covert side effect is displayed. Vi laughs, retains the cube, and promises a playful response. Her caution about receiving *genuinely* dangerous items without disclosed risk is a relationship boundary, not a property of this cube.
+Tags: #prank #beep #boop #cube #umbra #phill #item-demo #academy
+
+## EXP-ASC-0133 — Observation assessment: second-year infiltration team's unplanned patrol
+Start: TX-ASC-20261108-019 canons/ASCENDANT/transcripts/sessions/2026-11-08/TX-ASC-20261108-019/shard-001_messages-0001-0015.md msg 0008 — "*Vi accepted the little metal cube automatically"
+End:   TX-ASC-20261108-020 canons/ASCENDANT/transcripts/sessions/2026-11-08/TX-ASC-20261108-020/shard-001_messages-0001-0011.md msg 0002 — "*The guide blinked, then laughed."
+Kind: assessment · Status: completed — failed objective / cover compromised · Who: unnamed three-person second-year infiltration team, training guards/control, Academy guide; Phill, Vi, Charlie and Eli observe
+Location: Court of Shadows Academy practical observation gallery, simulated administrative complex
+Question: Can the trainee team retrieve a document without exposing involvement after instructors deliberately change a patrol?
+Result: An unexpected guard sees one trainee, who improvises an incorrect records-office explanation. Security verification exposes the cover story and extra patrols deploy. When two team members try withdrawing, officers stop and challenge them; Exercise Control announces "**Scenario terminated. Objective incomplete. Operational cover compromised.**" The third member remains near the service entrance. No real injury or completed document retrieval. The team enters debrief afterwards. TX-ASC-20261108-021 msgs 0001–0002 repeat the same outcome (not a separate assessment).
+Related: EXP-ASC-0134
+Tags: #academy #infiltration #observation #assessment #cover-story #contingency #failed
+
+## EXP-ASC-0134 — Second-year infiltration-team debrief and contingency assessment
+Start: TX-ASC-20261108-020 canons/ASCENDANT/transcripts/sessions/2026-11-08/TX-ASC-20261108-020/shard-001_messages-0001-0011.md msg 0003 — "I ask them to explain what happened"
+End:   TX-ASC-20261108-022 canons/ASCENDANT/transcripts/sessions/2026-11-08/TX-ASC-20261108-022/shard-001_messages-0001-0013.md msg 0008 — "*The lead trainee looked towards Jake, apparently surprised"
+Kind: assessment · Status: completed debrief; follow-up exercise assigned but not yet performed · Who: unnamed second-year three-person infiltration team, floor instructor; visitors Phill (Jake), Vi (Umbra), Charlie (Jake Thayne), Eli (Caleb Thayne), guide
+Location: Court of Shadows Academy, simulated administrative facility debriefing room
+Question: Which planning, risk assessment, delegation and communication failures compromised the simulated infiltration team, and how should abort authority operate?
+Result: Instructor challenges the team's blame of stale patrol intelligence. Phill recommends agreed contingencies and flexible adapt/reassess/abort thresholds; Vi stresses individual judgement and teammate risk. The team acknowledges failed communication, weak cover and poor planning. In TX-ASC-20261108-022 msgs 0002–0006 Vi argues any operative can halt an immediate dangerous escalation, distinct from abandoning the whole mission; Phill insists on communicating objections where possible and avoiding single-point dependence. Vi maintains that extraordinary risk cannot always be avoided and that informed acceptance differs from expendability. The trainees revise their thinking, not a Court-wide doctrine; instructor asks them to review recordings and defend a new plan **tomorrow**, without any completed follow-up shown. TX-ASC-20261108-021 msgs 0003–0010 duplicate the prior -020 discussion, not another debrief.
+Related: EXP-ASC-0133
+Tags: #academy #infiltration #debrief #assessment #abort-authority #team-safety #contingency #teamwork
+
+## EXP-ASC-0135 — Ward-obsolescence disclosure dilemma
+Start: TX-ASC-20261109-003 canons/ASCENDANT/transcripts/sessions/2026-11-09/TX-ASC-20261109-003/shard-001_messages-0001-0049.md msg 0045 — "Depends on the question my good sir *I take another sip* Do you have o"
+End:   TX-ASC-20261109-004 canons/ASCENDANT/transcripts/sessions/2026-11-09/TX-ASC-20261109-004/shard-001_messages-0001-0028.md msg 0001 — "Jake sets his teacup down with extraordinary solemnity, straightens hi"
+Kind: assessment · Status: completed · Who: Phill, the guide (Oren Thale), Vi, Charlie, Eli
+Location: Academy tea break
+Question: What should Vex do if it finds a cheap technique that defeats most conventional wards?
+Result: Develop and release the fix first, then announce the exploit; "I publish when disclosure makes people safer than secrecy." Related: same events as `TX-ASC-20261108-023`/`-024` (CAP 000108–000109).
+Tags: #disclosure #wards #vex #ethics
+
+## EXP-ASC-0136 — "Strongly evidenced": fact versus assumption
+Start: TX-ASC-20261109-004 canons/ASCENDANT/transcripts/sessions/2026-11-09/TX-ASC-20261109-004/shard-001_messages-0001-0028.md msg 0006 — "Truth"
+End:   TX-ASC-20261109-004 canons/ASCENDANT/transcripts/sessions/2026-11-09/TX-ASC-20261109-004/shard-001_messages-0001-0028.md msg 0011 — "The guide considers Jake's answer for several seconds.Then a slow smil"
+Kind: assessment · Status: completed · Who: Phill, Oren Thale, Vi
+Location: Intelligence and analysis section
+Question: Should analysts label conclusions as fact?
+Result: Phill: a "fact" that proves false was a well-dressed assumption; write "strongly evidenced". The guide retitles a sample report heading. Related: `TX-ASC-20261108-024`.
+Tags: #analysis #epistemology #intelligence
+
+## EXP-ASC-0137 — IA-017 Missing Cipher Case dossier
+Start: TX-ASC-20261109-004 canons/ASCENDANT/transcripts/sessions/2026-11-09/TX-ASC-20261109-004/shard-001_messages-0001-0028.md msg 0012 — "*I use all of my available cognitive threads to analyse the content on"
+End:   TX-ASC-20261109-004 canons/ASCENDANT/transcripts/sessions/2026-11-09/TX-ASC-20261109-004/shard-001_messages-0001-0028.md msg 0017 — "The guide looks at Jake.Then at the four-page dossier.Then at the orig"
+Kind: assessment · Status: completed · Who: Phill (all threads), Oren Thale
+Location: Intelligence and analysis section
+Question: What does the evidence actually support about the missing sealed case K-74?
+Result: A 4-page evidenced dossier with confidence-weighted assumptions; the accusation against the clerk is unsupported and would distort the investigation; a 45-minute exercise done near-instantly.
+Tags: #analysis #threads #intelligence
+
+## EXP-ASC-0138 — IA-042 Silent Network assessment
+Start: TX-ASC-20261109-004 canons/ASCENDANT/transcripts/sessions/2026-11-09/TX-ASC-20261109-004/shard-001_messages-0001-0028.md msg 0018 — "Sounds fun"
+End:   TX-ASC-20261109-005 canons/ASCENDANT/transcripts/sessions/2026-11-09/TX-ASC-20261109-005/shard-001_messages-0001-0069.md msg 0001 — "Jake smiles and places the packet back on the table.Jake: 'Well, sir, "
+Kind: assessment · Status: completed · Who: Phill, Vi, Charlie, Eli, Oren Thale
+Location: Intelligence and analysis section
+Question: Is a silent seven-person network under coordinated attack?
+Result: Phill finished in about 3 seconds: three silent nodes share one failing relay and the distress signals share its distortion, so correlated observations were treated as independent; the guide will recommend him to the instructors. OOC pacing correction recorded.
+Tags: #analysis #threads #intelligence
+
+## EXP-ASC-0139 — Billiards demonstrations and spin crash course
+Start: TX-ASC-20261109-005 canons/ASCENDANT/transcripts/sessions/2026-11-09/TX-ASC-20261109-005/shard-001_messages-0001-0069.md msg 0046 — "*I look at the table, not bothering to use extra threads, analyse the "
+End:   TX-ASC-20261109-005 canons/ASCENDANT/transcripts/sessions/2026-11-09/TX-ASC-20261109-005/shard-001_messages-0001-0069.md msg 0063 — "Vi pauses with the triangle in her hands, considering the suggestion.V"
+Kind: demonstration · Status: completed · Who: Phill, Eli, Charlie, Vi, Oren Thale
+Location: Recreation complex billiards room
+Question: How does pre-System pool mastery translate, and can it be taught quickly?
+Result: Table clearances from the break, a spin-curved two-contact pot on Eli's layout, a swerve past five blockers, a massé circle back to the spot; then top, back and side spin taught and the full-length calibration drill.
+Tags: #billiards #teaching #physics
+
+## EXP-ASC-0140 — Personal family-home teleport connection for Caleb (proposal)
+Start: TX-ASC-20261109-006 canons/ASCENDANT/transcripts/sessions/2026-11-09/TX-ASC-20261109-006/shard-001_messages-0001-0017.md msg 0011 — "You know, I could set up a connection if you like"
+End:   TX-ASC-20261109-006 canons/ASCENDANT/transcripts/sessions/2026-11-09/TX-ASC-20261109-006/shard-001_messages-0001-0017.md msg 0016 — "Eli's expression softened into a genuine smile."
+Kind: proposal · Status: conditional agreement in principle; not constructed or tested · Who: Phill (proposer, Academy cover Jake) and Caleb Thayne (prospective user, Academy cover Eli)
+Location: Court of Shadows Academy recreation complex billiards room, low-voiced conversation
+Question: Could Caleb gain independently controlled, secure, personally keyed transport between his duties and family home, without Phill sending him each time?
+Result: Phill *claims* he can make an autonomous connection he could key to Caleb, permitting travel without Phill present, ordinary-use exclusion/follower protection and Caleb-controlled permanent closure, while bypassing even powerful wards. Those are **proposed properties not demonstrated or security-authorised in this exchange**. Caleb expresses definite interest **subject to family consent and Court/Academy approvals**, which he intends to seek. No permission is granted on page; no endpoint, teleport link, object or test is created. Do not infer permission from possible nondetection.
+Tags: #teleport #family #caleb #phill #proposal #consent #approval #untested
+
+## EXP-ASC-0141 — Predicting pool shots from cue angle and ball positions
+Start: TX-ASC-20261109-011 canons/ASCENDANT/transcripts/sessions/2026-11-09/TX-ASC-20261109-011/shard-001_messages-0001-0100.md msg 0035 — "I calculated it, the tables are perfect..."
+End:   TX-ASC-20261109-011 canons/ASCENDANT/transcripts/sessions/2026-11-09/TX-ASC-20261109-011/shard-001_messages-0001-0100.md msg 0036 — "came to rest a little over five centimetres from the red."
+Kind: demonstration · Status: confirmed on page · Who: Phill (Academy cover Jake), observed by Caleb (Eli); shots by Umbra (Vi) and Jake Thayne (Charlie)
+Location: Court of Shadows Academy recreation complex, billiards room
+Question: Can Phill predict, mid-shot, where the object and cue balls will finish from the cue position, angle and layout?
+Result: He had already predicted Charlie's 2 cm miss (`TX-ASC-20261109-007` 0015). He then predicted that Vi would pot and that the white would stop about 5 cm from the red; it stopped a little over 5 cm away. Eli: "To within a centimetre or so." Phill's limits (0037): against an equal player he can predict most choices until they miss, but he can't know a miss until the stroke; Charlie's inconsistency makes him harder to predict. No skill is involved; this is calculation.
+Tags: #billiards #prediction #physics #phill #demonstration
+
+## EXP-ASC-0142 — Project Little Moon: Umbra-signature shadow construct (testing planned)
+Start: TX-ASC-20261109-014 canons/ASCENDANT/transcripts/sessions/2026-11-09/TX-ASC-20261109-014/shard-001_messages-0001-0058.md msg 0003 — "Above the lotus, suspended within a carefully structured arrangement of causal anchors, hung a tiny crescent of darkness."
+End:   TX-ASC-20261109-014 canons/ASCENDANT/transcripts/sessions/2026-11-09/TX-ASC-20261109-014/shard-001_messages-0001-0058.md msg 0013 — "Then we have a useful hypothesis to test."
+Kind: research project · Status: built and working as a cultivation condition; spoofing and interaction tests not run · Who: Phill (designer), Umbra (joint researcher, source of the signature), Caleb (authentication-test design), Jake Thayne (observer)
+Location: Phill's private facility, Umbral Lotus chamber
+Question: Does Phill's independent structure reproduce only the environmental properties of Umbra's shadow, or also her authority and relationships? Could it fool her own shadows?
+Result: Established: an Umbral Lotus accepts the construct as Umbra's shadow, and it grew an independent Lotus from a deep-shadow lotus. It is not the crescent Umbra gave him, which is still on his chest. Phill's design separates the resonance from the relationships attached to it, which should in theory stop it interacting with her shadows directly; he is not sure, and hadn't considered spoofing. Agreed plan: passive recognition first, then response to instructions, with no Realm, Court or authentication systems involved, and with stopping conditions. Umbra's rule: no copies of her signature outside the facility meanwhile. No test was run on page.
+Tags: #shadow #umbra #resonance #construct #authentication #project-little-moon #untested
+
+## EXP-ASC-0143 — Suspended reaction sphere and facility time reintegration (reported results)
+Start: TX-ASC-20261109-013 canons/ASCENDANT/transcripts/sessions/2026-11-09/TX-ASC-20261109-013/shard-001_messages-0001-0060.md msg 0032 — "It can be causally seperate from time."
+End:   TX-ASC-20261109-013 canons/ASCENDANT/transcripts/sessions/2026-11-09/TX-ASC-20261109-013/shard-001_messages-0001-0060.md msg 0036 — "The latest batch of experiments and the notes and results of all of them"
+Kind: prior test series (reported) · Status: results reported by Phill; records handed to Jake; not repeated on page · Who: Phill (researcher), Jake Thayne and Caleb (reviewers)
+Location: Phill's private facility, Phill's alchemy lab
+Question: Can a reaction be detached from time, run for months at its own natural rate, and be reintegrated seconds later with no temporal residue or mana contamination? Does the same hold for the whole 300:1 facility?
+Result: Phill reports he can't distinguish reintegrated products from ones that weren't detached, other than by analysing the causal connections themselves. The System does not discriminate between them, and nothing in the facility produces residue. Comparison batches with controls, and failed runs, are documented; the latest batch and its records went to Jake. Caleb notes that finding no detectable residue is not proof that none exists. The mechanism is to be discussed with Aeon or Villy.
+Tags: #temporal #alchemy #causality #reaction-sphere #phill #reported

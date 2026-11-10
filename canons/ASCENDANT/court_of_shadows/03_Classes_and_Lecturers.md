@@ -81,3 +81,33 @@ Names of the sparring-tournament officials, the instructors above, and which mas
 
 ## Addition — ALT-SYNC-20261101-062
 - **Phill's planned assessment:** a Kobayashi Maru-style compound assignment (fixed lockdown protocol; scored on judgement, command and personnel preservation). Sample score: Umbra 100/100 (pass 70). Operatives in the demonstration: Ressa and Dalen.
+
+## Classes attended — ALT-SYNC-20261104-089 (`TX-ASC-20261104-001`–`-005`)
+| Class | Taught by | What happened |
+|---|---|---|
+| **COS: Three Shadows founding lesson** | Seris Veyra | Fragments A/B/C plus the hidden D (post-event inspection, eleven days after). Jake: recon not assassination; operative alone decides to proceed; "to exist"; 9-page archive/governance proposal handed in for review. Nessa sat apart and answered once. |
+| **Baseline: Mana & shadow affinity** | Talwyn Asher, Sylas Orrin | Private disclosure room. Jake: combined reading with Ori consenting; exceptional stability; Desolation disclosed to Talwyn only, not tested; manual shaping, full armour, nascent Authority, causal negation; gave Sylas the kitten **Quill**. Recorded as "demonstrably beyond introductory level". Vi: six-thread control; precision contest with Jake (moving targets, then live decoys). Charlie: alchemist droplet control. |
+| **Communication baseline** | Unnamed instructor | Screened partner diagrams. Jake/Vi passed: excellent accuracy, appropriate clarification, one noted procedural violation (ducks). |
+| **Quartermaster fitting (15:20)** | Jorren Vale | Katie's hood; mantle collaboration; issue-register loopholes fixed; trousers/egg dispute; kit signed. |
+
+## Faculty social — ALT-SYNC-20261105-094
+- **Keth Varun's "retirement" tea** (faculty common room): from careless hypothetical declarations, not teaching. Guests: Lysa, Daren, Jake, Vi, Charlie, Eli, Quartermaster Vale. Seris Veyra and Teren Voss arrived during the toast. Varun's envelope prediction game (callbacks 151–152). Varun has proposed three extra teaching sessions next month.
+- **Quartermaster's testing chamber:** blunt and blade apparatus, restraints, a four-stage suppression lattice, diagnostic wand and slate, an enchanted projectile launcher.
+
+## Faculty exercise — ALT-SYNC-20261106-096
+- **Vhalis contract simulation** (informal, at Varun's tea): planning by Seris, Teren, Vale, Vi, Eli, Charlie, Lysa and Daren; failed first run, a successful run with a simulated Jake, Phill's alternative plan; lessons on testing assumptions, travel time, identity verification and hostile-intent wards. Callbacks 153–154.
+
+## Classes attended — 8 Nov (ALT-SYNC-20261108-099)
+| Class | Taught by | What happened |
+|---|---|---|
+| **Court Etiquette** | **Instructor Maerith** (new) | Paired exercises (operative request, audit, unreasonable superior, authority to carry out an order) and a confidential **reception exercise** (Jake as Deputy Diplomatic Liaison; Vi pursuing an intelligence-sharing safeguards consultation; Charlie's sculpture). Debrief; extra paperwork. |
+| **Court Structure & Departments (COS-060)** | Ilsa Marrow | Advisers: influence vs authority; departmental boundaries; informant risk; independent review; Jake's answers praised. |
+| **Ward orientation walk (13:15)** | Unnamed guide | Training containment wards; Jake's analysis (callback 166). In progress. |
+
+## Ward and observation-tour instruction — ALT-SYNC-20261108-100 (sources `TX-ASC-20261108-007`–`-022`, callbacks 167–173)
+- Ward orientation instructor observed seven flawed recirculation eddies in Phill's low-input tracer. Room closed to inspect; instructor glanced at his private schematic without copying it and suggested an unscheduled cross-department talk (`-007`–`-008`).
+- Gallery stealth instructor supervised no-detection/no-guard-engagement exercises (Phill and Vi passed; Charlie and Eli detected), then a Ranged Court instructor gave novice bow lessons with matched reinforced bows and 15 m targets (`-010`–`-017`).
+- Practical observation/infiltration facility instructor terminated the second-year team's failed objective and conducted an invited debrief. Follow-up revised plan due tomorrow; no completed repeat or formal enrolment inferred (`-019`–`-022`).
+
+## Intelligence and analysis — ALT-SYNC-20261109-101 (sources `TX-ASC-20261108-023`/`-024` and `TX-ASC-20261109-004`/`-005`, callbacks 174–175)
+- Oren Thale (guide) will recommend Phill (Jake) to the **intelligence-analysis instructors** as willing to teach (Vi: teach students to challenge their own conclusions). No instructor named or met yet.

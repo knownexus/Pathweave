@@ -47,7 +47,7 @@ Do not infer mechanics from descriptive prose when File 02 has an explicit value
 
 ## ALT-SYNC-20261022-032 additions
 - **Shadow armour:** manual shadow skill (not equipment): plate armour formed from shadow, with spikes, blunt/sharp lashes and threshold durability. **With shadow skin (ALT-SYNC-20261027-049):** armour forms on top of the skin and seats into it, or the skin sits under or over his ordinary armour; see `Phill_and_Umbra_Shadow_Armour_Skin_and_Travel.md`.
-- **Phasing armour:** separate equipment worn under it; unnamed, no stated rarity; intent-locked selective covered-region / point-of-contact phasing.
+- **Phasing armour:** separate equipment worn under it; intent-locked selective covered-region / point-of-contact phasing. *(Superseded: "unnamed, no stated rarity".)* It is now **[Odyssey Suit] (Divine, Soulbound)** — see `reference/Phill_Crafting_Projects.md` → Odyssey Suit (owner, `ALT-SYNC-20261104-092`).
 - B-grade Class [Relentless Hunter of the Living Principle] 350 and the completed Evolution Challenge: see `02_Phill_Stat_Sheet.md`.
 
 ## ALT-SYNC-20261027-043 additions

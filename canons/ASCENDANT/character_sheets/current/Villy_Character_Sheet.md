@@ -1,5 +1,7 @@
 # Villy — Current Character Mirror (ALT)
 
+**Deep-time/manifestation safeguard (owner 2026-11-05):** Vilastramoz predates the First Era and reports 92 full eras and change (Ch. 120): hundreds of billions to potentially trillions of years, without a specific computed age. Portray deep experience, long-horizon planning, voluntary long research and capacity for divine manifestations with grounded limitations, not automatic omnipresence or a fabricated concurrent avatar. **Billy is a separate independent person in Pathweave**, not a puppet. See ../../reference/Primal_Hunter_Temporal_Scale_and_Divine_Manifestations.md.
+
 **System profile (levels, stats, titles, skills, equipment):** `../system_profiles/Gods_and_Entities_System_Profile.md` (`ALT-SYNC-20261101-070`).
 
 **Authority:** fast-reference mirror only; higher-authority ALT canon wins.
@@ -61,3 +63,9 @@ Phill discarded the first generated Villy arrival; the corrected replay controls
 - Visited the Court of Shadows as an invited guest of Phill (Umbra approved: no unrestricted access, no snooping), arriving by Vex request and staying most of a day. Court operatives know him as the Malefic Viper; the nickname "Villy" is used only by Phill and Jake.
 - Helped test Phill's damage negation, discussed containing his causal movement, agreed to design a "Phill timeout box" (Phill may try to escape; Villy may occasionally use it if he cannot), supervised causal-rejection tests in the Court medical wing, and trained Phill with graduated non-destructive soul pressure for hours (title [The Soul That Refused to Tire]; benchmark: good B-grade to mid A-grade passive spiritual resistance). Confirmed Jake once tested a health potion by repeated self-injury, and that he was the primordial who watched Phill and Jake's brutal training fight (Phill's "intervention" after Jake accepted losing as foregone).
 - Corrections: Villy is not awkward about Phill and Umbra's affection; and operatives cannot know of the "silly silly snake" incident (`TX-ASC-20261027-008` msg 0112).
+
+## ALT-SYNC-20261106-096 — Sir Eggward and the tennis ball
+- Sensed his True-Chosen alive but unlocatable while Jake was an egg. Hosted Phill in his private chamber in the Order (an avatar, personally present). Demonstrated slow, fast and constrained dragon transformations. Took part in the tennis-ball test (the broad cut held; he was compelled-arm tested and bonked). Introduced Viridia. Promised Phill a bottle of his personal blend.
+
+## ALT-SYNC-20261108-099
+- Attended Jake's restoration at Artemis's house by her bounded invitation; his bond resolved normally. In the group chat he thinks a judge-hatted chess duck "has ambition".

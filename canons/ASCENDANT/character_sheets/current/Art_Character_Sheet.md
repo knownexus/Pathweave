@@ -67,3 +67,9 @@ Warm and affectionate but not soft-headed; practical about painful decisions, at
 
 ## Currentization — ALT-SYNC-20261102-082
 - Met Sable; Sable climbed onto Alibi's head.
+
+## Currentization — ALT-SYNC-20261103-085 — Academy cover Nessa
+- **Registered and attending** the Court of Shadows Academy as **Nessa** (owner ruling, `ALT-SYNC-20261103-085`). Room 224; same intake as the four; experienced-transfer pathway; own seating. Independent of the group.
+- Same person under the cover; memories and abilities fully retained, no restriction. Knows everyone's real identity; unfamiliarity is a performance.
+- **Only Phill and Art know.** Publicly she and Jake (Phill) met once near admissions (cookie); Vi, Charlie and Eli are strangers. Drops the act only in genuine privacy with Phill.
+- Cover facts: `../covers/Nessa_cover_of_Art.md`.

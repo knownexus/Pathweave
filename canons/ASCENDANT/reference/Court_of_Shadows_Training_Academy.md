@@ -162,6 +162,8 @@ The Warden is expected to protect Academy standards even from prestige pressure.
 
 **Jorren Vale — Academy Quartermaster**
 
+- **Tenure:** 23 years serving as quartermaster (TX-ASC-20261104-003); **NOT 23 years old**. His biological/chronological age is unspecified. Preserve veteran expertise, meticulous judgement and willingness to collaborate as an experienced crafter.
+
 - Responsible for training weapons, protective equipment, disguise materials, climbing gear, locks, practice poisons, scenario props, replacement costs and restricted-item control.
 - Coordinates Academy procurement through ordinary Court financial controls.
 - Does not possess a blank cheque merely because an instructor declares something educational.

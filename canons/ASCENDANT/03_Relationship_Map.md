@@ -18,7 +18,7 @@ Romantic/intimate history is recorded factually and non-explicitly: this documen
 
 **Identity:** A cover, disguise, memory seal, projection, avatar or role does not split a person into multiple relationship subjects unless independent personhood is explicitly established. Academy Jake is Phill, Vi is Umbra, Charlie is Jake Thayne, Eli is Caleb; Thread Phill is a contingency projection, not a second romantic partner. Eve's manifestation is Nevermore, not an additional mate. Blue and Art are canonically independent people and must not be collapsed into their origins. Apply this test to romantic partners, parents/children, siblings/chosen siblings, friends, colleagues, mentors, rivals and professional counterparts alike.
 
-**Phill ↔ Umbra, current:** One existing, reciprocal, mutually loving boyfriend/girlfriend partnership, not a new courtship between Umbra and restricted Phill. Their Court-business/spar/date history, mutual love declarations, domestic time, adopted daughter Novi, and negotiated trust and professional boundaries remain real. Umbra knows and loves Phill in his current restricted state, remembers the unrestricted shared history, and has told him “I love you, Phill” (he replied “I love you Umby”). Phill's sealed combat memories and experience must not be silently restored in narration or dialogue. Their earlier cheating misunderstanding was reconciled and must not be reproduced through suggestions of two competing partners. Umbra can miss specific memories/abilities without preferring or waiting for a different person. Phill chose to continue restricted; present consent governs restoration. She retains independent judgment, Court responsibilities, competitiveness, and boundaries.
+**Phill ↔ Umbra, current:** **Engaged: fiancés, not married** (accepted 9 Nov, `ALT-SYNC-20261109-102`; ring and Umbra's stance on his other partners `ALT-SYNC-20261109-104`). This is the same existing, reciprocal, mutually loving partnership, now engaged, not a new courtship between Umbra and restricted Phill. Their Court-business/spar/date history, mutual love declarations, domestic time, adopted daughter Novi, and negotiated trust and professional boundaries remain real. Umbra knows and loves Phill in his current restricted state, remembers the unrestricted shared history, and has told him “I love you, Phill” (he replied “I love you Umby”). Phill's sealed combat memories and experience must not be silently restored in narration or dialogue. Their earlier cheating misunderstanding was reconciled and must not be reproduced through suggestions of two competing partners. Umbra can miss specific memories/abilities without preferring or waiting for a different person. Phill chose to continue restricted; present consent governs restoration. She retains independent judgment, Court responsibilities, competitiveness, and boundaries.
 
 **All relationships:** Preserve the most recent *relationship-specific* commitments and knowledge boundaries, including who knows what, and the distinction between intimacy and professional permission. Neither affection nor family status implies automatic agreement, disclosure, authority, consent, or access. Temporary Academy covers must not overwrite real-person dynamics; humor is not a replacement for personality. In scene construction, test identity, current relationship, individual voice/agency, and knowledge/consent separately. If source status is ambiguous, preserve ambiguity rather than inventing closeness or conflict. This is a continuity/portrayal clarification, not an in-world event, new promise, retcon of valid history, or blanket disclosure.
 
@@ -954,3 +954,88 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 ## Currentization — ALT-SYNC-20261102-082
 - **Sable and the four newcomers.** Eve, Art, Artemis and Mira meet Sable (Art and Alibi first; Eve mirrors head tilts; Mira passes inspection). Source: `TX-ASC-20261102-029` msgs 0005-0006.
 - **Caleb and Phill.** Caleb "tried to sue" Sable; Umbra tells him to sue Phill. Source: `-029` msgs 0007-0008.
+
+
+## Currentization — ALT-SYNC-20261103-083
+- Phill and Art spend a private evening at Art's home following the soul-space course. They affirm their love and freely chosen relationship, share their first intimate night together, and remain affectionate and playful afterward. Art explicitly emphasizes that being his girlfriend is her own choice, not a claim of ownership. This event is not automatically known to others. Evidence: TX-ASC-20261103-001 through -007, callback indexes 138–140.
+
+## Currentization — ALT-SYNC-20261103-085 (owner ruling, `ALT-SYNC-20261103-085`)
+- **Phill & Art — Academy concealment.** Art attends the Academy as **Nessa**, independently. Their relationship is **unchanged** but concealed: publicly Nessa and Jake (Phill) are near-strangers who met once near admissions (cookie). Private encounters must preserve the undercover arrangement; they may drop the act only in genuine privacy. Only Phill and Art know.
+- **Art & Umbra / Jake Thayne / Caleb.** Their real familiarity is unchanged, but none of the three knows Art is at the Academy. Publicly Nessa and Vi, Charlie and Eli are complete strangers. Do not let any of the three recognise or react to her.
+- **Art & Mira / Artemis / Eve.** Not told of the enrollment; their real relationships with Art are unchanged.
+
+## Currentization — ALT-SYNC-20261104-089
+- **Phill & Umbra:** he shared memories of his childhood and of carrying others' burdens with her, with her consent and the right to stop on both sides; she now understands his reasons for helping build the Court. They exchanged "I love you". He kissed her in front of the baseline class, so trainees now read Jake and Vi as a couple. Professional line held: he won't share sensitive operational detail with "recruit" Vi in front of Vale.
+- **Phill & Jorren Vale:** new friendship between craftsmen, mutual respect and collaboration on the mantle. Vale "would describe it as a highly educational professional catastrophe."
+- **Phill & Sylas Orrin / Talwyn Asher:** warm instructor rapport. Quill was a gift to Sylas.
+- **Nessa (Art):** kept her stranger cover in the lecture; no contact with the four.
+
+## Currentization — ALT-SYNC-20261105-094
+- **Phill & Umbra:** the Odyssey Suit was designed for her people ("the client was you my love"). At the tea: "It's no substitute for handing you my heart" / "you already have… and you have mine too… I love you, darling." Nose-kiss: she's promised revenge.
+- **Phill & Jorren Vale:** trust deepened through the testing; Vale wants to collaborate on suit production.
+- **Phill & Charlie (Jake Thayne):** genuinely frightened by the head-shot video, then exasperated by the teasing.
+- **Phill & Keth Varun / Teren Voss / Seris Veyra:** mutual intellectual respect; Teren and Seris are curious about Phill's qualifications and the proposal.
+
+## Currentization — ALT-SYNC-20261106-096
+- **Phill & Jake Thayne:** deep mutual trust: Jake agreed to be an egg overnight ("I'm choosing to trust him"). Mock contract banter; Charlie paid 200M.
+- **Phill & Caleb:** a quiet conspiracy: 100M paid for dropping the contract, kept secret from Charlie.
+- **Phill & Artemis:** playful and loving over the Chosen Covenant; she trusts him with the egg photos and he deleted his copies.
+- **Jake Thayne & Artemis:** she's caring for him as Sir Eggward until morning.
+- **Phill & Villy:** collegial research partners; Villy enjoys being experimented with.
+- **Phill & Viridia:** new, warm professional rapport; she'll arrange his ward lecture.
+
+## Currentization — ALT-SYNC-20261107-098
+- **Phill & Umbra:** a private, consensual Mistress/servant evening in her Shadow Realm (details private by mutual agreement). She gave him her **insignia of favour**. "Mine" / "Yours… and you, my darling, are mine." She'll ask rather than legislate. Affection with Phill as a duck ("emotional support duck"). She worries for him without making his choices.
+- **Phill & Caleb:** explicitly brothers; plans for drinks with Jake.
+- **Phill & Bram and the kitchen staff:** warm; the pasty recipe was entrusted to them.
+
+## Currentization — ALT-SYNC-20261108-099
+- **Phill & Umbra:** a night together and a private morning (the Second Jug, under her control); "squeeze me when you're stressed" works both ways; playful sparring in class (the cheek-lick ceasefire, "— Vi ♡").
+- **Phill & Art:** their private dynamic and 24/7 agreement continue ("good girl" / "Yes, sir"); publicly strangers (Nessa).
+- **Phill & Jake Thayne / Villy:** trust confirmed through the restoration; Villy grateful Phill put Jake's safety first.
+- **Phill & Seris:** honest admin dealings; she's trusted with the audit role.
+- **Phill & Bram:** trusted collaborator; Bram enjoys being corrected by the shadows.
+
+## Currentization — ALT-SYNC-20261108-100 (sources `TX-ASC-20261108-007`–`-022`, callbacks 167–173)
+- **Phill and Umbra:** Umbra, independently evaluating Phill for Court assassin work, would consider training him for discipline, adaptability and systems insight, not immediately assigning contracts. Phill is conditionally interested only if free to choose missions and refuse unjustified slaughter; she accepts his boundary but some contracts she approves would not suit him. **No employment or role** followed (`-009`–`-010`).
+- Phill admires the Mistress's institution-building, judgement and intellect as well as skill; under Vi cover Umbra is privately moved by his words (`-018`). In the debrief they constructively disagree about emergency halt authority, risk, consent, single-operative dependence and situations in which unavoidable extreme risks remain. They do not automatically agree or make new Court policy (`-020`–`-022`).
+- Phill gave Vi a **harmless** red-button cube: successive beeps, with the twelfth press a **boop**. Umbra keeps it and promises a playful return. She explicitly regards undisclosed *genuinely dangerous* gifts as a breach of reciprocal trust (`-019`, `-022`).
+
+## Currentization — ALT-SYNC-20261109-101 (sources `TX-ASC-20261108-023`/`-024` and `TX-ASC-20261109-004`/`-005`, callbacks 174–175)
+- **Phill and Umbra:** at the pool he kissed her and pushed her in; she took his hand and pulled him in. "I love you so much" / "I love you too, Phill" (said quietly; she used his real name). He finds her "very attractive when she's competitive".
+- **Phill on Vi (private at that time, told to Eli):** she feels different; he loves Art, Artemis, Mira and Eve no less, but "if I think about something like marriage? It's her I think of." **Historical knowledge boundary superseded by later sources:** Umbra overheard the longer conversation (`TX-ASC-20261109-006`/`-007`), disclosed that fact to Phill at the bar (`-009`), then accepted his actual proposal; the others did not automatically hear the original conversation.
+- **Phill and Caleb (Eli):** Eli is the confidant for this; he replies thoughtfully (don't explain it away; no need to act on it tomorrow). Eli wants Phill to play pool properly with him.
+- **Phill and Jake Thayne (Charlie):** Charlie recalls losing to fox-Phill at pool; now playing Vi.
+
+## Currentization — ALT-SYNC-20261109-102: Phill and Umbra engaged
+- **Current status: fiancés (engaged), NOT married.** After talking quietly with Caleb/Eli about imagining Umbra as his wife — without making his love for Artemis, Art, Mira or Eve lesser — Phill was overheard by Umbra, who kept her knowledge private initially. Umbra later told Phill privately that she had heard, that the prospect of an ordinary life together and even shared paperwork made her happy, and that she did **not** treat the overheard wish as a proposal. Phill confirmed his feelings, asked hypothetically about proposing, and listened to Umbra's insistence that marriage would preserve each person's independence, responsibilities and existing relationships. She said she could imagine him as husband and would accept a sincere proposal (`TX-ASC-20261109-006`–`-009`).
+- **Actual proposal:** Phill knelt, took her hands, stopped whispering, mouthed "umbra", requested **Charlie/Jake Thayne and Eli/Caleb** as witnesses, and explicitly asked her to marry him. She said **"Yes, Phill. I will be your wife"** and kissed him; he answered "Me too" and kissed her. **No wedding, date, ring, legal status or new bond** is shown (`-009` msgs 0017–0019). This engagement does not alter the independent status or consent of Phill's other partners.
+- **Knowledge/cover:** The brothers *witnessed the proposal* and know the engagement. Phill knows Umbra heard his earlier conversation; others are not automatically privy to those private words. Umbra's spoken use of "Phill" at the bar poses a possible cover issue, but there is no evidence staff or bystanders heard, identified or reported them; preserve that uncertainty. Her actual identity as the Mistress and Art's identity as Nessa were not thereby established as public knowledge.
+- **Phill and Caleb:** Caleb was a trusted confidant about marriage and the strain of being away from family. Phill offered him a self-operated family-home teleport link; Caleb's interested response is **conditional on his household's consent, security design and Court/Academy approval**, not permission for a link already in service. See `EXP-ASC-0140`.
+- **Charlie/Jake Thayne and family humour:** Charlie remained alive throughout the deliberately fictional post-pool funeral; Vi beat him in pool, Phill delivered mock eulogies, and Eli laughed. The humour says nothing about an actual death. A Chosen Covenant visit request to Artemis was accepted, but exact intervening dialogue between the prior departure attempt and the later bar is not captured.
+
+## Currentization — ALT-SYNC-20261109-103: toast and chosen-brother announcement
+- **Phill & Umbra (fiancés):** Immediately after the accepted proposal they explicitly call each other **fiancé/fiancée**; Phill affectionately calls Umbra his future wife. Umbra is happily taken aback by the spontaneity, relieved to enjoy a deeply personal event she did not have to plan, and delighted by the prospect of ordinary evenings together, reading and paperwork. The two exchange affection and kisses. **They are still engaged, not married**, with no wedding date, ring, formal legal change or other-partner notification captured here (`TX-ASC-20261109-010` msgs 0001–0014).
+- **The brothers and the toast:** Charlie/Jake Thayne tells Phill he is glad he was there to witness their happiness, assures Phill of support, and warmly jokes about Umbra as his future **sister-in-law**. Eli/Caleb offers a toast. Charlie volunteers to fund the **first round** and chooses a Last Word cocktail for Phill (the bartender delivers it); the group clinks glasses and Charlie and Eli drink. Eli toasts **"To Jake and Vi"** using cover names. **No actual bill settlement is shown** (`-010` msgs 0001–0006).
+- **Phill & Caleb — chosen brothers:** After a few minutes, Phill turns to his two brothers and tells **Charlie** that he and Eli had been waiting for a suitable moment over drinks to share more news: **"Eli has officially accepted me as his brother too."** This confirms Phill's present in-character understanding of Caleb's chosen-brother acceptance and the directed announcement to Charlie, consistent with previously documented brotherly bond. The original formal acceptance's exact dialogue, time and conditions are **not in this capture**, nor is Charlie's subsequent reaction. No biological/legal kinship, surname change or new title follows (`-010` msg 0015).
+
+## Currentization — ALT-SYNC-20261109-104 (sources `TX-ASC-20261109-011`–`-015`, callbacks 179–181)
+- **Phill & Umbra: engaged.** "Jake and Vi are engaged. Just as Phill and Umbra are" (`-012` 0013).
+  - **Ring:** Phill made it on the spot from crystallised intent and [Shadowed Assembly]; it lets her form a corridor from her Realm to him at any distance (untested; she wants to test it privately). "You made me a promise I can wear."
+  - **Her stance (`-012` 0017):** she is comfortable with Phill continuing to love and be with **Mira, Art, Artemis and Eve while engaged and after marriage**; she knew before she said yes. She expects time with her husband, consultation on shared-life decisions, and honesty about jealousy or neglect; she will stay stubborn.
+  - **Telling the others:** privately and in person, together where possible; partners before Novi. She will speak to any of them herself.
+  - **Names:** she will decide her own married name later and likes the one she made. Phill will be **Phill Thayne** outside the Academy.
+  - **Home:** their Court poison garden; Phill may decorate part of her residence (reading corner, guest room for friends and family, Novi's home too); perhaps another home someday, chosen together. She is not leaving the Court.
+  - **Shared work and books:** she won a book and has free run of his library. **Project Little Moon** (his research into her shadow signature) is now joint research, with her rule: no copies outside his facility until tested. She is not upset that he investigated her shadows.
+- **Marriage and the other partners (owner ruling `-015` 0052):** marrying Umbra **does not make that relationship more than the others**; it is another form and expression of it, not a hierarchy. Don't exclude possible further marriages, and don't suggest them.
+- **Phill & Mira:** told in person on 9 Nov, the first partner told.
+  - Happy for them, but a little jealous and wobbly; she cried. Her worries: asking for time "that belongs to your wife", decisions made by the two of them first, being introduced as "one of his girlfriends".
+  - Phill: he isn't going anywhere; there's no hierarchy; changes will be discussed with everyone. She never has to be the mature, sensible one with him.
+  - Agreed: **a talk about their own future** (ordinary days; "I just need it to look like us"), with Phill bringing wants of his own.
+  - Comfort cookies and cuddles; her rule: announcements come with baked goods, and the wedding needs a cake.
+  - Umbra told her that marriage gives Umbra no say over Phill and Mira's relationship.
+- **Phill & Art, Artemis, Eve:** **not yet told** about the engagement. (Artemis was told only the mock "death" of Charlie's pool career and played along.)
+- **Phill & Jake Thayne:** Jake welcomes Phill as brother of both Thaynes. Phill built Jake his own lab ("Project Little Bro"); Jake hugged him: "you're my brother too." They are rivals in the gossip "war", and Jake is the "what's a pen?" brother.
+- **Phill & Caleb:** Caleb hugged him: "I am very glad you're my brother." Phill gave Caleb's family a suite in his facility, offered Caleb's wife protective jewellery and wards for the family and parents' homes (consent first), and they have a "mutually assured embarrassment" pact. Caleb apologised for blaming Phill for his own omission.
+- **Phill & Maja (Caleb's wife):** first met by comms on 9 Nov. Warm: she likes him, he'll send her "family gossip", and a double-date dinner is planned. The child's name and gender stay private for now. Maja wants joint decisions about who meets the family.
+- **Umbra & Maja:** met; Umbra is Caleb's future sister-in-law.

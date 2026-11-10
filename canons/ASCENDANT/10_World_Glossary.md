@@ -8,6 +8,20 @@
 
 ---
 
+## Deep-time and divine manifestation lore — 2026-11-05
+
+**Era:** Billions-of-years interval between universe integrations, varying in length (Ch. 120). First-Era Primordials have 92+ eras; Umbra is Second-Universe (91+); Minaga originates in the Third Era (~90); Artemis spent more than four eras at Ninth Circle. Exact individual ages are not thereby known.
+
+**High-grade biological needs / subjective time:** At D-grade+ ordinary food and sleep are unnecessary, though voluntary meals, rest and mental exhaustion remain possible. Time-dilated subjective work duration is real to the worker even when outside elapsed time is short. Suitability for high-end crafting cannot be assumed.
+
+**Divine avatar:** Manifestation of a god potentially active alongside its true body elsewhere; power, cost, attention and availability differ by owner. Valdemar's infused homunculi are a special quasi-avatar approach. Do not equate an avatar with a separate person or unrestricted knowledge stream.
+
+**Minaga clone:** Genuinely real being with an individual Truesoul/Records and shared collective mind; not a normal god avatar. Morenaga is independently severed from the collective. Art is independent of Artemis; Eve's localized avatar is Nevermore herself.
+
+Source/portrayal rules: reference/Primal_Hunter_Temporal_Scale_and_Divine_Manifestations.md.
+
+---
+
 ## Places
 
 **Altmar Empire** — *Place (mentioned, not yet visited).* Ch. 64b. A large, ancient, advanced elf-dominant empire where Jake has prior standing. Citizenship favors elves by default, non-elves must earn status, and slavery is accepted in parts of the empire. Destination of a planned "bro-holiday" (Phill, Jake, Aeon, Billy), constrained by Aeon's five conditions; not yet taken.

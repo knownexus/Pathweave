@@ -51,7 +51,7 @@ Source key (all paths under `canons/ASCENDANT/`): **UE** = `reference/Court_of_S
 - Eli (Caleb): constant sparring partner in banter ("Fuck you, Eli."); Eli uses the axolotl plush's flat look against him; left Room 214 with Eli after reclaiming the duck (TX-ASC-20261020-009 msg 0007; CBI-055; CS "Scene").
 - Note: in real life Caleb is Jake Thayne's ("canon") little brother (TX-ASC-20261020-007 msg 0001); this sibling relation is not stated as part of the covers.
 - Vi (Umbra): friend/fellow recruit (CBI-055).
-- Anira Pell, Sera, Tomas, Nessa, Corin, Lysa, Daren: met as part of the group; no individual relationship established (CB "Academy NPCs").
+- Anira Pell, Sera, Tomas, Brynn (second year), Corin, Lysa, Daren: met as part of the group; no individual relationship established (CB "Academy NPCs").
 
 ## 5. Who knows the truth
 
@@ -122,3 +122,17 @@ Cover-layer facts from the owner-designated canonical transcript, in story order
 
 ## ALT-SYNC-20261030-059 (30 Oct)
 - Heard Phill's Court-day abilities; thread loan (up to 512), duel replay, one-time mind access; felt his Bloodline refuse a causal suicide; hand-holding run; owes Artemis two kisses.
+
+## ALT-SYNC-20261103-085 — Nessa (Art)
+- A new-intake trainee **Nessa** (Room 224) is Art under cover (owner ruling, `ALT-SYNC-20261103-085`). This cover's wearer does **not** know that; publicly Nessa is a complete stranger. Do not let the wearer recognise, react to or treat her familiarly. See `Nessa_cover_of_Art.md`.
+
+## Gallery and Ranged Court, 8 November — ALT-SYNC-20261108-100 (sources `TX-ASC-20261108-007`–`-022`, callbacks 167–173)
+- Charlie/Jake Thayne was detected in a stealth test after an audible heel step and unnoticed reflection. Familiar trained habits sealed; not incompetent generally. Remembered enjoying pre-System archery but not its embodied execution under the seal. Lost the **1M** first marked-hit wager to Phill (payment not observed), but improved to an inner-ring shot through supervised fresh practice. He and Eli observed the second-year debrief and cube prank.
+
+## 9 November — pool loss and proposal witness (ALT-SYNC-20261109-102)
+- Charlie (Jake Thayne) lost a pool match to Vi/Umbra, endured Phill's flamboyant **fictional** memorial services for his pool career and remained alive to complain about them. The group later reached a bar with Oren Thale.
+- At the bar Charlie, alongside Eli, **directly witnessed** his chosen brother Phill/Jake kneel and ask Vi/Umbra to marry him; she accepted. Charlie knows they are **fiancés, not married**. This does not reveal earlier whispered dialogue between Phill and Eli, Art's Nessa cover or any unconfirmed bystander identity exposure.
+
+## 9 November — engagement toast and news from Phill (ALT-SYNC-20261109-103)
+- Charlie/Jake Thayne warmly supports Phill/Jake and Vi/Umbra's engagement, enjoys joking about a future sister-in-law, offers to pay for the first round (not proven paid), orders Phill a delivered **Last Word** cocktail, and toasts the happy couple (`TX-ASC-20261109-010` msgs 0001–0006).
+- Phill then directs a further announcement to Charlie: **Eli has officially accepted Phill as a chosen brother too**. Charlie has heard the announcement; the package ends without his reaction. Do not infer Caleb and Phill became biological/legal brothers or that other listeners learned the original acceptance details (`-010` msg 0015).

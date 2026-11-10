@@ -59,6 +59,11 @@ When canon establishes a connection but does **not** establish that it carries a
 - A Blessing, patron relationship, soul bond, familiar bond, friendship, romance or other connection conveys only the communication/perception/authority effects explicitly established for that relationship.
 - The existence or depth of a bond may make it usable as a relational reference by a skill without making it a telepathic feed, location beacon, permission token or authority grant.
 
+
+### 4a. Identity-to-manifestation lookup is not automatic location access (5 November 2026)
+
+An individual may retain the same Truesoul-anchored continuity while their active physical manifestation changes; an established bond to the identity does not necessarily resolve the new form's location or communication endpoint. In the specific temporary phoenix-egg experiment, Villy sensed that his True-Chosen Charlie (real Jake Thayne) was not dead and the bond was not severed, but could not locate/reach the egg despite its having a real location in Artemis's care. **The exact internal reason for the divine bond's failed lookup is still a working hypothesis.** This observation creates no universal tracking block, extra communication power, access permission or right to alter anyone's identity. Consult File 07b, "Identity, manifestation and causal-continuity mechanics — 5 November 2026"; the core relationship/knowledge/permission invariant above still governs.
+
 ### 5. Private-auditory bonded bells
 - Mira bell: bearer Phill, listener Mira; private-auditory only.
 - Art bell: bearer Phill, listener Art; private-auditory only.

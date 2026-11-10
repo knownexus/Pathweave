@@ -4,8 +4,8 @@
 **Purpose:** durable image-generation and prose-visual continuity for Umbra and Novi.  
 **Authority:** visual-reference layer only. Higher-authority character/mechanical canon, explicit retcons, and newer PENDING ledger facts win on conflict. Where higher-authority canon is silent, the user-approved visual locks recorded here are the ASCENDANT standard until explicitly changed.
 
-**Approved by Phill:** 2026-10-18; Umbra visual refresh approved 2026-10-31; weapon correction approved 2026-10-31.  
-**Source basis:** Phill-supplied approved visual references for Umbra and Novi plus explicit in-chat rulings: Umbra is **170 cm** tall with **amber-gold eyes**; Novi is **155 cm** tall, has the **same amber-gold eyes**, and is visually a **younger version of Umbra**. The current primary Umbra face/fieldwear reference is the multi-view image supplied by Phill on **2026-10-31**. Where visible appearance in that image conflicts with older descriptive wording, the newer approved image controls Umbra's visual presentation; explicit numerical/story facts and newer explicit Phill corrections remain authoritative. **The bow and quiver visible in the 2026-10-31 reference are not part of Umbra's equipment or visual identity and must be ignored. Umbra uses dual knives/daggers.**
+**Approved by Phill:** 2026-10-18; Umbra visual refresh approved 2026-10-31; weapon correction approved 2026-10-31; newer Umbra facial identity reference supplied and approved 2026-11-07.  
+**Source basis:** Phill-supplied approved visual references for Umbra and Novi plus explicit in-chat rulings: Umbra is **170 cm** tall with **amber-gold eyes**; Novi is **155 cm** tall, has the **same amber-gold eyes**, and is visually a **younger version of Umbra**. The current primary Umbra facial-identity reference is the **2026-11-07 seven-view image** supplied by Phill, preserved in `Umbra_Reference_2026-11-07.jpg` and described in detail in `Umbra_Visual_Identity_Lock.md`. The 2026-10-31 refresh remains an approved historical reference. Where visible appearance in the newer image refines older descriptive wording, the latest approved visual controls while explicit numerical/story facts and newer Phill corrections remain authoritative. **The bow and quiver visible in the 2026-10-31 reference are not part of Umbra's equipment or visual identity and must be ignored. Umbra uses dual knives/daggers.**
 
 The original images do not need to remain available for this file to function. The textual locks below are intended to reproduce the same recognizable people reliably.
 
@@ -64,7 +64,7 @@ The overall impression should be **quiet competence**. Umbra looks like someone 
 
 ## 2.2 Face — highest priority
 
-Preserve the same face across generations. The 2026-10-31 reference should be treated as the strongest visual anchor for Umbra's face.
+Preserve the same face across generations. The 2026-11-07 reference, detailed in `Umbra_Visual_Identity_Lock.md`, is the strongest visual anchor for Umbra's face; preserve the previously approved 2026-10-31 refresh as earlier context.
 
 - Narrow, softly angular **heart-to-diamond** facial shape.
 - High, prominent cheekbones with subtly hollowed cheeks beneath them.

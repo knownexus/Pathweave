@@ -79,3 +79,15 @@ Apply the current Character Bible and Relationship Map identity/relationship loc
 
 ## Currentization — ALT-SYNC-20261102-082
 - "Tried to sue" Sable (disputes the wording).
+
+## 9 November — confidant, transport offer and witnessed engagement (ALT-SYNC-20261109-102)
+- As Eli at billiards, Caleb heard Phill's private hopes for domestic married life with Umbra, responding as someone who is **married and has a child**: shared ordinary time and protected family time matter, even alongside extraordinary duties. He did not make a marriage decision on either partner's behalf. Umbra overheard independently; Caleb did not become aware of her hidden reaction merely by standing nearby.
+- Phill offered to establish an independent, self-controlled family-home teleport connection for Caleb; Caleb is **interested on conditions**: speak with family, specify safety/security and closure, and obtain Court/Academy approval first. He rejected bypassing security rules in secret. No approval, construction or transit has occurred (`EXP-ASC-0140`).
+- At a later bar, Caleb **directly witnessed** Phill's formal kneeling proposal and Umbra's freely given yes; he knows they are **engaged, not married**. He also laughed at the entirely fictional funeral of his living brother Jake Thayne/Charlie.
+
+## 9 November — toast and further family announcement (ALT-SYNC-20261109-103)
+- Caleb/Eli offers the first proper toast after Phill and Umbra's accepted proposal, remains warmly supportive, toasts **"To Jake and Vi"** in public under Academy cover, and raises/clinks glasses with the group. Charlie offers to cover the first round; no paid bill shown (`TX-ASC-20261109-010` msgs 0001–0006).
+- Phill then, in Caleb's presence, tells Jake Thayne/Charlie: **"Eli has officially accepted me as his brother too."** The declaration is **Phill's on-page statement** of an accepted chosen-brother relationship, consonant with established prior brotherhood; the exact prior acceptance exchange is **not** part of this capture. Do not add legal adoption, Thayne surname, Court rank or extra Calder history. Caleb's next response is not shown (`-010` msg 0015).
+
+## 9 November afternoon — ALT-SYNC-20261109-104 (sources `TX-ASC-20261109-011`–`-015`, callbacks 179–181)
+- **Maja is his wife.** Phill met her by comms; the family suite in Phill's facility is accepted, subject to Court approval (Caleb is doing the paperwork). Their child's name and gender stay private. Caleb hugged Phill ("very glad you're my brother") and apologised for blaming him; they have a mutual-embarrassment pact. He holds the facility manual and the suite's control tablet.

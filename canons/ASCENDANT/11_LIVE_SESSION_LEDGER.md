@@ -4,22 +4,25 @@
 
 **Legacy naming note:** this canon was named `ALT` before 2026-10-10. Historical checkpoint/sync/coverage IDs retain their original prefixes.
 
-**Ledger rotation note (latest):** the exact active ledger as it stood after `ALT-SYNC-20261102-080` (before this rotation) is preserved verbatim at `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261102-080.md`. It holds, in full, `ALT-INDEX-20261101-014`, `ALT-CP-20261101-032`, `ALT-SYNC-20261101-074`/`-075`, `ALT-CP-20261102-033` and `ALT-SYNC-20261102-076` to `-080`, all now MERGED or historical. Earlier archives remain authoritative for their spans.
+**Ledger rotation note (latest):** exact active ledger after `ALT-SYNC-20261109-104` archived **verbatim** at `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261109-104.md` (Git blob `8b011612be72a719c7bcc494684f015f16fed628`). Previous rotation: `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261109-102.md` (Git blob `4b5cf6afb71484eb80558adc96831a128c0b3362`). The live file retains current metadata, PENDING/PARTIAL items, unresolved coverage, and the latest checkpoint and sync.
 
 ## Ledger Metadata
 - Branch ID: `ASCENDANT` (legacy ID: `ALT`)
 - Parent fork: ROOT (legacy `MAIN`) at `CP-20261002-004 / SYNC-20261002-003`
-- Last checkpoint ID: `ALT-CP-20261102-034`
+- Last checkpoint ID: `ALT-CP-20261109-042`
 - Last successful **complete** safe-canon sync ID: `ALT-SYNC-20261022-033`
-- Latest sync attempt: `ALT-SYNC-20261102-082` (`PARTIAL — owner exports TX-ASC-20261102-026/-027/-029 imported and indexed; CP034 promoted and extended; B-grade Class per-level bonuses not established; older coverage repairs and ALT-CP-20261031-031 remain`)
-- Next checkpoint sequence: `035`
+- Latest sync attempt: `ALT-SYNC-20261109-104` (`PARTIAL — 9 Nov export overlap-indexed against CAP 000110–000114; new facts merged; older provenance/coverage remain unresolved`)
+- Next checkpoint sequence: `043`
 - Pending/PARTIAL ASCENDANT checkpoints: `1` (`ALT-CP-20261031-031`)
 - Pending named coverage-repair items tracked here: `10`
 - Pending named coverage repairs: `ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVERAGE-REPAIR-20261007-002`, `ALT-COVERAGE-REPAIR-20261011-005`, `ALT-COVERAGE-REPAIR-20261018-010`, `ALT-COVERAGE-REPAIR-20261018-011`, `ALT-COVERAGE-REPAIR-20261018-012`, `ALT-COVERAGE-REPAIR-20261019-013`, `ALT-COVERAGE-REPAIR-20261019-014`, `ALT-COVERAGE-REPAIR-20261021-015`, `ALT-COVERAGE-REPAIR-20261022-016`.
 
 ## Durable prior boundary
+- **Verbatim ledger through ALT-SYNC-20261109-104:** `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261109-104.md` (Git blob `8b011612be72a719c7bcc494684f015f16fed628`).
+- **Verbatim ledger through ALT-SYNC-20261109-102:** `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261109-102.md` (Git blob `4b5cf6afb71484eb80558adc96831a128c0b3362`). Earlier archives are linked in that exact record; do not reconstruct missing provenance.
+- **Verbatim ledger archive through ALT-SYNC-20261108-100:** `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261108-100.md` (exact Git blob `1aa550bc6613ae90406bd8910a8edf0ca0c12368`), containing the full MERGED record and all pre-rotation sections. Older archive pointers preserved therein.
 - `ALT-CP-20261022-030 / ALT-SYNC-20261022-033` remains the last fully merged safe-canon checkpoint/sync.
-- Exact historical ledger material before this compact live file remains in `ledger_archive/`; the newest archive is `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261102-080.md`.
+- Exact historical ledger material before this compact live file remains in `ledger_archive/`; the newest archive is `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261107-098.md`.
 - PARTIAL sync records `ALT-SYNC-20261029-056` through `ALT-SYNC-20261102-082` remain historical PARTIAL records unless/until a later sync explicitly merges their safe PENDING deltas. See the exact archives and live entries for their preserved bodies.
 
 ---
@@ -71,33 +74,6 @@ The older pending coverage repairs `ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVE
 
 ---
 
-## ALT-INDEX-20261102-001 — Troublebug range trials and skill disclosure
-**Status:** MERGED — promoted at `ALT-SYNC-20261102-079`/`-080` (stat sheet, `07b`, crafting reference); evidence indexed, not promoted. **Sources:** `TX-ASC-20261101-006` shard-001 msgs 0001–0011 and `TX-ASC-20261101-007` shard-001 msgs 0001–0005; overlap: package 007 repeats the Desolation trial from package 006. Phill's first Shadow arrow hits centre, penetrates target and backstop; second Desolation shot damages material along a narrow destructive channel without damaging the bow's limbs. Artemis, Mira, Umbra and Jake observe. Phill names the new bow **Troublebug**, accepted in the scene. Phill tells the group he upgraded the Epic skill and shares its new description; Jake, Caleb, Eve, Mira, Artemis, Art and Umbra react to the consent/compatibility and identity/ownership restrictions. Phill OOC notes first new Profession level but the source provides **no numeric level notification**; check higher-authority stat sheet before changing level. `/reload` is an OOC tooling refresh; `/transcript` is capture, not an event. No on-page combatant fight (stationary targets only). **Target hints:** bow equipment name and trials, skill knowledge boundaries, crafting reference, current state.
-
-## ALT-INDEX-20261102-002 — B-grade racial evolution and skill-rarity audit capture
-**Status:** MERGED — promoted at `ALT-SYNC-20261102-079`/`-080`; evidence indexed, not promoted. **Source:** `TX-ASC-20261101-008` shard-001 msgs 0001–0011. Phill declares Profession [Crafter of Unbound Worth]. OOC correction says Race level equals average of Class and Profession; both 350, Race reconciled to 350, triggering B-grade Human evolution. He chooses **[Adaptive Spirit of Man]** and **[Curious Spirit of Man]**; subsequent response corrects premature 'Race Evolution Complete' and depicts System void evolution to [Human (B)], +54 all stats/+135 free per race level, racial skill bonuses, and [Evolution (B)] title. At user's explicit request, [Sovereign of the Hunt] Bloodline evolves with dormant imprints from genuinely earned adaptations, distinct from hypothetical future-self adaptation. Class rarity audit reduces [Arrow of Desolation], [Fangs of Desolation], [Relentless Hunt] Legendary→Ancient; Profession audit reduces [Perfect Harvest of Worthy Prey] Ancient→Epic, while retaining functionality. **Important temporal distinction:** this audit precedes the successor-bow craft in TX-ASC-20261101-005, where the Epic harvesting skill evolves to Sacred [Inheritance Without Possession]; do not revert the later skill. User closes with OOC request to recover missing branch content, not a story event. Check latest stat sheet, title, race, and reconciled skill lists before promoting any mechanics. No fight in this package. **Target hints:** stat sheet, race evolution and skill rarity, Bloodline, current state, mechanics and provenance.
-
-
-## ALT-INDEX-20261102-003 — Artemis course and Jake's alchemy challenge
-**Status:** MERGED — course progress and Art/Jake/Mira portrayal promoted at `ALT-SYNC-20261102-081` (CP034); transcript callback indexed, no long-term canon promotion.
-**Sources:** `TX-ASC-20261102-013` shard-001 msgs 0001–0015; `TX-ASC-20261102-014` shard-001 msgs 0001–0016; `TX-ASC-20261102-015` shard-001 msgs 0001–0016. These captures contain overlapping dialogue; treat the same course sections as single events, not multiple repetitions.
-**Observations:** Art clears Artemis's first tilting-platform/turning-path section and is congratulated; Phill cheers her on while cuddling and kissing Mira, who reciprocates. Jake designs the next section as a **simulated, non-toxic alchemy stability challenge**, with three vessels, heat/cooling/mixing controls and a narrow target band. Jake states failure vents harmless bright-purple foam, resets the apparatus and costs time, rather than exploding. Art successfully stabilizes the reaction, panel confirms success and exit unlocks; no purple-foam failure occurs. Phill and companions affectionately tease Art as 'smart bean' and 'adorable bean'; Art protests and jokes while concentrating. Jake says he recently made six vials of stabilized venom suspension, two supplied to Caleb, and Caleb says he witnessed the preparation. This is an on-page *claim about an off-page craft*, not a newly depicted alchemy creation or verified equipment inventory. Phill OOC explicitly authorizes characters' independent off-page activity. Jake and Caleb banter about dangerous past lab work; don't invent specific off-page incidents beyond dialogue. **No combat encounter** in this range. End at Phill saying he wants to squish Art after she celebrates.
-**Target hints:** Art/Jake/Mira portrayal, course progress, independent character agency, optional Jake alchemy claims, live scene endpoint. Verify against newer current state before promotion.
-
----
-
-## ALT-CP-20261102-034 — Phill's soul space — obstacle course finished; Art's Alibi; debrief
-**Status:** MERGED by `ALT-SYNC-20261102-081`.
-**Recorded:** 2026-11-02 from the owner's export "Pathweave Status Update". **Source:** `TX-ASC-20261102-026`/`-027` (266 msgs, exact, continuous from `[[start]]`; the only exact source for 026 0001-0006, 0170-0183 and 0258-0266; contains CAP-ASC-20261102-000066..078); chunks `140`–`142`.
-
-- [scene] After Horizon's naming, the rotating course runs for Art (Artemis, Jake alchemy, Mira, Caleb, Eve, Umbra, Phill), Umbra (Art, Jake, Caleb, Mira, Artemis, Phill's library, Eve; 3:07 left) and Phill (Caleb 26 s, Jake 18 s, Mira 29 s, Artemis 8 s, Umbra 7 s, Art 17 s, Eve 13 s; bell at 8:00, two minutes). Phill's cognitive threads are internal cognition, not a skill. | targets: `00_CURRENT_STATE.md`, `04_Timeline.md`, `06_Resolved_Threads.md`
-- [relationship] Art: Phill's glass-maze gift is a large Vex fox teddy she names **Alibi**, with a recorded telepathic "I love you, Art"; Phill will stay the night with her tonight; Art may try pottery and the first thing she is proud of is Phill's mug. Phill's taxonomy of partners (Art chaos; Mira nature and patience; Eve logic and systems; Artemis hunting and fighting; Umbra protecting people, exploits, paperwork and reading). | targets: `03_Relationship_Map.md`, `05_`, mirrors
-- [relationship] Umbra: the library room (her own books preserved, "Proud of you love"), and her revenge debts to Mira ("Later") and Art; she will not let Mira use "Shadelette". | targets: `03_Relationship_Map.md`, `05_Open_Threads_and_Unfinished_Business.md`, mirrors
-- [correction] Owner OOC: stop the "I liked you better", "good/better" and "there it is" habits; characters may invent things; cognitive threads are not a skill; characters must not know what Phill sees with his threads; the books were not individually sorted in two minutes. | target: `08_Retcons_and_Corrections.md`
-- [debrief] Group verdicts; Phill rates Umbra's security room hardest (rerun without the lever: 2:18.74). Phill tells Art, Mira, Eve and Artemis that Jake, Caleb and Umbra, "especially Jake", are bad at poker. | targets: `00_`, `04_`, `10_`
-
----
-
 ## ALT-SYNC-20261102-081 — export import, indexing and CP034
 **Status:** PARTIAL; no story advancement.
 
@@ -111,3 +87,29 @@ The older pending coverage repairs `ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVE
 **Actions:** merged `main` (CAP-079); the CI importer had numbered the CAP-079 package `TX-ASC-20261102-026`, colliding with the owner-export package, so it is renumbered **`TX-ASC-20261102-028`** (package order fixed). Imported `TX-ASC-20261102-029` (8 msgs; follows `-027`; msgs 0001-0005 = CAP-079 msgs 0011-0015); indexed (chunk `143`); marked `-028`/`-029` done. **CP034 endpoint extended (not a new checkpoint):** 1,000-chip buy-in, Umbra about 400, Phill over 7,000 (rebuys), pair-of-2s hand against Jake; Sable introduced to Eve, Art, Artemis and Mira (8,300 chips); Caleb "tried to sue" Sable. | targets: `00_CURRENT_STATE.md`, `03_Relationship_Map.md`, `05_Open_Threads_and_Unfinished_Business.md`, `09_Open_Questions.md`, `character_sheets/current/Sable_Character_Sheet.md`, mirrors
 
 **Left PENDING:** as `ALT-SYNC-20261102-081`.
+
+## Rotated MERGED and safe-PARTIAL records (`ALT-SYNC-20261103-083` through `ALT-SYNC-20261109-103`)
+Archived verbatim in `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261109-104.md` (Git blob `8b011612be72a719c7bcc494684f015f16fed628`). They include CP035, CP041, `ALT-INDEX-20261109-007`/`-008` and SYNC083–SYNC103. Their safe facts are merged into canon. Their still-open items (`GAP-ASC-20261103-001`, older coverage repairs, CP031 provenance, the currentization bonus question, Jake's title) are carried in `ALT-SYNC-20261109-104` below.
+
+## ALT-INDEX-20261109-009 — Export overlap; pool finale; ring; Phill's facility; Maja; gossip competition; telling Mira
+**Status:** MERGED by `ALT-SYNC-20261109-104`.
+**Sources:** `TX-ASC-20261109-011`–`-015` (callbacks 179–181).
+- **Overlap:** `-011` 0003–0033, 0080–0091, 0106–0124 and 0128–0142 = captures `-006`–`-010` (already merged by SYNC102/103, not re-indexed). New: `-011` 0035–0079, 0093–0105, 0126–0127, and `-012` 0001 – `-015` 0081. No fights. Experiments `EXP-ASC-0141`–`0143`.
+- [relationship] Engaged couple: the ring; Umbra's stance on his other partners; names (Phill Thayne); home plans; Mira told (future talk agreed); Art, Artemis, Eve and Novi still to be told. Marriage is not a hierarchy (owner).
+- [place/craft] Phill's private library and research facility; new record `reference/Phill_Private_Library_and_Research_Facility.md`.
+- [family] Maja confirmed as Caleb's wife; family suite; Jake's lab.
+- [rulings] Real-name labels and dialogue (owner); Caleb addresses Phill directly; Legacy books are full; the Lotus shadow is not the crescent; owner-delegated designs accepted.
+
+## ALT-CP-20261109-042 — Mira's living room, telling Mira
+**Status:** MERGED by `ALT-SYNC-20261109-104`. Endpoint: `TX-ASC-20261109-015` msg 0077 (Mira asks what exactly Phill told Artemis).
+
+## ALT-SYNC-20261109-104 — Owner export: ring, Phill's facility, Maja, telling Mira
+**Status:** PARTIAL (all safe known facts merged; older items remain).
+**Targets updated:**
+- `00_CURRENT_STATE.md` (including the naming rule), `01_Character_Bible.md`, `03_Relationship_Map.md` (the Phill ↔ Umbra current lock now says engaged), `04_Timeline.md`, `05_Open_Threads_and_Unfinished_Business.md`, `07b_Mechanics_Reference.md`, `08_Retcons_and_Corrections.md`, `09_Open_Questions.md`;
+- the new `reference/Phill_Private_Library_and_Research_Facility.md`, plus `reference/Phill_Crafting_Projects.md`;
+- current sheets for Phill, Umbra, Caleb, Jake Thayne and Mira; covers for Jake and Vi; `court_of_shadows/02_…`;
+- callbacks `179`–`181`; repo `reference/EXPERIMENT_INDEX.md` (and the list);
+- `transcripts/packages.yaml` (`TX-ASC-20261109-011`–`-015` done).
+
+**Still open:** `GAP-ASC-20261103-001`, older coverage repairs, `ALT-CP-20261031-031` provenance, the currentization bonus question, Jake's title. Semantic-index backlog: zero.

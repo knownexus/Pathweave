@@ -643,7 +643,7 @@ Promoted from `ALT-INDEX-20261020-001` (transcripts `TX-ASC-20261018-005` … `T
 
 - **Court family day — SUPPORTED IN PRINCIPLE, not implemented.** Secure and voluntary, with strict privacy and operational separation. No date or policy. (owner-confirmed 2026-10-22 (`ALT-SYNC-20261022-032`); literal source is inside unresolved `GAP-ASC-20261018-001`)
 - **Pretty Neat Glaive mechanics — UNESTABLISHED.** Do not invent cost, cooldown, duration or resistance.
-- **Phasing armour — unnamed, no stated rarity.** Distinct from the shadow armour (a manual skill).
+- ~~**Phasing armour — unnamed, no stated rarity.**~~ **Resolved (owner, `ALT-SYNC-20261104-092`):** **[Odyssey Suit] (Divine, Soulbound)**. Distinct from the shadow armour (a manual skill).
 
 ## ASCENDANT Academy first instruction day — ALT-SYNC-20261022-033
 
@@ -826,3 +826,122 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 ## Open threads — ALT-SYNC-20261102-082
 - **The story of Caleb trying to sue Sable** is about to be told to Eve, Art, Artemis and Mira (Caleb disputes Phill's version).
 - **Sable's 8,300 chips:** Umbra confirms Sable "currently owns" them (earlier thread: a joke or real funds; still unresolved).
+
+
+## Open threads — ALT-SYNC-20261103-084
+- ~~**Art's Nessa cover and admissions:** Art has gone alone to inquire about Academy enrollment; no acceptance, registration or placement is established.~~ **Resolved at `ALT-SYNC-20261103-085`** — registered; see below.
+- ~~**Retirement cake (at SYNC084; misattributed to Adrian Vale, corrected to Keth Varun at `ALT-SYNC-20261103-088`):** baked/cooling, finishing parts prepared; assembly and delivery pending.~~ **Updated ALT-SYNC-20261103-087:** cake decorated and assembled; **delivery/retirement tea still pending**.
+- **Academy kitchen:** Phill's cover Jake is approved for eight supervised shadow arms (maximum two simultaneous cutting tools; safety and stop orders mandatory); next service's twelve-shadow permission remains conditional. ~~His teaching offer was not answered at the end of TX-ASC-20261103-011.~~ **Updated ALT-SYNC-20261103-087:** supervisor **Bram** accepted a culinary course for staff after classes, before dinner; not yet taught. Literal source after CAP090 remains incomplete (GAP-ASC-20261103-001).
+
+## Open threads — ALT-SYNC-20261103-085 (owner ruling, `ALT-SYNC-20261103-085`)
+- **Nessa (Art) at the Academy:** registered and attending independently (Room 224; experienced-transfer pathway; same intake). Only Phill and Art know. Open: her first lecture alongside the group (she sits apart); whether and when anyone else learns her identity; her own Academy acquaintances; private Phill/Art meetings under cover; whether she enters the Autumn Sparring Tournament (registration closes Wednesday 4 November).
+- ~~**Name clash:** a pre-existing trainee Nessa (second year)~~ **Resolved at `ALT-SYNC-20261103-086`:** that trainee is renamed **Brynn**.
+
+## Open threads — ALT-SYNC-20261103-087
+- ~~**Immediate classroom:**~~ *(Superseded at `ALT-SYNC-20261104-089`: the lecture took place.)* Seris Veyra's Three Shadows founding lecture has not begun. Jake, Vi, Charlie and Eli have chosen the front row; Nessa (Art) independently attends the cohort but must not sit or act with them. Her arrival has not yet been depicted; only Phill and Art know who she is.
+- **Kitchen:** Phill's promised culinary course for Bram's staff after classes; not yet taught. Shadow limit next service conditionally twelve with supervision and safety safeguards.
+- **Retirement:** decorated chocolate cake for Keth Varun's "retirement" tea (faculty common room) ready; delivery and tea pending.
+- **Evidence boundary:** CAP090→CAP091 gap and one non-verbatim assistant message in CAP091 (GAP-ASC-20261103-001). Exact chat export needed for literal repair.
+
+## Open threads — ALT-SYNC-20261104-089
+- ~~**Immediate:** Vale's workshop conversation after Troublebug and Hubris~~ *(Superseded at `ALT-SYNC-20261105-094`.)* (Vi and Katie present). *(The armour-demonstration offer was removed at owner request, `ALT-SYNC-20261104-091`; no demonstration is pending.)* *(Supersedes the ALT-SYNC-20261103-087 "Immediate classroom" item: the lecture happened.)*
+- **Vale:** collaboration to develop the Legendary [Mantle of the Unbroken Retreat] (adaptive response, passive safety layer; Mythical not promised); Phill's own custom outer garment (hood, mounts for 2 short swords, bow, 2 daggers); review of Phill's two permanent shadow workshop models; inspection of the Friendly Assassin Trap (no activation without Phill); revised issue/return/dispute procedures; standing welcome to the workshop.
+- **Cookies:** Vale's weekly Friday subscription at ingredient cost via Noodle; upper-years want more ("the cookie guy").
+- **Vex couriers:** Vale wants the sales contact; Phill-summoned couriers bypass Court wards (Noodle reported it); Phill will raise ward hardening with Umbra in a meeting; possible ward-scan security package. See `vex_inc/08_OPEN_CORPORATE_ITEMS.md`.
+- **Seris Veyra** is reviewing Jake's archive/governance proposal. **Talwyn Asher:** specialist safety review before any Desolation assessment; wants to study Quill's construction. **Sylas Orrin** wants to talk shadow technique in a future lesson; Umbra will introduce Sable to Quill.
+- **Old bow:** repair it as itself without hiding the damage and give it a place in Phill's workshop. Vale wants to discuss how the repair interacts with its Record.
+- **Vi's daggers:** she wants to name her **three** Legendary daggers eventually (count confirmed by the owner, `ALT-SYNC-20261104-090`).
+- **Pond ideas (not ordered):** an assassin assigned to feed the ducks; Phill's three-week reassign-and-recruit test.
+- **Charlie** wants a precision test that suits him. Vi plans to beat Phill next time.
+- Still pending from earlier today: Keth Varun's "retirement" tea and Phill's cake; Phill teaching Varun's class; Bram's after-class culinary lesson; Charlie's lecture dare.
+
+## Owner ruling — ALT-SYNC-20261104-090
+- ~~**Next after the current Vale scene:** Keth Varun's "retirement" tea with Phill's cake~~ **(done, `ALT-SYNC-20261105-094`)**, **then** Bram's after-class cooking lesson.
+- **Phill teaching Varun's class (Kobayashi Maru):** in one of Phill's free periods; date and period not set.
+- **Charlie's lecture dare:** Charlie forgot to do it during the Three Shadows lecture; someone will bring it up. Don't treat it as done or abandoned.
+
+## Open threads — ALT-SYNC-20261105-094
+- ~~**Immediate:** answer Varun's question about the envelope mechanism~~ *(answered at `ALT-SYNC-20261106-096`)*.
+- **Next:** Bram's kitchen class *(now under way, `ALT-SYNC-20261106-096`)*.
+- **Odyssey Suits for the Court:** identical suits at material cost; Vex maintenance service; one every 3 days; time-dilated workshop from the Court or Phill's patron; Vale to try making base suits; quality standards and the integration bottleneck (Eli); discretion (Seris). Needs Umbra and Court approval. Nothing agreed. **For the Court meeting (owner, `ALT-SYNC-20261105-095`):** whether issued suits are Soulbound to each wearer or transferable.
+- **Seris and Teren** want to know how Phill got his Court HQ medical approval. The medical wing head who trained him stays **unnamed** for now (owner, `ALT-SYNC-20261105-095`).
+- **Teren and Seris's disagreement:** is completing an objective enough if the team can't extract, and was the standard stated beforehand.
+- **Varun** has proposed three extra teaching sessions next month; Teren joked his retirement could become annual.
+- **Vi's revenge** for the nose-kiss.
+- **Charlie** has the head-shot video and the nonsense messages; he was worried first and is wary now.
+- **Vale's reports** of the testing (an incident report plus a separate one about the duck census).
+
+## Open threads — ALT-SYNC-20261106-096
+- ~~**Immediate:** choose and teach the cooking lesson~~ *(done, `ALT-SYNC-20261107-098`)*.
+- ~~**Sir Eggward:**~~ **Done (`ALT-SYNC-20261108-099`): Jake restored by causal surgery; bond normal; no title shown.** Original: restore Charlie (Jake Thayne) tomorrow morning at Artemis's, with Artemis present (warn her first). Methods per `07b` (causal surgery preferred). Then: Villy wants to verify the True-Chosen bond comes back intact; Artemis's greeting secret; photos private unless Charlie approves; Eli means to ask about them "repeatedly"; a possible System title.
+- **Credits:** Charlie paid Phill 200M; Phill paid Caleb 100M (Charlie mustn't find out). Eli's 15M contract with Charlie to inconvenience Jake is **not yet paid** (owner, `ALT-SYNC-20261106-097`); Charlie declined Phill's 16M one-time counter.
+- **The tennis ball:** the broad `Ball → influenced by Vilastramoz` cut is still in place (only Phill can restore it); **Viridia has the ball** (owner, `ALT-SYNC-20261106-097`).
+- **Order of the Malefic Viper:** Phill's ward-design session (senior ward engineers, security officers, talented students); possible further teaching (skills, Transcendences); Viridia's waterpark interest (Mira for marketing, Eve for commercial); the Order's private-chamber wards are bypassable (Phill teleported in; four test wards broken); Villy's bottle of personal drink; Phill to examine Villy's true form and avatar relationship someday.
+- **Vhalis lessons:** Seris, Teren and Vale's learning about testing assumptions; Teren and Seris's standards debate; Umbra on real Court contract handling (DM).
+- **Varun's class:** taught by Phill in a free period; Seris wants to attend.
+
+## Owner rulings — ALT-SYNC-20261106-097
+- **Phill's Academy restriction is off.** He didn't re-apply it after Villy's chamber, so he has his skills and full memories, combat experience included. Publicly he is still the restricted trainee "Jake". Re-applying it is his choice whenever he decides.
+- **Jake Thayne's title:** not known yet.
+
+## Open threads — ALT-SYNC-20261107-098
+- ~~**Immediate:** post-game chess analysis~~ *(done, `ALT-SYNC-20261108-099`)*.
+- **Strategy club:** "Professor Duck" agreed to teach (the club meets twice a week; an extra session pending Academy approval). Jake ↔ Professor Duck correspondence game. One trainee knows the duck as "Professor Phill" and wants another corridor lesson.
+- **Kitchen:** Bram's staff practise the pasty for the lunch menu; Phill to taste and judge.
+- **Umbra:** her **insignia of favour** (wear it or keep it cased; people may test it); her reserved second wish; a possible role-reversal scene; the avatar-threesome conversation; sensation-buffer proposals (gradual first, safeguards for anything overwhelming); Odyssey Suit years must stay Phill's choice, not owed to the Court.
+- **Caleb:** brothers; drinks with Jake once he's human; the untold "met myself because a joke went on too long" story.
+- **Story owed:** chess with Villy, then the Go games that produced a new branch of mathematics.
+
+## Open threads — ALT-SYNC-20261108-099
+- **Immediate:** the guide's answer about the conductive stick; the rest of the ward orientation walk.
+- **Vex / Academy:** Seris (now Auditor for the CoS Academy domain) is writing a proposal to hand the domain to the Academy; permissions should be separated (publishing a timetable ≠ deleting the domain). Ideas: Court operatives using Vex for silent comms; an opt-in emergency "arrive regardless" delivery. Charlie owes Phill revenge for the fox.
+- **Kitchen:** Bram's 4 persistent shadows (he believes they need a daily refresh, which is a white lie); they correct him; Mara keeps refining the pasties.
+- **Charlie and the duck:** a chess match arranged through the strategy club; "if you lose at archery, you retire from hunting" (Villy would make sure); photos.
+- **Art:** her private agreement with Phill continues; publicly Nessa; Professor Phill Quack gossip.
+- **Etiquette follow-ups:** Maerith's assessment of Jake's reception approach; Phill's ward-disruption work (he says it's already solved).
+
+## Open and closed matters — ALT-SYNC-20261108-100 (sources `TX-ASC-20261108-007`–`-022`, callbacks 167–173)
+- **Ward safety (OPEN):** seven tracer-observed flaws prompted room closure/inspection; related-ward review and suggested interdepartmental schematic discussion remain unverified/unscheduled. No catastrophic test (`-007`–`-008`).
+- **Conditional Court work (OPEN):** Umbra thinks Phill worthy of training, but he reserves mission choice/moral refusal; neither employment nor contract offered or signed. Darkwood Chimera anecdote historical details unverified (`-009`–`-010`).
+- **Stealth gallery (DONE):** two successful (Phill, Vi), two detected (Charlie, Eli); optional further practice not yet scheduled (`-010`–`-013`).
+- **Archery wager (DECIDED, PAYMENT OPEN):** Phill beat Charlie at first marked hit for **1M credits**, payment not shown; do not conflate with any separately discussed Professor Duck wager. Optional supervised practice remains possible (`-014`–`-017`).
+- **Guide's question (OPEN):** intends a letter asking whether the Academy teaches purpose as well as technique; not yet delivered or answered (`-018`).
+- **Ward-orb (UNTESTED):** blue frequency-drift prototype and ~80% estimate are **claims**; an authorised trial and team deployment remain suggestions; orb returned to Phill (`-018`–`-019`).
+- **Second-year team (FIRST RUN FAILED; NEXT WORK OPEN):** after compromised cover and failed objective, revised plan/recording review assigned for **tomorrow**; no repeat yet. The abort/halt discussion was not enacted as Court doctrine (`-019`–`-022`).
+- **Vi's cube (HELD BY VI):** the twelfth press booped; harmless; she promises a playful future response (not depicted).
+- **Most recent transcript endpoint supersedes older immediate ward-staff conversation:** Phill asks guide for next stop and tea/biscuits at `-022` msg 0013; answer not captured.
+
+## Open and closed matters — ALT-SYNC-20261109-101 (sources `TX-ASC-20261108-023`/`-024` and `TX-ASC-20261109-004`/`-005`, callbacks 174–175)
+- ~~**Tea and biscuits / next stop:**~~ **Done:** tea break, then the intelligence-and-analysis section and recreation complex.
+- **Analysis-instructor recommendation (OPEN):** Oren Thale will recommend Phill (Jake) to the intelligence-analysis instructors as someone willing to teach; no meeting or appointment yet.
+- ~~**Phill's marriage feelings about Vi (PRIVATE, OPEN)**~~ **SUPERSEDED by `ALT-SYNC-20261109-102`:** Umbra heard his longer private conversation and later told him; Phill proposed at the bar and she accepted. Their **engagement** is current, while historical original confidentiality is preserved.
+- **Billiards:** Phill offered handicap/proper games and teaching; Eli wants him to play properly. **Vi defeated Charlie** in the observed match (newer `TX-ASC-20261109-008`); her wish for another match when both are experienced remains optional, unscheduled. The fictional funeral has no real mortality consequences.
+- **Vi's payback for the pool push:** she already pulled him in; any further revenge is not established.
+- Still open from SYNC100: 1M archery payment, ward-orb test, second-year revised plan, the guide's letter, Vi's cube payback.
+
+## Open threads and newly resolved status — ALT-SYNC-20261109-102
+- **ENGAGED, wedding not planned (OPEN):** Phill's public-bar proposal to Umbra received her unequivocal yes; they are **fiancés**, not spouses. No ring, wedding date, format, ceremony, public Court announcement or discussion with Phill's other partners is shown. Umbra insisted on an autonomous shared life without losing either person's duties or existing loves. The brothers witnessed the proposal (`TX-ASC-20261109-009` msgs 0015–0019).
+- **Academy cover / potential identity exposure (UNRESOLVED):** Phill mouthed "umbra" but Vi said **"Phill"** aloud during her answer with bar patrons and a bartender nearby. There is no evidence whether Oren, bar staff or trainees heard, recognised or spread either identity. Do not state that secrecy failed or was guaranteed. Art's Nessa cover remains known only to Phill and Art.
+- **Caleb's family-home teleport connection (PROPOSED ONLY):** Caleb would consider Phill's self-usable link for private visits with family, but must consult household, arrange secure/closable endpoints and secure Court/Academy approval. Unauthorised bypass is unacceptable to Caleb. No construction, proof of function, permission, family decision or trial has occurred (`-006` msgs 0011–0016, `EXP-ASC-0140`).
+- **Pool rematch (OPTIONAL):** Vi beat Charlie and wants a future rematch after both improve. No date; Charlie did not actually die. The accepted Artemis visit request and teleport initiation are known, but the literal visit/return between `-008` and the subsequent `-009` bar scene is not captured; do not fabricate it.
+- ~~**Immediate endpoint (through `TX-ASC-20261109-009`)**~~ **SUPERSEDED by newer indexed source:** the engagement toast, delivered Last Word cocktail and Phill's chosen-brother announcement are now captured through `TX-ASC-20261109-010` msg 0015 (see `ALT-SYNC-20261109-103`).
+
+## Follow-ups after engagement toast — ALT-SYNC-20261109-103
+- **Engagement celebrations (RECORDED, not a wedding):** Charlie offered to cover the first round and ordered Phill a delivered Last Word; both brothers toasted Phill and Umbra, who are still **fiancés**. The **bill was not shown paid**. No wedding date, ring, ceremony or formal announcement to the Court or other partners on this source (`TX-ASC-20261109-010` msgs 0001–0014).
+- **Chosen-family announcement (SPOKEN, reply OPEN):** Phill told Charlie, with Caleb present, that **Eli had officially accepted Phill as a brother too**. Only the announcement and Phill's understanding are captured; the original exact acceptance exchange and Charlie's response remain outside these messages. Do not invent a legal Thayne adoption or surname change (`-010` msg 0015).
+- **Current story endpoint:** Phill finishes saying the above to Charlie in the bar, after a few minutes of quietly enjoying everyone's company. Next response is not in the indexed package. Existing Caleb family-link permission, other-partner conversations and Academy identity uncertainty remain open separately.
+
+## Open and closed matters — ALT-SYNC-20261109-104 (sources `TX-ASC-20261109-011`–`-015`, callbacks 179–181)
+- **Telling partners (OPEN):** Mira done (`-015`). Still to tell: **Art, Artemis, Eve**, in person, together where possible; **then Novi**, so she doesn't announce it first.
+- **Mira's future talk (OPEN):** about their own future; Phill to bring his own wants.
+- **Engagement ring corridor (UNTESTED):** Umbra wants to examine the resonance and test the corridor privately.
+- **Project Little Moon (OPEN, `EXP-ASC-0142`):** staged tests (passive recognition, then response to instructions; Caleb designs the authentication tests). No signature copies outside the facility meanwhile.
+- **Home plans (OPEN):** the Court poison garden, with nightshade separated from the paths and Jake consulting; Phill's decoration of part of Umbra's residence (proposals needed; reading corner; guest room); Umbra's prize book for the garden design. Married names undecided (Umbra's choice).
+- **Caleb's family suite (OPEN):** Court paperwork by Caleb; Maja's in-person visit without the child; her biometric profile; furnishing and planting; time-exclusion setting; a double-date dinner (Phill, Umbra, Caleb, Maja), with Jake on another evening. Possible later separation into its own space.
+- **Gifts offered to Caleb's family (OPEN):** protective jewellery for Maja (Caleb will ask her); wards for their home and the parents' homes (consent first). Villy wants Phill's wards around the Order.
+- **Gossip competition / FIB (NOT STARTED):** Aeon's rubric pending; one submission each; no contacting sources before the start. Leads: Villy on Jake, Maja on Caleb, Novi's giggled memory on Umbra (Umbra wants to hear it from Novi herself).
+- **Filo and the Asphodel (ONGOING):** Jake's passive observation project; tell only Villy; keep out of catalogues that visitors can see.
+- **Legacy books (OPEN):** possible future offer, the Profession book to Blue; nothing offered.
+- **Jake's lab (OPEN):** first experiments; joint redesign with Phill; Jake to contribute techniques.
+- **Pool:** Charlie wants a rematch with Vi.
+- **Telling Mira what happened with Artemis:** Phill is mid-explanation at the endpoint.

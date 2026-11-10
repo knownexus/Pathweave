@@ -79,7 +79,7 @@
 Novi chose adoption and independence and calls Phill Dad and Umbra Mum. Phill's disclosed childhood background includes teacher Mr Jackson, peer teaching with Andrew and Elliot, and two teacher parents. He said neither parent told him “I'm proud of you” or “I love you” before their deaths; do not infer their feelings. Source: File 01 and CP022.
 
 ## Currentization — ALT-SYNC-20261022-030
-- Fights in his **shadow armour** (a manual shadow skill: spikes, blunt/sharp lashes, threshold durability) over his **phasing armour** (separate unnamed equipment, no stated rarity; point-of-contact phasing). Details: `07b_Mechanics_Reference.md`. **Combined with his shadow skin (ALT-SYNC-20261027-049):** armour on top of skin, integrated, with a clean resonant voice; or skin under or over his ordinary armour. Shadow strand control and travel experiments with Umbra: `skill_sheets/Phill_and_Umbra_Shadow_Armour_Skin_and_Travel.md`.
+- Fights in his **shadow armour** (a manual shadow skill: spikes, blunt/sharp lashes, threshold durability) over his **phasing armour** (separate equipment; point-of-contact phasing; now **[Odyssey Suit] (Divine, Soulbound)** — see `reference/Phill_Crafting_Projects.md` → Odyssey Suit (owner, `ALT-SYNC-20261104-092`)). Details: `07b_Mechanics_Reference.md`. **Combined with his shadow skin (ALT-SYNC-20261027-049):** armour on top of skin, integrated, with a clean resonant voice; or skin under or over his ordinary armour. Shadow strand control and travel experiments with Umbra: `skill_sheets/Phill_and_Umbra_Shadow_Armour_Skin_and_Travel.md`.
 - B-grade Evolution Challenge recorded complete via Section 275 (True Peak B-grade).
 - Commands shadow foxes Fen and Jen (his "alpha team") and their mother Nora.
 - Passed Umbra's pre-restriction baseline; now active in the Academy as restricted **Jake** (see the undercover-exercise reference).
@@ -158,3 +158,18 @@ Apply the current Character Bible and Relationship Map identity/relationship loc
 
 ## Currentization — ALT-SYNC-20261102-082
 - Ended the poker night with over 7,000 chips (1,000 buy-in).
+
+## Engagement and Caleb's offer — ALT-SYNC-20261109-102 (`TX-ASC-20261109-006`–`-009`)
+- **Now engaged to Umbra.** Phill told Eli/Caleb privately that he could imagine Umbra as wife and himself as husband because even an ordinary, independent shared existence with her makes him happy — no diminution of his love for Artemis, Art, Mira or Eve. After Umbra revealed she had overheard, Phill confirmed the feeling, asked hypothetically, then **actually proposed on one knee before both brothers**, silently mouthing "umbra". Umbra said yes, and they kissed. He is her **fiancé, not yet husband**. No ring, ceremony/date, binding marriage conditions or other-partner notifications have occurred on this evidence.
+- Offered Eli a new autonomous family-home teleport link, with personally keyed access and alleged ward bypass, to allow more time with his family. **Only proposed and discussed**; Eli wants household consent and official permissions first. No device/link created or demonstrated here.
+- In billiards he delivered theatrical fictional funeral speeches about Charlie's pool defeat. Charlie remained alive; Phill privately contacted Artemis via Chosen Covenant, and initiated a shadow trip with Umbra and Jake Thayne in the earlier capture, but intervening visit dialogue is not preserved by the following bar capture.
+
+## 9 November — engagement toast and brotherhood news (ALT-SYNC-20261109-103)
+- As new fiancé of Umbra, Phill thanked Jake Thayne/Charlie for witnessing their happy engagement, called Umbra his future wife and accepted Charlie's invitation to a celebratory first round. Charlie chose a **Last Word** cocktail, delivered to Phill; the group toasted **"To us"**. No wedding occurred, and the tab was not shown settled (`TX-ASC-20261109-010` msgs 0001–0006).
+- After affection and quiet companionship, Phill **told Charlie**, with Caleb/Eli present: **"Eli has officially accepted me as his brother too."** This confirms his expressed understanding of Caleb's chosen-brother acceptance and directed disclosure, but the precise original acceptance exchange is not shown in this capture. He did not adopt a surname or acquire legal relation on page (`-010` msg 0015).
+
+## 9 November afternoon — ALT-SYNC-20261109-104 (sources `TX-ASC-20261109-011`–`-015`, callbacks 179–181)
+- **Engaged to Umbra**; made her ring. Will be **Phill Thayne** outside the Academy and "Jake" at it.
+- Showed his private facility (`reference/Phill_Private_Library_and_Research_Facility.md`); gave Jake a lab and Caleb's family a suite; met Maja.
+- Told Mira of the engagement (no hierarchy; a future talk agreed). Art, Artemis, Eve and Novi not told yet.
+- Gossip competition with Aeon as judge (not started).

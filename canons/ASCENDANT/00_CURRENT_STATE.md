@@ -2,17 +2,17 @@
 
 **BRANCH GUARD:** ASCENDANT persistent canon only. Never use this state to update ROOT.
 
-**Current checkpoint:** ALT-CP-20261102-034 — Phill's soul space — rotating obstacle course finished and debriefed; Art's Alibi; poker reveal
-**Latest sync attempt:** `ALT-SYNC-20261102-082` — `PARTIAL` (exports `TX-ASC-20261102-026`/`-027`/`-029` indexed and promoted; B-grade Class per-level bonuses not established)  
+**Current checkpoint:** ALT-CP-20261109-042 — Mira's living room, Phill and Umbra telling Mira of their engagement
+**Latest sync attempt:** `ALT-SYNC-20261109-104` — PARTIAL (owner export of 9 Nov indexed against captures CAP 000110–000114; all safe new facts merged; older coverage/provenance remain PENDING).
 **Last complete safe-canon sync:** `ALT-SYNC-20261022-033`  
-**Saved endpoint:** ALT-CP-20261102-034.  
-**Scene status:** paused for maintenance; do not advance the story as part of maintenance.  
-**Transcript source:** owner export `TX-ASC-20261102-026`/`-027` (266 msgs, exact, continuous from `[[start]]` after `TX-ASC-20261102-012`; then `-029` (8 msgs; endpoint = `-029` msg 0008); contains CAP-ASC-20261102-000066..079); chunks `140`–`143`.  
+**Saved endpoint:** `TX-ASC-20261109-015` msg 0077, **Mira's living room**, 9 Nov afternoon. Phill and Umbra have told Mira they are engaged (Mira is happy, also a little wobbly; she cried, got cuddles and comfort cookies, and wants a future talk with Phill). Umbra has told the proposal story and the "three deaths" of Charlie's pool career. Phill has just said the best part was visiting Artemis to tell her the bad news; **Mira, concerned, asks whether he actually convinced Artemis that Jake was dead and what exactly he told her.** (It was a joke Artemis played along with: `TX-ASC-20261109-011` 0093–0101.) Jake Thayne is in his new lab and Caleb is writing paperwork in the family suite, both inside Phill's time-dilated facility.
+**Scene status:** paused at the latest indexed evidence. New checkpoint `ALT-CP-20261109-042` at that endpoint; owner OOC naming rulings (`-015` 0078–0081) follow it.
+**Transcript source:** owner export `TX-ASC-20261109-011`–`-015` (437 msgs) **overlaps** the live captures: `-011` 0003–0033 = `TX-ASC-20261109-006`/`-007`, 0080–0091 = `-008`, 0106–0124 = `-009`, 0128–0142 = `-010` (callbacks 176–178, SYNC102/103, not re-indexed). **New:** `-011` 0035–0079 (rest of the pool match), 0093–0105 (the Artemis visit, previously missing), 0126–0127, and `-012` 0001 – `-015` 0081 (callbacks 179–181). Each event is indexed once.
 **Rotation note:** the exact CP033 state is in `state_archive/00_CURRENT_STATE_THROUGH_ALT-CP-20261102-033.md`.
 
 ## Names — read before writing any Academy scene
 
-The four covers are the same people, not new characters. Each cover has its own record in `character_sheets/covers/`; keep cover facts there and real-person facts on the real person's records.
+The covers are the same people, not new characters. Each cover has its own record in `character_sheets/covers/`; keep cover facts there and real-person facts on the real person's records.
 
 | Cover (spoken at the Academy) | Real person | Room |
 |---|---|---|
@@ -20,13 +20,15 @@ The four covers are the same people, not new characters. Each cover has its own 
 | **Vi / Vierna** | Umbra | 217 |
 | **Charlie** | Jake Thayne | 211 |
 | **Eli / Elias** | Caleb Thayne | 219 |
+| **Nessa** | **Art** — independent; known only to Phill and Art | 224 |
 
-- **Dialogue** in public uses the covers. **Narration** may use real names now that Phill knows them, but must never let "Jake" be ambiguous: when both could be meant, write "Charlie (Jake Thayne)" or "Jake (Phill)".
+- **Owner naming ruling (`TX-ASC-20261109-015` 0078–0081, supersedes the old rule):** when the characters know the real identities and no cover is needed (private places, Phill's facility, visits off the Academy), use **real names** in narration and dialogue: **Jake** = Jake Thayne, **Phill** = Phill. **Dialogue labels and Vex-chat sender names always use real names** (`Phill:`, `Jake:`, `Umbra:`, `Caleb:`), whatever the alias. Characters **say** the cover names only where the undercover context needs it (in public at the Academy). Never let "Jake" be ambiguous; outside private settings, Phill is "Jake" only as a spoken cover. Outside the Academy Phill now styles himself **Phill Thayne**.
 - Jake Thayne and Caleb are biological brothers; Phill is their chosen brother. **Thread Phill** is Phill's contingency projection, not a separate person.
+- **Nessa (Art)** is registered and attending, independently of the four (owner ruling, `ALT-SYNC-20261103-085`). Experienced-transfer pathway after excellent entrance assessments; same intake; most core classes overlap; she chooses her own seat. Publicly she and the four are strangers, except her brief admissions introduction to Jake (Phill), who gave her a cookie. **Only Phill and Art know** — Vi, Charlie, Eli, Mira, Artemis, Eve, Novi and all Academy people do not. Her memories and abilities are fully retained; her unfamiliarity is a performance, not amnesia. She drops the act only in genuine privacy with Phill. The second-year trainee formerly recorded as Nessa is now **Brynn** (`ALT-SYNC-20261103-086`). Record: `character_sheets/covers/Nessa_cover_of_Art.md`; timetable: `reference/Court_of_Shadows_Training_Academy_Nessa_Timetable.md`; all five: `reference/Academy_Timetables_Quick_Reference.md`.
 - **"Umby"** is Phill's established private nickname for Umbra.
 - **Sable** is Phill's shadow-fox creation and Umbra's companion. Sable remains Jake Thayne's passenger from the carriage dare.
 
-## Exact present endpoint — ALT-CP-20261102-034
+## Earlier checkpoint endpoint — ALT-CP-20261102-034 (superseded for resumption)
 
 **When/where:** still the late night of the day after the Court day; Phill's soul space, after the rotating obstacle course.
 
@@ -47,14 +49,15 @@ All 1 Nov B-grade facts (Human (B) 350, Adaptive/Curious Spirit of Man, [Evoluti
 
 ## Memory state
 
-- Phill, Umbra and Caleb: factual/autobiographical memory restored; combat experiential memories remain sealed.
+- Phill, Umbra and Caleb: factual/autobiographical memory restored; combat experiential memories remain sealed. Phill lifted his restriction in Villy's chamber (`TX-ASC-20261106-003` msg 0062; owner `ALT-SYNC-20261106-097`: not re-applied then). **On the morning of 8 Nov he reinstated his Academy block on his combat experience and instinct** (`TX-ASC-20261108-002` msg 0020, `ALT-SYNC-20261108-099`); his life memories, relationships and skills remain available. His sealed state is not public.
 - Jake Thayne's Academy seal was removed by Phill with Jake's approval when he put on the Aegis. Jake means to re-seal his combat experience before they go back, then take it off again for his fight with Phill.
 - The Aegis AI is **Horizon** (named by Jake, 2 November). The Aegis is the suit; Horizon is the AI.
 
 ## Commitments
 
-- **Tonight:** Phill stays the night with Art.
-- **Tomorrow:** Three Shadows lesson (Seris Veyra); Charlie's lecture dare; Vale's tea and Phill's cake; Phill teaches Varun's class using the Kobayashi Maru assessment; Vex Inc. Court proposal; reverse biscuit dare; matching pajamas; Villy's timeout box.
+- ~~**Tonight:** Phill stays the night with Art.~~ Done (the night before this lesson day).
+- **Recent Academy events (through 9 Nov):** 8 Nov training tour/assessment, then 9 Nov analysis and recreation complex, followed by the billiards game, mock pool funeral, accepted Phill–Umbra engagement, and the bar toast. Phill's latest on-page statement to Charlie is that Eli has officially accepted him as a chosen brother too. All four are fully enrolled (owner); unchanged commitments elsewhere still apply.
+- **9 Nov afternoon (`ALT-SYNC-20261109-104`):** Vi won the pool match (Charlie potted the black early); Phill gave Artemis a mock eulogy for Charlie's pool career; Phill made Umbra her **engagement ring**; she affirmed she's comfortable with his other partners during the engagement and marriage. They walked in the Academy gardens, then Phill showed Umbra, Jake and Caleb his **private library and research facility** (record: `reference/Phill_Private_Library_and_Research_Facility.md`). He gave Jake his own lab, gave Caleb's family a suite there, and met **Maja** (Caleb's wife) by comms. The gossip competition is set up (Aeon will judge; not started). **Telling partners:** Mira first (done), then Art, Artemis and Eve, then Novi.
 - The **Phill/Jake fight** is agreed for once Jake's combat seal is off; **no date is set**.
 
 ## Open threads
@@ -62,16 +65,21 @@ All 1 Nov B-grade facts (Human (B) 350, Adaptive/Curious Spirit of Man, [Evoluti
 - **Court:** formal Operational Review Associate terms; Arbiter working session; Shadow Adviser designation; aware-shadow working group; Shadownet testing; chess with a senior official; first assignment. Jake Thayne and Caleb know the job and Court-day abilities, not the Arbiter/Shadow Adviser detail.
 - **Vex Inc. and Court:** security training / penetration-testing partnership agreed in principle; Jake Thayne drafts the services proposal; Umbra routes it. Academy casino remains separate.
 - **Phill and Arthur:** Arthur's containment/decoy and contingency remain active; Umbra, Jake and Caleb want no repeat meetings until better understood.
-- **Academy:** sparring tournament Saturday 7 November (registration closes Wednesday 4 November); Tessa; old-courtyard markings; kitchen-coordinator approval; Lysa's attraction to Jake (canon; unacknowledged); Adrian Vale.
+- **Academy:** sparring tournament Saturday 7 November (registration closes Wednesday 4 November); Tessa; old-courtyard markings; kitchen-coordinator approval; Lysa's attraction to Jake (canon; unacknowledged); Adrian Vale. **New (`ALT-SYNC-20261104-089`):** Vale mantle collaboration and Phill's custom garment; Seris reviewing his archive proposal; Talwyn's Desolation safety review (she alone knows); Quill/Sable introduction; Vale's weekly Friday cookies via Noodle; Court wards bypassable by Phill's couriers (raise with Umbra); old-bow repair; Vi naming her daggers.
 - Revenge coalitions against Phill: **Mira + Novi** and **Art + Artemis**; Irish-dance date; recurring cuddle appointment. Umbra's debts to Mira and Art.
-- **Court poison garden** with Umbra. **Art's pottery** and Phill's mug. **Horizon:** Jake's testing and restriction levels.
+- **Court poison garden** with Umbra ("somewhere that's ours"); Phill may decorate part of her residence (reading corner, guest room). **Engagement:** tell Art, Artemis and Eve, then Novi; Mira's future talk; ring corridor test; Project Little Moon tests; Caleb's family-suite approval, Maja's visit and the double-date dinner; Aeon's gossip rubric; Charlie's pool rematch. **Art's pottery** and Phill's mug. **Horizon:** Jake's testing and restriction levels.
 
 ## Still-open maintenance boundaries
 
 - Historical coverage repairs remain unresolved unless an exact authorized source repairs them; never reconstruct missing literal wording.
-- Semantic-index backlog: `TX-ASC-20261101-006`–`-008` remain `pending` (their content is covered by `TX-ASC-20261102-011`).
+- `GAP-ASC-20261103-001`: CAP090→CAP091 missing literal breakfast and classroom turns, and one CAP091 assistant timetable message is not verbatim. Original exact export needed.
+- Semantic-index backlog: **zero** as of `ALT-SYNC-20261104-089` (all packages through `TX-ASC-20261104-005` are `semantic_index: done`).
 - Chunk numbers `135`–`137` are used twice in `reference/transcript_callback_index/` (parallel indexing sessions); both sets are valid.
 
-## Resume instruction
+## Resume instruction — ALT-SYNC-20261109-104
 
-Resume in Phill's soul space immediately after Umbra's "You should sue him." / Jake starting to laugh; Caleb has just asked that Phill's version be noted as likely defamation. The course and post-mortem are finished. Do not recap unless asked.
+**Location:** Mira's living room, 9 Nov afternoon (private; real names in narration and dialogue labels). Present: Phill, Umbra and Mira. Jake Thayne is in his lab and Caleb in the family suite, inside Phill's 300:1 facility (opened from the Academy gardens).
+
+**Relationship state:** Phill and Umbra are **engaged, not married**. She wears the shadow-and-crystallised-intent ring he made (it lets her form a corridor to him from her Realm; untested). Umbra is comfortable with Phill keeping Mira, Art, Artemis and Eve during the engagement and marriage. Marriage is not a hierarchy; it does not make that relationship more than the others (owner). **Mira** now knows; Art, Artemis, Eve and Novi do not (Artemis knows only the mock funeral). Partners are told first, together where possible, then Novi. Mira wants a talk about her own future with Phill.
+
+**Exact endpoint** `TX-ASC-20261109-015` msg 0077: after Phill says the best part was visiting Artemis to tell her the bad news, Mira asks, concerned, whether he actually convinced Artemis that Jake was dead, and asks him to start from the beginning: what exactly did he tell her? The next reply is Phill's. No recap or advancement until RP resumes.

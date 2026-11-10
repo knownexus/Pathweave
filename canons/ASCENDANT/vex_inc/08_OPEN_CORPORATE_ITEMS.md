@@ -90,3 +90,19 @@ Phill established a future personal choice conversation with the conscious Syste
 - Authority attaches to roles, not relationships.
 - Founder operational override is accountable and recorded, not secret bypass.
 - Employee welfare/privacy does not become productivity surveillance merely because technology permits it.
+
+## Courier snakes — on page at ALT-SYNC-20261104-089
+- Phill summoned **Vex courier VEX-CR-017 "Noodle"** (bounded courier construct; delivery and transaction handling; friendly names at Art's insistence) and told Quartermaster Vale that Vex sells **courier subscriptions** (construct, training on its use, maintenance, support). Product record written at `ALT-SYNC-20261104-090`: `07_DIVISIONS_BRAND_AND_IP.md` → Product lines. Still open: price/tiers, owning department, written terms of service.
+- **Operating rule stated:** routine couriers need permission from someone with ward authority and refuse work otherwise; couriers scan wards to find a route and delete the scan data afterwards. Phill-summoned couriers can bypass the Court's wards (Noodle reported it was easy). Ideas only: a ward-scan **security package**, "espionage snakes".
+- **Leads:** Vale wants the sales contact. Phill named Artemis and the Malefic Viper as customers willing to give references and Nevermore as a prospective client (paperwork in progress; matches the Nevermore proposal above). He referred Vale to "marketing" for water slides.
+
+## Court Odyssey Suit supply and maintenance — proposed at ALT-SYNC-20261105-094
+- Phill offered the Court identical Odyssey Suits at material cost, with **maintenance as an ongoing Vex service**. Production would be by Phill (Divine enchantments) with possible base-suit fabrication by Court craftsmen (Vale). Not agreed. Open: which party contracts (Phill personally or Vex), maintenance pricing, IP/licensing of the documented process, Security & Risk (Artemis) review, and how it fits the Vex–Court security partnership.
+
+## Order of the Malefic Viper leads — ALT-SYNC-20261106-096
+- **Waterpark** interest from Viridia (Hall Master): Phill referred her to marketing (Mira) and commercial (Eve). Not quoted.
+- **Ward-design teaching** for the Order: Phill personally (whether through Vex is not established); his designs remain proprietary.
+
+## Vex-Chat items — ALT-SYNC-20261108-099
+- **CoS Academy domain handover** to the Academy (Seris drafting the proposal; separate permissions recommended). Whether the domain belongs to the Court or the Academy is not settled.
+- **Court operative comms** on Vex (idea) and the opt-in **emergency delivery mode** (proposed).

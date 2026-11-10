@@ -206,3 +206,47 @@ Like Section 2, this is **not a question Phill can answer**. It is a documented 
 
 ## Open questions — ALT-SYNC-20261102-082
 - How many rebuys did Jake make, and how do Phill's "over 7,000" and the 8,300 chips he gave Sable fit together (`TX-ASC-20261102-029` msgs 0001-0006)?
+
+## Open questions — ALT-SYNC-20261104-089
+- ~~**Umbra's daggers:**~~ **Resolved (owner, `ALT-SYNC-20261104-090`): three is correct; "2 knives" was a slip.** Canon and the on-page narration (`TX-ASC-20261104-005` msg 0019) have **three** Legendary daggers gifted at dinner, but the owner's OOC prompt (msg 0018) said "the 2 knives I gave her on our date". Three, or does "2 knives" mean something else (the older wager knives)? Canon left at three.
+- ~~Does Phill's Divine phasing armour get a name?~~ **Resolved (owner, `ALT-SYNC-20261104-092`):** the **[Odyssey Suit] (Divine, Soulbound)**.
+- Does Umbra actually assign an assassin to the ducks?
+
+## Open questions — ALT-SYNC-20261105-094
+- ~~Are Court-issued Odyssey Suits Soulbound to each wearer like Phill's, or transferable?~~ **Owner (`ALT-SYNC-20261105-095`): to be settled in a Court meeting** as part of the standard-issue proposal (thread in `05_Open_Threads_and_Unfinished_Business.md`). Not decided in canon.
+- ~~Who does Phill mean by the Court HQ medical wing head who trained and approved him?~~ **Owner (`ALT-SYNC-20261105-095`): leave them unnamed for now.** Canon: an unnamed head of the Court HQ medical wing trained and approved Phill for emergency field medicine (consistent with his 27 Oct medical-wing experiments). Don't invent a name until play gives one.
+- Does the Court accept the standard-issue proposal, and does Aeon provide a time-dilated workshop?
+
+## Open questions — ALT-SYNC-20261106-096
+- ~~Did Phill re-apply his Academy memory/skill restriction?~~ **Owner (`ALT-SYNC-20261106-097`): no.** It is still off.
+- Does Jake Thayne receive a System title for the egg experience? **Owner (`ALT-SYNC-20261106-097`): not known yet**; decide at or after the restoration. *(Restoration done at `ALT-SYNC-20261108-099`; no title shown on page; still open.)*
+- ~~Where is the tennis ball now, and will Phill restore its broad severance?~~ **Owner (`ALT-SYNC-20261106-097`):** it keeps the broad `Ball → influenced by Vilastramoz` severance and **is still with Viridia**.
+- Does Eli actually pay Charlie the 15M? **Owner (`ALT-SYNC-20261106-097`): not yet.** The contract stands unpaid.
+
+## Open questions — ALT-SYNC-20261107-098
+- How long does Phill stay a duck tonight, and does "Professor Phill" get noticed by staff?
+- When, and in what form, does Umbra use the reserved wish?
+
+## Open questions — ALT-SYNC-20261108-099
+- What does the guide conclude about the conductive stick, and does Phill demonstrate it?
+- Does the Court or the Academy take ownership of the CoS Academy Vex domain?
+
+## Source boundaries — ALT-SYNC-20261108-100 (sources `TX-ASC-20261108-007`–`-022`, callbacks 167–173)
+- Darkwood Chimera example in `TX-ASC-20261108-010` is a character's anecdote; exact external-source details have not been verified and must not be promoted as historical objective facts.
+- ~~`ALT-INDEX-20261108-008`: Jake Thayne Strength 45,000 vs 45,477~~ **Answered (owner, 9 Nov):** 45,477 is correct; 45,000 was a simplification.
+
+## Open questions — ALT-SYNC-20261109-101 (sources `TX-ASC-20261108-023`/`-024` and `TX-ASC-20261109-004`/`-005`, callbacks 174–175)
+- How does Eli finish his reply, and does Phill ever tell Vi what he said about marriage?
+- Does the intelligence-analysis department take up Oren's recommendation?
+- Is Oren Thale staff, a senior trainee or something else? (Role not stated beyond guide.)
+
+## Open questions — ALT-SYNC-20261109-104 (sources `TX-ASC-20261109-011`–`-015`, callbacks 179–181)
+- How will Art, Artemis and Eve react to the engagement, and how will Novi?
+- What is the memory that Novi giggled about?
+- Will Umbra take a married name? (Her choice; undecided.)
+- Does the ring's corridor work as intended?
+- Can the Little Moon construct interact with or spoof Umbra's shadows?
+- What is in the training room and the workshop?
+- Will Court approval be given for Caleb's family to use the suite?
+- What will Aeon's gossip rubric be?
+- Will Blue ever be offered the Profession Legacy?

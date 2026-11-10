@@ -1,5 +1,7 @@
 # Goddess Artemis — Current Character Mirror (ALT)
 
+**Deep-time/avatars safeguard (owner 2026-11-05):** Artemis spent over four eras one step from Godqueen (Ch. 1162); exact birth era and age unknown. She usually keeps her true body in her divine realm meditating, training and advancing skills while her avatars handle politics (Ch. 1209). Do not restrict her to a single physical scene/activity, nor invent unlimited simultaneous bodies, unearned knowledge or no avatar cost. **Art is a separate independent person**, not an Artemis avatar. See ../../reference/Primal_Hunter_Temporal_Scale_and_Divine_Manifestations.md.
+
 **System profile (levels, stats, titles, skills, equipment):** `../system_profiles/Gods_and_Entities_System_Profile.md` (`ALT-SYNC-20261101-070`).
 
 **Authority:** fast-reference mirror only; higher-authority ALT canon wins.
@@ -68,3 +70,9 @@ Competent, proud, playful and dangerous without becoming authoritarian. Her will
 
 ## Currentization — ALT-SYNC-20261102-082
 - Met Sable ("more companion than construct").
+
+## ALT-SYNC-20261106-096 — Sir Eggward
+- Caring for Jake Thayne as a phoenix egg in a nest with a silver bow until tomorrow morning; named him "Sir Eggward Thayne". Will be present at the restoration and plans to greet him with "Good morning, Sir Eggward. You've hatched beautifully." Holds the private photos (Phill deleted his copies).
+
+## ALT-SYNC-20261108-099
+- Hosted the restoration; gave Villy bounded, visit-only entry to her house; showed Jake the photos and asked his consent before giving Phill a copy.

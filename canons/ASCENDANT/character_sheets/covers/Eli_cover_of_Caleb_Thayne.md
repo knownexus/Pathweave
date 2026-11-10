@@ -46,7 +46,7 @@ Source key (all paths under `canons/ASCENDANT/`): **UE** = `reference/Court_of_S
 - Charlie (Jake Thayne): steady deadpan foil; deploys the axolotl plush's look against him; left Room 214 with Charlie (CBI-055; CS "Scene").
 - Jake (Phill): friend; received the axolotl plush; predicted the Cookie Assassin note would make people speculate (CBI-055 "Cookie Assassin note").
 - Vi (Umbra): friend/fellow recruit (CBI-055).
-- Anira Pell and trainees Sera, Tomas, Nessa, Corin, Lysa, Daren: met as part of the group; no individual relationship established (CB "Academy NPCs").
+- Anira Pell and trainees Sera, Tomas, Brynn (second year), Corin, Lysa, Daren: met as part of the group; no individual relationship established (CB "Academy NPCs").
 
 ## 5. Who knows the truth
 
@@ -112,3 +112,17 @@ Cover-layer facts from the owner-designated canonical transcript, in story order
 
 ## ALT-SYNC-20261030-059 (30 Oct)
 - Heard Phill's Court-day abilities; felt the spiritual pressure; "respiratory weapon" test; received a courier kiss; asked precise questions on causal cost.
+
+## ALT-SYNC-20261103-085 — Nessa (Art)
+- A new-intake trainee **Nessa** (Room 224) is Art under cover (owner ruling, `ALT-SYNC-20261103-085`). This cover's wearer does **not** know that; publicly Nessa is a complete stranger. Do not let the wearer recognise, react to or treat her familiarly. See `Nessa_cover_of_Art.md`.
+
+## Gallery and training debrief, 8 November — ALT-SYNC-20261108-100 (sources `TX-ASC-20261108-007`–`-022`, callbacks 167–173)
+- Eli/Caleb was detected in gallery stealth after an unexpected guard stop forced a wooden-partition knock despite careful route/footstep planning; his older movement habits remained sealed. He wished to practise again and contributed thoughtful analysis of cover/communication risks, the Ranged Court archery lesson and second-year debrief. He was an Academy trainee, **not acting with Judge authority**.
+
+## 9 November — proposal witness and family-link discussion (ALT-SYNC-20261109-102)
+- Eli (Caleb) was Phill's quiet confidant about his hopes for marriage with Umbra; he spoke about his own wife, child and desire for protected family time. Phill offered a personally keyed independent teleport link to and from Caleb's home; Caleb is interested **only after** family consultation and Court/Academy security approval. No actual link/permission/test.
+- Eli directly witnessed Phill's later **real** proposal to Vi/Umbra at a bar and her acceptance. He knows they are **engaged**; his knowledge of the earlier talk should not be transferred to others. Charlie's funeral was a fictional pool joke that made him laugh, not a real death.
+
+## 9 November — toast and chosen-brother announcement (ALT-SYNC-20261109-103)
+- Under **Eli** cover, Caleb proposes an engagement toast and says **"To Jake and Vi"** while the brothers celebrate, preserving Academy cover names. Charlie offered the first round; no payment shown (`TX-ASC-20261109-010` msgs 0001–0006).
+- Phill, with Caleb present, announces to Charlie that **"Eli has officially accepted me as his brother too."** This is a source-backed announcement, **not** a transcript of the original acceptance or a legal family change. Caleb's reply and Charlie's response are not captured (`-010` msg 0015).

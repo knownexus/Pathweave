@@ -48,7 +48,7 @@ Source key (all paths under `canons/ASCENDANT/`): **UE** = `reference/Court_of_S
 - Jake: his girlfriend in his understanding; she checked his disguise sat naturally; at intake he kissed her cheek and rested against her; endpoint: in Room 214 on his bed, "Come sit with me, love." (TX-ASC-20261020-009 msg 0007; LSL ALT-INDEX-20261021-007; CS "Scene").
 - Valued that Jake did not make himself the centre of Lysa and Daren's moment (CBI-055 "Dinner economics").
 - Charlie and Eli: friends/fellow recruits; teases Charlie ("If the timetable gods are kind, Charlie gets dawn conditioning.") (TX-ASC-20261021-002 msg 0006).
-- Registrar Anira Pell, trainees Sera, Tomas, Nessa, Corin, Lysa, Daren: met as part of the group; no individual Vi relationship established (CB "Academy NPCs"; UE §9, §11).
+- Registrar Anira Pell, trainees Sera, Tomas, Brynn (second year), Corin, Lysa, Daren: met as part of the group; no individual Vi relationship established (CB "Academy NPCs"; UE §9, §11).
 
 ## 5. Who knows the truth
 
@@ -138,3 +138,20 @@ Cover-layer facts from the owner-designated canonical transcript, in story order
 
 ## ALT-SYNC-20261030-059 (30 Oct)
 - Released the safeguard for Phill's changed restriction; carried and kissed on the circuit; unrestricted.
+
+## ALT-SYNC-20261103-085 — Nessa (Art)
+- A new-intake trainee **Nessa** (Room 224) is Art under cover (owner ruling, `ALT-SYNC-20261103-085`). This cover's wearer does **not** know that; publicly Nessa is a complete stranger. Do not let the wearer recognise, react to or treat her familiarly. See `Nessa_cover_of_Art.md`.
+
+## Academy tour continuation — ALT-SYNC-20261108-100 (sources `TX-ASC-20261108-007`–`-022`, callbacks 167–173)
+- Vi/Umbra passed stealth-gallery objective using conscious theory and careful improvisation while old trained movement instincts remained sealed. Her true identity as the Mistress is **not** revealed to instructors or trainees during their questions about her.
+- Professionally considers Phill worth training, not instantly contracting; argues individual emergency halt authority, informed risk and leader responsibility independently of his position. Keeps the **harmless** beep/boop metal cube (twelfth press boops), vows playful payback, and requires disclosure of any truly hazardous gift.
+
+## 9 November — engagement under Vi cover (ALT-SYNC-20261109-102)
+- Vi is Umbra, not a second woman. She privately overheard Phill/Jake discussing domestic marriage hopes with Eli, later **disclosed that she heard**, and said she could picture those ordinary days and wanted independence, Court responsibilities and all existing relationships preserved. Phill then genuinely proposed at the occupied bar and **Vi/Umbra freely accepted**. They are **engaged**, not married; Charlie and Eli witnessed the proposal.
+- **Knowledge boundary:** Phill **mouthed** the true name "umbra", while Vi **spoke** the name "Phill" in her acceptance; it is not established that Oren, bartender or other patrons heard/recognised it or that her Mistress identity became public. She still does **not** know Art=Nessa. Her happiness does not remove her autonomy or her other commitments.
+
+## 9 November — Vi's first engagement toast (ALT-SYNC-20261109-103)
+- Vi/Umbra relishes her new status as Phill/Jake's **fiancée**, warmly thanks Charlie, likes the joke that she'll be his future sister-in-law, and toasts **"To us, darling"**. She tells Phill she is amazed by how happy the unexpected proposal makes her, looks forward to unremarkable days together, and values being surprised without needing to organise everything. She remains independent, **not yet married**, and did not reveal herself as the Mistress to any identified Academy outsider in this capture (`TX-ASC-20261109-010` msgs 0001–0014).
+
+## ALT-SYNC-20261109-104 (sources `TX-ASC-20261109-011`–`-015`, callbacks 179–181)
+- **"Jake and Vi are engaged"**, just as Phill and Umbra are. Wears the engagement ring. Won the pool match against Charlie.

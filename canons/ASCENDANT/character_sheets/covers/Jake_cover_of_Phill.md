@@ -74,7 +74,7 @@ Source key (all paths under `canons/ASCENDANT/`): **UE** = `reference/Court_of_S
 - Eli: friend; Jake gave him an axolotl plush with Eli's flat "Charlie said something stupid" look (CBI-055; UE §11).
 - Registrar **Anira Pell**: processed kitchen form; received a cookie and a box of five (CBI-055 "Kitchen-access form").
 - Assessing instructor (unnamed in CBI-054/TL): received a cookie after assessment (TL item 3).
-- Trainees: **Sera** (Room 215, age not established), **Tomas** (216), **Nessa** (second year), **Corin** (third year), **Lysa** and **Daren** (befriended at dinner; tentative Sunday picnic) (CB "Academy NPCs"; UE §9, §11; OT).
+- Trainees: **Sera** (Room 215, age not established), **Tomas** (216), **Brynn** (second year), **Corin** (third year), **Lysa** and **Daren** (befriended at dinner; tentative Sunday picnic) (CB "Academy NPCs"; UE §9, §11; OT).
 - Instructor at Gallery 3: **Keith Varun** (spelling as in CB/TL; see COVER_SOURCES.md) (CB "Academy NPCs").
 
 ## 5. Who knows the truth
@@ -240,3 +240,48 @@ Cover-layer facts from the owner-designated canonical transcript, in story order
 
 ## ALT-SYNC-20261030-059 (30 Oct)
 - Afternoon: Response to Compromise (Teren Voss); in the rooms the restriction was changed (factual and autobiographical memory restored, combat experiential memory sealed); evening run (`TX-ASC-20261029-007`–`-012`, callback `108`–`113`). One lapse: Jake Thayne shouted a real name and Phill replied "Eli!"; a trainee glanced over.
+
+## ALT-SYNC-20261103-085 — Nessa (Art)
+- Art is registered and attending as **Nessa** (Room 224, same intake) (owner ruling, `ALT-SYNC-20261103-085`). **Phill knows** Nessa is Art; Vi, Charlie and Eli do not. Publicly Jake and Nessa met once near admissions, where he introduced himself and gave her a cookie — nothing more. In public he calls her Nessa, she sits apart, and any private meeting must preserve the cover; they drop the act only in genuine privacy. Their real relationship is unchanged. See `Nessa_cover_of_Art.md`.
+
+## ALT-SYNC-20261103-087 — kitchen and front-row lecture
+- Supervisor **Bram** accepted Jake's after-class culinary lesson for kitchen staff; Jake used eight supervised shadows and was offered twelve conditionally for next service, subject to kitchen safety and stop orders. He finished decorating the chocolate cake for Keth Varun's "retirement" tea; delivery is pending. He prepared a restaurant-style steak/egg breakfast and brioche French-toast dessert for himself, Vi, Charlie and Eli.
+- The four went to the Instruction Hall for Seris Veyra's Three Shadows founding lesson and chose the front; lecture not yet begun. Jake (Phill) privately knows Nessa is Art; Vi, Charlie and Eli do not, and their public relationship to Nessa is that of strangers. Nessa must not sit with them, and her arrival has not yet happened on-page. See Nessa cover record and GAP-ASC-20261103-001 (incomplete literal continuation).
+
+## ALT-SYNC-20261104-089 — lesson day
+- **Staff know about "Jake":** Seris has his archive proposal. Talwyn has his private disclosures (aware companion, covering, **Desolation**, self-reported). Talwyn and Sylas know his nascent Authority, causal negation and claimed healer clearance. Vale knows of a Divine infiltration/escape armour and a Transcendent item, that he runs a company (couriers, water slides; Artemis and the Malefic Viper as customers, Nevermore prospective) and the general nature of his future operational-review role.
+- **Public:** the class saw full armour, a greatsword and the kitten. "The cookie guy". Seen kissing Vi. Communication baseline record notes a procedural violation.
+- **Holdings:** signed training kit; custom outer garment in design with Vale. Weekly cookie delivery to Vale by Noodle.
+
+## ALT-SYNC-20261105-094 — Odyssey Suit and the tea
+- Faculty and classmates at the tea know Jake has a **Divine** survival suit that withstood a heart wound and a head shot, that he says he's a Court-HQ-approved emergency medic, and that he offered identical suits to the Court at material cost. Vale and Charlie know he has 2,048 cognitive threads. "Jake" won Varun's envelope game by writing the prediction exactly.
+
+## ALT-SYNC-20261106-096 — tea and simulation
+- At the faculty table "Jake" built and ran a full contract simulation, played the bidding war, swapped a paper for an egg, and turned Charlie into a phoenix egg. Faculty now know he can do causal-state swaps and transformations, and that Charlie has a patron. His sealed combat state stays private.
+
+## ALT-SYNC-20261106-097 — restriction state
+- **Behind the cover, Phill's memory/skill restriction is currently OFF** (lifted at Villy's, not re-applied; owner ruling). Public perception is unchanged: staff and trainees treat "Jake" as a restricted novice. Nobody at the Academy knows the restriction is down.
+
+## ALT-SYNC-20261107-098 — evening
+- The common room watched "Jake" (actually a causal puppet) beat the strategy club's senior trainee; he told her he works in the kitchens and is open to a correspondence game. The duck "Professor Phill" is publicly unconnected to Jake. Umbra's insignia of favour is kept cased while he plays the ordinary recruit.
+
+## ALT-SYNC-20261108-099
+- Combat-experience block **reinstated**. Publicly: excellent in Court Etiquette (reception exercise; party blower; two-second reports); the Academy chat saw the fox "from Charlie". Seris knows the truth. Bram's kitchen relies on "Jake's" persistent shadows.
+
+## Academy tour continuation — ALT-SYNC-20261108-100 (sources `TX-ASC-20261108-007`–`-022`, callbacks 167–173)
+- Under Jake cover, Phill passed the stealth corridor through deliberate cognitive-thread observation, won the 1M-credit first marked-hit bow wager against Charlie (payment unshown), then built a near-centre novice archery grouping through practice and a sling. No new System skill or restored prior bodily habits; Strength/general physical coordination remain.
+- Values ethical autonomy in Court work, accessible leadership, reflective debrief and safe planning. Blue ward-frequency orb remains untested and returned to him. The latest durable transcript ends with him asking guide for next stop and tea/biscuits. No confirmed enrolment.
+
+## ALT-SYNC-20261109-101 (sources `TX-ASC-20261108-023`/`-024` and `TX-ASC-20261109-004`/`-005`, callbacks 174–175)
+- Fully enrolled (owner). Under Jake cover he solved IA-017 and IA-042, will be recommended to the intelligence-analysis instructors, and revealed his billiards history (three-time European champion before integration) to Oren, Vi, Charlie and Eli. Told Eli privately that he thinks of marriage with Vi.
+
+## 9 November — private hopes to actual engagement (ALT-SYNC-20261109-102)
+- Jake is **Phill's Academy cover**. Initially Phill privately told Eli/Caleb that he imagined marrying Vi/Umbra and enjoying ordinary home/work life. Umbra heard through goddess-level perception and later told Phill; he then asked hypothetically, before kneeling and **actually proposing in the bar**. The answer was **yes**: Phill and Umbra are **fiancés**, not married (`TX-ASC-20261109-009` msgs 0017–0019). Charlie and Eli explicitly witness. Phill mouthed Umbra's true name (not said aloud) while Umbra did **say** "Phill" in her response; whether bystanders recognised him is **unknown**. Public Academy identity is still Jake absent later evidence.
+- Phill offered Caleb a *proposed* independent home teleport link, subject to household consent and Court/Academy authorisation, not built. Pool-room faux eulogies about Charlie's career were jokes, not a real death.
+
+## 9 November — fiancé toast and brotherhood statement (ALT-SYNC-20261109-103)
+- Under Academy cover **Jake**, Phill thanks **Charlie** for witnessing his accepted proposal to **Vi** and joins a toast. Charlie offers to pay for a round and orders a **Last Word**, delivered to Phill; Eli toasts **"Jake and Vi"**. The couple remain **engaged, not married**; no payment completion, wedding arrangements or public-cover exposure confirmed (`TX-ASC-20261109-010` msgs 0001–0014).
+- Phill tells Charlie with Eli present that **Eli has officially accepted Phill as his brother too**. This is an actual announcement by Phill, while the details of the underlying acceptance and Charlie's reply are not captured (`-010` msg 0015).
+
+## ALT-SYNC-20261109-104 (sources `TX-ASC-20261109-011`–`-015`, callbacks 179–181)
+- At the Academy he stays **Jake**; outside it he styles himself **Phill Thayne**. "Jake and Vi" are engaged as covers too. In-public cover story for his portal: a rich scion's storage artifact.

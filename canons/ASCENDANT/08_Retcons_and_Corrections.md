@@ -2,11 +2,33 @@
 
 # Retcons and Corrections
 
+## Owner correction: quartermaster tenure, deep time and avatars — 2026-11-05
+
+**ASCENDANT OOC portrayal/setting correction, not an in-world event, checkpoint, new manifestation, or stat change.**
+
+- **Jorren Vale:** 23 years means **23 years serving as quartermaster** (TX-ASC-20261104-003), not a 23-year-old. The inaccurate 5 November narration is superseded. Exact age is unknown; his veteran professional standing remains.
+- **Time:** Eras last billions of years. Villy, Aeon, Wyrmgod, Valdemar, Umbra and Minaga are of ancient multiversal ages; Artemis's exact year-age unknown. D-grade+ do not require ordinary food/sleep, though they may still experience mental exhaustion and choose rest. Long chosen projects and subjective time-dilated work should not be equated with mortal overwork. Chamber compatibility remains case-specific.
+- **Divine plurality:** Gods may employ multiple avatars while true bodies continue other work; this is not universal unlimited attention, automatic knowledge or evidence that a specific avatar is present. Valdemar's homunculi are different from conventional avatars. Minaga's real shared-mind clones differ; Morenaga and Art are independent; Eve is one continuous person with Nevermore.
+
+Detailed chapter anchors and limits: reference/Primal_Hunter_Temporal_Scale_and_Divine_Manifestations.md.
+
 **Purpose:** This document catalogues every RETCON-type entry from `ooc_ledger.md`, presenting the pre-correction (draft/old) version against the corrected (canon) version, with segment reference. **In every case below, the corrected version is the sole authoritative canon.** The old/draft version listed is included only for archival clarity — a record of what was said and then struck — and must never be treated as canon by a future reader of this archive.
 
 **Last chapter covered:** Chapter 72 (source segments through seg_144, then continuation exports nc_001-nc_029 \= Chapters 45-67 and nc2_001-nc2_004 \= Chapters 68-72). RC-18 onward come from the continuation material.
 
 **Chapter cross-reference:** A spot-check was performed against `output/chapters/` for a representative sample of these retcons (Nevermore sign-up desk, Villy's punches, Blue's appearance, Morenaga's name, the reunion/Valdemar-reveal deferral, the arena-Artemis prior-knowledge retcons). All spot-checked chapters correctly reflect the corrected canon, several with explicit in-chapter "Retcon note"/"Canon status" callouts. **No chapter was found to have kept a retracted or pre-retcon detail.** This was a spot-check, not an exhaustive line-by-line audit of all 44 chapters against all 20 retcons below — see the note at the end of this file.
+
+---
+
+## Phill-approved character visual correction — Art / Artemis (2026-11-03)
+
+**Scope:** visual portrayal and image-generation continuity only, not a new in-story transformation, event, item grant or change of skills.
+
+- **Previous Art visual reference (2026-09-28):** short messy chestnut pixie; petite stature without a numeric height. Artemis was generally similar with long hair, height unspecified.
+- **Current corrected Art appearance (Phill, 2026-11-03):** **164 cm**, petite and naturally proportioned adult wood elf, **naturally white / silver-white short tousled pixie**, soft round heart-shaped freckled face, large hazel-green eyes, gentle outward-pointing ears, realistic neck, torso and leg proportions. Keep the same recognizable face and anatomy across high-quality cinematic domestic and hunting depictions.
+- **Current corrected Artemis height:** **164 cm exactly**, equal to Art; Artemis retains **long** hair. This does not independently lock its precise style or colour.
+- **Clothing / poses:** Art can wear soft, smooth lightweight opaque home fabrics and comfortable knits, or practical flexible ranger/hunting layers and bow/quiver when appropriate. Her clothing and poses are scene-dependent, not permanent possessions, behaviours or facts implied by illustrative reference images. Preserve believable body geometry in sitting, curled, crouching, standing and archery positions.
+- **Authority:** the current visual lock in `01_Character_Bible.md` and the updated `reference/Character_Visual_Identity_Bible.md`; dedicated Art and Artemis sheets mirror these. The original 2026-09-28 Art prompt is preserved for provenance and is **superseded wherever it conflicts**.
 
 ---
 
@@ -402,3 +424,86 @@ Portrayal corrections the owner issued in play; the corrected version is control
 
 ## Corrections — ALT-SYNC-20261102-082
 - **Package IDs:** the CI importer gave the CAP-079 capture package the ID `TX-ASC-20261102-026`, already used for the owner export on this branch; the capture package was renumbered `TX-ASC-20261102-028`. Anything citing `-026` means the owner export.
+
+## Corrections — ALT-SYNC-20261103-086
+- **Second-year trainee renamed (owner, 3 November):** the second-year trainee met during the first-evening classroom exploration (`ALT-CP-20261021-027`) is now **Brynn**, not Nessa, so that "Nessa" refers only to Art's Academy cover. This supersedes "Nessa (second year)" wherever it appears in transcripts, ledger archives and older ledger entries (`ALT-SYNC-20261103-085`); those sources are left unchanged as evidence. Nothing else about the trainee changes.
+
+## Corrections — ALT-SYNC-20261103-088
+- **Retirement-cake recipient (maintenance correction, evidence-based; owner may override):** the chocolate cake Phill (cover Jake) baked and decorated at Academy breakfast is for **Keth Varun's** mock "retirement" (from careless hypothetical declarations) tea in the faculty common room, promised in `TX-ASC-20261029-004` to the instructor whom owner correction `ALT-SYNC-20261029-057` names Keth Varun. The assistant narration line "Then Adrian Vale was getting a proper cake." in `CAP-ASC-20261103-000088` conflated the raw-transcript label "Professor Vale" with student **Adrian Vale**; the user never named a recipient in `TX-ASC-20261103-008`–`-012`. SYNC084/087 text naming Adrian Vale is superseded in live canon (current state, timeline, open threads, Jake cover record, crafting projects, callback index 141). Immutable captures and older ledger entries keep the original wording as evidence. Adrian Vale remains a student; no retirement is established for him.
+
+## Corrections — ALT-SYNC-20261104-089
+- **Charlie (Jake Thayne) drift (owner, `TX-ASC-20261104-002` msgs 0024–0025):** his "kiss from Jake" lines (msg 0023) are superseded. He is brotherly with Phill and loves Artemis; keep him sharp and substantive, not a running punchline.
+- **Vale's credulity (owner, `-005` msg 0002):** Vale must not casually accept extraordinary crafting claims (a Sacred item in an hour); he verifies.
+- **Phasing armour status (owner, `-003` msg 0042):** the phasing armour is **finished and Divine**. Supersedes "prototype, no rarity" in live records.
+- **Containment devices (owner, `-003` msgs 0048, 0054):** the triangular Desolation containment device is the **Assassin Trap [Mythical]**; a no-Desolation **Friendly Assassin Trap [Mythical]** exists.
+
+## Corrections — ALT-SYNC-20261104-092
+- **Phasing armour named (owner):** the finished Divine phasing armour is the **[Odyssey Suit] (Divine; Soulbound)**. This supersedes "unnamed, no stated rarity" in the stat sheet, `07b`, Phill's character sheet, the current-mechanics sheet and open threads. Record: `reference/Phill_Crafting_Projects.md` → Odyssey Suit.
+
+## Corrections — ALT-SYNC-20261105-093
+- **Odyssey Suit and interference (owner clarification):** the suit resists or ignores magical interference unless it is backed by Authority. Supersedes "spatial isolation… or other sufficiently powerful interference can prevent the transfer": only Authority-backed interference (or a destination that is genuinely gone or unreachable) stops Anchor of Return.
+
+## Corrections — ALT-SYNC-20261105-094
+- **Writing style (owner, `TX-ASC-20261105-002` msgs 0016–0019):** the sitcom-like turn is superseded; characters have their own initiative; the retirement party is re-grounded from `TX-ASC-20261029-004`.
+- **Umbra's cover (owner DM, `-001` msgs 0017–0022):** in public she is Vi; "my operatives" was a slip, not a reveal.
+- **Anchor of Return cost:** "substantial portion" is now about **30%** of the Emergency Reserve; integrity overdraw over 5% needs maintenance (owner, on page).
+
+## Owner correction — 5 November 2026: absolute endpoint-aware severance
+
+- **Superseded portrayal:** The assistant incorrectly presented Phill's successful severances as barriers subject to pressure, ongoing maintenance, stronger Authority reasserting the original connection or a new route automatically bypassing it. **Once a specified connection/function is successfully severed, it is absolutely gone until Phill restores it.** Difficulty/opposing Records and Authority govern **achieving** the cut, not sustaining it.
+- **Semantics and endpoint selection are core mechanics:** Source-side `Villy → can influence ball` is much harder than recipient-side `Ball → can be influenced by Villy`. The latter is an attack on the ball's susceptibility, not a prohibition imposed on Villy. If the correctly conceptualised broad recipient-side connection is successfully cut, mediated influence (cloth, proxy etc.) by Villy does not resolve on the ball. No ongoing counterforce, negation or maintenance is involved; unrelated connections remain.
+- **Do not rewrite old events:** Villy's cloth grip did occur under the **earlier narrower direct avatar–ball cut**. The broader recipient-side cut was *declared* immediately before Phill stopped the scene OOC; success and Villy's reaction are **not yet adjudicated**. Prior "maintained death denial," "continued projectile severance authority" and other similar interpretations are superseded as explanations of completed severances; keep their historical events and independently maintained proxy architecture. Detail: File 02 [Desolation of Connection] and File 07b "Absolute severance, inverse endpoints and semantic scope."
+
+## Corrections — ALT-SYNC-20261106-096
+- **Phill's sealed combat state (owner, `TX-ASC-20261106-001` msg 0050):** not public; the simulated report records only his observable lack of trained combat execution.
+- **Public names (owner, `-003` msg 0032):** Eli used "Jake" for his brother in front of faculty; void. Use Charlie.
+- **Charlie's location (owner, `-005` msgs 0070–0071):** Charlie's lines in the faculty lounge (msg 0069) are void; he is an egg with Artemis.
+- **Severance resistance narration (`-004` msg 0010):** "authority-level links resisted… post-severance" framing is superseded by the owner's absolute-severance rule (`-004` msgs 0015–0016; `07b`).
+- **Thread count narration (`-003` msg 0063):** "1,024 cognitive threads" is narration error; canon is 2,048 comfortable threads.
+
+## Corrections — ALT-SYNC-20261107-098
+- **Umbra's hair (owner, `TX-ASC-20261107-004` msg 0070):** black, not silver; narration across this export that says "silver hair/eyes" is superseded (see the 7 Nov visual-identity lock).
+- **"Little moon" (owner, same message):** Phill's nickname for Umbra, not hers for him; her "little moon" line is void.
+- **Caleb's role (owner, `-003` msg 0088):** at the Academy he is Eli, an undercover trainee, not acting as a Judge.
+- **Odyssey Suit reaction (owner, `-001` msg 0031):** re-grounded against the transcript; her concern is the Court treating his years as owed, not surprise at his plan.
+- **Exporter contamination:** `-004` msgs 0042/0045/0048/0051/0054/0057 are stray copies of `TX-ASC-20261106-005` user messages and carry no events.
+- **Intimacy pacing (owner, `-001` msgs 0112–0133):** skipped or summarised scenes are superseded per `control/00j`.
+
+## Corrections — ALT-SYNC-20261108-099
+- **Contamination:** `TX-ASC-20261108-001` msgs 0005/0008/0011/0014 are unrelated messages from another conversation; they carry no events and their content is not recorded.
+- **Umbra's appearance (owner, `-002` msg 0080):** short messy black pixie cut per the visual lock; narration giving her longer hair is superseded.
+- **Shadelette (owner, `-001` msg 0053):** Umbra coined "Shadelet"; "Shadelette" is Phill's spelling, reserved for him.
+- **Art on the dorm floor (owner, `-001` msg 0029):** Nessa (Art) is in Room 224 on the same floor; only Phill and Art know.
+- **Knowledge (owner, `-001` msg 0164):** Artemis has no knowledge of what Phill learned with Villy.
+- **Charlie's ward expertise (owner, `-006` msg 0061):** he isn't a ward specialist.
+- **Vex privacy (owner, `-006` msg 0030):** Vex chat isn't visible to others unless shared.
+- **Restriction:** the SYNC097 "restriction off" ruling is superseded from `-002` msg 0020, when Phill reinstated his combat-experience block.
+
+## Academy corrections — ALT-SYNC-20261108-100 (sources `TX-ASC-20261108-007`–`-022`, callbacks 167–173)
+- **Owner `TX-ASC-20261108-009`:** invented Vi/Umbra claims that Phill would forget the stealth objective or dislike a long wait are not established opinions. Ground her judgement in her actual prior professional assessment and independent agency.
+- **Owner `TX-ASC-20261108-013` msg 0009:** all four undercover participants have the *usual movement knowledge, instincts and muscle memory* sealed. Phill uses separately tasked cognitive threads to reconstruct movements; Umbra consciously applies retained theoretical knowledge; Charlie/Jake Thayne and Eli/Caleb have neither automatic compensator. Knowing movement theory does not instantly confer flawless execution.
+- **Owner `TX-ASC-20261108-016` msg 0015:** Phill's underlying strength and general coordination persist; the seal does not prevent **new** movement patterns being learned through repetition. New novice archery practice is **not restoration** of prior muscle memory or acquisition of a System skill.
+- `ALT-INDEX-20261108-008` **remains PENDING**: owner says Jake Thayne Strength 45,000 while earlier level-349 system profile lists 45,477. Exact scope/rounding is not resolved by this sync.
+  - **RESOLVED (owner, 9 Nov):** Jake Thayne Strength is **45,477** as in his system profile; "45,000" (and Charlie's "forty-five thousand") was a simplification, not a correction.
+
+## Corrections — ALT-SYNC-20261109-101 (sources `TX-ASC-20261108-023`/`-024` and `TX-ASC-20261109-004`/`-005`, callbacks 174–175)
+- **Overlap (index once):** export `TX-ASC-20261109-001`–`-005` msgs 3–237 are the same events as `TX-ASC-20261108-007`–`-024`; never count them twice. The `-020`/`-021` duplicate debrief appears once in the export.
+- **Owner `TX-ASC-20261109-004` 0024–0026:** pacing. With 2,048 threads at doubled speed Phill finishes a packet in about 3 seconds while others are still on page one. Vi calls only Phill "darling", not Charlie. Don't overgenerate scenario data.
+- **Owner `-005` 0004:** **all four are fully enrolled**. The guide's "if you choose to enrol" was assistant error; this supersedes SYNC100's "formal enrolment not established". Don't have Vi recite room numbers.
+- **Owner `-005` 0006:** personalities re-grounded (no drift into generic characterisation).
+- **Owner `-005` 0026:** Eli didn't know Phill's pool history.
+- **Owner `-005` 0038:** "ten years" means ten years of nightly pool before the System, not ten years with Umbra.
+
+## Corrections and rulings — ALT-SYNC-20261109-104 (sources `TX-ASC-20261109-011`–`-015`, callbacks 179–181)
+- **Overlap (index once):** export `TX-ASC-20261109-011` matches captures `-006`–`-010` at 0003–0033, 0080–0091, 0106–0124 and 0128–0142. Don't count those twice. The export lacks the assistant replies at 0080–0091; the capture has them.
+- **Callback 177's missing Artemis visit** is now available: `-011` 0093–0101 (a mock eulogy; Jake alive; Artemis played along).
+- **Owner `-015` 0078–0081, naming:** use real names (Jake for Jake Thayne, Phill for Phill) whenever the characters know the identities and no cover is needed. **Dialogue labels and Vex-chat sender names always use real names.** Aliases appear only when characters address each other that way in-story for the undercover context. This supersedes the earlier "dialogue in public uses covers" wording in `00`.
+- **Owner `-014` 0024:** Caleb (and everyone) addresses Phill directly when he's present, not in the third person.
+- **Owner `-015` 0052:** don't exclude further marriages, but don't suggest them. **Marrying Umbra doesn't make that relationship more than the others**; it's another form of expression.
+- **Owner `-013` 0046:** re-ground knowledge: Jake is an alchemical genius; Umbra is "trillions of years old"; both recognise what they see.
+- **Owner `-012` 0084:** the two Legacy books are full Legacy books (bestow and guide).
+- **Owner `-014` 0004 (in character):** the Lotus's shadow is a structure based on Umbra's shadows, **not** the crescent she gave him.
+- **Owner-delegated designs accepted as canon:** the Atlas of Inquiry; the Eclipseheart Asphodel's name and profile; Filo's timeline; Jake's lab; the Umbral Lotus method; the family suite. Don't extend them beyond `reference/Phill_Private_Library_and_Research_Facility.md`.
+- **Skill name:** the owner's "[shadow assembly]" is Phill's **[Shadowed Assembly]** (Legendary).
+- **Maja:** now confirmed as Caleb's wife (replacing "relationship not stated").
+- **"Little Moon":** also the name of Phill's shadow-signature research project, in addition to his nickname for Umbra.

@@ -1,0 +1,33 @@
+schema: pathweave-transcript-package/v1
+transcript_id: TX-ASC-20261107-004
+canon: ASCENDANT
+date: 2026-11-07
+title: Kitchen Menu Planning
+classification: exact
+status: immutable
+canon_effect: evidence_only
+source_original_name: Kitchen_Menu_Planning_2026-11-07T03-49-19-543Z_part-004-of-005.md
+source_sha256: 0a200454ef740fc5d596f647b40ecf9418d9516726639e1f84a2c87a07e0b4bb
+notes: |
+  Imported from upload Kitchen_Menu_Planning_2026-11-07T03-49-19-543Z_part-004-of-005.md; 0 immediately repeated byte-identical message blocks removed.
+  Raw upload preserved at canons/ASCENDANT/transcript_archive/source_imports/2026-11-07/Kitchen_Menu_Planning_2026-11-07T03-49-19-543Z_part-004-of-005.md.
+sharding:
+  target_messages: 100
+  preferred_min_messages: 75
+  preferred_max_messages: 125
+  hard_max_messages: 130
+  preserve_user_assistant_exchange: true
+  range_basis: retained-visible-message-ordinal
+parts:
+  - sequence: 001
+    file: shard-001_messages-0001-0090.md
+    legacy_path: canons/ASCENDANT/transcript_archive/source_imports/2026-11-07/Kitchen_Menu_Planning_2026-11-07T03-49-19-543Z_part-004-of-005.md
+    legacy_byte_start: 0
+    legacy_byte_end: 102991
+    git_blob: 8f4106cbf6de7ccca947aa2a4a1923ac1f1fca48
+    bytes: 102991
+    sha256: 0a200454ef740fc5d596f647b40ecf9418d9516726639e1f84a2c87a07e0b4bb
+    message_count: 90
+    messages_start: 0001
+    messages_end: 0090
+    boundary_reason: source-end

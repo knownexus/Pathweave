@@ -107,3 +107,21 @@ Apply the current Character Bible and Relationship Map identity/relationship loc
 
 ## Currentization — ALT-SYNC-20261102-082
 - Sable rode his shoulder all evening; lost to Phill's pair of 2s after folding the stronger hand; rebuy count "classified".
+
+## Current state — ALT-SYNC-20261106-096
+- **Temporarily a phoenix egg ("Sir Eggward Thayne")** by consent, in Artemis's care until tomorrow morning. Phill holds his full scan and causal state for restoration. Records and Truesoul continuity persist; Villy's bond reports him alive but can't locate him. No memories of the egg period expected. See `07b` identity/manifestation section and callback 155.
+- Paid Phill 200M Credits; holds Eli's 15M "inconvenience Jake" contract (unpaid).
+
+## Restored — ALT-SYNC-20261108-099
+- **No longer an egg.** Restored on the morning of 8 Nov by Phill's causal surgery at Artemis's (Villy present). The egg period is in his Records; he has no memory of it; Villy's bond is normal; no title shown (owner: unknown yet). He has seen Artemis's photos and Phill has a copy (Jake agreed).
+
+## 9 November — billiards and brother's engagement (ALT-SYNC-20261109-102)
+- As Charlie, Jake Thayne played Vi/Umbra at pool and **lost** (she states she won), after which Phill delivered ridiculous mock funeral/eulogy speeches about Charlie's pool career; Charlie was alive throughout. They kept the joke running at a social bar after the group had arranged a private Artemis visit. Do not invent a new phoenix-egg death, resurrection or religious encounter from the prank.
+- Jake Thayne, together with Caleb, **witnessed** Phill proposing to Umbra in the bar and her explicit acceptance. He knows they are **engaged**, but does not thereby learn other private confidential conversations or Art/Nessa's real identity. His own relationships and interests remain intact.
+
+## 9 November — celebrating Phill's engagement and hearing the brotherhood news (ALT-SYNC-20261109-103)
+- As Charlie, Jake Thayne warmly thanks Phill for including him as an engagement witness, says he is glad the couple are happy and that he has Phill's back. He jokes that Vi/Umbra will be his future **sister-in-law**. He offers to buy the first round and selects a **Last Word** cocktail for Phill, after the playful funeral of his own pool career, and offers a sincere toast. The bartender delivered the drink; the **final payment is not confirmed** (`TX-ASC-20261109-010` msgs 0001–0006).
+- Phill subsequently tells Charlie (with Eli present) that **"Eli has officially accepted me as his brother too."** Charlie has now **been told** this by Phill; **Charlie's reaction is not captured**. He should not retroactively know the exact acceptance exchange unless already learned elsewhere. No biological or legal kinship change (`-010` msg 0015).
+
+## 9 November afternoon — ALT-SYNC-20261109-104 (sources `TX-ASC-20261109-011`–`-015`, callbacks 179–181)
+- Lost the pool match to Vi (potted the black early); mock eulogy delivered to Artemis. Welcomed Phill as brother of both Thaynes. Received his own alchemy lab ("Project Little Bro") in Phill's facility, and is studying Filo non-invasively (tell only Villy). Proposed the gossip competition and is its likeliest victim.
