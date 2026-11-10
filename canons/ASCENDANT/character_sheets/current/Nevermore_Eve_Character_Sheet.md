@@ -78,3 +78,6 @@ Independent, thoughtful, affectionate on her own terms, comfortable saying no, a
 - A non-sexual night with Phill in the library.
 - Her first pancake, "Pancrete", is Specimen 001 for the Order's Materials Archive (enthusiastic consent; plaque review; anonymised visitor submissions). Attempt #2 bends.
 - Pancake lessons from Phill are planned. She is on the hydroponics-lab tour.
+
+## 10 November — ALT-SYNC-20261110-106 (source `TX-ASC-20261110-006` (CAP 000115), callback 187)
+- Now knows about Filo and the Eclipseheart Asphodel (shown in Phill's hydroponics lab).

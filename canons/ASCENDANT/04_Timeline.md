@@ -1829,3 +1829,6 @@ Continuing from CP039 (sources: `TX-ASC-20261108-001`–`-006` (owner export, 55
    - The alchemy competition.
    - The antidote vial.
 5. **Endpoint (`ALT-CP-20261110-043`).** Phill shadow-teleports Villy, Viridia, Jake and Eve to the outside of his hydroponics lab, and Villy says "Lead the way." Outside elapsed time during the 300:1 library night is not stated.
+
+## 10 November: Villy meets Filo — ALT-SYNC-20261110-106 (source `TX-ASC-20261110-006` (CAP 000115), callback 187)
+- In Phill's hydroponics lab, with Viridia, Jake and Eve present, Phill reveals the Eclipseheart Asphodel. Villy rates it as a competition entry ("It fucking counts"); then Phill shows Filo, the real entry (a very strong opening; final score pending). He hands over his notes and offers to lend Villy the copy (`-006` 0003–0021).

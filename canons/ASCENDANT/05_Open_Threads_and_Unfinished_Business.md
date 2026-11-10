@@ -958,3 +958,9 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 - **Pancake lessons for Eve**, and her goal of beating Phill.
 - **Untested or unexamined:** Umbra's ring corridor; the nature of the Desolation soul flame.
 - **Carried forward:** the Family Intelligence Bureau rubric (Aeon); Mira's future talk; the Caleb/Maja suite visit.
+
+## Open and closed matters — ALT-SYNC-20261110-106 (source `TX-ASC-20261110-006` (CAP 000115), callback 187)
+- ~~**What is in the hydroponics lab?**~~ **Shown:** the Eclipseheart Asphodel and Filo, revealed to Villy, Viridia and Eve, with Jake present.
+- **Phill–Villy alchemy competition (OPEN):** Phill's first entry is **Filo**. Villy will give a final score after reviewing the records, failure modes and Phill's level of intervention, and after verifying Filo's development. His provisional verdict: a very strong opening entry.
+- **The Filo journal copy (OPEN):** Phill has offered to lend Villy the copy; Villy's answer is not captured. The original stays in the facility. Villy has promised not to copy or remove anything without permission.
+- **Filo's secrecy (ONGOING):** the knowledge circle is now Jake, Caleb, Umbra, Villy, Viridia and Eve. Viridia: no Order inventory or report entry without Phill's agreement.

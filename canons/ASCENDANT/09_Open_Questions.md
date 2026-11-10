@@ -258,3 +258,7 @@ Like Section 2, this is **not a question Phill can answer**. It is a documented 
 - How much outside time passed during the library night (300:1)?
 - Which ingredient did Phill hint at for the competition? What is in the hydroponics lab?
 - Does Umbra's ring corridor work as intended?
+
+## Open questions — ALT-SYNC-20261110-106 (source `TX-ASC-20261110-006` (CAP 000115), callback 187)
+- ~~What is in the hydroponics lab?~~ Answered (the Asphodel and Filo). Whether Filo was the ingredient Phill hinted at is implied, not stated.
+- Does Villy borrow the journal copy, and what final score does he give Filo?

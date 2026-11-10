@@ -142,7 +142,7 @@ Everything can be reconfigured. Jake may change anything, designing it with Phil
 - Phill may later separate the suite into a space of its own; Maja would rather use it first.
 
 ## Knowledge and security boundaries
-- Filo and the Asphodel's seed are secret. Jake and Umbra know their value; Villy may be told.
+- Filo and the Asphodel's seed are secret. **Who knows (as of `ALT-SYNC-20261110-106`):** Jake, Caleb, Umbra, Villy, Hall Master Viridia and Eve. Keep the list short (Villy). Nothing goes in any Order inventory or competition report without Phill's express agreement, not even an identifying reference (Viridia).
 - Project Little Moon's implications (possibly spoofing a divine signature) are known only to Phill, Umbra, Jake and Caleb.
 - There is no Court or Academy approval yet for Caleb's family use.
 
@@ -151,3 +151,8 @@ Everything can be reconfigured. Jake may change anything, designing it with Phil
 - **Jake's lab:** the explosion-sound projection can be switched off from Phill's tablet (Phill did so). Its reaction sphere uses the same principle as Jake's egg restoration. Described to Villy: causal isolation, temporal controls, venom chambers, an arrow-coating range, and an ordinary desk and chair.
 - **Hydroponics lab (the "botanical garden"):** Villy, Viridia, Jake and Eve are at its entrance (current scene). Villy has deliberately not looked inside.
 - **Kitchenette:** Eve's pancake attempts; the pan was teleported out along her relationship to it.
+
+## Update — ALT-SYNC-20261110-106 (source `TX-ASC-20261110-006` (CAP 000115), callback 187)
+- **Hydroponics lab:** Villy, Viridia, Jake and Eve were shown in. Phill revealed the **Eclipseheart Asphodel**, then took **Filo** from the side panel; Filo was put back afterwards.
+- **Filo is Phill's first submission** in the Phill–Villy alchemy competition. Villy's mark is provisional: a very strong opening entry, with the final score waiting on the records, the failure modes, how much the method depends on Phill personally, and verification of Filo's development.
+- **Notes:** a thick book of cultivation notes, including documented failures, is kept in a **hidden drawer beneath Filo's panel**. That book is a **copy**; the original records stay in the facility (Viridia's advice). Phill has offered to lend the copy to Villy; his answer is not captured.

@@ -11,7 +11,7 @@
 - Parent fork: ROOT (legacy `MAIN`) at `CP-20261002-004 / SYNC-20261002-003`
 - Last checkpoint ID: `ALT-CP-20261110-043`
 - Last successful **complete** safe-canon sync ID: `ALT-SYNC-20261022-033`
-- Latest sync attempt: `ALT-SYNC-20261110-105` (`PARTIAL — 10 Nov export TX-ASC-20261110-001–005 indexed; new facts merged; older provenance/coverage remain unresolved`)
+- Latest sync attempt: `ALT-SYNC-20261110-106` (`PARTIAL — CAP 000115 indexed; new facts merged; older provenance/coverage remain unresolved`)
 - Next checkpoint sequence: `044`
 - Pending/PARTIAL ASCENDANT checkpoints: `1` (`ALT-CP-20261031-031`)
 - Pending named coverage-repair items tracked here: `10`
@@ -135,3 +135,14 @@ Archived verbatim in `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-202
 - `transcripts/packages.yaml` (`TX-ASC-20261110-001`–`-005` done).
 
 **Still open:** as `ALT-SYNC-20261109-104`. Semantic-index backlog: zero.
+
+## ALT-INDEX-20261110-011 — Villy meets the Eclipseheart Asphodel and Filo
+**Status:** MERGED by `ALT-SYNC-20261110-106`.
+**Source:** `TX-ASC-20261110-006` msgs 0001–0021 (CAP 000115; callback 187). Continues from CP043; no overlap with the 10 Nov export. No fight; no experiment (a competition assessment, not a test).
+- [competition] Filo is Phill's first entry, with a provisional "very strong" mark from Villy (final mark pending records and verification).
+- [knowledge] Villy, Viridia and Eve now know about Filo. Viridia: no Order record without Phill's agreement. The notes are a copy (the original stays in the facility), offered on loan to Villy.
+
+## ALT-SYNC-20261110-106 — CAP 000115: Villy meets Filo
+**Status:** PARTIAL (all safe known facts merged; older items remain).
+**Targets updated:** `00_CURRENT_STATE.md` (endpoint currentized; also fixes the resume instruction, which SYNC105 had left at SYNC104's endpoint), `01`, `04`, `05`, `09`, `reference/Phill_Private_Library_and_Research_Facility.md`, the Villy and Eve current sheets, callback `187`, and `transcripts/packages.yaml` (`TX-ASC-20261110-006` done). Checkpoint `ALT-CP-20261110-043` retained; next checkpoint sequence stays `044`.
+**Still open:** `GAP-ASC-20261103-001`, older coverage repairs, `ALT-CP-20261031-031` provenance, the currentization bonus question, Jake's title. Semantic-index backlog: zero.

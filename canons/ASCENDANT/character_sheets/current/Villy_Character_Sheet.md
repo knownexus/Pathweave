@@ -77,3 +77,6 @@ Phill discarded the first generated Villy arrival; the corrected replay controls
 - Testing Phill's interface antidote vial (keeps one).
 - In an alchemy competition with Phill.
 - Waiting at the hydroponics-lab door; he chose not to look inside first.
+
+## 10 November — ALT-SYNC-20261110-106 (source `TX-ASC-20261110-006` (CAP 000115), callback 187)
+- Shown the Eclipseheart Asphodel and Filo in Phill's facility; Filo is Phill's first entry in their alchemy competition, provisionally rated very strong. Holds Phill's notes; Phill has offered to lend him the copy (answer not captured). Advised keeping the circle of people who know short.
