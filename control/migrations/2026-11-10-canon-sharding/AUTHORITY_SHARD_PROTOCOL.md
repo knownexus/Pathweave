@@ -49,12 +49,14 @@ The same strictly non-authoritative framing now covers:
 - `character_bible_preview/manifest.json`: 38 exact fragments, 75 source sections. A character's original `##` section may span multiple fragments; the manifest returns **all** required `part_indices`.
 - `relationship_map_preview/manifest.json`: 38 exact fragments, 81 source sections. Original relationship/identity locks are retained without rewriting or reinterpretation.
 
-Both are validated by `control/tools/validate_canon_shard_previews.py` and checked in the existing repository validation workflow; the feature branch additionally triggers that workflow. Route search is by section heading only, not a comprehensive entity search.
+Both are validated by `control/tools/validate_canon_shard_previews.py` and checked in the existing repository validation workflow; the feature branch additionally triggers that workflow. Heading lookup is precise. The additional literal mention search finds terms inside dated source sections but **is not semantic matching, current-fact confirmation, or evidence of a character's knowledge**.
 
 ```bash
 python3 control/tools/validate_canon_shard_previews.py validate
 python3 control/tools/validate_canon_shard_previews.py lookup character_bible "## Mira"
 python3 control/tools/validate_canon_shard_previews.py lookup relationship_map "Phill & Mira"
+python3 control/tools/validate_canon_shard_previews.py search character_bible Umbra
+python3 control/tools/validate_canon_shard_previews.py search relationship_map "engaged"
 python3 control/tools/test_validate_canon_shard_previews.py
 ```
 

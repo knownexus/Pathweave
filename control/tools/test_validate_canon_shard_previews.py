@@ -8,7 +8,7 @@ import tempfile
 import unittest
 
 from validate_canon_shard_previews import (
-    DOMAINS, MIGRATION_ROOT, ShardPreviewError, lookup_heading, validate_domain
+    DOMAINS, MIGRATION_ROOT, ShardPreviewError, lookup_heading, search_mentions, validate_domain
 )
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -32,6 +32,21 @@ class PreviewTests(unittest.TestCase):
             self.assertGreaterEqual(len(matches), 1)
             self.assertTrue(all(hit["authority_mode"] == "preview_only" for hit in matches))
             self.assertTrue(all(hit["preview_paths"] for hit in matches))
+
+    def test_literal_search_finds_dated_additions(self):
+        for domain in DOMAINS:
+            matches = search_mentions(ROOT, domain, "Umbra", max_results=100)
+            self.assertGreater(len(matches), 1)
+            self.assertTrue(all(r["authority_mode"] == "preview_only" for r in matches))
+            self.assertTrue(all(r["literal_match_count"] >= 1 for r in matches))
+            self.assertTrue(any("SYNC" in hit["heading"] or
+                                "Currentization" in hit["heading"]
+                                for hit in matches))
+            self.assertTrue(all(hit["preview_paths"] for hit in matches))
+
+    def test_search_short_phrase_rejected(self):
+        with self.assertRaises(ShardPreviewError):
+            search_mentions(ROOT, "relationship_map", "x")
 
     def copy_fixture(self, root: Path, domain: str) -> Path:
         mf = ROOT / MIGRATION_ROOT / f"{domain}_preview/manifest.json"

@@ -176,20 +176,67 @@ def lookup_heading(root: Path, domain: str, phrase: str) -> list[dict]:
     return matches
 
 
+def search_mentions(root: Path, domain: str, phrase: str,
+                    max_results: int = 30) -> list[dict]:
+    """Literal source-text search returning exact source routes, never conclusions.
+
+    Matches in an ALT-SYNC section do not themselves establish current truth,
+    character knowledge or permission. Check higher authority and PENDING.
+    """
+    validate_domain(root, domain)
+    needle = phrase.strip().casefold()
+    if len(needle) < 2 or max_results < 1 or max_results > 100:
+        raise ShardPreviewError("query must contain at least 2 characters; limit 1..100")
+    data = json.loads(manifest_path(root, domain).read_text(encoding="utf-8"))
+    source = safe_path(Path(root).resolve(), data["source_path"]).read_text(encoding="utf-8")
+    candidates = []
+    for section_index, route in enumerate(data["heading_routes"]):
+        passage = source[route["source_start_char"]:route["source_end_char"]]
+        matches = passage.casefold().count(needle)
+        if not matches:
+            continue
+        candidates.append({
+            "section_id": route["id"],
+            "heading": route["heading"],
+            "source_path": data["source_path"],
+            "source_start_char": route["source_start_char"],
+            "source_end_char": route["source_end_char"],
+            "preview_paths": [
+                f"{MIGRATION_ROOT}/{data['parts'][i]['path']}"
+                for i in route["part_indices"]
+            ],
+            "literal_match_count": matches,
+            "heading_match": needle in route["heading"].casefold(),
+            "authority_mode": "preview_only",
+            "source_order": section_index,
+        })
+    candidates.sort(key=lambda hit: (
+        -int(hit["heading_match"]), -hit["literal_match_count"], hit["source_order"]
+    ))
+    for item in candidates:
+        del item["source_order"]
+    return candidates[:max_results]
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("command", choices=("validate", "lookup"))
+    parser.add_argument("command", choices=("validate", "lookup", "search"))
     parser.add_argument("domain", choices=sorted(DOMAINS), nargs="?")
     parser.add_argument("phrase", nargs="?")
     parser.add_argument("--root", type=Path, default=ROOT)
     args = parser.parse_args()
     try:
         domains = (args.domain,) if args.domain else tuple(DOMAINS)
-        if args.command == "lookup":
+        if args.command in {"lookup", "search"}:
             if not args.domain or not args.phrase:
-                raise ShardPreviewError("lookup requires a domain and heading phrase")
+                raise ShardPreviewError("lookup/search requires a domain and phrase")
+            matches = (
+                lookup_heading(args.root, args.domain, args.phrase)
+                if args.command == "lookup"
+                else search_mentions(args.root, args.domain, args.phrase)
+            )
             report = {"status": "PASS", "authority_mode": "preview_only",
-                      "matches": lookup_heading(args.root, args.domain, args.phrase)}
+                      "search_kind": args.command, "matches": matches}
         else:
             report = {
                 "status": "PASS",
