@@ -4,7 +4,7 @@
   "source_ref": "8a014271b84085fb27a954bf012f9b9fc0f20807",
   "source_path": "canons/ASCENDANT/10_World_Glossary.md",
   "source_blob_sha": "767c7819b130792ca1294760d7692c163b80cd66",
-  "source_chars": 82547,
+  "source_chars": 82544,
   "part_count": 9,
   "parts": [
     {
@@ -82,8 +82,8 @@
     {
       "path": "glossary_preview/parts/08-addenda-oct27-nov10.md",
       "start_char": 69726,
-      "end_char": 82547,
-      "chars": 12821,
+      "end_char": 82544,
+      "chars": 12818,
       "estimated_tokens": 3205,
       "first_heading": "## ASCENDANT Glossary Additions — ALT-SYNC-20261027-043 (22–27 October)",
       "last_heading": "## Additions — ALT-SYNC-20261110-105 (sources `TX-ASC-20261110-001`–`-005`, callbacks 182–186)"
@@ -396,18 +396,18 @@
       "heading": "## Glossary note — ALT-SYNC-20261030-059",
       "part_index": 8,
       "source_start_char": 76803,
-      "source_end_char": 81284,
+      "source_end_char": 81281,
       "part_start_char": 7077,
-      "part_end_char": 11558
+      "part_end_char": 11555
     },
     {
       "id": "glossary-section-034",
       "heading": "## Additions — ALT-SYNC-20261110-105 (sources `TX-ASC-20261110-001`–`-005`, callbacks 182–186)",
       "part_index": 8,
-      "source_start_char": 81284,
-      "source_end_char": 82547,
-      "part_start_char": 11558,
-      "part_end_char": 12821
+      "source_start_char": 81281,
+      "source_end_char": 82544,
+      "part_start_char": 11555,
+      "part_end_char": 12818
     }
   ]
 }
