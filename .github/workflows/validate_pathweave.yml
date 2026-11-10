@@ -5,6 +5,7 @@ on:
   push:
     branches:
       - main
+      - work/canon-sharding-2026-11-10
 
 permissions:
   contents: read
@@ -62,6 +63,8 @@ jobs:
           python control/tools/test_import_transcripts.py
           python control/tools/test_import_live_transcript_captures.py
           python control/tools/test_live_transcript_capture.py
+          python control/tools/test_preview_shard_routes.py
+          python control/tools/test_validate_canon_shard_previews.py
       - name: Validate transcript source hygiene
         if: ${{ !cancelled() }}
         shell: bash

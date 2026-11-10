@@ -43,6 +43,23 @@ python3 -m unittest discover -s control/tools -p 'test_preview_shard_routes.py'
 python3 .github/scripts/validate_pathweave.py
 ```
 
+## Additional preview domains (IMPLEMENTED)
+
+The same strictly non-authoritative framing now covers:
+- `character_bible_preview/manifest.json`: 38 exact fragments, 75 source sections. A character's original `##` section may span multiple fragments; the manifest returns **all** required `part_indices`.
+- `relationship_map_preview/manifest.json`: 38 exact fragments, 81 source sections. Original relationship/identity locks are retained without rewriting or reinterpretation.
+
+Both are validated by `control/tools/validate_canon_shard_previews.py` and checked in the existing repository validation workflow; the feature branch additionally triggers that workflow. Route search is by section heading only, not a comprehensive entity search.
+
+```bash
+python3 control/tools/validate_canon_shard_previews.py validate
+python3 control/tools/validate_canon_shard_previews.py lookup character_bible "## Mira"
+python3 control/tools/validate_canon_shard_previews.py lookup relationship_map "Phill & Mira"
+python3 control/tools/test_validate_canon_shard_previews.py
+```
+
+Each manifest is pinned to its own original Git blob. Any source change requires a new verified sharding snapshot; never silently accept a stale or incomplete preview. Unicode positions are Python code-point offsets; strict verification compares the reconstructed **bytes**, too.
+
 ## Planned cutover gate (DEFERRED)
 
 1. Rebase from current live `main`; rerun hash/coverage checks against then-current sources and reconcile all newly added canon/PENDING entries.

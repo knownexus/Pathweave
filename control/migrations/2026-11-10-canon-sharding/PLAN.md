@@ -1,6 +1,6 @@
 # Canon sharding migration — development branch only
 
-**Status:** Phase 0 pilot verified. Phase 1 preview routing, integrity checks, and an opt-in CI validation gate are implemented on the development branch. The live startup/sync authority cutover remains deliberately deferred. The `main` branch stays the sole live story-canon authority.
+**Status:** Three lossless previews and their section-level routes are staged (World Glossary, Character Bible, Relationship Map). CI validation and corruption tests are integrated for the engineering branch. **No authoritative cutover or live canon changes.**
 
 **Development branch:** `work/canon-sharding-2026-11-10` at original parent `8a014271b84085fb27a954bf012f9b9fc0f20807`.
 
@@ -37,3 +37,13 @@
 ## Intended benefit and measurement
 
 Target single-topic reads of 2–6K tokens versus monolithic 20–90K token files where full-file reads were previously required. These are **per-lookup targets**, not measured overall reductions. Baseline performance against existing line-range retrieval and compare read latency, tokens, accuracy, and write amplification.
+
+## Phase 1 large-domain preview evidence
+
+| Source | Estimated original tokens | Fragments | Original `##` sections | Max fragment target |
+|---|---:|---:|---:|---:|
+| Character Bible (`01`) | ~75,445 | 38 | 75 | ≤4,000 estimated tokens |
+| Relationship Map (`03`) | ~49,715 | 38 | 81 | ≤4,000 estimated tokens |
+| World Glossary (`10`) | ~20,636 | 9 | 35 | ~3,205 estimated tokens |
+
+These are *lossless excerpts*, not subject-normalized authority shards. Source-relative headings are discoverable, but dated updates still need reconciliation with higher-priority canon and PENDING ledger. The source files are unchanged; manifest source Git SHAs and code-point offsets are integrity gates. This milestone does not alter the roleplay runtime, startup script, `[[sync]]` procedure or `branch_registry.yaml`.

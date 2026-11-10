@@ -458,6 +458,33 @@ if preview_manifest.is_file():
         except Exception as exc:
             error(f"ASCENDANT preview sharding validation failed: {exc}")
 
+# Lossless Character Bible / Relationship Map preview gate --------------------
+# These are strictly preview-only and cannot replace numbered canon authority.
+domain_preview_root = ROOT / "control/migrations/2026-11-10-canon-sharding"
+preview_domains = ("character_bible", "relationship_map")
+if any((domain_preview_root / f"{domain}_preview/manifest.json").is_file()
+       for domain in preview_domains):
+    verifier_script = ROOT / "control/tools/validate_canon_shard_previews.py"
+    if not verifier_script.is_file():
+        error("canon domain previews present but generic verifier missing")
+    else:
+        try:
+            verifier_spec = importlib.util.spec_from_file_location(
+                "validate_canon_shard_previews", verifier_script
+            )
+            if verifier_spec is None or verifier_spec.loader is None:
+                raise ValueError("cannot import canon preview verifier")
+            domain_validator = importlib.util.module_from_spec(verifier_spec)
+            verifier_spec.loader.exec_module(domain_validator)
+            for preview_domain in preview_domains:
+                result = domain_validator.validate_domain(ROOT, preview_domain)
+                print(
+                    f"ASCENDANT {preview_domain} preview: {result['parts']} lossless fragments, "
+                    f"{result['heading_routes']} exact source sections; non-authoritative"
+                )
+        except Exception as exc:
+            error(f"ASCENDANT domain preview validation failed: {exc}")
+
 # Startup budget -------------------------------------------------------------
 # The core set startup_check.py emits must stay small enough for a fast,
 # reliable [[start]]. Over budget means it is time to rotate the ledger/state.

@@ -1,0 +1,20 @@
+## Explicitly flagged unresolved tensions
+
+*(Items below carried forward from the Ch. 44 close of the original archive; their status is updated where the new-canon chapters (45–67) changed it. New items opened by the new-canon material are listed after.)*
+
+1. **Eve's feelings for Phill — RESOLVED IN LATER ALT AS A ROMANTIC OUTCOME.** Ch. 63 resolves disclosure and Ch. 66b records Phill's honest historical deferral. Later ALT live canon advances the relationship to mutual love/mate status. The still-open issue is Eve's separate independence/genuine-choice project and the future shape/pace of intimacy, not whether Phill and Eve are romantically together.  
+2. **The two Artemises' naming collision — RESOLVED at Ch. 57.** Formerly acknowledged as a real practical problem in dialogue and never resolved through Ch. 44. Young Artemis chooses the name "Art" for herself, in dialogue with Phill, on her own initiative (Ch. 57) — not imposed to solve the practical problem, though it does solve it as a side effect.  
+3. **Villy/Billy reconnection** — three concrete options discussed and explicitly deferred (Ch. 10b); still never revisited on-page as of Chapter 72.  
+4. **Blue's independent Class/Profession choice** — tentatively pointed toward dungeon design; still not formalized as of Chapter 72, untouched in Ch. 68–72 (explicitly flagged as still pending a conversation with Morenaga in the Ch. 67 closing notes).  
+5. **Aeon Clok's Chosen bond — UPDATED.** Brand new and explicitly "shallow in history" as of Ch. 44c; by Chapter 67 it has a real, lived-in stretch of shared history (pranks, a genuine engineering collaboration, the precognition experiments), but its long-term shape — what it means once the novelty settles — remains genuinely untested.  
+6. **Phill's apparent precognition/retrocausal-foreknowledge ability (new, Ch. 65–66).** Confirmed genuine and reproducible via rigorous sealed-prediction testing with Aeon and Billy; the underlying mechanism is explicitly left unnamed by Aeon and unresolved as of Chapter 72 (only mentioned, not advanced, in Villy's Ch. 70 recap, whose "this morning" timing is loose phrasing: the discovery was the previous day). Phill has voluntarily promised Mira, Art, and Eve he will never use it to predict their own personal choices.  
+7. **Mira & Art's own private affection (new, Ch. 67)** — the nose-to-nose waking, the unconsciously and then deliberately clasped hands. Neither woman labels it on-page; Phill's reaction is open approval rather than concern. Genuinely ambiguous as of the current end of the archive — see "Mira & Art," above. (Continued in Ch. 68–72, still unlabeled.)  
+8. **The planned Altmar Empire "bro-holiday" (new, Ch. 64b)** — an elf-dominant, slavery-practicing empire; Phill, Jake, Aeon, and Billy have assembled a team and Aeon has set five conditions, but the trip itself has not yet been undertaken on-page.  
+9. **Meira Dawnleaf's role going forward (new, Ch. 67) — UPDATED, advanced.** As of Ch. 67 she had just joined Vex-chat. By Ch. 72 she is visiting in person on an open-ended guest pass, has been welcomed by everyone, and is mid-way through the ear study. Her longer-term role beyond the visit is still undetermined.  
+10. **Meira's paused ear trial (new, Ch. 72).** She paused it herself and chose a break, intending to finish. Still owed: the rest of the trial, then her full record, the anonymized comparison data and "the entire explanation." Safeguards: Phill will stop if enjoyment becomes "consensually compromising," and Mira and Art may halt it on stated criteria. The record ends before it resumes.  
+11. **"Combo" tests with Mira and Art (new, Ch. 72).** Both have consented, under their own rules, to a later test; not yet done.  
+12. **Instructional breakdown for Jake/Artemis (new, Ch. 72).** Phill offered it and Jake accepted on strict terms; not yet sent.  
+13. **Meira meeting Flutter and seeing the vivarium (new, Ch. 68).** Repeatedly requested, and medically possible since Ch. 70, but not yet done.
+
+---
+

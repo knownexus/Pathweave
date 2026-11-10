@@ -1,0 +1,1088 @@
+{
+  "schema": 1,
+  "kind": "NON_AUTHORITY_LOSSLESS_REHEARSAL",
+  "routing_schema": 1,
+  "authority_mode": "preview_only",
+  "canon": "ASCENDANT",
+  "domain": "relationship_map",
+  "source_ref": "8a014271b84085fb27a954bf012f9b9fc0f20807",
+  "source_path": "canons/ASCENDANT/03_Relationship_Map.md",
+  "source_blob_sha": "2c3d9d2093b9d36f99a15538f27164f8eec00414",
+  "source_chars": 198858,
+  "part_count": 38,
+  "parts": [
+    {
+      "path": "relationship_map_preview/parts/part-000-preamble.md",
+      "start_char": 0,
+      "end_char": 2276,
+      "chars": 2276,
+      "estimated_tokens": 569,
+      "first_section": 0,
+      "last_section": 0
+    },
+    {
+      "path": "relationship_map_preview/parts/part-001-current-relationship-interpretation-and-.md",
+      "start_char": 2276,
+      "end_char": 5454,
+      "chars": 3178,
+      "estimated_tokens": 795,
+      "first_section": 1,
+      "last_section": 1
+    },
+    {
+      "path": "relationship_map_preview/parts/part-002-phill-mira-mirael-fen-the-central-relati.md",
+      "start_char": 5454,
+      "end_char": 14023,
+      "chars": 8569,
+      "estimated_tokens": 2142,
+      "first_section": 2,
+      "last_section": 2
+    },
+    {
+      "path": "relationship_map_preview/parts/part-003-phill-blue.md",
+      "start_char": 14023,
+      "end_char": 17072,
+      "chars": 3049,
+      "estimated_tokens": 762,
+      "first_section": 3,
+      "last_section": 3
+    },
+    {
+      "path": "relationship_map_preview/parts/part-004-mira-blue.md",
+      "start_char": 17072,
+      "end_char": 18560,
+      "chars": 1488,
+      "estimated_tokens": 372,
+      "first_section": 4,
+      "last_section": 4
+    },
+    {
+      "path": "relationship_map_preview/parts/part-005-phill-artemis-mira-s-mentor-the-godqueen.md",
+      "start_char": 18560,
+      "end_char": 22327,
+      "chars": 3767,
+      "estimated_tokens": 942,
+      "first_section": 5,
+      "last_section": 5
+    },
+    {
+      "path": "relationship_map_preview/parts/part-006-phill-art-the-former-colosseum-image-for.md",
+      "start_char": 22327,
+      "end_char": 28514,
+      "chars": 6187,
+      "estimated_tokens": 1547,
+      "first_section": 6,
+      "last_section": 6
+    },
+    {
+      "path": "relationship_map_preview/parts/part-007-phill-jake-thayne.md",
+      "start_char": 28514,
+      "end_char": 34982,
+      "chars": 6468,
+      "estimated_tokens": 1617,
+      "first_section": 7,
+      "last_section": 7
+    },
+    {
+      "path": "relationship_map_preview/parts/part-008-phill-vilastramoz-villy-phill-billy.md",
+      "start_char": 34982,
+      "end_char": 38079,
+      "chars": 3097,
+      "estimated_tokens": 774,
+      "first_section": 8,
+      "last_section": 8
+    },
+    {
+      "path": "relationship_map_preview/parts/part-009-phill-morenaga-independent-minaga.md",
+      "start_char": 38079,
+      "end_char": 39027,
+      "chars": 948,
+      "estimated_tokens": 237,
+      "first_section": 9,
+      "last_section": 9
+    },
+    {
+      "path": "relationship_map_preview/parts/part-010-phill-the-wyrmgod.md",
+      "start_char": 39027,
+      "end_char": 39821,
+      "chars": 794,
+      "estimated_tokens": 199,
+      "first_section": 10,
+      "last_section": 10
+    },
+    {
+      "path": "relationship_map_preview/parts/part-011-phill-nevermore-eve-mutual-romantic-part.md",
+      "start_char": 39821,
+      "end_char": 47784,
+      "chars": 7963,
+      "estimated_tokens": 1991,
+      "first_section": 11,
+      "last_section": 11
+    },
+    {
+      "path": "relationship_map_preview/parts/part-012-phill-aeon-clok.md",
+      "start_char": 47784,
+      "end_char": 53737,
+      "chars": 5953,
+      "estimated_tokens": 1488,
+      "first_section": 12,
+      "last_section": 12
+    },
+    {
+      "path": "relationship_map_preview/parts/part-013-mira-artemis-the-godqueen.md",
+      "start_char": 53737,
+      "end_char": 54580,
+      "chars": 843,
+      "estimated_tokens": 211,
+      "first_section": 13,
+      "last_section": 13
+    },
+    {
+      "path": "relationship_map_preview/parts/part-014-mira-art.md",
+      "start_char": 54580,
+      "end_char": 57403,
+      "chars": 2823,
+      "estimated_tokens": 706,
+      "first_section": 14,
+      "last_section": 14
+    },
+    {
+      "path": "relationship_map_preview/parts/part-015-mira-eve.md",
+      "start_char": 57403,
+      "end_char": 57869,
+      "chars": 466,
+      "estimated_tokens": 117,
+      "first_section": 15,
+      "last_section": 15
+    },
+    {
+      "path": "relationship_map_preview/parts/part-016-jake-sylphie.md",
+      "start_char": 57869,
+      "end_char": 58905,
+      "chars": 1036,
+      "estimated_tokens": 259,
+      "first_section": 16,
+      "last_section": 16
+    },
+    {
+      "path": "relationship_map_preview/parts/part-017-jake-artemis-the-godqueen.md",
+      "start_char": 58905,
+      "end_char": 61261,
+      "chars": 2356,
+      "estimated_tokens": 589,
+      "first_section": 17,
+      "last_section": 17
+    },
+    {
+      "path": "relationship_map_preview/parts/part-018-jake-villy-the-true-vilastramoz.md",
+      "start_char": 61261,
+      "end_char": 62012,
+      "chars": 751,
+      "estimated_tokens": 188,
+      "first_section": 18,
+      "last_section": 18
+    },
+    {
+      "path": "relationship_map_preview/parts/part-019-other-notable-relationships-with-real-hi.md",
+      "start_char": 62012,
+      "end_char": 64963,
+      "chars": 2951,
+      "estimated_tokens": 738,
+      "first_section": 19,
+      "last_section": 19
+    },
+    {
+      "path": "relationship_map_preview/parts/part-020-meira-dawnleaf-the-party-new-ch-67-72.md",
+      "start_char": 64963,
+      "end_char": 67524,
+      "chars": 2561,
+      "estimated_tokens": 640,
+      "first_section": 20,
+      "last_section": 20
+    },
+    {
+      "path": "relationship_map_preview/parts/part-021-explicitly-flagged-unresolved-tensions.md",
+      "start_char": 67524,
+      "end_char": 71553,
+      "chars": 4029,
+      "estimated_tokens": 1007,
+      "first_section": 21,
+      "last_section": 21
+    },
+    {
+      "path": "relationship_map_preview/parts/part-022-live-relationship-update-cp-20260929-001.md",
+      "start_char": 71553,
+      "end_char": 82564,
+      "chars": 11011,
+      "estimated_tokens": 2753,
+      "first_section": 22,
+      "last_section": 24
+    },
+    {
+      "path": "relationship_map_preview/parts/part-023-live-relationship-sync-sync-20261001-001.md",
+      "start_char": 82564,
+      "end_char": 97880,
+      "chars": 15316,
+      "estimated_tokens": 3829,
+      "first_section": 25,
+      "last_section": 28
+    },
+    {
+      "path": "relationship_map_preview/parts/part-024-alt-relationship-continuation-alt-sync-2.md",
+      "start_char": 97880,
+      "end_char": 112372,
+      "chars": 14492,
+      "estimated_tokens": 3623,
+      "first_section": 29,
+      "last_section": 36
+    },
+    {
+      "path": "relationship_map_preview/parts/part-025-ascendant-current-relationship-update-al.md",
+      "start_char": 112372,
+      "end_char": 125698,
+      "chars": 13326,
+      "estimated_tokens": 3332,
+      "first_section": 37,
+      "last_section": 44
+    },
+    {
+      "path": "relationship_map_preview/parts/part-026-ascendant-index-discoveries-alt-sync-202.md",
+      "start_char": 125698,
+      "end_char": 141289,
+      "chars": 15591,
+      "estimated_tokens": 3898,
+      "first_section": 45,
+      "last_section": 47
+    },
+    {
+      "path": "relationship_map_preview/parts/part-027-ascendant-academy-first-instruction-day-.md",
+      "start_char": 141289,
+      "end_char": 156602,
+      "chars": 15313,
+      "estimated_tokens": 3828,
+      "first_section": 48,
+      "last_section": 48
+    },
+    {
+      "path": "relationship_map_preview/parts/part-028-umbra-and-phill-shadow-adviser-arrangeme.md",
+      "start_char": 156602,
+      "end_char": 157898,
+      "chars": 1296,
+      "estimated_tokens": 324,
+      "first_section": 49,
+      "last_section": 49
+    },
+    {
+      "path": "relationship_map_preview/parts/part-029-umbra-and-phill-private-realm-garden-and.md",
+      "start_char": 157898,
+      "end_char": 159195,
+      "chars": 1297,
+      "estimated_tokens": 324,
+      "first_section": 50,
+      "last_section": 50
+    },
+    {
+      "path": "relationship_map_preview/parts/part-030-umbra-and-phill-shared-realm-resonance-a.md",
+      "start_char": 159195,
+      "end_char": 161114,
+      "chars": 1919,
+      "estimated_tokens": 480,
+      "first_section": 51,
+      "last_section": 51
+    },
+    {
+      "path": "relationship_map_preview/parts/part-031-umbra-and-phill-owlbra-evenings-precogni.md",
+      "start_char": 161114,
+      "end_char": 162938,
+      "chars": 1824,
+      "estimated_tokens": 456,
+      "first_section": 52,
+      "last_section": 52
+    },
+    {
+      "path": "relationship_map_preview/parts/part-032-umbra-and-phill-court-interview-operatio.md",
+      "start_char": 162938,
+      "end_char": 164941,
+      "chars": 2003,
+      "estimated_tokens": 501,
+      "first_section": 53,
+      "last_section": 53
+    },
+    {
+      "path": "relationship_map_preview/parts/part-033-umbra-and-phill-memory-release-first-sen.md",
+      "start_char": 164941,
+      "end_char": 169075,
+      "chars": 4134,
+      "estimated_tokens": 1034,
+      "first_section": 54,
+      "last_section": 54
+    },
+    {
+      "path": "relationship_map_preview/parts/part-034-umbra-and-phill-second-senior-meeting-re.md",
+      "start_char": 169075,
+      "end_char": 171102,
+      "chars": 2027,
+      "estimated_tokens": 507,
+      "first_section": 55,
+      "last_section": 55
+    },
+    {
+      "path": "relationship_map_preview/parts/part-035-umbra-and-phill-second-meeting-concluded.md",
+      "start_char": 171102,
+      "end_char": 174090,
+      "chars": 2988,
+      "estimated_tokens": 747,
+      "first_section": 56,
+      "last_section": 56
+    },
+    {
+      "path": "relationship_map_preview/parts/part-036-umbra-phill-and-the-academy-last-night-t.md",
+      "start_char": 174090,
+      "end_char": 189596,
+      "chars": 15506,
+      "estimated_tokens": 3877,
+      "first_section": 57,
+      "last_section": 76
+    },
+    {
+      "path": "relationship_map_preview/parts/part-037-currentization-alt-sync-20261109-102-phi.md",
+      "start_char": 189596,
+      "end_char": 198858,
+      "chars": 9262,
+      "estimated_tokens": 2316,
+      "first_section": 77,
+      "last_section": 80
+    }
+  ],
+  "heading_routes": [
+    {
+      "id": "relationship_map-section-000",
+      "heading": "(preamble)",
+      "source_start_char": 0,
+      "source_end_char": 2276,
+      "part_indices": [
+        0
+      ]
+    },
+    {
+      "id": "relationship_map-section-001",
+      "heading": "## CURRENT RELATIONSHIP INTERPRETATION AND IDENTITY LOCK — applies to every bond",
+      "source_start_char": 2276,
+      "source_end_char": 5454,
+      "part_indices": [
+        1
+      ]
+    },
+    {
+      "id": "relationship_map-section-002",
+      "heading": "## Phill & Mira (Mirael Fen) — the central relationship",
+      "source_start_char": 5454,
+      "source_end_char": 14023,
+      "part_indices": [
+        2
+      ]
+    },
+    {
+      "id": "relationship_map-section-003",
+      "heading": "## Phill & Blue",
+      "source_start_char": 14023,
+      "source_end_char": 17072,
+      "part_indices": [
+        3
+      ]
+    },
+    {
+      "id": "relationship_map-section-004",
+      "heading": "## Mira & Blue",
+      "source_start_char": 17072,
+      "source_end_char": 18560,
+      "part_indices": [
+        4
+      ]
+    },
+    {
+      "id": "relationship_map-section-005",
+      "heading": "## Phill & Artemis (Mira's mentor, the Godqueen — \"Real Artemis\" in Chapters 1–56, before the naming collision with Art resolved)",
+      "source_start_char": 18560,
+      "source_end_char": 22327,
+      "part_indices": [
+        5
+      ]
+    },
+    {
+      "id": "relationship_map-section-006",
+      "heading": "## Phill & Art (the former Colosseum \"image,\" formerly \"Young Artemis\"/\"Independent Artemis,\" renamed at Ch. 57) — the second major romantic relationship",
+      "source_start_char": 22327,
+      "source_end_char": 28514,
+      "part_indices": [
+        6
+      ]
+    },
+    {
+      "id": "relationship_map-section-007",
+      "heading": "## Phill & Jake Thayne",
+      "source_start_char": 28514,
+      "source_end_char": 34982,
+      "part_indices": [
+        7
+      ]
+    },
+    {
+      "id": "relationship_map-section-008",
+      "heading": "## Phill & Vilastramoz \"Villy\" / Phill & Billy",
+      "source_start_char": 34982,
+      "source_end_char": 38079,
+      "part_indices": [
+        8
+      ]
+    },
+    {
+      "id": "relationship_map-section-009",
+      "heading": "## Phill & Morenaga (independent Minaga)",
+      "source_start_char": 38079,
+      "source_end_char": 39027,
+      "part_indices": [
+        9
+      ]
+    },
+    {
+      "id": "relationship_map-section-010",
+      "heading": "## Phill & the Wyrmgod",
+      "source_start_char": 39027,
+      "source_end_char": 39821,
+      "part_indices": [
+        10
+      ]
+    },
+    {
+      "id": "relationship_map-section-011",
+      "heading": "## Phill & Nevermore (\"Eve\") — mutual romantic partners / mates, with independence kept separate from romance",
+      "source_start_char": 39821,
+      "source_end_char": 47784,
+      "part_indices": [
+        11
+      ]
+    },
+    {
+      "id": "relationship_map-section-012",
+      "heading": "## Phill & Aeon Clok",
+      "source_start_char": 47784,
+      "source_end_char": 53737,
+      "part_indices": [
+        12
+      ]
+    },
+    {
+      "id": "relationship_map-section-013",
+      "heading": "## Mira & Artemis (the Godqueen)",
+      "source_start_char": 53737,
+      "source_end_char": 54580,
+      "part_indices": [
+        13
+      ]
+    },
+    {
+      "id": "relationship_map-section-014",
+      "heading": "## Mira & Art",
+      "source_start_char": 54580,
+      "source_end_char": 57403,
+      "part_indices": [
+        14
+      ]
+    },
+    {
+      "id": "relationship_map-section-015",
+      "heading": "## Mira & Eve",
+      "source_start_char": 57403,
+      "source_end_char": 57869,
+      "part_indices": [
+        15
+      ]
+    },
+    {
+      "id": "relationship_map-section-016",
+      "heading": "## Jake & Sylphie",
+      "source_start_char": 57869,
+      "source_end_char": 58905,
+      "part_indices": [
+        16
+      ]
+    },
+    {
+      "id": "relationship_map-section-017",
+      "heading": "## Jake & Artemis (the Godqueen)",
+      "source_start_char": 58905,
+      "source_end_char": 61261,
+      "part_indices": [
+        17
+      ]
+    },
+    {
+      "id": "relationship_map-section-018",
+      "heading": "## Jake & Villy (the true Vilastramoz)",
+      "source_start_char": 61261,
+      "source_end_char": 62012,
+      "part_indices": [
+        18
+      ]
+    },
+    {
+      "id": "relationship_map-section-019",
+      "heading": "## Other notable relationships with real history",
+      "source_start_char": 62012,
+      "source_end_char": 64963,
+      "part_indices": [
+        19
+      ]
+    },
+    {
+      "id": "relationship_map-section-020",
+      "heading": "## Meira Dawnleaf & the party (new, Ch. 67–72)",
+      "source_start_char": 64963,
+      "source_end_char": 67524,
+      "part_indices": [
+        20
+      ]
+    },
+    {
+      "id": "relationship_map-section-021",
+      "heading": "## Explicitly flagged unresolved tensions",
+      "source_start_char": 67524,
+      "source_end_char": 71553,
+      "part_indices": [
+        21
+      ]
+    },
+    {
+      "id": "relationship_map-section-022",
+      "heading": "## Live Relationship Update — CP-20260929-001",
+      "source_start_char": 71553,
+      "source_end_char": 73223,
+      "part_indices": [
+        22
+      ]
+    },
+    {
+      "id": "relationship_map-section-023",
+      "heading": "## Live Relationship Sync — SYNC-20260930-001",
+      "source_start_char": 73223,
+      "source_end_char": 78484,
+      "part_indices": [
+        22
+      ]
+    },
+    {
+      "id": "relationship_map-section-024",
+      "heading": "## Live Relationship Sync — SYNC-20260930-001  ",
+      "source_start_char": 78484,
+      "source_end_char": 82564,
+      "part_indices": [
+        22
+      ]
+    },
+    {
+      "id": "relationship_map-section-025",
+      "heading": "## Live Relationship Sync — SYNC-20261001-001",
+      "source_start_char": 82564,
+      "source_end_char": 87892,
+      "part_indices": [
+        23
+      ]
+    },
+    {
+      "id": "relationship_map-section-026",
+      "heading": "## Live Relationship Sync — SYNC-20261001-002",
+      "source_start_char": 87892,
+      "source_end_char": 90898,
+      "part_indices": [
+        23
+      ]
+    },
+    {
+      "id": "relationship_map-section-027",
+      "heading": "## Live Relationship Sync — SYNC-20261001-004",
+      "source_start_char": 90898,
+      "source_end_char": 95633,
+      "part_indices": [
+        23
+      ]
+    },
+    {
+      "id": "relationship_map-section-028",
+      "heading": "## ALT Current Relationship Architecture — ALT-SYNC-20261003-001  ",
+      "source_start_char": 95633,
+      "source_end_char": 97880,
+      "part_indices": [
+        23
+      ]
+    },
+    {
+      "id": "relationship_map-section-029",
+      "heading": "## ALT Relationship Continuation — ALT-SYNC-20261003-002  ",
+      "source_start_char": 97880,
+      "source_end_char": 99733,
+      "part_indices": [
+        24
+      ]
+    },
+    {
+      "id": "relationship_map-section-030",
+      "heading": "## ALT Relationship Continuation — ALT-SYNC-20261004-003 (PARTIAL — SOURCE COVERAGE INCOMPLETE)  ",
+      "source_start_char": 99733,
+      "source_end_char": 101493,
+      "part_indices": [
+        24
+      ]
+    },
+    {
+      "id": "relationship_map-section-031",
+      "heading": "## ALT Relationship Continuation — ALT-SYNC-20261005-004",
+      "source_start_char": 101493,
+      "source_end_char": 104058,
+      "part_indices": [
+        24
+      ]
+    },
+    {
+      "id": "relationship_map-section-032",
+      "heading": "## ALT Relationship Continuation — ALT-SYNC-20261006-005  ",
+      "source_start_char": 104058,
+      "source_end_char": 106857,
+      "part_indices": [
+        24
+      ]
+    },
+    {
+      "id": "relationship_map-section-033",
+      "heading": "## Live Relationship Merge — ALT-SYNC-20261007-007",
+      "source_start_char": 106857,
+      "source_end_char": 106909,
+      "part_indices": [
+        24
+      ]
+    },
+    {
+      "id": "relationship_map-section-034",
+      "heading": "## ALT Current Relationship Update — ALT-SYNC-20261010-009",
+      "source_start_char": 106909,
+      "source_end_char": 108917,
+      "part_indices": [
+        24
+      ]
+    },
+    {
+      "id": "relationship_map-section-035",
+      "heading": "## ALT-SYNC-20261009-008 — relationship currentization",
+      "source_start_char": 108917,
+      "source_end_char": 109697,
+      "part_indices": [
+        24
+      ]
+    },
+    {
+      "id": "relationship_map-section-036",
+      "heading": "## ASCENDANT Current Relationship Update — ALT-SYNC-20261011-010",
+      "source_start_char": 109697,
+      "source_end_char": 112372,
+      "part_indices": [
+        24
+      ]
+    },
+    {
+      "id": "relationship_map-section-037",
+      "heading": "## ASCENDANT Current Relationship Update — ALT-SYNC-20261011-011",
+      "source_start_char": 112372,
+      "source_end_char": 114589,
+      "part_indices": [
+        25
+      ]
+    },
+    {
+      "id": "relationship_map-section-038",
+      "heading": "## ALT-SYNC-20261012-012 — source-supported relationship updates",
+      "source_start_char": 114589,
+      "source_end_char": 115599,
+      "part_indices": [
+        25
+      ]
+    },
+    {
+      "id": "relationship_map-section-039",
+      "heading": "## ASCENDANT Current Relationship Update — ALT-SYNC-20261012-013",
+      "source_start_char": 115599,
+      "source_end_char": 117491,
+      "part_indices": [
+        25
+      ]
+    },
+    {
+      "id": "relationship_map-section-040",
+      "heading": "## ASCENDANT Relationship Currentization — ALT-SYNC-20261017-016",
+      "source_start_char": 117491,
+      "source_end_char": 120145,
+      "part_indices": [
+        25
+      ]
+    },
+    {
+      "id": "relationship_map-section-041",
+      "heading": "## Phill / Umbra — ALT-SYNC-20261017-017 current relationship note",
+      "source_start_char": 120145,
+      "source_end_char": 121311,
+      "part_indices": [
+        25
+      ]
+    },
+    {
+      "id": "relationship_map-section-042",
+      "heading": "## ASCENDANT Relationship Currentization — ALT-SYNC-20261018-019",
+      "source_start_char": 121311,
+      "source_end_char": 123669,
+      "part_indices": [
+        25
+      ]
+    },
+    {
+      "id": "relationship_map-section-043",
+      "heading": "## ASCENDANT family and introductions — ALT-SYNC-20261018-020",
+      "source_start_char": 123669,
+      "source_end_char": 124809,
+      "part_indices": [
+        25
+      ]
+    },
+    {
+      "id": "relationship_map-section-044",
+      "heading": "## ASCENDANT relationships — ALT-SYNC-20261020-024",
+      "source_start_char": 124809,
+      "source_end_char": 125698,
+      "part_indices": [
+        25
+      ]
+    },
+    {
+      "id": "relationship_map-section-045",
+      "heading": "## ASCENDANT index discoveries — ALT-SYNC-20261020-025",
+      "source_start_char": 125698,
+      "source_end_char": 139581,
+      "part_indices": [
+        26
+      ]
+    },
+    {
+      "id": "relationship_map-section-046",
+      "heading": "## ASCENDANT relationship updates — ALT-SYNC-20261022-030",
+      "source_start_char": 139581,
+      "source_end_char": 140857,
+      "part_indices": [
+        26
+      ]
+    },
+    {
+      "id": "relationship_map-section-047",
+      "heading": "## ASCENDANT relationship updates — ALT-SYNC-20261022-032 (CP023, owner-confirmed)",
+      "source_start_char": 140857,
+      "source_end_char": 141289,
+      "part_indices": [
+        26
+      ]
+    },
+    {
+      "id": "relationship_map-section-048",
+      "heading": "## ASCENDANT Academy first instruction day — ALT-SYNC-20261022-033",
+      "source_start_char": 141289,
+      "source_end_char": 156602,
+      "part_indices": [
+        27
+      ]
+    },
+    {
+      "id": "relationship_map-section-049",
+      "heading": "## Umbra and Phill — Shadow Adviser arrangement (ALT-SYNC-20261025-036)",
+      "source_start_char": 156602,
+      "source_end_char": 157898,
+      "part_indices": [
+        28
+      ]
+    },
+    {
+      "id": "relationship_map-section-050",
+      "heading": "## Umbra and Phill — private Realm garden and Owlbra (ALT-SYNC-20261025-037)",
+      "source_start_char": 157898,
+      "source_end_char": 159195,
+      "part_indices": [
+        29
+      ]
+    },
+    {
+      "id": "relationship_map-section-051",
+      "heading": "## Umbra and Phill — shared Realm resonance and planned disclosure (ALT-SYNC-20261025-038)",
+      "source_start_char": 159195,
+      "source_end_char": 161114,
+      "part_indices": [
+        30
+      ]
+    },
+    {
+      "id": "relationship_map-section-052",
+      "heading": "## Umbra and Phill — Owlbra evenings, precognition and authority (ALT-SYNC-20261025-039)",
+      "source_start_char": 161114,
+      "source_end_char": 162938,
+      "part_indices": [
+        31
+      ]
+    },
+    {
+      "id": "relationship_map-section-053",
+      "heading": "## Umbra and Phill — Court interview, Operational Review Associate and senior meeting (ALT-SYNC-20261025-041)",
+      "source_start_char": 162938,
+      "source_end_char": 164941,
+      "part_indices": [
+        32
+      ]
+    },
+    {
+      "id": "relationship_map-section-054",
+      "heading": "## Umbra and Phill — memory release, first senior meeting, Arbiter and shared threads (ALT-SYNC-20261027-042)",
+      "source_start_char": 164941,
+      "source_end_char": 169075,
+      "part_indices": [
+        33
+      ]
+    },
+    {
+      "id": "relationship_map-section-055",
+      "heading": "## Umbra and Phill — second senior meeting, review process and Arbiter presentation (ALT-SYNC-20261027-045)",
+      "source_start_char": 169075,
+      "source_end_char": 171102,
+      "part_indices": [
+        34
+      ]
+    },
+    {
+      "id": "relationship_map-section-056",
+      "heading": "## Umbra and Phill — second meeting concluded, courtyard spar, Villy and the medical wing (ALT-SYNC-20261027-046)",
+      "source_start_char": 171102,
+      "source_end_char": 174090,
+      "part_indices": [
+        35
+      ]
+    },
+    {
+      "id": "relationship_map-section-057",
+      "heading": "## Umbra, Phill and the Academy — last night to lunch (ALT-SYNC-20261029-056)",
+      "source_start_char": 174090,
+      "source_end_char": 175988,
+      "part_indices": [
+        36
+      ]
+    },
+    {
+      "id": "relationship_map-section-058",
+      "heading": "## Lunch end and Response to Compromise — ALT-SYNC-20261029-057",
+      "source_start_char": 175988,
+      "source_end_char": 176536,
+      "part_indices": [
+        36
+      ]
+    },
+    {
+      "id": "relationship_map-section-059",
+      "heading": "## 29/30 October afternoon and evening — the brothers, Umbra and the Academy (ALT-SYNC-20261030-059)",
+      "source_start_char": 176536,
+      "source_end_char": 177944,
+      "part_indices": [
+        36
+      ]
+    },
+    {
+      "id": "relationship_map-section-060",
+      "heading": "## Currentization — ALT-SYNC-20261030-060",
+      "source_start_char": 177944,
+      "source_end_char": 178536,
+      "part_indices": [
+        36
+      ]
+    },
+    {
+      "id": "relationship_map-section-061",
+      "heading": "## Currentization — ALT-SYNC-20261031-061",
+      "source_start_char": 178536,
+      "source_end_char": 178980,
+      "part_indices": [
+        36
+      ]
+    },
+    {
+      "id": "relationship_map-section-062",
+      "heading": "## Currentization — ALT-SYNC-20261101-062",
+      "source_start_char": 178980,
+      "source_end_char": 179370,
+      "part_indices": [
+        36
+      ]
+    },
+    {
+      "id": "relationship_map-section-063",
+      "heading": "## Currentization — ALT-SYNC-20261101-063",
+      "source_start_char": 179370,
+      "source_end_char": 179733,
+      "part_indices": [
+        36
+      ]
+    },
+    {
+      "id": "relationship_map-section-064",
+      "heading": "## Currentization — ALT-SYNC-20261102-076",
+      "source_start_char": 179733,
+      "source_end_char": 180739,
+      "part_indices": [
+        36
+      ]
+    },
+    {
+      "id": "relationship_map-section-065",
+      "heading": "## Currentization — ALT-SYNC-20261102-078",
+      "source_start_char": 180739,
+      "source_end_char": 181060,
+      "part_indices": [
+        36
+      ]
+    },
+    {
+      "id": "relationship_map-section-066",
+      "heading": "## Currentization — ALT-SYNC-20261102-081",
+      "source_start_char": 181060,
+      "source_end_char": 182167,
+      "part_indices": [
+        36
+      ]
+    },
+    {
+      "id": "relationship_map-section-067",
+      "heading": "## Currentization — ALT-SYNC-20261102-082",
+      "source_start_char": 182167,
+      "source_end_char": 182514,
+      "part_indices": [
+        36
+      ]
+    },
+    {
+      "id": "relationship_map-section-068",
+      "heading": "## Currentization — ALT-SYNC-20261103-083",
+      "source_start_char": 182514,
+      "source_end_char": 183005,
+      "part_indices": [
+        36
+      ]
+    },
+    {
+      "id": "relationship_map-section-069",
+      "heading": "## Currentization — ALT-SYNC-20261103-085 (owner ruling, `ALT-SYNC-20261103-085`)",
+      "source_start_char": 183005,
+      "source_end_char": 183814,
+      "part_indices": [
+        36
+      ]
+    },
+    {
+      "id": "relationship_map-section-070",
+      "heading": "## Currentization — ALT-SYNC-20261104-089",
+      "source_start_char": 183814,
+      "source_end_char": 184659,
+      "part_indices": [
+        36
+      ]
+    },
+    {
+      "id": "relationship_map-section-071",
+      "heading": "## Currentization — ALT-SYNC-20261105-094",
+      "source_start_char": 184659,
+      "source_end_char": 185340,
+      "part_indices": [
+        36
+      ]
+    },
+    {
+      "id": "relationship_map-section-072",
+      "heading": "## Currentization — ALT-SYNC-20261106-096",
+      "source_start_char": 185340,
+      "source_end_char": 186026,
+      "part_indices": [
+        36
+      ]
+    },
+    {
+      "id": "relationship_map-section-073",
+      "heading": "## Currentization — ALT-SYNC-20261107-098",
+      "source_start_char": 186026,
+      "source_end_char": 186585,
+      "part_indices": [
+        36
+      ]
+    },
+    {
+      "id": "relationship_map-section-074",
+      "heading": "## Currentization — ALT-SYNC-20261108-099",
+      "source_start_char": 186585,
+      "source_end_char": 187252,
+      "part_indices": [
+        36
+      ]
+    },
+    {
+      "id": "relationship_map-section-075",
+      "heading": "## Currentization — ALT-SYNC-20261108-100 (sources `TX-ASC-20261108-007`–`-022`, callbacks 167–173)",
+      "source_start_char": 187252,
+      "source_end_char": 188452,
+      "part_indices": [
+        36
+      ]
+    },
+    {
+      "id": "relationship_map-section-076",
+      "heading": "## Currentization — ALT-SYNC-20261109-101 (sources `TX-ASC-20261108-023`/`-024` and `TX-ASC-20261109-004`/`-005`, callbacks 174–175)",
+      "source_start_char": 188452,
+      "source_end_char": 189596,
+      "part_indices": [
+        36
+      ]
+    },
+    {
+      "id": "relationship_map-section-077",
+      "heading": "## Currentization — ALT-SYNC-20261109-102: Phill and Umbra engaged",
+      "source_start_char": 189596,
+      "source_end_char": 192161,
+      "part_indices": [
+        37
+      ]
+    },
+    {
+      "id": "relationship_map-section-078",
+      "heading": "## Currentization — ALT-SYNC-20261109-103: toast and chosen-brother announcement",
+      "source_start_char": 192161,
+      "source_end_char": 194015,
+      "part_indices": [
+        37
+      ]
+    },
+    {
+      "id": "relationship_map-section-079",
+      "heading": "## Currentization — ALT-SYNC-20261109-104 (sources `TX-ASC-20261109-011`–`-015`, callbacks 179–181)",
+      "source_start_char": 194015,
+      "source_end_char": 197659,
+      "part_indices": [
+        37
+      ]
+    },
+    {
+      "id": "relationship_map-section-080",
+      "heading": "## Currentization — ALT-SYNC-20261110-105 (sources `TX-ASC-20261110-001`–`-005`, callbacks 182–186)",
+      "source_start_char": 197659,
+      "source_end_char": 198858,
+      "part_indices": [
+        37
+      ]
+    }
+  ]
+}

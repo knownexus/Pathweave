@@ -1,0 +1,1037 @@
+{
+  "schema": 1,
+  "kind": "NON_AUTHORITY_LOSSLESS_REHEARSAL",
+  "routing_schema": 1,
+  "authority_mode": "preview_only",
+  "canon": "ASCENDANT",
+  "domain": "character_bible",
+  "source_ref": "8a014271b84085fb27a954bf012f9b9fc0f20807",
+  "source_path": "canons/ASCENDANT/01_Character_Bible.md",
+  "source_blob_sha": "369652f15c1378023b76f5095cab236a11a97ce9",
+  "source_chars": 301777,
+  "part_count": 38,
+  "parts": [
+    {
+      "path": "character_bible_preview/parts/part-000-preamble.md",
+      "start_char": 0,
+      "end_char": 12390,
+      "chars": 12390,
+      "estimated_tokens": 3098,
+      "first_section": 0,
+      "last_section": 3
+    },
+    {
+      "path": "character_bible_preview/parts/part-001-ascendant-current-living-state-update-al.md",
+      "start_char": 12390,
+      "end_char": 18187,
+      "chars": 5797,
+      "estimated_tokens": 1449,
+      "first_section": 4,
+      "last_section": 6
+    },
+    {
+      "path": "character_bible_preview/parts/part-002-ascendant-current-living-state-update-al.md",
+      "start_char": 18187,
+      "end_char": 31540,
+      "chars": 13353,
+      "estimated_tokens": 3338,
+      "first_section": 7,
+      "last_section": 8
+    },
+    {
+      "path": "character_bible_preview/parts/part-003-ascendant-current-living-state-update-al.md",
+      "start_char": 31540,
+      "end_char": 38417,
+      "chars": 6877,
+      "estimated_tokens": 1719,
+      "first_section": 9,
+      "last_section": 9
+    },
+    {
+      "path": "character_bible_preview/parts/part-004-phill.md",
+      "start_char": 38417,
+      "end_char": 53635,
+      "chars": 15218,
+      "estimated_tokens": 3805,
+      "first_section": 10,
+      "last_section": 10
+    },
+    {
+      "path": "character_bible_preview/parts/part-005-phill.md",
+      "start_char": 53635,
+      "end_char": 58977,
+      "chars": 5342,
+      "estimated_tokens": 1336,
+      "first_section": 10,
+      "last_section": 10
+    },
+    {
+      "path": "character_bible_preview/parts/part-006-mira-mirael-fen.md",
+      "start_char": 58977,
+      "end_char": 68971,
+      "chars": 9994,
+      "estimated_tokens": 2499,
+      "first_section": 11,
+      "last_section": 11
+    },
+    {
+      "path": "character_bible_preview/parts/part-007-mira-mirael-fen.md",
+      "start_char": 68971,
+      "end_char": 77080,
+      "chars": 8109,
+      "estimated_tokens": 2027,
+      "first_section": 11,
+      "last_section": 11
+    },
+    {
+      "path": "character_bible_preview/parts/part-008-blue.md",
+      "start_char": 77080,
+      "end_char": 84804,
+      "chars": 7724,
+      "estimated_tokens": 1931,
+      "first_section": 12,
+      "last_section": 12
+    },
+    {
+      "path": "character_bible_preview/parts/part-009-artemis.md",
+      "start_char": 84804,
+      "end_char": 93356,
+      "chars": 8552,
+      "estimated_tokens": 2138,
+      "first_section": 13,
+      "last_section": 13
+    },
+    {
+      "path": "character_bible_preview/parts/part-010-art-formerly-young-artemis-renamed-on-pa.md",
+      "start_char": 93356,
+      "end_char": 108918,
+      "chars": 15562,
+      "estimated_tokens": 3891,
+      "first_section": 14,
+      "last_section": 14
+    },
+    {
+      "path": "character_bible_preview/parts/part-011-art-formerly-young-artemis-renamed-on-pa.md",
+      "start_char": 108918,
+      "end_char": 113868,
+      "chars": 4950,
+      "estimated_tokens": 1238,
+      "first_section": 14,
+      "last_section": 14
+    },
+    {
+      "path": "character_bible_preview/parts/part-012-jake-thayne.md",
+      "start_char": 113868,
+      "end_char": 125088,
+      "chars": 11220,
+      "estimated_tokens": 2805,
+      "first_section": 15,
+      "last_section": 15
+    },
+    {
+      "path": "character_bible_preview/parts/part-013-villy-vilastramoz-the-malefic-viper-true.md",
+      "start_char": 125088,
+      "end_char": 132191,
+      "chars": 7103,
+      "estimated_tokens": 1776,
+      "first_section": 16,
+      "last_section": 16
+    },
+    {
+      "path": "character_bible_preview/parts/part-014-billy-severed-incarnation-of-vilastramoz.md",
+      "start_char": 132191,
+      "end_char": 136686,
+      "chars": 4495,
+      "estimated_tokens": 1124,
+      "first_section": 17,
+      "last_section": 17
+    },
+    {
+      "path": "character_bible_preview/parts/part-015-morenaga-manynaga-the-two-minagas.md",
+      "start_char": 136686,
+      "end_char": 143338,
+      "chars": 6652,
+      "estimated_tokens": 1663,
+      "first_section": 18,
+      "last_section": 18
+    },
+    {
+      "path": "character_bible_preview/parts/part-016-the-wyrmgod.md",
+      "start_char": 143338,
+      "end_char": 147089,
+      "chars": 3751,
+      "estimated_tokens": 938,
+      "first_section": 19,
+      "last_section": 19
+    },
+    {
+      "path": "character_bible_preview/parts/part-017-valdemar.md",
+      "start_char": 147089,
+      "end_char": 151642,
+      "chars": 4553,
+      "estimated_tokens": 1138,
+      "first_section": 20,
+      "last_section": 20
+    },
+    {
+      "path": "character_bible_preview/parts/part-018-nevermore-eve.md",
+      "start_char": 151642,
+      "end_char": 162794,
+      "chars": 11152,
+      "estimated_tokens": 2788,
+      "first_section": 21,
+      "last_section": 21
+    },
+    {
+      "path": "character_bible_preview/parts/part-019-sylphie-ree.md",
+      "start_char": 162794,
+      "end_char": 167657,
+      "chars": 4863,
+      "estimated_tokens": 1216,
+      "first_section": 22,
+      "last_section": 22
+    },
+    {
+      "path": "character_bible_preview/parts/part-020-aeon-clok.md",
+      "start_char": 167657,
+      "end_char": 175314,
+      "chars": 7657,
+      "estimated_tokens": 1914,
+      "first_section": 23,
+      "last_section": 23
+    },
+    {
+      "path": "character_bible_preview/parts/part-021-meira-dawnleaf.md",
+      "start_char": 175314,
+      "end_char": 184420,
+      "chars": 9106,
+      "estimated_tokens": 2277,
+      "first_section": 24,
+      "last_section": 24
+    },
+    {
+      "path": "character_bible_preview/parts/part-022-leonard.md",
+      "start_char": 184420,
+      "end_char": 187268,
+      "chars": 2848,
+      "estimated_tokens": 712,
+      "first_section": 25,
+      "last_section": 25
+    },
+    {
+      "path": "character_bible_preview/parts/part-023-bruce.md",
+      "start_char": 187268,
+      "end_char": 190287,
+      "chars": 3019,
+      "estimated_tokens": 755,
+      "first_section": 26,
+      "last_section": 26
+    },
+    {
+      "path": "character_bible_preview/parts/part-024-minor-characters.md",
+      "start_char": 190287,
+      "end_char": 197617,
+      "chars": 7330,
+      "estimated_tokens": 1833,
+      "first_section": 27,
+      "last_section": 27
+    },
+    {
+      "path": "character_bible_preview/parts/part-025-harold-rupert-and-gerald-recurring-fores.md",
+      "start_char": 197617,
+      "end_char": 198637,
+      "chars": 1020,
+      "estimated_tokens": 255,
+      "first_section": 28,
+      "last_section": 28
+    },
+    {
+      "path": "character_bible_preview/parts/part-026-notes-on-ambiguous-or-unconfirmed-materi.md",
+      "start_char": 198637,
+      "end_char": 203502,
+      "chars": 4865,
+      "estimated_tokens": 1216,
+      "first_section": 29,
+      "last_section": 29
+    },
+    {
+      "path": "character_bible_preview/parts/part-027-sync-merge-audit-history.md",
+      "start_char": 203502,
+      "end_char": 217564,
+      "chars": 14062,
+      "estimated_tokens": 3516,
+      "first_section": 30,
+      "last_section": 33
+    },
+    {
+      "path": "character_bible_preview/parts/part-028-live-canon-sync-sync-20261001-001.md",
+      "start_char": 217564,
+      "end_char": 231291,
+      "chars": 13727,
+      "estimated_tokens": 3432,
+      "first_section": 34,
+      "last_section": 36
+    },
+    {
+      "path": "character_bible_preview/parts/part-029-live-character-sync-sync-20261001-004.md",
+      "start_char": 231291,
+      "end_char": 243648,
+      "chars": 12357,
+      "estimated_tokens": 3089,
+      "first_section": 37,
+      "last_section": 41
+    },
+    {
+      "path": "character_bible_preview/parts/part-030-umbra-mistress-of-shadows-current-ascend.md",
+      "start_char": 243648,
+      "end_char": 246922,
+      "chars": 3274,
+      "estimated_tokens": 819,
+      "first_section": 42,
+      "last_section": 42
+    },
+    {
+      "path": "character_bible_preview/parts/part-031-caleb-thayne-current-ascendant-portrayal.md",
+      "start_char": 246922,
+      "end_char": 247959,
+      "chars": 1037,
+      "estimated_tokens": 259,
+      "first_section": 43,
+      "last_section": 43
+    },
+    {
+      "path": "character_bible_preview/parts/part-032-ascendant-current-character-update-alt-s.md",
+      "start_char": 247959,
+      "end_char": 263580,
+      "chars": 15621,
+      "estimated_tokens": 3905,
+      "first_section": 44,
+      "last_section": 51
+    },
+    {
+      "path": "character_bible_preview/parts/part-033-ascendant-bounded-discovery-alt-sync-202.md",
+      "start_char": 263580,
+      "end_char": 265500,
+      "chars": 1920,
+      "estimated_tokens": 480,
+      "first_section": 52,
+      "last_section": 53
+    },
+    {
+      "path": "character_bible_preview/parts/part-034-phill-s-authority-alt-sync-20261027-048.md",
+      "start_char": 265500,
+      "end_char": 265792,
+      "chars": 292,
+      "estimated_tokens": 73,
+      "first_section": 54,
+      "last_section": 54
+    },
+    {
+      "path": "character_bible_preview/parts/part-035-the-night-of-the-court-day-and-the-next-.md",
+      "start_char": 265792,
+      "end_char": 281286,
+      "chars": 15494,
+      "estimated_tokens": 3874,
+      "first_section": 55,
+      "last_section": 63
+    },
+    {
+      "path": "character_bible_preview/parts/part-036-currentization-alt-sync-20261103-085-art.md",
+      "start_char": 281286,
+      "end_char": 297005,
+      "chars": 15719,
+      "estimated_tokens": 3930,
+      "first_section": 64,
+      "last_section": 72
+    },
+    {
+      "path": "character_bible_preview/parts/part-037-9-november-afternoon-alt-sync-20261109-1.md",
+      "start_char": 297005,
+      "end_char": 301777,
+      "chars": 4772,
+      "estimated_tokens": 1193,
+      "first_section": 73,
+      "last_section": 74
+    }
+  ],
+  "heading_routes": [
+    {
+      "id": "character_bible-section-000",
+      "heading": "(preamble)",
+      "source_start_char": 0,
+      "source_end_char": 107,
+      "part_indices": [
+        0
+      ]
+    },
+    {
+      "id": "character_bible-section-001",
+      "heading": "## Primal Hunter deep time, divine manifestations and quartermaster portrayal — owner correction, 5 November 2026",
+      "source_start_char": 107,
+      "source_end_char": 1921,
+      "part_indices": [
+        0
+      ]
+    },
+    {
+      "id": "character_bible-section-002",
+      "heading": "## Cross-character portrayal and relationship continuity safeguard (current; applies to all relationships)",
+      "source_start_char": 1921,
+      "source_end_char": 4216,
+      "part_indices": [
+        0
+      ]
+    },
+    {
+      "id": "character_bible-section-003",
+      "heading": "## ASCENDANT Academy first instruction day — ALT-SYNC-20261022-033",
+      "source_start_char": 4216,
+      "source_end_char": 12390,
+      "part_indices": [
+        0
+      ]
+    },
+    {
+      "id": "character_bible-section-004",
+      "heading": "## ASCENDANT Current Living-State Update — ALT-SYNC-20261022-030 (index discoveries)",
+      "source_start_char": 12390,
+      "source_end_char": 16022,
+      "part_indices": [
+        1
+      ]
+    },
+    {
+      "id": "character_bible-section-005",
+      "heading": "## ASCENDANT Current Living-State Update — ALT-SYNC-20261022-032 (CP023, owner-confirmed)",
+      "source_start_char": 16022,
+      "source_end_char": 16808,
+      "part_indices": [
+        1
+      ]
+    },
+    {
+      "id": "character_bible-section-006",
+      "heading": "## ASCENDANT Current Living-State Update — ALT-SYNC-20261022-031 (Academy)",
+      "source_start_char": 16808,
+      "source_end_char": 18187,
+      "part_indices": [
+        1
+      ]
+    },
+    {
+      "id": "character_bible-section-007",
+      "heading": "## ASCENDANT Current Living-State Update — ALT-SYNC-20261020-025 (index discoveries)",
+      "source_start_char": 18187,
+      "source_end_char": 29153,
+      "part_indices": [
+        2
+      ]
+    },
+    {
+      "id": "character_bible-section-008",
+      "heading": "## ASCENDANT Current Living-State Update — ALT-SYNC-20261020-024",
+      "source_start_char": 29153,
+      "source_end_char": 31540,
+      "part_indices": [
+        2
+      ]
+    },
+    {
+      "id": "character_bible-section-009",
+      "heading": "## ASCENDANT Current Living-State Update — ALT-SYNC-20261017-017",
+      "source_start_char": 31540,
+      "source_end_char": 38417,
+      "part_indices": [
+        3
+      ]
+    },
+    {
+      "id": "character_bible-section-010",
+      "heading": "## Phill",
+      "source_start_char": 38417,
+      "source_end_char": 58977,
+      "part_indices": [
+        4,
+        5
+      ]
+    },
+    {
+      "id": "character_bible-section-011",
+      "heading": "## Mira (Mirael Fen)",
+      "source_start_char": 58977,
+      "source_end_char": 77080,
+      "part_indices": [
+        6,
+        7
+      ]
+    },
+    {
+      "id": "character_bible-section-012",
+      "heading": "## Blue",
+      "source_start_char": 77080,
+      "source_end_char": 84804,
+      "part_indices": [
+        8
+      ]
+    },
+    {
+      "id": "character_bible-section-013",
+      "heading": "## Artemis",
+      "source_start_char": 84804,
+      "source_end_char": 93356,
+      "part_indices": [
+        9
+      ]
+    },
+    {
+      "id": "character_bible-section-014",
+      "heading": "## Art (formerly \"Young Artemis\"; renamed on-page at Chapter 57)",
+      "source_start_char": 93356,
+      "source_end_char": 113868,
+      "part_indices": [
+        10,
+        11
+      ]
+    },
+    {
+      "id": "character_bible-section-015",
+      "heading": "## Jake Thayne",
+      "source_start_char": 113868,
+      "source_end_char": 125088,
+      "part_indices": [
+        12
+      ]
+    },
+    {
+      "id": "character_bible-section-016",
+      "heading": "## Villy (Vilastramoz, the Malefic Viper — true/full form)",
+      "source_start_char": 125088,
+      "source_end_char": 132191,
+      "part_indices": [
+        13
+      ]
+    },
+    {
+      "id": "character_bible-section-017",
+      "heading": "## Billy (severed incarnation of Vilastramoz)",
+      "source_start_char": 132191,
+      "source_end_char": 136686,
+      "part_indices": [
+        14
+      ]
+    },
+    {
+      "id": "character_bible-section-018",
+      "heading": "## Morenaga / Manynaga (the two Minagas)",
+      "source_start_char": 136686,
+      "source_end_char": 143338,
+      "part_indices": [
+        15
+      ]
+    },
+    {
+      "id": "character_bible-section-019",
+      "heading": "## The Wyrmgod",
+      "source_start_char": 143338,
+      "source_end_char": 147089,
+      "part_indices": [
+        16
+      ]
+    },
+    {
+      "id": "character_bible-section-020",
+      "heading": "## Valdemar",
+      "source_start_char": 147089,
+      "source_end_char": 151642,
+      "part_indices": [
+        17
+      ]
+    },
+    {
+      "id": "character_bible-section-021",
+      "heading": "## Nevermore (\"Eve\")",
+      "source_start_char": 151642,
+      "source_end_char": 162794,
+      "part_indices": [
+        18
+      ]
+    },
+    {
+      "id": "character_bible-section-022",
+      "heading": "## Sylphie (\"Ree\")",
+      "source_start_char": 162794,
+      "source_end_char": 167657,
+      "part_indices": [
+        19
+      ]
+    },
+    {
+      "id": "character_bible-section-023",
+      "heading": "## Aeon Clok",
+      "source_start_char": 167657,
+      "source_end_char": 175314,
+      "part_indices": [
+        20
+      ]
+    },
+    {
+      "id": "character_bible-section-024",
+      "heading": "## Meira Dawnleaf",
+      "source_start_char": 175314,
+      "source_end_char": 184420,
+      "part_indices": [
+        21
+      ]
+    },
+    {
+      "id": "character_bible-section-025",
+      "heading": "## Leonard",
+      "source_start_char": 184420,
+      "source_end_char": 187268,
+      "part_indices": [
+        22
+      ]
+    },
+    {
+      "id": "character_bible-section-026",
+      "heading": "## Bruce",
+      "source_start_char": 187268,
+      "source_end_char": 190287,
+      "part_indices": [
+        23
+      ]
+    },
+    {
+      "id": "character_bible-section-027",
+      "heading": "## Minor Characters",
+      "source_start_char": 190287,
+      "source_end_char": 197617,
+      "part_indices": [
+        24
+      ]
+    },
+    {
+      "id": "character_bible-section-028",
+      "heading": "## Harold, Rupert and Gerald — recurring forest foxes  ",
+      "source_start_char": 197617,
+      "source_end_char": 198637,
+      "part_indices": [
+        25
+      ]
+    },
+    {
+      "id": "character_bible-section-029",
+      "heading": "## Notes on ambiguous or unconfirmed material",
+      "source_start_char": 198637,
+      "source_end_char": 203502,
+      "part_indices": [
+        26
+      ]
+    },
+    {
+      "id": "character_bible-section-030",
+      "heading": "## Sync / merge audit history  ",
+      "source_start_char": 203502,
+      "source_end_char": 203763,
+      "part_indices": [
+        27
+      ]
+    },
+    {
+      "id": "character_bible-section-031",
+      "heading": "## Live Canon Continuation — CP-20260929-001",
+      "source_start_char": 203763,
+      "source_end_char": 205713,
+      "part_indices": [
+        27
+      ]
+    },
+    {
+      "id": "character_bible-section-032",
+      "heading": "## Live Canon Sync — SYNC-20260930-001  ",
+      "source_start_char": 205713,
+      "source_end_char": 212110,
+      "part_indices": [
+        27
+      ]
+    },
+    {
+      "id": "character_bible-section-033",
+      "heading": "## Live Canon Sync — SYNC-20260930-001  ",
+      "source_start_char": 212110,
+      "source_end_char": 217564,
+      "part_indices": [
+        27
+      ]
+    },
+    {
+      "id": "character_bible-section-034",
+      "heading": "## Live Canon Sync — SYNC-20261001-001  ",
+      "source_start_char": 217564,
+      "source_end_char": 225142,
+      "part_indices": [
+        28
+      ]
+    },
+    {
+      "id": "character_bible-section-035",
+      "heading": "## Live Canon Sync — SYNC-20261001-002",
+      "source_start_char": 225142,
+      "source_end_char": 230370,
+      "part_indices": [
+        28
+      ]
+    },
+    {
+      "id": "character_bible-section-036",
+      "heading": "## Coverage Repair — SYNC-20261001-003  ",
+      "source_start_char": 230370,
+      "source_end_char": 231291,
+      "part_indices": [
+        28
+      ]
+    },
+    {
+      "id": "character_bible-section-037",
+      "heading": "## Live Character Sync — SYNC-20261001-004",
+      "source_start_char": 231291,
+      "source_end_char": 236477,
+      "part_indices": [
+        29
+      ]
+    },
+    {
+      "id": "character_bible-section-038",
+      "heading": "## ALT Character Continuation — ALT-SYNC-20261006-005  ",
+      "source_start_char": 236477,
+      "source_end_char": 239745,
+      "part_indices": [
+        29
+      ]
+    },
+    {
+      "id": "character_bible-section-039",
+      "heading": "## Live Character Currentization — ALT-SYNC-20261007-007",
+      "source_start_char": 239745,
+      "source_end_char": 239803,
+      "part_indices": [
+        29
+      ]
+    },
+    {
+      "id": "character_bible-section-040",
+      "heading": "## ALT Current Living-State Update — ALT-SYNC-20261010-009",
+      "source_start_char": 239803,
+      "source_end_char": 242665,
+      "part_indices": [
+        29
+      ]
+    },
+    {
+      "id": "character_bible-section-041",
+      "heading": "## ALT-SYNC-20261009-008 — portrayal currentization",
+      "source_start_char": 242665,
+      "source_end_char": 243648,
+      "part_indices": [
+        29
+      ]
+    },
+    {
+      "id": "character_bible-section-042",
+      "heading": "## Umbra / Mistress of Shadows — current ASCENDANT portrayal",
+      "source_start_char": 243648,
+      "source_end_char": 246922,
+      "part_indices": [
+        30
+      ]
+    },
+    {
+      "id": "character_bible-section-043",
+      "heading": "## Caleb Thayne — current ASCENDANT portrayal",
+      "source_start_char": 246922,
+      "source_end_char": 247959,
+      "part_indices": [
+        31
+      ]
+    },
+    {
+      "id": "character_bible-section-044",
+      "heading": "## ASCENDANT Current Character Update — ALT-SYNC-20261012-013",
+      "source_start_char": 247959,
+      "source_end_char": 250653,
+      "part_indices": [
+        32
+      ]
+    },
+    {
+      "id": "character_bible-section-045",
+      "heading": "## ASCENDANT Currentization — ALT-SYNC-20261017-016",
+      "source_start_char": 250653,
+      "source_end_char": 255583,
+      "part_indices": [
+        32
+      ]
+    },
+    {
+      "id": "character_bible-section-046",
+      "heading": "## ASCENDANT Current Character Update — ALT-SYNC-20261018-019",
+      "source_start_char": 255583,
+      "source_end_char": 258286,
+      "part_indices": [
+        32
+      ]
+    },
+    {
+      "id": "character_bible-section-047",
+      "heading": "## ASCENDANT currentization — ALT-SYNC-20261018-020 (CP022)",
+      "source_start_char": 258286,
+      "source_end_char": 260274,
+      "part_indices": [
+        32
+      ]
+    },
+    {
+      "id": "character_bible-section-048",
+      "heading": "## ASCENDANT bounded discovery — ALT-SYNC-20261025-034",
+      "source_start_char": 260274,
+      "source_end_char": 260958,
+      "part_indices": [
+        32
+      ]
+    },
+    {
+      "id": "character_bible-section-049",
+      "heading": "## ASCENDANT bounded discovery — ALT-SYNC-20261025-035",
+      "source_start_char": 260958,
+      "source_end_char": 261749,
+      "part_indices": [
+        32
+      ]
+    },
+    {
+      "id": "character_bible-section-050",
+      "heading": "## ASCENDANT bounded discovery — ALT-SYNC-20261025-039",
+      "source_start_char": 261749,
+      "source_end_char": 262867,
+      "part_indices": [
+        32
+      ]
+    },
+    {
+      "id": "character_bible-section-051",
+      "heading": "## ASCENDANT bounded discovery — ALT-SYNC-20261025-040",
+      "source_start_char": 262867,
+      "source_end_char": 263580,
+      "part_indices": [
+        32
+      ]
+    },
+    {
+      "id": "character_bible-section-052",
+      "heading": "## ASCENDANT bounded discovery — ALT-SYNC-20261027-042",
+      "source_start_char": 263580,
+      "source_end_char": 264318,
+      "part_indices": [
+        33
+      ]
+    },
+    {
+      "id": "character_bible-section-053",
+      "heading": "## ASCENDANT bounded discovery — ALT-SYNC-20261027-046",
+      "source_start_char": 264318,
+      "source_end_char": 265500,
+      "part_indices": [
+        33
+      ]
+    },
+    {
+      "id": "character_bible-section-054",
+      "heading": "## Phill's Authority — ALT-SYNC-20261027-048",
+      "source_start_char": 265500,
+      "source_end_char": 265792,
+      "part_indices": [
+        34
+      ]
+    },
+    {
+      "id": "character_bible-section-055",
+      "heading": "## The night of the Court day and the next morning — Sable and the Academy (ALT-SYNC-20261029-056)",
+      "source_start_char": 265792,
+      "source_end_char": 268993,
+      "part_indices": [
+        35
+      ]
+    },
+    {
+      "id": "character_bible-section-056",
+      "heading": "## 29/30 October — Response to Compromise, the changed restriction, the brothers (ALT-SYNC-20261030-059)",
+      "source_start_char": 268993,
+      "source_end_char": 270899,
+      "part_indices": [
+        35
+      ]
+    },
+    {
+      "id": "character_bible-section-057",
+      "heading": "## 30 October night — Cheat, poker, backstory and Arthur (ALT-SYNC-20261030-060)",
+      "source_start_char": 270899,
+      "source_end_char": 272297,
+      "part_indices": [
+        35
+      ]
+    },
+    {
+      "id": "character_bible-section-058",
+      "heading": "## 30/31 October late night — Eve, the Court partnership, poker bounty (ALT-SYNC-20261031-061)",
+      "source_start_char": 272297,
+      "source_end_char": 273259,
+      "part_indices": [
+        35
+      ]
+    },
+    {
+      "id": "character_bible-section-059",
+      "heading": "## 31 October / 1 November — dare game, simulations, Kobayashi Maru (ALT-SYNC-20261101-062)",
+      "source_start_char": 273259,
+      "source_end_char": 274346,
+      "part_indices": [
+        35
+      ]
+    },
+    {
+      "id": "character_bible-section-060",
+      "heading": "## 1 November — the Aegis, title, Interface Without Assimilation (ALT-SYNC-20261101-063)",
+      "source_start_char": 274346,
+      "source_end_char": 275602,
+      "part_indices": [
+        35
+      ]
+    },
+    {
+      "id": "character_bible-section-061",
+      "heading": "## 2 November — soul-space dare game and obstacle course (ALT-SYNC-20261102-076)",
+      "source_start_char": 275602,
+      "source_end_char": 278533,
+      "part_indices": [
+        35
+      ]
+    },
+    {
+      "id": "character_bible-section-062",
+      "heading": "## 2 November (late) — the rotating obstacle course, Art and Umbra (ALT-SYNC-20261102-081)",
+      "source_start_char": 278533,
+      "source_end_char": 280623,
+      "part_indices": [
+        35
+      ]
+    },
+    {
+      "id": "character_bible-section-063",
+      "heading": "## Currentization — ALT-SYNC-20261103-083 — Art",
+      "source_start_char": 280623,
+      "source_end_char": 281286,
+      "part_indices": [
+        35
+      ]
+    },
+    {
+      "id": "character_bible-section-064",
+      "heading": "## Currentization — ALT-SYNC-20261103-085 — Art at the Academy as Nessa (owner ruling, `ALT-SYNC-20261103-085`)",
+      "source_start_char": 281286,
+      "source_end_char": 282843,
+      "part_indices": [
+        36
+      ]
+    },
+    {
+      "id": "character_bible-section-065",
+      "heading": "## Academy lesson day — ALT-SYNC-20261104-089",
+      "source_start_char": 282843,
+      "source_end_char": 285318,
+      "part_indices": [
+        36
+      ]
+    },
+    {
+      "id": "character_bible-section-066",
+      "heading": "## Odyssey Suit testing and Varun's tea — ALT-SYNC-20261105-094",
+      "source_start_char": 285318,
+      "source_end_char": 286948,
+      "part_indices": [
+        36
+      ]
+    },
+    {
+      "id": "character_bible-section-067",
+      "heading": "## Tea, Sir Eggward, Villy and Viridia — ALT-SYNC-20261106-096",
+      "source_start_char": 286948,
+      "source_end_char": 288826,
+      "part_indices": [
+        36
+      ]
+    },
+    {
+      "id": "character_bible-section-068",
+      "heading": "## Pastries, Shadow Realm, Professor Duck — ALT-SYNC-20261107-098",
+      "source_start_char": 288826,
+      "source_end_char": 290515,
+      "part_indices": [
+        36
+      ]
+    },
+    {
+      "id": "character_bible-section-069",
+      "heading": "## 8 November — ALT-SYNC-20261108-099",
+      "source_start_char": 290515,
+      "source_end_char": 292030,
+      "part_indices": [
+        36
+      ]
+    },
+    {
+      "id": "character_bible-section-070",
+      "heading": "## 9 November sync — ALT-SYNC-20261109-101 (sources `TX-ASC-20261108-023`/`-024` and `TX-ASC-20261109-004`/`-005`, callbacks 174–175)",
+      "source_start_char": 292030,
+      "source_end_char": 293159,
+      "part_indices": [
+        36
+      ]
+    },
+    {
+      "id": "character_bible-section-071",
+      "heading": "## 9 November — engagement and private knowledge (ALT-SYNC-20261109-102; `TX-ASC-20261109-006`–`-009`, callbacks 176–177)",
+      "source_start_char": 293159,
+      "source_end_char": 295474,
+      "part_indices": [
+        36
+      ]
+    },
+    {
+      "id": "character_bible-section-072",
+      "heading": "## 9 November — engagement toast and brotherhood announcement (ALT-SYNC-20261109-103)",
+      "source_start_char": 295474,
+      "source_end_char": 297005,
+      "part_indices": [
+        36
+      ]
+    },
+    {
+      "id": "character_bible-section-073",
+      "heading": "## 9 November afternoon — ALT-SYNC-20261109-104 (sources `TX-ASC-20261109-011`–`-015`, callbacks 179–181)",
+      "source_start_char": 297005,
+      "source_end_char": 298881,
+      "part_indices": [
+        37
+      ]
+    },
+    {
+      "id": "character_bible-section-074",
+      "heading": "## 9–10 November — ALT-SYNC-20261110-105 (sources `TX-ASC-20261110-001`–`-005`, callbacks 182–186)",
+      "source_start_char": 298881,
+      "source_end_char": 301777,
+      "part_indices": [
+        37
+      ]
+    }
+  ]
+}

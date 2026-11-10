@@ -1,0 +1,9 @@
+## ASCENDANT bounded discovery — ALT-SYNC-20261027-042
+- **Umbra on the Court's accountability:** she wants disagreement and refuses to protect Phill from legitimate consequences, supports an independent investigative body even if it sits beyond her direct authority provided its authority is legitimised and accountable, and treats "who reviews the reviewer" as a core design question. Source: `TX-ASC-20261027-002`, `-003`, `-005`; `ALT-INDEX-20261027-003`–`006`.
+- **Phill's self-limits:** capability is not permission; a standing thread asks whether he has the right before any action; he will not impose help or a fallback that makes consent meaningless; he is exploring his role as an investigator, not an executive. Same sources.
+
+## ASCENDANT bounded discovery — ALT-SYNC-20261027-046
+- **Phill's limits and ethics under pressure:** he treats capability as not permission; refused to promise the senior officials he can protect against retaliation by Umbra; sees the Arbiter proposal as the structural answer; uses humour deliberately (chess, boops) to lower stakes with sceptical officials. He tests his own abilities on himself first and accepts medical supervision, and will not impose healing without consent. Source: `TX-ASC-20261027-006`–`-011`, `TX-ASC-20261025-010`/`-011`.
+- **Umbra's authority and pride:** she competes as an equal in a spar, concedes cleanly, reverses a condition by reframing rather than force, and wants her operatives to learn from it; she keeps accountability for herself ("my intentions are not a substitute for accountability"). She is a god-queen with deep expertise in presence and pressure (owner correction). Source: `TX-ASC-20261027-007`, `-008`, `-010`.
+- **Villy as portrayed:** blunt, amused, supportive; not prudish about Phill and Umbra's affection; helps test limits without risking a crater; keeps to guest terms in the Court. Source: `TX-ASC-20261027-008`–`-010`.
+
