@@ -1,25 +1,25 @@
 # Authority-shard routing protocol — proposed, inactive
 
-**Work branch:** \`work/canon-sharding-2026-11-10\`. **Status:** design and verification rehearsal only. This document **does not activate** shards or override any live \`main\` authority.
+**Work branch:** `work/canon-sharding-2026-11-10`. **Status:** design and verification rehearsal only. This document **does not activate** shards or override any live `main` authority.
 
 ## Authority ownership and tiers
 
-1. \`control/branch_registry.yaml\` is the only story-canon selector. Git feature branches are engineering workspaces, not new story canons.
+1. `control/branch_registry.yaml` is the only story-canon selector. Git feature branches are engineering workspaces, not new story canons.
 2. Each numbered existing authority file remains its authoritative entrypoint until a separately validated, atomic cutover commit explicitly declares shard ownership. The current live files are not replaced by this migration preview.
 3. When active later, a numbered entrypoint must identify itself as an **authority index**, identify the canonical manifest, and link the complete shard set for its exact tier. Its canonical shards inherit the **same tier** as the original authority file—not the tier of mirrors. For mixed or conflicting content, apply existing 00b priorities; PENDING ledger entries override only the exact facts changed.
-4. Existing \`character_sheets/\`, \`skill_sheets/\`, reference dossiers, callbacks, transcript indexes and original chapters remain mirrors/evidence. A shard is not allowed to silently alter a stat, roleplay boundary, relationship, retcon, or transcript quote.
-5. \`ROOT\` and \`ASCENDANT\` have independent namespaces. No unrequested cross-canon promotion or hidden knowledge leakage.
+4. Existing `character_sheets/`, `skill_sheets/`, reference dossiers, callbacks, transcript indexes and original chapters remain mirrors/evidence. A shard is not allowed to silently alter a stat, roleplay boundary, relationship, retcon, or transcript quote.
+5. `ROOT` and `ASCENDANT` have independent namespaces. No unrequested cross-canon promotion or hidden knowledge leakage.
 6. Old source bytes and provenance remain available via frozen records and Git SHA/line or section links. The migration must account for every original section, including contradictory, outdated, or partially sourced additions.
 
 ## Proposed active-manifest contract (NOT YET IMPLEMENTED)
 
-Once the pilot passes review, add a per-canon machine manifest to \`<canon-path>/authority/manifest.json\`:
+Once the pilot passes review, add a per-canon machine manifest to `<canon-path>/authority/manifest.json`:
 
-- \`schema_version: 1\`, \`canon\`, \`status: active\`, \`authority_ref: main\`, and \`routing_version\`.
-- \`domains[]\`: stable \`domain_id\`, numbered \`entrypoint\`, existing hierarchy \`priority\`, explicit \`coverage\` and \`shards[]\`.
-- Each \`shard\`: immutable stable ID, canonical repository-relative path inside its canon, description/topics/aliases, currentness and applicable authority tier, content SHA, provenance locator, section identifiers, and optional redirects for retired IDs.
+- `schema_version: 1`, `canon`, `status: active`, `authority_ref: main`, and `routing_version`.
+- `domains[]`: stable `domain_id`, numbered `entrypoint`, existing hierarchy `priority`, explicit `coverage` and `shards[]`.
+- Each `shard`: immutable stable ID, canonical repository-relative path inside its canon, description/topics/aliases, currentness and applicable authority tier, content SHA, provenance locator, section identifiers, and optional redirects for retired IDs.
 - A domain index must list **every** shard; a reverse route from a source section must resolve to exactly one authoritative home (or one explicit unresolved conflict record).
-- A \`PENDING\` ledger entry is not displaced by a migrated source. A \`MERGED\` entry must map to the updated domain's authoritative shard before being marked MERGED.
+- A `PENDING` ledger entry is not displaced by a migrated source. A `MERGED` entry must map to the updated domain's authoritative shard before being marked MERGED.
 - Active manifests require validated path confinement, unique shard IDs, nonmissing paths, no broken redirects, and a fail-closed startup check against the pinned live-main SHA.
 
 Until an activation commit changes the numbered entrypoints, the manifest schema above is a *proposal*, not a usable runtime authority API.
@@ -27,29 +27,33 @@ Until an activation commit changes the numbered entrypoints, the manifest schema
 ## Preview manifest schema (IMPLEMENTED)
 
 The glossary rehearsal uses:
-\`control/migrations/2026-11-10-canon-sharding/glossary_preview/manifest.json\`.
+`control/migrations/2026-11-10-canon-sharding/glossary_preview/manifest.json`.
 
-- \`authority_mode: preview_only\`; exact existing \`source_path\` and \`source_blob_sha\`; ordered contiguous \`parts\` containing byte-identical source spans.
-- \`heading_routes[]\` with stable section IDs, original heading, exact source offsets, part number and exact part-local offsets. The \`000\` section is the preamble.
-- Headings are lookup *hints*, not a comprehensive entity index; dated \`ALT-SYNC\` sections must eventually be normalised by subject, preserving original provenance.
+- `authority_mode: preview_only`; exact existing `source_path` and `source_blob_sha`; ordered contiguous `parts` containing byte-identical source spans.
+- `heading_routes[]` with stable section IDs, original heading, exact source offsets, part number and exact part-local offsets. The `000` section is the preamble.
+- Headings are lookup *hints*, not a comprehensive entity index; dated `ALT-SYNC` sections must eventually be normalised by subject, preserving original provenance.
 - The preview helper rejects unsafe paths, wrong canon/mode, stale sources, missing pieces, source/shard mismatch, bad offsets, or broken route coverage.
-- Lookup results explicitly state \`authority_mode: preview_only\` and must never be used as live RP canon.
+- Lookup results explicitly state `authority_mode: preview_only` and must never be used as live RP canon.
 
 Local checks:
-\`\`\`bash
+```bash
 python3 control/tools/preview_shard_routes.py validate
 python3 control/tools/preview_shard_routes.py lookup Places
 python3 -m unittest discover -s control/tools -p 'test_preview_shard_routes.py'
 python3 .github/scripts/validate_pathweave.py
-\`\`\`
+```
 
 ## Planned cutover gate (DEFERRED)
 
-1. Rebase from current live \`main\`; rerun hash/coverage checks against then-current sources and reconcile all newly added canon/PENDING entries.
+1. Rebase from current live `main`; rerun hash/coverage checks against then-current sources and reconcile all newly added canon/PENDING entries.
 2. Normalize by subject and reconcile supersessions with 02/02b → 01 → 03 → timeline/threads → retcons → 07/07b → glossary priority. Verify no dropped or invented facts.
-3. Extend \`control/00b\`, \`control/00d\`, \`control/tools/startup_check.py\`, \`.github/scripts/validate_pathweave.py\`, and sync target routing to read active per-canon manifests at one pinned SHA, preserving old entrypoint links and mirror rules.
+3. Extend `control/00b`, `control/00d`, `control/tools/startup_check.py`, `.github/scripts/validate_pathweave.py`, and sync target routing to read active per-canon manifests at one pinned SHA, preserving old entrypoint links and mirror rules.
 4. Run startup, refresh, checkpoint, sync, explicit stat values, historical callback, cross-character identity, Vex privacy, provenance, ROOT isolation, and out-of-date-source regression cases.
-5. Only after validation, atomically commit new authoritative shards plus routes, entrypoints and all affected tooling. Verify the resulting commit/tree and every changed target. Do not fast-forward unreviewed experimental state into \`main\`.
+5. Only after validation, atomically commit new authoritative shards plus routes, entrypoints and all affected tooling. Verify the resulting commit/tree and every changed target. Do not fast-forward unreviewed experimental state into `main`.
+
+## Unicode offsets
+
+All preview `*_char` offsets are Unicode code-point offsets (Python `len(str)`), not JavaScript UTF-16 code units. The three supplementary emoji in the glossary are included in the exact-match validation.
 
 ## Measured-versus-expected benefit
 
