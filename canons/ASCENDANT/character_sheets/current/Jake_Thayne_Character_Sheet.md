@@ -131,3 +131,9 @@ Apply the current Character Bible and Relationship Map identity/relationship loc
 - Analysed the Pancrete. Told Villy about his lab.
 - Lost to the 1-in-250 beep cube and plans to use it on Caleb.
 - On the hydroponics-lab tour.
+
+## 10 November (continued) — ALT-SYNC-20261110-107 (sources `TX-ASC-20261110-007`–`-011`, callbacks 188–190)
+- **SYNC106 repair:** knew of Filo beforehand.
+- Kept Phill's lab-coated duck "research assistant". Showed Villy and Viridia the reaction sphere and the scorch mark.
+- Talked with Villy over the Chosen bond while Villy was held.
+- Waiting outside the dome.

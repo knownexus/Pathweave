@@ -179,3 +179,11 @@ Apply the current Character Bible and Relationship Map identity/relationship loc
 - Told Eve: girlfriend and mate, no hierarchy. A non-sexual library night together. Author of *The Persistence of Self*.
 - Demonstrated causal state-copying, causal feeding, redirected sensation, a causally severed box, relationship-routed teleport and an interface antidote (`EXP-ASC-0144`–`0154`). Reported thousand-year tests.
 - In an alchemy competition with Villy. Holds Villy's personal blend. His hydroponics lab tour is in progress.
+
+## 10 November (continued) — ALT-SYNC-20261110-107 (sources `TX-ASC-20261110-007`–`-011`, callbacks 188–190)
+- **SYNC106 repair:** Filo, his secret second-generation Eclipseheart Asphodel, is his first entry in the Villy competition.
+- **New skill (owner, 10 Nov):** Divine racial skill [The Abyss That Remembers You] (`02` §1.5b), tested on Villy.
+- Told Villy and Viridia of the engagement. Duck prank on Jake. Demonstrated the intruder system on Villy.
+- Showed the Legacies; Blue is the only Profession candidate (she doesn't know).
+- Disclosed how he dealt with his Transcendence costs. Wants [The Unborrowed Principle].
+- **Now:** alone with Villy in a Desolation dome; Villy has asked for the private talk.

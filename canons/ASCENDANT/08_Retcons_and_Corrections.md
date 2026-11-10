@@ -510,3 +510,11 @@ Portrayal corrections the owner issued in play; the corrected version is control
 
 ## Corrections and rulings — ALT-SYNC-20261110-105 (sources `TX-ASC-20261110-001`–`-005`, callbacks 182–186)
 - **Stray messages are not story.** In this export, `TX-ASC-20261110-003` msgs 0094 and 0097, and `TX-ASC-20261110-004` msgs 0002, 0005, 0008 and 0011, are user messages from the separate pool-lesson chat (Eli, cue-ball spin). They were pasted into this chat and nothing replies to them. **Do not treat them as events at the Order of the Malefic Viper.**
+
+## Corrections and rulings — ALT-SYNC-20261110-107 (sources `TX-ASC-20261110-007`–`-011`, callbacks 188–190)
+- **Portrayal slip:** at `TX-ASC-20261110-009` 0016 Jake reacts as if seeing Phill's Legacy books for the first time. He, Umbra and Caleb were shown them on 9 Nov (callback 180), so treat Jake as already knowing.
+- **Owner rulings (on page):**
+  - Nobody had told Villy or Viridia the library's size (`-008` 0035).
+  - Phill had never told anyone how he dealt with his Transcendence costs (`-010` 0023).
+  - The Legacy-sanctum ward far outclasses the security ward shown to Villy and Viridia earlier (`-009` 0011).
+- **Rick:** Jake's gardening troll, already met on page (`TX-ASC-20261012-001` 0112–0118). Not a new character.

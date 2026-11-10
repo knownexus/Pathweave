@@ -951,3 +951,33 @@ Owner OOC (`TX-ASC-20261108-013` msg 0009, `-016` msg 0015) confirms that the fo
 - **Legacy books:** [Legacy of the Relentless Hunter of the Living Principle] (B-grade Class) and [Legacy of the Crafter of Unbound Worth] (B-grade Profession) are **full Legacy books that can bestow and guide** the Path (owner). No inheritor yet.
 - **Shadow-signature construct (Project Little Moon):** reproduces Umbra's shadow signature well enough for an Umbral Lotus; it is separate from the crescent on Phill's chest. Whether it carries authority or relationships is untested (`EXP-ASC-0142`).
 - **Engagement ring:** crystallised intent (intent plus authority, amplifying shadow resonance) set in a [Shadowed Assembly] ring attuned to Phill's shadow frequency. Intended function: a corridor from Umbra's Shadow Realm to Phill's location at any distance. It resizes itself. Untested.
+
+## Mechanics demonstrated 9–10 November — ALT-SYNC-20261110-107 (sources `TX-ASC-20261110-001`–`-011`)
+**Demonstrated causal techniques, 9–10 Nov** (SYNC105 coverage repair; `EXP-ASC-0144`–`0154`):
+- **State-copying:** copy an earlier causal state of an object onto its present (cold food made fresh; a kitchen restored to its pre-use state).
+- **Causal feeding:** remove the intermediate point of a future causal chain, so a mouthful goes from plate to mouth.
+- **Redirected sensation:** a kiss felt somewhere other than where it lands.
+- **Causally severed box:** a sealed interior holding a reference copy of an object's causal state.
+- **Relationship-routed teleport:** move an object along a person's relationship to it.
+- **Interface antidote:** saline plus [Interface Without Assimilation] and a triggered relational connection, swapping out harmful (not natural) substances.
+- **Delayed beep:** causal engineering that places an effect 1 s to 3 min before or after its cause.
+- These are Phill's demonstrated uses, not general rules.
+
+**Facility intruder storage** (`EXP-ASC-0155`):
+- **The response:** severs a target's every connection to acting on the world; the walls causally reject passage; position is causally locked; the walls' susceptibility to the target and its Authority is severed at the wall's end.
+- **Unknown-intruder mode** spares bonds; **hostile mode** would try to sever them. That mode is not shown.
+- **Permission:** a metaphysical relationship Phill grants, revocable instantly. The tablet is only an interface.
+- **Limit (Viridia):** it works only if the system can establish those relationships against the target.
+
+**Transcendence costs: Phill's handling** (owner, on page; first disclosure). Authority: `02_Phill_Stat_Sheet.md`.
+- [Desolation of Connection]'s [Price of Severance] was that each severance cost Phill a random connection of equivalent value. His first use severed the skill's link to that cost; the collection found nothing and fizzled.
+- For his 8 later Transcendences: a price collected **after** the effect was severed; a price taken **before** was looped so that activation itself pays it.
+- The split per skill is not stated. Do not invent per-skill prices.
+
+**Identify and Shroud** (owner; `EXP-ASC-0157`). All Identify connections, divine ones included, are routed to [Shroud of the Primordial], and Shroud's link to his Records is fed into itself. Phill can return a set answer, or let the Identify **not resolve at all** (no result, not even a block).
+
+**[The Abyss That Remembers You] in use** (`EXP-ASC-0158`; full text in `02` §1.5b):
+- **The observer's side:** persistent Identify brings escalating pain and familiar false fragments made from the observer's own Records.
+- **Phill's side:** he receives a clean, compartmentalised capture, roughly an unprotected Identify.
+- **On page (Phill):** the first Identify sends a "cognitive virus" back with its result; a second Identify brings it home with fuller data.
+- **Captures:** Phill can leave them unread, let the subject audit them through a sealed partition, and erase them.

@@ -277,3 +277,11 @@ Only **Phill** knows every capability in full. **Vi (Umbra)** and **Vale** watch
   - the delayed cube, which beeps at a random offset of ±1 s to 3 min, by causal engineering (`EXP-ASC-0152`).
 - **Interface antidote vial:** saline with [Interface Without Assimilation] and a triggered relational connection, which swaps out harmful substances (not ones natural to the drinker). Twelve causally identical copies; Villy keeps one. "Just a flex", not alchemy (`EXP-ASC-0154`).
 - **Shadow formalwear and harmonic music** in Umbra's Realm (`EXP-ASC-0144`).
+
+## ALT-SYNC-20261110-107 — security, Lotus, Legacies, simulated Transcendence (sources `TX-ASC-20261110-007`–`-011`, callbacks 188–190)
+- **Facility intruder storage** (security; see the facility record).
+- **Lab-coated duck plush** for Jake's desk.
+- **Umbral Lotus shadow construct:** Umbra's signature isolated from her relationships.
+- **[The Unborrowed Principle] / Unfinished Token:** simulated results only; recreation in progress (`EXP-ASC-0156`).
+- **Legacies:** Records can be added and edited after creation. Work is under way to make the Paths independent of his Transcendences, with Desolation the hardest; the soul flame is the prototype method.
+- **[The Abyss That Remembers You]:** a Divine racial skill presented as his research result (`EXP-ASC-0158`).

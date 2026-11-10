@@ -1832,3 +1832,23 @@ Continuing from CP039 (sources: `TX-ASC-20261108-001`–`-006` (owner export, 55
 
 ## 10 November: Villy meets Filo — ALT-SYNC-20261110-106 (source `TX-ASC-20261110-006` (CAP 000115), callback 187)
 - In Phill's hydroponics lab, with Viridia, Jake and Eve present, Phill reveals the Eclipseheart Asphodel. Villy rates it as a competition entry ("It fucking counts"); then Phill shows Filo, the real entry (a very strong opening; final score pending). He hands over his notes and offers to lend Villy the copy (`-006` 0003–0021).
+
+## 10 November: facility tour continued; Villy's request — ALT-SYNC-20261110-107 / ALT-CP-20261110-044 (sources `TX-ASC-20261110-007`–`-011`, callbacks 188–190)
+1. **Hydroponics lab (callback 187, CAP 000115).** The Asphodel; Filo entered for the competition; the journal copy.
+2. **Callback 188.**
+   - The journal loan.
+   - The Umbral Lotus chamber.
+   - The engagement told to Villy and Viridia.
+   - Jake's lab: the duck, the reaction-sphere records, the scorch mark.
+   - The intruder-storage test on Villy.
+3. **Callback 189.**
+   - The library: 830,000 books.
+   - The Legacy sanctum, and Blue as candidate.
+   - Editing Legacies; restricted-avatar simulations.
+4. **Callback 190.**
+   - The study (XIX).
+   - The Unborrowed Principle and the Unfinished Token.
+   - Transcendence costs disclosed.
+   - Identify returns nothing.
+   - The Abyss tested on Villy, then the dome, the audit and the erasure.
+5. **Endpoint (`ALT-CP-20261110-044`):** Villy asks Phill for the private conversation (linked to the 7 Oct offer).

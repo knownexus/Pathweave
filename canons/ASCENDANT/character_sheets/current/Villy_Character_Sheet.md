@@ -80,3 +80,9 @@ Phill discarded the first generated Villy arrival; the corrected replay controls
 
 ## 10 November — ALT-SYNC-20261110-106 (source `TX-ASC-20261110-006` (CAP 000115), callback 187)
 - Shown the Eclipseheart Asphodel and Filo in Phill's facility; Filo is Phill's first entry in their alchemy competition, provisionally rated very strong. Holds Phill's notes; Phill has offered to lend him the copy (answer not captured). Advised keeping the circle of people who know short.
+
+## 10 November (continued) — ALT-SYNC-20261110-107 (sources `TX-ASC-20261110-007`–`-011`, callbacks 188–190)
+- Holds the Filo journal copy as a private loan.
+- Knows of the engagement, the Lotus, the intruder system (and was held by it), the Legacies and Phill's Transcendence-cost handling.
+- Tested the Abyss and audited, then erased, the capture.
+- **Has asked Phill for the private conversation** offered at `TX-ASC-20261007-002` msgs 0053–0060.

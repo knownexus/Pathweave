@@ -9,10 +9,10 @@
 ## Ledger Metadata
 - Branch ID: `ASCENDANT` (legacy ID: `ALT`)
 - Parent fork: ROOT (legacy `MAIN`) at `CP-20261002-004 / SYNC-20261002-003`
-- Last checkpoint ID: `ALT-CP-20261110-043`
+- Last checkpoint ID: `ALT-CP-20261110-044`
 - Last successful **complete** safe-canon sync ID: `ALT-SYNC-20261022-033`
-- Latest sync attempt: `ALT-SYNC-20261110-106` (`PARTIAL — CAP 000115 indexed; new facts merged; older provenance/coverage remain unresolved`)
-- Next checkpoint sequence: `044`
+- Latest sync attempt: `ALT-SYNC-20261110-107` (`PARTIAL — "Pathweave connected" export TX-ASC-20261110-007–011 indexed; coverage repairs for SYNC105/106; older provenance/coverage remain unresolved`)
+- Next checkpoint sequence: `045`
 - Pending/PARTIAL ASCENDANT checkpoints: `1` (`ALT-CP-20261031-031`)
 - Pending named coverage-repair items tracked here: `10`
 - Pending named coverage repairs: `ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVERAGE-REPAIR-20261007-002`, `ALT-COVERAGE-REPAIR-20261011-005`, `ALT-COVERAGE-REPAIR-20261018-010`, `ALT-COVERAGE-REPAIR-20261018-011`, `ALT-COVERAGE-REPAIR-20261018-012`, `ALT-COVERAGE-REPAIR-20261019-013`, `ALT-COVERAGE-REPAIR-20261019-014`, `ALT-COVERAGE-REPAIR-20261021-015`, `ALT-COVERAGE-REPAIR-20261022-016`.
@@ -146,3 +146,31 @@ Archived verbatim in `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-202
 **Status:** PARTIAL (all safe known facts merged; older items remain).
 **Targets updated:** `00_CURRENT_STATE.md` (endpoint currentized; also fixes the resume instruction, which SYNC105 had left at SYNC104's endpoint), `01`, `04`, `05`, `09`, `reference/Phill_Private_Library_and_Research_Facility.md`, the Villy and Eve current sheets, callback `187`, and `transcripts/packages.yaml` (`TX-ASC-20261110-006` done). Checkpoint `ALT-CP-20261110-043` retained; next checkpoint sequence stays `044`.
 **Still open:** `GAP-ASC-20261103-001`, older coverage repairs, `ALT-CP-20261031-031` provenance, the currentization bonus question, Jake's title. Semantic-index backlog: zero.
+
+## ALT-INDEX-20261110-012 — Lotus, engagement news, intruder test, Legacies, Transcendence costs, Abyss test, Villy's request
+**Status:** MERGED by `ALT-SYNC-20261110-107`.
+**Sources:** `TX-ASC-20261110-007`–`-011` (callbacks 188–190).
+- **Overlap:** `-007` 0003–0021 = CAP 000115 (`TX-ASC-20261110-006`), checked message for message and not re-indexed. New from `-007` 0022.
+- No fights. Experiments `EXP-ASC-0155`–`0158`.
+- [knowledge] Villy and Viridia now know of the engagement, the Lotus shadow, the intruder system, the library's size and the Legacy books, and how Phill dealt with his Transcendence costs (also Jake and Eve).
+- [mechanics] Transcendence cost handling, the Shroud loop, and the Abyss mechanism (owner, on page).
+- [thread] **Villy initiates the private conversation** offered at `TX-ASC-20261007-002` msgs 0053–0060. The topic is unknown.
+- [correction] Jake's surprise at the Legacy books (`-009` 0016) is a portrayal slip; he saw them on 9 Nov (callback 180).
+
+## ALT-CP-20261110-044 — Phill's study, inside the Desolation dome; Villy asks for the private conversation
+**Status:** MERGED by `ALT-SYNC-20261110-107`. Endpoint: `TX-ASC-20261110-011` msg 0022.
+
+## ALT-SYNC-20261110-107 — Owner export "Pathweave connected" and SYNC105/106 coverage repairs
+**Status:** PARTIAL (all safe new facts merged; older items remain).
+**Targets updated:**
+- `00_CURRENT_STATE.md` (endpoint and resume instruction), `01`, `02_Phill_Stat_Sheet.md` (Price of Severance disclosure, the loop/sever note, Abyss clarification), `03`, `04`, `05` (the Villy private-conversation thread is now opened by Villy), `06`, `07b`, `08`, `09`, `10_World_Glossary.md`, `skill_sheets/Phill_Current_Mechanics.md`;
+- current sheets for Phill, Villy, Jake Thayne, Nevermore Eve, Umbra and Caleb;
+- `reference/Phill_Private_Library_and_Research_Facility.md`, `reference/Phill_Crafting_Projects.md`, the reverse-provenance and knowledge-boundary maps;
+- callbacks `188`–`190`; `12_TRANSCRIPT_INDEX.md`; repo `reference/EXPERIMENT_INDEX.md` (and the list);
+- `transcripts/packages.yaml` (`TX-ASC-20261110-007`–`-011` done).
+
+**Coverage repairs folded in:**
+- SYNC105 had not updated `07b` (the new causal techniques), `06` (Mira's question answered) or the Caleb sheet. SYNC106 had not updated `03`, the Phill and Jake sheets, the glossary, the crafting record, or the maps (who knows about Filo).
+- The 10 Nov skill insertion (`1315cec`) was not mirrored to the Phill sheet, `07b` or `01`.
+
+**Still open:** as `ALT-SYNC-20261109-104`. Semantic-index backlog: zero.

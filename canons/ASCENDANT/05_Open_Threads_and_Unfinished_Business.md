@@ -510,7 +510,7 @@ This section supersedes stale ALT open-thread states above where explicitly note
 ## ALT-SYNC-20261009-008 — open threads
 - Villy Academy/Duskleaf disguise prank + palm-out `extra credit`: planned, not executed.
 - Alchemy continuation: fundamentals/mana-potion lesson complete; next harder lesson/goal not selected.
-- Villy router long-term default open/closed policy not fully finalized; private conversation door only if Villy initiates.
+- Villy router long-term default open/closed policy not fully finalized; private conversation door only if Villy initiates. **→ Villy initiated at `ALT-CP-20261110-044` (`ALT-SYNC-20261110-107`); see below.**
 - Aeon research residence in Artemis's Realm approved in principle, not built. Jake future retreat concept has no permission/site/build.
 - Jake's incident/inventory reports remain unread; exact contents unknown.
 
@@ -964,3 +964,18 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 - **Phill–Villy alchemy competition (OPEN):** Phill's first entry is **Filo**. Villy will give a final score after reviewing the records, failure modes and Phill's level of intervention, and after verifying Filo's development. His provisional verdict: a very strong opening entry.
 - **The Filo journal copy (OPEN):** Phill has offered to lend Villy the copy; Villy's answer is not captured. The original stays in the facility. Villy has promised not to copy or remove anything without permission.
 - **Filo's secrecy (ONGOING):** the knowledge circle is now Jake, Caleb, Umbra, Villy, Viridia and Eve. Viridia: no Order inventory or report entry without Phill's agreement.
+
+## Open and closed matters — ALT-SYNC-20261110-107 (sources `TX-ASC-20261110-007`–`-011`, callbacks 188–190)
+**Opened:** **Villy's private conversation.**
+- Phill's offer: `TX-ASC-20261007-002` msgs 0053–0060, after Villy's alchemy class, in his lab. Phill had seen Villy's expression through Eve/Nevermore's perception, and promised never to raise it unless Villy did.
+- Villy has now asked, inside the Desolation dome, alone. **The topic is unknown.** Villy leads; Phill listens or talks back as asked. Jake knows only the shape of the offer; Viridia and Eve are outside the dome.
+
+**Open:**
+- Is the Abyss "collector" still in Villy? His question is unanswered.
+- Phill is recreating [The Unborrowed Principle]. Villy will help test the evidence. Can the payment be blocked without undoing the result?
+- Testing the Umbral Lotus shadow against Umbra's real shadows, with Umbra.
+- Phill will show Blue the library (and so the Legacies). She may ask; he won't offer.
+- The facility's hostile security mode is not shown.
+- Jake's "THE BETTER CATASTROPHE WORKS HERE" door sign.
+- Villy's competition response is undisclosed ("creatively unreasonable"). He holds the Filo journal as a private loan.
+- Library or Jake's lab is settled (both visited).

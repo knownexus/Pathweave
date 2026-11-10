@@ -262,3 +262,11 @@ Like Section 2, this is **not a question Phill can answer**. It is a documented 
 ## Open questions — ALT-SYNC-20261110-106 (source `TX-ASC-20261110-006` (CAP 000115), callback 187)
 - ~~What is in the hydroponics lab?~~ Answered (the Asphodel and Filo). Whether Filo was the ingredient Phill hinted at is implied, not stated.
 - Does Villy borrow the journal copy, and what final score does he give Filo?
+
+## Open questions — ALT-SYNC-20261110-107 (sources `TX-ASC-20261110-007`–`-011`, callbacks 188–190)
+- What does Villy want to talk about? Linked to what Phill saw through Eve on 7 Oct (`TX-ASC-20261007-002` 0055). **Do not invent it.**
+- Does the Abyss "collector" persist in an observer after a single Identify?
+- Which of Phill's 8 later Transcendences were severed from their cost, and which were looped?
+- Can [The Unborrowed Principle] be acquired for real, and does blocking its payment preserve the result?
+- How would Umbra's real shadows treat the Lotus shadow construct?
+- What does the facility's hostile mode do?

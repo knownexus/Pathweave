@@ -130,3 +130,9 @@ Chunk references are `<number> <date>`: callback files `057`–`061` exist for b
 | Proposal, visions and children stance — `182 20261110` | Phill, Umbra and Mira only. |
 | Telling Eve; library night; the identity book — `183`–`184 20261110` | Phill and Eve. Eve now knows of the engagement; Art, Artemis and Novi do not. |
 | Specimen 001; Jake's lab; thousand-year tests; cubes; antidote — `185`–`186 20261110` | Phill, Villy, Viridia and Jake; Eve knows the exhibit and its terms by Vex and was present from the pan onward. Villy has not seen inside the hydroponics lab. The Academy knows none of it. |
+
+## Addition — ALT-SYNC-20261110-107
+| Filo — `187 20261110` | Known to Jake, Caleb, Umbra, Villy, Viridia and Eve only. Not in any Order record. |
+| Engagement, Lotus, intruder test, Legacies — `188`–`189 20261110` | Villy and Viridia now know of the engagement (Art, Artemis and Novi still have not been told by Phill). Blue does not know about the Legacies. |
+| Transcendence costs; Unborrowed Principle — `190 20261110` | Phill, Villy, Viridia, Jake and Eve. Nobody else. |
+| Abyss capture and Villy's request — `190 20261110` | Only Villy saw the capture; Phill did not read it, and it is erased. The request was made inside the dome, so Jake, Viridia and Eve did not hear it. The 7 Oct offer (`TX-ASC-20261007-002` msgs 0053–0060) is known in shape to Jake only. |

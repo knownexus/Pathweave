@@ -81,3 +81,9 @@ Independent, thoughtful, affectionate on her own terms, comfortable saying no, a
 
 ## 10 November — ALT-SYNC-20261110-106 (source `TX-ASC-20261110-006` (CAP 000115), callback 187)
 - Now knows about Filo and the Eclipseheart Asphodel (shown in Phill's hydroponics lab).
+
+## 10 November (continued) — ALT-SYNC-20261110-107 (sources `TX-ASC-20261110-007`–`-011`, callbacks 188–190)
+- On the tour. She knew of the engagement already.
+- Wary of the Abyss quietly learning what people keep private. Wants Phill's first real Unborrowed test to be affordable.
+- Waiting outside the dome.
+- Phill first glimpsed Villy's private emotion through her perception (7 Oct). She has not been told of it on page.
