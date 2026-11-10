@@ -265,3 +265,15 @@ Only **Phill** knows every capability in full. **Vi (Umbra)** and **Vale** watch
 - **Project Little Moon:** the shadow-signature construct over the Umbral Lotus; journal handed to Umbra; joint project (`EXP-ASC-0142`).
 - **Bowyer records:** three indexed tomes, plus an experiment-reports volume (e.g. EXP-017) and an incident-reports volume; failed entries have red page edges (e.g. V2-F03, the mixed-material limb recovery mismatch).
 - **Offered, not made:** protective jewellery for Maja; ward designs for Caleb's family and parents' homes.
+
+## ALT-SYNC-20261110-105 — reference box, thousand-year series, beep cubes, antidote (sources `TX-ASC-20261110-001`–`-005`, callbacks 182–186)
+- **Causal reference box:** a causally severed interior, holding a copy of Specimen 001's causal state.
+- **Thousand-year causally separate series** (`EXP-ASC-0150`):
+  - **thousand-year bloom:** fully opened;
+  - **Cradle of Soul's Kindling:** a Desolation-taught soul flame; its nature is not examined;
+  - **Concordance Ingot:** continuous iron-to-crystal transmutation; stable for about an hour.
+- **Beep cubes:**
+  - the 1-in-250 cube (`EXP-ASC-0151`);
+  - the delayed cube, which beeps at a random offset of ±1 s to 3 min, by causal engineering (`EXP-ASC-0152`).
+- **Interface antidote vial:** saline with [Interface Without Assimilation] and a triggered relational connection, which swaps out harmful substances (not ones natural to the drinker). Twelve causally identical copies; Villy keeps one. "Just a flex", not alchemy (`EXP-ASC-0154`).
+- **Shadow formalwear and harmonic music** in Umbra's Realm (`EXP-ASC-0144`).

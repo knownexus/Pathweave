@@ -173,3 +173,9 @@ Apply the current Character Bible and Relationship Map identity/relationship loc
 - Showed his private facility (`reference/Phill_Private_Library_and_Research_Facility.md`); gave Jake a lab and Caleb's family a suite; met Maja.
 - Told Mira of the engagement (no hierarchy; a future talk agreed). Art, Artemis, Eve and Novi not told yet.
 - Gossip competition with Aeon as judge (not started).
+
+## 9–10 November — ALT-SYNC-20261110-105 (sources `TX-ASC-20261110-001`–`-005`, callbacks 182–186)
+- Second "excessive" proposal in Umbra's Realm (hand-tuned shadow harmonics, waltz, unplanned visions); he sang "Runnin' Home to You".
+- Told Eve: girlfriend and mate, no hierarchy. A non-sexual library night together. Author of *The Persistence of Self*.
+- Demonstrated causal state-copying, causal feeding, redirected sensation, a causally severed box, relationship-routed teleport and an interface antidote (`EXP-ASC-0144`–`0154`). Reported thousand-year tests.
+- In an alchemy competition with Villy. Holds Villy's personal blend. His hydroponics lab tour is in progress.

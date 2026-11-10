@@ -125,3 +125,9 @@ Apply the current Character Bible and Relationship Map identity/relationship loc
 
 ## 9 November afternoon — ALT-SYNC-20261109-104 (sources `TX-ASC-20261109-011`–`-015`, callbacks 179–181)
 - Lost the pool match to Vi (potted the black early); mock eulogy delivered to Artemis. Welcomed Phill as brother of both Thaynes. Received his own alchemy lab ("Project Little Bro") in Phill's facility, and is studying Filo non-invasively (tell only Villy). Proposed the gossip competition and is its likeliest victim.
+
+## 9–10 November — ALT-SYNC-20261110-105 (sources `TX-ASC-20261110-001`–`-005`, callbacks 182–186)
+- Knows Phill knows about his lab (the explosion; "Containment held… Mostly").
+- Analysed the Pancrete. Told Villy about his lab.
+- Lost to the 1-in-250 beep cube and plans to use it on Caleb.
+- On the hydroponics-lab tour.

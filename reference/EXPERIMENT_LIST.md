@@ -149,5 +149,16 @@
 | EXP-ASC-0141 | Predicting pool shots from cue angle and ball positions | demonstration | confirmed on page | Phill (Academy cover Jake), observed by Caleb (Eli); shots by Umbra (Vi) and Jake Thayne (Charlie) | TX-ASC-20261109-011 #0035 |
 | EXP-ASC-0142 | Project Little Moon: Umbra-signature shadow construct (testing planned) | research project | built and working as a cultivation condition; spoofing and interaction tests not run | Phill (designer), Umbra (joint researcher, source of the signature), Caleb (authentication-test design), Jake Thayne (observer) | TX-ASC-20261109-014 #0003 |
 | EXP-ASC-0143 | Suspended reaction sphere and facility time reintegration (reported results) | prior test series (reported) | results reported by Phill; records handed to Jake; not repeated on page | Phill (researcher), Jake Thayne and Caleb (reviewers) | TX-ASC-20261109-013 #0032 |
+| EXP-ASC-0144 | Shadow-harmonic music and imagery in Umbra's Realm (the "excessive" proposal) | demonstration | completed | Phill, Umbra | TX-ASC-20261110-001 #0055 |
+| EXP-ASC-0145 | Causal restoration of a cold dinner and a used kitchen | demonstration | completed | Phill | TX-ASC-20261110-001 #0081 |
+| EXP-ASC-0146 | Causal feeding: removing the step between plate and mouth | demonstration | completed | Phill, Mira, Umbra | TX-ASC-20261110-001 #0085 |
+| EXP-ASC-0147 | Redirected kiss sensation | demonstration | completed | Phill, Mira, Umbra | TX-ASC-20261110-001 #0115 |
+| EXP-ASC-0148 | Pancrete: Jake's materials analysis of Eve's pancake | assessment | completed | Jake Thayne (analyst), Phill | TX-ASC-20261110-003 #0036 |
+| EXP-ASC-0149 | Specimen 001: the reproduction challenge and a causally isolated reference copy | proposal | proposed (reproduction not yet attempted) | Phill, Villy, Viridia, Jake Thayne | TX-ASC-20261110-003 #0086 |
+| EXP-ASC-0150 | Thousand-year causally separate tests: bloom, soul flame, Concordance Ingot (reported) | prior test series (reported) | results shown; the flame's nature not yet analysed | Phill (researcher), Villy, Jake Thayne, Viridia | TX-ASC-20261110-004 #0016 |
+| EXP-ASC-0151 | The 1-in-250 beep cube | experiment | ongoing (Jake has not solved it) | Jake Thayne (subject), Phill, Villy, Viridia | TX-ASC-20261110-004 #0026 |
+| EXP-ASC-0152 | The delayed-beep cube | experiment | ongoing | Jake Thayne, Villy, Viridia, Phill | TX-ASC-20261110-005 #0014 |
+| EXP-ASC-0153 | Relationship-routed teleport of Eve's frying pan | demonstration | completed | Phill | TX-ASC-20261110-005 #0036 |
+| EXP-ASC-0154 | Interface antidote vial | demonstration | partial (Villy testing; he keeps one) | Phill, Villy | TX-ASC-20261110-005 #0046 |
 
-143 entries.
+154 entries.

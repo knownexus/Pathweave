@@ -69,3 +69,11 @@ Phill discarded the first generated Villy arrival; the corrected replay controls
 
 ## ALT-SYNC-20261108-099
 - Attended Jake's restoration at Artemis's house by her bounded invitation; his bond resolved normally. In the group chat he thinks a judge-hatted chess duck "has ambition".
+
+## 9–10 November — ALT-SYNC-20261110-105 (sources `TX-ASC-20261110-001`–`-005`, callbacks 182–186)
+- Accepted Specimen 001 for the Materials Archive (his name on the plaque) and will attempt a reproduction without the method.
+- Got two beeps from the 1-in-250 cube.
+- Gave Phill his personal blend (aged dwarven spirits; unpublished recipe).
+- Testing Phill's interface antidote vial (keeps one).
+- In an alchemy competition with Phill.
+- Waiting at the hydroponics-lab door; he chose not to look inside first.

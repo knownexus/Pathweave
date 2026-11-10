@@ -124,3 +124,5 @@ Chunk references are `<number> <date>` (see the note in `00_CALLBACK_KNOWLEDGE_B
 | Rotating course finishes; Alibi; preserved books; Phill's two-minute clear; poker reveal | `00_CURRENT_STATE.md`; `03_Relationship_Map.md`; `06_Resolved_Threads.md`; `10_World_Glossary.md`; mirrors | `140`–`142 20261102` | `TX-ASC-20261102-026`/`-027` | All eight. |
 
 | Poker tally; Sable introduced to the four newcomers; Caleb's lawsuit | `00_CURRENT_STATE.md`; `03_Relationship_Map.md`; `character_sheets/current/Sable_Character_Sheet.md` | `143 20261102` | `TX-ASC-20261102-029` | All eight. |
+
+| Excessive proposal; ring corridor; causal dinner; telling Eve; library night; Pancrete; Specimen 001; thousand-year tests; beep cubes; antidote; hydroponics lab | `00_CURRENT_STATE.md`; `01`; `03`; `04`; `05`; `09`; `10_World_Glossary.md`; mirrors; `reference/Phill_Private_Library_and_Research_Facility.md`; `reference/Phill_Crafting_Projects.md` | `182`–`186 20261110` | `TX-ASC-20261110-001`–`-005` | Mira's living room: Phill, Umbra, Mira. Nevermore and the library: Phill, Eve. The Order: Phill, Villy, Viridia, Jake; Eve by Vex and later present. |

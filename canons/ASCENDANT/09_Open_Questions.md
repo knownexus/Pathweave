@@ -250,3 +250,11 @@ Like Section 2, this is **not a question Phill can answer**. It is a documented 
 - Will Court approval be given for Caleb's family to use the suite?
 - What will Aeon's gossip rubric be?
 - Will Blue ever be offered the Profession Legacy?
+
+## Open questions — ALT-SYNC-20261110-105 (sources `TX-ASC-20261110-001`–`-005`, callbacks 182–186)
+- What has the Cradle of Soul's Kindling flame become? Phill has deliberately not examined it.
+- Is the interface antidote truly universal? How does it judge "harmful" versus natural to the drinker, for example against divine-grade venom?
+- Can Villy reproduce Specimen 001 without the method, down to its acoustics?
+- How much outside time passed during the library night (300:1)?
+- Which ingredient did Phill hint at for the competition? What is in the hydroponics lab?
+- Does Umbra's ring corridor work as intended?

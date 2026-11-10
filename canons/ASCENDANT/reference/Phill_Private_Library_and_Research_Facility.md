@@ -145,3 +145,9 @@ Everything can be reconfigured. Jake may change anything, designing it with Phil
 - Filo and the Asphodel's seed are secret. Jake and Umbra know their value; Villy may be told.
 - Project Little Moon's implications (possibly spoofing a divine signature) are known only to Phill, Umbra, Jake and Caleb.
 - There is no Court or Academy approval yet for Caleb's family use.
+
+## Update — ALT-SYNC-20261110-105 (sources `TX-ASC-20261110-001`–`-005`, callbacks 182–186)
+- **Library:** Eve visited. Under "What is Identity?" is Phill's own *The Persistence of Self*. There is a library bedroom. Eight hours of library time passed in a skip (300:1).
+- **Jake's lab:** the explosion-sound projection can be switched off from Phill's tablet (Phill did so). Its reaction sphere uses the same principle as Jake's egg restoration. Described to Villy: causal isolation, temporal controls, venom chambers, an arrow-coating range, and an ordinary desk and chair.
+- **Hydroponics lab (the "botanical garden"):** Villy, Viridia, Jake and Eve are at its entrance (current scene). Villy has deliberately not looked inside.
+- **Kitchenette:** Eve's pancake attempts; the pan was teleported out along her relationship to it.

@@ -64,3 +64,6 @@ Natural, informal, dry/playful, affectionate without automatic agreement. She ha
 
 ## 9 November afternoon — ALT-SYNC-20261109-104 (sources `TX-ASC-20261109-011`–`-015`, callbacks 179–181)
 - Told of Phill and Umbra's engagement in her living room. Happy, and a little jealous and wobbly; cried; cuddles and comfort cookies. Wants a talk about her own future with Phill ("I just need it to look like us"). Her rule: announcements come with baked goods.
+
+## 9–10 November — ALT-SYNC-20261110-105 (sources `TX-ASC-20261110-001`–`-005`, callbacks 182–186)
+- Heard the mock-wake explanation and witnessed Phill's second proposal and the causal dinner; she was fed by causal feeding. Her future talk with Phill is still open.

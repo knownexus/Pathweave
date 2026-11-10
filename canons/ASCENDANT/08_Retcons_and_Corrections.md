@@ -507,3 +507,6 @@ Portrayal corrections the owner issued in play; the corrected version is control
 - **Skill name:** the owner's "[shadow assembly]" is Phill's **[Shadowed Assembly]** (Legendary).
 - **Maja:** now confirmed as Caleb's wife (replacing "relationship not stated").
 - **"Little Moon":** also the name of Phill's shadow-signature research project, in addition to his nickname for Umbra.
+
+## Corrections and rulings — ALT-SYNC-20261110-105 (sources `TX-ASC-20261110-001`–`-005`, callbacks 182–186)
+- **Stray messages are not story.** In this export, `TX-ASC-20261110-003` msgs 0094 and 0097, and `TX-ASC-20261110-004` msgs 0002, 0005, 0008 and 0011, are user messages from the separate pool-lesson chat (Eli, cue-ball spin). They were pasted into this chat and nothing replies to them. **Do not treat them as events at the Order of the Malefic Viper.**
