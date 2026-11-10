@@ -65,6 +65,7 @@ jobs:
           python control/tools/test_live_transcript_capture.py
           python control/tools/test_preview_shard_routes.py
           python control/tools/test_validate_canon_shard_previews.py
+          python control/tools/test_validate_subject_route_previews.py
       - name: Validate transcript source hygiene
         if: ${{ !cancelled() }}
         shell: bash

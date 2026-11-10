@@ -62,6 +62,14 @@ python3 control/tools/test_validate_canon_shard_previews.py
 
 Each manifest is pinned to its own original Git blob. Any source change requires a new verified sharding snapshot; never silently accept a stale or incomplete preview. Unicode positions are Python code-point offsets; strict verification compares the reconstructed **bytes**, too.
 
+## Subject and relationship cross-reference candidates (IMPLEMENTED, NOT CANON)
+
+`subject_routes/catalog.json` contains exactly 12 registered character identities and eight candidate relationship pairs. `subject_routes/character_bible.json` and `subject_routes/relationship_map.json` contain **all literal source-section hits** and paragraph co-mention counts. All indexes are source-blob-pinned, deterministic and recomputed by CI to fail closed on dropped, forged or stale records. It is not a canonical identity, relationship or knowledge graph.
+
+Use `control/tools/validate_subject_route_previews.py` with `validate`, `subject <id>`, or `relationship <id>`. Search results carry `authority_mode: preview_only`, source paths/offsets and original lossless preview shard routes. Multiple subjects in the same paragraph only establishes **co-mention**, not a relationship, consent, identity or shared knowledge.
+
+Strict alias constraints matter: the literal text `Jake` may denote the Academy cover for Phill, not Jake Thayne; `Vi` is an Academy cover, not an automatic mention of Umbra; `Nessa` is not an automatic mention of Art. Bare `Nevermore` may denote a place although Eve = Nevermore. Ambiguity is deliberately preserved.
+
 ## Planned cutover gate (DEFERRED)
 
 1. Rebase from current live `main`; rerun hash/coverage checks against then-current sources and reconcile all newly added canon/PENDING entries.

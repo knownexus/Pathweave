@@ -1,6 +1,6 @@
 # Canon sharding migration — development branch only
 
-**Status:** Three lossless previews and their section-level routes are staged (World Glossary, Character Bible, Relationship Map). CI validation and corruption tests are integrated for the engineering branch. **No authoritative cutover or live canon changes.**
+**Status:** Three lossless previews plus candidate subject/relationship cross-reference indexes are staged and validated on the engineering branch. No authoritative cutover, runtime redirection or live canon changes.
 
 **Development branch:** `work/canon-sharding-2026-11-10` at original parent `8a014271b84085fb27a954bf012f9b9fc0f20807`.
 
@@ -47,3 +47,13 @@ Target single-topic reads of 2–6K tokens versus monolithic 20–90K token file
 | World Glossary (`10`) | ~20,636 | 9 | 35 | ~3,205 estimated tokens |
 
 These are *lossless excerpts*, not subject-normalized authority shards. Source-relative headings are discoverable, but dated updates still need reconciliation with higher-priority canon and PENDING ledger. The source files are unchanged; manifest source Git SHAs and code-point offsets are integrity gates. This milestone does not alter the roleplay runtime, startup script, `[[sync]]` procedure or `branch_registry.yaml`.
+
+## Phase 1b: subject-oriented route candidates
+
+A strictly non-authoritative subject catalog now routes **12 recurring characters** and **8 relationship pairs** across the original Character Bible and Relationship Map. Each section hit has an exact source ID, literal occurrence count and relevant lossless preview shard IDs. Relationship matches require both parties **within one original paragraph**, not merely somewhere in a multi-topic section.
+
+Ambiguous aliases are intentionally constrained: Mira ≠ Meira, Art ≠ Artemis, Eve is Nevermore (but bare "Nevermore" also names places), Villy ≠ Billy, Academy covers must not imply identity or knowledge, and "Jake" alone may be a cover. The candidate index cannot declare current relationship state, knowledge or permission.
+
+Run `python3 control/tools/validate_subject_route_previews.py validate`, or use `subject umbra` and `relationship phill_umbra` for exact source routes. These are static snapshots of source commit `8a014271` and fail validation if the numbered source changes.
+
+**Still required for an authoritative cutover:** reconcile dated additions with the current PENDING ledger, choose one authoritative home per fact, implement active manifest and sync routing atomically with required safeguards and tests, and rebase against then-current main.

@@ -485,6 +485,31 @@ if any((domain_preview_root / f"{domain}_preview/manifest.json").is_file()
         except Exception as exc:
             error(f"ASCENDANT domain preview validation failed: {exc}")
 
+# Subject/pair route preview integrity -----------------------------------------
+# Read-only candidate index, not a canon source or a character-knowledge grant.
+subject_catalog = ROOT / "control/migrations/2026-11-10-canon-sharding/subject_routes/catalog.json"
+if subject_catalog.is_file():
+    subject_tool = ROOT / "control/tools/validate_subject_route_previews.py"
+    if not subject_tool.is_file():
+        error("subject route preview exists without its integrity validator")
+    else:
+        try:
+            subject_spec = importlib.util.spec_from_file_location(
+                "validate_subject_route_previews", subject_tool
+            )
+            if subject_spec is None or subject_spec.loader is None:
+                raise ValueError("cannot import subject route validator")
+            # The validator imports the neighboring preview shard checker.
+            if str(subject_tool.parent) not in sys.path:
+                sys.path.insert(0, str(subject_tool.parent))
+            subject_mod = importlib.util.module_from_spec(subject_spec)
+            subject_spec.loader.exec_module(subject_mod)
+            subject_receipt = subject_mod.validate_subject_routes(ROOT)
+            print("ASCENDANT subject route preview: "
+                  f"{len(subject_receipt['domains'])} indexed source domains; preview only")
+        except Exception as exc:
+            error(f"ASCENDANT subject-route preview validation failed: {exc}")
+
 # Startup budget -------------------------------------------------------------
 # The core set startup_check.py emits must stay small enough for a fast,
 # reliable [[start]]. Over budget means it is time to rotate the ledger/state.

@@ -1,0 +1,204 @@
+{
+  "schema": 1,
+  "kind": "NON_AUTHORITY_SUBJECT_ROUTES",
+  "canon": "ASCENDANT",
+  "authority_mode": "preview_only",
+  "source_ref": "8a014271b84085fb27a954bf012f9b9fc0f20807",
+  "matching": "ASCII-letter-boundary case-sensitive, longest-alias-first, exact characters, no inference",
+  "subjects": [
+    {
+      "id": "phill",
+      "label": "Phill",
+      "aliases": [
+        "Phill"
+      ],
+      "caveat": "Academy cover Jake is Phill; do not infer all mentions of Jake mean Jake Thayne."
+    },
+    {
+      "id": "mira",
+      "label": "Mira",
+      "aliases": [
+        "Mira",
+        "Mirael Fen"
+      ],
+      "caveat": "Mira and Meira Dawnleaf are different characters."
+    },
+    {
+      "id": "umbra",
+      "label": "Umbra",
+      "aliases": [
+        "Umbra",
+        "Mistress of Shadows"
+      ],
+      "caveat": "Academy cover Vi is excluded; cover knowledge/visibility must be checked."
+    },
+    {
+      "id": "art",
+      "label": "Art",
+      "aliases": [
+        "Art"
+      ],
+      "caveat": "Art is distinct from Goddess Artemis; Academy cover Nessa is excluded."
+    },
+    {
+      "id": "artemis",
+      "label": "Goddess Artemis",
+      "aliases": [
+        "Artemis",
+        "Godqueen"
+      ],
+      "caveat": "Old ambiguous Artemis references require identity checks, not automatic attribution."
+    },
+    {
+      "id": "jake_thayne",
+      "label": "Jake Thayne",
+      "aliases": [
+        "Jake Thayne",
+        "Jake"
+      ],
+      "caveat": "Jake also names Phill's Academy cover; literal mentions require disambiguation."
+    },
+    {
+      "id": "caleb_thayne",
+      "label": "Caleb Thayne",
+      "aliases": [
+        "Caleb Thayne",
+        "Caleb"
+      ],
+      "caveat": "Caleb's Academy cover Eli is excluded; check identity knowledge."
+    },
+    {
+      "id": "eve",
+      "label": "Eve / Nevermore",
+      "aliases": [
+        "Eve"
+      ],
+      "caveat": "Eve and Nevermore are one being; bare Nevermore is excluded because it can denote a place."
+    },
+    {
+      "id": "villy",
+      "label": "Villy",
+      "aliases": [
+        "Villy",
+        "Vilastramoz"
+      ],
+      "caveat": "Do not treat Billy as a textual alias of Villy."
+    },
+    {
+      "id": "blue",
+      "label": "Blue",
+      "aliases": [
+        "Blue"
+      ],
+      "caveat": "A capitalised color mention is not necessarily the character."
+    },
+    {
+      "id": "sylphie",
+      "label": "Sylphie",
+      "aliases": [
+        "Sylphie"
+      ],
+      "caveat": "Literal name only; no knowledge or perception implied."
+    },
+    {
+      "id": "morenaga",
+      "label": "Morenaga",
+      "aliases": [
+        "Morenaga"
+      ],
+      "caveat": "Distinct from other Minaga clones."
+    }
+  ],
+  "relationships": [
+    {
+      "id": "phill_umbra",
+      "label": "Phill and Umbra",
+      "actors": [
+        "phill",
+        "umbra"
+      ],
+      "match_rule": "both actors literally mentioned in the same blank-line-separated source paragraph; candidate only"
+    },
+    {
+      "id": "phill_mira",
+      "label": "Phill and Mira",
+      "actors": [
+        "phill",
+        "mira"
+      ],
+      "match_rule": "both actors literally mentioned in the same blank-line-separated source paragraph; candidate only"
+    },
+    {
+      "id": "phill_art",
+      "label": "Phill and Art",
+      "actors": [
+        "phill",
+        "art"
+      ],
+      "match_rule": "both actors literally mentioned in the same blank-line-separated source paragraph; candidate only"
+    },
+    {
+      "id": "phill_eve",
+      "label": "Phill and Eve",
+      "actors": [
+        "phill",
+        "eve"
+      ],
+      "match_rule": "both actors literally mentioned in the same blank-line-separated source paragraph; candidate only"
+    },
+    {
+      "id": "phill_jake",
+      "label": "Phill and Jake Thayne",
+      "actors": [
+        "phill",
+        "jake_thayne"
+      ],
+      "match_rule": "both actors literally mentioned in the same blank-line-separated source paragraph; candidate only"
+    },
+    {
+      "id": "jake_villy",
+      "label": "Jake Thayne and Villy",
+      "actors": [
+        "jake_thayne",
+        "villy"
+      ],
+      "match_rule": "both actors literally mentioned in the same blank-line-separated source paragraph; candidate only"
+    },
+    {
+      "id": "mira_art",
+      "label": "Mira and Art",
+      "actors": [
+        "mira",
+        "art"
+      ],
+      "match_rule": "both actors literally mentioned in the same blank-line-separated source paragraph; candidate only"
+    },
+    {
+      "id": "mira_eve",
+      "label": "Mira and Eve",
+      "actors": [
+        "mira",
+        "eve"
+      ],
+      "match_rule": "both actors literally mentioned in the same blank-line-separated source paragraph; candidate only"
+    }
+  ],
+  "domains": [
+    {
+      "id": "character_bible",
+      "source_path": "canons/ASCENDANT/01_Character_Bible.md",
+      "source_blob_sha": "369652f15c1378023b76f5095cab236a11a97ce9",
+      "section_count": 75,
+      "preview_manifest": "control/migrations/2026-11-10-canon-sharding/character_bible_preview/manifest.json",
+      "route_index": "control/migrations/2026-11-10-canon-sharding/subject_routes/character_bible.json"
+    },
+    {
+      "id": "relationship_map",
+      "source_path": "canons/ASCENDANT/03_Relationship_Map.md",
+      "source_blob_sha": "2c3d9d2093b9d36f99a15538f27164f8eec00414",
+      "section_count": 81,
+      "preview_manifest": "control/migrations/2026-11-10-canon-sharding/relationship_map_preview/manifest.json",
+      "route_index": "control/migrations/2026-11-10-canon-sharding/subject_routes/relationship_map.json"
+    }
+  ]
+}
