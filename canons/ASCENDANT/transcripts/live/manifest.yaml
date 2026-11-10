@@ -3,16 +3,16 @@
 schema: pathweave-live-capture-manifest/v2
 canon: ASCENDANT
 capture_root: canons/ASCENDANT/transcripts/live/captures
-next_sequence: 115
-total_captures: 78
-total_messages: 1282
+next_sequence: 116
+total_captures: 79
+total_messages: 1303
 last_capture:
-  id: CAP-ASC-20261109-000114
-  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261109-000114.md
-  sha256: a046ca3c74bee08137e288021b7354e20e3f9ca98997a5ef88316e5143213932
-  message_count: 15
+  id: CAP-ASC-20261110-000115
+  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261110-000115.md
+  sha256: 9900db0eabc2cbde03c68347e5f3206bdb3d666f8a3723481a74b458f3e588a1
+  message_count: 21
   overlap_with_previous: 0
 last_message:
   role: USER
-  starts: "*I squeeze her hand gently and just enjoy the company for a few minutes* ((afterwards)) *I turn to eli and Charlie* There's also some other news Charlie, which "
-  ends: "s also some other news Charlie, which eli and I were waiting for a decent time with drinks to discuss *I grin* Eli has officially accepted me as his brother too"
+  starts: "You can borrow the journal if you like, I'm sure you know how to keep something like that secret and safe. That's a copy of the original anyway"
+  ends: "You can borrow the journal if you like, I'm sure you know how to keep something like that secret and safe. That's a copy of the original anyway"

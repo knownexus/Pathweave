@@ -9,11 +9,22 @@
 ## Current high-value snapshot
 
 - Confirmed Transcendences: **9**.
+- Additional Divine racial skill: **[The Abyss That Remembers You]** (counter-identification; no numerical bonus specified, not a Transcendence and not a third Spirit of Man selection).
 - Stable demonstrated concurrent cognition: **1,024 cognitive threads**. *(Superseded 27 October, `ALT-SYNC-20261027-046`: comfortable capacity is now 2,048 threads, each about twice as fast; 1,024 was his earlier comfortable configuration.)*
 - Current System title added in the latest arc: **`[Cuddlebound]`**.
 - Current Vex-chat display identity: **🦊** (presentation identity, not a combat mechanic).
 
 No transcript reconciliation in this pass establishes a new race/class/profession/native-attribute/equipment change beyond what File 02 already records.
+
+## [The Abyss That Remembers You] — Divine racial skill (owner, 10 Nov 2026)
+
+**Authoritative full description:** `02_Phill_Stat_Sheet.md` §1.5b.
+
+Passive/reactive recursive defence against Identify, appraisal or deeper identity inspection. Casual contact yields corrupted apparent Records, sensory noise, mild discomfort and no true disclosure. Persistent observation draws minute fragments from the **observer's** Records through the inspection connection, distorts them, and presents them as increasingly coherent but false glimpses of **Phill's** Records. Repeated forceful probing compounds sensory/cognitive interference and pain while appearing to reward the observer's curiosity with progress. Can create escalating self-reinforcing investigation, but does not compel anyone to continue.
+
+**Limits:** No real identity disclosure, no predetermined final layer, but resistance and efficacy remain bounded by Phill's capabilities, the observer's resistance and the inspection method. No new levels, attribute bonuses, skill-copying or reliable theft of complete observer Records is established. Distinct from the existing Shroud of the Primordial's silent-null/controlled-substitution Identify response; this additional counter-identification route operates when engaged.
+
+**Provenance:** direct owner `[[Add new skill - Racial skill: ...]]` instruction, 10 November 2026. Existing skill being disclosed during the library visit; no retroactive test or System reward asserted.
 
 ## `[Cuddlebound]` — title
 

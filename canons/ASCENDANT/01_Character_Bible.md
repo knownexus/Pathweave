@@ -1712,3 +1712,9 @@ Sources: `TX-ASC-20261108-001`–`-006` (owner export, 551 msgs; callbacks 163�
   - Still keeps the tennis ball Villy cannot affect; she has not tried to repair the severance.
   - Drafted the exhibit proposal, including consent options for visitor submissions.
 - **Mira:** saw the proposal and the causal dinner. She is satisfied with the mock-wake explanation.
+
+## 10 November — ALT-SYNC-20261110-106 (source `TX-ASC-20261110-006` (CAP 000115), callback 187)
+- **Villy:** recognises the Eclipseheart Asphodel at once and is visibly shaken by Filo ("This is obscene"). As a judge he is rigorous: he separates a single specimen from a reproducible method. He respects Phill's research rights ("you don't owe them the plant, its seed, or the method") and won't copy or take anything without permission.
+- **Viridia (Hall Master):** treats security as covering knowledge, method and location as well as access; promises no Order record of Filo without Phill's agreement.
+- **Eve:** understands why Filo is Phill's "baby".
+- **Phill:** calls Filo "my baby, and the culmination of a shit ton of effort"; keeps a copy of the notes beside the plant and the original elsewhere in the facility.
