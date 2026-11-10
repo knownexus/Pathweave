@@ -1,6 +1,6 @@
 # Canon sharding migration — development branch only
 
-**Status:** Phase 0 inventory and lossless World Glossary pilot staged; no authority cutover. The `main` branch stays the sole live story-canon authority.
+**Status:** Phase 0 pilot verified. Phase 1 preview routing, integrity checks, and an opt-in CI validation gate are implemented on the development branch. The live startup/sync authority cutover remains deliberately deferred. The `main` branch stays the sole live story-canon authority.
 
 **Development branch:** `work/canon-sharding-2026-11-10` at original parent `8a014271b84085fb27a954bf012f9b9fc0f20807`.
 

@@ -88,5 +88,326 @@
       "first_heading": "## ASCENDANT Glossary Additions — ALT-SYNC-20261027-043 (22–27 October)",
       "last_heading": "## Additions — ALT-SYNC-20261110-105 (sources `TX-ASC-20261110-001`–`-005`, callbacks 182–186)"
     }
+  ],
+  "routing_schema": 1,
+  "authority_mode": "preview_only",
+  "canon": "ASCENDANT",
+  "domain": "world_glossary",
+  "heading_routes": [
+    {
+      "id": "glossary-section-000",
+      "heading": "(preamble)",
+      "part_index": 0,
+      "source_start_char": 0,
+      "source_end_char": 1213,
+      "part_start_char": 0,
+      "part_end_char": 1213
+    },
+    {
+      "id": "glossary-section-001",
+      "heading": "## Deep-time and divine manifestation lore — 2026-11-05",
+      "part_index": 1,
+      "source_start_char": 1213,
+      "source_end_char": 2561,
+      "part_start_char": 0,
+      "part_end_char": 1348
+    },
+    {
+      "id": "glossary-section-002",
+      "heading": "## Places",
+      "part_index": 1,
+      "source_start_char": 2561,
+      "source_end_char": 7641,
+      "part_start_char": 1348,
+      "part_end_char": 6428
+    },
+    {
+      "id": "glossary-section-003",
+      "heading": "## Factions / Organizations",
+      "part_index": 2,
+      "source_start_char": 7641,
+      "source_end_char": 10123,
+      "part_start_char": 0,
+      "part_end_char": 2482
+    },
+    {
+      "id": "glossary-section-004",
+      "heading": "## Items / Equipment",
+      "part_index": 2,
+      "source_start_char": 10123,
+      "source_end_char": 15043,
+      "part_start_char": 2482,
+      "part_end_char": 7402
+    },
+    {
+      "id": "glossary-section-005",
+      "heading": "## Systems & World-Flavor Terms",
+      "part_index": 3,
+      "source_start_char": 15043,
+      "source_end_char": 25666,
+      "part_start_char": 0,
+      "part_end_char": 10623
+    },
+    {
+      "id": "glossary-section-006",
+      "heading": "## Titles / Nicknames",
+      "part_index": 4,
+      "source_start_char": 25666,
+      "source_end_char": 30315,
+      "part_start_char": 0,
+      "part_end_char": 4649
+    },
+    {
+      "id": "glossary-section-007",
+      "heading": "## Running Gags, Catchphrases & Named Events",
+      "part_index": 4,
+      "source_start_char": 30315,
+      "source_end_char": 35956,
+      "part_start_char": 4649,
+      "part_end_char": 10290
+    },
+    {
+      "id": "glossary-section-008",
+      "heading": "## Live Glossary Additions — CP-20260929-001",
+      "part_index": 5,
+      "source_start_char": 35956,
+      "source_end_char": 36965,
+      "part_start_char": 0,
+      "part_end_char": 1009
+    },
+    {
+      "id": "glossary-section-009",
+      "heading": "## Live Glossary Additions — SYNC-20260930-001",
+      "part_index": 5,
+      "source_start_char": 36965,
+      "source_end_char": 40974,
+      "part_start_char": 1009,
+      "part_end_char": 5018
+    },
+    {
+      "id": "glossary-section-010",
+      "heading": "## Live Glossary Additions — SYNC-20261001-001",
+      "part_index": 5,
+      "source_start_char": 40974,
+      "source_end_char": 42815,
+      "part_start_char": 5018,
+      "part_end_char": 6859
+    },
+    {
+      "id": "glossary-section-011",
+      "heading": "## Live Glossary Additions / Clarifications — SYNC-20261001-002  ",
+      "part_index": 5,
+      "source_start_char": 42815,
+      "source_end_char": 44248,
+      "part_start_char": 6859,
+      "part_end_char": 8292
+    },
+    {
+      "id": "glossary-section-012",
+      "heading": "## Coverage Repair Glossary Additions — SYNC-20261001-003  ",
+      "part_index": 5,
+      "source_start_char": 44248,
+      "source_end_char": 44997,
+      "part_start_char": 8292,
+      "part_end_char": 9041
+    },
+    {
+      "id": "glossary-section-013",
+      "heading": "## Live Glossary Sync — SYNC-20261001-004",
+      "part_index": 5,
+      "source_start_char": 44997,
+      "source_end_char": 46929,
+      "part_start_char": 9041,
+      "part_end_char": 10973
+    },
+    {
+      "id": "glossary-section-014",
+      "heading": "## Live Glossary Additions — SYNC-20261002-002",
+      "part_index": 5,
+      "source_start_char": 46929,
+      "source_end_char": 48240,
+      "part_start_char": 10973,
+      "part_end_char": 12284
+    },
+    {
+      "id": "glossary-section-015",
+      "heading": "## ALT Glossary Additions — ALT-SYNC-20261003-001",
+      "part_index": 6,
+      "source_start_char": 48240,
+      "source_end_char": 51969,
+      "part_start_char": 0,
+      "part_end_char": 3729
+    },
+    {
+      "id": "glossary-section-016",
+      "heading": "## ALT Glossary Additions — ALT-SYNC-20261003-002",
+      "part_index": 6,
+      "source_start_char": 51969,
+      "source_end_char": 55312,
+      "part_start_char": 3729,
+      "part_end_char": 7072
+    },
+    {
+      "id": "glossary-section-017",
+      "heading": "## ALT Glossary Additions — ALT-SYNC-20261004-003 (PARTIAL — SOURCE COVERAGE INCOMPLETE)",
+      "part_index": 6,
+      "source_start_char": 55312,
+      "source_end_char": 57678,
+      "part_start_char": 7072,
+      "part_end_char": 9438
+    },
+    {
+      "id": "glossary-section-018",
+      "heading": "## ALT Glossary Additions — ALT-SYNC-20261005-004",
+      "part_index": 7,
+      "source_start_char": 57678,
+      "source_end_char": 62266,
+      "part_start_char": 0,
+      "part_end_char": 4588
+    },
+    {
+      "id": "glossary-section-019",
+      "heading": "## Live Glossary Additions — ALT-SYNC-20261007-007",
+      "part_index": 7,
+      "source_start_char": 62266,
+      "source_end_char": 62318,
+      "part_start_char": 4588,
+      "part_end_char": 4640
+    },
+    {
+      "id": "glossary-section-020",
+      "heading": "## ALT Current Glossary Additions — ALT-SYNC-20261010-009",
+      "part_index": 7,
+      "source_start_char": 62318,
+      "source_end_char": 63711,
+      "part_start_char": 4640,
+      "part_end_char": 6033
+    },
+    {
+      "id": "glossary-section-021",
+      "heading": "## ALT-SYNC-20261009-008 — beach house / Order tokens",
+      "part_index": 7,
+      "source_start_char": 63711,
+      "source_end_char": 64238,
+      "part_start_char": 6033,
+      "part_end_char": 6560
+    },
+    {
+      "id": "glossary-section-022",
+      "heading": "## ALT-SYNC-20261012-012 additions",
+      "part_index": 7,
+      "source_start_char": 64238,
+      "source_end_char": 65356,
+      "part_start_char": 6560,
+      "part_end_char": 7678
+    },
+    {
+      "id": "glossary-section-023",
+      "heading": "## ASCENDANT Glossary Additions — ALT-SYNC-20261012-013",
+      "part_index": 7,
+      "source_start_char": 65356,
+      "source_end_char": 67658,
+      "part_start_char": 7678,
+      "part_end_char": 9980
+    },
+    {
+      "id": "glossary-section-024",
+      "heading": "## ASCENDANT Academy first instruction day — ALT-SYNC-20261022-033",
+      "part_index": 7,
+      "source_start_char": 67658,
+      "source_end_char": 69726,
+      "part_start_char": 9980,
+      "part_end_char": 12048
+    },
+    {
+      "id": "glossary-section-025",
+      "heading": "## ASCENDANT Glossary Additions — ALT-SYNC-20261027-043 (22–27 October)",
+      "part_index": 8,
+      "source_start_char": 69726,
+      "source_end_char": 72211,
+      "part_start_char": 0,
+      "part_end_char": 2485
+    },
+    {
+      "id": "glossary-section-026",
+      "heading": "## Glossary note — ALT-SYNC-20261027-045",
+      "part_index": 8,
+      "source_start_char": 72211,
+      "source_end_char": 72556,
+      "part_start_char": 2485,
+      "part_end_char": 2830
+    },
+    {
+      "id": "glossary-section-027",
+      "heading": "## ASCENDANT Glossary Additions — ALT-SYNC-20261027-046 (27 October)",
+      "part_index": 8,
+      "source_start_char": 72556,
+      "source_end_char": 74014,
+      "part_start_char": 2830,
+      "part_end_char": 4288
+    },
+    {
+      "id": "glossary-section-028",
+      "heading": "## Glossary note — ALT-SYNC-20261027-047",
+      "part_index": 8,
+      "source_start_char": 74014,
+      "source_end_char": 74347,
+      "part_start_char": 4288,
+      "part_end_char": 4621
+    },
+    {
+      "id": "glossary-section-029",
+      "heading": "## Glossary note — ALT-SYNC-20261027-049",
+      "part_index": 8,
+      "source_start_char": 74347,
+      "source_end_char": 74784,
+      "part_start_char": 4621,
+      "part_end_char": 5058
+    },
+    {
+      "id": "glossary-section-030",
+      "heading": "## Glossary note — ALT-SYNC-20261027-050",
+      "part_index": 8,
+      "source_start_char": 74784,
+      "source_end_char": 75356,
+      "part_start_char": 5058,
+      "part_end_char": 5630
+    },
+    {
+      "id": "glossary-section-031",
+      "heading": "## Glossary note — ALT-SYNC-20261029-056",
+      "part_index": 8,
+      "source_start_char": 75356,
+      "source_end_char": 76530,
+      "part_start_char": 5630,
+      "part_end_char": 6804
+    },
+    {
+      "id": "glossary-section-032",
+      "heading": "## Glossary note — ALT-SYNC-20261029-057",
+      "part_index": 8,
+      "source_start_char": 76530,
+      "source_end_char": 76803,
+      "part_start_char": 6804,
+      "part_end_char": 7077
+    },
+    {
+      "id": "glossary-section-033",
+      "heading": "## Glossary note — ALT-SYNC-20261030-059",
+      "part_index": 8,
+      "source_start_char": 76803,
+      "source_end_char": 81284,
+      "part_start_char": 7077,
+      "part_end_char": 11558
+    },
+    {
+      "id": "glossary-section-034",
+      "heading": "## Additions — ALT-SYNC-20261110-105 (sources `TX-ASC-20261110-001`–`-005`, callbacks 182–186)",
+      "part_index": 8,
+      "source_start_char": 81284,
+      "source_end_char": 82547,
+      "part_start_char": 11558,
+      "part_end_char": 12821
+    }
   ]
 }

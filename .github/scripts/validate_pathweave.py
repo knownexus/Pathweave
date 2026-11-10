@@ -430,6 +430,34 @@ elif clean_path.is_file():
 # It is not treated as an incomplete live source once the exact one-file source
 # above is present, indexed, and integrity-verified.
 
+# Experimental preview-only sharding safety gate ------------------------------
+# This is *not* a runtime authority router. It fails closed if a development
+# preview is present but no longer reconstructs its original Git source.
+preview_manifest = ROOT / (
+    "control/migrations/2026-11-10-canon-sharding/"
+    "glossary_preview/manifest.json"
+)
+if preview_manifest.is_file():
+    preview_script = ROOT / "control/tools/preview_shard_routes.py"
+    if not preview_script.is_file():
+        error("canon shard preview manifest exists but its verifier is missing")
+    else:
+        try:
+            preview_spec = importlib.util.spec_from_file_location(
+                "preview_shard_routes", preview_script
+            )
+            if preview_spec is None or preview_spec.loader is None:
+                raise ValueError("cannot import preview verifier")
+            preview_checker = importlib.util.module_from_spec(preview_spec)
+            preview_spec.loader.exec_module(preview_checker)
+            receipt = preview_checker.validate_preview(ROOT)
+            print(
+                f"ASCENDANT preview shard integrity: {receipt['part_count']} exact fragments, "
+                f"{receipt['heading_routes']} section routes; preview only"
+            )
+        except Exception as exc:
+            error(f"ASCENDANT preview sharding validation failed: {exc}")
+
 # Startup budget -------------------------------------------------------------
 # The core set startup_check.py emits must stay small enough for a fast,
 # reliable [[start]]. Over budget means it is time to rotate the ledger/state.
