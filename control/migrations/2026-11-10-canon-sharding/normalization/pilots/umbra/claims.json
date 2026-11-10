@@ -1,0 +1,458 @@
+{
+  "schema": 1,
+  "kind": "NON_AUTHORITY_FACT_RECONCILIATION_PILOT",
+  "authority_mode": "preview_only",
+  "canon": "ASCENDANT",
+  "subject": "umbra",
+  "source_ref": "5d57ff247449733d1253ba2de7f66c3e5f62f25e",
+  "priority_rule": "live main canon > this pilot; stat sheet > Character Bible > Relationship Map; newer PENDING ledger overrides exact modified facts",
+  "review_status": "provisional_source_crosschecked_not_activated",
+  "sources": {
+    "bible": {
+      "path": "canons/ASCENDANT/01_Character_Bible.md",
+      "blob_sha": "369652f15c1378023b76f5095cab236a11a97ce9"
+    },
+    "relationships": {
+      "path": "canons/ASCENDANT/03_Relationship_Map.md",
+      "blob_sha": "2c3d9d2093b9d36f99a15538f27164f8eec00414"
+    },
+    "state": {
+      "path": "canons/ASCENDANT/00_CURRENT_STATE.md",
+      "blob_sha": "e0effc18008a75078adf497d9790133c1b30a17c"
+    },
+    "ledger": {
+      "path": "canons/ASCENDANT/11_LIVE_SESSION_LEDGER.md",
+      "blob_sha": "603e590efe6e54bbe1814c8d6de71e55e6395142"
+    },
+    "mirror": {
+      "path": "canons/ASCENDANT/character_sheets/current/Umbra_Character_Sheet.md",
+      "blob_sha": "ceb2eb60c617096f5aa328e599fe18922542342a"
+    }
+  },
+  "claims": [
+    {
+      "id": "UMB-001",
+      "summary": "Umbra is a dark elf and founder of the Court of Shadows, styled Mistress of Shadows.",
+      "provisional_disposition": "candidate_current",
+      "requires_human_review_before_activation": true,
+      "evidence": [
+        {
+          "source_key": "bible",
+          "start_char": 243710,
+          "end_char": 243810,
+          "exact_text": "**Identity / role:** dark elf; founder of the Court of Shadows; commonly styled Mistress of Shadows."
+        },
+        {
+          "source_key": "mirror",
+          "start_char": 2790,
+          "end_char": 2846,
+          "exact_text": "- Founder of the Court of Shadows / Mistress of Shadows."
+        }
+      ]
+    },
+    {
+      "id": "UMB-002",
+      "summary": "Her portrayal is composed, analytical, strategically independent, dryly amused, competitive and capable of disagreement; affection does not erase those traits.",
+      "provisional_disposition": "candidate_current",
+      "requires_human_review_before_activation": true,
+      "evidence": [
+        {
+          "source_key": "bible",
+          "start_char": 244304,
+          "end_char": 244387,
+          "exact_text": "**Personality / voice:** composed, terse, analytical, high-status and dryly amused."
+        },
+        {
+          "source_key": "bible",
+          "start_char": 244508,
+          "end_char": 244600,
+          "exact_text": "Attraction to Phill does not erase her agency, judgment, boundaries or capacity to disagree."
+        }
+      ]
+    },
+    {
+      "id": "UMB-003",
+      "summary": "Phill and Umbra are engaged, not married; the public-in-scene bar proposal was accepted on 9 November.",
+      "provisional_disposition": "candidate_current",
+      "requires_human_review_before_activation": true,
+      "evidence": [
+        {
+          "source_key": "bible",
+          "start_char": 293283,
+          "end_char": 293342,
+          "exact_text": "**Phill and Umbra are now engaged (fiancés), not married.**"
+        },
+        {
+          "source_key": "relationships",
+          "start_char": 189665,
+          "end_char": 189716,
+          "exact_text": "**Current status: fiancés (engaged), NOT married.**"
+        }
+      ]
+    },
+    {
+      "id": "UMB-004",
+      "summary": "The second proposal in Umbra's Realm did not supersede the accepted engagement or establish a marriage ceremony.",
+      "provisional_disposition": "candidate_current",
+      "requires_human_review_before_activation": true,
+      "evidence": [
+        {
+          "source_key": "relationships",
+          "start_char": 197761,
+          "end_char": 197863,
+          "exact_text": "**Phill ↔ Umbra:** still engaged, not married. A second, \"excessive\" proposal took place in her Realm."
+        },
+        {
+          "source_key": "state",
+          "start_char": 9878,
+          "end_char": 9949,
+          "exact_text": "Phill gave Umbra an \"excessive\" second proposal inside her Shadow Realm"
+        }
+      ]
+    },
+    {
+      "id": "UMB-005",
+      "summary": "Children are possible only if they both truly want them; no decision has been made.",
+      "provisional_disposition": "candidate_current",
+      "requires_human_review_before_activation": true,
+      "evidence": [
+        {
+          "source_key": "relationships",
+          "start_char": 197864,
+          "end_char": 197944,
+          "exact_text": "Shared stance on children: only if both truly want them, and nothing is decided."
+        },
+        {
+          "source_key": "state",
+          "start_char": 10041,
+          "end_char": 10115,
+          "exact_text": "**Umbra: children only if they both truly want them**; nothing is decided."
+        }
+      ]
+    },
+    {
+      "id": "UMB-006",
+      "summary": "The engagement ring can open a corridor from Umbra's Realm directly to Phill; it is untested.",
+      "provisional_disposition": "untested_capability",
+      "requires_human_review_before_activation": true,
+      "evidence": [
+        {
+          "source_key": "relationships",
+          "start_char": 197945,
+          "end_char": 198009,
+          "exact_text": "Her ring can open a corridor from her Realm to Phill (untested)."
+        },
+        {
+          "source_key": "state",
+          "start_char": 10116,
+          "end_char": 10197,
+          "exact_text": "Umbra's ring can open a corridor from her Realm directly to Phill (**untested**)."
+        }
+      ]
+    },
+    {
+      "id": "UMB-007",
+      "summary": "Academy Vi is Umbra and Academy Jake is Phill; memory restriction does not create a second boyfriend or new relationship.",
+      "provisional_disposition": "identity_invariant",
+      "requires_human_review_before_activation": true,
+      "evidence": [
+        {
+          "source_key": "bible",
+          "start_char": 2159,
+          "end_char": 2228,
+          "exact_text": "Academy Jake = Phill, Vi = Umbra, Charlie = Jake Thayne, Eli = Caleb;"
+        },
+        {
+          "source_key": "mirror",
+          "start_char": 858,
+          "end_char": 955,
+          "exact_text": "Vi/Vierna is Umbra; Academy Jake is Phill under a memory restriction, **not a second boyfriend**."
+        }
+      ]
+    },
+    {
+      "id": "UMB-008",
+      "summary": "Umbra remembers the relationship; Phill's current Academy block seals combat experience and instincts, not life memories or relationships.",
+      "provisional_disposition": "knowledge_boundary",
+      "requires_human_review_before_activation": true,
+      "evidence": [
+        {
+          "source_key": "bible",
+          "start_char": 2916,
+          "end_char": 2990,
+          "exact_text": "Umbra remembers their shared relationship, knows restricted Phill is Phill"
+        },
+        {
+          "source_key": "state",
+          "start_char": 7986,
+          "end_char": 8083,
+          "exact_text": "**On the morning of 8 Nov he reinstated his Academy block on his combat experience and instinct**"
+        },
+        {
+          "source_key": "state",
+          "start_char": 8143,
+          "end_char": 8204,
+          "exact_text": "his life memories, relationships and skills remain available."
+        }
+      ]
+    },
+    {
+      "id": "UMB-009",
+      "summary": "The earlier cheating misunderstanding was reconciled; it must not be recreated as two competing versions of Phill.",
+      "provisional_disposition": "resolved_boundary",
+      "requires_human_review_before_activation": true,
+      "evidence": [
+        {
+          "source_key": "bible",
+          "start_char": 3072,
+          "end_char": 3157,
+          "exact_text": "The cheating misunderstanding caused real harm and was reconciled; do not recreate it"
+        },
+        {
+          "source_key": "relationships",
+          "start_char": 4298,
+          "end_char": 4352,
+          "exact_text": "Their earlier cheating misunderstanding was reconciled"
+        }
+      ]
+    },
+    {
+      "id": "UMB-010",
+      "summary": "Umbra accepts Phill's other established partners; marriage is not a hierarchy or secret side arrangement.",
+      "provisional_disposition": "candidate_current",
+      "requires_human_review_before_activation": true,
+      "evidence": [
+        {
+          "source_key": "bible",
+          "start_char": 245243,
+          "end_char": 245300,
+          "exact_text": "She knows Phill has multiple partners and rejects secrecy"
+        },
+        {
+          "source_key": "relationships",
+          "start_char": 190278,
+          "end_char": 190336,
+          "exact_text": "independence, responsibilities and existing relationships."
+        }
+      ]
+    },
+    {
+      "id": "UMB-011",
+      "summary": "Umbra maintains separate Court leadership and personal autonomy; love does not require automatic agreement.",
+      "provisional_disposition": "agency_invariant",
+      "requires_human_review_before_activation": true,
+      "evidence": [
+        {
+          "source_key": "bible",
+          "start_char": 293999,
+          "end_char": 294076,
+          "exact_text": "Umbra's Court leadership, Phill's own identity, their other established loves"
+        },
+        {
+          "source_key": "bible",
+          "start_char": 294212,
+          "end_char": 294249,
+          "exact_text": "love never means automatic agreement."
+        }
+      ]
+    },
+    {
+      "id": "UMB-012",
+      "summary": "The earlier bounded feedback-loop frightened Umbra; her trust must not be treated as entertainment.",
+      "provisional_disposition": "resolved_boundary",
+      "requires_human_review_before_activation": true,
+      "evidence": [
+        {
+          "source_key": "bible",
+          "start_char": 245562,
+          "end_char": 245630,
+          "exact_text": "the second spar's bounded feedback-loop made Umbra genuinely afraid."
+        },
+        {
+          "source_key": "bible",
+          "start_char": 245705,
+          "end_char": 245790,
+          "exact_text": "Umbra can tolerate fear; she will not tolerate her trust being used as entertainment."
+        }
+      ]
+    },
+    {
+      "id": "UMB-013",
+      "summary": "Private nickname Umby is accepted for Phill only; Umbra does not accept being categorized as prey.",
+      "provisional_disposition": "boundary",
+      "requires_human_review_before_activation": true,
+      "evidence": [
+        {
+          "source_key": "bible",
+          "start_char": 245791,
+          "end_char": 245825,
+          "exact_text": "“Umby” is accepted for Phill only."
+        },
+        {
+          "source_key": "bible",
+          "start_char": 245826,
+          "end_char": 245907,
+          "exact_text": "She explicitly rejected being categorized as prey; Phill accepted the correction."
+        }
+      ]
+    },
+    {
+      "id": "UMB-014",
+      "summary": "The shadow daggers gifted to Umbra are distinct from earlier wager knives, whose location remains unresolved.",
+      "provisional_disposition": "item_distinction",
+      "requires_human_review_before_activation": true,
+      "evidence": [
+        {
+          "source_key": "bible",
+          "start_char": 244211,
+          "end_char": 244302,
+          "exact_text": "They are distinct from the earlier wager knives, whose current location remains unresolved."
+        }
+      ]
+    },
+    {
+      "id": "UMB-015",
+      "summary": "Umbra has no Chosen; the multiple-Blessing proposal only created a conditional willingness to discuss it, not an offer or Blessing.",
+      "provisional_disposition": "conditional_not_established",
+      "requires_human_review_before_activation": true,
+      "evidence": [
+        {
+          "source_key": "bible",
+          "start_char": 245909,
+          "end_char": 245978,
+          "exact_text": "**Chosen/Blessing discussion:** Umbra currently has no divine Chosen."
+        },
+        {
+          "source_key": "bible",
+          "start_char": 246398,
+          "end_char": 246469,
+          "exact_text": "No offer, acceptance, Blessing or Chosen relationship currently exists."
+        }
+      ]
+    },
+    {
+      "id": "UMB-016",
+      "summary": "Phill's personal Shadow Adviser arrangement is not authority to command Court officials; official insignia and disclosure were not completed.",
+      "provisional_disposition": "professional_boundary",
+      "requires_human_review_before_activation": true,
+      "evidence": [
+        {
+          "source_key": "relationships",
+          "start_char": 156804,
+          "end_char": 156856,
+          "exact_text": "independent of the Court's administrative hierarchy;"
+        },
+        {
+          "source_key": "relationships",
+          "start_char": 156980,
+          "end_char": 157016,
+          "exact_text": "but cannot issue orders in her name."
+        },
+        {
+          "source_key": "relationships",
+          "start_char": 157210,
+          "end_char": 157231,
+          "exact_text": "neither has happened."
+        }
+      ]
+    },
+    {
+      "id": "UMB-017",
+      "summary": "Novi is independently established, not merely a currently shared aspect of Umbra.",
+      "provisional_disposition": "identity_invariant",
+      "requires_human_review_before_activation": true,
+      "evidence": [
+        {
+          "source_key": "mirror",
+          "start_char": 6812,
+          "end_char": 6930,
+          "exact_text": "Novi began as Umbra's consensually constructed novice perspective, but later chose and attained independent existence."
+        },
+        {
+          "source_key": "bible",
+          "start_char": 258407,
+          "end_char": 258472,
+          "exact_text": "Novi is now an independently stable person in the physical world."
+        },
+        {
+          "source_key": "bible",
+          "start_char": 258919,
+          "end_char": 258980,
+          "exact_text": "Novi chose adoption and calls Phill **Dad** and Umbra **Mum**"
+        }
+      ]
+    },
+    {
+      "id": "UMB-018",
+      "summary": "Umbra shared her private Shadow Realm garden voluntarily; consent and private areas remain hers.",
+      "provisional_disposition": "personal_boundary",
+      "requires_human_review_before_activation": true,
+      "evidence": [
+        {
+          "source_key": "relationships",
+          "start_char": 157977,
+          "end_char": 158059,
+          "exact_text": "Umbra took Phill into her Shadow Realm and, voluntarily, to a quiet private garden"
+        },
+        {
+          "source_key": "relationships",
+          "start_char": 158132,
+          "end_char": 158213,
+          "exact_text": "Phill promised to respect areas she keeps private and not press for explanations."
+        }
+      ]
+    },
+    {
+      "id": "UMB-019",
+      "summary": "The latest merged engagement disclosure includes Mira and Eve, while Art, Artemis and Novi still needed to be told at the saved endpoint.",
+      "provisional_disposition": "open_disclosure",
+      "requires_human_review_before_activation": true,
+      "evidence": [
+        {
+          "source_key": "state",
+          "start_char": 10198,
+          "end_char": 10234,
+          "exact_text": "Phill told **Eve** of the engagement"
+        },
+        {
+          "source_key": "relationships",
+          "start_char": 198795,
+          "end_char": 198857,
+          "exact_text": "**Still to be told of the engagement:** Art, Artemis and Novi."
+        },
+        {
+          "source_key": "ledger",
+          "start_char": 11178,
+          "end_char": 11292,
+          "exact_text": "[relationship] Second proposal in Umbra's Realm; children only if both truly want them (nothing decided). Eve told"
+        },
+        {
+          "source_key": "state",
+          "start_char": 9731,
+          "end_char": 9809,
+          "exact_text": "**Telling partners:** Mira first (done), then Art, Artemis and Eve, then Novi."
+        }
+      ]
+    },
+    {
+      "id": "UMB-020",
+      "summary": "Neither the earlier Court consulting discussion nor Shadow Adviser role licenses automatic access to restricted information or a signed security contract.",
+      "provisional_disposition": "professional_boundary",
+      "requires_human_review_before_activation": true,
+      "evidence": [
+        {
+          "source_key": "bible",
+          "start_char": 246829,
+          "end_char": 246920,
+          "exact_text": "Court/Vex business is separate from personal conduct; no security contract has been signed."
+        },
+        {
+          "source_key": "relationships",
+          "start_char": 157550,
+          "end_char": 157612,
+          "exact_text": "Restricted-material access would be case-by-case need-to-know."
+        }
+      ]
+    }
+  ]
+}

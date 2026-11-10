@@ -535,6 +535,34 @@ if candidate_ownership.is_file():
         except Exception as exc:
             error(f"ASCENDANT candidate ownership verification failed: {exc}")
 
+# High-priority Umbra portrayal/relationship reconciliation pilot -------------
+# Explicitly non-authoritative; verify quotes, pinned Git blob IDs and no activation.
+reconciliation_claims = ROOT / (
+    "control/migrations/2026-11-10-canon-sharding/"
+    "normalization/pilots/umbra/claims.json"
+)
+if reconciliation_claims.is_file():
+    reconciliation_script = ROOT / "control/tools/validate_reconciliation_pilot.py"
+    if not reconciliation_script.is_file():
+        error("Umbra reconciliation draft exists without validator")
+    else:
+        try:
+            reconciliation_spec = importlib.util.spec_from_file_location(
+                "validate_reconciliation_pilot", reconciliation_script
+            )
+            if reconciliation_spec is None or reconciliation_spec.loader is None:
+                raise ValueError("cannot load reconciliation validator")
+            reconciliation_mod = importlib.util.module_from_spec(reconciliation_spec)
+            reconciliation_spec.loader.exec_module(reconciliation_mod)
+            pilot_receipt = reconciliation_mod.validate(ROOT)
+            print(
+                "ASCENDANT Umbra reconciliation draft: "
+                f"{pilot_receipt['claims']} source-crosschecked claims, "
+                f"{pilot_receipt['source_anchors']} exact anchors; NOT CANON"
+            )
+        except Exception as exc:
+            error(f"Umbra candidate reconciliation draft invalid: {exc}")
+
 # Startup budget -------------------------------------------------------------
 # The core set startup_check.py emits must stay small enough for a fast,
 # reliable [[start]]. Over budget means it is time to rotate the ledger/state.

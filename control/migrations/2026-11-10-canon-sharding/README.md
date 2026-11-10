@@ -10,7 +10,7 @@ The live story still uses `main` and the existing numbered files. This directory
 | Relationship Map | `canons/ASCENDANT/03_Relationship_Map.md` | [Relationship Map](relationship_map_preview/INDEX.md) | 81 | 38 |
 | World Glossary | `canons/ASCENDANT/10_World_Glossary.md` | [World Glossary](glossary_preview/INDEX.md) | 35 | 9 |
 
-See [Proposed per-section ownership and reconciliation queue](normalization/README.md) and [Subject and relationship candidate routes](subject_routes/README.md) for cross-document references.
+See the [Umbra portrayal/relationship source-anchored pilot](normalization/pilots/umbra/README.md), and [proposed per-section ownership and reconciliation queue](normalization/README.md) and [Subject and relationship candidate routes](subject_routes/README.md) for cross-document references.
 
 See [PLAN.md](PLAN.md), [INVENTORY.md](INVENTORY.md), and [AUTHORITY_SHARD_PROTOCOL.md](AUTHORITY_SHARD_PROTOCOL.md).
 

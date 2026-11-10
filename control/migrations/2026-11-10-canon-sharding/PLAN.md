@@ -1,6 +1,6 @@
 # Canon sharding migration — development branch only
 
-**Status:** Lossless shards, subject cross-reference routes, and candidate authority ownership for every Character Bible / Relationship Map source section are staged. **No authoritative cutover, runtime redirection or live canon changes.**
+**Status:** Lossless shard previews, candidate subject/relationship routing, complete section ownership, and the first source-crosschecked Umbra/Phill–Umbra reading drafts are staged. **No authoritative cutover, runtime redirection or live canon changes.**
 
 **Development branch:** `work/canon-sharding-2026-11-10` at original parent `8a014271b84085fb27a954bf012f9b9fc0f20807`.
 
@@ -70,3 +70,11 @@ The 116 unresolved allocations are **not errors or missing facts**: they are exp
 File 01: 20 exact candidates, 54 review cases, 1 index. File 03: 18 exact candidates, 62 review cases, 1 index.
 
 Next safe step: reconcile dated additions for one character/relationship at a time, preserve superseded/uncertain provenance and verify against stat sheets, character knowledge boundaries, relationship hierarchy and all PENDING ledger overrides. A future active-manifest cutover must update numbered entrypoints + startup/sync + validator atomically.
+
+## Phase 2 pilot: Umbra / Phill–Umbra candidate normalization
+
+The first small *reading-view* drafts are at `normalization/pilots/umbra/`: a portrayal profile and relationship summary. They consolidate **20 provisional claims** with **44 exact-source anchor references** across five pre-existing, SHA-pinned ASCENDANT files. Each fact has a stable ID, exact Unicode source offsets, literal evidence and a strict `requires_human_review_before_activation: true` gate. The validator rejects modified sources, altered quotes, missing claims, lower-tier-only evidence and silent activation.
+
+This is a meaningful subject-level working draft, but NOT a canon ownership move: no original section is deleted, no previous ALT-SYNC assertion is silently superseded, no active manifest or sync engine is redirected, and the 116 unresolved mixed-topic section-review cases remain in the migration queue.
+
+Further review must reconcile later `main` commits, fact priority and all PENDING entries; test confidentiality, independent agency and relationship identity before a transactional authority cutover. Baseline review and validation: `control/tools/validate_reconciliation_pilot.py`.

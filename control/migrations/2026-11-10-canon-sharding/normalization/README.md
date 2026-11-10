@@ -30,3 +30,7 @@ python3 control/tools/test_validate_authority_ownership_preview.py
 ```
 
 The next phase should produce one **verified reconciled portrayal/relationship subject** with complete source provenance and no altered mechanics, then use it to test the proposed active manifest and synchronicity of updates.
+
+## First subject-level working draft
+
+[Umbra / Phill–Umbra pilot](pilots/umbra/README.md) — two small, non-authoritative reading views with 20 provisional claims, 44 exact source anchors and an enforced manual-review gate. This is an incremental reconciliation rehearsal, **not** permission to close the 116 ambiguous source-section reviews.

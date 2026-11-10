@@ -1,0 +1,30 @@
+# Umbra / Phill–Umbra normalization pilot
+
+**Status:** `preview_only`; source-crosschecked draft, **not** active canon.
+
+This pilot is the first human-readable, fact-level candidate consolidation, rather than just splitting a large file or indexing mentions. It groups established portrayal and relationship facts into small reading views without altering or deleting the original Character Bible, Relationship Map, current state, ledger or fast-reference character mirrors.
+
+- [Portrayal draft](PERSONA_DRAFT.md)
+- [Relationship draft](RELATIONSHIP_DRAFT.md)
+- [20 candidate claims with 44 exact source anchors](claims.json)
+
+## Source authority
+
+Pinned source revision: `5d57ff247449733d1253ba2de7f66c3e5f62f25e` (engineering branch parent at pilot start; original source blobs match live `main` at that point). The `claims.json` envelope contains the exact blob SHA for each of the five consulted files. This branch is not a persistent story-canon branch.
+
+A phrase inside a lower-tier character mirror can corroborate a higher-tier claim; it can **never** override the Character Bible, stat sheets, Relationship Map, latest relevant current state or PENDING ledger. Every claim requires human/canon reconciliation before activation.
+
+## Validation
+
+```bash
+python3 control/tools/validate_reconciliation_pilot.py
+python3 control/tools/test_validate_reconciliation_pilot.py
+```
+
+The validator checks pinned Git blob IDs, source paths confined to ASCENDANT, Unicode-codepoint source offsets, exact evidence strings, unique sequential IDs, all claims blocked from activation, and draft coverage of all claim IDs. Any stale source or tampered quote fails closed.
+
+## Incomplete on purpose
+
+The drafts cover twenty high-priority current/status, identity, relationship, boundaries, equipment and professional claims. They are **not** a complete extraction of the dozens of scattered Umbra mentions, nor a full adjudication of every historical `ALT-SYNC` record. The existing candidate ownership map still marks 116 multi-topic sections for review.
+
+The next stage should map each older conflicting statement to a precise disposition (still current, historical/superseded, uncertain, open, or pending), compare any new `main` changes and only then consider an authority manifest cutover with synchronisation tooling changes.
