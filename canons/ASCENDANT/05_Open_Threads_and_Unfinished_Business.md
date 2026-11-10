@@ -945,3 +945,16 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 - **Jake's lab (OPEN):** first experiments; joint redesign with Phill; Jake to contribute techniques.
 - **Pool:** Charlie wants a rematch with Vi.
 - **Telling Mira what happened with Artemis:** Phill is mid-explanation at the endpoint.
+
+## Open and closed matters — ALT-SYNC-20261110-105 (sources `TX-ASC-20261110-001`–`-005`, callbacks 182–186)
+**Closed:** Mira's question about what Phill told Artemis is answered (`-001` 0005–0010).
+
+**Open:**
+- **The engagement.** Tell Art, Artemis, then Novi (partners first). The wedding vows are promised to make Umbra, Mira and Art cry.
+- **The hydroponics-lab tour** for Villy, Viridia, Jake and Eve is the current scene. Phill's hinted ingredient is one Jake knows about.
+- **Specimen 001.** The exhibit and plaque in the Materials Archive are still to be made (Eve reviews the plaque). Villy's reproduction is not yet attempted; the causal reference copy is boxed. Phill's guest lecture is planned for a millennium from now.
+- **The Phill–Villy alchemy competition** ("a year or two"; ingredient cultivation counts). The antidote vial is not Phill's entry, and Villy is testing it.
+- **Beep cubes.** Jake plans to put the 1-in-250 cube in front of Caleb. The delayed cube is still unexplained to Villy.
+- **Pancake lessons for Eve**, and her goal of beating Phill.
+- **Untested or unexamined:** Umbra's ring corridor; the nature of the Desolation soul flame.
+- **Carried forward:** the Family Intelligence Bureau rubric (Aeon); Mira's future talk; the Caleb/Maja suite visit.

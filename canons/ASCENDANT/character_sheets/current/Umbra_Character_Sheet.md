@@ -183,3 +183,8 @@ Umbra and Novi completed the facility exercise successfully; simulation injuries
 - Undecided on a married name. Not leaving the Court; the poison garden; Phill may decorate part of her residence (with conditions).
 - Won the library contest and a botanical treatise; free access to his books. Joint researcher on Project Little Moon (rule: no signature copies outside his facility until tested).
 - Met Maja (as Phill's fiancée). Told Mira with Phill; generous and steady with her.
+
+## 9–10 November — ALT-SYNC-20261110-105 (sources `TX-ASC-20261110-001`–`-005`, callbacks 182–186)
+- Received a second, "excessive" proposal in her own Realm. Children only if both truly want them; nothing decided.
+- Her ring can open a corridor from her Realm directly to Phill (untested).
+- She likes Phill's voice.

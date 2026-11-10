@@ -1039,3 +1039,12 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 - **Phill & Caleb:** Caleb hugged him: "I am very glad you're my brother." Phill gave Caleb's family a suite in his facility, offered Caleb's wife protective jewellery and wards for the family and parents' homes (consent first), and they have a "mutually assured embarrassment" pact. Caleb apologised for blaming Phill for his own omission.
 - **Phill & Maja (Caleb's wife):** first met by comms on 9 Nov. Warm: she likes him, he'll send her "family gossip", and a double-date dinner is planned. The child's name and gender stay private for now. Maja wants joint decisions about who meets the family.
 - **Umbra & Maja:** met; Umbra is Caleb's future sister-in-law.
+
+## Currentization — ALT-SYNC-20261110-105 (sources `TX-ASC-20261110-001`–`-005`, callbacks 182–186)
+- **Phill ↔ Umbra:** still engaged, not married. A second, "excessive" proposal took place in her Realm. Shared stance on children: only if both truly want them, and nothing is decided. Her ring can open a corridor from her Realm to Phill (untested).
+- **Phill ↔ Eve:** told of the engagement; she remains his girlfriend and mate, with **no hierarchy**. Marriage matters to her more than she expected. This is reflection, not a request; do not escalate it without the owner. They spent a non-sexual night together in the library, and pancake lessons are planned.
+- **Phill ↔ Mira:** she witnessed the proposal and the causal dinner; her future talk with Phill is still open.
+- **Phill ↔ Villy:** an affectionate rivalry, now a formal alchemy competition. Villy gave Phill his personal blend. Phill's guest lecture at the Order is planned for a millennium from now.
+- **Phill ↔ Viridia:** warm and teasing ("Viri dear"); she keeps the tennis ball.
+- **Eve ↔ Villy/Viridia:** first collaboration, via the Specimen 001 exhibit (by Vex).
+- **Still to be told of the engagement:** Art, Artemis and Novi.

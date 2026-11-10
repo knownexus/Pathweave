@@ -1798,3 +1798,34 @@ Continuing from CP039 (sources: `TX-ASC-20261108-001`–`-006` (owner export, 55
 - **Gossip competition (FIB):** proposed; Aeon agrees to judge; rubric pending; not started (`-015` 0001–0033).
 - **Mira's home:** Jake and Caleb stay in the facility; Phill and Umbra teleport to Mira's and tell her about the engagement. Tears, cuddles, comfort cookies, the proposal story (`-015` 0034–0075).
 - **Endpoint (CP042):** Mira asks what exactly Phill told Artemis (`-015` 0077).
+
+## 9–10 November: excessive proposal, Eve, Pancrete, the Order of the Malefic Viper — ALT-SYNC-20261110-105 / ALT-CP-20261110-043 (sources `TX-ASC-20261110-001`–`-005`, callbacks 182–186)
+1. **Mira's living room (`-001`).**
+   - Phill recounts the mock wake for Mira.
+   - Umbra explains her ring's corridor.
+   - The Vex Inc handbook.
+   - Phill sings "Runnin' Home to You".
+   - The excessive proposal in Umbra's Realm, then the children talk.
+   - The causal dinner and kitchen.
+   - The redirected kiss.
+2. **Nevermore and the library (`-002`).**
+   - Phill tells Eve of the engagement.
+   - Eve in the Atlas of Inquiry; Phill's identity book.
+   - An 8-hour library-time skip.
+   - Evening and night together.
+3. **The morning (`-003`).**
+   - A muffled explosion from Jake's lab; Phill disables the explosion-sound projection.
+   - Eve's Pancrete; attempt #2 begins.
+   - Jake's analysis.
+4. **The Order of the Malefic Viper (`-003`–`-005`).**
+   - Viridia's office and the tennis ball.
+   - Villy's chambers and the Specimen 001 exhibit plan.
+   - The causal reference box.
+   - Jake's lab described to Villy.
+   - Thousand-year test results.
+   - The beep cubes.
+   - Villy's blend.
+   - Eve joins (pan teleport).
+   - The alchemy competition.
+   - The antidote vial.
+5. **Endpoint (`ALT-CP-20261110-043`).** Phill shadow-teleports Villy, Viridia, Jake and Eve to the outside of his hydroponics lab, and Villy says "Lead the way." Outside elapsed time during the 300:1 library night is not stated.

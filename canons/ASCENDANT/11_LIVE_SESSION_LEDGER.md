@@ -9,10 +9,10 @@
 ## Ledger Metadata
 - Branch ID: `ASCENDANT` (legacy ID: `ALT`)
 - Parent fork: ROOT (legacy `MAIN`) at `CP-20261002-004 / SYNC-20261002-003`
-- Last checkpoint ID: `ALT-CP-20261109-042`
+- Last checkpoint ID: `ALT-CP-20261110-043`
 - Last successful **complete** safe-canon sync ID: `ALT-SYNC-20261022-033`
-- Latest sync attempt: `ALT-SYNC-20261109-104` (`PARTIAL — 9 Nov export overlap-indexed against CAP 000110–000114; new facts merged; older provenance/coverage remain unresolved`)
-- Next checkpoint sequence: `043`
+- Latest sync attempt: `ALT-SYNC-20261110-105` (`PARTIAL — 10 Nov export TX-ASC-20261110-001–005 indexed; new facts merged; older provenance/coverage remain unresolved`)
+- Next checkpoint sequence: `044`
 - Pending/PARTIAL ASCENDANT checkpoints: `1` (`ALT-CP-20261031-031`)
 - Pending named coverage-repair items tracked here: `10`
 - Pending named coverage repairs: `ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVERAGE-REPAIR-20261007-002`, `ALT-COVERAGE-REPAIR-20261011-005`, `ALT-COVERAGE-REPAIR-20261018-010`, `ALT-COVERAGE-REPAIR-20261018-011`, `ALT-COVERAGE-REPAIR-20261018-012`, `ALT-COVERAGE-REPAIR-20261019-013`, `ALT-COVERAGE-REPAIR-20261019-014`, `ALT-COVERAGE-REPAIR-20261021-015`, `ALT-COVERAGE-REPAIR-20261022-016`.
@@ -113,3 +113,25 @@ Archived verbatim in `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-202
 - `transcripts/packages.yaml` (`TX-ASC-20261109-011`–`-015` done).
 
 **Still open:** `GAP-ASC-20261103-001`, older coverage repairs, `ALT-CP-20261031-031` provenance, the currentization bonus question, Jake's title. Semantic-index backlog: zero.
+
+## ALT-INDEX-20261110-010 — Excessive proposal; telling Eve; library night; Pancrete; Order of the Malefic Viper; beep cubes; antidote
+**Status:** MERGED by `ALT-SYNC-20261110-105`.
+**Sources:** `TX-ASC-20261110-001`–`-005` (callbacks 182–186). No overlap with captures; no fights. Experiments `EXP-ASC-0144`–`0154`. Stray pool-chat user messages `-003` 0094, 0097, `-004` 0002, 0005, 0008, 0011 are flagged as not story.
+- [relationship] Second proposal in Umbra's Realm; children only if both truly want them (nothing decided). Eve told (no hierarchy; marriage matters to her). Art, Artemis and Novi still to be told.
+- [item] Umbra's ring: corridor from her Realm to Phill (untested). Villy's personal-blend bottle to Phill. Twelve antidote vials (Villy holds one plus test copies).
+- [place/org] Order of the Malefic Viper: Viridia's office, Villy's chambers; Specimen 001 in the Materials Archive; Phill's guest lecture in a millennium; Phill's hydroponics lab revealed.
+- [craft/research] Causal state-copying; causal feeding; redirected sensation; causally severed box; thousand-year causally separate tests; beep cubes; relationship-routed teleport; interface antidote. Phill's book *The Persistence of Self*.
+
+## ALT-CP-20261110-043 — Outside Phill's hydroponics lab with Villy, Viridia, Jake and Eve
+**Status:** MERGED by `ALT-SYNC-20261110-105`. Endpoint: `TX-ASC-20261110-005` msg 0057 (Villy: "Lead the way.").
+
+## ALT-SYNC-20261110-105 — Owner export: excessive proposal, Eve, Pancrete, the Order of the Malefic Viper
+**Status:** PARTIAL (all safe new facts merged; older items remain).
+**Targets updated:**
+- `00_CURRENT_STATE.md`, `01_Character_Bible.md`, `03_Relationship_Map.md`, `04_Timeline.md`, `05_Open_Threads_and_Unfinished_Business.md`, `09_Open_Questions.md`, `10_Glossary.md`;
+- `reference/Phill_Private_Library_and_Research_Facility.md`, `reference/Phill_Crafting_Projects.md`;
+- current sheets for Phill, Umbra, Nevermore Eve, Jake Thayne and Villy (if present), plus Mira;
+- callbacks `182`–`186`; `12_TRANSCRIPT_INDEX.md`; repo `reference/EXPERIMENT_INDEX.md` (and the list);
+- `transcripts/packages.yaml` (`TX-ASC-20261110-001`–`-005` done).
+
+**Still open:** as `ALT-SYNC-20261109-104`. Semantic-index backlog: zero.

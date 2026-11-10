@@ -125,3 +125,8 @@ Chunk references are `<number> <date>`: callback files `057`–`061` exist for b
 
 ## Addition — ALT-SYNC-20261102-082
 | Poker tally and Sable's introduction — `143 20261102` | All eight present. Eve, Art, Artemis and Mira now know Sable and her chips; the Academy does not. |
+
+## Addition — ALT-SYNC-20261110-105
+| Proposal, visions and children stance — `182 20261110` | Phill, Umbra and Mira only. |
+| Telling Eve; library night; the identity book — `183`–`184 20261110` | Phill and Eve. Eve now knows of the engagement; Art, Artemis and Novi do not. |
+| Specimen 001; Jake's lab; thousand-year tests; cubes; antidote — `185`–`186 20261110` | Phill, Villy, Viridia and Jake; Eve knows the exhibit and its terms by Vex and was present from the pan onward. Villy has not seen inside the hydroponics lab. The Academy knows none of it. |

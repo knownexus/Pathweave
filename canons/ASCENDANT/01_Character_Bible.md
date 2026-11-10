@@ -1678,3 +1678,37 @@ Sources: `TX-ASC-20261108-001`–`-006` (owner export, 551 msgs; callbacks 163�
 - **Aeon Clok:** agreed to judge the family gossip competition, with conditions; dry and rigorous ("I am already concerned").
 - **Nessa (Art):** seen passing the Academy bar with another trainee, giving Phill only an acquaintance's nod (cover intact).
 - **Oren Thale:** deadpan: no rule bars deceased students.
+
+## 9–10 November — ALT-SYNC-20261110-105 (sources `TX-ASC-20261110-001`–`-005`, callbacks 182–186)
+- **Phill:**
+  - Gave Umbra a second, "excessive" proposal in her Shadow Realm. He tuned the Realm's own shadow harmonics into music by hand ("Yuri on Ice"), dressed them both in shadow formalwear and waltzed with her. Shadow visions of a future home appeared **unplanned**.
+  - He sang "Runnin' Home to You" with his music cube. He dislikes his own voice; Umbra likes it.
+  - He wrote ***The Persistence of Self — On Identity, Consciousness, and the Nature of Continuity*** (shelved under "What is Identity?" in the Atlas of Inquiry). Its position: a separated thread is a divergent offshoot, a permanent separation is a distinct individual, and forced reintegration would be murder.
+  - He keeps a book, "Things to Talk to Eve About" (volume 2 in progress).
+  - New demonstrated techniques: causal state-copying (restoring food, cleaning a kitchen); causal feeding; redirected sensation; a causally severed box; relationship-routed teleport; and an interface antidote. Recorded in `reference/EXPERIMENT_INDEX.md` 0144–0154.
+  - He reports thousand-year tests in causally separate space (`EXP-ASC-0150`).
+  - He started an alchemy competition with Villy and means to surpass him in "a year or two".
+  - He calls Viridia "Viri dear".
+- **Umbra:**
+  - Her ring can open a corridor from her Realm directly to Phill. This is untested.
+  - On children: only if they both truly want them. Nothing is decided.
+- **Eve:**
+  - Told of the engagement. She doesn't need marriage to feel equally loved, but has found it matters to her in ways she hadn't considered.
+  - Her ideal future: true independence, building things together, perhaps a section of Nevermore.
+  - She spent a non-sexual night with Phill in the library.
+  - Her first pancake ("Pancrete") is now Specimen 001 of the Order's Materials Archive, with her enthusiastic consent. She wants the anonymised visitor submissions and to review the plaque.
+  - Phill will teach her pancakes; she means to beat his.
+- **Jake Thayne:**
+  - Analysed the Pancrete as a novel composite.
+  - Told Villy about his lab.
+  - Lost to the 1-in-250 beep cube and plans to use it on Caleb.
+- **Villy:**
+  - Accepted the Specimen 001 exhibit with his name on the plaque, and will attempt a "Reproduction by the Malefic Viper" without the method.
+  - Got two beeps in a row from the cube.
+  - Gave Phill a bottle of his personal blend.
+  - Is testing the antidote vial (keeps one of twelve).
+  - Has deliberately not examined Phill's hydroponics lab before the tour.
+- **Viridia:**
+  - Still keeps the tennis ball Villy cannot affect; she has not tried to repair the severance.
+  - Drafted the exhibit proposal, including consent options for visitor submissions.
+- **Mira:** saw the proposal and the causal dinner. She is satisfied with the mock-wake explanation.

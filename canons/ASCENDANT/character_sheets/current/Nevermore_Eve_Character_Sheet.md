@@ -71,3 +71,10 @@ Independent, thoughtful, affectionate on her own terms, comfortable saying no, a
 
 ## Currentization — ALT-SYNC-20261102-082
 - Met Sable (mirrored head tilts); deduced Jake's poker rebuys.
+
+## 9–10 November — ALT-SYNC-20261110-105 (sources `TX-ASC-20261110-001`–`-005`, callbacks 182–186)
+- Told of Phill's engagement: still his girlfriend and mate, no hierarchy. Marriage matters to her more than she expected.
+- Ideal future: true independence, building things together, perhaps a section of Nevermore.
+- A non-sexual night with Phill in the library.
+- Her first pancake, "Pancrete", is Specimen 001 for the Order's Materials Archive (enthusiastic consent; plaque review; anonymised visitor submissions). Attempt #2 bends.
+- Pancake lessons from Phill are planned. She is on the hydroponics-lab tour.

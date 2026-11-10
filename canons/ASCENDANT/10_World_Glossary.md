@@ -603,3 +603,13 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 - **Alibi** — Art's large Vex fox plush (Phill's gift); squeezing a hidden spot plays a recorded telepathic "I love you, Art" in Phill's voice. (`TX-ASC-20261102-026`)
 - **Rotating obstacle course** — the soul-space dare game in which seven sections are built live for one runner; results and verdicts are in `06_Resolved_Threads.md`. (`-026`, `-027`)
 - **Shadelette** — Phill's spelling of Umbra's nickname Shadelet in play; Umbra tells Mira she may not use it. (`-026`)
+
+## Additions — ALT-SYNC-20261110-105 (sources `TX-ASC-20261110-001`–`-005`, callbacks 182–186)
+- **Pancrete / Specimen 001** — Eve's first pancake (about 3–4× the flour; rings DONK). It is to be exhibited in the Order of the Malefic Viper's **Materials Archive** as a scientific-literacy test, with a "Reproduction by the Malefic Viper" beside it. (`-003`)
+- **Causal reference box** — a box with a causally severed interior holding a copy of the Pancrete's causal state. (`-004`)
+- **Cradle of Soul's Kindling** — the vessel for a soul flame Phill cultivated over a thousand causally separate years amid breaking bonds, to teach it what Desolation is. (`-004`)
+- **Concordance Ingot** — iron grading into silver-white crystal with one continuous structure, from a millennium of gradual transmutation; stable for about an hour. (`-004`)
+- **Beep cubes** — Phill's prank cubes. One beeps on 1 in 250 presses; the other beeps 1 s to 3 min before or after each press. (`-004`, `-005`)
+- ***The Persistence of Self*** — Phill's book on identity and the continuity of threads. (`-002`)
+- **"Things to Talk to Eve About"** — Phill's notebook series (volume 2 in progress). (`-002`)
+- **Vex Inc handbook** — about 36,000 pages; the full suite is about 360,530. (`-001`)

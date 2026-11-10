@@ -1361,3 +1361,102 @@ Location: Phill's private facility, Phill's alchemy lab
 Question: Can a reaction be detached from time, run for months at its own natural rate, and be reintegrated seconds later with no temporal residue or mana contamination? Does the same hold for the whole 300:1 facility?
 Result: Phill reports he can't distinguish reintegrated products from ones that weren't detached, other than by analysing the causal connections themselves. The System does not discriminate between them, and nothing in the facility produces residue. Comparison batches with controls, and failed runs, are documented; the latest batch and its records went to Jake. Caleb notes that finding no detectable residue is not proof that none exists. The mechanism is to be discussed with Aeon or Villy.
 Tags: #temporal #alchemy #causality #reaction-sphere #phill #reported
+
+## EXP-ASC-0144 — Shadow-harmonic music and imagery in Umbra's Realm (the "excessive" proposal)
+Start: TX-ASC-20261110-001 canons/ASCENDANT/transcripts/sessions/2026-11-10/TX-ASC-20261110-001/shard-001_messages-0001-0127.md msg 0055 — "*i stand up and walk into the middle of the livingroom."
+End:   TX-ASC-20261110-001 canons/ASCENDANT/transcripts/sessions/2026-11-10/TX-ASC-20261110-001/shard-001_messages-0001-0127.md msg 0060 — "The vast expanse of Umbra's Realm dissolved around them"
+Kind: demonstration · Status: completed · Who: Phill, Umbra · Watching: Mira
+Location: Mira's living room, then Umbra's Shadow Realm
+Question: Can Phill tune the Realm's own shadow harmonics into music and shape its shadows into images?
+Result: Phill dresses them both in star-pointed shadow formalwear, carries the room into Umbra's Realm, plays "Yuri on Ice" through manually tuned shadow harmonics (every note controlled by hand), leads a waltz, shows future scenes in shadow (reading, a garden, her Court, dinner with Novi, a home with a son and a daughter) and proposes again on one knee. Umbra had never seen him tune harmonics into music.
+Tags: #shadow #harmonics #umbra-realm #music #proposal #phill
+
+## EXP-ASC-0145 — Causal restoration of a cold dinner and a used kitchen
+Start: TX-ASC-20261110-001 canons/ASCENDANT/transcripts/sessions/2026-11-10/TX-ASC-20261110-001/shard-001_messages-0001-0127.md msg 0081 — "Gimme a sec."
+End:   TX-ASC-20261110-001 canons/ASCENDANT/transcripts/sessions/2026-11-10/TX-ASC-20261110-001/shard-001_messages-0001-0127.md msg 0104 — "Mira looks at the now-empty table."
+Kind: demonstration · Status: completed · Who: Phill · Watching: Mira, Umbra
+Location: Mira's home
+Question: Can copying an earlier causal state onto the present undo time's effects on objects?
+Result: Phill traces the cold food's causal chain back to when it was freshly served, copies that state onto the present and moves the dishes to the sofa. Later he copies the pre-cooking state of the plates, pans and kitchen surfaces, leaving everything clean and put away.
+Tags: #causality #state-copy #domestic #phill
+
+## EXP-ASC-0146 — Causal feeding: removing the step between plate and mouth
+Start: TX-ASC-20261110-001 canons/ASCENDANT/transcripts/sessions/2026-11-10/TX-ASC-20261110-001/shard-001_messages-0001-0127.md msg 0085 — "*i look at the future causal chain and see the food I'm going to eat"
+End:   TX-ASC-20261110-001 canons/ASCENDANT/transcripts/sessions/2026-11-10/TX-ASC-20261110-001/shard-001_messages-0001-0127.md msg 0100 — "Dinner settles into a wonderfully lazy rhythm."
+Kind: demonstration · Status: completed · Who: Phill, Mira, Umbra
+Location: Mira's living room
+Question: Can Phill remove the intervening point in a future causal chain so a mouthful moves from plate to mouth?
+Result: Each mouthful appears in the eater's mouth with no hand movement, first for Phill, then for Mira and Umbra while they cuddle; he feeds all three through dinner and dessert.
+Tags: #causality #future-chain #domestic #phill
+
+## EXP-ASC-0147 — Redirected kiss sensation
+Start: TX-ASC-20261110-001 canons/ASCENDANT/transcripts/sessions/2026-11-10/TX-ASC-20261110-001/shard-001_messages-0001-0127.md msg 0115 — "*i kiss again, but redirect the sensation to Mira's lips*"
+End:   TX-ASC-20261110-001 canons/ASCENDANT/transcripts/sessions/2026-11-10/TX-ASC-20261110-001/shard-001_messages-0001-0127.md msg 0118 — "Umbra is midway through an amused smile when she suddenly falls silent."
+Kind: demonstration · Status: completed · Who: Phill, Mira, Umbra
+Location: Mira's living room
+Question: Can the sensation of a kiss be delivered somewhere other than where it lands?
+Result: A kiss to the top of Mira's head is felt on Mira's lips, then on Umbra's.
+Tags: #sensation #redirection #phill #mira #umbra
+
+## EXP-ASC-0148 — Pancrete: Jake's materials analysis of Eve's pancake
+Start: TX-ASC-20261110-003 canons/ASCENDANT/transcripts/sessions/2026-11-10/TX-ASC-20261110-003/shard-001_messages-0001-0098.md msg 0036 — "A potentially interesting new composite material I wanted you to analyse"
+End:   TX-ASC-20261110-003 canons/ASCENDANT/transcripts/sessions/2026-11-10/TX-ASC-20261110-003/shard-001_messages-0001-0098.md msg 0049 — "Jake goes very still."
+Kind: assessment · Status: completed · Who: Jake Thayne (analyst), Phill
+Location: Jake's alchemy lab, Phill's facility
+Question: What is this rigid, acoustically odd "composite"?
+Result: Jake analyses it as a novel material until told it is Eve's failed pancake ("Pan-crete"), made with about three to four times the correct flour; it rings DONK when struck.
+Tags: #pancrete #jake #eve #materials #comedy
+
+## EXP-ASC-0149 — Specimen 001: the reproduction challenge and a causally isolated reference copy
+Start: TX-ASC-20261110-003 canons/ASCENDANT/transcripts/sessions/2026-11-10/TX-ASC-20261110-003/shard-001_messages-0001-0098.md msg 0086 — "*I smile at viridia* yep"
+End:   TX-ASC-20261110-004 canons/ASCENDANT/transcripts/sessions/2026-11-10/TX-ASC-20261110-004/shard-001_messages-0001-0076.md msg 0004 — "Villy watches the sequence with growing interest."
+Kind: proposal · Status: proposed (reproduction not yet attempted) · Who: Phill, Villy, Viridia, Jake Thayne
+Location: Villy's private chambers, Order of the Malefic Viper
+Question: Can Villy faithfully reproduce Specimen 001 without the original method?
+Result: Phill proposes Villy's reproduction be displayed beside the original for students to compare; Villy accepts, wanting no method details. Phill copies the current causal state of the Pancrete into a box with a causally severed interior as a fixed reference specimen. A perfect reproduction must match the acoustics from every surface and angle.
+Tags: #pancrete #specimen-001 #villy #order #causal-box #proposal
+
+## EXP-ASC-0150 — Thousand-year causally separate tests: bloom, soul flame, Concordance Ingot (reported)
+Start: TX-ASC-20261110-004 canons/ASCENDANT/transcripts/sessions/2026-11-10/TX-ASC-20261110-004/shard-001_messages-0001-0076.md msg 0016 — "Longest I've tested was 1000 years."
+End:   TX-ASC-20261110-004 canons/ASCENDANT/transcripts/sessions/2026-11-10/TX-ASC-20261110-004/shard-001_messages-0001-0076.md msg 0025 — "Phill considers the question for a moment, studying the little flame."
+Kind: prior test series (reported) · Status: results shown; the flame's nature not yet analysed · Who: Phill (researcher), Villy, Jake Thayne, Viridia
+Location: Villy's private chambers (items from Phill's facility)
+Question: What does a thousand years of natural-rate process in a causally separate space produce?
+Result: Three experiments: a flower that takes a thousand years to bloom, fully opened; a Cradle of Soul's Kindling holding a soul flame Phill tried to teach what Desolation is, by cultivating it amid thousands of breaking mana bonds, not by giving it an affinity (its final nature deliberately left unresolved); and the Concordance Ingot, iron grading into silver-white crystal with one continuous structure, transmuted gradually over the millennium and stable for about an hour in a proof-of-concept test.
+Tags: #temporal #causality #reaction-sphere #soul-flame #desolation #transmutation #phill #villy
+
+## EXP-ASC-0151 — The 1-in-250 beep cube
+Start: TX-ASC-20261110-004 canons/ASCENDANT/transcripts/sessions/2026-11-10/TX-ASC-20261110-004/shard-001_messages-0001-0076.md msg 0026 — "*I put a cube on the table with a button on it*"
+End:   TX-ASC-20261110-005 canons/ASCENDANT/transcripts/sessions/2026-11-10/TX-ASC-20261110-005/shard-001_messages-0001-0057.md msg 0013 — "Jake's grin falters."
+Kind: experiment · Status: ongoing (Jake has not solved it) · Who: Jake Thayne (subject), Phill, Villy, Viridia
+Location: Villy's private chambers
+Question: Owner design: each press has a 1-in-250 chance of beeping, nothing more. How long will Jake hunt for a rule?
+Result: It beeps once for Phill (owner: pure chance) and once for Viridia, and twice in a row for Villy; Phill feeds Jake true but misleading hints (rotation, "his wrist was different", "in theory", "you are an ordinary mechanical actuator") until he admits 1 in 250. Jake plans to test it on Caleb.
+Tags: #beep-cube #jake #probability #prank #phill
+
+## EXP-ASC-0152 — The delayed-beep cube
+Start: TX-ASC-20261110-005 canons/ASCENDANT/transcripts/sessions/2026-11-10/TX-ASC-20261110-005/shard-001_messages-0001-0057.md msg 0014 — "*I place another cube on the table*"
+End:   TX-ASC-20261110-005 canons/ASCENDANT/transcripts/sessions/2026-11-10/TX-ASC-20261110-005/shard-001_messages-0001-0057.md msg 0023 — "Villy pauses with his glass halfway to his lips."
+Kind: experiment · Status: ongoing · Who: Jake Thayne, Villy, Viridia, Phill
+Location: Villy's private chambers
+Question: Owner design: every press beeps, but at a random moment from 1 second to 3 minutes before or after the press (causal engineering).
+Result: Villy suspects a mechanism; Phill offers the mundane hypothesis of two independent beep intervals. Unresolved on page.
+Tags: #beep-cube #causality #villy #jake #prank
+
+## EXP-ASC-0153 — Relationship-routed teleport of Eve's frying pan
+Start: TX-ASC-20261110-005 canons/ASCENDANT/transcripts/sessions/2026-11-10/TX-ASC-20261110-005/shard-001_messages-0001-0057.md msg 0036 — "*I teleport the pan onto the table, using the relationship between eve and the pan*"
+End:   TX-ASC-20261110-005 canons/ASCENDANT/transcripts/sessions/2026-11-10/TX-ASC-20261110-005/shard-001_messages-0001-0057.md msg 0037 — "Space folds neatly around a connection"
+Kind: demonstration · Status: completed · Who: Phill · Watching: Eve, Villy, Viridia, Jake Thayne
+Location: Villy's private chambers (pan from the library kitchenette)
+Question: Can an object be teleported along a person's relationship to it rather than across distance?
+Result: The pan Eve was using arrives on Villy's table along the Eve–pan connection.
+Tags: #teleport #relationship #connection #phill #eve
+
+## EXP-ASC-0154 — Interface antidote vial
+Start: TX-ASC-20261110-005 canons/ASCENDANT/transcripts/sessions/2026-11-10/TX-ASC-20261110-005/shard-001_messages-0001-0057.md msg 0046 — "*I take out a small vial of saline solution and apply an interface to it."
+End:   TX-ASC-20261110-005 canons/ASCENDANT/transcripts/sessions/2026-11-10/TX-ASC-20261110-005/shard-001_messages-0001-0057.md msg 0051 — "Villy stares at Phill for a moment."
+Kind: demonstration · Status: partial (Villy testing; he keeps one) · Who: Phill, Villy · Watching: Viridia, Jake Thayne, Eve
+Location: Villy's private chambers
+Question: Can an interface make plain saline act as a replacement state for any poison, venom or toxin in the drinker?
+Result: Phill applies [Interface Without Assimilation] and a triggered relational connection so the saline replaces harmful substances (owner: only harmful ones, not those natural to the drinker) and makes twelve causally identical copies. Villy calls it a potentially universal antidote and starts tests; Phill calls it "just a flex", not alchemy, and not his entry for their competition.
+Tags: #antidote #interface #causality #villy #alchemy-competition #phill
