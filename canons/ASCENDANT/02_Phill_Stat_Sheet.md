@@ -64,7 +64,7 @@ Percentage stack: base ×1.85 (10 + 30 + 10 + 5 + 30 percent). Racial skills add
 
 - **Class (B-grade)**: 22 skills; Divine [The Hunt Has No Prescribed Form], [The Hunt Proves Its Own Reach]; Transcendent [Convergence of the Relentless Hunt], [Stride Through Cause and Connection], [Instincts of the Unwritten Hunt], [Wounds the Soul Remembers]; Mythical [The Hunt Does Not End], [Desolate Horizon], [Reinforcement of the Living Hunt], [Archery of the Unwritten Hunt], [Unseen Hunter Beyond Notice], [Desolation of the Supporting Link], [Dominion of the Horizonless Hunt]. B-grade audit (1 Nov): [Arrow of Desolation], [Fangs of Desolation], [Relentless Hunt] Legendary→Ancient. Full table §1.4.
 - **Profession** ([Crafter of Unbound Worth]): Divine [Interface Without Assimilation]; Sacred [Inheritance Without Possession] (evolved from [Perfect Harvest of Worthy Prey], Ancient→Epic at the audit, then Epic→Sacred), [Equipment That Walks Beside the Path], [Covenants of Living Connection]; Mythical [Legacy of Worthy Prey], [Workshop of the Unbound Maker], [Records of the Worthy Hunt], [Form Follows the Living Legacy], [Perfect Desolate Separation], [Appraisal of Form, Record, Path, and Function]; plus Legendary crafting skills. Full table §1.5.
-- **Race** (Human (B)): Unique [Adaptive Spirit of Man] and [Curious Spirit of Man] (§1.5b).
+- **Race** (Human (B)): Unique [Adaptive Spirit of Man] and [Curious Spirit of Man], plus the separate Divine racial counter-identification skill [The Abyss That Remembers You] (§1.5b).
 - **Divine**: [Shroud of the Primordial] (§1.8); non-divine Covenant with Artemis (§1.8b).
 
 ### A5. Equipment and creations
@@ -417,8 +417,47 @@ Human (B) growth: **+54 all stats and +135 Free Points per Race level**. Phill c
 |---|---|---|
 | [Adaptive Spirit of Man] | UNIQUE | Endurance · Vitality · Agility: +10%, +15 growth per B-grade Race level, +10 retroactive per C-grade level, +5 per earlier-grade level. Genuine lived exposure to unfamiliar environments, conditions or threats becomes more productive for future adaptation; no automatic immunity. |
 | [Curious Spirit of Man] | UNIQUE | Perception · Intelligence · Willpower: same +10% and growth pattern. Genuine investigation and understanding of unknown things becomes more productive; improves the precision of [Sovereign of the Hunt]. |
+| [The Abyss That Remembers You] | DIVINE | Passive/reactive recursive counter-identification: supplies distorted apparent Records sourced from the inspector's own sampled fragments, with interference and pain escalating with persistence. Never reveals Phill's hidden identity Records; effect is resistance- and method-bounded. Detailed description follows. |
 
-Human racial skills are exempt from rarity reduction. Sources: `TX-ASC-20261101-008`, `TX-ASC-20261102-011`.
+Human racial skills are exempt from rarity reduction. Sources for the two Spirit of Man choices: `TX-ASC-20261101-008`, `TX-ASC-20261102-011`. The distinct Divine racial addition is an explicit owner canon insertion on 10 November 2026.
+
+### [The Abyss That Remembers You] — Divine racial skill
+
+**Type:** Identity Concealment / Counter-Identification  
+**Nature:** Passive, Reactive, Recursive  
+**Classification:** Divine racial skill, independently added alongside the two chosen Spirit of Man aspects. This is not a third Spirit of Man choice and not a Transcendence; no numerical stat, level, or free-point bonus was specified.
+
+An advanced identification defence that obscures the user's identity beneath layers of recursively distorted information, presenting an increasingly hostile barrier to attempts at identification, appraisal, or deeper inspection.
+
+To casual observers, the skill resembles a conventional identification defence. Attempts to discern the user's information return fragmented records, static, corrupted text, contradictory details, and unpleasant sensory interference. Even superficial inspection produces distracting noise, disorientation, and mild discomfort, discouraging casual curiosity without drawing undue attention to the defence's true nature.
+
+When an observer persists, the skill exploits the informational connection established by their inspection to discreetly extract minute fragments of the observer's own records. These fragments are distorted, rearranged, and incorporated into the information returned by the defence, **disguised as incomplete or heavily corrupted records belonging to the user**.
+
+The observer is never deliberately presented with accurate information about the user's concealed identity. Instead, the defence constructs increasingly convincing illusions of partially accessible information, using the observer's own records as its source.
+
+Each attempt to penetrate the concealment reinforces two interconnected processes.
+
+**Recursive Interference:** The depth, intensity, and persistence of an identification attempt determine the severity of the defensive response. What begins as distracting static and mild discomfort escalates into piercing noise, painful sensory distortion, cognitive disruption, and increasingly overwhelming informational corruption. More forceful attempts provoke correspondingly greater resistance, with repeated probing compounding the effects.
+
+**Recursive Feedback:** Every sustained interaction permits the defence to sample additional fragments from the observer, incorporating them into subsequent responses. The fragments gradually become more coherent and recognisable, creating the impression that the observer is successfully penetrating the concealment and approaching meaningful information.
+
+The two processes are deliberately intertwined. The deeper an observer probes, the more painful and distracting the experience becomes, yet the information returned also appears progressively more significant.
+
+The skill carefully maintains the illusion of progress. Just enough structure emerges from the corruption to suggest that something valuable lies beyond it, while the surrounding interference prevents the observer from obtaining a complete or reliable result.
+
+An especially perceptive observer may eventually recognise elements of their own records within the apparent disclosures. However, these fragments are embedded within such extensive distortion that recognising their origin may itself require further inspection.
+
+The resulting uncertainty becomes another lure: why would someone else's concealed identity contain information that seems strangely familiar?
+
+Those who abandon their attempts experience little beyond an unpleasant, obstructed identification. Those who persist risk becoming trapped in an escalating cycle of pain, distraction, apparent discovery, and renewed investigation.
+
+The defence does not compel continued observation. Instead, it exploits the observer's persistence, curiosity, and confidence in their identification abilities, encouraging them to endure increasing discomfort in pursuit of answers that are never truly being revealed.
+
+The recursive structure has no predetermined final layer, although the intensity and effectiveness of its effects remain subject to the user's capabilities, the observer's resistance, and the nature of the identification method.
+
+**The deeper an observer attempts to uncover the user's identity, the more intensely they suffer for information that was never the user's to begin with.**
+
+**Canon addition (owner, 10 November 2026):** Phill describes this as an existing research result and invites Villy, Viridia, Jake Thayne and Eve to try it in his private library study. Existing Shroud-based Identify routes (no result or controlled substitute) remain separate established functionality; this skill provides the additional counter-identification response when engaged. No retrospective test, acquisition scene, System notice, or specific numeric enhancement is presumed.
 
 ### 1.6 Titles (active)
 
