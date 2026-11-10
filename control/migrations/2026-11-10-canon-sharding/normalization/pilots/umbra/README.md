@@ -7,6 +7,7 @@ This pilot is the first human-readable, fact-level candidate consolidation, rath
 - [Portrayal draft](PERSONA_DRAFT.md)
 - [Relationship draft](RELATIONSHIP_DRAFT.md)
 - [20 candidate claims with 44 exact source anchors](claims.json)
+- [Historical transition review](HISTORY_REVIEW.md) and [machine history/coverage record](HISTORY_TRANSITIONS.json): 10 scoped historical changes, 25 anchors, and all 76 Umbra-mentioned source sections indexed
 
 ## Source authority
 
@@ -27,4 +28,4 @@ The validator checks pinned Git blob IDs, source paths confined to ASCENDANT, Un
 
 The drafts cover twenty high-priority current/status, identity, relationship, boundaries, equipment and professional claims. They are **not** a complete extraction of the dozens of scattered Umbra mentions, nor a full adjudication of every historical `ALT-SYNC` record. The existing candidate ownership map still marks 116 multi-topic sections for review.
 
-The next stage should map each older conflicting statement to a precise disposition (still current, historical/superseded, uncertain, open, or pending), compare any new `main` changes and only then consider an authority manifest cutover with synchronisation tooling changes.
+The next stage must continue reviewing all historically relevant passages individually: **only specific fact transitions** have provisional dispositions, and all 76 matched source sections still require full reconciliation. Compare any newer `main` changes before an eventual authority cutover.

@@ -1,0 +1,1445 @@
+{
+  "schema": 1,
+  "kind": "NON_AUTHORITY_UMBRA_HISTORY_REVIEW",
+  "canon": "ASCENDANT",
+  "authority_mode": "preview_only",
+  "source_ref": "4412a97cf007a5c089df8dc1c513ec11ed7a2884",
+  "status": "claim_level_review_only_not_promoted",
+  "sources": {
+    "bible": {
+      "path": "canons/ASCENDANT/01_Character_Bible.md",
+      "blob_sha": "369652f15c1378023b76f5095cab236a11a97ce9"
+    },
+    "relationships": {
+      "path": "canons/ASCENDANT/03_Relationship_Map.md",
+      "blob_sha": "2c3d9d2093b9d36f99a15538f27164f8eec00414"
+    },
+    "state": {
+      "path": "canons/ASCENDANT/00_CURRENT_STATE.md",
+      "blob_sha": "e0effc18008a75078adf497d9790133c1b30a17c"
+    }
+  },
+  "original_route_manifests": {
+    "character_bible": "control/migrations/2026-11-10-canon-sharding/character_bible_preview/manifest.json",
+    "relationship_map": "control/migrations/2026-11-10-canon-sharding/relationship_map_preview/manifest.json"
+  },
+  "route_index_paths": {
+    "character_bible": "control/migrations/2026-11-10-canon-sharding/subject_routes/character_bible.json",
+    "relationship_map": "control/migrations/2026-11-10-canon-sharding/subject_routes/relationship_map.json"
+  },
+  "transitions": [
+    {
+      "id": "REL-001",
+      "title": "Relationship status progression",
+      "disposition": "status_supersession",
+      "scope": "claim_only_not_whole_source_section",
+      "provisional_interpretation": "The 11 October non-partner statement describes its date only. By 17 October the couple were mutually acknowledged partners; on 9 November they became engaged, not married. Preserve all three events.",
+      "related_claim_ids": [
+        "UMB-003",
+        "UMB-009"
+      ],
+      "requires_review_before_activation": true,
+      "evidence": [
+        {
+          "source_key": "relationships",
+          "section_id": "relationship_map-section-036",
+          "source_start_char": 110062,
+          "source_end_char": 110130,
+          "exact_text": "They are **not** established romantic partners/girlfriend-boyfriend."
+        },
+        {
+          "source_key": "relationships",
+          "section_id": "relationship_map-section-040",
+          "source_start_char": 117577,
+          "source_end_char": 117643,
+          "exact_text": "**Status:** explicit boyfriend/girlfriend and reciprocal partners."
+        },
+        {
+          "source_key": "relationships",
+          "section_id": "relationship_map-section-077",
+          "source_start_char": 189665,
+          "source_end_char": 189716,
+          "exact_text": "**Current status: fiancés (engaged), NOT married.**"
+        }
+      ]
+    },
+    {
+      "id": "REL-002",
+      "title": "Ring after accepted proposal",
+      "disposition": "later_addition_not_retroactive",
+      "scope": "claim_only_not_whole_source_section",
+      "provisional_interpretation": "No ring was established at the moment of the accepted proposal. One was subsequently crafted; the Realm corridor remained untested. Earlier wording stays valid for its moment.",
+      "related_claim_ids": [
+        "UMB-003",
+        "UMB-006"
+      ],
+      "requires_review_before_activation": true,
+      "evidence": [
+        {
+          "source_key": "bible",
+          "section_id": "character_bible-section-071",
+          "source_start_char": 293732,
+          "source_end_char": 293828,
+          "exact_text": "No ring, ceremony, wedding date, Court announcement or new System/bond mechanics is established."
+        },
+        {
+          "source_key": "relationships",
+          "section_id": "relationship_map-section-079",
+          "source_start_char": 194219,
+          "source_end_char": 194303,
+          "exact_text": "**Ring:** Phill made it on the spot from crystallised intent and [Shadowed Assembly]"
+        },
+        {
+          "source_key": "relationships",
+          "section_id": "relationship_map-section-080",
+          "source_start_char": 197945,
+          "source_end_char": 198009,
+          "exact_text": "Her ring can open a corridor from her Realm to Phill (untested)."
+        }
+      ]
+    },
+    {
+      "id": "REL-003",
+      "title": "Engagement disclosure progression",
+      "disposition": "state_advancement",
+      "scope": "claim_only_not_whole_source_section",
+      "provisional_interpretation": "Initial partner-in-person disclosure plan advanced to Mira told and later Eve told. At the saved endpoint Art, Artemis and Novi remained untold. Do not treat private news as general knowledge.",
+      "related_claim_ids": [
+        "UMB-019"
+      ],
+      "requires_review_before_activation": true,
+      "evidence": [
+        {
+          "source_key": "relationships",
+          "section_id": "relationship_map-section-079",
+          "source_start_char": 194782,
+          "source_end_char": 194877,
+          "exact_text": "**Telling the others:** privately and in person, together where possible; partners before Novi."
+        },
+        {
+          "source_key": "relationships",
+          "section_id": "relationship_map-section-079",
+          "source_start_char": 195827,
+          "source_end_char": 195893,
+          "exact_text": "**Phill & Mira:** told in person on 9 Nov, the first partner told."
+        },
+        {
+          "source_key": "relationships",
+          "section_id": "relationship_map-section-080",
+          "source_start_char": 198012,
+          "source_end_char": 198088,
+          "exact_text": "**Phill ↔ Eve:** told of the engagement; she remains his girlfriend and mate"
+        },
+        {
+          "source_key": "relationships",
+          "section_id": "relationship_map-section-080",
+          "source_start_char": 198795,
+          "source_end_char": 198857,
+          "exact_text": "**Still to be told of the engagement:** Art, Artemis and Novi."
+        }
+      ]
+    },
+    {
+      "id": "REL-004",
+      "title": "Combat-memory seal changed over time",
+      "disposition": "state_advancement",
+      "scope": "claim_only_not_whole_source_section",
+      "provisional_interpretation": "The October unsealing event really happened; it does not override a later reinstated Academy restriction on 8 November. The restriction does not erase the relationship or create a new person.",
+      "related_claim_ids": [
+        "UMB-007",
+        "UMB-008"
+      ],
+      "requires_review_before_activation": true,
+      "evidence": [
+        {
+          "source_key": "relationships",
+          "section_id": "relationship_map-section-054",
+          "source_start_char": 165053,
+          "source_end_char": 165078,
+          "exact_text": "**Memory seal released.**"
+        },
+        {
+          "source_key": "state",
+          "section_id": null,
+          "source_start_char": 7986,
+          "source_end_char": 8083,
+          "exact_text": "**On the morning of 8 Nov he reinstated his Academy block on his combat experience and instinct**"
+        }
+      ]
+    },
+    {
+      "id": "REL-005",
+      "title": "Shadow Adviser scope",
+      "disposition": "bounded_professional_role",
+      "scope": "claim_only_not_whole_source_section",
+      "provisional_interpretation": "The personal advisory arrangement progressed into a recognised designation, not command authority or unrestricted official access. Court operational terms are distinct.",
+      "related_claim_ids": [
+        "UMB-016",
+        "UMB-020"
+      ],
+      "requires_review_before_activation": true,
+      "evidence": [
+        {
+          "source_key": "relationships",
+          "section_id": "relationship_map-section-049",
+          "source_start_char": 156754,
+          "source_end_char": 156802,
+          "exact_text": "a **personal appointment as her Shadow Adviser**"
+        },
+        {
+          "source_key": "relationships",
+          "section_id": "relationship_map-section-056",
+          "source_start_char": 171386,
+          "source_end_char": 171480,
+          "exact_text": "the Shadow Adviser arrangement is a personal designation (not an office): no command authority"
+        }
+      ]
+    },
+    {
+      "id": "REL-006",
+      "title": "Conditional Chosen possibility",
+      "disposition": "unchanged_conditional",
+      "scope": "claim_only_not_whole_source_section",
+      "provisional_interpretation": "The conditional discussion did not turn into a Chosen offer, Blessing, or acceptance. Do not present the conditional as a scheduled or guaranteed advancement.",
+      "related_claim_ids": [
+        "UMB-015"
+      ],
+      "requires_review_before_activation": true,
+      "evidence": [
+        {
+          "source_key": "relationships",
+          "section_id": "relationship_map-section-036",
+          "source_start_char": 111378,
+          "source_end_char": 111415,
+          "exact_text": "Umbra currently has no divine Chosen."
+        },
+        {
+          "source_key": "bible",
+          "section_id": "character_bible-section-042",
+          "source_start_char": 246398,
+          "source_end_char": 246469,
+          "exact_text": "No offer, acceptance, Blessing or Chosen relationship currently exists."
+        }
+      ]
+    },
+    {
+      "id": "REL-007",
+      "title": "Novi becomes independent",
+      "disposition": "personhood_transition",
+      "scope": "claim_only_not_whole_source_section",
+      "provisional_interpretation": "Novi started as an Umbra-derived novice perspective and later became independently stable by her own choice. The earlier shared-person model no longer permits automatic identity or knowledge-sharing conclusions.",
+      "related_claim_ids": [
+        "UMB-017"
+      ],
+      "requires_review_before_activation": true,
+      "evidence": [
+        {
+          "source_key": "bible",
+          "section_id": "character_bible-section-046",
+          "source_start_char": 257316,
+          "source_end_char": 257420,
+          "exact_text": "**Novi** began as the conversational label for Umbra's consensually created novice cognitive perspective"
+        },
+        {
+          "source_key": "bible",
+          "section_id": "character_bible-section-047",
+          "source_start_char": 258407,
+          "source_end_char": 258472,
+          "exact_text": "Novi is now an independently stable person in the physical world."
+        },
+        {
+          "source_key": "bible",
+          "section_id": "character_bible-section-047",
+          "source_start_char": 258919,
+          "source_end_char": 258980,
+          "exact_text": "Novi chose adoption and calls Phill **Dad** and Umbra **Mum**"
+        }
+      ]
+    },
+    {
+      "id": "REL-008",
+      "title": "Operational Review Associate remains conditional",
+      "disposition": "proposal_progress",
+      "scope": "claim_only_not_whole_source_section",
+      "provisional_interpretation": "A proposed three-month trial progressed to approval in principle with terms to be drafted. Do not infer final signed terms, unrestricted Court access, or an unconditional appointment.",
+      "related_claim_ids": [
+        "UMB-016",
+        "UMB-020"
+      ],
+      "requires_review_before_activation": true,
+      "evidence": [
+        {
+          "source_key": "relationships",
+          "section_id": "relationship_map-section-053",
+          "source_start_char": 163613,
+          "source_end_char": 163700,
+          "exact_text": "The interview produced a proposed **three-month trial as Operational Review Associate**"
+        },
+        {
+          "source_key": "relationships",
+          "section_id": "relationship_map-section-056",
+          "source_start_char": 171239,
+          "source_end_char": 171329,
+          "exact_text": "The Operational Review Associate trial was approved in principle, with terms to be drafted"
+        }
+      ]
+    },
+    {
+      "id": "REL-009",
+      "title": "Future children not a decided commitment",
+      "disposition": "unchanged_conditional",
+      "scope": "claim_only_not_whole_source_section",
+      "provisional_interpretation": "The Shadow Realm future-home vision was unplanned, not a settled forecast or a mutual decision to have children; both must genuinely want that outcome.",
+      "related_claim_ids": [
+        "UMB-005"
+      ],
+      "requires_review_before_activation": true,
+      "evidence": [
+        {
+          "source_key": "bible",
+          "section_id": "character_bible-section-074",
+          "source_start_char": 299199,
+          "source_end_char": 299254,
+          "exact_text": "Shadow visions of a future home appeared **unplanned**."
+        },
+        {
+          "source_key": "relationships",
+          "section_id": "relationship_map-section-080",
+          "source_start_char": 197864,
+          "source_end_char": 197944,
+          "exact_text": "Shared stance on children: only if both truly want them, and nothing is decided."
+        }
+      ]
+    },
+    {
+      "id": "REL-010",
+      "title": "Independence and other partners endure engagement",
+      "disposition": "continuity_invariant",
+      "scope": "claim_only_not_whole_source_section",
+      "provisional_interpretation": "The identity/agency safeguard and Umbra's later explicit stance agree: engagement is not a hierarchy and does not cancel other bonds or her independent Court leadership.",
+      "related_claim_ids": [
+        "UMB-010",
+        "UMB-011"
+      ],
+      "requires_review_before_activation": true,
+      "evidence": [
+        {
+          "source_key": "bible",
+          "section_id": "character_bible-section-002",
+          "source_start_char": 2367,
+          "source_end_char": 2487,
+          "exact_text": "Every character retains their established personality, initiative, interests, history, boundaries and specific knowledge"
+        },
+        {
+          "source_key": "relationships",
+          "section_id": "relationship_map-section-079",
+          "source_start_char": 194485,
+          "source_end_char": 194609,
+          "exact_text": "she is comfortable with Phill continuing to love and be with **Mira, Art, Artemis and Eve while engaged and after marriage**"
+        }
+      ]
+    }
+  ],
+  "coverage": [
+    {
+      "domain": "character_bible",
+      "source_section_id": "character_bible-section-001",
+      "source_start_char": 107,
+      "source_end_char": 1921,
+      "heading": "## Primal Hunter deep time, divine manifestations and quartermaster portrayal — owner correction, 5 November 2026",
+      "preview_part_indices": [
+        0
+      ],
+      "literal_umbra_mentions": 1,
+      "transition_ids": [],
+      "full_section_reconciliation": "still_pending",
+      "scope_note": "Indexed Umbra mention only; may be incidental or historical."
+    },
+    {
+      "domain": "character_bible",
+      "source_section_id": "character_bible-section-002",
+      "source_start_char": 1921,
+      "source_end_char": 4216,
+      "heading": "## Cross-character portrayal and relationship continuity safeguard (current; applies to all relationships)",
+      "preview_part_indices": [
+        0
+      ],
+      "literal_umbra_mentions": 6,
+      "transition_ids": [
+        "REL-010"
+      ],
+      "full_section_reconciliation": "still_pending",
+      "scope_note": "Only cited individual facts evaluated; mixed-topic section not closed."
+    },
+    {
+      "domain": "character_bible",
+      "source_section_id": "character_bible-section-003",
+      "source_start_char": 4216,
+      "source_end_char": 12390,
+      "heading": "## ASCENDANT Academy first instruction day — ALT-SYNC-20261022-033",
+      "preview_part_indices": [
+        0
+      ],
+      "literal_umbra_mentions": 14,
+      "transition_ids": [],
+      "full_section_reconciliation": "still_pending",
+      "scope_note": "Indexed Umbra mention only; may be incidental or historical."
+    },
+    {
+      "domain": "character_bible",
+      "source_section_id": "character_bible-section-004",
+      "source_start_char": 12390,
+      "source_end_char": 16022,
+      "heading": "## ASCENDANT Current Living-State Update — ALT-SYNC-20261022-030 (index discoveries)",
+      "preview_part_indices": [
+        1
+      ],
+      "literal_umbra_mentions": 8,
+      "transition_ids": [],
+      "full_section_reconciliation": "still_pending",
+      "scope_note": "Indexed Umbra mention only; may be incidental or historical."
+    },
+    {
+      "domain": "character_bible",
+      "source_section_id": "character_bible-section-005",
+      "source_start_char": 16022,
+      "source_end_char": 16808,
+      "heading": "## ASCENDANT Current Living-State Update — ALT-SYNC-20261022-032 (CP023, owner-confirmed)",
+      "preview_part_indices": [
+        1
+      ],
+      "literal_umbra_mentions": 1,
+      "transition_ids": [],
+      "full_section_reconciliation": "still_pending",
+      "scope_note": "Indexed Umbra mention only; may be incidental or historical."
+    },
+    {
+      "domain": "character_bible",
+      "source_section_id": "character_bible-section-006",
+      "source_start_char": 16808,
+      "source_end_char": 18187,
+      "heading": "## ASCENDANT Current Living-State Update — ALT-SYNC-20261022-031 (Academy)",
+      "preview_part_indices": [
+        1
+      ],
+      "literal_umbra_mentions": 3,
+      "transition_ids": [],
+      "full_section_reconciliation": "still_pending",
+      "scope_note": "Indexed Umbra mention only; may be incidental or historical."
+    },
+    {
+      "domain": "character_bible",
+      "source_section_id": "character_bible-section-007",
+      "source_start_char": 18187,
+      "source_end_char": 29153,
+      "heading": "## ASCENDANT Current Living-State Update — ALT-SYNC-20261020-025 (index discoveries)",
+      "preview_part_indices": [
+        2
+      ],
+      "literal_umbra_mentions": 17,
+      "transition_ids": [],
+      "full_section_reconciliation": "still_pending",
+      "scope_note": "Indexed Umbra mention only; may be incidental or historical."
+    },
+    {
+      "domain": "character_bible",
+      "source_section_id": "character_bible-section-008",
+      "source_start_char": 29153,
+      "source_end_char": 31540,
+      "heading": "## ASCENDANT Current Living-State Update — ALT-SYNC-20261020-024",
+      "preview_part_indices": [
+        2
+      ],
+      "literal_umbra_mentions": 3,
+      "transition_ids": [],
+      "full_section_reconciliation": "still_pending",
+      "scope_note": "Indexed Umbra mention only; may be incidental or historical."
+    },
+    {
+      "domain": "character_bible",
+      "source_section_id": "character_bible-section-009",
+      "source_start_char": 31540,
+      "source_end_char": 38417,
+      "heading": "## ASCENDANT Current Living-State Update — ALT-SYNC-20261017-017",
+      "preview_part_indices": [
+        3
+      ],
+      "literal_umbra_mentions": 5,
+      "transition_ids": [],
+      "full_section_reconciliation": "still_pending",
+      "scope_note": "Indexed Umbra mention only; may be incidental or historical."
+    },
+    {
+      "domain": "character_bible",
+      "source_section_id": "character_bible-section-018",
+      "source_start_char": 136686,
+      "source_end_char": 143338,
+      "heading": "## Morenaga / Manynaga (the two Minagas)",
+      "preview_part_indices": [
+        15
+      ],
+      "literal_umbra_mentions": 1,
+      "transition_ids": [],
+      "full_section_reconciliation": "still_pending",
+      "scope_note": "Indexed Umbra mention only; may be incidental or historical."
+    },
+    {
+      "domain": "character_bible",
+      "source_section_id": "character_bible-section-027",
+      "source_start_char": 190287,
+      "source_end_char": 197617,
+      "heading": "## Minor Characters",
+      "preview_part_indices": [
+        24
+      ],
+      "literal_umbra_mentions": 2,
+      "transition_ids": [],
+      "full_section_reconciliation": "still_pending",
+      "scope_note": "Indexed Umbra mention only; may be incidental or historical."
+    },
+    {
+      "domain": "character_bible",
+      "source_section_id": "character_bible-section-042",
+      "source_start_char": 243648,
+      "source_end_char": 246922,
+      "heading": "## Umbra / Mistress of Shadows — current ASCENDANT portrayal",
+      "preview_part_indices": [
+        30
+      ],
+      "literal_umbra_mentions": 10,
+      "transition_ids": [
+        "REL-006"
+      ],
+      "full_section_reconciliation": "still_pending",
+      "scope_note": "Only cited individual facts evaluated; mixed-topic section not closed."
+    },
+    {
+      "domain": "character_bible",
+      "source_section_id": "character_bible-section-043",
+      "source_start_char": 246922,
+      "source_end_char": 247959,
+      "heading": "## Caleb Thayne — current ASCENDANT portrayal",
+      "preview_part_indices": [
+        31
+      ],
+      "literal_umbra_mentions": 1,
+      "transition_ids": [],
+      "full_section_reconciliation": "still_pending",
+      "scope_note": "Indexed Umbra mention only; may be incidental or historical."
+    },
+    {
+      "domain": "character_bible",
+      "source_section_id": "character_bible-section-045",
+      "source_start_char": 250653,
+      "source_end_char": 255583,
+      "heading": "## ASCENDANT Currentization — ALT-SYNC-20261017-016",
+      "preview_part_indices": [
+        32
+      ],
+      "literal_umbra_mentions": 17,
+      "transition_ids": [],
+      "full_section_reconciliation": "still_pending",
+      "scope_note": "Indexed Umbra mention only; may be incidental or historical."
+    },
+    {
+      "domain": "character_bible",
+      "source_section_id": "character_bible-section-046",
+      "source_start_char": 255583,
+      "source_end_char": 258286,
+      "heading": "## ASCENDANT Current Character Update — ALT-SYNC-20261018-019",
+      "preview_part_indices": [
+        32
+      ],
+      "literal_umbra_mentions": 12,
+      "transition_ids": [
+        "REL-007"
+      ],
+      "full_section_reconciliation": "still_pending",
+      "scope_note": "Only cited individual facts evaluated; mixed-topic section not closed."
+    },
+    {
+      "domain": "character_bible",
+      "source_section_id": "character_bible-section-047",
+      "source_start_char": 258286,
+      "source_end_char": 260274,
+      "heading": "## ASCENDANT currentization — ALT-SYNC-20261018-020 (CP022)",
+      "preview_part_indices": [
+        32
+      ],
+      "literal_umbra_mentions": 4,
+      "transition_ids": [
+        "REL-007"
+      ],
+      "full_section_reconciliation": "still_pending",
+      "scope_note": "Only cited individual facts evaluated; mixed-topic section not closed."
+    },
+    {
+      "domain": "character_bible",
+      "source_section_id": "character_bible-section-048",
+      "source_start_char": 260274,
+      "source_end_char": 260958,
+      "heading": "## ASCENDANT bounded discovery — ALT-SYNC-20261025-034",
+      "preview_part_indices": [
+        32
+      ],
+      "literal_umbra_mentions": 2,
+      "transition_ids": [],
+      "full_section_reconciliation": "still_pending",
+      "scope_note": "Indexed Umbra mention only; may be incidental or historical."
+    },
+    {
+      "domain": "character_bible",
+      "source_section_id": "character_bible-section-050",
+      "source_start_char": 261749,
+      "source_end_char": 262867,
+      "heading": "## ASCENDANT bounded discovery — ALT-SYNC-20261025-039",
+      "preview_part_indices": [
+        32
+      ],
+      "literal_umbra_mentions": 3,
+      "transition_ids": [],
+      "full_section_reconciliation": "still_pending",
+      "scope_note": "Indexed Umbra mention only; may be incidental or historical."
+    },
+    {
+      "domain": "character_bible",
+      "source_section_id": "character_bible-section-051",
+      "source_start_char": 262867,
+      "source_end_char": 263580,
+      "heading": "## ASCENDANT bounded discovery — ALT-SYNC-20261025-040",
+      "preview_part_indices": [
+        32
+      ],
+      "literal_umbra_mentions": 1,
+      "transition_ids": [],
+      "full_section_reconciliation": "still_pending",
+      "scope_note": "Indexed Umbra mention only; may be incidental or historical."
+    },
+    {
+      "domain": "character_bible",
+      "source_section_id": "character_bible-section-052",
+      "source_start_char": 263580,
+      "source_end_char": 264318,
+      "heading": "## ASCENDANT bounded discovery — ALT-SYNC-20261027-042",
+      "preview_part_indices": [
+        33
+      ],
+      "literal_umbra_mentions": 1,
+      "transition_ids": [],
+      "full_section_reconciliation": "still_pending",
+      "scope_note": "Indexed Umbra mention only; may be incidental or historical."
+    },
+    {
+      "domain": "character_bible",
+      "source_section_id": "character_bible-section-053",
+      "source_start_char": 264318,
+      "source_end_char": 265500,
+      "heading": "## ASCENDANT bounded discovery — ALT-SYNC-20261027-046",
+      "preview_part_indices": [
+        33
+      ],
+      "literal_umbra_mentions": 3,
+      "transition_ids": [],
+      "full_section_reconciliation": "still_pending",
+      "scope_note": "Indexed Umbra mention only; may be incidental or historical."
+    },
+    {
+      "domain": "character_bible",
+      "source_section_id": "character_bible-section-055",
+      "source_start_char": 265792,
+      "source_end_char": 268993,
+      "heading": "## The night of the Court day and the next morning — Sable and the Academy (ALT-SYNC-20261029-056)",
+      "preview_part_indices": [
+        35
+      ],
+      "literal_umbra_mentions": 6,
+      "transition_ids": [],
+      "full_section_reconciliation": "still_pending",
+      "scope_note": "Indexed Umbra mention only; may be incidental or historical."
+    },
+    {
+      "domain": "character_bible",
+      "source_section_id": "character_bible-section-056",
+      "source_start_char": 268993,
+      "source_end_char": 270899,
+      "heading": "## 29/30 October — Response to Compromise, the changed restriction, the brothers (ALT-SYNC-20261030-059)",
+      "preview_part_indices": [
+        35
+      ],
+      "literal_umbra_mentions": 2,
+      "transition_ids": [],
+      "full_section_reconciliation": "still_pending",
+      "scope_note": "Indexed Umbra mention only; may be incidental or historical."
+    },
+    {
+      "domain": "character_bible",
+      "source_section_id": "character_bible-section-057",
+      "source_start_char": 270899,
+      "source_end_char": 272297,
+      "heading": "## 30 October night — Cheat, poker, backstory and Arthur (ALT-SYNC-20261030-060)",
+      "preview_part_indices": [
+        35
+      ],
+      "literal_umbra_mentions": 3,
+      "transition_ids": [],
+      "full_section_reconciliation": "still_pending",
+      "scope_note": "Indexed Umbra mention only; may be incidental or historical."
+    },
+    {
+      "domain": "character_bible",
+      "source_section_id": "character_bible-section-058",
+      "source_start_char": 272297,
+      "source_end_char": 273259,
+      "heading": "## 30/31 October late night — Eve, the Court partnership, poker bounty (ALT-SYNC-20261031-061)",
+      "preview_part_indices": [
+        35
+      ],
+      "literal_umbra_mentions": 1,
+      "transition_ids": [],
+      "full_section_reconciliation": "still_pending",
+      "scope_note": "Indexed Umbra mention only; may be incidental or historical."
+    },
+    {
+      "domain": "character_bible",
+      "source_section_id": "character_bible-section-059",
+      "source_start_char": 273259,
+      "source_end_char": 274346,
+      "heading": "## 31 October / 1 November — dare game, simulations, Kobayashi Maru (ALT-SYNC-20261101-062)",
+      "preview_part_indices": [
+        35
+      ],
+      "literal_umbra_mentions": 3,
+      "transition_ids": [],
+      "full_section_reconciliation": "still_pending",
+      "scope_note": "Indexed Umbra mention only; may be incidental or historical."
+    },
+    {
+      "domain": "character_bible",
+      "source_section_id": "character_bible-section-060",
+      "source_start_char": 274346,
+      "source_end_char": 275602,
+      "heading": "## 1 November — the Aegis, title, Interface Without Assimilation (ALT-SYNC-20261101-063)",
+      "preview_part_indices": [
+        35
+      ],
+      "literal_umbra_mentions": 2,
+      "transition_ids": [],
+      "full_section_reconciliation": "still_pending",
+      "scope_note": "Indexed Umbra mention only; may be incidental or historical."
+    },
+    {
+      "domain": "character_bible",
+      "source_section_id": "character_bible-section-061",
+      "source_start_char": 275602,
+      "source_end_char": 278533,
+      "heading": "## 2 November — soul-space dare game and obstacle course (ALT-SYNC-20261102-076)",
+      "preview_part_indices": [
+        35
+      ],
+      "literal_umbra_mentions": 2,
+      "transition_ids": [],
+      "full_section_reconciliation": "still_pending",
+      "scope_note": "Indexed Umbra mention only; may be incidental or historical."
+    },
+    {
+      "domain": "character_bible",
+      "source_section_id": "character_bible-section-062",
+      "source_start_char": 278533,
+      "source_end_char": 280623,
+      "heading": "## 2 November (late) — the rotating obstacle course, Art and Umbra (ALT-SYNC-20261102-081)",
+      "preview_part_indices": [
+        35
+      ],
+      "literal_umbra_mentions": 5,
+      "transition_ids": [],
+      "full_section_reconciliation": "still_pending",
+      "scope_note": "Indexed Umbra mention only; may be incidental or historical."
+    },
+    {
+      "domain": "character_bible",
+      "source_section_id": "character_bible-section-064",
+      "source_start_char": 281286,
+      "source_end_char": 282843,
+      "heading": "## Currentization — ALT-SYNC-20261103-085 — Art at the Academy as Nessa (owner ruling, `ALT-SYNC-20261103-085`)",
+      "preview_part_indices": [
+        36
+      ],
+      "literal_umbra_mentions": 2,
+      "transition_ids": [],
+      "full_section_reconciliation": "still_pending",
+      "scope_note": "Indexed Umbra mention only; may be incidental or historical."
+    },
+    {
+      "domain": "character_bible",
+      "source_section_id": "character_bible-section-065",
+      "source_start_char": 282843,
+      "source_end_char": 285318,
+      "heading": "## Academy lesson day — ALT-SYNC-20261104-089",
+      "preview_part_indices": [
+        36
+      ],
+      "literal_umbra_mentions": 1,
+      "transition_ids": [],
+      "full_section_reconciliation": "still_pending",
+      "scope_note": "Indexed Umbra mention only; may be incidental or historical."
+    },
+    {
+      "domain": "character_bible",
+      "source_section_id": "character_bible-section-066",
+      "source_start_char": 285318,
+      "source_end_char": 286948,
+      "heading": "## Odyssey Suit testing and Varun's tea — ALT-SYNC-20261105-094",
+      "preview_part_indices": [
+        36
+      ],
+      "literal_umbra_mentions": 3,
+      "transition_ids": [],
+      "full_section_reconciliation": "still_pending",
+      "scope_note": "Indexed Umbra mention only; may be incidental or historical."
+    },
+    {
+      "domain": "character_bible",
+      "source_section_id": "character_bible-section-068",
+      "source_start_char": 288826,
+      "source_end_char": 290515,
+      "heading": "## Pastries, Shadow Realm, Professor Duck — ALT-SYNC-20261107-098",
+      "preview_part_indices": [
+        36
+      ],
+      "literal_umbra_mentions": 3,
+      "transition_ids": [],
+      "full_section_reconciliation": "still_pending",
+      "scope_note": "Indexed Umbra mention only; may be incidental or historical."
+    },
+    {
+      "domain": "character_bible",
+      "source_section_id": "character_bible-section-069",
+      "source_start_char": 290515,
+      "source_end_char": 292030,
+      "heading": "## 8 November — ALT-SYNC-20261108-099",
+      "preview_part_indices": [
+        36
+      ],
+      "literal_umbra_mentions": 1,
+      "transition_ids": [],
+      "full_section_reconciliation": "still_pending",
+      "scope_note": "Indexed Umbra mention only; may be incidental or historical."
+    },
+    {
+      "domain": "character_bible",
+      "source_section_id": "character_bible-section-070",
+      "source_start_char": 292030,
+      "source_end_char": 293159,
+      "heading": "## 9 November sync — ALT-SYNC-20261109-101 (sources `TX-ASC-20261108-023`/`-024` and `TX-ASC-20261109-004`/`-005`, callbacks 174–175)",
+      "preview_part_indices": [
+        36
+      ],
+      "literal_umbra_mentions": 2,
+      "transition_ids": [],
+      "full_section_reconciliation": "still_pending",
+      "scope_note": "Indexed Umbra mention only; may be incidental or historical."
+    },
+    {
+      "domain": "character_bible",
+      "source_section_id": "character_bible-section-071",
+      "source_start_char": 293159,
+      "source_end_char": 295474,
+      "heading": "## 9 November — engagement and private knowledge (ALT-SYNC-20261109-102; `TX-ASC-20261109-006`–`-009`, callbacks 176–177)",
+      "preview_part_indices": [
+        36
+      ],
+      "literal_umbra_mentions": 7,
+      "transition_ids": [
+        "REL-002"
+      ],
+      "full_section_reconciliation": "still_pending",
+      "scope_note": "Only cited individual facts evaluated; mixed-topic section not closed."
+    },
+    {
+      "domain": "character_bible",
+      "source_section_id": "character_bible-section-072",
+      "source_start_char": 295474,
+      "source_end_char": 297005,
+      "heading": "## 9 November — engagement toast and brotherhood announcement (ALT-SYNC-20261109-103)",
+      "preview_part_indices": [
+        36
+      ],
+      "literal_umbra_mentions": 2,
+      "transition_ids": [],
+      "full_section_reconciliation": "still_pending",
+      "scope_note": "Indexed Umbra mention only; may be incidental or historical."
+    },
+    {
+      "domain": "character_bible",
+      "source_section_id": "character_bible-section-073",
+      "source_start_char": 297005,
+      "source_end_char": 298881,
+      "heading": "## 9 November afternoon — ALT-SYNC-20261109-104 (sources `TX-ASC-20261109-011`–`-015`, callbacks 179–181)",
+      "preview_part_indices": [
+        37
+      ],
+      "literal_umbra_mentions": 1,
+      "transition_ids": [],
+      "full_section_reconciliation": "still_pending",
+      "scope_note": "Indexed Umbra mention only; may be incidental or historical."
+    },
+    {
+      "domain": "character_bible",
+      "source_section_id": "character_bible-section-074",
+      "source_start_char": 298881,
+      "source_end_char": 301777,
+      "heading": "## 9–10 November — ALT-SYNC-20261110-105 (sources `TX-ASC-20261110-001`–`-005`, callbacks 182–186)",
+      "preview_part_indices": [
+        37
+      ],
+      "literal_umbra_mentions": 3,
+      "transition_ids": [
+        "REL-009"
+      ],
+      "full_section_reconciliation": "still_pending",
+      "scope_note": "Only cited individual facts evaluated; mixed-topic section not closed."
+    },
+    {
+      "domain": "relationship_map",
+      "source_section_id": "relationship_map-section-001",
+      "source_start_char": 2276,
+      "source_end_char": 5454,
+      "heading": "## CURRENT RELATIONSHIP INTERPRETATION AND IDENTITY LOCK — applies to every bond",
+      "preview_part_indices": [
+        1
+      ],
+      "literal_umbra_mentions": 7,
+      "transition_ids": [],
+      "full_section_reconciliation": "still_pending",
+      "scope_note": "Indexed Umbra mention only; may be incidental or historical."
+    },
+    {
+      "domain": "relationship_map",
+      "source_section_id": "relationship_map-section-036",
+      "source_start_char": 109697,
+      "source_end_char": 112372,
+      "heading": "## ASCENDANT Current Relationship Update — ALT-SYNC-20261011-010",
+      "preview_part_indices": [
+        24
+      ],
+      "literal_umbra_mentions": 10,
+      "transition_ids": [
+        "REL-001",
+        "REL-006"
+      ],
+      "full_section_reconciliation": "still_pending",
+      "scope_note": "Only cited individual facts evaluated; mixed-topic section not closed."
+    },
+    {
+      "domain": "relationship_map",
+      "source_section_id": "relationship_map-section-040",
+      "source_start_char": 117491,
+      "source_end_char": 120145,
+      "heading": "## ASCENDANT Relationship Currentization — ALT-SYNC-20261017-016",
+      "preview_part_indices": [
+        25
+      ],
+      "literal_umbra_mentions": 11,
+      "transition_ids": [
+        "REL-001"
+      ],
+      "full_section_reconciliation": "still_pending",
+      "scope_note": "Only cited individual facts evaluated; mixed-topic section not closed."
+    },
+    {
+      "domain": "relationship_map",
+      "source_section_id": "relationship_map-section-041",
+      "source_start_char": 120145,
+      "source_end_char": 121311,
+      "heading": "## Phill / Umbra — ALT-SYNC-20261017-017 current relationship note",
+      "preview_part_indices": [
+        25
+      ],
+      "literal_umbra_mentions": 5,
+      "transition_ids": [],
+      "full_section_reconciliation": "still_pending",
+      "scope_note": "Indexed Umbra mention only; may be incidental or historical."
+    },
+    {
+      "domain": "relationship_map",
+      "source_section_id": "relationship_map-section-042",
+      "source_start_char": 121311,
+      "source_end_char": 123669,
+      "heading": "## ASCENDANT Relationship Currentization — ALT-SYNC-20261018-019",
+      "preview_part_indices": [
+        25
+      ],
+      "literal_umbra_mentions": 10,
+      "transition_ids": [],
+      "full_section_reconciliation": "still_pending",
+      "scope_note": "Indexed Umbra mention only; may be incidental or historical."
+    },
+    {
+      "domain": "relationship_map",
+      "source_section_id": "relationship_map-section-043",
+      "source_start_char": 123669,
+      "source_end_char": 124809,
+      "heading": "## ASCENDANT family and introductions — ALT-SYNC-20261018-020",
+      "preview_part_indices": [
+        25
+      ],
+      "literal_umbra_mentions": 6,
+      "transition_ids": [],
+      "full_section_reconciliation": "still_pending",
+      "scope_note": "Indexed Umbra mention only; may be incidental or historical."
+    },
+    {
+      "domain": "relationship_map",
+      "source_section_id": "relationship_map-section-044",
+      "source_start_char": 124809,
+      "source_end_char": 125698,
+      "heading": "## ASCENDANT relationships — ALT-SYNC-20261020-024",
+      "preview_part_indices": [
+        25
+      ],
+      "literal_umbra_mentions": 3,
+      "transition_ids": [],
+      "full_section_reconciliation": "still_pending",
+      "scope_note": "Indexed Umbra mention only; may be incidental or historical."
+    },
+    {
+      "domain": "relationship_map",
+      "source_section_id": "relationship_map-section-045",
+      "source_start_char": 125698,
+      "source_end_char": 139581,
+      "heading": "## ASCENDANT index discoveries — ALT-SYNC-20261020-025",
+      "preview_part_indices": [
+        26
+      ],
+      "literal_umbra_mentions": 32,
+      "transition_ids": [],
+      "full_section_reconciliation": "still_pending",
+      "scope_note": "Indexed Umbra mention only; may be incidental or historical."
+    },
+    {
+      "domain": "relationship_map",
+      "source_section_id": "relationship_map-section-047",
+      "source_start_char": 140857,
+      "source_end_char": 141289,
+      "heading": "## ASCENDANT relationship updates — ALT-SYNC-20261022-032 (CP023, owner-confirmed)",
+      "preview_part_indices": [
+        26
+      ],
+      "literal_umbra_mentions": 1,
+      "transition_ids": [],
+      "full_section_reconciliation": "still_pending",
+      "scope_note": "Indexed Umbra mention only; may be incidental or historical."
+    },
+    {
+      "domain": "relationship_map",
+      "source_section_id": "relationship_map-section-048",
+      "source_start_char": 141289,
+      "source_end_char": 156602,
+      "heading": "## ASCENDANT Academy first instruction day — ALT-SYNC-20261022-033",
+      "preview_part_indices": [
+        27
+      ],
+      "literal_umbra_mentions": 56,
+      "transition_ids": [],
+      "full_section_reconciliation": "still_pending",
+      "scope_note": "Indexed Umbra mention only; may be incidental or historical."
+    },
+    {
+      "domain": "relationship_map",
+      "source_section_id": "relationship_map-section-049",
+      "source_start_char": 156602,
+      "source_end_char": 157898,
+      "heading": "## Umbra and Phill — Shadow Adviser arrangement (ALT-SYNC-20261025-036)",
+      "preview_part_indices": [
+        28
+      ],
+      "literal_umbra_mentions": 2,
+      "transition_ids": [
+        "REL-005"
+      ],
+      "full_section_reconciliation": "still_pending",
+      "scope_note": "Only cited individual facts evaluated; mixed-topic section not closed."
+    },
+    {
+      "domain": "relationship_map",
+      "source_section_id": "relationship_map-section-050",
+      "source_start_char": 157898,
+      "source_end_char": 159195,
+      "heading": "## Umbra and Phill — private Realm garden and Owlbra (ALT-SYNC-20261025-037)",
+      "preview_part_indices": [
+        29
+      ],
+      "literal_umbra_mentions": 7,
+      "transition_ids": [],
+      "full_section_reconciliation": "still_pending",
+      "scope_note": "Indexed Umbra mention only; may be incidental or historical."
+    },
+    {
+      "domain": "relationship_map",
+      "source_section_id": "relationship_map-section-051",
+      "source_start_char": 159195,
+      "source_end_char": 161114,
+      "heading": "## Umbra and Phill — shared Realm resonance and planned disclosure (ALT-SYNC-20261025-038)",
+      "preview_part_indices": [
+        30
+      ],
+      "literal_umbra_mentions": 6,
+      "transition_ids": [],
+      "full_section_reconciliation": "still_pending",
+      "scope_note": "Indexed Umbra mention only; may be incidental or historical."
+    },
+    {
+      "domain": "relationship_map",
+      "source_section_id": "relationship_map-section-052",
+      "source_start_char": 161114,
+      "source_end_char": 162938,
+      "heading": "## Umbra and Phill — Owlbra evenings, precognition and authority (ALT-SYNC-20261025-039)",
+      "preview_part_indices": [
+        31
+      ],
+      "literal_umbra_mentions": 6,
+      "transition_ids": [],
+      "full_section_reconciliation": "still_pending",
+      "scope_note": "Indexed Umbra mention only; may be incidental or historical."
+    },
+    {
+      "domain": "relationship_map",
+      "source_section_id": "relationship_map-section-053",
+      "source_start_char": 162938,
+      "source_end_char": 164941,
+      "heading": "## Umbra and Phill — Court interview, Operational Review Associate and senior meeting (ALT-SYNC-20261025-041)",
+      "preview_part_indices": [
+        32
+      ],
+      "literal_umbra_mentions": 8,
+      "transition_ids": [
+        "REL-008"
+      ],
+      "full_section_reconciliation": "still_pending",
+      "scope_note": "Only cited individual facts evaluated; mixed-topic section not closed."
+    },
+    {
+      "domain": "relationship_map",
+      "source_section_id": "relationship_map-section-054",
+      "source_start_char": 164941,
+      "source_end_char": 169075,
+      "heading": "## Umbra and Phill — memory release, first senior meeting, Arbiter and shared threads (ALT-SYNC-20261027-042)",
+      "preview_part_indices": [
+        33
+      ],
+      "literal_umbra_mentions": 13,
+      "transition_ids": [
+        "REL-004"
+      ],
+      "full_section_reconciliation": "still_pending",
+      "scope_note": "Only cited individual facts evaluated; mixed-topic section not closed."
+    },
+    {
+      "domain": "relationship_map",
+      "source_section_id": "relationship_map-section-055",
+      "source_start_char": 169075,
+      "source_end_char": 171102,
+      "heading": "## Umbra and Phill — second senior meeting, review process and Arbiter presentation (ALT-SYNC-20261027-045)",
+      "preview_part_indices": [
+        34
+      ],
+      "literal_umbra_mentions": 6,
+      "transition_ids": [],
+      "full_section_reconciliation": "still_pending",
+      "scope_note": "Indexed Umbra mention only; may be incidental or historical."
+    },
+    {
+      "domain": "relationship_map",
+      "source_section_id": "relationship_map-section-056",
+      "source_start_char": 171102,
+      "source_end_char": 174090,
+      "heading": "## Umbra and Phill — second meeting concluded, courtyard spar, Villy and the medical wing (ALT-SYNC-20261027-046)",
+      "preview_part_indices": [
+        35
+      ],
+      "literal_umbra_mentions": 9,
+      "transition_ids": [
+        "REL-005",
+        "REL-008"
+      ],
+      "full_section_reconciliation": "still_pending",
+      "scope_note": "Only cited individual facts evaluated; mixed-topic section not closed."
+    },
+    {
+      "domain": "relationship_map",
+      "source_section_id": "relationship_map-section-057",
+      "source_start_char": 174090,
+      "source_end_char": 175988,
+      "heading": "## Umbra, Phill and the Academy — last night to lunch (ALT-SYNC-20261029-056)",
+      "preview_part_indices": [
+        36
+      ],
+      "literal_umbra_mentions": 6,
+      "transition_ids": [],
+      "full_section_reconciliation": "still_pending",
+      "scope_note": "Indexed Umbra mention only; may be incidental or historical."
+    },
+    {
+      "domain": "relationship_map",
+      "source_section_id": "relationship_map-section-058",
+      "source_start_char": 175988,
+      "source_end_char": 176536,
+      "heading": "## Lunch end and Response to Compromise — ALT-SYNC-20261029-057",
+      "preview_part_indices": [
+        36
+      ],
+      "literal_umbra_mentions": 1,
+      "transition_ids": [],
+      "full_section_reconciliation": "still_pending",
+      "scope_note": "Indexed Umbra mention only; may be incidental or historical."
+    },
+    {
+      "domain": "relationship_map",
+      "source_section_id": "relationship_map-section-059",
+      "source_start_char": 176536,
+      "source_end_char": 177944,
+      "heading": "## 29/30 October afternoon and evening — the brothers, Umbra and the Academy (ALT-SYNC-20261030-059)",
+      "preview_part_indices": [
+        36
+      ],
+      "literal_umbra_mentions": 5,
+      "transition_ids": [],
+      "full_section_reconciliation": "still_pending",
+      "scope_note": "Indexed Umbra mention only; may be incidental or historical."
+    },
+    {
+      "domain": "relationship_map",
+      "source_section_id": "relationship_map-section-060",
+      "source_start_char": 177944,
+      "source_end_char": 178536,
+      "heading": "## Currentization — ALT-SYNC-20261030-060",
+      "preview_part_indices": [
+        36
+      ],
+      "literal_umbra_mentions": 1,
+      "transition_ids": [],
+      "full_section_reconciliation": "still_pending",
+      "scope_note": "Indexed Umbra mention only; may be incidental or historical."
+    },
+    {
+      "domain": "relationship_map",
+      "source_section_id": "relationship_map-section-062",
+      "source_start_char": 178980,
+      "source_end_char": 179370,
+      "heading": "## Currentization — ALT-SYNC-20261101-062",
+      "preview_part_indices": [
+        36
+      ],
+      "literal_umbra_mentions": 4,
+      "transition_ids": [],
+      "full_section_reconciliation": "still_pending",
+      "scope_note": "Indexed Umbra mention only; may be incidental or historical."
+    },
+    {
+      "domain": "relationship_map",
+      "source_section_id": "relationship_map-section-064",
+      "source_start_char": 179733,
+      "source_end_char": 180739,
+      "heading": "## Currentization — ALT-SYNC-20261102-076",
+      "preview_part_indices": [
+        36
+      ],
+      "literal_umbra_mentions": 5,
+      "transition_ids": [],
+      "full_section_reconciliation": "still_pending",
+      "scope_note": "Indexed Umbra mention only; may be incidental or historical."
+    },
+    {
+      "domain": "relationship_map",
+      "source_section_id": "relationship_map-section-066",
+      "source_start_char": 181060,
+      "source_end_char": 182167,
+      "heading": "## Currentization — ALT-SYNC-20261102-081",
+      "preview_part_indices": [
+        36
+      ],
+      "literal_umbra_mentions": 5,
+      "transition_ids": [],
+      "full_section_reconciliation": "still_pending",
+      "scope_note": "Indexed Umbra mention only; may be incidental or historical."
+    },
+    {
+      "domain": "relationship_map",
+      "source_section_id": "relationship_map-section-067",
+      "source_start_char": 182167,
+      "source_end_char": 182514,
+      "heading": "## Currentization — ALT-SYNC-20261102-082",
+      "preview_part_indices": [
+        36
+      ],
+      "literal_umbra_mentions": 1,
+      "transition_ids": [],
+      "full_section_reconciliation": "still_pending",
+      "scope_note": "Indexed Umbra mention only; may be incidental or historical."
+    },
+    {
+      "domain": "relationship_map",
+      "source_section_id": "relationship_map-section-069",
+      "source_start_char": 183005,
+      "source_end_char": 183814,
+      "heading": "## Currentization — ALT-SYNC-20261103-085 (owner ruling, `ALT-SYNC-20261103-085`)",
+      "preview_part_indices": [
+        36
+      ],
+      "literal_umbra_mentions": 1,
+      "transition_ids": [],
+      "full_section_reconciliation": "still_pending",
+      "scope_note": "Indexed Umbra mention only; may be incidental or historical."
+    },
+    {
+      "domain": "relationship_map",
+      "source_section_id": "relationship_map-section-070",
+      "source_start_char": 183814,
+      "source_end_char": 184659,
+      "heading": "## Currentization — ALT-SYNC-20261104-089",
+      "preview_part_indices": [
+        36
+      ],
+      "literal_umbra_mentions": 1,
+      "transition_ids": [],
+      "full_section_reconciliation": "still_pending",
+      "scope_note": "Indexed Umbra mention only; may be incidental or historical."
+    },
+    {
+      "domain": "relationship_map",
+      "source_section_id": "relationship_map-section-071",
+      "source_start_char": 184659,
+      "source_end_char": 185340,
+      "heading": "## Currentization — ALT-SYNC-20261105-094",
+      "preview_part_indices": [
+        36
+      ],
+      "literal_umbra_mentions": 1,
+      "transition_ids": [],
+      "full_section_reconciliation": "still_pending",
+      "scope_note": "Indexed Umbra mention only; may be incidental or historical."
+    },
+    {
+      "domain": "relationship_map",
+      "source_section_id": "relationship_map-section-073",
+      "source_start_char": 186026,
+      "source_end_char": 186585,
+      "heading": "## Currentization — ALT-SYNC-20261107-098",
+      "preview_part_indices": [
+        36
+      ],
+      "literal_umbra_mentions": 1,
+      "transition_ids": [],
+      "full_section_reconciliation": "still_pending",
+      "scope_note": "Indexed Umbra mention only; may be incidental or historical."
+    },
+    {
+      "domain": "relationship_map",
+      "source_section_id": "relationship_map-section-074",
+      "source_start_char": 186585,
+      "source_end_char": 187252,
+      "heading": "## Currentization — ALT-SYNC-20261108-099",
+      "preview_part_indices": [
+        36
+      ],
+      "literal_umbra_mentions": 1,
+      "transition_ids": [],
+      "full_section_reconciliation": "still_pending",
+      "scope_note": "Indexed Umbra mention only; may be incidental or historical."
+    },
+    {
+      "domain": "relationship_map",
+      "source_section_id": "relationship_map-section-075",
+      "source_start_char": 187252,
+      "source_end_char": 188452,
+      "heading": "## Currentization — ALT-SYNC-20261108-100 (sources `TX-ASC-20261108-007`–`-022`, callbacks 167–173)",
+      "preview_part_indices": [
+        36
+      ],
+      "literal_umbra_mentions": 4,
+      "transition_ids": [],
+      "full_section_reconciliation": "still_pending",
+      "scope_note": "Indexed Umbra mention only; may be incidental or historical."
+    },
+    {
+      "domain": "relationship_map",
+      "source_section_id": "relationship_map-section-076",
+      "source_start_char": 188452,
+      "source_end_char": 189596,
+      "heading": "## Currentization — ALT-SYNC-20261109-101 (sources `TX-ASC-20261108-023`/`-024` and `TX-ASC-20261109-004`/`-005`, callbacks 174–175)",
+      "preview_part_indices": [
+        36
+      ],
+      "literal_umbra_mentions": 2,
+      "transition_ids": [],
+      "full_section_reconciliation": "still_pending",
+      "scope_note": "Indexed Umbra mention only; may be incidental or historical."
+    },
+    {
+      "domain": "relationship_map",
+      "source_section_id": "relationship_map-section-077",
+      "source_start_char": 189596,
+      "source_end_char": 192161,
+      "heading": "## Currentization — ALT-SYNC-20261109-102: Phill and Umbra engaged",
+      "preview_part_indices": [
+        37
+      ],
+      "literal_umbra_mentions": 7,
+      "transition_ids": [
+        "REL-001"
+      ],
+      "full_section_reconciliation": "still_pending",
+      "scope_note": "Only cited individual facts evaluated; mixed-topic section not closed."
+    },
+    {
+      "domain": "relationship_map",
+      "source_section_id": "relationship_map-section-078",
+      "source_start_char": 192161,
+      "source_end_char": 194015,
+      "heading": "## Currentization — ALT-SYNC-20261109-103: toast and chosen-brother announcement",
+      "preview_part_indices": [
+        37
+      ],
+      "literal_umbra_mentions": 4,
+      "transition_ids": [],
+      "full_section_reconciliation": "still_pending",
+      "scope_note": "Indexed Umbra mention only; may be incidental or historical."
+    },
+    {
+      "domain": "relationship_map",
+      "source_section_id": "relationship_map-section-079",
+      "source_start_char": 194015,
+      "source_end_char": 197659,
+      "heading": "## Currentization — ALT-SYNC-20261109-104 (sources `TX-ASC-20261109-011`–`-015`, callbacks 179–181)",
+      "preview_part_indices": [
+        37
+      ],
+      "literal_umbra_mentions": 7,
+      "transition_ids": [
+        "REL-002",
+        "REL-003",
+        "REL-010"
+      ],
+      "full_section_reconciliation": "still_pending",
+      "scope_note": "Only cited individual facts evaluated; mixed-topic section not closed."
+    },
+    {
+      "domain": "relationship_map",
+      "source_section_id": "relationship_map-section-080",
+      "source_start_char": 197659,
+      "source_end_char": 198858,
+      "heading": "## Currentization — ALT-SYNC-20261110-105 (sources `TX-ASC-20261110-001`–`-005`, callbacks 182–186)",
+      "preview_part_indices": [
+        37
+      ],
+      "literal_umbra_mentions": 1,
+      "transition_ids": [
+        "REL-002",
+        "REL-003",
+        "REL-009"
+      ],
+      "full_section_reconciliation": "still_pending",
+      "scope_note": "Only cited individual facts evaluated; mixed-topic section not closed."
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 # Canon sharding migration — development branch only
 
-**Status:** Lossless shard previews, candidate subject/relationship routing, complete section ownership, and the first source-crosschecked Umbra/Phill–Umbra reading drafts are staged. **No authoritative cutover, runtime redirection or live canon changes.**
+**Status:** Lossless shard previews, subject routes, candidate source ownership, Umbra current-claim drafts, and a 10-transition historical reconciliation pilot are staged on the engineering branch. No authoritative cutover, runtime redirection or live canon changes.
 
 **Development branch:** `work/canon-sharding-2026-11-10` at original parent `8a014271b84085fb27a954bf012f9b9fc0f20807`.
 
@@ -78,3 +78,13 @@ The first small *reading-view* drafts are at `normalization/pilots/umbra/`: a po
 This is a meaningful subject-level working draft, but NOT a canon ownership move: no original section is deleted, no previous ALT-SYNC assertion is silently superseded, no active manifest or sync engine is redirected, and the 116 unresolved mixed-topic section-review cases remain in the migration queue.
 
 Further review must reconcile later `main` commits, fact priority and all PENDING entries; test confidentiality, independent agency and relationship identity before a transactional authority cutover. Baseline review and validation: `control/tools/validate_reconciliation_pilot.py`.
+
+## Phase 2b: Umbra historical fact transitions (claim level)
+
+The Umbra/Phill–Umbra pilot now records **10 source-grounded historical transitions** with **25 exact quote anchors** and an exhaustive, indexed map of **76 top-level source sections where Umbra appears** (39 from Character Bible, 37 from Relationship Map). Of those, **15** contain one or more anchored fact transitions, while **61** have not yet received a fact-level historical transition review.
+
+Every one of the 76 sections retains `full_section_reconciliation: still_pending`; nothing is marked wholly resolved simply because a dating status, ring, Academy memory state, advisory role or Chosen condition has been clarified. The original **116 mixed-topic section review cases** in the broader ownership plan remain untouched.
+
+See `normalization/pilots/umbra/HISTORY_REVIEW.md` and its `HISTORY_TRANSITIONS.json`; run `control/tools/validate_umbra_history_review.py`. CI verifies exact source anchors, all route coverage, correct identity/claim scope and blocked promotion. These automated checks protect integrity but do **not** certify semantic completeness or character-knowledge permissions.
+
+**Next:** review the remaining historical mentions at paragraph/fact granularity, then introduce an explicit active-manifest cutover design only after coverage and source authority are fully reconciled.

@@ -34,3 +34,7 @@ The next phase should produce one **verified reconciled portrayal/relationship s
 ## First subject-level working draft
 
 [Umbra / Phill–Umbra pilot](pilots/umbra/README.md) — two small, non-authoritative reading views with 20 provisional claims, 44 exact source anchors and an enforced manual-review gate. This is an incremental reconciliation rehearsal, **not** permission to close the 116 ambiguous source-section reviews.
+
+## Historical fact-level review
+
+[Umbra history review](pilots/umbra/HISTORY_REVIEW.md): 10 scoped historical transitions anchored to 25 exact source quotes. The review accounts for 76 original sections mentioning Umbra; 15 contain cited transition facts and 61 are not yet fact-level reviewed. All 76 remain open for full-section reconciliation; the broader 116 mixed-topic section queue is unchanged.

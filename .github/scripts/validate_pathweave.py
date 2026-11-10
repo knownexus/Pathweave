@@ -563,6 +563,38 @@ if reconciliation_claims.is_file():
         except Exception as exc:
             error(f"Umbra candidate reconciliation draft invalid: {exc}")
 
+# Umbra historical fact-transition and unresolved-coverage integrity -----------
+# Transition interpretations are provisional; every original source section
+# remains queued for review and can never silently become active authority.
+historical_review_file = ROOT / (
+    "control/migrations/2026-11-10-canon-sharding/"
+    "normalization/pilots/umbra/HISTORY_TRANSITIONS.json"
+)
+if historical_review_file.is_file():
+    historical_review_script = ROOT / "control/tools/validate_umbra_history_review.py"
+    if not historical_review_script.is_file():
+        error("Umbra history review exists without its integrity validator")
+    else:
+        try:
+            review_spec = importlib.util.spec_from_file_location(
+                "validate_umbra_history_review", historical_review_script
+            )
+            if review_spec is None or review_spec.loader is None:
+                raise ValueError("cannot import Umbra history validator")
+            if str(historical_review_script.parent) not in sys.path:
+                sys.path.insert(0, str(historical_review_script.parent))
+            review_mod = importlib.util.module_from_spec(review_spec)
+            review_spec.loader.exec_module(review_mod)
+            review_receipt = review_mod.validate_history(ROOT)
+            print(
+                "ASCENDANT Umbra history: "
+                f"{review_receipt['fact_transitions']} fact transitions, "
+                f"{review_receipt['source_sections_indexed']} source sections, "
+                "all full-section reviews still pending"
+            )
+        except Exception as exc:
+            error(f"Umbra historical reconciliation validation failed: {exc}")
+
 # Startup budget -------------------------------------------------------------
 # The core set startup_check.py emits must stay small enough for a fast,
 # reliable [[start]]. Over budget means it is time to rotate the ledger/state.
