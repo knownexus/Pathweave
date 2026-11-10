@@ -67,7 +67,8 @@ class UmbraPassageTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as tmp:
             p = self.fixture(Path(tmp))
             data = json.loads(p.read_text(encoding="utf-8"))
-            data["paragraphs"][0]["selected"] = False
+            selected = next(p for p in data["paragraphs"] if p["selected"])
+            selected["selected"] = False
             p.write_text(json.dumps(data), encoding="utf-8")
             with self.assertRaises(UmbraPassageError):
                 validate(Path(tmp))
