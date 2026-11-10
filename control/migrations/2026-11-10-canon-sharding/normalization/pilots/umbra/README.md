@@ -33,3 +33,7 @@ The next stage must continue reviewing all historically relevant passages indivi
 ## Optional exact-passage retrieval
 
 The [Umbra paragraph excerpt preview](../../../umbra_passages/README.md) allows faster exact retrieval of literal Umbra-related paragraphs, with original offsets and files for every skipped paragraph. It is a source-reading convenience, **not** another confirmation of the 20 provisional claims or a way to infer hidden knowledge from Academy covers.
+
+## Follow-up historical cases
+
+[15 additional, source-anchored historical review candidates](FOLLOWUP_REVIEW.md) with [machine evidence and the 61-section review queue](FOLLOWUP_REVIEW.json). These add 19 previously untargeted source sections to the claim-level review, leaving 42 still untargeted; all 76 remain open for full-section reconciliation. The keyword priority labels are triage hints only.

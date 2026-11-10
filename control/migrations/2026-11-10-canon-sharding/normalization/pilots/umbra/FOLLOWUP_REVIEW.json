@@ -1,0 +1,1865 @@
+{
+  "schema": 1,
+  "kind": "NON_AUTHORITY_UMBRA_FOLLOWUP_HISTORY",
+  "authority_mode": "preview_only",
+  "canon": "ASCENDANT",
+  "source_ref": "039e193e46c7a06f4276964f3b9e51a462c792fb",
+  "source_blobs": {
+    "character_bible": {
+      "path": "canons/ASCENDANT/01_Character_Bible.md",
+      "sha": "369652f15c1378023b76f5095cab236a11a97ce9"
+    },
+    "relationship_map": {
+      "path": "canons/ASCENDANT/03_Relationship_Map.md",
+      "sha": "2c3d9d2093b9d36f99a15538f27164f8eec00414"
+    }
+  },
+  "cases": [
+    {
+      "id": "UHR-011",
+      "title": "Early background is ordinary and multi-stage",
+      "provisional_disposition": "historical_portrayal_context",
+      "interpretation": "Umbra's Second-Era upbringing and early stealth interests predate her System integration. Do not recast her life as a single revenge catalyst or invent additional childhood history.",
+      "scope": "individual_evidence_only",
+      "requires_review_before_activation": true,
+      "evidence": [
+        {
+          "domain": "character_bible",
+          "source_path": "canons/ASCENDANT/01_Character_Bible.md",
+          "source_blob_sha": "369652f15c1378023b76f5095cab236a11a97ce9",
+          "section_id": "character_bible-section-045",
+          "start_char": 250738,
+          "end_char": 250822,
+          "exact_text": "Umbra is a Second-Era dark elf from an ordinary subterranean mining settlement/city."
+        },
+        {
+          "domain": "character_bible",
+          "source_path": "canons/ASCENDANT/01_Character_Bible.md",
+          "source_blob_sha": "369652f15c1378023b76f5095cab236a11a97ce9",
+          "section_id": "character_bible-section-045",
+          "start_char": 251169,
+          "end_char": 251244,
+          "exact_text": "Her later family losses were gradual rather than a single revenge catalyst."
+        }
+      ]
+    },
+    {
+      "id": "UHR-012",
+      "title": "Saelis is independent prior relationship history",
+      "provisional_disposition": "prior_relationship_not_comparison",
+      "interpretation": "Saelis was a meaningful earlier relationship with a kind separation; the history must not turn into a comparison or suggest Umbra waited alone for Phill.",
+      "scope": "individual_evidence_only",
+      "requires_review_before_activation": true,
+      "evidence": [
+        {
+          "domain": "character_bible",
+          "source_path": "canons/ASCENDANT/01_Character_Bible.md",
+          "source_blob_sha": "369652f15c1378023b76f5095cab236a11a97ce9",
+          "section_id": "character_bible-section-046",
+          "start_char": 256258,
+          "end_char": 256321,
+          "exact_text": "Umbra and Saelis were together for a little over **600 years**."
+        },
+        {
+          "domain": "relationship_map",
+          "source_path": "canons/ASCENDANT/03_Relationship_Map.md",
+          "source_blob_sha": "2c3d9d2093b9d36f99a15538f27164f8eec00414",
+          "section_id": "relationship_map-section-042",
+          "start_char": 123276,
+          "end_char": 123347,
+          "exact_text": "Saelis, Umbra's most recent prior romantic love, was a dark-elf scholar"
+        }
+      ]
+    },
+    {
+      "id": "UHR-013",
+      "title": "The Court's founding is institutional not merely territorial",
+      "provisional_disposition": "current_portrayal_candidate",
+      "interpretation": "Her origin rationale emphasizes preservation of knowledge, safe training and professional obligations; do not reduce the Court to expansionist conquest.",
+      "scope": "individual_evidence_only",
+      "requires_review_before_activation": true,
+      "evidence": [
+        {
+          "domain": "character_bible",
+          "source_path": "canons/ASCENDANT/01_Character_Bible.md",
+          "source_blob_sha": "369652f15c1378023b76f5095cab236a11a97ce9",
+          "section_id": "character_bible-section-045",
+          "start_char": 251664,
+          "end_char": 251737,
+          "exact_text": "The Court grew from her conclusion that knowledge must survive its holder"
+        },
+        {
+          "domain": "character_bible",
+          "source_path": "canons/ASCENDANT/01_Character_Bible.md",
+          "source_blob_sha": "369652f15c1378023b76f5095cab236a11a97ce9",
+          "section_id": "character_bible-section-051",
+          "start_char": 262924,
+          "end_char": 262955,
+          "exact_text": "**Umbra's pride in the Court:**"
+        }
+      ]
+    },
+    {
+      "id": "UHR-014",
+      "title": "Court pride coexists with private autonomy",
+      "provisional_disposition": "independent_interests_guard",
+      "interpretation": "Umbra is proud of the Court and the Shadow Realm while still valuing uncommitted personal time; a specific new hobby or policy reform was not promised.",
+      "scope": "individual_evidence_only",
+      "requires_review_before_activation": true,
+      "evidence": [
+        {
+          "domain": "character_bible",
+          "source_path": "canons/ASCENDANT/01_Character_Bible.md",
+          "source_blob_sha": "369652f15c1378023b76f5095cab236a11a97ce9",
+          "section_id": "character_bible-section-045",
+          "start_char": 251994,
+          "end_char": 252076,
+          "exact_text": "The **Shadow Realm is the greatest thing Umbra says she ever made, not the Court**"
+        },
+        {
+          "domain": "character_bible",
+          "source_path": "canons/ASCENDANT/01_Character_Bible.md",
+          "source_blob_sha": "369652f15c1378023b76f5095cab236a11a97ce9",
+          "section_id": "character_bible-section-048",
+          "start_char": 260676,
+          "end_char": 260752,
+          "exact_text": "She has not committed to a particular new hobby, policy reform or life plan."
+        }
+      ]
+    },
+    {
+      "id": "UHR-015",
+      "title": "Assassination training is not favouritism or uncontrolled harm",
+      "provisional_disposition": "professional_training_boundary",
+      "interpretation": "Phill does not want softened Academy training; Umbra still retains a duty to calibrate genuine standards and safety. Later consideration of assassin work did not grant employment.",
+      "scope": "individual_evidence_only",
+      "requires_review_before_activation": true,
+      "evidence": [
+        {
+          "domain": "relationship_map",
+          "source_path": "canons/ASCENDANT/03_Relationship_Map.md",
+          "source_blob_sha": "2c3d9d2093b9d36f99a15538f27164f8eec00414",
+          "section_id": "relationship_map-section-042",
+          "start_char": 122363,
+          "end_char": 122440,
+          "exact_text": "Phill explicitly does **not** want Umbra to soften his assassination training"
+        },
+        {
+          "domain": "relationship_map",
+          "source_path": "canons/ASCENDANT/03_Relationship_Map.md",
+          "source_blob_sha": "2c3d9d2093b9d36f99a15538f27164f8eec00414",
+          "section_id": "relationship_map-section-075",
+          "start_char": 187730,
+          "end_char": 187764,
+          "exact_text": "**No employment or role** followed"
+        }
+      ]
+    },
+    {
+      "id": "UHR-016",
+      "title": "Tessa's hidden feelings are not Phill's knowledge",
+      "provisional_disposition": "strict_character_knowledge",
+      "interpretation": "Tessa's private attraction is not known to Phill; she has met Vi without learning Vi's real identity. Do not expose these facts through character omniscience.",
+      "scope": "individual_evidence_only",
+      "requires_review_before_activation": true,
+      "evidence": [
+        {
+          "domain": "character_bible",
+          "source_path": "canons/ASCENDANT/01_Character_Bible.md",
+          "source_blob_sha": "369652f15c1378023b76f5095cab236a11a97ce9",
+          "section_id": "character_bible-section-050",
+          "start_char": 262606,
+          "end_char": 262684,
+          "exact_text": "She privately likes Jake but respects the boundary (Phill does not know this)."
+        },
+        {
+          "domain": "relationship_map",
+          "source_path": "canons/ASCENDANT/03_Relationship_Map.md",
+          "source_blob_sha": "2c3d9d2093b9d36f99a15538f27164f8eec00414",
+          "section_id": "relationship_map-section-052",
+          "start_char": 161370,
+          "end_char": 161418,
+          "exact_text": "Tessa and other trainees do not know who she is."
+        }
+      ]
+    },
+    {
+      "id": "UHR-017",
+      "title": "Owlbra is an actual consensual form, not public disclosure",
+      "provisional_disposition": "cover_identity_guard",
+      "interpretation": "Umbra's voluntary owl form occurred; trainees' access to Owlbra or private Vex communication does not establish that they know Umbra's identity.",
+      "scope": "individual_evidence_only",
+      "requires_review_before_activation": true,
+      "evidence": [
+        {
+          "domain": "relationship_map",
+          "source_path": "canons/ASCENDANT/03_Relationship_Map.md",
+          "source_blob_sha": "2c3d9d2093b9d36f99a15538f27164f8eec00414",
+          "section_id": "relationship_map-section-050",
+          "start_char": 158745,
+          "end_char": 158803,
+          "exact_text": "Umbra chose an owl, used Phill's Vex transformation collar"
+        },
+        {
+          "domain": "relationship_map",
+          "source_path": "canons/ASCENDANT/03_Relationship_Map.md",
+          "source_blob_sha": "2c3d9d2093b9d36f99a15538f27164f8eec00414",
+          "section_id": "relationship_map-section-052",
+          "start_char": 161370,
+          "end_char": 161418,
+          "exact_text": "Tessa and other trainees do not know who she is."
+        }
+      ]
+    },
+    {
+      "id": "UHR-018",
+      "title": "Arbiter concept is a governance proposal, not an office",
+      "provisional_disposition": "unimplemented_governance_plan",
+      "interpretation": "Umbra's wish for accountability and a separate Arbiter proposal must not be rewritten as an already operating independent body or an office Phill holds.",
+      "scope": "individual_evidence_only",
+      "requires_review_before_activation": true,
+      "evidence": [
+        {
+          "domain": "character_bible",
+          "source_path": "canons/ASCENDANT/01_Character_Bible.md",
+          "source_blob_sha": "369652f15c1378023b76f5095cab236a11a97ce9",
+          "section_id": "character_bible-section-052",
+          "start_char": 263637,
+          "end_char": 263700,
+          "exact_text": "**Umbra on the Court's accountability:** she wants disagreement"
+        },
+        {
+          "domain": "relationship_map",
+          "source_path": "canons/ASCENDANT/03_Relationship_Map.md",
+          "source_blob_sha": "2c3d9d2093b9d36f99a15538f27164f8eec00414",
+          "section_id": "relationship_map-section-055",
+          "start_char": 170429,
+          "end_char": 170534,
+          "exact_text": "Umbra presented the **Office of the Arbiter** to the officials for the first time, as a separate proposal"
+        }
+      ]
+    },
+    {
+      "id": "UHR-019",
+      "title": "Chosen shadow marks and Sable are distinct artifacts",
+      "provisional_disposition": "item_and_companion_provenance",
+      "interpretation": "Umbra gave Phill the shadow crescent; Phill gave a shadow fox companion later called Sable. Avoid conflating the chosen marks with a coercive ownership brand or a separate unexplained item.",
+      "scope": "individual_evidence_only",
+      "requires_review_before_activation": true,
+      "evidence": [
+        {
+          "domain": "character_bible",
+          "source_path": "canons/ASCENDANT/01_Character_Bible.md",
+          "source_blob_sha": "369652f15c1378023b76f5095cab236a11a97ce9",
+          "section_id": "character_bible-section-055",
+          "start_char": 265892,
+          "end_char": 265958,
+          "exact_text": "**Umbra.** Gave Phill a small shadow crescent under his collarbone"
+        },
+        {
+          "domain": "relationship_map",
+          "source_path": "canons/ASCENDANT/03_Relationship_Map.md",
+          "source_blob_sha": "2c3d9d2093b9d36f99a15538f27164f8eec00414",
+          "section_id": "relationship_map-section-057",
+          "start_char": 174170,
+          "end_char": 174242,
+          "exact_text": "**Marks.** Umbra gave Phill a small shadow crescent below his collarbone"
+        }
+      ]
+    },
+    {
+      "id": "UHR-020",
+      "title": "Family knowledge is audience-specific",
+      "provisional_disposition": "audience_knowledge_guard",
+      "interpretation": "The inn introduction reached those present; Aeon learned the family relationship separately. Family status is not blanket dissemination of other private details.",
+      "scope": "individual_evidence_only",
+      "requires_review_before_activation": true,
+      "evidence": [
+        {
+          "domain": "relationship_map",
+          "source_path": "canons/ASCENDANT/03_Relationship_Map.md",
+          "source_blob_sha": "2c3d9d2093b9d36f99a15538f27164f8eec00414",
+          "section_id": "relationship_map-section-043",
+          "start_char": 123987,
+          "end_char": 124061,
+          "exact_text": "At the Nevermore inn, Phill introduced Umbra to Mira, Art, Artemis and Eve"
+        },
+        {
+          "domain": "relationship_map",
+          "source_path": "canons/ASCENDANT/03_Relationship_Map.md",
+          "source_blob_sha": "2c3d9d2093b9d36f99a15538f27164f8eec00414",
+          "section_id": "relationship_map-section-044",
+          "start_char": 124898,
+          "end_char": 124966,
+          "exact_text": "Aeon met Novi at the Nevermore family gathering and learned directly"
+        }
+      ]
+    },
+    {
+      "id": "UHR-021",
+      "title": "Academy Vex access does not reveal cover identities",
+      "provisional_disposition": "secret_identity_guard",
+      "interpretation": "Lysa and Daren can message the four Academy identities; that does not reveal the real identities or Art's hidden Academy enrollment to the three who were kept unaware.",
+      "scope": "individual_evidence_only",
+      "requires_review_before_activation": true,
+      "evidence": [
+        {
+          "domain": "relationship_map",
+          "source_path": "canons/ASCENDANT/03_Relationship_Map.md",
+          "source_blob_sha": "2c3d9d2093b9d36f99a15538f27164f8eec00414",
+          "section_id": "relationship_map-section-058",
+          "start_char": 176268,
+          "end_char": 176339,
+          "exact_text": "Lysa and Daren now have a Vex-chat link to the four academy identities."
+        },
+        {
+          "domain": "relationship_map",
+          "source_path": "canons/ASCENDANT/03_Relationship_Map.md",
+          "source_blob_sha": "2c3d9d2093b9d36f99a15538f27164f8eec00414",
+          "section_id": "relationship_map-section-069",
+          "start_char": 183537,
+          "end_char": 183583,
+          "exact_text": "none of the three knows Art is at the Academy."
+        }
+      ]
+    },
+    {
+      "id": "UHR-022",
+      "title": "Personal memory disclosure is bounded consent",
+      "provisional_disposition": "disclosure_permission_guard",
+      "interpretation": "Phill shared some childhood burdens with Umbra consensually; she did not thereby learn unrelated hidden mechanics. Private intimate preference notes remain restricted, not public canon prompts.",
+      "scope": "individual_evidence_only",
+      "requires_review_before_activation": true,
+      "evidence": [
+        {
+          "domain": "relationship_map",
+          "source_path": "canons/ASCENDANT/03_Relationship_Map.md",
+          "source_blob_sha": "2c3d9d2093b9d36f99a15538f27164f8eec00414",
+          "section_id": "relationship_map-section-070",
+          "start_char": 183877,
+          "end_char": 183971,
+          "exact_text": "he shared memories of his childhood and of carrying others' burdens with her, with her consent"
+        },
+        {
+          "domain": "character_bible",
+          "source_path": "canons/ASCENDANT/01_Character_Bible.md",
+          "source_blob_sha": "369652f15c1378023b76f5095cab236a11a97ce9",
+          "section_id": "character_bible-section-045",
+          "start_char": 253676,
+          "end_char": 253759,
+          "exact_text": "She does not thereby know hidden mechanics or internal architecture not shown/told."
+        },
+        {
+          "domain": "relationship_map",
+          "source_path": "canons/ASCENDANT/03_Relationship_Map.md",
+          "source_blob_sha": "2c3d9d2093b9d36f99a15538f27164f8eec00414",
+          "section_id": "relationship_map-section-052",
+          "start_char": 162520,
+          "end_char": 162634,
+          "exact_text": "Private intimate scenes (preference questionnaires, authority role-play) were consented and contextual; no blanket"
+        }
+      ]
+    },
+    {
+      "id": "UHR-023",
+      "title": "Poison garden: proposed physical project versus built simulation",
+      "provisional_disposition": "planned_vs_built",
+      "interpretation": "A garden was designed in Phill's soul space and a Court garden was discussed as a plan at that time. Do not infer it was built solely from the old plan; check later state for its current status.",
+      "scope": "individual_evidence_only",
+      "requires_review_before_activation": true,
+      "evidence": [
+        {
+          "domain": "relationship_map",
+          "source_path": "canons/ASCENDANT/03_Relationship_Map.md",
+          "source_blob_sha": "2c3d9d2093b9d36f99a15538f27164f8eec00414",
+          "section_id": "relationship_map-section-064",
+          "start_char": 179798,
+          "end_char": 179897,
+          "exact_text": "Designed a joint poison garden in his soul space and plan to plant a real one at the Court together"
+        },
+        {
+          "domain": "character_bible",
+          "source_path": "canons/ASCENDANT/01_Character_Bible.md",
+          "source_blob_sha": "369652f15c1378023b76f5095cab236a11a97ce9",
+          "section_id": "character_bible-section-061",
+          "start_char": 277202,
+          "end_char": 277293,
+          "exact_text": "Accepted Phill's poison-garden idea and wants a two-chair corner of their own at the Court."
+        }
+      ]
+    },
+    {
+      "id": "UHR-024",
+      "title": "Assassin-role discussion remained conditional",
+      "provisional_disposition": "no_automatic_employment",
+      "interpretation": "Umbra evaluated Phill's suitability while honoring mission-selection boundaries. No assassin appointment or signed role followed from that specific conversation.",
+      "scope": "individual_evidence_only",
+      "requires_review_before_activation": true,
+      "evidence": [
+        {
+          "domain": "relationship_map",
+          "source_path": "canons/ASCENDANT/03_Relationship_Map.md",
+          "source_blob_sha": "2c3d9d2093b9d36f99a15538f27164f8eec00414",
+          "section_id": "relationship_map-section-075",
+          "start_char": 187375,
+          "end_char": 187436,
+          "exact_text": "Umbra, independently evaluating Phill for Court assassin work"
+        },
+        {
+          "domain": "relationship_map",
+          "source_path": "canons/ASCENDANT/03_Relationship_Map.md",
+          "source_blob_sha": "2c3d9d2093b9d36f99a15538f27164f8eec00414",
+          "section_id": "relationship_map-section-075",
+          "start_char": 187553,
+          "end_char": 187618,
+          "exact_text": "Phill is conditionally interested only if free to choose missions"
+        },
+        {
+          "domain": "relationship_map",
+          "source_path": "canons/ASCENDANT/03_Relationship_Map.md",
+          "source_blob_sha": "2c3d9d2093b9d36f99a15538f27164f8eec00414",
+          "section_id": "relationship_map-section-075",
+          "start_char": 187730,
+          "end_char": 187764,
+          "exact_text": "**No employment or role** followed"
+        }
+      ]
+    },
+    {
+      "id": "UHR-025",
+      "title": "Umbra's own hobbies remain self-directed",
+      "provisional_disposition": "agency_without_invented_resolution",
+      "interpretation": "Umbra described wanting independent pursuits outside Phill and the Court; do not select or assign a new hobby or life plan on her behalf.",
+      "scope": "individual_evidence_only",
+      "requires_review_before_activation": true,
+      "evidence": [
+        {
+          "domain": "character_bible",
+          "source_path": "canons/ASCENDANT/01_Character_Bible.md",
+          "source_blob_sha": "369652f15c1378023b76f5095cab236a11a97ce9",
+          "section_id": "character_bible-section-048",
+          "start_char": 260676,
+          "end_char": 260752,
+          "exact_text": "She has not committed to a particular new hobby, policy reform or life plan."
+        },
+        {
+          "domain": "character_bible",
+          "source_path": "canons/ASCENDANT/01_Character_Bible.md",
+          "source_blob_sha": "369652f15c1378023b76f5095cab236a11a97ce9",
+          "section_id": "character_bible-section-045",
+          "start_char": 252358,
+          "end_char": 252430,
+          "exact_text": "while privately retaining her love of books, gardens and quiet evenings."
+        }
+      ]
+    }
+  ],
+  "unresolved_queue": [
+    {
+      "domain": "character_bible",
+      "source_section_id": "character_bible-section-001",
+      "heading": "## Primal Hunter deep time, divine manifestations and quartermaster portrayal — owner correction, 5 November 2026",
+      "source_start_char": 107,
+      "source_end_char": 1921,
+      "source_blob_sha": "369652f15c1378023b76f5095cab236a11a97ce9",
+      "paragraph_ids": [
+        "character_bible-paragraph-0000",
+        "character_bible-paragraph-0001",
+        "character_bible-paragraph-0002",
+        "character_bible-paragraph-0003",
+        "character_bible-paragraph-0004",
+        "character_bible-paragraph-0005"
+      ],
+      "selected_paragraph_ids": [
+        "character_bible-paragraph-0001"
+      ],
+      "literal_umbra_mentions": 1,
+      "priority": "P1_identity_knowledge",
+      "scope_status": "not_yet_targeted",
+      "new_case_ids": [],
+      "full_section_reconciliation": "still_pending",
+      "notes": "Requires source-led semantic review; literal mention may be incidental and is not evidence of current status."
+    },
+    {
+      "domain": "character_bible",
+      "source_section_id": "character_bible-section-003",
+      "heading": "## ASCENDANT Academy first instruction day — ALT-SYNC-20261022-033",
+      "source_start_char": 4216,
+      "source_end_char": 12390,
+      "source_blob_sha": "369652f15c1378023b76f5095cab236a11a97ce9",
+      "paragraph_ids": [
+        "character_bible-paragraph-0010",
+        "character_bible-paragraph-0011",
+        "character_bible-paragraph-0012"
+      ],
+      "selected_paragraph_ids": [
+        "character_bible-paragraph-0012"
+      ],
+      "literal_umbra_mentions": 14,
+      "priority": "P1_identity_knowledge",
+      "scope_status": "not_yet_targeted",
+      "new_case_ids": [],
+      "full_section_reconciliation": "still_pending",
+      "notes": "Requires source-led semantic review; literal mention may be incidental and is not evidence of current status."
+    },
+    {
+      "domain": "character_bible",
+      "source_section_id": "character_bible-section-004",
+      "heading": "## ASCENDANT Current Living-State Update — ALT-SYNC-20261022-030 (index discoveries)",
+      "source_start_char": 12390,
+      "source_end_char": 16022,
+      "source_blob_sha": "369652f15c1378023b76f5095cab236a11a97ce9",
+      "paragraph_ids": [
+        "character_bible-paragraph-0013",
+        "character_bible-paragraph-0014",
+        "character_bible-paragraph-0015"
+      ],
+      "selected_paragraph_ids": [
+        "character_bible-paragraph-0015"
+      ],
+      "literal_umbra_mentions": 8,
+      "priority": "P1_identity_knowledge",
+      "scope_status": "not_yet_targeted",
+      "new_case_ids": [],
+      "full_section_reconciliation": "still_pending",
+      "notes": "Requires source-led semantic review; literal mention may be incidental and is not evidence of current status."
+    },
+    {
+      "domain": "character_bible",
+      "source_section_id": "character_bible-section-005",
+      "heading": "## ASCENDANT Current Living-State Update — ALT-SYNC-20261022-032 (CP023, owner-confirmed)",
+      "source_start_char": 16022,
+      "source_end_char": 16808,
+      "source_blob_sha": "369652f15c1378023b76f5095cab236a11a97ce9",
+      "paragraph_ids": [
+        "character_bible-paragraph-0016",
+        "character_bible-paragraph-0017"
+      ],
+      "selected_paragraph_ids": [
+        "character_bible-paragraph-0017"
+      ],
+      "literal_umbra_mentions": 1,
+      "priority": "P2_boundary_commitment",
+      "scope_status": "not_yet_targeted",
+      "new_case_ids": [],
+      "full_section_reconciliation": "still_pending",
+      "notes": "Requires source-led semantic review; literal mention may be incidental and is not evidence of current status."
+    },
+    {
+      "domain": "character_bible",
+      "source_section_id": "character_bible-section-006",
+      "heading": "## ASCENDANT Current Living-State Update — ALT-SYNC-20261022-031 (Academy)",
+      "source_start_char": 16808,
+      "source_end_char": 18187,
+      "source_blob_sha": "369652f15c1378023b76f5095cab236a11a97ce9",
+      "paragraph_ids": [
+        "character_bible-paragraph-0018",
+        "character_bible-paragraph-0019"
+      ],
+      "selected_paragraph_ids": [
+        "character_bible-paragraph-0019"
+      ],
+      "literal_umbra_mentions": 3,
+      "priority": "P1_identity_knowledge",
+      "scope_status": "not_yet_targeted",
+      "new_case_ids": [],
+      "full_section_reconciliation": "still_pending",
+      "notes": "Requires source-led semantic review; literal mention may be incidental and is not evidence of current status."
+    },
+    {
+      "domain": "character_bible",
+      "source_section_id": "character_bible-section-007",
+      "heading": "## ASCENDANT Current Living-State Update — ALT-SYNC-20261020-025 (index discoveries)",
+      "source_start_char": 18187,
+      "source_end_char": 29153,
+      "source_blob_sha": "369652f15c1378023b76f5095cab236a11a97ce9",
+      "paragraph_ids": [
+        "character_bible-paragraph-0020",
+        "character_bible-paragraph-0021",
+        "character_bible-paragraph-0022"
+      ],
+      "selected_paragraph_ids": [
+        "character_bible-paragraph-0022"
+      ],
+      "literal_umbra_mentions": 17,
+      "priority": "P1_identity_knowledge",
+      "scope_status": "not_yet_targeted",
+      "new_case_ids": [],
+      "full_section_reconciliation": "still_pending",
+      "notes": "Requires source-led semantic review; literal mention may be incidental and is not evidence of current status."
+    },
+    {
+      "domain": "character_bible",
+      "source_section_id": "character_bible-section-008",
+      "heading": "## ASCENDANT Current Living-State Update — ALT-SYNC-20261020-024",
+      "source_start_char": 29153,
+      "source_end_char": 31540,
+      "source_blob_sha": "369652f15c1378023b76f5095cab236a11a97ce9",
+      "paragraph_ids": [
+        "character_bible-paragraph-0023",
+        "character_bible-paragraph-0024",
+        "character_bible-paragraph-0025"
+      ],
+      "selected_paragraph_ids": [
+        "character_bible-paragraph-0025"
+      ],
+      "literal_umbra_mentions": 3,
+      "priority": "P1_identity_knowledge",
+      "scope_status": "not_yet_targeted",
+      "new_case_ids": [],
+      "full_section_reconciliation": "still_pending",
+      "notes": "Requires source-led semantic review; literal mention may be incidental and is not evidence of current status."
+    },
+    {
+      "domain": "character_bible",
+      "source_section_id": "character_bible-section-009",
+      "heading": "## ASCENDANT Current Living-State Update — ALT-SYNC-20261017-017",
+      "source_start_char": 31540,
+      "source_end_char": 38417,
+      "source_blob_sha": "369652f15c1378023b76f5095cab236a11a97ce9",
+      "paragraph_ids": [
+        "character_bible-paragraph-0026",
+        "character_bible-paragraph-0027",
+        "character_bible-paragraph-0028",
+        "character_bible-paragraph-0029",
+        "character_bible-paragraph-0030",
+        "character_bible-paragraph-0031",
+        "character_bible-paragraph-0032",
+        "character_bible-paragraph-0033"
+      ],
+      "selected_paragraph_ids": [
+        "character_bible-paragraph-0028"
+      ],
+      "literal_umbra_mentions": 5,
+      "priority": "P1_identity_knowledge",
+      "scope_status": "not_yet_targeted",
+      "new_case_ids": [],
+      "full_section_reconciliation": "still_pending",
+      "notes": "Requires source-led semantic review; literal mention may be incidental and is not evidence of current status."
+    },
+    {
+      "domain": "character_bible",
+      "source_section_id": "character_bible-section-018",
+      "heading": "## Morenaga / Manynaga (the two Minagas)",
+      "source_start_char": 136686,
+      "source_end_char": 143338,
+      "source_blob_sha": "369652f15c1378023b76f5095cab236a11a97ce9",
+      "paragraph_ids": [
+        "character_bible-paragraph-0034",
+        "character_bible-paragraph-0035",
+        "character_bible-paragraph-0036",
+        "character_bible-paragraph-0037",
+        "character_bible-paragraph-0038",
+        "character_bible-paragraph-0039",
+        "character_bible-paragraph-0040",
+        "character_bible-paragraph-0041",
+        "character_bible-paragraph-0042",
+        "character_bible-paragraph-0043",
+        "character_bible-paragraph-0044",
+        "character_bible-paragraph-0045",
+        "character_bible-paragraph-0046",
+        "character_bible-paragraph-0047"
+      ],
+      "selected_paragraph_ids": [
+        "character_bible-paragraph-0043"
+      ],
+      "literal_umbra_mentions": 1,
+      "priority": "P1_identity_knowledge",
+      "scope_status": "not_yet_targeted",
+      "new_case_ids": [],
+      "full_section_reconciliation": "still_pending",
+      "notes": "Requires source-led semantic review; literal mention may be incidental and is not evidence of current status."
+    },
+    {
+      "domain": "character_bible",
+      "source_section_id": "character_bible-section-027",
+      "heading": "## Minor Characters",
+      "source_start_char": 190287,
+      "source_end_char": 197617,
+      "source_blob_sha": "369652f15c1378023b76f5095cab236a11a97ce9",
+      "paragraph_ids": [
+        "character_bible-paragraph-0048",
+        "character_bible-paragraph-0049",
+        "character_bible-paragraph-0050",
+        "character_bible-paragraph-0051",
+        "character_bible-paragraph-0052",
+        "character_bible-paragraph-0053",
+        "character_bible-paragraph-0054",
+        "character_bible-paragraph-0055",
+        "character_bible-paragraph-0056",
+        "character_bible-paragraph-0057",
+        "character_bible-paragraph-0058",
+        "character_bible-paragraph-0059",
+        "character_bible-paragraph-0060",
+        "character_bible-paragraph-0061",
+        "character_bible-paragraph-0062",
+        "character_bible-paragraph-0063",
+        "character_bible-paragraph-0064",
+        "character_bible-paragraph-0065",
+        "character_bible-paragraph-0066",
+        "character_bible-paragraph-0067"
+      ],
+      "selected_paragraph_ids": [
+        "character_bible-paragraph-0057"
+      ],
+      "literal_umbra_mentions": 2,
+      "priority": "P1_identity_knowledge",
+      "scope_status": "not_yet_targeted",
+      "new_case_ids": [],
+      "full_section_reconciliation": "still_pending",
+      "notes": "Requires source-led semantic review; literal mention may be incidental and is not evidence of current status."
+    },
+    {
+      "domain": "character_bible",
+      "source_section_id": "character_bible-section-043",
+      "heading": "## Caleb Thayne — current ASCENDANT portrayal",
+      "source_start_char": 246922,
+      "source_end_char": 247959,
+      "source_blob_sha": "369652f15c1378023b76f5095cab236a11a97ce9",
+      "paragraph_ids": [
+        "character_bible-paragraph-0075",
+        "character_bible-paragraph-0076",
+        "character_bible-paragraph-0077",
+        "character_bible-paragraph-0078",
+        "character_bible-paragraph-0079"
+      ],
+      "selected_paragraph_ids": [
+        "character_bible-paragraph-0078"
+      ],
+      "literal_umbra_mentions": 1,
+      "priority": "P1_identity_knowledge",
+      "scope_status": "not_yet_targeted",
+      "new_case_ids": [],
+      "full_section_reconciliation": "still_pending",
+      "notes": "Requires source-led semantic review; literal mention may be incidental and is not evidence of current status."
+    },
+    {
+      "domain": "character_bible",
+      "source_section_id": "character_bible-section-045",
+      "heading": "## ASCENDANT Currentization — ALT-SYNC-20261017-016",
+      "source_start_char": 250653,
+      "source_end_char": 255583,
+      "source_blob_sha": "369652f15c1378023b76f5095cab236a11a97ce9",
+      "paragraph_ids": [
+        "character_bible-paragraph-0080",
+        "character_bible-paragraph-0081",
+        "character_bible-paragraph-0082",
+        "character_bible-paragraph-0083",
+        "character_bible-paragraph-0084",
+        "character_bible-paragraph-0085",
+        "character_bible-paragraph-0086",
+        "character_bible-paragraph-0087",
+        "character_bible-paragraph-0088"
+      ],
+      "selected_paragraph_ids": [
+        "character_bible-paragraph-0081",
+        "character_bible-paragraph-0082",
+        "character_bible-paragraph-0083",
+        "character_bible-paragraph-0084",
+        "character_bible-paragraph-0085",
+        "character_bible-paragraph-0086",
+        "character_bible-paragraph-0088"
+      ],
+      "literal_umbra_mentions": 17,
+      "priority": "P1_identity_knowledge",
+      "scope_status": "targeted_evidence_added",
+      "new_case_ids": [
+        "UHR-011",
+        "UHR-013",
+        "UHR-014",
+        "UHR-022",
+        "UHR-025"
+      ],
+      "full_section_reconciliation": "still_pending",
+      "notes": "Only quoted fact-level evidence reviewed; unrelated content remains open."
+    },
+    {
+      "domain": "character_bible",
+      "source_section_id": "character_bible-section-048",
+      "heading": "## ASCENDANT bounded discovery — ALT-SYNC-20261025-034",
+      "source_start_char": 260274,
+      "source_end_char": 260958,
+      "source_blob_sha": "369652f15c1378023b76f5095cab236a11a97ce9",
+      "paragraph_ids": [
+        "character_bible-paragraph-0098"
+      ],
+      "selected_paragraph_ids": [
+        "character_bible-paragraph-0098"
+      ],
+      "literal_umbra_mentions": 2,
+      "priority": "P1_identity_knowledge",
+      "scope_status": "targeted_evidence_added",
+      "new_case_ids": [
+        "UHR-014",
+        "UHR-025"
+      ],
+      "full_section_reconciliation": "still_pending",
+      "notes": "Only quoted fact-level evidence reviewed; unrelated content remains open."
+    },
+    {
+      "domain": "character_bible",
+      "source_section_id": "character_bible-section-050",
+      "heading": "## ASCENDANT bounded discovery — ALT-SYNC-20261025-039",
+      "source_start_char": 261749,
+      "source_end_char": 262867,
+      "source_blob_sha": "369652f15c1378023b76f5095cab236a11a97ce9",
+      "paragraph_ids": [
+        "character_bible-paragraph-0099"
+      ],
+      "selected_paragraph_ids": [
+        "character_bible-paragraph-0099"
+      ],
+      "literal_umbra_mentions": 3,
+      "priority": "P1_identity_knowledge",
+      "scope_status": "targeted_evidence_added",
+      "new_case_ids": [
+        "UHR-016"
+      ],
+      "full_section_reconciliation": "still_pending",
+      "notes": "Only quoted fact-level evidence reviewed; unrelated content remains open."
+    },
+    {
+      "domain": "character_bible",
+      "source_section_id": "character_bible-section-051",
+      "heading": "## ASCENDANT bounded discovery — ALT-SYNC-20261025-040",
+      "source_start_char": 262867,
+      "source_end_char": 263580,
+      "source_blob_sha": "369652f15c1378023b76f5095cab236a11a97ce9",
+      "paragraph_ids": [
+        "character_bible-paragraph-0100"
+      ],
+      "selected_paragraph_ids": [
+        "character_bible-paragraph-0100"
+      ],
+      "literal_umbra_mentions": 1,
+      "priority": "P1_identity_knowledge",
+      "scope_status": "targeted_evidence_added",
+      "new_case_ids": [
+        "UHR-013"
+      ],
+      "full_section_reconciliation": "still_pending",
+      "notes": "Only quoted fact-level evidence reviewed; unrelated content remains open."
+    },
+    {
+      "domain": "character_bible",
+      "source_section_id": "character_bible-section-052",
+      "heading": "## ASCENDANT bounded discovery — ALT-SYNC-20261027-042",
+      "source_start_char": 263580,
+      "source_end_char": 264318,
+      "source_blob_sha": "369652f15c1378023b76f5095cab236a11a97ce9",
+      "paragraph_ids": [
+        "character_bible-paragraph-0101"
+      ],
+      "selected_paragraph_ids": [
+        "character_bible-paragraph-0101"
+      ],
+      "literal_umbra_mentions": 1,
+      "priority": "P1_identity_knowledge",
+      "scope_status": "targeted_evidence_added",
+      "new_case_ids": [
+        "UHR-018"
+      ],
+      "full_section_reconciliation": "still_pending",
+      "notes": "Only quoted fact-level evidence reviewed; unrelated content remains open."
+    },
+    {
+      "domain": "character_bible",
+      "source_section_id": "character_bible-section-053",
+      "heading": "## ASCENDANT bounded discovery — ALT-SYNC-20261027-046",
+      "source_start_char": 264318,
+      "source_end_char": 265500,
+      "source_blob_sha": "369652f15c1378023b76f5095cab236a11a97ce9",
+      "paragraph_ids": [
+        "character_bible-paragraph-0102"
+      ],
+      "selected_paragraph_ids": [
+        "character_bible-paragraph-0102"
+      ],
+      "literal_umbra_mentions": 3,
+      "priority": "P1_identity_knowledge",
+      "scope_status": "not_yet_targeted",
+      "new_case_ids": [],
+      "full_section_reconciliation": "still_pending",
+      "notes": "Requires source-led semantic review; literal mention may be incidental and is not evidence of current status."
+    },
+    {
+      "domain": "character_bible",
+      "source_section_id": "character_bible-section-055",
+      "heading": "## The night of the Court day and the next morning — Sable and the Academy (ALT-SYNC-20261029-056)",
+      "source_start_char": 265792,
+      "source_end_char": 268993,
+      "source_blob_sha": "369652f15c1378023b76f5095cab236a11a97ce9",
+      "paragraph_ids": [
+        "character_bible-paragraph-0103",
+        "character_bible-paragraph-0104",
+        "character_bible-paragraph-0105",
+        "character_bible-paragraph-0106",
+        "character_bible-paragraph-0107"
+      ],
+      "selected_paragraph_ids": [
+        "character_bible-paragraph-0104",
+        "character_bible-paragraph-0105",
+        "character_bible-paragraph-0106"
+      ],
+      "literal_umbra_mentions": 6,
+      "priority": "P1_identity_knowledge",
+      "scope_status": "targeted_evidence_added",
+      "new_case_ids": [
+        "UHR-019"
+      ],
+      "full_section_reconciliation": "still_pending",
+      "notes": "Only quoted fact-level evidence reviewed; unrelated content remains open."
+    },
+    {
+      "domain": "character_bible",
+      "source_section_id": "character_bible-section-056",
+      "heading": "## 29/30 October — Response to Compromise, the changed restriction, the brothers (ALT-SYNC-20261030-059)",
+      "source_start_char": 268993,
+      "source_end_char": 270899,
+      "source_blob_sha": "369652f15c1378023b76f5095cab236a11a97ce9",
+      "paragraph_ids": [
+        "character_bible-paragraph-0108",
+        "character_bible-paragraph-0109",
+        "character_bible-paragraph-0110",
+        "character_bible-paragraph-0111",
+        "character_bible-paragraph-0112",
+        "character_bible-paragraph-0113",
+        "character_bible-paragraph-0114"
+      ],
+      "selected_paragraph_ids": [
+        "character_bible-paragraph-0109",
+        "character_bible-paragraph-0112"
+      ],
+      "literal_umbra_mentions": 2,
+      "priority": "P1_identity_knowledge",
+      "scope_status": "not_yet_targeted",
+      "new_case_ids": [],
+      "full_section_reconciliation": "still_pending",
+      "notes": "Requires source-led semantic review; literal mention may be incidental and is not evidence of current status."
+    },
+    {
+      "domain": "character_bible",
+      "source_section_id": "character_bible-section-057",
+      "heading": "## 30 October night — Cheat, poker, backstory and Arthur (ALT-SYNC-20261030-060)",
+      "source_start_char": 270899,
+      "source_end_char": 272297,
+      "source_blob_sha": "369652f15c1378023b76f5095cab236a11a97ce9",
+      "paragraph_ids": [
+        "character_bible-paragraph-0115",
+        "character_bible-paragraph-0116",
+        "character_bible-paragraph-0117",
+        "character_bible-paragraph-0118"
+      ],
+      "selected_paragraph_ids": [
+        "character_bible-paragraph-0116",
+        "character_bible-paragraph-0117",
+        "character_bible-paragraph-0118"
+      ],
+      "literal_umbra_mentions": 3,
+      "priority": "P1_identity_knowledge",
+      "scope_status": "not_yet_targeted",
+      "new_case_ids": [],
+      "full_section_reconciliation": "still_pending",
+      "notes": "Requires source-led semantic review; literal mention may be incidental and is not evidence of current status."
+    },
+    {
+      "domain": "character_bible",
+      "source_section_id": "character_bible-section-058",
+      "heading": "## 30/31 October late night — Eve, the Court partnership, poker bounty (ALT-SYNC-20261031-061)",
+      "source_start_char": 272297,
+      "source_end_char": 273259,
+      "source_blob_sha": "369652f15c1378023b76f5095cab236a11a97ce9",
+      "paragraph_ids": [
+        "character_bible-paragraph-0119",
+        "character_bible-paragraph-0120",
+        "character_bible-paragraph-0121",
+        "character_bible-paragraph-0122"
+      ],
+      "selected_paragraph_ids": [
+        "character_bible-paragraph-0121"
+      ],
+      "literal_umbra_mentions": 1,
+      "priority": "P2_boundary_commitment",
+      "scope_status": "not_yet_targeted",
+      "new_case_ids": [],
+      "full_section_reconciliation": "still_pending",
+      "notes": "Requires source-led semantic review; literal mention may be incidental and is not evidence of current status."
+    },
+    {
+      "domain": "character_bible",
+      "source_section_id": "character_bible-section-059",
+      "heading": "## 31 October / 1 November — dare game, simulations, Kobayashi Maru (ALT-SYNC-20261101-062)",
+      "source_start_char": 273259,
+      "source_end_char": 274346,
+      "source_blob_sha": "369652f15c1378023b76f5095cab236a11a97ce9",
+      "paragraph_ids": [
+        "character_bible-paragraph-0123",
+        "character_bible-paragraph-0124",
+        "character_bible-paragraph-0125",
+        "character_bible-paragraph-0126"
+      ],
+      "selected_paragraph_ids": [
+        "character_bible-paragraph-0124",
+        "character_bible-paragraph-0125"
+      ],
+      "literal_umbra_mentions": 3,
+      "priority": "P2_boundary_commitment",
+      "scope_status": "not_yet_targeted",
+      "new_case_ids": [],
+      "full_section_reconciliation": "still_pending",
+      "notes": "Requires source-led semantic review; literal mention may be incidental and is not evidence of current status."
+    },
+    {
+      "domain": "character_bible",
+      "source_section_id": "character_bible-section-060",
+      "heading": "## 1 November — the Aegis, title, Interface Without Assimilation (ALT-SYNC-20261101-063)",
+      "source_start_char": 274346,
+      "source_end_char": 275602,
+      "source_blob_sha": "369652f15c1378023b76f5095cab236a11a97ce9",
+      "paragraph_ids": [
+        "character_bible-paragraph-0127",
+        "character_bible-paragraph-0128",
+        "character_bible-paragraph-0129"
+      ],
+      "selected_paragraph_ids": [
+        "character_bible-paragraph-0128",
+        "character_bible-paragraph-0129"
+      ],
+      "literal_umbra_mentions": 2,
+      "priority": "P1_identity_knowledge",
+      "scope_status": "not_yet_targeted",
+      "new_case_ids": [],
+      "full_section_reconciliation": "still_pending",
+      "notes": "Requires source-led semantic review; literal mention may be incidental and is not evidence of current status."
+    },
+    {
+      "domain": "character_bible",
+      "source_section_id": "character_bible-section-061",
+      "heading": "## 2 November — soul-space dare game and obstacle course (ALT-SYNC-20261102-076)",
+      "source_start_char": 275602,
+      "source_end_char": 278533,
+      "source_blob_sha": "369652f15c1378023b76f5095cab236a11a97ce9",
+      "paragraph_ids": [
+        "character_bible-paragraph-0130",
+        "character_bible-paragraph-0131",
+        "character_bible-paragraph-0132",
+        "character_bible-paragraph-0133",
+        "character_bible-paragraph-0134"
+      ],
+      "selected_paragraph_ids": [
+        "character_bible-paragraph-0131",
+        "character_bible-paragraph-0132"
+      ],
+      "literal_umbra_mentions": 2,
+      "priority": "P2_boundary_commitment",
+      "scope_status": "targeted_evidence_added",
+      "new_case_ids": [
+        "UHR-023"
+      ],
+      "full_section_reconciliation": "still_pending",
+      "notes": "Only quoted fact-level evidence reviewed; unrelated content remains open."
+    },
+    {
+      "domain": "character_bible",
+      "source_section_id": "character_bible-section-062",
+      "heading": "## 2 November (late) — the rotating obstacle course, Art and Umbra (ALT-SYNC-20261102-081)",
+      "source_start_char": 278533,
+      "source_end_char": 280623,
+      "source_blob_sha": "369652f15c1378023b76f5095cab236a11a97ce9",
+      "paragraph_ids": [
+        "character_bible-paragraph-0135",
+        "character_bible-paragraph-0136",
+        "character_bible-paragraph-0137",
+        "character_bible-paragraph-0138"
+      ],
+      "selected_paragraph_ids": [
+        "character_bible-paragraph-0135",
+        "character_bible-paragraph-0136",
+        "character_bible-paragraph-0137",
+        "character_bible-paragraph-0138"
+      ],
+      "literal_umbra_mentions": 5,
+      "priority": "P1_identity_knowledge",
+      "scope_status": "not_yet_targeted",
+      "new_case_ids": [],
+      "full_section_reconciliation": "still_pending",
+      "notes": "Requires source-led semantic review; literal mention may be incidental and is not evidence of current status."
+    },
+    {
+      "domain": "character_bible",
+      "source_section_id": "character_bible-section-064",
+      "heading": "## Currentization — ALT-SYNC-20261103-085 — Art at the Academy as Nessa (owner ruling, `ALT-SYNC-20261103-085`)",
+      "source_start_char": 281286,
+      "source_end_char": 282843,
+      "source_blob_sha": "369652f15c1378023b76f5095cab236a11a97ce9",
+      "paragraph_ids": [
+        "character_bible-paragraph-0139"
+      ],
+      "selected_paragraph_ids": [
+        "character_bible-paragraph-0139"
+      ],
+      "literal_umbra_mentions": 2,
+      "priority": "P1_identity_knowledge",
+      "scope_status": "not_yet_targeted",
+      "new_case_ids": [],
+      "full_section_reconciliation": "still_pending",
+      "notes": "Requires source-led semantic review; literal mention may be incidental and is not evidence of current status."
+    },
+    {
+      "domain": "character_bible",
+      "source_section_id": "character_bible-section-065",
+      "heading": "## Academy lesson day — ALT-SYNC-20261104-089",
+      "source_start_char": 282843,
+      "source_end_char": 285318,
+      "source_blob_sha": "369652f15c1378023b76f5095cab236a11a97ce9",
+      "paragraph_ids": [
+        "character_bible-paragraph-0140"
+      ],
+      "selected_paragraph_ids": [
+        "character_bible-paragraph-0140"
+      ],
+      "literal_umbra_mentions": 1,
+      "priority": "P1_identity_knowledge",
+      "scope_status": "not_yet_targeted",
+      "new_case_ids": [],
+      "full_section_reconciliation": "still_pending",
+      "notes": "Requires source-led semantic review; literal mention may be incidental and is not evidence of current status."
+    },
+    {
+      "domain": "character_bible",
+      "source_section_id": "character_bible-section-066",
+      "heading": "## Odyssey Suit testing and Varun's tea — ALT-SYNC-20261105-094",
+      "source_start_char": 285318,
+      "source_end_char": 286948,
+      "source_blob_sha": "369652f15c1378023b76f5095cab236a11a97ce9",
+      "paragraph_ids": [
+        "character_bible-paragraph-0141"
+      ],
+      "selected_paragraph_ids": [
+        "character_bible-paragraph-0141"
+      ],
+      "literal_umbra_mentions": 3,
+      "priority": "P1_identity_knowledge",
+      "scope_status": "not_yet_targeted",
+      "new_case_ids": [],
+      "full_section_reconciliation": "still_pending",
+      "notes": "Requires source-led semantic review; literal mention may be incidental and is not evidence of current status."
+    },
+    {
+      "domain": "character_bible",
+      "source_section_id": "character_bible-section-068",
+      "heading": "## Pastries, Shadow Realm, Professor Duck — ALT-SYNC-20261107-098",
+      "source_start_char": 288826,
+      "source_end_char": 290515,
+      "source_blob_sha": "369652f15c1378023b76f5095cab236a11a97ce9",
+      "paragraph_ids": [
+        "character_bible-paragraph-0142"
+      ],
+      "selected_paragraph_ids": [
+        "character_bible-paragraph-0142"
+      ],
+      "literal_umbra_mentions": 3,
+      "priority": "P1_identity_knowledge",
+      "scope_status": "not_yet_targeted",
+      "new_case_ids": [],
+      "full_section_reconciliation": "still_pending",
+      "notes": "Requires source-led semantic review; literal mention may be incidental and is not evidence of current status."
+    },
+    {
+      "domain": "character_bible",
+      "source_section_id": "character_bible-section-069",
+      "heading": "## 8 November — ALT-SYNC-20261108-099",
+      "source_start_char": 290515,
+      "source_end_char": 292030,
+      "source_blob_sha": "369652f15c1378023b76f5095cab236a11a97ce9",
+      "paragraph_ids": [
+        "character_bible-paragraph-0143"
+      ],
+      "selected_paragraph_ids": [
+        "character_bible-paragraph-0143"
+      ],
+      "literal_umbra_mentions": 1,
+      "priority": "P1_identity_knowledge",
+      "scope_status": "not_yet_targeted",
+      "new_case_ids": [],
+      "full_section_reconciliation": "still_pending",
+      "notes": "Requires source-led semantic review; literal mention may be incidental and is not evidence of current status."
+    },
+    {
+      "domain": "character_bible",
+      "source_section_id": "character_bible-section-070",
+      "heading": "## 9 November sync — ALT-SYNC-20261109-101 (sources `TX-ASC-20261108-023`/`-024` and `TX-ASC-20261109-004`/`-005`, callbacks 174–175)",
+      "source_start_char": 292030,
+      "source_end_char": 293159,
+      "source_blob_sha": "369652f15c1378023b76f5095cab236a11a97ce9",
+      "paragraph_ids": [
+        "character_bible-paragraph-0144"
+      ],
+      "selected_paragraph_ids": [
+        "character_bible-paragraph-0144"
+      ],
+      "literal_umbra_mentions": 2,
+      "priority": "P3_portrayal_incidental",
+      "scope_status": "not_yet_targeted",
+      "new_case_ids": [],
+      "full_section_reconciliation": "still_pending",
+      "notes": "Requires source-led semantic review; literal mention may be incidental and is not evidence of current status."
+    },
+    {
+      "domain": "character_bible",
+      "source_section_id": "character_bible-section-072",
+      "heading": "## 9 November — engagement toast and brotherhood announcement (ALT-SYNC-20261109-103)",
+      "source_start_char": 295474,
+      "source_end_char": 297005,
+      "source_blob_sha": "369652f15c1378023b76f5095cab236a11a97ce9",
+      "paragraph_ids": [
+        "character_bible-paragraph-0146"
+      ],
+      "selected_paragraph_ids": [
+        "character_bible-paragraph-0146"
+      ],
+      "literal_umbra_mentions": 2,
+      "priority": "P1_identity_knowledge",
+      "scope_status": "not_yet_targeted",
+      "new_case_ids": [],
+      "full_section_reconciliation": "still_pending",
+      "notes": "Requires source-led semantic review; literal mention may be incidental and is not evidence of current status."
+    },
+    {
+      "domain": "character_bible",
+      "source_section_id": "character_bible-section-073",
+      "heading": "## 9 November afternoon — ALT-SYNC-20261109-104 (sources `TX-ASC-20261109-011`–`-015`, callbacks 179–181)",
+      "source_start_char": 297005,
+      "source_end_char": 298881,
+      "source_blob_sha": "369652f15c1378023b76f5095cab236a11a97ce9",
+      "paragraph_ids": [
+        "character_bible-paragraph-0147"
+      ],
+      "selected_paragraph_ids": [
+        "character_bible-paragraph-0147"
+      ],
+      "literal_umbra_mentions": 1,
+      "priority": "P1_identity_knowledge",
+      "scope_status": "not_yet_targeted",
+      "new_case_ids": [],
+      "full_section_reconciliation": "still_pending",
+      "notes": "Requires source-led semantic review; literal mention may be incidental and is not evidence of current status."
+    },
+    {
+      "domain": "relationship_map",
+      "source_section_id": "relationship_map-section-001",
+      "heading": "## CURRENT RELATIONSHIP INTERPRETATION AND IDENTITY LOCK — applies to every bond",
+      "source_start_char": 2276,
+      "source_end_char": 5454,
+      "source_blob_sha": "2c3d9d2093b9d36f99a15538f27164f8eec00414",
+      "paragraph_ids": [
+        "relationship_map-paragraph-0000",
+        "relationship_map-paragraph-0001",
+        "relationship_map-paragraph-0002",
+        "relationship_map-paragraph-0003",
+        "relationship_map-paragraph-0004"
+      ],
+      "selected_paragraph_ids": [
+        "relationship_map-paragraph-0001",
+        "relationship_map-paragraph-0002",
+        "relationship_map-paragraph-0003"
+      ],
+      "literal_umbra_mentions": 7,
+      "priority": "P1_identity_knowledge",
+      "scope_status": "not_yet_targeted",
+      "new_case_ids": [],
+      "full_section_reconciliation": "still_pending",
+      "notes": "Requires source-led semantic review; literal mention may be incidental and is not evidence of current status."
+    },
+    {
+      "domain": "relationship_map",
+      "source_section_id": "relationship_map-section-041",
+      "heading": "## Phill / Umbra — ALT-SYNC-20261017-017 current relationship note",
+      "source_start_char": 120145,
+      "source_end_char": 121311,
+      "source_blob_sha": "2c3d9d2093b9d36f99a15538f27164f8eec00414",
+      "paragraph_ids": [
+        "relationship_map-paragraph-0013",
+        "relationship_map-paragraph-0014"
+      ],
+      "selected_paragraph_ids": [
+        "relationship_map-paragraph-0013",
+        "relationship_map-paragraph-0014"
+      ],
+      "literal_umbra_mentions": 5,
+      "priority": "P1_identity_knowledge",
+      "scope_status": "not_yet_targeted",
+      "new_case_ids": [],
+      "full_section_reconciliation": "still_pending",
+      "notes": "Requires source-led semantic review; literal mention may be incidental and is not evidence of current status."
+    },
+    {
+      "domain": "relationship_map",
+      "source_section_id": "relationship_map-section-042",
+      "heading": "## ASCENDANT Relationship Currentization — ALT-SYNC-20261018-019",
+      "source_start_char": 121311,
+      "source_end_char": 123669,
+      "source_blob_sha": "2c3d9d2093b9d36f99a15538f27164f8eec00414",
+      "paragraph_ids": [
+        "relationship_map-paragraph-0015",
+        "relationship_map-paragraph-0016",
+        "relationship_map-paragraph-0017",
+        "relationship_map-paragraph-0018",
+        "relationship_map-paragraph-0019",
+        "relationship_map-paragraph-0020"
+      ],
+      "selected_paragraph_ids": [
+        "relationship_map-paragraph-0017",
+        "relationship_map-paragraph-0018",
+        "relationship_map-paragraph-0019"
+      ],
+      "literal_umbra_mentions": 10,
+      "priority": "P1_identity_knowledge",
+      "scope_status": "targeted_evidence_added",
+      "new_case_ids": [
+        "UHR-012",
+        "UHR-015"
+      ],
+      "full_section_reconciliation": "still_pending",
+      "notes": "Only quoted fact-level evidence reviewed; unrelated content remains open."
+    },
+    {
+      "domain": "relationship_map",
+      "source_section_id": "relationship_map-section-043",
+      "heading": "## ASCENDANT family and introductions — ALT-SYNC-20261018-020",
+      "source_start_char": 123669,
+      "source_end_char": 124809,
+      "source_blob_sha": "2c3d9d2093b9d36f99a15538f27164f8eec00414",
+      "paragraph_ids": [
+        "relationship_map-paragraph-0021",
+        "relationship_map-paragraph-0022",
+        "relationship_map-paragraph-0023",
+        "relationship_map-paragraph-0024",
+        "relationship_map-paragraph-0025"
+      ],
+      "selected_paragraph_ids": [
+        "relationship_map-paragraph-0022",
+        "relationship_map-paragraph-0023"
+      ],
+      "literal_umbra_mentions": 6,
+      "priority": "P1_identity_knowledge",
+      "scope_status": "targeted_evidence_added",
+      "new_case_ids": [
+        "UHR-020"
+      ],
+      "full_section_reconciliation": "still_pending",
+      "notes": "Only quoted fact-level evidence reviewed; unrelated content remains open."
+    },
+    {
+      "domain": "relationship_map",
+      "source_section_id": "relationship_map-section-044",
+      "heading": "## ASCENDANT relationships — ALT-SYNC-20261020-024",
+      "source_start_char": 124809,
+      "source_end_char": 125698,
+      "source_blob_sha": "2c3d9d2093b9d36f99a15538f27164f8eec00414",
+      "paragraph_ids": [
+        "relationship_map-paragraph-0026",
+        "relationship_map-paragraph-0027",
+        "relationship_map-paragraph-0028",
+        "relationship_map-paragraph-0029"
+      ],
+      "selected_paragraph_ids": [
+        "relationship_map-paragraph-0027"
+      ],
+      "literal_umbra_mentions": 3,
+      "priority": "P1_identity_knowledge",
+      "scope_status": "targeted_evidence_added",
+      "new_case_ids": [
+        "UHR-020"
+      ],
+      "full_section_reconciliation": "still_pending",
+      "notes": "Only quoted fact-level evidence reviewed; unrelated content remains open."
+    },
+    {
+      "domain": "relationship_map",
+      "source_section_id": "relationship_map-section-045",
+      "heading": "## ASCENDANT index discoveries — ALT-SYNC-20261020-025",
+      "source_start_char": 125698,
+      "source_end_char": 139581,
+      "source_blob_sha": "2c3d9d2093b9d36f99a15538f27164f8eec00414",
+      "paragraph_ids": [
+        "relationship_map-paragraph-0030",
+        "relationship_map-paragraph-0031",
+        "relationship_map-paragraph-0032"
+      ],
+      "selected_paragraph_ids": [
+        "relationship_map-paragraph-0032"
+      ],
+      "literal_umbra_mentions": 32,
+      "priority": "P1_identity_knowledge",
+      "scope_status": "not_yet_targeted",
+      "new_case_ids": [],
+      "full_section_reconciliation": "still_pending",
+      "notes": "Requires source-led semantic review; literal mention may be incidental and is not evidence of current status."
+    },
+    {
+      "domain": "relationship_map",
+      "source_section_id": "relationship_map-section-047",
+      "heading": "## ASCENDANT relationship updates — ALT-SYNC-20261022-032 (CP023, owner-confirmed)",
+      "source_start_char": 140857,
+      "source_end_char": 141289,
+      "source_blob_sha": "2c3d9d2093b9d36f99a15538f27164f8eec00414",
+      "paragraph_ids": [
+        "relationship_map-paragraph-0033",
+        "relationship_map-paragraph-0034"
+      ],
+      "selected_paragraph_ids": [
+        "relationship_map-paragraph-0034"
+      ],
+      "literal_umbra_mentions": 1,
+      "priority": "P3_portrayal_incidental",
+      "scope_status": "not_yet_targeted",
+      "new_case_ids": [],
+      "full_section_reconciliation": "still_pending",
+      "notes": "Requires source-led semantic review; literal mention may be incidental and is not evidence of current status."
+    },
+    {
+      "domain": "relationship_map",
+      "source_section_id": "relationship_map-section-048",
+      "heading": "## ASCENDANT Academy first instruction day — ALT-SYNC-20261022-033",
+      "source_start_char": 141289,
+      "source_end_char": 156602,
+      "source_blob_sha": "2c3d9d2093b9d36f99a15538f27164f8eec00414",
+      "paragraph_ids": [
+        "relationship_map-paragraph-0035",
+        "relationship_map-paragraph-0036",
+        "relationship_map-paragraph-0037"
+      ],
+      "selected_paragraph_ids": [
+        "relationship_map-paragraph-0037"
+      ],
+      "literal_umbra_mentions": 56,
+      "priority": "P1_identity_knowledge",
+      "scope_status": "not_yet_targeted",
+      "new_case_ids": [],
+      "full_section_reconciliation": "still_pending",
+      "notes": "Requires source-led semantic review; literal mention may be incidental and is not evidence of current status."
+    },
+    {
+      "domain": "relationship_map",
+      "source_section_id": "relationship_map-section-050",
+      "heading": "## Umbra and Phill — private Realm garden and Owlbra (ALT-SYNC-20261025-037)",
+      "source_start_char": 157898,
+      "source_end_char": 159195,
+      "source_blob_sha": "2c3d9d2093b9d36f99a15538f27164f8eec00414",
+      "paragraph_ids": [
+        "relationship_map-paragraph-0039"
+      ],
+      "selected_paragraph_ids": [
+        "relationship_map-paragraph-0039"
+      ],
+      "literal_umbra_mentions": 7,
+      "priority": "P1_identity_knowledge",
+      "scope_status": "targeted_evidence_added",
+      "new_case_ids": [
+        "UHR-017"
+      ],
+      "full_section_reconciliation": "still_pending",
+      "notes": "Only quoted fact-level evidence reviewed; unrelated content remains open."
+    },
+    {
+      "domain": "relationship_map",
+      "source_section_id": "relationship_map-section-051",
+      "heading": "## Umbra and Phill — shared Realm resonance and planned disclosure (ALT-SYNC-20261025-038)",
+      "source_start_char": 159195,
+      "source_end_char": 161114,
+      "source_blob_sha": "2c3d9d2093b9d36f99a15538f27164f8eec00414",
+      "paragraph_ids": [
+        "relationship_map-paragraph-0040"
+      ],
+      "selected_paragraph_ids": [
+        "relationship_map-paragraph-0040"
+      ],
+      "literal_umbra_mentions": 6,
+      "priority": "P1_identity_knowledge",
+      "scope_status": "not_yet_targeted",
+      "new_case_ids": [],
+      "full_section_reconciliation": "still_pending",
+      "notes": "Requires source-led semantic review; literal mention may be incidental and is not evidence of current status."
+    },
+    {
+      "domain": "relationship_map",
+      "source_section_id": "relationship_map-section-052",
+      "heading": "## Umbra and Phill — Owlbra evenings, precognition and authority (ALT-SYNC-20261025-039)",
+      "source_start_char": 161114,
+      "source_end_char": 162938,
+      "source_blob_sha": "2c3d9d2093b9d36f99a15538f27164f8eec00414",
+      "paragraph_ids": [
+        "relationship_map-paragraph-0041"
+      ],
+      "selected_paragraph_ids": [
+        "relationship_map-paragraph-0041"
+      ],
+      "literal_umbra_mentions": 6,
+      "priority": "P1_identity_knowledge",
+      "scope_status": "targeted_evidence_added",
+      "new_case_ids": [
+        "UHR-016",
+        "UHR-017",
+        "UHR-022"
+      ],
+      "full_section_reconciliation": "still_pending",
+      "notes": "Only quoted fact-level evidence reviewed; unrelated content remains open."
+    },
+    {
+      "domain": "relationship_map",
+      "source_section_id": "relationship_map-section-055",
+      "heading": "## Umbra and Phill — second senior meeting, review process and Arbiter presentation (ALT-SYNC-20261027-045)",
+      "source_start_char": 169075,
+      "source_end_char": 171102,
+      "source_blob_sha": "2c3d9d2093b9d36f99a15538f27164f8eec00414",
+      "paragraph_ids": [
+        "relationship_map-paragraph-0044"
+      ],
+      "selected_paragraph_ids": [
+        "relationship_map-paragraph-0044"
+      ],
+      "literal_umbra_mentions": 6,
+      "priority": "P2_boundary_commitment",
+      "scope_status": "targeted_evidence_added",
+      "new_case_ids": [
+        "UHR-018"
+      ],
+      "full_section_reconciliation": "still_pending",
+      "notes": "Only quoted fact-level evidence reviewed; unrelated content remains open."
+    },
+    {
+      "domain": "relationship_map",
+      "source_section_id": "relationship_map-section-057",
+      "heading": "## Umbra, Phill and the Academy — last night to lunch (ALT-SYNC-20261029-056)",
+      "source_start_char": 174090,
+      "source_end_char": 175988,
+      "source_blob_sha": "2c3d9d2093b9d36f99a15538f27164f8eec00414",
+      "paragraph_ids": [
+        "relationship_map-paragraph-0046"
+      ],
+      "selected_paragraph_ids": [
+        "relationship_map-paragraph-0046"
+      ],
+      "literal_umbra_mentions": 6,
+      "priority": "P1_identity_knowledge",
+      "scope_status": "targeted_evidence_added",
+      "new_case_ids": [
+        "UHR-019"
+      ],
+      "full_section_reconciliation": "still_pending",
+      "notes": "Only quoted fact-level evidence reviewed; unrelated content remains open."
+    },
+    {
+      "domain": "relationship_map",
+      "source_section_id": "relationship_map-section-058",
+      "heading": "## Lunch end and Response to Compromise — ALT-SYNC-20261029-057",
+      "source_start_char": 175988,
+      "source_end_char": 176536,
+      "source_blob_sha": "2c3d9d2093b9d36f99a15538f27164f8eec00414",
+      "paragraph_ids": [
+        "relationship_map-paragraph-0047"
+      ],
+      "selected_paragraph_ids": [
+        "relationship_map-paragraph-0047"
+      ],
+      "literal_umbra_mentions": 1,
+      "priority": "P2_boundary_commitment",
+      "scope_status": "targeted_evidence_added",
+      "new_case_ids": [
+        "UHR-021"
+      ],
+      "full_section_reconciliation": "still_pending",
+      "notes": "Only quoted fact-level evidence reviewed; unrelated content remains open."
+    },
+    {
+      "domain": "relationship_map",
+      "source_section_id": "relationship_map-section-059",
+      "heading": "## 29/30 October afternoon and evening — the brothers, Umbra and the Academy (ALT-SYNC-20261030-059)",
+      "source_start_char": 176536,
+      "source_end_char": 177944,
+      "source_blob_sha": "2c3d9d2093b9d36f99a15538f27164f8eec00414",
+      "paragraph_ids": [
+        "relationship_map-paragraph-0048"
+      ],
+      "selected_paragraph_ids": [
+        "relationship_map-paragraph-0048"
+      ],
+      "literal_umbra_mentions": 5,
+      "priority": "P1_identity_knowledge",
+      "scope_status": "not_yet_targeted",
+      "new_case_ids": [],
+      "full_section_reconciliation": "still_pending",
+      "notes": "Requires source-led semantic review; literal mention may be incidental and is not evidence of current status."
+    },
+    {
+      "domain": "relationship_map",
+      "source_section_id": "relationship_map-section-060",
+      "heading": "## Currentization — ALT-SYNC-20261030-060",
+      "source_start_char": 177944,
+      "source_end_char": 178536,
+      "source_blob_sha": "2c3d9d2093b9d36f99a15538f27164f8eec00414",
+      "paragraph_ids": [
+        "relationship_map-paragraph-0049"
+      ],
+      "selected_paragraph_ids": [
+        "relationship_map-paragraph-0049"
+      ],
+      "literal_umbra_mentions": 1,
+      "priority": "P1_identity_knowledge",
+      "scope_status": "not_yet_targeted",
+      "new_case_ids": [],
+      "full_section_reconciliation": "still_pending",
+      "notes": "Requires source-led semantic review; literal mention may be incidental and is not evidence of current status."
+    },
+    {
+      "domain": "relationship_map",
+      "source_section_id": "relationship_map-section-062",
+      "heading": "## Currentization — ALT-SYNC-20261101-062",
+      "source_start_char": 178980,
+      "source_end_char": 179370,
+      "source_blob_sha": "2c3d9d2093b9d36f99a15538f27164f8eec00414",
+      "paragraph_ids": [
+        "relationship_map-paragraph-0050"
+      ],
+      "selected_paragraph_ids": [
+        "relationship_map-paragraph-0050"
+      ],
+      "literal_umbra_mentions": 4,
+      "priority": "P3_portrayal_incidental",
+      "scope_status": "not_yet_targeted",
+      "new_case_ids": [],
+      "full_section_reconciliation": "still_pending",
+      "notes": "Requires source-led semantic review; literal mention may be incidental and is not evidence of current status."
+    },
+    {
+      "domain": "relationship_map",
+      "source_section_id": "relationship_map-section-064",
+      "heading": "## Currentization — ALT-SYNC-20261102-076",
+      "source_start_char": 179733,
+      "source_end_char": 180739,
+      "source_blob_sha": "2c3d9d2093b9d36f99a15538f27164f8eec00414",
+      "paragraph_ids": [
+        "relationship_map-paragraph-0051"
+      ],
+      "selected_paragraph_ids": [
+        "relationship_map-paragraph-0051"
+      ],
+      "literal_umbra_mentions": 5,
+      "priority": "P1_identity_knowledge",
+      "scope_status": "targeted_evidence_added",
+      "new_case_ids": [
+        "UHR-023"
+      ],
+      "full_section_reconciliation": "still_pending",
+      "notes": "Only quoted fact-level evidence reviewed; unrelated content remains open."
+    },
+    {
+      "domain": "relationship_map",
+      "source_section_id": "relationship_map-section-066",
+      "heading": "## Currentization — ALT-SYNC-20261102-081",
+      "source_start_char": 181060,
+      "source_end_char": 182167,
+      "source_blob_sha": "2c3d9d2093b9d36f99a15538f27164f8eec00414",
+      "paragraph_ids": [
+        "relationship_map-paragraph-0052"
+      ],
+      "selected_paragraph_ids": [
+        "relationship_map-paragraph-0052"
+      ],
+      "literal_umbra_mentions": 5,
+      "priority": "P2_boundary_commitment",
+      "scope_status": "not_yet_targeted",
+      "new_case_ids": [],
+      "full_section_reconciliation": "still_pending",
+      "notes": "Requires source-led semantic review; literal mention may be incidental and is not evidence of current status."
+    },
+    {
+      "domain": "relationship_map",
+      "source_section_id": "relationship_map-section-067",
+      "heading": "## Currentization — ALT-SYNC-20261102-082",
+      "source_start_char": 182167,
+      "source_end_char": 182514,
+      "source_blob_sha": "2c3d9d2093b9d36f99a15538f27164f8eec00414",
+      "paragraph_ids": [
+        "relationship_map-paragraph-0053"
+      ],
+      "selected_paragraph_ids": [
+        "relationship_map-paragraph-0053"
+      ],
+      "literal_umbra_mentions": 1,
+      "priority": "P3_portrayal_incidental",
+      "scope_status": "not_yet_targeted",
+      "new_case_ids": [],
+      "full_section_reconciliation": "still_pending",
+      "notes": "Requires source-led semantic review; literal mention may be incidental and is not evidence of current status."
+    },
+    {
+      "domain": "relationship_map",
+      "source_section_id": "relationship_map-section-069",
+      "heading": "## Currentization — ALT-SYNC-20261103-085 (owner ruling, `ALT-SYNC-20261103-085`)",
+      "source_start_char": 183005,
+      "source_end_char": 183814,
+      "source_blob_sha": "2c3d9d2093b9d36f99a15538f27164f8eec00414",
+      "paragraph_ids": [
+        "relationship_map-paragraph-0054"
+      ],
+      "selected_paragraph_ids": [
+        "relationship_map-paragraph-0054"
+      ],
+      "literal_umbra_mentions": 1,
+      "priority": "P1_identity_knowledge",
+      "scope_status": "targeted_evidence_added",
+      "new_case_ids": [
+        "UHR-021"
+      ],
+      "full_section_reconciliation": "still_pending",
+      "notes": "Only quoted fact-level evidence reviewed; unrelated content remains open."
+    },
+    {
+      "domain": "relationship_map",
+      "source_section_id": "relationship_map-section-070",
+      "heading": "## Currentization — ALT-SYNC-20261104-089",
+      "source_start_char": 183814,
+      "source_end_char": 184659,
+      "source_blob_sha": "2c3d9d2093b9d36f99a15538f27164f8eec00414",
+      "paragraph_ids": [
+        "relationship_map-paragraph-0055"
+      ],
+      "selected_paragraph_ids": [
+        "relationship_map-paragraph-0055"
+      ],
+      "literal_umbra_mentions": 1,
+      "priority": "P1_identity_knowledge",
+      "scope_status": "targeted_evidence_added",
+      "new_case_ids": [
+        "UHR-022"
+      ],
+      "full_section_reconciliation": "still_pending",
+      "notes": "Only quoted fact-level evidence reviewed; unrelated content remains open."
+    },
+    {
+      "domain": "relationship_map",
+      "source_section_id": "relationship_map-section-071",
+      "heading": "## Currentization — ALT-SYNC-20261105-094",
+      "source_start_char": 184659,
+      "source_end_char": 185340,
+      "source_blob_sha": "2c3d9d2093b9d36f99a15538f27164f8eec00414",
+      "paragraph_ids": [
+        "relationship_map-paragraph-0056"
+      ],
+      "selected_paragraph_ids": [
+        "relationship_map-paragraph-0056"
+      ],
+      "literal_umbra_mentions": 1,
+      "priority": "P2_boundary_commitment",
+      "scope_status": "not_yet_targeted",
+      "new_case_ids": [],
+      "full_section_reconciliation": "still_pending",
+      "notes": "Requires source-led semantic review; literal mention may be incidental and is not evidence of current status."
+    },
+    {
+      "domain": "relationship_map",
+      "source_section_id": "relationship_map-section-073",
+      "heading": "## Currentization — ALT-SYNC-20261107-098",
+      "source_start_char": 186026,
+      "source_end_char": 186585,
+      "source_blob_sha": "2c3d9d2093b9d36f99a15538f27164f8eec00414",
+      "paragraph_ids": [
+        "relationship_map-paragraph-0057"
+      ],
+      "selected_paragraph_ids": [
+        "relationship_map-paragraph-0057"
+      ],
+      "literal_umbra_mentions": 1,
+      "priority": "P1_identity_knowledge",
+      "scope_status": "not_yet_targeted",
+      "new_case_ids": [],
+      "full_section_reconciliation": "still_pending",
+      "notes": "Requires source-led semantic review; literal mention may be incidental and is not evidence of current status."
+    },
+    {
+      "domain": "relationship_map",
+      "source_section_id": "relationship_map-section-074",
+      "heading": "## Currentization — ALT-SYNC-20261108-099",
+      "source_start_char": 186585,
+      "source_end_char": 187252,
+      "source_blob_sha": "2c3d9d2093b9d36f99a15538f27164f8eec00414",
+      "paragraph_ids": [
+        "relationship_map-paragraph-0058"
+      ],
+      "selected_paragraph_ids": [
+        "relationship_map-paragraph-0058"
+      ],
+      "literal_umbra_mentions": 1,
+      "priority": "P1_identity_knowledge",
+      "scope_status": "not_yet_targeted",
+      "new_case_ids": [],
+      "full_section_reconciliation": "still_pending",
+      "notes": "Requires source-led semantic review; literal mention may be incidental and is not evidence of current status."
+    },
+    {
+      "domain": "relationship_map",
+      "source_section_id": "relationship_map-section-075",
+      "heading": "## Currentization — ALT-SYNC-20261108-100 (sources `TX-ASC-20261108-007`–`-022`, callbacks 167–173)",
+      "source_start_char": 187252,
+      "source_end_char": 188452,
+      "source_blob_sha": "2c3d9d2093b9d36f99a15538f27164f8eec00414",
+      "paragraph_ids": [
+        "relationship_map-paragraph-0059"
+      ],
+      "selected_paragraph_ids": [
+        "relationship_map-paragraph-0059"
+      ],
+      "literal_umbra_mentions": 4,
+      "priority": "P1_identity_knowledge",
+      "scope_status": "targeted_evidence_added",
+      "new_case_ids": [
+        "UHR-015",
+        "UHR-024"
+      ],
+      "full_section_reconciliation": "still_pending",
+      "notes": "Only quoted fact-level evidence reviewed; unrelated content remains open."
+    },
+    {
+      "domain": "relationship_map",
+      "source_section_id": "relationship_map-section-076",
+      "heading": "## Currentization — ALT-SYNC-20261109-101 (sources `TX-ASC-20261108-023`/`-024` and `TX-ASC-20261109-004`/`-005`, callbacks 174–175)",
+      "source_start_char": 188452,
+      "source_end_char": 189596,
+      "source_blob_sha": "2c3d9d2093b9d36f99a15538f27164f8eec00414",
+      "paragraph_ids": [
+        "relationship_map-paragraph-0060"
+      ],
+      "selected_paragraph_ids": [
+        "relationship_map-paragraph-0060"
+      ],
+      "literal_umbra_mentions": 2,
+      "priority": "P1_identity_knowledge",
+      "scope_status": "not_yet_targeted",
+      "new_case_ids": [],
+      "full_section_reconciliation": "still_pending",
+      "notes": "Requires source-led semantic review; literal mention may be incidental and is not evidence of current status."
+    },
+    {
+      "domain": "relationship_map",
+      "source_section_id": "relationship_map-section-078",
+      "heading": "## Currentization — ALT-SYNC-20261109-103: toast and chosen-brother announcement",
+      "source_start_char": 192161,
+      "source_end_char": 194015,
+      "source_blob_sha": "2c3d9d2093b9d36f99a15538f27164f8eec00414",
+      "paragraph_ids": [
+        "relationship_map-paragraph-0062"
+      ],
+      "selected_paragraph_ids": [
+        "relationship_map-paragraph-0062"
+      ],
+      "literal_umbra_mentions": 4,
+      "priority": "P1_identity_knowledge",
+      "scope_status": "not_yet_targeted",
+      "new_case_ids": [],
+      "full_section_reconciliation": "still_pending",
+      "notes": "Requires source-led semantic review; literal mention may be incidental and is not evidence of current status."
+    }
+  ]
+}

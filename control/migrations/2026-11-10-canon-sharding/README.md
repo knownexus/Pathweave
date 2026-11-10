@@ -21,3 +21,7 @@ Validation: `python3 control/tools/validate_canon_shard_previews.py validate` pl
 ## Umbra paragraph-source preview
 
 [17 small exact-text files with 214 original-paragraph routes](umbra_passages/README.md). This passage-excerpt layer includes 110 candidate paragraphs, with 104 original-source-only paragraphs still explicitly indexed. It is a non-authoritative engineering aid, not a replacement for the numbered canon.
+
+## Historical reconciliation — follow-up
+
+[Umbra's second fact-level historical review](normalization/pilots/umbra/FOLLOWUP_REVIEW.md) links 15 additional candidates to 32 exact source quotations and maintains the 61-section review queue. All candidate claims and full sections remain explicitly non-authoritative/pending review.

@@ -1,6 +1,6 @@
 # Canon sharding migration — development branch only
 
-**Status:** Exact-source previews, character/relationship routes, candidate ownership, Umbra claim/history reviews and paragraph-level source-excerpt routing are staged. No active authority cutover, runtime redirection or live canon changes.
+**Status:** Lossless previews, subject routing, complete candidate ownership, Umbra's first historical reconciliation, exact paragraph excerpts, and a second 61-section triage with 15 new fact-level cases are staged. No live authority or runtime cutover.
 
 **Development branch:** `work/canon-sharding-2026-11-10` at original parent `8a014271b84085fb27a954bf012f9b9fc0f20807`.
 
@@ -98,3 +98,13 @@ The manifests also track runs for oversized paragraphs, part-local spans, origin
 Selector limitations matter: cover `Vi`, pronouns and unspoken identities are **not** automatically collapsed into Umbra, and unmatched source sections lie outside the excerpt inventory. The existing **61 sections without targeted fact-transition reviews** and **116 broad mixed-topic section reconciliations** remain pending. This milestone builds an auditable, more efficient read route—not semantic clearance or measured API savings.
 
 Local checks: `python3 control/tools/validate_umbra_passages.py validate` and `python3 control/tools/test_validate_umbra_passages.py`.
+
+## Phase 2d: follow-up historical review and queued reconciliation
+
+The follow-up casebook adds **15 provisional, source-anchored fact reviews** supported by **32 exact quotations** covering Umbra's early life, Court founding principles, personal autonomy, Saelis, training/contract boundaries, Tessa's hidden knowledge, Owlbra cover visibility, separate proposed governance, chosen marks/Sable, family audience restrictions, Academy Vex identities, scoped private disclosure, garden plans, and conditional assassin work.
+
+The follow-up queue accounts for the **61 sections that had no fact-level historical review in Phase 2b**: 19 now contain cited new fact evidence, 42 remain untargeted. Together with the original 15 targeted sections, **34 of the 76** literal-Umbra source sections now contain at least one narrowly scoped claim review. **Every one of the 76 remains open for complete section reconciliation**. The broader 116-section ownership review queue is unchanged.
+
+The machine labels `P1_identity_knowledge`/`P2_boundary_commitment`/`P3_portrayal_incidental` are *keyword-based review-priority suggestions*, not semantic accuracy, historical truth or authority. They direct manual attention, and may be wrong for specific passages. `FOLLOWUP_REVIEW.json` anchors candidate evidence to original SHA-pinned text and paragraph routes; the validator recomputes citations, queue coverage, scope and status, and forbids silent promotion.
+
+Next: review remaining 42 untargeted source sections, verify exact transcript evidence for ambiguity-sensitive cases, reconcile mixed-topic ownership against the PENDING ledger and design an atomic authority cutover only after that work passes.

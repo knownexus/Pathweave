@@ -42,3 +42,7 @@ The next phase should produce one **verified reconciled portrayal/relationship s
 ## Paragraph-level evidence routing
 
 [Umbra paragraph-excerpt preview](../umbra_passages/README.md) now maps 214 original paragraphs within the 76 candidate source sections. Of these, 110 exact passages are copied into 17 small files and 104 are left in their originals with explicit locators. Neither those extracted passages nor the source-section inventory can be marked reconciled merely because they have retrieval routes.
+
+## Second Umbra historical review pass
+
+[Follow-up casebook and remaining 61-section queue](pilots/umbra/FOLLOWUP_REVIEW.md): 15 new candidate cases grounded in 32 exact quotations; 19 newly targeted sections, 42 untargeted. This does not close a whole source section or any broader ownership item.

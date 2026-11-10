@@ -632,6 +632,37 @@ if umbra_passage_root.is_dir():
             except Exception as exc:
                 error(f"Umbra paragraph excerpt validation failed: {exc}")
 
+# Umbra follow-up historical review candidate scope ---------------------------
+# Validate 61-section queue, exact quotes and mandatory non-activation.
+umbra_followup = ROOT / (
+    "control/migrations/2026-11-10-canon-sharding/"
+    "normalization/pilots/umbra/FOLLOWUP_REVIEW.json"
+)
+if umbra_followup.is_file():
+    followup_checker = ROOT / "control/tools/validate_umbra_followup_review.py"
+    if not followup_checker.is_file():
+        error("Umbra historical follow-up exists without validator")
+    else:
+        try:
+            followup_spec = importlib.util.spec_from_file_location(
+                "validate_umbra_followup_review", followup_checker
+            )
+            if followup_spec is None or followup_spec.loader is None:
+                raise ValueError("could not load follow-up validator")
+            if str(followup_checker.parent) not in sys.path:
+                sys.path.insert(0, str(followup_checker.parent))
+            followup_module = importlib.util.module_from_spec(followup_spec)
+            followup_spec.loader.exec_module(followup_module)
+            receipt = followup_module.validate(ROOT)
+            print(
+                "ASCENDANT Umbra follow-up: "
+                f"{receipt['new_claim_level_cases']} candidate reviews, "
+                f"{receipt['still_without_targeted_review']} sections still untargeted; "
+                "preview only"
+            )
+        except Exception as exc:
+            error(f"Umbra historical follow-up validation failed: {exc}")
+
 # Startup budget -------------------------------------------------------------
 # The core set startup_check.py emits must stay small enough for a fast,
 # reliable [[start]]. Over budget means it is time to rotate the ledger/state.

@@ -70,6 +70,7 @@ jobs:
           python control/tools/test_validate_reconciliation_pilot.py
           python control/tools/test_validate_umbra_history_review.py
           python control/tools/test_validate_umbra_passages.py
+          python control/tools/test_validate_umbra_followup_review.py
       - name: Validate transcript source hygiene
         if: ${{ !cancelled() }}
         shell: bash
