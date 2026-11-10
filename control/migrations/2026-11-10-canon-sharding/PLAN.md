@@ -1,0 +1,39 @@
+# Canon sharding migration — development branch only
+
+**Status:** Phase 0 inventory and lossless World Glossary pilot staged; no authority cutover. The `main` branch stays the sole live story-canon authority.
+
+**Development branch:** `work/canon-sharding-2026-11-10` at original parent `8a014271b84085fb27a954bf012f9b9fc0f20807`.
+
+## Non-negotiable invariants
+
+1. Git branches are tooling/transaction workspaces, not new story-canon identities. Keep `ROOT` and `ASCENDANT` separate and leave `control/branch_registry.yaml` untouched until a deliberately reviewed routing change.
+2. No migration preview can override `canons/ASCENDANT/10_World_Glossary.md`, numbered high-authority files, PENDING ledger, or live `main`.
+3. Preserve **every original byte** of source content and all provenance identifiers in a lossless baseline. Superseded claims may be marked and routed, never silently erased.
+4. When moving authority, update the numbered entrypoint, routing manual, startup checker, validator, sync target routing, mirrors and source links **together**, then verify that commit.
+5. Do not alter the live session state, ledger, immutable captures, manifests, or package payloads as part of structural refactoring.
+
+## Phases and acceptance gates
+
+**0. Baseline and pilot (started).** Inventory sizes, capture source Git blob SHAs, create lossless glossary preview, and verify exact reconstruction. The preview is not canon.
+
+**1. Authority manifest architecture.** Specify canonical ownership for `01`, `02`, `03`, `04`, `05`, `07b`, `10`; define a stable shard locator and redirect semantics. Extend `00b`, `00d`, `startup_check.py`, validator and sync instructions. Preserve numbered entrypoints.
+
+**2. Glossary cutover.** Reconcile dated additions into topical files after resolving supersessions from higher-authority sources; keep exact archived original. Search for stale links and confirm `10_World_Glossary.md` index resolves all existing terms. No automatic promotion from this preview.
+
+**3. Primary portrayal domains.** Character Bible and Relationship Map: global invariants in their numbered entrypoint plus authoritative per-character/per-relationship shards. Existing character sheets remain mirrors, never authoritative substitutes.
+
+**4. Threads, mechanics, statistics and timeline.** Reorganise open-thread records with stable IDs, move detailed 07b mechanic domains, retain every explicit stat value in File 02/02b, and route chronology by event/arc.
+
+**5. Regression and review.** Run startup gate + CI validator, exact token and GitHub-call benchmarks, provenance/knowledge tests, owner correction tests, ROOT isolation, checkpoint and sync simulations, and compare final branch against then-current `main` before merging.
+
+## First-stage regression cases
+
+- All glossary preview chunks reassemble into exactly the `10_World_Glossary.md` Git blob from the recorded baseline.
+- Searching for a glossary heading returns at least one preview shard route and always reveals that preview is non-authoritative.
+- `[[start]]`, `[[refresh]]`, `[[checkpoint]]` and `[[sync]]` continue to reference **live `main`**, not the development branch.
+- Private knowledge/character relationships stay bound to higher-priority authority and newest PENDING changes.
+- No canon or transcript content changes on the feature branch until the new routing and tests are complete.
+
+## Intended benefit and measurement
+
+Target single-topic reads of 2–6K tokens versus monolithic 20–90K token files where full-file reads were previously required. These are **per-lookup targets**, not measured overall reductions. Baseline performance against existing line-range retrieval and compare read latency, tokens, accuracy, and write amplification.

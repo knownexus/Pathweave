@@ -1,0 +1,92 @@
+{
+  "schema": 1,
+  "kind": "NON_AUTHORITY_LOSSLESS_REHEARSAL",
+  "source_ref": "8a014271b84085fb27a954bf012f9b9fc0f20807",
+  "source_path": "canons/ASCENDANT/10_World_Glossary.md",
+  "source_blob_sha": "767c7819b130792ca1294760d7692c163b80cd66",
+  "source_chars": 82547,
+  "part_count": 9,
+  "parts": [
+    {
+      "path": "glossary_preview/parts/00-preface.md",
+      "start_char": 0,
+      "end_char": 1213,
+      "chars": 1213,
+      "estimated_tokens": 303,
+      "first_heading": "(preamble)",
+      "last_heading": "(preamble)"
+    },
+    {
+      "path": "glossary_preview/parts/01-deep-time-and-places.md",
+      "start_char": 1213,
+      "end_char": 7641,
+      "chars": 6428,
+      "estimated_tokens": 1607,
+      "first_heading": "## Deep-time and divine manifestation lore — 2026-11-05",
+      "last_heading": "## Places"
+    },
+    {
+      "path": "glossary_preview/parts/02-factions-and-equipment.md",
+      "start_char": 7641,
+      "end_char": 15043,
+      "chars": 7402,
+      "estimated_tokens": 1851,
+      "first_heading": "## Factions / Organizations",
+      "last_heading": "## Items / Equipment"
+    },
+    {
+      "path": "glossary_preview/parts/03-systems-and-flavour.md",
+      "start_char": 15043,
+      "end_char": 25666,
+      "chars": 10623,
+      "estimated_tokens": 2656,
+      "first_heading": "## Systems & World-Flavor Terms",
+      "last_heading": "## Systems & World-Flavor Terms"
+    },
+    {
+      "path": "glossary_preview/parts/04-titles-and-events.md",
+      "start_char": 25666,
+      "end_char": 35956,
+      "chars": 10290,
+      "estimated_tokens": 2573,
+      "first_heading": "## Titles / Nicknames",
+      "last_heading": "## Running Gags, Catchphrases & Named Events"
+    },
+    {
+      "path": "glossary_preview/parts/05-addenda-sep29-oct02.md",
+      "start_char": 35956,
+      "end_char": 48240,
+      "chars": 12284,
+      "estimated_tokens": 3071,
+      "first_heading": "## Live Glossary Additions — CP-20260929-001",
+      "last_heading": "## Live Glossary Additions — SYNC-20261002-002"
+    },
+    {
+      "path": "glossary_preview/parts/06-addenda-oct03-oct04.md",
+      "start_char": 48240,
+      "end_char": 57678,
+      "chars": 9438,
+      "estimated_tokens": 2360,
+      "first_heading": "## ALT Glossary Additions — ALT-SYNC-20261003-001",
+      "last_heading": "## ALT Glossary Additions — ALT-SYNC-20261004-003 (PARTIAL — SOURCE COVERAGE INCOMPLETE)"
+    },
+    {
+      "path": "glossary_preview/parts/07-addenda-oct05-oct22.md",
+      "start_char": 57678,
+      "end_char": 69726,
+      "chars": 12048,
+      "estimated_tokens": 3012,
+      "first_heading": "## ALT Glossary Additions — ALT-SYNC-20261005-004",
+      "last_heading": "## ASCENDANT Academy first instruction day — ALT-SYNC-20261022-033"
+    },
+    {
+      "path": "glossary_preview/parts/08-addenda-oct27-nov10.md",
+      "start_char": 69726,
+      "end_char": 82547,
+      "chars": 12821,
+      "estimated_tokens": 3205,
+      "first_heading": "## ASCENDANT Glossary Additions — ALT-SYNC-20261027-043 (22–27 October)",
+      "last_heading": "## Additions — ALT-SYNC-20261110-105 (sources `TX-ASC-20261110-001`–`-005`, callbacks 182–186)"
+    }
+  ]
+}
