@@ -1,6 +1,6 @@
 # Canon sharding migration — development branch only
 
-**Status:** Three lossless previews plus candidate subject/relationship cross-reference indexes are staged and validated on the engineering branch. No authoritative cutover, runtime redirection or live canon changes.
+**Status:** Lossless shards, subject cross-reference routes, and candidate authority ownership for every Character Bible / Relationship Map source section are staged. **No authoritative cutover, runtime redirection or live canon changes.**
 
 **Development branch:** `work/canon-sharding-2026-11-10` at original parent `8a014271b84085fb27a954bf012f9b9fc0f20807`.
 
@@ -57,3 +57,16 @@ Ambiguous aliases are intentionally constrained: Mira ≠ Meira, Art ≠ Artemis
 Run `python3 control/tools/validate_subject_route_previews.py validate`, or use `subject umbra` and `relationship phill_umbra` for exact source routes. These are static snapshots of source commit `8a014271` and fail validation if the numbered source changes.
 
 **Still required for an authoritative cutover:** reconcile dated additions with the current PENDING ledger, choose one authoritative home per fact, implement active manifest and sync routing atomically with required safeguards and tests, and rebase against then-current main.
+
+## Phase 1c: complete candidate-section ownership
+
+`normalization/ownership.json` assigns **all 156 source sections** in Files 01 and 03 to one of three classifications:
+- 38 single-topic sections that may be extracted exactly into a future authority shard (subject/relationship-specific, pending later-date reconciliation);
+- 116 dated, ambiguous, multi-topic or unresolved sections requiring source-by-source reconciliation;
+- two numbered entrypoint/preamble sections to preserve as indexes.
+
+The 116 unresolved allocations are **not errors or missing facts**: they are explicit gates against silently rewriting append-only `ALT-SYNC` additions. Every section retains source offsets, the unchanged source blob SHA, the list of lossless fragments, and an explicit `can_activate_without_review: false` flag. The validator fails closed if any source section disappears, gets an unsafe premature owner, or becomes implicitly active.
+
+File 01: 20 exact candidates, 54 review cases, 1 index. File 03: 18 exact candidates, 62 review cases, 1 index.
+
+Next safe step: reconcile dated additions for one character/relationship at a time, preserve superseded/uncertain provenance and verify against stat sheets, character knowledge boundaries, relationship hierarchy and all PENDING ledger overrides. A future active-manifest cutover must update numbered entrypoints + startup/sync + validator atomically.

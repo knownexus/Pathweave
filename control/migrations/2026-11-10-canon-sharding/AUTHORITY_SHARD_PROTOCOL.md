@@ -70,6 +70,17 @@ Use `control/tools/validate_subject_route_previews.py` with `validate`, `subject
 
 Strict alias constraints matter: the literal text `Jake` may denote the Academy cover for Phill, not Jake Thayne; `Vi` is an Academy cover, not an automatic mention of Umbra; `Nessa` is not an automatic mention of Art. Bare `Nevermore` may denote a place although Eve = Nevermore. Ambiguity is deliberately preserved.
 
+## Complete source-section ownership inventory (IMPLEMENTED, INACTIVE)
+
+The `normalization/ownership.json` pilot covers every original `##` section of Files 01 and 03 at exact code-point offsets, including preambles and historical additions. The three decisions are:
+- `entrypoint_preserve`: the original preamble stays an index candidate;
+- `exact_extraction_candidate`: one obvious subject/relationship heading, but **not** permission to activate an unreconciled profile;
+- `reconciliation_required`: dated, mixed-topic, unresolved, ambiguity-sensitive or cross-tier text, with **no proposed canonical owner** until reviewed.
+
+All entries carry `can_activate_without_review: false`. `control/tools/validate_authority_ownership_preview.py` verifies coverage, source blob and shard references; its tests inject missing sections and premature activation attempts. No original character, relationship, stat, rule, ledger or transcript files have been rewritten.
+
+The next migration must reconcile later dated mentions into the proper future file and flag contradictions explicitly, while preserving all historical bytes. Only then can the active authority manifest and runtime/sync routers be changed in one verified transaction.
+
 ## Planned cutover gate (DEFERRED)
 
 1. Rebase from current live `main`; rerun hash/coverage checks against then-current sources and reconcile all newly added canon/PENDING entries.

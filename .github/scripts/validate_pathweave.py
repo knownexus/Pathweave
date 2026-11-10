@@ -510,6 +510,31 @@ if subject_catalog.is_file():
         except Exception as exc:
             error(f"ASCENDANT subject-route preview validation failed: {exc}")
 
+# Candidate canon ownership map -----------------------------------------------
+# Every section has an exact source route; no proposed destination is active.
+candidate_ownership = ROOT / "control/migrations/2026-11-10-canon-sharding/normalization/ownership.json"
+if candidate_ownership.is_file():
+    ownership_verifier = ROOT / "control/tools/validate_authority_ownership_preview.py"
+    if not ownership_verifier.is_file():
+        error("canon ownership preview exists without verifier")
+    else:
+        try:
+            ownership_spec = importlib.util.spec_from_file_location(
+                "validate_authority_ownership_preview", ownership_verifier
+            )
+            if ownership_spec is None or ownership_spec.loader is None:
+                raise ValueError("cannot import canon ownership verifier")
+            if str(ownership_verifier.parent) not in sys.path:
+                sys.path.insert(0, str(ownership_verifier.parent))
+            ownership_module = importlib.util.module_from_spec(ownership_spec)
+            ownership_spec.loader.exec_module(ownership_module)
+            result = ownership_module.validate_ownership(ROOT)
+            print("ASCENDANT candidate ownership: "
+                  f"{sum(d['source_sections'] for d in result['domains'])} sections checked, "
+                  "no authority cutover")
+        except Exception as exc:
+            error(f"ASCENDANT candidate ownership verification failed: {exc}")
+
 # Startup budget -------------------------------------------------------------
 # The core set startup_check.py emits must stay small enough for a fast,
 # reliable [[start]]. Over budget means it is time to rotate the ledger/state.

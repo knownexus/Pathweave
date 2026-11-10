@@ -1,0 +1,2059 @@
+{
+  "schema": 1,
+  "kind": "NON_AUTHORITY_CANDIDATE_OWNERSHIP",
+  "canon": "ASCENDANT",
+  "authority_mode": "preview_only",
+  "status": "proposal_not_promoted",
+  "source_ref": "8a014271b84085fb27a954bf012f9b9fc0f20807",
+  "domains": [
+    {
+      "domain": "character_bible",
+      "source_path": "canons/ASCENDANT/01_Character_Bible.md",
+      "source_blob_sha": "369652f15c1378023b76f5095cab236a11a97ce9",
+      "source_chars": 301777,
+      "source_preview_manifest": "control/migrations/2026-11-10-canon-sharding/character_bible_preview/manifest.json",
+      "sections": [
+        {
+          "section_id": "character_bible-section-000",
+          "heading": "(preamble)",
+          "source_start_char": 0,
+          "source_end_char": 107,
+          "source_part_indices": [
+            0
+          ],
+          "decision": "entrypoint_preserve",
+          "candidate_owner": "authority/character_bible/00_index",
+          "review_reason": "Preamble and domain-wide entrypoint material; preserve exactly.",
+          "can_activate_without_review": false
+        },
+        {
+          "section_id": "character_bible-section-001",
+          "heading": "## Primal Hunter deep time, divine manifestations and quartermaster portrayal — owner correction, 5 November 2026",
+          "source_start_char": 107,
+          "source_end_char": 1921,
+          "source_part_indices": [
+            0
+          ],
+          "decision": "reconciliation_required",
+          "candidate_owner": null,
+          "review_reason": "Cross-domain time/avatar lore; confirm mechanics and portrayal authority.",
+          "can_activate_without_review": false
+        },
+        {
+          "section_id": "character_bible-section-002",
+          "heading": "## Cross-character portrayal and relationship continuity safeguard (current; applies to all relationships)",
+          "source_start_char": 1921,
+          "source_end_char": 4216,
+          "source_part_indices": [
+            0
+          ],
+          "decision": "exact_extraction_candidate",
+          "candidate_owner": "authority/character_bible/shared/cross_character_portrayal_invariants",
+          "review_reason": "Single-topic heading candidate; source must remain exact until reconciled against later updates.",
+          "can_activate_without_review": false
+        },
+        {
+          "section_id": "character_bible-section-003",
+          "heading": "## ASCENDANT Academy first instruction day — ALT-SYNC-20261022-033",
+          "source_start_char": 4216,
+          "source_end_char": 12390,
+          "source_part_indices": [
+            0
+          ],
+          "decision": "reconciliation_required",
+          "candidate_owner": null,
+          "review_reason": "Dated, multi-topic or unresolved additions; allocate each supported fact only after authority/ledger reconciliation.",
+          "can_activate_without_review": false
+        },
+        {
+          "section_id": "character_bible-section-004",
+          "heading": "## ASCENDANT Current Living-State Update — ALT-SYNC-20261022-030 (index discoveries)",
+          "source_start_char": 12390,
+          "source_end_char": 16022,
+          "source_part_indices": [
+            1
+          ],
+          "decision": "reconciliation_required",
+          "candidate_owner": null,
+          "review_reason": "Dated, multi-topic or unresolved additions; allocate each supported fact only after authority/ledger reconciliation.",
+          "can_activate_without_review": false
+        },
+        {
+          "section_id": "character_bible-section-005",
+          "heading": "## ASCENDANT Current Living-State Update — ALT-SYNC-20261022-032 (CP023, owner-confirmed)",
+          "source_start_char": 16022,
+          "source_end_char": 16808,
+          "source_part_indices": [
+            1
+          ],
+          "decision": "reconciliation_required",
+          "candidate_owner": null,
+          "review_reason": "Dated, multi-topic or unresolved additions; allocate each supported fact only after authority/ledger reconciliation.",
+          "can_activate_without_review": false
+        },
+        {
+          "section_id": "character_bible-section-006",
+          "heading": "## ASCENDANT Current Living-State Update — ALT-SYNC-20261022-031 (Academy)",
+          "source_start_char": 16808,
+          "source_end_char": 18187,
+          "source_part_indices": [
+            1
+          ],
+          "decision": "reconciliation_required",
+          "candidate_owner": null,
+          "review_reason": "Dated, multi-topic or unresolved additions; allocate each supported fact only after authority/ledger reconciliation.",
+          "can_activate_without_review": false
+        },
+        {
+          "section_id": "character_bible-section-007",
+          "heading": "## ASCENDANT Current Living-State Update — ALT-SYNC-20261020-025 (index discoveries)",
+          "source_start_char": 18187,
+          "source_end_char": 29153,
+          "source_part_indices": [
+            2
+          ],
+          "decision": "reconciliation_required",
+          "candidate_owner": null,
+          "review_reason": "Dated, multi-topic or unresolved additions; allocate each supported fact only after authority/ledger reconciliation.",
+          "can_activate_without_review": false
+        },
+        {
+          "section_id": "character_bible-section-008",
+          "heading": "## ASCENDANT Current Living-State Update — ALT-SYNC-20261020-024",
+          "source_start_char": 29153,
+          "source_end_char": 31540,
+          "source_part_indices": [
+            2
+          ],
+          "decision": "reconciliation_required",
+          "candidate_owner": null,
+          "review_reason": "Dated, multi-topic or unresolved additions; allocate each supported fact only after authority/ledger reconciliation.",
+          "can_activate_without_review": false
+        },
+        {
+          "section_id": "character_bible-section-009",
+          "heading": "## ASCENDANT Current Living-State Update — ALT-SYNC-20261017-017",
+          "source_start_char": 31540,
+          "source_end_char": 38417,
+          "source_part_indices": [
+            3
+          ],
+          "decision": "reconciliation_required",
+          "candidate_owner": null,
+          "review_reason": "Dated, multi-topic or unresolved additions; allocate each supported fact only after authority/ledger reconciliation.",
+          "can_activate_without_review": false
+        },
+        {
+          "section_id": "character_bible-section-010",
+          "heading": "## Phill",
+          "source_start_char": 38417,
+          "source_end_char": 58977,
+          "source_part_indices": [
+            4,
+            5
+          ],
+          "decision": "exact_extraction_candidate",
+          "candidate_owner": "authority/character_bible/characters/phill",
+          "review_reason": "Single-topic heading candidate; source must remain exact until reconciled against later updates.",
+          "can_activate_without_review": false
+        },
+        {
+          "section_id": "character_bible-section-011",
+          "heading": "## Mira (Mirael Fen)",
+          "source_start_char": 58977,
+          "source_end_char": 77080,
+          "source_part_indices": [
+            6,
+            7
+          ],
+          "decision": "exact_extraction_candidate",
+          "candidate_owner": "authority/character_bible/characters/mira",
+          "review_reason": "Single-topic heading candidate; source must remain exact until reconciled against later updates.",
+          "can_activate_without_review": false
+        },
+        {
+          "section_id": "character_bible-section-012",
+          "heading": "## Blue",
+          "source_start_char": 77080,
+          "source_end_char": 84804,
+          "source_part_indices": [
+            8
+          ],
+          "decision": "exact_extraction_candidate",
+          "candidate_owner": "authority/character_bible/characters/blue",
+          "review_reason": "Single-topic heading candidate; source must remain exact until reconciled against later updates.",
+          "can_activate_without_review": false
+        },
+        {
+          "section_id": "character_bible-section-013",
+          "heading": "## Artemis",
+          "source_start_char": 84804,
+          "source_end_char": 93356,
+          "source_part_indices": [
+            9
+          ],
+          "decision": "exact_extraction_candidate",
+          "candidate_owner": "authority/character_bible/characters/goddess_artemis",
+          "review_reason": "Single-topic heading candidate; source must remain exact until reconciled against later updates.",
+          "can_activate_without_review": false
+        },
+        {
+          "section_id": "character_bible-section-014",
+          "heading": "## Art (formerly \"Young Artemis\"; renamed on-page at Chapter 57)",
+          "source_start_char": 93356,
+          "source_end_char": 113868,
+          "source_part_indices": [
+            10,
+            11
+          ],
+          "decision": "exact_extraction_candidate",
+          "candidate_owner": "authority/character_bible/characters/art",
+          "review_reason": "Single-topic heading candidate; source must remain exact until reconciled against later updates.",
+          "can_activate_without_review": false
+        },
+        {
+          "section_id": "character_bible-section-015",
+          "heading": "## Jake Thayne",
+          "source_start_char": 113868,
+          "source_end_char": 125088,
+          "source_part_indices": [
+            12
+          ],
+          "decision": "exact_extraction_candidate",
+          "candidate_owner": "authority/character_bible/characters/jake_thayne",
+          "review_reason": "Single-topic heading candidate; source must remain exact until reconciled against later updates.",
+          "can_activate_without_review": false
+        },
+        {
+          "section_id": "character_bible-section-016",
+          "heading": "## Villy (Vilastramoz, the Malefic Viper — true/full form)",
+          "source_start_char": 125088,
+          "source_end_char": 132191,
+          "source_part_indices": [
+            13
+          ],
+          "decision": "exact_extraction_candidate",
+          "candidate_owner": "authority/character_bible/characters/villy",
+          "review_reason": "Single-topic heading candidate; source must remain exact until reconciled against later updates.",
+          "can_activate_without_review": false
+        },
+        {
+          "section_id": "character_bible-section-017",
+          "heading": "## Billy (severed incarnation of Vilastramoz)",
+          "source_start_char": 132191,
+          "source_end_char": 136686,
+          "source_part_indices": [
+            14
+          ],
+          "decision": "exact_extraction_candidate",
+          "candidate_owner": "authority/character_bible/characters/billy",
+          "review_reason": "Single-topic heading candidate; source must remain exact until reconciled against later updates.",
+          "can_activate_without_review": false
+        },
+        {
+          "section_id": "character_bible-section-018",
+          "heading": "## Morenaga / Manynaga (the two Minagas)",
+          "source_start_char": 136686,
+          "source_end_char": 143338,
+          "source_part_indices": [
+            15
+          ],
+          "decision": "reconciliation_required",
+          "candidate_owner": null,
+          "review_reason": "Morenaga and Manynaga co-documented; verify distinct identity and knowledge.",
+          "can_activate_without_review": false
+        },
+        {
+          "section_id": "character_bible-section-019",
+          "heading": "## The Wyrmgod",
+          "source_start_char": 143338,
+          "source_end_char": 147089,
+          "source_part_indices": [
+            16
+          ],
+          "decision": "exact_extraction_candidate",
+          "candidate_owner": "authority/character_bible/characters/wyrmgod",
+          "review_reason": "Single-topic heading candidate; source must remain exact until reconciled against later updates.",
+          "can_activate_without_review": false
+        },
+        {
+          "section_id": "character_bible-section-020",
+          "heading": "## Valdemar",
+          "source_start_char": 147089,
+          "source_end_char": 151642,
+          "source_part_indices": [
+            17
+          ],
+          "decision": "exact_extraction_candidate",
+          "candidate_owner": "authority/character_bible/characters/valdemar",
+          "review_reason": "Single-topic heading candidate; source must remain exact until reconciled against later updates.",
+          "can_activate_without_review": false
+        },
+        {
+          "section_id": "character_bible-section-021",
+          "heading": "## Nevermore (\"Eve\")",
+          "source_start_char": 151642,
+          "source_end_char": 162794,
+          "source_part_indices": [
+            18
+          ],
+          "decision": "exact_extraction_candidate",
+          "candidate_owner": "authority/character_bible/characters/eve_nevermore",
+          "review_reason": "Single-topic heading candidate; source must remain exact until reconciled against later updates.",
+          "can_activate_without_review": false
+        },
+        {
+          "section_id": "character_bible-section-022",
+          "heading": "## Sylphie (\"Ree\")",
+          "source_start_char": 162794,
+          "source_end_char": 167657,
+          "source_part_indices": [
+            19
+          ],
+          "decision": "exact_extraction_candidate",
+          "candidate_owner": "authority/character_bible/characters/sylphie",
+          "review_reason": "Single-topic heading candidate; source must remain exact until reconciled against later updates.",
+          "can_activate_without_review": false
+        },
+        {
+          "section_id": "character_bible-section-023",
+          "heading": "## Aeon Clok",
+          "source_start_char": 167657,
+          "source_end_char": 175314,
+          "source_part_indices": [
+            20
+          ],
+          "decision": "exact_extraction_candidate",
+          "candidate_owner": "authority/character_bible/characters/aeon_clok",
+          "review_reason": "Single-topic heading candidate; source must remain exact until reconciled against later updates.",
+          "can_activate_without_review": false
+        },
+        {
+          "section_id": "character_bible-section-024",
+          "heading": "## Meira Dawnleaf",
+          "source_start_char": 175314,
+          "source_end_char": 184420,
+          "source_part_indices": [
+            21
+          ],
+          "decision": "exact_extraction_candidate",
+          "candidate_owner": "authority/character_bible/characters/meira_dawnleaf",
+          "review_reason": "Single-topic heading candidate; source must remain exact until reconciled against later updates.",
+          "can_activate_without_review": false
+        },
+        {
+          "section_id": "character_bible-section-025",
+          "heading": "## Leonard",
+          "source_start_char": 184420,
+          "source_end_char": 187268,
+          "source_part_indices": [
+            22
+          ],
+          "decision": "exact_extraction_candidate",
+          "candidate_owner": "authority/character_bible/characters/leonard",
+          "review_reason": "Single-topic heading candidate; source must remain exact until reconciled against later updates.",
+          "can_activate_without_review": false
+        },
+        {
+          "section_id": "character_bible-section-026",
+          "heading": "## Bruce",
+          "source_start_char": 187268,
+          "source_end_char": 190287,
+          "source_part_indices": [
+            23
+          ],
+          "decision": "exact_extraction_candidate",
+          "candidate_owner": "authority/character_bible/characters/bruce",
+          "review_reason": "Single-topic heading candidate; source must remain exact until reconciled against later updates.",
+          "can_activate_without_review": false
+        },
+        {
+          "section_id": "character_bible-section-027",
+          "heading": "## Minor Characters",
+          "source_start_char": 190287,
+          "source_end_char": 197617,
+          "source_part_indices": [
+            24
+          ],
+          "decision": "reconciliation_required",
+          "candidate_owner": null,
+          "review_reason": "Minor-character grouping needs subject-specific division.",
+          "can_activate_without_review": false
+        },
+        {
+          "section_id": "character_bible-section-028",
+          "heading": "## Harold, Rupert and Gerald — recurring forest foxes  ",
+          "source_start_char": 197617,
+          "source_end_char": 198637,
+          "source_part_indices": [
+            25
+          ],
+          "decision": "exact_extraction_candidate",
+          "candidate_owner": "authority/character_bible/characters/harold_rupert_gerald",
+          "review_reason": "Single-topic heading candidate; source must remain exact until reconciled against later updates.",
+          "can_activate_without_review": false
+        },
+        {
+          "section_id": "character_bible-section-029",
+          "heading": "## Notes on ambiguous or unconfirmed material",
+          "source_start_char": 198637,
+          "source_end_char": 203502,
+          "source_part_indices": [
+            26
+          ],
+          "decision": "reconciliation_required",
+          "candidate_owner": null,
+          "review_reason": "Unconfirmed material must remain explicitly uncertain.",
+          "can_activate_without_review": false
+        },
+        {
+          "section_id": "character_bible-section-030",
+          "heading": "## Sync / merge audit history  ",
+          "source_start_char": 203502,
+          "source_end_char": 203763,
+          "source_part_indices": [
+            27
+          ],
+          "decision": "reconciliation_required",
+          "candidate_owner": null,
+          "review_reason": "Audit history is evidence, not current status.",
+          "can_activate_without_review": false
+        },
+        {
+          "section_id": "character_bible-section-031",
+          "heading": "## Live Canon Continuation — CP-20260929-001",
+          "source_start_char": 203763,
+          "source_end_char": 205713,
+          "source_part_indices": [
+            27
+          ],
+          "decision": "reconciliation_required",
+          "candidate_owner": null,
+          "review_reason": "Dated, multi-topic or unresolved additions; allocate each supported fact only after authority/ledger reconciliation.",
+          "can_activate_without_review": false
+        },
+        {
+          "section_id": "character_bible-section-032",
+          "heading": "## Live Canon Sync — SYNC-20260930-001  ",
+          "source_start_char": 205713,
+          "source_end_char": 212110,
+          "source_part_indices": [
+            27
+          ],
+          "decision": "reconciliation_required",
+          "candidate_owner": null,
+          "review_reason": "Dated, multi-topic or unresolved additions; allocate each supported fact only after authority/ledger reconciliation.",
+          "can_activate_without_review": false
+        },
+        {
+          "section_id": "character_bible-section-033",
+          "heading": "## Live Canon Sync — SYNC-20260930-001  ",
+          "source_start_char": 212110,
+          "source_end_char": 217564,
+          "source_part_indices": [
+            27
+          ],
+          "decision": "reconciliation_required",
+          "candidate_owner": null,
+          "review_reason": "Dated, multi-topic or unresolved additions; allocate each supported fact only after authority/ledger reconciliation.",
+          "can_activate_without_review": false
+        },
+        {
+          "section_id": "character_bible-section-034",
+          "heading": "## Live Canon Sync — SYNC-20261001-001  ",
+          "source_start_char": 217564,
+          "source_end_char": 225142,
+          "source_part_indices": [
+            28
+          ],
+          "decision": "reconciliation_required",
+          "candidate_owner": null,
+          "review_reason": "Dated, multi-topic or unresolved additions; allocate each supported fact only after authority/ledger reconciliation.",
+          "can_activate_without_review": false
+        },
+        {
+          "section_id": "character_bible-section-035",
+          "heading": "## Live Canon Sync — SYNC-20261001-002",
+          "source_start_char": 225142,
+          "source_end_char": 230370,
+          "source_part_indices": [
+            28
+          ],
+          "decision": "reconciliation_required",
+          "candidate_owner": null,
+          "review_reason": "Dated, multi-topic or unresolved additions; allocate each supported fact only after authority/ledger reconciliation.",
+          "can_activate_without_review": false
+        },
+        {
+          "section_id": "character_bible-section-036",
+          "heading": "## Coverage Repair — SYNC-20261001-003  ",
+          "source_start_char": 230370,
+          "source_end_char": 231291,
+          "source_part_indices": [
+            28
+          ],
+          "decision": "reconciliation_required",
+          "candidate_owner": null,
+          "review_reason": "Dated, multi-topic or unresolved additions; allocate each supported fact only after authority/ledger reconciliation.",
+          "can_activate_without_review": false
+        },
+        {
+          "section_id": "character_bible-section-037",
+          "heading": "## Live Character Sync — SYNC-20261001-004",
+          "source_start_char": 231291,
+          "source_end_char": 236477,
+          "source_part_indices": [
+            29
+          ],
+          "decision": "reconciliation_required",
+          "candidate_owner": null,
+          "review_reason": "Dated, multi-topic or unresolved additions; allocate each supported fact only after authority/ledger reconciliation.",
+          "can_activate_without_review": false
+        },
+        {
+          "section_id": "character_bible-section-038",
+          "heading": "## ALT Character Continuation — ALT-SYNC-20261006-005  ",
+          "source_start_char": 236477,
+          "source_end_char": 239745,
+          "source_part_indices": [
+            29
+          ],
+          "decision": "reconciliation_required",
+          "candidate_owner": null,
+          "review_reason": "Dated, multi-topic or unresolved additions; allocate each supported fact only after authority/ledger reconciliation.",
+          "can_activate_without_review": false
+        },
+        {
+          "section_id": "character_bible-section-039",
+          "heading": "## Live Character Currentization — ALT-SYNC-20261007-007",
+          "source_start_char": 239745,
+          "source_end_char": 239803,
+          "source_part_indices": [
+            29
+          ],
+          "decision": "reconciliation_required",
+          "candidate_owner": null,
+          "review_reason": "Dated, multi-topic or unresolved additions; allocate each supported fact only after authority/ledger reconciliation.",
+          "can_activate_without_review": false
+        },
+        {
+          "section_id": "character_bible-section-040",
+          "heading": "## ALT Current Living-State Update — ALT-SYNC-20261010-009",
+          "source_start_char": 239803,
+          "source_end_char": 242665,
+          "source_part_indices": [
+            29
+          ],
+          "decision": "reconciliation_required",
+          "candidate_owner": null,
+          "review_reason": "Dated, multi-topic or unresolved additions; allocate each supported fact only after authority/ledger reconciliation.",
+          "can_activate_without_review": false
+        },
+        {
+          "section_id": "character_bible-section-041",
+          "heading": "## ALT-SYNC-20261009-008 — portrayal currentization",
+          "source_start_char": 242665,
+          "source_end_char": 243648,
+          "source_part_indices": [
+            29
+          ],
+          "decision": "reconciliation_required",
+          "candidate_owner": null,
+          "review_reason": "Dated, multi-topic or unresolved additions; allocate each supported fact only after authority/ledger reconciliation.",
+          "can_activate_without_review": false
+        },
+        {
+          "section_id": "character_bible-section-042",
+          "heading": "## Umbra / Mistress of Shadows — current ASCENDANT portrayal",
+          "source_start_char": 243648,
+          "source_end_char": 246922,
+          "source_part_indices": [
+            30
+          ],
+          "decision": "exact_extraction_candidate",
+          "candidate_owner": "authority/character_bible/characters/umbra",
+          "review_reason": "Single-topic heading candidate; source must remain exact until reconciled against later updates.",
+          "can_activate_without_review": false
+        },
+        {
+          "section_id": "character_bible-section-043",
+          "heading": "## Caleb Thayne — current ASCENDANT portrayal",
+          "source_start_char": 246922,
+          "source_end_char": 247959,
+          "source_part_indices": [
+            31
+          ],
+          "decision": "exact_extraction_candidate",
+          "candidate_owner": "authority/character_bible/characters/caleb_thayne",
+          "review_reason": "Single-topic heading candidate; source must remain exact until reconciled against later updates.",
+          "can_activate_without_review": false
+        },
+        {
+          "section_id": "character_bible-section-044",
+          "heading": "## ASCENDANT Current Character Update — ALT-SYNC-20261012-013",
+          "source_start_char": 247959,
+          "source_end_char": 250653,
+          "source_part_indices": [
+            32
+          ],
+          "decision": "reconciliation_required",
+          "candidate_owner": null,
+          "review_reason": "Dated, multi-topic or unresolved additions; allocate each supported fact only after authority/ledger reconciliation.",
+          "can_activate_without_review": false
+        },
+        {
+          "section_id": "character_bible-section-045",
+          "heading": "## ASCENDANT Currentization — ALT-SYNC-20261017-016",
+          "source_start_char": 250653,
+          "source_end_char": 255583,
+          "source_part_indices": [
+            32
+          ],
+          "decision": "reconciliation_required",
+          "candidate_owner": null,
+          "review_reason": "Dated, multi-topic or unresolved additions; allocate each supported fact only after authority/ledger reconciliation.",
+          "can_activate_without_review": false
+        },
+        {
+          "section_id": "character_bible-section-046",
+          "heading": "## ASCENDANT Current Character Update — ALT-SYNC-20261018-019",
+          "source_start_char": 255583,
+          "source_end_char": 258286,
+          "source_part_indices": [
+            32
+          ],
+          "decision": "reconciliation_required",
+          "candidate_owner": null,
+          "review_reason": "Dated, multi-topic or unresolved additions; allocate each supported fact only after authority/ledger reconciliation.",
+          "can_activate_without_review": false
+        },
+        {
+          "section_id": "character_bible-section-047",
+          "heading": "## ASCENDANT currentization — ALT-SYNC-20261018-020 (CP022)",
+          "source_start_char": 258286,
+          "source_end_char": 260274,
+          "source_part_indices": [
+            32
+          ],
+          "decision": "reconciliation_required",
+          "candidate_owner": null,
+          "review_reason": "Dated, multi-topic or unresolved additions; allocate each supported fact only after authority/ledger reconciliation.",
+          "can_activate_without_review": false
+        },
+        {
+          "section_id": "character_bible-section-048",
+          "heading": "## ASCENDANT bounded discovery — ALT-SYNC-20261025-034",
+          "source_start_char": 260274,
+          "source_end_char": 260958,
+          "source_part_indices": [
+            32
+          ],
+          "decision": "reconciliation_required",
+          "candidate_owner": null,
+          "review_reason": "Dated, multi-topic or unresolved additions; allocate each supported fact only after authority/ledger reconciliation.",
+          "can_activate_without_review": false
+        },
+        {
+          "section_id": "character_bible-section-049",
+          "heading": "## ASCENDANT bounded discovery — ALT-SYNC-20261025-035",
+          "source_start_char": 260958,
+          "source_end_char": 261749,
+          "source_part_indices": [
+            32
+          ],
+          "decision": "reconciliation_required",
+          "candidate_owner": null,
+          "review_reason": "Dated, multi-topic or unresolved additions; allocate each supported fact only after authority/ledger reconciliation.",
+          "can_activate_without_review": false
+        },
+        {
+          "section_id": "character_bible-section-050",
+          "heading": "## ASCENDANT bounded discovery — ALT-SYNC-20261025-039",
+          "source_start_char": 261749,
+          "source_end_char": 262867,
+          "source_part_indices": [
+            32
+          ],
+          "decision": "reconciliation_required",
+          "candidate_owner": null,
+          "review_reason": "Dated, multi-topic or unresolved additions; allocate each supported fact only after authority/ledger reconciliation.",
+          "can_activate_without_review": false
+        },
+        {
+          "section_id": "character_bible-section-051",
+          "heading": "## ASCENDANT bounded discovery — ALT-SYNC-20261025-040",
+          "source_start_char": 262867,
+          "source_end_char": 263580,
+          "source_part_indices": [
+            32
+          ],
+          "decision": "reconciliation_required",
+          "candidate_owner": null,
+          "review_reason": "Dated, multi-topic or unresolved additions; allocate each supported fact only after authority/ledger reconciliation.",
+          "can_activate_without_review": false
+        },
+        {
+          "section_id": "character_bible-section-052",
+          "heading": "## ASCENDANT bounded discovery — ALT-SYNC-20261027-042",
+          "source_start_char": 263580,
+          "source_end_char": 264318,
+          "source_part_indices": [
+            33
+          ],
+          "decision": "reconciliation_required",
+          "candidate_owner": null,
+          "review_reason": "Dated, multi-topic or unresolved additions; allocate each supported fact only after authority/ledger reconciliation.",
+          "can_activate_without_review": false
+        },
+        {
+          "section_id": "character_bible-section-053",
+          "heading": "## ASCENDANT bounded discovery — ALT-SYNC-20261027-046",
+          "source_start_char": 264318,
+          "source_end_char": 265500,
+          "source_part_indices": [
+            33
+          ],
+          "decision": "reconciliation_required",
+          "candidate_owner": null,
+          "review_reason": "Dated, multi-topic or unresolved additions; allocate each supported fact only after authority/ledger reconciliation.",
+          "can_activate_without_review": false
+        },
+        {
+          "section_id": "character_bible-section-054",
+          "heading": "## Phill's Authority — ALT-SYNC-20261027-048",
+          "source_start_char": 265500,
+          "source_end_char": 265792,
+          "source_part_indices": [
+            34
+          ],
+          "decision": "reconciliation_required",
+          "candidate_owner": null,
+          "review_reason": "Phill's Authority may belong to the stat/mechanics tier; do not reclassify silently.",
+          "can_activate_without_review": false
+        },
+        {
+          "section_id": "character_bible-section-055",
+          "heading": "## The night of the Court day and the next morning — Sable and the Academy (ALT-SYNC-20261029-056)",
+          "source_start_char": 265792,
+          "source_end_char": 268993,
+          "source_part_indices": [
+            35
+          ],
+          "decision": "reconciliation_required",
+          "candidate_owner": null,
+          "review_reason": "Dated, multi-topic or unresolved additions; allocate each supported fact only after authority/ledger reconciliation.",
+          "can_activate_without_review": false
+        },
+        {
+          "section_id": "character_bible-section-056",
+          "heading": "## 29/30 October — Response to Compromise, the changed restriction, the brothers (ALT-SYNC-20261030-059)",
+          "source_start_char": 268993,
+          "source_end_char": 270899,
+          "source_part_indices": [
+            35
+          ],
+          "decision": "reconciliation_required",
+          "candidate_owner": null,
+          "review_reason": "Dated, multi-topic or unresolved additions; allocate each supported fact only after authority/ledger reconciliation.",
+          "can_activate_without_review": false
+        },
+        {
+          "section_id": "character_bible-section-057",
+          "heading": "## 30 October night — Cheat, poker, backstory and Arthur (ALT-SYNC-20261030-060)",
+          "source_start_char": 270899,
+          "source_end_char": 272297,
+          "source_part_indices": [
+            35
+          ],
+          "decision": "reconciliation_required",
+          "candidate_owner": null,
+          "review_reason": "Dated, multi-topic or unresolved additions; allocate each supported fact only after authority/ledger reconciliation.",
+          "can_activate_without_review": false
+        },
+        {
+          "section_id": "character_bible-section-058",
+          "heading": "## 30/31 October late night — Eve, the Court partnership, poker bounty (ALT-SYNC-20261031-061)",
+          "source_start_char": 272297,
+          "source_end_char": 273259,
+          "source_part_indices": [
+            35
+          ],
+          "decision": "reconciliation_required",
+          "candidate_owner": null,
+          "review_reason": "Dated, multi-topic or unresolved additions; allocate each supported fact only after authority/ledger reconciliation.",
+          "can_activate_without_review": false
+        },
+        {
+          "section_id": "character_bible-section-059",
+          "heading": "## 31 October / 1 November — dare game, simulations, Kobayashi Maru (ALT-SYNC-20261101-062)",
+          "source_start_char": 273259,
+          "source_end_char": 274346,
+          "source_part_indices": [
+            35
+          ],
+          "decision": "reconciliation_required",
+          "candidate_owner": null,
+          "review_reason": "Dated, multi-topic or unresolved additions; allocate each supported fact only after authority/ledger reconciliation.",
+          "can_activate_without_review": false
+        },
+        {
+          "section_id": "character_bible-section-060",
+          "heading": "## 1 November — the Aegis, title, Interface Without Assimilation (ALT-SYNC-20261101-063)",
+          "source_start_char": 274346,
+          "source_end_char": 275602,
+          "source_part_indices": [
+            35
+          ],
+          "decision": "reconciliation_required",
+          "candidate_owner": null,
+          "review_reason": "Dated, multi-topic or unresolved additions; allocate each supported fact only after authority/ledger reconciliation.",
+          "can_activate_without_review": false
+        },
+        {
+          "section_id": "character_bible-section-061",
+          "heading": "## 2 November — soul-space dare game and obstacle course (ALT-SYNC-20261102-076)",
+          "source_start_char": 275602,
+          "source_end_char": 278533,
+          "source_part_indices": [
+            35
+          ],
+          "decision": "reconciliation_required",
+          "candidate_owner": null,
+          "review_reason": "Dated, multi-topic or unresolved additions; allocate each supported fact only after authority/ledger reconciliation.",
+          "can_activate_without_review": false
+        },
+        {
+          "section_id": "character_bible-section-062",
+          "heading": "## 2 November (late) — the rotating obstacle course, Art and Umbra (ALT-SYNC-20261102-081)",
+          "source_start_char": 278533,
+          "source_end_char": 280623,
+          "source_part_indices": [
+            35
+          ],
+          "decision": "reconciliation_required",
+          "candidate_owner": null,
+          "review_reason": "Dated, multi-topic or unresolved additions; allocate each supported fact only after authority/ledger reconciliation.",
+          "can_activate_without_review": false
+        },
+        {
+          "section_id": "character_bible-section-063",
+          "heading": "## Currentization — ALT-SYNC-20261103-083 — Art",
+          "source_start_char": 280623,
+          "source_end_char": 281286,
+          "source_part_indices": [
+            35
+          ],
+          "decision": "reconciliation_required",
+          "candidate_owner": null,
+          "review_reason": "Dated, multi-topic or unresolved additions; allocate each supported fact only after authority/ledger reconciliation.",
+          "can_activate_without_review": false
+        },
+        {
+          "section_id": "character_bible-section-064",
+          "heading": "## Currentization — ALT-SYNC-20261103-085 — Art at the Academy as Nessa (owner ruling, `ALT-SYNC-20261103-085`)",
+          "source_start_char": 281286,
+          "source_end_char": 282843,
+          "source_part_indices": [
+            36
+          ],
+          "decision": "reconciliation_required",
+          "candidate_owner": null,
+          "review_reason": "Dated, multi-topic or unresolved additions; allocate each supported fact only after authority/ledger reconciliation.",
+          "can_activate_without_review": false
+        },
+        {
+          "section_id": "character_bible-section-065",
+          "heading": "## Academy lesson day — ALT-SYNC-20261104-089",
+          "source_start_char": 282843,
+          "source_end_char": 285318,
+          "source_part_indices": [
+            36
+          ],
+          "decision": "reconciliation_required",
+          "candidate_owner": null,
+          "review_reason": "Dated, multi-topic or unresolved additions; allocate each supported fact only after authority/ledger reconciliation.",
+          "can_activate_without_review": false
+        },
+        {
+          "section_id": "character_bible-section-066",
+          "heading": "## Odyssey Suit testing and Varun's tea — ALT-SYNC-20261105-094",
+          "source_start_char": 285318,
+          "source_end_char": 286948,
+          "source_part_indices": [
+            36
+          ],
+          "decision": "reconciliation_required",
+          "candidate_owner": null,
+          "review_reason": "Dated, multi-topic or unresolved additions; allocate each supported fact only after authority/ledger reconciliation.",
+          "can_activate_without_review": false
+        },
+        {
+          "section_id": "character_bible-section-067",
+          "heading": "## Tea, Sir Eggward, Villy and Viridia — ALT-SYNC-20261106-096",
+          "source_start_char": 286948,
+          "source_end_char": 288826,
+          "source_part_indices": [
+            36
+          ],
+          "decision": "reconciliation_required",
+          "candidate_owner": null,
+          "review_reason": "Dated, multi-topic or unresolved additions; allocate each supported fact only after authority/ledger reconciliation.",
+          "can_activate_without_review": false
+        },
+        {
+          "section_id": "character_bible-section-068",
+          "heading": "## Pastries, Shadow Realm, Professor Duck — ALT-SYNC-20261107-098",
+          "source_start_char": 288826,
+          "source_end_char": 290515,
+          "source_part_indices": [
+            36
+          ],
+          "decision": "reconciliation_required",
+          "candidate_owner": null,
+          "review_reason": "Dated, multi-topic or unresolved additions; allocate each supported fact only after authority/ledger reconciliation.",
+          "can_activate_without_review": false
+        },
+        {
+          "section_id": "character_bible-section-069",
+          "heading": "## 8 November — ALT-SYNC-20261108-099",
+          "source_start_char": 290515,
+          "source_end_char": 292030,
+          "source_part_indices": [
+            36
+          ],
+          "decision": "reconciliation_required",
+          "candidate_owner": null,
+          "review_reason": "Dated, multi-topic or unresolved additions; allocate each supported fact only after authority/ledger reconciliation.",
+          "can_activate_without_review": false
+        },
+        {
+          "section_id": "character_bible-section-070",
+          "heading": "## 9 November sync — ALT-SYNC-20261109-101 (sources `TX-ASC-20261108-023`/`-024` and `TX-ASC-20261109-004`/`-005`, callbacks 174–175)",
+          "source_start_char": 292030,
+          "source_end_char": 293159,
+          "source_part_indices": [
+            36
+          ],
+          "decision": "reconciliation_required",
+          "candidate_owner": null,
+          "review_reason": "Dated, multi-topic or unresolved additions; allocate each supported fact only after authority/ledger reconciliation.",
+          "can_activate_without_review": false
+        },
+        {
+          "section_id": "character_bible-section-071",
+          "heading": "## 9 November — engagement and private knowledge (ALT-SYNC-20261109-102; `TX-ASC-20261109-006`–`-009`, callbacks 176–177)",
+          "source_start_char": 293159,
+          "source_end_char": 295474,
+          "source_part_indices": [
+            36
+          ],
+          "decision": "reconciliation_required",
+          "candidate_owner": null,
+          "review_reason": "Dated, multi-topic or unresolved additions; allocate each supported fact only after authority/ledger reconciliation.",
+          "can_activate_without_review": false
+        },
+        {
+          "section_id": "character_bible-section-072",
+          "heading": "## 9 November — engagement toast and brotherhood announcement (ALT-SYNC-20261109-103)",
+          "source_start_char": 295474,
+          "source_end_char": 297005,
+          "source_part_indices": [
+            36
+          ],
+          "decision": "reconciliation_required",
+          "candidate_owner": null,
+          "review_reason": "Dated, multi-topic or unresolved additions; allocate each supported fact only after authority/ledger reconciliation.",
+          "can_activate_without_review": false
+        },
+        {
+          "section_id": "character_bible-section-073",
+          "heading": "## 9 November afternoon — ALT-SYNC-20261109-104 (sources `TX-ASC-20261109-011`–`-015`, callbacks 179–181)",
+          "source_start_char": 297005,
+          "source_end_char": 298881,
+          "source_part_indices": [
+            37
+          ],
+          "decision": "reconciliation_required",
+          "candidate_owner": null,
+          "review_reason": "Dated, multi-topic or unresolved additions; allocate each supported fact only after authority/ledger reconciliation.",
+          "can_activate_without_review": false
+        },
+        {
+          "section_id": "character_bible-section-074",
+          "heading": "## 9–10 November — ALT-SYNC-20261110-105 (sources `TX-ASC-20261110-001`–`-005`, callbacks 182–186)",
+          "source_start_char": 298881,
+          "source_end_char": 301777,
+          "source_part_indices": [
+            37
+          ],
+          "decision": "reconciliation_required",
+          "candidate_owner": null,
+          "review_reason": "Dated, multi-topic or unresolved additions; allocate each supported fact only after authority/ledger reconciliation.",
+          "can_activate_without_review": false
+        }
+      ]
+    },
+    {
+      "domain": "relationship_map",
+      "source_path": "canons/ASCENDANT/03_Relationship_Map.md",
+      "source_blob_sha": "2c3d9d2093b9d36f99a15538f27164f8eec00414",
+      "source_chars": 198858,
+      "source_preview_manifest": "control/migrations/2026-11-10-canon-sharding/relationship_map_preview/manifest.json",
+      "sections": [
+        {
+          "section_id": "relationship_map-section-000",
+          "heading": "(preamble)",
+          "source_start_char": 0,
+          "source_end_char": 2276,
+          "source_part_indices": [
+            0
+          ],
+          "decision": "entrypoint_preserve",
+          "candidate_owner": "authority/relationship_map/00_index",
+          "review_reason": "Preamble and domain-wide entrypoint material; preserve exactly.",
+          "can_activate_without_review": false
+        },
+        {
+          "section_id": "relationship_map-section-001",
+          "heading": "## CURRENT RELATIONSHIP INTERPRETATION AND IDENTITY LOCK — applies to every bond",
+          "source_start_char": 2276,
+          "source_end_char": 5454,
+          "source_part_indices": [
+            1
+          ],
+          "decision": "exact_extraction_candidate",
+          "candidate_owner": "authority/relationship_map/shared/relationship_identity_lock",
+          "review_reason": "Single-topic heading candidate; source must remain exact until reconciled against later updates.",
+          "can_activate_without_review": false
+        },
+        {
+          "section_id": "relationship_map-section-002",
+          "heading": "## Phill & Mira (Mirael Fen) — the central relationship",
+          "source_start_char": 5454,
+          "source_end_char": 14023,
+          "source_part_indices": [
+            2
+          ],
+          "decision": "exact_extraction_candidate",
+          "candidate_owner": "authority/relationship_map/relationships/phill_mira",
+          "review_reason": "Single-topic heading candidate; source must remain exact until reconciled against later updates.",
+          "can_activate_without_review": false
+        },
+        {
+          "section_id": "relationship_map-section-003",
+          "heading": "## Phill & Blue",
+          "source_start_char": 14023,
+          "source_end_char": 17072,
+          "source_part_indices": [
+            3
+          ],
+          "decision": "exact_extraction_candidate",
+          "candidate_owner": "authority/relationship_map/relationships/phill_blue",
+          "review_reason": "Single-topic heading candidate; source must remain exact until reconciled against later updates.",
+          "can_activate_without_review": false
+        },
+        {
+          "section_id": "relationship_map-section-004",
+          "heading": "## Mira & Blue",
+          "source_start_char": 17072,
+          "source_end_char": 18560,
+          "source_part_indices": [
+            4
+          ],
+          "decision": "exact_extraction_candidate",
+          "candidate_owner": "authority/relationship_map/relationships/mira_blue",
+          "review_reason": "Single-topic heading candidate; source must remain exact until reconciled against later updates.",
+          "can_activate_without_review": false
+        },
+        {
+          "section_id": "relationship_map-section-005",
+          "heading": "## Phill & Artemis (Mira's mentor, the Godqueen — \"Real Artemis\" in Chapters 1–56, before the naming collision with Art resolved)",
+          "source_start_char": 18560,
+          "source_end_char": 22327,
+          "source_part_indices": [
+            5
+          ],
+          "decision": "exact_extraction_candidate",
+          "candidate_owner": "authority/relationship_map/relationships/phill_goddess_artemis",
+          "review_reason": "Single-topic heading candidate; source must remain exact until reconciled against later updates.",
+          "can_activate_without_review": false
+        },
+        {
+          "section_id": "relationship_map-section-006",
+          "heading": "## Phill & Art (the former Colosseum \"image,\" formerly \"Young Artemis\"/\"Independent Artemis,\" renamed at Ch. 57) — the second major romantic relationship",
+          "source_start_char": 22327,
+          "source_end_char": 28514,
+          "source_part_indices": [
+            6
+          ],
+          "decision": "exact_extraction_candidate",
+          "candidate_owner": "authority/relationship_map/relationships/phill_art",
+          "review_reason": "Single-topic heading candidate; source must remain exact until reconciled against later updates.",
+          "can_activate_without_review": false
+        },
+        {
+          "section_id": "relationship_map-section-007",
+          "heading": "## Phill & Jake Thayne",
+          "source_start_char": 28514,
+          "source_end_char": 34982,
+          "source_part_indices": [
+            7
+          ],
+          "decision": "exact_extraction_candidate",
+          "candidate_owner": "authority/relationship_map/relationships/phill_jake_thayne",
+          "review_reason": "Single-topic heading candidate; source must remain exact until reconciled against later updates.",
+          "can_activate_without_review": false
+        },
+        {
+          "section_id": "relationship_map-section-008",
+          "heading": "## Phill & Vilastramoz \"Villy\" / Phill & Billy",
+          "source_start_char": 34982,
+          "source_end_char": 38079,
+          "source_part_indices": [
+            8
+          ],
+          "decision": "reconciliation_required",
+          "candidate_owner": null,
+          "review_reason": "Two identities in one header (Villy and Billy); split without conflating.",
+          "can_activate_without_review": false
+        },
+        {
+          "section_id": "relationship_map-section-009",
+          "heading": "## Phill & Morenaga (independent Minaga)",
+          "source_start_char": 38079,
+          "source_end_char": 39027,
+          "source_part_indices": [
+            9
+          ],
+          "decision": "exact_extraction_candidate",
+          "candidate_owner": "authority/relationship_map/relationships/phill_morenaga",
+          "review_reason": "Single-topic heading candidate; source must remain exact until reconciled against later updates.",
+          "can_activate_without_review": false
+        },
+        {
+          "section_id": "relationship_map-section-010",
+          "heading": "## Phill & the Wyrmgod",
+          "source_start_char": 39027,
+          "source_end_char": 39821,
+          "source_part_indices": [
+            10
+          ],
+          "decision": "exact_extraction_candidate",
+          "candidate_owner": "authority/relationship_map/relationships/phill_wyrmgod",
+          "review_reason": "Single-topic heading candidate; source must remain exact until reconciled against later updates.",
+          "can_activate_without_review": false
+        },
+        {
+          "section_id": "relationship_map-section-011",
+          "heading": "## Phill & Nevermore (\"Eve\") — mutual romantic partners / mates, with independence kept separate from romance",
+          "source_start_char": 39821,
+          "source_end_char": 47784,
+          "source_part_indices": [
+            11
+          ],
+          "decision": "exact_extraction_candidate",
+          "candidate_owner": "authority/relationship_map/relationships/phill_eve",
+          "review_reason": "Single-topic heading candidate; source must remain exact until reconciled against later updates.",
+          "can_activate_without_review": false
+        },
+        {
+          "section_id": "relationship_map-section-012",
+          "heading": "## Phill & Aeon Clok",
+          "source_start_char": 47784,
+          "source_end_char": 53737,
+          "source_part_indices": [
+            12
+          ],
+          "decision": "exact_extraction_candidate",
+          "candidate_owner": "authority/relationship_map/relationships/phill_aeon_clok",
+          "review_reason": "Single-topic heading candidate; source must remain exact until reconciled against later updates.",
+          "can_activate_without_review": false
+        },
+        {
+          "section_id": "relationship_map-section-013",
+          "heading": "## Mira & Artemis (the Godqueen)",
+          "source_start_char": 53737,
+          "source_end_char": 54580,
+          "source_part_indices": [
+            13
+          ],
+          "decision": "exact_extraction_candidate",
+          "candidate_owner": "authority/relationship_map/relationships/mira_artemis",
+          "review_reason": "Single-topic heading candidate; source must remain exact until reconciled against later updates.",
+          "can_activate_without_review": false
+        },
+        {
+          "section_id": "relationship_map-section-014",
+          "heading": "## Mira & Art",
+          "source_start_char": 54580,
+          "source_end_char": 57403,
+          "source_part_indices": [
+            14
+          ],
+          "decision": "exact_extraction_candidate",
+          "candidate_owner": "authority/relationship_map/relationships/mira_art",
+          "review_reason": "Single-topic heading candidate; source must remain exact until reconciled against later updates.",
+          "can_activate_without_review": false
+        },
+        {
+          "section_id": "relationship_map-section-015",
+          "heading": "## Mira & Eve",
+          "source_start_char": 57403,
+          "source_end_char": 57869,
+          "source_part_indices": [
+            15
+          ],
+          "decision": "exact_extraction_candidate",
+          "candidate_owner": "authority/relationship_map/relationships/mira_eve",
+          "review_reason": "Single-topic heading candidate; source must remain exact until reconciled against later updates.",
+          "can_activate_without_review": false
+        },
+        {
+          "section_id": "relationship_map-section-016",
+          "heading": "## Jake & Sylphie",
+          "source_start_char": 57869,
+          "source_end_char": 58905,
+          "source_part_indices": [
+            16
+          ],
+          "decision": "exact_extraction_candidate",
+          "candidate_owner": "authority/relationship_map/relationships/jake_sylphie",
+          "review_reason": "Single-topic heading candidate; source must remain exact until reconciled against later updates.",
+          "can_activate_without_review": false
+        },
+        {
+          "section_id": "relationship_map-section-017",
+          "heading": "## Jake & Artemis (the Godqueen)",
+          "source_start_char": 58905,
+          "source_end_char": 61261,
+          "source_part_indices": [
+            17
+          ],
+          "decision": "exact_extraction_candidate",
+          "candidate_owner": "authority/relationship_map/relationships/jake_artemis",
+          "review_reason": "Single-topic heading candidate; source must remain exact until reconciled against later updates.",
+          "can_activate_without_review": false
+        },
+        {
+          "section_id": "relationship_map-section-018",
+          "heading": "## Jake & Villy (the true Vilastramoz)",
+          "source_start_char": 61261,
+          "source_end_char": 62012,
+          "source_part_indices": [
+            18
+          ],
+          "decision": "exact_extraction_candidate",
+          "candidate_owner": "authority/relationship_map/relationships/jake_villy",
+          "review_reason": "Single-topic heading candidate; source must remain exact until reconciled against later updates.",
+          "can_activate_without_review": false
+        },
+        {
+          "section_id": "relationship_map-section-019",
+          "heading": "## Other notable relationships with real history",
+          "source_start_char": 62012,
+          "source_end_char": 64963,
+          "source_part_indices": [
+            19
+          ],
+          "decision": "reconciliation_required",
+          "candidate_owner": null,
+          "review_reason": "Multiple independent bonds require separate subject routing.",
+          "can_activate_without_review": false
+        },
+        {
+          "section_id": "relationship_map-section-020",
+          "heading": "## Meira Dawnleaf & the party (new, Ch. 67–72)",
+          "source_start_char": 64963,
+          "source_end_char": 67524,
+          "source_part_indices": [
+            20
+          ],
+          "decision": "exact_extraction_candidate",
+          "candidate_owner": "authority/relationship_map/relationships/meira_party",
+          "review_reason": "Single-topic heading candidate; source must remain exact until reconciled against later updates.",
+          "can_activate_without_review": false
+        },
+        {
+          "section_id": "relationship_map-section-021",
+          "heading": "## Explicitly flagged unresolved tensions",
+          "source_start_char": 67524,
+          "source_end_char": 71553,
+          "source_part_indices": [
+            21
+          ],
+          "decision": "reconciliation_required",
+          "candidate_owner": null,
+          "review_reason": "Unresolved tensions must retain ambiguity and cannot be merged as current facts.",
+          "can_activate_without_review": false
+        },
+        {
+          "section_id": "relationship_map-section-022",
+          "heading": "## Live Relationship Update — CP-20260929-001",
+          "source_start_char": 71553,
+          "source_end_char": 73223,
+          "source_part_indices": [
+            22
+          ],
+          "decision": "reconciliation_required",
+          "candidate_owner": null,
+          "review_reason": "Dated, multi-topic or unresolved additions; allocate each supported fact only after authority/ledger reconciliation.",
+          "can_activate_without_review": false
+        },
+        {
+          "section_id": "relationship_map-section-023",
+          "heading": "## Live Relationship Sync — SYNC-20260930-001",
+          "source_start_char": 73223,
+          "source_end_char": 78484,
+          "source_part_indices": [
+            22
+          ],
+          "decision": "reconciliation_required",
+          "candidate_owner": null,
+          "review_reason": "Dated, multi-topic or unresolved additions; allocate each supported fact only after authority/ledger reconciliation.",
+          "can_activate_without_review": false
+        },
+        {
+          "section_id": "relationship_map-section-024",
+          "heading": "## Live Relationship Sync — SYNC-20260930-001  ",
+          "source_start_char": 78484,
+          "source_end_char": 82564,
+          "source_part_indices": [
+            22
+          ],
+          "decision": "reconciliation_required",
+          "candidate_owner": null,
+          "review_reason": "Dated, multi-topic or unresolved additions; allocate each supported fact only after authority/ledger reconciliation.",
+          "can_activate_without_review": false
+        },
+        {
+          "section_id": "relationship_map-section-025",
+          "heading": "## Live Relationship Sync — SYNC-20261001-001",
+          "source_start_char": 82564,
+          "source_end_char": 87892,
+          "source_part_indices": [
+            23
+          ],
+          "decision": "reconciliation_required",
+          "candidate_owner": null,
+          "review_reason": "Dated, multi-topic or unresolved additions; allocate each supported fact only after authority/ledger reconciliation.",
+          "can_activate_without_review": false
+        },
+        {
+          "section_id": "relationship_map-section-026",
+          "heading": "## Live Relationship Sync — SYNC-20261001-002",
+          "source_start_char": 87892,
+          "source_end_char": 90898,
+          "source_part_indices": [
+            23
+          ],
+          "decision": "reconciliation_required",
+          "candidate_owner": null,
+          "review_reason": "Dated, multi-topic or unresolved additions; allocate each supported fact only after authority/ledger reconciliation.",
+          "can_activate_without_review": false
+        },
+        {
+          "section_id": "relationship_map-section-027",
+          "heading": "## Live Relationship Sync — SYNC-20261001-004",
+          "source_start_char": 90898,
+          "source_end_char": 95633,
+          "source_part_indices": [
+            23
+          ],
+          "decision": "reconciliation_required",
+          "candidate_owner": null,
+          "review_reason": "Dated, multi-topic or unresolved additions; allocate each supported fact only after authority/ledger reconciliation.",
+          "can_activate_without_review": false
+        },
+        {
+          "section_id": "relationship_map-section-028",
+          "heading": "## ALT Current Relationship Architecture — ALT-SYNC-20261003-001  ",
+          "source_start_char": 95633,
+          "source_end_char": 97880,
+          "source_part_indices": [
+            23
+          ],
+          "decision": "reconciliation_required",
+          "candidate_owner": null,
+          "review_reason": "Dated, multi-topic or unresolved additions; allocate each supported fact only after authority/ledger reconciliation.",
+          "can_activate_without_review": false
+        },
+        {
+          "section_id": "relationship_map-section-029",
+          "heading": "## ALT Relationship Continuation — ALT-SYNC-20261003-002  ",
+          "source_start_char": 97880,
+          "source_end_char": 99733,
+          "source_part_indices": [
+            24
+          ],
+          "decision": "reconciliation_required",
+          "candidate_owner": null,
+          "review_reason": "Dated, multi-topic or unresolved additions; allocate each supported fact only after authority/ledger reconciliation.",
+          "can_activate_without_review": false
+        },
+        {
+          "section_id": "relationship_map-section-030",
+          "heading": "## ALT Relationship Continuation — ALT-SYNC-20261004-003 (PARTIAL — SOURCE COVERAGE INCOMPLETE)  ",
+          "source_start_char": 99733,
+          "source_end_char": 101493,
+          "source_part_indices": [
+            24
+          ],
+          "decision": "reconciliation_required",
+          "candidate_owner": null,
+          "review_reason": "Dated, multi-topic or unresolved additions; allocate each supported fact only after authority/ledger reconciliation.",
+          "can_activate_without_review": false
+        },
+        {
+          "section_id": "relationship_map-section-031",
+          "heading": "## ALT Relationship Continuation — ALT-SYNC-20261005-004",
+          "source_start_char": 101493,
+          "source_end_char": 104058,
+          "source_part_indices": [
+            24
+          ],
+          "decision": "reconciliation_required",
+          "candidate_owner": null,
+          "review_reason": "Dated, multi-topic or unresolved additions; allocate each supported fact only after authority/ledger reconciliation.",
+          "can_activate_without_review": false
+        },
+        {
+          "section_id": "relationship_map-section-032",
+          "heading": "## ALT Relationship Continuation — ALT-SYNC-20261006-005  ",
+          "source_start_char": 104058,
+          "source_end_char": 106857,
+          "source_part_indices": [
+            24
+          ],
+          "decision": "reconciliation_required",
+          "candidate_owner": null,
+          "review_reason": "Dated, multi-topic or unresolved additions; allocate each supported fact only after authority/ledger reconciliation.",
+          "can_activate_without_review": false
+        },
+        {
+          "section_id": "relationship_map-section-033",
+          "heading": "## Live Relationship Merge — ALT-SYNC-20261007-007",
+          "source_start_char": 106857,
+          "source_end_char": 106909,
+          "source_part_indices": [
+            24
+          ],
+          "decision": "reconciliation_required",
+          "candidate_owner": null,
+          "review_reason": "Dated, multi-topic or unresolved additions; allocate each supported fact only after authority/ledger reconciliation.",
+          "can_activate_without_review": false
+        },
+        {
+          "section_id": "relationship_map-section-034",
+          "heading": "## ALT Current Relationship Update — ALT-SYNC-20261010-009",
+          "source_start_char": 106909,
+          "source_end_char": 108917,
+          "source_part_indices": [
+            24
+          ],
+          "decision": "reconciliation_required",
+          "candidate_owner": null,
+          "review_reason": "Dated, multi-topic or unresolved additions; allocate each supported fact only after authority/ledger reconciliation.",
+          "can_activate_without_review": false
+        },
+        {
+          "section_id": "relationship_map-section-035",
+          "heading": "## ALT-SYNC-20261009-008 — relationship currentization",
+          "source_start_char": 108917,
+          "source_end_char": 109697,
+          "source_part_indices": [
+            24
+          ],
+          "decision": "reconciliation_required",
+          "candidate_owner": null,
+          "review_reason": "Dated, multi-topic or unresolved additions; allocate each supported fact only after authority/ledger reconciliation.",
+          "can_activate_without_review": false
+        },
+        {
+          "section_id": "relationship_map-section-036",
+          "heading": "## ASCENDANT Current Relationship Update — ALT-SYNC-20261011-010",
+          "source_start_char": 109697,
+          "source_end_char": 112372,
+          "source_part_indices": [
+            24
+          ],
+          "decision": "reconciliation_required",
+          "candidate_owner": null,
+          "review_reason": "Dated, multi-topic or unresolved additions; allocate each supported fact only after authority/ledger reconciliation.",
+          "can_activate_without_review": false
+        },
+        {
+          "section_id": "relationship_map-section-037",
+          "heading": "## ASCENDANT Current Relationship Update — ALT-SYNC-20261011-011",
+          "source_start_char": 112372,
+          "source_end_char": 114589,
+          "source_part_indices": [
+            25
+          ],
+          "decision": "reconciliation_required",
+          "candidate_owner": null,
+          "review_reason": "Dated, multi-topic or unresolved additions; allocate each supported fact only after authority/ledger reconciliation.",
+          "can_activate_without_review": false
+        },
+        {
+          "section_id": "relationship_map-section-038",
+          "heading": "## ALT-SYNC-20261012-012 — source-supported relationship updates",
+          "source_start_char": 114589,
+          "source_end_char": 115599,
+          "source_part_indices": [
+            25
+          ],
+          "decision": "reconciliation_required",
+          "candidate_owner": null,
+          "review_reason": "Dated, multi-topic or unresolved additions; allocate each supported fact only after authority/ledger reconciliation.",
+          "can_activate_without_review": false
+        },
+        {
+          "section_id": "relationship_map-section-039",
+          "heading": "## ASCENDANT Current Relationship Update — ALT-SYNC-20261012-013",
+          "source_start_char": 115599,
+          "source_end_char": 117491,
+          "source_part_indices": [
+            25
+          ],
+          "decision": "reconciliation_required",
+          "candidate_owner": null,
+          "review_reason": "Dated, multi-topic or unresolved additions; allocate each supported fact only after authority/ledger reconciliation.",
+          "can_activate_without_review": false
+        },
+        {
+          "section_id": "relationship_map-section-040",
+          "heading": "## ASCENDANT Relationship Currentization — ALT-SYNC-20261017-016",
+          "source_start_char": 117491,
+          "source_end_char": 120145,
+          "source_part_indices": [
+            25
+          ],
+          "decision": "reconciliation_required",
+          "candidate_owner": null,
+          "review_reason": "Dated, multi-topic or unresolved additions; allocate each supported fact only after authority/ledger reconciliation.",
+          "can_activate_without_review": false
+        },
+        {
+          "section_id": "relationship_map-section-041",
+          "heading": "## Phill / Umbra — ALT-SYNC-20261017-017 current relationship note",
+          "source_start_char": 120145,
+          "source_end_char": 121311,
+          "source_part_indices": [
+            25
+          ],
+          "decision": "reconciliation_required",
+          "candidate_owner": null,
+          "review_reason": "Date-specific Phill/Umbra update; reconcile with later engagement and knowledge boundaries.",
+          "can_activate_without_review": false
+        },
+        {
+          "section_id": "relationship_map-section-042",
+          "heading": "## ASCENDANT Relationship Currentization — ALT-SYNC-20261018-019",
+          "source_start_char": 121311,
+          "source_end_char": 123669,
+          "source_part_indices": [
+            25
+          ],
+          "decision": "reconciliation_required",
+          "candidate_owner": null,
+          "review_reason": "Dated, multi-topic or unresolved additions; allocate each supported fact only after authority/ledger reconciliation.",
+          "can_activate_without_review": false
+        },
+        {
+          "section_id": "relationship_map-section-043",
+          "heading": "## ASCENDANT family and introductions — ALT-SYNC-20261018-020",
+          "source_start_char": 123669,
+          "source_end_char": 124809,
+          "source_part_indices": [
+            25
+          ],
+          "decision": "reconciliation_required",
+          "candidate_owner": null,
+          "review_reason": "Dated, multi-topic or unresolved additions; allocate each supported fact only after authority/ledger reconciliation.",
+          "can_activate_without_review": false
+        },
+        {
+          "section_id": "relationship_map-section-044",
+          "heading": "## ASCENDANT relationships — ALT-SYNC-20261020-024",
+          "source_start_char": 124809,
+          "source_end_char": 125698,
+          "source_part_indices": [
+            25
+          ],
+          "decision": "reconciliation_required",
+          "candidate_owner": null,
+          "review_reason": "Dated, multi-topic or unresolved additions; allocate each supported fact only after authority/ledger reconciliation.",
+          "can_activate_without_review": false
+        },
+        {
+          "section_id": "relationship_map-section-045",
+          "heading": "## ASCENDANT index discoveries — ALT-SYNC-20261020-025",
+          "source_start_char": 125698,
+          "source_end_char": 139581,
+          "source_part_indices": [
+            26
+          ],
+          "decision": "reconciliation_required",
+          "candidate_owner": null,
+          "review_reason": "Dated, multi-topic or unresolved additions; allocate each supported fact only after authority/ledger reconciliation.",
+          "can_activate_without_review": false
+        },
+        {
+          "section_id": "relationship_map-section-046",
+          "heading": "## ASCENDANT relationship updates — ALT-SYNC-20261022-030",
+          "source_start_char": 139581,
+          "source_end_char": 140857,
+          "source_part_indices": [
+            26
+          ],
+          "decision": "reconciliation_required",
+          "candidate_owner": null,
+          "review_reason": "Dated, multi-topic or unresolved additions; allocate each supported fact only after authority/ledger reconciliation.",
+          "can_activate_without_review": false
+        },
+        {
+          "section_id": "relationship_map-section-047",
+          "heading": "## ASCENDANT relationship updates — ALT-SYNC-20261022-032 (CP023, owner-confirmed)",
+          "source_start_char": 140857,
+          "source_end_char": 141289,
+          "source_part_indices": [
+            26
+          ],
+          "decision": "reconciliation_required",
+          "candidate_owner": null,
+          "review_reason": "Dated, multi-topic or unresolved additions; allocate each supported fact only after authority/ledger reconciliation.",
+          "can_activate_without_review": false
+        },
+        {
+          "section_id": "relationship_map-section-048",
+          "heading": "## ASCENDANT Academy first instruction day — ALT-SYNC-20261022-033",
+          "source_start_char": 141289,
+          "source_end_char": 156602,
+          "source_part_indices": [
+            27
+          ],
+          "decision": "reconciliation_required",
+          "candidate_owner": null,
+          "review_reason": "Dated, multi-topic or unresolved additions; allocate each supported fact only after authority/ledger reconciliation.",
+          "can_activate_without_review": false
+        },
+        {
+          "section_id": "relationship_map-section-049",
+          "heading": "## Umbra and Phill — Shadow Adviser arrangement (ALT-SYNC-20261025-036)",
+          "source_start_char": 156602,
+          "source_end_char": 157898,
+          "source_part_indices": [
+            28
+          ],
+          "decision": "reconciliation_required",
+          "candidate_owner": null,
+          "review_reason": "Dated, multi-topic or unresolved additions; allocate each supported fact only after authority/ledger reconciliation.",
+          "can_activate_without_review": false
+        },
+        {
+          "section_id": "relationship_map-section-050",
+          "heading": "## Umbra and Phill — private Realm garden and Owlbra (ALT-SYNC-20261025-037)",
+          "source_start_char": 157898,
+          "source_end_char": 159195,
+          "source_part_indices": [
+            29
+          ],
+          "decision": "reconciliation_required",
+          "candidate_owner": null,
+          "review_reason": "Dated, multi-topic or unresolved additions; allocate each supported fact only after authority/ledger reconciliation.",
+          "can_activate_without_review": false
+        },
+        {
+          "section_id": "relationship_map-section-051",
+          "heading": "## Umbra and Phill — shared Realm resonance and planned disclosure (ALT-SYNC-20261025-038)",
+          "source_start_char": 159195,
+          "source_end_char": 161114,
+          "source_part_indices": [
+            30
+          ],
+          "decision": "reconciliation_required",
+          "candidate_owner": null,
+          "review_reason": "Dated, multi-topic or unresolved additions; allocate each supported fact only after authority/ledger reconciliation.",
+          "can_activate_without_review": false
+        },
+        {
+          "section_id": "relationship_map-section-052",
+          "heading": "## Umbra and Phill — Owlbra evenings, precognition and authority (ALT-SYNC-20261025-039)",
+          "source_start_char": 161114,
+          "source_end_char": 162938,
+          "source_part_indices": [
+            31
+          ],
+          "decision": "reconciliation_required",
+          "candidate_owner": null,
+          "review_reason": "Dated, multi-topic or unresolved additions; allocate each supported fact only after authority/ledger reconciliation.",
+          "can_activate_without_review": false
+        },
+        {
+          "section_id": "relationship_map-section-053",
+          "heading": "## Umbra and Phill — Court interview, Operational Review Associate and senior meeting (ALT-SYNC-20261025-041)",
+          "source_start_char": 162938,
+          "source_end_char": 164941,
+          "source_part_indices": [
+            32
+          ],
+          "decision": "reconciliation_required",
+          "candidate_owner": null,
+          "review_reason": "Dated, multi-topic or unresolved additions; allocate each supported fact only after authority/ledger reconciliation.",
+          "can_activate_without_review": false
+        },
+        {
+          "section_id": "relationship_map-section-054",
+          "heading": "## Umbra and Phill — memory release, first senior meeting, Arbiter and shared threads (ALT-SYNC-20261027-042)",
+          "source_start_char": 164941,
+          "source_end_char": 169075,
+          "source_part_indices": [
+            33
+          ],
+          "decision": "reconciliation_required",
+          "candidate_owner": null,
+          "review_reason": "Dated, multi-topic or unresolved additions; allocate each supported fact only after authority/ledger reconciliation.",
+          "can_activate_without_review": false
+        },
+        {
+          "section_id": "relationship_map-section-055",
+          "heading": "## Umbra and Phill — second senior meeting, review process and Arbiter presentation (ALT-SYNC-20261027-045)",
+          "source_start_char": 169075,
+          "source_end_char": 171102,
+          "source_part_indices": [
+            34
+          ],
+          "decision": "reconciliation_required",
+          "candidate_owner": null,
+          "review_reason": "Dated, multi-topic or unresolved additions; allocate each supported fact only after authority/ledger reconciliation.",
+          "can_activate_without_review": false
+        },
+        {
+          "section_id": "relationship_map-section-056",
+          "heading": "## Umbra and Phill — second meeting concluded, courtyard spar, Villy and the medical wing (ALT-SYNC-20261027-046)",
+          "source_start_char": 171102,
+          "source_end_char": 174090,
+          "source_part_indices": [
+            35
+          ],
+          "decision": "reconciliation_required",
+          "candidate_owner": null,
+          "review_reason": "Dated, multi-topic or unresolved additions; allocate each supported fact only after authority/ledger reconciliation.",
+          "can_activate_without_review": false
+        },
+        {
+          "section_id": "relationship_map-section-057",
+          "heading": "## Umbra, Phill and the Academy — last night to lunch (ALT-SYNC-20261029-056)",
+          "source_start_char": 174090,
+          "source_end_char": 175988,
+          "source_part_indices": [
+            36
+          ],
+          "decision": "reconciliation_required",
+          "candidate_owner": null,
+          "review_reason": "Dated, multi-topic or unresolved additions; allocate each supported fact only after authority/ledger reconciliation.",
+          "can_activate_without_review": false
+        },
+        {
+          "section_id": "relationship_map-section-058",
+          "heading": "## Lunch end and Response to Compromise — ALT-SYNC-20261029-057",
+          "source_start_char": 175988,
+          "source_end_char": 176536,
+          "source_part_indices": [
+            36
+          ],
+          "decision": "reconciliation_required",
+          "candidate_owner": null,
+          "review_reason": "Dated, multi-topic or unresolved additions; allocate each supported fact only after authority/ledger reconciliation.",
+          "can_activate_without_review": false
+        },
+        {
+          "section_id": "relationship_map-section-059",
+          "heading": "## 29/30 October afternoon and evening — the brothers, Umbra and the Academy (ALT-SYNC-20261030-059)",
+          "source_start_char": 176536,
+          "source_end_char": 177944,
+          "source_part_indices": [
+            36
+          ],
+          "decision": "reconciliation_required",
+          "candidate_owner": null,
+          "review_reason": "Dated, multi-topic or unresolved additions; allocate each supported fact only after authority/ledger reconciliation.",
+          "can_activate_without_review": false
+        },
+        {
+          "section_id": "relationship_map-section-060",
+          "heading": "## Currentization — ALT-SYNC-20261030-060",
+          "source_start_char": 177944,
+          "source_end_char": 178536,
+          "source_part_indices": [
+            36
+          ],
+          "decision": "reconciliation_required",
+          "candidate_owner": null,
+          "review_reason": "Dated, multi-topic or unresolved additions; allocate each supported fact only after authority/ledger reconciliation.",
+          "can_activate_without_review": false
+        },
+        {
+          "section_id": "relationship_map-section-061",
+          "heading": "## Currentization — ALT-SYNC-20261031-061",
+          "source_start_char": 178536,
+          "source_end_char": 178980,
+          "source_part_indices": [
+            36
+          ],
+          "decision": "reconciliation_required",
+          "candidate_owner": null,
+          "review_reason": "Dated, multi-topic or unresolved additions; allocate each supported fact only after authority/ledger reconciliation.",
+          "can_activate_without_review": false
+        },
+        {
+          "section_id": "relationship_map-section-062",
+          "heading": "## Currentization — ALT-SYNC-20261101-062",
+          "source_start_char": 178980,
+          "source_end_char": 179370,
+          "source_part_indices": [
+            36
+          ],
+          "decision": "reconciliation_required",
+          "candidate_owner": null,
+          "review_reason": "Dated, multi-topic or unresolved additions; allocate each supported fact only after authority/ledger reconciliation.",
+          "can_activate_without_review": false
+        },
+        {
+          "section_id": "relationship_map-section-063",
+          "heading": "## Currentization — ALT-SYNC-20261101-063",
+          "source_start_char": 179370,
+          "source_end_char": 179733,
+          "source_part_indices": [
+            36
+          ],
+          "decision": "reconciliation_required",
+          "candidate_owner": null,
+          "review_reason": "Dated, multi-topic or unresolved additions; allocate each supported fact only after authority/ledger reconciliation.",
+          "can_activate_without_review": false
+        },
+        {
+          "section_id": "relationship_map-section-064",
+          "heading": "## Currentization — ALT-SYNC-20261102-076",
+          "source_start_char": 179733,
+          "source_end_char": 180739,
+          "source_part_indices": [
+            36
+          ],
+          "decision": "reconciliation_required",
+          "candidate_owner": null,
+          "review_reason": "Dated, multi-topic or unresolved additions; allocate each supported fact only after authority/ledger reconciliation.",
+          "can_activate_without_review": false
+        },
+        {
+          "section_id": "relationship_map-section-065",
+          "heading": "## Currentization — ALT-SYNC-20261102-078",
+          "source_start_char": 180739,
+          "source_end_char": 181060,
+          "source_part_indices": [
+            36
+          ],
+          "decision": "reconciliation_required",
+          "candidate_owner": null,
+          "review_reason": "Dated, multi-topic or unresolved additions; allocate each supported fact only after authority/ledger reconciliation.",
+          "can_activate_without_review": false
+        },
+        {
+          "section_id": "relationship_map-section-066",
+          "heading": "## Currentization — ALT-SYNC-20261102-081",
+          "source_start_char": 181060,
+          "source_end_char": 182167,
+          "source_part_indices": [
+            36
+          ],
+          "decision": "reconciliation_required",
+          "candidate_owner": null,
+          "review_reason": "Dated, multi-topic or unresolved additions; allocate each supported fact only after authority/ledger reconciliation.",
+          "can_activate_without_review": false
+        },
+        {
+          "section_id": "relationship_map-section-067",
+          "heading": "## Currentization — ALT-SYNC-20261102-082",
+          "source_start_char": 182167,
+          "source_end_char": 182514,
+          "source_part_indices": [
+            36
+          ],
+          "decision": "reconciliation_required",
+          "candidate_owner": null,
+          "review_reason": "Dated, multi-topic or unresolved additions; allocate each supported fact only after authority/ledger reconciliation.",
+          "can_activate_without_review": false
+        },
+        {
+          "section_id": "relationship_map-section-068",
+          "heading": "## Currentization — ALT-SYNC-20261103-083",
+          "source_start_char": 182514,
+          "source_end_char": 183005,
+          "source_part_indices": [
+            36
+          ],
+          "decision": "reconciliation_required",
+          "candidate_owner": null,
+          "review_reason": "Dated, multi-topic or unresolved additions; allocate each supported fact only after authority/ledger reconciliation.",
+          "can_activate_without_review": false
+        },
+        {
+          "section_id": "relationship_map-section-069",
+          "heading": "## Currentization — ALT-SYNC-20261103-085 (owner ruling, `ALT-SYNC-20261103-085`)",
+          "source_start_char": 183005,
+          "source_end_char": 183814,
+          "source_part_indices": [
+            36
+          ],
+          "decision": "reconciliation_required",
+          "candidate_owner": null,
+          "review_reason": "Dated, multi-topic or unresolved additions; allocate each supported fact only after authority/ledger reconciliation.",
+          "can_activate_without_review": false
+        },
+        {
+          "section_id": "relationship_map-section-070",
+          "heading": "## Currentization — ALT-SYNC-20261104-089",
+          "source_start_char": 183814,
+          "source_end_char": 184659,
+          "source_part_indices": [
+            36
+          ],
+          "decision": "reconciliation_required",
+          "candidate_owner": null,
+          "review_reason": "Dated, multi-topic or unresolved additions; allocate each supported fact only after authority/ledger reconciliation.",
+          "can_activate_without_review": false
+        },
+        {
+          "section_id": "relationship_map-section-071",
+          "heading": "## Currentization — ALT-SYNC-20261105-094",
+          "source_start_char": 184659,
+          "source_end_char": 185340,
+          "source_part_indices": [
+            36
+          ],
+          "decision": "reconciliation_required",
+          "candidate_owner": null,
+          "review_reason": "Dated, multi-topic or unresolved additions; allocate each supported fact only after authority/ledger reconciliation.",
+          "can_activate_without_review": false
+        },
+        {
+          "section_id": "relationship_map-section-072",
+          "heading": "## Currentization — ALT-SYNC-20261106-096",
+          "source_start_char": 185340,
+          "source_end_char": 186026,
+          "source_part_indices": [
+            36
+          ],
+          "decision": "reconciliation_required",
+          "candidate_owner": null,
+          "review_reason": "Dated, multi-topic or unresolved additions; allocate each supported fact only after authority/ledger reconciliation.",
+          "can_activate_without_review": false
+        },
+        {
+          "section_id": "relationship_map-section-073",
+          "heading": "## Currentization — ALT-SYNC-20261107-098",
+          "source_start_char": 186026,
+          "source_end_char": 186585,
+          "source_part_indices": [
+            36
+          ],
+          "decision": "reconciliation_required",
+          "candidate_owner": null,
+          "review_reason": "Dated, multi-topic or unresolved additions; allocate each supported fact only after authority/ledger reconciliation.",
+          "can_activate_without_review": false
+        },
+        {
+          "section_id": "relationship_map-section-074",
+          "heading": "## Currentization — ALT-SYNC-20261108-099",
+          "source_start_char": 186585,
+          "source_end_char": 187252,
+          "source_part_indices": [
+            36
+          ],
+          "decision": "reconciliation_required",
+          "candidate_owner": null,
+          "review_reason": "Dated, multi-topic or unresolved additions; allocate each supported fact only after authority/ledger reconciliation.",
+          "can_activate_without_review": false
+        },
+        {
+          "section_id": "relationship_map-section-075",
+          "heading": "## Currentization — ALT-SYNC-20261108-100 (sources `TX-ASC-20261108-007`–`-022`, callbacks 167–173)",
+          "source_start_char": 187252,
+          "source_end_char": 188452,
+          "source_part_indices": [
+            36
+          ],
+          "decision": "reconciliation_required",
+          "candidate_owner": null,
+          "review_reason": "Dated, multi-topic or unresolved additions; allocate each supported fact only after authority/ledger reconciliation.",
+          "can_activate_without_review": false
+        },
+        {
+          "section_id": "relationship_map-section-076",
+          "heading": "## Currentization — ALT-SYNC-20261109-101 (sources `TX-ASC-20261108-023`/`-024` and `TX-ASC-20261109-004`/`-005`, callbacks 174–175)",
+          "source_start_char": 188452,
+          "source_end_char": 189596,
+          "source_part_indices": [
+            36
+          ],
+          "decision": "reconciliation_required",
+          "candidate_owner": null,
+          "review_reason": "Dated, multi-topic or unresolved additions; allocate each supported fact only after authority/ledger reconciliation.",
+          "can_activate_without_review": false
+        },
+        {
+          "section_id": "relationship_map-section-077",
+          "heading": "## Currentization — ALT-SYNC-20261109-102: Phill and Umbra engaged",
+          "source_start_char": 189596,
+          "source_end_char": 192161,
+          "source_part_indices": [
+            37
+          ],
+          "decision": "reconciliation_required",
+          "candidate_owner": null,
+          "review_reason": "Engagement currentization requires current state/ledger and dated source recheck.",
+          "can_activate_without_review": false
+        },
+        {
+          "section_id": "relationship_map-section-078",
+          "heading": "## Currentization — ALT-SYNC-20261109-103: toast and chosen-brother announcement",
+          "source_start_char": 192161,
+          "source_end_char": 194015,
+          "source_part_indices": [
+            37
+          ],
+          "decision": "reconciliation_required",
+          "candidate_owner": null,
+          "review_reason": "Dated, multi-topic or unresolved additions; allocate each supported fact only after authority/ledger reconciliation.",
+          "can_activate_without_review": false
+        },
+        {
+          "section_id": "relationship_map-section-079",
+          "heading": "## Currentization — ALT-SYNC-20261109-104 (sources `TX-ASC-20261109-011`–`-015`, callbacks 179–181)",
+          "source_start_char": 194015,
+          "source_end_char": 197659,
+          "source_part_indices": [
+            37
+          ],
+          "decision": "reconciliation_required",
+          "candidate_owner": null,
+          "review_reason": "Dated, multi-topic or unresolved additions; allocate each supported fact only after authority/ledger reconciliation.",
+          "can_activate_without_review": false
+        },
+        {
+          "section_id": "relationship_map-section-080",
+          "heading": "## Currentization — ALT-SYNC-20261110-105 (sources `TX-ASC-20261110-001`–`-005`, callbacks 182–186)",
+          "source_start_char": 197659,
+          "source_end_char": 198858,
+          "source_part_indices": [
+            37
+          ],
+          "decision": "reconciliation_required",
+          "candidate_owner": null,
+          "review_reason": "Dated, multi-topic or unresolved additions; allocate each supported fact only after authority/ledger reconciliation.",
+          "can_activate_without_review": false
+        }
+      ]
+    }
+  ]
+}
