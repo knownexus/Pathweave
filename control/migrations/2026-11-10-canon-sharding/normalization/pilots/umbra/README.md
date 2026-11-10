@@ -29,3 +29,7 @@ The validator checks pinned Git blob IDs, source paths confined to ASCENDANT, Un
 The drafts cover twenty high-priority current/status, identity, relationship, boundaries, equipment and professional claims. They are **not** a complete extraction of the dozens of scattered Umbra mentions, nor a full adjudication of every historical `ALT-SYNC` record. The existing candidate ownership map still marks 116 multi-topic sections for review.
 
 The next stage must continue reviewing all historically relevant passages individually: **only specific fact transitions** have provisional dispositions, and all 76 matched source sections still require full reconciliation. Compare any newer `main` changes before an eventual authority cutover.
+
+## Optional exact-passage retrieval
+
+The [Umbra paragraph excerpt preview](../../../umbra_passages/README.md) allows faster exact retrieval of literal Umbra-related paragraphs, with original offsets and files for every skipped paragraph. It is a source-reading convenience, **not** another confirmation of the 20 provisional claims or a way to infer hidden knowledge from Academy covers.

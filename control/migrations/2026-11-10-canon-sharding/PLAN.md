@@ -1,6 +1,6 @@
 # Canon sharding migration — development branch only
 
-**Status:** Lossless shard previews, subject routes, candidate source ownership, Umbra current-claim drafts, and a 10-transition historical reconciliation pilot are staged on the engineering branch. No authoritative cutover, runtime redirection or live canon changes.
+**Status:** Exact-source previews, character/relationship routes, candidate ownership, Umbra claim/history reviews and paragraph-level source-excerpt routing are staged. No active authority cutover, runtime redirection or live canon changes.
 
 **Development branch:** `work/canon-sharding-2026-11-10` at original parent `8a014271b84085fb27a954bf012f9b9fc0f20807`.
 
@@ -88,3 +88,13 @@ Every one of the 76 sections retains `full_section_reconciliation: still_pending
 See `normalization/pilots/umbra/HISTORY_REVIEW.md` and its `HISTORY_TRANSITIONS.json`; run `control/tools/validate_umbra_history_review.py`. CI verifies exact source anchors, all route coverage, correct identity/claim scope and blocked promotion. These automated checks protect integrity but do **not** certify semantic completeness or character-knowledge permissions.
 
 **Next:** review the remaining historical mentions at paragraph/fact granularity, then introduce an explicit active-manifest cutover design only after coverage and source authority are fully reconciled.
+
+## Phase 2c: Umbra paragraph-excerpt routing
+
+The non-authoritative `umbra_passages/` preview indexes **every paragraph inside the 76 sections whose registered Umbra subject has a literal hit**: 149 Character Bible paragraphs plus 65 Relationship Map paragraphs, **214 in total**. It copies **110 exact candidate passages** (including explicitly Umbra-scoped heading context) into **17 preview files**, each with a hard ceiling of 12,000 Unicode code points (~3,000 estimated tokens). The **104 not copied** paragraphs remain mapped back to numbered sources by exact offsets and no source bytes are removed.
+
+The manifests also track runs for oversized paragraphs, part-local spans, original Git blob versions and the rationale for literal extraction. A strict validator regenerates classifications from original source text and fails closed on changed/omitted paragraphs, altered excerpt bytes, unsafe paths and attempted promotion. All excerpts are **non-authoritative**. A candidate can contain multi-topic or historically superseded prose; do not infer character knowledge or a current fact from selection.
+
+Selector limitations matter: cover `Vi`, pronouns and unspoken identities are **not** automatically collapsed into Umbra, and unmatched source sections lie outside the excerpt inventory. The existing **61 sections without targeted fact-transition reviews** and **116 broad mixed-topic section reconciliations** remain pending. This milestone builds an auditable, more efficient read route—not semantic clearance or measured API savings.
+
+Local checks: `python3 control/tools/validate_umbra_passages.py validate` and `python3 control/tools/test_validate_umbra_passages.py`.

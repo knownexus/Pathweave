@@ -17,3 +17,7 @@ See [PLAN.md](PLAN.md), [INVENTORY.md](INVENTORY.md), and [AUTHORITY_SHARD_PROTO
 Validation: `python3 control/tools/validate_canon_shard_previews.py validate` plus the glossary's `python3 control/tools/preview_shard_routes.py validate`.
 
 **Preservation and authority:** All preview shards are copied *without changing any original bytes*. The original files remain the only canon authorities. The migration must rebase and reconcile later `main` changes before an eventual cutover. Private character knowledge and relationship boundaries are not inferred by a shared filename.
+
+## Umbra paragraph-source preview
+
+[17 small exact-text files with 214 original-paragraph routes](umbra_passages/README.md). This passage-excerpt layer includes 110 candidate paragraphs, with 104 original-source-only paragraphs still explicitly indexed. It is a non-authoritative engineering aid, not a replacement for the numbered canon.

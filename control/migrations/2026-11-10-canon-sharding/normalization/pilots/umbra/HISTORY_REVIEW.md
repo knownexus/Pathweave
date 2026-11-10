@@ -39,3 +39,7 @@ python3 control/tools/test_validate_umbra_history_review.py
 ```
 
 These tests confirm *source fidelity, coverage, review flags and routing integrity*; they do not certify that all historical facts have been semantically reconciled. The [Umbra persona](PERSONA_DRAFT.md), [relationship draft](RELATIONSHIP_DRAFT.md) and [provisional claims](claims.json) remain non-authoritative, too.
+
+## Paragraph-level extension
+
+The [source-exact paragraph excerpt index](../../../umbra_passages/README.md) complements this review with 17 small files and explicit routes for all 214 paragraphs inside the 76 literal-Umbra sections. It does not resolve the 61 sections without targeted transition analysis, or any full-section coverage obligation.

@@ -1,0 +1,2392 @@
+{
+  "schema": 1,
+  "kind": "NON_AUTHORITY_UMBRA_PARAGRAPH_EXCERPTS",
+  "authority_mode": "preview_only",
+  "canon": "ASCENDANT",
+  "subject_id": "umbra",
+  "domain": "character_bible",
+  "source_ref": "8a014271b84085fb27a954bf012f9b9fc0f20807",
+  "source_path": "canons/ASCENDANT/01_Character_Bible.md",
+  "source_blob_sha": "369652f15c1378023b76f5095cab236a11a97ce9",
+  "source_chars": 301777,
+  "heading_route_manifest": "control/migrations/2026-11-10-canon-sharding/character_bible_preview/manifest.json",
+  "subject_route_index": "control/migrations/2026-11-10-canon-sharding/subject_routes/character_bible.json",
+  "selector": "literal_alias_or_umbra_heading_context",
+  "file_char_limit": 12000,
+  "parts": [
+    {
+      "path": "umbra_passages/character_bible/parts/part-000.md",
+      "chars": 10187,
+      "run_ids": [
+        "character_bible-run-0000",
+        "character_bible-run-0001",
+        "character_bible-run-0002",
+        "character_bible-run-0003"
+      ]
+    },
+    {
+      "path": "umbra_passages/character_bible/parts/part-001.md",
+      "chars": 5371,
+      "run_ids": [
+        "character_bible-run-0004",
+        "character_bible-run-0005",
+        "character_bible-run-0006"
+      ]
+    },
+    {
+      "path": "umbra_passages/character_bible/parts/part-002.md",
+      "chars": 10704,
+      "run_ids": [
+        "character_bible-run-0007"
+      ]
+    },
+    {
+      "path": "umbra_passages/character_bible/parts/part-003.md",
+      "chars": 11704,
+      "run_ids": [
+        "character_bible-run-0008",
+        "character_bible-run-0009",
+        "character_bible-run-0010",
+        "character_bible-run-0011",
+        "character_bible-run-0012",
+        "character_bible-run-0013",
+        "character_bible-run-0014",
+        "character_bible-run-0015",
+        "character_bible-run-0016",
+        "character_bible-run-0017",
+        "character_bible-run-0018",
+        "character_bible-run-0019"
+      ]
+    },
+    {
+      "path": "umbra_passages/character_bible/parts/part-004.md",
+      "chars": 11357,
+      "run_ids": [
+        "character_bible-run-0020",
+        "character_bible-run-0021",
+        "character_bible-run-0022",
+        "character_bible-run-0023",
+        "character_bible-run-0024",
+        "character_bible-run-0025",
+        "character_bible-run-0026",
+        "character_bible-run-0027",
+        "character_bible-run-0028",
+        "character_bible-run-0029",
+        "character_bible-run-0030",
+        "character_bible-run-0031",
+        "character_bible-run-0032",
+        "character_bible-run-0033"
+      ]
+    },
+    {
+      "path": "umbra_passages/character_bible/parts/part-005.md",
+      "chars": 11794,
+      "run_ids": [
+        "character_bible-run-0034",
+        "character_bible-run-0035",
+        "character_bible-run-0036",
+        "character_bible-run-0037",
+        "character_bible-run-0038",
+        "character_bible-run-0039",
+        "character_bible-run-0040",
+        "character_bible-run-0041",
+        "character_bible-run-0042",
+        "character_bible-run-0043",
+        "character_bible-run-0044",
+        "character_bible-run-0045",
+        "character_bible-run-0046",
+        "character_bible-run-0047",
+        "character_bible-run-0048",
+        "character_bible-run-0049",
+        "character_bible-run-0050",
+        "character_bible-run-0051",
+        "character_bible-run-0052",
+        "character_bible-run-0053"
+      ]
+    },
+    {
+      "path": "umbra_passages/character_bible/parts/part-006.md",
+      "chars": 9995,
+      "run_ids": [
+        "character_bible-run-0054",
+        "character_bible-run-0055",
+        "character_bible-run-0056",
+        "character_bible-run-0057",
+        "character_bible-run-0058",
+        "character_bible-run-0059"
+      ]
+    },
+    {
+      "path": "umbra_passages/character_bible/parts/part-007.md",
+      "chars": 8618,
+      "run_ids": [
+        "character_bible-run-0060",
+        "character_bible-run-0061",
+        "character_bible-run-0062",
+        "character_bible-run-0063"
+      ]
+    }
+  ],
+  "paragraphs": [
+    {
+      "id": "character_bible-paragraph-0000",
+      "section_id": "character_bible-section-001",
+      "section_index": 1,
+      "source_start_char": 107,
+      "source_end_char": 222,
+      "selected": false,
+      "selection_reason": "not_selected",
+      "run_ids": []
+    },
+    {
+      "id": "character_bible-paragraph-0001",
+      "section_id": "character_bible-section-001",
+      "section_index": 1,
+      "source_start_char": 222,
+      "source_end_char": 725,
+      "selected": true,
+      "selection_reason": "literal_alias",
+      "run_ids": [
+        "character_bible-run-0000"
+      ]
+    },
+    {
+      "id": "character_bible-paragraph-0002",
+      "section_id": "character_bible-section-001",
+      "section_index": 1,
+      "source_start_char": 725,
+      "source_end_char": 1124,
+      "selected": false,
+      "selection_reason": "not_selected",
+      "run_ids": []
+    },
+    {
+      "id": "character_bible-paragraph-0003",
+      "section_id": "character_bible-section-001",
+      "section_index": 1,
+      "source_start_char": 1124,
+      "source_end_char": 1629,
+      "selected": false,
+      "selection_reason": "not_selected",
+      "run_ids": []
+    },
+    {
+      "id": "character_bible-paragraph-0004",
+      "section_id": "character_bible-section-001",
+      "section_index": 1,
+      "source_start_char": 1629,
+      "source_end_char": 1822,
+      "selected": false,
+      "selection_reason": "not_selected",
+      "run_ids": []
+    },
+    {
+      "id": "character_bible-paragraph-0005",
+      "section_id": "character_bible-section-001",
+      "section_index": 1,
+      "source_start_char": 1822,
+      "source_end_char": 1921,
+      "selected": false,
+      "selection_reason": "not_selected",
+      "run_ids": []
+    },
+    {
+      "id": "character_bible-paragraph-0006",
+      "section_id": "character_bible-section-002",
+      "section_index": 2,
+      "source_start_char": 1921,
+      "source_end_char": 2029,
+      "selected": false,
+      "selection_reason": "not_selected",
+      "run_ids": []
+    },
+    {
+      "id": "character_bible-paragraph-0007",
+      "section_id": "character_bible-section-002",
+      "section_index": 2,
+      "source_start_char": 2029,
+      "source_end_char": 2799,
+      "selected": true,
+      "selection_reason": "literal_alias",
+      "run_ids": [
+        "character_bible-run-0001"
+      ]
+    },
+    {
+      "id": "character_bible-paragraph-0008",
+      "section_id": "character_bible-section-002",
+      "section_index": 2,
+      "source_start_char": 2799,
+      "source_end_char": 3831,
+      "selected": true,
+      "selection_reason": "literal_alias",
+      "run_ids": [
+        "character_bible-run-0002"
+      ]
+    },
+    {
+      "id": "character_bible-paragraph-0009",
+      "section_id": "character_bible-section-002",
+      "section_index": 2,
+      "source_start_char": 3831,
+      "source_end_char": 4216,
+      "selected": false,
+      "selection_reason": "not_selected",
+      "run_ids": []
+    },
+    {
+      "id": "character_bible-paragraph-0010",
+      "section_id": "character_bible-section-003",
+      "section_index": 3,
+      "source_start_char": 4216,
+      "source_end_char": 4284,
+      "selected": false,
+      "selection_reason": "not_selected",
+      "run_ids": []
+    },
+    {
+      "id": "character_bible-paragraph-0011",
+      "section_id": "character_bible-section-003",
+      "section_index": 3,
+      "source_start_char": 4284,
+      "source_end_char": 4508,
+      "selected": false,
+      "selection_reason": "not_selected",
+      "run_ids": []
+    },
+    {
+      "id": "character_bible-paragraph-0012",
+      "section_id": "character_bible-section-003",
+      "section_index": 3,
+      "source_start_char": 4508,
+      "source_end_char": 12390,
+      "selected": true,
+      "selection_reason": "literal_alias",
+      "run_ids": [
+        "character_bible-run-0003"
+      ]
+    },
+    {
+      "id": "character_bible-paragraph-0013",
+      "section_id": "character_bible-section-004",
+      "section_index": 4,
+      "source_start_char": 12390,
+      "source_end_char": 12476,
+      "selected": false,
+      "selection_reason": "not_selected",
+      "run_ids": []
+    },
+    {
+      "id": "character_bible-paragraph-0014",
+      "section_id": "character_bible-section-004",
+      "section_index": 4,
+      "source_start_char": 12476,
+      "source_end_char": 12649,
+      "selected": false,
+      "selection_reason": "not_selected",
+      "run_ids": []
+    },
+    {
+      "id": "character_bible-paragraph-0015",
+      "section_id": "character_bible-section-004",
+      "section_index": 4,
+      "source_start_char": 12649,
+      "source_end_char": 16022,
+      "selected": true,
+      "selection_reason": "literal_alias",
+      "run_ids": [
+        "character_bible-run-0004"
+      ]
+    },
+    {
+      "id": "character_bible-paragraph-0016",
+      "section_id": "character_bible-section-005",
+      "section_index": 5,
+      "source_start_char": 16022,
+      "source_end_char": 16113,
+      "selected": false,
+      "selection_reason": "not_selected",
+      "run_ids": []
+    },
+    {
+      "id": "character_bible-paragraph-0017",
+      "section_id": "character_bible-section-005",
+      "section_index": 5,
+      "source_start_char": 16113,
+      "source_end_char": 16808,
+      "selected": true,
+      "selection_reason": "literal_alias",
+      "run_ids": [
+        "character_bible-run-0005"
+      ]
+    },
+    {
+      "id": "character_bible-paragraph-0018",
+      "section_id": "character_bible-section-006",
+      "section_index": 6,
+      "source_start_char": 16808,
+      "source_end_char": 16884,
+      "selected": false,
+      "selection_reason": "not_selected",
+      "run_ids": []
+    },
+    {
+      "id": "character_bible-paragraph-0019",
+      "section_id": "character_bible-section-006",
+      "section_index": 6,
+      "source_start_char": 16884,
+      "source_end_char": 18187,
+      "selected": true,
+      "selection_reason": "literal_alias",
+      "run_ids": [
+        "character_bible-run-0006"
+      ]
+    },
+    {
+      "id": "character_bible-paragraph-0020",
+      "section_id": "character_bible-section-007",
+      "section_index": 7,
+      "source_start_char": 18187,
+      "source_end_char": 18273,
+      "selected": false,
+      "selection_reason": "not_selected",
+      "run_ids": []
+    },
+    {
+      "id": "character_bible-paragraph-0021",
+      "section_id": "character_bible-section-007",
+      "section_index": 7,
+      "source_start_char": 18273,
+      "source_end_char": 18449,
+      "selected": false,
+      "selection_reason": "not_selected",
+      "run_ids": []
+    },
+    {
+      "id": "character_bible-paragraph-0022",
+      "section_id": "character_bible-section-007",
+      "section_index": 7,
+      "source_start_char": 18449,
+      "source_end_char": 29153,
+      "selected": true,
+      "selection_reason": "literal_alias",
+      "run_ids": [
+        "character_bible-run-0007"
+      ]
+    },
+    {
+      "id": "character_bible-paragraph-0023",
+      "section_id": "character_bible-section-008",
+      "section_index": 8,
+      "source_start_char": 29153,
+      "source_end_char": 29219,
+      "selected": false,
+      "selection_reason": "not_selected",
+      "run_ids": []
+    },
+    {
+      "id": "character_bible-paragraph-0024",
+      "section_id": "character_bible-section-008",
+      "section_index": 8,
+      "source_start_char": 29219,
+      "source_end_char": 29349,
+      "selected": false,
+      "selection_reason": "not_selected",
+      "run_ids": []
+    },
+    {
+      "id": "character_bible-paragraph-0025",
+      "section_id": "character_bible-section-008",
+      "section_index": 8,
+      "source_start_char": 29349,
+      "source_end_char": 31540,
+      "selected": true,
+      "selection_reason": "literal_alias",
+      "run_ids": [
+        "character_bible-run-0008"
+      ]
+    },
+    {
+      "id": "character_bible-paragraph-0026",
+      "section_id": "character_bible-section-009",
+      "section_index": 9,
+      "source_start_char": 31540,
+      "source_end_char": 31606,
+      "selected": false,
+      "selection_reason": "not_selected",
+      "run_ids": []
+    },
+    {
+      "id": "character_bible-paragraph-0027",
+      "section_id": "character_bible-section-009",
+      "section_index": 9,
+      "source_start_char": 31606,
+      "source_end_char": 31810,
+      "selected": false,
+      "selection_reason": "not_selected",
+      "run_ids": []
+    },
+    {
+      "id": "character_bible-paragraph-0028",
+      "section_id": "character_bible-section-009",
+      "section_index": 9,
+      "source_start_char": 31810,
+      "source_end_char": 35170,
+      "selected": true,
+      "selection_reason": "literal_alias",
+      "run_ids": [
+        "character_bible-run-0009"
+      ]
+    },
+    {
+      "id": "character_bible-paragraph-0029",
+      "section_id": "character_bible-section-009",
+      "section_index": 9,
+      "source_start_char": 35170,
+      "source_end_char": 35989,
+      "selected": false,
+      "selection_reason": "not_selected",
+      "run_ids": []
+    },
+    {
+      "id": "character_bible-paragraph-0030",
+      "section_id": "character_bible-section-009",
+      "section_index": 9,
+      "source_start_char": 35989,
+      "source_end_char": 37699,
+      "selected": false,
+      "selection_reason": "not_selected",
+      "run_ids": []
+    },
+    {
+      "id": "character_bible-paragraph-0031",
+      "section_id": "character_bible-section-009",
+      "section_index": 9,
+      "source_start_char": 37699,
+      "source_end_char": 38119,
+      "selected": false,
+      "selection_reason": "not_selected",
+      "run_ids": []
+    },
+    {
+      "id": "character_bible-paragraph-0032",
+      "section_id": "character_bible-section-009",
+      "section_index": 9,
+      "source_start_char": 38119,
+      "source_end_char": 38412,
+      "selected": false,
+      "selection_reason": "not_selected",
+      "run_ids": []
+    },
+    {
+      "id": "character_bible-paragraph-0033",
+      "section_id": "character_bible-section-009",
+      "section_index": 9,
+      "source_start_char": 38412,
+      "source_end_char": 38417,
+      "selected": false,
+      "selection_reason": "not_selected",
+      "run_ids": []
+    },
+    {
+      "id": "character_bible-paragraph-0034",
+      "section_id": "character_bible-section-018",
+      "section_index": 18,
+      "source_start_char": 136686,
+      "source_end_char": 136728,
+      "selected": false,
+      "selection_reason": "not_selected",
+      "run_ids": []
+    },
+    {
+      "id": "character_bible-paragraph-0035",
+      "section_id": "character_bible-section-018",
+      "section_index": 18,
+      "source_start_char": 136728,
+      "source_end_char": 137748,
+      "selected": false,
+      "selection_reason": "not_selected",
+      "run_ids": []
+    },
+    {
+      "id": "character_bible-paragraph-0036",
+      "section_id": "character_bible-section-018",
+      "section_index": 18,
+      "source_start_char": 137748,
+      "source_end_char": 138152,
+      "selected": false,
+      "selection_reason": "not_selected",
+      "run_ids": []
+    },
+    {
+      "id": "character_bible-paragraph-0037",
+      "section_id": "character_bible-section-018",
+      "section_index": 18,
+      "source_start_char": 138152,
+      "source_end_char": 138629,
+      "selected": false,
+      "selection_reason": "not_selected",
+      "run_ids": []
+    },
+    {
+      "id": "character_bible-paragraph-0038",
+      "section_id": "character_bible-section-018",
+      "section_index": 18,
+      "source_start_char": 138629,
+      "source_end_char": 139082,
+      "selected": false,
+      "selection_reason": "not_selected",
+      "run_ids": []
+    },
+    {
+      "id": "character_bible-paragraph-0039",
+      "section_id": "character_bible-section-018",
+      "section_index": 18,
+      "source_start_char": 139082,
+      "source_end_char": 139396,
+      "selected": false,
+      "selection_reason": "not_selected",
+      "run_ids": []
+    },
+    {
+      "id": "character_bible-paragraph-0040",
+      "section_id": "character_bible-section-018",
+      "section_index": 18,
+      "source_start_char": 139396,
+      "source_end_char": 139759,
+      "selected": false,
+      "selection_reason": "not_selected",
+      "run_ids": []
+    },
+    {
+      "id": "character_bible-paragraph-0041",
+      "section_id": "character_bible-section-018",
+      "section_index": 18,
+      "source_start_char": 139759,
+      "source_end_char": 140221,
+      "selected": false,
+      "selection_reason": "not_selected",
+      "run_ids": []
+    },
+    {
+      "id": "character_bible-paragraph-0042",
+      "section_id": "character_bible-section-018",
+      "section_index": 18,
+      "source_start_char": 140221,
+      "source_end_char": 140551,
+      "selected": false,
+      "selection_reason": "not_selected",
+      "run_ids": []
+    },
+    {
+      "id": "character_bible-paragraph-0043",
+      "section_id": "character_bible-section-018",
+      "section_index": 18,
+      "source_start_char": 140551,
+      "source_end_char": 142460,
+      "selected": true,
+      "selection_reason": "literal_alias",
+      "run_ids": [
+        "character_bible-run-0010"
+      ]
+    },
+    {
+      "id": "character_bible-paragraph-0044",
+      "section_id": "character_bible-section-018",
+      "section_index": 18,
+      "source_start_char": 142460,
+      "source_end_char": 142493,
+      "selected": false,
+      "selection_reason": "not_selected",
+      "run_ids": []
+    },
+    {
+      "id": "character_bible-paragraph-0045",
+      "section_id": "character_bible-section-018",
+      "section_index": 18,
+      "source_start_char": 142493,
+      "source_end_char": 142875,
+      "selected": false,
+      "selection_reason": "not_selected",
+      "run_ids": []
+    },
+    {
+      "id": "character_bible-paragraph-0046",
+      "section_id": "character_bible-section-018",
+      "section_index": 18,
+      "source_start_char": 142875,
+      "source_end_char": 143333,
+      "selected": false,
+      "selection_reason": "not_selected",
+      "run_ids": []
+    },
+    {
+      "id": "character_bible-paragraph-0047",
+      "section_id": "character_bible-section-018",
+      "section_index": 18,
+      "source_start_char": 143333,
+      "source_end_char": 143338,
+      "selected": false,
+      "selection_reason": "not_selected",
+      "run_ids": []
+    },
+    {
+      "id": "character_bible-paragraph-0048",
+      "section_id": "character_bible-section-027",
+      "section_index": 27,
+      "source_start_char": 190287,
+      "source_end_char": 190308,
+      "selected": false,
+      "selection_reason": "not_selected",
+      "run_ids": []
+    },
+    {
+      "id": "character_bible-paragraph-0049",
+      "section_id": "character_bible-section-027",
+      "section_index": 27,
+      "source_start_char": 190308,
+      "source_end_char": 190589,
+      "selected": false,
+      "selection_reason": "not_selected",
+      "run_ids": []
+    },
+    {
+      "id": "character_bible-paragraph-0050",
+      "section_id": "character_bible-section-027",
+      "section_index": 27,
+      "source_start_char": 190589,
+      "source_end_char": 190921,
+      "selected": false,
+      "selection_reason": "not_selected",
+      "run_ids": []
+    },
+    {
+      "id": "character_bible-paragraph-0051",
+      "section_id": "character_bible-section-027",
+      "section_index": 27,
+      "source_start_char": 190921,
+      "source_end_char": 191321,
+      "selected": false,
+      "selection_reason": "not_selected",
+      "run_ids": []
+    },
+    {
+      "id": "character_bible-paragraph-0052",
+      "section_id": "character_bible-section-027",
+      "section_index": 27,
+      "source_start_char": 191321,
+      "source_end_char": 191525,
+      "selected": false,
+      "selection_reason": "not_selected",
+      "run_ids": []
+    },
+    {
+      "id": "character_bible-paragraph-0053",
+      "section_id": "character_bible-section-027",
+      "section_index": 27,
+      "source_start_char": 191525,
+      "source_end_char": 191884,
+      "selected": false,
+      "selection_reason": "not_selected",
+      "run_ids": []
+    },
+    {
+      "id": "character_bible-paragraph-0054",
+      "section_id": "character_bible-section-027",
+      "section_index": 27,
+      "source_start_char": 191884,
+      "source_end_char": 192173,
+      "selected": false,
+      "selection_reason": "not_selected",
+      "run_ids": []
+    },
+    {
+      "id": "character_bible-paragraph-0055",
+      "section_id": "character_bible-section-027",
+      "section_index": 27,
+      "source_start_char": 192173,
+      "source_end_char": 192402,
+      "selected": false,
+      "selection_reason": "not_selected",
+      "run_ids": []
+    },
+    {
+      "id": "character_bible-paragraph-0056",
+      "section_id": "character_bible-section-027",
+      "section_index": 27,
+      "source_start_char": 192402,
+      "source_end_char": 192643,
+      "selected": false,
+      "selection_reason": "not_selected",
+      "run_ids": []
+    },
+    {
+      "id": "character_bible-paragraph-0057",
+      "section_id": "character_bible-section-027",
+      "section_index": 27,
+      "source_start_char": 192643,
+      "source_end_char": 193175,
+      "selected": true,
+      "selection_reason": "literal_alias",
+      "run_ids": [
+        "character_bible-run-0011"
+      ]
+    },
+    {
+      "id": "character_bible-paragraph-0058",
+      "section_id": "character_bible-section-027",
+      "section_index": 27,
+      "source_start_char": 193175,
+      "source_end_char": 193519,
+      "selected": false,
+      "selection_reason": "not_selected",
+      "run_ids": []
+    },
+    {
+      "id": "character_bible-paragraph-0059",
+      "section_id": "character_bible-section-027",
+      "section_index": 27,
+      "source_start_char": 193519,
+      "source_end_char": 194204,
+      "selected": false,
+      "selection_reason": "not_selected",
+      "run_ids": []
+    },
+    {
+      "id": "character_bible-paragraph-0060",
+      "section_id": "character_bible-section-027",
+      "section_index": 27,
+      "source_start_char": 194204,
+      "source_end_char": 194356,
+      "selected": false,
+      "selection_reason": "not_selected",
+      "run_ids": []
+    },
+    {
+      "id": "character_bible-paragraph-0061",
+      "section_id": "character_bible-section-027",
+      "section_index": 27,
+      "source_start_char": 194356,
+      "source_end_char": 194528,
+      "selected": false,
+      "selection_reason": "not_selected",
+      "run_ids": []
+    },
+    {
+      "id": "character_bible-paragraph-0062",
+      "section_id": "character_bible-section-027",
+      "section_index": 27,
+      "source_start_char": 194528,
+      "source_end_char": 194815,
+      "selected": false,
+      "selection_reason": "not_selected",
+      "run_ids": []
+    },
+    {
+      "id": "character_bible-paragraph-0063",
+      "section_id": "character_bible-section-027",
+      "section_index": 27,
+      "source_start_char": 194815,
+      "source_end_char": 195756,
+      "selected": false,
+      "selection_reason": "not_selected",
+      "run_ids": []
+    },
+    {
+      "id": "character_bible-paragraph-0064",
+      "section_id": "character_bible-section-027",
+      "section_index": 27,
+      "source_start_char": 195756,
+      "source_end_char": 196442,
+      "selected": false,
+      "selection_reason": "not_selected",
+      "run_ids": []
+    },
+    {
+      "id": "character_bible-paragraph-0065",
+      "section_id": "character_bible-section-027",
+      "section_index": 27,
+      "source_start_char": 196442,
+      "source_end_char": 197391,
+      "selected": false,
+      "selection_reason": "not_selected",
+      "run_ids": []
+    },
+    {
+      "id": "character_bible-paragraph-0066",
+      "section_id": "character_bible-section-027",
+      "section_index": 27,
+      "source_start_char": 197391,
+      "source_end_char": 197612,
+      "selected": false,
+      "selection_reason": "not_selected",
+      "run_ids": []
+    },
+    {
+      "id": "character_bible-paragraph-0067",
+      "section_id": "character_bible-section-027",
+      "section_index": 27,
+      "source_start_char": 197612,
+      "source_end_char": 197617,
+      "selected": false,
+      "selection_reason": "not_selected",
+      "run_ids": []
+    },
+    {
+      "id": "character_bible-paragraph-0068",
+      "section_id": "character_bible-section-042",
+      "section_index": 42,
+      "source_start_char": 243648,
+      "source_end_char": 243710,
+      "selected": true,
+      "selection_reason": "literal_alias",
+      "run_ids": [
+        "character_bible-run-0012"
+      ]
+    },
+    {
+      "id": "character_bible-paragraph-0069",
+      "section_id": "character_bible-section-042",
+      "section_index": 42,
+      "source_start_char": 243710,
+      "source_end_char": 244304,
+      "selected": true,
+      "selection_reason": "literal_alias",
+      "run_ids": [
+        "character_bible-run-0013"
+      ]
+    },
+    {
+      "id": "character_bible-paragraph-0070",
+      "section_id": "character_bible-section-042",
+      "section_index": 42,
+      "source_start_char": 244304,
+      "source_end_char": 244695,
+      "selected": true,
+      "selection_reason": "heading_context",
+      "run_ids": [
+        "character_bible-run-0014"
+      ]
+    },
+    {
+      "id": "character_bible-paragraph-0071",
+      "section_id": "character_bible-section-042",
+      "section_index": 42,
+      "source_start_char": 244695,
+      "source_end_char": 245542,
+      "selected": true,
+      "selection_reason": "literal_alias",
+      "run_ids": [
+        "character_bible-run-0015"
+      ]
+    },
+    {
+      "id": "character_bible-paragraph-0072",
+      "section_id": "character_bible-section-042",
+      "section_index": 42,
+      "source_start_char": 245542,
+      "source_end_char": 245909,
+      "selected": true,
+      "selection_reason": "literal_alias",
+      "run_ids": [
+        "character_bible-run-0016"
+      ]
+    },
+    {
+      "id": "character_bible-paragraph-0073",
+      "section_id": "character_bible-section-042",
+      "section_index": 42,
+      "source_start_char": 245909,
+      "source_end_char": 246471,
+      "selected": true,
+      "selection_reason": "literal_alias",
+      "run_ids": [
+        "character_bible-run-0017"
+      ]
+    },
+    {
+      "id": "character_bible-paragraph-0074",
+      "section_id": "character_bible-section-042",
+      "section_index": 42,
+      "source_start_char": 246471,
+      "source_end_char": 246922,
+      "selected": true,
+      "selection_reason": "literal_alias",
+      "run_ids": [
+        "character_bible-run-0018"
+      ]
+    },
+    {
+      "id": "character_bible-paragraph-0075",
+      "section_id": "character_bible-section-043",
+      "section_index": 43,
+      "source_start_char": 246922,
+      "source_end_char": 246969,
+      "selected": false,
+      "selection_reason": "not_selected",
+      "run_ids": []
+    },
+    {
+      "id": "character_bible-paragraph-0076",
+      "section_id": "character_bible-section-043",
+      "section_index": 43,
+      "source_start_char": 246969,
+      "source_end_char": 247146,
+      "selected": false,
+      "selection_reason": "not_selected",
+      "run_ids": []
+    },
+    {
+      "id": "character_bible-paragraph-0077",
+      "section_id": "character_bible-section-043",
+      "section_index": 43,
+      "source_start_char": 247146,
+      "source_end_char": 247321,
+      "selected": false,
+      "selection_reason": "not_selected",
+      "run_ids": []
+    },
+    {
+      "id": "character_bible-paragraph-0078",
+      "section_id": "character_bible-section-043",
+      "section_index": 43,
+      "source_start_char": 247321,
+      "source_end_char": 247759,
+      "selected": true,
+      "selection_reason": "literal_alias",
+      "run_ids": [
+        "character_bible-run-0019"
+      ]
+    },
+    {
+      "id": "character_bible-paragraph-0079",
+      "section_id": "character_bible-section-043",
+      "section_index": 43,
+      "source_start_char": 247759,
+      "source_end_char": 247959,
+      "selected": false,
+      "selection_reason": "not_selected",
+      "run_ids": []
+    },
+    {
+      "id": "character_bible-paragraph-0080",
+      "section_id": "character_bible-section-045",
+      "section_index": 45,
+      "source_start_char": 250653,
+      "source_end_char": 250706,
+      "selected": false,
+      "selection_reason": "not_selected",
+      "run_ids": []
+    },
+    {
+      "id": "character_bible-paragraph-0081",
+      "section_id": "character_bible-section-045",
+      "section_index": 45,
+      "source_start_char": 250706,
+      "source_end_char": 251246,
+      "selected": true,
+      "selection_reason": "literal_alias",
+      "run_ids": [
+        "character_bible-run-0020"
+      ]
+    },
+    {
+      "id": "character_bible-paragraph-0082",
+      "section_id": "character_bible-section-045",
+      "section_index": 45,
+      "source_start_char": 251246,
+      "source_end_char": 251994,
+      "selected": true,
+      "selection_reason": "literal_alias",
+      "run_ids": [
+        "character_bible-run-0021"
+      ]
+    },
+    {
+      "id": "character_bible-paragraph-0083",
+      "section_id": "character_bible-section-045",
+      "section_index": 45,
+      "source_start_char": 251994,
+      "source_end_char": 252524,
+      "selected": true,
+      "selection_reason": "literal_alias",
+      "run_ids": [
+        "character_bible-run-0022"
+      ]
+    },
+    {
+      "id": "character_bible-paragraph-0084",
+      "section_id": "character_bible-section-045",
+      "section_index": 45,
+      "source_start_char": 252524,
+      "source_end_char": 253053,
+      "selected": true,
+      "selection_reason": "literal_alias",
+      "run_ids": [
+        "character_bible-run-0023"
+      ]
+    },
+    {
+      "id": "character_bible-paragraph-0085",
+      "section_id": "character_bible-section-045",
+      "section_index": 45,
+      "source_start_char": 253053,
+      "source_end_char": 253457,
+      "selected": true,
+      "selection_reason": "literal_alias",
+      "run_ids": [
+        "character_bible-run-0024"
+      ]
+    },
+    {
+      "id": "character_bible-paragraph-0086",
+      "section_id": "character_bible-section-045",
+      "section_index": 45,
+      "source_start_char": 253457,
+      "source_end_char": 253761,
+      "selected": true,
+      "selection_reason": "literal_alias",
+      "run_ids": [
+        "character_bible-run-0025"
+      ]
+    },
+    {
+      "id": "character_bible-paragraph-0087",
+      "section_id": "character_bible-section-045",
+      "section_index": 45,
+      "source_start_char": 253761,
+      "source_end_char": 254268,
+      "selected": false,
+      "selection_reason": "not_selected",
+      "run_ids": []
+    },
+    {
+      "id": "character_bible-paragraph-0088",
+      "section_id": "character_bible-section-045",
+      "section_index": 45,
+      "source_start_char": 254268,
+      "source_end_char": 255583,
+      "selected": true,
+      "selection_reason": "literal_alias",
+      "run_ids": [
+        "character_bible-run-0026"
+      ]
+    },
+    {
+      "id": "character_bible-paragraph-0089",
+      "section_id": "character_bible-section-046",
+      "section_index": 46,
+      "source_start_char": 255583,
+      "source_end_char": 255646,
+      "selected": false,
+      "selection_reason": "not_selected",
+      "run_ids": []
+    },
+    {
+      "id": "character_bible-paragraph-0090",
+      "section_id": "character_bible-section-046",
+      "section_index": 46,
+      "source_start_char": 255646,
+      "source_end_char": 255742,
+      "selected": false,
+      "selection_reason": "not_selected",
+      "run_ids": []
+    },
+    {
+      "id": "character_bible-paragraph-0091",
+      "section_id": "character_bible-section-046",
+      "section_index": 46,
+      "source_start_char": 255742,
+      "source_end_char": 257277,
+      "selected": true,
+      "selection_reason": "literal_alias",
+      "run_ids": [
+        "character_bible-run-0027"
+      ]
+    },
+    {
+      "id": "character_bible-paragraph-0092",
+      "section_id": "character_bible-section-046",
+      "section_index": 46,
+      "source_start_char": 257277,
+      "source_end_char": 257767,
+      "selected": true,
+      "selection_reason": "literal_alias",
+      "run_ids": [
+        "character_bible-run-0028"
+      ]
+    },
+    {
+      "id": "character_bible-paragraph-0093",
+      "section_id": "character_bible-section-046",
+      "section_index": 46,
+      "source_start_char": 257767,
+      "source_end_char": 258281,
+      "selected": false,
+      "selection_reason": "not_selected",
+      "run_ids": []
+    },
+    {
+      "id": "character_bible-paragraph-0094",
+      "section_id": "character_bible-section-046",
+      "section_index": 46,
+      "source_start_char": 258281,
+      "source_end_char": 258286,
+      "selected": false,
+      "selection_reason": "not_selected",
+      "run_ids": []
+    },
+    {
+      "id": "character_bible-paragraph-0095",
+      "section_id": "character_bible-section-047",
+      "section_index": 47,
+      "source_start_char": 258286,
+      "source_end_char": 258347,
+      "selected": false,
+      "selection_reason": "not_selected",
+      "run_ids": []
+    },
+    {
+      "id": "character_bible-paragraph-0096",
+      "section_id": "character_bible-section-047",
+      "section_index": 47,
+      "source_start_char": 258347,
+      "source_end_char": 260056,
+      "selected": true,
+      "selection_reason": "literal_alias",
+      "run_ids": [
+        "character_bible-run-0029"
+      ]
+    },
+    {
+      "id": "character_bible-paragraph-0097",
+      "section_id": "character_bible-section-047",
+      "section_index": 47,
+      "source_start_char": 260056,
+      "source_end_char": 260274,
+      "selected": false,
+      "selection_reason": "not_selected",
+      "run_ids": []
+    },
+    {
+      "id": "character_bible-paragraph-0098",
+      "section_id": "character_bible-section-048",
+      "section_index": 48,
+      "source_start_char": 260274,
+      "source_end_char": 260958,
+      "selected": true,
+      "selection_reason": "literal_alias",
+      "run_ids": [
+        "character_bible-run-0030"
+      ]
+    },
+    {
+      "id": "character_bible-paragraph-0099",
+      "section_id": "character_bible-section-050",
+      "section_index": 50,
+      "source_start_char": 261749,
+      "source_end_char": 262867,
+      "selected": true,
+      "selection_reason": "literal_alias",
+      "run_ids": [
+        "character_bible-run-0031"
+      ]
+    },
+    {
+      "id": "character_bible-paragraph-0100",
+      "section_id": "character_bible-section-051",
+      "section_index": 51,
+      "source_start_char": 262867,
+      "source_end_char": 263580,
+      "selected": true,
+      "selection_reason": "literal_alias",
+      "run_ids": [
+        "character_bible-run-0032"
+      ]
+    },
+    {
+      "id": "character_bible-paragraph-0101",
+      "section_id": "character_bible-section-052",
+      "section_index": 52,
+      "source_start_char": 263580,
+      "source_end_char": 264318,
+      "selected": true,
+      "selection_reason": "literal_alias",
+      "run_ids": [
+        "character_bible-run-0033"
+      ]
+    },
+    {
+      "id": "character_bible-paragraph-0102",
+      "section_id": "character_bible-section-053",
+      "section_index": 53,
+      "source_start_char": 264318,
+      "source_end_char": 265500,
+      "selected": true,
+      "selection_reason": "literal_alias",
+      "run_ids": [
+        "character_bible-run-0034"
+      ]
+    },
+    {
+      "id": "character_bible-paragraph-0103",
+      "section_id": "character_bible-section-055",
+      "section_index": 55,
+      "source_start_char": 265792,
+      "source_end_char": 265892,
+      "selected": false,
+      "selection_reason": "not_selected",
+      "run_ids": []
+    },
+    {
+      "id": "character_bible-paragraph-0104",
+      "section_id": "character_bible-section-055",
+      "section_index": 55,
+      "source_start_char": 265892,
+      "source_end_char": 266880,
+      "selected": true,
+      "selection_reason": "literal_alias",
+      "run_ids": [
+        "character_bible-run-0035"
+      ]
+    },
+    {
+      "id": "character_bible-paragraph-0105",
+      "section_id": "character_bible-section-055",
+      "section_index": 55,
+      "source_start_char": 266880,
+      "source_end_char": 267543,
+      "selected": true,
+      "selection_reason": "literal_alias",
+      "run_ids": [
+        "character_bible-run-0036"
+      ]
+    },
+    {
+      "id": "character_bible-paragraph-0106",
+      "section_id": "character_bible-section-055",
+      "section_index": 55,
+      "source_start_char": 267543,
+      "source_end_char": 268198,
+      "selected": true,
+      "selection_reason": "literal_alias",
+      "run_ids": [
+        "character_bible-run-0037"
+      ]
+    },
+    {
+      "id": "character_bible-paragraph-0107",
+      "section_id": "character_bible-section-055",
+      "section_index": 55,
+      "source_start_char": 268198,
+      "source_end_char": 268993,
+      "selected": false,
+      "selection_reason": "not_selected",
+      "run_ids": []
+    },
+    {
+      "id": "character_bible-paragraph-0108",
+      "section_id": "character_bible-section-056",
+      "section_index": 56,
+      "source_start_char": 268993,
+      "source_end_char": 269099,
+      "selected": false,
+      "selection_reason": "not_selected",
+      "run_ids": []
+    },
+    {
+      "id": "character_bible-paragraph-0109",
+      "section_id": "character_bible-section-056",
+      "section_index": 56,
+      "source_start_char": 269099,
+      "source_end_char": 269818,
+      "selected": true,
+      "selection_reason": "literal_alias",
+      "run_ids": [
+        "character_bible-run-0038"
+      ]
+    },
+    {
+      "id": "character_bible-paragraph-0110",
+      "section_id": "character_bible-section-056",
+      "section_index": 56,
+      "source_start_char": 269818,
+      "source_end_char": 270230,
+      "selected": false,
+      "selection_reason": "not_selected",
+      "run_ids": []
+    },
+    {
+      "id": "character_bible-paragraph-0111",
+      "section_id": "character_bible-section-056",
+      "section_index": 56,
+      "source_start_char": 270230,
+      "source_end_char": 270461,
+      "selected": false,
+      "selection_reason": "not_selected",
+      "run_ids": []
+    },
+    {
+      "id": "character_bible-paragraph-0112",
+      "section_id": "character_bible-section-056",
+      "section_index": 56,
+      "source_start_char": 270461,
+      "source_end_char": 270646,
+      "selected": true,
+      "selection_reason": "literal_alias",
+      "run_ids": [
+        "character_bible-run-0039"
+      ]
+    },
+    {
+      "id": "character_bible-paragraph-0113",
+      "section_id": "character_bible-section-056",
+      "section_index": 56,
+      "source_start_char": 270646,
+      "source_end_char": 270860,
+      "selected": false,
+      "selection_reason": "not_selected",
+      "run_ids": []
+    },
+    {
+      "id": "character_bible-paragraph-0114",
+      "section_id": "character_bible-section-056",
+      "section_index": 56,
+      "source_start_char": 270860,
+      "source_end_char": 270899,
+      "selected": false,
+      "selection_reason": "not_selected",
+      "run_ids": []
+    },
+    {
+      "id": "character_bible-paragraph-0115",
+      "section_id": "character_bible-section-057",
+      "section_index": 57,
+      "source_start_char": 270899,
+      "source_end_char": 270981,
+      "selected": false,
+      "selection_reason": "not_selected",
+      "run_ids": []
+    },
+    {
+      "id": "character_bible-paragraph-0116",
+      "section_id": "character_bible-section-057",
+      "section_index": 57,
+      "source_start_char": 270981,
+      "source_end_char": 271887,
+      "selected": true,
+      "selection_reason": "literal_alias",
+      "run_ids": [
+        "character_bible-run-0040"
+      ]
+    },
+    {
+      "id": "character_bible-paragraph-0117",
+      "section_id": "character_bible-section-057",
+      "section_index": 57,
+      "source_start_char": 271887,
+      "source_end_char": 272133,
+      "selected": true,
+      "selection_reason": "literal_alias",
+      "run_ids": [
+        "character_bible-run-0041"
+      ]
+    },
+    {
+      "id": "character_bible-paragraph-0118",
+      "section_id": "character_bible-section-057",
+      "section_index": 57,
+      "source_start_char": 272133,
+      "source_end_char": 272297,
+      "selected": true,
+      "selection_reason": "literal_alias",
+      "run_ids": [
+        "character_bible-run-0042"
+      ]
+    },
+    {
+      "id": "character_bible-paragraph-0119",
+      "section_id": "character_bible-section-058",
+      "section_index": 58,
+      "source_start_char": 272297,
+      "source_end_char": 272393,
+      "selected": false,
+      "selection_reason": "not_selected",
+      "run_ids": []
+    },
+    {
+      "id": "character_bible-paragraph-0120",
+      "section_id": "character_bible-section-058",
+      "section_index": 58,
+      "source_start_char": 272393,
+      "source_end_char": 272762,
+      "selected": false,
+      "selection_reason": "not_selected",
+      "run_ids": []
+    },
+    {
+      "id": "character_bible-paragraph-0121",
+      "section_id": "character_bible-section-058",
+      "section_index": 58,
+      "source_start_char": 272762,
+      "source_end_char": 273096,
+      "selected": true,
+      "selection_reason": "literal_alias",
+      "run_ids": [
+        "character_bible-run-0043"
+      ]
+    },
+    {
+      "id": "character_bible-paragraph-0122",
+      "section_id": "character_bible-section-058",
+      "section_index": 58,
+      "source_start_char": 273096,
+      "source_end_char": 273259,
+      "selected": false,
+      "selection_reason": "not_selected",
+      "run_ids": []
+    },
+    {
+      "id": "character_bible-paragraph-0123",
+      "section_id": "character_bible-section-059",
+      "section_index": 59,
+      "source_start_char": 273259,
+      "source_end_char": 273352,
+      "selected": false,
+      "selection_reason": "not_selected",
+      "run_ids": []
+    },
+    {
+      "id": "character_bible-paragraph-0124",
+      "section_id": "character_bible-section-059",
+      "section_index": 59,
+      "source_start_char": 273352,
+      "source_end_char": 273886,
+      "selected": true,
+      "selection_reason": "literal_alias",
+      "run_ids": [
+        "character_bible-run-0044"
+      ]
+    },
+    {
+      "id": "character_bible-paragraph-0125",
+      "section_id": "character_bible-section-059",
+      "section_index": 59,
+      "source_start_char": 273886,
+      "source_end_char": 274189,
+      "selected": true,
+      "selection_reason": "literal_alias",
+      "run_ids": [
+        "character_bible-run-0045"
+      ]
+    },
+    {
+      "id": "character_bible-paragraph-0126",
+      "section_id": "character_bible-section-059",
+      "section_index": 59,
+      "source_start_char": 274189,
+      "source_end_char": 274346,
+      "selected": false,
+      "selection_reason": "not_selected",
+      "run_ids": []
+    },
+    {
+      "id": "character_bible-paragraph-0127",
+      "section_id": "character_bible-section-060",
+      "section_index": 60,
+      "source_start_char": 274346,
+      "source_end_char": 274436,
+      "selected": false,
+      "selection_reason": "not_selected",
+      "run_ids": []
+    },
+    {
+      "id": "character_bible-paragraph-0128",
+      "section_id": "character_bible-section-060",
+      "section_index": 60,
+      "source_start_char": 274436,
+      "source_end_char": 275164,
+      "selected": true,
+      "selection_reason": "literal_alias",
+      "run_ids": [
+        "character_bible-run-0046"
+      ]
+    },
+    {
+      "id": "character_bible-paragraph-0129",
+      "section_id": "character_bible-section-060",
+      "section_index": 60,
+      "source_start_char": 275164,
+      "source_end_char": 275602,
+      "selected": true,
+      "selection_reason": "literal_alias",
+      "run_ids": [
+        "character_bible-run-0047"
+      ]
+    },
+    {
+      "id": "character_bible-paragraph-0130",
+      "section_id": "character_bible-section-061",
+      "section_index": 61,
+      "source_start_char": 275602,
+      "source_end_char": 275684,
+      "selected": false,
+      "selection_reason": "not_selected",
+      "run_ids": []
+    },
+    {
+      "id": "character_bible-paragraph-0131",
+      "section_id": "character_bible-section-061",
+      "section_index": 61,
+      "source_start_char": 275684,
+      "source_end_char": 276837,
+      "selected": true,
+      "selection_reason": "literal_alias",
+      "run_ids": [
+        "character_bible-run-0048"
+      ]
+    },
+    {
+      "id": "character_bible-paragraph-0132",
+      "section_id": "character_bible-section-061",
+      "section_index": 61,
+      "source_start_char": 276837,
+      "source_end_char": 277343,
+      "selected": true,
+      "selection_reason": "literal_alias",
+      "run_ids": [
+        "character_bible-run-0049"
+      ]
+    },
+    {
+      "id": "character_bible-paragraph-0133",
+      "section_id": "character_bible-section-061",
+      "section_index": 61,
+      "source_start_char": 277343,
+      "source_end_char": 277783,
+      "selected": false,
+      "selection_reason": "not_selected",
+      "run_ids": []
+    },
+    {
+      "id": "character_bible-paragraph-0134",
+      "section_id": "character_bible-section-061",
+      "section_index": 61,
+      "source_start_char": 277783,
+      "source_end_char": 278533,
+      "selected": false,
+      "selection_reason": "not_selected",
+      "run_ids": []
+    },
+    {
+      "id": "character_bible-paragraph-0135",
+      "section_id": "character_bible-section-062",
+      "section_index": 62,
+      "source_start_char": 278533,
+      "source_end_char": 278625,
+      "selected": true,
+      "selection_reason": "literal_alias",
+      "run_ids": [
+        "character_bible-run-0050"
+      ]
+    },
+    {
+      "id": "character_bible-paragraph-0136",
+      "section_id": "character_bible-section-062",
+      "section_index": 62,
+      "source_start_char": 278625,
+      "source_end_char": 279422,
+      "selected": true,
+      "selection_reason": "literal_alias",
+      "run_ids": [
+        "character_bible-run-0051"
+      ]
+    },
+    {
+      "id": "character_bible-paragraph-0137",
+      "section_id": "character_bible-section-062",
+      "section_index": 62,
+      "source_start_char": 279422,
+      "source_end_char": 279822,
+      "selected": true,
+      "selection_reason": "heading_context",
+      "run_ids": [
+        "character_bible-run-0052"
+      ]
+    },
+    {
+      "id": "character_bible-paragraph-0138",
+      "section_id": "character_bible-section-062",
+      "section_index": 62,
+      "source_start_char": 279822,
+      "source_end_char": 280623,
+      "selected": true,
+      "selection_reason": "literal_alias",
+      "run_ids": [
+        "character_bible-run-0053"
+      ]
+    },
+    {
+      "id": "character_bible-paragraph-0139",
+      "section_id": "character_bible-section-064",
+      "section_index": 64,
+      "source_start_char": 281286,
+      "source_end_char": 282843,
+      "selected": true,
+      "selection_reason": "literal_alias",
+      "run_ids": [
+        "character_bible-run-0054"
+      ]
+    },
+    {
+      "id": "character_bible-paragraph-0140",
+      "section_id": "character_bible-section-065",
+      "section_index": 65,
+      "source_start_char": 282843,
+      "source_end_char": 285318,
+      "selected": true,
+      "selection_reason": "literal_alias",
+      "run_ids": [
+        "character_bible-run-0055"
+      ]
+    },
+    {
+      "id": "character_bible-paragraph-0141",
+      "section_id": "character_bible-section-066",
+      "section_index": 66,
+      "source_start_char": 285318,
+      "source_end_char": 286948,
+      "selected": true,
+      "selection_reason": "literal_alias",
+      "run_ids": [
+        "character_bible-run-0056"
+      ]
+    },
+    {
+      "id": "character_bible-paragraph-0142",
+      "section_id": "character_bible-section-068",
+      "section_index": 68,
+      "source_start_char": 288826,
+      "source_end_char": 290515,
+      "selected": true,
+      "selection_reason": "literal_alias",
+      "run_ids": [
+        "character_bible-run-0057"
+      ]
+    },
+    {
+      "id": "character_bible-paragraph-0143",
+      "section_id": "character_bible-section-069",
+      "section_index": 69,
+      "source_start_char": 290515,
+      "source_end_char": 292030,
+      "selected": true,
+      "selection_reason": "literal_alias",
+      "run_ids": [
+        "character_bible-run-0058"
+      ]
+    },
+    {
+      "id": "character_bible-paragraph-0144",
+      "section_id": "character_bible-section-070",
+      "section_index": 70,
+      "source_start_char": 292030,
+      "source_end_char": 293159,
+      "selected": true,
+      "selection_reason": "literal_alias",
+      "run_ids": [
+        "character_bible-run-0059"
+      ]
+    },
+    {
+      "id": "character_bible-paragraph-0145",
+      "section_id": "character_bible-section-071",
+      "section_index": 71,
+      "source_start_char": 293159,
+      "source_end_char": 295474,
+      "selected": true,
+      "selection_reason": "literal_alias",
+      "run_ids": [
+        "character_bible-run-0060"
+      ]
+    },
+    {
+      "id": "character_bible-paragraph-0146",
+      "section_id": "character_bible-section-072",
+      "section_index": 72,
+      "source_start_char": 295474,
+      "source_end_char": 297005,
+      "selected": true,
+      "selection_reason": "literal_alias",
+      "run_ids": [
+        "character_bible-run-0061"
+      ]
+    },
+    {
+      "id": "character_bible-paragraph-0147",
+      "section_id": "character_bible-section-073",
+      "section_index": 73,
+      "source_start_char": 297005,
+      "source_end_char": 298881,
+      "selected": true,
+      "selection_reason": "literal_alias",
+      "run_ids": [
+        "character_bible-run-0062"
+      ]
+    },
+    {
+      "id": "character_bible-paragraph-0148",
+      "section_id": "character_bible-section-074",
+      "section_index": 74,
+      "source_start_char": 298881,
+      "source_end_char": 301777,
+      "selected": true,
+      "selection_reason": "literal_alias",
+      "run_ids": [
+        "character_bible-run-0063"
+      ]
+    }
+  ],
+  "runs": [
+    {
+      "id": "character_bible-run-0000",
+      "paragraph_id": "character_bible-paragraph-0001",
+      "section_id": "character_bible-section-001",
+      "source_start_char": 222,
+      "source_end_char": 725,
+      "part_index": 0,
+      "part_start_char": 0,
+      "part_end_char": 503
+    },
+    {
+      "id": "character_bible-run-0001",
+      "paragraph_id": "character_bible-paragraph-0007",
+      "section_id": "character_bible-section-002",
+      "source_start_char": 2029,
+      "source_end_char": 2799,
+      "part_index": 0,
+      "part_start_char": 503,
+      "part_end_char": 1273
+    },
+    {
+      "id": "character_bible-run-0002",
+      "paragraph_id": "character_bible-paragraph-0008",
+      "section_id": "character_bible-section-002",
+      "source_start_char": 2799,
+      "source_end_char": 3831,
+      "part_index": 0,
+      "part_start_char": 1273,
+      "part_end_char": 2305
+    },
+    {
+      "id": "character_bible-run-0003",
+      "paragraph_id": "character_bible-paragraph-0012",
+      "section_id": "character_bible-section-003",
+      "source_start_char": 4508,
+      "source_end_char": 12390,
+      "part_index": 0,
+      "part_start_char": 2305,
+      "part_end_char": 10187
+    },
+    {
+      "id": "character_bible-run-0004",
+      "paragraph_id": "character_bible-paragraph-0015",
+      "section_id": "character_bible-section-004",
+      "source_start_char": 12649,
+      "source_end_char": 16022,
+      "part_index": 1,
+      "part_start_char": 0,
+      "part_end_char": 3373
+    },
+    {
+      "id": "character_bible-run-0005",
+      "paragraph_id": "character_bible-paragraph-0017",
+      "section_id": "character_bible-section-005",
+      "source_start_char": 16113,
+      "source_end_char": 16808,
+      "part_index": 1,
+      "part_start_char": 3373,
+      "part_end_char": 4068
+    },
+    {
+      "id": "character_bible-run-0006",
+      "paragraph_id": "character_bible-paragraph-0019",
+      "section_id": "character_bible-section-006",
+      "source_start_char": 16884,
+      "source_end_char": 18187,
+      "part_index": 1,
+      "part_start_char": 4068,
+      "part_end_char": 5371
+    },
+    {
+      "id": "character_bible-run-0007",
+      "paragraph_id": "character_bible-paragraph-0022",
+      "section_id": "character_bible-section-007",
+      "source_start_char": 18449,
+      "source_end_char": 29153,
+      "part_index": 2,
+      "part_start_char": 0,
+      "part_end_char": 10704
+    },
+    {
+      "id": "character_bible-run-0008",
+      "paragraph_id": "character_bible-paragraph-0025",
+      "section_id": "character_bible-section-008",
+      "source_start_char": 29349,
+      "source_end_char": 31540,
+      "part_index": 3,
+      "part_start_char": 0,
+      "part_end_char": 2191
+    },
+    {
+      "id": "character_bible-run-0009",
+      "paragraph_id": "character_bible-paragraph-0028",
+      "section_id": "character_bible-section-009",
+      "source_start_char": 31810,
+      "source_end_char": 35170,
+      "part_index": 3,
+      "part_start_char": 2191,
+      "part_end_char": 5551
+    },
+    {
+      "id": "character_bible-run-0010",
+      "paragraph_id": "character_bible-paragraph-0043",
+      "section_id": "character_bible-section-018",
+      "source_start_char": 140551,
+      "source_end_char": 142460,
+      "part_index": 3,
+      "part_start_char": 5551,
+      "part_end_char": 7460
+    },
+    {
+      "id": "character_bible-run-0011",
+      "paragraph_id": "character_bible-paragraph-0057",
+      "section_id": "character_bible-section-027",
+      "source_start_char": 192643,
+      "source_end_char": 193175,
+      "part_index": 3,
+      "part_start_char": 7460,
+      "part_end_char": 7992
+    },
+    {
+      "id": "character_bible-run-0012",
+      "paragraph_id": "character_bible-paragraph-0068",
+      "section_id": "character_bible-section-042",
+      "source_start_char": 243648,
+      "source_end_char": 243710,
+      "part_index": 3,
+      "part_start_char": 7992,
+      "part_end_char": 8054
+    },
+    {
+      "id": "character_bible-run-0013",
+      "paragraph_id": "character_bible-paragraph-0069",
+      "section_id": "character_bible-section-042",
+      "source_start_char": 243710,
+      "source_end_char": 244304,
+      "part_index": 3,
+      "part_start_char": 8054,
+      "part_end_char": 8648
+    },
+    {
+      "id": "character_bible-run-0014",
+      "paragraph_id": "character_bible-paragraph-0070",
+      "section_id": "character_bible-section-042",
+      "source_start_char": 244304,
+      "source_end_char": 244695,
+      "part_index": 3,
+      "part_start_char": 8648,
+      "part_end_char": 9039
+    },
+    {
+      "id": "character_bible-run-0015",
+      "paragraph_id": "character_bible-paragraph-0071",
+      "section_id": "character_bible-section-042",
+      "source_start_char": 244695,
+      "source_end_char": 245542,
+      "part_index": 3,
+      "part_start_char": 9039,
+      "part_end_char": 9886
+    },
+    {
+      "id": "character_bible-run-0016",
+      "paragraph_id": "character_bible-paragraph-0072",
+      "section_id": "character_bible-section-042",
+      "source_start_char": 245542,
+      "source_end_char": 245909,
+      "part_index": 3,
+      "part_start_char": 9886,
+      "part_end_char": 10253
+    },
+    {
+      "id": "character_bible-run-0017",
+      "paragraph_id": "character_bible-paragraph-0073",
+      "section_id": "character_bible-section-042",
+      "source_start_char": 245909,
+      "source_end_char": 246471,
+      "part_index": 3,
+      "part_start_char": 10253,
+      "part_end_char": 10815
+    },
+    {
+      "id": "character_bible-run-0018",
+      "paragraph_id": "character_bible-paragraph-0074",
+      "section_id": "character_bible-section-042",
+      "source_start_char": 246471,
+      "source_end_char": 246922,
+      "part_index": 3,
+      "part_start_char": 10815,
+      "part_end_char": 11266
+    },
+    {
+      "id": "character_bible-run-0019",
+      "paragraph_id": "character_bible-paragraph-0078",
+      "section_id": "character_bible-section-043",
+      "source_start_char": 247321,
+      "source_end_char": 247759,
+      "part_index": 3,
+      "part_start_char": 11266,
+      "part_end_char": 11704
+    },
+    {
+      "id": "character_bible-run-0020",
+      "paragraph_id": "character_bible-paragraph-0081",
+      "section_id": "character_bible-section-045",
+      "source_start_char": 250706,
+      "source_end_char": 251246,
+      "part_index": 4,
+      "part_start_char": 0,
+      "part_end_char": 540
+    },
+    {
+      "id": "character_bible-run-0021",
+      "paragraph_id": "character_bible-paragraph-0082",
+      "section_id": "character_bible-section-045",
+      "source_start_char": 251246,
+      "source_end_char": 251994,
+      "part_index": 4,
+      "part_start_char": 540,
+      "part_end_char": 1288
+    },
+    {
+      "id": "character_bible-run-0022",
+      "paragraph_id": "character_bible-paragraph-0083",
+      "section_id": "character_bible-section-045",
+      "source_start_char": 251994,
+      "source_end_char": 252524,
+      "part_index": 4,
+      "part_start_char": 1288,
+      "part_end_char": 1818
+    },
+    {
+      "id": "character_bible-run-0023",
+      "paragraph_id": "character_bible-paragraph-0084",
+      "section_id": "character_bible-section-045",
+      "source_start_char": 252524,
+      "source_end_char": 253053,
+      "part_index": 4,
+      "part_start_char": 1818,
+      "part_end_char": 2347
+    },
+    {
+      "id": "character_bible-run-0024",
+      "paragraph_id": "character_bible-paragraph-0085",
+      "section_id": "character_bible-section-045",
+      "source_start_char": 253053,
+      "source_end_char": 253457,
+      "part_index": 4,
+      "part_start_char": 2347,
+      "part_end_char": 2751
+    },
+    {
+      "id": "character_bible-run-0025",
+      "paragraph_id": "character_bible-paragraph-0086",
+      "section_id": "character_bible-section-045",
+      "source_start_char": 253457,
+      "source_end_char": 253761,
+      "part_index": 4,
+      "part_start_char": 2751,
+      "part_end_char": 3055
+    },
+    {
+      "id": "character_bible-run-0026",
+      "paragraph_id": "character_bible-paragraph-0088",
+      "section_id": "character_bible-section-045",
+      "source_start_char": 254268,
+      "source_end_char": 255583,
+      "part_index": 4,
+      "part_start_char": 3055,
+      "part_end_char": 4370
+    },
+    {
+      "id": "character_bible-run-0027",
+      "paragraph_id": "character_bible-paragraph-0091",
+      "section_id": "character_bible-section-046",
+      "source_start_char": 255742,
+      "source_end_char": 257277,
+      "part_index": 4,
+      "part_start_char": 4370,
+      "part_end_char": 5905
+    },
+    {
+      "id": "character_bible-run-0028",
+      "paragraph_id": "character_bible-paragraph-0092",
+      "section_id": "character_bible-section-046",
+      "source_start_char": 257277,
+      "source_end_char": 257767,
+      "part_index": 4,
+      "part_start_char": 5905,
+      "part_end_char": 6395
+    },
+    {
+      "id": "character_bible-run-0029",
+      "paragraph_id": "character_bible-paragraph-0096",
+      "section_id": "character_bible-section-047",
+      "source_start_char": 258347,
+      "source_end_char": 260056,
+      "part_index": 4,
+      "part_start_char": 6395,
+      "part_end_char": 8104
+    },
+    {
+      "id": "character_bible-run-0030",
+      "paragraph_id": "character_bible-paragraph-0098",
+      "section_id": "character_bible-section-048",
+      "source_start_char": 260274,
+      "source_end_char": 260958,
+      "part_index": 4,
+      "part_start_char": 8104,
+      "part_end_char": 8788
+    },
+    {
+      "id": "character_bible-run-0031",
+      "paragraph_id": "character_bible-paragraph-0099",
+      "section_id": "character_bible-section-050",
+      "source_start_char": 261749,
+      "source_end_char": 262867,
+      "part_index": 4,
+      "part_start_char": 8788,
+      "part_end_char": 9906
+    },
+    {
+      "id": "character_bible-run-0032",
+      "paragraph_id": "character_bible-paragraph-0100",
+      "section_id": "character_bible-section-051",
+      "source_start_char": 262867,
+      "source_end_char": 263580,
+      "part_index": 4,
+      "part_start_char": 9906,
+      "part_end_char": 10619
+    },
+    {
+      "id": "character_bible-run-0033",
+      "paragraph_id": "character_bible-paragraph-0101",
+      "section_id": "character_bible-section-052",
+      "source_start_char": 263580,
+      "source_end_char": 264318,
+      "part_index": 4,
+      "part_start_char": 10619,
+      "part_end_char": 11357
+    },
+    {
+      "id": "character_bible-run-0034",
+      "paragraph_id": "character_bible-paragraph-0102",
+      "section_id": "character_bible-section-053",
+      "source_start_char": 264318,
+      "source_end_char": 265500,
+      "part_index": 5,
+      "part_start_char": 0,
+      "part_end_char": 1182
+    },
+    {
+      "id": "character_bible-run-0035",
+      "paragraph_id": "character_bible-paragraph-0104",
+      "section_id": "character_bible-section-055",
+      "source_start_char": 265892,
+      "source_end_char": 266880,
+      "part_index": 5,
+      "part_start_char": 1182,
+      "part_end_char": 2170
+    },
+    {
+      "id": "character_bible-run-0036",
+      "paragraph_id": "character_bible-paragraph-0105",
+      "section_id": "character_bible-section-055",
+      "source_start_char": 266880,
+      "source_end_char": 267543,
+      "part_index": 5,
+      "part_start_char": 2170,
+      "part_end_char": 2833
+    },
+    {
+      "id": "character_bible-run-0037",
+      "paragraph_id": "character_bible-paragraph-0106",
+      "section_id": "character_bible-section-055",
+      "source_start_char": 267543,
+      "source_end_char": 268198,
+      "part_index": 5,
+      "part_start_char": 2833,
+      "part_end_char": 3488
+    },
+    {
+      "id": "character_bible-run-0038",
+      "paragraph_id": "character_bible-paragraph-0109",
+      "section_id": "character_bible-section-056",
+      "source_start_char": 269099,
+      "source_end_char": 269818,
+      "part_index": 5,
+      "part_start_char": 3488,
+      "part_end_char": 4207
+    },
+    {
+      "id": "character_bible-run-0039",
+      "paragraph_id": "character_bible-paragraph-0112",
+      "section_id": "character_bible-section-056",
+      "source_start_char": 270461,
+      "source_end_char": 270646,
+      "part_index": 5,
+      "part_start_char": 4207,
+      "part_end_char": 4392
+    },
+    {
+      "id": "character_bible-run-0040",
+      "paragraph_id": "character_bible-paragraph-0116",
+      "section_id": "character_bible-section-057",
+      "source_start_char": 270981,
+      "source_end_char": 271887,
+      "part_index": 5,
+      "part_start_char": 4392,
+      "part_end_char": 5298
+    },
+    {
+      "id": "character_bible-run-0041",
+      "paragraph_id": "character_bible-paragraph-0117",
+      "section_id": "character_bible-section-057",
+      "source_start_char": 271887,
+      "source_end_char": 272133,
+      "part_index": 5,
+      "part_start_char": 5298,
+      "part_end_char": 5544
+    },
+    {
+      "id": "character_bible-run-0042",
+      "paragraph_id": "character_bible-paragraph-0118",
+      "section_id": "character_bible-section-057",
+      "source_start_char": 272133,
+      "source_end_char": 272297,
+      "part_index": 5,
+      "part_start_char": 5544,
+      "part_end_char": 5708
+    },
+    {
+      "id": "character_bible-run-0043",
+      "paragraph_id": "character_bible-paragraph-0121",
+      "section_id": "character_bible-section-058",
+      "source_start_char": 272762,
+      "source_end_char": 273096,
+      "part_index": 5,
+      "part_start_char": 5708,
+      "part_end_char": 6042
+    },
+    {
+      "id": "character_bible-run-0044",
+      "paragraph_id": "character_bible-paragraph-0124",
+      "section_id": "character_bible-section-059",
+      "source_start_char": 273352,
+      "source_end_char": 273886,
+      "part_index": 5,
+      "part_start_char": 6042,
+      "part_end_char": 6576
+    },
+    {
+      "id": "character_bible-run-0045",
+      "paragraph_id": "character_bible-paragraph-0125",
+      "section_id": "character_bible-section-059",
+      "source_start_char": 273886,
+      "source_end_char": 274189,
+      "part_index": 5,
+      "part_start_char": 6576,
+      "part_end_char": 6879
+    },
+    {
+      "id": "character_bible-run-0046",
+      "paragraph_id": "character_bible-paragraph-0128",
+      "section_id": "character_bible-section-060",
+      "source_start_char": 274436,
+      "source_end_char": 275164,
+      "part_index": 5,
+      "part_start_char": 6879,
+      "part_end_char": 7607
+    },
+    {
+      "id": "character_bible-run-0047",
+      "paragraph_id": "character_bible-paragraph-0129",
+      "section_id": "character_bible-section-060",
+      "source_start_char": 275164,
+      "source_end_char": 275602,
+      "part_index": 5,
+      "part_start_char": 7607,
+      "part_end_char": 8045
+    },
+    {
+      "id": "character_bible-run-0048",
+      "paragraph_id": "character_bible-paragraph-0131",
+      "section_id": "character_bible-section-061",
+      "source_start_char": 275684,
+      "source_end_char": 276837,
+      "part_index": 5,
+      "part_start_char": 8045,
+      "part_end_char": 9198
+    },
+    {
+      "id": "character_bible-run-0049",
+      "paragraph_id": "character_bible-paragraph-0132",
+      "section_id": "character_bible-section-061",
+      "source_start_char": 276837,
+      "source_end_char": 277343,
+      "part_index": 5,
+      "part_start_char": 9198,
+      "part_end_char": 9704
+    },
+    {
+      "id": "character_bible-run-0050",
+      "paragraph_id": "character_bible-paragraph-0135",
+      "section_id": "character_bible-section-062",
+      "source_start_char": 278533,
+      "source_end_char": 278625,
+      "part_index": 5,
+      "part_start_char": 9704,
+      "part_end_char": 9796
+    },
+    {
+      "id": "character_bible-run-0051",
+      "paragraph_id": "character_bible-paragraph-0136",
+      "section_id": "character_bible-section-062",
+      "source_start_char": 278625,
+      "source_end_char": 279422,
+      "part_index": 5,
+      "part_start_char": 9796,
+      "part_end_char": 10593
+    },
+    {
+      "id": "character_bible-run-0052",
+      "paragraph_id": "character_bible-paragraph-0137",
+      "section_id": "character_bible-section-062",
+      "source_start_char": 279422,
+      "source_end_char": 279822,
+      "part_index": 5,
+      "part_start_char": 10593,
+      "part_end_char": 10993
+    },
+    {
+      "id": "character_bible-run-0053",
+      "paragraph_id": "character_bible-paragraph-0138",
+      "section_id": "character_bible-section-062",
+      "source_start_char": 279822,
+      "source_end_char": 280623,
+      "part_index": 5,
+      "part_start_char": 10993,
+      "part_end_char": 11794
+    },
+    {
+      "id": "character_bible-run-0054",
+      "paragraph_id": "character_bible-paragraph-0139",
+      "section_id": "character_bible-section-064",
+      "source_start_char": 281286,
+      "source_end_char": 282843,
+      "part_index": 6,
+      "part_start_char": 0,
+      "part_end_char": 1557
+    },
+    {
+      "id": "character_bible-run-0055",
+      "paragraph_id": "character_bible-paragraph-0140",
+      "section_id": "character_bible-section-065",
+      "source_start_char": 282843,
+      "source_end_char": 285318,
+      "part_index": 6,
+      "part_start_char": 1557,
+      "part_end_char": 4032
+    },
+    {
+      "id": "character_bible-run-0056",
+      "paragraph_id": "character_bible-paragraph-0141",
+      "section_id": "character_bible-section-066",
+      "source_start_char": 285318,
+      "source_end_char": 286948,
+      "part_index": 6,
+      "part_start_char": 4032,
+      "part_end_char": 5662
+    },
+    {
+      "id": "character_bible-run-0057",
+      "paragraph_id": "character_bible-paragraph-0142",
+      "section_id": "character_bible-section-068",
+      "source_start_char": 288826,
+      "source_end_char": 290515,
+      "part_index": 6,
+      "part_start_char": 5662,
+      "part_end_char": 7351
+    },
+    {
+      "id": "character_bible-run-0058",
+      "paragraph_id": "character_bible-paragraph-0143",
+      "section_id": "character_bible-section-069",
+      "source_start_char": 290515,
+      "source_end_char": 292030,
+      "part_index": 6,
+      "part_start_char": 7351,
+      "part_end_char": 8866
+    },
+    {
+      "id": "character_bible-run-0059",
+      "paragraph_id": "character_bible-paragraph-0144",
+      "section_id": "character_bible-section-070",
+      "source_start_char": 292030,
+      "source_end_char": 293159,
+      "part_index": 6,
+      "part_start_char": 8866,
+      "part_end_char": 9995
+    },
+    {
+      "id": "character_bible-run-0060",
+      "paragraph_id": "character_bible-paragraph-0145",
+      "section_id": "character_bible-section-071",
+      "source_start_char": 293159,
+      "source_end_char": 295474,
+      "part_index": 7,
+      "part_start_char": 0,
+      "part_end_char": 2315
+    },
+    {
+      "id": "character_bible-run-0061",
+      "paragraph_id": "character_bible-paragraph-0146",
+      "section_id": "character_bible-section-072",
+      "source_start_char": 295474,
+      "source_end_char": 297005,
+      "part_index": 7,
+      "part_start_char": 2315,
+      "part_end_char": 3846
+    },
+    {
+      "id": "character_bible-run-0062",
+      "paragraph_id": "character_bible-paragraph-0147",
+      "section_id": "character_bible-section-073",
+      "source_start_char": 297005,
+      "source_end_char": 298881,
+      "part_index": 7,
+      "part_start_char": 3846,
+      "part_end_char": 5722
+    },
+    {
+      "id": "character_bible-run-0063",
+      "paragraph_id": "character_bible-paragraph-0148",
+      "section_id": "character_bible-section-074",
+      "source_start_char": 298881,
+      "source_end_char": 301777,
+      "part_index": 7,
+      "part_start_char": 5722,
+      "part_end_char": 8618
+    }
+  ]
+}

@@ -595,6 +595,43 @@ if historical_review_file.is_file():
         except Exception as exc:
             error(f"Umbra historical reconciliation validation failed: {exc}")
 
+# Umbra paragraph excerpt-source integrity gate --------------------------------
+# Exact source fragments and skipped-paragraph locators only; NOT active canon.
+umbra_passage_root = ROOT / (
+    "control/migrations/2026-11-10-canon-sharding/umbra_passages"
+)
+if umbra_passage_root.is_dir():
+    passage_domains = ("character_bible", "relationship_map")
+    present = [
+        (umbra_passage_root / domain / "manifest.json").is_file()
+        for domain in passage_domains
+    ]
+    if not all(present):
+        error("Umbra paragraph preview is incomplete (both domain manifests required)")
+    else:
+        passage_script = ROOT / "control/tools/validate_umbra_passages.py"
+        if not passage_script.is_file():
+            error("Umbra paragraph excerpts lack a validator")
+        else:
+            try:
+                passage_spec = importlib.util.spec_from_file_location(
+                    "validate_umbra_passages", passage_script
+                )
+                if passage_spec is None or passage_spec.loader is None:
+                    raise ValueError("cannot load Umbra paragraph validator")
+                if str(passage_script.parent) not in sys.path:
+                    sys.path.insert(0, str(passage_script.parent))
+                passage_mod = importlib.util.module_from_spec(passage_spec)
+                passage_spec.loader.exec_module(passage_mod)
+                passage_receipt = passage_mod.validate(ROOT)
+                print(
+                    "ASCENDANT Umbra paragraph preview: "
+                    f"{sum(x['tracked_paragraphs'] for x in passage_receipt['reports'])} "
+                    "original paragraphs accounted for; preview only"
+                )
+            except Exception as exc:
+                error(f"Umbra paragraph excerpt validation failed: {exc}")
+
 # Startup budget -------------------------------------------------------------
 # The core set startup_check.py emits must stay small enough for a fast,
 # reliable [[start]]. Over budget means it is time to rotate the ledger/state.

@@ -96,3 +96,11 @@ All preview `*_char` offsets are Unicode code-point offsets (Python `len(str)`),
 ## Measured-versus-expected benefit
 
 The original glossary is approximately 20.6K estimated tokens; its nine contiguous preview files range from ~300 to ~3.2K tokens. Exact-source reconstruction is a **correctness** result; cost/latency benefits require a separate measured comparison against the existing targeted GitHub line-range fast path. Full-repository token savings cannot be inferred from the pilot alone.
+
+## Umbra paragraph-source preview (implemented, not active)
+
+The non-authoritative `umbra_passages/character_bible/manifest.json` and `umbra_passages/relationship_map/manifest.json` index **214 original paragraph ranges across the 76 sections with a literal Umbra match**. The files contain exact excerpts for 110 selected paragraphs packed into 17 small shards. The 104 unselected paragraphs are *also routeable* by original numbered-source offsets; they are not omitted from coverage or deleted.
+
+The selection criterion is **literal alias `Umbra`/`Mistress of Shadows` or an explicitly Umbra-scoped heading**, not semantic identification. In particular, `Vi` and pronouns are deliberately not inferred without specific canon support, so this index is never a complete source of Umbra's knowledge or all her appearances.
+
+Validation recomputes every paragraph boundary, selected/omitted disposition and copy run from the SHA-pinned source; Git-blob checks confirm exact file bytes and offsets. `control/tools/validate_umbra_passages.py find "engagement" --domain relationship_map` returns candidate source routes, never present truth. The active-story authority hierarchy, PENDING-ledger override and private-knowledge rules are unchanged.

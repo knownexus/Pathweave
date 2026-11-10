@@ -1,0 +1,1348 @@
+{
+  "schema": 1,
+  "kind": "NON_AUTHORITY_UMBRA_PARAGRAPH_EXCERPTS",
+  "authority_mode": "preview_only",
+  "canon": "ASCENDANT",
+  "subject_id": "umbra",
+  "domain": "relationship_map",
+  "source_ref": "8a014271b84085fb27a954bf012f9b9fc0f20807",
+  "source_path": "canons/ASCENDANT/03_Relationship_Map.md",
+  "source_blob_sha": "2c3d9d2093b9d36f99a15538f27164f8eec00414",
+  "source_chars": 198858,
+  "heading_route_manifest": "control/migrations/2026-11-10-canon-sharding/relationship_map_preview/manifest.json",
+  "subject_route_index": "control/migrations/2026-11-10-canon-sharding/subject_routes/relationship_map.json",
+  "selector": "literal_alias_or_umbra_heading_context",
+  "file_char_limit": 12000,
+  "parts": [
+    {
+      "path": "umbra_passages/relationship_map/parts/part-000.md",
+      "chars": 11833,
+      "run_ids": [
+        "relationship_map-run-0000",
+        "relationship_map-run-0001",
+        "relationship_map-run-0002",
+        "relationship_map-run-0003",
+        "relationship_map-run-0004",
+        "relationship_map-run-0005",
+        "relationship_map-run-0006",
+        "relationship_map-run-0007",
+        "relationship_map-run-0008",
+        "relationship_map-run-0009",
+        "relationship_map-run-0010",
+        "relationship_map-run-0011",
+        "relationship_map-run-0012",
+        "relationship_map-run-0013",
+        "relationship_map-run-0014"
+      ]
+    },
+    {
+      "path": "umbra_passages/relationship_map/parts/part-001.md",
+      "chars": 346,
+      "run_ids": [
+        "relationship_map-run-0015"
+      ]
+    },
+    {
+      "path": "umbra_passages/relationship_map/parts/part-002.md",
+      "chars": 11842,
+      "run_ids": [
+        "relationship_map-run-0016"
+      ]
+    },
+    {
+      "path": "umbra_passages/relationship_map/parts/part-003.md",
+      "chars": 2157,
+      "run_ids": [
+        "relationship_map-run-0017",
+        "relationship_map-run-0018"
+      ]
+    },
+    {
+      "path": "umbra_passages/relationship_map/parts/part-004.md",
+      "chars": 11948,
+      "run_ids": [
+        "relationship_map-run-0019"
+      ]
+    },
+    {
+      "path": "umbra_passages/relationship_map/parts/part-005.md",
+      "chars": 11412,
+      "run_ids": [
+        "relationship_map-run-0020",
+        "relationship_map-run-0021",
+        "relationship_map-run-0022",
+        "relationship_map-run-0023",
+        "relationship_map-run-0024",
+        "relationship_map-run-0025"
+      ]
+    },
+    {
+      "path": "umbra_passages/relationship_map/parts/part-006.md",
+      "chars": 11595,
+      "run_ids": [
+        "relationship_map-run-0026",
+        "relationship_map-run-0027",
+        "relationship_map-run-0028",
+        "relationship_map-run-0029",
+        "relationship_map-run-0030"
+      ]
+    },
+    {
+      "path": "umbra_passages/relationship_map/parts/part-007.md",
+      "chars": 10755,
+      "run_ids": [
+        "relationship_map-run-0031",
+        "relationship_map-run-0032",
+        "relationship_map-run-0033",
+        "relationship_map-run-0034",
+        "relationship_map-run-0035",
+        "relationship_map-run-0036",
+        "relationship_map-run-0037",
+        "relationship_map-run-0038",
+        "relationship_map-run-0039",
+        "relationship_map-run-0040",
+        "relationship_map-run-0041",
+        "relationship_map-run-0042",
+        "relationship_map-run-0043"
+      ]
+    },
+    {
+      "path": "umbra_passages/relationship_map/parts/part-008.md",
+      "chars": 9262,
+      "run_ids": [
+        "relationship_map-run-0044",
+        "relationship_map-run-0045",
+        "relationship_map-run-0046",
+        "relationship_map-run-0047"
+      ]
+    }
+  ],
+  "paragraphs": [
+    {
+      "id": "relationship_map-paragraph-0000",
+      "section_id": "relationship_map-section-001",
+      "section_index": 1,
+      "source_start_char": 2276,
+      "source_end_char": 2358,
+      "selected": false,
+      "selection_reason": "not_selected",
+      "run_ids": []
+    },
+    {
+      "id": "relationship_map-paragraph-0001",
+      "section_id": "relationship_map-section-001",
+      "section_index": 1,
+      "source_start_char": 2358,
+      "source_end_char": 2898,
+      "selected": true,
+      "selection_reason": "literal_alias",
+      "run_ids": [
+        "relationship_map-run-0000"
+      ]
+    },
+    {
+      "id": "relationship_map-paragraph-0002",
+      "section_id": "relationship_map-section-001",
+      "section_index": 1,
+      "source_start_char": 2898,
+      "source_end_char": 3544,
+      "selected": true,
+      "selection_reason": "literal_alias",
+      "run_ids": [
+        "relationship_map-run-0001"
+      ]
+    },
+    {
+      "id": "relationship_map-paragraph-0003",
+      "section_id": "relationship_map-section-001",
+      "section_index": 1,
+      "source_start_char": 3544,
+      "source_end_char": 4689,
+      "selected": true,
+      "selection_reason": "literal_alias",
+      "run_ids": [
+        "relationship_map-run-0002"
+      ]
+    },
+    {
+      "id": "relationship_map-paragraph-0004",
+      "section_id": "relationship_map-section-001",
+      "section_index": 1,
+      "source_start_char": 4689,
+      "source_end_char": 5454,
+      "selected": false,
+      "selection_reason": "not_selected",
+      "run_ids": []
+    },
+    {
+      "id": "relationship_map-paragraph-0005",
+      "section_id": "relationship_map-section-036",
+      "section_index": 36,
+      "source_start_char": 109697,
+      "source_end_char": 109763,
+      "selected": false,
+      "selection_reason": "not_selected",
+      "run_ids": []
+    },
+    {
+      "id": "relationship_map-paragraph-0006",
+      "section_id": "relationship_map-section-036",
+      "section_index": 36,
+      "source_start_char": 109763,
+      "source_end_char": 111603,
+      "selected": true,
+      "selection_reason": "literal_alias",
+      "run_ids": [
+        "relationship_map-run-0003"
+      ]
+    },
+    {
+      "id": "relationship_map-paragraph-0007",
+      "section_id": "relationship_map-section-036",
+      "section_index": 36,
+      "source_start_char": 111603,
+      "source_end_char": 112208,
+      "selected": true,
+      "selection_reason": "literal_alias",
+      "run_ids": [
+        "relationship_map-run-0004"
+      ]
+    },
+    {
+      "id": "relationship_map-paragraph-0008",
+      "section_id": "relationship_map-section-036",
+      "section_index": 36,
+      "source_start_char": 112208,
+      "source_end_char": 112372,
+      "selected": true,
+      "selection_reason": "literal_alias",
+      "run_ids": [
+        "relationship_map-run-0005"
+      ]
+    },
+    {
+      "id": "relationship_map-paragraph-0009",
+      "section_id": "relationship_map-section-040",
+      "section_index": 40,
+      "source_start_char": 117491,
+      "source_end_char": 117557,
+      "selected": false,
+      "selection_reason": "not_selected",
+      "run_ids": []
+    },
+    {
+      "id": "relationship_map-paragraph-0010",
+      "section_id": "relationship_map-section-040",
+      "section_index": 40,
+      "source_start_char": 117557,
+      "source_end_char": 118724,
+      "selected": true,
+      "selection_reason": "literal_alias",
+      "run_ids": [
+        "relationship_map-run-0006"
+      ]
+    },
+    {
+      "id": "relationship_map-paragraph-0011",
+      "section_id": "relationship_map-section-040",
+      "section_index": 40,
+      "source_start_char": 118724,
+      "source_end_char": 120140,
+      "selected": true,
+      "selection_reason": "literal_alias",
+      "run_ids": [
+        "relationship_map-run-0007"
+      ]
+    },
+    {
+      "id": "relationship_map-paragraph-0012",
+      "section_id": "relationship_map-section-040",
+      "section_index": 40,
+      "source_start_char": 120140,
+      "source_end_char": 120145,
+      "selected": false,
+      "selection_reason": "not_selected",
+      "run_ids": []
+    },
+    {
+      "id": "relationship_map-paragraph-0013",
+      "section_id": "relationship_map-section-041",
+      "section_index": 41,
+      "source_start_char": 120145,
+      "source_end_char": 120213,
+      "selected": true,
+      "selection_reason": "literal_alias",
+      "run_ids": [
+        "relationship_map-run-0008"
+      ]
+    },
+    {
+      "id": "relationship_map-paragraph-0014",
+      "section_id": "relationship_map-section-041",
+      "section_index": 41,
+      "source_start_char": 120213,
+      "source_end_char": 121311,
+      "selected": true,
+      "selection_reason": "literal_alias",
+      "run_ids": [
+        "relationship_map-run-0009"
+      ]
+    },
+    {
+      "id": "relationship_map-paragraph-0015",
+      "section_id": "relationship_map-section-042",
+      "section_index": 42,
+      "source_start_char": 121311,
+      "source_end_char": 121377,
+      "selected": false,
+      "selection_reason": "not_selected",
+      "run_ids": []
+    },
+    {
+      "id": "relationship_map-paragraph-0016",
+      "section_id": "relationship_map-section-042",
+      "section_index": 42,
+      "source_start_char": 121377,
+      "source_end_char": 121437,
+      "selected": false,
+      "selection_reason": "not_selected",
+      "run_ids": []
+    },
+    {
+      "id": "relationship_map-paragraph-0017",
+      "section_id": "relationship_map-section-042",
+      "section_index": 42,
+      "source_start_char": 121437,
+      "source_end_char": 122312,
+      "selected": true,
+      "selection_reason": "literal_alias",
+      "run_ids": [
+        "relationship_map-run-0010"
+      ]
+    },
+    {
+      "id": "relationship_map-paragraph-0018",
+      "section_id": "relationship_map-section-042",
+      "section_index": 42,
+      "source_start_char": 122312,
+      "source_end_char": 123235,
+      "selected": true,
+      "selection_reason": "literal_alias",
+      "run_ids": [
+        "relationship_map-run-0011"
+      ]
+    },
+    {
+      "id": "relationship_map-paragraph-0019",
+      "section_id": "relationship_map-section-042",
+      "section_index": 42,
+      "source_start_char": 123235,
+      "source_end_char": 123664,
+      "selected": true,
+      "selection_reason": "literal_alias",
+      "run_ids": [
+        "relationship_map-run-0012"
+      ]
+    },
+    {
+      "id": "relationship_map-paragraph-0020",
+      "section_id": "relationship_map-section-042",
+      "section_index": 42,
+      "source_start_char": 123664,
+      "source_end_char": 123669,
+      "selected": false,
+      "selection_reason": "not_selected",
+      "run_ids": []
+    },
+    {
+      "id": "relationship_map-paragraph-0021",
+      "section_id": "relationship_map-section-043",
+      "section_index": 43,
+      "source_start_char": 123669,
+      "source_end_char": 123732,
+      "selected": false,
+      "selection_reason": "not_selected",
+      "run_ids": []
+    },
+    {
+      "id": "relationship_map-paragraph-0022",
+      "section_id": "relationship_map-section-043",
+      "section_index": 43,
+      "source_start_char": 123732,
+      "source_end_char": 123987,
+      "selected": true,
+      "selection_reason": "literal_alias",
+      "run_ids": [
+        "relationship_map-run-0013"
+      ]
+    },
+    {
+      "id": "relationship_map-paragraph-0023",
+      "section_id": "relationship_map-section-043",
+      "section_index": 43,
+      "source_start_char": 123987,
+      "source_end_char": 124649,
+      "selected": true,
+      "selection_reason": "literal_alias",
+      "run_ids": [
+        "relationship_map-run-0014"
+      ]
+    },
+    {
+      "id": "relationship_map-paragraph-0024",
+      "section_id": "relationship_map-section-043",
+      "section_index": 43,
+      "source_start_char": 124649,
+      "source_end_char": 124804,
+      "selected": false,
+      "selection_reason": "not_selected",
+      "run_ids": []
+    },
+    {
+      "id": "relationship_map-paragraph-0025",
+      "section_id": "relationship_map-section-043",
+      "section_index": 43,
+      "source_start_char": 124804,
+      "source_end_char": 124809,
+      "selected": false,
+      "selection_reason": "not_selected",
+      "run_ids": []
+    },
+    {
+      "id": "relationship_map-paragraph-0026",
+      "section_id": "relationship_map-section-044",
+      "section_index": 44,
+      "source_start_char": 124809,
+      "source_end_char": 124861,
+      "selected": false,
+      "selection_reason": "not_selected",
+      "run_ids": []
+    },
+    {
+      "id": "relationship_map-paragraph-0027",
+      "section_id": "relationship_map-section-044",
+      "section_index": 44,
+      "source_start_char": 124861,
+      "source_end_char": 125207,
+      "selected": true,
+      "selection_reason": "literal_alias",
+      "run_ids": [
+        "relationship_map-run-0015"
+      ]
+    },
+    {
+      "id": "relationship_map-paragraph-0028",
+      "section_id": "relationship_map-section-044",
+      "section_index": 44,
+      "source_start_char": 125207,
+      "source_end_char": 125470,
+      "selected": false,
+      "selection_reason": "not_selected",
+      "run_ids": []
+    },
+    {
+      "id": "relationship_map-paragraph-0029",
+      "section_id": "relationship_map-section-044",
+      "section_index": 44,
+      "source_start_char": 125470,
+      "source_end_char": 125698,
+      "selected": false,
+      "selection_reason": "not_selected",
+      "run_ids": []
+    },
+    {
+      "id": "relationship_map-paragraph-0030",
+      "section_id": "relationship_map-section-045",
+      "section_index": 45,
+      "source_start_char": 125698,
+      "source_end_char": 125754,
+      "selected": false,
+      "selection_reason": "not_selected",
+      "run_ids": []
+    },
+    {
+      "id": "relationship_map-paragraph-0031",
+      "section_id": "relationship_map-section-045",
+      "section_index": 45,
+      "source_start_char": 125754,
+      "source_end_char": 125930,
+      "selected": false,
+      "selection_reason": "not_selected",
+      "run_ids": []
+    },
+    {
+      "id": "relationship_map-paragraph-0032",
+      "section_id": "relationship_map-section-045",
+      "section_index": 45,
+      "source_start_char": 125930,
+      "source_end_char": 139581,
+      "selected": true,
+      "selection_reason": "literal_alias",
+      "run_ids": [
+        "relationship_map-run-0016",
+        "relationship_map-run-0017"
+      ]
+    },
+    {
+      "id": "relationship_map-paragraph-0033",
+      "section_id": "relationship_map-section-047",
+      "section_index": 47,
+      "source_start_char": 140857,
+      "source_end_char": 140941,
+      "selected": false,
+      "selection_reason": "not_selected",
+      "run_ids": []
+    },
+    {
+      "id": "relationship_map-paragraph-0034",
+      "section_id": "relationship_map-section-047",
+      "section_index": 47,
+      "source_start_char": 140941,
+      "source_end_char": 141289,
+      "selected": true,
+      "selection_reason": "literal_alias",
+      "run_ids": [
+        "relationship_map-run-0018"
+      ]
+    },
+    {
+      "id": "relationship_map-paragraph-0035",
+      "section_id": "relationship_map-section-048",
+      "section_index": 48,
+      "source_start_char": 141289,
+      "source_end_char": 141357,
+      "selected": false,
+      "selection_reason": "not_selected",
+      "run_ids": []
+    },
+    {
+      "id": "relationship_map-paragraph-0036",
+      "section_id": "relationship_map-section-048",
+      "section_index": 48,
+      "source_start_char": 141357,
+      "source_end_char": 141581,
+      "selected": false,
+      "selection_reason": "not_selected",
+      "run_ids": []
+    },
+    {
+      "id": "relationship_map-paragraph-0037",
+      "section_id": "relationship_map-section-048",
+      "section_index": 48,
+      "source_start_char": 141581,
+      "source_end_char": 156602,
+      "selected": true,
+      "selection_reason": "literal_alias",
+      "run_ids": [
+        "relationship_map-run-0019",
+        "relationship_map-run-0020"
+      ]
+    },
+    {
+      "id": "relationship_map-paragraph-0038",
+      "section_id": "relationship_map-section-049",
+      "section_index": 49,
+      "source_start_char": 156602,
+      "source_end_char": 157898,
+      "selected": true,
+      "selection_reason": "literal_alias",
+      "run_ids": [
+        "relationship_map-run-0021"
+      ]
+    },
+    {
+      "id": "relationship_map-paragraph-0039",
+      "section_id": "relationship_map-section-050",
+      "section_index": 50,
+      "source_start_char": 157898,
+      "source_end_char": 159195,
+      "selected": true,
+      "selection_reason": "literal_alias",
+      "run_ids": [
+        "relationship_map-run-0022"
+      ]
+    },
+    {
+      "id": "relationship_map-paragraph-0040",
+      "section_id": "relationship_map-section-051",
+      "section_index": 51,
+      "source_start_char": 159195,
+      "source_end_char": 161114,
+      "selected": true,
+      "selection_reason": "literal_alias",
+      "run_ids": [
+        "relationship_map-run-0023"
+      ]
+    },
+    {
+      "id": "relationship_map-paragraph-0041",
+      "section_id": "relationship_map-section-052",
+      "section_index": 52,
+      "source_start_char": 161114,
+      "source_end_char": 162938,
+      "selected": true,
+      "selection_reason": "literal_alias",
+      "run_ids": [
+        "relationship_map-run-0024"
+      ]
+    },
+    {
+      "id": "relationship_map-paragraph-0042",
+      "section_id": "relationship_map-section-053",
+      "section_index": 53,
+      "source_start_char": 162938,
+      "source_end_char": 164941,
+      "selected": true,
+      "selection_reason": "literal_alias",
+      "run_ids": [
+        "relationship_map-run-0025"
+      ]
+    },
+    {
+      "id": "relationship_map-paragraph-0043",
+      "section_id": "relationship_map-section-054",
+      "section_index": 54,
+      "source_start_char": 164941,
+      "source_end_char": 169075,
+      "selected": true,
+      "selection_reason": "literal_alias",
+      "run_ids": [
+        "relationship_map-run-0026"
+      ]
+    },
+    {
+      "id": "relationship_map-paragraph-0044",
+      "section_id": "relationship_map-section-055",
+      "section_index": 55,
+      "source_start_char": 169075,
+      "source_end_char": 171102,
+      "selected": true,
+      "selection_reason": "literal_alias",
+      "run_ids": [
+        "relationship_map-run-0027"
+      ]
+    },
+    {
+      "id": "relationship_map-paragraph-0045",
+      "section_id": "relationship_map-section-056",
+      "section_index": 56,
+      "source_start_char": 171102,
+      "source_end_char": 174090,
+      "selected": true,
+      "selection_reason": "literal_alias",
+      "run_ids": [
+        "relationship_map-run-0028"
+      ]
+    },
+    {
+      "id": "relationship_map-paragraph-0046",
+      "section_id": "relationship_map-section-057",
+      "section_index": 57,
+      "source_start_char": 174090,
+      "source_end_char": 175988,
+      "selected": true,
+      "selection_reason": "literal_alias",
+      "run_ids": [
+        "relationship_map-run-0029"
+      ]
+    },
+    {
+      "id": "relationship_map-paragraph-0047",
+      "section_id": "relationship_map-section-058",
+      "section_index": 58,
+      "source_start_char": 175988,
+      "source_end_char": 176536,
+      "selected": true,
+      "selection_reason": "literal_alias",
+      "run_ids": [
+        "relationship_map-run-0030"
+      ]
+    },
+    {
+      "id": "relationship_map-paragraph-0048",
+      "section_id": "relationship_map-section-059",
+      "section_index": 59,
+      "source_start_char": 176536,
+      "source_end_char": 177944,
+      "selected": true,
+      "selection_reason": "literal_alias",
+      "run_ids": [
+        "relationship_map-run-0031"
+      ]
+    },
+    {
+      "id": "relationship_map-paragraph-0049",
+      "section_id": "relationship_map-section-060",
+      "section_index": 60,
+      "source_start_char": 177944,
+      "source_end_char": 178536,
+      "selected": true,
+      "selection_reason": "literal_alias",
+      "run_ids": [
+        "relationship_map-run-0032"
+      ]
+    },
+    {
+      "id": "relationship_map-paragraph-0050",
+      "section_id": "relationship_map-section-062",
+      "section_index": 62,
+      "source_start_char": 178980,
+      "source_end_char": 179370,
+      "selected": true,
+      "selection_reason": "literal_alias",
+      "run_ids": [
+        "relationship_map-run-0033"
+      ]
+    },
+    {
+      "id": "relationship_map-paragraph-0051",
+      "section_id": "relationship_map-section-064",
+      "section_index": 64,
+      "source_start_char": 179733,
+      "source_end_char": 180739,
+      "selected": true,
+      "selection_reason": "literal_alias",
+      "run_ids": [
+        "relationship_map-run-0034"
+      ]
+    },
+    {
+      "id": "relationship_map-paragraph-0052",
+      "section_id": "relationship_map-section-066",
+      "section_index": 66,
+      "source_start_char": 181060,
+      "source_end_char": 182167,
+      "selected": true,
+      "selection_reason": "literal_alias",
+      "run_ids": [
+        "relationship_map-run-0035"
+      ]
+    },
+    {
+      "id": "relationship_map-paragraph-0053",
+      "section_id": "relationship_map-section-067",
+      "section_index": 67,
+      "source_start_char": 182167,
+      "source_end_char": 182514,
+      "selected": true,
+      "selection_reason": "literal_alias",
+      "run_ids": [
+        "relationship_map-run-0036"
+      ]
+    },
+    {
+      "id": "relationship_map-paragraph-0054",
+      "section_id": "relationship_map-section-069",
+      "section_index": 69,
+      "source_start_char": 183005,
+      "source_end_char": 183814,
+      "selected": true,
+      "selection_reason": "literal_alias",
+      "run_ids": [
+        "relationship_map-run-0037"
+      ]
+    },
+    {
+      "id": "relationship_map-paragraph-0055",
+      "section_id": "relationship_map-section-070",
+      "section_index": 70,
+      "source_start_char": 183814,
+      "source_end_char": 184659,
+      "selected": true,
+      "selection_reason": "literal_alias",
+      "run_ids": [
+        "relationship_map-run-0038"
+      ]
+    },
+    {
+      "id": "relationship_map-paragraph-0056",
+      "section_id": "relationship_map-section-071",
+      "section_index": 71,
+      "source_start_char": 184659,
+      "source_end_char": 185340,
+      "selected": true,
+      "selection_reason": "literal_alias",
+      "run_ids": [
+        "relationship_map-run-0039"
+      ]
+    },
+    {
+      "id": "relationship_map-paragraph-0057",
+      "section_id": "relationship_map-section-073",
+      "section_index": 73,
+      "source_start_char": 186026,
+      "source_end_char": 186585,
+      "selected": true,
+      "selection_reason": "literal_alias",
+      "run_ids": [
+        "relationship_map-run-0040"
+      ]
+    },
+    {
+      "id": "relationship_map-paragraph-0058",
+      "section_id": "relationship_map-section-074",
+      "section_index": 74,
+      "source_start_char": 186585,
+      "source_end_char": 187252,
+      "selected": true,
+      "selection_reason": "literal_alias",
+      "run_ids": [
+        "relationship_map-run-0041"
+      ]
+    },
+    {
+      "id": "relationship_map-paragraph-0059",
+      "section_id": "relationship_map-section-075",
+      "section_index": 75,
+      "source_start_char": 187252,
+      "source_end_char": 188452,
+      "selected": true,
+      "selection_reason": "literal_alias",
+      "run_ids": [
+        "relationship_map-run-0042"
+      ]
+    },
+    {
+      "id": "relationship_map-paragraph-0060",
+      "section_id": "relationship_map-section-076",
+      "section_index": 76,
+      "source_start_char": 188452,
+      "source_end_char": 189596,
+      "selected": true,
+      "selection_reason": "literal_alias",
+      "run_ids": [
+        "relationship_map-run-0043"
+      ]
+    },
+    {
+      "id": "relationship_map-paragraph-0061",
+      "section_id": "relationship_map-section-077",
+      "section_index": 77,
+      "source_start_char": 189596,
+      "source_end_char": 192161,
+      "selected": true,
+      "selection_reason": "literal_alias",
+      "run_ids": [
+        "relationship_map-run-0044"
+      ]
+    },
+    {
+      "id": "relationship_map-paragraph-0062",
+      "section_id": "relationship_map-section-078",
+      "section_index": 78,
+      "source_start_char": 192161,
+      "source_end_char": 194015,
+      "selected": true,
+      "selection_reason": "literal_alias",
+      "run_ids": [
+        "relationship_map-run-0045"
+      ]
+    },
+    {
+      "id": "relationship_map-paragraph-0063",
+      "section_id": "relationship_map-section-079",
+      "section_index": 79,
+      "source_start_char": 194015,
+      "source_end_char": 197659,
+      "selected": true,
+      "selection_reason": "literal_alias",
+      "run_ids": [
+        "relationship_map-run-0046"
+      ]
+    },
+    {
+      "id": "relationship_map-paragraph-0064",
+      "section_id": "relationship_map-section-080",
+      "section_index": 80,
+      "source_start_char": 197659,
+      "source_end_char": 198858,
+      "selected": true,
+      "selection_reason": "literal_alias",
+      "run_ids": [
+        "relationship_map-run-0047"
+      ]
+    }
+  ],
+  "runs": [
+    {
+      "id": "relationship_map-run-0000",
+      "paragraph_id": "relationship_map-paragraph-0001",
+      "section_id": "relationship_map-section-001",
+      "source_start_char": 2358,
+      "source_end_char": 2898,
+      "part_index": 0,
+      "part_start_char": 0,
+      "part_end_char": 540
+    },
+    {
+      "id": "relationship_map-run-0001",
+      "paragraph_id": "relationship_map-paragraph-0002",
+      "section_id": "relationship_map-section-001",
+      "source_start_char": 2898,
+      "source_end_char": 3544,
+      "part_index": 0,
+      "part_start_char": 540,
+      "part_end_char": 1186
+    },
+    {
+      "id": "relationship_map-run-0002",
+      "paragraph_id": "relationship_map-paragraph-0003",
+      "section_id": "relationship_map-section-001",
+      "source_start_char": 3544,
+      "source_end_char": 4689,
+      "part_index": 0,
+      "part_start_char": 1186,
+      "part_end_char": 2331
+    },
+    {
+      "id": "relationship_map-run-0003",
+      "paragraph_id": "relationship_map-paragraph-0006",
+      "section_id": "relationship_map-section-036",
+      "source_start_char": 109763,
+      "source_end_char": 111603,
+      "part_index": 0,
+      "part_start_char": 2331,
+      "part_end_char": 4171
+    },
+    {
+      "id": "relationship_map-run-0004",
+      "paragraph_id": "relationship_map-paragraph-0007",
+      "section_id": "relationship_map-section-036",
+      "source_start_char": 111603,
+      "source_end_char": 112208,
+      "part_index": 0,
+      "part_start_char": 4171,
+      "part_end_char": 4776
+    },
+    {
+      "id": "relationship_map-run-0005",
+      "paragraph_id": "relationship_map-paragraph-0008",
+      "section_id": "relationship_map-section-036",
+      "source_start_char": 112208,
+      "source_end_char": 112372,
+      "part_index": 0,
+      "part_start_char": 4776,
+      "part_end_char": 4940
+    },
+    {
+      "id": "relationship_map-run-0006",
+      "paragraph_id": "relationship_map-paragraph-0010",
+      "section_id": "relationship_map-section-040",
+      "source_start_char": 117557,
+      "source_end_char": 118724,
+      "part_index": 0,
+      "part_start_char": 4940,
+      "part_end_char": 6107
+    },
+    {
+      "id": "relationship_map-run-0007",
+      "paragraph_id": "relationship_map-paragraph-0011",
+      "section_id": "relationship_map-section-040",
+      "source_start_char": 118724,
+      "source_end_char": 120140,
+      "part_index": 0,
+      "part_start_char": 6107,
+      "part_end_char": 7523
+    },
+    {
+      "id": "relationship_map-run-0008",
+      "paragraph_id": "relationship_map-paragraph-0013",
+      "section_id": "relationship_map-section-041",
+      "source_start_char": 120145,
+      "source_end_char": 120213,
+      "part_index": 0,
+      "part_start_char": 7523,
+      "part_end_char": 7591
+    },
+    {
+      "id": "relationship_map-run-0009",
+      "paragraph_id": "relationship_map-paragraph-0014",
+      "section_id": "relationship_map-section-041",
+      "source_start_char": 120213,
+      "source_end_char": 121311,
+      "part_index": 0,
+      "part_start_char": 7591,
+      "part_end_char": 8689
+    },
+    {
+      "id": "relationship_map-run-0010",
+      "paragraph_id": "relationship_map-paragraph-0017",
+      "section_id": "relationship_map-section-042",
+      "source_start_char": 121437,
+      "source_end_char": 122312,
+      "part_index": 0,
+      "part_start_char": 8689,
+      "part_end_char": 9564
+    },
+    {
+      "id": "relationship_map-run-0011",
+      "paragraph_id": "relationship_map-paragraph-0018",
+      "section_id": "relationship_map-section-042",
+      "source_start_char": 122312,
+      "source_end_char": 123235,
+      "part_index": 0,
+      "part_start_char": 9564,
+      "part_end_char": 10487
+    },
+    {
+      "id": "relationship_map-run-0012",
+      "paragraph_id": "relationship_map-paragraph-0019",
+      "section_id": "relationship_map-section-042",
+      "source_start_char": 123235,
+      "source_end_char": 123664,
+      "part_index": 0,
+      "part_start_char": 10487,
+      "part_end_char": 10916
+    },
+    {
+      "id": "relationship_map-run-0013",
+      "paragraph_id": "relationship_map-paragraph-0022",
+      "section_id": "relationship_map-section-043",
+      "source_start_char": 123732,
+      "source_end_char": 123987,
+      "part_index": 0,
+      "part_start_char": 10916,
+      "part_end_char": 11171
+    },
+    {
+      "id": "relationship_map-run-0014",
+      "paragraph_id": "relationship_map-paragraph-0023",
+      "section_id": "relationship_map-section-043",
+      "source_start_char": 123987,
+      "source_end_char": 124649,
+      "part_index": 0,
+      "part_start_char": 11171,
+      "part_end_char": 11833
+    },
+    {
+      "id": "relationship_map-run-0015",
+      "paragraph_id": "relationship_map-paragraph-0027",
+      "section_id": "relationship_map-section-044",
+      "source_start_char": 124861,
+      "source_end_char": 125207,
+      "part_index": 1,
+      "part_start_char": 0,
+      "part_end_char": 346
+    },
+    {
+      "id": "relationship_map-run-0016",
+      "paragraph_id": "relationship_map-paragraph-0032",
+      "section_id": "relationship_map-section-045",
+      "source_start_char": 125930,
+      "source_end_char": 137772,
+      "part_index": 2,
+      "part_start_char": 0,
+      "part_end_char": 11842
+    },
+    {
+      "id": "relationship_map-run-0017",
+      "paragraph_id": "relationship_map-paragraph-0032",
+      "section_id": "relationship_map-section-045",
+      "source_start_char": 137772,
+      "source_end_char": 139581,
+      "part_index": 3,
+      "part_start_char": 0,
+      "part_end_char": 1809
+    },
+    {
+      "id": "relationship_map-run-0018",
+      "paragraph_id": "relationship_map-paragraph-0034",
+      "section_id": "relationship_map-section-047",
+      "source_start_char": 140941,
+      "source_end_char": 141289,
+      "part_index": 3,
+      "part_start_char": 1809,
+      "part_end_char": 2157
+    },
+    {
+      "id": "relationship_map-run-0019",
+      "paragraph_id": "relationship_map-paragraph-0037",
+      "section_id": "relationship_map-section-048",
+      "source_start_char": 141581,
+      "source_end_char": 153529,
+      "part_index": 4,
+      "part_start_char": 0,
+      "part_end_char": 11948
+    },
+    {
+      "id": "relationship_map-run-0020",
+      "paragraph_id": "relationship_map-paragraph-0037",
+      "section_id": "relationship_map-section-048",
+      "source_start_char": 153529,
+      "source_end_char": 156602,
+      "part_index": 5,
+      "part_start_char": 0,
+      "part_end_char": 3073
+    },
+    {
+      "id": "relationship_map-run-0021",
+      "paragraph_id": "relationship_map-paragraph-0038",
+      "section_id": "relationship_map-section-049",
+      "source_start_char": 156602,
+      "source_end_char": 157898,
+      "part_index": 5,
+      "part_start_char": 3073,
+      "part_end_char": 4369
+    },
+    {
+      "id": "relationship_map-run-0022",
+      "paragraph_id": "relationship_map-paragraph-0039",
+      "section_id": "relationship_map-section-050",
+      "source_start_char": 157898,
+      "source_end_char": 159195,
+      "part_index": 5,
+      "part_start_char": 4369,
+      "part_end_char": 5666
+    },
+    {
+      "id": "relationship_map-run-0023",
+      "paragraph_id": "relationship_map-paragraph-0040",
+      "section_id": "relationship_map-section-051",
+      "source_start_char": 159195,
+      "source_end_char": 161114,
+      "part_index": 5,
+      "part_start_char": 5666,
+      "part_end_char": 7585
+    },
+    {
+      "id": "relationship_map-run-0024",
+      "paragraph_id": "relationship_map-paragraph-0041",
+      "section_id": "relationship_map-section-052",
+      "source_start_char": 161114,
+      "source_end_char": 162938,
+      "part_index": 5,
+      "part_start_char": 7585,
+      "part_end_char": 9409
+    },
+    {
+      "id": "relationship_map-run-0025",
+      "paragraph_id": "relationship_map-paragraph-0042",
+      "section_id": "relationship_map-section-053",
+      "source_start_char": 162938,
+      "source_end_char": 164941,
+      "part_index": 5,
+      "part_start_char": 9409,
+      "part_end_char": 11412
+    },
+    {
+      "id": "relationship_map-run-0026",
+      "paragraph_id": "relationship_map-paragraph-0043",
+      "section_id": "relationship_map-section-054",
+      "source_start_char": 164941,
+      "source_end_char": 169075,
+      "part_index": 6,
+      "part_start_char": 0,
+      "part_end_char": 4134
+    },
+    {
+      "id": "relationship_map-run-0027",
+      "paragraph_id": "relationship_map-paragraph-0044",
+      "section_id": "relationship_map-section-055",
+      "source_start_char": 169075,
+      "source_end_char": 171102,
+      "part_index": 6,
+      "part_start_char": 4134,
+      "part_end_char": 6161
+    },
+    {
+      "id": "relationship_map-run-0028",
+      "paragraph_id": "relationship_map-paragraph-0045",
+      "section_id": "relationship_map-section-056",
+      "source_start_char": 171102,
+      "source_end_char": 174090,
+      "part_index": 6,
+      "part_start_char": 6161,
+      "part_end_char": 9149
+    },
+    {
+      "id": "relationship_map-run-0029",
+      "paragraph_id": "relationship_map-paragraph-0046",
+      "section_id": "relationship_map-section-057",
+      "source_start_char": 174090,
+      "source_end_char": 175988,
+      "part_index": 6,
+      "part_start_char": 9149,
+      "part_end_char": 11047
+    },
+    {
+      "id": "relationship_map-run-0030",
+      "paragraph_id": "relationship_map-paragraph-0047",
+      "section_id": "relationship_map-section-058",
+      "source_start_char": 175988,
+      "source_end_char": 176536,
+      "part_index": 6,
+      "part_start_char": 11047,
+      "part_end_char": 11595
+    },
+    {
+      "id": "relationship_map-run-0031",
+      "paragraph_id": "relationship_map-paragraph-0048",
+      "section_id": "relationship_map-section-059",
+      "source_start_char": 176536,
+      "source_end_char": 177944,
+      "part_index": 7,
+      "part_start_char": 0,
+      "part_end_char": 1408
+    },
+    {
+      "id": "relationship_map-run-0032",
+      "paragraph_id": "relationship_map-paragraph-0049",
+      "section_id": "relationship_map-section-060",
+      "source_start_char": 177944,
+      "source_end_char": 178536,
+      "part_index": 7,
+      "part_start_char": 1408,
+      "part_end_char": 2000
+    },
+    {
+      "id": "relationship_map-run-0033",
+      "paragraph_id": "relationship_map-paragraph-0050",
+      "section_id": "relationship_map-section-062",
+      "source_start_char": 178980,
+      "source_end_char": 179370,
+      "part_index": 7,
+      "part_start_char": 2000,
+      "part_end_char": 2390
+    },
+    {
+      "id": "relationship_map-run-0034",
+      "paragraph_id": "relationship_map-paragraph-0051",
+      "section_id": "relationship_map-section-064",
+      "source_start_char": 179733,
+      "source_end_char": 180739,
+      "part_index": 7,
+      "part_start_char": 2390,
+      "part_end_char": 3396
+    },
+    {
+      "id": "relationship_map-run-0035",
+      "paragraph_id": "relationship_map-paragraph-0052",
+      "section_id": "relationship_map-section-066",
+      "source_start_char": 181060,
+      "source_end_char": 182167,
+      "part_index": 7,
+      "part_start_char": 3396,
+      "part_end_char": 4503
+    },
+    {
+      "id": "relationship_map-run-0036",
+      "paragraph_id": "relationship_map-paragraph-0053",
+      "section_id": "relationship_map-section-067",
+      "source_start_char": 182167,
+      "source_end_char": 182514,
+      "part_index": 7,
+      "part_start_char": 4503,
+      "part_end_char": 4850
+    },
+    {
+      "id": "relationship_map-run-0037",
+      "paragraph_id": "relationship_map-paragraph-0054",
+      "section_id": "relationship_map-section-069",
+      "source_start_char": 183005,
+      "source_end_char": 183814,
+      "part_index": 7,
+      "part_start_char": 4850,
+      "part_end_char": 5659
+    },
+    {
+      "id": "relationship_map-run-0038",
+      "paragraph_id": "relationship_map-paragraph-0055",
+      "section_id": "relationship_map-section-070",
+      "source_start_char": 183814,
+      "source_end_char": 184659,
+      "part_index": 7,
+      "part_start_char": 5659,
+      "part_end_char": 6504
+    },
+    {
+      "id": "relationship_map-run-0039",
+      "paragraph_id": "relationship_map-paragraph-0056",
+      "section_id": "relationship_map-section-071",
+      "source_start_char": 184659,
+      "source_end_char": 185340,
+      "part_index": 7,
+      "part_start_char": 6504,
+      "part_end_char": 7185
+    },
+    {
+      "id": "relationship_map-run-0040",
+      "paragraph_id": "relationship_map-paragraph-0057",
+      "section_id": "relationship_map-section-073",
+      "source_start_char": 186026,
+      "source_end_char": 186585,
+      "part_index": 7,
+      "part_start_char": 7185,
+      "part_end_char": 7744
+    },
+    {
+      "id": "relationship_map-run-0041",
+      "paragraph_id": "relationship_map-paragraph-0058",
+      "section_id": "relationship_map-section-074",
+      "source_start_char": 186585,
+      "source_end_char": 187252,
+      "part_index": 7,
+      "part_start_char": 7744,
+      "part_end_char": 8411
+    },
+    {
+      "id": "relationship_map-run-0042",
+      "paragraph_id": "relationship_map-paragraph-0059",
+      "section_id": "relationship_map-section-075",
+      "source_start_char": 187252,
+      "source_end_char": 188452,
+      "part_index": 7,
+      "part_start_char": 8411,
+      "part_end_char": 9611
+    },
+    {
+      "id": "relationship_map-run-0043",
+      "paragraph_id": "relationship_map-paragraph-0060",
+      "section_id": "relationship_map-section-076",
+      "source_start_char": 188452,
+      "source_end_char": 189596,
+      "part_index": 7,
+      "part_start_char": 9611,
+      "part_end_char": 10755
+    },
+    {
+      "id": "relationship_map-run-0044",
+      "paragraph_id": "relationship_map-paragraph-0061",
+      "section_id": "relationship_map-section-077",
+      "source_start_char": 189596,
+      "source_end_char": 192161,
+      "part_index": 8,
+      "part_start_char": 0,
+      "part_end_char": 2565
+    },
+    {
+      "id": "relationship_map-run-0045",
+      "paragraph_id": "relationship_map-paragraph-0062",
+      "section_id": "relationship_map-section-078",
+      "source_start_char": 192161,
+      "source_end_char": 194015,
+      "part_index": 8,
+      "part_start_char": 2565,
+      "part_end_char": 4419
+    },
+    {
+      "id": "relationship_map-run-0046",
+      "paragraph_id": "relationship_map-paragraph-0063",
+      "section_id": "relationship_map-section-079",
+      "source_start_char": 194015,
+      "source_end_char": 197659,
+      "part_index": 8,
+      "part_start_char": 4419,
+      "part_end_char": 8063
+    },
+    {
+      "id": "relationship_map-run-0047",
+      "paragraph_id": "relationship_map-paragraph-0064",
+      "section_id": "relationship_map-section-080",
+      "source_start_char": 197659,
+      "source_end_char": 198858,
+      "part_index": 8,
+      "part_start_char": 8063,
+      "part_end_char": 9262
+    }
+  ]
+}

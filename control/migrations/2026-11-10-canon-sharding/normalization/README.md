@@ -38,3 +38,7 @@ The next phase should produce one **verified reconciled portrayal/relationship s
 ## Historical fact-level review
 
 [Umbra history review](pilots/umbra/HISTORY_REVIEW.md): 10 scoped historical transitions anchored to 25 exact source quotes. The review accounts for 76 original sections mentioning Umbra; 15 contain cited transition facts and 61 are not yet fact-level reviewed. All 76 remain open for full-section reconciliation; the broader 116 mixed-topic section queue is unchanged.
+
+## Paragraph-level evidence routing
+
+[Umbra paragraph-excerpt preview](../umbra_passages/README.md) now maps 214 original paragraphs within the 76 candidate source sections. Of these, 110 exact passages are copied into 17 small files and 104 are left in their originals with explicit locators. Neither those extracted passages nor the source-section inventory can be marked reconciled merely because they have retrieval routes.
