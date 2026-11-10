@@ -1,6 +1,6 @@
 # Canon sharding migration — development branch only
 
-**Status:** Lossless previews, subject routing, complete candidate ownership, Umbra's first historical reconciliation, exact paragraph excerpts, and a second 61-section triage with 15 new fact-level cases are staged. No live authority or runtime cutover.
+**Status:** Source-exact shard previews, subject routes, candidate ownership, Umbra claim/history reviews and first-pass scoped source findings for all 76 Umbra-mentioned sections are staged on the engineering branch. No full-section reconciliation or live authority cutover.
 
 **Development branch:** `work/canon-sharding-2026-11-10` at original parent `8a014271b84085fb27a954bf012f9b9fc0f20807`.
 
@@ -108,3 +108,13 @@ The follow-up queue accounts for the **61 sections that had no fact-level histor
 The machine labels `P1_identity_knowledge`/`P2_boundary_commitment`/`P3_portrayal_incidental` are *keyword-based review-priority suggestions*, not semantic accuracy, historical truth or authority. They direct manual attention, and may be wrong for specific passages. `FOLLOWUP_REVIEW.json` anchors candidate evidence to original SHA-pinned text and paragraph routes; the validator recomputes citations, queue coverage, scope and status, and forbids silent promotion.
 
 Next: review remaining 42 untargeted source sections, verify exact transcript evidence for ambiguity-sensitive cases, reconcile mixed-topic ownership against the PENDING ledger and design an atomic authority cutover only after that work passes.
+
+## Phase 2e: full first-pass triage, not full reconciliation
+
+A source-exact casebook at normalization/pilots/umbra/REMAINING_SECTIONS_TRIAGE.json records 42 additional quote-anchored findings, one for each section still untargeted after Phase 2d. Together with the earlier 34 scoped-reviewed sections, first-pass findings now cover **76 out of 76 original top-level sections containing literal Umbra mentions** (39 Character Bible, 37 Relationship Map).
+
+These are **scoped source findings, not 42 new current canon facts**. Findings include historical-status warnings, third-party material, private knowledge boundaries, literal transcript gaps, older memory states, proposals without appointment, and owner-corrected identity, visual or voice restrictions. The archived Gauntlet paragraph's "Not seen again" statement is explicitly classified as stale relative to later Umbra canon.
+
+**All 76 full-section semantic reviews remain pending**, and the migration-wide 116 mixed-topic ownership review items are unchanged. The validator requires all 42 source-spans, exact Git blob quotation matches, candidate-only destination labels, and inactive review flags. No numbered authority, ledger, state or runtime router has changed.
+
+Next: reconcile complete content and conflicting currentization for every affected fact and test with primary transcript evidence, current state and PENDING ledger before any active shard promotion.

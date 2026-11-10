@@ -25,3 +25,7 @@ Validation: `python3 control/tools/validate_canon_shard_previews.py validate` pl
 ## Historical reconciliation — follow-up
 
 [Umbra's second fact-level historical review](normalization/pilots/umbra/FOLLOWUP_REVIEW.md) links 15 additional candidates to 32 exact source quotations and maintains the 61-section review queue. All candidate claims and full sections remain explicitly non-authoritative/pending review.
+
+## Completed first-pass source triage
+
+[Umbra first-pass triage](normalization/pilots/umbra/FIRST_PASS_TRIAGE.md) has exact-source scoped findings for all 76 literal-Umbra top-level source sections. None has been fully reconciled.

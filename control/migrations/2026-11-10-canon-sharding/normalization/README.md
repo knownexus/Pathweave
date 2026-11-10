@@ -46,3 +46,7 @@ The next phase should produce one **verified reconciled portrayal/relationship s
 ## Second Umbra historical review pass
 
 [Follow-up casebook and remaining 61-section queue](pilots/umbra/FOLLOWUP_REVIEW.md): 15 new candidate cases grounded in 32 exact quotations; 19 newly targeted sections, 42 untargeted. This does not close a whole source section or any broader ownership item.
+
+## Umbra first-pass coverage
+
+[76/76 scoped section review findings](pilots/umbra/FIRST_PASS_TRIAGE.md) are source-anchored, but all 76 complete semantic reviews remain pending and the wider 116-section ownership queue is unchanged.

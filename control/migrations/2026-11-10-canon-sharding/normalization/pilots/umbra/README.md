@@ -37,3 +37,7 @@ The [Umbra paragraph excerpt preview](../../../umbra_passages/README.md) allows 
 ## Follow-up historical cases
 
 [15 additional, source-anchored historical review candidates](FOLLOWUP_REVIEW.md) with [machine evidence and the 61-section review queue](FOLLOWUP_REVIEW.json). These add 19 previously untargeted source sections to the claim-level review, leaving 42 still untargeted; all 76 remain open for full-section reconciliation. The keyword priority labels are triage hints only.
+
+## All 76 literal-Umbra sections now have scoped findings
+
+See [first-pass triage](FIRST_PASS_TRIAGE.md). It adds 42 case cards after the existing 34 targeted sections. This is not complete semantic reconciliation and creates no authority.

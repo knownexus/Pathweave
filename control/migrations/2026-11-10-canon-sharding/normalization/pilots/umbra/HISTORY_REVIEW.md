@@ -45,3 +45,7 @@ These tests confirm *source fidelity, coverage, review flags and routing integri
 The [follow-up historical casebook](FOLLOWUP_REVIEW.md) adds 15 new provisional case reviews with exact anchors. The original 61 untargeted sections now have 19 with specific anchored reviews and 42 still untargeted; **no whole section is closed**.
 
 The [source-exact paragraph excerpt index](../../../umbra_passages/README.md) complements this review with 17 small files and explicit routes for all 214 paragraphs inside the 76 literal-Umbra sections. It does not resolve the 61 sections without targeted transition analysis, or any full-section coverage obligation.
+
+## Source-first triage extension
+
+The [first-pass triage record](FIRST_PASS_TRIAGE.md) adds scoped source findings for the last 42 literal-Umbra sections, covering all 76 with at least one finding. No whole section is resolved or activated.

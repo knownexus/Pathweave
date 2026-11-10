@@ -663,6 +663,35 @@ if umbra_followup.is_file():
         except Exception as exc:
             error(f"Umbra historical follow-up validation failed: {exc}")
 
+# First-pass Umbra source triage integrity (42 still-pending sections) ----------
+umbra_triage_file = ROOT / (
+    "control/migrations/2026-11-10-canon-sharding/"
+    "normalization/pilots/umbra/REMAINING_SECTIONS_TRIAGE.json"
+)
+if umbra_triage_file.is_file():
+    triage_tool = ROOT / "control/tools/validate_umbra_remaining_triage.py"
+    if not triage_tool.is_file():
+        error("Umbra first-pass source triage is missing its validator")
+    else:
+        try:
+            triage_spec = importlib.util.spec_from_file_location(
+                "validate_umbra_remaining_triage", triage_tool
+            )
+            if triage_spec is None or triage_spec.loader is None:
+                raise ValueError("cannot import first-pass triage validator")
+            if str(triage_tool.parent) not in sys.path:
+                sys.path.insert(0, str(triage_tool.parent))
+            triage_mod = importlib.util.module_from_spec(triage_spec)
+            triage_spec.loader.exec_module(triage_mod)
+            receipt = triage_mod.validate(ROOT)
+            print(
+                "ASCENDANT Umbra first pass: "
+                f"{receipt['total_sections_with_at_least_one_scoped_finding']} sections "
+                "with scoped evidence; no fully reconciled sections"
+            )
+        except Exception as exc:
+            error(f"Umbra first-pass review validation failed: {exc}")
+
 # Startup budget -------------------------------------------------------------
 # The core set startup_check.py emits must stay small enough for a fast,
 # reliable [[start]]. Over budget means it is time to rotate the ledger/state.

@@ -53,3 +53,7 @@ python3 control/tools/test_validate_umbra_followup_review.py
 ```
 
 These checks verify structural provenance and no-loss routing, not the correctness of every human semantic reading. Re-ground against the current live `main`, current state, PENDING ledger and exact transcript when preparing actual canon edits.
+
+## First-pass triage status
+
+The [remaining-section casebook](FIRST_PASS_TRIAGE.md) now contains one narrow source-backed finding for each of the 42 earlier untargeted sections. All complete source-section reviews remain pending.
