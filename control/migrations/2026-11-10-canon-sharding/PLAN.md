@@ -144,3 +144,11 @@ The observed `15ee59d8` append overlay now has a **generated, validated 70-unit 
 The CLI `control/tools/route_newer_main_append_units.py` supports `validate`, `stats`, and `find <literal> [--domain ...]`. Tests enforce exact coverage, blocked activation, cross-part routing and fail-closed source tampering. **No inferred subject, status, relationship, or private knowledge is promoted**; literal labels are not owner assignments.
 
 **Next review gate:** reconcile the 70 units by domain against then-current stat sheets, PENDING ledger, Character Bible and Relationship Map; prioritize the internally edited state/ledger/stats/mechanics and verify newer main hasn't advanced before any authority cutover. Benchmark actual GitHub call count and context tokens against the existing targeted line-range fast path, rather than equating smaller files with guaranteed savings.
+
+## Phase 3d — proven append-only mechanics deltas (non-authoritative)
+
+Rechecked ASCENDANT's `07b_Mechanics_Reference.md` against the frozen `8a014271` base and observed `15ee59d8` main. It is a **strict append-only extension**: +6,304 Unicode characters, three `##` headings, old Git blob `02ea3b90…`, new Git blob `49a6d88b…`. The complete suffix is retained in one small, exact preview part, not rewritten into active mechanics canon.
+
+The four-document overlay now reconstructs **23,152 appended Unicode characters** in five small parts across 14 headings. The literal review-unit CLI verifies **103 route units**, including 33 exact mechanics units and the prefix before the first heading. Existing integrity checks reject changed sources, part bytes, offsets and premature authority activation.
+
+**Remaining hard blockers:** nonappend edits in `02_Phill_Stat_Sheet.md`, `00_CURRENT_STATE.md`, `11_LIVE_SESSION_LEDGER.md`; all 154 changed paths and older mixed-topic sections still require reconciliation. Exact-byte preservation establishes neither safe present-tense mechanics nor final owner routing. Reverify the latest `main` SHA before any cutover.

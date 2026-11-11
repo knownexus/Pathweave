@@ -36,11 +36,11 @@ Validation: `python3 control/tools/validate_canon_shard_previews.py validate` pl
 
 ## Newer-main append-only source overlay
 
-[Four exact delta shards and versioned 154-path drift inventory](main_delta_overlay/README.md), pinned to the observed newer main revision. Reconstructs appended source text but does **not** reconcile stat, state, ledger or activate authority.
+[Five exact delta shards and versioned 154-path drift inventory](main_delta_overlay/README.md), pinned to the observed newer main revision. Reconstructs appended source text but does **not** reconcile stat, state, ledger or activate authority.
 
 ## Pinned newer-main review units (Phase 3c)
 
-The [read-only newer-main append-unit router](../../tools/route_newer_main_append_units.py) derives **70 exact, contiguous review units** from the 11 newly appended headings (three domains; 16,848 Unicode code points) already protected by `main_delta_overlay/manifest.json`. It adds no new source copies and introduces no active authority. Root-level bullets are simple text boundaries; labels are literal syntax, not identity, ownership, consent or knowledge claims. The prefix/header material is also routed, including text spanning two physical preview parts.
+The [read-only newer-main append-unit router](../../tools/route_newer_main_append_units.py) originally derived **70 exact, contiguous review units** from 11 newly appended headings (three domains; 16,848 Unicode code points) already protected by `main_delta_overlay/manifest.json`. It adds no new source copies and introduces no active authority. Root-level bullets are simple text boundaries; labels are literal syntax, not identity, ownership, consent or knowledge claims. The prefix/header material is also routed, including text spanning two physical preview parts.
 
 ```bash
 python3 control/tools/route_newer_main_append_units.py validate
@@ -49,4 +49,10 @@ python3 control/tools/route_newer_main_append_units.py find "Uncle Jake" --domai
 python3 control/tools/test_route_newer_main_append_units.py
 ```
 
-Each result carries its original numbered-source Unicode offsets, precise smaller-part offsets and a `preview_only`/reconciliation-required gate. Literal hits can include historical or superseded facts; live `main`, current state, higher authority and PENDING ledger still govern every story use. This routing step does **not** resolve the nonappend stat, state, ledger or mechanics blockers, and is not a freshness check for future `main` changes.
+Each result carries its original numbered-source Unicode offsets, precise smaller-part offsets and a `preview_only`/reconciliation-required gate. Literal hits can include historical or superseded facts; live `main`, current state, higher authority and PENDING ledger still govern every story use. This routing step does **not** resolve the nonappend stat, state, or ledger blockers, and is not a freshness check for future `main` changes.
+
+## Mechanics-source append expansion (Phase 3d)
+
+The pinned `07b_Mechanics_Reference.md` change is now independently proven **strictly append-only**. Its 6,304 appended Unicode characters and three exact headings are retained as one source-exact, hash-verified preview part. The overlay now covers **23,152** characters across **four numbered files / 14 headings / five parts**; the literal review router covers **103 small units** (33 mechanics units). All routes remain non-authoritative and require fact-level reconciliation.
+
+The observed main revision, source blob hashes and 154-path drift inventory are unchanged. Phill's stat sheet, current state and live ledger still contain nonappend changes, so cutover is blocked. Mechanically described uses must not be treated as general rules or current values merely because they were copied precisely.

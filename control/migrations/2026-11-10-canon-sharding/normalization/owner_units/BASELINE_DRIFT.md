@@ -17,3 +17,7 @@ Required gate: pin latest main; compare and account for every affected document;
 A later comparison found **154 changed paths**. Three numbered documents—Character Bible, Relationship Map and World Glossary—were strict append-only extensions. Their 16,848 added Unicode code points are preserved in four lossless parts under `main_delta_overlay/`, and the old + new Git blob hashes are checked in CI.
 
 All other changed paths remain unpromoted. Phill stat sheet, current state, and live ledger changed internally; the mechanics reference and other canon/fast-reference files require separate higher-authority reconciliation. Main may have advanced again since the observed SHA. **Active cutover remains blocked.**
+
+## Phase 3d observation — mechanics suffix (same observed main SHA)
+
+Later inspection proved `07b_Mechanics_Reference.md` was also a **strict append-only extension** at `15ee59d8`. An additional 6,304 Unicode characters / 3 headings are protected in the read-only overlay. This changes the earlier provisional classification of 07b's **byte-level drift only**; its facts remain subject to stat priority, PENDING ledger, knowledge and semantic reconciliation. Current state, Phill stats and ledger retain nonappend blockers; this observation is not a live cutover approval.
