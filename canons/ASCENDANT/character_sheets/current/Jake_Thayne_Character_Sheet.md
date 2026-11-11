@@ -137,3 +137,6 @@ Apply the current Character Bible and Relationship Map identity/relationship loc
 - Kept Phill's lab-coated duck "research assistant". Showed Villy and Viridia the reaction sphere and the scorch mark.
 - Talked with Villy over the Chosen bond while Villy was held.
 - Waiting outside the dome.
+
+## 11 November (ALT-SYNC-20261111-112; source `TX-ASC-20261111-031`, callback 199)
+- Told of the rescue of Villy's wife Saelira and daughter Aven (10). Knew only that Villy had lost a family long ago. Now **Uncle Jake** to Aven (her choice; he's delighted). Will be respectful about the deaths; plans to show her harmless inventions and basic alchemy.

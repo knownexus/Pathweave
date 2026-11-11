@@ -11,7 +11,7 @@
 - Parent fork: ROOT (legacy `MAIN`) at `CP-20261002-004 / SYNC-20261002-003`
 - Last checkpoint ID: `ALT-CP-20261111-047`
 - Last successful **complete** safe-canon sync ID: `ALT-SYNC-20261022-033`
-- Latest sync attempt: `ALT-SYNC-20261111-111` (`PARTIAL — owner-appended tail TX-ASC-20261111-030 indexed; older provenance/coverage remain unresolved`)
+- Latest sync attempt: `ALT-SYNC-20261111-112` (`PARTIAL — TX-ASC-20261111-031 indexed; older provenance/coverage remain unresolved`)
 - Next checkpoint sequence: `048`
 - Pending/PARTIAL ASCENDANT checkpoints: `1` (`ALT-CP-20261031-031`)
 - Pending named coverage-repair items tracked here: `10`
@@ -130,4 +130,14 @@ Archived verbatim: SYNC083–SYNC103 in `ledger_archive/11_LIVE_SESSION_LEDGER_T
 
 ## ALT-SYNC-20261111-111 — Owner-appended tail
 **Status:** PARTIAL (all safe known facts merged; older items remain). **Targets:** `00_CURRENT_STATE.md` (endpoint and resume instruction), `04`, `05`, the facility record, callback `198`, and `transcripts/packages.yaml` (`TX-ASC-20261111-030` done). Checkpoint `ALT-CP-20261111-047` retained; next checkpoint sequence `048`.
+**Still open:** as `ALT-SYNC-20261111-110`. Semantic-index backlog: zero.
+
+## ALT-INDEX-20261111-017 — Telling Jake; Uncle Jake
+**Status:** MERGED by `ALT-SYNC-20261111-112`.
+**Source:** `TX-ASC-20261111-031` msgs 0001–0012 (callback 199); continues `-030` 0002; no overlap; no fight or experiment.
+- [knowledge] Jake now knows of the rescue (via Phill and Eve).
+- [relationship] Aven has adopted Jake as Uncle Jake; he accepts.
+
+## ALT-SYNC-20261111-112 — Telling Jake
+**Status:** PARTIAL (all safe known facts merged; older items remain). **Targets:** `00_CURRENT_STATE.md` (endpoint and resume instruction), `03`, `04`, `05`, the Jake Thayne current sheet, callback `199`, and `transcripts/packages.yaml` (`TX-ASC-20261111-031` done). Checkpoint `ALT-CP-20261111-047` retained; next checkpoint sequence `048`.
 **Still open:** as `ALT-SYNC-20261111-110`. Semantic-index backlog: zero.
