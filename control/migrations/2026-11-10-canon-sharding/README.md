@@ -40,7 +40,7 @@ Validation: `python3 control/tools/validate_canon_shard_previews.py validate` pl
 
 ## Pinned newer-main review units (Phase 3c)
 
-The [read-only newer-main append-unit router](../../../tools/route_newer_main_append_units.py) derives **70 exact, contiguous review units** from the 11 newly appended headings (three domains; 16,848 Unicode code points) already protected by `main_delta_overlay/manifest.json`. It adds no new source copies and introduces no active authority. Root-level bullets are simple text boundaries; labels are literal syntax, not identity, ownership, consent or knowledge claims. The prefix/header material is also routed, including text spanning two physical preview parts.
+The [read-only newer-main append-unit router](../../tools/route_newer_main_append_units.py) derives **70 exact, contiguous review units** from the 11 newly appended headings (three domains; 16,848 Unicode code points) already protected by `main_delta_overlay/manifest.json`. It adds no new source copies and introduces no active authority. Root-level bullets are simple text boundaries; labels are literal syntax, not identity, ownership, consent or knowledge claims. The prefix/header material is also routed, including text spanning two physical preview parts.
 
 ```bash
 python3 control/tools/route_newer_main_append_units.py validate
