@@ -83,6 +83,7 @@ jobs:
           python control/tools/test_benchmark_curated_body_locator.py
           python control/tools/test_evaluate_continuity_query_fixtures.py
           python control/tools/test_rebuild_canon_locator_preview.py
+          python control/tools/test_github_pinned_locator_refresh.py
       - name: Validate pinned numbered-canon heading locators
         if: ${{ !cancelled() }}
         run: python control/tools/route_canon_heading_locator.py stats

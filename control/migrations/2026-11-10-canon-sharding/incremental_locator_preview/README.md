@@ -72,3 +72,7 @@ Output writes are restricted to **new paths outside the Pathweave repository** a
 ## Further gates
 
 Connect the planner to a verified GitHub head/tree fetch and a durable source-content cache, make refreshed manifests atomically observable, and test one-SHA checkout/refresh races, deleted or renamed files, no-review approvals, source-level provenance, PENDING and character-knowledge requirements. Only after that should there be any question of adding a *non-authoritative* live locator to the regular fast path, and even then do not physically shard numbered authority for mere payload savings.
+
+## Phase 4e verified-read staging extension
+
+The separate [GitHub-pinned refresh implementation](../github_pinned_locator_preview/README.md) uses the Phase 4d v2 content-addressed parts behind authenticated GitHub tree and blob reads. It adds two HEAD checks during read and two during local staging, rejects moving main and malformed blobs, then atomically publishes **only a local preview pointer**. It still does not activate Pathweave runtime routing. The prior Phase 4d builder's externally supplied SHA limitation remains true for direct `candidate` invocation; use the new authenticated-read wrapper when a real source-tree receipt is required.
