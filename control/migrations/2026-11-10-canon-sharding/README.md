@@ -68,3 +68,9 @@ Run `python3 control/tools/validate_nonappend_delta_preview.py validate` and the
 [Exact 26-hunk review queue](nonappend_delta_preview/semantic_review_queue.json) categorizes the **7 current-state**, **5 Phill-stat**, and **14 ledger** edits by review question and risk priority. All remain **OPEN** and non-authoritative; neither a classifier nor the queue may grant character knowledge, settle mechanics or mark PENDING as MERGED.
 
 `control/tools/validate_nonappend_review_queue.py` checks source offsets and pinned review text, and `control/tools/benchmark_canon_retrieval_payload.py` compares 129 exact routes against **both** whole-document and already-known targeted line-range retrieval. The benchmark measures UTF-8 source/payload bytes and cold route-known file-call counts only, **not** tokens, real API latency, model accuracy, actual billing or runtime authority. It deliberately does not imply that preview retrieval beats the existing targeted read fast path.
+
+## Phase 3f benchmark decision
+
+[Measured 129-route comparison](RETRIEVAL_BENCHMARK_2026-11-11.md): **39,879 bytes** via known exact line ranges versus **894,242 bytes** from entire preview parts/patches (**22.42×** as much preview data), or **23,361,990 bytes** from naive whole-file reads. Targeted ranges were smaller for all 129 units; 129 modeled range calls versus 130 preview-file calls, before any route discovery cost. These are historical source-payload measurements at pinned `15ee59d8`, **not** API pricing, latency, tokenization or production correctness.
+
+**NO-GO for a physical authority shard cutover solely to save retrieval payload.** Keep the existing authoritative numbered files and prioritize version-pinned indexes to exact source lines. The semantic review queue stays OPEN, and active cutover remains blocked.

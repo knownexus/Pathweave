@@ -18,6 +18,18 @@ class BenchmarkTests(unittest.TestCase):
         self.assertTrue(all(x["full_file_bytes"] >= x["targeted_line_bytes"] >= x["exact_unit_bytes"]
                             for x in result["_measurements"]))
 
+    def test_pinned_bytes_and_route_known_call_counts(self):
+        result = evaluate(ROOT)
+        overall = result["overall"]
+        self.assertEqual(overall["full_file_bytes"], 23361990)
+        self.assertEqual(overall["targeted_line_bytes"], 39879)
+        self.assertEqual(overall["preview_file_bytes"], 894242)
+        self.assertEqual(overall["targeted_one_call_per_route"], 129)
+        self.assertEqual(overall["preview_calls_route_known_uncached"], 130)
+        self.assertEqual(overall["preview_larger_than_targeted_routes"], 129)
+        self.assertEqual(overall["median_targeted_line_bytes"], 178)
+        self.assertEqual(overall["median_preview_file_bytes"], 6331)
+
     def test_targeted_baseline_not_automatically_worse_than_preview(self):
         result = evaluate(ROOT)
         self.assertGreater(result["overall"]["preview_larger_than_targeted_routes"], 0)
