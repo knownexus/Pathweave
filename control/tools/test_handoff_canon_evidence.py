@@ -26,7 +26,7 @@ CANON_BIBLE = "canons/ASCENDANT/01_Character_Bible.md"
 
 class MockPinnedGit:
     """One fully SHA-addressed Git tree with optional ref races and corruption."""
-    def __init__(self, heads=None, missing=None, primary=CANON, corrupt_blob=None):
+    def __init__(self, heads=None, missing=None, primary=CANON, corrupt_blob=None, source_overrides=None):
         self.heads = heads or [HEAD] * 10
         self.head_calls = 0
         self.endpoints = []
@@ -57,6 +57,8 @@ class MockPinnedGit:
             "## Other topic\n"
             "Details not related to Mira baking.\n"
         )
+        if source_overrides:
+            self.sources.update(source_overrides)
         if missing:
             self.sources.pop(missing, None)
         self.blobs = {}

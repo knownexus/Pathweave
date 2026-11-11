@@ -59,3 +59,7 @@ This is not a general semantic relevance engine, production retriever, real char
 Phase 4i had 20 manually source-labeled positives and 10 no-adjudicated-source-in-scope questions, with lexical source suggestions for all ten no-gold prompts. This phase does not try to fit an arbitrary BM25 threshold to that small dataset. Semantic-review backlogs (26 nonappend groups and 116 mixed-section groups) remain open; physical numbered-canon sharding solely for payload savings remains NO-GO.
 
 **All changes belong to `work/canon-sharding-2026-11-10`. Live `main`, branch registry, session save-state, ledger, transcripts and authoritative canon are unchanged.**
+
+## Phase 4l conditional-scope review extension
+
+[Phase 4l's reconciliation preview](../reconciliation_preview/README.md) uses this exact-source handoff as a prerequisite and reopens the pinned candidate, PENDING ledger and retcon Git blobs for *literal* subject/anchor/overlap checks. It can reject the known Phill-heading/Mira-query mistake or put a possible PENDING/retcon overlap on hold, but can never approve an RP fact, grant private knowledge, clear an archived ledger item, or decide what a character witnessed. All conditions remain non-authoritative metadata.
