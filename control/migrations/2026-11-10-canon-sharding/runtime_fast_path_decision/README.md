@@ -63,3 +63,12 @@ For each turn record: total GitHub calls (including index/HEAD/fallback), elapse
 ## Bottom line
 
 **Keep the existing canon. Use targeted reads, one commit pin and session-local reuse. Benchmark real turn latency/token usage before building anything else.** If the pilot does not show an improvement beyond what `00d` already provides, finish this optimisation project and return to roleplay.
+
+
+## 2026-11-11 connected-tool replay — 30 authored lookups, quality blocker found
+
+The [30-query connected Pathweave continuity-lookup baseline](runtime_fast_path_decision/PILOT_BASELINE_AND_GATES.md) records actual connected-tool call timing and privacy-preserving payload metadata against one pinned live `main` SHA. **30 authored questions**, **71.434 s** combined lookup-call wall time, **1.782 s** median, **4.674 s** p95, **607,791 bytes** of returned JSON. The gold *document path* appeared among retrieved evidence for **12/20** author-labeled positive queries, while **8/10** bounded no-adjudicated-source prompts still returned `EVIDENCE_FOUND` (source retrieval is not answer approval).
+
+**Critical correctness blocker:** `get_scene_context` selected a **superseded soul-space checkpoint** in its structured scene summary although the SHA-verified current state specifies **Jake Thayne's lab with Eve** as the latest endpoint. An exact latest-endpoint `continuity_lookup` returned `UNRESOLVED` despite that source being in current state. Fix scene selection and scoped source routing before interpreting larger tool packets as authoritative context. This is **not** a 30–50-turn naturally occurring A/B, not a model token/cost measurement, and not evidence for a runtime cutover.
+
+**Decision unchanged:** follow existing `00d` one-SHA/targeted/scene-local reuse manually, leave Phases 4a–4m dormant, do not restructure authority canon. No further framework expansion until an honest natural-turn paired pilot passes the documented correctness and token/latency gates.

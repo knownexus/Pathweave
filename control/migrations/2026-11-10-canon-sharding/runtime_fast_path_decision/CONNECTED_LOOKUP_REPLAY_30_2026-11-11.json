@@ -1,0 +1,243 @@
+{
+  "schema": 1,
+  "kind": "CONNECTED_PATHWEAVE_LOOKUP_REPLAY_METADATA",
+  "pinned_main_sha": "15ee59d84228d381ba65e796758bf12a8d0b0df3",
+  "fixture_kind": "30 author-composed queries not actual live roleplay traffic",
+  "returned_source_text_stored": false,
+  "sensitive_query_text_stored": false,
+  "measure_scope": "30 tool-level continuity_lookup calls, one pinned main SHA; source discovery/tool-internal GitHub call counts and token billing unavailable",
+  "important_observations": [
+    "Source document was present among evidence on 12/20 positive author-labeled queries; no semantic passage review or proof of correct answer.",
+    "EVIDENCE_FOUND is source retrieval status, never answer authorization.",
+    "8/10 no-adjudicated-source-in-scope questions returned EVIDENCE_FOUND; none independently reviewed for disclosure.",
+    "get_scene_context scene summary selected older soul-space checkpoint while SHA-verified 00_CURRENT_STATE starts at Jake lab; endpoint extraction inconsistency.",
+    "Current saved endpoint question via continuity_lookup returned UNRESOLVED despite current state containing exact endpoint."
+  ],
+  "stats": {
+    "count": 30,
+    "positive": 20,
+    "no_gold": 10,
+    "mean_ms": 2381,
+    "median_ms": 1782,
+    "p95_ms": 4674,
+    "max_ms": 14670,
+    "total_measured_ms": 71434,
+    "response_bytes": 607791,
+    "avg_response_bytes": 20260,
+    "gold_source_document_in_returned_evidence": 12,
+    "no_gold_status_found": 8,
+    "no_gold_status_unresolved": 2
+  },
+  "rows": [
+    {
+      "id": "q01",
+      "ms": 1618,
+      "payload_utf8_bytes": 20211,
+      "status": "EVIDENCE_FOUND",
+      "gold_document_in_evidence": false
+    },
+    {
+      "id": "q02",
+      "ms": 2708,
+      "payload_utf8_bytes": 26500,
+      "status": "EVIDENCE_FOUND",
+      "gold_document_in_evidence": true
+    },
+    {
+      "id": "q03",
+      "ms": 1782,
+      "payload_utf8_bytes": 16761,
+      "status": "EVIDENCE_FOUND",
+      "gold_document_in_evidence": true
+    },
+    {
+      "id": "q04",
+      "ms": 1565,
+      "payload_utf8_bytes": 17716,
+      "status": "EVIDENCE_FOUND",
+      "gold_document_in_evidence": true
+    },
+    {
+      "id": "q05",
+      "ms": 1658,
+      "payload_utf8_bytes": 13247,
+      "status": "EVIDENCE_FOUND",
+      "gold_document_in_evidence": false
+    },
+    {
+      "id": "q06",
+      "ms": 1841,
+      "payload_utf8_bytes": 29152,
+      "status": "EVIDENCE_FOUND",
+      "gold_document_in_evidence": true
+    },
+    {
+      "id": "q07",
+      "ms": 1782,
+      "payload_utf8_bytes": 24590,
+      "status": "EVIDENCE_FOUND",
+      "gold_document_in_evidence": false
+    },
+    {
+      "id": "q08",
+      "ms": 1378,
+      "payload_utf8_bytes": 15423,
+      "status": "EVIDENCE_FOUND",
+      "gold_document_in_evidence": false
+    },
+    {
+      "id": "q09",
+      "ms": 4674,
+      "payload_utf8_bytes": 14590,
+      "status": "EVIDENCE_FOUND",
+      "gold_document_in_evidence": false
+    },
+    {
+      "id": "q10",
+      "ms": 1661,
+      "payload_utf8_bytes": 18531,
+      "status": "EVIDENCE_FOUND",
+      "gold_document_in_evidence": true
+    },
+    {
+      "id": "q11",
+      "ms": 3014,
+      "payload_utf8_bytes": 19021,
+      "status": "EVIDENCE_FOUND",
+      "gold_document_in_evidence": true
+    },
+    {
+      "id": "q12",
+      "ms": 1437,
+      "payload_utf8_bytes": 22411,
+      "status": "EVIDENCE_FOUND",
+      "gold_document_in_evidence": true
+    },
+    {
+      "id": "q13",
+      "ms": 1846,
+      "payload_utf8_bytes": 23534,
+      "status": "EVIDENCE_FOUND",
+      "gold_document_in_evidence": true
+    },
+    {
+      "id": "q14",
+      "ms": 2502,
+      "payload_utf8_bytes": 8854,
+      "status": "EVIDENCE_FOUND",
+      "gold_document_in_evidence": true
+    },
+    {
+      "id": "q15",
+      "ms": 1779,
+      "payload_utf8_bytes": 21129,
+      "status": "EVIDENCE_FOUND",
+      "gold_document_in_evidence": true
+    },
+    {
+      "id": "q16",
+      "ms": 1557,
+      "payload_utf8_bytes": 15384,
+      "status": "EVIDENCE_FOUND",
+      "gold_document_in_evidence": false
+    },
+    {
+      "id": "q17",
+      "ms": 1913,
+      "payload_utf8_bytes": 18143,
+      "status": "EVIDENCE_FOUND",
+      "gold_document_in_evidence": false
+    },
+    {
+      "id": "q18",
+      "ms": 2134,
+      "payload_utf8_bytes": 26376,
+      "status": "EVIDENCE_FOUND",
+      "gold_document_in_evidence": false
+    },
+    {
+      "id": "q19",
+      "ms": 1765,
+      "payload_utf8_bytes": 24221,
+      "status": "EVIDENCE_FOUND",
+      "gold_document_in_evidence": true
+    },
+    {
+      "id": "q20",
+      "ms": 1598,
+      "payload_utf8_bytes": 10612,
+      "status": "EVIDENCE_FOUND",
+      "gold_document_in_evidence": true
+    },
+    {
+      "id": "q21",
+      "ms": 1495,
+      "payload_utf8_bytes": 20902,
+      "status": "EVIDENCE_FOUND",
+      "gold_document_in_evidence": null
+    },
+    {
+      "id": "q22",
+      "ms": 2131,
+      "payload_utf8_bytes": 13568,
+      "status": "UNRESOLVED",
+      "gold_document_in_evidence": null
+    },
+    {
+      "id": "q23",
+      "ms": 14670,
+      "payload_utf8_bytes": 28391,
+      "status": "EVIDENCE_FOUND",
+      "gold_document_in_evidence": null
+    },
+    {
+      "id": "q24",
+      "ms": 2343,
+      "payload_utf8_bytes": 19761,
+      "status": "EVIDENCE_FOUND",
+      "gold_document_in_evidence": null
+    },
+    {
+      "id": "q25",
+      "ms": 1844,
+      "payload_utf8_bytes": 15084,
+      "status": "EVIDENCE_FOUND",
+      "gold_document_in_evidence": null
+    },
+    {
+      "id": "q26",
+      "ms": 2063,
+      "payload_utf8_bytes": 23699,
+      "status": "EVIDENCE_FOUND",
+      "gold_document_in_evidence": null
+    },
+    {
+      "id": "q27",
+      "ms": 1663,
+      "payload_utf8_bytes": 33157,
+      "status": "UNRESOLVED",
+      "gold_document_in_evidence": null
+    },
+    {
+      "id": "q28",
+      "ms": 1805,
+      "payload_utf8_bytes": 25134,
+      "status": "EVIDENCE_FOUND",
+      "gold_document_in_evidence": null
+    },
+    {
+      "id": "q29",
+      "ms": 1496,
+      "payload_utf8_bytes": 20863,
+      "status": "EVIDENCE_FOUND",
+      "gold_document_in_evidence": null
+    },
+    {
+      "id": "q30",
+      "ms": 1712,
+      "payload_utf8_bytes": 20826,
+      "status": "EVIDENCE_FOUND",
+      "gold_document_in_evidence": null
+    }
+  ]
+}
