@@ -1496,3 +1496,39 @@ Location: Phill's study; inside a Desolation privacy dome
 Question: What does persistent Identify against Phill's Divine racial counter-identification skill do to the observer, and what does Phill get back?
 Result: Villy's escalating Identify meets static, pressure and familiar fragments, which turn out to be his own Records passed off as Phill's, and he stops. Phill receives a clean, compartmentalised record set (roughly an unprotected Identify), which he leaves unread. Under the earlier sealed-partition protocol, inside a Desolation dome, Villy inspects it alone: more invasive than he expected, coherent, not complete. Phill then erases it, contents first and then the partition. Phill's explanation: the first Identify sends a 'cognitive virus' back with the result; a second brings it home with fuller data.
 Tags: #identify #counter-identification #records #partition #privacy #villy #phill
+
+## EXP-ASC-0159 — Causal weight of the memorial moment vs Villy's existence
+Start: TX-ASC-20261111-008 canons/ASCENDANT/transcripts/sessions/2026-11-11/TX-ASC-20261111-008/shard-001_messages-0001-0026.md msg 0003 — "((I follow the connections back, tracing the relationship of the memory with the causal records of the stones"
+End:   TX-ASC-20261111-008 canons/ASCENDANT/transcripts/sessions/2026-11-11/TX-ASC-20261111-008/shard-001_messages-0001-0026.md msg 0009 — "Yes, I could do it. You have enough."
+Kind: measurement · Status: done · Who: Phill (measuring), Villy (subject; deliberately non-resisting)
+Location: Villy's memorial garden (two stones), in his Divine Realm
+Question: How heavy is the causal moment tied to Saelira and Aven, and does Villy's existence outweigh the Records owed for their 90 unlived eras?
+Result: The moment's resistance is immense but movable; Phill memorises its depth and feel. Villy's existence is deeply rooted rather than resisting, and outweighs the hypothetical debt with a margin. Some of his Records are structural, though, so paying that way would almost certainly break his Path. Nothing was moved and no Records were consumed.
+Tags: #causality #records #villy #memorial #measurement #saelira #aven
+
+## EXP-ASC-0160 — Counterfactual precognition: [Desolation of Connection] on [Precognative Analysis] plus [The Hunter's Answer]
+Start: TX-ASC-20261111-008 canons/ASCENDANT/transcripts/sessions/2026-11-11/TX-ASC-20261111-008/shard-001_messages-0001-0026.md msg 0011 — "Okay, this is likely going to be unpleasant for me. So I'm going to make a causal save state for myself..."
+End:   TX-ASC-20261111-008 canons/ASCENDANT/transcripts/sessions/2026-11-11/TX-ASC-20261111-008/shard-001_messages-0001-0026.md msg 0021 — "So option 1 destroyed your path utterly."
+Kind: high-risk experiment · Status: done; results recorded; Phill collapsed and was restored · Who: Phill (operator), Villy (holder of the save-state trigger)
+Location: Villy's memorial garden
+Question: Can [Precognative Analysis] be made to examine "what if" branches, with [The Hunter's Answer] finding the best outcome for recovering Saelira and Aven?
+Result: Safeguards: a pre-existing causal save state; an interface giving Villy direct control of it; a recording crystal with a writing thread. Phill severed the skill's single-future restriction and asked his question. **Answer 1:** the raw sacrifice succeeds, but Villy's Path and identity collapse and he no longer recognises them. **Answer 2:** sever death from the ending of identity, divert their true souls into a new continuity before the System resolves them, and connect them to the present; no 90-era debt; Villy anchors without loss; they must consent. The skills tore against each other, his threads failed and he collapsed. Villy triggered the save state at once, restoring him. Both answers are on the crystal, and Phill remembers them. **Villy's rule:** neither skill is to be used this way again until it has been examined.
+Tags: #precognition #transcendence #desolation-of-connection #hunters-answer #save-state #counterfactual #collapse #villy
+
+## EXP-ASC-0161 — The "long-distance call": Saelira and Aven diverted into Phill's soul space
+Start: TX-ASC-20261111-008 canons/ASCENDANT/transcripts/sessions/2026-11-11/TX-ASC-20261111-008/shard-001_messages-0001-0026.md msg 0026 — "*i touch the stones again and reach back"
+End:   TX-ASC-20261111-009 canons/ASCENDANT/transcripts/sessions/2026-11-11/TX-ASC-20261111-009/shard-001_messages-0001-0013.md msg 0001 — "Then perhaps someone had better start at the beginning."
+Kind: causal intervention · Status: working (ongoing at endpoint) · Who: Phill (operator; his authority gives direction), Villy (Records as anchor) · Subjects: Saelira, Aven
+Location: from the memorial stones into Phill's soul space (a conjured sitting room)
+Question: Can the real Saelira and Aven be temporarily taken from an ordinary evening 90 eras ago, without changing history?
+Result: Yes. Both arrive as themselves, mid-activity, with their own memories, will and the brass serpent. It is a temporary diversion into an isolated causal continuity, with their places in history kept. **Owner rule (Phill):** on return they won't remember the conversation until the moment of their deaths. No harm seen. At the endpoint they're still present; their return and the rescue at death haven't happened yet.
+Tags: #causality #soul-space #villy #saelira #aven #temporal #reunion #consent
+
+## EXP-ASC-0162 — Causal thread on Aven's brass serpent
+Start: TX-ASC-20261111-009 canons/ASCENDANT/transcripts/sessions/2026-11-11/TX-ASC-20261111-009/shard-001_messages-0001-0013.md msg 0012 — "*i attach a small causal thread to the snake and then to myself*"
+End:   TX-ASC-20261111-009 canons/ASCENDANT/transcripts/sessions/2026-11-11/TX-ASC-20261111-009/shard-001_messages-0001-0013.md msg 0013 — "Phill's causal thread glimmers faintly against the brass."
+Kind: setup · Status: thread attached; untested until the rescue · Who: Phill; Aven (owner of the serpent)
+Location: Phill's soul space
+Question: Can the serpent travel with Aven into the new continuation?
+Result: Phill attaches a causal thread from the serpent to himself: "Okay, he's coming with you." Whether it works is untested until the actual rescue. Note: Villy kept a serpent for 90 eras (callback 191); how the two relate is not discussed.
+Tags: #causality #aven #brass-serpent #setup #untested

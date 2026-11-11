@@ -164,5 +164,9 @@
 | EXP-ASC-0156 | Restricted-avatar simulation produces a Transcendence: [The Unborrowed Principle] and the Unfinished Token (reported, simulation only) | prior simulation series (reported) | simulation only; Phill is attempting a real recreation | Phill (researcher) | TX-ASC-20261110-010 #0011 |
 | EXP-ASC-0157 | Identify returns no result (Shroud loop) | demonstration | completed | Phill (target); Villy, Jake Thayne, Viridia (identifiers) | TX-ASC-20261110-011 #0007 |
 | EXP-ASC-0158 | [The Abyss That Remembers You] tested on Villy; sealed-partition audit and erasure | experiment | completed (the collector's persistence in Villy is unanswered) | Villy (volunteer observer), Phill | TX-ASC-20261110-011 #0009 |
+| EXP-ASC-0159 | Causal weight of the memorial moment vs Villy's existence | measurement | done | Phill (measuring), Villy (subject; deliberately non-resisting) | TX-ASC-20261111-008 #0003 |
+| EXP-ASC-0160 | Counterfactual precognition: [Desolation of Connection] on [Precognative Analysis] plus [The Hunter's Answer] | high-risk experiment | done; results recorded; Phill collapsed and was restored | Phill (operator), Villy (holder of the save-state trigger) | TX-ASC-20261111-008 #0011 |
+| EXP-ASC-0161 | The "long-distance call": Saelira and Aven diverted into Phill's soul space | causal intervention | working (ongoing at endpoint) | Phill (operator; his authority gives direction), Villy (Records as anchor) | TX-ASC-20261111-008 #0026 |
+| EXP-ASC-0162 | Causal thread on Aven's brass serpent | setup | thread attached; untested until the rescue | Phill; Aven (owner of the serpent) | TX-ASC-20261111-009 #0012 |
 
-158 entries.
+162 entries.

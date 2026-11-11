@@ -1769,3 +1769,24 @@ Sources: `TX-ASC-20261108-001`–`-006` (owner export, 551 msgs; callbacks 163�
   - He shares his family's story with very few people, and wanted Phill to hear it as Villy, not the Malefic Viper.
   - The playful side of him shows with Phill and Jake.
 - **How Saelira and Aven were lost is not established.** Don't invent it.
+
+## 11 November — the rescue offer, Saelira and Aven met (ALT-SYNC-20261111-109; sources `TX-ASC-20261111-005`–`-009` ("Branch · The talk"), callbacks 192–194)
+- **Saelira** (met in person, in Phill's soul space): sharp, gently steely, analytical ("I have several questions"), teasing ("a conceptual paperweight"), protective of Aven. She calls Villy **"Vilas"**.
+  - **Her requirements:** to stay herself, privacy, her own work and space, Aven's freedom to grow, and the choice remaining hers at the moment itself. She refuses pre-emptive memory alteration.
+  - She asks what the rescue costs Phill. She wants to meet Mira.
+- **Aven (they/them):** curious and direct ("That's new"; "Father's in trouble"). They wanted two of themselves to get more done. Excited by new materials, magic and labs; they decided first ("But Father's there").
+  - **The brass serpent:** interlocking brass scales, green crystal eyes, a squeak Aven never solved, and notes such as "ARE YOU SUPERVISING FATHER?".
+  - Aven wants it to talk; Phill will teach them (Saelira allows teaching, not doing it for them).
+- **Villy:**
+  - Now admits he is enjoying life again.
+  - Has contemplated sacrificing himself for them (Saelira is displeased).
+  - Knows how they died; refuses to choose while grieving at their graves; insists Phill's life is not traded.
+  - **Stories:** the irrigation-system bollocking; Aven's sign "FATHER MAY WATER. FATHER MAY NOT IMPROVE."; Saelira's list "Things Vilas Is No Longer Permitted to Improve" (17, or 18).
+  - Brings very few people to the memorials.
+- **Tonken (Nature's Attendant):** Saelira's father; alive; visits the memorials, sometimes with Villy, often without talking.
+- **Mira (Phill's memories, owner-directed):**
+  - the copper-striped-burrower relocation incident ("Do not improve the fucking tea");
+  - the journal re-indexing (she kept his system; he's barred from her books unsupervised);
+  - her flowchart **"IS WHAT PHILL WANTS TO DO ACTUALLY 'HELPFUL'?"**, which Phill carries;
+  - the baking flowchart in her kitchen, with her amendment ("ask the other first"). She follows it, but the eggs were "unreasonable".
+- **Phill:** told Villy that losing his emotions once hurt more than feeling them (Villy won't pry). Has lived in "the pantheon" for years.

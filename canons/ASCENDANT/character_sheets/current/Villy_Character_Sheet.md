@@ -89,3 +89,6 @@ Phill discarded the first generated Villy arrival; the corrected replay controls
 
 ## Family — ALT-SYNC-20261111-108 (sources `TX-ASC-20261111-001` (CAP 000116) and `TX-ASC-20261111-002`–`-004`, callback 191)
 - **Late wife Saelira** (Tonken's daughter; a field researcher in adaptation) and **late child Aven** (they/them). Two stones stand in his realm (one of Records; one reading "Hope"). He keeps Aven's squeaky brass serpent. He told Phill privately; the circumstances of the loss remain untold. Full record: `01_Character_Bible.md` (11 November).
+
+## 11 November — the rescue offer (ALT-SYNC-20261111-109; sources `TX-ASC-20261111-005`–`-009` ("Branch · The talk"), callbacks 192–194)
+- Took Phill to his memorial garden. Phill found Saelira and Aven through it, then measured and tested the costs; Villy held the save-state trigger and restored Phill when he collapsed. Reunited with Saelira and Aven, for now, in Phill's soul space; both chose to come. The rescue at their deaths (Option 2: Villy anchors without loss) is pending. He knows how they died and will tell Phill privately. Agreed a no-abilities cooking contest with Phill. Has admitted he is enjoying life again.

@@ -9,10 +9,10 @@
 ## Ledger Metadata
 - Branch ID: `ASCENDANT` (legacy ID: `ALT`)
 - Parent fork: ROOT (legacy `MAIN`) at `CP-20261002-004 / SYNC-20261002-003`
-- Last checkpoint ID: `ALT-CP-20261111-045`
+- Last checkpoint ID: `ALT-CP-20261111-046`
 - Last successful **complete** safe-canon sync ID: `ALT-SYNC-20261022-033`
-- Latest sync attempt: `ALT-SYNC-20261111-108` (`PARTIAL — CAP 000116 and "The talk" export indexed; new facts merged; older provenance/coverage remain unresolved`)
-- Next checkpoint sequence: `046`
+- Latest sync attempt: `ALT-SYNC-20261111-109` (`PARTIAL — "Branch · The talk" indexed; new facts merged; older provenance/coverage remain unresolved`)
+- Next checkpoint sequence: `047`
 - Pending/PARTIAL ASCENDANT checkpoints: `1` (`ALT-CP-20261031-031`)
 - Pending named coverage-repair items tracked here: `10`
 - Pending named coverage repairs: `ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVERAGE-REPAIR-20261007-002`, `ALT-COVERAGE-REPAIR-20261011-005`, `ALT-COVERAGE-REPAIR-20261018-010`, `ALT-COVERAGE-REPAIR-20261018-011`, `ALT-COVERAGE-REPAIR-20261018-012`, `ALT-COVERAGE-REPAIR-20261019-013`, `ALT-COVERAGE-REPAIR-20261019-014`, `ALT-COVERAGE-REPAIR-20261021-015`, `ALT-COVERAGE-REPAIR-20261022-016`.
@@ -188,4 +188,20 @@ Archived verbatim in `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-202
 ## ALT-SYNC-20261111-108 — CAP 000116 and "The talk"
 **Status:** PARTIAL (all safe known facts merged; older items remain).
 **Targets updated:** `00_CURRENT_STATE.md`, `01`, `03`, `04`, `05`, `08`, `09`, the Villy and Mira current sheets, `reference/Phill_Private_Library_and_Research_Facility.md`, callback `191`, and `transcripts/packages.yaml` (`TX-ASC-20261111-001`–`-004` done).
+**Still open:** `GAP-ASC-20261103-001`, older coverage repairs, `ALT-CP-20261031-031` provenance, the currentization bonus question, Jake's title. Semantic-index backlog: zero.
+
+## ALT-INDEX-20261111-014 — The offer, the memorial stones, and Saelira and Aven in the soul space
+**Status:** MERGED by `ALT-SYNC-20261111-109`.
+**Sources:** `TX-ASC-20261111-005`–`-009` (callbacks 192–194). `-005` 0001–0035 = callback 191 (not re-indexed); `-005` 0003/0005/0008 are strays; some replies were lost in the export. No fights. Experiments `EXP-ASC-0159`–`0162`.
+- [family/lore] Saelira and Aven met; both chose to come; the rescue (Option 2) is pending; Villy knows how they died (private); Tonken is alive.
+- [mechanics] Causal tracing and weights; Options 1 and 2; temporary diversion; counterfactual precognition (collapse and save-state restore; on hold).
+- [memories] Owner-directed Mira scenes (burrowers, journals, two flowcharts, baking); Villy's irrigation story.
+- [plans] The cooking contest and hunt-and-cook outing; a Villy flowchart.
+
+## ALT-CP-20261111-046 — Phill's soul space: Saelira and Aven choose
+**Status:** MERGED by `ALT-SYNC-20261111-109`. Endpoint: `TX-ASC-20261111-009` msg 0013 (Saelira: "What irrigation system?").
+
+## ALT-SYNC-20261111-109 — "Branch · The talk"
+**Status:** PARTIAL (all safe known facts merged; older items remain).
+**Targets updated:** `00_CURRENT_STATE.md`, `01`, `03`, `04`, `05`, `07b`, `08`, `09`, `reference/Mira_Baking_Incidents_and_Domestic_Kitchen_Callbacks.md`, the Villy, Phill and Mira current sheets, callbacks `192`–`194`, repo `reference/EXPERIMENT_INDEX.md` (and the list), and `transcripts/packages.yaml` (`TX-ASC-20261111-005`–`-009` done).
 **Still open:** `GAP-ASC-20261103-001`, older coverage repairs, `ALT-CP-20261031-031` provenance, the currentization bonus question, Jake's title. Semantic-index backlog: zero.

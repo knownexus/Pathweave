@@ -1253,6 +1253,31 @@ packages:
     date: 2026-11-11
     manifest: transcripts/sessions/2026-11-11/TX-ASC-20261111-004/manifest.yaml
     semantic_index: done
+  - order: 254
+    id: TX-ASC-20261111-005
+    date: 2026-11-11
+    manifest: transcripts/sessions/2026-11-11/TX-ASC-20261111-005/manifest.yaml
+    semantic_index: done
+  - order: 255
+    id: TX-ASC-20261111-006
+    date: 2026-11-11
+    manifest: transcripts/sessions/2026-11-11/TX-ASC-20261111-006/manifest.yaml
+    semantic_index: done
+  - order: 256
+    id: TX-ASC-20261111-007
+    date: 2026-11-11
+    manifest: transcripts/sessions/2026-11-11/TX-ASC-20261111-007/manifest.yaml
+    semantic_index: done
+  - order: 257
+    id: TX-ASC-20261111-008
+    date: 2026-11-11
+    manifest: transcripts/sessions/2026-11-11/TX-ASC-20261111-008/manifest.yaml
+    semantic_index: done
+  - order: 258
+    id: TX-ASC-20261111-009
+    date: 2026-11-11
+    manifest: transcripts/sessions/2026-11-11/TX-ASC-20261111-009/manifest.yaml
+    semantic_index: done
 active_spool:
   id: TX-ASC-LIVE-001
   path: canons/ASCENDANT/transcript_archive/live_spools/12_LIVE_RAW_TRANSCRIPT_PART17.md

@@ -41,3 +41,12 @@ Mira protests the "bomb" framing, but acknowledges there was flour everywhere, t
 ## Search aliases
 
 `Mira baking`; `Mira kitchen disaster`; `flour attacked her`; `unreasonable eggs`; `hostile flour`; `ghost after hunting`; `bomb in the kitchen`; `Mira lava cake`; `ordinary cake recipe`; `cake mix sink`; `cake batter washed`; `sourdough massacre`; `yeasty starters`; `Jerry Michel Geoffrey`; `Geoffrey Osmund Omberton III`; `GOO 3`; `Mira baking assistant`; `cleaned bowl`; `domestic forgiveness`.
+
+## Owner-requested full scenes — ALT-SYNC-20261111-109 (`TX-ASC-20261111-006` 0022 → `TX-ASC-20261111-007` 0001–0002, callback 192)
+At the owner's request, the incidents above were played out as Phill's memories for Villy. These scenes are canon detail; they supersede the precision guards only to this extent:
+- **Flour and eggs:** a floured kitchen and a white handprint on the ceiling; three eggs that "misbehaved"; results "edible… probably". Mira still insists **the eggs were being unreasonable**.
+- **Lava cake:** an ordinary chocolate-cake recipe pulled about fifteen minutes early ("residual heat would finish the process").
+- **Washed batter:** while cleaning as she helped, she washed a full bowl of cake mix; Phill kissed her forehead and started again.
+- **Sourdough:** three vessels on the shelf, **Jerry, Michel and Geoffrey Osmund Omberton the Third**, about eight years of refinement. She cleaned them because they "smelled wrong". The written process survived; the living line did not.
+- **The baking flowchart:** "IS WHAT MIRA WANTS TO DO IN THE KITCHEN SAFE FOR THE BAKING PROCESS?" Its boxes cover asking before washing, not washing yeasty jars, following the recipe time, hostile flour ("Request backup") and leaving things he'll need. Footer: "Assistance is appreciated. Premature sanitation is not." **Mira's amendment:** "IF EITHER OF US THINKS WE HAVE FOUND A CLEVER EXCEPTION, ASK THE OTHER FIRST." It is pinned by the worktop, and she follows it.
+- **Companion chart (hers, for him):** "IS WHAT PHILL WANTS TO DO ACTUALLY 'HELPFUL'?" (callback 192).

@@ -187,3 +187,6 @@ Apply the current Character Bible and Relationship Map identity/relationship loc
 - Showed the Legacies; Blue is the only Profession candidate (she doesn't know).
 - Disclosed how he dealt with his Transcendence costs. Wants [The Unborrowed Principle].
 - **Now:** alone with Villy in a Desolation dome; Villy has asked for the private talk.
+
+## 11 November — the rescue offer (ALT-SYNC-20261111-109; sources `TX-ASC-20261111-005`–`-009` ("Branch · The talk"), callbacks 192–194)
+- Found and measured Saelira and Aven's causal states; ran the counterfactual precognition (it collapsed him, and Villy restored him via the save state; the skills are on hold for review). Arranged the soul-space reunion, explained Option 2, threaded Aven's serpent, and promised to teach Aven. Carries Mira's "helpful" flowchart.

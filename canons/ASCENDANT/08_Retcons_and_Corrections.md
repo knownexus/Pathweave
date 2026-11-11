@@ -524,3 +524,9 @@ Portrayal corrections the owner issued in play; the corrected version is control
 - **Stray, not story:** `TX-ASC-20261111-004` msgs 0012–0014 repeat earlier user turns from `TX-ASC-20261110-011` (the dome, the thread, erasing the partition), and 0015 repeats `TX-ASC-20261111-001` 0005. The export notes that only the displayed branch is captured.
 - **Owner OOC `TX-ASC-20261111-001` 0006:** Villy's family is based on *Primal Hunter* lore, and new details may be created. The names **Saelira** and **Aven**, Saelira's parentage (Tonken), and the stories told are therefore ASCENDANT canon.
 - **Owner-directed backstory `TX-ASC-20261111-004` 0001:** the bucket-of-water memory and the six years of dating before Phill noticed are canon history.
+
+## Rulings — ALT-SYNC-20261111-109 (sources `TX-ASC-20261111-005`–`-009` ("Branch · The talk"), callbacks 192–194)
+- **Overlap:** "Branch · The talk" `-005` 0001–0035 = "The talk" and CAP 000116 (index once). **Stray, not story:** `-005` 0003 (= `TX-ASC-20261109-015` 0076) and 0005/0008 (= the owner naming rulings). Some assistant replies were lost in the export (callback 192); don't reconstruct them.
+- **Owner-directed memories accepted as canon:** the burrower relocation incident; the journal re-indexing; Mira's "helpful" flowchart; and the fleshed-out baking scenes and baking flowchart (`TX-ASC-20261111-006` 0022, `-007` 0001). These **expand** `REF-ASC-MIRA-BAKING-001` (2026-10-18 retelling); its earlier "don't invent step-by-step failures" guard is superseded only by these owner-requested scenes. Don't add more.
+- **The rescue rules (Phill, in character):** no copies; their Paths and Records are untouched; they'll remember their deaths; the memory is withheld until then; the choice stays free; it can't be done for others.
+- **Villy's ruling:** don't reuse the counterfactual precognition until it has been examined.

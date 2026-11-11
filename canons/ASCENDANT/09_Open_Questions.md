@@ -275,3 +275,10 @@ Like Section 2, this is **not a question Phill can answer**. It is a documented 
 - How were Saelira and Aven lost? (Villy hasn't said; don't invent it.)
 - What, if anything specific, does Villy want to talk about next?
 - Does the "Hope" stone have mechanics or meaning beyond memory?
+
+## Open questions — ALT-SYNC-20261111-109 (sources `TX-ASC-20261111-005`–`-009` ("Branch · The talk"), callbacks 192–194)
+- How did Saelira and Aven die? (Villy knows; it's private; don't invent it.)
+- Will the rescue work at the moment of death, and will both still accept then?
+- What did Villy say about Tonken? (The reply is missing from the export.)
+- Can [Precognative Analysis] be safely extended to "what ifs"?
+- Does the threaded serpent arrive with Aven? (Villy also kept a serpent for 90 eras; how the two relate isn't discussed.)

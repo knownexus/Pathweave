@@ -70,3 +70,6 @@ Natural, informal, dry/playful, affectionate without automatic agreement. She ha
 
 ## Origin story — ALT-SYNC-20261111-108 (sources `TX-ASC-20261111-001` (CAP 000116) and `TX-ASC-20261111-002`–`-004`, callback 191)
 - Lived with Phill in her house for six years before he realised they were dating. After a hunt she threw a bucket of water over him, then asked "When are you moving into my room?"; he moved in the next day. Villy has now seen the memory and likes her.
+
+## Phill's memories shown to Villy — ALT-SYNC-20261111-109 (sources `TX-ASC-20261111-005`–`-009` ("Branch · The talk"), callbacks 192–194)
+- The burrower relocation incident (nine months of work; "Do not improve the fucking tea"); kept Phill's journal system but barred him from her books unsupervised; wrote the "helpful" flowchart; follows the baking flowchart with her own amendment; the eggs were unreasonable. Villy and Saelira both want to meet her.
