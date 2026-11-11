@@ -74,6 +74,7 @@ jobs:
           python control/tools/test_validate_umbra_remaining_triage.py
           python control/tools/test_validate_mixed_owner_units.py
           python control/tools/test_validate_main_delta_overlay.py
+          python control/tools/test_route_newer_main_append_units.py
       - name: Validate transcript source hygiene
         if: ${{ !cancelled() }}
         shell: bash

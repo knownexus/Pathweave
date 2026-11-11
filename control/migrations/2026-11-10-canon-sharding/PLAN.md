@@ -136,3 +136,11 @@ At observed live `main` SHA `15ee59d84228d381ba65e796758bf12a8d0b0df3`, 11 commi
 Four small delta parts (16,848 exact new characters total) can be concatenated with the original unchanged numbered files to reproduce *exactly* each observed new Git blob SHA. [Source manifest](main_delta_overlay/manifest.json) and [154-path drift inventory](main_delta_overlay/changed_files.json) are checked by `control/tools/validate_main_delta_overlay.py` and CI corruption tests.
 
 **Not an authority cutover or complete rebase.** Phill's stat sheet, current state, and live ledger have nonappend edits; the mechanics reference and numerous other canon/mirror and transcript records also changed. Their fact/knowledge/precedence review remains outstanding, especially latest PENDING/PARTIAL entries. The overlay is frozen to one observed main SHA: later main changes must be checked again before merging. The active manifest and startup/sync router are not changed.
+
+## Phase 3c — small source-exact newer-main review units
+
+The observed `15ee59d8` append overlay now has a **generated, validated 70-unit literal review route**, spanning 11 new headings in 01/03/10. It is computed from the existing hash-pinned four physical delta parts (no duplicated source and no new authority files). Units split only on unindented root bullets, with exact Unicode offsets, original file paths and part-local offsets. All heading/prefix material is retained; cross-part units are tracked without losing characters. This adds an efficient route for inspecting particular new facts before reconciliation.
+
+The CLI `control/tools/route_newer_main_append_units.py` supports `validate`, `stats`, and `find <literal> [--domain ...]`. Tests enforce exact coverage, blocked activation, cross-part routing and fail-closed source tampering. **No inferred subject, status, relationship, or private knowledge is promoted**; literal labels are not owner assignments.
+
+**Next review gate:** reconcile the 70 units by domain against then-current stat sheets, PENDING ledger, Character Bible and Relationship Map; prioritize the internally edited state/ledger/stats/mechanics and verify newer main hasn't advanced before any authority cutover. Benchmark actual GitHub call count and context tokens against the existing targeted line-range fast path, rather than equating smaller files with guaranteed savings.

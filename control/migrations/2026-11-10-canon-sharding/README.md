@@ -37,3 +37,16 @@ Validation: `python3 control/tools/validate_canon_shard_previews.py validate` pl
 ## Newer-main append-only source overlay
 
 [Four exact delta shards and versioned 154-path drift inventory](main_delta_overlay/README.md), pinned to the observed newer main revision. Reconstructs appended source text but does **not** reconcile stat, state, ledger or activate authority.
+
+## Pinned newer-main review units (Phase 3c)
+
+The [read-only newer-main append-unit router](../../../tools/route_newer_main_append_units.py) derives **70 exact, contiguous review units** from the 11 newly appended headings (three domains; 16,848 Unicode code points) already protected by `main_delta_overlay/manifest.json`. It adds no new source copies and introduces no active authority. Root-level bullets are simple text boundaries; labels are literal syntax, not identity, ownership, consent or knowledge claims. The prefix/header material is also routed, including text spanning two physical preview parts.
+
+```bash
+python3 control/tools/route_newer_main_append_units.py validate
+python3 control/tools/route_newer_main_append_units.py stats
+python3 control/tools/route_newer_main_append_units.py find "Uncle Jake" --domain relationship_map
+python3 control/tools/test_route_newer_main_append_units.py
+```
+
+Each result carries its original numbered-source Unicode offsets, precise smaller-part offsets and a `preview_only`/reconciliation-required gate. Literal hits can include historical or superseded facts; live `main`, current state, higher authority and PENDING ledger still govern every story use. This routing step does **not** resolve the nonappend stat, state, ledger or mechanics blockers, and is not a freshness check for future `main` changes.
