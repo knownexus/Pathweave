@@ -74,3 +74,9 @@ Run `python3 control/tools/validate_nonappend_delta_preview.py validate` and the
 [Measured 129-route comparison](RETRIEVAL_BENCHMARK_2026-11-11.md): **39,879 bytes** via known exact line ranges versus **894,242 bytes** from entire preview parts/patches (**22.42×** as much preview data), or **23,361,990 bytes** from naive whole-file reads. Targeted ranges were smaller for all 129 units; 129 modeled range calls versus 130 preview-file calls, before any route discovery cost. These are historical source-payload measurements at pinned `15ee59d8`, **not** API pricing, latency, tokenization or production correctness.
 
 **NO-GO for a physical authority shard cutover solely to save retrieval payload.** Keep the existing authoritative numbered files and prioritize version-pinned indexes to exact source lines. The semantic review queue stays OPEN, and active cutover remains blocked.
+
+## Phase 4a — pinned canon-heading line locator (preview only)
+
+[Source-locator documentation and workflow](source_locator_preview/README.md): **707 literal Markdown headings** from the seven byte-reconstructed numbered canon files, held in seven compact per-domain indexes (**44,874 UTF-8 bytes** total, versus **928,396** in their full observed sources). Routes provide exact heading lines, bounded initial read ranges, verified Git source blob SHAs, and `main` commit pins.
+
+`python3 control/tools/route_canon_heading_locator.py validate` tests source reconstruction and all heading/parent/section boundaries. `find` and `route` **require an independently checked current main SHA matching the pinned observed revision** and fail closed on drift. Heading matches are lexical only; absence of a heading cannot prove a fact, a relationship, knowledge, or a mechanic is absent. Do not use this preview as an active router or alter canon. Callback and source-provenance indexes retain their existing roles.

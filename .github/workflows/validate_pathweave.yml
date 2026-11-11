@@ -78,6 +78,10 @@ jobs:
           python control/tools/test_validate_nonappend_delta_preview.py
           python control/tools/test_validate_nonappend_review_queue.py
           python control/tools/test_benchmark_canon_retrieval_payload.py
+          python control/tools/test_route_canon_heading_locator.py
+      - name: Validate pinned numbered-canon heading locators
+        if: ${{ !cancelled() }}
+        run: python control/tools/route_canon_heading_locator.py stats
       - name: Report pinned route-known retrieval payload benchmark
         if: ${{ !cancelled() }}
         run: python control/tools/benchmark_canon_retrieval_payload.py

@@ -1,0 +1,110 @@
+{
+  "schema": 1,
+  "kind": "CANON_HEADING_SOURCE_LOCATOR_PREVIEW",
+  "authority_mode": "preview_only",
+  "observed_main_sha": "15ee59d84228d381ba65e796758bf12a8d0b0df3",
+  "canonical_ref": "main",
+  "canon": "ASCENDANT",
+  "cutover_status": "BLOCKED",
+  "search_scope": "literal_heading_substring_only",
+  "head_lines_per_initial_read": 12,
+  "limitations": [
+    "Historical snapshot only. Caller must independently verify current live main SHA and refuse a mismatch.",
+    "Heading substrings are lexical routes, not topic coverage, character identity or knowledge proof.",
+    "Header body may contain superseded facts; re-check authoritative current state, stats, PENDING ledger and knowledge boundaries before story use.",
+    "Callback/transcript routes and uncovered numbered files must use existing runtime routing. No active authority was altered."
+  ],
+  "sources": [
+    {
+      "domain": "current_state",
+      "source_path": "canons/ASCENDANT/00_CURRENT_STATE.md",
+      "source_blob_sha": "60db204d827b9861785136a958e18ac60c2eda77",
+      "source_line_count": 93,
+      "source_utf8_bytes": 15093,
+      "index_path": "control/migrations/2026-11-10-canon-sharding/source_locator_preview/indexes/current_state.json",
+      "index_blob_sha": "b9394c9ce5d4ee011e942d34ff992e70d2f698a9",
+      "index_utf8_bytes": 815,
+      "heading_count": 9,
+      "authority_mode": "preview_only",
+      "can_activate_without_review": false
+    },
+    {
+      "domain": "character_bible",
+      "source_path": "canons/ASCENDANT/01_Character_Bible.md",
+      "source_blob_sha": "dddf70abee722651fa6b781c3c7144c3216bb624",
+      "source_line_count": 1814,
+      "source_utf8_bytes": 313977,
+      "index_path": "control/migrations/2026-11-10-canon-sharding/source_locator_preview/indexes/character_bible.json",
+      "index_blob_sha": "331fc450b2c57ef7e980df99485d3b6bcb2c9f44",
+      "index_utf8_bytes": 15450,
+      "heading_count": 296,
+      "authority_mode": "preview_only",
+      "can_activate_without_review": false
+    },
+    {
+      "domain": "phill_stats",
+      "source_path": "canons/ASCENDANT/02_Phill_Stat_Sheet.md",
+      "source_blob_sha": "f06a4731fb674225e5a5e263329c405a09305149",
+      "source_line_count": 783,
+      "source_utf8_bytes": 118736,
+      "index_path": "control/migrations/2026-11-10-canon-sharding/source_locator_preview/indexes/phill_stats.json",
+      "index_blob_sha": "16d1b90f32b3eb163191195d5344244584c3c503",
+      "index_utf8_bytes": 5791,
+      "heading_count": 86,
+      "authority_mode": "preview_only",
+      "can_activate_without_review": false
+    },
+    {
+      "domain": "relationship_map",
+      "source_path": "canons/ASCENDANT/03_Relationship_Map.md",
+      "source_blob_sha": "98811adbec62f96d3dd48f37408e7183205bb2c0",
+      "source_line_count": 1084,
+      "source_utf8_bytes": 205435,
+      "index_path": "control/migrations/2026-11-10-canon-sharding/source_locator_preview/indexes/relationship_map.json",
+      "index_blob_sha": "f78794d5814760fd27707e4388af92fe46466c01",
+      "index_utf8_bytes": 9789,
+      "heading_count": 150,
+      "authority_mode": "preview_only",
+      "can_activate_without_review": false
+    },
+    {
+      "domain": "mechanics_reference",
+      "source_path": "canons/ASCENDANT/07b_Mechanics_Reference.md",
+      "source_blob_sha": "49a6d88b45d90d38ed5c0c610d35d4a361a9b99d",
+      "source_line_count": 997,
+      "source_utf8_bytes": 176929,
+      "index_path": "control/migrations/2026-11-10-canon-sharding/source_locator_preview/indexes/mechanics_reference.json",
+      "index_blob_sha": "1c8393815d67079a4544723e190554ed1d96dc35",
+      "index_utf8_bytes": 7984,
+      "heading_count": 105,
+      "authority_mode": "preview_only",
+      "can_activate_without_review": false
+    },
+    {
+      "domain": "world_glossary",
+      "source_path": "canons/ASCENDANT/10_World_Glossary.md",
+      "source_blob_sha": "32ae67b9465488fe6f700b27c200d14fe57669d1",
+      "source_line_count": 626,
+      "source_utf8_bytes": 84571,
+      "index_path": "control/migrations/2026-11-10-canon-sharding/source_locator_preview/indexes/world_glossary.json",
+      "index_blob_sha": "54015f0ce032e948781666ab49c1c82f28ae8f3a",
+      "index_utf8_bytes": 2668,
+      "heading_count": 36,
+      "authority_mode": "preview_only",
+      "can_activate_without_review": false
+    },
+    {
+      "domain": "live_ledger",
+      "source_path": "canons/ASCENDANT/11_LIVE_SESSION_LEDGER.md",
+      "source_blob_sha": "b79432ced10ea78d482d639c5e41ba9a8633ef5a",
+      "source_line_count": 143,
+      "source_utf8_bytes": 13655,
+      "index_path": "control/migrations/2026-11-10-canon-sharding/source_locator_preview/indexes/live_ledger.json",
+      "index_blob_sha": "a8c1f2d928a276832637c42bbe55d49eda9068d0",
+      "index_utf8_bytes": 2377,
+      "heading_count": 25,
+      "authority_mode": "preview_only",
+      "can_activate_without_review": false
+    }
+  ]
+}
