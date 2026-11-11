@@ -282,3 +282,11 @@ Like Section 2, this is **not a question Phill can answer**. It is a documented 
 - What did Villy say about Tonken? (The reply is missing from the export.)
 - Can [Precognative Analysis] be safely extended to "what ifs"?
 - Does the threaded serpent arrive with Aven? (Villy also kept a serpent for 90 eras; how the two relate isn't discussed.)
+
+## Open questions — ALT-SYNC-20261111-110 (sources `TX-ASC-20261111-010`–`-029` ("Branch · The talk", 225 msgs), callbacks 195–197)
+- ~~Will the rescue work at the moment of death, and will both accept?~~ **Answered:** yes, and both said yes.
+- What killed Saelira and Aven? (Not established; don't invent it.)
+- How will Tonken take the news, and when will Saelira see him?
+- Who else will be told, and how will the wider world react (Villy's enemies)?
+- Is Aven's serpent actually choosing?
+- What will the terms of Saelira's research role be?

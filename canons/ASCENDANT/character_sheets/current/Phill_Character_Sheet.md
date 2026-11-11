@@ -190,3 +190,6 @@ Apply the current Character Bible and Relationship Map identity/relationship loc
 
 ## 11 November — the rescue offer (ALT-SYNC-20261111-109; sources `TX-ASC-20261111-005`–`-009` ("Branch · The talk"), callbacks 192–194)
 - Found and measured Saelira and Aven's causal states; ran the counterfactual precognition (it collapsed him, and Villy restored him via the save state; the skills are on hold for review). Arranged the soul-space reunion, explained Option 2, threaded Aven's serpent, and promised to teach Aven. Carries Mira's "helpful" flowchart.
+
+## 11 November — the rescue (ALT-SYNC-20261111-110; sources `TX-ASC-20261111-010`–`-029` ("Branch · The talk", 225 msgs), callbacks 195–197)
+- Performed the rescue of Saelira and Aven (pain severed first; [The Hunter's Answer]; both said yes). **Uncle Phill** to Aven; keeps her wooden fox. Hosts the family in his second guest suite; offered Saelira a funded independent research role and showed her Filo and the second botany lab. Vex has two amber-brown eyes.

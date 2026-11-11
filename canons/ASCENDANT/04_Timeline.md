@@ -1862,3 +1862,8 @@ Continuing from CP039 (sources: `TX-ASC-20261108-001`–`-006` (owner export, 55
 - **Phill's study (the dome):** Villy says he is enjoying life again. Improvement confessions (Villy's irrigation; Phill's burrowers and journals; Mira's flowcharts and baking memories). A cooking contest is agreed. Phill: "What if I could make that happen?"
 - **Villy's memorial garden:** Phill traces Saelira and Aven, measures the costs, and runs the counterfactual precognition; he collapses and Villy restores him. Option 2 is found.
 - **Phill's soul space:** Saelira and Aven are diverted from an ordinary evening 90 eras ago and told the truth. Both choose to come (the final choice comes at the moment of death). The serpent is threaded. Endpoint: "What irrigation system?"
+
+## 11 November: the rescue of Saelira and Aven — ALT-SYNC-20261111-110 / ALT-CP-20261111-047 (sources `TX-ASC-20261111-010`–`-029` ("Branch · The talk", 225 msgs), callbacks 195–197)
+- In the soul space, Villy tells Phill privately how they died; the pain is to be spared. Several days pass for the family at 150:1 (the workshop, the serpent, the drawings, the house model). The rules of the choice are set. Fox play. Uncle Phill. Saelira and Aven return to their evening.
+- Phill severs the pain (`EXP-ASC-0163`). In Villy's realm, **the rescue: both say yes** (`EXP-ASC-0164`). They arrive healthy, with their memories; the serpent comes too.
+- Pancakes in Phill's second guest suite (Aven confirmed as a girl, 10); the library and Eve; the botany labs; Saelira sees Filo and accepts a research role; the second botany lab; the lotus; the family garden. Endpoint: Phill and Eve leave them to it.

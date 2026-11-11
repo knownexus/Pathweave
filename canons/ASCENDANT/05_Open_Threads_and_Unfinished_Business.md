@@ -999,3 +999,15 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 - **Cooking contest (AGREED, not held):** Phill and Villy, no abilities; Mira supervises; Viridia judges; Jake on "no improving" duty; they eat what they make. Also a hunt-and-cook outing for the three of them.
 - **A Villy flowchart:** Phill may set Mira and Viridia to design one. Villy wants a copy of Mira's "helpful" chart.
 - Still waiting outside the dome: Jake, Viridia and Eve (Villy lowered the dome when they left for the memorials).
+
+## Open and closed matters — ALT-SYNC-20261111-110 (sources `TX-ASC-20261111-010`–`-029` ("Branch · The talk", 225 msgs), callbacks 195–197)
+- ~~**The rescue of Saelira and Aven**~~ **Done (success):** both chose yes and are alive (`EXP-ASC-0164`).
+- **Tonken (OPEN):** Villy is to contact him privately; Saelira decides when to meet. Aven wants to show him her serpent.
+- **Who knows (OPEN):** only Phill, Villy, Eve and the family know of the rescue so far. Jake was told "doing a thing with Villy" and is reassuring the others. No public announcement without the family's say. Villy: "My name carries enemies"; they're protected meanwhile.
+- **Introductions wanted:** Mira and Art (Saelira, Aven), Jake and Sylphie (Aven: the butterfly maze and fox-versus-butterfly contest, with Jake's agreement), the Coalition, the Wyrmgod (Villy).
+- **Saelira's research role (OPEN):** familiarisation first; pay, funding, programme, publication and attribution to be agreed; she reads the Filo notes with Villy; she has the seed-taking right in the second botany lab (viable seeds only, for a private garden; starting with the Rainbells); she'll look at the Umbral Lotus data after resting.
+- **Aven (OPEN):** fox transformation lessons from Phill (after settling and discussion); making the serpent talk; an interview with a shadow; reading *The Persistence of Self*; Coalition membership.
+- **Death memories:** both keeping them for now; either may ask Phill to remove them later.
+- **Things to return:** the model house is with the family; Phill still has the "MY FAMILY. AGAIN." drawing in safekeeping, and the wooden fox is his.
+- **Villy's grief memories:** Phill's offer to fade them was declined for now.
+- **Dinner:** the no-abilities cooking contest now includes Saelira as a guest.

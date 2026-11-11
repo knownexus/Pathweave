@@ -1532,3 +1532,39 @@ Location: Phill's soul space
 Question: Can the serpent travel with Aven into the new continuation?
 Result: Phill attaches a causal thread from the serpent to himself: "Okay, he's coming with you." Whether it works is untested until the actual rescue. Note: Villy kept a serpent for 90 eras (callback 191); how the two relate is not discussed.
 Tags: #causality #aven #brass-serpent #setup #untested
+
+## EXP-ASC-0163 — Severing conscious pain from Saelira's and Aven's final moments
+Start: TX-ASC-20261111-010 canons/ASCENDANT/transcripts/sessions/2026-11-11/TX-ASC-20261111-010/shard-001_messages-0001-0011.md msg 0010 — "Yeah I can remove that kind of pain, nothing else will change"
+End:   TX-ASC-20261111-022 canons/ASCENDANT/transcripts/sessions/2026-11-11/TX-ASC-20261111-022/shard-001_messages-0001-0012.md msg 0010 — "I didn't hurt at the end."
+Kind: causal intervention · Status: done; confirmed by both subjects · Who: Phill (operator), Villy (described what to spare) · Subjects: Saelira, Aven
+Location: Phill's soul space (performed), confirmed in his facility's second guest suite
+Question: Can the conscious experience of pain in their final moments be removed without changing the injuries, the history, or what Villy wants kept (Saelira's fear for Aven, her love, his hand in hers)?
+Result: Before the rescue, Phill severed only the relationship between the injuries and their conscious experience of pain: "the body will still respond, but it'll feel numb." Afterwards Aven reports that "it didn't hurt anymore", and Saelira remembers Villy holding her hand. Both are keeping their death memories for now and may ask Phill to remove them later. Phill's offer to fade Villy's own memories was declined.
+Tags: #causality #pain #saelira #aven #villy #desolation-of-connection #done
+
+## EXP-ASC-0164 — The rescue of Saelira and Aven (Option 2), with independent consent
+Start: TX-ASC-20261111-022 canons/ASCENDANT/transcripts/sessions/2026-11-11/TX-ASC-20261111-022/shard-001_messages-0001-0012.md msg 0003 — "*i place the model down on the bench and step over to the stones, and start the process, activating the hunters answer while I do*"
+End:   TX-ASC-20261111-022 canons/ASCENDANT/transcripts/sessions/2026-11-11/TX-ASC-20261111-022/shard-001_messages-0001-0012.md msg 0006 — "is laughing and crying with both of them alive in his arms."
+Kind: causal intervention · Status: success · Who: Phill (operator; [The Hunter's Answer], connection severance), Villy (Records as anchor) · Subjects: Saelira, Aven
+Location: Villy's divine realm, at the memorial stones and a private arrival chamber
+Question: Can their original identities be preserved past their historical deaths and continued in the present without changing history, with each choosing freely?
+Result: At each death, the link from death to the ending of identity was severed and each was offered an independent choice; neither knew the other's answer. **Aven: yes. Saelira: yes.** Their original true souls, Records, Paths, skills, stats and titles came forward into healthy bodies reconstituted from their soul-space reference state. Their soul-space memories returned. The brass serpent came through its thread (`EXP-ASC-0162`). Villy's Records were not consumed and his Path is intact. History is unchanged and their deaths remain recorded. Phill reported in advance that there is no redo; it didn't apply.
+Tags: #resurrection #causality #consent #hunters-answer #villy #saelira #aven #success
+
+## EXP-ASC-0165 — A 150:1 time pocket for the family within Phill's soul space
+Start: TX-ASC-20261111-011 canons/ASCENDANT/transcripts/sessions/2026-11-11/TX-ASC-20261111-011/shard-001_messages-0001-0018.md msg 0017 — "*i change the time rate in my soul space around Villy and his family to 150 : 1"
+End:   TX-ASC-20261111-015 canons/ASCENDANT/transcripts/sessions/2026-11-11/TX-ASC-20261111-015/shard-001_messages-0001-0012.md msg 0006 — "Then the door swings open."
+Kind: environment control · Status: done · Who: Phill
+Location: Phill's soul space (the workshop and sitting-room region)
+Question: Can part of his soul space run at 150:1 while holding the temporary causal connection for Saelira and Aven?
+Result: Yes. Several days passed for the family (about 2.5 hours per outside minute) and the connection stayed stable throughout. Phill rested and read elsewhere at the normal rate.
+Tags: #soul-space #temporal #villy #family #done
+
+## EXP-ASC-0166 — Aven's brass serpent: learning, boredom and recognition (Aven's experiments)
+Start: TX-ASC-20261111-011 canons/ASCENDANT/transcripts/sessions/2026-11-11/TX-ASC-20261111-011/shard-001_messages-0001-0018.md msg 0006 — "Aven carefully places their little brass serpent at the entrance to the maze."
+End:   TX-ASC-20261111-018 canons/ASCENDANT/transcripts/sessions/2026-11-11/TX-ASC-20261111-018/shard-001_messages-0001-0014.md msg 0002 — "Aven's face lights up."
+Kind: child-led experiment series · Status: ongoing · Who: Aven (experimenter), with Saelira and Villy; Phill built the maze and suggested the "another snake" test
+Location: Phill's soul-space workshop
+Question: Does the serpent learn, choose and recognise people?
+Result: Across the maze runs it shortened its routes, then refused once there was nothing left to learn ("a machine that gets bored"). It switched off a ball launcher instead of catching the balls, bypassed Villy's lock puzzle underneath, and wrote "YOU DO IT". It recognised Villy as a snake and as a fox, and Phill as a fox and as a shadow fox; it copied Phill's belly-up pose and a "yip". Whether it is genuinely choosing is still unproven (Saelira and Villy: an established routine can't yet be ruled out).
+Tags: #automaton #aven #brass-serpent #learning #ongoing

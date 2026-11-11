@@ -1,0 +1,33 @@
+schema: pathweave-transcript-package/v1
+transcript_id: TX-ASC-20261111-016
+canon: ASCENDANT
+date: 2026-11-11
+title: Branch · The talk
+classification: exact
+status: immutable
+canon_effect: evidence_only
+source_original_name: Branch_The_talk_2026-11-11T16-36-27-599Z_part-007-of-020.md
+source_sha256: b7088475be0622dbcde8f9f263de3f864886ec28aa9016faf0258999937740f0
+notes: |
+  Imported from upload Branch_The_talk_2026-11-11T16-36-27-599Z_part-007-of-020.md; 0 immediately repeated byte-identical message blocks removed.
+  Raw upload preserved at canons/ASCENDANT/transcript_archive/source_imports/2026-11-11/Branch_The_talk_2026-11-11T16-36-27-599Z_part-007-of-020.md.
+sharding:
+  target_messages: 100
+  preferred_min_messages: 75
+  preferred_max_messages: 125
+  hard_max_messages: 130
+  preserve_user_assistant_exchange: true
+  range_basis: retained-visible-message-ordinal
+parts:
+  - sequence: 001
+    file: shard-001_messages-0001-0010.md
+    legacy_path: canons/ASCENDANT/transcript_archive/source_imports/2026-11-11/Branch_The_talk_2026-11-11T16-36-27-599Z_part-007-of-020.md
+    legacy_byte_start: 0
+    legacy_byte_end: 22275
+    git_blob: 15f2745ecf535bc708e1c2962a8d8484f814aa59
+    bytes: 22275
+    sha256: b7088475be0622dbcde8f9f263de3f864886ec28aa9016faf0258999937740f0
+    message_count: 10
+    messages_start: 0001
+    messages_end: 0010
+    boundary_reason: source-end

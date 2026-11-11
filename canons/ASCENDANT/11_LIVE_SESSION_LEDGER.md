@@ -9,10 +9,10 @@
 ## Ledger Metadata
 - Branch ID: `ASCENDANT` (legacy ID: `ALT`)
 - Parent fork: ROOT (legacy `MAIN`) at `CP-20261002-004 / SYNC-20261002-003`
-- Last checkpoint ID: `ALT-CP-20261111-046`
+- Last checkpoint ID: `ALT-CP-20261111-047`
 - Last successful **complete** safe-canon sync ID: `ALT-SYNC-20261022-033`
-- Latest sync attempt: `ALT-SYNC-20261111-109` (`PARTIAL — "Branch · The talk" indexed; new facts merged; older provenance/coverage remain unresolved`)
-- Next checkpoint sequence: `047`
+- Latest sync attempt: `ALT-SYNC-20261111-110` (`PARTIAL — "Branch · The talk" (225 msgs) indexed; the rescue merged; older provenance/coverage remain unresolved`)
+- Next checkpoint sequence: `048`
 - Pending/PARTIAL ASCENDANT checkpoints: `1` (`ALT-CP-20261031-031`)
 - Pending named coverage-repair items tracked here: `10`
 - Pending named coverage repairs: `ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVERAGE-REPAIR-20261007-002`, `ALT-COVERAGE-REPAIR-20261011-005`, `ALT-COVERAGE-REPAIR-20261018-010`, `ALT-COVERAGE-REPAIR-20261018-011`, `ALT-COVERAGE-REPAIR-20261018-012`, `ALT-COVERAGE-REPAIR-20261019-013`, `ALT-COVERAGE-REPAIR-20261019-014`, `ALT-COVERAGE-REPAIR-20261021-015`, `ALT-COVERAGE-REPAIR-20261022-016`.
@@ -106,4 +106,20 @@ Archived verbatim: SYNC083–SYNC103 in `ledger_archive/11_LIVE_SESSION_LEDGER_T
 ## ALT-SYNC-20261111-109 — "Branch · The talk"
 **Status:** PARTIAL (all safe known facts merged; older items remain).
 **Targets updated:** `00_CURRENT_STATE.md`, `01`, `03`, `04`, `05`, `07b`, `08`, `09`, `reference/Mira_Baking_Incidents_and_Domestic_Kitchen_Callbacks.md`, the Villy, Phill and Mira current sheets, callbacks `192`–`194`, repo `reference/EXPERIMENT_INDEX.md` (and the list), and `transcripts/packages.yaml` (`TX-ASC-20261111-005`–`-009` done).
+**Still open:** `GAP-ASC-20261103-001`, older coverage repairs, `ALT-CP-20261031-031` provenance, the currentization bonus question, Jake's title. Semantic-index backlog: zero.
+
+## ALT-INDEX-20261111-015 — The rescue of Saelira and Aven; Aven is a girl; the second botany lab
+**Status:** MERGED by `ALT-SYNC-20261111-110`.
+**Sources:** `TX-ASC-20261111-010`–`-029` (callbacks 195–197). Only `-010` 0001 overlaps. No fights. Experiments `EXP-ASC-0163`–`0166`.
+- [family/lore] Pain spared; both chose yes; Saelira and Aven alive in the present; Aven is a girl (she/her, 10), superseding they/them; Tonken not yet told.
+- [place] Second guest suite (the family's); second botany lab (Common to two Sacred).
+- [relationships] Uncle Phill; Saelira's research role; Eve met the family.
+- [rulings] Vex has two amber-brown eyes; Phill out-foxes Villy.
+
+## ALT-CP-20261111-047 — The family in their garden; Phill and Eve step out
+**Status:** MERGED by `ALT-SYNC-20261111-110`. Endpoint: `TX-ASC-20261111-029` msg 0010 (Eve asks for her boyfriend to herself).
+
+## ALT-SYNC-20261111-110 — "Branch · The talk" (225 msgs): the rescue
+**Status:** PARTIAL (all safe known facts merged; older items remain).
+**Targets updated:** `00_CURRENT_STATE.md`, `01` (including the Aven pronoun corrections), `03`, `04`, `05`, `07b`, `08`, `09`, the facility record, the Villy, Phill and Eve sheets, callbacks `195`–`197`, repo `reference/EXPERIMENT_INDEX.md` (and the list), and `transcripts/packages.yaml` (`TX-ASC-20261111-010`–`-029` done).
 **Still open:** `GAP-ASC-20261103-001`, older coverage repairs, `ALT-CP-20261031-031` provenance, the currentization bonus question, Jake's title. Semantic-index backlog: zero.

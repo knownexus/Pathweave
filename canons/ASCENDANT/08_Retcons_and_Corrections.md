@@ -530,3 +530,11 @@ Portrayal corrections the owner issued in play; the corrected version is control
 - **Owner-directed memories accepted as canon:** the burrower relocation incident; the journal re-indexing; Mira's "helpful" flowchart; and the fleshed-out baking scenes and baking flowchart (`TX-ASC-20261111-006` 0022, `-007` 0001). These **expand** `REF-ASC-MIRA-BAKING-001` (2026-10-18 retelling); its earlier "don't invent step-by-step failures" guard is superseded only by these owner-requested scenes. Don't add more.
 - **The rescue rules (Phill, in character):** no copies; their Paths and Records are untouched; they'll remember their deaths; the memory is withheld until then; the choice stays free; it can't be done for others.
 - **Villy's ruling:** don't reuse the counterfactual precognition until it has been examined.
+
+## Corrections and rulings — ALT-SYNC-20261111-110 (sources `TX-ASC-20261111-010`–`-029` ("Branch · The talk", 225 msgs), callbacks 195–197)
+- **Aven is a girl, she/her, age 10** (owner `TX-ASC-20261111-023` 0003, after asking at `-021` 0013). This **supersedes they/them** in callbacks 191–196, `EXP-ASC-0161`/`-0162`/`-0166`, SYNC108/109 and the earlier canon wording. The live files (`01`, `00`, the Villy sheet) are corrected; read the older records' "they" for Aven as "she".
+- **Vex has two amber-brown eyes** (owner question `-017` 0005; assistant check: the four-eyed Coalition fox is **Morenaga**, Ch. 29–30).
+- **Owner `-019` 0001:** Villy underestimates how much time Phill has spent as a fox compared to him.
+- **Owner-delegated content accepted:** the plant list in the second botany lab (`-028` 0003); the pancake lesson (`-023` 0001); the answer to Saelira's question about exploring.
+- **Overlap:** only `-010` 0001 repeats indexed material.
+- **Circumstances of the deaths:** only Villy's private account (callback 195). No attacker or cause is established.

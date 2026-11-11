@@ -168,5 +168,9 @@
 | EXP-ASC-0160 | Counterfactual precognition: [Desolation of Connection] on [Precognative Analysis] plus [The Hunter's Answer] | high-risk experiment | done; results recorded; Phill collapsed and was restored | Phill (operator), Villy (holder of the save-state trigger) | TX-ASC-20261111-008 #0011 |
 | EXP-ASC-0161 | The "long-distance call": Saelira and Aven diverted into Phill's soul space | causal intervention | working (ongoing at endpoint) | Phill (operator; his authority gives direction), Villy (Records as anchor) | TX-ASC-20261111-008 #0026 |
 | EXP-ASC-0162 | Causal thread on Aven's brass serpent | setup | thread attached; untested until the rescue | Phill; Aven (owner of the serpent) | TX-ASC-20261111-009 #0012 |
+| EXP-ASC-0163 | Severing conscious pain from Saelira's and Aven's final moments | causal intervention | done; confirmed by both subjects | Phill (operator), Villy (described what to spare) | TX-ASC-20261111-010 #0010 |
+| EXP-ASC-0164 | The rescue of Saelira and Aven (Option 2), with independent consent | causal intervention | success | Phill (operator; [The Hunter's Answer], connection severance), Villy (Records as anchor) | TX-ASC-20261111-022 #0003 |
+| EXP-ASC-0165 | A 150:1 time pocket for the family within Phill's soul space | environment control | done | Phill | TX-ASC-20261111-011 #0017 |
+| EXP-ASC-0166 | Aven's brass serpent: learning, boredom and recognition (Aven's experiments) | child-led experiment series | ongoing | Aven (experimenter), with Saelira and Villy; Phill built the maze and suggested the "another snake" test | TX-ASC-20261111-011 #0006 |
 
-162 entries.
+166 entries.

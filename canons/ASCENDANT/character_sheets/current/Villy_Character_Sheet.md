@@ -88,7 +88,10 @@ Phill discarded the first generated Villy arrival; the corrected replay controls
 - **Has asked Phill for the private conversation** offered at `TX-ASC-20261007-002` msgs 0053–0060.
 
 ## Family — ALT-SYNC-20261111-108 (sources `TX-ASC-20261111-001` (CAP 000116) and `TX-ASC-20261111-002`–`-004`, callback 191)
-- **Late wife Saelira** (Tonken's daughter; a field researcher in adaptation) and **late child Aven** (they/them). Two stones stand in his realm (one of Records; one reading "Hope"). He keeps Aven's squeaky brass serpent. He told Phill privately; the circumstances of the loss remain untold. Full record: `01_Character_Bible.md` (11 November).
+- **Late wife Saelira** (Tonken's daughter; a field researcher in adaptation) and **daughter Aven** (she/her, 10; formerly recorded as they/them). Two stones stand in his realm (one of Records; one reading "Hope"). He keeps Aven's squeaky brass serpent. He told Phill privately; the circumstances of the loss remain untold. Full record: `01_Character_Bible.md` (11 November).
 
 ## 11 November — the rescue offer (ALT-SYNC-20261111-109; sources `TX-ASC-20261111-005`–`-009` ("Branch · The talk"), callbacks 192–194)
 - Took Phill to his memorial garden. Phill found Saelira and Aven through it, then measured and tested the costs; Villy held the save-state trigger and restored Phill when he collapsed. Reunited with Saelira and Aven, for now, in Phill's soul space; both chose to come. The rescue at their deaths (Option 2: Villy anchors without loss) is pending. He knows how they died and will tell Phill privately. Agreed a no-abilities cooking contest with Phill. Has admitted he is enjoying life again.
+
+## 11 November — family restored (ALT-SYNC-20261111-110; sources `TX-ASC-20261111-010`–`-029` ("Branch · The talk", 225 msgs), callbacks 195–197)
+- **Saelira and Aven (she/her, 10) are alive** through Phill's rescue (both chose yes; his Records were anchor only). The family lives in Phill's second guest suite for now. He will contact Tonken privately. Fox form: near-black with an emerald sheen, green eyes. Loses fox wrestling to Phill. Declined having his grief memories faded.

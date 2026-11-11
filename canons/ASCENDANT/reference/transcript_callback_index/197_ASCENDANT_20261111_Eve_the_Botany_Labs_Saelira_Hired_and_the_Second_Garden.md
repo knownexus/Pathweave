@@ -1,0 +1,23 @@
+# Callback 197 — Meeting Eve; Saelira sees Filo; a research position; the second botany lab; the lotus; the family garden
+
+**Sources:** `TX-ASC-20261111-024` 0007–0014, `-025` 0001–0010, `-026` 0001–0012, `-027` 0001–0008, `-028` 0001–0008, `-029` 0001–0010 (`canons/ASCENDANT/transcripts/sessions/2026-11-11/…`). No fight.
+
+- **`-024` 0007–0014 — the library and Eve.** "At least 6 books" (it's about 830,000; "an entire civilisation's worth of homework"). Phill brings Eve to **Section 215** by Vex-chat. **Villy introduces "my wife, Saelira… and our daughter, Aven."** Eve: "I'm so happy for you." Aven (10, an inventor) comes with seventeen questions.
+- **`-025` 0001–0004.** Eve and Aven discuss processes versus minds, and whether a dungeon feels footsteps. Phill: "You lost them once they arrived." Aven plans a library and a workshop for their future house.
+- **`-025` 0005–0010 — the main botany lab.** It's contained, and more advanced than most labs even in this era. Saelira asks: reproduce the natural environment, or provoke adaptation?
+- **`-026` 0001–0002.** Phill: "both and also c": reproduce, adapt or mutate, **and break requirements down to what the plant actually needs**. He tells Villy: don't change the nutrient or feeding rates. Aven's note: "THINGS PLANTS NEED ≠ THINGS PLANTS EXPECT".
+- **`-026` 0003–0012 — the secret.** Phill: "If the wrong people found out about this, I would spend the next millennia trying to not be dead." **Saelira offers to forgo it**; Aven also declines to know. **Eve takes Aven through the airlock to the Umbral Lotus.** Phill shows Saelira the Eclipseheart Asphodel, then **Filo**. Saelira: "I'm very busy falling in love with a plant." **She promises confidentiality, including from Aven.**
+- **`-027` 0001–0008 — notes and the research position.**
+  - **Phill grants Saelira permission to read Villy's copy of the Filo notes with him.**
+  - **Her questions answered:** one seed; transferred 12 months ago; germinated 7 months ago (a 5-month interval); not forced; normal so far. It's not yet known whether the dependencies or root affinities differ, and it's too early to call it a stable lineage. Don't stress-test it while there's only one.
+  - Filo's name is cute (Villy compares it to calling a dragon "Pebble").
+  - **Phill offers Saelira an independent research position, paid, with her research funded.** Her terms: her own programme (not just alchemical yield); freedom to question his conclusions; agreed welfare limits for rare specimens; **publish where safe**; **attribution and ownership agreed in advance**; a familiarisation and family period before any formal programme; pay to be settled later.
+  - Phill: he is "an enthusiast", not a botanist. **She has free run of the library while living there.** He will need her expertise on why things that "definitely should not have worked" did.
+- **`-028` 0001–0008 — the second botany lab** (owner, `-028` 0001; plant list owner-delegated, 0003).
+  - **About 20 times the size** of the main botany lab, opposite it. Villy had never been shown it. It holds plants grown for being pretty, rare, interesting or hard to grow, **from Common to two Sacred**.
+  - **Named specimens:** Moonglass Lilies (Uncommon); Emberlace Cypress (Rare); Tideweaver Lotus (Epic); Whisperbark Willows (Ancient); **Crown of the Still Horizon (Sacred)**; **Starseam Magnolia (Sacred)**; a bioluminescent fungus.
+  - **White Rainbell (Common):** the hardest of all. It wouldn't flower until Phill recreated its whole community (grasses, soil fungi, burrowers). "They're also just refreshingly pretty."
+  - Saelira may explore at leisure.
+  - **Phill: if she can get a viable seed from anything there, she may plant it in a private garden.** She'll start with Rainbells. "A garden doesn't need to make its owner stronger to be worth tending."
+- **`-029` 0001–0006 — the lotus.** Phill explains its setup (as in the facility record). Aven: "a shadow costume", and "SHADOW COSTUME ≠ SHADOW PERSON". Saelira wonders whether the lotus could form its own new relationship with the shadow; Phill is monitoring but has nothing useful yet, and welcomes fresh eyes **after she has rested**.
+- **`-029` 0007–0010 — the family garden.** The suite's garden (stream, orchard, hammock, a real sun): "UNCLE PHILL, YOU GAVE US A WHOLE OUTSIDE!" Saelira plans a greenhouse, a pond and her hammock reading spot. Aven finds "a perfect rock". Phill squeezes Eve's hand: "We should leave them to it." **Endpoint (`-029` 0010):** walking away, Eve asks what he's planning for the rest of the day, "or might I finally get my boyfriend to myself for a little while?" The next turn is Phill's.

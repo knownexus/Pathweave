@@ -2,12 +2,12 @@
 
 **BRANCH GUARD:** ASCENDANT persistent canon only. Never use this state to update ROOT.
 
-**Current checkpoint:** ALT-CP-20261111-046 — Phill's soul space: Saelira and Aven, borrowed from their time, have chosen to come to the present
-**Latest sync attempt:** `ALT-SYNC-20261111-109` — PARTIAL (owner export "Branch · The talk" `TX-ASC-20261111-005`–`-009` overlap-indexed and merged; older coverage/provenance remain PENDING).
+**Current checkpoint:** ALT-CP-20261111-047 — Saelira and Aven are alive in the present; Phill and Eve leave the family in their guest-suite garden
+**Latest sync attempt:** `ALT-SYNC-20261111-110` — PARTIAL (owner export "Branch · The talk" (225 msgs) `TX-ASC-20261111-010`–`-029` indexed and merged; older coverage/provenance remain PENDING).
 **Last complete safe-canon sync:** `ALT-SYNC-20261022-033`  
-**Saved endpoint:** `TX-ASC-20261111-009` msg 0013, **Phill's soul space**, in a conjured sitting room (fire, snacks, garden windows). Present: Phill, Villy, and **Saelira and Aven**, temporarily diverted from an ordinary greenhouse evening 90 eras ago (Villy's Records anchoring; their places in history preserved). Villy has told them they died and that he lived 90 eras. Phill has explained the rescue: at each death, sever death from the ending of identity, divert their true souls before the System resolves them, and reconnect them to the present. **Both have said yes** (Aven first; Saelira: "Yes. I want to come with you"), with the choice staying free at the moment itself. On return they **won't remember this until their deaths**. Phill has threaded the brass serpent to come along. **The rescue itself has not happened; they are still in the soul space.** **Exact last line (assistant):** Villy: "Phill, I am begging you. Don't tell her about the irrigation system." Saelira: "What irrigation system?" The next turn is Phill's. Jake Thayne, Viridia and Eve are still outside the (lowered) dome in Phill's study, at 1:1.
-**Scene status:** paused at the latest indexed evidence; new checkpoint `ALT-CP-20261111-046` at that endpoint.
-**Transcript source:** owner export "Branch · The talk" `TX-ASC-20261111-005`–`-009` (124 msgs; callbacks 192–194). `-005` 0001–0035 repeat "The talk" and CAP 000116 (callback 191), so they are not re-indexed; new from `-005` 0036. **Not story:** `-005` 0003, 0005, 0008 are stray repeats of `TX-ASC-20261109-015` turns. Some replies are missing from the export (consecutive user turns, listed in callback 192); don't reconstruct them.
+**Saved endpoint:** `TX-ASC-20261111-029` msg 0010, Phill's private facility, leaving the **second guest suite** (identical to Caleb and Maja's). **Villy's wife Saelira and daughter Aven (girl, 10) are alive in the present.** Phill severed the pain from their final moments, then, with Villy anchoring, performed the rescue at their deaths; **both freely chose yes** (`EXP-ASC-0164`). They're keeping their death memories for now. After pancakes, a library visit (they met **Eve**) and the botany labs (Saelira has seen **Filo** and accepted an independent, funded research role), the family is in their suite's garden. Phill and Eve step out together. **Exact last line (Eve):** "Should I be worried about what you're planning for the rest of the day? Or might I finally get my boyfriend to myself for a little while?" The next turn is Phill's. Jake, Viridia (last seen outside the dome in Phill's study) and others have been told only "doing a thing with Villy"; **Tonken has not yet been told.**
+**Scene status:** paused at the latest indexed evidence; new checkpoint `ALT-CP-20261111-047` at that endpoint.
+**Transcript source:** owner export "Branch · The talk" (zip, 225 msgs) `TX-ASC-20261111-010`–`-029` (callbacks 195–197). Only `-010` 0001 repeats indexed material (the SYNC109 endpoint); new from `-010` 0002. **Aven is a girl (she/her, 10)**: owner ruling `-023` 0003, superseding they/them in callbacks 191–196.
 **Rotation note:** the exact CP033 state is in `state_archive/00_CURRENT_STATE_THROUGH_ALT-CP-20261102-033.md`.
 
 ## Names — read before writing any Academy scene
@@ -78,12 +78,16 @@ All 1 Nov B-grade facts (Human (B) 350, Adaptive/Curious Spirit of Man, [Evoluti
 - Semantic-index backlog: **zero** as of `ALT-SYNC-20261104-089` (all packages through `TX-ASC-20261104-005` are `semantic_index: done`).
 - Chunk numbers `135`–`137` are used twice in `reference/transcript_callback_index/` (parallel indexing sessions); both sets are valid.
 
-## Resume instruction — ALT-SYNC-20261111-109
+## Resume instruction — ALT-SYNC-20261111-110
 
-**Location:** Phill's soul space, a conjured sitting room. Present: Phill, Villy (Vilastramoz; Saelira calls him **"Vilas"**), **Saelira** (Villy's wife, Tonken's daughter) and **Aven** (their child, **they/them**, holding the squeaky brass serpent). Everything is private: real names throughout.
+**Location:** Phill's private facility, just outside the second guest suite's garden, with **Eve** (his girlfriend; Nevermore) beside him, holding hands. Private: real names.
 
-**What has happened:** Phill offered Villy a way to see his family again. At Villy's memorial garden he traced them back, measured the costs (`EXP-ASC-0159`) and ran a counterfactual precognition (`EXP-ASC-0160`). That collapsed him; Villy restored him via the save state, and Villy has ruled that **neither skill is to be used that way again until examined**. The safe plan is **Option 2**: their deaths and history stay unchanged; at each death Phill severs death from the ending of identity and diverts their true souls into a new continuity connected to the present. Villy anchors with his Records **without losing anything**; there is no 90-era debt; **they must accept at the moment itself, freely**. Both have said yes for now. They will forget this conversation until their deaths. **Villy knows how they die** and will tell Phill privately; Phill offered to make it painless. Saelira wants privacy and recovery time first, her own work, and Aven free to grow; Villy promised not to make his fear a cage. Tonken is alive and visits the stones.
+**State:**
+- **Saelira** (Villy's wife; Tonken's daughter; botanist) and **Aven** (their daughter, **she/her, 10**, an inventor with her brass serpent) are **alive in the present**. They have their original souls, Records, Paths and abilities, and healthy bodies. History is unchanged.
+- They are staying in Phill's second guest suite for as long as they like, and have free run of the library.
+- **Saelira** has accepted an **independent, funded research role** with Phill (terms in callback 197; pay to be settled). She knows about **Filo** and has promised confidentiality, including from Aven. Phill permits her to read Villy's copy of the Filo notes.
+- **Aven calls Phill "Uncle Phill"**; she knows of "Uncle Jake" and her cousin Sylphie, and Phill will teach her fox transformation.
+- **Tonken has not yet been told**; Villy will contact him privately, and Saelira decides when to see him.
+- Saelira wants to meet Mira and Art. Phill's offer to fade Villy's grief memories was declined. The family is in their garden.
 
-**Don't:** invent how they died, perform the rescue, or send them back without the owner's direction.
-
-**Exact endpoint** `TX-ASC-20261111-009` msg 0013 (assistant): Villy begs Phill not to tell Saelira about the irrigation system; Saelira: "What irrigation system?" The next turn is Phill's.
+**Exact endpoint** `TX-ASC-20261111-029` msg 0010 (Eve): "So... You've reunited a Primordial with his family, acquired a brilliant botanical researcher, and given a ten-year-old inventor access to your enormous library. Should I be worried about what you're planning for the rest of the day? Or might I finally get my boyfriend to myself for a little while?" The next turn is Phill's. No recap or advancement until RP resumes.

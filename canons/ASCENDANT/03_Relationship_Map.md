@@ -1070,3 +1070,11 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 - **Villy, Saelira & Aven:** reunited, for now, in Phill's soul space: tears, embraces, teasing ("I fucking missed this"). Saelira loves him and holds him to account ("don't make promises about what you can prevent"). **Both have chosen to come**, subject to the free choice at the moment itself.
 - **Phill & Saelira / Aven:** newly met. Saelira is warmly wary ("you fascinatingly irresponsible young man"); Aven is delighted with Phill, who will help them make things. Saelira wants to meet Mira.
 - **Phill & Mira (memories, owner-directed):** the burrower incident, the journals and the two flowcharts show their pattern: he "helps" without asking, she corrects him and still loves him; she keeps the better system while insisting he ask first. Mira and Viridia may be asked to design a "flowchart" for Villy.
+
+## Currentization — ALT-SYNC-20261111-110 (sources `TX-ASC-20261111-010`–`-029` ("Branch · The talk", 225 msgs), callbacks 195–197)
+- **Villy, Saelira & Aven:** a family again, all alive, re-learning each other. Saelira: "I'm going to need to know you again"; Villy promises not to cage them. They live in Phill's second guest suite for now and plan a home together.
+- **Phill & Villy:** Villy: "Thank you, my friend… I won't forget this." Phill restored his family without cost to him, and Villy entrusted Phill with knowing how they died. They have their fox wrestling (Phill wins), the coming cooking contest, and "for FOX sake".
+- **Phill & Aven:** **Uncle Phill** ("Absolutely"). She made him a wooden fox; he taught her pancakes; he will teach her fox transformation and help make her serpent talk (teaching, not doing).
+- **Phill & Saelira:** colleagues and friends. She is an independent researcher whom Phill funds; they will disagree vigorously; she wants friendship "more than gratitude".
+- **Eve & the family:** warm first meeting; Eve hopes for long conversations with Aven and Saelira.
+- **Aven & Jake (pending):** she'd call him "Uncle Jake" (his choice) and wants to challenge him to a fox-versus-butterfly contest; a fox hat is to be asked about nicely.
