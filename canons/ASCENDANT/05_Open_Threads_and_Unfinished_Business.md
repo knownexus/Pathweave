@@ -1015,3 +1015,7 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 ## Open — ALT-SYNC-20261111-111 (source `TX-ASC-20261111-030` (owner-appended tail), callback 198)
 - **Telling Jake about the rescue (NEXT):** at the endpoint Jake is seated and asking. Then Phill and Eve's time together.
 - Facility dilation is back at 300:1.
+
+## Open — ALT-SYNC-20261111-112 (source `TX-ASC-20261111-031`, callback 199)
+- ~~Telling Jake~~ **Done.** **Jake meeting Aven (OPEN):** he'll wait while the family settles. He won't raise their deaths unless they do. He wants the full story of the rescue "eventually" and will tease Villy about his promotion. Aven's fox-versus-butterfly challenge and the fox hat are still to come.
+- Phill and Eve's time together is still pending.

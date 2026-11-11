@@ -1078,3 +1078,7 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 - **Phill & Saelira:** colleagues and friends. She is an independent researcher whom Phill funds; they will disagree vigorously; she wants friendship "more than gratitude".
 - **Eve & the family:** warm first meeting; Eve hopes for long conversations with Aven and Saelira.
 - **Aven & Jake (pending):** she'd call him "Uncle Jake" (his choice) and wants to challenge him to a fox-versus-butterfly contest; a fox hat is to be asked about nicely.
+
+## Currentization — ALT-SYNC-20261111-112 (source `TX-ASC-20261111-031`, callback 199)
+- **Jake & Aven:** **Uncle Jake** (adopted by Aven; Jake: "pretty great"). Not yet met; he plans harmless inventions and basic alchemy.
+- **Jake & Villy:** Jake knew only that Villy had lost a family; he was moved to hear Villy is happy, and is giving him space ("I'm glad you were there when he finally decided to talk").

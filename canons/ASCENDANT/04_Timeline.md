@@ -1870,3 +1870,6 @@ Continuing from CP039 (sources: `TX-ASC-20261108-001`–`-006` (owner export, 55
 
 ## 11 November: back to Jake — ALT-SYNC-20261111-111 (source `TX-ASC-20261111-030` (owner-appended tail), callback 198)
 - Phill restores the facility's full 300:1 and walks with Eve to Jake's lab, mid-experiment; Jake asks what happened (`-030` 0001–0002).
+
+## 11 November: telling Jake — ALT-SYNC-20261111-112 (source `TX-ASC-20261111-031`, callback 199)
+- In his lab, Phill tells Jake that Villy is upstairs with his wife and daughter. Jake becomes Uncle Jake.
