@@ -1,0 +1,156 @@
+{
+  "schema": 1,
+  "kind": "PATHWEAVE_REAL_CONNECTOR_PAYLOAD_AND_SINGLE_RUN_LATENCY_COMPARISON",
+  "status": "measurement_only_not_runtime_activation",
+  "timestamp_local_date": "2026-11-11",
+  "repository": "knownexus/Pathweave",
+  "pinned_main_sha": "15ee59d84228d381ba65e796758bf12a8d0b0df3",
+  "canon": "ASCENDANT",
+  "method": "Two sequential batches of connected GitHub fetch_file calls at one immutable SHA. Targeted: 8 range requests; full: 7 distinct files (deduplicating the mechanics file used by 2 queries). Byte counts reflect returned UTF-8 source content; timings are per-call Date.now wall observations inside tool orchestration. Reads were made in the same session; cache/network effects uncontrolled.",
+  "targeted": [
+    {
+      "id": "saved_state",
+      "path": "canons/ASCENDANT/00_CURRENT_STATE.md",
+      "start": 81,
+      "end": 92,
+      "sha": "60db204d827b9861785136a958e18ac60c2eda77",
+      "source_utf8_bytes": 1265,
+      "wall_ms": 576
+    },
+    {
+      "id": "divine_skill",
+      "path": "canons/ASCENDANT/02_Phill_Stat_Sheet.md",
+      "start": 426,
+      "end": 437,
+      "sha": "f06a4731fb674225e5a5e263329c405a09305149",
+      "source_utf8_bytes": 1411,
+      "wall_ms": 528
+    },
+    {
+      "id": "odyssey",
+      "path": "canons/ASCENDANT/01_Character_Bible.md",
+      "start": 1608,
+      "end": 1616,
+      "sha": "dddf70abee722651fa6b781c3c7144c3216bb624",
+      "source_utf8_bytes": 1637,
+      "wall_ms": 645
+    },
+    {
+      "id": "jake_uncle",
+      "path": "canons/ASCENDANT/11_LIVE_SESSION_LEDGER.md",
+      "start": 135,
+      "end": 140,
+      "sha": "b79432ced10ea78d482d639c5e41ba9a8633ef5a",
+      "source_utf8_bytes": 358,
+      "wall_ms": 738
+    },
+    {
+      "id": "mira_baking",
+      "path": "canons/ASCENDANT/reference/Mira_Baking_Incidents_and_Domestic_Kitchen_Callbacks.md",
+      "start": 1,
+      "end": 24,
+      "sha": "8792d80d77229d12498e00f9c638e90c4efe7497",
+      "source_utf8_bytes": 2431,
+      "wall_ms": 790
+    },
+    {
+      "id": "mechanic_severance",
+      "path": "canons/ASCENDANT/07b_Mechanics_Reference.md",
+      "start": 971,
+      "end": 975,
+      "sha": "49a6d88b45d90d38ed5c0c610d35d4a361a9b99d",
+      "source_utf8_bytes": 564,
+      "wall_ms": 736
+    },
+    {
+      "id": "mechanic_lotus",
+      "path": "canons/ASCENDANT/07b_Mechanics_Reference.md",
+      "start": 950,
+      "end": 954,
+      "sha": "49a6d88b45d90d38ed5c0c610d35d4a361a9b99d",
+      "source_utf8_bytes": 1033,
+      "wall_ms": 865
+    },
+    {
+      "id": "glossary_filo",
+      "path": "canons/ASCENDANT/10_World_Glossary.md",
+      "start": 618,
+      "end": 622,
+      "sha": "32ae67b9465488fe6f700b27c200d14fe57669d1",
+      "source_utf8_bytes": 619,
+      "wall_ms": 488
+    }
+  ],
+  "full_files": [
+    {
+      "id": "saved_state",
+      "path": "canons/ASCENDANT/00_CURRENT_STATE.md",
+      "sha": "60db204d827b9861785136a958e18ac60c2eda77",
+      "source_utf8_bytes": 15093,
+      "wall_ms": 565
+    },
+    {
+      "id": "divine_skill",
+      "path": "canons/ASCENDANT/02_Phill_Stat_Sheet.md",
+      "sha": "f06a4731fb674225e5a5e263329c405a09305149",
+      "source_utf8_bytes": 118736,
+      "wall_ms": 560
+    },
+    {
+      "id": "odyssey",
+      "path": "canons/ASCENDANT/01_Character_Bible.md",
+      "sha": "dddf70abee722651fa6b781c3c7144c3216bb624",
+      "source_utf8_bytes": 313977,
+      "wall_ms": 1063
+    },
+    {
+      "id": "jake_uncle",
+      "path": "canons/ASCENDANT/11_LIVE_SESSION_LEDGER.md",
+      "sha": "b79432ced10ea78d482d639c5e41ba9a8633ef5a",
+      "source_utf8_bytes": 13655,
+      "wall_ms": 926
+    },
+    {
+      "id": "mira_baking",
+      "path": "canons/ASCENDANT/reference/Mira_Baking_Incidents_and_Domestic_Kitchen_Callbacks.md",
+      "sha": "8792d80d77229d12498e00f9c638e90c4efe7497",
+      "source_utf8_bytes": 6957,
+      "wall_ms": 829
+    },
+    {
+      "id": "mechanics_shared",
+      "path": "canons/ASCENDANT/07b_Mechanics_Reference.md",
+      "sha": "49a6d88b45d90d38ed5c0c610d35d4a361a9b99d",
+      "source_utf8_bytes": 176929,
+      "wall_ms": 769
+    },
+    {
+      "id": "glossary_filo",
+      "path": "canons/ASCENDANT/10_World_Glossary.md",
+      "sha": "32ae67b9465488fe6f700b27c200d14fe57669d1",
+      "source_utf8_bytes": 84571,
+      "wall_ms": 605
+    }
+  ],
+  "conclusions": {
+    "full_file_unique_requests": 7,
+    "targeted_line_range_requests": 8,
+    "full_file_source_utf8_bytes": 729918,
+    "targeted_source_utf8_bytes": 9318,
+    "source_content_reduction_fraction": 0.987234,
+    "source_content_ratio_approx": 78.33,
+    "full_file_observed_tool_ms": 5317,
+    "targeted_observed_tool_ms": 5366,
+    "latency_evidence": "No demonstrated speedup; tiny one-run difference, 7 vs 8 calls, no query discovery, startup reads, model compute, response wrapper or token billing."
+  },
+  "quality_limitations": [
+    "Target line locations were pre-selected. Query-to-locator discovery costs, misses and semantic validation are omitted.",
+    "Some historical phase-4 examples are unreviewed for relevance; corrected Mira baking source avoids the known wrong-subject route.",
+    "The eight lookups are sample scenarios, not representative Pathweave traffic.",
+    "Full-file comparison fetches each distinct source once; targeted uses eight separate calls.",
+    "Runtime 00d already prescribes single-SHA targeted lookup, session reuse and callback manifests; this is guidance for applying those instructions, not evidence an unused engine is deployed.",
+    "Main was verified at start; every source read used the same immutable pinned SHA.",
+    "Neither model token count nor money saved can be inferred directly from UTF-8 source byte counts.",
+    "Mandatory startup and knowledge/consent/PENDING checks must not be elided."
+  ]
+}
