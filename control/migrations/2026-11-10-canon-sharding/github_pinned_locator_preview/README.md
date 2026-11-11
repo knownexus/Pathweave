@@ -52,3 +52,7 @@ Avoid putting real tokens in shell history, logs or a document. Use an injected 
 ## What remains before any deployment
 
 A runner that persists cache across executions, authenticates and pins a **fresh current** GitHub head for *each* read transaction, handles concurrent refresh workers and remote ref races, and integrates fallback/provenance/knowledge gates in a real measured RP query. Also complete the outstanding 26 nonappend and 116 mixed-section semantic reviews. Physical authority sharding remains **NO-GO for retrieval savings** on the current benchmark evidence.
+
+## Phase 4f durable overlay
+
+[The durable cache wrapper](../durable_locator_preview/README.md) layers a private source-blob store and POSIX exclusive refresh lock over this phase's read-only pinned GitHub tree client. Unlike the Phase 4e one-shot `stage` command, repeated invocations can rebuild from the **most recently cached verified snapshot** and keep prior immutable preview bundles. Every cache pointer remains non-authoritative and requires fresh HEAD/authority checks before any future use; live HTTP credentials still have not been exercised by this branch's CI.
