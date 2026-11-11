@@ -62,3 +62,7 @@ For an actual story query, perform the fresh, same-SHA startup/read transaction 
 4. Address still-open semantic queues (26 nonappend review groups, 116 mixed-section ownership groups) before any authority cutover. Physical sharding remains **NO-GO** as a mere payload optimization.
 
 **Neither the live branch registry nor current state/ledger, transcripts, numbered canon or RP scene has been edited.**
+
+## Phase 4i wider retrieval stress-test
+
+A separate [30-question, 712-candidate source-relevance benchmark](../relevance_benchmark/README.md) now exposes the Mira/Phill baking source confusion alongside identity, stats, privacy, mechanics and open-world unknowns. Queries never contain heading/source hints and labels are not accessed until after lexical ranking, but **manual source adjudication by the benchmark author is not an independent blind annotation**. The selected provenance-chain proof above remains valid as a narrow source check, not evidence of general query-retrieval accuracy.

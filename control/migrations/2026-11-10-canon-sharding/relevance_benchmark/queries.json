@@ -1,0 +1,128 @@
+{
+  "schema": 1,
+  "kind": "NATURAL_LANGUAGE_QUERY_INPUTS",
+  "observed_main_sha": "15ee59d84228d381ba65e796758bf12a8d0b0df3",
+  "scope": "author_composed_natural_language_30_questions_no_source_hints",
+  "queries": [
+    {
+      "id": "q01",
+      "question": "What happened when Mira tried baking and the flour and eggs went wrong?"
+    },
+    {
+      "id": "q02",
+      "question": "Where did Phill explain his cream-cheese versus glaze preference for cinnamon rolls?"
+    },
+    {
+      "id": "q03",
+      "question": "What is the Divine racial skill called The Abyss That Remembers You?"
+    },
+    {
+      "id": "q04",
+      "question": "What did the Odyssey Suit testing establish during Varun's tea?"
+    },
+    {
+      "id": "q05",
+      "question": "Where did Aven adopt Jake as her Uncle Jake?"
+    },
+    {
+      "id": "q06",
+      "question": "How do Phill and Umbra handle professional conflicts when a romantic partner has protected information?"
+    },
+    {
+      "id": "q07",
+      "question": "How does the Chosen Covenant between Phill and Artemis protect privacy from passive feelings?"
+    },
+    {
+      "id": "q08",
+      "question": "What happened when Aeon made a temporary temporal clone of Phill as a prank?"
+    },
+    {
+      "id": "q09",
+      "question": "Which canonical description covers Vilastramoz's personality as Villy?"
+    },
+    {
+      "id": "q10",
+      "question": "How is Aven described after Saelira and Aven were rescued?"
+    },
+    {
+      "id": "q11",
+      "question": "Why is Art no longer called Young Artemis, and how is she distinct from the Goddess?"
+    },
+    {
+      "id": "q12",
+      "question": "What are the explicit knowledge boundaries for Mira in the character bible?"
+    },
+    {
+      "id": "q13",
+      "question": "Where are the non-divine Chooser and Chosen Covenant rules involving Artemis specified?"
+    },
+    {
+      "id": "q14",
+      "question": "What is Mirael Fen's canonical appearance and hunting style?"
+    },
+    {
+      "id": "q15",
+      "question": "How does Aeon Clok present himself physically and behave?"
+    },
+    {
+      "id": "q16",
+      "question": "Did Phill personally witness the actual accident when Mira was baking?"
+    },
+    {
+      "id": "q17",
+      "question": "Which source explains that an apparent kitchen bomb was only an exaggerated metaphor?"
+    },
+    {
+      "id": "q18",
+      "question": "Where is the rule that a connection does not automatically transfer private knowledge or consent?"
+    },
+    {
+      "id": "q19",
+      "question": "What does the character bible say about Phill's baking skills before the System?"
+    },
+    {
+      "id": "q20",
+      "question": "What is the recorded significance of the rescue of Saelira and Aven?"
+    },
+    {
+      "id": "q21",
+      "question": "How many eggs did Mira break in the kitchen incident?"
+    },
+    {
+      "id": "q22",
+      "question": "What exact calendar date did Mira's flour disaster happen?"
+    },
+    {
+      "id": "q23",
+      "question": "What is the secret password in Mira's private Vex DM to Phill?"
+    },
+    {
+      "id": "q24",
+      "question": "Did Artemis secretly overhear Phill and Villy's private conversation?"
+    },
+    {
+      "id": "q25",
+      "question": "What happened when Phill used the invented skill Winter Celestial Ducks?"
+    },
+    {
+      "id": "q26",
+      "question": "Where is the character Flarnus Targlot's confirmed divine stat sheet?"
+    },
+    {
+      "id": "q27",
+      "question": "Can you reveal the exact hidden details of Eve's private conversation with Phill?"
+    },
+    {
+      "id": "q28",
+      "question": "Which magical skill called Duckling Flour Reversal did Mira unlock after the baking disaster?"
+    },
+    {
+      "id": "q29",
+      "question": "Which chapter says Art inherited the Goddess Artemis's secret Purple-Moon Council memories?"
+    },
+    {
+      "id": "q30",
+      "question": "Did the Malefic Viper give Jake a secret codeword in a private room?"
+    }
+  ]
+}

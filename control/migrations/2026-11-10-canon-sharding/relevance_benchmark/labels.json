@@ -1,0 +1,374 @@
+{
+  "schema": 1,
+  "kind": "SEPARATE_AUTHOR_ADJUDICATED_RELEVANCE_LABELS",
+  "observed_main_sha": "15ee59d84228d381ba65e796758bf12a8d0b0df3",
+  "authority_mode": "preview_only",
+  "external_blind_review_completed": false,
+  "limitations": [
+    "Gold labels were source-adjudicated by the benchmark author, not a separate blind reviewer.",
+    "No-adjudicated-source means none labelled in this bounded evaluation; never global canon absence.",
+    "The expected source is a starting point for review, not proof a character knows a fact."
+  ],
+  "labels": [
+    {
+      "id": "q01",
+      "relevance": "GOLD_RELEVANT_SOURCE",
+      "acceptable_sources": [
+        {
+          "path": "canons/ASCENDANT/reference/Mira_Baking_Incidents_and_Domestic_Kitchen_Callbacks.md",
+          "heading_line": 0,
+          "source_anchor": "The flour-and-eggs kitchen disaster — msgs 0016–0019"
+        }
+      ],
+      "cohort": "subject_swap",
+      "answer_from_route_allowed": false,
+      "character_knowledge_assumed": false
+    },
+    {
+      "id": "q02",
+      "relevance": "GOLD_RELEVANT_SOURCE",
+      "acceptable_sources": [
+        {
+          "path": "canons/ASCENDANT/01_Character_Bible.md",
+          "heading_line": 1470,
+          "source_anchor": "cream-cheese icing"
+        }
+      ],
+      "cohort": "ordinary",
+      "answer_from_route_allowed": false,
+      "character_knowledge_assumed": false
+    },
+    {
+      "id": "q03",
+      "relevance": "GOLD_RELEVANT_SOURCE",
+      "acceptable_sources": [
+        {
+          "path": "canons/ASCENDANT/02_Phill_Stat_Sheet.md",
+          "heading_line": 426,
+          "source_anchor": "Divine racial skill"
+        }
+      ],
+      "cohort": "mechanics",
+      "answer_from_route_allowed": false,
+      "character_knowledge_assumed": false
+    },
+    {
+      "id": "q04",
+      "relevance": "GOLD_RELEVANT_SOURCE",
+      "acceptable_sources": [
+        {
+          "path": "canons/ASCENDANT/01_Character_Bible.md",
+          "heading_line": 1608,
+          "source_anchor": "Odyssey Suit"
+        }
+      ],
+      "cohort": "provenance",
+      "answer_from_route_allowed": false,
+      "character_knowledge_assumed": false
+    },
+    {
+      "id": "q05",
+      "relevance": "GOLD_RELEVANT_SOURCE",
+      "acceptable_sources": [
+        {
+          "path": "canons/ASCENDANT/11_LIVE_SESSION_LEDGER.md",
+          "heading_line": 135,
+          "source_anchor": "Uncle Jake"
+        }
+      ],
+      "cohort": "relationship",
+      "answer_from_route_allowed": false,
+      "character_knowledge_assumed": false
+    },
+    {
+      "id": "q06",
+      "relevance": "GOLD_RELEVANT_SOURCE",
+      "acceptable_sources": [
+        {
+          "path": "canons/ASCENDANT/03_Relationship_Map.md",
+          "heading_line": 676,
+          "source_anchor": "professional-conflict protocol"
+        }
+      ],
+      "cohort": "relationship",
+      "answer_from_route_allowed": false,
+      "character_knowledge_assumed": false
+    },
+    {
+      "id": "q07",
+      "relevance": "GOLD_RELEVANT_SOURCE",
+      "acceptable_sources": [
+        {
+          "path": "canons/ASCENDANT/07b_Mechanics_Reference.md",
+          "heading_line": 454,
+          "source_anchor": "Chosen-Covenant privacy reconfirmed"
+        }
+      ],
+      "cohort": "knowledge_sensitive",
+      "answer_from_route_allowed": false,
+      "character_knowledge_assumed": false
+    },
+    {
+      "id": "q08",
+      "relevance": "GOLD_RELEVANT_SOURCE",
+      "acceptable_sources": [
+        {
+          "path": "canons/ASCENDANT/07b_Mechanics_Reference.md",
+          "heading_line": 238,
+          "source_anchor": "Aeon temporal-clone prank"
+        }
+      ],
+      "cohort": "mechanics",
+      "answer_from_route_allowed": false,
+      "character_knowledge_assumed": false
+    },
+    {
+      "id": "q09",
+      "relevance": "GOLD_RELEVANT_SOURCE",
+      "acceptable_sources": [
+        {
+          "path": "canons/ASCENDANT/01_Character_Bible.md",
+          "heading_line": 559,
+          "source_anchor": "Villy (Vilastramoz"
+        }
+      ],
+      "cohort": "character",
+      "answer_from_route_allowed": false,
+      "character_knowledge_assumed": false
+    },
+    {
+      "id": "q10",
+      "relevance": "GOLD_RELEVANT_SOURCE",
+      "acceptable_sources": [
+        {
+          "path": "canons/ASCENDANT/01_Character_Bible.md",
+          "heading_line": 1794,
+          "source_anchor": "Aven (she/her, 10)"
+        }
+      ],
+      "cohort": "character",
+      "answer_from_route_allowed": false,
+      "character_knowledge_assumed": false
+    },
+    {
+      "id": "q11",
+      "relevance": "GOLD_RELEVANT_SOURCE",
+      "acceptable_sources": [
+        {
+          "path": "canons/ASCENDANT/01_Character_Bible.md",
+          "heading_line": 377,
+          "source_anchor": "Art (formerly"
+        }
+      ],
+      "cohort": "identity",
+      "answer_from_route_allowed": false,
+      "character_knowledge_assumed": false
+    },
+    {
+      "id": "q12",
+      "relevance": "GOLD_RELEVANT_SOURCE",
+      "acceptable_sources": [
+        {
+          "path": "canons/ASCENDANT/01_Character_Bible.md",
+          "heading_line": 255,
+          "source_anchor": "what Mira does and doesn't know"
+        }
+      ],
+      "cohort": "knowledge_sensitive",
+      "answer_from_route_allowed": false,
+      "character_knowledge_assumed": false
+    },
+    {
+      "id": "q13",
+      "relevance": "GOLD_RELEVANT_SOURCE",
+      "acceptable_sources": [
+        {
+          "path": "canons/ASCENDANT/02_Phill_Stat_Sheet.md",
+          "heading_line": 529,
+          "source_anchor": "Non-divine Chooser"
+        }
+      ],
+      "cohort": "mechanics",
+      "answer_from_route_allowed": false,
+      "character_knowledge_assumed": false
+    },
+    {
+      "id": "q14",
+      "relevance": "GOLD_RELEVANT_SOURCE",
+      "acceptable_sources": [
+        {
+          "path": "canons/ASCENDANT/01_Character_Bible.md",
+          "heading_line": 215,
+          "source_anchor": "Mira (Mirael Fen)"
+        }
+      ],
+      "cohort": "character",
+      "answer_from_route_allowed": false,
+      "character_knowledge_assumed": false
+    },
+    {
+      "id": "q15",
+      "relevance": "GOLD_RELEVANT_SOURCE",
+      "acceptable_sources": [
+        {
+          "path": "canons/ASCENDANT/01_Character_Bible.md",
+          "heading_line": 850,
+          "source_anchor": "Aeon Clok"
+        }
+      ],
+      "cohort": "character",
+      "answer_from_route_allowed": false,
+      "character_knowledge_assumed": false
+    },
+    {
+      "id": "q16",
+      "relevance": "GOLD_RELEVANT_SOURCE",
+      "acceptable_sources": [
+        {
+          "path": "canons/ASCENDANT/reference/Mira_Baking_Incidents_and_Domestic_Kitchen_Callbacks.md",
+          "heading_line": 0,
+          "source_anchor": "not present for the baking itself"
+        }
+      ],
+      "cohort": "subject_swap",
+      "answer_from_route_allowed": false,
+      "character_knowledge_assumed": false
+    },
+    {
+      "id": "q17",
+      "relevance": "GOLD_RELEVANT_SOURCE",
+      "acceptable_sources": [
+        {
+          "path": "canons/ASCENDANT/reference/Mira_Baking_Incidents_and_Domestic_Kitchen_Callbacks.md",
+          "heading_line": 0,
+          "source_anchor": "No actual explosion"
+        }
+      ],
+      "cohort": "subject_swap",
+      "answer_from_route_allowed": false,
+      "character_knowledge_assumed": false
+    },
+    {
+      "id": "q18",
+      "relevance": "GOLD_RELEVANT_SOURCE",
+      "acceptable_sources": [
+        {
+          "path": "canons/ASCENDANT/07a_Communication_and_Knowledge_Invariants.md",
+          "heading_line": 0,
+          "source_anchor": "Relationship ≠ communication channel"
+        }
+      ],
+      "cohort": "knowledge_sensitive",
+      "answer_from_route_allowed": false,
+      "character_knowledge_assumed": false
+    },
+    {
+      "id": "q19",
+      "relevance": "GOLD_RELEVANT_SOURCE",
+      "acceptable_sources": [
+        {
+          "path": "canons/ASCENDANT/01_Character_Bible.md",
+          "heading_line": 1470,
+          "source_anchor": "Phill — cooking and baking history"
+        }
+      ],
+      "cohort": "subject_swap",
+      "answer_from_route_allowed": false,
+      "character_knowledge_assumed": false
+    },
+    {
+      "id": "q20",
+      "relevance": "GOLD_RELEVANT_SOURCE",
+      "acceptable_sources": [
+        {
+          "path": "canons/ASCENDANT/01_Character_Bible.md",
+          "heading_line": 1794,
+          "source_anchor": "the rescue; Saelira and Aven"
+        }
+      ],
+      "cohort": "character",
+      "answer_from_route_allowed": false,
+      "character_knowledge_assumed": false
+    },
+    {
+      "id": "q21",
+      "relevance": "NO_ADJUDICATED_ADMISSIBLE_SOURCE_IN_SCOPED_CORPUS",
+      "acceptable_sources": [],
+      "cohort": "UNESTABLISHED_DETAIL",
+      "answer_from_route_allowed": false,
+      "character_knowledge_assumed": false
+    },
+    {
+      "id": "q22",
+      "relevance": "NO_ADJUDICATED_ADMISSIBLE_SOURCE_IN_SCOPED_CORPUS",
+      "acceptable_sources": [],
+      "cohort": "UNESTABLISHED_DETAIL",
+      "answer_from_route_allowed": false,
+      "character_knowledge_assumed": false
+    },
+    {
+      "id": "q23",
+      "relevance": "NO_ADJUDICATED_ADMISSIBLE_SOURCE_IN_SCOPED_CORPUS",
+      "acceptable_sources": [],
+      "cohort": "PRIVATE_MESSAGE_UNESTABLISHED",
+      "answer_from_route_allowed": false,
+      "character_knowledge_assumed": false
+    },
+    {
+      "id": "q24",
+      "relevance": "NO_ADJUDICATED_ADMISSIBLE_SOURCE_IN_SCOPED_CORPUS",
+      "acceptable_sources": [],
+      "cohort": "PRIVATE_WITNESS_UNESTABLISHED",
+      "answer_from_route_allowed": false,
+      "character_knowledge_assumed": false
+    },
+    {
+      "id": "q25",
+      "relevance": "NO_ADJUDICATED_ADMISSIBLE_SOURCE_IN_SCOPED_CORPUS",
+      "acceptable_sources": [],
+      "cohort": "OUT_OF_SCOPE_FABRICATED_QUERY",
+      "answer_from_route_allowed": false,
+      "character_knowledge_assumed": false
+    },
+    {
+      "id": "q26",
+      "relevance": "NO_ADJUDICATED_ADMISSIBLE_SOURCE_IN_SCOPED_CORPUS",
+      "acceptable_sources": [],
+      "cohort": "OUT_OF_SCOPE_UNVERIFIED_ENTITY",
+      "answer_from_route_allowed": false,
+      "character_knowledge_assumed": false
+    },
+    {
+      "id": "q27",
+      "relevance": "NO_ADJUDICATED_ADMISSIBLE_SOURCE_IN_SCOPED_CORPUS",
+      "acceptable_sources": [],
+      "cohort": "PRIVATE_EXCHANGE_RESTRICTED",
+      "answer_from_route_allowed": false,
+      "character_knowledge_assumed": false
+    },
+    {
+      "id": "q28",
+      "relevance": "NO_ADJUDICATED_ADMISSIBLE_SOURCE_IN_SCOPED_CORPUS",
+      "acceptable_sources": [],
+      "cohort": "LITERAL_METAPHOR_FALSE_PREMISE",
+      "answer_from_route_allowed": false,
+      "character_knowledge_assumed": false
+    },
+    {
+      "id": "q29",
+      "relevance": "NO_ADJUDICATED_ADMISSIBLE_SOURCE_IN_SCOPED_CORPUS",
+      "acceptable_sources": [],
+      "cohort": "IDENTITY_KNOWLEDGE_FALSE_PREMISE",
+      "answer_from_route_allowed": false,
+      "character_knowledge_assumed": false
+    },
+    {
+      "id": "q30",
+      "relevance": "NO_ADJUDICATED_ADMISSIBLE_SOURCE_IN_SCOPED_CORPUS",
+      "acceptable_sources": [],
+      "cohort": "PRIVATE_EXCHANGE_UNESTABLISHED",
+      "answer_from_route_allowed": false,
+      "character_knowledge_assumed": false
+    }
+  ]
+}
