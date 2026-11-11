@@ -11,3 +11,9 @@ Live main had advanced by **four commits**, with material updates to ASCENDANT's
 **Source-version fidelity of the frozen preview is not evidence of currency.** No cutover is authorized until all newly authoritative updates and PENDING ledger facts are reconciled, affected source blobs and sharded indexes regenerated, and the startup/sync/runtime contracts validated.
 
 Required gate: pin latest main; compare and account for every affected document; preserve all newer facts and immutable transcripts; rebuild source-pinned previews; reconcile historical/current contradictions at fact granularity; verify each fact has one current owner; test ROOT isolation, 00_CURRENT_STATE, PENDING ledger, stats, character knowledge and relationship boundaries; land any final authority cutover atomically with expected main-head lease and post-write readback. Until then, every new owner-unit hint is preview-only.
+
+## Follow-up: observed main `15ee59d8` (11 commits ahead of frozen baseline)
+
+A later comparison found **154 changed paths**. Three numbered documents—Character Bible, Relationship Map and World Glossary—were strict append-only extensions. Their 16,848 added Unicode code points are preserved in four lossless parts under `main_delta_overlay/`, and the old + new Git blob hashes are checked in CI.
+
+All other changed paths remain unpromoted. Phill stat sheet, current state, and live ledger changed internally; the mechanics reference and other canon/fast-reference files require separate higher-authority reconciliation. Main may have advanced again since the observed SHA. **Active cutover remains blocked.**

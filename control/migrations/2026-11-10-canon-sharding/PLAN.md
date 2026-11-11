@@ -1,6 +1,6 @@
 # Canon sharding migration — development branch only
 
-**Status:** Lossless preview shards, subject routes, candidate ownership, Umbra historical triage and 1,667 cross-domain mixed-topic source units have been staged. No active authority or runtime cutover. New live-main canon changes require reconciliation before promotion.
+**Status:** Original previews remain non-authoritative. Newer-main append-only suffixes are now independently reconstructable for Character Bible, Relationship Map and World Glossary. Other authority and PENDING-ledger changes remain cutover blockers.
 
 **Development branch:** `work/canon-sharding-2026-11-10` at original parent `8a014271b84085fb27a954bf012f9b9fc0f20807`.
 
@@ -128,3 +128,11 @@ Of 415 units carrying explicit leading bold labels, 94 receive conservative *can
 Source-unit validator recomputes all boundaries, source SHAs, labels, hints, keyword-risk flags and coverage. CI rejects missing/modified units and attempted authority activation.
 
 **Blocking source drift:** after this project's original frozen baseline, live `main` advanced four commits, changing at least Character Bible, Phill stat sheet, current state and ledger. See `normalization/owner_units/BASELINE_DRIFT.md`; the new source versions must be integrated and all affected indexes rebuilt before any live cutover.
+
+## Phase 3b — pinned newer-main source append overlay
+
+At observed live `main` SHA `15ee59d84228d381ba65e796758bf12a8d0b0df3`, 11 commits and 154 changed paths separate the active canon from the frozen `8a014271` migration baseline. Character Bible (10,439 new Unicode characters/five headings), Relationship Map (5,232/five) and World Glossary (1,177/one) are **strict append-only extensions** of their frozen source blobs.
+
+Four small delta parts (16,848 exact new characters total) can be concatenated with the original unchanged numbered files to reproduce *exactly* each observed new Git blob SHA. [Source manifest](main_delta_overlay/manifest.json) and [154-path drift inventory](main_delta_overlay/changed_files.json) are checked by `control/tools/validate_main_delta_overlay.py` and CI corruption tests.
+
+**Not an authority cutover or complete rebase.** Phill's stat sheet, current state, and live ledger have nonappend edits; the mechanics reference and numerous other canon/mirror and transcript records also changed. Their fact/knowledge/precedence review remains outstanding, especially latest PENDING/PARTIAL entries. The overlay is frozen to one observed main SHA: later main changes must be checked again before merging. The active manifest and startup/sync router are not changed.

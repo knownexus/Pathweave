@@ -1,0 +1,133 @@
+{
+  "schema": 1,
+  "kind": "NON_AUTHORITY_MAIN_APPEND_ONLY_OVERLAY",
+  "authority_mode": "preview_only",
+  "frozen_base_ref": "8a014271b84085fb27a954bf012f9b9fc0f20807",
+  "observed_main_sha": "15ee59d84228d381ba65e796758bf12a8d0b0df3",
+  "as_of_utc": "2026-11-11",
+  "canonical_ref": "main",
+  "scope": "safe_append_only_sources_only",
+  "sources": [
+    {
+      "domain": "character_bible",
+      "source_path": "canons/ASCENDANT/01_Character_Bible.md",
+      "old_blob_sha": "369652f15c1378023b76f5095cab236a11a97ce9",
+      "new_blob_sha": "dddf70abee722651fa6b781c3c7144c3216bb624",
+      "old_chars": 301777,
+      "new_chars": 312216,
+      "added_chars": 10439,
+      "parts": [
+        {
+          "path": "control/migrations/2026-11-10-canon-sharding/main_delta_overlay/character_bible/part-000.md",
+          "blob_sha": "29a74e2fe197992703cada68621e7e3e2ce5c1c1",
+          "chars": 7800
+        },
+        {
+          "path": "control/migrations/2026-11-10-canon-sharding/main_delta_overlay/character_bible/part-001.md",
+          "blob_sha": "6308f16039b8a2ba22a4e2387e93d54e0f17690d",
+          "chars": 2639
+        }
+      ],
+      "appended_headings": [
+        {
+          "heading": "## 10 November — ALT-SYNC-20261110-106 (source `TX-ASC-20261110-006` (CAP 000115), callback 187)",
+          "source_start_char": 301778,
+          "source_end_char": 302602
+        },
+        {
+          "heading": "## 10 November, Phill's facility tour (continued) — ALT-SYNC-20261110-107 (sources `TX-ASC-20261110-007`–`-011`, callbacks 188–190)",
+          "source_start_char": 302602,
+          "source_end_char": 304942
+        },
+        {
+          "heading": "## 11 November — Villy's family (ALT-SYNC-20261111-108; sources `TX-ASC-20261111-001` (CAP 000116) and `TX-ASC-20261111-002`–`-004`, callback 191)",
+          "source_start_char": 304942,
+          "source_end_char": 307414
+        },
+        {
+          "heading": "## 11 November — the rescue offer, Saelira and Aven met (ALT-SYNC-20261111-109; sources `TX-ASC-20261111-005`–`-009` (\"Branch · The talk\"), callbacks 192–194)",
+          "source_start_char": 307414,
+          "source_end_char": 309691
+        },
+        {
+          "heading": "## 11 November — the rescue; Saelira and Aven in the present (ALT-SYNC-20261111-110; sources `TX-ASC-20261111-010`–`-029` (\"Branch · The talk\", 225 msgs), callbacks 195–197)",
+          "source_start_char": 309691,
+          "source_end_char": 312216
+        }
+      ]
+    },
+    {
+      "domain": "relationship_map",
+      "source_path": "canons/ASCENDANT/03_Relationship_Map.md",
+      "old_blob_sha": "2c3d9d2093b9d36f99a15538f27164f8eec00414",
+      "new_blob_sha": "98811adbec62f96d3dd48f37408e7183205bb2c0",
+      "old_chars": 198858,
+      "new_chars": 204090,
+      "added_chars": 5232,
+      "parts": [
+        {
+          "path": "control/migrations/2026-11-10-canon-sharding/main_delta_overlay/relationship_map/part-000.md",
+          "blob_sha": "6e765f52d44c833a04b30119255b78deca7f46b9",
+          "chars": 5232
+        }
+      ],
+      "appended_headings": [
+        {
+          "heading": "## Currentization — ALT-SYNC-20261110-107 (sources `TX-ASC-20261110-007`–`-011`, callbacks 188–190)",
+          "source_start_char": 198859,
+          "source_end_char": 199968
+        },
+        {
+          "heading": "## Currentization — ALT-SYNC-20261111-108 (sources `TX-ASC-20261111-001` (CAP 000116) and `TX-ASC-20261111-002`–`-004`, callback 191)",
+          "source_start_char": 199968,
+          "source_end_char": 201072
+        },
+        {
+          "heading": "## Currentization — ALT-SYNC-20261111-109 (sources `TX-ASC-20261111-005`–`-009` (\"Branch · The talk\"), callbacks 192–194)",
+          "source_start_char": 201072,
+          "source_end_char": 202408
+        },
+        {
+          "heading": "## Currentization — ALT-SYNC-20261111-110 (sources `TX-ASC-20261111-010`–`-029` (\"Branch · The talk\", 225 msgs), callbacks 195–197)",
+          "source_start_char": 202408,
+          "source_end_char": 203680
+        },
+        {
+          "heading": "## Currentization — ALT-SYNC-20261111-112 (source `TX-ASC-20261111-031`, callback 199)",
+          "source_start_char": 203680,
+          "source_end_char": 204090
+        }
+      ]
+    },
+    {
+      "domain": "world_glossary",
+      "source_path": "canons/ASCENDANT/10_World_Glossary.md",
+      "old_blob_sha": "767c7819b130792ca1294760d7692c163b80cd66",
+      "new_blob_sha": "32ae67b9465488fe6f700b27c200d14fe57669d1",
+      "old_chars": 82544,
+      "new_chars": 83721,
+      "added_chars": 1177,
+      "parts": [
+        {
+          "path": "control/migrations/2026-11-10-canon-sharding/main_delta_overlay/world_glossary/part-000.md",
+          "blob_sha": "e8bf012c8e8a00845101f5e5d6f6c206425b3a96",
+          "chars": 1177
+        }
+      ],
+      "appended_headings": [
+        {
+          "heading": "## Additions — ALT-SYNC-20261110-107 (sources `TX-ASC-20261110-007`–`-011`, callbacks 188–190)",
+          "source_start_char": 82545,
+          "source_end_char": 83721
+        }
+      ]
+    }
+  ],
+  "cutover_status": "BLOCKED_PENDING_MAIN_REBASE_AND_ALL_AUTHORITATIVE_RECONCILIATION",
+  "limitations": [
+    "Frozen engineering branch contains old numbered canon; overlay does not modify those sources.",
+    "Only these three sources proven append-only; changed stat sheet, state and ledger require separate full reconciliation.",
+    "Observed main snapshot may have advanced after this SHA; reverify before cutover.",
+    "No source-section or claim is promoted to active authority."
+  ]
+}

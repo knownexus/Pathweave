@@ -33,3 +33,7 @@ Validation: `python3 control/tools/validate_canon_shard_previews.py validate` pl
 ## Cross-document mixed-topic source routing
 
 [Exact source-unit index of 116 review sections](normalization/owner_units/README.md): 1,667 units in 21 review-sized parts, 94 conservative ownership hints, every section still pending. [Live-main rebase blocker](normalization/owner_units/BASELINE_DRIFT.md).
+
+## Newer-main append-only source overlay
+
+[Four exact delta shards and versioned 154-path drift inventory](main_delta_overlay/README.md), pinned to the observed newer main revision. Reconstructs appended source text but does **not** reconcile stat, state, ledger or activate authority.

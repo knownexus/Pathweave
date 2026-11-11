@@ -718,6 +718,31 @@ if mixed_owner_manifest.is_file():
         except Exception as exc:
             error(f"mixed-section owner-unit validation failed: {exc}")
 
+# Pinned newer-main append-only delta overlay integrity (not active authority).
+delta_root = ROOT / "control/migrations/2026-11-10-canon-sharding/main_delta_overlay"
+if delta_root.is_dir():
+    delta_manifest = delta_root / "manifest.json"
+    delta_script = ROOT / "control/tools/validate_main_delta_overlay.py"
+    if not delta_manifest.is_file() or not delta_script.is_file():
+        error("newer-main delta overlay is missing manifest or verifier")
+    else:
+        try:
+            delta_spec = importlib.util.spec_from_file_location(
+                "validate_main_delta_overlay", delta_script
+            )
+            if delta_spec is None or delta_spec.loader is None:
+                raise ValueError("cannot import newer-main delta verifier")
+            delta_module = importlib.util.module_from_spec(delta_spec)
+            delta_spec.loader.exec_module(delta_module)
+            delta_receipt = delta_module.validate(ROOT)
+            print(
+                "ASCENDANT frozen-main bridge: "
+                f"{delta_receipt['appended_total_codepoints']} appended source characters; "
+                "cutover BLOCKED"
+            )
+        except Exception as exc:
+            error(f"newer-main appendix bridge validation failed: {exc}")
+
 # Startup budget -------------------------------------------------------------
 # The core set startup_check.py emits must stay small enough for a fast,
 # reliable [[start]]. Over budget means it is time to rotate the ledger/state.

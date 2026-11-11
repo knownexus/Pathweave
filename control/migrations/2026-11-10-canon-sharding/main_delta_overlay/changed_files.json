@@ -1,0 +1,1090 @@
+{
+  "schema": 1,
+  "kind": "NON_AUTHORITY_OBSERVED_MAIN_CHANGE_INVENTORY",
+  "authority_mode": "preview_only",
+  "baseline_ref": "8a014271b84085fb27a954bf012f9b9fc0f20807",
+  "observed_main_sha": "15ee59d84228d381ba65e796758bf12a8d0b0df3",
+  "scope": "all_changed_paths_since_frozen_base",
+  "git_compare_count": 154,
+  "commits_ahead": 11,
+  "paths": [
+    {
+      "path": "canons/ASCENDANT/00_CURRENT_STATE.md",
+      "status": "modified",
+      "additions": 16,
+      "deletions": 9,
+      "cutover_review": "critical_nonappend_or_unverified_blocker"
+    },
+    {
+      "path": "canons/ASCENDANT/01_Character_Bible.md",
+      "status": "modified",
+      "additions": 100,
+      "deletions": 0,
+      "cutover_review": "append_only_overlay_pinned"
+    },
+    {
+      "path": "canons/ASCENDANT/02_Phill_Stat_Sheet.md",
+      "status": "modified",
+      "additions": 45,
+      "deletions": 2,
+      "cutover_review": "critical_nonappend_or_unverified_blocker"
+    },
+    {
+      "path": "canons/ASCENDANT/03_Relationship_Map.md",
+      "status": "modified",
+      "additions": 34,
+      "deletions": 0,
+      "cutover_review": "append_only_overlay_pinned"
+    },
+    {
+      "path": "canons/ASCENDANT/04_Timeline.md",
+      "status": "modified",
+      "additions": 44,
+      "deletions": 0,
+      "cutover_review": "canon_related_review_required"
+    },
+    {
+      "path": "canons/ASCENDANT/05_Open_Threads_and_Unfinished_Business.md",
+      "status": "modified",
+      "additions": 62,
+      "deletions": 1,
+      "cutover_review": "canon_related_review_required"
+    },
+    {
+      "path": "canons/ASCENDANT/06_Resolved_Threads.md",
+      "status": "modified",
+      "additions": 4,
+      "deletions": 0,
+      "cutover_review": "canon_related_review_required"
+    },
+    {
+      "path": "canons/ASCENDANT/07b_Mechanics_Reference.md",
+      "status": "modified",
+      "additions": 44,
+      "deletions": 0,
+      "cutover_review": "critical_nonappend_or_unverified_blocker"
+    },
+    {
+      "path": "canons/ASCENDANT/08_Retcons_and_Corrections.md",
+      "status": "modified",
+      "additions": 28,
+      "deletions": 0,
+      "cutover_review": "canon_related_review_required"
+    },
+    {
+      "path": "canons/ASCENDANT/09_Open_Questions.md",
+      "status": "modified",
+      "additions": 32,
+      "deletions": 0,
+      "cutover_review": "canon_related_review_required"
+    },
+    {
+      "path": "canons/ASCENDANT/10_World_Glossary.md",
+      "status": "modified",
+      "additions": 11,
+      "deletions": 0,
+      "cutover_review": "append_only_overlay_pinned"
+    },
+    {
+      "path": "canons/ASCENDANT/11_LIVE_SESSION_LEDGER.md",
+      "status": "modified",
+      "additions": 50,
+      "deletions": 44,
+      "cutover_review": "critical_nonappend_or_unverified_blocker"
+    },
+    {
+      "path": "canons/ASCENDANT/12_TRANSCRIPT_INDEX.md",
+      "status": "modified",
+      "additions": 37,
+      "deletions": 1,
+      "cutover_review": "canon_related_review_required"
+    },
+    {
+      "path": "canons/ASCENDANT/character_sheets/current/Caleb_Thayne_Character_Sheet.md",
+      "status": "modified",
+      "additions": 3,
+      "deletions": 0,
+      "cutover_review": "canon_related_review_required"
+    },
+    {
+      "path": "canons/ASCENDANT/character_sheets/current/Jake_Thayne_Character_Sheet.md",
+      "status": "modified",
+      "additions": 9,
+      "deletions": 0,
+      "cutover_review": "canon_related_review_required"
+    },
+    {
+      "path": "canons/ASCENDANT/character_sheets/current/Mira_Character_Sheet.md",
+      "status": "modified",
+      "additions": 6,
+      "deletions": 0,
+      "cutover_review": "canon_related_review_required"
+    },
+    {
+      "path": "canons/ASCENDANT/character_sheets/current/Nevermore_Eve_Character_Sheet.md",
+      "status": "modified",
+      "additions": 12,
+      "deletions": 0,
+      "cutover_review": "canon_related_review_required"
+    },
+    {
+      "path": "canons/ASCENDANT/character_sheets/current/Phill_Character_Sheet.md",
+      "status": "modified",
+      "additions": 14,
+      "deletions": 0,
+      "cutover_review": "canon_related_review_required"
+    },
+    {
+      "path": "canons/ASCENDANT/character_sheets/current/Umbra_Character_Sheet.md",
+      "status": "modified",
+      "additions": 4,
+      "deletions": 0,
+      "cutover_review": "canon_related_review_required"
+    },
+    {
+      "path": "canons/ASCENDANT/character_sheets/current/Villy_Character_Sheet.md",
+      "status": "modified",
+      "additions": 18,
+      "deletions": 0,
+      "cutover_review": "canon_related_review_required"
+    },
+    {
+      "path": "canons/ASCENDANT/ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261111-109.md",
+      "status": "added",
+      "additions": 207,
+      "deletions": 0,
+      "cutover_review": "canon_related_review_required"
+    },
+    {
+      "path": "canons/ASCENDANT/reference/00_CALLBACK_KNOWLEDGE_BOUNDARIES.md",
+      "status": "modified",
+      "additions": 6,
+      "deletions": 0,
+      "cutover_review": "canon_related_review_required"
+    },
+    {
+      "path": "canons/ASCENDANT/reference/00_REVERSE_PROVENANCE_MAP.md",
+      "status": "modified",
+      "additions": 4,
+      "deletions": 0,
+      "cutover_review": "canon_related_review_required"
+    },
+    {
+      "path": "canons/ASCENDANT/reference/Mira_Baking_Incidents_and_Domestic_Kitchen_Callbacks.md",
+      "status": "added",
+      "additions": 52,
+      "deletions": 0,
+      "cutover_review": "canon_related_review_required"
+    },
+    {
+      "path": "canons/ASCENDANT/reference/Phill_Crafting_Projects.md",
+      "status": "modified",
+      "additions": 8,
+      "deletions": 0,
+      "cutover_review": "canon_related_review_required"
+    },
+    {
+      "path": "canons/ASCENDANT/reference/Phill_Private_Library_and_Research_Facility.md",
+      "status": "modified",
+      "additions": 43,
+      "deletions": 1,
+      "cutover_review": "canon_related_review_required"
+    },
+    {
+      "path": "canons/ASCENDANT/reference/transcript_callback_index/00_TRANSCRIPT_CALLBACK_INDEX.md",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1,
+      "cutover_review": "canon_related_review_required"
+    },
+    {
+      "path": "canons/ASCENDANT/reference/transcript_callback_index/033_ASCENDANT_Sealed_Live_Spools_Parts7_to8.md",
+      "status": "modified",
+      "additions": 7,
+      "deletions": 3,
+      "cutover_review": "canon_related_review_required"
+    },
+    {
+      "path": "canons/ASCENDANT/reference/transcript_callback_index/187_ASCENDANT_20261110_Villy_Meets_Filo_and_the_First_Competition_Entry.md",
+      "status": "added",
+      "additions": 13,
+      "deletions": 0,
+      "cutover_review": "canon_related_review_required"
+    },
+    {
+      "path": "canons/ASCENDANT/reference/transcript_callback_index/188_ASCENDANT_20261110_Umbral_Lotus_Engagement_News_for_Villy_and_the_Intruder_Test.md",
+      "status": "added",
+      "additions": 30,
+      "deletions": 0,
+      "cutover_review": "canon_related_review_required"
+    },
+    {
+      "path": "canons/ASCENDANT/reference/transcript_callback_index/189_ASCENDANT_20261110_Villy_in_the_Library_Legacy_Books_Blue_and_Avatar_Simulations.md",
+      "status": "added",
+      "additions": 23,
+      "deletions": 0,
+      "cutover_review": "canon_related_review_required"
+    },
+    {
+      "path": "canons/ASCENDANT/reference/transcript_callback_index/190_ASCENDANT_20261110_Phills_Study_Unborrowed_Principle_Transcendence_Costs_and_the_Abyss_Test.md",
+      "status": "added",
+      "additions": 55,
+      "deletions": 0,
+      "cutover_review": "canon_related_review_required"
+    },
+    {
+      "path": "canons/ASCENDANT/reference/transcript_callback_index/191_ASCENDANT_20261111_The_Talk_Villy_Saelira_Aven_and_the_Bucket.md",
+      "status": "added",
+      "additions": 57,
+      "deletions": 0,
+      "cutover_review": "canon_related_review_required"
+    },
+    {
+      "path": "canons/ASCENDANT/reference/transcript_callback_index/192_ASCENDANT_20261111_Branch_Overlap_Being_Allowed_to_Enjoy_Life_and_the_Improvement_Confessions.md",
+      "status": "added",
+      "additions": 48,
+      "deletions": 0,
+      "cutover_review": "canon_related_review_required"
+    },
+    {
+      "path": "canons/ASCENDANT/reference/transcript_callback_index/193_ASCENDANT_20261111_The_Offer_the_Memorial_Stones_and_the_Counterfactual_Precognition.md",
+      "status": "added",
+      "additions": 28,
+      "deletions": 0,
+      "cutover_review": "canon_related_review_required"
+    },
+    {
+      "path": "canons/ASCENDANT/reference/transcript_callback_index/194_ASCENDANT_20261111_Saelira_and_Aven_in_the_Soul_Space.md",
+      "status": "added",
+      "additions": 35,
+      "deletions": 0,
+      "cutover_review": "canon_related_review_required"
+    },
+    {
+      "path": "canons/ASCENDANT/reference/transcript_callback_index/195_ASCENDANT_20261111_Sparing_the_Pain_Family_Days_and_Uncle_Phill.md",
+      "status": "added",
+      "additions": 48,
+      "deletions": 0,
+      "cutover_review": "canon_related_review_required"
+    },
+    {
+      "path": "canons/ASCENDANT/reference/transcript_callback_index/196_ASCENDANT_20261111_The_Rescue_Arrival_and_Pancakes.md",
+      "status": "added",
+      "additions": 19,
+      "deletions": 0,
+      "cutover_review": "canon_related_review_required"
+    },
+    {
+      "path": "canons/ASCENDANT/reference/transcript_callback_index/197_ASCENDANT_20261111_Eve_the_Botany_Labs_Saelira_Hired_and_the_Second_Garden.md",
+      "status": "added",
+      "additions": 23,
+      "deletions": 0,
+      "cutover_review": "canon_related_review_required"
+    },
+    {
+      "path": "canons/ASCENDANT/reference/transcript_callback_index/198_ASCENDANT_20261111_Back_to_Jakes_Lab.md",
+      "status": "added",
+      "additions": 7,
+      "deletions": 0,
+      "cutover_review": "canon_related_review_required"
+    },
+    {
+      "path": "canons/ASCENDANT/reference/transcript_callback_index/199_ASCENDANT_20261111_Telling_Jake_Uncle_Jake.md",
+      "status": "added",
+      "additions": 9,
+      "deletions": 0,
+      "cutover_review": "canon_related_review_required"
+    },
+    {
+      "path": "canons/ASCENDANT/skill_sheets/Phill_Current_Mechanics.md",
+      "status": "modified",
+      "additions": 16,
+      "deletions": 0,
+      "cutover_review": "canon_related_review_required"
+    },
+    {
+      "path": "canons/ASCENDANT/transcript_archive/source_imports/2026-11-10/Pathweave_connected_2026-11-10T22-59-14-269Z_part-001-of-005.md",
+      "status": "added",
+      "additions": 252,
+      "deletions": 0,
+      "cutover_review": "canon_related_review_required"
+    },
+    {
+      "path": "canons/ASCENDANT/transcript_archive/source_imports/2026-11-10/Pathweave_connected_2026-11-10T22-59-14-269Z_part-002-of-005.md",
+      "status": "added",
+      "additions": 246,
+      "deletions": 0,
+      "cutover_review": "canon_related_review_required"
+    },
+    {
+      "path": "canons/ASCENDANT/transcript_archive/source_imports/2026-11-10/Pathweave_connected_2026-11-10T22-59-14-269Z_part-003-of-005.md",
+      "status": "added",
+      "additions": 219,
+      "deletions": 0,
+      "cutover_review": "canon_related_review_required"
+    },
+    {
+      "path": "canons/ASCENDANT/transcript_archive/source_imports/2026-11-10/Pathweave_connected_2026-11-10T22-59-14-269Z_part-004-of-005.md",
+      "status": "added",
+      "additions": 176,
+      "deletions": 0,
+      "cutover_review": "canon_related_review_required"
+    },
+    {
+      "path": "canons/ASCENDANT/transcript_archive/source_imports/2026-11-10/Pathweave_connected_2026-11-10T22-59-14-269Z_part-005-of-005.md",
+      "status": "added",
+      "additions": 168,
+      "deletions": 0,
+      "cutover_review": "canon_related_review_required"
+    },
+    {
+      "path": "canons/ASCENDANT/transcript_archive/source_imports/2026-11-11/Branch_The_talk_2026-11-11T04-50-29-727Z_part-001-of-005.md",
+      "status": "added",
+      "additions": 333,
+      "deletions": 0,
+      "cutover_review": "canon_related_review_required"
+    },
+    {
+      "path": "canons/ASCENDANT/transcript_archive/source_imports/2026-11-11/Branch_The_talk_2026-11-11T04-50-29-727Z_part-002-of-005.md",
+      "status": "added",
+      "additions": 156,
+      "deletions": 0,
+      "cutover_review": "canon_related_review_required"
+    },
+    {
+      "path": "canons/ASCENDANT/transcript_archive/source_imports/2026-11-11/Branch_The_talk_2026-11-11T04-50-29-727Z_part-003-of-005.md",
+      "status": "added",
+      "additions": 145,
+      "deletions": 0,
+      "cutover_review": "canon_related_review_required"
+    },
+    {
+      "path": "canons/ASCENDANT/transcript_archive/source_imports/2026-11-11/Branch_The_talk_2026-11-11T04-50-29-727Z_part-004-of-005.md",
+      "status": "added",
+      "additions": 200,
+      "deletions": 0,
+      "cutover_review": "canon_related_review_required"
+    },
+    {
+      "path": "canons/ASCENDANT/transcript_archive/source_imports/2026-11-11/Branch_The_talk_2026-11-11T04-50-29-727Z_part-005-of-005.md",
+      "status": "added",
+      "additions": 137,
+      "deletions": 0,
+      "cutover_review": "canon_related_review_required"
+    },
+    {
+      "path": "canons/ASCENDANT/transcript_archive/source_imports/2026-11-11/Branch_The_talk_2026-11-11T16-36-27-599Z_part-001-of-020.md",
+      "status": "added",
+      "additions": 96,
+      "deletions": 0,
+      "cutover_review": "canon_related_review_required"
+    },
+    {
+      "path": "canons/ASCENDANT/transcript_archive/source_imports/2026-11-11/Branch_The_talk_2026-11-11T16-36-27-599Z_part-002-of-020.md",
+      "status": "added",
+      "additions": 129,
+      "deletions": 0,
+      "cutover_review": "canon_related_review_required"
+    },
+    {
+      "path": "canons/ASCENDANT/transcript_archive/source_imports/2026-11-11/Branch_The_talk_2026-11-11T16-36-27-599Z_part-003-of-020.md",
+      "status": "added",
+      "additions": 51,
+      "deletions": 0,
+      "cutover_review": "canon_related_review_required"
+    },
+    {
+      "path": "canons/ASCENDANT/transcript_archive/source_imports/2026-11-11/Branch_The_talk_2026-11-11T16-36-27-599Z_part-004-of-020.md",
+      "status": "added",
+      "additions": 51,
+      "deletions": 0,
+      "cutover_review": "canon_related_review_required"
+    },
+    {
+      "path": "canons/ASCENDANT/transcript_archive/source_imports/2026-11-11/Branch_The_talk_2026-11-11T16-36-27-599Z_part-005-of-020.md",
+      "status": "added",
+      "additions": 51,
+      "deletions": 0,
+      "cutover_review": "canon_related_review_required"
+    },
+    {
+      "path": "canons/ASCENDANT/transcript_archive/source_imports/2026-11-11/Branch_The_talk_2026-11-11T16-36-27-599Z_part-006-of-020.md",
+      "status": "added",
+      "additions": 92,
+      "deletions": 0,
+      "cutover_review": "canon_related_review_required"
+    },
+    {
+      "path": "canons/ASCENDANT/transcript_archive/source_imports/2026-11-11/Branch_The_talk_2026-11-11T16-36-27-599Z_part-007-of-020.md",
+      "status": "added",
+      "additions": 89,
+      "deletions": 0,
+      "cutover_review": "canon_related_review_required"
+    },
+    {
+      "path": "canons/ASCENDANT/transcript_archive/source_imports/2026-11-11/Branch_The_talk_2026-11-11T16-36-27-599Z_part-008-of-020.md",
+      "status": "added",
+      "additions": 114,
+      "deletions": 0,
+      "cutover_review": "canon_related_review_required"
+    },
+    {
+      "path": "canons/ASCENDANT/transcript_archive/source_imports/2026-11-11/Branch_The_talk_2026-11-11T16-36-27-599Z_part-009-of-020.md",
+      "status": "added",
+      "additions": 99,
+      "deletions": 0,
+      "cutover_review": "canon_related_review_required"
+    },
+    {
+      "path": "canons/ASCENDANT/transcript_archive/source_imports/2026-11-11/Branch_The_talk_2026-11-11T16-36-27-599Z_part-010-of-020.md",
+      "status": "added",
+      "additions": 88,
+      "deletions": 0,
+      "cutover_review": "canon_related_review_required"
+    },
+    {
+      "path": "canons/ASCENDANT/transcript_archive/source_imports/2026-11-11/Branch_The_talk_2026-11-11T16-36-27-599Z_part-011-of-020.md",
+      "status": "added",
+      "additions": 120,
+      "deletions": 0,
+      "cutover_review": "canon_related_review_required"
+    },
+    {
+      "path": "canons/ASCENDANT/transcript_archive/source_imports/2026-11-11/Branch_The_talk_2026-11-11T16-36-27-599Z_part-012-of-020.md",
+      "status": "added",
+      "additions": 105,
+      "deletions": 0,
+      "cutover_review": "canon_related_review_required"
+    },
+    {
+      "path": "canons/ASCENDANT/transcript_archive/source_imports/2026-11-11/Branch_The_talk_2026-11-11T16-36-27-599Z_part-013-of-020.md",
+      "status": "added",
+      "additions": 96,
+      "deletions": 0,
+      "cutover_review": "canon_related_review_required"
+    },
+    {
+      "path": "canons/ASCENDANT/transcript_archive/source_imports/2026-11-11/Branch_The_talk_2026-11-11T16-36-27-599Z_part-014-of-020.md",
+      "status": "added",
+      "additions": 86,
+      "deletions": 0,
+      "cutover_review": "canon_related_review_required"
+    },
+    {
+      "path": "canons/ASCENDANT/transcript_archive/source_imports/2026-11-11/Branch_The_talk_2026-11-11T16-36-27-599Z_part-015-of-020.md",
+      "status": "added",
+      "additions": 109,
+      "deletions": 0,
+      "cutover_review": "canon_related_review_required"
+    },
+    {
+      "path": "canons/ASCENDANT/transcript_archive/source_imports/2026-11-11/Branch_The_talk_2026-11-11T16-36-27-599Z_part-016-of-020.md",
+      "status": "added",
+      "additions": 85,
+      "deletions": 0,
+      "cutover_review": "canon_related_review_required"
+    },
+    {
+      "path": "canons/ASCENDANT/transcript_archive/source_imports/2026-11-11/Branch_The_talk_2026-11-11T16-36-27-599Z_part-017-of-020.md",
+      "status": "added",
+      "additions": 90,
+      "deletions": 0,
+      "cutover_review": "canon_related_review_required"
+    },
+    {
+      "path": "canons/ASCENDANT/transcript_archive/source_imports/2026-11-11/Branch_The_talk_2026-11-11T16-36-27-599Z_part-018-of-020.md",
+      "status": "added",
+      "additions": 77,
+      "deletions": 0,
+      "cutover_review": "canon_related_review_required"
+    },
+    {
+      "path": "canons/ASCENDANT/transcript_archive/source_imports/2026-11-11/Branch_The_talk_2026-11-11T16-36-27-599Z_part-019-of-020.md",
+      "status": "added",
+      "additions": 70,
+      "deletions": 0,
+      "cutover_review": "canon_related_review_required"
+    },
+    {
+      "path": "canons/ASCENDANT/transcript_archive/source_imports/2026-11-11/Branch_The_talk_2026-11-11T16-36-27-599Z_part-020-of-020.md",
+      "status": "added",
+      "additions": 78,
+      "deletions": 0,
+      "cutover_review": "canon_related_review_required"
+    },
+    {
+      "path": "canons/ASCENDANT/transcript_archive/source_imports/2026-11-11/Branch_The_talk_2026-11-11T16-52-47-449Z.md",
+      "status": "added",
+      "additions": 103,
+      "deletions": 0,
+      "cutover_review": "canon_related_review_required"
+    },
+    {
+      "path": "canons/ASCENDANT/transcript_archive/source_imports/2026-11-11/Branch_The_talk_owner_appended_tail_2026-11-11.md",
+      "status": "added",
+      "additions": 21,
+      "deletions": 0,
+      "cutover_review": "canon_related_review_required"
+    },
+    {
+      "path": "canons/ASCENDANT/transcript_archive/source_imports/2026-11-11/The_talk_2026-11-11T00-56-19-073Z_part-001-of-003.md",
+      "status": "added",
+      "additions": 114,
+      "deletions": 0,
+      "cutover_review": "canon_related_review_required"
+    },
+    {
+      "path": "canons/ASCENDANT/transcript_archive/source_imports/2026-11-11/The_talk_2026-11-11T00-56-19-073Z_part-002-of-003.md",
+      "status": "added",
+      "additions": 74,
+      "deletions": 0,
+      "cutover_review": "canon_related_review_required"
+    },
+    {
+      "path": "canons/ASCENDANT/transcript_archive/source_imports/2026-11-11/The_talk_2026-11-11T00-56-19-073Z_part-003-of-003.md",
+      "status": "added",
+      "additions": 128,
+      "deletions": 0,
+      "cutover_review": "canon_related_review_required"
+    },
+    {
+      "path": "canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261111-000116.md",
+      "status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "cutover_review": "canon_related_review_required"
+    },
+    {
+      "path": "canons/ASCENDANT/transcripts/live/manifest.yaml",
+      "status": "modified",
+      "additions": 0,
+      "deletions": 0,
+      "cutover_review": "canon_related_review_required"
+    },
+    {
+      "path": "canons/ASCENDANT/transcripts/packages.yaml",
+      "status": "modified",
+      "additions": 0,
+      "deletions": 0,
+      "cutover_review": "canon_related_review_required"
+    },
+    {
+      "path": "canons/ASCENDANT/transcripts/sessions/2026-11-10/TX-ASC-20261110-007/manifest.yaml",
+      "status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "cutover_review": "canon_related_review_required"
+    },
+    {
+      "path": "canons/ASCENDANT/transcripts/sessions/2026-11-10/TX-ASC-20261110-007/shard-001_messages-0001-0036.md",
+      "status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "cutover_review": "canon_related_review_required"
+    },
+    {
+      "path": "canons/ASCENDANT/transcripts/sessions/2026-11-10/TX-ASC-20261110-008/manifest.yaml",
+      "status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "cutover_review": "canon_related_review_required"
+    },
+    {
+      "path": "canons/ASCENDANT/transcripts/sessions/2026-11-10/TX-ASC-20261110-008/shard-001_messages-0001-0036.md",
+      "status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "cutover_review": "canon_related_review_required"
+    },
+    {
+      "path": "canons/ASCENDANT/transcripts/sessions/2026-11-10/TX-ASC-20261110-009/manifest.yaml",
+      "status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "cutover_review": "canon_related_review_required"
+    },
+    {
+      "path": "canons/ASCENDANT/transcripts/sessions/2026-11-10/TX-ASC-20261110-009/shard-001_messages-0001-0030.md",
+      "status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "cutover_review": "canon_related_review_required"
+    },
+    {
+      "path": "canons/ASCENDANT/transcripts/sessions/2026-11-10/TX-ASC-20261110-010/manifest.yaml",
+      "status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "cutover_review": "canon_related_review_required"
+    },
+    {
+      "path": "canons/ASCENDANT/transcripts/sessions/2026-11-10/TX-ASC-20261110-010/shard-001_messages-0001-0024.md",
+      "status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "cutover_review": "canon_related_review_required"
+    },
+    {
+      "path": "canons/ASCENDANT/transcripts/sessions/2026-11-10/TX-ASC-20261110-011/manifest.yaml",
+      "status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "cutover_review": "canon_related_review_required"
+    },
+    {
+      "path": "canons/ASCENDANT/transcripts/sessions/2026-11-10/TX-ASC-20261110-011/shard-001_messages-0001-0022.md",
+      "status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "cutover_review": "canon_related_review_required"
+    },
+    {
+      "path": "canons/ASCENDANT/transcripts/sessions/2026-11-11/TX-ASC-20261111-001/manifest.yaml",
+      "status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "cutover_review": "canon_related_review_required"
+    },
+    {
+      "path": "canons/ASCENDANT/transcripts/sessions/2026-11-11/TX-ASC-20261111-001/shard-001_messages-0001-0020.md",
+      "status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "cutover_review": "canon_related_review_required"
+    },
+    {
+      "path": "canons/ASCENDANT/transcripts/sessions/2026-11-11/TX-ASC-20261111-002/manifest.yaml",
+      "status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "cutover_review": "canon_related_review_required"
+    },
+    {
+      "path": "canons/ASCENDANT/transcripts/sessions/2026-11-11/TX-ASC-20261111-002/shard-001_messages-0001-0015.md",
+      "status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "cutover_review": "canon_related_review_required"
+    },
+    {
+      "path": "canons/ASCENDANT/transcripts/sessions/2026-11-11/TX-ASC-20261111-003/manifest.yaml",
+      "status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "cutover_review": "canon_related_review_required"
+    },
+    {
+      "path": "canons/ASCENDANT/transcripts/sessions/2026-11-11/TX-ASC-20261111-003/shard-001_messages-0001-0008.md",
+      "status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "cutover_review": "canon_related_review_required"
+    },
+    {
+      "path": "canons/ASCENDANT/transcripts/sessions/2026-11-11/TX-ASC-20261111-004/manifest.yaml",
+      "status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "cutover_review": "canon_related_review_required"
+    },
+    {
+      "path": "canons/ASCENDANT/transcripts/sessions/2026-11-11/TX-ASC-20261111-004/shard-001_messages-0001-0015.md",
+      "status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "cutover_review": "canon_related_review_required"
+    },
+    {
+      "path": "canons/ASCENDANT/transcripts/sessions/2026-11-11/TX-ASC-20261111-005/manifest.yaml",
+      "status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "cutover_review": "canon_related_review_required"
+    },
+    {
+      "path": "canons/ASCENDANT/transcripts/sessions/2026-11-11/TX-ASC-20261111-005/shard-001_messages-0001-0045.md",
+      "status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "cutover_review": "canon_related_review_required"
+    },
+    {
+      "path": "canons/ASCENDANT/transcripts/sessions/2026-11-11/TX-ASC-20261111-006/manifest.yaml",
+      "status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "cutover_review": "canon_related_review_required"
+    },
+    {
+      "path": "canons/ASCENDANT/transcripts/sessions/2026-11-11/TX-ASC-20261111-006/shard-001_messages-0001-0022.md",
+      "status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "cutover_review": "canon_related_review_required"
+    },
+    {
+      "path": "canons/ASCENDANT/transcripts/sessions/2026-11-11/TX-ASC-20261111-007/manifest.yaml",
+      "status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "cutover_review": "canon_related_review_required"
+    },
+    {
+      "path": "canons/ASCENDANT/transcripts/sessions/2026-11-11/TX-ASC-20261111-007/shard-001_messages-0001-0018.md",
+      "status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "cutover_review": "canon_related_review_required"
+    },
+    {
+      "path": "canons/ASCENDANT/transcripts/sessions/2026-11-11/TX-ASC-20261111-008/manifest.yaml",
+      "status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "cutover_review": "canon_related_review_required"
+    },
+    {
+      "path": "canons/ASCENDANT/transcripts/sessions/2026-11-11/TX-ASC-20261111-008/shard-001_messages-0001-0026.md",
+      "status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "cutover_review": "canon_related_review_required"
+    },
+    {
+      "path": "canons/ASCENDANT/transcripts/sessions/2026-11-11/TX-ASC-20261111-009/manifest.yaml",
+      "status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "cutover_review": "canon_related_review_required"
+    },
+    {
+      "path": "canons/ASCENDANT/transcripts/sessions/2026-11-11/TX-ASC-20261111-009/shard-001_messages-0001-0013.md",
+      "status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "cutover_review": "canon_related_review_required"
+    },
+    {
+      "path": "canons/ASCENDANT/transcripts/sessions/2026-11-11/TX-ASC-20261111-010/manifest.yaml",
+      "status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "cutover_review": "canon_related_review_required"
+    },
+    {
+      "path": "canons/ASCENDANT/transcripts/sessions/2026-11-11/TX-ASC-20261111-010/shard-001_messages-0001-0011.md",
+      "status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "cutover_review": "canon_related_review_required"
+    },
+    {
+      "path": "canons/ASCENDANT/transcripts/sessions/2026-11-11/TX-ASC-20261111-011/manifest.yaml",
+      "status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "cutover_review": "canon_related_review_required"
+    },
+    {
+      "path": "canons/ASCENDANT/transcripts/sessions/2026-11-11/TX-ASC-20261111-011/shard-001_messages-0001-0018.md",
+      "status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "cutover_review": "canon_related_review_required"
+    },
+    {
+      "path": "canons/ASCENDANT/transcripts/sessions/2026-11-11/TX-ASC-20261111-012/manifest.yaml",
+      "status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "cutover_review": "canon_related_review_required"
+    },
+    {
+      "path": "canons/ASCENDANT/transcripts/sessions/2026-11-11/TX-ASC-20261111-012/shard-001_messages-0001-0006.md",
+      "status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "cutover_review": "canon_related_review_required"
+    },
+    {
+      "path": "canons/ASCENDANT/transcripts/sessions/2026-11-11/TX-ASC-20261111-013/manifest.yaml",
+      "status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "cutover_review": "canon_related_review_required"
+    },
+    {
+      "path": "canons/ASCENDANT/transcripts/sessions/2026-11-11/TX-ASC-20261111-013/shard-001_messages-0001-0006.md",
+      "status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "cutover_review": "canon_related_review_required"
+    },
+    {
+      "path": "canons/ASCENDANT/transcripts/sessions/2026-11-11/TX-ASC-20261111-014/manifest.yaml",
+      "status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "cutover_review": "canon_related_review_required"
+    },
+    {
+      "path": "canons/ASCENDANT/transcripts/sessions/2026-11-11/TX-ASC-20261111-014/shard-001_messages-0001-0006.md",
+      "status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "cutover_review": "canon_related_review_required"
+    },
+    {
+      "path": "canons/ASCENDANT/transcripts/sessions/2026-11-11/TX-ASC-20261111-015/manifest.yaml",
+      "status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "cutover_review": "canon_related_review_required"
+    },
+    {
+      "path": "canons/ASCENDANT/transcripts/sessions/2026-11-11/TX-ASC-20261111-015/shard-001_messages-0001-0012.md",
+      "status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "cutover_review": "canon_related_review_required"
+    },
+    {
+      "path": "canons/ASCENDANT/transcripts/sessions/2026-11-11/TX-ASC-20261111-016/manifest.yaml",
+      "status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "cutover_review": "canon_related_review_required"
+    },
+    {
+      "path": "canons/ASCENDANT/transcripts/sessions/2026-11-11/TX-ASC-20261111-016/shard-001_messages-0001-0010.md",
+      "status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "cutover_review": "canon_related_review_required"
+    },
+    {
+      "path": "canons/ASCENDANT/transcripts/sessions/2026-11-11/TX-ASC-20261111-017/manifest.yaml",
+      "status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "cutover_review": "canon_related_review_required"
+    },
+    {
+      "path": "canons/ASCENDANT/transcripts/sessions/2026-11-11/TX-ASC-20261111-017/shard-001_messages-0001-0016.md",
+      "status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "cutover_review": "canon_related_review_required"
+    },
+    {
+      "path": "canons/ASCENDANT/transcripts/sessions/2026-11-11/TX-ASC-20261111-018/manifest.yaml",
+      "status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "cutover_review": "canon_related_review_required"
+    },
+    {
+      "path": "canons/ASCENDANT/transcripts/sessions/2026-11-11/TX-ASC-20261111-018/shard-001_messages-0001-0014.md",
+      "status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "cutover_review": "canon_related_review_required"
+    },
+    {
+      "path": "canons/ASCENDANT/transcripts/sessions/2026-11-11/TX-ASC-20261111-019/manifest.yaml",
+      "status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "cutover_review": "canon_related_review_required"
+    },
+    {
+      "path": "canons/ASCENDANT/transcripts/sessions/2026-11-11/TX-ASC-20261111-019/shard-001_messages-0001-0012.md",
+      "status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "cutover_review": "canon_related_review_required"
+    },
+    {
+      "path": "canons/ASCENDANT/transcripts/sessions/2026-11-11/TX-ASC-20261111-020/manifest.yaml",
+      "status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "cutover_review": "canon_related_review_required"
+    },
+    {
+      "path": "canons/ASCENDANT/transcripts/sessions/2026-11-11/TX-ASC-20261111-020/shard-001_messages-0001-0016.md",
+      "status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "cutover_review": "canon_related_review_required"
+    },
+    {
+      "path": "canons/ASCENDANT/transcripts/sessions/2026-11-11/TX-ASC-20261111-021/manifest.yaml",
+      "status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "cutover_review": "canon_related_review_required"
+    },
+    {
+      "path": "canons/ASCENDANT/transcripts/sessions/2026-11-11/TX-ASC-20261111-021/shard-001_messages-0001-0014.md",
+      "status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "cutover_review": "canon_related_review_required"
+    },
+    {
+      "path": "canons/ASCENDANT/transcripts/sessions/2026-11-11/TX-ASC-20261111-022/manifest.yaml",
+      "status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "cutover_review": "canon_related_review_required"
+    },
+    {
+      "path": "canons/ASCENDANT/transcripts/sessions/2026-11-11/TX-ASC-20261111-022/shard-001_messages-0001-0012.md",
+      "status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "cutover_review": "canon_related_review_required"
+    },
+    {
+      "path": "canons/ASCENDANT/transcripts/sessions/2026-11-11/TX-ASC-20261111-023/manifest.yaml",
+      "status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "cutover_review": "canon_related_review_required"
+    },
+    {
+      "path": "canons/ASCENDANT/transcripts/sessions/2026-11-11/TX-ASC-20261111-023/shard-001_messages-0001-0010.md",
+      "status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "cutover_review": "canon_related_review_required"
+    },
+    {
+      "path": "canons/ASCENDANT/transcripts/sessions/2026-11-11/TX-ASC-20261111-024/manifest.yaml",
+      "status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "cutover_review": "canon_related_review_required"
+    },
+    {
+      "path": "canons/ASCENDANT/transcripts/sessions/2026-11-11/TX-ASC-20261111-024/shard-001_messages-0001-0014.md",
+      "status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "cutover_review": "canon_related_review_required"
+    },
+    {
+      "path": "canons/ASCENDANT/transcripts/sessions/2026-11-11/TX-ASC-20261111-025/manifest.yaml",
+      "status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "cutover_review": "canon_related_review_required"
+    },
+    {
+      "path": "canons/ASCENDANT/transcripts/sessions/2026-11-11/TX-ASC-20261111-025/shard-001_messages-0001-0010.md",
+      "status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "cutover_review": "canon_related_review_required"
+    },
+    {
+      "path": "canons/ASCENDANT/transcripts/sessions/2026-11-11/TX-ASC-20261111-026/manifest.yaml",
+      "status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "cutover_review": "canon_related_review_required"
+    },
+    {
+      "path": "canons/ASCENDANT/transcripts/sessions/2026-11-11/TX-ASC-20261111-026/shard-001_messages-0001-0012.md",
+      "status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "cutover_review": "canon_related_review_required"
+    },
+    {
+      "path": "canons/ASCENDANT/transcripts/sessions/2026-11-11/TX-ASC-20261111-027/manifest.yaml",
+      "status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "cutover_review": "canon_related_review_required"
+    },
+    {
+      "path": "canons/ASCENDANT/transcripts/sessions/2026-11-11/TX-ASC-20261111-027/shard-001_messages-0001-0008.md",
+      "status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "cutover_review": "canon_related_review_required"
+    },
+    {
+      "path": "canons/ASCENDANT/transcripts/sessions/2026-11-11/TX-ASC-20261111-028/manifest.yaml",
+      "status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "cutover_review": "canon_related_review_required"
+    },
+    {
+      "path": "canons/ASCENDANT/transcripts/sessions/2026-11-11/TX-ASC-20261111-028/shard-001_messages-0001-0008.md",
+      "status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "cutover_review": "canon_related_review_required"
+    },
+    {
+      "path": "canons/ASCENDANT/transcripts/sessions/2026-11-11/TX-ASC-20261111-029/manifest.yaml",
+      "status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "cutover_review": "canon_related_review_required"
+    },
+    {
+      "path": "canons/ASCENDANT/transcripts/sessions/2026-11-11/TX-ASC-20261111-029/shard-001_messages-0001-0010.md",
+      "status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "cutover_review": "canon_related_review_required"
+    },
+    {
+      "path": "canons/ASCENDANT/transcripts/sessions/2026-11-11/TX-ASC-20261111-030/manifest.yaml",
+      "status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "cutover_review": "canon_related_review_required"
+    },
+    {
+      "path": "canons/ASCENDANT/transcripts/sessions/2026-11-11/TX-ASC-20261111-030/shard-001_messages-0001-0002.md",
+      "status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "cutover_review": "canon_related_review_required"
+    },
+    {
+      "path": "canons/ASCENDANT/transcripts/sessions/2026-11-11/TX-ASC-20261111-031/manifest.yaml",
+      "status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "cutover_review": "canon_related_review_required"
+    },
+    {
+      "path": "canons/ASCENDANT/transcripts/sessions/2026-11-11/TX-ASC-20261111-031/shard-001_messages-0001-0012.md",
+      "status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "cutover_review": "canon_related_review_required"
+    },
+    {
+      "path": "reference/EXPERIMENT_INDEX.md",
+      "status": "modified",
+      "additions": 0,
+      "deletions": 0,
+      "cutover_review": "other_review_required"
+    },
+    {
+      "path": "reference/EXPERIMENT_LIST.md",
+      "status": "modified",
+      "additions": 0,
+      "deletions": 0,
+      "cutover_review": "other_review_required"
+    }
+  ]
+}
