@@ -1,0 +1,43 @@
+# Mira's Baking Disasters — Domestic Incident Callback
+
+**Reference ID:** `REF-ASC-MIRA-BAKING-001`  
+**Canon:** ASCENDANT only. **Type:** focused callback / provenance route, **not** a new canon authority or event.  
+**Retelling:** Nevermore family gathering, 2026-10-18; the original baking incidents occurred earlier, at unspecified dates.
+
+## Exact evidence
+
+- **Stable transcript package:** `TX-ASC-20261018-004`.
+- **Immutable evidence:** [shard-001_messages-0001-0041.md](../transcripts/sessions/2026-10-18/TX-ASC-20261018-004/shard-001_messages-0001-0041.md) ([manifest](../transcripts/sessions/2026-10-18/TX-ASC-20261018-004/manifest.yaml)).
+- **Primary flour-and-eggs incident:** **messages 0016–0019**, including Phill's eyewitness description of the *aftermath* and Mira's account of the baking itself.
+- **Broader domestic callback run:** messages **0008–0039**, with each subincident scoped below. These are retained-visible-message ordinals from the package manifest, not dates or chapter numbers.
+- Existing broader transcript index: [chunk 033](transcript_callback_index/033_ASCENDANT_Sealed_Live_Spools_Parts7_to8.md). Current character facts remain governed by `01_Character_Bible.md` and any newer PENDING ledger changes.
+
+## The flour-and-eggs kitchen disaster — msgs 0016–0019
+
+Phill says Mira is a **great cook**, but the last time she baked (as remembered in that conversation), he returned **from hunting dinner** to find her looking **like a ghost** and the kitchen looking **as though a bomb had detonated**. Phill was **not present for the baking itself**. His only account of what went wrong came from Mira: **"the flour attacked her and the eggs were being unreasonable."**
+
+Mira protests the "bomb" framing, but acknowledges there was flour everywhere, that the eggs were uncooperative, and that things were only **mostly** under control when Phill arrived. Asked how the eggs were unreasonable, she responds: **"They were not behaving the way eggs ought to behave."** She says the result was eventually edible.
+
+**Precision guards:** No actual explosion, sentient flour, or abnormal egg mechanics are established. The food being attempted, actual chain of mistakes, exact date and degree of damage are **not established**. This is affectionate, exaggerated recollection, not evidence of combat, magical mishap, or incompetence at ordinary cooking.
+
+## Related kitchen incidents and habits
+
+| Incident / lookup key | Exact message range | Source-grounded callback |
+|---|---|---|
+| **Accidental lava cake** | **0020–0021** | Mira made Phill a cake he genuinely liked and initially believed was a lava cake; the recipe was for a **regular cake**. Mira calls it a "creative interpretation of baking time." No intentional lava-cake recipe was involved. |
+| **Excellent baking assistant / vanishing utensils** | **0022–0023** | Mira tidies, cleans and puts things away while Phill bakes; he often finds his used tools have disappeared from where he put them. They regard the teamwork affectionately. |
+| **Cake batter washed down the sink** | **0024–0025**, followed up **0026–0027** | Mira mistook a bowl still full of cake mix for a dirty one and washed it. Phill kissed her forehead and started the batter again without a word; she remembered his betrayed look. |
+| **Sourdough starters washed away** | **0026–0039** | Mira discarded Phill's starters because they smelled yeasty. He did not punish or berate her, and avoided mentioning their names until much later because she was already upset. |
+| **Jerry, Michel, Geoffrey Osmund Omberton III / GOO 3** | **0032–0039** | Phill names the starters; the Geoffrey Osmund Omberton lineage reflected approximately **eight years** of refinement for local flour, preserving useful iterations and baking the rest into bread. The GOO 3 culture was lost, but his written recipe/process could recreate the same starting point. He did not restart it in that household. |
+
+## Portrayal and knowledge boundaries
+
+- The stories were **recounted at the Nevermore gathering**, with Phill, Mira, Umbra, Jake, Art, Artemis, Novi and Aeon in the conversation; the historical kitchen mishaps themselves were **not witnessed by that whole group**. Do not give absent characters the story without subsequent disclosure.
+- Mira is good at **ordinary cooking**, affectionate and highly effective at **supporting Phill's baking**, while her own baking has had spectacular mishaps. The joke is the contrast, not that she cannot cook.
+- Phill witnessed the aftermath of the flour incident, **not its cause**. Avoid inventing a step-by-step baking failure, an actual bomb, a named recipe, or a precise historical date.
+- The accidental loss of the starter was emotionally meaningful, and Mira's guilt softened when Phill confirmed the method was recorded. Preserve the tenderness as well as the comedy.
+- The retelling contains no new skill, item, Status, or System mechanic.
+
+## Search aliases
+
+`Mira baking`; `Mira kitchen disaster`; `flour attacked her`; `unreasonable eggs`; `hostile flour`; `ghost after hunting`; `bomb in the kitchen`; `Mira lava cake`; `ordinary cake recipe`; `cake mix sink`; `cake batter washed`; `sourdough massacre`; `yeasty starters`; `Jerry Michel Geoffrey`; `Geoffrey Osmund Omberton III`; `GOO 3`; `Mira baking assistant`; `cleaned bowl`; `domestic forgiveness`.

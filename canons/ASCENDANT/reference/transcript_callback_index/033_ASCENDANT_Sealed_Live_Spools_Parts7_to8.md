@@ -22,7 +22,7 @@ High-value exact retained material:
 - Aeon's central conclusion is that the ethically important transition was recognizing **someone rather than something** and ceasing to treat the outcome as experimental property; he congratulates Novi/Phill/Umbra on the chosen persistence/independence/family result.
 - The exact source contains more banter and technical discussion; reopen the immutable shard before relying on wording or on any narrower mechanics/knowledge boundary.
 
-**Canon-delta assessment for sync021:** Aeon's newly established knowledge that Umbra is Phill's girlfriend and Novi is Phill/Umbra's daughter, plus his direct meeting with Novi, are story-significant exact-source facts. They are recorded as a PENDING authority delta in the live ledger until promoted into the appropriate higher-authority relationship/timeline/character-knowledge files. Sealing/indexing does not itself create a duplicate event.
+**Historical sync021 indexing note:** Aeon's newly established knowledge that Umbra is Phill's girlfriend and Novi is Phill/Umbra's daughter, and his meeting with Novi, were initially logged as PENDING. Those facts were **MERGED via `ALT-SYNC-20261020-024`** into the Character Bible, Relationship Map and Timeline (see `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_SYNC027.md`). Sealing/indexing did not create a duplicate event.
 
 ## TX-ASC-20261018-004 — Part 8
 
@@ -38,7 +38,11 @@ High-value exact retained material:
 - Phill states that **GOO 3 represented roughly eight years of iterative testing**. Mira had previously washed the starter away because it smelled yeasty, but Phill still has the recipe/process written down and can recreate the same starting point; he simply had not restarted while keeping a starter in that household seemed hazardous.
 - This domestic history is exact-source background. It is not a new skill, item, title or mechanical progression.
 
-**Canon-delta assessment for sync021:** these are source-complete personal/domestic-history facts, but they were not yet present in the higher-authority character/timeline layer when the package arrived during post-merge verification. They remain explicitly PENDING for later higher-authority promotion rather than being silently inferred from the callback index.
+**Historical sync021 indexing note:** these source-complete personal/domestic-history facts were initially identified as PENDING when the package was indexed. They were **MERGED via `ALT-SYNC-20261020-024`** into the Character Bible, Relationship Map and Timeline (see `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_SYNC027.md`). This callback remains a retrieval route, not higher-authority canon.
+
+## Focused incident route — `REF-ASC-MIRA-BAKING-001`
+
+For the exact **Mira flour-and-eggs baking catastrophe** (ghost covered in flour; kitchen "bomb" aftermath), see [Mira's Baking Disasters](../Mira_Baking_Incidents_and_Domestic_Kitchen_Callbacks.md) and `TX-ASC-20261018-004`, shard 001 **msgs 0016–0019**. The same reference separates the accidental lava cake (**0020–0021**), cleaning the cake-mix bowl (**0024–0027**), and discarded sourdough / Geoffrey Osmund Omberton III (**0026–0039**) from the principal incident. Phill was away hunting while the flour incident happened; what went wrong was Mira's own account, not a witnessed sequence. No actual detonation or sentient ingredients established.
 
 ## GAP handling
 
@@ -47,4 +51,4 @@ High-value exact retained material:
 - Neither package resolves the later Part-8→Part-9 gap `GAP-ASC-20261018-001`.
 
 ## Search keys
-`TX-ASC-20261018-003`; `TX-ASC-20261018-004`; `Part 7`; `Part 8`; `Aeon Novi`; `Umbra girlfriend Aeon`; `Novi daughter`; `Nevermore family gathering`; `French omelette`; `cinnamon rolls`; `Mira baking`; `hostile flour`; `unreasonable eggs`; `lava cake`; `sourdough`; `Jerry`; `Michel`; `Geoffrey Osmund Omberton`; `GOO 3`; `eight years`; `GAP-ASC-20261018-002`.
+`TX-ASC-20261018-003`; `TX-ASC-20261018-004`; `Part 7`; `Part 8`; `Aeon Novi`; `Umbra girlfriend Aeon`; `Novi daughter`; `Nevermore family gathering`; `French omelette`; `cinnamon rolls`; `Mira baking`; `hostile flour`; `unreasonable eggs`; `ghost after hunting`; `bomb in the kitchen`; `cake mix sink`; `Mira baking assistant`; `REF-ASC-MIRA-BAKING-001`; `lava cake`; `sourdough`; `Jerry`; `Michel`; `Geoffrey Osmund Omberton`; `GOO 3`; `eight years`; `GAP-ASC-20261018-002`.
