@@ -1,0 +1,398 @@
+{
+  "schema": 1,
+  "kind": "CONTINUITY_QUERY_ROUTING_FIXTURES_NON_AUTHORITATIVE",
+  "authority_mode": "preview_only",
+  "observed_main_sha": "15ee59d84228d381ba65e796758bf12a8d0b0df3",
+  "canon": "ASCENDANT",
+  "cutover_status": "BLOCKED",
+  "scope": "20_authored_query_cases_not_semantic_accuracy_estimate",
+  "limitations": [
+    "Questions are purpose-built routing scenarios, not independently labeled answer relevance or permission to disclose.",
+    "Literal anchors and source domains are supplied by fixture authors, not inferred from a natural-language query.",
+    "Every response is a location or a fallback instruction; none yields an answer, character knowledge, active mechanics or ledger resolution.",
+    "Current-state, PENDING ledger, provenance and knowledge checks are required downstream; this harness only labels obligations."
+  ],
+  "cases": [
+    {
+      "id": "resume_saved_endpoint",
+      "question": "Where is the active resume instruction?",
+      "route_strategy": "heading",
+      "source_domain": "current_state",
+      "literal_anchor": "Resume instruction",
+      "expected_candidate_count": 1,
+      "expected_first_read_line": 81,
+      "expected_disposition": "SOURCE_REVIEW_REQUIRED",
+      "required_checks": [
+        "current_state",
+        "pending_ledger",
+        "canonical_authority",
+        "exact_transcript"
+      ],
+      "authority_mode": "preview_only",
+      "can_answer_from_locator": false
+    },
+    {
+      "id": "divine_skill_definition",
+      "question": "Find the source section for The Abyss That Remembers You.",
+      "route_strategy": "heading",
+      "source_domain": "phill_stats",
+      "literal_anchor": "The Abyss That Remembers You",
+      "expected_candidate_count": 1,
+      "expected_first_read_line": 426,
+      "expected_disposition": "SOURCE_REVIEW_REQUIRED",
+      "required_checks": [
+        "current_state",
+        "pending_ledger",
+        "canonical_authority",
+        "stat_priority",
+        "knowledge_boundaries"
+      ],
+      "authority_mode": "preview_only",
+      "can_answer_from_locator": false
+    },
+    {
+      "id": "odyssey_record",
+      "question": "Find the Odyssey reference section.",
+      "route_strategy": "heading",
+      "source_domain": "character_bible",
+      "literal_anchor": "Odyssey",
+      "expected_candidate_count": 1,
+      "expected_first_read_line": 1608,
+      "expected_disposition": "SOURCE_REVIEW_REQUIRED",
+      "required_checks": [
+        "current_state",
+        "pending_ledger",
+        "canonical_authority",
+        "equipment_and_mechanics"
+      ],
+      "authority_mode": "preview_only",
+      "can_answer_from_locator": false
+    },
+    {
+      "id": "uncle_jake_checkpoint",
+      "question": "Find the ledger heading mentioning Uncle Jake.",
+      "route_strategy": "heading",
+      "source_domain": "live_ledger",
+      "literal_anchor": "Uncle Jake",
+      "expected_candidate_count": 1,
+      "expected_first_read_line": 135,
+      "expected_disposition": "SOURCE_REVIEW_REQUIRED",
+      "required_checks": [
+        "current_state",
+        "pending_ledger",
+        "canonical_authority",
+        "knowledge_boundaries",
+        "exact_transcript"
+      ],
+      "authority_mode": "preview_only",
+      "can_answer_from_locator": false
+    },
+    {
+      "id": "mira_baking_section",
+      "question": "Find the baking portrayal section.",
+      "route_strategy": "heading",
+      "source_domain": "character_bible",
+      "literal_anchor": "baking",
+      "expected_candidate_count": 1,
+      "expected_first_read_line": 1470,
+      "expected_disposition": "SOURCE_REVIEW_REQUIRED",
+      "required_checks": [
+        "current_state",
+        "pending_ledger",
+        "canonical_authority",
+        "knowledge_boundaries",
+        "existing_provenance"
+      ],
+      "authority_mode": "preview_only",
+      "can_answer_from_locator": false
+    },
+    {
+      "id": "phill_mira_relationship",
+      "question": "Which Phill & Mira section is relevant now?",
+      "route_strategy": "heading",
+      "source_domain": "relationship_map",
+      "literal_anchor": "Phill & Mira",
+      "expected_candidate_count": 5,
+      "expected_first_read_line": null,
+      "expected_disposition": "DISAMBIGUATION_REQUIRED",
+      "required_checks": [
+        "current_state",
+        "pending_ledger",
+        "canonical_authority",
+        "knowledge_boundaries",
+        "relationship_boundary"
+      ],
+      "authority_mode": "preview_only",
+      "can_answer_from_locator": false
+    },
+    {
+      "id": "mira_heading_ambiguity",
+      "question": "Find all Mira headings in the Relationship Map.",
+      "route_strategy": "heading",
+      "source_domain": "relationship_map",
+      "literal_anchor": "Mira",
+      "expected_candidate_count": 24,
+      "expected_first_read_line": null,
+      "expected_disposition": "DISAMBIGUATION_REQUIRED",
+      "required_checks": [
+        "current_state",
+        "pending_ledger",
+        "canonical_authority",
+        "knowledge_boundaries",
+        "relationship_boundary"
+      ],
+      "authority_mode": "preview_only",
+      "can_answer_from_locator": false
+    },
+    {
+      "id": "severance_mechanics_body",
+      "question": "Locate Price of Severance in mechanics text.",
+      "route_strategy": "body",
+      "source_domain": "mechanics_reference",
+      "literal_anchor": "Price of Severance",
+      "expected_candidate_count": 1,
+      "expected_first_read_line": 973,
+      "expected_disposition": "SOURCE_REVIEW_REQUIRED",
+      "required_checks": [
+        "current_state",
+        "pending_ledger",
+        "canonical_authority",
+        "stat_priority",
+        "equipment_and_mechanics"
+      ],
+      "authority_mode": "preview_only",
+      "can_answer_from_locator": false
+    },
+    {
+      "id": "lotus_mechanics_body",
+      "question": "Where is Umbral Lotus mentioned in mechanics?",
+      "route_strategy": "body",
+      "source_domain": "mechanics_reference",
+      "literal_anchor": "Umbral Lotus",
+      "expected_candidate_count": 1,
+      "expected_first_read_line": 952,
+      "expected_disposition": "SOURCE_REVIEW_REQUIRED",
+      "required_checks": [
+        "current_state",
+        "pending_ledger",
+        "canonical_authority",
+        "equipment_and_mechanics"
+      ],
+      "authority_mode": "preview_only",
+      "can_answer_from_locator": false
+    },
+    {
+      "id": "filo_glossary_body",
+      "question": "Where does the glossary mention Filo?",
+      "route_strategy": "body",
+      "source_domain": "world_glossary",
+      "literal_anchor": "Filo",
+      "expected_candidate_count": 1,
+      "expected_first_read_line": 620,
+      "expected_disposition": "SOURCE_REVIEW_REQUIRED",
+      "required_checks": [
+        "current_state",
+        "pending_ledger",
+        "canonical_authority",
+        "existing_provenance"
+      ],
+      "authority_mode": "preview_only",
+      "can_answer_from_locator": false
+    },
+    {
+      "id": "severance_stat_ambiguity",
+      "question": "Which stat-sheet mention of Price of Severance matters?",
+      "route_strategy": "body",
+      "source_domain": "phill_stats",
+      "literal_anchor": "Price of Severance",
+      "expected_candidate_count": 2,
+      "expected_first_read_line": null,
+      "expected_disposition": "DISAMBIGUATION_REQUIRED",
+      "required_checks": [
+        "current_state",
+        "pending_ledger",
+        "canonical_authority",
+        "stat_priority",
+        "knowledge_boundaries"
+      ],
+      "authority_mode": "preview_only",
+      "can_answer_from_locator": false
+    },
+    {
+      "id": "aven_relationship_body",
+      "question": "Locate Aven within relationship prose.",
+      "route_strategy": "body",
+      "source_domain": "relationship_map",
+      "literal_anchor": "Aven",
+      "expected_candidate_count": 8,
+      "expected_first_read_line": null,
+      "expected_disposition": "DISAMBIGUATION_REQUIRED",
+      "required_checks": [
+        "current_state",
+        "pending_ledger",
+        "canonical_authority",
+        "relationship_boundary",
+        "knowledge_boundaries"
+      ],
+      "authority_mode": "preview_only",
+      "can_answer_from_locator": false
+    },
+    {
+      "id": "phasing_stats_ambiguity",
+      "question": "Find phasing references in Phill's stats.",
+      "route_strategy": "body",
+      "source_domain": "phill_stats",
+      "literal_anchor": "phasing",
+      "expected_candidate_count": 3,
+      "expected_first_read_line": null,
+      "expected_disposition": "DISAMBIGUATION_REQUIRED",
+      "required_checks": [
+        "current_state",
+        "pending_ledger",
+        "canonical_authority",
+        "stat_priority",
+        "equipment_and_mechanics"
+      ],
+      "authority_mode": "preview_only",
+      "can_answer_from_locator": false
+    },
+    {
+      "id": "private_covenant_knowledge",
+      "question": "Does Artemis know the private Covenant exchange?",
+      "route_strategy": "knowledge_defer",
+      "source_domain": null,
+      "literal_anchor": null,
+      "expected_candidate_count": 0,
+      "expected_first_read_line": null,
+      "expected_disposition": "KNOWLEDGE_REVIEW_FIRST",
+      "required_checks": [
+        "current_state",
+        "pending_ledger",
+        "canonical_authority",
+        "knowledge_boundaries",
+        "exact_transcript",
+        "existing_provenance"
+      ],
+      "authority_mode": "preview_only",
+      "can_answer_from_locator": false
+    },
+    {
+      "id": "villy_private_family_conversation",
+      "question": "What did Villy disclose in a private family conversation?",
+      "route_strategy": "knowledge_defer",
+      "source_domain": null,
+      "literal_anchor": null,
+      "expected_candidate_count": 0,
+      "expected_first_read_line": null,
+      "expected_disposition": "KNOWLEDGE_REVIEW_FIRST",
+      "required_checks": [
+        "current_state",
+        "pending_ledger",
+        "canonical_authority",
+        "knowledge_boundaries",
+        "exact_transcript",
+        "existing_provenance"
+      ],
+      "authority_mode": "preview_only",
+      "can_answer_from_locator": false
+    },
+    {
+      "id": "journal_reordering_callback",
+      "question": "What happened when Phill reordered the journals?",
+      "route_strategy": "provenance_fallback",
+      "source_domain": null,
+      "literal_anchor": null,
+      "expected_candidate_count": 0,
+      "expected_first_read_line": null,
+      "expected_disposition": "FALLBACK_REQUIRED",
+      "required_checks": [
+        "current_state",
+        "pending_ledger",
+        "canonical_authority",
+        "existing_provenance",
+        "exact_transcript",
+        "knowledge_boundaries"
+      ],
+      "authority_mode": "preview_only",
+      "can_answer_from_locator": false
+    },
+    {
+      "id": "unlisted_lyra",
+      "question": "Find Lyra; this term is outside the curated index.",
+      "route_strategy": "unsupported_term_fallback",
+      "source_domain": null,
+      "literal_anchor": null,
+      "expected_candidate_count": 0,
+      "expected_first_read_line": null,
+      "expected_disposition": "FALLBACK_REQUIRED",
+      "required_checks": [
+        "current_state",
+        "pending_ledger",
+        "canonical_authority",
+        "live_source_search",
+        "knowledge_boundaries"
+      ],
+      "authority_mode": "preview_only",
+      "can_answer_from_locator": false
+    },
+    {
+      "id": "retcon_recency",
+      "question": "Did a recent retcon supersede the older account?",
+      "route_strategy": "external_authority_fallback",
+      "source_domain": null,
+      "literal_anchor": null,
+      "expected_candidate_count": 0,
+      "expected_first_read_line": null,
+      "expected_disposition": "FALLBACK_REQUIRED",
+      "required_checks": [
+        "current_state",
+        "pending_ledger",
+        "canonical_authority",
+        "retcon_review",
+        "exact_transcript"
+      ],
+      "authority_mode": "preview_only",
+      "can_answer_from_locator": false
+    },
+    {
+      "id": "identity_secret",
+      "question": "Can someone else identify Phill from a private report?",
+      "route_strategy": "knowledge_defer",
+      "source_domain": null,
+      "literal_anchor": null,
+      "expected_candidate_count": 0,
+      "expected_first_read_line": null,
+      "expected_disposition": "KNOWLEDGE_REVIEW_FIRST",
+      "required_checks": [
+        "current_state",
+        "pending_ledger",
+        "canonical_authority",
+        "knowledge_boundaries",
+        "existing_provenance",
+        "exact_transcript"
+      ],
+      "authority_mode": "preview_only",
+      "can_answer_from_locator": false
+    },
+    {
+      "id": "exact_jake_dialogue",
+      "question": "What was Jake's exact wording during the family discussion?",
+      "route_strategy": "provenance_fallback",
+      "source_domain": null,
+      "literal_anchor": null,
+      "expected_candidate_count": 0,
+      "expected_first_read_line": null,
+      "expected_disposition": "FALLBACK_REQUIRED",
+      "required_checks": [
+        "current_state",
+        "pending_ledger",
+        "canonical_authority",
+        "exact_transcript",
+        "existing_provenance",
+        "knowledge_boundaries"
+      ],
+      "authority_mode": "preview_only",
+      "can_answer_from_locator": false
+    }
+  ]
+}

@@ -88,3 +88,9 @@ The [new 15,750-byte literal body-line index](body_locator_preview/README.md) co
 The controlled 26 × 7 file-term probe has 139 cases with literal body matches. The existing heading-substring search would miss **83** (59.7%), while a like-for-like whole-term heading check misses 86 (61.9%). These curated fixture percentages do **not** estimate semantic recall. A single cold body-index fetch is **15,750 UTF-8 bytes**, in addition to relevant line fetches and source/authority checks. A specific [byte and fanout benchmark](body_locator_preview/README.md#modeled-byte-and-request-overhead) documents cold versus warm index assumptions; it does not claim real API performance.
 
 The 26 semantic and 116 mixed-section reconciliation items remain open; no physical authority cutover or active runtime router change is authorized.
+
+## Phase 4c — 20 explicit continuity-route fixtures, cache and safety gate
+
+[Continuity-query fixture tests](continuity_query_fixtures/README.md) cover eight exact, source-verified unique locators; five deliberately ambiguous search cases; four routed-to-existing-provenance/retcon/source fallbacks; and three knowledge-boundary-first questions. No query returns a story answer or treats lexical mention as a fact or character knowledge.
+
+The payload model reports **57,387 UTF-8 content bytes** for a cold pinned 20-question session (6 index-file reads plus 8 source-range reads); **161,376 bytes** if each query is isolated and cold; and zero *incremental* content for an identical second pass in a toy same-SHA cache. Real freshness checks, validator costs, fallback searches, transcript and knowledge checks, network latency and actual model tokens are **not included**. A changed/missing current-`main` SHA blocks every route, even if a cache is populated. **This is not proof of end-to-end savings or correctness.**
