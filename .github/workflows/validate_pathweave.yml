@@ -56,6 +56,15 @@ jobs:
             printf 'Committed CAP-* captures are immutable; only additions and retirements recorded in live/retired.yaml are allowed:\n%s' "$bad" >&2
             exit 1
           fi
+      - name: Fetch immutable historical source commit for offline preview tests
+        if: ${{ !cancelled() }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          pinned=15ee59d84228d381ba65e796758bf12a8d0b0df3
+          git fetch --quiet --no-tags --depth=1 origin "$pinned"
+          git cat-file -e "$pinned^{commit}"
+          test "$(git rev-parse "$pinned:canons/ASCENDANT/reference/Mira_Baking_Incidents_and_Domestic_Kitchen_Callbacks.md")" = "8792d80d77229d12498e00f9c638e90c4efe7497"
       - name: Run tool tests
         if: ${{ !cancelled() }}
         run: |
@@ -86,6 +95,7 @@ jobs:
           python control/tools/test_github_pinned_locator_refresh.py
           python control/tools/test_durable_github_locator_cache.py
           python control/tools/test_audit_pinned_retrieval_quality.py
+          python control/tools/test_read_immutable_git_evidence.py
           python control/tools/test_verify_baking_callback_provenance.py
           python control/tools/test_evaluate_relevance_benchmark.py
       - name: Validate pinned numbered-canon heading locators

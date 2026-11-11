@@ -19,6 +19,7 @@ from audit_pinned_retrieval_quality import (
     MISMATCH_CASE, audit as quality_audit,
 )
 from route_canon_heading_locator import _blob_sha
+from read_immutable_git_evidence import pinned_source_bytes, PinnedEvidenceError
 
 BASE = "canons/ASCENDANT/"
 SOURCES = {
@@ -85,20 +86,15 @@ class CallbackEvidenceError(ValueError):
 
 def _read_verified(root: Path, kind: str) -> tuple[str, int]:
     relative, expected = SOURCES[kind]
-    file = root / relative
-    if file.is_symlink() or not file.is_file():
-        raise CallbackEvidenceError(f"{kind}: missing/symlinked source")
-    raw = file.read_bytes()
-    if _blob_sha(raw) != expected:
-        raise CallbackEvidenceError(f"{kind}: checked-in source Git blob SHA mismatch")
     try:
+        raw = pinned_source_bytes(relative, expected, root)
         return raw.decode("utf-8", errors="strict"), len(raw)
-    except UnicodeError as exc:
-        raise CallbackEvidenceError(f"{kind}: not strict UTF-8") from exc
+    except (PinnedEvidenceError, UnicodeError) as exc:
+        raise CallbackEvidenceError(f"{kind}: immutable source verification failed") from exc
 
 
 def _field(text: str, name: str) -> str:
-    matches = re.findall(r"^" + re.escape(name) + r":\s*(.*?)\s*$", text, re.MULTILINE)
+    matches = re.findall(r"^[ \t]*" + re.escape(name) + r":[ \t]*(.*?)[ \t]*$", text, re.MULTILINE)
     if len(matches) != 1:
         raise CallbackEvidenceError(f"manifest: missing/ambiguous {name}")
     return matches[0].strip()
@@ -150,7 +146,7 @@ def verify(root: Path = ROOT, verified_main_sha: str | None = None) -> dict:
     for name, expected in MANIFEST_REQUIRED.items():
         if _field(man, name) != expected:
             raise CallbackEvidenceError(f"manifest {name}: source/ordinal mismatch")
-    raw_shard = (root / SOURCES["shard"][0]).read_bytes()
+    raw_shard = pinned_source_bytes(*SOURCES["shard"], root)
     if hashlib.sha256(raw_shard).hexdigest() != SHARD_SHA256:
         raise CallbackEvidenceError("transcript shard SHA-256 differs from package manifest")
     if len(raw_shard) != 24959:

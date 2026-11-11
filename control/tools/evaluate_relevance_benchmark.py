@@ -19,6 +19,7 @@ import sys
 from route_canon_heading_locator import (
     ROOT, OBSERVED_MAIN, _blob_sha, _source_texts, validate as validate_heading,
 )
+from read_immutable_git_evidence import pinned_source_bytes, pinned_source_text
 
 BASE = "control/migrations/2026-11-10-canon-sharding/relevance_benchmark"
 QUERY_PATH = BASE + "/queries.json"
@@ -191,13 +192,9 @@ def candidates(root: Path = ROOT) -> list[dict]:
                 "complete_canonical_text_not_in_index": True,
             })
     for path, sha in EXTRA.items():
-        file = root / path
-        if file.is_symlink() or not file.is_file():
-            raise RelevanceBenchmarkError(f"missing reference candidate {path}")
-        raw = file.read_bytes()
-        if _blob_sha(raw) != sha:
-            raise RelevanceBenchmarkError(f"extra candidate source SHA mismatch {path}")
-        source = raw.decode("utf-8")
+        # Always read the exact historical source Git object: this reference
+        # was added on main after the optimisation branch forked.
+        source = pinned_source_text(path, sha, root)
         title = source.splitlines()[0].lstrip("# ").strip()
         doc = (title + " ") * 3 + "\n".join(source.splitlines()[:60])
         ident = candidate_id(path, 0)
@@ -318,7 +315,7 @@ def evaluate(
             else:
                 if gold_doc["path"] not in EXTRA:
                     raise RelevanceBenchmarkError("unverified non-heading gold path")
-                reference = (root / gold_doc["path"]).read_text(encoding="utf-8")
+                reference = pinned_source_text(gold_doc["path"], EXTRA[gold_doc["path"]], root)
                 if gold_doc["source_anchor"] not in reference:
                     raise RelevanceBenchmarkError("gold reference anchor missing")
             choices = [x["candidate"] for x in ranked["top"]]

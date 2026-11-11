@@ -7,6 +7,8 @@ import shutil
 import tempfile
 import unittest
 
+from read_immutable_git_evidence import pinned_source_bytes, pinned_source_text
+
 from verify_baking_callback_provenance import (
     BASE, ROOT, OBSERVED_MAIN, BAKING_REFERENCE, BAKING_MANIFEST, BAKING_SHARD,
     PACKAGE_ID, REFERENCE_ID, SOURCES, SHARD_SHA256,
@@ -91,7 +93,7 @@ class BakingCallbackProvenanceTests(unittest.TestCase):
         ))
 
     def test_shard_parser_has_the_same_immutable_forty_one_ordinals(self):
-        text = (ROOT / BAKING_SHARD).read_text(encoding="utf-8")
+        text = pinned_source_text(BAKING_SHARD, SOURCES["shard"][1])
         messages = _messages(text)
         self.assertEqual(len(messages), 41)
         self.assertEqual(messages[16]["header_line"], 401)
@@ -114,10 +116,10 @@ class BakingCallbackProvenanceTests(unittest.TestCase):
 
     @staticmethod
     def _copy_bundle(destination: Path):
-        for path, _ in SOURCES.values():
+        for path, expected_sha in SOURCES.values():
             target = destination / path
             target.parent.mkdir(parents=True, exist_ok=True)
-            shutil.copyfile(ROOT / path, target)
+            target.write_bytes(pinned_source_bytes(path, expected_sha))
 
     def test_tampered_shard_reference_and_manifest_all_fail_closed(self):
         for kind in ("shard", "reference", "manifest", "packages", "boundaries"):

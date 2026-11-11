@@ -66,3 +66,7 @@ For an actual story query, perform the fresh, same-SHA startup/read transaction 
 ## Phase 4i wider retrieval stress-test
 
 A separate [30-question, 712-candidate source-relevance benchmark](../relevance_benchmark/README.md) now exposes the Mira/Phill baking source confusion alongside identity, stats, privacy, mechanics and open-world unknowns. Queries never contain heading/source hints and labels are not accessed until after lexical ranking, but **manual source adjudication by the benchmark author is not an independent blind annotation**. The selected provenance-chain proof above remains valid as a narrow source check, not evidence of general query-retrieval accuracy.
+
+## CI source-fixture availability correction
+
+The Phase 4h Python test initially failed because the isolated optimisation branch does not itself contain nine newer ASCENDANT reference/transcript files. This did **not** mean the canonical files were absent from `main`. The corrected harness reads these files from the **exact Git object database at the historical observed main commit**, after CI fetches that commit; every source is SHA verified. The transcript package's indented `parts` metadata is now parsed correctly as well. The new read helper never mutates numbered story canon or assumes a cached commit is a live freshness lease.
