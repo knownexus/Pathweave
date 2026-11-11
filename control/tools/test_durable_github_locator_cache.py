@@ -96,8 +96,8 @@ class DurableCacheTests(unittest.TestCase):
                 (b / "headings/phill_stats.json").read_bytes(),
             )
             # Only the current initial seven sources are persisted. Commit B adds
-        # one new blob; the frozen baseline is never copied wholesale.
-        self.assertEqual(len(list(cache.sources.iterdir())), 8)
+            # one new blob; the frozen baseline is never copied wholesale.
+            self.assertEqual(len(list(cache.sources.iterdir())), 8)
             self.assertTrue(all(not p.name.startswith(".source-") for p in cache.sources.iterdir()))
 
     def test_unchanged_head_makes_zero_downloads_and_no_new_snapshot(self):
