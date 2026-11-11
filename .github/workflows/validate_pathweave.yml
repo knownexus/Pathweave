@@ -102,6 +102,7 @@ jobs:
           python control/tools/test_handoff_canon_evidence.py
           python control/tools/test_evaluate_canon_evidence_reconciliation.py
           python control/tools/test_assemble_canon_claim_dossier.py
+          python control/tools/test_check_saved_scene_endpoint.py
       - name: Validate pinned numbered-canon heading locators
         if: ${{ !cancelled() }}
         run: python control/tools/route_canon_heading_locator.py stats
