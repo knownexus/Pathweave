@@ -29,7 +29,7 @@ Each refresh uses this sequence:
 | B → unrelated C (no tracked files changed) | 0 | 0 | 0 | 14 |
 | C → C (unchanged main head) | 0 | 0 | 0 | 14 |
 
-The exact A/B/C commits in tests are **synthetic SHA fixtures**, not real GitHub transactions. The baseline's seven source blobs plus one new stat blob and then one current-state blob result in **9** private content-addressed source files. Both A and B's index snapshot bundles are preserved.
+The exact A/B/C commits in tests are **synthetic SHA fixtures**, not real GitHub transactions. Only the **seven current source blobs** are persisted when the first snapshot A is published; B contributes one new current-state blob, resulting in **8** private content-addressed source files. The historical frozen baseline is validated in memory but is not copied into the new source store. Both A and B's index snapshot bundles are preserved.
 
 ## CLI
 

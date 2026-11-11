@@ -95,7 +95,9 @@ class DurableCacheTests(unittest.TestCase):
                 (a / "headings/phill_stats.json").read_bytes(),
                 (b / "headings/phill_stats.json").read_bytes(),
             )
-            self.assertEqual(len(list(cache.sources.iterdir())), 9)
+            # Only the current initial seven sources are persisted. Commit B adds
+        # one new blob; the frozen baseline is never copied wholesale.
+        self.assertEqual(len(list(cache.sources.iterdir())), 8)
             self.assertTrue(all(not p.name.startswith(".source-") for p in cache.sources.iterdir()))
 
     def test_unchanged_head_makes_zero_downloads_and_no_new_snapshot(self):
@@ -231,10 +233,9 @@ class DurableCacheTests(unittest.TestCase):
                 stat.S_IMODE(file.stat().st_mode) == 0o600
                 for file in cache.sources.iterdir()
             ))
-        cache = DurableLocatorCache(ROOT / "canons/ASCENDANT/forbidden")
         client, fake = self.fake(self.baseline, HEAD_A)
         with self.assertRaises(GitHubLocatorError):
-            cache.refresh(client)
+            DurableLocatorCache(ROOT / "canons/ASCENDANT/forbidden").refresh(client)
         self.assertFalse(fake.paths)
 
     def test_world_readable_existing_cache_directory_is_refused(self):
