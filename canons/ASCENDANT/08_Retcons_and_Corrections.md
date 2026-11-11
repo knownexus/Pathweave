@@ -518,3 +518,9 @@ Portrayal corrections the owner issued in play; the corrected version is control
   - Phill had never told anyone how he dealt with his Transcendence costs (`-010` 0023).
   - The Legacy-sanctum ward far outclasses the security ward shown to Villy and Viridia earlier (`-009` 0011).
 - **Rick:** Jake's gardening troll, already met on page (`TX-ASC-20261012-001` 0112–0118). Not a new character.
+
+## Rulings — ALT-SYNC-20261111-108 (sources `TX-ASC-20261111-001` (CAP 000116) and `TX-ASC-20261111-002`–`-004`, callback 191)
+- **Overlap:** export "The talk" #1–21 (`-002` 0001 – `-003` 0006) = CAP 000116 (`TX-ASC-20261111-001` 0001–0021); index once.
+- **Stray, not story:** `TX-ASC-20261111-004` msgs 0012–0014 repeat earlier user turns from `TX-ASC-20261110-011` (the dome, the thread, erasing the partition), and 0015 repeats `TX-ASC-20261111-001` 0005. The export notes that only the displayed branch is captured.
+- **Owner OOC `TX-ASC-20261111-001` 0006:** Villy's family is based on *Primal Hunter* lore, and new details may be created. The names **Saelira** and **Aven**, Saelira's parentage (Tonken), and the stories told are therefore ASCENDANT canon.
+- **Owner-directed backstory `TX-ASC-20261111-004` 0001:** the bucket-of-water memory and the six years of dating before Phill noticed are canon history.

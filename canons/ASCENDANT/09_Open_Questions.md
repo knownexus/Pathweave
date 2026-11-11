@@ -270,3 +270,8 @@ Like Section 2, this is **not a question Phill can answer**. It is a documented 
 - Can [The Unborrowed Principle] be acquired for real, and does blocking its payment preserve the result?
 - How would Umbra's real shadows treat the Lotus shadow construct?
 - What does the facility's hostile mode do?
+
+## Open questions — ALT-SYNC-20261111-108 (sources `TX-ASC-20261111-001` (CAP 000116) and `TX-ASC-20261111-002`–`-004`, callback 191)
+- How were Saelira and Aven lost? (Villy hasn't said; don't invent it.)
+- What, if anything specific, does Villy want to talk about next?
+- Does the "Hope" stone have mechanics or meaning beyond memory?

@@ -67,3 +67,6 @@ Natural, informal, dry/playful, affectionate without automatic agreement. She ha
 
 ## 9–10 November — ALT-SYNC-20261110-105 (sources `TX-ASC-20261110-001`–`-005`, callbacks 182–186)
 - Heard the mock-wake explanation and witnessed Phill's second proposal and the causal dinner; she was fed by causal feeding. Her future talk with Phill is still open.
+
+## Origin story — ALT-SYNC-20261111-108 (sources `TX-ASC-20261111-001` (CAP 000116) and `TX-ASC-20261111-002`–`-004`, callback 191)
+- Lived with Phill in her house for six years before he realised they were dating. After a hunt she threw a bucket of water over him, then asked "When are you moving into my room?"; he moved in the next day. Villy has now seen the memory and likes her.
