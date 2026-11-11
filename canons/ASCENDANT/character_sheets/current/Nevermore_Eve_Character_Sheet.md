@@ -87,3 +87,6 @@ Independent, thoughtful, affectionate on her own terms, comfortable saying no, a
 - Wary of the Abyss quietly learning what people keep private. Wants Phill's first real Unborrowed test to be affordable.
 - Waiting outside the dome.
 - Phill first glimpsed Villy's private emotion through her perception (7 Oct). She has not been told of it on page.
+
+## 11 November (ALT-SYNC-20261111-110; sources `TX-ASC-20261111-010`–`-029` ("Branch · The talk", 225 msgs), callbacks 195–197)
+- Met Saelira and Aven in Phill's library (introduced by Villy); showed Aven the Umbral Lotus. Endpoint: walking hand in hand with Phill, asking for time with him alone.

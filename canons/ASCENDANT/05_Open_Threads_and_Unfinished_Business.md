@@ -984,3 +984,34 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 - ~~Villy's private conversation~~ **Begun:** he spoke about Saelira and Aven. **Open:** whether he wants to talk about anything specific, and whether he ever speaks of their loss ("Not yet"). Phill is listening, not solving.
 - Jake, Viridia and Eve are still waiting outside the dome (at 1:1).
 - Still open from CP044 and earlier: Villy's reply on borrowing the Filo journal copy; the alchemy competition score; telling Art, Artemis and Novi of the engagement.
+
+## Open matters — ALT-SYNC-20261111-109 (sources `TX-ASC-20261111-005`–`-009` ("Branch · The talk"), callbacks 192–194)
+- **The rescue of Saelira and Aven (OPEN, not performed):**
+  1. Return them to their evening; they forget until death.
+  2. Phill performs Option 2 at each moment of death.
+  3. They freely accept the new continuation.
+  4. Villy's Records anchor the transition.
+  5. The serpent travels with them via Phill's thread.
+
+  **Villy to tell Phill privately how they died**, and Phill offered to make it painless; no promises before certainty. Afterwards: privacy and recovery time; Saelira's own work; Aven's freedom. Possibly tell Tonken. Saelira wants to meet Mira.
+- **Skills under review:** the counterfactual use of [Precognative Analysis] with [Desolation of Connection] and [The Hunter's Answer] **must not be repeated** until examined (Villy). The recording crystal holds both answers.
+- **Aven and the serpent:** teach Aven to make it talk, and to squeak on command (Villy doesn't want the squeak fixed).
+- **Cooking contest (AGREED, not held):** Phill and Villy, no abilities; Mira supervises; Viridia judges; Jake on "no improving" duty; they eat what they make. Also a hunt-and-cook outing for the three of them.
+- **A Villy flowchart:** Phill may set Mira and Viridia to design one. Villy wants a copy of Mira's "helpful" chart.
+- Still waiting outside the dome: Jake, Viridia and Eve (Villy lowered the dome when they left for the memorials).
+
+## Open and closed matters — ALT-SYNC-20261111-110 (sources `TX-ASC-20261111-010`–`-029` ("Branch · The talk", 225 msgs), callbacks 195–197)
+- ~~**The rescue of Saelira and Aven**~~ **Done (success):** both chose yes and are alive (`EXP-ASC-0164`).
+- **Tonken (OPEN):** Villy is to contact him privately; Saelira decides when to meet. Aven wants to show him her serpent.
+- **Who knows (OPEN):** only Phill, Villy, Eve and the family know of the rescue so far. Jake was told "doing a thing with Villy" and is reassuring the others. No public announcement without the family's say. Villy: "My name carries enemies"; they're protected meanwhile.
+- **Introductions wanted:** Mira and Art (Saelira, Aven), Jake and Sylphie (Aven: the butterfly maze and fox-versus-butterfly contest, with Jake's agreement), the Coalition, the Wyrmgod (Villy).
+- **Saelira's research role (OPEN):** familiarisation first; pay, funding, programme, publication and attribution to be agreed; she reads the Filo notes with Villy; she has the seed-taking right in the second botany lab (viable seeds only, for a private garden; starting with the Rainbells); she'll look at the Umbral Lotus data after resting.
+- **Aven (OPEN):** fox transformation lessons from Phill (after settling and discussion); making the serpent talk; an interview with a shadow; reading *The Persistence of Self*; Coalition membership.
+- **Death memories:** both keeping them for now; either may ask Phill to remove them later.
+- **Things to return:** the model house is with the family; Phill still has the "MY FAMILY. AGAIN." drawing in safekeeping, and the wooden fox is his.
+- **Villy's grief memories:** Phill's offer to fade them was declined for now.
+- **Dinner:** the no-abilities cooking contest now includes Saelira as a guest.
+
+## Open — ALT-SYNC-20261111-111 (source `TX-ASC-20261111-030` (owner-appended tail), callback 198)
+- **Telling Jake about the rescue (NEXT):** at the endpoint Jake is seated and asking. Then Phill and Eve's time together.
+- Facility dilation is back at 300:1.

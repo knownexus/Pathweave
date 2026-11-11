@@ -2,12 +2,12 @@
 
 **BRANCH GUARD:** ASCENDANT persistent canon only. Never use this state to update ROOT.
 
-**Current checkpoint:** ALT-CP-20261111-045 — Phill's study, inside the Desolation dome; Villy has told Phill about his wife Saelira and their child Aven
-**Latest sync attempt:** `ALT-SYNC-20261111-108` — PARTIAL (CAP 000116 and owner export "The talk" `TX-ASC-20261111-002`–`-004` indexed and merged; older coverage/provenance remain PENDING).
+**Current checkpoint:** ALT-CP-20261111-047 — Saelira and Aven are alive in the present; Phill and Eve leave the family in their guest-suite garden
+**Latest sync attempt:** `ALT-SYNC-20261111-111` — PARTIAL (owner-appended tail `TX-ASC-20261111-030` indexed; older coverage/provenance remain PENDING).
 **Last complete safe-canon sync:** `ALT-SYNC-20261022-033`  
-**Saved endpoint:** `TX-ASC-20261111-004` msg 0011, **Phill's study** in his facility, **inside the Desolation dome**. Phill has set the outside to 1:1 and the inside to 300:1; Jake Thayne, Hall Master Viridia and Eve wait outside. Phill and Villy sit alone, with drinks. Phill confirmed **the collector is gone**. Villy, by choice, has told Phill about **his late wife Saelira** (Tonken's daughter, a field researcher) and **their child Aven** (they/them): how he met Saelira, her notes, his boots, Aven's brass serpent ("Father. Your excuses have expired. Come eat."). Phill shared his memory of Mira's bucket of water and "When are you moving into my room?". **How they were lost has not been discussed.** **Exact last line (Phill, no reply captured):** "oh that's excellent… Is there anything specific you'd like to talk about?"
-**Scene status:** paused at the latest indexed evidence; new checkpoint `ALT-CP-20261111-045` at that endpoint.
-**Transcript source:** live capture `TX-ASC-20261111-001` (CAP 000116) and owner export "The talk" `TX-ASC-20261111-002`–`-004` (38 msgs; callback 191). Export #1–21 = the capture (not double-counted); new from `-003` 0007. **Not story:** `-004` 0012–0015 are stray repeats of earlier user turns (`TX-ASC-20261110-011`, and `TX-ASC-20261111-001` 0005). Continues from CP044.
+**Saved endpoint:** `TX-ASC-20261111-030` msg 0002, **Jake Thayne's lab** in Phill's facility. The facility is back at **full 300:1**. Phill and Eve have come to tell Jake they're back; Eve has told him to sit down because "you'll be pleasantly surprised". **Exact last line (Jake):** "All right, man. What happened?" The next turn is Phill's. **Jake doesn't yet know about the rescue.** Saelira and Aven (girl, 10) are alive and settling in with Villy in the second guest suite's garden. Tonken has not been told.
+**Scene status:** paused at the latest indexed evidence. Checkpoint `ALT-CP-20261111-047` retained; this sync moves the endpoint forward two messages without a new checkpoint.
+**Transcript source:** owner export "Branch · The talk" (zip, 225 msgs) `TX-ASC-20261111-010`–`-029` (callbacks 195–197), plus the **owner-appended tail** `TX-ASC-20261111-030` (2 msgs; callback 198). **Aven is a girl (she/her, 10)**: owner ruling `-023` 0003.
 **Rotation note:** the exact CP033 state is in `state_archive/00_CURRENT_STATE_THROUGH_ALT-CP-20261102-033.md`.
 
 ## Names — read before writing any Academy scene
@@ -78,10 +78,16 @@ All 1 Nov B-grade facts (Human (B) 350, Adaptive/Curious Spirit of Man, [Evoluti
 - Semantic-index backlog: **zero** as of `ALT-SYNC-20261104-089` (all packages through `TX-ASC-20261104-005` are `semantic_index: done`).
 - Chunk numbers `135`–`137` are used twice in `reference/transcript_callback_index/` (parallel indexing sessions); both sets are valid.
 
-## Resume instruction — ALT-SYNC-20261111-108
+## Resume instruction — ALT-SYNC-20261111-110
 
-**Location:** Phill's study in his private facility, inside Phill's Desolation privacy dome (outside 1:1, inside 300:1). Phill and Villy are alone, in two conjured chairs, with a table of drinks. Jake Thayne, Hall Master Viridia and Eve are outside the dome. This is private: real names throughout.
+**Location:** Jake Thayne's lab in Phill's private facility, with **Eve** (his girlfriend; Nevermore); Jake is at his workstation, with the lab-coated duck plush nearby. Private: real names.
 
-**Context:** Villy accepted Phill's old offer of a private talk and chose to speak about his family, as Villy rather than the Malefic Viper. His wife was **Saelira**: Tonken's daughter, a field researcher into adaptation, stubborn and independent ("Come outside" notes; the boots left out for three days). Their child was **Aven** (they/them): curious and stubborn, a maker of little things (the squeaky window opener; the brass serpent: "Father. Your excuses have expired. Come eat."). In his realm stand two stones, one of Records and one reading "Hope". **Villy has explicitly not discussed how he lost them** ("Not yet"); don't invent it, or have Phill try to fix it. Phill offered to listen, not to solve. Phill also showed Villy his memory of Mira's bucket of water and their six years of dating before he noticed.
+**State:**
+- **Saelira** (Villy's wife; Tonken's daughter; botanist) and **Aven** (their daughter, **she/her, 10**, an inventor with her brass serpent) are **alive in the present**. They have their original souls, Records, Paths and abilities, and healthy bodies. History is unchanged.
+- They are staying in Phill's second guest suite for as long as they like, and have free run of the library.
+- **Saelira** has accepted an **independent, funded research role** with Phill (terms in callback 197; pay to be settled). She knows about **Filo** and has promised confidentiality, including from Aven. Phill permits her to read Villy's copy of the Filo notes.
+- **Aven calls Phill "Uncle Phill"**; she knows of "Uncle Jake" and her cousin Sylphie, and Phill will teach her fox transformation.
+- **Tonken has not yet been told**; Villy will contact him privately, and Saelira decides when to see him.
+- Saelira wants to meet Mira and Art. Phill's offer to fade Villy's grief memories was declined. The family is in their garden.
 
-**Exact endpoint** `TX-ASC-20261111-004` msg 0011 (Phill): "*i laugh at that* oh that's excellent. *once I calmed myself again, I looked at villy and smiled* Is there anything specific you'd like to talk about?" The next reply is Villy's. No recap or advancement until RP resumes.
+**Exact endpoint** `TX-ASC-20261111-030` msg 0002 (Jake, in his lab, sitting down at Eve's suggestion): "All right, man. What happened?" The facility is back at 300:1. Phill is about to tell Jake about the rescue; after that, Phill and Eve have promised themselves time together. The next turn is Phill's. No recap or advancement until RP resumes.

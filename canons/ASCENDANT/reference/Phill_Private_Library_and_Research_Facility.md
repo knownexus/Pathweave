@@ -174,3 +174,22 @@ Everything can be reconfigured. Jake may change anything, designing it with Phil
 
 ## Update — ALT-SYNC-20261111-108 (sources `TX-ASC-20261111-001` (CAP 000116) and `TX-ASC-20261111-002`–`-004`, callback 191)
 - **Split dilation:** inside the study, Phill's Desolation dome can hold **300:1 while the facility outside it is reset to 1:1** (Phill adjusted it so that Jake, Viridia and Eve wait at 1:1).
+
+## Update — ALT-SYNC-20261111-110 (sources `TX-ASC-20261111-010`–`-029` ("Branch · The talk", 225 msgs), callbacks 195–197)
+- **Second guest suite:** identical to Caleb and Maja's family suite (rooms, kitchen, garden with a real growing sun, stream, orchard, hammock, day/night). **Occupied by Villy, Saelira and Aven** for as long as they like. They have library access, and Saelira has library rights "while you live here".
+- **Second botany lab** (opposite the main one; about **20 times its size**; first shown 11 Nov, and not even Villy had seen it). It is for plants that are not primarily alchemical (pretty, rare, interesting or a challenge to grow), under containment fields with large soil and substrate beds, **from Common to two Sacred**:
+  - Moonglass Lilies (Uncommon);
+  - Emberlace Cypress (Rare);
+  - Tideweaver Lotus (Epic);
+  - Whisperbark Willows (Ancient);
+  - **Crown of the Still Horizon (Sacred)**;
+  - **Starseam Magnolia (Sacred)**;
+  - a bioluminescent fungus;
+  - **White Rainbell (Common)**, which only flowered once its whole ecological community was recreated.
+
+  **Saelira may take viable seeds of anything there for a private garden.**
+- **Filo's knowledge circle** now also includes **Saelira** (confidential, including from Aven). Aven and Saelira know the Umbral Lotus and its shadow construct exist.
+- **Main botany lab methods** (Phill): faithful reproduction; adaptation and mutation experiments; and breaking requirements down to what the plant actually needs. Villy must not alter the nutrient or feeding rates.
+
+## Update — ALT-SYNC-20261111-111 (source `TX-ASC-20261111-030` (owner-appended tail), callback 198)
+- Phill restored the facility to its full 300:1 after the 1:1 dome arrangement. Jake has been working in his lab throughout.

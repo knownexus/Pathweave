@@ -1758,14 +1758,57 @@ Sources: `TX-ASC-20261108-001`–`-006` (owner export, 551 msgs; callbacks 163�
   - **Family and work:** daughter of **Tonken (Nature's Attendant)**. A field researcher into how living things adapt to conditions that should kill them, and how to help them without forcing them to change. She travelled constantly, argued with druids and taught apprentices.
   - **How they met:** he wanted a cutting from her experimental garden; she made him show that taking it wouldn't ruin its ecosystem ("Yes. That's why I expected a better question").
   - **Temperament:** impatient, jealous of her time, vicious when her work was threatened, disliked ceremonies. She made him leave his boots outside her greenhouse for three days. She left "Come outside" notes, and never needed him at the centre of her life.
-- **Aven** — Villy's late child (**they/them**).
+- **Aven** — Villy's daughter (**she/her, age 10**; owner `TX-ASC-20261111-023` 0003, superseding the earlier they/them). Rescued 11 Nov; see below.
   - **Character:** Saelira's stubbornness and Villy's curiosity; loved making little things for people.
-  - **Things they did:** rearranged his poisons by colour; made a squeaky greenhouse-window opener (Saelira repaired it and kept it); built a **brass serpent** that tapped his hand when an experiment was stable and unrolled "Father. Your excuses have expired. Come eat." Villy kept the serpent and never fixed its squeak.
-  - Aven pointed out their parents never asked whether they liked their name (they did).
+  - **Things she did:** rearranged his poisons by colour; made a squeaky greenhouse-window opener (Saelira repaired it and kept it); built a **brass serpent** that tapped his hand when an experiment was stable and unrolled "Father. Your excuses have expired. Come eat." Villy kept the serpent and never fixed its squeak.
+  - Aven pointed out her parents never asked whether she liked her name (she did).
 - **Villy's two stones** in his realm: one covered in Records; one bearing the word **"Hope"**.
 - **Villy:**
   - Eidetic memory: time doesn't blur these memories.
   - His instinct is to understand grief and fix it.
   - He shares his family's story with very few people, and wanted Phill to hear it as Villy, not the Malefic Viper.
   - The playful side of him shows with Phill and Jake.
-- **How Saelira and Aven were lost is not established.** Don't invent it.
+- **How Saelira and Aven were lost:** only what Villy told Phill privately (`TX-ASC-20261111-010` 0009) is known. He wasn't there at the start; both had suffered physical and soul damage he couldn't reverse; Aven declined quickly; Saelira lasted longer, and he held her hand. **The cause is not established.** Don't invent it. Both are now alive (`ALT-SYNC-20261111-110`).
+
+## 11 November — the rescue offer, Saelira and Aven met (ALT-SYNC-20261111-109; sources `TX-ASC-20261111-005`–`-009` ("Branch · The talk"), callbacks 192–194)
+- **Saelira** (met in person, in Phill's soul space): sharp, gently steely, analytical ("I have several questions"), teasing ("a conceptual paperweight"), protective of Aven. She calls Villy **"Vilas"**.
+  - **Her requirements:** to stay herself, privacy, her own work and space, Aven's freedom to grow, and the choice remaining hers at the moment itself. She refuses pre-emptive memory alteration.
+  - She asks what the rescue costs Phill. She wants to meet Mira.
+- **Aven (she/her, 10):** curious and direct ("That's new"; "Father's in trouble"). She wanted two of herself to get more done. Excited by new materials, magic and labs; she decided first ("But Father's there").
+  - **The brass serpent:** interlocking brass scales, green crystal eyes, a squeak Aven never solved, and notes such as "ARE YOU SUPERVISING FATHER?".
+  - Aven wants it to talk; Phill will teach her (Saelira allows teaching, not doing it for her).
+- **Villy:**
+  - Now admits he is enjoying life again.
+  - Has contemplated sacrificing himself for them (Saelira is displeased).
+  - Knows how they died; refuses to choose while grieving at their graves; insists Phill's life is not traded.
+  - **Stories:** the irrigation-system bollocking; Aven's sign "FATHER MAY WATER. FATHER MAY NOT IMPROVE."; Saelira's list "Things Vilas Is No Longer Permitted to Improve" (17, or 18).
+  - Brings very few people to the memorials.
+- **Tonken (Nature's Attendant):** Saelira's father; alive; visits the memorials, sometimes with Villy, often without talking.
+- **Mira (Phill's memories, owner-directed):**
+  - the copper-striped-burrower relocation incident ("Do not improve the fucking tea");
+  - the journal re-indexing (she kept his system; he's barred from her books unsupervised);
+  - her flowchart **"IS WHAT PHILL WANTS TO DO ACTUALLY 'HELPFUL'?"**, which Phill carries;
+  - the baking flowchart in her kitchen, with her amendment ("ask the other first"). She follows it, but the eggs were "unreasonable".
+- **Phill:** told Villy that losing his emotions once hurt more than feeling them (Villy won't pry). Has lived in "the pantheon" for years.
+
+## 11 November — the rescue; Saelira and Aven in the present (ALT-SYNC-20261111-110; sources `TX-ASC-20261111-010`–`-029` ("Branch · The talk", 225 msgs), callbacks 195–197)
+- **Aven (she/her, 10)** — Villy and Saelira's daughter, **alive in the present** (rescued 11 Nov).
+  - **Character:** a gifted ten-year-old, not a miniature adult. An inventor and experimenter (notebooks, "seventeen questions"); kind ("I shouldn't just treat them like machines"); mischievous. She loves pancakes, foxes and hugs.
+  - **Inventions:** the brass serpent (it learns and gets bored, sometimes yips); a six-legged walker prototype; a model of the family's future house.
+  - **Family names:** calls Phill **"Uncle Phill"**; "Uncle Jake" is pending Jake's view; Sylphie is her cousin.
+  - **Plans and contacts:** wants to meet Art, Jake, Sylphie and the Coalition. Has met Eve. Villy will introduce her to the Wyrmgod.
+  - Knows the Umbral Lotus exists (Eve showed her), but **not Filo**.
+- **Saelira** — alive in the present.
+  - **Character:** a botanist ("Nature doesn't particularly care what we consider natural"). She wants her own career, her own choice of where to work, and the right to tell Villy, and Phill, when they're wrong.
+  - **Work:** has accepted Phill's independent research position (callback 197). Knows about Filo; promised confidentiality.
+  - **Family:** wants to see her father Tonken when she's ready; wants to meet Mira and Art.
+  - Is keeping her death memories for now (she remembers Villy holding her hand).
+- **Villy:** reunited with his family, and happier than Eve has ever seen him. Learning not to hover or arrange their lives ("I'm doing it again"). Eats breakfast now, on Aven's rule. Declined Phill's offer to fade his grief memories.
+  - **Forms:** as a fox, near-black with an emerald sheen, a pale throat marking and green eyes (consistent with his Coalition fox form); as a snake, small, green with black markings.
+  - **Fox wrestling:** loses to Phill (owner: Villy underestimates how much time Phill has spent as a fox).
+- **Phill:**
+  - **Vex** is a rust-red fox with **two amber-brown eyes**, never four (owner question; four eyes belong to Morenaga).
+  - Can use [shadow skin] as a fox (a shadow fox) and expand his tail. Can talk as a fox but prefers not to.
+  - Has accepted the title **Uncle Phill**. Keeps Aven's carved wooden fox (one ear bigger).
+- **Eve:** met Saelira and Aven (Villy introduced them); showed Aven the Umbral Lotus; enjoys Aven's questions.
+- **Tonken:** not yet told.

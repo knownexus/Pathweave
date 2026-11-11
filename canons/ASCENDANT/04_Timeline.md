@@ -1856,3 +1856,17 @@ Continuing from CP039 (sources: `TX-ASC-20261108-001`–`-006` (owner export, 55
 ## 10–11 November (night): Villy's talk — ALT-SYNC-20261111-108 / ALT-CP-20261111-045 (sources `TX-ASC-20261111-001` (CAP 000116) and `TX-ASC-20261111-002`–`-004`, callback 191)
 - In the Desolation dome in Phill's study (outside 1:1, inside 300:1), Phill confirms the collector is gone. Villy tells him about his wife **Saelira** and their child **Aven**. Phill shares his bucket-of-water memory of Mira. Endpoint: Phill asks whether there's anything specific Villy wants to talk about.
 - **Backstory (Phill's memory):** six years living with Mira before realising they were dating; he moved into her room the next day.
+
+## 11 November (night, inside 300:1): the offer and the long-distance call — ALT-SYNC-20261111-109 / ALT-CP-20261111-046 (sources `TX-ASC-20261111-005`–`-009` ("Branch · The talk"), callbacks 192–194)
+- **Overlap:** the export repeats "The talk" and CAP 000116 (callback 191) up to CP045.
+- **Phill's study (the dome):** Villy says he is enjoying life again. Improvement confessions (Villy's irrigation; Phill's burrowers and journals; Mira's flowcharts and baking memories). A cooking contest is agreed. Phill: "What if I could make that happen?"
+- **Villy's memorial garden:** Phill traces Saelira and Aven, measures the costs, and runs the counterfactual precognition; he collapses and Villy restores him. Option 2 is found.
+- **Phill's soul space:** Saelira and Aven are diverted from an ordinary evening 90 eras ago and told the truth. Both choose to come (the final choice comes at the moment of death). The serpent is threaded. Endpoint: "What irrigation system?"
+
+## 11 November: the rescue of Saelira and Aven — ALT-SYNC-20261111-110 / ALT-CP-20261111-047 (sources `TX-ASC-20261111-010`–`-029` ("Branch · The talk", 225 msgs), callbacks 195–197)
+- In the soul space, Villy tells Phill privately how they died; the pain is to be spared. Several days pass for the family at 150:1 (the workshop, the serpent, the drawings, the house model). The rules of the choice are set. Fox play. Uncle Phill. Saelira and Aven return to their evening.
+- Phill severs the pain (`EXP-ASC-0163`). In Villy's realm, **the rescue: both say yes** (`EXP-ASC-0164`). They arrive healthy, with their memories; the serpent comes too.
+- Pancakes in Phill's second guest suite (Aven confirmed as a girl, 10); the library and Eve; the botany labs; Saelira sees Filo and accepts a research role; the second botany lab; the lotus; the family garden. Endpoint: Phill and Eve leave them to it.
+
+## 11 November: back to Jake — ALT-SYNC-20261111-111 (source `TX-ASC-20261111-030` (owner-appended tail), callback 198)
+- Phill restores the facility's full 300:1 and walks with Eve to Jake's lab, mid-experiment; Jake asks what happened (`-030` 0001–0002).
