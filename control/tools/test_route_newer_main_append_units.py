@@ -17,9 +17,9 @@ class NewerMainAppendUnitTests(unittest.TestCase):
         self.assertEqual(index["status"], "PASS")
         self.assertEqual(index["authority_mode"], "preview_only")
         self.assertEqual(index["cutover_status"], "BLOCKED")
-        self.assertEqual(len(index["routes"]), 70)
-        self.assertEqual(sum(s["appended_headings"] for s in index["sources"]), 11)
-        self.assertEqual(sum(s["suffix_codepoints"] for s in index["sources"]), 16848)
+        self.assertEqual(len(index["routes"]), 103)
+        self.assertEqual(sum(s["appended_headings"] for s in index["sources"]), 14)
+        self.assertEqual(sum(s["suffix_codepoints"] for s in index["sources"]), 23152)
         self.assertTrue(all(not r["can_activate_without_review"] for r in index["routes"]))
         self.assertTrue(all(r["review_status"] == "requires_fact_level_reconciliation"
                             for r in index["routes"]))
@@ -46,6 +46,14 @@ class NewerMainAppendUnitTests(unittest.TestCase):
         self.assertEqual(find_literal(index, "zzzznotpresentzzzz"), [])
         with self.assertRaises(DeltaRouteError):
             find_literal(index, "   ")
+
+    def test_mechanics_append_can_be_located_without_concluding_currentness(self):
+        index = build_index(ROOT)
+        hits = find_literal(index, "Pain severance", "mechanics_reference")
+        self.assertTrue(hits)
+        self.assertTrue(all(row["source_path"] == "canons/ASCENDANT/07b_Mechanics_Reference.md" for row in hits))
+        self.assertTrue(all(row["authority_mode"] == "preview_only" for row in hits))
+        self.assertTrue(all(row["review_status"] == "requires_fact_level_reconciliation" for row in hits))
 
     def test_modified_append_source_fails_closed(self):
         with tempfile.TemporaryDirectory() as folder:

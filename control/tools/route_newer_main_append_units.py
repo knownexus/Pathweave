@@ -128,7 +128,7 @@ def build_index(root: Path = ROOT) -> dict:
                 "largest_unit_codepoints": max(r["chars"] for r in source_routes),
             })
 
-        if len(routes) != 70 or sum(s["appended_headings"] for s in source_stats) != 11:
+        if len(routes) != 103 or sum(s["appended_headings"] for s in source_stats) != 14:
             raise DeltaRouteError("pinned source-unit coverage changed unexpectedly")
         return {
             "status": "PASS",
@@ -164,7 +164,7 @@ def main() -> int:
     sub.add_parser("stats")
     search = sub.add_parser("find")
     search.add_argument("literal")
-    search.add_argument("--domain", choices=["character_bible", "relationship_map", "world_glossary"])
+    search.add_argument("--domain", choices=["character_bible", "relationship_map", "world_glossary", "mechanics_reference"])
     search.add_argument("--limit", type=int, default=20)
     args = parser.parse_args()
     try:

@@ -14,15 +14,24 @@ ROOT = Path(__file__).resolve().parents[2]
 
 
 class MainDeltaOverlayTests(unittest.TestCase):
-    def test_reconstructs_three_exact_main_blobs_without_promotion(self):
+    def test_reconstructs_four_exact_main_blobs_without_promotion(self):
         receipt = validate(ROOT)
         self.assertEqual(receipt["status"], "PASS")
         self.assertEqual(receipt["authority_mode"], "preview_only")
         self.assertEqual(receipt["cutover_status"], "BLOCKED")
         self.assertEqual(receipt["changed_main_paths"], 154)
-        self.assertEqual(receipt["appended_total_codepoints"], 16848)
-        self.assertEqual(len(receipt["sources"]), 3)
-        self.assertEqual(sum(s["new_heading_routes"] for s in receipt["sources"]), 11)
+        self.assertEqual(receipt["appended_total_codepoints"], 23152)
+        self.assertEqual(len(receipt["sources"]), 4)
+        self.assertEqual(sum(s["new_heading_routes"] for s in receipt["sources"]), 14)
+
+    def test_mechanics_append_has_pinned_git_blobs_and_reconciliation_gate(self):
+        receipt = validate(ROOT)
+        source = next(s for s in receipt["sources"] if s["domain"] == "mechanics_reference")
+        self.assertEqual(source["original_blob_sha"], "02ea3b90550388683ee6cb38569ed702b3373d0d")
+        self.assertEqual(source["reconstructed_main_blob_sha"], "49a6d88b45d90d38ed5c0c610d35d4a361a9b99d")
+        self.assertEqual(source["appended_codepoints"], 6304)
+        self.assertEqual(source["new_heading_routes"], 3)
+        self.assertEqual(receipt["cutover_status"], "BLOCKED")
 
     def _fixture(self, dst: Path) -> Path:
         target = dst / BASE

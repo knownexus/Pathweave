@@ -35,11 +35,16 @@ EXPECTED = {
         "new_sha": "32ae67b9465488fe6f700b27c200d14fe57669d1",
         "added_chars": 1177, "parts": 1, "headings": 1,
     },
+    "mechanics_reference": {
+        "path": "canons/ASCENDANT/07b_Mechanics_Reference.md",
+        "old_sha": "02ea3b90550388683ee6cb38569ed702b3373d0d",
+        "new_sha": "49a6d88b45d90d38ed5c0c610d35d4a361a9b99d",
+        "added_chars": 6304, "parts": 1, "headings": 3,
+    },
 }
 CRITICAL_BLOCKERS = {
     "canons/ASCENDANT/00_CURRENT_STATE.md",
     "canons/ASCENDANT/02_Phill_Stat_Sheet.md",
-    "canons/ASCENDANT/07b_Mechanics_Reference.md",
     "canons/ASCENDANT/11_LIVE_SESSION_LEDGER.md",
 }
 

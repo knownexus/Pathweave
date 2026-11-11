@@ -62,7 +62,7 @@
       "status": "modified",
       "additions": 44,
       "deletions": 0,
-      "cutover_review": "critical_nonappend_or_unverified_blocker"
+      "cutover_review": "append_only_overlay_pinned"
     },
     {
       "path": "canons/ASCENDANT/08_Retcons_and_Corrections.md",

@@ -121,12 +121,45 @@
           "source_end_char": 83721
         }
       ]
+    },
+    {
+      "domain": "mechanics_reference",
+      "source_path": "canons/ASCENDANT/07b_Mechanics_Reference.md",
+      "old_blob_sha": "02ea3b90550388683ee6cb38569ed702b3373d0d",
+      "new_blob_sha": "49a6d88b45d90d38ed5c0c610d35d4a361a9b99d",
+      "old_chars": 169625,
+      "new_chars": 175929,
+      "added_chars": 6304,
+      "parts": [
+        {
+          "path": "control/migrations/2026-11-10-canon-sharding/main_delta_overlay/mechanics_reference/part-000.md",
+          "blob_sha": "9251f54a8a9e63703bee2b523d0098c17e3d2895",
+          "chars": 6304
+        }
+      ],
+      "appended_headings": [
+        {
+          "heading": "## Mechanics demonstrated 9–10 November — ALT-SYNC-20261110-107 (sources `TX-ASC-20261110-001`–`-011`)",
+          "source_start_char": 169626,
+          "source_end_char": 172720
+        },
+        {
+          "heading": "## Causal rescue mechanics — ALT-SYNC-20261111-109 (sources `TX-ASC-20261111-005`–`-009` (\"Branch · The talk\"), callbacks 192–194)",
+          "source_start_char": 172720,
+          "source_end_char": 174511
+        },
+        {
+          "heading": "## Rescue performed; shadows; soul space — ALT-SYNC-20261111-110 (sources `TX-ASC-20261111-010`–`-029` (\"Branch · The talk\", 225 msgs), callbacks 195–197)",
+          "source_start_char": 174511,
+          "source_end_char": 175929
+        }
+      ]
     }
   ],
   "cutover_status": "BLOCKED_PENDING_MAIN_REBASE_AND_ALL_AUTHORITATIVE_RECONCILIATION",
   "limitations": [
     "Frozen engineering branch contains old numbered canon; overlay does not modify those sources.",
-    "Only these three sources proven append-only; changed stat sheet, state and ledger require separate full reconciliation.",
+    "Only these four sources proven append-only; changed stat sheet, state and ledger require separate full reconciliation. 07b additions are source-preserved, not semantically reconciled.",
     "Observed main snapshot may have advanced after this SHA; reverify before cutover.",
     "No source-section or claim is promoted to active authority."
   ]
