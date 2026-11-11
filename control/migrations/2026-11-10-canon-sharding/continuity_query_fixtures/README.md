@@ -65,3 +65,7 @@ Omitting `--live-main-sha` or providing a different SHA returns `BLOCKED_STALE_O
 The proven next implementation target is an **index-maintenance design**, not authority sharding: version-pinned, rebuildable source locators into canonical numbered files, with safe current-main freshness verification and existing provenance routing as fallback. Real evaluation still needs unlabeled live queries, objective answer relevance, character knowledge/consent tests, source freshness after ordinary syncs, cache-hit traces and end-to-end costs before any rollout.
 
 Source: `control/tools/evaluate_continuity_query_fixtures.py`. Regression tests: `control/tools/test_evaluate_continuity_query_fixtures.py`.
+
+## Phase 4g correction — source uniqueness is not relevance
+
+The independent [Phase 4g GitHub-source audit](../retrieval_quality_preview/README.md) verified all eight unique line windows but detected a subject error: the old fixture `mira_baking_section` resolves to **Phill's cooking/baking history**, not Mira's incident. The original 8/5/7 split remains a record of **literal routing outcomes**, not evidence of eight suitable source locations. The new subject-quality view is **7 lexically unique and semantically unreviewed, 1 confirmed wrong-subject and rejected, 5 ambiguous, 7 deferred; zero answers authorized**. The safe fallback points to the dedicated Mira baking reference and exact transcript package, which must still be read and checked for participant scope. Do not infer a broad accuracy rate from one deliberately selected negative.

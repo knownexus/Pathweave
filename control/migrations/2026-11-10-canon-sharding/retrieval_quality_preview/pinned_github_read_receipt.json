@@ -1,0 +1,208 @@
+{
+  "schema": 1,
+  "kind": "PINNED_RETRIEVAL_EVIDENCE_RECEIPT_PREVIEW",
+  "authority_mode": "preview_only",
+  "observed_main_sha": "15ee59d84228d381ba65e796758bf12a8d0b0df3",
+  "cutover_status": "BLOCKED",
+  "source_provenance": "Connected GitHub read-only pinned Git trees plus eight exact fetch_file line-range responses",
+  "source_windows": [
+    {
+      "case_id": "resume_saved_endpoint",
+      "path": "canons/ASCENDANT/00_CURRENT_STATE.md",
+      "start": 81,
+      "end": 92,
+      "blob_sha": "60db204d827b9861785136a958e18ac60c2eda77",
+      "observed_content_bytes": 1265,
+      "semantic_status": "UNREVIEWED"
+    },
+    {
+      "case_id": "divine_skill_definition",
+      "path": "canons/ASCENDANT/02_Phill_Stat_Sheet.md",
+      "start": 426,
+      "end": 437,
+      "blob_sha": "f06a4731fb674225e5a5e263329c405a09305149",
+      "observed_content_bytes": 1411,
+      "semantic_status": "UNREVIEWED"
+    },
+    {
+      "case_id": "odyssey_record",
+      "path": "canons/ASCENDANT/01_Character_Bible.md",
+      "start": 1608,
+      "end": 1616,
+      "blob_sha": "dddf70abee722651fa6b781c3c7144c3216bb624",
+      "observed_content_bytes": 1637,
+      "semantic_status": "UNREVIEWED"
+    },
+    {
+      "case_id": "uncle_jake_checkpoint",
+      "path": "canons/ASCENDANT/11_LIVE_SESSION_LEDGER.md",
+      "start": 135,
+      "end": 140,
+      "blob_sha": "b79432ced10ea78d482d639c5e41ba9a8633ef5a",
+      "observed_content_bytes": 358,
+      "semantic_status": "UNREVIEWED"
+    },
+    {
+      "case_id": "mira_baking_section",
+      "path": "canons/ASCENDANT/01_Character_Bible.md",
+      "start": 1470,
+      "end": 1476,
+      "blob_sha": "dddf70abee722651fa6b781c3c7144c3216bb624",
+      "observed_content_bytes": 520,
+      "semantic_status": "REJECT_WRONG_SUBJECT"
+    },
+    {
+      "case_id": "severance_mechanics_body",
+      "path": "canons/ASCENDANT/07b_Mechanics_Reference.md",
+      "start": 971,
+      "end": 975,
+      "blob_sha": "49a6d88b45d90d38ed5c0c610d35d4a361a9b99d",
+      "observed_content_bytes": 564,
+      "semantic_status": "UNREVIEWED"
+    },
+    {
+      "case_id": "lotus_mechanics_body",
+      "path": "canons/ASCENDANT/07b_Mechanics_Reference.md",
+      "start": 950,
+      "end": 954,
+      "blob_sha": "49a6d88b45d90d38ed5c0c610d35d4a361a9b99d",
+      "observed_content_bytes": 1033,
+      "semantic_status": "UNREVIEWED"
+    },
+    {
+      "case_id": "filo_glossary_body",
+      "path": "canons/ASCENDANT/10_World_Glossary.md",
+      "start": 618,
+      "end": 622,
+      "blob_sha": "32ae67b9465488fe6f700b27c200d14fe57669d1",
+      "observed_content_bytes": 619,
+      "semantic_status": "UNREVIEWED"
+    }
+  ],
+  "policy_files": [
+    {
+      "path": "control/00b_Project_Instructions_and_Session_Rules.md",
+      "blob_sha": "6da4c822df439cfd4f2c283f55e083488c28a1a3",
+      "source_blob_bytes": 29870
+    },
+    {
+      "path": "control/00f_Transcript_Tail_Monitor.md",
+      "blob_sha": "39c197bc3d3c3caac79d9be7b4ab905e1563521f",
+      "source_blob_bytes": 6055
+    },
+    {
+      "path": "control/branch_registry.yaml",
+      "blob_sha": "0885ab4cc41982953f46c8f08042c2668b8434f6",
+      "source_blob_bytes": 4021
+    },
+    {
+      "path": "canons/ASCENDANT/00_CURRENT_STATE.md",
+      "blob_sha": "60db204d827b9861785136a958e18ac60c2eda77",
+      "source_blob_bytes": 15093
+    },
+    {
+      "path": "canons/ASCENDANT/11_LIVE_SESSION_LEDGER.md",
+      "blob_sha": "b79432ced10ea78d482d639c5e41ba9a8633ef5a",
+      "source_blob_bytes": 13655
+    },
+    {
+      "path": "canons/ASCENDANT/02_Phill_Stat_Sheet.md",
+      "blob_sha": "f06a4731fb674225e5a5e263329c405a09305149",
+      "source_blob_bytes": 118736
+    },
+    {
+      "path": "canons/ASCENDANT/02b_Mira_Stat_Sheet.md",
+      "blob_sha": "0298525249481d4b80952de604ee2dd840359461",
+      "source_blob_bytes": 14511
+    },
+    {
+      "path": "canons/ASCENDANT/01_Character_Bible.md",
+      "blob_sha": "dddf70abee722651fa6b781c3c7144c3216bb624",
+      "source_blob_bytes": 313977
+    },
+    {
+      "path": "canons/ASCENDANT/03_Relationship_Map.md",
+      "blob_sha": "98811adbec62f96d3dd48f37408e7183205bb2c0",
+      "source_blob_bytes": 205435
+    },
+    {
+      "path": "canons/ASCENDANT/07_Rules_and_System_Mechanics.md",
+      "blob_sha": "4a775c66c04d7aac4b83690b161f8fa54aff9b54",
+      "source_blob_bytes": 35271
+    },
+    {
+      "path": "canons/ASCENDANT/07a_Communication_and_Knowledge_Invariants.md",
+      "blob_sha": "f5d0010bdbab9d5854e9327582995bdf6ef2093a",
+      "source_blob_bytes": 18807
+    },
+    {
+      "path": "canons/ASCENDANT/07b_Mechanics_Reference.md",
+      "blob_sha": "49a6d88b45d90d38ed5c0c610d35d4a361a9b99d",
+      "source_blob_bytes": 176929
+    },
+    {
+      "path": "canons/ASCENDANT/08_Retcons_and_Corrections.md",
+      "blob_sha": "54d4e54afea9813ba35b21cfe19035b70be650f4",
+      "source_blob_bytes": 73705
+    },
+    {
+      "path": "canons/ASCENDANT/10_World_Glossary.md",
+      "blob_sha": "32ae67b9465488fe6f700b27c200d14fe57669d1",
+      "source_blob_bytes": 84571
+    },
+    {
+      "path": "canons/ASCENDANT/12_TRANSCRIPT_INDEX.md",
+      "blob_sha": "6bed341bb3de90fd0d8fbc181b509aaeae87e702",
+      "source_blob_bytes": 69219
+    },
+    {
+      "path": "canons/ASCENDANT/reference/00_REVERSE_PROVENANCE_MAP.md",
+      "blob_sha": "17108e4c4eabe19beb4c9aee8b236bb762a1f37b",
+      "source_blob_bytes": 21207
+    },
+    {
+      "path": "canons/ASCENDANT/reference/00_CALLBACK_KNOWLEDGE_BOUNDARIES.md",
+      "blob_sha": "d5fc3b689b4192727a235381812f9e91cd8194ca",
+      "source_blob_bytes": 16880
+    },
+    {
+      "path": "canons/ASCENDANT/reference/transcript_callback_index/00_TRANSCRIPT_CALLBACK_INDEX.md",
+      "blob_sha": "86a3e8e4e131358a9c829c0788f5711af86e333e",
+      "source_blob_bytes": 23948
+    },
+    {
+      "path": "canons/ASCENDANT/transcripts/packages.yaml",
+      "blob_sha": "cfff8f29c9d2da1f3c105ccc4f63727166b04844",
+      "source_blob_bytes": 48974
+    },
+    {
+      "path": "canons/ASCENDANT/reference/Mira_Baking_Incidents_and_Domestic_Kitchen_Callbacks.md",
+      "blob_sha": "8792d80d77229d12498e00f9c638e90c4efe7497",
+      "source_blob_bytes": 6957
+    },
+    {
+      "path": "canons/ASCENDANT/transcripts/sessions/2026-10-18/TX-ASC-20261018-004/manifest.yaml",
+      "blob_sha": "93dc1e9ae8a11659b2964171d7bc943b9a71d593",
+      "source_blob_bytes": 1226
+    },
+    {
+      "path": "canons/ASCENDANT/transcripts/sessions/2026-10-18/TX-ASC-20261018-004/shard-001_messages-0001-0041.md",
+      "blob_sha": "0a8ba1647e85bf73d78d59fd826540d2cbcf6788",
+      "source_blob_bytes": 24959
+    }
+  ],
+  "confirmed_wrong_subject_case": "mira_baking_section",
+  "wrong_subject_explanation": "The matched heading is Phill — cooking and baking history, not Mira's baking incident.",
+  "preferred_fallback_for_wrong_subject": "canons/ASCENDANT/reference/Mira_Baking_Incidents_and_Domestic_Kitchen_Callbacks.md",
+  "required_evidence_for_fallback": [
+    "canons/ASCENDANT/reference/Mira_Baking_Incidents_and_Domestic_Kitchen_Callbacks.md",
+    "canons/ASCENDANT/transcripts/sessions/2026-10-18/TX-ASC-20261018-004/manifest.yaml",
+    "canons/ASCENDANT/transcripts/sessions/2026-10-18/TX-ASC-20261018-004/shard-001_messages-0001-0041.md"
+  ],
+  "limitations": [
+    "No story answers, permissions, consent decisions or knowledge adjudications are encoded.",
+    "Only one evident subject mismatch was manually classified; other routes remain semantically unreviewed.",
+    "Source-range byte counts exclude tool envelopes and source-download costs; no production API latency or token billing is measured.",
+    "Policy file sizes are Git tree blob sizes, not actual downloaded payloads; transcript package links must be reverified before answering."
+  ]
+}
