@@ -35,3 +35,9 @@ python3 control/tools/test_validate_nonappend_delta_preview.py
 **BLOCKED.** Exact source restoration is not enough to promote a current stat, scene endpoint, ledger status, or mechanical claim. Reconcile each changed fact against a newly pinned `main`, current stat values, current state, PENDING/archived ledger and relevant higher-priority canon. Treat ledger rotation as a provenance operation rather than lost history. Confirm ROOT isolation and all previous 116 mixed-topic section reviews before redirecting runtime or sync routing. No authoritative canon entrypoint, state, ledger, transcript or runtime tool was changed by this preview.
 
 Future `main` changes require a new observed snapshot and a full compare; never silently reuse these historical SHA pins.
+
+## Phase 3f — review and benchmark
+
+The [26-hunk semantic triage queue](semantic_review_queue.json) records one conservative review question for every pinned nonappend change group: seven current-state, five mechanics/stat, fourteen ledger. All are open, preliminary and subject to re-grounding on current `main`. Validator: `python3 control/tools/validate_nonappend_review_queue.py`.
+
+The benchmark compares 129 exact source units: the 103 append units (including mechanics) and these 26 nonappend hunks. Run `python3 control/tools/benchmark_canon_retrieval_payload.py` to compare whole-file, targeted line-range and preview-file UTF-8 payload sizes. This intentionally **does not** claim real provider/token/API latency savings; it excludes route discovery and mandatory authority reads, measures the entire patch JSON for nonappend fetches, and treats targeted line ranges as a fair baseline. End-to-end performance, semantic correctness and authority status remain unproven.

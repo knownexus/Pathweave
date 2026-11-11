@@ -62,3 +62,9 @@ The observed main revision, source blob hashes and 154-path drift inventory are 
 [Source-exact changed-line overlay](nonappend_delta_preview/README.md) now reconstructs the observed newer Git blobs of Phill's stat sheet, current state and ledger using **26 small line-edit hunks** (16,521 inserted/replacement code points; 8,745 removed, net +7,776), without copying their entire newer versions. Each hunk retains original/new Unicode offsets, SHA-pinned source and patch, and an explicit reconciliation-only gate. No stat value, story endpoint or PENDING status was rewritten.
 
 Run `python3 control/tools/validate_nonappend_delta_preview.py validate` and the corruption tests before relying on its forensic routes. This closes the **byte-preservation** gap for those three key internally edited files at observed main `15ee59d8`, **not** the fact/knowledge/currentness reconciliation or final authority migration. Live `main` remains the only canon.
+
+## Phase 3f — open semantic triage and paired payload benchmark
+
+[Exact 26-hunk review queue](nonappend_delta_preview/semantic_review_queue.json) categorizes the **7 current-state**, **5 Phill-stat**, and **14 ledger** edits by review question and risk priority. All remain **OPEN** and non-authoritative; neither a classifier nor the queue may grant character knowledge, settle mechanics or mark PENDING as MERGED.
+
+`control/tools/validate_nonappend_review_queue.py` checks source offsets and pinned review text, and `control/tools/benchmark_canon_retrieval_payload.py` compares 129 exact routes against **both** whole-document and already-known targeted line-range retrieval. The benchmark measures UTF-8 source/payload bytes and cold route-known file-call counts only, **not** tokens, real API latency, model accuracy, actual billing or runtime authority. It deliberately does not imply that preview retrieval beats the existing targeted read fast path.
