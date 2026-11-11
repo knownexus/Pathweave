@@ -86,3 +86,6 @@ Phill discarded the first generated Villy arrival; the corrected replay controls
 - Knows of the engagement, the Lotus, the intruder system (and was held by it), the Legacies and Phill's Transcendence-cost handling.
 - Tested the Abyss and audited, then erased, the capture.
 - **Has asked Phill for the private conversation** offered at `TX-ASC-20261007-002` msgs 0053–0060.
+
+## Family — ALT-SYNC-20261111-108 (sources `TX-ASC-20261111-001` (CAP 000116) and `TX-ASC-20261111-002`–`-004`, callback 191)
+- **Late wife Saelira** (Tonken's daughter; a field researcher in adaptation) and **late child Aven** (they/them). Two stones stand in his realm (one of Records; one reading "Hope"). He keeps Aven's squeaky brass serpent. He told Phill privately; the circumstances of the loss remain untold. Full record: `01_Character_Bible.md` (11 November).

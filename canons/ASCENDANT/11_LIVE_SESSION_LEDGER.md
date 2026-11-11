@@ -9,10 +9,10 @@
 ## Ledger Metadata
 - Branch ID: `ASCENDANT` (legacy ID: `ALT`)
 - Parent fork: ROOT (legacy `MAIN`) at `CP-20261002-004 / SYNC-20261002-003`
-- Last checkpoint ID: `ALT-CP-20261110-044`
+- Last checkpoint ID: `ALT-CP-20261111-045`
 - Last successful **complete** safe-canon sync ID: `ALT-SYNC-20261022-033`
-- Latest sync attempt: `ALT-SYNC-20261110-107` (`PARTIAL — "Pathweave connected" export TX-ASC-20261110-007–011 indexed; coverage repairs for SYNC105/106; older provenance/coverage remain unresolved`)
-- Next checkpoint sequence: `045`
+- Latest sync attempt: `ALT-SYNC-20261111-108` (`PARTIAL — CAP 000116 and "The talk" export indexed; new facts merged; older provenance/coverage remain unresolved`)
+- Next checkpoint sequence: `046`
 - Pending/PARTIAL ASCENDANT checkpoints: `1` (`ALT-CP-20261031-031`)
 - Pending named coverage-repair items tracked here: `10`
 - Pending named coverage repairs: `ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVERAGE-REPAIR-20261007-002`, `ALT-COVERAGE-REPAIR-20261011-005`, `ALT-COVERAGE-REPAIR-20261018-010`, `ALT-COVERAGE-REPAIR-20261018-011`, `ALT-COVERAGE-REPAIR-20261018-012`, `ALT-COVERAGE-REPAIR-20261019-013`, `ALT-COVERAGE-REPAIR-20261019-014`, `ALT-COVERAGE-REPAIR-20261021-015`, `ALT-COVERAGE-REPAIR-20261022-016`.
@@ -174,3 +174,18 @@ Archived verbatim in `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-202
 - The 10 Nov skill insertion (`1315cec`) was not mirrored to the Phill sheet, `07b` or `01`.
 
 **Still open:** as `ALT-SYNC-20261109-104`. Semantic-index backlog: zero.
+
+## ALT-INDEX-20261111-013 — Villy's talk: Saelira, Aven and the bucket
+**Status:** MERGED by `ALT-SYNC-20261111-108`.
+**Sources:** `TX-ASC-20261111-001` (CAP 000116) and `TX-ASC-20261111-002`–`-004` (callback 191). Export #1–21 = the capture; new from `-003` 0007; `-004` 0012–0015 are stray repeats (not story). No fight; no experiment.
+- [family/lore] Villy's late wife Saelira (Tonken's daughter) and child Aven (they/them); the two stones; the brass serpent. Owner-authorised invention.
+- [relationship] Villy–Phill private trust. Phill's memory of how he and Mira got together (six years; the bucket).
+- [mechanics] The Desolation dome holds 300:1 while the facility outside is set to 1:1.
+
+## ALT-CP-20261111-045 — Phill's study, Villy's talk
+**Status:** MERGED by `ALT-SYNC-20261111-108`. Endpoint: `TX-ASC-20261111-004` msg 0011 (Phill asks whether there's anything specific Villy wants to talk about).
+
+## ALT-SYNC-20261111-108 — CAP 000116 and "The talk"
+**Status:** PARTIAL (all safe known facts merged; older items remain).
+**Targets updated:** `00_CURRENT_STATE.md`, `01`, `03`, `04`, `05`, `08`, `09`, the Villy and Mira current sheets, `reference/Phill_Private_Library_and_Research_Facility.md`, callback `191`, and `transcripts/packages.yaml` (`TX-ASC-20261111-001`–`-004` done).
+**Still open:** `GAP-ASC-20261103-001`, older coverage repairs, `ALT-CP-20261031-031` provenance, the currentization bonus question, Jake's title. Semantic-index backlog: zero.

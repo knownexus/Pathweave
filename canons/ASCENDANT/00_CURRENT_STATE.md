@@ -2,12 +2,12 @@
 
 **BRANCH GUARD:** ASCENDANT persistent canon only. Never use this state to update ROOT.
 
-**Current checkpoint:** ALT-CP-20261110-044 — Phill's study, inside a Desolation privacy dome; Villy asks Phill for the private conversation
-**Latest sync attempt:** `ALT-SYNC-20261110-107` — PARTIAL (owner export "Pathweave connected" `TX-ASC-20261110-007`–`-011` indexed and merged, with coverage repairs for SYNC105/106; older coverage/provenance remain PENDING).
+**Current checkpoint:** ALT-CP-20261111-045 — Phill's study, inside the Desolation dome; Villy has told Phill about his wife Saelira and their child Aven
+**Latest sync attempt:** `ALT-SYNC-20261111-108` — PARTIAL (CAP 000116 and owner export "The talk" `TX-ASC-20261111-002`–`-004` indexed and merged; older coverage/provenance remain PENDING).
 **Last complete safe-canon sync:** `ALT-SYNC-20261022-033`  
-**Saved endpoint:** `TX-ASC-20261110-011` msg 0022, **Phill's study** (off the library, in his 300:1 facility). Phill and **Villy are alone inside a Desolation privacy dome**; Jake Thayne, Hall Master Viridia and Eve wait outside it. Villy has just audited and seen erased the sealed partition of his own Records that [The Abyss That Remembers You] captured. He asks (unanswered) whether the "collector" sent back into him is also gone. Then he takes up Phill's old offer: **"Earlier, you offered me a private conversation… I'd like to. Not as another experiment, and not with an audience… there is something I'd like to talk to you about."** The offer is from 7 Oct (`TX-ASC-20261007-002` msgs 0053–0060): Phill had seen Villy's expression through Eve/Nevermore's perception and promised never to raise it unless Villy did. **This is Villy initiating. The topic is unknown; do not invent it.**
-**Scene status:** paused at the latest indexed evidence; new checkpoint `ALT-CP-20261110-044` at that endpoint.
-**Transcript source:** owner export "Pathweave connected" `TX-ASC-20261110-007`–`-011` (148 msgs; callbacks 188–190). `-007` 0003–0021 = CAP 000115 (`TX-ASC-20261110-006`, callback 187), not re-indexed; new from `-007` 0022. Before it: owner export `TX-ASC-20261110-001`–`-005` (callbacks 182–186).
+**Saved endpoint:** `TX-ASC-20261111-004` msg 0011, **Phill's study** in his facility, **inside the Desolation dome**. Phill has set the outside to 1:1 and the inside to 300:1; Jake Thayne, Hall Master Viridia and Eve wait outside. Phill and Villy sit alone, with drinks. Phill confirmed **the collector is gone**. Villy, by choice, has told Phill about **his late wife Saelira** (Tonken's daughter, a field researcher) and **their child Aven** (they/them): how he met Saelira, her notes, his boots, Aven's brass serpent ("Father. Your excuses have expired. Come eat."). Phill shared his memory of Mira's bucket of water and "When are you moving into my room?". **How they were lost has not been discussed.** **Exact last line (Phill, no reply captured):** "oh that's excellent… Is there anything specific you'd like to talk about?"
+**Scene status:** paused at the latest indexed evidence; new checkpoint `ALT-CP-20261111-045` at that endpoint.
+**Transcript source:** live capture `TX-ASC-20261111-001` (CAP 000116) and owner export "The talk" `TX-ASC-20261111-002`–`-004` (38 msgs; callback 191). Export #1–21 = the capture (not double-counted); new from `-003` 0007. **Not story:** `-004` 0012–0015 are stray repeats of earlier user turns (`TX-ASC-20261110-011`, and `TX-ASC-20261111-001` 0005). Continues from CP044.
 **Rotation note:** the exact CP033 state is in `state_archive/00_CURRENT_STATE_THROUGH_ALT-CP-20261102-033.md`.
 
 ## Names — read before writing any Academy scene
@@ -78,18 +78,10 @@ All 1 Nov B-grade facts (Human (B) 350, Adaptive/Curious Spirit of Man, [Evoluti
 - Semantic-index backlog: **zero** as of `ALT-SYNC-20261104-089` (all packages through `TX-ASC-20261104-005` are `semantic_index: done`).
 - Chunk numbers `135`–`137` are used twice in `reference/transcript_callback_index/` (parallel indexing sessions); both sets are valid.
 
-## Resume instruction — ALT-SYNC-20261110-107
+## Resume instruction — ALT-SYNC-20261111-108
 
-**Location:** Phill's study, a circular room off his library in his private 300:1 facility (private; real names in narration and dialogue labels). **Inside a Desolation dome: Phill and Villy alone.** Outside it, in the study: Jake Thayne, Hall Master Viridia and Eve.
+**Location:** Phill's study in his private facility, inside Phill's Desolation privacy dome (outside 1:1, inside 300:1). Phill and Villy are alone, in two conjured chairs, with a table of drinks. Jake Thayne, Hall Master Viridia and Eve are outside the dome. This is private: real names throughout.
 
-**Just happened (callbacks 188–190):**
-- Villy accepted the Filo journal as a private loan.
-- Villy was shown the Umbral Lotus (with Umbra's isolated shadow signature), and Phill told Villy and Viridia **he and Umbra are engaged**.
-- Phill left a lab-coated duck on Jake's desk.
-- Phill demonstrated the facility's **intruder storage** on a volunteering Villy, leaving Jake's Chosen bond intact.
-- He showed Villy and Viridia the library (about 830,000 books, about half read) and his **Legacy books** (Blue is the only Profession candidate; she doesn't know).
-- In the study's XIX notes, Phill described restricted-avatar simulations, including a simulated Transcendence, **[The Unborrowed Principle]**, that he wants to recreate.
-- **For the first time, he disclosed how he dealt with his Transcendence costs:** Desolation's price was a random equivalent connection severed from him, and his first use severed that cost. For the other 8, a price after the effect was severed; a price before was looped into activation.
-- Identify against him returns nothing. He then let Villy test **[The Abyss That Remembers You]**.
+**Context:** Villy accepted Phill's old offer of a private talk and chose to speak about his family, as Villy rather than the Malefic Viper. His wife was **Saelira**: Tonken's daughter, a field researcher into adaptation, stubborn and independent ("Come outside" notes; the boots left out for three days). Their child was **Aven** (they/them): curious and stubborn, a maker of little things (the squeaky window opener; the brass serpent: "Father. Your excuses have expired. Come eat."). In his realm stand two stones, one of Records and one reading "Hope". **Villy has explicitly not discussed how he lost them** ("Not yet"); don't invent it, or have Phill try to fix it. Phill offered to listen, not to solve. Phill also showed Villy his memory of Mira's bucket of water and their six years of dating before he noticed.
 
-**Exact endpoint** `TX-ASC-20261110-011` msg 0022 (Villy, inside the dome): "…If you're still willing, there is something I'd like to talk to you about." **The next reply is Phill's.** Honour the 7 Oct boundary: Villy sets the topic and pace; Phill listens. No recap or advancement until RP resumes.
+**Exact endpoint** `TX-ASC-20261111-004` msg 0011 (Phill): "*i laugh at that* oh that's excellent. *once I calmed myself again, I looked at villy and smiled* Is there anything specific you'd like to talk about?" The next reply is Villy's. No recap or advancement until RP resumes.

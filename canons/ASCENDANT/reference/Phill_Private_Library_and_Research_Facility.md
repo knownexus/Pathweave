@@ -171,3 +171,6 @@ Everything can be reconfigured. Jake may change anything, designing it with Phil
   - the Legacies are now known to Villy and Viridia (and to Jake, Umbra and Caleb from 9 Nov);
   - Eve's prior knowledge of the sanctum is not stated;
   - the Lotus shadow is known to Villy, Viridia and Eve.
+
+## Update — ALT-SYNC-20261111-108 (sources `TX-ASC-20261111-001` (CAP 000116) and `TX-ASC-20261111-002`–`-004`, callback 191)
+- **Split dilation:** inside the study, Phill's Desolation dome can hold **300:1 while the facility outside it is reset to 1:1** (Phill adjusted it so that Jake, Viridia and Eve wait at 1:1).

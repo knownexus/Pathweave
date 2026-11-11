@@ -979,3 +979,8 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 - Jake's "THE BETTER CATASTROPHE WORKS HERE" door sign.
 - Villy's competition response is undisclosed ("creatively unreasonable"). He holds the Filo journal as a private loan.
 - Library or Jake's lab is settled (both visited).
+
+## Open matters — ALT-SYNC-20261111-108 (sources `TX-ASC-20261111-001` (CAP 000116) and `TX-ASC-20261111-002`–`-004`, callback 191)
+- ~~Villy's private conversation~~ **Begun:** he spoke about Saelira and Aven. **Open:** whether he wants to talk about anything specific, and whether he ever speaks of their loss ("Not yet"). Phill is listening, not solving.
+- Jake, Viridia and Eve are still waiting outside the dome (at 1:1).
+- Still open from CP044 and earlier: Villy's reply on borrowing the Filo journal copy; the alchemy competition score; telling Art, Artemis and Novi of the engagement.

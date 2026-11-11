@@ -1751,3 +1751,21 @@ Sources: `TX-ASC-20261108-001`–`-006` (owner export, 551 msgs; callbacks 163�
   - Already knew of the engagement.
   - Was cautious about the Unborrowed Principle's cost and about the Abyss quietly learning private things.
 - **Rick:** Jake's **gardening troll**. He lives in and tends the grove near the Undergrowth dungeon entrance after being freed from the dungeon's binding (Sultan did the severing). Phill met him at `TX-ASC-20261012-001` msgs 0112–0118 ("guardener"). He is Phill's inspiration for taking up gardening.
+
+## 11 November — Villy's family (ALT-SYNC-20261111-108; sources `TX-ASC-20261111-001` (CAP 000116) and `TX-ASC-20261111-002`–`-004`, callback 191)
+*Owner-authorised invention, built on Villy's* Primal Hunter *lore (lost wife and child; two stones in his realm). Owner OOC `TX-ASC-20261111-001` 0006.*
+- **Saelira** — Villy's late wife.
+  - **Family and work:** daughter of **Tonken (Nature's Attendant)**. A field researcher into how living things adapt to conditions that should kill them, and how to help them without forcing them to change. She travelled constantly, argued with druids and taught apprentices.
+  - **How they met:** he wanted a cutting from her experimental garden; she made him show that taking it wouldn't ruin its ecosystem ("Yes. That's why I expected a better question").
+  - **Temperament:** impatient, jealous of her time, vicious when her work was threatened, disliked ceremonies. She made him leave his boots outside her greenhouse for three days. She left "Come outside" notes, and never needed him at the centre of her life.
+- **Aven** — Villy's late child (**they/them**).
+  - **Character:** Saelira's stubbornness and Villy's curiosity; loved making little things for people.
+  - **Things they did:** rearranged his poisons by colour; made a squeaky greenhouse-window opener (Saelira repaired it and kept it); built a **brass serpent** that tapped his hand when an experiment was stable and unrolled "Father. Your excuses have expired. Come eat." Villy kept the serpent and never fixed its squeak.
+  - Aven pointed out their parents never asked whether they liked their name (they did).
+- **Villy's two stones** in his realm: one covered in Records; one bearing the word **"Hope"**.
+- **Villy:**
+  - Eidetic memory: time doesn't blur these memories.
+  - His instinct is to understand grief and fix it.
+  - He shares his family's story with very few people, and wanted Phill to hear it as Villy, not the Malefic Viper.
+  - The playful side of him shows with Phill and Jake.
+- **How Saelira and Aven were lost is not established.** Don't invent it.

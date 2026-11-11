@@ -1060,3 +1060,7 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 - **Filo knowledge** (SYNC106 repair): Jake, Caleb, Umbra, Villy, Viridia and Eve. Keep the list short.
 - **Phill ↔ Blue:** the only person Phill would consider for his Profession Legacy if she asked. She does not know.
 - **Phill ↔ Rick:** acquaintance via Jake (`TX-ASC-20261012-001` 0112–0118).
+
+## Currentization — ALT-SYNC-20261111-108 (sources `TX-ASC-20261111-001` (CAP 000116) and `TX-ASC-20261111-002`–`-004`, callback 191)
+- **Phill & Villy:** a deepened private trust. Villy chose Phill to hear about his wife and child, as Villy rather than the Malefic Viper. Phill listens without trying to fix it, says he'd have got on with Aven, and names the playful Villy he sees with him and Jake ("I think I needed to hear it"). Villy hopes Phill and Umbra have their own version of what he had with Saelira (neither becoming smaller for the other; many ordinary days). Villy, after seeing the bucket memory: "And yes, I like Mira."
+- **Phill & Mira, origin (Phill's memory, owner-directed `TX-ASC-20261111-004` 0001):** they lived together in her house for **six years** before Phill realised they were dating. After a hunt, Mira shoved him outside, threw a bucket of water over him and fed him dinner. Then she asked "When are you moving into my room?", explained that they'd been dating for years, and he moved in the next day. Phill: she makes him feel like an idiot and loved at the same time.

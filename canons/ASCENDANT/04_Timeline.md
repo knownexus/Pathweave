@@ -1852,3 +1852,7 @@ Continuing from CP039 (sources: `TX-ASC-20261108-001`–`-006` (owner export, 55
    - Identify returns nothing.
    - The Abyss tested on Villy, then the dome, the audit and the erasure.
 5. **Endpoint (`ALT-CP-20261110-044`):** Villy asks Phill for the private conversation (linked to the 7 Oct offer).
+
+## 10–11 November (night): Villy's talk — ALT-SYNC-20261111-108 / ALT-CP-20261111-045 (sources `TX-ASC-20261111-001` (CAP 000116) and `TX-ASC-20261111-002`–`-004`, callback 191)
+- In the Desolation dome in Phill's study (outside 1:1, inside 300:1), Phill confirms the collector is gone. Villy tells him about his wife **Saelira** and their child **Aven**. Phill shares his bucket-of-water memory of Mira. Endpoint: Phill asks whether there's anything specific Villy wants to talk about.
+- **Backstory (Phill's memory):** six years living with Mira before realising they were dating; he moved into her room the next day.
