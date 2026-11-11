@@ -56,3 +56,9 @@ Each result carries its original numbered-source Unicode offsets, precise smalle
 The pinned `07b_Mechanics_Reference.md` change is now independently proven **strictly append-only**. Its 6,304 appended Unicode characters and three exact headings are retained as one source-exact, hash-verified preview part. The overlay now covers **23,152** characters across **four numbered files / 14 headings / five parts**; the literal review router covers **103 small units** (33 mechanics units). All routes remain non-authoritative and require fact-level reconciliation.
 
 The observed main revision, source blob hashes and 154-path drift inventory are unchanged. Phill's stat sheet, current state and live ledger still contain nonappend changes, so cutover is blocked. Mechanically described uses must not be treated as general rules or current values merely because they were copied precisely.
+
+## Phase 3e — nonappend change preservation (read-only)
+
+[Source-exact changed-line overlay](nonappend_delta_preview/README.md) now reconstructs the observed newer Git blobs of Phill's stat sheet, current state and ledger using **26 small line-edit hunks** (16,521 inserted/replacement code points; 8,745 removed, net +7,776), without copying their entire newer versions. Each hunk retains original/new Unicode offsets, SHA-pinned source and patch, and an explicit reconciliation-only gate. No stat value, story endpoint or PENDING status was rewritten.
+
+Run `python3 control/tools/validate_nonappend_delta_preview.py validate` and the corruption tests before relying on its forensic routes. This closes the **byte-preservation** gap for those three key internally edited files at observed main `15ee59d8`, **not** the fact/knowledge/currentness reconciliation or final authority migration. Live `main` remains the only canon.

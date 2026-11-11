@@ -1,0 +1,68 @@
+{
+  "schema": 1,
+  "kind": "NON_AUTHORITY_NONAPPEND_EXACT_EDIT_OVERLAY",
+  "authority_mode": "preview_only",
+  "frozen_base_ref": "8a014271b84085fb27a954bf012f9b9fc0f20807",
+  "observed_main_sha": "15ee59d84228d381ba65e796758bf12a8d0b0df3",
+  "canonical_ref": "main",
+  "canon": "ASCENDANT",
+  "cutover_status": "BLOCKED_PENDING_FACT_RECONCILIATION",
+  "sources": [
+    {
+      "source_id": "current_state",
+      "source_path": "canons/ASCENDANT/00_CURRENT_STATE.md",
+      "old_blob_sha": "e0effc18008a75078adf497d9790133c1b30a17c",
+      "new_blob_sha": "60db204d827b9861785136a958e18ac60c2eda77",
+      "old_chars": 14588,
+      "new_chars": 15061,
+      "old_lines": 86,
+      "new_lines": 93,
+      "patch_path": "control/migrations/2026-11-10-canon-sharding/nonappend_delta_preview/patches/current_state.json",
+      "patch_blob_sha": "04652b218503ae7ae962f0b60ca3224a57ba1c94",
+      "hunk_count": 7,
+      "removed_chars": 2911,
+      "inserted_chars": 3384,
+      "authority_mode": "preview_only",
+      "can_activate_without_review": false
+    },
+    {
+      "source_id": "phill_stats",
+      "source_path": "canons/ASCENDANT/02_Phill_Stat_Sheet.md",
+      "old_blob_sha": "58515df8aff174d44af1426fb38aba420bbd743a",
+      "new_blob_sha": "f06a4731fb674225e5a5e263329c405a09305149",
+      "old_chars": 111475,
+      "new_chars": 118234,
+      "old_lines": 740,
+      "new_lines": 783,
+      "patch_path": "control/migrations/2026-11-10-canon-sharding/nonappend_delta_preview/patches/phill_stats.json",
+      "patch_blob_sha": "cb8d90fa4cb804458fbfad4bba7e0e613fdb001b",
+      "hunk_count": 5,
+      "removed_chars": 202,
+      "inserted_chars": 6961,
+      "authority_mode": "preview_only",
+      "can_activate_without_review": false
+    },
+    {
+      "source_id": "live_ledger",
+      "source_path": "canons/ASCENDANT/11_LIVE_SESSION_LEDGER.md",
+      "old_blob_sha": "603e590efe6e54bbe1814c8d6de71e55e6395142",
+      "new_blob_sha": "b79432ced10ea78d482d639c5e41ba9a8633ef5a",
+      "old_chars": 13003,
+      "new_chars": 13547,
+      "old_lines": 137,
+      "new_lines": 143,
+      "patch_path": "control/migrations/2026-11-10-canon-sharding/nonappend_delta_preview/patches/live_ledger.json",
+      "patch_blob_sha": "d16c4b6bd7a43fb5b205f6ca40308a016686e7b7",
+      "hunk_count": 14,
+      "removed_chars": 5632,
+      "inserted_chars": 6176,
+      "authority_mode": "preview_only",
+      "can_activate_without_review": false
+    }
+  ],
+  "limitations": [
+    "Captures only literal changed line spans against a frozen base, not semantic reconciliation or a full authoritative main checkout.",
+    "Active current state, Phill mechanics, and PENDING ledger remain on live GitHub main; overlay and patch snippets are never authority.",
+    "Newer main can move after this snapshot; require a fresh comparison before any cutover."
+  ]
+}

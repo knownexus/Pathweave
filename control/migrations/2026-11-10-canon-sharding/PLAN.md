@@ -152,3 +152,11 @@ Rechecked ASCENDANT's `07b_Mechanics_Reference.md` against the frozen `8a014271`
 The four-document overlay now reconstructs **23,152 appended Unicode characters** in five small parts across 14 headings. The literal review-unit CLI verifies **103 route units**, including 33 exact mechanics units and the prefix before the first heading. Existing integrity checks reject changed sources, part bytes, offsets and premature authority activation.
 
 **Remaining hard blockers:** nonappend edits in `02_Phill_Stat_Sheet.md`, `00_CURRENT_STATE.md`, `11_LIVE_SESSION_LEDGER.md`; all 154 changed paths and older mixed-topic sections still require reconciliation. Exact-byte preservation establishes neither safe present-tense mechanics nor final owner routing. Reverify the latest `main` SHA before any cutover.
+
+## Phase 3e — nonappend source-diff mapping, not reconciliation
+
+New `nonappend_delta_preview/` patches reconstruct the three pinned newer-main blobs that could not be handled by the append-only overlay: `00_CURRENT_STATE.md` (7 line groups), `02_Phill_Stat_Sheet.md` (5), and `11_LIVE_SESSION_LEDGER.md` (14). The 26 changed-line groups preserve **16,521 inserted/replacement and 8,745 removed code points** with explicit old/new line and Unicode code-point locations.
+
+The source and patch Git hashes and resulting observed-current blob hashes are independently pinned in the validator, so changing an edit, dropping it, changing the frozen numbered source or switching status to active fails closed. The patch storage is review evidence, not the new source of current stat values or the ledger.
+
+**Next:** fact-level audit of each edit, especially the stat sheet's new skill section and the ledger's rotation/archival boundaries. Reconcile with then-live current state, PENDING entries, higher-priority authority and exact transcripts as needed, and explicitly measure GitHub calls/tokens for targeted retrieval. After this, an active-manifest cutover still needs atomic startup/sync changes and regression tests.
