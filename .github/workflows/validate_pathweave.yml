@@ -79,9 +79,16 @@ jobs:
           python control/tools/test_validate_nonappend_review_queue.py
           python control/tools/test_benchmark_canon_retrieval_payload.py
           python control/tools/test_route_canon_heading_locator.py
+          python control/tools/test_route_curated_canon_body_locator.py
+          python control/tools/test_benchmark_curated_body_locator.py
       - name: Validate pinned numbered-canon heading locators
         if: ${{ !cancelled() }}
         run: python control/tools/route_canon_heading_locator.py stats
+      - name: Audit curated body-term locator coverage and cold-cache payloads
+        if: ${{ !cancelled() }}
+        run: |
+          python control/tools/route_curated_canon_body_locator.py audit
+          python control/tools/benchmark_curated_body_locator.py
       - name: Report pinned route-known retrieval payload benchmark
         if: ${{ !cancelled() }}
         run: python control/tools/benchmark_canon_retrieval_payload.py

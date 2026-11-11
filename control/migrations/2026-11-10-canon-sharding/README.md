@@ -80,3 +80,11 @@ Run `python3 control/tools/validate_nonappend_delta_preview.py validate` and the
 [Source-locator documentation and workflow](source_locator_preview/README.md): **707 literal Markdown headings** from the seven byte-reconstructed numbered canon files, held in seven compact per-domain indexes (**44,874 UTF-8 bytes** total, versus **928,396** in their full observed sources). Routes provide exact heading lines, bounded initial read ranges, verified Git source blob SHAs, and `main` commit pins.
 
 `python3 control/tools/route_canon_heading_locator.py validate` tests source reconstruction and all heading/parent/section boundaries. `find` and `route` **require an independently checked current main SHA matching the pinned observed revision** and fail closed on drift. Heading matches are lexical only; absence of a heading cannot prove a fact, a relationship, knowledge, or a mechanic is absent. Do not use this preview as an active router or alter canon. Callback and source-provenance indexes retain their existing roles.
+
+## Phase 4b — curated body-text source locators, no semantic inference
+
+The [new 15,750-byte literal body-line index](body_locator_preview/README.md) covers **26 explicitly pinned terms** and **3,380 matched source lines** across the same seven numbered sources. It returns version-checked, original-file line ranges, not duplicate prose or facts. Unsupported queries and stale `main` SHA checks **fail closed**; results are limited and paginated.
+
+The controlled 26 × 7 file-term probe has 139 cases with literal body matches. The existing heading-substring search would miss **83** (59.7%), while a like-for-like whole-term heading check misses 86 (61.9%). These curated fixture percentages do **not** estimate semantic recall. A single cold body-index fetch is **15,750 UTF-8 bytes**, in addition to relevant line fetches and source/authority checks. A specific [byte and fanout benchmark](body_locator_preview/README.md#modeled-byte-and-request-overhead) documents cold versus warm index assumptions; it does not claim real API performance.
+
+The 26 semantic and 116 mixed-section reconciliation items remain open; no physical authority cutover or active runtime router change is authorized.

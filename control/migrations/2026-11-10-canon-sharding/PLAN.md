@@ -182,3 +182,13 @@ Generated a non-authoritative, **7-file / 707-heading** compact locator from exa
 The CLI requires a freshly verified `main` SHA before exposing an actionable route; a different current SHA rejects all old line numbers. Follow returned routes with a **targeted line-range read of the numbered file at that exact SHA**, then check current state/PENDING/stat priority and knowledge rules. Missing heading hits require fallback to existing reverse-provenance/callback indexes or source search; this is **not** an exhaustive body-text retrieval method.
 
 This is an index-size and correctness milestone, not a demonstrated end-to-end latency/API cost win. Benchmark cold discovery, cache hits, relevant body-only query misses, stale-index refresh cadence, and actual quality before any runtime adoption. The 26 fact-level review cases remain open and authority cutover blocked.
+
+## Phase 4b — bounded literal body discovery, indexed misses and overhead
+
+A pinned, **preview-only 26-term** line-postings index adds exact body-line discovery to the Phase 4a heading routes. It is **15,750 UTF-8 bytes** with 3,380 postings across seven canon source blobs, and its validator reconstructs source SHA-verified bytes from frozen canon and Phase 3 overlays before checking every locator. Searches require an independently verified matching live `main` SHA; unlisted terms yield an unsupported-query error, not a false fact absence.
+
+Controlled fixture: of 182 file/term combinations, 139 had line hits; the existing substring-heading index would find heading matches in 56, leaving **83** body-positive pairs (59.7%) without that heading hit. An exact whole-term heading matcher finds 53, leaving **86** (61.9%). Phrase examples without any heading include `Price of Severance`, `Umbral Lotus`, `Filo` and `phasing`. Terms were **curated**, so none of these is a general semantic recall rate.
+
+Source-byte overhead for **one earliest five-line window** of each of 139 positive cases: **177,540 bytes** with lines already known; **193,290 bytes** with one shared 15,750-byte index fetch; or **2,366,790 bytes** if separately cold on every positive case. The latter omits 43 zero-hit cases and all fallback costs. These are modeled content calls and UTF-8 bytes, not API latency, user tokens, quality or safe-knowledge verification. Broad names generate substantial fanout; no ranking by recency/character-knowledge is inferred.
+
+**Next:** add live-main incrementality/refresh tests and representative end-to-end query fixtures including fallback, stale index, provenance and knowledge checks. No runtime cutover until the semantic review queue and all authority invariants pass.
