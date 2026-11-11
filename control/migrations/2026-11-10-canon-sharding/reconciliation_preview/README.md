@@ -82,3 +82,7 @@ The source schema and tested GitHub flow are real; **the private-token network i
 The actual downstream reviewer must read the relevant section **in context**, inspect matching PENDING/retcon sections and archived records, apply higher-priority stat and character sources, verify the exact callback package/shard and witnesses where necessary, and explicitly check audience/channel consent before composing a grounded story response. This work does **not** implement that full adjudication or promote a source to “answer ready.”
 
 An independent, blind relevance/answerability dataset and end-to-end cost/latency measurement remain missing. The previous 26 nonappend and 116 mixed-section ownership reviews remain open, and the existing benchmark still rejects physical numbered-canon sharding solely for retrieval savings.
+
+## Phase 4m multi-source claim comparison
+
+[Phase 4m's claim dossier](../claim_dossier_preview/README.md) accepts two to eight independently located source cards, verifies exact Git blob/section/anchor identities against a single live `main` SHA, and builds conservative *same-declared-scope* possible-conflict reports. It separates stat, current-state, PENDING/PARTIAL/MERGED, retcon, original transcript and reference priorities without ever electing a winner. It refuses false character-knowledge or consent grants. The scope labels and value labels are reviewer hypotheses, not proven semantic equivalence.
