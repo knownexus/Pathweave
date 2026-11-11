@@ -71,3 +71,7 @@ The return code is 2 for a stale/unverified head. With an independently checked 
 5. Resolve the 26 nonappend semantic and 116 mixed-ownership review cases before any promotion. Physical numbered-canon sharding remains NO-GO for retrieval-payload savings.
 
 **No main edits, branch-registry changes, RP scene advancement or authority cutover are part of this phase.**
+
+## Phase 4h selected callback proof
+
+The [Phase 4h transcript provenance verifier](../callback_evidence_preview/README.md) follows the known rejected “Mira baking” lexical route through the dedicated reference, reverse-provenance and callback index to immutable `TX-ASC-20261018-004` shard 001. It verifies Git SHA and SHA-256, actual 41-message boundaries and author roles, then checks nine hand-selected evidence anchors and five explicit non-inference restrictions. This is a **source-adjudicated** single-callback proof, not a blind query benchmark, and it never grants character knowledge or converts the original wrong-source match into a success.
