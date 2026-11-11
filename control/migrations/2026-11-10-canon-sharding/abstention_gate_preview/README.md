@@ -51,3 +51,7 @@ Tests cover all 30 review-only outcomes, ten no-gold source suggestions, the Mir
 ## Next
 
 Implement a *real* independently authenticated evidence review handoff: an exact source read, evidence-to-query relevance check, same-SHA current state/PENDING/retcon comparison, participant/witness/channel boundaries and a recorded provenance receipt. Test true answerability on independent source-reviewed user-like questions with user-privacy-safe samples, actual end-to-end latency and token costs. Only then can a non-authoritative locator be considered for runtime use; current semantic ownership reviews (26 nonappend groups; 116 mixed sections) remain open and physical sharding solely for payload savings is still NO-GO.
+
+## Phase 4k — exact GitHub metadata handoff
+
+[Phase 4k's read-only evidence handoff](../github_evidence_handoff_preview/README.md) can follow one source candidate through a freshly checked `main` commit and its immutable Git trees, read and SHA-verify ten required hierarchy/knowledge files, validate exact candidate source/heading and perform a second head check. It produces only a source/policy **verification receipt**, not an answer or permission to disclose. The evidence cannot be semantically admitted without current/PENDING precedence, source relevance, retcons, knowledge/consent and transcript checks. Mocked API tests are not a live credentialed integration proof.
