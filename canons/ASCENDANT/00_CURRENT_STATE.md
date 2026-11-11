@@ -3,11 +3,11 @@
 **BRANCH GUARD:** ASCENDANT persistent canon only. Never use this state to update ROOT.
 
 **Current checkpoint:** ALT-CP-20261111-047 — Saelira and Aven are alive in the present; Phill and Eve leave the family in their guest-suite garden
-**Latest sync attempt:** `ALT-SYNC-20261111-110` — PARTIAL (owner export "Branch · The talk" (225 msgs) `TX-ASC-20261111-010`–`-029` indexed and merged; older coverage/provenance remain PENDING).
+**Latest sync attempt:** `ALT-SYNC-20261111-111` — PARTIAL (owner-appended tail `TX-ASC-20261111-030` indexed; older coverage/provenance remain PENDING).
 **Last complete safe-canon sync:** `ALT-SYNC-20261022-033`  
-**Saved endpoint:** `TX-ASC-20261111-029` msg 0010, Phill's private facility, leaving the **second guest suite** (identical to Caleb and Maja's). **Villy's wife Saelira and daughter Aven (girl, 10) are alive in the present.** Phill severed the pain from their final moments, then, with Villy anchoring, performed the rescue at their deaths; **both freely chose yes** (`EXP-ASC-0164`). They're keeping their death memories for now. After pancakes, a library visit (they met **Eve**) and the botany labs (Saelira has seen **Filo** and accepted an independent, funded research role), the family is in their suite's garden. Phill and Eve step out together. **Exact last line (Eve):** "Should I be worried about what you're planning for the rest of the day? Or might I finally get my boyfriend to myself for a little while?" The next turn is Phill's. Jake, Viridia (last seen outside the dome in Phill's study) and others have been told only "doing a thing with Villy"; **Tonken has not yet been told.**
-**Scene status:** paused at the latest indexed evidence; new checkpoint `ALT-CP-20261111-047` at that endpoint.
-**Transcript source:** owner export "Branch · The talk" (zip, 225 msgs) `TX-ASC-20261111-010`–`-029` (callbacks 195–197). Only `-010` 0001 repeats indexed material (the SYNC109 endpoint); new from `-010` 0002. **Aven is a girl (she/her, 10)**: owner ruling `-023` 0003, superseding they/them in callbacks 191–196.
+**Saved endpoint:** `TX-ASC-20261111-030` msg 0002, **Jake Thayne's lab** in Phill's facility. The facility is back at **full 300:1**. Phill and Eve have come to tell Jake they're back; Eve has told him to sit down because "you'll be pleasantly surprised". **Exact last line (Jake):** "All right, man. What happened?" The next turn is Phill's. **Jake doesn't yet know about the rescue.** Saelira and Aven (girl, 10) are alive and settling in with Villy in the second guest suite's garden. Tonken has not been told.
+**Scene status:** paused at the latest indexed evidence. Checkpoint `ALT-CP-20261111-047` retained; this sync moves the endpoint forward two messages without a new checkpoint.
+**Transcript source:** owner export "Branch · The talk" (zip, 225 msgs) `TX-ASC-20261111-010`–`-029` (callbacks 195–197), plus the **owner-appended tail** `TX-ASC-20261111-030` (2 msgs; callback 198). **Aven is a girl (she/her, 10)**: owner ruling `-023` 0003.
 **Rotation note:** the exact CP033 state is in `state_archive/00_CURRENT_STATE_THROUGH_ALT-CP-20261102-033.md`.
 
 ## Names — read before writing any Academy scene
@@ -80,7 +80,7 @@ All 1 Nov B-grade facts (Human (B) 350, Adaptive/Curious Spirit of Man, [Evoluti
 
 ## Resume instruction — ALT-SYNC-20261111-110
 
-**Location:** Phill's private facility, just outside the second guest suite's garden, with **Eve** (his girlfriend; Nevermore) beside him, holding hands. Private: real names.
+**Location:** Jake Thayne's lab in Phill's private facility, with **Eve** (his girlfriend; Nevermore); Jake is at his workstation, with the lab-coated duck plush nearby. Private: real names.
 
 **State:**
 - **Saelira** (Villy's wife; Tonken's daughter; botanist) and **Aven** (their daughter, **she/her, 10**, an inventor with her brass serpent) are **alive in the present**. They have their original souls, Records, Paths and abilities, and healthy bodies. History is unchanged.
@@ -90,4 +90,4 @@ All 1 Nov B-grade facts (Human (B) 350, Adaptive/Curious Spirit of Man, [Evoluti
 - **Tonken has not yet been told**; Villy will contact him privately, and Saelira decides when to see him.
 - Saelira wants to meet Mira and Art. Phill's offer to fade Villy's grief memories was declined. The family is in their garden.
 
-**Exact endpoint** `TX-ASC-20261111-029` msg 0010 (Eve): "So... You've reunited a Primordial with his family, acquired a brilliant botanical researcher, and given a ten-year-old inventor access to your enormous library. Should I be worried about what you're planning for the rest of the day? Or might I finally get my boyfriend to myself for a little while?" The next turn is Phill's. No recap or advancement until RP resumes.
+**Exact endpoint** `TX-ASC-20261111-030` msg 0002 (Jake, in his lab, sitting down at Eve's suggestion): "All right, man. What happened?" The facility is back at 300:1. Phill is about to tell Jake about the rescue; after that, Phill and Eve have promised themselves time together. The next turn is Phill's. No recap or advancement until RP resumes.

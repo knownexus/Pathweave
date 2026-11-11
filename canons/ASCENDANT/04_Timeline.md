@@ -1867,3 +1867,6 @@ Continuing from CP039 (sources: `TX-ASC-20261108-001`–`-006` (owner export, 55
 - In the soul space, Villy tells Phill privately how they died; the pain is to be spared. Several days pass for the family at 150:1 (the workshop, the serpent, the drawings, the house model). The rules of the choice are set. Fox play. Uncle Phill. Saelira and Aven return to their evening.
 - Phill severs the pain (`EXP-ASC-0163`). In Villy's realm, **the rescue: both say yes** (`EXP-ASC-0164`). They arrive healthy, with their memories; the serpent comes too.
 - Pancakes in Phill's second guest suite (Aven confirmed as a girl, 10); the library and Eve; the botany labs; Saelira sees Filo and accepts a research role; the second botany lab; the lotus; the family garden. Endpoint: Phill and Eve leave them to it.
+
+## 11 November: back to Jake — ALT-SYNC-20261111-111 (source `TX-ASC-20261111-030` (owner-appended tail), callback 198)
+- Phill restores the facility's full 300:1 and walks with Eve to Jake's lab, mid-experiment; Jake asks what happened (`-030` 0001–0002).

@@ -11,7 +11,7 @@
 - Parent fork: ROOT (legacy `MAIN`) at `CP-20261002-004 / SYNC-20261002-003`
 - Last checkpoint ID: `ALT-CP-20261111-047`
 - Last successful **complete** safe-canon sync ID: `ALT-SYNC-20261022-033`
-- Latest sync attempt: `ALT-SYNC-20261111-110` (`PARTIAL — "Branch · The talk" (225 msgs) indexed; the rescue merged; older provenance/coverage remain unresolved`)
+- Latest sync attempt: `ALT-SYNC-20261111-111` (`PARTIAL — owner-appended tail TX-ASC-20261111-030 indexed; older provenance/coverage remain unresolved`)
 - Next checkpoint sequence: `048`
 - Pending/PARTIAL ASCENDANT checkpoints: `1` (`ALT-CP-20261031-031`)
 - Pending named coverage-repair items tracked here: `10`
@@ -123,3 +123,11 @@ Archived verbatim: SYNC083–SYNC103 in `ledger_archive/11_LIVE_SESSION_LEDGER_T
 **Status:** PARTIAL (all safe known facts merged; older items remain).
 **Targets updated:** `00_CURRENT_STATE.md`, `01` (including the Aven pronoun corrections), `03`, `04`, `05`, `07b`, `08`, `09`, the facility record, the Villy, Phill and Eve sheets, callbacks `195`–`197`, repo `reference/EXPERIMENT_INDEX.md` (and the list), and `transcripts/packages.yaml` (`TX-ASC-20261111-010`–`-029` done).
 **Still open:** `GAP-ASC-20261103-001`, older coverage repairs, `ALT-CP-20261031-031` provenance, the currentization bonus question, Jake's title. Semantic-index backlog: zero.
+
+## ALT-INDEX-20261111-016 — Owner-appended tail: back to Jake's lab
+**Status:** MERGED by `ALT-SYNC-20261111-111`.
+**Source:** `TX-ASC-20261111-030` msgs 0001–0002 (callback 198), pasted by the owner in chat to be appended after `TX-ASC-20261111-029` 0010. No fight or experiment. The full 300:1 dilation is restored; Jake isn't told yet.
+
+## ALT-SYNC-20261111-111 — Owner-appended tail
+**Status:** PARTIAL (all safe known facts merged; older items remain). **Targets:** `00_CURRENT_STATE.md` (endpoint and resume instruction), `04`, `05`, the facility record, callback `198`, and `transcripts/packages.yaml` (`TX-ASC-20261111-030` done). Checkpoint `ALT-CP-20261111-047` retained; next checkpoint sequence `048`.
+**Still open:** as `ALT-SYNC-20261111-110`. Semantic-index backlog: zero.

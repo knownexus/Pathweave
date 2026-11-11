@@ -1011,3 +1011,7 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 - **Things to return:** the model house is with the family; Phill still has the "MY FAMILY. AGAIN." drawing in safekeeping, and the wooden fox is his.
 - **Villy's grief memories:** Phill's offer to fade them was declined for now.
 - **Dinner:** the no-abilities cooking contest now includes Saelira as a guest.
+
+## Open — ALT-SYNC-20261111-111 (source `TX-ASC-20261111-030` (owner-appended tail), callback 198)
+- **Telling Jake about the rescue (NEXT):** at the endpoint Jake is seated and asking. Then Phill and Eve's time together.
+- Facility dilation is back at 300:1.

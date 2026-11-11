@@ -190,3 +190,6 @@ Everything can be reconfigured. Jake may change anything, designing it with Phil
   **Saelira may take viable seeds of anything there for a private garden.**
 - **Filo's knowledge circle** now also includes **Saelira** (confidential, including from Aven). Aven and Saelira know the Umbral Lotus and its shadow construct exist.
 - **Main botany lab methods** (Phill): faithful reproduction; adaptation and mutation experiments; and breaking requirements down to what the plant actually needs. Villy must not alter the nutrient or feeding rates.
+
+## Update — ALT-SYNC-20261111-111 (source `TX-ASC-20261111-030` (owner-appended tail), callback 198)
+- Phill restored the facility to its full 300:1 after the 1:1 dome arrangement. Jake has been working in his lab throughout.
