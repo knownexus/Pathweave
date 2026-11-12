@@ -207,6 +207,6 @@
 | FIGHT-ASC-0199 | Technique Tournament QF3: Umbra vs. Villy | spar | Umbra, Villy (both warded; no poison) | TX-ASC-20261112-017 #0002 |
 | FIGHT-ASC-0200 | Technique Tournament QF4: Phill vs. Jake Thayne | spar | Phill, Jake Thayne (both warded) | TX-ASC-20261112-018 #0002 |
 | FIGHT-ASC-0201 | Technique Tournament SF1: Caleb vs. Valdemar | spar | Caleb Thayne, Valdemar (both warded) | TX-ASC-20261112-019 #0002 |
-| FIGHT-ASC-0202 | Technique Tournament SF2: Phill vs. Umbra (in progress) | spar | Phill (in Umbra's own stance, adapted), Umbra (both warded) | TX-ASC-20261112-020 #0006 |
+| FIGHT-ASC-0202 | Technique Tournament SF2: Phill vs. Umbra | spar | Phill (in Umbra's own stance, adapted), Umbra (both warded) | TX-ASC-20261112-020 #0006 |
 
 202 fights.

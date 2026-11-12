@@ -198,3 +198,6 @@ Umbra and Novi completed the facility exercise successfully; simulation injuries
 - Accepted the **Court security wager** as Mistress of Shadows (deadline the wedding). Her single attempt on the library wards failed; she experienced the corridor wards ("which somehow makes that description worse").
 - Tournament administrator (random draws). **Beat Villy in QF3** (trained his pressure response, then changed it). SF2 vs Phill in progress.
 - Knows Villy's family is in the facility (private Vex) and keeps it to herself.
+
+## 12 November — (ALT-SYNC-20261112-114; source `TX-ASC-20261112-021` (owner export "They're back" 03:15Z, 6 msgs), callback 209)
+- **Lost SF2 to Phill** (pushed over after exploiting the deflection she expected): "Infuriatingly simple, but clever." Proud of him; intends to improve the technique; calls Caleb "Your Majesty".

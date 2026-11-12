@@ -2033,11 +2033,11 @@ Outcome: Caleb wins: told to "fight him like you deal with my bullshit", he stop
 Tags: #tournament #caleb #valdemar #wards #no-skills #new-valdemar
 Source: `TX-ASC-20261112-019` 0002 – `-020` 0002 (callback 208).
 
-## FIGHT-ASC-0202 — Technique Tournament SF2: Phill vs. Umbra (in progress)
+## FIGHT-ASC-0202 — Technique Tournament SF2: Phill vs. Umbra
 Start: TX-ASC-20261112-020 canons/ASCENDANT/transcripts/sessions/2026-11-12/TX-ASC-20261112-020/shard-001_messages-0001-0008.md msg 0006 — "Umbra's fingertips meet Phill's."
-End:   TX-ASC-20261112-020 canons/ASCENDANT/transcripts/sessions/2026-11-12/TX-ASC-20261112-020/shard-001_messages-0001-0008.md msg 0008 — "She steps into range."
+End:   TX-ASC-20261112-021 canons/ASCENDANT/transcripts/sessions/2026-11-12/TX-ASC-20261112-021/shard-001_messages-0001-0006.md msg 0002 — "Artemis: "Clean knockdown! Phill wins!""
 Kind: spar · Who: Phill (in Umbra's own stance, adapted), Umbra (both warded) · Watching: the tournament field
 Location: Phill's facility training hall
-Outcome: In progress at the endpoint: Phill cancels her options; Umbra starts targeting the space his corrections leave behind. Neither has fallen.
-Tags: #tournament #umbra #wards #no-skills #in-progress
-Source: `TX-ASC-20261112-020` msgs 0003–0008 (callback 208). Ongoing at `ALT-CP-20261112-048`.
+Outcome: Phill wins. He spends the exchange cancelling her options until she commits to exploiting his expected elbow deflection, then doesn't deflect: foot behind her rear foot, half crouch, palm to chest, rising push. Umbra: "...You pushed me." Phill advances to the final against Caleb.
+Tags: #tournament #umbra #wards #no-skills #simple-answer
+Source: `TX-ASC-20261112-020` msgs 0003–0008 and `TX-ASC-20261112-021` msgs 0001–0002 (callbacks 208–209).

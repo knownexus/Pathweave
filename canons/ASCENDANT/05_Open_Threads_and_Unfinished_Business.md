@@ -1029,3 +1029,7 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 - **Artemis** should ask Villy what he's been up to; she has not been told.
 - Jake's lab duck is still unnamed. The "Pretty Great Planet" decoy HQ is an idea only (Aeon's problem).
 - ~~Jake meeting Aven~~ partly: he saw her arrive and held back; no meeting on page yet. ~~Umbra told of the rescue~~ **Done.**
+
+## Open — (ALT-SYNC-20261112-114; source `TX-ASC-20261112-021` (owner export "They're back" 03:15Z, 6 msgs), callback 209)
+- **Tournament final (LIVE):** Phill vs Caleb, about to start (Artemis refereeing). ~~SF2~~ Phill beat Umbra.
+- Umbra intends to study and improve Phill's push; Jake owes her extra suffering minutes in their next spar.

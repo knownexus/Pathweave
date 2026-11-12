@@ -2,12 +2,12 @@
 
 **BRANCH GUARD:** ASCENDANT persistent canon only. Never use this state to update ROOT.
 
-**Current checkpoint:** ALT-CP-20261112-048 — the Technique Tournament in Phill's facility training hall: semifinal 2, Phill vs Umbra, in progress
-**Latest sync attempt:** `ALT-SYNC-20261112-113` — PARTIAL (owner export "They're back" `TX-ASC-20261112-001`–`-020` indexed; older coverage/provenance remain PENDING).
+**Current checkpoint:** ALT-CP-20261112-049 — the Technique Tournament final, Phill vs Caleb, about to begin
+**Latest sync attempt:** `ALT-SYNC-20261112-114` — PARTIAL (owner export `TX-ASC-20261112-021` indexed; older coverage/provenance remain PENDING).
 **Last complete safe-canon sync:** `ALT-SYNC-20261022-033`  
-**Saved endpoint:** `TX-ASC-20261112-020` msg 0008, **Phill's facility training hall** (300:1; hall wards on everyone except Saelira and Aven, who are protected). **Semifinal 2 of the Technique Tournament, Phill vs Umbra, is mid-exchange**: Phill in Umbra's own adapted stance, cancelling her options; Umbra has just stepped into range targeting the space his corrections leave ("Let's see whether I can assassinate a few of your options, shall we, sweetheart?"). Neither has fallen. **Caleb beat Valdemar** and awaits the final. The next turn is Phill's.
-**Scene status:** paused at the latest indexed evidence. New checkpoint `ALT-CP-20261112-048` at the endpoint.
-**Transcript source:** owner export "They're back" (2026-11-12T03:02Z, 390 msgs) `TX-ASC-20261112-001`–`-020` (callbacks 200–208; no overlap; continues from the `TX-ASC-20261111-031` 0012 endpoint). Earlier: "Branch · The talk" `TX-ASC-20261111-010`–`-031` (callbacks 195–199). **Aven is a girl (she/her, 10).**
+**Saved endpoint:** `TX-ASC-20261112-021` msg 0006, **Phill's facility training hall** (300:1; hall wards on everyone except Saelira and Aven, who are protected). **Phill beat Umbra in SF2** (he stopped deflecting and pushed her over: "...You pushed me"). **The final, Phill vs Caleb, is about to begin**; Caleb is relaxed ("Accept that this is happening"), and Umbra calls him "Your Majesty". **Exact last line (Artemis):** "Gentlemen. Whenever you're ready." The next turn is Phill's.
+**Scene status:** paused at the latest indexed evidence. New checkpoint `ALT-CP-20261112-049` at the endpoint.
+**Transcript source:** owner exports "They're back" `TX-ASC-20261112-001`–`-020` (03:02Z, 390 msgs; callbacks 200–208) and `TX-ASC-20261112-021` (03:15Z, 6 msgs; callback 209; no overlap). Earlier: "Branch · The talk" `TX-ASC-20261111-010`–`-031` (callbacks 195–199). **Aven is a girl (she/her, 10).**
 **Rotation note:** the exact CP033 state is in `state_archive/00_CURRENT_STATE_THROUGH_ALT-CP-20261102-033.md`.
 
 ## Names — read before writing any Academy scene
@@ -78,17 +78,17 @@ All 1 Nov B-grade facts (Human (B) 350, Adaptive/Curious Spirit of Man, [Evoluti
 - Semantic-index backlog: **zero** as of `ALT-SYNC-20261104-089` (all packages through `TX-ASC-20261104-005` are `semantic_index: done`).
 - Chunk numbers `135`–`137` are used twice in `reference/transcript_callback_index/` (parallel indexing sessions); both sets are valid.
 
-## Resume instruction — ALT-SYNC-20261112-113
+## Resume instruction — ALT-SYNC-20261112-114
 
 **Location:** Phill's private facility, **training hall** (300:1). Private: real names. The hall's suppression wards apply to all competitors and the Valhal delegation (pre-System strength and speed; no skills, mana or Authority; durability and experience intact); **Saelira and Aven are exempt and protected**, seated away from the crowd.
 
 **Present:** Phill, Umbra, Jake Thayne, Caleb, Artemis (referee), Mira, Villy, **Valdemar** with four Valhal warriors (two instructors and students), **Saelira and Aven** (spectating). Eve is not on page in the hall.
 
 **State:**
-- **Tournament** (callback 208): Valdemar beat Artemis; Caleb beat Mira; Umbra beat Villy; Phill beat Jake; **Caleb beat Valdemar** (SF1). **SF2 Phill vs Umbra is live**; the final is Caleb vs the winner.
+- **Tournament** (callbacks 208–209): Valdemar beat Artemis; Caleb beat Mira; Umbra beat Villy; Phill beat Jake; **Caleb beat Valdemar** (SF1); **Phill beat Umbra** (SF2, the push). **The final, Phill vs Caleb, is about to start**; Artemis referees. Running joke: Caleb as the "new Valdemar" / "Your Majesty" (he doesn't want the job).
 - **Court security wager** (callback 204, `EXP-ASC-0167`): open until **the wedding**; Artemis adjudicates; Umbra's single attempt failed. Captured operatives auto-return to a cleared HQ courtyard point with a "Return to Sender" label.
 - **Knowledge:** only **Jake, Umbra and Eve** know Saelira and Aven are back (plus Phill and Villy). The others have seen them arrive with Villy; Aven calls him "Papa"; Valdemar may know they are his wife and daughter; **the circumstances of their return stay private.** No introductions on page yet; Mira has not met them. **Artemis does not know** (Phill told her only to ask Villy what he's been up to).
 - Umbra has the umbral lotus that plays their waltz; Phill keeps proposing until she arranges the wedding. Artemis knows of the engagement and may visit the second botany lab by Chosen-bond request.
 - The Saelira/Aven state from callbacks 195–199 stands (alive, second guest suite, Saelira's research role, Uncle Phill / Uncle Jake; Tonken not yet told).
 
-**Exact endpoint** `TX-ASC-20261112-020` msg 0008: Umbra steps into range: "Let's see whether I can assassinate a few of your options, shall we, sweetheart?" The next turn is Phill's. No recap or advancement until RP resumes.
+**Exact endpoint** `TX-ASC-20261112-021` msg 0006 (Artemis, refereeing the final): "Gentlemen. Whenever you're ready." Umbra is back on the sidelines. The next turn is Phill's. No recap or advancement until RP resumes.

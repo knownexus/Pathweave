@@ -1883,3 +1883,6 @@ Continuing from CP039 (sources: `TX-ASC-20261108-001`–`-006` (owner export, 55
 - Phill and Jake spar under the wards (`FIGHT-ASC-0194`, Phill 2–0). The **Technique Tournament** is set up.
 - At Valhal's gates: "**VALDEMAR! COME FIGHT ME!**" Valdemar joins with four warriors. Villy is invited with Saelira and Aven as spectators.
 - In the training hall Phill beats a young warrior and a senior instructor (`FIGHT-ASC-0195`–`0196`). Quarterfinals: Valdemar > Artemis, Caleb > Mira, Umbra > Villy, Phill > Jake; **SF1 Caleb > Valdemar** (`FIGHT-ASC-0197`–`0201`). **SF2 Phill vs Umbra in progress** at `ALT-CP-20261112-048` (`FIGHT-ASC-0202`).
+
+## 12 November: SF2 and the final begins — (ALT-SYNC-20261112-114; source `TX-ASC-20261112-021` (owner export "They're back" 03:15Z, 6 msgs), callback 209)
+- **Phill beats Umbra in SF2** by abandoning his expected deflection and pushing her over (`FIGHT-ASC-0202`). The final, **Phill vs Caleb**, begins at `ALT-CP-20261112-049`.

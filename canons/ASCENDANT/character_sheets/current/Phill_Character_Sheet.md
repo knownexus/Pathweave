@@ -198,3 +198,6 @@ Apply the current Character Bible and Relationship Map identity/relationship loc
 - Told Umbra and Artemis; immersive memory replays; umbral lotus. Made the Court security wager. Challenged Valdemar at Valhal and organised the **Technique Tournament** (pre-System strength and speed, experience intact).
 - Beat Jake twice under the wards, a young Valhal warrior, a senior instructor, and Jake again (QF4); refined his combat model with accelerated threads while watching Valdemar. SF2 vs Umbra in progress, using her stance adapted.
 - Self-assessment: "I'm not really a hunter… I mostly assassinate my prey." Umbra agrees.
+
+## 12 November — (ALT-SYNC-20261112-114; source `TX-ASC-20261112-021` (owner export "They're back" 03:15Z, 6 msgs), callback 209)
+- Beat Umbra in SF2 with a simple step-behind push after training her to expect deflections; in the final vs Caleb.
