@@ -203,4 +203,10 @@ Umbra and Novi completed the facility exercise successfully; simulation injuries
 - **Lost SF2 to Phill** (pushed over after exploiting the deflection she expected): "Infuriatingly simple, but clever." Proud of him; intends to improve the technique; calls Caleb "Your Majesty".
 
 ## 12 November — (ALT-SYNC-20261112-115; sources `TX-ASC-20261112-022` (CAP 000117) and `-023`–`-032` ("Resume Pathweave Roleplay", 138 msgs), callbacks 210–216)
-- **Owner re-ground:** Phill's equal and one of his teachers; composed, competitive, opinionated. Won the Lantern District objective simulation alongside a Valhal instructor (witness and evidence extracted; assassin taken alive), and owned her mistake (concealment instead of an active defender).
+- **Owner re-ground:** Phill's equal and one of his teachers; composed, competitive, opinionated. Won the Lantern District objective simulation alongside a Valhal instructor (witness and evidence extracted; assassin taken alive). *(Her "mistake" acknowledgement to Caleb was removed by owner ruling, `ALT-SYNC-20261112-116`.)*
+
+## Owner ruling — her ethics (ALT-SYNC-20261112-116; owner corrections in chat, 2026-11-12)
+- **Umbra is not a "magically good" person.** She has her own professional ethics, but they must not be reduced to generic heroism. She is an assassin, infiltrator, thief and saboteur, and has unquestionably done "evil" things.
+- **It is plausible she would sacrifice innocents if saving them cost her the mission.** Don't write her as someone who "wouldn't abandon innocent people" as a rule.
+- **Phill knows this and accepts and loves her knowing it.** That acceptance is an important part of their relationship.
+- **Authority:** no one in the current cast, Caleb included, has authority or greater operational experience over her. Others may disagree with her choices; they don't "correct" her on things she hasn't already considered and decided.

@@ -1099,3 +1099,7 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 - **Mira ↔ Saelira:** instant friends and co-conspirators over charts and decision trees; Mira knows Saelira and Aven as Villy's family, not how they returned.
 - **Umbra ↔ the Valhal instructor:** mutual respect after the Lantern District ("Well fought." "Likewise.").
 - **Valdemar ↔ Caleb:** Valdemar says he taught in SF1 but did not throw the fight: "You took the opening and earned the throw!"
+
+## Owner ruling — Phill ↔ Umbra, her nature (ALT-SYNC-20261112-116; owner corrections in chat, 2026-11-12)
+- Phill knows Umbra is an assassin, infiltrator, thief and saboteur who has done "evil" things, and that she might sacrifice innocents for a mission. **He accepts and loves her knowing this; that knowing acceptance is a core part of their relationship.** Don't sanitise her into a hero to make the relationship comfortable.
+- **Caleb ↔ Umbra:** Caleb does not outrank or out-experience her in operations. He may disagree with her, but he doesn't correct her.

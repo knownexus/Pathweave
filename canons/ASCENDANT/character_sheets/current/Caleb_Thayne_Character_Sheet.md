@@ -103,4 +103,4 @@ Apply the current Character Bible and Relationship Map identity/relationship loc
 
 ## 12 November — (ALT-SYNC-20261112-115; sources `TX-ASC-20261112-022` (CAP 000117) and `-023`–`-032` ("Resume Pathweave Roleplay", 138 msgs), callbacks 210–216)
 - Lost the tournament final to Phill in seconds (retcon; Caleb > Valdemar kept and Valdemar says he earned it). "I think I'll stick to being the better administrator." Drilled "what is true" with Phill (`EXP-ASC-0174`).
-- **Owner re-ground:** independent, analytical, security-minded, comfortable disagreeing; not a deferential student. Proposed his own objective exercise vs a young Valhal warrior (warrior given a physical advantage) and debrief-critiqued the Lantern District.
+- **Owner re-ground:** independent, analytical, security-minded, comfortable disagreeing; not a deferential student. Proposed his own objective exercise vs a young Valhal warrior (warrior given a physical advantage) and offered debrief views on the Lantern District. **Owner ruling (`ALT-SYNC-20261112-116`):** he has no authority or experience over Umbra; he may disagree with her, but he doesn't correct her. His critique of her was removed.

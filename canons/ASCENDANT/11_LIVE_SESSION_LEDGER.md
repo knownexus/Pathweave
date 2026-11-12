@@ -11,7 +11,7 @@
 - Parent fork: ROOT (legacy `MAIN`) at `CP-20261002-004 / SYNC-20261002-003`
 - Last checkpoint ID: `ALT-CP-20261112-050`
 - Last successful **complete** safe-canon sync ID: `ALT-SYNC-20261022-033`
-- Latest sync attempt: `ALT-SYNC-20261112-115` (`PARTIAL — TX-ASC-20261112-022`–`-032` indexed; older provenance/coverage remain unresolved`)
+- Latest sync attempt: `ALT-SYNC-20261112-116` (`PARTIAL — owner corrections to the SYNC115 material; older provenance/coverage remain unresolved`)
 - Next checkpoint sequence: `051`
 - Pending/PARTIAL ASCENDANT checkpoints: `1` (`ALT-CP-20261031-031`)
 - Pending named coverage-repair items tracked here: `10`
@@ -110,3 +110,10 @@ The exact bodies of `ALT-INDEX-20261111-014` through `ALT-SYNC-20261112-114` (CP
 ## ALT-SYNC-20261112-115 — CAP 117 and "Resume Pathweave Roleplay"
 **Status:** PARTIAL (all safe known facts merged; older items remain). **Targets:** `00_CURRENT_STATE.md`, `03`, `04`, `05`, `07b`, `08`, `09`, the facility record, `reference/Mira_Baking_Incidents_and_Domestic_Kitchen_Callbacks.md`, the Caleb, Umbra, Villy, Mira and Phill current sheets, callbacks `210`–`216`, repo `reference/EXPERIMENT_INDEX.md` (`EXP-ASC-0174`–`0177`) and `reference/FIGHT_INDEX.md` (`FIGHT-ASC-0203`–`0204`) with their lists, and `transcripts/packages.yaml` (`TX-ASC-20261112-022`–`-032` done). New checkpoint `ALT-CP-20261112-050`; next checkpoint sequence `051`.
 **Still open:** as `ALT-SYNC-20261111-110`, plus the sourdough-disclosure question. Semantic-index backlog: zero.
+
+## ALT-SYNC-20261112-116 — Owner corrections: Umbra's ethics; Caleb's critique removed
+**Status:** PARTIAL (corrections merged; older items remain). **Source:** owner notes in chat (2026-11-12) on `TX-ASC-20261112-031`/`-032` (callback 216); no new transcript.
+- Removed from canon: Caleb's critique of Umbra and her "Also fair" reply in the Lantern District debrief.
+- Not canon: Artemis's "not the sort to abandon people" line and Caleb's "established principles" line; Umbra's ethics are professional, not heroic; Phill loves her knowing what she is.
+- Next-scene direction: Umbra and the instructor lead their own evaluation.
+**Targets:** `00_CURRENT_STATE.md`, `03`, `08`, the Umbra and Caleb current sheets, callback `216`, and repo `reference/FIGHT_INDEX.md` (`FIGHT-ASC-0204`) and its list. Checkpoint `ALT-CP-20261112-050` retained; next checkpoint sequence `051`.
