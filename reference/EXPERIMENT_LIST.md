@@ -172,5 +172,12 @@
 | EXP-ASC-0164 | The rescue of Saelira and Aven (Option 2), with independent consent | causal intervention | success | Phill (operator; [The Hunter's Answer], connection severance), Villy (Records as anchor) | TX-ASC-20261111-022 #0003 |
 | EXP-ASC-0165 | A 150:1 time pocket for the family within Phill's soul space | environment control | done | Phill | TX-ASC-20261111-011 #0017 |
 | EXP-ASC-0166 | Aven's brass serpent: learning, boredom and recognition (Aven's experiments) | child-led experiment series | ongoing | Aven (experimenter), with Saelira and Villy; Phill built the maze and suggested the "another snake" test | TX-ASC-20261111-011 #0006 |
+| EXP-ASC-0167 | The Court security wager: can the Court reach the library's central ward? | wager / standing security trial | open (deadline: the wedding) | Phill (defender) vs the Court of Shadows under Umbra; adjudicator Artemis | TX-ASC-20261112-008 #0007 |
+| EXP-ASC-0168 | Umbra's single attempt on the library wards | security test | done (failed attempt) | Umbra (intruder, guest access revoked), Phill (operator) | TX-ASC-20261112-010 #0001 |
+| EXP-ASC-0169 | The corridor wards: unnoticed suppression to a pre-System state | demonstration | done | Phill (operator); subjects Umbra, then Jake Thayne (self-keyed tablet), then Phill himself | TX-ASC-20261112-010 #0011 |
+| EXP-ASC-0170 | [Shadowed Assembly] umbral lotus that plays their waltz | craft / gift | done | Phill (maker); recipient Umbra | TX-ASC-20261112-007 #0005 |
+| EXP-ASC-0171 | Immersive soul-space replays of the proposals | demonstration | done | Phill; viewers Eve and Umbra, then Artemis | TX-ASC-20261112-004 #0005 |
+| EXP-ASC-0172 | "Pretty Great Planet": a decoy Vex Inc. HQ (proposal) | proposal | proposed | Phill, Eve | TX-ASC-20261112-002 #0027 |
+| EXP-ASC-0173 | Refining Phill's combat model by watching Valdemar fight without his strength | analysis and simulation | done; applied | Phill (2,048 threads, each about twice as fast; accelerated perception) | TX-ASC-20261112-015 #0007 |
 
-166 entries.
+173 entries.

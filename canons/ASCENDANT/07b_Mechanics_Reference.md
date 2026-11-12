@@ -995,3 +995,13 @@ Owner OOC (`TX-ASC-20261108-013` msg 0009, `-016` msg 0015) confirms that the fo
 - **Soul space:** Phill can build workshops and furniture instantly, and set regional time rates (150:1 held alongside a temporary causal connection, `EXP-ASC-0165`).
 - **Phill's shadows** (his statement): aware and able to act independently; all of them are him. A hive mind that can separate into independent units, with Phill as the largest grouping. A unit that learns reports to him and he chooses whether to share it. They think like him, can invent and can surprise him.
 - **Vex form:** rust-red with two amber-brown eyes; [shadow skin] works in fox form, with an expandable tail.
+
+## Facility wards; suppression; combat cognition — (ALT-SYNC-20261112-113; sources `TX-ASC-20261112-001`–`-020` ("They're back", 390 msgs), callbacks 200–208)
+- **Library wards (intruder mode, non-damaging):** a person without guest access is contained completely; every action needing to affect the world outside oneself is blocked. Umbra's best single attempt did not get a shadow thread across the boundary (`EXP-ASC-0168`). Release can be timed (e.g. 1 subjective hour) and auto-return routed to a designated point.
+- **Corridor wards (owner spec, `EXP-ASC-0169`):** mana and Authority work only on oneself; casts and activations feel normal but don't resolve; nothing inside can be affected by Authority. Expression of physical stats is limited to **base-human (pre-System)**, without the subject feeling weaker or slower. **Durability is not suppressed.** Purpose: strip a trespasser to a pre-System state without them noticing. Per-person keying is possible (Jake's self-keyed tablet); the same ward set can cover a whole room with exemptions and added protection for named people.
+- **Experience blockers:** Phill can remove the blockers on himself and Jake so they remember their fighting experience under the wards. Phill trained in martial arts pre-System and with Valdemar (owner).
+- **Phill's shirt** is made not to explode when a B-grade moves; an ordinary broadhead from a 60 lb bow bounces off without a mark.
+- **[Shadowed Assembly]** can build a small umbral lotus with a resonance per petal that plays music; it exceeds Umbra's own control (owner).
+- **Immersive memory replay:** Phill can recreate a memory as a scene others stand inside in his soul space (`EXP-ASC-0171`).
+- **Accelerated threads:** with 2,048 threads at roughly double speed, Phill can slow his perception of a live fight and simulate alternatives in parallel; he uses it to refine technique, not to replace attention (`EXP-ASC-0173`).
+- **Auto-return timing:** 1 subjective hour at 300:1 is **12 seconds outside**.

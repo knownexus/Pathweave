@@ -2,12 +2,12 @@
 
 **BRANCH GUARD:** ASCENDANT persistent canon only. Never use this state to update ROOT.
 
-**Current checkpoint:** ALT-CP-20261111-047 — Saelira and Aven are alive in the present; Phill and Eve leave the family in their guest-suite garden
-**Latest sync attempt:** `ALT-SYNC-20261111-112` — PARTIAL (owner export `TX-ASC-20261111-031` indexed; older coverage/provenance remain PENDING).
+**Current checkpoint:** ALT-CP-20261112-049 — the Technique Tournament final, Phill vs Caleb, about to begin
+**Latest sync attempt:** `ALT-SYNC-20261112-114` — PARTIAL (owner export `TX-ASC-20261112-021` indexed; older coverage/provenance remain PENDING).
 **Last complete safe-canon sync:** `ALT-SYNC-20261022-033`  
-**Saved endpoint:** `TX-ASC-20261111-031` msg 0012, **Jake Thayne's lab** in Phill's facility (300:1), with Eve. **Jake now knows**: Villy is upstairs with his wife Saelira and daughter Aven (girl, 10), alive. He'll leave them alone for now and wants the details later. **He has been adopted as "Uncle Jake"** and is delighted. He won't raise their deaths unless they do. **Exact last line (Eve):** "Five minutes seems rather generous", on how long until Aven and Mira conspire against Phill. The next turn is Phill's. Tonken not yet told; Phill and Eve still intend time together.
-**Scene status:** paused at the latest indexed evidence. Checkpoint `ALT-CP-20261111-047` retained; this sync moves the endpoint forward two messages without a new checkpoint.
-**Transcript source:** owner exports "Branch · The talk" `TX-ASC-20261111-010`–`-029` (callbacks 195–197), the owner-appended tail `TX-ASC-20261111-030` (callback 198), and `TX-ASC-20261111-031` (12 msgs; callback 199; no overlap). **Aven is a girl (she/her, 10).**
+**Saved endpoint:** `TX-ASC-20261112-021` msg 0006, **Phill's facility training hall** (300:1; hall wards on everyone except Saelira and Aven, who are protected). **Phill beat Umbra in SF2** (he stopped deflecting and pushed her over: "...You pushed me"). **The final, Phill vs Caleb, is about to begin**; Caleb is relaxed ("Accept that this is happening"), and Umbra calls him "Your Majesty". **Exact last line (Artemis):** "Gentlemen. Whenever you're ready." The next turn is Phill's.
+**Scene status:** paused at the latest indexed evidence. New checkpoint `ALT-CP-20261112-049` at the endpoint.
+**Transcript source:** owner exports "They're back" `TX-ASC-20261112-001`–`-020` (03:02Z, 390 msgs; callbacks 200–208) and `TX-ASC-20261112-021` (03:15Z, 6 msgs; callback 209; no overlap). Earlier: "Branch · The talk" `TX-ASC-20261111-010`–`-031` (callbacks 195–199). **Aven is a girl (she/her, 10).**
 **Rotation note:** the exact CP033 state is in `state_archive/00_CURRENT_STATE_THROUGH_ALT-CP-20261102-033.md`.
 
 ## Names — read before writing any Academy scene
@@ -78,16 +78,17 @@ All 1 Nov B-grade facts (Human (B) 350, Adaptive/Curious Spirit of Man, [Evoluti
 - Semantic-index backlog: **zero** as of `ALT-SYNC-20261104-089` (all packages through `TX-ASC-20261104-005` are `semantic_index: done`).
 - Chunk numbers `135`–`137` are used twice in `reference/transcript_callback_index/` (parallel indexing sessions); both sets are valid.
 
-## Resume instruction — ALT-SYNC-20261111-110
+## Resume instruction — ALT-SYNC-20261112-114
 
-**Location:** Jake Thayne's lab in Phill's private facility, with **Eve** (his girlfriend; Nevermore); Jake is at his workstation, with the lab-coated duck plush nearby. Private: real names.
+**Location:** Phill's private facility, **training hall** (300:1). Private: real names. The hall's suppression wards apply to all competitors and the Valhal delegation (pre-System strength and speed; no skills, mana or Authority; durability and experience intact); **Saelira and Aven are exempt and protected**, seated away from the crowd.
+
+**Present:** Phill, Umbra, Jake Thayne, Caleb, Artemis (referee), Mira, Villy, **Valdemar** with four Valhal warriors (two instructors and students), **Saelira and Aven** (spectating). Eve is not on page in the hall.
 
 **State:**
-- **Saelira** (Villy's wife; Tonken's daughter; botanist) and **Aven** (their daughter, **she/her, 10**, an inventor with her brass serpent) are **alive in the present**. They have their original souls, Records, Paths and abilities, and healthy bodies. History is unchanged.
-- They are staying in Phill's second guest suite for as long as they like, and have free run of the library.
-- **Saelira** has accepted an **independent, funded research role** with Phill (terms in callback 197; pay to be settled). She knows about **Filo** and has promised confidentiality, including from Aven. Phill permits her to read Villy's copy of the Filo notes.
-- **Aven calls Phill "Uncle Phill"**; she knows of "Uncle Jake" and her cousin Sylphie, and Phill will teach her fox transformation.
-- **Tonken has not yet been told**; Villy will contact him privately, and Saelira decides when to see him.
-- Saelira wants to meet Mira and Art. Phill's offer to fade Villy's grief memories was declined. The family is in their garden.
+- **Tournament** (callbacks 208–209): Valdemar beat Artemis; Caleb beat Mira; Umbra beat Villy; Phill beat Jake; **Caleb beat Valdemar** (SF1); **Phill beat Umbra** (SF2, the push). **The final, Phill vs Caleb, is about to start**; Artemis referees. Running joke: Caleb as the "new Valdemar" / "Your Majesty" (he doesn't want the job).
+- **Court security wager** (callback 204, `EXP-ASC-0167`): open until **the wedding**; Artemis adjudicates; Umbra's single attempt failed. Captured operatives auto-return to a cleared HQ courtyard point with a "Return to Sender" label.
+- **Knowledge:** only **Jake, Umbra and Eve** know Saelira and Aven are back (plus Phill and Villy). The others have seen them arrive with Villy; Aven calls him "Papa"; Valdemar may know they are his wife and daughter; **the circumstances of their return stay private.** No introductions on page yet; Mira has not met them. **Artemis does not know** (Phill told her only to ask Villy what he's been up to).
+- Umbra has the umbral lotus that plays their waltz; Phill keeps proposing until she arranges the wedding. Artemis knows of the engagement and may visit the second botany lab by Chosen-bond request.
+- The Saelira/Aven state from callbacks 195–199 stands (alive, second guest suite, Saelira's research role, Uncle Phill / Uncle Jake; Tonken not yet told).
 
-**Exact endpoint** `TX-ASC-20261111-031` msg 0012 (Eve, in Jake's lab): "Five minutes seems rather generous." (Jake had bet Aven and Mira would conspire against Phill within five minutes of meeting.) Jake knows about the rescue, is Uncle Jake, and is leaving Villy's family in peace for now. The next turn is Phill's. No recap or advancement until RP resumes.
+**Exact endpoint** `TX-ASC-20261112-021` msg 0006 (Artemis, refereeing the final): "Gentlemen. Whenever you're ready." Umbra is back on the sidelines. The next turn is Phill's. No recap or advancement until RP resumes.

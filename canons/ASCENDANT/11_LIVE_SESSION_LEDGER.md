@@ -9,10 +9,10 @@
 ## Ledger Metadata
 - Branch ID: `ASCENDANT` (legacy ID: `ALT`)
 - Parent fork: ROOT (legacy `MAIN`) at `CP-20261002-004 / SYNC-20261002-003`
-- Last checkpoint ID: `ALT-CP-20261111-047`
+- Last checkpoint ID: `ALT-CP-20261112-049`
 - Last successful **complete** safe-canon sync ID: `ALT-SYNC-20261022-033`
-- Latest sync attempt: `ALT-SYNC-20261111-112` (`PARTIAL — TX-ASC-20261111-031 indexed; older provenance/coverage remain unresolved`)
-- Next checkpoint sequence: `048`
+- Latest sync attempt: `ALT-SYNC-20261112-114` (`PARTIAL — TX-ASC-20261112-021` indexed; older provenance/coverage remain unresolved`)
+- Next checkpoint sequence: `050`
 - Pending/PARTIAL ASCENDANT checkpoints: `1` (`ALT-CP-20261031-031`)
 - Pending named coverage-repair items tracked here: `10`
 - Pending named coverage repairs: `ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVERAGE-REPAIR-20261007-002`, `ALT-COVERAGE-REPAIR-20261011-005`, `ALT-COVERAGE-REPAIR-20261018-010`, `ALT-COVERAGE-REPAIR-20261018-011`, `ALT-COVERAGE-REPAIR-20261018-012`, `ALT-COVERAGE-REPAIR-20261019-013`, `ALT-COVERAGE-REPAIR-20261019-014`, `ALT-COVERAGE-REPAIR-20261021-015`, `ALT-COVERAGE-REPAIR-20261022-016`.
@@ -140,4 +140,32 @@ Archived verbatim: SYNC083–SYNC103 in `ledger_archive/11_LIVE_SESSION_LEDGER_T
 
 ## ALT-SYNC-20261111-112 — Telling Jake
 **Status:** PARTIAL (all safe known facts merged; older items remain). **Targets:** `00_CURRENT_STATE.md` (endpoint and resume instruction), `03`, `04`, `05`, the Jake Thayne current sheet, callback `199`, and `transcripts/packages.yaml` (`TX-ASC-20261111-031` done). Checkpoint `ALT-CP-20261111-047` retained; next checkpoint sequence `048`.
+**Still open:** as `ALT-SYNC-20261111-110`. Semantic-index backlog: zero.
+
+## ALT-INDEX-20261112-018 — "They're back" (390 msgs): Umbra and Artemis told; the Court wager; the Technique Tournament
+**Status:** MERGED by `ALT-SYNC-20261112-113`.
+**Source:** `TX-ASC-20261112-001`–`-020` (owner export 2026-11-12T03:02Z; callbacks 200–208). Continues from `TX-ASC-20261111-031` 0012; **no overlap** (only generic `[[start]]`/`((continue))`/image matches). Owner OOC at `-001` 0006 (complaint about pace and accuracy; reply regenerated) recorded as a note only. Owner rulings: enrolled trainees confirmed (`-008` 0010); "[[Jake is still peak C-grade]]" (`-012` 0001); corridor-ward spec (`-010` 0011); lotus exceeds Umbra's control (`-007` 0005).
+- [knowledge] Umbra told of the rescue and that the family is in the facility; Artemis told of the engagement only. Only Jake, Umbra and Eve know the family is back.
+- [relationship] Umbra proposed back; wedding to be planned together.
+- [world] Formal Phill–Court security wager (deadline the wedding; Artemis adjudicates) — `EXP-ASC-0167`; Umbra's attempt failed — `EXP-ASC-0168`.
+- [mechanics] Corridor wards — `EXP-ASC-0169`; umbral lotus — `EXP-ASC-0170`; immersive replays — `EXP-ASC-0171`; Pretty Great Planet (proposal) — `EXP-ASC-0172`; combat-model refinement — `EXP-ASC-0173`.
+- [combat] `FIGHT-ASC-0194`–`0202` (ward spars, Valhal warm-ups, tournament QF1–4, SF1; SF2 in progress).
+
+## ALT-CP-20261112-048 — Technique Tournament SF2: Phill vs Umbra in progress
+**Status:** MERGED by `ALT-SYNC-20261112-113`. Endpoint: `TX-ASC-20261112-020` msg 0008 (Umbra steps into range: "Let's see whether I can assassinate a few of your options, shall we, sweetheart?"). Facility training hall, 300:1, hall wards on all but Saelira and Aven. Caleb awaits the final.
+
+## ALT-SYNC-20261112-113 — "They're back"
+**Status:** PARTIAL (all safe known facts merged; older items remain). **Targets:** `00_CURRENT_STATE.md` (checkpoint, endpoint, resume instruction), `03`, `04`, `05`, `07b`, the facility record, `court_of_shadows/05_Phills_Role_at_the_Court.md`, the Umbra, Jake Thayne, Caleb, Valdemar, Villy, Artemis, Mira and Phill current sheets, callbacks `200`–`208`, repo `reference/EXPERIMENT_INDEX.md` (`EXP-ASC-0167`–`0173`) and `reference/FIGHT_INDEX.md` (`FIGHT-ASC-0194`–`0202`) with their lists, and `transcripts/packages.yaml` (`TX-ASC-20261112-001`–`-020` done). New checkpoint `ALT-CP-20261112-048`; next checkpoint sequence `049`.
+**Still open:** as `ALT-SYNC-20261111-110`. Semantic-index backlog: zero.
+
+## ALT-INDEX-20261112-019 — SF2 ends; the final begins
+**Status:** MERGED by `ALT-SYNC-20261112-114`.
+**Source:** `TX-ASC-20261112-021` msgs 0001–0006 (callback 209; owner export 03:15Z added on request); continues `-020` 0008; no overlap.
+- [combat] `FIGHT-ASC-0202` completed: Phill beats Umbra (the push). The final, Phill vs Caleb, begins.
+
+## ALT-CP-20261112-049 — The Technique Tournament final about to begin
+**Status:** MERGED by `ALT-SYNC-20261112-114`. Endpoint: `TX-ASC-20261112-021` msg 0006 (Artemis: "Gentlemen. Whenever you're ready.").
+
+## ALT-SYNC-20261112-114 — SF2 and the final's start
+**Status:** PARTIAL (all safe known facts merged; older items remain). **Targets:** `00_CURRENT_STATE.md`, `04`, `05`, the Umbra, Caleb and Phill current sheets, callback `209`, repo `reference/FIGHT_INDEX.md` (`FIGHT-ASC-0202` completed) and its list, and `transcripts/packages.yaml` (`TX-ASC-20261112-021` done). New checkpoint `ALT-CP-20261112-049`; next checkpoint sequence `050`.
 **Still open:** as `ALT-SYNC-20261111-110`. Semantic-index backlog: zero.

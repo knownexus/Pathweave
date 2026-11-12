@@ -1873,3 +1873,16 @@ Continuing from CP039 (sources: `TX-ASC-20261108-001`–`-006` (owner export, 55
 
 ## 11 November: telling Jake — ALT-SYNC-20261111-112 (source `TX-ASC-20261111-031`, callback 199)
 - In his lab, Phill tells Jake that Villy is upstairs with his wife and daughter. Jake becomes Uncle Jake.
+
+## 11–12 November: Umbra and Artemis told; the Court wager; the Technique Tournament — (ALT-SYNC-20261112-113; sources `TX-ASC-20261112-001`–`-020` ("They're back", 390 msgs), callbacks 200–208)
+- In Jake's lab Phill and Eve leave for the library; book-guessing game (Binding Counts knot records; *The Cartographer's Lie*); the "Pretty Great Planet" decoy-HQ idea (`EXP-ASC-0172`).
+- **Umbra is told of the rescue** and its cost (three Transcendent skills shattered his mind; Villy triggered the save state). The bucket memory is replayed; Vex chat with Jake ("You're my brother").
+- Immersive proposal replays for Eve (`EXP-ASC-0171`); **Umbra proposes back and Phill says yes**.
+- **Artemis is told of the engagement** in her living room; the shadow gown is recreated; Phill gives Umbra the **umbral lotus** (`EXP-ASC-0170`); Artemis tours the second botany lab.
+- **Formal Court security wager** agreed (deadline: the wedding; `EXP-ASC-0167`). **Umbra's single attempt fails** (`EXP-ASC-0168`); corridor wards demonstrated on Umbra and Jake (`EXP-ASC-0169`).
+- Phill and Jake spar under the wards (`FIGHT-ASC-0194`, Phill 2–0). The **Technique Tournament** is set up.
+- At Valhal's gates: "**VALDEMAR! COME FIGHT ME!**" Valdemar joins with four warriors. Villy is invited with Saelira and Aven as spectators.
+- In the training hall Phill beats a young warrior and a senior instructor (`FIGHT-ASC-0195`–`0196`). Quarterfinals: Valdemar > Artemis, Caleb > Mira, Umbra > Villy, Phill > Jake; **SF1 Caleb > Valdemar** (`FIGHT-ASC-0197`–`0201`). **SF2 Phill vs Umbra in progress** at `ALT-CP-20261112-048` (`FIGHT-ASC-0202`).
+
+## 12 November: SF2 and the final begins — (ALT-SYNC-20261112-114; source `TX-ASC-20261112-021` (owner export "They're back" 03:15Z, 6 msgs), callback 209)
+- **Phill beats Umbra in SF2** by abandoning his expected deflection and pushing her over (`FIGHT-ASC-0202`). The final, **Phill vs Caleb**, begins at `ALT-CP-20261112-049`.

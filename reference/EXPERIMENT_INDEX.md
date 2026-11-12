@@ -1568,3 +1568,66 @@ Location: Phill's soul-space workshop
 Question: Does the serpent learn, choose and recognise people?
 Result: Across the maze runs it shortened its routes, then refused once there was nothing left to learn ("a machine that gets bored"). It switched off a ball launcher instead of catching the balls, bypassed Villy's lock puzzle underneath, and wrote "YOU DO IT". It recognised Villy as a snake and as a fox, and Phill as a fox and as a shadow fox; it copied Phill's belly-up pose and a "yip". Whether it is genuinely choosing is still unproven (Saelira and Villy: an established routine can't yet be ruled out).
 Tags: #automaton #aven #brass-serpent #learning #ongoing
+
+## EXP-ASC-0167 — The Court security wager: can the Court reach the library's central ward?
+Start: TX-ASC-20261112-008 canons/ASCENDANT/transcripts/sessions/2026-11-12/TX-ASC-20261112-008/shard-001_messages-0001-0026.md msg 0007 — "Okay. Excluding using being my fiancee or making caleb let someone in"
+End:   TX-ASC-20261112-009 canons/ASCENDANT/transcripts/sessions/2026-11-12/TX-ASC-20261112-009/shard-001_messages-0001-0028.md msg 0014 — "Umbra: "Fine. A removable label"
+Kind: wager / standing security trial · Status: open (deadline: the wedding) · Who: Phill (defender) vs the Court of Shadows under Umbra; adjudicator Artemis
+Location: Phill's private library and research facility (Jake's lab and the second botany lab, where it was agreed)
+Question: Can any willing Court personnel, by ordinary methods, make bare-handed contact with the central ward of Phill's library before the wedding?
+Result: Formal agreement between Phill and the Court (Umbra as Mistress of Shadows). Excluded: the personal relationship, Caleb's cooperation, harm to residents, destructive force. Wards in non-damaging intruder mode; success is the ward registering a bare hand. Court win: a security-architecture day, use of what was learned for Court defences, and Phill's unqualified admission. Phill win: Umbra declares to the Court that her fiancé is a better security architect than she is an assassin. Captured operatives auto-return after 1 subjective hour (12 s outside) to a ward-cleared HQ courtyard point with a removable "Return to Sender" label; Artemis gets an automated Vex notice. Umbra's own single attempt failed (EXP-ASC-0168). Callbacks 204–205.
+Tags: #court #wager #security #wards #umbra #artemis #facility #open
+
+## EXP-ASC-0168 — Umbra's single attempt on the library wards
+Start: TX-ASC-20261112-010 canons/ASCENDANT/transcripts/sessions/2026-11-12/TX-ASC-20261112-010/shard-001_messages-0001-0020.md msg 0001 — "*I set Umbra to lose access permissions in 3 seconds*"
+End:   TX-ASC-20261112-010 canons/ASCENDANT/transcripts/sessions/2026-11-12/TX-ASC-20261112-010/shard-001_messages-0001-0020.md msg 0004 — "Umbra: "One attempt. No ward contact. The wager stands.""
+Kind: security test · Status: done (failed attempt) · Who: Umbra (intruder, guest access revoked), Phill (operator) · Watching: Artemis, Jake Thayne
+Location: Phill's facility, the library's main door and the adjoining corridor junction
+Question: Can the Mistress of Shadows reach the central ward in one attempt? If so, Phill concedes the whole wager.
+Result: No. She probed the door, seams and mana framework, then the junction of two sections; no shadow thread crossed. The library wards contained her completely ("every action required some way of affecting the world outside myself"). The corridor wards were off. Release was set for 1 hour, back to the entrance. The wager stands.
+Tags: #umbra #wards #security #court-wager #facility #done
+
+## EXP-ASC-0169 — The corridor wards: unnoticed suppression to a pre-System state
+Start: TX-ASC-20261112-010 canons/ASCENDANT/transcripts/sessions/2026-11-12/TX-ASC-20261112-010/shard-001_messages-0001-0020.md msg 0011 — "*I activate the corridor wards, only affecting umbra"
+End:   TX-ASC-20261112-011 canons/ASCENDANT/transcripts/sessions/2026-11-12/TX-ASC-20261112-011/shard-001_messages-0001-0022.md msg 0022 — "Jake: "There he is. The mighty Phill Thayne"
+Kind: demonstration · Status: done · Who: Phill (operator); subjects Umbra, then Jake Thayne (self-keyed tablet), then Phill himself
+Location: Phill's facility corridors (later the training hall; FIGHT-ASC-0195 onward)
+Question: Do the corridor wards strip a trespasser to pre-System capability without them noticing?
+Result: Yes. Owner spec: mana and Authority work only on oneself (casting feels normal but nothing resolves; nothing inside can be affected by Authority), and expression of physical stats is limited to base-human level, though the subject feels no weaker. Durability is not suppressed. Umbra's shadow would not move. Under the wards Jake could not draw his own bow but could draw a 60 lb wooden one; his broadhead bounced off Phill's shirt (made not to explode when a B-grade moves), and his katar would not pierce his own skin. The same wards were later applied to the whole training hall, with Saelira and Aven exempted and given extra protection instead.
+Tags: #wards #suppression #facility #umbra #jake #durability #done
+
+## EXP-ASC-0170 — [Shadowed Assembly] umbral lotus that plays their waltz
+Start: TX-ASC-20261112-007 canons/ASCENDANT/transcripts/sessions/2026-11-12/TX-ASC-20261112-007/shard-001_messages-0001-0030.md msg 0005 — "*i use [shadowed assembly] to create a recreation of a small umbral lotus"
+End:   TX-ASC-20261112-007 canons/ASCENDANT/transcripts/sessions/2026-11-12/TX-ASC-20261112-007/shard-001_messages-0001-0030.md msg 0007 — "you can keep that, love"
+Kind: craft / gift · Status: done · Who: Phill (maker); recipient Umbra · Watching: Artemis
+Location: Artemis's living room
+Question: Can a small umbral lotus be assembled from shadow with a resonance in each petal that plays their waltz?
+Result: Yes. Owner OOC: it exceeds Umbra's own control. Umbra keeps it ("Hold it whenever you want to hear our music"). She gave it to Phill to hold during her security attempt.
+Tags: #shadowed-assembly #gift #umbra #music #shadow-craft #done
+
+## EXP-ASC-0171 — Immersive soul-space replays of the proposals
+Start: TX-ASC-20261112-004 canons/ASCENDANT/transcripts/sessions/2026-11-12/TX-ASC-20261112-004/shard-001_messages-0001-0010.md msg 0005 — "Okay, but I'll do it a bit differently. I'll make it immersive"
+End:   TX-ASC-20261112-006 canons/ASCENDANT/transcripts/sessions/2026-11-12/TX-ASC-20261112-006/shard-001_messages-0001-0031.md msg 0026 — "*I repeat what i did with Eve and Umbra"
+Kind: demonstration · Status: done · Who: Phill; viewers Eve and Umbra, then Artemis
+Location: Phill's soul space
+Question: Can a memory be recreated as an immersive scene that others stand inside, not a screen?
+Result: Yes: the Shadow Realm ballroom proposal and the singing proposal (Runnin' Home to You) were replayed for Eve and Umbra, and later for Artemis.
+Tags: #soul-space #memory #replay #proposal #umbra #eve #artemis #done
+
+## EXP-ASC-0172 — "Pretty Great Planet": a decoy Vex Inc. HQ (proposal)
+Start: TX-ASC-20261112-002 canons/ASCENDANT/transcripts/sessions/2026-11-12/TX-ASC-20261112-002/shard-001_messages-0001-0046.md msg 0027 — "I wonder if I could invent a fake planet..."
+End:   TX-ASC-20261112-002 canons/ASCENDANT/transcripts/sessions/2026-11-12/TX-ASC-20261112-002/shard-001_messages-0001-0046.md msg 0035 — "Just joining us on the fun, and making it Aeons problem?"
+Kind: proposal · Status: proposed · Who: Phill, Eve
+Location: the library nook
+Question: Could Vex Inc. claim a "pretty great planet" in the 93rd universe as its HQ, so visiting negotiators must ask Vex for help to reach the real HQ?
+Result: Proposed and enjoyed, not enacted. Eve: brochures yes, but real guests are told before they are teleported. To be made "Aeon's problem". Villy would love it.
+Tags: #vex #proposal #joke #eve #aeon #proposed
+
+## EXP-ASC-0173 — Refining Phill's combat model by watching Valdemar fight without his strength
+Start: TX-ASC-20261112-015 canons/ASCENDANT/transcripts/sessions/2026-11-12/TX-ASC-20261112-015/shard-001_messages-0001-0008.md msg 0007 — "*i carefully analyse valdemars movements"
+End:   TX-ASC-20261112-018 canons/ASCENDANT/transcripts/sessions/2026-11-12/TX-ASC-20261112-018/shard-001_messages-0001-0006.md msg 0006 — "Jake lands flat on his backside."
+Kind: analysis and simulation · Status: done; applied · Who: Phill (2,048 threads, each about twice as fast; accelerated perception)
+Location: the facility training hall, during the Technique Tournament
+Question: With Valdemar's strength removed, what do his mechanics show, and how can Phill's technique become more efficient and controlling?
+Result: Valdemar's steps serve several purposes and limit his opponent's options. Phill re-simulated his own techniques under the wards and cut preparation and resets so that each position preserves several continuations; the model must serve the fight, not replace attention. He also compared Caleb (manipulates expectations) and Villy and Umbra. Applied against Jake (FIGHT-ASC-0200) and in his Umbra-stance approach to Umbra (FIGHT-ASC-0202).
+Tags: #combat-model #threads #valdemar #technique #tournament #done

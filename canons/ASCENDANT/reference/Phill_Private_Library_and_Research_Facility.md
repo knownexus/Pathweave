@@ -193,3 +193,13 @@ Everything can be reconfigured. Jake may change anything, designing it with Phil
 
 ## Update — ALT-SYNC-20261111-111 (source `TX-ASC-20261111-030` (owner-appended tail), callback 198)
 - Phill restored the facility to its full 300:1 after the 1:1 dome arrangement. Jake has been working in his lab throughout.
+
+## Update — (ALT-SYNC-20261112-113; sources `TX-ASC-20261112-001`–`-020` ("They're back", 390 msgs), callbacks 200–208)
+- **Location:** the facility is **inside one of Phill's rings** ("We're inside this ring right now"). Phill keeps the ring and may defend it under the Court wager.
+- **Security wager:** see `court_of_shadows/05_Phills_Role_at_the_Court.md` and `EXP-ASC-0167`. Objective for the Court: bare-handed contact with the **central ward of the library**, which registers it. Wards run in non-damaging intruder mode for attempts. Captured operatives not released within 1 subjective hour are released and returned to a **designated, ward-cleared point in the Court HQ courtyard**, with a removable **"Return to Sender"** label and an automated Vex notice to Artemis.
+- **Library wards** contain an unauthorised person completely (Umbra failed one attempt, `EXP-ASC-0168`).
+- **Corridor wards** (separate layer; `EXP-ASC-0169`): unnoticed suppression to pre-System capability (mana and Authority self-only and non-resolving; physical expression at base-human level; durability untouched). Jake has a **tablet keyed to him** to add or remove himself.
+- **Training hall:** whiteboard wall (tournament brackets), mats, an **arrival platform** usable by a **teleport crystal** (Phill gave one to Valdemar for his delegation). The hall can be put under the suppression wards with exemptions (Saelira and Aven exempted and given extra protection).
+- **Second botany lab:** each plant has a **lockbox of research notes**. **Artemis** has seen it and may visit whenever she likes via a Chosen-bond teleport request. Phill showed Umbra options for their garden there.
+- **Who has now been inside (this sync):** Artemis, Mira, Valdemar and four Valhal warriors (training hall), in addition to earlier visitors.
+- **Second guest suite** has a doorbell.

@@ -1082,3 +1082,12 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 ## Currentization — ALT-SYNC-20261111-112 (source `TX-ASC-20261111-031`, callback 199)
 - **Jake & Aven:** **Uncle Jake** (adopted by Aven; Jake: "pretty great"). Not yet met; he plans harmless inventions and basic alchemy.
 - **Jake & Villy:** Jake knew only that Villy had lost a family; he was moved to hear Villy is happy, and is giving him space ("I'm glad you were there when he finally decided to talk").
+
+## Currentization — (ALT-SYNC-20261112-113; sources `TX-ASC-20261112-001`–`-020` ("They're back", 390 msgs), callbacks 200–208)
+- **Phill ↔ Umbra:** she proposed back on her knees ("Always and forever, yes"); he keeps proposing until she arranges the wedding, planned together. Gift: the umbral lotus that plays their waltz. A **formal wager** stands between Phill and the Court under her (deadline the wedding): playful, competitive, affectionate. She knows Villy's family is in the facility and keeps it to herself.
+- **Phill ↔ Artemis:** told of the engagement (three proposals); she congratulated them and asked for honesty about practical changes. She is the wager's adjudicator. She does **not** know about Saelira and Aven.
+- **Phill ↔ Jake:** "we're not dating right?" — "No, you fucking idiot… You're my brother." Phill coached him to fight to win rather than to not lose; Jake agreed it was "a pretty fucking important difference".
+- **Phill ↔ Valdemar:** student publicly challenges teacher at Valhal's gates; Valdemar delighted ("PHILL, YOU MAD BASTARD!"). Phill counts the Colosseum win as the first time he put Valdemar on his arse; Valdemar: "This time, you're getting me." Valdemar wants Phill's release-and-entry explained after the tournament.
+- **Caleb ↔ Valdemar:** Caleb beat Valdemar in SF1 (no skills), by fighting "like you deal with my bullshit". Valdemar roared with laughter; Jake hails "Caleb Thayne, Lord of Valhal".
+- **Villy ↔ Umbra:** she threw him in QF3; Villy: "Very nicely done." Aven: "Papa! You fell over!"
+- **Villy ↔ Phill:** invited by doorbell; thanked Phill for keeping the circle small (Jake, Umbra, Eve).

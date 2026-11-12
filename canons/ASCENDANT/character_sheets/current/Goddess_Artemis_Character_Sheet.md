@@ -76,3 +76,6 @@ Competent, proud, playful and dangerous without becoming authoritarian. Her will
 
 ## ALT-SYNC-20261108-099
 - Hosted the restoration; gave Villy bounded, visit-only entry to her house; showed Jake the photos and asked his consent before giving Phill a copy.
+
+## 11–12 November — (ALT-SYNC-20261112-113; sources `TX-ASC-20261112-001`–`-020` ("They're back", 390 msgs), callbacks 200–208)
+- Told of Phill and Umbra's engagement; congratulated them. Toured the second botany lab (may visit by Chosen-bond request). **Adjudicator of the Court security wager.** Referee in the tournament; **lost to Valdemar in QF1** after making him hop. Not told about Saelira and Aven; Phill suggested she ask Villy what he's been up to.
