@@ -290,3 +290,6 @@ Like Section 2, this is **not a question Phill can answer**. It is a documented 
 - Who else will be told, and how will the wider world react (Villy's enemies)?
 - Is Aven's serpent actually choosing?
 - What will the terms of Saelira's research role be?
+
+## Open — (ALT-SYNC-20261112-115; sources `TX-ASC-20261112-022` (CAP 000117) and `-023`–`-032` ("Resume Pathweave Roleplay", 138 msgs), callbacks 210–216)
+- **Mira and the sourdough:** in the compilation (`-026` 0002) Mira says Phill "never told me" about the eight years or that he'd named the starters, but she heard both at the Nevermore gathering (`TX-ASC-20261018-004`). Owner to rule: keep the earlier disclosure (read her line as emotion), or treat this as her first full understanding.

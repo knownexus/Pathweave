@@ -1631,3 +1631,39 @@ Location: the facility training hall, during the Technique Tournament
 Question: With Valdemar's strength removed, what do his mechanics show, and how can Phill's technique become more efficient and controlling?
 Result: Valdemar's steps serve several purposes and limit his opponent's options. Phill re-simulated his own techniques under the wards and cut preparation and resets so that each position preserves several continuations; the model must serve the fight, not replace attention. He also compared Caleb (manipulates expectations) and Villy and Umbra. Applied against Jake (FIGHT-ASC-0200) and in his Umbra-stance approach to Umbra (FIGHT-ASC-0202).
 Tags: #combat-model #threads #valdemar #technique #tournament #done
+
+## EXP-ASC-0174 — "What is true": position drills with Caleb (touch the left shoulder)
+Start: TX-ASC-20261112-024 canons/ASCENDANT/transcripts/sessions/2026-11-12/TX-ASC-20261112-024/shard-001_messages-0001-0022.md msg 0003 — "*I take a defensive stance from half way through a simulation*"
+End:   TX-ASC-20261112-025 canons/ASCENDANT/transcripts/sessions/2026-11-12/TX-ASC-20261112-025/shard-001_messages-0001-0026.md msg 0006 — "Caleb: Right, brother. This is actually starting to make sense."
+Kind: training drill · Status: done · Who: Phill (attacker/teacher), Caleb (defender) · Watching: Valdemar, Umbra, Jake, Villy, Saelira, Aven
+Location: Phill's facility training hall, after the tournament
+Question: Can Caleb defend a fixed target by reading only what is physically true (weight, loaded muscles, guard, sight lines) rather than predicting?
+Result: Round 1: Caleb gives ground and commits his guard; Phill forces the guard and the touch becomes inevitable ("when I forced your guard"). Round 2: Caleb stops the first approach but stops re-checking what is true after it, and is touched mid-turn. Lessons: shared dependencies (Valdemar), "your forward leg has freedom, your rear leg has responsibility", and that every change makes a new fight.
+Tags: #caleb #technique #training #what-is-true #valdemar #done
+
+## EXP-ASC-0175 — Phill's Profession Legacy for Aven (proposal)
+Start: TX-ASC-20261112-027 canons/ASCENDANT/transcripts/sessions/2026-11-12/TX-ASC-20261112-027/shard-001_messages-0001-0020.md msg 0003 — "I know she's a few years away, but I was considering offering Aven my profession legacy"
+End:   TX-ASC-20261112-027 canons/ASCENDANT/transcripts/sessions/2026-11-12/TX-ASC-20261112-027/shard-001_messages-0001-0020.md msg 0008 — "Villy: All right, mate. We have an understanding."
+Kind: proposal · Status: agreed in principle; deferred until Aven is old enough · Who: Phill, Villy (Saelira to be consulted)
+Location: a quiet corner of Phill's facility
+Question: May Phill one day offer Aven [Legacy of the Crafter of Unbound Worth]?
+Result: Agreed on conditions: Aven's Path is hers; no obligation or pressure; Saelira is involved, and Phill shows her the Legacy books first; both parents know its contents before any offer. Phill: his Path is about choice. He will teach his apprentice whatever Path she chooses.
+Tags: #legacy #aven #villy #saelira #apprentice #proposal
+
+## EXP-ASC-0176 — Causal bypass with three blocks (a lesson for Aven)
+Start: TX-ASC-20261112-028 canons/ASCENDANT/transcripts/sessions/2026-11-12/TX-ASC-20261112-028/shard-001_messages-0001-0016.md msg 0005 — "*i sever the causal connections involved and bypass the middle block"
+End:   TX-ASC-20261112-028 canons/ASCENDANT/transcripts/sessions/2026-11-12/TX-ASC-20261112-028/shard-001_messages-0001-0016.md msg 0008 — "BEFORE MAKING SOMETHING DO WHAT I WANT, MAKE SURE I UNDERSTAND WHAT ELSE IT MIGHT DO."
+Kind: demonstration · Status: done · Who: Phill; for Aven · Watching: Villy, Saelira, Mira
+Location: Phill's facility training hall
+Question: Can the causal link be rerouted so that the first block hitting the second topples the third while the second stays standing?
+Result: Yes. Phill severed the ordinary progression and bypassed the middle block. Aven: "You changed which things were allowed to cause other things to happen." The safety lesson that followed gives five questions (what am I changing; what else is connected; can I contain it; how do I check; do I understand enough) and Aven's own rule.
+Tags: #causality #severance #aven #teaching #safety #done
+
+## EXP-ASC-0177 — Spaghetti: Aven builds her own courier snake (planned)
+Start: TX-ASC-20261112-027 canons/ASCENDANT/transcripts/sessions/2026-11-12/TX-ASC-20261112-027/shard-001_messages-0001-0020.md msg 0013 — "*i take out a box with all the parts needed to construct a courier snake*"
+End:   TX-ASC-20261112-027 canons/ASCENDANT/transcripts/sessions/2026-11-12/TX-ASC-20261112-027/shard-001_messages-0001-0020.md msg 0016 — "...Spaghetti."
+Kind: child-led build project · Status: planned (not started) · Who: Aven (builder), Phill (teacher)
+Location: Phill's facility; to be built in "our workshop"
+Question: Can Aven build a VEX-CR courier snake from a parts box and Phill's design journal, understanding it herself?
+Result: Phill gave her the full parts kit and his design journal (including failed versions, assembly, enchanting and reactions). Her plan: build the body first, then enchant only once she understands what the enchantment does. She will name it Spaghetti, will not build it without Phill, and may later adapt the design to something that flies.
+Tags: #aven #courier-snake #vex-cr #apprentice #build #planned

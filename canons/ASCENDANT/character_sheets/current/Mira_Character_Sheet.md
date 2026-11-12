@@ -76,3 +76,6 @@ Natural, informal, dry/playful, affectionate without automatic agreement. She ha
 
 ## 12 November — (ALT-SYNC-20261112-113; sources `TX-ASC-20261112-001`–`-020` ("They're back", 390 msgs), callbacks 200–208)
 - Accepted Artemis's invitation to the Technique Tournament; lost to Caleb in QF2. Has seen Villy arrive with Saelira and Aven; not yet introduced.
+
+## 12 November — (ALT-SYNC-20261112-115; sources `TX-ASC-20261112-022` (CAP 000117) and `-023`–`-032` ("Resume Pathweave Roleplay", 138 msgs), callbacks 210–216)
+- Met Saelira and Aven as Villy's wife and daughter; instant friendship with Saelira ("a support group"). Saw Phill's baking compilation (step by step now canon); Aven suggested Geoffrey Osmund Omberton the Fourth.

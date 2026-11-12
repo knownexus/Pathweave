@@ -1033,3 +1033,12 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 ## Open — (ALT-SYNC-20261112-114; source `TX-ASC-20261112-021` (owner export "They're back" 03:15Z, 6 msgs), callback 209)
 - **Tournament final (LIVE):** Phill vs Caleb, about to start (Artemis refereeing). ~~SF2~~ Phill beat Umbra.
 - Umbra intends to study and improve Phill's push; Jake owes her extra suffering minutes in their next spar.
+
+## Open — (ALT-SYNC-20261112-115; sources `TX-ASC-20261112-022` (CAP 000117) and `-023`–`-032` ("Resume Pathweave Roleplay", 138 msgs), callbacks 210–216)
+- ~~Tournament final~~ **Done: Phill won** (retconned final).
+- **Lantern District debrief (LIVE):** Valdemar's question is unanswered; he wants the full recording afterwards.
+- **Caleb vs the young Valhal warrior** (objective retrieval) is still to run; others may challenge with abilities on.
+- **Aven:** build Spaghetti with Phill; Phill to show her the workshop; her safety-rule sign for Villy's lab (he picks the spot) and a copy for "our workshop"; she may design a bottle-organising chart (permission first); a possible flying construct after Spaghetti.
+- **Legacy:** before any future offer, Phill shows Saelira the Legacy books; Villy tells Saelira tonight.
+- **Mira and Saelira:** revising their charts and decision trees together; Saelira's list is at 17 (Villy says 18). Geoffrey Osmund Omberton the Fourth starter suggested; Aven's brass memorial plaque for Geoffrey (ask Phill first).
+- Valdemar still wants Phill's release-and-entry explained, and Phill's next fight "against someone who can actually make you fucking work for it".

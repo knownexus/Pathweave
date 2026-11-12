@@ -203,3 +203,7 @@ Everything can be reconfigured. Jake may change anything, designing it with Phil
 - **Second botany lab:** each plant has a **lockbox of research notes**. **Artemis** has seen it and may visit whenever she likes via a Chosen-bond teleport request. Phill showed Umbra options for their garden there.
 - **Who has now been inside (this sync):** Artemis, Mira, Valdemar and four Valhal warriors (training hall), in addition to earlier visitors.
 - **Second guest suite** has a doorbell.
+
+## Update — (ALT-SYNC-20261112-115; sources `TX-ASC-20261112-022` (CAP 000117) and `-023`–`-032` ("Resume Pathweave Roleplay", 138 msgs), callbacks 210–216)
+- **Training hall systems:** healing (anything short of an instant kill), lethal-prevention wards, output/physical/sense restriction, arena containment, concealed objectives, simulated environments with responsive populations, identity concealment, and recordings that reveal hidden information only at debrief. Spectators are protected. First used for the Lantern District simulation (`FIGHT-ASC-0204`).
+- **"Our workshop":** Phill will show Aven a workshop where they'll build Spaghetti; it has not yet been shown on page.

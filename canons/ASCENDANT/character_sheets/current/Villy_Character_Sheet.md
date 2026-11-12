@@ -99,3 +99,6 @@ Phill discarded the first generated Villy arrival; the corrected replay controls
 ## 12 November — (ALT-SYNC-20261112-113; sources `TX-ASC-20261112-001`–`-020` ("They're back", 390 msgs), callbacks 200–208)
 - At ease with his family in the second guest suite; came to the tournament with Saelira and Aven as spectators, seated apart. Rules for the family: no grand introductions; Valdemar may know who they are, not how they returned; they leave if either wants to.
 - Thanked Phill for keeping the circle to Jake, Umbra and Eve. **Lost to Umbra in QF3** ("I'm being bullied by my own family").
+
+## 12 November — (ALT-SYNC-20261112-115; sources `TX-ASC-20261112-022` (CAP 000117) and `-023`–`-032` ("Resume Pathweave Roleplay", 138 msgs), callbacks 210–216)
+- Introduced Saelira and Aven to Mira; agreed Legacy conditions for Aven with Phill (`EXP-ASC-0175`); accepted that he sometimes answers Aven badly. Now wears Noodle. "You've turned my own child into a fucking ethics committee."

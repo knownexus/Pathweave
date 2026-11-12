@@ -1886,3 +1886,9 @@ Continuing from CP039 (sources: `TX-ASC-20261108-001`–`-006` (owner export, 55
 
 ## 12 November: SF2 and the final begins — (ALT-SYNC-20261112-114; source `TX-ASC-20261112-021` (owner export "They're back" 03:15Z, 6 msgs), callback 209)
 - **Phill beats Umbra in SF2** by abandoning his expected deflection and pushing her over (`FIGHT-ASC-0202`). The final, **Phill vs Caleb**, begins at `ALT-CP-20261112-049`.
+
+## 12 November: the final, Mira meets the family, Aven's apprenticeship, the Lantern District — (ALT-SYNC-20261112-115; sources `TX-ASC-20261112-022` (CAP 000117) and `-023`–`-032` ("Resume Pathweave Roleplay", 138 msgs), callbacks 210–216)
+- **Final: Phill beats Caleb in seconds** and wins the Technique Tournament (`FIGHT-ASC-0203`; owner retcon of the CAP 117 version; Caleb > Valdemar kept). Position drills with Caleb (`EXP-ASC-0174`).
+- **Mira is introduced to Saelira and Aven**; the partners' "support group"; Phill's baking compilation is shown (now canon step by step).
+- Phill and Villy agree conditions for a possible future Legacy offer to Aven (`EXP-ASC-0175`). Aven gets the courier-snake kit and journal (Spaghetti, `EXP-ASC-0177`) and the three-blocks causality lesson (`EXP-ASC-0176`).
+- Owner re-grounds Umbra and Caleb. Post-tournament exercises are set up; **Lantern District**: Umbra and a Valhal instructor both succeed (`FIGHT-ASC-0204`). Debrief at `ALT-CP-20261112-050`.

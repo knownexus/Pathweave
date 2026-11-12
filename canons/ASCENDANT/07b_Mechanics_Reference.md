@@ -1005,3 +1005,16 @@ Owner OOC (`TX-ASC-20261108-013` msg 0009, `-016` msg 0015) confirms that the fo
 - **Immersive memory replay:** Phill can recreate a memory as a scene others stand inside in his soul space (`EXP-ASC-0171`).
 - **Accelerated threads:** with 2,048 threads at roughly double speed, Phill can slow his perception of a live fight and simulate alternatives in parallel; he uses it to refine technique, not to replace attention (`EXP-ASC-0173`).
 - **Auto-return timing:** 1 subjective hour at 300:1 is **12 seconds outside**.
+
+## Bloodline under the wards; facility training systems; causal bypass — (ALT-SYNC-20261112-115; sources `TX-ASC-20261112-022` (CAP 000117) and `-023`–`-032` ("Resume Pathweave Roleplay", 138 msgs), callbacks 210–216)
+- **The Bloodline is not suppressed by the facility wards**: it is part of Phill. In the final it pulsed ([Sovereign of the Hunt]) with no visible mana, aura or skill activation. The 2,048 cognitive threads are likewise intrinsic and available under the wards.
+- **Phill's final-state technique:** all threads active, with output distilled into zero-waste action on what is physically true; one movement serving several purposes; no loyalty to a technique once reality moves past it (owner direction, `-022` 0007).
+- **Training systems (Phill, `-029` 0003–0006):**
+  - healing for any injury short of an instant kill;
+  - protective wards that prevent otherwise-lethal damage;
+  - restriction of energy output and physical limits;
+  - sense restriction: no light, slashed-eyes blindness, or removal of a perception ability; sound and touch also;
+  - arena containment (nothing leaves; reality warping is possible to stop but "annoying");
+  - concealed objectives, simulated environments with responsive inhabitants, and recording for debriefs;
+  - per-participant identity concealment (appearance, voice, aura, mannerisms).
+- **Causal bypass** (`EXP-ASC-0176`): Phill can sever and reroute a specific cause-effect link (block 1 → block 2 topples block 3 while block 2 stands).

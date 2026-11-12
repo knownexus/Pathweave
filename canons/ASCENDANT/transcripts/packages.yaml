@@ -1497,7 +1497,57 @@ packages:
     id: TX-ASC-20261112-022
     date: 2026-11-12
     manifest: transcripts/sessions/2026-11-12/TX-ASC-20261112-022/manifest.yaml
-    semantic_index: pending
+    semantic_index: done
+  - order: 303
+    id: TX-ASC-20261112-023
+    date: 2026-11-12
+    manifest: transcripts/sessions/2026-11-12/TX-ASC-20261112-023/manifest.yaml
+    semantic_index: done
+  - order: 304
+    id: TX-ASC-20261112-024
+    date: 2026-11-12
+    manifest: transcripts/sessions/2026-11-12/TX-ASC-20261112-024/manifest.yaml
+    semantic_index: done
+  - order: 305
+    id: TX-ASC-20261112-025
+    date: 2026-11-12
+    manifest: transcripts/sessions/2026-11-12/TX-ASC-20261112-025/manifest.yaml
+    semantic_index: done
+  - order: 306
+    id: TX-ASC-20261112-026
+    date: 2026-11-12
+    manifest: transcripts/sessions/2026-11-12/TX-ASC-20261112-026/manifest.yaml
+    semantic_index: done
+  - order: 307
+    id: TX-ASC-20261112-027
+    date: 2026-11-12
+    manifest: transcripts/sessions/2026-11-12/TX-ASC-20261112-027/manifest.yaml
+    semantic_index: done
+  - order: 308
+    id: TX-ASC-20261112-028
+    date: 2026-11-12
+    manifest: transcripts/sessions/2026-11-12/TX-ASC-20261112-028/manifest.yaml
+    semantic_index: done
+  - order: 309
+    id: TX-ASC-20261112-029
+    date: 2026-11-12
+    manifest: transcripts/sessions/2026-11-12/TX-ASC-20261112-029/manifest.yaml
+    semantic_index: done
+  - order: 310
+    id: TX-ASC-20261112-030
+    date: 2026-11-12
+    manifest: transcripts/sessions/2026-11-12/TX-ASC-20261112-030/manifest.yaml
+    semantic_index: done
+  - order: 311
+    id: TX-ASC-20261112-031
+    date: 2026-11-12
+    manifest: transcripts/sessions/2026-11-12/TX-ASC-20261112-031/manifest.yaml
+    semantic_index: done
+  - order: 312
+    id: TX-ASC-20261112-032
+    date: 2026-11-12
+    manifest: transcripts/sessions/2026-11-12/TX-ASC-20261112-032/manifest.yaml
+    semantic_index: done
 active_spool:
   id: TX-ASC-LIVE-001
   path: canons/ASCENDANT/transcript_archive/live_spools/12_LIVE_RAW_TRANSCRIPT_PART17.md

@@ -1091,3 +1091,15 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 - **Caleb ↔ Valdemar:** Caleb beat Valdemar in SF1 (no skills), by fighting "like you deal with my bullshit". Valdemar roared with laughter; Jake hails "Caleb Thayne, Lord of Valhal".
 - **Villy ↔ Umbra:** she threw him in QF3; Villy: "Very nicely done." Aven: "Papa! You fell over!"
 - **Villy ↔ Phill:** invited by doorbell; thanked Phill for keeping the circle small (Jake, Umbra, Eve).
+
+## Currentization — (ALT-SYNC-20261112-115; sources `TX-ASC-20261112-022` (CAP 000117) and `-023`–`-032` ("Resume Pathweave Roleplay", 138 msgs), callbacks 210–216)
+- **Phill ↔ Caleb:** Phill beat him in seconds and they ended as brothers ("Amazing fight, brother"); Caleb is keen to learn, but as an independent expert, not a deferential student (owner re-ground). "It's a Thayne family trait."
+- **Phill ↔ Aven:** **teacher and apprentice** ("my little apprentice"; "our workshop"). She has his courier-snake design journal and parts.
+- **Phill ↔ Villy:** a private, emotional talk about the Legacy; "We fell in love" (on their partners). Phill told Villy he sometimes answers Aven badly; Villy accepted it ("I'll work on that").
+- **Mira ↔ Saelira:** instant friends and co-conspirators over charts and decision trees; Mira knows Saelira and Aven as Villy's family, not how they returned.
+- **Umbra ↔ the Valhal instructor:** mutual respect after the Lantern District ("Well fought." "Likewise.").
+- **Valdemar ↔ Caleb:** Valdemar says he taught in SF1 but did not throw the fight: "You took the opening and earned the throw!"
+
+## Owner ruling — Phill ↔ Umbra, her nature (ALT-SYNC-20261112-116; owner corrections in chat, 2026-11-12)
+- Phill knows Umbra is an assassin, infiltrator, thief and saboteur who has done "evil" things, and that she might sacrifice innocents for a mission. **He accepts and loves her knowing this; that knowing acceptance is a core part of their relationship.** Don't sanitise her into a hero to make the relationship comfortable. **Clarification (`ALT-SYNC-20261112-117`):** she is **not callous or needlessly cruel, and she values life**. **If she can save people and still complete her mission, she likely will.** But she is not the type to go around doing "good deeds", unless her relationship with Phill influences or changes that. Any drift towards doing good for its own sake should come through her relationship with Phill, not be assumed.
+- **Caleb ↔ Umbra:** Caleb does not outrank or out-experience her in operations. He may disagree with her, but he doesn't correct her.

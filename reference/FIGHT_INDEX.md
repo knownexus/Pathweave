@@ -2041,3 +2041,21 @@ Location: Phill's facility training hall
 Outcome: Phill wins. He spends the exchange cancelling her options until she commits to exploiting his expected elbow deflection, then doesn't deflect: foot behind her rear foot, half crouch, palm to chest, rising push. Umbra: "...You pushed me." Phill advances to the final against Caleb.
 Tags: #tournament #umbra #wards #no-skills #simple-answer
 Source: `TX-ASC-20261112-020` msgs 0003–0008 and `TX-ASC-20261112-021` msgs 0001–0002 (callbacks 208–209).
+
+## FIGHT-ASC-0203 — Technique Tournament final: Phill vs. Caleb (retconned)
+Start: TX-ASC-20261112-022 canons/ASCENDANT/transcripts/sessions/2026-11-12/TX-ASC-20261112-022/shard-001_messages-0001-0015.md msg 0004 — "The training hall quieted as Caleb stepped onto the mats opposite Phill."
+End:   TX-ASC-20261112-023 canons/ASCENDANT/transcripts/sessions/2026-11-12/TX-ASC-20261112-023/shard-001_messages-0001-0018.md msg 0016 — "Artemis: Clean knockdown. Phill wins the tournament!"
+Kind: spar · Who: Phill (Bloodline pulse, [Sovereign of the Hunt]; all 2,048 threads), Caleb Thayne (both warded) · Watching: the tournament field, Valhal delegation, Saelira, Aven
+Location: Phill's facility training hall
+Outcome: Phill wins the tournament in a few seconds: one step off Caleb's checking hand that also places his foot outside Caleb's supporting leg, then elbow and shoulder control and a hip turn. Six adjustments, none wasted. The first, evenly matched version in CAP 117 (`-022` 0009–0012) is superseded by owner ruling.
+Tags: #tournament #final #caleb #bloodline #threads #retcon
+Source: `TX-ASC-20261112-022` 0003–0008 (opening, Bloodline pulse) and `TX-ASC-20261112-023` 0016 (retconned fight); owner ruling `-022` 0015 (callbacks 210–211).
+
+## FIGHT-ASC-0204 — Lantern District simulation: Umbra vs. a Valhal instructor (concealed objectives)
+Start: TX-ASC-20261112-029 canons/ASCENDANT/transcripts/sessions/2026-11-12/TX-ASC-20261112-029/shard-001_messages-0001-0010.md msg 0008 — "The training hall begins to change."
+End:   TX-ASC-20261112-032 canons/ASCENDANT/transcripts/sessions/2026-11-12/TX-ASC-20261112-032/shard-001_messages-0001-0004.md msg 0004 — "The simulated city dissolves."
+Kind: trial · Who: Umbra, a Valhal instructor (identities concealed from each other; abilities scaled to an agreed ceiling), plus a simulated assassin · Watching: Phill, Valdemar, Caleb, Artemis, Villy, Saelira, Aven, Jake, Valhal warriors
+Location: a simulated river city in Phill's facility training hall
+Outcome: Both objectives met. Umbra extracted the witness Elira Voss and the original order (CV-17-041) alive and unexposed, and took down the simulated assassin in under two seconds (alive, suicide capsule removed). The instructor disarmed the chapel device and delivered the original to the authenticated courier at the boundary, with 14 s left. In the debrief the participants evaluate their own choices; the Caleb-corrects-Umbra exchange was removed by owner ruling (`ALT-SYNC-20261112-116`).
+Tags: #umbra #valhal #simulation #objectives #assassin #negotiation
+Source: `TX-ASC-20261112-029` 0008 – `-032` 0004 (callbacks 215–216); owner additions `-029` 0009 (identity concealment) and `-030` 0003 (the assassin).

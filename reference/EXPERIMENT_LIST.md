@@ -179,5 +179,9 @@
 | EXP-ASC-0171 | Immersive soul-space replays of the proposals | demonstration | done | Phill; viewers Eve and Umbra, then Artemis | TX-ASC-20261112-004 #0005 |
 | EXP-ASC-0172 | "Pretty Great Planet": a decoy Vex Inc. HQ (proposal) | proposal | proposed | Phill, Eve | TX-ASC-20261112-002 #0027 |
 | EXP-ASC-0173 | Refining Phill's combat model by watching Valdemar fight without his strength | analysis and simulation | done; applied | Phill (2,048 threads, each about twice as fast; accelerated perception) | TX-ASC-20261112-015 #0007 |
+| EXP-ASC-0174 | "What is true": position drills with Caleb (touch the left shoulder) | training drill | done | Phill (attacker/teacher), Caleb (defender) | TX-ASC-20261112-024 #0003 |
+| EXP-ASC-0175 | Phill's Profession Legacy for Aven (proposal) | proposal | agreed in principle; deferred until Aven is old enough | Phill, Villy (Saelira to be consulted) | TX-ASC-20261112-027 #0003 |
+| EXP-ASC-0176 | Causal bypass with three blocks (a lesson for Aven) | demonstration | done | Phill; for Aven | TX-ASC-20261112-028 #0005 |
+| EXP-ASC-0177 | Spaghetti: Aven builds her own courier snake (planned) | child-led build project | planned (not started) | Aven (builder), Phill (teacher) | TX-ASC-20261112-027 #0013 |
 
-173 entries.
+177 entries.
