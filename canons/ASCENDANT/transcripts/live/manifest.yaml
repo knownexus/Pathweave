@@ -3,16 +3,16 @@
 schema: pathweave-live-capture-manifest/v2
 canon: ASCENDANT
 capture_root: canons/ASCENDANT/transcripts/live/captures
-next_sequence: 117
-total_captures: 80
-total_messages: 1323
+next_sequence: 118
+total_captures: 81
+total_messages: 1338
 last_capture:
-  id: CAP-ASC-20261111-000116
-  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261111-000116.md
-  sha256: c10383db562e6e1475be259eb16497235e2d4578ad3cc93d5e55cac53b5fbd8f
-  message_count: 20
+  id: CAP-ASC-20261112-000117
+  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261112-000117.md
+  sha256: 4368ebafbd89d24eb5ba3fa617b32c5a89df43e91cd68768795adb3e01d13936
+  message_count: 15
   overlap_with_previous: 0
 last_message:
   role: USER
-  starts: "Absolutely *i grin* Could you tell me more about your wife? How you met, who she was outside of being Mrs Viper? I want to know more about the woman that looked"
-  ends: "f being Mrs Viper? I want to know more about the woman that looked at the god that other gods fear and went \"yep, husband material\" because I think I'd like her"
+  starts: "[[yes, do the retcon of the Phill vs caleb fight. Keep the valdemar fight, because a win against a primordial who is more interested in teaching than actually w"
+  ends: "Phill vs caleb fight. Keep the valdemar fight, because a win against a primordial who is more interested in teaching than actually winning isn't beyond belief]]"
