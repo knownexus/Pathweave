@@ -559,4 +559,4 @@ Portrayal corrections the owner issued in play; the corrected version is control
 ## Villy's names — ALT-SYNC-20261112-119 (owner ruling in chat, 2026-11-12)
 - Address rule recorded in `01` (Villy section), `07a` and the Villy current sheet.
 - **Spelling:** the canonical spelling is **Vilastromoz** (owner and source). The misspelling "Vilastramoz" was corrected throughout ASCENDANT's authority, reference and mirror files. Transcripts, chapters, archives and callback chunks keep their original spelling as source evidence. ROOT is not touched.
-- "Step-father" in the owner's note is recorded as **Tonken, Saelira's father** (Villy's father-in-law). The owner can correct this if a different person was meant.
+- "Step-father" in the owner's note means **Tonken, Saelira's father** (Villy's father-in-law). **Confirmed by the owner.**

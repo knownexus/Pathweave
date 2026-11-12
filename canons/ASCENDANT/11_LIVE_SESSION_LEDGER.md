@@ -131,5 +131,5 @@ The exact bodies of `ALT-INDEX-20261111-014` through `ALT-SYNC-20261112-114` (CP
 ## ALT-SYNC-20261112-119 — Villy's names (owner ruling)
 **Status:** PARTIAL (merged; older items remain). **Source:** owner note in chat, 2026-11-12; no new transcript.
 - Gods and Primordials who know him say Vilastromoz; strangers say the Malefic Viper; Order members use deference; Jake, Phill and their circle say Villy; Saelira, Tonken and sometimes Phill say Vilas; Aven says Papa.
-- Spelling standardised to **Vilastromoz** in ASCENDANT's non-source files. "Step-father" is recorded as Tonken (father-in-law), pending owner confirmation.
+- Spelling standardised to **Vilastromoz** in ASCENDANT's non-source files. "Step-father" means Tonken (father-in-law), confirmed by the owner.
 **Targets:** `01`, `07a`, `08`, the Villy current sheet, and the spelling fix in `01`, `02`, `03`, `04`, `05`, `06`, `07b`, `09`, `10`, the character sheets and system profiles, and three reference files. Checkpoint `ALT-CP-20261112-050` retained; next checkpoint sequence `051`.
