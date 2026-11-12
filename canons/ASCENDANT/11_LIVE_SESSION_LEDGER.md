@@ -4,7 +4,7 @@
 
 **Legacy naming note:** this canon was named `ALT` before 2026-10-10. Historical checkpoint/sync/coverage IDs retain their original prefixes.
 
-**Ledger rotation note (latest):** exact active ledger after `ALT-SYNC-20261111-109` archived **verbatim** at `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261111-109.md` (Git blob `1ad8daf8f5d6e572866d1adf326a2562408596f9`). Previous rotation: `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261109-104.md` (Git blob `8b011612be72a719c7bcc494684f015f16fed628`). The live file retains current metadata, PENDING/PARTIAL items, unresolved coverage, and the latest checkpoint and sync.
+**Ledger rotation note (latest):** exact active ledger after `ALT-SYNC-20261112-115` archived **verbatim** at `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261112-115.md` (Git blob `1ab79db076a67e267a7d0b77dc71d76526e42b0f`). Previous rotations: `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261111-109.md` (Git blob `1ad8daf8f5d6e572866d1adf326a2562408596f9`), `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261109-104.md` (Git blob `8b011612be72a719c7bcc494684f015f16fed628`). The live file retains current metadata, PENDING/PARTIAL items, unresolved coverage, and the latest checkpoint and sync.
 
 ## Ledger Metadata
 - Branch ID: `ASCENDANT` (legacy ID: `ALT`)
@@ -18,6 +18,7 @@
 - Pending named coverage repairs: `ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVERAGE-REPAIR-20261007-002`, `ALT-COVERAGE-REPAIR-20261011-005`, `ALT-COVERAGE-REPAIR-20261018-010`, `ALT-COVERAGE-REPAIR-20261018-011`, `ALT-COVERAGE-REPAIR-20261018-012`, `ALT-COVERAGE-REPAIR-20261019-013`, `ALT-COVERAGE-REPAIR-20261019-014`, `ALT-COVERAGE-REPAIR-20261021-015`, `ALT-COVERAGE-REPAIR-20261022-016`.
 
 ## Durable prior boundary
+- **Verbatim ledger through ALT-SYNC-20261112-115:** `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261112-115.md` (Git blob `1ab79db076a67e267a7d0b77dc71d76526e42b0f`).
 - **Verbatim ledger through ALT-SYNC-20261111-109:** `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261111-109.md` (Git blob `1ad8daf8f5d6e572866d1adf326a2562408596f9`).
 - **Verbatim ledger through ALT-SYNC-20261109-104:** `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261109-104.md` (Git blob `8b011612be72a719c7bcc494684f015f16fed628`).
 - **Verbatim ledger through ALT-SYNC-20261109-102:** `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261109-102.md` (Git blob `4b5cf6afb71484eb80558adc96831a128c0b3362`). Earlier archives are linked in that exact record; do not reconstruct missing provenance.
@@ -89,86 +90,8 @@ The older pending coverage repairs `ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVE
 
 **Left PENDING:** as `ALT-SYNC-20261102-081`.
 
-## Rotated MERGED and safe-PARTIAL records (`ALT-SYNC-20261103-083` through `ALT-SYNC-20261111-108`)
-Archived verbatim: SYNC083–SYNC103 in `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261109-104.md` (Git blob `8b011612be72a719c7bcc494684f015f16fed628`); SYNC104–SYNC108 with `ALT-INDEX-20261109-009` to `ALT-INDEX-20261111-013` and CP042–CP045 in `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261111-109.md` (Git blob `1ad8daf8f5d6e572866d1adf326a2562408596f9`). Their safe facts are merged into canon. Their still-open items (`GAP-ASC-20261103-001`, older coverage repairs, CP031 provenance, the currentization bonus question, Jake's title) are carried in `ALT-SYNC-20261111-109` below.
-
-## ALT-INDEX-20261111-014 — The offer, the memorial stones, and Saelira and Aven in the soul space
-**Status:** MERGED by `ALT-SYNC-20261111-109`.
-**Sources:** `TX-ASC-20261111-005`–`-009` (callbacks 192–194). `-005` 0001–0035 = callback 191 (not re-indexed); `-005` 0003/0005/0008 are strays; some replies were lost in the export. No fights. Experiments `EXP-ASC-0159`–`0162`.
-- [family/lore] Saelira and Aven met; both chose to come; the rescue (Option 2) is pending; Villy knows how they died (private); Tonken is alive.
-- [mechanics] Causal tracing and weights; Options 1 and 2; temporary diversion; counterfactual precognition (collapse and save-state restore; on hold).
-- [memories] Owner-directed Mira scenes (burrowers, journals, two flowcharts, baking); Villy's irrigation story.
-- [plans] The cooking contest and hunt-and-cook outing; a Villy flowchart.
-
-## ALT-CP-20261111-046 — Phill's soul space: Saelira and Aven choose
-**Status:** MERGED by `ALT-SYNC-20261111-109`. Endpoint: `TX-ASC-20261111-009` msg 0013 (Saelira: "What irrigation system?").
-
-## ALT-SYNC-20261111-109 — "Branch · The talk"
-**Status:** PARTIAL (all safe known facts merged; older items remain).
-**Targets updated:** `00_CURRENT_STATE.md`, `01`, `03`, `04`, `05`, `07b`, `08`, `09`, `reference/Mira_Baking_Incidents_and_Domestic_Kitchen_Callbacks.md`, the Villy, Phill and Mira current sheets, callbacks `192`–`194`, repo `reference/EXPERIMENT_INDEX.md` (and the list), and `transcripts/packages.yaml` (`TX-ASC-20261111-005`–`-009` done).
-**Still open:** `GAP-ASC-20261103-001`, older coverage repairs, `ALT-CP-20261031-031` provenance, the currentization bonus question, Jake's title. Semantic-index backlog: zero.
-
-## ALT-INDEX-20261111-015 — The rescue of Saelira and Aven; Aven is a girl; the second botany lab
-**Status:** MERGED by `ALT-SYNC-20261111-110`.
-**Sources:** `TX-ASC-20261111-010`–`-029` (callbacks 195–197). Only `-010` 0001 overlaps. No fights. Experiments `EXP-ASC-0163`–`0166`.
-- [family/lore] Pain spared; both chose yes; Saelira and Aven alive in the present; Aven is a girl (she/her, 10), superseding they/them; Tonken not yet told.
-- [place] Second guest suite (the family's); second botany lab (Common to two Sacred).
-- [relationships] Uncle Phill; Saelira's research role; Eve met the family.
-- [rulings] Vex has two amber-brown eyes; Phill out-foxes Villy.
-
-## ALT-CP-20261111-047 — The family in their garden; Phill and Eve step out
-**Status:** MERGED by `ALT-SYNC-20261111-110`. Endpoint: `TX-ASC-20261111-029` msg 0010 (Eve asks for her boyfriend to herself).
-
-## ALT-SYNC-20261111-110 — "Branch · The talk" (225 msgs): the rescue
-**Status:** PARTIAL (all safe known facts merged; older items remain).
-**Targets updated:** `00_CURRENT_STATE.md`, `01` (including the Aven pronoun corrections), `03`, `04`, `05`, `07b`, `08`, `09`, the facility record, the Villy, Phill and Eve sheets, callbacks `195`–`197`, repo `reference/EXPERIMENT_INDEX.md` (and the list), and `transcripts/packages.yaml` (`TX-ASC-20261111-010`–`-029` done).
-**Still open:** `GAP-ASC-20261103-001`, older coverage repairs, `ALT-CP-20261031-031` provenance, the currentization bonus question, Jake's title. Semantic-index backlog: zero.
-
-## ALT-INDEX-20261111-016 — Owner-appended tail: back to Jake's lab
-**Status:** MERGED by `ALT-SYNC-20261111-111`.
-**Source:** `TX-ASC-20261111-030` msgs 0001–0002 (callback 198), pasted by the owner in chat to be appended after `TX-ASC-20261111-029` 0010. No fight or experiment. The full 300:1 dilation is restored; Jake isn't told yet.
-
-## ALT-SYNC-20261111-111 — Owner-appended tail
-**Status:** PARTIAL (all safe known facts merged; older items remain). **Targets:** `00_CURRENT_STATE.md` (endpoint and resume instruction), `04`, `05`, the facility record, callback `198`, and `transcripts/packages.yaml` (`TX-ASC-20261111-030` done). Checkpoint `ALT-CP-20261111-047` retained; next checkpoint sequence `048`.
-**Still open:** as `ALT-SYNC-20261111-110`. Semantic-index backlog: zero.
-
-## ALT-INDEX-20261111-017 — Telling Jake; Uncle Jake
-**Status:** MERGED by `ALT-SYNC-20261111-112`.
-**Source:** `TX-ASC-20261111-031` msgs 0001–0012 (callback 199); continues `-030` 0002; no overlap; no fight or experiment.
-- [knowledge] Jake now knows of the rescue (via Phill and Eve).
-- [relationship] Aven has adopted Jake as Uncle Jake; he accepts.
-
-## ALT-SYNC-20261111-112 — Telling Jake
-**Status:** PARTIAL (all safe known facts merged; older items remain). **Targets:** `00_CURRENT_STATE.md` (endpoint and resume instruction), `03`, `04`, `05`, the Jake Thayne current sheet, callback `199`, and `transcripts/packages.yaml` (`TX-ASC-20261111-031` done). Checkpoint `ALT-CP-20261111-047` retained; next checkpoint sequence `048`.
-**Still open:** as `ALT-SYNC-20261111-110`. Semantic-index backlog: zero.
-
-## ALT-INDEX-20261112-018 — "They're back" (390 msgs): Umbra and Artemis told; the Court wager; the Technique Tournament
-**Status:** MERGED by `ALT-SYNC-20261112-113`.
-**Source:** `TX-ASC-20261112-001`–`-020` (owner export 2026-11-12T03:02Z; callbacks 200–208). Continues from `TX-ASC-20261111-031` 0012; **no overlap** (only generic `[[start]]`/`((continue))`/image matches). Owner OOC at `-001` 0006 (complaint about pace and accuracy; reply regenerated) recorded as a note only. Owner rulings: enrolled trainees confirmed (`-008` 0010); "[[Jake is still peak C-grade]]" (`-012` 0001); corridor-ward spec (`-010` 0011); lotus exceeds Umbra's control (`-007` 0005).
-- [knowledge] Umbra told of the rescue and that the family is in the facility; Artemis told of the engagement only. Only Jake, Umbra and Eve know the family is back.
-- [relationship] Umbra proposed back; wedding to be planned together.
-- [world] Formal Phill–Court security wager (deadline the wedding; Artemis adjudicates) — `EXP-ASC-0167`; Umbra's attempt failed — `EXP-ASC-0168`.
-- [mechanics] Corridor wards — `EXP-ASC-0169`; umbral lotus — `EXP-ASC-0170`; immersive replays — `EXP-ASC-0171`; Pretty Great Planet (proposal) — `EXP-ASC-0172`; combat-model refinement — `EXP-ASC-0173`.
-- [combat] `FIGHT-ASC-0194`–`0202` (ward spars, Valhal warm-ups, tournament QF1–4, SF1; SF2 in progress).
-
-## ALT-CP-20261112-048 — Technique Tournament SF2: Phill vs Umbra in progress
-**Status:** MERGED by `ALT-SYNC-20261112-113`. Endpoint: `TX-ASC-20261112-020` msg 0008 (Umbra steps into range: "Let's see whether I can assassinate a few of your options, shall we, sweetheart?"). Facility training hall, 300:1, hall wards on all but Saelira and Aven. Caleb awaits the final.
-
-## ALT-SYNC-20261112-113 — "They're back"
-**Status:** PARTIAL (all safe known facts merged; older items remain). **Targets:** `00_CURRENT_STATE.md` (checkpoint, endpoint, resume instruction), `03`, `04`, `05`, `07b`, the facility record, `court_of_shadows/05_Phills_Role_at_the_Court.md`, the Umbra, Jake Thayne, Caleb, Valdemar, Villy, Artemis, Mira and Phill current sheets, callbacks `200`–`208`, repo `reference/EXPERIMENT_INDEX.md` (`EXP-ASC-0167`–`0173`) and `reference/FIGHT_INDEX.md` (`FIGHT-ASC-0194`–`0202`) with their lists, and `transcripts/packages.yaml` (`TX-ASC-20261112-001`–`-020` done). New checkpoint `ALT-CP-20261112-048`; next checkpoint sequence `049`.
-**Still open:** as `ALT-SYNC-20261111-110`. Semantic-index backlog: zero.
-
-## ALT-INDEX-20261112-019 — SF2 ends; the final begins
-**Status:** MERGED by `ALT-SYNC-20261112-114`.
-**Source:** `TX-ASC-20261112-021` msgs 0001–0006 (callback 209; owner export 03:15Z added on request); continues `-020` 0008; no overlap.
-- [combat] `FIGHT-ASC-0202` completed: Phill beats Umbra (the push). The final, Phill vs Caleb, begins.
-
-## ALT-CP-20261112-049 — The Technique Tournament final about to begin
-**Status:** MERGED by `ALT-SYNC-20261112-114`. Endpoint: `TX-ASC-20261112-021` msg 0006 (Artemis: "Gentlemen. Whenever you're ready.").
-
-## ALT-SYNC-20261112-114 — SF2 and the final's start
-**Status:** PARTIAL (all safe known facts merged; older items remain). **Targets:** `00_CURRENT_STATE.md`, `04`, `05`, the Umbra, Caleb and Phill current sheets, callback `209`, repo `reference/FIGHT_INDEX.md` (`FIGHT-ASC-0202` completed) and its list, and `transcripts/packages.yaml` (`TX-ASC-20261112-021` done). New checkpoint `ALT-CP-20261112-049`; next checkpoint sequence `050`.
-**Still open:** as `ALT-SYNC-20261111-110`. Semantic-index backlog: zero.
+## Rotated MERGED and safe-PARTIAL records (`ALT-SYNC-20261103-083` through `ALT-SYNC-20261112-114`)
+The exact bodies of `ALT-INDEX-20261111-014` through `ALT-SYNC-20261112-114` (CP046–CP049; callbacks 192–209) are preserved verbatim in `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261112-115.md` (Git blob `1ab79db076a67e267a7d0b77dc71d76526e42b0f`); earlier rotated records are in the archives it links. All were MERGED or PARTIAL with every safe fact merged; their open items carry forward in `05`/`09`.
 
 ## ALT-INDEX-20261112-020 — CAP 117 and "Resume Pathweave Roleplay": the final retcon, the family meets Mira, Aven's apprenticeship, the Lantern District
 **Status:** MERGED by `ALT-SYNC-20261112-115`.
