@@ -68,3 +68,6 @@ High Elf, C-grade. Duskleaf's Chosen and principal disciple — the deity/patron
 - Meira already knows Flutter is Jake's VEX-collar butterfly form and has called Flutter **"an icon."**  
 - She has not yet physically seen Jake while he is transformed into Flutter. Any such encounter remains future and unscheduled.  
 .  
+
+## Vex icon (owner request in chat, 2026-11-12, `ALT-SYNC-20261112-118`)
+Established Vex icon: **🍂** (`> 🍂 **Meira:** text`).

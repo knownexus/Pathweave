@@ -44,3 +44,6 @@
 
 ## Portrayal
 Precise, methodical, skeptical without being reflexively oppositional; dry humor rather than customer-service stiffness. He values definitions, evidence, process and explicit authority boundaries.
+
+## Vex icon (owner request in chat, 2026-11-12, `ALT-SYNC-20261112-118`)
+Established Vex icon: **⏳** (`> ⏳ **Aeon:** text`).

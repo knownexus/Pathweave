@@ -11,7 +11,7 @@
 - Parent fork: ROOT (legacy `MAIN`) at `CP-20261002-004 / SYNC-20261002-003`
 - Last checkpoint ID: `ALT-CP-20261112-050`
 - Last successful **complete** safe-canon sync ID: `ALT-SYNC-20261022-033`
-- Latest sync attempt: `ALT-SYNC-20261112-117` (`PARTIAL — owner clarification of Umbra's ethics; older provenance/coverage remain unresolved`)
+- Latest sync attempt: `ALT-SYNC-20261112-118` (`PARTIAL — owner-requested Vex icons; older provenance/coverage remain unresolved`)
 - Next checkpoint sequence: `051`
 - Pending/PARTIAL ASCENDANT checkpoints: `1` (`ALT-CP-20261031-031`)
 - Pending named coverage-repair items tracked here: `10`
@@ -122,3 +122,8 @@ The exact bodies of `ALT-INDEX-20261111-014` through `ALT-SYNC-20261112-114` (CP
 **Status:** PARTIAL (clarification merged; older items remain). **Source:** owner note in chat (2026-11-12) refining `ALT-SYNC-20261112-116`; no new transcript.
 - Umbra is not callous or needlessly cruel and values life. If she can save people and complete her mission, she likely will. She doesn't go around doing "good deeds" unless her relationship with Phill influences or changes that.
 **Targets:** `00_CURRENT_STATE.md`, `03`, `08`, the Umbra current sheet, callback `216`. Checkpoint `ALT-CP-20261112-050` retained; next checkpoint sequence `051`.
+
+## ALT-SYNC-20261112-118 — Vex icons for frequent characters
+**Status:** PARTIAL (merged; older items remain). **Source:** owner request in chat, 2026-11-12, `ALT-SYNC-20261112-118`; no new transcript.
+- Umbra 🌑 added to the established list; new icons: Eve 🏰, Minaga 🎲, Caleb ⚖️, Aeon ⏳, Meira 🍂. Artemis stays 🐺.
+**Targets:** `07`, `08`, `character_sheets/00_Character_Sheets_INDEX.md`, the Umbra, Eve, Minaga, Caleb, Aeon and Meira sheets. Checkpoint `ALT-CP-20261112-050` retained; next checkpoint sequence `051`.

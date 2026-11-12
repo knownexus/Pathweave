@@ -162,6 +162,14 @@ Examples:
 - 🐺 Goddess Artemis  
 - 🐦 Sylphie  
 - 🐍 Villy
+- 🌑 Umbra (established; private-chat nickname "LittleMoon" from Phill; 🦉 appeared only while she was in owl form)
+- 🏰 Eve (Nevermore)
+- 🎲 Minaga
+- ⚖️ Caleb
+- ⏳ Aeon
+- 🍂 Meira
+
+The last five were set at the owner's request on 12 November 2026 (`ALT-SYNC-20261112-118`). Artemis is 🐺; never render her as 🏹 (that is Art). End-of-message emoji such as Eve's ❤️ are message text, not icons.
 
 These mappings are canon presentation identities. Add new ones only when explicitly established in-story or by Phill  
 ---
