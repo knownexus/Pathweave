@@ -538,3 +538,10 @@ Portrayal corrections the owner issued in play; the corrected version is control
 - **Owner-delegated content accepted:** the plant list in the second botany lab (`-028` 0003); the pancake lesson (`-023` 0001); the answer to Saelira's question about exploring.
 - **Overlap:** only `-010` 0001 repeats indexed material.
 - **Circumstances of the deaths:** only Villy's private account (callback 195). No attacker or cause is established.
+
+## Rulings — (ALT-SYNC-20261112-115; sources `TX-ASC-20261112-022` (CAP 000117) and `-023`–`-032` ("Resume Pathweave Roleplay", 138 msgs), callbacks 210–216)
+- **Tournament final retcon (owner, `-022` 0015):** the CAP 117 Phill–Caleb final and its aftermath (`-022`/`-023` 0009–0012) are **superseded**; the canon final is `-023` 0016 (Phill wins in seconds). **Caleb's SF1 win over Valdemar stands**: Valdemar was teaching, not trying to win, and confirmed Caleb earned the throw.
+- **Bloodline (owner OOC, `-022` 0005):** don't dismiss Phill's Bloodline; it answered under the wards.
+- **Re-grounding (owner OOC, `-028` 0015):** Umbra and Caleb had drifted deferential in `-027`/`-028`; that is characterisation drift, not canon. Umbra is Phill's equal and one of his teachers; Caleb is an independent, analytical expert.
+- **Aven pronouns:** the export uses they/them for Aven through `-028`; assistant drift, corrected at `-028` 0016. She is a girl, she/her, 10.
+- **Baking step-by-step canon (owner ruling in chat, 2026-11-12):** the compilation footage (`-026` 0002) is canon for the flour disasters and the other incidents; it supersedes the old "aftermath only / don't invent the step-by-step" guard. Detail in `reference/Mira_Baking_Incidents_and_Domestic_Kitchen_Callbacks.md`.

@@ -201,3 +201,6 @@ Umbra and Novi completed the facility exercise successfully; simulation injuries
 
 ## 12 November — (ALT-SYNC-20261112-114; source `TX-ASC-20261112-021` (owner export "They're back" 03:15Z, 6 msgs), callback 209)
 - **Lost SF2 to Phill** (pushed over after exploiting the deflection she expected): "Infuriatingly simple, but clever." Proud of him; intends to improve the technique; calls Caleb "Your Majesty".
+
+## 12 November — (ALT-SYNC-20261112-115; sources `TX-ASC-20261112-022` (CAP 000117) and `-023`–`-032` ("Resume Pathweave Roleplay", 138 msgs), callbacks 210–216)
+- **Owner re-ground:** Phill's equal and one of his teachers; composed, competitive, opinionated. Won the Lantern District objective simulation alongside a Valhal instructor (witness and evidence extracted; assassin taken alive), and owned her mistake (concealment instead of an active defender).

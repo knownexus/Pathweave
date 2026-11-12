@@ -9,10 +9,10 @@
 ## Ledger Metadata
 - Branch ID: `ASCENDANT` (legacy ID: `ALT`)
 - Parent fork: ROOT (legacy `MAIN`) at `CP-20261002-004 / SYNC-20261002-003`
-- Last checkpoint ID: `ALT-CP-20261112-049`
+- Last checkpoint ID: `ALT-CP-20261112-050`
 - Last successful **complete** safe-canon sync ID: `ALT-SYNC-20261022-033`
-- Latest sync attempt: `ALT-SYNC-20261112-114` (`PARTIAL — TX-ASC-20261112-021` indexed; older provenance/coverage remain unresolved`)
-- Next checkpoint sequence: `050`
+- Latest sync attempt: `ALT-SYNC-20261112-115` (`PARTIAL — TX-ASC-20261112-022`–`-032` indexed; older provenance/coverage remain unresolved`)
+- Next checkpoint sequence: `051`
 - Pending/PARTIAL ASCENDANT checkpoints: `1` (`ALT-CP-20261031-031`)
 - Pending named coverage-repair items tracked here: `10`
 - Pending named coverage repairs: `ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVERAGE-REPAIR-20261007-002`, `ALT-COVERAGE-REPAIR-20261011-005`, `ALT-COVERAGE-REPAIR-20261018-010`, `ALT-COVERAGE-REPAIR-20261018-011`, `ALT-COVERAGE-REPAIR-20261018-012`, `ALT-COVERAGE-REPAIR-20261019-013`, `ALT-COVERAGE-REPAIR-20261019-014`, `ALT-COVERAGE-REPAIR-20261021-015`, `ALT-COVERAGE-REPAIR-20261022-016`.
@@ -169,3 +169,21 @@ Archived verbatim: SYNC083–SYNC103 in `ledger_archive/11_LIVE_SESSION_LEDGER_T
 ## ALT-SYNC-20261112-114 — SF2 and the final's start
 **Status:** PARTIAL (all safe known facts merged; older items remain). **Targets:** `00_CURRENT_STATE.md`, `04`, `05`, the Umbra, Caleb and Phill current sheets, callback `209`, repo `reference/FIGHT_INDEX.md` (`FIGHT-ASC-0202` completed) and its list, and `transcripts/packages.yaml` (`TX-ASC-20261112-021` done). New checkpoint `ALT-CP-20261112-049`; next checkpoint sequence `050`.
 **Still open:** as `ALT-SYNC-20261111-110`. Semantic-index backlog: zero.
+
+## ALT-INDEX-20261112-020 — CAP 117 and "Resume Pathweave Roleplay": the final retcon, the family meets Mira, Aven's apprenticeship, the Lantern District
+**Status:** MERGED by `ALT-SYNC-20261112-115`.
+**Source:** `TX-ASC-20261112-022` (CAP 000117, 15 msgs) and `TX-ASC-20261112-023`–`-032` (owner export 18:47Z, 138 msgs; callbacks 210–216). **Overlap:** export msgs 0002–0015 = CAP 117 msgs 0002–0015 (exact); indexed once via the capture. Export msg 0016 onward is new.
+- [retcon] Final Phill vs Caleb replaced (owner ruling `-022` 0015); Caleb > Valdemar kept.
+- [owner OOC] Bloodline (`-022` 0005); re-grounding of Umbra and Caleb (`-028` 0015); Aven she/her drift corrected.
+- [owner ruling, chat] Baking compilation step by step is canon (supersedes the old guard).
+- [relationship] Mira meets Saelira and Aven; Aven becomes Phill's apprentice.
+- [mechanics] Bloodline unsuppressed under wards; facility training systems — 07b.
+- [index] `EXP-ASC-0174`–`0177`; `FIGHT-ASC-0203`–`0204`.
+- [open question] Mira's "never told me" about the sourdough vs `TX-ASC-20261018-004` (`09`).
+
+## ALT-CP-20261112-050 — Lantern District debrief
+**Status:** MERGED by `ALT-SYNC-20261112-115`. Endpoint: `TX-ASC-20261112-032` msg 0004 (Valdemar asks where each came closest to losing). Phill is tournament champion.
+
+## ALT-SYNC-20261112-115 — CAP 117 and "Resume Pathweave Roleplay"
+**Status:** PARTIAL (all safe known facts merged; older items remain). **Targets:** `00_CURRENT_STATE.md`, `03`, `04`, `05`, `07b`, `08`, `09`, the facility record, `reference/Mira_Baking_Incidents_and_Domestic_Kitchen_Callbacks.md`, the Caleb, Umbra, Villy, Mira and Phill current sheets, callbacks `210`–`216`, repo `reference/EXPERIMENT_INDEX.md` (`EXP-ASC-0174`–`0177`) and `reference/FIGHT_INDEX.md` (`FIGHT-ASC-0203`–`0204`) with their lists, and `transcripts/packages.yaml` (`TX-ASC-20261112-022`–`-032` done). New checkpoint `ALT-CP-20261112-050`; next checkpoint sequence `051`.
+**Still open:** as `ALT-SYNC-20261111-110`, plus the sourdough-disclosure question. Semantic-index backlog: zero.

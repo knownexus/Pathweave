@@ -208,5 +208,7 @@
 | FIGHT-ASC-0200 | Technique Tournament QF4: Phill vs. Jake Thayne | spar | Phill, Jake Thayne (both warded) | TX-ASC-20261112-018 #0002 |
 | FIGHT-ASC-0201 | Technique Tournament SF1: Caleb vs. Valdemar | spar | Caleb Thayne, Valdemar (both warded) | TX-ASC-20261112-019 #0002 |
 | FIGHT-ASC-0202 | Technique Tournament SF2: Phill vs. Umbra | spar | Phill (in Umbra's own stance, adapted), Umbra (both warded) | TX-ASC-20261112-020 #0006 |
+| FIGHT-ASC-0203 | Technique Tournament final: Phill vs. Caleb (retconned) | spar | Phill (Bloodline pulse, [Sovereign of the Hunt]; all 2,048 threads), Caleb Thayne (both warded) | TX-ASC-20261112-022 #0004 |
+| FIGHT-ASC-0204 | Lantern District simulation: Umbra vs. a Valhal instructor (concealed objectives) | trial | Umbra, a Valhal instructor (identities concealed from each other; abilities scaled to an agreed ceiling), plus a simulated assassin | TX-ASC-20261112-029 #0008 |
 
-202 fights.
+204 fights.

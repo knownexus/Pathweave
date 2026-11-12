@@ -201,3 +201,8 @@ Apply the current Character Bible and Relationship Map identity/relationship loc
 
 ## 12 November — (ALT-SYNC-20261112-114; source `TX-ASC-20261112-021` (owner export "They're back" 03:15Z, 6 msgs), callback 209)
 - Beat Umbra in SF2 with a simple step-behind push after training her to expect deflections; in the final vs Caleb.
+
+## 12 November — (ALT-SYNC-20261112-115; sources `TX-ASC-20261112-022` (CAP 000117) and `-023`–`-032` ("Resume Pathweave Roleplay", 138 msgs), callbacks 210–216)
+- **Won the Technique Tournament** (final vs Caleb in seconds: Bloodline pulse, all threads, zero-waste "what is true" action; owner retcon). Taught Caleb positional reading.
+- **Aven's teacher** ("my little apprentice"): courier-snake kit and journal; causality lesson; may one day offer her his Profession Legacy on Villy's conditions.
+- Designed the Lantern District simulation.

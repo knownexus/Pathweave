@@ -2,12 +2,12 @@
 
 **BRANCH GUARD:** ASCENDANT persistent canon only. Never use this state to update ROOT.
 
-**Current checkpoint:** ALT-CP-20261112-049 — the Technique Tournament final, Phill vs Caleb, about to begin
-**Latest sync attempt:** `ALT-SYNC-20261112-114` — PARTIAL (owner export `TX-ASC-20261112-021` indexed; older coverage/provenance remain PENDING).
+**Current checkpoint:** ALT-CP-20261112-050 — Lantern District debrief in the facility training hall; Valdemar asks Umbra and the instructor where they came closest to losing
+**Latest sync attempt:** `ALT-SYNC-20261112-115` — PARTIAL (CAP 000117 and owner export "Resume Pathweave Roleplay" `TX-ASC-20261112-022`–`-032` indexed; older coverage/provenance remain PENDING).
 **Last complete safe-canon sync:** `ALT-SYNC-20261022-033`  
-**Saved endpoint:** `TX-ASC-20261112-021` msg 0006, **Phill's facility training hall** (300:1; hall wards on everyone except Saelira and Aven, who are protected). **Phill beat Umbra in SF2** (he stopped deflecting and pushed her over: "...You pushed me"). **The final, Phill vs Caleb, is about to begin**; Caleb is relaxed ("Accept that this is happening"), and Umbra calls him "Your Majesty". **Exact last line (Artemis):** "Gentlemen. Whenever you're ready." The next turn is Phill's.
-**Scene status:** paused at the latest indexed evidence. New checkpoint `ALT-CP-20261112-049` at the endpoint.
-**Transcript source:** owner exports "They're back" `TX-ASC-20261112-001`–`-020` (03:02Z, 390 msgs; callbacks 200–208) and `TX-ASC-20261112-021` (03:15Z, 6 msgs; callback 209; no overlap). Earlier: "Branch · The talk" `TX-ASC-20261111-010`–`-031` (callbacks 195–199). **Aven is a girl (she/her, 10).**
+**Saved endpoint:** `TX-ASC-20261112-032` msg 0004, **Phill's facility training hall** (300:1). **Phill won the Technique Tournament** (final vs Caleb, retconned: over in seconds). Umbra and a Valhal instructor have just finished the **Lantern District** objective simulation (both objectives met). **Exact last line (Valdemar):** "Tell me the point where you came closest to losing… where you nearly made a decision that would have cost you your objective." Neither has answered. The next turn is Phill's.
+**Scene status:** paused at the latest indexed evidence. New checkpoint `ALT-CP-20261112-050` at the endpoint.
+**Transcript source:** CAP 000117 `TX-ASC-20261112-022` (callback 210) and owner export "Resume Pathweave Roleplay" (18:47Z, 138 msgs) `TX-ASC-20261112-023`–`-032` (callbacks 211–216; its msgs 0002–0015 repeat CAP 117). Earlier: "They're back" `-001`–`-021` (callbacks 200–209). **Aven is a girl (she/her, 10).**
 **Rotation note:** the exact CP033 state is in `state_archive/00_CURRENT_STATE_THROUGH_ALT-CP-20261102-033.md`.
 
 ## Names — read before writing any Academy scene
@@ -78,17 +78,17 @@ All 1 Nov B-grade facts (Human (B) 350, Adaptive/Curious Spirit of Man, [Evoluti
 - Semantic-index backlog: **zero** as of `ALT-SYNC-20261104-089` (all packages through `TX-ASC-20261104-005` are `semantic_index: done`).
 - Chunk numbers `135`–`137` are used twice in `reference/transcript_callback_index/` (parallel indexing sessions); both sets are valid.
 
-## Resume instruction — ALT-SYNC-20261112-114
+## Resume instruction — ALT-SYNC-20261112-115
 
-**Location:** Phill's private facility, **training hall** (300:1). Private: real names. The hall's suppression wards apply to all competitors and the Valhal delegation (pre-System strength and speed; no skills, mana or Authority; durability and experience intact); **Saelira and Aven are exempt and protected**, seated away from the crowd.
+**Location:** Phill's private facility, **training hall** (300:1). Private: real names. Training systems available: healing (anything short of an instant kill), lethal-prevention wards, output/physical/sense restriction, arena containment, concealed objectives and simulated environments; spectators protected.
 
-**Present:** Phill, Umbra, Jake Thayne, Caleb, Artemis (referee), Mira, Villy, **Valdemar** with four Valhal warriors (two instructors and students), **Saelira and Aven** (spectating). Eve is not on page in the hall.
+**Present:** Phill, Umbra, Jake Thayne, Caleb, Artemis, Mira, Villy (with **Noodle** round his shoulders), **Saelira and Aven**, Valdemar and his four Valhal warriors (two instructors, two students).
 
 **State:**
-- **Tournament** (callbacks 208–209): Valdemar beat Artemis; Caleb beat Mira; Umbra beat Villy; Phill beat Jake; **Caleb beat Valdemar** (SF1); **Phill beat Umbra** (SF2, the push). **The final, Phill vs Caleb, is about to start**; Artemis referees. Running joke: Caleb as the "new Valdemar" / "Your Majesty" (he doesn't want the job).
-- **Court security wager** (callback 204, `EXP-ASC-0167`): open until **the wedding**; Artemis adjudicates; Umbra's single attempt failed. Captured operatives auto-return to a cleared HQ courtyard point with a "Return to Sender" label.
-- **Knowledge:** only **Jake, Umbra and Eve** know Saelira and Aven are back (plus Phill and Villy). The others have seen them arrive with Villy; Aven calls him "Papa"; Valdemar may know they are his wife and daughter; **the circumstances of their return stay private.** No introductions on page yet; Mira has not met them. **Artemis does not know** (Phill told her only to ask Villy what he's been up to).
-- Umbra has the umbral lotus that plays their waltz; Phill keeps proposing until she arranges the wedding. Artemis knows of the engagement and may visit the second botany lab by Chosen-bond request.
-- The Saelira/Aven state from callbacks 195–199 stands (alive, second guest suite, Saelira's research role, Uncle Phill / Uncle Jake; Tonken not yet told).
+- **Tournament over: Phill is champion** (final vs Caleb, `FIGHT-ASC-0203`; the CAP 117 version is superseded). **Caleb > Valdemar stands** (Valdemar was teaching). Phill's state in the final: Bloodline pulse ([Sovereign of the Hunt]), all 2,048 threads, zero-waste action on "what is true".
+- **Mira has met Saelira and Aven** as Villy's wife and daughter (she didn't press for an explanation). Saelira and Mira have bonded ("a support group"); they're revising their charts together. **The circumstances of the return are still known only to Jake, Umbra and Eve** (plus Phill and Villy).
+- **Aven is Phill's apprentice.** She has a courier-snake parts kit and his design journal and will build **Spaghetti** with him; Phill will show her "our workshop" later. Legacy: Phill may one day offer her [Legacy of the Crafter of Unbound Worth], on Villy's conditions (`EXP-ASC-0175`). Villy will tell Saelira tonight.
+- **Portrayal (owner OOC, `-028` 0015):** Umbra and Caleb are independent experts and Phill's equals, not deferential students; Umbra is one of Phill's teachers.
+- **Exercises:** Umbra vs the instructor (Lantern District) is done; **Caleb vs a young Valhal warrior** (objective retrieval, warrior given a modest physical advantage, abilities on) is still to run. The Court wager stands (deadline: the wedding).
 
-**Exact endpoint** `TX-ASC-20261112-021` msg 0006 (Artemis, refereeing the final): "Gentlemen. Whenever you're ready." Umbra is back on the sidelines. The next turn is Phill's. No recap or advancement until RP resumes.
+**Exact endpoint** `TX-ASC-20261112-032` msg 0004 (Valdemar, after the Lantern District simulation): "Tell me the point where you came closest to losing. Not the closest you came to dying. The point where you nearly made a decision that would have cost you your objective." The next turn is Phill's. No recap or advancement until RP resumes.
