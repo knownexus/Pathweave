@@ -11,7 +11,7 @@
 - Parent fork: ROOT (legacy `MAIN`) at `CP-20261002-004 / SYNC-20261002-003`
 - Last checkpoint ID: `ALT-CP-20261112-050`
 - Last successful **complete** safe-canon sync ID: `ALT-SYNC-20261022-033`
-- Latest sync attempt: `ALT-SYNC-20261112-116` (`PARTIAL — owner corrections to the SYNC115 material; older provenance/coverage remain unresolved`)
+- Latest sync attempt: `ALT-SYNC-20261112-117` (`PARTIAL — owner clarification of Umbra's ethics; older provenance/coverage remain unresolved`)
 - Next checkpoint sequence: `051`
 - Pending/PARTIAL ASCENDANT checkpoints: `1` (`ALT-CP-20261031-031`)
 - Pending named coverage-repair items tracked here: `10`
@@ -117,3 +117,8 @@ The exact bodies of `ALT-INDEX-20261111-014` through `ALT-SYNC-20261112-114` (CP
 - Not canon: Artemis's "not the sort to abandon people" line and Caleb's "established principles" line; Umbra's ethics are professional, not heroic; Phill loves her knowing what she is.
 - Next-scene direction: Umbra and the instructor lead their own evaluation.
 **Targets:** `00_CURRENT_STATE.md`, `03`, `08`, the Umbra and Caleb current sheets, callback `216`, and repo `reference/FIGHT_INDEX.md` (`FIGHT-ASC-0204`) and its list. Checkpoint `ALT-CP-20261112-050` retained; next checkpoint sequence `051`.
+
+## ALT-SYNC-20261112-117 — Owner clarification: Umbra's ethics
+**Status:** PARTIAL (clarification merged; older items remain). **Source:** owner note in chat (2026-11-12) refining `ALT-SYNC-20261112-116`; no new transcript.
+- Umbra is not callous or needlessly cruel and values life. If she can save people and complete her mission, she likely will. She doesn't go around doing "good deeds" unless her relationship with Phill influences or changes that.
+**Targets:** `00_CURRENT_STATE.md`, `03`, `08`, the Umbra current sheet, callback `216`. Checkpoint `ALT-CP-20261112-050` retained; next checkpoint sequence `051`.
