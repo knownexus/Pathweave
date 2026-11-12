@@ -1799,11 +1799,13 @@ Sources: `TX-ASC-20261108-001`–`-006` (owner export, 551 msgs; callbacks 163�
   - **Family names:** calls Phill **"Uncle Phill"**; "Uncle Jake" is pending Jake's view; Sylphie is her cousin.
   - **Plans and contacts:** wants to meet Art, Jake, Sylphie and the Coalition. Has met Eve. Villy will introduce her to the Wyrmgod.
   - Knows the Umbral Lotus exists (Eve showed her), but **not Filo**.
+  - **Vex icon:** **⚙️** (owner request, `ALT-SYNC-20261112-118`). No Vex account is on page yet; use it once she has one.
 - **Saelira** — alive in the present.
   - **Character:** a botanist ("Nature doesn't particularly care what we consider natural"). She wants her own career, her own choice of where to work, and the right to tell Villy, and Phill, when they're wrong.
   - **Work:** has accepted Phill's independent research position (callback 197). Knows about Filo; promised confidentiality.
   - **Family:** wants to see her father Tonken when she's ready; wants to meet Mira and Art.
   - Is keeping her death memories for now (she remembers Villy holding her hand).
+  - **Vex icon:** **🪴** (owner request, `ALT-SYNC-20261112-118`). No Vex account is on page yet; use it once she has one.
 - **Villy:** reunited with his family, and happier than Eve has ever seen him. Learning not to hover or arrange their lives ("I'm doing it again"). Eats breakfast now, on Aven's rule. Declined Phill's offer to fade his grief memories.
   - **Forms:** as a fox, near-black with an emerald sheen, a pale throat marking and green eyes (consistent with his Coalition fox form); as a snake, small, green with black markings.
   - **Fox wrestling:** loses to Phill (owner: Villy underestimates how much time Phill has spent as a fox).

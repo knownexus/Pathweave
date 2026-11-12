@@ -125,5 +125,5 @@ The exact bodies of `ALT-INDEX-20261111-014` through `ALT-SYNC-20261112-114` (CP
 
 ## ALT-SYNC-20261112-118 — Vex icons for frequent characters
 **Status:** PARTIAL (merged; older items remain). **Source:** owner request in chat, 2026-11-12, `ALT-SYNC-20261112-118`; no new transcript.
-- Umbra 🌑 added to the established list; new icons: Eve 🏰, Minaga 🎲, Caleb ⚖️, Aeon ⏳, Meira 🍂, Wyrmgod 🐉, Morenaga 🪙, Arnold 🔬, Tessa 🎱, Valdemar 🪓, Novi 🌒 (owner: both have Vex). Artemis stays 🐺.
+- Umbra 🌑 added to the established list; new icons: Eve 🏰, Minaga 🎲, Caleb ⚖️, Aeon ⏳, Meira 🍂, Wyrmgod 🐉, Morenaga 🪙, Arnold 🔬, Tessa 🎱, Valdemar 🪓, Novi 🌒 (owner: both have Vex); Saelira 🪴 and Aven ⚙️ reserved until they have Vex. Artemis stays 🐺.
 **Targets:** `01` (Novi), `07`, `08`, `character_sheets/00_Character_Sheets_INDEX.md`, the Umbra, Eve, Minaga, Caleb, Aeon, Meira, Wyrmgod, Morenaga, Arnold, Tessa and Valdemar sheets (Novi has no dedicated sheet). Checkpoint `ALT-CP-20261112-050` retained; next checkpoint sequence `051`.
