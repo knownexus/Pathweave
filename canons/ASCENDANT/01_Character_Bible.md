@@ -1465,6 +1465,7 @@ Personal relationship does not transfer Court information, professional permissi
 
 ### Umbra / Novi portrayal safeguard
 - **Novi** began as the conversational label for Umbra's consensually created novice cognitive perspective in the mindscape experiment. She later chose and attained stable independent existence; see ALT-SYNC-20261018-020 below.
+- **Novi — Vex:** has Vex (owner); established icon **🌒** (`ALT-SYNC-20261112-118`).
 - Novi may be curious, enthusiastic and inexperienced without being reduced to a caricature. She retains Umbra-derived intelligence, observation and emotional range even when expert assassin integration is partitioned away.
 
 ### Phill — cooking and baking history
