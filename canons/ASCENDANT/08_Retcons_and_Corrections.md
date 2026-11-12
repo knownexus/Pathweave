@@ -553,5 +553,5 @@ Portrayal corrections the owner issued in play; the corrected version is control
 
 ## Vex icons — ALT-SYNC-20261112-118 (owner request in chat, 2026-11-12, `ALT-SYNC-20261112-118`)
 - **Umbra 🌑** was already established (the play error was "fixed to 🌑"); it is now added to the `07` list. 🦉 was used only while she was in owl form.
-- **New icons:** Eve 🏰, Minaga 🎲, Caleb ⚖️, Aeon ⏳, Meira 🍂. This supersedes the "no established Minaga icon" lines.
+- **New icons:** Eve 🏰, Minaga 🎲, Caleb ⚖️, Aeon ⏳, Meira 🍂, Wyrmgod 🐉, Morenaga 🪙, Arnold 🔬, Tessa 🎱 (all confirmed Vex users). This supersedes the "no established Minaga icon" lines.
 - Artemis stays 🐺; transcript uses of 🏹 for her are rendering errors (🏹 is Art).

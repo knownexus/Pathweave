@@ -168,8 +168,12 @@ Examples:
 - ⚖️ Caleb
 - ⏳ Aeon
 - 🍂 Meira
+- 🐉 Wyrmgod
+- 🪙 Morenaga
+- 🔬 Arnold
+- 🎱 Tessa
 
-The last five were set at the owner's request on 12 November 2026 (`ALT-SYNC-20261112-118`). Artemis is 🐺; never render her as 🏹 (that is Art). End-of-message emoji such as Eve's ❤️ are message text, not icons.
+Eve, Minaga, Caleb, Aeon, Meira, the Wyrmgod, Morenaga, Arnold and Tessa were set at the owner's request on 12 November 2026 (`ALT-SYNC-20261112-118`). Artemis is 🐺; never render her as 🏹 (that is Art). End-of-message emoji such as Eve's ❤️ are message text, not icons.
 
 These mappings are canon presentation identities. Add new ones only when explicitly established in-story or by Phill  
 ---

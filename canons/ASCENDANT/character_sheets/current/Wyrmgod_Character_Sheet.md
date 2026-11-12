@@ -18,3 +18,6 @@
 Do not make Wyrmgod aware of private Vex Inc interviews, Minaga's director contract, Phill's private DMs, or internal proposal drafting merely because he has final authority over Nevermore. Institutional authority is not omniscience.
 
 Do not invent Wyrmgod's response to the proposed partnership until the proposal is actually presented in-story.
+
+## Vex icon (owner request in chat, 2026-11-12, `ALT-SYNC-20261112-118`)
+Established Vex icon: **🐉** (`> 🐉 **Wyrmgod:** text`).
