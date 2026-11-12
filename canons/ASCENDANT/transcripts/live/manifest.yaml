@@ -3,16 +3,16 @@
 schema: pathweave-live-capture-manifest/v2
 canon: ASCENDANT
 capture_root: canons/ASCENDANT/transcripts/live/captures
-next_sequence: 119
-total_captures: 82
-total_messages: 1355
+next_sequence: 120
+total_captures: 83
+total_messages: 1374
 last_capture:
-  id: CAP-ASC-20261112-000118
-  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261112-000118.md
-  sha256: 4e65311644a9a45e352be07905a53c241e74d26413e1db6c99f96521a13f31e6
-  message_count: 17
+  id: CAP-ASC-20261112-000119
+  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261112-000119.md
+  sha256: 73a2c439d10b7f2ef565b8048e550b09668a0faceccb1cdce856ef2058ebd9fc
+  message_count: 19
   overlap_with_previous: 0
 last_message:
   role: USER
-  starts: "((I begin designing the scenario and explaining the conditions)) *As i do this, i hold umbra close to me and show her what i'm doing with the controls*"
-  ends: "((I begin designing the scenario and explaining the conditions)) *As i do this, i hold umbra close to me and show her what i'm doing with the controls*"
+  starts: "*I give her a kiss on the head* Want to change anything love? Make calebs job harder?"
+  ends: "*I give her a kiss on the head* Want to change anything love? Make calebs job harder?"
