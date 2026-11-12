@@ -11,7 +11,7 @@
 - Parent fork: ROOT (legacy `MAIN`) at `CP-20261002-004 / SYNC-20261002-003`
 - Last checkpoint ID: `ALT-CP-20261112-050`
 - Last successful **complete** safe-canon sync ID: `ALT-SYNC-20261022-033`
-- Latest sync attempt: `ALT-SYNC-20261112-118` (`PARTIAL — owner-requested Vex icons; older provenance/coverage remain unresolved`)
+- Latest sync attempt: `ALT-SYNC-20261112-119` (`PARTIAL — owner ruling on Villy's names; older provenance/coverage remain unresolved`)
 - Next checkpoint sequence: `051`
 - Pending/PARTIAL ASCENDANT checkpoints: `1` (`ALT-CP-20261031-031`)
 - Pending named coverage-repair items tracked here: `10`
@@ -127,3 +127,9 @@ The exact bodies of `ALT-INDEX-20261111-014` through `ALT-SYNC-20261112-114` (CP
 **Status:** PARTIAL (merged; older items remain). **Source:** owner request in chat, 2026-11-12, `ALT-SYNC-20261112-118`; no new transcript.
 - Umbra 🌑 added to the established list; new icons: Eve 🏰, Minaga 🎲, Caleb ⚖️, Aeon ⏳, Meira 🍂, Wyrmgod 🐉, Morenaga 🪙, Arnold 🔬, Tessa 🎱, Valdemar 🪓, Novi 🌒 (owner: both have Vex); Saelira 🪴 and Aven ⚙️ reserved until they have Vex. Artemis stays 🐺.
 **Targets:** `01` (Novi), `07`, `08`, `character_sheets/00_Character_Sheets_INDEX.md`, the Umbra, Eve, Minaga, Caleb, Aeon, Meira, Wyrmgod, Morenaga, Arnold, Tessa and Valdemar sheets (Novi has no dedicated sheet). Checkpoint `ALT-CP-20261112-050` retained; next checkpoint sequence `051`.
+
+## ALT-SYNC-20261112-119 — Villy's names (owner ruling)
+**Status:** PARTIAL (merged; older items remain). **Source:** owner note in chat, 2026-11-12; no new transcript.
+- Gods and Primordials who know him say Vilastromoz; strangers say the Malefic Viper; Order members use deference; Jake, Phill and their circle say Villy; Saelira, Tonken and sometimes Phill say Vilas; Aven says Papa.
+- Spelling standardised to **Vilastromoz** in ASCENDANT's non-source files. "Step-father" is recorded as Tonken (father-in-law), pending owner confirmation.
+**Targets:** `01`, `07a`, `08`, the Villy current sheet, and the spelling fix in `01`, `02`, `03`, `04`, `05`, `06`, `07b`, `09`, `10`, the character sheets and system profiles, and three reference files. Checkpoint `ALT-CP-20261112-050` retained; next checkpoint sequence `051`.

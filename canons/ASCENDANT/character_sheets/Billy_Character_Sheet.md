@@ -8,7 +8,7 @@
 
 **Currentized through:** CP-20261001-005 / SYNC-20261001-004 (plus later direct operating/mechanics maintenance where relevant). Main profile sections are the current mirror; later Live Mirror blocks are audit history.
 
-## Billy (severed incarnation of Vilastramoz)
+## Billy (severed incarnation of Vilastromoz)
 
 ### Appearance  
 In humanoid form, resembles his pre-severance incarnation but has permanently kept human eyes (a change that happened to him personally, which he chose to keep) though he wants his fangs regrow. In his Vex animal form he is A large, dark green-black serpent, with his own distinct markings — explicitly not Villy's coloration 
@@ -20,10 +20,10 @@ Independent and genuinely diverging from Villy in personality and values, despit
 Not extensively distinguished in dialogue from Villy's cadence in the reviewed excerpts, though narrower in scope — his commentary tends toward the practical and skeptical (e.g., warning against letting a faster answer become an assumed-correct one, during Phill's Overlimit Cycling development).
 
 ### Motivations, fears  
-Wants to remain independent, at least for now, rather than being reconnected/reintegrated with the true Vilastramoz. Concerned about the unresolved practical problem of his memories being lost if his finite vessel expires before a Record-return pathway exists.
+Wants to remain independent, at least for now, rather than being reconnected/reintegrated with the true Vilastromoz. Concerned about the unresolved practical problem of his memories being lost if his finite vessel expires before a Record-return pathway exists.
 
 ### Skills/abilities (high-level)  
-A full C-grade combat incarnation of Vilastramoz's fighting style and power at time of severance — instinctive mode, ocular pressure, iterative poison design, spatial awareness — but now developing along his own trajectory, independent of the true Villy's live guidance. Cleared 150 sections of Minaga's Endless Labyrinth (bested publicly by Sylphie's 154, to the group's amusement).
+A full C-grade combat incarnation of Vilastromoz's fighting style and power at time of severance — instinctive mode, ocular pressure, iterative poison design, spatial awareness — but now developing along his own trajectory, independent of the true Villy's live guidance. Cleared 150 sections of Minaga's Endless Labyrinth (bested publicly by Sylphie's 154, to the group's amusement).
 
 ### Relationships to other characters  
 **Villy** — origin; an explicitly non-hierarchical relationship by the end ("history without hierarchy," their parting nose-touch, Ch. 29). **Phill** — the one who severed and then named him; a friendly, respectful ongoing relationship. **The party generally** — fully integrated member, proves invaluable for infiltration/rigging via narrow gaps in the fox fort.

@@ -6,7 +6,7 @@
 
 **Rule (owner, review `ALT-SYNC-20261101-070`):** gods and entities get **no invented stats or levels**. Only facts from Primal Hunter canon [C] or this story [S] are recorded.
 
-## Villy (Vilastramoz, the Malefic Viper)
+## Villy (Vilastromoz, the Malefic Viper)
 - [C] Primordial (title); far above Godking rank; Bloodline of the Immortal Mind; past races: Snake (F), Winged Serpent (D), Wyvern of the Desolates (C), Calamitous Banespike Dragon (B), present form unknown. Founder of the Order of the Malefic Viper; disciples include Duskleaf and Sanguine.
 - [S] Jake's True-Blessing patron; can form C-grade-restricted incarnations for fair fights (one became Billy after Phill severed it); designs Phill's timeout box; Phill's Order teacher; confirmed Phill's [Challenger of Primordials] fight. His fangs and Billy's went into [Hubris].
 - No stats or levels.

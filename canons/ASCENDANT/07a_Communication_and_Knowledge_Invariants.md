@@ -213,3 +213,16 @@ Retconned or superseded material (marked in `08`, callback chunks and fight/expe
 
 ### 24. Let the scene carry the meaning
 Don't let onlookers narrate the meaning or the moral of what just happened. Keep commentary in character and brief, and let actions carry the point. Spectators react as themselves, not as a chorus explaining the lesson.
+
+## Established address terms — Villy (ALT-SYNC-20261112-119)
+
+**How people address Villy (owner ruling, `ALT-SYNC-20261112-119`):**
+- **Gods and Primordials who know him:** **Vilastromoz**, not "Villy".
+- **People who don't know him personally:** **the Malefic Viper**.
+- **Members of his Order:** various terms of deference, never "Villy".
+- **Jake, Phill, and people introduced to him through them:** **Villy**.
+- **Saelira, Tonken (his father-in-law) and occasionally Phill:** **Vilas**.
+- **Aven:** Papa (or Father).
+- Narration may keep calling him Villy; this rule governs what characters call him in dialogue and Vex. Earlier transcript dialogue that breaks it (for example Valdemar calling him "Villy") stays as recorded, but don't repeat it.
+
+Who calls him what follows the speaker's relationship to him, so check how a character knows Villy before they address him.

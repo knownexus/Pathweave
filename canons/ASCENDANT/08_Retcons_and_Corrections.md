@@ -555,3 +555,8 @@ Portrayal corrections the owner issued in play; the corrected version is control
 - **Umbra 🌑** was already established (the play error was "fixed to 🌑"); it is now added to the `07` list. 🦉 was used only while she was in owl form.
 - **New icons:** Eve 🏰, Minaga 🎲, Caleb ⚖️, Aeon ⏳, Meira 🍂, Wyrmgod 🐉, Morenaga 🪙, Arnold 🔬, Tessa 🎱, Valdemar 🪓, Novi 🌒 (all Vex users; the owner confirmed Valdemar and Novi have Vex). Saelira 🪴 and Aven ⚙️ are reserved: neither has a Vex account on page yet. This supersedes the "no established Minaga icon" lines.
 - Artemis stays 🐺; transcript uses of 🏹 for her are rendering errors (🏹 is Art).
+
+## Villy's names — ALT-SYNC-20261112-119 (owner ruling in chat, 2026-11-12)
+- Address rule recorded in `01` (Villy section), `07a` and the Villy current sheet.
+- **Spelling:** the canonical spelling is **Vilastromoz** (owner and source). The misspelling "Vilastramoz" was corrected throughout ASCENDANT's authority, reference and mirror files. Transcripts, chapters, archives and callback chunks keep their original spelling as source evidence. ROOT is not touched.
+- "Step-father" in the owner's note is recorded as **Tonken, Saelira's father** (Villy's father-in-law). The owner can correct this if a different person was meant.
