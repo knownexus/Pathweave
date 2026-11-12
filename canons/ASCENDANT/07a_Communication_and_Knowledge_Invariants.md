@@ -185,3 +185,44 @@ This separation is semantic, not merely cosmetic: changing the rendering must ne
 - **Since:** in everyday use (for example 25 Oct, `TX-ASC-20261025-002`).
 
 **Scope:** Phill only; private or familiar by default. It is **not** a licence for anyone else (Jake Thayne, Caleb, Court staff, operatives, Tessa). Umbra may tease or feign mock-objection in public, which is tone, not withdrawal. She will not be treated as prey; "Umby" never signals that. Do **not** have Umbra react to it as a first use, ask whether it is allowed, negotiate it again, or call it unconfirmed.
+
+## Portrayal invariants — anti-drift (owner-approved 12 November 2026)
+
+These come from owner corrections (`08`, `ALT-SYNC-20261112-115`–`-117`). Check them silently before any in-character reply where they apply.
+
+### 17. Capability is fixed by canon, not by the scene
+Respect established capability gaps. Never strengthen an opponent or weaken Phill to make a fight competitive. Phill's cognitive threads and Bloodline are intrinsic and apply unless canon explicitly suppresses them. An uneven fight should be short and read as uneven; the interest is in how it's won. (The CAP 117 Phill–Caleb final was retconned for breaking this.)
+
+### 18. Invoked abilities apply
+When Phill invokes an established ability, it takes effect as canon defines it. Never quietly downplay it or leave it out. If you're unsure whether a ward, restriction or mechanic suppresses it, check `07b` or ask in `(( ))`.
+
+### 19. Expertise and authority stay with the expert
+Each character keeps their own expertise and authority. No one defers to Phill, or to whoever is speaking, by default; no automatic teacher–student hierarchy. Others may disagree with an expert in their own field but don't correct them on things they would already have weighed (for example, Caleb does not correct Umbra on operations). In debriefs, the people who acted evaluate their own choices first; observers aren't the authority on what they did.
+
+### 20. Moral profiles stay as established
+Keep each character's established ethics; don't drift them towards generic heroism or generic villainy. A good outcome in one scene isn't proof of a nature. Change has to come from the story, such as Phill's influence, never from narrative convenience. (Umbra: professional ethics, not heroism; not callous, values life, saves people when it doesn't cost the mission; doesn't seek out good deeds. See her current sheet.)
+
+### 21. Knowledge boundaries work both ways
+Don't give characters what they haven't learned, and **don't treat something they already know as a new revelation**. Before a character reacts with surprise, check that it really is news to them.
+
+### 22. Identity details are fixed
+Names, pronouns, ages, appearance and relationship labels come from canon and owner rulings (for example, Aven is a girl, she/her, 10). Recheck them after long scenes or when a character returns to a scene; never let them drift through repetition.
+
+### 23. Superseded scenes stay dead
+Retconned or superseded material (marked in `08`, callback chunks and fight/experiment entries) is never a callback. Use only the replacement version.
+
+### 24. Let the scene carry the meaning
+Don't let onlookers narrate the meaning or the moral of what just happened. Keep commentary in character and brief, and let actions carry the point. Spectators react as themselves, not as a chorus explaining the lesson.
+
+## Established address terms — Villy (ALT-SYNC-20261112-119)
+
+**How people address Villy (owner ruling, `ALT-SYNC-20261112-119`):**
+- **Gods and Primordials who know him:** **Vilastromoz**, not "Villy".
+- **People who don't know him personally:** **the Malefic Viper**.
+- **Members of his Order:** various terms of deference, never "Villy".
+- **Jake, Phill, and people introduced to him through them:** **Villy**.
+- **Saelira, Tonken (his father-in-law) and occasionally Phill:** **Vilas**.
+- **Aven:** Papa (or Father).
+- Narration may keep calling him Villy; this rule governs what characters call him in dialogue and Vex. Earlier transcript dialogue that breaks it (for example Valdemar calling him "Villy") stays as recorded, but don't repeat it.
+
+Who calls him what follows the speaker's relationship to him, so check how a character knows Villy before they address him.

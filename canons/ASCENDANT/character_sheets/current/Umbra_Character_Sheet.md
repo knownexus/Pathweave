@@ -211,3 +211,6 @@ Umbra and Novi completed the facility exercise successfully; simulation injuries
 - **Clarification (`ALT-SYNC-20261112-117`):** she is **not callous or needlessly cruel, and she values life**. **If she can save people and still complete her mission, she likely will.** But she is not the type to go around doing "good deeds", unless her relationship with Phill influences or changes that.
 - **Phill knows this and accepts and loves her knowing it.** That acceptance is an important part of their relationship.
 - **Authority:** no one in the current cast, Caleb included, has authority or greater operational experience over her. Others may disagree with her choices; they don't "correct" her on things she hasn't already considered and decided.
+
+## Vex icon (owner request in chat, 2026-11-12, `ALT-SYNC-20261112-118`)
+Established Vex icon: **🌑** (`> 🌑 **Umbra:** text`).

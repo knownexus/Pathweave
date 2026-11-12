@@ -90,3 +90,6 @@ Independent, thoughtful, affectionate on her own terms, comfortable saying no, a
 
 ## 11 November (ALT-SYNC-20261111-110; sources `TX-ASC-20261111-010`–`-029` ("Branch · The talk", 225 msgs), callbacks 195–197)
 - Met Saelira and Aven in Phill's library (introduced by Villy); showed Aven the Umbral Lotus. Endpoint: walking hand in hand with Phill, asking for time with him alone.
+
+## Vex icon (owner request in chat, 2026-11-12, `ALT-SYNC-20261112-118`)
+Established Vex icon: **🏰** (`> 🏰 **Eve:** text`).

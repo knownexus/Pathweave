@@ -43,7 +43,7 @@ He does **not** currently know about Villy's beach house/pool or that Phill's re
 Private Level-100 Nevermore inn side room with Phill. Minaga agreed to meet the team. Phill privately Vex-messaged Villy asking whether the new Independent Director can visit. Minaga is waiting for the destination/next step.
 
 ## Vex-chat
-No established Minaga emoji. **Do not invent one.**
+Established Vex icon: **🎲** (set at the owner's request, `ALT-SYNC-20261112-118`).
 
 ## Portrayal
 Sharp, amused, independent, comfortable challenging Phill and the rest of the board. He values evidence, process, proportionality and present-focused review over prestige/deference. Multiple manifestations can banter with each other but remain one contracting/directorial person.

@@ -16,7 +16,7 @@
 
 **Currentized through:** **ALT-CP-20261006-006 / ALT-SYNC-20261006-006 — SOURCE VERIFIED**. Main profile sections are the current ALT mirror; later Live Mirror blocks are audit history.
 
-## Villy (Vilastramoz, the Malefic Viper — true/full form)
+## Villy (Vilastromoz, the Malefic Viper — true/full form)
 
 ### Appearance  
 A Primordial; true physical description not extensively given in the reviewed source material beyond his Coalition fox-form (a dark fox with a green sheen, adapting to vulpine movement almost instantly).
@@ -25,7 +25,7 @@ A Primordial; true physical description not extensively given in the reviewed so
 Witty, deeply fond of Jake (needles him constantly), immediately charmed by Leonard. Extreme planner: "my improvisation starts several thousand years before yours." Values genuine challenge and honesty over deference — takes real, visible pride when Jake's Legacy skill evolves into something more personally his own, framing this explicitly as what a Legacy is *supposed* to become, not a museum piece. Playfully chaotic in the later chapters (screening-room commentary, the "silly silly snake" wager, the hat prank chain) without losing his underlying gravitas. Respects Phill enormously after their fight — genuinely surprised and impressed by the causal self-severance that beat him.
 
 ### Speech style / verbal tics  
-Witty, needling, precise. Comfortable with elaborate wagers and formal declarations ("I am Vilastramoz of the Order of the Malefic Viper, and I'm a silly silly snake") as much as with dry commentary.
+Witty, needling, precise. Comfortable with elaborate wagers and formal declarations ("I am Vilastromoz of the Order of the Malefic Viper, and I'm a silly silly snake") as much as with dry commentary.
 
 ### Motivations, fears  
 Wants Jake's relationship to his Legacy to be genuinely Jake's own, not merely inherited — actively encourages the "Heretic-Chosen" framing rather than demanding deference. Values honesty about power differentials (explicitly states he won't turn Phill's Blessing decision into a bidding war between Primordials, later, with Aeon).

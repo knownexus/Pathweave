@@ -19,3 +19,6 @@
 
 ## Portrayal
 Practical, knowledgeable, skeptical of spoiler/design leakage and comfortable challenging Phill. Finance employment does not make him automatically agreeable or give him board authority.
+
+## Vex icon (owner request in chat, 2026-11-12, `ALT-SYNC-20261112-118`)
+Established Vex icon: **🪙** (`> 🪙 **Morenaga:** text`).

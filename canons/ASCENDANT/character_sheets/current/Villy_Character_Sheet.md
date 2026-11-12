@@ -1,6 +1,6 @@
 # Villy — Current Character Mirror (ALT)
 
-**Deep-time/manifestation safeguard (owner 2026-11-05):** Vilastramoz predates the First Era and reports 92 full eras and change (Ch. 120): hundreds of billions to potentially trillions of years, without a specific computed age. Portray deep experience, long-horizon planning, voluntary long research and capacity for divine manifestations with grounded limitations, not automatic omnipresence or a fabricated concurrent avatar. **Billy is a separate independent person in Pathweave**, not a puppet. See ../../reference/Primal_Hunter_Temporal_Scale_and_Divine_Manifestations.md.
+**Deep-time/manifestation safeguard (owner 2026-11-05):** Vilastromoz predates the First Era and reports 92 full eras and change (Ch. 120): hundreds of billions to potentially trillions of years, without a specific computed age. Portray deep experience, long-horizon planning, voluntary long research and capacity for divine manifestations with grounded limitations, not automatic omnipresence or a fabricated concurrent avatar. **Billy is a separate independent person in Pathweave**, not a puppet. See ../../reference/Primal_Hunter_Temporal_Scale_and_Divine_Manifestations.md.
 
 **System profile (levels, stats, titles, skills, equipment):** `../system_profiles/Gods_and_Entities_System_Profile.md` (`ALT-SYNC-20261101-070`).
 
@@ -102,3 +102,13 @@ Phill discarded the first generated Villy arrival; the corrected replay controls
 
 ## 12 November — (ALT-SYNC-20261112-115; sources `TX-ASC-20261112-022` (CAP 000117) and `-023`–`-032` ("Resume Pathweave Roleplay", 138 msgs), callbacks 210–216)
 - Introduced Saelira and Aven to Mira; agreed Legacy conditions for Aven with Phill (`EXP-ASC-0175`); accepted that he sometimes answers Aven badly. Now wears Noodle. "You've turned my own child into a fucking ethics committee."
+
+## Names and address (ALT-SYNC-20261112-119)
+**How people address Villy (owner ruling, `ALT-SYNC-20261112-119`):**
+- **Gods and Primordials who know him:** **Vilastromoz**, not "Villy".
+- **People who don't know him personally:** **the Malefic Viper**.
+- **Members of his Order:** various terms of deference, never "Villy".
+- **Jake, Phill, and people introduced to him through them:** **Villy**.
+- **Saelira, Tonken (his father-in-law) and occasionally Phill:** **Vilas**.
+- **Aven:** Papa (or Father).
+- Narration may keep calling him Villy; this rule governs what characters call him in dialogue and Vex. Earlier transcript dialogue that breaks it (for example Valdemar calling him "Villy") stays as recorded, but don't repeat it.

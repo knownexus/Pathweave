@@ -172,7 +172,7 @@ Bloodline **[Sovereign of the Hunt]** — turns survived adversity into permanen
 
 ### Key moments  
 - Kills the Blightroot Devourer, evolving [Stride Between Shadows] into [Stride Through the Desolate Veil] (Ch. 1).  
-- Defeats Jake Thayne in their first spar (Ch. 8) and Villy/Vilastramoz in their formal duel, severing Villy's C-grade incarnation from the true Vilastramoz's live connection — an unprecedented act (Ch. 10a–b).  
+- Defeats Jake Thayne in their first spar (Ch. 8) and Villy/Vilastromoz in their formal duel, severing Villy's C-grade incarnation from the true Vilastromoz's live connection — an unprecedented act (Ch. 10a–b).  
 - Defeats Section 275's unidentified peak B-grade after a 24+ hour attrition fight, using [Desolation of Connection] to sever the relationship between its power and the structure expressing it (Ch. 15–17).  
 - Splits his own soul to externalize Blue and save two people from an unsolvable dilemma, invoking his old promise to Artemis ("They don't. Not while I live") (Ch. 19b).  
 - Rebuilds Blue's soul architecture into a stable "one soul, two perspectives" structure and tells Mira everything (Ch. 20a–b).  
@@ -556,7 +556,16 @@ Bloodline enabling a near-zero-deliberation "instinctive" operating mode and an 
 
 ---
 
-## Villy (Vilastramoz, the Malefic Viper — true/full form)
+## Villy (Vilastromoz, the Malefic Viper — true/full form)
+
+**How people address Villy (owner ruling, `ALT-SYNC-20261112-119`):**
+- **Gods and Primordials who know him:** **Vilastromoz**, not "Villy".
+- **People who don't know him personally:** **the Malefic Viper**.
+- **Members of his Order:** various terms of deference, never "Villy".
+- **Jake, Phill, and people introduced to him through them:** **Villy**.
+- **Saelira, Tonken (his father-in-law) and occasionally Phill:** **Vilas**.
+- **Aven:** Papa (or Father).
+- Narration may keep calling him Villy; this rule governs what characters call him in dialogue and Vex. Earlier transcript dialogue that breaks it (for example Valdemar calling him "Villy") stays as recorded, but don't repeat it.
 
 ### Appearance  
 A Primordial; true physical description not extensively given in the reviewed source material beyond his Coalition fox-form (a dark fox with a green sheen, adapting to vulpine movement almost instantly).
@@ -565,7 +574,7 @@ A Primordial; true physical description not extensively given in the reviewed so
 Witty, deeply fond of Jake (needles him constantly), immediately charmed by Leonard. Extreme planner: "my improvisation starts several thousand years before yours." Values genuine challenge and honesty over deference — takes real, visible pride when Jake's Legacy skill evolves into something more personally his own, framing this explicitly as what a Legacy is *supposed* to become, not a museum piece. Playfully chaotic in the later chapters (screening-room commentary, the "silly silly snake" wager, the hat prank chain) without losing his underlying gravitas. Respects Phill enormously after their fight — genuinely surprised and impressed by the causal self-severance that beat him.
 
 ### Speech style / verbal tics  
-Witty, needling, precise. Comfortable with elaborate wagers and formal declarations ("I am Vilastramoz of the Order of the Malefic Viper, and I'm a silly silly snake") as much as with dry commentary.
+Witty, needling, precise. Comfortable with elaborate wagers and formal declarations ("I am Vilastromoz of the Order of the Malefic Viper, and I'm a silly silly snake") as much as with dry commentary.
 
 ### Motivations, fears  
 Wants Jake's relationship to his Legacy to be genuinely Jake's own, not merely inherited — actively encourages the "Heretic-Chosen" framing rather than demanding deference. Values honesty about power differentials (explicitly states he won't turn Phill's Blessing decision into a bidding war between Primordials, later, with Aeon).
@@ -602,7 +611,7 @@ Primordial-tier power; capable of forming C-grade-restricted incarnations of him
 
 ---
 
-## Billy (severed incarnation of Vilastramoz)
+## Billy (severed incarnation of Vilastromoz)
 
 ### Appearance  
 A large, dark green-black serpent when in his Coalition snake form, with his own distinct markings — explicitly not Villy's coloration. In humanoid form, resembles his pre-severance incarnation but has permanently kept human eyes (a change that happened to him personally, which he chose to keep) though he wants his fangs regrown eventually.
@@ -614,10 +623,10 @@ Independent and genuinely diverging from Villy in personality and values, despit
 Not extensively distinguished in dialogue from Villy's cadence in the reviewed excerpts, though narrower in scope — his commentary tends toward the practical and skeptical (e.g., warning against letting a faster answer become an assumed-correct one, during Phill's Overlimit Cycling development).
 
 ### Motivations, fears  
-Wants to remain independent, at least for now, rather than being reconnected/reintegrated with the true Vilastramoz. Concerned about the unresolved practical problem of his memories being lost if his finite vessel expires before a Record-return pathway exists.
+Wants to remain independent, at least for now, rather than being reconnected/reintegrated with the true Vilastromoz. Concerned about the unresolved practical problem of his memories being lost if his finite vessel expires before a Record-return pathway exists.
 
 ### Skills/abilities (high-level)  
-A full C-grade combat incarnation of Vilastramoz's fighting style and power at time of severance — instinctive mode, ocular pressure, iterative poison design, spatial awareness — but now developing along his own trajectory, independent of the true Villy's live guidance. Cleared 150 sections of Minaga's Endless Labyrinth (bested publicly by Sylphie's 154, to the group's amusement).
+A full C-grade combat incarnation of Vilastromoz's fighting style and power at time of severance — instinctive mode, ocular pressure, iterative poison design, spatial awareness — but now developing along his own trajectory, independent of the true Villy's live guidance. Cleared 150 sections of Minaga's Endless Labyrinth (bested publicly by Sylphie's 154, to the group's amusement).
 
 ### Relationships to other characters  
 **Villy** — origin; an explicitly non-hierarchical relationship by the end ("history without hierarchy," their parting nose-touch, Ch. 29). **Phill** — the one who severed and then named him; a friendly, respectful ongoing relationship. **The party generally** — fully integrated member, proves invaluable for infiltration/rigging via narrow gaps in the fox fort.
@@ -1465,6 +1474,7 @@ Personal relationship does not transfer Court information, professional permissi
 
 ### Umbra / Novi portrayal safeguard
 - **Novi** began as the conversational label for Umbra's consensually created novice cognitive perspective in the mindscape experiment. She later chose and attained stable independent existence; see ALT-SYNC-20261018-020 below.
+- **Novi — Vex:** has Vex (owner); established icon **🌒** (`ALT-SYNC-20261112-118`).
 - Novi may be curious, enthusiastic and inexperienced without being reduced to a caricature. She retains Umbra-derived intelligence, observation and emotional range even when expert assassin integration is partitioned away.
 
 ### Phill — cooking and baking history
@@ -1798,11 +1808,13 @@ Sources: `TX-ASC-20261108-001`–`-006` (owner export, 551 msgs; callbacks 163�
   - **Family names:** calls Phill **"Uncle Phill"**; "Uncle Jake" is pending Jake's view; Sylphie is her cousin.
   - **Plans and contacts:** wants to meet Art, Jake, Sylphie and the Coalition. Has met Eve. Villy will introduce her to the Wyrmgod.
   - Knows the Umbral Lotus exists (Eve showed her), but **not Filo**.
+  - **Vex icon:** **⚙️** (owner request, `ALT-SYNC-20261112-118`). No Vex account is on page yet; use it once she has one.
 - **Saelira** — alive in the present.
   - **Character:** a botanist ("Nature doesn't particularly care what we consider natural"). She wants her own career, her own choice of where to work, and the right to tell Villy, and Phill, when they're wrong.
   - **Work:** has accepted Phill's independent research position (callback 197). Knows about Filo; promised confidentiality.
   - **Family:** wants to see her father Tonken when she's ready; wants to meet Mira and Art.
   - Is keeping her death memories for now (she remembers Villy holding her hand).
+  - **Vex icon:** **🪴** (owner request, `ALT-SYNC-20261112-118`). No Vex account is on page yet; use it once she has one.
 - **Villy:** reunited with his family, and happier than Eve has ever seen him. Learning not to hover or arrange their lives ("I'm doing it again"). Eats breakfast now, on Aven's rule. Declined Phill's offer to fade his grief memories.
   - **Forms:** as a fox, near-black with an emerald sheen, a pale throat marking and green eyes (consistent with his Coalition fox form); as a snake, small, green with black markings.
   - **Fox wrestling:** loses to Phill (owner: Villy underestimates how much time Phill has spent as a fox).

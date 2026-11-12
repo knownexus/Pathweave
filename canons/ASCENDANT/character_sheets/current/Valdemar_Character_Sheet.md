@@ -25,3 +25,6 @@ Do not give Valdemar information learned only in private Phill↔Villy, private 
 - Accepted Phill's shouted challenge at Valhal's gates with delight; joined the no-skills Technique Tournament with four warriors (two instructors and students) as compulsory "professional development". His condition: **no one's experience sealed**.
 - Beat Artemis (QF1); **lost to Caleb (SF1)** and laughed. Wants Phill's release-and-entry explained afterwards. Treats the Colosseum fight as his manifestation, not himself.
 - Knows only that Saelira and Aven are Villy's wife and daughter if told; the circumstances of their return are private.
+
+## Vex icon (owner request in chat, 2026-11-12, `ALT-SYNC-20261112-118`)
+Has Vex (owner). Established Vex icon: **🪓** (`> 🪓 **Valdemar:** text`).

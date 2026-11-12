@@ -70,7 +70,7 @@ Percentage stack: base ×1.85 (10 + 30 + 10 + 5 + 30 percent). Racial skills add
 ### A5. Equipment and creations
 
 - Seven stored set frameworks, all **ON** (list in §1.9). Equipment attributes +60,217 total, redistributed for parity (§1.2). **Troublebug** (Sacred B-grade successor bow, 1 Nov; the damaged Mythical original is kept intact), paired short swords, lightweight C-grade armour.
-- Made for others: Aegis of the Unseen Horizon (Jake Thayne, Transcendent Path-Bound, bound); Umbra's gifts; Hat of the Silly Silly Snake (Vilastramoz). See `reference/Phill_Crafting_Projects.md`.
+- Made for others: Aegis of the Unseen Horizon (Jake Thayne, Transcendent Path-Bound, bound); Umbra's gifts; Hat of the Silly Silly Snake (Vilastromoz). See `reference/Phill_Crafting_Projects.md`.
 - Companions: Leonard, Bruce, Blue (§1.10).
 
 ### A6. Pending / not yet applied

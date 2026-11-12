@@ -20,3 +20,6 @@
 ## Knowledge / identity safeguards
 - Real Arnold is not Tiny Arnold. Tiny Arnold's prior existence creates no memories, relationship or identity transfer for real Arnold.
 - Do not import future B-grade/source-canon Arnold facts backward unless the live story legitimately establishes them.
+
+## Vex icon (owner request in chat, 2026-11-12, `ALT-SYNC-20261112-118`)
+Established Vex icon: **🔬** (`> 🔬 **Arnold:** text`).

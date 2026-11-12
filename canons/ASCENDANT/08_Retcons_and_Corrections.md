@@ -550,3 +550,13 @@ Portrayal corrections the owner issued in play; the corrected version is control
 - **Removed from canon:** in the Lantern District debrief (`-032` 0004), Caleb's critique of Umbra ("committed to the chapel before establishing whether your witness's shelter was sufficiently secure against an independent specialist") and Umbra's reply ("Also fair. I relied on concealment and warning rather than an active defender…"). It makes no sense: Caleb has no authority or experience over Umbra.
 - **Not canon:** Artemis's line (`-031` 0004) that Umbra is "not the sort to abandon people merely because they complicate the mission", and Caleb's matching "established principles" line (`-031` 0006). Umbra's professional ethics are not generic heroism; she might have sacrificed the people if saving them had cost the mission. **Clarification (`ALT-SYNC-20261112-117`):** she is **not callous or needlessly cruel, and she values life**. **If she can save people and still complete her mission, she likely will.** But she is not the type to go around doing "good deeds", unless her relationship with Phill influences or changes that. (In the Lantern District she saved them because doing so didn't cost the mission.)
 - **Direction for the next scene:** Umbra and the instructor take the initiative in evaluating their own choices; Caleb and Valdemar are not the authorities on what they did.
+
+## Vex icons — ALT-SYNC-20261112-118 (owner request in chat, 2026-11-12, `ALT-SYNC-20261112-118`)
+- **Umbra 🌑** was already established (the play error was "fixed to 🌑"); it is now added to the `07` list. 🦉 was used only while she was in owl form.
+- **New icons:** Eve 🏰, Minaga 🎲, Caleb ⚖️, Aeon ⏳, Meira 🍂, Wyrmgod 🐉, Morenaga 🪙, Arnold 🔬, Tessa 🎱, Valdemar 🪓, Novi 🌒 (all Vex users; the owner confirmed Valdemar and Novi have Vex). Saelira 🪴 and Aven ⚙️ are reserved: neither has a Vex account on page yet. This supersedes the "no established Minaga icon" lines.
+- Artemis stays 🐺; transcript uses of 🏹 for her are rendering errors (🏹 is Art).
+
+## Villy's names — ALT-SYNC-20261112-119 (owner ruling in chat, 2026-11-12)
+- Address rule recorded in `01` (Villy section), `07a` and the Villy current sheet.
+- **Spelling:** the canonical spelling is **Vilastromoz** (owner and source). The misspelling "Vilastramoz" was corrected throughout ASCENDANT's authority, reference and mirror files. Transcripts, chapters, archives and callback chunks keep their original spelling as source evidence. ROOT is not touched.
+- "Step-father" in the owner's note means **Tonken, Saelira's father** (Villy's father-in-law). **Confirmed by the owner.**

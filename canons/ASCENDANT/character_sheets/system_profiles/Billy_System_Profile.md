@@ -4,7 +4,7 @@
 
 **Source key:** **[C]** = Primal Hunter canon; **[S]** = established in this story; **[I]** = invented at the owner-requested review (`ALT-SYNC-20261101-070`), believable placeholder that later play may revise.
 
-**Basis:** Billy does not exist in Primal Hunter canon. [S]: a full C-grade combat incarnation of Vilastramoz, severed from Villy's live connection by Phill and now developing independently (instinctive mode, ocular pressure, iterative poison design, spatial awareness); 150 Endless Labyrinth sections; mortal vessel with no guaranteed Record-return.
+**Basis:** Billy does not exist in Primal Hunter canon. [S]: a full C-grade combat incarnation of Vilastromoz, severed from Villy's live connection by Phill and now developing independently (instinctive mode, ocular pressure, iterative poison design, spatial awareness); 150 Endless Labyrinth sections; mortal vessel with no guaranteed Record-return.
 
 ## Levels [I]
 | Field | Value |

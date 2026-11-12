@@ -68,7 +68,7 @@ Source/portrayal rules: reference/Primal_Hunter_Temporal_Scale_and_Divine_Manife
 
 **The Coalition of Independent Foxes** — *Faction/joke organization (System-recognized).* Ch. 29a. A fox-transformation "polity" Phill founds (as "Vex") inside the House of the Architect after Blue builds a reversible transformation collar. Founding/joining members include Artemis ("General"), Mira, Blue, a four-eyed Morenaga, and (via a mock-bureaucratic invitation) Valdemar. The System itself tracks its membership as genuine administrative record.
 
-**The Malefic Order** — *Faction.* Ch. 9a. Vilastramoz ("Villy," the Malefic Viper)'s organization; Jake Thayne is his sole Chosen. Includes restricted laboratories, a treasury, and Legacy chambers.
+**The Malefic Order** — *Faction.* Ch. 9a. Vilastromoz ("Villy," the Malefic Viper)'s organization; Jake Thayne is his sole Chosen. Includes restricted laboratories, a treasury, and Legacy chambers.
 
 **MIRA Compliance Committee** (originally *"Not Phill"*) — *Vex-chat group (running gag).* Ch. 58. Mira and Art's private two-person chat for coordinating about, and teasing, Phill. Renamed by Mira as a rebuttal to Phill's proposed "MIRA" (Multiple Individual Relationship Agreement) form, which she vetoed.
 
@@ -190,7 +190,7 @@ Source/portrayal rules: reference/Primal_Hunter_Temporal_Scale_and_Divine_Manife
 
 **Artemi** — Ch. 58. The group's plural for Art and Goddess Artemis together, coined by Phill and Art and weaponized by Goddess Artemis to annoy Jake, who objects without effect.
 
-**Billy** — Ch. 10b. Phill's nickname for the C-grade incarnation of Vilastramoz after severing its Aspect↔Source tether from the true Villy (Ch. 10a). Now an independent, diverging "snapshot" with his own post-severance experiences; the name is effectively permanent.
+**Billy** — Ch. 10b. Phill's nickname for the C-grade incarnation of Vilastromoz after severing its Aspect↔Source tether from the true Villy (Ch. 10a). Now an independent, diverging "snapshot" with his own post-severance experiences; the name is effectively permanent.
 
 **"Clocky"** — Ch. 45. Phill's local, client-side Vex-chat nickname for Aeon Clok. Aeon can object but cannot remove it, and anyone saying it aloud (especially Jake) risks retaliation in the resulting prank war.
 
