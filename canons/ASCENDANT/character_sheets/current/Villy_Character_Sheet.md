@@ -95,3 +95,7 @@ Phill discarded the first generated Villy arrival; the corrected replay controls
 
 ## 11 November — family restored (ALT-SYNC-20261111-110; sources `TX-ASC-20261111-010`–`-029` ("Branch · The talk", 225 msgs), callbacks 195–197)
 - **Saelira and Aven (she/her, 10) are alive** through Phill's rescue (both chose yes; his Records were anchor only). The family lives in Phill's second guest suite for now. He will contact Tonken privately. Fox form: near-black with an emerald sheen, green eyes. Loses fox wrestling to Phill. Declined having his grief memories faded.
+
+## 12 November — (ALT-SYNC-20261112-113; sources `TX-ASC-20261112-001`–`-020` ("They're back", 390 msgs), callbacks 200–208)
+- At ease with his family in the second guest suite; came to the tournament with Saelira and Aven as spectators, seated apart. Rules for the family: no grand introductions; Valdemar may know who they are, not how they returned; they leave if either wants to.
+- Thanked Phill for keeping the circle to Jake, Umbra and Eve. **Lost to Umbra in QF3** ("I'm being bullied by my own family").

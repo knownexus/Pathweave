@@ -140,3 +140,8 @@ Apply the current Character Bible and Relationship Map identity/relationship loc
 
 ## 11 November (ALT-SYNC-20261111-112; source `TX-ASC-20261111-031`, callback 199)
 - Told of the rescue of Villy's wife Saelira and daughter Aven (10). Knew only that Villy had lost a family long ago. Now **Uncle Jake** to Aven (her choice; he's delighted). Will be respectful about the deaths; plans to show her harmless inventions and basic alchemy.
+
+## 12 November — (ALT-SYNC-20261112-113; sources `TX-ASC-20261112-001`–`-020` ("They're back", 390 msgs), callbacks 200–208)
+- **Still peak C-grade** (owner). Experienced the corridor wards via his own keyed tablet; his own bow couldn't be drawn; his katar couldn't pierce him (durability not suppressed).
+- Lost two ward spars to Phill (`FIGHT-ASC-0194`) and QF4 (`FIGHT-ASC-0200`). Phill's coaching: fight to win, not to not lose; trust his hunter's instincts instead of trying to out-think Phill. He agreed.
+- Saw Aven arrive and held back. Cheered Caleb as "new Valdemar" / "Lord of Valhal".

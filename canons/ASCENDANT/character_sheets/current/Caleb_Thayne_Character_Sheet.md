@@ -94,3 +94,6 @@ Apply the current Character Bible and Relationship Map identity/relationship loc
 
 ## 10 November (continued) — ALT-SYNC-20261110-107 (sources `TX-ASC-20261110-007`–`-011`, callbacks 188–190)
 - **SYNC105/106 repair:** Jake plans to try the 1-in-250 beep cube on him. He is one of the few who know about Filo.
+
+## 12 November — (ALT-SYNC-20261112-113; sources `TX-ASC-20261112-001`–`-020` ("They're back", 390 msgs), callbacks 200–208)
+- Joined the Technique Tournament at Jake's request. **Beat Mira (QF2)** and **beat Valdemar (SF1)** without skills, after Phill told him to "fight him like you deal with my bullshit"; in the final against the SF2 winner. "I DO NOT WANT YOUR JOB!"

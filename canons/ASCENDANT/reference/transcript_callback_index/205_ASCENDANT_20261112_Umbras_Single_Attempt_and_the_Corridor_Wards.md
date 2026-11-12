@@ -1,0 +1,14 @@
+# Callback 205 — Umbra's single attempt; the corridor wards
+
+**Source:** `TX-ASC-20261112-009` 0019–0028 and `-010` 0001–0020 (`canons/ASCENDANT/transcripts/sessions/2026-11-12/…`). No fight. Tests `EXP-ASC-0168` (the attempt) and `EXP-ASC-0169` (the corridor wards).
+
+- **`-009` 0019–0028 — the offer.** "Would you like to experience what your operatives will be facing?" A captured Umbra can't request release, so the auto-release is **1 hour**, returning her to the entrance. **If she reaches the ward on this one attempt, Phill concedes the entire wager.** At the library's main door Phill shows Artemis the tablet: non-lethal, "release after 1 hour – return".
+- **`-010` 0001–0004 — the attempt.** Her permission expires on "Go" ("Access revoked. The attempt is live"). She doesn't rush the door. She probes the threshold, seams and mana framework ("The building isn't pretending I'm still a guest. Good"), then the **junction where two sections meet**. Not one shadow thread crosses the boundary. **She is contained**: "once it had me, there was no struggle to be had; every action required some way of affecting the world outside myself." **She fails: "One attempt. No ward contact. The wager stands."** "Now I know something important about what my Court is facing."
+- **0005–0006.** Aloud: he hasn't mentioned to Artemis what Villy is doing (not his to share), but promised Villy the place is safe. **By private Vex** he tells Umbra: "His family is being kept here while he makes arrangements." Umbra: it stays with her. Artemis hears only the spoken words.
+- **0007–0012 — the corridor wards** (inactive during her attempt, so she could actually try). **Owner spec (0011):**
+  - **Mana and Authority:** usable only on oneself. Spells and abilities cast and feel normal but **don't resolve**, and **nothing inside the wards can be affected by Authority**.
+  - **Physical stats:** their expression is restricted to **base-human (pre-System) level**. The subject doesn't feel weaker or slower.
+  - **Durability:** not suppressed (`-011` 0017).
+  - **The point:** strip a trespasser to a pre-System state **without them noticing**, so any attempt to evade or bypass the library wards by speed, force, mana or Authority fails at the moment it is tried.
+  - **Umbra's reaction:** her shadow won't move. "You told me these were less invasive… Technically, I suppose they are. Which somehow makes that description worse." Artemis: "That's a nasty surprise."
+- **0013–0020.** Phill scoops her up: "Who's a cute little shadow mistress?" She has "the strength of a pre-System dark elf", and he is enjoying her being entirely vulnerable for once. Phill restores her to the **approved guest list**; her shadow returns at once and forms a tiny smug crown around his wrist ("Ah. Much better"), and she stays in his arms.

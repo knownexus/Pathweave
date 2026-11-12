@@ -1019,3 +1019,13 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 ## Open — ALT-SYNC-20261111-112 (source `TX-ASC-20261111-031`, callback 199)
 - ~~Telling Jake~~ **Done.** **Jake meeting Aven (OPEN):** he'll wait while the family settles. He won't raise their deaths unless they do. He wants the full story of the rescue "eventually" and will tease Villy about his promotion. Aven's fox-versus-butterfly challenge and the fox hat are still to come.
 - Phill and Eve's time together is still pending.
+
+## Open — (ALT-SYNC-20261112-113; sources `TX-ASC-20261112-001`–`-020` ("They're back", 390 msgs), callbacks 200–208)
+- **Technique Tournament (LIVE):** SF2 Phill vs Umbra in progress; the final is **Caleb vs the winner**. Afterwards: Phill may fight more of the Valhal delegation; Valdemar wants the release-and-entry combination explained; the senior instructor wants a rematch and to learn the entry.
+- **Court security wager (OPEN until the wedding):** Court operatives may attempt the central ward at any time; auto-return to the HQ courtyard with a "Return to Sender" label and a Vex notice to Artemis. Umbra's own attempt failed. Loser makes the agreed declaration before the Court.
+- **The wedding:** to be arranged by Umbra, planned together; Phill keeps proposing as a reminder.
+- **Telling people about the engagement:** Minaga still to be told (Eve wants to be present; Umbra asks that the people directly involved are told first); "more girlfriends to visit". Eve left before the Artemis visit so that Artemis heard it from them directly.
+- **Saelira and Aven at the tournament:** no introductions on page. Mira has not yet met them; Aven wants to meet Mira and to tell Uncle Jake she knows he's Uncle Jake. Valdemar may know they are Villy's wife and daughter; the circumstances of their return stay private. If either wants to go upstairs, the family leaves.
+- **Artemis** should ask Villy what he's been up to; she has not been told.
+- Jake's lab duck is still unnamed. The "Pretty Great Planet" decoy HQ is an idea only (Aeon's problem).
+- ~~Jake meeting Aven~~ partly: he saw her arrive and held back; no meeting on page yet. ~~Umbra told of the rescue~~ **Done.**

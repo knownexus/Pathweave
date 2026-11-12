@@ -73,3 +73,6 @@ Natural, informal, dry/playful, affectionate without automatic agreement. She ha
 
 ## Phill's memories shown to Villy — ALT-SYNC-20261111-109 (sources `TX-ASC-20261111-005`–`-009` ("Branch · The talk"), callbacks 192–194)
 - The burrower relocation incident (nine months of work; "Do not improve the fucking tea"); kept Phill's journal system but barred him from her books unsupervised; wrote the "helpful" flowchart; follows the baking flowchart with her own amendment; the eggs were unreasonable. Villy and Saelira both want to meet her.
+
+## 12 November — (ALT-SYNC-20261112-113; sources `TX-ASC-20261112-001`–`-020` ("They're back", 390 msgs), callbacks 200–208)
+- Accepted Artemis's invitation to the Technique Tournament; lost to Caleb in QF2. Has seen Villy arrive with Saelira and Aven; not yet introduced.

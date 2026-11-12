@@ -193,3 +193,8 @@ Apply the current Character Bible and Relationship Map identity/relationship loc
 
 ## 11 November — the rescue (ALT-SYNC-20261111-110; sources `TX-ASC-20261111-010`–`-029` ("Branch · The talk", 225 msgs), callbacks 195–197)
 - Performed the rescue of Saelira and Aven (pain severed first; [The Hunter's Answer]; both said yes). **Uncle Phill** to Aven; keeps her wooden fox. Hosts the family in his second guest suite; offered Saelira a funded independent research role and showed her Filo and the second botany lab. Vex has two amber-brown eyes.
+
+## 11–12 November — (ALT-SYNC-20261112-113; sources `TX-ASC-20261112-001`–`-020` ("They're back", 390 msgs), callbacks 200–208)
+- Told Umbra and Artemis; immersive memory replays; umbral lotus. Made the Court security wager. Challenged Valdemar at Valhal and organised the **Technique Tournament** (pre-System strength and speed, experience intact).
+- Beat Jake twice under the wards, a young Valhal warrior, a senior instructor, and Jake again (QF4); refined his combat model with accelerated threads while watching Valdemar. SF2 vs Umbra in progress, using her stance adapted.
+- Self-assessment: "I'm not really a hunter… I mostly assassinate my prey." Umbra agrees.

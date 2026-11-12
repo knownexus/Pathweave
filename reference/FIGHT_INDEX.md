@@ -1960,3 +1960,84 @@ Location: a simulated common room with mouseholes in Phill's soul space
 Outcome: The replicas develop crude doctrine, then quiet trial-and-error tactics; a rug pull puts Umbra on one knee under twenty of them and she switches the spoon to her other hand. She funnels them with furniture and clears all one hundred; the last sets down his spoon ("Reasonable.").
 Tags: #umbra #tiny-phills #dare #wooden-spoon #simulation #soul-space #mira
 Source: `TX-ASC-20261102-006` msgs 0027–0048 (Mira's dare 0028; owner OOC on replica portrayal 0039–0042: the replicas are limited behavioural echoes of Phill, not comic relief). A dare inside Phill's soul space, where no permanent injury is possible.
+
+## FIGHT-ASC-0194 — Phill vs. Jake Thayne under the corridor wards, two rounds
+Start: TX-ASC-20261112-012 canons/ASCENDANT/transcripts/sessions/2026-11-12/TX-ASC-20261112-012/shard-001_messages-0001-0016.md msg 0002 — "Jake's grin changes the instant the memory blockers lift."
+End:   TX-ASC-20261112-012 canons/ASCENDANT/transcripts/sessions/2026-11-12/TX-ASC-20261112-012/shard-001_messages-0001-0016.md msg 0010 — "Jake: "Worth it.""
+Kind: spar · Who: Phill, Jake Thayne (both suppressed to pre-System strength and speed; experience blockers removed) · Watching: Umbra, Artemis
+Location: Phill's facility training room
+Outcome: Phill wins both rounds: a wrist counter against Jake's body lock, then (after teaching it) a diagonal draw and hip throw when Jake offers his wrist as bait.
+Tags: #jake #wards #no-skills #technique #wrist-counter #hip-throw
+Source: `TX-ASC-20261112-012` msgs 0001–0010 (callback 206). Owner: Jake is still peak C-grade.
+
+## FIGHT-ASC-0195 — Phill vs. a young Valhal warrior
+Start: TX-ASC-20261112-014 canons/ASCENDANT/transcripts/sessions/2026-11-12/TX-ASC-20261112-014/shard-001_messages-0001-0014.md msg 0010 — "The warrior studies Phill's stance."
+End:   TX-ASC-20261112-014 canons/ASCENDANT/transcripts/sessions/2026-11-12/TX-ASC-20261112-014/shard-001_messages-0001-0014.md msg 0012 — "Artemis: "Clean knockdown. Phill wins.""
+Kind: spar · Who: Phill, a young Valhal warrior (both warded) · Watching: Valdemar, the Valhal delegation, Umbra, Mira, Artemis (referee), Jake, Caleb
+Location: Phill's facility training hall
+Outcome: Phill wins in under two seconds: he steps forward and off-line into the warrior's body-lock entry and kicks out the near foot.
+Tags: #valhal #wards #no-skills #foot-sweep #tournament-warmup
+Source: `TX-ASC-20261112-014` msgs 0007–0012 (callback 207).
+
+## FIGHT-ASC-0196 — Phill vs. a Valhal senior instructor
+Start: TX-ASC-20261112-014 canons/ASCENDANT/transcripts/sessions/2026-11-12/TX-ASC-20261112-014/shard-001_messages-0001-0014.md msg 0014 — "The senior instructor smiles and steps onto the mat."
+End:   TX-ASC-20261112-015 canons/ASCENDANT/transcripts/sessions/2026-11-12/TX-ASC-20261112-015/shard-001_messages-0001-0008.md msg 0002 — "He rotates cleanly over Phill and lands in a controlled breakfall."
+Kind: spar · Who: Phill, a Valhal senior instructor (both warded) · Watching: Valdemar, the delegation, the tournament field
+Location: Phill's facility training hall
+Outcome: Phill wins: a rising pull and feinted turn draw counter-pressure, he releases all resistance, drops under the arm and throws the instructor over his hip.
+Tags: #valhal #wards #no-skills #hip-throw #release
+Source: `TX-ASC-20261112-014` msgs 0013–0014 and `-015` 0001–0004 (callback 207).
+
+## FIGHT-ASC-0197 — Technique Tournament QF1: Valdemar vs. Artemis
+Start: TX-ASC-20261112-015 canons/ASCENDANT/transcripts/sessions/2026-11-12/TX-ASC-20261112-015/shard-001_messages-0001-0008.md msg 0008 — "Artemis and Valdemar face each other across the mat."
+End:   TX-ASC-20261112-016 canons/ASCENDANT/transcripts/sessions/2026-11-12/TX-ASC-20261112-016/shard-001_messages-0001-0006.md msg 0004 — "Umbra: "Clean knockdown. Valdemar wins.""
+Kind: spar · Who: Valdemar, Artemis (both warded) · Watching: the tournament field, the Valhal delegation, Saelira and Aven
+Location: Phill's facility training hall
+Outcome: Valdemar wins after Artemis makes him hop on one leg; he redirects her momentum across her supporting leg.
+Tags: #tournament #valdemar #artemis #wards #no-skills
+Source: `TX-ASC-20261112-015` 0005 – `-016` 0004 (callback 208).
+
+## FIGHT-ASC-0198 — Technique Tournament QF2: Caleb vs. Mira
+Start: TX-ASC-20261112-016 canons/ASCENDANT/transcripts/sessions/2026-11-12/TX-ASC-20261112-016/shard-001_messages-0001-0006.md msg 0006 — "Mira and Caleb step onto the mat."
+End:   TX-ASC-20261112-016 canons/ASCENDANT/transcripts/sessions/2026-11-12/TX-ASC-20261112-016/shard-001_messages-0001-0006.md msg 0006 — "Umbra: "Clean knockdown. Caleb wins.""
+Kind: spar · Who: Caleb Thayne, Mira (both warded) · Watching: the tournament field
+Location: Phill's facility training hall
+Outcome: Caleb wins with a controlled trip across her supporting leg.
+Tags: #tournament #caleb #mira #wards #no-skills
+Source: `TX-ASC-20261112-016` msgs 0005–0006 (callback 208).
+
+## FIGHT-ASC-0199 — Technique Tournament QF3: Umbra vs. Villy
+Start: TX-ASC-20261112-017 canons/ASCENDANT/transcripts/sessions/2026-11-12/TX-ASC-20261112-017/shard-001_messages-0001-0006.md msg 0002 — "Artemis steps forward to referee."
+End:   TX-ASC-20261112-017 canons/ASCENDANT/transcripts/sessions/2026-11-12/TX-ASC-20261112-017/shard-001_messages-0001-0006.md msg 0006 — "Artemis: "Clean knockdown. Umbra wins.""
+Kind: spar · Who: Umbra, Villy (both warded; no poison) · Watching: Phill, Saelira, Aven, the tournament field
+Location: Phill's facility training hall
+Outcome: Umbra wins: she trains Villy's pressure response and then changes it once he relies on it.
+Tags: #tournament #umbra #villy #wards #no-skills
+Source: `TX-ASC-20261112-017` msgs 0001–0006 (callback 208).
+
+## FIGHT-ASC-0200 — Technique Tournament QF4: Phill vs. Jake Thayne
+Start: TX-ASC-20261112-018 canons/ASCENDANT/transcripts/sessions/2026-11-12/TX-ASC-20261112-018/shard-001_messages-0001-0006.md msg 0002 — "Artemis: "Gentlemen. Ready?""
+End:   TX-ASC-20261112-018 canons/ASCENDANT/transcripts/sessions/2026-11-12/TX-ASC-20261112-018/shard-001_messages-0001-0006.md msg 0006 — "Artemis: "Clean knockdown! Phill wins!""
+Kind: spar · Who: Phill, Jake Thayne (both warded) · Watching: the tournament field
+Location: Phill's facility training hall
+Outcome: Phill wins with his refined, reset-free technique: the trip becomes a redirection across Jake's new base. Jake opened with his own attack for the first time ("Learn how to win").
+Tags: #tournament #jake #wards #no-skills #combat-model
+Source: `TX-ASC-20261112-018` msgs 0001–0006 (callback 208).
+
+## FIGHT-ASC-0201 — Technique Tournament SF1: Caleb vs. Valdemar
+Start: TX-ASC-20261112-019 canons/ASCENDANT/transcripts/sessions/2026-11-12/TX-ASC-20261112-019/shard-001_messages-0001-0010.md msg 0002 — "Caleb settles into a low, balanced stance."
+End:   TX-ASC-20261112-020 canons/ASCENDANT/transcripts/sessions/2026-11-12/TX-ASC-20261112-020/shard-001_messages-0001-0008.md msg 0002 — "Artemis: "Clean knockdown! Caleb wins!""
+Kind: spar · Who: Caleb Thayne, Valdemar (both warded) · Watching: the tournament field, the Valhal delegation
+Location: Phill's facility training hall
+Outcome: Caleb wins: told to "fight him like you deal with my bullshit", he stops overthinking, moves with Valdemar's reversal and catches his supporting ankle. Caleb advances to the final.
+Tags: #tournament #caleb #valdemar #wards #no-skills #new-valdemar
+Source: `TX-ASC-20261112-019` 0002 – `-020` 0002 (callback 208).
+
+## FIGHT-ASC-0202 — Technique Tournament SF2: Phill vs. Umbra (in progress)
+Start: TX-ASC-20261112-020 canons/ASCENDANT/transcripts/sessions/2026-11-12/TX-ASC-20261112-020/shard-001_messages-0001-0008.md msg 0006 — "Umbra's fingertips meet Phill's."
+End:   TX-ASC-20261112-020 canons/ASCENDANT/transcripts/sessions/2026-11-12/TX-ASC-20261112-020/shard-001_messages-0001-0008.md msg 0008 — "She steps into range."
+Kind: spar · Who: Phill (in Umbra's own stance, adapted), Umbra (both warded) · Watching: the tournament field
+Location: Phill's facility training hall
+Outcome: In progress at the endpoint: Phill cancels her options; Umbra starts targeting the space his corrections leave behind. Neither has fallen.
+Tags: #tournament #umbra #wards #no-skills #in-progress
+Source: `TX-ASC-20261112-020` msgs 0003–0008 (callback 208). Ongoing at `ALT-CP-20261112-048`.

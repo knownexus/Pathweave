@@ -192,3 +192,9 @@ Umbra and Novi completed the facility exercise successfully; simulation injuries
 ## 10 November (continued) — ALT-SYNC-20261110-107 (sources `TX-ASC-20261110-007`–`-011`, callbacks 188–190)
 - Villy and Viridia now know of the engagement (Viridia sends her best).
 - The Umbral Lotus shadow carries her isolated signature. She knows, and wants to learn how. A controlled test with her real shadows is open.
+
+## 11–12 November — (ALT-SYNC-20261112-113; sources `TX-ASC-20261112-001`–`-020` ("They're back", 390 msgs), callbacks 200–208)
+- Told of the rescue and its cost; concerned, not angry. Proposed back to Phill on her knees; he keeps proposing until she arranges the wedding. Has the **umbral lotus** that plays their waltz; Phill recreated her starlit shadow gown.
+- Accepted the **Court security wager** as Mistress of Shadows (deadline the wedding). Her single attempt on the library wards failed; she experienced the corridor wards ("which somehow makes that description worse").
+- Tournament administrator (random draws). **Beat Villy in QF3** (trained his pressure response, then changed it). SF2 vs Phill in progress.
+- Knows Villy's family is in the facility (private Vex) and keeps it to herself.

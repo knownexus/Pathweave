@@ -199,5 +199,14 @@
 | FIGHT-ASC-0191 | "Kill me": operatives' attempts on Phill | test | Phill vs a Court operative with a blade (others offered) | TX-ASC-20261027-008 #0066 |
 | FIGHT-ASC-0192 | Villy's graduated soul-pressure training of Phill | test | Villy (the Malefic Viper, applying non-destructive pressure), Phill | TX-ASC-20261027-010 #0033 |
 | FIGHT-ASC-0193 | Umbra vs. one hundred tiny Phills — Mira's wooden-spoon dare | other | Umbra (no skills or weapons; a wooden spoon) vs. one hundred simulated tiny Phills with tiny spoons | TX-ASC-20261102-006 #0030 |
+| FIGHT-ASC-0194 | Phill vs. Jake Thayne under the corridor wards, two rounds | spar | Phill, Jake Thayne (both suppressed to pre-System strength and speed; experience blockers removed) | TX-ASC-20261112-012 #0002 |
+| FIGHT-ASC-0195 | Phill vs. a young Valhal warrior | spar | Phill, a young Valhal warrior (both warded) | TX-ASC-20261112-014 #0010 |
+| FIGHT-ASC-0196 | Phill vs. a Valhal senior instructor | spar | Phill, a Valhal senior instructor (both warded) | TX-ASC-20261112-014 #0014 |
+| FIGHT-ASC-0197 | Technique Tournament QF1: Valdemar vs. Artemis | spar | Valdemar, Artemis (both warded) | TX-ASC-20261112-015 #0008 |
+| FIGHT-ASC-0198 | Technique Tournament QF2: Caleb vs. Mira | spar | Caleb Thayne, Mira (both warded) | TX-ASC-20261112-016 #0006 |
+| FIGHT-ASC-0199 | Technique Tournament QF3: Umbra vs. Villy | spar | Umbra, Villy (both warded; no poison) | TX-ASC-20261112-017 #0002 |
+| FIGHT-ASC-0200 | Technique Tournament QF4: Phill vs. Jake Thayne | spar | Phill, Jake Thayne (both warded) | TX-ASC-20261112-018 #0002 |
+| FIGHT-ASC-0201 | Technique Tournament SF1: Caleb vs. Valdemar | spar | Caleb Thayne, Valdemar (both warded) | TX-ASC-20261112-019 #0002 |
+| FIGHT-ASC-0202 | Technique Tournament SF2: Phill vs. Umbra (in progress) | spar | Phill (in Umbra's own stance, adapted), Umbra (both warded) | TX-ASC-20261112-020 #0006 |
 
-193 fights.
+202 fights.

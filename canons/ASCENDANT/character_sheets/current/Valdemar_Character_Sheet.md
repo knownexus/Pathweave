@@ -20,3 +20,8 @@ Direct, brutally economical, combat-literate and uninterested in unnecessary abs
 
 ## Knowledge safeguard
 Do not give Valdemar information learned only in private Phill↔Villy, private Vex DMs, or later Minaga interview material unless explicitly shared.
+
+## 12 November — (ALT-SYNC-20261112-113; sources `TX-ASC-20261112-001`–`-020` ("They're back", 390 msgs), callbacks 200–208)
+- Accepted Phill's shouted challenge at Valhal's gates with delight; joined the no-skills Technique Tournament with four warriors (two instructors and students) as compulsory "professional development". His condition: **no one's experience sealed**.
+- Beat Artemis (QF1); **lost to Caleb (SF1)** and laughed. Wants Phill's release-and-entry explained afterwards. Treats the Colosseum fight as his manifestation, not himself.
+- Knows only that Saelira and Aven are Villy's wife and daughter if told; the circumstances of their return are private.
