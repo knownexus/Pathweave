@@ -3,16 +3,16 @@
 schema: pathweave-live-capture-manifest/v2
 canon: ASCENDANT
 capture_root: canons/ASCENDANT/transcripts/live/captures
-next_sequence: 118
-total_captures: 81
-total_messages: 1338
+next_sequence: 119
+total_captures: 82
+total_messages: 1355
 last_capture:
-  id: CAP-ASC-20261112-000117
-  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261112-000117.md
-  sha256: 4368ebafbd89d24eb5ba3fa617b32c5a89df43e91cd68768795adb3e01d13936
-  message_count: 15
+  id: CAP-ASC-20261112-000118
+  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261112-000118.md
+  sha256: 4e65311644a9a45e352be07905a53c241e74d26413e1db6c99f96521a13f31e6
+  message_count: 17
   overlap_with_previous: 0
 last_message:
   role: USER
-  starts: "[[yes, do the retcon of the Phill vs caleb fight. Keep the valdemar fight, because a win against a primordial who is more interested in teaching than actually w"
-  ends: "Phill vs caleb fight. Keep the valdemar fight, because a win against a primordial who is more interested in teaching than actually winning isn't beyond belief]]"
+  starts: "((I begin designing the scenario and explaining the conditions)) *As i do this, i hold umbra close to me and show her what i'm doing with the controls*"
+  ends: "((I begin designing the scenario and explaining the conditions)) *As i do this, i hold umbra close to me and show her what i'm doing with the controls*"
