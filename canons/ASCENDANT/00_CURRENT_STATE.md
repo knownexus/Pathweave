@@ -8,7 +8,7 @@
 **Saved endpoint:** `TX-ASC-20261113-010` msg 0016, **Phill's facility training hall** (300:1), after the post-tournament exercises. **Caleb beat Eirik** in the courier-depot retrieval (3 s left). **Phill won the three-way vault extraction** against Umbra and Valdemar (no Transcendent skills; Umbra yielded; Valdemar punched an empty vault). Umbra is in Phill's arms, restored. **Exact last line (Umbra):** "I'd be very interested to see whether I could make you work as hard for eight minutes as you made us work for eighteen." She has proposed reversed roles (Phill steals something from her). The next turn is Phill's.
 **Scene status:** paused at the latest indexed evidence. New checkpoint `ALT-CP-20261113-051` at the endpoint.
 **Transcript source:** CAP 000118–000120 `TX-ASC-20261112-033`–`-035` and owner export "Pathweave scene verification" (2026-11-13T02:51Z, 164 msgs) `TX-ASC-20261113-001`–`-010` (callbacks 217–224; export msgs 0003–0041 repeat the captures). Earlier: `TX-ASC-20261112-022`–`-032` (callbacks 210–216). **Aven is a girl (she/her, 10).**
-**Rotation note:** the exact CP033 state is in `state_archive/00_CURRENT_STATE_THROUGH_ALT-CP-20261102-033.md`.
+**Rotation note:** the exact state before this rotation (including the superseded CP034 endpoint section, removed here so it can't be mistaken for a resume point) is in `state_archive/00_CURRENT_STATE_THROUGH_ALT-CP-20261113-051.md` (Git blob `afdf45c02ebb7c612de0c75049bccab9f989df51`); the CP033 state is in `state_archive/00_CURRENT_STATE_THROUGH_ALT-CP-20261102-033.md`. **The only resume point is the Resume instruction below.**
 
 ## Names — read before writing any Academy scene
 
@@ -27,21 +27,6 @@ The covers are the same people, not new characters. Each cover has its own recor
 - **Nessa (Art)** is registered and attending, independently of the four (owner ruling, `ALT-SYNC-20261103-085`). Experienced-transfer pathway after excellent entrance assessments; same intake; most core classes overlap; she chooses her own seat. Publicly she and the four are strangers, except her brief admissions introduction to Jake (Phill), who gave her a cookie. **Only Phill and Art know** — Vi, Charlie, Eli, Mira, Artemis, Eve, Novi and all Academy people do not. Her memories and abilities are fully retained; her unfamiliarity is a performance, not amnesia. She drops the act only in genuine privacy with Phill. The second-year trainee formerly recorded as Nessa is now **Brynn** (`ALT-SYNC-20261103-086`). Record: `character_sheets/covers/Nessa_cover_of_Art.md`; timetable: `reference/Court_of_Shadows_Training_Academy_Nessa_Timetable.md`; all five: `reference/Academy_Timetables_Quick_Reference.md`.
 - **"Umby"** is Phill's established private nickname for Umbra.
 - **Sable** is Phill's shadow-fox creation and Umbra's companion. Sable remains Jake Thayne's passenger from the carriage dare.
-
-## Earlier checkpoint endpoint — ALT-CP-20261102-034 (superseded for resumption)
-
-**When/where:** still the late night of the day after the Court day; Phill's soul space, after the rotating obstacle course.
-
-**Who:** Phill, Umbra, Jake Thayne, Caleb Thayne, Eve, Artemis, Mira, and Art are physically present in Phill's soul space. **Horizon**, Jake Thayne's Aegis AI, is also participating in the conversation through the console but is not physically present as a separate person. Private soul space: real names in dialogue.
-
-- **The course is over.** Every runner has now gone: Artemis, Jake, Mira, Caleb, Eve, **Art** (cleared Phill's glass maze with nothing broken), **Umbra** (cleared with 3:07 left) and **Phill** (all seven sections in **two minutes exactly**, bell at 8:00; fastest 7 s on Umbra's security room by holding its reset lever midway, slowest 29 s on Mira's cups). Group verdicts: best puzzle Eve's mutable-control room; worst Phill's press-and-hold room for Caleb; hardest solved Phill's sync room for Eve (5:23). Phill rates Umbra's security room hardest; his rerun without the lever took 2:18.74.
-- Phill's cognitive threads are internal cognition, **not a skill**, and are allowed under "no skills". Other characters must not know what he sees with them.
-- **Art:** Phill's glass-maze gift was a large Vex fox teddy and chocolates; the teddy plays a recorded telepathic "I love you, Art" and she named it **Alibi**. She cried; Phill promised to say it more and send her random messages. **Phill will stay the night with Art tonight.** Art may try pottery; the first thing she is proud of is Phill's mug (ugly on purpose).
-- **Umbra:** her revenge debts stand: Mira ("Later") and Art (the padded arm). Mira may not use "Shadelette" (Phill may). She threatens to rebuild Phill's course using all his crafting materials.
-- **Poker (told to the four newcomers):** a 1,000-chip buy-in each; Umbra ended with about 400, Phill with over 7,000 (so Jake rebought; the count is "classified"); Phill beat Jake for several hundred chips with a pair of 2s after a fake bluff tell. Jake, Caleb and Umbra, "especially Jake", are bad at poker.
-- **Sable** was introduced by Umbra to Eve, Art, Artemis and Mira: Phill made her for Umbra; she normally rides as a shadow mark on Umbra's skin (all evening, on Jake's shoulder); she owns **8,300 chips**; she climbed onto Alibi's head; Eve and Sable mirrored head tilts.
-- **Last exchange:** Phill said **Caleb "tried to sue" Sable**; Caleb disputes the wording; Umbra told him to sue Phill. The lawsuit story is not yet told.
-- Standing in the soul space: Phill's garden beside the joint poison garden with Umbra, and the upgraded training cube.
 
 ## Mechanical synchronization boundary
 
