@@ -146,3 +146,6 @@ The exact bodies of `ALT-INDEX-20261112-020` through `ALT-SYNC-20261112-119` (CP
 - **Moved verbatim** to `reference/Phill_Stat_Sheet_History.md`: the superseded attribute tables, the old §1.13 currentization text, and all former Section 2 addenda. A line-by-line check found nothing lost except the four lines deliberately rewritten.
 - The sheet goes from 118.7 KB to 93.7 KB. No value changed.
 **Targets:** `02_Phill_Stat_Sheet.md`, `reference/Phill_Stat_Sheet_History.md`. Checkpoint `ALT-CP-20261113-052` retained; next checkpoint sequence `053`.
+
+## ALT-SYNC-20261113-126 — Phill skills reference
+**Status:** PARTIAL; no story advancement. New `skill_sheets/Phill_Skills_Reference.md`: every current System skill (9 Transcendences, 22 class skills, 13 profession skills, 3 race skills, Bloodline, Shroud, Personal Authority) with description and limits, mirrored from `02_Phill_Stat_Sheet.md` Section 1; the stat sheet stays authoritative. Pointers added in the stat sheet (A7) and the skill-sheets index.

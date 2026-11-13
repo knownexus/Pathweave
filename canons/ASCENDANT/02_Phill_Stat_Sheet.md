@@ -89,6 +89,7 @@ Percentage stack: base ×1.85 (10 + 30 + 10 + 5 + 30 percent). Racial skills add
 | All titles | §1.6 |
 | Bloodline, Divine, Covenant | §1.7, §1.8, §1.8b |
 | Equipment, companions, limits | §1.9, §1.10, §1.11 |
+| Every skill with its description and limits (one file) | `skill_sheets/Phill_Skills_Reference.md` |
 | Sheet history, source priority | §1.13 |
 | Chronological log (Chapter 1 to 12 Oct) and older live syncs | `reference/Phill_Stat_Sheet_History.md` |
 | Personal Authority and causal authority | §1.14 |
