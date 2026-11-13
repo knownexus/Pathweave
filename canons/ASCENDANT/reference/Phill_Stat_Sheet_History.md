@@ -306,3 +306,222 @@ loor-95 timeskip progression: Class **349**, Profession **343**, Race **346**.
 
 
 ---
+
+---
+
+## Moved verbatim from `02_Phill_Stat_Sheet.md` at `ALT-SYNC-20261113-125`
+
+The blocks below were removed from the live stat sheet when their content was folded into its Section 1 (§1.14 Personal Authority, §1.15 current summary) and Part A. They are kept here unchanged as history. The live sheet controls current values.
+
+### Superseded attribute tables (formerly in §1.2)
+
+#### Previous reconciliation (`ALT-SYNC-20261101-064`/`-067`) — superseded by the table above; kept for method and history
+
+**Reconciliation method (owner-requested, 1 Nov).** Starting from the last exact snapshot (Race 330 / Class 332 / Profession 330, total 401,447, 0 Free Points; shown as the historical table below), the displayed values were treated as final values after the percentage stack (the resource pools are computed from them). Each was divided by its old multiplier to get base values, then the level gains and new flat title were added, and the new multiplier applied. Gains: **Race +16 levels, Class +18, Profession +20** at the established per-level bonuses (Human C +18 all; Desolation Class +60 Per/+40 Agi/+35 Str/+30 End/+25 Int/+25 Wis/+20 Will; Worthy Prey +45 Wis/+40 Int/+35 Per/+30 Will/+25 Str/+20 Tough). **Assumptions:** B-grade Class and Profession per-level bonuses are not applied (the Class evolved at 350; the Profession evolution is unchosen); no equipment attributes were added to the native values; flat title bonuses are multiplied by percentage titles; the 2,320 Free Points were then allocated as described next.
+
+**Percentage stack (active):** normal attributes ×1.85 (+10% [Prodigious Slayer of the Mighty], +30% [Divine Prodigy], +10% [Holder of a Primordial's True Blessing], +5% [Nevermore All-Star Challenger], **+30% [Armourer of the Unbound Path]**); Vitality ×1.95 (+10% [Bloodline Patriarch]); Wisdom ×1.86 (+1% [Maker of a Door for Two]); Willpower ×1.86 (+1% [A Promise Made Structural]).
+
+| Attribute | Old native (330/332/330) | Base after levels and +500 (+ Free Points) | Multiplier | **Native** | **Equipment** | **Effective (native + equipment)** |
+|---|---:|---:|---:|---:|---:|---:|
+| Strength | 42,313 | 29,217 | ×1.85 | 54,051 | +7,672 | **61,723** |
+| Agility | 50,515 | 34,098 | ×1.85 | 63,082 | +0 | **63,082** |
+| Endurance | 41,697 | 28,229 | ×1.85 | 52,224 | +9,498 | **61,722** |
+| Vitality | 34,581 | 21,746 + 2,320 = 24,066 | ×1.95 | 46,929 | +14,793 | **61,722** |
+| Toughness | 36,393 | 24,667 | ×1.85 | 45,635 | +16,087 | **61,722** |
+| Wisdom | 48,372 | 33,146 | ×1.86 | 61,651 | +71 | **61,722** |
+| Intelligence | 38,420 | 26,825 | ×1.85 | 49,626 | +12,096 | **61,722** |
+| Perception | 57,644 | 39,758 | ×1.85 | 73,552 | +0 | **73,552** |
+| Willpower | 51,512 | 34,769 | ×1.86 | 64,669 | +0 | **64,669** |
+| **Total** | 401,447 | | | **511,419** | **+60,217** (redistributed) | **571,636** |
+| **Unspent Free Points** | 0 | | | **0** (2,320 earned: 16×45 + 18×50 + 20×35; allocated below) | | |
+
+**Resource pools (current):** Health 469,290 (Vitality ×10); Mana 770,638 (Wisdom ×12.5, rounded); Stamina 600,576 (Endurance ×11.5).
+
+**Equipment (redistributed at `ALT-SYNC-20261101-067`):** the cap of **+60,217** equipment-derived attributes is unchanged in total but was **redistributed** to follow the same parity logic. Equipment points are not multiplied by the percentage stack, so they are placed where they close gaps most directly. Water-filling the effective stats gives a common level of about **61,722** for Endurance, Vitality, Toughness, Wisdom and Intelligence (Strength 61,723), while Agility (63,082), Willpower (64,669) and Perception (73,552) are already above it and receive none. Old distribution (Str +8,462, Agi +10,103, End +8,339, Tough +1,809, Wis +9,674, Per +11,528, Will +10,302, Vit and Int 0) is retained in the historical sections; it was never tied to a confirmed item set. Pools (Health, Mana, Stamina) use native values only, as before. Effective total **571,636**.
+
+**Free Point allocation (owner request, revised at `ALT-SYNC-20261101-066`):** goal: bring the lowest stats toward parity as efficiently as possible, measured on the **effective** values (native + equipment), because equipment is a fixed addition that does not receive the percentage stack. Each Free Point added to the base is multiplied by that stat's stack, so Vitality (×1.95 from [Bloodline Patriarch]) gains 1.95 per point against 1.85 for most stats. Vitality has no equipment bonus and is the lowest effective stat (42,405, against Toughness 47,444 and Intelligence 49,626), and even after +2,320 points (46,929) it is still the lowest, so **all 2,320 went to Vitality** (highest multiplier, lowest stat). This replaces the earlier native-only split (+1,979 Vitality, +341 Toughness). The equipment points are then distributed to level the remaining low stats (see Equipment above). The next stats to lift are Toughness (47,444) and Intelligence (49,626).
+
+**Not applied:** the pending B-grade Profession evolution's per-level bonuses (up to 720 per level at the selection) and Race evolution; any B-grade Class per-level bonus of [Relentless Hunter of the Living Principle] (not established). Treat these as the next reconciliation.
+
+#### Historical snapshot (last exact pre-timeskip values — superseded by the table above)
+
+**Floor 95 currentization (historical, superseded by the reconciled table above):** the level progression to Race 346 / Class 350 / Profession 343 is explicit, but the resulting native attribute totals, resource pools and unspent Free Points were not numerically reconciled in-scene. The values below remain the last exact pre-timeskip snapshot and must not be treated as current Floor-95 totals.
+
+| Attribute | Current value |  
+|---|---:|  
+| Strength | 42,313 |  
+| Agility | 50,515 |  
+| Endurance | 41,697 |  
+| Vitality | 34,581 |  
+| Toughness | 36,393 |  
+| Wisdom | 48,372 |  
+| Intelligence | 38,420 |  
+| Perception | 57,644 |  
+| Willpower | 51,512 |  
+| **Total** | **401,447** |  
+| **Free Points** | **0** |
+
+**Persistent equipment-derived attributes (last explicitly confirmed; not revoked during the timeskip):**
+
+- Strength +8,462
+- Agility +10,103
+- Endurance +8,339
+- Vitality +0
+- Toughness +1,809
+- Wisdom +9,674
+- Intelligence +0
+- Perception +11,528
+- Willpower +10,302 — **+60,217 total**, the current System equipment cap.
+
+**Pre-timeskip equipment-included effective state:**
+
+- Strength 50,775
+- Agility 60,618
+- Endurance 50,036
+- Vitality 34,581
+- Toughness 38,202
+- Wisdom 58,046
+- Intelligence 38,420
+- Perception 69,172
+- Willpower 61,814 — **effective total 461,664**. Equipment-derived attributes do not receive ordinary percentage stat amplifiers unless an explicit mechanic says otherwise.
+
+**Resource pools:**
+
+- Health 345,810 (Vitality × 10)
+- Mana 604,650 (Wisdom × 12.5)
+- Stamina 479,516 displayed (Endurance × 11.5, rounded).
+
+**Active percentage stack after the Aeon True Blessing:**
+
+- Normal attributes ×1.55
+- Vitality ×1.65
+- Wisdom ×1.56
+- Willpower ×1.56 (additive percentage modifiers expressed as final multipliers).
+
+**Per-level progression used to reconcile this total:**
+
+- Relentless Hunter of Desolation (+60 Per/+40 Agi/+35 Str/+30 End/+25 Int/+25 Wis/+20 Will, +50 Free Points/level) — *pre-B-grade Class; per-level bonuses of the B-grade `[Relentless Hunter of the Living Principle]` (CP024) are not established.*
+- Crafter of Worthy Prey (+45 Wis/+40 Int/+35 Per/+30 Will/+25 Str/+20 Tough, +35 Free Points/level)
+- Human (C) (+18 all, +45 Free Points/level).
+
+### Former §1.13 currentization and coverage text
+
+**Currentization:** **ALT-SYNC-20261022-033 (complete sync):** no new Race/Class/Profession levels; the Academy first instruction day (connection-movement relearned under restriction, threads) is recorded in `07b_Mechanics_Reference.md`, the current state and `character_sheets/covers/`. **ALT-SYNC-20261022-032 (complete sync):** later currentization is in the dated ASCENDANT sections at the end of this file (CP024 progression, SYNC025, SYNC030, SYNC032); the shadow armour is a manual skill and the phasing armour separate equipment. Section 1 was verified current through ALT-CP-20261018-022 / ALT-SYNC-20261018-020 in ASCENDANT. Sync020 adds only a bounded clarification of Novi’s independent outcome; no numeric or formal System mechanics changed. The ALT- prefix is retained as the historical durable-ID namespace from before the story-canon rename. This sync integrates exact-source non-System cognition/memory-partitioning, voluntary usable-limit, willing-subject and mindscape novice-perspective mechanics from `TX-ASC-20261018-002`. No Race/Class/Profession levels, native attributes, resources, Free Points, Transcendence count or stable demonstrated cognition-thread count changed; no new formal System skill name is established. Older checkpoint/sync/coverage labels below remain audit history and do not cap Section 1's current state.
+
+**Coverage:** Historical progression begins with Chapters 1–44c and continues through later New Canon, live checkpoints, the Floor-95 fork baseline, and the safe canon deltas recorded in **ALT-CP-20261004-003 / ALT-SYNC-20261004-003 (PARTIAL — SOURCE COVERAGE INCOMPLETE)**. **Section 1 is the living ASCENDANT mechanical state.** Current Race/Class/Profession are Human(C) 346 / Class 350 (B-grade) / Profession 350 (owner correction 1 Nov: the Profession reached 350, prompting its evolution); the native attributes, resources and free points were reconciled in 1.2 at `ALT-SYNC-20261101-064`. Phill has **nine confirmed Transcendences**, with [Instincts of the Unwritten Hunt] now the eighth, plus the persistent equipment-state layer, `[Bearer of the Unworn]`, seven stored set frameworks, the non-divine Phill↔Artemis Covenant, `[Elves]`, and the demonstrated consequence-routing/death-denial/morphology research applications. The partial-sync label reflects an unresolved raw-source coverage gap, not uncertainty about these recorded mechanical deltas. Section 2 remains chronological audit history.
+
+### Former Section 2 — dated addenda (Personal Authority text moved to the live sheet §1.14)
+
+## SECTION 2 — Archived history and current addenda
+
+The chronological progression log (Chapter 1 to `ALT-SYNC-20261012-013`) and the older live syncs were moved verbatim to `reference/Phill_Stat_Sheet_History.md` at `ALT-SYNC-20261101-069`. References to "Section 2 item N" mean the numbered entries in that file. The sections below are the later mechanical addenda that remain current.
+
+---
+
+## ASCENDANT Mechanics Currentization — ALT-SYNC-20261017-016
+
+### Crystallised intent
+Phill has a completed years-developed technique/project called **crystallised intent**. It stores pre-decided intent for later application to a target. A demonstrated `return` marble shattered on a tossed book and caused the book to freeze/return to hand. The intent fails if the requested action requires more than it can supply; it is not freely rewritten after crystallisation, though another crystallised intent or the user's own intent may layer with it. Arrows/throwing knives are plausible applications.
+
+### Gift record — Umbra's three legendary shadow daggers
+
+**Recipient/ownership:** Umbra. Phill made and gifted this set to her during dinner; this is a creator record, **not** an entry in Phill's personal carried/worn inventory.
+
+**Confirmed properties from exact source:** the set contains three legendary shadow daggers. Each can selectively become intangible/shadow-like, pass through shields, armour and other barriers that cannot stop intangible objects, and stop at a chosen depth (including halfway through an object). The wielder decides whether it interacts physically on each use. If the wielder has a Shadow affinity, a thrown dagger can recall to the wielder's hand from a distance.
+
+**Source:** `TX-ASC-20261016-001`, `shard-007_messages-0497-0568.md` (cleaned source messages 0497–0568).
+
+**Do not conflate:** the gifted trio is separate from the older knives Phill won from Umbra by wager. The older wager knives' current location/possession remains unresolved.
+
+
+### Demonstrated Desolation containment
+Small triangular devices have demonstrated threshold momentum removal and, in a four-device square, containment against Umbra's attempted movement/escape including a shadow/dark-realm transition she tried. Umbra eventually conceded the consensual challenge. This proves the tested setup against tried methods, not universal impossibility. Spoken release passphrase: **`please`**. Exact hidden mechanics remain unestablished to observers unless learned in-story.
+
+**Named (owner, `ALT-SYNC-20261104-089`):** the device is the **[Assassin Trap] (Mythical)**. It locks round a target and projects a field negating force, movement and energy, with a remote or passcode release. Its secondary function floods the interior with Desolation only on Phill's activation and safety bypass; otherwise it is mechanically inert. **[Friendly Assassin Trap] (Mythical)** has no Desolation component and is the version he primarily uses for training.
+
+### Values preserved
+No checkpoint in this sync establishes new Race/Class/Profession levels or a new Transcendence count. Existing explicit stat-sheet values remain controlling. Stable demonstrated cognition remains **1,024 threads**.
+
+
+
+## CP024 verified current progression — authority correction (2026-10-20)
+
+This section supersedes stale pre-B-grade rows above only for the explicit changed fields recorded in ALT-CP-20261019-024. Race: Human (C) level 346; Class: **[Relentless Hunter of the Living Principle] (B-grade), level 350**; Profession: **[Crafter of Worthy Prey], level 343**; confirmed Transcendences: **9**; stable demonstrated cognition: **1,024 concurrent threads**. Exact native attributes, resource pools and Free Points are unreconciled and must not be inferred.
+
+Class skill evolutions: **[Night Without Horizon] (Legendary) → [Dominion of the Horizonless Hunt] (Mythical)**; **[Predator Without a Prescribed Hunt] → [The Hunt Has No Prescribed Form] (DIVINE)**; missed level-320 choice **[The Greater Prey Draws the Hunter Higher] (Sacred) → [The Hunt Proves Its Own Reach] (DIVINE)**. The first evolution did not create prior manual shadow manipulation retroactively. Form independence requires genuinely compatible media and intact prerequisites. Proofs of Reach establish only demonstrated interactions with stronger prey, not guaranteed future success. See CP024 and the mechanics reference for bounds.
+
+## ASCENDANT index discoveries — ALT-SYNC-20261020-025
+
+Promoted from `ALT-INDEX-20261020-001` (transcripts `TX-ASC-20261018-005` … `TX-ASC-20261020-001`). Every bullet was checked against its cited source shard; quotes are exact.
+
+- **Phill** does **not** have the CP024 Class-selection options he passed over. These were offered but not chosen:
+  - **Final C-grade set** (as rewritten OOC in msg 0007): [Predator of the Immediate Moment], [Legion of the Singular Hunter], [Uncommitted Arsenal of the Hunt], [Culmination of the Relentless Hunt].
+  - **Level-320 set:** [Hunt Without Reset], [The Hunter’s Pattern Is Bait], [The Hunt Keeps What It Forces], [Hunter Outside the Pattern].
+  - **Earlier msg-0005 set:** replaced entirely in OOC after Phill's objection (msg 0006). It included [Many Bodies, One Hunt] and [The Hunt Refuses a Single Answer], and gave different text for the three names it shared with the final set. (`TX-ASC-20261019-001` msg 0005–0007, 0021)
+- **Perception sharing (demonstrated after CP024):** **Phill** can grant others his literal perception of connections and causal relationships, perception only and without interaction. He gave it in turn to **Jake**, **Umbra**, **Artemis**, **Sylphie**, **Novi**, **Mira** and **Art**. (`TX-ASC-20261019-003` msg 0024–0066)
+- **Attack-relationship suppression (demonstrated after CP024):** **Phill** can suppress the causal links by which specific people could attack him, leaving their movement and non-hostile contact intact. He stated that maintaining it "requires most of my threads to maintain". (`TX-ASC-20261019-003` msg 0038–0041)
+- **Connection-anomaly thread:** **Phill** states that he keeps a thread dedicated at all times to noticing changes in his standard connections and cataloguing anything anomalous. It flags changes for attention without deciding or necessarily interpreting them. No skill was named and no thread count was given. It is separate from the self post-death thread. See File 07b. (`TX-ASC-20261019-004` msg 0005–0006)
+- **Phase gloves:** **Phill** owns “phase gloves” and has offered them, with permanent ownership, as the prize for the Pebble Contract exercise (File 05). Their rarity, properties and origin are unrecorded, and no link to the pending phasing-armour prototype is established. (`TX-ASC-20261019-004` msg 0031–0034)
+
+## ASCENDANT index discoveries — ALT-SYNC-20261022-030
+
+Promoted from `ALT-INDEX-20261020-002` F004–F005 (`TX-ASC-20261019-026`). Quotes are exact.
+
+- **B-grade Evolution Challenge — COMPLETE (recorded at CP024).** System text: "Challenge Requirement: Demonstrate that the Hunt can overcome prey belonging unquestionably to the next Grade while the Hunter remains C-grade." "Qualifying achievement identified: Nevermore Endless Labyrinth — Section 275." "Opponent classification: True Peak B-grade." "Result: Victory." "Evolution Challenge: COMPLETE." It was evaluated retroactively in the same notification batch as Class level 350, "C-grade Class Threshold Reached" and "B-grade Class Evolution Available upon completion of outstanding Class selection". Artemis: the Race is still Human C-grade. (shard-002 msg 0154)
+- **Shadow armour — manual shadow skill, not equipment** (corrected by the owner in `ALT-SYNC-20261022-032`). Shadow wraps around Phill and tightens into plate armour; he can melt it back into himself. It is the very durable armour from the Court training exercise (Caleb's finisher could not touch it; Umbra could barely scratch it). Demonstrated: shadow spikes, blunt/sharp lashes, a damage threshold that a full-strength Jake shot cracks briefly. No System skill name, rarity or cost. (shard-001 msgs 0019, 0025, 0037, 0055–0069; `TX-ASC-20261020-006` msg 0015) **Combination with shadow skin (ALT-SYNC-20261027-049):** he can form the shadow armour on top of his living-shadow skin so the two seat into each other (voice loses its distortion; armour barely registers tenfold gravity from his authority), or wear the skin under or over his ordinary combat armour and weapons (separate equipment). Details and sources: `skill_sheets/Phill_and_Umbra_Shadow_Armour_Skin_and_Travel.md`; `TX-ASC-20261027-002` msgs 0087–0116, `-007` msgs 0142–0148.
+- **Shadow skin — active ability, not equipment** (ALT-SYNC-20261027-049): living-shadow covering produced by Deep Shadow affinity and cognitive-thread resonance with Umbra's Realm; sits beneath, over or integrated with the shadow armour or his ordinary armour; gives a resonant voice; persists at first outside the Realm. No System skill name. See the skill sheet above.
+- **Phasing armour — equipment, worn under the shadow armour.** **Finished; Divine rarity** (owner, `ALT-SYNC-20261104-089`, `TX-ASC-20261104-003` msg 0042): completed after Umbra saw the prototype; worn daily under his clothes as a contingency; design principle **survival** (intent-responsive, nothing automated unless configured; a god could bypass it with effort). Until 4 Nov only Phill knew it was finished or its rarity; Vi and Quartermaster Vale now know a Divine infiltration/escape armour exists. **Named [Odyssey Suit] (Divine; Soulbound)** (owner, `ALT-SYNC-20261104-092`; supersedes "still unnamed"): enchantments Selective Phasing, Remembered Form, Stasis of Harm, Emergency Reserve, Bound Contingency, Anchor of Return. Remembered Form cannot reverse established death or Truesoul damage; Anchor of Return costs a substantial share of the Emergency Reserve; nothing is automatic unless the wearer authorised it. **It resists or ignores magical interference unless that interference is backed by Authority** (owner, `ALT-SYNC-20261105-093`); only Authority-backed interference can block it, including Anchor of Return. Full record: `reference/Phill_Crafting_Projects.md` → Odyssey Suit. **Tested on page (`ALT-SYNC-20261105-094`):** ignored suppression; restored muscle, fracture, severed finger, a heart wound and a head shot; isolated a toxin to its 12-vial compartment; series cost about 6% of the reserve (about 10% without ambient mana). Anchor of Return costs about 30%; a contingency may overdraw from suit integrity, and more than 5% overdraw needs maintenance. Proposed to the Court as standard issue at material cost (not agreed). *(Superseded: "no stated rarity… prototype".)* Earlier: a prototype intent-locked armour with selective covered-region phasing (shown to Umbra and Caleb before the Academy plan, `ALT-CP-20261018-023`), demonstrated again as point-of-contact phasing that let an arrow pass straight through (msg 0075). It is distinct from the shadow armour. No set, cost or link to Phill's phase gloves is established. (owner-confirmed 2026-10-22 (`ALT-SYNC-20261022-032`); literal source is inside unresolved `GAP-ASC-20261018-001`)
+
+## Currentization note — ALT-SYNC-20261027-043
+
+Between 22 and 27 October no Race, Class, Profession, attribute, Transcendence-count, or equipment change is established (the thread count did change; see below). Demonstrated-capability detail (shadow skin, shadow-connection travel, thread relay, combat models, memory-seal release) is recorded in `07b_Mechanics_Reference.md` under ALT-SYNC-20261027-043 and is not a stat change. [Shadowed Assembly] is now recorded as LEGENDARY (upgraded from ANCIENT, `ALT-SYNC-20261027-044`). Phill's memories and abilities are currently **unsealed** (Umbra released the temporary seal, `TX-ASC-20261027-002`).
+
+## Currentization note — ALT-SYNC-20261027-046
+
+- **Cognition:** comfortable thread capacity is now **2,048 threads**, each roughly twice as fast as before (every thread; survives the memory re-block, but not the knowledge of how or why) (tested 27 October, `TX-ASC-20261027-011`); the earlier "1,024 stable" statements above were his last comfortably sustained configuration, not a maximum. No Transcendence-count change (9).
+- **Title earned:** [The Soul That Refused to Tire] (row added to 1.6).
+- **Authority:** gained a **causal aspect ("causal authority")**, recorded in the Personal Authority section above; observed behaviour (causal rejection, save state, mana and fatigue refresh) is in `07b_Mechanics_Reference.md` under ALT-SYNC-20261027-046. No Race/Class/Profession level, attribute or equipment change is established.
+- **Passive spiritual resistance:** Villy estimates solid to mid A-grade after the training (benchmark only, not a grade change; Phill remains B-grade Human in the sheet).
+
+## Owner rulings — ALT-SYNC-20261027-047
+- Every thread is about twice as fast as before; this and the other gains survive the memory re-block. The knowledge of how and why the speed increased does not (Jake does not know it). Under Umbra's re-block plan the techniques' knowledge also stays suppressed; that is the plan, not a separate ruling.
+- Extent of causal rejection and the save state: `skill_sheets/Phill_Causal_Rejection_and_Save_State.md`.
+
+## Currentization — the night of 27 Oct and the next morning (ALT-SYNC-20261029-056)
+
+No Race, Class, Profession, attribute, Transcendence-count or equipment change is established. Observed in play:
+- **Memory control** is Phill's alone (owner ruling); he re-blocked himself, keeping the thread gains, causal perception, authority and the crescent mark. Umbra cannot manipulate his memories, but can restore them through the emergency-restoration routes (how she released the 27 Oct seal).
+- **Cognition (as Jake, restricted stats):** normal working use up to 1,024 threads; each is about twice as fast, so crafting is noticeably faster and a handstand he could not manage is easy; with threads reduced (512, 384, 256, 192, 128, 96, 64) a one-handed handstand holds until **63**. His physical attributes remain C-grade.
+- **Sable** is a shadow construct made with [Shadowed Assembly] (Legendary): small fox, fox-level instincts, understands simple spoken instructions, has a form of memory and learns commands; independent, but returns to skin on intent and can be directed. Mechanics not otherwise specified; no new skill.
+- **Fox form:** Phill's Vex form with shadow skin can imitate Sable at fox size; he says senses and instincts change, thinking hardly does, and he is "both". Witnessed by Charlie, Eli, Vi, Lysa and Daren.
+- **Causal perception sharing** (consensual, thread-based): a narrowed view showed Keth Varun about 0.1% of what Phill perceives continually; a three-second full view used **ten of Phill's threads as a compartmentalised overflow** with no thought exchange. Phill treats the perception as background noise and says his divine patron (Aeon Clok) validated its accuracy and method.
+- **Identify Beyond Names (Transcendent)** used on a coin; Phill showed the result with name and rarity removed; it returns identity and recoverable records but not a complete timestamped chain.
+- **Moving shadow tattoos:** Phill's art; Jake and Artemis have some (Artemis a butterfly that flies around her).
+
+## Currentization — 29/30 October (ALT-SYNC-20261030-059)
+
+- **Restriction changed:** all factual and autobiographical memories (identity, relationships, level, titles, known skills) restored; combat **experiential/procedural** memory and instincts remain sealed; he re-set the boundary himself after Umbra released the safeguard. He used many abilities afterward, so the exact skill boundary is not stated (owner has not clarified).
+- **Functional immortality (stated to the brothers):** prevents ageing; effectively inexhaustible mana, health and stamina by restoring before about 1% is spent; undoes damage that does not kill instantly; can do the same for others only by active maintenance; healing for several people tested, resource restoration for several theoretical; "immortal, not invincible"; instant lethal damage can bypass it. He is **pretty sure** he could survive decapitation (untested).
+- **Spiritual pressure:** Villy puts his passive resistance at about mid A-grade; trained "to failure every 3 seconds for about 12 hours". Directed active pressure: Caleb stopped at about 14% of his current maximum sustainable active pressure, Jake Thayne at about 32% (assistant narrative estimates, not System values).
+- **Cognition:** every thread is about twice as fast and he has 2,048; normal working use at this point up to 1,024; 512 do what 1,024 did. Spending: about 50 threads admiring Umbra at a time; about 20 on Jake Thayne (more when talking); about 256 (now 128) actively predicting Jake in spars. Showing causal chains to Keth Varun used 1 thread (10 with comprehension support; about 3 for Phill).
+- **Thread loans:** Umbra 1,000 (earlier); Jake Thayne 50 → 400 → 512 with cognitive skills including precognition; wind-down must be gradual. A thread is a full independent mind and can disagree with the others. He can swap a borrower's threads for prepared ones (the arena duel replay with colour-coded branches) and share a "master" model of someone.
+- **One-time thought-directed access:** for Jake Thayne only, a block released so he could "know" anything Phill knows, consciously or unconsciously; ended afterward; Jake kept what he learned and Phill does not know what he looked at; Phill says he will not repeat it.
+- **Causal events:** copy an event (part or whole) and attach it to another event; move an impact to an earlier moment; persistent associations (cancelled); the tasting-bacon loop (an absolute sensory event does not stack); copies can be edited "to some degree" by understanding; used to study healing. **Cost** accounts for every downstream consequence (causality knows them in advance); a repeated event stops if its trigger condition can no longer be met. A check is also an information source: low cost does not mean safe.
+- **Kill-cost checks:** Caleb "very, very difficult" (hardest by a decent margin); Jake Thayne exhausted Phill almost at once; on himself, touching the connection sets off extreme perception warnings, and the shared experience made Jake's Bloodline respond with an emphatic refusal. Inference only: they are consequential, not proof of destiny.
+
+## Currentization — ALT-SYNC-20261030-060: cognition and containment
+- **[Precognative Analysis]** answered only "will her next play be a bluff?" (Umbra's: yes); observation must still find the tell. Used in Cheat and poker; precognition is usable under the current boundary.
+- **Arthur:** Phill's first thread; imprisoned in the soul space. Arthur once took 50 threads (Phill's preset warning triggered); Phill's real capacity is about ten times what Arthur believes his "full" takeover would reach (256 as the decoy; Phill runs 2,048 threads and more). Phill regained the threads and re-imprisoned him.
+- **Pre-System card magic:** altering how cards look to the viewer without changing the physical cards (seven personalised sevens). Observation: 512 threads each on three people for tell analysis.
+
+## Currentization — ALT-SYNC-20261101-063: Profession progression (1 Nov)
+- **Title:** [Armourer of the Unbound Path] (+500 all stats, +30% all stats) for creating and binding Transcendent Path-Bound equipment for another; Originator effect [The Craft Does Not Own the Bearer] (bearer-specific creations form Path relationships more readily; independent development returns stronger Records).
+- **Profession:** [Crafter of Worthy Prey] reached **Level 350** (owner correction: the scene text "Level 300" was an error), the B-grade evolution threshold; evolution quest complete and the evolution accepted; **selection pending**.
+- **Final C-grade Profession skill:** [Interface Without Assimilation] — Divine. Builds interfaces between fundamentally distinct systems (incompatible magic, souls and artificial systems, Record frameworks, permission models) without homogenising them; cannot grant permission, affinity or knowledge that does not exist. Rejected options: [The Worth of What Remains] (Sacred), [A Craft Left Open] (Sacred), [Lessons of the Living Work] (Sacred), [Provision for the Unwritten Need] (Divine), signature [Craft of the Unbound Becoming] (Divine). Next B-grade pick might be Provision if offered again.
+- **Equipment made:** [Aegis of the Unseen Horizon] bound to Jake Thayne (glove standby). Phill's own Transcendent skill and the equipment AI (true AI) are involved.
+
+## Currentization — ALT-SYNC-20261102-079: B-grade reconciliation (2 Nov)
+- **Reconciled** (owner request): Race Human (B) 350, Profession [Crafter of Unbound Worth] 351, [Evolution (B)] +1,800, [Adaptive Spirit of Man]/[Curious Spirit of Man], 320 Free Points to Vitality, equipment re-levelled. Native **594,917**, equipment **+60,217**, effective **655,134**; Health 590,490, Mana 818,488, Stamina 732,113. Method, assumptions and per-attribute table in §1.2.
+- **Supersedes** the "evolution pending/not chosen" and Level 346/350 rows in §1.1 and Part A, the Perfect Harvest row in the old Profession table, and the 1 Nov "Next B-grade pick might be Provision if offered again" note (Interface was chosen at C-grade; [Crafter of Unbound Worth] at B-grade).
+- **Still open:** B-grade Class per-level bonuses (not established); the Race-boundary assumption.
+
