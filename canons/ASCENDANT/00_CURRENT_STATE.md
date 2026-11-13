@@ -2,13 +2,13 @@
 
 **BRANCH GUARD:** ASCENDANT persistent canon only. Never use this state to update ROOT.
 
-**Current checkpoint:** ALT-CP-20261112-050 — Lantern District debrief in the facility training hall; Valdemar asks Umbra and the instructor where they came closest to losing
-**Latest sync attempt:** `ALT-SYNC-20261112-115` — PARTIAL (CAP 000117 and owner export "Resume Pathweave Roleplay" `TX-ASC-20261112-022`–`-032` indexed; older coverage/provenance remain PENDING).
+**Current checkpoint:** ALT-CP-20261113-052 — the arse-shooting robot summoned into the training hall; Valdemar wants to keep it
+**Latest sync attempt:** `ALT-SYNC-20261113-121` — PARTIAL (owner export `TX-ASC-20261113-011` indexed; older coverage/provenance remain PENDING).
 **Last complete safe-canon sync:** `ALT-SYNC-20261022-033`  
-**Saved endpoint:** `TX-ASC-20261112-032` msg 0004, **Phill's facility training hall** (300:1). **Phill won the Technique Tournament** (final vs Caleb, retconned: over in seconds). Umbra and a Valhal instructor have just finished the **Lantern District** objective simulation (both objectives met; Caleb's critique of Umbra removed by owner ruling). **Exact last line (Valdemar):** "Tell me the point where you came closest to losing… where you nearly made a decision that would have cost you your objective." Neither has answered. The next turn is Phill's.
-**Scene status:** paused at the latest indexed evidence. New checkpoint `ALT-CP-20261112-050` at the endpoint.
-**Transcript source:** CAP 000117 `TX-ASC-20261112-022` (callback 210) and owner export "Resume Pathweave Roleplay" (18:47Z, 138 msgs) `TX-ASC-20261112-023`–`-032` (callbacks 211–216; its msgs 0002–0015 repeat CAP 117). Earlier: "They're back" `-001`–`-021` (callbacks 200–209). **Aven is a girl (she/her, 10).**
-**Rotation note:** the exact CP033 state is in `state_archive/00_CURRENT_STATE_THROUGH_ALT-CP-20261102-033.md`.
+**Saved endpoint:** `TX-ASC-20261113-011` msg 0014, **Phill's facility training hall** (300:1). After the vault debrief, Phill re-ran his route as a sprint (**00:54.617** against 06:28; `EXP-ASC-0182`) and **summoned the security automaton that shot Valdemar in the arse** out of the simulation. It is in the hall, weapon lowered at Valdemar's backside, "AWAITING ENGAGEMENT AUTHORISATION". **Valdemar: "PHILL! CAN I KEEP IT?!"** Umbra asks whether it has a name. The next turn is Phill's.
+**Scene status:** paused at the latest indexed evidence. New checkpoint `ALT-CP-20261113-052` at the endpoint.
+**Transcript source:** CAP 000118–000120 `TX-ASC-20261112-033`–`-035` and owner export "Pathweave scene verification" (2026-11-13T02:51Z, 164 msgs) `TX-ASC-20261113-001`–`-010` (callbacks 217–224; export msgs 0003–0041 repeat the captures). Earlier: `TX-ASC-20261112-022`–`-032` (callbacks 210–216). **Aven is a girl (she/her, 10).**
+**Rotation note:** the exact state before this rotation (including the superseded CP034 endpoint section, removed here so it can't be mistaken for a resume point) is in `state_archive/00_CURRENT_STATE_THROUGH_ALT-CP-20261113-051.md` (Git blob `afdf45c02ebb7c612de0c75049bccab9f989df51`); the CP033 state is in `state_archive/00_CURRENT_STATE_THROUGH_ALT-CP-20261102-033.md`. **The only resume point is the Resume instruction below.**
 
 ## Names — read before writing any Academy scene
 
@@ -27,21 +27,6 @@ The covers are the same people, not new characters. Each cover has its own recor
 - **Nessa (Art)** is registered and attending, independently of the four (owner ruling, `ALT-SYNC-20261103-085`). Experienced-transfer pathway after excellent entrance assessments; same intake; most core classes overlap; she chooses her own seat. Publicly she and the four are strangers, except her brief admissions introduction to Jake (Phill), who gave her a cookie. **Only Phill and Art know** — Vi, Charlie, Eli, Mira, Artemis, Eve, Novi and all Academy people do not. Her memories and abilities are fully retained; her unfamiliarity is a performance, not amnesia. She drops the act only in genuine privacy with Phill. The second-year trainee formerly recorded as Nessa is now **Brynn** (`ALT-SYNC-20261103-086`). Record: `character_sheets/covers/Nessa_cover_of_Art.md`; timetable: `reference/Court_of_Shadows_Training_Academy_Nessa_Timetable.md`; all five: `reference/Academy_Timetables_Quick_Reference.md`.
 - **"Umby"** is Phill's established private nickname for Umbra.
 - **Sable** is Phill's shadow-fox creation and Umbra's companion. Sable remains Jake Thayne's passenger from the carriage dare.
-
-## Earlier checkpoint endpoint — ALT-CP-20261102-034 (superseded for resumption)
-
-**When/where:** still the late night of the day after the Court day; Phill's soul space, after the rotating obstacle course.
-
-**Who:** Phill, Umbra, Jake Thayne, Caleb Thayne, Eve, Artemis, Mira, and Art are physically present in Phill's soul space. **Horizon**, Jake Thayne's Aegis AI, is also participating in the conversation through the console but is not physically present as a separate person. Private soul space: real names in dialogue.
-
-- **The course is over.** Every runner has now gone: Artemis, Jake, Mira, Caleb, Eve, **Art** (cleared Phill's glass maze with nothing broken), **Umbra** (cleared with 3:07 left) and **Phill** (all seven sections in **two minutes exactly**, bell at 8:00; fastest 7 s on Umbra's security room by holding its reset lever midway, slowest 29 s on Mira's cups). Group verdicts: best puzzle Eve's mutable-control room; worst Phill's press-and-hold room for Caleb; hardest solved Phill's sync room for Eve (5:23). Phill rates Umbra's security room hardest; his rerun without the lever took 2:18.74.
-- Phill's cognitive threads are internal cognition, **not a skill**, and are allowed under "no skills". Other characters must not know what he sees with them.
-- **Art:** Phill's glass-maze gift was a large Vex fox teddy and chocolates; the teddy plays a recorded telepathic "I love you, Art" and she named it **Alibi**. She cried; Phill promised to say it more and send her random messages. **Phill will stay the night with Art tonight.** Art may try pottery; the first thing she is proud of is Phill's mug (ugly on purpose).
-- **Umbra:** her revenge debts stand: Mira ("Later") and Art (the padded arm). Mira may not use "Shadelette" (Phill may). She threatens to rebuild Phill's course using all his crafting materials.
-- **Poker (told to the four newcomers):** a 1,000-chip buy-in each; Umbra ended with about 400, Phill with over 7,000 (so Jake rebought; the count is "classified"); Phill beat Jake for several hundred chips with a pair of 2s after a fake bluff tell. Jake, Caleb and Umbra, "especially Jake", are bad at poker.
-- **Sable** was introduced by Umbra to Eve, Art, Artemis and Mira: Phill made her for Umbra; she normally rides as a shadow mark on Umbra's skin (all evening, on Jake's shoulder); she owns **8,300 chips**; she climbed onto Alibi's head; Eve and Sable mirrored head tilts.
-- **Last exchange:** Phill said **Caleb "tried to sue" Sable**; Caleb disputes the wording; Umbra told him to sue Phill. The lawsuit story is not yet told.
-- Standing in the soul space: Phill's garden beside the joint poison garden with Umbra, and the upgraded training cube.
 
 ## Mechanical synchronization boundary
 
@@ -78,18 +63,23 @@ All 1 Nov B-grade facts (Human (B) 350, Adaptive/Curious Spirit of Man, [Evoluti
 - Semantic-index backlog: **zero** as of `ALT-SYNC-20261104-089` (all packages through `TX-ASC-20261104-005` are `semantic_index: done`).
 - Chunk numbers `135`–`137` are used twice in `reference/transcript_callback_index/` (parallel indexing sessions); both sets are valid.
 
-## Resume instruction — ALT-SYNC-20261112-115
+## Resume instruction — ALT-SYNC-20261113-121
 
-**Location:** Phill's private facility, **training hall** (300:1). Private: real names. Training systems available: healing (anything short of an instant kill), lethal-prevention wards, output/physical/sense restriction, arena containment, concealed objectives and simulated environments; spectators protected.
+**Location:** Phill's private facility, **training hall** (300:1). Private: real names. The simulations are dissolved and everyone is restored.
 
-**Present:** Phill, Umbra, Jake Thayne, Caleb, Artemis, Mira, Villy (with **Noodle** round his shoulders), **Saelira and Aven**, Valdemar and his four Valhal warriors (two instructors, two students).
+**Present:** Phill, Umbra (in his arms), Jake Thayne, Caleb, Artemis, Mira, Villy (with Noodle), Saelira and Aven, Valdemar, and the Valhal delegation, including **Eirik** (the young warrior Caleb beat) and two instructors.
 
 **State:**
-- **Tournament over: Phill is champion** (final vs Caleb, `FIGHT-ASC-0203`; the CAP 117 version is superseded). **Caleb > Valdemar stands** (Valdemar was teaching). Phill's state in the final: Bloodline pulse ([Sovereign of the Hunt]), all 2,048 threads, zero-waste action on "what is true".
-- **Mira has met Saelira and Aven** as Villy's wife and daughter (she didn't press for an explanation). Saelira and Mira have bonded ("a support group"); they're revising their charts together. **The circumstances of the return are still known only to Jake, Umbra and Eve** (plus Phill and Villy).
-- **Aven is Phill's apprentice.** She has a courier-snake parts kit and his design journal and will build **Spaghetti** with him; Phill will show her "our workshop" later. Legacy: Phill may one day offer her [Legacy of the Crafter of Unbound Worth], on Villy's conditions (`EXP-ASC-0175`). Villy will tell Saelira tonight.
-- **Portrayal (owner OOC, `-028` 0015):** Umbra and Caleb are independent experts and Phill's equals, not deferential students; Umbra is one of Phill's teachers.
-- **Owner corrections (`ALT-SYNC-20261112-116`):** Umbra is an assassin with her own professional ethics, **not a hero**; she might sacrifice innocents for a mission, and Phill loves her knowing it. She isn't callous or cruel and values life: if she can save people and still complete the mission, she likely will, but she doesn't go looking to do good deeds (unless Phill's influence changes that). **Caleb's correction of Umbra in the debrief is removed** (he has no authority or experience over her; he may disagree, not correct). **Next scene: Umbra and the instructor lead the evaluation of their own choices**, answering Valdemar's question on their own terms; Caleb and Valdemar are not the authorities.
-- **Exercises:** Umbra vs the instructor (Lantern District) is done; **Caleb vs a young Valhal warrior** (objective retrieval, warrior given a modest physical advantage, abilities on) is still to run. The Court wager stands (deadline: the wedding).
+- **Exercises done:**
+  - Lantern District (Umbra and the instructor; debrief answered on their own terms).
+  - **Caleb > Eirik** (depot retrieval, 3 s left; `FIGHT-ASC-0205`).
+  - **Phill > Umbra and Valdemar** (three-way vault; `FIGHT-ASC-0206`). Phill used no Transcendent skills; he took over the security network instead (`EXP-ASC-0181`).
+- **Steve** (Independent Safety & Security Compliance Contractor) is now a **persistent simulated character** for future scenarios (`EXP-ASC-0179`). Proposed: Phill and Valdemar each try to get the same project approved by Steve, with no powers.
+- **Court training room:** Phill offered to build the Court a scenario room as part of his wedding gift. Umbra wants it, on her conditions (her people test it; instructors design scenarios without disclosing them to Phill). `EXP-ASC-0178`.
+- **Open challenges:** Umbra's reversed theft (just proposed); Valdemar wants a contest where strength and skill matter; Jake wants a hunting match; Eirik wants a match nearer his level and a rematch with Caleb.
+- **Portrayal:** owner OOC (`TX-ASC-20261113-004` 0003): a complication like Steve must not hijack an exercise or make competent characters waste time. The `07a` §17–24 anti-drift rules apply.
+- Unchanged: the Court wager (deadline the wedding), Aven's apprenticeship, and Mira knowing Saelira and Aven only as Villy's family.
 
-**Exact endpoint** `TX-ASC-20261112-032` msg 0004 (Valdemar, after the Lantern District simulation): "Tell me the point where you came closest to losing. Not the closest you came to dying. The point where you nearly made a decision that would have cost you your objective." The next turn is Phill's. No recap or advancement until RP resumes.
+- **Since then (callback 225):** the vault match took **18 min 08 s** (owner). Phill's sprint re-run reached the vault in 00:54.617 (he'd walked the first time to look at the robots). Phill has summoned the automaton that shot Valdemar into the training hall; it remembers its "previous targeting solution". Umbra's reversed theft challenge is still open.
+
+**Exact endpoint** `TX-ASC-20261113-011` msg 0014: the automaton reports "OPTIMAL TARGETING ANGLE MAINTAINED" while Valdemar asks "CAN I KEEP IT?!" and Umbra asks whether it has a name. The next turn is Phill's. No recap or advancement until RP resumes.

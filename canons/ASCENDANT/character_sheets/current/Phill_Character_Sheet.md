@@ -206,3 +206,8 @@ Apply the current Character Bible and Relationship Map identity/relationship loc
 - **Won the Technique Tournament** (final vs Caleb in seconds: Bloodline pulse, all threads, zero-waste "what is true" action; owner retcon). Taught Caleb positional reading.
 - **Aven's teacher** ("my little apprentice"): courier-snake kit and journal; causality lesson; may one day offer her his Profession Legacy on Villy's conditions.
 - Designed the Lantern District simulation.
+
+## 12–13 November — (ALT-SYNC-20261113-120; sources `TX-ASC-20261112-033`–`-035` (CAP 000118–000120) and `TX-ASC-20261113-001`–`-010` ("Pathweave scene verification", 164 msgs), callbacks 217–224)
+- Created **Steve** and the reward pop-ups. Offered the Court a training room (wedding gift).
+- **Won the three-way vault without Transcendent skills**: took over the security network, cut and repaired the vault, foamed both opponents, and defended a bunker one step from the line. Beat Umbra there and carried her across.
+- Teaching line: "I'm here to teach, not to make people feel better."

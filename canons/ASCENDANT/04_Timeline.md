@@ -1892,3 +1892,11 @@ Continuing from CP039 (sources: `TX-ASC-20261108-001`–`-006` (owner export, 55
 - **Mira is introduced to Saelira and Aven**; the partners' "support group"; Phill's baking compilation is shown (now canon step by step).
 - Phill and Villy agree conditions for a possible future Legacy offer to Aven (`EXP-ASC-0175`). Aven gets the courier-snake kit and journal (Spaghetti, `EXP-ASC-0177`) and the three-blocks causality lesson (`EXP-ASC-0176`).
 - Owner re-grounds Umbra and Caleb. Post-tournament exercises are set up; **Lantern District**: Umbra and a Valhal instructor both succeed (`FIGHT-ASC-0204`). Debrief at `ALT-CP-20261112-050`.
+
+## 12–13 November: the debriefs, Steve, the depot, the vault — (ALT-SYNC-20261113-120; sources `TX-ASC-20261112-033`–`-035` (CAP 000118–000120) and `TX-ASC-20261113-001`–`-010` ("Pathweave scene verification", 164 msgs), callbacks 217–224)
+- Umbra and the instructor answer Valdemar's debrief question themselves. Phill offers the Court a training room as part of his wedding gift (`EXP-ASC-0178`).
+- **Caleb vs Eirik** courier-depot retrieval, with three cases and Steve: **Caleb wins with 3 s left** (`FIGHT-ASC-0205`). Steve becomes a persistent character (`EXP-ASC-0179`); reward pop-ups are tested (`EXP-ASC-0180`).
+- **Three-way vault extraction:** Phill takes over the security network without Transcendent skills (`EXP-ASC-0181`), cuts and repairs the vault, foams Valdemar and Umbra, and defends a bunker at the finish line. **Umbra yields and Phill wins** (`FIGHT-ASC-0206`). Debrief at `ALT-CP-20261113-051`.
+
+## 13 November: the sprint time trial and the robot — (ALT-SYNC-20261113-121; source `TX-ASC-20261113-011` (owner export 03:19Z, 14 msgs), callback 225)
+- The vault match took 18 min 08 s (owner). Phill's sprint re-run of the route reached the vault in 00:54.617 (`EXP-ASC-0182`). He summons the automaton that shot Valdemar in the arse into the training hall (`ALT-CP-20261113-052`).

@@ -1042,3 +1042,15 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 - **Legacy:** before any future offer, Phill shows Saelira the Legacy books; Villy tells Saelira tonight.
 - **Mira and Saelira:** revising their charts and decision trees together; Saelira's list is at 17 (Villy says 18). Geoffrey Osmund Omberton the Fourth starter suggested; Aven's brass memorial plaque for Geoffrey (ask Phill first).
 - Valdemar still wants Phill's release-and-entry explained, and Phill's next fight "against someone who can actually make you fucking work for it".
+
+## Open — (ALT-SYNC-20261113-120; sources `TX-ASC-20261112-033`–`-035` (CAP 000118–000120) and `TX-ASC-20261113-001`–`-010` ("Pathweave scene verification", 164 msgs), callbacks 217–224)
+- **Umbra's reversed challenge (LIVE):** Phill steals something from her, with free choice of approach. Proposed at the endpoint.
+- **Other challenges:** Valdemar (a contest where strength, experience and skill matter; no rule rewriting); Jake (a hunting match); Eirik (a match nearer his level; a rematch with Caleb).
+- **Steve:** persistent NPC. Proposed: inspecting Valhal (hard hats), and Phill vs Valdemar getting the same project approved by Steve. Owner: he must not hijack exercises.
+- **Court training room** (`EXP-ASC-0178`): to be discussed and built later.
+- Umbra wants the Valdemar snowman and empty-vault footage, and says Phill is washing her hair next time.
+
+## Open — (ALT-SYNC-20261113-121; source `TX-ASC-20261113-011` (owner export 03:19Z, 14 msgs), callback 225)
+- **The automaton (LIVE):** summoned from the simulation, awaiting engagement authorisation and aimed at Valdemar. Valdemar asks to keep it and wants it in the training hall "to see who else it shoots in the arse". It has no name yet.
+- Umbra's reversed challenge, now specifically a genuinely difficult infiltration with **no administrative access**.
+- ~~Vault-match timing~~ resolved: 18 min 08 s.

@@ -107,3 +107,6 @@ Apply the current Character Bible and Relationship Map identity/relationship loc
 
 ## Vex icon (owner request in chat, 2026-11-12, `ALT-SYNC-20261112-118`)
 Established Vex icon: **⚖️** (`> ⚖️ **Caleb:** text`).
+
+## 12–13 November — (ALT-SYNC-20261113-120; sources `TX-ASC-20261112-033`–`-035` (CAP 000118–000120) and `TX-ASC-20261113-001`–`-010` ("Pathweave scene verification", 164 msgs), callbacks 217–224)
+- **Beat Eirik** in the depot retrieval with 3 s left (lost a jacket and a boot). Owned his mistake: 15 minutes spent gathering information and toying with Steve. Owner OOC: he must act decisively, not wait for the plot.

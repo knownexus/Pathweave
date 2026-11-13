@@ -210,5 +210,7 @@
 | FIGHT-ASC-0202 | Technique Tournament SF2: Phill vs. Umbra | spar | Phill (in Umbra's own stance, adapted), Umbra (both warded) | TX-ASC-20261112-020 #0006 |
 | FIGHT-ASC-0203 | Technique Tournament final: Phill vs. Caleb (retconned) | spar | Phill (Bloodline pulse, [Sovereign of the Hunt]; all 2,048 threads), Caleb Thayne (both warded) | TX-ASC-20261112-022 #0004 |
 | FIGHT-ASC-0204 | Lantern District simulation: Umbra vs. a Valhal instructor (concealed objectives) | trial | Umbra, a Valhal instructor (identities concealed from each other; abilities scaled to an agreed ceiling), plus a simulated assassin | TX-ASC-20261112-029 #0008 |
+| FIGHT-ASC-0205 | Caleb vs. Eirik: courier-depot retrieval (three cases, Steve) | trial | Caleb Thayne (thief) vs. Eirik of Valhal (defender; modest physical advantage; abilities on) | TX-ASC-20261113-001 #0028 |
+| FIGHT-ASC-0206 | Three-way vault extraction: Phill vs. Umbra vs. Valdemar | trial | Phill (no Transcendent skills, by his own choice), Umbra, Valdemar (physical stats equalised; other skills on; automaton security) | TX-ASC-20261113-006 #0006 |
 
-204 fights.
+206 fights.

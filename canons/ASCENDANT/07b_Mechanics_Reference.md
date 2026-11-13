@@ -1018,3 +1018,8 @@ Owner OOC (`TX-ASC-20261108-013` msg 0009, `-016` msg 0015) confirms that the fo
   - concealed objectives, simulated environments with responsive inhabitants, and recording for debriefs;
   - per-participant identity concealment (appearance, voice, aura, mannerisms).
 - **Causal bypass** (`EXP-ASC-0176`): Phill can sever and reroute a specific cause-effect link (block 1 → block 2 topples block 3 while block 2 stands).
+
+## Simulation systems and security takeover — (ALT-SYNC-20261113-120; sources `TX-ASC-20261112-033`–`-035` (CAP 000118–000120) and `TX-ASC-20261113-001`–`-010` ("Pathweave scene verification", 164 msgs), callbacks 217–224)
+- **Training-hall simulations** can host persistent simulated characters (Steve), private pop-ups for participants and spectators (bonus objectives, single-choice simulation-only rewards, role assignments) and randomised facilities whose layout is hidden from the designer. Eliminations apply when someone is incapacitated or would have taken lethal damage.
+- **Phill's non-Transcendent security takeover** (`EXP-ASC-0181`): [Perfect Desolate Separation] → [Appraisal of Form, Record, Path, and Function] → [Interface Without Assimilation] → [Desolation of the Supporting Link] (rejection protocols) → credential creation → [Repair Through Continuity]. Audits are sidestepped with [Covenants of Living Connection] plus Desolation of the Supporting Link; tamper circuits are switched with Covenants and Interface. [Harmonization of Material and Record] fuses a door into the walls. Shadow armour can seal an object inside it and fire shadow spikes.
+- **Transcendent check:** every skill used in the vault run is Ancient to Divine; none is in `02` §1.3.
