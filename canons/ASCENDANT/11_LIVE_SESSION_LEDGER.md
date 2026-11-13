@@ -11,7 +11,7 @@
 - Parent fork: ROOT (legacy `MAIN`) at `CP-20261002-004 / SYNC-20261002-003`
 - Last checkpoint ID: `ALT-CP-20261113-052`
 - Last successful **complete** safe-canon sync ID: `ALT-SYNC-20261022-033`
-- Latest sync attempt: `ALT-SYNC-20261113-124` (`PARTIAL — resume-location wording aligned; older provenance/coverage remain unresolved`)
+- Latest sync attempt: `ALT-SYNC-20261113-125` (`PARTIAL — Phill stat sheet consolidated; older provenance/coverage remain unresolved`)
 - Next checkpoint sequence: `053`
 - Pending/PARTIAL ASCENDANT checkpoints: `0` resumable. `ALT-CP-20261031-031` is **historical (not a resume point)** with open UNKNOWN-coverage provenance. **The only resume point is `ALT-CP-20261113-052` in `00_CURRENT_STATE.md`.**
 - Pending named coverage-repair items tracked here: `10`
@@ -135,3 +135,14 @@ The exact bodies of `ALT-INDEX-20261112-020` through `ALT-SYNC-20261112-119` (CP
 **Status:** PARTIAL (maintenance merged; older items remain). **Source:** owner report in chat (2026-11-13): the loader returned `SCENE_UNRESOLVED — Active Resume instruction location conflicts` after `-122`/`-123`. The error first appeared straight after `ALT-SYNC-20261112-113`, which changed the location wording: the Saved endpoint said "**Phill's facility training hall**" while the Resume instruction said "Phill's private facility, **training hall**". The last working format (`ALT-SYNC-20261111-112`) led both with the same place name ("Jake Thayne's lab…").
 - `00_CURRENT_STATE.md` now leads every location field with the same place: Saved endpoint "**the training hall** in Phill's private facility", Location "the training hall in Phill's private facility", and the Exact endpoint "(in the training hall)". **Keep this pattern in future checkpoints:** the same place name, first, in the Saved endpoint, the Resume Location and the Exact endpoint.
 **Targets:** `00_CURRENT_STATE.md`. Checkpoint `ALT-CP-20261113-052` retained; next checkpoint sequence `053`.
+
+## ALT-SYNC-20261113-125 — Phill stat sheet consolidated (no mechanical change)
+**Status:** PARTIAL (maintenance merged; older items remain). **Source:** owner request in chat (2026-11-13): fold the "currentization" entries into the current sections and move the rest to history.
+- `02_Phill_Stat_Sheet.md`:
+  - **New §1.14 Personal Authority:** the Nascent Personal Authority and causal-authority records, text unchanged; the title `07b` cites is kept.
+  - **New §1.15 current summary:** cognition 2,048 threads, Arthur, memory boundary, perception sharing and attack suppression, functional immortality, causal events and kill-cost checks, crystallised intent, shadow armour and skin, the [Odyssey Suit], [Assassin Trap], phase gloves, Sable, the Class and Profession options not taken.
+  - The stale "1,024 threads" line in §1.12 is marked superseded, and §1.13 has a short currency note.
+  - Section 2 is now a pointer.
+- **Moved verbatim** to `reference/Phill_Stat_Sheet_History.md`: the superseded attribute tables, the old §1.13 currentization text, and all former Section 2 addenda. A line-by-line check found nothing lost except the four lines deliberately rewritten.
+- The sheet goes from 118.7 KB to 93.7 KB. No value changed.
+**Targets:** `02_Phill_Stat_Sheet.md`, `reference/Phill_Stat_Sheet_History.md`. Checkpoint `ALT-CP-20261113-052` retained; next checkpoint sequence `053`.
