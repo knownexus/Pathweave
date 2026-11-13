@@ -26,39 +26,39 @@
 | [\[The Hunt Takes What Is Returned\]](#the-hunt-takes-what-is-returned) | Transcendent | Class (Transcendence) |
 | [\[The Hunter's Answer\]](#the-hunter-s-answer) | Transcendent | Transcendence |
 | [\[Wounds the Soul Remembers\]](#wounds-the-soul-remembers) | Transcendent | Class (Transcendence) |
-| [\[The Hunt Has No Prescribed Form\]](#the-hunt-has-no-prescribed-form) | Divine | Class |
-| [\[The Hunt Proves Its Own Reach\]](#the-hunt-proves-its-own-reach) | Divine | Class |
 | [\[Archery of the Unwritten Hunt\]](#archery-of-the-unwritten-hunt) | Mythical | Class |
+| [\[Arrow of Desolation\]](#arrow-of-desolation) | Ancient | Class |
+| [\[Arsenal of the Desolate Hunter\]](#arsenal-of-the-desolate-hunter) | Ancient | Class |
+| [\[Continuity of the Hunt\]](#continuity-of-the-hunt) | Legendary | Class |
+| [\[Desolate Arcana\]](#desolate-arcana) | Legendary | Class |
 | [\[Desolate Horizon\]](#desolate-horizon) | Mythical | Class |
 | [\[Desolation of the Supporting Link\]](#desolation-of-the-supporting-link) | Mythical | Class |
 | [\[Dominion of the Horizonless Hunt\]](#dominion-of-the-horizonless-hunt) | Mythical | Class |
-| [\[Reinforcement of the Living Hunt\]](#reinforcement-of-the-living-hunt) | Mythical | Class |
-| [\[The Hunt Does Not End\]](#the-hunt-does-not-end) | Mythical | Class |
-| [\[Unseen Hunter Beyond Notice\]](#unseen-hunter-beyond-notice) | Mythical | Class |
-| [\[Continuity of the Hunt\]](#continuity-of-the-hunt) | Legendary | Class |
-| [\[Desolate Arcana\]](#desolate-arcana) | Legendary | Class |
-| [\[Mark of the Relentless Hunter\]](#mark-of-the-relentless-hunter) | Legendary | Class |
-| [\[Arrow of Desolation\]](#arrow-of-desolation) | Ancient | Class |
-| [\[Arsenal of the Desolate Hunter\]](#arsenal-of-the-desolate-hunter) | Ancient | Class |
 | [\[Fangs of Desolation\]](#fangs-of-desolation) | Ancient | Class |
+| [\[Mark of the Relentless Hunter\]](#mark-of-the-relentless-hunter) | Legendary | Class |
+| [\[Reinforcement of the Living Hunt\]](#reinforcement-of-the-living-hunt) | Mythical | Class |
 | [\[Relentless Hunt\]](#relentless-hunt) | Ancient | Class |
+| [\[The Hunt Does Not End\]](#the-hunt-does-not-end) | Mythical | Class |
+| [\[The Hunt Has No Prescribed Form\]](#the-hunt-has-no-prescribed-form) | Divine | Class |
+| [\[The Hunt Proves Its Own Reach\]](#the-hunt-proves-its-own-reach) | Divine | Class |
 | [\[Twin Fangs of the Relentless Hunt\]](#twin-fangs-of-the-relentless-hunt) | Ancient | Class |
-| [\[Interface Without Assimilation\]](#interface-without-assimilation) | Divine | Profession |
+| [\[Unseen Hunter Beyond Notice\]](#unseen-hunter-beyond-notice) | Mythical | Class |
+| [\[Appraisal of Form, Record, Path, and Function\]](#appraisal-of-form-record-path-and-function) | Mythical | Profession |
 | [\[Covenants of Living Connection\]](#covenants-of-living-connection) | Sacred | Profession |
 | [\[Equipment That Walks Beside the Path\]](#equipment-that-walks-beside-the-path) | Sacred | Profession |
-| [\[Inheritance Without Possession\]](#inheritance-without-possession) | Sacred | Profession |
-| [\[Appraisal of Form, Record, Path, and Function\]](#appraisal-of-form-record-path-and-function) | Mythical | Profession |
 | [\[Form Follows the Living Legacy\]](#form-follows-the-living-legacy) | Mythical | Profession |
+| [\[Harmonization of Material and Record\]](#harmonization-of-material-and-record) | Legendary | Profession |
+| [\[Inheritance Without Possession\]](#inheritance-without-possession) | Sacred | Profession |
+| [\[Interface Without Assimilation\]](#interface-without-assimilation) | Divine | Profession |
 | [\[Legacy of Worthy Prey\]](#legacy-of-worthy-prey) | Mythical | Profession |
 | [\[Perfect Desolate Separation\]](#perfect-desolate-separation) | Mythical | Profession |
 | [\[Records of the Worthy Hunt\]](#records-of-the-worthy-hunt) | Mythical | Profession |
-| [\[Workshop of the Unbound Maker\]](#workshop-of-the-unbound-maker) | Mythical | Profession |
-| [\[Harmonization of Material and Record\]](#harmonization-of-material-and-record) | Legendary | Profession |
 | [\[Repair Through Continuity\]](#repair-through-continuity) | Legendary | Profession |
 | [\[Shadowed Assembly\]](#shadowed-assembly) | Legendary | Profession |
-| [\[The Abyss That Remembers You\]](#the-abyss-that-remembers-you) | Divine | Race |
+| [\[Workshop of the Unbound Maker\]](#workshop-of-the-unbound-maker) | Mythical | Profession |
 | [\[Adaptive Spirit of Man\]](#adaptive-spirit-of-man) | Unique | Race |
 | [\[Curious Spirit of Man\]](#curious-spirit-of-man) | Unique | Race |
+| [\[The Abyss That Remembers You\]](#the-abyss-that-remembers-you) | Divine | Race |
 | [\[Sovereign of the Hunt\]](#sovereign-of-the-hunt) | Unique | Bloodline |
 | [\[Shroud of the Primordial\]](#shroud-of-the-primordial) | Divine | Title ([Holder of a Primordial's True Blessing]) |
 | [Nascent Personal Authority — Principle-Bound](#nascent-personal-authority-principle-bound) | System recognition, not a skill | Phill's own standing |
@@ -132,20 +132,27 @@ Class: [Relentless Hunter of the Living Principle] (B-grade). Profession: [Craft
 
 The Transcendent class skills ([Convergence of the Relentless Hunt], [Stride Through Cause and Connection], [Instincts of the Unwritten Hunt], [Wounds the Soul Remembers]) are in section 1.
 
-<a id="the-hunt-has-no-prescribed-form"></a>
-### [The Hunt Has No Prescribed Form] — Divine
-- **Does:** a class skill can be expressed through any genuinely compatible combat medium where its original form is not essential (for example a bow technique through blades).
-- **Limits:** real prerequisites, authority, Records, relationships and load paths still apply. Evolved from [Predator Without a Prescribed Hunt] (Mythical), his final C-grade class pick.
-
-<a id="the-hunt-proves-its-own-reach"></a>
-### [The Hunt Proves Its Own Reach] — Divine
-- **Does:** successful interactions with stronger prey can establish specific **Proofs of Reach**, demonstrated possibilities he can build on.
-- **Limits:** a proof shows something was possible once; it does not guarantee repeat success, and prey may adapt, defend or overpower. Evolved from the recovered level-320 pick [The Greater Prey Draws the Hunter Higher] (Sacred).
-
 <a id="archery-of-the-unwritten-hunt"></a>
 ### [Archery of the Unwritten Hunt] — Mythical
 - **Does:** arrows carry bounded hunting intent and conditional behaviour (acceleration, deceleration, curve, timing, orientation can stay unresolved until flight conditions occur). **Relational Pathing:** an arrow's route may run through connections he can legitimately reach, so it can leave one relationship line and arrive from another.
 - **Limits:** arrows have no intelligence of their own. Arrows inside Jake's soulbound quiver cannot be pulled or taxed.
+
+<a id="arrow-of-desolation"></a>
+### [Arrow of Desolation] — Ancient
+- **Does:** a physical arrow carries concentrated Desolation. (Legendary → Ancient at the B-grade rarity audit, 1 Nov; function unchanged.)
+
+<a id="arsenal-of-the-desolate-hunter"></a>
+### [Arsenal of the Desolate Hunter] — Ancient
+- **Does:** treats bow and paired blades as equally his tools; fast transitions between Shadow, Desolation, mixed and mundane combat.
+
+<a id="continuity-of-the-hunt"></a>
+### [Continuity of the Hunt] — Legendary
+- **Does:** reduces lost timing, rhythm, intent and tactical continuity when he switches between weapons, Shadow, magic, stealth and direct combat. Evolved from [Seamless Hunt].
+
+<a id="desolate-arcana"></a>
+### [Desolate Arcana] — Legendary
+- **Does:** advanced shaping of Desolation.
+- **Limits:** powerful and flexible, still short of complete mastery of the concept.
 
 <a id="desolate-horizon"></a>
 ### [Desolate Horizon] — Mythical
@@ -162,54 +169,47 @@ The Transcendent class skills ([Convergence of the Relentless Hunt], [Stride Thr
 - **Does:** a broad Shadow battlefield shroud, hostile to light, outside perception, foreign mana structures and persistent hostile effects.
 - **Limits:** the System catching up to shadow manipulation Phill already did by hand; it did not create that manual work. Evolved from [Night Without Horizon] (Legendary).
 
-<a id="reinforcement-of-the-living-hunt"></a>
-### [Reinforcement of the Living Hunt] — Mythical
-- **Does:** reinforces his body along active load paths, shifting smoothly between efficient sustained output and extreme bursts; can turn force he endures into repositioning or attacks.
-- **Limits:** does not negate damage or create force.
-
-<a id="the-hunt-does-not-end"></a>
-### [The Hunt Does Not End] — Mythical
-- **Does:** during a genuine worthy hunt, binds concentration, stamina, mana efficiency, understanding, tracking and rhythm into Hunting Momentum; keeps the hunt coherent through exhaustion.
-- **Limits:** does not heal or manufacture adaptations.
-
-<a id="unseen-hunter-beyond-notice"></a>
-### [Unseen Hunter Beyond Notice] — Mythical
-- **Does:** concealment that attacks each observer channel separately (sight, mana, sound, scent, disturbance, continuity, informational priority) and may plant plausible false evidence.
-- **Limits:** not absolute invisibility.
-
-<a id="continuity-of-the-hunt"></a>
-### [Continuity of the Hunt] — Legendary
-- **Does:** reduces lost timing, rhythm, intent and tactical continuity when he switches between weapons, Shadow, magic, stealth and direct combat. Evolved from [Seamless Hunt].
-
-<a id="desolate-arcana"></a>
-### [Desolate Arcana] — Legendary
-- **Does:** advanced shaping of Desolation.
-- **Limits:** powerful and flexible, still short of complete mastery of the concept.
+<a id="fangs-of-desolation"></a>
+### [Fangs of Desolation] — Ancient
+- **Does:** contact-timed Desolation through the paired short swords; strong against compromised structures, reinforcement, wounds and linked chains. (Legendary → Ancient at the audit; function unchanged.)
 
 <a id="mark-of-the-relentless-hunter"></a>
 ### [Mark of the Relentless Hunter] — Legendary
 - **Does:** tracks a designated prey's individual existence, beyond ordinary mana-signature tracking.
 
-<a id="arrow-of-desolation"></a>
-### [Arrow of Desolation] — Ancient
-- **Does:** a physical arrow carries concentrated Desolation. (Legendary → Ancient at the B-grade rarity audit, 1 Nov; function unchanged.)
-
-<a id="arsenal-of-the-desolate-hunter"></a>
-### [Arsenal of the Desolate Hunter] — Ancient
-- **Does:** treats bow and paired blades as equally his tools; fast transitions between Shadow, Desolation, mixed and mundane combat.
-
-<a id="fangs-of-desolation"></a>
-### [Fangs of Desolation] — Ancient
-- **Does:** contact-timed Desolation through the paired short swords; strong against compromised structures, reinforcement, wounds and linked chains. (Legendary → Ancient at the audit; function unchanged.)
+<a id="reinforcement-of-the-living-hunt"></a>
+### [Reinforcement of the Living Hunt] — Mythical
+- **Does:** reinforces his body along active load paths, shifting smoothly between efficient sustained output and extreme bursts; can turn force he endures into repositioning or attacks.
+- **Limits:** does not negate damage or create force.
 
 <a id="relentless-hunt"></a>
 ### [Relentless Hunt] — Ancient
 - **Does:** builds Hunting Momentum through genuine pursuit; better tracking, navigation, efficiency and sustained pressure.
 - **Limits:** no free raw power. (Legendary → Ancient at the audit; function unchanged.)
 
+<a id="the-hunt-does-not-end"></a>
+### [The Hunt Does Not End] — Mythical
+- **Does:** during a genuine worthy hunt, binds concentration, stamina, mana efficiency, understanding, tracking and rhythm into Hunting Momentum; keeps the hunt coherent through exhaustion.
+- **Limits:** does not heal or manufacture adaptations.
+
+<a id="the-hunt-has-no-prescribed-form"></a>
+### [The Hunt Has No Prescribed Form] — Divine
+- **Does:** a class skill can be expressed through any genuinely compatible combat medium where its original form is not essential (for example a bow technique through blades).
+- **Limits:** real prerequisites, authority, Records, relationships and load paths still apply. Evolved from [Predator Without a Prescribed Hunt] (Mythical), his final C-grade class pick.
+
+<a id="the-hunt-proves-its-own-reach"></a>
+### [The Hunt Proves Its Own Reach] — Divine
+- **Does:** successful interactions with stronger prey can establish specific **Proofs of Reach**, demonstrated possibilities he can build on.
+- **Limits:** a proof shows something was possible once; it does not guarantee repeat success, and prey may adapt, defend or overpower. Evolved from the recovered level-320 pick [The Greater Prey Draws the Hunter Higher] (Sacred).
+
 <a id="twin-fangs-of-the-relentless-hunt"></a>
 ### [Twin Fangs of the Relentless Hunt] — Ancient
 - **Does:** an adaptive paired-short-sword framework: complementary blades, fast exploitation, transition and pressure.
+
+<a id="unseen-hunter-beyond-notice"></a>
+### [Unseen Hunter Beyond Notice] — Mythical
+- **Does:** concealment that attacks each observer channel separately (sight, mana, sound, scent, disturbance, continuity, informational priority) and may plant plausible false evidence.
+- **Limits:** not absolute invisibility.
 
 [↑ Back to index](#quick-index)
 
@@ -218,10 +218,10 @@ The Transcendent class skills ([Convergence of the Relentless Hunt], [Stride Thr
 <a id="profession-skills"></a>
 ## 3. Profession skills — [Crafter of Unbound Worth] (B-grade)
 
-<a id="interface-without-assimilation"></a>
-### [Interface Without Assimilation] — Divine
-- **Does:** builds interfaces between fundamentally different systems (incompatible magic, souls and artificial systems, separate Record frameworks, different permission models, mixed technologies) so they can translate, route, mediate or isolate without either adopting the other's rules. Phill's aim: authority given through an interface belongs to the holder (for example a release the other person controls without needing his goodwill).
-- **Limits:** cannot grant permission that was never given, affinity that does not exist, knowledge nobody has, or compatibility that is genuinely impossible. An interface is a third thing with its own state and failure modes. His final C-grade Profession pick (1 Nov).
+<a id="appraisal-of-form-record-path-and-function"></a>
+### [Appraisal of Form, Record, Path, and Function] — Mythical
+- **Does:** evidence-based appraisal of an item's form, Records, development, functions, compatibility and interactions; during observed use it can tell roles apart (substrate, catalyst, carrier, active property, contaminant, stabiliser, dependency). Repeated exposure refines the profile.
+- **Limits:** gives no unknown recipes, inaccessible Records or unsupported properties; inference stays inference.
 
 <a id="covenants-of-living-connection"></a>
 ### [Covenants of Living Connection] — Sacred
@@ -233,19 +233,23 @@ The Transcendent class skills ([Convergence of the Relentless Hunt], [Stride Thr
 - **Does:** equipment with a deep, valid relationship to its bearer can develop while keeping both its own identity and the bearer's independent Path.
 - **Limits:** resists, and will not create, structures that overwrite, imprison or dependency-lock a living bearer.
 
+<a id="form-follows-the-living-legacy"></a>
+### [Form Follows the Living Legacy] — Mythical
+- **Does:** a crafted form can express its current identity and Records instead of freezing a historical template.
+
+<a id="harmonization-of-material-and-record"></a>
+### [Harmonization of Material and Record] — Legendary
+- **Does:** joins materials through physical and magical compatibility and how their Records express.
+
 <a id="inheritance-without-possession"></a>
 ### [Inheritance Without Possession] — Sacred
 - **Does:** recognises a separable legacy in a valid source and guides it straight into a compatible creation, without Phill claiming it first and without the inheritor becoming the source's continuation. It can carry proven qualities, principles, affinities, Record-bearing truths, tendencies or unfinished purpose. The source may stay intact, give up what is passed on, or be consumed for a deeper inheritance.
 - **Limits:** cannot copy souls, Paths, skills, identities, ownership, authority, relationships or other inseparable Records; creates neither consent nor compatibility; cannot preserve what no longer exists. Evolved Epic → Sacred on 1 Nov from [Perfect Harvest of Worthy Prey] while crafting [Troublebug].
 
-<a id="appraisal-of-form-record-path-and-function"></a>
-### [Appraisal of Form, Record, Path, and Function] — Mythical
-- **Does:** evidence-based appraisal of an item's form, Records, development, functions, compatibility and interactions; during observed use it can tell roles apart (substrate, catalyst, carrier, active property, contaminant, stabiliser, dependency). Repeated exposure refines the profile.
-- **Limits:** gives no unknown recipes, inaccessible Records or unsupported properties; inference stays inference.
-
-<a id="form-follows-the-living-legacy"></a>
-### [Form Follows the Living Legacy] — Mythical
-- **Does:** a crafted form can express its current identity and Records instead of freezing a historical template.
+<a id="interface-without-assimilation"></a>
+### [Interface Without Assimilation] — Divine
+- **Does:** builds interfaces between fundamentally different systems (incompatible magic, souls and artificial systems, separate Record frameworks, different permission models, mixed technologies) so they can translate, route, mediate or isolate without either adopting the other's rules. Phill's aim: authority given through an interface belongs to the holder (for example a release the other person controls without needing his goodwill).
+- **Limits:** cannot grant permission that was never given, affinity that does not exist, knowledge nobody has, or compatibility that is genuinely impossible. An interface is a third thing with its own state and failure modes. His final C-grade Profession pick (1 Nov).
 
 <a id="legacy-of-worthy-prey"></a>
 ### [Legacy of Worthy Prey] — Mythical
@@ -260,14 +264,6 @@ The Transcendent class skills ([Convergence of the Relentless Hunt], [Stride Thr
 ### [Records of the Worthy Hunt] — Mythical
 - **Does:** perceives crafting-relevant Records from the hunt itself, not just from the killed creature.
 
-<a id="workshop-of-the-unbound-maker"></a>
-### [Workshop of the Unbound Maker] — Mythical
-- **Does:** a cross-disciplinary workshop combining materials, mana architecture, inscriptions, conceptual supports and Record-bearing components.
-
-<a id="harmonization-of-material-and-record"></a>
-### [Harmonization of Material and Record] — Legendary
-- **Does:** joins materials through physical and magical compatibility and how their Records express.
-
 <a id="repair-through-continuity"></a>
 ### [Repair Through Continuity] — Legendary
 - **Does:** repairs an item through continuity between its surviving structure, compatible material, and the Records of what the item has become.
@@ -277,17 +273,16 @@ The Transcendent class skills ([Convergence of the Relentless Hunt], [Stride Thr
 - **Does:** subtle, precise shadow-oriented assembly and crafting (used to make Sable).
 - **Limits:** no effect beyond the evolved concept is established. Upgraded Ancient → Legendary when he built the Shadownet translator.
 
+<a id="workshop-of-the-unbound-maker"></a>
+### [Workshop of the Unbound Maker] — Mythical
+- **Does:** a cross-disciplinary workshop combining materials, mana architecture, inscriptions, conceptual supports and Record-bearing components.
+
 [↑ Back to index](#quick-index)
 
 ---
 
 <a id="race-skills"></a>
 ## 4. Race skills — Human (B)
-
-<a id="the-abyss-that-remembers-you"></a>
-### [The Abyss That Remembers You] — Divine
-- **Does:** a passive, reactive identification defence. Casual inspection gets corrupted, contradictory records, static and mild discomfort. A persistent observer's own Records are sampled through the inspection link, distorted, and fed back as if they were Phill's corrupted records. The deeper and harder they probe, the more painful the interference and the more meaningful the false results seem. Phill receives the observer's captured Records cleanly (roughly an unprotected Identify), compartmentalised, and may leave them unread or erase them.
-- **Limits:** never reveals Phill's real hidden identity, and never shows the observer accurate information about him. It does not force anyone to keep looking. Its strength depends on Phill's capability, the observer's resistance and the identification method. Separate from the Shroud's own Identify substitution. Whether a "collector" stays in an observer afterwards is unresolved. Added by owner ruling, 10 Nov.
 
 <a id="adaptive-spirit-of-man"></a>
 ### [Adaptive Spirit of Man] — Unique
@@ -297,6 +292,11 @@ The Transcendent class skills ([Convergence of the Relentless Hunt], [Stride Thr
 <a id="curious-spirit-of-man"></a>
 ### [Curious Spirit of Man] — Unique
 - **Does:** Perception, Intelligence and Willpower +10%, same growth pattern. Genuine investigation of unknown things becomes more productive; sharpens [Sovereign of the Hunt].
+
+<a id="the-abyss-that-remembers-you"></a>
+### [The Abyss That Remembers You] — Divine
+- **Does:** a passive, reactive identification defence. Casual inspection gets corrupted, contradictory records, static and mild discomfort. A persistent observer's own Records are sampled through the inspection link, distorted, and fed back as if they were Phill's corrupted records. The deeper and harder they probe, the more painful the interference and the more meaningful the false results seem. Phill receives the observer's captured Records cleanly (roughly an unprotected Identify), compartmentalised, and may leave them unread or erase them.
+- **Limits:** never reveals Phill's real hidden identity, and never shows the observer accurate information about him. It does not force anyone to keep looking. Its strength depends on Phill's capability, the observer's resistance and the identification method. Separate from the Shroud's own Identify substitution. Whether a "collector" stays in an observer afterwards is unresolved. Added by owner ruling, 10 Nov.
 
 (Human racial skills are exempt from the B-grade rarity reduction.)
 
