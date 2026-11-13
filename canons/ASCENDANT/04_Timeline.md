@@ -1424,7 +1424,7 @@ losed.
 - During the Court walk, Umbra publicly styles Vex **Guardian of the Veil of Shadows**. Administrative structures accumulate around the Office without establishing a supernatural Veil or System title.
 - Phill and Umbra mutually say **“I love you”** privately through Vex-chat. Later, at Umbra's residence, they repeat the declarations aloud in private.
 - Phill manufactures the registered judgmental-fox Veil seal under a market-rate **₡75,000** Court commission. Umbra completes the controlled release processes for her complaint-copy paper hat and paper plane.
-- The current scene ends late on Umbra's balcony with Phill and Umbra choosing quiet reading, conversation or silence and cuddling; the hat and plane are safely nearby.
+- The scene at that time ended late on Umbra's balcony with Phill and Umbra choosing quiet reading, conversation or silence and cuddling; the hat and plane are safely nearby.
 
 ---
 

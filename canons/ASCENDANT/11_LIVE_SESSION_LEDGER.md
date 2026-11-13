@@ -11,7 +11,7 @@
 - Parent fork: ROOT (legacy `MAIN`) at `CP-20261002-004 / SYNC-20261002-003`
 - Last checkpoint ID: `ALT-CP-20261113-052`
 - Last successful **complete** safe-canon sync ID: `ALT-SYNC-20261022-033`
-- Latest sync attempt: `ALT-SYNC-20261113-122` (`PARTIAL — resume-point hygiene; older provenance/coverage remain unresolved`)
+- Latest sync attempt: `ALT-SYNC-20261113-123` (`PARTIAL — stale current-scene statements marked historical; older provenance/coverage remain unresolved`)
 - Next checkpoint sequence: `053`
 - Pending/PARTIAL ASCENDANT checkpoints: `0` resumable. `ALT-CP-20261031-031` is **historical (not a resume point)** with open UNKNOWN-coverage provenance. **The only resume point is `ALT-CP-20261113-052` in `00_CURRENT_STATE.md`.**
 - Pending named coverage-repair items tracked here: `10`
@@ -125,3 +125,8 @@ The exact bodies of `ALT-INDEX-20261112-020` through `ALT-SYNC-20261112-119` (CP
 **Status:** PARTIAL (maintenance merged; older items remain). **Source:** owner request in chat, 2026-11-13. The plugin's scene loader kept reporting a conflict in the saved resume location. Likely cause: the ledger still listed `ALT-CP-20261031-031` (Academy dorm common area) as a PENDING checkpoint alongside CP052.
 - `ALT-CP-20261031-031` reclassified **HISTORICAL — superseded for resumption**; its UNKNOWN-coverage provenance stays open. Metadata now shows `0` resumable pending checkpoints. The SYNC081/082 headings are marked historical. The Names table in `00` is marked reference-only.
 **Targets:** `11_LIVE_SESSION_LEDGER.md`, `00_CURRENT_STATE.md`. Checkpoint `ALT-CP-20261113-052` retained; next checkpoint sequence `053`.
+
+## ALT-SYNC-20261113-123 — Stale "current scene" statements marked historical (no story change)
+**Status:** PARTIAL (maintenance merged; older items remain). **Source:** owner report in chat (2026-11-13): the scene-loader warning persisted after `ALT-SYNC-20261113-122`. Several authority and mirror files still described long-past scenes as the "current scene", giving a loader rival resume locations: a Nevermore Level-100 inn side room (Villy, Minaga, Mira sheets and `01`), Miranda's place in Haven, the Nevermore lodging and City Floor 16 (`05`, Morenaga), the hydroponics lab (`05`, the facility record), Umbra's balcony (`04`), and Aeon research (the dedicated Phill sheet).
+- Each is now labelled **historical, not the current scene**, with its date or sync; no facts were changed. Stale "Minaga has no icon" lines in `01` and `07b` now point to 🎲.
+**Targets:** `01`, `04`, `05`, `07b`, the facility record, and the Phill (dedicated), Villy, Minaga, Miranda, Mira and Morenaga sheets. Checkpoint `ALT-CP-20261113-052` retained; next checkpoint sequence `053`.

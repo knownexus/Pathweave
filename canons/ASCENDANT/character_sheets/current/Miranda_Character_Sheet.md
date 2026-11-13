@@ -6,7 +6,7 @@
 
 **Currentized through:** ALT-CP-20261012-014 / ALT-SYNC-20261012-012.
 
-## Current scene / knowledge
+## Scene and knowledge at last appearance — HISTORICAL, not the current scene (the live resume point is `00_CURRENT_STATE.md`)
 - Location: Miranda's place in Haven, Earth. Present: Miranda, Jake, Phill in Vex fox form.
 - Miranda believes **Vex and Phill are separate people**. She understands Vex as an intelligent fox companion/friend associated with Jake. Preserve this boundary until an in-story reveal.
 - Phill reinforced the false model with a convincing human-Phill arrival/departure presentation while Vex remained present; Miranda accepted it as real.

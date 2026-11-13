@@ -258,7 +258,7 @@ This section supersedes stale live-thread states above where explicitly noted.
 This section supersedes the earlier live-thread status only where explicitly stated. All older open threads not mentioned remain unchanged.
 
 ### Still open / newly open  
-1. **Exact current Nevermore floor/city.** Still unresolved. Current scene is in the group's Nevermore lodging; do not infer a numbered floor.  
+1. **Exact current Nevermore floor/city.** Still unresolved. *(Historical, SYNC-20261001-001: the scene was then in the group's Nevermore lodging; not the current scene.)* Do not infer a numbered floor.  
 2. **Meira study/debrief/results obligations.** Still open.  
 3. **Thursday Jake/Goddess-Artemis distraction/outfit trial.** Still scheduled. Baseline normal gear; later final wardrobe choices hidden from the opponent; same weapons/start/arena/no interference; agreed nonlethal victory definitions apply.  
 4. **Artemis hidden Flutter/tattoo setup for Thursday.** Active and intentionally secret from Jake. Exact persistent hidden count/location remains uncertain. Temporary full-coverage Flutters are intended to vanish after the fight starts.  
@@ -567,7 +567,7 @@ This overlay records current post-CP012 status for threads materially changed si
 ## ALT-SYNC-20261017-017 source/retrieval reconciliation
 
 - **Gifted shadow daggers — properties now source-verified, not an open question.** Phill gifted Umbra three legendary shadow daggers; File 02 and Umbra's mirror record their source-backed properties. They are not the older wager knives. The older wager knives' physical location remains unresolved, so the existing open item about those knives is unchanged.
-- **Current scene outcome — still unestablished.** The latest captured scene note says Umbra has just thrown one of the gifted daggers. The surrounding arena-fight/tea turns are covered by an explicit Part-6 GAP; no winner, injury, destination or exact setting is inferred.
+- **Scene outcome at ALT-SYNC-20261017-017 (historical; not the current scene) — still unestablished.** The then-latest captured scene note says Umbra has just thrown one of the gifted daggers. The surrounding arena-fight/tea turns are covered by an explicit Part-6 GAP; no winner, injury, destination or exact setting is inferred.
 - **Coverage repair `ALT-COVERAGE-REPAIR-20261017-009` remains OPEN/PENDING.** Indexing the available tail does not supply the unavailable literal interval.
 - Existing open items remain unchanged unless explicitly resolved in their own authoritative section: the partner meeting with Phill's other partners, assassination-training assessment, any future controlled duel, conditional Chosen discussion and Court/Vex administrative follow-up.
 
@@ -951,7 +951,7 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 
 **Open:**
 - **The engagement.** Tell Art, Artemis, then Novi (partners first). The wedding vows are promised to make Umbra, Mira and Art cry.
-- **The hydroponics-lab tour** for Villy, Viridia, Jake and Eve is the current scene. Phill's hinted ingredient is one Jake knows about.
+- **The hydroponics-lab tour** for Villy, Viridia, Jake and Eve was the scene at `ALT-SYNC-20261110-105` (historical, not the current scene). Phill's hinted ingredient is one Jake knows about.
 - **Specimen 001.** The exhibit and plaque in the Materials Archive are still to be made (Eve reviews the plaque). Villy's reproduction is not yet attempted; the causal reference copy is boxed. Phill's guest lecture is planned for a millennium from now.
 - **The Phill–Villy alchemy competition** ("a year or two"; ingredient cultivation counts). The antidote vial is not Phill's entry, and Villy is testing it.
 - **Beep cubes.** Jake plans to put the 1-in-250 cube in front of Caleb. The delayed cube is still unexplained to Villy.
