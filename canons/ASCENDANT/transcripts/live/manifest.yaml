@@ -3,16 +3,16 @@
 schema: pathweave-live-capture-manifest/v2
 canon: ASCENDANT
 capture_root: canons/ASCENDANT/transcripts/live/captures
-next_sequence: 121
-total_captures: 84
-total_messages: 1396
+next_sequence: 122
+total_captures: 85
+total_messages: 1413
 last_capture:
-  id: CAP-ASC-20261112-000120
-  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261112-000120.md
-  sha256: fd226ade1315c23dfdee4c8eed88bef46509a540881259a1ac379146b55ef2d7
-  message_count: 23
-  overlap_with_previous: 1
+  id: CAP-ASC-20261113-000121
+  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261113-000121.md
+  sha256: bc6cabadab8da57f979be84d157f16ac30aefe7696ca2da13787a81c39230fe2
+  message_count: 17
+  overlap_with_previous: 0
 last_message:
   role: USER
-  starts: "*I make a pop up appear for just Eirik and the spectators to see* ((It says \"Bonus Objective completed! Claim your reward\" and offers some immediate prizes, som"
-  ends: "It says \"Bonus Objective completed! Claim your reward\" and offers some immediate prizes, some of them a temporary buff, ability or item suited to the scenario))"
+  starts: "Yeah I want a fight too. Straight arena, same safety measures to prevent death. *i look to valdemar* What kind of restraints and restrictions? I want a fight, n"
+  ends: "fight too. Straight arena, same safety measures to prevent death. *i look to valdemar* What kind of restraints and restrictions? I want a fight, not a steamroll"
