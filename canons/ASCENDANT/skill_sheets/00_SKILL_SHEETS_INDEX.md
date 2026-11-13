@@ -12,6 +12,7 @@ If a skill sheet conflicts with File 02/02b, a newer PENDING ledger entry, or an
 
 ## Files
 
+- `Phill_Skills_Reference.md` — **every System skill Phill holds** (Transcendences, Class, Profession, Race, Bloodline, Shroud, Personal Authority), each with what it does and its limits. Start here for skills.
 - `Phill_Current_Mechanics.md` — current high-value mechanical snapshot, Transcendence count, stable cognition and title changes.
 - `Phill_Transcendences_and_Core_Path_Skills.md` — fast reference for current high-impact Path/Transcendent mechanics relevant to recent ASCENDANT play.
 - `Phill_Cognitive_Architecture.md` — current demonstrated thread capacity/architecture and modeling safeguards.
