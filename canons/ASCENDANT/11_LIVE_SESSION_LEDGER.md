@@ -11,7 +11,7 @@
 - Parent fork: ROOT (legacy `MAIN`) at `CP-20261002-004 / SYNC-20261002-003`
 - Last checkpoint ID: `ALT-CP-20261113-052`
 - Last successful **complete** safe-canon sync ID: `ALT-SYNC-20261022-033`
-- Latest sync attempt: `ALT-SYNC-20261113-123` (`PARTIAL — stale current-scene statements marked historical; older provenance/coverage remain unresolved`)
+- Latest sync attempt: `ALT-SYNC-20261113-124` (`PARTIAL — resume-location wording aligned; older provenance/coverage remain unresolved`)
 - Next checkpoint sequence: `053`
 - Pending/PARTIAL ASCENDANT checkpoints: `0` resumable. `ALT-CP-20261031-031` is **historical (not a resume point)** with open UNKNOWN-coverage provenance. **The only resume point is `ALT-CP-20261113-052` in `00_CURRENT_STATE.md`.**
 - Pending named coverage-repair items tracked here: `10`
@@ -130,3 +130,8 @@ The exact bodies of `ALT-INDEX-20261112-020` through `ALT-SYNC-20261112-119` (CP
 **Status:** PARTIAL (maintenance merged; older items remain). **Source:** owner report in chat (2026-11-13): the scene-loader warning persisted after `ALT-SYNC-20261113-122`. Several authority and mirror files still described long-past scenes as the "current scene", giving a loader rival resume locations: a Nevermore Level-100 inn side room (Villy, Minaga, Mira sheets and `01`), Miranda's place in Haven, the Nevermore lodging and City Floor 16 (`05`, Morenaga), the hydroponics lab (`05`, the facility record), Umbra's balcony (`04`), and Aeon research (the dedicated Phill sheet).
 - Each is now labelled **historical, not the current scene**, with its date or sync; no facts were changed. Stale "Minaga has no icon" lines in `01` and `07b` now point to 🎲.
 **Targets:** `01`, `04`, `05`, `07b`, the facility record, and the Phill (dedicated), Villy, Minaga, Miranda, Mira and Morenaga sheets. Checkpoint `ALT-CP-20261113-052` retained; next checkpoint sequence `053`.
+
+## ALT-SYNC-20261113-124 — Resume-location wording aligned (no story change)
+**Status:** PARTIAL (maintenance merged; older items remain). **Source:** owner report in chat (2026-11-13): the loader returned `SCENE_UNRESOLVED — Active Resume instruction location conflicts` after `-122`/`-123`. The error first appeared straight after `ALT-SYNC-20261112-113`, which changed the location wording: the Saved endpoint said "**Phill's facility training hall**" while the Resume instruction said "Phill's private facility, **training hall**". The last working format (`ALT-SYNC-20261111-112`) led both with the same place name ("Jake Thayne's lab…").
+- `00_CURRENT_STATE.md` now leads every location field with the same place: Saved endpoint "**the training hall** in Phill's private facility", Location "the training hall in Phill's private facility", and the Exact endpoint "(in the training hall)". **Keep this pattern in future checkpoints:** the same place name, first, in the Saved endpoint, the Resume Location and the Exact endpoint.
+**Targets:** `00_CURRENT_STATE.md`. Checkpoint `ALT-CP-20261113-052` retained; next checkpoint sequence `053`.
