@@ -11,9 +11,9 @@
 - Parent fork: ROOT (legacy `MAIN`) at `CP-20261002-004 / SYNC-20261002-003`
 - Last checkpoint ID: `ALT-CP-20261113-052`
 - Last successful **complete** safe-canon sync ID: `ALT-SYNC-20261022-033`
-- Latest sync attempt: `ALT-SYNC-20261113-121` (`PARTIAL — TX-ASC-20261113-011 indexed; older provenance/coverage remain unresolved`)
+- Latest sync attempt: `ALT-SYNC-20261113-122` (`PARTIAL — resume-point hygiene; older provenance/coverage remain unresolved`)
 - Next checkpoint sequence: `053`
-- Pending/PARTIAL ASCENDANT checkpoints: `1` (`ALT-CP-20261031-031`)
+- Pending/PARTIAL ASCENDANT checkpoints: `0` resumable. `ALT-CP-20261031-031` is **historical (not a resume point)** with open UNKNOWN-coverage provenance. **The only resume point is `ALT-CP-20261113-052` in `00_CURRENT_STATE.md`.**
 - Pending named coverage-repair items tracked here: `10`
 - Pending named coverage repairs: `ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVERAGE-REPAIR-20261007-002`, `ALT-COVERAGE-REPAIR-20261011-005`, `ALT-COVERAGE-REPAIR-20261018-010`, `ALT-COVERAGE-REPAIR-20261018-011`, `ALT-COVERAGE-REPAIR-20261018-012`, `ALT-COVERAGE-REPAIR-20261019-013`, `ALT-COVERAGE-REPAIR-20261019-014`, `ALT-COVERAGE-REPAIR-20261021-015`, `ALT-COVERAGE-REPAIR-20261022-016`.
 
@@ -70,21 +70,21 @@ The older pending coverage repairs `ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVE
 
 ---
 
-## ALT-CP-20261031-031 — Academy dorm common area — dare game checkpoint after Umbra's nickname dare
-**Status:** PENDING (historical checkpoint; later exact sources and `ALT-SYNC-20261101-062` promoted much of this span, but this checkpoint has not been reclassified wholesale because its original UNKNOWN-coverage provenance must remain explicit).
+## ALT-CP-20261031-031 — HISTORICAL, NOT A RESUME POINT — dare-game checkpoint (31 Oct)
+**Status:** HISTORICAL — superseded for resumption; provenance still UNKNOWN (open). Scene: the Academy dorm common area, 31 Oct; long past. (Historical checkpoint; later exact sources and `ALT-SYNC-20261101-062` promoted much of this span, but this checkpoint has not been reclassified wholesale because its original UNKNOWN-coverage provenance must remain explicit).
 **Capture:** `CAP-ASC-20261031-000054`; original exact body preserved in the pre-sync ledger archive.
 **Key retained facts:** corrected dare order Caleb → Jake Thayne → Phill → Umbra → Caleb; Jake's sincere insult-first compliment to Phill; Phill's deliberately bad Academy-rule sales dare; Umbra's dare nicknames Troublebug/Foxling/Button/Shadelet. The provisional endpoint from this checkpoint is superseded by later live play.
 
 ---
 
-## ALT-SYNC-20261102-081 — export import, indexing and CP034
+## ALT-SYNC-20261102-081 — export import, indexing and CP034 (historical, not a resume point)
 **Status:** PARTIAL; no story advancement.
 
 **Actions:** imported `TX-ASC-20261102-026`/`-027` (commit `86b7984`); indexed (chunks `140`–`142`) and marked `TX-ASC-20261102-016`–`-027` done (`-013`–`-015` were indexed by `ALT-INDEX-20261102-003`); recorded and promoted CP034; rotated the ledger (exact copy: `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261102-080.md`) and the state (`state_archive/00_CURRENT_STATE_THROUGH_ALT-CP-20261102-033.md`). No fights. **Left PENDING:** B-grade Class per-level bonuses (not established); `ALT-CP-20261031-031`; older coverage repairs; index backlog `TX-ASC-20261101-006`–`-008` (content covered by `TX-ASC-20261102-011`).
 
 ---
 
-## ALT-SYNC-20261102-082 — poker tally, Sable introduced, endpoint advanced
+## ALT-SYNC-20261102-082 — poker tally, Sable introduced (historical, not a resume point)
 **Status:** PARTIAL; no story advancement.
 
 **Actions:** merged `main` (CAP-079); the CI importer had numbered the CAP-079 package `TX-ASC-20261102-026`, colliding with the owner-export package, so it is renumbered **`TX-ASC-20261102-028`** (package order fixed). Imported `TX-ASC-20261102-029` (8 msgs; follows `-027`; msgs 0001-0005 = CAP-079 msgs 0011-0015); indexed (chunk `143`); marked `-028`/`-029` done. **CP034 endpoint extended (not a new checkpoint):** 1,000-chip buy-in, Umbra about 400, Phill over 7,000 (rebuys), pair-of-2s hand against Jake; Sable introduced to Eve, Art, Artemis and Mira (8,300 chips); Caleb "tried to sue" Sable. | targets: `00_CURRENT_STATE.md`, `03_Relationship_Map.md`, `05_Open_Threads_and_Unfinished_Business.md`, `09_Open_Questions.md`, `character_sheets/current/Sable_Character_Sheet.md`, mirrors
@@ -120,3 +120,8 @@ The exact bodies of `ALT-INDEX-20261112-020` through `ALT-SYNC-20261112-119` (CP
 ## ALT-SYNC-20261113-121 — Time trial, robot, timing ruling
 **Status:** PARTIAL (merged; older items remain). **Targets:** `00_CURRENT_STATE.md`, `04`, `05`, `08`, `09`, the Valdemar current sheet, callbacks `224` (timing) and `225`, repo `reference/EXPERIMENT_INDEX.md` (`EXP-ASC-0182`) and `reference/FIGHT_INDEX.md` (`FIGHT-ASC-0206` timing) with their lists, and `transcripts/packages.yaml` (`TX-ASC-20261113-011` done). New checkpoint `ALT-CP-20261113-052`; next checkpoint sequence `053`.
 **Still open:** as `ALT-SYNC-20261111-110`, plus the sourdough-disclosure question.
+
+## ALT-SYNC-20261113-122 — Resume-point hygiene (no story change)
+**Status:** PARTIAL (maintenance merged; older items remain). **Source:** owner request in chat, 2026-11-13. The plugin's scene loader kept reporting a conflict in the saved resume location. Likely cause: the ledger still listed `ALT-CP-20261031-031` (Academy dorm common area) as a PENDING checkpoint alongside CP052.
+- `ALT-CP-20261031-031` reclassified **HISTORICAL — superseded for resumption**; its UNKNOWN-coverage provenance stays open. Metadata now shows `0` resumable pending checkpoints. The SYNC081/082 headings are marked historical. The Names table in `00` is marked reference-only.
+**Targets:** `11_LIVE_SESSION_LEDGER.md`, `00_CURRENT_STATE.md`. Checkpoint `ALT-CP-20261113-052` retained; next checkpoint sequence `053`.
