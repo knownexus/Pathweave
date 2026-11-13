@@ -2059,3 +2059,21 @@ Location: a simulated river city in Phill's facility training hall
 Outcome: Both objectives met. Umbra extracted the witness Elira Voss and the original order (CV-17-041) alive and unexposed, and took down the simulated assassin in under two seconds (alive, suicide capsule removed). The instructor disarmed the chapel device and delivered the original to the authenticated courier at the boundary, with 14 s left. In the debrief the participants evaluate their own choices; the Caleb-corrects-Umbra exchange was removed by owner ruling (`ALT-SYNC-20261112-116`).
 Tags: #umbra #valhal #simulation #objectives #assassin #negotiation
 Source: `TX-ASC-20261112-029` 0008 – `-032` 0004 (callbacks 215–216); owner additions `-029` 0009 (identity concealment) and `-030` 0003 (the assassin).
+
+## FIGHT-ASC-0205 — Caleb vs. Eirik: courier-depot retrieval (three cases, Steve)
+Start: TX-ASC-20261113-001 canons/ASCENDANT/transcripts/sessions/2026-11-13/TX-ASC-20261113-001/shard-001_messages-0001-0030.md msg 0028 — "The training hall shifted as Phill teleported both competitors"
+End:   TX-ASC-20261113-004 canons/ASCENDANT/transcripts/sessions/2026-11-13/TX-ASC-20261113-004/shard-001_messages-0001-0016.md msg 0014 — "Genuine objective extracted with 3 seconds remaining."
+Kind: trial · Who: Caleb Thayne (thief) vs. Eirik of Valhal (defender; modest physical advantage; abilities on) · Watching: Phill, Umbra, Valdemar, Villy, Jake, Artemis, Mira, Saelira, Aven, Valhal delegation
+Location: Phill's facility training hall (simulation)
+Outcome: Caleb wins with 3 s left: he takes the genuine cylinder from under Eirik's armour after watching him confirm it, tears free of a waist lift, and leaves jacket and boot behind. Eirik clipped Caleb with a decoy case (bonus objective, admitted), used [Emergency Route Lockdown] well, and went through a load-bearing wall. Debrief: Caleb wasted 15 minutes; Eirik revealed the real case; "why not just bear hug him for 20 seconds?"
+Tags: #caleb #eirik #valhal #simulation #objective #steve #trial
+Source: `TX-ASC-20261113-001` 0017 – `-005` 0012 (callbacks 218–221); CAP 119–120 overlap. Owner OOC `-004` 0003 (Steve hijacking; Caleb wasting time) corrected the second half.
+
+## FIGHT-ASC-0206 — Three-way vault extraction: Phill vs. Umbra vs. Valdemar
+Start: TX-ASC-20261113-006 canons/ASCENDANT/transcripts/sessions/2026-11-13/TX-ASC-20261113-006/shard-001_messages-0001-0012.md msg 0006 — "Deployment Point Alpha — 30:00"
+End:   TX-ASC-20261113-010 canons/ASCENDANT/transcripts/sessions/2026-11-13/TX-ASC-20261113-010/shard-001_messages-0001-0016.md msg 0008 — "Transcendent skills used: None"
+Kind: trial · Who: Phill (no Transcendent skills, by his own choice), Umbra, Valdemar (physical stats equalised; other skills on; automaton security) · Watching: Jake, Caleb, Villy, Eirik and the hall
+Location: a randomised high-tech facility in Phill's training hall
+Outcome: Phill wins. He took over the security network (`EXP-ASC-0181`), cut and repaired the vault, and was back at Alpha about 8½ minutes in. There he waited in a sealed, lit, foam-ringed bunker. Valdemar fought rerouted patrols, was foamed and nearly hit by a lift, and punched the empty vault until the end. Umbra was foamed, found the repaired vault and broke in through the ceiling. Phill pinned her with a shadow wave and tendrils, impaled her reaching hand with a shadow spike from the armour and slammed her into the wall; she yielded ("You beat me. Fairly"). He carried her across the line with 17:52 left.
+Tags: #phill #umbra #valdemar #vault #simulation #shadow-armour #no-transcendent #trial
+Source: `TX-ASC-20261113-005` 0015 – `-010` 0008 (callbacks 222–224).

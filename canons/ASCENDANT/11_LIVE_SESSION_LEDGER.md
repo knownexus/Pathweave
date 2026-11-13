@@ -9,10 +9,10 @@
 ## Ledger Metadata
 - Branch ID: `ASCENDANT` (legacy ID: `ALT`)
 - Parent fork: ROOT (legacy `MAIN`) at `CP-20261002-004 / SYNC-20261002-003`
-- Last checkpoint ID: `ALT-CP-20261112-050`
+- Last checkpoint ID: `ALT-CP-20261113-051`
 - Last successful **complete** safe-canon sync ID: `ALT-SYNC-20261022-033`
-- Latest sync attempt: `ALT-SYNC-20261112-119` (`PARTIAL — owner ruling on Villy's names; older provenance/coverage remain unresolved`)
-- Next checkpoint sequence: `051`
+- Latest sync attempt: `ALT-SYNC-20261113-120` (`PARTIAL — TX-ASC-20261112-033`–`-035` and `TX-ASC-20261113-001`–`-010` indexed; older provenance/coverage remain unresolved`)
+- Next checkpoint sequence: `052`
 - Pending/PARTIAL ASCENDANT checkpoints: `1` (`ALT-CP-20261031-031`)
 - Pending named coverage-repair items tracked here: `10`
 - Pending named coverage repairs: `ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVERAGE-REPAIR-20261007-002`, `ALT-COVERAGE-REPAIR-20261011-005`, `ALT-COVERAGE-REPAIR-20261018-010`, `ALT-COVERAGE-REPAIR-20261018-011`, `ALT-COVERAGE-REPAIR-20261018-012`, `ALT-COVERAGE-REPAIR-20261019-013`, `ALT-COVERAGE-REPAIR-20261019-014`, `ALT-COVERAGE-REPAIR-20261021-015`, `ALT-COVERAGE-REPAIR-20261022-016`.
@@ -133,3 +133,17 @@ The exact bodies of `ALT-INDEX-20261111-014` through `ALT-SYNC-20261112-114` (CP
 - Gods and Primordials who know him say Vilastromoz; strangers say the Malefic Viper; Order members use deference; Jake, Phill and their circle say Villy; Saelira, Tonken and sometimes Phill say Vilas; Aven says Papa.
 - Spelling standardised to **Vilastromoz** in ASCENDANT's non-source files. "Step-father" means Tonken (father-in-law), confirmed by the owner.
 **Targets:** `01`, `07a`, `08`, the Villy current sheet, and the spelling fix in `01`, `02`, `03`, `04`, `05`, `06`, `07b`, `09`, `10`, the character sheets and system profiles, and three reference files. Checkpoint `ALT-CP-20261112-050` retained; next checkpoint sequence `051`.
+
+## ALT-INDEX-20261113-021 — CAP 118–120 and "Pathweave scene verification": the depot, Steve, the vault
+**Status:** MERGED by `ALT-SYNC-20261113-120`.
+**Source:** CAP 000118–000120 (`TX-ASC-20261112-033`–`-035`) and the owner export 2026-11-13T02:51Z (`TX-ASC-20261113-001`–`-010`, 164 msgs; callbacks 217–224).
+- **Overlap:** export 0003–0016 = CAP 118 0003–0016; export 0003–0018 = CAP 119 0003–0018 (CAP 119's 0004 is a regenerated wording); export 0019–0041 = CAP 120 0001–0023. New from export 0042.
+- [owner OOC] Steve must not hijack exercises (`-004` 0003). [connector] scene-context returned SCENE_UNRESOLVED (`-001` 0002).
+- [index] `EXP-ASC-0178`–`0181`; `FIGHT-ASC-0205`–`0206`. [open question] vault-match timing (`09`).
+
+## ALT-CP-20261113-051 — Vault-extraction debrief; Umbra's reversed challenge
+**Status:** MERGED by `ALT-SYNC-20261113-120`. Endpoint: `TX-ASC-20261113-010` msg 0016.
+
+## ALT-SYNC-20261113-120 — CAP 118–120 and "Pathweave scene verification"
+**Status:** PARTIAL (all safe known facts merged; older items remain). **Targets:** `00_CURRENT_STATE.md`, `03`, `04`, `05`, `07b`, `08`, `09`, the facility record, `court_of_shadows/05_Phills_Role_at_the_Court.md`, the Umbra, Caleb, Valdemar and Phill current sheets, callbacks `217`–`224`, repo `reference/EXPERIMENT_INDEX.md` (`EXP-ASC-0178`–`0181`) and `reference/FIGHT_INDEX.md` (`FIGHT-ASC-0205`–`0206`) with their lists, and `transcripts/packages.yaml` (13 packages done). New checkpoint `ALT-CP-20261113-051`; next checkpoint sequence `052`.
+**Still open:** as `ALT-SYNC-20261111-110`, plus the sourdough-disclosure and vault-timing questions. Semantic-index backlog: zero.

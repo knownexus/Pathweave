@@ -70,3 +70,6 @@ Formal trial terms; first assignment and the experienced officer paired with him
 - **Return policy:** 1 subjective hour (12 s outside), then automatic release to a designated, ward-cleared HQ courtyard point with a removable "Return to Sender" label; automated Vex notice to Artemis (timestamp, operative identifier, confirmation of safe return). Identities are not broadcast.
 - **Status:** open. Umbra's own single attempt failed (`EXP-ASC-0168`).
 - Phill, Umbra, Jake Thayne and Caleb remain enrolled trainees (Jake / Vi / Charlie / Eli); the wager is separate from training.
+
+## Court training room (proposal) — (ALT-SYNC-20261113-120; sources `TX-ASC-20261112-033`–`-035` (CAP 000118–000120) and `TX-ASC-20261113-001`–`-010` ("Pathweave scene verification", 164 msgs), callbacks 217–224)
+- Phill offered to build the Court a scenario training room like his facility's (believable NPCs, safety and lethal-prevention systems, large scenarios) as part of his wedding gift. **Umbra wants it.** Her conditions: her people test the safeguards thoroughly; Court instructors design and run their own scenarios with their own intelligence, without disclosing sensitive details to Phill; and scenario design stays separate from his access to the room. Phill expects instructors to manage with a tablet and training. Not yet built (`EXP-ASC-0178`).

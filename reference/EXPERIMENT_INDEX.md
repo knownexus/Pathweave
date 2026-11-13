@@ -1667,3 +1667,39 @@ Location: Phill's facility; to be built in "our workshop"
 Question: Can Aven build a VEX-CR courier snake from a parts box and Phill's design journal, understanding it herself?
 Result: Phill gave her the full parts kit and his design journal (including failed versions, assembly, enchanting and reactions). Her plan: build the body first, then enchant only once she understands what the enchantment does. She will name it Spaghetti, will not build it without Phill, and may later adapt the design to something that flies.
 Tags: #aven #courier-snake #vex-cr #apprentice #build #planned
+
+## EXP-ASC-0178 — A scenario training room for the Court of Shadows (proposal; wedding gift)
+Start: TX-ASC-20261113-001 canons/ASCENDANT/transcripts/sessions/2026-11-13/TX-ASC-20261113-001/shard-001_messages-0001-0030.md msg 0005 — "i can probably build something like this room for the court in the future"
+End:   TX-ASC-20261113-001 canons/ASCENDANT/transcripts/sessions/2026-11-13/TX-ASC-20261113-001/shard-001_messages-0001-0030.md msg 0008 — "You do know how to court a woman."
+Kind: proposal · Status: agreed to discuss · Who: Phill, Umbra
+Location: Phill's facility training hall
+Question: Can Phill build the Court a room like his training hall, with its safety protocols, large-scale scenarios and believable simulated people?
+Result: Umbra wants it. Her conditions: her people test the safeguards; Court instructors design and run their own scenarios without disclosing operational detail to Phill; and scenario design is kept separate from his access to the room. Phill says a tablet and training would let instructors do it, and he is needed only for special requirements. He calls it part of his wedding gift; Umbra: not a dowry, "I want the man who comes home with me afterwards".
+Tags: #court #training-room #wedding #umbra #proposal
+
+## EXP-ASC-0179 — Steve: a persistent simulated safety and security contractor
+Start: TX-ASC-20261113-001 canons/ASCENDANT/transcripts/sessions/2026-11-13/TX-ASC-20261113-001/shard-001_messages-0001-0030.md msg 0021 — "I've added a safety worker who doesn't like that you're there"
+End:   TX-ASC-20261113-002 canons/ASCENDANT/transcripts/sessions/2026-11-13/TX-ASC-20261113-002/shard-001_messages-0001-0016.md msg 0016 — "Steve — Independent Safety & Security Compliance Contractor"
+Kind: NPC design · Status: done; persistent · Who: Phill (designer), Umbra (design input)
+Location: Phill's facility training simulations
+Question: Can a simulated worker be an independent, competent complication who is neither hostile nor helpful, and recur in future scenarios?
+Result: Yes. Steve began as the depot's safety officer and was made a reusable character: a travelling safety and security contractor who raises standards and enforces the latest protocols, genuinely competent and unimpressed by reputations. He found the undocumented hatch, ran an incident response, exposed a false movement notice, and filed an UNSATISFACTORY report that also criticised the prize-giver. Proposed follow-ups: Steve inspecting Valhal (hard hats); Phill and Valdemar each trying to get the same project approved by him with no powers, intimidation or bribery. Owner OOC (`TX-ASC-20261113-004` 0003): he must not hijack scenarios or eat competitors' time.
+Tags: #steve #npc #simulation #persistent #design #done
+
+## EXP-ASC-0180 — In-simulation reward and assignment pop-ups
+Start: TX-ASC-20261113-002 canons/ASCENDANT/transcripts/sessions/2026-11-13/TX-ASC-20261113-002/shard-001_messages-0001-0016.md msg 0011 — "*I make a pop up appear for just Eirik and the spectators to see*"
+End:   TX-ASC-20261113-003 canons/ASCENDANT/transcripts/sessions/2026-11-13/TX-ASC-20261113-003/shard-001_messages-0001-0014.md msg 0014 — "Excellent work, Head Office."
+Kind: demonstration · Status: done · Who: Phill (operator); recipients Eirik, then Steve
+Location: the courier depot simulation
+Question: Can Phill inject private, simulation-only rewards and role choices that participants can see but opponents can't?
+Result: Yes. Eirik's bonus objective (hit Caleb with a case and admit it) offered [Cargo Handler's Grip], [Emergency Route Lockdown] or [Reinforced Decoy Case]; he took the lockdown and used it well. Steve was offered "assist with security assessment" or "assist security detail", chose detail, and refused the tool until Phill sent a full Head Office authorisation package; he then took [Chain of Custody]. All effects are simulation-only and single-choice.
+Tags: #simulation #rewards #popup #steve #eirik #done
+
+## EXP-ASC-0181 — Taking over a security network from the inside, without Transcendent skills
+Start: TX-ASC-20261113-006 canons/ASCENDANT/transcripts/sessions/2026-11-13/TX-ASC-20261113-006/shard-001_messages-0001-0012.md msg 0005 — "*I walk over to the access terminal and use [perfect desolate separation] on the terminal housing"
+End:   TX-ASC-20261113-008 canons/ASCENDANT/transcripts/sessions/2026-11-13/TX-ASC-20261113-008/shard-001_messages-0001-0008.md msg 0008 — "Hello, love."
+Kind: technique · Status: done · Who: Phill
+Location: the three-way vault facility (randomised; layout unknown to him)
+Question: Can Phill take control of an unknown automated security system while moving, using only non-Transcendent skills?
+Result: Yes. The chain: [Perfect Desolate Separation] opens a housing; [Appraisal of Form, Record, Path, and Function] maps it; [Interface Without Assimilation] connects; [Desolation of the Supporting Link] severs rejection protocols; he creates credentials; [Repair Through Continuity] restores the panel. Pulling his profile out of an audit used [Covenants of Living Connection] plus Desolation of the Supporting Link. A tamper-circuit bypass used Covenants, Interface and Perfect Desolate Separation, then a restore. With that control he redirected patrols, ran suppression "tests", locked down the lifts, controlled lighting and scanners and set conditional traps; he dropped a lift car on Valdemar; muted the vault alarm; and repaired the vault door to hide the theft. Owner note (Phill): disrupting cameras area by area makes an intruder easy to track for someone watching the whole network.
+Tags: #security #hacking #desolation #interface #covenants #repair #no-transcendent #done

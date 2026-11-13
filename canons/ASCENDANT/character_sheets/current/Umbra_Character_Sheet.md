@@ -214,3 +214,7 @@ Umbra and Novi completed the facility exercise successfully; simulation injuries
 
 ## Vex icon (owner request in chat, 2026-11-12, `ALT-SYNC-20261112-118`)
 Established Vex icon: **🌑** (`> 🌑 **Umbra:** text`).
+
+## 12–13 November — (ALT-SYNC-20261113-120; sources `TX-ASC-20261112-033`–`-035` (CAP 000118–000120) and `TX-ASC-20261113-001`–`-010` ("Pathweave scene verification", 164 msgs), callbacks 217–224)
+- Answered Valdemar's debrief question on her own terms. Wants the Court training room, on her conditions. Calls Phill "Troublebug"; he calls her "my little moon".
+- Vault match: foamed in BETA-M16, saw through the repaired vault, broke in through the ceiling. Wounded (side, shoulder, cheek; hand impaled) and **yielded**. Her own review: she should have treated the compromised network as the enemy. She proposes the reversed theft challenge.

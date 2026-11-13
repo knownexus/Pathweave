@@ -2,12 +2,12 @@
 
 **BRANCH GUARD:** ASCENDANT persistent canon only. Never use this state to update ROOT.
 
-**Current checkpoint:** ALT-CP-20261112-050 — Lantern District debrief in the facility training hall; Valdemar asks Umbra and the instructor where they came closest to losing
-**Latest sync attempt:** `ALT-SYNC-20261112-115` — PARTIAL (CAP 000117 and owner export "Resume Pathweave Roleplay" `TX-ASC-20261112-022`–`-032` indexed; older coverage/provenance remain PENDING).
+**Current checkpoint:** ALT-CP-20261113-051 — vault-extraction debrief in the facility training hall; Umbra proposes a reversed challenge
+**Latest sync attempt:** `ALT-SYNC-20261113-120` — PARTIAL (CAP 000118–000120 and owner export "Pathweave scene verification" `TX-ASC-20261113-001`–`-010` indexed; older coverage/provenance remain PENDING).
 **Last complete safe-canon sync:** `ALT-SYNC-20261022-033`  
-**Saved endpoint:** `TX-ASC-20261112-032` msg 0004, **Phill's facility training hall** (300:1). **Phill won the Technique Tournament** (final vs Caleb, retconned: over in seconds). Umbra and a Valhal instructor have just finished the **Lantern District** objective simulation (both objectives met; Caleb's critique of Umbra removed by owner ruling). **Exact last line (Valdemar):** "Tell me the point where you came closest to losing… where you nearly made a decision that would have cost you your objective." Neither has answered. The next turn is Phill's.
-**Scene status:** paused at the latest indexed evidence. New checkpoint `ALT-CP-20261112-050` at the endpoint.
-**Transcript source:** CAP 000117 `TX-ASC-20261112-022` (callback 210) and owner export "Resume Pathweave Roleplay" (18:47Z, 138 msgs) `TX-ASC-20261112-023`–`-032` (callbacks 211–216; its msgs 0002–0015 repeat CAP 117). Earlier: "They're back" `-001`–`-021` (callbacks 200–209). **Aven is a girl (she/her, 10).**
+**Saved endpoint:** `TX-ASC-20261113-010` msg 0016, **Phill's facility training hall** (300:1), after the post-tournament exercises. **Caleb beat Eirik** in the courier-depot retrieval (3 s left). **Phill won the three-way vault extraction** against Umbra and Valdemar (no Transcendent skills; Umbra yielded; Valdemar punched an empty vault). Umbra is in Phill's arms, restored. **Exact last line (Umbra):** "I'd be very interested to see whether I could make you work as hard for eight minutes as you made us work for eighteen." She has proposed reversed roles (Phill steals something from her). The next turn is Phill's.
+**Scene status:** paused at the latest indexed evidence. New checkpoint `ALT-CP-20261113-051` at the endpoint.
+**Transcript source:** CAP 000118–000120 `TX-ASC-20261112-033`–`-035` and owner export "Pathweave scene verification" (2026-11-13T02:51Z, 164 msgs) `TX-ASC-20261113-001`–`-010` (callbacks 217–224; export msgs 0003–0041 repeat the captures). Earlier: `TX-ASC-20261112-022`–`-032` (callbacks 210–216). **Aven is a girl (she/her, 10).**
 **Rotation note:** the exact CP033 state is in `state_archive/00_CURRENT_STATE_THROUGH_ALT-CP-20261102-033.md`.
 
 ## Names — read before writing any Academy scene
@@ -78,18 +78,21 @@ All 1 Nov B-grade facts (Human (B) 350, Adaptive/Curious Spirit of Man, [Evoluti
 - Semantic-index backlog: **zero** as of `ALT-SYNC-20261104-089` (all packages through `TX-ASC-20261104-005` are `semantic_index: done`).
 - Chunk numbers `135`–`137` are used twice in `reference/transcript_callback_index/` (parallel indexing sessions); both sets are valid.
 
-## Resume instruction — ALT-SYNC-20261112-115
+## Resume instruction — ALT-SYNC-20261113-120
 
-**Location:** Phill's private facility, **training hall** (300:1). Private: real names. Training systems available: healing (anything short of an instant kill), lethal-prevention wards, output/physical/sense restriction, arena containment, concealed objectives and simulated environments; spectators protected.
+**Location:** Phill's private facility, **training hall** (300:1). Private: real names. The simulations are dissolved and everyone is restored.
 
-**Present:** Phill, Umbra, Jake Thayne, Caleb, Artemis, Mira, Villy (with **Noodle** round his shoulders), **Saelira and Aven**, Valdemar and his four Valhal warriors (two instructors, two students).
+**Present:** Phill, Umbra (in his arms), Jake Thayne, Caleb, Artemis, Mira, Villy (with Noodle), Saelira and Aven, Valdemar, and the Valhal delegation, including **Eirik** (the young warrior Caleb beat) and two instructors.
 
 **State:**
-- **Tournament over: Phill is champion** (final vs Caleb, `FIGHT-ASC-0203`; the CAP 117 version is superseded). **Caleb > Valdemar stands** (Valdemar was teaching). Phill's state in the final: Bloodline pulse ([Sovereign of the Hunt]), all 2,048 threads, zero-waste action on "what is true".
-- **Mira has met Saelira and Aven** as Villy's wife and daughter (she didn't press for an explanation). Saelira and Mira have bonded ("a support group"); they're revising their charts together. **The circumstances of the return are still known only to Jake, Umbra and Eve** (plus Phill and Villy).
-- **Aven is Phill's apprentice.** She has a courier-snake parts kit and his design journal and will build **Spaghetti** with him; Phill will show her "our workshop" later. Legacy: Phill may one day offer her [Legacy of the Crafter of Unbound Worth], on Villy's conditions (`EXP-ASC-0175`). Villy will tell Saelira tonight.
-- **Portrayal (owner OOC, `-028` 0015):** Umbra and Caleb are independent experts and Phill's equals, not deferential students; Umbra is one of Phill's teachers.
-- **Owner corrections (`ALT-SYNC-20261112-116`):** Umbra is an assassin with her own professional ethics, **not a hero**; she might sacrifice innocents for a mission, and Phill loves her knowing it. She isn't callous or cruel and values life: if she can save people and still complete the mission, she likely will, but she doesn't go looking to do good deeds (unless Phill's influence changes that). **Caleb's correction of Umbra in the debrief is removed** (he has no authority or experience over her; he may disagree, not correct). **Next scene: Umbra and the instructor lead the evaluation of their own choices**, answering Valdemar's question on their own terms; Caleb and Valdemar are not the authorities.
-- **Exercises:** Umbra vs the instructor (Lantern District) is done; **Caleb vs a young Valhal warrior** (objective retrieval, warrior given a modest physical advantage, abilities on) is still to run. The Court wager stands (deadline: the wedding).
+- **Exercises done:**
+  - Lantern District (Umbra and the instructor; debrief answered on their own terms).
+  - **Caleb > Eirik** (depot retrieval, 3 s left; `FIGHT-ASC-0205`).
+  - **Phill > Umbra and Valdemar** (three-way vault; `FIGHT-ASC-0206`). Phill used no Transcendent skills; he took over the security network instead (`EXP-ASC-0181`).
+- **Steve** (Independent Safety & Security Compliance Contractor) is now a **persistent simulated character** for future scenarios (`EXP-ASC-0179`). Proposed: Phill and Valdemar each try to get the same project approved by Steve, with no powers.
+- **Court training room:** Phill offered to build the Court a scenario room as part of his wedding gift. Umbra wants it, on her conditions (her people test it; instructors design scenarios without disclosing them to Phill). `EXP-ASC-0178`.
+- **Open challenges:** Umbra's reversed theft (just proposed); Valdemar wants a contest where strength and skill matter; Jake wants a hunting match; Eirik wants a match nearer his level and a rematch with Caleb.
+- **Portrayal:** owner OOC (`TX-ASC-20261113-004` 0003): a complication like Steve must not hijack an exercise or make competent characters waste time. The `07a` §17–24 anti-drift rules apply.
+- Unchanged: the Court wager (deadline the wedding), Aven's apprenticeship, and Mira knowing Saelira and Aven only as Villy's family.
 
-**Exact endpoint** `TX-ASC-20261112-032` msg 0004 (Valdemar, after the Lantern District simulation): "Tell me the point where you came closest to losing. Not the closest you came to dying. The point where you nearly made a decision that would have cost you your objective." The next turn is Phill's. No recap or advancement until RP resumes.
+**Exact endpoint** `TX-ASC-20261113-010` msg 0016 (Umbra): "Next time, I think I'd like the roles reversed. You trying to steal something from me, with the freedom to choose whatever approach you like… I'd be very interested to see whether I could make you work as hard for eight minutes as you made us work for eighteen." The next turn is Phill's. No recap or advancement until RP resumes.

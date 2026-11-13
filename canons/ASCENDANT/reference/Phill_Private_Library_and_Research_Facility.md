@@ -207,3 +207,8 @@ Everything can be reconfigured. Jake may change anything, designing it with Phil
 ## Update — (ALT-SYNC-20261112-115; sources `TX-ASC-20261112-022` (CAP 000117) and `-023`–`-032` ("Resume Pathweave Roleplay", 138 msgs), callbacks 210–216)
 - **Training hall systems:** healing (anything short of an instant kill), lethal-prevention wards, output/physical/sense restriction, arena containment, concealed objectives, simulated environments with responsive populations, identity concealment, and recordings that reveal hidden information only at debrief. Spectators are protected. First used for the Lantern District simulation (`FIGHT-ASC-0204`).
 - **"Our workshop":** Phill will show Aven a workshop where they'll build Spaghetti; it has not yet been shown on page.
+
+## Update — (ALT-SYNC-20261113-120; sources `TX-ASC-20261112-033`–`-035` (CAP 000118–000120) and `TX-ASC-20261113-001`–`-010` ("Pathweave scene verification", 164 msgs), callbacks 217–224)
+- **Persistent simulation character:** Steve, an Independent Safety & Security Compliance Contractor, reusable in future scenarios.
+- **Simulation features used:** private reward and role pop-ups; randomised facilities hidden from the designer; automaton security; competitor elimination on incapacitation or would-be-lethal damage; full restoration afterwards.
+- **Court training room (proposal):** Phill may build the Court a room on this model. Umbra's conditions: Court testing of the safeguards, instructor-run scenario design kept separate from Phill's access, and no disclosure of operational details to him.

@@ -560,3 +560,8 @@ Portrayal corrections the owner issued in play; the corrected version is control
 - Address rule recorded in `01` (Villy section), `07a` and the Villy current sheet.
 - **Spelling:** the canonical spelling is **Vilastromoz** (owner and source). The misspelling "Vilastramoz" was corrected throughout ASCENDANT's authority, reference and mirror files. Transcripts, chapters, archives and callback chunks keep their original spelling as source evidence. ROOT is not touched.
 - "Step-father" in the owner's note means **Tonken, Saelira's father** (Villy's father-in-law). **Confirmed by the owner.**
+
+## Corrections — (ALT-SYNC-20261113-120; sources `TX-ASC-20261112-033`–`-035` (CAP 000118–000120) and `TX-ASC-20261113-001`–`-010` ("Pathweave scene verification", 164 msgs), callbacks 217–224)
+- **Owner OOC (`TX-ASC-20261113-004` 0003):** "you've made this entire thing about Steve, and seem to be making Caleb waste time he doesn't have." Corrected in play: Caleb acts decisively, Eirik's advantage matters, and Steve is a complication, not the centre. Established events and remaining time are kept.
+- **CAP 000119 msg 0004** is a regenerated wording of the Lantern District debrief reply. The export (`TX-ASC-20261113-001` 0004) and CAP 000118 carry the displayed branch; use those. The content is the same.
+- Owner direction from `ALT-SYNC-20261112-116` was followed: Umbra and the instructor evaluated their own choices, and Valdemar gave no verdict.

@@ -1103,3 +1103,9 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 ## Owner ruling — Phill ↔ Umbra, her nature (ALT-SYNC-20261112-116; owner corrections in chat, 2026-11-12)
 - Phill knows Umbra is an assassin, infiltrator, thief and saboteur who has done "evil" things, and that she might sacrifice innocents for a mission. **He accepts and loves her knowing this; that knowing acceptance is a core part of their relationship.** Don't sanitise her into a hero to make the relationship comfortable. **Clarification (`ALT-SYNC-20261112-117`):** she is **not callous or needlessly cruel, and she values life**. **If she can save people and still complete her mission, she likely will.** But she is not the type to go around doing "good deeds", unless her relationship with Phill influences or changes that. Any drift towards doing good for its own sake should come through her relationship with Phill, not be assumed.
 - **Caleb ↔ Umbra:** Caleb does not outrank or out-experience her in operations. He may disagree with her, but he doesn't correct her.
+
+## Currentization — (ALT-SYNC-20261113-120; sources `TX-ASC-20261112-033`–`-035` (CAP 000118–000120) and `TX-ASC-20261113-001`–`-010` ("Pathweave scene verification", 164 msgs), callbacks 217–224)
+- **Phill ↔ Umbra:** "my little moon" / "my Troublebug". She'd marry him with "two chairs and a book" and refuses the Court room as a dowry ("I want the man who comes home with me"). In the vault match he hunted her, wounded her and accepted her yield; she enjoyed being outmatched and wants the reversed challenge. "Hunt me back."
+- **Phill ↔ Valdemar:** Phill showed Valdemar's own grin. Valdemar was foamed, nearly hit by a lift and made to punch an empty vault, and took it with delight ("Fair fucking play").
+- **Caleb ↔ Eirik:** mutual respect; Eirik wants a rematch ("Next time I'm hugging you").
+- **Phill ↔ Eirik:** Phill teaches bluntly ("I'm here to teach, not to make people feel better").

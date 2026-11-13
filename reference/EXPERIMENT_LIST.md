@@ -183,5 +183,9 @@
 | EXP-ASC-0175 | Phill's Profession Legacy for Aven (proposal) | proposal | agreed in principle; deferred until Aven is old enough | Phill, Villy (Saelira to be consulted) | TX-ASC-20261112-027 #0003 |
 | EXP-ASC-0176 | Causal bypass with three blocks (a lesson for Aven) | demonstration | done | Phill; for Aven | TX-ASC-20261112-028 #0005 |
 | EXP-ASC-0177 | Spaghetti: Aven builds her own courier snake (planned) | child-led build project | planned (not started) | Aven (builder), Phill (teacher) | TX-ASC-20261112-027 #0013 |
+| EXP-ASC-0178 | A scenario training room for the Court of Shadows (proposal; wedding gift) | proposal | agreed to discuss | Phill, Umbra | TX-ASC-20261113-001 #0005 |
+| EXP-ASC-0179 | Steve: a persistent simulated safety and security contractor | NPC design | done; persistent | Phill (designer), Umbra (design input) | TX-ASC-20261113-001 #0021 |
+| EXP-ASC-0180 | In-simulation reward and assignment pop-ups | demonstration | done | Phill (operator); recipients Eirik, then Steve | TX-ASC-20261113-002 #0011 |
+| EXP-ASC-0181 | Taking over a security network from the inside, without Transcendent skills | technique | done | Phill | TX-ASC-20261113-006 #0005 |
 
-177 entries.
+181 entries.
