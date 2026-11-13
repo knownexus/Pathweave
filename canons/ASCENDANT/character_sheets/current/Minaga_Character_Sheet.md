@@ -39,7 +39,7 @@ Minaga now knows:
 
 He does **not** currently know about Villy's beach house/pool or that Phill's request to meet the team intends a visit to Villy's Divine Realm.
 
-## Current scene
+## Scene at ALT-CP-20261010-011 — HISTORICAL, not the current scene (the live resume point is `00_CURRENT_STATE.md`)
 Private Level-100 Nevermore inn side room with Phill. Minaga agreed to meet the team. Phill privately Vex-messaged Villy asking whether the new Independent Director can visit. Minaga is waiting for the destination/next step.
 
 ## Vex-chat

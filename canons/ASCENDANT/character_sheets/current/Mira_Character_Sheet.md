@@ -40,8 +40,8 @@
 - Art and Artemis: fellow members of Phill's partner group; relationships remain distinct.
 - Eve/Nevermore is also an established Phill partner in current ALT.
 
-## Current scene knowledge
-Mira is not present in Phill/Minaga's current Level-100 side-room meeting. Do not give her private interview or Phill→Villy DM contents unless later shared.
+## Scene knowledge at ALT-CP-20261010-011 — HISTORICAL, not the current scene (the live resume point is `00_CURRENT_STATE.md`)
+Mira was not present in Phill/Minaga's Level-100 side-room meeting (October). Do not give her private interview or Phill→Villy DM contents unless later shared.
 
 ## Vex-chat
 Established icon: **🌿**. DMs/group visibility remain participant-only unless shared.

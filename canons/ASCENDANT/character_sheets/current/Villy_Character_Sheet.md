@@ -47,7 +47,7 @@
 - The completed beach house later served as the setting for the extended teaching/research period involving Villy, Phill and Jake.
 - Detailed source-backed room/contents/functionality reference: `canons/ASCENDANT/reference/Divine_Realm_Homes.md`.
 
-## Current scene connection
+## Scene connection at ALT-CP-20261010-011 — HISTORICAL, not the current scene (the live resume point is `00_CURRENT_STATE.md`)
 Phill has privately asked Villy via Vex-chat whether the newly appointed Independent Director, Minaga, can visit. The durable scene is waiting for Villy's reply. Minaga has not been told the intended destination is Villy's Divine Realm/beach house/pool.
 
 ## Deviation safeguard

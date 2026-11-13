@@ -149,7 +149,7 @@ Everything can be reconfigured. Jake may change anything, designing it with Phil
 ## Update — ALT-SYNC-20261110-105 (sources `TX-ASC-20261110-001`–`-005`, callbacks 182–186)
 - **Library:** Eve visited. Under "What is Identity?" is Phill's own *The Persistence of Self*. There is a library bedroom. Eight hours of library time passed in a skip (300:1).
 - **Jake's lab:** the explosion-sound projection can be switched off from Phill's tablet (Phill did so). Its reaction sphere uses the same principle as Jake's egg restoration. Described to Villy: causal isolation, temporal controls, venom chambers, an arrow-coating range, and an ordinary desk and chair.
-- **Hydroponics lab (the "botanical garden"):** Villy, Viridia, Jake and Eve are at its entrance (current scene). Villy has deliberately not looked inside.
+- **Hydroponics lab (the "botanical garden"):** Villy, Viridia, Jake and Eve were at its entrance at `ALT-SYNC-20261110-106` (historical, not the current scene). Villy has deliberately not looked inside.
 - **Kitchenette:** Eve's pancake attempts; the pan was teleported out along her relationship to it.
 
 ## Update — ALT-SYNC-20261110-106 (source `TX-ASC-20261110-006` (CAP 000115), callback 187)

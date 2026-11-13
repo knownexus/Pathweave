@@ -585,7 +585,7 @@ Therefore the existing rule remains strict:
 - Vex Publishing and Vex-Chat are active internal divisions; restructuring cannot erase obligations.
 - Minaga's concurrent manifestations are one contracting person: one board seat/vote/compensation package and shared conflict/confidentiality duties.
 - `[Cuddlebound]` is a real System title; exact mechanics live in File 02 and do not imply standing physical-contact consent.
-- Vex-chat icon correction: Phill = 🦊. Minaga has no established icon.
+- Vex-chat icon correction: Phill = 🦊. (Minaga has since been given 🎲, `ALT-SYNC-20261112-118`.)
 
 
 ### Jake bell — revised standing touch condition

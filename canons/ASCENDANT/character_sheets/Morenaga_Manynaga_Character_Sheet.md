@@ -44,7 +44,7 @@ Both retain full design-philosophy/methodology knowledge of Minaga-style dungeon
 
 ### Current status — live canon
 
-Morenaga remains a full Coalition/party member, fox-fort engineer and informal mentor to Blue's tentative dungeon-design direction. Manynaga remains part of the collective All-God Legion. No later identity/mechanical change is established. Current scene: **Morenaga** is present with the ensemble in the post-trial arena on City Floor 16; do not conflate this with Manynaga.
+Morenaga remains a full Coalition/party member, fox-fort engineer and informal mentor to Blue's tentative dungeon-design direction. Manynaga remains part of the collective All-God Legion. No later identity/mechanical change is established. Scene at that time (historical, not the current scene): **Morenaga** was present with the ensemble in the post-trial arena on City Floor 16; do not conflate this with Manynaga.
 
 ### How to play this character  
 - Always be clear which Minaga is in the scene — they are now separate characters with separate arcs, and conflating them undoes the whole point of the split.  
