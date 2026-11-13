@@ -1703,3 +1703,12 @@ Location: the three-way vault facility (randomised; layout unknown to him)
 Question: Can Phill take control of an unknown automated security system while moving, using only non-Transcendent skills?
 Result: Yes. The chain: [Perfect Desolate Separation] opens a housing; [Appraisal of Form, Record, Path, and Function] maps it; [Interface Without Assimilation] connects; [Desolation of the Supporting Link] severs rejection protocols; he creates credentials; [Repair Through Continuity] restores the panel. Pulling his profile out of an audit used [Covenants of Living Connection] plus Desolation of the Supporting Link. A tamper-circuit bypass used Covenants, Interface and Perfect Desolate Separation, then a restore. With that control he redirected patrols, ran suppression "tests", locked down the lifts, controlled lighting and scanners and set conditional traps; he dropped a lift car on Valdemar; muted the vault alarm; and repaired the vault door to hide the theft. Owner note (Phill): disrupting cameras area by area makes an intruder easy to track for someone watching the whole network.
 Tags: #security #hacking #desolation #interface #covenants #repair #no-transcendent #done
+
+## EXP-ASC-0182 — Sprint time trial: the same infiltration route at full speed
+Start: TX-ASC-20261113-011 canons/ASCENDANT/transcripts/sessions/2026-11-13/TX-ASC-20261113-011/shard-001_messages-0001-0014.md msg 0007 — "*From the very beginning i activate [Reinforcement of the living hunt] to full speed mode*"
+End:   TX-ASC-20261113-011 canons/ASCENDANT/transcripts/sessions/2026-11-13/TX-ASC-20261113-011/shard-001_messages-0001-0014.md msg 0008 — "Sprint vault arrival00:54.617"
+Kind: time trial · Status: done · Who: Phill (Transcendent skills excluded; security reset to baseline, no saved profiles)
+Location: the vault-extraction facility, re-run in Phill's training hall
+Question: How long does the original route to the vault take if Phill sprints, redoing every credential and bypass?
+Result: **00:54.617**, against the original 06:28. Splits: terminal 6.8 s; crosslink and lift 14.2 s; Inner Cordon 33.6 s; inspection 46.9 s. He skipped repairs, opened doors ahead and had the lift waiting. Caleb: movement wasn't the limit; credentials and the lift were. The run isn't perfectly identical (more intrusion evidence, known layout). He walked the first time because "it was a pretty cool facility full of robots".
+Tags: #time-trial #security #reinforcement #no-transcendent #done

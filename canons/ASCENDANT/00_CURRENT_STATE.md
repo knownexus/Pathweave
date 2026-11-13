@@ -2,11 +2,11 @@
 
 **BRANCH GUARD:** ASCENDANT persistent canon only. Never use this state to update ROOT.
 
-**Current checkpoint:** ALT-CP-20261113-051 — vault-extraction debrief in the facility training hall; Umbra proposes a reversed challenge
-**Latest sync attempt:** `ALT-SYNC-20261113-120` — PARTIAL (CAP 000118–000120 and owner export "Pathweave scene verification" `TX-ASC-20261113-001`–`-010` indexed; older coverage/provenance remain PENDING).
+**Current checkpoint:** ALT-CP-20261113-052 — the arse-shooting robot summoned into the training hall; Valdemar wants to keep it
+**Latest sync attempt:** `ALT-SYNC-20261113-121` — PARTIAL (owner export `TX-ASC-20261113-011` indexed; older coverage/provenance remain PENDING).
 **Last complete safe-canon sync:** `ALT-SYNC-20261022-033`  
-**Saved endpoint:** `TX-ASC-20261113-010` msg 0016, **Phill's facility training hall** (300:1), after the post-tournament exercises. **Caleb beat Eirik** in the courier-depot retrieval (3 s left). **Phill won the three-way vault extraction** against Umbra and Valdemar (no Transcendent skills; Umbra yielded; Valdemar punched an empty vault). Umbra is in Phill's arms, restored. **Exact last line (Umbra):** "I'd be very interested to see whether I could make you work as hard for eight minutes as you made us work for eighteen." She has proposed reversed roles (Phill steals something from her). The next turn is Phill's.
-**Scene status:** paused at the latest indexed evidence. New checkpoint `ALT-CP-20261113-051` at the endpoint.
+**Saved endpoint:** `TX-ASC-20261113-011` msg 0014, **Phill's facility training hall** (300:1). After the vault debrief, Phill re-ran his route as a sprint (**00:54.617** against 06:28; `EXP-ASC-0182`) and **summoned the security automaton that shot Valdemar in the arse** out of the simulation. It is in the hall, weapon lowered at Valdemar's backside, "AWAITING ENGAGEMENT AUTHORISATION". **Valdemar: "PHILL! CAN I KEEP IT?!"** Umbra asks whether it has a name. The next turn is Phill's.
+**Scene status:** paused at the latest indexed evidence. New checkpoint `ALT-CP-20261113-052` at the endpoint.
 **Transcript source:** CAP 000118–000120 `TX-ASC-20261112-033`–`-035` and owner export "Pathweave scene verification" (2026-11-13T02:51Z, 164 msgs) `TX-ASC-20261113-001`–`-010` (callbacks 217–224; export msgs 0003–0041 repeat the captures). Earlier: `TX-ASC-20261112-022`–`-032` (callbacks 210–216). **Aven is a girl (she/her, 10).**
 **Rotation note:** the exact state before this rotation (including the superseded CP034 endpoint section, removed here so it can't be mistaken for a resume point) is in `state_archive/00_CURRENT_STATE_THROUGH_ALT-CP-20261113-051.md` (Git blob `afdf45c02ebb7c612de0c75049bccab9f989df51`); the CP033 state is in `state_archive/00_CURRENT_STATE_THROUGH_ALT-CP-20261102-033.md`. **The only resume point is the Resume instruction below.**
 
@@ -63,7 +63,7 @@ All 1 Nov B-grade facts (Human (B) 350, Adaptive/Curious Spirit of Man, [Evoluti
 - Semantic-index backlog: **zero** as of `ALT-SYNC-20261104-089` (all packages through `TX-ASC-20261104-005` are `semantic_index: done`).
 - Chunk numbers `135`–`137` are used twice in `reference/transcript_callback_index/` (parallel indexing sessions); both sets are valid.
 
-## Resume instruction — ALT-SYNC-20261113-120
+## Resume instruction — ALT-SYNC-20261113-121
 
 **Location:** Phill's private facility, **training hall** (300:1). Private: real names. The simulations are dissolved and everyone is restored.
 
@@ -80,4 +80,6 @@ All 1 Nov B-grade facts (Human (B) 350, Adaptive/Curious Spirit of Man, [Evoluti
 - **Portrayal:** owner OOC (`TX-ASC-20261113-004` 0003): a complication like Steve must not hijack an exercise or make competent characters waste time. The `07a` §17–24 anti-drift rules apply.
 - Unchanged: the Court wager (deadline the wedding), Aven's apprenticeship, and Mira knowing Saelira and Aven only as Villy's family.
 
-**Exact endpoint** `TX-ASC-20261113-010` msg 0016 (Umbra): "Next time, I think I'd like the roles reversed. You trying to steal something from me, with the freedom to choose whatever approach you like… I'd be very interested to see whether I could make you work as hard for eight minutes as you made us work for eighteen." The next turn is Phill's. No recap or advancement until RP resumes.
+- **Since then (callback 225):** the vault match took **18 min 08 s** (owner). Phill's sprint re-run reached the vault in 00:54.617 (he'd walked the first time to look at the robots). Phill has summoned the automaton that shot Valdemar into the training hall; it remembers its "previous targeting solution". Umbra's reversed theft challenge is still open.
+
+**Exact endpoint** `TX-ASC-20261113-011` msg 0014: the automaton reports "OPTIMAL TARGETING ANGLE MAINTAINED" while Valdemar asks "CAN I KEEP IT?!" and Umbra asks whether it has a name. The next turn is Phill's. No recap or advancement until RP resumes.

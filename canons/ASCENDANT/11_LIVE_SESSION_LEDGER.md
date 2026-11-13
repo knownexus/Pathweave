@@ -9,10 +9,10 @@
 ## Ledger Metadata
 - Branch ID: `ASCENDANT` (legacy ID: `ALT`)
 - Parent fork: ROOT (legacy `MAIN`) at `CP-20261002-004 / SYNC-20261002-003`
-- Last checkpoint ID: `ALT-CP-20261113-051`
+- Last checkpoint ID: `ALT-CP-20261113-052`
 - Last successful **complete** safe-canon sync ID: `ALT-SYNC-20261022-033`
-- Latest sync attempt: `ALT-SYNC-20261113-120` (`PARTIAL — TX-ASC-20261112-033`–`-035` and `TX-ASC-20261113-001`–`-010` indexed; older provenance/coverage remain unresolved`)
-- Next checkpoint sequence: `052`
+- Latest sync attempt: `ALT-SYNC-20261113-121` (`PARTIAL — TX-ASC-20261113-011 indexed; older provenance/coverage remain unresolved`)
+- Next checkpoint sequence: `053`
 - Pending/PARTIAL ASCENDANT checkpoints: `1` (`ALT-CP-20261031-031`)
 - Pending named coverage-repair items tracked here: `10`
 - Pending named coverage repairs: `ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVERAGE-REPAIR-20261007-002`, `ALT-COVERAGE-REPAIR-20261011-005`, `ALT-COVERAGE-REPAIR-20261018-010`, `ALT-COVERAGE-REPAIR-20261018-011`, `ALT-COVERAGE-REPAIR-20261018-012`, `ALT-COVERAGE-REPAIR-20261019-013`, `ALT-COVERAGE-REPAIR-20261019-014`, `ALT-COVERAGE-REPAIR-20261021-015`, `ALT-COVERAGE-REPAIR-20261022-016`.
@@ -107,3 +107,16 @@ The exact bodies of `ALT-INDEX-20261112-020` through `ALT-SYNC-20261112-119` (CP
 ## ALT-SYNC-20261113-120 — CAP 118–120 and "Pathweave scene verification"
 **Status:** PARTIAL (all safe known facts merged; older items remain). **Targets:** `00_CURRENT_STATE.md`, `03`, `04`, `05`, `07b`, `08`, `09`, the facility record, `court_of_shadows/05_Phills_Role_at_the_Court.md`, the Umbra, Caleb, Valdemar and Phill current sheets, callbacks `217`–`224`, repo `reference/EXPERIMENT_INDEX.md` (`EXP-ASC-0178`–`0181`) and `reference/FIGHT_INDEX.md` (`FIGHT-ASC-0205`–`0206`) with their lists, and `transcripts/packages.yaml` (13 packages done). New checkpoint `ALT-CP-20261113-051`; next checkpoint sequence `052`.
 **Still open:** as `ALT-SYNC-20261111-110`, plus the sourdough-disclosure and vault-timing questions. Semantic-index backlog: zero.
+
+## ALT-INDEX-20261113-022 — The sprint time trial; the robot
+**Status:** MERGED by `ALT-SYNC-20261113-121`.
+**Source:** `TX-ASC-20261113-011` (14 msgs; callback 225). Msgs 0001–0002 = `-010` 0015–0016 (exact); new from 0003.
+- [owner ruling] The vault match took 18 min 08 s.
+- [index] `EXP-ASC-0182`.
+
+## ALT-CP-20261113-052 — The robot in the training hall
+**Status:** MERGED by `ALT-SYNC-20261113-121`. Endpoint: `TX-ASC-20261113-011` msg 0014.
+
+## ALT-SYNC-20261113-121 — Time trial, robot, timing ruling
+**Status:** PARTIAL (merged; older items remain). **Targets:** `00_CURRENT_STATE.md`, `04`, `05`, `08`, `09`, the Valdemar current sheet, callbacks `224` (timing) and `225`, repo `reference/EXPERIMENT_INDEX.md` (`EXP-ASC-0182`) and `reference/FIGHT_INDEX.md` (`FIGHT-ASC-0206` timing) with their lists, and `transcripts/packages.yaml` (`TX-ASC-20261113-011` done). New checkpoint `ALT-CP-20261113-052`; next checkpoint sequence `053`.
+**Still open:** as `ALT-SYNC-20261111-110`, plus the sourdough-disclosure question.

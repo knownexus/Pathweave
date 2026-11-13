@@ -187,5 +187,6 @@
 | EXP-ASC-0179 | Steve: a persistent simulated safety and security contractor | NPC design | done; persistent | Phill (designer), Umbra (design input) | TX-ASC-20261113-001 #0021 |
 | EXP-ASC-0180 | In-simulation reward and assignment pop-ups | demonstration | done | Phill (operator); recipients Eirik, then Steve | TX-ASC-20261113-002 #0011 |
 | EXP-ASC-0181 | Taking over a security network from the inside, without Transcendent skills | technique | done | Phill | TX-ASC-20261113-006 #0005 |
+| EXP-ASC-0182 | Sprint time trial: the same infiltration route at full speed | time trial | done | Phill (Transcendent skills excluded; security reset to baseline, no saved profiles) | TX-ASC-20261113-011 #0007 |
 
-181 entries.
+182 entries.

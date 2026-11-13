@@ -565,3 +565,6 @@ Portrayal corrections the owner issued in play; the corrected version is control
 - **Owner OOC (`TX-ASC-20261113-004` 0003):** "you've made this entire thing about Steve, and seem to be making Caleb waste time he doesn't have." Corrected in play: Caleb acts decisively, Eirik's advantage matters, and Steve is a complication, not the centre. Established events and remaining time are kept.
 - **CAP 000119 msg 0004** is a regenerated wording of the Lantern District debrief reply. The export (`TX-ASC-20261113-001` 0004) and CAP 000118 carry the displayed branch; use those. The content is the same.
 - Owner direction from `ALT-SYNC-20261112-116` was followed: Umbra and the instructor evaluated their own choices, and Valdemar gave no verdict.
+
+## Ruling — ALT-SYNC-20261113-121 (owner, in chat, 2026-11-13)
+- **The vault match took 18 minutes 8 seconds** (the System banner is correct). The 30-minute countdown readouts in the narration (for example "17:52 remaining" at the crossing) are not authoritative where they conflict. Phill's "back at my exit after around 8½ minutes" and the 06:28 time to the vault stay as stated.

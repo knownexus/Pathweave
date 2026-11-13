@@ -1049,3 +1049,8 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 - **Steve:** persistent NPC. Proposed: inspecting Valhal (hard hats), and Phill vs Valdemar getting the same project approved by Steve. Owner: he must not hijack exercises.
 - **Court training room** (`EXP-ASC-0178`): to be discussed and built later.
 - Umbra wants the Valdemar snowman and empty-vault footage, and says Phill is washing her hair next time.
+
+## Open — (ALT-SYNC-20261113-121; source `TX-ASC-20261113-011` (owner export 03:19Z, 14 msgs), callback 225)
+- **The automaton (LIVE):** summoned from the simulation, awaiting engagement authorisation and aimed at Valdemar. Valdemar asks to keep it and wants it in the training hall "to see who else it shoots in the arse". It has no name yet.
+- Umbra's reversed challenge, now specifically a genuinely difficult infiltration with **no administrative access**.
+- ~~Vault-match timing~~ resolved: 18 min 08 s.

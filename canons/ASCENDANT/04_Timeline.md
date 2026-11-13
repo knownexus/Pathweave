@@ -1897,3 +1897,6 @@ Continuing from CP039 (sources: `TX-ASC-20261108-001`–`-006` (owner export, 55
 - Umbra and the instructor answer Valdemar's debrief question themselves. Phill offers the Court a training room as part of his wedding gift (`EXP-ASC-0178`).
 - **Caleb vs Eirik** courier-depot retrieval, with three cases and Steve: **Caleb wins with 3 s left** (`FIGHT-ASC-0205`). Steve becomes a persistent character (`EXP-ASC-0179`); reward pop-ups are tested (`EXP-ASC-0180`).
 - **Three-way vault extraction:** Phill takes over the security network without Transcendent skills (`EXP-ASC-0181`), cuts and repairs the vault, foams Valdemar and Umbra, and defends a bunker at the finish line. **Umbra yields and Phill wins** (`FIGHT-ASC-0206`). Debrief at `ALT-CP-20261113-051`.
+
+## 13 November: the sprint time trial and the robot — (ALT-SYNC-20261113-121; source `TX-ASC-20261113-011` (owner export 03:19Z, 14 msgs), callback 225)
+- The vault match took 18 min 08 s (owner). Phill's sprint re-run of the route reached the vault in 00:54.617 (`EXP-ASC-0182`). He summons the automaton that shot Valdemar in the arse into the training hall (`ALT-CP-20261113-052`).

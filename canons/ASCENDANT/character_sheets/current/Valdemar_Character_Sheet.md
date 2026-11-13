@@ -32,3 +32,6 @@ Has Vex (owner). Established Vex icon: **🪓** (`> 🪓 **Valdemar:** text`).
 ## 12–13 November — (ALT-SYNC-20261113-120; sources `TX-ASC-20261112-033`–`-035` (CAP 000118–000120) and `TX-ASC-20261113-001`–`-010` ("Pathweave scene verification", 164 msgs), callbacks 217–224)
 - Gave no verdict in Umbra's debrief. In the vault match he was foamed ("snowman"), dodged a lift, fought rerouted patrols and punched the empty vault until the end, and took it with delight. Wants a contest where strength and skill matter. His Valhal warrior **Eirik** lost to Caleb by 3 s.
 - **Eirik** (young Valhal warrior): learning, reads forms, used his reward well, went through a load-bearing wall. Lessons: "defend the victory condition, not my pride"; just bear-hug for 20 seconds. Wants a rematch.
+
+## 13 November — (ALT-SYNC-20261113-121; source `TX-ASC-20261113-011` (owner export 03:19Z, 14 msgs), callback 225)
+- Shot in the arse by a vault automaton while Phill said "Ha!" and walked on. Wants to keep the robot.
