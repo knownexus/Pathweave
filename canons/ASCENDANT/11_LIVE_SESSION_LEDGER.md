@@ -11,7 +11,7 @@
 - Parent fork: ROOT (legacy `MAIN`) at `CP-20261002-004 / SYNC-20261002-003`
 - Last checkpoint ID: `ALT-CP-20261114-053`
 - Last successful **complete** safe-canon sync ID: `ALT-SYNC-20261022-033`
-- Latest sync attempt: `ALT-SYNC-20261114-129` (`PARTIAL — siege second-round rulings and consent rule; older provenance/coverage remain unresolved`)
+- Latest sync attempt: `ALT-SYNC-20261114-130` (`PARTIAL — Present roster format fix; older provenance/coverage remain unresolved`)
 - Next checkpoint sequence: `054`
 - Pending/PARTIAL ASCENDANT checkpoints: `0` resumable. `ALT-CP-20261031-031` is **historical (not a resume point)** with open UNKNOWN-coverage provenance. **The only resume point is `ALT-CP-20261114-053` in `00_CURRENT_STATE.md`.**
 - Pending named coverage-repair items tracked here: `10`
@@ -124,3 +124,8 @@ Kept verbatim in `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-2026111
 - **New `07a` §25:** consent is proportionate. Modifying or accessing private things needs it; perceiving, reading causal connections and holding causal copies do not.
 **Targets:** `07a`, `00`, `05`, `08`, the siege report. Checkpoint `ALT-CP-20261114-053` retained; next checkpoint sequence `054`.
 Follow-up: attackers may try to get Mira to ring falsely; she decides for herself. **Still open:** no siege decisions.
+
+## ALT-SYNC-20261114-130 — Present roster format fix (no story change)
+**Status:** PARTIAL (maintenance merged; older items remain). **Source:** owner report in chat (2026-11-14): the scene loader returned `PARTICIPANTS_UNRESOLVED` on `ALT-CP-20261114-053`. Cause: the `**Present:**` line also carried a bold `**Not present:**` clause naming absent people.
+- The `**Present:**` line now lists participants only (the last working format). The absent people moved to the first State bullet. **Keep this pattern:** the Present line holds names only, with no second bold field on the same line.
+**Targets:** `00_CURRENT_STATE.md`. Checkpoint `ALT-CP-20261114-053` retained; next checkpoint sequence `054`.

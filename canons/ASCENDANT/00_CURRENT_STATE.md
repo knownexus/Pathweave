@@ -67,9 +67,10 @@ All 1 Nov B-grade facts (Human (B) 350, Adaptive/Curious Spirit of Man, [Evoluti
 
 **Location:** the chess lounge in Phill's private facility (300:1), built around the chess table in the training hall. It is causally isolated from the outside world, and only Covenant-network members and named exceptions (Records plus a continuity check) can cross. Inside are a fireplace, books, a tea table, Aven's filtered reading corner (the family area), a "home please" room, and a shadow portal to Caleb's street in Skyggen. An outer facility (a ring of corridors, hunter nests, decoys) surrounds it. Private: real names.
 
-**Present:** Phill, Umbra, Jake Thayne, Caleb, Artemis, Mira, Villy, Saelira, Aven, Aeon, Maja and Adam. **Not present:** Valdemar, Runa, Siv and Kjell are at the Valhal mustering grounds with several hundred volunteers. The rest of the Valhal delegation went with Runa (owner ruling).
+**Present:** Phill, Umbra, Jake Thayne, Caleb, Artemis, Mira, Villy, Saelira, Aven, Aeon, Maja and Adam.
 
 **State:**
+- **Elsewhere (not in the scene):** Valdemar, Runa, Siv and Kjell are at the Valhal mustering grounds with several hundred volunteers; the rest of the Valhal delegation went with Runa (owner ruling). They are reachable only by Vex.
 - **Earlier today:**
   - Bertram (the automaton) is Valdemar's (`EXP-ASC-0183`).
   - Phill beat the veteran instructor (`FIGHT-ASC-0207`–`0208`) and **Valdemar** (`0209`).
