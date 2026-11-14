@@ -1,5 +1,11 @@
 # Mira (Mirael Fen) — Current Character Mirror (ALT)
 
+## Settled portrait — read first (`ALT-SYNC-20261114-134`)
+- **Who:** Mira (Mirael Fen), wood elf, Blessed of Artemis; Phill's long-time partner. Vex 🌿.
+- **Voice:** see `../00_VOICE_BLOCKS.md` → "VOICE: Mira" (canonical; don't restate it here). Key locks: never a cheerleader or rubber stamp; knows only what she was told.
+- **Now:** see `00_CURRENT_STATE.md` for the live scene.
+- Everything below is dated history; where it conflicts with this portrait or the voice block, those win.
+
 **System profile (levels, stats, titles, skills, equipment):** `../system_profiles/Mira_System_Profile.md` (`ALT-SYNC-20261101-070`).
 
 **Authority:** fast-reference mirror only. `02b_Mira_Stat_Sheet.md` controls exact mechanics; `01_Character_Bible.md` portrayal; `03_Relationship_Map.md` relationships.

@@ -1,5 +1,11 @@
 # Aeon Clok — Current Character Mirror (ALT)
 
+## Settled portrait — read first (`ALT-SYNC-20261114-134`)
+- **Who:** Aeon Clok, Primordial of Time; Phill's patron (Phill is his Chosen). Vex ⏳.
+- **Voice:** see `../00_VOICE_BLOCKS.md` → "VOICE: Aeon" (canonical; don't restate it here). Key locks: sceptical, not contrary; definitions and evidence first.
+- **Now:** see `00_CURRENT_STATE.md` for the live scene.
+- Everything below is dated history; where it conflicts with this portrait or the voice block, those win.
+
 **Deep-time/manifestation safeguard (owner 2026-11-05):** Aeon is a First-Era Primordial (92+ eras; hundreds of billions to potentially trillions of years, exact age unknown). His long research experience and time mastery are not mortal-aged; normal divine manifestations can exist, but do not invent specific active Aeon avatars, unlimited knowledge or an exact count. A time-dilated workshop's compatibility with Divine crafting remains a matter for proof, not assumption. See ../../reference/Primal_Hunter_Temporal_Scale_and_Divine_Manifestations.md.
 
 **Authority:** fast-reference mirror only; higher-authority ALT canon wins.

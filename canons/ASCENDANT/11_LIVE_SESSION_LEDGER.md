@@ -4,20 +4,22 @@
 
 **Legacy naming note:** this canon was named `ALT` before 2026-10-10. Historical checkpoint/sync/coverage IDs retain their original prefixes.
 
-**Ledger rotation note (latest):** exact active ledger through `ALT-SYNC-20261114-131` archived **verbatim** at `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261114-131.md` (Git blob `b31c49cb4ccbcaac244f594a57c5c48d955ff569`). Earlier rotations are linked from that file. The live file retains current metadata, PENDING/PARTIAL items, unresolved coverage, and the latest checkpoint and sync.
+**Ledger rotation note (latest):** exact active ledger after `ALT-SYNC-20261114-130` archived **verbatim** at `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261114-130.md` (Git blob `e9e1288dc2ae8ac54a89987928270c8e53fb0e59`). Previous rotation: `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261113-126.md` (Git blob `45102564202e3dab595d2ea9013970fa2a38b7f2`); the full archive list is under "Durable prior boundary". The live file retains current metadata, PENDING/PARTIAL items, unresolved coverage, and the latest checkpoint and sync.
 
 ## Ledger Metadata
 - Branch ID: `ASCENDANT` (legacy ID: `ALT`)
 - Parent fork: ROOT (legacy `MAIN`) at `CP-20261002-004 / SYNC-20261002-003`
 - Last checkpoint ID: `ALT-CP-20261114-053`
 - Last successful **complete** safe-canon sync ID: `ALT-SYNC-20261022-033`
-- Latest sync attempt: `ALT-SYNC-20261114-131` (`PARTIAL — Adam Thayne character entry; older provenance/coverage remain unresolved`)
+- Latest sync attempt: `ALT-SYNC-20261114-137` (`PARTIAL — voice blocks for the recurring cast; older provenance/coverage remain unresolved`)
 - Next checkpoint sequence: `054`
 - Pending/PARTIAL ASCENDANT checkpoints: `0` resumable. `ALT-CP-20261031-031` is **historical (not a resume point)** with open UNKNOWN-coverage provenance. **The only resume point is `ALT-CP-20261114-053` in `00_CURRENT_STATE.md`.**
 - Pending named coverage-repair items tracked here: `10`
 - Pending named coverage repairs: `ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVERAGE-REPAIR-20261007-002`, `ALT-COVERAGE-REPAIR-20261011-005`, `ALT-COVERAGE-REPAIR-20261018-010`, `ALT-COVERAGE-REPAIR-20261018-011`, `ALT-COVERAGE-REPAIR-20261018-012`, `ALT-COVERAGE-REPAIR-20261019-013`, `ALT-COVERAGE-REPAIR-20261019-014`, `ALT-COVERAGE-REPAIR-20261021-015`, `ALT-COVERAGE-REPAIR-20261022-016`.
 
 ## Durable prior boundary
+- **Verbatim ledger through ALT-SYNC-20261114-130:** `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261114-130.md` (Git blob `e9e1288dc2ae8ac54a89987928270c8e53fb0e59`).
+- **Verbatim ledger through ALT-SYNC-20261113-126:** `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261113-126.md` (Git blob `45102564202e3dab595d2ea9013970fa2a38b7f2`).
 - **Verbatim ledger through ALT-SYNC-20261113-120:** `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261113-120.md` (Git blob `830f331813f7830397532900d2d60c929d4e454c`).
 - **Verbatim ledger through ALT-SYNC-20261112-115:** `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261112-115.md` (Git blob `1ab79db076a67e267a7d0b77dc71d76526e42b0f`).
 - **Verbatim ledger through ALT-SYNC-20261111-109:** `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261111-109.md` (Git blob `1ad8daf8f5d6e572866d1adf326a2562408596f9`).
@@ -25,7 +27,7 @@
 - **Verbatim ledger through ALT-SYNC-20261109-102:** `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261109-102.md` (Git blob `4b5cf6afb71484eb80558adc96831a128c0b3362`). Earlier archives are linked in that exact record; do not reconstruct missing provenance.
 - **Verbatim ledger archive through ALT-SYNC-20261108-100:** `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261108-100.md` (exact Git blob `1aa550bc6613ae90406bd8910a8edf0ca0c12368`), containing the full MERGED record and all pre-rotation sections. Older archive pointers preserved therein.
 - `ALT-CP-20261022-030 / ALT-SYNC-20261022-033` remains the last fully merged safe-canon checkpoint/sync.
-- Exact historical ledger material before this compact live file remains in `ledger_archive/`; the newest archive is `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261107-098.md`.
+- Exact historical ledger material before this compact live file remains in `ledger_archive/`; the newest archive is `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261114-130.md` (all archives are listed above).
 - PARTIAL sync records `ALT-SYNC-20261029-056` through `ALT-SYNC-20261102-082` remain historical PARTIAL records unless/until a later sync explicitly merges their safe PENDING deltas. See the exact archives and live entries for their preserved bodies.
 
 ---
@@ -71,35 +73,83 @@ The older pending coverage repairs `ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVE
 ---
 
 ## ALT-CP-20261031-031 — HISTORICAL, NOT A RESUME POINT — dare-game checkpoint (31 Oct)
-**Status:** HISTORICAL — superseded for resumption; provenance still UNKNOWN (open). Scene: the Academy dorm common area, 31 Oct; long past. (Historical checkpoint; later exact sources and `ALT-SYNC-20261101-062` promoted much of this span, but this checkpoint has not been reclassified wholesale because its original UNKNOWN-coverage provenance must remain explicit).
-**Capture:** `CAP-ASC-20261031-000054`; original exact body preserved in the pre-sync ledger archive.
-**Key retained facts:** corrected dare order Caleb → Jake Thayne → Phill → Umbra → Caleb; Jake's sincere insult-first compliment to Phill; Phill's deliberately bad Academy-rule sales dare; Umbra's dare nicknames Troublebug/Foxling/Button/Shadelet. The provisional endpoint from this checkpoint is superseded by later live play.
+**Status:** HISTORICAL — superseded for resumption; provenance still UNKNOWN (open). Not a resume point. Full record verbatim in `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261114-130.md`.
 
 ---
 
 ## ALT-SYNC-20261102-081 — export import, indexing and CP034 (historical, not a resume point)
-**Status:** PARTIAL; no story advancement.
-
-**Actions:** imported `TX-ASC-20261102-026`/`-027` (commit `86b7984`); indexed (chunks `140`–`142`) and marked `TX-ASC-20261102-016`–`-027` done (`-013`–`-015` were indexed by `ALT-INDEX-20261102-003`); recorded and promoted CP034; rotated the ledger (exact copy: `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261102-080.md`) and the state (`state_archive/00_CURRENT_STATE_THROUGH_ALT-CP-20261102-033.md`). No fights. **Left PENDING:** B-grade Class per-level bonuses (not established); `ALT-CP-20261031-031`; older coverage repairs; index backlog `TX-ASC-20261101-006`–`-008` (content covered by `TX-ASC-20261102-011`).
+**Status:** PARTIAL; no story advancement. Full record verbatim in `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261114-130.md`.
 
 ---
 
 ## ALT-SYNC-20261102-082 — poker tally, Sable introduced (historical, not a resume point)
-**Status:** PARTIAL; no story advancement.
-
-**Actions:** merged `main` (CAP-079); the CI importer had numbered the CAP-079 package `TX-ASC-20261102-026`, colliding with the owner-export package, so it is renumbered **`TX-ASC-20261102-028`** (package order fixed). Imported `TX-ASC-20261102-029` (8 msgs; follows `-027`; msgs 0001-0005 = CAP-079 msgs 0011-0015); indexed (chunk `143`); marked `-028`/`-029` done. **CP034 endpoint extended (not a new checkpoint):** 1,000-chip buy-in, Umbra about 400, Phill over 7,000 (rebuys), pair-of-2s hand against Jake; Sable introduced to Eve, Art, Artemis and Mira (8,300 chips); Caleb "tried to sue" Sable. | targets: `00_CURRENT_STATE.md`, `03_Relationship_Map.md`, `05_Open_Threads_and_Unfinished_Business.md`, `09_Open_Questions.md`, `character_sheets/current/Sable_Character_Sheet.md`, mirrors
-
-**Left PENDING:** as `ALT-SYNC-20261102-081`.
+**Status:** PARTIAL; no story advancement. Full record verbatim in `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261114-130.md`.
 
 ## Rotated MERGED and safe-PARTIAL records (`ALT-SYNC-20261103-083` through `ALT-SYNC-20261112-119`)
 The exact bodies of `ALT-INDEX-20261112-020` through `ALT-SYNC-20261112-119` (CP050; callbacks 210–216; owner rulings on Umbra's ethics, Vex icons and Villy's names) are preserved verbatim in `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261113-120.md` (Git blob `830f331813f7830397532900d2d60c929d4e454c`). Earlier rotated records are in the archives it links. All were MERGED or PARTIAL with every safe fact merged.
 
 ## Rotated MERGED and safe-PARTIAL records (`ALT-INDEX-20261113-021` through `ALT-SYNC-20261114-130`)
-Kept verbatim in `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261114-131.md` (which links the earlier `…THROUGH_ALT-SYNC-20261113-126.md`). Covers CAP 118–121, the depot, the vault, the robot, the "Automaton Targets Valdemar" export (SYNC127), the chess-siege rulings and `07a` §25 (SYNC128–129), and the Present-line fix (SYNC130). No siege decisions remain open.
+Their exact bodies are preserved verbatim in two archives:
+- `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261113-126.md`: `ALT-INDEX-20261113-021` to `ALT-SYNC-20261113-126`. Covers CAP 118–120, the depot, Steve and the vault (`ALT-CP-20261113-051`), the time trial and the robot (`ALT-CP-20261113-052`), the resume-point hygiene passes `-122`–`-124`, the stat-sheet consolidation `-125` and the skills reference `-126`.
+- `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261114-130.md`: `ALT-INDEX-20261114-023` to `ALT-SYNC-20261114-130`. Covers CAP 121 and the "Automaton Targets Valdemar" export (SYNC127), the chess-siege owner rulings (SYNC128–129, including the new `07a` §25 on proportionate consent), and the Present-line fix (SYNC130).
+
+Checkpoints `ALT-CP-20261113-051` and `-052` are historical, not resume points. No siege decisions remain open.
 
 ## ALT-CP-20261114-053 — Chess siege about to begin
 **Status:** MERGED by `ALT-SYNC-20261114-127`. Endpoint: `TX-ASC-20261114-025` msg 0014.
 
 ## ALT-SYNC-20261114-131 — Adam Thayne character entry (no story change)
 **Status:** PARTIAL (maintenance merged; older items remain). **Source:** owner report in chat (2026-11-14): the loader returned `PARTICIPANTS_UNRESOLVED` because it could not resolve **Adam** (nor "Adam Thayne"); Adam had no Character Bible entry. Added `01` entry **Adam Thayne** (**Adam**), Caleb and Maja's son, about 15–16, and marked the old "child's sex not stated" line superseded. **Rule:** anyone named on a `**Present:**` line must have a bold-name entry in `01` (or a character sheet) first.
-**Targets:** `01`, `11` (plus a ledger rotation for the startup budget). Checkpoint `ALT-CP-20261114-053` retained; next checkpoint sequence `054`.
+**Targets:** `01`, `11` (plus a rotation of SYNC127–130 to keep the startup core under budget). Checkpoint `ALT-CP-20261114-053` retained; next checkpoint sequence `054`.
+
+## ALT-SYNC-20261114-132 — Startup core slimmed; dense-notation pilot (no story change)
+**Status:** PARTIAL (maintenance merged; older items remain). **Source:** owner request in chat (2026-11-14): reduce the `[[start]]` core set; pilot the dense-notation rule on `07` Part B.
+- **`00_CURRENT_STATE.md`:** the Academy names table, Commitments, Open threads and maintenance boundaries moved verbatim to `reference/Current_State_Background.md` (on demand). The naming ruling and "Umby" stay. Header, memory state and Resume instruction are unchanged.
+- **`07`:** the file preamble and the Part A concept catalogue moved verbatim to `07b`; the Part A divergence rule stays. **Pilot:** B.1 rules 1–21 rewritten in dense notation; prose original verbatim in `07b` and controls on any doubt. 10,260 -> 9,155 bytes (−11%).
+- **Ledger:** the CP031, SYNC081 and SYNC082 bodies reduced to status stubs (verbatim in the `-130` archive). Carries the SYNC131 tidy commit that missed PR #105.
+**Targets:** `00`, `07`, `07b`, `11`, new `reference/Current_State_Background.md`. Checkpoint `ALT-CP-20261114-053` retained; next checkpoint sequence `054`.
+
+## ALT-SYNC-20261114-133 — Voice-block pilot (no story change)
+**Status:** PARTIAL (maintenance merged; older items remain). **Source:** owner request in chat (2026-11-14): make character retrieval consistent and less prone to drift; pilot on Valdemar, Umbra and Villy.
+- New `character_sheets/00_VOICE_BLOCKS.md`, the canonical voice per character: identity and address, register, rhythm, lexicon±, never-locks, contrast pairs, shifts, and 3 verbatim exemplars each, all checked against their cited messages. It folds in the owner corrections from `08`.
+- Each of the three sheets has a "Settled portrait — read first" at the top pointing to the block. Its dated history stays below and yields to the portrait.
+- New `07a` §26 sets when to load the blocks. The character-sheets index points to the file.
+**Targets:** `07a`, `11`, the three sheets, the character-sheets index, the new voice file. Checkpoint `ALT-CP-20261114-053` retained; next checkpoint sequence `054`.
+
+## ALT-SYNC-20261114-134 — Voice blocks extended to the main group (no story change)
+**Status:** PARTIAL (maintenance merged; older items remain). **Source:** owner in chat (2026-11-14): extend the voice-block pilot to the rest of the main group.
+- `character_sheets/00_VOICE_BLOCKS.md` gains blocks for Phill, Jake, Caleb, Artemis, Mira, Art, Eve, Aeon, Miranda and Arnold.
+  - Phill's block covers only assistant-authored connective lines (he stays player-controlled).
+  - Arnold has no on-page dialogue, so his block uses book canon and has no exemplars (do not invent any).
+- All 36 exemplars in the file are verbatim and checked character-for-character against their cited message. Transcript-wide numbering is used for multi-shard packages.
+- Each of the ten sheets has a "Settled portrait — read first" pointing to its block. The character-sheets index lists the coverage.
+**Targets:** the voice file, ten current sheets, the character-sheets index, `11`. Checkpoint `ALT-CP-20261114-053` retained; next checkpoint sequence `054`.
+
+## ALT-SYNC-20261114-135 — Voice blocks: nuance pass and owner rulings (no story change)
+**Status:** PARTIAL (maintenance merged; older items remain). **Source:** owner in chat (2026-11-14): "you have lost a lot of nuance for the characters", with specific rulings (`08`).
+- New `dynamics` field: how each voice changes with specific people and settings (public vs private, rank, family, intimacy). It is filled for 12 blocks; Arnold has too little on record.
+- Owner rulings applied: Umbra 🌑; Phill's half-sarcastic "Beloved Patron" and "Clocky" for Aeon; Caleb defers to Umbra in public and official settings and is casual in private, and is more open and joking with Phill; Art's private deferential/submissive roleplay dynamic with Phill. The scene-specific siege line was removed from Caleb's block.
+- Format rule added: only invariant traits go in a block.
+**Targets:** the voice file, the Umbra, Caleb and Art sheets, `08`, `11`. Checkpoint `ALT-CP-20261114-053` retained; next checkpoint sequence `054`.
+
+## ALT-SYNC-20261114-136 — Voice blocks: relationships among Phill's partners (no story change)
+**Status:** PARTIAL (maintenance merged; older items remain). **Source:** owner in chat (2026-11-14): "You missed most of the relationships between my girlfriends."
+- New "Shared dynamics: Phill's partners" section: no hierarchy; independent partners, not a bundle; jealousy as information, not authority; friendships that don't route through Phill; engagement-disclosure status (Art and Novi not yet told); Novi as family.
+- Per-pair dynamics added from `03` to the Mira, Art, Artemis, Eve, Umbra and Phill blocks:
+  - Mira–Artemis: best friends, former teacher.
+  - Mira–Art: "Something ours", the private "Trouble"/"Thorn" names (Phill excluded), their own chat.
+  - Mira–Eve: "Relocated".
+  - Art–Artemis: revenge team.
+  - Umbra's debts to Mira and Art, and her stance on Phill's other partners.
+  - Artemis–Phill: "Lu"/"my Beren".
+  - Eve: "Hello, trouble".
+**Targets:** the voice file, `11`. Checkpoint `ALT-CP-20261114-053` retained; next checkpoint sequence `054`.
+
+## ALT-SYNC-20261114-137 — Voice blocks for the recurring cast (no story change)
+**Status:** PARTIAL (maintenance merged; older items remain). **Source:** owner in chat (2026-11-14): "Add more characters"; "Villy's wife and daughter are important additions."
+- Twelve new blocks with dynamics:
+  - **Saelira and Aven** in the most detail: relationships with Villy, each other, Phill, Mira, Eve and Jake; Aven as a gifted ten-year-old, not a miniature adult; their death cause is not established and must not be invented.
+  - Also Novi, Minaga, Morenaga, Wyrmgod, Viridia, Runa, Eirik, Maja, Adam and Steve.
+- All 69 exemplars in the file are verbatim and checked against their cited messages. Saelira 🪴 and Aven ⚙️ are reserved icons per `01`.
+- Minaga, Morenaga and Wyrmgod sheets gain settled portraits. The Academy cast (Vale, Tavian, Liora, Tessa, Lysa, Seris, Teren) is not yet covered.
+**Targets:** the voice file, three sheets, the character-sheets index, `11`. Checkpoint `ALT-CP-20261114-053` retained; next checkpoint sequence `054`.

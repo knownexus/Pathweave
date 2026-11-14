@@ -1,5 +1,11 @@
 # Eve / Nevermore — Current Character Mirror (ASCENDANT)
 
+## Settled portrait — read first (`ALT-SYNC-20261114-134`)
+- **Who:** Eve, who is Nevermore herself in a local avatar; Phill's partner and mate. Vex 🏰.
+- **Voice:** see `../00_VOICE_BLOCKS.md` → "VOICE: Eve" (canonical; don't restate it here). Key locks: says no freely; never treated as a separate person from Nevermore.
+- **Now:** see `00_CURRENT_STATE.md` for the live scene.
+- Everything below is dated history; where it conflicts with this portrait or the voice block, those win.
+
 **System profile (levels, stats, titles, skills, equipment):** `../system_profiles/Gods_and_Entities_System_Profile.md` (`ALT-SYNC-20261101-070`).
 
 **Authority:** fast-reference mirror only; higher-authority ASCENDANT canon wins.
