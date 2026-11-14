@@ -601,3 +601,9 @@ Owner OOC rulings issued in play (the corrected version controls):
   - Caleb occasionally requests a redeployment teleport when viable.
   - Defenders can request emergency evacuation if cornered or in trouble, and recall for healing and replenishment on request.
   - **Caleb cannot force an evacuation, only advise.**
+
+## Rulings — ALT-SYNC-20261114-129 (owner, in chat, 2026-11-14: siege, second round; consent)
+- **Respawns:** 10 seconds, at the training-hall entrance. **Emergency stop:** anyone can call one, and the room recognises it.
+- **Causal copies:** no consent needed. Umbra is aware of how the healing works; the rest aren't, and Phill isn't required to explain every ability to everyone.
+- **Consent drift corrected (new `07a` §25):** the story kept taking consent too far, to the point where Phill couldn't act without everyone's approval. Autonomy and choice are central to his Path, but not every action needs permission. **Modifying** a possession or someone's state, or **accessing** private things like memories, needs consent. **Perceiving** someone, viewing causal connections and relationships, or holding a causal copy in his own mind does not; otherwise seeing an intruder sneak past would breach their consent. Use rational judgement.
+- **Not leaks:** Valdemar's "A FORTRESS!" is hyperbole he can reasonably assume from what he knows of Phill. "Not to endanger children" is a general rule, not about specific children.

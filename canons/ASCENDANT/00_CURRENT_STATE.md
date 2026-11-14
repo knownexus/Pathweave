@@ -79,7 +79,7 @@ All 1 Nov B-grade facts (Human (B) 350, Adaptive/Curious Spirit of Man, [Evoluti
   - **Objective:** Phill and Umbra complete one genuine game of chess. Attackers win by stopping play for longer than a reasonable turn length, making a player stand, breaking their focus, or knocking over the board.
   - **Pieces:** colours randomised each move; Mira's bell for illegal moves.
   - **Phill:** full skills except Truesoul damage and making themselves impossible to interact with; he kills intruders.
-  - **Attackers:** unlimited (Phill offered ten, then as many as they wanted once he had all his skills), with respawns outside the room. Runa's crystals land at the **training-hall entrance**.
+  - **Attackers:** unlimited (Phill offered ten, then as many as they wanted once he had all his skills), with respawns after **10 s at the training-hall entrance**. Runa's crystals land there too. **Anyone can call an emergency stop**, and the room recognises it.
   - **Turn length:** fair play; Phill and Umbra won't abuse it. **Kills:** the fewest-kills challenge supersedes first-notice. **Start trigger:** agreed when Valhal's army arrives.
   - **Defence (owner):**
     - Caleb commands through the Covenant network. Jake and Artemis are exterior defenders.
@@ -95,13 +95,14 @@ All 1 Nov B-grade facts (Human (B) 350, Adaptive/Curious Spirit of Man, [Evoluti
   - **Attacker knowledge boundary (owner):** the attackers know nothing discussed inside and nothing of the layout, only what was agreed in front of them and Phill's Vex rules (minus the healing line). Bypassing the wards is possible but not easy; they can make their own entrances once the causal ward drops. See the report.
 - **Phill's private preparations:**
   - The 2,048-thread chess analysis is running in the background (`EXP-ASC-0195`).
-  - Hidden causal copies of his friends for restoration (they don't know).
+  - Causal copies of his friends for restoration. Umbra knows how the healing works; the others don't, and no consent is needed.
   - Six simulated civilians kept in his buffer.
 - **Portrayal (owner, this export):**
   - Phill is a fresh B-grade, not Valdemar's physical equal, and Valhal's warriors are not meek.
   - Valdemar is human and needn't always shout.
   - Villy is cunning, not a trickster (🐍); Umbra is 🌙. "Sweetums" was a joke.
   - Jake never says "Umby".
+  - Consent is proportionate (`07a` §25): perceiving people, reading causal connections and holding causal copies need no permission.
   - Adam is about 15–16. The `07a` §17–24 anti-drift rules apply.
 - Unchanged: the Court wager (deadline the wedding), Aven's apprenticeship, and Mira knowing Saelira and Aven only as Villy's family.
 

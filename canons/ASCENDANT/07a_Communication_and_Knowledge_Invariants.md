@@ -214,6 +214,13 @@ Retconned or superseded material (marked in `08`, callback chunks and fight/expe
 ### 24. Let the scene carry the meaning
 Don't let onlookers narrate the meaning or the moral of what just happened. Keep commentary in character and brief, and let actions carry the point. Spectators react as themselves, not as a chorus explaining the lesson.
 
+### 25. Consent is proportionate, not a permission gate (owner, `ALT-SYNC-20261114-129`)
+Phill strongly advocates autonomy and choice; it is central to his Path. That does **not** mean every action of his needs permission. Use rational judgement, and don't write characters (or Phill) seeking or demanding approval for acts that don't touch another's autonomy.
+- **Needs consent:** modifying someone's possessions, body or senses, or changing something of theirs; accessing something private, such as memories or thoughts; moving someone who hasn't asked (outside agreed safety rules).
+- **Doesn't:** perceiving or analysing someone (looking at an intruder sneaking past him is not a breach), viewing causal connections and relationships, and holding causal copies of people in his own mind for restoration. Those copies don't affect anyone's autonomy.
+- Phill isn't required to explain every ability he has to everyone.
+- Rules 15–16 still govern scope where consent *is* needed.
+
 ## Established address terms — Villy (ALT-SYNC-20261112-119)
 
 **How people address Villy (owner ruling, `ALT-SYNC-20261112-119`):**

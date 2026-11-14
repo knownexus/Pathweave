@@ -93,14 +93,16 @@
 ---
 
 ## Owner rulings (2026-11-14)
-Resolved in §3–4 below: the remaining attendees went with Runa; the healing retreat was a leak; the isolation is not a broken promise; Mira is an interior defender; turn length runs on fair play; the crystals land at the training-hall entrance; relocation on fatal injury is floor safety; fewest kills supersedes first-notice; the start trigger is agreed when the army arrives; ten became unlimited. **Still open:** §3 items 1, 2, 4, 6 (wording fixes); §4 items 4 (can Mira be targeted to force false rings?), 6 (consent for the hidden causal copies) and 8 (respawn delay and locations, emergency-stop holder).
+Resolved in §3–4 below: the remaining attendees went with Runa; the healing retreat was a leak; the isolation is not a broken promise; Mira is an interior defender; turn length runs on fair play; the crystals land at the training-hall entrance; relocation on fatal injury is floor safety; fewest kills supersedes first-notice; the start trigger is agreed when the army arrives; ten became unlimited. **Second round (`ALT-SYNC-20261114-129`):** respawns take 10 s at the training-hall entrance; anyone can call an emergency stop and the room recognises it; the causal copies need no consent (Umbra knows how the healing works, the others don't, and Phill needn't explain); "fortress" is Valdemar's fair hyperbole and assumption; "children" is a general rule. **Still open:** §3 item 4 (minor wording); §4 item 4 (can Mira be targeted to force false rings?).
 
 ## 3. Information that reached the attackers through drift
 
 **Your ruling at `-025 #0007` [515]:** "they don't know anything we discussed in here, or the layout of the fortifications." Everything below breaks that ruling.
 
 1. **"Fortress" / "defended facility"** (`-025 #0008` [516]): Valdemar recruits for "A FORTRESS!" and Runa briefs a "defended facility", but the attackers left before any room or facility existed (the room was built at [276], the facility at [440]). This could be fair inference from "we'll build it" ([257]), but the narration treats it as known. **Fix:** reword to an unknown "defended position", or rule that they expected Phill to build one.
+   - **Ruled (owner):** not a leak. Valdemar can use hyperbole and reasonably assume it from what he knows of Phill.
 2. **"Children"** (`-025 #0012` [520]): Valdemar says "NOT TO ENDANGER CHILDREN" (plural). They know of one child (Aven, [261]). Phill's message said only "protected family area", and Caleb's family arrived after the attackers left. **Fix:** "the child" or "the family", unless Valdemar is told.
+   - **Ruled (owner):** not a leak. "Don't endanger children" is a general rule, not a reference to particular children.
 3. ~~**Remaining Valhal attendees in the training hall**~~ **Ruled (owner): they went with Runa.** No leak.
    - *Original note:* **Remaining Valhal attendees in the training hall** (`-014 #0006` [267]): only Runa, Siv, Kjell and Valdemar left. The narration says "the remaining Valhal attendees were discussing the proposed challenge among themselves" (the first, unnamed instructor Phill fought, Eirik, and the rest of the delegation). They are never shown leaving. If they stayed while the room, defences, Covenant network and guests were set up, they could carry everything in section 1 back to Valhal. **Fix:** rule when they left, or whether they are attackers.
 4. **Valdemar's position (minor wording)** (`-025 #0012` [520]): "Back in the lounge, Valdemar sends another message" can be read as Valdemar being in the lounge. He is at the mustering grounds; the message arrives in the lounge. [522] words the same beat correctly ("Back in the lounge, Valdemar's answer arrives"). **Fix:** "In the lounge, another message from Valdemar arrives."
@@ -124,9 +126,11 @@ Resolved in §3–4 below: the remaining attendees went with Runa; the healing r
 5. **Automatic safety relocation vs "no automatic relocation".** Caleb's extraction protocol says no one is moved without their own request ([313], [319]). The final rule auto-teleports anyone fatally injured ([517]). This is probably fine as a safety exception; confirm.
    - **Ruled (owner, 2026-11-14):** no conflict. Fatal-injury relocation is part of the training floor's general safety rules. Caleb's "no one is moved without asking" refers to moving active combatants during the fight.
 6. **Hidden causal copies of friends** ([322]). Phill took full causal copies of his friends for restoration, kept secret from them. That sits against the consent norms elsewhere in canon (scoped Covenants, opt-in extraction). Decide whether they consented in principle or were told.
+   - **Ruled (owner, 2026-11-14):** no conflict. Causal copies held in Phill's own mind don't affect anyone's autonomy and aren't protected the way memories or possessions are. Umbra knows how the healing works; the others don't, and Phill isn't required to explain every ability. See `07a` §25.
 7. **"Reasonable turn length" never set.** Runa asked ([257]) and Umbra relies on it ([261]). It is the core attacker win condition, so it needs a number.
    - **Ruled (owner, 2026-11-14):** no number. It runs on fair play, and Umbra and Phill will not abuse it.
 8. **Respawn delay and locations; emergency-stop holder.** "A fixed delay", "designated external locations" and "an emergency stop independent of the players" were agreed ([261], [265]) but never specified.
+   - **Ruled (owner, 2026-11-14):** respawn is **10 seconds at the training-hall entrance**. **Anyone can call an emergency stop**, and the room recognises it.
 9. **When does the game start, and where?**
    - Umbra: "once everything's ready, you have the first move" ([265]). Phill: "our game doesn't start until an army turns up" ([451]).
    - Phill has since carried Umbra to a chair by Aven ([434]) and stood to greet Adam ([469]). These are harmless before the start, but the start trigger and seating need fixing.

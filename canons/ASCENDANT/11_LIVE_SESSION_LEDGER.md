@@ -11,7 +11,7 @@
 - Parent fork: ROOT (legacy `MAIN`) at `CP-20261002-004 / SYNC-20261002-003`
 - Last checkpoint ID: `ALT-CP-20261114-053`
 - Last successful **complete** safe-canon sync ID: `ALT-SYNC-20261022-033`
-- Latest sync attempt: `ALT-SYNC-20261114-128` (`PARTIAL — owner chess-siege rulings; older provenance/coverage remain unresolved`)
+- Latest sync attempt: `ALT-SYNC-20261114-129` (`PARTIAL — siege second-round rulings and consent rule; older provenance/coverage remain unresolved`)
 - Next checkpoint sequence: `054`
 - Pending/PARTIAL ASCENDANT checkpoints: `0` resumable. `ALT-CP-20261031-031` is **historical (not a resume point)** with open UNKNOWN-coverage provenance. **The only resume point is `ALT-CP-20261114-053` in `00_CURRENT_STATE.md`.**
 - Pending named coverage-repair items tracked here: `10`
@@ -117,3 +117,10 @@ Kept verbatim in `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-2026111
 - **Defenders' plan recorded:** positions and secret passages, Caleb's redeployment requests, evacuation and recall on request. Caleb can only advise.
 **Targets:** `00`, `05`, `08`, the siege report, callbacks `231` and `236`, `EXP-ASC-0194`, the Caleb sheet. Checkpoint `ALT-CP-20261114-053` retained; next checkpoint sequence `054`.
 **Still open:** respawn delay and locations, the emergency-stop holder, Mira bell-targeting, consent for the hidden causal copies, wording fixes ("fortress", "children").
+
+## ALT-SYNC-20261114-129 — Siege second-round rulings; proportionate consent (`07a` §25)
+**Status:** PARTIAL (merged; older items remain). **Source:** owner in chat, 2026-11-14.
+- **Siege rulings:** respawn 10 s at the training-hall entrance; anyone can call an emergency stop. The causal copies need no consent, and Umbra knows how the healing works. "Fortress" and "children" are not leaks.
+- **New `07a` §25:** consent is proportionate. Modifying or accessing private things needs it; perceiving, reading causal connections and holding causal copies do not.
+**Targets:** `07a`, `00`, `05`, `08`, the siege report. Checkpoint `ALT-CP-20261114-053` retained; next checkpoint sequence `054`.
+**Still open:** Mira bell-targeting (siege).
