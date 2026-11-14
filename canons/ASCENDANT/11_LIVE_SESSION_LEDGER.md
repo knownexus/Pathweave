@@ -11,7 +11,7 @@
 - Parent fork: ROOT (legacy `MAIN`) at `CP-20261002-004 / SYNC-20261002-003`
 - Last checkpoint ID: `ALT-CP-20261114-053`
 - Last successful **complete** safe-canon sync ID: `ALT-SYNC-20261022-033`
-- Latest sync attempt: `ALT-SYNC-20261114-135` (`PARTIAL — voice-block nuance pass; older provenance/coverage remain unresolved`)
+- Latest sync attempt: `ALT-SYNC-20261114-136` (`PARTIAL — voice blocks: partners' relationships; older provenance/coverage remain unresolved`)
 - Next checkpoint sequence: `054`
 - Pending/PARTIAL ASCENDANT checkpoints: `0` resumable. `ALT-CP-20261031-031` is **historical (not a resume point)** with open UNKNOWN-coverage provenance. **The only resume point is `ALT-CP-20261114-053` in `00_CURRENT_STATE.md`.**
 - Pending named coverage-repair items tracked here: `10`
@@ -131,3 +131,16 @@ Checkpoints `ALT-CP-20261113-051` and `-052` are historical, not resume points. 
 - Owner rulings applied: Umbra 🌑; Phill's half-sarcastic "Beloved Patron" and "Clocky" for Aeon; Caleb defers to Umbra in public and official settings and is casual in private, and is more open and joking with Phill; Art's private deferential/submissive roleplay dynamic with Phill. The scene-specific siege line was removed from Caleb's block.
 - Format rule added: only invariant traits go in a block.
 **Targets:** the voice file, the Umbra, Caleb and Art sheets, `08`, `11`. Checkpoint `ALT-CP-20261114-053` retained; next checkpoint sequence `054`.
+
+## ALT-SYNC-20261114-136 — Voice blocks: relationships among Phill's partners (no story change)
+**Status:** PARTIAL (maintenance merged; older items remain). **Source:** owner in chat (2026-11-14): "You missed most of the relationships between my girlfriends."
+- New "Shared dynamics: Phill's partners" section: no hierarchy; independent partners, not a bundle; jealousy as information, not authority; friendships that don't route through Phill; engagement-disclosure status (Art and Novi not yet told); Novi as family.
+- Per-pair dynamics added from `03` to the Mira, Art, Artemis, Eve, Umbra and Phill blocks:
+  - Mira–Artemis: best friends, former teacher.
+  - Mira–Art: "Something ours", the private "Trouble"/"Thorn" names (Phill excluded), their own chat.
+  - Mira–Eve: "Relocated".
+  - Art–Artemis: revenge team.
+  - Umbra's debts to Mira and Art, and her stance on Phill's other partners.
+  - Artemis–Phill: "Lu"/"my Beren".
+  - Eve: "Hello, trouble".
+**Targets:** the voice file, `11`. Checkpoint `ALT-CP-20261114-053` retained; next checkpoint sequence `054`.
