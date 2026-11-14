@@ -89,7 +89,7 @@ Promoted from `ALT-INDEX-20261020-002` F003 and replay commentary, and `ALT-INDE
 
 Promoted from `ALT-INDEX-20261020-001` (transcripts `TX-ASC-20261018-005` … `TX-ASC-20261020-001`). Every bullet was checked against its cited source shard; quotes are exact.
 
-- **Caleb Thayne** has a child. Phill cited this while teasing Jake ("Even your younger brother has a child"), and Caleb did not contest it. Caleb confirmed it the same day: "For Maja, certainly. And for my child." The child's sex is not stated on-page. (`TX-ASC-20261018-006` msg 0021–0022; `TX-ASC-20261018-007` msg 0018)
+- **Caleb Thayne** has a child. Phill cited this while teasing Jake ("Even your younger brother has a child"), and Caleb did not contest it. Caleb confirmed it the same day: "For Maja, certainly. And for my child." The child's sex is not stated on-page. (`TX-ASC-20261018-006` msg 0021–0022; `TX-ASC-20261018-007` msg 0018) *(Superseded 14 Nov: the child is **Adam Thayne**, a son; see the 14 November entry.)*
 - **Maja** is named alongside **Caleb Thayne's** child. Phill offered rolls "for Maja and your child", and Caleb accepted for both. **Maja is Caleb's wife** (confirmed on page `TX-ASC-20261109-014`, `ALT-SYNC-20261109-104`). Caleb deliberately withholds his child's name from Phill ("You may continue being annoyed by that omission"), so Phill does not know it. (`TX-ASC-20261018-007` msg 0017–0018)
 - **Knowledge boundary: Phill's CP024 Class selections.** The selection windows were visible only to Phill.
   - **Jake, Umbra, Artemis, Novi, Mira and Art** know the final C-grade options only from Phill's spoken paraphrase (msg 0010). They know the level-320 options only from his unquoted summary (msg 0022).
@@ -1824,3 +1824,8 @@ Sources: `TX-ASC-20261108-001`–`-006` (owner export, 551 msgs; callbacks 163�
   - Has accepted the title **Uncle Phill**. Keeps Aven's carved wooden fox (one ear bigger).
 - **Eve:** met Saelira and Aven (Villy introduced them); showed Aven the Umbral Lotus; enjoys Aven's questions.
 - **Tonken:** not yet told.
+
+## 14 November — Caleb's family in the chess lounge (ALT-SYNC-20261114-131; sources `TX-ASC-20261114-021`–`-022`, callback 234)
+- **Adam Thayne** (**Adam**) — Caleb and Maja's son (he/him), **about 15–16** (owner: work it out from Pathweave starting at the end of book 15; no exact birthday). Born shortly after System Integration. A young man, not a small child. Caleb had withheld his name, age and gender from Phill. He met Phill in person in the chess lounge, came through the shadow portal from Skyggen, and calls Jake "Uncle Jake". He was given access to the lounge at first contact (Records plus a continuity check) and joined the bad-influence debate ("son of Judge Thayne"). Book-canon knowledge applies to his background; don't invent new facts about him.
+- **Maja** — Caleb's wife. She visited the lounge by video call first, then in person with Adam.
+
