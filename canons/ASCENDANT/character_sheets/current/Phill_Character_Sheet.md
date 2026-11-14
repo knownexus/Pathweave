@@ -1,5 +1,11 @@
 # Phill — Current Character / Voice Mirror (ASCENDANT)
 
+## Settled portrait — read first (`ALT-SYNC-20261114-134`)
+- **Who:** Phill (Phill Thayne outside the Academy); human hunter and crafter, fresh B-grade; founder of Vex Inc; engaged to Umbra. Vex 🦊. **Player-controlled:** the block covers assistant-authored connective lines only.
+- **Voice:** see `../00_VOICE_BLOCKS.md` → "VOICE: Phill" (canonical; don't restate it here). Key locks: never invent his inner thoughts; never take his decisions; never narratively mute.
+- **Now:** see `00_CURRENT_STATE.md` for the live scene.
+- Everything below is dated history; where it conflicts with this portrait or the voice block, those win.
+
 **Authority:** fast-reference mirror only. `02_Phill_Stat_Sheet.md` controls mechanics; `01_Character_Bible.md` controls portrayal; `03_Relationship_Map.md` controls relationships; newer PENDING ledger/corrections win.
 
 **Currentized through:** ALT-CP-20261018-021 (MERGED under ALT-SYNC-20261018-019; exact source `TX-ASC-20261018-002`).

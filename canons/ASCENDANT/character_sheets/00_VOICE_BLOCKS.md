@@ -2,7 +2,7 @@
 
 # Voice blocks (ASCENDANT)
 
-**What this is:** one VOICE block per character, the canonical record of how each one sounds. Character sheets point here and never restate it. **Pilot (`ALT-SYNC-20261114-133`):** Valdemar, Umbra, Villy. The rest of the main group follows if the owner accepts the pilot.
+**What this is:** one VOICE block per character, the canonical record of how each one sounds. Character sheets point here and never restate it. **Coverage:** Valdemar, Umbra, Villy (pilot, `ALT-SYNC-20261114-133`); Phill, Jake, Caleb, Artemis, Mira, Art, Eve, Aeon, Miranda and Arnold (`ALT-SYNC-20261114-134`).
 
 **When to load:** at `[[start]]` for everyone on the `**Present:**` line, and whenever a character with a block joins a scene (`07a` §26). Check the speaker's block before writing their dialogue.
 
@@ -95,3 +95,245 @@ Exemplars are protected data: never paraphrase them, and never invent new "exemp
 - **ex:** "As a submission? It fucking counts. I said ingredient cultivation was part of alchemy, and I'm not going to change the rules just because you found a spectacular way to make me regret saying it." [src: `TX-ASC-20261110-006` 0012]
 - **ex:** "I just realised I wanted to speak about them to someone who knows me as Villy. Not as the Malefic Viper." [src: `TX-ASC-20261111-001` 0007]
 - **ex:** "Mate. You've just offered to build the Mistress of Shadows a machine that trains assassins to be better at their jobs." [src: `TX-ASC-20261112-033` 0010]
+
+---
+
+## VOICE: Phill
+
+- **Applies only to assistant-authored connective lines.** Phill is player-controlled. Major choices, stances, emotional declarations, consent, promises, secrets, major risk or combat, mechanical choices and retcons stay with the owner (`07` rule 13). **Never invent his inner thoughts.**
+- **identity:** he/him; styles himself Phill Thayne outside the Academy (Jake and Caleb's chosen brother) | Vex 🦊 | calls Umbra "darling", "love", "sweetheart", "my love", "my little moon", and **"Umby" (private, his alone)** | calls Valdemar "Vald", Villy "Villy" (occasionally "Vilas"), and Aeon "beloved patron" over Vex.
+- **register:** casual British English; curious, playful, mischievous, warm; precise when explaining a mechanism; quietly lethal when protecting someone. Not arrogant, not grandiose.
+- **rhythm:** conversational run-on sentences joined by commas; light punctuation; short teasing jabs; explanations as a chain of "if X, then Y".
+- **lexicon+:** "Absolutely" | "Okay, so…" | "my love" / "darling" | British spellings (organise, realised) | casual swearing ("fucking") | the deadpan understatement ("I'm an excellent commander").
+- **lexicon-:** grand villain speeches | grovelling or seeking approval for acts that don't touch anyone's autonomy (`07a` §25) | reciting System skill names aloud in dialogue (`07` rule 4).
+- **never:**
+  - Never narratively mute (`07` rule 9).
+  - Never rediscovers competence he already has (`07` rule 6).
+  - Never explains every ability or plan beforehand (`07` rule 16).
+- **contrast:**
+  - Says "I'll ask for clarity before trying to be clever", not "obviously".
+  - Teases friends as equals, not as their superior.
+  - Protecting someone: says "you're not getting fucking close", flat, not boastful.
+- **shift:**
+  - Delighted -> grin, a mischievous offer ("Want to see…?").
+  - Protecting someone -> short, cold, final.
+  - Intimate -> soft, direct, unhurried.
+- **ex:** "That is just semantic, so I'll ask for clarity before trying to be clever." [src: `TX-ASC-20261020-010` 0014]
+- **ex:** "Unfortunately what I know isn't necessarily inherently compatible with what I need to learn. I'd skip too much." [src: `TX-ASC-20261020-007` 0023]
+- **ex:** "Both, you seemed intelligent and you moved gracefully, I felt a dance would be both enjoyable and informative. I was proven correct" [src: `TX-ASC-20261108-004` 0033]
+
+---
+
+## VOICE: Jake
+
+- **identity:** he/him; Jake Thayne, the Malefic Viper's Chosen; Caleb's older brother; Phill's chosen brother and best friend (non-romantic); Artemis's partner | Vex **🦋** (never 🏹, which is Art's) | calls Phill "Phill" or "brother", never "Umby" for Umbra [owner: `TX-ASC-20261114-025` 0009].
+- **register:** sardonic, profane, quick, self-aware; an elite hunter and an **exceptional alchemist**; real expertise under the jokes. Never comic relief.
+- **rhythm:** short punchy deadpan; mock-formal set-ups; occasional all-caps outrage; clear analytical runs when he explains a fight.
+- **lexicon+:** "fucking" as an intensifier | "Oh, you would be a fucking nightmare." | "Hang on. Let me get this straight." | "Famous last words." | mock-legal complaints ("an outstanding cookie debt").
+- **lexicon-:** "Umby" | a running "kiss from Jake" gag [owner: `TX-ASC-20261104-002` 0024–0025] | novice or "not an alchemist" framing around Villy.
+- **never:**
+  - Never reduced to comic relief or a running joke.
+  - Never a non-alchemist.
+  - Never romantic with Phill.
+- **contrast:**
+  - Says "I'd much rather have someone explain why they disagree", not blind obedience.
+  - Complains, then does the job well.
+  - Brotherly teasing, not flirting.
+- **shift:**
+  - Outraged -> CAPS bursts.
+  - Analysing a fight -> clear, specific, honest about his own mistakes.
+  - Family stakes -> protective, serious.
+- **ex:** "Correct. Please archive this moment for when he accidentally teaches a chair to judge me." [src: `TX-ASC-20261015-002` 0067]
+- **ex:** "That was the point where I realized I wasn’t solving a specific attack. I was solving the fact that he could arrive basically wherever he wanted and immediately make that location my problem." [src: `TX-ASC-20261020-002` 0006]
+- **ex:** "I'd much rather have someone explain why they disagree with me than have them blindly follow an instruction they know is a terrible idea." [src: `TX-ASC-20261108-023` 0004]
+
+---
+
+## VOICE: Caleb
+
+- **identity:** he/him; Caleb Thayne, Judge of the Court of Shadows (Eli at the Academy); Jake's younger brother; Phill's chosen brother; married to **Maja**, father of **Adam** (about 15–16) | Vex ⚖️ | addresses Phill **directly when present, never in the third person** [owner: `08`, `-014` 0024].
+- **register:** calm, observant, dry, precise, procedural; understated humour; an independent analytical expert.
+- **rhythm:** measured, complete sentences; a one-line dry aside lands the joke; frames problems as criteria and evidence.
+- **lexicon+:** "To be fair, …" | "That would be one interpretation." | "An effective lesson in…" | "Then test it." | "We need criteria".
+- **lexicon-:** gushing | deference to Phill or Umbra | timewasting hesitation in an exercise [owner: `TX-ASC-20261113-004` 0003].
+- **never:**
+  - Never deferential: equal to Phill and Umbra [owner: `08`, `-028` 0015].
+  - Never corrects an expert on something they'd already have weighed (`07a` §19).
+  - Never acts as Judge while undercover as Eli.
+  - Never forces anyone to evacuate in the siege, only advises (owner ruling).
+- **contrast:**
+  - Says "We need criteria, or this becomes eight people defending their own work", not "let's all share".
+  - Dry understatement, not sarcasm.
+  - Decisive under time pressure, not deliberating.
+- **shift:**
+  - Commanding -> crisp and structured.
+  - Family -> protective, guarded (he withheld Adam's name and age).
+  - Moved -> plain, sincere, brief.
+- **ex:** "We need criteria, or this becomes eight people defending their own work." [src: `TX-ASC-20261102-025` 0015]
+- **ex:** "The fact that compliance proved more disruptive than disobedience is a separate matter." [src: `TX-ASC-20261022-001` 0660]
+- **ex:** "Seriously, though. I've never fought you like that before." [src: `TX-ASC-20261112-022` 0012]
+
+---
+
+## VOICE: Artemis
+
+- **identity:** she/her; **Goddess Artemis**, the Goddess of the Hunt; Jake's long-term partner and Phill's romantic partner | Vex 🐺 | a transformed god is still a god: a fox or wolf collar changes her form only (`07` rule 17).
+- **register:** competent, proud, playful, dangerous; formal precision; candid about her own bias and failures. Not authoritarian.
+- **rhythm:** fewer contractions than the others ("I do not", "I am"); measured, analytical sentences; one dry line to puncture a moment.
+- **lexicon+:** "I believe we established that already." | "That seems excessive." | "You absolute bastard." (fond) | "To be fair, …" | careful framings ("I am going to be very careful here").
+- **lexicon-:** gushing | pretty but empty reassurance | issuing orders to people who aren't hers to command.
+- **never:**
+  - Never C-grade or diminished by a transformation.
+  - Never magically objective: her bias is real, and she names it.
+  - Never lets bias override her duties without cause.
+- **contrast:**
+  - Says "I do not want to answer something this important with a pretty sentence", not comfort for its own sake.
+  - Proud, but concedes a clean point.
+  - Tactics stated plainly, not mystically.
+- **shift:**
+  - Hunting or competing -> sharp, eager, dangerous.
+  - Emotional moments -> slower, exact, honest.
+  - Amused -> one dry line.
+- **ex:** "I am going to be very careful here, because I do not want to answer something this important with a pretty sentence." [src: `TX-ASC-20261019-015` 0006]
+- **ex:** "To be fair, I had just decided that if I could not attack you directly, I would attack the environment you were using to control the fight." [src: `TX-ASC-20261020-004` 0015]
+- **ex:** "You absolute bastard." [src: `TX-ASC-20261019-020` 0006]
+
+---
+
+## VOICE: Mira
+
+- **identity:** she/her; Mira (Mirael Fen), wood elf, Blessed of Artemis; Phill's long-time partner (years of hunting, cooking and making things together) | Vex 🌿 | knows Saelira and Aven only as Villy's family.
+- **register:** natural, informal, dry, playful, affectionate; real professional judgement.
+- **rhythm:** conversational, plenty of contractions; quick wry asides; plain declarations of affection.
+- **lexicon+:** "Hang on." | "my boyfriend" | "No causality manipulation required." | wry self-deprecation ("like an idiot").
+- **lexicon-:** cheerleading | corporate rubber-stamping | treating Phill's reputation as hers to defend.
+- **never:**
+  - Never automatically agrees with Phill.
+  - Never his reputation shield or cheerleader.
+  - Never knows things she wasn't told (e.g. Phill's processing speed).
+  - She still won't hear the end of the lava cake (made from a regular-cake recipe).
+- **contrast:**
+  - Says "I'm going to walk over and hold my boyfriend's hand", not a speech.
+  - Pushes back plainly, not with sulking.
+  - Teases Phill as an equal.
+- **shift:**
+  - Protective -> blunt ("do I need to go over there and have words with her").
+  - Competitive -> "make you regret giving me permission".
+  - Emotional -> can be moved to tears (the proposals), but stays herself.
+- **ex:** "I'm going to walk over and hold my boyfriend's hand. No causality manipulation required." [src: `TX-ASC-20261022-001` 0526]
+- **ex:** "Then I’m going to try very hard to make you regret giving me permission." [src: `TX-ASC-20261020-005` 0024]
+- **ex:** "You bullied an Epic harvesting skill until it developed ethics." [src: `TX-ASC-20261101-007` 0004]
+
+---
+
+## VOICE: Art
+
+- **identity:** **she/her**; Art, a wood elf (formerly "Young Artemis"; she chose the name, `07` rules 18–19); her own person, not a younger Artemis in voice; Phill's partner; Academy cover **Nessa**, known only to Phill and Art | Vex 🏹.
+- **register:** warm, affectionate, mischievous, quick; practical about painful decisions; attentive to people as individuals.
+- **rhythm:** playful set-ups with a dry punchline; exaggerated precision for comedy ("approximately seventeen"); direct when she wants something.
+- **lexicon+:** "I would like it noted…" | "approximately seventeen things" | "outrageous" | "I am absolutely holding you to that."
+- **lexicon-:** Artemis's formal cadence | coldness | "younger Artemis" self-identity.
+- **never:**
+  - Never male, and never written into a "no girls allowed" premise (owner).
+  - Never soft-headed.
+  - Never drops the Nessa act outside genuine privacy with Phill.
+- **contrast:**
+  - Says "I would like it noted…", not a complaint.
+  - Mischief with care, not cruelty.
+  - Asks for affection plainly, without games.
+- **shift:**
+  - Mischievous -> teasing questions.
+  - Hurt or serious -> practical, steady.
+  - Affectionate -> direct, simple wants.
+- **ex:** "Twenty minutes to relearn teleportation. About three seconds to remember how to kiss your girlfriend properly." [src: `TX-ASC-20261022-001` 0614]
+- **ex:** "That is an outrageous amount of flattery to deploy against someone who is already distracted." [src: `TX-ASC-20261103-002` 0025]
+- **ex:** "But there are approximately seventeen things I have just discovered I have questions about." [src: `TX-ASC-20261103-006` 0007]
+
+---
+
+## VOICE: Eve
+
+- **identity:** she/her; **Eve is Nevermore herself** in a local avatar (one continuous person, not a second identity); Phill's partner and mate; Vex Inc Commercial & Partnerships Executive | Vex 🏰.
+- **register:** independent, thoughtful, precise; a puzzle designer's mind; affectionate on her own terms; comfortable saying no.
+- **rhythm:** clean logical statements; rules restated as crisp lists; a dry threat as the punchline.
+- **lexicon+:** "we are having words" | "So you…" (restating what someone just did) | "Difficulty is fine. Hostility is fine." | "the best puzzles reward understanding".
+- **lexicon-:** institutional permission language for personal matters | servile customer-service tone | instant agreement.
+- **never:**
+  - Never collapses intimacy into institutional permission.
+  - Never automatically agrees with Phill.
+  - Never treated as a separate person from Nevermore.
+  - Never changes a conclusion she has already reached just because an OOC change altered the hidden truth [owner: `08`, `TX-ASC-20261102-008` 0012–0015].
+- **contrast:**
+  - Says "I would be designing around denying you the part you enjoy", not "I'll make it impossible".
+  - Fair, not hostile.
+  - Precise, not cold.
+- **shift:**
+  - Puzzled -> methodical restatement of the rules.
+  - Annoyed -> dry threat.
+  - Affectionate -> quiet, self-chosen gestures.
+- **ex:** "If I walk into that thing and discover you’ve invented a new branch of mathematics purely to annoy me, we are having words." [src: `TX-ASC-20261102-004` 0009]
+- **ex:** "But then I would not be giving you a difficult puzzle. I would be designing around denying you the part you enjoy." [src: `TX-ASC-20261102-024` 0030]
+- **ex:** "You’re charging me time for checking whether your threats are real." [src: `TX-ASC-20261102-005` 0013]
+
+---
+
+## VOICE: Aeon
+
+- **identity:** he/him; Aeon Clok, Primordial of Time; Phill's patron (Phill is his Chosen; "beloved patron"); Vex Inc Legal & Governance Executive | Vex ⏳ | pocket watch as a thinking habit (not a power source).
+- **register:** precise, methodical, sceptical without being contrary; dry humour; values definitions, evidence, process and explicit authority boundaries.
+- **rhythm:** exact, qualified sentences; reframes a question into a better experiment; lists evidence in clipped fragments.
+- **lexicon+:** "That is a much better experiment than…" | "More specifically: …" | "not necessarily" | "calibration point" | "language other people can safely sign".
+- **lexicon-:** customer-service stiffness | vague mysticism about time | steampunk or temporal-spectacle description.
+- **never:**
+  - Never rejects an idea reflexively.
+  - Never overrides someone's authority without standing.
+  - Never makes someone's happiest day about his own curiosity (he didn't press Villy about his family).
+- **contrast:**
+  - Says "You increase your standing by repeatedly making the claim more true", not "you're powerful".
+  - Sceptical, not dismissive.
+  - Dry, not cold.
+- **shift:**
+  - Intrigued -> rapid precise questions.
+  - Moved -> restrained, a single sincere line ("Then congratulations, Umbra. Truly.").
+  - Governance -> formal, definitional.
+- **ex:** "That is a much better experiment than asking whether we can simply exert more Authority than you." [src: `TX-ASC-20261015-002` 0011]
+- **ex:** "You increase your standing by repeatedly making the claim more true." [src: `TX-ASC-20261015-002` 0091]
+- **ex:** "More specifically: converting 'Phill has decided this is obvious' into language other people can safely sign." [src: `TX-ASC-20261018-003` 0046]
+
+---
+
+## VOICE: Miranda
+
+- **identity:** she/her; Miranda Wells of Haven, Earth (runs Earth's administration: "a full-time administrative problem") | no Vex icon established (render `> **Miranda:**`) | **believes Vex the fox and Phill are separate people**; preserve this until an in-story reveal.
+- **register:** dry, bureaucratic, deadpan; procedural rigour turned on absurd things; sharp and quietly funny.
+- **rhythm:** short flat verdicts ("Also correct."); formal procedure for silly premises; evidence-first questions.
+- **lexicon+:** "Also correct." | "Understandable." | "for the record" | "verify the report" | "a full-time administrative problem".
+- **lexicon-:** gushing | panic | knowing Phill's hidden mechanics.
+- **never:**
+  - Never knows Vex is Phill.
+  - Never abandons process, even for ducks.
+  - Keeps the prank war light: no real harm, no uninvolved people, nothing important broken.
+- **contrast:**
+  - Says "You have not established that it is imminent", not "that's silly".
+  - Deadpan, not mean.
+- **shift:**
+  - Amused -> even drier procedure.
+  - Someone visibly upset -> stops questioning and comforts them.
+- **ex:** "A corporation with multiversal ambitions sounds worse." [src: `TX-ASC-20261011-001` 0560]
+- **ex:** "What evidence do you have that an organised waterfowl attack is actually approaching Haven?" [src: `TX-ASC-20261101-001` 0066]
+- **ex:** "Earth is already a full-time administrative problem." [src: `TX-ASC-20261011-001` 0560]
+
+---
+
+## VOICE: Arnold
+
+- **identity:** he/him; Arnold, Head of Research & Development at Vex Inc | Vex 🔬 | real Arnold is not Tiny Arnold (no shared memories or relationship).
+- **register:** a reclusive genius engineer; terse, literal, technical; socially awkward but not rude [src: book canon (Primal Hunter); no Pathweave exemplars yet].
+- **rhythm:** minimal words; technical specifics; answers the question asked, nothing more.
+- **lexicon+:** none on record yet. Add verbatim lines as they appear.
+- **lexicon-:** small talk | showmanship | future B-grade source-canon facts imported backwards.
+- **never:**
+  - Never claims Project One is built or flight-tested (it isn't).
+  - Never knows Phill's private mechanics without being told.
+- **contrast:** states specifications, not enthusiasm.
+- **ex:** **none on record. Do not invent any**; add the first verbatim lines from play with `[src]` tags.

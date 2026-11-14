@@ -11,7 +11,7 @@
 - Parent fork: ROOT (legacy `MAIN`) at `CP-20261002-004 / SYNC-20261002-003`
 - Last checkpoint ID: `ALT-CP-20261114-053`
 - Last successful **complete** safe-canon sync ID: `ALT-SYNC-20261022-033`
-- Latest sync attempt: `ALT-SYNC-20261114-133` (`PARTIAL — voice-block pilot; older provenance/coverage remain unresolved`)
+- Latest sync attempt: `ALT-SYNC-20261114-134` (`PARTIAL — voice blocks for the main group; older provenance/coverage remain unresolved`)
 - Next checkpoint sequence: `054`
 - Pending/PARTIAL ASCENDANT checkpoints: `0` resumable. `ALT-CP-20261031-031` is **historical (not a resume point)** with open UNKNOWN-coverage provenance. **The only resume point is `ALT-CP-20261114-053` in `00_CURRENT_STATE.md`.**
 - Pending named coverage-repair items tracked here: `10`
@@ -115,3 +115,12 @@ Checkpoints `ALT-CP-20261113-051` and `-052` are historical, not resume points. 
 - Each of the three sheets has a "Settled portrait — read first" at the top pointing to the block. Its dated history stays below and yields to the portrait.
 - New `07a` §26 sets when to load the blocks. The character-sheets index points to the file.
 **Targets:** `07a`, `11`, the three sheets, the character-sheets index, the new voice file. Checkpoint `ALT-CP-20261114-053` retained; next checkpoint sequence `054`.
+
+## ALT-SYNC-20261114-134 — Voice blocks extended to the main group (no story change)
+**Status:** PARTIAL (maintenance merged; older items remain). **Source:** owner in chat (2026-11-14): extend the voice-block pilot to the rest of the main group.
+- `character_sheets/00_VOICE_BLOCKS.md` gains blocks for Phill, Jake, Caleb, Artemis, Mira, Art, Eve, Aeon, Miranda and Arnold.
+  - Phill's block covers only assistant-authored connective lines (he stays player-controlled).
+  - Arnold has no on-page dialogue, so his block uses book canon and has no exemplars (do not invent any).
+- All 36 exemplars in the file are verbatim and checked character-for-character against their cited message. Transcript-wide numbering is used for multi-shard packages.
+- Each of the ten sheets has a "Settled portrait — read first" pointing to its block. The character-sheets index lists the coverage.
+**Targets:** the voice file, ten current sheets, the character-sheets index, `11`. Checkpoint `ALT-CP-20261114-053` retained; next checkpoint sequence `054`.

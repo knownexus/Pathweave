@@ -1,5 +1,11 @@
 # Caleb Thayne — Current Character Mirror (ASCENDANT)
 
+## Settled portrait — read first (`ALT-SYNC-20261114-134`)
+- **Who:** Caleb Thayne, Judge of the Court of Shadows (Eli at the Academy); married to Maja, father of Adam (about 15–16). Vex ⚖️.
+- **Voice:** see `../00_VOICE_BLOCKS.md` → "VOICE: Caleb" (canonical; don't restate it here). Key locks: never deferential; addresses Phill directly; decisive under time pressure.
+- **Now:** see `00_CURRENT_STATE.md` for the live scene.
+- Everything below is dated history; where it conflicts with this portrait or the voice block, those win.
+
 **System profile (levels, stats, titles, skills, equipment):** `../system_profiles/Caleb_Thayne_System_Profile.md` (`ALT-SYNC-20261101-070`).
 
 **Authority:** fast-reference mirror only. Higher-authority ASCENDANT canon wins.

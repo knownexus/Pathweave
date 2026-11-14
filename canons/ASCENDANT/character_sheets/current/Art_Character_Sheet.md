@@ -1,5 +1,11 @@
 # Art — Current Character Mirror (ALT)
 
+## Settled portrait — read first (`ALT-SYNC-20261114-134`)
+- **Who:** Art (she/her), wood elf, formerly "Young Artemis"; her own person; Phill's partner; Academy cover Nessa (known only to Phill and Art). Vex 🏹.
+- **Voice:** see `../00_VOICE_BLOCKS.md` → "VOICE: Art" (canonical; don't restate it here). Key locks: never male; not a younger Artemis in voice.
+- **Now:** see `00_CURRENT_STATE.md` for the live scene.
+- Everything below is dated history; where it conflicts with this portrait or the voice block, those win.
+
 **System profile (levels, stats, titles, skills, equipment):** `../system_profiles/Art_System_Profile.md` (`ALT-SYNC-20261101-070`).
 
 **Authority:** fast-reference mirror only; higher-authority ALT canon wins.
