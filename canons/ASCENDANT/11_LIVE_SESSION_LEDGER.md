@@ -11,7 +11,7 @@
 - Parent fork: ROOT (legacy `MAIN`) at `CP-20261002-004 / SYNC-20261002-003`
 - Last checkpoint ID: `ALT-CP-20261114-053`
 - Last successful **complete** safe-canon sync ID: `ALT-SYNC-20261022-033`
-- Latest sync attempt: `ALT-SYNC-20261114-132` (`PARTIAL — startup core slimmed; older provenance/coverage remain unresolved`)
+- Latest sync attempt: `ALT-SYNC-20261114-133` (`PARTIAL — voice-block pilot; older provenance/coverage remain unresolved`)
 - Next checkpoint sequence: `054`
 - Pending/PARTIAL ASCENDANT checkpoints: `0` resumable. `ALT-CP-20261031-031` is **historical (not a resume point)** with open UNKNOWN-coverage provenance. **The only resume point is `ALT-CP-20261114-053` in `00_CURRENT_STATE.md`.**
 - Pending named coverage-repair items tracked here: `10`
@@ -108,3 +108,10 @@ Checkpoints `ALT-CP-20261113-051` and `-052` are historical, not resume points. 
 - **`07`:** the file preamble and the Part A concept catalogue moved verbatim to `07b`; the Part A divergence rule stays. **Pilot:** B.1 rules 1–21 rewritten in dense notation; prose original verbatim in `07b` and controls on any doubt. 10,260 -> 9,155 bytes (−11%).
 - **Ledger:** the CP031, SYNC081 and SYNC082 bodies reduced to status stubs (verbatim in the `-130` archive). Carries the SYNC131 tidy commit that missed PR #105.
 **Targets:** `00`, `07`, `07b`, `11`, new `reference/Current_State_Background.md`. Checkpoint `ALT-CP-20261114-053` retained; next checkpoint sequence `054`.
+
+## ALT-SYNC-20261114-133 — Voice-block pilot (no story change)
+**Status:** PARTIAL (maintenance merged; older items remain). **Source:** owner request in chat (2026-11-14): make character retrieval consistent and less prone to drift; pilot on Valdemar, Umbra and Villy.
+- New `character_sheets/00_VOICE_BLOCKS.md`, the canonical voice per character: identity and address, register, rhythm, lexicon±, never-locks, contrast pairs, shifts, and 3 verbatim exemplars each, all checked against their cited messages. It folds in the owner corrections from `08`.
+- Each of the three sheets has a "Settled portrait — read first" at the top pointing to the block. Its dated history stays below and yields to the portrait.
+- New `07a` §26 sets when to load the blocks. The character-sheets index points to the file.
+**Targets:** `07a`, `11`, the three sheets, the character-sheets index, the new voice file. Checkpoint `ALT-CP-20261114-053` retained; next checkpoint sequence `054`.

@@ -1,5 +1,11 @@
 # Villy — Current Character Mirror (ALT)
 
+## Settled portrait — read first (`ALT-SYNC-20261114-133`)
+- **Who:** Vilastromoz, the Malefic Viper; **god of poison and alchemy, cunning and plotting, not a trickster** (owner). Vex 🐍. Husband of Saelira and father of Aven (she/her, 10), both alive again since 11 Nov.
+- **Voice:** see `../00_VOICE_BLOCKS.md` → "VOICE: Villy" (canonical, including who calls him what; don't restate it here).
+- **Now:** in the chess lounge with his family (see `00_CURRENT_STATE.md`).
+- Everything below is dated history; where it conflicts with this portrait or the voice block, those win.
+
 **Deep-time/manifestation safeguard (owner 2026-11-05):** Vilastromoz predates the First Era and reports 92 full eras and change (Ch. 120): hundreds of billions to potentially trillions of years, without a specific computed age. Portray deep experience, long-horizon planning, voluntary long research and capacity for divine manifestations with grounded limitations, not automatic omnipresence or a fabricated concurrent avatar. **Billy is a separate independent person in Pathweave**, not a puppet. See ../../reference/Primal_Hunter_Temporal_Scale_and_Divine_Manifestations.md.
 
 **System profile (levels, stats, titles, skills, equipment):** `../system_profiles/Gods_and_Entities_System_Profile.md` (`ALT-SYNC-20261101-070`).

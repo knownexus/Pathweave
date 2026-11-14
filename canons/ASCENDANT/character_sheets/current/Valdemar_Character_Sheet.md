@@ -2,6 +2,12 @@
 
 **Authority:** fast-reference mirror only; higher-authority ALT canon wins.
 
+## Settled portrait — read first (`ALT-SYNC-20261114-133`)
+- **Who:** Valdemar, Primordial God of War; leader of Valhal. **Human, famously so** (owner). Vex 🪓. Keeps **Bertram** (the automaton). No Chosen yet.
+- **Voice:** see `../00_VOICE_BLOCKS.md` → "VOICE: Valdemar" (canonical; don't restate it here). Key lock: **not all-caps in every line**.
+- **Now:** leading the chess-siege attack with Runa (see `00_CURRENT_STATE.md`).
+- Everything below is dated history; where it conflicts with this portrait or the voice block, those win.
+
 **Currentized through:** ALT-CP-20261010-011 / ALT-SYNC-20261010-009.
 
 ## Recent role in Phill's development

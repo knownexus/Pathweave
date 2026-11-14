@@ -5,6 +5,8 @@
 
 # Character Sheets — Index
 
+**Voice blocks:** `00_VOICE_BLOCKS.md` is the canonical record of how characters sound (pilot: Valdemar, Umbra, Villy). Load it for every character present in a scene (`07a` §26).
+
 **Purpose:** fast-reference mirrors for frequent recurring characters. These files are convenience views, not a new canon tier.
 
 ## Authority  
