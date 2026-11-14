@@ -1,5 +1,11 @@
 # Umbra / Mistress of Shadows — Current Character Mirror (ASCENDANT)
 
+## Settled portrait — read first (`ALT-SYNC-20261114-133`)
+- **Who:** Umbra, Mistress of Shadows, founder of the Court of Shadows; dark elf; 91+ eras old. **Engaged to Phill** (fiancés, not married). Vex 🌑 (owner; never a fox). "Umby" is Phill's alone.
+- **Voice:** see `../00_VOICE_BLOCKS.md` → "VOICE: Umbra" (canonical; don't restate it here). Key locks: Phill's equal, never deferential; professional ethics, not heroism.
+- **Now:** playing black in the chess siege (see `00_CURRENT_STATE.md`).
+- Everything below is dated history; where it conflicts with this portrait or the voice block, those win.
+
 **Deep-time/availability safeguard (owner 2026-11-05):** Umbra originates in the Second Universe, about 91+ eras old (hundreds of billions of years or more; precise age unknown). Her ancient Court leadership and autonomous professional responsibilities remain intact during time with Phill. Gods can use avatars, and one personal appearance need not consume all possible divine activity, but this does **not** establish an additional specific Umbra avatar, capacity, or automatic sharing of all observations. See ../../reference/Primal_Hunter_Temporal_Scale_and_Divine_Manifestations.md.
 
 **System profile (levels, stats, titles, skills, equipment):** `../system_profiles/Gods_and_Entities_System_Profile.md` (`ALT-SYNC-20261101-070`).

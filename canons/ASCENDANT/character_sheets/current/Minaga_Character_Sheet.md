@@ -1,5 +1,10 @@
 # Minaga — Current Character Mirror (ALT)
 
+## Settled portrait — read first (`ALT-SYNC-20261114-137`)
+- **Who:** Minaga, creator of the Endless Labyrinth; Vex Inc Independent Director; one person across several manifestations. Vex 🎲.
+- **Voice:** see `../00_VOICE_BLOCKS.md` → "VOICE: Minaga" (canonical; don't restate it here).
+- Everything below is dated history; where it conflicts with this portrait or the voice block, those win.
+
 **Authority:** fast-reference mirror only; higher-authority ALT canon wins.
 
 **Currentized through:** ALT-CP-20261010-011 / ALT-SYNC-20261010-009.

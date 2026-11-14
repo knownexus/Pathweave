@@ -11,7 +11,7 @@
 - Parent fork: ROOT (legacy `MAIN`) at `CP-20261002-004 / SYNC-20261002-003`
 - Last checkpoint ID: `ALT-CP-20261114-053`
 - Last successful **complete** safe-canon sync ID: `ALT-SYNC-20261022-033`
-- Latest sync attempt: `ALT-SYNC-20261114-132` (`PARTIAL — startup core slimmed; older provenance/coverage remain unresolved`)
+- Latest sync attempt: `ALT-SYNC-20261114-137` (`PARTIAL — voice blocks for the recurring cast; older provenance/coverage remain unresolved`)
 - Next checkpoint sequence: `054`
 - Pending/PARTIAL ASCENDANT checkpoints: `0` resumable. `ALT-CP-20261031-031` is **historical (not a resume point)** with open UNKNOWN-coverage provenance. **The only resume point is `ALT-CP-20261114-053` in `00_CURRENT_STATE.md`.**
 - Pending named coverage-repair items tracked here: `10`
@@ -108,3 +108,48 @@ Checkpoints `ALT-CP-20261113-051` and `-052` are historical, not resume points. 
 - **`07`:** the file preamble and the Part A concept catalogue moved verbatim to `07b`; the Part A divergence rule stays. **Pilot:** B.1 rules 1–21 rewritten in dense notation; prose original verbatim in `07b` and controls on any doubt. 10,260 -> 9,155 bytes (−11%).
 - **Ledger:** the CP031, SYNC081 and SYNC082 bodies reduced to status stubs (verbatim in the `-130` archive). Carries the SYNC131 tidy commit that missed PR #105.
 **Targets:** `00`, `07`, `07b`, `11`, new `reference/Current_State_Background.md`. Checkpoint `ALT-CP-20261114-053` retained; next checkpoint sequence `054`.
+
+## ALT-SYNC-20261114-133 — Voice-block pilot (no story change)
+**Status:** PARTIAL (maintenance merged; older items remain). **Source:** owner request in chat (2026-11-14): make character retrieval consistent and less prone to drift; pilot on Valdemar, Umbra and Villy.
+- New `character_sheets/00_VOICE_BLOCKS.md`, the canonical voice per character: identity and address, register, rhythm, lexicon±, never-locks, contrast pairs, shifts, and 3 verbatim exemplars each, all checked against their cited messages. It folds in the owner corrections from `08`.
+- Each of the three sheets has a "Settled portrait — read first" at the top pointing to the block. Its dated history stays below and yields to the portrait.
+- New `07a` §26 sets when to load the blocks. The character-sheets index points to the file.
+**Targets:** `07a`, `11`, the three sheets, the character-sheets index, the new voice file. Checkpoint `ALT-CP-20261114-053` retained; next checkpoint sequence `054`.
+
+## ALT-SYNC-20261114-134 — Voice blocks extended to the main group (no story change)
+**Status:** PARTIAL (maintenance merged; older items remain). **Source:** owner in chat (2026-11-14): extend the voice-block pilot to the rest of the main group.
+- `character_sheets/00_VOICE_BLOCKS.md` gains blocks for Phill, Jake, Caleb, Artemis, Mira, Art, Eve, Aeon, Miranda and Arnold.
+  - Phill's block covers only assistant-authored connective lines (he stays player-controlled).
+  - Arnold has no on-page dialogue, so his block uses book canon and has no exemplars (do not invent any).
+- All 36 exemplars in the file are verbatim and checked character-for-character against their cited message. Transcript-wide numbering is used for multi-shard packages.
+- Each of the ten sheets has a "Settled portrait — read first" pointing to its block. The character-sheets index lists the coverage.
+**Targets:** the voice file, ten current sheets, the character-sheets index, `11`. Checkpoint `ALT-CP-20261114-053` retained; next checkpoint sequence `054`.
+
+## ALT-SYNC-20261114-135 — Voice blocks: nuance pass and owner rulings (no story change)
+**Status:** PARTIAL (maintenance merged; older items remain). **Source:** owner in chat (2026-11-14): "you have lost a lot of nuance for the characters", with specific rulings (`08`).
+- New `dynamics` field: how each voice changes with specific people and settings (public vs private, rank, family, intimacy). It is filled for 12 blocks; Arnold has too little on record.
+- Owner rulings applied: Umbra 🌑; Phill's half-sarcastic "Beloved Patron" and "Clocky" for Aeon; Caleb defers to Umbra in public and official settings and is casual in private, and is more open and joking with Phill; Art's private deferential/submissive roleplay dynamic with Phill. The scene-specific siege line was removed from Caleb's block.
+- Format rule added: only invariant traits go in a block.
+**Targets:** the voice file, the Umbra, Caleb and Art sheets, `08`, `11`. Checkpoint `ALT-CP-20261114-053` retained; next checkpoint sequence `054`.
+
+## ALT-SYNC-20261114-136 — Voice blocks: relationships among Phill's partners (no story change)
+**Status:** PARTIAL (maintenance merged; older items remain). **Source:** owner in chat (2026-11-14): "You missed most of the relationships between my girlfriends."
+- New "Shared dynamics: Phill's partners" section: no hierarchy; independent partners, not a bundle; jealousy as information, not authority; friendships that don't route through Phill; engagement-disclosure status (Art and Novi not yet told); Novi as family.
+- Per-pair dynamics added from `03` to the Mira, Art, Artemis, Eve, Umbra and Phill blocks:
+  - Mira–Artemis: best friends, former teacher.
+  - Mira–Art: "Something ours", the private "Trouble"/"Thorn" names (Phill excluded), their own chat.
+  - Mira–Eve: "Relocated".
+  - Art–Artemis: revenge team.
+  - Umbra's debts to Mira and Art, and her stance on Phill's other partners.
+  - Artemis–Phill: "Lu"/"my Beren".
+  - Eve: "Hello, trouble".
+**Targets:** the voice file, `11`. Checkpoint `ALT-CP-20261114-053` retained; next checkpoint sequence `054`.
+
+## ALT-SYNC-20261114-137 — Voice blocks for the recurring cast (no story change)
+**Status:** PARTIAL (maintenance merged; older items remain). **Source:** owner in chat (2026-11-14): "Add more characters"; "Villy's wife and daughter are important additions."
+- Twelve new blocks with dynamics:
+  - **Saelira and Aven** in the most detail: relationships with Villy, each other, Phill, Mira, Eve and Jake; Aven as a gifted ten-year-old, not a miniature adult; their death cause is not established and must not be invented.
+  - Also Novi, Minaga, Morenaga, Wyrmgod, Viridia, Runa, Eirik, Maja, Adam and Steve.
+- All 69 exemplars in the file are verbatim and checked against their cited messages. Saelira 🪴 and Aven ⚙️ are reserved icons per `01`.
+- Minaga, Morenaga and Wyrmgod sheets gain settled portraits. The Academy cast (Vale, Tavian, Liora, Tessa, Lysa, Seris, Teren) is not yet covered.
+**Targets:** the voice file, three sheets, the character-sheets index, `11`. Checkpoint `ALT-CP-20261114-053` retained; next checkpoint sequence `054`.

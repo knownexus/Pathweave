@@ -1,5 +1,11 @@
 # Goddess Artemis — Current Character Mirror (ALT)
 
+## Settled portrait — read first (`ALT-SYNC-20261114-134`)
+- **Who:** Goddess Artemis, the Goddess of the Hunt; Jake's partner and Phill's partner. Vex 🐺. A transformed god is still a god.
+- **Voice:** see `../00_VOICE_BLOCKS.md` → "VOICE: Artemis" (canonical; don't restate it here). Key locks: never diminished by a form; owns her bias without letting it override her duties.
+- **Now:** see `00_CURRENT_STATE.md` for the live scene.
+- Everything below is dated history; where it conflicts with this portrait or the voice block, those win.
+
 **Deep-time/avatars safeguard (owner 2026-11-05):** Artemis spent over four eras one step from Godqueen (Ch. 1162); exact birth era and age unknown. She usually keeps her true body in her divine realm meditating, training and advancing skills while her avatars handle politics (Ch. 1209). Do not restrict her to a single physical scene/activity, nor invent unlimited simultaneous bodies, unearned knowledge or no avatar cost. **Art is a separate independent person**, not an Artemis avatar. See ../../reference/Primal_Hunter_Temporal_Scale_and_Divine_Manifestations.md.
 
 **System profile (levels, stats, titles, skills, equipment):** `../system_profiles/Gods_and_Entities_System_Profile.md` (`ALT-SYNC-20261101-070`).
