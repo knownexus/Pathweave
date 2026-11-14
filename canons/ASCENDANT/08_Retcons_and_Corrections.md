@@ -568,3 +568,43 @@ Portrayal corrections the owner issued in play; the corrected version is control
 
 ## Ruling — ALT-SYNC-20261113-121 (owner, in chat, 2026-11-13)
 - **The vault match took 18 minutes 8 seconds** (the System banner is correct). The 30-minute countdown readouts in the narration (for example "17:52 remaining" at the crossing) are not authoritative where they conflict. Phill's "back at my exit after around 8½ minutes" and the 06:28 time to the vault stay as stated.
+
+## Corrections — (ALT-SYNC-20261114-127; sources `TX-ASC-20261113-012` (CAP 000121) and `TX-ASC-20261114-001`–`-025` ("Automaton Targets Valdemar", 522 msgs), callbacks 226–236)
+Owner OOC rulings issued in play (the corrected version controls):
+- **Power scaling (`TX-ASC-20261114-001` 0019):** Phill is a fresh B-grade. He is dangerous for his skills, Bloodline and adaptability, but **not** physically near a mid-B-grade warrior, and not able to rival Valdemar's strength. **Valhal's warriors are not meek.** The reply was replayed.
+- **Authority (`-001` 0073):** true Authority is rare; Phill is an anomaly.
+- **Valdemar is human, famously so** (`-003` 0015). Check lore for his aura and response to damage (`-003` 0023).
+- **Arrow visibility (`-009` 0003):** [Unseen Hunter Beyond Notice] conceals Phill's projectiles; the attackers shouldn't have seen them.
+- **Valdemar needn't always shout** (`-014` 0005). Later Valhal scenes still drift into all-caps.
+- **Aven is Villy and Saelira's daughter, not Phill's; Villy's Vex emoji is 🐍** (`-018` 0021).
+- Characters must not see Phill's causal copies (`-016` 0021) or the content of his private Vex messages (`-019` 0001).
+- **Villy is the god of poison and alchemy, cunning and plotting, not a trickster god. Umbra's icon is the moon 🌙, not a fox; "stop giving people foxes"** (`-020` 0015).
+- **"Sweetums" was a one-off joke, not a nickname** (`-020` 0025).
+- **Adam Thayne's age** comes from Pathweave starting at the end of book 15: about 15–16, with no exact birthday (`-022` 0013–0014).
+- **Siege knowledge boundary (`-025` 0007):** the attackers "don't know anything we discussed in here, or the layout of the fortifications".
+- **Jake must not use "Umby"**; it is Phill and Umbra's private nickname (`-025` 0009).
+- **Uncorrected drift (for the owner):** Jake's Covenant lines labelled 🏹 (Art's icon) in `-007`–`-011`; leaks and conflicts in `reference/Chess_Siege_Continuity_Report.md`.
+
+## Rulings — ALT-SYNC-20261114-128 (owner, in chat, 2026-11-14: chess siege)
+- **Retcon:** Phill's Vex to Valdemar (`TX-ASC-20261114-025` 0012) did **not** say defenders can retreat for treatment and return. Healing, replenishment and redeployment on request are a strategic resource the defenders realised after they began preparing; the attackers don't know it. Runa and Siv's "They can return for healing? — Yes" exchange and the relayed temporary-recovery clarification are struck from the attackers' knowledge.
+- **The remaining Valhal attendees went with Runa** (`-014` 0006). None stayed to see the preparations.
+- **Isolation is not a broken promise:** strong defences aren't the same as impossible to bypass. If attackers can bypass the wards they can get in, and the isolation drops conditionally. Once the causal ward drops they can make their own entrances, though not easily.
+- **Mira** is a defender but **interior**: she can't go outside, and she defends if they get in. She is not part of the exterior roster.
+- **Reasonable turn length** runs on fair play; Umbra and Phill won't abuse it.
+- **Runa's crystals** land at the **entrance of the training hall**.
+- **Fatal-injury relocation** is part of the training floor's general safety rules. Caleb's "no one moved without asking" is about moving active combatants during the fight.
+- **The fewest-kills challenge supersedes** the first-notice kill policy.
+- **The start trigger** will be agreed once Valhal's army arrives.
+- **Attacker numbers:** Phill offered ten; when they let him have all his skills, he let them bring as many as they wanted.
+- **Defenders' plan:**
+  - They take positions and defend while viable, then move between them by secret passages.
+  - Caleb occasionally requests a redeployment teleport when viable.
+  - Defenders can request emergency evacuation if cornered or in trouble, and recall for healing and replenishment on request.
+  - **Caleb cannot force an evacuation, only advise.**
+
+## Rulings — ALT-SYNC-20261114-129 (owner, in chat, 2026-11-14: siege, second round; consent)
+- **Respawns:** 10 seconds, at the training-hall entrance. **Emergency stop:** anyone can call one, and the room recognises it.
+- **Causal copies:** no consent needed. Umbra is aware of how the healing works; the rest aren't, and Phill isn't required to explain every ability to everyone.
+- **Consent drift corrected (new `07a` §25):** the story kept taking consent too far, to the point where Phill couldn't act without everyone's approval. Autonomy and choice are central to his Path, but not every action needs permission. **Modifying** a possession or someone's state, or **accessing** private things like memories, needs consent. **Perceiving** someone, viewing causal connections and relationships, or holding a causal copy in his own mind does not; otherwise seeing an intruder sneak past would breach their consent. Use rational judgement.
+- **Not leaks:** Valdemar's "A FORTRESS!" is hyperbole he can reasonably assume from what he knows of Phill. "Not to endanger children" is a general rule, not about specific children.
+- **Mira's bell (`ALT-SYNC-20261114-129`, follow-up):** attackers may try to get Mira to ring the bell falsely. It's a legitimate, interesting strategy, but she doesn't have to agree; she rings only on her own judgement.

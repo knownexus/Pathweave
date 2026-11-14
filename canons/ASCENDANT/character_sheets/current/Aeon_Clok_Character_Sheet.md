@@ -47,3 +47,6 @@ Precise, methodical, skeptical without being reflexively oppositional; dry humor
 
 ## Vex icon (owner request in chat, 2026-11-12, `ALT-SYNC-20261112-118`)
 Established Vex icon: **⏳** (`> ⏳ **Aeon:** text`).
+
+## 14 November — (ALT-SYNC-20261114-127; sources `TX-ASC-20261113-012` (CAP 000121) and `TX-ASC-20261114-001`–`-025` ("Automaton Targets Valdemar", 522 msgs), callbacks 226–236)
+- Invited by Vex to afternoon tea in the isolated lounge and added to its access list. Learned of Phill's engagement and that Villy's wife and daughter are alive. He politely doesn't ask, though "ninety eras" occupies him. Long acquainted with Umbra; congratulated her. Got a temporal-paradox flowchart.

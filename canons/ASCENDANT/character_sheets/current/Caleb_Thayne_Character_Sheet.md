@@ -110,3 +110,6 @@ Established Vex icon: **⚖️** (`> ⚖️ **Caleb:** text`).
 
 ## 12–13 November — (ALT-SYNC-20261113-120; sources `TX-ASC-20261112-033`–`-035` (CAP 000118–000120) and `TX-ASC-20261113-001`–`-010` ("Pathweave scene verification", 164 msgs), callbacks 217–224)
 - **Beat Eirik** in the depot retrieval with 3 s left (lost a jacket and a boot). Owned his mistake: 15 minutes spent gathering information and toying with Steve. Owner OOC: he must act decisively, not wait for the plot.
+
+## 14 November — (ALT-SYNC-20261114-127; sources `TX-ASC-20261113-012` (CAP 000121) and `TX-ASC-20261114-001`–`-025` ("Automaton Targets Valdemar", 522 msgs), callbacks 226–236)
+- **Defence commander** for the chess siege. He is the Covenant hub (communication and extraction requests) for Jake, Artemis and Mira. His rules: no hidden changes to the victory condition, and a temporary recovery is not an elimination. He requests redeployments and **can advise but never force an evacuation** (owner). **Maja** visited by video, then in person. **Adam** (son, a young man of about 15–16) was finally introduced, after Caleb withheld his name, age and gender. A shadow portal from Phill's facility reaches his street in Skyggen.

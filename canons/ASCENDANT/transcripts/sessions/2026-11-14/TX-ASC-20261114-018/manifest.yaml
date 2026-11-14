@@ -1,0 +1,33 @@
+schema: pathweave-transcript-package/v1
+transcript_id: TX-ASC-20261114-018
+canon: ASCENDANT
+date: 2026-11-14
+title: Automaton Targets Valdemar
+classification: exact
+status: immutable
+canon_effect: evidence_only
+source_original_name: Automaton_Targets_Valdemar_2026-11-14T19-37-42-159Z_part-018-of-025.md
+source_sha256: d23005f4c0c0bdc983d1ec31b253dfb52d314dc977e670013b224490e3939129
+notes: |
+  Imported from upload Automaton_Targets_Valdemar_2026-11-14T19-37-42-159Z_part-018-of-025.md; 0 immediately repeated byte-identical message blocks removed.
+  Raw upload preserved at canons/ASCENDANT/transcript_archive/source_imports/2026-11-14/Automaton_Targets_Valdemar_2026-11-14T19-37-42-159Z_part-018-of-025.md.
+sharding:
+  target_messages: 100
+  preferred_min_messages: 75
+  preferred_max_messages: 125
+  hard_max_messages: 130
+  preserve_user_assistant_exchange: true
+  range_basis: retained-visible-message-ordinal
+parts:
+  - sequence: 001
+    file: shard-001_messages-0001-0028.md
+    legacy_path: canons/ASCENDANT/transcript_archive/source_imports/2026-11-14/Automaton_Targets_Valdemar_2026-11-14T19-37-42-159Z_part-018-of-025.md
+    legacy_byte_start: 0
+    legacy_byte_end: 40851
+    git_blob: 9b5bb4f219947f526c5870ece2ced493f3e3ed16
+    bytes: 40851
+    sha256: d23005f4c0c0bdc983d1ec31b253dfb52d314dc977e670013b224490e3939129
+    message_count: 28
+    messages_start: 0001
+    messages_end: 0028
+    boundary_reason: source-end

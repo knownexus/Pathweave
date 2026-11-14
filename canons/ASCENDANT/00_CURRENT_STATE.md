@@ -2,12 +2,12 @@
 
 **BRANCH GUARD:** ASCENDANT persistent canon only. Never use this state to update ROOT.
 
-**Current checkpoint:** ALT-CP-20261113-052 — the arse-shooting robot summoned into the training hall; Valdemar wants to keep it
-**Latest sync attempt:** `ALT-SYNC-20261113-121` — PARTIAL (owner export `TX-ASC-20261113-011` indexed; older coverage/provenance remain PENDING).
+**Current checkpoint:** ALT-CP-20261114-053 — the chess siege is about to begin; Valhal is mustering
+**Latest sync attempt:** `ALT-SYNC-20261114-127` — PARTIAL (CAP 000121 and owner export "Automaton Targets Valdemar" `TX-ASC-20261114-001`–`-025` indexed; older coverage/provenance remain PENDING).
 **Last complete safe-canon sync:** `ALT-SYNC-20261022-033`  
-**Saved endpoint:** `TX-ASC-20261113-011` msg 0014, **the training hall** in Phill's private facility (300:1). After the vault debrief, Phill re-ran his route as a sprint (**00:54.617** against 06:28; `EXP-ASC-0182`) and **summoned the security automaton that shot Valdemar in the arse** out of the simulation. It is in the hall, weapon lowered at Valdemar's backside, "AWAITING ENGAGEMENT AUTHORISATION". **Valdemar: "PHILL! CAN I KEEP IT?!"** Umbra asks whether it has a name. The next turn is Phill's.
-**Scene status:** paused at the latest indexed evidence. New checkpoint `ALT-CP-20261113-052` at the endpoint.
-**Transcript source:** CAP 000118–000120 `TX-ASC-20261112-033`–`-035` and owner export "Pathweave scene verification" (2026-11-13T02:51Z, 164 msgs) `TX-ASC-20261113-001`–`-010` (callbacks 217–224; export msgs 0003–0041 repeat the captures). Earlier: `TX-ASC-20261112-022`–`-032` (callbacks 210–216). **Aven is a girl (she/her, 10).**
+**Saved endpoint:** `TX-ASC-20261114-025` msg 0014, **the chess lounge** in Phill's private facility (300:1). The lounge is a causally isolated room built around the chess table in the training hall. Phill (white) and Umbra (black) are at the board, the game not yet begun. Phill has sent Valdemar the siege rules and "we plan to finish our game, whether you're there or not". At the Valhal mustering grounds Runa is organising the army. In the lounge Caleb reviews his defence: "I suspect the opportunity has passed." The next turn is Phill's.
+**Scene status:** paused at the latest indexed evidence. New checkpoint `ALT-CP-20261114-053` at the endpoint. **The siege has not started.** Owner decisions are pending: `reference/Chess_Siege_Continuity_Report.md`.
+**Transcript source:** CAP 000121 `TX-ASC-20261113-012` and owner export "Automaton Targets Valdemar" (2026-11-14T19:37Z, 522 msgs) `TX-ASC-20261114-001`–`-025` (callbacks 226–236; CAP 121 = export 0001–0017). Earlier: `TX-ASC-20261113-001`–`-011` (callbacks 217–225). **Aven is a girl (she/her, 10), Villy and Saelira's daughter.**
 **Rotation note:** the exact state before this rotation (including the superseded CP034 endpoint section, removed here so it can't be mistaken for a resume point) is in `state_archive/00_CURRENT_STATE_THROUGH_ALT-CP-20261113-051.md` (Git blob `afdf45c02ebb7c612de0c75049bccab9f989df51`); the CP033 state is in `state_archive/00_CURRENT_STATE_THROUGH_ALT-CP-20261102-033.md`. **The only resume point is the Resume instruction below.**
 
 ## Names — read before writing any Academy scene (reference only; not the current location)
@@ -63,23 +63,47 @@ All 1 Nov B-grade facts (Human (B) 350, Adaptive/Curious Spirit of Man, [Evoluti
 - Semantic-index backlog: **zero** as of `ALT-SYNC-20261104-089` (all packages through `TX-ASC-20261104-005` are `semantic_index: done`).
 - Chunk numbers `135`–`137` are used twice in `reference/transcript_callback_index/` (parallel indexing sessions); both sets are valid.
 
-## Resume instruction — ALT-SYNC-20261113-121
+## Resume instruction — ALT-SYNC-20261114-127
 
-**Location:** the training hall in Phill's private facility (300:1). Private: real names. The simulations are dissolved and everyone is restored.
+**Location:** the chess lounge in Phill's private facility (300:1), built around the chess table in the training hall. It is causally isolated from the outside world, and only Covenant-network members and named exceptions (Records plus a continuity check) can cross. Inside are a fireplace, books, a tea table, Aven's filtered reading corner (the family area), a "home please" room, and a shadow portal to Caleb's street in Skyggen. An outer facility (a ring of corridors, hunter nests, decoys) surrounds it. Private: real names.
 
-**Present:** Phill, Umbra (in his arms), Jake Thayne, Caleb, Artemis, Mira, Villy (with Noodle), Saelira and Aven, Valdemar, and the Valhal delegation, including **Eirik** (the young warrior Caleb beat) and two instructors.
+**Present:** Phill, Umbra, Jake Thayne, Caleb, Artemis, Mira, Villy, Saelira, Aven, Aeon, Maja and Adam. **Not present:** Valdemar, Runa, Siv and Kjell are at the Valhal mustering grounds with several hundred volunteers. The rest of the Valhal delegation went with Runa (owner ruling).
 
 **State:**
-- **Exercises done:**
-  - Lantern District (Umbra and the instructor; debrief answered on their own terms).
-  - **Caleb > Eirik** (depot retrieval, 3 s left; `FIGHT-ASC-0205`).
-  - **Phill > Umbra and Valdemar** (three-way vault; `FIGHT-ASC-0206`). Phill used no Transcendent skills; he took over the security network instead (`EXP-ASC-0181`).
-- **Steve** (Independent Safety & Security Compliance Contractor) is now a **persistent simulated character** for future scenarios (`EXP-ASC-0179`). Proposed: Phill and Valdemar each try to get the same project approved by Steve, with no powers.
-- **Court training room:** Phill offered to build the Court a scenario room as part of his wedding gift. Umbra wants it, on her conditions (her people test it; instructors design scenarios without disclosing them to Phill). `EXP-ASC-0178`.
-- **Open challenges:** Umbra's reversed theft (just proposed); Valdemar wants a contest where strength and skill matter; Jake wants a hunting match; Eirik wants a match nearer his level and a rematch with Caleb.
-- **Portrayal:** owner OOC (`TX-ASC-20261113-004` 0003): a complication like Steve must not hijack an exercise or make competent characters waste time. The `07a` §17–24 anti-drift rules apply.
+- **Earlier today:**
+  - Bertram (the automaton) is Valdemar's (`EXP-ASC-0183`).
+  - Phill beat the veteran instructor (`FIGHT-ASC-0207`–`0208`) and **Valdemar** (`0209`).
+  - He assassinated through Runa's defence (`0210`), and with Umbra and Jake won the civilian defence 6/6 (`0211`; "Goodbye, Kjell").
+  - A shadow-clone Umbra beat Runa (`0212`), and Phill beat Jake in a filtered spar (`0213`).
+- **The siege (agreed):**
+  - **Objective:** Phill and Umbra complete one genuine game of chess. Attackers win by stopping play for longer than a reasonable turn length, making a player stand, breaking their focus, or knocking over the board.
+  - **Pieces:** colours randomised each move; Mira's bell for illegal moves.
+  - **Phill:** full skills except Truesoul damage and making themselves impossible to interact with; he kills intruders.
+  - **Attackers:** unlimited (Phill offered ten, then as many as they wanted once he had all his skills), with respawns after **10 s at the training-hall entrance**. Runa's crystals land there too. **Anyone can call an emergency stop**, and the room recognises it.
+  - **Turn length:** fair play; Phill and Umbra won't abuse it. **Kills:** the fewest-kills challenge supersedes first-notice. **Start trigger:** agreed when Valhal's army arrives.
+  - **Defence (owner):**
+    - Caleb commands through the Covenant network. Jake and Artemis are exterior defenders.
+    - **Mira is the interior defender:** she can't go out, and she defends the lounge if attackers get in.
+    - Defenders hold positions while viable and move between them by secret passages. Caleb may request a redeployment teleport when viable.
+    - Defenders can request emergency evacuation, or recall for healing and replenishment. **Caleb can only advise, never force an evacuation.**
+    - **This healing and redeployment is the defenders' secret.** The attackers don't know it (the Vex line saying so was a leak).
+  - **Rules of engagement (`EXP-ASC-0194`):**
+    - Fatal injury relocates a defender behind the family ward (general training-floor safety, not an extraction).
+    - Staying in the lounge removes a defender from the exterior roster.
+    - When every exterior defender is out, the causal isolation drops but the ordinary wards remain.
+    - The family area is always safe.
+  - **Attacker knowledge boundary (owner):** the attackers know nothing discussed inside and nothing of the layout, only what was agreed in front of them and Phill's Vex rules (minus the healing line). Bypassing the wards is possible but not easy; they can make their own entrances once the causal ward drops. See the report.
+- **Phill's private preparations:**
+  - The 2,048-thread chess analysis is running in the background (`EXP-ASC-0195`).
+  - Causal copies of his friends for restoration. Umbra knows how the healing works; the others don't, and no consent is needed.
+  - Six simulated civilians kept in his buffer.
+- **Portrayal (owner, this export):**
+  - Phill is a fresh B-grade, not Valdemar's physical equal, and Valhal's warriors are not meek.
+  - Valdemar is human and needn't always shout.
+  - Villy is cunning, not a trickster (🐍); Umbra is 🌙. "Sweetums" was a joke.
+  - Jake never says "Umby".
+  - Consent is proportionate (`07a` §25): perceiving people, reading causal connections and holding causal copies need no permission.
+  - Adam is about 15–16. The `07a` §17–24 anti-drift rules apply.
 - Unchanged: the Court wager (deadline the wedding), Aven's apprenticeship, and Mira knowing Saelira and Aven only as Villy's family.
 
-- **Since then (callback 225):** the vault match took **18 min 08 s** (owner). Phill's sprint re-run reached the vault in 00:54.617 (he'd walked the first time to look at the robots). Phill has summoned the automaton that shot Valdemar into the training hall; it remembers its "previous targeting solution". Umbra's reversed theft challenge is still open.
-
-**Exact endpoint** `TX-ASC-20261113-011` msg 0014 (in the training hall): the automaton reports "OPTIMAL TARGETING ANGLE MAINTAINED" while Valdemar asks "CAN I KEEP IT?!" and Umbra asks whether it has a name. The next turn is Phill's. No recap or advancement until RP resumes.
+**Exact endpoint** `TX-ASC-20261114-025` msg 0014 (in the chess lounge): Valdemar's reply arrives ("TELL UMBRA I'M LOOKING FORWARD TO SEEING HOW STUBBORN SHE IS!"). Umbra hopes he brings enough warriors to keep himself entertained, and Caleb says "I suspect the opportunity has passed." The siege has not begun. The next turn is Phill's. No recap or advancement until RP resumes.

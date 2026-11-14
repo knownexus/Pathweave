@@ -35,3 +35,7 @@ Has Vex (owner). Established Vex icon: **🪓** (`> 🪓 **Valdemar:** text`).
 
 ## 13 November — (ALT-SYNC-20261113-121; source `TX-ASC-20261113-011` (owner export 03:19Z, 14 msgs), callback 225)
 - Shot in the arse by a vault automaton while Phill said "Ha!" and walked on. Wants to keep the robot.
+
+## 13–14 November — (ALT-SYNC-20261114-127; sources `TX-ASC-20261113-012` (CAP 000121) and `TX-ASC-20261114-001`–`-025` ("Automaton Targets Valdemar", 522 msgs), callbacks 226–236)
+- **Human, famously so** (owner). Keeps **Bertram**, the automaton that shot him. Has no Chosen yet. Lost a real fight to Phill at restricted B-grade output and loved it. Leads the chess-siege attack with Runa, recruiting several hundred Valhal volunteers. Owner: he doesn't need to shout all the time.
+- **Runa** (Valhal defensive instructor: shields, escort, battlefield preservation; she/her): lost the assassination defence and the attack on Phill's fortress, and was beaten by a shadow clone of Umbra. She is the siege planner. **Kjell** (round shield; rolled down a mountain in a trap) and **Siv** (spear, two short blades) are her picks. The **veteran instructor** (unnamed, he) lost to Phill and wants a bow rematch.

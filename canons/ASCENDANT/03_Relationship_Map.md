@@ -1109,3 +1109,13 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 - **Phill ↔ Valdemar:** Phill showed Valdemar's own grin. Valdemar was foamed, nearly hit by a lift and made to punch an empty vault, and took it with delight ("Fair fucking play").
 - **Caleb ↔ Eirik:** mutual respect; Eirik wants a rematch ("Next time I'm hugging you").
 - **Phill ↔ Eirik:** Phill teaches bluntly ("I'm here to teach, not to make people feel better").
+
+## Currentization — (ALT-SYNC-20261114-127; sources `TX-ASC-20261113-012` (CAP 000121) and `TX-ASC-20261114-001`–`-025` ("Automaton Targets Valdemar", 522 msgs), callbacks 226–236)
+- **Valdemar ↔ Bertram:** Valdemar keeps the automaton that shot him, named Bertram by Phill. It retains its targeting solution on him.
+- **Phill ↔ Valdemar:** they had a real fight (B-grade output, no Authority, no Transcendences) and Phill won it. Warrior's grip; "Swing hard good. Apparently swing smart even fucking better." Valdemar has found no Chosen yet and leads the siege attack.
+- **Phill ↔ Valhal instructors:** the veteran (unnamed, he) wants drinks and a rematch against the bow. **Runa** (defensive instructor) respects him ("I believe you") after losing the assassination and defence exercises; **Kjell** ("I hate assassins") and **Siv** are her picks.
+- **Phill ↔ Umbra:** "my queen"; she "stabbed", "pushed" and "caught" for him. "As long as we want until we're married… then I'm cuddling my wife." She is not on the Covenant network but is on the room's exception list.
+- **Phill ↔ Villy's family:** Phill playfully offers to be Aven's "responsible male adult". Aven gets official credit for the question that helped Villy break in. Villy calls the problem "genuinely enjoyable".
+- **Phill ↔ Aeon:** Phill told Aeon of his engagement and that Villy's wife and daughter are alive (Villy to explain). Aeon congratulated Umbra; they have known each other for eras.
+- **Phill ↔ Caleb's family:** Phill met **Maja** (video, then in person) and **Adam**, a young man of about 15–16. Caleb had withheld his name, age and gender. "Son of Judge Thayne. Who is the bad influence?"
+- **Jake ↔ Phill:** they trade bad-influence charges; Phill made Jake flowcharts.
