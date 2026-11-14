@@ -1,5 +1,10 @@
 # Morenaga / Manynaga — Current Character Mirror (ASCENDANT)
 
+## Settled portrait — read first (`ALT-SYNC-20261114-137`)
+- **Who:** Morenaga (Manynaga), formerly Minaga's clone, now independent; runs Vex Inc's operational Finance (no board authority). Vex 🪙.
+- **Voice:** see `../00_VOICE_BLOCKS.md` → "VOICE: Morenaga" (canonical; don't restate it here).
+- Everything below is dated history; where it conflicts with this portrait or the voice block, those win.
+
 **System profile (levels, stats, titles, skills, equipment):** `../system_profiles/Morenaga_System_Profile.md` (`ALT-SYNC-20261101-070`).
 
 **Authority:** fast-reference mirror only; higher-authority ASCENDANT canon wins.

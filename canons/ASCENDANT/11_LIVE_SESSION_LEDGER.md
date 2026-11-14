@@ -11,7 +11,7 @@
 - Parent fork: ROOT (legacy `MAIN`) at `CP-20261002-004 / SYNC-20261002-003`
 - Last checkpoint ID: `ALT-CP-20261114-053`
 - Last successful **complete** safe-canon sync ID: `ALT-SYNC-20261022-033`
-- Latest sync attempt: `ALT-SYNC-20261114-136` (`PARTIAL — voice blocks: partners' relationships; older provenance/coverage remain unresolved`)
+- Latest sync attempt: `ALT-SYNC-20261114-137` (`PARTIAL — voice blocks for the recurring cast; older provenance/coverage remain unresolved`)
 - Next checkpoint sequence: `054`
 - Pending/PARTIAL ASCENDANT checkpoints: `0` resumable. `ALT-CP-20261031-031` is **historical (not a resume point)** with open UNKNOWN-coverage provenance. **The only resume point is `ALT-CP-20261114-053` in `00_CURRENT_STATE.md`.**
 - Pending named coverage-repair items tracked here: `10`
@@ -144,3 +144,12 @@ Checkpoints `ALT-CP-20261113-051` and `-052` are historical, not resume points. 
   - Artemis–Phill: "Lu"/"my Beren".
   - Eve: "Hello, trouble".
 **Targets:** the voice file, `11`. Checkpoint `ALT-CP-20261114-053` retained; next checkpoint sequence `054`.
+
+## ALT-SYNC-20261114-137 — Voice blocks for the recurring cast (no story change)
+**Status:** PARTIAL (maintenance merged; older items remain). **Source:** owner in chat (2026-11-14): "Add more characters"; "Villy's wife and daughter are important additions."
+- Twelve new blocks with dynamics:
+  - **Saelira and Aven** in the most detail: relationships with Villy, each other, Phill, Mira, Eve and Jake; Aven as a gifted ten-year-old, not a miniature adult; their death cause is not established and must not be invented.
+  - Also Novi, Minaga, Morenaga, Wyrmgod, Viridia, Runa, Eirik, Maja, Adam and Steve.
+- All 69 exemplars in the file are verbatim and checked against their cited messages. Saelira 🪴 and Aven ⚙️ are reserved icons per `01`.
+- Minaga, Morenaga and Wyrmgod sheets gain settled portraits. The Academy cast (Vale, Tavian, Liora, Tessa, Lysa, Seris, Teren) is not yet covered.
+**Targets:** the voice file, three sheets, the character-sheets index, `11`. Checkpoint `ALT-CP-20261114-053` retained; next checkpoint sequence `054`.

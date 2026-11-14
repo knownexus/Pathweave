@@ -5,7 +5,7 @@
 
 # Character Sheets — Index
 
-**Voice blocks:** `00_VOICE_BLOCKS.md` is the canonical record of how characters sound (Valdemar, Umbra, Villy, Phill, Jake, Caleb, Artemis, Mira, Art, Eve, Aeon, Miranda, Arnold). Load it for every character present in a scene (`07a` §26).
+**Voice blocks:** `00_VOICE_BLOCKS.md` is the canonical record of how characters sound (Valdemar, Umbra, Villy, Phill, Jake, Caleb, Artemis, Mira, Art, Eve, Aeon, Miranda, Arnold; recurring cast: Saelira, Aven, Novi, Minaga, Morenaga, Wyrmgod, Viridia, Runa, Eirik, Maja, Adam, Steve). Load it for every character present in a scene (`07a` §26).
 
 **Purpose:** fast-reference mirrors for frequent recurring characters. These files are convenience views, not a new canon tier.
 

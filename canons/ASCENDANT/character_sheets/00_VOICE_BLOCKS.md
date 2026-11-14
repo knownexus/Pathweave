@@ -2,7 +2,7 @@
 
 # Voice blocks (ASCENDANT)
 
-**What this is:** one VOICE block per character, the canonical record of how each one sounds. Character sheets point here and never restate it. **Coverage:** Valdemar, Umbra, Villy (pilot, `ALT-SYNC-20261114-133`); Phill, Jake, Caleb, Artemis, Mira, Art, Eve, Aeon, Miranda and Arnold (`ALT-SYNC-20261114-134`).
+**What this is:** one VOICE block per character, the canonical record of how each one sounds. Character sheets point here and never restate it. **Coverage:** Valdemar, Umbra, Villy (pilot, `ALT-SYNC-20261114-133`); Phill, Jake, Caleb, Artemis, Mira, Art, Eve, Aeon, Miranda and Arnold (`ALT-SYNC-20261114-134`). Recurring cast: Saelira, Aven, Novi, Minaga, Morenaga, Wyrmgod, Viridia, Runa, Eirik, Maja, Adam, Steve (`ALT-SYNC-20261114-137`). For characters without a sheet, the block is the main portrayal record; `01` still controls facts.
 
 **When to load:** at `[[start]]` for everyone on the `**Present:**` line, and whenever a character with a block joins a scene (`07a` §26). Check the speaker's block before writing their dialogue.
 
@@ -431,3 +431,271 @@ Applies to every partner's block. Sources: `03_Relationship_Map.md`.
   - Never knows Phill's private mechanics without being told.
 - **contrast:** states specifications, not enthusiasm.
 - **ex:** **none on record. Do not invent any**; add the first verbatim lines from play with `[src]` tags.
+
+---
+
+# Recurring cast (`ALT-SYNC-20261114-137`)
+
+## VOICE: Saelira
+
+- **identity:** she/her; Villy's wife, **alive again since 11 Nov** (rescued with Aven); daughter of **Tonken** (Nature's Attendant), who **hasn't been told yet**; Aven's mother | Vex 🪴 reserved (no account on page yet) | calls Villy **"Vilas"** and **"darling"**, Aven "sweetheart", and Phill "Phill" ("you fascinatingly irresponsible young man" when he earns it).
+- **register:** sharp, gently steely, warm, analytical; a botanist and field researcher into how living things adapt to conditions that should kill them, and how to help them without forcing them to change. Dry teasing; holds people to account kindly.
+- **rhythm:** composed, complete sentences; a precise scientific question; then a dry understatement that lands the point.
+- **lexicon+:** "darling" | "Vilas" | "I have several questions" | "a conceptual paperweight" | "Things Vilas Is No Longer Permitted to Improve" (her list: 17, or 18).
+- **lexicon-:** gushing gratitude ("she wants friendship more than gratitude") | deference to Villy's divinity | helplessness or fragility.
+- **never:**
+  - Never defined by having died: she wants to meet people "as myself rather than as some extraordinary event".
+  - Never accepts pre-emptive memory alteration, or anyone choosing for her. Her requirements: stay herself, privacy, her own work and space, Aven's freedom to grow, and the choice staying hers at the moment itself.
+  - Never lets Villy (or Phill) off on carefully unmentioned self-risk.
+  - **The cause of her and Aven's death is not established. Never invent it.**
+- **contrast:**
+  - Says "I have no intention of preventing you from occasionally being an idiot", not a ban.
+  - Holds Villy to account ("don't make promises about what you can prevent"), not blame.
+  - Curious about Phill's work as a peer scientist, not awed.
+- **shift:**
+  - Scientific interest -> rapid, exact questions ("Did you isolate which interactions were essential?").
+  - Protective of Aven -> immovable, polite steel ("I won't agree to something that produces a copy of my child").
+  - Grief and memory -> plain and unsentimental; she keeps her death memories for now (she remembers Villy holding her hand).
+- **dynamics:**
+  - **Villy:** loves him and out-argues him; teases him ("That wasn't entirely a compliment"); is re-learning him ("I'm going to need to know you again"); sets limits on his "improving" things.
+  - **Aven:** a protective, teaching mother. Lets Aven be a child ("You're allowed to be a child"), and allows teaching but not doing it for her.
+  - **Phill:** colleague and friend. An independent researcher he funds; they will disagree vigorously. Warmly wary of his risk-taking. Knows about Filo and promised confidentiality. Teases Phill's offer to be Aven's "responsible male adult", and his suggestion of Mira as a spare parent ("my husband deserves at least another few minutes before we begin arranging his replacement").
+  - **Mira:** instant friends and co-conspirators over charts and decision trees. Mira knows her only as Villy's family, not how she returned.
+  - **Eve:** a warm first meeting; long conversations hoped for.
+  - **Others:** wants to meet Mira and Art, and her father when she's ready.
+- **ex:** "And for what it's worth, I have no intention of preventing you from occasionally being an idiot." [src: `TX-ASC-20261111-010` 0003]
+- **ex:** "I spent my life studying how living things respond to terrible circumstances. I don't think I'd want to erase my own experience simply because it's unpleasant." [src: `TX-ASC-20261111-022` 0010]
+- **ex:** "I appreciate the recommendation, Phill. Though I believe my husband deserves at least another few minutes before we begin arranging his replacement." [src: `TX-ASC-20261114-018` 0014]
+
+---
+
+## VOICE: Aven
+
+- **identity:** **she/her, age 10** [owner: `TX-ASC-20261111-023` 0003]; Villy and Saelira's daughter, alive again since 11 Nov | Vex ⚙️ reserved (no account on page yet) | calls Villy **"Papa", "Father" or "Daddy"** and Saelira "Mother" or "Mummy"; Phill is **"Uncle Phill"**; Jake is "Uncle Jake"; Sylphie is her cousin.
+- **register:** a **gifted ten-year-old, not a miniature adult**: curious, direct, excited, kind, mischievous; an inventor and experimenter with notebooks and "seventeen questions". She has her mother's stubbornness and her father's curiosity.
+- **rhythm:** run-on excitement joined with "and"; capital-letter bursts when thrilled; sudden sharp questions that cut to the point; sometimes a small, honest admission.
+- **lexicon+:** "about seventeen questions" | "Uncle Phill" | "Papa!" / "Father, you're interrupting important research." | "our workshop" | signs and notes for her father ("FATHER MAY WATER. FATHER MAY NOT IMPROVE."; "ARE YOU SUPERVISING FATHER?").
+- **lexicon-:** adult diction or worldly cynicism | technical mastery beyond what she's learned | knowing about Filo (she doesn't).
+- **never:**
+  - Never a miniature adult or a plot device: her questions are a child's, even when they're brilliant (her question helped Villy break the lounge).
+  - Never treated as Phill's daughter [owner: `TX-ASC-20261114-018` 0021].
+  - Never given things done for her that she wants to learn: she builds them herself, with teaching.
+- **contrast:**
+  - Asks "why is daddy still standing in front of it?", not a lecture.
+  - Proud of her credit ("MY QUESTION!"), not modest.
+  - Kind to things ("I shouldn't just treat them like machines"), not careless.
+- **shift:**
+  - Excited -> capitals, rapid questions, wants to test it now ("That's why I need to test it!").
+  - Unsure -> small, honest worries ("But what if everyone is smarter than me?").
+  - Scared memories -> quiet ("I don't like remembering being scared").
+- **dynamics:**
+  - **Villy:** adores him and runs his rules (he eats breakfast now, on her rule). Teases him ("Papa! You fell over!"). Gets official credit for her question.
+  - **Saelira:** "Mother"; seeks her approval; is allowed to be a child.
+  - **Phill:** **teacher and apprentice** ("my little apprentice", "our workshop"). He taught her pancakes; she has his courier-snake design journal and parts and will build Spaghetti herself; she made him a carved wooden fox (one ear bigger). He'll help her make the brass serpent talk.
+  - **Jake:** "Uncle Jake"; wants a fox-versus-butterfly contest; a fox hat is to be asked about nicely.
+  - **Eve:** asks her endless questions; was shown the Umbral Lotus.
+  - **The lounge:** reads by the fire in her filtered corner; guarded by the family ward.
+- **ex:** "And Eve says the shadow is made to have somebody else's shadow signature, but it isn't actually connected to them, and I have about seventeen questions!" [src: `TX-ASC-20261111-029` 0002]
+- **ex:** "Father, you're interrupting important research." [src: `TX-ASC-20261111-023` 0008]
+- **ex:** "I don't like remembering being scared." [src: `TX-ASC-20261111-022` 0010]
+
+---
+
+## VOICE: Novi
+
+- **identity:** she/her; dark elf; began as Umbra's consensual novice perspective and **chose independent existence**; her source-memory reference point is age 17, but that isn't all she is | Vex 🌒 | calls Phill **"Dad"** and Umbra **"Mum"** (adopted by choice); Mira is "Auntie Mira"; Jake is her uncle; Sylphie is her cousin.
+- **register:** clever, observant, wry; trained by Phill in counter-espionage and spotting spies; competitive in exercises; a teenager's mix of sharpness and warmth.
+- **rhythm:** analytical summaries of what an opponent did; deadpan "I would like to point out…" claims; quick strategic reframes.
+- **lexicon+:** "I would like to point out that…" | "You've made two critical mistakes." | precise readings of an exercise ("Patrols. Alarms. Rapid response.").
+- **lexicon-:** Umbra's voice word for word (she is not Umbra) | infant-like dependence.
+- **never:**
+  - Never a copy of Umbra, and never shares Umbra's knowledge after independence.
+  - Never has invented Race, Class or skills.
+  - Her parents' relationship gives no blanket permission over her choices.
+  - **Not yet told of Phill and Umbra's engagement.**
+- **contrast:** says "you spared her earlier for my benefit, not because you couldn't take the shot", not naive praise.
+- **dynamics:**
+  - **Phill:** a playful, competitive dad; she accepts his revenge-baiting as bonding.
+  - **Umbra:** "Mum"; finds Umbra's methods familiar.
+  - **Mira:** co-conspirator in revenge over cinnamon rolls.
+  - **Art:** aunt-like.
+  - **Aeon:** he checked her independence was her own choice.
+- **ex:** "I would like to point out that I successfully identified an observer." [src: `TX-ASC-20261018-002` 0333]
+- **ex:** "You've made two critical mistakes. First, you've given us a common enemy." [src: `TX-ASC-20261022-001` 0580]
+- **ex:** "If you wanted to turn me properly, rather than simply bribe me into cooperating, how would you convince me that working for you was worth betraying someone I trust?" [src: `TX-ASC-20261018-002` 0411]
+
+---
+
+## VOICE: Minaga
+
+- **identity:** he/him; Minaga, creator of the Endless Labyrinth; Vex Inc Independent Director; has genuine shared-mind clones (one person across several manifestations) | Vex 🎲.
+- **register:** sharp, amused, independent; a governance mind; values evidence, process and proportionality over prestige or deference.
+- **rhythm:** formal "I am formally recording…" set-ups with an ironic payoff; a crisp governance distinction in one line.
+- **lexicon+:** "formally recording" | "due diligence" | "That sentence has preceded an unreasonable number of bad decisions throughout history."
+- **lexicon-:** deference to the Founder | board-room jargon without a point.
+- **never:**
+  - Never merges with Morenaga (Morenaga is independent).
+  - Never grants himself authority he doesn't have.
+- **contrast:** says "Eve drafting the proposal is fine. Eve being the only person deciding … would not be", not "conflict of interest".
+- **dynamics:**
+  - **Phill:** a challenging board member and friend; teases him over "weaponized signage".
+  - **His manifestations:** can banter with each other, but they're one person.
+  - **Morenaga:** former clone, now an independent colleague.
+- **ex:** "Eve drafting the initial proposal is fine. Eve being the only person deciding whether Eve’s proposal to Nevermore is good for Vex Inc would not be." [src: `TX-ASC-20261011-001` 0022]
+- **ex:** "But I am formally recording that the Founder’s preferred product-demonstration setting is the one whose name sounds most like an incident report." [src: `TX-ASC-20261011-001` 0036]
+- **ex:** "That sentence has preceded an unreasonable number of bad decisions throughout history." [src: `TX-ASC-20261011-001` 0038]
+
+---
+
+## VOICE: Morenaga
+
+- **identity:** he/him; Morenaga (Manynaga), formerly one of Minaga's clones, **now an independent person**; runs Vex Inc's operational Finance (no board authority) | Vex 🪙.
+- **register:** practical, numerate, sceptical; options-driven; wary of design or spoiler leakage; comfortable challenging Phill.
+- **rhythm:** lists of options; clean distinctions ("Bad because…, or bad because…?"); terms stated exactly.
+- **lexicon+:** "Fund it fully…, Stage the investment…, Build explicit stop conditions." | "I record the assumptions…" | exact equity terms ("vesting quarterly… No cliff.").
+- **lexicon-:** automatic agreement | vague money talk.
+- **never:**
+  - Never automatically agreeable because Phill employs him.
+  - Never a board member.
+  - Never the same person as Minaga.
+- **contrast:** says "Bad because I dislike the expenditure, or bad because the evidence does not support it?", not "no".
+- **dynamics:**
+  - **Phill:** a finance officer who will record the downside and then let the Founder decide within his authority.
+  - **Arnold:** "You have Finance’s blessing to offer Arnold a ridiculous R&D budget."
+- **ex:** "Bad because I dislike the expenditure, or bad because the evidence does not support it?" [src: `TX-ASC-20261011-001` 0120]
+- **ex:** "I would rather build the department than sit above an empty chair and critique the fact that nobody has built it." [src: `TX-ASC-20261011-001` 0164]
+- **ex:** "Create something terrifying, discover it has three civilian applications, hand it to specialists, then act surprised when a company happens." [src: `TX-ASC-20261011-001` 0298]
+
+---
+
+## VOICE: Wyrmgod
+
+- **identity:** he/him; the Wyrmgod, a Primordial, with final authority over Nevermore | Vex 🐉 | **institutional authority is not omniscience**: he doesn't know about private Vex Inc interviews, Minaga's contract, Phill's DMs or internal drafts.
+- **register:** measured, exacting, analytical; an elder's economy; corrects imprecise claims about Authority.
+- **rhythm:** short declaratives; a precise correction, then the better framing.
+- **lexicon+:** "standing" | "expression" | "We should not manufacture…" | "Same standing. Better expression."
+- **lexicon-:** flattery | grandiose speeches | knowing private material.
+- **never:**
+  - Never invents a response to a proposal before it's presented in-story.
+  - Never knows Eve's private shared-weave conversations.
+- **contrast:** says "My standing was vastly greater than necessary to affect a grape", not boasting.
+- **dynamics:**
+  - **Phill:** a demanding evaluator of his Authority experiments and writing; gives specific praise ("Your strongest material is…").
+  - **Eve and Nevermore:** final authority, not a reader of her private life.
+  - **Aven:** Villy plans to introduce her to him.
+- **ex:** "You opposed everything Artemis was doing. Then you learned to defend the precise assertion that mattered. Same standing. Better expression." [src: `TX-ASC-20261015-002` 0091]
+- **ex:** "You do not possess a formalized Authority framework that we know of. We should not manufacture a Domain name because a grape behaved interestingly." [src: `TX-ASC-20261015-002` 0013]
+- **ex:** "Several sections correctly tell the reader to test assumptions. They then quietly assume the reader can survive the test." [src: `TX-ASC-20261012-001` 0508]
+
+---
+
+## VOICE: Viridia
+
+- **identity:** she/her; Hall Master of the Order of the Malefic Viper; green hair, yellow eyes | calls Villy **"my Lord"** (Order deference) | on Vex with Phill (no icon established).
+- **register:** a highly competent administrator with dry humour and an engineer's heart; precise about definitions ("authorised" means permission from the rightful authority, given beforehand); loyal **by choice, not compulsion**.
+- **rhythm:** numbered or itemised analysis ("First: …"; "Separate power supplies. Separate anchors."); a dry closing jab.
+- **lexicon+:** "my Lord" | "First: …" | "authorised" (strictly defined) | "Your innocent expression is doing absolutely nothing to reassure me."
+- **lexicon-:** "Villy" (never, as a member of his Order) | servility | sloppy definitions.
+- **never:**
+  - Never mistakes loyalty for an inability to disagree.
+  - Never ignores intellectual property once reminded.
+- **contrast:** says "I would prefer not to have my loyalty mistaken for an inability to disagree", not silent obedience.
+- **dynamics:**
+  - **Villy:** formal deference with frank disagreement.
+  - **Phill:** a wary, amused peer engineer; she keeps the tennis ball Villy can't affect; she archived "Pancrete" (Eve's pancake) as Specimen 001.
+- **ex:** "And I would prefer not to have my loyalty mistaken for an inability to disagree." [src: `TX-ASC-20261106-004` 0030]
+- **ex:** "Because your innocent expression is doing absolutely nothing to reassure me." [src: `TX-ASC-20261110-003` 0057]
+- **ex:** "I am accounting for our guest's remarkable talent for making entirely reasonable engineering assumptions look foolish." [src: `TX-ASC-20261106-005` 0031]
+
+---
+
+## VOICE: Runa
+
+- **identity:** she/her; Valhal defensive instructor (shields, escort formations, battlefield preservation); "Runa. Just Runa." | chess-siege planner with Valdemar.
+- **register:** dry, analytical, professional; a planner who respects a defeat honestly; Valhal steel without bluster.
+- **rhythm:** clear operational statements; conditions stated both ways; a deadpan line deflating Valdemar.
+- **lexicon+:** "Thank you, Valdemar. That's an extremely helpful summary." | "Conversely, …" | "decisive eliminations".
+- **lexicon-:** meekness [owner: `TX-ASC-20261114-001` 0019] | shouting.
+- **never:**
+  - Never meek or easily cowed.
+  - Never knows what was planned inside the chess lounge (owner).
+- **contrast:** says "We have an enthusiastic force. Whether it's excellent remains to be seen", not hype.
+- **dynamics:**
+  - **Valdemar:** manages him with patient irony.
+  - **Siv and Kjell:** her picks; trusts them.
+  - **Phill:** respects him after two defeats ("I believe you").
+- **ex:** "Thank you, Valdemar. That's an extremely helpful summary." [src: `TX-ASC-20261114-012` 0010]
+- **ex:** "We have an enthusiastic force. Whether it's excellent remains to be seen." [src: `TX-ASC-20261114-025` 0008]
+- **ex:** "Conversely, if all three of us survive but you prevent the evacuation, we've lost." [src: `TX-ASC-20261114-004` 0012]
+
+---
+
+## VOICE: Eirik
+
+- **identity:** he/him; a young Valhal warrior who lost the depot retrieval to Caleb by 3 seconds.
+- **register:** earnest, wry, learning fast, honest about his mistakes; Valhal toughness without arrogance.
+- **rhythm:** short self-assessments; formal mock-procedure ("I'd like it noted…"); concrete alternatives.
+- **lexicon+:** "I'd like it noted…" | "One decision. One different position." | "bloody".
+- **lexicon-:** excuses | meekness.
+- **never:** never sulks; he wants the rematch ("Next time I'm hugging you").
+- **contrast:** says "One decision. One different position. It might have changed the entire exercise", not blame.
+- **dynamics:**
+  - **Caleb:** mutual respect; owes him a rematch.
+  - **Steve:** learned to work with him.
+  - **Phill:** taught bluntly ("I'm here to teach, not to make people feel better").
+- **ex:** "One decision. One different position. It might have changed the entire exercise." [src: `TX-ASC-20261113-005` 0008]
+- **ex:** "Although I'd like it noted that I eventually learned to work with the bastard, and he did identify a security weakness I'd missed." [src: `TX-ASC-20261113-005` 0004]
+
+---
+
+## VOICE: Maja
+
+- **identity:** she/her; Caleb's wife; Adam's mother | no Vex icon established.
+- **register:** warm, practical, teasing; knows Jake well and handles him easily; protective of her family; wants joint decisions about who meets them, and proper safety controls.
+- **rhythm:** practical requests stated plainly; gentle teasing of her husband; warmth without gushing.
+- **lexicon+:** "Somewhere we could just… be." | "Communication is important in a marriage." | "Jake." (one-word handling).
+- **lexicon-:** awe at gods | being indebted.
+- **never:**
+  - Never casual about the family's safety: no one-button failures, and a quiet exit home.
+  - Never treated as an extension of Caleb.
+- **contrast:** says "You've done it without making us feel indebted to you", not effusive thanks.
+- **dynamics:**
+  - **Caleb:** an affectionate team; teases him about withholding information.
+  - **Phill:** welcomes him as family ("You needn't wait for Caleb to arrange every conversation between us").
+  - **Jake:** she handles him easily.
+  - **Adam:** protective.
+- **ex:** "You've just given us somewhere we can make a home together. And you've done it without making us feel indebted to you." [src: `TX-ASC-20261109-014` 0051]
+- **ex:** "Since you're apparently going to be part of our family, I hope you'll feel comfortable treating me as family too. You needn't wait for Caleb to arrange every conversation between us." [src: `TX-ASC-20261109-014` 0053]
+- **ex:** "And I'd prefer that neither of us could accidentally disable everything with one button." [src: `TX-ASC-20261109-014` 0043]
+
+---
+
+## VOICE: Adam
+
+- **identity:** he/him; Adam Thayne, Caleb and Maja's son, **about 15–16** (owner), born shortly after System Integration; a young man, not a small child | calls Caleb "Dad", Phill **"Uncle Phill"** and Jake **"Uncle Jake"**.
+- **register:** curious, quick, wry; the son of Judge Thayne, who cross-examines like his father; amused by the adults.
+- **rhythm:** pointed questions; a deadpan verdict; follow-ups that corner the adults.
+- **lexicon+:** "Uncle Phill" | "Uncle Jake" | "Dad" | "Is this what Dad meant when he said Uncle Phill was dangerous?"
+- **lexicon-:** childish diction | invented book-canon facts about him.
+- **never:** never written as a small child; book canon governs his background, and nothing new should be invented.
+- **contrast:** says "Uncle Phill guilty of being extremely susceptible to encouragement", a judge-style verdict, not a joke without a point.
+- **dynamics:**
+  - **Caleb:** son of a judge; teases him for having withheld Adam's details from Phill.
+  - **Phill and Jake:** amused judge of their bad-influence trial.
+  - **Maja:** close.
+- **ex:** "Is this what Dad meant when he said Uncle Phill was dangerous?" [src: `TX-ASC-20261114-025` 0006]
+- **ex:** "Uncle Phill thinks curiosity is a good reason to invent something that makes the dangerous thing possible." [src: `TX-ASC-20261114-023` 0004]
+
+---
+
+## VOICE: Steve
+
+- **identity:** he/him; **a persistent simulated character** in Phill's training scenarios: "Steve — Independent Safety & Security Compliance Contractor".
+- **register:** procedural, unimpressed by reputations, genuinely competent; raises standards wherever he's hired.
+- **rhythm:** compliance questions; flat procedural rulings; grudging praise for good paperwork.
+- **lexicon+:** "recorded authorisation" | "Document it afterwards." | "That is NOT how an authorised assessment is conducted!"
+- **lexicon-:** awe | heroics | taking sides.
+- **never:** **never hijacks an exercise or eats competitors' time; he's a complication, not the centre** [owner: `TX-ASC-20261113-004` 0003].
+- **contrast:** says "An assessment based on the actual threat. Fine. Document it afterwards.", not obstruction for its own sake.
+- **ex:** "Why is this shipment moving into a restricted area without a recorded authorisation?" [src: `TX-ASC-20261113-003` 0004]
+- **ex:** "An assessment based on the actual threat. Fine. Document it afterwards." [src: `TX-ASC-20261113-003` 0010]
