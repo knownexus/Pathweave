@@ -11,7 +11,7 @@
 - Parent fork: ROOT (legacy `MAIN`) at `CP-20261002-004 / SYNC-20261002-003`
 - Last checkpoint ID: `ALT-CP-20261114-053`
 - Last successful **complete** safe-canon sync ID: `ALT-SYNC-20261022-033`
-- Latest sync attempt: `ALT-SYNC-20261114-131` (`PARTIAL — Adam Thayne character entry; older provenance/coverage remain unresolved`)
+- Latest sync attempt: `ALT-SYNC-20261114-132` (`PARTIAL — startup core slimmed; older provenance/coverage remain unresolved`)
 - Next checkpoint sequence: `054`
 - Pending/PARTIAL ASCENDANT checkpoints: `0` resumable. `ALT-CP-20261031-031` is **historical (not a resume point)** with open UNKNOWN-coverage provenance. **The only resume point is `ALT-CP-20261114-053` in `00_CURRENT_STATE.md`.**
 - Pending named coverage-repair items tracked here: `10`
@@ -73,25 +73,17 @@ The older pending coverage repairs `ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVE
 ---
 
 ## ALT-CP-20261031-031 — HISTORICAL, NOT A RESUME POINT — dare-game checkpoint (31 Oct)
-**Status:** HISTORICAL — superseded for resumption; provenance still UNKNOWN (open). Scene: the Academy dorm common area, 31 Oct; long past. (Historical checkpoint; later exact sources and `ALT-SYNC-20261101-062` promoted much of this span, but this checkpoint has not been reclassified wholesale because its original UNKNOWN-coverage provenance must remain explicit).
-**Capture:** `CAP-ASC-20261031-000054`; original exact body preserved in the pre-sync ledger archive.
-**Key retained facts:** corrected dare order Caleb → Jake Thayne → Phill → Umbra → Caleb; Jake's sincere insult-first compliment to Phill; Phill's deliberately bad Academy-rule sales dare; Umbra's dare nicknames Troublebug/Foxling/Button/Shadelet. The provisional endpoint from this checkpoint is superseded by later live play.
+**Status:** HISTORICAL — superseded for resumption; provenance still UNKNOWN (open). Not a resume point. Full record verbatim in `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261114-130.md`.
 
 ---
 
 ## ALT-SYNC-20261102-081 — export import, indexing and CP034 (historical, not a resume point)
-**Status:** PARTIAL; no story advancement.
-
-**Actions:** imported `TX-ASC-20261102-026`/`-027` (commit `86b7984`); indexed (chunks `140`–`142`) and marked `TX-ASC-20261102-016`–`-027` done (`-013`–`-015` were indexed by `ALT-INDEX-20261102-003`); recorded and promoted CP034; rotated the ledger (exact copy: `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261102-080.md`) and the state (`state_archive/00_CURRENT_STATE_THROUGH_ALT-CP-20261102-033.md`). No fights. **Left PENDING:** B-grade Class per-level bonuses (not established); `ALT-CP-20261031-031`; older coverage repairs; index backlog `TX-ASC-20261101-006`–`-008` (content covered by `TX-ASC-20261102-011`).
+**Status:** PARTIAL; no story advancement. Full record verbatim in `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261114-130.md`.
 
 ---
 
 ## ALT-SYNC-20261102-082 — poker tally, Sable introduced (historical, not a resume point)
-**Status:** PARTIAL; no story advancement.
-
-**Actions:** merged `main` (CAP-079); the CI importer had numbered the CAP-079 package `TX-ASC-20261102-026`, colliding with the owner-export package, so it is renumbered **`TX-ASC-20261102-028`** (package order fixed). Imported `TX-ASC-20261102-029` (8 msgs; follows `-027`; msgs 0001-0005 = CAP-079 msgs 0011-0015); indexed (chunk `143`); marked `-028`/`-029` done. **CP034 endpoint extended (not a new checkpoint):** 1,000-chip buy-in, Umbra about 400, Phill over 7,000 (rebuys), pair-of-2s hand against Jake; Sable introduced to Eve, Art, Artemis and Mira (8,300 chips); Caleb "tried to sue" Sable. | targets: `00_CURRENT_STATE.md`, `03_Relationship_Map.md`, `05_Open_Threads_and_Unfinished_Business.md`, `09_Open_Questions.md`, `character_sheets/current/Sable_Character_Sheet.md`, mirrors
-
-**Left PENDING:** as `ALT-SYNC-20261102-081`.
+**Status:** PARTIAL; no story advancement. Full record verbatim in `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261114-130.md`.
 
 ## Rotated MERGED and safe-PARTIAL records (`ALT-SYNC-20261103-083` through `ALT-SYNC-20261112-119`)
 The exact bodies of `ALT-INDEX-20261112-020` through `ALT-SYNC-20261112-119` (CP050; callbacks 210–216; owner rulings on Umbra's ethics, Vex icons and Villy's names) are preserved verbatim in `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261113-120.md` (Git blob `830f331813f7830397532900d2d60c929d4e454c`). Earlier rotated records are in the archives it links. All were MERGED or PARTIAL with every safe fact merged.
@@ -109,3 +101,10 @@ Checkpoints `ALT-CP-20261113-051` and `-052` are historical, not resume points. 
 ## ALT-SYNC-20261114-131 — Adam Thayne character entry (no story change)
 **Status:** PARTIAL (maintenance merged; older items remain). **Source:** owner report in chat (2026-11-14): the loader returned `PARTICIPANTS_UNRESOLVED` because it could not resolve **Adam** (nor "Adam Thayne"); Adam had no Character Bible entry. Added `01` entry **Adam Thayne** (**Adam**), Caleb and Maja's son, about 15–16, and marked the old "child's sex not stated" line superseded. **Rule:** anyone named on a `**Present:**` line must have a bold-name entry in `01` (or a character sheet) first.
 **Targets:** `01`, `11` (plus a rotation of SYNC127–130 to keep the startup core under budget). Checkpoint `ALT-CP-20261114-053` retained; next checkpoint sequence `054`.
+
+## ALT-SYNC-20261114-132 — Startup core slimmed; dense-notation pilot (no story change)
+**Status:** PARTIAL (maintenance merged; older items remain). **Source:** owner request in chat (2026-11-14): reduce the `[[start]]` core set; pilot the dense-notation rule on `07` Part B.
+- **`00_CURRENT_STATE.md`:** the Academy names table, Commitments, Open threads and maintenance boundaries moved verbatim to `reference/Current_State_Background.md` (on demand). The naming ruling and "Umby" stay. Header, memory state and Resume instruction are unchanged.
+- **`07`:** the file preamble and the Part A concept catalogue moved verbatim to `07b`; the Part A divergence rule stays. **Pilot:** B.1 rules 1–21 rewritten in dense notation; prose original verbatim in `07b` and controls on any doubt. 10,260 -> 9,155 bytes (−11%).
+- **Ledger:** the CP031, SYNC081 and SYNC082 bodies reduced to status stubs (verbatim in the `-130` archive). Carries the SYNC131 tidy commit that missed PR #105.
+**Targets:** `00`, `07`, `07b`, `11`, new `reference/Current_State_Background.md`. Checkpoint `ALT-CP-20261114-053` retained; next checkpoint sequence `054`.
