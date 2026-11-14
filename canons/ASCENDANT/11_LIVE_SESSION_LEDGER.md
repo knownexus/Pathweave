@@ -4,14 +4,14 @@
 
 **Legacy naming note:** this canon was named `ALT` before 2026-10-10. Historical checkpoint/sync/coverage IDs retain their original prefixes.
 
-**Ledger rotation note (latest):** exact active ledger after `ALT-SYNC-20261113-126` archived **verbatim** at `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261113-126.md` (Git blob `45102564202e3dab595d2ea9013970fa2a38b7f2`). Previous rotations: `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261113-120.md` (Git blob `830f331813f7830397532900d2d60c929d4e454c`) and `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261112-115.md` (Git blob `1ab79db076a67e267a7d0b77dc71d76526e42b0f`); older archives are linked there. The live file retains current metadata, PENDING/PARTIAL items, unresolved coverage, and the latest checkpoint and sync.
+**Ledger rotation note (latest):** exact active ledger through `ALT-SYNC-20261114-131` archived **verbatim** at `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261114-131.md` (Git blob `b31c49cb4ccbcaac244f594a57c5c48d955ff569`). Earlier rotations are linked from that file. The live file retains current metadata, PENDING/PARTIAL items, unresolved coverage, and the latest checkpoint and sync.
 
 ## Ledger Metadata
 - Branch ID: `ASCENDANT` (legacy ID: `ALT`)
 - Parent fork: ROOT (legacy `MAIN`) at `CP-20261002-004 / SYNC-20261002-003`
 - Last checkpoint ID: `ALT-CP-20261114-053`
 - Last successful **complete** safe-canon sync ID: `ALT-SYNC-20261022-033`
-- Latest sync attempt: `ALT-SYNC-20261114-130` (`PARTIAL — Present roster format fix; older provenance/coverage remain unresolved`)
+- Latest sync attempt: `ALT-SYNC-20261114-131` (`PARTIAL — Adam Thayne character entry; older provenance/coverage remain unresolved`)
 - Next checkpoint sequence: `054`
 - Pending/PARTIAL ASCENDANT checkpoints: `0` resumable. `ALT-CP-20261031-031` is **historical (not a resume point)** with open UNKNOWN-coverage provenance. **The only resume point is `ALT-CP-20261114-053` in `00_CURRENT_STATE.md`.**
 - Pending named coverage-repair items tracked here: `10`
@@ -94,38 +94,12 @@ The older pending coverage repairs `ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVE
 ## Rotated MERGED and safe-PARTIAL records (`ALT-SYNC-20261103-083` through `ALT-SYNC-20261112-119`)
 The exact bodies of `ALT-INDEX-20261112-020` through `ALT-SYNC-20261112-119` (CP050; callbacks 210–216; owner rulings on Umbra's ethics, Vex icons and Villy's names) are preserved verbatim in `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261113-120.md` (Git blob `830f331813f7830397532900d2d60c929d4e454c`). Earlier rotated records are in the archives it links. All were MERGED or PARTIAL with every safe fact merged.
 
-## Rotated MERGED and safe-PARTIAL records (`ALT-INDEX-20261113-021` through `ALT-SYNC-20261113-126`)
-Kept verbatim in `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261113-126.md`. They cover CAP 118–120, the depot, Steve, the vault, the time trial and the robot (`ALT-CP-20261113-051`/`052`, both historical, not resume points), the resume-point hygiene passes `-122`–`-124`, the stat-sheet consolidation `-125` and the skills reference `-126`. Their still-open items are carried by `ALT-SYNC-20261114-127`.
-
-## ALT-INDEX-20261114-023 — CAP 121 and "Automaton Targets Valdemar": Bertram, the Valhal fights, the chess siege set-up
-**Status:** MERGED by `ALT-SYNC-20261114-127`.
-**Source:** CAP 000121 (`TX-ASC-20261113-012`, 17 msgs) and the owner export 2026-11-14T19:37Z (`TX-ASC-20261114-001`–`-025`, 522 msgs, 25 parts; callbacks 226–236). **Overlap:** CAP 121 0001–0017 = export 0001–0017 (same wording). The export continues from `TX-ASC-20261113-011` msg 0014.
-- [owner OOC] Power scaling and Valhal not meek (`-001` 0019; replayed). Authority is rare (`-001` 0073). Valdemar is human (`-003` 0015). Arrow concealment (`-009` 0003). Valdemar needn't always shout (`-014` 0005). Aven is Villy's daughter and Villy is 🐍 (`-018` 0021). Villy is not a trickster and Umbra is 🌙 (`-020` 0015). "Sweetums" was a joke (`-020` 0025). Adam's age (`-022` 0013). The attackers know nothing from inside (`-025` 0007). No "Umby" from Jake (`-025` 0009).
-- [index] `FIGHT-ASC-0207`–`0213`; `EXP-ASC-0183`–`0195`. [analysis] `reference/Chess_Siege_Continuity_Report.md`: owner decisions needed on siege conflicts and leaks.
+## Rotated MERGED and safe-PARTIAL records (`ALT-INDEX-20261113-021` through `ALT-SYNC-20261114-130`)
+Kept verbatim in `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261114-131.md` (which links the earlier `…THROUGH_ALT-SYNC-20261113-126.md`). Covers CAP 118–121, the depot, the vault, the robot, the "Automaton Targets Valdemar" export (SYNC127), the chess-siege rulings and `07a` §25 (SYNC128–129), and the Present-line fix (SYNC130). No siege decisions remain open.
 
 ## ALT-CP-20261114-053 — Chess siege about to begin
 **Status:** MERGED by `ALT-SYNC-20261114-127`. Endpoint: `TX-ASC-20261114-025` msg 0014.
 
-## ALT-SYNC-20261114-127 — "Automaton Targets Valdemar" export
-**Status:** PARTIAL (merged; older items remain). **Targets:** `00_CURRENT_STATE.md`, `03`, `04`, `05`, `08`, the Valdemar, Villy, Umbra, Caleb and Aeon current sheets, callbacks `226`–`236`, new `reference/Chess_Siege_Continuity_Report.md`, repo `reference/FIGHT_INDEX.md` (`FIGHT-ASC-0207`–`0213`) and `reference/EXPERIMENT_INDEX.md` (`EXP-ASC-0183`–`0195`) with their lists, and `transcripts/packages.yaml` (26 packages done). New checkpoint `ALT-CP-20261114-053`; next checkpoint sequence `054`.
-**Still open:** as `ALT-SYNC-20261111-110`, plus the sourdough-disclosure question and the chess-siege owner decisions (report §3–4). Semantic-index backlog: zero.
-
-## ALT-SYNC-20261114-128 — Chess-siege owner rulings
-**Status:** PARTIAL (merged; older items remain). **Source:** owner in chat, 2026-11-14, answering the siege report.
-- **Retcon:** the "defenders can retreat for treatment" line was never sent to Valdemar. Healing and redeployment is the defenders' secret.
-- **Rulings:** the remaining attendees went with Runa; the isolation is not a broken promise; Mira is the interior defender; turn length runs on fair play; crystals land at the training-hall entrance; fatal relocation is floor safety; fewest kills supersedes first-notice; the start trigger is agreed when the army arrives; ten became unlimited.
-- **Defenders' plan recorded:** positions and secret passages, Caleb's redeployment requests, evacuation and recall on request. Caleb can only advise.
-**Targets:** `00`, `05`, `08`, the siege report, callbacks `231` and `236`, `EXP-ASC-0194`, the Caleb sheet. Checkpoint `ALT-CP-20261114-053` retained; next checkpoint sequence `054`.
-**Still open:** respawn delay and locations, the emergency-stop holder, Mira bell-targeting, consent for the hidden causal copies, wording fixes ("fortress", "children").
-
-## ALT-SYNC-20261114-129 — Siege second-round rulings; proportionate consent (`07a` §25)
-**Status:** PARTIAL (merged; older items remain). **Source:** owner in chat, 2026-11-14.
-- **Siege rulings:** respawn 10 s at the training-hall entrance; anyone can call an emergency stop. The causal copies need no consent, and Umbra knows how the healing works. "Fortress" and "children" are not leaks.
-- **New `07a` §25:** consent is proportionate. Modifying or accessing private things needs it; perceiving, reading causal connections and holding causal copies do not.
-**Targets:** `07a`, `00`, `05`, `08`, the siege report. Checkpoint `ALT-CP-20261114-053` retained; next checkpoint sequence `054`.
-Follow-up: attackers may try to get Mira to ring falsely; she decides for herself. **Still open:** no siege decisions.
-
-## ALT-SYNC-20261114-130 — Present roster format fix (no story change)
-**Status:** PARTIAL (maintenance merged; older items remain). **Source:** owner report in chat (2026-11-14): the scene loader returned `PARTICIPANTS_UNRESOLVED` on `ALT-CP-20261114-053`. Cause: the `**Present:**` line also carried a bold `**Not present:**` clause naming absent people.
-- The `**Present:**` line now lists participants only (the last working format). The absent people moved to the first State bullet. **Keep this pattern:** the Present line holds names only, with no second bold field on the same line.
-**Targets:** `00_CURRENT_STATE.md`. Checkpoint `ALT-CP-20261114-053` retained; next checkpoint sequence `054`.
+## ALT-SYNC-20261114-131 — Adam Thayne character entry (no story change)
+**Status:** PARTIAL (maintenance merged; older items remain). **Source:** owner report in chat (2026-11-14): the loader returned `PARTICIPANTS_UNRESOLVED` because it could not resolve **Adam** (nor "Adam Thayne"); Adam had no Character Bible entry. Added `01` entry **Adam Thayne** (**Adam**), Caleb and Maja's son, about 15–16, and marked the old "child's sex not stated" line superseded. **Rule:** anyone named on a `**Present:**` line must have a bold-name entry in `01` (or a character sheet) first.
+**Targets:** `01`, `11` (plus a ledger rotation for the startup budget). Checkpoint `ALT-CP-20261114-053` retained; next checkpoint sequence `054`.
