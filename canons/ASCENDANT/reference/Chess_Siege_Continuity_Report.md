@@ -20,7 +20,7 @@
 
 ### 1.2 Inside the lounge (the chess room)
 - **Room:** furnished sitting room (fireplace, books, plants, carpet) around the board (`-014 #0015`–`#0016` [276–277]).
-- **Kill policy:** whoever notices an intruder first takes the first clean attempt; one player keeps playing; no sacrificing the game for a kill (`-014 #0012` [273]).
+- **Kill policy (superseded by the fewest-kills challenge, owner):** whoever notices an intruder first takes the first clean attempt; one player keeps playing; no sacrificing the game for a kill (`-014 #0012` [273]).
 - **Counters:** Phill/Umbra elimination counter (fewest eliminations chooses the next date) and a defenders' counter (Jake, Caleb, Mira, Artemis) (`-014 #0013`–`#0016` [274–277]).
 - **Phill:** full skill set including Transcendences, **except** Truesoul-damaging attacks and making the two of them impossible to interact with (`-014 #0001` [262]); lethal force on anyone who breaches (`-014 #0003` [264]).
 - **Boundary protections (built after the attackers left):**
@@ -48,6 +48,12 @@
   - Choke points, hunter nests with hidden retreat routes, false hunter nests and decoy alcoves (Jake, Artemis).
   - "Quiet dead spaces" that invite overthinking (Mira), and a loop that circles the inner ring (Aven).
   - Hidden relocation lets the same defenders seem to be everywhere.
+- **Defenders' plan (owner, 2026-11-14):**
+  - Defenders take various positions and hold each while it is viable, then move between them through secret passages.
+  - Caleb occasionally requests a redeployment, and a defender is teleported to another position when viable.
+  - Any defender can request emergency evacuation if cornered or in trouble, and can be recalled for healing and resource replenishment on request.
+  - **Caleb cannot force anyone to evacuate, only advise.**
+  - Mira is the interior defender: she stays in the lounge and fights only if attackers get in.
 - **Rules of engagement (final, sent to Valdemar, `-025 #0009`–`#0012` [517–520]):**
   - A fatal injury auto-relocates the defender behind the family ward and eliminates them from the exterior defence.
   - Voluntary retirement into the lounge also removes them from the exterior roster.
@@ -71,7 +77,7 @@
 - Their own lessons from the first defence scenario: Phill commands shadow armies, shares abilities, dismantled their magical infrastructure and tracks through connections (`-013 #0014` [259]).
 
 **Told by Phill over Vex (`-025 #0012`, `#0014` [520], [522]):**
-- The updated rules of engagement (section 1.3).
+- The updated rules of engagement (section 1.3), **except** the healing and redeployment rotation. That line was a leak (owner ruling; §3 item 5).
 - Caleb commands the defence, and the lounge sits behind causal isolation until every defender falls, with ordinary wards after that.
 - A protected family area exists, and the two of them will keep playing even if the room is breached.
 - No layout or positions were given.
@@ -82,9 +88,12 @@
 - The causal severance from the outside world, the Records-plus-continuity access check, and the family wards and content filter.
 - The colour filter and Mira's bell.
 - Who the guests are (Villy, Saelira, Aven, Aeon, Maja, Adam).
-- That extraction and restoration go through the Covenant network, and Phill's hidden causal copies.
+- That extraction, healing, replenishment and redeployment are available on request through the Covenant network (owner: a strategic resource the attackers must not know), and Phill's hidden causal copies.
 
 ---
+
+## Owner rulings (2026-11-14)
+Resolved in §3–4 below: the remaining attendees went with Runa; the healing retreat was a leak; the isolation is not a broken promise; Mira is an interior defender; turn length runs on fair play; the crystals land at the training-hall entrance; relocation on fatal injury is floor safety; fewest kills supersedes first-notice; the start trigger is agreed when the army arrives; ten became unlimited. **Still open:** §3 items 1, 2, 4, 6 (wording fixes); §4 items 4 (can Mira be targeted to force false rings?), 6 (consent for the hidden causal copies) and 8 (respawn delay and locations, emergency-stop holder).
 
 ## 3. Information that reached the attackers through drift
 
@@ -92,9 +101,11 @@
 
 1. **"Fortress" / "defended facility"** (`-025 #0008` [516]): Valdemar recruits for "A FORTRESS!" and Runa briefs a "defended facility", but the attackers left before any room or facility existed (the room was built at [276], the facility at [440]). This could be fair inference from "we'll build it" ([257]), but the narration treats it as known. **Fix:** reword to an unknown "defended position", or rule that they expected Phill to build one.
 2. **"Children"** (`-025 #0012` [520]): Valdemar says "NOT TO ENDANGER CHILDREN" (plural). They know of one child (Aven, [261]). Phill's message said only "protected family area", and Caleb's family arrived after the attackers left. **Fix:** "the child" or "the family", unless Valdemar is told.
-3. **Remaining Valhal attendees in the training hall** (`-014 #0006` [267]): only Runa, Siv, Kjell and Valdemar left. The narration says "the remaining Valhal attendees were discussing the proposed challenge among themselves" (the first, unnamed instructor Phill fought, Eirik, and the rest of the delegation). They are never shown leaving. If they stayed while the room, defences, Covenant network and guests were set up, they could carry everything in section 1 back to Valhal. **Fix:** rule when they left, or whether they are attackers.
+3. ~~**Remaining Valhal attendees in the training hall**~~ **Ruled (owner): they went with Runa.** No leak.
+   - *Original note:* **Remaining Valhal attendees in the training hall** (`-014 #0006` [267]): only Runa, Siv, Kjell and Valdemar left. The narration says "the remaining Valhal attendees were discussing the proposed challenge among themselves" (the first, unnamed instructor Phill fought, Eirik, and the rest of the delegation). They are never shown leaving. If they stayed while the room, defences, Covenant network and guests were set up, they could carry everything in section 1 back to Valhal. **Fix:** rule when they left, or whether they are attackers.
 4. **Valdemar's position (minor wording)** (`-025 #0012` [520]): "Back in the lounge, Valdemar sends another message" can be read as Valdemar being in the lounge. He is at the mustering grounds; the message arrives in the lounge. [522] words the same beat correctly ("Back in the lounge, Valdemar's answer arrives"). **Fix:** "In the lounge, another message from Valdemar arrives."
-5. **Valdemar shouting again** ([516]–[522]): your instruction at `-014 #0005` [266] was that he needn't always shout. The Valhal scenes are back to near-constant capitals.
+5. **"Defenders can retreat for treatment and return to battle"** (Phill's Vex, `-025 #0012` [520]). **Ruled (owner): this should not have been shared.** It is a strategic resource the defenders worked out after they started preparing. Drift carried it onward: Runa's "They can return for healing? — Yes. So isolated injuries won't necessarily help us", and Caleb's temporary-recovery clarification as relayed. **Fix:** strike the line from the Vex message and Runa's planning exchange. The attackers know only that a fatal injury eliminates a defender, that a defender may retire into the lounge, and that the isolation drops once every exterior defender is out.
+6. **Valdemar shouting again** ([516]–[522]): your instruction at `-014 #0005` [266] was that he needn't always shout. The Valhal scenes are back to near-constant capitals.
 
 ---
 
@@ -104,22 +115,32 @@
    - Phill promised not to make the two of them impossible to interact with ([262]). Umbra asked for "an impossible entrance, not an impossible victory", and Caleb wanted "a genuine route" ([347]).
    - Phill then severed the room's connection to the outside world as a fact ([358]). Until every defender falls, the attackers have **no** route at all; the rule at [517] only opens one at that point.
    - Decide: is the isolation intended (the defenders *are* the wall), or should there be a route before then?
+   - **Ruled (owner, 2026-11-14):** no conflict. Strong defences are not the same as impossible to bypass: an attacker who can bypass the wards can get in, and the isolation drops conditionally later.
 2. **"Attackers may make their own entrances" vs impassable walls.** Artemis and Umbra agreed the attackers may come "through the door, the wall, the ceiling" ([277]). Artemis later says the defence shouldn't "depend on supernatural protections" ([446]). Both are overridden by the impassable walls and door ([348]).
+   - **Ruled (owner, 2026-11-14):** they can make their own entrances once the causal ward drops; it just won't be easy.
 3. **Mira's status.** She is on the defenders' counter and the Covenant network, but she stays inside as bell-holder. The final rule says a defender who stays in the lounge is removed from the exterior roster ([517]). Phill's summary lists only Caleb, Jake and Artemis outside ([445]). Decide whether Mira is an interior defender from the start (not on the roster that drops the isolation), or exterior.
+   - **Ruled (owner, 2026-11-14):** Mira is a defender, but **interior**. She can't go outside, and she defends the lounge if attackers get in. She is not on the exterior roster whose fall drops the isolation.
 4. **Mira's bell vs being a defender.** She is both judge and a defender who can fight, and she has "an officially sanctioned way" to interrupt (bell; Caleb rules it isn't an attacker win, [307]). Confirm she cannot be targeted to make false rings count.
 5. **Automatic safety relocation vs "no automatic relocation".** Caleb's extraction protocol says no one is moved without their own request ([313], [319]). The final rule auto-teleports anyone fatally injured ([517]). This is probably fine as a safety exception; confirm.
+   - **Ruled (owner, 2026-11-14):** no conflict. Fatal-injury relocation is part of the training floor's general safety rules. Caleb's "no one is moved without asking" refers to moving active combatants during the fight.
 6. **Hidden causal copies of friends** ([322]). Phill took full causal copies of his friends for restoration, kept secret from them. That sits against the consent norms elsewhere in canon (scoped Covenants, opt-in extraction). Decide whether they consented in principle or were told.
 7. **"Reasonable turn length" never set.** Runa asked ([257]) and Umbra relies on it ([261]). It is the core attacker win condition, so it needs a number.
+   - **Ruled (owner, 2026-11-14):** no number. It runs on fair play, and Umbra and Phill will not abuse it.
 8. **Respawn delay and locations; emergency-stop holder.** "A fixed delay", "designated external locations" and "an emergency stop independent of the players" were agreed ([261], [265]) but never specified.
 9. **When does the game start, and where?**
    - Umbra: "once everything's ready, you have the first move" ([265]). Phill: "our game doesn't start until an army turns up" ([451]).
    - Phill has since carried Umbra to a chair by Aven ([434]) and stood to greet Adam ([469]). These are harmless before the start, but the start trigger and seating need fixing.
    - Drift: the narration later calls the board "the still-empty chessboard" ([520]), though the pieces were set at [263].
+   - **Ruled (owner, 2026-11-14):** the start trigger will be agreed once Valhal's army arrives.
 10. **Crystal destination.** Runa's crystals take the holder "and anyone touching you back to this room" ([266]). At that point "this room" was the training hall around the chess table, and Phill later built the chess room around that table. Decide where the crystals now land: outside the facility, or an exploit into the hall.
+   - **Ruled (owner, 2026-11-14):** the crystals take them to the **entrance of the training hall**, not into the lounge.
 11. **Attacker numbers.** Valdemar said ten warriors, and Runa said ten specialists ([259]). Phill then allowed unlimited ([260]), and Runa confirmed no limit was agreed ([516]). Settled as unlimited; flagged only because ten appears in the record.
+   - **Ruled (owner, 2026-11-14):** Phill offered ten; once they let him use all his skills, he let them bring as many as they wanted.
 12. **Kill wager vs kill policy.** The policy says whoever notices first takes the first clean attempt ([273]). The wager rewards the player with **fewer** kills ([275]), which Umbra herself points out gives both of them an incentive to let the other act. Confirm which wins in play.
+   - **Ruled (owner, 2026-11-14):** the "fewest kills" challenge **supersedes** the first-notice kill policy.
 13. **Umbra's side choice.** In one message she takes black, then asks "White or black, love?" ([263]). Settled at [264]–[265] (Phill white).
 14. **Defender respawns.** Caleb assumed defenders get none ([263]); Phill's restoration and extraction now makes defenders near-unkillable except by a fatal blow ([310]–[313], [517]). Consistent, but worth stating to the attackers if you want them to plan around it. They know "retreat for treatment" only from the Vex message.
+   - **Ruled (owner, 2026-11-14):** the attackers must **not** know. Healing and redeployment on request is the defenders' secret (§3 item 5).
 
 ---
 

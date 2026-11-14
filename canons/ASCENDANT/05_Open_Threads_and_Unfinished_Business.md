@@ -1056,7 +1056,7 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 - ~~Vault-match timing~~ resolved: 18 min 08 s.
 
 ## Open — (ALT-SYNC-20261114-127; sources `TX-ASC-20261113-012` (CAP 000121) and `TX-ASC-20261114-001`–`-025` ("Automaton Targets Valdemar", 522 msgs), callbacks 226–236)
-- **The chess siege (LIVE, not started):** Phill (white) and Umbra (black) at the board in the lounge; Caleb commands Jake, Artemis and Mira; Valhal's army under Valdemar and Runa is mustering. **Owner decisions needed** before play: see `reference/Chess_Siege_Continuity_Report.md` §3–4 (the turn length, respawn delay and locations, Mira's roster status, where the crystals land, the remaining Valhal attendees, the isolation vs the "not impossible to interact with" promise).
+- **The chess siege (LIVE, not started):** Phill (white) and Umbra (black) at the board in the lounge; Caleb commands Jake, Artemis and Mira; Valhal's army under Valdemar and Runa is mustering. Most conflicts were ruled by the owner on 2026-11-14 (`ALT-SYNC-20261114-128`). **Still open** (report "Owner rulings"): respawn delay and locations, the emergency-stop holder, whether Mira can be targeted to force false bell rings, consent for the hidden causal copies, and the wording fixes ("fortress", "children").
 - **2,048-thread chess analysis** running (`EXP-ASC-0195`).
 - **Rematches:** the veteran instructor vs Phill's bow; Runa wants more. Eirik still wants Caleb.
 - **Villy:** may try the room again with Aeon's help. **Aven:** proud of her credited question.

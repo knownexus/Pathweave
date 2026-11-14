@@ -67,7 +67,7 @@ All 1 Nov B-grade facts (Human (B) 350, Adaptive/Curious Spirit of Man, [Evoluti
 
 **Location:** the chess lounge in Phill's private facility (300:1), built around the chess table in the training hall. It is causally isolated from the outside world, and only Covenant-network members and named exceptions (Records plus a continuity check) can cross. Inside are a fireplace, books, a tea table, Aven's filtered reading corner (the family area), a "home please" room, and a shadow portal to Caleb's street in Skyggen. An outer facility (a ring of corridors, hunter nests, decoys) surrounds it. Private: real names.
 
-**Present:** Phill, Umbra, Jake Thayne, Caleb, Artemis, Mira, Villy, Saelira, Aven, Aeon, Maja and Adam. **Not present:** Valdemar, Runa, Siv and Kjell are at the Valhal mustering grounds with several hundred volunteers. The rest of the Valhal delegation was last seen in the training hall (`TX-ASC-20261114-014` 0006; unresolved).
+**Present:** Phill, Umbra, Jake Thayne, Caleb, Artemis, Mira, Villy, Saelira, Aven, Aeon, Maja and Adam. **Not present:** Valdemar, Runa, Siv and Kjell are at the Valhal mustering grounds with several hundred volunteers. The rest of the Valhal delegation went with Runa (owner ruling).
 
 **State:**
 - **Earlier today:**
@@ -79,14 +79,20 @@ All 1 Nov B-grade facts (Human (B) 350, Adaptive/Curious Spirit of Man, [Evoluti
   - **Objective:** Phill and Umbra complete one genuine game of chess. Attackers win by stopping play for longer than a reasonable turn length, making a player stand, breaking their focus, or knocking over the board.
   - **Pieces:** colours randomised each move; Mira's bell for illegal moves.
   - **Phill:** full skills except Truesoul damage and making themselves impossible to interact with; he kills intruders.
-  - **Attackers:** unlimited, with respawns outside the room.
-  - **Defence:** Caleb commands through the Covenant network (Jake, Artemis, Mira); Phill extracts and restores on request.
+  - **Attackers:** unlimited (Phill offered ten, then as many as they wanted once he had all his skills), with respawns outside the room. Runa's crystals land at the **training-hall entrance**.
+  - **Turn length:** fair play; Phill and Umbra won't abuse it. **Kills:** the fewest-kills challenge supersedes first-notice. **Start trigger:** agreed when Valhal's army arrives.
+  - **Defence (owner):**
+    - Caleb commands through the Covenant network. Jake and Artemis are exterior defenders.
+    - **Mira is the interior defender:** she can't go out, and she defends the lounge if attackers get in.
+    - Defenders hold positions while viable and move between them by secret passages. Caleb may request a redeployment teleport when viable.
+    - Defenders can request emergency evacuation, or recall for healing and replenishment. **Caleb can only advise, never force an evacuation.**
+    - **This healing and redeployment is the defenders' secret.** The attackers don't know it (the Vex line saying so was a leak).
   - **Rules of engagement (`EXP-ASC-0194`):**
-    - Fatal injury relocates a defender behind the family ward.
+    - Fatal injury relocates a defender behind the family ward (general training-floor safety, not an extraction).
     - Staying in the lounge removes a defender from the exterior roster.
     - When every exterior defender is out, the causal isolation drops but the ordinary wards remain.
     - The family area is always safe.
-  - **Attacker knowledge boundary (owner):** the attackers know nothing discussed inside and nothing of the layout, only what was agreed in front of them and Phill's Vex rules. See the report for leaks.
+  - **Attacker knowledge boundary (owner):** the attackers know nothing discussed inside and nothing of the layout, only what was agreed in front of them and Phill's Vex rules (minus the healing line). Bypassing the wards is possible but not easy; they can make their own entrances once the causal ward drops. See the report.
 - **Phill's private preparations:**
   - The 2,048-thread chess analysis is running in the background (`EXP-ASC-0195`).
   - Hidden causal copies of his friends for restoration (they don't know).

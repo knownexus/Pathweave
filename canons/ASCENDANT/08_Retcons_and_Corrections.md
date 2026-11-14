@@ -584,3 +584,20 @@ Owner OOC rulings issued in play (the corrected version controls):
 - **Siege knowledge boundary (`-025` 0007):** the attackers "don't know anything we discussed in here, or the layout of the fortifications".
 - **Jake must not use "Umby"**; it is Phill and Umbra's private nickname (`-025` 0009).
 - **Uncorrected drift (for the owner):** Jake's Covenant lines labelled 🏹 (Art's icon) in `-007`–`-011`; leaks and conflicts in `reference/Chess_Siege_Continuity_Report.md`.
+
+## Rulings — ALT-SYNC-20261114-128 (owner, in chat, 2026-11-14: chess siege)
+- **Retcon:** Phill's Vex to Valdemar (`TX-ASC-20261114-025` 0012) did **not** say defenders can retreat for treatment and return. Healing, replenishment and redeployment on request are a strategic resource the defenders realised after they began preparing; the attackers don't know it. Runa and Siv's "They can return for healing? — Yes" exchange and the relayed temporary-recovery clarification are struck from the attackers' knowledge.
+- **The remaining Valhal attendees went with Runa** (`-014` 0006). None stayed to see the preparations.
+- **Isolation is not a broken promise:** strong defences aren't the same as impossible to bypass. If attackers can bypass the wards they can get in, and the isolation drops conditionally. Once the causal ward drops they can make their own entrances, though not easily.
+- **Mira** is a defender but **interior**: she can't go outside, and she defends if they get in. She is not part of the exterior roster.
+- **Reasonable turn length** runs on fair play; Umbra and Phill won't abuse it.
+- **Runa's crystals** land at the **entrance of the training hall**.
+- **Fatal-injury relocation** is part of the training floor's general safety rules. Caleb's "no one moved without asking" is about moving active combatants during the fight.
+- **The fewest-kills challenge supersedes** the first-notice kill policy.
+- **The start trigger** will be agreed once Valhal's army arrives.
+- **Attacker numbers:** Phill offered ten; when they let him have all his skills, he let them bring as many as they wanted.
+- **Defenders' plan:**
+  - They take positions and defend while viable, then move between them by secret passages.
+  - Caleb occasionally requests a redeployment teleport when viable.
+  - Defenders can request emergency evacuation if cornered or in trouble, and recall for healing and replenishment on request.
+  - **Caleb cannot force an evacuation, only advise.**

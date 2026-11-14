@@ -11,7 +11,7 @@
 - Parent fork: ROOT (legacy `MAIN`) at `CP-20261002-004 / SYNC-20261002-003`
 - Last checkpoint ID: `ALT-CP-20261114-053`
 - Last successful **complete** safe-canon sync ID: `ALT-SYNC-20261022-033`
-- Latest sync attempt: `ALT-SYNC-20261114-127` (`PARTIAL — "Automaton Targets Valdemar" export indexed; older provenance/coverage remain unresolved`)
+- Latest sync attempt: `ALT-SYNC-20261114-128` (`PARTIAL — owner chess-siege rulings; older provenance/coverage remain unresolved`)
 - Next checkpoint sequence: `054`
 - Pending/PARTIAL ASCENDANT checkpoints: `0` resumable. `ALT-CP-20261031-031` is **historical (not a resume point)** with open UNKNOWN-coverage provenance. **The only resume point is `ALT-CP-20261114-053` in `00_CURRENT_STATE.md`.**
 - Pending named coverage-repair items tracked here: `10`
@@ -109,3 +109,11 @@ Kept verbatim in `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-2026111
 ## ALT-SYNC-20261114-127 — "Automaton Targets Valdemar" export
 **Status:** PARTIAL (merged; older items remain). **Targets:** `00_CURRENT_STATE.md`, `03`, `04`, `05`, `08`, the Valdemar, Villy, Umbra, Caleb and Aeon current sheets, callbacks `226`–`236`, new `reference/Chess_Siege_Continuity_Report.md`, repo `reference/FIGHT_INDEX.md` (`FIGHT-ASC-0207`–`0213`) and `reference/EXPERIMENT_INDEX.md` (`EXP-ASC-0183`–`0195`) with their lists, and `transcripts/packages.yaml` (26 packages done). New checkpoint `ALT-CP-20261114-053`; next checkpoint sequence `054`.
 **Still open:** as `ALT-SYNC-20261111-110`, plus the sourdough-disclosure question and the chess-siege owner decisions (report §3–4). Semantic-index backlog: zero.
+
+## ALT-SYNC-20261114-128 — Chess-siege owner rulings
+**Status:** PARTIAL (merged; older items remain). **Source:** owner in chat, 2026-11-14, answering the siege report.
+- **Retcon:** the "defenders can retreat for treatment" line was never sent to Valdemar. Healing and redeployment is the defenders' secret.
+- **Rulings:** the remaining attendees went with Runa; the isolation is not a broken promise; Mira is the interior defender; turn length runs on fair play; crystals land at the training-hall entrance; fatal relocation is floor safety; fewest kills supersedes first-notice; the start trigger is agreed when the army arrives; ten became unlimited.
+- **Defenders' plan recorded:** positions and secret passages, Caleb's redeployment requests, evacuation and recall on request. Caleb can only advise.
+**Targets:** `00`, `05`, `08`, the siege report, callbacks `231` and `236`, `EXP-ASC-0194`, the Caleb sheet. Checkpoint `ALT-CP-20261114-053` retained; next checkpoint sequence `054`.
+**Still open:** respawn delay and locations, the emergency-stop holder, Mira bell-targeting, consent for the hidden causal copies, wording fixes ("fortress", "children").
