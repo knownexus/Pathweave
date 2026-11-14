@@ -4,16 +4,16 @@
 
 **Legacy naming note:** this canon was named `ALT` before 2026-10-10. Historical checkpoint/sync/coverage IDs retain their original prefixes.
 
-**Ledger rotation note (latest):** exact active ledger after `ALT-SYNC-20261113-120` archived **verbatim** at `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261113-120.md` (Git blob `830f331813f7830397532900d2d60c929d4e454c`). Previous rotation: `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261112-115.md` (Git blob `1ab79db076a67e267a7d0b77dc71d76526e42b0f`); older archives are linked there. The live file retains current metadata, PENDING/PARTIAL items, unresolved coverage, and the latest checkpoint and sync.
+**Ledger rotation note (latest):** exact active ledger after `ALT-SYNC-20261113-126` archived **verbatim** at `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261113-126.md` (Git blob `45102564202e3dab595d2ea9013970fa2a38b7f2`). Previous rotations: `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261113-120.md` (Git blob `830f331813f7830397532900d2d60c929d4e454c`) and `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261112-115.md` (Git blob `1ab79db076a67e267a7d0b77dc71d76526e42b0f`); older archives are linked there. The live file retains current metadata, PENDING/PARTIAL items, unresolved coverage, and the latest checkpoint and sync.
 
 ## Ledger Metadata
 - Branch ID: `ASCENDANT` (legacy ID: `ALT`)
 - Parent fork: ROOT (legacy `MAIN`) at `CP-20261002-004 / SYNC-20261002-003`
-- Last checkpoint ID: `ALT-CP-20261113-052`
+- Last checkpoint ID: `ALT-CP-20261114-053`
 - Last successful **complete** safe-canon sync ID: `ALT-SYNC-20261022-033`
-- Latest sync attempt: `ALT-SYNC-20261113-125` (`PARTIAL — Phill stat sheet consolidated; older provenance/coverage remain unresolved`)
-- Next checkpoint sequence: `053`
-- Pending/PARTIAL ASCENDANT checkpoints: `0` resumable. `ALT-CP-20261031-031` is **historical (not a resume point)** with open UNKNOWN-coverage provenance. **The only resume point is `ALT-CP-20261113-052` in `00_CURRENT_STATE.md`.**
+- Latest sync attempt: `ALT-SYNC-20261114-127` (`PARTIAL — "Automaton Targets Valdemar" export indexed; older provenance/coverage remain unresolved`)
+- Next checkpoint sequence: `054`
+- Pending/PARTIAL ASCENDANT checkpoints: `0` resumable. `ALT-CP-20261031-031` is **historical (not a resume point)** with open UNKNOWN-coverage provenance. **The only resume point is `ALT-CP-20261114-053` in `00_CURRENT_STATE.md`.**
 - Pending named coverage-repair items tracked here: `10`
 - Pending named coverage repairs: `ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVERAGE-REPAIR-20261007-002`, `ALT-COVERAGE-REPAIR-20261011-005`, `ALT-COVERAGE-REPAIR-20261018-010`, `ALT-COVERAGE-REPAIR-20261018-011`, `ALT-COVERAGE-REPAIR-20261018-012`, `ALT-COVERAGE-REPAIR-20261019-013`, `ALT-COVERAGE-REPAIR-20261019-014`, `ALT-COVERAGE-REPAIR-20261021-015`, `ALT-COVERAGE-REPAIR-20261022-016`.
 
@@ -94,58 +94,18 @@ The older pending coverage repairs `ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVE
 ## Rotated MERGED and safe-PARTIAL records (`ALT-SYNC-20261103-083` through `ALT-SYNC-20261112-119`)
 The exact bodies of `ALT-INDEX-20261112-020` through `ALT-SYNC-20261112-119` (CP050; callbacks 210–216; owner rulings on Umbra's ethics, Vex icons and Villy's names) are preserved verbatim in `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261113-120.md` (Git blob `830f331813f7830397532900d2d60c929d4e454c`). Earlier rotated records are in the archives it links. All were MERGED or PARTIAL with every safe fact merged.
 
-## ALT-INDEX-20261113-021 — CAP 118–120 and "Pathweave scene verification": the depot, Steve, the vault
-**Status:** MERGED by `ALT-SYNC-20261113-120`.
-**Source:** CAP 000118–000120 (`TX-ASC-20261112-033`–`-035`) and the owner export 2026-11-13T02:51Z (`TX-ASC-20261113-001`–`-010`, 164 msgs; callbacks 217–224).
-- **Overlap:** export 0003–0016 = CAP 118 0003–0016; export 0003–0018 = CAP 119 0003–0018 (CAP 119's 0004 is a regenerated wording); export 0019–0041 = CAP 120 0001–0023. New from export 0042.
-- [owner OOC] Steve must not hijack exercises (`-004` 0003). [connector] scene-context returned SCENE_UNRESOLVED (`-001` 0002).
-- [index] `EXP-ASC-0178`–`0181`; `FIGHT-ASC-0205`–`0206`. [open question] vault-match timing (`09`).
+## Rotated MERGED and safe-PARTIAL records (`ALT-INDEX-20261113-021` through `ALT-SYNC-20261113-126`)
+Kept verbatim in `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261113-126.md`. They cover CAP 118–120, the depot, Steve, the vault, the time trial and the robot (`ALT-CP-20261113-051`/`052`, both historical, not resume points), the resume-point hygiene passes `-122`–`-124`, the stat-sheet consolidation `-125` and the skills reference `-126`. Their still-open items are carried by `ALT-SYNC-20261114-127`.
 
-## ALT-CP-20261113-051 — Vault-extraction debrief; Umbra's reversed challenge
-**Status:** MERGED by `ALT-SYNC-20261113-120`. Endpoint: `TX-ASC-20261113-010` msg 0016.
+## ALT-INDEX-20261114-023 — CAP 121 and "Automaton Targets Valdemar": Bertram, the Valhal fights, the chess siege set-up
+**Status:** MERGED by `ALT-SYNC-20261114-127`.
+**Source:** CAP 000121 (`TX-ASC-20261113-012`, 17 msgs) and the owner export 2026-11-14T19:37Z (`TX-ASC-20261114-001`–`-025`, 522 msgs, 25 parts; callbacks 226–236). **Overlap:** CAP 121 0001–0017 = export 0001–0017 (same wording). The export continues from `TX-ASC-20261113-011` msg 0014.
+- [owner OOC] Power scaling and Valhal not meek (`-001` 0019; replayed). Authority is rare (`-001` 0073). Valdemar is human (`-003` 0015). Arrow concealment (`-009` 0003). Valdemar needn't always shout (`-014` 0005). Aven is Villy's daughter and Villy is 🐍 (`-018` 0021). Villy is not a trickster and Umbra is 🌙 (`-020` 0015). "Sweetums" was a joke (`-020` 0025). Adam's age (`-022` 0013). The attackers know nothing from inside (`-025` 0007). No "Umby" from Jake (`-025` 0009).
+- [index] `FIGHT-ASC-0207`–`0213`; `EXP-ASC-0183`–`0195`. [analysis] `reference/Chess_Siege_Continuity_Report.md`: owner decisions needed on siege conflicts and leaks.
 
-## ALT-SYNC-20261113-120 — CAP 118–120 and "Pathweave scene verification"
-**Status:** PARTIAL (all safe known facts merged; older items remain). **Targets:** `00_CURRENT_STATE.md`, `03`, `04`, `05`, `07b`, `08`, `09`, the facility record, `court_of_shadows/05_Phills_Role_at_the_Court.md`, the Umbra, Caleb, Valdemar and Phill current sheets, callbacks `217`–`224`, repo `reference/EXPERIMENT_INDEX.md` (`EXP-ASC-0178`–`0181`) and `reference/FIGHT_INDEX.md` (`FIGHT-ASC-0205`–`0206`) with their lists, and `transcripts/packages.yaml` (13 packages done). New checkpoint `ALT-CP-20261113-051`; next checkpoint sequence `052`.
-**Still open:** as `ALT-SYNC-20261111-110`, plus the sourdough-disclosure and vault-timing questions. Semantic-index backlog: zero.
+## ALT-CP-20261114-053 — Chess siege about to begin
+**Status:** MERGED by `ALT-SYNC-20261114-127`. Endpoint: `TX-ASC-20261114-025` msg 0014.
 
-## ALT-INDEX-20261113-022 — The sprint time trial; the robot
-**Status:** MERGED by `ALT-SYNC-20261113-121`.
-**Source:** `TX-ASC-20261113-011` (14 msgs; callback 225). Msgs 0001–0002 = `-010` 0015–0016 (exact); new from 0003.
-- [owner ruling] The vault match took 18 min 08 s.
-- [index] `EXP-ASC-0182`.
-
-## ALT-CP-20261113-052 — The robot in the training hall
-**Status:** MERGED by `ALT-SYNC-20261113-121`. Endpoint: `TX-ASC-20261113-011` msg 0014.
-
-## ALT-SYNC-20261113-121 — Time trial, robot, timing ruling
-**Status:** PARTIAL (merged; older items remain). **Targets:** `00_CURRENT_STATE.md`, `04`, `05`, `08`, `09`, the Valdemar current sheet, callbacks `224` (timing) and `225`, repo `reference/EXPERIMENT_INDEX.md` (`EXP-ASC-0182`) and `reference/FIGHT_INDEX.md` (`FIGHT-ASC-0206` timing) with their lists, and `transcripts/packages.yaml` (`TX-ASC-20261113-011` done). New checkpoint `ALT-CP-20261113-052`; next checkpoint sequence `053`.
-**Still open:** as `ALT-SYNC-20261111-110`, plus the sourdough-disclosure question.
-
-## ALT-SYNC-20261113-122 — Resume-point hygiene (no story change)
-**Status:** PARTIAL (maintenance merged; older items remain). **Source:** owner request in chat, 2026-11-13. The plugin's scene loader kept reporting a conflict in the saved resume location. Likely cause: the ledger still listed `ALT-CP-20261031-031` (Academy dorm common area) as a PENDING checkpoint alongside CP052.
-- `ALT-CP-20261031-031` reclassified **HISTORICAL — superseded for resumption**; its UNKNOWN-coverage provenance stays open. Metadata now shows `0` resumable pending checkpoints. The SYNC081/082 headings are marked historical. The Names table in `00` is marked reference-only.
-**Targets:** `11_LIVE_SESSION_LEDGER.md`, `00_CURRENT_STATE.md`. Checkpoint `ALT-CP-20261113-052` retained; next checkpoint sequence `053`.
-
-## ALT-SYNC-20261113-123 — Stale "current scene" statements marked historical (no story change)
-**Status:** PARTIAL (maintenance merged; older items remain). **Source:** owner report in chat (2026-11-13): the scene-loader warning persisted after `ALT-SYNC-20261113-122`. Several authority and mirror files still described long-past scenes as the "current scene", giving a loader rival resume locations: a Nevermore Level-100 inn side room (Villy, Minaga, Mira sheets and `01`), Miranda's place in Haven, the Nevermore lodging and City Floor 16 (`05`, Morenaga), the hydroponics lab (`05`, the facility record), Umbra's balcony (`04`), and Aeon research (the dedicated Phill sheet).
-- Each is now labelled **historical, not the current scene**, with its date or sync; no facts were changed. Stale "Minaga has no icon" lines in `01` and `07b` now point to 🎲.
-**Targets:** `01`, `04`, `05`, `07b`, the facility record, and the Phill (dedicated), Villy, Minaga, Miranda, Mira and Morenaga sheets. Checkpoint `ALT-CP-20261113-052` retained; next checkpoint sequence `053`.
-
-## ALT-SYNC-20261113-124 — Resume-location wording aligned (no story change)
-**Status:** PARTIAL (maintenance merged; older items remain). **Source:** owner report in chat (2026-11-13): the loader returned `SCENE_UNRESOLVED — Active Resume instruction location conflicts` after `-122`/`-123`. The error first appeared straight after `ALT-SYNC-20261112-113`, which changed the location wording: the Saved endpoint said "**Phill's facility training hall**" while the Resume instruction said "Phill's private facility, **training hall**". The last working format (`ALT-SYNC-20261111-112`) led both with the same place name ("Jake Thayne's lab…").
-- `00_CURRENT_STATE.md` now leads every location field with the same place: Saved endpoint "**the training hall** in Phill's private facility", Location "the training hall in Phill's private facility", and the Exact endpoint "(in the training hall)". **Keep this pattern in future checkpoints:** the same place name, first, in the Saved endpoint, the Resume Location and the Exact endpoint.
-**Targets:** `00_CURRENT_STATE.md`. Checkpoint `ALT-CP-20261113-052` retained; next checkpoint sequence `053`.
-
-## ALT-SYNC-20261113-125 — Phill stat sheet consolidated (no mechanical change)
-**Status:** PARTIAL (maintenance merged; older items remain). **Source:** owner request in chat (2026-11-13): fold the "currentization" entries into the current sections and move the rest to history.
-- `02_Phill_Stat_Sheet.md`:
-  - **New §1.14 Personal Authority:** the Nascent Personal Authority and causal-authority records, text unchanged; the title `07b` cites is kept.
-  - **New §1.15 current summary:** cognition 2,048 threads, Arthur, memory boundary, perception sharing and attack suppression, functional immortality, causal events and kill-cost checks, crystallised intent, shadow armour and skin, the [Odyssey Suit], [Assassin Trap], phase gloves, Sable, the Class and Profession options not taken.
-  - The stale "1,024 threads" line in §1.12 is marked superseded, and §1.13 has a short currency note.
-  - Section 2 is now a pointer.
-- **Moved verbatim** to `reference/Phill_Stat_Sheet_History.md`: the superseded attribute tables, the old §1.13 currentization text, and all former Section 2 addenda. A line-by-line check found nothing lost except the four lines deliberately rewritten.
-- The sheet goes from 118.7 KB to 93.7 KB. No value changed.
-**Targets:** `02_Phill_Stat_Sheet.md`, `reference/Phill_Stat_Sheet_History.md`. Checkpoint `ALT-CP-20261113-052` retained; next checkpoint sequence `053`.
-
-## ALT-SYNC-20261113-126 — Phill skills reference
-**Status:** PARTIAL; no story advancement. New `skill_sheets/Phill_Skills_Reference.md`: every current System skill (9 Transcendences, 22 class skills, 13 profession skills, 3 race skills, Bloodline, Shroud, Personal Authority) with description and limits, mirrored from `02_Phill_Stat_Sheet.md` Section 1; the stat sheet stays authoritative. Pointers added in the stat sheet (A7) and the skill-sheets index.
+## ALT-SYNC-20261114-127 — "Automaton Targets Valdemar" export
+**Status:** PARTIAL (merged; older items remain). **Targets:** `00_CURRENT_STATE.md`, `03`, `04`, `05`, `08`, the Valdemar, Villy, Umbra, Caleb and Aeon current sheets, callbacks `226`–`236`, new `reference/Chess_Siege_Continuity_Report.md`, repo `reference/FIGHT_INDEX.md` (`FIGHT-ASC-0207`–`0213`) and `reference/EXPERIMENT_INDEX.md` (`EXP-ASC-0183`–`0195`) with their lists, and `transcripts/packages.yaml` (26 packages done). New checkpoint `ALT-CP-20261114-053`; next checkpoint sequence `054`.
+**Still open:** as `ALT-SYNC-20261111-110`, plus the sourdough-disclosure question and the chess-siege owner decisions (report §3–4). Semantic-index backlog: zero.

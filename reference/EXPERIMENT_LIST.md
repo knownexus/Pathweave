@@ -188,5 +188,18 @@
 | EXP-ASC-0180 | In-simulation reward and assignment pop-ups | demonstration | done | Phill (operator); recipients Eirik, then Steve | TX-ASC-20261113-002 #0011 |
 | EXP-ASC-0181 | Taking over a security network from the inside, without Transcendent skills | technique | done | Phill | TX-ASC-20261113-006 #0005 |
 | EXP-ASC-0182 | Sprint time trial: the same infiltration route at full speed | time trial | done | Phill (Transcendent skills excluded; security reset to baseline, no saved profiles) | TX-ASC-20261113-011 #0007 |
+| EXP-ASC-0183 | Bertram: a security automaton summoned out of a simulation and given to Valdemar | creation | done | Phill (creator), Valdemar (keeper) | TX-ASC-20261114-001 #0003 |
+| EXP-ASC-0184 | Teaching intent: speed, force and mid-swing changes | teaching | done | Phill (teacher), the veteran Valhal instructor | TX-ASC-20261114-002 #0035 |
+| EXP-ASC-0185 | Cognitive ward and violence filter for a child's reading corner | ward | done; passed inspection | Phill (builder), Villy (tester), Saelira (approval), Aven (user) | TX-ASC-20261114-015 #0001 |
+| EXP-ASC-0186 | Colour-randomised chess with an illegal-move bell | game design | agreed | Phill, Umbra; Mira (bell) | TX-ASC-20261114-016 #0003 |
+| EXP-ASC-0187 | Covenant command network, extraction and restoration for the siege defenders | logistics | done; survived Umbra's stress test | Phill (operator), Caleb (hub), Jake, Artemis, Mira, Umbra (tester) | TX-ASC-20261114-016 #0009 |
+| EXP-ASC-0188 | Removing a shadow's shadow frequency | technique | done; reversed | Phill, Umbra (tester) | TX-ASC-20261114-017 #0011 |
+| EXP-ASC-0189 | Causal isolation of the chess lounge | ward | done | Phill (builder); Jake, Umbra and Villy (testers) | TX-ASC-20261114-017 #0017 |
+| EXP-ASC-0190 | Villy breaks the guest exception by impersonation; the Records patch | penetration test | done; exploit found and patched | Villy (attacker), Saelira (accomplice), Phill (defender), Umbra | TX-ASC-20261114-019 #0013 |
+| EXP-ASC-0191 | The siege facility: a ring of corridors, hunter nests and decoys around the lounge | facility design | built; layout by the defenders | Phill (builder), Jake and Artemis (layout), Umbra, Mira, Aven (ideas) | TX-ASC-20261114-021 #0009 |
+| EXP-ASC-0192 | Afternoon-tea access list: Aeon, Maja and Adam | access | done | Phill; Aeon, Maja, Adam | TX-ASC-20261114-022 #0005 |
+| EXP-ASC-0193 | Flowcharts for everyone | creation | done | Phill (author); Jake, Villy, Aeon, Umbra, Phill (subjects) | TX-ASC-20261114-024 #0009 |
+| EXP-ASC-0194 | Siege rules of engagement: fatal relocation, retirement and dropping the isolation | rules | agreed; sent to Valdemar | Phill, Caleb (commander), Umbra | TX-ASC-20261114-025 #0007 |
+| EXP-ASC-0195 | The 2,048-thread chess analysis | analysis | running | Phill, Umbra | TX-ASC-20261114-014 #0005 |
 
-182 entries.
+195 entries.

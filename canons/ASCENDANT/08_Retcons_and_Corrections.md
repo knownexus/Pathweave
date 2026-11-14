@@ -568,3 +568,19 @@ Portrayal corrections the owner issued in play; the corrected version is control
 
 ## Ruling — ALT-SYNC-20261113-121 (owner, in chat, 2026-11-13)
 - **The vault match took 18 minutes 8 seconds** (the System banner is correct). The 30-minute countdown readouts in the narration (for example "17:52 remaining" at the crossing) are not authoritative where they conflict. Phill's "back at my exit after around 8½ minutes" and the 06:28 time to the vault stay as stated.
+
+## Corrections — (ALT-SYNC-20261114-127; sources `TX-ASC-20261113-012` (CAP 000121) and `TX-ASC-20261114-001`–`-025` ("Automaton Targets Valdemar", 522 msgs), callbacks 226–236)
+Owner OOC rulings issued in play (the corrected version controls):
+- **Power scaling (`TX-ASC-20261114-001` 0019):** Phill is a fresh B-grade. He is dangerous for his skills, Bloodline and adaptability, but **not** physically near a mid-B-grade warrior, and not able to rival Valdemar's strength. **Valhal's warriors are not meek.** The reply was replayed.
+- **Authority (`-001` 0073):** true Authority is rare; Phill is an anomaly.
+- **Valdemar is human, famously so** (`-003` 0015). Check lore for his aura and response to damage (`-003` 0023).
+- **Arrow visibility (`-009` 0003):** [Unseen Hunter Beyond Notice] conceals Phill's projectiles; the attackers shouldn't have seen them.
+- **Valdemar needn't always shout** (`-014` 0005). Later Valhal scenes still drift into all-caps.
+- **Aven is Villy and Saelira's daughter, not Phill's; Villy's Vex emoji is 🐍** (`-018` 0021).
+- Characters must not see Phill's causal copies (`-016` 0021) or the content of his private Vex messages (`-019` 0001).
+- **Villy is the god of poison and alchemy, cunning and plotting, not a trickster god. Umbra's icon is the moon 🌙, not a fox; "stop giving people foxes"** (`-020` 0015).
+- **"Sweetums" was a one-off joke, not a nickname** (`-020` 0025).
+- **Adam Thayne's age** comes from Pathweave starting at the end of book 15: about 15–16, with no exact birthday (`-022` 0013–0014).
+- **Siege knowledge boundary (`-025` 0007):** the attackers "don't know anything we discussed in here, or the layout of the fortifications".
+- **Jake must not use "Umby"**; it is Phill and Umbra's private nickname (`-025` 0009).
+- **Uncorrected drift (for the owner):** Jake's Covenant lines labelled 🏹 (Art's icon) in `-007`–`-011`; leaks and conflicts in `reference/Chess_Siege_Continuity_Report.md`.

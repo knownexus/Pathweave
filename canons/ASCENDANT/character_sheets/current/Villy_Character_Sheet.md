@@ -112,3 +112,6 @@ Phill discarded the first generated Villy arrival; the corrected replay controls
 - **Saelira, Tonken (his father-in-law) and occasionally Phill:** **Vilas**.
 - **Aven:** Papa (or Father).
 - Narration may keep calling him Villy; this rule governs what characters call him in dialogue and Vex. Earlier transcript dialogue that breaks it (for example Valdemar calling him "Villy") stays as recorded, but don't repeat it.
+
+## 14 November — (ALT-SYNC-20261114-127; sources `TX-ASC-20261113-012` (CAP 000121) and `TX-ASC-20261114-001`–`-025` ("Automaton Targets Valdemar", 522 msgs), callbacks 226–236)
+- **God of poison and alchemy; cunning and plotting, not a trickster** (owner). Vex 🐍. He broke the lounge's guest exception by having Saelira and himself both approach as Saelira, out of Phill's sight, and credited Aven's question. Phill patched it with Records plus continuity. He watched the violence-filter test from Aven's corner. He met Aeon at tea; Aeon knows his family is alive and leaves the explaining to him.

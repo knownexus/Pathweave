@@ -1054,3 +1054,12 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 - **The automaton (LIVE):** summoned from the simulation, awaiting engagement authorisation and aimed at Valdemar. Valdemar asks to keep it and wants it in the training hall "to see who else it shoots in the arse". It has no name yet.
 - Umbra's reversed challenge, now specifically a genuinely difficult infiltration with **no administrative access**.
 - ~~Vault-match timing~~ resolved: 18 min 08 s.
+
+## Open — (ALT-SYNC-20261114-127; sources `TX-ASC-20261113-012` (CAP 000121) and `TX-ASC-20261114-001`–`-025` ("Automaton Targets Valdemar", 522 msgs), callbacks 226–236)
+- **The chess siege (LIVE, not started):** Phill (white) and Umbra (black) at the board in the lounge; Caleb commands Jake, Artemis and Mira; Valhal's army under Valdemar and Runa is mustering. **Owner decisions needed** before play: see `reference/Chess_Siege_Continuity_Report.md` §3–4 (the turn length, respawn delay and locations, Mira's roster status, where the crystals land, the remaining Valhal attendees, the isolation vs the "not impossible to interact with" promise).
+- **2,048-thread chess analysis** running (`EXP-ASC-0195`).
+- **Rematches:** the veteran instructor vs Phill's bow; Runa wants more. Eirik still wants Caleb.
+- **Villy:** may try the room again with Aeon's help. **Aven:** proud of her credited question.
+- **Six simulated civilians** kept in Phill's private buffer, memories intact.
+- **Phill's hidden causal copies of his friends** for restoration (they don't know).
+- Bertram is going to Valhal's training hall.
