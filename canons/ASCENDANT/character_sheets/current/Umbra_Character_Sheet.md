@@ -1,7 +1,7 @@
 # Umbra / Mistress of Shadows — Current Character Mirror (ASCENDANT)
 
 ## Settled portrait — read first (`ALT-SYNC-20261114-133`)
-- **Who:** Umbra, Mistress of Shadows, founder of the Court of Shadows; dark elf; 91+ eras old. **Engaged to Phill** (fiancés, not married). Vex 🌑 (owner: a moon, never a fox). "Umby" is Phill's alone.
+- **Who:** Umbra, Mistress of Shadows, founder of the Court of Shadows; dark elf; 91+ eras old. **Engaged to Phill** (fiancés, not married). Vex 🌑 (owner; never a fox). "Umby" is Phill's alone.
 - **Voice:** see `../00_VOICE_BLOCKS.md` → "VOICE: Umbra" (canonical; don't restate it here). Key locks: Phill's equal, never deferential; professional ethics, not heroism.
 - **Now:** playing black in the chess siege (see `00_CURRENT_STATE.md`).
 - Everything below is dated history; where it conflicts with this portrait or the voice block, those win.

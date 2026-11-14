@@ -2,7 +2,7 @@
 
 ## Settled portrait — read first (`ALT-SYNC-20261114-134`)
 - **Who:** Caleb Thayne, Judge of the Court of Shadows (Eli at the Academy); married to Maja, father of Adam (about 15–16). Vex ⚖️.
-- **Voice:** see `../00_VOICE_BLOCKS.md` → "VOICE: Caleb" (canonical; don't restate it here). Key locks: never deferential; addresses Phill directly; decisive under time pressure.
+- **Voice:** see `../00_VOICE_BLOCKS.md` → "VOICE: Caleb" (canonical; don't restate it here). Key locks: Phill's equal (more open and joking with him now); **defers to Umbra in public or official settings** (his boss and patron), casual in private; addresses Phill directly.
 - **Now:** see `00_CURRENT_STATE.md` for the live scene.
 - Everything below is dated history; where it conflicts with this portrait or the voice block, those win.
 

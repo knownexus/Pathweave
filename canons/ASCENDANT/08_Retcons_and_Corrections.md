@@ -608,3 +608,11 @@ Owner OOC rulings issued in play (the corrected version controls):
 - **Consent drift corrected (new `07a` §25):** the story kept taking consent too far, to the point where Phill couldn't act without everyone's approval. Autonomy and choice are central to his Path, but not every action needs permission. **Modifying** a possession or someone's state, or **accessing** private things like memories, needs consent. **Perceiving** someone, viewing causal connections and relationships, or holding a causal copy in his own mind does not; otherwise seeing an intruder sneak past would breach their consent. Use rational judgement.
 - **Not leaks:** Valdemar's "A FORTRESS!" is hyperbole he can reasonably assume from what he knows of Phill. "Not to endanger children" is a general rule, not about specific children.
 - **Mira's bell (`ALT-SYNC-20261114-129`, follow-up):** attackers may try to get Mira to ring the bell falsely. It's a legitimate, interesting strategy, but she doesn't have to agree; she rings only on her own judgement.
+
+## Rulings — ALT-SYNC-20261114-135 (owner, in chat, 2026-11-14: voice blocks)
+- **Umbra's Vex icon is 🌑.**
+- **Phill → Aeon:** "Beloved Patron" is half-sarcastic. Phill likes and respects Aeon as a friend but shows him no deference. He also calls him "Aeon", and occasionally "Clocky" to wind him up.
+- **Caleb → Umbra:** Umbra is his boss and patron, significantly above him. They're closer because of Phill's relationship with her and the brotherhood, so he is more casual in private or among friends. **Publicly, with Umbra in an official capacity, he shows deference.** His "never deferential" applies to Phill only.
+- **Caleb → Phill:** he has opened up, and is more joking and casual with Phill now.
+- **Art ↔ Phill:** an ongoing private roleplay/kink dynamic in which Art is deferential and submissive, without changing her overall personality.
+- **Voice-block scope:** scene-specific rulings (e.g. Caleb only advising evacuation in the siege) are not character traits and stay out of voice blocks.

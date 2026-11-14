@@ -2,7 +2,7 @@
 
 ## Settled portrait — read first (`ALT-SYNC-20261114-134`)
 - **Who:** Art (she/her), wood elf, formerly "Young Artemis"; her own person; Phill's partner; Academy cover Nessa (known only to Phill and Art). Vex 🏹.
-- **Voice:** see `../00_VOICE_BLOCKS.md` → "VOICE: Art" (canonical; don't restate it here). Key locks: never male; not a younger Artemis in voice.
+- **Voice:** see `../00_VOICE_BLOCKS.md` → "VOICE: Art" (canonical; don't restate it here). Key locks: never male; not a younger Artemis in voice; a private roleplay dynamic with Phill in which she is deferential and submissive, without changing her overall personality.
 - **Now:** see `00_CURRENT_STATE.md` for the live scene.
 - Everything below is dated history; where it conflicts with this portrait or the voice block, those win.
 
