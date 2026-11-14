@@ -123,4 +123,4 @@ Kept verbatim in `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-2026111
 - **Siege rulings:** respawn 10 s at the training-hall entrance; anyone can call an emergency stop. The causal copies need no consent, and Umbra knows how the healing works. "Fortress" and "children" are not leaks.
 - **New `07a` §25:** consent is proportionate. Modifying or accessing private things needs it; perceiving, reading causal connections and holding causal copies do not.
 **Targets:** `07a`, `00`, `05`, `08`, the siege report. Checkpoint `ALT-CP-20261114-053` retained; next checkpoint sequence `054`.
-**Still open:** Mira bell-targeting (siege).
+Follow-up: attackers may try to get Mira to ring falsely; she decides for herself. **Still open:** no siege decisions.
