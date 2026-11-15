@@ -3,16 +3,16 @@
 schema: pathweave-live-capture-manifest/v2
 canon: ASCENDANT
 capture_root: canons/ASCENDANT/transcripts/live/captures
-next_sequence: 126
-total_captures: 89
-total_messages: 1477
+next_sequence: 127
+total_captures: 90
+total_messages: 1479
 last_capture:
-  id: CAP-ASC-20261115-000125
-  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261115-000125.md
-  sha256: 73ebfd34b0d77bd6ecfbbd30680a85601b141ba87015c361d6b6e032eeb71fcc
-  message_count: 23
-  overlap_with_previous: 0
+  id: CAP-ASC-20261115-000126
+  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261115-000126.md
+  sha256: 751f6520a86fae26308e67579c7d18d13d34d1ccd4c4015a43ab2bd62e6bbf6b
+  message_count: 25
+  overlap_with_previous: 23
 last_message:
   role: USER
-  starts: "*i coil around her hand and arm*"
-  ends: "*i coil around her hand and arm*"
+  starts: "*i flick my tongue at her* I'm clearly better at being a snake than villy"
+  ends: "*i flick my tongue at her* I'm clearly better at being a snake than villy"
