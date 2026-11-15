@@ -27,7 +27,7 @@ All 1 Nov B-grade facts (Human (B) 350, Adaptive/Curious Spirit of Man, [Evoluti
 - Jake Thayne's Academy seal was removed by Phill with Jake's approval when he put on the Aegis. Jake means to re-seal his combat experience before they go back, then take it off again for his fight with Phill.
 - The Aegis AI is **Horizon** (named by Jake, 2 November). The Aegis is the suit; Horizon is the AI.
 
-## Resume instruction — `TX-ASC-20261115-009` msg 0002 (owner-promoted scene continuation)
+## Previous chess-lounge setup (historical context, superseded where newer owner-promoted event changes it)
 
 **Location:** the chess lounge in Phill's private facility (300:1), built around the chess table in the training hall. **After the siege Phill dissolved the rest of the facility, leaving only the chess lounge and the training hall** (`TX-ASC-20261115-003` 0046–0047). The family wards are lowered and the ordinary security wards remain. Inside the lounge are a fireplace, books, a tea table, Aven's filtered reading corner, a "home please" room, and a shadow portal to Caleb's street in Skyggen. Private: real names.
 
@@ -63,4 +63,14 @@ All 1 Nov B-grade facts (Human (B) 350, Adaptive/Curious Spirit of Man, [Evoluti
   - The `07a` §17–24 anti-drift rules apply.
 - Unchanged: the Court wager (deadline the wedding), Aven's apprenticeship, and Mira knowing Saelira and Aven only as Villy's family.
 
-**CURRENT endpoint — `TX-ASC-20261115-009` msg 0002, owner-promoted scene:** On the chess-lounge sofa, Phill and Umbra are affectionate after the private, consent-bounded shadow-model and personal conversation, followed by the stabilised Bloodline response. Phill accepts the imaginary assassin's kill **and** paperwork; Umbra laughs, "Deal. No take-backs." Continue immediately after that line, with Phill in control of his next act. Confidential disclosures remain private; `[Precognative Analysis]` was not queried and Umbra did not consent to a future-choice query. Source `reference/2026-11-15_Shadow_Model_Trust_And_Fiancee_Promotion.md`; earlier exact dialogue still `GAP-NONCANON-20261115-001`.
+## Resume instruction — owner-promoted ending `TX-ASC-20261115-009` msg 0002
+
+**Exact endpoint:** `TX-ASC-20261115-009` msg 0002, the chess lounge in Phill's private facility (300:1), immediately after Umbra's last in-character response, "Deal. No take-backs." This final assistant message includes later OOC text that is not in-story. The earlier exact sandbox sequence is only partially captured (`GAP-NONCANON-20261115-001`); owner explicitly canonized the whole event in `ALT-CANON-20261115-139`.
+
+**Location:** chess lounge sofa; separate training hall still present. **Present:** Phill, Umbra, and the other family members from the previous lounge state. Valdemar remains on training-hall mats with the twelve shadows. Shadow Villy and original Shadow Umbra model remain constructs, not independent people. The model is now isolated from Phill's cognitive access except narrow permitted functions; private contributor permissions remain scoped.
+
+**Most recent events:** Phill and Umbra privately compared their subjective understanding through the consent-gated model, then Umbra was shown Phill's voluntary one-way memories of an abrupt past breakup and heard his concern about repeating it. Phill described but **did not use** relationship-future `[Precognative Analysis]`; Umbra **did not consent** to prediction of her future personal choices. Phill's Bloodline reacted to severe emotional distress with an untested identity-continuity adaptation, no System progression; the two embraced, expressed love and exchanged affectionate, confidential jokes.
+
+**Final in-character beat:** Phill accepted both the purely hypothetical assassin's kill and its paperwork in playful banter; Umbra laughed and said "Deal. No take-backs." **No actual job or kill target.** Their affection and autonomy remain intact. The exact prior live scene background is retained in the preceding section; `reference/2026-11-15_Shadow_Model_Trust_And_Fiancee_Promotion.md` governs imported event details.
+
+**Next turn:** Phill decides his next meaningful action or speech. No recap, no rewinding to `TX-ASC-20261115-006`, no new oath, and no disclosure of private material to anyone else.
