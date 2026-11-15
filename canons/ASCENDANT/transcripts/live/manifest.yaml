@@ -3,16 +3,16 @@
 schema: pathweave-live-capture-manifest/v2
 canon: ASCENDANT
 capture_root: canons/ASCENDANT/transcripts/live/captures
-next_sequence: 135
-total_captures: 98
-total_messages: 1610
+next_sequence: 136
+total_captures: 99
+total_messages: 1625
 last_capture:
-  id: CAP-ASC-20261115-000134
-  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261115-000134.md
-  sha256: 447dca1b3416bd2220380448ecfca8f7d271e5d2e66247edee2523b9a4477a56
-  message_count: 18
+  id: CAP-ASC-20261115-000135
+  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261115-000135.md
+  sha256: dce0a16246e51d707c01c270766a98741e66e0cb2912a50d1db8a5031ae2824f
+  message_count: 15
   overlap_with_previous: 0
 last_message:
   role: USER
-  starts: "*I laugh* You should take him up on that offer, he's an excellent craftsman. I've seen some of his work ((re-ground on vale and Phills relationship and knowledg"
-  ends: " on that offer, he's an excellent craftsman. I've seen some of his work ((re-ground on vale and Phills relationship and knowledge of each other's skills level))"
+  starts: "Not especially The same amount of drain as full body phasing normally causes, no change due to full submersion And no lag or instability that I could detect, an"
+  ends: "trainee. I'm generally seen as \"acceptable but not proficient\" by my combat instructors. So I'm crediting the suit and prep time with more than I would normally"
