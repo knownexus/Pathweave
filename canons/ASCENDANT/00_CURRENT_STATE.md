@@ -73,4 +73,4 @@ All 1 Nov B-grade facts (Human (B) 350, Adaptive/Curious Spirit of Man, [Evoluti
 
 **Final in-character beat:** Phill accepted both the purely hypothetical assassin's kill and its paperwork in playful banter; Umbra laughed and said "Deal. No take-backs." **No actual job or kill target.** Their affection and autonomy remain intact. The exact prior live scene background is retained in the preceding section; `reference/2026-11-15_Shadow_Model_Trust_And_Fiancee_Promotion.md` governs imported event details.
 
-**Next turn:** Phill decides his next meaningful action or speech. No recap, no rewinding to `TX-ASC-20261115-006`, no new oath, and no disclosure of private material to anyone else.
+**Next turn:** Phill decides his next meaningful action or speech. No recap, no returning to the earlier model experiment as the current beat, no new oath, and no disclosure of private material to anyone else.
