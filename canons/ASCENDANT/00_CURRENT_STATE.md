@@ -65,7 +65,6 @@ All 1 Nov B-grade facts (Human (B) 350, Adaptive/Curious Spirit of Man, [Evoluti
 
 ## Resume instruction — owner-promoted ending `TX-ASC-20261115-009` msg 0002
 
-**Exact endpoint:** `TX-ASC-20261115-009` msg 0002 (in the chess lounge in Phill's private facility), immediately after Umbra's last in-character response, "Deal. No take-backs." This final assistant message includes later OOC text that is not in-story. The earlier exact sandbox sequence is only partially captured (`GAP-NONCANON-20261115-001`); owner explicitly canonized the whole event in `ALT-CANON-20261115-139`.
 
 **Location:** the chess lounge in Phill's private facility (300:1), at the sofa; separate training hall still present. **Present:** Phill, Umbra, and the other family members from the previous lounge state. Valdemar remains on training-hall mats with the twelve shadows. Shadow Villy and original Shadow Umbra model remain constructs, not independent people. The model is now isolated from Phill's cognitive access except narrow permitted functions; private contributor permissions remain scoped.
 
@@ -74,3 +73,5 @@ All 1 Nov B-grade facts (Human (B) 350, Adaptive/Curious Spirit of Man, [Evoluti
 **Final in-character beat:** Phill accepted both the purely hypothetical assassin's kill and its paperwork in playful banter; Umbra laughed and said "Deal. No take-backs." **No actual job or kill target.** Their affection and autonomy remain intact. The exact prior live scene background is retained in the preceding section; `reference/2026-11-15_Shadow_Model_Trust_And_Fiancee_Promotion.md` governs imported event details.
 
 **Next turn:** Phill decides his next meaningful action or speech. No recap, no returning to the earlier model experiment as the current beat, no new oath, and no disclosure of private material to anyone else.
+
+**Exact endpoint** `TX-ASC-20261115-009` msg 0002 (in the chess lounge): immediately after Umbra's last in-character response, "Deal. No take-backs." This final assistant message includes later OOC text that is not in-story. The earlier exact sandbox sequence is only partially captured (`GAP-NONCANON-20261115-001`); owner explicitly canonized the whole event in `ALT-CANON-20261115-139`.
