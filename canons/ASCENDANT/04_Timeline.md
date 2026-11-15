@@ -1913,3 +1913,10 @@ Continuing from CP039 (sources: `TX-ASC-20261108-001`–`-006` (owner export, 55
 - **The ankle goblin** (`FIGHT-ASC-0215`, `EXP-ASC-0198`), then **twelve untouchable shadows** for Valdemar (`FIGHT-ASC-0216`). Phill dissolves the facility except the chess lounge and training hall.
 - Phill reads *Skulduggery Pleasant* while practising through the shadows. He gives Umbra a copy. Varied styles; Shadow Valdemar.
 - **Phill's models** (`EXP-ASC-0199`): original and adapted. Shadow Villy is tested by Aven and Jake; Shadow Umbra is asked about the engagement (`ALT-CP-20261115-054`).
+
+## 15 November — explicit full-sequence noncanon promotion (ALT-CANON-20261115-139)
+- Continuation in the chess lounge from Shadow Umbra's model-control concern. Phill and Umbra test voluntary private model interfaces; authorized conclusions only, no unsolicited raw disclosure.
+- Phill shares memories with real Umbra of an old years-long loving friendship/relationship ended suddenly after his then-partner's ~30-minute parental discussion. He explains his fear of similar sudden loss even amid trust and happiness.
+- Phill discloses the potentially consoling but ethically fraught use of `[Precognative Analysis]` to determine whether he and Umbra remain together in 10/100/1,000 years. **No such query**; she **has not consented**, though willing to consider it. He recalls almost yielding to Arthur after the former breakup, not a current intention.
+- While held and crying, his Bloodline pulses and begins a bounded, untested identity-continuity resilience adaptation; no emotional suppression or System progression.
+- They reaffirm love, enjoy confidential fiancée-only squeak and mock complaints-department games, and end by joking that Phill gets both an imaginary assassin's kill and the paperwork. Umbra: `Deal. No take-backs.` Same lounge, no actual target. Source: `reference/2026-11-15_Shadow_Model_Trust_And_Fiancee_Promotion.md`, owner-retcon; literal provenance gap `GAP-NONCANON-20261115-001`.

@@ -2,13 +2,14 @@
 
 **BRANCH GUARD:** ASCENDANT persistent canon only. Never use this state to update ROOT.
 
-**Current checkpoint:** ALT-CP-20261115-054 — after the chess siege: twelve shadows train Valdemar; Phill meets his models of Villy and Umbra
+**Current checkpoint:** ALT-CP-20261115-055 — owner-authorized full noncanon continuation promoted to ASCENDANT
 **Latest sync attempt:** `ALT-SYNC-20261115-138` — PARTIAL (owner exports "Pathweave Status Update" 03:33Z and 03:38Z, `TX-ASC-20261115-001`–`-006`, indexed; older coverage/provenance remain PENDING).
 **Last complete safe-canon sync:** `ALT-SYNC-20261022-033`  
-**Saved endpoint:** `TX-ASC-20261115-006` msg 0002, **the chess lounge** in Phill's private facility (300:1). The rest of the facility is dissolved; only the lounge and the training hall remain. Phill won the siege game (39. d7#) and the defence held. Valdemar is on the training-hall mats fighting twelve untouchable shadows in varied styles, among them Shadow Valdemar. In the lounge Shadow Umbra (Phill's original model of Umbra) has just pointed out that his supplied understanding spoils the test, and Umbra says: "Darling, I think your model has just identified a flaw in your experimental controls." The next turn is Phill's.
-**Scene status:** paused at the latest indexed evidence. New checkpoint `ALT-CP-20261115-054` at the endpoint. **The siege is over (`FIGHT-ASC-0214`).**
+**Saved endpoint:** **ALT-CP-20261115-055, full owner-canonized chess-lounge continuation** (prior exact indexed base `TX-ASC-20261115-006` msg 0002; imported sandbox does not have a complete verified literal transcript, `GAP-NONCANON-20261115-001`). Phill and Umbra have privately discussed the earlier abrupt breakup, the ethics of an unused future-relationship prediction, and a limited Bloodline adaptation during grief, and now hold each other affectionately. Latest exchange: Phill gleefully accepts both hypothetical assassination kill and paperwork; Umbra laughs: `Deal. No take-backs.` **Next turn belongs to Phill.**
+**Scene status:** paused at the explicit owner-promoted canon event `ALT-CP-20261115-055` / `ALT-CANON-20261115-139`, not the older `TX-ASC-20261115-006` endpoint. Siege complete (`FIGHT-ASC-0214`); no actual assassination ordered.
 **Transcript source:** owner exports "Pathweave Status Update" (2026-11-15T03:33Z, 194 msgs) `TX-ASC-20261115-001`–`-005`, plus the 2-msg follow-up (03:38Z) `-006` (callbacks 237–241). **Export losses:** `-002` 0010–0012 (moves 30–32, the officer barrage) and the reply to `-004` 0020. Earlier: "Automaton Targets Valdemar" `TX-ASC-20261114-001`–`-025` (callbacks 226–236). **Aven is a girl (she/her, 10), Villy and Saelira's daughter.**
-**Rotation note:** the exact state before this rotation (including the superseded CP034 endpoint section, removed here so it can't be mistaken for a resume point) is in `state_archive/00_CURRENT_STATE_THROUGH_ALT-CP-20261113-051.md` (Git blob `afdf45c02ebb7c612de0c75049bccab9f989df51`); the CP033 state is in `state_archive/00_CURRENT_STATE_THROUGH_ALT-CP-20261102-033.md`. **The only resume point is the Resume instruction below.**
+**Rotation note:****Import provenance:** `reference/2026-11-15_Shadow_Model_Trust_And_Fiancee_Promotion.md` is the detailed owner-authorized event narrative; exact earlier sandbox wording has `GAP-NONCANON-20261115-001` and must not be quoted as recovered transcript. No future relationship prediction was made; Umbra has not granted consent; the emotional adaptation has no System/stat award; private information does not leak to the room.
+**Earlier rotation note:** the exact state before this rotation (including the superseded CP034 endpoint section, removed here so it can't be mistaken for a resume point) is in `state_archive/00_CURRENT_STATE_THROUGH_ALT-CP-20261113-051.md` (Git blob `afdf45c02ebb7c612de0c75049bccab9f989df51`); the CP033 state is in `state_archive/00_CURRENT_STATE_THROUGH_ALT-CP-20261102-033.md`. **The only resume point is the Resume instruction below.**
 
 ## Names and background (on demand)
 
@@ -26,7 +27,7 @@ All 1 Nov B-grade facts (Human (B) 350, Adaptive/Curious Spirit of Man, [Evoluti
 - Jake Thayne's Academy seal was removed by Phill with Jake's approval when he put on the Aegis. Jake means to re-seal his combat experience before they go back, then take it off again for his fight with Phill.
 - The Aegis AI is **Horizon** (named by Jake, 2 November). The Aegis is the suit; Horizon is the AI.
 
-## Resume instruction — ALT-SYNC-20261115-138
+## Resume instruction — ALT-CANON-20261115-139 (older scene background preserved below)
 
 **Location:** the chess lounge in Phill's private facility (300:1), built around the chess table in the training hall. **After the siege Phill dissolved the rest of the facility, leaving only the chess lounge and the training hall** (`TX-ASC-20261115-003` 0046–0047). The family wards are lowered and the ordinary security wards remain. Inside the lounge are a fireplace, books, a tea table, Aven's filtered reading corner, a "home please" room, and a shadow portal to Caleb's street in Skyggen. Private: real names.
 
@@ -62,4 +63,4 @@ All 1 Nov B-grade facts (Human (B) 350, Adaptive/Curious Spirit of Man, [Evoluti
   - The `07a` §17–24 anti-drift rules apply.
 - Unchanged: the Court wager (deadline the wedding), Aven's apprenticeship, and Mira knowing Saelira and Aven only as Villy's family.
 
-**Exact endpoint** `TX-ASC-20261115-006` msg 0002 (in the chess lounge): Phill explains why he asked the engagement question ("it touches on a lot of areas where misinterpreting information would be easy"). Shadow Umbra lists the ways it could have misread her, and that his supplied understanding means "this is no longer a clean test of the original model's independent conclusions". Umbra: "Darling, I think your model has just identified a flaw in your experimental controls… And I suspect you'd rather enjoy that." The next turn is Phill's. No recap or advancement until RP resumes.
+**CURRENT endpoint — ALT-CP-20261115-055:** On the chess-lounge sofa Phill has been comforting and playfully bantering with Umbra after their deeply private talk. Phill: `I get the kill AND the paperwork? Deal! No take backs`. Umbra laughs: `Deal. No take-backs.` This is a joke, with no real target/job. **Next reply starts after this moment, led by Phill; do not replay the former `TX-ASC-20261115-006` endpoint.** Privacy, model boundaries, unanswered precognition and untested Bloodline limits as in `reference/2026-11-15_Shadow_Model_Trust_And_Fiancee_Promotion.md`.

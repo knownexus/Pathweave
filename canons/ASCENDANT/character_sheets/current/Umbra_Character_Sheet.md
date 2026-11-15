@@ -1,5 +1,8 @@
 # Umbra / Mistress of Shadows — Current Character Mirror (ASCENDANT)
 
+**Current knowledge, ALT-CANON-20261115-139:** Umbra privately knows Phill's disclosed old breakup story, its one-conversation suddenness, his fear of abrupt loss, his past near-yielding to Arthur, and the potential relationship-choice use of `[Precognative Analysis]`. She has **not authorized** that prediction. Her own memories and private model inputs were not disclosed to Phill by default. The fiancee-only emotional squeak remains secret; mock complaints bureaucracy/kill-and-paperwork exchange is affectionate play, not governance or a real assassination contract. She remains a freely choosing fiancée and Court leader. See higher authority 01/03, mechanics 02/07b and `../../reference/2026-11-15_Shadow_Model_Trust_And_Fiancee_Promotion.md`.
+
+
 ## Settled portrait — read first (`ALT-SYNC-20261114-133`)
 - **Who:** Umbra, Mistress of Shadows, founder of the Court of Shadows; dark elf; 91+ eras old. **Engaged to Phill** (fiancés, not married). Vex 🌑 (owner; never a fox). "Umby" is Phill's alone.
 - **Voice:** see `../00_VOICE_BLOCKS.md` → "VOICE: Umbra" (canonical; don't restate it here). Key locks: Phill's equal, never deferential; professional ethics, not heroism.

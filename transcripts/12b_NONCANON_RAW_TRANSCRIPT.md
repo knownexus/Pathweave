@@ -23,3 +23,15 @@ Routing:
 Write cadence: append each completed visible exchange as soon as it completes and verify by readback. If an append cannot be verified, say so OOC and preserve the unflushed exact turns until repair.
 
 \<\<NONCANON\_RAW\_TRANSCRIPT\_APPEND\_ANCHOR\>\>  
+
+## 15 November 2026 — owner-authorized canonization; incomplete sandbox transcript
+
+<<GAP-NONCANON-20261115-001>>
+
+The complete literal transcript from entry into `/noncanon` through the latest chess-lounge fiancée conversation was not verifiably available during promotion. Some earlier dialogue exists only in a chat summary. Do **not** replace missing exact turns with inferred dialogue. The owner has explicitly promoted the *narrative events* into ASCENDANT; the detailed, nonverbatim canon record is `canons/ASCENDANT/reference/2026-11-15_Shadow_Model_Trust_And_Fiancee_Promotion.md`. Literal recovery requires an original complete chat export.
+
+### USER — exact owner instruction
+
+((Promote the entire sequence as one continuous canon event))
+
+<<END-GAP-NONCANON-20261115-001>>

@@ -1072,3 +1072,10 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 - **Rematches:** Umbra wants a chess rematch (and "to make Steve's life considerably shorter"). Caleb wants warning before Phill dismantles a command structure next time.
 - **Reading *Skulduggery Pleasant*:** Umbra will name the inspiration for Phill's armour herself (Lord Vile; she doesn't know). No spoilers.
 - **Armour images:** the owner shared images of the bulky and agile armour versions in ChatGPT (`-004` 0023–0024). They aren't in the export; store them if re-uploaded.
+
+## Open after ALT-CANON-20261115-139 — promoted chess-lounge scene
+- **Future-relationship precognition:** Phill has **not** queried the future of his engagement. Umbra may consider consent after further discussion but has not granted it. No outcome of a 10/100/1,000-year inquiry is established.
+- **Bloodline:** self-continuity adaptation is newly observable but untested in scope, duration, failure modes or repeatability. No award/stat change.
+- **Shadow model:** personal input and model inference remain privacy-scoped and withdrawable; whether to rerun the independent model test remains open; Umbra still intends to fight pure/patched/original versions after reading.
+- **Ongoing lounge:** Phill and Umbra are embracing and joking privately; other characters do not automatically know the earlier breakup details, Arthur disclosure or fiancée-only squeak. No real assassination job. Valdemar's training and *Skulduggery Pleasant* remain open.
+- **Provenance:** resolve `GAP-NONCANON-20261115-001` from an original chat export if exact words must be cited; do not manufacture missing dialogue. Details: `reference/2026-11-15_Shadow_Model_Trust_And_Fiancee_Promotion.md`.

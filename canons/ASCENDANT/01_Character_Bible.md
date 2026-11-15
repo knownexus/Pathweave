@@ -1,5 +1,10 @@
 **BRANCH GUARD: ASCENDANT persistent canon only. Never use this file to update ROOT.**
 
+## Latest currentization — ALT-CANON-20261115-139 (15 November, owner-approved canonization)
+
+In the chess lounge Phill and Umbra continue the private Shadow Umbra interpretation experiment through revocable, scoped interfaces. Phill then voluntarily shows **real Umbra** memories of an old late-twenties relationship: after years of friendship, love, open communication and plans for marriage/home/pets, his partner decided after a single ~30-minute conversation with her parents that their comfortable life impeded her growth, broke up without discussion and left the next day while still professing love. Phill confesses recurring fear that even his happy engagement could end abruptly, and explains he **has not used** `[Precognative Analysis]` to inspect whether he and Umbra will be together after 10/100/1,000 years, out of concern for her freedom. Umbra learned the ability's wider operation but **did not grant permission** for such a query; she remains independently willing to consider it. Phill reveals that the old separation nearly led him to yield control to Arthur **then**, without stating a present intention. His Bloodline exhibits an untested self-continuity strengthening through intense grief, **without deleting his feelings or granting new System progression** (File 02). Phill and Umbra reaffirm chosen love, embrace, and joke with confidential fiancée-only squeak, biased complaints department, kisses and an imaginary assassination paperwork deal. They remain **engaged, not married**, with Umbra's full agency and Court identity intact. Private revelations remain private to them, not automatic knowledge of the models or wider room. Current endpoint: her `Deal. No take-backs.` following Phill's enthusiastic acceptance of both the hypothetical kill and its paperwork. Details: `reference/2026-11-15_Shadow_Model_Trust_And_Fiancee_Promotion.md`; transcript gap `GAP-NONCANON-20261115-001`.
+
+
 # Character Bible
 
 ## Primal Hunter deep time, divine manifestations and quartermaster portrayal — owner correction, 5 November 2026

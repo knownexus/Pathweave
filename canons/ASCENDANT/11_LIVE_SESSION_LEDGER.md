@@ -9,11 +9,11 @@
 ## Ledger Metadata
 - Branch ID: `ASCENDANT` (legacy ID: `ALT`)
 - Parent fork: ROOT (legacy `MAIN`) at `CP-20261002-004 / SYNC-20261002-003`
-- Last checkpoint ID: `ALT-CP-20261115-054`
+- Last checkpoint ID: `ALT-CP-20261115-055` (explicit full-scene canon import)
 - Last successful **complete** safe-canon sync ID: `ALT-SYNC-20261022-033`
 - Latest sync attempt: `ALT-SYNC-20261115-138` (`PARTIAL — "Pathweave Status Update" exports indexed; older provenance/coverage remain unresolved`)
-- Next checkpoint sequence: `055`
-- Pending/PARTIAL ASCENDANT checkpoints: `0` resumable. `ALT-CP-20261031-031` is **historical (not a resume point)** with open UNKNOWN-coverage provenance. **The only resume point is `ALT-CP-20261115-054` in `00_CURRENT_STATE.md`.**
+- Next checkpoint sequence: `056`
+- Pending/PARTIAL ASCENDANT checkpoints: `0` story deltas still awaiting promotion; earlier partial provenance remains open. **Only resume point: `ALT-CP-20261115-055` in `00_CURRENT_STATE.md`.** Literal sandbox gap `GAP-NONCANON-20261115-001` remains unresolved.
 - Pending named coverage-repair items tracked here: `10`
 - Pending named coverage repairs: `ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVERAGE-REPAIR-20261007-002`, `ALT-COVERAGE-REPAIR-20261011-005`, `ALT-COVERAGE-REPAIR-20261018-010`, `ALT-COVERAGE-REPAIR-20261018-011`, `ALT-COVERAGE-REPAIR-20261018-012`, `ALT-COVERAGE-REPAIR-20261019-013`, `ALT-COVERAGE-REPAIR-20261019-014`, `ALT-COVERAGE-REPAIR-20261021-015`, `ALT-COVERAGE-REPAIR-20261022-016`.
 
@@ -174,3 +174,9 @@ Checkpoints `ALT-CP-20261113-051` and `-052` are historical, not resume points. 
 New checkpoint `ALT-CP-20261115-054`; next checkpoint sequence `055`.
 **Still open:** as `ALT-SYNC-20261114-127`, plus Umbra's spar against her models, Valdemar's ongoing training, and storing the armour images if they're re-uploaded. Semantic-index backlog: zero.
 
+
+## ALT-CP-20261115-055 / ALT-CANON-20261115-139 — owner-authorized complete noncanon scene import
+**Status:** **PROMOTED** by explicit owner instruction `((Promote the entire sequence as one continuous canon event))`. The previous `TX-ASC-20261115-006` msg 0002 endpoint is historical. New saved endpoint: Umbra's joking `Deal. No take-backs` after Phill wants both an imaginary kill and its paperwork in the same lounge; no additional story turn played.
+**Canon facts:** scoped private Shadow Umbra comparison; voluntary one-way memory share to real Umbra of sudden historical breakup after ~30 minutes' parent conversation, with years of loving partnership and future plans; fear of losing love unexpectedly; ethical possibility of looking 10/100/1,000 years forward with `[Precognative Analysis]`, **not executed**, Umbra **not consenting yet**; near-surrender to Arthur in the past, **not a current intent**; evolved Bloodline's bounded untested reinforcement of sense-of-self under severe distress, **no System award/stats**; affectionate mutual choice, private squeak, fictitious fiancée complaints department and joking kill/paperwork division. Exact personally disclosed material remains private to Phill/Umbra; model and bystanders gain nothing automatically.
+**Updated targets:** `00_CURRENT_STATE.md`, `01_Character_Bible.md`, `02_Phill_Stat_Sheet.md`, `03_Relationship_Map.md`, `04_Timeline.md`, `05_Open_Threads_and_Unfinished_Business.md`, `07b_Mechanics_Reference.md`, `character_sheets/current/Umbra_Character_Sheet.md`, `reference/2026-11-15_Shadow_Model_Trust_And_Fiancee_Promotion.md`, and shared noncanon archive gap marker.
+**Unresolved source gap:** `GAP-NONCANON-20261115-001`: the full literal sandbox export is missing. This promotion is an owner-approved **canon event record, not word-for-word transcript recovery**. Pre-existing PENDING maintenance/coverage entries are unchanged.
