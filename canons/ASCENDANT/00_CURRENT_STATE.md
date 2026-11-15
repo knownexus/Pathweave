@@ -66,7 +66,9 @@ All 1 Nov B-grade facts (Human (B) 350, Adaptive/Curious Spirit of Man, [Evoluti
 ## Resume instruction — owner-promoted ending `TX-ASC-20261115-009` msg 0002
 
 
-**Location:** the chess lounge in Phill's private facility (300:1), at the sofa; separate training hall still present. **Present:** Phill, Umbra, and the other family members from the previous lounge state. Valdemar remains on training-hall mats with the twelve shadows. Shadow Villy and original Shadow Umbra model remain constructs, not independent people. The model is now isolated from Phill's cognitive access except narrow permitted functions; private contributor permissions remain scoped.
+**Location:** the chess lounge in Phill's private facility (300:1), at the sofa; separate training hall still present. **Present:** Phill, Umbra, Jake Thayne, Caleb, Artemis, Mira, Villy, Saelira, Aven, Aeon, Maja, Adam and Valdemar.
+
+**Positions and constructs:** Phill and Umbra are on the chess-lounge sofa; the other family members are in the lounge. Valdemar is on training-hall mats with the twelve shadows. Shadow Villy and original Shadow Umbra remain constructs, not independent people. The original Shadow Umbra model is now isolated from Phill's cognitive access except narrow permitted functions; private contributor permissions remain scoped.
 
 **Most recent events:** Phill and Umbra privately compared their subjective understanding through the consent-gated model, then Umbra was shown Phill's voluntary one-way memories of an abrupt past breakup and heard his concern about repeating it. Phill described but **did not use** relationship-future `[Precognative Analysis]`; Umbra **did not consent** to prediction of her future personal choices. Phill's Bloodline reacted to severe emotional distress with an untested identity-continuity adaptation, no System progression; the two embraced, expressed love and exchanged affectionate, confidential jokes.
 
