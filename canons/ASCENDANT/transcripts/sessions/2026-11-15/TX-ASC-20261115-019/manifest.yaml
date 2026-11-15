@@ -1,0 +1,34 @@
+schema: pathweave-transcript-package/v1
+transcript_id: TX-ASC-20261115-019
+canon: ASCENDANT
+date: 2026-11-15
+title: Live capture CAP-ASC-20261115-000134
+classification: live_capture_chunk
+status: immutable
+canon_effect: evidence_only
+source_original_name: CAP-ASC-20261115-000134.md
+source_sha256: 447dca1b3416bd2220380448ecfca8f7d271e5d2e66247edee2523b9a4477a56
+notes: |
+  Immutable transcript-only /transcript capture chunk.
+  The CAP file is the exact evidence source; packaging does not rewrite it.
+  overlap_with_previous: 0 (leading messages proven byte-identical to the end of the previous capture stream; index from the next message)
+sharding:
+  target_messages: 100
+  preferred_min_messages: 75
+  preferred_max_messages: 125
+  hard_max_messages: 130
+  preserve_user_assistant_exchange: true
+  range_basis: retained-visible-message-ordinal
+parts:
+  - sequence: 001
+    file: shard-001_messages-0001-0018.md
+    legacy_path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261115-000134.md
+    legacy_byte_start: 0
+    legacy_byte_end: 14889
+    git_blob: 5bb398d3b85d3d82f0990293e0fa491180a626d1
+    bytes: 14889
+    sha256: 447dca1b3416bd2220380448ecfca8f7d271e5d2e66247edee2523b9a4477a56
+    message_count: 18
+    messages_start: 0001
+    messages_end: 0018
+    boundary_reason: source-end
