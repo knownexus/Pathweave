@@ -3,16 +3,16 @@
 schema: pathweave-live-capture-manifest/v2
 canon: ASCENDANT
 capture_root: canons/ASCENDANT/transcripts/live/captures
-next_sequence: 129
-total_captures: 92
-total_messages: 1512
+next_sequence: 130
+total_captures: 93
+total_messages: 1527
 last_capture:
-  id: CAP-ASC-20261115-000128
-  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261115-000128.md
-  sha256: 123372a4666765cb49a6e6d8814c2d4ebbf4b31a1bc19f14a1b9a3a9d492a14b
-  message_count: 17
+  id: CAP-ASC-20261115-000129
+  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261115-000129.md
+  sha256: a20354e0b1a60030da4ea633cee93b3a3efd54139dcef28eeed93fa09d808503
+  message_count: 15
   overlap_with_previous: 0
 last_message:
   role: USER
-  starts: "-umbra: I think I'd like to tell her myself first, and then invite you in afterwards if that's okay? I want her to have the space to be vulnerable without feeli"
-  ends: "st, and then invite you in afterwards if that's okay? I want her to have the space to be vulnerable without feeling like she needs to be composed Infront of you"
+  starts: "Being honest, other than the possibility of Mira stabbing me, this was the conversation I was most scared of... I'm more vulnerable with you than the others, an"
+  ends: "iorities, just my defaults Also, umbra would like to be here for this conversation, if you think it would help. I asked her to give me time with you alone first"
