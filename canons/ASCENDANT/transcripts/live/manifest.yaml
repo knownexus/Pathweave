@@ -3,16 +3,16 @@
 schema: pathweave-live-capture-manifest/v2
 canon: ASCENDANT
 capture_root: canons/ASCENDANT/transcripts/live/captures
-next_sequence: 125
-total_captures: 88
-total_messages: 1454
+next_sequence: 126
+total_captures: 89
+total_messages: 1477
 last_capture:
-  id: CAP-ASC-20261115-000124
-  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261115-000124.md
-  sha256: 5dd60eae6b437fbc579668c425aeae79bcb288e9009e6c50785be8a150905497
-  message_count: 2
+  id: CAP-ASC-20261115-000125
+  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261115-000125.md
+  sha256: 73ebfd34b0d77bd6ecfbbd30680a85601b141ba87015c361d6b6e032eeb71fcc
+  message_count: 23
   overlap_with_previous: 0
 last_message:
-  role: ASSISTANT
-  starts: "*Umbra blinks at you.* Umbra: \"You actually **want** the paperwork?\" *She stares for a moment, then bursts into laughter.* Umbra: \"Darling, I may have seriously"
-  ends: " and why. Would you like me to make the whole sequence canon, including the bloodline adaptation? ((Transcript tail is getting long — /transcript recommended.))"
+  role: USER
+  starts: "*i coil around her hand and arm*"
+  ends: "*i coil around her hand and arm*"
