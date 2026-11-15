@@ -3,16 +3,16 @@
 schema: pathweave-live-capture-manifest/v2
 canon: ASCENDANT
 capture_root: canons/ASCENDANT/transcripts/live/captures
-next_sequence: 131
-total_captures: 94
-total_messages: 1542
+next_sequence: 132
+total_captures: 95
+total_messages: 1557
 last_capture:
-  id: CAP-ASC-20261115-000130
-  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261115-000130.md
-  sha256: 052b31b8f2e2b6eb2c768a7817eba35573e16169232a575bb7d6752fb4a144dc
+  id: CAP-ASC-20261115-000131
+  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261115-000131.md
+  sha256: bf6f3f70a0bea9503874c6d3f70d70d4e79d351e1b29bb747b643211ab2402cf
   message_count: 15
   overlap_with_previous: 0
 last_message:
   role: USER
-  starts: "Being honest, other than the possibility of Mira stabbing me, this was the conversation I was most scared of... I'm more vulnerable with you than the others, an"
-  ends: "iorities, just my defaults Also, umbra would like to be here for this conversation, if you think it would help. I asked her to give me time with you alone first"
+  starts: "I need to add a duck pond..."
+  ends: "I need to add a duck pond..."
