@@ -1824,8 +1824,59 @@ Tags: #siege #rules #caleb #valdemar #runa #chess #agreed
 ## EXP-ASC-0195 — The 2,048-thread chess analysis
 Start: TX-ASC-20261114-014 canons/ASCENDANT/transcripts/sessions/2026-11-14/TX-ASC-20261114-014/shard-001_messages-0001-0018.md msg 0005 — "*I take out a few crystals*"
 End:   TX-ASC-20261114-014 canons/ASCENDANT/transcripts/sessions/2026-11-14/TX-ASC-20261114-014/shard-001_messages-0001-0018.md msg 0010 — "Umbra listened carefully to the first two questions."
-Kind: analysis · Status: running · Who: Phill, Umbra
+Kind: analysis · Status: completed (game won) · Who: Phill, Umbra
 Location: the chess table in the training hall
 Question: Can Phill use his full thread count to build a catalogue of verified White wins before the siege game?
 Result: He meditates with every thread at full speed ([Instincts of the Unwritten Hunt] and his convergence skills), working backward and forward. He builds a catalogue of verified White wins and the openings with the highest win counts. Weak play counts in the opening and middle game, but only intelligent play in the endgame. It isn't a proof of a forced win. He keeps threads free for Umbra and moves most of the work into the background. He also asks himself what relies on an assumption of competence, and when a plan has too many uncertain dependencies.
-Tags: #chess #threads #analysis #umbra #running
+**Game result (SYNC138):** 39. d7# ("Go Steve!"), White wins. Mira: "Thirty-nine moves, no illegal moves." Phill: "I only calculated the mate 18 moves before it happened" (`TX-ASC-20261115-002` 0026; `-003` 0008; callbacks 237–239). Game in `FIGHT-ASC-0214`.
+Tags: #chess #threads #analysis #umbra #completed
+
+## EXP-ASC-0196 — Twelve shadow archers under Caleb's Covenant command
+Start: TX-ASC-20261115-001 canons/ASCENDANT/transcripts/sessions/2026-11-15/TX-ASC-20261115-001/shard-001_messages-0001-0035.md msg 0033 — "*i form a dozen shadow archers - also capable of melee"
+End:   TX-ASC-20261115-002 canons/ASCENDANT/transcripts/sessions/2026-11-15/TX-ASC-20261115-002/shard-001_messages-0001-0033.md msg 0003 — "Oh. That's a considerable upgrade."
+Kind: demonstration · Status: completed · Who: Phill (maker); Caleb (commander)
+Location: the defensive facility around the chess lounge, during the chess siege
+Question: Can Phill give Caleb a dozen shadow archers, each with a few threads, under Caleb's command through the Covenant, while he plays chess?
+Result: The twelve archers take position and Caleb receives each one's location and status through the Covenant. They follow his orders to the letter. Two are destroyed and reform at their assigned posts. Phill then gives all twelve his combat skills, which their threads coordinate with their archery and melee ("a considerable upgrade"), and later the full skill package for a volley. **They were effectively Phill ×12** (callback 239): when an assigned corridor stayed empty for 20 seconds he shot elsewhere, and took out Runa and Kjell. Caleb wants warning next time.
+Related: FIGHT-ASC-0214, EXP-ASC-0197
+Tags: #shadows #constructs #covenant #caleb #archery #chess-siege
+Source: callbacks 237–239.
+
+## EXP-ASC-0197 — The teleporting arrow: [The Hunt Takes What Is Returned] against a Primordial
+Start: TX-ASC-20261115-002 canons/ASCENDANT/transcripts/sessions/2026-11-15/TX-ASC-20261115-002/shard-001_messages-0001-0033.md msg 0008 — "it teleports 1mm from his head with [The Hunt Takes What Is Returned] active"
+End:   TX-ASC-20261115-002 canons/ASCENDANT/transcripts/sessions/2026-11-15/TX-ASC-20261115-002/shard-001_messages-0001-0033.md msg 0016 — "First the head, now the fucking knee!"
+Kind: ability-test · Status: completed · Who: Phill (through a shadow archer); Valdemar (target)
+Location: the facility corridors during the chess siege
+Question: Can an arrow that reappears 1 mm from Valdemar at full speed, carrying [The Hunt Takes What Is Returned], beat a Primordial's defence?
+Result: Yes. With no flight path left to intercept, his defensive response is the force the skill redirects. The arrow punches through, leaving "a deep, bleeding wound above his ear", and Valdemar laughs. A second arrow teleports beside his supporting knee as he commits a strike ("Waited till I put my weight on it, didn't you?"). Within the siege rules: Truesoul damage was the only exclusion.
+Related: FIGHT-ASC-0214, EXP-ASC-0196
+Tags: #transcendent #hunt-takes-what-is-returned #teleport #archery #valdemar #primordial
+Source: callback 238.
+
+## EXP-ASC-0198 — The untouchable shadow: tennis-ball severance on a construct
+Start: TX-ASC-20261115-003 canons/ASCENDANT/transcripts/sessions/2026-11-15/TX-ASC-20261115-003/shard-001_messages-0001-0052.md msg 0032 — "do the same separation to it as I did to the tennis ball on Villy"
+End:   TX-ASC-20261115-003 canons/ASCENDANT/transcripts/sessions/2026-11-15/TX-ASC-20261115-003/shard-001_messages-0001-0052.md msg 0033 — "Valdemar's influence simply doesn't resolve on the shadow."
+Kind: ability-test · Status: completed · Who: Phill; Valdemar (subject); Villy (explains)
+Location: the training hall, seen from the chess lounge
+Question: Does the directional severance used on the tennis ball with Villy work on an unarmed shadow warrior, so Valdemar can't affect it but still receives its force?
+Result: Yes. **Owner ruling: Valdemar can't interact with it in any way, but receives force from it.** His hands and legs pass through it while it kicks his shin. Villy: "It isn't a shield he can overpower." Phill then makes twelve (FIGHT-ASC-0216).
+Related: FIGHT-ASC-0215, FIGHT-ASC-0216
+Tags: #severance #shadows #constructs #valdemar #tennis-ball
+Source: callback 239.
+
+## EXP-ASC-0199 — Phill's personality models: original and adapted, built by independent threads
+Start: TX-ASC-20261115-004 canons/ASCENDANT/transcripts/sessions/2026-11-15/TX-ASC-20261115-004/shard-001_messages-0001-0045.md msg 0041 — "So there are 2 models in use, my adaptation, and the original."
+End:   TX-ASC-20261115-006 canons/ASCENDANT/transcripts/sessions/2026-11-15/TX-ASC-20261115-006/shard-001_messages-0001-0002.md msg 0002 — "Darling, I think your model has just identified a flaw in your experimental controls."
+Kind: research · Status: ongoing · Who: Phill; Umbra, Villy, Aven, Jake, Saelira, Artemis, Caleb
+Location: the chess lounge and training hall
+Question: How do Phill's models of people work, and how closely do they match the people?
+Result: **Two models per person: the original never changes and is what Phill uses to model them; an adapted model learns from the fights and patches the original when the person does something he hasn't modelled** (`-004` 0041). They find weaknesses; Artemis: "Provided you don't mistake a weakness in the model for a weakness in the person."
+- **Built independently:** dedicated threads built the models from everything Phill observed, without his curation or inference. They can be taught things he doesn't know.
+- **Saelira's rule:** nothing private about others without agreement.
+- **Shadow Villy** (`-005` 0001–0013): good, but it missed "why Mother said no" (Aven) and focused on withheld information rather than the reason (Jake).
+- **Shadow Umbra** (`-005` 0014 – `-006` 0002): Phill gives it temporary access to his own understanding of Umbra. It won't share the personal parts until he consents. The models differ on whether her ordinary moments are as representative as her role.
+- **The engagement question:** it was right to call her delighted, and she corrected it to "extraordinarily happy". It notes that his supplied understanding means "this is no longer a clean test of the original model's independent conclusions".
+- **Still to come:** Umbra's spar plan (pure model, then patched, then original again) waits until after she has read the book.
+Related: FIGHT-ASC-0216
+Tags: #models #threads #umbra #villy #shadows #consent #ongoing
+Source: callbacks 240–241.

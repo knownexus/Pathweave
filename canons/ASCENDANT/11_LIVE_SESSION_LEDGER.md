@@ -9,11 +9,11 @@
 ## Ledger Metadata
 - Branch ID: `ASCENDANT` (legacy ID: `ALT`)
 - Parent fork: ROOT (legacy `MAIN`) at `CP-20261002-004 / SYNC-20261002-003`
-- Last checkpoint ID: `ALT-CP-20261114-053`
+- Last checkpoint ID: `ALT-CP-20261115-054`
 - Last successful **complete** safe-canon sync ID: `ALT-SYNC-20261022-033`
-- Latest sync attempt: `ALT-SYNC-20261114-137` (`PARTIAL — voice blocks for the recurring cast; older provenance/coverage remain unresolved`)
-- Next checkpoint sequence: `054`
-- Pending/PARTIAL ASCENDANT checkpoints: `0` resumable. `ALT-CP-20261031-031` is **historical (not a resume point)** with open UNKNOWN-coverage provenance. **The only resume point is `ALT-CP-20261114-053` in `00_CURRENT_STATE.md`.**
+- Latest sync attempt: `ALT-SYNC-20261115-138` (`PARTIAL — "Pathweave Status Update" exports indexed; older provenance/coverage remain unresolved`)
+- Next checkpoint sequence: `055`
+- Pending/PARTIAL ASCENDANT checkpoints: `0` resumable. `ALT-CP-20261031-031` is **historical (not a resume point)** with open UNKNOWN-coverage provenance. **The only resume point is `ALT-CP-20261115-054` in `00_CURRENT_STATE.md`.**
 - Pending named coverage-repair items tracked here: `10`
 - Pending named coverage repairs: `ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVERAGE-REPAIR-20261007-002`, `ALT-COVERAGE-REPAIR-20261011-005`, `ALT-COVERAGE-REPAIR-20261018-010`, `ALT-COVERAGE-REPAIR-20261018-011`, `ALT-COVERAGE-REPAIR-20261018-012`, `ALT-COVERAGE-REPAIR-20261019-013`, `ALT-COVERAGE-REPAIR-20261019-014`, `ALT-COVERAGE-REPAIR-20261021-015`, `ALT-COVERAGE-REPAIR-20261022-016`.
 
@@ -95,8 +95,8 @@ Their exact bodies are preserved verbatim in two archives:
 
 Checkpoints `ALT-CP-20261113-051` and `-052` are historical, not resume points. No siege decisions remain open.
 
-## ALT-CP-20261114-053 — Chess siege about to begin
-**Status:** MERGED by `ALT-SYNC-20261114-127`. Endpoint: `TX-ASC-20261114-025` msg 0014.
+## ALT-CP-20261114-053 — Chess siege about to begin (historical, not a resume point)
+**Status:** MERGED by `ALT-SYNC-20261114-127`. Endpoint: `TX-ASC-20261114-025` msg 0014. Superseded by `ALT-CP-20261115-054`.
 
 ## ALT-SYNC-20261114-131 — Adam Thayne character entry (no story change)
 **Status:** PARTIAL (maintenance merged; older items remain). **Source:** owner report in chat (2026-11-14): the loader returned `PARTICIPANTS_UNRESOLVED` because it could not resolve **Adam** (nor "Adam Thayne"); Adam had no Character Bible entry. Added `01` entry **Adam Thayne** (**Adam**), Caleb and Maja's son, about 15–16, and marked the old "child's sex not stated" line superseded. **Rule:** anyone named on a `**Present:**` line must have a bold-name entry in `01` (or a character sheet) first.
@@ -153,3 +153,24 @@ Checkpoints `ALT-CP-20261113-051` and `-052` are historical, not resume points. 
 - All 69 exemplars in the file are verbatim and checked against their cited messages. Saelira 🪴 and Aven ⚙️ are reserved icons per `01`.
 - Minaga, Morenaga and Wyrmgod sheets gain settled portraits. The Academy cast (Vale, Tavian, Liora, Tessa, Lysa, Seris, Teren) is not yet covered.
 **Targets:** the voice file, three sheets, the character-sheets index, `11`. Checkpoint `ALT-CP-20261114-053` retained; next checkpoint sequence `054`.
+
+## ALT-INDEX-20261115-024 — "Pathweave Status Update": the chess siege, the ankle goblin, Phill's models
+**Status:** MERGED by `ALT-SYNC-20261115-138`.
+**Source:** owner export 2026-11-15T03:33Z (`TX-ASC-20261115-001`–`-005`, 194 msgs, 5 parts) and its 2-msg follow-up at 03:38Z (`-006`, appended at the owner's request); callbacks 237–241. **Overlap:** none. The export continues from `TX-ASC-20261114-025` msg 0014; `-006` continues `-005` 0029. **Export losses:** `-002` 0010–0012 (moves 30–32, the officer barrage) and the reply to `-004` 0020. They are recorded, not reconstructed.
+- [owner OOC] Automate play (`-001`). Voice blocks were merged; regrounded on `cd67c0a` (`-001`). Keep replies short (`-001` 0029). The FEN before move 32 (`-002`). 34. Qg4+ was check (`-002`). The severed shadow can't be touched but delivers force (`-003`). Lord Vile reference, `ae2fa45` (`-004` 0018–0022). Armour images not captured (`-004` 0023–0024). **Umbra calls only Phill darling/love** (`-004` 0037). Umbra's description was wrong (`-005` 0016).
+- [index] `FIGHT-ASC-0214`–`0216`; `EXP-ASC-0196`–`0199`; `EXP-ASC-0195` closed with the game result.
+
+## ALT-CP-20261115-054 — After the siege: shadows train Valdemar; Phill's models
+**Status:** MERGED by `ALT-SYNC-20261115-138`. Endpoint: `TX-ASC-20261115-006` msg 0002, the chess lounge in Phill's private facility. **The only resume point.**
+
+## ALT-SYNC-20261115-138 — "Pathweave Status Update" exports
+**Status:** PARTIAL (merged; older items remain). **Targets:**
+- **Canon:** `00_CURRENT_STATE.md`, `03`, `04`, `05`, `07b`, `08`.
+- **Character files:** `character_sheets/00_VOICE_BLOCKS.md` (Umbra: darling/love only for Phill), and the Umbra (stale 🌙 fixed to 🌑), Phill, Valdemar, Caleb and Villy current sheets.
+- **Callbacks** `237`–`241`.
+- **Indexes:** repo `reference/FIGHT_INDEX.md` (`0214`–`0216`) and `reference/EXPERIMENT_INDEX.md` (`0196`–`0199`, `0195` updated), with their lists.
+- **Packages:** `transcripts/packages.yaml` (6 packages done).
+
+New checkpoint `ALT-CP-20261115-054`; next checkpoint sequence `055`.
+**Still open:** as `ALT-SYNC-20261114-127`, plus Umbra's spar against her models, Valdemar's ongoing training, and storing the armour images if they're re-uploaded. Semantic-index backlog: zero.
+

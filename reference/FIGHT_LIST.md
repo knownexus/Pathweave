@@ -219,5 +219,8 @@
 | FIGHT-ASC-0211 | Defence: Phill, Umbra and Jake protect six civilians vs. Runa, Siv and Kjell (cards, Blackjack and "Goodbye, Kjell") | trial | Defenders: Phill (commander; never leaves the card table; garrison of shadow soldiers and ten clones each of Phill, Jake and Umbra under manual thread control), Umbra (designed the fortress; roaming security), Jake (hunter-interceptor) | TX-ASC-20261114-007 #0010 |
 | FIGHT-ASC-0212 | Runa vs. one shadow clone of Umbra ("training wheels off") | spar | Runa vs. Phill's shadow construct of Umbra (his combat model; thread-driven; not her authority or independent skills) | TX-ASC-20261114-012 #0018 |
 | FIGHT-ASC-0213 | Phill vs. Jake: knives vs. katars, both under the cartoon violence filter | spar | Phill (two of Umbra's knives, his favourites) vs. Jake (katars); both see the filtered version | TX-ASC-20261114-015 #0012 |
+| FIGHT-ASC-0214 | The chess siege: the defenders vs. the Valhal army under Runa and Valdemar | exercise (siege) | Caleb (commander), Jake, Artemis, Phill's twelve shadow archers vs. Valhal (Runa commanding, Valdemar, Kjell, hundreds of warriors); at the board, Phill (White) vs. Umbra | TX-ASC-20261115-001 #0012 |
+| FIGHT-ASC-0215 | Valdemar vs. the ankle goblin (one untouchable shin-kicking shadow) | prank | Phill's severed shadow warrior vs. Valdemar | TX-ASC-20261115-003 #0033 |
+| FIGHT-ASC-0216 | Valdemar vs. twelve untouchable shadows, then varied styles and Shadow Valdemar | training | twelve severed shadows (Phill, practising through them) vs. Valdemar | TX-ASC-20261115-003 #0047 |
 
-213 fights.
+216 fights.

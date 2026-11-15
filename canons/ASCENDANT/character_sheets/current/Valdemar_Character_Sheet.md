@@ -45,3 +45,8 @@ Has Vex (owner). Established Vex icon: **🪓** (`> 🪓 **Valdemar:** text`).
 ## 13–14 November — (ALT-SYNC-20261114-127; sources `TX-ASC-20261113-012` (CAP 000121) and `TX-ASC-20261114-001`–`-025` ("Automaton Targets Valdemar", 522 msgs), callbacks 226–236)
 - **Human, famously so** (owner). Keeps **Bertram**, the automaton that shot him. Has no Chosen yet. Lost a real fight to Phill at restricted B-grade output and loved it. Leads the chess-siege attack with Runa, recruiting several hundred Valhal volunteers. Owner: he doesn't need to shout all the time.
 - **Runa** (Valhal defensive instructor: shields, escort, battlefield preservation; she/her): lost the assassination defence and the attack on Phill's fortress, and was beaten by a shadow clone of Umbra. She is the siege planner. **Kjell** (round shield; rolled down a mountain in a trap) and **Siv** (spear, two short blades) are her picks. The **veteran instructor** (unnamed, he) lost to Phill and wants a bow rematch.
+
+## 15 November — (ALT-SYNC-20261115-138; sources `TX-ASC-20261115-001`–`-006` ("Pathweave Status Update", 194 + 2 msgs), callbacks 237–241)
+- Attacked in the chess siege. He was shot in the head (a deep wound above his ear; he laughed) and in the knee ("First the head, now the fucking knee!"). His side lost.
+- **The ankle goblin:** "PLEASE, PHILL, REMOVE YOUR INSUFFERABLE LITTLE SHIT BEFORE I DECIDE TO ADOPT IT!" "It blew me a fucking kiss." He asked for twelve, then twenty-four with different styles.
+- He trains on the mats against twelve untouchable shadows and **Shadow Valdemar** ("FUCK OFF, VILLY!"). He adapts: a lower, compact stance. "YOU'RE USING ME AS A TRAINING DUMMY, AREN'T YOU?… GOOD!"

@@ -1063,3 +1063,12 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 - **Six simulated civilians** kept in Phill's private buffer, memories intact.
 - Phill holds causal copies of his friends for restoration. Umbra knows how the healing works; no consent issue (owner, `07a` §25).
 - Bertram is going to Valhal's training hall.
+
+## Open — (ALT-SYNC-20261115-138; sources `TX-ASC-20261115-001`–`-005` ("Pathweave Status Update" 03:33Z, 194 msgs) and `-006` (03:38Z follow-up, 2 msgs), callbacks 237–241)
+- ~~**2,048-thread chess analysis** running (`EXP-ASC-0195`).~~ **Closed: the game was won, 39. d7#** (`FIGHT-ASC-0214`).
+- **Umbra vs her models:** after reading, she fights the pure model, then the patched one, then the original again (`EXP-ASC-0199`).
+- **Shadow Umbra's open point:** Phill's supplied understanding spoiled the clean test of the original model. Whether he reruns it is open (endpoint).
+- **Valdemar's training** with twelve shadows continues in the training hall (`FIGHT-ASC-0216`). Runa "has probably already noticed that her commander hasn't come home."
+- **Rematches:** Umbra wants a chess rematch (and "to make Steve's life considerably shorter"). Caleb wants warning before Phill dismantles a command structure next time.
+- **Reading *Skulduggery Pleasant*:** Umbra will name the inspiration for Phill's armour herself (Lord Vile; she doesn't know). No spoilers.
+- **Armour images:** the owner shared images of the bulky and agile armour versions in ChatGPT (`-004` 0023–0024). They aren't in the export; store them if re-uploaded.

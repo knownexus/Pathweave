@@ -578,7 +578,7 @@ Owner OOC rulings issued in play (the corrected version controls):
 - **Valdemar needn't always shout** (`-014` 0005). Later Valhal scenes still drift into all-caps.
 - **Aven is Villy and Saelira's daughter, not Phill's; Villy's Vex emoji is 🐍** (`-018` 0021).
 - Characters must not see Phill's causal copies (`-016` 0021) or the content of his private Vex messages (`-019` 0001).
-- **Villy is the god of poison and alchemy, cunning and plotting, not a trickster god. Umbra's icon is the moon 🌙, not a fox; "stop giving people foxes"** (`-020` 0015).
+- **Villy is the god of poison and alchemy, cunning and plotting, not a trickster god. Umbra's icon is the moon 🌙, not a fox; "stop giving people foxes"** (`-020` 0015). *(Icon superseded: 🌑, `ALT-SYNC-20261114-135`.)*
 - **"Sweetums" was a one-off joke, not a nickname** (`-020` 0025).
 - **Adam Thayne's age** comes from Pathweave starting at the end of book 15: about 15–16, with no exact birthday (`-022` 0013–0014).
 - **Siege knowledge boundary (`-025` 0007):** the attackers "don't know anything we discussed in here, or the layout of the fortifications".
@@ -616,3 +616,15 @@ Owner OOC rulings issued in play (the corrected version controls):
 - **Caleb → Phill:** he has opened up, and is more joking and casual with Phill now.
 - **Art ↔ Phill:** an ongoing private roleplay/kink dynamic in which Art is deferential and submissive, without changing her overall personality.
 - **Voice-block scope:** scene-specific rulings (e.g. Caleb only advising evacuation in the siege) are not character traits and stay out of voice blocks.
+
+## Rulings and corrections — (ALT-SYNC-20261115-138; sources `TX-ASC-20261115-001`–`-005` ("Pathweave Status Update" 03:33Z, 194 msgs) and `-006` (03:38Z follow-up, 2 msgs), callbacks 237–241)
+- **OWNER RULING: Umbra calls only Phill "darling" or "love", never anyone else** (`TX-ASC-20261115-004` 0037). In `-003` she said "Darling" to Mira; that line is drift and doesn't count. Added to `character_sheets/00_VOICE_BLOCKS.md`.
+- **Owner: the severed shadow** can't be interacted with by Valdemar in any way, but he receives force from it (`-003`, callback 239).
+- **Owner corrections during play** (the assistant erred and was corrected; the corrected version is canon):
+  - The assistant claimed the voice blocks hadn't been merged. PRs #106/#107 were merged, and it re-grounded on `cd67c0a` (`-001`).
+  - **34. Qg4+ was check**; the assistant first said it wasn't (`-002`). It also proposed a move through a blocking piece, which was illegal.
+  - **Umbra's appearance** was described wrongly (`-005` 0016). Use `reference/Umbra_Visual_Identity_Lock.md`.
+- **Spelling drift:** Shadow Villy's line said "Vilastramoz" (`-005`). The canonical spelling is **Vilastromoz**.
+- **Icon fix:** the SYNC127 line above ("Umbra's icon is the moon 🌙") is superseded by the SYNC135 ruling **🌑**. The Umbra sheet and `00` are fixed.
+- **Export losses (not reconstructed):** `-002` 0010–0012 (moves 30–32, the marks, the officer barrage that removed Runa and Kjell; the owner's FEN before 32 is `2r2b1r/3k1p1p/3P4/1q2p1P1/1p6/1P2BP2/2PR1Q2/1K5R w - - 0 32`) and the reply to `-004` 0020 (0022 answers both requests).
+- **Out-of-band commit:** the Lord Vile reference was committed straight to `main` as `ae2fa45` from ChatGPT. It was reviewed in this sync: inspiration only, no new powers, kept from Umbra.

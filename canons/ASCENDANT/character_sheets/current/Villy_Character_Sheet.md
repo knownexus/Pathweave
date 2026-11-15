@@ -121,3 +121,7 @@ Phill discarded the first generated Villy arrival; the corrected replay controls
 
 ## 14 November — (ALT-SYNC-20261114-127; sources `TX-ASC-20261113-012` (CAP 000121) and `TX-ASC-20261114-001`–`-025` ("Automaton Targets Valdemar", 522 msgs), callbacks 226–236)
 - **God of poison and alchemy; cunning and plotting, not a trickster** (owner). Vex 🐍. He broke the lounge's guest exception by having Saelira and himself both approach as Saelira, out of Phill's sight, and credited Aven's question. Phill patched it with Records plus continuity. He watched the violence-filter test from Aven's corner. He met Aeon at tea; Aeon knows his family is alive and leaves the explaining to him.
+
+## 15 November — (ALT-SYNC-20261115-138; sources `TX-ASC-20261115-001`–`-006` ("Pathweave Status Update", 194 + 2 msgs), callbacks 237–241)
+- He explained the ankle goblin's severance to the room ("It isn't a shield he can overpower"). He insisted on meeting Phill's unimproved model of himself. Shadow Villy was good, but missed "why Mother said no" (Aven) and the withheld reason (Jake).
+- **Spelling:** Vilastromoz. "Vilastramoz" in `-005` is drift.

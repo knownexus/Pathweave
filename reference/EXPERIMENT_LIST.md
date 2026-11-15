@@ -200,6 +200,10 @@
 | EXP-ASC-0192 | Afternoon-tea access list: Aeon, Maja and Adam | access | done | Phill; Aeon, Maja, Adam | TX-ASC-20261114-022 #0005 |
 | EXP-ASC-0193 | Flowcharts for everyone | creation | done | Phill (author); Jake, Villy, Aeon, Umbra, Phill (subjects) | TX-ASC-20261114-024 #0009 |
 | EXP-ASC-0194 | Siege rules of engagement: fatal relocation, retirement and dropping the isolation | rules | agreed; sent to Valdemar | Phill, Caleb (commander), Umbra | TX-ASC-20261114-025 #0007 |
-| EXP-ASC-0195 | The 2,048-thread chess analysis | analysis | running | Phill, Umbra | TX-ASC-20261114-014 #0005 |
+| EXP-ASC-0195 | The 2,048-thread chess analysis | analysis | completed (game won) | Phill, Umbra | TX-ASC-20261114-014 #0005 |
+| EXP-ASC-0196 | Twelve shadow archers under Caleb's Covenant command | demonstration | completed | Phill (maker); Caleb (commander) | TX-ASC-20261115-001 #0033 |
+| EXP-ASC-0197 | The teleporting arrow: [The Hunt Takes What Is Returned] against a Primordial | ability-test | completed | Phill (through a shadow archer); Valdemar (target) | TX-ASC-20261115-002 #0008 |
+| EXP-ASC-0198 | The untouchable shadow: tennis-ball severance on a construct | ability-test | completed | Phill; Valdemar (subject); Villy (explains) | TX-ASC-20261115-003 #0032 |
+| EXP-ASC-0199 | Phill's personality models: original and adapted, built by independent threads | research | ongoing | Phill; Umbra, Villy, Aven, Jake, Saelira, Artemis, Caleb | TX-ASC-20261115-004 #0041 |
 
-195 entries.
+199 entries.

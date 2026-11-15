@@ -217,3 +217,9 @@ Apply the current Character Bible and Relationship Map identity/relationship loc
 - Created **Steve** and the reward pop-ups. Offered the Court a training room (wedding gift).
 - **Won the three-way vault without Transcendent skills**: took over the security network, cut and repaired the vault, foamed both opponents, and defended a bunker one step from the line. Beat Umbra there and carried her across.
 - Teaching line: "I'm here to teach, not to make people feel better."
+
+## 15 November — (ALT-SYNC-20261115-138; sources `TX-ASC-20261115-001`–`-006` ("Pathweave Status Update", 194 + 2 msgs), callbacks 237–241)
+- **Won the chess siege game** as White, 39. d7# ("Go Steve!"), with the mate calculated 18 moves ahead. Meanwhile he ran twelve shadow archers for Caleb (`EXP-ASC-0196`): a teleporting arrow with [The Hunt Takes What Is Returned] hit Valdemar (`EXP-ASC-0197`), and he removed Runa and Kjell out of boredom ("bigger chess").
+- Made untouchable severed shadows (`EXP-ASC-0198`): the "ankle goblin", then twelve that train Valdemar while Phill reads and practises through them.
+- **Personality models** (`EXP-ASC-0199`): an original and an adapted model per person, built by independent threads. He let Shadow Umbra see his understanding of Umbra: "Go for it, there's nothing I wouldn't tell you."
+- *Skulduggery Pleasant* (Derek Landy) is one of his favourite series. Lord Vile inspired his shadow armour and combat style (OOC: `skill_sheets/Phill_and_Umbra_Shadow_Armour_Skin_and_Travel.md`).
