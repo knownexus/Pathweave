@@ -2140,3 +2140,34 @@ Location: the chess lounge in the training hall
 Outcome: Phill wins with a knife that becomes a rubber "OUT!" stamp. Steps: a thrown knife to Jake's foot (it shows as a foam dart); a shadow returns the knife to his hand; a headbutt and a heel kick; an archery-imbued knife into the other thigh; a kick to the injured ankle (Jake "slips on a banana"); a shadow flings the knife into his bicep while Phill lunges. Jake: "the most humiliating technically excellent knife fight I've ever had."
 Tags: #phill #jake #spar #filter #knives #katars
 Source: `TX-ASC-20261114-015` 0009 – `-016` 0002 (callback 231).
+
+## FIGHT-ASC-0214 — The chess siege: the defenders vs. the Valhal army under Runa and Valdemar
+Start: TX-ASC-20261115-001 canons/ASCENDANT/transcripts/sessions/2026-11-15/TX-ASC-20261115-001/shard-001_messages-0001-0035.md msg 0012 — "The countdown reaches zero across the assembled Valhal ranks."
+End:   TX-ASC-20261115-002 canons/ASCENDANT/transcripts/sessions/2026-11-15/TX-ASC-20261115-002/shard-001_messages-0001-0033.md msg 0026 — "39. d7# — Checkmate."
+Kind: exercise (siege) · Who: Caleb (commander), Jake, Artemis, Phill's twelve shadow archers vs. Valhal (Runa commanding, Valdemar, Kjell, hundreds of warriors); at the board, Phill (White) vs. Umbra · Watching: Mira (referee), Villy, Saelira, Aven, Aeon, Maja, Adam
+Location: Phill's defensive facility around the chess lounge
+Outcome: **The defenders win when the game ends: 39. d7#**, a Najdorf Sicilian in which Steve, the d-pawn, mates. Mira: "Thirty-nine moves, no illegal moves." None of the defenders is eliminated. Caleb trades the outer ring for time while Runa restricts the retreat routes. Jake is recalled and extracted in an emergency. The archers (EXP-ASC-0196) control the corridors. One teleporting arrow strikes Valdemar's head and a second his knee (EXP-ASC-0197). An officer barrage removes Runa and Kjell. Jake (bishop) takes Umbra's king's bodyguard; Caleb (bishop) falls to Umbra's queen. **Export loss:** `-002` 0010–0012 (moves 30–32, the marks, the barrage) are missing; the owner's FEN before move 32 and later dialogue give the outcome. Afterwards the facility is dissolved except the chess lounge and training hall.
+Related: EXP-ASC-0195, EXP-ASC-0196, EXP-ASC-0197
+Tags: #chess-siege #valhal #runa #valdemar #caleb #jake #artemis #umbra #chess #exercise
+Source: callbacks 237–239.
+
+## FIGHT-ASC-0215 — Valdemar vs. the ankle goblin (one untouchable shin-kicking shadow)
+Start: TX-ASC-20261115-003 canons/ASCENDANT/transcripts/sessions/2026-11-15/TX-ASC-20261115-003/shard-001_messages-0001-0052.md msg 0033 — "The shadow kicks him squarely in the shin."
+End:   TX-ASC-20261115-003 canons/ASCENDANT/transcripts/sessions/2026-11-15/TX-ASC-20261115-003/shard-001_messages-0001-0052.md msg 0043 — "It blew me a fucking kiss."
+Kind: prank · Who: Phill's severed shadow warrior vs. Valdemar · Watching: everyone in the chess lounge
+Location: the training hall
+Outcome: Valdemar can't touch it (EXP-ASC-0198); it kicks his shin until he comes to the lounge. Phill: "Noone's home, come back tomorrow." The shadow flips Valdemar off. Phill makes him say please ("NOW CALL OFF YOUR FUCKING ANKLE GOBLIN!"). It blows him a kiss and vanishes. Valdemar asks for twelve.
+Related: EXP-ASC-0198, FIGHT-ASC-0216
+Tags: #valdemar #shadows #severance #prank #comedy
+Source: callback 239.
+
+## FIGHT-ASC-0216 — Valdemar vs. twelve untouchable shadows, then varied styles and Shadow Valdemar
+Start: TX-ASC-20261115-003 canons/ASCENDANT/transcripts/sessions/2026-11-15/TX-ASC-20261115-003/shard-001_messages-0001-0052.md msg 0047 — "NOW THAT'S A FUCKING INVITATION!"
+End:   TX-ASC-20261115-004 canons/ASCENDANT/transcripts/sessions/2026-11-15/TX-ASC-20261115-004/shard-001_messages-0001-0045.md msg 0040 — "Shadow Valdemar catches its original with a perfectly timed sweep."
+Kind: training · Status: ongoing at the endpoint · Who: twelve severed shadows (Phill, practising through them) vs. Valdemar · Watching: Umbra, Jake, Artemis, Caleb, Mira, Villy, Saelira, Aven
+Location: the training hall
+Outcome: Perfect coordination: "one fighter using twelve bodies" puts Valdemar flat on his back. He adapts with a lower, compact stance ("You're trying to control where I can move"). Phill reads while practising the movements through the shadows, and the adapted models improve with Valdemar. Valdemar asks for twenty-four; Phill varies the styles instead (Jake, Umbra, Artemis, Valdemar, Phill, shadow-armour, assassin shadow-armour, variations, Caleb). **Shadow Valdemar** speaks from Phill's model ("FUCK OFF, VILLY!"). No result yet; the fight continues in the background.
+Related: EXP-ASC-0198, EXP-ASC-0199, FIGHT-ASC-0215
+Tags: #valdemar #shadows #severance #training #models #ongoing
+Source: callbacks 239–240.
+

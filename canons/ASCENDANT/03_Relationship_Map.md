@@ -1119,3 +1119,11 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 - **Phill ↔ Aeon:** Phill told Aeon of his engagement and that Villy's wife and daughter are alive (Villy to explain). Aeon congratulated Umbra; they have known each other for eras.
 - **Phill ↔ Caleb's family:** Phill met **Maja** (video, then in person) and **Adam**, a young man of about 15–16. Caleb had withheld his name, age and gender. "Son of Judge Thayne. Who is the bad influence?"
 - **Jake ↔ Phill:** they trade bad-influence charges; Phill made Jake flowcharts.
+
+## Currentization — (ALT-SYNC-20261115-138; sources `TX-ASC-20261115-001`–`-005` ("Pathweave Status Update" 03:33Z, 194 msgs) and `-006` (03:38Z follow-up, 2 msgs), callbacks 237–241)
+- **Phill ↔ Umbra:** he beat her at chess in the siege (39. d7#); she wants a rematch and his "undivided attention occasionally". He gave her a copy of *Skulduggery Pleasant* to read together. **She doesn't know Lord Vile inspired his shadow armour**, and he won't spoil it. Phill's original model of her (Shadow Umbra) says "I love him"; she says it is "rather close". The two differ on whether her ordinary moments represent her as much as the Mistress of Shadows, and Phill: "Because she isn't" less. On the engagement she is "**extraordinarily happy**… And… I still am."
+- **Phill ↔ Caleb:** Caleb commanded the defence; Phill's archers obeyed him to the letter but also removed Runa and Kjell unasked. Caleb: "I wasn't necessarily asking him to solve every problem personally!" He wants warning next time "so I can get a better view."
+- **Phill ↔ Valdemar:** a head shot and an arrow to the knee in the siege. Then the ankle goblin ("PLEASE, PHILL, REMOVE YOUR INSUFFERABLE LITTLE SHIT BEFORE I DECIDE TO ADOPT IT!"). Then he trains against twelve untouchable shadows and his own Shadow Valdemar, delighted to be a training dummy.
+- **Phill ↔ Villy:** Villy insisted on meeting Phill's unimproved model of him ("if he turns out to be a complete idiot, I'm blaming the researcher").
+- **Aven ↔ Phill's models:** she tested Shadow Villy ("Father would want to know why Mother said no first") and likes "having two Fathers". **Saelira's rule:** the models share nothing private about others without agreement.
+- **Mira:** referee; rang the bell once, for Phill's "excessive smugness".

@@ -119,3 +119,7 @@ Established Vex icon: **⚖️** (`> ⚖️ **Caleb:** text`).
 
 ## 14 November — (ALT-SYNC-20261114-127; sources `TX-ASC-20261113-012` (CAP 000121) and `TX-ASC-20261114-001`–`-025` ("Automaton Targets Valdemar", 522 msgs), callbacks 226–236)
 - **Defence commander** for the chess siege. He is the Covenant hub (communication and extraction requests) for Jake, Artemis and Mira. His rules: no hidden changes to the victory condition, and a temporary recovery is not an elimination. He requests redeployments and **can advise but never force an evacuation** (owner). **Maja** visited by video, then in person. **Adam** (son, a young man of about 15–16) was finally introduced, after Caleb withheld his name, age and gender. A shadow portal from Phill's facility reaches his street in Skyggen.
+
+## 15 November — (ALT-SYNC-20261115-138; sources `TX-ASC-20261115-001`–`-006` ("Pathweave Status Update", 194 + 2 msgs), callbacks 237–241)
+- **Commanded the siege defence** through the Covenant and won with no eliminations. He traded the outer ring for time, ran Phill's twelve archers, and gave the after-action report. In the game he was Phill's bishop, who "died so many others could live" (Mira's half-biscuit memorial).
+- On Phill removing Runa and Kjell: "I wasn't necessarily asking him to solve every problem personally!" Next time he wants warning, "so I can get a better view."
