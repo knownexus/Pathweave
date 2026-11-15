@@ -3,16 +3,16 @@
 schema: pathweave-live-capture-manifest/v2
 canon: ASCENDANT
 capture_root: canons/ASCENDANT/transcripts/live/captures
-next_sequence: 123
-total_captures: 86
-total_messages: 1430
+next_sequence: 124
+total_captures: 87
+total_messages: 1452
 last_capture:
-  id: CAP-ASC-20261115-000122
-  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261115-000122.md
-  sha256: 36d3a8ba635ae4a6fd398ea803e1709f25bee5484cc7e1337c8527c2ec16797a
-  message_count: 17
-  overlap_with_previous: 0
+  id: CAP-ASC-20261115-000123
+  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261115-000123.md
+  sha256: 7ce20957864ef6129bfe91fef46f7b4a50126fdb0675da14c1efa5df1f7dc863
+  message_count: 23
+  overlap_with_previous: 1
 last_message:
   role: USER
-  starts: "*i kiss her softly and smile*"
-  ends: "*i kiss her softly and smile*"
+  starts: "It's a very telling phrase coming from Jake *the shadow jake attacks*"
+  ends: "It's a very telling phrase coming from Jake *the shadow jake attacks*"
