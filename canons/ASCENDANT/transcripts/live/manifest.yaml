@@ -3,16 +3,16 @@
 schema: pathweave-live-capture-manifest/v2
 canon: ASCENDANT
 capture_root: canons/ASCENDANT/transcripts/live/captures
-next_sequence: 133
-total_captures: 96
-total_messages: 1575
+next_sequence: 134
+total_captures: 97
+total_messages: 1592
 last_capture:
-  id: CAP-ASC-20261115-000132
-  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261115-000132.md
-  sha256: c94131ab771b22fcd3ad4431546facfc173b36fc7b58b2c089dfae3a33db4ceb
-  message_count: 18
+  id: CAP-ASC-20261115-000133
+  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261115-000133.md
+  sha256: 15994d8f2de80e39cc6cac884d7b7997fef71730170c76c31a52893ba391f406
+  message_count: 17
   overlap_with_previous: 0
 last_message:
   role: USER
-  starts: "That will actually be enough I gave him a cookie too"
-  ends: "That will actually be enough I gave him a cookie too"
+  starts: "*I laugh* You should take him up on that offer, he's an excellent craftsman. I've seen some of his work"
+  ends: "*I laugh* You should take him up on that offer, he's an excellent craftsman. I've seen some of his work"
