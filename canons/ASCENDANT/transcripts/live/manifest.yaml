@@ -3,16 +3,16 @@
 schema: pathweave-live-capture-manifest/v2
 canon: ASCENDANT
 capture_root: canons/ASCENDANT/transcripts/live/captures
-next_sequence: 122
-total_captures: 85
-total_messages: 1413
+next_sequence: 123
+total_captures: 86
+total_messages: 1430
 last_capture:
-  id: CAP-ASC-20261113-000121
-  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261113-000121.md
-  sha256: bc6cabadab8da57f979be84d157f16ac30aefe7696ca2da13787a81c39230fe2
+  id: CAP-ASC-20261115-000122
+  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261115-000122.md
+  sha256: 36d3a8ba635ae4a6fd398ea803e1709f25bee5484cc7e1337c8527c2ec16797a
   message_count: 17
   overlap_with_previous: 0
 last_message:
   role: USER
-  starts: "Yeah I want a fight too. Straight arena, same safety measures to prevent death. *i look to valdemar* What kind of restraints and restrictions? I want a fight, n"
-  ends: "fight too. Straight arena, same safety measures to prevent death. *i look to valdemar* What kind of restraints and restrictions? I want a fight, not a steamroll"
+  starts: "*i kiss her softly and smile*"
+  ends: "*i kiss her softly and smile*"
