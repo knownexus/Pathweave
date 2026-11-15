@@ -3,16 +3,16 @@
 schema: pathweave-live-capture-manifest/v2
 canon: ASCENDANT
 capture_root: canons/ASCENDANT/transcripts/live/captures
-next_sequence: 128
-total_captures: 91
-total_messages: 1495
+next_sequence: 129
+total_captures: 92
+total_messages: 1512
 last_capture:
-  id: CAP-ASC-20261115-000127
-  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261115-000127.md
-  sha256: 02b2011b53518b5bf9a509a35d60cff4b004d41bd6c424e082b63196ffb0e7cd
+  id: CAP-ASC-20261115-000128
+  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261115-000128.md
+  sha256: 123372a4666765cb49a6e6d8814c2d4ebbf4b31a1bc19f14a1b9a3a9d492a14b
   message_count: 17
-  overlap_with_previous: 1
+  overlap_with_previous: 0
 last_message:
   role: USER
-  starts: "*i watch from her arm*"
-  ends: "*i watch from her arm*"
+  starts: "-umbra: I think I'd like to tell her myself first, and then invite you in afterwards if that's okay? I want her to have the space to be vulnerable without feeli"
+  ends: "st, and then invite you in afterwards if that's okay? I want her to have the space to be vulnerable without feeling like she needs to be composed Infront of you"
