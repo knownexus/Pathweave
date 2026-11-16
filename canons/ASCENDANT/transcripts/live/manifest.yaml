@@ -3,16 +3,16 @@
 schema: pathweave-live-capture-manifest/v2
 canon: ASCENDANT
 capture_root: canons/ASCENDANT/transcripts/live/captures
-next_sequence: 136
-total_captures: 99
-total_messages: 1625
+next_sequence: 137
+total_captures: 100
+total_messages: 1644
 last_capture:
-  id: CAP-ASC-20261115-000135
-  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261115-000135.md
-  sha256: dce0a16246e51d707c01c270766a98741e66e0cb2912a50d1db8a5031ae2824f
-  message_count: 15
+  id: CAP-ASC-20261116-000136
+  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261116-000136.md
+  sha256: 2f3f20ae0a0d12fcfda5f2c49ef65191bdf60af1feb2ae41200677cbc516218f
+  message_count: 19
   overlap_with_previous: 0
 last_message:
   role: USER
-  starts: "Not especially The same amount of drain as full body phasing normally causes, no change due to full submersion And no lag or instability that I could detect, an"
-  ends: "trainee. I'm generally seen as \"acceptable but not proficient\" by my combat instructors. So I'm crediting the suit and prep time with more than I would normally"
+  starts: "Good *i smile* Because it'd mean the world to me to have you there Even if you are crying"
+  ends: "Good *i smile* Because it'd mean the world to me to have you there Even if you are crying"
