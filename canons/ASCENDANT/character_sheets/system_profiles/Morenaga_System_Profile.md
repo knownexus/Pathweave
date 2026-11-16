@@ -31,33 +31,46 @@
 
 Intelligence-led (infrastructure reasoning), Perception and Willpower high; physically average.
 
-## Resource pools [C rule, I inputs]
-| Pool | Maximum | Basis |
-|---|---:|---|
-| Health | 281,000 | Vitality 28,100 × 10 |
-| Mana | 418,000 | Wisdom 41,800 × 10 |
-| Stamina | 267,000 | Endurance 26,700 × 10 |
+## Resources
+Maximums use the canon method on the attributes above ([C] rule, [I] inputs). Recovery, cost units and potion sizes use the house system in `00_RESOURCE_SYSTEM_HOUSE_RULE.md` ([I], owner-approved 16 Nov 2026).
 
-Rule [C]: each point gives 10 (Vitality → Health, Wisdom → Mana, Endurance → Stamina) unless a skill or item changes it (Primal Hunter 8.15.29; see the index). Rounded down, as status screens do. Morenaga's race (Minaga, Severed) is a Unique Lifeform, not one of the enlightened races the ×10 standard is stated for (8.15.29); no racial pool skill is established, so ×10 is assumed [I]. No skill, title or item on this profile changes a pool. Recalculate if the attributes change.
+| | Health | Mana | Stamina |
+|---|---:|---:|---:|
+| **Maximum** | **281,000** | **418,000** | **267,000** |
+| Calculated from | Vitality 28,100 × 10 | Wisdom 41,800 × 10 | Endurance 26,700 × 10 |
+| Empty to full | about 20 days | 3.3 h meditating | 3.3 h meditating |
+| Standard potion (one per hour) | 84,300 | 125,400 | 80,100 |
 
-## Resource use and regeneration [house system, I]
-| Measure | Value |
-|---|---:|
-| 1 Mana unit (Wisdom ÷ 10) | 4,180 |
-| 1 Exertion unit ((Strength + Agility) ÷ 20) | 2,680 |
-| Mana per hour, awake | 42,300 |
-| Mana per hour, sleeping (×3) | 126,900 |
-| Mana per hour, meditating (×3) | 126,900 |
-| Mana, empty to full while meditating | 3.3 h |
-| Stamina per hour, resting awake | 26,700 |
-| Stamina per hour, sleeping (×3) | 80,100 |
-| Stamina per hour, meditating (×3) | 80,100 |
-| Stamina, empty to full while meditating | 3.3 h |
-| Health per hour (above 50% / 25–50% / below 25%) | 873 / 655 / 349 |
-| Health, 0 to full naturally | 20 days |
-| Standard potion, about 30% of pool (Health / Mana / Stamina) | 84,300 / 125,400 / 80,100 |
+| Recovery | Per second | Per minute | Per hour |
+|---|---:|---:|---:|
+| Health, above 50% | 0.24 | 14.5 | 873 |
+| Health, 25% to 50% | 0.18 | 10.9 | 655 |
+| Health, below 25% | 0.10 | 5.82 | 349 |
+| Mana, awake (including combat) | 11.8 | 705 | 42,300 |
+| Mana, asleep | 35.2 | 2,115 | 126,900 |
+| Mana, meditating | 35.2 | 2,115 | 126,900 |
+| Stamina, active or in combat | 0 | 0 | 0 |
+| Stamina, at rest | 7.42 | 445 | 26,700 |
+| Stamina, asleep | 22.2 | 1,335 | 80,100 |
+| Stamina, meditating | 22.2 | 1,335 | 80,100 |
 
-From the house system in `00_RESOURCE_SYSTEM_HOUSE_RULE.md` (owner-approved 16 Nov 2026): invented numbers fitted to canon data, normal mana density. Meditation: Meditate assumed (×3); no meditation skill is listed on this profile. Stamina does not recover in combat or light activity. Fighting without skills costs 5 Exertion units an hour. Recalculate if the attributes change.
+**Spending**
+- 1 Mana unit = 4,180 Mana (Wisdom ÷ 10).
+- 1 Exertion unit = 2,680 Stamina ((Strength + Agility) ÷ 20).
+- Skill costs are counted in these units; the tiers are in the house system.
+- Fighting without skills costs 3.72 Stamina a second, 223 a minute, 13,400 an hour (5 Exertion units an hour).
+
+**Recovery notes**
+- Health recovers more slowly when hurt, as the table shows. Sleep and meditation do not speed it up.
+- Stamina recovers only at rest, asleep or meditating.
+- Meditation skill: none is listed on this profile, so basic Meditate is assumed (Mana and Stamina recovery × 3).
+- Figures assume normal mana density. Potions share a one-hour cooldown.
+
+**Where the maximums come from**
+- Each point gives 10 (Vitality → Health, Wisdom → Mana, Endurance → Stamina) unless a skill or item changes it (Primal Hunter 8.15.29; see the index). Results are rounded down, as status screens do.
+- Morenaga's race (Minaga, Severed) is a Unique Lifeform, not one of the enlightened races the ×10 standard is stated for (8.15.29). No racial pool skill is established, so ×10 is assumed [I].
+- No skill, title or item on this profile changes a maximum.
+- Recalculate everything in this section if the attributes change.
 
 ## Titles
 - [S] Unique Lifeform status.

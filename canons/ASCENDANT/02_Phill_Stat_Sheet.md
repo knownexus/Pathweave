@@ -148,7 +148,32 @@ Percentage stack: base ×1.85 (10 + 30 + 10 + 5 + 30 percent). Racial skills add
 
 **Resource pools (current, native only):** Health 590,490 (Vitality ×10); Mana 818,488 (Wisdom ×12.5, rounded); Stamina 732,113 (Endurance ×11.5).
 
-**Resource use and regeneration (house system, native stats; owner-approved 16 Nov 2026):** 1 Mana unit 6,548; 1 Exertion unit 6,640. Mana per hour 77,070 awake, 231,210 sleeping or meditating (empty to full in 3.5 h). Stamina per hour 63,662 resting awake, 190,986 sleeping or meditating (empty to full in 3.8 h); none in combat or light activity. Health per hour 1,548 above 50% Health, 1,161 from 25–50%, 619 below 25% (0 to full in about 23 days). Meditate assumed (×3); none of Phill's own skills are applied. Rules, costs and potions: `character_sheets/system_profiles/00_RESOURCE_SYSTEM_HOUSE_RULE.md`.
+**Resource use and regeneration (house system, native stats; owner-approved 16 Nov 2026):**
+
+| | Health | Mana | Stamina |
+|---|---:|---:|---:|
+| **Maximum** | **590,490** | **818,488** | **732,113** |
+| Calculated from | Vitality 59,049 × 10 | Wisdom 65,479 × 12.5 | Endurance 63,662 × 11.5 |
+| Empty to full | about 23 days | 3.5 h meditating | 3.8 h meditating |
+| Standard potion (one per hour) | 177,147 | 245,546 | 219,634 |
+
+| Recovery | Per second | Per minute | Per hour |
+|---|---:|---:|---:|
+| Health, above 50% | 0.43 | 25.8 | 1,548 |
+| Health, 25% to 50% | 0.32 | 19.4 | 1,161 |
+| Health, below 25% | 0.17 | 10.3 | 619 |
+| Mana, awake (including combat) | 21.4 | 1,284 | 77,070 |
+| Mana, asleep | 64.2 | 3,854 | 231,210 |
+| Mana, meditating | 64.2 | 3,854 | 231,210 |
+| Stamina, active or in combat | 0 | 0 | 0 |
+| Stamina, at rest | 17.7 | 1,061 | 63,662 |
+| Stamina, asleep | 53.1 | 3,183 | 190,986 |
+| Stamina, meditating | 53.1 | 3,183 | 190,986 |
+
+- **Spending:** 1 Mana unit = 6,548 Mana; 1 Exertion unit = 6,640 Stamina. Fighting without skills costs 9.22 Stamina a second, 553 a minute, 33,198 an hour.
+- **Health when hurt:** slower, as the table shows. Sleep and meditation do not speed it up.
+- **Assumptions:** basic Meditate (× 3); none of Phill's own skills are applied; normal mana density.
+- **Rules, costs and potions:** `character_sheets/system_profiles/00_RESOURCE_SYSTEM_HOUSE_RULE.md`.
 
 **Equipment re-levelled:** the +60,217 total is unchanged. Water-filling the effective values gives a common level of about 69,432 for Strength, Endurance, Vitality, Toughness, Wisdom and Intelligence (Wisdom and Intelligence are 1 lower by rounding); Agility, Perception and Willpower are already above it and get none.
 

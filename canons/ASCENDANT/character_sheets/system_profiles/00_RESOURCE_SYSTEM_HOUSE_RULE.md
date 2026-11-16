@@ -109,20 +109,58 @@ The owner of a skill chooses how much to put in; more units in means a stronger 
 
 ## 7. Worked values (current profiles)
 
-Mana and Stamina "to full" are from empty while meditating in normal density. Health is per hour above 50%, with time from 0 to full across the slower bands. Phill uses his native stats, as his pools do. Meditation skill assumed: Jake Sacred (×5), Mira Legendary (×4), everyone else Meditate (×3); Jake includes his mask and blood. Values from invented attributes are invented too.
+Each character's own sheet has these figures in one table. Phill uses his native stats, as his pools do. Values from invented attributes are invented too.
 
-| Character | 1 MU | 1 EU | Mana/h awake | Mana/h meditating | Mana to full | Stamina/h meditating | Stamina to full | Health/h | Health 0→full |
-|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| Phill | 6,548 | 6,640 | 77,070 | 231,210 | 3.5 h | 190,986 | 3.8 h | 1,548 | 23 days |
-| Jake Thayne | 4,478 | 5,081 | 61,260 | 306,300 | 2.3 h | 155,070 | 2.5 h | 1,278 | 20 days |
-| Caleb Thayne | 5,120 | 2,820 | 58,400 | 175,200 | 2.9 h | 72,900 | 3.3 h | 865 | 19 days |
-| Miranda Wells | 5,260 | 1,720 | 46,200 | 138,600 | 3.8 h | 65,700 | 3.3 h | 918 | 18 days |
-| Morenaga | 4,180 | 2,680 | 42,300 | 126,900 | 3.3 h | 80,100 | 3.3 h | 873 | 20 days |
-| Billy | 3,890 | 4,265 | 39,800 | 119,400 | 3.3 h | 89,400 | 3.3 h | 952 | 20 days |
-| Arnold | 3,840 | 2,235 | 36,800 | 110,400 | 3.5 h | 78,300 | 3.3 h | 702 | 21 days |
-| Mira | 3,680 | 3,735 | 30,200 | 120,800 | 3.0 h | 113,600 | 2.5 h | 884 | 18 days |
-| Art | 3,390 | 3,695 | 27,900 | 83,700 | 4.1 h | 78,900 | 3.3 h | 800 | 18 days |
-| Blue | 2,460 | 2,565 | 28,900 | 86,700 | 2.8 h | 66,300 | 3.3 h | 711 | 18 days |
+- **Meditation skill assumed:** Jake Sacred (×5), Mira Legendary (×4), everyone else Meditate (×3).
+- **Jake** includes his mask (+50% Mana) and Blood of the Malefic One (+25% Health).
+- **Mana and Stamina** times are from empty while meditating in normal mana density.
+- **Health** time is from 0 to full across the slower bands.
+- **Per second and per minute:** divide an hourly figure by 3,600 or by 60. Each character's sheet lists all three.
+
+**Pool sizes and cost units**
+
+| Character | Max Health | Max Mana | Max Stamina | 1 Mana unit | 1 Exertion unit |
+|---|---:|---:|---:|---:|---:|
+| Phill | 590,490 | 818,488 | 732,113 | 6,548 | 6,640 |
+| Jake Thayne | 414,087 | 699,718 | 387,675 | 4,478 | 5,081 |
+| Caleb Thayne | 269,000 | 512,000 | 243,000 | 5,120 | 2,820 |
+| Miranda Wells | 274,000 | 526,000 | 219,000 | 5,260 | 1,720 |
+| Morenaga | 281,000 | 418,000 | 267,000 | 4,180 | 2,680 |
+| Billy | 316,000 | 389,000 | 298,000 | 3,890 | 4,265 |
+| Arnold | 247,000 | 384,000 | 261,000 | 3,840 | 2,235 |
+| Mira | 262,000 | 368,000 | 284,000 | 3,680 | 3,735 |
+| Art | 234,000 | 339,000 | 263,000 | 3,390 | 3,695 |
+| Blue | 208,000 | 246,000 | 221,000 | 2,460 | 2,565 |
+
+**Mana and Stamina recovery per hour**
+
+| Character | Meditation | Mana awake | Mana meditating | Mana empty to full | Stamina meditating | Stamina empty to full |
+|---|---:|---:|---:|---:|---:|---:|
+| Phill | ×3 | 77,070 | 231,210 | 3.5 h | 190,986 | 3.8 h |
+| Jake Thayne | ×5 | 61,260 | 306,300 | 2.3 h | 155,070 | 2.5 h |
+| Caleb Thayne | ×3 | 58,400 | 175,200 | 2.9 h | 72,900 | 3.3 h |
+| Miranda Wells | ×3 | 46,200 | 138,600 | 3.8 h | 65,700 | 3.3 h |
+| Morenaga | ×3 | 42,300 | 126,900 | 3.3 h | 80,100 | 3.3 h |
+| Billy | ×3 | 39,800 | 119,400 | 3.3 h | 89,400 | 3.3 h |
+| Arnold | ×3 | 36,800 | 110,400 | 3.5 h | 78,300 | 3.3 h |
+| Mira | ×4 | 30,200 | 120,800 | 3.0 h | 113,600 | 2.5 h |
+| Art | ×3 | 27,900 | 83,700 | 4.1 h | 78,900 | 3.3 h |
+| Blue | ×3 | 28,900 | 86,700 | 2.8 h | 66,300 | 3.3 h |
+
+**Health recovery**
+
+| Character | Per hour above 50% | 25% to 50% | Below 25% | 0 to full |
+|---|---:|---:|---:|---:|
+| Phill | 1,548 | 1,161 | 619 | 23 days |
+| Jake Thayne | 1,278 | 958 | 511 | 20 days |
+| Caleb Thayne | 865 | 649 | 346 | 19 days |
+| Miranda Wells | 918 | 688 | 367 | 18 days |
+| Morenaga | 873 | 655 | 349 | 20 days |
+| Billy | 952 | 714 | 381 | 20 days |
+| Arnold | 702 | 526 | 281 | 21 days |
+| Mira | 884 | 663 | 353 | 18 days |
+| Art | 800 | 600 | 320 | 18 days |
+| Blue | 711 | 533 | 284 | 18 days |
 
 Example: Mira looses a Major arrow at 15 MU and 20 EU. That costs 55,200 Mana (15% of her pool) and 74,700 Stamina (26%). Awake, the Mana returns in under 2 hours; the Stamina needs about 40 minutes of meditation or a stamina potion.
 
