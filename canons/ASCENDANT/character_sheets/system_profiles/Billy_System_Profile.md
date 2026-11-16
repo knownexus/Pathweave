@@ -31,6 +31,34 @@
 
 Close to Jake's shape (a Viper-style hunter) but without Jake's prodigy titles; strong Strength and Toughness for close combat.
 
+## Resource pools [C rule, I inputs]
+| Pool | Maximum | Basis |
+|---|---:|---|
+| Health | 316,000 | Vitality 31,600 × 10 |
+| Mana | 389,000 | Wisdom 38,900 × 10 |
+| Stamina | 298,000 | Endurance 29,800 × 10 |
+
+Rule [C]: each point gives 10 (Vitality → Health, Wisdom → Mana, Endurance → Stamina) unless a skill or item changes it (Primal Hunter 8.15.29; see the index). Rounded down, as status screens do. No skill, title or item on this profile changes a pool. Recalculate if the attributes change.
+
+## Resource use and regeneration [house system, I]
+| Measure | Value |
+|---|---:|
+| 1 Mana unit (Wisdom ÷ 10) | 3,890 |
+| 1 Exertion unit ((Strength + Agility) ÷ 20) | 4,265 |
+| Mana per hour, awake | 39,800 |
+| Mana per hour, sleeping (×3) | 119,400 |
+| Mana per hour, meditating (×3) | 119,400 |
+| Mana, empty to full while meditating | 3.3 h |
+| Stamina per hour, resting awake | 29,800 |
+| Stamina per hour, sleeping (×3) | 89,400 |
+| Stamina per hour, meditating (×3) | 89,400 |
+| Stamina, empty to full while meditating | 3.3 h |
+| Health per hour (above 50% / 25–50% / below 25%) | 952 / 714 / 381 |
+| Health, 0 to full naturally | 20 days |
+| Standard potion, about 30% of pool (Health / Mana / Stamina) | 94,800 / 116,700 / 89,400 |
+
+From the house system in `00_RESOURCE_SYSTEM_HOUSE_RULE.md` (owner-approved 16 Nov 2026): invented numbers fitted to canon data, normal mana density. Meditation: Meditate assumed (×3); no meditation skill is listed on this profile. Stamina does not recover in combat or light activity. Fighting without skills costs 5 Exertion units an hour. Recalculate if the attributes change.
+
 ## Titles [I]
 Severed Yet Whole (for surviving severance as an independent person; no numbers); Evolution (C-grade); Dungeoneer XI; Labyrinth Delver (150 sections) [S fact].
 

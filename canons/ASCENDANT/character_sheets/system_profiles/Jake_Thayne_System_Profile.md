@@ -34,6 +34,34 @@
 
 Canon level-349 values [C] (Health 414,087; Mana 699,718; Stamina 387,675 at that status), plus **[Long-Suffering Companion]** +50 Toughness and +50 Willpower [S] added flat (the percentage multiplier on that +50 is not established). Equipment attributes are not included; the Aegis adds +50% reaction, speed and strength while deployed (see Equipment).
 
+## Resource pools [C]
+| Pool | Maximum | Basis |
+|---|---:|---|
+| Health | 414,087 | Vitality 33,127 × 12.5 ([Anomalous Arcane Soul]) |
+| Mana | 699,718 | Wisdom 44,782 × 15.625 (12.5 per point × 1.25 from his mask's +25% maximum mana) |
+| Stamina | 387,675 | Endurance 31,014 × 12.5 ([Anomalous Arcane Soul]) |
+
+These match his canon level-349 status. [Anomalous Arcane Soul] (Mythical race skill, Primal Hunter 14.65.23) makes each point of Wisdom, Vitality and Endurance give 12.5 rather than 10; the extra ×1.25 on Mana matches the +25% maximum mana of his mask (Mask of the Fallen King, 2.40.80, later the Mask of the Golden Forest King listed under Equipment); his canon statuses show Mana at 12.5 per point (10 × 1.25) from Book 2 and at 15.625 (12.5 × 1.25) from Book 8 onward. [Long-Suffering Companion] adds Toughness and Willpower only, so it does not change any pool. Equipment attributes are not added, as above.
+
+## Resource use and regeneration [house system, I]
+| Measure | Value |
+|---|---:|
+| 1 Mana unit (Wisdom ÷ 10) | 4,478 |
+| 1 Exertion unit ((Strength + Agility) ÷ 20) | 5,081 |
+| Mana per hour, awake | 61,260 |
+| Mana per hour, sleeping (×3) | 183,780 |
+| Mana per hour, meditating (×5) | 306,300 |
+| Mana, empty to full while meditating | 2.3 h |
+| Stamina per hour, resting awake | 31,014 |
+| Stamina per hour, sleeping (×3) | 93,042 |
+| Stamina per hour, meditating (×5) | 155,070 |
+| Stamina, empty to full while meditating | 2.5 h |
+| Health per hour (above 50% / 25–50% / below 25%) | 1,278 / 958 / 511 |
+| Health, 0 to full naturally | 20 days |
+| Standard potion, about 30% of pool (Health / Mana / Stamina) | 124,226 / 209,915 / 116,302 |
+
+From the house system in `00_RESOURCE_SYSTEM_HOUSE_RULE.md` (owner-approved 16 Nov 2026): invented numbers fitted to canon data, normal mana density. Meditation: [Sage's Meditation of Enlightenment] (Sacred), ×5. Includes his mask (+50% Mana regeneration) and Blood of the Malefic One (+25% Health regeneration). Stamina does not recover in combat or light activity. Fighting without skills costs 5 Exertion units an hour. Recalculate if the attributes change.
+
 ## Titles
 - Canon at level 349 [C]: Forerunner of the New World; Bloodline Patriarch; Holder of a Primordial's True Blessing; Dungeoneer XV; Dungeon Pioneer XV; Prodigious Slayer of the Mighty; Kingslayer; Nobility: Duke; Progenitor of the 93rd Universe; Prodigious Arcanist; Perfect Evolution (D-grade); Premier Treasure Hunter; Myth Originator; Progenitor of Myriad Paths; Perfect Evolution (C-grade); Nevermore All-Star Challenger; Peerless Conqueror of Nevermore; Sacred Prodigy; Dragonslayer.
 - Story [S]: **[Long-Suffering Companion]** (+50 Toughness, +50 Willpower; slightly improves mental resistance to exasperation caused by allies). "Primary Cranial Affection Implementor" is a joke title, not a System title.
