@@ -1,0 +1,44 @@
+# ASCENDANT legacy transcript packages — retired active registry entries
+# Historical source records preserved at owner's request on 2026-11-16.
+# The original manifests, shards and source evidence are not deleted. These
+# entries are not part of the active transcript semantic-index queue.
+schema: pathweave-retired-transcript-packages/v1
+canon: ASCENDANT
+retired_from_active_registry: true
+packages:
+  - order: 001
+    id: TX-ASC-20261007-001
+    date: 2026-10-07
+    manifest: transcripts/sessions/2026-10-07/TX-ASC-20261007-001/manifest.yaml
+  - order: 002
+    id: TX-ASC-20261007-002
+    date: 2026-10-07
+    manifest: transcripts/sessions/2026-10-07/TX-ASC-20261007-002/manifest.yaml
+  - order: 003
+    id: TX-ASC-20261010-001
+    date: 2026-10-10
+    manifest: transcripts/sessions/2026-10-10/TX-ASC-20261010-001/manifest.yaml
+  - order: 004
+    id: TX-ASC-20261011-001
+    date: 2026-10-11
+    manifest: transcripts/sessions/2026-10-11/TX-ASC-20261011-001/manifest.yaml
+  - order: 005
+    id: TX-ASC-20261012-001
+    date: 2026-10-12
+    manifest: transcripts/sessions/2026-10-12/TX-ASC-20261012-001/manifest.yaml
+  - order: 006
+    id: TX-ASC-20261012-002
+    date: 2026-10-12
+    manifest: transcripts/sessions/2026-10-12/TX-ASC-20261012-002/manifest.yaml
+  - order: 007
+    id: TX-ASC-20261015-001
+    date: 2026-10-15
+    manifest: transcripts/sessions/2026-10-15/TX-ASC-20261015-001/manifest.yaml
+  - order: 008
+    id: TX-ASC-20261016-001
+    date: 2026-10-16
+    manifest: transcripts/sessions/2026-10-16/TX-ASC-20261016-001/manifest.yaml
+  - order: 009
+    id: TX-ASC-20261018-002
+    date: 2026-10-18
+    manifest: transcripts/sessions/2026-10-18/TX-ASC-20261018-002/manifest.yaml

@@ -1,6 +1,8 @@
 # ASCENDANT Transcript Index
 
-**Purpose:** human-readable chronology for ASCENDANT transcript/source evidence. Machine routing and source identity live in `transcripts/packages.yaml`; each imported source has a stable `TX-*` package ID and its own `manifest.yaml`.
+**Purpose:** human-readable chronology for ASCENDANT transcript/source evidence. Active machine routing and source identity live in `transcripts/packages.yaml`; each imported source has a stable `TX-*` package ID and its own `manifest.yaml`.
+
+**Historical package retirement (2026-11-16):** At the owner's request, the nine early packages numbered 001–009 below were removed from the active `transcripts/packages.yaml` registry. Their original registry entries are preserved in `transcripts/legacy_packages.yaml`, and their manifests and immutable shards remain intact for historical callbacks and source lookup. These entries are no longer in the active semantic-index queue. The remaining package IDs and order numbers are unchanged.
 
 **Legacy naming note:** this canon was named `ALT` before 2026-10-10. Historical checkpoint/sync/coverage IDs beginning `ALT-...` remain unchanged for audit continuity.
 
