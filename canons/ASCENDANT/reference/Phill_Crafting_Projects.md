@@ -52,6 +52,7 @@
 | Time-perware | Phill (with Aeon, Mira) | Not established | Stalled |
 | Enchanted pajamas | Phill, Umbra, Jake Thayne, Caleb | Not established | Promised |
 | Chocolate cake for Varun's tea | Keth Varun's tea | — | Decorated; delivery pending |
+| **The Good Apron** (crafting apron; design finalised OOC) | Phill | **Legendary** (intended) | Proposed — approved design; not made in canon |
 | **Black Meridian** | Siege operators / future Phill project | Divine (target) | Proposed — OOC design only; unbuilt |
 | **The Last Whisper** | Specialist assassin / possible Court candidate | Divine (target) | Proposed — OOC design only; unbuilt |
 | **Crownbreaker** | Heavy assault specialist | Divine (target) | Proposed — OOC design only; unbuilt |
@@ -396,6 +397,24 @@ A proposed Divine evolution of Phill's existing two short swords, preserving the
 - **Unbroken Pair:** Repairs damage from compatible supplied material while preserving each blade's distinct surviving Records and development, without resetting them to a historical template.
 
 **Scope / caveat:** Future design only: Phill's present paired short swords remain completed and unchanged until an actual in-story refounding is chosen and accomplished. Neither sword copies Phill's Transcendent skills.
+
+#### Approved personal crafting attire — OOC design finalised 16 November 2026
+
+##### [The Good Apron (Legendary)]
+
+**Intended use:** Phill's everyday protective workshop apron. **Status:** OOC design approved by owner; **proposed and unbuilt** in persistent canon, with Legendary as intended rarity rather than an issued System Identify result.
+
+A practical charcoal-black monster-hide crafting apron with reinforced stitching, dark-copper fittings, cross-back straps, useful pockets and tool loops. Appears comfortably worn-in, without visible magical decoration. The enchantments improve personal safety, convenience, documentation and maintenance; they do **not** craft for Phill, supply extra shadow arms or improve his technique automatically.
+
+**Proposed enchantments:**
+
+- **A Workshop in Every Pocket:** Links the apron's pockets to multiple registered and authorised workstations. Reaching into a pocket retrieves a selected real tool or material from the connected bench, even when it would not physically fit in the pocket. Placing the item back into the pocket returns it to its **exact original workstation position and orientation**; transfers preserve its physical and magical state. No creation of materials or access to an unauthorised workstation.
+- **Artificer's Second Skin:** Maintains an invisible, form-fitting **full-body** protective field, including exposed hands and face. Continuously dissipates dangerous physical force, heat, corrosive energies and magical discharge before they reach the wearer, drawing on the apron's power. Particularly severe attacks or accidents may exhaust or overwhelm it.
+- **The Craftsman's Black Box:** Automatically retains a rolling, observation-grounded record of the active workspace. On accidents, mishaps or dangerous near misses, seals the relevant preceding and subsequent observations, including movement, material state and mana activity, for later review and export to a journal or structured incident report. Deliberately initiated experiments may be logged **separately** rather than misclassified as accidents. Does not invent causes or unobserved evidence.
+- **Purifying Fabric:** Continuously cleans soot, dirt, stains and ordinary contaminants from the apron and separates hazardous chemical or magical residue from its surface. Dangerous substances are collected in an isolated, replaceable containment pocket for safe disposal rather than released into the workshop.
+- **The Apron Endures:** Self-repairs tears, burns, punctures, worn stitching and damaged enchantment channels using surviving material, mana and compatible stored replacement resources where needed. Reconstructs the apron without erasing its familiar wear and character.
+
+**Design notes:** The apron offers powerful workplace protection and quality-of-life improvements, but neither duplicates Phill's manual Shadow techniques nor performs crafting tasks for him. It is separate from the **Legendary Apron of Myriad Recipes**, the established culinary apron whose three fixed effects remain unchanged. Approval of this design does not establish an in-story crafting event, an additional equipped item, a bonus to attributes, or a new System-recognised equipment result.
 
 ### Stalled
 
