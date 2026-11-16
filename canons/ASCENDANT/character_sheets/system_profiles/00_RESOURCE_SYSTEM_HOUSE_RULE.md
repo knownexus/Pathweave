@@ -1,10 +1,10 @@
 **BRANCH GUARD:** ASCENDANT persistent canon only.
 
-# Resource use and regeneration — house system (DRAFT v2)
+# Resource use and regeneration — house system
 
-**Status: DRAFT. Not in use until Phill approves it.** Primal Hunter canon gives no formula for regeneration or costs; Jake wishes the System would send "a spreadsheet of how exactly stats worked" (1.42.51). This system keeps every canon fact found in `reference/Primal_Hunter_Canon/` and fills the gaps with invented numbers fitted to canon data points. **[C]** = stated in canon (paragraph cited); **[I]** = invented here. Section 8 lists the canon data used.
+**Status: approved by Phill on 16 Nov 2026 as the ASCENDANT house system; in use.** It is a reference layer: higher-authority canon and later owner rulings win on conflict. Primal Hunter canon gives no formula for regeneration or costs; Jake wishes the System would send "a spreadsheet of how exactly stats worked" (1.42.51). This system keeps every canon fact found in `reference/Primal_Hunter_Canon/` and fills the gaps with invented numbers fitted to canon data points. **[C]** = stated in canon (paragraph cited); **[I]** = invented here. Section 8 lists the canon data used.
 
-v2 replaces the regeneration-only v1: Mana and Stamina now refill about three times faster under meditation (canon shows "a few hours" at every grade), and costs, potions and pool limits are added.
+Each character's own values are on their System Profile; Phill's are in `../../02_Phill_Stat_Sheet.md` §1.2.
 
 ## 1. The three pools
 
@@ -154,4 +154,4 @@ Example: Mira looses a Major arrow at 15 MU and 20 EU. That costs 55,200 Mana (1
 - **Mana and Stamina speed:** change the ×3 meditation multiplier. ×2 gives about 5 hours to full; ×4 gives 2.5.
 - **Health speed:** the 0.75 power and 0.5 coefficient are fitted together. A power of 0.85 with a coefficient of 0.25 keeps the E-grade results and makes C-grade natural healing about 40% faster.
 - **Fight length:** 5 EU per hour lets a balanced build fight without skills for most of a day; skills, Limit Break and wounds are what end fights sooner. Raise it for shorter fights.
-- **Still needing a ruling:** which meditation skill each character has; Phill's own skills; whether any story equipment has upkeep.
+- **Still needing a ruling:** which meditation skill each character has (only Jake's and Mira's are listed; everyone else is assumed to have Meditate); how Phill's own skills change his values; whether any story equipment has upkeep.

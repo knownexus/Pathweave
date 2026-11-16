@@ -148,6 +148,8 @@ Percentage stack: base ×1.85 (10 + 30 + 10 + 5 + 30 percent). Racial skills add
 
 **Resource pools (current, native only):** Health 590,490 (Vitality ×10); Mana 818,488 (Wisdom ×12.5, rounded); Stamina 732,113 (Endurance ×11.5).
 
+**Resource use and regeneration (house system, native stats; owner-approved 16 Nov 2026):** 1 Mana unit 6,548; 1 Exertion unit 6,640. Mana per hour 77,070 awake, 231,210 sleeping or meditating (empty to full in 3.5 h). Stamina per hour 63,662 resting awake, 190,986 sleeping or meditating (empty to full in 3.8 h); none in combat or light activity. Health per hour 1,548 above 50% Health, 1,161 from 25–50%, 619 below 25% (0 to full in about 23 days). Meditate assumed (×3); none of Phill's own skills are applied. Rules, costs and potions: `character_sheets/system_profiles/00_RESOURCE_SYSTEM_HOUSE_RULE.md`.
+
 **Equipment re-levelled:** the +60,217 total is unchanged. Water-filling the effective values gives a common level of about 69,432 for Strength, Endurance, Vitality, Toughness, Wisdom and Intelligence (Wisdom and Intelligence are 1 lower by rounding); Agility, Perception and Willpower are already above it and get none.
 
 ### 1.3 Transcendent abilities (confirmed count: 9 — [Precognative Analysis] sixth; [Wounds the Soul Remembers] seventh; [Instincts of the Unwritten Hunt] eighth; [Stride Through Cause and Connection] ninth)

@@ -42,6 +42,25 @@ Archer build: Perception and Agility lead, Wisdom supports wind magic; low Tough
 
 Rule [C]: each point gives 10 (Vitality → Health, Wisdom → Mana, Endurance → Stamina) unless a skill or item changes it (Primal Hunter 8.15.29; see the index). Rounded down, as status screens do. No skill, title or item on this profile changes a pool. Recalculate if the attributes change.
 
+## Resource use and regeneration [house system, I]
+| Measure | Value |
+|---|---:|
+| 1 Mana unit (Wisdom ÷ 10) | 3,680 |
+| 1 Exertion unit ((Strength + Agility) ÷ 20) | 3,735 |
+| Mana per hour, awake | 30,200 |
+| Mana per hour, sleeping (×3) | 90,600 |
+| Mana per hour, meditating (×4) | 120,800 |
+| Mana, empty to full while meditating | 3.0 h |
+| Stamina per hour, resting awake | 28,400 |
+| Stamina per hour, sleeping (×3) | 85,200 |
+| Stamina per hour, meditating (×4) | 113,600 |
+| Stamina, empty to full while meditating | 2.5 h |
+| Health per hour (above 50% / 25–50% / below 25%) | 884 / 663 / 353 |
+| Health, 0 to full naturally | 18 days |
+| Standard potion, about 30% of pool (Health / Mana / Stamina) | 78,600 / 110,400 / 85,200 |
+
+From the house system in `00_RESOURCE_SYSTEM_HOUSE_RULE.md` (owner-approved 16 Nov 2026): invented numbers fitted to canon data, normal mana density. Meditation: Grove-Heart Meditation (Legendary), ×4. Stamina does not recover in combat or light activity. Fighting without skills costs 5 Exertion units an hour. Recalculate if the attributes change.
+
 ## Titles [I]
 Holder of a Godqueen's Divine Blessing; Evolution (D-grade); Perfect Evolution (C-grade); Dungeoneer XII; Dungeon Pioneer IV; Prodigious Slayer of the Mighty (+10% all); Nevermore Challenger (Floor 100 run).
 

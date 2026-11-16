@@ -41,6 +41,25 @@ Caster and leader build: Wisdom, Intelligence and Willpower lead.
 
 Rule [C]: each point gives 10 (Vitality → Health, Wisdom → Mana, Endurance → Stamina) unless a skill or item changes it (Primal Hunter 8.15.29; see the index). Rounded down, as status screens do. No skill, title or item on this profile changes a pool. Recalculate if the attributes change.
 
+## Resource use and regeneration [house system, I]
+| Measure | Value |
+|---|---:|
+| 1 Mana unit (Wisdom ÷ 10) | 5,260 |
+| 1 Exertion unit ((Strength + Agility) ÷ 20) | 1,720 |
+| Mana per hour, awake | 46,200 |
+| Mana per hour, sleeping (×3) | 138,600 |
+| Mana per hour, meditating (×3) | 138,600 |
+| Mana, empty to full while meditating | 3.8 h |
+| Stamina per hour, resting awake | 21,900 |
+| Stamina per hour, sleeping (×3) | 65,700 |
+| Stamina per hour, meditating (×3) | 65,700 |
+| Stamina, empty to full while meditating | 3.3 h |
+| Health per hour (above 50% / 25–50% / below 25%) | 918 / 688 / 367 |
+| Health, 0 to full naturally | 18 days |
+| Standard potion, about 30% of pool (Health / Mana / Stamina) | 82,200 / 157,800 / 65,700 |
+
+From the house system in `00_RESOURCE_SYSTEM_HOUSE_RULE.md` (owner-approved 16 Nov 2026): invented numbers fitted to canon data, normal mana density. Meditation: Meditate assumed (×3); no meditation skill is listed on this profile. Stamina does not recover in combat or light activity. Fighting without skills costs 5 Exertion units an hour. Recalculate if the attributes change.
+
 ## Titles [C]
 Forerunner of the New World; Holder of a Godqueen's Divine Blessing; Perfect Evolution (D-grade); Perfect Evolution (C-grade); a nobility title from Jake (Viscount, later Marquiss in canon; use the one current at this point).
 

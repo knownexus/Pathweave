@@ -43,6 +43,25 @@ Caster build: Willpower, Intelligence and Wisdom lead (the Dark Heavens pressure
 
 Rule [C]: each point gives 10 (Vitality → Health, Wisdom → Mana, Endurance → Stamina) unless a skill or item changes it (Primal Hunter 8.15.29; see the index). Rounded down, as status screens do. No skill, title or item on this profile changes a pool. Recalculate if the attributes change.
 
+## Resource use and regeneration [house system, I]
+| Measure | Value |
+|---|---:|
+| 1 Mana unit (Wisdom ÷ 10) | 5,120 |
+| 1 Exertion unit ((Strength + Agility) ÷ 20) | 2,820 |
+| Mana per hour, awake | 58,400 |
+| Mana per hour, sleeping (×3) | 175,200 |
+| Mana per hour, meditating (×3) | 175,200 |
+| Mana, empty to full while meditating | 2.9 h |
+| Stamina per hour, resting awake | 24,300 |
+| Stamina per hour, sleeping (×3) | 72,900 |
+| Stamina per hour, meditating (×3) | 72,900 |
+| Stamina, empty to full while meditating | 3.3 h |
+| Health per hour (above 50% / 25–50% / below 25%) | 865 / 649 / 346 |
+| Health, 0 to full naturally | 19 days |
+| Standard potion, about 30% of pool (Health / Mana / Stamina) | 80,700 / 153,600 / 72,900 |
+
+From the house system in `00_RESOURCE_SYSTEM_HOUSE_RULE.md` (owner-approved 16 Nov 2026): invented numbers fitted to canon data, normal mana density. Meditation: Meditate assumed (×3); no meditation skill is listed on this profile. Stamina does not recover in combat or light activity. Fighting without skills costs 5 Exertion units an hour. Recalculate if the attributes change.
+
 ## Titles
 - [C] Forerunner of the New World.
 - [I] Perfect Evolution (D-grade); Evolution (C-grade); Holder of a God's Divine Blessing; Nobility: Count (as Citylord of Skyggen); Unshaken Before the Divine (aura resistance; no numbers).

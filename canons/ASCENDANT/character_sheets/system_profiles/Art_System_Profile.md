@@ -41,6 +41,25 @@ Agility-led archer (aerial), Perception second; slightly below Mira overall beca
 
 Rule [C]: each point gives 10 (Vitality → Health, Wisdom → Mana, Endurance → Stamina) unless a skill or item changes it (Primal Hunter 8.15.29; see the index). Rounded down, as status screens do. No skill, title or item on this profile changes a pool. Recalculate if the attributes change.
 
+## Resource use and regeneration [house system, I]
+| Measure | Value |
+|---|---:|
+| 1 Mana unit (Wisdom ÷ 10) | 3,390 |
+| 1 Exertion unit ((Strength + Agility) ÷ 20) | 3,695 |
+| Mana per hour, awake | 27,900 |
+| Mana per hour, sleeping (×3) | 83,700 |
+| Mana per hour, meditating (×3) | 83,700 |
+| Mana, empty to full while meditating | 4.1 h |
+| Stamina per hour, resting awake | 26,300 |
+| Stamina per hour, sleeping (×3) | 78,900 |
+| Stamina per hour, meditating (×3) | 78,900 |
+| Stamina, empty to full while meditating | 3.3 h |
+| Health per hour (above 50% / 25–50% / below 25%) | 800 / 600 / 320 |
+| Health, 0 to full naturally | 18 days |
+| Standard potion, about 30% of pool (Health / Mana / Stamina) | 70,200 / 101,700 / 78,900 |
+
+From the house system in `00_RESOURCE_SYSTEM_HOUSE_RULE.md` (owner-approved 16 Nov 2026): invented numbers fitted to canon data, normal mana density. Meditation: Meditate assumed (×3); no meditation skill is listed on this profile. Stamina does not recover in combat or light activity. Fighting without skills costs 5 Exertion units an hour. Recalculate if the attributes change.
+
 ## Titles [I]
 Unbound Reflection (for becoming independent of a Colosseum image; no numbers); Evolution (D-grade); Perfect Evolution (C-grade); Dungeoneer X; Prodigious Slayer of the Mighty (+10% all); Co-General of the Fox Fort (joke-adjacent System recognition; no numbers).
 
