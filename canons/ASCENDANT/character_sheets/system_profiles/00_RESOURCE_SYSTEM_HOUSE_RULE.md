@@ -115,6 +115,7 @@ Each character's own sheet has these figures in one table. Phill uses his native
 - **Jake** includes his mask (+50% Mana) and Blood of the Malefic One (+25% Health).
 - **Mana and Stamina** times are from empty while meditating in normal mana density.
 - **Health** time is from 0 to full across the slower bands.
+- **Per second and per minute:** divide an hourly figure by 3,600 or by 60. Each character's sheet lists all three.
 
 **Pool sizes and cost units**
 

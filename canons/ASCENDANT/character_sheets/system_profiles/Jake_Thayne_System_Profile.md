@@ -41,21 +41,31 @@ Maximums use the canon method on the attributes above ([C]). Recovery, cost unit
 |---|---:|---:|---:|
 | **Maximum** | **414,087** | **699,718** | **387,675** |
 | Calculated from | Vitality 33,127 × 12.5 | Wisdom 44,782 × 15.625 | Endurance 31,014 × 12.5 |
-| Recovery per hour, awake | 1,278 | 61,260 | 31,014 at rest; 0 if active |
-| Recovery per hour, asleep | 1,278 | 183,780 | 93,042 |
-| Recovery per hour, meditating | 1,278 | 306,300 | 155,070 |
 | Empty to full | about 20 days | 2.3 h meditating | 2.5 h meditating |
 | Standard potion (one per hour) | 124,226 | 209,915 | 116,302 |
+
+| Recovery | Per second | Per minute | Per hour |
+|---|---:|---:|---:|
+| Health, above 50% | 0.35 | 21.3 | 1,278 |
+| Health, 25% to 50% | 0.27 | 16.0 | 958 |
+| Health, below 25% | 0.14 | 8.52 | 511 |
+| Mana, awake (including combat) | 17.0 | 1,021 | 61,260 |
+| Mana, asleep | 51.0 | 3,063 | 183,780 |
+| Mana, meditating | 85.1 | 5,105 | 306,300 |
+| Stamina, active or in combat | 0 | 0 | 0 |
+| Stamina, at rest | 8.62 | 517 | 31,014 |
+| Stamina, asleep | 25.8 | 1,551 | 93,042 |
+| Stamina, meditating | 43.1 | 2,584 | 155,070 |
 
 **Spending**
 - 1 Mana unit = 4,478 Mana (Wisdom ÷ 10).
 - 1 Exertion unit = 5,081 Stamina ((Strength + Agility) ÷ 20).
 - Skill costs are counted in these units; the tiers are in the house system.
-- Fighting without skills costs 25,406 Stamina an hour (5 Exertion units).
+- Fighting without skills costs 7.06 Stamina a second, 423 a minute, 25,406 an hour (5 Exertion units an hour).
 
 **Recovery notes**
-- Health recovers more slowly when hurt: 958 an hour between 25% and 50% Health, and 511 below 25%. Sleep and meditation do not speed it up.
-- Mana recovers all the time, including in combat. Stamina recovers only at rest, asleep or meditating.
+- Health recovers more slowly when hurt, as the table shows. Sleep and meditation do not speed it up.
+- Stamina recovers only at rest, asleep or meditating.
 - Meditation skill: [Sage's Meditation of Enlightenment] (Sacred), which multiplies Mana and Stamina recovery by 5.
 - Included: his mask (+50% Mana recovery) and Blood of the Malefic One (+25% Health recovery).
 - Figures assume normal mana density. Potions share a one-hour cooldown.

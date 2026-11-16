@@ -38,21 +38,31 @@ Maximums use the canon method on the attributes above ([C] rule, [I] inputs). Re
 |---|---:|---:|---:|
 | **Maximum** | **281,000** | **418,000** | **267,000** |
 | Calculated from | Vitality 28,100 × 10 | Wisdom 41,800 × 10 | Endurance 26,700 × 10 |
-| Recovery per hour, awake | 873 | 42,300 | 26,700 at rest; 0 if active |
-| Recovery per hour, asleep | 873 | 126,900 | 80,100 |
-| Recovery per hour, meditating | 873 | 126,900 | 80,100 |
 | Empty to full | about 20 days | 3.3 h meditating | 3.3 h meditating |
 | Standard potion (one per hour) | 84,300 | 125,400 | 80,100 |
+
+| Recovery | Per second | Per minute | Per hour |
+|---|---:|---:|---:|
+| Health, above 50% | 0.24 | 14.5 | 873 |
+| Health, 25% to 50% | 0.18 | 10.9 | 655 |
+| Health, below 25% | 0.10 | 5.82 | 349 |
+| Mana, awake (including combat) | 11.8 | 705 | 42,300 |
+| Mana, asleep | 35.2 | 2,115 | 126,900 |
+| Mana, meditating | 35.2 | 2,115 | 126,900 |
+| Stamina, active or in combat | 0 | 0 | 0 |
+| Stamina, at rest | 7.42 | 445 | 26,700 |
+| Stamina, asleep | 22.2 | 1,335 | 80,100 |
+| Stamina, meditating | 22.2 | 1,335 | 80,100 |
 
 **Spending**
 - 1 Mana unit = 4,180 Mana (Wisdom ÷ 10).
 - 1 Exertion unit = 2,680 Stamina ((Strength + Agility) ÷ 20).
 - Skill costs are counted in these units; the tiers are in the house system.
-- Fighting without skills costs 13,400 Stamina an hour (5 Exertion units).
+- Fighting without skills costs 3.72 Stamina a second, 223 a minute, 13,400 an hour (5 Exertion units an hour).
 
 **Recovery notes**
-- Health recovers more slowly when hurt: 655 an hour between 25% and 50% Health, and 349 below 25%. Sleep and meditation do not speed it up.
-- Mana recovers all the time, including in combat. Stamina recovers only at rest, asleep or meditating.
+- Health recovers more slowly when hurt, as the table shows. Sleep and meditation do not speed it up.
+- Stamina recovers only at rest, asleep or meditating.
 - Meditation skill: none is listed on this profile, so basic Meditate is assumed (Mana and Stamina recovery × 3).
 - Figures assume normal mana density. Potions share a one-hour cooldown.
 

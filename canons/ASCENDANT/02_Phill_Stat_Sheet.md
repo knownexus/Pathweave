@@ -154,14 +154,24 @@ Percentage stack: base ×1.85 (10 + 30 + 10 + 5 + 30 percent). Racial skills add
 |---|---:|---:|---:|
 | **Maximum** | **590,490** | **818,488** | **732,113** |
 | Calculated from | Vitality 59,049 × 10 | Wisdom 65,479 × 12.5 | Endurance 63,662 × 11.5 |
-| Recovery per hour, awake | 1,548 | 77,070 | 63,662 at rest; 0 if active |
-| Recovery per hour, asleep | 1,548 | 231,210 | 190,986 |
-| Recovery per hour, meditating | 1,548 | 231,210 | 190,986 |
 | Empty to full | about 23 days | 3.5 h meditating | 3.8 h meditating |
 | Standard potion (one per hour) | 177,147 | 245,546 | 219,634 |
 
-- **Spending:** 1 Mana unit = 6,548 Mana; 1 Exertion unit = 6,640 Stamina. Fighting without skills costs 33,198 Stamina an hour.
-- **Health when hurt:** 1,161 an hour between 25% and 50% Health, 619 below 25%. Sleep and meditation do not speed it up.
+| Recovery | Per second | Per minute | Per hour |
+|---|---:|---:|---:|
+| Health, above 50% | 0.43 | 25.8 | 1,548 |
+| Health, 25% to 50% | 0.32 | 19.4 | 1,161 |
+| Health, below 25% | 0.17 | 10.3 | 619 |
+| Mana, awake (including combat) | 21.4 | 1,284 | 77,070 |
+| Mana, asleep | 64.2 | 3,854 | 231,210 |
+| Mana, meditating | 64.2 | 3,854 | 231,210 |
+| Stamina, active or in combat | 0 | 0 | 0 |
+| Stamina, at rest | 17.7 | 1,061 | 63,662 |
+| Stamina, asleep | 53.1 | 3,183 | 190,986 |
+| Stamina, meditating | 53.1 | 3,183 | 190,986 |
+
+- **Spending:** 1 Mana unit = 6,548 Mana; 1 Exertion unit = 6,640 Stamina. Fighting without skills costs 9.22 Stamina a second, 553 a minute, 33,198 an hour.
+- **Health when hurt:** slower, as the table shows. Sleep and meditation do not speed it up.
 - **Assumptions:** basic Meditate (× 3); none of Phill's own skills are applied; normal mana density.
 - **Rules, costs and potions:** `character_sheets/system_profiles/00_RESOURCE_SYSTEM_HOUSE_RULE.md`.
 
