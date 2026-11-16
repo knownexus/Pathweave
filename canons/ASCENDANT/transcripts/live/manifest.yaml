@@ -3,16 +3,16 @@
 schema: pathweave-live-capture-manifest/v2
 canon: ASCENDANT
 capture_root: canons/ASCENDANT/transcripts/live/captures
-next_sequence: 141
-total_captures: 104
-total_messages: 1692
+next_sequence: 142
+total_captures: 105
+total_messages: 1712
 last_capture:
-  id: CAP-ASC-20261116-000140
-  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261116-000140.md
-  sha256: f0b8451d899457ea201286f852a0761a14017be413b51a3f86fffd473471e390
-  message_count: 7
+  id: CAP-ASC-20261116-000141
+  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261116-000141.md
+  sha256: 9683a9502ae1c43bcd950096f295359f0c2254e09086dfa1340933bbac908876
+  message_count: 20
   overlap_with_previous: 0
 last_message:
   role: USER
-  starts: "-umbra: clearly his hand made a sudden, and anatomically divergent decision to confess❤️ -Caleb: # OFFICE OF THE HIGH CORONER **Department of Unexpected Mortali"
-  ends: "e coroner has requested protective custody, a new identity, and relocation to another continent. These requests are believed to be unrelated to the examination."
+  starts: "Things just got out of hand"
+  ends: "Things just got out of hand"

@@ -1954,6 +1954,11 @@ packages:
     date: 2026-11-16
     manifest: transcripts/sessions/2026-11-16/TX-ASC-20261116-018/manifest.yaml
     semantic_index: pending
+  - order: 401
+    id: TX-ASC-20261116-019
+    date: 2026-11-16
+    manifest: transcripts/sessions/2026-11-16/TX-ASC-20261116-019/manifest.yaml
+    semantic_index: pending
 active_spool:
   id: TX-ASC-LIVE-001
   path: canons/ASCENDANT/transcript_archive/live_spools/12_LIVE_RAW_TRANSCRIPT_PART17.md
