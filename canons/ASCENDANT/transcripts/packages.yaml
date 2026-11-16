@@ -1848,6 +1848,56 @@ packages:
     date: 2026-11-15
     manifest: transcripts/sessions/2026-11-15/TX-ASC-20261115-020/manifest.yaml
     semantic_index: pending
+  - order: 373
+    id: TX-ASC-20261115-021
+    date: 2026-11-15
+    manifest: transcripts/sessions/2026-11-15/TX-ASC-20261115-021/manifest.yaml
+    semantic_index: pending
+  - order: 374
+    id: TX-ASC-20261115-022
+    date: 2026-11-15
+    manifest: transcripts/sessions/2026-11-15/TX-ASC-20261115-022/manifest.yaml
+    semantic_index: pending
+  - order: 375
+    id: TX-ASC-20261115-023
+    date: 2026-11-15
+    manifest: transcripts/sessions/2026-11-15/TX-ASC-20261115-023/manifest.yaml
+    semantic_index: pending
+  - order: 376
+    id: TX-ASC-20261115-024
+    date: 2026-11-15
+    manifest: transcripts/sessions/2026-11-15/TX-ASC-20261115-024/manifest.yaml
+    semantic_index: pending
+  - order: 377
+    id: TX-ASC-20261115-025
+    date: 2026-11-15
+    manifest: transcripts/sessions/2026-11-15/TX-ASC-20261115-025/manifest.yaml
+    semantic_index: pending
+  - order: 378
+    id: TX-ASC-20261115-026
+    date: 2026-11-15
+    manifest: transcripts/sessions/2026-11-15/TX-ASC-20261115-026/manifest.yaml
+    semantic_index: pending
+  - order: 379
+    id: TX-ASC-20261115-027
+    date: 2026-11-15
+    manifest: transcripts/sessions/2026-11-15/TX-ASC-20261115-027/manifest.yaml
+    semantic_index: pending
+  - order: 380
+    id: TX-ASC-20261115-028
+    date: 2026-11-15
+    manifest: transcripts/sessions/2026-11-15/TX-ASC-20261115-028/manifest.yaml
+    semantic_index: pending
+  - order: 381
+    id: TX-ASC-20261115-029
+    date: 2026-11-15
+    manifest: transcripts/sessions/2026-11-15/TX-ASC-20261115-029/manifest.yaml
+    semantic_index: pending
+  - order: 382
+    id: TX-ASC-20261115-030
+    date: 2026-11-15
+    manifest: transcripts/sessions/2026-11-15/TX-ASC-20261115-030/manifest.yaml
+    semantic_index: pending
 active_spool:
   id: TX-ASC-LIVE-001
   path: canons/ASCENDANT/transcript_archive/live_spools/12_LIVE_RAW_TRANSCRIPT_PART17.md
