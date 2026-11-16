@@ -52,4 +52,4 @@ Has Vex (owner). Established Vex icon: **🪓** (`> 🪓 **Valdemar:** text`).
 - He trains on the mats against twelve untouchable shadows and **Shadow Valdemar** ("FUCK OFF, VILLY!"). He adapts: a lower, compact stance. "YOU'RE USING ME AS A TRAINING DUMMY, AREN'T YOU?… GOOD!"
 
 ## 16 November (continued) — ALT-SYNC-20261116-141 (sources `TX-ASC-20261116-006`–`-015`, callbacks 247–250)
-- Enjoyed the siege ("Lovely headache"). Accepted calibrated shadows for Valhal. Will introduce Phill to Valhal's crafters and to Gudrun. Training against the twelve recalibrated shadows continues.
+- Enjoyed the siege ("Lovely headache"). Accepted calibrated shadows for Valhal. His wife is **Gudrun** (owner), who runs Valhal while he is away. Will introduce Phill to Valhal's crafters and to Gudrun. Training against the twelve recalibrated shadows continues.

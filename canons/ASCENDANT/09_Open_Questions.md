@@ -301,5 +301,5 @@ Like Section 2, this is **not a question Phill can answer**. It is a documented 
 - What does Phill want to talk to Jake about?
 - Does Kestrel's mid-flight turn work for any route, or only one the archer has "genuinely identified"? How does it fail?
 - What else is in the dozen R&D projects Phill mentioned?
-- Is Gudrun Valdemar's wife or partner? (Valdemar called her the reason Valhal functions.)
+- ~~Is Gudrun Valdemar's wife or partner?~~ Answered by the owner: she is Valdemar's wife.
 - When will Umbra be told that Nessa is Art?

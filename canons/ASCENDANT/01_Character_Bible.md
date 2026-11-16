@@ -1848,7 +1848,7 @@ Sources: `TX-ASC-20261108-001`â€“`-006` (owner export, 551 msgs; callbacks 163â€
   - Fainted once (Chapter 56a, the fountain fish) when Art first said she loved him; the joke is now wedding-day safeguarding.
   - He teaches **Aven (10)** as her master. She is his apprentice, and he calls the pair **"Team Phen"** (motto *Quod penitus intellegis, facere potes*).
   - He **funds Jake's experiments** and says Jake means well and is never flippant about lives.
-  - Wants to meet Valhal's smiths and enchanters, and **Gudrun**.
+  - Wants to meet Valhal's smiths and enchanters, and **Gudrun**, Valdemar's **wife** (owner).
   - Promised Jake "We need to talk later" (topic unstated).
   - Is open about his own limits: passive regeneration 21.4 Mana/s (the house figures); 11 Mana/s upkeep would halve it, and about 22 would drain him.
 - **Art:** told Umbra plainly that she needs no promise that nothing will change and doesn't want anyone measuring their happiness around her. She accepted the groomswoman role ("I'd be honoured"), is designing the archery range, and gets teased by Phill as his "engineering elf".

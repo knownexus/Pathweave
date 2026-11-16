@@ -31,13 +31,13 @@ All 1 Nov B-grade facts (Human (B) 350, Adaptive/Curious Spirit of Man, [Evoluti
 
 **Location:** Aven's workshop, a room off the main workshop wing in Phill's private facility (300:1). Private: real names.
 
-**Present:** Phill, Aven, Villy, Saelira, Umbra, Jake Thayne and Caleb. **Elsewhere (last seen, not placed at the endpoint):** Art, Artemis and Mira (the training-hall archery range design), Novi, Adam and Maja (the tea room and workshop tour), Valdemar (the hall mats, with the twelve shadows, whose models Phill has just updated).
+**Present:** Phill, Aven, Villy, Saelira, Umbra, Jake Thayne and Caleb. **Elsewhere:** Art, Artemis and Mira (the training-hall archery range design); **Novi, Adam and Maja, who went back to the tea room after the workshop tour (owner)**; Valdemar (the hall mats, with the twelve shadows, whose models Phill has just updated).
 
 **Just happened (callbacks 247–250):**
 - **Art and Umbra talked** about the engagement (reading area). Art: her place is not a rank; Umbra: marriage changes things but doesn't mean she loves Phill more. Art accepted Phill's request to be a **groomswoman**. Phill plans to ask **Jake to be best man**. He has **not asked yet.**
 - **Art is designing the archery range** (Jake, Artemis and Mira helping), and Phill expanded a corner of the training hall for it.
 - **Phill promised Jake "We need to talk later."** The topic is not stated.
-- **Valdemar** was offered calibrated shadows for Valhal, and **Gudrun** and Valhal's crafters will be introduced to Phill.
+- **Valdemar** was offered calibrated shadows for Valhal, and **Gudrun (Valdemar's wife, owner)** and Valhal's crafters will be introduced to Phill.
 - **Novi was told of the engagement** (by Phill and Umbra together). She met her cousins **Aven** and **Adam**. Vex groups: **parent-chat** (Phill, Umbra, Caleb, Maja, Saelira, Villy) and **family-chat** (those plus Novi, Adam, Aven and Jake).
 - **Aven (10) is Phill's apprentice,** "Team Phen" (motto *Quod penitus intellegis, facere potes*). She has a master-grade workshop with protection and evacuation wards, and her parents have approved it with conditions. Her first requisition, TEAM PHENDRAFT 001 (Father's hat), is approved and stamped. Phill gave her a panic button.
 - **Phill showed his workshop:** [Kestrel (Mythical)] (almost finished; Jake's first test passed; Court interest), [Gravedust (Legendary)] (finished; Umbra holds it for forensic trials) and [Second Exit (Sacred)] (a prototype; Villy has the testing plans).
