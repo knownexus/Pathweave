@@ -33,6 +33,15 @@
 
 Archer build: Perception and Agility lead, Wisdom supports wind magic; low Toughness (mobility-first armour).
 
+## Resource pools [C rule, I inputs]
+| Pool | Maximum | Basis |
+|---|---:|---|
+| Health | 262,000 | Vitality 26,200 × 10 |
+| Mana | 368,000 | Wisdom 36,800 × 10 |
+| Stamina | 284,000 | Endurance 28,400 × 10 |
+
+Rule [C]: each point gives 10 (Vitality → Health, Wisdom → Mana, Endurance → Stamina) unless a skill or item changes it (Primal Hunter 8.15.29; see the index). Rounded down, as status screens do. No skill, title or item on this profile changes a pool. Recalculate if the attributes change.
+
 ## Titles [I]
 Holder of a Godqueen's Divine Blessing; Evolution (D-grade); Perfect Evolution (C-grade); Dungeoneer XII; Dungeon Pioneer IV; Prodigious Slayer of the Mighty (+10% all); Nevermore Challenger (Floor 100 run).
 

@@ -32,6 +32,15 @@
 
 Agility-led archer (aerial), Perception second; slightly below Mira overall because she rebuilt from a reduced baseline [S].
 
+## Resource pools [C rule, I inputs]
+| Pool | Maximum | Basis |
+|---|---:|---|
+| Health | 234,000 | Vitality 23,400 × 10 |
+| Mana | 339,000 | Wisdom 33,900 × 10 |
+| Stamina | 263,000 | Endurance 26,300 × 10 |
+
+Rule [C]: each point gives 10 (Vitality → Health, Wisdom → Mana, Endurance → Stamina) unless a skill or item changes it (Primal Hunter 8.15.29; see the index). Rounded down, as status screens do. No skill, title or item on this profile changes a pool. Recalculate if the attributes change.
+
 ## Titles [I]
 Unbound Reflection (for becoming independent of a Colosseum image; no numbers); Evolution (D-grade); Perfect Evolution (C-grade); Dungeoneer X; Prodigious Slayer of the Mighty (+10% all); Co-General of the Fox Fort (joke-adjacent System recognition; no numbers).
 

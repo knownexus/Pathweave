@@ -34,6 +34,15 @@
 
 Canon level-349 values [C] (Health 414,087; Mana 699,718; Stamina 387,675 at that status), plus **[Long-Suffering Companion]** +50 Toughness and +50 Willpower [S] added flat (the percentage multiplier on that +50 is not established). Equipment attributes are not included; the Aegis adds +50% reaction, speed and strength while deployed (see Equipment).
 
+## Resource pools [C]
+| Pool | Maximum | Basis |
+|---|---:|---|
+| Health | 414,087 | Vitality 33,127 × 12.5 ([Anomalous Arcane Soul]) |
+| Mana | 699,718 | Wisdom 44,782 × 15.625 (12.5 per point × 1.25 from his mask's +25% maximum mana) |
+| Stamina | 387,675 | Endurance 31,014 × 12.5 ([Anomalous Arcane Soul]) |
+
+These match his canon level-349 status. [Anomalous Arcane Soul] (Mythical race skill, Primal Hunter 14.65.23) makes each point of Wisdom, Vitality and Endurance give 12.5 rather than 10; the extra ×1.25 on Mana matches the +25% maximum mana of his mask (Mask of the Fallen King, 2.40.80, later the Mask of the Golden Forest King listed under Equipment); his canon statuses show Mana at 12.5 per point (10 × 1.25) from Book 2 and at 15.625 (12.5 × 1.25) from Book 8 onward. [Long-Suffering Companion] adds Toughness and Willpower only, so it does not change any pool. Equipment attributes are not added, as above.
+
 ## Titles
 - Canon at level 349 [C]: Forerunner of the New World; Bloodline Patriarch; Holder of a Primordial's True Blessing; Dungeoneer XV; Dungeon Pioneer XV; Prodigious Slayer of the Mighty; Kingslayer; Nobility: Duke; Progenitor of the 93rd Universe; Prodigious Arcanist; Perfect Evolution (D-grade); Premier Treasure Hunter; Myth Originator; Progenitor of Myriad Paths; Perfect Evolution (C-grade); Nevermore All-Star Challenger; Peerless Conqueror of Nevermore; Sacred Prodigy; Dragonslayer.
 - Story [S]: **[Long-Suffering Companion]** (+50 Toughness, +50 Willpower; slightly improves mental resistance to exasperation caused by allies). "Primary Cranial Affection Implementor" is a joke title, not a System title.

@@ -31,6 +31,15 @@
 
 Close to Jake's shape (a Viper-style hunter) but without Jake's prodigy titles; strong Strength and Toughness for close combat.
 
+## Resource pools [C rule, I inputs]
+| Pool | Maximum | Basis |
+|---|---:|---|
+| Health | 316,000 | Vitality 31,600 × 10 |
+| Mana | 389,000 | Wisdom 38,900 × 10 |
+| Stamina | 298,000 | Endurance 29,800 × 10 |
+
+Rule [C]: each point gives 10 (Vitality → Health, Wisdom → Mana, Endurance → Stamina) unless a skill or item changes it (Primal Hunter 8.15.29; see the index). Rounded down, as status screens do. No skill, title or item on this profile changes a pool. Recalculate if the attributes change.
+
 ## Titles [I]
 Severed Yet Whole (for surviving severance as an independent person; no numbers); Evolution (C-grade); Dungeoneer XI; Labyrinth Delver (150 sections) [S fact].
 

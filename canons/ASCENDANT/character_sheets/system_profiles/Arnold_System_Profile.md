@@ -32,6 +32,15 @@
 
 Intelligence-led (inventor), Perception for long-range gunnery; physically modest but well protected.
 
+## Resource pools [C rule, I inputs]
+| Pool | Maximum | Basis |
+|---|---:|---|
+| Health | 247,000 | Vitality 24,700 × 10 |
+| Mana | 384,000 | Wisdom 38,400 × 10 |
+| Stamina | 261,000 | Endurance 26,100 × 10 |
+
+Rule [C]: each point gives 10 (Vitality → Health, Wisdom → Mana, Endurance → Stamina) unless a skill or item changes it (Primal Hunter 8.15.29; see the index). Rounded down, as status screens do. No skill, title or item on this profile changes a pool. Recalculate if the attributes change.
+
 ## Titles [C]
 Forerunner of the New World; Mythical Prodigy; Test of Character: Unquestionable Analyst.
 

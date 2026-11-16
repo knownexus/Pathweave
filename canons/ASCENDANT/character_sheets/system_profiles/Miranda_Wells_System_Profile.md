@@ -32,6 +32,15 @@
 
 Caster and leader build: Wisdom, Intelligence and Willpower lead.
 
+## Resource pools [C rule, I inputs]
+| Pool | Maximum | Basis |
+|---|---:|---|
+| Health | 274,000 | Vitality 27,400 × 10 |
+| Mana | 526,000 | Wisdom 52,600 × 10 |
+| Stamina | 219,000 | Endurance 21,900 × 10 |
+
+Rule [C]: each point gives 10 (Vitality → Health, Wisdom → Mana, Endurance → Stamina) unless a skill or item changes it (Primal Hunter 8.15.29; see the index). Rounded down, as status screens do. No skill, title or item on this profile changes a pool. Recalculate if the attributes change.
+
 ## Titles [C]
 Forerunner of the New World; Holder of a Godqueen's Divine Blessing; Perfect Evolution (D-grade); Perfect Evolution (C-grade); a nobility title from Jake (Viscount, later Marquiss in canon; use the one current at this point).
 

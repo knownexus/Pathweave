@@ -31,6 +31,15 @@
 
 Intelligence-led (infrastructure reasoning), Perception and Willpower high; physically average.
 
+## Resource pools [C rule, I inputs]
+| Pool | Maximum | Basis |
+|---|---:|---|
+| Health | 281,000 | Vitality 28,100 × 10 |
+| Mana | 418,000 | Wisdom 41,800 × 10 |
+| Stamina | 267,000 | Endurance 26,700 × 10 |
+
+Rule [C]: each point gives 10 (Vitality → Health, Wisdom → Mana, Endurance → Stamina) unless a skill or item changes it (Primal Hunter 8.15.29; see the index). Rounded down, as status screens do. Morenaga's race (Minaga, Severed) is a Unique Lifeform, not one of the enlightened races the ×10 standard is stated for (8.15.29); no racial pool skill is established, so ×10 is assumed [I]. No skill, title or item on this profile changes a pool. Recalculate if the attributes change.
+
 ## Titles
 - [S] Unique Lifeform status.
 - [I] Independent Mind (for severance from a collective); Labyrinth Record-Holder (former; 215 sections); Colosseum Champion; Evolution (C-grade).

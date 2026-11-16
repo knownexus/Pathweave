@@ -34,6 +34,15 @@
 
 Caster build: Willpower, Intelligence and Wisdom lead (the Dark Heavens pressure his mind and soul); modest physical stats.
 
+## Resource pools [C rule, I inputs]
+| Pool | Maximum | Basis |
+|---|---:|---|
+| Health | 269,000 | Vitality 26,900 × 10 |
+| Mana | 512,000 | Wisdom 51,200 × 10 |
+| Stamina | 243,000 | Endurance 24,300 × 10 |
+
+Rule [C]: each point gives 10 (Vitality → Health, Wisdom → Mana, Endurance → Stamina) unless a skill or item changes it (Primal Hunter 8.15.29; see the index). Rounded down, as status screens do. No skill, title or item on this profile changes a pool. Recalculate if the attributes change.
+
 ## Titles
 - [C] Forerunner of the New World.
 - [I] Perfect Evolution (D-grade); Evolution (C-grade); Holder of a God's Divine Blessing; Nobility: Count (as Citylord of Skyggen); Unshaken Before the Divine (aura resistance; no numbers).

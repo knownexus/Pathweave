@@ -31,6 +31,15 @@
 
 Lower than her classed friends because only her race levels grant stats; the +50% all from Unique Lifeform status is included. Willpower and Perception lead (identity-anchoring, evidence reading).
 
+## Resource pools [C rule, I inputs]
+| Pool | Maximum | Basis |
+|---|---:|---|
+| Health | 208,000 | Vitality 20,800 × 10 |
+| Mana | 246,000 | Wisdom 24,600 × 10 |
+| Stamina | 221,000 | Endurance 22,100 × 10 |
+
+Rule [C]: each point gives 10 (Vitality → Health, Wisdom → Mana, Endurance → Stamina) unless a skill or item changes it (Primal Hunter 8.15.29; see the index). Rounded down, as status screens do. Blue is a Unique Lifeform, not one of the enlightened races the ×10 standard is stated for (8.15.29); no racial pool skill is established, so ×10 is assumed [I]. No skill, title or item on this profile changes a pool. Recalculate if the attributes change.
+
 ## Titles
 - [S] Unique Lifeform designation (+50% all attributes).
 - [I] Self-Anchored (for choosing independent anchoring; no numbers).
