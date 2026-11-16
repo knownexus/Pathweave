@@ -1,0 +1,96 @@
+{
+  "schema": "pathweave-active-scene/v1",
+  "status": "noncanonical-development-fixture",
+  "canon": "ASCENDANT",
+  "grounding_sha": "5b6458f8212b17f63ad6cfca05a49c9c91467519",
+  "saved_endpoint": "TX-ASC-20261115-030 msg 0024 (library, Phill and Art); current chat has newer unsaved events",
+  "observed_at": "2026-11-16",
+  "last_turn_marker": "chat-current-valdemar-check",
+  "scene": "Training hall / route towards tea room in Phill's private facility",
+  "focus": [
+    "Phill",
+    "Umbra",
+    "Valdemar"
+  ],
+  "activities": [
+    {
+      "who": "Phill",
+      "where": "passing Valdemar's mats",
+      "doing": "checking in on Valdemar while heading to tea room",
+      "source": "visible current user turn"
+    },
+    {
+      "who": "Umbra",
+      "where": "with Phill",
+      "doing": "accompanying him",
+      "source": "visible current assistant turn"
+    },
+    {
+      "who": "Valdemar",
+      "where": "training hall mats",
+      "doing": "continuing exercise with twelve untouchable severed shadows; Shadow Valdemar is separate",
+      "source": "canons/ASCENDANT/03_Relationship_Map.md; 00_CURRENT_STATE.md"
+    },
+    {
+      "who": "Art, Jake Thayne, Mira, Goddess Artemis",
+      "where": "spatially expanded archery range area",
+      "doing": "designing simulated lanes, not finished construction",
+      "source": "visible current chat"
+    }
+  ],
+  "protected_facts": [
+    {
+      "id": "untouchable-shadows",
+      "fact": "The twelve severed shadows Valdemar is training against are untouchable; Shadow Valdemar is distinct.",
+      "source": "canons/ASCENDANT/03_Relationship_Map.md"
+    },
+    {
+      "id": "nessa-private",
+      "fact": "Art is Nessa; Jake and Caleb have not been told.",
+      "source": "canons/ASCENDANT/00_CURRENT_STATE.md + current unsaved chat"
+    },
+    {
+      "id": "wedding-intention",
+      "fact": "Art accepted the groomswoman role; Phill intends to ask Jake to be best man, but has not asked.",
+      "source": "visible unsaved chat"
+    },
+    {
+      "id": "range-stage",
+      "fact": "Physical spatial expansion exists; archery zone plans are simulated, not yet built as permanent range.",
+      "source": "visible unsaved chat"
+    }
+  ],
+  "hotspots": [
+    {
+      "id": "valdemar-contact",
+      "type": "lexical-review",
+      "severity": "REVIEW_REQUIRED",
+      "source": "canons/ASCENDANT/03_Relationship_Map.md",
+      "message": "Potential physical contact with Valdemar's untouchable severed shadows; inspect exact referent and rules. Shadow Valdemar is separate.",
+      "patterns": [
+        "\\bValdemar\\b[\\s\\S]{0,250}\\b(?:grabbed|caught|seized|gripped|threw|slammed|kicked|punched|shoved)\\b[\\s\\S]{0,110}\\b(?:a\\s+shadow|the\\s+shadow|one\\s+of\\s+the\\s+shadows|its\\s+arm|it\\s+bodily)\\b",
+        "\\b(?:grabbed|caught|seized|gripped|threw|slammed|kicked|punched|shoved)\\b[\\s\\S]{0,80}\\b(?:one\\s+of\\s+the\\s+shadows|a\\s+shadow|the\\s+shadow)\\b"
+      ]
+    },
+    {
+      "id": "nessa-knowledge",
+      "type": "lexical-review",
+      "severity": "REVIEW_REQUIRED",
+      "source": "canons/ASCENDANT/00_CURRENT_STATE.md",
+      "message": "Jake appears to know Art is Nessa. Verify actual disclosure; a question might be discovery rather than prior knowledge.",
+      "patterns": [
+        "\\bJake\\s*:[^\\n]{0,130}\\b(?:Art\\s+is\\s+Nessa|Nessa\\s+is\\s+Art)\\b"
+      ]
+    },
+    {
+      "id": "best-man-premature",
+      "type": "lexical-review",
+      "severity": "REVIEW_REQUIRED",
+      "source": "visible unsaved current chat",
+      "message": "Jake is spoken of as having accepted best-man duties, but Phill has not yet asked him on-page.",
+      "patterns": [
+        "\\bJake\\b[^\\n.]{0,100}\\b(?:accepted|agreed|stood|was|is)\\b[^\\n.]{0,90}\\bbest\\s+man\\b"
+      ]
+    }
+  ]
+}
