@@ -32,6 +32,46 @@
 
 Intelligence-led (inventor), Perception for long-range gunnery; physically modest but well protected.
 
+## Resources
+Maximums use the canon method on the attributes above ([C] rule, [I] inputs). Recovery, cost units and potion sizes use the house system in `00_RESOURCE_SYSTEM_HOUSE_RULE.md` ([I], owner-approved 16 Nov 2026).
+
+| | Health | Mana | Stamina |
+|---|---:|---:|---:|
+| **Maximum** | **247,000** | **384,000** | **261,000** |
+| Calculated from | Vitality 24,700 × 10 | Wisdom 38,400 × 10 | Endurance 26,100 × 10 |
+| Empty to full | about 21 days | 3.5 h meditating | 3.3 h meditating |
+| Standard potion (one per hour) | 74,100 | 115,200 | 78,300 |
+
+| Recovery | Per second | Per minute | Per hour |
+|---|---:|---:|---:|
+| Health, above 50% | 0.19 | 11.7 | 702 |
+| Health, 25% to 50% | 0.15 | 8.77 | 526 |
+| Health, below 25% | 0.08 | 4.68 | 281 |
+| Mana, awake (including combat) | 10.2 | 613 | 36,800 |
+| Mana, asleep | 30.7 | 1,840 | 110,400 |
+| Mana, meditating | 30.7 | 1,840 | 110,400 |
+| Stamina, active or in combat | 0 | 0 | 0 |
+| Stamina, at rest | 7.25 | 435 | 26,100 |
+| Stamina, asleep | 21.8 | 1,305 | 78,300 |
+| Stamina, meditating | 21.8 | 1,305 | 78,300 |
+
+**Spending**
+- 1 Mana unit = 3,840 Mana (Wisdom ÷ 10).
+- 1 Exertion unit = 2,235 Stamina ((Strength + Agility) ÷ 20).
+- Skill costs are counted in these units; the tiers are in the house system.
+- Fighting without skills costs 3.10 Stamina a second, 186 a minute, 11,175 an hour (5 Exertion units an hour).
+
+**Recovery notes**
+- Health recovers more slowly when hurt, as the table shows. Sleep and meditation do not speed it up.
+- Stamina recovers only at rest, asleep or meditating.
+- Meditation skill: none is listed on this profile, so basic Meditate is assumed (Mana and Stamina recovery × 3).
+- Figures assume normal mana density. Potions share a one-hour cooldown.
+
+**Where the maximums come from**
+- Each point gives 10 (Vitality → Health, Wisdom → Mana, Endurance → Stamina) unless a skill or item changes it (Primal Hunter 8.15.29; see the index). Results are rounded down, as status screens do.
+- No skill, title or item on this profile changes a maximum.
+- Recalculate everything in this section if the attributes change.
+
 ## Titles [C]
 Forerunner of the New World; Mythical Prodigy; Test of Character: Unquestionable Analyst.
 

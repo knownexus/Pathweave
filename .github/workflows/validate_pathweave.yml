@@ -62,6 +62,9 @@ jobs:
           python control/tools/test_import_transcripts.py
           python control/tools/test_import_live_transcript_captures.py
           python control/tools/test_live_transcript_capture.py
+      - name: Test experimental scene-continuity guard
+        if: ${{ !cancelled() }}
+        run: python control/tools/test_scene_continuity_guard.py
       - name: Validate transcript source hygiene
         if: ${{ !cancelled() }}
         shell: bash

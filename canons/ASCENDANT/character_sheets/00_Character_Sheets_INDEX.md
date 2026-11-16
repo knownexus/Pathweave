@@ -5,6 +5,8 @@
 
 # Character Sheets — Index
 
+**Voice blocks:** `00_VOICE_BLOCKS.md` is the canonical record of how characters sound (Valdemar, Umbra, Villy, Phill, Jake, Caleb, Artemis, Mira, Art, Eve, Aeon, Miranda, Arnold; recurring cast: Saelira, Aven, Novi, Minaga, Morenaga, Wyrmgod, Viridia, Runa, Eirik, Maja, Adam, Steve). Load it for every character present in a scene (`07a` §26).
+
 **Purpose:** fast-reference mirrors for frequent recurring characters. These files are convenience views, not a new canon tier.
 
 ## Authority  
@@ -87,7 +89,7 @@ The authoritative display rule lives in `07_Rules_and_System_Mechanics.md`.
 - Only DM/group participants know its content unless deliberately shared later.  
 - The AI renders displayed Vex messages as Markdown blockquotes, e.g. `> 🦋 **Jake:** message text`.  
 - Use each character's canon-established Vex emoji. If none is established, show the bolded name without inventing one.  
-- Current established identities: 🦊 Phill; 🌿 Mira; 🏹 Art; 🦋 Jake; 🐺 Goddess Artemis; 🐦 Sylphie; 🐍 Villy. Minaga has **no established icon**.
+- Current established identities: 🦊 Phill; 🌿 Mira; 🏹 Art; 🦋 Jake; 🐺 Goddess Artemis; 🐦 Sylphie; 🐍 Villy; 🌑 Umbra; 🏰 Eve; 🎲 Minaga; ⚖️ Caleb; ⏳ Aeon; 🍂 Meira; 🐉 Wyrmgod; 🪙 Morenaga; 🔬 Arnold; 🎱 Tessa; 🪓 Valdemar; 🌒 Novi; 🪴 Saelira and ⚙️ Aven (reserved until they have Vex) (those after Umbra set at the owner's request, `ALT-SYNC-20261112-118`). Anyone not listed has no icon; show the bolded name.
 
 ## System profiles (`ALT-SYNC-20261101-070`)
 Mechanical profiles for the main group (Jake Thayne, Caleb, Mira, Art, Blue, Billy, Morenaga, Miranda, Arnold; canon-and-story-only notes for Villy, Artemis, Umbra and Eve) are in `system_profiles/` (index: `system_profiles/00_SYSTEM_PROFILES_INDEX.md`).

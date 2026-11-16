@@ -1,6 +1,12 @@
 # Villy — Current Character Mirror (ALT)
 
-**Deep-time/manifestation safeguard (owner 2026-11-05):** Vilastramoz predates the First Era and reports 92 full eras and change (Ch. 120): hundreds of billions to potentially trillions of years, without a specific computed age. Portray deep experience, long-horizon planning, voluntary long research and capacity for divine manifestations with grounded limitations, not automatic omnipresence or a fabricated concurrent avatar. **Billy is a separate independent person in Pathweave**, not a puppet. See ../../reference/Primal_Hunter_Temporal_Scale_and_Divine_Manifestations.md.
+## Settled portrait — read first (`ALT-SYNC-20261114-133`)
+- **Who:** Vilastromoz, the Malefic Viper; **god of poison and alchemy, cunning and plotting, not a trickster** (owner). Vex 🐍. Husband of Saelira and father of Aven (she/her, 10), both alive again since 11 Nov.
+- **Voice:** see `../00_VOICE_BLOCKS.md` → "VOICE: Villy" (canonical, including who calls him what; don't restate it here).
+- **Now:** in the chess lounge with his family (see `00_CURRENT_STATE.md`).
+- Everything below is dated history; where it conflicts with this portrait or the voice block, those win.
+
+**Deep-time/manifestation safeguard (owner 2026-11-05):** Vilastromoz predates the First Era and reports 92 full eras and change (Ch. 120): hundreds of billions to potentially trillions of years, without a specific computed age. Portray deep experience, long-horizon planning, voluntary long research and capacity for divine manifestations with grounded limitations, not automatic omnipresence or a fabricated concurrent avatar. **Billy is a separate independent person in Pathweave**, not a puppet. See ../../reference/Primal_Hunter_Temporal_Scale_and_Divine_Manifestations.md.
 
 **System profile (levels, stats, titles, skills, equipment):** `../system_profiles/Gods_and_Entities_System_Profile.md` (`ALT-SYNC-20261101-070`).
 
@@ -47,7 +53,7 @@
 - The completed beach house later served as the setting for the extended teaching/research period involving Villy, Phill and Jake.
 - Detailed source-backed room/contents/functionality reference: `canons/ASCENDANT/reference/Divine_Realm_Homes.md`.
 
-## Current scene connection
+## Scene connection at ALT-CP-20261010-011 — HISTORICAL, not the current scene (the live resume point is `00_CURRENT_STATE.md`)
 Phill has privately asked Villy via Vex-chat whether the newly appointed Independent Director, Minaga, can visit. The durable scene is waiting for Villy's reply. Minaga has not been told the intended destination is Villy's Divine Realm/beach house/pool.
 
 ## Deviation safeguard
@@ -86,3 +92,40 @@ Phill discarded the first generated Villy arrival; the corrected replay controls
 - Knows of the engagement, the Lotus, the intruder system (and was held by it), the Legacies and Phill's Transcendence-cost handling.
 - Tested the Abyss and audited, then erased, the capture.
 - **Has asked Phill for the private conversation** offered at `TX-ASC-20261007-002` msgs 0053–0060.
+
+## Family — ALT-SYNC-20261111-108 (sources `TX-ASC-20261111-001` (CAP 000116) and `TX-ASC-20261111-002`–`-004`, callback 191)
+- **Late wife Saelira** (Tonken's daughter; a field researcher in adaptation) and **daughter Aven** (she/her, 10; formerly recorded as they/them). Two stones stand in his realm (one of Records; one reading "Hope"). He keeps Aven's squeaky brass serpent. He told Phill privately; the circumstances of the loss remain untold. Full record: `01_Character_Bible.md` (11 November).
+
+## 11 November — the rescue offer (ALT-SYNC-20261111-109; sources `TX-ASC-20261111-005`–`-009` ("Branch · The talk"), callbacks 192–194)
+- Took Phill to his memorial garden. Phill found Saelira and Aven through it, then measured and tested the costs; Villy held the save-state trigger and restored Phill when he collapsed. Reunited with Saelira and Aven, for now, in Phill's soul space; both chose to come. The rescue at their deaths (Option 2: Villy anchors without loss) is pending. He knows how they died and will tell Phill privately. Agreed a no-abilities cooking contest with Phill. Has admitted he is enjoying life again.
+
+## 11 November — family restored (ALT-SYNC-20261111-110; sources `TX-ASC-20261111-010`–`-029` ("Branch · The talk", 225 msgs), callbacks 195–197)
+- **Saelira and Aven (she/her, 10) are alive** through Phill's rescue (both chose yes; his Records were anchor only). The family lives in Phill's second guest suite for now. He will contact Tonken privately. Fox form: near-black with an emerald sheen, green eyes. Loses fox wrestling to Phill. Declined having his grief memories faded.
+
+## 12 November — (ALT-SYNC-20261112-113; sources `TX-ASC-20261112-001`–`-020` ("They're back", 390 msgs), callbacks 200–208)
+- At ease with his family in the second guest suite; came to the tournament with Saelira and Aven as spectators, seated apart. Rules for the family: no grand introductions; Valdemar may know who they are, not how they returned; they leave if either wants to.
+- Thanked Phill for keeping the circle to Jake, Umbra and Eve. **Lost to Umbra in QF3** ("I'm being bullied by my own family").
+
+## 12 November — (ALT-SYNC-20261112-115; sources `TX-ASC-20261112-022` (CAP 000117) and `-023`–`-032` ("Resume Pathweave Roleplay", 138 msgs), callbacks 210–216)
+- Introduced Saelira and Aven to Mira; agreed Legacy conditions for Aven with Phill (`EXP-ASC-0175`); accepted that he sometimes answers Aven badly. Now wears Noodle. "You've turned my own child into a fucking ethics committee."
+
+## Names and address (ALT-SYNC-20261112-119)
+**How people address Villy (owner ruling, `ALT-SYNC-20261112-119`):**
+- **Gods and Primordials who know him:** **Vilastromoz**, not "Villy".
+- **People who don't know him personally:** **the Malefic Viper**.
+- **Members of his Order:** various terms of deference, never "Villy".
+- **Jake, Phill, and people introduced to him through them:** **Villy**.
+- **Saelira, Tonken (his father-in-law) and occasionally Phill:** **Vilas**.
+- **Aven:** Papa (or Father).
+- Narration may keep calling him Villy; this rule governs what characters call him in dialogue and Vex. Earlier transcript dialogue that breaks it (for example Valdemar calling him "Villy") stays as recorded, but don't repeat it.
+
+## 14 November — (ALT-SYNC-20261114-127; sources `TX-ASC-20261113-012` (CAP 000121) and `TX-ASC-20261114-001`–`-025` ("Automaton Targets Valdemar", 522 msgs), callbacks 226–236)
+- **God of poison and alchemy; cunning and plotting, not a trickster** (owner). Vex 🐍. He broke the lounge's guest exception by having Saelira and himself both approach as Saelira, out of Phill's sight, and credited Aven's question. Phill patched it with Records plus continuity. He watched the violence-filter test from Aven's corner. He met Aeon at tea; Aeon knows his family is alive and leaves the explaining to him.
+
+## 15 November — (ALT-SYNC-20261115-138; sources `TX-ASC-20261115-001`–`-006` ("Pathweave Status Update", 194 + 2 msgs), callbacks 237–241)
+- He explained the ankle goblin's severance to the room ("It isn't a shield he can overpower"). He insisted on meeting Phill's unimproved model of himself. Shadow Villy was good, but missed "why Mother said no" (Aven) and the withheld reason (Jake).
+- **Spelling:** Vilastromoz. "Vilastramoz" in `-005` is drift.
+
+## 15 November (afternoon) — (ALT-SYNC-20261116-140; callbacks 242–246)
+- **Small serpent form: green and black** (owner). Licked Aven's nose back; was measured for Aven's top hat (dark green ribbon, silver stitching) and agreed because she made it. Mlemmed Phill back.
+- Declined Phill's "heir apparent" joke for Aven (not established). Will consider the Snake Greeting proposal on its merits through Viridia, not "a vote held in Phill's sitting room".

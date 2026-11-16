@@ -164,5 +164,52 @@
 | EXP-ASC-0156 | Restricted-avatar simulation produces a Transcendence: [The Unborrowed Principle] and the Unfinished Token (reported, simulation only) | prior simulation series (reported) | simulation only; Phill is attempting a real recreation | Phill (researcher) | TX-ASC-20261110-010 #0011 |
 | EXP-ASC-0157 | Identify returns no result (Shroud loop) | demonstration | completed | Phill (target); Villy, Jake Thayne, Viridia (identifiers) | TX-ASC-20261110-011 #0007 |
 | EXP-ASC-0158 | [The Abyss That Remembers You] tested on Villy; sealed-partition audit and erasure | experiment | completed (the collector's persistence in Villy is unanswered) | Villy (volunteer observer), Phill | TX-ASC-20261110-011 #0009 |
+| EXP-ASC-0159 | Causal weight of the memorial moment vs Villy's existence | measurement | done | Phill (measuring), Villy (subject; deliberately non-resisting) | TX-ASC-20261111-008 #0003 |
+| EXP-ASC-0160 | Counterfactual precognition: [Desolation of Connection] on [Precognative Analysis] plus [The Hunter's Answer] | high-risk experiment | done; results recorded; Phill collapsed and was restored | Phill (operator), Villy (holder of the save-state trigger) | TX-ASC-20261111-008 #0011 |
+| EXP-ASC-0161 | The "long-distance call": Saelira and Aven diverted into Phill's soul space | causal intervention | working (ongoing at endpoint) | Phill (operator; his authority gives direction), Villy (Records as anchor) | TX-ASC-20261111-008 #0026 |
+| EXP-ASC-0162 | Causal thread on Aven's brass serpent | setup | thread attached; untested until the rescue | Phill; Aven (owner of the serpent) | TX-ASC-20261111-009 #0012 |
+| EXP-ASC-0163 | Severing conscious pain from Saelira's and Aven's final moments | causal intervention | done; confirmed by both subjects | Phill (operator), Villy (described what to spare) | TX-ASC-20261111-010 #0010 |
+| EXP-ASC-0164 | The rescue of Saelira and Aven (Option 2), with independent consent | causal intervention | success | Phill (operator; [The Hunter's Answer], connection severance), Villy (Records as anchor) | TX-ASC-20261111-022 #0003 |
+| EXP-ASC-0165 | A 150:1 time pocket for the family within Phill's soul space | environment control | done | Phill | TX-ASC-20261111-011 #0017 |
+| EXP-ASC-0166 | Aven's brass serpent: learning, boredom and recognition (Aven's experiments) | child-led experiment series | ongoing | Aven (experimenter), with Saelira and Villy; Phill built the maze and suggested the "another snake" test | TX-ASC-20261111-011 #0006 |
+| EXP-ASC-0167 | The Court security wager: can the Court reach the library's central ward? | wager / standing security trial | open (deadline: the wedding) | Phill (defender) vs the Court of Shadows under Umbra; adjudicator Artemis | TX-ASC-20261112-008 #0007 |
+| EXP-ASC-0168 | Umbra's single attempt on the library wards | security test | done (failed attempt) | Umbra (intruder, guest access revoked), Phill (operator) | TX-ASC-20261112-010 #0001 |
+| EXP-ASC-0169 | The corridor wards: unnoticed suppression to a pre-System state | demonstration | done | Phill (operator); subjects Umbra, then Jake Thayne (self-keyed tablet), then Phill himself | TX-ASC-20261112-010 #0011 |
+| EXP-ASC-0170 | [Shadowed Assembly] umbral lotus that plays their waltz | craft / gift | done | Phill (maker); recipient Umbra | TX-ASC-20261112-007 #0005 |
+| EXP-ASC-0171 | Immersive soul-space replays of the proposals | demonstration | done | Phill; viewers Eve and Umbra, then Artemis | TX-ASC-20261112-004 #0005 |
+| EXP-ASC-0172 | "Pretty Great Planet": a decoy Vex Inc. HQ (proposal) | proposal | proposed | Phill, Eve | TX-ASC-20261112-002 #0027 |
+| EXP-ASC-0173 | Refining Phill's combat model by watching Valdemar fight without his strength | analysis and simulation | done; applied | Phill (2,048 threads, each about twice as fast; accelerated perception) | TX-ASC-20261112-015 #0007 |
+| EXP-ASC-0174 | "What is true": position drills with Caleb (touch the left shoulder) | training drill | done | Phill (attacker/teacher), Caleb (defender) | TX-ASC-20261112-024 #0003 |
+| EXP-ASC-0175 | Phill's Profession Legacy for Aven (proposal) | proposal | agreed in principle; deferred until Aven is old enough | Phill, Villy (Saelira to be consulted) | TX-ASC-20261112-027 #0003 |
+| EXP-ASC-0176 | Causal bypass with three blocks (a lesson for Aven) | demonstration | done | Phill; for Aven | TX-ASC-20261112-028 #0005 |
+| EXP-ASC-0177 | Spaghetti: Aven builds her own courier snake (planned) | child-led build project | planned (not started) | Aven (builder), Phill (teacher) | TX-ASC-20261112-027 #0013 |
+| EXP-ASC-0178 | A scenario training room for the Court of Shadows (proposal; wedding gift) | proposal | agreed to discuss | Phill, Umbra | TX-ASC-20261113-001 #0005 |
+| EXP-ASC-0179 | Steve: a persistent simulated safety and security contractor | NPC design | done; persistent | Phill (designer), Umbra (design input) | TX-ASC-20261113-001 #0021 |
+| EXP-ASC-0180 | In-simulation reward and assignment pop-ups | demonstration | done | Phill (operator); recipients Eirik, then Steve | TX-ASC-20261113-002 #0011 |
+| EXP-ASC-0181 | Taking over a security network from the inside, without Transcendent skills | technique | done | Phill | TX-ASC-20261113-006 #0005 |
+| EXP-ASC-0182 | Sprint time trial: the same infiltration route at full speed | time trial | done | Phill (Transcendent skills excluded; security reset to baseline, no saved profiles) | TX-ASC-20261113-011 #0007 |
+| EXP-ASC-0183 | Bertram: a security automaton summoned out of a simulation and given to Valdemar | creation | done | Phill (creator), Valdemar (keeper) | TX-ASC-20261114-001 #0003 |
+| EXP-ASC-0184 | Teaching intent: speed, force and mid-swing changes | teaching | done | Phill (teacher), the veteran Valhal instructor | TX-ASC-20261114-002 #0035 |
+| EXP-ASC-0185 | Cognitive ward and violence filter for a child's reading corner | ward | done; passed inspection | Phill (builder), Villy (tester), Saelira (approval), Aven (user) | TX-ASC-20261114-015 #0001 |
+| EXP-ASC-0186 | Colour-randomised chess with an illegal-move bell | game design | agreed | Phill, Umbra; Mira (bell) | TX-ASC-20261114-016 #0003 |
+| EXP-ASC-0187 | Covenant command network, extraction and restoration for the siege defenders | logistics | done; survived Umbra's stress test | Phill (operator), Caleb (hub), Jake, Artemis, Mira, Umbra (tester) | TX-ASC-20261114-016 #0009 |
+| EXP-ASC-0188 | Removing a shadow's shadow frequency | technique | done; reversed | Phill, Umbra (tester) | TX-ASC-20261114-017 #0011 |
+| EXP-ASC-0189 | Causal isolation of the chess lounge | ward | done | Phill (builder); Jake, Umbra and Villy (testers) | TX-ASC-20261114-017 #0017 |
+| EXP-ASC-0190 | Villy breaks the guest exception by impersonation; the Records patch | penetration test | done; exploit found and patched | Villy (attacker), Saelira (accomplice), Phill (defender), Umbra | TX-ASC-20261114-019 #0013 |
+| EXP-ASC-0191 | The siege facility: a ring of corridors, hunter nests and decoys around the lounge | facility design | built; layout by the defenders | Phill (builder), Jake and Artemis (layout), Umbra, Mira, Aven (ideas) | TX-ASC-20261114-021 #0009 |
+| EXP-ASC-0192 | Afternoon-tea access list: Aeon, Maja and Adam | access | done | Phill; Aeon, Maja, Adam | TX-ASC-20261114-022 #0005 |
+| EXP-ASC-0193 | Flowcharts for everyone | creation | done | Phill (author); Jake, Villy, Aeon, Umbra, Phill (subjects) | TX-ASC-20261114-024 #0009 |
+| EXP-ASC-0194 | Siege rules of engagement: fatal relocation, retirement and dropping the isolation | rules | agreed; sent to Valdemar | Phill, Caleb (commander), Umbra | TX-ASC-20261114-025 #0007 |
+| EXP-ASC-0195 | The 2,048-thread chess analysis | analysis | completed (game won) | Phill, Umbra | TX-ASC-20261114-014 #0005 |
+| EXP-ASC-0196 | Twelve shadow archers under Caleb's Covenant command | demonstration | completed | Phill (maker); Caleb (commander) | TX-ASC-20261115-001 #0033 |
+| EXP-ASC-0197 | The teleporting arrow: [The Hunt Takes What Is Returned] against a Primordial | ability-test | completed | Phill (through a shadow archer); Valdemar (target) | TX-ASC-20261115-002 #0008 |
+| EXP-ASC-0198 | The untouchable shadow: tennis-ball severance on a construct | ability-test | completed | Phill; Valdemar (subject); Villy (explains) | TX-ASC-20261115-003 #0032 |
+| EXP-ASC-0199 | Phill's personality models: original and adapted, built by independent threads | research | ongoing | Phill; Umbra, Villy, Aven, Jake, Saelira, Artemis, Caleb | TX-ASC-20261115-004 #0041 |
+| EXP-ASC-0200 | The arbiter: an isolated Shadow Umbra instance compares Phill's and Umbra's feelings | experiment | completed | Phill, Umbra, Shadow Umbra (instance); Villy, Saelira | TX-ASC-20261116-001 #0002 |
+| EXP-ASC-0201 | One-way memory interface: Phill shows Umbra his old breakup | demonstration | completed | Phill, Umbra | TX-ASC-20261116-001 #0013 |
+| EXP-ASC-0202 | The Bloodline's identity-continuity reaction under grief | ability-test | ongoing (untested) | Phill; Umbra (observing) | TX-ASC-20261116-002 #0013 |
+| EXP-ASC-0203 | The Very Important Snake Greeting Proposal (Order instruction) | proposal | proposed | Aven (author), Jake (to submit as the Chosen), Phill (support); Villy, Viridia (review) | TX-ASC-20261115-023 #0003 |
+| EXP-ASC-0204 | Severing sight and sound: the invisible workbench prank on Vale | ability-test | completed | Phill; Art (as Nessa); Quartermaster Jorren Vale (unaware observer) | TX-ASC-20261115-026 #0019 |
+| EXP-ASC-0205 | Odyssey Suit field report: sustained phasing through a mountain | assessment | completed | Phill (as Jake), Quartermaster Jorren Vale; Art (as Nessa) | TX-ASC-20261115-027 #0005 |
 
-158 entries.
+205 entries.

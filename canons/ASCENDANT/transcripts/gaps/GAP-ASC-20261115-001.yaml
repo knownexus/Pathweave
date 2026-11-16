@@ -1,0 +1,17 @@
+schema: pathweave-transcript-gap/v1
+gap_id: GAP-ASC-20261115-001
+canon: ASCENDANT
+status: resolved
+date_recorded: 2026-11-16
+coverage_repair: ALT-SYNC-20261116-140
+meaning: The "Pathweave status" export (TX-ASC-20261115-022) has no assistant reply after msg 0015 ("Im willing to undertake this difficult mission"); msg 0016 is the next user turn. No live capture holds it.
+source_receipt: canons/ASCENDANT/transcripts/sessions/2026-11-15/TX-ASC-20261115-022/manifest.yaml
+last_exact_before_gap: "Im willing to undertake this difficult mission"
+first_exact_recoverable_text: "*as Aven starts measuring, I use my vantage from her arm to flick my tongue at villy, brushing his snoot*"
+repair_rule: Import only an exact owner-supplied copy or a later export. Never reconstruct from summaries.
+resolved_by: TX-ASC-20261116-003
+resolved_source: canons/ASCENDANT/transcripts/sessions/2026-11-16/TX-ASC-20261116-003/manifest.yaml
+resolution_note: |
+  Owner-supplied chat copy (pasted in chat, 2026-11-16) of the missing reply (Aven accepts Phill's "service" and
+  measures his head; Villy is next). Proven overlap at both ends (the user line before it and the next user turn and
+  reply, identical to TX-ASC-20261115-022 msgs 0015-0017) was removed before import. The copy flattened italics.

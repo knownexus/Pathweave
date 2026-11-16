@@ -1,5 +1,11 @@
 # Phill — Current Character / Voice Mirror (ASCENDANT)
 
+## Settled portrait — read first (`ALT-SYNC-20261114-134`)
+- **Who:** Phill (Phill Thayne outside the Academy); human hunter and crafter, fresh B-grade; founder of Vex Inc; engaged to Umbra. Vex 🦊. **Player-controlled:** the block covers assistant-authored connective lines only.
+- **Voice:** see `../00_VOICE_BLOCKS.md` → "VOICE: Phill" (canonical; don't restate it here). Key locks: never invent his inner thoughts; never take his decisions; never narratively mute.
+- **Now:** see `00_CURRENT_STATE.md` for the live scene.
+- Everything below is dated history; where it conflicts with this portrait or the voice block, those win.
+
 **Authority:** fast-reference mirror only. `02_Phill_Stat_Sheet.md` controls mechanics; `01_Character_Bible.md` controls portrayal; `03_Relationship_Map.md` controls relationships; newer PENDING ledger/corrections win.
 
 **Currentized through:** ALT-CP-20261018-021 (MERGED under ALT-SYNC-20261018-019; exact source `TX-ASC-20261018-002`).
@@ -187,3 +193,38 @@ Apply the current Character Bible and Relationship Map identity/relationship loc
 - Showed the Legacies; Blue is the only Profession candidate (she doesn't know).
 - Disclosed how he dealt with his Transcendence costs. Wants [The Unborrowed Principle].
 - **Now:** alone with Villy in a Desolation dome; Villy has asked for the private talk.
+
+## 11 November — the rescue offer (ALT-SYNC-20261111-109; sources `TX-ASC-20261111-005`–`-009` ("Branch · The talk"), callbacks 192–194)
+- Found and measured Saelira and Aven's causal states; ran the counterfactual precognition (it collapsed him, and Villy restored him via the save state; the skills are on hold for review). Arranged the soul-space reunion, explained Option 2, threaded Aven's serpent, and promised to teach Aven. Carries Mira's "helpful" flowchart.
+
+## 11 November — the rescue (ALT-SYNC-20261111-110; sources `TX-ASC-20261111-010`–`-029` ("Branch · The talk", 225 msgs), callbacks 195–197)
+- Performed the rescue of Saelira and Aven (pain severed first; [The Hunter's Answer]; both said yes). **Uncle Phill** to Aven; keeps her wooden fox. Hosts the family in his second guest suite; offered Saelira a funded independent research role and showed her Filo and the second botany lab. Vex has two amber-brown eyes.
+
+## 11–12 November — (ALT-SYNC-20261112-113; sources `TX-ASC-20261112-001`–`-020` ("They're back", 390 msgs), callbacks 200–208)
+- Told Umbra and Artemis; immersive memory replays; umbral lotus. Made the Court security wager. Challenged Valdemar at Valhal and organised the **Technique Tournament** (pre-System strength and speed, experience intact).
+- Beat Jake twice under the wards, a young Valhal warrior, a senior instructor, and Jake again (QF4); refined his combat model with accelerated threads while watching Valdemar. SF2 vs Umbra in progress, using her stance adapted.
+- Self-assessment: "I'm not really a hunter… I mostly assassinate my prey." Umbra agrees.
+
+## 12 November — (ALT-SYNC-20261112-114; source `TX-ASC-20261112-021` (owner export "They're back" 03:15Z, 6 msgs), callback 209)
+- Beat Umbra in SF2 with a simple step-behind push after training her to expect deflections; in the final vs Caleb.
+
+## 12 November — (ALT-SYNC-20261112-115; sources `TX-ASC-20261112-022` (CAP 000117) and `-023`–`-032` ("Resume Pathweave Roleplay", 138 msgs), callbacks 210–216)
+- **Won the Technique Tournament** (final vs Caleb in seconds: Bloodline pulse, all threads, zero-waste "what is true" action; owner retcon). Taught Caleb positional reading.
+- **Aven's teacher** ("my little apprentice"): courier-snake kit and journal; causality lesson; may one day offer her his Profession Legacy on Villy's conditions.
+- Designed the Lantern District simulation.
+
+## 12–13 November — (ALT-SYNC-20261113-120; sources `TX-ASC-20261112-033`–`-035` (CAP 000118–000120) and `TX-ASC-20261113-001`–`-010` ("Pathweave scene verification", 164 msgs), callbacks 217–224)
+- Created **Steve** and the reward pop-ups. Offered the Court a training room (wedding gift).
+- **Won the three-way vault without Transcendent skills**: took over the security network, cut and repaired the vault, foamed both opponents, and defended a bunker one step from the line. Beat Umbra there and carried her across.
+- Teaching line: "I'm here to teach, not to make people feel better."
+
+## 15 November — (ALT-SYNC-20261115-138; sources `TX-ASC-20261115-001`–`-006` ("Pathweave Status Update", 194 + 2 msgs), callbacks 237–241)
+- **Won the chess siege game** as White, 39. d7# ("Go Steve!"), with the mate calculated 18 moves ahead. Meanwhile he ran twelve shadow archers for Caleb (`EXP-ASC-0196`): a teleporting arrow with [The Hunt Takes What Is Returned] hit Valdemar (`EXP-ASC-0197`), and he removed Runa and Kjell out of boredom ("bigger chess").
+- Made untouchable severed shadows (`EXP-ASC-0198`): the "ankle goblin", then twelve that train Valdemar while Phill reads and practises through them.
+- **Personality models** (`EXP-ASC-0199`): an original and an adapted model per person, built by independent threads. He let Shadow Umbra see his understanding of Umbra: "Go for it, there's nothing I wouldn't tell you."
+- *Skulduggery Pleasant* (Derek Landy) is one of his favourite series. Lord Vile inspired his shadow armour and combat style (OOC: `skill_sheets/Phill_and_Umbra_Shadow_Armour_Skin_and_Travel.md`).
+
+## 15 November (afternoon) — (ALT-SYNC-20261116-140; callbacks 242–246)
+- **Promoted sandbox:** shared his late-twenties breakup with Umbra. He fears abrupt loss ("Is today the day it all ends?") and has not used [Precognative Analysis] on their future. The Bloodline identity-continuity reaction is untested (`EXP-ASC-0202`).
+- Vine-snake form via his Vex collar; mlem diplomacy; the Snake Greeting proposal. Told Art of the engagement ("This isn't changing my priorities, just my defaults").
+- At the Academy as Jake: seen-and-heard severance prank on Vale (`EXP-ASC-0204`), the suit field report (`EXP-ASC-0205`), and Darin. Showed Art the library (about 830,000 books, about half read) and both Legacies. There is one person he'd offer the Profession to.

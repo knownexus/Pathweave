@@ -149,7 +149,7 @@ Everything can be reconfigured. Jake may change anything, designing it with Phil
 ## Update — ALT-SYNC-20261110-105 (sources `TX-ASC-20261110-001`–`-005`, callbacks 182–186)
 - **Library:** Eve visited. Under "What is Identity?" is Phill's own *The Persistence of Self*. There is a library bedroom. Eight hours of library time passed in a skip (300:1).
 - **Jake's lab:** the explosion-sound projection can be switched off from Phill's tablet (Phill did so). Its reaction sphere uses the same principle as Jake's egg restoration. Described to Villy: causal isolation, temporal controls, venom chambers, an arrow-coating range, and an ordinary desk and chair.
-- **Hydroponics lab (the "botanical garden"):** Villy, Viridia, Jake and Eve are at its entrance (current scene). Villy has deliberately not looked inside.
+- **Hydroponics lab (the "botanical garden"):** Villy, Viridia, Jake and Eve were at its entrance at `ALT-SYNC-20261110-106` (historical, not the current scene). Villy has deliberately not looked inside.
 - **Kitchenette:** Eve's pancake attempts; the pan was teleported out along her relationship to it.
 
 ## Update — ALT-SYNC-20261110-106 (source `TX-ASC-20261110-006` (CAP 000115), callback 187)
@@ -171,3 +171,44 @@ Everything can be reconfigured. Jake may change anything, designing it with Phil
   - the Legacies are now known to Villy and Viridia (and to Jake, Umbra and Caleb from 9 Nov);
   - Eve's prior knowledge of the sanctum is not stated;
   - the Lotus shadow is known to Villy, Viridia and Eve.
+
+## Update — ALT-SYNC-20261111-108 (sources `TX-ASC-20261111-001` (CAP 000116) and `TX-ASC-20261111-002`–`-004`, callback 191)
+- **Split dilation:** inside the study, Phill's Desolation dome can hold **300:1 while the facility outside it is reset to 1:1** (Phill adjusted it so that Jake, Viridia and Eve wait at 1:1).
+
+## Update — ALT-SYNC-20261111-110 (sources `TX-ASC-20261111-010`–`-029` ("Branch · The talk", 225 msgs), callbacks 195–197)
+- **Second guest suite:** identical to Caleb and Maja's family suite (rooms, kitchen, garden with a real growing sun, stream, orchard, hammock, day/night). **Occupied by Villy, Saelira and Aven** for as long as they like. They have library access, and Saelira has library rights "while you live here".
+- **Second botany lab** (opposite the main one; about **20 times its size**; first shown 11 Nov, and not even Villy had seen it). It is for plants that are not primarily alchemical (pretty, rare, interesting or a challenge to grow), under containment fields with large soil and substrate beds, **from Common to two Sacred**:
+  - Moonglass Lilies (Uncommon);
+  - Emberlace Cypress (Rare);
+  - Tideweaver Lotus (Epic);
+  - Whisperbark Willows (Ancient);
+  - **Crown of the Still Horizon (Sacred)**;
+  - **Starseam Magnolia (Sacred)**;
+  - a bioluminescent fungus;
+  - **White Rainbell (Common)**, which only flowered once its whole ecological community was recreated.
+
+  **Saelira may take viable seeds of anything there for a private garden.**
+- **Filo's knowledge circle** now also includes **Saelira** (confidential, including from Aven). Aven and Saelira know the Umbral Lotus and its shadow construct exist.
+- **Main botany lab methods** (Phill): faithful reproduction; adaptation and mutation experiments; and breaking requirements down to what the plant actually needs. Villy must not alter the nutrient or feeding rates.
+
+## Update — ALT-SYNC-20261111-111 (source `TX-ASC-20261111-030` (owner-appended tail), callback 198)
+- Phill restored the facility to its full 300:1 after the 1:1 dome arrangement. Jake has been working in his lab throughout.
+
+## Update — (ALT-SYNC-20261112-113; sources `TX-ASC-20261112-001`–`-020` ("They're back", 390 msgs), callbacks 200–208)
+- **Location:** the facility is **inside one of Phill's rings** ("We're inside this ring right now"). Phill keeps the ring and may defend it under the Court wager.
+- **Security wager:** see `court_of_shadows/05_Phills_Role_at_the_Court.md` and `EXP-ASC-0167`. Objective for the Court: bare-handed contact with the **central ward of the library**, which registers it. Wards run in non-damaging intruder mode for attempts. Captured operatives not released within 1 subjective hour are released and returned to a **designated, ward-cleared point in the Court HQ courtyard**, with a removable **"Return to Sender"** label and an automated Vex notice to Artemis.
+- **Library wards** contain an unauthorised person completely (Umbra failed one attempt, `EXP-ASC-0168`).
+- **Corridor wards** (separate layer; `EXP-ASC-0169`): unnoticed suppression to pre-System capability (mana and Authority self-only and non-resolving; physical expression at base-human level; durability untouched). Jake has a **tablet keyed to him** to add or remove himself.
+- **Training hall:** whiteboard wall (tournament brackets), mats, an **arrival platform** usable by a **teleport crystal** (Phill gave one to Valdemar for his delegation). The hall can be put under the suppression wards with exemptions (Saelira and Aven exempted and given extra protection).
+- **Second botany lab:** each plant has a **lockbox of research notes**. **Artemis** has seen it and may visit whenever she likes via a Chosen-bond teleport request. Phill showed Umbra options for their garden there.
+- **Who has now been inside (this sync):** Artemis, Mira, Valdemar and four Valhal warriors (training hall), in addition to earlier visitors.
+- **Second guest suite** has a doorbell.
+
+## Update — (ALT-SYNC-20261112-115; sources `TX-ASC-20261112-022` (CAP 000117) and `-023`–`-032` ("Resume Pathweave Roleplay", 138 msgs), callbacks 210–216)
+- **Training hall systems:** healing (anything short of an instant kill), lethal-prevention wards, output/physical/sense restriction, arena containment, concealed objectives, simulated environments with responsive populations, identity concealment, and recordings that reveal hidden information only at debrief. Spectators are protected. First used for the Lantern District simulation (`FIGHT-ASC-0204`).
+- **"Our workshop":** Phill will show Aven a workshop where they'll build Spaghetti; it has not yet been shown on page.
+
+## Update — (ALT-SYNC-20261113-120; sources `TX-ASC-20261112-033`–`-035` (CAP 000118–000120) and `TX-ASC-20261113-001`–`-010` ("Pathweave scene verification", 164 msgs), callbacks 217–224)
+- **Persistent simulation character:** Steve, an Independent Safety & Security Compliance Contractor, reusable in future scenarios.
+- **Simulation features used:** private reward and role pop-ups; randomised facilities hidden from the designer; automaton security; competitor elimination on incapacitation or would-be-lethal damage; full restoration afterwards.
+- **Court training room (proposal):** Phill may build the Court a room on this model. Umbra's conditions: Court testing of the safeguards, instructor-run scenario design kept separate from Phill's access, and no disclosure of operational details to him.

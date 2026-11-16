@@ -1,5 +1,10 @@
 # Minaga — Current Character Mirror (ALT)
 
+## Settled portrait — read first (`ALT-SYNC-20261114-137`)
+- **Who:** Minaga, creator of the Endless Labyrinth; Vex Inc Independent Director; one person across several manifestations. Vex 🎲.
+- **Voice:** see `../00_VOICE_BLOCKS.md` → "VOICE: Minaga" (canonical; don't restate it here).
+- Everything below is dated history; where it conflicts with this portrait or the voice block, those win.
+
 **Authority:** fast-reference mirror only; higher-authority ALT canon wins.
 
 **Currentized through:** ALT-CP-20261010-011 / ALT-SYNC-20261010-009.
@@ -39,11 +44,11 @@ Minaga now knows:
 
 He does **not** currently know about Villy's beach house/pool or that Phill's request to meet the team intends a visit to Villy's Divine Realm.
 
-## Current scene
+## Scene at ALT-CP-20261010-011 — HISTORICAL, not the current scene (the live resume point is `00_CURRENT_STATE.md`)
 Private Level-100 Nevermore inn side room with Phill. Minaga agreed to meet the team. Phill privately Vex-messaged Villy asking whether the new Independent Director can visit. Minaga is waiting for the destination/next step.
 
 ## Vex-chat
-No established Minaga emoji. **Do not invent one.**
+Established Vex icon: **🎲** (set at the owner's request, `ALT-SYNC-20261112-118`).
 
 ## Portrayal
 Sharp, amused, independent, comfortable challenging Phill and the rest of the board. He values evidence, process, proportionality and present-focused review over prestige/deference. Multiple manifestations can banter with each other but remain one contracting/directorial person.

@@ -220,7 +220,7 @@ Like Section 2, this is **not a question Phill can answer**. It is a documented 
 ## Open questions — ALT-SYNC-20261106-096
 - ~~Did Phill re-apply his Academy memory/skill restriction?~~ **Owner (`ALT-SYNC-20261106-097`): no.** It is still off.
 - Does Jake Thayne receive a System title for the egg experience? **Owner (`ALT-SYNC-20261106-097`): not known yet**; decide at or after the restoration. *(Restoration done at `ALT-SYNC-20261108-099`; no title shown on page; still open.)*
-- ~~Where is the tennis ball now, and will Phill restore its broad severance?~~ **Owner (`ALT-SYNC-20261106-097`):** it keeps the broad `Ball → influenced by Vilastramoz` severance and **is still with Viridia**.
+- ~~Where is the tennis ball now, and will Phill restore its broad severance?~~ **Owner (`ALT-SYNC-20261106-097`):** it keeps the broad `Ball → influenced by Vilastromoz` severance and **is still with Viridia**.
 - Does Eli actually pay Charlie the 15M? **Owner (`ALT-SYNC-20261106-097`): not yet.** The contract stands unpaid.
 
 ## Open questions — ALT-SYNC-20261107-098
@@ -270,3 +270,29 @@ Like Section 2, this is **not a question Phill can answer**. It is a documented 
 - Can [The Unborrowed Principle] be acquired for real, and does blocking its payment preserve the result?
 - How would Umbra's real shadows treat the Lotus shadow construct?
 - What does the facility's hostile mode do?
+
+## Open questions — ALT-SYNC-20261111-108 (sources `TX-ASC-20261111-001` (CAP 000116) and `TX-ASC-20261111-002`–`-004`, callback 191)
+- How were Saelira and Aven lost? (Villy hasn't said; don't invent it.)
+- What, if anything specific, does Villy want to talk about next?
+- Does the "Hope" stone have mechanics or meaning beyond memory?
+
+## Open questions — ALT-SYNC-20261111-109 (sources `TX-ASC-20261111-005`–`-009` ("Branch · The talk"), callbacks 192–194)
+- How did Saelira and Aven die? (Villy knows; it's private; don't invent it.)
+- Will the rescue work at the moment of death, and will both still accept then?
+- What did Villy say about Tonken? (The reply is missing from the export.)
+- Can [Precognative Analysis] be safely extended to "what ifs"?
+- Does the threaded serpent arrive with Aven? (Villy also kept a serpent for 90 eras; how the two relate isn't discussed.)
+
+## Open questions — ALT-SYNC-20261111-110 (sources `TX-ASC-20261111-010`–`-029` ("Branch · The talk", 225 msgs), callbacks 195–197)
+- ~~Will the rescue work at the moment of death, and will both accept?~~ **Answered:** yes, and both said yes.
+- What killed Saelira and Aven? (Not established; don't invent it.)
+- How will Tonken take the news, and when will Saelira see him?
+- Who else will be told, and how will the wider world react (Villy's enemies)?
+- Is Aven's serpent actually choosing?
+- What will the terms of Saelira's research role be?
+
+## Open — (ALT-SYNC-20261112-115; sources `TX-ASC-20261112-022` (CAP 000117) and `-023`–`-032` ("Resume Pathweave Roleplay", 138 msgs), callbacks 210–216)
+- **Mira and the sourdough:** in the compilation (`-026` 0002) Mira says Phill "never told me" about the eight years or that he'd named the starters, but she heard both at the Nevermore gathering (`TX-ASC-20261018-004`). Owner to rule: keep the earlier disclosure (read her line as emotion), or treat this as her first full understanding.
+
+## Open — (ALT-SYNC-20261113-120; sources `TX-ASC-20261112-033`–`-035` (CAP 000118–000120) and `TX-ASC-20261113-001`–`-010` ("Pathweave scene verification", 164 msgs), callbacks 217–224)
+- ~~**Vault-match timing:**~~ **Resolved by owner (`ALT-SYNC-20261113-121`): 18 min 08 s elapsed is canon; the banner is correct.** The System banner says "18 minutes and 8 seconds elapsed" and Umbra says "eighteen", but the 30-minute clock read 17:52 *remaining* when Phill crossed, which is 12 min 08 s elapsed. Phill was back at Alpha about 8½ minutes in. Owner to rule which is correct; the clock arithmetic is the default.

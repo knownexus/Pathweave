@@ -1,12 +1,18 @@
 # Miranda — Current Character / Knowledge Mirror (ASCENDANT)
 
+## Settled portrait — read first (`ALT-SYNC-20261114-134`)
+- **Who:** Miranda Wells of Haven, Earth. No Vex icon. **Believes Vex the fox and Phill are separate people** (no reveal yet).
+- **Voice:** see `../00_VOICE_BLOCKS.md` → "VOICE: Miranda" (canonical; don't restate it here). Key locks: never knows Vex is Phill; deadpan procedure.
+- **Now:** see `00_CURRENT_STATE.md` for the live scene.
+- Everything below is dated history; where it conflicts with this portrait or the voice block, those win.
+
 **System profile (levels, stats, titles, skills, equipment):** `../system_profiles/Miranda_Wells_System_Profile.md` (`ALT-SYNC-20261101-070`).
 
 **Authority:** fast-reference mirror only. `01_Character_Bible.md` controls portrayal/knowledge and `03_Relationship_Map.md` controls relationships; newer PENDING corrections win. This mirror intentionally avoids inventing unestablished mechanics or personality detail.
 
 **Currentized through:** ALT-CP-20261012-014 / ALT-SYNC-20261012-012.
 
-## Current scene / knowledge
+## Scene and knowledge at last appearance — HISTORICAL, not the current scene (the live resume point is `00_CURRENT_STATE.md`)
 - Location: Miranda's place in Haven, Earth. Present: Miranda, Jake, Phill in Vex fox form.
 - Miranda believes **Vex and Phill are separate people**. She understands Vex as an intelligent fox companion/friend associated with Jake. Preserve this boundary until an in-story reveal.
 - Phill reinforced the false model with a convincing human-Phill arrival/departure presentation while Vex remained present; Miranda accepted it as real.

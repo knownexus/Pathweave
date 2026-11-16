@@ -1,5 +1,10 @@
 **BRANCH GUARD: ASCENDANT persistent canon only. Never use this file to update ROOT.**
 
+## Latest currentization — ALT-CANON-20261115-139 (15 November, owner-approved canonization)
+
+In the chess lounge Phill and Umbra continue the private Shadow Umbra interpretation experiment through revocable, scoped interfaces. Phill then voluntarily shows **real Umbra** memories of an old late-twenties relationship: after years of friendship, love, open communication and plans for marriage/home/pets, his partner decided after a single ~30-minute conversation with her parents that their comfortable life impeded her growth, broke up without discussion and left the next day while still professing love. Phill confesses recurring fear that even his happy engagement could end abruptly, and explains he **has not used** `[Precognative Analysis]` to inspect whether he and Umbra will be together after 10/100/1,000 years, out of concern for her freedom. Umbra learned the ability's wider operation but **did not grant permission** for such a query; she remains independently willing to consider it. Phill reveals that the old separation nearly led him to yield control to Arthur **then**, without stating a present intention. His Bloodline exhibits an untested self-continuity strengthening through intense grief, **without deleting his feelings or granting new System progression** (File 02). Phill and Umbra reaffirm chosen love, embrace, and joke with confidential fiancée-only squeak, biased complaints department, kisses and an imaginary assassination paperwork deal. They remain **engaged, not married**, with Umbra's full agency and Court identity intact. Private revelations remain private to them, not automatic knowledge of the models or wider room. Current endpoint: her `Deal. No take-backs.` following Phill's enthusiastic acceptance of both the hypothetical kill and its paperwork. Details: `reference/2026-11-15_Shadow_Model_Trust_And_Fiancee_Promotion.md`; transcript gap `GAP-NONCANON-20261115-001`.
+
+
 # Character Bible
 
 ## Primal Hunter deep time, divine manifestations and quartermaster portrayal — owner correction, 5 November 2026
@@ -89,7 +94,7 @@ Promoted from `ALT-INDEX-20261020-002` F003 and replay commentary, and `ALT-INDE
 
 Promoted from `ALT-INDEX-20261020-001` (transcripts `TX-ASC-20261018-005` … `TX-ASC-20261020-001`). Every bullet was checked against its cited source shard; quotes are exact.
 
-- **Caleb Thayne** has a child. Phill cited this while teasing Jake ("Even your younger brother has a child"), and Caleb did not contest it. Caleb confirmed it the same day: "For Maja, certainly. And for my child." The child's sex is not stated on-page. (`TX-ASC-20261018-006` msg 0021–0022; `TX-ASC-20261018-007` msg 0018)
+- **Caleb Thayne** has a child. Phill cited this while teasing Jake ("Even your younger brother has a child"), and Caleb did not contest it. Caleb confirmed it the same day: "For Maja, certainly. And for my child." The child's sex is not stated on-page. (`TX-ASC-20261018-006` msg 0021–0022; `TX-ASC-20261018-007` msg 0018) *(Superseded 14 Nov: the child is **Adam Thayne**, a son; see the 14 November entry.)*
 - **Maja** is named alongside **Caleb Thayne's** child. Phill offered rolls "for Maja and your child", and Caleb accepted for both. **Maja is Caleb's wife** (confirmed on page `TX-ASC-20261109-014`, `ALT-SYNC-20261109-104`). Caleb deliberately withholds his child's name from Phill ("You may continue being annoyed by that omission"), so Phill does not know it. (`TX-ASC-20261018-007` msg 0017–0018)
 - **Knowledge boundary: Phill's CP024 Class selections.** The selection windows were visible only to Phill.
   - **Jake, Umbra, Artemis, Novi, Mira and Art** know the final C-grade options only from Phill's spoken paraphrase (msg 0010). They know the level-320 options only from his unquoted summary (msg 0022).
@@ -172,7 +177,7 @@ Bloodline **[Sovereign of the Hunt]** — turns survived adversity into permanen
 
 ### Key moments  
 - Kills the Blightroot Devourer, evolving [Stride Between Shadows] into [Stride Through the Desolate Veil] (Ch. 1).  
-- Defeats Jake Thayne in their first spar (Ch. 8) and Villy/Vilastramoz in their formal duel, severing Villy's C-grade incarnation from the true Vilastramoz's live connection — an unprecedented act (Ch. 10a–b).  
+- Defeats Jake Thayne in their first spar (Ch. 8) and Villy/Vilastromoz in their formal duel, severing Villy's C-grade incarnation from the true Vilastromoz's live connection — an unprecedented act (Ch. 10a–b).  
 - Defeats Section 275's unidentified peak B-grade after a 24+ hour attrition fight, using [Desolation of Connection] to sever the relationship between its power and the structure expressing it (Ch. 15–17).  
 - Splits his own soul to externalize Blue and save two people from an unsolvable dilemma, invoking his old promise to Artemis ("They don't. Not while I live") (Ch. 19b).  
 - Rebuilds Blue's soul architecture into a stable "one soul, two perspectives" structure and tells Mira everything (Ch. 20a–b).  
@@ -556,7 +561,16 @@ Bloodline enabling a near-zero-deliberation "instinctive" operating mode and an 
 
 ---
 
-## Villy (Vilastramoz, the Malefic Viper — true/full form)
+## Villy (Vilastromoz, the Malefic Viper — true/full form)
+
+**How people address Villy (owner ruling, `ALT-SYNC-20261112-119`):**
+- **Gods and Primordials who know him:** **Vilastromoz**, not "Villy".
+- **People who don't know him personally:** **the Malefic Viper**.
+- **Members of his Order:** various terms of deference, never "Villy".
+- **Jake, Phill, and people introduced to him through them:** **Villy**.
+- **Saelira, Tonken (his father-in-law) and occasionally Phill:** **Vilas**.
+- **Aven:** Papa (or Father).
+- Narration may keep calling him Villy; this rule governs what characters call him in dialogue and Vex. Earlier transcript dialogue that breaks it (for example Valdemar calling him "Villy") stays as recorded, but don't repeat it.
 
 ### Appearance  
 A Primordial; true physical description not extensively given in the reviewed source material beyond his Coalition fox-form (a dark fox with a green sheen, adapting to vulpine movement almost instantly).
@@ -565,7 +579,7 @@ A Primordial; true physical description not extensively given in the reviewed so
 Witty, deeply fond of Jake (needles him constantly), immediately charmed by Leonard. Extreme planner: "my improvisation starts several thousand years before yours." Values genuine challenge and honesty over deference — takes real, visible pride when Jake's Legacy skill evolves into something more personally his own, framing this explicitly as what a Legacy is *supposed* to become, not a museum piece. Playfully chaotic in the later chapters (screening-room commentary, the "silly silly snake" wager, the hat prank chain) without losing his underlying gravitas. Respects Phill enormously after their fight — genuinely surprised and impressed by the causal self-severance that beat him.
 
 ### Speech style / verbal tics  
-Witty, needling, precise. Comfortable with elaborate wagers and formal declarations ("I am Vilastramoz of the Order of the Malefic Viper, and I'm a silly silly snake") as much as with dry commentary.
+Witty, needling, precise. Comfortable with elaborate wagers and formal declarations ("I am Vilastromoz of the Order of the Malefic Viper, and I'm a silly silly snake") as much as with dry commentary.
 
 ### Motivations, fears  
 Wants Jake's relationship to his Legacy to be genuinely Jake's own, not merely inherited — actively encourages the "Heretic-Chosen" framing rather than demanding deference. Values honesty about power differentials (explicitly states he won't turn Phill's Blessing decision into a bidding war between Primordials, later, with Aeon).
@@ -602,7 +616,7 @@ Primordial-tier power; capable of forming C-grade-restricted incarnations of him
 
 ---
 
-## Billy (severed incarnation of Vilastramoz)
+## Billy (severed incarnation of Vilastromoz)
 
 ### Appearance  
 A large, dark green-black serpent when in his Coalition snake form, with his own distinct markings — explicitly not Villy's coloration. In humanoid form, resembles his pre-severance incarnation but has permanently kept human eyes (a change that happened to him personally, which he chose to keep) though he wants his fangs regrown eventually.
@@ -614,10 +628,10 @@ Independent and genuinely diverging from Villy in personality and values, despit
 Not extensively distinguished in dialogue from Villy's cadence in the reviewed excerpts, though narrower in scope — his commentary tends toward the practical and skeptical (e.g., warning against letting a faster answer become an assumed-correct one, during Phill's Overlimit Cycling development).
 
 ### Motivations, fears  
-Wants to remain independent, at least for now, rather than being reconnected/reintegrated with the true Vilastramoz. Concerned about the unresolved practical problem of his memories being lost if his finite vessel expires before a Record-return pathway exists.
+Wants to remain independent, at least for now, rather than being reconnected/reintegrated with the true Vilastromoz. Concerned about the unresolved practical problem of his memories being lost if his finite vessel expires before a Record-return pathway exists.
 
 ### Skills/abilities (high-level)  
-A full C-grade combat incarnation of Vilastramoz's fighting style and power at time of severance — instinctive mode, ocular pressure, iterative poison design, spatial awareness — but now developing along his own trajectory, independent of the true Villy's live guidance. Cleared 150 sections of Minaga's Endless Labyrinth (bested publicly by Sylphie's 154, to the group's amusement).
+A full C-grade combat incarnation of Vilastromoz's fighting style and power at time of severance — instinctive mode, ocular pressure, iterative poison design, spatial awareness — but now developing along his own trajectory, independent of the true Villy's live guidance. Cleared 150 sections of Minaga's Endless Labyrinth (bested publicly by Sylphie's 154, to the group's amusement).
 
 ### Relationships to other characters  
 **Villy** — origin; an explicitly non-hierarchical relationship by the end ("history without hierarchy," their parting nose-touch, Ch. 29). **Phill** — the one who severed and then named him; a friendly, respectful ongoing relationship. **The party generally** — fully integrated member, proves invaluable for infiltration/rigging via narrow gaps in the fox fort.
@@ -679,7 +693,7 @@ Both retain full design-philosophy/methodology knowledge of Minaga-style dungeon
 
 ### Current status — live canon
 
-Morenaga remains a full Coalition/party member, fox-fort engineer and informal mentor to Blue's tentative dungeon-design direction. Manynaga remains part of the collective All-God Legion. No later identity/mechanical change is established. **Current scene:** Morenaga is present with the ensemble in the post-trial arena on City Floor 16; Manynaga is not interchangeable with him.
+Morenaga remains a full Coalition/party member, fox-fort engineer and informal mentor to Blue's tentative dungeon-design direction. Manynaga remains part of the collective All-God Legion. No later identity/mechanical change is established. **Scene at that time (historical, not the current scene):** Morenaga was present with the ensemble in the post-trial arena on City Floor 16; Manynaga is not interchangeable with him.
 
 ### How to play this character  
 - Always be clear which Minaga is in the scene — they are now separate characters with separate arcs, and conflating them undoes the whole point of the split.  
@@ -1360,7 +1374,7 @@ Separate POV interludes establish that Jake, Villy and the Wyrmgod can notice br
 ## Live Character Currentization — ALT-SYNC-20261007-007
 
 ## ALT Current Living-State Update — ALT-SYNC-20261010-009
-Vex Inc is now System-recognized and active. Current roles: Phill Founder Director/current Finance handling; Villy Strategy & Development Executive + Governance & Legal Director; Jake Operations & Risk Director; Aeon Legal & Governance Executive + Head of Editing at Vex Publishing; Eve/Nevermore Commercial & Partnerships Executive; Artemis Security & Risk Executive; Art People Executive; Mira Marketing & Communications Executive; Minaga Independent Director. Finance & Audit Director remains vacant. Phill's established romantic/intimate partners among senior management are Mira, Art, Artemis and Eve/Nevermore; the board is aware and conflict controls apply. Minaga has no chosen Vex icon. Current scene is Phill/Minaga at Nevermore Level 100 awaiting Villy's answer to a private visit request; Minaga does not know the intended Divine-Realm/beach-house/pool destination.
+Vex Inc is now System-recognized and active. Current roles: Phill Founder Director/current Finance handling; Villy Strategy & Development Executive + Governance & Legal Director; Jake Operations & Risk Director; Aeon Legal & Governance Executive + Head of Editing at Vex Publishing; Eve/Nevermore Commercial & Partnerships Executive; Artemis Security & Risk Executive; Art People Executive; Mira Marketing & Communications Executive; Minaga Independent Director. Finance & Audit Director remains vacant. Phill's established romantic/intimate partners among senior management are Mira, Art, Artemis and Eve/Nevermore; the board is aware and conflict controls apply. Minaga's Vex icon is 🎲 (`ALT-SYNC-20261112-118`). *(Historical, October; not the current scene:)* the scene was then Phill/Minaga at Nevermore Level 100 awaiting Villy's answer to a private visit request; Minaga does not know the intended Divine-Realm/beach-house/pool destination.
 
 - **Phill:** 512 stable cognitive threads; one thread can now carry Valdemar's live combat-information burden after depth/compression training. Fighting itself is now enjoyable/cathartic rather than a constant cognitive drain. His new ninth Transcendence is `[Stride Through Cause and Connection]`. Phill explicitly calls Jake his **brother** and distinguishes concern from disappointment: Jake may confuse him, disagree or make choices Phill thinks are dumb, but those choices belong to Jake rather than becoming Phill's authority to judge/control.
 - **Jake:** remains Phill's chosen-family brother, an **exceptional alchemist**, and a rapid adapter. During causal-combat testing he reduced reusable force/contact once he understood Phill could repurpose generated consequences, and shifted toward tracking what consequence actually became true instead of trusting visible attack tells. Phill intends to train him against causal attacks; mastery is not yet established.
@@ -1465,6 +1479,7 @@ Personal relationship does not transfer Court information, professional permissi
 
 ### Umbra / Novi portrayal safeguard
 - **Novi** began as the conversational label for Umbra's consensually created novice cognitive perspective in the mindscape experiment. She later chose and attained stable independent existence; see ALT-SYNC-20261018-020 below.
+- **Novi — Vex:** has Vex (owner); established icon **🌒** (`ALT-SYNC-20261112-118`).
 - Novi may be curious, enthusiastic and inexperienced without being reduced to a caricature. She retains Umbra-derived intelligence, observation and emotional range even when expert assassin integration is partitioned away.
 
 ### Phill — cooking and baking history
@@ -1751,3 +1766,78 @@ Sources: `TX-ASC-20261108-001`–`-006` (owner export, 551 msgs; callbacks 163�
   - Already knew of the engagement.
   - Was cautious about the Unborrowed Principle's cost and about the Abyss quietly learning private things.
 - **Rick:** Jake's **gardening troll**. He lives in and tends the grove near the Undergrowth dungeon entrance after being freed from the dungeon's binding (Sultan did the severing). Phill met him at `TX-ASC-20261012-001` msgs 0112–0118 ("guardener"). He is Phill's inspiration for taking up gardening.
+
+## 11 November — Villy's family (ALT-SYNC-20261111-108; sources `TX-ASC-20261111-001` (CAP 000116) and `TX-ASC-20261111-002`–`-004`, callback 191)
+*Owner-authorised invention, built on Villy's* Primal Hunter *lore (lost wife and child; two stones in his realm). Owner OOC `TX-ASC-20261111-001` 0006.*
+- **Saelira** — Villy's late wife.
+  - **Family and work:** daughter of **Tonken (Nature's Attendant)**. A field researcher into how living things adapt to conditions that should kill them, and how to help them without forcing them to change. She travelled constantly, argued with druids and taught apprentices.
+  - **How they met:** he wanted a cutting from her experimental garden; she made him show that taking it wouldn't ruin its ecosystem ("Yes. That's why I expected a better question").
+  - **Temperament:** impatient, jealous of her time, vicious when her work was threatened, disliked ceremonies. She made him leave his boots outside her greenhouse for three days. She left "Come outside" notes, and never needed him at the centre of her life.
+- **Aven** — Villy's daughter (**she/her, age 10**; owner `TX-ASC-20261111-023` 0003, superseding the earlier they/them). Rescued 11 Nov; see below.
+  - **Character:** Saelira's stubbornness and Villy's curiosity; loved making little things for people.
+  - **Things she did:** rearranged his poisons by colour; made a squeaky greenhouse-window opener (Saelira repaired it and kept it); built a **brass serpent** that tapped his hand when an experiment was stable and unrolled "Father. Your excuses have expired. Come eat." Villy kept the serpent and never fixed its squeak.
+  - Aven pointed out her parents never asked whether she liked her name (she did).
+- **Villy's two stones** in his realm: one covered in Records; one bearing the word **"Hope"**.
+- **Villy:**
+  - Eidetic memory: time doesn't blur these memories.
+  - His instinct is to understand grief and fix it.
+  - He shares his family's story with very few people, and wanted Phill to hear it as Villy, not the Malefic Viper.
+  - The playful side of him shows with Phill and Jake.
+- **How Saelira and Aven were lost:** only what Villy told Phill privately (`TX-ASC-20261111-010` 0009) is known. He wasn't there at the start; both had suffered physical and soul damage he couldn't reverse; Aven declined quickly; Saelira lasted longer, and he held her hand. **The cause is not established.** Don't invent it. Both are now alive (`ALT-SYNC-20261111-110`).
+
+## 11 November — the rescue offer, Saelira and Aven met (ALT-SYNC-20261111-109; sources `TX-ASC-20261111-005`–`-009` ("Branch · The talk"), callbacks 192–194)
+- **Saelira** (met in person, in Phill's soul space): sharp, gently steely, analytical ("I have several questions"), teasing ("a conceptual paperweight"), protective of Aven. She calls Villy **"Vilas"**.
+  - **Her requirements:** to stay herself, privacy, her own work and space, Aven's freedom to grow, and the choice remaining hers at the moment itself. She refuses pre-emptive memory alteration.
+  - She asks what the rescue costs Phill. She wants to meet Mira.
+- **Aven (she/her, 10):** curious and direct ("That's new"; "Father's in trouble"). She wanted two of herself to get more done. Excited by new materials, magic and labs; she decided first ("But Father's there").
+  - **The brass serpent:** interlocking brass scales, green crystal eyes, a squeak Aven never solved, and notes such as "ARE YOU SUPERVISING FATHER?".
+  - Aven wants it to talk; Phill will teach her (Saelira allows teaching, not doing it for her).
+- **Villy:**
+  - Now admits he is enjoying life again.
+  - Has contemplated sacrificing himself for them (Saelira is displeased).
+  - Knows how they died; refuses to choose while grieving at their graves; insists Phill's life is not traded.
+  - **Stories:** the irrigation-system bollocking; Aven's sign "FATHER MAY WATER. FATHER MAY NOT IMPROVE."; Saelira's list "Things Vilas Is No Longer Permitted to Improve" (17, or 18).
+  - Brings very few people to the memorials.
+- **Tonken (Nature's Attendant):** Saelira's father; alive; visits the memorials, sometimes with Villy, often without talking.
+- **Mira (Phill's memories, owner-directed):**
+  - the copper-striped-burrower relocation incident ("Do not improve the fucking tea");
+  - the journal re-indexing (she kept his system; he's barred from her books unsupervised);
+  - her flowchart **"IS WHAT PHILL WANTS TO DO ACTUALLY 'HELPFUL'?"**, which Phill carries;
+  - the baking flowchart in her kitchen, with her amendment ("ask the other first"). She follows it, but the eggs were "unreasonable".
+- **Phill:** told Villy that losing his emotions once hurt more than feeling them (Villy won't pry). Has lived in "the pantheon" for years.
+
+## 11 November — the rescue; Saelira and Aven in the present (ALT-SYNC-20261111-110; sources `TX-ASC-20261111-010`–`-029` ("Branch · The talk", 225 msgs), callbacks 195–197)
+- **Aven (she/her, 10)** — Villy and Saelira's daughter, **alive in the present** (rescued 11 Nov).
+  - **Character:** a gifted ten-year-old, not a miniature adult. An inventor and experimenter (notebooks, "seventeen questions"); kind ("I shouldn't just treat them like machines"); mischievous. She loves pancakes, foxes and hugs.
+  - **Inventions:** the brass serpent (it learns and gets bored, sometimes yips); a six-legged walker prototype; a model of the family's future house.
+  - **Family names:** calls Phill **"Uncle Phill"**; "Uncle Jake" is pending Jake's view; Sylphie is her cousin.
+  - **Plans and contacts:** wants to meet Art, Jake, Sylphie and the Coalition. Has met Eve. Villy will introduce her to the Wyrmgod.
+  - Knows the Umbral Lotus exists (Eve showed her), but **not Filo**.
+  - **Vex icon:** **⚙️** (owner request, `ALT-SYNC-20261112-118`). No Vex account is on page yet; use it once she has one.
+- **Saelira** — alive in the present.
+  - **Character:** a botanist ("Nature doesn't particularly care what we consider natural"). She wants her own career, her own choice of where to work, and the right to tell Villy, and Phill, when they're wrong.
+  - **Work:** has accepted Phill's independent research position (callback 197). Knows about Filo; promised confidentiality.
+  - **Family:** wants to see her father Tonken when she's ready; wants to meet Mira and Art.
+  - Is keeping her death memories for now (she remembers Villy holding her hand).
+  - **Vex icon:** **🪴** (owner request, `ALT-SYNC-20261112-118`). No Vex account is on page yet; use it once she has one.
+- **Villy:** reunited with his family, and happier than Eve has ever seen him. Learning not to hover or arrange their lives ("I'm doing it again"). Eats breakfast now, on Aven's rule. Declined Phill's offer to fade his grief memories.
+  - **Forms:** as a fox, near-black with an emerald sheen, a pale throat marking and green eyes (consistent with his Coalition fox form); as a snake, small, green with black markings.
+  - **Fox wrestling:** loses to Phill (owner: Villy underestimates how much time Phill has spent as a fox).
+- **Phill:**
+  - **Vex** is a rust-red fox with **two amber-brown eyes**, never four (owner question; four eyes belong to Morenaga).
+  - Can use [shadow skin] as a fox (a shadow fox) and expand his tail. Can talk as a fox but prefers not to.
+  - Has accepted the title **Uncle Phill**. Keeps Aven's carved wooden fox (one ear bigger).
+- **Eve:** met Saelira and Aven (Villy introduced them); showed Aven the Umbral Lotus; enjoys Aven's questions.
+- **Tonken:** not yet told.
+
+## 14 November — Caleb's family in the chess lounge (ALT-SYNC-20261114-131; sources `TX-ASC-20261114-021`–`-022`, callback 234)
+- **Adam Thayne** (**Adam**) — Caleb and Maja's son (he/him), **about 15–16** (owner: work it out from Pathweave starting at the end of book 15; no exact birthday). Born shortly after System Integration. A young man, not a small child. Caleb had withheld his name, age and gender from Phill. He met Phill in person in the chess lounge, came through the shadow portal from Skyggen, and calls Jake "Uncle Jake". He was given access to the lounge at first contact (Records plus a continuity check) and joined the bad-influence debate ("son of Judge Thayne"). Book-canon knowledge applies to his background; don't invent new facts about him.
+- **Maja** — Caleb's wife. She visited the lounge by video call first, then in person with Adam.
+
+## New and updated — (ALT-SYNC-20261116-140; sources `TX-ASC-20261115-021`–`-030` ("Pathweave status" 23:58Z, 235 msgs), `TX-ASC-20261116-001`–`-003` (promoted sandbox and owner repair), callbacks 242–246)
+- **Darin** (Academy trainee, he/him): takes advanced movement ("theoretically") and introductory infiltration. From a trading-town warehouse family; a Court investigator solved their theft in two days by asking questions, and he wants investigations or internal security. Friendly, self-deprecating; learning archery (his "perfectly sideways" stabilised arrow). Met "Jake" (Phill) outside Room 214 and knows him as a new trainee and crafter (bowyer and enchanter). Promised silence about the inverted dome.
+- **Shadow Caleb** (construct): Phill's shadow clone running his Caleb model. It smiles where Caleb doesn't, and says Caleb is the likelier to admit he's wrong.
+- **Art:** her name began as Phill's nickname, which he suggested and she made her true name. At the Academy as Nessa she is **undisguised**; Umbra, Jake and Caleb have never actually seen her.
+- **Villy:** his small serpent form is **green and black** (owner).
+- **Covenants:** Umbra and Jake hold communication Covenants with Phill (audio-visual; not chosen–chooser). Caleb's was released after the siege.
+- **Jorren Vale:** saw Phill's stealth (seen and heard severed) and the Odyssey Suit field data, and proposed Supervised Field Trials. He invited Nessa to bring him real equipment problems. Knows Phill only as Jake.

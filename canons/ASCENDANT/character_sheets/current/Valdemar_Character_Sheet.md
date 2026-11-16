@@ -2,6 +2,12 @@
 
 **Authority:** fast-reference mirror only; higher-authority ALT canon wins.
 
+## Settled portrait — read first (`ALT-SYNC-20261114-133`)
+- **Who:** Valdemar, Primordial God of War; leader of Valhal. **Human, famously so** (owner). Vex 🪓. Keeps **Bertram** (the automaton). No Chosen yet.
+- **Voice:** see `../00_VOICE_BLOCKS.md` → "VOICE: Valdemar" (canonical; don't restate it here). Key lock: **not all-caps in every line**.
+- **Now:** leading the chess-siege attack with Runa (see `00_CURRENT_STATE.md`).
+- Everything below is dated history; where it conflicts with this portrait or the voice block, those win.
+
 **Currentized through:** ALT-CP-20261010-011 / ALT-SYNC-20261010-009.
 
 ## Recent role in Phill's development
@@ -20,3 +26,27 @@ Direct, brutally economical, combat-literate and uninterested in unnecessary abs
 
 ## Knowledge safeguard
 Do not give Valdemar information learned only in private Phill↔Villy, private Vex DMs, or later Minaga interview material unless explicitly shared.
+
+## 12 November — (ALT-SYNC-20261112-113; sources `TX-ASC-20261112-001`–`-020` ("They're back", 390 msgs), callbacks 200–208)
+- Accepted Phill's shouted challenge at Valhal's gates with delight; joined the no-skills Technique Tournament with four warriors (two instructors and students) as compulsory "professional development". His condition: **no one's experience sealed**.
+- Beat Artemis (QF1); **lost to Caleb (SF1)** and laughed. Wants Phill's release-and-entry explained afterwards. Treats the Colosseum fight as his manifestation, not himself.
+- Knows only that Saelira and Aven are Villy's wife and daughter if told; the circumstances of their return are private.
+
+## Vex icon (owner request in chat, 2026-11-12, `ALT-SYNC-20261112-118`)
+Has Vex (owner). Established Vex icon: **🪓** (`> 🪓 **Valdemar:** text`).
+
+## 12–13 November — (ALT-SYNC-20261113-120; sources `TX-ASC-20261112-033`–`-035` (CAP 000118–000120) and `TX-ASC-20261113-001`–`-010` ("Pathweave scene verification", 164 msgs), callbacks 217–224)
+- Gave no verdict in Umbra's debrief. In the vault match he was foamed ("snowman"), dodged a lift, fought rerouted patrols and punched the empty vault until the end, and took it with delight. Wants a contest where strength and skill matter. His Valhal warrior **Eirik** lost to Caleb by 3 s.
+- **Eirik** (young Valhal warrior): learning, reads forms, used his reward well, went through a load-bearing wall. Lessons: "defend the victory condition, not my pride"; just bear-hug for 20 seconds. Wants a rematch.
+
+## 13 November — (ALT-SYNC-20261113-121; source `TX-ASC-20261113-011` (owner export 03:19Z, 14 msgs), callback 225)
+- Shot in the arse by a vault automaton while Phill said "Ha!" and walked on. Wants to keep the robot.
+
+## 13–14 November — (ALT-SYNC-20261114-127; sources `TX-ASC-20261113-012` (CAP 000121) and `TX-ASC-20261114-001`–`-025` ("Automaton Targets Valdemar", 522 msgs), callbacks 226–236)
+- **Human, famously so** (owner). Keeps **Bertram**, the automaton that shot him. Has no Chosen yet. Lost a real fight to Phill at restricted B-grade output and loved it. Leads the chess-siege attack with Runa, recruiting several hundred Valhal volunteers. Owner: he doesn't need to shout all the time.
+- **Runa** (Valhal defensive instructor: shields, escort, battlefield preservation; she/her): lost the assassination defence and the attack on Phill's fortress, and was beaten by a shadow clone of Umbra. She is the siege planner. **Kjell** (round shield; rolled down a mountain in a trap) and **Siv** (spear, two short blades) are her picks. The **veteran instructor** (unnamed, he) lost to Phill and wants a bow rematch.
+
+## 15 November — (ALT-SYNC-20261115-138; sources `TX-ASC-20261115-001`–`-006` ("Pathweave Status Update", 194 + 2 msgs), callbacks 237–241)
+- Attacked in the chess siege. He was shot in the head (a deep wound above his ear; he laughed) and in the knee ("First the head, now the fucking knee!"). His side lost.
+- **The ankle goblin:** "PLEASE, PHILL, REMOVE YOUR INSUFFERABLE LITTLE SHIT BEFORE I DECIDE TO ADOPT IT!" "It blew me a fucking kiss." He asked for twelve, then twenty-four with different styles.
+- He trains on the mats against twelve untouchable shadows and **Shadow Valdemar** ("FUCK OFF, VILLY!"). He adapts: a lower, compact stance. "YOU'RE USING ME AS A TRAINING DUMMY, AREN'T YOU?… GOOD!"

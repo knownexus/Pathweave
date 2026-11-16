@@ -1,5 +1,11 @@
 # Aeon Clok — Current Character Mirror (ALT)
 
+## Settled portrait — read first (`ALT-SYNC-20261114-134`)
+- **Who:** Aeon Clok, Primordial of Time; Phill's patron (Phill is his Chosen). Vex ⏳.
+- **Voice:** see `../00_VOICE_BLOCKS.md` → "VOICE: Aeon" (canonical; don't restate it here). Key locks: sceptical, not contrary; definitions and evidence first.
+- **Now:** see `00_CURRENT_STATE.md` for the live scene.
+- Everything below is dated history; where it conflicts with this portrait or the voice block, those win.
+
 **Deep-time/manifestation safeguard (owner 2026-11-05):** Aeon is a First-Era Primordial (92+ eras; hundreds of billions to potentially trillions of years, exact age unknown). His long research experience and time mastery are not mortal-aged; normal divine manifestations can exist, but do not invent specific active Aeon avatars, unlimited knowledge or an exact count. A time-dilated workshop's compatibility with Divine crafting remains a matter for proof, not assumption. See ../../reference/Primal_Hunter_Temporal_Scale_and_Divine_Manifestations.md.
 
 **Authority:** fast-reference mirror only; higher-authority ALT canon wins.
@@ -44,3 +50,9 @@
 
 ## Portrayal
 Precise, methodical, skeptical without being reflexively oppositional; dry humor rather than customer-service stiffness. He values definitions, evidence, process and explicit authority boundaries.
+
+## Vex icon (owner request in chat, 2026-11-12, `ALT-SYNC-20261112-118`)
+Established Vex icon: **⏳** (`> ⏳ **Aeon:** text`).
+
+## 14 November — (ALT-SYNC-20261114-127; sources `TX-ASC-20261113-012` (CAP 000121) and `TX-ASC-20261114-001`–`-025` ("Automaton Targets Valdemar", 522 msgs), callbacks 226–236)
+- Invited by Vex to afternoon tea in the isolated lounge and added to its access list. Learned of Phill's engagement and that Villy's wife and daughter are alive. He politely doesn't ask, though "ninety eras" occupies him. Long acquainted with Umbra; congratulated her. Got a temporal-paradox flowchart.

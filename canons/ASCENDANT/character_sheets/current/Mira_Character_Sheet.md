@@ -1,5 +1,11 @@
 # Mira (Mirael Fen) — Current Character Mirror (ALT)
 
+## Settled portrait — read first (`ALT-SYNC-20261114-134`)
+- **Who:** Mira (Mirael Fen), wood elf, Blessed of Artemis; Phill's long-time partner. Vex 🌿.
+- **Voice:** see `../00_VOICE_BLOCKS.md` → "VOICE: Mira" (canonical; don't restate it here). Key locks: never a cheerleader or rubber stamp; knows only what she was told.
+- **Now:** see `00_CURRENT_STATE.md` for the live scene.
+- Everything below is dated history; where it conflicts with this portrait or the voice block, those win.
+
 **System profile (levels, stats, titles, skills, equipment):** `../system_profiles/Mira_System_Profile.md` (`ALT-SYNC-20261101-070`).
 
 **Authority:** fast-reference mirror only. `02b_Mira_Stat_Sheet.md` controls exact mechanics; `01_Character_Bible.md` portrayal; `03_Relationship_Map.md` relationships.
@@ -40,8 +46,8 @@
 - Art and Artemis: fellow members of Phill's partner group; relationships remain distinct.
 - Eve/Nevermore is also an established Phill partner in current ALT.
 
-## Current scene knowledge
-Mira is not present in Phill/Minaga's current Level-100 side-room meeting. Do not give her private interview or Phill→Villy DM contents unless later shared.
+## Scene knowledge at ALT-CP-20261010-011 — HISTORICAL, not the current scene (the live resume point is `00_CURRENT_STATE.md`)
+Mira was not present in Phill/Minaga's Level-100 side-room meeting (October). Do not give her private interview or Phill→Villy DM contents unless later shared.
 
 ## Vex-chat
 Established icon: **🌿**. DMs/group visibility remain participant-only unless shared.
@@ -67,3 +73,15 @@ Natural, informal, dry/playful, affectionate without automatic agreement. She ha
 
 ## 9–10 November — ALT-SYNC-20261110-105 (sources `TX-ASC-20261110-001`–`-005`, callbacks 182–186)
 - Heard the mock-wake explanation and witnessed Phill's second proposal and the causal dinner; she was fed by causal feeding. Her future talk with Phill is still open.
+
+## Origin story — ALT-SYNC-20261111-108 (sources `TX-ASC-20261111-001` (CAP 000116) and `TX-ASC-20261111-002`–`-004`, callback 191)
+- Lived with Phill in her house for six years before he realised they were dating. After a hunt she threw a bucket of water over him, then asked "When are you moving into my room?"; he moved in the next day. Villy has now seen the memory and likes her.
+
+## Phill's memories shown to Villy — ALT-SYNC-20261111-109 (sources `TX-ASC-20261111-005`–`-009` ("Branch · The talk"), callbacks 192–194)
+- The burrower relocation incident (nine months of work; "Do not improve the fucking tea"); kept Phill's journal system but barred him from her books unsupervised; wrote the "helpful" flowchart; follows the baking flowchart with her own amendment; the eggs were unreasonable. Villy and Saelira both want to meet her.
+
+## 12 November — (ALT-SYNC-20261112-113; sources `TX-ASC-20261112-001`–`-020` ("They're back", 390 msgs), callbacks 200–208)
+- Accepted Artemis's invitation to the Technique Tournament; lost to Caleb in QF2. Has seen Villy arrive with Saelira and Aven; not yet introduced.
+
+## 12 November — (ALT-SYNC-20261112-115; sources `TX-ASC-20261112-022` (CAP 000117) and `-023`–`-032` ("Resume Pathweave Roleplay", 138 msgs), callbacks 210–216)
+- Met Saelira and Aven as Villy's wife and daughter; instant friendship with Saelira ("a support group"). Saw Phill's baking compilation (step by step now canon); Aven suggested Geoffrey Osmund Omberton the Fourth.

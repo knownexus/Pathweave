@@ -1,0 +1,14 @@
+schema: pathweave-transcript-gap/v1
+gap_id: GAP-ASC-20261115-002
+canon: ASCENDANT
+status: resolved
+date_recorded: 2026-11-16
+coverage_repair: ALT-SYNC-20261116-140
+meaning: The "Pathweave status" export (TX-ASC-20261115-024) has no assistant replies after msgs 0004 ("Just tell them that you're particularly fond of the tailoring") and 0005 ("-umbra: so you have a particular wedding tradition in mind for us?").
+source_receipt: canons/ASCENDANT/transcripts/sessions/2026-11-15/TX-ASC-20261115-024/manifest.yaml
+last_exact_before_gap: "Just tell them that you're particularly fond of the tailoring"
+first_exact_recoverable_text: "((you're giving everyone the fox emoji))"
+repair_rule: Use an exact live capture or a later export. Never reconstruct from summaries.
+resolved_by: TX-ASC-20261115-013
+resolved_source: canons/ASCENDANT/transcripts/sessions/2026-11-15/TX-ASC-20261115-013/manifest.yaml
+resolution_note: CAP-ASC-20261115-000128 (TX-ASC-20261115-013) msgs 0004 and 0006 hold both missing replies verbatim; the rest of that capture matches the export.

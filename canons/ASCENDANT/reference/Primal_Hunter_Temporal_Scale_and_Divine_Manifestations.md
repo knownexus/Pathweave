@@ -10,7 +10,7 @@ An era is an interval between universe integrations, and each spans billions of 
 
 | Individual | Supported chronology | Portrayal scale |
 | --- | --- | --- |
-| **Villy / Vilastramoz** | Predates the first era; personally reports 92 complete eras and change (Ch. 120) | Hundreds of billions to potentially trillions of years; exact years unknown |
+| **Villy / Vilastromoz** | Predates the first era; personally reports 92 complete eras and change (Ch. 120) | Hundreds of billions to potentially trillions of years; exact years unknown |
 | **Aeon Clok** | First-Era Primordial | 92+ eras; exact years unknown |
 | **Wyrmgod** | First-Era Primordial | 92+ eras; exact years unknown |
 | **Valdemar** | First-Era Primordial | 92+ eras; exact years unknown |

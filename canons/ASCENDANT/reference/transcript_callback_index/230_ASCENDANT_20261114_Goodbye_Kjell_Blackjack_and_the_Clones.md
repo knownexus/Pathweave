@@ -1,0 +1,9 @@
+# Callback 230 — "Goodbye, Kjell"; Blackjack; the debrief and the clones
+
+**Source:** `TX-ASC-20261114-010` (export 0200–0211), `-011` (0212–0227), `-012` (0228–0245), `-013` 0001–0010 (0246–0255). Fights `FIGHT-ASC-0211` (end) and `FIGHT-ASC-0212`.
+
+- **`-010`.** Phill tells Umbra to find the attackers' communication link, pump mana into it, and sever it behind the mana. The recoil detonates their nodes. Jake then kills **Runa**. Phill deals Blackjack ("ignore the explosions"). He suggests Umbra push an Assassin Trap off the ledge: "it seals from all sides… like a jar". **Kjell** is caught and rolls down the mountain.
+- **`-011`.** Phill: "goodbye kjell… Aaaaaaaaaaaa". Umbra "stabs" **Siv**, Phill's "craziest idea". Kjell frees himself with the release phrase. The old civilian gets 2-2-3-5-Q, bust. They evacuate: **defenders victorious, 6/6 civilians, 3:12 left.** Kjell to Umbra: "You rolled me down a mountain." Umbra: "Goodbye, Kjell."
+- **`-012` 0001–0014.** Phill keeps the six simulated civilians in a private buffer (memories intact) rather than discarding them. Umbra has mastered "stab", "push" and "catch". Phill marked Runa and tracked her on a tactical map the whole time; he stayed at the table because "I wanted to finish my game", which also kept the civilians calm.
+- **`-012` 0015–`-013` 0004.** Three thread-driven shadow clones (Phill, Jake, Umbra). Runa picks Umbra and is beaten once the "training wheels" come off (`FIGHT-ASC-0212`). The fortress held **ten of each**. Umbra: "she's missing… personality."
+- **`-013` 0005–0010.** Phill: if he's in charge of someone's safety, "you're not getting fucking close"; reaching that room meant death. Umbra designed the passive defences. Valdemar brought four this time; **next time he can bring ten** ("NOW WE KNOW WHAT WE'RE FACING!").

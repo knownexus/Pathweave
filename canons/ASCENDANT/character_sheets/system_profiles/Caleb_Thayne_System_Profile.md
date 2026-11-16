@@ -34,6 +34,46 @@
 
 Caster build: Willpower, Intelligence and Wisdom lead (the Dark Heavens pressure his mind and soul); modest physical stats.
 
+## Resources
+Maximums use the canon method on the attributes above ([C] rule, [I] inputs). Recovery, cost units and potion sizes use the house system in `00_RESOURCE_SYSTEM_HOUSE_RULE.md` ([I], owner-approved 16 Nov 2026).
+
+| | Health | Mana | Stamina |
+|---|---:|---:|---:|
+| **Maximum** | **269,000** | **512,000** | **243,000** |
+| Calculated from | Vitality 26,900 × 10 | Wisdom 51,200 × 10 | Endurance 24,300 × 10 |
+| Empty to full | about 19 days | 2.9 h meditating | 3.3 h meditating |
+| Standard potion (one per hour) | 80,700 | 153,600 | 72,900 |
+
+| Recovery | Per second | Per minute | Per hour |
+|---|---:|---:|---:|
+| Health, above 50% | 0.24 | 14.4 | 865 |
+| Health, 25% to 50% | 0.18 | 10.8 | 649 |
+| Health, below 25% | 0.10 | 5.77 | 346 |
+| Mana, awake (including combat) | 16.2 | 973 | 58,400 |
+| Mana, asleep | 48.7 | 2,920 | 175,200 |
+| Mana, meditating | 48.7 | 2,920 | 175,200 |
+| Stamina, active or in combat | 0 | 0 | 0 |
+| Stamina, at rest | 6.75 | 405 | 24,300 |
+| Stamina, asleep | 20.2 | 1,215 | 72,900 |
+| Stamina, meditating | 20.2 | 1,215 | 72,900 |
+
+**Spending**
+- 1 Mana unit = 5,120 Mana (Wisdom ÷ 10).
+- 1 Exertion unit = 2,820 Stamina ((Strength + Agility) ÷ 20).
+- Skill costs are counted in these units; the tiers are in the house system.
+- Fighting without skills costs 3.92 Stamina a second, 235 a minute, 14,100 an hour (5 Exertion units an hour).
+
+**Recovery notes**
+- Health recovers more slowly when hurt, as the table shows. Sleep and meditation do not speed it up.
+- Stamina recovers only at rest, asleep or meditating.
+- Meditation skill: none is listed on this profile, so basic Meditate is assumed (Mana and Stamina recovery × 3).
+- Figures assume normal mana density. Potions share a one-hour cooldown.
+
+**Where the maximums come from**
+- Each point gives 10 (Vitality → Health, Wisdom → Mana, Endurance → Stamina) unless a skill or item changes it (Primal Hunter 8.15.29; see the index). Results are rounded down, as status screens do.
+- No skill, title or item on this profile changes a maximum.
+- Recalculate everything in this section if the attributes change.
+
 ## Titles
 - [C] Forerunner of the New World.
 - [I] Perfect Evolution (D-grade); Evolution (C-grade); Holder of a God's Divine Blessing; Nobility: Count (as Citylord of Skyggen); Unshaken Before the Divine (aura resistance; no numbers).

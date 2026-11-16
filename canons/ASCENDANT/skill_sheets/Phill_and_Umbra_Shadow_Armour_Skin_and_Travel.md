@@ -35,3 +35,58 @@
 
 ## ALT-SYNC-20261029-056 — marks and Sable
 - Shadow marks: the crescent (Umbra, under Phill's collarbone; kept in his save state) and the fox (Phill's, on Umbra; a movable tattoo under Umbra's control that later left her skin as Sable). Both were made with shadow, not blades, and can be removed (Phill's demonstration on the back of his own hand).
+
+## External inspiration — Lord Vile, shadow armour and Necromancy
+
+**OOC / spoiler-heavy external design dossier, NOT new Pathweave canon or a System unlock.** Lord Vile is the fictional shadow-armoured Necromancer in Derek Landy's *Skulduggery Pleasant*. Phill identified Vile as a key inspiration for the *visual design* of his own shadow armour and the *integrated shadow-and-melee fighting style*. He admires Vile's magical abilities, but his answer about admiring Vile as a person was deliberately mixed.
+
+**Book clue / character knowledge:** Phill told Umbra that the unnamed male inspiration is first referenced in book 2 (*Playing with Fire*), appears in book 5 (*Mortal Coil*), and is properly explained in book 6 (*Death Bringer*). Umbra received a copy of book 1 and has begun reading it. **No in-world character learns Vile's identity from this OOC dossier.** Do not spoil Umbra's discovery, even through character dialogue or convenient deduction. Phill's creator knowledge and the characters' knowledge are separate.
+
+### A. Lord Vile's armour — form, function and combat expression
+
+| Source-series trait | How it works in the source | Pathweave comparison / caution |
+| --- | --- | --- |
+| Manifested armour | Full black, face-covering armour gathers/wraps around the wearer from shadow rather than being normal metal; it can expand and grow spikes. | Direct aesthetic reference to Phill's **manual shadow armour** and integrated **shadow skin**. Both are already demonstrated; no new item is created. |
+| Armour as weapon | Surfaces of the armour extend into spikes, edges and attacking shadow; offensive and defensive movement can be interleaved. | Inspiration for Phill's already-established spikes, lashes, shadow spears, restraints and layered attack angles. |
+| Armour as Necromantic focus | Like many Necromancers, Vile channels his discipline through a chosen object: the armour. It contains tremendous raw power; other users have needed protection from it. | **Not** the mechanism of Phill's manual shadow armour, **not** the [Odyssey Suit], and **not** an established rule for equipment ownership or power transfer. |
+| Self-moving armour | The source armour can move and attack apart from Vile's immediate bodily control. Fan summaries describe it as non-sentient; its presentation varies by event. | **Not** proof that Phill's armour is sentient, self-defending, or independently capable of fighting. Distinguish his separately controlled shadow constructs and cognitive threads. |
+| Durability | The armour withstands substantial attacks but can be overcome, disrupted or used against a wearer under some circumstances. | Phill's armour retains its **existing damage threshold**. The separate [Odyssey Suit] supplies selective phasing; never assign that property to Vile-like shadow plate by resemblance. |
+
+### B. Lord Vile's Necromancy — powers beyond the armour
+
+The series describes **Necromancy as death-energy-powered control of shadow and darkness**. A practitioner concentrates power in an object; ordinary Necromancy and Vile's exceptional individual feats are not interchangeable. Some abilities below are widespread in the discipline, while others are explicitly demonstrated or attributed to Vile.
+
+| Power / technique | Source-series description | Attribution / Pathweave boundary |
+| --- | --- | --- |
+| Solid shadow weapons | Summons darkness as **spears**, edged forms, whips, solid projectiles, ropes and tendrils; can slash, bind, drag, rip or strike targets from unusual angles. | **Vile demonstrated / normal Necromancy repertoire.** Analogous to Phill's existing manual shadow shaping, but not a new attack skill or claim that all fictional feats are available. |
+| High-volume shadow control | Rapid, fluid and sometimes apparently effortless manipulation; shadow attacks can originate from multiple nearby surfaces. | **Vile.** Design reference for offence, defence, reach, entrapment, and spatial denial operating as one continuous fighting style; do not assume a literal cognitive-thread analogue in Vile. |
+| Death-energy absorption and amplification | Necromancy uses energy associated with the dead and is particularly potent where death occurs; Vile can **absorb death to strengthen his armour/power**. | **Vile explicitly; broader discipline amplifies near death.** Phill's shadow affinity does **not** automatically draw mana from deaths, corpses or souls. Any future power source requires a separate design/test. |
+| Death Bubble | A rare projected field expands around living targets and contracts, **draining life force** and empowering the wielder. Fan lore attributes this specifically to Vile and Melancholia St Clair. | **Attributed to Vile; exceptional rare Necromancy.** Not established for Phill; not a free property of shadow armour or Desolation. |
+| Shadow walking | Entry into a created wall/body of shadow permits **short-range displacement** with teleportation-like results. | **General Necromancy.** Compare only at an inspiration level with Phill's *separately demonstrated* Shadow Realm connection/resonance travel in §3; not a novel automatic shadow-step skill. |
+| Shadow-supported flight | Manipulated darkness can support and carry a powerful Necromancer in flight; fan sources specifically name Vile in *Death Bringer*. | **Vile explicitly.** Does not demonstrate that Phill's armour grants flight or confer any flight ability. |
+| Active restraint / protection | Darkness can wrap, intercept, squeeze and counterattacks; Vile's tendrils can punish those trying to remove his armour. | **Vile and broader Necromancy.** Compare Phill's pre-existing strand control, binding extensions and integrated defensive shapes; no passive always-on or unstoppable defence. |
+| Exceptional output / lethality | Vile is portrayed as vastly above ordinary Necromancers, capable of extreme destruction and fighting extremely powerful mages. | **Individual power scaling**, not a portable spell catalogue, armour stat or comparison of multiverse tiers. His fictional combat output is not a numeric Pathweave benchmark. |
+| Later alternate-history death magic | Later books feature an alternate Vile associated with **draugar/infectious undead** and other war-scale death effects. | **Version- and story-specific; not retroactively the ordinary Vile armour's demonstrated function.** No automatic necromantic army, corpse-control or plague power for Phill. |
+| Later shadow-body form | A later portrayal involves a shadow-made skeletal body capable of reforming after ordinary physical disruption. | **Version-specific separate form** rather than standard armour durability. Not evidence that Phill can regenerate from shadow or cannot be affected physically. |
+
+### C. Design vocabulary and boundaries for future Pathweave work
+
+**Already shown by Phill, independent of this external reference:** manual shadow plate with spikes and sharp/blunt lashes; finite armour threshold; shadow skin integrated around or under equipment; forming spears, walls and restraints; resonance/strand control; shadow-connection travel in cooperation with Umbra; unusual positioning and multi-angle attacks. See §§1–3, File 02 and File 07b for *actual* Pathweave authority.
+
+**Different existing mechanisms:** [Odyssey Suit] selective phasing is separate equipment. [Desolation of Connection] and recipient-side directional severance are separate causal powers; Vile's shadow magic is not their explanation. Cognitive-thread-directed shadow warriors are not automatically sentient armour or autonomous spellcasting.
+
+**Inspiration, not established powers:** death absorption, death bubbles, Necromancer object-bond mechanics, life-force theft, undead creation, automatic sentient armour, immunity, regeneration from darkness, and Vile's output level. Add none of these to Phill's stat sheet, active ability list, item effects, or past combat history without the owner's later explicit choice and valid mechanical adjudication.
+
+**Useful tactical inspirations:** fluid armour assembly; continuous transitions from defensive silhouette to weapons; multiple attacks originating from different armour surfaces; darkness that restrains movement and attacks simultaneously; ranged pressure seamlessly following melee; coordinating shadow extensions to deny escape and suppress options; an active defence that exploits contact rather than merely enduring damage.
+
+### D. External research sources (not Pathweave authority)
+
+- [Official Skulduggery Pleasant books 4–6 page](https://www.skulduggerypleasant.com/products/skulduggery-pleasant-skulduggery-pleasant-books-4-6-the-death-bringer-trilogy-dark-days-mortal-coil-death-bringer-derek-landy-9780007520756/) — publisher confirmation of book sequence and Vile's prominence; spoiler-sensitive.
+- [Skulduggery Pleasant Wiki: Lord Vile](https://skulduggery.fandom.com/wiki/Lord_Vile) — fan-maintained individual identity, abilities and appearances.
+- [Skulduggery Pleasant Wiki: Skulduggery Pleasant](https://skulduggery.fandom.com/wiki/Skulduggery_Pleasant) — fan-maintained Necromancy details attributed to Vile: spears, shadow ropes, absorbed death energy.
+- [Skulduggery Pleasant Wiki: Necromancy](https://skulduggery.fandom.com/wiki/Necromancy) — fan-maintained discipline, death-energy power source, solid shadows, movement, flight and Death Bubble.
+- [Skulduggery Pleasant Wiki: Necromancer](https://skulduggery.fandom.com/wiki/Necromancer) — fan-maintained shadow walking and rare Death Bubble attribution.
+- [Skulduggery Pleasant Wiki: Lord Vile's armour](https://skulduggery.fandom.com/wiki/Lord_Vile%27s_armour) — fan-maintained armour visuals, focus object and autonomous use.
+- [Skulduggery Pleasant Wiki: 300 Year War](https://skulduggery.fandom.com/wiki/300_Year_War) — fan-maintained context and later/alternate death-magic claims.
+
+**Evidence limit:** Fan wikis are useful descriptive references, not definitive quotations from the novels. Distinguish directly attributed Vile feats, generic Necromancy possibilities and later/alternate-continuity feats. Check the books before locking down exact scene choreography, ranges, numerical limits, or uncertain powers. Nothing in this OOC dossier advances the live scene or changes a character's knowledge.

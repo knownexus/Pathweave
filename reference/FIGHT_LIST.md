@@ -199,5 +199,28 @@
 | FIGHT-ASC-0191 | "Kill me": operatives' attempts on Phill | test | Phill vs a Court operative with a blade (others offered) | TX-ASC-20261027-008 #0066 |
 | FIGHT-ASC-0192 | Villy's graduated soul-pressure training of Phill | test | Villy (the Malefic Viper, applying non-destructive pressure), Phill | TX-ASC-20261027-010 #0033 |
 | FIGHT-ASC-0193 | Umbra vs. one hundred tiny Phills — Mira's wooden-spoon dare | other | Umbra (no skills or weapons; a wooden spoon) vs. one hundred simulated tiny Phills with tiny spoons | TX-ASC-20261102-006 #0030 |
+| FIGHT-ASC-0194 | Phill vs. Jake Thayne under the corridor wards, two rounds | spar | Phill, Jake Thayne (both suppressed to pre-System strength and speed; experience blockers removed) | TX-ASC-20261112-012 #0002 |
+| FIGHT-ASC-0195 | Phill vs. a young Valhal warrior | spar | Phill, a young Valhal warrior (both warded) | TX-ASC-20261112-014 #0010 |
+| FIGHT-ASC-0196 | Phill vs. a Valhal senior instructor | spar | Phill, a Valhal senior instructor (both warded) | TX-ASC-20261112-014 #0014 |
+| FIGHT-ASC-0197 | Technique Tournament QF1: Valdemar vs. Artemis | spar | Valdemar, Artemis (both warded) | TX-ASC-20261112-015 #0008 |
+| FIGHT-ASC-0198 | Technique Tournament QF2: Caleb vs. Mira | spar | Caleb Thayne, Mira (both warded) | TX-ASC-20261112-016 #0006 |
+| FIGHT-ASC-0199 | Technique Tournament QF3: Umbra vs. Villy | spar | Umbra, Villy (both warded; no poison) | TX-ASC-20261112-017 #0002 |
+| FIGHT-ASC-0200 | Technique Tournament QF4: Phill vs. Jake Thayne | spar | Phill, Jake Thayne (both warded) | TX-ASC-20261112-018 #0002 |
+| FIGHT-ASC-0201 | Technique Tournament SF1: Caleb vs. Valdemar | spar | Caleb Thayne, Valdemar (both warded) | TX-ASC-20261112-019 #0002 |
+| FIGHT-ASC-0202 | Technique Tournament SF2: Phill vs. Umbra | spar | Phill (in Umbra's own stance, adapted), Umbra (both warded) | TX-ASC-20261112-020 #0006 |
+| FIGHT-ASC-0203 | Technique Tournament final: Phill vs. Caleb (retconned) | spar | Phill (Bloodline pulse, [Sovereign of the Hunt]; all 2,048 threads), Caleb Thayne (both warded) | TX-ASC-20261112-022 #0004 |
+| FIGHT-ASC-0204 | Lantern District simulation: Umbra vs. a Valhal instructor (concealed objectives) | trial | Umbra, a Valhal instructor (identities concealed from each other; abilities scaled to an agreed ceiling), plus a simulated assassin | TX-ASC-20261112-029 #0008 |
+| FIGHT-ASC-0205 | Caleb vs. Eirik: courier-depot retrieval (three cases, Steve) | trial | Caleb Thayne (thief) vs. Eirik of Valhal (defender; modest physical advantage; abilities on) | TX-ASC-20261113-001 #0028 |
+| FIGHT-ASC-0206 | Three-way vault extraction: Phill vs. Umbra vs. Valdemar | trial | Phill (no Transcendent skills, by his own choice), Umbra, Valdemar (physical stats equalised; other skills on; automaton security) | TX-ASC-20261113-006 #0006 |
+| FIGHT-ASC-0207 | Phill vs. a veteran Valhal instructor: colosseum duel (no tricks that trivialise it) | duel | Phill (shadow armour, two of Umbra's knives, then two short swords; spiritual pressure) vs. the unnamed veteran Valhal instructor (axe; full strength) | TX-ASC-20261114-001 #0024 |
+| FIGHT-ASC-0208 | Phill vs. the same instructor: "can't be bothered" rounds (stored force, the arrow, the stolen axe) | demonstration | Phill vs. the veteran instructor | TX-ASC-20261114-002 #0005 |
+| FIGHT-ASC-0209 | Phill vs. Valdemar: "show me how hard is good" (B-grade output, no Authority, no teleporting, no Transcendences) | duel | Phill (heavy shadow armour, greatsword, boosting skill, 2,048 threads) vs. Valdemar (restricted to B-grade output, golden aura) | TX-ASC-20261114-003 #0006 |
+| FIGHT-ASC-0210 | Assassination: Phill vs. Runa's defence of civilians (Kjell and Siv as secret allies) | trial | Phill (assassin; all normal abilities and equipment, no Transcendences or teleportation) vs. Runa (Valhal defensive instructor; full skill set; designed the defence), with Kjell and Siv, chosen privately | TX-ASC-20261114-004 #0014 |
+| FIGHT-ASC-0211 | Defence: Phill, Umbra and Jake protect six civilians vs. Runa, Siv and Kjell (cards, Blackjack and "Goodbye, Kjell") | trial | Defenders: Phill (commander; never leaves the card table; garrison of shadow soldiers and ten clones each of Phill, Jake and Umbra under manual thread control), Umbra (designed the fortress; roaming security), Jake (hunter-interceptor) | TX-ASC-20261114-007 #0010 |
+| FIGHT-ASC-0212 | Runa vs. one shadow clone of Umbra ("training wheels off") | spar | Runa vs. Phill's shadow construct of Umbra (his combat model; thread-driven; not her authority or independent skills) | TX-ASC-20261114-012 #0018 |
+| FIGHT-ASC-0213 | Phill vs. Jake: knives vs. katars, both under the cartoon violence filter | spar | Phill (two of Umbra's knives, his favourites) vs. Jake (katars); both see the filtered version | TX-ASC-20261114-015 #0012 |
+| FIGHT-ASC-0214 | The chess siege: the defenders vs. the Valhal army under Runa and Valdemar | exercise (siege) | Caleb (commander), Jake, Artemis, Phill's twelve shadow archers vs. Valhal (Runa commanding, Valdemar, Kjell, hundreds of warriors); at the board, Phill (White) vs. Umbra | TX-ASC-20261115-001 #0012 |
+| FIGHT-ASC-0215 | Valdemar vs. the ankle goblin (one untouchable shin-kicking shadow) | prank | Phill's severed shadow warrior vs. Valdemar | TX-ASC-20261115-003 #0033 |
+| FIGHT-ASC-0216 | Valdemar vs. twelve untouchable shadows, then varied styles and Shadow Valdemar | training | twelve severed shadows (Phill, practising through them) vs. Valdemar | TX-ASC-20261115-003 #0047 |
 
-193 fights.
+216 fights.

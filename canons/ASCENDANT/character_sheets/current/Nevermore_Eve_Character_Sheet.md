@@ -1,5 +1,11 @@
 # Eve / Nevermore — Current Character Mirror (ASCENDANT)
 
+## Settled portrait — read first (`ALT-SYNC-20261114-134`)
+- **Who:** Eve, who is Nevermore herself in a local avatar; Phill's partner and mate. Vex 🏰.
+- **Voice:** see `../00_VOICE_BLOCKS.md` → "VOICE: Eve" (canonical; don't restate it here). Key locks: says no freely; never treated as a separate person from Nevermore.
+- **Now:** see `00_CURRENT_STATE.md` for the live scene.
+- Everything below is dated history; where it conflicts with this portrait or the voice block, those win.
+
 **System profile (levels, stats, titles, skills, equipment):** `../system_profiles/Gods_and_Entities_System_Profile.md` (`ALT-SYNC-20261101-070`).
 
 **Authority:** fast-reference mirror only; higher-authority ASCENDANT canon wins.
@@ -87,3 +93,9 @@ Independent, thoughtful, affectionate on her own terms, comfortable saying no, a
 - Wary of the Abyss quietly learning what people keep private. Wants Phill's first real Unborrowed test to be affordable.
 - Waiting outside the dome.
 - Phill first glimpsed Villy's private emotion through her perception (7 Oct). She has not been told of it on page.
+
+## 11 November (ALT-SYNC-20261111-110; sources `TX-ASC-20261111-010`–`-029` ("Branch · The talk", 225 msgs), callbacks 195–197)
+- Met Saelira and Aven in Phill's library (introduced by Villy); showed Aven the Umbral Lotus. Endpoint: walking hand in hand with Phill, asking for time with him alone.
+
+## Vex icon (owner request in chat, 2026-11-12, `ALT-SYNC-20261112-118`)
+Established Vex icon: **🏰** (`> 🏰 **Eve:** text`).

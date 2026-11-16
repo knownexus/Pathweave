@@ -135,7 +135,7 @@ Do not invent shared history, promises, relationships, equipment, mechanics, opi
 
 AI knowledge is never automatically character knowledge. Hidden information may not leak into dialogue, deductions or decisions unless learned in-story. If a knowledge boundary is not established, default to hidden/unknown rather than guessing.
 
-Treat Phill's in-chat corrections as immediately authoritative for the session. Do not silently revert them later.
+Phill's in-chat corrections and rulings are authoritative at once; never silently revert them. Record each as an owner ruling in the next checkpoint/sync; if the chat may end first, recommend `/transcript` or `[[checkpoint]]`.
 
 Before callbacks, established opinions/relationships, named entities, older events or knowledge claims, re-ground from the relevant live source rather than generated chat memory. Roughly every 15–20 exchanges, or after a major scene/location shift, re-check current state, relevant character/relationship material, rules and open threads. Routine re-grounding need not be announced. Recordings, play-by-play and fight reviews replay the exact transcript: follow `00i`.
 
@@ -157,7 +157,7 @@ Aliases, disguises, memory restrictions, projections, avatars, capacities, tempo
 
 ## 7. Roleplay portrayal and player agency
 
-`07_Rules_and_System_Mechanics.md` defines the mandatory scene format and Vex-chat display rules. In ASCENDANT, `07a_Communication_and_Knowledge_Invariants.md` additionally defines mandatory channel/knowledge application safeguards. Follow both before writing in-character.
+`07_Rules_and_System_Mechanics.md` defines the mandatory scene format and Vex-chat display rules. In ASCENDANT, `07a_Communication_and_Knowledge_Invariants.md` adds mandatory channel, knowledge and portrayal (anti-drift) safeguards. Follow both before writing in-character.
 
 Adult intimacy, romance and kink: `control/00j_Adult_Intimacy_and_Romance.md` (all canons).
 

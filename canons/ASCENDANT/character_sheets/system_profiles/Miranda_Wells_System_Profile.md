@@ -32,6 +32,46 @@
 
 Caster and leader build: Wisdom, Intelligence and Willpower lead.
 
+## Resources
+Maximums use the canon method on the attributes above ([C] rule, [I] inputs). Recovery, cost units and potion sizes use the house system in `00_RESOURCE_SYSTEM_HOUSE_RULE.md` ([I], owner-approved 16 Nov 2026).
+
+| | Health | Mana | Stamina |
+|---|---:|---:|---:|
+| **Maximum** | **274,000** | **526,000** | **219,000** |
+| Calculated from | Vitality 27,400 × 10 | Wisdom 52,600 × 10 | Endurance 21,900 × 10 |
+| Empty to full | about 18 days | 3.8 h meditating | 3.3 h meditating |
+| Standard potion (one per hour) | 82,200 | 157,800 | 65,700 |
+
+| Recovery | Per second | Per minute | Per hour |
+|---|---:|---:|---:|
+| Health, above 50% | 0.25 | 15.3 | 918 |
+| Health, 25% to 50% | 0.19 | 11.5 | 688 |
+| Health, below 25% | 0.10 | 6.12 | 367 |
+| Mana, awake (including combat) | 12.8 | 770 | 46,200 |
+| Mana, asleep | 38.5 | 2,310 | 138,600 |
+| Mana, meditating | 38.5 | 2,310 | 138,600 |
+| Stamina, active or in combat | 0 | 0 | 0 |
+| Stamina, at rest | 6.08 | 365 | 21,900 |
+| Stamina, asleep | 18.2 | 1,095 | 65,700 |
+| Stamina, meditating | 18.2 | 1,095 | 65,700 |
+
+**Spending**
+- 1 Mana unit = 5,260 Mana (Wisdom ÷ 10).
+- 1 Exertion unit = 1,720 Stamina ((Strength + Agility) ÷ 20).
+- Skill costs are counted in these units; the tiers are in the house system.
+- Fighting without skills costs 2.39 Stamina a second, 143 a minute, 8,600 an hour (5 Exertion units an hour).
+
+**Recovery notes**
+- Health recovers more slowly when hurt, as the table shows. Sleep and meditation do not speed it up.
+- Stamina recovers only at rest, asleep or meditating.
+- Meditation skill: none is listed on this profile, so basic Meditate is assumed (Mana and Stamina recovery × 3).
+- Figures assume normal mana density. Potions share a one-hour cooldown.
+
+**Where the maximums come from**
+- Each point gives 10 (Vitality → Health, Wisdom → Mana, Endurance → Stamina) unless a skill or item changes it (Primal Hunter 8.15.29; see the index). Results are rounded down, as status screens do.
+- No skill, title or item on this profile changes a maximum.
+- Recalculate everything in this section if the attributes change.
+
 ## Titles [C]
 Forerunner of the New World; Holder of a Godqueen's Divine Blessing; Perfect Evolution (D-grade); Perfect Evolution (C-grade); a nobility title from Jake (Viscount, later Marquiss in canon; use the one current at this point).
 

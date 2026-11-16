@@ -62,3 +62,14 @@ Formal trial terms; first assignment and the experienced officer paired with him
 
 ## Addition — ALT-SYNC-20261031-061
 - **Vex Inc. security partnership:** Eve approved in principle a training programme and independently scoped assessment; Jake Thayne leads operations; Umbra routes to the Court without bypassing review. The Academy casino idea would be Academy-owned with Vex Inc. advice.
+
+## The Court security wager — (ALT-SYNC-20261112-113; sources `TX-ASC-20261112-001`–`-020` ("They're back", 390 msgs), callbacks 200–208)
+- **Parties:** Phill vs the Court of Shadows; Umbra accepted "on behalf of the Court" as Mistress of Shadows; **Artemis adjudicates** and records the terms. Agreed in Phill's second botany lab and Jake's lab (`EXP-ASC-0167`, callback 204).
+- **Objective:** bare-handed contact with the central ward of Phill's library, confirmed by its own registration. Any willing Court personnel and ordinary methods. **Excluded:** the personal relationship, Caleb's cooperation, harm to residents, destructive force. **Deadline: the wedding.**
+- **Stakes:** if the Court wins — a full day examining Phill's security architecture, use of the knowledge for Court defences (as far as he is comfortable sharing), and his unqualified admission that her assassins beat his security. If Phill wins — Umbra declares before the Court that **her fiancé is a better security architect than she is an assassin**.
+- **Return policy:** 1 subjective hour (12 s outside), then automatic release to a designated, ward-cleared HQ courtyard point with a removable "Return to Sender" label; automated Vex notice to Artemis (timestamp, operative identifier, confirmation of safe return). Identities are not broadcast.
+- **Status:** open. Umbra's own single attempt failed (`EXP-ASC-0168`).
+- Phill, Umbra, Jake Thayne and Caleb remain enrolled trainees (Jake / Vi / Charlie / Eli); the wager is separate from training.
+
+## Court training room (proposal) — (ALT-SYNC-20261113-120; sources `TX-ASC-20261112-033`–`-035` (CAP 000118–000120) and `TX-ASC-20261113-001`–`-010` ("Pathweave scene verification", 164 msgs), callbacks 217–224)
+- Phill offered to build the Court a scenario training room like his facility's (believable NPCs, safety and lethal-prevention systems, large scenarios) as part of his wedding gift. **Umbra wants it.** Her conditions: her people test the safeguards thoroughly; Court instructors design and run their own scenarios with their own intelligence, without disclosing sensitive details to Phill; and scenario design stays separate from his access to the room. Phill expects instructors to manage with a tablet and training. Not yet built (`EXP-ASC-0178`).

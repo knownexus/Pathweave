@@ -4,25 +4,30 @@
 
 **Legacy naming note:** this canon was named `ALT` before 2026-10-10. Historical checkpoint/sync/coverage IDs retain their original prefixes.
 
-**Ledger rotation note (latest):** exact active ledger after `ALT-SYNC-20261109-104` archived **verbatim** at `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261109-104.md` (Git blob `8b011612be72a719c7bcc494684f015f16fed628`). Previous rotation: `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261109-102.md` (Git blob `4b5cf6afb71484eb80558adc96831a128c0b3362`). The live file retains current metadata, PENDING/PARTIAL items, unresolved coverage, and the latest checkpoint and sync.
+**Ledger rotation note (latest):** exact active ledger after `ALT-CANON-20261115-139` archived **verbatim** at `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-CANON-20261115-139.md` (Git blob `18ec67113d348f3aa22d14c437926bdd6a7fbbd6`). Previous rotation: `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261114-130.md` (Git blob `e9e1288dc2ae8ac54a89987928270c8e53fb0e59`). Earlier: `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261113-126.md` (Git blob `45102564202e3dab595d2ea9013970fa2a38b7f2`); the full archive list is under "Durable prior boundary". The live file retains current metadata, PENDING/PARTIAL items, unresolved coverage, and the latest checkpoint and sync.
 
 ## Ledger Metadata
 - Branch ID: `ASCENDANT` (legacy ID: `ALT`)
 - Parent fork: ROOT (legacy `MAIN`) at `CP-20261002-004 / SYNC-20261002-003`
-- Last checkpoint ID: `ALT-CP-20261110-044`
+- Last checkpoint ID: `ALT-CP-20261116-056`
 - Last successful **complete** safe-canon sync ID: `ALT-SYNC-20261022-033`
-- Latest sync attempt: `ALT-SYNC-20261110-107` (`PARTIAL — "Pathweave connected" export TX-ASC-20261110-007–011 indexed; coverage repairs for SYNC105/106; older provenance/coverage remain unresolved`)
-- Next checkpoint sequence: `045`
-- Pending/PARTIAL ASCENDANT checkpoints: `1` (`ALT-CP-20261031-031`)
+- Latest sync attempt: `ALT-SYNC-20261116-140` (`PARTIAL — "Pathweave status" export and promoted sandbox indexed; older provenance/coverage remain unresolved`)
+- Next checkpoint sequence: `057`
+- Pending/PARTIAL ASCENDANT checkpoints: `0` story deltas still awaiting promotion; earlier partial provenance remains open. **Only resume point: `ALT-CP-20261116-056` in `00_CURRENT_STATE.md`.** The sandbox gap `GAP-NONCANON-20261115-001` is partly resolved by `TX-ASC-20261116-001`–`-002`; 23 replies remain missing (`GAP-ASC-20261116-001`).
 - Pending named coverage-repair items tracked here: `10`
 - Pending named coverage repairs: `ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVERAGE-REPAIR-20261007-002`, `ALT-COVERAGE-REPAIR-20261011-005`, `ALT-COVERAGE-REPAIR-20261018-010`, `ALT-COVERAGE-REPAIR-20261018-011`, `ALT-COVERAGE-REPAIR-20261018-012`, `ALT-COVERAGE-REPAIR-20261019-013`, `ALT-COVERAGE-REPAIR-20261019-014`, `ALT-COVERAGE-REPAIR-20261021-015`, `ALT-COVERAGE-REPAIR-20261022-016`.
 
 ## Durable prior boundary
+- **Verbatim ledger through ALT-SYNC-20261114-130:** `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261114-130.md` (Git blob `e9e1288dc2ae8ac54a89987928270c8e53fb0e59`).
+- **Verbatim ledger through ALT-SYNC-20261113-126:** `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261113-126.md` (Git blob `45102564202e3dab595d2ea9013970fa2a38b7f2`).
+- **Verbatim ledger through ALT-SYNC-20261113-120:** `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261113-120.md` (Git blob `830f331813f7830397532900d2d60c929d4e454c`).
+- **Verbatim ledger through ALT-SYNC-20261112-115:** `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261112-115.md` (Git blob `1ab79db076a67e267a7d0b77dc71d76526e42b0f`).
+- **Verbatim ledger through ALT-SYNC-20261111-109:** `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261111-109.md` (Git blob `1ad8daf8f5d6e572866d1adf326a2562408596f9`).
 - **Verbatim ledger through ALT-SYNC-20261109-104:** `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261109-104.md` (Git blob `8b011612be72a719c7bcc494684f015f16fed628`).
 - **Verbatim ledger through ALT-SYNC-20261109-102:** `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261109-102.md` (Git blob `4b5cf6afb71484eb80558adc96831a128c0b3362`). Earlier archives are linked in that exact record; do not reconstruct missing provenance.
 - **Verbatim ledger archive through ALT-SYNC-20261108-100:** `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261108-100.md` (exact Git blob `1aa550bc6613ae90406bd8910a8edf0ca0c12368`), containing the full MERGED record and all pre-rotation sections. Older archive pointers preserved therein.
 - `ALT-CP-20261022-030 / ALT-SYNC-20261022-033` remains the last fully merged safe-canon checkpoint/sync.
-- Exact historical ledger material before this compact live file remains in `ledger_archive/`; the newest archive is `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261107-098.md`.
+- Exact historical ledger material before this compact live file remains in `ledger_archive/`; the newest archive is `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261114-130.md` (all archives are listed above).
 - PARTIAL sync records `ALT-SYNC-20261029-056` through `ALT-SYNC-20261102-082` remain historical PARTIAL records unless/until a later sync explicitly merges their safe PENDING deltas. See the exact archives and live entries for their preserved bodies.
 
 ---
@@ -67,110 +72,65 @@ The older pending coverage repairs `ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVE
 
 ---
 
-## ALT-CP-20261031-031 — Academy dorm common area — dare game checkpoint after Umbra's nickname dare
-**Status:** PENDING (historical checkpoint; later exact sources and `ALT-SYNC-20261101-062` promoted much of this span, but this checkpoint has not been reclassified wholesale because its original UNKNOWN-coverage provenance must remain explicit).
-**Capture:** `CAP-ASC-20261031-000054`; original exact body preserved in the pre-sync ledger archive.
-**Key retained facts:** corrected dare order Caleb → Jake Thayne → Phill → Umbra → Caleb; Jake's sincere insult-first compliment to Phill; Phill's deliberately bad Academy-rule sales dare; Umbra's dare nicknames Troublebug/Foxling/Button/Shadelet. The provisional endpoint from this checkpoint is superseded by later live play.
+## ALT-CP-20261031-031 — HISTORICAL, NOT A RESUME POINT — dare-game checkpoint (31 Oct)
+**Status:** HISTORICAL — superseded for resumption; provenance still UNKNOWN (open). Not a resume point. Full record verbatim in `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261114-130.md`.
 
 ---
 
-## ALT-SYNC-20261102-081 — export import, indexing and CP034
-**Status:** PARTIAL; no story advancement.
-
-**Actions:** imported `TX-ASC-20261102-026`/`-027` (commit `86b7984`); indexed (chunks `140`–`142`) and marked `TX-ASC-20261102-016`–`-027` done (`-013`–`-015` were indexed by `ALT-INDEX-20261102-003`); recorded and promoted CP034; rotated the ledger (exact copy: `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261102-080.md`) and the state (`state_archive/00_CURRENT_STATE_THROUGH_ALT-CP-20261102-033.md`). No fights. **Left PENDING:** B-grade Class per-level bonuses (not established); `ALT-CP-20261031-031`; older coverage repairs; index backlog `TX-ASC-20261101-006`–`-008` (content covered by `TX-ASC-20261102-011`).
+## ALT-SYNC-20261102-081 — export import, indexing and CP034 (historical, not a resume point)
+**Status:** PARTIAL; no story advancement. Full record verbatim in `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261114-130.md`.
 
 ---
 
-## ALT-SYNC-20261102-082 — poker tally, Sable introduced, endpoint advanced
-**Status:** PARTIAL; no story advancement.
+## ALT-SYNC-20261102-082 — poker tally, Sable introduced (historical, not a resume point)
+**Status:** PARTIAL; no story advancement. Full record verbatim in `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261114-130.md`.
 
-**Actions:** merged `main` (CAP-079); the CI importer had numbered the CAP-079 package `TX-ASC-20261102-026`, colliding with the owner-export package, so it is renumbered **`TX-ASC-20261102-028`** (package order fixed). Imported `TX-ASC-20261102-029` (8 msgs; follows `-027`; msgs 0001-0005 = CAP-079 msgs 0011-0015); indexed (chunk `143`); marked `-028`/`-029` done. **CP034 endpoint extended (not a new checkpoint):** 1,000-chip buy-in, Umbra about 400, Phill over 7,000 (rebuys), pair-of-2s hand against Jake; Sable introduced to Eve, Art, Artemis and Mira (8,300 chips); Caleb "tried to sue" Sable. | targets: `00_CURRENT_STATE.md`, `03_Relationship_Map.md`, `05_Open_Threads_and_Unfinished_Business.md`, `09_Open_Questions.md`, `character_sheets/current/Sable_Character_Sheet.md`, mirrors
+## Rotated MERGED and safe-PARTIAL records (`ALT-SYNC-20261103-083` through `ALT-SYNC-20261112-119`)
+The exact bodies of `ALT-INDEX-20261112-020` through `ALT-SYNC-20261112-119` (CP050; callbacks 210–216; owner rulings on Umbra's ethics, Vex icons and Villy's names) are preserved verbatim in `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261113-120.md` (Git blob `830f331813f7830397532900d2d60c929d4e454c`). Earlier rotated records are in the archives it links. All were MERGED or PARTIAL with every safe fact merged.
 
-**Left PENDING:** as `ALT-SYNC-20261102-081`.
+## Rotated MERGED and safe-PARTIAL records (`ALT-INDEX-20261113-021` through `ALT-SYNC-20261114-130`)
+Their exact bodies are preserved verbatim in two archives:
+- `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261113-126.md`: `ALT-INDEX-20261113-021` to `ALT-SYNC-20261113-126`. Covers CAP 118–120, the depot, Steve and the vault (`ALT-CP-20261113-051`), the time trial and the robot (`ALT-CP-20261113-052`), the resume-point hygiene passes `-122`–`-124`, the stat-sheet consolidation `-125` and the skills reference `-126`.
+- `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261114-130.md`: `ALT-INDEX-20261114-023` to `ALT-SYNC-20261114-130`. Covers CAP 121 and the "Automaton Targets Valdemar" export (SYNC127), the chess-siege owner rulings (SYNC128–129, including the new `07a` §25 on proportionate consent), and the Present-line fix (SYNC130).
 
-## Rotated MERGED and safe-PARTIAL records (`ALT-SYNC-20261103-083` through `ALT-SYNC-20261109-103`)
-Archived verbatim in `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261109-104.md` (Git blob `8b011612be72a719c7bcc494684f015f16fed628`). They include CP035, CP041, `ALT-INDEX-20261109-007`/`-008` and SYNC083–SYNC103. Their safe facts are merged into canon. Their still-open items (`GAP-ASC-20261103-001`, older coverage repairs, CP031 provenance, the currentization bonus question, Jake's title) are carried in `ALT-SYNC-20261109-104` below.
+Checkpoints `ALT-CP-20261113-051` and `-052` are historical, not resume points. No siege decisions remain open.
 
-## ALT-INDEX-20261109-009 — Export overlap; pool finale; ring; Phill's facility; Maja; gossip competition; telling Mira
-**Status:** MERGED by `ALT-SYNC-20261109-104`.
-**Sources:** `TX-ASC-20261109-011`–`-015` (callbacks 179–181).
-- **Overlap:** `-011` 0003–0033, 0080–0091, 0106–0124 and 0128–0142 = captures `-006`–`-010` (already merged by SYNC102/103, not re-indexed). New: `-011` 0035–0079, 0093–0105, 0126–0127, and `-012` 0001 – `-015` 0081. No fights. Experiments `EXP-ASC-0141`–`0143`.
-- [relationship] Engaged couple: the ring; Umbra's stance on his other partners; names (Phill Thayne); home plans; Mira told (future talk agreed); Art, Artemis, Eve and Novi still to be told. Marriage is not a hierarchy (owner).
-- [place/craft] Phill's private library and research facility; new record `reference/Phill_Private_Library_and_Research_Facility.md`.
-- [family] Maja confirmed as Caleb's wife; family suite; Jake's lab.
-- [rulings] Real-name labels and dialogue (owner); Caleb addresses Phill directly; Legacy books are full; the Lotus shadow is not the crescent; owner-delegated designs accepted.
+## ALT-CP-20261114-053 — Chess siege about to begin (historical, not a resume point)
+**Status:** MERGED by `ALT-SYNC-20261114-127`. Endpoint: `TX-ASC-20261114-025` msg 0014. Superseded by `ALT-CP-20261115-054`.
 
-## ALT-CP-20261109-042 — Mira's living room, telling Mira
-**Status:** MERGED by `ALT-SYNC-20261109-104`. Endpoint: `TX-ASC-20261109-015` msg 0077 (Mira asks what exactly Phill told Artemis).
+## Rotated MERGED and safe-PARTIAL records (`ALT-SYNC-20261114-131` through `ALT-CANON-20261115-139`)
+Preserved verbatim in `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-CANON-20261115-139.md` (Git blob `18ec67113d348f3aa22d14c437926bdd6a7fbbd6`). Covers the Adam entry and startup slimming (SYNC131–132), the voice-block passes (SYNC133–137), the "Pathweave Status Update" sync (INDEX024, CP054, SYNC138) and the owner-promoted sandbox import (CP055/CANON139). All were MERGED or PARTIAL with every safe fact merged; CP054 and CP055 are historical, not resume points.
 
-## ALT-SYNC-20261109-104 — Owner export: ring, Phill's facility, Maja, telling Mira
-**Status:** PARTIAL (all safe known facts merged; older items remain).
-**Targets updated:**
-- `00_CURRENT_STATE.md` (including the naming rule), `01_Character_Bible.md`, `03_Relationship_Map.md` (the Phill ↔ Umbra current lock now says engaged), `04_Timeline.md`, `05_Open_Threads_and_Unfinished_Business.md`, `07b_Mechanics_Reference.md`, `08_Retcons_and_Corrections.md`, `09_Open_Questions.md`;
-- the new `reference/Phill_Private_Library_and_Research_Facility.md`, plus `reference/Phill_Crafting_Projects.md`;
-- current sheets for Phill, Umbra, Caleb, Jake Thayne and Mira; covers for Jake and Vi; `court_of_shadows/02_…`;
-- callbacks `179`–`181`; repo `reference/EXPERIMENT_INDEX.md` (and the list);
-- `transcripts/packages.yaml` (`TX-ASC-20261109-011`–`-015` done).
+## ALT-INDEX-20261115-025 — "Pathweave status" export and the promoted sandbox
+**Status:** MERGED by `ALT-SYNC-20261116-140`.
+**Sources:**
+- **The export:** owner export 2026-11-15T23:58Z (`TX-ASC-20261115-021`–`-030`, 235 msgs, 10 parts; callbacks 243–246).
+- **The sandbox:** the owner's export of the promoted sandbox (`TX-ASC-20261116-001`–`-002`, 61 msgs; callback 242).
+- **Repair:** the owner-supplied reply `TX-ASC-20261116-003`.
 
-**Still open:** `GAP-ASC-20261103-001`, older coverage repairs, `ALT-CP-20261031-031` provenance, the currentization bonus question, Jake's title. Semantic-index backlog: zero.
+**Overlap:**
+- CAP 125–135 (`TX-ASC-20261115-010`–`-020`) are contained in the export. CAP 128 (`-013`) also supplies the two replies missing after `-024` 0005–0006 (`GAP-ASC-20261115-002`).
+- CAP 124 (`-009`) equals sandbox `-002` 0040–0041.
+- **CAP 122–123 (`-007`–`-008`) are a discarded branch (owner): never happened.**
 
-## ALT-INDEX-20261110-010 — Excessive proposal; telling Eve; library night; Pancrete; Order of the Malefic Viper; beep cubes; antidote
-**Status:** MERGED by `ALT-SYNC-20261110-105`.
-**Sources:** `TX-ASC-20261110-001`–`-005` (callbacks 182–186). No overlap with captures; no fights. Experiments `EXP-ASC-0144`–`0154`. Stray pool-chat user messages `-003` 0094, 0097, `-004` 0002, 0005, 0008, 0011 are flagged as not story.
-- [relationship] Second proposal in Umbra's Realm; children only if both truly want them (nothing decided). Eve told (no hierarchy; marriage matters to her). Art, Artemis and Novi still to be told.
-- [item] Umbra's ring: corridor from her Realm to Phill (untested). Villy's personal-blend bottle to Phill. Twelve antidote vials (Villy holds one plus test copies).
-- [place/org] Order of the Malefic Viper: Viridia's office, Villy's chambers; Specimen 001 in the Materials Archive; Phill's guest lecture in a millennium; Phill's hydroponics lab revealed.
-- [craft/research] Causal state-copying; causal feeding; redirected sensation; causally severed box; thousand-year causally separate tests; beep cubes; relationship-routed teleport; interface antidote. Phill's book *The Persistence of Self*.
+**Gaps:**
+- `-022` after 0015: repaired by `-003` (`GAP-ASC-20261115-001`).
+- The sandbox lacks 23 replies (`GAP-ASC-20261116-001`).
 
-## ALT-CP-20261110-043 — Outside Phill's hydroponics lab with Villy, Viridia, Jake and Eve
-**Status:** MERGED by `ALT-SYNC-20261110-105`. Endpoint: `TX-ASC-20261110-005` msg 0057 (Villy: "Lead the way.").
+- [owner OOC] Fox icons for everyone (`-024` 0007, `-028` 0011). Re-ground on Vale and Phill (`-027` 0003). Retcon: 1:1 time dilation while away (`-028` 0009). Re-ground on the "trainee thing" (`-030` 0019). Art isn't disguised (`-030` 0023). In-chat rulings for SYNC140 are in `08`.
+- [index] `EXP-ASC-0200`–`0205`; `EXP-ASC-0199` updated (Shadow Caleb). No fights.
 
-## ALT-SYNC-20261110-105 — Owner export: excessive proposal, Eve, Pancrete, the Order of the Malefic Viper
-**Status:** PARTIAL (all safe new facts merged; older items remain).
-**Targets updated:**
-- `00_CURRENT_STATE.md`, `01_Character_Bible.md`, `03_Relationship_Map.md`, `04_Timeline.md`, `05_Open_Threads_and_Unfinished_Business.md`, `09_Open_Questions.md`, `10_Glossary.md`;
-- `reference/Phill_Private_Library_and_Research_Facility.md`, `reference/Phill_Crafting_Projects.md`;
-- current sheets for Phill, Umbra, Nevermore Eve, Jake Thayne and Villy (if present), plus Mira;
-- callbacks `182`–`186`; `12_TRANSCRIPT_INDEX.md`; repo `reference/EXPERIMENT_INDEX.md` (and the list);
-- `transcripts/packages.yaml` (`TX-ASC-20261110-001`–`-005` done).
+## ALT-CP-20261116-056 — Art told; the library; about to find Umbra
+**Status:** MERGED by `ALT-SYNC-20261116-140`. Endpoint: `TX-ASC-20261115-030` msg 0024, the library in Phill's private facility. **The only resume point.**
 
-**Still open:** as `ALT-SYNC-20261109-104`. Semantic-index backlog: zero.
+## ALT-SYNC-20261116-140 — "Pathweave status" export, sandbox source and owner rulings
+**Status:** PARTIAL (merged; older items remain). **Targets:**
+- **Canon:** `00`, `01`, `03`, `04`, `05`, `07` (rule 19 note; Covenant holders), `07b`, `08`; `reference/Current_State_Background.md`; the Nessa cover record.
+- **Character files:** the voice block (Art), and the Art, Umbra, Phill, Villy and Caleb sheets.
+- **Callbacks** `242`–`246`.
+- **Indexes:** `reference/EXPERIMENT_INDEX.md` (`0200`–`0205`) and its list.
+- **Transcripts:** gaps `GAP-ASC-20261115-001`/`-002`/`20261116-001`; `transcripts/packages.yaml` (all done; `-007`/`-008` marked `canon_status: discarded_branch`); a repair note in `transcripts/12b_NONCANON_RAW_TRANSCRIPT.md`.
 
-## ALT-INDEX-20261110-011 — Villy meets the Eclipseheart Asphodel and Filo
-**Status:** MERGED by `ALT-SYNC-20261110-106`.
-**Source:** `TX-ASC-20261110-006` msgs 0001–0021 (CAP 000115; callback 187). Continues from CP043; no overlap with the 10 Nov export. No fight; no experiment (a competition assessment, not a test).
-- [competition] Filo is Phill's first entry, with a provisional "very strong" mark from Villy (final mark pending records and verification).
-- [knowledge] Villy, Viridia and Eve now know about Filo. Viridia: no Order record without Phill's agreement. The notes are a copy (the original stays in the facility), offered on loan to Villy.
+New checkpoint `ALT-CP-20261116-056`; next checkpoint sequence `057`.
+**Still open:** as `ALT-SYNC-20261115-138`, plus `GAP-ASC-20261116-001`. Semantic-index backlog: zero.
 
-## ALT-SYNC-20261110-106 — CAP 000115: Villy meets Filo
-**Status:** PARTIAL (all safe known facts merged; older items remain).
-**Targets updated:** `00_CURRENT_STATE.md` (endpoint currentized; also fixes the resume instruction, which SYNC105 had left at SYNC104's endpoint), `01`, `04`, `05`, `09`, `reference/Phill_Private_Library_and_Research_Facility.md`, the Villy and Eve current sheets, callback `187`, and `transcripts/packages.yaml` (`TX-ASC-20261110-006` done). Checkpoint `ALT-CP-20261110-043` retained; next checkpoint sequence stays `044`.
-**Still open:** `GAP-ASC-20261103-001`, older coverage repairs, `ALT-CP-20261031-031` provenance, the currentization bonus question, Jake's title. Semantic-index backlog: zero.
-
-## ALT-INDEX-20261110-012 — Lotus, engagement news, intruder test, Legacies, Transcendence costs, Abyss test, Villy's request
-**Status:** MERGED by `ALT-SYNC-20261110-107`.
-**Sources:** `TX-ASC-20261110-007`–`-011` (callbacks 188–190).
-- **Overlap:** `-007` 0003–0021 = CAP 000115 (`TX-ASC-20261110-006`), checked message for message and not re-indexed. New from `-007` 0022.
-- No fights. Experiments `EXP-ASC-0155`–`0158`.
-- [knowledge] Villy and Viridia now know of the engagement, the Lotus shadow, the intruder system, the library's size and the Legacy books, and how Phill dealt with his Transcendence costs (also Jake and Eve).
-- [mechanics] Transcendence cost handling, the Shroud loop, and the Abyss mechanism (owner, on page).
-- [thread] **Villy initiates the private conversation** offered at `TX-ASC-20261007-002` msgs 0053–0060. The topic is unknown.
-- [correction] Jake's surprise at the Legacy books (`-009` 0016) is a portrayal slip; he saw them on 9 Nov (callback 180).
-
-## ALT-CP-20261110-044 — Phill's study, inside the Desolation dome; Villy asks for the private conversation
-**Status:** MERGED by `ALT-SYNC-20261110-107`. Endpoint: `TX-ASC-20261110-011` msg 0022.
-
-## ALT-SYNC-20261110-107 — Owner export "Pathweave connected" and SYNC105/106 coverage repairs
-**Status:** PARTIAL (all safe new facts merged; older items remain).
-**Targets updated:**
-- `00_CURRENT_STATE.md` (endpoint and resume instruction), `01`, `02_Phill_Stat_Sheet.md` (Price of Severance disclosure, the loop/sever note, Abyss clarification), `03`, `04`, `05` (the Villy private-conversation thread is now opened by Villy), `06`, `07b`, `08`, `09`, `10_World_Glossary.md`, `skill_sheets/Phill_Current_Mechanics.md`;
-- current sheets for Phill, Villy, Jake Thayne, Nevermore Eve, Umbra and Caleb;
-- `reference/Phill_Private_Library_and_Research_Facility.md`, `reference/Phill_Crafting_Projects.md`, the reverse-provenance and knowledge-boundary maps;
-- callbacks `188`–`190`; `12_TRANSCRIPT_INDEX.md`; repo `reference/EXPERIMENT_INDEX.md` (and the list);
-- `transcripts/packages.yaml` (`TX-ASC-20261110-007`–`-011` done).
-
-**Coverage repairs folded in:**
-- SYNC105 had not updated `07b` (the new causal techniques), `06` (Mira's question answered) or the Caleb sheet. SYNC106 had not updated `03`, the Phill and Jake sheets, the glossary, the crafting record, or the maps (who knows about Filo).
-- The 10 Nov skill insertion (`1315cec`) was not mirrored to the Phill sheet, `07b` or `01`.
-
-**Still open:** as `ALT-SYNC-20261109-104`. Semantic-index backlog: zero.

@@ -25,7 +25,8 @@ Source key (all paths under `canons/ASCENDANT/`): **UE** = `reference/Court_of_S
 ## 2. Cover presentation
 
 - Name: **Nessa** (explicitly not Tessa) (`TX-ASC-20261103-008`–`-010`; LSL `ALT-INDEX-20261103-004`).
-- Appearance, disguise method, claimed background and declared class: not recorded; do not invent.
+- **Appearance (owner, `ALT-SYNC-20261116-140`): no disguise.** Nessa looks exactly like Art; the fun is pretending not to know Phill while looking like herself. **Umbra, Jake Thayne and Caleb have never actually seen her** (back of class, passing in corridors).
+- Claimed background and declared class: not recorded; do not invent.
 - Manner: an independent trainee with her own routine, acquaintances and interests; participates in class on her own account (OR-085).
 
 ## 3. Academy record
@@ -87,3 +88,7 @@ Source key (all paths under `canons/ASCENDANT/`): **UE** = `reference/Court_of_S
 
 ## 11. Second day — ALT-SYNC-20261108-099
 - Room 224 is on the same floor as the four. Phill visited her in private in the morning (she told him about her first day; their private dynamic continues). In the corridor she greeted him as "Jake… from admissions". She hasn't yet heard of "Professor Phill Quack".
+
+## 15 November — telling Art; the plan for Umbra (`ALT-SYNC-20261116-140`, callbacks 244–246)
+- Met Phill at the duck-pond gazebo (sealed) as Nessa, and was told of the engagement there. With Phill invisible she asked Vale about Katie's hood; Vale now invites "Nessa" to bring him equipment problems. Phill took leave of her publicly: "Nessa wasn't it?"
+- Plan: tell Umbra the truth soon; **keep Jake and Caleb in the dark and deny everything** if they meet her. Still, **only Phill and Art know** at the endpoint.

@@ -518,3 +518,132 @@ Portrayal corrections the owner issued in play; the corrected version is control
   - Phill had never told anyone how he dealt with his Transcendence costs (`-010` 0023).
   - The Legacy-sanctum ward far outclasses the security ward shown to Villy and Viridia earlier (`-009` 0011).
 - **Rick:** Jake's gardening troll, already met on page (`TX-ASC-20261012-001` 0112–0118). Not a new character.
+
+## Rulings — ALT-SYNC-20261111-108 (sources `TX-ASC-20261111-001` (CAP 000116) and `TX-ASC-20261111-002`–`-004`, callback 191)
+- **Overlap:** export "The talk" #1–21 (`-002` 0001 – `-003` 0006) = CAP 000116 (`TX-ASC-20261111-001` 0001–0021); index once.
+- **Stray, not story:** `TX-ASC-20261111-004` msgs 0012–0014 repeat earlier user turns from `TX-ASC-20261110-011` (the dome, the thread, erasing the partition), and 0015 repeats `TX-ASC-20261111-001` 0005. The export notes that only the displayed branch is captured.
+- **Owner OOC `TX-ASC-20261111-001` 0006:** Villy's family is based on *Primal Hunter* lore, and new details may be created. The names **Saelira** and **Aven**, Saelira's parentage (Tonken), and the stories told are therefore ASCENDANT canon.
+- **Owner-directed backstory `TX-ASC-20261111-004` 0001:** the bucket-of-water memory and the six years of dating before Phill noticed are canon history.
+
+## Rulings — ALT-SYNC-20261111-109 (sources `TX-ASC-20261111-005`–`-009` ("Branch · The talk"), callbacks 192–194)
+- **Overlap:** "Branch · The talk" `-005` 0001–0035 = "The talk" and CAP 000116 (index once). **Stray, not story:** `-005` 0003 (= `TX-ASC-20261109-015` 0076) and 0005/0008 (= the owner naming rulings). Some assistant replies were lost in the export (callback 192); don't reconstruct them.
+- **Owner-directed memories accepted as canon:** the burrower relocation incident; the journal re-indexing; Mira's "helpful" flowchart; and the fleshed-out baking scenes and baking flowchart (`TX-ASC-20261111-006` 0022, `-007` 0001). These **expand** `REF-ASC-MIRA-BAKING-001` (2026-10-18 retelling); its earlier "don't invent step-by-step failures" guard is superseded only by these owner-requested scenes. Don't add more.
+- **The rescue rules (Phill, in character):** no copies; their Paths and Records are untouched; they'll remember their deaths; the memory is withheld until then; the choice stays free; it can't be done for others.
+- **Villy's ruling:** don't reuse the counterfactual precognition until it has been examined.
+
+## Corrections and rulings — ALT-SYNC-20261111-110 (sources `TX-ASC-20261111-010`–`-029` ("Branch · The talk", 225 msgs), callbacks 195–197)
+- **Aven is a girl, she/her, age 10** (owner `TX-ASC-20261111-023` 0003, after asking at `-021` 0013). This **supersedes they/them** in callbacks 191–196, `EXP-ASC-0161`/`-0162`/`-0166`, SYNC108/109 and the earlier canon wording. The live files (`01`, `00`, the Villy sheet) are corrected; read the older records' "they" for Aven as "she".
+- **Vex has two amber-brown eyes** (owner question `-017` 0005; assistant check: the four-eyed Coalition fox is **Morenaga**, Ch. 29–30).
+- **Owner `-019` 0001:** Villy underestimates how much time Phill has spent as a fox compared to him.
+- **Owner-delegated content accepted:** the plant list in the second botany lab (`-028` 0003); the pancake lesson (`-023` 0001); the answer to Saelira's question about exploring.
+- **Overlap:** only `-010` 0001 repeats indexed material.
+- **Circumstances of the deaths:** only Villy's private account (callback 195). No attacker or cause is established.
+
+## Rulings — (ALT-SYNC-20261112-115; sources `TX-ASC-20261112-022` (CAP 000117) and `-023`–`-032` ("Resume Pathweave Roleplay", 138 msgs), callbacks 210–216)
+- **Tournament final retcon (owner, `-022` 0015):** the CAP 117 Phill–Caleb final and its aftermath (`-022`/`-023` 0009–0012) are **superseded**; the canon final is `-023` 0016 (Phill wins in seconds). **Caleb's SF1 win over Valdemar stands**: Valdemar was teaching, not trying to win, and confirmed Caleb earned the throw.
+- **Bloodline (owner OOC, `-022` 0005):** don't dismiss Phill's Bloodline; it answered under the wards.
+- **Re-grounding (owner OOC, `-028` 0015):** Umbra and Caleb had drifted deferential in `-027`/`-028`; that is characterisation drift, not canon. Umbra is Phill's equal and one of his teachers; Caleb is an independent, analytical expert.
+- **Aven pronouns:** the export uses they/them for Aven through `-028`; assistant drift, corrected at `-028` 0016. She is a girl, she/her, 10.
+- **Baking step-by-step canon (owner ruling in chat, 2026-11-12):** the compilation footage (`-026` 0002) is canon for the flour disasters and the other incidents; it supersedes the old "aftermath only / don't invent the step-by-step" guard. Detail in `reference/Mira_Baking_Incidents_and_Domestic_Kitchen_Callbacks.md`.
+
+## Owner corrections — ALT-SYNC-20261112-116 (owner corrections in chat, 2026-11-12; applies to `TX-ASC-20261112-031`/`-032`, callback 216)
+- **Removed from canon:** in the Lantern District debrief (`-032` 0004), Caleb's critique of Umbra ("committed to the chapel before establishing whether your witness's shelter was sufficiently secure against an independent specialist") and Umbra's reply ("Also fair. I relied on concealment and warning rather than an active defender…"). It makes no sense: Caleb has no authority or experience over Umbra.
+- **Not canon:** Artemis's line (`-031` 0004) that Umbra is "not the sort to abandon people merely because they complicate the mission", and Caleb's matching "established principles" line (`-031` 0006). Umbra's professional ethics are not generic heroism; she might have sacrificed the people if saving them had cost the mission. **Clarification (`ALT-SYNC-20261112-117`):** she is **not callous or needlessly cruel, and she values life**. **If she can save people and still complete her mission, she likely will.** But she is not the type to go around doing "good deeds", unless her relationship with Phill influences or changes that. (In the Lantern District she saved them because doing so didn't cost the mission.)
+- **Direction for the next scene:** Umbra and the instructor take the initiative in evaluating their own choices; Caleb and Valdemar are not the authorities on what they did.
+
+## Vex icons — ALT-SYNC-20261112-118 (owner request in chat, 2026-11-12, `ALT-SYNC-20261112-118`)
+- **Umbra 🌑** was already established (the play error was "fixed to 🌑"); it is now added to the `07` list. 🦉 was used only while she was in owl form.
+- **New icons:** Eve 🏰, Minaga 🎲, Caleb ⚖️, Aeon ⏳, Meira 🍂, Wyrmgod 🐉, Morenaga 🪙, Arnold 🔬, Tessa 🎱, Valdemar 🪓, Novi 🌒 (all Vex users; the owner confirmed Valdemar and Novi have Vex). Saelira 🪴 and Aven ⚙️ are reserved: neither has a Vex account on page yet. This supersedes the "no established Minaga icon" lines.
+- Artemis stays 🐺; transcript uses of 🏹 for her are rendering errors (🏹 is Art).
+
+## Villy's names — ALT-SYNC-20261112-119 (owner ruling in chat, 2026-11-12)
+- Address rule recorded in `01` (Villy section), `07a` and the Villy current sheet.
+- **Spelling:** the canonical spelling is **Vilastromoz** (owner and source). The misspelling "Vilastramoz" was corrected throughout ASCENDANT's authority, reference and mirror files. Transcripts, chapters, archives and callback chunks keep their original spelling as source evidence. ROOT is not touched.
+- "Step-father" in the owner's note means **Tonken, Saelira's father** (Villy's father-in-law). **Confirmed by the owner.**
+
+## Corrections — (ALT-SYNC-20261113-120; sources `TX-ASC-20261112-033`–`-035` (CAP 000118–000120) and `TX-ASC-20261113-001`–`-010` ("Pathweave scene verification", 164 msgs), callbacks 217–224)
+- **Owner OOC (`TX-ASC-20261113-004` 0003):** "you've made this entire thing about Steve, and seem to be making Caleb waste time he doesn't have." Corrected in play: Caleb acts decisively, Eirik's advantage matters, and Steve is a complication, not the centre. Established events and remaining time are kept.
+- **CAP 000119 msg 0004** is a regenerated wording of the Lantern District debrief reply. The export (`TX-ASC-20261113-001` 0004) and CAP 000118 carry the displayed branch; use those. The content is the same.
+- Owner direction from `ALT-SYNC-20261112-116` was followed: Umbra and the instructor evaluated their own choices, and Valdemar gave no verdict.
+
+## Ruling — ALT-SYNC-20261113-121 (owner, in chat, 2026-11-13)
+- **The vault match took 18 minutes 8 seconds** (the System banner is correct). The 30-minute countdown readouts in the narration (for example "17:52 remaining" at the crossing) are not authoritative where they conflict. Phill's "back at my exit after around 8½ minutes" and the 06:28 time to the vault stay as stated.
+
+## Corrections — (ALT-SYNC-20261114-127; sources `TX-ASC-20261113-012` (CAP 000121) and `TX-ASC-20261114-001`–`-025` ("Automaton Targets Valdemar", 522 msgs), callbacks 226–236)
+Owner OOC rulings issued in play (the corrected version controls):
+- **Power scaling (`TX-ASC-20261114-001` 0019):** Phill is a fresh B-grade. He is dangerous for his skills, Bloodline and adaptability, but **not** physically near a mid-B-grade warrior, and not able to rival Valdemar's strength. **Valhal's warriors are not meek.** The reply was replayed.
+- **Authority (`-001` 0073):** true Authority is rare; Phill is an anomaly.
+- **Valdemar is human, famously so** (`-003` 0015). Check lore for his aura and response to damage (`-003` 0023).
+- **Arrow visibility (`-009` 0003):** [Unseen Hunter Beyond Notice] conceals Phill's projectiles; the attackers shouldn't have seen them.
+- **Valdemar needn't always shout** (`-014` 0005). Later Valhal scenes still drift into all-caps.
+- **Aven is Villy and Saelira's daughter, not Phill's; Villy's Vex emoji is 🐍** (`-018` 0021).
+- Characters must not see Phill's causal copies (`-016` 0021) or the content of his private Vex messages (`-019` 0001).
+- **Villy is the god of poison and alchemy, cunning and plotting, not a trickster god. Umbra's icon is the moon 🌙, not a fox; "stop giving people foxes"** (`-020` 0015). *(Icon superseded: 🌑, `ALT-SYNC-20261114-135`.)*
+- **"Sweetums" was a one-off joke, not a nickname** (`-020` 0025).
+- **Adam Thayne's age** comes from Pathweave starting at the end of book 15: about 15–16, with no exact birthday (`-022` 0013–0014).
+- **Siege knowledge boundary (`-025` 0007):** the attackers "don't know anything we discussed in here, or the layout of the fortifications".
+- **Jake must not use "Umby"**; it is Phill and Umbra's private nickname (`-025` 0009).
+- **Uncorrected drift (for the owner):** Jake's Covenant lines labelled 🏹 (Art's icon) in `-007`–`-011`; leaks and conflicts in `reference/Chess_Siege_Continuity_Report.md`.
+
+## Rulings — ALT-SYNC-20261114-128 (owner, in chat, 2026-11-14: chess siege)
+- **Retcon:** Phill's Vex to Valdemar (`TX-ASC-20261114-025` 0012) did **not** say defenders can retreat for treatment and return. Healing, replenishment and redeployment on request are a strategic resource the defenders realised after they began preparing; the attackers don't know it. Runa and Siv's "They can return for healing? — Yes" exchange and the relayed temporary-recovery clarification are struck from the attackers' knowledge.
+- **The remaining Valhal attendees went with Runa** (`-014` 0006). None stayed to see the preparations.
+- **Isolation is not a broken promise:** strong defences aren't the same as impossible to bypass. If attackers can bypass the wards they can get in, and the isolation drops conditionally. Once the causal ward drops they can make their own entrances, though not easily.
+- **Mira** is a defender but **interior**: she can't go outside, and she defends if they get in. She is not part of the exterior roster.
+- **Reasonable turn length** runs on fair play; Umbra and Phill won't abuse it.
+- **Runa's crystals** land at the **entrance of the training hall**.
+- **Fatal-injury relocation** is part of the training floor's general safety rules. Caleb's "no one moved without asking" is about moving active combatants during the fight.
+- **The fewest-kills challenge supersedes** the first-notice kill policy.
+- **The start trigger** will be agreed once Valhal's army arrives.
+- **Attacker numbers:** Phill offered ten; when they let him have all his skills, he let them bring as many as they wanted.
+- **Defenders' plan:**
+  - They take positions and defend while viable, then move between them by secret passages.
+  - Caleb occasionally requests a redeployment teleport when viable.
+  - Defenders can request emergency evacuation if cornered or in trouble, and recall for healing and replenishment on request.
+  - **Caleb cannot force an evacuation, only advise.**
+
+## Rulings — ALT-SYNC-20261114-129 (owner, in chat, 2026-11-14: siege, second round; consent)
+- **Respawns:** 10 seconds, at the training-hall entrance. **Emergency stop:** anyone can call one, and the room recognises it.
+- **Causal copies:** no consent needed. Umbra is aware of how the healing works; the rest aren't, and Phill isn't required to explain every ability to everyone.
+- **Consent drift corrected (new `07a` §25):** the story kept taking consent too far, to the point where Phill couldn't act without everyone's approval. Autonomy and choice are central to his Path, but not every action needs permission. **Modifying** a possession or someone's state, or **accessing** private things like memories, needs consent. **Perceiving** someone, viewing causal connections and relationships, or holding a causal copy in his own mind does not; otherwise seeing an intruder sneak past would breach their consent. Use rational judgement.
+- **Not leaks:** Valdemar's "A FORTRESS!" is hyperbole he can reasonably assume from what he knows of Phill. "Not to endanger children" is a general rule, not about specific children.
+- **Mira's bell (`ALT-SYNC-20261114-129`, follow-up):** attackers may try to get Mira to ring the bell falsely. It's a legitimate, interesting strategy, but she doesn't have to agree; she rings only on her own judgement.
+
+## Rulings — ALT-SYNC-20261114-135 (owner, in chat, 2026-11-14: voice blocks)
+- **Umbra's Vex icon is 🌑.**
+- **Phill → Aeon:** "Beloved Patron" is half-sarcastic. Phill likes and respects Aeon as a friend but shows him no deference. He also calls him "Aeon", and occasionally "Clocky" to wind him up.
+- **Caleb → Umbra:** Umbra is his boss and patron, significantly above him. They're closer because of Phill's relationship with her and the brotherhood, so he is more casual in private or among friends. **Publicly, with Umbra in an official capacity, he shows deference.** His "never deferential" applies to Phill only.
+- **Caleb → Phill:** he has opened up, and is more joking and casual with Phill now.
+- **Art ↔ Phill:** an ongoing private roleplay/kink dynamic in which Art is deferential and submissive, without changing her overall personality.
+- **Voice-block scope:** scene-specific rulings (e.g. Caleb only advising evacuation in the siege) are not character traits and stay out of voice blocks.
+
+## Rulings and corrections — (ALT-SYNC-20261115-138; sources `TX-ASC-20261115-001`–`-005` ("Pathweave Status Update" 03:33Z, 194 msgs) and `-006` (03:38Z follow-up, 2 msgs), callbacks 237–241)
+- **OWNER RULING: Umbra calls only Phill "darling" or "love", never anyone else** (`TX-ASC-20261115-004` 0037). In `-003` she said "Darling" to Mira; that line is drift and doesn't count. Added to `character_sheets/00_VOICE_BLOCKS.md`.
+- **Owner: the severed shadow** can't be interacted with by Valdemar in any way, but he receives force from it (`-003`, callback 239).
+- **Owner corrections during play** (the assistant erred and was corrected; the corrected version is canon):
+  - The assistant claimed the voice blocks hadn't been merged. PRs #106/#107 were merged, and it re-grounded on `cd67c0a` (`-001`).
+  - **34. Qg4+ was check**; the assistant first said it wasn't (`-002`). It also proposed a move through a blocking piece, which was illegal.
+  - **Umbra's appearance** was described wrongly (`-005` 0016). Use `reference/Umbra_Visual_Identity_Lock.md`.
+- **Spelling drift:** Shadow Villy's line said "Vilastramoz" (`-005`). The canonical spelling is **Vilastromoz**.
+- **Icon fix:** the SYNC127 line above ("Umbra's icon is the moon 🌙") is superseded by the SYNC135 ruling **🌑**. The Umbra sheet and `00` are fixed.
+- **Export losses (not reconstructed):** `-002` 0010–0012 (moves 30–32, the marks, the officer barrage that removed Runa and Kjell; the owner's FEN before 32 is `2r2b1r/3k1p1p/3P4/1q2p1P1/1p6/1P2BP2/2PR1Q2/1K5R w - - 0 32`) and the reply to `-004` 0020 (0022 answers both requests).
+- **Out-of-band commit:** the Lord Vile reference was committed straight to `main` as `ae2fa45` from ChatGPT. It was reviewed in this sync: inspiration only, no new powers, kept from Umbra.
+
+## Rulings and corrections — (ALT-SYNC-20261116-140; sources `TX-ASC-20261115-021`–`-030` ("Pathweave status" 23:58Z, 235 msgs), `TX-ASC-20261116-001`–`-003` (promoted sandbox and owner repair), callbacks 242–246)
+- **Discarded branch (owner):** `TX-ASC-20261115-007`–`-008` (CAP 122–123), including **Jake vs Shadow Jake, never happened**. Remove it entirely. The canonical path is `-006` → the promoted sandbox `TX-ASC-20261116-001`–`-002` → `-009` → `-021`.
+- **CANON139 source:** the owner supplied the sandbox export, which partly resolves `GAP-NONCANON-20261115-001`. 23 replies are still missing (`GAP-ASC-20261116-001`).
+- **Retcon (owner): the Valhal-gate challenge clip shown to Vale (`-027` 0007–0010) never happened.** Phill showed only the suit recording. Vale did not see or recognise "Vi" and knows nothing of the tournament. Phill's own perspective wouldn't have shown the others anyway.
+- **Retcon (owner, `-028` 0009):** Phill set the facility to **1:1** when he left to see Art, and restored 300:1 on returning with her (`-030` 0019).
+- **Covenants (owner):** **Umbra and Jake kept their Covenants with Phill from the Runa defence scenario.** Theirs are agreements to communicate visually and with audio, not chosen–chooser like Artemis's. **Caleb's was temporary and was released after the chess siege.** `~umbra:` was valid; the assistant's refusal (`-021` 0022, "established only for Artemis") was wrong. This supersedes "Umbra is not on the Covenant network" for messaging.
+- **Vex icons (owner, `-024` 0007, `-028` 0011):** never default to 🦊, which is Phill's alone. The assistant gave 🦊 to Viridia, Umbra and Art. Viridia has no icon.
+- **Art at the Academy (owner, `-030` 0023 and in chat):**
+  - **Not disguised:** Nessa looks exactly like Art, and the fun is pretending not to know Phill.
+  - **Never seen:** Umbra, Jake and Caleb have **never actually seen her**; she sits at the back of class or walks past, and has never drawn their attention.
+  - **Who knows:** only Phill and Art know. Umbra will be told in future; Jake and Caleb get denials.
+- **Engagement context (owner):** Art's pending talk with Umbra is about the engagement. The assistant twice recast it as about the Nessa secret (`-028` 0010, `-030` 0020).
+- **Art's name (owner):** "Art" was **Phill's nickname for her, which he suggested as a name; she took it and made it her true name.** This refines `07` rule 19 ("she chose the name").
+- **Villy's snake form is green and black** (owner; shown when he met his family again in Phill's soul space). Billy's dark green-black Coalition form has different markings.
+- **Art's hair:** silver-white pixie cut, per her profile (`01`); not an invention.
+- **"Heir apparent" (owner):** Phill's joke about Aven. Never discussed or agreed; not established.
+- **The siege "facility" dissolved at `-003` 0046** was the siege fortress around the chess lounge. Phill's private facility (library, labs, suites) still stands; he gives Art its tour.
+- **Missing reply repaired:** the owner supplied the reply after `-022` 0015 (`TX-ASC-20261116-003`). CAP 128 supplies the two after `-024` 0005–0006.

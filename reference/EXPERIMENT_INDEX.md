@@ -1496,3 +1496,452 @@ Location: Phill's study; inside a Desolation privacy dome
 Question: What does persistent Identify against Phill's Divine racial counter-identification skill do to the observer, and what does Phill get back?
 Result: Villy's escalating Identify meets static, pressure and familiar fragments, which turn out to be his own Records passed off as Phill's, and he stops. Phill receives a clean, compartmentalised record set (roughly an unprotected Identify), which he leaves unread. Under the earlier sealed-partition protocol, inside a Desolation dome, Villy inspects it alone: more invasive than he expected, coherent, not complete. Phill then erases it, contents first and then the partition. Phill's explanation: the first Identify sends a 'cognitive virus' back with the result; a second brings it home with fuller data.
 Tags: #identify #counter-identification #records #partition #privacy #villy #phill
+
+## EXP-ASC-0159 — Causal weight of the memorial moment vs Villy's existence
+Start: TX-ASC-20261111-008 canons/ASCENDANT/transcripts/sessions/2026-11-11/TX-ASC-20261111-008/shard-001_messages-0001-0026.md msg 0003 — "((I follow the connections back, tracing the relationship of the memory with the causal records of the stones"
+End:   TX-ASC-20261111-008 canons/ASCENDANT/transcripts/sessions/2026-11-11/TX-ASC-20261111-008/shard-001_messages-0001-0026.md msg 0009 — "Yes, I could do it. You have enough."
+Kind: measurement · Status: done · Who: Phill (measuring), Villy (subject; deliberately non-resisting)
+Location: Villy's memorial garden (two stones), in his Divine Realm
+Question: How heavy is the causal moment tied to Saelira and Aven, and does Villy's existence outweigh the Records owed for their 90 unlived eras?
+Result: The moment's resistance is immense but movable; Phill memorises its depth and feel. Villy's existence is deeply rooted rather than resisting, and outweighs the hypothetical debt with a margin. Some of his Records are structural, though, so paying that way would almost certainly break his Path. Nothing was moved and no Records were consumed.
+Tags: #causality #records #villy #memorial #measurement #saelira #aven
+
+## EXP-ASC-0160 — Counterfactual precognition: [Desolation of Connection] on [Precognative Analysis] plus [The Hunter's Answer]
+Start: TX-ASC-20261111-008 canons/ASCENDANT/transcripts/sessions/2026-11-11/TX-ASC-20261111-008/shard-001_messages-0001-0026.md msg 0011 — "Okay, this is likely going to be unpleasant for me. So I'm going to make a causal save state for myself..."
+End:   TX-ASC-20261111-008 canons/ASCENDANT/transcripts/sessions/2026-11-11/TX-ASC-20261111-008/shard-001_messages-0001-0026.md msg 0021 — "So option 1 destroyed your path utterly."
+Kind: high-risk experiment · Status: done; results recorded; Phill collapsed and was restored · Who: Phill (operator), Villy (holder of the save-state trigger)
+Location: Villy's memorial garden
+Question: Can [Precognative Analysis] be made to examine "what if" branches, with [The Hunter's Answer] finding the best outcome for recovering Saelira and Aven?
+Result: Safeguards: a pre-existing causal save state; an interface giving Villy direct control of it; a recording crystal with a writing thread. Phill severed the skill's single-future restriction and asked his question. **Answer 1:** the raw sacrifice succeeds, but Villy's Path and identity collapse and he no longer recognises them. **Answer 2:** sever death from the ending of identity, divert their true souls into a new continuity before the System resolves them, and connect them to the present; no 90-era debt; Villy anchors without loss; they must consent. The skills tore against each other, his threads failed and he collapsed. Villy triggered the save state at once, restoring him. Both answers are on the crystal, and Phill remembers them. **Villy's rule:** neither skill is to be used this way again until it has been examined.
+Tags: #precognition #transcendence #desolation-of-connection #hunters-answer #save-state #counterfactual #collapse #villy
+
+## EXP-ASC-0161 — The "long-distance call": Saelira and Aven diverted into Phill's soul space
+Start: TX-ASC-20261111-008 canons/ASCENDANT/transcripts/sessions/2026-11-11/TX-ASC-20261111-008/shard-001_messages-0001-0026.md msg 0026 — "*i touch the stones again and reach back"
+End:   TX-ASC-20261111-009 canons/ASCENDANT/transcripts/sessions/2026-11-11/TX-ASC-20261111-009/shard-001_messages-0001-0013.md msg 0001 — "Then perhaps someone had better start at the beginning."
+Kind: causal intervention · Status: working (ongoing at endpoint) · Who: Phill (operator; his authority gives direction), Villy (Records as anchor) · Subjects: Saelira, Aven
+Location: from the memorial stones into Phill's soul space (a conjured sitting room)
+Question: Can the real Saelira and Aven be temporarily taken from an ordinary evening 90 eras ago, without changing history?
+Result: Yes. Both arrive as themselves, mid-activity, with their own memories, will and the brass serpent. It is a temporary diversion into an isolated causal continuity, with their places in history kept. **Owner rule (Phill):** on return they won't remember the conversation until the moment of their deaths. No harm seen. At the endpoint they're still present; their return and the rescue at death haven't happened yet.
+Tags: #causality #soul-space #villy #saelira #aven #temporal #reunion #consent
+
+## EXP-ASC-0162 — Causal thread on Aven's brass serpent
+Start: TX-ASC-20261111-009 canons/ASCENDANT/transcripts/sessions/2026-11-11/TX-ASC-20261111-009/shard-001_messages-0001-0013.md msg 0012 — "*i attach a small causal thread to the snake and then to myself*"
+End:   TX-ASC-20261111-009 canons/ASCENDANT/transcripts/sessions/2026-11-11/TX-ASC-20261111-009/shard-001_messages-0001-0013.md msg 0013 — "Phill's causal thread glimmers faintly against the brass."
+Kind: setup · Status: thread attached; untested until the rescue · Who: Phill; Aven (owner of the serpent)
+Location: Phill's soul space
+Question: Can the serpent travel with Aven into the new continuation?
+Result: Phill attaches a causal thread from the serpent to himself: "Okay, he's coming with you." Whether it works is untested until the actual rescue. Note: Villy kept a serpent for 90 eras (callback 191); how the two relate is not discussed.
+Tags: #causality #aven #brass-serpent #setup #untested
+
+## EXP-ASC-0163 — Severing conscious pain from Saelira's and Aven's final moments
+Start: TX-ASC-20261111-010 canons/ASCENDANT/transcripts/sessions/2026-11-11/TX-ASC-20261111-010/shard-001_messages-0001-0011.md msg 0010 — "Yeah I can remove that kind of pain, nothing else will change"
+End:   TX-ASC-20261111-022 canons/ASCENDANT/transcripts/sessions/2026-11-11/TX-ASC-20261111-022/shard-001_messages-0001-0012.md msg 0010 — "I didn't hurt at the end."
+Kind: causal intervention · Status: done; confirmed by both subjects · Who: Phill (operator), Villy (described what to spare) · Subjects: Saelira, Aven
+Location: Phill's soul space (performed), confirmed in his facility's second guest suite
+Question: Can the conscious experience of pain in their final moments be removed without changing the injuries, the history, or what Villy wants kept (Saelira's fear for Aven, her love, his hand in hers)?
+Result: Before the rescue, Phill severed only the relationship between the injuries and their conscious experience of pain: "the body will still respond, but it'll feel numb." Afterwards Aven reports that "it didn't hurt anymore", and Saelira remembers Villy holding her hand. Both are keeping their death memories for now and may ask Phill to remove them later. Phill's offer to fade Villy's own memories was declined.
+Tags: #causality #pain #saelira #aven #villy #desolation-of-connection #done
+
+## EXP-ASC-0164 — The rescue of Saelira and Aven (Option 2), with independent consent
+Start: TX-ASC-20261111-022 canons/ASCENDANT/transcripts/sessions/2026-11-11/TX-ASC-20261111-022/shard-001_messages-0001-0012.md msg 0003 — "*i place the model down on the bench and step over to the stones, and start the process, activating the hunters answer while I do*"
+End:   TX-ASC-20261111-022 canons/ASCENDANT/transcripts/sessions/2026-11-11/TX-ASC-20261111-022/shard-001_messages-0001-0012.md msg 0006 — "is laughing and crying with both of them alive in his arms."
+Kind: causal intervention · Status: success · Who: Phill (operator; [The Hunter's Answer], connection severance), Villy (Records as anchor) · Subjects: Saelira, Aven
+Location: Villy's divine realm, at the memorial stones and a private arrival chamber
+Question: Can their original identities be preserved past their historical deaths and continued in the present without changing history, with each choosing freely?
+Result: At each death, the link from death to the ending of identity was severed and each was offered an independent choice; neither knew the other's answer. **Aven: yes. Saelira: yes.** Their original true souls, Records, Paths, skills, stats and titles came forward into healthy bodies reconstituted from their soul-space reference state. Their soul-space memories returned. The brass serpent came through its thread (`EXP-ASC-0162`). Villy's Records were not consumed and his Path is intact. History is unchanged and their deaths remain recorded. Phill reported in advance that there is no redo; it didn't apply.
+Tags: #resurrection #causality #consent #hunters-answer #villy #saelira #aven #success
+
+## EXP-ASC-0165 — A 150:1 time pocket for the family within Phill's soul space
+Start: TX-ASC-20261111-011 canons/ASCENDANT/transcripts/sessions/2026-11-11/TX-ASC-20261111-011/shard-001_messages-0001-0018.md msg 0017 — "*i change the time rate in my soul space around Villy and his family to 150 : 1"
+End:   TX-ASC-20261111-015 canons/ASCENDANT/transcripts/sessions/2026-11-11/TX-ASC-20261111-015/shard-001_messages-0001-0012.md msg 0006 — "Then the door swings open."
+Kind: environment control · Status: done · Who: Phill
+Location: Phill's soul space (the workshop and sitting-room region)
+Question: Can part of his soul space run at 150:1 while holding the temporary causal connection for Saelira and Aven?
+Result: Yes. Several days passed for the family (about 2.5 hours per outside minute) and the connection stayed stable throughout. Phill rested and read elsewhere at the normal rate.
+Tags: #soul-space #temporal #villy #family #done
+
+## EXP-ASC-0166 — Aven's brass serpent: learning, boredom and recognition (Aven's experiments)
+Start: TX-ASC-20261111-011 canons/ASCENDANT/transcripts/sessions/2026-11-11/TX-ASC-20261111-011/shard-001_messages-0001-0018.md msg 0006 — "Aven carefully places their little brass serpent at the entrance to the maze."
+End:   TX-ASC-20261111-018 canons/ASCENDANT/transcripts/sessions/2026-11-11/TX-ASC-20261111-018/shard-001_messages-0001-0014.md msg 0002 — "Aven's face lights up."
+Kind: child-led experiment series · Status: ongoing · Who: Aven (experimenter), with Saelira and Villy; Phill built the maze and suggested the "another snake" test
+Location: Phill's soul-space workshop
+Question: Does the serpent learn, choose and recognise people?
+Result: Across the maze runs it shortened its routes, then refused once there was nothing left to learn ("a machine that gets bored"). It switched off a ball launcher instead of catching the balls, bypassed Villy's lock puzzle underneath, and wrote "YOU DO IT". It recognised Villy as a snake and as a fox, and Phill as a fox and as a shadow fox; it copied Phill's belly-up pose and a "yip". Whether it is genuinely choosing is still unproven (Saelira and Villy: an established routine can't yet be ruled out).
+Tags: #automaton #aven #brass-serpent #learning #ongoing
+
+## EXP-ASC-0167 — The Court security wager: can the Court reach the library's central ward?
+Start: TX-ASC-20261112-008 canons/ASCENDANT/transcripts/sessions/2026-11-12/TX-ASC-20261112-008/shard-001_messages-0001-0026.md msg 0007 — "Okay. Excluding using being my fiancee or making caleb let someone in"
+End:   TX-ASC-20261112-009 canons/ASCENDANT/transcripts/sessions/2026-11-12/TX-ASC-20261112-009/shard-001_messages-0001-0028.md msg 0014 — "Umbra: "Fine. A removable label"
+Kind: wager / standing security trial · Status: open (deadline: the wedding) · Who: Phill (defender) vs the Court of Shadows under Umbra; adjudicator Artemis
+Location: Phill's private library and research facility (Jake's lab and the second botany lab, where it was agreed)
+Question: Can any willing Court personnel, by ordinary methods, make bare-handed contact with the central ward of Phill's library before the wedding?
+Result: Formal agreement between Phill and the Court (Umbra as Mistress of Shadows). Excluded: the personal relationship, Caleb's cooperation, harm to residents, destructive force. Wards in non-damaging intruder mode; success is the ward registering a bare hand. Court win: a security-architecture day, use of what was learned for Court defences, and Phill's unqualified admission. Phill win: Umbra declares to the Court that her fiancé is a better security architect than she is an assassin. Captured operatives auto-return after 1 subjective hour (12 s outside) to a ward-cleared HQ courtyard point with a removable "Return to Sender" label; Artemis gets an automated Vex notice. Umbra's own single attempt failed (EXP-ASC-0168). Callbacks 204–205.
+Tags: #court #wager #security #wards #umbra #artemis #facility #open
+
+## EXP-ASC-0168 — Umbra's single attempt on the library wards
+Start: TX-ASC-20261112-010 canons/ASCENDANT/transcripts/sessions/2026-11-12/TX-ASC-20261112-010/shard-001_messages-0001-0020.md msg 0001 — "*I set Umbra to lose access permissions in 3 seconds*"
+End:   TX-ASC-20261112-010 canons/ASCENDANT/transcripts/sessions/2026-11-12/TX-ASC-20261112-010/shard-001_messages-0001-0020.md msg 0004 — "Umbra: "One attempt. No ward contact. The wager stands.""
+Kind: security test · Status: done (failed attempt) · Who: Umbra (intruder, guest access revoked), Phill (operator) · Watching: Artemis, Jake Thayne
+Location: Phill's facility, the library's main door and the adjoining corridor junction
+Question: Can the Mistress of Shadows reach the central ward in one attempt? If so, Phill concedes the whole wager.
+Result: No. She probed the door, seams and mana framework, then the junction of two sections; no shadow thread crossed. The library wards contained her completely ("every action required some way of affecting the world outside myself"). The corridor wards were off. Release was set for 1 hour, back to the entrance. The wager stands.
+Tags: #umbra #wards #security #court-wager #facility #done
+
+## EXP-ASC-0169 — The corridor wards: unnoticed suppression to a pre-System state
+Start: TX-ASC-20261112-010 canons/ASCENDANT/transcripts/sessions/2026-11-12/TX-ASC-20261112-010/shard-001_messages-0001-0020.md msg 0011 — "*I activate the corridor wards, only affecting umbra"
+End:   TX-ASC-20261112-011 canons/ASCENDANT/transcripts/sessions/2026-11-12/TX-ASC-20261112-011/shard-001_messages-0001-0022.md msg 0022 — "Jake: "There he is. The mighty Phill Thayne"
+Kind: demonstration · Status: done · Who: Phill (operator); subjects Umbra, then Jake Thayne (self-keyed tablet), then Phill himself
+Location: Phill's facility corridors (later the training hall; FIGHT-ASC-0195 onward)
+Question: Do the corridor wards strip a trespasser to pre-System capability without them noticing?
+Result: Yes. Owner spec: mana and Authority work only on oneself (casting feels normal but nothing resolves; nothing inside can be affected by Authority), and expression of physical stats is limited to base-human level, though the subject feels no weaker. Durability is not suppressed. Umbra's shadow would not move. Under the wards Jake could not draw his own bow but could draw a 60 lb wooden one; his broadhead bounced off Phill's shirt (made not to explode when a B-grade moves), and his katar would not pierce his own skin. The same wards were later applied to the whole training hall, with Saelira and Aven exempted and given extra protection instead.
+Tags: #wards #suppression #facility #umbra #jake #durability #done
+
+## EXP-ASC-0170 — [Shadowed Assembly] umbral lotus that plays their waltz
+Start: TX-ASC-20261112-007 canons/ASCENDANT/transcripts/sessions/2026-11-12/TX-ASC-20261112-007/shard-001_messages-0001-0030.md msg 0005 — "*i use [shadowed assembly] to create a recreation of a small umbral lotus"
+End:   TX-ASC-20261112-007 canons/ASCENDANT/transcripts/sessions/2026-11-12/TX-ASC-20261112-007/shard-001_messages-0001-0030.md msg 0007 — "you can keep that, love"
+Kind: craft / gift · Status: done · Who: Phill (maker); recipient Umbra · Watching: Artemis
+Location: Artemis's living room
+Question: Can a small umbral lotus be assembled from shadow with a resonance in each petal that plays their waltz?
+Result: Yes. Owner OOC: it exceeds Umbra's own control. Umbra keeps it ("Hold it whenever you want to hear our music"). She gave it to Phill to hold during her security attempt.
+Tags: #shadowed-assembly #gift #umbra #music #shadow-craft #done
+
+## EXP-ASC-0171 — Immersive soul-space replays of the proposals
+Start: TX-ASC-20261112-004 canons/ASCENDANT/transcripts/sessions/2026-11-12/TX-ASC-20261112-004/shard-001_messages-0001-0010.md msg 0005 — "Okay, but I'll do it a bit differently. I'll make it immersive"
+End:   TX-ASC-20261112-006 canons/ASCENDANT/transcripts/sessions/2026-11-12/TX-ASC-20261112-006/shard-001_messages-0001-0031.md msg 0026 — "*I repeat what i did with Eve and Umbra"
+Kind: demonstration · Status: done · Who: Phill; viewers Eve and Umbra, then Artemis
+Location: Phill's soul space
+Question: Can a memory be recreated as an immersive scene that others stand inside, not a screen?
+Result: Yes: the Shadow Realm ballroom proposal and the singing proposal (Runnin' Home to You) were replayed for Eve and Umbra, and later for Artemis.
+Tags: #soul-space #memory #replay #proposal #umbra #eve #artemis #done
+
+## EXP-ASC-0172 — "Pretty Great Planet": a decoy Vex Inc. HQ (proposal)
+Start: TX-ASC-20261112-002 canons/ASCENDANT/transcripts/sessions/2026-11-12/TX-ASC-20261112-002/shard-001_messages-0001-0046.md msg 0027 — "I wonder if I could invent a fake planet..."
+End:   TX-ASC-20261112-002 canons/ASCENDANT/transcripts/sessions/2026-11-12/TX-ASC-20261112-002/shard-001_messages-0001-0046.md msg 0035 — "Just joining us on the fun, and making it Aeons problem?"
+Kind: proposal · Status: proposed · Who: Phill, Eve
+Location: the library nook
+Question: Could Vex Inc. claim a "pretty great planet" in the 93rd universe as its HQ, so visiting negotiators must ask Vex for help to reach the real HQ?
+Result: Proposed and enjoyed, not enacted. Eve: brochures yes, but real guests are told before they are teleported. To be made "Aeon's problem". Villy would love it.
+Tags: #vex #proposal #joke #eve #aeon #proposed
+
+## EXP-ASC-0173 — Refining Phill's combat model by watching Valdemar fight without his strength
+Start: TX-ASC-20261112-015 canons/ASCENDANT/transcripts/sessions/2026-11-12/TX-ASC-20261112-015/shard-001_messages-0001-0008.md msg 0007 — "*i carefully analyse valdemars movements"
+End:   TX-ASC-20261112-018 canons/ASCENDANT/transcripts/sessions/2026-11-12/TX-ASC-20261112-018/shard-001_messages-0001-0006.md msg 0006 — "Jake lands flat on his backside."
+Kind: analysis and simulation · Status: done; applied · Who: Phill (2,048 threads, each about twice as fast; accelerated perception)
+Location: the facility training hall, during the Technique Tournament
+Question: With Valdemar's strength removed, what do his mechanics show, and how can Phill's technique become more efficient and controlling?
+Result: Valdemar's steps serve several purposes and limit his opponent's options. Phill re-simulated his own techniques under the wards and cut preparation and resets so that each position preserves several continuations; the model must serve the fight, not replace attention. He also compared Caleb (manipulates expectations) and Villy and Umbra. Applied against Jake (FIGHT-ASC-0200) and in his Umbra-stance approach to Umbra (FIGHT-ASC-0202).
+Tags: #combat-model #threads #valdemar #technique #tournament #done
+
+## EXP-ASC-0174 — "What is true": position drills with Caleb (touch the left shoulder)
+Start: TX-ASC-20261112-024 canons/ASCENDANT/transcripts/sessions/2026-11-12/TX-ASC-20261112-024/shard-001_messages-0001-0022.md msg 0003 — "*I take a defensive stance from half way through a simulation*"
+End:   TX-ASC-20261112-025 canons/ASCENDANT/transcripts/sessions/2026-11-12/TX-ASC-20261112-025/shard-001_messages-0001-0026.md msg 0006 — "Caleb: Right, brother. This is actually starting to make sense."
+Kind: training drill · Status: done · Who: Phill (attacker/teacher), Caleb (defender) · Watching: Valdemar, Umbra, Jake, Villy, Saelira, Aven
+Location: Phill's facility training hall, after the tournament
+Question: Can Caleb defend a fixed target by reading only what is physically true (weight, loaded muscles, guard, sight lines) rather than predicting?
+Result: Round 1: Caleb gives ground and commits his guard; Phill forces the guard and the touch becomes inevitable ("when I forced your guard"). Round 2: Caleb stops the first approach but stops re-checking what is true after it, and is touched mid-turn. Lessons: shared dependencies (Valdemar), "your forward leg has freedom, your rear leg has responsibility", and that every change makes a new fight.
+Tags: #caleb #technique #training #what-is-true #valdemar #done
+
+## EXP-ASC-0175 — Phill's Profession Legacy for Aven (proposal)
+Start: TX-ASC-20261112-027 canons/ASCENDANT/transcripts/sessions/2026-11-12/TX-ASC-20261112-027/shard-001_messages-0001-0020.md msg 0003 — "I know she's a few years away, but I was considering offering Aven my profession legacy"
+End:   TX-ASC-20261112-027 canons/ASCENDANT/transcripts/sessions/2026-11-12/TX-ASC-20261112-027/shard-001_messages-0001-0020.md msg 0008 — "Villy: All right, mate. We have an understanding."
+Kind: proposal · Status: agreed in principle; deferred until Aven is old enough · Who: Phill, Villy (Saelira to be consulted)
+Location: a quiet corner of Phill's facility
+Question: May Phill one day offer Aven [Legacy of the Crafter of Unbound Worth]?
+Result: Agreed on conditions: Aven's Path is hers; no obligation or pressure; Saelira is involved, and Phill shows her the Legacy books first; both parents know its contents before any offer. Phill: his Path is about choice. He will teach his apprentice whatever Path she chooses.
+Tags: #legacy #aven #villy #saelira #apprentice #proposal
+
+## EXP-ASC-0176 — Causal bypass with three blocks (a lesson for Aven)
+Start: TX-ASC-20261112-028 canons/ASCENDANT/transcripts/sessions/2026-11-12/TX-ASC-20261112-028/shard-001_messages-0001-0016.md msg 0005 — "*i sever the causal connections involved and bypass the middle block"
+End:   TX-ASC-20261112-028 canons/ASCENDANT/transcripts/sessions/2026-11-12/TX-ASC-20261112-028/shard-001_messages-0001-0016.md msg 0008 — "BEFORE MAKING SOMETHING DO WHAT I WANT, MAKE SURE I UNDERSTAND WHAT ELSE IT MIGHT DO."
+Kind: demonstration · Status: done · Who: Phill; for Aven · Watching: Villy, Saelira, Mira
+Location: Phill's facility training hall
+Question: Can the causal link be rerouted so that the first block hitting the second topples the third while the second stays standing?
+Result: Yes. Phill severed the ordinary progression and bypassed the middle block. Aven: "You changed which things were allowed to cause other things to happen." The safety lesson that followed gives five questions (what am I changing; what else is connected; can I contain it; how do I check; do I understand enough) and Aven's own rule.
+Tags: #causality #severance #aven #teaching #safety #done
+
+## EXP-ASC-0177 — Spaghetti: Aven builds her own courier snake (planned)
+Start: TX-ASC-20261112-027 canons/ASCENDANT/transcripts/sessions/2026-11-12/TX-ASC-20261112-027/shard-001_messages-0001-0020.md msg 0013 — "*i take out a box with all the parts needed to construct a courier snake*"
+End:   TX-ASC-20261112-027 canons/ASCENDANT/transcripts/sessions/2026-11-12/TX-ASC-20261112-027/shard-001_messages-0001-0020.md msg 0016 — "...Spaghetti."
+Kind: child-led build project · Status: planned (not started) · Who: Aven (builder), Phill (teacher)
+Location: Phill's facility; to be built in "our workshop"
+Question: Can Aven build a VEX-CR courier snake from a parts box and Phill's design journal, understanding it herself?
+Result: Phill gave her the full parts kit and his design journal (including failed versions, assembly, enchanting and reactions). Her plan: build the body first, then enchant only once she understands what the enchantment does. She will name it Spaghetti, will not build it without Phill, and may later adapt the design to something that flies.
+Tags: #aven #courier-snake #vex-cr #apprentice #build #planned
+
+## EXP-ASC-0178 — A scenario training room for the Court of Shadows (proposal; wedding gift)
+Start: TX-ASC-20261113-001 canons/ASCENDANT/transcripts/sessions/2026-11-13/TX-ASC-20261113-001/shard-001_messages-0001-0030.md msg 0005 — "i can probably build something like this room for the court in the future"
+End:   TX-ASC-20261113-001 canons/ASCENDANT/transcripts/sessions/2026-11-13/TX-ASC-20261113-001/shard-001_messages-0001-0030.md msg 0008 — "You do know how to court a woman."
+Kind: proposal · Status: agreed to discuss · Who: Phill, Umbra
+Location: Phill's facility training hall
+Question: Can Phill build the Court a room like his training hall, with its safety protocols, large-scale scenarios and believable simulated people?
+Result: Umbra wants it. Her conditions: her people test the safeguards; Court instructors design and run their own scenarios without disclosing operational detail to Phill; and scenario design is kept separate from his access to the room. Phill says a tablet and training would let instructors do it, and he is needed only for special requirements. He calls it part of his wedding gift; Umbra: not a dowry, "I want the man who comes home with me afterwards".
+Tags: #court #training-room #wedding #umbra #proposal
+
+## EXP-ASC-0179 — Steve: a persistent simulated safety and security contractor
+Start: TX-ASC-20261113-001 canons/ASCENDANT/transcripts/sessions/2026-11-13/TX-ASC-20261113-001/shard-001_messages-0001-0030.md msg 0021 — "I've added a safety worker who doesn't like that you're there"
+End:   TX-ASC-20261113-002 canons/ASCENDANT/transcripts/sessions/2026-11-13/TX-ASC-20261113-002/shard-001_messages-0001-0016.md msg 0016 — "Steve — Independent Safety & Security Compliance Contractor"
+Kind: NPC design · Status: done; persistent · Who: Phill (designer), Umbra (design input)
+Location: Phill's facility training simulations
+Question: Can a simulated worker be an independent, competent complication who is neither hostile nor helpful, and recur in future scenarios?
+Result: Yes. Steve began as the depot's safety officer and was made a reusable character: a travelling safety and security contractor who raises standards and enforces the latest protocols, genuinely competent and unimpressed by reputations. He found the undocumented hatch, ran an incident response, exposed a false movement notice, and filed an UNSATISFACTORY report that also criticised the prize-giver. Proposed follow-ups: Steve inspecting Valhal (hard hats); Phill and Valdemar each trying to get the same project approved by him with no powers, intimidation or bribery. Owner OOC (`TX-ASC-20261113-004` 0003): he must not hijack scenarios or eat competitors' time.
+Tags: #steve #npc #simulation #persistent #design #done
+
+## EXP-ASC-0180 — In-simulation reward and assignment pop-ups
+Start: TX-ASC-20261113-002 canons/ASCENDANT/transcripts/sessions/2026-11-13/TX-ASC-20261113-002/shard-001_messages-0001-0016.md msg 0011 — "*I make a pop up appear for just Eirik and the spectators to see*"
+End:   TX-ASC-20261113-003 canons/ASCENDANT/transcripts/sessions/2026-11-13/TX-ASC-20261113-003/shard-001_messages-0001-0014.md msg 0014 — "Excellent work, Head Office."
+Kind: demonstration · Status: done · Who: Phill (operator); recipients Eirik, then Steve
+Location: the courier depot simulation
+Question: Can Phill inject private, simulation-only rewards and role choices that participants can see but opponents can't?
+Result: Yes. Eirik's bonus objective (hit Caleb with a case and admit it) offered [Cargo Handler's Grip], [Emergency Route Lockdown] or [Reinforced Decoy Case]; he took the lockdown and used it well. Steve was offered "assist with security assessment" or "assist security detail", chose detail, and refused the tool until Phill sent a full Head Office authorisation package; he then took [Chain of Custody]. All effects are simulation-only and single-choice.
+Tags: #simulation #rewards #popup #steve #eirik #done
+
+## EXP-ASC-0181 — Taking over a security network from the inside, without Transcendent skills
+Start: TX-ASC-20261113-006 canons/ASCENDANT/transcripts/sessions/2026-11-13/TX-ASC-20261113-006/shard-001_messages-0001-0012.md msg 0005 — "*I walk over to the access terminal and use [perfect desolate separation] on the terminal housing"
+End:   TX-ASC-20261113-008 canons/ASCENDANT/transcripts/sessions/2026-11-13/TX-ASC-20261113-008/shard-001_messages-0001-0008.md msg 0008 — "Hello, love."
+Kind: technique · Status: done · Who: Phill
+Location: the three-way vault facility (randomised; layout unknown to him)
+Question: Can Phill take control of an unknown automated security system while moving, using only non-Transcendent skills?
+Result: Yes. The chain: [Perfect Desolate Separation] opens a housing; [Appraisal of Form, Record, Path, and Function] maps it; [Interface Without Assimilation] connects; [Desolation of the Supporting Link] severs rejection protocols; he creates credentials; [Repair Through Continuity] restores the panel. Pulling his profile out of an audit used [Covenants of Living Connection] plus Desolation of the Supporting Link. A tamper-circuit bypass used Covenants, Interface and Perfect Desolate Separation, then a restore. With that control he redirected patrols, ran suppression "tests", locked down the lifts, controlled lighting and scanners and set conditional traps; he dropped a lift car on Valdemar; muted the vault alarm; and repaired the vault door to hide the theft. Owner note (Phill): disrupting cameras area by area makes an intruder easy to track for someone watching the whole network.
+Tags: #security #hacking #desolation #interface #covenants #repair #no-transcendent #done
+
+## EXP-ASC-0182 — Sprint time trial: the same infiltration route at full speed
+Start: TX-ASC-20261113-011 canons/ASCENDANT/transcripts/sessions/2026-11-13/TX-ASC-20261113-011/shard-001_messages-0001-0014.md msg 0007 — "*From the very beginning i activate [Reinforcement of the living hunt] to full speed mode*"
+End:   TX-ASC-20261113-011 canons/ASCENDANT/transcripts/sessions/2026-11-13/TX-ASC-20261113-011/shard-001_messages-0001-0014.md msg 0008 — "Sprint vault arrival00:54.617"
+Kind: time trial · Status: done · Who: Phill (Transcendent skills excluded; security reset to baseline, no saved profiles)
+Location: the vault-extraction facility, re-run in Phill's training hall
+Question: How long does the original route to the vault take if Phill sprints, redoing every credential and bypass?
+Result: **00:54.617**, against the original 06:28. Splits: terminal 6.8 s; crosslink and lift 14.2 s; Inner Cordon 33.6 s; inspection 46.9 s. He skipped repairs, opened doors ahead and had the lift waiting. Caleb: movement wasn't the limit; credentials and the lift were. The run isn't perfectly identical (more intrusion evidence, known layout). He walked the first time because "it was a pretty cool facility full of robots".
+Tags: #time-trial #security #reinforcement #no-transcendent #done
+
+## EXP-ASC-0183 — Bertram: a security automaton summoned out of a simulation and given to Valdemar
+Start: TX-ASC-20261114-001 canons/ASCENDANT/transcripts/sessions/2026-11-14/TX-ASC-20261114-001/shard-001_messages-0001-0042.md msg 0003 — "Bertram"
+End:   TX-ASC-20261114-001 canons/ASCENDANT/transcripts/sessions/2026-11-14/TX-ASC-20261114-001/shard-001_messages-0001-0042.md msg 0012 — "AND YOU CAN HELP, BERTRAM!"
+Kind: creation · gift · Status: done · Who: Phill (creator), Valdemar (keeper)
+Location: Phill's facility training hall
+Question: Can the automaton that shot Valdemar in the arse leave the simulation, and can Valdemar keep it?
+Result: Yes. Phill names it **Bertram** and lets Valdemar keep it. It keeps its targeting memory ("PREVIOUSLY ENGAGED HOSTILE DETECTED. TARGETING SOLUTION RETAINED"). Valdemar plans to put it in the Valhal training hall.
+Tags: #bertram #automaton #valdemar #gift #done
+
+## EXP-ASC-0184 — Teaching intent: speed, force and mid-swing changes
+Start: TX-ASC-20261114-002 canons/ASCENDANT/transcripts/sessions/2026-11-14/TX-ASC-20261114-002/shard-001_messages-0001-0044.md msg 0035 — "have you considered using intent to make your axe swing faster?"
+End:   TX-ASC-20261114-003 canons/ASCENDANT/transcripts/sessions/2026-11-14/TX-ASC-20261114-003/shard-001_messages-0001-0026.md msg 0002 — "Neither, exactly."
+Kind: teaching · Status: done · Who: Phill (teacher), the veteran Valhal instructor
+Location: the simulated colosseum
+Question: Can Phill teach a Valhal veteran to direct weapon intent at speed or force, and to redirect or pause a committed swing?
+Result: He demonstrates on training dummies: an ordinary swing, an intent-for-speed swing (same cut, faster), and an intent-for-force swing (the dummy bursts). Intent can also change a committed swing's direction (as his arrow did) or stop and restart one without losing momentum. Phill: momentum doesn't have to stay continuous. The owner asked the assistant to answer the instructor's question for him (0087).
+Tags: #intent #teaching #valhal #instructor #done
+
+## EXP-ASC-0185 — Cognitive ward and violence filter for a child's reading corner
+Start: TX-ASC-20261114-015 canons/ASCENDANT/transcripts/sessions/2026-11-14/TX-ASC-20261114-015/shard-001_messages-0001-0022.md msg 0001 — "*I modify the corner of the room with a causally seperate space"
+End:   TX-ASC-20261114-015 canons/ASCENDANT/transcripts/sessions/2026-11-14/TX-ASC-20261114-015/shard-001_messages-0001-0022.md msg 0005 — "The recording is family only."
+Kind: ward · filter · Status: done; passed inspection · Who: Phill (builder), Villy (tester), Saelira (approval), Aven (user)
+Location: the chess lounge, Aven's reading corner
+Question: Can a corner be a causally separate space with facility-grade wards, plus a causal and cognitive filter that turns violence seen or heard from inside into something child-safe?
+Result: Yes. Villy watched from inside while Jake 'killed' Phill: Jake's attacks became clown shoes and an inflatable duck ("BONK!"). Phill healed and showed the recording from Villy's viewpoint. Villy wants tests for the room being destroyed, boundary crossings, and Aven leaving mid-attack; Saelira must see the filtered version. Owner: the barrier passes all inspections, the cartoon effect is toned down slightly, and the recording is family only (Umbra must wait for the wedding). Later the same filter is applied to Phill and Jake for their spar (`FIGHT-ASC-0213`).
+Tags: #ward #filter #aven #villy #saelira #child-safety #done
+
+## EXP-ASC-0186 — Colour-randomised chess with an illegal-move bell
+Start: TX-ASC-20261114-016 canons/ASCENDANT/transcripts/sessions/2026-11-14/TX-ASC-20261114-016/shard-001_messages-0001-0028.md msg 0003 — "Sweetheart, we play our chess game"
+End:   TX-ASC-20261114-016 canons/ASCENDANT/transcripts/sessions/2026-11-14/TX-ASC-20261114-016/shard-001_messages-0001-0028.md msg 0006 — "Already randomised. Of course."
+Kind: game design · Status: agreed · Who: Phill, Umbra; Mira (bell)
+Location: the chess lounge
+Question: Can a chess game randomise the displayed colour of every piece after each move, identically for both players, without changing their shapes?
+Result: Agreed. The colours start already randomised. Mira sees the true board and rings a bell only for an illegal move, which doesn't count and must be replayed. Caleb rules the bell isn't an attacker win.
+Tags: #chess #filter #mira #umbra #game #agreed
+
+## EXP-ASC-0187 — Covenant command network, extraction and restoration for the siege defenders
+Start: TX-ASC-20261114-016 canons/ASCENDANT/transcripts/sessions/2026-11-14/TX-ASC-20261114-016/shard-001_messages-0001-0028.md msg 0009 — "Oh by the way, team chess."
+End:   TX-ASC-20261114-017 canons/ASCENDANT/transcripts/sessions/2026-11-14/TX-ASC-20261114-017/shard-001_messages-0001-0024.md msg 0008 — "You've passed my attempted containment."
+Kind: logistics · stress test · Status: done; survived Umbra's stress test · Who: Phill (operator), Caleb (hub), Jake, Artemis, Mira, Umbra (tester)
+Location: the training hall and the chess lounge
+Question: Can a Covenant hub let defenders request extraction, full restoration and redeployment from Phill without his full attention, and survive deliberate interference?
+Result: Yes. Phill heals health, stamina and mana on return. A narrow Covenant with Caleb (communication plus extraction requests) links Jake, Artemis and Mira into a temporary chat network, and no one is moved without asking. Phill also took **full causal copies of his friends for restoration, hidden from them** (owner, 0322). He relocated and re-oriented Caleb on request, including mid-movement. Umbra's stress test (Shadow Realm containment, then a second interference layer against the connection) failed to stop a causal relocation. Caleb: separate communication failure from extraction failure. Phill can reach Earth's moon just as easily (Jake: "the moon's haunted").
+Tags: #covenant #extraction #restoration #caleb #umbra #stress-test #siege #done
+
+## EXP-ASC-0188 — Removing a shadow's shadow frequency
+Start: TX-ASC-20261114-017 canons/ASCENDANT/transcripts/sessions/2026-11-14/TX-ASC-20261114-017/shard-001_messages-0001-0024.md msg 0011 — "*I look at the shadow construct"
+End:   TX-ASC-20261114-017 canons/ASCENDANT/transcripts/sessions/2026-11-14/TX-ASC-20261114-017/shard-001_messages-0001-0024.md msg 0016 — "The severed connection returns."
+Kind: technique · Status: done; reversed · Who: Phill, Umbra (tester)
+Location: the chess lounge
+Question: Can Phill stop Umbra moving a shadow construct through her Shadow Realm?
+Result: Yes. He didn't suppress its frequency. He removed the property of having one, leaving a mundane, pre-System shadow. Umbra could still apply force to it and reshape it, but couldn't take it into her transportation, and more power wouldn't help. Artemis: the same principle may apply to other kinds of movement. Phill then restored the connection.
+Tags: #causality #shadow #umbra #technique #done
+
+## EXP-ASC-0189 — Causal isolation of the chess lounge
+Start: TX-ASC-20261114-017 canons/ASCENDANT/transcripts/sessions/2026-11-14/TX-ASC-20261114-017/shard-001_messages-0001-0024.md msg 0017 — "I could make the door and walls fundamentally inpassable"
+End:   TX-ASC-20261114-019 canons/ASCENDANT/transcripts/sessions/2026-11-14/TX-ASC-20261114-019/shard-001_messages-0001-0024.md msg 0006 — "Oh, that is beautifully obnoxious."
+Kind: ward · Status: done · Who: Phill (builder); Jake, Umbra and Villy (testers)
+Location: the chess lounge
+Question: Can a room's walls and door be made impassable, and the room cut off from the outside world, while authorised people still pass?
+Result: Yes. The walls and door are severed from the concept of force being applied to them and separated from space-time, so nothing teleports through. Passage is only through an interface to the Covenant network. Villy, Saelira and Aven were added by name, then Umbra. Umbra found a way out through her Shadow Realm, so Phill made "the connection to the outside world is severed" a **fact** ("for the excluded people, the fact is not a fact"). Villy was locked out on purpose to test it, and Aven's question ("why is daddy still standing in front of it?") reframed his attempt. See the siege report: this conflicts with the promise not to be impossible to interact with.
+Tags: #causality #ward #chess-room #villy #aven #siege #done
+
+## EXP-ASC-0190 — Villy breaks the guest exception by impersonation; the Records patch
+Start: TX-ASC-20261114-019 canons/ASCENDANT/transcripts/sessions/2026-11-14/TX-ASC-20261114-019/shard-001_messages-0001-0024.md msg 0013 — "the mechanism by which an authorised person is recognised is 'subjective'"
+End:   TX-ASC-20261114-020 canons/ASCENDANT/transcripts/sessions/2026-11-14/TX-ASC-20261114-020/shard-001_messages-0001-0026.md msg 0024 — "That was a genuinely enjoyable problem."
+Kind: penetration test · Status: done; exploit found and patched · Who: Villy (attacker), Saelira (accomplice), Phill (defender), Umbra
+Location: the chess lounge door
+Question: Can Villy get past an exception list that recognises Villy, Saelira and Aven by Phill's perception?
+Result: Yes, once. A disguise worn in front of Phill failed. Villy and Saelira then left his sight, both took her appearance, and approached separately; both were admitted, because the recognition was subjective. Phill's fix: validate **Records against concealed, independently established connections to him**, not perceived identity, plus a **causal-continuity check** that the person and their records have existed continuously since the records formed. Phill blames Aven for being adorable. The Covenant-bonded defenders were never vulnerable.
+Tags: #security #villy #saelira #records #continuity #exploit #patch #done
+
+## EXP-ASC-0191 — The siege facility: a ring of corridors, hunter nests and decoys around the lounge
+Start: TX-ASC-20261114-021 canons/ASCENDANT/transcripts/sessions/2026-11-14/TX-ASC-20261114-021/shard-001_messages-0001-0023.md msg 0009 — "*i begin constructing a small facility around us"
+End:   TX-ASC-20261114-021 canons/ASCENDANT/transcripts/sessions/2026-11-14/TX-ASC-20261114-021/shard-001_messages-0001-0023.md msg 0011 — "You just need permission from the terrifying man who severed a room from reality."
+Kind: facility design · Status: built; layout by the defenders · Who: Phill (builder), Jake and Artemis (layout), Umbra, Mira, Aven (ideas)
+Location: around the chess lounge
+Question: How should the approach to the lounge be built so the defenders can fight, relocate unseen and delay an army?
+Result: A small facility with no extra defences. A ring of corridors wraps the lounge so its centre is hidden. There are three or four plausible approaches, each answered from at least two angles with one clean withdrawal. It has choke points, hunter nests with hidden retreats, false nests, decoy alcoves, quiet dead spaces, and a loop around the inner ring (Aven). Hidden relocation lets the same defenders seem to be everywhere. Mid-design, a "home please" room (back to guest accommodation) and a portal to Caleb's street in Skyggen are added.
+Tags: #facility #siege #jake #artemis #design #built
+
+## EXP-ASC-0192 — Afternoon-tea access list: Aeon, Maja and Adam
+Start: TX-ASC-20261114-022 canons/ASCENDANT/transcripts/sessions/2026-11-14/TX-ASC-20261114-022/shard-001_messages-0001-0020.md msg 0005 — "*i add aeon to the access list*"
+End:   TX-ASC-20261114-022 canons/ASCENDANT/transcripts/sessions/2026-11-14/TX-ASC-20261114-022/shard-001_messages-0001-0020.md msg 0012 — "Maja's access is established through the Records already connecting her to Phill."
+Kind: access · Status: done · Who: Phill; Aeon, Maja, Adam
+Location: the chess lounge
+Question: Can new guests be added to the Records-based access list, including one Phill has never met?
+Result: Aeon is added and invited over Vex: Phill tells him Villy's wife and daughter are alive and leaves the explaining to Villy. Maja is added through her existing Records with Phill. Caleb's child's access waits until first contact, when an identity and continuity reference can be made. The child turns out to be **Adam**, a young man, not a small child. Owner: work out his age from Pathweave starting at the end of book 15; the assistant gives about 15–16, with no exact birthday.
+Tags: #access #aeon #maja #adam #records #done
+
+## EXP-ASC-0193 — Flowcharts for everyone
+Start: TX-ASC-20261114-024 canons/ASCENDANT/transcripts/sessions/2026-11-14/TX-ASC-20261114-024/shard-001_messages-0001-0018.md msg 0009 — "*i make a hunting flowchart for jake"
+End:   TX-ASC-20261114-025 canons/ASCENDANT/transcripts/sessions/2026-11-14/TX-ASC-20261114-025/shard-001_messages-0001-0014.md msg 0004 — "The sixth flowchart appears."
+Kind: creation · Status: done · Who: Phill (author); Jake, Villy, Aeon, Umbra, Phill (subjects)
+Location: the chess lounge tea table
+Question: Can Phill sum up each friend's decision-making as a funny but genuinely good flowchart?
+Result: Six charts. Jake's hunting chart ("why are you still reading the chart? Hunt something else") and his alchemy chart; one for Villy and a scheming one for Villy ("We need to resolve this dependency first"); one for Aeon that handles temporal paradox; Umbra's "when to take a break or let someone else handle it"; and Phill's own "Phill Thayne's Guide to Responsible Experimentation", which ends by telling him to stop making procedures.
+Tags: #flowchart #jake #villy #aeon #umbra #humour #done
+
+## EXP-ASC-0194 — Siege rules of engagement: fatal relocation, retirement and dropping the isolation
+Start: TX-ASC-20261114-025 canons/ASCENDANT/transcripts/sessions/2026-11-14/TX-ASC-20261114-025/shard-001_messages-0001-0014.md msg 0007 — "I'm also considering offering them a condition"
+End:   TX-ASC-20261114-025 canons/ASCENDANT/transcripts/sessions/2026-11-14/TX-ASC-20261114-025/shard-001_messages-0001-0014.md msg 0012 — "Updated victory conditions for the siege:"
+Kind: rules · Status: agreed; sent to Valdemar · Who: Phill, Caleb (commander), Umbra
+Location: the chess lounge, by Vex to Valhal
+Question: How can the attackers get a genuine route to victory without making the isolated room trivial?
+Result: Fatal injury auto-relocates a defender behind the family ward and eliminates them from the exterior defence. Staying in the lounge also removes a defender from the exterior roster. A declared temporary recovery doesn't count (Caleb). When every exterior defender is out, the causal isolation drops but Phill's ordinary wards remain. The family area stays safe. Caleb commands, and no layout or positions are disclosed. Phill tells Valdemar they'll finish the game "whether you're there or not". **Owner rulings (2026-11-14):** the healing and return line was **not** sent (the defenders' secret); Mira is the interior defender; fatal relocation is floor safety; Caleb can only advise evacuation; crystals land at the training-hall entrance; the start trigger is agreed when the army arrives. See `canons/ASCENDANT/reference/Chess_Siege_Continuity_Report.md`.
+Tags: #siege #rules #caleb #valdemar #runa #chess #agreed
+
+## EXP-ASC-0195 — The 2,048-thread chess analysis
+Start: TX-ASC-20261114-014 canons/ASCENDANT/transcripts/sessions/2026-11-14/TX-ASC-20261114-014/shard-001_messages-0001-0018.md msg 0005 — "*I take out a few crystals*"
+End:   TX-ASC-20261114-014 canons/ASCENDANT/transcripts/sessions/2026-11-14/TX-ASC-20261114-014/shard-001_messages-0001-0018.md msg 0010 — "Umbra listened carefully to the first two questions."
+Kind: analysis · Status: completed (game won) · Who: Phill, Umbra
+Location: the chess table in the training hall
+Question: Can Phill use his full thread count to build a catalogue of verified White wins before the siege game?
+Result: He meditates with every thread at full speed ([Instincts of the Unwritten Hunt] and his convergence skills), working backward and forward. He builds a catalogue of verified White wins and the openings with the highest win counts. Weak play counts in the opening and middle game, but only intelligent play in the endgame. It isn't a proof of a forced win. He keeps threads free for Umbra and moves most of the work into the background. He also asks himself what relies on an assumption of competence, and when a plan has too many uncertain dependencies.
+**Game result (SYNC138):** 39. d7# ("Go Steve!"), White wins. Mira: "Thirty-nine moves, no illegal moves." Phill: "I only calculated the mate 18 moves before it happened" (`TX-ASC-20261115-002` 0026; `-003` 0008; callbacks 237–239). Game in `FIGHT-ASC-0214`.
+Tags: #chess #threads #analysis #umbra #completed
+
+## EXP-ASC-0196 — Twelve shadow archers under Caleb's Covenant command
+Start: TX-ASC-20261115-001 canons/ASCENDANT/transcripts/sessions/2026-11-15/TX-ASC-20261115-001/shard-001_messages-0001-0035.md msg 0033 — "*i form a dozen shadow archers - also capable of melee"
+End:   TX-ASC-20261115-002 canons/ASCENDANT/transcripts/sessions/2026-11-15/TX-ASC-20261115-002/shard-001_messages-0001-0033.md msg 0003 — "Oh. That's a considerable upgrade."
+Kind: demonstration · Status: completed · Who: Phill (maker); Caleb (commander)
+Location: the defensive facility around the chess lounge, during the chess siege
+Question: Can Phill give Caleb a dozen shadow archers, each with a few threads, under Caleb's command through the Covenant, while he plays chess?
+Result: The twelve archers take position and Caleb receives each one's location and status through the Covenant. They follow his orders to the letter. Two are destroyed and reform at their assigned posts. Phill then gives all twelve his combat skills, which their threads coordinate with their archery and melee ("a considerable upgrade"), and later the full skill package for a volley. **They were effectively Phill ×12** (callback 239): when an assigned corridor stayed empty for 20 seconds he shot elsewhere, and took out Runa and Kjell. Caleb wants warning next time.
+Related: FIGHT-ASC-0214, EXP-ASC-0197
+Tags: #shadows #constructs #covenant #caleb #archery #chess-siege
+Source: callbacks 237–239.
+
+## EXP-ASC-0197 — The teleporting arrow: [The Hunt Takes What Is Returned] against a Primordial
+Start: TX-ASC-20261115-002 canons/ASCENDANT/transcripts/sessions/2026-11-15/TX-ASC-20261115-002/shard-001_messages-0001-0033.md msg 0008 — "it teleports 1mm from his head with [The Hunt Takes What Is Returned] active"
+End:   TX-ASC-20261115-002 canons/ASCENDANT/transcripts/sessions/2026-11-15/TX-ASC-20261115-002/shard-001_messages-0001-0033.md msg 0016 — "First the head, now the fucking knee!"
+Kind: ability-test · Status: completed · Who: Phill (through a shadow archer); Valdemar (target)
+Location: the facility corridors during the chess siege
+Question: Can an arrow that reappears 1 mm from Valdemar at full speed, carrying [The Hunt Takes What Is Returned], beat a Primordial's defence?
+Result: Yes. With no flight path left to intercept, his defensive response is the force the skill redirects. The arrow punches through, leaving "a deep, bleeding wound above his ear", and Valdemar laughs. A second arrow teleports beside his supporting knee as he commits a strike ("Waited till I put my weight on it, didn't you?"). Within the siege rules: Truesoul damage was the only exclusion.
+Related: FIGHT-ASC-0214, EXP-ASC-0196
+Tags: #transcendent #hunt-takes-what-is-returned #teleport #archery #valdemar #primordial
+Source: callback 238.
+
+## EXP-ASC-0198 — The untouchable shadow: tennis-ball severance on a construct
+Start: TX-ASC-20261115-003 canons/ASCENDANT/transcripts/sessions/2026-11-15/TX-ASC-20261115-003/shard-001_messages-0001-0052.md msg 0032 — "do the same separation to it as I did to the tennis ball on Villy"
+End:   TX-ASC-20261115-003 canons/ASCENDANT/transcripts/sessions/2026-11-15/TX-ASC-20261115-003/shard-001_messages-0001-0052.md msg 0033 — "Valdemar's influence simply doesn't resolve on the shadow."
+Kind: ability-test · Status: completed · Who: Phill; Valdemar (subject); Villy (explains)
+Location: the training hall, seen from the chess lounge
+Question: Does the directional severance used on the tennis ball with Villy work on an unarmed shadow warrior, so Valdemar can't affect it but still receives its force?
+Result: Yes. **Owner ruling: Valdemar can't interact with it in any way, but receives force from it.** His hands and legs pass through it while it kicks his shin. Villy: "It isn't a shield he can overpower." Phill then makes twelve (FIGHT-ASC-0216).
+Related: FIGHT-ASC-0215, FIGHT-ASC-0216
+Tags: #severance #shadows #constructs #valdemar #tennis-ball
+Source: callback 239.
+
+## EXP-ASC-0199 — Phill's personality models: original and adapted, built by independent threads
+Start: TX-ASC-20261115-004 canons/ASCENDANT/transcripts/sessions/2026-11-15/TX-ASC-20261115-004/shard-001_messages-0001-0045.md msg 0041 — "So there are 2 models in use, my adaptation, and the original."
+End:   TX-ASC-20261115-006 canons/ASCENDANT/transcripts/sessions/2026-11-15/TX-ASC-20261115-006/shard-001_messages-0001-0002.md msg 0002 — "Darling, I think your model has just identified a flaw in your experimental controls."
+Kind: research · Status: ongoing · Who: Phill; Umbra, Villy, Aven, Jake, Saelira, Artemis, Caleb
+Location: the chess lounge and training hall
+Question: How do Phill's models of people work, and how closely do they match the people?
+Result: **Two models per person: the original never changes and is what Phill uses to model them; an adapted model learns from the fights and patches the original when the person does something he hasn't modelled** (`-004` 0041). They find weaknesses; Artemis: "Provided you don't mistake a weakness in the model for a weakness in the person."
+- **Built independently:** dedicated threads built the models from everything Phill observed, without his curation or inference. They can be taught things he doesn't know.
+- **Saelira's rule:** nothing private about others without agreement.
+- **Shadow Villy** (`-005` 0001–0013): good, but it missed "why Mother said no" (Aven) and focused on withheld information rather than the reason (Jake).
+- **Shadow Umbra** (`-005` 0014 – `-006` 0002): Phill gives it temporary access to his own understanding of Umbra. It won't share the personal parts until he consents. The models differ on whether her ordinary moments are as representative as her role.
+- **The engagement question:** it was right to call her delighted, and she corrected it to "extraordinarily happy". It notes that his supplied understanding means "this is no longer a clean test of the original model's independent conclusions".
+- **Still to come:** Umbra's spar plan (pure model, then patched, then original again) waits until after she has read the book.
+Related: FIGHT-ASC-0216
+**SYNC140:** an isolated Shadow Umbra instance became a consent-gated arbiter (`EXP-ASC-0200`). Phill also made **Shadow Caleb**, who smiles at Maja and Adam and admits Caleb is likelier to admit he's wrong (callback 243).
+Tags: #models #threads #umbra #villy #shadows #consent #ongoing
+Source: callbacks 240–243.
+
+## EXP-ASC-0200 — The arbiter: an isolated Shadow Umbra instance compares Phill's and Umbra's feelings
+Start: TX-ASC-20261116-001 canons/ASCENDANT/transcripts/sessions/2026-11-16/TX-ASC-20261116-001/shard-001_messages-0001-0020.md msg 0002 — "One potential option would be to sever my connection to the knowledge contained by this model instance entirely"
+End:   TX-ASC-20261116-001 canons/ASCENDANT/transcripts/sessions/2026-11-16/TX-ASC-20261116-001/shard-001_messages-0001-0020.md msg 0005 — "Done, you should feel the interface"
+Kind: experiment · Status: completed · Who: Phill, Umbra, Shadow Umbra (instance); Villy, Saelira
+Location: the chess lounge
+Question: Can an instance of Phill's Umbra model, cut off from Phill, compare his and Umbra's private understandings and report only differences?
+Result: Phill severs everything except the mana supply and his ability to withdraw his own input. Umbra gets a private, revocable interface. **Umbra's safeguards:** full isolation, either can withdraw, and only differences and uncertainties are reported unless disclosure is authorised. **Shadow Umbra's addition:** keep the original observational model separate, "Otherwise you'll contaminate your baseline". Villy: "Now we're doing science." The comparison replies are lost (`GAP-ASC-20261116-001`). The event record says it explored affection, independence and time together: Phill loves Umbra's Court work, not merely tolerates it, and he hears "I love you" as passing a benchmark.
+Related: EXP-ASC-0199, EXP-ASC-0201
+Tags: #models #umbra #consent #privacy #interface
+Source: callback 242; `reference/2026-11-15_Shadow_Model_Trust_And_Fiancee_Promotion.md` §1.
+
+## EXP-ASC-0201 — One-way memory interface: Phill shows Umbra his old breakup
+Start: TX-ASC-20261116-001 canons/ASCENDANT/transcripts/sessions/2026-11-16/TX-ASC-20261116-001/shard-001_messages-0001-0020.md msg 0013 — "I offer her a connection with a interface"
+End:   TX-ASC-20261116-001 canons/ASCENDANT/transcripts/sessions/2026-11-16/TX-ASC-20261116-001/shard-001_messages-0001-0020.md msg 0016 — "The memory unfolds."
+Kind: demonstration · Status: completed · Who: Phill, Umbra
+Location: the chess lounge
+Question: Can Phill let Umbra see specific memories through a one-directional, revocable interface she chooses whether to open?
+Result: Yes. She sees a relationship from his late twenties: best friends who became partners, with years of love, talking things through and planning marriage. It ended after one roughly 30-minute conversation with her parents. Umbra opens one memory, closes the interface to hold him, and has no reciprocal access. Her knowledge is private.
+Related: EXP-ASC-0200
+Tags: #memory #interface #umbra #consent #trust
+Source: callback 242.
+
+## EXP-ASC-0202 — The Bloodline's identity-continuity reaction under grief
+Start: TX-ASC-20261116-002 canons/ASCENDANT/transcripts/sessions/2026-11-16/TX-ASC-20261116-002/shard-001_messages-0001-0041.md msg 0013 — "my bloodline begins to pulse and hammer through my entire being"
+End:   TX-ASC-20261116-002 canons/ASCENDANT/transcripts/sessions/2026-11-16/TX-ASC-20261116-002/shard-001_messages-0001-0041.md msg 0016 — "*i shake my head slightly, not able to speak*"
+Kind: ability-test · Status: ongoing (untested) · Who: Phill; Umbra (observing)
+Location: the chess lounge
+Question: What does the evolved [Sovereign of the Hunt] do when grief threatens Phill's sense of self?
+Result: It pulses, intensifies, then stabilises, and begins an **incipient, bounded reinforcement of identity continuity under extreme emotional distress**. The owner let the assistant determine it, and promoted it. It doesn't remove grief, memories or choices, and guarantees nothing. There was no System notification, skill, title or stat change. Limits, triggers and persistence are untested. The narration replies are lost (`GAP-ASC-20261116-001`); `02` and the event record govern.
+Tags: #bloodline #sovereign-of-the-hunt #identity #untested
+Source: callback 242; event record §5.
+
+## EXP-ASC-0203 — The Very Important Snake Greeting Proposal (Order instruction)
+Start: TX-ASC-20261115-023 canons/ASCENDANT/transcripts/sessions/2026-11-15/TX-ASC-20261115-023/shard-001_messages-0001-0016.md msg 0003 — "I think this tradition need to be taught at the order"
+End:   TX-ASC-20261115-023 canons/ASCENDANT/transcripts/sessions/2026-11-15/TX-ASC-20261115-023/shard-001_messages-0001-0016.md msg 0014 — "Nose boops optional. Hats encouraged."
+Kind: proposal · Status: proposed · Who: Aven (author), Jake (to submit as the Chosen), Phill (support); Villy, Viridia (review)
+Location: the chess lounge
+Question: Should the Order of the Malefic Viper teach a short lesson on greeting people and asking before touching them?
+Result: Aven's objective is "How to greet someone nicely, and how to ask before touching them", with "YOU CAN SAY NO". Nose boops are optional and the hats are an appendix. The lounge votes it worth asking; Villy refuses the vote's jurisdiction. **Next:** Jake submits through Viridia, and Villy will consider it on its merits. Phill told Viridia it is "instructional session, and proposed teaching subject to approval". Phill's "heir apparent" for Aven was a joke and is not established (owner).
+Tags: #order #aven #villy #viridia #jake #consent #proposal
+Source: callback 243.
+
+## EXP-ASC-0204 — Severing sight and sound: the invisible workbench prank on Vale
+Start: TX-ASC-20261115-026 canons/ASCENDANT/transcripts/sessions/2026-11-15/TX-ASC-20261115-026/shard-001_messages-0001-0032.md msg 0019 — "*I sever the connections required to be seen and heard, and disappear with a grin*"
+End:   TX-ASC-20261115-026 canons/ASCENDANT/transcripts/sessions/2026-11-15/TX-ASC-20261115-026/shard-001_messages-0001-0032.md msg 0032 — "If that's the intended scope, the skill did precisely what you claimed."
+Kind: ability-test · Status: completed · Who: Phill; Art (as Nessa); Quartermaster Jorren Vale (unaware observer)
+Location: Vale's workshop at the Academy
+Question: Does severing the connections needed to be seen and heard hide Phill from an experienced craftsman at close range?
+Result: Yes, for that scope. Vale saw and heard nothing while Phill rearranged his workbench, and noticed only the changes ("That's actually a better placement for the guides"). Untested: mana perception, detection wards, touch. Vale: "you can use your words before using your hands."
+Tags: #stealth #severance #vale #academy #art
+Source: callback 245.
+
+## EXP-ASC-0205 — Odyssey Suit field report: sustained phasing through a mountain
+Start: TX-ASC-20261115-027 canons/ASCENDANT/transcripts/sessions/2026-11-15/TX-ASC-20261115-027/shard-001_messages-0001-0016.md msg 0005 — "I field tested the suit against a team of warriors from Valhal"
+End:   TX-ASC-20261115-028 canons/ASCENDANT/transcripts/sessions/2026-11-15/TX-ASC-20261115-028/shard-001_messages-0001-0024.md msg 0006 — "Supervised Field Trials"
+Kind: assessment · Status: completed · Who: Phill (as Jake), Quartermaster Jorren Vale; Art (as Nessa)
+Location: Vale's workshop at the Academy
+Question: How did the Odyssey Suit's phasing perform in the Runa assassination trial (`FIGHT-ASC-0210`)?
+Result: Deliberate intent-based control throughout, entirely the suit's phasing. **The data:** the same drain as normal full-body phasing, nothing extra for full submersion in rock; no lag or instability, per the suit's records; Phill's passive regeneration covered it. **Vale's reading:** the suit got him into position and gave him planning time, and his skills and second attack won. Vale keeps a suit-only clip for study and proposes Supervised Field Trials with instructor approval. **Retcon (owner):** the Valhal-gate challenge clip shown first never happened.
+Related: FIGHT-ASC-0210
+Tags: #odyssey-suit #phasing #vale #crafting #academy
+Source: callback 245.
+

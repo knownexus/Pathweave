@@ -16,3 +16,6 @@
 - Knows: Jake's partners, daughter Novi and his and Charlie's blessing (told in cover); Owlbra as an unusually clever owl.
 - Does **not** know: real identities, the exercise, Umbra as Owlbra or Vi, the Court meetings, Phill's abilities or memory seal.
 - Sources: `TX-ASC-20261022-001`, `TX-ASC-20261023-002`–`-004`, `TX-ASC-20261024-001`–`-005`.
+
+## Vex icon (owner request in chat, 2026-11-12, `ALT-SYNC-20261112-118`)
+Established Vex icon: **🎱** (`> 🎱 **Tessa:** text`).

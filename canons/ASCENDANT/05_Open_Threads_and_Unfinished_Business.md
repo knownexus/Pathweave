@@ -258,7 +258,7 @@ This section supersedes stale live-thread states above where explicitly noted.
 This section supersedes the earlier live-thread status only where explicitly stated. All older open threads not mentioned remain unchanged.
 
 ### Still open / newly open  
-1. **Exact current Nevermore floor/city.** Still unresolved. Current scene is in the group's Nevermore lodging; do not infer a numbered floor.  
+1. **Exact current Nevermore floor/city.** Still unresolved. *(Historical, SYNC-20261001-001: the scene was then in the group's Nevermore lodging; not the current scene.)* Do not infer a numbered floor.  
 2. **Meira study/debrief/results obligations.** Still open.  
 3. **Thursday Jake/Goddess-Artemis distraction/outfit trial.** Still scheduled. Baseline normal gear; later final wardrobe choices hidden from the opponent; same weapons/start/arena/no interference; agreed nonlethal victory definitions apply.  
 4. **Artemis hidden Flutter/tattoo setup for Thursday.** Active and intentionally secret from Jake. Exact persistent hidden count/location remains uncertain. Temporary full-coverage Flutters are intended to vanish after the fight starts.  
@@ -567,7 +567,7 @@ This overlay records current post-CP012 status for threads materially changed si
 ## ALT-SYNC-20261017-017 source/retrieval reconciliation
 
 - **Gifted shadow daggers — properties now source-verified, not an open question.** Phill gifted Umbra three legendary shadow daggers; File 02 and Umbra's mirror record their source-backed properties. They are not the older wager knives. The older wager knives' physical location remains unresolved, so the existing open item about those knives is unchanged.
-- **Current scene outcome — still unestablished.** The latest captured scene note says Umbra has just thrown one of the gifted daggers. The surrounding arena-fight/tea turns are covered by an explicit Part-6 GAP; no winner, injury, destination or exact setting is inferred.
+- **Scene outcome at ALT-SYNC-20261017-017 (historical; not the current scene) — still unestablished.** The then-latest captured scene note says Umbra has just thrown one of the gifted daggers. The surrounding arena-fight/tea turns are covered by an explicit Part-6 GAP; no winner, injury, destination or exact setting is inferred.
 - **Coverage repair `ALT-COVERAGE-REPAIR-20261017-009` remains OPEN/PENDING.** Indexing the available tail does not supply the unavailable literal interval.
 - Existing open items remain unchanged unless explicitly resolved in their own authoritative section: the partner meeting with Phill's other partners, assassination-training assessment, any future controlled duel, conditional Chosen discussion and Court/Vex administrative follow-up.
 
@@ -875,7 +875,7 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 - ~~**Immediate:** choose and teach the cooking lesson~~ *(done, `ALT-SYNC-20261107-098`)*.
 - ~~**Sir Eggward:**~~ **Done (`ALT-SYNC-20261108-099`): Jake restored by causal surgery; bond normal; no title shown.** Original: restore Charlie (Jake Thayne) tomorrow morning at Artemis's, with Artemis present (warn her first). Methods per `07b` (causal surgery preferred). Then: Villy wants to verify the True-Chosen bond comes back intact; Artemis's greeting secret; photos private unless Charlie approves; Eli means to ask about them "repeatedly"; a possible System title.
 - **Credits:** Charlie paid Phill 200M; Phill paid Caleb 100M (Charlie mustn't find out). Eli's 15M contract with Charlie to inconvenience Jake is **not yet paid** (owner, `ALT-SYNC-20261106-097`); Charlie declined Phill's 16M one-time counter.
-- **The tennis ball:** the broad `Ball → influenced by Vilastramoz` cut is still in place (only Phill can restore it); **Viridia has the ball** (owner, `ALT-SYNC-20261106-097`).
+- **The tennis ball:** the broad `Ball → influenced by Vilastromoz` cut is still in place (only Phill can restore it); **Viridia has the ball** (owner, `ALT-SYNC-20261106-097`).
 - **Order of the Malefic Viper:** Phill's ward-design session (senior ward engineers, security officers, talented students); possible further teaching (skills, Transcendences); Viridia's waterpark interest (Mira for marketing, Eve for commercial); the Order's private-chamber wards are bypassable (Phill teleported in; four test wards broken); Villy's bottle of personal drink; Phill to examine Villy's true form and avatar relationship someday.
 - **Vhalis lessons:** Seris, Teren and Vale's learning about testing assumptions; Teren and Seris's standards debate; Umbra on real Court contract handling (DM).
 - **Varun's class:** taught by Phill in a free period; Seris wants to attend.
@@ -951,7 +951,7 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 
 **Open:**
 - **The engagement.** Tell Art, Artemis, then Novi (partners first). The wedding vows are promised to make Umbra, Mira and Art cry.
-- **The hydroponics-lab tour** for Villy, Viridia, Jake and Eve is the current scene. Phill's hinted ingredient is one Jake knows about.
+- **The hydroponics-lab tour** for Villy, Viridia, Jake and Eve was the scene at `ALT-SYNC-20261110-105` (historical, not the current scene). Phill's hinted ingredient is one Jake knows about.
 - **Specimen 001.** The exhibit and plaque in the Materials Archive are still to be made (Eve reviews the plaque). Villy's reproduction is not yet attempted; the causal reference copy is boxed. Phill's guest lecture is planned for a millennium from now.
 - **The Phill–Villy alchemy competition** ("a year or two"; ingredient cultivation counts). The antidote vial is not Phill's entry, and Villy is testing it.
 - **Beep cubes.** Jake plans to put the 1-in-250 cube in front of Caleb. The delayed cube is still unexplained to Villy.
@@ -979,3 +979,116 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 - Jake's "THE BETTER CATASTROPHE WORKS HERE" door sign.
 - Villy's competition response is undisclosed ("creatively unreasonable"). He holds the Filo journal as a private loan.
 - Library or Jake's lab is settled (both visited).
+
+## Open matters — ALT-SYNC-20261111-108 (sources `TX-ASC-20261111-001` (CAP 000116) and `TX-ASC-20261111-002`–`-004`, callback 191)
+- ~~Villy's private conversation~~ **Begun:** he spoke about Saelira and Aven. **Open:** whether he wants to talk about anything specific, and whether he ever speaks of their loss ("Not yet"). Phill is listening, not solving.
+- Jake, Viridia and Eve are still waiting outside the dome (at 1:1).
+- Still open from CP044 and earlier: Villy's reply on borrowing the Filo journal copy; the alchemy competition score; telling Art, Artemis and Novi of the engagement.
+
+## Open matters — ALT-SYNC-20261111-109 (sources `TX-ASC-20261111-005`–`-009` ("Branch · The talk"), callbacks 192–194)
+- **The rescue of Saelira and Aven (OPEN, not performed):**
+  1. Return them to their evening; they forget until death.
+  2. Phill performs Option 2 at each moment of death.
+  3. They freely accept the new continuation.
+  4. Villy's Records anchor the transition.
+  5. The serpent travels with them via Phill's thread.
+
+  **Villy to tell Phill privately how they died**, and Phill offered to make it painless; no promises before certainty. Afterwards: privacy and recovery time; Saelira's own work; Aven's freedom. Possibly tell Tonken. Saelira wants to meet Mira.
+- **Skills under review:** the counterfactual use of [Precognative Analysis] with [Desolation of Connection] and [The Hunter's Answer] **must not be repeated** until examined (Villy). The recording crystal holds both answers.
+- **Aven and the serpent:** teach Aven to make it talk, and to squeak on command (Villy doesn't want the squeak fixed).
+- **Cooking contest (AGREED, not held):** Phill and Villy, no abilities; Mira supervises; Viridia judges; Jake on "no improving" duty; they eat what they make. Also a hunt-and-cook outing for the three of them.
+- **A Villy flowchart:** Phill may set Mira and Viridia to design one. Villy wants a copy of Mira's "helpful" chart.
+- Still waiting outside the dome: Jake, Viridia and Eve (Villy lowered the dome when they left for the memorials).
+
+## Open and closed matters — ALT-SYNC-20261111-110 (sources `TX-ASC-20261111-010`–`-029` ("Branch · The talk", 225 msgs), callbacks 195–197)
+- ~~**The rescue of Saelira and Aven**~~ **Done (success):** both chose yes and are alive (`EXP-ASC-0164`).
+- **Tonken (OPEN):** Villy is to contact him privately; Saelira decides when to meet. Aven wants to show him her serpent.
+- **Who knows (OPEN):** only Phill, Villy, Eve and the family know of the rescue so far. Jake was told "doing a thing with Villy" and is reassuring the others. No public announcement without the family's say. Villy: "My name carries enemies"; they're protected meanwhile.
+- **Introductions wanted:** Mira and Art (Saelira, Aven), Jake and Sylphie (Aven: the butterfly maze and fox-versus-butterfly contest, with Jake's agreement), the Coalition, the Wyrmgod (Villy).
+- **Saelira's research role (OPEN):** familiarisation first; pay, funding, programme, publication and attribution to be agreed; she reads the Filo notes with Villy; she has the seed-taking right in the second botany lab (viable seeds only, for a private garden; starting with the Rainbells); she'll look at the Umbral Lotus data after resting.
+- **Aven (OPEN):** fox transformation lessons from Phill (after settling and discussion); making the serpent talk; an interview with a shadow; reading *The Persistence of Self*; Coalition membership.
+- **Death memories:** both keeping them for now; either may ask Phill to remove them later.
+- **Things to return:** the model house is with the family; Phill still has the "MY FAMILY. AGAIN." drawing in safekeeping, and the wooden fox is his.
+- **Villy's grief memories:** Phill's offer to fade them was declined for now.
+- **Dinner:** the no-abilities cooking contest now includes Saelira as a guest.
+
+## Open — ALT-SYNC-20261111-111 (source `TX-ASC-20261111-030` (owner-appended tail), callback 198)
+- **Telling Jake about the rescue (NEXT):** at the endpoint Jake is seated and asking. Then Phill and Eve's time together.
+- Facility dilation is back at 300:1.
+
+## Open — ALT-SYNC-20261111-112 (source `TX-ASC-20261111-031`, callback 199)
+- ~~Telling Jake~~ **Done.** **Jake meeting Aven (OPEN):** he'll wait while the family settles. He won't raise their deaths unless they do. He wants the full story of the rescue "eventually" and will tease Villy about his promotion. Aven's fox-versus-butterfly challenge and the fox hat are still to come.
+- Phill and Eve's time together is still pending.
+
+## Open — (ALT-SYNC-20261112-113; sources `TX-ASC-20261112-001`–`-020` ("They're back", 390 msgs), callbacks 200–208)
+- **Technique Tournament (LIVE):** SF2 Phill vs Umbra in progress; the final is **Caleb vs the winner**. Afterwards: Phill may fight more of the Valhal delegation; Valdemar wants the release-and-entry combination explained; the senior instructor wants a rematch and to learn the entry.
+- **Court security wager (OPEN until the wedding):** Court operatives may attempt the central ward at any time; auto-return to the HQ courtyard with a "Return to Sender" label and a Vex notice to Artemis. Umbra's own attempt failed. Loser makes the agreed declaration before the Court.
+- **The wedding:** to be arranged by Umbra, planned together; Phill keeps proposing as a reminder.
+- **Telling people about the engagement:** Minaga still to be told (Eve wants to be present; Umbra asks that the people directly involved are told first); "more girlfriends to visit". Eve left before the Artemis visit so that Artemis heard it from them directly.
+- **Saelira and Aven at the tournament:** no introductions on page. Mira has not yet met them; Aven wants to meet Mira and to tell Uncle Jake she knows he's Uncle Jake. Valdemar may know they are Villy's wife and daughter; the circumstances of their return stay private. If either wants to go upstairs, the family leaves.
+- **Artemis** should ask Villy what he's been up to; she has not been told.
+- Jake's lab duck is still unnamed. The "Pretty Great Planet" decoy HQ is an idea only (Aeon's problem).
+- ~~Jake meeting Aven~~ partly: he saw her arrive and held back; no meeting on page yet. ~~Umbra told of the rescue~~ **Done.**
+
+## Open — (ALT-SYNC-20261112-114; source `TX-ASC-20261112-021` (owner export "They're back" 03:15Z, 6 msgs), callback 209)
+- **Tournament final (LIVE):** Phill vs Caleb, about to start (Artemis refereeing). ~~SF2~~ Phill beat Umbra.
+- Umbra intends to study and improve Phill's push; Jake owes her extra suffering minutes in their next spar.
+
+## Open — (ALT-SYNC-20261112-115; sources `TX-ASC-20261112-022` (CAP 000117) and `-023`–`-032` ("Resume Pathweave Roleplay", 138 msgs), callbacks 210–216)
+- ~~Tournament final~~ **Done: Phill won** (retconned final).
+- **Lantern District debrief (LIVE):** Valdemar's question is unanswered; he wants the full recording afterwards.
+- **Caleb vs the young Valhal warrior** (objective retrieval) is still to run; others may challenge with abilities on.
+- **Aven:** build Spaghetti with Phill; Phill to show her the workshop; her safety-rule sign for Villy's lab (he picks the spot) and a copy for "our workshop"; she may design a bottle-organising chart (permission first); a possible flying construct after Spaghetti.
+- **Legacy:** before any future offer, Phill shows Saelira the Legacy books; Villy tells Saelira tonight.
+- **Mira and Saelira:** revising their charts and decision trees together; Saelira's list is at 17 (Villy says 18). Geoffrey Osmund Omberton the Fourth starter suggested; Aven's brass memorial plaque for Geoffrey (ask Phill first).
+- Valdemar still wants Phill's release-and-entry explained, and Phill's next fight "against someone who can actually make you fucking work for it".
+
+## Open — (ALT-SYNC-20261113-120; sources `TX-ASC-20261112-033`–`-035` (CAP 000118–000120) and `TX-ASC-20261113-001`–`-010` ("Pathweave scene verification", 164 msgs), callbacks 217–224)
+- **Umbra's reversed challenge (LIVE):** Phill steals something from her, with free choice of approach. Proposed at the endpoint.
+- **Other challenges:** Valdemar (a contest where strength, experience and skill matter; no rule rewriting); Jake (a hunting match); Eirik (a match nearer his level; a rematch with Caleb).
+- **Steve:** persistent NPC. Proposed: inspecting Valhal (hard hats), and Phill vs Valdemar getting the same project approved by Steve. Owner: he must not hijack exercises.
+- **Court training room** (`EXP-ASC-0178`): to be discussed and built later.
+- Umbra wants the Valdemar snowman and empty-vault footage, and says Phill is washing her hair next time.
+
+## Open — (ALT-SYNC-20261113-121; source `TX-ASC-20261113-011` (owner export 03:19Z, 14 msgs), callback 225)
+- **The automaton (LIVE):** summoned from the simulation, awaiting engagement authorisation and aimed at Valdemar. Valdemar asks to keep it and wants it in the training hall "to see who else it shoots in the arse". It has no name yet.
+- Umbra's reversed challenge, now specifically a genuinely difficult infiltration with **no administrative access**.
+- ~~Vault-match timing~~ resolved: 18 min 08 s.
+
+## Open — (ALT-SYNC-20261114-127; sources `TX-ASC-20261113-012` (CAP 000121) and `TX-ASC-20261114-001`–`-025` ("Automaton Targets Valdemar", 522 msgs), callbacks 226–236)
+- **The chess siege (LIVE, not started):** Phill (white) and Umbra (black) at the board in the lounge; Caleb commands Jake, Artemis and Mira; Valhal's army under Valdemar and Runa is mustering. Most conflicts were ruled by the owner on 2026-11-14 (`ALT-SYNC-20261114-128`). Second round ruled (`ALT-SYNC-20261114-129`): respawn 10 s at the training-hall entrance; anyone can call an emergency stop. Mira: attackers may try to get her to ring falsely (a legitimate strategy), but she rings only on her own judgement. No siege decisions remain open.
+- **2,048-thread chess analysis** running (`EXP-ASC-0195`).
+- **Rematches:** the veteran instructor vs Phill's bow; Runa wants more. Eirik still wants Caleb.
+- **Villy:** may try the room again with Aeon's help. **Aven:** proud of her credited question.
+- **Six simulated civilians** kept in Phill's private buffer, memories intact.
+- Phill holds causal copies of his friends for restoration. Umbra knows how the healing works; no consent issue (owner, `07a` §25).
+- Bertram is going to Valhal's training hall.
+
+## Open — (ALT-SYNC-20261115-138; sources `TX-ASC-20261115-001`–`-005` ("Pathweave Status Update" 03:33Z, 194 msgs) and `-006` (03:38Z follow-up, 2 msgs), callbacks 237–241)
+- ~~**2,048-thread chess analysis** running (`EXP-ASC-0195`).~~ **Closed: the game was won, 39. d7#** (`FIGHT-ASC-0214`).
+- **Umbra vs her models:** after reading, she fights the pure model, then the patched one, then the original again (`EXP-ASC-0199`).
+- **Shadow Umbra's open point:** Phill's supplied understanding spoiled the clean test of the original model. Whether he reruns it is open (endpoint).
+- **Valdemar's training** with twelve shadows continues in the training hall (`FIGHT-ASC-0216`). Runa "has probably already noticed that her commander hasn't come home."
+- **Rematches:** Umbra wants a chess rematch (and "to make Steve's life considerably shorter"). Caleb wants warning before Phill dismantles a command structure next time.
+- **Reading *Skulduggery Pleasant*:** Umbra will name the inspiration for Phill's armour herself (Lord Vile; she doesn't know). No spoilers.
+- **Armour images:** the owner shared images of the bulky and agile armour versions in ChatGPT (`-004` 0023–0024). They aren't in the export; store them if re-uploaded.
+
+## Open after ALT-CANON-20261115-139 — promoted chess-lounge scene
+- **Future-relationship precognition:** Phill has **not** queried the future of his engagement. Umbra may consider consent after further discussion but has not granted it. No outcome of a 10/100/1,000-year inquiry is established.
+- **Bloodline:** self-continuity adaptation is newly observable but untested in scope, duration, failure modes or repeatability. No award/stat change.
+- **Shadow model:** personal input and model inference remain privacy-scoped and withdrawable; whether to rerun the independent model test remains open; Umbra still intends to fight pure/patched/original versions after reading.
+- **Ongoing lounge:** Phill and Umbra are embracing and joking privately; other characters do not automatically know the earlier breakup details, Arthur disclosure or fiancée-only squeak. No real assassination job. Valdemar's training and *Skulduggery Pleasant* remain open.
+- **Provenance:** resolve `GAP-NONCANON-20261115-001` from an original chat export if exact words must be cited; do not manufacture missing dialogue. Details: `reference/2026-11-15_Shadow_Model_Trust_And_Fiancee_Promotion.md`.
+
+## Open — (ALT-SYNC-20261116-140; sources `TX-ASC-20261115-021`–`-030` ("Pathweave status" 23:58Z, 235 msgs), `TX-ASC-20261116-001`–`-003` (promoted sandbox and owner repair), callbacks 242–246)
+- **Art and Umbra:** Art wants to talk with Umbra about the engagement. Separately, Umbra is to be told that Nessa is Art. Next: going to find her (endpoint).
+- **Jake and Caleb vs Nessa:** deny everything if they meet her.
+- **Art's facility projects:** the archery range she co-designs, the hugging room, a duck pond with rescued ducks (naming rights). Remaining tour: the training hall and the rest.
+- **The Profession Legacy:** one person Phill would offer it to; Art will meet them later. Class Legacy: anyone who asks with a good reason.
+- **Aven's hats:** two top hats and hatboxes in progress, with a first "ceremony" when finished. **The Snake Greeting proposal:** Jake to submit to Viridia; Villy to review.
+- **Wedding planning:** handfasting cords of tied shadows (visible to all, or only understood by them?); time alone first; vows; Mira's tears. **Engagement still to be told:** Novi.
+- **Vale:** Supervised Field Trials proposal to the instructors; Nessa's equipment problems; restoring the bench layout if he wants.
+- **Precognition:** Umbra may consider a joint future query; no consent yet.
+- **Bloodline adaptation:** untested.
+- ~~Jake vs Shadow Jake~~ — never happened (owner).
+- Carried: Valdemar's training, Umbra's model spar after reading, *Skulduggery Pleasant*.

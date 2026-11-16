@@ -44,6 +44,7 @@ Use exact evidence for quotes, consent/boundaries, private knowledge, promises, 
 | Aeon causality/time experiments / resisted precognition | stat/mechanics; Character Bible | [004]–[008] | `TX-ASC-20261010-001` smallest shard | Mechanics sensitive; current stat sheet wins. |
 | Jake mental-hug / best-friend callbacks | Character Bible; Relationship Map | [000i] | `TX-ROOT-20260927-001` local messages | Common-ancestry history; current relationship authority wins. |
 | Blue independence / old Artemis externalization | Character Bible; Relationship Map | [000g] and chapter evidence | `TX-ROOT-20261010-001` local messages plus higher-authority canon | Identity/knowledge sensitive; do not conflate Blue, Mira, Art, Artemis. |
+| Mira baking disaster / ghost in flour / unreasonable eggs / kitchen bomb metaphor; lava cake; cake mix sink; sourdough GOO 3 | `01_Character_Bible.md` (domestic history); newer PENDING ledger if applicable | [033](transcript_callback_index/033_ASCENDANT_Sealed_Live_Spools_Parts7_to8.md); [`REF-ASC-MIRA-BAKING-001`](Mira_Baking_Incidents_and_Domestic_Kitchen_Callbacks.md) | `TX-ASC-20261018-004` shard 001 msgs **0016–0019** (flour), **0020–0039** (related stories) | Retold at the Nevermore family gathering; Phill witnessed the flour aftermath, not the actual baking. No proven explosion or sentient ingredients; no global character knowledge. |
 
 ## Maintenance rule
 

@@ -1,5 +1,10 @@
 # Wyrmgod — Current Character Mirror (ALT)
 
+## Settled portrait — read first (`ALT-SYNC-20261114-137`)
+- **Who:** The Wyrmgod, final authority over Nevermore; institutional authority is not omniscience. Vex 🐉.
+- **Voice:** see `../00_VOICE_BLOCKS.md` → "VOICE: Wyrmgod" (canonical; don't restate it here).
+- Everything below is dated history; where it conflicts with this portrait or the voice block, those win.
+
 **Authority:** fast-reference mirror only; higher-authority ALT canon wins.
 
 **Currentized through:** ALT-CP-20261010-011 / ALT-SYNC-20261010-009.
@@ -18,3 +23,6 @@
 Do not make Wyrmgod aware of private Vex Inc interviews, Minaga's director contract, Phill's private DMs, or internal proposal drafting merely because he has final authority over Nevermore. Institutional authority is not omniscience.
 
 Do not invent Wyrmgod's response to the proposed partnership until the proposal is actually presented in-story.
+
+## Vex icon (owner request in chat, 2026-11-12, `ALT-SYNC-20261112-118`)
+Established Vex icon: **🐉** (`> 🐉 **Wyrmgod:** text`).

@@ -1960,3 +1960,214 @@ Location: a simulated common room with mouseholes in Phill's soul space
 Outcome: The replicas develop crude doctrine, then quiet trial-and-error tactics; a rug pull puts Umbra on one knee under twenty of them and she switches the spoon to her other hand. She funnels them with furniture and clears all one hundred; the last sets down his spoon ("Reasonable.").
 Tags: #umbra #tiny-phills #dare #wooden-spoon #simulation #soul-space #mira
 Source: `TX-ASC-20261102-006` msgs 0027–0048 (Mira's dare 0028; owner OOC on replica portrayal 0039–0042: the replicas are limited behavioural echoes of Phill, not comic relief). A dare inside Phill's soul space, where no permanent injury is possible.
+
+## FIGHT-ASC-0194 — Phill vs. Jake Thayne under the corridor wards, two rounds
+Start: TX-ASC-20261112-012 canons/ASCENDANT/transcripts/sessions/2026-11-12/TX-ASC-20261112-012/shard-001_messages-0001-0016.md msg 0002 — "Jake's grin changes the instant the memory blockers lift."
+End:   TX-ASC-20261112-012 canons/ASCENDANT/transcripts/sessions/2026-11-12/TX-ASC-20261112-012/shard-001_messages-0001-0016.md msg 0010 — "Jake: "Worth it.""
+Kind: spar · Who: Phill, Jake Thayne (both suppressed to pre-System strength and speed; experience blockers removed) · Watching: Umbra, Artemis
+Location: Phill's facility training room
+Outcome: Phill wins both rounds: a wrist counter against Jake's body lock, then (after teaching it) a diagonal draw and hip throw when Jake offers his wrist as bait.
+Tags: #jake #wards #no-skills #technique #wrist-counter #hip-throw
+Source: `TX-ASC-20261112-012` msgs 0001–0010 (callback 206). Owner: Jake is still peak C-grade.
+
+## FIGHT-ASC-0195 — Phill vs. a young Valhal warrior
+Start: TX-ASC-20261112-014 canons/ASCENDANT/transcripts/sessions/2026-11-12/TX-ASC-20261112-014/shard-001_messages-0001-0014.md msg 0010 — "The warrior studies Phill's stance."
+End:   TX-ASC-20261112-014 canons/ASCENDANT/transcripts/sessions/2026-11-12/TX-ASC-20261112-014/shard-001_messages-0001-0014.md msg 0012 — "Artemis: "Clean knockdown. Phill wins.""
+Kind: spar · Who: Phill, a young Valhal warrior (both warded) · Watching: Valdemar, the Valhal delegation, Umbra, Mira, Artemis (referee), Jake, Caleb
+Location: Phill's facility training hall
+Outcome: Phill wins in under two seconds: he steps forward and off-line into the warrior's body-lock entry and kicks out the near foot.
+Tags: #valhal #wards #no-skills #foot-sweep #tournament-warmup
+Source: `TX-ASC-20261112-014` msgs 0007–0012 (callback 207).
+
+## FIGHT-ASC-0196 — Phill vs. a Valhal senior instructor
+Start: TX-ASC-20261112-014 canons/ASCENDANT/transcripts/sessions/2026-11-12/TX-ASC-20261112-014/shard-001_messages-0001-0014.md msg 0014 — "The senior instructor smiles and steps onto the mat."
+End:   TX-ASC-20261112-015 canons/ASCENDANT/transcripts/sessions/2026-11-12/TX-ASC-20261112-015/shard-001_messages-0001-0008.md msg 0002 — "He rotates cleanly over Phill and lands in a controlled breakfall."
+Kind: spar · Who: Phill, a Valhal senior instructor (both warded) · Watching: Valdemar, the delegation, the tournament field
+Location: Phill's facility training hall
+Outcome: Phill wins: a rising pull and feinted turn draw counter-pressure, he releases all resistance, drops under the arm and throws the instructor over his hip.
+Tags: #valhal #wards #no-skills #hip-throw #release
+Source: `TX-ASC-20261112-014` msgs 0013–0014 and `-015` 0001–0004 (callback 207).
+
+## FIGHT-ASC-0197 — Technique Tournament QF1: Valdemar vs. Artemis
+Start: TX-ASC-20261112-015 canons/ASCENDANT/transcripts/sessions/2026-11-12/TX-ASC-20261112-015/shard-001_messages-0001-0008.md msg 0008 — "Artemis and Valdemar face each other across the mat."
+End:   TX-ASC-20261112-016 canons/ASCENDANT/transcripts/sessions/2026-11-12/TX-ASC-20261112-016/shard-001_messages-0001-0006.md msg 0004 — "Umbra: "Clean knockdown. Valdemar wins.""
+Kind: spar · Who: Valdemar, Artemis (both warded) · Watching: the tournament field, the Valhal delegation, Saelira and Aven
+Location: Phill's facility training hall
+Outcome: Valdemar wins after Artemis makes him hop on one leg; he redirects her momentum across her supporting leg.
+Tags: #tournament #valdemar #artemis #wards #no-skills
+Source: `TX-ASC-20261112-015` 0005 – `-016` 0004 (callback 208).
+
+## FIGHT-ASC-0198 — Technique Tournament QF2: Caleb vs. Mira
+Start: TX-ASC-20261112-016 canons/ASCENDANT/transcripts/sessions/2026-11-12/TX-ASC-20261112-016/shard-001_messages-0001-0006.md msg 0006 — "Mira and Caleb step onto the mat."
+End:   TX-ASC-20261112-016 canons/ASCENDANT/transcripts/sessions/2026-11-12/TX-ASC-20261112-016/shard-001_messages-0001-0006.md msg 0006 — "Umbra: "Clean knockdown. Caleb wins.""
+Kind: spar · Who: Caleb Thayne, Mira (both warded) · Watching: the tournament field
+Location: Phill's facility training hall
+Outcome: Caleb wins with a controlled trip across her supporting leg.
+Tags: #tournament #caleb #mira #wards #no-skills
+Source: `TX-ASC-20261112-016` msgs 0005–0006 (callback 208).
+
+## FIGHT-ASC-0199 — Technique Tournament QF3: Umbra vs. Villy
+Start: TX-ASC-20261112-017 canons/ASCENDANT/transcripts/sessions/2026-11-12/TX-ASC-20261112-017/shard-001_messages-0001-0006.md msg 0002 — "Artemis steps forward to referee."
+End:   TX-ASC-20261112-017 canons/ASCENDANT/transcripts/sessions/2026-11-12/TX-ASC-20261112-017/shard-001_messages-0001-0006.md msg 0006 — "Artemis: "Clean knockdown. Umbra wins.""
+Kind: spar · Who: Umbra, Villy (both warded; no poison) · Watching: Phill, Saelira, Aven, the tournament field
+Location: Phill's facility training hall
+Outcome: Umbra wins: she trains Villy's pressure response and then changes it once he relies on it.
+Tags: #tournament #umbra #villy #wards #no-skills
+Source: `TX-ASC-20261112-017` msgs 0001–0006 (callback 208).
+
+## FIGHT-ASC-0200 — Technique Tournament QF4: Phill vs. Jake Thayne
+Start: TX-ASC-20261112-018 canons/ASCENDANT/transcripts/sessions/2026-11-12/TX-ASC-20261112-018/shard-001_messages-0001-0006.md msg 0002 — "Artemis: "Gentlemen. Ready?""
+End:   TX-ASC-20261112-018 canons/ASCENDANT/transcripts/sessions/2026-11-12/TX-ASC-20261112-018/shard-001_messages-0001-0006.md msg 0006 — "Artemis: "Clean knockdown! Phill wins!""
+Kind: spar · Who: Phill, Jake Thayne (both warded) · Watching: the tournament field
+Location: Phill's facility training hall
+Outcome: Phill wins with his refined, reset-free technique: the trip becomes a redirection across Jake's new base. Jake opened with his own attack for the first time ("Learn how to win").
+Tags: #tournament #jake #wards #no-skills #combat-model
+Source: `TX-ASC-20261112-018` msgs 0001–0006 (callback 208).
+
+## FIGHT-ASC-0201 — Technique Tournament SF1: Caleb vs. Valdemar
+Start: TX-ASC-20261112-019 canons/ASCENDANT/transcripts/sessions/2026-11-12/TX-ASC-20261112-019/shard-001_messages-0001-0010.md msg 0002 — "Caleb settles into a low, balanced stance."
+End:   TX-ASC-20261112-020 canons/ASCENDANT/transcripts/sessions/2026-11-12/TX-ASC-20261112-020/shard-001_messages-0001-0008.md msg 0002 — "Artemis: "Clean knockdown! Caleb wins!""
+Kind: spar · Who: Caleb Thayne, Valdemar (both warded) · Watching: the tournament field, the Valhal delegation
+Location: Phill's facility training hall
+Outcome: Caleb wins: told to "fight him like you deal with my bullshit", he stops overthinking, moves with Valdemar's reversal and catches his supporting ankle. Caleb advances to the final.
+Tags: #tournament #caleb #valdemar #wards #no-skills #new-valdemar
+Source: `TX-ASC-20261112-019` 0002 – `-020` 0002 (callback 208).
+
+## FIGHT-ASC-0202 — Technique Tournament SF2: Phill vs. Umbra
+Start: TX-ASC-20261112-020 canons/ASCENDANT/transcripts/sessions/2026-11-12/TX-ASC-20261112-020/shard-001_messages-0001-0008.md msg 0006 — "Umbra's fingertips meet Phill's."
+End:   TX-ASC-20261112-021 canons/ASCENDANT/transcripts/sessions/2026-11-12/TX-ASC-20261112-021/shard-001_messages-0001-0006.md msg 0002 — "Artemis: "Clean knockdown! Phill wins!""
+Kind: spar · Who: Phill (in Umbra's own stance, adapted), Umbra (both warded) · Watching: the tournament field
+Location: Phill's facility training hall
+Outcome: Phill wins. He spends the exchange cancelling her options until she commits to exploiting his expected elbow deflection, then doesn't deflect: foot behind her rear foot, half crouch, palm to chest, rising push. Umbra: "...You pushed me." Phill advances to the final against Caleb.
+Tags: #tournament #umbra #wards #no-skills #simple-answer
+Source: `TX-ASC-20261112-020` msgs 0003–0008 and `TX-ASC-20261112-021` msgs 0001–0002 (callbacks 208–209).
+
+## FIGHT-ASC-0203 — Technique Tournament final: Phill vs. Caleb (retconned)
+Start: TX-ASC-20261112-022 canons/ASCENDANT/transcripts/sessions/2026-11-12/TX-ASC-20261112-022/shard-001_messages-0001-0015.md msg 0004 — "The training hall quieted as Caleb stepped onto the mats opposite Phill."
+End:   TX-ASC-20261112-023 canons/ASCENDANT/transcripts/sessions/2026-11-12/TX-ASC-20261112-023/shard-001_messages-0001-0018.md msg 0016 — "Artemis: Clean knockdown. Phill wins the tournament!"
+Kind: spar · Who: Phill (Bloodline pulse, [Sovereign of the Hunt]; all 2,048 threads), Caleb Thayne (both warded) · Watching: the tournament field, Valhal delegation, Saelira, Aven
+Location: Phill's facility training hall
+Outcome: Phill wins the tournament in a few seconds: one step off Caleb's checking hand that also places his foot outside Caleb's supporting leg, then elbow and shoulder control and a hip turn. Six adjustments, none wasted. The first, evenly matched version in CAP 117 (`-022` 0009–0012) is superseded by owner ruling.
+Tags: #tournament #final #caleb #bloodline #threads #retcon
+Source: `TX-ASC-20261112-022` 0003–0008 (opening, Bloodline pulse) and `TX-ASC-20261112-023` 0016 (retconned fight); owner ruling `-022` 0015 (callbacks 210–211).
+
+## FIGHT-ASC-0204 — Lantern District simulation: Umbra vs. a Valhal instructor (concealed objectives)
+Start: TX-ASC-20261112-029 canons/ASCENDANT/transcripts/sessions/2026-11-12/TX-ASC-20261112-029/shard-001_messages-0001-0010.md msg 0008 — "The training hall begins to change."
+End:   TX-ASC-20261112-032 canons/ASCENDANT/transcripts/sessions/2026-11-12/TX-ASC-20261112-032/shard-001_messages-0001-0004.md msg 0004 — "The simulated city dissolves."
+Kind: trial · Who: Umbra, a Valhal instructor (identities concealed from each other; abilities scaled to an agreed ceiling), plus a simulated assassin · Watching: Phill, Valdemar, Caleb, Artemis, Villy, Saelira, Aven, Jake, Valhal warriors
+Location: a simulated river city in Phill's facility training hall
+Outcome: Both objectives met. Umbra extracted the witness Elira Voss and the original order (CV-17-041) alive and unexposed, and took down the simulated assassin in under two seconds (alive, suicide capsule removed). The instructor disarmed the chapel device and delivered the original to the authenticated courier at the boundary, with 14 s left. In the debrief the participants evaluate their own choices; the Caleb-corrects-Umbra exchange was removed by owner ruling (`ALT-SYNC-20261112-116`).
+Tags: #umbra #valhal #simulation #objectives #assassin #negotiation
+Source: `TX-ASC-20261112-029` 0008 – `-032` 0004 (callbacks 215–216); owner additions `-029` 0009 (identity concealment) and `-030` 0003 (the assassin).
+
+## FIGHT-ASC-0205 — Caleb vs. Eirik: courier-depot retrieval (three cases, Steve)
+Start: TX-ASC-20261113-001 canons/ASCENDANT/transcripts/sessions/2026-11-13/TX-ASC-20261113-001/shard-001_messages-0001-0030.md msg 0028 — "The training hall shifted as Phill teleported both competitors"
+End:   TX-ASC-20261113-004 canons/ASCENDANT/transcripts/sessions/2026-11-13/TX-ASC-20261113-004/shard-001_messages-0001-0016.md msg 0014 — "Genuine objective extracted with 3 seconds remaining."
+Kind: trial · Who: Caleb Thayne (thief) vs. Eirik of Valhal (defender; modest physical advantage; abilities on) · Watching: Phill, Umbra, Valdemar, Villy, Jake, Artemis, Mira, Saelira, Aven, Valhal delegation
+Location: Phill's facility training hall (simulation)
+Outcome: Caleb wins with 3 s left: he takes the genuine cylinder from under Eirik's armour after watching him confirm it, tears free of a waist lift, and leaves jacket and boot behind. Eirik clipped Caleb with a decoy case (bonus objective, admitted), used [Emergency Route Lockdown] well, and went through a load-bearing wall. Debrief: Caleb wasted 15 minutes; Eirik revealed the real case; "why not just bear hug him for 20 seconds?"
+Tags: #caleb #eirik #valhal #simulation #objective #steve #trial
+Source: `TX-ASC-20261113-001` 0017 – `-005` 0012 (callbacks 218–221); CAP 119–120 overlap. Owner OOC `-004` 0003 (Steve hijacking; Caleb wasting time) corrected the second half.
+
+## FIGHT-ASC-0206 — Three-way vault extraction: Phill vs. Umbra vs. Valdemar
+Start: TX-ASC-20261113-006 canons/ASCENDANT/transcripts/sessions/2026-11-13/TX-ASC-20261113-006/shard-001_messages-0001-0012.md msg 0006 — "Deployment Point Alpha — 30:00"
+End:   TX-ASC-20261113-010 canons/ASCENDANT/transcripts/sessions/2026-11-13/TX-ASC-20261113-010/shard-001_messages-0001-0016.md msg 0008 — "Transcendent skills used: None"
+Kind: trial · Who: Phill (no Transcendent skills, by his own choice), Umbra, Valdemar (physical stats equalised; other skills on; automaton security) · Watching: Jake, Caleb, Villy, Eirik and the hall
+Location: a randomised high-tech facility in Phill's training hall
+Outcome: Phill wins. He took over the security network (`EXP-ASC-0181`), cut and repaired the vault, and was back at Alpha about 8½ minutes in. There he waited in a sealed, lit, foam-ringed bunker. Valdemar fought rerouted patrols, was foamed and nearly hit by a lift, and punched the empty vault until the end. Umbra was foamed, found the repaired vault and broke in through the ceiling. Phill pinned her with a shadow wave and tendrils, impaled her reaching hand with a shadow spike from the armour and slammed her into the wall; she yielded ("You beat me. Fairly"). He carried her across the line; 18 min 08 s elapsed (owner ruling).
+Tags: #phill #umbra #valdemar #vault #simulation #shadow-armour #no-transcendent #trial
+Source: `TX-ASC-20261113-005` 0015 – `-010` 0008 (callbacks 222–224).
+
+## FIGHT-ASC-0207 — Phill vs. a veteran Valhal instructor: colosseum duel (no tricks that trivialise it)
+Start: TX-ASC-20261114-001 canons/ASCENDANT/transcripts/sessions/2026-11-14/TX-ASC-20261114-001/shard-001_messages-0001-0042.md msg 0024 — "The training hall transformed around them."
+End:   TX-ASC-20261114-001 canons/ASCENDANT/transcripts/sessions/2026-11-14/TX-ASC-20261114-001/shard-001_messages-0001-0042.md msg 0038 — "VICTOR — PHILL"
+Kind: duel · Who: Phill (shadow armour, two of Umbra's knives, then two short swords; spiritual pressure) vs. the unnamed veteran Valhal instructor (axe; full strength) · Watching: Umbra, Jake, Caleb, Artemis, Mira, Villy, Saelira, Aven, Valdemar, the Valhal delegation
+Location: a simulated colosseum in Phill's facility training hall (death prevention on)
+Outcome: Phill wins with a sword under the ribs. Key exchanges: a vanished-and-resummoned knife to break a bind; shadow spikes against a knee; a teleport behind for a calf strike; [Fangs of Desolation] through the axe haft; [The Hunt Takes What Is Given] on the instructor's committed counter. Owner OOC before the fight (`-001` 0019) re-grounded power scaling: Phill is a fresh B-grade, far from Valdemar's level, and Valhal's warriors are not meek; the fight was replayed (0022).
+Tags: #phill #valhal #instructor #duel #shadow-armour #simulation
+Source: `TX-ASC-20261114-001` 0017–0038 (callback 226); owner OOC 0019, replay 0021–0022.
+
+## FIGHT-ASC-0208 — Phill vs. the same instructor: "can't be bothered" rounds (stored force, the arrow, the stolen axe)
+Start: TX-ASC-20261114-002 canons/ASCENDANT/transcripts/sessions/2026-11-14/TX-ASC-20261114-002/shard-001_messages-0001-0044.md msg 0005 — "*i put away my swords"
+End:   TX-ASC-20261114-002 canons/ASCENDANT/transcripts/sessions/2026-11-14/TX-ASC-20261114-002/shard-001_messages-0001-0044.md msg 0030 — "I liked you better when you were stabbing me."
+Kind: demonstration · Who: Phill vs. the veteran instructor · Watching: Umbra, Jake, Caleb, Artemis, Mira, Villy, Saelira, Aven, Valdemar, the Valhal delegation
+Location: the simulated colosseum
+Outcome: Phill wins every round without a real exchange. Round 1: he absorbs the full force of the first strike, phases through the second with the [Odyssey Suit], then taps the instructor's chest and releases the stored force. Round 2: one arrow layered through [The Hunt Has No Prescribed Form] (reinforcement, concealment, [Stride Through Cause and Connection], [The Hunt Takes What Is Returned]) turns the block into extra force. Round 3: he teleports the axe out of the instructor's hand twice. His answer to protecting an armoury: more Authority than Phill, present to contest it (owner OOC 0073: Authority is rare; Phill is an anomaly). The instructor wants a rematch against the bow.
+Tags: #phill #valhal #instructor #authority #archery #odyssey-suit #demonstration
+Source: `TX-ASC-20261114-001` 0047 – `-002` 0030 (callback 226).
+
+## FIGHT-ASC-0209 — Phill vs. Valdemar: "show me how hard is good" (B-grade output, no Authority, no teleporting, no Transcendences)
+Start: TX-ASC-20261114-003 canons/ASCENDANT/transcripts/sessions/2026-11-14/TX-ASC-20261114-003/shard-001_messages-0001-0026.md msg 0006 — "THERE'S THE LITTLE BASTARD WHO WALKED INTO MY HALL AND DEMANDED A FIGHT!"
+End:   TX-ASC-20261114-004 canons/ASCENDANT/transcripts/sessions/2026-11-14/TX-ASC-20261114-004/shard-001_messages-0001-0020.md msg 0002 — "Swing hard good. Apparently swing smart even fucking better."
+Kind: duel · Who: Phill (heavy shadow armour, greatsword, boosting skill, 2,048 threads) vs. Valdemar (restricted to B-grade output, golden aura) · Watching: Umbra, Jake, Caleb, Artemis, Mira, Villy, Saelira, Aven, Valdemar, the Valhal delegation
+Location: the simulated colosseum
+Outcome: Phill wins on a fatal simulated injury. He advances into the axe, swaps grips to slam the hilt into Valdemar's jaw and cuts the axe arm; drops the greatsword to seize the haft; phases the limbs Valdemar is levering; and lands a reinforced roundhouse. He crushes Valdemar between two shadow walls with a thunderclap pressure wave, then threads a shadow haft through the broken axe head and hurls it back into his upper chest. Owner OOC: re-ground to his earlier armour fights and current stats (0093); **Valdemar is human, famously so** (0101); check lore for Valdemar's aura and response to damage (0109). Valdemar: "He fought, adapted, got inside my guard, exploited my mistakes."
+Tags: #phill #valdemar #duel #shadow-armour #threads #valhal
+Source: `TX-ASC-20261114-003` 0005 – `-004` 0004 (callback 227).
+
+## FIGHT-ASC-0210 — Assassination: Phill vs. Runa's defence of civilians (Kjell and Siv as secret allies)
+Start: TX-ASC-20261114-004 canons/ASCENDANT/transcripts/sessions/2026-11-14/TX-ASC-20261114-004/shard-001_messages-0001-0020.md msg 0014 — "Space folds."
+End:   TX-ASC-20261114-005 canons/ASCENDANT/transcripts/sessions/2026-11-14/TX-ASC-20261114-005/shard-001_messages-0001-0010.md msg 0010 — "Which, I suspect, is rather the point."
+Kind: trial · Who: Phill (assassin; all normal abilities and equipment, no Transcendences or teleportation) vs. Runa (Valhal defensive instructor; full skill set; designed the defence), with Kjell and Siv, chosen privately · Watching: Umbra, Jake, Caleb, Artemis, Mira, Villy, Saelira, Aven, Valdemar, the Valhal delegation
+Location: a defensive valley-and-underground site Runa designed in the training hall simulation
+Outcome: Phill kills three people under Runa's protection, Runa included, in about 75 seconds. He never sees the preparation (a shadow wall). Marked arrows ([Archery of the Unwritten Hunt], [The Hunt Has No Prescribed Form] carrying [Unseen Hunter Beyond Notice] and [Mark of the Relentless Hunter]) find every target. Desolation-laden volleys strip the defences while he moves in, phasing through rock. He floods the chamber with [Dominion of the Horizonless Hunt] and soul pressure, passes straight through Runa and fires an imbued knife at the fleeing civilian. Debrief: the arrows and the infiltration were one attack, not two phases.
+Tags: #phill #runa #kjell #siv #valhal #assassination #archery #simulation #trial
+Source: `TX-ASC-20261114-004` 0007 – `-006` 0008 (callback 228).
+
+## FIGHT-ASC-0211 — Defence: Phill, Umbra and Jake protect six civilians vs. Runa, Siv and Kjell (cards, Blackjack and "Goodbye, Kjell")
+Start: TX-ASC-20261114-007 canons/ASCENDANT/transcripts/sessions/2026-11-14/TX-ASC-20261114-007/shard-001_messages-0001-0014.md msg 0010 — "Phill activates the countdown."
+End:   TX-ASC-20261114-011 canons/ASCENDANT/transcripts/sessions/2026-11-14/TX-ASC-20261114-011/shard-001_messages-0001-0016.md msg 0016 — "Defenders victorious"
+Kind: trial · Who: Defenders: Phill (commander; never leaves the card table; garrison of shadow soldiers and ten clones each of Phill, Jake and Umbra under manual thread control), Umbra (designed the fortress; roaming security), Jake (hunter-interceptor) · Attackers: Runa, Siv, Kjell · Watching: Umbra, Jake, Caleb, Artemis, Mira, Villy, Saelira, Aven, Valdemar, the Valhal delegation
+Location: a mountain fortress Umbra designed in the training hall simulation
+Outcome: Defenders win: 6/6 civilians evacuated with 3:12 left, no breaches. Jake kills Runa after Umbra overloads the attackers' communication network: she pumps mana into the link, then severs it behind the mana so it detonates at the nodes. Umbra stabs Siv. She seals Kjell in an Assassin Trap and pushes it off a ledge ("Goodbye, Kjell"); he frees himself with the release phrase but never reaches the civilians. Phill shares [Unseen Hunter Beyond Notice], [Desolation of the Supporting Link], [Fangs of Desolation] and his connection view with Jake and Umbra as "tactical assets" through Covenants. He loses a card round on purpose and deals the old man a run of terrible Blackjack hands. Owner OOC: the arrows shouldn't have been visible (0188).
+Tags: #phill #umbra #jake #runa #siv #kjell #valhal #defence #covenant #assassin-trap #simulation #trial
+Source: `TX-ASC-20261114-006` 0011 – `-011` 0016 (callbacks 229–230).
+
+## FIGHT-ASC-0212 — Runa vs. one shadow clone of Umbra ("training wheels off")
+Start: TX-ASC-20261114-012 canons/ASCENDANT/transcripts/sessions/2026-11-14/TX-ASC-20261114-012/shard-001_messages-0001-0018.md msg 0018 — "Runa nods once."
+End:   TX-ASC-20261114-013 canons/ASCENDANT/transcripts/sessions/2026-11-14/TX-ASC-20261114-013/shard-001_messages-0001-0016.md msg 0004 — "Caleb, I have just been beaten by ONE."
+Kind: spar · Who: Runa vs. Phill's shadow construct of Umbra (his combat model; thread-driven; not her authority or independent skills) · Watching: Umbra, Jake, Caleb, Artemis, Mira, Villy, Saelira, Aven, Valdemar, the Valhal delegation
+Location: the training mats in Phill's facility
+Outcome: The clone beats Runa once its tactical restraints are lifted. Phill reveals the fortress held ten clones each of himself, Jake and Umbra. Real Umbra: a flattering imitation, but missing her personality. Phill: "if I'm in charge of someone's safety, you're not getting fucking close."
+Tags: #runa #umbra #shadow-clone #threads #spar
+Source: `TX-ASC-20261114-012` 0015 – `-013` 0004 (callback 230).
+
+## FIGHT-ASC-0213 — Phill vs. Jake: knives vs. katars, both under the cartoon violence filter
+Start: TX-ASC-20261114-015 canons/ASCENDANT/transcripts/sessions/2026-11-14/TX-ASC-20261114-015/shard-001_messages-0001-0022.md msg 0012 — "The filter settled over Phill and Jake."
+End:   TX-ASC-20261114-015 canons/ASCENDANT/transcripts/sessions/2026-11-14/TX-ASC-20261114-015/shard-001_messages-0001-0022.md msg 0022 — "You fucking stamped me."
+Kind: spar · Who: Phill (two of Umbra's knives, his favourites) vs. Jake (katars); both see the filtered version · Watching: Umbra, Caleb, Artemis, Mira, Villy, Saelira, Aven
+Location: the chess lounge in the training hall
+Outcome: Phill wins with a knife that becomes a rubber "OUT!" stamp. Steps: a thrown knife to Jake's foot (it shows as a foam dart); a shadow returns the knife to his hand; a headbutt and a heel kick; an archery-imbued knife into the other thigh; a kick to the injured ankle (Jake "slips on a banana"); a shadow flings the knife into his bicep while Phill lunges. Jake: "the most humiliating technically excellent knife fight I've ever had."
+Tags: #phill #jake #spar #filter #knives #katars
+Source: `TX-ASC-20261114-015` 0009 – `-016` 0002 (callback 231).
+
+## FIGHT-ASC-0214 — The chess siege: the defenders vs. the Valhal army under Runa and Valdemar
+Start: TX-ASC-20261115-001 canons/ASCENDANT/transcripts/sessions/2026-11-15/TX-ASC-20261115-001/shard-001_messages-0001-0035.md msg 0012 — "The countdown reaches zero across the assembled Valhal ranks."
+End:   TX-ASC-20261115-002 canons/ASCENDANT/transcripts/sessions/2026-11-15/TX-ASC-20261115-002/shard-001_messages-0001-0033.md msg 0026 — "39. d7# — Checkmate."
+Kind: exercise (siege) · Who: Caleb (commander), Jake, Artemis, Phill's twelve shadow archers vs. Valhal (Runa commanding, Valdemar, Kjell, hundreds of warriors); at the board, Phill (White) vs. Umbra · Watching: Mira (referee), Villy, Saelira, Aven, Aeon, Maja, Adam
+Location: Phill's defensive facility around the chess lounge
+Outcome: **The defenders win when the game ends: 39. d7#**, a Najdorf Sicilian in which Steve, the d-pawn, mates. Mira: "Thirty-nine moves, no illegal moves." None of the defenders is eliminated. Caleb trades the outer ring for time while Runa restricts the retreat routes. Jake is recalled and extracted in an emergency. The archers (EXP-ASC-0196) control the corridors. One teleporting arrow strikes Valdemar's head and a second his knee (EXP-ASC-0197). An officer barrage removes Runa and Kjell. Jake (bishop) takes Umbra's king's bodyguard; Caleb (bishop) falls to Umbra's queen. **Export loss:** `-002` 0010–0012 (moves 30–32, the marks, the barrage) are missing; the owner's FEN before move 32 and later dialogue give the outcome. Afterwards the facility is dissolved except the chess lounge and training hall.
+Related: EXP-ASC-0195, EXP-ASC-0196, EXP-ASC-0197
+Tags: #chess-siege #valhal #runa #valdemar #caleb #jake #artemis #umbra #chess #exercise
+Source: callbacks 237–239.
+
+## FIGHT-ASC-0215 — Valdemar vs. the ankle goblin (one untouchable shin-kicking shadow)
+Start: TX-ASC-20261115-003 canons/ASCENDANT/transcripts/sessions/2026-11-15/TX-ASC-20261115-003/shard-001_messages-0001-0052.md msg 0033 — "The shadow kicks him squarely in the shin."
+End:   TX-ASC-20261115-003 canons/ASCENDANT/transcripts/sessions/2026-11-15/TX-ASC-20261115-003/shard-001_messages-0001-0052.md msg 0043 — "It blew me a fucking kiss."
+Kind: prank · Who: Phill's severed shadow warrior vs. Valdemar · Watching: everyone in the chess lounge
+Location: the training hall
+Outcome: Valdemar can't touch it (EXP-ASC-0198); it kicks his shin until he comes to the lounge. Phill: "Noone's home, come back tomorrow." The shadow flips Valdemar off. Phill makes him say please ("NOW CALL OFF YOUR FUCKING ANKLE GOBLIN!"). It blows him a kiss and vanishes. Valdemar asks for twelve.
+Related: EXP-ASC-0198, FIGHT-ASC-0216
+Tags: #valdemar #shadows #severance #prank #comedy
+Source: callback 239.
+
+## FIGHT-ASC-0216 — Valdemar vs. twelve untouchable shadows, then varied styles and Shadow Valdemar
+Start: TX-ASC-20261115-003 canons/ASCENDANT/transcripts/sessions/2026-11-15/TX-ASC-20261115-003/shard-001_messages-0001-0052.md msg 0047 — "NOW THAT'S A FUCKING INVITATION!"
+End:   TX-ASC-20261115-004 canons/ASCENDANT/transcripts/sessions/2026-11-15/TX-ASC-20261115-004/shard-001_messages-0001-0045.md msg 0040 — "Shadow Valdemar catches its original with a perfectly timed sweep."
+Kind: training · Status: ongoing at the endpoint · Who: twelve severed shadows (Phill, practising through them) vs. Valdemar · Watching: Umbra, Jake, Artemis, Caleb, Mira, Villy, Saelira, Aven
+Location: the training hall
+Outcome: Perfect coordination: "one fighter using twelve bodies" puts Valdemar flat on his back. He adapts with a lower, compact stance ("You're trying to control where I can move"). Phill reads while practising the movements through the shadows, and the adapted models improve with Valdemar. Valdemar asks for twenty-four; Phill varies the styles instead (Jake, Umbra, Artemis, Valdemar, Phill, shadow-armour, assassin shadow-armour, variations, Caleb). **Shadow Valdemar** speaks from Phill's model ("FUCK OFF, VILLY!"). No result yet; the fight continues in the background.
+Related: EXP-ASC-0198, EXP-ASC-0199, FIGHT-ASC-0215
+Tags: #valdemar #shadows #severance #training #models #ongoing
+Source: callbacks 239–240.
+

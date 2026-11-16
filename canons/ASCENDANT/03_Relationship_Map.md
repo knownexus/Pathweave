@@ -2,6 +2,11 @@
 
 # Relationship Map
 
+## Current Phill ↔ Umbra — ALT-CANON-20261115-139 owner-promoted continuation
+
+Still **fiancés, not married**, mutually in love and independent. During a privacy-bounded shadow-model exercise, Phill privately explains his fear of sudden relationship loss; he shows real Umbra memories of the earlier former partner's abrupt choice after one ~30-minute talk, despite years of love, friendship, conversation and planned marriage. Umbra learns he once nearly yielded to Arthur after that separation; his present fear is what another loss might do to self, worth and Path, **not** a present intention to surrender. Phill describes using `[Precognative Analysis]` to see whether they remain together in 10/100/1,000 years; he has **not used it** and Umbra **has not consented**. Umbra remains her own agent and wants careful discussion, not automatic agreement. They later comfort one another and playfully joke about the private squeak, fictitious Fiancée Complaints Department and dividing nonexistent assassination and paperwork; no job or marriage-level obligation emerges. Private memory content, the squeak and raw model interface material do **not** spread to bystanders. See `reference/2026-11-15_Shadow_Model_Trust_And_Fiancee_Promotion.md` (nonverbatim owner-authorized event; `GAP-NONCANON-20261115-001`).
+
+
 **Purpose:** A reference document tracking the status and history of every major relationship in the archive — romantic, platonic, rivalrous, or otherwise significant — for a long-running ChatGPT roleplay between "Phill" (the Hunter, played by the user) and "Mira" (voicing Mira and the wider cast) in the Primal Hunter/Zogarth LitRPG setting. Compiled from `character_registry.md`, `thread_ledger.md`, and direct chapter text.
 
 **Last chapter covered: Chapter 72 ("The High Elf Konami Code"), the final chapter of the currently-captured archive (new-canon part-2 segment nc2_004). Chapters 1–44 come from the original 144-segment archive; Chapters 45–67 come from a subsequent extension sourced from new-canon segments nc_001–nc_029, extracted into `thread_ledger.md` and `timeline_ledger.md`'s "NEW CANON EXTRACTION" sections; Chapters 68–72 come from new-canon part-2 segments nc2_001–nc2_004 ("NEW CANON PART 2 EXTRACTION" sections). The second export ends abruptly after turn 89 (turn 90 was never captured), so Chapter 72's ending is the edge of the record, not an in-world stopping point.**
@@ -132,13 +137,13 @@ There is no romantic dimension to this relationship; it remains consistently and
 
 ---
 
-## Phill & Vilastramoz "Villy" / Phill & Billy
+## Phill & Vilastromoz "Villy" / Phill & Billy
 
 **Status as of Ch. 44: Villy — a real, mutually respectful rivalry-turned-friendship between near-equals. Billy — a close, easy friendship with a distinct independent person.**
 
-**Villy** (the true Malefic Viper, Jake's Primordial patron) is invited to Phill's home by Artemis (Ch. 9a) and is immediately charmed by Leonard. Phill and Villy fight an extended, genuinely dangerous spar (Ch. 10a–10b) under elaborate side-wagers; Phill wins via a last-second reversal after severing Villy's C-grade incarnation's live connection to the true Vilastramoz — an unprecedented act that neither side fully anticipated the consequences of. The fight ends in real mutual respect ("Good fight, Phill... you hunted me"), and the two agree to an unrestricted rematch that is never actually scheduled on-page. Villy later crafts Phill a Path-item hat with a sealed Desolation charge, explicitly relinquishing his own maker authority over its future — a significant trust gesture. By Ch. 44, Villy is summoned as an independent witness during the Aeon Clok negotiation and gives Phill genuinely useful, unbiased testimony; he also states he would bless Phill himself if asked directly but refuses to turn the moment into a competitive "auction between Primordials" with Aeon.
+**Villy** (the true Malefic Viper, Jake's Primordial patron) is invited to Phill's home by Artemis (Ch. 9a) and is immediately charmed by Leonard. Phill and Villy fight an extended, genuinely dangerous spar (Ch. 10a–10b) under elaborate side-wagers; Phill wins via a last-second reversal after severing Villy's C-grade incarnation's live connection to the true Vilastromoz — an unprecedented act that neither side fully anticipated the consequences of. The fight ends in real mutual respect ("Good fight, Phill... you hunted me"), and the two agree to an unrestricted rematch that is never actually scheduled on-page. Villy later crafts Phill a Path-item hat with a sealed Desolation charge, explicitly relinquishing his own maker authority over its future — a significant trust gesture. By Ch. 44, Villy is summoned as an independent witness during the Aeon Clok negotiation and gives Phill genuinely useful, unbiased testimony; he also states he would bless Phill himself if asked directly but refuses to turn the moment into a competitive "auction between Primordials" with Aeon.
 
-**Billy** is the severed C-grade incarnation of Villy that fought Phill throughout the Ch. 10 duel — permanently cut off from the true Vilastramoz's live connection by Phill's Desolation, and nicknamed "Billy" by Phill afterward (a name that sticks permanently, adopted by the whole party). Billy is not a copy of Villy; he diverges in perspective and values almost immediately (keeps his human eyes as a deliberate marker of his own post-severance identity, chooses snake over fox in the Coalition, "there are enough foxes"). Phill treats him as a full equal from the moment of the party's first formal invitation, and Billy becomes one of the party's most consistently dry, useful voices — including, notably, delivering one of the sharpest and coldest objections in the entire Aeon Clok peer review (Ch. 44a): the flat observation that in any real conflict between a Primordial and Phill, "you are decorative."
+**Billy** is the severed C-grade incarnation of Villy that fought Phill throughout the Ch. 10 duel — permanently cut off from the true Vilastromoz's live connection by Phill's Desolation, and nicknamed "Billy" by Phill afterward (a name that sticks permanently, adopted by the whole party). Billy is not a copy of Villy; he diverges in perspective and values almost immediately (keeps his human eyes as a deliberate marker of his own post-severance identity, chooses snake over fox in the Coalition, "there are enough foxes"). Phill treats him as a full equal from the moment of the party's first formal invitation, and Billy becomes one of the party's most consistently dry, useful voices — including, notably, delivering one of the sharpest and coldest objections in the entire Aeon Clok peer review (Ch. 44a): the flat observation that in any real conflict between a Primordial and Phill, "you are decorative."
 
 The reconnection question between Villy and Billy (informational tether vs. restored incarnation-anchor vs. full reintegration) is explicitly deferred by both parties early on (Ch. 10b) and **never resolved on-page** — a genuinely open thread through the end of the archive.
 
@@ -237,7 +242,7 @@ scenes together (the green-hair color-changing gag, her joy at seeing herself ta
 
 Introduced as already dating from Ch. 7 onward. The relationship experiences one significant source of quiet tension — Artemis's discomfort watching her own Colosseum-image fall for Phill (a situation she recognizes as mirroring her own history of having fallen for Jake) — but this never destabilizes the actual Jake/Artemis relationship on-page. A recurring, unexplained low-bandwidth emotional "connection" between Jake and Artemis surfaces in the later chapters (his bond "trembles" in response to her reactions even when she's off-page) — flagged repeatedly in the source material as a minor open thread whose mechanism is never explained. The new-canon chapters add a franker, more overtly-acknowledged layer of attraction: Artemis becomes visibly and audibly aroused watching Jake spar with Phill (Ch. 52a), which Phill deliberately (and successfully) weaponizes as a tactical distraction against both of them; the relationship absorbs the teasing with good humor rather than embarrassment. Artemis is also warmly, immediately supportive of Phill and Art's new relationship once it's disclosed (Ch. 58). **Ch. 68–72:** "You're my girlfriend." / "Correct." / "There should be benefits." / "There are." / "Historical revisionism isn't one of them" (Ch. 68). She fondly recalls the Flutter/Fluttermis races and archery ("We were good." / "Yeah."). She gives Jake a sharp, loving diagnosis of his complacency: he had let "I have something worth coming home to" blur into "maybe I don't need to be quite as dangerous anymore" (Ch. 69). Jake privately accepts Phill's ear-study "instructional breakdown" for her ("Artemis is absolutely going to claim this is academically relevant. And I am absolutely going to let her") (Ch. 72). It has not been sent yet.
 
-## Jake & Villy (the true Vilastramoz)
+## Jake & Villy (the true Vilastromoz)
 
 **Status as of Ch. 44: a Chosen/Patron bond of unusual depth — explicitly described as "unique," not a normal patron relationship.**
 
@@ -1060,3 +1065,85 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 - **Filo knowledge** (SYNC106 repair): Jake, Caleb, Umbra, Villy, Viridia and Eve. Keep the list short.
 - **Phill ↔ Blue:** the only person Phill would consider for his Profession Legacy if she asked. She does not know.
 - **Phill ↔ Rick:** acquaintance via Jake (`TX-ASC-20261012-001` 0112–0118).
+
+## Currentization — ALT-SYNC-20261111-108 (sources `TX-ASC-20261111-001` (CAP 000116) and `TX-ASC-20261111-002`–`-004`, callback 191)
+- **Phill & Villy:** a deepened private trust. Villy chose Phill to hear about his wife and child, as Villy rather than the Malefic Viper. Phill listens without trying to fix it, says he'd have got on with Aven, and names the playful Villy he sees with him and Jake ("I think I needed to hear it"). Villy hopes Phill and Umbra have their own version of what he had with Saelira (neither becoming smaller for the other; many ordinary days). Villy, after seeing the bucket memory: "And yes, I like Mira."
+- **Phill & Mira, origin (Phill's memory, owner-directed `TX-ASC-20261111-004` 0001):** they lived together in her house for **six years** before Phill realised they were dating. After a hunt, Mira shoved him outside, threw a bucket of water over him and fed him dinner. Then she asked "When are you moving into my room?", explained that they'd been dating for years, and he moved in the next day. Phill: she makes him feel like an idiot and loved at the same time.
+
+## Currentization — ALT-SYNC-20261111-109 (sources `TX-ASC-20261111-005`–`-009` ("Branch · The talk"), callbacks 192–194)
+- **Phill & Villy:** "my friend". Phill offered, and found, a way for Villy to see his family again, and risked his own mind to measure the safe route. Villy held the trigger that saved him ("I happen to like you"). Villy chose Phill to stand beside him when he told them. They have agreed a no-abilities cooking contest and a hunt-and-cook outing with Jake. "Ping me, I'll make time" goes both ways.
+- **Villy, Saelira & Aven:** reunited, for now, in Phill's soul space: tears, embraces, teasing ("I fucking missed this"). Saelira loves him and holds him to account ("don't make promises about what you can prevent"). **Both have chosen to come**, subject to the free choice at the moment itself.
+- **Phill & Saelira / Aven:** newly met. Saelira is warmly wary ("you fascinatingly irresponsible young man"); Aven is delighted with Phill, who will help them make things. Saelira wants to meet Mira.
+- **Phill & Mira (memories, owner-directed):** the burrower incident, the journals and the two flowcharts show their pattern: he "helps" without asking, she corrects him and still loves him; she keeps the better system while insisting he ask first. Mira and Viridia may be asked to design a "flowchart" for Villy.
+
+## Currentization — ALT-SYNC-20261111-110 (sources `TX-ASC-20261111-010`–`-029` ("Branch · The talk", 225 msgs), callbacks 195–197)
+- **Villy, Saelira & Aven:** a family again, all alive, re-learning each other. Saelira: "I'm going to need to know you again"; Villy promises not to cage them. They live in Phill's second guest suite for now and plan a home together.
+- **Phill & Villy:** Villy: "Thank you, my friend… I won't forget this." Phill restored his family without cost to him, and Villy entrusted Phill with knowing how they died. They have their fox wrestling (Phill wins), the coming cooking contest, and "for FOX sake".
+- **Phill & Aven:** **Uncle Phill** ("Absolutely"). She made him a wooden fox; he taught her pancakes; he will teach her fox transformation and help make her serpent talk (teaching, not doing).
+- **Phill & Saelira:** colleagues and friends. She is an independent researcher whom Phill funds; they will disagree vigorously; she wants friendship "more than gratitude".
+- **Eve & the family:** warm first meeting; Eve hopes for long conversations with Aven and Saelira.
+- **Aven & Jake (pending):** she'd call him "Uncle Jake" (his choice) and wants to challenge him to a fox-versus-butterfly contest; a fox hat is to be asked about nicely.
+
+## Currentization — ALT-SYNC-20261111-112 (source `TX-ASC-20261111-031`, callback 199)
+- **Jake & Aven:** **Uncle Jake** (adopted by Aven; Jake: "pretty great"). Not yet met; he plans harmless inventions and basic alchemy.
+- **Jake & Villy:** Jake knew only that Villy had lost a family; he was moved to hear Villy is happy, and is giving him space ("I'm glad you were there when he finally decided to talk").
+
+## Currentization — (ALT-SYNC-20261112-113; sources `TX-ASC-20261112-001`–`-020` ("They're back", 390 msgs), callbacks 200–208)
+- **Phill ↔ Umbra:** she proposed back on her knees ("Always and forever, yes"); he keeps proposing until she arranges the wedding, planned together. Gift: the umbral lotus that plays their waltz. A **formal wager** stands between Phill and the Court under her (deadline the wedding): playful, competitive, affectionate. She knows Villy's family is in the facility and keeps it to herself.
+- **Phill ↔ Artemis:** told of the engagement (three proposals); she congratulated them and asked for honesty about practical changes. She is the wager's adjudicator. She does **not** know about Saelira and Aven.
+- **Phill ↔ Jake:** "we're not dating right?" — "No, you fucking idiot… You're my brother." Phill coached him to fight to win rather than to not lose; Jake agreed it was "a pretty fucking important difference".
+- **Phill ↔ Valdemar:** student publicly challenges teacher at Valhal's gates; Valdemar delighted ("PHILL, YOU MAD BASTARD!"). Phill counts the Colosseum win as the first time he put Valdemar on his arse; Valdemar: "This time, you're getting me." Valdemar wants Phill's release-and-entry explained after the tournament.
+- **Caleb ↔ Valdemar:** Caleb beat Valdemar in SF1 (no skills), by fighting "like you deal with my bullshit". Valdemar roared with laughter; Jake hails "Caleb Thayne, Lord of Valhal".
+- **Villy ↔ Umbra:** she threw him in QF3; Villy: "Very nicely done." Aven: "Papa! You fell over!"
+- **Villy ↔ Phill:** invited by doorbell; thanked Phill for keeping the circle small (Jake, Umbra, Eve).
+
+## Currentization — (ALT-SYNC-20261112-115; sources `TX-ASC-20261112-022` (CAP 000117) and `-023`–`-032` ("Resume Pathweave Roleplay", 138 msgs), callbacks 210–216)
+- **Phill ↔ Caleb:** Phill beat him in seconds and they ended as brothers ("Amazing fight, brother"); Caleb is keen to learn, but as an independent expert, not a deferential student (owner re-ground). "It's a Thayne family trait."
+- **Phill ↔ Aven:** **teacher and apprentice** ("my little apprentice"; "our workshop"). She has his courier-snake design journal and parts.
+- **Phill ↔ Villy:** a private, emotional talk about the Legacy; "We fell in love" (on their partners). Phill told Villy he sometimes answers Aven badly; Villy accepted it ("I'll work on that").
+- **Mira ↔ Saelira:** instant friends and co-conspirators over charts and decision trees; Mira knows Saelira and Aven as Villy's family, not how they returned.
+- **Umbra ↔ the Valhal instructor:** mutual respect after the Lantern District ("Well fought." "Likewise.").
+- **Valdemar ↔ Caleb:** Valdemar says he taught in SF1 but did not throw the fight: "You took the opening and earned the throw!"
+
+## Owner ruling — Phill ↔ Umbra, her nature (ALT-SYNC-20261112-116; owner corrections in chat, 2026-11-12)
+- Phill knows Umbra is an assassin, infiltrator, thief and saboteur who has done "evil" things, and that she might sacrifice innocents for a mission. **He accepts and loves her knowing this; that knowing acceptance is a core part of their relationship.** Don't sanitise her into a hero to make the relationship comfortable. **Clarification (`ALT-SYNC-20261112-117`):** she is **not callous or needlessly cruel, and she values life**. **If she can save people and still complete her mission, she likely will.** But she is not the type to go around doing "good deeds", unless her relationship with Phill influences or changes that. Any drift towards doing good for its own sake should come through her relationship with Phill, not be assumed.
+- **Caleb ↔ Umbra:** Caleb does not outrank or out-experience her in operations. He may disagree with her, but he doesn't correct her.
+
+## Currentization — (ALT-SYNC-20261113-120; sources `TX-ASC-20261112-033`–`-035` (CAP 000118–000120) and `TX-ASC-20261113-001`–`-010` ("Pathweave scene verification", 164 msgs), callbacks 217–224)
+- **Phill ↔ Umbra:** "my little moon" / "my Troublebug". She'd marry him with "two chairs and a book" and refuses the Court room as a dowry ("I want the man who comes home with me"). In the vault match he hunted her, wounded her and accepted her yield; she enjoyed being outmatched and wants the reversed challenge. "Hunt me back."
+- **Phill ↔ Valdemar:** Phill showed Valdemar's own grin. Valdemar was foamed, nearly hit by a lift and made to punch an empty vault, and took it with delight ("Fair fucking play").
+- **Caleb ↔ Eirik:** mutual respect; Eirik wants a rematch ("Next time I'm hugging you").
+- **Phill ↔ Eirik:** Phill teaches bluntly ("I'm here to teach, not to make people feel better").
+
+## Currentization — (ALT-SYNC-20261114-127; sources `TX-ASC-20261113-012` (CAP 000121) and `TX-ASC-20261114-001`–`-025` ("Automaton Targets Valdemar", 522 msgs), callbacks 226–236)
+- **Valdemar ↔ Bertram:** Valdemar keeps the automaton that shot him, named Bertram by Phill. It retains its targeting solution on him.
+- **Phill ↔ Valdemar:** they had a real fight (B-grade output, no Authority, no Transcendences) and Phill won it. Warrior's grip; "Swing hard good. Apparently swing smart even fucking better." Valdemar has found no Chosen yet and leads the siege attack.
+- **Phill ↔ Valhal instructors:** the veteran (unnamed, he) wants drinks and a rematch against the bow. **Runa** (defensive instructor) respects him ("I believe you") after losing the assassination and defence exercises; **Kjell** ("I hate assassins") and **Siv** are her picks.
+- **Phill ↔ Umbra:** "my queen"; she "stabbed", "pushed" and "caught" for him. "As long as we want until we're married… then I'm cuddling my wife." She is not on the Covenant network *(the siege command network; she holds her own communication Covenant with Phill, owner `ALT-SYNC-20261116-140`)* but is on the room's exception list.
+- **Phill ↔ Villy's family:** Phill playfully offers to be Aven's "responsible male adult". Aven gets official credit for the question that helped Villy break in. Villy calls the problem "genuinely enjoyable".
+- **Phill ↔ Aeon:** Phill told Aeon of his engagement and that Villy's wife and daughter are alive (Villy to explain). Aeon congratulated Umbra; they have known each other for eras.
+- **Phill ↔ Caleb's family:** Phill met **Maja** (video, then in person) and **Adam**, a young man of about 15–16. Caleb had withheld his name, age and gender. "Son of Judge Thayne. Who is the bad influence?"
+- **Jake ↔ Phill:** they trade bad-influence charges; Phill made Jake flowcharts.
+
+## Currentization — (ALT-SYNC-20261115-138; sources `TX-ASC-20261115-001`–`-005` ("Pathweave Status Update" 03:33Z, 194 msgs) and `-006` (03:38Z follow-up, 2 msgs), callbacks 237–241)
+- **Phill ↔ Umbra:** he beat her at chess in the siege (39. d7#); she wants a rematch and his "undivided attention occasionally". He gave her a copy of *Skulduggery Pleasant* to read together. **She doesn't know Lord Vile inspired his shadow armour**, and he won't spoil it. Phill's original model of her (Shadow Umbra) says "I love him"; she says it is "rather close". The two differ on whether her ordinary moments represent her as much as the Mistress of Shadows, and Phill: "Because she isn't" less. On the engagement she is "**extraordinarily happy**… And… I still am."
+- **Phill ↔ Caleb:** Caleb commanded the defence; Phill's archers obeyed him to the letter but also removed Runa and Kjell unasked. Caleb: "I wasn't necessarily asking him to solve every problem personally!" He wants warning next time "so I can get a better view."
+- **Phill ↔ Valdemar:** a head shot and an arrow to the knee in the siege. Then the ankle goblin ("PLEASE, PHILL, REMOVE YOUR INSUFFERABLE LITTLE SHIT BEFORE I DECIDE TO ADOPT IT!"). Then he trains against twelve untouchable shadows and his own Shadow Valdemar, delighted to be a training dummy.
+- **Phill ↔ Villy:** Villy insisted on meeting Phill's unimproved model of him ("if he turns out to be a complete idiot, I'm blaming the researcher").
+- **Aven ↔ Phill's models:** she tested Shadow Villy ("Father would want to know why Mother said no first") and likes "having two Fathers". **Saelira's rule:** the models share nothing private about others without agreement.
+- **Mira:** referee; rang the bell once, for Phill's "excessive smugness".
+
+## Currentization — (ALT-SYNC-20261116-140; sources `TX-ASC-20261115-021`–`-030` ("Pathweave status" 23:58Z, 235 msgs), `TX-ASC-20261116-001`–`-003` (promoted sandbox and owner repair), callbacks 242–246)
+- **Phill ↔ Art:** told of the engagement privately at the duck-pond gazebo, last of his partners by design ("so I could get this right"). "Love, I didn't come here planning to leave you." Told last stung a little.
+  - **Defaults, not priorities:** Umbra is home most nights and the domestic default. Plans continue, and the spontaneous visits and "hugs" are kept.
+  - **Joint projects:** an archery range (she helps design), a hugging room, a duck pond; she is Director of Ducks.
+  - **Next:** she wants to talk to Umbra about it (not yet). She has seen the library and Legacies; they play strangers at the Academy.
+- **Phill ↔ Umbra:**
+  - **The sandbox (callback 242):** the arbiter; his old breakup shared through a one-way interface. She separates knowing from compelling on [Precognative Analysis], and has not consented. "Mine. My little moon." / "And yours because I choose to be." The fiancée-only squeak; the Fiancée Complaints Department.
+  - **Wedding ideas:** a shadow handfasting ("a private harmony"), time alone before the ceremony, vows that sound like them, and Mira's happy tears.
+  - **Art:** Umbra let Phill tell Art alone first.
+- **Umbra and Jake ↔ Phill:** communication Covenants (owner).
+- **Aven ↔ Phill:** "Uncle Phill"; his bracelet-holder; she makes his top hat; author of the Snake Greeting proposal. **Villy ↔ Aven:** mlem, a hat fitting, "Papa Vilas"; he declines the "heir apparent" joke.
+- **Caleb ↔ Shadow Caleb:** "I see this is going to be educational." Maja and Adam like that it smiles.
+- **Phill (Jake) ↔ Vale:** a workbench prank and a field report. Vale: "You are welcome in my workshop, Jake… Next time, just tell me you have an idea." **Nessa ↔ Vale:** a standing invitation to bring equipment problems.
+- **Phill (Jake) ↔ Darin:** a friendly new acquaintance.

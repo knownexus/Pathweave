@@ -1,5 +1,11 @@
 # Caleb Thayne — Current Character Mirror (ASCENDANT)
 
+## Settled portrait — read first (`ALT-SYNC-20261114-134`)
+- **Who:** Caleb Thayne, Judge of the Court of Shadows (Eli at the Academy); married to Maja, father of Adam (about 15–16). Vex ⚖️.
+- **Voice:** see `../00_VOICE_BLOCKS.md` → "VOICE: Caleb" (canonical; don't restate it here). Key locks: Phill's equal (more open and joking with him now); **defers to Umbra in public or official settings** (his boss and patron), casual in private; addresses Phill directly.
+- **Now:** see `00_CURRENT_STATE.md` for the live scene.
+- Everything below is dated history; where it conflicts with this portrait or the voice block, those win.
+
 **System profile (levels, stats, titles, skills, equipment):** `../system_profiles/Caleb_Thayne_System_Profile.md` (`ALT-SYNC-20261101-070`).
 
 **Authority:** fast-reference mirror only. Higher-authority ASCENDANT canon wins.
@@ -94,3 +100,29 @@ Apply the current Character Bible and Relationship Map identity/relationship loc
 
 ## 10 November (continued) — ALT-SYNC-20261110-107 (sources `TX-ASC-20261110-007`–`-011`, callbacks 188–190)
 - **SYNC105/106 repair:** Jake plans to try the 1-in-250 beep cube on him. He is one of the few who know about Filo.
+
+## 12 November — (ALT-SYNC-20261112-113; sources `TX-ASC-20261112-001`–`-020` ("They're back", 390 msgs), callbacks 200–208)
+- Joined the Technique Tournament at Jake's request. **Beat Mira (QF2)** and **beat Valdemar (SF1)** without skills, after Phill told him to "fight him like you deal with my bullshit"; in the final against the SF2 winner. "I DO NOT WANT YOUR JOB!"
+
+## 12 November — (ALT-SYNC-20261112-114; source `TX-ASC-20261112-021` (owner export "They're back" 03:15Z, 6 msgs), callback 209)
+- In the tournament final against Phill; relaxed, plan "accept that this is happening". Teased as "Your Majesty" and Valdemar's successor; Valdemar's advice: "Don't fucking lose."
+
+## 12 November — (ALT-SYNC-20261112-115; sources `TX-ASC-20261112-022` (CAP 000117) and `-023`–`-032` ("Resume Pathweave Roleplay", 138 msgs), callbacks 210–216)
+- Lost the tournament final to Phill in seconds (retcon; Caleb > Valdemar kept and Valdemar says he earned it). "I think I'll stick to being the better administrator." Drilled "what is true" with Phill (`EXP-ASC-0174`).
+- **Owner re-ground:** independent, analytical, security-minded, comfortable disagreeing; not a deferential student. Proposed his own objective exercise vs a young Valhal warrior (warrior given a physical advantage) and offered debrief views on the Lantern District. **Owner ruling (`ALT-SYNC-20261112-116`):** he has no authority or experience over Umbra; he may disagree with her, but he doesn't correct her. His critique of her was removed.
+
+## Vex icon (owner request in chat, 2026-11-12, `ALT-SYNC-20261112-118`)
+Established Vex icon: **⚖️** (`> ⚖️ **Caleb:** text`).
+
+## 12–13 November — (ALT-SYNC-20261113-120; sources `TX-ASC-20261112-033`–`-035` (CAP 000118–000120) and `TX-ASC-20261113-001`–`-010` ("Pathweave scene verification", 164 msgs), callbacks 217–224)
+- **Beat Eirik** in the depot retrieval with 3 s left (lost a jacket and a boot). Owned his mistake: 15 minutes spent gathering information and toying with Steve. Owner OOC: he must act decisively, not wait for the plot.
+
+## 14 November — (ALT-SYNC-20261114-127; sources `TX-ASC-20261113-012` (CAP 000121) and `TX-ASC-20261114-001`–`-025` ("Automaton Targets Valdemar", 522 msgs), callbacks 226–236)
+- **Defence commander** for the chess siege. He is the Covenant hub (communication and extraction requests) for Jake, Artemis and Mira. His rules: no hidden changes to the victory condition, and a temporary recovery is not an elimination. He requests redeployments and **can advise but never force an evacuation** (owner). **Maja** visited by video, then in person. **Adam** (son, a young man of about 15–16) was finally introduced, after Caleb withheld his name, age and gender. A shadow portal from Phill's facility reaches his street in Skyggen.
+
+## 15 November — (ALT-SYNC-20261115-138; sources `TX-ASC-20261115-001`–`-006` ("Pathweave Status Update", 194 + 2 msgs), callbacks 237–241)
+- **Commanded the siege defence** through the Covenant and won with no eliminations. He traded the outer ring for time, ran Phill's twelve archers, and gave the after-action report. In the game he was Phill's bishop, who "died so many others could live" (Mira's half-biscuit memorial).
+- On Phill removing Runa and Kjell: "I wasn't necessarily asking him to solve every problem personally!" Next time he wants warning, "so I can get a better view."
+
+## 15 November (afternoon) — (ALT-SYNC-20261116-140; callbacks 242–246)
+- **Shadow Caleb** (Phill's model) smiles at Maja and Adam and says Caleb is likelier to admit he's wrong. Caleb: "I see this is going to be educational." Caleb's siege Covenant was released after the siege (owner).

@@ -3,16 +3,16 @@
 schema: pathweave-live-capture-manifest/v2
 canon: ASCENDANT
 capture_root: canons/ASCENDANT/transcripts/live/captures
-next_sequence: 116
-total_captures: 79
-total_messages: 1303
+next_sequence: 138
+total_captures: 101
+total_messages: 1646
 last_capture:
-  id: CAP-ASC-20261110-000115
-  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261110-000115.md
-  sha256: 9900db0eabc2cbde03c68347e5f3206bdb3d666f8a3723481a74b458f3e588a1
+  id: CAP-ASC-20261116-000137
+  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261116-000137.md
+  sha256: aa20c2fdf38afb4ebe796936873d90eb52304159ed8cbfa9ec4a0462f87c7141
   message_count: 21
-  overlap_with_previous: 0
+  overlap_with_previous: 19
 last_message:
   role: USER
-  starts: "You can borrow the journal if you like, I'm sure you know how to keep something like that secret and safe. That's a copy of the original anyway"
-  ends: "You can borrow the journal if you like, I'm sure you know how to keep something like that secret and safe. That's a copy of the original anyway"
+  starts: "Oh gods... ANYWAY Art you wanted to see the training room"
+  ends: "Oh gods... ANYWAY Art you wanted to see the training room"

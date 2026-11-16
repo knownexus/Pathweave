@@ -2,46 +2,20 @@
 
 **BRANCH GUARD:** ASCENDANT persistent canon only. Never use this state to update ROOT.
 
-**Current checkpoint:** ALT-CP-20261110-044 — Phill's study, inside a Desolation privacy dome; Villy asks Phill for the private conversation
-**Latest sync attempt:** `ALT-SYNC-20261110-107` — PARTIAL (owner export "Pathweave connected" `TX-ASC-20261110-007`–`-011` indexed and merged, with coverage repairs for SYNC105/106; older coverage/provenance remain PENDING).
+**Current checkpoint:** ALT-CP-20261116-056 — Art told of the engagement; library tour; about to find Umbra
+**Latest sync attempt:** `ALT-SYNC-20261116-140` — PARTIAL (owner exports "Pathweave status" 23:58Z `TX-ASC-20261115-021`–`-030` and the promoted sandbox `TX-ASC-20261116-001`–`-002`, plus an owner-supplied gap repair `-003`, indexed; older coverage/provenance remain PENDING).
 **Last complete safe-canon sync:** `ALT-SYNC-20261022-033`  
-**Saved endpoint:** `TX-ASC-20261110-011` msg 0022, **Phill's study** (off the library, in his 300:1 facility). Phill and **Villy are alone inside a Desolation privacy dome**; Jake Thayne, Hall Master Viridia and Eve wait outside it. Villy has just audited and seen erased the sealed partition of his own Records that [The Abyss That Remembers You] captured. He asks (unanswered) whether the "collector" sent back into him is also gone. Then he takes up Phill's old offer: **"Earlier, you offered me a private conversation… I'd like to. Not as another experiment, and not with an audience… there is something I'd like to talk to you about."** The offer is from 7 Oct (`TX-ASC-20261007-002` msgs 0053–0060): Phill had seen Villy's expression through Eve/Nevermore's perception and promised never to raise it unless Villy did. **This is Villy initiating. The topic is unknown; do not invent it.**
-**Scene status:** paused at the latest indexed evidence; new checkpoint `ALT-CP-20261110-044` at that endpoint.
-**Transcript source:** owner export "Pathweave connected" `TX-ASC-20261110-007`–`-011` (148 msgs; callbacks 188–190). `-007` 0003–0021 = CAP 000115 (`TX-ASC-20261110-006`, callback 187), not re-indexed; new from `-007` 0022. Before it: owner export `TX-ASC-20261110-001`–`-005` (callbacks 182–186).
-**Rotation note:** the exact CP033 state is in `state_archive/00_CURRENT_STATE_THROUGH_ALT-CP-20261102-033.md`.
+**Saved endpoint:** `TX-ASC-20261115-030` msg 0024, **the library** in Phill's private facility (300:1). Phill and Art (changed out of her Nessa uniform) are in the fiction section after seeing his two Legacy books. They agreed to tell Umbra that Nessa is Art and to keep Jake and Caleb in the dark. Art also still wants to talk to Umbra about the engagement. Art: "Shall we go find your fiancée, then?" The next turn is Phill's.
+**Scene status:** paused at the latest indexed evidence. New checkpoint `ALT-CP-20261116-056` at the endpoint.
+**Transcript source:** owner export "Pathweave status" (2026-11-15T23:58Z, 235 msgs) `TX-ASC-20261115-021`–`-030` (callbacks 243–246); the promoted sandbox (`ALT-CANON-20261115-139`) `TX-ASC-20261116-001`–`-002` (callback 242; 23 replies missing, `GAP-ASC-20261116-001`); owner-supplied repair `TX-ASC-20261116-003`. **Discarded (owner):** `TX-ASC-20261115-007`–`-008` (CAP 122–123, incl. Jake vs Shadow Jake) never happened. Earlier: callbacks 237–241. **Aven is a girl (she/her, 10), Villy and Saelira's daughter.**
+**Import provenance:** `reference/2026-11-15_Shadow_Model_Trust_And_Fiancee_Promotion.md` is the event record for the promoted sandbox; never quote the missing replies.
+**Rotation note:** the exact state before this rotation (including the superseded CP034 endpoint section, removed here so it can't be mistaken for a resume point) is in `state_archive/00_CURRENT_STATE_THROUGH_ALT-CP-20261113-051.md` (Git blob `afdf45c02ebb7c612de0c75049bccab9f989df51`); the CP033 state is in `state_archive/00_CURRENT_STATE_THROUGH_ALT-CP-20261102-033.md`. **The only resume point is the Resume instruction below.**
 
-## Names — read before writing any Academy scene
-
-The covers are the same people, not new characters. Each cover has its own record in `character_sheets/covers/`; keep cover facts there and real-person facts on the real person's records.
-
-| Cover (spoken at the Academy) | Real person | Room |
-|---|---|---|
-| **Jake** | **Phill** (memory-restricted) — never Jake Thayne | 214 |
-| **Vi / Vierna** | Umbra | 217 |
-| **Charlie** | Jake Thayne | 211 |
-| **Eli / Elias** | Caleb Thayne | 219 |
-| **Nessa** | **Art** — independent; known only to Phill and Art | 224 |
+## Names and background (on demand)
 
 - **Owner naming ruling (`TX-ASC-20261109-015` 0078–0081, supersedes the old rule):** when the characters know the real identities and no cover is needed (private places, Phill's facility, visits off the Academy), use **real names** in narration and dialogue: **Jake** = Jake Thayne, **Phill** = Phill. **Dialogue labels and Vex-chat sender names always use real names** (`Phill:`, `Jake:`, `Umbra:`, `Caleb:`), whatever the alias. Characters **say** the cover names only where the undercover context needs it (in public at the Academy). Never let "Jake" be ambiguous; outside private settings, Phill is "Jake" only as a spoken cover. Outside the Academy Phill now styles himself **Phill Thayne**.
-- Jake Thayne and Caleb are biological brothers; Phill is their chosen brother. **Thread Phill** is Phill's contingency projection, not a separate person.
-- **Nessa (Art)** is registered and attending, independently of the four (owner ruling, `ALT-SYNC-20261103-085`). Experienced-transfer pathway after excellent entrance assessments; same intake; most core classes overlap; she chooses her own seat. Publicly she and the four are strangers, except her brief admissions introduction to Jake (Phill), who gave her a cookie. **Only Phill and Art know** — Vi, Charlie, Eli, Mira, Artemis, Eve, Novi and all Academy people do not. Her memories and abilities are fully retained; her unfamiliarity is a performance, not amnesia. She drops the act only in genuine privacy with Phill. The second-year trainee formerly recorded as Nessa is now **Brynn** (`ALT-SYNC-20261103-086`). Record: `character_sheets/covers/Nessa_cover_of_Art.md`; timetable: `reference/Court_of_Shadows_Training_Academy_Nessa_Timetable.md`; all five: `reference/Academy_Timetables_Quick_Reference.md`.
 - **"Umby"** is Phill's established private nickname for Umbra.
-- **Sable** is Phill's shadow-fox creation and Umbra's companion. Sable remains Jake Thayne's passenger from the carriage dare.
-
-## Earlier checkpoint endpoint — ALT-CP-20261102-034 (superseded for resumption)
-
-**When/where:** still the late night of the day after the Court day; Phill's soul space, after the rotating obstacle course.
-
-**Who:** Phill, Umbra, Jake Thayne, Caleb Thayne, Eve, Artemis, Mira, and Art are physically present in Phill's soul space. **Horizon**, Jake Thayne's Aegis AI, is also participating in the conversation through the console but is not physically present as a separate person. Private soul space: real names in dialogue.
-
-- **The course is over.** Every runner has now gone: Artemis, Jake, Mira, Caleb, Eve, **Art** (cleared Phill's glass maze with nothing broken), **Umbra** (cleared with 3:07 left) and **Phill** (all seven sections in **two minutes exactly**, bell at 8:00; fastest 7 s on Umbra's security room by holding its reset lever midway, slowest 29 s on Mira's cups). Group verdicts: best puzzle Eve's mutable-control room; worst Phill's press-and-hold room for Caleb; hardest solved Phill's sync room for Eve (5:23). Phill rates Umbra's security room hardest; his rerun without the lever took 2:18.74.
-- Phill's cognitive threads are internal cognition, **not a skill**, and are allowed under "no skills". Other characters must not know what he sees with them.
-- **Art:** Phill's glass-maze gift was a large Vex fox teddy and chocolates; the teddy plays a recorded telepathic "I love you, Art" and she named it **Alibi**. She cried; Phill promised to say it more and send her random messages. **Phill will stay the night with Art tonight.** Art may try pottery; the first thing she is proud of is Phill's mug (ugly on purpose).
-- **Umbra:** her revenge debts stand: Mira ("Later") and Art (the padded arm). Mira may not use "Shadelette" (Phill may). She threatens to rebuild Phill's course using all his crafting materials.
-- **Poker (told to the four newcomers):** a 1,000-chip buy-in each; Umbra ended with about 400, Phill with over 7,000 (so Jake rebought; the count is "classified"); Phill beat Jake for several hundred chips with a pair of 2s after a fake bluff tell. Jake, Caleb and Umbra, "especially Jake", are bad at poker.
-- **Sable** was introduced by Umbra to Eve, Art, Artemis and Mira: Phill made her for Umbra; she normally rides as a shadow mark on Umbra's skin (all evening, on Jake's shoulder); she owns **8,300 chips**; she climbed onto Alibi's head; Eve and Sable mirrored head tilts.
-- **Last exchange:** Phill said **Caleb "tried to sue" Sable**; Caleb disputes the wording; Umbra told him to sue Phill. The lawsuit story is not yet told.
-- Standing in the soul space: Phill's garden beside the joint poison garden with Umbra, and the upgraded training cube.
+- **Academy covers** (Jake = Phill, Vi = Umbra, Charlie = Jake Thayne, Eli = Caleb, Nessa = Art), rooms, Nessa's status, Sable, the older commitments, open threads and maintenance boundaries: `reference/Current_State_Background.md` (moved verbatim, `ALT-SYNC-20261114-132`). **Load it before writing any Academy scene.**
 
 ## Mechanical synchronization boundary
 
@@ -53,43 +27,45 @@ All 1 Nov B-grade facts (Human (B) 350, Adaptive/Curious Spirit of Man, [Evoluti
 - Jake Thayne's Academy seal was removed by Phill with Jake's approval when he put on the Aegis. Jake means to re-seal his combat experience before they go back, then take it off again for his fight with Phill.
 - The Aegis AI is **Horizon** (named by Jake, 2 November). The Aegis is the suit; Horizon is the AI.
 
-## Commitments
+## Resume instruction — ALT-SYNC-20261116-140
 
-- ~~**Tonight:** Phill stays the night with Art.~~ Done (the night before this lesson day).
-- **Recent Academy events (through 9 Nov):** 8 Nov training tour/assessment, then 9 Nov analysis and recreation complex, followed by the billiards game, mock pool funeral, accepted Phill–Umbra engagement, and the bar toast. Phill's latest on-page statement to Charlie is that Eli has officially accepted him as a chosen brother too. All four are fully enrolled (owner); unchanged commitments elsewhere still apply.
-- **9 Nov afternoon (`ALT-SYNC-20261109-104`):** Vi won the pool match (Charlie potted the black early); Phill gave Artemis a mock eulogy for Charlie's pool career; Phill made Umbra her **engagement ring**; she affirmed she's comfortable with his other partners during the engagement and marriage. They walked in the Academy gardens, then Phill showed Umbra, Jake and Caleb his **private library and research facility** (record: `reference/Phill_Private_Library_and_Research_Facility.md`). He gave Jake his own lab, gave Caleb's family a suite there, and met **Maja** (Caleb's wife) by comms. The gossip competition is set up (Aeon will judge; not started). **Telling partners:** Mira first (done), then Art, Artemis and Eve, then Novi.
-- **Evening of 9 Nov onward (`ALT-SYNC-20261110-105`):** at Mira's, Phill gave Umbra an "excessive" second proposal inside her Shadow Realm (shadow-harmonic music, a waltz, unplanned shadow visions of a future home with children). **Umbra: children only if they both truly want them**; nothing is decided. Umbra's ring can open a corridor from her Realm directly to Phill (**untested**). Phill told **Eve** of the engagement: he stays her boyfriend and mate, with no hierarchy. Eve doesn't need marriage to feel equally loved, but has found marriage matters to her more than she thought. They spent a non-sexual night in the library. Eve's first pancake became "Pancrete" (Specimen 001), now accepted by Villy and Viridia for the Order of the Malefic Viper's Materials Archive. Phill demonstrated beep cubes and an interface antidote vial; he and Villy began an alchemy competition ("a year or two"). Villy gave Phill a bottle of his personal blend.
-- **10 Nov, Phill's facility (`ALT-SYNC-20261110-107`):** after Filo, Villy and Viridia saw the Umbral Lotus, heard of the engagement, toured Jake's lab (the duck; the scorch mark; Villy held by the intruder system), the library and Legacy books, and Phill's study. Phill disclosed how he dealt with his Transcendence costs and let Villy test [The Abyss That Remembers You]. **Villy has now asked for the private talk** Phill offered on 7 Oct.
-- The **Phill/Jake fight** is agreed for once Jake's combat seal is off; **no date is set**.
+**Location:** the library in Phill's private facility (300:1), in the stories-and-fiction section, after the warded centre that holds his two Legacy books. The facility is back at full 300:1 (it ran 1:1 while Phill was away; owner retcon). Elsewhere in the facility: the chess lounge and the training hall, where everyone else is. Private: real names.
 
-## Open threads
+**Present:** Phill and Art.
 
-- **Court:** formal Operational Review Associate terms; Arbiter working session; Shadow Adviser designation; aware-shadow working group; Shadownet testing; chess with a senior official; first assignment. Jake Thayne and Caleb know the job and Court-day abilities, not the Arbiter/Shadow Adviser detail.
-- **Vex Inc. and Court:** security training / penetration-testing partnership agreed in principle; Jake Thayne drafts the services proposal; Umbra routes it. Academy casino remains separate.
-- **Phill and Arthur:** Arthur's containment/decoy and contingency remain active; Umbra, Jake and Caleb want no repeat meetings until better understood.
-- **Academy:** sparring tournament Saturday 7 November (registration closes Wednesday 4 November); Tessa; old-courtyard markings; kitchen-coordinator approval; Lysa's attraction to Jake (canon; unacknowledged); Adrian Vale. **New (`ALT-SYNC-20261104-089`):** Vale mantle collaboration and Phill's custom garment; Seris reviewing his archive proposal; Talwyn's Desolation safety review (she alone knows); Quill/Sable introduction; Vale's weekly Friday cookies via Noodle; Court wards bypassable by Phill's couriers (raise with Umbra); old-bow repair; Vi naming her daggers.
-- Revenge coalitions against Phill: **Mira + Novi** and **Art + Artemis**; Irish-dance date; recurring cuddle appointment. Umbra's debts to Mira and Art.
-- **Court poison garden** with Umbra ("somewhere that's ours"); Phill may decorate part of her residence (reading corner, guest room). **Engagement:** tell Art, Artemis and Eve, then Novi; Mira's future talk; ring corridor test; Project Little Moon tests; Caleb's family-suite approval, Maja's visit and the double-date dinner; Aeon's gossip rubric; Charlie's pool rematch. **Art's pottery** and Phill's mug. **Horizon:** Jake's testing and restriction levels.
+**Elsewhere in the facility:** Umbra, Jake Thayne, Caleb, Artemis, Mira, Villy, Saelira, Aven, Aeon, Maja and Adam are in the chess lounge; Valdemar is on the training-hall mats with the twelve severed shadows. Constructs (not characters): Shadow Villy, Shadow Caleb and the isolated Shadow Umbra instance.
 
-## Still-open maintenance boundaries
+**State:**
+- **Art (just now):**
+  - **The engagement:** told at the Academy duck-pond gazebo (`-024`–`-025`). She isn't leaving: "Love, I didn't come here planning to leave you." She keeps the spontaneous visits and "hugs", plus the plans.
+  - **Promised:** an archery range she helps design, a hugging room, and a duck pond (she is Director of Ducks).
+  - **Still to do:** she wants to talk to Umbra about the engagement (not yet).
+  - **Seen so far:** the library (about 830,000 books, about half read) and the Legacies. There is one person Phill would offer the Profession to, whom she'll meet later.
+- **Nessa:** Art is **undisguised** and looks exactly like herself; the fun is pretending not to know Phill. **Only Phill and Art know Nessa is Art.** Umbra, Jake and Caleb have never actually seen her; she sits at the back or walks past (owner).
+  - **The plan:** they will tell Umbra soon, then keep Jake and Caleb in the dark and deny everything if they meet her ("my name is Nessa").
+- **Earlier at the Academy:**
+  - Phill and Art pranked Vale invisibly (`EXP-ASC-0204`) and gave him the Odyssey Suit field report (`EXP-ASC-0205`). **The Valhal-gate clip was struck** (owner retcon): Vale knows nothing of Vi, Artemis or the tournament.
+  - Vale invited Nessa to bring him equipment problems.
+  - Phill met **Darin**, a trainee, over gravel.
+- **Earlier in the lounge:**
+  - **Snakes:** mlem with Umbra; Shadow Caleb; Phill as a (shadow) vine snake; Villy's small green-and-black serpent form.
+  - **Hats:** Aven's matching top hats (Phill's black with an amber ribbon; Villy's dark green with silver stitching); she has measured both heads.
+  - **The proposal:** the Ancient Serpent Greeting and the Order proposal for Viridia (`EXP-ASC-0203`).
+  - **Wedding ideas over Vex:** a handfasting with shadows tied together, one end with each of their frequencies, "a private harmony". Time alone before the ceremony; vows that sound like them; making Mira cry (happy tears).
+- **The promoted sandbox (`ALT-CANON-20261115-139`, callback 242):**
+  - **Shared with Umbra:** Phill showed her his old breakup through a one-way interface (`EXP-ASC-0201`), and told her about [Precognative Analysis]. **He hasn't used it on their future, and she hasn't consented.**
+  - **The Bloodline:** an untested identity-continuity adaptation (`EXP-ASC-0202`).
+  - **Private:** the squeak is fiancée-only; the Fiancée Complaints Department; "Deal. No take-backs." None of this is known to others.
+- **Carried over:**
+  - The siege was won (`FIGHT-ASC-0214`). Valdemar's training is ongoing (`FIGHT-ASC-0216`).
+  - Umbra's planned spar against her models comes after reading *Skulduggery Pleasant*. She doesn't know Lord Vile inspired Phill's armour.
+  - The Court wager (deadline the wedding), Aven's apprenticeship, and Mira knowing Saelira and Aven only as Villy's family.
+- **Covenants (owner):** Umbra and Jake kept their Covenants from the Runa defence: audio-visual communication only, not chosen–chooser like Artemis's. `~umbra:` and `~jake:` work. Caleb's was released after the siege.
+- **Portrayal (owner):**
+  - **Vex icons:** never default to 🦊 (Phill's). Art 🏹, Umbra 🌑, Viridia none (the `00b`/`01` list governs).
+  - **Umbra:** calls only Phill "darling" or "love".
+  - **Villy:** cunning, not a trickster (🐍); the spelling is Vilastromoz.
+  - **Phill:** a fresh B-grade. **Valdemar:** human.
+  - **Jake** never says "Umby". Consent is proportionate (`07a` §25). The `07a` §17–24 anti-drift rules apply.
 
-- Historical coverage repairs remain unresolved unless an exact authorized source repairs them; never reconstruct missing literal wording.
-- `GAP-ASC-20261103-001`: CAP090→CAP091 missing literal breakfast and classroom turns, and one CAP091 assistant timetable message is not verbatim. Original exact export needed.
-- Semantic-index backlog: **zero** as of `ALT-SYNC-20261104-089` (all packages through `TX-ASC-20261104-005` are `semantic_index: done`).
-- Chunk numbers `135`–`137` are used twice in `reference/transcript_callback_index/` (parallel indexing sessions); both sets are valid.
-
-## Resume instruction — ALT-SYNC-20261110-107
-
-**Location:** Phill's study, a circular room off his library in his private 300:1 facility (private; real names in narration and dialogue labels). **Inside a Desolation dome: Phill and Villy alone.** Outside it, in the study: Jake Thayne, Hall Master Viridia and Eve.
-
-**Just happened (callbacks 188–190):**
-- Villy accepted the Filo journal as a private loan.
-- Villy was shown the Umbral Lotus (with Umbra's isolated shadow signature), and Phill told Villy and Viridia **he and Umbra are engaged**.
-- Phill left a lab-coated duck on Jake's desk.
-- Phill demonstrated the facility's **intruder storage** on a volunteering Villy, leaving Jake's Chosen bond intact.
-- He showed Villy and Viridia the library (about 830,000 books, about half read) and his **Legacy books** (Blue is the only Profession candidate; she doesn't know).
-- In the study's XIX notes, Phill described restricted-avatar simulations, including a simulated Transcendence, **[The Unborrowed Principle]**, that he wants to recreate.
-- **For the first time, he disclosed how he dealt with his Transcendence costs:** Desolation's price was a random equivalent connection severed from him, and his first use severed that cost. For the other 8, a price after the effect was severed; a price before was looped into activation.
-- Identify against him returns nothing. He then let Villy test **[The Abyss That Remembers You]**.
-
-**Exact endpoint** `TX-ASC-20261110-011` msg 0022 (Villy, inside the dome): "…If you're still willing, there is something I'd like to talk to you about." **The next reply is Phill's.** Honour the 7 Oct boundary: Villy sets the topic and pace; Phill listens. No recap or advancement until RP resumes.
+**Exact endpoint** `TX-ASC-20261115-030` msg 0024 (in the library): Art delights in the plan to tell Umbra but deny everything to Jake and Caleb ("Art? I'm terribly sorry, sir, my name is Nessa."), then: "Shall we go find your fiancée, then? I rather want to see her expression when she discovers I've been attending classes right under her nose." The next turn is Phill's. No recap or advancement until RP resumes.

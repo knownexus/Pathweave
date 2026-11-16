@@ -383,7 +383,7 @@ The goal of this section is to prevent future sessions from silently "finishing"
 |---|---|---|---|
 | **Artemis** | PARTIAL / derived base | Generally resembles Art; long hair; divine/C-grade incarnations exist | Exact long-hair style/length and Artemis-specific face/body distinctions, if any |
 | **Eve / Nevermore** | PARTIAL / MULTIFORM | Small athletic elf-like avatar; short messy hair, freckles, pointed ears; avatar presentation has varied | Freeze a current default avatar palette/face/hair/eyes and rules for permitted variation |
-| **Villy / Vilastramoz** | UNLOCKED / MULTIFORM | Coalition fox form has dark fur with green sheen; true/full presentation underdescribed | Choose primary portrait form(s) and define normal humanoid/true-form visual identity |
+| **Villy / Vilastromoz** | UNLOCKED / MULTIFORM | Coalition fox form has dark fur with green sheen; true/full presentation underdescribed | Choose primary portrait form(s) and define normal humanoid/true-form visual identity |
 | **Billy** | PARTIAL / MULTIFORM | Distinct post-severance identity exists | Needs a dedicated visual audit rather than inheriting Villy by assumption |
 | **Morenaga / Manynaga** | PARTIAL | Blue humanoid skin, four eyes, large mouth, no nose, short scalp tendrils | Height/build, exact eye layout/colour, blue tone, tendril details, clothing, twin distinction |
 | **Sylphie** | PARTIAL | Small green hawk-form being; custom flight vest | Exact green patterning, size/wingspan, eyes, beak/talons, vest design |

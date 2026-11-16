@@ -1,0 +1,18 @@
+# Callback 243 — Mlem, Shadow Caleb, snake Phill, top hats, and the Very Important Snake Greeting Proposal
+
+**Source:** `TX-ASC-20261115-021` 0001 – `-023` 0016 (`canons/ASCENDANT/transcripts/sessions/2026-11-15/…`); lost reply `-022` after 0015 is `TX-ASC-20261116-003` (owner-supplied). Live captures CAP 125–127 (`-010`–`-012`) overlap this span. Experiment `EXP-ASC-0203`.
+
+- **`-021` 0001–0010 — mlem.** Clean connection at `5df2243`. Phill licks Umbra's nose ("Mlem"); she licks his back ("Diplomatic reciprocity, darling"). "Noone has ever responded to my random nose licks in kind before." Aven asks Saelira why. Saelira: ask before you test it.
+- **0011–0016 — Shadow Caleb.** Phill makes a shadow clone of Caleb. It smiles and waves at Maja and Adam ("That one smiles when he says hello"). Maja asks which is likelier to admit he's wrong; Shadow Caleb: "Him." Aven asks to lick Villy's nose; Saelira is proud she asked.
+- **0017–0022 — the snakes.** Villy takes his **small green-and-black serpent form** and licks Aven's nose back ("Mlem!"). Jake throws a **blue mushroom** from storage ("Phill asked for a mushroom. You're a little snake."). Phill says there's a picture of Villy enjoying mushrooms in Jake's challenge dungeon, adjusts his Vex collar and becomes a **vine snake** (just over a metre). His `~umbra:` was **wrongly refused** by the assistant (owner ruling: Umbra has a Covenant, see `08`).
+- **0023–`-022` 0006.** He coils on Umbra's arm ("my favourite accessory"). "I'm clearly better at being a snake than Villy" ("I am surrounded by traitors"). He takes **shadow skin** and becomes a pitch-black vine snake, then moves to **Aven's arm** ("Do you still feel like a snake?"; "It feels the same for me").
+- **`-022` 0007–0014 — the hats.** Aven will make Phill a **tiny black top hat with an amber ribbon** for Umbra's eyes, with a removable ribbon. A matching one is for Villy: narrower brim, **dark green ribbon with fine silver stitching** (Saelira's choice). Villy: "Papa Vilas"; "Then of course I would." Shadow Caleb names Jake "Keeper of the Royal Mushrooms".
+- **0015 + `TX-ASC-20261116-003`.** "Im willing to undertake this difficult mission." Aven: "Then I accept your service, Uncle Phill." She measures him ("You were very brave"), then Villy: "That's not a duration. That's a sentence."
+- **0016–0019.** Phill mlems Villy's snoot mid-fitting; Villy mlems back afterwards ("A lesson in serpentine expertise"). "One of the most ancient of snake customs." Aven notes it as the "Ancient Serpent Greeting", with "you have to ask first".
+- **`-023` 0001–0002.** Nose-to-nose boops: Umbra, then Saelira and Villy ("PAPA GOT BOOPED!").
+- **0003–0014 — the proposal (`EXP-ASC-0203`).** "I think this tradition needs to be taught at the Order." Phill messages Viridia (no Vex icon; the assistant wrongly used 🦊): an instructional session and proposed teaching, subject to approval. Viridia wants to know who approved it, and what it teaches.
+  - **The vote:** Phill raises his tail. Aven, Jake, Umbra, Saelira and Caleb vote yes to the consent version; Villy refuses the jurisdiction of "a vote held in Phill's sitting room".
+  - **"Heir apparent":** Phill's phrase for Aven was a **joke** (owner). Villy declines the title, and it is not established. Aven prefers to be "the person who wrote the proposal".
+  - **Aven's objective:** "How to greet someone nicely, and how to ask before touching them." She writes "YOU CAN SAY NO" and "Nose boops optional. Hats encouraged."
+  - **Who submits it:** Jake will submit it as the Chosen ("No pretending it's already approved"). Villy will consider it on its merits through Viridia.
+- **0015–0016.** Aven returns Phill to his fiancée ("My favourite piece of jewellery has been returned").
