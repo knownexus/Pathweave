@@ -32,33 +32,35 @@
 
 Agility-led archer (aerial), Perception second; slightly below Mira overall because she rebuilt from a reduced baseline [S].
 
-## Resource pools [C rule, I inputs]
-| Pool | Maximum | Basis |
-|---|---:|---|
-| Health | 234,000 | Vitality 23,400 × 10 |
-| Mana | 339,000 | Wisdom 33,900 × 10 |
-| Stamina | 263,000 | Endurance 26,300 × 10 |
+## Resources
+Maximums use the canon method on the attributes above ([C] rule, [I] inputs). Recovery, cost units and potion sizes use the house system in `00_RESOURCE_SYSTEM_HOUSE_RULE.md` ([I], owner-approved 16 Nov 2026).
 
-Rule [C]: each point gives 10 (Vitality → Health, Wisdom → Mana, Endurance → Stamina) unless a skill or item changes it (Primal Hunter 8.15.29; see the index). Rounded down, as status screens do. No skill, title or item on this profile changes a pool. Recalculate if the attributes change.
+| | Health | Mana | Stamina |
+|---|---:|---:|---:|
+| **Maximum** | **234,000** | **339,000** | **263,000** |
+| Calculated from | Vitality 23,400 × 10 | Wisdom 33,900 × 10 | Endurance 26,300 × 10 |
+| Recovery per hour, awake | 800 | 27,900 | 26,300 at rest; 0 if active |
+| Recovery per hour, asleep | 800 | 83,700 | 78,900 |
+| Recovery per hour, meditating | 800 | 83,700 | 78,900 |
+| Empty to full | about 18 days | 4.1 h meditating | 3.3 h meditating |
+| Standard potion (one per hour) | 70,200 | 101,700 | 78,900 |
 
-## Resource use and regeneration [house system, I]
-| Measure | Value |
-|---|---:|
-| 1 Mana unit (Wisdom ÷ 10) | 3,390 |
-| 1 Exertion unit ((Strength + Agility) ÷ 20) | 3,695 |
-| Mana per hour, awake | 27,900 |
-| Mana per hour, sleeping (×3) | 83,700 |
-| Mana per hour, meditating (×3) | 83,700 |
-| Mana, empty to full while meditating | 4.1 h |
-| Stamina per hour, resting awake | 26,300 |
-| Stamina per hour, sleeping (×3) | 78,900 |
-| Stamina per hour, meditating (×3) | 78,900 |
-| Stamina, empty to full while meditating | 3.3 h |
-| Health per hour (above 50% / 25–50% / below 25%) | 800 / 600 / 320 |
-| Health, 0 to full naturally | 18 days |
-| Standard potion, about 30% of pool (Health / Mana / Stamina) | 70,200 / 101,700 / 78,900 |
+**Spending**
+- 1 Mana unit = 3,390 Mana (Wisdom ÷ 10).
+- 1 Exertion unit = 3,695 Stamina ((Strength + Agility) ÷ 20).
+- Skill costs are counted in these units; the tiers are in the house system.
+- Fighting without skills costs 18,475 Stamina an hour (5 Exertion units).
 
-From the house system in `00_RESOURCE_SYSTEM_HOUSE_RULE.md` (owner-approved 16 Nov 2026): invented numbers fitted to canon data, normal mana density. Meditation: Meditate assumed (×3); no meditation skill is listed on this profile. Stamina does not recover in combat or light activity. Fighting without skills costs 5 Exertion units an hour. Recalculate if the attributes change.
+**Recovery notes**
+- Health recovers more slowly when hurt: 600 an hour between 25% and 50% Health, and 320 below 25%. Sleep and meditation do not speed it up.
+- Mana recovers all the time, including in combat. Stamina recovers only at rest, asleep or meditating.
+- Meditation skill: none is listed on this profile, so basic Meditate is assumed (Mana and Stamina recovery × 3).
+- Figures assume normal mana density. Potions share a one-hour cooldown.
+
+**Where the maximums come from**
+- Each point gives 10 (Vitality → Health, Wisdom → Mana, Endurance → Stamina) unless a skill or item changes it (Primal Hunter 8.15.29; see the index). Results are rounded down, as status screens do.
+- No skill, title or item on this profile changes a maximum.
+- Recalculate everything in this section if the attributes change.
 
 ## Titles [I]
 Unbound Reflection (for becoming independent of a Colosseum image; no numbers); Evolution (D-grade); Perfect Evolution (C-grade); Dungeoneer X; Prodigious Slayer of the Mighty (+10% all); Co-General of the Fox Fort (joke-adjacent System recognition; no numbers).

@@ -33,33 +33,35 @@
 
 Archer build: Perception and Agility lead, Wisdom supports wind magic; low Toughness (mobility-first armour).
 
-## Resource pools [C rule, I inputs]
-| Pool | Maximum | Basis |
-|---|---:|---|
-| Health | 262,000 | Vitality 26,200 × 10 |
-| Mana | 368,000 | Wisdom 36,800 × 10 |
-| Stamina | 284,000 | Endurance 28,400 × 10 |
+## Resources
+Maximums use the canon method on the attributes above ([C] rule, [I] inputs). Recovery, cost units and potion sizes use the house system in `00_RESOURCE_SYSTEM_HOUSE_RULE.md` ([I], owner-approved 16 Nov 2026).
 
-Rule [C]: each point gives 10 (Vitality → Health, Wisdom → Mana, Endurance → Stamina) unless a skill or item changes it (Primal Hunter 8.15.29; see the index). Rounded down, as status screens do. No skill, title or item on this profile changes a pool. Recalculate if the attributes change.
+| | Health | Mana | Stamina |
+|---|---:|---:|---:|
+| **Maximum** | **262,000** | **368,000** | **284,000** |
+| Calculated from | Vitality 26,200 × 10 | Wisdom 36,800 × 10 | Endurance 28,400 × 10 |
+| Recovery per hour, awake | 884 | 30,200 | 28,400 at rest; 0 if active |
+| Recovery per hour, asleep | 884 | 90,600 | 85,200 |
+| Recovery per hour, meditating | 884 | 120,800 | 113,600 |
+| Empty to full | about 18 days | 3.0 h meditating | 2.5 h meditating |
+| Standard potion (one per hour) | 78,600 | 110,400 | 85,200 |
 
-## Resource use and regeneration [house system, I]
-| Measure | Value |
-|---|---:|
-| 1 Mana unit (Wisdom ÷ 10) | 3,680 |
-| 1 Exertion unit ((Strength + Agility) ÷ 20) | 3,735 |
-| Mana per hour, awake | 30,200 |
-| Mana per hour, sleeping (×3) | 90,600 |
-| Mana per hour, meditating (×4) | 120,800 |
-| Mana, empty to full while meditating | 3.0 h |
-| Stamina per hour, resting awake | 28,400 |
-| Stamina per hour, sleeping (×3) | 85,200 |
-| Stamina per hour, meditating (×4) | 113,600 |
-| Stamina, empty to full while meditating | 2.5 h |
-| Health per hour (above 50% / 25–50% / below 25%) | 884 / 663 / 353 |
-| Health, 0 to full naturally | 18 days |
-| Standard potion, about 30% of pool (Health / Mana / Stamina) | 78,600 / 110,400 / 85,200 |
+**Spending**
+- 1 Mana unit = 3,680 Mana (Wisdom ÷ 10).
+- 1 Exertion unit = 3,735 Stamina ((Strength + Agility) ÷ 20).
+- Skill costs are counted in these units; the tiers are in the house system.
+- Fighting without skills costs 18,675 Stamina an hour (5 Exertion units).
 
-From the house system in `00_RESOURCE_SYSTEM_HOUSE_RULE.md` (owner-approved 16 Nov 2026): invented numbers fitted to canon data, normal mana density. Meditation: Grove-Heart Meditation (Legendary), ×4. Stamina does not recover in combat or light activity. Fighting without skills costs 5 Exertion units an hour. Recalculate if the attributes change.
+**Recovery notes**
+- Health recovers more slowly when hurt: 663 an hour between 25% and 50% Health, and 353 below 25%. Sleep and meditation do not speed it up.
+- Mana recovers all the time, including in combat. Stamina recovers only at rest, asleep or meditating.
+- Meditation skill: Grove-Heart Meditation (Legendary), which multiplies Mana and Stamina recovery by 4.
+- Figures assume normal mana density. Potions share a one-hour cooldown.
+
+**Where the maximums come from**
+- Each point gives 10 (Vitality → Health, Wisdom → Mana, Endurance → Stamina) unless a skill or item changes it (Primal Hunter 8.15.29; see the index). Results are rounded down, as status screens do.
+- No skill, title or item on this profile changes a maximum.
+- Recalculate everything in this section if the attributes change.
 
 ## Titles [I]
 Holder of a Godqueen's Divine Blessing; Evolution (D-grade); Perfect Evolution (C-grade); Dungeoneer XII; Dungeon Pioneer IV; Prodigious Slayer of the Mighty (+10% all); Nevermore Challenger (Floor 100 run).
