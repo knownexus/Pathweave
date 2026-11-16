@@ -125,3 +125,7 @@ Phill discarded the first generated Villy arrival; the corrected replay controls
 ## 15 November — (ALT-SYNC-20261115-138; sources `TX-ASC-20261115-001`–`-006` ("Pathweave Status Update", 194 + 2 msgs), callbacks 237–241)
 - He explained the ankle goblin's severance to the room ("It isn't a shield he can overpower"). He insisted on meeting Phill's unimproved model of himself. Shadow Villy was good, but missed "why Mother said no" (Aven) and the withheld reason (Jake).
 - **Spelling:** Vilastromoz. "Vilastramoz" in `-005` is drift.
+
+## 15 November (afternoon) — (ALT-SYNC-20261116-140; callbacks 242–246)
+- **Small serpent form: green and black** (owner). Licked Aven's nose back; was measured for Aven's top hat (dark green ribbon, silver stitching) and agreed because she made it. Mlemmed Phill back.
+- Declined Phill's "heir apparent" joke for Aven (not established). Will consider the Snake Greeting proposal on its merits through Viridia, not "a vote held in Phill's sitting room".

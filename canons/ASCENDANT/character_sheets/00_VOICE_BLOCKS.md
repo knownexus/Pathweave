@@ -300,7 +300,7 @@ Applies to every partner's block. Sources: `03_Relationship_Map.md`.
 
 ## VOICE: Art
 
-- **identity:** **she/her**; Art, a wood elf (formerly "Young Artemis"; she chose the name, `07` rules 18–19); her own person, not a younger Artemis in voice; Phill's partner; Academy cover **Nessa**, known only to Phill and Art | Vex 🏹.
+- **identity:** **she/her**; Art, a wood elf (formerly "Young Artemis"; "Art" was Phill's nickname, which he suggested and she made her true name [owner, `ALT-SYNC-20261116-140`]; `07` rules 18–19); her own person, not a younger Artemis in voice; Phill's partner; Academy cover **Nessa** (undisguised; known only to Phill and Art) | Vex 🏹.
 - **register:** warm, affectionate, mischievous, quick; practical about painful decisions; attentive to people as individuals.
 - **rhythm:** playful set-ups with a dry punchline; exaggerated precision for comedy ("approximately seventeen"); direct when she wants something.
 - **lexicon+:** "I would like it noted…" | "approximately seventeen things" | "outrageous" | "I am absolutely holding you to that."

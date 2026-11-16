@@ -2,14 +2,14 @@
 
 **BRANCH GUARD:** ASCENDANT persistent canon only. Never use this state to update ROOT.
 
-**Current checkpoint:** ALT-CP-20261115-055 — owner-authorized full noncanon continuation promoted to ASCENDANT
-**Latest sync attempt:** `ALT-SYNC-20261115-138` — PARTIAL (owner exports "Pathweave Status Update" 03:33Z and 03:38Z, `TX-ASC-20261115-001`–`-006`, indexed; older coverage/provenance remain PENDING).
+**Current checkpoint:** ALT-CP-20261116-056 — Art told of the engagement; library tour; about to find Umbra
+**Latest sync attempt:** `ALT-SYNC-20261116-140` — PARTIAL (owner exports "Pathweave status" 23:58Z `TX-ASC-20261115-021`–`-030` and the promoted sandbox `TX-ASC-20261116-001`–`-002`, plus an owner-supplied gap repair `-003`, indexed; older coverage/provenance remain PENDING).
 **Last complete safe-canon sync:** `ALT-SYNC-20261022-033`  
-**Saved endpoint:** `TX-ASC-20261115-009` msg 0002, **the chess lounge** in Phill's private facility (300:1). This is the final exact indexed assistant message for the owner's promoted noncanon-to-ASCENDANT scene (capture coverage PARTIAL; the earlier sandbox literal source remains GAP-NONCANON-20261115-001). The message contains the last in-character line Umbra: "Deal. No take-backs." The assistant turn also includes an OOC discussion of promoting this entire sequence, and the owner subsequently authorised it. **Resume the story immediately after Umbra's joking response, with Phill to act next.**
-**Scene status:** paused in the chess lounge at exact transcript `TX-ASC-20261115-009` msg 0002, with owner-authorised canon import `ALT-CANON-20261115-139` / `ALT-CP-20261115-055`; Source capture coverage PARTIAL; never reconstruct the earlier gap. Siege complete and no real assassination target.
-**Latest owner-promoted ending evidence:** `TX-ASC-20261115-009` msg 0002 (from `CAP-ASC-20261115-000124`, exactly two captured messages, PARTIAL earlier coverage; OOC follows last RP line). **Prior transcript source:** owner exports "Pathweave Status Update" (2026-11-15T03:33Z, 194 msgs) `TX-ASC-20261115-001`–`-005`, plus the 2-msg follow-up (03:38Z) `-006` (callbacks 237–241). **Export losses:** `-002` 0010–0012 (moves 30–32, the officer barrage) and the reply to `-004` 0020. Earlier: "Automaton Targets Valdemar" `TX-ASC-20261114-001`–`-025` (callbacks 226–236). **Aven is a girl (she/her, 10), Villy and Saelira's daughter.**
-**Rotation note:****Import provenance:** `reference/2026-11-15_Shadow_Model_Trust_And_Fiancee_Promotion.md` is the detailed owner-authorized event narrative; exact earlier sandbox wording has `GAP-NONCANON-20261115-001` and must not be quoted as recovered transcript. No future relationship prediction was made; Umbra has not granted consent; the emotional adaptation has no System/stat award; private information does not leak to the room.
-**Earlier rotation note:** the exact state before this rotation (including the superseded CP034 endpoint section, removed here so it can't be mistaken for a resume point) is in `state_archive/00_CURRENT_STATE_THROUGH_ALT-CP-20261113-051.md` (Git blob `afdf45c02ebb7c612de0c75049bccab9f989df51`); the CP033 state is in `state_archive/00_CURRENT_STATE_THROUGH_ALT-CP-20261102-033.md`. **The only resume point is the Resume instruction below.**
+**Saved endpoint:** `TX-ASC-20261115-030` msg 0024, **the library** in Phill's private facility (300:1). Phill and Art (changed out of her Nessa uniform) are in the fiction section after seeing his two Legacy books. They agreed to tell Umbra that Nessa is Art and to keep Jake and Caleb in the dark. Art also still wants to talk to Umbra about the engagement. Art: "Shall we go find your fiancée, then?" The next turn is Phill's.
+**Scene status:** paused at the latest indexed evidence. New checkpoint `ALT-CP-20261116-056` at the endpoint.
+**Transcript source:** owner export "Pathweave status" (2026-11-15T23:58Z, 235 msgs) `TX-ASC-20261115-021`–`-030` (callbacks 243–246); the promoted sandbox (`ALT-CANON-20261115-139`) `TX-ASC-20261116-001`–`-002` (callback 242; 23 replies missing, `GAP-ASC-20261116-001`); owner-supplied repair `TX-ASC-20261116-003`. **Discarded (owner):** `TX-ASC-20261115-007`–`-008` (CAP 122–123, incl. Jake vs Shadow Jake) never happened. Earlier: callbacks 237–241. **Aven is a girl (she/her, 10), Villy and Saelira's daughter.**
+**Import provenance:** `reference/2026-11-15_Shadow_Model_Trust_And_Fiancee_Promotion.md` is the event record for the promoted sandbox; never quote the missing replies.
+**Rotation note:** the exact state before this rotation (including the superseded CP034 endpoint section, removed here so it can't be mistaken for a resume point) is in `state_archive/00_CURRENT_STATE_THROUGH_ALT-CP-20261113-051.md` (Git blob `afdf45c02ebb7c612de0c75049bccab9f989df51`); the CP033 state is in `state_archive/00_CURRENT_STATE_THROUGH_ALT-CP-20261102-033.md`. **The only resume point is the Resume instruction below.**
 
 ## Names and background (on demand)
 
@@ -27,53 +27,45 @@ All 1 Nov B-grade facts (Human (B) 350, Adaptive/Curious Spirit of Man, [Evoluti
 - Jake Thayne's Academy seal was removed by Phill with Jake's approval when he put on the Aegis. Jake means to re-seal his combat experience before they go back, then take it off again for his fight with Phill.
 - The Aegis AI is **Horizon** (named by Jake, 2 November). The Aegis is the suit; Horizon is the AI.
 
-## Previous chess-lounge setup (historical context, superseded where newer owner-promoted event changes it)
+## Resume instruction — ALT-SYNC-20261116-140
 
-**Location:** the chess lounge in Phill's private facility (300:1), built around the chess table in the training hall. **After the siege Phill dissolved the rest of the facility, leaving only the chess lounge and the training hall** (`TX-ASC-20261115-003` 0046–0047). The family wards are lowered and the ordinary security wards remain. Inside the lounge are a fireplace, books, a tea table, Aven's filtered reading corner, a "home please" room, and a shadow portal to Caleb's street in Skyggen. Private: real names.
+**Location:** the library in Phill's private facility (300:1), in the stories-and-fiction section, after the warded centre that holds his two Legacy books. The facility is back at full 300:1 (it ran 1:1 while Phill was away; owner retcon). Elsewhere in the facility: the chess lounge and the training hall, where everyone else is. Private: real names.
 
-**Present:** Phill, Umbra, Jake Thayne, Caleb, Artemis, Mira, Villy, Saelira, Aven, Aeon, Maja, Adam and Valdemar.
+**Present:** Phill and Art.
 
-**Positions and constructs:** Valdemar is on the training-hall mats; everyone else is in the lounge. Phill's constructs (not characters): Shadow Villy and Shadow Umbra, his original models, in the lounge; twelve severed shadows, including Shadow Valdemar, on the mats.
+**Elsewhere in the facility:** Umbra, Jake Thayne, Caleb, Artemis, Mira, Villy, Saelira, Aven, Aeon, Maja and Adam are in the chess lounge; Valdemar is on the training-hall mats with the twelve severed shadows. Constructs (not characters): Shadow Villy, Shadow Caleb and the isolated Shadow Umbra instance.
 
 **State:**
-- **The siege (`FIGHT-ASC-0214`):** the defenders won with no eliminations.
-  - **The game:** Phill (White) beat Umbra with 39. d7# in a Najdorf Sicilian. Steve, the d-pawn, mated ("Go Steve!"). Mira: "Thirty-nine moves, no illegal moves."
-  - **The archers:** Phill's twelve shadow archers (`EXP-ASC-0196`) were effectively Phill. Between Caleb's orders he took out Runa and Kjell ("bigger chess").
-  - **The arrows:** a teleporting arrow with [The Hunt Takes What Is Returned] hit Valdemar's head, and a second his knee (`EXP-ASC-0197`).
-  - **Afterwards:** Caleb wants warning next time. Mira rang her bell once, for "excessive smugness". Umbra wants a rematch, a shorter life for Steve, and Phill's "undivided attention occasionally".
-- **Elsewhere:** Runa, Siv, Kjell and the Valhal volunteers aren't in the scene. Villy: "Runa has probably already noticed that her commander hasn't come home."
-- **Valdemar's training (`FIGHT-ASC-0215`–`0216`, ongoing):**
-  - **The severance (`EXP-ASC-0198`):** Phill's shadows carry the tennis-ball severance, so Valdemar can't affect them in any way but receives their force.
-  - **The ankle goblin:** first a single shin-kicking shadow, ended with "please" and a blown kiss.
-  - **The twelve:** then twelve in varied styles (Jake, Umbra, Artemis, Valdemar, Phill, shadow-armour, assassin shadow-armour, variations, Caleb), including a talking Shadow Valdemar.
-  - **Phill's side:** he practises the movements through them while he reads, and isn't watching.
-- **Phill's models (`EXP-ASC-0199`):**
-  - **Two per person:** an **original** that never changes, and an **adapted** one that learns and patches the original. Dedicated threads built them from his observations, without his curation, and they can be taught things he doesn't know.
-  - **Saelira's rule:** nothing private about others without their agreement.
-  - **Shadow Villy:** it missed "why Mother said no" (Aven) and the withheld reason (Jake).
-  - **Shadow Umbra:** it has temporary access to Phill's own understanding of Umbra, and Phill consented to it sharing. On the engagement Umbra corrected it to "**extraordinarily happy**".
-  - **Still to come:** Umbra's spar against her models (pure, patched, then original again), after she has read the book.
-- **Reading:** Phill is reading *Skulduggery Pleasant* (Derek Landy) and gave Umbra a second copy. **She doesn't know that Lord Vile inspired his shadow armour** (OOC, `skill_sheets/Phill_and_Umbra_Shadow_Armour_Skin_and_Travel.md`). No spoilers: she'll name him herself.
-- **Portrayal (owner, this export and the last):**
-  - **Umbra calls only Phill "darling" or "love", never anyone else** (`TX-ASC-20261115-004` 0037). Umbra's Vex icon is 🌑.
-  - Villy is cunning, not a trickster (🐍). The spelling is **Vilastromoz**.
-  - Use Umbra's visual lock (`reference/Umbra_Visual_Identity_Lock.md`).
-  - Phill is a fresh B-grade, not Valdemar's physical equal. Valdemar is human and needn't always shout.
-  - Jake never says "Umby". Consent is proportionate (`07a` §25). Adam is about 15–16.
-  - The `07a` §17–24 anti-drift rules apply.
-- Unchanged: the Court wager (deadline the wedding), Aven's apprenticeship, and Mira knowing Saelira and Aven only as Villy's family.
+- **Art (just now):**
+  - **The engagement:** told at the Academy duck-pond gazebo (`-024`–`-025`). She isn't leaving: "Love, I didn't come here planning to leave you." She keeps the spontaneous visits and "hugs", plus the plans.
+  - **Promised:** an archery range she helps design, a hugging room, and a duck pond (she is Director of Ducks).
+  - **Still to do:** she wants to talk to Umbra about the engagement (not yet).
+  - **Seen so far:** the library (about 830,000 books, about half read) and the Legacies. There is one person Phill would offer the Profession to, whom she'll meet later.
+- **Nessa:** Art is **undisguised** and looks exactly like herself; the fun is pretending not to know Phill. **Only Phill and Art know Nessa is Art.** Umbra, Jake and Caleb have never actually seen her; she sits at the back or walks past (owner).
+  - **The plan:** they will tell Umbra soon, then keep Jake and Caleb in the dark and deny everything if they meet her ("my name is Nessa").
+- **Earlier at the Academy:**
+  - Phill and Art pranked Vale invisibly (`EXP-ASC-0204`) and gave him the Odyssey Suit field report (`EXP-ASC-0205`). **The Valhal-gate clip was struck** (owner retcon): Vale knows nothing of Vi, Artemis or the tournament.
+  - Vale invited Nessa to bring him equipment problems.
+  - Phill met **Darin**, a trainee, over gravel.
+- **Earlier in the lounge:**
+  - **Snakes:** mlem with Umbra; Shadow Caleb; Phill as a (shadow) vine snake; Villy's small green-and-black serpent form.
+  - **Hats:** Aven's matching top hats (Phill's black with an amber ribbon; Villy's dark green with silver stitching); she has measured both heads.
+  - **The proposal:** the Ancient Serpent Greeting and the Order proposal for Viridia (`EXP-ASC-0203`).
+  - **Wedding ideas over Vex:** a handfasting with shadows tied together, one end with each of their frequencies, "a private harmony". Time alone before the ceremony; vows that sound like them; making Mira cry (happy tears).
+- **The promoted sandbox (`ALT-CANON-20261115-139`, callback 242):**
+  - **Shared with Umbra:** Phill showed her his old breakup through a one-way interface (`EXP-ASC-0201`), and told her about [Precognative Analysis]. **He hasn't used it on their future, and she hasn't consented.**
+  - **The Bloodline:** an untested identity-continuity adaptation (`EXP-ASC-0202`).
+  - **Private:** the squeak is fiancée-only; the Fiancée Complaints Department; "Deal. No take-backs." None of this is known to others.
+- **Carried over:**
+  - The siege was won (`FIGHT-ASC-0214`). Valdemar's training is ongoing (`FIGHT-ASC-0216`).
+  - Umbra's planned spar against her models comes after reading *Skulduggery Pleasant*. She doesn't know Lord Vile inspired Phill's armour.
+  - The Court wager (deadline the wedding), Aven's apprenticeship, and Mira knowing Saelira and Aven only as Villy's family.
+- **Covenants (owner):** Umbra and Jake kept their Covenants from the Runa defence: audio-visual communication only, not chosen–chooser like Artemis's. `~umbra:` and `~jake:` work. Caleb's was released after the siege.
+- **Portrayal (owner):**
+  - **Vex icons:** never default to 🦊 (Phill's). Art 🏹, Umbra 🌑, Viridia none (the `00b`/`01` list governs).
+  - **Umbra:** calls only Phill "darling" or "love".
+  - **Villy:** cunning, not a trickster (🐍); the spelling is Vilastromoz.
+  - **Phill:** a fresh B-grade. **Valdemar:** human.
+  - **Jake** never says "Umby". Consent is proportionate (`07a` §25). The `07a` §17–24 anti-drift rules apply.
 
-## Resume instruction — owner-promoted ending `TX-ASC-20261115-009` msg 0002
-
-
-**Location:** the chess lounge in Phill's private facility (300:1), at the sofa; separate training hall still present. **Present:** Phill, Umbra, Jake Thayne, Caleb, Artemis, Mira, Villy, Saelira, Aven, Aeon, Maja, Adam and Valdemar.
-
-**Positions and constructs:** Phill and Umbra are on the chess-lounge sofa; the other family members are in the lounge. Valdemar is on training-hall mats with the twelve shadows. Shadow Villy and original Shadow Umbra remain constructs, not independent people. The original Shadow Umbra model is now isolated from Phill's cognitive access except narrow permitted functions; private contributor permissions remain scoped.
-
-**Most recent events:** Phill and Umbra privately compared their subjective understanding through the consent-gated model, then Umbra was shown Phill's voluntary one-way memories of an abrupt past breakup and heard his concern about repeating it. Phill described but **did not use** relationship-future `[Precognative Analysis]`; Umbra **did not consent** to prediction of her future personal choices. Phill's Bloodline reacted to severe emotional distress with an untested identity-continuity adaptation, no System progression; the two embraced, expressed love and exchanged affectionate, confidential jokes.
-
-**Final in-character beat:** Phill accepted both the purely hypothetical assassin's kill and its paperwork in playful banter; Umbra laughed and said "Deal. No take-backs." **No actual job or kill target.** Their affection and autonomy remain intact. The exact prior live scene background is retained in the preceding section; `reference/2026-11-15_Shadow_Model_Trust_And_Fiancee_Promotion.md` governs imported event details.
-
-**Next turn:** Phill decides his next meaningful action or speech. No recap, no returning to the earlier model experiment as the current beat, no new oath, and no disclosure of private material to anyone else.
-
-**Exact endpoint** `TX-ASC-20261115-009` msg 0002 (in the chess lounge): immediately after Umbra's last in-character response, "Deal. No take-backs." This final assistant message includes later OOC text that is not in-story. The earlier exact sandbox sequence is only partially captured (`GAP-NONCANON-20261115-001`); owner explicitly canonized the whole event in `ALT-CANON-20261115-139`.
+**Exact endpoint** `TX-ASC-20261115-030` msg 0024 (in the library): Art delights in the plan to tell Umbra but deny everything to Jake and Caleb ("Art? I'm terribly sorry, sir, my name is Nessa."), then: "Shall we go find your fiancée, then? I rather want to see her expression when she discovers I've been attending classes right under her nose." The next turn is Phill's. No recap or advancement until RP resumes.

@@ -1,0 +1,33 @@
+schema: pathweave-transcript-package/v1
+transcript_id: TX-ASC-20261115-029
+canon: ASCENDANT
+date: 2026-11-15
+title: Pathweave status
+classification: exact
+status: immutable
+canon_effect: evidence_only
+source_original_name: Pathweave_status_2026-11-15T23-58-47-022Z_part-009-of-010.md
+source_sha256: 2fa420673ac3017571c9a2d56b76cdff74a8f0bd06e3ec1beddc1e198e4d0364
+notes: |
+  Imported from upload Pathweave_status_2026-11-15T23-58-47-022Z_part-009-of-010.md; 0 immediately repeated byte-identical message blocks removed.
+  Raw upload preserved at canons/ASCENDANT/transcript_archive/source_imports/2026-11-15/Pathweave_status_2026-11-15T23-58-47-022Z_part-009-of-010.md.
+sharding:
+  target_messages: 100
+  preferred_min_messages: 75
+  preferred_max_messages: 125
+  hard_max_messages: 130
+  preserve_user_assistant_exchange: true
+  range_basis: retained-visible-message-ordinal
+parts:
+  - sequence: 001
+    file: shard-001_messages-0001-0026.md
+    legacy_path: canons/ASCENDANT/transcript_archive/source_imports/2026-11-15/Pathweave_status_2026-11-15T23-58-47-022Z_part-009-of-010.md
+    legacy_byte_start: 0
+    legacy_byte_end: 19797
+    git_blob: 38ce288a6aaef8052a72abc3048e05043995b09f
+    bytes: 19797
+    sha256: 2fa420673ac3017571c9a2d56b76cdff74a8f0bd06e3ec1beddc1e198e4d0364
+    message_count: 26
+    messages_start: 0001
+    messages_end: 0026
+    boundary_reason: source-end

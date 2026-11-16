@@ -1878,5 +1878,70 @@ Result: **Two models per person: the original never changes and is what Phill us
 - **The engagement question:** it was right to call her delighted, and she corrected it to "extraordinarily happy". It notes that his supplied understanding means "this is no longer a clean test of the original model's independent conclusions".
 - **Still to come:** Umbra's spar plan (pure model, then patched, then original again) waits until after she has read the book.
 Related: FIGHT-ASC-0216
+**SYNC140:** an isolated Shadow Umbra instance became a consent-gated arbiter (`EXP-ASC-0200`). Phill also made **Shadow Caleb**, who smiles at Maja and Adam and admits Caleb is likelier to admit he's wrong (callback 243).
 Tags: #models #threads #umbra #villy #shadows #consent #ongoing
-Source: callbacks 240–241.
+Source: callbacks 240–243.
+
+## EXP-ASC-0200 — The arbiter: an isolated Shadow Umbra instance compares Phill's and Umbra's feelings
+Start: TX-ASC-20261116-001 canons/ASCENDANT/transcripts/sessions/2026-11-16/TX-ASC-20261116-001/shard-001_messages-0001-0020.md msg 0002 — "One potential option would be to sever my connection to the knowledge contained by this model instance entirely"
+End:   TX-ASC-20261116-001 canons/ASCENDANT/transcripts/sessions/2026-11-16/TX-ASC-20261116-001/shard-001_messages-0001-0020.md msg 0005 — "Done, you should feel the interface"
+Kind: experiment · Status: completed · Who: Phill, Umbra, Shadow Umbra (instance); Villy, Saelira
+Location: the chess lounge
+Question: Can an instance of Phill's Umbra model, cut off from Phill, compare his and Umbra's private understandings and report only differences?
+Result: Phill severs everything except the mana supply and his ability to withdraw his own input. Umbra gets a private, revocable interface. **Umbra's safeguards:** full isolation, either can withdraw, and only differences and uncertainties are reported unless disclosure is authorised. **Shadow Umbra's addition:** keep the original observational model separate, "Otherwise you'll contaminate your baseline". Villy: "Now we're doing science." The comparison replies are lost (`GAP-ASC-20261116-001`). The event record says it explored affection, independence and time together: Phill loves Umbra's Court work, not merely tolerates it, and he hears "I love you" as passing a benchmark.
+Related: EXP-ASC-0199, EXP-ASC-0201
+Tags: #models #umbra #consent #privacy #interface
+Source: callback 242; `reference/2026-11-15_Shadow_Model_Trust_And_Fiancee_Promotion.md` §1.
+
+## EXP-ASC-0201 — One-way memory interface: Phill shows Umbra his old breakup
+Start: TX-ASC-20261116-001 canons/ASCENDANT/transcripts/sessions/2026-11-16/TX-ASC-20261116-001/shard-001_messages-0001-0020.md msg 0013 — "I offer her a connection with a interface"
+End:   TX-ASC-20261116-001 canons/ASCENDANT/transcripts/sessions/2026-11-16/TX-ASC-20261116-001/shard-001_messages-0001-0020.md msg 0016 — "The memory unfolds."
+Kind: demonstration · Status: completed · Who: Phill, Umbra
+Location: the chess lounge
+Question: Can Phill let Umbra see specific memories through a one-directional, revocable interface she chooses whether to open?
+Result: Yes. She sees a relationship from his late twenties: best friends who became partners, with years of love, talking things through and planning marriage. It ended after one roughly 30-minute conversation with her parents. Umbra opens one memory, closes the interface to hold him, and has no reciprocal access. Her knowledge is private.
+Related: EXP-ASC-0200
+Tags: #memory #interface #umbra #consent #trust
+Source: callback 242.
+
+## EXP-ASC-0202 — The Bloodline's identity-continuity reaction under grief
+Start: TX-ASC-20261116-002 canons/ASCENDANT/transcripts/sessions/2026-11-16/TX-ASC-20261116-002/shard-001_messages-0001-0041.md msg 0013 — "my bloodline begins to pulse and hammer through my entire being"
+End:   TX-ASC-20261116-002 canons/ASCENDANT/transcripts/sessions/2026-11-16/TX-ASC-20261116-002/shard-001_messages-0001-0041.md msg 0016 — "*i shake my head slightly, not able to speak*"
+Kind: ability-test · Status: ongoing (untested) · Who: Phill; Umbra (observing)
+Location: the chess lounge
+Question: What does the evolved [Sovereign of the Hunt] do when grief threatens Phill's sense of self?
+Result: It pulses, intensifies, then stabilises, and begins an **incipient, bounded reinforcement of identity continuity under extreme emotional distress**. The owner let the assistant determine it, and promoted it. It doesn't remove grief, memories or choices, and guarantees nothing. There was no System notification, skill, title or stat change. Limits, triggers and persistence are untested. The narration replies are lost (`GAP-ASC-20261116-001`); `02` and the event record govern.
+Tags: #bloodline #sovereign-of-the-hunt #identity #untested
+Source: callback 242; event record §5.
+
+## EXP-ASC-0203 — The Very Important Snake Greeting Proposal (Order instruction)
+Start: TX-ASC-20261115-023 canons/ASCENDANT/transcripts/sessions/2026-11-15/TX-ASC-20261115-023/shard-001_messages-0001-0016.md msg 0003 — "I think this tradition need to be taught at the order"
+End:   TX-ASC-20261115-023 canons/ASCENDANT/transcripts/sessions/2026-11-15/TX-ASC-20261115-023/shard-001_messages-0001-0016.md msg 0014 — "Nose boops optional. Hats encouraged."
+Kind: proposal · Status: proposed · Who: Aven (author), Jake (to submit as the Chosen), Phill (support); Villy, Viridia (review)
+Location: the chess lounge
+Question: Should the Order of the Malefic Viper teach a short lesson on greeting people and asking before touching them?
+Result: Aven's objective is "How to greet someone nicely, and how to ask before touching them", with "YOU CAN SAY NO". Nose boops are optional and the hats are an appendix. The lounge votes it worth asking; Villy refuses the vote's jurisdiction. **Next:** Jake submits through Viridia, and Villy will consider it on its merits. Phill told Viridia it is "instructional session, and proposed teaching subject to approval". Phill's "heir apparent" for Aven was a joke and is not established (owner).
+Tags: #order #aven #villy #viridia #jake #consent #proposal
+Source: callback 243.
+
+## EXP-ASC-0204 — Severing sight and sound: the invisible workbench prank on Vale
+Start: TX-ASC-20261115-026 canons/ASCENDANT/transcripts/sessions/2026-11-15/TX-ASC-20261115-026/shard-001_messages-0001-0032.md msg 0019 — "*I sever the connections required to be seen and heard, and disappear with a grin*"
+End:   TX-ASC-20261115-026 canons/ASCENDANT/transcripts/sessions/2026-11-15/TX-ASC-20261115-026/shard-001_messages-0001-0032.md msg 0032 — "If that's the intended scope, the skill did precisely what you claimed."
+Kind: ability-test · Status: completed · Who: Phill; Art (as Nessa); Quartermaster Jorren Vale (unaware observer)
+Location: Vale's workshop at the Academy
+Question: Does severing the connections needed to be seen and heard hide Phill from an experienced craftsman at close range?
+Result: Yes, for that scope. Vale saw and heard nothing while Phill rearranged his workbench, and noticed only the changes ("That's actually a better placement for the guides"). Untested: mana perception, detection wards, touch. Vale: "you can use your words before using your hands."
+Tags: #stealth #severance #vale #academy #art
+Source: callback 245.
+
+## EXP-ASC-0205 — Odyssey Suit field report: sustained phasing through a mountain
+Start: TX-ASC-20261115-027 canons/ASCENDANT/transcripts/sessions/2026-11-15/TX-ASC-20261115-027/shard-001_messages-0001-0016.md msg 0005 — "I field tested the suit against a team of warriors from Valhal"
+End:   TX-ASC-20261115-028 canons/ASCENDANT/transcripts/sessions/2026-11-15/TX-ASC-20261115-028/shard-001_messages-0001-0024.md msg 0006 — "Supervised Field Trials"
+Kind: assessment · Status: completed · Who: Phill (as Jake), Quartermaster Jorren Vale; Art (as Nessa)
+Location: Vale's workshop at the Academy
+Question: How did the Odyssey Suit's phasing perform in the Runa assassination trial (`FIGHT-ASC-0210`)?
+Result: Deliberate intent-based control throughout, entirely the suit's phasing. **The data:** the same drain as normal full-body phasing, nothing extra for full submersion in rock; no lag or instability, per the suit's records; Phill's passive regeneration covered it. **Vale's reading:** the suit got him into position and gave him planning time, and his skills and second attack won. Vale keeps a suit-only clip for study and proposes Supervised Field Trials with instructor approval. **Retcon (owner):** the Valhal-gate challenge clip shown first never happened.
+Related: FIGHT-ASC-0210
+Tags: #odyssey-suit #phasing #vale #crafting #academy
+Source: callback 245.
+

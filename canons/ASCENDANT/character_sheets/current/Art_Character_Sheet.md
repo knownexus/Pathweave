@@ -79,3 +79,10 @@ Warm and affectionate but not soft-headed; practical about painful decisions, at
 - Same person under the cover; memories and abilities fully retained, no restriction. Knows everyone's real identity; unfamiliarity is a performance.
 - **Only Phill and Art know.** Publicly she and Jake (Phill) met once near admissions (cookie); Vi, Charlie and Eli are strangers. Drops the act only in genuine privacy with Phill.
 - Cover facts: `../covers/Nessa_cover_of_Art.md`.
+
+## 15 November (afternoon) — (ALT-SYNC-20261116-140; callbacks 242–246)
+- **Told of the engagement** at the Academy duck-pond gazebo, last of Phill's partners by design. She's staying: "Love, I didn't come here planning to leave you." She wants the spontaneous visits and "hugs" kept, and agreed: "Hugs."
+- **Joint projects:** Director of Ducks; an archery range she helps design; a hugging room; a duck pond.
+- **Next:** she wants to talk to Umbra about it, not yet.
+- **Name:** Phill's nickname for her, suggested as a name; she made it her true name (owner).
+- **Nessa:** undisguised; only Phill and Art know. Pranked Vale with invisible Phill; Vale invites her to bring equipment problems. Toured the library and saw the two Legacies.

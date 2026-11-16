@@ -628,3 +628,22 @@ Owner OOC rulings issued in play (the corrected version controls):
 - **Icon fix:** the SYNC127 line above ("Umbra's icon is the moon 🌙") is superseded by the SYNC135 ruling **🌑**. The Umbra sheet and `00` are fixed.
 - **Export losses (not reconstructed):** `-002` 0010–0012 (moves 30–32, the marks, the officer barrage that removed Runa and Kjell; the owner's FEN before 32 is `2r2b1r/3k1p1p/3P4/1q2p1P1/1p6/1P2BP2/2PR1Q2/1K5R w - - 0 32`) and the reply to `-004` 0020 (0022 answers both requests).
 - **Out-of-band commit:** the Lord Vile reference was committed straight to `main` as `ae2fa45` from ChatGPT. It was reviewed in this sync: inspiration only, no new powers, kept from Umbra.
+
+## Rulings and corrections — (ALT-SYNC-20261116-140; sources `TX-ASC-20261115-021`–`-030` ("Pathweave status" 23:58Z, 235 msgs), `TX-ASC-20261116-001`–`-003` (promoted sandbox and owner repair), callbacks 242–246)
+- **Discarded branch (owner):** `TX-ASC-20261115-007`–`-008` (CAP 122–123), including **Jake vs Shadow Jake, never happened**. Remove it entirely. The canonical path is `-006` → the promoted sandbox `TX-ASC-20261116-001`–`-002` → `-009` → `-021`.
+- **CANON139 source:** the owner supplied the sandbox export, which partly resolves `GAP-NONCANON-20261115-001`. 23 replies are still missing (`GAP-ASC-20261116-001`).
+- **Retcon (owner): the Valhal-gate challenge clip shown to Vale (`-027` 0007–0010) never happened.** Phill showed only the suit recording. Vale did not see or recognise "Vi" and knows nothing of the tournament. Phill's own perspective wouldn't have shown the others anyway.
+- **Retcon (owner, `-028` 0009):** Phill set the facility to **1:1** when he left to see Art, and restored 300:1 on returning with her (`-030` 0019).
+- **Covenants (owner):** **Umbra and Jake kept their Covenants with Phill from the Runa defence scenario.** Theirs are agreements to communicate visually and with audio, not chosen–chooser like Artemis's. **Caleb's was temporary and was released after the chess siege.** `~umbra:` was valid; the assistant's refusal (`-021` 0022, "established only for Artemis") was wrong. This supersedes "Umbra is not on the Covenant network" for messaging.
+- **Vex icons (owner, `-024` 0007, `-028` 0011):** never default to 🦊, which is Phill's alone. The assistant gave 🦊 to Viridia, Umbra and Art. Viridia has no icon.
+- **Art at the Academy (owner, `-030` 0023 and in chat):**
+  - **Not disguised:** Nessa looks exactly like Art, and the fun is pretending not to know Phill.
+  - **Never seen:** Umbra, Jake and Caleb have **never actually seen her**; she sits at the back of class or walks past, and has never drawn their attention.
+  - **Who knows:** only Phill and Art know. Umbra will be told in future; Jake and Caleb get denials.
+- **Engagement context (owner):** Art's pending talk with Umbra is about the engagement. The assistant twice recast it as about the Nessa secret (`-028` 0010, `-030` 0020).
+- **Art's name (owner):** "Art" was **Phill's nickname for her, which he suggested as a name; she took it and made it her true name.** This refines `07` rule 19 ("she chose the name").
+- **Villy's snake form is green and black** (owner; shown when he met his family again in Phill's soul space). Billy's dark green-black Coalition form has different markings.
+- **Art's hair:** silver-white pixie cut, per her profile (`01`); not an invention.
+- **"Heir apparent" (owner):** Phill's joke about Aven. Never discussed or agreed; not established.
+- **The siege "facility" dissolved at `-003` 0046** was the siege fortress around the chess lounge. Phill's private facility (library, labs, suites) still stands; he gives Art its tour.
+- **Missing reply repaired:** the owner supplied the reply after `-022` 0015 (`TX-ASC-20261116-003`). CAP 128 supplies the two after `-024` 0005–0006.

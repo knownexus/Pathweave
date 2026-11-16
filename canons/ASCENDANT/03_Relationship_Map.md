@@ -1119,7 +1119,7 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 - **Valdemar ↔ Bertram:** Valdemar keeps the automaton that shot him, named Bertram by Phill. It retains its targeting solution on him.
 - **Phill ↔ Valdemar:** they had a real fight (B-grade output, no Authority, no Transcendences) and Phill won it. Warrior's grip; "Swing hard good. Apparently swing smart even fucking better." Valdemar has found no Chosen yet and leads the siege attack.
 - **Phill ↔ Valhal instructors:** the veteran (unnamed, he) wants drinks and a rematch against the bow. **Runa** (defensive instructor) respects him ("I believe you") after losing the assassination and defence exercises; **Kjell** ("I hate assassins") and **Siv** are her picks.
-- **Phill ↔ Umbra:** "my queen"; she "stabbed", "pushed" and "caught" for him. "As long as we want until we're married… then I'm cuddling my wife." She is not on the Covenant network but is on the room's exception list.
+- **Phill ↔ Umbra:** "my queen"; she "stabbed", "pushed" and "caught" for him. "As long as we want until we're married… then I'm cuddling my wife." She is not on the Covenant network *(the siege command network; she holds her own communication Covenant with Phill, owner `ALT-SYNC-20261116-140`)* but is on the room's exception list.
 - **Phill ↔ Villy's family:** Phill playfully offers to be Aven's "responsible male adult". Aven gets official credit for the question that helped Villy break in. Villy calls the problem "genuinely enjoyable".
 - **Phill ↔ Aeon:** Phill told Aeon of his engagement and that Villy's wife and daughter are alive (Villy to explain). Aeon congratulated Umbra; they have known each other for eras.
 - **Phill ↔ Caleb's family:** Phill met **Maja** (video, then in person) and **Adam**, a young man of about 15–16. Caleb had withheld his name, age and gender. "Son of Judge Thayne. Who is the bad influence?"
@@ -1132,3 +1132,18 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 - **Phill ↔ Villy:** Villy insisted on meeting Phill's unimproved model of him ("if he turns out to be a complete idiot, I'm blaming the researcher").
 - **Aven ↔ Phill's models:** she tested Shadow Villy ("Father would want to know why Mother said no first") and likes "having two Fathers". **Saelira's rule:** the models share nothing private about others without agreement.
 - **Mira:** referee; rang the bell once, for Phill's "excessive smugness".
+
+## Currentization — (ALT-SYNC-20261116-140; sources `TX-ASC-20261115-021`–`-030` ("Pathweave status" 23:58Z, 235 msgs), `TX-ASC-20261116-001`–`-003` (promoted sandbox and owner repair), callbacks 242–246)
+- **Phill ↔ Art:** told of the engagement privately at the duck-pond gazebo, last of his partners by design ("so I could get this right"). "Love, I didn't come here planning to leave you." Told last stung a little.
+  - **Defaults, not priorities:** Umbra is home most nights and the domestic default. Plans continue, and the spontaneous visits and "hugs" are kept.
+  - **Joint projects:** an archery range (she helps design), a hugging room, a duck pond; she is Director of Ducks.
+  - **Next:** she wants to talk to Umbra about it (not yet). She has seen the library and Legacies; they play strangers at the Academy.
+- **Phill ↔ Umbra:**
+  - **The sandbox (callback 242):** the arbiter; his old breakup shared through a one-way interface. She separates knowing from compelling on [Precognative Analysis], and has not consented. "Mine. My little moon." / "And yours because I choose to be." The fiancée-only squeak; the Fiancée Complaints Department.
+  - **Wedding ideas:** a shadow handfasting ("a private harmony"), time alone before the ceremony, vows that sound like them, and Mira's happy tears.
+  - **Art:** Umbra let Phill tell Art alone first.
+- **Umbra and Jake ↔ Phill:** communication Covenants (owner).
+- **Aven ↔ Phill:** "Uncle Phill"; his bracelet-holder; she makes his top hat; author of the Snake Greeting proposal. **Villy ↔ Aven:** mlem, a hat fitting, "Papa Vilas"; he declines the "heir apparent" joke.
+- **Caleb ↔ Shadow Caleb:** "I see this is going to be educational." Maja and Adam like that it smiles.
+- **Phill (Jake) ↔ Vale:** a workbench prank and a field report. Vale: "You are welcome in my workshop, Jake… Next time, just tell me you have an idea." **Nessa ↔ Vale:** a standing invitation to bring equipment problems.
+- **Phill (Jake) ↔ Darin:** a friendly new acquaintance.

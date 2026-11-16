@@ -1782,72 +1782,139 @@ packages:
     id: TX-ASC-20261115-007
     date: 2026-11-15
     manifest: transcripts/sessions/2026-11-15/TX-ASC-20261115-007/manifest.yaml
-    semantic_index: pending
+    semantic_index: done
+    canon_status: discarded_branch  # owner, ALT-SYNC-20261116-140: this branch (incl. Jake vs Shadow Jake) never happened
   - order: 360
     id: TX-ASC-20261115-008
     date: 2026-11-15
     manifest: transcripts/sessions/2026-11-15/TX-ASC-20261115-008/manifest.yaml
-    semantic_index: pending
+    semantic_index: done
+    canon_status: discarded_branch  # owner, ALT-SYNC-20261116-140: this branch (incl. Jake vs Shadow Jake) never happened
   - order: 361
     id: TX-ASC-20261115-009
     date: 2026-11-15
     manifest: transcripts/sessions/2026-11-15/TX-ASC-20261115-009/manifest.yaml
-    semantic_index: pending
+    semantic_index: done
   - order: 362
     id: TX-ASC-20261115-010
     date: 2026-11-15
     manifest: transcripts/sessions/2026-11-15/TX-ASC-20261115-010/manifest.yaml
-    semantic_index: pending
+    semantic_index: done
   - order: 363
     id: TX-ASC-20261115-011
     date: 2026-11-15
     manifest: transcripts/sessions/2026-11-15/TX-ASC-20261115-011/manifest.yaml
-    semantic_index: pending
+    semantic_index: done
   - order: 364
     id: TX-ASC-20261115-012
     date: 2026-11-15
     manifest: transcripts/sessions/2026-11-15/TX-ASC-20261115-012/manifest.yaml
-    semantic_index: pending
+    semantic_index: done
   - order: 365
     id: TX-ASC-20261115-013
     date: 2026-11-15
     manifest: transcripts/sessions/2026-11-15/TX-ASC-20261115-013/manifest.yaml
-    semantic_index: pending
+    semantic_index: done
   - order: 366
     id: TX-ASC-20261115-014
     date: 2026-11-15
     manifest: transcripts/sessions/2026-11-15/TX-ASC-20261115-014/manifest.yaml
-    semantic_index: pending
+    semantic_index: done
   - order: 367
     id: TX-ASC-20261115-015
     date: 2026-11-15
     manifest: transcripts/sessions/2026-11-15/TX-ASC-20261115-015/manifest.yaml
-    semantic_index: pending
+    semantic_index: done
   - order: 368
     id: TX-ASC-20261115-016
     date: 2026-11-15
     manifest: transcripts/sessions/2026-11-15/TX-ASC-20261115-016/manifest.yaml
-    semantic_index: pending
+    semantic_index: done
   - order: 369
     id: TX-ASC-20261115-017
     date: 2026-11-15
     manifest: transcripts/sessions/2026-11-15/TX-ASC-20261115-017/manifest.yaml
-    semantic_index: pending
+    semantic_index: done
   - order: 370
     id: TX-ASC-20261115-018
     date: 2026-11-15
     manifest: transcripts/sessions/2026-11-15/TX-ASC-20261115-018/manifest.yaml
-    semantic_index: pending
+    semantic_index: done
   - order: 371
     id: TX-ASC-20261115-019
     date: 2026-11-15
     manifest: transcripts/sessions/2026-11-15/TX-ASC-20261115-019/manifest.yaml
-    semantic_index: pending
+    semantic_index: done
   - order: 372
     id: TX-ASC-20261115-020
     date: 2026-11-15
     manifest: transcripts/sessions/2026-11-15/TX-ASC-20261115-020/manifest.yaml
-    semantic_index: pending
+    semantic_index: done
+  - order: 373
+    id: TX-ASC-20261115-021
+    date: 2026-11-15
+    manifest: transcripts/sessions/2026-11-15/TX-ASC-20261115-021/manifest.yaml
+    semantic_index: done
+  - order: 374
+    id: TX-ASC-20261115-022
+    date: 2026-11-15
+    manifest: transcripts/sessions/2026-11-15/TX-ASC-20261115-022/manifest.yaml
+    semantic_index: done
+  - order: 375
+    id: TX-ASC-20261115-023
+    date: 2026-11-15
+    manifest: transcripts/sessions/2026-11-15/TX-ASC-20261115-023/manifest.yaml
+    semantic_index: done
+  - order: 376
+    id: TX-ASC-20261115-024
+    date: 2026-11-15
+    manifest: transcripts/sessions/2026-11-15/TX-ASC-20261115-024/manifest.yaml
+    semantic_index: done
+  - order: 377
+    id: TX-ASC-20261115-025
+    date: 2026-11-15
+    manifest: transcripts/sessions/2026-11-15/TX-ASC-20261115-025/manifest.yaml
+    semantic_index: done
+  - order: 378
+    id: TX-ASC-20261115-026
+    date: 2026-11-15
+    manifest: transcripts/sessions/2026-11-15/TX-ASC-20261115-026/manifest.yaml
+    semantic_index: done
+  - order: 379
+    id: TX-ASC-20261115-027
+    date: 2026-11-15
+    manifest: transcripts/sessions/2026-11-15/TX-ASC-20261115-027/manifest.yaml
+    semantic_index: done
+  - order: 380
+    id: TX-ASC-20261115-028
+    date: 2026-11-15
+    manifest: transcripts/sessions/2026-11-15/TX-ASC-20261115-028/manifest.yaml
+    semantic_index: done
+  - order: 381
+    id: TX-ASC-20261115-029
+    date: 2026-11-15
+    manifest: transcripts/sessions/2026-11-15/TX-ASC-20261115-029/manifest.yaml
+    semantic_index: done
+  - order: 382
+    id: TX-ASC-20261115-030
+    date: 2026-11-15
+    manifest: transcripts/sessions/2026-11-15/TX-ASC-20261115-030/manifest.yaml
+    semantic_index: done
+  - order: 383
+    id: TX-ASC-20261116-001
+    date: 2026-11-16
+    manifest: transcripts/sessions/2026-11-16/TX-ASC-20261116-001/manifest.yaml
+    semantic_index: done
+  - order: 384
+    id: TX-ASC-20261116-002
+    date: 2026-11-16
+    manifest: transcripts/sessions/2026-11-16/TX-ASC-20261116-002/manifest.yaml
+    semantic_index: done
+  - order: 385
+    id: TX-ASC-20261116-003
+    date: 2026-11-16
+    manifest: transcripts/sessions/2026-11-16/TX-ASC-20261116-003/manifest.yaml
+    semantic_index: done
 active_spool:
   id: TX-ASC-LIVE-001
   path: canons/ASCENDANT/transcript_archive/live_spools/12_LIVE_RAW_TRANSCRIPT_PART17.md
@@ -1903,4 +1970,15 @@ gaps:
     resolved_by: TX-ASC-20261019-025
   - id: GAP-ASC-20261022-001
     path: transcripts/gaps/GAP-ASC-20261022-001.yaml
+    status: unresolved
+  - id: GAP-ASC-20261115-001
+    path: transcripts/gaps/GAP-ASC-20261115-001.yaml
+    status: resolved
+    resolved_by: TX-ASC-20261116-003
+  - id: GAP-ASC-20261115-002
+    path: transcripts/gaps/GAP-ASC-20261115-002.yaml
+    status: resolved
+    resolved_by: TX-ASC-20261115-013
+  - id: GAP-ASC-20261116-001
+    path: transcripts/gaps/GAP-ASC-20261116-001.yaml
     status: unresolved

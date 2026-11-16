@@ -1,0 +1,17 @@
+schema: pathweave-transcript-gap/v1
+gap_id: GAP-ASC-20261116-001
+canon: ASCENDANT
+status: unresolved
+date_recorded: 2026-11-16
+coverage_repair: ALT-SYNC-20261116-140
+meaning: |
+  The owner's export of the promoted sandbox sequence (TX-ASC-20261116-001/-002, 61 msgs; formerly
+  GAP-NONCANON-20261115-001) is missing 23 assistant replies: after -001 msgs 0001, 0004-0010 and after -002
+  msgs 0005, 0008-0010, 0013-0016, 0019-0022, 0025-0027. They include the opening comparison results, Umbra's
+  replies about Phill feeling he must "pass the benchmark", the Arthur reply, and the narration of the Bloodline
+  reaction. Canon for those turns rests on the owner's promotion (ALT-CANON-20261115-139) and the event record
+  reference/2026-11-15_Shadow_Model_Trust_And_Fiancee_Promotion.md, not on quotations.
+source_receipt: canons/ASCENDANT/transcripts/sessions/2026-11-16/TX-ASC-20261116-001/manifest.yaml
+last_exact_before_gap: "True, but it does mean I can ask interesting questions."
+first_exact_recoverable_text: "Umbra's expression changes immediately."
+repair_rule: Import only an exact later export or owner-supplied copy. Never reconstruct from the event record or summaries.
