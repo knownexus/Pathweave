@@ -6,7 +6,7 @@
 
 **Maintenance:** a `[[checkpoint]]`/`[[sync]]` that starts, changes or finishes a creation or project updates this file in the same commit, after authoritative canon is updated (`control/00h` §3). Phill never maintains it by hand. Reorganised into one file at `ALT-SYNC-20261101-071`.
 
-**Status words:** **Done** (finished on page) · **Done off-screen** (owner ruling) · **Active** (being worked on or tested) · **Promised** · **Proposed** · **Stalled**.
+**Status words:** **Done** (finished on page) · **Done off-screen** (owner ruling) · **Active** (being worked on or tested) · **Promised** · **Proposed** · **Stalled**. **OOC design-only proposals** are explicitly identified and do not establish in-world decisions, commitments or item possession.
 
 ## Part 1 — Quick index
 
@@ -52,6 +52,23 @@
 | Time-perware | Phill (with Aeon, Mira) | Not established | Stalled |
 | Enchanted pajamas | Phill, Umbra, Jake Thayne, Caleb | Not established | Promised |
 | Chocolate cake for Varun's tea | Keth Varun's tea | — | Decorated; delivery pending |
+| **Black Meridian** | Siege operators / future Phill project | Divine (target) | Proposed — OOC design only; unbuilt |
+| **The Last Whisper** | Specialist assassin / possible Court candidate | Divine (target) | Proposed — OOC design only; unbuilt |
+| **Crownbreaker** | Heavy assault specialist | Divine (target) | Proposed — OOC design only; unbuilt |
+| **Murder of Crows** | Elite assassin / multi-target specialist | Divine (target) | Proposed — OOC design only; unbuilt |
+| **Veil of the Unnamed** | Court operatives, pending Umbra's consideration | Sacred (target) | Proposed — OOC design only; unbuilt |
+| **Blackroom Stakes** | Court teams, pending Umbra's consideration | Mythical (target) | Proposed — OOC design only; unbuilt |
+| **Second Exit** | Court operatives, pending Umbra's consideration | Sacred (target) | Proposed — OOC design only; unbuilt |
+| **Moth-Eaten Key** | Court infiltration teams, pending Umbra's consideration | Mythical (target) | Proposed — OOC design only; unbuilt |
+| **Gravedust** | Court infiltration teams, pending Umbra's consideration | Legendary (target) | Proposed — OOC design only; unbuilt |
+| **Hat of Plausible Deniability** | Phill / whimsical demonstrations | Sacred (target) | Proposed — OOC design only; unbuilt |
+| **Operation Quackpocalypse** | Phill / deliberately ridiculous field support | Mythical (target) | Proposed — OOC design only; unbuilt |
+| **Tea Break Contingency** | Phill / squad support | Legendary (target) | Proposed — OOC design only; unbuilt |
+| **The Quiet Between Hunts** | Umbra; private wedding gift concept, not committed or presented | Divine (target) | Proposed — OOC design only; unbuilt |
+| **Waystone Array** | Future transport infrastructure / possible authorised recipients | Sacred (target) | Proposed — OOC design only; unbuilt |
+| **The Wandering Forge** | Phill, potential long-term personal crafting project | Divine (target) | Proposed — OOC design only; unbuilt |
+| **Kestrel** | Phill / assassin or specialist hunter | Mythical (target) | Proposed — OOC design only; unbuilt |
+| **Twin Verdict** | Phill; only if he chooses to reforge his present blades | Divine (target) | Proposed — OOC design only; unbuilt |
 
 ## Part 2 — Equipment and items
 
@@ -130,6 +147,255 @@
 | Artemis's reusable hunting aid | Proposed | Uncrafted and unfinalized. | `05_Open_Threads…` items 8 / 21 |
 | Art's interactive Vex tattoo | Proposed | Art wants one someday; no design or placement. | `05_Open_Threads…` item 12 |
 | Cross-species bowmaking courses; free bowcraft / bow-maintenance teaching | Proposed | Teaching ideas, including commission-as-teaching pieces. | `05_Open_Threads…` items 14 / 16 and the free-bowcraft line |
+
+### OOC design catalogue — 16 November 2026 (not yet established in-story)
+
+**Source / status:** Owner-directed equipment brainstorming in the current Pathweave chat (16 November 2026); this section records proposed ideas, not a transcript-verified scene or a canonical act of crafting. Nothing below was built, named or gifted in-world, commissioned, shown to Umbra, accepted by the Court, or added to anyone's inventory. **Rarities are design targets only**, not Identify results. The owner may select, change or reject individual designs later. Proposed interfaces and charges obey actual Records, costs, permissions and stronger opposing authority; they do not grant Phill's Class skills or Transcendences wholesale.
+
+**Crafting approach:** These are equipment-first designs informed by [Crafter of Unbound Worth], its precise separation and Record inheritance, interfaces between incompatible systems, Shadowed Assembly and learned manual Class techniques. No new Profession, Class or Bloodline abilities are claimed.
+
+#### Divine offensive weapon concepts
+
+##### [Black Meridian (Divine)]
+
+**Intended use:** Monumental siege bow; anti-fortification. **Potential recipient:** Siege operators / future Phill project.
+
+A monumental siege bow built to destroy fortress-sized prey and heavily warded fortifications. Charges enormous projectiles and distributes their energy across successive layers of defence rather than exhausting the attack on the first barrier.
+
+**Proposed enchantments:**
+
+- **Fortress Draw:** Accumulates supplied mana and mechanical tension in a reinforced reservoir for an exceptionally powerful charged shot.
+- **Layerbreaker:** Distributes the projectile's stored power across successive impacts against multiple physical and magical defensive layers.
+- **Ruinseed:** On penetration, releases a finite concentrated Desolation charge through connected structural supports to cause extensive internal damage.
+
+**Scope / caveat:** Requires genuinely supplied energy and successful penetration; opposing authority and Records still matter.
+
+##### [The Last Whisper (Divine)]
+
+**Intended use:** Specialist anti-defence assassination dagger. **Potential recipient:** Specialist assassin / possible Court candidate.
+
+A slender assassination blade intended for heavily protected targets. Its controlled phasing helps place an attack beyond conventional armour before a concentrated anti-magic charge disrupts immediate defensive responses.
+
+**Proposed enchantments:**
+
+- **Chosen Depth:** Passes through material and insufficiently protective wards, becoming tangible at a depth selected by the wielder; sufficiently strong protections may resist.
+- **Quietus:** On a successful stab, briefly suppresses nearby magical alarms and the target's immediate spell activation.
+- **Deadly Persistence:** Inflicts a Desolation-laced wound that resists magical healing and regeneration until its finite charge expires or is overcome.
+
+**Scope / caveat:** Not an automatic kill; does not erase a soul or ignore superior spatial or Record authority.
+
+##### [Crownbreaker (Divine)]
+
+**Intended use:** Anti-ward war-pick. **Potential recipient:** Heavy assault specialist.
+
+An immense war-pick designed to shatter enchanted armour, magical barriers and powerful defensive constructs. Concentrates destructive force at its point and exploits energy genuinely generated by an opponent's defence.
+
+**Proposed enchantments:**
+
+- **Siege Teeth:** Delivers concentrated Desolation through the striking tip, severely damaging reinforced material and compatible protective enchantments.
+- **Return Stroke:** Redirects a portion of blocking force or repulsion genuinely generated against the pick back into that impact.
+- **King's Ransom:** Stores some of the power released by disrupted magical defences for a stronger subsequent strike.
+
+**Scope / caveat:** Does not create force or energy without an actual source; no guaranteed breach against superior Records.
+
+##### [Murder of Crows (Divine)]
+
+**Intended use:** Swarm weapon bracelet with 64 enchanted blades. **Potential recipient:** Elite assassin / multi-target specialist.
+
+A black-metal bracelet holding sixty-four full-sized enchanted throwing blades within a sealed spatial magazine. The blades can attack in coordinated formations, be individually summoned to hand, or form a mobile defensive screen.
+
+**Proposed enchantments:**
+
+- **Black Flight:** Uses Shadow-driven trajectories to coordinate simultaneous attacks against assigned targets from numerous angles.
+- **Shared Sight:** Combines observations from deployed blades into a tactical picture of detected enemies, obstacles and incoming attacks.
+- **Circle of Knives:** Recalls available blades to intercept incoming attacks, reducing offensive coverage while the protective formation is active.
+
+**Scope / caveat:** Requires power and observable targeting information; constructs do not read minds or predict unobserved choices.
+
+#### Court of Shadows — equipment for Umbra to evaluate
+
+##### [Veil of the Unnamed (Sacred)]
+
+**Intended use:** Infiltration armour and multi-channel concealment. **Potential recipient:** Court operatives, pending Umbra's consideration.
+
+An assassin's hood and mantle meant to defeat coordinated searches, conceal the wearer's approach and furnish convincing alternative identities or escape trails.
+
+**Proposed enchantments:**
+
+- **Erased Approach:** Conceals sight, sound, scent and ordinary mana signatures while minimising the wearer's physical traces.
+- **Borrowed Face:** Reproduces a legitimately sampled cover appearance and compatible mana signature, without copying another person's soul or divine authority.
+- **Vanishing Act:** Deploys numerous convincing decoys and greatly strengthens concealment for a brief withdrawal.
+
+**Scope / caveat:** Strong observation and superior Record authority can contest these effects.
+
+##### [Blackroom Stakes (Mythical)]
+
+**Intended use:** Four-anchor temporary mission perimeter. **Potential recipient:** Court teams, pending Umbra's consideration.
+
+Four palm-sized anchors which form a temporary isolation perimeter around a room, corridor, building or courtyard during an assassination or extraction.
+
+**Proposed enchantments:**
+
+- **Quiet Zone:** Powerfully suppresses sound, routine magical messaging, scrying and signal transmission across the established perimeter.
+- **Selective Passage:** Lets the operator designate permitted channels and exits while maintaining isolation of the remainder.
+
+**Scope / caveat:** Finite power and area; destroyed anchors or stronger spatial and magical authorities can defeat containment.
+
+##### [Second Exit (Sacred)]
+
+**Intended use:** Single-use team extraction token. **Potential recipient:** Court operatives, pending Umbra's consideration.
+
+An emergency extraction token opening a brief passage to an authorised safehouse or prepared anchor for the bearer and willing companions, without requiring their own travel skills.
+
+**Proposed enchantments:**
+
+- **Last Passage:** Creates one bounded passage to a valid, consenting destination when sufficient power and destination permission remain.
+- **Clean Departure:** Closes the route promptly and suppresses residual magical travel traces to complicate pursuit.
+
+**Scope / caveat:** Cannot compel unwilling travellers or bypass superior boundary wards. Single use.
+
+##### [Moth-Eaten Key (Mythical)]
+
+**Intended use:** Discreet controlled breaching construct. **Potential recipient:** Court infiltration teams, pending Umbra's consideration.
+
+A compact mechanical construct for creating narrow temporary passages through stone, metal and sufficiently understood enchanted structures without a loud breach.
+
+**Proposed enchantments:**
+
+- **Silent Bore:** Cuts a passage with precisely controlled Desolation, containing rubble, noise and local magical disturbance.
+- **Perfect Patch:** Reinstates retained material behind the team and reconstructs compatible observed reinforcement, concealing the entry point.
+
+**Scope / caveat:** Cannot faithfully recreate ward structures it never understood or overcame.
+
+##### [Gravedust (Legendary)]
+
+**Intended use:** Post-operation forensic countermeasures. **Potential recipient:** Court infiltration teams, pending Umbra's consideration.
+
+A palm-sized case of enchanted shadow dust that rapidly cleans a limited scene and leaves a deliberate alternative explanation for investigators.
+
+**Proposed enchantments:**
+
+- **No Trace:** Collects and removes accessible blood, footprints, scent residue, ordinary mana traces and other evidence designated by the operator.
+- **False Conclusion:** Repairs superficial disturbance and lays a chosen, plausible false trail.
+
+**Scope / caveat:** Cannot erase witnesses, existing remote recordings or inaccessible Records.
+
+#### Fun and deliberately excessive designs
+
+##### [Hat of Plausible Deniability (Sacred)]
+
+**Intended use:** Top hat / emergency fortified combat emplacement. **Potential recipient:** Phill / whimsical demonstrations.
+
+An immaculate top hat that unfolds into an armoured mobile emplacement, sheltering a small group while deploying substantial magical firepower without losing its absurd formal appearance.
+
+**Proposed enchantments:**
+
+- **Formal Defences:** Expands into a heavily warded protective position against sustained physical and magical attacks.
+- **Hat Trick:** Creates twelve moving, convincing shadow-hat decoys, each able to fire real magical projectiles.
+- **Brimstone:** Turns the brim into a short-range circular artillery array fed by the hat's charged reservoir.
+
+**Scope / caveat:** No actual production, gift or demonstration has occurred.
+
+##### [Operation Quackpocalypse (Mythical)]
+
+**Intended use:** Deployable 64-duck shadow-construct tactical system. **Potential recipient:** Phill / deliberately ridiculous field support.
+
+A wind-up duck releasing sixty-four flying armoured shadow-duck constructs for scouting, carrying equipment, tactical harassment and limited attacks. The ducks retain their cheerful and deeply undignified appearance.
+
+**Proposed enchantments:**
+
+- **The Flock:** Deploys and coordinates sixty-four non-sapient units with independent scouting, courier and combat assignments.
+- **QUACK:** Combines the flock's stored energy into one powerful disruption volley or protective barrier, interrupting their individual operations.
+
+**Scope / caveat:** A humorous proposal, not an established autonomous lifeform or actual combat deployment.
+
+##### [Tea Break Contingency (Legendary)]
+
+**Intended use:** Warded expedition tea chest and field kitchen. **Potential recipient:** Phill / squad support.
+
+A fine travelling tea chest that unfolds into a warded field kitchen capable of feeding a squad and preparing potent restorative refreshments during dangerous expeditions.
+
+**Proposed enchantments:**
+
+- **Civilised Conditions:** Creates a compact, physically and magically protected shelter with kitchen and environmental controls.
+- **Medicinal Menu:** Prepares restorative and antitoxic meals or drinks using suitable supplied ingredients and recipes known to the operator.
+
+**Scope / caveat:** Does not conjure ingredients or create medicinal properties without an appropriate source.
+
+#### Personal wedding-gift design — for Umbra only
+
+##### [The Quiet Between Hunts (Divine, Umbra-bound (intended))]
+
+**Intended use:** Subject-governed portable residence / wedding-gift concept. **Potential recipient:** Umbra; private wedding gift concept, not committed or presented.
+
+A small dark-metal key engraved with two distinct shadow lines meeting at a doorway. It unfolds into a remarkably well-protected, fully habitable residence with living rooms, library and reading spaces, kitchen, private rooms and gardens. Initial furnishing concept: two comfortable chairs, a table for books, tea and paperwork, and space for Umbra's choices.
+
+**Proposed enchantments:**
+
+- **Unfolded Sanctuary:** Establishes a self-contained habitable residence with powerful wards, environmental controls and storage. May be relocated along permitted spatial routes when safe.
+- **A House Still Growing:** Allows Umbra to extend and redesign rooms, furnishings and enchantments using real supplied materials and resources, while preserving lived-in changes.
+- **Her Key:** Gives Umbra exclusive control over access, thresholds and development, with no hidden maker authority, tracking, coercive access or veto reserved to Phill.
+
+**Scope / caveat:** Separate from the already-made engagement ring, Umbra's private Shadow Realm garden and the unbuilt joint poison garden. Reflects the ordinary shared evenings she values without presuming her future decisions, a marriage or a gift already given.
+
+#### Additional requested designs — earlier favourites and reforgings
+
+##### [Waystone Array (Sacred)]
+
+**Intended use:** Eight-anchor secure travel network. **Potential recipient:** Future transport infrastructure / possible authorised recipients.
+
+Eight transport waystones designed to form a persistent network of bidirectional passages between installed, secured and mutually authorised destinations. Capable of moving willing parties and bulky cargo without requiring personal teleportation skills.
+
+**Proposed enchantments:**
+
+- **Bounded Crossing:** Opens stable, bidirectional passages between functioning, mutually authorised stones when sufficient power is provided.
+- **Sovereign Threshold:** Lets each destination owner independently grant, restrict or revoke access; permissions are enforced on entry rather than assumed from network membership.
+- **Whole Passage:** Maintains whole-subject crossing boundaries and closes safely rather than leaving a partially transferred traveller on interruption.
+
+**Scope / caveat:** Still subject to opposing spatial protections and actual destination permission. Not the same as Caleb's conditional family-home teleport proposal, which remains unbuilt and unapproved.
+
+##### [The Wandering Forge (Divine)]
+
+**Intended use:** Portable master-artificer workshop. **Potential recipient:** Phill, potential long-term personal crafting project.
+
+An entire high-end artificer's workshop folded into a portable spatial reliquary, housing independently controlled forges, enchantment stations, refinement facilities and autonomous precision tools. Intended to enable exceptionally difficult crafting away from a permanent workshop.
+
+**Proposed enchantments:**
+
+- **Thousandfold Workshop:** Sustains many simultaneously configured and isolated operations, with distinct physical and mana conditions and interfaces for otherwise incompatible processes.
+- **Unbroken Work:** Protects surviving components and recorded work states during movement or failure, isolates destructive cascades and permits resumption from genuinely retained stages.
+
+**Scope / caveat:** Requires materials, power, skilled supervision and genuine craft knowledge; cannot recreate lost substances or guarantee rarity.
+
+##### [Kestrel (Mythical)]
+
+**Intended use:** Upgraded folding assassin's warbow. **Potential recipient:** Phill / assassin or specialist hunter.
+
+A compact folding warbow for confined combat and covert carry. Expands to full hunting geometry, delivers power far exceeding its stored dimensions and can produce and launch magical arrows without conventional ammunition.
+
+**Proposed enchantments:**
+
+- **Pocket Warbow:** Folds to a compact carry form and instantly deploys into a reinforced full-sized warbow; changing form does not cost the weapon its prepared draw.
+- **Overdraw Reservoir:** Captures the wielder's supplied physical effort and mana in a reinforced tension reserve to support sustained aim and exceptionally powerful armour-piercing shots.
+- **Shadow Magazine:** Forms piercing, broadhead or blunt shadow arrows from supplied mana or a charged reservoir, without manual reloading.
+- **Corner Shot:** Permits one selected, bounded mid-flight turn along a route the archer has genuinely identified; no independent target finding.
+
+**Scope / caveat:** This supersedes only the earlier OOC Legendary Kestrel concept; no earlier Kestrel was canonically made. Stronger defensive Records can defeat the projectile.
+
+##### [Twin Verdict (Divine)]
+
+**Intended use:** Future reforging of Phill's existing complementary short swords. **Potential recipient:** Phill; only if he chooses to reforge his present blades.
+
+A proposed Divine evolution of Phill's existing two short swords, preserving the Shadow-oriented and Desolation-oriented blades as distinct weapons with their original histories. The pair is designed for lethal close-range transitions against enemies with substantial armour, magical defences and regeneration.
+
+**Proposed enchantments:**
+
+- **Nightfall Edge (Shadow sword):** Selectively phases through insufficiently protective material and can deliver a close-range strike through a genuinely accessible shadow opening, returning tangible at a selected point.
+- **Terminus Edge (Desolation sword):** Drives concentrated Desolation through armour, wards and maintained reinforcement on contact, leaving wounds resistant to regeneration for a bounded period.
+- **Answering Fangs (paired effect):** A real opening or exposed defensive weakness created by one sword can be exploited with enhanced alignment and energy concentration by the other; the next hit is not guaranteed.
+- **Unbroken Pair:** Repairs damage from compatible supplied material while preserving each blade's distinct surviving Records and development, without resetting them to a historical template.
+
+**Scope / caveat:** Future design only: Phill's present paired short swords remain completed and unchanged until an actual in-story refounding is chosen and accomplished. Neither sword copies Phill's Transcendent skills.
 
 ### Stalled
 
