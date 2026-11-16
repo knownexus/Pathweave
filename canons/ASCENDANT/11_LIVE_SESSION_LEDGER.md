@@ -4,16 +4,16 @@
 
 **Legacy naming note:** this canon was named `ALT` before 2026-10-10. Historical checkpoint/sync/coverage IDs retain their original prefixes.
 
-**Ledger rotation note (latest):** exact active ledger after `ALT-SYNC-20261114-130` archived **verbatim** at `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261114-130.md` (Git blob `e9e1288dc2ae8ac54a89987928270c8e53fb0e59`). Previous rotation: `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261113-126.md` (Git blob `45102564202e3dab595d2ea9013970fa2a38b7f2`); the full archive list is under "Durable prior boundary". The live file retains current metadata, PENDING/PARTIAL items, unresolved coverage, and the latest checkpoint and sync.
+**Ledger rotation note (latest):** exact active ledger after `ALT-CANON-20261115-139` archived **verbatim** at `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-CANON-20261115-139.md` (Git blob `18ec67113d348f3aa22d14c437926bdd6a7fbbd6`). Previous rotation: `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261114-130.md` (Git blob `e9e1288dc2ae8ac54a89987928270c8e53fb0e59`). Earlier: `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261113-126.md` (Git blob `45102564202e3dab595d2ea9013970fa2a38b7f2`); the full archive list is under "Durable prior boundary". The live file retains current metadata, PENDING/PARTIAL items, unresolved coverage, and the latest checkpoint and sync.
 
 ## Ledger Metadata
 - Branch ID: `ASCENDANT` (legacy ID: `ALT`)
 - Parent fork: ROOT (legacy `MAIN`) at `CP-20261002-004 / SYNC-20261002-003`
-- Last checkpoint ID: `ALT-CP-20261115-055` (explicit full-scene canon import)
+- Last checkpoint ID: `ALT-CP-20261116-056`
 - Last successful **complete** safe-canon sync ID: `ALT-SYNC-20261022-033`
-- Latest sync attempt: `ALT-SYNC-20261115-138` (`PARTIAL — "Pathweave Status Update" exports indexed; older provenance/coverage remain unresolved`)
-- Next checkpoint sequence: `056`
-- Pending/PARTIAL ASCENDANT checkpoints: `0` story deltas still awaiting promotion; earlier partial provenance remains open. **Only resume point: `ALT-CP-20261115-055` in `00_CURRENT_STATE.md`.** Literal sandbox gap `GAP-NONCANON-20261115-001` remains unresolved.
+- Latest sync attempt: `ALT-SYNC-20261116-140` (`PARTIAL — "Pathweave status" export and promoted sandbox indexed; older provenance/coverage remain unresolved`)
+- Next checkpoint sequence: `057`
+- Pending/PARTIAL ASCENDANT checkpoints: `0` story deltas still awaiting promotion; earlier partial provenance remains open. **Only resume point: `ALT-CP-20261116-056` in `00_CURRENT_STATE.md`.** The sandbox gap `GAP-NONCANON-20261115-001` is partly resolved by `TX-ASC-20261116-001`–`-002`; 23 replies remain missing (`GAP-ASC-20261116-001`).
 - Pending named coverage-repair items tracked here: `10`
 - Pending named coverage repairs: `ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVERAGE-REPAIR-20261007-002`, `ALT-COVERAGE-REPAIR-20261011-005`, `ALT-COVERAGE-REPAIR-20261018-010`, `ALT-COVERAGE-REPAIR-20261018-011`, `ALT-COVERAGE-REPAIR-20261018-012`, `ALT-COVERAGE-REPAIR-20261019-013`, `ALT-COVERAGE-REPAIR-20261019-014`, `ALT-COVERAGE-REPAIR-20261021-015`, `ALT-COVERAGE-REPAIR-20261022-016`.
 
@@ -98,85 +98,39 @@ Checkpoints `ALT-CP-20261113-051` and `-052` are historical, not resume points. 
 ## ALT-CP-20261114-053 — Chess siege about to begin (historical, not a resume point)
 **Status:** MERGED by `ALT-SYNC-20261114-127`. Endpoint: `TX-ASC-20261114-025` msg 0014. Superseded by `ALT-CP-20261115-054`.
 
-## ALT-SYNC-20261114-131 — Adam Thayne character entry (no story change)
-**Status:** PARTIAL (maintenance merged; older items remain). **Source:** owner report in chat (2026-11-14): the loader returned `PARTICIPANTS_UNRESOLVED` because it could not resolve **Adam** (nor "Adam Thayne"); Adam had no Character Bible entry. Added `01` entry **Adam Thayne** (**Adam**), Caleb and Maja's son, about 15–16, and marked the old "child's sex not stated" line superseded. **Rule:** anyone named on a `**Present:**` line must have a bold-name entry in `01` (or a character sheet) first.
-**Targets:** `01`, `11` (plus a rotation of SYNC127–130 to keep the startup core under budget). Checkpoint `ALT-CP-20261114-053` retained; next checkpoint sequence `054`.
+## Rotated MERGED and safe-PARTIAL records (`ALT-SYNC-20261114-131` through `ALT-CANON-20261115-139`)
+Preserved verbatim in `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-CANON-20261115-139.md` (Git blob `18ec67113d348f3aa22d14c437926bdd6a7fbbd6`). Covers the Adam entry and startup slimming (SYNC131–132), the voice-block passes (SYNC133–137), the "Pathweave Status Update" sync (INDEX024, CP054, SYNC138) and the owner-promoted sandbox import (CP055/CANON139). All were MERGED or PARTIAL with every safe fact merged; CP054 and CP055 are historical, not resume points.
 
-## ALT-SYNC-20261114-132 — Startup core slimmed; dense-notation pilot (no story change)
-**Status:** PARTIAL (maintenance merged; older items remain). **Source:** owner request in chat (2026-11-14): reduce the `[[start]]` core set; pilot the dense-notation rule on `07` Part B.
-- **`00_CURRENT_STATE.md`:** the Academy names table, Commitments, Open threads and maintenance boundaries moved verbatim to `reference/Current_State_Background.md` (on demand). The naming ruling and "Umby" stay. Header, memory state and Resume instruction are unchanged.
-- **`07`:** the file preamble and the Part A concept catalogue moved verbatim to `07b`; the Part A divergence rule stays. **Pilot:** B.1 rules 1–21 rewritten in dense notation; prose original verbatim in `07b` and controls on any doubt. 10,260 -> 9,155 bytes (−11%).
-- **Ledger:** the CP031, SYNC081 and SYNC082 bodies reduced to status stubs (verbatim in the `-130` archive). Carries the SYNC131 tidy commit that missed PR #105.
-**Targets:** `00`, `07`, `07b`, `11`, new `reference/Current_State_Background.md`. Checkpoint `ALT-CP-20261114-053` retained; next checkpoint sequence `054`.
+## ALT-INDEX-20261115-025 — "Pathweave status" export and the promoted sandbox
+**Status:** MERGED by `ALT-SYNC-20261116-140`.
+**Sources:**
+- **The export:** owner export 2026-11-15T23:58Z (`TX-ASC-20261115-021`–`-030`, 235 msgs, 10 parts; callbacks 243–246).
+- **The sandbox:** the owner's export of the promoted sandbox (`TX-ASC-20261116-001`–`-002`, 61 msgs; callback 242).
+- **Repair:** the owner-supplied reply `TX-ASC-20261116-003`.
 
-## ALT-SYNC-20261114-133 — Voice-block pilot (no story change)
-**Status:** PARTIAL (maintenance merged; older items remain). **Source:** owner request in chat (2026-11-14): make character retrieval consistent and less prone to drift; pilot on Valdemar, Umbra and Villy.
-- New `character_sheets/00_VOICE_BLOCKS.md`, the canonical voice per character: identity and address, register, rhythm, lexicon±, never-locks, contrast pairs, shifts, and 3 verbatim exemplars each, all checked against their cited messages. It folds in the owner corrections from `08`.
-- Each of the three sheets has a "Settled portrait — read first" at the top pointing to the block. Its dated history stays below and yields to the portrait.
-- New `07a` §26 sets when to load the blocks. The character-sheets index points to the file.
-**Targets:** `07a`, `11`, the three sheets, the character-sheets index, the new voice file. Checkpoint `ALT-CP-20261114-053` retained; next checkpoint sequence `054`.
+**Overlap:**
+- CAP 125–135 (`TX-ASC-20261115-010`–`-020`) are contained in the export. CAP 128 (`-013`) also supplies the two replies missing after `-024` 0005–0006 (`GAP-ASC-20261115-002`).
+- CAP 124 (`-009`) equals sandbox `-002` 0040–0041.
+- **CAP 122–123 (`-007`–`-008`) are a discarded branch (owner): never happened.**
 
-## ALT-SYNC-20261114-134 — Voice blocks extended to the main group (no story change)
-**Status:** PARTIAL (maintenance merged; older items remain). **Source:** owner in chat (2026-11-14): extend the voice-block pilot to the rest of the main group.
-- `character_sheets/00_VOICE_BLOCKS.md` gains blocks for Phill, Jake, Caleb, Artemis, Mira, Art, Eve, Aeon, Miranda and Arnold.
-  - Phill's block covers only assistant-authored connective lines (he stays player-controlled).
-  - Arnold has no on-page dialogue, so his block uses book canon and has no exemplars (do not invent any).
-- All 36 exemplars in the file are verbatim and checked character-for-character against their cited message. Transcript-wide numbering is used for multi-shard packages.
-- Each of the ten sheets has a "Settled portrait — read first" pointing to its block. The character-sheets index lists the coverage.
-**Targets:** the voice file, ten current sheets, the character-sheets index, `11`. Checkpoint `ALT-CP-20261114-053` retained; next checkpoint sequence `054`.
+**Gaps:**
+- `-022` after 0015: repaired by `-003` (`GAP-ASC-20261115-001`).
+- The sandbox lacks 23 replies (`GAP-ASC-20261116-001`).
 
-## ALT-SYNC-20261114-135 — Voice blocks: nuance pass and owner rulings (no story change)
-**Status:** PARTIAL (maintenance merged; older items remain). **Source:** owner in chat (2026-11-14): "you have lost a lot of nuance for the characters", with specific rulings (`08`).
-- New `dynamics` field: how each voice changes with specific people and settings (public vs private, rank, family, intimacy). It is filled for 12 blocks; Arnold has too little on record.
-- Owner rulings applied: Umbra 🌑; Phill's half-sarcastic "Beloved Patron" and "Clocky" for Aeon; Caleb defers to Umbra in public and official settings and is casual in private, and is more open and joking with Phill; Art's private deferential/submissive roleplay dynamic with Phill. The scene-specific siege line was removed from Caleb's block.
-- Format rule added: only invariant traits go in a block.
-**Targets:** the voice file, the Umbra, Caleb and Art sheets, `08`, `11`. Checkpoint `ALT-CP-20261114-053` retained; next checkpoint sequence `054`.
+- [owner OOC] Fox icons for everyone (`-024` 0007, `-028` 0011). Re-ground on Vale and Phill (`-027` 0003). Retcon: 1:1 time dilation while away (`-028` 0009). Re-ground on the "trainee thing" (`-030` 0019). Art isn't disguised (`-030` 0023). In-chat rulings for SYNC140 are in `08`.
+- [index] `EXP-ASC-0200`–`0205`; `EXP-ASC-0199` updated (Shadow Caleb). No fights.
 
-## ALT-SYNC-20261114-136 — Voice blocks: relationships among Phill's partners (no story change)
-**Status:** PARTIAL (maintenance merged; older items remain). **Source:** owner in chat (2026-11-14): "You missed most of the relationships between my girlfriends."
-- New "Shared dynamics: Phill's partners" section: no hierarchy; independent partners, not a bundle; jealousy as information, not authority; friendships that don't route through Phill; engagement-disclosure status (Art and Novi not yet told); Novi as family.
-- Per-pair dynamics added from `03` to the Mira, Art, Artemis, Eve, Umbra and Phill blocks:
-  - Mira–Artemis: best friends, former teacher.
-  - Mira–Art: "Something ours", the private "Trouble"/"Thorn" names (Phill excluded), their own chat.
-  - Mira–Eve: "Relocated".
-  - Art–Artemis: revenge team.
-  - Umbra's debts to Mira and Art, and her stance on Phill's other partners.
-  - Artemis–Phill: "Lu"/"my Beren".
-  - Eve: "Hello, trouble".
-**Targets:** the voice file, `11`. Checkpoint `ALT-CP-20261114-053` retained; next checkpoint sequence `054`.
+## ALT-CP-20261116-056 — Art told; the library; about to find Umbra
+**Status:** MERGED by `ALT-SYNC-20261116-140`. Endpoint: `TX-ASC-20261115-030` msg 0024, the library in Phill's private facility. **The only resume point.**
 
-## ALT-SYNC-20261114-137 — Voice blocks for the recurring cast (no story change)
-**Status:** PARTIAL (maintenance merged; older items remain). **Source:** owner in chat (2026-11-14): "Add more characters"; "Villy's wife and daughter are important additions."
-- Twelve new blocks with dynamics:
-  - **Saelira and Aven** in the most detail: relationships with Villy, each other, Phill, Mira, Eve and Jake; Aven as a gifted ten-year-old, not a miniature adult; their death cause is not established and must not be invented.
-  - Also Novi, Minaga, Morenaga, Wyrmgod, Viridia, Runa, Eirik, Maja, Adam and Steve.
-- All 69 exemplars in the file are verbatim and checked against their cited messages. Saelira 🪴 and Aven ⚙️ are reserved icons per `01`.
-- Minaga, Morenaga and Wyrmgod sheets gain settled portraits. The Academy cast (Vale, Tavian, Liora, Tessa, Lysa, Seris, Teren) is not yet covered.
-**Targets:** the voice file, three sheets, the character-sheets index, `11`. Checkpoint `ALT-CP-20261114-053` retained; next checkpoint sequence `054`.
-
-## ALT-INDEX-20261115-024 — "Pathweave Status Update": the chess siege, the ankle goblin, Phill's models
-**Status:** MERGED by `ALT-SYNC-20261115-138`.
-**Source:** owner export 2026-11-15T03:33Z (`TX-ASC-20261115-001`–`-005`, 194 msgs, 5 parts) and its 2-msg follow-up at 03:38Z (`-006`, appended at the owner's request); callbacks 237–241. **Overlap:** none. The export continues from `TX-ASC-20261114-025` msg 0014; `-006` continues `-005` 0029. **Export losses:** `-002` 0010–0012 (moves 30–32, the officer barrage) and the reply to `-004` 0020. They are recorded, not reconstructed.
-- [owner OOC] Automate play (`-001`). Voice blocks were merged; regrounded on `cd67c0a` (`-001`). Keep replies short (`-001` 0029). The FEN before move 32 (`-002`). 34. Qg4+ was check (`-002`). The severed shadow can't be touched but delivers force (`-003`). Lord Vile reference, `ae2fa45` (`-004` 0018–0022). Armour images not captured (`-004` 0023–0024). **Umbra calls only Phill darling/love** (`-004` 0037). Umbra's description was wrong (`-005` 0016).
-- [index] `FIGHT-ASC-0214`–`0216`; `EXP-ASC-0196`–`0199`; `EXP-ASC-0195` closed with the game result.
-
-## ALT-CP-20261115-054 — After the siege: shadows train Valdemar; Phill's models
-**Status:** MERGED by `ALT-SYNC-20261115-138`. Endpoint: `TX-ASC-20261115-006` msg 0002, the chess lounge in Phill's private facility. **The only resume point.**
-
-## ALT-SYNC-20261115-138 — "Pathweave Status Update" exports
+## ALT-SYNC-20261116-140 — "Pathweave status" export, sandbox source and owner rulings
 **Status:** PARTIAL (merged; older items remain). **Targets:**
-- **Canon:** `00_CURRENT_STATE.md`, `03`, `04`, `05`, `07b`, `08`.
-- **Character files:** `character_sheets/00_VOICE_BLOCKS.md` (Umbra: darling/love only for Phill), and the Umbra (stale 🌙 fixed to 🌑), Phill, Valdemar, Caleb and Villy current sheets.
-- **Callbacks** `237`–`241`.
-- **Indexes:** repo `reference/FIGHT_INDEX.md` (`0214`–`0216`) and `reference/EXPERIMENT_INDEX.md` (`0196`–`0199`, `0195` updated), with their lists.
-- **Packages:** `transcripts/packages.yaml` (6 packages done).
+- **Canon:** `00`, `01`, `03`, `04`, `05`, `07` (rule 19 note; Covenant holders), `07b`, `08`; `reference/Current_State_Background.md`; the Nessa cover record.
+- **Character files:** the voice block (Art), and the Art, Umbra, Phill, Villy and Caleb sheets.
+- **Callbacks** `242`–`246`.
+- **Indexes:** `reference/EXPERIMENT_INDEX.md` (`0200`–`0205`) and its list.
+- **Transcripts:** gaps `GAP-ASC-20261115-001`/`-002`/`20261116-001`; `transcripts/packages.yaml` (all done; `-007`/`-008` marked `canon_status: discarded_branch`); a repair note in `transcripts/12b_NONCANON_RAW_TRANSCRIPT.md`.
 
-New checkpoint `ALT-CP-20261115-054`; next checkpoint sequence `055`.
-**Still open:** as `ALT-SYNC-20261114-127`, plus Umbra's spar against her models, Valdemar's ongoing training, and storing the armour images if they're re-uploaded. Semantic-index backlog: zero.
+New checkpoint `ALT-CP-20261116-056`; next checkpoint sequence `057`.
+**Still open:** as `ALT-SYNC-20261115-138`, plus `GAP-ASC-20261116-001`. Semantic-index backlog: zero.
 
-
-## ALT-CP-20261115-055 / ALT-CANON-20261115-139 — owner-authorized complete noncanon scene import
-**Status:** **PROMOTED** by explicit owner instruction `((Promote the entire sequence as one continuous canon event))`. The previous `TX-ASC-20261115-006` msg 0002 endpoint is historical. New saved endpoint: Umbra's joking `Deal. No take-backs` after Phill wants both an imaginary kill and its paperwork in the same lounge; no additional story turn played.
-**Canon facts:** scoped private Shadow Umbra comparison; voluntary one-way memory share to real Umbra of sudden historical breakup after ~30 minutes' parent conversation, with years of loving partnership and future plans; fear of losing love unexpectedly; ethical possibility of looking 10/100/1,000 years forward with `[Precognative Analysis]`, **not executed**, Umbra **not consenting yet**; near-surrender to Arthur in the past, **not a current intent**; evolved Bloodline's bounded untested reinforcement of sense-of-self under severe distress, **no System award/stats**; affectionate mutual choice, private squeak, fictitious fiancée complaints department and joking kill/paperwork division. Exact personally disclosed material remains private to Phill/Umbra; model and bystanders gain nothing automatically.
-**Updated targets:** `00_CURRENT_STATE.md`, `01_Character_Bible.md`, `02_Phill_Stat_Sheet.md`, `03_Relationship_Map.md`, `04_Timeline.md`, `05_Open_Threads_and_Unfinished_Business.md`, `07b_Mechanics_Reference.md`, `character_sheets/current/Umbra_Character_Sheet.md`, `reference/2026-11-15_Shadow_Model_Trust_And_Fiancee_Promotion.md`, and shared noncanon archive gap marker.
-**Unresolved source gap:** `GAP-NONCANON-20261115-001`: the full literal sandbox export is missing. This promotion is an owner-approved **canon event record, not word-for-word transcript recovery**. Pre-existing PENDING maintenance/coverage entries are unchanged.

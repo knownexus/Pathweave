@@ -123,3 +123,6 @@ Established Vex icon: **⚖️** (`> ⚖️ **Caleb:** text`).
 ## 15 November — (ALT-SYNC-20261115-138; sources `TX-ASC-20261115-001`–`-006` ("Pathweave Status Update", 194 + 2 msgs), callbacks 237–241)
 - **Commanded the siege defence** through the Covenant and won with no eliminations. He traded the outer ring for time, ran Phill's twelve archers, and gave the after-action report. In the game he was Phill's bishop, who "died so many others could live" (Mira's half-biscuit memorial).
 - On Phill removing Runa and Kjell: "I wasn't necessarily asking him to solve every problem personally!" Next time he wants warning, "so I can get a better view."
+
+## 15 November (afternoon) — (ALT-SYNC-20261116-140; callbacks 242–246)
+- **Shadow Caleb** (Phill's model) smiles at Maja and Adam and says Caleb is likelier to admit he's wrong. Caleb: "I see this is going to be educational." Caleb's siege Covenant was released after the siege (owner).

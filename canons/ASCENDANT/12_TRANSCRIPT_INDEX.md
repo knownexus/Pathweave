@@ -375,8 +375,8 @@ High-value common-ancestry package:
 | 355 | `TX-ASC-20261115-004` | 2026-11-15 | Pathweave Status Update | 45 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
 | 356 | `TX-ASC-20261115-005` | 2026-11-15 | Pathweave Status Update | 29 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
 | 357 | `TX-ASC-20261115-006` | 2026-11-15 | Pathweave Status Update | 2 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 358 | `TX-ASC-20261115-007` | 2026-11-15 | Live capture CAP-ASC-20261115-000122 | 17 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
-| 359 | `TX-ASC-20261115-008` | 2026-11-15 | Live capture CAP-ASC-20261115-000123 | 23 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
+| 358 | `TX-ASC-20261115-007` | 2026-11-15 | Live capture CAP-ASC-20261115-000122 | 17 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`)  **Discarded branch: never happened (owner, `ALT-SYNC-20261116-140`).** |
+| 359 | `TX-ASC-20261115-008` | 2026-11-15 | Live capture CAP-ASC-20261115-000123 | 23 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`)  **Discarded branch: never happened (owner, `ALT-SYNC-20261116-140`).** |
 | 360 | `TX-ASC-20261115-009` | 2026-11-15 | Live capture CAP-ASC-20261115-000124 | 2 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
 | 361 | `TX-ASC-20261115-010` | 2026-11-15 | Live capture CAP-ASC-20261115-000125 | 23 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
 | 362 | `TX-ASC-20261115-011` | 2026-11-15 | Live capture CAP-ASC-20261115-000126 | 25 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
@@ -399,6 +399,9 @@ High-value common-ancestry package:
 | 379 | `TX-ASC-20261115-028` | 2026-11-15 | Pathweave status | 24 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
 | 380 | `TX-ASC-20261115-029` | 2026-11-15 | Pathweave status | 26 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
 | 381 | `TX-ASC-20261115-030` | 2026-11-15 | Pathweave status | 24 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 382 | `TX-ASC-20261116-001` | 2026-11-16 | Pathweave Status Update | 20 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 383 | `TX-ASC-20261116-002` | 2026-11-16 | Pathweave Status Update | 41 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 384 | `TX-ASC-20261116-003` | 2026-11-16 | Pathweave status (owner-supplied gap repair) | 1 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
 
 Latest exact source (indexed by `ALT-SYNC-20261102-076`): the owner export "Show session card" (2026-11-02T13:39:21Z, three parts, 380 messages) is packaged as `TX-ASC-20261102-006` (export msgs 0001–0141), `-007` (0142–0359) and `-008` (0360–0380); the raw parts are kept in `transcript_archive/source_imports/2026-11-02/`. It runs continuously from `[[start]]` after `ALT-CP-20261101-032` to the `ALT-CP-20261102-033` endpoint. It contains the text of live captures CAP-000062–000065 (`TX-ASC-20261102-002`–`-005`), but not CAP-000061's single message, and is the only exact source for export msgs 0001–0286, 0310 and 0362–0380. Callback chunks `135`–`137`; the capture-to-export mapping table is in chunk `137`.
 

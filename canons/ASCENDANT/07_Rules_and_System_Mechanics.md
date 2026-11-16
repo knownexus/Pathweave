@@ -94,7 +94,7 @@ Per `ooc_ledger.md` seg 052 (RULE), Phill explicitly instructed that book canon 
 16. **Plans stay opaque; no magical insight** [src: Ch. 50, nc_011; restates rule 5]: characters don't magically understand what Phill is about to do unless they have reason to work it out. Why: Phill not always explaining his plan beforehand is more entertaining.
 17. **A transformed god is still a god** [src: Ch. 46–47, nc_006; reapplied Ch. 64, nc_026; File 08 RC-18]: "[Goddess Artemis is not a C-grade, she is a god.]" A fox or wolf transformation collar changes her form only, **not** her grade, nature or divine status. In play she is a full god voluntarily restraining her power for the game.
 18. **Art is a wood elf** [src: Ch. 56b, nc_018]: "[Artemis is a wood elf. This is a canon fact.]" Stated for the character then called Young Artemis.
-19. **Young Artemis -> "Art"** [src: Ch. 57, nc_019]: "[Update 'young artemis' to be called 'Art']". From then on narration and records use "Art"; earlier references may keep "Young Artemis". She chose the name in-scene as one that belongs only to her.
+19. **Young Artemis -> "Art"** [src: Ch. 57, nc_019]: "[Update 'young artemis' to be called 'Art']". From then on narration and records use "Art"; earlier references may keep "Young Artemis". She chose the name in-scene as one that belongs only to her. *(Owner, `ALT-SYNC-20261116-140`: "Art" began as Phill's nickname, which he suggested as a name; she took it and made it her true name.)*
 20. **Vex-chat != in person; only DMs and group chats** [src: Ch. 70, nc2_002; File 08 RC-20]
     - Verbatim: "[[this is in person. Vexgchat is a messaging system which now contains a large amount of nevermore participants. Only direct message and group chats exist for communication. The chief healer was added to the system, but not added to any group chat, so she cannot see any messages from the team]]"
     - Keep in-person action and chat messages separate. A character sees only the DMs and group chats they belong to.
@@ -258,6 +258,7 @@ At sync time, validate the checkpoint receipts first. `SOURCE VERIFIED` checkpoi
 ### Chosen-Covenant messaging input/rendering — mandatory
 
 **Phill input syntax**  
+- **Other Covenant holders (owner, `ALT-SYNC-20261116-140`):** Umbra and Jake keep communication-only Covenants (audio-visual; not chosen–chooser), so `~umbra:` and `~jake:` deliver Phill's words the same way. Caleb's ended after the chess siege.
 - `~Artemis` \= Covenant attention-request / “knock” only. No words are delivered.  
 - `~Artemis: message text` \= **single-step Covenant messaging, the default.** If needed, resolve the consent-gated knock first; then deliver Phill's exact words. Render at most Artemis's immediate reply beat and stop for Phill. Do not auto-generate a second Phill message, additional back-and-forth, unrelated character reactions, or wider scene progression.  
 - Consecutive `~Artemis: ...` turns may use the same still-open temporary message window; do not force a fresh knock every turn unless the window was closed, disabled, interrupted by a major transition, or reasonably lapsed.  

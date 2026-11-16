@@ -35,3 +35,7 @@ The complete literal transcript from entry into `/noncanon` through the latest c
 ((Promote the entire sequence as one continuous canon event))
 
 <<END-GAP-NONCANON-20261115-001>>
+
+### Repair note — 16 November 2026 (`ALT-SYNC-20261116-140`)
+
+The owner supplied an export of this sandbox sequence (61 msgs). Because the owner promoted it to ASCENDANT, it is packaged as canon evidence at `canons/ASCENDANT/transcripts/sessions/2026-11-16/TX-ASC-20261116-001` and `-002`, not copied here. **`GAP-NONCANON-20261115-001` is partly resolved:** the export lacks 23 assistant replies, tracked as `GAP-ASC-20261116-001`. The parallel branch in `TX-ASC-20261115-007`–`-008` (CAP 122–123, including Jake vs Shadow Jake) is **discarded by owner ruling** and never happened.

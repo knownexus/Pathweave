@@ -205,5 +205,11 @@
 | EXP-ASC-0197 | The teleporting arrow: [The Hunt Takes What Is Returned] against a Primordial | ability-test | completed | Phill (through a shadow archer); Valdemar (target) | TX-ASC-20261115-002 #0008 |
 | EXP-ASC-0198 | The untouchable shadow: tennis-ball severance on a construct | ability-test | completed | Phill; Valdemar (subject); Villy (explains) | TX-ASC-20261115-003 #0032 |
 | EXP-ASC-0199 | Phill's personality models: original and adapted, built by independent threads | research | ongoing | Phill; Umbra, Villy, Aven, Jake, Saelira, Artemis, Caleb | TX-ASC-20261115-004 #0041 |
+| EXP-ASC-0200 | The arbiter: an isolated Shadow Umbra instance compares Phill's and Umbra's feelings | experiment | completed | Phill, Umbra, Shadow Umbra (instance); Villy, Saelira | TX-ASC-20261116-001 #0002 |
+| EXP-ASC-0201 | One-way memory interface: Phill shows Umbra his old breakup | demonstration | completed | Phill, Umbra | TX-ASC-20261116-001 #0013 |
+| EXP-ASC-0202 | The Bloodline's identity-continuity reaction under grief | ability-test | ongoing (untested) | Phill; Umbra (observing) | TX-ASC-20261116-002 #0013 |
+| EXP-ASC-0203 | The Very Important Snake Greeting Proposal (Order instruction) | proposal | proposed | Aven (author), Jake (to submit as the Chosen), Phill (support); Villy, Viridia (review) | TX-ASC-20261115-023 #0003 |
+| EXP-ASC-0204 | Severing sight and sound: the invisible workbench prank on Vale | ability-test | completed | Phill; Art (as Nessa); Quartermaster Jorren Vale (unaware observer) | TX-ASC-20261115-026 #0019 |
+| EXP-ASC-0205 | Odyssey Suit field report: sustained phasing through a mountain | assessment | completed | Phill (as Jake), Quartermaster Jorren Vale; Art (as Nessa) | TX-ASC-20261115-027 #0005 |
 
-199 entries.
+205 entries.

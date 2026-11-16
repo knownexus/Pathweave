@@ -223,3 +223,8 @@ Apply the current Character Bible and Relationship Map identity/relationship loc
 - Made untouchable severed shadows (`EXP-ASC-0198`): the "ankle goblin", then twelve that train Valdemar while Phill reads and practises through them.
 - **Personality models** (`EXP-ASC-0199`): an original and an adapted model per person, built by independent threads. He let Shadow Umbra see his understanding of Umbra: "Go for it, there's nothing I wouldn't tell you."
 - *Skulduggery Pleasant* (Derek Landy) is one of his favourite series. Lord Vile inspired his shadow armour and combat style (OOC: `skill_sheets/Phill_and_Umbra_Shadow_Armour_Skin_and_Travel.md`).
+
+## 15 November (afternoon) — (ALT-SYNC-20261116-140; callbacks 242–246)
+- **Promoted sandbox:** shared his late-twenties breakup with Umbra. He fears abrupt loss ("Is today the day it all ends?") and has not used [Precognative Analysis] on their future. The Bloodline identity-continuity reaction is untested (`EXP-ASC-0202`).
+- Vine-snake form via his Vex collar; mlem diplomacy; the Snake Greeting proposal. Told Art of the engagement ("This isn't changing my priorities, just my defaults").
+- At the Academy as Jake: seen-and-heard severance prank on Vale (`EXP-ASC-0204`), the suit field report (`EXP-ASC-0205`), and Darin. Showed Art the library (about 830,000 books, about half read) and both Legacies. There is one person he'd offer the Profession to.

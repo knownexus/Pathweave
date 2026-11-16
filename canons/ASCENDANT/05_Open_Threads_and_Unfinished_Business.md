@@ -1079,3 +1079,16 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 - **Shadow model:** personal input and model inference remain privacy-scoped and withdrawable; whether to rerun the independent model test remains open; Umbra still intends to fight pure/patched/original versions after reading.
 - **Ongoing lounge:** Phill and Umbra are embracing and joking privately; other characters do not automatically know the earlier breakup details, Arthur disclosure or fiancée-only squeak. No real assassination job. Valdemar's training and *Skulduggery Pleasant* remain open.
 - **Provenance:** resolve `GAP-NONCANON-20261115-001` from an original chat export if exact words must be cited; do not manufacture missing dialogue. Details: `reference/2026-11-15_Shadow_Model_Trust_And_Fiancee_Promotion.md`.
+
+## Open — (ALT-SYNC-20261116-140; sources `TX-ASC-20261115-021`–`-030` ("Pathweave status" 23:58Z, 235 msgs), `TX-ASC-20261116-001`–`-003` (promoted sandbox and owner repair), callbacks 242–246)
+- **Art and Umbra:** Art wants to talk with Umbra about the engagement. Separately, Umbra is to be told that Nessa is Art. Next: going to find her (endpoint).
+- **Jake and Caleb vs Nessa:** deny everything if they meet her.
+- **Art's facility projects:** the archery range she co-designs, the hugging room, a duck pond with rescued ducks (naming rights). Remaining tour: the training hall and the rest.
+- **The Profession Legacy:** one person Phill would offer it to; Art will meet them later. Class Legacy: anyone who asks with a good reason.
+- **Aven's hats:** two top hats and hatboxes in progress, with a first "ceremony" when finished. **The Snake Greeting proposal:** Jake to submit to Viridia; Villy to review.
+- **Wedding planning:** handfasting cords of tied shadows (visible to all, or only understood by them?); time alone first; vows; Mira's tears. **Engagement still to be told:** Novi.
+- **Vale:** Supervised Field Trials proposal to the instructors; Nessa's equipment problems; restoring the bench layout if he wants.
+- **Precognition:** Umbra may consider a joint future query; no consent yet.
+- **Bloodline adaptation:** untested.
+- ~~Jake vs Shadow Jake~~ — never happened (owner).
+- Carried: Valdemar's training, Umbra's model spar after reading, *Skulduggery Pleasant*.
