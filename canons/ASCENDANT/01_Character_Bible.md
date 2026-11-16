@@ -1841,3 +1841,22 @@ Sources: `TX-ASC-20261108-001`–`-006` (owner export, 551 msgs; callbacks 163�
 - **Villy:** his small serpent form is **green and black** (owner).
 - **Covenants:** Umbra and Jake hold communication Covenants with Phill (audio-visual; not chosen–chooser). Caleb's was released after the siege.
 - **Jorren Vale:** saw Phill's stealth (seen and heard severed) and the Odyssey Suit field data, and proposed Supervised Field Trials. He invited Nessa to bring him real equipment problems. Knows Phill only as Jake.
+
+## 16 November, the facility afternoon — ALT-SYNC-20261116-141 (sources `TX-ASC-20261116-006`–`-015`, callbacks 247–250)
+- **Phill:**
+  - Plans to ask **Jake to be his best man** (not yet asked) and asked **Art to be a groomswoman**. He would "put [a god-level threat] in a gods damned box" if it kept her from the wedding.
+  - Fainted once (Chapter 56a, the fountain fish) when Art first said she loved him; the joke is now wedding-day safeguarding.
+  - He teaches **Aven (10)** as her master. She is his apprentice, and he calls the pair **"Team Phen"** (motto *Quod penitus intellegis, facere potes*).
+  - He **funds Jake's experiments** and says Jake means well and is never flippant about lives.
+  - Wants to meet Valhal's smiths and enchanters, and **Gudrun**.
+  - Promised Jake "We need to talk later" (topic unstated).
+  - Is open about his own limits: passive regeneration 21.4 Mana/s (the house figures); 11 Mana/s upkeep would halve it, and about 22 would drain him.
+- **Art:** told Umbra plainly that she needs no promise that nothing will change and doesn't want anyone measuring their happiness around her. She accepted the groomswoman role ("I'd be honoured"), is designing the archery range, and gets teased by Phill as his "engineering elf".
+- **Umbra:** told Art that marriage changes things but is not a ranking. She wants Art at the wedding. She and Phill told **Novi** together and call each other "future wife" and "future husband".
+- **Novi:** told of the engagement; calls Phill **Dad**; met her cousins Aven and Adam.
+- **Aven (10), Villy and Saelira's daughter:** Phill's apprentice. She designs matching top hats (Phill's and her father's), reasons about mana draw, and ruled that Jake is not automatically a bad influence. She wrote her first approved requisition, TEAM PHENDRAFT 001, and has Phill's panic button.
+- **Villy and Saelira:** approved Aven's workshop with conditions, and sat through a 45-minute safety induction. Villy is refining Phill's memory-slime process; he has Phill's Second Exit testing plans.
+- **Jake Thayne:** the Aegis runs about 200 Mana/s at full power, managed by the suit, with 2 hours of full-power use or indefinite use at 25%. He tested Kestrel, pinched a finger in its hinge, and agreed to teach Aven archery.
+- **Caleb:** wants a Second Exit for Maja and Adam.
+- **Valdemar:** enjoyed the siege ("Lovely headache"). He accepted shadows for Valhal training.
+- **Adam (Caleb and Maja's son) and Maja** met Novi. No sheets exist for Aven, Novi, Adam or Saelira; their facts live in this file and the sheets of their parents.

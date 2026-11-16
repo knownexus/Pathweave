@@ -129,3 +129,6 @@ Phill discarded the first generated Villy arrival; the corrected replay controls
 ## 15 November (afternoon) — (ALT-SYNC-20261116-140; callbacks 242–246)
 - **Small serpent form: green and black** (owner). Licked Aven's nose back; was measured for Aven's top hat (dark green ribbon, silver stitching) and agreed because she made it. Mlemmed Phill back.
 - Declined Phill's "heir apparent" joke for Aven (not established). Will consider the Snake Greeting proposal on its merits through Viridia, not "a vote held in Phill's sitting room".
+
+## 16 November (continued) — ALT-SYNC-20261116-141 (sources `TX-ASC-20261116-006`–`-015`, callbacks 247–250)
+- Approved Aven's workshop and the safety systems. Has Phill's memory-slime journal and Second Exit testing plans. Wears the crooked green top hat Aven made for him ("most dapper snake"). Parents' pride shared with Phill by Vex.

@@ -2,12 +2,12 @@
 
 **BRANCH GUARD:** ASCENDANT persistent canon only. Never use this state to update ROOT.
 
-**Current checkpoint:** ALT-CP-20261116-056 — Art told of the engagement; library tour; about to find Umbra
-**Latest sync attempt:** `ALT-SYNC-20261116-140` — PARTIAL (owner exports "Pathweave status" 23:58Z `TX-ASC-20261115-021`–`-030` and the promoted sandbox `TX-ASC-20261116-001`–`-002`, plus an owner-supplied gap repair `-003`, indexed; older coverage/provenance remain PENDING).
+**Current checkpoint:** ALT-CP-20261116-057 — Phill's workshop; Aven's apprenticeship; Jake offers to teach Aven archery
+**Latest sync attempt:** `ALT-SYNC-20261116-141` — PARTIAL (owner export "Branch · Pathweave status update" 20:27Z `TX-ASC-20261116-006`–`-015` and captures CAP 136/137 indexed; older coverage/provenance remain PENDING).
 **Last complete safe-canon sync:** `ALT-SYNC-20261022-033`  
-**Saved endpoint:** `TX-ASC-20261115-030` msg 0024, **the library** in Phill's private facility (300:1). Phill and Art (changed out of her Nessa uniform) are in the fiction section after seeing his two Legacy books. They agreed to tell Umbra that Nessa is Art and to keep Jake and Caleb in the dark. Art also still wants to talk to Umbra about the engagement. Art: "Shall we go find your fiancée, then?" The next turn is Phill's.
-**Scene status:** paused at the latest indexed evidence. New checkpoint `ALT-CP-20261116-056` at the endpoint.
-**Transcript source:** owner export "Pathweave status" (2026-11-15T23:58Z, 235 msgs) `TX-ASC-20261115-021`–`-030` (callbacks 243–246); the promoted sandbox (`ALT-CANON-20261115-139`) `TX-ASC-20261116-001`–`-002` (callback 242; 23 replies missing, `GAP-ASC-20261116-001`); owner-supplied repair `TX-ASC-20261116-003`. **Discarded (owner):** `TX-ASC-20261115-007`–`-008` (CAP 122–123, incl. Jake vs Shadow Jake) never happened. Earlier: callbacks 237–241. **Aven is a girl (she/her, 10), Villy and Saelira's daughter.**
+**Saved endpoint:** `TX-ASC-20261116-015` msg 0024, **Aven's workshop**, in Phill's workshop wing (private facility, 300:1). Aven is at her drafting table filling in the incident report on Jake; Phill, Villy, Saelira, Umbra, Jake and Caleb are with her. Jake explained that instinct isn't directly teachable but its foundations are, and **agreed to teach Aven archery** (on a bow that doesn't fold). He called her Phill's "menace"; Villy: "She's been learning from the best." The next turn is Phill's.
+**Scene status:** paused at the latest indexed evidence. New checkpoint `ALT-CP-20261116-057` at the endpoint.
+**Transcript source:** owner export "Branch · Pathweave status update" (2026-11-16T20:27Z, 319 msgs) `TX-ASC-20261116-006`–`-015` (callbacks 247–250). Its msgs 0005–0020 and 0022 = CAP 136/137 (`TX-ASC-20261116-004`/`-005`; CAP 137 is an accidental duplicate boundary). **Not story:** export 0001 (a Tampermonkey question), 0002 (the banner) and the process chatter at 0024–0025, 0030–0031 and 0034–0035. Earlier: callbacks 242–246.
 **Import provenance:** `reference/2026-11-15_Shadow_Model_Trust_And_Fiancee_Promotion.md` is the event record for the promoted sandbox; never quote the missing replies.
 **Rotation note:** the exact state before this rotation (including the superseded CP034 endpoint section, removed here so it can't be mistaken for a resume point) is in `state_archive/00_CURRENT_STATE_THROUGH_ALT-CP-20261113-051.md` (Git blob `afdf45c02ebb7c612de0c75049bccab9f989df51`); the CP033 state is in `state_archive/00_CURRENT_STATE_THROUGH_ALT-CP-20261102-033.md`. **The only resume point is the Resume instruction below.**
 
@@ -27,35 +27,24 @@ All 1 Nov B-grade facts (Human (B) 350, Adaptive/Curious Spirit of Man, [Evoluti
 - Jake Thayne's Academy seal was removed by Phill with Jake's approval when he put on the Aegis. Jake means to re-seal his combat experience before they go back, then take it off again for his fight with Phill.
 - The Aegis AI is **Horizon** (named by Jake, 2 November). The Aegis is the suit; Horizon is the AI.
 
-## Resume instruction — ALT-SYNC-20261116-140
+## Resume instruction — ALT-SYNC-20261116-141
 
-**Location:** the library in Phill's private facility (300:1), in the stories-and-fiction section, after the warded centre that holds his two Legacy books. The facility is back at full 300:1 (it ran 1:1 while Phill was away; owner retcon). Elsewhere in the facility: the chess lounge and the training hall, where everyone else is. Private: real names.
+**Location:** Aven's workshop, a room off the main workshop wing in Phill's private facility (300:1). Private: real names.
 
-**Present:** Phill and Art.
+**Present:** Phill, Aven, Villy, Saelira, Umbra, Jake Thayne and Caleb. **Elsewhere (last seen, not placed at the endpoint):** Art, Artemis and Mira (the training-hall archery range design), Novi, Adam and Maja (the tea room and workshop tour), Valdemar (the hall mats, with the twelve shadows, whose models Phill has just updated).
 
-**Elsewhere in the facility:** Umbra, Jake Thayne, Caleb, Artemis, Mira, Villy, Saelira, Aven, Aeon, Maja and Adam are in the chess lounge; Valdemar is on the training-hall mats with the twelve severed shadows. Constructs (not characters): Shadow Villy, Shadow Caleb and the isolated Shadow Umbra instance.
+**Just happened (callbacks 247–250):**
+- **Art and Umbra talked** about the engagement (reading area). Art: her place is not a rank; Umbra: marriage changes things but doesn't mean she loves Phill more. Art accepted Phill's request to be a **groomswoman**. Phill plans to ask **Jake to be best man**. He has **not asked yet.**
+- **Art is designing the archery range** (Jake, Artemis and Mira helping), and Phill expanded a corner of the training hall for it.
+- **Phill promised Jake "We need to talk later."** The topic is not stated.
+- **Valdemar** was offered calibrated shadows for Valhal, and **Gudrun** and Valhal's crafters will be introduced to Phill.
+- **Novi was told of the engagement** (by Phill and Umbra together). She met her cousins **Aven** and **Adam**. Vex groups: **parent-chat** (Phill, Umbra, Caleb, Maja, Saelira, Villy) and **family-chat** (those plus Novi, Adam, Aven and Jake).
+- **Aven (10) is Phill's apprentice,** "Team Phen" (motto *Quod penitus intellegis, facere potes*). She has a master-grade workshop with protection and evacuation wards, and her parents have approved it with conditions. Her first requisition, TEAM PHENDRAFT 001 (Father's hat), is approved and stamped. Phill gave her a panic button.
+- **Phill showed his workshop:** [Kestrel (Mythical)] (almost finished; Jake's first test passed; Court interest), [Gravedust (Legendary)] (finished; Umbra holds it for forensic trials) and [Second Exit (Sacred)] (a prototype; Villy has the testing plans).
+- Jake pinched a finger in Kestrel's hinge (Phill logged finger detection). **Villy has Phill's memory-slime journal** to refine.
 
-**State:**
-- **Art (just now):**
-  - **The engagement:** told at the Academy duck-pond gazebo (`-024`–`-025`). She isn't leaving: "Love, I didn't come here planning to leave you." She keeps the spontaneous visits and "hugs", plus the plans.
-  - **Promised:** an archery range she helps design, a hugging room, and a duck pond (she is Director of Ducks).
-  - **Still to do:** she wants to talk to Umbra about the engagement (not yet).
-  - **Seen so far:** the library (about 830,000 books, about half read) and the Legacies. There is one person Phill would offer the Profession to, whom she'll meet later.
-- **Nessa:** Art is **undisguised** and looks exactly like herself; the fun is pretending not to know Phill. **Only Phill and Art know Nessa is Art.** Umbra, Jake and Caleb have never actually seen her; she sits at the back or walks past (owner).
-  - **The plan:** they will tell Umbra soon, then keep Jake and Caleb in the dark and deny everything if they meet her ("my name is Nessa").
-- **Earlier at the Academy:**
-  - Phill and Art pranked Vale invisibly (`EXP-ASC-0204`) and gave him the Odyssey Suit field report (`EXP-ASC-0205`). **The Valhal-gate clip was struck** (owner retcon): Vale knows nothing of Vi, Artemis or the tournament.
-  - Vale invited Nessa to bring him equipment problems.
-  - Phill met **Darin**, a trainee, over gravel.
-- **Earlier in the lounge:**
-  - **Snakes:** mlem with Umbra; Shadow Caleb; Phill as a (shadow) vine snake; Villy's small green-and-black serpent form.
-  - **Hats:** Aven's matching top hats (Phill's black with an amber ribbon; Villy's dark green with silver stitching); she has measured both heads.
-  - **The proposal:** the Ancient Serpent Greeting and the Order proposal for Viridia (`EXP-ASC-0203`).
-  - **Wedding ideas over Vex:** a handfasting with shadows tied together, one end with each of their frequencies, "a private harmony". Time alone before the ceremony; vows that sound like them; making Mira cry (happy tears).
-- **The promoted sandbox (`ALT-CANON-20261115-139`, callback 242):**
-  - **Shared with Umbra:** Phill showed her his old breakup through a one-way interface (`EXP-ASC-0201`), and told her about [Precognative Analysis]. **He hasn't used it on their future, and she hasn't consented.**
-  - **The Bloodline:** an untested identity-continuity adaptation (`EXP-ASC-0202`).
-  - **Private:** the squeak is fiancée-only; the Fiancée Complaints Department; "Deal. No take-backs." None of this is known to others.
+**Knowledge:** Umbra still hasn't been told that Nessa is Art (the plan stands: tell Umbra, then deny everything to Jake and Caleb). Jake knows Art as Art in the facility.
+
 - **Carried over:**
   - The siege was won (`FIGHT-ASC-0214`). Valdemar's training is ongoing (`FIGHT-ASC-0216`).
   - Umbra's planned spar against her models comes after reading *Skulduggery Pleasant*. She doesn't know Lord Vile inspired Phill's armour.
@@ -68,4 +57,4 @@ All 1 Nov B-grade facts (Human (B) 350, Adaptive/Curious Spirit of Man, [Evoluti
   - **Phill:** a fresh B-grade. **Valdemar:** human.
   - **Jake** never says "Umby". Consent is proportionate (`07a` §25). The `07a` §17–24 anti-drift rules apply.
 
-**Exact endpoint** `TX-ASC-20261115-030` msg 0024 (in the library): Art delights in the plan to tell Umbra but deny everything to Jake and Caleb ("Art? I'm terribly sorry, sir, my name is Nessa."), then: "Shall we go find your fiancée, then? I rather want to see her expression when she discovers I've been attending classes right under her nose." The next turn is Phill's. No recap or advancement until RP resumes.
+**Exact endpoint** `TX-ASC-20261116-015` msg 0024 (Jake, replying to Aven): "Your apprentice is a menace, mate." Villy (proudly): "She's been learning from the best." The next turn is Phill's. No recap or advancement until RP resumes.

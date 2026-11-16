@@ -647,3 +647,9 @@ Owner OOC rulings issued in play (the corrected version controls):
 - **"Heir apparent" (owner):** Phill's joke about Aven. Never discussed or agreed; not established.
 - **The siege "facility" dissolved at `-003` 0046** was the siege fortress around the chess lounge. Phill's private facility (library, labs, suites) still stands; he gives Art its tour.
 - **Missing reply repaired:** the owner supplied the reply after `-022` 0015 (`TX-ASC-20261116-003`). CAP 128 supplies the two after `-024` 0005–0006.
+
+## Corrections and rulings — ALT-SYNC-20261116-141 (sources `TX-ASC-20261116-006`–`-015`, callbacks 247–250)
+- **Owner ruling:** retire the "I have N questions. Only N?" joke. If a character gives a number of questions, count them. The "approximately seventeen things to worry about before breakfast" exchange at the end of Art and Umbra's first talk (`-006` 0009) is struck from canon.
+- **Not story:** export 0001 (Tampermonkey), 0002 (banner), 0024–0025, 0030–0031, 0034–0035 (process chatter). CAP 137 duplicates CAP 136's boundary by mistake.
+- **Owner ruling:** the talk was about the engagement; Nessa's identity is not told to Umbra here (`-006` 0006).
+- **Owner note (`-007` 0099):** when Phill questions a detail in character, do not simply "correct" it out of character.

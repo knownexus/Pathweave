@@ -228,3 +228,9 @@ Apply the current Character Bible and Relationship Map identity/relationship loc
 - **Promoted sandbox:** shared his late-twenties breakup with Umbra. He fears abrupt loss ("Is today the day it all ends?") and has not used [Precognative Analysis] on their future. The Bloodline identity-continuity reaction is untested (`EXP-ASC-0202`).
 - Vine-snake form via his Vex collar; mlem diplomacy; the Snake Greeting proposal. Told Art of the engagement ("This isn't changing my priorities, just my defaults").
 - At the Academy as Jake: seen-and-heard severance prank on Vale (`EXP-ASC-0204`), the suit field report (`EXP-ASC-0205`), and Darin. Showed Art the library (about 830,000 books, about half read) and both Legacies. There is one person he'd offer the Profession to.
+
+## 16 November (continued) — ALT-SYNC-20261116-141 (sources `TX-ASC-20261116-006`–`-015`, callbacks 247–250)
+- Asked Art to be groomswoman and plans to ask Jake to be best man. Told Novi of the engagement with Umbra.
+- Took Aven as apprentice (Team Phen). Gave her a workshop and a panic button. Funds Jake's experiments.
+- Showed Kestrel, Gravedust and Second Exit. Made memory slime. Recalibrated the twelve shadows.
+- Promised Jake "We need to talk later".

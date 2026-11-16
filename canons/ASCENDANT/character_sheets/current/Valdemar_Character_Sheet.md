@@ -50,3 +50,6 @@ Has Vex (owner). Established Vex icon: **🪓** (`> 🪓 **Valdemar:** text`).
 - Attacked in the chess siege. He was shot in the head (a deep wound above his ear; he laughed) and in the knee ("First the head, now the fucking knee!"). His side lost.
 - **The ankle goblin:** "PLEASE, PHILL, REMOVE YOUR INSUFFERABLE LITTLE SHIT BEFORE I DECIDE TO ADOPT IT!" "It blew me a fucking kiss." He asked for twelve, then twenty-four with different styles.
 - He trains on the mats against twelve untouchable shadows and **Shadow Valdemar** ("FUCK OFF, VILLY!"). He adapts: a lower, compact stance. "YOU'RE USING ME AS A TRAINING DUMMY, AREN'T YOU?… GOOD!"
+
+## 16 November (continued) — ALT-SYNC-20261116-141 (sources `TX-ASC-20261116-006`–`-015`, callbacks 247–250)
+- Enjoyed the siege ("Lovely headache"). Accepted calibrated shadows for Valhal. Will introduce Phill to Valhal's crafters and to Gudrun. Training against the twelve recalibrated shadows continues.

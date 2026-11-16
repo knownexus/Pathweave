@@ -570,3 +570,12 @@ Only **Phill** knows every capability in full. **Vi (Umbra)** and **Vale** watch
 - **[The Unborrowed Principle] / Unfinished Token:** simulated results only; recreation in progress (`EXP-ASC-0156`).
 - **Legacies:** Records can be added and edited after creation. Work is under way to make the Paths independent of his Transcendences, with Desolation the hardest; the soul flame is the prototype method.
 - **[The Abyss That Remembers You]:** a Divine racial skill presented as his research result (`EXP-ASC-0158`).
+
+## ALT-SYNC-20261116-141 — status changes: Kestrel, Gravedust, Second Exit, apron, memory slime
+**Status changes** (supersede the "proposed" status of the same-named entries above, `ALT-SYNC-20261116-141`; sources `TX-ASC-20261116-010`–`-015`):
+- **[Kestrel (Mythical)]:** shown in collapsed form at the bowyery. Almost finished, with about 5 hours of development testing. Jake's first performance check passed (`EXP-ASC-0206`). Final testing, finger detection (`EXP-ASC-0207`) and several copies to come. Intended for Court use.
+- **[Gravedust (Legendary)]:** **finished.** Umbra holds it for forensic trials.
+- **[Second Exit (Sacred)]:** a **prototype**, in early testing. Fail-safe; supports backup anchors. Testing plans are with Villy.
+- **[The Good Apron (Legendary)]:** shown as Phill's usual crafting apron (owner shared the description; no in-scene reaction). Treat it as existing.
+- **Memory slime:** inert shape-memory material, synthesised by Phill (`EXP-ASC-0208`). Villy is refining the process.
+- **Aven's workshop** and **Team Phen:** see the facility record.

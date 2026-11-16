@@ -212,3 +212,9 @@ Everything can be reconfigured. Jake may change anything, designing it with Phil
 - **Persistent simulation character:** Steve, an Independent Safety & Security Compliance Contractor, reusable in future scenarios.
 - **Simulation features used:** private reward and role pop-ups; randomised facilities hidden from the designer; automaton security; competitor elimination on incapacitation or would-be-lethal damage; full restoration afterwards.
 - **Court training room (proposal):** Phill may build the Court a room on this model. Umbra's conditions: Court testing of the safeguards, instructor-run scenario design kept separate from Phill's access, and no disclosure of operational details to him.
+
+## Update — ALT-SYNC-20261116-141 (sources `TX-ASC-20261116-006`–`-015`, callbacks 247–250)
+- **Phill's workshop wing:** several times larger than the alchemy labs, with stations for enchanting, forging, bowyery, leatherworking and electronics; each has storage, procedures and inventory logs. A materials area and shielded testing bays. A terminal controls access by account.
+- **Aven's workshop:** a master-grade room off the main workshop. Its board lists emergency, oversight and access procedures and timetables, the inventory-request system (Phill approves) and her protection and evacuation wards. Dangerous equipment needs secondary approval. A panic button notifies Phill.
+- **Training hall:** has the mats, the whiteboard bracket wall and the teleport-crystal arrival platform. A corner was **expanded into an archery range** (Art leads; Jake's sealed coatings lane; fixed-distance lanes; a long-shot area; a hunt-simulation area). The arena has lethal-prevention wards, healing, output and sensory limits, spectator protection and built environments. It outputs schematics.
+- **Time:** unchanged (300:1; 1:1 only while Phill is away).

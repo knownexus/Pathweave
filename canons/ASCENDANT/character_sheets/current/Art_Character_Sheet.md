@@ -86,3 +86,7 @@ Warm and affectionate but not soft-headed; practical about painful decisions, at
 - **Next:** she wants to talk to Umbra about it, not yet.
 - **Name:** Phill's nickname for her, suggested as a name; she made it her true name (owner).
 - **Nessa:** undisguised; only Phill and Art know. Pranked Vale with invisible Phill; Vale invites her to bring equipment problems. Toured the library and saw the two Legacies.
+
+## 16 November (continued) — ALT-SYNC-20261116-141 (sources `TX-ASC-20261116-006`–`-015`, callbacks 247–250)
+- Talked with Umbra about the engagement (no ranking; plain honesty). Accepted the groomswoman role. Leads the archery range design with Jake, Artemis and Mira. Phill still calls her his "engineering elf".
+- Nessa = Art is still not known to Umbra.

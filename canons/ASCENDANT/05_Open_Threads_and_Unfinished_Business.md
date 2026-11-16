@@ -1092,3 +1092,18 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 - **Bloodline adaptation:** untested.
 - ~~Jake vs Shadow Jake~~ — never happened (owner).
 - Carried: Valdemar's training, Umbra's model spar after reading, *Skulduggery Pleasant*.
+
+## Open and closed matters — ALT-SYNC-20261116-141 (sources `TX-ASC-20261116-006`–`-015`, callbacks 247–250)
+**Closed:** Art's wish to talk to Umbra about the engagement is done (callback 247).
+
+**Open:**
+- **Tell Umbra** that Nessa is Art (then keep Jake and Caleb in the dark).
+- **Ask Jake** to be best man. Phill also promised Jake "We need to talk later" (topic unstated).
+- **Archery range:** Art leads; Jake's sealed coatings lane; schematics to be built.
+- **Kestrel:** final and endurance/failure testing; finger detection; Jake wants one; Court trial with Umbra.
+- **Gravedust:** Umbra arranges forensic trials. **Second Exit:** testing plans with Villy; Caleb wants one.
+- **Valhal:** calibrated shadows; Gudrun and the crafters.
+- **Memory slime:** Villy refining the process.
+- **Aven:** hats (TEAM PHENDRAFT 001); Jake's archery lessons; Umbra's paperwork tuition.
+- **Novi:** the family-chat, and her cousins.
+- Carried: the Court wager and the earlier threads listed above.

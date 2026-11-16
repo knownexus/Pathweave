@@ -136,3 +136,8 @@ Chunk references are `<number> <date>`: callback files `057`–`061` exist for b
 | Engagement, Lotus, intruder test, Legacies — `188`–`189 20261110` | Villy and Viridia now know of the engagement (Art, Artemis and Novi still have not been told by Phill). Blue does not know about the Legacies. |
 | Transcendence costs; Unborrowed Principle — `190 20261110` | Phill, Villy, Viridia, Jake and Eve. Nobody else. |
 | Abyss capture and Villy's request — `190 20261110` | Only Villy saw the capture; Phill did not read it, and it is erased. The request was made inside the dome, so Jake, Viridia and Eve did not hear it. The 7 Oct offer (`TX-ASC-20261007-002` msgs 0053–0060) is known in shape to Jake only. |
+
+## Addition — ALT-SYNC-20261116-141
+| Art and Umbra's talk; groomswoman — `247 20261116` | Phill, Art and Umbra. The wedding party plan (Art groomswoman, Jake as best man) is **not told to Jake**, who has not been asked. |
+| Nessa = Art — `247 20261116` | Still only Phill and Art. Umbra has not been told yet. |
+| Novi told; family chats; Aven's apprenticeship; Kestrel, Gravedust, Second Exit — `248`–`250 20261116` | Present at the tea room and workshop: Villy, Saelira, Aven, Caleb, Maja, Adam, Novi, Jake, Umbra. Mira, Art and Artemis weren't. |
