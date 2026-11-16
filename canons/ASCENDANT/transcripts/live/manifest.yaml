@@ -3,16 +3,16 @@
 schema: pathweave-live-capture-manifest/v2
 canon: ASCENDANT
 capture_root: canons/ASCENDANT/transcripts/live/captures
-next_sequence: 138
-total_captures: 101
-total_messages: 1646
+next_sequence: 139
+total_captures: 102
+total_messages: 1667
 last_capture:
-  id: CAP-ASC-20261116-000137
-  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261116-000137.md
-  sha256: aa20c2fdf38afb4ebe796936873d90eb52304159ed8cbfa9ec4a0462f87c7141
+  id: CAP-ASC-20261116-000138
+  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261116-000138.md
+  sha256: e22aef7cdcb4b26002b1f7dcb94fdd3410e2f5be10c25ba7900ff1237bb5bc35
   message_count: 21
-  overlap_with_previous: 19
+  overlap_with_previous: 0
 last_message:
   role: USER
-  starts: "Oh gods... ANYWAY Art you wanted to see the training room"
-  ends: "Oh gods... ANYWAY Art you wanted to see the training room"
+  starts: "-umbra: yeah it's been a while... It's frustrating, never being able to fight properly. When even people grades above me say there's no point in fighting me if "
+  ends: "w would the court react if I was given a standard assassination contract, I accepted it, teleported to the target, killed them and returned a few seconds later?"
