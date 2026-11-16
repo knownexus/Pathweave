@@ -26,6 +26,6 @@ Each profile with attributes lists maximum Health, Mana and Stamina. Primal Hunt
 - **Percentage changes:** an item or skill can raise a maximum by a percentage, multiplied on top. Jake's mask gives +25% maximum mana (2.40.80), so his Mana is Wisdom × 12.5 × 1.25 = × 15.625.
 - **Rounding:** status screens round down.
 - **Inputs:** the attribute values in each profile. The profiles leave out equipment attributes, so equipment that adds Vitality, Wisdom or Endurance would raise the pools further.
-- **Not covered:** regeneration rates (canon gives no formula) and Phill, whose pools use his own rates in `../../02_Phill_Stat_Sheet.md`.
+- **Not covered:** regeneration rates, because canon gives no formula (a numeric house rule is drafted in `00_RESOURCE_REGENERATION_HOUSE_RULE_DRAFT.md`, not in use until approved), and Phill, whose pools use his own rates in `../../02_Phill_Stat_Sheet.md`.
 
 Every pool is calculated from that profile's attributes, so pools for invented attributes are invented too. Recalculate them whenever the attributes change. Blue and Morenaga are Unique Lifeforms with no established pool skill, so they use the standard rate as an assumption [I]. The gods and entities profile has no attributes and no pools.
