@@ -1945,3 +1945,38 @@ Related: FIGHT-ASC-0210
 Tags: #odyssey-suit #phasing #vale #crafting #academy
 Source: callback 245.
 
+## EXP-ASC-0206 — Kestrel (Mythical) first performance check
+Start: TX-ASC-20261116-010 canons/ASCENDANT/transcripts/sessions/2026-11-16/TX-ASC-20261116-010/shard-001_messages-0001-0030.md msg 0011 — "*i pick it up and hold it out to jake*"
+End:   TX-ASC-20261116-010 canons/ASCENDANT/transcripts/sessions/2026-11-16/TX-ASC-20261116-010/shard-001_messages-0001-0030.md msg 0028 — "Jake catches that crooked smile"
+Kind: prototype check · Status: passed the performance check; final testing pending · Who: Jake Thayne (tester), Phill · Watching: Umbra, Caleb, Aven, Villy, Saelira, Novi
+Location: Phill's workshop, bowyery station and shielded testing bay
+Question: Does the force-capturing, single-turn warbow hold a draw, double shot strength, change an arrow's route once, and fold away?
+Result: Jake's blunt-head shots at full draw and overdraw each made one chosen mid-flight turn round moving obstacles; the draw held without creep or strain; rapid fire showed no reset delay; the grip pulse folded the bow. Phill puts it at about 5 hours of development testing and intends several copies. Endurance and failure testing remain. The folding hinge later pinched Jake's finger (see EXP-ASC-0207).
+Tags: #kestrel #archery #bow #jake #umbra #phill #crafting
+
+## EXP-ASC-0207 — Kestrel hinge pinch incident
+Start: TX-ASC-20261116-012 canons/ASCENDANT/transcripts/sessions/2026-11-16/TX-ASC-20261116-012/shard-001_messages-0001-0022.md msg 0007 — "((there is a thump from my workshop"
+End:   TX-ASC-20261116-013 canons/ASCENDANT/transcripts/sessions/2026-11-16/TX-ASC-20261116-013/shard-001_messages-0001-0024.md msg 0012 — "Aven stares at Phill for a moment."
+Kind: incident · Status: resolved; design note logged · Who: Jake Thayne; Phill, Caleb · Watching: Aven, Villy, Saelira, Umbra
+Location: Phill's main workshop, bowyery station
+Question: What happens when a hand is in the folding hinge as it unfolds?
+Result: First a stool and a drawer came down (a shoulder knocked the drawer; nothing broken, and Phill added a better drawer stop). Later Jake put a finger in the hinge and triggered the unfold, trapping it. He was fine. Phill logged: add finger detection to prevent pinching or crushing of extremities.
+Tags: #kestrel #safety #incident #jake #design-feedback
+
+## EXP-ASC-0208 — Memory slime (inert shape-memory alchemical material)
+Start: TX-ASC-20261116-012 canons/ASCENDANT/transcripts/sessions/2026-11-16/TX-ASC-20261116-012/shard-001_messages-0001-0022.md msg 0017 — "*i snigger*"
+End:   TX-ASC-20261116-013 canons/ASCENDANT/transcripts/sessions/2026-11-16/TX-ASC-20261116-013/shard-001_messages-0001-0024.md msg 0002 — "Villy accepts the journal, looking rather pleased."
+Kind: demonstration · Status: working; Villy to refine the process · Who: Phill (maker), Aven, Villy, Saelira
+Location: Aven's workshop
+Question: Can an inert, non-reactive material record a shape under mana and re-form it on reactivation?
+Result: Phill synthesised it himself. Applied to a surface with a little mana, it remembers the shape; removed and reactivated, it re-forms it. Aven wants a copy of her father's head for hat fitting. Phill hands Villy his process journal, including the failures, to simplify.
+Tags: #alchemy #memory-slime #aven #villy #phill
+
+## EXP-ASC-0209 — Recalibrating the twelve severed shadows from Valdemar's fights
+Start: TX-ASC-20261116-007 canons/ASCENDANT/transcripts/sessions/2026-11-16/TX-ASC-20261116-007/shard-001_messages-0001-0045.md msg 0026 — "Hmm those shadows are getting too easy for you"
+End:   TX-ASC-20261116-007 canons/ASCENDANT/transcripts/sessions/2026-11-16/TX-ASC-20261116-007/shard-001_messages-0001-0045.md msg 0027 — "The change is immediate."
+Kind: modification · Status: completed · Who: Phill · Subject: Valdemar and the twelve shadows
+Location: Training hall
+Question: Can Phill fold the shadows' accumulated experience from fighting Valdemar back into their models?
+Result: He absorbed the twelve shadows' knowledge, experience and technique, then updated the models with improved techniques and skills. The shadows immediately feint, hold back and cut off escapes against Valdemar.
+Tags: #shadows #models #valdemar #training #phill

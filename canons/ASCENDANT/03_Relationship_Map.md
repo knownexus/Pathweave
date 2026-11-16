@@ -1147,3 +1147,13 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 - **Caleb ↔ Shadow Caleb:** "I see this is going to be educational." Maja and Adam like that it smiles.
 - **Phill (Jake) ↔ Vale:** a workbench prank and a field report. Vale: "You are welcome in my workshop, Jake… Next time, just tell me you have an idea." **Nessa ↔ Vale:** a standing invitation to bring equipment problems.
 - **Phill (Jake) ↔ Darin:** a friendly new acquaintance.
+
+## Currentization — ALT-SYNC-20261116-141 (sources `TX-ASC-20261116-006`–`-015`, callbacks 247–250)
+- **Art ↔ Umbra:** first direct talk about the engagement. Warm, honest, no ranking; each wants to be able to say when something is hard. Umbra welcomes Art at the wedding.
+- **Phill ↔ Art:** groomswoman. Affectionate ("my good little engineering elf").
+- **Phill ↔ Jake:** best man planned (not yet asked); Phill funds his experiments; a promised private talk (topic unknown).
+- **Phill ↔ Aven:** master and apprentice ("Team Phen"); she calls him Uncle Phill and Master Phill; the emergency uncle.
+- **Phill/Umbra ↔ Novi:** told together; Novi: "Dad".
+- **Novi ↔ Aven and Adam:** cousins, newly met. They share Vex family-chat (with Jake).
+- **Phill ↔ Valdemar/Gudrun:** a Valhal introduction is promised.
+- **Umbra ↔ Nessa:** Umbra has not yet been told that Nessa is Art.

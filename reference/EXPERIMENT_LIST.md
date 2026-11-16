@@ -211,5 +211,9 @@
 | EXP-ASC-0203 | The Very Important Snake Greeting Proposal (Order instruction) | proposal | proposed | Aven (author), Jake (to submit as the Chosen), Phill (support); Villy, Viridia (review) | TX-ASC-20261115-023 #0003 |
 | EXP-ASC-0204 | Severing sight and sound: the invisible workbench prank on Vale | ability-test | completed | Phill; Art (as Nessa); Quartermaster Jorren Vale (unaware observer) | TX-ASC-20261115-026 #0019 |
 | EXP-ASC-0205 | Odyssey Suit field report: sustained phasing through a mountain | assessment | completed | Phill (as Jake), Quartermaster Jorren Vale; Art (as Nessa) | TX-ASC-20261115-027 #0005 |
+| EXP-ASC-0206 | Kestrel (Mythical) first performance check | prototype check | passed the performance check; final testing pending | Jake Thayne (tester), Phill | TX-ASC-20261116-010 #0011 |
+| EXP-ASC-0207 | Kestrel hinge pinch incident | incident | resolved; design note logged | Jake Thayne; Phill, Caleb | TX-ASC-20261116-012 #0007 |
+| EXP-ASC-0208 | Memory slime (inert shape-memory alchemical material) | demonstration | working; Villy to refine the process | Phill (maker), Aven, Villy, Saelira | TX-ASC-20261116-012 #0017 |
+| EXP-ASC-0209 | Recalibrating the twelve severed shadows from Valdemar's fights | modification | completed | Phill | TX-ASC-20261116-007 #0026 |
 
-205 entries.
+209 entries.

@@ -1926,3 +1926,10 @@ Continuing from CP039 (sources: `TX-ASC-20261108-001`–`-006` (owner export, 55
 - In the lounge: mlem, Shadow Caleb, the blue mushroom, Phill as a (shadow) vine snake, Aven's top hats and fittings, the Ancient Serpent Greeting, and the Order proposal for Viridia (`EXP-ASC-0203`).
 - Over Vex Phill and Umbra discuss a handfasting and plan telling Art. At the Academy duck pond Phill tells Art of the engagement.
 - With Art, Phill pranks Vale invisibly (`EXP-ASC-0204`) and reports the suit field test (`EXP-ASC-0205`; the Valhal-gate clip struck). He meets Darin. Art changes in Room 224, then tours the library and Legacies. They plan to tell Umbra about Nessa (`ALT-CP-20261116-056`).
+
+## 16 November: the facility afternoon — ALT-SYNC-20261116-141 / ALT-CP-20261116-057 (sources `TX-ASC-20261116-006`–`-015`, callbacks 247–250)
+1. **Reading area:** Art and Umbra's talk; groomswoman; best man planned.
+2. **Training hall:** arena demonstration; the archery range expanded; Valdemar and the Valhal offer; the shadows recalibrated.
+3. **Tea room:** Aven's hats and mana upkeep; the Aegis figures; Novi told and the cousins met; parent-chat and family-chat; Jake's flowcharts.
+4. **Workshop:** Aven's workshop; Kestrel, Gravedust, Second Exit; the safety induction; Aven's drafting lesson; two Jake mishaps; memory slime; Team Phen; the stamp, the requisition and the incident report.
+5. **Endpoint (`ALT-CP-20261116-057`):** Jake agrees to teach Aven archery.

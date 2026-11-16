@@ -624,3 +624,13 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 - **[The Unborrowed Principle]** — a Transcendent crafting skill developed by a restricted avatar in simulation; it makes a genuinely new Record. (`-010`)
 - **Unfinished Token** — its first simulated product: a disc that leaves one original function for a future crafter. (`-010`)
 - **[The Abyss That Remembers You]** — Phill's Divine racial counter-identification skill. (`02` §1.5b)
+
+## Additions — ALT-SYNC-20261116-141 (sources `TX-ASC-20261116-006`–`-015`, callbacks 247–250)
+- **Team Phen** — Phill and Aven, master and apprentice; motto *Quod penitus intellegis, facere potes*. (`-014`)
+- **TEAM PHENDRAFT 001** — Aven's first approved materials request (Father's hat). (`-015`)
+- **[Kestrel (Mythical)]** — Phill's compact folding warbow: force-capturing draw, one chosen mid-flight turn, folds by mana pulse. (`-010`)
+- **[Gravedust (Legendary)]** — finished shadow-dust forensic countermeasure; with Umbra. (`-010`)
+- **[Second Exit (Sacred)]** — a prototype single-use extraction token (Last Passage, Clean Departure). (`-011`)
+- **Memory slime** — inert alchemical material that records and re-forms a shape. (`-012`)
+- **Digit impact calibration Kineticist** — Jake's honorary title after the hinge pinch. (`-014`)
+- **parent-chat / family-chat** — Vex groups. (`-007`–`-008`)

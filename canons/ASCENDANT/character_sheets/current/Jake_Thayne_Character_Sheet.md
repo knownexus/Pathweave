@@ -151,3 +151,7 @@ Apply the current Character Bible and Relationship Map identity/relationship loc
 - **Still peak C-grade** (owner). Experienced the corridor wards via his own keyed tablet; his own bow couldn't be drawn; his katar couldn't pierce him (durability not suppressed).
 - Lost two ward spars to Phill (`FIGHT-ASC-0194`) and QF4 (`FIGHT-ASC-0200`). Phill's coaching: fight to win, not to not lose; trust his hunter's instincts instead of trying to out-think Phill. He agreed.
 - Saw Aven arrive and held back. Cheered Caleb as "new Valdemar" / "Lord of Valhal".
+
+## 16 November (continued) — ALT-SYNC-20261116-141 (sources `TX-ASC-20261116-006`–`-015`, callbacks 247–250)
+- Tested Kestrel; pinched a finger in its hinge ("Digit impact calibration Kineticist"). Joined family-chat. Agreed to teach Aven archery. Phill funds his experiments. Aven ruled he isn't automatically a bad influence.
+- Aegis: about 200 Mana/s at full power, suit-managed; 2 hours at full power or indefinite at 25%.

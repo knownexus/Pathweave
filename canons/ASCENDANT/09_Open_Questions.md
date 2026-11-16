@@ -296,3 +296,10 @@ Like Section 2, this is **not a question Phill can answer**. It is a documented 
 
 ## Open — (ALT-SYNC-20261113-120; sources `TX-ASC-20261112-033`–`-035` (CAP 000118–000120) and `TX-ASC-20261113-001`–`-010` ("Pathweave scene verification", 164 msgs), callbacks 217–224)
 - ~~**Vault-match timing:**~~ **Resolved by owner (`ALT-SYNC-20261113-121`): 18 min 08 s elapsed is canon; the banner is correct.** The System banner says "18 minutes and 8 seconds elapsed" and Umbra says "eighteen", but the 30-minute clock read 17:52 *remaining* when Phill crossed, which is 12 min 08 s elapsed. Phill was back at Alpha about 8½ minutes in. Owner to rule which is correct; the clock arithmetic is the default.
+
+## Open questions — ALT-SYNC-20261116-141 (sources `TX-ASC-20261116-006`–`-015`, callbacks 247–250)
+- What does Phill want to talk to Jake about?
+- Does Kestrel's mid-flight turn work for any route, or only one the archer has "genuinely identified"? How does it fail?
+- What else is in the dozen R&D projects Phill mentioned?
+- ~~Is Gudrun Valdemar's wife or partner?~~ Answered by the owner: she is Valdemar's wife.
+- When will Umbra be told that Nessa is Art?

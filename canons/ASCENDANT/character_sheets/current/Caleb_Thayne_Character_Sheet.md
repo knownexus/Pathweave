@@ -126,3 +126,6 @@ Established Vex icon: **⚖️** (`> ⚖️ **Caleb:** text`).
 
 ## 15 November (afternoon) — (ALT-SYNC-20261116-140; callbacks 242–246)
 - **Shadow Caleb** (Phill's model) smiles at Maja and Adam and says Caleb is likelier to admit he's wrong. Caleb: "I see this is going to be educational." Caleb's siege Covenant was released after the siege (owner).
+
+## 16 November (continued) — ALT-SYNC-20261116-141 (sources `TX-ASC-20261116-006`–`-015`, callbacks 247–250)
+- Wants a Second Exit for Maja and Adam. Joined parent-chat and family-chat. Confirmed several of Jake's incidents.
