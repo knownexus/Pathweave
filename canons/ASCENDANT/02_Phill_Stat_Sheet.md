@@ -175,6 +175,26 @@ Percentage stack: base ×1.85 (10 + 30 + 10 + 5 + 30 percent). Racial skills add
 - **Assumptions:** basic Meditate (× 3); none of Phill's own skills are applied; normal mana density.
 - **Rules, costs and potions:** `character_sheets/system_profiles/00_RESOURCE_SYSTEM_HOUSE_RULE.md`.
 
+**Passive Mana upkeep (what an always-on item costs him; house system, native stats):**
+
+| Upkeep, as a share of waking Mana recovery | Per second | Per minute | Per hour | What it means for Phill |
+|---|---:|---:|---:|---|
+| 1% | 0.21 | 12.8 | 771 | Invisible. |
+| 5% | 1.07 | 64.2 | 3,854 | Background noise. |
+| 10% | 2.14 | 128 | 7,707 | **Worth noting.** Refill from empty takes about 11.8 hours awake instead of 10.6. |
+| 25% | 5.35 | 321 | 19,268 | Clearly felt over a long day or a multi-day hunt. |
+| 50% | 10.7 | 642 | 38,535 | **A real cost.** Mana recovery is halved while the item is on. |
+| 100% | 21.4 | 1,284 | 77,070 | Break-even: the pool never refills while awake. |
+| 200% | 42.8 | 2,569 | 154,140 | A full pool runs dry in about 10.6 hours with no other spending. |
+
+- **Rule of thumb:** under about 1 Mana a second is not worth tracking; about 2 a second is worth noting; about 10 a second is a real constraint.
+- **Items stack.** Add the upkeep of everything left on, including the seven set frameworks, before reading the table.
+- **Combat spending is far larger.** Holding a combat domain costs about 110 to 220 Mana a second and one Minor skill 3,300 to 13,100, so upkeep matters mostly for things left on all day.
+- **Meditating triples recovery** to 64.2 a second, so upkeep that breaks even while awake is still covered.
+- **Save-state refresh overrides this.** He can restore his Mana reserve to full from his save state, repeatedly, with no limit found (`07b_Mechanics_Reference.md`, `ALT-SYNC-20261027-046`). Upkeep then only limits what he can sustain between refreshes, or matters if something blocks the refresh.
+- **Precedent:** the Odyssey Suit's sustained full-body phasing is covered by his passive regeneration (`EXP-ASC-0205`), which puts its cost at or below about 21 Mana a second on these numbers.
+- No item in the Primal Hunter reference corpus has a stated passive Mana upkeep on its wearer, so any such cost is a story invention.
+
 **Equipment re-levelled:** the +60,217 total is unchanged. Water-filling the effective values gives a common level of about 69,432 for Strength, Endurance, Vitality, Toughness, Wisdom and Intelligence (Wisdom and Intelligence are 1 lower by rounding); Agility, Perception and Willpower are already above it and get none.
 
 ### 1.3 Transcendent abilities (confirmed count: 9 — [Precognative Analysis] sixth; [Wounds the Soul Remembers] seventh; [Instincts of the Unwritten Hunt] eighth; [Stride Through Cause and Connection] ninth)
