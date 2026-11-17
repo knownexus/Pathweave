@@ -3,16 +3,16 @@
 schema: pathweave-live-capture-manifest/v2
 canon: ASCENDANT
 capture_root: canons/ASCENDANT/transcripts/live/captures
-next_sequence: 142
-total_captures: 105
-total_messages: 1712
+next_sequence: 143
+total_captures: 106
+total_messages: 1730
 last_capture:
-  id: CAP-ASC-20261116-000141
-  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261116-000141.md
-  sha256: 9683a9502ae1c43bcd950096f295359f0c2254e09086dfa1340933bbac908876
-  message_count: 20
+  id: CAP-ASC-20261117-000142
+  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261117-000142.md
+  sha256: 845b47e66110d6ce6cfa1788eeaa754f040017580b3917f8a898d8f0b5ce3246
+  message_count: 18
   overlap_with_previous: 0
 last_message:
   role: USER
-  starts: "Things just got out of hand"
-  ends: "Things just got out of hand"
+  starts: "I mean, I clearly had a reason to want him dead... Unless my reason WAS to inconvenience Villy Which isn't impossible Hey Villy, how reliably 'could' you resurr"
+  ends: " clearly had a reason to want him dead... Unless my reason WAS to inconvenience Villy Which isn't impossible Hey Villy, how reliably 'could' you resurrect jake?"
