@@ -3,16 +3,16 @@
 schema: pathweave-live-capture-manifest/v2
 canon: ASCENDANT
 capture_root: canons/ASCENDANT/transcripts/live/captures
-next_sequence: 149
-total_captures: 112
-total_messages: 1849
+next_sequence: 150
+total_captures: 113
+total_messages: 1864
 last_capture:
-  id: CAP-ASC-20261117-000148
-  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261117-000148.md
-  sha256: 891ab0b54ec3e18c237219346e5952e84cb16e2f54c1e6bf56498f6870e40861
+  id: CAP-ASC-20261117-000149
+  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261117-000149.md
+  sha256: 0a16920bca0eb8039103e965e1f809dbf733cdd7a73e043ca92a84b09aabb980
   message_count: 15
   overlap_with_previous: 0
 last_message:
   role: USER
-  starts: "If you turn on everything on the sensor, it will pick up everything you need *I smile* And if you set up the sensor with the target values for all the mana prop"
-  ends: "ile* And if you set up the sensor with the target values for all the mana properties, you'll be able to deviations quite clearly. Its set up to be user friendly"
+  starts: "We absolutely can. Do you want to continue with intent on its own now"
+  ends: "We absolutely can. Do you want to continue with intent on its own now"
