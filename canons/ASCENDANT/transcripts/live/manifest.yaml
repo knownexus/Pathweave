@@ -3,16 +3,16 @@
 schema: pathweave-live-capture-manifest/v2
 canon: ASCENDANT
 capture_root: canons/ASCENDANT/transcripts/live/captures
-next_sequence: 146
-total_captures: 109
-total_messages: 1782
+next_sequence: 147
+total_captures: 110
+total_messages: 1822
 last_capture:
-  id: CAP-ASC-20261117-000145
-  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261117-000145.md
-  sha256: b903579526f1592832bef4639e9a9d41f5c8e1c11afade2ba4d679ca07e846a0
-  message_count: 19
-  overlap_with_previous: 1
+  id: CAP-ASC-20261117-000146
+  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261117-000146.md
+  sha256: ddb13c47a15feffe9186eed603658eb6432856de0b0eb9220f92ea8fb70b8e49
+  message_count: 40
+  overlap_with_previous: 0
 last_message:
   role: USER
-  starts: "I also made Novi, and accidentally made her sentient and now she's our daughter I've been smashing conventional reproduction for years Blue, Billy, Morenaga, ar"
-  ends: "t and now she's our daughter I've been smashing conventional reproduction for years Blue, Billy, Morenaga, art, novi, that sentient chair I accidentally made..."
+  starts: "So, I have one of those devices now if you want to continue your experiment. Stopping to learn how to make every piece of equipment you use is very useful and v"
+  ends: "nish your original project. In most cases, it's more useful to make note of the thing you want to learn, and use the tools available to finish your current work"
