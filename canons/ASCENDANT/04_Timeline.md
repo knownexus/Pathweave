@@ -1943,3 +1943,10 @@ Continuing from CP039 (sources: `TX-ASC-20261108-001`–`-006` (owner export, 55
 ## 17 November: the reunion, continued — ALT-SYNC-20261117-143 / ALT-CP-20261117-059 (sources `TX-ASC-20261117-007`–`-008`, callback 254)
 1. **The garden:** Tonken holds Saelira and Aven; the serpent squeaks; Tonken asks Phill and thanks him.
 2. **Endpoint (`ALT-CP-20261117-059`):** Tonken's hand is held out to Phill.
+
+## 17 November: the garden and the suite — ALT-SYNC-20261117-144 / ALT-CP-20261117-060 (sources `TX-ASC-20261117-015`–`-024`, callbacks 255–259)
+1. **Garden:** Tonken meets Phill; Dina and Jake; Saelira's half-sister; Villy and Phill on the rescue's sensitivity, children and fatherhood.
+2. **Aven's plant study:** bracelet, tools, Desolation barrier; Jake joins; the mana-consistency competition; blind plant trials; Vex talks about the Order, the Academy and avatars.
+3. **Conclusions and the wiggle:** hypothesis critique; combined and outward-intent trials; the sine-wave ripple; naming Wiggles; sticker and badge.
+4. **Home:** the family's suite; Phill cooks.
+5. **Endpoint (`ALT-CP-20261117-060`):** Villy comes into the kitchen.

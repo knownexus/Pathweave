@@ -1882,3 +1882,22 @@ Sources: `TX-ASC-20261108-001`–`-006` (owner export, 551 msgs; callbacks 163�
   - He asked Phill directly, and Phill said yes. He thanked Phill for giving them "the chance to come home" and doesn't yet know what it required.
   - He is learning that Aven is Phill's apprentice ("my uncle too, and my master").
 - **Aven:** told her grandfather about her workshop, drafting table and requisition. Her brass serpent squeaked in front of him (Villy was "explicitly forbidden from fixing the squeak").
+
+## 17 November, Tonken and the plant study — ALT-SYNC-20261117-144 (sources `TX-ASC-20261117-015`–`-024`, callbacks 255–259)
+- **Tonken (Nature's Attendant):**
+  - Knows Jake (Villy's Chosen) and introduced him to his granddaughter **Dinaldria ("Dina")**, a druid who spent fifty years in Nevermore with Jake's party. Jake and Dina are close friends.
+  - Told Saelira he had a daughter with **Yggdrasil** (a dryad goddess, grown from a shared seed). **Saelira therefore has a half-sister; Dina is that sister's child and Aven's cousin.** Tonken wants to tell Saelira everything.
+  - Learned that Phill is engaged to Umbra, that Jake is Phill's adopted brother, and that Phill uses Desolation with great precision (the wind barrier).
+  - His plant (which folds in response to mana) became **Aven's research specimen, "Wiggles"**. He suggested the plant may already have a movement mechanism that intent triggers.
+- **Phill:**
+  - Is Jake's adopted brother ("an adopted Thayne") and keeps the title **landlord** of the family's suite.
+  - Told Villy: he and Umbra have **seriously discussed a conventional child** and both like it, but **have no firm plans**. His list of "children": Blue, Billy, Morenaga, Art, Novi and a sentient chair. His stated parenting principles: support without direction, independence, critical thinking, **never "because I said so"**.
+  - Gave Aven a mana-detecting bracelet, a mana-restriction bracelet, a leech stone and a portable diagnostic device, and set her **apprenticeship ladder**: a Legendary item before journeyman, and a Sacred or better enchantment to finish.
+  - Disclosed to Villy by Vex: he has run clones and threads for years, including **an isolated thread for about 80 years that can't look back**. He will explain why only somewhere private, with containment of Villy's making.
+  - Learned from Villy that people may start seeking him out; he is under no obligation to entertain them.
+  - His mana output (quantity, flow rate, density, dispersion) was indistinguishable from sensor noise across ten trials; Jake's was "exceptional".
+  - Disclosed to Saelira, Tonken and Aven that he has made **Sacred and Divine enchantments for years**.
+- **Villy:** agreed to teach Phill avatars; offered to ask Yggdrasil whether she'd speak to Phill about a child with Eve (agree with Eve first). Said he, Saelira and Aven decide how the rescue is told. He cried when Tonken was told (Saelira: "You cried, darling"). Accepts anonymous schooling for Aven only if she wants it.
+- **Saelira:** learned she has a half-sister. She and Villy agreed to let Aven run experiments in their garden with boundaries (no dangerous materials, nothing harming the garden, the home is for relaxing).
+- **Aven:** keeps a blind, randomised notebook, writes predictions before trials, and was told never to let a result decide what counts as enough evidence. She is "Chief researcher" in her own notes. Her plant has the nickname "Wiggle Plant".
+- **Jake Thayne:** accepted a mana-control competition after Phill taunted him; was "exceptional"; Phill's output was indistinguishable from sensor noise (Aven declared no winner). Tonken knows him.

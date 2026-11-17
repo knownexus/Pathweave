@@ -1989,3 +1989,66 @@ Location: Aven's workshop, Phill's facility
 Question: Can Phill keep a true soul from the System's collection long enough to rebuild its body and connections, whatever its grade?
 Result: Phill clamps one hook block to the desk, runs a shadow rope to a second hooked block and splits it in two. Jake pulls as the System while Phill resists and lashes shadow cords between the hooks until the load is carried, then lets go and the rope holds. Phill's reading: he cannot stop the System for more than a fraction of a second, but he can sever the System's connection to the true soul again and again while building the structure that sustains it. Higher grade means more hooks, not more force. Villy accepts the model but holds that grade-independence, a visible and cleanly severable collection, damage, a completed collection and a higher Authority contesting him are all untested, and says "absolutely no testing on Jake".
 Tags: #resurrection #true-soul #desolation #system #records #phill #villy #jake
+
+## EXP-ASC-0211 — Desolation wind barrier: removing the wind from Aven's plant trials
+Start: TX-ASC-20261117-017 canons/ASCENDANT/transcripts/sessions/2026-11-17/TX-ASC-20261117-017/shard-001_messages-0001-0025.md msg 0008 — "*I raise a hand and create a barrier of desolation"
+End:   TX-ASC-20261117-018 canons/ASCENDANT/transcripts/sessions/2026-11-17/TX-ASC-20261117-018/shard-001_messages-0001-0024.md msg 0004 — "Jake looks at Phill."
+Kind: demonstration · Status: completed (barrier held constant through the trials) · Who: Phill · Watching: Tonken, Aven, Villy, Saelira; Jake Thayne after 0100
+Location: Memorial garden, Villy's divine realm
+Question: Can Desolation be aimed to remove only the energy of moving air, leaving the plant and ambient mana alone?
+Result: Phill raises a barrier a few metres wide that absorbs part of the energy in the air so it still moves but has too little energy to be wind. Tonken (who did not know Phill's Desolation or its control) is shaken; Jake recognises it as Desolation and notes ambient mana is undisturbed. Aven records the barrier as a constant in her methods. Phill: Desolation can be a nuke or a scalpel and he uses it as a scalpel.
+Tags: #desolation #barrier #control #wind #phill #aven
+
+## EXP-ASC-0212 — Mana-output consistency competition: Phill vs Jake Thayne
+Start: TX-ASC-20261117-019 canons/ASCENDANT/transcripts/sessions/2026-11-17/TX-ASC-20261117-019/shard-001_messages-0001-0022.md msg 0006 — "Aven nods thoughtfully and writes the objective at the"
+End:   TX-ASC-20261117-020 canons/ASCENDANT/transcripts/sessions/2026-11-17/TX-ASC-20261117-020/shard-001_messages-0001-0023.md msg 0002 — "Trial two."
+Kind: competition · Status: completed · Who: Phill and Jake Thayne (subjects), Aven (investigator), Saelira · Watching: Villy, Tonken
+Location: Memorial garden
+Question: Which of the two can reproduce a specified unattuned mana output most consistently across ten trials (quantity, flow rate, density and dispersion)?
+Result: After calibration, Phill memorises the target profile and reproduces it ten times; Jake's results are exceptional with small variations, but Phill's ten attempts cannot be told apart from sensor noise. Aven stresses this means the differences are below the equipment's resolution, not zero, and that the test shows consistency only. Phill's sealed theory and prediction note (held by Villy) stays unopened for now.
+Tags: #mana-control #competition #sensor #jake #phill #aven
+
+## EXP-ASC-0213 — Plant response to mana-only and intent-only inputs (blind)
+Start: TX-ASC-20261117-020 canons/ASCENDANT/transcripts/sessions/2026-11-17/TX-ASC-20261117-020/shard-001_messages-0001-0023.md msg 0007 — "*I follow the instructions, keeping the same level of"
+End:   TX-ASC-20261117-020 canons/ASCENDANT/transcripts/sessions/2026-11-17/TX-ASC-20261117-020/shard-001_messages-0001-0023.md msg 0020 — "Phill maintains precisely the same gentle intention as"
+Kind: experiment · Status: completed (results mixed with later trials) · Who: Phill (subject), Aven (investigator), Saelira (blind observer) · Watching: Jake, Tonken, Villy
+Location: Memorial garden, in Phill's Desolation barrier
+Question: Does the plant respond to calibrated mana with intent excluded, and to intent with no mana at all?
+Result: Mana only (intent blocked from the mana at a conceptual level): three leaves curl inward each trial with similar movement. Intent only (all mana flow cut, gentle focus to curl a leaf): the sensor stays at baseline; a leaf starts to bend after about 2 s and curls by about 4 s, resembling an earlier response.
+Tags: #plant #intent #mana #blind-trial #aven #phill
+
+## EXP-ASC-0214 — Plant response to mana plus separate intent; outward intent; no-input controls (blind, randomised)
+Start: TX-ASC-20261117-022 canons/ASCENDANT/transcripts/sessions/2026-11-17/TX-ASC-20261117-022/shard-001_messages-0001-0020.md msg 0013 — "Aven points to the position Phill occupied during the"
+End:   TX-ASC-20261117-023 canons/ASCENDANT/transcripts/sessions/2026-11-17/TX-ASC-20261117-023/shard-001_messages-0001-0032.md msg 0016 — "Phill completely suppresses his outward mana flow."
+Kind: experiment · Status: completed; repetitions and the disagreeing-instructions test still to do · Who: Phill (subject), Aven (investigator), Saelira (blind observer) · Watching: Jake, Tonken, Villy
+Location: Memorial garden
+Question: Is the plant's response to mana changed by a separate intent, and does the direction of the response follow Phill's intent?
+Result: Mana only: three leaves curl at about 0.4 s. Mana plus separate intent (a second thread holds the intent): the same three plus a fourth, slower leaf at about 2.3 s, repeated. No-input control: nothing moves. Outward intent only: a leaf bends outward (first movement about 1.8 s, maximum at 4.7 s) with no mana detected. Aven reads it as the plant hearing two instructions, but one observation needs repetition.
+Tags: #plant #intent #mana #controls #aven #phill
+
+## EXP-ASC-0215 — Single-instruction sine-wave intent test ("Wiggles")
+Start: TX-ASC-20261117-023 canons/ASCENDANT/transcripts/sessions/2026-11-17/TX-ASC-20261117-023/shard-001_messages-0001-0032.md msg 0019 — "*i focus my intent on the plant in the same way, but I"
+End:   TX-ASC-20261117-023 canons/ASCENDANT/transcripts/sessions/2026-11-17/TX-ASC-20261117-023/shard-001_messages-0001-0032.md msg 0026 — "As Phill withdraws his intent, the travelling ripples"
+Kind: experiment · Status: one observation; follow-ups planned · Who: Phill (subject), Aven (investigator) · Watching: Saelira, Tonken, Jake, Villy
+Location: Memorial garden
+Question: If Phill intends a whole-leaf sine-wave ripple in one instruction, does the plant produce it?
+Result: After about 2 s a ripple travels along the leaf and the tip twitches; the movement is imperfect (amplitude varies, slows near the tip) and no mana is detected. The leaf returns to baseline. Aven proposes comparing a detailed instruction with a vague one. The specimen is nicknamed Wiggles.
+Tags: #plant #intent #wiggle #aven #tonken #phill
+
+## EXP-ASC-0216 — Phill's isolated cognitive thread, about 80 years (reported)
+Start: TX-ASC-20261117-021 canons/ASCENDANT/transcripts/sessions/2026-11-17/TX-ASC-20261117-021/shard-001_messages-0001-0017.md msg 0010 — "-Villy: awesome thanks! Also, I'm already fairly"
+End:   TX-ASC-20261117-022 canons/ASCENDANT/transcripts/sessions/2026-11-17/TX-ASC-20261117-022/shard-001_messages-0001-0020.md msg 0001 — "-villy: speculate all you like, I'd be interested in"
+Kind: prior test (reported) · Status: reported by Phill by Vex; not demonstrated · Who: Phill, Villy (told)
+Location: Phill's facility (location of the thread not stated)
+Question: Can a thread of Phill's keep running independently, and for how long?
+Result: Phill reports clones as threads on a model that reintegrate, with the longest clone running a few years while organising his library; and a separate isolated thread running independently for about 80 years and counting. He can inspect it but it cannot look back. He will say why it exists only somewhere private with containment of Villy's making.
+Tags: #threads #clones #isolation #villy #phill #reported
+
+## EXP-ASC-0217 — Meal tuned to each diner by reading dish-to-person relationships
+Start: TX-ASC-20261117-024 canons/ASCENDANT/transcripts/sessions/2026-11-17/TX-ASC-20261117-024/shard-001_messages-0001-0027.md msg 0025 — "*i make a selection of things, from meats to potato"
+End:   TX-ASC-20261117-024 canons/ASCENDANT/transcripts/sessions/2026-11-17/TX-ASC-20261117-024/shard-001_messages-0001-0027.md msg 0027 — "The familiar kitchen soon fills with the sounds and"
+Kind: demonstration · Status: completed · Who: Phill · Eating: Tonken, Saelira, Villy, Aven, Jake
+Location: The family's suite in Phill's facility, kitchen
+Question: Can relationship connections between food and diner guide what he cooks so everyone's tastes are met?
+Result: Phill examines the relationship between each dish and each diner and adjusts seasoning, texture and method so each person gets something suited to them; Villy suspects it was not guesswork.
+Tags: #cooking #relationships #connections #phill

@@ -640,3 +640,10 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 - **Form TP-17** — fictional "Application for Relief from Excessive Administrative Burden". (`-003`)
 - **Lord Cassian Valemont / Dr. Alistair Venn** — fictional victim and coroner in the comedic report. (`-002`)
 - **Chain of custody** — Umbra's reason for the courier snake delivering the seventeen real knives two metres. (`-004`)
+
+## Additions — ALT-SYNC-20261117-144 (sources `TX-ASC-20261117-015`–`-024`, callbacks 255–259)
+- **Wiggles / Wiggle Plant** — Tonken's mana-sensitive plant, Aven's specimen and unofficial common name. (`-019`)
+- **Leech stone** — Phill's stone that stores released mana. (`-017`)
+- **Unattuned mana** — mana with no affinity, the fair baseline for comparisons. (`-018`)
+- **Dina (Dinaldria)** — a druid, daughter of Tonken and Yggdrasil's daughter; Jake's friend; Aven's cousin. (`-015`)
+- **Yggdrasil** — a living divine entity whose body is a realm; mother of Tonken's daughter, a dryad goddess. (`-015`)

@@ -579,3 +579,7 @@ Only **Phill** knows every capability in full. **Vi (Umbra)** and **Vale** watch
 - **[The Good Apron (Legendary)]:** shown as Phill's usual crafting apron (owner shared the description; no in-scene reaction). Treat it as existing.
 - **Memory slime:** inert shape-memory material, synthesised by Phill (`EXP-ASC-0208`). Villy is refining the process.
 - **Aven's workshop** and **Team Phen:** see the facility record.
+
+## ALT-SYNC-20261117-144 — mana tools and gifts (sources `TX-ASC-20261117-015`–`-024`, callbacks 255–259)
+- **Mana tools for Aven:** a detecting bracelet, a mana-restriction bracelet, a leech stone, a portable diagnostic device (with operating notes), and a target-profile mana sensor. See `07b`.
+- **Gifts:** a sticker ("I raised an academic") for Villy and Saelira, and a badge for Phill ("my apprentice is a menace and I couldn't be prouder").

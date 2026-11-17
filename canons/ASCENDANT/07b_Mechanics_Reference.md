@@ -1116,3 +1116,15 @@ Owner OOC (`TX-ASC-20261108-013` msg 0009, `-016` msg 0015) confirms that the fo
 - **Villy's caveats:** not shown for a damaged Truesoul, a collection already complete, or a higher Authority contesting. "Not more taxing" is not "equally easy". The subject must accept.
 - **Model (`EXP-ASC-0210`):** a shadow rope between two hooks, with cords added until the load is carried.
 - **Identity of the rescue:** the family's rescue is the same process (see the causal rescue section above). **Do not treat it as a general resurrection service.**
+
+## Mana measurement, intent and threads — ALT-SYNC-20261117-144 (sources `TX-ASC-20261117-015`–`-024`, callbacks 255–259)
+- **Mana properties (Phill's lesson):** quantity, flow rate, density, dispersion, affinity and intent all matter. "1 mana" differs between people because of evolution. **Unattuned mana** (no affinity) is the fair baseline.
+- **Tools (Phill's):** a bracelet that detects mana leaving the body; a restriction bracelet (stops mana use, not intent; overpowerable from mid-C-grade); a **leech stone** (redirects and stores released mana); a portable diagnostic device with a control interface and a larger bench version; a sensor that records all properties against a target profile.
+- **Desolation as a scalpel** (`EXP-ASC-0211`): removes only part of the energy of moving air (no wind) without disturbing the plant or ambient mana.
+- **Phill's mana control** (`EXP-ASC-0212`): ten reproductions of a memorised profile were indistinguishable from sensor noise.
+- **Intent (observed, small sample; `EXP-ASC-0213`–`0215`):**
+  - Intent with no mana detected curled a plant leaf; outward intent produced an outward bend.
+  - Mana plus separate intent gave the mana response plus a slower fourth leaf.
+  - A single sine-wave instruction produced an approximate ripple.
+  - Unexplained and not a rule. Do not generalise to people or other plants.
+- **Clones and threads (Phill, reported):** threads reintegrate (retaining memory is the default; withholding takes effort); clones persist as long as threads are dedicated; skills and mana work as supplied. **An isolated thread ran about 80 years** (`EXP-ASC-0216`).

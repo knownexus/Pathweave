@@ -660,3 +660,8 @@ Owner OOC rulings issued in play (the corrected version controls):
 - **Owner note (`-005` 0113):** Caleb did not know of the resurrections. **Owner clarification:** Umbra and Jake had been told that Phill brought Saelira and Aven back, but not how.
 - **Owner clarification:** Aven made the brass serpent in her original timeline and asked Phill to bring it with her.
 - **Process:** export 0001–0004 and 0008 (banners) are not story.
+
+## Corrections and rulings — ALT-SYNC-20261117-144 (sources `TX-ASC-20261117-015`–`-024`, callbacks 255–259)
+- **Owner correction (`-024` 0024 and 0026):** Phill built the family's suite and showed it to them on 11 November; he knows its layout and kitchen. Do not portray him as a visitor.
+- **Slip:** Villy's "seventeen questions" line at `-015` 0027 repeats the retired joke (ruling of `ALT-SYNC-20261116-141`).
+- **Not story:** export 0001–0003 (banners).

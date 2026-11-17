@@ -357,3 +357,7 @@ Exact normalized package `TX-ASC-20261015-001` supplies the previously missing C
 ## ALT-SYNC-20261117-142 (sources `TX-ASC-20261117-002`–`-006`, callbacks 251–253)
 - **Tonken told:** done (callback 253). Saelira and Aven are with him.
 - **Naming the rescue:** Aven's name, "The Long Way Home", is accepted.
+
+## ALT-SYNC-20261117-144 (sources `TX-ASC-20261117-015`–`-024`, callbacks 255–259)
+- **Tonken thanks Phill:** done; Phill took his hand (`-015` 0004).
+- **Aven's plant question** (does intent move it without mana?) has first answers (blind trials), not a settled one.

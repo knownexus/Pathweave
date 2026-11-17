@@ -309,3 +309,9 @@ Like Section 2, this is **not a question Phill can answer**. It is a documented 
 - How long is the window really? (Saelira might remember the seconds before Phill reached her.)
 - What do Tonken and the family decide to tell others, and when?
 - Will Phill take a real Court contract, and which kind?
+
+## Open questions — ALT-SYNC-20261117-144 (sources `TX-ASC-20261117-015`–`-024`, callbacks 255–259)
+- What is the isolated thread, and why does it need Villy's containment?
+- Can Phill and Eve have a child, and would Yggdrasil advise?
+- Will Aven's plant effects repeat? Is it the plant's mechanism or Phill's intent?
+- How will Dina's visit go, and what will Saelira learn about her sister?

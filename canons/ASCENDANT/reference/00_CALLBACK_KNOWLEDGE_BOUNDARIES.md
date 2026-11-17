@@ -149,3 +149,8 @@ Chunk references are `<number> <date>`: callback files `057`–`061` exist for b
 
 ## Addition — ALT-SYNC-20261117-143
 | Tonken's thanks — `254 20261117` | In the garden: Phill, Villy, Saelira, Aven, Tonken. Tonken knows Phill brought them home, not how. Umbra, Jake and Caleb are in the workshop and did not hear it. |
+
+## Addition — ALT-SYNC-20261117-144
+| Isolated thread; avatar lessons; the child-with-Eve question — `255`, `257 20261117` | Phill and Villy only (over Vex). Not Tonken, Saelira, Aven or Jake. Eve has not been told. |
+| Dina; Saelira's half-sister — `255 20261117` | Tonken, Saelira, Aven, Villy, Phill; Jake knows Dina. |
+| Phill's Desolation control and Sacred/Divine crafting — `256`–`257 20261117` | Now also Tonken, Saelira and Aven (Aven knows the rarities only as words). |

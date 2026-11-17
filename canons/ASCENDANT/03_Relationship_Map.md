@@ -1169,3 +1169,9 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 ## Currentization — ALT-SYNC-20261117-143 (sources `TX-ASC-20261117-007`–`-008`, callback 254)
 - **Tonken ↔ Phill:** gratitude; Tonken knew only that "a friend" had brought them home and asked if it was Phill. He hasn't been told how.
 - **Tonken ↔ Aven:** grandfather and granddaughter; he never stopped remembering her.
+
+## Currentization — ALT-SYNC-20261117-144 (sources `TX-ASC-20261117-015`–`-024`, callbacks 255–259)
+- **Tonken ↔ Jake:** a warm acquaintance since the Chosen ceremony; Tonken once told him to be considerate of Dina.
+- **Saelira ↔ Dina and her mother:** Saelira has a half-sister (Tonken and Yggdrasil's daughter, a dryad goddess) and a niece Dina. Aven: aunt and cousin.
+- **Aven ↔ Phill:** a ladder is set (journeyman after a Legendary item). **Phill ↔ Villy:** avatar lessons; the isolated thread conversation is pending.
+- **Phill ↔ Umbra:** a child has been discussed, not planned.

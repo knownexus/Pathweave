@@ -1,0 +1,18 @@
+# Callback 258 — Aven's conclusions; testing her own hypothesis; the blind trials; the outward curl; the sine-wave "wiggle"; stickers and the badge
+
+**Sources:** `TX-ASC-20261117-022`; `TX-ASC-20261117-023`; `TX-ASC-20261117-024` (export 0184–0242). Owner export "Refresh status update" (2026-11-17T22:52Z, 10 parts, 261 msgs; packages `TX-ASC-20261117-015`–`-024`). Continues from `ALT-CP-20261117-059`. Parts of it (about export 0004–0082, 0117–0131 and 0141–0151) also appear in captures CAP 144–149 (`TX-ASC-20261117-009`–`-014`); the export is the complete record. Shards: `canons/ASCENDANT/transcripts/sessions/2026-11-17/<package>/`. No fight. Experiments `EXP-ASC-0214`, `-0215`.
+
+- **`-022` 0002–0012 — conclusions and critique.** Aven's three conclusions (mana definitely moves the plant; intent-only movement appeared with no mana detected but proves nothing; intent and mana may act differently). **Phill's teaching points:**
+  - decide beforehand what would count as enough evidence;
+  - ask what would disprove the hypothesis;
+  - good science favours the explanation with fewest assumptions.
+  He sets her a hypothetical: prove him wrong to win a "cool project" funded by Jake. Aven designs **four conditions** (no input; intent only; mana only; mana plus the same intent), randomised, with her mother measuring blind, and negotiates the (hypothetical) funding with Jake. Phill: "you negotiated Jake from 'he gets to laugh at me' to 'I might be able to laugh at Jake'". Aven also practises her father's **smug face** on Villy.
+- **`-022` 0013 – `-023` 0016 — the trials** (`EXP-ASC-0214`).
+  - **Mana only (same calibration):** three leaves curl at about 0.4 s.
+  - **Mana plus a separate intent** (a second cognitive thread holds the intent so it doesn't enter the mana): the same three leaves, plus a **fourth, slower leaf at about 2.3 s**. Repeated with matching timing.
+  - **No-input control:** nothing moves. (Phill sits with an "aggressively neutral" face, and later smiles on request without changing anything else.)
+  - **Reading:** the response looks like **two independent instructions**; Aven's next design makes the instructions disagree.
+  - **Outward intent only** (no mana): a leaf bends **outward**, first movement at about 1.8 s, maximum at 4.7 s, with no mana detected. "IT WENT THE OTHER WAY!" The direction follows what Phill intends. It needs repeating.
+- **`-023` 0017–0026 — the wiggle** (`EXP-ASC-0215`). Between experiments, Phill intends a **sine-wave ripple** along a leaf in a single instruction. After about 2 s a ripple travels along the leaf, imperfectly (varying amplitude, slowing near the tip), with no mana. Aven: one instruction, so something turns it into a pattern. Tonken adds another reading: the plant already has a movement mechanism and intent merely triggers it. Her headings: **interpretation, influence, activation**.
+- **`-023` 0027–0032 — naming.** Phill hopes it's a "wiggle plant". Tonken: no official name, but "wiggle plant" fits and Aven can use it unofficially. Aven lists "Common nickname: **Wiggle Plant**" and the specimen as **Wiggles** (Saelira: not from a sample of one). Phill disclaims botany ("her mother's domain"); Saelira: joint responsibility. Villy: "Joint custody of the scientific menace."
+- **`-024` 0001–0008 — stickers and the badge.** Phill hands Villy and Saelira a sticker ("I raised an academic": cartoon snake, Saelira and Aven) and pins a badge on his lapel ("my apprentice is a menace / and I couldn't be prouder"). He tells Aven he is looking forward to showing her off to other masters. **His rule:** being smarter or better is no excuse for being mean or rude. Aven repeats it back ("being right doesn't make someone else stupid").
