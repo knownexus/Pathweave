@@ -1933,3 +1933,13 @@ Continuing from CP039 (sources: `TX-ASC-20261108-001`–`-006` (owner export, 55
 3. **Tea room:** Aven's hats and mana upkeep; the Aegis figures; Novi told and the cousins met; parent-chat and family-chat; Jake's flowcharts.
 4. **Workshop:** Aven's workshop; Kestrel, Gravedust, Second Exit; the safety induction; Aven's drafting lesson; two Jake mishaps; memory slime; Team Phen; the stamp, the requisition and the incident report.
 5. **Endpoint (`ALT-CP-20261116-057`):** Jake agrees to teach Aven archery.
+
+## 16–17 November: reliable resurrection and Tonken — ALT-SYNC-20261117-142 / ALT-CP-20261117-058 (sources `TX-ASC-20261117-002`–`-006`, callbacks 251–253)
+1. **Aven's workshop (Jake and Umbra):** Jake on combat; Umbra's contract offer; the Valemont bit and TP-17; the seventeen knives by courier snake; Jake's interrogation; Umbra's contract-law answers.
+2. **The resurrection realisation:** Villy on reliability; Phill's true-soul hold and the rope demonstration; Caleb learns; "The Long Way Home".
+3. **Tonken:** Phill asks whether Saelira told her father. Villy goes to the memorial garden and tells Tonken.
+4. **Endpoint (`ALT-CP-20261117-058`):** the reunion in Villy's memorial garden.
+
+## 17 November: the reunion, continued — ALT-SYNC-20261117-143 / ALT-CP-20261117-059 (sources `TX-ASC-20261117-007`–`-008`, callback 254)
+1. **The garden:** Tonken holds Saelira and Aven; the serpent squeaks; Tonken asks Phill and thanks him.
+2. **Endpoint (`ALT-CP-20261117-059`):** Tonken's hand is held out to Phill.

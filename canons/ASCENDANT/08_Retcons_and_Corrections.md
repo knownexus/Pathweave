@@ -653,3 +653,10 @@ Owner OOC rulings issued in play (the corrected version controls):
 - **Not story:** export 0001 (Tampermonkey), 0002 (banner), 0024–0025, 0030–0031, 0034–0035 (process chatter). CAP 137 duplicates CAP 136's boundary by mistake.
 - **Owner ruling:** the talk was about the engagement; Nessa's identity is not told to Umbra here (`-006` 0006).
 - **Owner note (`-007` 0099):** when Phill questions a detail in character, do not simply "correct" it out of character.
+
+## Corrections and rulings — ALT-SYNC-20261117-142 (sources `TX-ASC-20261117-002`–`-006`, callbacks 251–253)
+- **Owner correction (`-002` 0006, 0011):** Aven has never seen Phill or Jake fight; she was in the tea room during the siege.
+- **Fiction, not world fact:** Lord Cassian Valemont, Dr. Alistair Venn, ACC-00047-UNFORTUNATE, PHL-AAR-0047 and Form TP-17 are a comedic bit. The only real item is the seventeen throwing knives.
+- **Owner note (`-005` 0113):** Caleb did not know of the resurrections. **Owner clarification:** Umbra and Jake had been told that Phill brought Saelira and Aven back, but not how.
+- **Owner clarification:** Aven made the brass serpent in her original timeline and asked Phill to bring it with her.
+- **Process:** export 0001–0004 and 0008 (banners) are not story.

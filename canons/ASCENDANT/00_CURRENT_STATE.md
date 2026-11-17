@@ -2,12 +2,12 @@
 
 **BRANCH GUARD:** ASCENDANT persistent canon only. Never use this state to update ROOT.
 
-**Current checkpoint:** ALT-CP-20261116-057 — Phill's workshop; Aven's apprenticeship; Jake offers to teach Aven archery
-**Latest sync attempt:** `ALT-SYNC-20261116-141` — PARTIAL (owner export "Branch · Pathweave status update" 20:27Z `TX-ASC-20261116-006`–`-015` and captures CAP 136/137 indexed; older coverage/provenance remain PENDING).
+**Current checkpoint:** ALT-CP-20261117-059 — Villy's memorial garden; Tonken thanks Phill and offers his hand
+**Latest sync attempt:** `ALT-SYNC-20261117-143` — PARTIAL (owner export "Pathweave Refresh" 01:40Z `TX-ASC-20261117-007` and CAP 143 indexed; older coverage/provenance remain PENDING).
 **Last complete safe-canon sync:** `ALT-SYNC-20261022-033`  
-**Saved endpoint:** `TX-ASC-20261116-015` msg 0024, **Aven's workshop**, in Phill's workshop wing (private facility, 300:1). Aven is at her drafting table filling in the incident report on Jake; Phill, Villy, Saelira, Umbra, Jake and Caleb are with her. Jake explained that instinct isn't directly teachable but its foundations are, and **agreed to teach Aven archery** (on a bow that doesn't fold). He called her Phill's "menace"; Villy: "She's been learning from the best." The next turn is Phill's.
-**Scene status:** paused at the latest indexed evidence. New checkpoint `ALT-CP-20261116-057` at the endpoint.
-**Transcript source:** owner export "Branch · Pathweave status update" (2026-11-16T20:27Z, 319 msgs) `TX-ASC-20261116-006`–`-015` (callbacks 247–250). Its msgs 0005–0020 and 0022 = CAP 136/137 (`TX-ASC-20261116-004`/`-005`; CAP 137 is an accidental duplicate boundary). **Not story:** export 0001 (a Tampermonkey question), 0002 (the banner) and the process chatter at 0024–0025, 0030–0031 and 0034–0035. Earlier: callbacks 242–246.
+**Saved endpoint:** `TX-ASC-20261117-007` msg 0004, **Villy's memorial garden**. Tonken has asked Phill whether it was he who brought Saelira and Aven home (Phill: "yes sir"), then risen and offered his hand: "Thank you, Phill. For giving my daughter and granddaughter the chance to come home." Aven calls Phill her uncle and master. The next turn is Phill's (Tonken's hand is held out).
+**Scene status:** paused at the latest indexed evidence. New checkpoint `ALT-CP-20261117-059` at the endpoint.
+**Transcript source:** owner export "Pathweave Refresh" (2026-11-17T01:32Z, 144 msgs) `TX-ASC-20261117-002`–`-006` (callbacks 251–253) and the follow-up export `-007` with CAP 143 (`-008`, callback 254). Its msgs 0005–about 0110 repeat CAP 138–142 (`TX-ASC-20261116-016`–`-019`, `TX-ASC-20261117-001`). **Not story:** export 0001–0004 and 0008 (refresh and invocation banners). **The Valemont and Venn documents are a fictional bit.** Earlier: callbacks 242–250.
 **Import provenance:** `reference/2026-11-15_Shadow_Model_Trust_And_Fiancee_Promotion.md` is the event record for the promoted sandbox; never quote the missing replies.
 **Rotation note:** the exact state before this rotation (including the superseded CP034 endpoint section, removed here so it can't be mistaken for a resume point) is in `state_archive/00_CURRENT_STATE_THROUGH_ALT-CP-20261113-051.md` (Git blob `afdf45c02ebb7c612de0c75049bccab9f989df51`); the CP033 state is in `state_archive/00_CURRENT_STATE_THROUGH_ALT-CP-20261102-033.md`. **The only resume point is the Resume instruction below.**
 
@@ -27,28 +27,29 @@ All 1 Nov B-grade facts (Human (B) 350, Adaptive/Curious Spirit of Man, [Evoluti
 - Jake Thayne's Academy seal was removed by Phill with Jake's approval when he put on the Aegis. Jake means to re-seal his combat experience before they go back, then take it off again for his fight with Phill.
 - The Aegis AI is **Horizon** (named by Jake, 2 November). The Aegis is the suit; Horizon is the AI.
 
-## Resume instruction — ALT-SYNC-20261116-141
+## Resume instruction — ALT-SYNC-20261117-143
 
-**Location:** Aven's workshop, a room off the main workshop wing in Phill's private facility (300:1). Private: real names.
+**Location:** Villy's memorial garden in his divine realm: two stones, one of Records and one reading "Hope". Private: real names.
 
-**Present:** Phill, Aven, Villy, Saelira, Umbra, Jake Thayne and Caleb. **Elsewhere:** Art, Artemis and Mira (the training-hall archery range design); **Novi, Adam and Maja, who went back to the tea room after the workshop tour (owner)**; Valdemar (the hall mats, with the twelve shadows, whose models Phill has just updated).
+**Present:** Phill, Villy, Saelira, Aven and **Tonken** (standing in front of Phill with his hand out; Aven at his side) (Nature's Attendant, Saelira's father).
 
-**Just happened (callbacks 247–250):**
-- **Art and Umbra talked** about the engagement (reading area). Art: her place is not a rank; Umbra: marriage changes things but doesn't mean she loves Phill more. Art accepted Phill's request to be a **groomswoman**. Phill plans to ask **Jake to be best man**. He has **not asked yet.**
-- **Art is designing the archery range** (Jake, Artemis and Mira helping), and Phill expanded a corner of the training hall for it.
-- **Phill promised Jake "We need to talk later."** The topic is not stated.
-- **Valdemar** was offered calibrated shadows for Valhal, and **Gudrun (Valdemar's wife, owner)** and Valhal's crafters will be introduced to Phill.
-- **Novi was told of the engagement** (by Phill and Umbra together). She met her cousins **Aven** and **Adam**. Vex groups: **parent-chat** (Phill, Umbra, Caleb, Maja, Saelira, Villy) and **family-chat** (those plus Novi, Adam, Aven and Jake).
-- **Aven (10) is Phill's apprentice,** "Team Phen" (motto *Quod penitus intellegis, facere potes*). She has a master-grade workshop with protection and evacuation wards, and her parents have approved it with conditions. Her first requisition, TEAM PHENDRAFT 001 (Father's hat), is approved and stamped. Phill gave her a panic button.
-- **Phill showed his workshop:** [Kestrel (Mythical)] (almost finished; Jake's first test passed; Court interest), [Gravedust (Legendary)] (finished; Umbra holds it for forensic trials) and [Second Exit (Sacred)] (a prototype; Villy has the testing plans).
-- Jake pinched a finger in Kestrel's hinge (Phill logged finger detection). **Villy has Phill's memory-slime journal** to refine.
+**Elsewhere:** Umbra, Jake Thayne and Caleb are in Aven's workshop; Art, Artemis and Mira in the training-hall archery range; Novi, Adam and Maja in the tea room; Valdemar on the hall mats.
 
-**Knowledge:** Umbra still hasn't been told that Nessa is Art (the plan stands: tell Umbra, then deny everything to Jake and Caleb). Jake knows Art as Art in the facility.
+**Just happened (callbacks 251–253):**
+- **Umbra offered Phill a real contract** through the Court's process (no contract chosen). Phill chooses his missions and won't take unjustified killing.
+- A long **fictional bit** (Lord Cassian Valemont, Dr. Alistair Venn, a coroner's report, an after-action report, Form TP-17) ran on Vex, and Jake spent an hour taking it seriously. **The seventeen throwing knives were real:** Phill had a courier snake carry them two metres to **Umbra, who now holds them** ("chain of custody").
+- Phill asked how reliably Villy could resurrect Jake. Villy: true resurrection is possible but never reliable or routine. **Phill realised he can reliably hold a true soul against the System** (the rope demonstration) for a recent death. **Untested; "absolutely no testing on Jake."**
+- **Caleb learned** that Saelira and Aven were resurrected (Umbra and Jake already knew that Phill had brought them back, not how).
+- **Aven named the rescue "The Long Way Home"** (Phill put it in his records).
+- **Tonken was told** by Villy in the garden, and Phill teleported Saelira and Aven to him.
+- **Tonken thanked Phill** ("for giving my daughter and granddaughter the chance to come home"). He doesn't yet know how it was done, only that "a friend" did.
+
+**Knowledge (owner):** **Umbra and Jake had already been told that Phill brought them back, but not how.** Caleb and Tonken learned of the rescue today. Phill's account of the true-soul hold and the rope demonstration were given at the workshop table, so Jake and Umbra now know the principle he describes, though not the details of the rescue itself. Nothing is public. The family's say governs any announcement.
 
 - **Carried over:**
   - The siege was won (`FIGHT-ASC-0214`). Valdemar's training is ongoing (`FIGHT-ASC-0216`).
   - Umbra's planned spar against her models comes after reading *Skulduggery Pleasant*. She doesn't know Lord Vile inspired Phill's armour.
-  - The Court wager (deadline the wedding), Aven's apprenticeship, and Mira knowing Saelira and Aven only as Villy's family.
+  - The Court wager (deadline the wedding), Aven's apprenticeship, and Mira knowing Saelira and Aven only as Villy's family. **Aven's lessons with Jake and the Kestrel work continue** (callback 250).
 - **Covenants (owner):** Umbra and Jake kept their Covenants from the Runa defence: audio-visual communication only, not chosen–chooser like Artemis's. `~umbra:` and `~jake:` work. Caleb's was released after the siege.
 - **Portrayal (owner):**
   - **Vex icons:** never default to 🦊 (Phill's). Art 🏹, Umbra 🌑, Viridia none (the `00b`/`01` list governs).
@@ -57,4 +58,4 @@ All 1 Nov B-grade facts (Human (B) 350, Adaptive/Curious Spirit of Man, [Evoluti
   - **Phill:** a fresh B-grade. **Valdemar:** human.
   - **Jake** never says "Umby". Consent is proportionate (`07a` §25). The `07a` §17–24 anti-drift rules apply.
 
-**Exact endpoint** `TX-ASC-20261116-015` msg 0024 (Jake, replying to Aven): "Your apprentice is a menace, mate." Villy (proudly): "She's been learning from the best." The next turn is Phill's. No recap or advancement until RP resumes.
+**Exact endpoint** `TX-ASC-20261117-007` msg 0004 (Tonken): "Thank you, Phill. For giving my daughter and granddaughter the chance to come home." Aven: "He's my uncle, too! And my master!" Tonken: "Well. It seems I've a great deal to catch up on." His offered hand remains between them, steady despite the tears. The next turn is Phill's. No recap or advancement until RP resumes.

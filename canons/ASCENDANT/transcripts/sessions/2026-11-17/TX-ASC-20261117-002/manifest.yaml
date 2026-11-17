@@ -2,16 +2,15 @@ schema: pathweave-transcript-package/v1
 transcript_id: TX-ASC-20261117-002
 canon: ASCENDANT
 date: 2026-11-17
-title: Live capture CAP-ASC-20261117-000143
-classification: live_capture_chunk
+title: Pathweave Refresh
+classification: exact
 status: immutable
 canon_effect: evidence_only
-source_original_name: CAP-ASC-20261117-000143.md
-source_sha256: 7a8204e256756f1d6c0d135df4e97f822797215447766f630a2e49da0bb30718
+source_original_name: Pathweave_Refresh_2026-11-17T01-32-48-758Z_part-001-of-005.md
+source_sha256: 0cc295f181d7df7712d11ef2dec794c1c42fb59354621ce7501b7b718fe9d38a
 notes: |
-  Immutable transcript-only /transcript capture chunk.
-  The CAP file is the exact evidence source; packaging does not rewrite it.
-  overlap_with_previous: 0 (leading messages proven byte-identical to the end of the previous capture stream; index from the next message)
+  Imported from upload Pathweave_Refresh_2026-11-17T01-32-48-758Z_part-001-of-005.md; 0 immediately repeated byte-identical message blocks removed.
+  Raw upload preserved at canons/ASCENDANT/transcript_archive/source_imports/2026-11-17/Pathweave_Refresh_2026-11-17T01-32-48-758Z_part-001-of-005.md.
 sharding:
   target_messages: 100
   preferred_min_messages: 75
@@ -21,14 +20,14 @@ sharding:
   range_basis: retained-visible-message-ordinal
 parts:
   - sequence: 001
-    file: shard-001_messages-0001-0017.md
-    legacy_path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261117-000143.md
+    file: shard-001_messages-0001-0038.md
+    legacy_path: canons/ASCENDANT/transcript_archive/source_imports/2026-11-17/Pathweave_Refresh_2026-11-17T01-32-48-758Z_part-001-of-005.md
     legacy_byte_start: 0
-    legacy_byte_end: 14969
-    git_blob: 12801622e7852efcf619769a68a3cf5fef30ce58
-    bytes: 14969
-    sha256: 7a8204e256756f1d6c0d135df4e97f822797215447766f630a2e49da0bb30718
-    message_count: 17
+    legacy_byte_end: 28672
+    git_blob: 5c68e15b6042f884fe2053e0b9fc6f5e77109cae
+    bytes: 28672
+    sha256: 0cc295f181d7df7712d11ef2dec794c1c42fb59354621ce7501b7b718fe9d38a
+    message_count: 38
     messages_start: 0001
-    messages_end: 0017
+    messages_end: 0038
     boundary_reason: source-end

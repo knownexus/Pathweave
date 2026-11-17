@@ -303,3 +303,9 @@ Like Section 2, this is **not a question Phill can answer**. It is a documented 
 - What else is in the dozen R&D projects Phill mentioned?
 - ~~Is Gudrun Valdemar's wife or partner?~~ Answered by the owner: she is Valdemar's wife.
 - When will Umbra be told that Nessa is Art?
+
+## Open questions — ALT-SYNC-20261117-142 (sources `TX-ASC-20261117-002`–`-006`, callbacks 251–253)
+- Would Phill's true-soul hold work on a recently dead, higher-grade or damaged soul?
+- How long is the window really? (Saelira might remember the seconds before Phill reached her.)
+- What do Tonken and the family decide to tell others, and when?
+- Will Phill take a real Court contract, and which kind?

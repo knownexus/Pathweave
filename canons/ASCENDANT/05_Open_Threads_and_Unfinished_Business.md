@@ -1002,7 +1002,7 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 
 ## Open and closed matters — ALT-SYNC-20261111-110 (sources `TX-ASC-20261111-010`–`-029` ("Branch · The talk", 225 msgs), callbacks 195–197)
 - ~~**The rescue of Saelira and Aven**~~ **Done (success):** both chose yes and are alive (`EXP-ASC-0164`).
-- **Tonken (OPEN):** Villy is to contact him privately; Saelira decides when to meet. Aven wants to show him her serpent.
+- **Tonken (OPEN):** Villy is to contact him privately; Saelira decides when to meet. Aven wants to show him her serpent. **→ Done at `ALT-CP-20261117-058` (`ALT-SYNC-20261117-142`): Tonken was told and reunited with them.**
 - **Who knows (OPEN):** only Phill, Villy, Eve and the family know of the rescue so far. Jake was told "doing a thing with Villy" and is reassuring the others. No public announcement without the family's say. Villy: "My name carries enemies"; they're protected meanwhile.
 - **Introductions wanted:** Mira and Art (Saelira, Aven), Jake and Sylphie (Aven: the butterfly maze and fox-versus-butterfly contest, with Jake's agreement), the Coalition, the Wyrmgod (Villy).
 - **Saelira's research role (OPEN):** familiarisation first; pay, funding, programme, publication and attribution to be agreed; she reads the Filo notes with Villy; she has the seed-taking right in the second botany lab (viable seeds only, for a private garden; starting with the Rainbells); she'll look at the Umbral Lotus data after resting.
@@ -1107,3 +1107,18 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 - **Aven:** hats (TEAM PHENDRAFT 001); Jake's archery lessons; Umbra's paperwork tuition.
 - **Novi:** the family-chat, and her cousins.
 - Carried: the Court wager and the earlier threads listed above.
+
+## Open and closed matters — ALT-SYNC-20261117-142 (sources `TX-ASC-20261117-002`–`-006`, callbacks 251–253)
+**Closed:** Tonken told and reunited with Saelira and Aven (callback 253).
+
+**Open:**
+- **After the reunion:** what Tonken, Saelira, Aven and Villy do next; Aven wants to show Tonken her workshop and make him something. Who else should be told is the family's say.
+- **Resurrection:** Phill's true-soul hold is a claim, not a test. Open: damage, a completed collection, a higher Authority, and a recent death. No testing on Jake.
+- **Real contract:** Umbra may have suitable contracts reviewed; Phill chooses and hasn't chosen.
+- **Umbra holds the seventeen real knives.**
+- **Coroner/after-action paperwork:** the report is "under review"; TP-17 was granted in part. All fictional.
+- **Carried:** Aven's archery lessons, tell Umbra about Nessa, ask Jake to be best man.
+
+## Open and closed matters — ALT-SYNC-20261117-143 (sources `TX-ASC-20261117-007`–`-008`, callback 254)
+- **Open now:** Phill's reply to Tonken (his hand is extended).
+- **Tonken:** doesn't know how the rescue was done; he may ask "sensible questions" one day. The family decides what he is told.

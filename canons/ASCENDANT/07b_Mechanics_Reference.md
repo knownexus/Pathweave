@@ -1109,3 +1109,10 @@ Owner OOC (`TX-ASC-20261108-013` msg 0009, `-016` msg 0015) confirms that the fo
 - **Odyssey Suit sustained phasing** (`EXP-ASC-0205`): full submersion in rock costs the same as normal full-body phasing, with no lag or instability; Phill's passive regeneration covers it. Vale wants tests with other reserves and recovery rates before promising this for production suits.
 - **Covenants:** Umbra's and Jake's are communication-only (audio and visual), so `~umbra:` / `~jake:` work. Artemis's is chosen–chooser.
 - **Vex collar:** lets Phill take a vine-snake form (about a metre); shadow skin works over it.
+
+## True-soul hold (claim) — ALT-SYNC-20261117-142 (sources `TX-ASC-20261117-002`–`-006`, callbacks 251–253)
+- **Phill's claim (owner, on page; untested for a recent death):** a person who has just died has a true soul that "floats" for a short window (perhaps about 5 seconds) before the System collects it. If Phill is present he can **sever the connection between the System and the true soul** repeatedly, faster than the System can reform it, while building a new body and reconnecting the soul's structure.
+- **Records:** record weight sets how long he can hold the System off, not the grade he can restore. A higher grade means more connections to rebuild, not necessarily more force. For the 90-era rescue he needed the weight of Villy's records; for a recent death his own might do.
+- **Villy's caveats:** not shown for a damaged Truesoul, a collection already complete, or a higher Authority contesting. "Not more taxing" is not "equally easy". The subject must accept.
+- **Model (`EXP-ASC-0210`):** a shadow rope between two hooks, with cords added until the load is carried.
+- **Identity of the rescue:** the family's rescue is the same process (see the causal rescue section above). **Do not treat it as a general resurrection service.**

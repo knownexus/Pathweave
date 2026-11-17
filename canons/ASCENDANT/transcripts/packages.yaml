@@ -1943,32 +1943,62 @@ packages:
     id: TX-ASC-20261116-016
     date: 2026-11-16
     manifest: transcripts/sessions/2026-11-16/TX-ASC-20261116-016/manifest.yaml
-    semantic_index: pending
+    semantic_index: done
   - order: 399
     id: TX-ASC-20261116-017
     date: 2026-11-16
     manifest: transcripts/sessions/2026-11-16/TX-ASC-20261116-017/manifest.yaml
-    semantic_index: pending
+    semantic_index: done
   - order: 400
     id: TX-ASC-20261116-018
     date: 2026-11-16
     manifest: transcripts/sessions/2026-11-16/TX-ASC-20261116-018/manifest.yaml
-    semantic_index: pending
+    semantic_index: done
   - order: 401
     id: TX-ASC-20261116-019
     date: 2026-11-16
     manifest: transcripts/sessions/2026-11-16/TX-ASC-20261116-019/manifest.yaml
-    semantic_index: pending
+    semantic_index: done
   - order: 402
     id: TX-ASC-20261117-001
     date: 2026-11-17
     manifest: transcripts/sessions/2026-11-17/TX-ASC-20261117-001/manifest.yaml
-    semantic_index: pending
+    semantic_index: done
   - order: 403
     id: TX-ASC-20261117-002
     date: 2026-11-17
     manifest: transcripts/sessions/2026-11-17/TX-ASC-20261117-002/manifest.yaml
-    semantic_index: pending
+    semantic_index: done
+  - order: 404
+    id: TX-ASC-20261117-003
+    date: 2026-11-17
+    manifest: transcripts/sessions/2026-11-17/TX-ASC-20261117-003/manifest.yaml
+    semantic_index: done
+  - order: 405
+    id: TX-ASC-20261117-004
+    date: 2026-11-17
+    manifest: transcripts/sessions/2026-11-17/TX-ASC-20261117-004/manifest.yaml
+    semantic_index: done
+  - order: 406
+    id: TX-ASC-20261117-005
+    date: 2026-11-17
+    manifest: transcripts/sessions/2026-11-17/TX-ASC-20261117-005/manifest.yaml
+    semantic_index: done
+  - order: 407
+    id: TX-ASC-20261117-006
+    date: 2026-11-17
+    manifest: transcripts/sessions/2026-11-17/TX-ASC-20261117-006/manifest.yaml
+    semantic_index: done
+  - order: 408
+    id: TX-ASC-20261117-007
+    date: 2026-11-17
+    manifest: transcripts/sessions/2026-11-17/TX-ASC-20261117-007/manifest.yaml
+    semantic_index: done
+  - order: 409
+    id: TX-ASC-20261117-008
+    date: 2026-11-17
+    manifest: transcripts/sessions/2026-11-17/TX-ASC-20261117-008/manifest.yaml
+    semantic_index: done
 active_spool:
   id: TX-ASC-LIVE-001
   path: canons/ASCENDANT/transcript_archive/live_spools/12_LIVE_RAW_TRANSCRIPT_PART17.md

@@ -234,3 +234,7 @@ Apply the current Character Bible and Relationship Map identity/relationship loc
 - Took Aven as apprentice (Team Phen). Gave her a workshop and a panic button. Funds Jake's experiments.
 - Showed Kestrel, Gravedust and Second Exit. Made memory slime. Recalibrated the twelve shadows.
 - Promised Jake "We need to talk later".
+
+## 16–17 November (continued) — ALT-SYNC-20261117-142 (sources `TX-ASC-20261117-002`–`-006`, callbacks 251–253)
+- Wants a real Court contract (he chooses his missions). His seventeen throwing knives are now with Umbra.
+- Believes he can hold a true soul against the System for a recent death (untested; `EXP-ASC-0210`). Accepted "The Long Way Home". Teleported Saelira and Aven to Tonken.

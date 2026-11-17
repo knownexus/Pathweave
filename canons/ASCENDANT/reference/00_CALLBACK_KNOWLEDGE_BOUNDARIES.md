@@ -141,3 +141,11 @@ Chunk references are `<number> <date>`: callback files `057`–`061` exist for b
 | Art and Umbra's talk; groomswoman — `247 20261116` | Phill, Art and Umbra. The wedding party plan (Art groomswoman, Jake as best man) is **not told to Jake**, who has not been asked. |
 | Nessa = Art — `247 20261116` | Still only Phill and Art. Umbra has not been told yet. |
 | Novi told; family chats; Aven's apprenticeship; Kestrel, Gravedust, Second Exit — `248`–`250 20261116` | Present at the tea room and workshop: Villy, Saelira, Aven, Caleb, Maja, Adam, Novi, Jake, Umbra. Mira, Art and Artemis weren't. |
+
+## Addition — ALT-SYNC-20261117-142
+| Umbra's contract offer; Phill's wish for a real contract — `251 20261117` | Phill and Umbra by Vex. Jake and Caleb saw only the comedic bit. |
+| The rescue of Saelira and Aven — `253 20261117` | Now also **Tonken and Caleb** (Caleb was in the workshop). **Jake and Umbra had already been told Phill brought them back, but not how** (owner); the workshop discussion gave them the principle of his method. Not public. |
+| Phill's true-soul hold — `253 20261117` | Phill, Villy, Saelira, Aven, Jake, Caleb and Umbra (at the workshop table). Not Tonken. |
+
+## Addition — ALT-SYNC-20261117-143
+| Tonken's thanks — `254 20261117` | In the garden: Phill, Villy, Saelira, Aven, Tonken. Tonken knows Phill brought them home, not how. Umbra, Jake and Caleb are in the workshop and did not hear it. |
