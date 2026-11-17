@@ -3,16 +3,16 @@
 schema: pathweave-live-capture-manifest/v2
 canon: ASCENDANT
 capture_root: canons/ASCENDANT/transcripts/live/captures
-next_sequence: 143
-total_captures: 106
-total_messages: 1730
+next_sequence: 144
+total_captures: 107
+total_messages: 1747
 last_capture:
-  id: CAP-ASC-20261117-000142
-  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261117-000142.md
-  sha256: 845b47e66110d6ce6cfa1788eeaa754f040017580b3917f8a898d8f0b5ce3246
-  message_count: 18
+  id: CAP-ASC-20261117-000143
+  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261117-000143.md
+  sha256: 7a8204e256756f1d6c0d135df4e97f822797215447766f630a2e49da0bb30718
+  message_count: 17
   overlap_with_previous: 0
 last_message:
   role: USER
-  starts: "I mean, I clearly had a reason to want him dead... Unless my reason WAS to inconvenience Villy Which isn't impossible Hey Villy, how reliably 'could' you resurr"
-  ends: " clearly had a reason to want him dead... Unless my reason WAS to inconvenience Villy Which isn't impossible Hey Villy, how reliably 'could' you resurrect jake?"
+  starts: "*i nod respectfully* yes sir"
+  ends: "*i nod respectfully* yes sir"
