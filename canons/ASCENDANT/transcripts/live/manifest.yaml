@@ -3,16 +3,16 @@
 schema: pathweave-live-capture-manifest/v2
 canon: ASCENDANT
 capture_root: canons/ASCENDANT/transcripts/live/captures
-next_sequence: 145
-total_captures: 108
-total_messages: 1764
+next_sequence: 146
+total_captures: 109
+total_messages: 1782
 last_capture:
-  id: CAP-ASC-20261117-000144
-  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261117-000144.md
-  sha256: 592c8a95cf11e70b212999cd2b799788a89f48ae52b69622ec508abbaf695460
-  message_count: 17
-  overlap_with_previous: 0
+  id: CAP-ASC-20261117-000145
+  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261117-000145.md
+  sha256: b903579526f1592832bef4639e9a9d41f5c8e1c11afade2ba4d679ca07e846a0
+  message_count: 19
+  overlap_with_previous: 1
 last_message:
   role: USER
-  starts: "If she wants to see it, she's welcome *I smile* And she'd see Jake too, we basically live together"
-  ends: "If she wants to see it, she's welcome *I smile* And she'd see Jake too, we basically live together"
+  starts: "I also made Novi, and accidentally made her sentient and now she's our daughter I've been smashing conventional reproduction for years Blue, Billy, Morenaga, ar"
+  ends: "t and now she's our daughter I've been smashing conventional reproduction for years Blue, Billy, Morenaga, art, novi, that sentient chair I accidentally made..."
