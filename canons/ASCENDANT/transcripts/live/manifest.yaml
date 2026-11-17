@@ -3,16 +3,16 @@
 schema: pathweave-live-capture-manifest/v2
 canon: ASCENDANT
 capture_root: canons/ASCENDANT/transcripts/live/captures
-next_sequence: 138
-total_captures: 101
-total_messages: 1646
+next_sequence: 143
+total_captures: 106
+total_messages: 1730
 last_capture:
-  id: CAP-ASC-20261116-000137
-  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261116-000137.md
-  sha256: aa20c2fdf38afb4ebe796936873d90eb52304159ed8cbfa9ec4a0462f87c7141
-  message_count: 21
-  overlap_with_previous: 19
+  id: CAP-ASC-20261117-000142
+  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261117-000142.md
+  sha256: 845b47e66110d6ce6cfa1788eeaa754f040017580b3917f8a898d8f0b5ce3246
+  message_count: 18
+  overlap_with_previous: 0
 last_message:
   role: USER
-  starts: "Oh gods... ANYWAY Art you wanted to see the training room"
-  ends: "Oh gods... ANYWAY Art you wanted to see the training room"
+  starts: "I mean, I clearly had a reason to want him dead... Unless my reason WAS to inconvenience Villy Which isn't impossible Hey Villy, how reliably 'could' you resurr"
+  ends: " clearly had a reason to want him dead... Unless my reason WAS to inconvenience Villy Which isn't impossible Hey Villy, how reliably 'could' you resurrect jake?"
