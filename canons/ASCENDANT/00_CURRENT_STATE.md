@@ -39,11 +39,11 @@ All 1 Nov B-grade facts (Human (B) 350, Adaptive/Curious Spirit of Man, [Evoluti
 - **Umbra offered Phill a real contract** through the Court's process (no contract chosen). Phill chooses his missions and won't take unjustified killing.
 - A long **fictional bit** (Lord Cassian Valemont, Dr. Alistair Venn, a coroner's report, an after-action report, Form TP-17) ran on Vex, and Jake spent an hour taking it seriously. **The seventeen throwing knives were real:** Phill had a courier snake carry them two metres to **Umbra, who now holds them** ("chain of custody").
 - Phill asked how reliably Villy could resurrect Jake. Villy: true resurrection is possible but never reliable or routine. **Phill realised he can reliably hold a true soul against the System** (the rope demonstration) for a recent death. **Untested; "absolutely no testing on Jake."**
-- **Caleb learned** that Saelira and Aven were resurrected.
+- **Caleb learned** that Saelira and Aven were resurrected (Umbra and Jake already knew that Phill had brought them back, not how).
 - **Aven named the rescue "The Long Way Home"** (Phill put it in his records).
 - **Tonken was told** by Villy in the garden, and Phill teleported Saelira and Aven to him.
 
-**Knowledge:** Tonken, Caleb, and (present in the workshop discussion) Jake and Umbra now know of the rescue. Nothing is public. The family's say governs any announcement.
+**Knowledge (owner):** **Umbra and Jake had already been told that Phill brought them back, but not how.** Caleb and Tonken learned of the rescue today. Phill's account of the true-soul hold and the rope demonstration were given at the workshop table, so Jake and Umbra now know the principle he describes, though not the details of the rescue itself. Nothing is public. The family's say governs any announcement.
 
 - **Carried over:**
   - The siege was won (`FIGHT-ASC-0214`). Valdemar's training is ongoing (`FIGHT-ASC-0216`).

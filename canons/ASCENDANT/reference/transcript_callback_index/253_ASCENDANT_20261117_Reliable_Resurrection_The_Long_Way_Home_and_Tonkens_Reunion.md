@@ -6,7 +6,7 @@
   - **Phill:** maybe his reason was to inconvenience Villy. He asks Villy how reliably he *could*.
   - **Villy (0115):** if Jake is in danger and Villy has access, he has many options, but that is saving, not resurrecting. If Jake is genuinely dead, matters are much harder. **True resurrection is possible. It is not reliable, routine, or something he would promise on demand.** It would be "a spectacularly stupid business model".
   - **Phill (0112):** he goes silent, looks at Villy and Saelira, and realises **he can do true resurrections, reliable ones**.
-- **`-005` 0025 — owner OOC.** Caleb did not know of the resurrections; he had only been introduced to Villy's family. The others present are not singled out.
+- **`-005` 0025 — owner OOC.** Caleb did not know of the resurrections; he had only been introduced to Villy's family. **Owner clarification (later): Umbra and Jake had been told that Phill brought Saelira and Aven back, but not how.**
 - **`-005` 0024 – `-006` 0001 — Phill's account (his claim; untested for a recent death).**
   - **The cost:** the difficulty of Saelira and Aven wasn't the resurrection but the **time span**. He needed the **weight of Villy's records** to cover it. For someone who just died, even within days, his own records could carry it.
   - **The window:** there is a window in which the true soul "floats" before the System collects it, perhaps **5 seconds** (Saelira might remember). If he is there, he thinks he can prevent the System taking the true soul for a while, then **build a new body and reconnect everything**. He thinks **grade sets no limit**; a higher grade just means more connections to rebuild.
@@ -21,6 +21,6 @@
 - **`-006` 0019–0024 — Villy's POV and the reunion.**
   - **The garden:** Villy goes to his divine realm's memorial garden (two stones: one of Records, one reading "Hope") and asks Tonken to meet him. He tells him Saelira and Aven are alive, "same two people… original Truesouls". Tonken: "Don't say that to me unless you mean exactly what those words mean." He asks why Villy waited (Saelira wanted time; Villy was selfishly grateful). Tonken asks if Saelira knows he's alive.
   - **Villy to Phill (Vex):** he's told Tonken and asks him to bring them.
-  - **Phill** teleports Saelira and Aven to the garden. **Reunion:** Tonken holds Saelira ("My girl"), kneels for Aven ("I never stopped"), and laughs at the little brass serpent squeaking between them. Aven tells him about her workshop and apprenticeship. "We have time."
+  - **Phill** teleports Saelira and Aven to the garden. **Reunion:** Tonken holds Saelira ("My girl"), kneels for Aven ("I never stopped"), and laughs at the little brass serpent squeaking between them. Aven tells him about her workshop and apprenticeship. (**Owner:** she built the brass serpent in her original timeline and asked Phill to bring it with her.) "We have time."
   - **Endpoint (`-006` 0024):** Villy covers his mouth and nods his thanks to Phill.
   - **Elsewhere (last seen):** Umbra, Jake and Caleb in Aven's workshop.

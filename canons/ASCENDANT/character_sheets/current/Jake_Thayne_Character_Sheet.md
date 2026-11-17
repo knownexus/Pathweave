@@ -157,4 +157,4 @@ Apply the current Character Bible and Relationship Map identity/relationship loc
 - Aegis: about 200 Mana/s at full power, suit-managed; 2 hours at full power or indefinite at 25%.
 
 ## 16–17 November (continued) — ALT-SYNC-20261117-142 (sources `TX-ASC-20261117-002`–`-006`, callbacks 251–253)
-- Took the fictional Valemont bit seriously for an hour. Pulled the rope in the true-soul demonstration. Says Phill is the better fighter; he'd back himself on an unfamiliar hunt.
+- Took the fictional Valemont bit seriously for an hour. Pulled the rope in the true-soul demonstration. Knew Phill had brought Saelira and Aven back, but not how (owner). Says Phill is the better fighter; he'd back himself on an unfamiliar hunt.
