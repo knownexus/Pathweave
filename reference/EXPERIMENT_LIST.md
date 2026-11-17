@@ -216,5 +216,12 @@
 | EXP-ASC-0208 | Memory slime (inert shape-memory alchemical material) | demonstration | working; Villy to refine the process | Phill (maker), Aven, Villy, Saelira | TX-ASC-20261116-012 #0017 |
 | EXP-ASC-0209 | Recalibrating the twelve severed shadows from Valdemar's fights | modification | completed | Phill | TX-ASC-20261116-007 #0026 |
 | EXP-ASC-0210 | Rope-and-hooks model of holding a true soul against the System | demonstration (metaphorical model) | model only; the real hold untested for a recent death | Phill (demonstrator), Jake Thayne (the pull), Villy (assessor) | TX-ASC-20261117-005 #0030 |
+| EXP-ASC-0211 | Desolation wind barrier: removing the wind from Aven's plant trials | demonstration | completed (barrier held constant through the trials) | Phill | TX-ASC-20261117-017 #0008 |
+| EXP-ASC-0212 | Mana-output consistency competition: Phill vs Jake Thayne | competition | completed | Phill and Jake Thayne (subjects), Aven (investigator), Saelira | TX-ASC-20261117-019 #0006 |
+| EXP-ASC-0213 | Plant response to mana-only and intent-only inputs (blind) | experiment | completed (results mixed with later trials) | Phill (subject), Aven (investigator), Saelira (blind observer) | TX-ASC-20261117-020 #0007 |
+| EXP-ASC-0214 | Plant response to mana plus separate intent; outward intent; no-input controls (blind, randomised) | experiment | completed; repetitions and the disagreeing-instructions test still to do | Phill (subject), Aven (investigator), Saelira (blind observer) | TX-ASC-20261117-022 #0013 |
+| EXP-ASC-0215 | Single-instruction sine-wave intent test ("Wiggles") | experiment | one observation; follow-ups planned | Phill (subject), Aven (investigator) | TX-ASC-20261117-023 #0019 |
+| EXP-ASC-0216 | Phill's isolated cognitive thread, about 80 years (reported) | prior test (reported) | reported by Phill by Vex; not demonstrated | Phill, Villy (told) | TX-ASC-20261117-021 #0010 |
+| EXP-ASC-0217 | Meal tuned to each diner by reading dish-to-person relationships | demonstration | completed | Phill | TX-ASC-20261117-024 #0025 |
 
-210 entries.
+217 entries.

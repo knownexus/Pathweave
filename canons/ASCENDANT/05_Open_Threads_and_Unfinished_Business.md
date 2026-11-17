@@ -1122,3 +1122,14 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 ## Open and closed matters — ALT-SYNC-20261117-143 (sources `TX-ASC-20261117-007`–`-008`, callback 254)
 - **Open now:** Phill's reply to Tonken (his hand is extended).
 - **Tonken:** doesn't know how the rescue was done; he may ask "sensible questions" one day. The family decides what he is told.
+
+## Open and closed matters — ALT-SYNC-20261117-144 (sources `TX-ASC-20261117-015`–`-024`, callbacks 255–259)
+**Closed:** Phill's reply to Tonken (he took his hand); Tonken now knows who brought them home.
+
+**Open:**
+- **Villy's avatar lessons** and the **isolated-thread conversation** (private, contained, containment of Villy's making, no recording). Villy asks no questions in advance.
+- **Dina's visit** (Phill's invitation; she'd see Jake and Phill's gardens). Saelira's family catch-up with Tonken.
+- **A child with Eve** (Phill's curiosity; ask Yggdrasil via Villy only after agreeing with Eve).
+- **Aven:** plant study follow-ups (repetitions, disagreeing instructions, vague vs specific intent, the "dance"); a research area in her garden; the anonymous-student idea; Phill's temporary-instructor idea.
+- **Seekers:** people may seek Phill about resurrection. The family decides who is told.
+- **Carried:** Phill's reply to Villy's earlier private talk (CP044), Umbra and Phill's non-plans, Kestrel testing.

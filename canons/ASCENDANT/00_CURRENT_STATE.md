@@ -2,12 +2,12 @@
 
 **BRANCH GUARD:** ASCENDANT persistent canon only. Never use this state to update ROOT.
 
-**Current checkpoint:** ALT-CP-20261117-059 — Villy's memorial garden; Tonken thanks Phill and offers his hand
-**Latest sync attempt:** `ALT-SYNC-20261117-143` — PARTIAL (owner export "Pathweave Refresh" 01:40Z `TX-ASC-20261117-007` and CAP 143 indexed; older coverage/provenance remain PENDING).
+**Current checkpoint:** ALT-CP-20261117-060 — the family's suite in Phill's facility; Phill cooks for Tonken, Saelira, Villy, Aven and Jake
+**Latest sync attempt:** `ALT-SYNC-20261117-144` — PARTIAL (owner export "Refresh status update" 22:52Z `TX-ASC-20261117-015`–`-024` and captures CAP 144–149 indexed; older coverage/provenance remain PENDING).
 **Last complete safe-canon sync:** `ALT-SYNC-20261022-033`  
-**Saved endpoint:** `TX-ASC-20261117-007` msg 0004, **Villy's memorial garden**. Tonken has asked Phill whether it was he who brought Saelira and Aven home (Phill: "yes sir"), then risen and offered his hand: "Thank you, Phill. For giving my daughter and granddaughter the chance to come home." Aven calls Phill her uncle and master. The next turn is Phill's (Tonken's hand is held out).
-**Scene status:** paused at the latest indexed evidence. New checkpoint `ALT-CP-20261117-059` at the endpoint.
-**Transcript source:** owner export "Pathweave Refresh" (2026-11-17T01:32Z, 144 msgs) `TX-ASC-20261117-002`–`-006` (callbacks 251–253) and the follow-up export `-007` with CAP 143 (`-008`, callback 254). Its msgs 0005–about 0110 repeat CAP 138–142 (`TX-ASC-20261116-016`–`-019`, `TX-ASC-20261117-001`). **Not story:** export 0001–0004 and 0008 (refresh and invocation banners). **The Valemont and Venn documents are a fictional bit.** Earlier: callbacks 242–250.
+**Saved endpoint:** `TX-ASC-20261117-024` msg 0027, **the family's suite** in Phill's private facility (300:1). Phill is cooking lunch in the kitchen he built; Tonken, Saelira, Aven and Jake are in the sitting room. Villy has come into the kitchen to ask whether Phill's tailoring of each dish to each diner was guesswork, and Aven is shouting that he's supposed to be resting. The next turn is Phill's.
+**Scene status:** paused at the latest indexed evidence. New checkpoint `ALT-CP-20261117-060` at the endpoint.
+**Transcript source:** owner export "Refresh status update" (2026-11-17T22:52Z, 261 msgs) `TX-ASC-20261117-015`–`-024` (callbacks 255–259); its parts at about export 0004–0082, 0117–0131 and 0141–0151 are also CAP 144–149 (`TX-ASC-20261117-009`–`-014`). **Not story:** export 0001–0003 (banners). Earlier: callbacks 251–254.
 **Import provenance:** `reference/2026-11-15_Shadow_Model_Trust_And_Fiancee_Promotion.md` is the event record for the promoted sandbox; never quote the missing replies.
 **Rotation note:** the exact state before this rotation (including the superseded CP034 endpoint section, removed here so it can't be mistaken for a resume point) is in `state_archive/00_CURRENT_STATE_THROUGH_ALT-CP-20261113-051.md` (Git blob `afdf45c02ebb7c612de0c75049bccab9f989df51`); the CP033 state is in `state_archive/00_CURRENT_STATE_THROUGH_ALT-CP-20261102-033.md`. **The only resume point is the Resume instruction below.**
 
@@ -27,24 +27,24 @@ All 1 Nov B-grade facts (Human (B) 350, Adaptive/Curious Spirit of Man, [Evoluti
 - Jake Thayne's Academy seal was removed by Phill with Jake's approval when he put on the Aegis. Jake means to re-seal his combat experience before they go back, then take it off again for his fight with Phill.
 - The Aegis AI is **Horizon** (named by Jake, 2 November). The Aegis is the suit; Horizon is the AI.
 
-## Resume instruction — ALT-SYNC-20261117-143
+## Resume instruction — ALT-SYNC-20261117-144
 
-**Location:** Villy's memorial garden in his divine realm: two stones, one of Records and one reading "Hope". Private: real names.
+**Location:** the family's suite (Villy, Saelira and Aven's home) in Phill's private facility (300:1), which Phill built and showed them on 11 November: family sitting room, kitchen, bedrooms, private garden with an orchard, stream, hammock and artificial sun. **Phill knows the suite and the kitchen** (owner correction). Private: real names.
 
-**Present:** Phill, Villy, Saelira, Aven and **Tonken** (standing in front of Phill with his hand out; Aven at his side) (Nature's Attendant, Saelira's father).
+**Present:** Phill (in the kitchen), Villy (just arrived there), and in the sitting room Saelira, Aven, **Tonken** and Jake Thayne.
 
-**Elsewhere:** Umbra, Jake Thayne and Caleb are in Aven's workshop; Art, Artemis and Mira in the training-hall archery range; Novi, Adam and Maja in the tea room; Valdemar on the hall mats.
+**Elsewhere:** Umbra and Caleb (last seen in Aven's workshop); Art, Artemis and Mira in the training hall; Novi, Adam and Maja in the tea room; Valdemar on the hall mats.
 
-**Just happened (callbacks 251–253):**
-- **Umbra offered Phill a real contract** through the Court's process (no contract chosen). Phill chooses his missions and won't take unjustified killing.
-- A long **fictional bit** (Lord Cassian Valemont, Dr. Alistair Venn, a coroner's report, an after-action report, Form TP-17) ran on Vex, and Jake spent an hour taking it seriously. **The seventeen throwing knives were real:** Phill had a courier snake carry them two metres to **Umbra, who now holds them** ("chain of custody").
-- Phill asked how reliably Villy could resurrect Jake. Villy: true resurrection is possible but never reliable or routine. **Phill realised he can reliably hold a true soul against the System** (the rope demonstration) for a recent death. **Untested; "absolutely no testing on Jake."**
-- **Caleb learned** that Saelira and Aven were resurrected (Umbra and Jake already knew that Phill had brought them back, not how).
-- **Aven named the rescue "The Long Way Home"** (Phill put it in his records).
-- **Tonken was told** by Villy in the garden, and Phill teleported Saelira and Aven to him.
-- **Tonken thanked Phill** ("for giving my daughter and granddaughter the chance to come home"). He doesn't yet know how it was done, only that "a friend" did.
+**Just happened (callbacks 255–259):**
+- **Tonken met Phill** and learned of Umbra. Tonken knows Jake and introduced him to his granddaughter **Dina** (a druid, daughter of Tonken and Yggdrasil's daughter). **Saelira learned she has a half-sister** and Dina is Aven's cousin.
+- Villy's warning: the rescue is politically sensitive. **Saelira and Aven decide who hears it**; Villy won't announce it or explain Phill's methods.
+- **Phill and Umbra have discussed a conventional child; no firm plans.** Phill's parenting principles are stated (no "because I said so").
+- **Aven's plant study** ("Wiggles", Tonken's plant) ran in the garden: Phill's mana bracelet and other tools, the mana-consistency competition with Jake (Phill's ten trials were indistinguishable from sensor noise), blind mana, intent and combined trials, outward intent, and a sine-wave "wiggle". Phill's Desolation barrier removed the wind. Aven's apprenticeship ladder is set (Legendary item before journeyman; Sacred or better enchantment to finish).
+- **Villy agreed to teach Phill avatars.** Phill said he has run clones for years and keeps **an isolated thread (about 80 years)**. He will explain why only somewhere private, with containment of Villy's making.
+- Phill proposed Aven could study at the Order or Academy anonymously, with Phill as a temporary instructor; Villy would explore it.
+- Phill gave Villy and Saelira a sticker and wore a badge ("my apprentice is a menace and I couldn't be prouder"). Phill asked privately and Villy and Saelira agreed to let Aven continue the experiments in their garden.
 
-**Knowledge (owner):** **Umbra and Jake had already been told that Phill brought them back, but not how.** Caleb and Tonken learned of the rescue today. Phill's account of the true-soul hold and the rope demonstration were given at the workshop table, so Jake and Umbra now know the principle he describes, though not the details of the rescue itself. Nothing is public. The family's say governs any announcement.
+**Knowledge:** Tonken, Saelira and Aven now know Phill's Desolation control and his Sacred and Divine crafting level. Villy knows of the isolated thread. Jake has met Tonken.
 
 - **Carried over:**
   - The siege was won (`FIGHT-ASC-0214`). Valdemar's training is ongoing (`FIGHT-ASC-0216`).
@@ -58,4 +58,4 @@ All 1 Nov B-grade facts (Human (B) 350, Adaptive/Curious Spirit of Man, [Evoluti
   - **Phill:** a fresh B-grade. **Valdemar:** human.
   - **Jake** never says "Umby". Consent is proportionate (`07a` §25). The `07a` §17–24 anti-drift rules apply.
 
-**Exact endpoint** `TX-ASC-20261117-007` msg 0004 (Tonken): "Thank you, Phill. For giving my daughter and granddaughter the chance to come home." Aven: "He's my uncle, too! And my master!" Tonken: "Well. It seems I've a great deal to catch up on." His offered hand remains between them, steady despite the tears. The next turn is Phill's. No recap or advancement until RP resumes.
+**Exact endpoint** `TX-ASC-20261117-024` msg 0027 (narration): Aven (from the sitting room): "FATHER! YOU'RE SUPPOSED TO BE RESTING!" Villy: "I'm inspecting lunch, sweetheart!" Aven: "THAT SOUNDS LIKE WORK!" Villy looks helplessly at Phill: "I've created a monster." Then he grins: "Well. We have." The next turn is Phill's. No recap or advancement until RP resumes.
