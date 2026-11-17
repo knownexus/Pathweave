@@ -1828,7 +1828,7 @@ Sources: `TX-ASC-20261108-001`–`-006` (owner export, 551 msgs; callbacks 163�
   - Can use [shadow skin] as a fox (a shadow fox) and expand his tail. Can talk as a fox but prefers not to.
   - Has accepted the title **Uncle Phill**. Keeps Aven's carved wooden fox (one ear bigger).
 - **Eve:** met Saelira and Aven (Villy introduced them); showed Aven the Umbral Lotus; enjoys Aven's questions.
-- **Tonken:** not yet told.
+- **Tonken:** ~~not yet told~~ **told and reunited with them on 17 Nov** (`ALT-SYNC-20261117-142`).
 
 ## 14 November — Caleb's family in the chess lounge (ALT-SYNC-20261114-131; sources `TX-ASC-20261114-021`–`-022`, callback 234)
 - **Adam Thayne** (**Adam**) — Caleb and Maja's son (he/him), **about 15–16** (owner: work it out from Pathweave starting at the end of book 15; no exact birthday). Born shortly after System Integration. A young man, not a small child. Caleb had withheld his name, age and gender from Phill. He met Phill in person in the chess lounge, came through the shadow portal from Skyggen, and calls Jake "Uncle Jake". He was given access to the lounge at first contact (Records plus a continuity check) and joined the bad-influence debate ("son of Judge Thayne"). Book-canon knowledge applies to his background; don't invent new facts about him.
@@ -1860,3 +1860,17 @@ Sources: `TX-ASC-20261108-001`–`-006` (owner export, 551 msgs; callbacks 163�
 - **Caleb:** wants a Second Exit for Maja and Adam.
 - **Valdemar:** enjoyed the siege ("Lovely headache"). He accepted shadows for Valhal training.
 - **Adam (Caleb and Maja's son) and Maja** met Novi. No sheets exist for Aven, Novi, Adam or Saelira; their facts live in this file and the sheets of their parents.
+
+## 16–17 November, the facility afternoon (continued) — ALT-SYNC-20261117-142 (sources `TX-ASC-20261117-002`–`-006`, callbacks 251–253)
+- **Phill:**
+  - Wants a **real Court contract** (he chooses his missions and won't take unjustified killing). Umbra can have suitable ones reviewed; none chosen.
+  - Carries 20 throwing knives (17 were in storage and are now with Umbra).
+  - **Realised he can hold a true soul against the System for a recent death** (his claim; `EXP-ASC-0210`; untested). He thinks grade sets no limit and record weight sets how long he can hold. He had not thought of the rescue as resurrection ("causal kidnapping with consent").
+  - Accepted Aven's name for the rescue, **"The Long Way Home"**, and logged it in his records.
+- **Umbra:** told Phill she wants to mould him into an assassin who can also work quietly. She holds Phill's seventeen real knives ("chain of custody"). Her contract-law view: a verified kill is fulfilled; permanent elimination is a different obligation; hiding a resurrection would be fraud.
+- **Villy:** true resurrection is possible, but never reliable or routine ("a spectacularly stupid business model" for repeat kills). He accepts Phill's rope model as promising, not proven, and said "absolutely no testing on Jake". He told **Tonken** in his memorial garden, where Saelira and Aven were reunited with him.
+- **Saelira:** insists the choice she and Aven were given stays central ("ability to bring someone back is not an obligation"). Asked Villy to contact her father privately and be nearby for the meeting.
+- **Aven:** named the rescue **"The Long Way Home"** ("a really long way for Father, but for Mother and me it was just a choice"; "We said yes"). Phill's apprentice. She told Tonken about her workshop. She keeps a little brass serpent that squeaks.
+- **Tonken (Nature's Attendant):** now **knows Saelira and Aven are alive** and has held them. He asked Villy not to give him false hope and why he waited, and he never stopped remembering Aven.
+- **Caleb:** **learned today that Saelira and Aven were resurrected** (owner: he hadn't known). Also joined the seventeen-knives bit as the legal voice.
+- **Jake Thayne:** spent an hour taking the Valemont bit seriously. Pulled the rope in the demonstration. Said Phill is the better fighter but he'd back himself on an unfamiliar hunt.

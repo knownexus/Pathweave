@@ -1157,3 +1157,11 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 - **Novi ↔ Aven and Adam:** cousins, newly met. They share Vex family-chat (with Jake).
 - **Phill ↔ Valdemar/Gudrun:** a Valhal introduction is promised.
 - **Umbra ↔ Nessa:** Umbra has not yet been told that Nessa is Art.
+
+## Currentization — ALT-SYNC-20261117-142 (sources `TX-ASC-20261117-002`–`-006`, callbacks 251–253)
+- **Villy ↔ Tonken:** Villy told him in the garden and was forgiven for waiting. They share ninety eras of grief and now of relief.
+- **Saelira/Aven ↔ Tonken:** reunited. Aven calls him Grandfather; she has things to show him.
+- **Phill ↔ Saelira/Aven/Villy:** Phill now knows he can do it again in principle and promises not to. Saelira wants a "familiar face" for meetings. Villy: "You got us home."
+- **Phill ↔ Umbra:** she offered real, reviewed contracts on his terms; the teasing paperwork war (reviews, TP-17) continues.
+- **Caleb ↔ Villy/Saelira/Aven:** he now knows the rescue.
+- **Aven ↔ Jake:** future archery student. **Aven ↔ Phill:** apprentice.

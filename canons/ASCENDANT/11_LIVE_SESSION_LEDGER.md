@@ -9,11 +9,11 @@
 ## Ledger Metadata
 - Branch ID: `ASCENDANT` (legacy ID: `ALT`)
 - Parent fork: ROOT (legacy `MAIN`) at `CP-20261002-004 / SYNC-20261002-003`
-- Last checkpoint ID: `ALT-CP-20261116-057`
+- Last checkpoint ID: `ALT-CP-20261117-058`
 - Last successful **complete** safe-canon sync ID: `ALT-SYNC-20261022-033`
-- Latest sync attempt: `ALT-SYNC-20261116-141` (`PARTIAL — "Branch · Pathweave status update" export and CAP 136/137 indexed; older provenance/coverage remain unresolved`)
-- Next checkpoint sequence: `058`
-- Pending/PARTIAL ASCENDANT checkpoints: `0` story deltas still awaiting promotion; earlier partial provenance remains open. **Only resume point: `ALT-CP-20261116-057` in `00_CURRENT_STATE.md`.** The sandbox gap `GAP-NONCANON-20261115-001` is partly resolved by `TX-ASC-20261116-001`–`-002`; 23 replies remain missing (`GAP-ASC-20261116-001`).
+- Latest sync attempt: `ALT-SYNC-20261117-142` (`PARTIAL — "Pathweave Refresh" export and CAP 138–142 indexed; older provenance/coverage remain unresolved`)
+- Next checkpoint sequence: `059`
+- Pending/PARTIAL ASCENDANT checkpoints: `0` story deltas still awaiting promotion; earlier partial provenance remains open. **Only resume point: `ALT-CP-20261117-058` in `00_CURRENT_STATE.md`.** The sandbox gap `GAP-NONCANON-20261115-001` is partly resolved by `TX-ASC-20261116-001`–`-002`; 23 replies remain missing (`GAP-ASC-20261116-001`).
 - Pending named coverage-repair items tracked here: `10`
 - Pending named coverage repairs: `ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVERAGE-REPAIR-20261007-002`, `ALT-COVERAGE-REPAIR-20261011-005`, `ALT-COVERAGE-REPAIR-20261018-010`, `ALT-COVERAGE-REPAIR-20261018-011`, `ALT-COVERAGE-REPAIR-20261018-012`, `ALT-COVERAGE-REPAIR-20261019-013`, `ALT-COVERAGE-REPAIR-20261019-014`, `ALT-COVERAGE-REPAIR-20261021-015`, `ALT-COVERAGE-REPAIR-20261022-016`.
 
@@ -145,8 +145,8 @@ New checkpoint `ALT-CP-20261116-056`; next checkpoint sequence `057`.
 - [rulings] No more "N questions. Only N?" joke; counted questions only. The mana-upkeep figures were checked against the repo.
 - [index] `EXP-ASC-0206`–`0209`. No fights.
 
-## ALT-CP-20261116-057 — Phill's workshop; Aven's apprenticeship; Jake will teach Aven archery
-**Status:** MERGED by `ALT-SYNC-20261116-141`. Endpoint: `TX-ASC-20261116-015` msg 0024. **The only resume point.**
+## ALT-CP-20261116-057 — Phill's workshop; Aven's apprenticeship (historical, not a resume point)
+**Status:** MERGED by `ALT-SYNC-20261116-141`. Endpoint: `TX-ASC-20261116-015` msg 0024.
 
 ## ALT-SYNC-20261116-141 — Export "Branch · Pathweave status update" and CAP 136/137
 **Status:** PARTIAL (all safe known facts merged; older items remain). **Targets:**
@@ -157,4 +157,28 @@ New checkpoint `ALT-CP-20261116-056`; next checkpoint sequence `057`.
 - **Transcripts:** `transcripts/packages.yaml` (`TX-ASC-20261116-004`–`-015` done).
 
 New checkpoint `ALT-CP-20261116-057`; next checkpoint sequence `058`.
+**Still open:** as `ALT-SYNC-20261116-140`. Semantic-index backlog: zero.
+
+## ALT-INDEX-20261117-027 — Jake on archery; Umbra's contract offer; the Valemont bit; reliable resurrection; "The Long Way Home"; Tonken reunited
+**Status:** MERGED by `ALT-SYNC-20261117-142`.
+**Sources:** `TX-ASC-20261117-002`–`-006` (144 msgs; callbacks 251–253); captures CAP 138–142 (`TX-ASC-20261116-016`–`-019`, `TX-ASC-20261117-001`).
+**Overlap:** export 0005–about 0110 = CAP 138–142 (not separately indexed). New: about 0111–0144.
+- [strays] Export 0001–0004 and 0008 (banners) are not story.
+- [rulings] Aven has never seen Phill or Jake fight. The Valemont and Venn documents are a fictional bit; only the seventeen knives were real.
+- [relationship] Umbra's real-contract conditions for Phill. Villy and Tonken reconciled over the news; Tonken reunited with Saelira and Aven.
+- [mechanics] Phill's claim of a reliable true-soul hold (untested) and the rope demonstration `EXP-ASC-0210`.
+- [index] `EXP-ASC-0210`. No fights.
+
+## ALT-CP-20261117-058 — Villy's memorial garden; Saelira and Aven reunited with Tonken
+**Status:** MERGED by `ALT-SYNC-20261117-142`. Endpoint: `TX-ASC-20261117-006` msg 0024. **The only resume point.**
+
+## ALT-SYNC-20261117-142 — Export "Pathweave Refresh" and CAP 138–142
+**Status:** PARTIAL (all safe known facts merged; older items remain). **Targets:**
+- **Canon:** `00`, `01`, `03`, `04`, `05`, `06`, `07b`, `08`, `09`, `10_World_Glossary.md`.
+- **Character files:** the Phill, Villy, Umbra, Jake and Caleb sheets.
+- **References:** the provenance and knowledge-boundary maps.
+- **Callbacks** `251`–`253`; `12_TRANSCRIPT_INDEX.md`; repo `reference/EXPERIMENT_INDEX.md` (`0210`) and its list.
+- **Transcripts:** `transcripts/packages.yaml` (`TX-ASC-20261116-016`–`-019` and `TX-ASC-20261117-001`–`-006` done).
+
+New checkpoint `ALT-CP-20261117-058`; next checkpoint sequence `059`.
 **Still open:** as `ALT-SYNC-20261116-140`. Semantic-index backlog: zero.

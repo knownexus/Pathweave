@@ -1980,3 +1980,12 @@ Location: Training hall
 Question: Can Phill fold the shadows' accumulated experience from fighting Valdemar back into their models?
 Result: He absorbed the twelve shadows' knowledge, experience and technique, then updated the models with improved techniques and skills. The shadows immediately feint, hold back and cut off escapes against Valdemar.
 Tags: #shadows #models #valdemar #training #phill
+
+## EXP-ASC-0210 — Rope-and-hooks model of holding a true soul against the System
+Start: TX-ASC-20261117-005 canons/ASCENDANT/transcripts/sessions/2026-11-17/TX-ASC-20261117-005/shard-001_messages-0001-0032.md msg 0030 — "I think a metaphorical demonstration would help with this..."
+End:   TX-ASC-20261117-006 canons/ASCENDANT/transcripts/sessions/2026-11-17/TX-ASC-20261117-006/shard-001_messages-0001-0024.md msg 0003 — "Villy's attention moves from your hand to the hooks"
+Kind: demonstration (metaphorical model) · Status: model only; the real hold untested for a recent death · Who: Phill (demonstrator), Jake Thayne (the pull), Villy (assessor) · Watching: Saelira, Aven, Caleb, Umbra
+Location: Aven's workshop, Phill's facility
+Question: Can Phill keep a true soul from the System's collection long enough to rebuild its body and connections, whatever its grade?
+Result: Phill clamps one hook block to the desk, runs a shadow rope to a second hooked block and splits it in two. Jake pulls as the System while Phill resists and lashes shadow cords between the hooks until the load is carried, then lets go and the rope holds. Phill's reading: he cannot stop the System for more than a fraction of a second, but he can sever the System's connection to the true soul again and again while building the structure that sustains it. Higher grade means more hooks, not more force. Villy accepts the model but holds that grade-independence, a visible and cleanly severable collection, damage, a completed collection and a higher Authority contesting him are all untested, and says "absolutely no testing on Jake".
+Tags: #resurrection #true-soul #desolation #system #records #phill #villy #jake

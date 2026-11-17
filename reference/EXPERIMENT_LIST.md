@@ -215,5 +215,6 @@
 | EXP-ASC-0207 | Kestrel hinge pinch incident | incident | resolved; design note logged | Jake Thayne; Phill, Caleb | TX-ASC-20261116-012 #0007 |
 | EXP-ASC-0208 | Memory slime (inert shape-memory alchemical material) | demonstration | working; Villy to refine the process | Phill (maker), Aven, Villy, Saelira | TX-ASC-20261116-012 #0017 |
 | EXP-ASC-0209 | Recalibrating the twelve severed shadows from Valdemar's fights | modification | completed | Phill | TX-ASC-20261116-007 #0026 |
+| EXP-ASC-0210 | Rope-and-hooks model of holding a true soul against the System | demonstration (metaphorical model) | model only; the real hold untested for a recent death | Phill (demonstrator), Jake Thayne (the pull), Villy (assessor) | TX-ASC-20261117-005 #0030 |
 
-209 entries.
+210 entries.

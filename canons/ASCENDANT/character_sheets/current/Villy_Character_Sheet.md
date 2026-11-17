@@ -132,3 +132,6 @@ Phill discarded the first generated Villy arrival; the corrected replay controls
 
 ## 16 November (continued) — ALT-SYNC-20261116-141 (sources `TX-ASC-20261116-006`–`-015`, callbacks 247–250)
 - Approved Aven's workshop and the safety systems. Has Phill's memory-slime journal and Second Exit testing plans. Wears the crooked green top hat Aven made for him ("most dapper snake"). Parents' pride shared with Phill by Vex.
+
+## 16–17 November (continued) — ALT-SYNC-20261117-142 (sources `TX-ASC-20261117-002`–`-006`, callbacks 251–253)
+- Told Tonken in the memorial garden; reunion followed. True resurrection is possible but never routine; no testing on Jake. Accepted "The Long Way Home". Forgiven by Tonken for waiting.

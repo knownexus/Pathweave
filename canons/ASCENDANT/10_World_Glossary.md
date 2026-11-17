@@ -634,3 +634,9 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 - **Memory slime** — inert alchemical material that records and re-forms a shape. (`-012`)
 - **Digit impact calibration Kineticist** — Jake's honorary title after the hinge pinch. (`-014`)
 - **parent-chat / family-chat** — Vex groups. (`-007`–`-008`)
+
+## Additions — ALT-SYNC-20261117-142 (sources `TX-ASC-20261117-002`–`-006`, callbacks 251–253)
+- **The Long Way Home** — Aven's name for the rescue of Saelira and Aven. (`-006`)
+- **Form TP-17** — fictional "Application for Relief from Excessive Administrative Burden". (`-003`)
+- **Lord Cassian Valemont / Dr. Alistair Venn** — fictional victim and coroner in the comedic report. (`-002`)
+- **Chain of custody** — Umbra's reason for the courier snake delivering the seventeen real knives two metres. (`-004`)

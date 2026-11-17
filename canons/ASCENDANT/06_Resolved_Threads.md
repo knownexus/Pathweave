@@ -353,3 +353,7 @@ Exact normalized package `TX-ASC-20261015-001` supplies the previously missing C
 ## ALT-SYNC-20261110-107 (sources `TX-ASC-20261110-007`–`-011`, callbacks 188–190)
 - **Mira's question about what Phill told Artemis** (open at `ALT-CP-20261109-042`) was answered at `TX-ASC-20261110-001` 0005–0010: Phill replayed the mock wake for her. *(Missed by SYNC105.)*
 - **Villy's Filo journal loan** settled as a private loan: no copies, no sharing, returned on request; kept outside Order records (`TX-ASC-20261110-007` 0022).
+
+## ALT-SYNC-20261117-142 (sources `TX-ASC-20261117-002`–`-006`, callbacks 251–253)
+- **Tonken told:** done (callback 253). Saelira and Aven are with him.
+- **Naming the rescue:** Aven's name, "The Long Way Home", is accepted.

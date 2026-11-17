@@ -129,3 +129,6 @@ Established Vex icon: **⚖️** (`> ⚖️ **Caleb:** text`).
 
 ## 16 November (continued) — ALT-SYNC-20261116-141 (sources `TX-ASC-20261116-006`–`-015`, callbacks 247–250)
 - Wants a Second Exit for Maja and Adam. Joined parent-chat and family-chat. Confirmed several of Jake's incidents.
+
+## 16–17 November (continued) — ALT-SYNC-20261117-142 (sources `TX-ASC-20261117-002`–`-006`, callbacks 251–253)
+- **Learned that Saelira and Aven were resurrected** (owner: he hadn't known). Acted as the legal voice in the Valemont bit.
