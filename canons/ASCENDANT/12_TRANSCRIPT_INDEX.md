@@ -428,6 +428,7 @@ High-value common-ancestry package:
 | 406 | `TX-ASC-20261117-006` | 2026-11-17 | Pathweave Refresh | 24 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
 | 407 | `TX-ASC-20261117-007` | 2026-11-17 | Pathweave Refresh | 4 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
 | 408 | `TX-ASC-20261117-008` | 2026-11-17 | Live capture CAP-ASC-20261117-000143 | 17 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
+| 409 | `TX-ASC-20261117-009` | 2026-11-17 | Live capture CAP-ASC-20261117-000144 | 17 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
 
 Latest exact source (indexed by `ALT-SYNC-20261102-076`): the owner export "Show session card" (2026-11-02T13:39:21Z, three parts, 380 messages) is packaged as `TX-ASC-20261102-006` (export msgs 0001–0141), `-007` (0142–0359) and `-008` (0360–0380); the raw parts are kept in `transcript_archive/source_imports/2026-11-02/`. It runs continuously from `[[start]]` after `ALT-CP-20261101-032` to the `ALT-CP-20261102-033` endpoint. It contains the text of live captures CAP-000062–000065 (`TX-ASC-20261102-002`–`-005`), but not CAP-000061's single message, and is the only exact source for export msgs 0001–0286, 0310 and 0362–0380. Callback chunks `135`–`137`; the capture-to-export mapping table is in chunk `137`.
 

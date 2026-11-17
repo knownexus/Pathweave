@@ -3,16 +3,16 @@
 schema: pathweave-live-capture-manifest/v2
 canon: ASCENDANT
 capture_root: canons/ASCENDANT/transcripts/live/captures
-next_sequence: 144
-total_captures: 107
-total_messages: 1747
+next_sequence: 145
+total_captures: 108
+total_messages: 1764
 last_capture:
-  id: CAP-ASC-20261117-000143
-  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261117-000143.md
-  sha256: 7a8204e256756f1d6c0d135df4e97f822797215447766f630a2e49da0bb30718
+  id: CAP-ASC-20261117-000144
+  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261117-000144.md
+  sha256: 592c8a95cf11e70b212999cd2b799788a89f48ae52b69622ec508abbaf695460
   message_count: 17
   overlap_with_previous: 0
 last_message:
   role: USER
-  starts: "*i nod respectfully* yes sir"
-  ends: "*i nod respectfully* yes sir"
+  starts: "If she wants to see it, she's welcome *I smile* And she'd see Jake too, we basically live together"
+  ends: "If she wants to see it, she's welcome *I smile* And she'd see Jake too, we basically live together"
