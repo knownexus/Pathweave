@@ -135,3 +135,6 @@ Phill discarded the first generated Villy arrival; the corrected replay controls
 
 ## 16–17 November (continued) — ALT-SYNC-20261117-142 (sources `TX-ASC-20261117-002`–`-006`, callbacks 251–253)
 - Told Tonken in the memorial garden; reunion followed. True resurrection is possible but never routine; no testing on Jake. Accepted "The Long Way Home". Forgiven by Tonken for waiting.
+
+## 17 November (continued) — ALT-SYNC-20261117-143 (sources `TX-ASC-20261117-007`–`-008`, callback 254)
+- In the garden with Tonken, Saelira and Aven. Was forbidden to fix the brass serpent's squeak. Tonken knows only that "a friend" brought them home.

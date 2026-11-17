@@ -9,11 +9,11 @@
 ## Ledger Metadata
 - Branch ID: `ASCENDANT` (legacy ID: `ALT`)
 - Parent fork: ROOT (legacy `MAIN`) at `CP-20261002-004 / SYNC-20261002-003`
-- Last checkpoint ID: `ALT-CP-20261117-058`
+- Last checkpoint ID: `ALT-CP-20261117-059`
 - Last successful **complete** safe-canon sync ID: `ALT-SYNC-20261022-033`
-- Latest sync attempt: `ALT-SYNC-20261117-142` (`PARTIAL — "Pathweave Refresh" export and CAP 138–142 indexed; older provenance/coverage remain unresolved`)
-- Next checkpoint sequence: `059`
-- Pending/PARTIAL ASCENDANT checkpoints: `0` story deltas still awaiting promotion; earlier partial provenance remains open. **Only resume point: `ALT-CP-20261117-058` in `00_CURRENT_STATE.md`.** The sandbox gap `GAP-NONCANON-20261115-001` is partly resolved by `TX-ASC-20261116-001`–`-002`; 23 replies remain missing (`GAP-ASC-20261116-001`).
+- Latest sync attempt: `ALT-SYNC-20261117-143` (`PARTIAL — follow-up export and CAP 143 indexed; older provenance/coverage remain unresolved`)
+- Next checkpoint sequence: `060`
+- Pending/PARTIAL ASCENDANT checkpoints: `0` story deltas still awaiting promotion; earlier partial provenance remains open. **Only resume point: `ALT-CP-20261117-059` in `00_CURRENT_STATE.md`.** The sandbox gap `GAP-NONCANON-20261115-001` is partly resolved by `TX-ASC-20261116-001`–`-002`; 23 replies remain missing (`GAP-ASC-20261116-001`).
 - Pending named coverage-repair items tracked here: `10`
 - Pending named coverage repairs: `ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVERAGE-REPAIR-20261007-002`, `ALT-COVERAGE-REPAIR-20261011-005`, `ALT-COVERAGE-REPAIR-20261018-010`, `ALT-COVERAGE-REPAIR-20261018-011`, `ALT-COVERAGE-REPAIR-20261018-012`, `ALT-COVERAGE-REPAIR-20261019-013`, `ALT-COVERAGE-REPAIR-20261019-014`, `ALT-COVERAGE-REPAIR-20261021-015`, `ALT-COVERAGE-REPAIR-20261022-016`.
 
@@ -170,7 +170,7 @@ New checkpoint `ALT-CP-20261116-057`; next checkpoint sequence `058`.
 - [index] `EXP-ASC-0210`. No fights.
 
 ## ALT-CP-20261117-058 — Villy's memorial garden; Saelira and Aven reunited with Tonken
-**Status:** MERGED by `ALT-SYNC-20261117-142`. Endpoint: `TX-ASC-20261117-006` msg 0024. **The only resume point.**
+**Status:** MERGED by `ALT-SYNC-20261117-142`. Endpoint: `TX-ASC-20261117-006` msg 0024 (historical, not a resume point).
 
 ## ALT-SYNC-20261117-142 — Export "Pathweave Refresh" and CAP 138–142
 **Status:** PARTIAL (all safe known facts merged; older items remain). **Targets:**
@@ -181,4 +181,12 @@ New checkpoint `ALT-CP-20261116-057`; next checkpoint sequence `058`.
 - **Transcripts:** `transcripts/packages.yaml` (`TX-ASC-20261116-016`–`-019` and `TX-ASC-20261117-001`–`-006` done).
 
 New checkpoint `ALT-CP-20261117-058`; next checkpoint sequence `059`.
+**Still open:** as `ALT-SYNC-20261116-140`. Semantic-index backlog: zero.
+
+## ALT-CP-20261117-059 — Villy's memorial garden; Tonken thanks Phill
+**Status:** MERGED by `ALT-SYNC-20261117-143`. Endpoint: `TX-ASC-20261117-007` msg 0004. **The only resume point.**
+
+## ALT-SYNC-20261117-143 — Follow-up export "Pathweave Refresh" (01:40Z) and CAP 143
+**Status:** PARTIAL (all safe known facts merged; older items remain). **Overlap:** `-007` 0001–0003 = CAP 143 0015–0017; new: `-007` 0004. **Targets:** `00`, `01`, `03`, `04`, `05`, the Villy sheet, callback `254`, `12_TRANSCRIPT_INDEX.md`, `transcripts/packages.yaml` (`-007`/`-008` done). No experiment or fight.
+New checkpoint `ALT-CP-20261117-059`; next checkpoint sequence `060`.
 **Still open:** as `ALT-SYNC-20261116-140`. Semantic-index backlog: zero.

@@ -1118,3 +1118,7 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 - **Umbra holds the seventeen real knives.**
 - **Coroner/after-action paperwork:** the report is "under review"; TP-17 was granted in part. All fictional.
 - **Carried:** Aven's archery lessons, tell Umbra about Nessa, ask Jake to be best man.
+
+## Open and closed matters — ALT-SYNC-20261117-143 (sources `TX-ASC-20261117-007`–`-008`, callback 254)
+- **Open now:** Phill's reply to Tonken (his hand is extended).
+- **Tonken:** doesn't know how the rescue was done; he may ask "sensible questions" one day. The family decides what he is told.

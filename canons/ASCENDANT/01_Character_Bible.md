@@ -1874,3 +1874,11 @@ Sources: `TX-ASC-20261108-001`–`-006` (owner export, 551 msgs; callbacks 163�
 - **Tonken (Nature's Attendant):** now **knows Saelira and Aven are alive** and has held them. He asked Villy not to give him false hope and why he waited, and he never stopped remembering Aven.
 - **Caleb:** **learned today that Saelira and Aven were resurrected** (owner: he hadn't known). Also joined the seventeen-knives bit as the legal voice.
 - **Jake Thayne:** spent an hour taking the Valemont bit seriously. Pulled the rope in the demonstration. Said Phill is the better fighter but he'd back himself on an unfamiliar hunt.
+
+## 17 November, the memorial garden — ALT-SYNC-20261117-143 (sources `TX-ASC-20261117-007`–`-008`, callback 254)
+- **Tonken (Nature's Attendant):**
+  - He kept remembering them at the stones and feared forgetting; he never did.
+  - He doesn't want Saelira and Aven spending their future apologising for the past.
+  - He asked Phill directly, and Phill said yes. He thanked Phill for giving them "the chance to come home" and doesn't yet know what it required.
+  - He is learning that Aven is Phill's apprentice ("my uncle too, and my master").
+- **Aven:** told her grandfather about her workshop, drafting table and requisition. Her brass serpent squeaked in front of him (Villy was "explicitly forbidden from fixing the squeak").

@@ -146,3 +146,6 @@ Chunk references are `<number> <date>`: callback files `057`–`061` exist for b
 | Umbra's contract offer; Phill's wish for a real contract — `251 20261117` | Phill and Umbra by Vex. Jake and Caleb saw only the comedic bit. |
 | The rescue of Saelira and Aven — `253 20261117` | Now also **Tonken and Caleb** (Caleb was in the workshop). **Jake and Umbra had already been told Phill brought them back, but not how** (owner); the workshop discussion gave them the principle of his method. Not public. |
 | Phill's true-soul hold — `253 20261117` | Phill, Villy, Saelira, Aven, Jake, Caleb and Umbra (at the workshop table). Not Tonken. |
+
+## Addition — ALT-SYNC-20261117-143
+| Tonken's thanks — `254 20261117` | In the garden: Phill, Villy, Saelira, Aven, Tonken. Tonken knows Phill brought them home, not how. Umbra, Jake and Caleb are in the workshop and did not hear it. |

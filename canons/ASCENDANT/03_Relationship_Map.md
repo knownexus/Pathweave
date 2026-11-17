@@ -1165,3 +1165,7 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 - **Phill ↔ Umbra:** she offered real, reviewed contracts on his terms; the teasing paperwork war (reviews, TP-17) continues.
 - **Caleb ↔ Villy/Saelira/Aven:** he now knows the rescue.
 - **Aven ↔ Jake:** future archery student. **Aven ↔ Phill:** apprentice.
+
+## Currentization — ALT-SYNC-20261117-143 (sources `TX-ASC-20261117-007`–`-008`, callback 254)
+- **Tonken ↔ Phill:** gratitude; Tonken knew only that "a friend" had brought them home and asked if it was Phill. He hasn't been told how.
+- **Tonken ↔ Aven:** grandfather and granddaughter; he never stopped remembering her.

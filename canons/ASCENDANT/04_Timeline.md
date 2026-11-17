@@ -1939,3 +1939,7 @@ Continuing from CP039 (sources: `TX-ASC-20261108-001`–`-006` (owner export, 55
 2. **The resurrection realisation:** Villy on reliability; Phill's true-soul hold and the rope demonstration; Caleb learns; "The Long Way Home".
 3. **Tonken:** Phill asks whether Saelira told her father. Villy goes to the memorial garden and tells Tonken.
 4. **Endpoint (`ALT-CP-20261117-058`):** the reunion in Villy's memorial garden.
+
+## 17 November: the reunion, continued — ALT-SYNC-20261117-143 / ALT-CP-20261117-059 (sources `TX-ASC-20261117-007`–`-008`, callback 254)
+1. **The garden:** Tonken holds Saelira and Aven; the serpent squeaks; Tonken asks Phill and thanks him.
+2. **Endpoint (`ALT-CP-20261117-059`):** Tonken's hand is held out to Phill.
