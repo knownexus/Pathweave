@@ -1950,3 +1950,10 @@ Continuing from CP039 (sources: `TX-ASC-20261108-001`–`-006` (owner export, 55
 3. **Conclusions and the wiggle:** hypothesis critique; combined and outward-intent trials; the sine-wave ripple; naming Wiggles; sticker and badge.
 4. **Home:** the family's suite; Phill cooks.
 5. **Endpoint (`ALT-CP-20261117-060`):** Villy comes into the kitchen.
+
+## 18 November: Dina and the library — ALT-SYNC-20261118-145 / ALT-CP-20261118-061 (sources `TX-ASC-20261118-015`–`-024`, callbacks 260–264)
+1. **Lunch in the family's suite:** the memory image; the toast; Phill's Pantheon history; Mira's story.
+2. **Fetching Dina:** Phill meets Dina and Bobo; consent and the thread model.
+3. **Back at the table:** Crownbranch handed to Dina; affinity reveal; Desolation to life; the table moved to the gazebo.
+4. **Afternoon:** Phill's books and goals; Vex plays with Bobo and sleeps in Dina's lap.
+5. **Endpoint (`ALT-CP-20261118-061`):** the library door opens.

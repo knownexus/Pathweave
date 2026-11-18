@@ -243,3 +243,7 @@ Apply the current Character Bible and Relationship Map identity/relationship loc
 - Met Tonken. Discussed a child with Umbra (no plans). Gave Aven her measuring tools and set her apprenticeship ladder.
 - His mana consistency was indistinguishable from sensor noise; Jake's was exceptional. Disclosed Sacred and Divine crafting to the family.
 - Told Villy of an isolated thread (about 80 years). Villy will teach him avatars. Cooking for the family in their suite.
+
+## 18 November — ALT-SYNC-20261118-145 (sources `TX-ASC-20261118-015`–`-024`, callbacks 260–264)
+- Met Dina and Bobo; analysed their bond with consent; gave Dina Crownbranch. Told her his affinities and showed his fox form.
+- Moved the lunch table by causal relocation; converted Desolation to life mana. Hired Saelira. Asked Villy about showing Filo to Tonken and Dina.

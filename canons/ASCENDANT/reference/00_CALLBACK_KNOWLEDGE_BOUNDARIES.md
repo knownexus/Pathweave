@@ -163,3 +163,8 @@ Chunk references are `<number> <date>`: callback files `057`–`061` exist for b
 | Saelira and Aven are alive; how they were rescued | **Not Dina yet** (owner, 18 Nov 2026): she learns it on page. |
 | Phill's identity, Authority, Aegis, Odyssey Suit, Vex Inc, Umbra, the isolated thread | **Not** Dina unless told on page. |
 | Jake's romantic relationship with Artemis | Dina knows (canon: Artemis told her). |
+
+## Addition — ALT-SYNC-20261118-145
+| Dina's feelings; Tonken's observation — `263 20261118` | Owner OOC and Tonken's thoughts only; Dina's feelings are not stated aloud; Phill hasn't acknowledged them, and nobody else on page has. |
+| Filo — `264 20261118` | Phill, Villy, Jake, Saelira, Umbra, Caleb, Eve, Viridia. **Not Tonken, Dina or Aven yet.** |
+| Phill's affinities and fox form — `262`–`263 20261118` | Now also Dina and Tonken. |

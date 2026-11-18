@@ -665,3 +665,7 @@ Owner OOC rulings issued in play (the corrected version controls):
 - **Owner correction (`-024` 0024 and 0026):** Phill built the family's suite and showed it to them on 11 November; he knows its layout and kitchen. Do not portray him as a visitor.
 - **Slip:** Villy's "seventeen questions" line at `-015` 0027 repeats the retired joke (ruling of `ALT-SYNC-20261116-141`).
 - **Not story:** export 0001–0003 (banners).
+
+## Corrections and rulings — ALT-SYNC-20261118-145 (sources `TX-ASC-20261118-015`–`-024`, callbacks 260–264)
+- **Owner re-grounds (on page):** Saelira and Aven have met Mira and know the current relationships (`-015` 0033; `TX-ASC-20261112-025`/`-026`). Jake knows Phill's books (export 0183). **Minaga isn't a Primordial** (export 0183). Dina didn't know Phill's affinities (export 0101). Don't invent fox details (export 0136).
+- **Assistant correction:** its first Dina was too forward; follow her sheet (shy with strangers).

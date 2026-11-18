@@ -649,3 +649,8 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 - **Bobo** — Dina's Guardian: sentient living wooden armour created by Tonken's guidance, bound to her since childhood; deep rumbling voice; her best friend. (Primal Hunter 9.73.14, 10.5.62, 16.35.28)
 - **Dryad** — a part-plant, long-lived race. Dina is one (a quarter human). Levels slowly; can "take root" in a great tree and sleep for ages to gain levels. (Primal Hunter 10.8.35, 12.31.59)
 - **Yggdrasil** — a living divine entity whose body is a realm; mother of Tonken's daughter, a dryad goddess. (`-015`)
+
+## Additions — ALT-SYNC-20261118-145 (sources `TX-ASC-20261118-015`–`-024`, callbacks 260–264)
+- **[Crownbranch (Sacred)]** — Phill's livingwood druidic staff (Verdant Conduction, Forest Unbound, Heart of the Grove); now Dina's to care for. (`-017`–`-018`)
+- **Bobo** — Dina's sentient living wooden armour. See her sheet.
+- **Guardian bond** — the golden bond between Dina and Bobo; Phill's thread model separates it from personal friendship. (`EXP-ASC-0218`)

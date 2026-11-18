@@ -1925,3 +1925,15 @@ Sources: `TX-ASC-20261108-001`–`-006` (owner export, 551 msgs; callbacks 163�
 - **Saelira:** learned she has a half-sister. She and Villy agreed to let Aven run experiments in their garden with boundaries (no dangerous materials, nothing harming the garden, the home is for relaxing).
 - **Aven:** keeps a blind, randomised notebook, writes predictions before trials, and was told never to let a result decide what counts as enough evidence. She is "Chief researcher" in her own notes. Her plant has the nickname "Wiggle Plant".
 - **Jake Thayne:** accepted a mana-control competition after Phill taunted him; was "exceptional"; Phill's output was indistinguishable from sensor noise (Aven declared no winner). Tonken knows him.
+
+## 18 November, Dina and the library door — ALT-SYNC-20261118-145 (sources `TX-ASC-20261118-015`–`-024`, callbacks 260–264)
+- **Dina (Dinaldria):** met Phill (through Tonken's message) and was taken to the family's suite. She gave informed consent before Phill examined her bond with Bobo, took **[Crownbranch (Sacred)]** as caretaker, and learned Phill's affinities (Darkness and Desolation), his fox form and that Saelira and Aven came home. **Owner OOC: she begins to develop stronger feelings for Phill.** She remains Jake's close friend. See her sheet. Nothing is decided.
+- **Bobo:** Dina's sentient living wooden armour; rumbles, plays with Vex (Phill's fox form) and tests the furniture.
+- **Phill:**
+  - Spent his **first decade after the tutorial in the Pantheon of Life** (until mid-C-grade), tending a district in Mirael Fen's area, after a C-grade dungeon where he survived three months alone and met Mira.
+  - Grew up near farms (ducks and chickens), spent his childhood in a forest clearing with a fox den (a kit sat on his head); owns an item that turns him into a fox.
+  - Has made only **one successful livingwood item**, [Crownbranch (Sacred)], now Dina's.
+  - Wrote: a combat guide, a book on conquering Minaga's labyrinth, a nearly finished book on cognition, an early book on the mortal view of creating a divine realm, books on identity and the self, and botany journals. His goals include making knowledge more accessible. He can tailor mana crystals and owns a device that charges them from ambient mana.
+  - **Hired Saelira** for his botany work and is hosting Tonken and Dina; he joked of a third guest residence.
+- **Tonken:** noticed Dina's growing attachment to Phill, remembers promising to respect her choices, and doesn't assume Phill's feelings match.
+- **Villy:** advised caution about showing **Filo** to Tonken and Dina (confidentiality first; Saelira weighs in).

@@ -1188,3 +1188,10 @@ Dina has not yet appeared on page; this section records canon relationships and 
 - **Dina ↔ Saelira, Aven, Villy:** aunt (half-aunt), cousin and uncle-by-marriage. **Not yet met on page, and Dina does not yet know they are alive** (owner). She will address Villy as **Vilastromoz**. Saelira: "I'd quite like to meet my niece"; Aven wants her to meet Saelira and see the workshop.
 - **Dina ↔ Phill:** meeting him now (18 Nov, owner) to be taken to his facility. She knows only his name and that he is a researcher with botanical work. Phill is engaged to Umbra, so she is **not** a romantic prospect for him; do not write one.
 - **The Pantheon of Life ↔ Dina:** many in her faction hoped she would bond with Jake to tie the Pantheon to the Order of the Malefic Viper. She refused to play that role.
+
+## Currentization — ALT-SYNC-20261118-145 (sources `TX-ASC-20261118-015`–`-024`, callbacks 260–264)
+- **Dina ↔ Phill:** new friendship; Dina's feelings are growing (owner OOC) and **nothing has been said or decided on page**. How Phill (and Umbra) respond is open. Tonken is watching.
+- **Dina ↔ Bobo:** best friends; Phill's thread model shows the friendship is largely independent of the guardian bond.
+- **Dina ↔ Saelira/Aven:** aunt and cousin, newly met.
+- **Dina ↔ Jake:** close friends, never romantic.
+- **Phill ↔ Tonken:** on first-name terms at Tonken's invitation.
