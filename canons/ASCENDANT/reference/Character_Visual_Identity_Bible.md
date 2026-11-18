@@ -49,6 +49,8 @@ These values are identity-level visual canon where explicitly established.
 | **Novi** | **155 cm** | DERIVED-LOCKED | Younger visual version of Umbra |
 | **Art** | **164 cm** | LOCKED | Petite proportionate adult wood elf; natural silver-white short pixie |
 | **Artemis** | **164 cm** | PARTIAL / DERIVED BASE | Exactly Art's height; same appearance family; long hair |
+| **Saelira** | **170 cm** | LOCKED | Adult field botanist; Phill-set visual height (18 Nov 2026) |
+| **Aven** | **~138 cm** | LOCKED (illustration target) | Ten-year-old; about mid-chest to Saelira |
 
 ### Group-image scale rule
 
@@ -63,7 +65,7 @@ When exact heights above are used in the same image, preserve them on the same g
 
 Do not use artistic composition as an excuse to permanently rescale identities.
 
-**Unmeasured family:** Saelira's exact height is unknown. Aven's **~138 cm** is a user-selected *illustration guideline*, not a canon measurement. When pictured beside Phill (canon **190 cm**), she must read as a significantly smaller ten-year-old. See Saelira_Aven_Visual_Identity_Lock.md.
+**Heights:** Saelira is **170 cm** (Phill-set visual height, 18 Nov 2026). Aven's **~138 cm** is a user-selected *illustration guideline*, not a canon measurement. When pictured beside Phill (canon **190 cm**), she must read as a significantly smaller ten-year-old. See Saelira_Aven_Visual_Identity_Lock.md.
 
 ---
 
@@ -337,7 +339,7 @@ This is not yet a complete Artemis lock. Do not invent Artemis's exact long-hair
 
 ## 5.5 Saelira / Aven
 
-- **Saelira:** adult, chestnut wavy hair, freckles, hazel-green eyes, softly angular-oval face, human-presenting, practical field researcher; no fixed numerical height.
+- **Saelira:** adult, chestnut wavy hair, freckles, hazel-green eyes, softly angular-oval face, human-presenting, practical field researcher; **170 cm** (Phill-set).
 - **Aven:** **visibly ten**, maternal chestnut hair/face/freckles, clear green eyes, minute neck scales; **~138 cm illustration target only**. Maternal face resemblance matters more than Villy's reptilian features.
 - **Anti-drift:** Never teenage body proportions, green markings on legs, default goggles or an apron, or swim-short pockets. The fox-eared hoodie is a casual outfit, not anatomy.
 
