@@ -3,16 +3,16 @@
 schema: pathweave-live-capture-manifest/v2
 canon: ASCENDANT
 capture_root: canons/ASCENDANT/transcripts/live/captures
-next_sequence: 160
-total_captures: 123
-total_messages: 2023
+next_sequence: 161
+total_captures: 124
+total_messages: 2037
 last_capture:
-  id: CAP-ASC-20261118-000159
-  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261118-000159.md
-  sha256: ed0a26285d681b4697b18d8e624f6c2f99ae965804e00c8271b053496517b014
-  message_count: 17
+  id: CAP-ASC-20261118-000160
+  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261118-000160.md
+  sha256: b114b8b400bac73d15932503a91d659e694a07d25c99e320e9f09233e9dedb1c
+  message_count: 15
   overlap_with_previous: 1
 last_message:
   role: USER
-  starts: "*i look at Bobo's tendril, tilt my head, then move into a play bow*"
-  ends: "*i look at Bobo's tendril, tilt my head, then move into a play bow*"
+  starts: "*i give it another boop, then lick Dinas hand*"
+  ends: "*i give it another boop, then lick Dinas hand*"
