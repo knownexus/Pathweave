@@ -5,7 +5,7 @@
 **Current checkpoint:** ALT-CP-20261118-061 — the library door; Phill shows Tonken and Dina his book collection
 **Latest sync attempt:** `ALT-SYNC-20261118-145` — PARTIAL (owner export "Refresh successful" 10:47Z `TX-ASC-20261118-015`–`-024` and captures CAP 150–163 indexed; older coverage/provenance remain PENDING).
 **Last complete safe-canon sync:** `ALT-SYNC-20261022-033`  
-**Saved endpoint:** `TX-ASC-20261118-024` msg 0016, **the library door** from the family's suite in Phill's facility. Phill has opened it for Tonken and Dina (with Bobo), with Saelira, Aven, Villy and Jake. Dina: "Not this." Tonken: "Goodness." Saelira asks Villy whether he knew; Aven wanders ahead: "Master?" The next turn is Phill's.
+**Saved endpoint:** `TX-ASC-20261118-024` msg 0016, **the library in Phill's private facility**, just inside the door from the family's suite. Phill has opened it for Tonken and Dina (with Bobo), with Saelira, Aven, Villy and Jake. Dina: "Not this." Tonken: "Goodness." Saelira asks Villy whether he knew; Aven wanders ahead: "Master?" The next turn is Phill's.
 **Scene status:** paused at the latest indexed evidence. New checkpoint `ALT-CP-20261118-061` at the endpoint.
 **Transcript source:** owner export "Refresh successful" (2026-11-18T10:47Z, 193 msgs) `TX-ASC-20261118-015`–`-024` (callbacks 260–264); export 0002–0186 is also CAP 150–163 (`TX-ASC-20261118-001`–`-014`). Earlier: callbacks 255–259.
 **Import provenance:** `reference/2026-11-15_Shadow_Model_Trust_And_Fiancee_Promotion.md` is the event record for the promoted sandbox; never quote the missing replies.
@@ -29,7 +29,7 @@ All 1 Nov B-grade facts (Human (B) 350, Adaptive/Curious Spirit of Man, [Evoluti
 
 ## Resume instruction — ALT-SYNC-20261118-145
 
-**Location:** the library of Phill's private facility (300:1), just inside the door from the family's suite. Private: real names.
+**Location:** the library in Phill's private facility (300:1), just inside the door from the family's suite. Private: real names.
 
 **Present:** Phill, Tonken, **Dina** (and her armour **Bobo**), Saelira, Aven, Villy and Jake Thayne.
 
@@ -59,4 +59,4 @@ All 1 Nov B-grade facts (Human (B) 350, Adaptive/Curious Spirit of Man, [Evoluti
   - **Phill:** a fresh B-grade. **Valdemar:** human.
   - **Jake** never says "Umby". Consent is proportionate (`07a` §25). The `07a` §17–24 anti-drift rules apply.
 
-**Exact endpoint** `TX-ASC-20261118-024` msg 0016 (narration): the library door opens on shelves stretching away in vast interconnected sections. Dina: "Oh, Phill. When you said you had a book collection, I thought you meant… Well. Not this." Jake: "He said he liked books." Tonken: "Goodness… This is a serious undertaking." Saelira to Villy: "Did you know about this?" Villy: "I've had a look around." Aven wanders ahead, staring: "Master?" The next turn is Phill's. No recap or advancement until RP resumes.
+**Exact endpoint** `TX-ASC-20261118-024` msg 0016 (in the library in Phill's private facility; narration): the library door opens on shelves stretching away in vast interconnected sections. Dina: "Oh, Phill. When you said you had a book collection, I thought you meant… Well. Not this." Jake: "He said he liked books." Tonken: "Goodness… This is a serious undertaking." Saelira to Villy: "Did you know about this?" Villy: "I've had a look around." Aven wanders ahead, staring: "Master?" The next turn is Phill's. No recap or advancement until RP resumes.
