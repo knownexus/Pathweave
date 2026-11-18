@@ -420,7 +420,7 @@ The goal of this section is to prevent future sessions from silently "finishing"
 | **Meira Dawnleaf** | PARTIAL | High elf; long golden-blonde hair; slender; sharper ears; deep golden eyes | Face, complexion, height/apparent age, hair styling, default clothing |
 | **Arnold** | PARTIAL BY DESIGN | Ordinary-looking human; glasses; practical work clothes; coat/apron/trousers/boots/device | Source deliberately leaves height, hair, eye colour, age and facial hair unspecified; preserve unless Phill explicitly locks them |
 | **Miranda** | UNLOCKED | Characterization established; physical identity not sufficiently defined | Full appearance |
-| **Dina (Dinaldria)** | PARTIAL / MULTIFORM | Green-skinned dryad; vine hair with flowers; small antlers (large in empowered form); robe and living bark armour (Bobo); green staff | Eye colour, hair and skin shades, face, height and build (none in canon), antler and flower design, robe, a decision on a default portrait. Canon facts only: `Dina_Visual_Reference.md` |
+| **Dina (Dinaldria)** | PARTIAL / MULTIFORM | **Brown eyes** (owner, 18 Nov 2026); green skin; very long leaf-green hair with red-pink blossoms; flower circlet or red headband; two slender pale antlers; leaf skirt, red sash and arm bands (official art) or robe and bark armour (canon); vine-topped wooden staff | Face shape, height and build; which outfit is the default portrait; empowered-form design. Details: `Dina_Visual_Reference.md` |
 | **Liora** | UNLOCKED | Elf ranger | Full physical identity |
 | **Tavian** | UNLOCKED | Male Force/Air caster; even race remains unestablished in current audit | Full physical identity including race |
 | **Minaga** | NOT YET VISUAL-AUDITED | Existing character canon only | Audit before assigning a lock |
@@ -446,7 +446,7 @@ The goal of this section is to prevent future sessions from silently "finishing"
 | Artemis | `../character_sheets/Goddess_Artemis_Character_Sheet.md` + higher-authority Artemis canon; partial only |
 | Saelira | `Saelira_Aven_Visual_Identity_Lock.md` — Saelira appearance |
 | Aven | `Saelira_Aven_Visual_Identity_Lock.md` — Aven appearance and family resemblance |
-| Dina | `Dina_Visual_Reference.md` — canon-established traits and prompt guidance; PARTIAL, not a Phill-approved lock |
+| Dina | `Dina_Visual_Reference.md` — canon traits, owner-supplied official art summary, brown eyes and prompt guidance; PARTIAL, not a full Phill-approved lock |
 
 ---
 

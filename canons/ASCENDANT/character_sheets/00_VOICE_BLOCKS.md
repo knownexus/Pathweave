@@ -708,7 +708,7 @@ Applies to every partner's block. Sources: `03_Relationship_Map.md`.
 
 *Built from her dialogue in* The Primal Hunter *Books 9–16 (reference corpus). She has not yet spoken on page in ASCENDANT; replace or add `[src: TX msg]` exemplars as soon as she does. The book exemplars are verbatim.*
 
-- **identity:** she/her; **Dinaldria**, goes by **Dina** | **no Vex icon established** (never invent one) | calls Tonken **"Grandpa"** (also "Grandfather"), Yggdrasil **"the Mother Tree"**, Jake "Jake", the Sword Saint "the Sword Saint", the Fallen King "the King" or "the Fallen King" | her form of address for Villy (her half-uncle by marriage) is not established, so check `07a` Villy names.
+- **identity:** she/her; **Dinaldria**, goes by **Dina** | **no Vex icon established** (never invent one) | calls Tonken **"Grandpa"** (also "Grandfather"), Yggdrasil **"the Mother Tree"**, Jake "Jake", the Sword Saint "the Sword Saint", the Fallen King "the King" or "the Fallen King" | calls Villy **"Vilastromoz"** (her half-uncle by marriage) [owner: 18 Nov 2026].
 - **register:** soft, polite, careful and explanatory; a shy scholar. Precise facts delivered gently ("Grandpa mentioned…", "I heard…", "usually"). Formal wording ("we shall") when acting in an official or professional frame.
 - **rhythm:** with strangers, short hesitant fragments broken by ellipses ("I… I'll do my best."); with friends, medium-length, orderly explanations with a qualifier or two; one-word confirmations ("Alright.", "Yeah."); in a fight, terse status calls ("Hexes, try to avoid them.").
 - **lexicon+:** "Grandpa" | "the Mother Tree" | "I think…" | "Hm," | "Alright." | "Sorry…" | "Well…" | "Ah! I understand now!" | "usually" | "I would guess" | "it isn't surprising".
@@ -737,8 +737,8 @@ Applies to every partner's block. Sources: `03_Relationship_Map.md`.
   - **Sylphie:** gentle, protective, fond.
   - **The King:** respectful; curious about his body as a healer.
   - **Gods and their presence:** no longer awestruck after Nevermore, but still polite and a little shy.
-  - **Saelira, Aven and Villy (family, not yet met on page):** *inferred, [I]:* eager to meet them, nervous about being a stranger to them, and Aven's plant questions are the quickest way through her shyness.
-  - **Phill (not yet met):** *inferred, [I]:* polite, shy at first; plants and research are the way in.
+  - **Saelira, Aven and Villy (family, not yet met on page):** she says "Vilastromoz" for Villy [owner: 18 Nov 2026]. *Inferred, [I]:* eager to meet them, nervous about being a stranger to them, and Aven's plant questions are the quickest way through her shyness.
+  - **Phill (meeting him now):** *inferred, [I]:* polite, shy at first; plants and research are the way in.
 - **ex:** "We are not destroying the planet." [src: Primal Hunter `10.58.28` (book canon); no Pathweave exemplars yet]
 - **ex:** "I think what we did was good. And being true to ourselves even in a situation where the stakes are low is only proof of being a strong character." [src: Primal Hunter `10.69.11` (book canon)]
 - **ex:** "Why would you ever openly oppose a god like that!? Much less a Primordial!? That was just so needlessly reckless." [src: Primal Hunter `12.25.62` (book canon)]

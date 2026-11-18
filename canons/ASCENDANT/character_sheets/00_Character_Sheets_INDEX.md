@@ -40,7 +40,7 @@ The `current/` directory is the **single fast-reference route for present portra
 - `current/Wyrmgod_Character_Sheet.md`
 - `current/System_Entity_Character_Sheet.md`
 - `current/Tessa_Character_Sheet.md` — Academy trainee; knows only the covers.
-- `current/Dina_Character_Sheet.md` — Tonken's granddaughter, a dryad druid and Jake's Nevermore friend. **Not yet on page** (invited by Phill, 18 Nov); has her own voice block, System profile and `reference/Dina_Visual_Reference.md` (PARTIAL).
+- `current/Dina_Character_Sheet.md` — Tonken's granddaughter, a dryad druid and Jake's Nevermore friend. **Not yet on page** (meeting Phill 18 Nov to go to his facility); has her own voice block, System profile and `reference/Dina_Visual_Reference.md` (PARTIAL).
 - `current/Ori_and_Vey_Character_Sheet.md` — aware shadows; independent beings, mechanics unverified.
 
 The older root-level sheets retain long-form history/portrayal material and remain useful where not superseded by newer current facts. **When a `current/` mirror exists, never select the root-level duplicate merely because code search returns it first.**

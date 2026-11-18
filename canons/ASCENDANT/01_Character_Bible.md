@@ -871,19 +871,19 @@ Wind manipulation, hawk-form flight, "ridiculously powerful" per her own registr
 ### ASCENDANT story facts
 - **Saelira's niece and Aven's cousin.** Her mother is Saelira's half-sister (Tonken's daughter with Yggdrasil). Villy is her half-uncle by marriage (`ALT-SYNC-20261117-144`).
 - **Jake's close friend** from fifty years in the same Nevermore party (Jake, Sylphie, the Fallen King, the Sword Saint). Tonken introduced them and made sure Jake looked out for her. Jake says she told him off repeatedly. Friends only (`TX-ASC-20261117-015`, `TX-ASC-20261118-003`).
-- **Invited by Phill** (18 Nov) through Tonken, who told her only of "unexpected family news" and the invitation to see Phill's botanical work. She agreed to be collected. **Not yet on page.**
+- **Invited by Phill** (18 Nov) through Tonken, who told her only of "unexpected family news" and the invitation to see Phill's botanical work. She agreed to be collected and is **meeting Phill now to go to his facility** (owner). **Not yet on page. She does not yet know** Saelira and Aven are alive.
 
 ### Portrayal
 - **Shy but not weak.** Soft, polite and hesitant with strangers, fluent and scholarly on plants and multiversal lore, quietly firm when ethics are at stake.
 - **Gentle and protective.** Heals first, patient with a troublesome child, loyal to Sylphie and the Sword Saint. Her scolds are sincere and brief.
 - **Wants to be her own person.** Her faction hoped she would bond romantically with Jake; she never wanted that, and in the Sword Saint's judgement there is "little to no chemistry" between them.
-- **Never invent** her System skill names or rarities, her eye colour, height or hair colour, a Vex icon, or Bobo's dialogue.
+- **Appearance:** **brown eyes** (owner); official art supplied (`reference/Dina_Visual_Reference.md`). **Never invent** her System skill names or rarities, her height or face shape, a Vex icon, or Bobo's dialogue. She calls Villy **"Vilastromoz"** (owner).
 
 ### Knowledge safeguards
-Knows the Nevermore years, Jake's lack of nature affinity and strong Bloodline, the Fallen King's death and rebirth, and Jake and Artemis's relationship. Does **not** yet know who Phill really is, his abilities, the Aegis or Odyssey Suit, Umbra's identity, the Vex Inc structure, the private Villy–Phill matters, or (not established) that Saelira and Aven are alive. Detail: `reference/00_CALLBACK_KNOWLEDGE_BOUNDARIES.md`.
+Knows the Nevermore years, Jake's lack of nature affinity and strong Bloodline, the Fallen King's death and rebirth, and Jake and Artemis's relationship. Does **not** yet know that Saelira and Aven are alive (owner), who Phill really is, his abilities, the Aegis or Odyssey Suit, Umbra's identity, the Vex Inc structure, or the private Villy–Phill matters. Detail: `reference/00_CALLBACK_KNOWLEDGE_BOUNDARIES.md`.
 
 ### Open
-Her location, Vex icon, level and attributes (the profile's numbers are invented), visual details, and what she has been told about Saelira and Aven: `09_Open_Questions.md`.
+Her Vex icon, a meditation skill, and the remaining visual details (face, height): `09_Open_Questions.md`. Her level and attributes are kept as invented placeholders (owner, 18 Nov 2026).
 
 ## Aeon Clok
 

@@ -26,11 +26,13 @@
 
 ### Appearance
 Full detail and the image-prompt guard: `../reference/Dina_Visual_Reference.md` (PARTIAL lock). Established anchors:
+- **Brown eyes** (owner ruling, 18 Nov 2026) [S].
+- **Official art** (owner-supplied, 18 Nov 2026) shows very long, wavy, leaf-textured green hair with small red-pink blossoms, a pink flower circlet or red headband, two slender pale branch-like antlers, a leaf skirt with a red sash, red arm bands, bare feet and a tall vine-topped wooden staff [S].
 - **Green skin**; she blushes a darker green [C 10.2.53].
 - **Hair is vine-like plant growth** with **flowers blooming in it** [C 10.42.64, 12.53.47].
 - **Small antlers or outgrowths** on her head, growing into large wooden antlers in her empowered form [C 10.28.56].
 - Wears a **robe**, and Bobo's wooden armour over or under it [C 9.72.78, 10.46.27]. Her hands often vanish into the robe's sleeves when shy [C 9.72.78].
-- Adult in appearance despite her age and inexperience [C 9.72.71]. **No canon height, eye colour or hair colour.**
+- Adult in appearance despite her age and inexperience [C 9.72.71]. **No canon height.** Eye colour is brown (owner); hair is green (official art).
 
 ### Personality traits
 **Starting point (Book 9, under 40):** a flower raised in a greenhouse, "literally": she grew up in a large greenhouse with plants as her best friends. Every human interaction was curated; she had never fought without a god waiting to step in [C 9.72.71, 9.73.8]. Very shy, soft-spoken, apologetic ("Sorry…"), answers in one word, hides her hands in her robe. Only really comfortable with the Sword Saint (old-man energy; she's used to elders) [C 9.73.7–.9]. Jake found her the first person worse at socialising than himself [C 9.73.8].
@@ -89,7 +91,7 @@ Canonical record: `00_VOICE_BLOCKS.md` → "VOICE: Dina". Do not restate it here
 | **Minaga** | Ambivalent: he gave her the Emerald Forest branch, yet she threw him angry glances and avoided speaking to him after his teasing [C 10.54.44, 16.14.45]. |
 | **Artemis** | Fellow Pantheon of Life member; Artemis told her about her relationship with Jake [C 12.65.14–.27]. |
 | **Valdemar** | His Colosseum image killed her ten times in a row; she couldn't touch him [C 12.25.52]. |
-| **Saelira, Aven, Villy** | Aunt, cousin and uncle-by-marriage, *not yet met on page*. Dina has been told only that there is "unexpected family news" [S `TX-ASC-20261118-003`]. |
+| **Saelira, Aven, Villy** | Aunt, cousin and uncle-by-marriage, *not yet met on page*; she will address Villy as **Vilastromoz** (owner). Dina has been told only that there is "unexpected family news" [S `TX-ASC-20261118-003`]. |
 | **Phill** | *Not yet met.* Knows him only as "a young researcher named Phill" with botanical work who invited her [S `TX-ASC-20261118-003`]. |
 
 ### Key moments (canon)
@@ -100,10 +102,10 @@ Canonical record: `00_VOICE_BLOCKS.md` → "VOICE: Dina". Do not restate it here
 - **Book 16.** Hunts B-grades with the Sword Saint; examines the reborn Fallen King; temporary representative of the mortal delegation to the Order; knocked unconscious with the others when Oras appears [C 16.14–.17, 16.56–.64].
 
 ### Current status — ASCENDANT
-- **Dina has not appeared on page.** As of `TX-ASC-20261118-003` (CAP 000152): Tonken told her there was "unexpected family news" and that "a young researcher named Phill" invited her to see his botanical work; she is "quite interested" and agreed to be collected by Phill. Tonken is arranging the meeting point and will pass it to Phill.
-- **Her location is not stated.** Canon had her due to serve as temporary representative of the mortal delegation to the Order of the Malefic Viper, with the god Linea as divine ambassador [C 16.56.56–.59], but the ASCENDANT story has not placed her.
-- **What she knows about Phill** is limited to Tonken's message. She does **not** yet know Saelira and Aven are alive, or about the rescue (`07a` and `00_CALLBACK_KNOWLEDGE_BOUNDARIES.md`).
-- **Whether Tonken has told her about Saelira and Aven** is not on page. Do not assume she knows either way; do not give her any private Phill–Villy information.
+- **Dina is meeting Phill now (owner, 18 Nov 2026) to be taken to Phill's facility.** She has not yet appeared on page. Tonken told her there was "unexpected family news" and that "a young researcher named Phill" invited her to see his botanical work; she agreed to be collected at a meeting point Tonken arranged. **She does not yet know** the family news: that Saelira and Aven are alive, and that she has an aunt and a cousin waiting [owner, 18 Nov 2026].
+- **Where she was before** is not stated. Canon had her due to serve as temporary representative of the mortal delegation to the Order of the Malefic Viper, with the god Linea as divine ambassador [C 16.56.56–.59].
+- **What she knows about Phill** is limited to Tonken's message. She does **not** yet know Saelira and Aven are alive, or about the rescue (owner, 18 Nov 2026; `00_CALLBACK_KNOWLEDGE_BOUNDARIES.md`).
+- **Tonken has not told her** about Saelira and Aven (owner). Do not give her any private Phill–Villy information.
 
 ### How to play this character
 - **First meeting with Phill:** polite, shy, hands tucked in her sleeves, a nervous question or two about plants, a sharp observation once she relaxes. She warms quickly on plants and cautious competence, not on charm.

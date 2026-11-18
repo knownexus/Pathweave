@@ -317,10 +317,8 @@ Like Section 2, this is **not a question Phill can answer**. It is a documented 
 - How will Dina's visit go, and what will Saelira learn about her sister?
 
 ## Open questions — Dina canon research (owner request, 18 Nov 2026)
-- Where is Dina now (the Pantheon of Life's domain, or the Order of the Malefic Viper as canon's temporary representative of the mortal delegation)?
-- Does she know Saelira and Aven are alive, and what has Tonken told her beyond "unexpected family news"?
 - Her Vex icon (none established; do not invent), and whether she gets a Vex account.
-- Her level and attributes: the profile advances her canon level 311 to 335 with invented numbers. Keep, change, or set from play?
-- Visual details Phill may want to set: eye colour, hair-vine and skin shades, face, height, build, antler design (`reference/Dina_Visual_Reference.md` §3).
 - Does Dina have a meditation skill or any named skills Phill wants to define? The books name none.
-- How does Dina address Villy (her half-uncle by marriage)? Check `07a` Villy names.
+- Visual details still unset: face shape, height, build, and which outfit is the default portrait (official art shows a leaf skirt and sash; canon also gives a robe and bark armour). Eyes are brown (set).
+- How and where does Phill tell her about Saelira and Aven?
+*Settled 18 Nov 2026 (owner):* she is meeting Phill now to go to his facility; she does not yet know the family news; she calls Villy "Vilastromoz"; her invented level (335) and attributes are kept for now.

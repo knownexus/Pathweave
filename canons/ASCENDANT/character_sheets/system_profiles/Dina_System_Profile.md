@@ -4,7 +4,7 @@
 
 **Source key:** **[C]** = Primal Hunter canon; **[S]** = established in this story; **[I]** = invented or inferred here (owner-requested research, 18 Nov 2026), a believable placeholder that later play may revise.
 
-**Basis:** Dina is a Primal Hunter canon character, but the books give **no attribute numbers** for her (only Jake's status screens are printed). Her last canon level is **311** (Book 16, when Jake was 319); ASCENDANT's Jake is level 349, so her level and attributes below are advanced and invented [I], keeping her a little behind Jake and the slowest-levelling member of her party as in canon. Everything the books do say about her is marked [C]. Personality, history and relationships: `../current/Dina_Character_Sheet.md` and `../Dina_Character_Sheet.md`.
+**Basis:** Dina is a Primal Hunter canon character, but the books give **no attribute numbers** for her (only Jake's status screens are printed). Her last canon level is **311** (Book 16, when Jake was 319); ASCENDANT's Jake is level 349, so her level and attributes below are advanced and invented [I], keeping her a little behind Jake and the slowest-levelling member of her party as in canon. The owner has kept these invented numbers for now (18 Nov 2026). Everything the books do say about her is marked [C]. Personality, history and relationships: `../current/Dina_Character_Sheet.md` and `../Dina_Character_Sheet.md`.
 
 ## Levels
 | Field | Value |

@@ -1185,6 +1185,6 @@ Dina has not yet appeared on page; this section records canon relationships and 
 - **Dina ↔ Sylphie:** fond and protective. **Dina ↔ the Fallen/Forest King:** wary at first, then respectful; she examined his reborn body.
 - **Dina ↔ Minaga:** he gave her a Mythical branch of the Emerald Forest; she is wary of his teasing. **Dina ↔ Valdemar:** his Colosseum image killed her ten times.
 - **Dina ↔ Artemis:** both Pantheon of Life; Artemis told her about Jake.
-- **Dina ↔ Saelira, Aven, Villy:** aunt (half-aunt), cousin and uncle-by-marriage. **Not yet met on page.** Saelira: "I'd quite like to meet my niece"; Aven wants her to meet Saelira and see the workshop.
-- **Dina ↔ Phill:** not yet met. She has agreed to be collected by him, knowing only his name and that he is a researcher with botanical work. Phill is engaged to Umbra, so she is **not** a romantic prospect for him; do not write one.
+- **Dina ↔ Saelira, Aven, Villy:** aunt (half-aunt), cousin and uncle-by-marriage. **Not yet met on page, and Dina does not yet know they are alive** (owner). She will address Villy as **Vilastromoz**. Saelira: "I'd quite like to meet my niece"; Aven wants her to meet Saelira and see the workshop.
+- **Dina ↔ Phill:** meeting him now (18 Nov, owner) to be taken to his facility. She knows only his name and that he is a researcher with botanical work. Phill is engaged to Umbra, so she is **not** a romantic prospect for him; do not write one.
 - **The Pantheon of Life ↔ Dina:** many in her faction hoped she would bond with Jake to tie the Pantheon to the Order of the Malefic Viper. She refused to play that role.

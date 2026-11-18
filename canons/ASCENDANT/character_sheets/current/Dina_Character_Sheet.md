@@ -10,14 +10,15 @@
 - **Who:** **Dinaldria, "Dina"**, a **dryad druid** (part plant, a quarter human), about 90 years old and young for her people. Granddaughter of **Tonken** (Nature's Attendant) and **Yggdrasil**; Saelira's niece and **Aven's cousin**; **Jake's close friend** (explicitly not romantic) from fifty years in Nevermore [C; S].
 - **Voice:** see `../00_VOICE_BLOCKS.md` → "VOICE: Dina" (canonical; don't restate it here). Key locks: **soft, careful and explanatory**; shy with strangers, firm when ethics are at stake; says "Grandpa".
 - **Vex icon:** **none established.** Use the bolded name only; do not invent one (`00b`).
-- **Now:** **not yet on page.** Tonken told her there is "unexpected family news" and that "a young researcher named Phill" invited her to see his botanical work. She is interested and **agreed to be collected by Phill**; Tonken will send the meeting point [S `TX-ASC-20261118-003`].
+- **Calls Villy "Vilastromoz"** (owner, 18 Nov 2026); calls Tonken "Grandpa".
+- **Now:** **meeting Phill now to be taken to Phill's facility** (owner, 18 Nov 2026); not yet on page. Tonken told her only of "unexpected family news" and that "a young researcher named Phill" invited her to see his botanical work [S `TX-ASC-20261118-003`]. **She does not yet know** Saelira and Aven are alive or that she has an aunt and cousin waiting.
 - Everything below is dated history; where it conflicts with this portrait or the voice block, those win.
 
 ## Who she is (one paragraph)
 A druid who grew up in a greenhouse among plants, taught by Tonken from childhood, now a seasoned Nevermore veteran: still shy with strangers, but warm, scholarly, dryly funny and morally steady. She heals first and fights second, speaks to plants and forests, and is armoured by **Bobo**, a sentient living-wood Guardian who is her best friend [C 9.73.8, 10.5.62]. Her faction, the Pantheon of Life, hoped she would bond romantically with Jake; she never wanted that [C 12.64.56].
 
 ## Appearance (PARTIAL; see `../../reference/Dina_Visual_Reference.md`)
-Green skin (darker green when she blushes), vine-like hair with flowers growing in it, small antlers (large wooden antlers in her empowered form), a robe, and Bobo's wooden armour. **No canon height, eye colour or hair colour. Do not invent them.**
+**Brown eyes** (owner). Green skin (darker green when she blushes); very long wavy leaf-green hair with small red-pink blossoms; a flower circlet or red headband; two slender pale antlers (large wooden antlers in her empowered form); official art shows a leaf skirt, red sash, red arm bands, bare feet and a tall vine-topped wooden staff; canon also gives her a robe and Bobo's wooden armour. **Height and face shape are not set. Do not invent them.**
 
 ## Key facts
 | Topic | Fact |
@@ -25,7 +26,7 @@ Green skin (darker green when she blushes), vine-like hair with flowers growing 
 | Race / class | Dryad (C) level 311 at last canon sighting (Book 16); Druid; no profession [C 16.16.48]. Advanced figure for ASCENDANT: `../system_profiles/Dina_System_Profile.md` [I]. |
 | Blessing / Bloodline | Divine Blessing of Nature's Attendant; a version of his Bloodline (plant communication) [C 9.72.53, 9.72.61]. |
 | Parents | Mother a dryad goddess (Tonken and Yggdrasil's seed-born daughter); father an S-tier half-dryad. Both had Bloodlines [C 9.72.68; S `TX-ASC-20261117-010`]. |
-| Home | A small planet in the Pantheon of Life's domain, near the Great Planet [C 12.64.51]. Canon also made her temporary representative of the mortal delegation to the Order of the Malefic Viper [C 16.56.58]; whether ASCENDANT has placed her there is **not stated**. |
+| Home | A small planet in the Pantheon of Life's domain, near the Great Planet [C 12.64.51]. Canon also made her temporary representative of the mortal delegation to the Order of the Malefic Viper [C 16.56.58]; where she was before meeting Phill is **not stated**. |
 | Fighting role | Healer, defender and plant controller. Probably the most survivable in her party. Weak against huge B-grades. Her empowered form is her trump card and costs days of weakness [C 11.2.38, 12.33.63]. |
 | Bobo | Sentient living wooden armour and Guardian since creation; rumbling voice; shy; treated as a person [C 10.5.59, 16.35.28]. |
 | Nevermore party | Jake, Sylphie, the Fallen/Forest King, the Sword Saint. About 50 years together [C 12.53.27]. |
@@ -37,13 +38,13 @@ Green skin (darker green when she blushes), vine-like hair with flowers growing 
 - **Sylphie:** "the sweetest"; Dina is protective of her [C 12.64.57].
 - **Fallen/Forest King:** respectful; examined his reborn body [C 16.15.40].
 - **Minaga:** wary of his teasing, but accepted his gift [C 16.14.45, 10.54.44].
-- **Saelira, Aven, Villy:** aunt, cousin and uncle-by-marriage; **not yet met on page**.
-- **Phill:** not yet met. Knows only his name, that he is a researcher with botanical work, and that he invited her [S].
+- **Saelira, Aven, Villy:** aunt, cousin and uncle-by-marriage; **not yet met on page**. She addresses Villy as **Vilastromoz**.
+- **Phill:** meeting him now. Knows only his name, that he is a researcher with botanical work, and that he invited her [S].
 
 ## Knowledge safeguards
 - **Knows (from canon):** the Nevermore years and everything she witnessed (the Karmic Plague floors, Jake's lack of nature affinity, his strong Bloodline, the Fallen King's death and rebirth, Oras's arrival); Jake and Artemis's relationship; Yggdrasil's and Tonken's aims for her.
-- **Knows (from this story):** only what Tonken told her: "unexpected family news" and Phill's invitation. **It is not on page whether she knows Saelira and Aven are alive.** Do not assume either way.
-- **Does not know:** who Phill really is, his Authority and craft abilities, the Aegis, the Odyssey Suit, the Vex Inc structure, Umbra's identity, or the private Villy–Phill matters (isolated thread, avatars). Not told unless the scene says so.
+- **Knows (from this story):** only what Tonken told her: "unexpected family news" and Phill's invitation. **She does not yet know Saelira and Aven are alive** (owner, 18 Nov 2026); she learns it on page.
+- **Does not know:** that Saelira and Aven are alive, who Phill really is, his Authority and craft abilities, the Aegis, the Odyssey Suit, the Vex Inc structure, Umbra's identity, or the private Villy–Phill matters (isolated thread, avatars). Not told unless the scene says so.
 - **Tonken** knows Saelira and Aven are alive (17 Nov) and is her source for family news [S].
 
 ## Portrayal locks

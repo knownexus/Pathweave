@@ -160,6 +160,6 @@ Chunk references are `<number> <date>`: callback files `057`–`061` exist for b
 |---|---|
 | Dina's canon history (Nevermore, Karmic Plague floors, Bobo, her empowered form, her family) | Dina; Jake, the Sword Saint, Sylphie, the Fallen King for the Nevermore years; Tonken for her family; the Pantheon of Life. Not Phill, Saelira, Aven or Umbra unless told on page. |
 | Dina is invited by Phill; "unexpected family news" — `TX-ASC-20261118-003` | Tonken, Saelira, Aven, Villy, Jake, Phill; Dina knows only what Tonken told her. |
-| Saelira and Aven are alive; how they were rescued | Not established for Dina. Do not assume she knows. |
+| Saelira and Aven are alive; how they were rescued | **Not Dina yet** (owner, 18 Nov 2026): she learns it on page. |
 | Phill's identity, Authority, Aegis, Odyssey Suit, Vex Inc, Umbra, the isolated thread | **Not** Dina unless told on page. |
 | Jake's romantic relationship with Artemis | Dina knows (canon: Artemis told her). |
