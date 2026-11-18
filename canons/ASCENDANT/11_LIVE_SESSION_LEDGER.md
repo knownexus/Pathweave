@@ -11,7 +11,7 @@
 - Parent fork: ROOT (legacy `MAIN`) at `CP-20261002-004 / SYNC-20261002-003`
 - Last checkpoint ID: `ALT-CP-20261118-061`
 - Last successful **complete** safe-canon sync ID: `ALT-SYNC-20261022-033`
-- Latest sync attempt: `ALT-SYNC-20261118-145` (`PARTIAL — "Refresh successful" export and CAP 150–163 indexed; older provenance/coverage remain unresolved`)
+- Latest sync attempt: `ALT-SYNC-20261118-146` (`PARTIAL — resume-location wording aligned after `-145` ("Refresh successful" export and CAP 150–163 indexed); older provenance/coverage remain unresolved`)
 - Next checkpoint sequence: `062`
 - Pending/PARTIAL ASCENDANT checkpoints: `0` story deltas still awaiting promotion; earlier partial provenance remains open. **Only resume point: `ALT-CP-20261118-061` in `00_CURRENT_STATE.md`.** The sandbox gap `GAP-NONCANON-20261115-001` is partly resolved by `TX-ASC-20261116-001`–`-002`; 23 replies remain missing (`GAP-ASC-20261116-001`).
 - Pending named coverage-repair items tracked here: `10`
@@ -227,7 +227,7 @@ New checkpoint `ALT-CP-20261117-060`; next checkpoint sequence `061`.
 - [rulings] Saelira and Aven have met Mira (owner re-ground); Jake knows Phill's books; Minaga isn't a Primordial (owner OOC).
 - [index] `EXP-ASC-0218`–`0221`. No fights.
 
-## ALT-CP-20261118-061 — The library door; Phill shows Tonken and Dina his book collection
+## ALT-CP-20261118-061 — The library in Phill's private facility; Phill shows Tonken and Dina his book collection
 **Status:** MERGED by `ALT-SYNC-20261118-145`. Endpoint: `TX-ASC-20261118-024` msg 0016. **The only resume point.**
 
 ## ALT-SYNC-20261118-145 — Export "Refresh successful" and CAP 150–163
@@ -239,3 +239,8 @@ New checkpoint `ALT-CP-20261117-060`; next checkpoint sequence `061`.
 
 New checkpoint `ALT-CP-20261118-061`; next checkpoint sequence `062`.
 **Still open:** as `ALT-SYNC-20261116-140`. Semantic-index backlog: zero.
+
+## ALT-SYNC-20261118-146 — Resume-location wording aligned (no story change)
+**Status:** PARTIAL (maintenance; older items remain). **Source:** owner report in chat (2026-11-18): the loader returned `SCENE_UNRESOLVED — Active Resume instruction location conflicts` on `[[start]]` after `-145`. Cause (same as `ALT-SYNC-20261113-124`): the Saved endpoint led with "**the library door**" while the Resume Location led with "**the library of Phill's private facility**".
+- `00_CURRENT_STATE.md` now leads every location field with the same place: Saved endpoint "**the library** in Phill's private facility (300:1)", Location "the library in Phill's private facility (300:1)", and the Exact endpoint "(in the library; narration)". **Keep this pattern:** the same place name, first, in the Saved endpoint, the Resume Location and the Exact endpoint.
+**Targets:** `00_CURRENT_STATE.md`, `11_LIVE_SESSION_LEDGER.md`. Checkpoint `ALT-CP-20261118-061` retained; next checkpoint sequence `062`.
