@@ -3,16 +3,16 @@
 schema: pathweave-live-capture-manifest/v2
 canon: ASCENDANT
 capture_root: canons/ASCENDANT/transcripts/live/captures
-next_sequence: 155
-total_captures: 118
-total_messages: 1945
+next_sequence: 156
+total_captures: 119
+total_messages: 1961
 last_capture:
-  id: CAP-ASC-20261118-000154
-  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261118-000154.md
-  sha256: 197e81b5885e4ead425ffe1b48890d2fe84677ad9f3167dc5ffb44d4560b0fdb
+  id: CAP-ASC-20261118-000155
+  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261118-000155.md
+  sha256: bb1b30bee914e332f9336ad0029117a0137adc59bdf913085d32feabb06ab336
   message_count: 16
   overlap_with_previous: 0
 last_message:
   role: USER
-  starts: "-villy: I'm starting to wonder if I'm going to need to open my 3rd guest residence for Tonken and Dina to stay... *i look to dina* please, help yourself *i smil"
-  ends: "illy: I'm starting to wonder if I'm going to need to open my 3rd guest residence for Tonken and Dina to stay... *i look to dina* please, help yourself *i smile*"
+  starts: "Because Crownbranch needs someone to take care of her. I was wondering if you were interested"
+  ends: "Because Crownbranch needs someone to take care of her. I was wondering if you were interested"
