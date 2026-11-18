@@ -63,6 +63,8 @@ When exact heights above are used in the same image, preserve them on the same g
 
 Do not use artistic composition as an excuse to permanently rescale identities.
 
+**Unmeasured family:** Saelira's exact height is unknown. Aven's **~138 cm** is a user-selected *illustration guideline*, not a canon measurement. When pictured beside Phill (canon **190 cm**), she must read as a significantly smaller ten-year-old. See Saelira_Aven_Visual_Identity_Lock.md.
+
 ---
 
 # 3. Locked cast router
@@ -253,6 +255,20 @@ Therefore Blue is also **160 cm**.
 
 ---
 
+## 3.10 Saelira — LOCKED (owner-selected visual form)
+
+**Full lock:** Saelira_Aven_Visual_Identity_Lock.md
+
+**Identity-critical summary:** Adult human-presenting field botanist, naturally athletic, warm fair/light-olive complexion, light freckles, rich **wavy chestnut-brown hair**, hazel/olive-green eyes, long oval-to-soft-angular face, defined natural cheekbones and straight medium nose. Loose braid is optional; exact height unestablished. Variable work, home and pool clothes; no automatic elf/dryad appearance.
+
+## 3.11 Aven — LOCKED (owner-selected visual form)
+
+**Full lock:** Saelira_Aven_Visual_Identity_Lock.md
+
+**Identity-critical summary:** **Ten-year-old** child, Villy and Saelira's daughter, Phill's apprentice. Primarily resembles Saelira: chestnut wavy hair, warm freckled complexion, rounder younger maternal facial structure; **bright green eyes**, natural pupils, human ears. Only **tiny restrained dark-green neck/collar scales** as paternal hint; no green leg markings. **~138 cm is an image scale target, not established canon height**. Orange fox-eared hoodie is a favourite outfit, not a uniform; **no goggles or apron yet**, and **pocketless swim shorts**.
+
+---
+
 # 4. Primary inheritance graph
 
 Use these rules before inventing a fresh face.
@@ -268,6 +284,8 @@ Art
 └── Artemis = same general appearance family and 164 cm height, but long hair is established
              (still PARTIAL until Artemis-specific lock details are approved)
 ```
+
+**Saelira → Aven, selected visual relationship:** Aven inherits the predominant mother-daughter likeness in face, chestnut hair, complexion and freckles, with slightly brighter green eyes and extremely discreet neck scales as the chosen Villy cue. This is an owner-selected visual resemblance, **not** a claim about genetics. See Saelira_Aven_Visual_Identity_Lock.md.
 
 Inheritance is **visual only** unless higher-authority canon separately establishes other relationships. Never infer memories, skills, biology, legal relationship, ownership, consent or mechanical inheritance from a visual derivation rule.
 
@@ -314,6 +332,14 @@ They should look clearly connected **and** clearly different in age-stage and st
 Current established rule: Artemis has the **same general appearance family and exact 164 cm height as Art**, with the clearest established difference being **long hair for Artemis vs short silver-white pixie hair for Art**.
 
 This is not yet a complete Artemis lock. Do not invent Artemis's exact long-hair length/style/colour or other unestablished specifics merely to finish a prompt. Both are 164 cm at normal scale.
+
+---
+
+## 5.5 Saelira / Aven
+
+- **Saelira:** adult, chestnut wavy hair, freckles, hazel-green eyes, softly angular-oval face, human-presenting, practical field researcher; no fixed numerical height.
+- **Aven:** **visibly ten**, maternal chestnut hair/face/freckles, clear green eyes, minute neck scales; **~138 cm illustration target only**. Maternal face resemblance matters more than Villy's reptilian features.
+- **Anti-drift:** Never teenage body proportions, green markings on legs, default goggles or an apron, or swim-short pockets. The fox-eared hoodie is a casual outfit, not anatomy.
 
 ---
 
@@ -415,6 +441,8 @@ The goal of this section is to prevent future sessions from silently "finishing"
 | Umbra | `Umbra_Novi_Visual_Identity_and_Comparison.md` |
 | Novi | `Umbra_Novi_Visual_Identity_and_Comparison.md` |
 | Artemis | `../character_sheets/Goddess_Artemis_Character_Sheet.md` + higher-authority Artemis canon; partial only |
+| Saelira | `Saelira_Aven_Visual_Identity_Lock.md` — Saelira appearance |
+| Aven | `Saelira_Aven_Visual_Identity_Lock.md` — Aven appearance and family resemblance |
 
 ---
 
