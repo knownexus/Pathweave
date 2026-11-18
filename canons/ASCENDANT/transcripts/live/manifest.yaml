@@ -3,16 +3,16 @@
 schema: pathweave-live-capture-manifest/v2
 canon: ASCENDANT
 capture_root: canons/ASCENDANT/transcripts/live/captures
-next_sequence: 153
-total_captures: 116
-total_messages: 1913
+next_sequence: 154
+total_captures: 117
+total_messages: 1929
 last_capture:
-  id: CAP-ASC-20261118-000152
-  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261118-000152.md
-  sha256: 52d79a0ecb7eaa05c6c913439abc2619a7b4fd73271a162e0a465a8a1aa8a703
+  id: CAP-ASC-20261118-000153
+  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261118-000153.md
+  sha256: 4047e945106d0218cb053d321f3d96c8400a3d0eb42d15ddd4b5f2c14c37de74
   message_count: 16
   overlap_with_previous: 0
 last_message:
   role: USER
-  starts: "Excellent *i smile* I'm ready whenever, just let me know. Multiversal travel isn't much of a concern for me anymore, so I'll be there and back in less than a mi"
-  ends: "enever, just let me know. Multiversal travel isn't much of a concern for me anymore, so I'll be there and back in less than a minute Unless we get stuck talking"
+  starts: "*i look closer at their connections and analyse the various types and strengths of bonds, eventually I find the ones she's referring to* Okay, that's interestin"
+  ends: "uld happen on a personal level if you removed it, but I'd hazard to say it wouldn't change much for you generally *i look up at her again* does that make sense?"
