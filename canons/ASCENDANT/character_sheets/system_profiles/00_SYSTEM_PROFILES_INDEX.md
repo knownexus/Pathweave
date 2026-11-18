@@ -15,6 +15,7 @@ Mechanical profiles (levels, attributes, titles, skills, equipment) for the main
 | Morenaga | `Morenaga_System_Profile.md` | Invented, story-consistent |
 | Miranda Wells | `Miranda_Wells_System_Profile.md` | Canon at level 349 + invented numbers |
 | Arnold | `Arnold_System_Profile.md` | Canon identity, held at peak C-grade + invented numbers |
+| Dina | `Dina_System_Profile.md` | Canon identity and last level (311), advanced to 335 + invented numbers; no skill names invented |
 | Villy, Artemis, Umbra, Eve | `Gods_and_Entities_System_Profile.md` | Canon and story facts only; no stats |
 
 ## Resource pools

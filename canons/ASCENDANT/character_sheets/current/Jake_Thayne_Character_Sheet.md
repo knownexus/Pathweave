@@ -160,4 +160,4 @@ Apply the current Character Bible and Relationship Map identity/relationship loc
 - Took the fictional Valemont bit seriously for an hour. Pulled the rope in the true-soul demonstration. Knew Phill had brought Saelira and Aven back, but not how (owner). Says Phill is the better fighter; he'd back himself on an unfamiliar hunt.
 
 ## 17 November (continued) — ALT-SYNC-20261117-144 (sources `TX-ASC-20261117-015`–`-024`, callbacks 255–259)
-- Met Tonken. Took Phill's mana-control challenge and was "exceptional"; Phill's output was indistinguishable from sensor noise. Friends with Dina (Tonken's granddaughter). Acted as a trial subject for Aven's plant tests.
+- Met Tonken. Took Phill's mana-control challenge and was "exceptional"; Phill's output was indistinguishable from sensor noise. Friends with Dina (Tonken's granddaughter; see `Dina_Character_Sheet.md`). Acted as a trial subject for Aven's plant tests.

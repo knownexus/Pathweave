@@ -1175,3 +1175,16 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 - **Saelira ↔ Dina and her mother:** Saelira has a half-sister (Tonken and Yggdrasil's daughter, a dryad goddess) and a niece Dina. Aven: aunt and cousin.
 - **Aven ↔ Phill:** a ladder is set (journeyman after a Legendary item). **Phill ↔ Villy:** avatar lessons; the isolated thread conversation is pending.
 - **Phill ↔ Umbra:** a child has been discussed, not planned.
+
+## Dina (Dinaldria) — relationship reference (owner-requested research, 18 Nov 2026; canon from *The Primal Hunter* Books 9–16)
+Dina has not yet appeared on page; this section records canon relationships and the ASCENDANT facts already set. Sheets: `character_sheets/current/Dina_Character_Sheet.md`.
+- **Dina ↔ Tonken:** beloved grandfather, teacher, protector and matchmaker. She calls him "Grandpa". She obeys out of love and tolerates the meddling. Tonken sent her to Nevermore for experience and warned Jake not to break her heart.
+- **Dina ↔ Yggdrasil:** grandmother ("the Mother Tree"). Met face to face only at the end of Nevermore; later tutored by her for a week.
+- **Dina ↔ Jake Thayne:** **close friends, explicitly not romantic.** Fifty years in one party. She respects him, tells him off for recklessness, and heals him. Tonken made sure he looked after her. Jake is with Artemis, which Dina knows.
+- **Dina ↔ the Sword Saint:** her closest Nevermore friend; grandfatherly; they spar and hunt together.
+- **Dina ↔ Sylphie:** fond and protective. **Dina ↔ the Fallen/Forest King:** wary at first, then respectful; she examined his reborn body.
+- **Dina ↔ Minaga:** he gave her a Mythical branch of the Emerald Forest; she is wary of his teasing. **Dina ↔ Valdemar:** his Colosseum image killed her ten times.
+- **Dina ↔ Artemis:** both Pantheon of Life; Artemis told her about Jake.
+- **Dina ↔ Saelira, Aven, Villy:** aunt (half-aunt), cousin and uncle-by-marriage. **Not yet met on page.** Saelira: "I'd quite like to meet my niece"; Aven wants her to meet Saelira and see the workshop.
+- **Dina ↔ Phill:** not yet met. She has agreed to be collected by him, knowing only his name and that he is a researcher with botanical work. Phill is engaged to Umbra, so she is **not** a romantic prospect for him; do not write one.
+- **The Pantheon of Life ↔ Dina:** many in her faction hoped she would bond with Jake to tie the Pantheon to the Order of the Malefic Viper. She refused to play that role.

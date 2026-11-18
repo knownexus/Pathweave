@@ -5,7 +5,7 @@
 
 # Character Sheets — Index
 
-**Voice blocks:** `00_VOICE_BLOCKS.md` is the canonical record of how characters sound (Valdemar, Umbra, Villy, Phill, Jake, Caleb, Artemis, Mira, Art, Eve, Aeon, Miranda, Arnold; recurring cast: Saelira, Aven, Novi, Minaga, Morenaga, Wyrmgod, Viridia, Runa, Eirik, Maja, Adam, Steve). Load it for every character present in a scene (`07a` §26).
+**Voice blocks:** `00_VOICE_BLOCKS.md` is the canonical record of how characters sound (Valdemar, Umbra, Villy, Phill, Jake, Caleb, Artemis, Mira, Art, Eve, Aeon, Miranda, Arnold; recurring cast: Saelira, Aven, Novi, Minaga, Morenaga, Wyrmgod, Viridia, Runa, Eirik, Maja, Adam, Steve; Dina, from canon research). Load it for every character present in a scene (`07a` §26).
 
 **Purpose:** fast-reference mirrors for frequent recurring characters. These files are convenience views, not a new canon tier.
 
@@ -40,6 +40,7 @@ The `current/` directory is the **single fast-reference route for present portra
 - `current/Wyrmgod_Character_Sheet.md`
 - `current/System_Entity_Character_Sheet.md`
 - `current/Tessa_Character_Sheet.md` — Academy trainee; knows only the covers.
+- `current/Dina_Character_Sheet.md` — Tonken's granddaughter, a dryad druid and Jake's Nevermore friend. **Not yet on page** (invited by Phill, 18 Nov); has her own voice block, System profile and `reference/Dina_Visual_Reference.md` (PARTIAL).
 - `current/Ori_and_Vey_Character_Sheet.md` — aware shadows; independent beings, mechanics unverified.
 
 The older root-level sheets retain long-form history/portrayal material and remain useful where not superseded by newer current facts. **When a `current/` mirror exists, never select the root-level duplicate merely because code search returns it first.**
@@ -60,6 +61,7 @@ The older root-level sheets retain long-form history/portrayal material and rema
 - Aeon_Clok_Character_Sheet.md  
 - Meira_Dawnleaf_Character_Sheet.md
 - Arnold_Character_Sheet.md — source-canon portrayal/reference sheet with explicit chronology/knowledge guards; later B-grade material is quarantined from earlier-era RP unless deliberately imported.
+- Dina_Character_Sheet.md — long-form canon history and citations (Primal Hunter Books 9–16) for Dina; read `current/Dina_Character_Sheet.md` first.
 
 Mira, Minaga and the conscious System entity now have dedicated current mirrors in `current/`; Mira's exact mechanics remain in `02b_Mira_Stat_Sheet.md`. Characters not given a new current mirror in this pass did not receive a supported persistent status change from the supplied latest source that required a live-sheet update; their existing higher-authority/base material remains in force.
 

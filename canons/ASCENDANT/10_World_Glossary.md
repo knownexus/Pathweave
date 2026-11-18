@@ -645,5 +645,7 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 - **Wiggles / Wiggle Plant** — Tonken's mana-sensitive plant, Aven's specimen and unofficial common name. (`-019`)
 - **Leech stone** — Phill's stone that stores released mana. (`-017`)
 - **Unattuned mana** — mana with no affinity, the fair baseline for comparisons. (`-018`)
-- **Dina (Dinaldria)** — a druid, daughter of Tonken and Yggdrasil's daughter; Jake's friend; Aven's cousin. (`-015`)
+- **Dina (Dinaldria)** — a dryad druid, daughter of Tonken and Yggdrasil's seed-born daughter (a dryad goddess); Saelira's niece; Aven's cousin; Jake's close friend from fifty years in Nevermore. Not yet on page. See `character_sheets/current/Dina_Character_Sheet.md`. (`-015`; canon research 18 Nov 2026)
+- **Bobo** — Dina's Guardian: sentient living wooden armour created by Tonken's guidance, bound to her since childhood; deep rumbling voice; her best friend. (Primal Hunter 9.73.14, 10.5.62, 16.35.28)
+- **Dryad** — a part-plant, long-lived race. Dina is one (a quarter human). Levels slowly; can "take root" in a great tree and sleep for ages to gain levels. (Primal Hunter 10.8.35, 12.31.59)
 - **Yggdrasil** — a living divine entity whose body is a realm; mother of Tonken's daughter, a dryad goddess. (`-015`)
