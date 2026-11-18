@@ -471,6 +471,26 @@ High-value common-ancestry package:
 | 449 | `TX-ASC-20261118-025` | 2026-11-18 | Live capture CAP-ASC-20261118-000164 | 18 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
 | 450 | `TX-ASC-20261118-026` | 2026-11-18 | Live capture CAP-ASC-20261118-000165 | 21 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
 | 451 | `TX-ASC-20261118-027` | 2026-11-18 | Live capture CAP-ASC-20261118-000166 | 16 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
+| 452 | `TX-ASC-20261118-028` | 2026-11-18 | Refresh completed | 27 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 453 | `TX-ASC-20261118-029` | 2026-11-18 | Refresh completed | 23 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 454 | `TX-ASC-20261118-030` | 2026-11-18 | Refresh completed | 20 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 455 | `TX-ASC-20261118-031` | 2026-11-18 | Refresh completed | 10 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 456 | `TX-ASC-20261118-032` | 2026-11-18 | Refresh completed | 20 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 457 | `TX-ASC-20261118-033` | 2026-11-18 | Refresh completed | 12 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 458 | `TX-ASC-20261118-034` | 2026-11-18 | Refresh completed | 16 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 459 | `TX-ASC-20261118-035` | 2026-11-18 | Refresh completed | 12 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 460 | `TX-ASC-20261118-036` | 2026-11-18 | Refresh completed | 16 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 461 | `TX-ASC-20261118-037` | 2026-11-18 | Refresh completed | 13 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 462 | `TX-ASC-20261118-038` | 2026-11-18 | Refresh completed | 9 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 463 | `TX-ASC-20261118-039` | 2026-11-18 | Refresh completed | 17 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 464 | `TX-ASC-20261118-040` | 2026-11-18 | Refresh completed | 14 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 465 | `TX-ASC-20261118-041` | 2026-11-18 | Refresh completed | 12 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 466 | `TX-ASC-20261118-042` | 2026-11-18 | Refresh completed | 18 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 467 | `TX-ASC-20261118-043` | 2026-11-18 | Refresh completed | 12 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 468 | `TX-ASC-20261118-044` | 2026-11-18 | Refresh completed | 15 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 469 | `TX-ASC-20261118-045` | 2026-11-18 | Refresh completed | 14 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 470 | `TX-ASC-20261118-046` | 2026-11-18 | Refresh completed | 14 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 471 | `TX-ASC-20261118-047` | 2026-11-18 | Refresh completed | 15 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
 
 Latest exact source (indexed by `ALT-SYNC-20261102-076`): the owner export "Show session card" (2026-11-02T13:39:21Z, three parts, 380 messages) is packaged as `TX-ASC-20261102-006` (export msgs 0001–0141), `-007` (0142–0359) and `-008` (0360–0380); the raw parts are kept in `transcript_archive/source_imports/2026-11-02/`. It runs continuously from `[[start]]` after `ALT-CP-20261101-032` to the `ALT-CP-20261102-033` endpoint. It contains the text of live captures CAP-000062–000065 (`TX-ASC-20261102-002`–`-005`), but not CAP-000061's single message, and is the only exact source for export msgs 0001–0286, 0310 and 0362–0380. Callback chunks `135`–`137`; the capture-to-export mapping table is in chunk `137`.
 
