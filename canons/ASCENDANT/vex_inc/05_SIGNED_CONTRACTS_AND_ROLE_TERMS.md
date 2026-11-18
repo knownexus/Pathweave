@@ -140,3 +140,9 @@ Across senior agreements:
 - Founder operational overrides are legible and accountability-transferring rather than invisible bypasses;
 - valid role authority ends/changes according to the role terms, while vested ownership/deferred compensation follows its separate agreement;
 - conflict disclosure and recusal are normal governance tools, not accusations of wrongdoing.
+
+## Botanical division appointments — ALT-SYNC-20261118-147 (sources `TX-ASC-20261118-028`–`-047`, callbacks 265–270)
+- **Dina (botanical researcher, part-time):** 350 Vex Inc credits per subjective hour; 24 paid subjective hours/week (8,400/week, 36,400/month, 436,800/year); 7 working hours + 1 rest per shift; 16 paid leave days; NDA covering confidential species and research; Vex ID and fox-and-flower lanyard.
+- **Saelira (Senior Academic Ecology Liaison and Independent Research Affiliate; S.A.E.L.I.R.A.):** 500 credits per subjective hour; up to 12 hours/week (a ceiling, no compulsory hours); her independent research remains hers; three-month review.
+- **Tonken (proposed Executive Director of Botanical Research):** 150,000 credits annual retainer plus 1,000 per subjective hour; 10-hour weekly budget with no minimum (maximum about 670,000/year); final scientific sign-off on major institute projects and high-profile papers; reports to Phill. **Status:** accepted in principle; Art's review and board governance pending.
+- **Line management:** Phill is the interim line manager of Dina and Saelira; **Art** (People Executive) registered both on 18 Nov.

@@ -227,5 +227,10 @@
 | EXP-ASC-0219 | Desolation sphere converted to life mana by shifting relationships | demonstration | completed | Phill | TX-ASC-20261118-020 #0001 |
 | EXP-ASC-0220 | Test of whether [Crownbranch] likes its caretaker (proposed) | proposal | proposed; Dina accepted the test | Dina (subject), Phill (adviser) | TX-ASC-20261118-019 #0007 |
 | EXP-ASC-0221 | Causal relocation of the lunch table to the gazebo | demonstration | completed | Phill | TX-ASC-20261118-020 #0003 |
+| EXP-ASC-0222 | Third-order dependency mapping and its factorial limit | demonstration (diagram) | completed | Phill, Aven, Dina | TX-ASC-20261118-029 #0005 |
+| EXP-ASC-0223 | Causal reconstruction of a body or part (reported) | prior capability (reported) | explained, not demonstrated in this span | Phill | TX-ASC-20261118-029 #0020 |
+| EXP-ASC-0224 | Phill's test of whether Tonken would sell Dina's freedom for knowledge | test of character | completed (Tonken passed) | Phill (examiner), Tonken (subject), Dina | TX-ASC-20261118-036 #0015 |
+| EXP-ASC-0225 | Cutting off an arm and restoring it from a causal backup | demonstration | completed | Phill | TX-ASC-20261118-038 #0004 |
+| EXP-ASC-0226 | The timeout-box wager: Phill vs Villy (ongoing), with Umbra's free attempt | wager (ongoing) | Villy's design not yet delivered; Umbra's free attempt failed | Phill, Villy; Umbra (one attempt) | TX-ASC-20261118-038 #0006 |
 
-221 entries.
+226 entries.

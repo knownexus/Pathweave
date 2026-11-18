@@ -218,3 +218,8 @@ Everything can be reconfigured. Jake may change anything, designing it with Phil
 - **Aven's workshop:** a master-grade room off the main workshop. Its board lists emergency, oversight and access procedures and timetables, the inventory-request system (Phill approves) and her protection and evacuation wards. Dangerous equipment needs secondary approval. A panic button notifies Phill.
 - **Training hall:** has the mats, the whiteboard bracket wall and the teleport-crystal arrival platform. A corner was **expanded into an archery range** (Art leads; Jake's sealed coatings lane; fixed-distance lanes; a long-shot area; a hunt-simulation area). The arena has lethal-prevention wards, healing, output and sensory limits, spectator protection and built environments. It outputs schematics.
 - **Time:** unchanged (300:1; 1:1 only while Phill is away).
+
+## Update — ALT-SYNC-20261118-147 (sources `TX-ASC-20261118-028`–`-047`, callbacks 265–270)
+- **Botanical labs:** the production hydroponics lab (with the sealed Filo unit and the mature Eclipseheart Asphodel); a larger botanical garden of habitats (Moonglass Lilies, the White Rainbell); an Umbral Lotus airlock; safe healing-ingredient bays. Each bay has a journal in a lockbox; coloured indicators (green harvest, blue research, white reserve) and a complexity number. **No 300:1 dilation in the botanical labs**; individual bays and equipment can be dilated.
+- **Library:** the Atlas of Inquiry catalogue lists question routes; a borrowing rule for Aven of one book per route.
+- **Study:** where Dina signed her contract (Phill's study).

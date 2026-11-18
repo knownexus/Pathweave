@@ -9,11 +9,11 @@
 ## Ledger Metadata
 - Branch ID: `ASCENDANT` (legacy ID: `ALT`)
 - Parent fork: ROOT (legacy `MAIN`) at `CP-20261002-004 / SYNC-20261002-003`
-- Last checkpoint ID: `ALT-CP-20261118-061`
+- Last checkpoint ID: `ALT-CP-20261118-062`
 - Last successful **complete** safe-canon sync ID: `ALT-SYNC-20261022-033`
-- Latest sync attempt: `ALT-SYNC-20261118-146` (`PARTIAL — resume-location wording aligned after `-145` ("Refresh successful" export and CAP 150–163 indexed); older provenance/coverage remain unresolved`)
-- Next checkpoint sequence: `062`
-- Pending/PARTIAL ASCENDANT checkpoints: `0` story deltas still awaiting promotion; earlier partial provenance remains open. **Only resume point: `ALT-CP-20261118-061` in `00_CURRENT_STATE.md`.** The sandbox gap `GAP-NONCANON-20261115-001` is partly resolved by `TX-ASC-20261116-001`–`-002`; 23 replies remain missing (`GAP-ASC-20261116-001`).
+- Latest sync attempt: `ALT-SYNC-20261118-147` (`PARTIAL — "Refresh completed" export and CAP 164–166 indexed; older provenance/coverage remain unresolved`)
+- Next checkpoint sequence: `063`
+- Pending/PARTIAL ASCENDANT checkpoints: `0` story deltas still awaiting promotion; earlier partial provenance remains open. **Only resume point: `ALT-CP-20261118-062` in `00_CURRENT_STATE.md`.** The sandbox gap `GAP-NONCANON-20261115-001` is partly resolved by `TX-ASC-20261116-001`–`-002`; 23 replies remain missing (`GAP-ASC-20261116-001`).
 - Pending named coverage-repair items tracked here: `10`
 - Pending named coverage repairs: `ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVERAGE-REPAIR-20261007-002`, `ALT-COVERAGE-REPAIR-20261011-005`, `ALT-COVERAGE-REPAIR-20261018-010`, `ALT-COVERAGE-REPAIR-20261018-011`, `ALT-COVERAGE-REPAIR-20261018-012`, `ALT-COVERAGE-REPAIR-20261019-013`, `ALT-COVERAGE-REPAIR-20261019-014`, `ALT-COVERAGE-REPAIR-20261021-015`, `ALT-COVERAGE-REPAIR-20261022-016`.
 
@@ -228,7 +228,7 @@ New checkpoint `ALT-CP-20261117-060`; next checkpoint sequence `061`.
 - [index] `EXP-ASC-0218`–`0221`. No fights.
 
 ## ALT-CP-20261118-061 — The library in Phill's private facility; Phill shows Tonken and Dina his book collection
-**Status:** MERGED by `ALT-SYNC-20261118-145`. Endpoint: `TX-ASC-20261118-024` msg 0016. **The only resume point.**
+**Status:** MERGED by `ALT-SYNC-20261118-145`. Endpoint: `TX-ASC-20261118-024` msg 0016 (historical, not a resume point).
 
 ## ALT-SYNC-20261118-145 — Export "Refresh successful" and CAP 150–163
 **Status:** PARTIAL (all safe known facts merged; older items remain). **Targets:**
@@ -244,3 +244,28 @@ New checkpoint `ALT-CP-20261118-061`; next checkpoint sequence `062`.
 **Status:** PARTIAL (maintenance; older items remain). **Source:** owner report in chat (2026-11-18): the loader returned `SCENE_UNRESOLVED — Active Resume instruction location conflicts` on `[[start]]` after `-145`. Cause (same as `ALT-SYNC-20261113-124`): the Saved endpoint led with "**the library door**" while the Resume Location led with "**the library of Phill's private facility**".
 - `00_CURRENT_STATE.md` now leads every location field with the same place: Saved endpoint "**the library** in Phill's private facility (300:1)", Location "the library in Phill's private facility (300:1)", and the Exact endpoint "(in the library; narration)". **Keep this pattern:** the same place name, first, in the Saved endpoint, the Resume Location and the Exact endpoint.
 **Targets:** `00_CURRENT_STATE.md`, `11_LIVE_SESSION_LEDGER.md`. Checkpoint `ALT-CP-20261118-061` retained; next checkpoint sequence `062`.
+
+## ALT-INDEX-20261118-030 — Library tour; Dina and Saelira hired; Vex Institute; the price test; the dome; Filo shown; workplace fraternisation
+**Status:** MERGED by `ALT-SYNC-20261118-147`.
+**Sources:** `TX-ASC-20261118-028`–`-047` (309 msgs; callbacks 265–270); captures CAP 164–166 (`TX-ASC-20261118-025`–`-027`).
+**Overlap:** export 0004–0054 = CAP 164–166 (not separately indexed). New: the rest.
+- [strays] Export 0001–0003 (banners) are not story.
+- [rulings] Aeon Clok is not responsible for Nevermore (owner correction). Re-grounds on who knows which facilities and on the White Rainbell and the Umbral Lotus (owner).
+- [business] Vex Institute for Applied Botany and Experimental Ecology (subsidiary of Vex Inc; S.H.I.T.S.); Dina (350/h, 24 h/week) and Saelira (500/h, 12 h/week) appointed; Tonken's executive offer (accepted in principle).
+- [disclosure] Phill is Aeon's Chosen; 9 Transcendences (2 more in progress); the price test; Desolation of Connection and the rescue; the causal-backup arm; the timeout-box wager.
+- [relationship] Dina and Phill: teasing, Vex-chat, her warmth explicit; Phill is engaged; open.
+- [knowledge] Filo shown to Tonken and Dina; Aven doesn't know.
+- [index] `EXP-ASC-0222`–`0226`. No fights.
+
+## ALT-CP-20261118-062 — The hydroponics laboratory; Dina and Tonken hired; Filo shown
+**Status:** MERGED by `ALT-SYNC-20261118-147`. Endpoint: `TX-ASC-20261118-047` msg 0015. **The only resume point.**
+
+## ALT-SYNC-20261118-147 — Export "Refresh completed" and CAP 164–166
+**Status:** PARTIAL (all safe known facts merged; older items remain). **Targets:**
+- **Canon:** `00`, `01`, `03`, `04`, `05`, `06`, `07b`, `08`, `09`, `10_World_Glossary.md`.
+- **Character files:** the Phill, Dina and Villy sheets; `vex_inc/05`, `07` and `08`; the crafting record.
+- **Callbacks** `265`–`270`; `12_TRANSCRIPT_INDEX.md`; repo `reference/EXPERIMENT_INDEX.md` (`0222`–`0226`) and its list.
+- **Transcripts:** `transcripts/packages.yaml` (`TX-ASC-20261118-025`–`-047` done).
+
+New checkpoint `ALT-CP-20261118-062`; next checkpoint sequence `063`.
+**Still open:** as `ALT-SYNC-20261116-140`. Semantic-index backlog: zero.

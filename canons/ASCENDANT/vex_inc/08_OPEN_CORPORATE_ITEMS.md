@@ -106,3 +106,8 @@ Phill established a future personal choice conversation with the conscious Syste
 ## Vex-Chat items — ALT-SYNC-20261108-099
 - **CoS Academy domain handover** to the Academy (Seris drafting the proposal; separate permissions recommended). Whether the domain belongs to the Court or the Academy is not settled.
 - **Court operative comms** on Vex (idea) and the opt-in **emergency delivery mode** (proposed).
+
+## Open items — ALT-SYNC-20261118-147 (sources `TX-ASC-20261118-028`–`-047`, callbacks 265–270)
+- Tonken's executive appointment (Art's review; board governance).
+- A head for the botanical department.
+- Morenaga to process "SHITS Department" invoices.

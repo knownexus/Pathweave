@@ -1144,3 +1144,15 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 - **Third guest residence** (a joke; not planned).
 - **Phill's books:** the cognition book (nearly done); publishing plans.
 - **Carried:** Villy's avatar lessons and the isolated-thread talk; Dina's visit to Jake.
+
+## Open and closed matters — ALT-SYNC-20261118-147 (sources `TX-ASC-20261118-028`–`-047`, callbacks 265–270)
+**Open:**
+- **Dina and Phill:** the teasing is mutual and on-page; Phill is engaged. How far, and what Umbra thinks, is the owner's call.
+- **Tonken's executive appointment:** terms proposed (150,000 credits annual retainer, 1,000/hour, 10-hour budget); Art's review pending; board governance applies.
+- **The institute:** a head of department (candidates from the Pantheon of Life); more caretakers; the formal name `Vex Institute for Applied Botany and Experimental Ecology`.
+- **Healing device:** the formal medical review; Pantheon healers via Tonken; manufacture under a medical board.
+- **The timeout-box wager** (Phill vs Villy): rules set; Villy's design pending.
+- **Filo:** Aven still doesn't know; Saelira's three conditions stand (confidentiality, no sampling, no casual reassignment).
+- **Guest rooms** offered to Tonken and Dina.
+- **Dina's plant allocation** and a one-month review of her journal layout.
+- **Carried:** Crownbranch's care; Villy's avatar lessons.

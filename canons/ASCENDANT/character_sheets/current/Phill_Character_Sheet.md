@@ -247,3 +247,7 @@ Apply the current Character Bible and Relationship Map identity/relationship loc
 ## 18 November — ALT-SYNC-20261118-145 (sources `TX-ASC-20261118-015`–`-024`, callbacks 260–264)
 - Met Dina and Bobo; analysed their bond with consent; gave Dina Crownbranch. Told her his affinities and showed his fox form.
 - Moved the lunch table by causal relocation; converted Desolation to life mana. Hired Saelira. Asked Villy about showing Filo to Tonken and Dina.
+
+## 18 November (continued) — ALT-SYNC-20261118-147 (sources `TX-ASC-20261118-028`–`-047`, callbacks 265–270)
+- Hired Dina and appointed Saelira; offered Tonken an executive role. Disclosed his Chosen status, Transcendence price-avoidance, causal backup and the rescue method to Tonken and Dina.
+- Teased Dina (mutual); sent her Vex messages. Set a containment wager with Villy.

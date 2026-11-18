@@ -654,3 +654,10 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 - **[Crownbranch (Sacred)]** — Phill's livingwood druidic staff (Verdant Conduction, Forest Unbound, Heart of the Grove); now Dina's to care for. (`-017`–`-018`)
 - **Bobo** — Dina's sentient living wooden armour. See her sheet.
 - **Guardian bond** — the golden bond between Dina and Bobo; Phill's thread model separates it from personal friendship. (`EXP-ASC-0218`)
+
+## Additions — ALT-SYNC-20261118-147 (sources `TX-ASC-20261118-028`–`-047`, callbacks 265–270)
+- **Vex Institute for Applied Botany and Experimental Ecology** — Vex Inc's botanical subsidiary; **S.H.I.T.S.** is Jake's internal acronym (Systematic Horticultural Investigations, Trials & Studies). (export 0109–0111)
+- **Phill's timeout box** — the proposed containment in the Phill–Villy wager. (export 0175–0179)
+- **Causal backup** — Phill's stored state he restores a limb from. (export 0173)
+- **Complexity level** — a 1–N care rating shown under each bay's coloured marker (green harvesting, blue research, white reserve). (export 0252)
+- **S.A.E.L.I.R.A.** — Saelira's job title, an acronym. (export 0099, 0270)

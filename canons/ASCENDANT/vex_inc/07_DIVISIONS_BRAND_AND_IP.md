@@ -95,3 +95,6 @@ System registration establishes provenance/claims/authorized derivatives within 
 ## As described by Phill at the Academy — ALT-SYNC-20261109-101 (`TX-ASC-20261108-023`/`-024`, callback 174)
 - Phill's summary of Vex Inc: publishing (technical and combat guides), security consultancy and training, weapons and armour manufacturing, infrastructure design, engineering, and Vex-Chat. Purpose: **"sharing knowledge and capability with the multiverse."**
 - **Disclosure principle (stated, not adopted policy):** for an exploit that breaks most conventional wards, "develop a solution, release that, then announce the exploit"; "I publish when disclosure makes people safer than secrecy. Until then, I help the other half upgrade." This is Phill's stated approach in conversation, not a board resolution.
+
+## New subsidiary — ALT-SYNC-20261118-147 (sources `TX-ASC-20261118-028`–`-047`, callbacks 265–270)
+- **Vex Institute for Applied Botany and Experimental Ecology** (subsidiary of Vex Inc; internal name S.H.I.T.S.). Interim head: Phill. Publication, rights and attribution go through Vex Publishing; commercial-vs-benefit disputes go to the board. A department head is to be found.
