@@ -3,16 +3,16 @@
 schema: pathweave-live-capture-manifest/v2
 canon: ASCENDANT
 capture_root: canons/ASCENDANT/transcripts/live/captures
-next_sequence: 151
-total_captures: 114
-total_messages: 1881
+next_sequence: 152
+total_captures: 115
+total_messages: 1897
 last_capture:
-  id: CAP-ASC-20261118-000150
-  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261118-000150.md
-  sha256: 5fa131dff69969121e24b52a331caa25ad3159ee8b5e32c91bb20db429655c2a
-  message_count: 17
+  id: CAP-ASC-20261118-000151
+  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261118-000151.md
+  sha256: 19ac75ceada84504c7263ad0e788d9e5e7eddf9aa8899a23785602e7ef2e09c7
+  message_count: 16
   overlap_with_previous: 0
 last_message:
   role: USER
-  starts: "I out a lot of work into this lunch jake. I expect you to survive it"
-  ends: "I out a lot of work into this lunch jake. I expect you to survive it"
+  starts: "Inheritance? What do you think your lab is? And thank you Saelira *i smile* i pride myself on my restraint She was also early c-grade, so I wasn't about to try "
+  ends: "made her smile slightly in what I now recognise to be a \"oh this is going to be fun\" look... Which in hindsight, should have warned me about the next few months"
