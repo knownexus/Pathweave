@@ -3,16 +3,16 @@
 schema: pathweave-live-capture-manifest/v2
 canon: ASCENDANT
 capture_root: canons/ASCENDANT/transcripts/live/captures
-next_sequence: 156
-total_captures: 119
-total_messages: 1961
+next_sequence: 157
+total_captures: 120
+total_messages: 1977
 last_capture:
-  id: CAP-ASC-20261118-000155
-  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261118-000155.md
-  sha256: bb1b30bee914e332f9336ad0029117a0137adc59bdf913085d32feabb06ab336
+  id: CAP-ASC-20261118-000156
+  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261118-000156.md
+  sha256: d4fae8d59c6bb3c011fee76be6f98afdaf82e4b07686cde100ac46fad9efc740
   message_count: 16
   overlap_with_previous: 0
 last_message:
   role: USER
-  starts: "Because Crownbranch needs someone to take care of her. I was wondering if you were interested"
-  ends: "Because Crownbranch needs someone to take care of her. I was wondering if you were interested"
+  starts: "*i wave my hand and change the causal location of the table, chairs and everything on them to the gazebo a few meters away in the garden* -villy: fixed 😎 *i smi"
+  ends: " to be careful with what you change, add and remove. Especially with desolation. But I've had a lot of practice, and I have a decent understanding of the theory"
