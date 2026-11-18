@@ -130,3 +130,37 @@ Full-body grounded-realism portrait of **Saelira and ten-year-old Aven**, recogn
 ## 8. Maintenance
 
 Later owner-approved physical changes should update this file **and** the compact entries in Character_Visual_Identity_Bible.md together, after checking higher-authority facts. A new generation does not silently override the lock.
+
+## 9. Update — 18 November 2026 reference images
+
+**Source:** four Phill-supplied images: an Aven full-body workshop portrait; a nine-panel Aven lifestyle sheet (hoodie, pool, archery, crafting, sofa); a Saelira-and-Aven pair sheet (home and pool); and Saelira's labelled attire sheet ("Every-day Attire", "Botanical Research Attire"). Nothing in §1–§8 is removed; §9.1 adds optional detail that fits the existing rules, and §9.2 lists where the images disagree with them. **Until the owner rules, §1–§8 stand.**
+
+### 9.1 Added optional detail (no conflict with §1–§8)
+
+**Saelira**
+- **Pendant:** a small **teardrop gem on a fine chain** (violet in the labelled attire sheet; teal-green in the home/pool sheet). Optional; not regalia.
+- **Braid binding:** small brass/gold ring cuffs at the top and tail of the loose braid.
+- **Everyday:** a deep plum V-neck knit with dark brown cargo trousers (brass-buckled leg straps) and a leather belt; or a cream linen blouse with vine/leaf embroidery over brown wide-leg trousers.
+- **Botanical research:** cream linen shirt with sleeves rolled; a distressed **brown leather apron** with brass buckles and tool pockets (shears, test tubes, small tools); belts and pouches; a lavender sprig; greenhouse, glass jars and a mortar as scene anchors.
+- **Home and pool:** open cream or sheer shirt over an olive tank and brown shorts, barefoot; throw blankets and leaf-gilt books. Palette across the sheets: plum, olive, cream and warm browns, with wisteria and lavender as settings.
+
+**Aven**
+- **Workshop detail:** small leaf embroidery on the shoulders and sleeves of the cream shirt; leather wrist bracers; a brass-buckled belt; brown cargo trousers tucked into dark lace-up boots; a side pouch of pencils; a brown leather **notebook with a brass gear-and-cog emblem**.
+- **Archery:** a dark tunic, bracers, belt and a small bow (Jake has agreed to teach her).
+- **Hair extras:** a thin headband or circlet across the crown and tiny flowers or pins in the braid (optional).
+- **Sofa/comfort:** the fox-eared hoodie with dark joggers, or a green knit sweater with brown trousers and wool socks. Pool clothing in the sheet matches §3 (charcoal and purple, pocketless drawstring shorts).
+
+### 9.2 Open: the images disagree with §1–§8 (owner to rule)
+
+| Item | Existing lock | The images show |
+|---|---|---|
+| Saelira's hair tone | **Chestnut-brown**, warm highlights | Labelled attire sheet: **very dark brown**, near black in shade; home/pool sheet: chestnut with flowers |
+| Aven's goggles and crafting apron | **None yet**; do not conjure a finished apron | Goggles pushed up on her hair and a leather apron with a fox emblem (crafting panel) |
+| Aven's neck scales | Tiny **black-green / dark-emerald**, at the neck or collar only | Fine **gold-green** speckling along the neck and nape |
+| Aven's full-body pose | Avoid upward gaze and crossed arms as default | Full-body image has her looking up with arms crossed, hugging the notebook |
+| Aven's socks | No green markings on the ankles or legs | Patterned/scaled socks with a green tint visible at the boot top |
+| Saelira's pendant | not specified | violet in one sheet, teal-green in the other |
+| Heights | Aven ~138 cm illustration target; Saelira unset | Aven about shoulder height to Saelira in the pair images; no figure given |
+
+Generation rule for now: follow §1–§8 and the prompts in §6. Use §9.1 items freely. Treat each §9.2 row as **not approved** until Phill rules, then fold the ruling into §2–§6 and the compact entries in `Character_Visual_Identity_Bible.md` together.
+
