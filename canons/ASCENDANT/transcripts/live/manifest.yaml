@@ -3,16 +3,16 @@
 schema: pathweave-live-capture-manifest/v2
 canon: ASCENDANT
 capture_root: canons/ASCENDANT/transcripts/live/captures
-next_sequence: 152
-total_captures: 115
-total_messages: 1897
+next_sequence: 153
+total_captures: 116
+total_messages: 1913
 last_capture:
-  id: CAP-ASC-20261118-000151
-  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261118-000151.md
-  sha256: 19ac75ceada84504c7263ad0e788d9e5e7eddf9aa8899a23785602e7ef2e09c7
+  id: CAP-ASC-20261118-000152
+  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261118-000152.md
+  sha256: 52d79a0ecb7eaa05c6c913439abc2619a7b4fd73271a162e0a465a8a1aa8a703
   message_count: 16
   overlap_with_previous: 0
 last_message:
   role: USER
-  starts: "Inheritance? What do you think your lab is? And thank you Saelira *i smile* i pride myself on my restraint She was also early c-grade, so I wasn't about to try "
-  ends: "made her smile slightly in what I now recognise to be a \"oh this is going to be fun\" look... Which in hindsight, should have warned me about the next few months"
+  starts: "Excellent *i smile* I'm ready whenever, just let me know. Multiversal travel isn't much of a concern for me anymore, so I'll be there and back in less than a mi"
+  ends: "enever, just let me know. Multiversal travel isn't much of a concern for me anymore, so I'll be there and back in less than a minute Unless we get stuck talking"
