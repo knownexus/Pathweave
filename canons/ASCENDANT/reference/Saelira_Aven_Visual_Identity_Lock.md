@@ -11,7 +11,7 @@
 
 **Chosen for these portraits, not book-confirmed anatomy:** Chestnut hair and familial faces, fair/light-olive freckled complexions, Saelira's hazel-green eyes, Aven's brighter green eyes, human-presenting ears and tiny scale markings around Aven's neck. The mother's human-origin paternal line and Villy's reptilian forms make this combination plausible, but neither lineage proves specific genetics. Do not copy Dina's dryad appearance; do not assume Saelira's maternal species.
 
-**Height boundary:** Neither Saelira nor Aven has an exact confirmed height in reviewed high-authority canon. **About 138 cm is Phill-approved visual scale for Aven's illustrations, not a canonical measured height.** Saelira's numeric height remains unspecified.
+**Height boundary:** neither has a height in reviewed high-authority story canon. **Saelira is 170 cm (Phill-set visual height, 18 Nov 2026).** **About 138 cm is Phill-approved visual scale for Aven's illustrations, not a canonical measured height.** Aven therefore reaches about the middle of Saelira's chest.
 
 ## 2. Saelira — portrait identity
 
@@ -62,7 +62,7 @@
 
 ### Demeanour and pose
 - Easy natural stance, relaxed uncrossed arms (or hands in genuine clothing pockets), gentle smile looking **at the camera** when a portrait requests that; otherwise candid curiosity, laughter or real engagement with her project.
-- Avoid awkward upward-looking neck angles, crossed arms as default, legs artificially crossed to appear older, repetitive model posing or unnatural eye direction.
+- Poses are chosen **to suit the scene**. An upward gaze or crossed arms (for instance hugging her notebook) is **acceptable but never the default or the only pose**. Avoid legs artificially crossed to appear older, repetitive model posing and unnatural eye direction.
 - Aven may be intellectually precocious without ever being physically or emotionally depicted as an adult.
 
 ### Clothing families — all optional, no fixed uniform
@@ -86,7 +86,7 @@
 | Skin | Warm fair/light-olive, freckles | Similar complexion and freckles |
 | Ears | Human-presenting in selected form | Human-presenting in selected form |
 | Reptilian detail | None required | Only **tiny subtle neck/collar scales** |
-| Height | Not established | **~138 cm illustration target**, not canon |
+| Height | **170 cm** (Phill-set visual height) | **~138 cm illustration target**, not canon |
 | Visual read | Independent field botanist, mother | Inventive child, **Phill's apprentice** |
 
 **Portrait resemblance rule:** Aven should look **primarily like a younger Saelira**. The green eyes and near-invisible reptilian neck detail supply a restrained nod to Villy, **not** a full paternal redesign. No invented inherited hairstyles or personality-based anatomy.
@@ -123,10 +123,44 @@ Full-body grounded-realism portrait of **Saelira and ten-year-old Aven**, recogn
 6. No goggles or apron for Aven **yet**. Her fox hoodie is a clothing option, not a form.
 7. Swim shorts must be **pocketless**, without cargo construction.
 8. Saelira is a field researcher and mother, not automatically a ceremonial druid princess.
-9. **138 cm for Aven is an illustration target only**; Saelira exact height remains unknown.
+9. **Saelira is 170 cm**; **138 cm for Aven is an illustration target only** (about mid-chest to Saelira).
 10. Don't force recurring poses, odd gazes, matching outfits or invisible relationship choices.
 11. This visual lock changes **no story canon, mechanics, genealogy or knowledge boundaries**.
 
 ## 8. Maintenance
 
 Later owner-approved physical changes should update this file **and** the compact entries in Character_Visual_Identity_Bible.md together, after checking higher-authority facts. A new generation does not silently override the lock.
+
+## 9. Update — 18 November 2026 reference images
+
+**Source:** four Phill-supplied images: an Aven full-body workshop portrait; a nine-panel Aven lifestyle sheet (hoodie, pool, archery, crafting, sofa); a Saelira-and-Aven pair sheet (home and pool); and Saelira's labelled attire sheet ("Every-day Attire", "Botanical Research Attire"). **Owner rulings of 18 November 2026** are recorded in §9.2 and take precedence over the images where they differ.
+
+### 9.1 Added optional detail
+
+**Saelira**
+- **Pendant:** a small **teardrop gem on a fine chain**, **teal-green** (owner ruling). Optional; not regalia.
+- **Braid binding:** small brass/gold ring cuffs at the top and tail of the loose braid.
+- **Everyday:** a deep plum V-neck knit with dark brown cargo trousers (brass-buckled leg straps) and a leather belt; or a cream linen blouse with vine/leaf embroidery over brown wide-leg trousers.
+- **Botanical research:** cream linen shirt with sleeves rolled; a distressed **brown leather apron** with brass buckles and tool pockets (shears, test tubes, small tools); belts and pouches; a lavender sprig; greenhouse, glass jars and a mortar as scene anchors. *(The apron ban in §3 is Aven's; Saelira's apron is fine.)*
+- **Home and pool:** open cream or sheer shirt over an olive tank and brown shorts, barefoot; throw blankets and leaf-gilt books. Palette: plum, olive, cream and warm browns, with wisteria and lavender as settings.
+
+**Aven**
+- **Workshop detail:** small leaf embroidery on the shoulders and sleeves of the cream shirt; leather wrist bracers; a brass-buckled belt; brown cargo trousers tucked into dark lace-up boots; a side pouch of pencils; a brown leather **notebook with a brass gear-and-cog emblem**.
+- **Hair extras:** a thin headband or circlet across the crown and tiny flowers or pins in the braid (optional).
+- **Comfort:** the fox-eared hoodie with dark joggers, or a green knit sweater with brown trousers and wool socks. Pool clothing matches §3 (charcoal and purple, pocketless drawstring shorts).
+- **No archery gear.** The bow and archery outfit in the lifestyle sheet were a general reference only; Aven doesn't have archery equipment yet (Jake has agreed to teach her).
+
+### 9.2 Owner rulings (18 November 2026)
+
+| Item | Ruling |
+|---|---|
+| Saelira's hair tone | **Chestnut-brown** (§2); the darker tone in the labelled sheet is not used |
+| Aven's goggles and crafting apron | **No** (§3 stands; the lifestyle sheet's goggles and apron are not approved) |
+| Aven's neck scales | **Black-green**, tiny, at the neck or collar only (§3 stands); not gold-green |
+| Aven's pose | Upward gaze or crossed arms are **acceptable but not exclusive**; pose suits the scenario |
+| Green markings on Aven's ankles and legs | **Banned** (§3 stands); patterned or scale-textured socks are not allowed |
+| Saelira's pendant | **Teal-green** |
+| Heights | **Saelira 170 cm**; Aven ~138 cm illustration target unchanged |
+| Aven's archery gear | **None yet** (images were a general reference) |
+
+Apply these through §1–§8 and the prompts in §6. If a future image disagrees, this table and §1–§8 win. Fold any later ruling into the compact entries in `Character_Visual_Identity_Bible.md` together.
