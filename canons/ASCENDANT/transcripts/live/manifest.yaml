@@ -3,16 +3,16 @@
 schema: pathweave-live-capture-manifest/v2
 canon: ASCENDANT
 capture_root: canons/ASCENDANT/transcripts/live/captures
-next_sequence: 157
-total_captures: 120
-total_messages: 1977
+next_sequence: 158
+total_captures: 121
+total_messages: 1993
 last_capture:
-  id: CAP-ASC-20261118-000156
-  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261118-000156.md
-  sha256: d4fae8d59c6bb3c011fee76be6f98afdaf82e4b07686cde100ac46fad9efc740
+  id: CAP-ASC-20261118-000157
+  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261118-000157.md
+  sha256: 86ff4d4c88597dd91d8e8aa79416c17dbd4ee5bb07dc4784252fa5bcf021006c
   message_count: 16
   overlap_with_previous: 0
 last_message:
   role: USER
-  starts: "*i wave my hand and change the causal location of the table, chairs and everything on them to the gazebo a few meters away in the garden* -villy: fixed 😎 *i smi"
-  ends: " to be careful with what you change, add and remove. Especially with desolation. But I've had a lot of practice, and I have a decent understanding of the theory"
+  starts: "I could definitely tailor some to him I have a device I made which produces them using ambient mana, you just need to put the empty crystals in, and it charges "
+  ends: "uld definitely tailor some to him I have a device I made which produces them using ambient mana, you just need to put the empty crystals in, and it charges them"
