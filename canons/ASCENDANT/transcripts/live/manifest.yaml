@@ -3,16 +3,16 @@
 schema: pathweave-live-capture-manifest/v2
 canon: ASCENDANT
 capture_root: canons/ASCENDANT/transcripts/live/captures
-next_sequence: 159
-total_captures: 122
-total_messages: 2007
+next_sequence: 160
+total_captures: 123
+total_messages: 2023
 last_capture:
-  id: CAP-ASC-20261118-000158
-  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261118-000158.md
-  sha256: 67dee33583926c7f9094523a14e620b40557f0111cfe99023e87a097bd2db011
-  message_count: 15
+  id: CAP-ASC-20261118-000159
+  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261118-000159.md
+  sha256: ed0a26285d681b4697b18d8e624f6c2f99ae965804e00c8271b053496517b014
+  message_count: 17
   overlap_with_previous: 1
 last_message:
   role: USER
-  starts: "A mixture of curiosity and an attempt to see that blush for a second time *i take a drink innocently*"
-  ends: "A mixture of curiosity and an attempt to see that blush for a second time *i take a drink innocently*"
+  starts: "*i look at Bobo's tendril, tilt my head, then move into a play bow*"
+  ends: "*i look at Bobo's tendril, tilt my head, then move into a play bow*"
