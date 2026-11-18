@@ -324,6 +324,6 @@ Like Section 2, this is **not a question Phill can answer**. It is a documented 
 *Settled 18 Nov 2026 (owner):* she is meeting Phill now to go to his facility; she does not yet know the family news; she calls Villy "Vilastromoz"; her invented level (335) and attributes are kept for now.
 
 ## Open questions — ALT-SYNC-20261118-145 (sources `TX-ASC-20261118-015`–`-024`, callbacks 260–264)
-- Will Dina's feelings grow, and how will Phill handle it, given his engagement?
+- Will Dina's feelings grow, and how will Phill (and Umbra) respond?
 - Will Tonken and Dina be told about Filo, and what does Saelira advise?
 - Does Crownbranch accept Dina?

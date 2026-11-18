@@ -1190,7 +1190,7 @@ Dina has not yet appeared on page; this section records canon relationships and 
 - **The Pantheon of Life ↔ Dina:** many in her faction hoped she would bond with Jake to tie the Pantheon to the Order of the Malefic Viper. She refused to play that role.
 
 ## Currentization — ALT-SYNC-20261118-145 (sources `TX-ASC-20261118-015`–`-024`, callbacks 260–264)
-- **Dina ↔ Phill:** new friendship; Dina's feelings are growing (owner OOC) and are **not returned or acted on on page**. Phill is engaged. Tonken is watching.
+- **Dina ↔ Phill:** new friendship; Dina's feelings are growing (owner OOC) and **nothing has been said or decided on page**. How Phill (and Umbra) respond is open. Tonken is watching.
 - **Dina ↔ Bobo:** best friends; Phill's thread model shows the friendship is largely independent of the guardian bond.
 - **Dina ↔ Saelira/Aven:** aunt and cousin, newly met.
 - **Dina ↔ Jake:** close friends, never romantic.

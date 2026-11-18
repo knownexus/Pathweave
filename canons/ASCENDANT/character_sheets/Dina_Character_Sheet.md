@@ -113,10 +113,10 @@ Canonical record: `00_VOICE_BLOCKS.md` → "VOICE: Dina". Do not restate it here
 - **With Saelira and Aven:** overwhelmed, then eager. Aven's plant talk is the fastest way to her heart. A research partner for Saelira.
 - **With gods:** respectful but no longer awestruck.
 - **In a fight:** support-first, firm barriers, patience, then one decisive plant spell. Bobo reacts on his own; speaks rarely, with a deep rumble [C 10.5.59].
-- **Do not:** make her a flirt, a damsel or a pushover; give her new System skill names; make her romantically available to Phill, who is engaged (`01`, `03`); reveal the family's private matters to her without the scene doing so; put words in Bobo's mouth beyond a rumble; use her as the sole party healer who never fights.
+- **Do not:** make her a flirt, a damsel or a pushover; give her new System skill names; reveal the family's private matters to her without the scene doing so; put words in Bobo's mouth beyond a rumble; use her as the sole party healer who never fights.
 
 ### Sources
 Primal Hunter: Book 9 Ch 72–77; Book 10 Ch 1–5, 8, 10–12, 15–17, 20–30, 35, 40–54, 57–70, 74–79; Book 11 Ch 1–3, 35, 50, 56, 58, 85; Book 12 Ch 20–21, 24–34, 36–43, 53, 64–65; Book 14 Ch 42, 53; Book 15 Ch 22–24, 29–45, 70; Book 16 Ch 5–6, 9, 12, 14–17, 19, 24, 35, 37, 44, 56–65. Story: `TX-ASC-20261117-009`, `-010`, `-015`; `TX-ASC-20261118-003`; `01_Character_Bible.md` (17 Nov); `03_Relationship_Map.md` (17 Nov).
 
 ## Story update — ALT-SYNC-20261118-145 (sources `TX-ASC-20261118-015`–`-024`, callbacks 260–264)
-- **18 Nov (`ALT-SYNC-20261118-145`):** met Phill, Saelira and Aven. Consented to Phill examining her bond with Bobo; accepted **[Crownbranch (Sacred)]** and his care journal. Learned Phill's affinities (Darkness and Desolation), his fox form and that Saelira and Aven came home. **Owner OOC: she begins to develop stronger feelings for Phill** (Phill is engaged; Tonken has noticed). Her own staff (can become a scythe) exists. Blushes dark green.
+- **18 Nov (`ALT-SYNC-20261118-145`):** met Phill, Saelira and Aven. Consented to Phill examining her bond with Bobo; accepted **[Crownbranch (Sacred)]** and his care journal. Learned Phill's affinities (Darkness and Desolation), his fox form and that Saelira and Aven came home. **Owner OOC: she begins to develop stronger feelings for Phill** (nothing is decided; Phill's response is open; Tonken has noticed). Her own staff (can become a scythe) exists. Blushes dark green.

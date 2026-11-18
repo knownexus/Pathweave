@@ -1927,7 +1927,7 @@ Sources: `TX-ASC-20261108-001`–`-006` (owner export, 551 msgs; callbacks 163�
 - **Jake Thayne:** accepted a mana-control competition after Phill taunted him; was "exceptional"; Phill's output was indistinguishable from sensor noise (Aven declared no winner). Tonken knows him.
 
 ## 18 November, Dina and the library door — ALT-SYNC-20261118-145 (sources `TX-ASC-20261118-015`–`-024`, callbacks 260–264)
-- **Dina (Dinaldria):** met Phill (through Tonken's message) and was taken to the family's suite. She gave informed consent before Phill examined her bond with Bobo, took **[Crownbranch (Sacred)]** as caretaker, and learned Phill's affinities (Darkness and Desolation), his fox form and that Saelira and Aven came home. **Owner OOC: she begins to develop stronger feelings for Phill.** She remains Jake's close friend. See her sheet; Phill is engaged to Umbra.
+- **Dina (Dinaldria):** met Phill (through Tonken's message) and was taken to the family's suite. She gave informed consent before Phill examined her bond with Bobo, took **[Crownbranch (Sacred)]** as caretaker, and learned Phill's affinities (Darkness and Desolation), his fox form and that Saelira and Aven came home. **Owner OOC: she begins to develop stronger feelings for Phill.** She remains Jake's close friend. See her sheet. Nothing is decided.
 - **Bobo:** Dina's sentient living wooden armour; rumbles, plays with Vex (Phill's fox form) and tests the furniture.
 - **Phill:**
   - Spent his **first decade after the tutorial in the Pantheon of Life** (until mid-C-grade), tending a district in Mirael Fen's area, after a C-grade dungeon where he survived three months alone and met Mira.

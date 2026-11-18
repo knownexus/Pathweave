@@ -41,7 +41,7 @@ All 1 Nov B-grade facts (Human (B) 350, Adaptive/Curious Spirit of Man, [Evoluti
 - Dina met her aunt Saelira and cousin Aven.
 - Phill gave Dina **[Crownbranch (Sacred)]**, a livingwood healer's staff, with his care journal. She accepted. A test (plant it and open her mana pathways) is proposed.
 - Phill told Dina his affinities (**Darkness and Desolation**), turned a Desolation sphere into life mana, and **moved the lunch table to the gazebo** by changing its causal location.
-- He became **Vex** (the fox) for Dina and Bobo, and **slept in her lap**. **Owner OOC: Dina begins to develop stronger feelings for him; Tonken noticed.** Phill is engaged (Dina's sheet: not romantically available).
+- He became **Vex** (the fox) for Dina and Bobo, and **slept in her lap**. **Owner OOC: Dina begins to develop stronger feelings for him; Tonken noticed.** Nothing is decided; Phill's response is open.
 - Phill asked Villy about **showing Filo to Tonken and Dina**. Villy: get their agreement to keep it confidential first, and let Saelira weigh in. **Phill will speak to Saelira after the tour.** Aven doesn't know about Filo.
 - Phill placed a **second table and chairs** in the suite's dining area and led everyone to the library.
 

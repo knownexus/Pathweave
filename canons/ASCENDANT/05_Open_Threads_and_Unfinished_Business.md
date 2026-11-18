@@ -1137,7 +1137,7 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 ## Open and closed matters — ALT-SYNC-20261118-145 (sources `TX-ASC-20261118-015`–`-024`, callbacks 260–264)
 **Open:**
 - **Filo:** Tonken and Dina may be shown after they agree to confidentiality. Phill talks to Saelira first (after the tour). Aven doesn't know.
-- **Dina's feelings:** owner OOC; Phill is engaged. Any development is the owner's call. Tonken is aware.
+- **Dina's feelings:** owner OOC; nothing is decided. Any development is the owner's call. Tonken is aware.
 - **Crownbranch:** the plant-and-open-pathways test; Dina's care.
 - **Bobo's demonstration** (a friendly challenge). **Crystals** tailored to Bobo.
 - **The library tour,** the botany labs, and Tonken's and Dina's questions.
