@@ -3,16 +3,16 @@
 schema: pathweave-live-capture-manifest/v2
 canon: ASCENDANT
 capture_root: canons/ASCENDANT/transcripts/live/captures
-next_sequence: 150
-total_captures: 113
-total_messages: 1864
+next_sequence: 164
+total_captures: 127
+total_messages: 2095
 last_capture:
-  id: CAP-ASC-20261117-000149
-  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261117-000149.md
-  sha256: 0a16920bca0eb8039103e965e1f809dbf733cdd7a73e043ca92a84b09aabb980
-  message_count: 15
+  id: CAP-ASC-20261118-000163
+  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261118-000163.md
+  sha256: 628f97dc1c35b703c5d9ae5e75677df5be6791e1c1b467fcdc608c928197813e
+  message_count: 23
   overlap_with_previous: 0
 last_message:
   role: USER
-  starts: "We absolutely can. Do you want to continue with intent on its own now"
-  ends: "We absolutely can. Do you want to continue with intent on its own now"
+  starts: "Excellent *i smile* Did everyone finish eating while I was asleep? I'm rather eager to show off my modest book collection and botany labs. -jake: no spoilers ab"
+  ends: "ollection and botany labs. -jake: no spoilers about my library -villy: what do you think about showing Filo to Tonken and Dina? , you know them better than I do"

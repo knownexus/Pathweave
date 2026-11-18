@@ -192,8 +192,24 @@ Percentage stack: base ×1.85 (10 + 30 + 10 + 5 + 30 percent). Racial skills add
 - **Combat spending is far larger.** Holding a combat domain costs about 110 to 220 Mana a second and one Minor skill 3,300 to 13,100, so upkeep matters mostly for things left on all day.
 - **Meditating triples recovery** to 64.2 a second, so upkeep that breaks even while awake is still covered.
 - **Save-state refresh overrides this.** He can restore his Mana reserve to full from his save state, repeatedly, with no limit found (`07b_Mechanics_Reference.md`, `ALT-SYNC-20261027-046`). Upkeep then only limits what he can sustain between refreshes, or matters if something blocks the refresh.
-- **Precedent:** the Odyssey Suit's sustained full-body phasing is covered by his passive regeneration (`EXP-ASC-0205`), which puts its cost at or below about 21 Mana a second on these numbers.
+- **Precedent:** the Odyssey Suit's sustained full-body phasing is covered by the suit's own recharge plus about 10 Mana a second from Phill (owner ruling, 16 Nov 2026; table below).
 - No item in the Primal Hunter reference corpus has a stated passive Mana upkeep on its wearer, so any such cost is a story invention.
+
+**Odyssey Suit power (owner ruling, 16 Nov 2026; derived values [I]).** The Emergency Reserve has the same 1,000,000 battery and recharge rate as Jake's Aegis. Full tables, supply-cut cases and assumptions: `reference/Phill_Crafting_Projects.md` → "Aegis and Odyssey Suit — power and battery".
+
+| Measure | Value |
+|---|---|
+| Emergency Reserve | 1,000,000 Mana; recharges 46.3 a second (166,667 an hour) while worn |
+| Total draw, fully phased | 56.3 a second (3,378 a minute) |
+| Covered by the suit's own recharge | 46.3 a second |
+| **Taken from Phill** | **10 a second · 600 a minute · 36,000 an hour** |
+| Share of his waking recovery | about 47% (21.4 a second), leaving 11.4 a second |
+| Reserve while fully phased | stays level |
+| If Phill supplies nothing | reserve lasts 27.8 h of continuous full phasing |
+| If the suit's own absorption is also cut | reserve lasts 4.9 h |
+| Anchor of Return (about 30%) | 300,000 Mana; 37% of his own pool; recharges in 1.8 h |
+| Whole Vale test series (6% to 10%) | 60,000 to 100,000 Mana |
+
 
 **Equipment re-levelled:** the +60,217 total is unchanged. Water-filling the effective values gives a common level of about 69,432 for Strength, Endurance, Vitality, Toughness, Wisdom and Intelligence (Wisdom and Intelligence are 1 lower by rounding); Agility, Perception and Willpower are already above it and get none.
 
