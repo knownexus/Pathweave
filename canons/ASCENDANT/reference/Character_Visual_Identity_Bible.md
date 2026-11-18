@@ -49,6 +49,8 @@ These values are identity-level visual canon where explicitly established.
 | **Novi** | **155 cm** | DERIVED-LOCKED | Younger visual version of Umbra |
 | **Art** | **164 cm** | LOCKED | Petite proportionate adult wood elf; natural silver-white short pixie |
 | **Artemis** | **164 cm** | PARTIAL / DERIVED BASE | Exactly Art's height; same appearance family; long hair |
+| **Saelira** | not set | LOCKED (height open) | Adult botanist; very dark brown long braid, olive-green eyes, freckles, teardrop pendant |
+| **Aven** | not set | LOCKED (height open) | Ten-year-old girl; chestnut single braid, bright green eyes, freckles, faint neck scales; about shoulder height to Saelira |
 
 ### Group-image scale rule
 
@@ -251,6 +253,40 @@ Therefore Blue is also **160 cm**.
 
 **Hard safeguard:** distinguish Novi through age-stage, stature, expression and clothing—not by arbitrary recolouring.
 
+## 3.10 Saelira — LOCKED (height open)
+
+**Full lock:** `Saelira_Visual_Identity_Lock.md`
+
+**Identity-critical summary:**
+- Adult woman, slender and lightly athletic; calm, wry, gently steely presence.
+- **Very dark brown** thick wavy hair in a **long loose braid** over one shoulder, with small brass/gold cuffs.
+- **Olive-green / hazel-green eyes**; light freckles; oval face with high cheekbones and strong dark brows.
+- A **teardrop gem pendant** (violet default).
+
+**Wardrobe:** variable. Plum, olive, cream and warm brown; everyday knits and cargo trousers; botanical leather apron with tool pockets.
+
+**Open:** height and apparent age (Phill to rule).
+
+---
+
+## 3.11 Aven — LOCKED (height open)
+
+**Full lock:** `Aven_Visual_Identity_Lock.md`
+
+**Identity-critical summary:**
+- Ten-year-old girl (she/her), slim and energetic; clearly a child.
+- **Chestnut-brown** wavy/curly hair in **one long braid** over a shoulder, curls at the temples.
+- **Bright green eyes**; **freckles**; open, delighted smile.
+- **Faint gold-green scale speckling** on the sides of the neck and nape (Villy's line); never on the face.
+
+**Wardrobe:** variable maker's-apprentice look (olive vest, cream linen shirt, brass buckle, boots, pencil pouch, gear-emblem notebook); rust fox-ear hoodie; fox-emblem apron.
+
+**Hard safeguards:** child proportions and ordinary child-appropriate clothing and framing only; do not make her a clone of Saelira.
+
+**Open:** height (Phill to rule).
+
+---
+
 ---
 
 # 4. Primary inheritance graph
@@ -267,6 +303,10 @@ Umbra
 Art
 └── Artemis = same general appearance family and 164 cm height, but long hair is established
              (still PARTIAL until Artemis-specific lock details are approved)
+
+Saelira
+└── Aven = Saelira's braid, freckles and green eyes + child proportions + chestnut hair
+           + Villy's faint neck-scale speckling
 ```
 
 Inheritance is **visual only** unless higher-authority canon separately establishes other relationships. Never infer memories, skills, biology, legal relationship, ownership, consent or mechanical inheritance from a visual derivation rule.
