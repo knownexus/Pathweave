@@ -652,3 +652,6 @@ The faster "off" rate is assumed for the Odyssey Suit only when it is taken off 
 ## ALT-SYNC-20261117-144 — mana tools and gifts (sources `TX-ASC-20261117-015`–`-024`, callbacks 255–259)
 - **Mana tools for Aven:** a detecting bracelet, a mana-restriction bracelet, a leech stone, a portable diagnostic device (with operating notes), and a target-profile mana sensor. See `07b`.
 - **Gifts:** a sticker ("I raised an academic") for Villy and Saelira, and a badge for Phill ("my apprentice is a menace and I couldn't be prouder").
+
+## ALT-SYNC-20261118-145 — Crownbranch (sources `TX-ASC-20261118-015`–`-024`, callbacks 260–264)
+- **[Crownbranch (Sacred)]** — a livingwood druidic staff (Verdant Conduction, Forest Unbound, Heart of the Grove), Phill's only successful livingwood item (a passion project). **Given to Dina as caretaker,** with his care journal. The wood refused other projects; Phill didn't force it. A mana-crystal diet and an ambient-mana charging device support it (`EXP-ASC-0220`).

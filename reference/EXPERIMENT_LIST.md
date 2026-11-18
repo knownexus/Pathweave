@@ -223,5 +223,9 @@
 | EXP-ASC-0215 | Single-instruction sine-wave intent test ("Wiggles") | experiment | one observation; follow-ups planned | Phill (subject), Aven (investigator) | TX-ASC-20261117-023 #0019 |
 | EXP-ASC-0216 | Phill's isolated cognitive thread, about 80 years (reported) | prior test (reported) | reported by Phill by Vex; not demonstrated | Phill, Villy (told) | TX-ASC-20261117-021 #0010 |
 | EXP-ASC-0217 | Meal tuned to each diner by reading dish-to-person relationships | demonstration | completed | Phill | TX-ASC-20261117-024 #0025 |
+| EXP-ASC-0218 | Guardian-bond thread model: Dina and Bobo | demonstration (visual model) | completed | Phill (demonstrator), Dina (subject), Bobo | TX-ASC-20261118-017 #0003 |
+| EXP-ASC-0219 | Desolation sphere converted to life mana by shifting relationships | demonstration | completed | Phill | TX-ASC-20261118-020 #0001 |
+| EXP-ASC-0220 | Test of whether [Crownbranch] likes its caretaker (proposed) | proposal | proposed; Dina accepted the test | Dina (subject), Phill (adviser) | TX-ASC-20261118-019 #0007 |
+| EXP-ASC-0221 | Causal relocation of the lunch table to the gazebo | demonstration | completed | Phill | TX-ASC-20261118-020 #0003 |
 
-217 entries.
+221 entries.

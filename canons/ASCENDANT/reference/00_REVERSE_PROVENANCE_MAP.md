@@ -138,3 +138,5 @@ Chunk references are `<number> <date>` (see the note in `00_CALLBACK_KNOWLEDGE_B
 | Tonken thanks Phill | `00`; `01`; `03`; `04`; `05`; the Villy sheet | `254 20261117` | `TX-ASC-20261117-007` (and CAP 143: `-008`) | Villy's memorial garden: Phill, Villy, Saelira, Aven, Tonken. |
 
 | Tonken meets Phill; Dina and Saelira's half-sister; Aven's plant study; the competition; avatar lessons and the isolated thread; the family's suite | `00`; `01`; `03`; `04`; `05`; `06`; `07b`; `08`; `09`; `10_World_Glossary.md`; the Phill, Villy and Jake sheets; the crafting record | `255`–`259 20261117` | `TX-ASC-20261117-015`–`-024` (and CAP 144–149: `-009`–`-014`) | Garden: Phill, Tonken, Villy, Saelira, Aven, Jake. Vex talks: Phill and Villy only. |
+
+| Lunch; Dina and Bobo; Crownbranch; Desolation to life; Vex and the nap; Filo question; the library door | `00`; `01`; `03`; `04`; `05`; `08`; `09`; `10_World_Glossary.md`; the Phill and Dina sheets; the crafting record | `260`–`264 20261118` | `TX-ASC-20261118-015`–`-024` (and CAP 150–163: `-001`–`-014`) | The suite: Phill, Tonken, Dina, Bobo, Saelira, Aven, Villy, Jake. Vex talks: Phill and Villy, Phill and Jake. |

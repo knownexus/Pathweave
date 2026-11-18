@@ -2,12 +2,12 @@
 
 **BRANCH GUARD:** ASCENDANT persistent canon only. Never use this state to update ROOT.
 
-**Current checkpoint:** ALT-CP-20261117-060 — the family's suite in Phill's facility; Phill cooks for Tonken, Saelira, Villy, Aven and Jake
-**Latest sync attempt:** `ALT-SYNC-20261117-144` — PARTIAL (owner export "Refresh status update" 22:52Z `TX-ASC-20261117-015`–`-024` and captures CAP 144–149 indexed; older coverage/provenance remain PENDING).
+**Current checkpoint:** ALT-CP-20261118-061 — the library door; Phill shows Tonken and Dina his book collection
+**Latest sync attempt:** `ALT-SYNC-20261118-145` — PARTIAL (owner export "Refresh successful" 10:47Z `TX-ASC-20261118-015`–`-024` and captures CAP 150–163 indexed; older coverage/provenance remain PENDING).
 **Last complete safe-canon sync:** `ALT-SYNC-20261022-033`  
-**Saved endpoint:** `TX-ASC-20261117-024` msg 0027, **the family's suite** in Phill's private facility (300:1). Phill is cooking lunch in the kitchen he built; Tonken, Saelira, Aven and Jake are in the sitting room. Villy has come into the kitchen to ask whether Phill's tailoring of each dish to each diner was guesswork, and Aven is shouting that he's supposed to be resting. The next turn is Phill's.
-**Scene status:** paused at the latest indexed evidence. New checkpoint `ALT-CP-20261117-060` at the endpoint.
-**Transcript source:** owner export "Refresh status update" (2026-11-17T22:52Z, 261 msgs) `TX-ASC-20261117-015`–`-024` (callbacks 255–259); its parts at about export 0004–0082, 0117–0131 and 0141–0151 are also CAP 144–149 (`TX-ASC-20261117-009`–`-014`). **Not story:** export 0001–0003 (banners). Earlier: callbacks 251–254.
+**Saved endpoint:** `TX-ASC-20261118-024` msg 0016, **the library door** from the family's suite in Phill's facility. Phill has opened it for Tonken and Dina (with Bobo), with Saelira, Aven, Villy and Jake. Dina: "Not this." Tonken: "Goodness." Saelira asks Villy whether he knew; Aven wanders ahead: "Master?" The next turn is Phill's.
+**Scene status:** paused at the latest indexed evidence. New checkpoint `ALT-CP-20261118-061` at the endpoint.
+**Transcript source:** owner export "Refresh successful" (2026-11-18T10:47Z, 193 msgs) `TX-ASC-20261118-015`–`-024` (callbacks 260–264); export 0002–0186 is also CAP 150–163 (`TX-ASC-20261118-001`–`-014`). Earlier: callbacks 255–259.
 **Import provenance:** `reference/2026-11-15_Shadow_Model_Trust_And_Fiancee_Promotion.md` is the event record for the promoted sandbox; never quote the missing replies.
 **Rotation note:** the exact state before this rotation (including the superseded CP034 endpoint section, removed here so it can't be mistaken for a resume point) is in `state_archive/00_CURRENT_STATE_THROUGH_ALT-CP-20261113-051.md` (Git blob `afdf45c02ebb7c612de0c75049bccab9f989df51`); the CP033 state is in `state_archive/00_CURRENT_STATE_THROUGH_ALT-CP-20261102-033.md`. **The only resume point is the Resume instruction below.**
 
@@ -27,24 +27,25 @@ All 1 Nov B-grade facts (Human (B) 350, Adaptive/Curious Spirit of Man, [Evoluti
 - Jake Thayne's Academy seal was removed by Phill with Jake's approval when he put on the Aegis. Jake means to re-seal his combat experience before they go back, then take it off again for his fight with Phill.
 - The Aegis AI is **Horizon** (named by Jake, 2 November). The Aegis is the suit; Horizon is the AI.
 
-## Resume instruction — ALT-SYNC-20261117-144
+## Resume instruction — ALT-SYNC-20261118-145
 
-**Location:** the family's suite (Villy, Saelira and Aven's home) in Phill's private facility (300:1), which Phill built and showed them on 11 November: family sitting room, kitchen, bedrooms, private garden with an orchard, stream, hammock and artificial sun. **Phill knows the suite and the kitchen** (owner correction). Private: real names.
+**Location:** the library of Phill's private facility (300:1), just inside the door from the family's suite. Private: real names.
 
-**Present:** Phill (in the kitchen), Villy (just arrived there), and in the sitting room Saelira, Aven, **Tonken** and Jake Thayne.
+**Present:** Phill, Tonken, **Dina** (and her armour **Bobo**), Saelira, Aven, Villy and Jake Thayne.
 
 **Elsewhere:** Umbra and Caleb (last seen in Aven's workshop); Art, Artemis and Mira in the training hall; Novi, Adam and Maja in the tea room; Valdemar on the hall mats.
 
-**Just happened (callbacks 255–259):**
-- **Tonken met Phill** and learned of Umbra. Tonken knows Jake and introduced him to his granddaughter **Dina** (a druid, daughter of Tonken and Yggdrasil's daughter). **Saelira learned she has a half-sister** and Dina is Aven's cousin.
-- Villy's warning: the rescue is politically sensitive. **Saelira and Aven decide who hears it**; Villy won't announce it or explain Phill's methods.
-- **Phill and Umbra have discussed a conventional child; no firm plans.** Phill's parenting principles are stated (no "because I said so").
-- **Aven's plant study** ("Wiggles", Tonken's plant) ran in the garden: Phill's mana bracelet and other tools, the mana-consistency competition with Jake (Phill's ten trials were indistinguishable from sensor noise), blind mana, intent and combined trials, outward intent, and a sine-wave "wiggle". Phill's Desolation barrier removed the wind. Aven's apprenticeship ladder is set (Legendary item before journeyman; Sacred or better enchantment to finish).
-- **Villy agreed to teach Phill avatars.** Phill said he has run clones for years and keeps **an isolated thread (about 80 years)**. He will explain why only somewhere private, with containment of Villy's making.
-- Phill proposed Aven could study at the Order or Academy anonymously, with Phill as a temporary instructor; Villy would explore it.
-- Phill gave Villy and Saelira a sticker and wore a badge ("my apprentice is a menace and I couldn't be prouder"). Phill asked privately and Villy and Saelira agreed to let Aven continue the experiments in their garden.
+**Just happened (callbacks 260–264):**
+- **Lunch** in the suite; Phill toasted family. He told Tonken he spent **ten years after the tutorial in the Pantheon of Life** (until mid-C-grade), near Mirael Fen's district, and met Mira in a C-grade dungeon.
+- **Dina** (about 90, dryad druid, Jake's close friend, never romantic) was fetched by Phill. He analysed her bond with Bobo only with her consent, and showed her a **thread model**: most of their friendship holds without the guardian bond.
+- Dina met her aunt Saelira and cousin Aven.
+- Phill gave Dina **[Crownbranch (Sacred)]**, a livingwood healer's staff, with his care journal. She accepted. A test (plant it and open her mana pathways) is proposed.
+- Phill told Dina his affinities (**Darkness and Desolation**), turned a Desolation sphere into life mana, and **moved the lunch table to the gazebo** by changing its causal location.
+- He became **Vex** (the fox) for Dina and Bobo, and **slept in her lap**. **Owner OOC: Dina begins to develop stronger feelings for him; Tonken noticed.** Phill is engaged (Dina's sheet: not romantically available).
+- Phill asked Villy about **showing Filo to Tonken and Dina**. Villy: get their agreement to keep it confidential first, and let Saelira weigh in. **Phill will speak to Saelira after the tour.** Aven doesn't know about Filo.
+- Phill placed a **second table and chairs** in the suite's dining area and led everyone to the library.
 
-**Knowledge:** Tonken, Saelira and Aven now know Phill's Desolation control and his Sacred and Divine crafting level. Villy knows of the isolated thread. Jake has met Tonken.
+**Knowledge:** Tonken and Dina don't yet know about Filo. Dina knows Phill's affinities, his fox form, and that Saelira and Aven came home (not how). Jake knows Phill's books. Saelira and Aven have met Mira and know the current relationships (owner).
 
 - **Carried over:**
   - The siege was won (`FIGHT-ASC-0214`). Valdemar's training is ongoing (`FIGHT-ASC-0216`).
@@ -58,4 +59,4 @@ All 1 Nov B-grade facts (Human (B) 350, Adaptive/Curious Spirit of Man, [Evoluti
   - **Phill:** a fresh B-grade. **Valdemar:** human.
   - **Jake** never says "Umby". Consent is proportionate (`07a` §25). The `07a` §17–24 anti-drift rules apply.
 
-**Exact endpoint** `TX-ASC-20261117-024` msg 0027 (narration): Aven (from the sitting room): "FATHER! YOU'RE SUPPOSED TO BE RESTING!" Villy: "I'm inspecting lunch, sweetheart!" Aven: "THAT SOUNDS LIKE WORK!" Villy looks helplessly at Phill: "I've created a monster." Then he grins: "Well. We have." The next turn is Phill's. No recap or advancement until RP resumes.
+**Exact endpoint** `TX-ASC-20261118-024` msg 0016 (narration): the library door opens on shelves stretching away in vast interconnected sections. Dina: "Oh, Phill. When you said you had a book collection, I thought you meant… Well. Not this." Jake: "He said he liked books." Tonken: "Goodness… This is a serious undertaking." Saelira to Villy: "Did you know about this?" Villy: "I've had a look around." Aven wanders ahead, staring: "Master?" The next turn is Phill's. No recap or advancement until RP resumes.

@@ -1133,3 +1133,14 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 - **Aven:** plant study follow-ups (repetitions, disagreeing instructions, vague vs specific intent, the "dance"); a research area in her garden; the anonymous-student idea; Phill's temporary-instructor idea.
 - **Seekers:** people may seek Phill about resurrection. The family decides who is told.
 - **Carried:** Phill's reply to Villy's earlier private talk (CP044), Umbra and Phill's non-plans, Kestrel testing.
+
+## Open and closed matters — ALT-SYNC-20261118-145 (sources `TX-ASC-20261118-015`–`-024`, callbacks 260–264)
+**Open:**
+- **Filo:** Tonken and Dina may be shown after they agree to confidentiality. Phill talks to Saelira first (after the tour). Aven doesn't know.
+- **Dina's feelings:** owner OOC; Phill is engaged. Any development is the owner's call. Tonken is aware.
+- **Crownbranch:** the plant-and-open-pathways test; Dina's care.
+- **Bobo's demonstration** (a friendly challenge). **Crystals** tailored to Bobo.
+- **The library tour,** the botany labs, and Tonken's and Dina's questions.
+- **Third guest residence** (a joke; not planned).
+- **Phill's books:** the cognition book (nearly done); publishing plans.
+- **Carried:** Villy's avatar lessons and the isolated-thread talk; Dina's visit to Jake.

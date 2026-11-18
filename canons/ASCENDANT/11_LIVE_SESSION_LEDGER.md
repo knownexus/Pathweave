@@ -9,11 +9,11 @@
 ## Ledger Metadata
 - Branch ID: `ASCENDANT` (legacy ID: `ALT`)
 - Parent fork: ROOT (legacy `MAIN`) at `CP-20261002-004 / SYNC-20261002-003`
-- Last checkpoint ID: `ALT-CP-20261117-060`
+- Last checkpoint ID: `ALT-CP-20261118-061`
 - Last successful **complete** safe-canon sync ID: `ALT-SYNC-20261022-033`
-- Latest sync attempt: `ALT-SYNC-20261117-144` (`PARTIAL — "Refresh status update" export and CAP 144–149 indexed; older provenance/coverage remain unresolved`)
-- Next checkpoint sequence: `061`
-- Pending/PARTIAL ASCENDANT checkpoints: `0` story deltas still awaiting promotion; earlier partial provenance remains open. **Only resume point: `ALT-CP-20261117-060` in `00_CURRENT_STATE.md`.** The sandbox gap `GAP-NONCANON-20261115-001` is partly resolved by `TX-ASC-20261116-001`–`-002`; 23 replies remain missing (`GAP-ASC-20261116-001`).
+- Latest sync attempt: `ALT-SYNC-20261118-145` (`PARTIAL — "Refresh successful" export and CAP 150–163 indexed; older provenance/coverage remain unresolved`)
+- Next checkpoint sequence: `062`
+- Pending/PARTIAL ASCENDANT checkpoints: `0` story deltas still awaiting promotion; earlier partial provenance remains open. **Only resume point: `ALT-CP-20261118-061` in `00_CURRENT_STATE.md`.** The sandbox gap `GAP-NONCANON-20261115-001` is partly resolved by `TX-ASC-20261116-001`–`-002`; 23 replies remain missing (`GAP-ASC-20261116-001`).
 - Pending named coverage-repair items tracked here: `10`
 - Pending named coverage repairs: `ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVERAGE-REPAIR-20261007-002`, `ALT-COVERAGE-REPAIR-20261011-005`, `ALT-COVERAGE-REPAIR-20261018-010`, `ALT-COVERAGE-REPAIR-20261018-011`, `ALT-COVERAGE-REPAIR-20261018-012`, `ALT-COVERAGE-REPAIR-20261019-013`, `ALT-COVERAGE-REPAIR-20261019-014`, `ALT-COVERAGE-REPAIR-20261021-015`, `ALT-COVERAGE-REPAIR-20261022-016`.
 
@@ -203,7 +203,7 @@ New checkpoint `ALT-CP-20261117-059`; next checkpoint sequence `060`.
 - [index] `EXP-ASC-0211`–`0217`. No fights.
 
 ## ALT-CP-20261117-060 — The family's suite; Phill cooks; Villy comes into the kitchen
-**Status:** MERGED by `ALT-SYNC-20261117-144`. Endpoint: `TX-ASC-20261117-024` msg 0027. **The only resume point.**
+**Status:** MERGED by `ALT-SYNC-20261117-144`. Endpoint: `TX-ASC-20261117-024` msg 0027 (historical, not a resume point).
 
 ## ALT-SYNC-20261117-144 — Export "Refresh status update" and CAP 144–149
 **Status:** PARTIAL (all safe known facts merged; older items remain). **Targets:**
@@ -214,4 +214,28 @@ New checkpoint `ALT-CP-20261117-059`; next checkpoint sequence `060`.
 - **Transcripts:** `transcripts/packages.yaml` (`TX-ASC-20261117-009`–`-024` done).
 
 New checkpoint `ALT-CP-20261117-060`; next checkpoint sequence `061`.
+**Still open:** as `ALT-SYNC-20261116-140`. Semantic-index backlog: zero.
+
+## ALT-INDEX-20261118-029 — Lunch; Dina and Bobo; Crownbranch; Desolation to life; Vex and the nap; Filo question; the library door
+**Status:** MERGED by `ALT-SYNC-20261118-145`.
+**Sources:** `TX-ASC-20261118-015`–`-024` (193 msgs; callbacks 260–264); captures CAP 150–163 (`TX-ASC-20261118-001`–`-014`).
+**Overlap:** export 0002–0186 = CAP 150–163 (not separately indexed). New: 0187–0193 plus gaps.
+- [relationship] Dina meets Phill, Saelira and Aven; owner OOC: Dina begins to develop stronger feelings for Phill (Tonken notices); Phill is engaged.
+- [item] [Crownbranch (Sacred)] given to Dina as caretaker (journal; the plant-and-open-pathways test proposed).
+- [mechanics] Phill's affinities revealed to Dina; Desolation sphere converted to life mana; causal relocation of the table; guardian-bond thread model.
+- [knowledge] Tonken and Dina don't know Filo; Villy's conditions; Aven doesn't know.
+- [rulings] Saelira and Aven have met Mira (owner re-ground); Jake knows Phill's books; Minaga isn't a Primordial (owner OOC).
+- [index] `EXP-ASC-0218`–`0221`. No fights.
+
+## ALT-CP-20261118-061 — The library door; Phill shows Tonken and Dina his book collection
+**Status:** MERGED by `ALT-SYNC-20261118-145`. Endpoint: `TX-ASC-20261118-024` msg 0016. **The only resume point.**
+
+## ALT-SYNC-20261118-145 — Export "Refresh successful" and CAP 150–163
+**Status:** PARTIAL (all safe known facts merged; older items remain). **Targets:**
+- **Canon:** `00`, `01`, `03`, `04`, `05`, `08`, `09`, `10_World_Glossary.md`.
+- **Character files:** the Phill and Dina sheets; the crafting record.
+- **Callbacks** `260`–`264`; `12_TRANSCRIPT_INDEX.md`; repo `reference/EXPERIMENT_INDEX.md` (`0218`–`0221`) and its list.
+- **Transcripts:** `transcripts/packages.yaml` (`TX-ASC-20261118-001`–`-024` done).
+
+New checkpoint `ALT-CP-20261118-061`; next checkpoint sequence `062`.
 **Still open:** as `ALT-SYNC-20261116-140`. Semantic-index backlog: zero.

@@ -2052,3 +2052,39 @@ Location: The family's suite in Phill's facility, kitchen
 Question: Can relationship connections between food and diner guide what he cooks so everyone's tastes are met?
 Result: Phill examines the relationship between each dish and each diner and adjusts seasoning, texture and method so each person gets something suited to them; Villy suspects it was not guesswork.
 Tags: #cooking #relationships #connections #phill
+
+## EXP-ASC-0218 — Guardian-bond thread model: Dina and Bobo
+Start: TX-ASC-20261118-017 canons/ASCENDANT/transcripts/sessions/2026-11-18/TX-ASC-20261118-017/shard-001_messages-0001-0016.md msg 0003 — "*i look closer at their connections and analyse the"
+End:   TX-ASC-20261118-017 canons/ASCENDANT/transcripts/sessions/2026-11-18/TX-ASC-20261118-017/shard-001_messages-0001-0016.md msg 0006 — "Dina studies the second arrangement of threads with the"
+Kind: demonstration (visual model) · Status: completed · Who: Phill (demonstrator), Dina (subject), Bobo · Watching: nobody else (Phill, Dina and Bobo alone)
+Location: Dina's rendezvous point (not named on page)
+Question: How much of a guardian bond is the bond, and how much is personal friendship?
+Result: Phill builds a thick golden guardian bond in mana, then braids thin personal threads (shared moments, free choices) around it. With the bond removed under tension, most of the braids hold: the friendship is largely independent of the bond, closer to his bond with Jake than to his bond with his swords. His swords model shows most threads wrapped around the 'being my swords' core and fraying when that changes.
+Tags: #connections #bonds #guardian #dina #bobo #phill
+
+## EXP-ASC-0219 — Desolation sphere converted to life mana by shifting relationships
+Start: TX-ASC-20261118-020 canons/ASCENDANT/transcripts/sessions/2026-11-18/TX-ASC-20261118-020/shard-001_messages-0001-0017.md msg 0001 — "Is there a less literal desolation that I'm not aware"
+End:   TX-ASC-20261118-020 canons/ASCENDANT/transcripts/sessions/2026-11-18/TX-ASC-20261118-020/shard-001_messages-0001-0017.md msg 0006 — "The transformation is immediate."
+Kind: demonstration · Status: completed · Who: Phill · Watching: Dina, Bobo, Tonken, Saelira, Aven, Villy, Jake
+Location: The family's suite, lunch table
+Question: Can Phill change a mana's affinity by changing its relationships, and what stays the same?
+Result: Phill forms a sphere of pure Desolation (Dina and Bobo react defensively), then shifts the connections and relationships to make it pure life mana. His account: its causal history is unchanged but it has a new state; nature and affinity change while frequency, density and quality do not. Desolation is the opposite of creation, not intrinsically bad.
+Tags: #desolation #affinity #connections #life-mana #phill #dina
+
+## EXP-ASC-0220 — Test of whether [Crownbranch] likes its caretaker (proposed)
+Start: TX-ASC-20261118-019 canons/ASCENDANT/transcripts/sessions/2026-11-18/TX-ASC-20261118-019/shard-001_messages-0001-0014.md msg 0007 — "*i take out a journal and slide it over to Dina on the"
+End:   TX-ASC-20261118-019 canons/ASCENDANT/transcripts/sessions/2026-11-18/TX-ASC-20261118-019/shard-001_messages-0001-0014.md msg 0008 — "Dina looks down at the journal you've slid across the"
+Kind: proposal · Status: proposed; Dina accepted the test · Who: Dina (subject), Phill (adviser)
+Location: The family's suite (to be done in soil)
+Question: If Dina plants Crownbranch and opens her mana pathways to it, does it draw from her to feed the plants?
+Result: Phill proposes the test and gives Dina his care journal. Dina accepts. A staff that draws from the wielder to nourish the plants is read as liking them. Tonken: a good handover.
+Tags: #crownbranch #livingwood #dina #proposal #phill
+
+## EXP-ASC-0221 — Causal relocation of the lunch table to the gazebo
+Start: TX-ASC-20261118-020 canons/ASCENDANT/transcripts/sessions/2026-11-18/TX-ASC-20261118-020/shard-001_messages-0001-0017.md msg 0003 — "*i wave my hand and change the causal location of the"
+End:   TX-ASC-20261118-020 canons/ASCENDANT/transcripts/sessions/2026-11-18/TX-ASC-20261118-020/shard-001_messages-0001-0017.md msg 0007 — "The table, chairs, plates and food are simply somewhere"
+Kind: demonstration · Status: completed · Who: Phill · Watching: Dina, Tonken, Saelira, Aven, Villy, Jake
+Location: The family's suite and its garden gazebo
+Question: Can Phill change the causal location of a laid table and its meal without disturbing anything?
+Result: The table, chairs, plates and food are simply somewhere else, arranged exactly as before. A potato eaten afterward is 'completely stable'. Phill and Villy treat it as a casual fix.
+Tags: #causality #relocation #phill #dina
