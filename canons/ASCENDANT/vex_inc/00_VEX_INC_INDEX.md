@@ -23,6 +23,7 @@ For Vex Inc-specific exact wording, the supplied clean transcript covering turns
 - `07_DIVISIONS_BRAND_AND_IP.md` — Vex Publishing, Vex-Chat, Tiny Vex branding/IP framework and division rules.
 - `08_OPEN_CORPORATE_ITEMS.md` — unresolved corporate work that must not be silently treated as completed.
 - `09_SOURCE_MAP.md` — source boundaries and evidentiary notes for this dossier.
+- [ASCENDANT Economic Reference Index](../economy/00_ECONOMY_INDEX.md) — OOC price/salary/market reference and **VXC-001 owner-approved design only**. VXC has not been formally adopted by Vex Inc; no historical contract is redenominated.
 
 ## Current snapshot
 
