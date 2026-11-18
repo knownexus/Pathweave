@@ -3,16 +3,16 @@
 schema: pathweave-live-capture-manifest/v2
 canon: ASCENDANT
 capture_root: canons/ASCENDANT/transcripts/live/captures
-next_sequence: 166
-total_captures: 129
-total_messages: 2133
+next_sequence: 167
+total_captures: 130
+total_messages: 2149
 last_capture:
-  id: CAP-ASC-20261118-000165
-  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261118-000165.md
-  sha256: ad3be75225946107d60475eee9333aec98a9e9f4128b01e69c7dab9bc2bb666a
-  message_count: 21
-  overlap_with_previous: 1
+  id: CAP-ASC-20261118-000166
+  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261118-000166.md
+  sha256: 8cdf2273ccf627b5950667f954b861be8613efcc2afeaf2a7f32d56680ebe89b
+  message_count: 16
+  overlap_with_previous: 0
 last_message:
   role: USER
-  starts: "*i consider Aven's suggestion* In theory, what you're suggesting makes sense, if every dependency was a clear line *i create a small call of mana and make threa"
-  ends: "cts to, and in one direction it leads back to the other node tree* actually depends on a child of the other tree. But I wouldn't know that unless I checked both"
+  starts: "Their causal history, giving more detail than that would turn this into a rather long lecture"
+  ends: "Their causal history, giving more detail than that would turn this into a rather long lecture"
