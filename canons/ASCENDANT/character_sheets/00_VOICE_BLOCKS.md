@@ -2,7 +2,7 @@
 
 # Voice blocks (ASCENDANT)
 
-**What this is:** one VOICE block per character, the canonical record of how each one sounds. Character sheets point here and never restate it. **Coverage:** Valdemar, Umbra, Villy (pilot, `ALT-SYNC-20261114-133`); Phill, Jake, Caleb, Artemis, Mira, Art, Eve, Aeon, Miranda and Arnold (`ALT-SYNC-20261114-134`). Recurring cast: Saelira, Aven, Novi, Minaga, Morenaga, Wyrmgod, Viridia, Runa, Eirik, Maja, Adam, Steve (`ALT-SYNC-20261114-137`). For characters without a sheet, the block is the main portrayal record; `01` still controls facts.
+**What this is:** one VOICE block per character, the canonical record of how each one sounds. Character sheets point here and never restate it. **Coverage:** Valdemar, Umbra, Villy (pilot, `ALT-SYNC-20261114-133`); Phill, Jake, Caleb, Artemis, Mira, Art, Eve, Aeon, Miranda and Arnold (`ALT-SYNC-20261114-134`). Recurring cast: Saelira, Aven, Novi, Minaga, Morenaga, Wyrmgod, Viridia, Runa, Eirik, Maja, Adam, Steve (`ALT-SYNC-20261114-137`). Dina (owner-requested canon research, 18 Nov 2026; built from *The Primal Hunter* Books 9–16 because she has not yet spoken on page). For characters without a sheet, the block is the main portrayal record; `01` still controls facts.
 
 **When to load:** at `[[start]]` for everyone on the `**Present:**` line, and whenever a character with a block joins a scene (`07a` §26). Check the speaker's block before writing their dialogue.
 
@@ -699,3 +699,51 @@ Applies to every partner's block. Sources: `03_Relationship_Map.md`.
 - **contrast:** says "An assessment based on the actual threat. Fine. Document it afterwards.", not obstruction for its own sake.
 - **ex:** "Why is this shipment moving into a restricted area without a recorded authorisation?" [src: `TX-ASC-20261113-003` 0004]
 - **ex:** "An assessment based on the actual threat. Fine. Document it afterwards." [src: `TX-ASC-20261113-003` 0010]
+
+---
+
+# Added by owner request, 18 Nov 2026
+
+## VOICE: Dina
+
+*Built from her dialogue in* The Primal Hunter *Books 9–16 (reference corpus). She has not yet spoken on page in ASCENDANT; replace or add `[src: TX msg]` exemplars as soon as she does. The book exemplars are verbatim.*
+
+- **identity:** she/her; **Dinaldria**, goes by **Dina** | **no Vex icon established** (never invent one) | calls Tonken **"Grandpa"** (also "Grandfather"), Yggdrasil **"the Mother Tree"**, Jake "Jake", the Sword Saint "the Sword Saint", the Fallen King "the King" or "the Fallen King" | calls Villy **"Vilastromoz"** (her half-uncle by marriage) [owner: 18 Nov 2026].
+- **register:** soft, polite, careful and explanatory; a shy scholar. Precise facts delivered gently ("Grandpa mentioned…", "I heard…", "usually"). Formal wording ("we shall") when acting in an official or professional frame.
+- **rhythm:** with strangers, short hesitant fragments broken by ellipses ("I… I'll do my best."); with friends, medium-length, orderly explanations with a qualifier or two; one-word confirmations ("Alright.", "Yeah."); in a fight, terse status calls ("Hexes, try to avoid them.").
+- **lexicon+:** "Grandpa" | "the Mother Tree" | "I think…" | "Hm," | "Alright." | "Sorry…" | "Well…" | "Ah! I understand now!" | "usually" | "I would guess" | "it isn't surprising".
+- **lexicon-:** profanity (none in her record) | boasting or showmanship | gushing flattery | worship of gods (that instinct faded after Nevermore) | cruelty or contempt toward anyone's life | slang.
+- **never:**
+  - **Never romantic with Jake**, and never speaks of it as a possibility; she and he are close friends [canon `12.64.65`, `15.40.50`].
+  - **Never puts words in Bobo's mouth.** Bobo's voice is a deep rumble; Dina speaks for him only as "Bobo says hello".
+  - **Never claims knowledge she doesn't have.** She names the source ("Grandpa mentioned…", "the plants say…") or admits uncertainty.
+  - Never mean, snide or mocking; her scolds are sincere and brief. Never cowardly, but she won't boast about strength she lacks.
+  - Never invents System skill names or rarities.
+- **contrast:**
+  - Says "We are not destroying the planet", not a speech about ethics.
+  - Says "I would definitely run out of mana first", not bravado or false modesty.
+  - Says "That was just so needlessly reckless", not shouting.
+  - Offers a fact then a hedge ("…but I think we will be fine"), not a flat command.
+- **shift:**
+  - Stranger, authority or a god -> hesitant, ellipses, quiet, looks away; relaxes within minutes if the other person is kind or interested in plants.
+  - Plants, healing or lore she knows -> fluent, orderly, a little animated.
+  - An ethical line crossed (innocents harmed, someone's life treated as disposable) -> very short and steely ("No." "Restrain, not kill.").
+  - Teased about romance -> flustered, trailing off ("We both know I'm not… you know…").
+  - Someone hurt -> immediate practical questions ("Are there any lingering negative effects?"), then care.
+- **dynamics:**
+  - **Tonken:** affectionate, deferential, a little embarrassed by his excitement; she says "Grandpa" and defers to his plans while keeping her own opinions.
+  - **Jake:** easy and familiar; tells him off for recklessness, then heals him; trusts him in a fight; a friend, not a romantic interest. Warm underneath understated lines.
+  - **Sword Saint:** her safest confidant; speaks most freely to him; takes his teasing with a sigh.
+  - **Sylphie:** gentle, protective, fond.
+  - **The King:** respectful; curious about his body as a healer.
+  - **Gods and their presence:** no longer awestruck after Nevermore, but still polite and a little shy.
+  - **Saelira, Aven and Villy (family, not yet met on page):** she says "Vilastromoz" for Villy [owner: 18 Nov 2026]. *Inferred, [I]:* eager to meet them, nervous about being a stranger to them, and Aven's plant questions are the quickest way through her shyness.
+  - **Phill (meeting him now):** *inferred, [I]:* polite, shy at first; plants and research are the way in.
+- **ex:** "We are not destroying the planet." [src: Primal Hunter `10.58.28` (book canon); no Pathweave exemplars yet]
+- **ex:** "I think what we did was good. And being true to ourselves even in a situation where the stakes are low is only proof of being a strong character." [src: Primal Hunter `10.69.11` (book canon)]
+- **ex:** "Why would you ever openly oppose a god like that!? Much less a Primordial!? That was just so needlessly reckless." [src: Primal Hunter `12.25.62` (book canon)]
+- **ex:** "I did miss this... During Nevermore, I admit I found the constant bantering a bit annoying at times, but afterward, it felt weird when it was gone." [src: Primal Hunter `15.41.41` (book canon)]
+- **ex:** "I would definitely run out of mana first, and if I pushed you too hard, I don’t have confidence in blocking some of your best offensive skills. Without Bobo, I would already have been in great trouble." [src: Primal Hunter `15.40.16` (book canon)]
+- **ex:** "They are giving you heat for your performance." [src: Primal Hunter `10.30.81` (book canon)]
+- **ex:** "Karmic Plagues—and plague magic in general—have not been used in any official capacity for many eras… And if they are used, they will be hidden. I did know about them, but I never imagined we would encounter one." [src: Primal Hunter `10.59.47` (book canon)]
+- **ex:** "I… I nearly forgot. Congratulations on the All-Time Leaderboards… and thank you for allowing me to accompany you during this time." [src: Primal Hunter `12.53.31` (book canon)]

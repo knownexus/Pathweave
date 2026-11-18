@@ -88,7 +88,7 @@ The owner of a skill chooses how much to put in; more units in means a stronger 
 | Uncontrolled overdrive of Stamina circulation | about 1 EU per minute, plus Health damage [C 2.28.58–59] |
 | Holding a combat domain or aura | 1 to 2 MU per minute [I, on C 15.59.34] |
 | Health-fuelled boosts (Arcane Awakening) | Health every second, rising the longer it runs, then weakness [C 5.66.14, 15.62.3] |
-| Equipment upkeep | none in canon; if a story item has upkeep, subtract it from regeneration [I] |
+| Equipment upkeep | none in canon; a story item may have its own battery (section 10) or, if it draws on the wearer, its upkeep is subtracted from regeneration [I] |
 
 ## 5. Potions and other recovery [C unless marked]
 
@@ -193,3 +193,19 @@ Example: Mira looses a Major arrow at 15 MU and 20 EU. That costs 55,200 Mana (1
 - **Health speed:** the 0.75 power and 0.5 coefficient are fitted together. A power of 0.85 with a coefficient of 0.25 keeps the E-grade results and makes C-grade natural healing about 40% faster.
 - **Fight length:** 5 EU per hour lets a balanced build fight without skills for most of a day; skills, Limit Break and wounds are what end fights sooner. Raise it for shorter fights.
 - **Still needing a ruling:** which meditation skill each character has (only Jake's and Mira's are listed; everyone else is assumed to have Meditate); how Phill's own skills change his values; whether any story equipment has upkeep.
+
+## 10. Equipment batteries (owner rulings, 16 Nov 2026) [I]
+
+Some story equipment has its own Mana battery instead of drawing on the wearer.
+
+- **Passive recharge while in use** = the battery's off rate ÷ 3 (awake versus meditating).
+- **Recharge while off** = capacity ÷ the stated off time.
+- **Draw at full power** = capacity ÷ the stated on time, plus the passive recharge, so the battery lasts exactly that long.
+- **Runtime at a share of full power** = capacity ÷ (draw − passive recharge). Below (passive recharge ÷ full draw) the battery never runs down.
+
+| Item | Battery | Full-power draw | On / off time | Where recorded |
+|---|---:|---:|---|---|
+| Aegis of the Unseen Horizon (Jake) | 1,000,000 | 185.2 a second | 2 h / 2 h | `Jake_Thayne_System_Profile.md` |
+| Odyssey Suit (Phill) | 1,000,000 | 56.3 a second fully phased, 10 of it from Phill | indefinite while Phill supplies 10 a second | `02_Phill_Stat_Sheet.md` §1.2 |
+
+Full tables: `../../reference/Phill_Crafting_Projects.md` → "Aegis and Odyssey Suit — power and battery".

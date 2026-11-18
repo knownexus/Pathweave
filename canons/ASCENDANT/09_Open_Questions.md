@@ -315,3 +315,10 @@ Like Section 2, this is **not a question Phill can answer**. It is a documented 
 - Can Phill and Eve have a child, and would Yggdrasil advise?
 - Will Aven's plant effects repeat? Is it the plant's mechanism or Phill's intent?
 - How will Dina's visit go, and what will Saelira learn about her sister?
+
+## Open questions — Dina canon research (owner request, 18 Nov 2026)
+- Her Vex icon (none established; do not invent), and whether she gets a Vex account.
+- Does Dina have a meditation skill or any named skills Phill wants to define? The books name none.
+- Visual details still unset: face shape, height, build, and which outfit is the default portrait (official art shows a leaf skirt and sash; canon also gives a robe and bark armour). Eyes are brown (set).
+- How and where does Phill tell her about Saelira and Aven?
+*Settled 18 Nov 2026 (owner):* she is meeting Phill now to go to his facility; she does not yet know the family news; she calls Villy "Vilastromoz"; her invented level (335) and attributes are kept for now.

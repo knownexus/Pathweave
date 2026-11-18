@@ -82,7 +82,7 @@
 - Phill has never used attribute-granting equipment; the seven stored set frameworks were **purchased**, not made (§1.9).
 
 ### Made for others
-- **[Aegis of the Unseen Horizon]** — Transcendent, Path-Bound, bound to Jake Thayne (1 Nov). Nano-armour that deploys from a cube or any chosen standby shape (Jake chose a glove); fits any humanoid of reasonable size. Features: adaptive armour; morphic standby form; Hunter's Shroud (invisibility for the suit or suit and wearer); a **true AI** (not a thread) speaking in Phill's voice with his humour, named **Horizon** by Jake on 2 November ("Aegis is the suit. Horizon is you."); powered flight; repulsors; energy katars; energy bow; **+50% reaction speed, speed and strength** while fully deployed, bypassing System equipment limits (about 2 hours on, 2 hours off); adaptive synchronisation that never overrides the bearer; **Jake-Protocol-Omega** (360-degree analysis pulse calibrated to Jake's Bloodline); **restriction level 0** (authorisation Thayne18496Alpha) adds [Precognative Analysis] to the feed; pre-System Earth music archive. Made with Phill's Transcendent skill; built since he met Jake, finished "last week". Earned Phill [Armourer of the Unbound Path] (+500 all, +30% all) and the Originator effect [The Craft Does Not Own the Bearer]. Source: `TX-ASC-20261101-003`.
+- **[Aegis of the Unseen Horizon]** — Transcendent, Path-Bound, bound to Jake Thayne (1 Nov). Nano-armour that deploys from a cube or any chosen standby shape (Jake chose a glove); fits any humanoid of reasonable size. Features: adaptive armour; morphic standby form; Hunter's Shroud (invisibility for the suit or suit and wearer); a **true AI** (not a thread) speaking in Phill's voice with his humour, named **Horizon** by Jake on 2 November ("Aegis is the suit. Horizon is you."); powered flight; repulsors; energy katars; energy bow; **+50% reaction speed, speed and strength** while fully deployed, bypassing System equipment limits (about 2 hours on, 2 hours off); adaptive synchronisation that never overrides the bearer; **Jake-Protocol-Omega** (360-degree analysis pulse calibrated to Jake's Bloodline); **restriction level 0** (authorisation Thayne18496Alpha) adds [Precognative Analysis] to the feed; pre-System Earth music archive. Made with Phill's Transcendent skill; built since he met Jake, finished "last week". Earned Phill [Armourer of the Unbound Path] (+500 all, +30% all) and the Originator effect [The Craft Does Not Own the Bearer]. **Power:** own 1,000,000-Mana battery; about 2 hours on at full power, 2 hours off to recharge (owner ruling, 16 Nov 2026; tables in "Aegis and Odyssey Suit — power and battery" below). Source: `TX-ASC-20261101-003`.
 - **[Hubris]** — **Sacred** bow, soulbound to Jake Thayne. Project name "Project Nibble Bones"; built from Villy's and Billy's stolen fangs with both provenances preserved. Reconciles to Jake's current morphology; manifests unprompted to pulse at compliments. Exact fang count is an open question. Source: `10_World_Glossary.md`; `07b`.
 - **[Hat of the Silly Silly Snake]** — **Mythical, Nascent-Path** equipment for Villy. Holds one sealed, single-use, bearer-sovereign charge of Phill's [Desolation of Connection] (no predetermined target) and a boopable embroidered snake; Villy holds full sovereignty over its development. Crafting it took the Profession 327 → 330. The sealed charge is an open thread. Source: glossary; `05_Open_Threads…` (b) item 1.
 - **[Vest of the Verdant Companion]** — **Mythical** companion equipment for Sylphie, designed before meeting her; voluntarily soulbound; large attribute bonuses (exact numbers not established) and **Windborne Continuity**, so its bonuses persist through her wind-elemental transformation. Source: glossary.
@@ -488,7 +488,7 @@ As a final contingency, it may try to return its wearer to a previously establis
 - **Selective Phasing:** precisely controls which physical and magical interactions affect the wearer. Supports partial and full-body intangibility, selective tangibility of limbs and equipment, and continuous intent-driven operation. This was the original prototype's defining ability, refined to Divine quality.
 - **Remembered Form:** keeps a wearer-approved, refreshable physical-state reference. It can negate injuries by restoring the affected bodily structures towards their validated state, without rewinding memories or unrelated changes. Severe damage costs substantially more stored energy. It **cannot reverse established death or restore Truesoul damage**.
 - **Stasis of Harm:** temporarily halts or substantially slows physiological damage, bleeding, toxins and organ failure. It repairs nothing; its purpose is to buy time when restoration is unavailable or not enough.
-- **Emergency Reserve:** a protected, rechargeable energy reserve separate from the wearer's mana pool. It powers the suit when the wearer is exhausted, incapacitated or otherwise unable to. Its capacity is finite, and the wearer can set aside portions for specific emergency functions.
+- **Emergency Reserve:** a protected, rechargeable energy reserve separate from the wearer's mana pool. It powers the suit when the wearer is exhausted, incapacitated or otherwise unable to. Its capacity is finite, and the wearer can set aside portions for specific emergency functions. **Capacity 1,000,000 Mana, recharging like the Aegis battery** (owner ruling, 16 Nov 2026; see "Aegis and Odyssey Suit — power and battery").
 - **Bound Contingency:** lets the wearer configure conditional responses: triggers, priorities, resource limits and authorised actions. It works while the wearer is unconscious or otherwise incapacitated, but **cannot invent new permissions or override the wearer's established boundaries**.
 - **Anchor of Return (last resort):** keeps a persistent connection to one or more explicitly designated safe destinations. When the wearer or an authorised contingency activates it, the suit tries to move the wearer and their worn equipment to a valid anchor. The connection must stay legitimate and traversable (a destination that no longer exists or can't be reached can't be used). Magical interference **not backed by Authority**, including ordinary magical spatial isolation or anchor-blocking, is resisted or ignored. Only **Authority-backed** interference, such as spatial isolation imposed with superior Authority, can prevent the transfer. It cannot retrieve a wearer from established death. **It costs a substantial portion of the Emergency Reserve** (**about 30%**, `ALT-SYNC-20261105-094`), which keeps it a true last resort rather than a free teleport.
 
@@ -518,7 +518,76 @@ The wearer configures this sequence in advance; the suit does not decide what is
 Phill offered the Court **identical Odyssey Suits** (with Court customisations) **at material cost**, saying Divine rates would be unaffordable in bulk even for the Court, with **maintenance as an ongoing Vex service** if wanted. He designed it for Umbra's people (DM: "the client was you my love"). Production: **one suit every 3 days** working alone with materials up front (about ten a month). The process is fully documented: a Vale-level craftsman could make the base suit, but the Divine enchantments and programming need Phill. A **time-dilated workshop** from the Court or from his patron would raise effective output. Vale wants to try making the base. **Status: proposed; nothing agreed or commissioned.**
 
 ### Knowledge boundary
-Only **Phill** knows every capability in full. **Vi (Umbra)** and **Vale** watched the full test series and saw the **"ODYSSEY SUIT"** diagnostic panel. **Charlie** has the head-shot video. At the tea, **Varun, Seris, Teren, Lysa, Daren, Eli and Charlie** heard about the injuries survived and that the suit is **Divine**; the proposal was discussed openly. Those who saw the prototype or its point-of-contact phasing (Umbra, Caleb, Mira, Art, Eve, Artemis) know about the phasing, not the Divine suit. Not yet established: the anchor destinations, the Emergency Reserve's capacity, and which contingencies Phill has configured.
+Only **Phill** knows every capability in full. **Vi (Umbra)** and **Vale** watched the full test series and saw the **"ODYSSEY SUIT"** diagnostic panel. **Charlie** has the head-shot video. At the tea, **Varun, Seris, Teren, Lysa, Daren, Eli and Charlie** heard about the injuries survived and that the suit is **Divine**; the proposal was discussed openly. Those who saw the prototype or its point-of-contact phasing (Umbra, Caleb, Mira, Art, Eve, Artemis) know about the phasing, not the Divine suit. Not yet established: the anchor destinations and which contingencies Phill has configured.
+
+## Aegis and Odyssey Suit — power and battery (owner ruling, 16 Nov 2026)
+
+Owner rulings: the **Aegis has its own Mana battery of 1,000,000** and recharges passively. When turned off it charges as though meditating, which is the 2-hour "off" figure. The suit runs out of charge eventually if not supplemented; the "2 hours on" is how long it lasts at full power. The **Odyssey Suit's Emergency Reserve has the same battery and recharge rate**, and the field report's "passive regen covered it" counted both the suit's own passive absorption and Phill's regeneration, with the suit taking **about 10 Mana a second from Phill** after its own recharge when fully phased. Everything else below is derived from those rulings with the house system in `character_sheets/system_profiles/00_RESOURCE_SYSTEM_HOUSE_RULE.md` [I].
+
+**Assumption to flag:** the passive recharge while on is taken as **one third of the off rate** (awake versus meditating, as in the house system). If the passive rate should differ, the Aegis full-power draw and the Odyssey figures change with it.
+
+### Aegis of the Unseen Horizon — battery
+
+| Measure | Per second | Per minute | Per hour | Basis |
+|---|---:|---:|---:|---|
+| Battery capacity | 1,000,000 Mana | | | ruling |
+| Recharge while off (like meditating) | 138.9 | 8,333 | 500,000 | ruling: empty to full in 2 h |
+| Passive recharge while on | 46.3 | 2,778 | 166,667 | derived: one third of the off rate |
+| **Draw at full power** | **185.2** | **11,111** | **666,667** | derived: lasts 2 h with passive recharge |
+| Net drain at full power | 138.9 | 8,333 | 500,000 | full-power draw minus passive recharge |
+
+| Timing | Value |
+|---|---|
+| On, at full power | about 2 hours |
+| Off, empty to full | about 2 hours |
+| Break-even | **25% of full power** (46.3 Mana a second); below this the suit never runs down |
+
+**Runtime at partial power** (passive recharge counted):
+
+| Share of full power | Draw per second | Draw per minute | Runtime |
+|---|---:|---:|---|
+| 100% | 185.2 | 11,111 | 2.0 h |
+| 75% | 138.9 | 8,333 | 3.0 h |
+| 60% | 111.1 | 6,667 | 4.3 h |
+| 50% | 92.6 | 5,556 | 6.0 h |
+| 40% | 74.1 | 4,444 | 10.0 h |
+| 30% | 55.6 | 3,333 | 30.0 h |
+| 25% | 46.3 | 2,778 | **indefinite** |
+
+**Scale against Jake:** the battery is 1.43 times his maximum Mana (699,718). Full power is about 11 times his awake Mana recovery (17.0 a second) and equals about 2.5 of his Mana units a minute (1 unit = 4,478), which is why the suit needs its own battery. A 2-hours-on, 2-hours-off cycle balances exactly. The function-by-function split of the full-power draw is not set.
+
+### Odyssey Suit — Emergency Reserve and sustained phasing
+
+| Measure | Per second | Per minute | Per hour | Basis |
+|---|---:|---:|---:|---|
+| Emergency Reserve capacity | 1,000,000 Mana | | | ruling: same as the Aegis |
+| Passive recharge | 46.3 | 2,778 | 166,667 | ruling: same rate as the Aegis, in use |
+| **Total draw, fully phased** | **56.3** | **3,378** | **202,667** | the suit's own recharge plus 10 a second from Phill |
+| Covered by the suit's own recharge | 46.3 | 2,778 | 166,667 | |
+| **Taken from Phill** | **10** | **600** | **36,000** | ruling: about 10 a second |
+| Net change in the reserve | 0 | 0 | 0 | stays level while fully phased |
+
+**What it costs Phill:** 10 a second is about **47% of his waking Mana recovery** (21.4 a second), leaving 11.4 a second, so his pool still refills while awake. Against his meditating recovery (64.2 a second) it is 16%. That lands on the "real cost" row of the passive-upkeep table in `02_Phill_Stat_Sheet.md` §1.2, and only while fully phased; partial phasing and idle wear cost much less.
+
+**If supply is cut** (continuous full phasing, 1,000,000 reserve):
+
+| Situation | Net loss from the reserve | Lasts |
+|---|---:|---|
+| Phill supplies his 10 a second | 0 | indefinitely |
+| Phill supplies nothing | 10 a second | 27.8 hours |
+| Suit's own absorption also cut (mana-barren or suppressed area) | 56.3 a second | 4.9 hours |
+
+**Reserve costs** (percentages from the Vale testing, `ALT-SYNC-20261105-094`, applied to 1,000,000):
+
+| Item | Share | Mana | Phill's Mana units (1 = 6,548) | Time to recharge |
+|---|---:|---:|---:|---|
+| Whole test series, with ambient mana | 6% | 60,000 | 9.2 | 0.4 h passive |
+| Whole test series, without ambient mana | 10% | 100,000 | 15.3 | 0.6 h passive |
+| Overdraw that needs proper maintenance | over 5% | 50,000 | 7.6 | |
+| **Anchor of Return** | **about 30%** | **300,000** | **45.8** (37% of Phill's own pool) | 1.8 h passive; 36 min at the off rate |
+| Empty to full | 100% | 1,000,000 | | 6.0 h passive; 2 h at the off rate |
+
+The faster "off" rate is assumed for the Odyssey Suit only when it is taken off or dormant; Phill wears it daily, so it normally recharges at the passive rate. That assumption is not ruled.
 
 ## Afternoon of ALT-SYNC-20261106-096
 - **Phill's demonstration ward** (owner spec "Adaptive Causal Tessellation Ward"): placed anchor objects and a programming/control crystal; separate sensing, decision and enforcement; out-of-band authorisation; **quorum of 2 independent seals**; one-way channels with fault breakers; tessellated cells; five containment states (SECURE / DEGRADED_SECURE / CONTAINMENT_UNVERIFIED / CONTAINMENT_COMPROMISED / STRUCTURAL_COLLAPSE). Demonstrated and tested by Villy in the Order; components collected; designs remain Phill's proprietary IP. Done (demonstrated).

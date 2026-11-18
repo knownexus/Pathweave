@@ -861,6 +861,30 @@ Wind manipulation, hawk-form flight, "ridiculously powerful" per her own registr
 
 ---
 
+## Dina (Dinaldria)
+
+*Owner-requested canon research, 18 Nov 2026, from* The Primal Hunter *Books 9–16 plus the ASCENDANT story through `TX-ASC-20261118-003`. Dedicated sheets: `character_sheets/current/Dina_Character_Sheet.md` (read first), `character_sheets/Dina_Character_Sheet.md` (full canon history and citations). Voice: `character_sheets/00_VOICE_BLOCKS.md`. Mechanics: `character_sheets/system_profiles/Dina_System_Profile.md`. Appearance: `reference/Dina_Visual_Reference.md` (PARTIAL).*
+
+### Identity
+**Dinaldria, "Dina"** (she/her), a **dryad druid** (part plant, a quarter human), under 40 when she met Jake and about 90 now. Granddaughter of **Tonken (Nature's Attendant)** and **Yggdrasil**. Her mother is a dryad goddess grown from their shared seed; her father an S-tier half-dryad; both held Bloodlines. She carries a version of Tonken's Bloodline (deep plant communication) and his Divine Blessing, and walks a Path of learning and practice. Pantheon of Life. No profession. Her Guardian and best friend is **Bobo**, sentient living wooden armour.
+
+### ASCENDANT story facts
+- **Saelira's niece and Aven's cousin.** Her mother is Saelira's half-sister (Tonken's daughter with Yggdrasil). Villy is her half-uncle by marriage (`ALT-SYNC-20261117-144`).
+- **Jake's close friend** from fifty years in the same Nevermore party (Jake, Sylphie, the Fallen King, the Sword Saint). Tonken introduced them and made sure Jake looked out for her. Jake says she told him off repeatedly. Friends only (`TX-ASC-20261117-015`, `TX-ASC-20261118-003`).
+- **Invited by Phill** (18 Nov) through Tonken, who told her only of "unexpected family news" and the invitation to see Phill's botanical work. She agreed to be collected and is **meeting Phill now to go to his facility** (owner). **Not yet on page. She does not yet know** Saelira and Aven are alive.
+
+### Portrayal
+- **Shy but not weak.** Soft, polite and hesitant with strangers, fluent and scholarly on plants and multiversal lore, quietly firm when ethics are at stake.
+- **Gentle and protective.** Heals first, patient with a troublesome child, loyal to Sylphie and the Sword Saint. Her scolds are sincere and brief.
+- **Wants to be her own person.** Her faction hoped she would bond romantically with Jake; she never wanted that, and in the Sword Saint's judgement there is "little to no chemistry" between them.
+- **Appearance:** **brown eyes** (owner); official art supplied (`reference/Dina_Visual_Reference.md`). **Never invent** her System skill names or rarities, her height or face shape, a Vex icon, or Bobo's dialogue. She calls Villy **"Vilastromoz"** (owner).
+
+### Knowledge safeguards
+Knows the Nevermore years, Jake's lack of nature affinity and strong Bloodline, the Fallen King's death and rebirth, and Jake and Artemis's relationship. Does **not** yet know that Saelira and Aven are alive (owner), who Phill really is, his abilities, the Aegis or Odyssey Suit, Umbra's identity, the Vex Inc structure, or the private Villy–Phill matters. Detail: `reference/00_CALLBACK_KNOWLEDGE_BOUNDARIES.md`.
+
+### Open
+Her Vex icon, a meditation skill, and the remaining visual details (face, height): `09_Open_Questions.md`. Her level and attributes are kept as invented placeholders (owner, 18 Nov 2026).
+
 ## Aeon Clok
 
 ### Appearance  
