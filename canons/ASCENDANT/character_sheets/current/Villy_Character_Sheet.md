@@ -142,6 +142,3 @@ Phill discarded the first generated Villy arrival; the corrected replay controls
 ## 17 November (continued) — ALT-SYNC-20261117-144 (sources `TX-ASC-20261117-015`–`-024`, callbacks 255–259)
 - Agreed to teach Phill avatars. Will make containment for the isolated-thread conversation. Warned about political interest in Phill's rescue. Cried at Tonken's news.
 - Offered to ask Yggdrasil to speak to Phill. He and Saelira allow Aven's garden experiments.
-
-## Visual locks for his family — 2026-11-18
-- Saelira: `../../reference/Saelira_Visual_Identity_Lock.md`. Aven: `../../reference/Aven_Visual_Identity_Lock.md` (Phill-approved from reference images; heights not yet set).
