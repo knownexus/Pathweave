@@ -3,16 +3,16 @@
 schema: pathweave-live-capture-manifest/v2
 canon: ASCENDANT
 capture_root: canons/ASCENDANT/transcripts/live/captures
-next_sequence: 162
-total_captures: 125
-total_messages: 2051
+next_sequence: 163
+total_captures: 126
+total_messages: 2072
 last_capture:
-  id: CAP-ASC-20261118-000161
-  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261118-000161.md
-  sha256: 7a5b148ac0ed2d0a488515edef4760cf469496899657de1e57eddd772ede296a
-  message_count: 15
-  overlap_with_previous: 1
+  id: CAP-ASC-20261118-000162
+  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261118-000162.md
+  sha256: 9c6692c073f77d9573c49c7fc6bad0818fe1fa1f6c9318334e9fa73714f68c2d
+  message_count: 21
+  overlap_with_previous: 0
 last_message:
   role: USER
-  starts: "*i let out a quiet, happy yip*"
-  ends: "*i let out a quiet, happy yip*"
+  starts: "Excellent *i smile* Did everyone finish eating while I was asleep? I'm rather eager to show off my book collection and botany labs. -villy: what do you think ab"
+  ends: "ting while I was asleep? I'm rather eager to show off my book collection and botany labs. -villy: what do you think about showing Tonken and Dina my plant baby?"
