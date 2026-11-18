@@ -3,16 +3,16 @@
 schema: pathweave-live-capture-manifest/v2
 canon: ASCENDANT
 capture_root: canons/ASCENDANT/transcripts/live/captures
-next_sequence: 154
-total_captures: 117
-total_messages: 1929
+next_sequence: 155
+total_captures: 118
+total_messages: 1945
 last_capture:
-  id: CAP-ASC-20261118-000153
-  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261118-000153.md
-  sha256: 4047e945106d0218cb053d321f3d96c8400a3d0eb42d15ddd4b5f2c14c37de74
+  id: CAP-ASC-20261118-000154
+  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261118-000154.md
+  sha256: 197e81b5885e4ead425ffe1b48890d2fe84677ad9f3167dc5ffb44d4560b0fdb
   message_count: 16
   overlap_with_previous: 0
 last_message:
   role: USER
-  starts: "*i look closer at their connections and analyse the various types and strengths of bonds, eventually I find the ones she's referring to* Okay, that's interestin"
-  ends: "uld happen on a personal level if you removed it, but I'd hazard to say it wouldn't change much for you generally *i look up at her again* does that make sense?"
+  starts: "-villy: I'm starting to wonder if I'm going to need to open my 3rd guest residence for Tonken and Dina to stay... *i look to dina* please, help yourself *i smil"
+  ends: "illy: I'm starting to wonder if I'm going to need to open my 3rd guest residence for Tonken and Dina to stay... *i look to dina* please, help yourself *i smile*"
