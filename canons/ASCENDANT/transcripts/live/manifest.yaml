@@ -3,16 +3,16 @@
 schema: pathweave-live-capture-manifest/v2
 canon: ASCENDANT
 capture_root: canons/ASCENDANT/transcripts/live/captures
-next_sequence: 158
-total_captures: 121
-total_messages: 1993
+next_sequence: 159
+total_captures: 122
+total_messages: 2007
 last_capture:
-  id: CAP-ASC-20261118-000157
-  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261118-000157.md
-  sha256: 86ff4d4c88597dd91d8e8aa79416c17dbd4ee5bb07dc4784252fa5bcf021006c
-  message_count: 16
-  overlap_with_previous: 0
+  id: CAP-ASC-20261118-000158
+  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261118-000158.md
+  sha256: 67dee33583926c7f9094523a14e620b40557f0111cfe99023e87a097bd2db011
+  message_count: 15
+  overlap_with_previous: 1
 last_message:
   role: USER
-  starts: "I could definitely tailor some to him I have a device I made which produces them using ambient mana, you just need to put the empty crystals in, and it charges "
-  ends: "uld definitely tailor some to him I have a device I made which produces them using ambient mana, you just need to put the empty crystals in, and it charges them"
+  starts: "A mixture of curiosity and an attempt to see that blush for a second time *i take a drink innocently*"
+  ends: "A mixture of curiosity and an attempt to see that blush for a second time *i take a drink innocently*"
