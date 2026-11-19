@@ -3,16 +3,16 @@
 schema: pathweave-live-capture-manifest/v2
 canon: ASCENDANT
 capture_root: canons/ASCENDANT/transcripts/live/captures
-next_sequence: 167
-total_captures: 130
-total_messages: 2149
+next_sequence: 168
+total_captures: 131
+total_messages: 2166
 last_capture:
-  id: CAP-ASC-20261118-000166
-  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261118-000166.md
-  sha256: 8cdf2273ccf627b5950667f954b861be8613efcc2afeaf2a7f32d56680ebe89b
-  message_count: 16
+  id: CAP-ASC-20261119-000167
+  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261119-000167.md
+  sha256: 45014f7873a0ce24789f3ad03eeb2ff1090b99edd21e997f555502e7d93dc56d
+  message_count: 17
   overlap_with_previous: 0
 last_message:
   role: USER
-  starts: "Their causal history, giving more detail than that would turn this into a rather long lecture"
-  ends: "Their causal history, giving more detail than that would turn this into a rather long lecture"
+  starts: "*I correct the frequency to match what Bobo demonstrated*"
+  ends: "*I correct the frequency to match what Bobo demonstrated*"
