@@ -2,12 +2,12 @@
 
 **BRANCH GUARD:** ASCENDANT persistent canon only. Never use this state to update ROOT.
 
-**Current checkpoint:** ALT-CP-20261118-061 — the library door; Phill shows Tonken and Dina his book collection
-**Latest sync attempt:** `ALT-SYNC-20261118-145` — PARTIAL (owner export "Refresh successful" 10:47Z `TX-ASC-20261118-015`–`-024` and captures CAP 150–163 indexed; older coverage/provenance remain PENDING).
+**Current checkpoint:** ALT-CP-20261119-063 — the hydroponics laboratory in Phill's private facility; Phill has told his partners about Dina and accepted the Botanist Bet
+**Latest sync attempt:** `ALT-SYNC-20261119-148` — PARTIAL (owner export "Branch · Refresh completed" 00:36Z `TX-ASC-20261119-001` indexed; older coverage/provenance remain PENDING).
 **Last complete safe-canon sync:** `ALT-SYNC-20261022-033`  
-**Saved endpoint:** `TX-ASC-20261118-024` msg 0016, **the library in Phill's private facility**, just inside the door from the family's suite. Phill has opened it for Tonken and Dina (with Bobo), with Saelira, Aven, Villy and Jake. Dina: "Not this." Tonken: "Goodness." Saelira asks Villy whether he knew; Aven wanders ahead: "Master?" The next turn is Phill's.
-**Scene status:** paused at the latest indexed evidence. New checkpoint `ALT-CP-20261118-061` at the endpoint.
-**Transcript source:** owner export "Refresh successful" (2026-11-18T10:47Z, 193 msgs) `TX-ASC-20261118-015`–`-024` (callbacks 260–264); export 0002–0186 is also CAP 150–163 (`TX-ASC-20261118-001`–`-014`). Earlier: callbacks 255–259.
+**Saved endpoint:** `TX-ASC-20261119-001` msg 0053, **the hydroponics laboratory in Phill's private facility**. Phill has told Eve, Art, Artemis, Mira and Umbra (by private Vex group chat) that he is interested in Dina and wants to explore something casual; all five are comfortable, with conditions (see below). He has accepted **the Botanist Bet** and announces he will "go shamelessly flirt with this woman". Dina, Tonken, Saelira and Villy are with him; Aven and Jake are in the larger botanical garden. The next turn is Phill's.
+**Scene status:** paused at the latest indexed evidence. New checkpoint `ALT-CP-20261119-063` at the endpoint.
+**Transcript source:** owner export "Branch · Refresh completed" (2026-11-19T00:36Z, 53 msgs) `TX-ASC-20261119-001` (callback 271), continuing `ALT-CP-20261118-062`. Earlier: callbacks 265–270.
 **Import provenance:** `reference/2026-11-15_Shadow_Model_Trust_And_Fiancee_Promotion.md` is the event record for the promoted sandbox; never quote the missing replies.
 **Rotation note:** the exact state before this rotation (including the superseded CP034 endpoint section, removed here so it can't be mistaken for a resume point) is in `state_archive/00_CURRENT_STATE_THROUGH_ALT-CP-20261113-051.md` (Git blob `afdf45c02ebb7c612de0c75049bccab9f989df51`); the CP033 state is in `state_archive/00_CURRENT_STATE_THROUGH_ALT-CP-20261102-033.md`. **The only resume point is the Resume instruction below.**
 
@@ -27,25 +27,25 @@ All 1 Nov B-grade facts (Human (B) 350, Adaptive/Curious Spirit of Man, [Evoluti
 - Jake Thayne's Academy seal was removed by Phill with Jake's approval when he put on the Aegis. Jake means to re-seal his combat experience before they go back, then take it off again for his fight with Phill.
 - The Aegis AI is **Horizon** (named by Jake, 2 November). The Aegis is the suit; Horizon is the AI.
 
-## Resume instruction — ALT-SYNC-20261118-145
+## Resume instruction — ALT-SYNC-20261119-148
 
-**Location:** the library in Phill's private facility (300:1), just inside the door from the family's suite. Private: real names.
+**Location:** the hydroponics laboratory in Phill's private facility (the production lab with the sealed Filo unit; **no 300:1 dilation in the botanical labs**). Private: real names.
 
-**Present:** Phill, Tonken, **Dina** (and her armour **Bobo**), Saelira, Aven, Villy and Jake Thayne.
+**Present:** Phill, **Dina** (with **Bobo**), **Tonken**, Saelira and Villy. **By Vex only:** Eve, Art, Artemis, Mira and Umbra, who are elsewhere in the facility.
 
-**Elsewhere:** Umbra and Caleb (last seen in Aven's workshop); Art, Artemis and Mira in the training hall; Novi, Adam and Maja in the tea room; Valdemar on the hall mats.
+**Elsewhere:** Aven and Jake in the larger botanical garden; Caleb (last seen in Aven's workshop).
 
-**Just happened (callbacks 260–264):**
-- **Lunch** in the suite; Phill toasted family. He told Tonken he spent **ten years after the tutorial in the Pantheon of Life** (until mid-C-grade), near Mirael Fen's district, and met Mira in a C-grade dungeon.
-- **Dina** (about 90, dryad druid, Jake's close friend, never romantic) was fetched by Phill. He analysed her bond with Bobo only with her consent, and showed her a **thread model**: most of their friendship holds without the guardian bond.
-- Dina met her aunt Saelira and cousin Aven.
-- Phill gave Dina **[Crownbranch (Sacred)]**, a livingwood healer's staff, with his care journal. She accepted. A test (plant it and open her mana pathways) is proposed.
-- Phill told Dina his affinities (**Darkness and Desolation**), turned a Desolation sphere into life mana, and **moved the lunch table to the gazebo** by changing its causal location.
-- He became **Vex** (the fox) for Dina and Bobo, and **slept in her lap**. **Owner OOC: Dina begins to develop stronger feelings for him; Tonken noticed.** Nothing is decided; Phill's response is open.
-- Phill asked Villy about **showing Filo to Tonken and Dina**. Villy: get their agreement to keep it confidential first, and let Saelira weigh in. **Phill will speak to Saelira after the tour.** Aven doesn't know about Filo.
-- Phill placed a **second table and chairs** in the suite's dining area and led everyone to the library.
+**Just happened (callback 271):**
+- **Phill asked his partners** about pursuing something with Dina. **All five support him exploring it**, on these conditions:
+  - **Casual, and honest with Dina about that** before anything progresses (Artemis, Mira, Umbra). Phill clarified "casual/fun, not a relationship per se"; he hasn't discussed it with Dina yet.
+  - **Dina must be free to say no**; she is not "a subject of collective approval" (Eve, Artemis).
+  - **Art (Head of People):** Dina reports to Phill, so independent supervision, disclosure and protection of Dina's job **before anything happens**.
+  - **Umbra:** a private conversation about their future; she wants to meet Dina as herself; if it becomes more, **talk first, before another engagement**. **Mira:** her own future conversation with Phill is still pending.
+- **The Botanist Bet** (accepted): Phill wins if he confidently and sincerely tells Dina he's attracted to her without evasive jokes; loses if he chickens out; Dina's reaction, consent and any kiss are **not** part of it, and no abilities may be used to manufacture a reaction. Win: five individually negotiated affectionate favours; lose: dinner and dessert for five in Art's apron. **Dina doesn't know.**
+- **A paperwork date with Art** is on the cards ("I look forward to our paperwork date").
+- Phill shared two recordings of the dome flirtation with them (Tonken present), and said he already used a hunting line and Dina liked it.
 
-**Knowledge:** Tonken and Dina don't yet know about Filo. Dina knows Phill's affinities, his fox form, and that Saelira and Aven came home (not how). Jake knows Phill's books. Saelira and Aven have met Mira and know the current relationships (owner).
+**Knowledge:** Eve, Art, Artemis, Mira and Umbra now know Phill's interest and have seen two scenes with Dina. Dina and Tonken don't know the partners have been told, or about the bet.
 
 - **Carried over:**
   - The siege was won (`FIGHT-ASC-0214`). Valdemar's training is ongoing (`FIGHT-ASC-0216`).
@@ -59,4 +59,4 @@ All 1 Nov B-grade facts (Human (B) 350, Adaptive/Curious Spirit of Man, [Evoluti
   - **Phill:** a fresh B-grade. **Valdemar:** human.
   - **Jake** never says "Umby". Consent is proportionate (`07a` §25). The `07a` §17–24 anti-drift rules apply.
 
-**Exact endpoint** `TX-ASC-20261118-024` msg 0016 (in the library in Phill's private facility; narration): the library door opens on shelves stretching away in vast interconnected sections. Dina: "Oh, Phill. When you said you had a book collection, I thought you meant… Well. Not this." Jake: "He said he liked books." Tonken: "Goodness… This is a serious undertaking." Saelira to Villy: "Did you know about this?" Villy: "I've had a look around." Aven wanders ahead, staring: "Master?" The next turn is Phill's. No recap or advancement until RP resumes.
+**Exact endpoint** `TX-ASC-20261119-001` msg 0053 (in the hydroponics laboratory in Phill's private facility; Vex group chat): Phill: "right. im going to go shamelessly flirt with this woman before you all convince me to start dating her". Umbra: "If you accidentally acquire another girlfriend, I expect you to tell us before the wedding invitations go out." Art: "YOU STILL HAVE TO ACTUALLY TELL HER YOU'RE INTERESTED TO WIN THE BET. Making her turn green doesn't count!" Mira: "LOVE YOU! NOW GO GET FLIRTED AT!" The next turn is Phill's. No recap or advancement until RP resumes.

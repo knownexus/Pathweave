@@ -85,3 +85,6 @@ Natural, informal, dry/playful, affectionate without automatic agreement. She ha
 
 ## 12 November — (ALT-SYNC-20261112-115; sources `TX-ASC-20261112-022` (CAP 000117) and `-023`–`-032` ("Resume Pathweave Roleplay", 138 msgs), callbacks 210–216)
 - Met Saelira and Aven as Villy's wife and daughter; instant friendship with Saelira ("a support group"). Saw Phill's baking compilation (step by step now canon); Aven suggested Geoffrey Osmund Omberton the Fourth.
+
+## 19 November — ALT-SYNC-20261119-148
+- Told of Phill's interest in Dina: supportive; her own future conversation with Phill is still pending.

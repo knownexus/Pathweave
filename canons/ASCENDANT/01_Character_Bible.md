@@ -1937,3 +1937,24 @@ Sources: `TX-ASC-20261108-001`–`-006` (owner export, 551 msgs; callbacks 163�
   - **Hired Saelira** for his botany work and is hosting Tonken and Dina; he joked of a third guest residence.
 - **Tonken:** noticed Dina's growing attachment to Phill, remembers promising to respect her choices, and doesn't assume Phill's feelings match.
 - **Villy:** advised caution about showing **Filo** to Tonken and Dina (confidentiality first; Saelira weighs in).
+
+## 18 November, the library tour and the botanical labs — ALT-SYNC-20261118-147 (sources `TX-ASC-20261118-028`–`-047`, callbacks 265–270)
+- **Phill:**
+  - **Aeon Clok's Chosen** by his own choice: he interviewed Aeon, rejected the offer, and accepted only when Aeon took the rejection without complaint (equality, not subordination; Aeon avoids affecting his path beyond what he wants). Tonken and Dina learned this on 18 Nov.
+  - **Has 9 Transcendences and is working on 2 more.** He found a way not to pay their prices: some are never requested; for others the cost became activation itself.
+  - **Tested Tonken** (naming Dina as the price) to see whether he would even consider persuading her to give herself up; Tonken refused at once.
+  - Told Tonken and Dina about [Desolation of Connection] (severing its own cost), the rescue, and his **causal backup** (he cut off and restored his own arm).
+  - **Healing:** built a device that maps third-order dependencies around an injury (higher orders cost O(n!)), calls his ability **causal reconstruction**, and wants a formal medical review of the device, with schematics and a sample for independent manufacture under a medical board. "This is the last one" (things he makes to help); he refuses to profiteer from it.
+  - Has a **standing wager with Villy** on a containment he can't escape (see `05`). Umbra's free attempt failed at the library door.
+  - Founder Director of **Vex Inc**; set up the **Vex Institute for Applied Botany and Experimental Ecology** (subsidiary; internal S.H.I.T.S.) and is its interim head. His botany: the White Rainbell (flowered only when its original habitat was copied exactly; his "proudest work"), the Umbral Lotus with an artificial shadow, and Filo.
+- **Dina:** hired as a **part-time botanical researcher** (350 credits/hour, 24 paid subjective hours/week); allocated the healing-property and antidote plants. Signed an NDA. Learned Filo, Phill's Chosen status, Desolation of Connection and the price test. Was the named price in Phill's test of Tonken (she was not tested herself). Her teasing with Phill is mutual; she joined Vex-chat.
+- **Saelira:** appointed **Senior Academic Ecology Liaison and Independent Research Affiliate** (S.A.E.L.I.R.A.; 500 credits/hour, up to 12 hours/week, no compulsory hours, three-month review).
+- **Tonken:** offered **Executive Director of Botanical Research** (accepted in principle). He gave his word on Filo, will introduce Phill's healing work to Pantheon healers, and thanked Phill again.
+- **Villy:** wager with Phill; set conditions on showing Filo.
+- **Art:** Head of People; registered both appointments and is Phill's HR contact. **Jake:** coined "S.H.I.T.S."; keeps Aven entertained. **Aven:** proposed "Department of Plants and Other Interesting Things".
+
+## 19 November — Phill tells his partners about Dina — ALT-SYNC-20261119-148 (source `TX-ASC-20261119-001`, callback 271)
+- **Phill:** told his five partners he is interested in Dina and wants something casual if she does; asked how each felt. Accepted **the Botanist Bet**. Confirmed he deliberately avoided answering Dina's flirting at first, then teased back; he likes her confidence, her care for nature and that she is normally shy.
+- **Umbra:** supportive but not a blanket yes: a private talk about their future, wants to meet Dina as herself, and expects to be told before any further engagement or relationship becomes serious ("before the wedding invitations go out").
+- **Mira:** supportive; her own conversation with Phill about their future is pending. **Art:** supportive as a girlfriend; as Head of People insists on independent supervision for Dina first. **Artemis:** supportive; honesty with Dina; flirting is not consent. **Eve:** supportive; Dina is not a committee matter.
+- **Dina:** doesn't know her flirtation was shared or about the bet.

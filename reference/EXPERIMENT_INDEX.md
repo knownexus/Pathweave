@@ -2088,3 +2088,57 @@ Location: The family's suite and its garden gazebo
 Question: Can Phill change the causal location of a laid table and its meal without disturbing anything?
 Result: The table, chairs, plates and food are simply somewhere else, arranged exactly as before. A potato eaten afterward is 'completely stable'. Phill and Villy treat it as a casual fix.
 Tags: #causality #relocation #phill #dina
+
+## EXP-ASC-0222 — Third-order dependency mapping and its factorial limit
+Start: TX-ASC-20261118-029 canons/ASCENDANT/transcripts/sessions/2026-11-18/TX-ASC-20261118-029/shard-001_messages-0001-0023.md msg 0005 — "Correct Dina *i smile*"
+End:   TX-ASC-20261118-029 canons/ASCENDANT/transcripts/sessions/2026-11-18/TX-ASC-20261118-029/shard-001_messages-0001-0023.md msg 0011 — "Aven followed the highlighted thread with her finger."
+Kind: demonstration (diagram) · Status: completed · Who: Phill, Aven, Dina · Watching: Saelira, Tonken
+Location: Phill's library (research corridor aisles)
+Question: Can dependencies around an injury be mapped, and why can't selective analysis follow one branch at a time?
+Result: Phill has a device showing third-order dependencies but not further: the complexity is O(n!) and after third order the mana cost makes building a new body cheaper. Aven suggests following one thread at a time; Phill draws overlapping trees to show that fails when the branches rejoin.
+Tags: #healing #dependencies #complexity #connections #phill #aven #dina
+
+## EXP-ASC-0223 — Causal reconstruction of a body or part (reported)
+Start: TX-ASC-20261118-029 canons/ASCENDANT/transcripts/sessions/2026-11-18/TX-ASC-20261118-029/shard-001_messages-0001-0023.md msg 0020 — "A simplified way to explain it would be to say"
+End:   TX-ASC-20261118-030 canons/ASCENDANT/transcripts/sessions/2026-11-18/TX-ASC-20261118-030/shard-001_messages-0001-0020.md msg 0005 — "Tonken gave a small, acknowledging nod."
+Kind: prior capability (reported) · Status: explained, not demonstrated in this span · Who: Phill · Listening: Dina, Tonken, Saelira
+Location: Phill's library
+Question: Can Phill restore a body or part to a state before the damage, with or without the surrounding connections?
+Result: Phill: he can restore tissue to a former state (reconstruction, not regeneration), alone or with the connections around it; easier if he knows the earlier state, possible without it. He declines the long lecture on causal history and notes the 300:1 time dilation.
+Tags: #healing #causal-reconstruction #dina #tonken #phill #reported
+
+## EXP-ASC-0224 — Phill's test of whether Tonken would sell Dina's freedom for knowledge
+Start: TX-ASC-20261118-036 canons/ASCENDANT/transcripts/sessions/2026-11-18/TX-ASC-20261118-036/shard-001_messages-0001-0016.md msg 0015 — "I am *i smile*"
+End:   TX-ASC-20261118-037 canons/ASCENDANT/transcripts/sessions/2026-11-18/TX-ASC-20261118-037/shard-001_messages-0001-0013.md msg 0011 — "Tonken regards Phill thoughtfully."
+Kind: test of character · Status: completed (Tonken passed) · Who: Phill (examiner), Tonken (subject), Dina · Villy (holds the sealed note)
+Location: Botanical laboratory
+Question: Would Tonken, offered knowledge of avoiding Transcendence prices, try to persuade Dina to trade her freedom for it?
+Result: Phill names Dina as the price; Tonken refuses at once. Phill reveals it was a pre-agreed test (his note to Villy) of whether Tonken would even consider persuading her. Tonken accepts the lesson and gives no demand for the knowledge; Phill waives any price.
+Tags: #test #tonken #dina #transcendence #consent #phill
+
+## EXP-ASC-0225 — Cutting off an arm and restoring it from a causal backup
+Start: TX-ASC-20261118-038 canons/ASCENDANT/transcripts/sessions/2026-11-18/TX-ASC-20261118-038/shard-001_messages-0001-0009.md msg 0004 — "My first transcendant ability was called"
+End:   TX-ASC-20261118-038 canons/ASCENDANT/transcripts/sessions/2026-11-18/TX-ASC-20261118-038/shard-001_messages-0001-0009.md msg 0005 — "For a long time, neither Tonken nor Dina speaks."
+Kind: demonstration · Status: completed · Who: Phill · Watching: Tonken, Dina (in the Desolation dome)
+Location: Opaque Desolation dome with an inner life-mana layer
+Question: Can Phill sever his own arm and restore it, and what does he disclose about Desolation of Connection?
+Result: Phill cuts through his arm with his sword and restores it from a causal backup; blood and limb vanish. Dina recognises it as restoring an earlier causal state, not healing. Phill also explains severing the ability's own cost and the Saelira-and-Aven rescue.
+Tags: #desolation #causal-backup #rescue #dome #phill #tonken #dina
+
+## EXP-ASC-0226 — The timeout-box wager: Phill vs Villy (ongoing), with Umbra's free attempt
+Start: TX-ASC-20261118-038 canons/ASCENDANT/transcripts/sessions/2026-11-18/TX-ASC-20261118-038/shard-001_messages-0001-0009.md msg 0006 — "My friends and my loved ones *i smile*"
+End:   TX-ASC-20261118-039 canons/ASCENDANT/transcripts/sessions/2026-11-18/TX-ASC-20261118-039/shard-001_messages-0001-0017.md msg 0010 — "I'd walk past and just boop you on the nose *i smile*"
+Kind: wager (ongoing) · Status: Villy's design not yet delivered; Umbra's free attempt failed · Who: Phill, Villy; Umbra (one attempt) · Told to: Tonken, Dina
+Location: Phill's facility (library doors for Umbra's attempt)
+Question: Can Villy build something that contains Phill so that Phill cannot press a button outside?
+Result: Rules: follow the spirit; a button sits outside any containment; Phill must exit physically and press it; Villy may do anything to stop him. If Phill wins Villy admits it publicly; if Villy wins he may sometimes throw Phill in the 'timeout box'. Umbra got a free attempt from the library doors and was locked in place at the door frame for an hour.
+Tags: #wager #containment #villy #umbra #phill
+
+## EXP-ASC-0227 — The Botanist Bet: Phill vs his five partners (open)
+Start: TX-ASC-20261119-001 canons/ASCENDANT/transcripts/sessions/2026-11-19/TX-ASC-20261119-001/shard-001_messages-0001-0053.md msg 0025 — "alright. bet. what are the conditions?"
+End:   TX-ASC-20261119-001 canons/ASCENDANT/transcripts/sessions/2026-11-19/TX-ASC-20261119-001/shard-001_messages-0001-0053.md msg 0033 — "I look forward to our paperwork date Art"
+Kind: wager (ongoing) · Status: open; Phill has gone to flirt with Dina · Who: Phill; Eve, Art, Artemis, Mira, Umbra · Told to: not Dina or Tonken
+Location: Vex group chat (Phill in the hydroponics laboratory)
+Question: Will Phill confidently and sincerely tell Dina he is attracted to her without retreating into evasive jokes?
+Result: Phill accepts (msg 0027). He wins by a sincere, confident statement of attraction; he loses by chickening out. Dina's reaction, consent and any kiss are not part of the bet, and no abilities may be used to manufacture a reaction. Win: five individually negotiated affectionate favours; lose: dinner and dessert for all five with Art's apron. Dina doesn't know.
+Tags: #wager #dina #phill #art #umbra #mira #eve #artemis

@@ -1195,3 +1195,17 @@ Dina has not yet appeared on page; this section records canon relationships and 
 - **Dina ↔ Saelira/Aven:** aunt and cousin, newly met.
 - **Dina ↔ Jake:** close friends, never romantic.
 - **Phill ↔ Tonken:** on first-name terms at Tonken's invitation.
+
+## Currentization — ALT-SYNC-20261118-147 (sources `TX-ASC-20261118-028`–`-047`, callbacks 265–270)
+- **Dina ↔ Phill:** teasing is mutual and open (the bed joke; "I do like making you smile"); she calls herself less composed since meeting him. He is her employer and has joked about "workplace fraternisation". Phill is engaged to Umbra; Umbra hasn't been told on page. **Nothing is decided** (see `05`).
+- **Tonken ↔ Phill:** friends; business partners in the institute; Phill passed his test.
+- **Phill ↔ Aeon:** Chosen; equality; Tonken and Dina now know.
+- **Phill ↔ Villy:** the containment wager.
+- **Saelira ↔ Phill:** an independent researcher under a flexible appointment; she sets conditions on Filo.
+
+## Currentization — ALT-SYNC-20261119-148 (source `TX-ASC-20261119-001`, callback 271)
+- **Phill ↔ Dina:** mutual flirtation; Phill wants something casual (not yet said to her); his partners know and support it with conditions.
+- **Phill ↔ Umbra:** she wants a private conversation about their future; "talk before another engagement".
+- **Phill ↔ Mira:** a future-together conversation still owed.
+- **Phill ↔ Art:** conflict-of-interest paperwork and a "paperwork date".
+- **Dina ↔ Art:** Art will arrange independent supervision for Dina before anything happens.

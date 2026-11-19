@@ -90,3 +90,6 @@ Warm and affectionate but not soft-headed; practical about painful decisions, at
 ## 16 November (continued) — ALT-SYNC-20261116-141 (sources `TX-ASC-20261116-006`–`-015`, callbacks 247–250)
 - Talked with Umbra about the engagement (no ranking; plain honesty). Accepted the groomswoman role. Leads the archery range design with Jake, Artemis and Mira. Phill still calls her his "engineering elf".
 - Nessa = Art is still not known to Umbra.
+
+## 19 November — ALT-SYNC-20261119-148
+- Told of Phill's interest in Dina: supportive; as Head of People wants independent supervision for Dina first; invented "the Botanist Bet" record; paperwork date with Phill.

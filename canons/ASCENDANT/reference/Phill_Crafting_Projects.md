@@ -655,3 +655,7 @@ The faster "off" rate is assumed for the Odyssey Suit only when it is taken off 
 
 ## ALT-SYNC-20261118-145 — Crownbranch (sources `TX-ASC-20261118-015`–`-024`, callbacks 260–264)
 - **[Crownbranch (Sacred)]** — a livingwood druidic staff (Verdant Conduction, Forest Unbound, Heart of the Grove), Phill's only successful livingwood item (a passion project). **Given to Dina as caretaker,** with his care journal. The wood refused other projects; Phill didn't force it. A mana-crystal diet and an ambient-mana charging device support it (`EXP-ASC-0220`).
+
+## ALT-SYNC-20261118-147 — healing device (sources `TX-ASC-20261118-028`–`-047`, callbacks 265–270)
+- **Dependency-mapping healing device:** third-order dependency display; a formal medical review is planned; schematics, notes and a sample for independent manufacture. Not for profit (`EXP-ASC-0222`).
+- **White Rainbell cultivation** and the **Umbral Lotus with an artificial shadow** are in the botanical labs (`reference/Phill_Private_Library_and_Research_Facility.md`).

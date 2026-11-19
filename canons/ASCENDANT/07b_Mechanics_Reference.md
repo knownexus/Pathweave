@@ -1128,3 +1128,10 @@ Owner OOC (`TX-ASC-20261108-013` msg 0009, `-016` msg 0015) confirms that the fo
   - A single sine-wave instruction produced an approximate ripple.
   - Unexplained and not a rule. Do not generalise to people or other plants.
 - **Clones and threads (Phill, reported):** threads reintegrate (retaining memory is the default; withholding takes effort); clones persist as long as threads are dedicated; skills and mana work as supplied. **An isolated thread ran about 80 years** (`EXP-ASC-0216`).
+
+## Mechanics disclosed 18 November — ALT-SYNC-20261118-147 (sources `TX-ASC-20261118-028`–`-047`, callbacks 265–270)
+- **Causal backup (Phill, demonstrated `EXP-ASC-0225`):** he can sever a limb and restore it from a causal backup; the limb and blood vanish.
+- **Causal reconstruction (reported, `EXP-ASC-0223`):** restores a body or part to a state before the damage, alone or with the surrounding connections; easier with the earlier state known.
+- **Dependency mapping (`EXP-ASC-0222`):** Phill's device maps **third-order** dependencies; the cost is O(n!), so beyond that building a new body is cheaper.
+- **Transcendences:** 9, with 2 in progress. His price-avoidance (cost severed, or looped into activation) is told in full to Tonken and Dina.
+- **The price-avoidance knowledge** is reproducible beyond Phill and could apply to others; it is withheld.

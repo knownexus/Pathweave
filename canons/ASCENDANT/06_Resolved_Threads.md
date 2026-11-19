@@ -361,3 +361,7 @@ Exact normalized package `TX-ASC-20261015-001` supplies the previously missing C
 ## ALT-SYNC-20261117-144 (sources `TX-ASC-20261117-015`–`-024`, callbacks 255–259)
 - **Tonken thanks Phill:** done; Phill took his hand (`-015` 0004).
 - **Aven's plant question** (does intent move it without mana?) has first answers (blind trials), not a settled one.
+
+## ALT-SYNC-20261118-147 (sources `TX-ASC-20261118-028`–`-047`, callbacks 265–270)
+- **Showing Filo to Tonken and Dina:** done, with conditions (callback 269).
+- **Saelira's job title:** settled (S.A.E.L.I.R.A.; callback 270).

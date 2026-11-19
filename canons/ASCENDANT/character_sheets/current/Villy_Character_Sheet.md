@@ -145,3 +145,6 @@ Phill discarded the first generated Villy arrival; the corrected replay controls
 
 ## Visual lock for his family
 - Saelira and Aven: `../../reference/Saelira_Aven_Visual_Identity_Lock.md` (owner-selected 17 Nov; reference update 18 Nov, with open points in §9.2).
+
+## 18 November (continued) — ALT-SYNC-20261118-147 (sources `TX-ASC-20261118-028`–`-047`, callbacks 265–270)
+- Holds a standing wager with Phill on a containment he can't escape. Advised confidentiality before showing Filo. Watches Saelira and Tonken's work with the institute.

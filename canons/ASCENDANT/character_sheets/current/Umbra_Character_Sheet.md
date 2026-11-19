@@ -247,3 +247,6 @@ Established Vex icon: **🌑** (`> 🌑 **Umbra:** text`).
 
 ## 16–17 November (continued) — ALT-SYNC-20261117-142 (sources `TX-ASC-20261117-002`–`-006`, callbacks 251–253)
 - Offered Phill a Court-reviewed real contract on his terms. Holds the seventeen real knives. Knew Phill had brought Saelira and Aven back, but not how (owner). Her contract-law view: verified kill vs permanent elimination.
+
+## 19 November — ALT-SYNC-20261119-148
+- Told of Phill's interest in Dina (19 Nov): supportive; wants a private talk about their future and "talk before another engagement"; would like to meet Dina as herself.

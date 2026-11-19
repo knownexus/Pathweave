@@ -168,3 +168,12 @@ Chunk references are `<number> <date>`: callback files `057`–`061` exist for b
 | Dina's feelings; Tonken's observation — `263 20261118` | Owner OOC and Tonken's thoughts only; Dina's feelings are not stated aloud; Phill hasn't acknowledged them, and nobody else on page has. |
 | Filo — `264 20261118` | Phill, Villy, Jake, Saelira, Umbra, Caleb, Eve, Viridia. **Not Tonken, Dina or Aven yet.** |
 | Phill's affinities and fox form — `262`–`263 20261118` | Now also Dina and Tonken. |
+
+## Addition — ALT-SYNC-20261118-147
+| The dome disclosures (Desolation of Connection, the rescue method, causal backup, price avoidance, the price test) — `267`–`268 20261118` | Phill, Tonken and Dina (Villy knew of the test via the note). Not Saelira, Aven or Jake. |
+| The timeout-box wager — `268 20261118` | Phill, Villy, Tonken, Dina; Umbra knows her attempt. |
+| Filo — `269 20261118` | Now also **Tonken, Dina and Saelira** (Aven still doesn't know). |
+| Phill's Chosen status — `267 20261118` | Now also Tonken and Dina. |
+
+## Addition — ALT-SYNC-20261119-148
+| Phill's interest in Dina; the Botanist Bet; the shared recordings — `271 20261119` | Phill, Eve, Art, Artemis, Mira, Umbra only. **Not Dina, Tonken, Saelira, Villy, Jake or Aven.** |

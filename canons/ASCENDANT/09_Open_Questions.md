@@ -327,3 +327,14 @@ Like Section 2, this is **not a question Phill can answer**. It is a documented 
 - Will Dina's feelings grow, and how will Phill (and Umbra) respond?
 - Will Tonken and Dina be told about Filo, and what does Saelira advise?
 - Does Crownbranch accept Dina?
+
+## Open questions — ALT-SYNC-20261118-147 (sources `TX-ASC-20261118-028`–`-047`, callbacks 265–270)
+- Will Phill tell Umbra about the Dina situation, and what would she say?
+- Will Villy's containment ever succeed?
+- Who heads the botanical department?
+- Does Tonken sign the executive appointment?
+
+## Open questions — ALT-SYNC-20261119-148 (source `TX-ASC-20261119-001`, callback 271)
+- What will Dina say when Phill tells her? What does Art's independent-supervision arrangement look like?
+- Does Phill's "casual" survive contact with Dina?
+- What will Umbra and Phill decide in their private conversation?
