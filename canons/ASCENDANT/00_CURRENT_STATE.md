@@ -31,7 +31,9 @@ All 1 Nov B-grade facts (Human (B) 350, Adaptive/Curious Spirit of Man, [Evoluti
 
 **Location:** the hydroponics laboratory in Phill's private facility (the production lab with the sealed Filo unit; **no 300:1 dilation in the botanical labs**). Private: real names.
 
-**Present:** Phill, **Dina** (with **Bobo**), **Tonken**, Saelira and Villy. **By Vex only:** Eve, Art, Artemis, Mira and Umbra, who are elsewhere in the facility.
+**Present:** Phill, **Dina** (with **Bobo**), **Tonken**, Saelira and Villy.
+
+Eve, Art, Artemis, Mira and Umbra are elsewhere in the facility and participating only via private Vex group chat.
 
 **Elsewhere:** Aven and Jake in the larger botanical garden; Caleb (last seen in Aven's workshop).
 
