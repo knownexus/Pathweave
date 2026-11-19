@@ -9,11 +9,11 @@
 ## Ledger Metadata
 - Branch ID: `ASCENDANT` (legacy ID: `ALT`)
 - Parent fork: ROOT (legacy `MAIN`) at `CP-20261002-004 / SYNC-20261002-003`
-- Last checkpoint ID: `ALT-CP-20261118-062`
+- Last checkpoint ID: `ALT-CP-20261119-063`
 - Last successful **complete** safe-canon sync ID: `ALT-SYNC-20261022-033`
-- Latest sync attempt: `ALT-SYNC-20261118-147` (`PARTIAL — "Refresh completed" export and CAP 164–166 indexed; older provenance/coverage remain unresolved`)
-- Next checkpoint sequence: `063`
-- Pending/PARTIAL ASCENDANT checkpoints: `0` story deltas still awaiting promotion; earlier partial provenance remains open. **Only resume point: `ALT-CP-20261118-062` in `00_CURRENT_STATE.md`.** The sandbox gap `GAP-NONCANON-20261115-001` is partly resolved by `TX-ASC-20261116-001`–`-002`; 23 replies remain missing (`GAP-ASC-20261116-001`).
+- Latest sync attempt: `ALT-SYNC-20261119-148` (`PARTIAL — "Branch · Refresh completed" export indexed; older provenance/coverage remain unresolved`)
+- Next checkpoint sequence: `064`
+- Pending/PARTIAL ASCENDANT checkpoints: `0` story deltas still awaiting promotion; earlier partial provenance remains open. **Only resume point: `ALT-CP-20261119-063` in `00_CURRENT_STATE.md`.** The sandbox gap `GAP-NONCANON-20261115-001` is partly resolved by `TX-ASC-20261116-001`–`-002`; 23 replies remain missing (`GAP-ASC-20261116-001`).
 - Pending named coverage-repair items tracked here: `10`
 - Pending named coverage repairs: `ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVERAGE-REPAIR-20261007-002`, `ALT-COVERAGE-REPAIR-20261011-005`, `ALT-COVERAGE-REPAIR-20261018-010`, `ALT-COVERAGE-REPAIR-20261018-011`, `ALT-COVERAGE-REPAIR-20261018-012`, `ALT-COVERAGE-REPAIR-20261019-013`, `ALT-COVERAGE-REPAIR-20261019-014`, `ALT-COVERAGE-REPAIR-20261021-015`, `ALT-COVERAGE-REPAIR-20261022-016`.
 
@@ -258,7 +258,7 @@ New checkpoint `ALT-CP-20261118-061`; next checkpoint sequence `062`.
 - [index] `EXP-ASC-0222`–`0226`. No fights.
 
 ## ALT-CP-20261118-062 — The hydroponics laboratory; Dina and Tonken hired; Filo shown
-**Status:** MERGED by `ALT-SYNC-20261118-147`. Endpoint: `TX-ASC-20261118-047` msg 0015. **The only resume point.**
+**Status:** MERGED by `ALT-SYNC-20261118-147`. Endpoint: `TX-ASC-20261118-047` msg 0015 (historical, not a resume point).
 
 ## ALT-SYNC-20261118-147 — Export "Refresh completed" and CAP 164–166
 **Status:** PARTIAL (all safe known facts merged; older items remain). **Targets:**
@@ -268,4 +268,19 @@ New checkpoint `ALT-CP-20261118-061`; next checkpoint sequence `062`.
 - **Transcripts:** `transcripts/packages.yaml` (`TX-ASC-20261118-025`–`-047` done).
 
 New checkpoint `ALT-CP-20261118-062`; next checkpoint sequence `063`.
+**Still open:** as `ALT-SYNC-20261116-140`. Semantic-index backlog: zero.
+
+## ALT-INDEX-20261119-031 — Phill tells his partners about Dina; the Botanist Bet
+**Status:** MERGED by `ALT-SYNC-20261119-148`.
+**Source:** `TX-ASC-20261119-001` (53 msgs; callback 271). No capture overlap; no fights or experiments.
+- [relationship] Eve, Art, Artemis, Mira and Umbra support Phill exploring something casual with Dina, on stated conditions; Umbra wants a private talk and "talk before another engagement"; Mira's own future conversation is pending.
+- [business] Art (Head of People) wants independent supervision for Dina before anything happens.
+- [wager] The Botanist Bet (terms in callback 271); Dina doesn't know.
+- [rulings] The retired "seventeen" joke slipped twice (Art, `-001` 0002 and 0036).
+
+## ALT-CP-20261119-063 — The hydroponics laboratory; Phill has told his partners about Dina
+**Status:** MERGED by `ALT-SYNC-20261119-148`. Endpoint: `TX-ASC-20261119-001` msg 0053. **The only resume point.**
+
+## ALT-SYNC-20261119-148 — Export "Branch · Refresh completed" (19 Nov)
+**Status:** PARTIAL (all safe known facts merged; older items remain). **Targets:** `00`, `01`, `03`, `05`, `08`, `09`, the Art, Umbra, Mira, Eve and Dina sheets, `vex_inc/08`, callback `271`, `12_TRANSCRIPT_INDEX.md`, `transcripts/packages.yaml` (`TX-ASC-20261119-001` done). New checkpoint `ALT-CP-20261119-063`; next checkpoint sequence `064`.
 **Still open:** as `ALT-SYNC-20261116-140`. Semantic-index backlog: zero.

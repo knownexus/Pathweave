@@ -674,3 +674,7 @@ Owner OOC rulings issued in play (the corrected version controls):
 - **Owner correction (export 0130; `-035` 0002):** **Aeon Clok is not responsible for Nevermore.** The assistant had conflated them and corrected itself (export 0134).
 - **Owner re-grounds:** who knows which facilities (export 0057, 0063: Saelira and Aven explored the botanical facilities; Villy and Jake know the original hydroponics lab; the larger garden was shown to Saelira and Villy; Tonken and Dina are newcomers; Filo is confidential); Tonken and Dina would know an Umbral Lotus (export 0205); "workplace fraternisation" (export 0300).
 - **Not story:** export 0001–0003.
+
+## Corrections and rulings — ALT-SYNC-20261119-148 (source `TX-ASC-20261119-001`, callback 271)
+- **Slip:** the retired "seventeen" joke appears twice in the partners' replies (`TX-ASC-20261119-001` 0002 and 0036).
+- **Not story:** none.

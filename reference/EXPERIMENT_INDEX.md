@@ -2133,3 +2133,12 @@ Location: Phill's facility (library doors for Umbra's attempt)
 Question: Can Villy build something that contains Phill so that Phill cannot press a button outside?
 Result: Rules: follow the spirit; a button sits outside any containment; Phill must exit physically and press it; Villy may do anything to stop him. If Phill wins Villy admits it publicly; if Villy wins he may sometimes throw Phill in the 'timeout box'. Umbra got a free attempt from the library doors and was locked in place at the door frame for an hour.
 Tags: #wager #containment #villy #umbra #phill
+
+## EXP-ASC-0227 — The Botanist Bet: Phill vs his five partners (open)
+Start: TX-ASC-20261119-001 canons/ASCENDANT/transcripts/sessions/2026-11-19/TX-ASC-20261119-001/shard-001_messages-0001-0053.md msg 0025 — "alright. bet. what are the conditions?"
+End:   TX-ASC-20261119-001 canons/ASCENDANT/transcripts/sessions/2026-11-19/TX-ASC-20261119-001/shard-001_messages-0001-0053.md msg 0033 — "I look forward to our paperwork date Art"
+Kind: wager (ongoing) · Status: open; Phill has gone to flirt with Dina · Who: Phill; Eve, Art, Artemis, Mira, Umbra · Told to: not Dina or Tonken
+Location: Vex group chat (Phill in the hydroponics laboratory)
+Question: Will Phill confidently and sincerely tell Dina he is attracted to her without retreating into evasive jokes?
+Result: Phill accepts (msg 0027). He wins by a sincere, confident statement of attraction; he loses by chickening out. Dina's reaction, consent and any kiss are not part of the bet, and no abilities may be used to manufacture a reaction. Win: five individually negotiated affectionate favours; lose: dinner and dessert for all five with Art's apron. Dina doesn't know.
+Tags: #wager #dina #phill #art #umbra #mira #eve #artemis

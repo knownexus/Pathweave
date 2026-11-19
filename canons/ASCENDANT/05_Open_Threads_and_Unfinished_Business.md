@@ -1156,3 +1156,11 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 - **Guest rooms** offered to Tonken and Dina.
 - **Dina's plant allocation** and a one-month review of her journal layout.
 - **Carried:** Crownbranch's care; Villy's avatar lessons.
+
+## Open and closed matters — ALT-SYNC-20261119-148 (source `TX-ASC-20261119-001`, callback 271)
+**Open:**
+- **Phill tells Dina** he's attracted to her and what he wants (casual), and she answers freely. Win or lose, the Botanist Bet doesn't depend on her answer.
+- **Independent supervision for Dina** (Art) before anything happens; disclosure; protection of her job.
+- **Umbra's private conversation** about their future and the Dina question; **Mira's** future conversation.
+- **The Botanist Bet** (prizes: five affectionate favours or a humiliating apron).
+- **The paperwork date with Art.**

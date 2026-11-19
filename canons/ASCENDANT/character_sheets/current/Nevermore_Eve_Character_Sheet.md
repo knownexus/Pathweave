@@ -99,3 +99,6 @@ Independent, thoughtful, affectionate on her own terms, comfortable saying no, a
 
 ## Vex icon (owner request in chat, 2026-11-12, `ALT-SYNC-20261112-118`)
 Established Vex icon: **🏰** (`> 🏰 **Eve:** text`).
+
+## 19 November — ALT-SYNC-20261119-148
+- Told of Phill's interest in Dina: supportive; Dina is not a committee matter; wrote the bet's stakes.

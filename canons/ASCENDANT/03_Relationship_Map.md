@@ -1202,3 +1202,10 @@ Dina has not yet appeared on page; this section records canon relationships and 
 - **Phill ↔ Aeon:** Chosen; equality; Tonken and Dina now know.
 - **Phill ↔ Villy:** the containment wager.
 - **Saelira ↔ Phill:** an independent researcher under a flexible appointment; she sets conditions on Filo.
+
+## Currentization — ALT-SYNC-20261119-148 (source `TX-ASC-20261119-001`, callback 271)
+- **Phill ↔ Dina:** mutual flirtation; Phill wants something casual (not yet said to her); his partners know and support it with conditions.
+- **Phill ↔ Umbra:** she wants a private conversation about their future; "talk before another engagement".
+- **Phill ↔ Mira:** a future-together conversation still owed.
+- **Phill ↔ Art:** conflict-of-interest paperwork and a "paperwork date".
+- **Dina ↔ Art:** Art will arrange independent supervision for Dina before anything happens.

@@ -111,3 +111,6 @@ Phill established a future personal choice conversation with the conscious Syste
 - Tonken's executive appointment (Art's review; board governance).
 - A head for the botanical department.
 - Morenaga to process "SHITS Department" invoices.
+
+## Open items — ALT-SYNC-20261119-148 (source `TX-ASC-20261119-001`, callback 271)
+- Independent supervision for Dina before any romantic involvement with her supervisor (Art, Head of People); conflict-of-interest disclosure.

@@ -174,3 +174,6 @@ Chunk references are `<number> <date>`: callback files `057`–`061` exist for b
 | The timeout-box wager — `268 20261118` | Phill, Villy, Tonken, Dina; Umbra knows her attempt. |
 | Filo — `269 20261118` | Now also **Tonken, Dina and Saelira** (Aven still doesn't know). |
 | Phill's Chosen status — `267 20261118` | Now also Tonken and Dina. |
+
+## Addition — ALT-SYNC-20261119-148
+| Phill's interest in Dina; the Botanist Bet; the shared recordings — `271 20261119` | Phill, Eve, Art, Artemis, Mira, Umbra only. **Not Dina, Tonken, Saelira, Villy, Jake or Aven.** |

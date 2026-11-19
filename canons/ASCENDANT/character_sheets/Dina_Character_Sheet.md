@@ -123,3 +123,6 @@ Primal Hunter: Book 9 Ch 72–77; Book 10 Ch 1–5, 8, 10–12, 15–17, 20–30
 
 ## Story update — ALT-SYNC-20261118-147 (sources `TX-ASC-20261118-028`–`-047`, callbacks 265–270)
 - **18 Nov (`ALT-SYNC-20261118-147`):** hired as a part-time botanical researcher (350 credits/h, 24 h/week); signed an NDA; assigned the healing and antidote plants. Learned Filo, Phill's Chosen status, the Transcendence price test and the rescue method. Joined Vex-chat; her messages to Phill are warm and teasing ("I do like making you smile, Phill"). Defended herself in the "workplace fraternisation" joke ("before you hired me").
+
+## Story update — ALT-SYNC-20261119-148 (source `TX-ASC-20261119-001`, callback 271)
+- **19 Nov:** Phill's five partners now know of her flirtation and that Phill is interested; she doesn't know, nor of the Botanist Bet. Art will arrange independent supervision for her.

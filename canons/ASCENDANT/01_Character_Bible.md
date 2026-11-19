@@ -1952,3 +1952,9 @@ Sources: `TX-ASC-20261108-001`–`-006` (owner export, 551 msgs; callbacks 163�
 - **Tonken:** offered **Executive Director of Botanical Research** (accepted in principle). He gave his word on Filo, will introduce Phill's healing work to Pantheon healers, and thanked Phill again.
 - **Villy:** wager with Phill; set conditions on showing Filo.
 - **Art:** Head of People; registered both appointments and is Phill's HR contact. **Jake:** coined "S.H.I.T.S."; keeps Aven entertained. **Aven:** proposed "Department of Plants and Other Interesting Things".
+
+## 19 November — Phill tells his partners about Dina — ALT-SYNC-20261119-148 (source `TX-ASC-20261119-001`, callback 271)
+- **Phill:** told his five partners he is interested in Dina and wants something casual if she does; asked how each felt. Accepted **the Botanist Bet**. Confirmed he deliberately avoided answering Dina's flirting at first, then teased back; he likes her confidence, her care for nature and that she is normally shy.
+- **Umbra:** supportive but not a blanket yes: a private talk about their future, wants to meet Dina as herself, and expects to be told before any further engagement or relationship becomes serious ("before the wedding invitations go out").
+- **Mira:** supportive; her own conversation with Phill about their future is pending. **Art:** supportive as a girlfriend; as Head of People insists on independent supervision for Dina first. **Artemis:** supportive; honesty with Dina; flirting is not consent. **Eve:** supportive; Dina is not a committee matter.
+- **Dina:** doesn't know her flirtation was shared or about the bet.
