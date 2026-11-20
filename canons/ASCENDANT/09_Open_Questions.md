@@ -340,7 +340,7 @@ Like Section 2, this is **not a question Phill can answer**. It is a documented 
 - What will Umbra and Phill decide in their private conversation?
 
 ## Open questions — ALT-SYNC-20261120-149 (sources `TX-ASC-20261120-001`–`-024`, callbacks 272–279)
-- Did the 0034 kiss happen? (treated as no)
+- When does Phill claim the won Botanist Bet (five negotiated favours)?
 - What possibilities in [Sovereign of the Hunt] were forfeited, and can Phill truly intercept the price?
 - Where and when does Phill confront the Lodestar Matron; does she release the soul?
 - Will Dina agree to Art's arrangement; when do Umbra and Phill have their private talk?

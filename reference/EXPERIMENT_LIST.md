@@ -232,7 +232,7 @@
 | EXP-ASC-0224 | Phill's test of whether Tonken would sell Dina's freedom for knowledge | test of character | completed (Tonken passed) | Phill (examiner), Tonken (subject), Dina | TX-ASC-20261118-036 #0015 |
 | EXP-ASC-0225 | Cutting off an arm and restoring it from a causal backup | demonstration | completed | Phill | TX-ASC-20261118-038 #0004 |
 | EXP-ASC-0226 | The timeout-box wager: Phill vs Villy (ongoing), with Umbra's free attempt | wager (ongoing) | Villy's design not yet delivered; Umbra's free attempt failed | Phill, Villy; Umbra (one attempt) | TX-ASC-20261118-038 #0006 |
-| EXP-ASC-0227 | The Botanist Bet: Phill vs his five partners (open) | wager (ongoing) | open; Phill has gone to flirt with Dina | Phill; Eve, Art, Artemis, Mira, Umbra | TX-ASC-20261119-001 #0025 |
+| EXP-ASC-0227 | The Botanist Bet: Phill vs his five partners (open) | wager | won by Phill (owner, 20 Nov); prize not yet claimed | Phill; Eve, Art, Artemis, Mira, Umbra | TX-ASC-20261119-001 #0025 |
 | EXP-ASC-0228 | The Bobo lexicon: a Nature-aspected mana sphere as a voice | test (ongoing) | partial; Bobo answers, a short lexicon forming | Phill; Bobo, Dina watching | TX-ASC-20261120-003 #0013 |
 | EXP-ASC-0229 | Building Dina a controllable interface to her own bloodline, by covenant | craft | completed | Phill, Dina | TX-ASC-20261120-005 #0012 |
 | EXP-ASC-0230 | Reconstructing the function: [The Forged Origin] and [The Self-Sown Voice] | craft / transcendence | completed; price paid | Phill | TX-ASC-20261120-010 #0001 |

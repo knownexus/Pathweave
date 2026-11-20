@@ -1166,7 +1166,7 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 - **The paperwork date with Art.**
 
 ## Open and closed matters — ALT-SYNC-20261120-149 (sources `TX-ASC-20261120-001`–`-024`, callbacks 272–279)
-**Closed:** Phill tells Dina plainly he is interested and what he wants (the Botanist Bet's terms look met on page; no partner has ruled).
+**Closed:** Phill tells Dina plainly he is interested and what he wants (**the Botanist Bet is won, owner ruling 20 Nov, but not yet claimed**; the five favours remain to be negotiated).
 **Open:**
 - **Dina's agreement to Art's interim arrangement**; Minaga's review; the first kiss; the paperwork date with Art.
 - **Umbra's private talk** about the future and Dina; **Mira's** future conversation.

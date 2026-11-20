@@ -34,13 +34,13 @@ All 1 Nov B-grade facts (Human (B) 350, Adaptive/Curious Spirit of Man, [Evoluti
 **Present:** Phill and Umbra. **In the study (about a minute passes outside):** Villy, Aeon, the Wyrmgod, Valdemar, Jake, Eve, Art, Artemis, Mira, Dina (with Bobo) and Tonken. Aven, Caleb and Saelira were not mentioned this session.
 
 **Just happened (callbacks 272–279):**
-- **Dina:** Phill told her plainly he likes her, about his five partners and that it would be casual (`TX-ASC-20261120-001` 0016–0025). Both want it. **Not yet kissed** on page (she kissed his palm; his 0034 kiss is not depicted). Art drafted an **interim conflict-of-interest arrangement**; **Minaga** oversees it ("Operation Pollination"): Phill is excluded from her pay, performance, discipline and employment; Dina keeps an independent reporting route; she still has to read and agree.
+- **Dina:** Phill told her plainly he likes her, about his five partners and that it would be casual (`TX-ASC-20261120-001` 0016–0025). Both want it. **Not yet kissed**: he leaned in once and **Dina refused** (owner); she later kissed his palm. Art drafted an **interim conflict-of-interest arrangement**; **Minaga** oversees it ("Operation Pollination"): Phill is excluded from her pay, performance, discipline and employment; Dina keeps an independent reporting route; she still has to read and agree.
 - **[The Forged Origin]** (Transcendent, his tenth) and **[The Self-Sown Voice]** (Unique Forged Bloodline, plant communication): made while rebuilding Dina's communication function by covenant. **Price paid:** part of [Sovereign of the Hunt]'s potential and Records. Not public.
 - **The study meeting:** confidentiality; Accords interpretation first, amendment later; nobody makes it a Vex Inc programme. Everyone present, plus Jake, now knows.
 - **Phill's plan:** go to the Holy Church and demand the **Lodestar Matron** release **Ell'Hakan's soul**; if she refuses, challenge her to the death. Jake would be there, and Phill would give him the soul to release. Villy: soon, not in her divine realm, not on Earth. Phill says he could pull a god's true body out of her realm (untested).
 - **The announcement:** only about their love and intent to marry, no mention of the Church. Phill wants Caleb credited and Novi introduced; wedding invites by assassin were suggested.
 
-**Knowledge:** Phill's partners, Villy, Aeon, the Wyrmgod, Valdemar, Dina, Tonken and Jake know [The Forged Origin]. Only Phill's partners, Villy, Dina and Tonken know he can sever costs. Minaga knows only the conflict review. Dina and Tonken still don't know of the Botanist Bet.
+**Knowledge:** Phill's partners, Villy, Aeon, the Wyrmgod, Valdemar, Dina, Tonken and Jake know [The Forged Origin]. Only Phill's partners, Villy, Dina and Tonken know he can sever costs. Minaga knows only the conflict review. **The Botanist Bet is won (owner) but not yet claimed.** Dina and Tonken don't know of it.
 
 - **Carried over:**
   - The siege was won (`FIGHT-ASC-0214`). Valdemar's training is ongoing (`FIGHT-ASC-0216`).

@@ -11,7 +11,7 @@
 - **Voice:** see `../00_VOICE_BLOCKS.md` → "VOICE: Dina" (canonical; don't restate it here). Key locks: **soft, careful and explanatory**; shy with strangers, firm when ethics are at stake; says "Grandpa".
 - **Vex icon:** **none established.** Use the bolded name only; do not invent one (`00b`).
 - **Calls Villy "Vilastromoz"** (owner, 18 Nov 2026); calls Tonken "Grandpa".
-- **Now (20 Nov):** employed at Phill's facility; **mutual interest with Phill**, stated on page in the lotus airlock (`TX-ASC-20261120-001`). He told her about his fiancée and four girlfriends and that it would be casual. **Not yet kissed** on page (she kissed his palm). A conflict-of-interest arrangement (Art drafting, Minaga overseeing) comes first and she has not yet signed it. She now knows Saelira and Aven are alive.
+- **Now (20 Nov):** employed at Phill's facility; **mutual interest with Phill**, stated on page in the lotus airlock (`TX-ASC-20261120-001`). He told her about his fiancée and four girlfriends and that it would be casual. **Not yet kissed**: Phill leaned in once and she refused (owner); she later kissed his palm. A conflict-of-interest arrangement (Art drafting, Minaga overseeing) comes first and she has not yet signed it. She now knows Saelira and Aven are alive.
 - Everything below is dated history; where it conflicts with this portrait or the voice block, those win.
 
 ## Who she is (one paragraph)
