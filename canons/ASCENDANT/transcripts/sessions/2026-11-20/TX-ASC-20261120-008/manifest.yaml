@@ -1,0 +1,33 @@
+schema: pathweave-transcript-package/v1
+transcript_id: TX-ASC-20261120-008
+canon: ASCENDANT
+date: 2026-11-20
+title: GitHub refresh summary
+classification: exact
+status: immutable
+canon_effect: evidence_only
+source_original_name: GitHub_refresh_summary_2026-11-20T01-34-42-014Z_part-008-of-024.md
+source_sha256: 34ab985e80dba34a85ffc925dd660341ad119c4c938f69b8df66e7cdac587ec6
+notes: |
+  Imported from upload GitHub_refresh_summary_2026-11-20T01-34-42-014Z_part-008-of-024.md; 0 immediately repeated byte-identical message blocks removed.
+  Raw upload preserved at canons/ASCENDANT/transcript_archive/source_imports/2026-11-20/GitHub_refresh_summary_2026-11-20T01-34-42-014Z_part-008-of-024.md.
+sharding:
+  target_messages: 100
+  preferred_min_messages: 75
+  preferred_max_messages: 125
+  hard_max_messages: 130
+  preserve_user_assistant_exchange: true
+  range_basis: retained-visible-message-ordinal
+parts:
+  - sequence: 001
+    file: shard-001_messages-0001-0011.md
+    legacy_path: canons/ASCENDANT/transcript_archive/source_imports/2026-11-20/GitHub_refresh_summary_2026-11-20T01-34-42-014Z_part-008-of-024.md
+    legacy_byte_start: 0
+    legacy_byte_end: 25522
+    git_blob: d2156968110222e44d38a67462745b2c5cb82bce
+    bytes: 25522
+    sha256: 34ab985e80dba34a85ffc925dd660341ad119c4c938f69b8df66e7cdac587ec6
+    message_count: 11
+    messages_start: 0001
+    messages_end: 0011
+    boundary_reason: source-end
