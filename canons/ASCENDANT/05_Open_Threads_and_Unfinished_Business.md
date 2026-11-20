@@ -1164,3 +1164,15 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 - **Umbra's private conversation** about their future and the Dina question; **Mira's** future conversation.
 - **The Botanist Bet** (prizes: five affectionate favours or a humiliating apron).
 - **The paperwork date with Art.**
+
+## Open and closed matters — ALT-SYNC-20261120-149 (sources `TX-ASC-20261120-001`–`-024`, callbacks 272–279)
+**Closed:** Phill tells Dina plainly he is interested and what he wants (**the Botanist Bet is won, owner ruling 20 Nov, but not yet claimed**; the five favours remain to be negotiated).
+**Open:**
+- **Dina's agreement to Art's interim arrangement**; Minaga's review; the first kiss; the paperwork date with Art.
+- **Umbra's private talk** about the future and Dina; **Mira's** future conversation.
+- **The Lodestar Matron:** Phill's demand for Ell'Hakan's soul, the venue and timing, the speech; Jake accompanies.
+- **Bloodline Accords:** private interpretation (Aeon, the Wyrmgod, Villy) and confidentiality; no Vex Inc programme.
+- **The price:** which possibilities in [Sovereign of the Hunt] were lost; testing whether he can intercept the price next time.
+- **The engagement announcement** (draft, Caleb credit, Novi introduction, assassin couriers).
+- **Dina's empowered form:** whether Desolation could safely sever her drawback.
+- **Vex paper:** Phill plans to publish the waste-based process.

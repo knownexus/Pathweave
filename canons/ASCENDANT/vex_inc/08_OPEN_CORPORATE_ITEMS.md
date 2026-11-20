@@ -114,3 +114,7 @@ Phill established a future personal choice conversation with the conscious Syste
 
 ## Open items — ALT-SYNC-20261119-148 (source `TX-ASC-20261119-001`, callback 271)
 - Independent supervision for Dina before any romantic involvement with her supervisor (Art, Head of People); conflict-of-interest disclosure.
+
+## Open items — ALT-SYNC-20261120-149 (20 Nov; kiss and bet rulings in `08`/`05`)
+- **Interim conflict-of-interest arrangement** (Art drafting, **Minaga** overseeing): Phill is excluded from Dina's pay, performance, discipline and employment; she has an independent reporting route; her romantic choices never affect her job. Dina still has to read and agree.
+- **Vex Inc paper** (waste-based, Phill's system): known to some of Vex, not public; Phill plans to publish. Dina's employment contract is printed on it.

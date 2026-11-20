@@ -250,3 +250,6 @@ Established Vex icon: **🌑** (`> 🌑 **Umbra:** text`).
 
 ## 19 November — ALT-SYNC-20261119-148
 - Told of Phill's interest in Dina (19 Nov): supportive; wants a private talk about their future and "talk before another engagement"; would like to meet Dina as herself.
+
+## 20 November — ALT-SYNC-20261120-149
+- Helps draft the public engagement announcement with Phill ("just us", no Church); loves wedding invitations via assassin with conditions. Pushes confidentiality arrangements after the Forged Origin disclosure.

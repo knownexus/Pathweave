@@ -161,3 +161,6 @@ Apply the current Character Bible and Relationship Map identity/relationship loc
 
 ## 17 November (continued) — ALT-SYNC-20261117-144 (sources `TX-ASC-20261117-015`–`-024`, callbacks 255–259)
 - Met Tonken. Took Phill's mana-control challenge and was "exceptional"; Phill's output was indistinguishable from sensor noise. Friends with Dina (Tonken's granddaughter; see `Dina_Character_Sheet.md`). Acted as a trial subject for Aven's plant tests.
+
+## 20 November — ALT-SYNC-20261120-149
+- Told the short version of the Forged Origin; will accompany Phill to the Holy Church as his brother and fellow hunter. Ell'Hakan's soul is still held by the Lodestar Matron (owner ruling).

@@ -871,7 +871,7 @@ Wind manipulation, hawk-form flight, "ridiculously powerful" per her own registr
 ### ASCENDANT story facts
 - **Saelira's niece and Aven's cousin.** Her mother is Saelira's half-sister (Tonken's daughter with Yggdrasil). Villy is her half-uncle by marriage (`ALT-SYNC-20261117-144`).
 - **Jake's close friend** from fifty years in the same Nevermore party (Jake, Sylphie, the Fallen King, the Sword Saint). Tonken introduced them and made sure Jake looked out for her. Jake says she told him off repeatedly. Friends only (`TX-ASC-20261117-015`, `TX-ASC-20261118-003`).
-- **Invited by Phill** (18 Nov) through Tonken, who told her only of "unexpected family news" and the invitation to see Phill's botanical work. She agreed to be collected and is **meeting Phill now to go to his facility** (owner). **Not yet on page. She does not yet know** Saelira and Aven are alive.
+- **Invited by Phill** (18 Nov) through Tonken, who told her only of "unexpected family news" and the invitation to see Phill's botanical work. She agreed to be collected and is **meeting Phill now to go to his facility** (owner). **Not yet on page when written; since 18–20 Nov she has met and flirted with Phill and knows Saelira and Aven are alive (see the 20 Nov section).**
 
 ### Portrayal
 - **Shy but not weak.** Soft, polite and hesitant with strangers, fluent and scholarly on plants and multiversal lore, quietly firm when ethics are at stake.
@@ -1958,3 +1958,12 @@ Sources: `TX-ASC-20261108-001`–`-006` (owner export, 551 msgs; callbacks 163�
 - **Umbra:** supportive but not a blanket yes: a private talk about their future, wants to meet Dina as herself, and expects to be told before any further engagement or relationship becomes serious ("before the wedding invitations go out").
 - **Mira:** supportive; her own conversation with Phill about their future is pending. **Art:** supportive as a girlfriend; as Head of People insists on independent supervision for Dina first. **Artemis:** supportive; honesty with Dina; flirting is not consent. **Eve:** supportive; Dina is not a committee matter.
 - **Dina:** doesn't know her flirtation was shared or about the bet.
+
+## 20 November — Dina, [The Forged Origin] and the Matron plan — ALT-SYNC-20261120-149 (sources `TX-ASC-20261120-001`–`-024`, callbacks 272–279)
+- **Phill:** told Dina plainly he likes her, that he has a fiancée and four girlfriends who know, and that he wants something casual (`-001` 0016–0025). Playful, flirtatious and increasingly sincere; asks Art for disclosure paperwork rather than hiding it. He built a communication system and, in doing so, a second Bloodline and a tenth Transcendence; he is shaken by the price but calm and plans before acting. He intends to confront the Lodestar Matron over Ell'Hakan's soul and publicly announce his engagement to Umbra, deliberately keeping the two apart.
+- **Dina:** wants him ("I'm being professional because I very much do"); wants to review Art's arrangement and raise concerns without going through him; has met Art on Vex; shows no shyness about teasing. Her empowered form (larger branching antlers, longer hair with more flowers, a little taller, Bobo as a runed dress) is strong but leaves her weakened for days. Bobo is **her sentient living armour**, not a separate companion; she understands him perfectly.
+- **Umbra:** agrees the engagement announcement is only about them; helps draft it; loves the assassin-courier idea with conditions.
+- **Jake:** told the short version; will accompany Phill to the Church as his brother and fellow hunter, not to take part; Ell'Hakan's soul is still held by the Matron.
+- **Minaga:** independent director overseeing the conflict review; amused.
+- **Villy:** advises soon, not in her divine realm, not on Earth; "you don't need an appointment to threaten someone".
+- **Art:** supportive and exasperated; drafted the interim arrangement; Dina and she are on friendly terms.

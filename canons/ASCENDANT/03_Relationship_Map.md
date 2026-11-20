@@ -1186,7 +1186,7 @@ Dina has not yet appeared on page; this section records canon relationships and 
 - **Dina ↔ Minaga:** he gave her a Mythical branch of the Emerald Forest; she is wary of his teasing. **Dina ↔ Valdemar:** his Colosseum image killed her ten times.
 - **Dina ↔ Artemis:** both Pantheon of Life; Artemis told her about Jake.
 - **Dina ↔ Saelira, Aven, Villy:** aunt (half-aunt), cousin and uncle-by-marriage. **Not yet met on page, and Dina does not yet know they are alive** (owner). She will address Villy as **Vilastromoz**. Saelira: "I'd quite like to meet my niece"; Aven wants her to meet Saelira and see the workshop.
-- **Dina ↔ Phill:** meeting him now (18 Nov, owner) to be taken to his facility. She knows only his name and that he is a researcher with botanical work. Phill is engaged to Umbra, so she is **not** a romantic prospect for him; do not write one.
+- **Dina ↔ Phill:** meeting him now (18 Nov, owner) to be taken to his facility. She knows only his name and that he is a researcher with botanical work. *(Superseded 18–20 Nov: she has since met Phill; see the 20 Nov currentization. No rule bars a romance; follow the story.)*
 - **The Pantheon of Life ↔ Dina:** many in her faction hoped she would bond with Jake to tie the Pantheon to the Order of the Malefic Viper. She refused to play that role.
 
 ## Currentization — ALT-SYNC-20261118-145 (sources `TX-ASC-20261118-015`–`-024`, callbacks 260–264)
@@ -1209,3 +1209,11 @@ Dina has not yet appeared on page; this section records canon relationships and 
 - **Phill ↔ Mira:** a future-together conversation still owed.
 - **Phill ↔ Art:** conflict-of-interest paperwork and a "paperwork date".
 - **Dina ↔ Art:** Art will arrange independent supervision for Dina before anything happens.
+
+## Currentization — ALT-SYNC-20261120-149 (sources `TX-ASC-20261120-001`–`-024`, callbacks 272–279)
+- **Phill ↔ Dina:** mutual interest stated; **casual**, with his five partners aware and supportive; first kiss not yet depicted; a **conflict-of-interest arrangement** (Art drafting, Minaga overseeing) governs her employment first. She wants an independent route to raise concerns.
+- **Dina ↔ Art:** friendly Vex contact (Dina's formal clarification letter; Art: "we're going to get along beautifully").
+- **Phill ↔ Minaga:** independent director overseeing the review; "Operation Pollination" is his name for it.
+- **Phill ↔ Umbra:** engaged; planning a public announcement just about them.
+- **Phill ↔ Jake:** brothers; Jake will accompany him to the Holy Church. **Jake ↔ Lodestar Matron:** hostile (she holds Ell'Hakan's soul).
+- **Phill ↔ Bobo:** Phill can follow Bobo's modulations; Bobo calls him honest and cheeky.

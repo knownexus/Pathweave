@@ -93,3 +93,6 @@ Warm and affectionate but not soft-headed; practical about painful decisions, at
 
 ## 19 November — ALT-SYNC-20261119-148
 - Told of Phill's interest in Dina: supportive; as Head of People wants independent supervision for Dina first; invented "the Botanist Bet" record; paperwork date with Phill.
+
+## 20 November — ALT-SYNC-20261120-149
+- Drafts the interim conflict-of-interest arrangement; exchanges with Dina on Vex ("we're going to get along beautifully"); calls the independent-director idea "a very good idea".

@@ -2,12 +2,12 @@
 
 **BRANCH GUARD:** ASCENDANT persistent canon only. Never use this state to update ROOT.
 
-**Current checkpoint:** ALT-CP-20261119-063 — the hydroponics laboratory in Phill's private facility; Phill has told his partners about Dina and accepted the Botanist Bet
-**Latest sync attempt:** `ALT-SYNC-20261119-148` — PARTIAL (owner export "Branch · Refresh completed" 00:36Z `TX-ASC-20261119-001` indexed; older coverage/provenance remain PENDING).
+**Current checkpoint:** ALT-CP-20261120-064 — the library off Phill's private study; Phill and Umbra are drafting their engagement announcement while the Primordial meeting waits in the study
+**Latest sync attempt:** `ALT-SYNC-20261120-149` — PARTIAL (owner export "GitHub refresh summary" 01:34Z `TX-ASC-20261120-001`..`-024` indexed; older coverage/provenance remain PENDING).
 **Last complete safe-canon sync:** `ALT-SYNC-20261022-033`  
-**Saved endpoint:** `TX-ASC-20261119-001` msg 0053, **the hydroponics laboratory in Phill's private facility**. Phill has told Eve, Art, Artemis, Mira and Umbra (by private Vex group chat) that he is interested in Dina and wants to explore something casual; all five are comfortable, with conditions (see below). He has accepted **the Botanist Bet** and announces he will "go shamelessly flirt with this woman". Dina, Tonken, Saelira and Villy are with him; Aven and Jake are in the larger botanical garden. The next turn is Phill's.
-**Scene status:** paused at the latest indexed evidence. New checkpoint `ALT-CP-20261119-063` at the endpoint.
-**Transcript source:** owner export "Branch · Refresh completed" (2026-11-19T00:36Z, 53 msgs) `TX-ASC-20261119-001` (callback 271), continuing `ALT-CP-20261118-062`. Earlier: callbacks 265–270.
+**Saved endpoint:** `TX-ASC-20261120-024` msg 0018, **the library off Phill's private study**. Phill and Umbra are alone there (one minute outside, five hours inside) and drafting their public engagement announcement. In the study: Villy, Aeon, the Wyrmgod, Valdemar, Jake, Eve, Art, Artemis, Mira, Dina (with Bobo) and Tonken, with the biscuits and drinks Phill left. Phill has just gained the Transcendence [The Forged Origin] and a second Bloodline, [The Self-Sown Voice]. The next turn is Phill's.
+**Scene status:** paused at the latest indexed evidence. New checkpoint `ALT-CP-20261120-064` at the endpoint.
+**Transcript source:** owner export "GitHub refresh summary" (2026-11-20T01:34Z, 356 msgs) `TX-ASC-20261120-001`..`-024` (callbacks 272–279), continuing `ALT-CP-20261119-063`. Earlier: callbacks 265–271.
 **Import provenance:** `reference/2026-11-15_Shadow_Model_Trust_And_Fiancee_Promotion.md` is the event record for the promoted sandbox; never quote the missing replies.
 **Rotation note:** the exact state before this rotation (including the superseded CP034 endpoint section, removed here so it can't be mistaken for a resume point) is in `state_archive/00_CURRENT_STATE_THROUGH_ALT-CP-20261113-051.md` (Git blob `afdf45c02ebb7c612de0c75049bccab9f989df51`); the CP033 state is in `state_archive/00_CURRENT_STATE_THROUGH_ALT-CP-20261102-033.md`. **The only resume point is the Resume instruction below.**
 
@@ -27,27 +27,20 @@ All 1 Nov B-grade facts (Human (B) 350, Adaptive/Curious Spirit of Man, [Evoluti
 - Jake Thayne's Academy seal was removed by Phill with Jake's approval when he put on the Aegis. Jake means to re-seal his combat experience before they go back, then take it off again for his fight with Phill.
 - The Aegis AI is **Horizon** (named by Jake, 2 November). The Aegis is the suit; Horizon is the AI.
 
-## Resume instruction — ALT-SYNC-20261119-148
+## Resume instruction — ALT-SYNC-20261120-149
 
-**Location:** the hydroponics laboratory in Phill's private facility (the production lab with the sealed Filo unit; **no 300:1 dilation in the botanical labs**). Private: real names.
+**Location:** the library off Phill's private study (the study library; one minute outside is five hours inside). Private: real names.
 
-**Present:** Phill, **Dina** (with **Bobo**), **Tonken**, Saelira and Villy.
+**Present:** Phill and Umbra. **In the study (about a minute passes outside):** Villy, Aeon, the Wyrmgod, Valdemar, Jake, Eve, Art, Artemis, Mira, Dina (with Bobo) and Tonken. Aven, Caleb and Saelira were not mentioned this session.
 
-Eve, Art, Artemis, Mira and Umbra are elsewhere in the facility and participating only via private Vex group chat.
+**Just happened (callbacks 272–279):**
+- **Dina:** Phill told her plainly he likes her, about his five partners and that it would be casual (`TX-ASC-20261120-001` 0016–0025). Both want it. **Not yet kissed**: he leaned in once and **Dina refused** (owner); she later kissed his palm. Art drafted an **interim conflict-of-interest arrangement**; **Minaga** oversees it ("Operation Pollination"): Phill is excluded from her pay, performance, discipline and employment; Dina keeps an independent reporting route; she still has to read and agree.
+- **[The Forged Origin]** (Transcendent, his tenth) and **[The Self-Sown Voice]** (Unique Forged Bloodline, plant communication): made while rebuilding Dina's communication function by covenant. **Price paid:** part of [Sovereign of the Hunt]'s potential and Records. Not public.
+- **The study meeting:** confidentiality; Accords interpretation first, amendment later; nobody makes it a Vex Inc programme. Everyone present, plus Jake, now knows.
+- **Phill's plan:** go to the Holy Church and demand the **Lodestar Matron** release **Ell'Hakan's soul**; if she refuses, challenge her to the death. Jake would be there, and Phill would give him the soul to release. Villy: soon, not in her divine realm, not on Earth. Phill says he could pull a god's true body out of her realm (untested).
+- **The announcement:** only about their love and intent to marry, no mention of the Church. Phill wants Caleb credited and Novi introduced; wedding invites by assassin were suggested.
 
-**Elsewhere:** Aven and Jake in the larger botanical garden; Caleb (last seen in Aven's workshop).
-
-**Just happened (callback 271):**
-- **Phill asked his partners** about pursuing something with Dina. **All five support him exploring it**, on these conditions:
-  - **Casual, and honest with Dina about that** before anything progresses (Artemis, Mira, Umbra). Phill clarified "casual/fun, not a relationship per se"; he hasn't discussed it with Dina yet.
-  - **Dina must be free to say no**; she is not "a subject of collective approval" (Eve, Artemis).
-  - **Art (Head of People):** Dina reports to Phill, so independent supervision, disclosure and protection of Dina's job **before anything happens**.
-  - **Umbra:** a private conversation about their future; she wants to meet Dina as herself; if it becomes more, **talk first, before another engagement**. **Mira:** her own future conversation with Phill is still pending.
-- **The Botanist Bet** (accepted): Phill wins if he confidently and sincerely tells Dina he's attracted to her without evasive jokes; loses if he chickens out; Dina's reaction, consent and any kiss are **not** part of it, and no abilities may be used to manufacture a reaction. Win: five individually negotiated affectionate favours; lose: dinner and dessert for five in Art's apron. **Dina doesn't know.**
-- **A paperwork date with Art** is on the cards ("I look forward to our paperwork date").
-- Phill shared two recordings of the dome flirtation with them (Tonken present), and said he already used a hunting line and Dina liked it.
-
-**Knowledge:** Eve, Art, Artemis, Mira and Umbra now know Phill's interest and have seen two scenes with Dina. Dina and Tonken don't know the partners have been told, or about the bet.
+**Knowledge:** Phill's partners, Villy, Aeon, the Wyrmgod, Valdemar, Dina, Tonken and Jake know [The Forged Origin]. Only Phill's partners, Villy, Dina and Tonken know he can sever costs. Minaga knows only the conflict review. **The Botanist Bet is won (owner) but not yet claimed.** Dina and Tonken don't know of it.
 
 - **Carried over:**
   - The siege was won (`FIGHT-ASC-0214`). Valdemar's training is ongoing (`FIGHT-ASC-0216`).
@@ -61,4 +54,4 @@ Eve, Art, Artemis, Mira and Umbra are elsewhere in the facility and participatin
   - **Phill:** a fresh B-grade. **Valdemar:** human.
   - **Jake** never says "Umby". Consent is proportionate (`07a` §25). The `07a` §17–24 anti-drift rules apply.
 
-**Exact endpoint** `TX-ASC-20261119-001` msg 0053 (in the hydroponics laboratory in Phill's private facility; Vex group chat): Phill: "right. im going to go shamelessly flirt with this woman before you all convince me to start dating her". Umbra: "If you accidentally acquire another girlfriend, I expect you to tell us before the wedding invitations go out." Art: "YOU STILL HAVE TO ACTUALLY TELL HER YOU'RE INTERESTED TO WIN THE BET. Making her turn green doesn't count!" Mira: "LOVE YOU! NOW GO GET FLIRTED AT!" The next turn is Phill's. No recap or advancement until RP resumes.
+**Exact endpoint** `TX-ASC-20261120-024` msg 0018 (in the library off Phill's private study): Umbra, mid-draft of the announcement, says: "Are you suggesting that we use some of the multiverse's finest assassins as glorified wedding couriers?" The next turn is Phill's. No recap or advancement until RP resumes.
