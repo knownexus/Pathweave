@@ -678,3 +678,11 @@ Owner OOC rulings issued in play (the corrected version controls):
 ## Corrections and rulings — ALT-SYNC-20261119-148 (source `TX-ASC-20261119-001`, callback 271)
 - **Slip:** the retired "seventeen" joke appears twice in the partners' replies (`TX-ASC-20261119-001` 0002 and 0036).
 - **Not story:** none.
+
+## Corrections and rulings — ALT-SYNC-20261120-149 (sources `TX-ASC-20261120-001`–`-024`, callbacks 272–279)
+- **Loader:** the saved state's label "By Vex only" was read as a person named "By" (`TX-ASC-20261120-001`). Reworded; the state no longer uses that label.
+- **Bobo is Dina's living wooden armour**, not a separate walking companion; he doesn't move independently (owner, `-004` 0022).
+- **Jake has not recovered Ell'Hakan's soul; the Lodestar Matron holds it** (owner, `-017` 0005).
+- **First kiss:** Phill's message at `-001` 0034 describes a kiss that no reply depicts; later scenes treat it as not yet happened. Treat as **not yet happened** unless the owner says otherwise.
+- **Dina's `current/` mirror** was stale (meeting Phill "now"; "never a romantic prospect"); updated.
+- **Transcendence count:** now 10.

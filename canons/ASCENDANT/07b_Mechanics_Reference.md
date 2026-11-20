@@ -1133,5 +1133,11 @@ Owner OOC (`TX-ASC-20261108-013` msg 0009, `-016` msg 0015) confirms that the fo
 - **Causal backup (Phill, demonstrated `EXP-ASC-0225`):** he can sever a limb and restore it from a causal backup; the limb and blood vanish.
 - **Causal reconstruction (reported, `EXP-ASC-0223`):** restores a body or part to a state before the damage, alone or with the surrounding connections; easier with the earlier state known.
 - **Dependency mapping (`EXP-ASC-0222`):** Phill's device maps **third-order** dependencies; the cost is O(n!), so beyond that building a new body is cheaper.
-- **Transcendences:** 9, with 2 in progress. His price-avoidance (cost severed, or looped into activation) is told in full to Tonken and Dina.
+- **Transcendences:** 10 ([The Forged Origin], 20 Nov), with 2 in progress. His price-avoidance (cost severed, or looped into activation) is told in full to Tonken and Dina.
 - **The price-avoidance knowledge** is reproducible beyond Phill and could apply to others; it is withheld.
+
+## Bloodline creation — ALT-SYNC-20261120-149
+- **[The Forged Origin] (`TX-ASC-20261120-013`):** makes a genuinely new Bloodline in a compatible Truesoul from a manually reproduced capability; the bearer's own Records, not the source's, are its foundation; the maker pays a proportionate share of their own Bloodline potential and Records.
+- **Covenant interface (`TX-ASC-20261120-005`, `-006`):** a temporary covenant lets Phill locate where a Bloodline lives in the other person's truesoul and build an interface they control; either may end it; it never reaches the Bloodline itself.
+- **Bloodline Accords:** protect holders from coercive research and forced breeding; whether they cover forcing someone to create Bloodlines is **unsettled**. Interpretation first, amendment later.
+- **Divine-realm severing (claimed, untested, `EXP-ASC-0231`):** Phill says he could reach a god's true body through an avatar, sever its link to its realm and relocate it; causal, not spatial.

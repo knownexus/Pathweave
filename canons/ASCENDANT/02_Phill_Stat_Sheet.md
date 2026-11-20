@@ -15,11 +15,11 @@
 | Race | Human (B) — Level 350 (evolved from Human (C) 1 Nov) |
 | Class | Relentless Hunter of the Living Principle — B-grade — Level 350 |
 | Profession | Crafter of Unbound Worth — B-grade — Level 351 (evolved from Crafter of Worthy Prey 1 Nov; first new level 351) |
-| Bloodline | Sovereign of the Hunt (B-grade evolved, 1 Nov) |
+| Bloodline | Sovereign of the Hunt (B-grade evolved, 1 Nov); **[The Self-Sown Voice]** (Unique Forged Bloodline, 20 Nov) |
 | Blessing / Divine | True Blessing of Aeon Clok; Chosen of Aeon Clok |
 | Affinities | Shadow / Darkness; Desolation |
 | Combat profile | Bow and paired short swords, about 50/50 |
-| Transcendences | 9 (Hunter's Answer, Desolation of Connection, Convergence of the Relentless Hunt, Precognative Analysis, Wounds the Soul Remembers, Identify Beyond Names, The Hunt Takes What Is Returned, Instincts of the Unwritten Hunt, Stride Through Cause and Connection) |
+| Transcendences | 10 (Hunter's Answer, Desolation of Connection, Convergence of the Relentless Hunt, Precognative Analysis, Wounds the Soul Remembers, Identify Beyond Names, The Hunt Takes What Is Returned, Instincts of the Unwritten Hunt, Stride Through Cause and Connection, **The Forged Origin** (20 Nov)) |
 | Cognition | 2,048 comfortable threads, each about twice as fast (see §1.3, ALT-SYNC-20261027-046) |
 | Unspent Free Points | 0 |
 
@@ -109,7 +109,7 @@ Percentage stack: base ×1.85 (10 + 30 + 10 + 5 + 30 percent). Racial skills add
 | B-grade Evolution Challenge | **Complete** — credited retroactively to the Nevermore Endless Labyrinth Section 275 victory over a True Peak B-grade |  
 | Latest Class skill gains | [The Hunt Has No Prescribed Form] (DIVINE) and [The Hunt Proves Its Own Reach] (DIVINE), CP024; [Dominion of the Horizonless Hunt] (Mythical) evolution, CP024 |  
 | Profession | Crafter of Unbound Worth — B-grade — Level 351 (evolved from Crafter of Worthy Prey 1 Nov; first new level 351) |  
-| Bloodline | Sovereign of the Hunt (B-grade evolved, 1 Nov) |  
+| Bloodline | Sovereign of the Hunt (B-grade evolved, 1 Nov); **[The Self-Sown Voice]** (Unique Forged Bloodline, 20 Nov) |  
 | Affinities | Shadow / Darkness; Desolation |  
 | Combat profile | Bow / paired short swords, approximately 50/50 |  
 | Blessing | True Blessing of Aeon Clok (Blessing – True) |  
@@ -213,7 +213,7 @@ Percentage stack: base ×1.85 (10 + 30 + 10 + 5 + 30 percent). Racial skills add
 
 **Equipment re-levelled:** the +60,217 total is unchanged. Water-filling the effective values gives a common level of about 69,432 for Strength, Endurance, Vitality, Toughness, Wisdom and Intelligence (Wisdom and Intelligence are 1 lower by rounding); Agility, Perception and Willpower are already above it and get none.
 
-### 1.3 Transcendent abilities (confirmed count: 9 — [Precognative Analysis] sixth; [Wounds the Soul Remembers] seventh; [Instincts of the Unwritten Hunt] eighth; [Stride Through Cause and Connection] ninth)
+### 1.3 Transcendent abilities (confirmed count: **10** after [The Forged Origin], 20 Nov; the 9 listed here — [Precognative Analysis] sixth; [Wounds the Soul Remembers] seventh; [Instincts of the Unwritten Hunt] eighth; [Stride Through Cause and Connection] ninth)
 
 #### ALT Current Mechanical Update — ALT-SYNC-20261010-009
 - Confirmed Transcendences remain **9**; stable demonstrated cognition remains **1,024 concurrent threads**. *(Superseded 27 October, `ALT-SYNC-20261027-046`: comfortable capacity is now 2,048 threads, each about twice as fast; 1,024 was his earlier comfortable configuration.)*
@@ -280,6 +280,14 @@ During the continuing consensual Eve/Nevermore shared-weave state and subsequent
 **Rarity:** TRANSCENDENT
 
 Live ALT evolution of Divine [Stride Along the Paths Between]. Genuine connections remain traversable paths; the evolved skill additionally recognizes sufficiently established self-generated event/consequence relationships as traversable causal structure. Demonstrated uses include delayed consequence maturity, relocated/mirrored terminal endpoints, persistence after severing continuing dependency once sufficiently established, and continuity reconciliation when a retained source remains required at a relocated contact/endpoint. It does not create actions, force or consequences; grant unrestricted time/causal authority; override another person’s agency; or automatically defeat superior Records/authority, inaccessible paths, contradiction, non-separable generation or insufficient understanding. Current Aeon tests show a delayed event has temporal progression of its own: freezing Phill alone does not pause it, while freezing the operative event structure does; a matured process may remain overdue while execution is temporally unavailable.
+
+#### [The Forged Origin]
+
+**Rarity:** TRANSCENDENT · established 20 Nov 2026 (`ALT-SYNC-20261120-149`, `TX-ASC-20261120-013`, callback 275). **Tenth Transcendence** (earlier counts of 9 are superseded).
+
+Allows Phill to establish a genuine, independently originated Bloodline through deliberate reconstruction of its underlying principles: an artificially developed capability, made by understanding and manual reproduction, becomes an innate expression of a **compatible Truesoul**, with its own identity, Records and potential. It does **not** transfer another's Bloodline, identity or Records. **Price:** each successful creation permanently sacrifices a proportionate portion of Phill's own Bloodline potential and accumulated Records of adaptation.
+
+**First use:** [The Self-Sown Voice] (Unique · Forged Bloodline): an innate faculty for perceiving and communicating with botanical life, independent of [Sovereign of the Hunt] and of Dina's Bloodline; it persists without the construct he built. The first-origin price is **paid**: part of [Sovereign of the Hunt]'s adaptive potential and dormant adaptation Records. Phill's estimate: peak-level B-grade Records remain, [Sovereign of the Hunt] is no weaker, but its next evolution may be delayed. He believes he could intercept the price next time and could make a compatible, safe Bloodline for another person; nothing of that is tested. Not public. Compatibility, consent and the recipient's independent identity remain real constraints (Artemis); no Vex Inc programme and no obligation to create Bloodlines (Art, Eve).
 
 **Note:** [The Hunt Takes What Is Returned] and later Transcendences postdate the original `Phill_Current_Skill_Sheet_AI_Reference.md`; they are maintained here on the authority of later verified story/live-canon sources under this document's stated priority rules.  
 ### ALT-SYNC-20261003-002 — current demonstrated technique clarifications  

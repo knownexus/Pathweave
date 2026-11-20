@@ -1965,3 +1965,12 @@ Continuing from CP039 (sources: `TX-ASC-20261108-001`–`-006` (owner export, 55
 4. **The dome:** Desolation of Connection, the rescue, the causal-backup demonstration; the wager.
 5. **Contracts:** Dina's (and Saelira's) appointments; the Umbral Lotus; Filo shown.
 6. **Endpoint (`ALT-CP-20261118-062`):** workplace fraternisation; Dina's first Vex messages.
+
+## 20 November — ALT-SYNC-20261120-149 / ALT-CP-20261120-064 (sources `TX-ASC-20261120-001`–`-024`, callbacks 272–279)
+1. **The airlock:** Phill tells Dina he likes her, about his partners, and that it would be casual.
+2. **Disclosure:** Art and Minaga arrange independent supervision; "Operation Pollination".
+3. **The verdant vista:** Phill's first guest there; the plant covenants.
+4. **The meadow:** recordings, the paper joke, the reconstruction of Dina's communication function.
+5. **The Forged Origin:** the second Bloodline and tenth Transcendence; the price.
+6. **The study meeting:** the price, the Accords, reputation, Jake told; the Lodestar Matron plan.
+7. **Endpoint (`ALT-CP-20261120-064`):** the library with Umbra, drafting the engagement announcement.

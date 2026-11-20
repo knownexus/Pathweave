@@ -148,3 +148,6 @@ Phill discarded the first generated Villy arrival; the corrected replay controls
 
 ## 18 November (continued) — ALT-SYNC-20261118-147 (sources `TX-ASC-20261118-028`–`-047`, callbacks 265–270)
 - Holds a standing wager with Phill on a containment he can't escape. Advised confidentiality before showing Filo. Watches Saelira and Tonken's work with the institute.
+
+## 20 November — ALT-SYNC-20261120-149
+- Advises Phill to confront the Lodestar Matron soon but not in her divine realm and not on Earth; "you don't need an appointment to threaten someone"; insists on understanding the Forged Origin price before any second creation.

@@ -177,3 +177,7 @@ Chunk references are `<number> <date>`: callback files `057`–`061` exist for b
 
 ## Addition — ALT-SYNC-20261119-148
 | Phill's interest in Dina; the Botanist Bet; the shared recordings — `271 20261119` | Phill, Eve, Art, Artemis, Mira, Umbra only. **Not Dina, Tonken, Saelira, Villy, Jake or Aven.** |
+
+## Addition — ALT-SYNC-20261120-149
+| [The Forged Origin] and [The Self-Sown Voice] — `275`, `276` | Phill, Umbra, Eve, Art, Artemis, Mira, Villy, Aeon, the Wyrmgod, Valdemar, Dina, Tonken, Jake (short version). **Not Minaga, Caleb, Aven, Saelira or anyone outside.** Only partners, Villy, Dina and Tonken know he can sever costs. |
+| The Lodestar Matron plan — `277`–`279` | The study attendees; the study attendees also know a public engagement announcement is planned; its text is Phill's and Umbra's. |

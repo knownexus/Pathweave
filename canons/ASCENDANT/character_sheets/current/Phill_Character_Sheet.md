@@ -251,3 +251,6 @@ Apply the current Character Bible and Relationship Map identity/relationship loc
 ## 18 November (continued) — ALT-SYNC-20261118-147 (sources `TX-ASC-20261118-028`–`-047`, callbacks 265–270)
 - Hired Dina and appointed Saelira; offered Tonken an executive role. Disclosed his Chosen status, Transcendence price-avoidance, causal backup and the rescue method to Tonken and Dina.
 - Teased Dina (mutual); sent her Vex messages. Set a containment wager with Villy.
+
+## 20 November — ALT-SYNC-20261120-149
+- Told Dina he likes her and that it would be casual; arranged independent oversight via Art and Minaga. Built a plant-communication system, then gained **[The Forged Origin]** (tenth Transcendence) and **[The Self-Sown Voice]** (Forged Bloodline); price paid from [Sovereign of the Hunt]. Plans to demand the Lodestar Matron release Ell'Hakan's soul; announces his engagement with Umbra first. Callbacks 272–279.

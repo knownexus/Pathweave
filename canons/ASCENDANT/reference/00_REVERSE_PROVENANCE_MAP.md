@@ -144,3 +144,6 @@ Chunk references are `<number> <date>` (see the note in `00_CALLBACK_KNOWLEDGE_B
 | Library tour; Dina and Saelira hired; Vex Institute; Aeon's Chosen; the price test; the dome and Desolation disclosure; the wager; Filo shown; workplace fraternisation | `00`; `01`; `03`; `04`; `05`; `06`; `07b`; `08`; `09`; `10_World_Glossary.md`; the Phill, Dina and Villy sheets; `vex_inc/05`, `07`, `08`; the crafting and facility records | `265`–`270 20261118` | `TX-ASC-20261118-028`–`-047` (and CAP 164–166: `-025`–`-027`) | Labs and library: Phill, Tonken, Dina, Bobo, Saelira, Aven, Villy, Jake. The dome: Phill, Tonken, Dina only. |
 
 | Phill tells his partners about Dina; the Botanist Bet | `00`; `01`; `03`; `05`; `08`; `09`; `vex_inc/08`; the Dina, Umbra, Mira, Art and Eve sheets | `271 20261119` | `TX-ASC-20261119-001` | A private Vex group: Phill, Eve, Art, Artemis, Mira, Umbra. |
+
+
+| Dina, Minaga's review, [The Forged Origin], the study meeting, the Matron plan, the engagement announcement | `00`; `01`; `02`; `03`; `04`; `05`; `07b`; `08`; `09`; `10`; `vex_inc/08`; the Phill, Dina, Umbra, Jake, Villy, Minaga and Art sheets | `272`–`279` `20261120` | `TX-ASC-20261120-001`–`-024` | Mostly private; the study meeting and its confidentiality. |

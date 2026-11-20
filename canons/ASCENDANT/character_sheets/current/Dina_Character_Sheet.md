@@ -11,7 +11,7 @@
 - **Voice:** see `../00_VOICE_BLOCKS.md` → "VOICE: Dina" (canonical; don't restate it here). Key locks: **soft, careful and explanatory**; shy with strangers, firm when ethics are at stake; says "Grandpa".
 - **Vex icon:** **none established.** Use the bolded name only; do not invent one (`00b`).
 - **Calls Villy "Vilastromoz"** (owner, 18 Nov 2026); calls Tonken "Grandpa".
-- **Now:** **meeting Phill now to be taken to Phill's facility** (owner, 18 Nov 2026); not yet on page. Tonken told her only of "unexpected family news" and that "a young researcher named Phill" invited her to see his botanical work [S `TX-ASC-20261118-003`]. **She does not yet know** Saelira and Aven are alive or that she has an aunt and cousin waiting.
+- **Now (20 Nov):** employed at Phill's facility; **mutual interest with Phill**, stated on page in the lotus airlock (`TX-ASC-20261120-001`). He told her about his fiancée and four girlfriends and that it would be casual. **Not yet kissed** on page (she kissed his palm). A conflict-of-interest arrangement (Art drafting, Minaga overseeing) comes first and she has not yet signed it. She now knows Saelira and Aven are alive.
 - Everything below is dated history; where it conflicts with this portrait or the voice block, those win.
 
 ## Who she is (one paragraph)
@@ -38,17 +38,17 @@ A druid who grew up in a greenhouse among plants, taught by Tonken from childhoo
 - **Sylphie:** "the sweetest"; Dina is protective of her [C 12.64.57].
 - **Fallen/Forest King:** respectful; examined his reborn body [C 16.15.40].
 - **Minaga:** wary of his teasing, but accepted his gift [C 16.14.45, 10.54.44].
-- **Saelira, Aven, Villy:** aunt, cousin and uncle-by-marriage; **not yet met on page**. She addresses Villy as **Vilastromoz**.
-- **Phill:** meeting him now. Knows only his name, that he is a researcher with botanical work, and that he invited her [S].
+- **Saelira, Aven, Villy:** aunt, cousin and uncle-by-marriage; met on page 18 Nov. She addresses Villy as **Vilastromoz**.
+- **Phill:** flirting both ways; he likes her confidence and her care for plants; she wants him and is being professional so she can keep working there. His partners know (she has met Art on Vex).
 
 ## Knowledge safeguards
 - **Knows (from canon):** the Nevermore years and everything she witnessed (the Karmic Plague floors, Jake's lack of nature affinity, his strong Bloodline, the Fallen King's death and rebirth, Oras's arrival); Jake and Artemis's relationship; Yggdrasil's and Tonken's aims for her.
-- **Knows (from this story):** only what Tonken told her: "unexpected family news" and Phill's invitation. **She does not yet know Saelira and Aven are alive** (owner, 18 Nov 2026); she learns it on page.
-- **Does not know:** that Saelira and Aven are alive, who Phill really is, his Authority and craft abilities, the Aegis, the Odyssey Suit, the Vex Inc structure, Umbra's identity, or the private Villy–Phill matters (isolated thread, avatars). Not told unless the scene says so.
+- **Knows (from this story):** everything on page to 20 Nov: Phill's partners and engagement, the Desolation demonstration, Saelira and Aven, the covenant work, the Botanist Bet only by implication (she **doesn't** know of it), and, from the study meeting, [The Forged Origin] and its price (confidential).
+- **Does not know:** the Botanist Bet, the Aegis, the Odyssey Suit, Umbra's full identity beyond what was said on page, or the private Villy–Phill matters (isolated thread, avatars) unless a scene says so.
 - **Tonken** knows Saelira and Aven are alive (17 Nov) and is her source for family news [S].
 
 ## Portrayal locks
-- Never romantic with Jake; never a romantic prospect for Phill (engaged to Umbra, `01`/`03`).
+- Never romantic with Jake. (The earlier "never a romantic prospect for Phill" line was unsourced and has been removed; follow the story.)
 - Never invents System skill names, rarities or Bobo dialogue beyond a rumble.
 - Never meek to the point of silence once she knows someone; never loud. Her anger is quiet and resolute.
 - Never the "healer who doesn't fight": she is one of her party's best defenders and has real offence.

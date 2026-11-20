@@ -2142,3 +2142,39 @@ Location: Vex group chat (Phill in the hydroponics laboratory)
 Question: Will Phill confidently and sincerely tell Dina he is attracted to her without retreating into evasive jokes?
 Result: Phill accepts (msg 0027). He wins by a sincere, confident statement of attraction; he loses by chickening out. Dina's reaction, consent and any kiss are not part of the bet, and no abilities may be used to manufacture a reaction. Win: five individually negotiated affectionate favours; lose: dinner and dessert for all five with Art's apron. Dina doesn't know.
 Tags: #wager #dina #phill #art #umbra #mira #eve #artemis
+
+## EXP-ASC-0228 — The Bobo lexicon: a Nature-aspected mana sphere as a voice
+Start: TX-ASC-20261120-003 canons/ASCENDANT/transcripts/sessions/2026-11-20/TX-ASC-20261120-003/shard-001_messages-0001-0025.md msg 0013 — "firm a small ball of nature aspected mana"
+End:   TX-ASC-20261120-004 canons/ASCENDANT/transcripts/sessions/2026-11-20/TX-ASC-20261120-004/shard-001_messages-0001-0027.md msg 0005 — "self. Like/appreciate. You"
+Kind: test (ongoing) · Status: partial; Bobo answers, a short lexicon forming · Who: Phill; Bobo, Dina watching
+Location: The hydroponics laboratory then the Umbral Lotus chamber
+Question: Can Phill communicate with Bobo by shaping a Nature-aspected mana sphere to Bobo's own modulations?
+Result: Phill matches Bobo's affirmative pattern, then a second pattern, switches between them and reproduces the low rumble; Bobo answers each. Phill builds short sequences from past rumbles (self, like/appreciate, you). Dina understands Bobo fully; Bobo is her living armour.
+Tags: #bobo #dina #mana #communication #phill
+
+## EXP-ASC-0229 — Building Dina a controllable interface to her own bloodline, by covenant
+Start: TX-ASC-20261120-005 canons/ASCENDANT/transcripts/sessions/2026-11-20/TX-ASC-20261120-005/shard-001_messages-0001-0019.md msg 0012 — "I would create a temporary covenant with you"
+End:   TX-ASC-20261120-006 canons/ASCENDANT/transcripts/sessions/2026-11-20/TX-ASC-20261120-006/shard-001_messages-0001-0014.md msg 0003 — "yes, yes I can understand them"
+Kind: craft · Status: completed · Who: Phill, Dina · Watching: Bobo, the plants
+Location: The verdant vista
+Question: Can Phill let someone else share a bloodline's function without copying it?
+Result: A temporary covenant lets Phill find her bloodline in her truesoul and build an interface she owns and controls; Phill can only remove it. Dina withdraws it entirely and re-accepts a second identical covenant; the second set of connections gives Phill plant communication without reaching her bloodline.
+Tags: #covenant #bloodline #dina #phill #plants
+
+## EXP-ASC-0230 — Reconstructing the function: [The Forged Origin] and [The Self-Sown Voice]
+Start: TX-ASC-20261120-010 canons/ASCENDANT/transcripts/sessions/2026-11-20/TX-ASC-20261120-010/shard-001_messages-0001-0014.md msg 0001 — "compare my stored causal state to my current one"
+End:   TX-ASC-20261120-013 canons/ASCENDANT/transcripts/sessions/2026-11-20/TX-ASC-20261120-013/shard-001_messages-0001-0011.md msg 0011 — "I established a new transcendant ability"
+Kind: craft / transcendence · Status: completed; price paid · Who: Phill · Watching: Dina, Bobo, the plants
+Location: The verdant vista; then Phill's study
+Question: Can Phill reproduce a bloodline's resultant function in his own soul, and what does that make?
+Result: Phill rebuilds a limited translation and communication matrix with 1,500 threads, adds the Records of his own experiments, and gains the Transcendent [The Forged Origin] and a second, Unique Forged Bloodline [The Self-Sown Voice]. Price: a permanent proportional part of [Sovereign of the Hunt]'s potential and Records, collected before he could intervene.
+Tags: #transcendence #bloodline #price #phill #dina
+
+## EXP-ASC-0231 — Dragging a god's true body from her realm (claimed, untested)
+Start: TX-ASC-20261120-021 canons/ASCENDANT/transcripts/sessions/2026-11-20/TX-ASC-20261120-021/shard-001_messages-0001-0012.md msg 0001 — "Hypothetical in that I've never done it"
+End:   TX-ASC-20261120-021 canons/ASCENDANT/transcripts/sessions/2026-11-20/TX-ASC-20261120-021/shard-001_messages-0001-0012.md msg 0007 — "she chooses to use an avatar in a fight to the death"
+Kind: claim (untested) · Status: claimed, never done · Who: Phill · Told to: Villy, Jake, the Wyrmgod, Artemis, Aeon, Valdemar, Umbra, Dina, Tonken
+Location: Phill's study
+Question: Could Phill reach through an avatar, sever the true body's connection to its divine realm and relocate it?
+Result: Phill says he is pretty sure he could: causal and relational, not spatial; he has only used weaker forms (his wards, the trap on Villy). An avatar duel would be the goddess's choice, not a change to a challenge to the death.
+Tags: #claim #gods #avatar #desolation #phill

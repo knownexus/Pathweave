@@ -338,3 +338,9 @@ Like Section 2, this is **not a question Phill can answer**. It is a documented 
 - What will Dina say when Phill tells her? What does Art's independent-supervision arrangement look like?
 - Does Phill's "casual" survive contact with Dina?
 - What will Umbra and Phill decide in their private conversation?
+
+## Open questions — ALT-SYNC-20261120-149 (sources `TX-ASC-20261120-001`–`-024`, callbacks 272–279)
+- Did the 0034 kiss happen? (treated as no)
+- What possibilities in [Sovereign of the Hunt] were forfeited, and can Phill truly intercept the price?
+- Where and when does Phill confront the Lodestar Matron; does she release the soul?
+- Will Dina agree to Art's arrangement; when do Umbra and Phill have their private talk?

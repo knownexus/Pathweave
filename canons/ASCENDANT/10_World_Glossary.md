@@ -661,3 +661,11 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 - **Causal backup** — Phill's stored state he restores a limb from. (export 0173)
 - **Complexity level** — a 1–N care rating shown under each bay's coloured marker (green harvesting, blue research, white reserve). (export 0252)
 - **S.A.E.L.I.R.A.** — Saelira's job title, an acronym. (export 0099, 0270)
+
+## Additions — ALT-SYNC-20261120-149
+- **[The Forged Origin]** — Phill's tenth Transcendence; creates genuine new Bloodlines at a price. (`TX-ASC-20261120-013`)
+- **[The Self-Sown Voice]** — Phill's second, Unique Forged Bloodline (plant communication). (`-013` 0005)
+- **Operation Pollination** — Minaga's name for Phill and Dina's conflict-of-interest review. (`-002` 0001)
+- **Bloodline Accords** — treaty protecting Bloodline holders; Primordials enforce it. (`-014` 0008)
+- **Lodestar Matron** — Fourteenth of the Holy Light; holds Ell'Hakan's soul. (`-017` 0003)
+- **Bobo** — Dina's sentient living wooden armour. (`-004` 0022)

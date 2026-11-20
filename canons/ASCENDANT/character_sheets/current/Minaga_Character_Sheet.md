@@ -52,3 +52,6 @@ Established Vex icon: **🎲** (set at the owner's request, `ALT-SYNC-20261112-1
 
 ## Portrayal
 Sharp, amused, independent, comfortable challenging Phill and the rest of the board. He values evidence, process, proportionality and present-focused review over prestige/deference. Multiple manifestations can banter with each other but remain one contracting/directorial person.
+
+## 20 November — ALT-SYNC-20261120-149
+- Agrees to oversee Phill and Dina's conflict-of-interest review ("Operation Pollination"): Phill excluded from her pay, performance, discipline and employment; independent reporting route; her romantic choices must never affect her employment.
