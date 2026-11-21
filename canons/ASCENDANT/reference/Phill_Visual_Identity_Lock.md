@@ -202,3 +202,7 @@ It does not by itself define:
 - alternate mindscape appearances.
 
 Those should use their own established canon when relevant. Do not propagate human facial details into nonhuman forms unless that transformation's canon explicitly preserves them.
+
+
+## 10. A-grade Eidolon form routing — ALT-CANON-20261121-EIDOLON-FORMS
+Phill's present race is Eidolon (A); the human baseline above is a facial/body identity reference, not current race. His preferred **Elven Manifestation** preserves the usual biological appearance with pointed elven ears. A concept image with long silver hair, ornate costume and glowing threads is an artistic variant, not a permanent revision of hair, beard, facial identity, height or default wardrobe. His pure forms are **Eidolic Aspect**, **Existential Nexus**, **The Singularity**, **The Nebula**, **The Bloom**, and **The Lattice**; use [Phill — Pure Eidolon form](Phill_Pure_Eidolon_Form.md) for all seven detailed references. Do not impose the biological face, hair, organs or exact height on non-biological configurations. Pure-form filaments are his body, not clothes. Do not default to a supernatural aura in biological portraits.

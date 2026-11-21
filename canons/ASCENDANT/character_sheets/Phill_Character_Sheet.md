@@ -35,6 +35,8 @@
 ## Pure Eidolon appearance and voice — ALT-CANON-20261121-EIDOLON
 Owner-approved: see [Phill — Pure Eidolon form](../reference/Phill_Pure_Eidolon_Form.md) and `../02_Phill_Stat_Sheet.md`. Masculine void-black silhouette, intricate silver-white/violet filaments, chest nexus, flowing tendrils and variable qualitative cohesion; tangible, warm/silky contact and familiar harmonically resonant voice. Existing physical mechanics and elven manifestation remain intact. No automatic knowledge or scene advancement.
 
+**Named configurations (ALT-CANON-20261121-EIDOLON-FORMS):** Elven Manifestation, Eidolic Aspect, Existential Nexus, The Singularity, The Nebula, The Bloom, The Lattice. Pure morphology and voluntarily controllable connected filaments are described in [Phill — Pure Eidolon form](../reference/Phill_Pure_Eidolon_Form.md); no separate personalities, powers or pools. Biological visual lock remains the familiar identity with pointed ears.
+
 ## Core identity
 
 Phill is a highly capable hunter/crafter whose personality is built around **curiosity, understanding, adaptation, autonomy and relationships chosen rather than imposed**. He is not a solemn power-fantasy protagonist and not a pure chaos gremlin. The two sides coexist: he can spend hours rigorously stress-testing the ethics and failure modes of a Primordial relationship, then immediately give the Primordial a terrible nickname.
