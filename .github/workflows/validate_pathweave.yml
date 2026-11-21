@@ -96,3 +96,46 @@ jobs:
             fi
             test -f "$archive_dir/$legacy_name"
           done
+
+  continuity-tests:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ['3.11', '3.12']
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - name: Compile continuity runtime
+        run: python -m compileall -q runtime/pathweave_runtime
+      - name: Run continuity regression suite
+        env:
+          PYTHONPATH: runtime
+        run: python -m unittest discover -s tests/continuity -p 'test_*.py' -v
+      - name: Smoke-test continuity context CLI
+        env:
+          PYTHONPATH: runtime
+        run: python -m pathweave_runtime --repo . --ref HEAD --context-only >/tmp/pathweave-context.json
+      - name: Report live continuity context composition
+        if: matrix.python-version == '3.12'
+        env:
+          PYTHONPATH: runtime
+        run: |
+          python -m pathweave_runtime --repo . --ref HEAD --context-stats >/tmp/pathweave-context-stats.json
+          python - <<'PY'
+          import json
+          from pathlib import Path
+
+          stats = json.loads(Path('/tmp/pathweave-context-stats.json').read_text())
+          report = {
+              'serialized_context_chars': stats['serialized_context_chars'],
+              'serialized_generation_context_chars': stats['serialized_generation_context_chars'],
+              'generation_context_saved_chars': stats['generation_context_saved_chars'],
+              'counts': stats['counts'],
+              'family_chars': stats['family_chars'],
+              'largest_contributions': stats['largest_contributions'][:10],
+          }
+          print(json.dumps(report, indent=2))
+          PY
