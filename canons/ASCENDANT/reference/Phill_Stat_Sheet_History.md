@@ -525,3 +525,35 @@ No Race, Class, Profession, attribute, Transcendence-count or equipment change i
 - **Supersedes** the "evolution pending/not chosen" and Level 346/350 rows in §1.1 and Part A, the Perfect Harvest row in the old Profession table, and the 1 Nov "Next B-grade pick might be Provision if offered again" note (Interface was chosen at C-grade; [Crafter of Unbound Worth] at B-grade).
 - **Still open:** B-grade Class per-level bonuses (not established); the Race-boundary assumption.
 
+## Superseded attribute reconciliation (2 Nov, `ALT-SYNC-20261102-079`) — moved verbatim at `ALT-SYNC-20261121-152`
+
+#### Attributes as reconciled on 2 Nov (B-grade: Human (B) 350 / Class 350 / Profession 351)
+
+**Reconciliation 2 (`ALT-SYNC-20261102-079`, owner-requested, 2 Nov).** Same method as the 1 Nov reconciliation below: each previous native value was divided by its previous multiplier to get a base; the new level gains and flat title were added to the base; the new multiplier was applied; Free Points were allocated on the effective values; the fixed equipment pool was re-levelled.
+
+**Gains added to the base (all in attributes before the multiplier):**
+- **Race Human (C) 346→349 and Human (B) 350:** levels 347–349 at the C-grade rate (+18 all and +45 Free Points each); level 350 at the B-grade rate (+54 all, +135 Free Points). Total **+108 all** and **270 Free Points**.
+- **[Adaptive Spirit of Man]** (Endurance, Vitality, Agility) and **[Curious Spirit of Man]** (Perception, Intelligence, Willpower): +15 B-grade growth for level 350, +10 retroactive for each of the **150** C-grade Race levels (200–349) and +5 for each of the **199** earlier-grade levels (1–199) = **+2,510 to each of those six attributes**. They also add **+10%** each (additive to the stack). Neither overlaps.
+- **[Evolution (B)]** (ordinary, not Perfect Evolution): **+1,800 all** (flat, multiplied like the 1 Nov flat titles).
+- **Profession [Crafter of Unbound Worth] level 351** (one B-grade level; 720-option rate): +150 Wisdom, +145 Intelligence, +135 Willpower, +115 Perception, +70 Toughness, +55 Strength and 50 Free Points.
+- **Free Points:** 270 (Race) + 50 (Profession) = **320**, all to Vitality (highest multiplier, 2.05, among the lowest effective stats), as at `ALT-SYNC-20261101-066`. Unspent: 0.
+- **Not applied:** B-grade Class per-level bonuses (not established; Class stays level 350); Perfect Evolution (B); any equipment attributes for [Troublebug]. Sovereign of the Hunt, the rarity audit and [Inheritance Without Possession] carry no stat numbers.
+
+**Assumptions (flag if wrong):** Phill's Race grade boundaries match canon Human (levels 1–99 E, 100–199 D, 200–349 C, B from 350); Race level 350 receives the B-grade growth on reaching it; racial-skill percentages add to the stack like title percentages; the +60,217 equipment total is unchanged and was re-levelled to the new natives (Aegis is Jake's, not Phill's).
+
+**Percentage stack (active):** base ×1.85 (+10% [Prodigious Slayer of the Mighty], +30% [Divine Prodigy], +10% [Holder of a Primordial's True Blessing], +5% [Nevermore All-Star Challenger], +30% [Armourer of the Unbound Path]); +10% from [Adaptive Spirit of Man] (Agility, Endurance, Vitality) and from [Curious Spirit of Man] (Perception, Intelligence, Willpower); Vitality +10% [Bloodline Patriarch]; Wisdom +1% [Maker of a Door for Two]; Willpower +1% [A Promise Made Structural].
+
+| Attribute | Previous native | Base gains | Multiplier | **Native** | **Equipment** | **Effective** |
+|---|---:|---:|---:|---:|---:|---:|
+| Strength | 54,051 | +1,963 | ×1.85 | 57,683 | +11,749 | **69,432** |
+| Agility | 63,082 | +4,418 | ×1.95 | 75,107 | +0 | **75,107** |
+| Endurance | 52,224 | +4,418 | ×1.95 | 63,662 | +5,770 | **69,432** |
+| Vitality | 46,929 | +4,738 (incl. 320 Free Points) | ×2.05 | 59,049 | +10,383 | **69,432** |
+| Toughness | 45,635 | +1,978 | ×1.85 | 49,294 | +20,138 | **69,432** |
+| Wisdom | 61,651 | +2,058 | ×1.86 | 65,479 | +3,952 | **69,431** |
+| Intelligence | 49,626 | +4,563 | ×1.95 | 61,206 | +8,225 | **69,431** |
+| Perception | 73,552 | +4,533 | ×1.95 | 86,367 | +0 | **86,367** |
+| Willpower | 64,669 | +4,553 | ×1.96 | 77,070 | +0 | **77,070** |
+| **Total** | 511,419 | | | **594,917** | **+60,217** | **655,134** |
+
+

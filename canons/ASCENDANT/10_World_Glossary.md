@@ -669,3 +669,10 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 - **Bloodline Accords** — treaty protecting Bloodline holders; Primordials enforce it. (`-014` 0008)
 - **Lodestar Matron** — Fourteenth of the Holy Light; holds Ell'Hakan's soul. (`-017` 0003)
 - **Bobo** — Dina's sentient living wooden armour. (`-004` 0022)
+
+## Additions — ALT-SYNC-20261121-151
+- **Lodestar Matron** — now dead; killed by Phill (`FIGHT-ASC-0217`).
+- **[Godslayer]** — Phill's title for killing a god at B-grade. (`TX-ASC-20261121-008` 0016)
+- **[Usurper of Legends]** — Yip of Yore's Transcendence (steal another's Records). (`-007` 0008)
+- **Eidolon (A)** — Phill's A-grade race; an unspecialised existential foundation. (`-023` 0009)
+- **Mortality Chair / Swapsies Chairs** — Phill's proposed crafted furniture. (`-005`, `-006`)

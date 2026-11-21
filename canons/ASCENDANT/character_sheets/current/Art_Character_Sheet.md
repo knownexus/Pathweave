@@ -96,3 +96,6 @@ Warm and affectionate but not soft-headed; practical about painful decisions, at
 
 ## 20 November — ALT-SYNC-20261120-149
 - Drafts the interim conflict-of-interest arrangement; exchanges with Dina on Vex ("we're going to get along beautifully"); calls the independent-director idea "a very good idea".
+
+## 21 November — ALT-SYNC-20261121-151
+- Owner correction: Art is a loving, mischievous partner first, not a Vex Inc policy department. Fetches a ruler to measure Phill's new ears.

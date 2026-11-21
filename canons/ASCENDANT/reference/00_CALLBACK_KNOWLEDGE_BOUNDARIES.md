@@ -181,3 +181,7 @@ Chunk references are `<number> <date>`: callback files `057`–`061` exist for b
 ## Addition — ALT-SYNC-20261120-149
 | [The Forged Origin] and [The Self-Sown Voice] — `275`, `276` | Phill, Umbra, Eve, Art, Artemis, Mira, Villy, Aeon, the Wyrmgod, Valdemar, Dina, Tonken, Jake (short version). **Not Minaga, Caleb, Aven, Saelira or anyone outside.** Only partners, Villy, Dina and Tonken know he can sever costs. |
 | The Lodestar Matron plan — `277`–`279` | The study attendees; the study attendees also know a public engagement announcement is planned; its text is Phill's and Umbra's. |
+
+## Addition — ALT-SYNC-20261121-151
+| The Matron's death — `280`, `281` | **Public** (the broadcast); the fight itself and the agreement's terms: Phill, Jake, the hierarch. |
+| [Godslayer], Yip's Records, the evolution — `282`–`286` | The study attendees. **Phill's Eidolon race: Phill only.** Not Caleb. |

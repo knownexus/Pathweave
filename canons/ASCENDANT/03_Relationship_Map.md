@@ -1217,3 +1217,9 @@ Dina has not yet appeared on page; this section records canon relationships and 
 - **Phill ↔ Umbra:** engaged; planning a public announcement just about them.
 - **Phill ↔ Jake:** brothers; Jake will accompany him to the Holy Church. **Jake ↔ Lodestar Matron:** hostile (she holds Ell'Hakan's soul).
 - **Phill ↔ Bobo:** Phill can follow Bobo's modulations; Bobo calls him honest and cheeky.
+
+## Currentization — ALT-SYNC-20261121-151 (sources `TX-ASC-20261121-001`–`-023`, callbacks 280–286)
+- **Phill ↔ Jake:** brothers in the Matron's death; Jake holds Ell'Hakan's Truesoul only to release it.
+- **Phill ↔ the Holy Church:** hostile to the Matron; polite to the presiding hierarch, who lost his patron; Phill offered a way back to talk.
+- **Phill ↔ Umbra:** engaged; announcement pending; Phill's avatar kisses her.
+- **Phill ↔ Villy:** Yip's Records duplicated; Villy wants them.

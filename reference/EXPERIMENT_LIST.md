@@ -237,5 +237,6 @@
 | EXP-ASC-0229 | Building Dina a controllable interface to her own bloodline, by covenant | craft | completed | Phill, Dina | TX-ASC-20261120-005 #0012 |
 | EXP-ASC-0230 | Reconstructing the function: [The Forged Origin] and [The Self-Sown Voice] | craft / transcendence | completed; price paid | Phill | TX-ASC-20261120-010 #0001 |
 | EXP-ASC-0231 | Dragging a god's true body from her realm (claimed, untested) | claim (untested) | claimed, never done | Phill | TX-ASC-20261120-021 #0001 |
+| EXP-ASC-0232 | Causally cloning the fragment of Yip's Records | craft | completed | Phill | TX-ASC-20261121-007 #0011 |
 
-231 entries.
+232 entries.

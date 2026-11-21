@@ -156,7 +156,7 @@ Apply the current Character Bible and Relationship Map identity/relationship loc
 - Hosted the soul-space obstacle course; ran his upgraded training cube in 1:43 (in total sensory void he navigated by causality); built the garden, press-and-hold and network rooms; plans a Court poison garden with Umbra; the fight with Jake has no date yet. Replicas of Phill keep his competence and core (owner).
 
 ## Currentization — ALT-SYNC-20261102-079
-- B-grade reconciled in `02_Phill_Stat_Sheet.md` (controls): Race Human (B) 350 with Unique [Adaptive Spirit of Man] and [Curious Spirit of Man]; Class [Relentless Hunter of the Living Principle] 350; Profession [Crafter of Unbound Worth] 351; title [Evolution (B)] (+1,800 all). Native 594,917 / effective 655,134 (Str 69,432, Agi 75,107, End 69,432, Vit 69,432, Tough 69,432, Wis 69,431, Int 69,431, Per 86,367, Will 77,070); Health 590,490, Mana 818,488, Stamina 732,113.
+- A-grade reconciled in `02_Phill_Stat_Sheet.md` (controls, `ALT-SYNC-20261121-152`): Race Eidolon (A) 500; Class [Assassin of the Unseen Conclusion] 500; Profession [Maker of Independent Foundations] 500; titles [Godslayer] (+25,000 all, +150%) and [Perfect Evolution (A)] (+5,940 all). Native 3,131,268 / effective 3,191,485 (Stre 350,446, Agi 354,272, End 350,446, Vit 350,447, Toug 350,445, Wis 350,447, Int 350,446, Per 375,397, Wil 359,139); Health 3,504,470, Mana 4,380,588, Stamina 4,030,118.
 - [Sovereign of the Hunt] evolved (dormant adaptive imprints). Audit: [Arrow of Desolation], [Fangs of Desolation], [Relentless Hunt] Legendary→Ancient. [Perfect Harvest of Worthy Prey] → Epic → Sacred [Inheritance Without Possession]. Wields the Sacred bow **Troublebug**; the damaged Mythical original is kept.
 
 ## Currentization — ALT-SYNC-20261102-081
@@ -254,3 +254,6 @@ Apply the current Character Bible and Relationship Map identity/relationship loc
 
 ## 20 November — ALT-SYNC-20261120-149
 - Told Dina he likes her and that it would be casual; arranged independent oversight via Art and Minaga. Built a plant-communication system, then gained **[The Forged Origin]** (tenth Transcendence) and **[The Self-Sown Voice]** (Forged Bloodline); price paid from [Sovereign of the Hunt]. Plans to demand the Lodestar Matron release Ell'Hakan's soul; announces his engagement with Umbra first. Callbacks 272–279.
+
+## 21 November — ALT-SYNC-20261121-151
+- Killed the Lodestar Matron (`FIGHT-ASC-0217`); [Godslayer]; Class 499 then A-grade Perfect Evolution: Assassin of the Unseen Conclusion 500, Maker of Independent Foundations 500, **Eidolon (A) 500** (private; elven body). New skills listed in `02`. Callbacks 280–286.

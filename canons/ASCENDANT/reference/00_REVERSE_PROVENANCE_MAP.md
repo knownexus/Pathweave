@@ -147,3 +147,6 @@ Chunk references are `<number> <date>` (see the note in `00_CALLBACK_KNOWLEDGE_B
 
 
 | Dina, Minaga's review, [The Forged Origin], the study meeting, the Matron plan, the engagement announcement | `00`; `01`; `02`; `03`; `04`; `05`; `07b`; `08`; `09`; `10`; `vex_inc/08`; the Phill, Dina, Umbra, Jake, Villy, Minaga and Art sheets | `272`–`279` `20261120` | `TX-ASC-20261120-001`–`-024` | Mostly private; the study meeting and its confidentiality. |
+
+
+| The Matron's death, [Godslayer], Yip's Records, the A-grade evolution | `00`; `01`; `02`; `03`; `04`; `05`; `06`; `07b`; `08`; `09`; `10`; the Phill, Jake, Villy, Umbra and Art sheets | `280`–`286` `20261121` | `TX-ASC-20261121-001`–`-023` | The broadcast was public; the study saw the rest. |
