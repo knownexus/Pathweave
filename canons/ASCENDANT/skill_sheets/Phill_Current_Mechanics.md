@@ -8,7 +8,7 @@
 
 ## Current high-value snapshot
 
-- Confirmed Transcendences: **9**.
+- Confirmed Transcendences: **10** ([The Forged Origin], 20 Nov).
 - Additional Divine racial skill: **[The Abyss That Remembers You]** (counter-identification; no numerical bonus specified, not a Transcendence and not a third Spirit of Man selection).
 - Stable demonstrated concurrent cognition: **1,024 cognitive threads**. *(Superseded 27 October, `ALT-SYNC-20261027-046`: comfortable capacity is now 2,048 threads, each about twice as fast; 1,024 was his earlier comfortable configuration.)*
 - Current System title added in the latest arc: **`[Cuddlebound]`**.
@@ -59,7 +59,7 @@ Do not infer mechanics from descriptive prose when File 02 has an explicit value
 ## ALT-SYNC-20261022-032 additions
 - **Shadow armour:** manual shadow skill (not equipment): plate armour formed from shadow, with spikes, blunt/sharp lashes and threshold durability. **With shadow skin (ALT-SYNC-20261027-049):** armour forms on top of the skin and seats into it, or the skin sits under or over his ordinary armour; see `Phill_and_Umbra_Shadow_Armour_Skin_and_Travel.md`.
 - **Phasing armour:** separate equipment worn under it; intent-locked selective covered-region / point-of-contact phasing. *(Superseded: "unnamed, no stated rarity".)* It is now **[Odyssey Suit] (Divine, Soulbound)** — see `reference/Phill_Crafting_Projects.md` → Odyssey Suit (owner, `ALT-SYNC-20261104-092`).
-- B-grade Class [Relentless Hunter of the Living Principle] 350 and the completed Evolution Challenge: see `02_Phill_Stat_Sheet.md`.
+- Class, Profession and Race are now A-grade level 500 (Assassin of the Unseen Conclusion, Maker of Independent Foundations, Eidolon); the earlier B-grade Class [Relentless Hunter of the Living Principle] 350 and the completed Evolution Challenge are history: see `02_Phill_Stat_Sheet.md`.
 
 ## ALT-SYNC-20261027-043 additions
 - **Memory seal:** currently released (reversible, temporary); see `07b_Mechanics_Reference.md`.
@@ -95,3 +95,9 @@ Do not infer mechanics from descriptive prose when File 02 has an explicit value
 - **Transcendence costs:** [Price of Severance] was a random equivalent connection severed from Phill; his first use severed it. For his 8 later Transcendences, costs collected afterwards were severed and costs taken beforehand were looped into activation. Authority: `02_Phill_Stat_Sheet.md` (Desolation entry).
 - **Identify routing:** an Identify can be left wholly unresolved (Shroud loop; `EXP-ASC-0157`).
 - **[The Abyss That Remembers You]:** Phill gets a clean compartmentalised capture; it is two-stage (first Identify plants, second retrieves). Villy test: `EXP-ASC-0158`.
+
+## Update — ALT-SYNC-20261121-153 (21 Nov)
+- **Avatars:** [Avatars of the Unbroken Self] supports one additional physical avatar sharing his continuing self; first manifested with 512 cognitive threads (`TX-ASC-20261121-011`). Shared attributes, Records and the consequences of an avatar's death are untested.
+- **Killing Ground:** [The Killing Ground Without Horizon] lets any valid position his Shadow reaches originate compatible attacks; with [The Hunt Has No Prescribed Form] the attacks are not limited to Shadow blades.
+- **Concealment:** [The Silence Before the Knife] also hides hostile intent and developing attacks from danger senses.
+- **Race:** Eidolon (A) with an elven body; Human (B) racial skills carry over.

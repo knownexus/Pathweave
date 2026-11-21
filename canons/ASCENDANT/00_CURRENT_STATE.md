@@ -3,7 +3,7 @@
 **BRANCH GUARD:** ASCENDANT persistent canon only. Never use this state to update ROOT.
 
 **Current checkpoint:** ALT-CP-20261121-065 — Phill's private study; Phill has killed the Lodestar Matron and completed his Perfect Evolution (A-grade, elven ears)
-**Latest sync attempt:** `ALT-SYNC-20261121-152` — PARTIAL (stats reconciled; owner export "Kill a god" 2026-11-21T18:57Z `TX-ASC-20261121-001`..`-023` indexed; older coverage/provenance remain PENDING).
+**Latest sync attempt:** `ALT-SYNC-20261121-153` — PARTIAL (stats reconciled; owner export "Kill a god" 2026-11-21T18:57Z `TX-ASC-20261121-001`..`-023` indexed; older coverage/provenance remain PENDING).
 **Last complete safe-canon sync:** `ALT-SYNC-20261022-033`  
 **Saved endpoint:** `TX-ASC-20261121-023` msg 0009, **Phill's private study**. Phill has just returned from the System's void as an A-grade **Eidolon** with elven ears (everyone present thinks he chose Elf). In the study: Umbra, Jake, Villy, Aeon, the Wyrmgod, Valdemar, Eve, Art, Artemis, Mira, Dina (with Bobo) and Tonken. Art has gone for a ruler. The next turn is Phill's.
 **Scene status:** paused at the latest indexed evidence. New checkpoint `ALT-CP-20261121-065` at the endpoint.

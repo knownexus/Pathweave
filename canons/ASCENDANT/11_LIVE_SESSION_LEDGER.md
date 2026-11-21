@@ -11,7 +11,7 @@
 - Parent fork: ROOT (legacy `MAIN`) at `CP-20261002-004 / SYNC-20261002-003`
 - Last checkpoint ID: `ALT-CP-20261121-065`
 - Last successful **complete** safe-canon sync ID: `ALT-SYNC-20261022-033`
-- Latest sync attempt: `ALT-SYNC-20261121-152` (`PARTIAL — "Kill a god" export indexed; older provenance/coverage remain unresolved`)
+- Latest sync attempt: `ALT-SYNC-20261121-153` (`PARTIAL — "Kill a god" export indexed; older provenance/coverage remain unresolved`)
 - Next checkpoint sequence: `066`
 - Pending/PARTIAL ASCENDANT checkpoints: `0` story deltas still awaiting promotion; earlier partial provenance remains open. **Only resume point: `ALT-CP-20261121-065` in `00_CURRENT_STATE.md`.** The sandbox gap `GAP-NONCANON-20261115-001` is partly resolved by `TX-ASC-20261116-001`–`-002`; 23 replies remain missing (`GAP-ASC-20261116-001`).
 - Pending named coverage-repair items tracked here: `10`
@@ -263,3 +263,6 @@ New checkpoint `ALT-CP-20261118-062`; next checkpoint sequence `063`.
 
 ## ALT-SYNC-20261121-152 — Stat reconciliation after the A-grade evolution (21 Nov)
 **Status:** MERGED. Owner-requested; evolution numbers and rulings confirmed by the owner. **Targets:** `02` §1.2/A1–A4/§1.6, `reference/Phill_Stat_Sheet_History.md` (2 Nov block moved), `00_RESOURCE_SYSTEM_HOUSE_RULE.md`, the Phill sheet, `00`. Native 3,131,268; effective 3,191,485; 34,207 Free Points allocated to level out the stats; B-grade Class growth = Profession growth inverted (owner); racial skills carry over (owner).
+
+## ALT-SYNC-20261121-153 — Skills reference and sheets after the A-grade evolution (21 Nov)
+**Status:** MERGED. Owner-requested. **Targets:** `skill_sheets/Phill_Skills_Reference.md` (new Class, Profession and Race skills, [The Forged Origin], [The Self-Sown Voice]), `02` §1.1/§1.4/§1.5/§1.5b, `skill_sheets/*`, `reference/Phill_Visual_Identity_Lock.md` §10 and the Visual Bible row (elven ears; awaiting Phill's ruling), `reference/Phill_Crafting_Projects.md`, `reference/Phill_Private_Library_and_Research_Facility.md`, the Phill sheet, `01`.

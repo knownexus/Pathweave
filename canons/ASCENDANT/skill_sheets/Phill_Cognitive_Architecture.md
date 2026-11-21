@@ -156,3 +156,6 @@ Phill remains user-controlled for meaningful decisions, and cognition expands pr
 
 ## Currentization — ALT-SYNC-20261030-060
 - The first thread is Arthur (a former personality). Containment: soul-space prison, preset warnings, a decoy (256-thread maximum). He briefly took 50 threads. 512 threads each on three people for tells. See `Arthur_Character_Sheet.md`.
+
+## Update — ALT-SYNC-20261121-153 (21 Nov)
+- **Avatar allocation:** he can assign cognitive threads to an avatar (512 on the first manifestation; `TX-ASC-20261121-011` 0005) without severing them; the avatar thinks independently and memories can be shared live or reintegrated later. His own comfortable capacity (2,048 threads) is the reference.

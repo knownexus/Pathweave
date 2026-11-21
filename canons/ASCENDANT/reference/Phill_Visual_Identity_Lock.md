@@ -202,3 +202,10 @@ It does not by itself define:
 - alternate mindscape appearances.
 
 Those should use their own established canon when relevant. Do not propagate human facial details into nonhuman forms unless that transformation's canon explicitly preserves them.
+
+## 10. Eidolon body (story update, ALT-SYNC-20261121-153, 21 Nov 2026)
+**Source:** `TX-ASC-20261121-023` 0009 (the Perfect Evolution). This is a story-established change, **not** a Phill-approved image ruling: review it with Phill before relying on it for repeatable image generation.
+
+- Phill's race is now **Eidolon (A)** with an elven physical manifestation (the room believes he chose Elf). **Ears lengthen into the elegant, naturally pointed elven shape; features carry a subtle elven refinement.** Not an illusion or a transformation spell.
+- **Unchanged:** height 190 cm, build, hair, eyes (deep blue-green) and the rest of the lock above.
+- The "human" wording in §1 and §9 describes his body before 21 Nov; the baseline now includes the pointed ears.

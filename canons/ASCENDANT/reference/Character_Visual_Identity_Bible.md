@@ -39,7 +39,7 @@ These values are identity-level visual canon where explicitly established.
 
 | Character | Height | Status | Notes |
 |---|---:|---|---|
-| **Phill** | **190 cm** | LOCKED | Tall lean human hunter; wardrobe variable |
+| **Phill** | **190 cm** | LOCKED | Tall lean hunter; wardrobe variable. **Pointed elven ears and subtly refined features since 21 Nov (story-established; awaiting Phill's visual ruling, see his lock §10)** |
 | **Jake Thayne** | **190 cm** | LOCKED | Same height as Phill; distinct face/eyes/hair |
 | **Caleb Thayne** | **189 cm** | LOCKED | Jake's younger brother; blue eyes, stubble |
 | **Aeon Clok** | **185 cm** | LOCKED | Slender human-presenting Watchmaker |

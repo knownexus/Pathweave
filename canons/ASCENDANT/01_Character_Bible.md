@@ -1975,3 +1975,6 @@ Sources: `TX-ASC-20261108-001`–`-006` (owner export, 551 msgs; callbacks 163�
 - **Umbra:** supports the assassin Class; teases; Phill's avatar kisses her.
 - **Art:** the owner corrected Art's portrayal: loving, mischievous partner first, not a Vex Inc policy department. Fetches a ruler for his ears.
 - **Dina, Tonken, Aeon, the Wyrmgod, Valdemar, Eve, Artemis, Mira:** present for the evolution; Artemis calls him "Beren".
+
+## 21 November — skills and body after the evolution — ALT-SYNC-20261121-153
+- Phill's new skills (Class, Profession and Eidolon racial) are in `skill_sheets/Phill_Skills_Reference.md`; he is a concealment-and-convergence assassin who can field one avatar and wants to build a realm for his facility. Elven ears; he jokes about the "Thayne Elf lineage".

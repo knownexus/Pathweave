@@ -257,3 +257,7 @@ Apply the current Character Bible and Relationship Map identity/relationship loc
 
 ## 21 November — ALT-SYNC-20261121-151
 - Killed the Lodestar Matron (`FIGHT-ASC-0217`); [Godslayer]; Class 499 then A-grade Perfect Evolution: Assassin of the Unseen Conclusion 500, Maker of Independent Foundations 500, **Eidolon (A) 500** (private; elven body). New skills listed in `02`. Callbacks 280–286.
+
+## Skills and body after the evolution — ALT-SYNC-20261121-153 (21 Nov)
+- **Class** [Assassin of the Unseen Conclusion]: [The Silence Before the Knife], [Avatars of the Unbroken Self], [The Killing Ground Without Horizon], [The Arsenal That Has Not Chosen], [The End That Consumes Its Roads]. **Profession** [Maker of Independent Foundations]: [The Heir Without a Chain], [A Principle Given Form], [The Shape of the Untouchable], [The Form That Carries No Shape], [The First Stone of a Sovereign Work]. **Race** Eidolon (A): [Existence of Self-Written Truth], [Potential Without Precedent]; Spirit of Man skills carry over. Transcendences 10; Bloodlines [Sovereign of the Hunt] and [The Self-Sown Voice]. Full text: `skill_sheets/Phill_Skills_Reference.md`.
+- **Body:** elven ears and subtly refined features; only Phill knows the race is Eidolon, not Elf (`02` §1.1).
