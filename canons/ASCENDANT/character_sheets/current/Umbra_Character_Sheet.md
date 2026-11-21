@@ -253,3 +253,6 @@ Established Vex icon: **🌑** (`> 🌑 **Umbra:** text`).
 
 ## 20 November — ALT-SYNC-20261120-149
 - Helps draft the public engagement announcement with Phill ("just us", no Church); loves wedding invitations via assassin with conditions. Pushes confidentiality arrangements after the Forged Origin disclosure.
+
+## 21 November — ALT-SYNC-20261121-151
+- Prefers the assassin Class for Phill; reserves the "you have been warned" wedding wording for Villy and Valdemar.

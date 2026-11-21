@@ -254,3 +254,6 @@ Apply the current Character Bible and Relationship Map identity/relationship loc
 
 ## 20 November — ALT-SYNC-20261120-149
 - Told Dina he likes her and that it would be casual; arranged independent oversight via Art and Minaga. Built a plant-communication system, then gained **[The Forged Origin]** (tenth Transcendence) and **[The Self-Sown Voice]** (Forged Bloodline); price paid from [Sovereign of the Hunt]. Plans to demand the Lodestar Matron release Ell'Hakan's soul; announces his engagement with Umbra first. Callbacks 272–279.
+
+## 21 November — ALT-SYNC-20261121-151
+- Killed the Lodestar Matron (`FIGHT-ASC-0217`); [Godslayer]; Class 499 then A-grade Perfect Evolution: Assassin of the Unseen Conclusion 500, Maker of Independent Foundations 500, **Eidolon (A) 500** (private; elven body). New skills listed in `02`. Callbacks 280–286.

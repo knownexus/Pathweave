@@ -2178,3 +2178,12 @@ Location: Phill's study
 Question: Could Phill reach through an avatar, sever the true body's connection to its divine realm and relocate it?
 Result: Phill says he is pretty sure he could: causal and relational, not spatial; he has only used weaker forms (his wards, the trap on Villy). An avatar duel would be the goddess's choice, not a change to a challenge to the death.
 Tags: #claim #gods #avatar #desolation #phill
+
+## EXP-ASC-0232 — Causally cloning the fragment of Yip's Records
+Start: TX-ASC-20261121-007 canons/ASCENDANT/transcripts/sessions/2026-11-21/TX-ASC-20261121-007/shard-001_messages-0001-0016.md msg 0011 — "I want to try to causally clone it"
+End:   TX-ASC-20261121-008 canons/ASCENDANT/transcripts/sessions/2026-11-21/TX-ASC-20261121-008/shard-001_messages-0001-0017.md msg 0007 — "restored the records to that state"
+Kind: craft · Status: completed · Who: Phill · Watching: Villy, Jake, Aeon, the Wyrmgod, Umbra, Art
+Location: Phill's study
+Question: Can Phill duplicate a fragment of a dead god's preserved Records, and restore the copy to its pre-refinement state?
+Result: He copies the fragment's causal existence and relocates the copy beside the original, then uses [Repair Through Continuity] to restore the clone to the state before Villy refined it (all of Yip's Records). Two distinct fragments, same Records, the original undiminished. Villy: "twice as many"; whether this is duplication or two locations for one record is unresolved. Profession levels go to 499.
+Tags: #yip #records #craft #repair-through-continuity #villy #phill

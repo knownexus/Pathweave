@@ -365,3 +365,6 @@ Exact normalized package `TX-ASC-20261015-001` supplies the previously missing C
 ## ALT-SYNC-20261118-147 (sources `TX-ASC-20261118-028`–`-047`, callbacks 265–270)
 - **Showing Filo to Tonken and Dina:** done, with conditions (callback 269).
 - **Saelira's job title:** settled (S.A.E.L.I.R.A.; callback 270).
+
+## Resolved — ALT-SYNC-20261121-151 (sources `TX-ASC-20261121-001`–`-023`, callbacks 280–286)
+- **The Lodestar Matron and Ell'Hakan's soul:** resolved. She is dead; the Truesoul went to Jake to release (`FIGHT-ASC-0217`).

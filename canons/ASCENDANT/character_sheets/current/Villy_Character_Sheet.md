@@ -151,3 +151,6 @@ Phill discarded the first generated Villy arrival; the corrected replay controls
 
 ## 20 November — ALT-SYNC-20261120-149
 - Advises Phill to confront the Lodestar Matron soon but not in her divine realm and not on Earth; "you don't need an appointment to threaten someone"; insists on understanding the Forged Origin price before any second creation.
+
+## 21 November — ALT-SYNC-20261121-151
+- Killed and ate Yip of Yore; drools over Yip's duplicated Records; realises the Matron's death was about reputation.

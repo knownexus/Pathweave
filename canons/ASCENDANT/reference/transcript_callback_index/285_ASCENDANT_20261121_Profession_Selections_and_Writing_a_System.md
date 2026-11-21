@@ -1,0 +1,8 @@
+# Callback 285 — Profession selections, and "writing my own system"
+
+**Source:** `TX-ASC-20261121-014`..`-017`. Owner export "Kill a god" (2026-11-21T18:57Z, 23 parts, 262 msgs); packages `TX-ASC-20261121-001`..`-023`. No fight.
+
+- **`-014` 0001–0010.** OOC (0001): the offers should direct or improve his path, not just strengthen it. One offer lets his automaton legion "come after me" (0002). Phill likes 1 or 5 (0006): 1 would let him start a **magical programming language**; 5 is "exactly what Art said"; he'd "start work on writing my own **system**" (0007) and jokes that he may be the System's origin (0008–0010); Jake knows of the "arbitrary notification" bit.
+- **`-015` 0001–0006.** He selects **option 1** (0001) and the assistant writes it as **[A Principle Given Form] (Divine)** (`-015` skill gained). The room reacts: "you don't mean you intend to invent the System retroactively" (Jake, 0003); Aeon: no control group for "because you asked nicely" (0004).
+- **`-016` 0001–0007.** Phill is uninterested in options 1, 3 and 5 (ethics of 5) and chooses **4**: **[The Shape of the Untouchable] (Divine)**: persistent, coherent **nonmaterial crafted works** (information architectures, processes, relationship networks) with legitimate anchors; produces no souls, free resources or arbitrary laws (0006). **Owner OOC (0004–0005):** the assistant has misrepresented **Art** for a while ("the institute", etc.); the next message analyses how exploitable each option is.
+- **`-017`.** He selects **option 4** of the next selection (0001); the result is not shown in this part. The assistant re-reads Art's sheet and corrects the drift: **Art is Phill's loving, mischievous partner first, not a walking Vex Inc policy department** (0002); 0003 analyses the options.

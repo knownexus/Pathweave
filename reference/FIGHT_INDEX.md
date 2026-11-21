@@ -2171,3 +2171,12 @@ Related: EXP-ASC-0198, EXP-ASC-0199, FIGHT-ASC-0215
 Tags: #valdemar #shadows #severance #training #models #ongoing
 Source: callbacks 239–240.
 
+## FIGHT-ASC-0217 — Phill vs. the Lodestar Matron on a barren world (god-kill)
+Start: TX-ASC-20261121-002 canons/ASCENDANT/transcripts/sessions/2026-11-21/TX-ASC-20261121-002/shard-001_messages-0001-0017.md msg 0016 — "and with desolation I sever the connections around her"
+End:   TX-ASC-20261121-003 canons/ASCENDANT/transcripts/sessions/2026-11-21/TX-ASC-20261121-003/shard-001_messages-0001-0015.md msg 0003 — "Then let's end this"
+Kind: duel to the death · Status: completed; the Matron is dead · Who: Phill (Jake observing) vs. the Lodestar Matron (Fourteenth of the Holy Light, true body) · Watching: Jake
+Location: a barren stone plain outside the Matron's realm, by a binding agreement
+Outcome: Terms: outside her realm; if Phill kills her, Ell'Hakan's whole Truesoul goes to Jake to release to the System. Her six golden spears do nothing (severed ability to harm him); Phill severs the mana's ability to answer her and her Authority resolving outside her body, freezes her causal location, severs contact from leverage, delays her vision, closes the distance with [Stride Through Cause and Connection] and kills her; the whole broadcast gap is under a minute. Her last words: "you actually meant it." Phill: "disappointing fight"; he would have spared her if she had returned the soul. Rewards: Class 350 to 499, Race 350 to 425, [Godslayer].
+Related: EXP-ASC-0232
+Tags: #matron #holychurch #godslayer #ellhakan #jake #desolation
+Source: callbacks 280–282.

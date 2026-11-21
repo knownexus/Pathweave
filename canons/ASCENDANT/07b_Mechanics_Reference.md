@@ -1141,3 +1141,8 @@ Owner OOC (`TX-ASC-20261108-013` msg 0009, `-016` msg 0015) confirms that the fo
 - **Covenant interface (`TX-ASC-20261120-005`, `-006`):** a temporary covenant lets Phill locate where a Bloodline lives in the other person's truesoul and build an interface they control; either may end it; it never reaches the Bloodline itself.
 - **Bloodline Accords:** protect holders from coercive research and forced breeding; whether they cover forcing someone to create Bloodlines is **unsettled**. Interpretation first, amendment later.
 - **Divine-realm severing (claimed, untested, `EXP-ASC-0231`):** Phill says he could reach a god's true body through an avatar, sever its link to its realm and relocate it; causal, not spatial.
+
+## A-grade and the title — ALT-SYNC-20261121-151 (21 Nov)
+- **[Godslayer]** is a Pathweave-specific title: all nine attributes +25,000 flat and +150% additive; the three sub-effects do not negate individual divine defences or Authority.
+- **Blessings end with the patron:** a god's death removes the blessings of her followers immediately; witnesses get instant confirmation.
+- **A-grade (inferred, no lore):** Perfect Evolution gives +5,940 to all attributes; A-grade Profession growth 2,160 per level; Eidolon is an unspecialised existential foundation with a biological body.
