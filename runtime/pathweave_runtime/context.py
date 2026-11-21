@@ -169,8 +169,21 @@ class SceneContextCompiler:
             authority="current_state",
             text=current_state,
         )
-        location = _field(current_state, "When/where")
-        participants_raw = _field(current_state, "Who")
+        # The rotated live save uses Location/Present under Resume instruction.
+        resume = re.search(r"^## Resume instruction\b[^\n]*\n(.*?)(?=^## |\Z)",
+                           current_state, re.M | re.S)
+        current = resume.group(1) if resume else current_state
+        location = _field(current, "Location") or _field(current, "When/where")
+        participants_raw = _field(current, "Present")
+        if participants_raw:
+            # Present is a roster; trailing prose is not a participant grant.
+            participants_raw = participants_raw.split(". ",1)[0]
+        else:
+            participants_raw = _field(current, "Who")
+        if location is None and resume:
+            location = _field(current_state, "When/where")
+        if participants_raw is None and resume:
+            participants_raw = _field(current_state, "Who")
         scopes = self._scopes(location)
         active_scope = scopes[0] if len(scopes) == 1 else None
         graph = self.identity_graph(current_state)

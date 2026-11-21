@@ -7,7 +7,8 @@ import tempfile
 import unittest
 
 from pathweave_runtime.canon import GitSnapshot
-from pathweave_runtime.discovery import build, search, message_spans
+from pathweave_runtime.discovery import build, search, message_spans, connect
+from pathweave_runtime.structured_discovery import entities, events
 
 
 class DiscoveryTests(unittest.TestCase):
@@ -106,6 +107,35 @@ class DiscoveryTests(unittest.TestCase):
         self.assertEqual(message_spans(b"unstructured evidence\n", 7, 7), [])
         self.assertEqual(message_spans(self.payload.encode(), 1, 3), [])
         self.assertEqual([x[0] for x in message_spans(self.payload.encode(), 4, 5)], [4, 5])
+
+    def test_structured_queries_and_provenance(self):
+        self.write("canons/ASCENDANT/character_sheets/00_Character_Sheets_INDEX.md",
+                   "[Phill](current/Phill_Character_Sheet.md)\n[Jake](current/Jake_Thayne_Character_Sheet.md)\n")
+        self.write("canons/ASCENDANT/character_sheets/covers/00_COVER_IDENTITIES.md",
+                   "| Cover | Wearer |\n|---|---|\n| Jake | Phill |\n| Charlie | Jake Thayne |\n")
+        path="reference/EXPERIMENT_INDEX.md"
+        self.write(path, f"## EXP-ASC-0001 — Translator demonstration\n"
+                   f"Start: {self.package} {self.shard} msg 0001\n"
+                   f"End: {self.package} {self.shard} msg 0002\n"
+                   "Kind: demonstration · Status: completed · Who: Phill, Jake, Ori (recounted to Mira)\n"
+                   "Tags: #translation #test\nRelated: FIGHT-ASC-0001\n")
+        self.write("reference/FIGHT_INDEX.md","## FIGHT-ROOT-0001 — Root event\nKind: spar · Who: Phill\n")
+        snap=self.commit()
+        report=build(snap,self.db)
+        self.assertEqual(report["events"],2)
+        with connect(self.db,readonly=True) as db:
+            self.assertEqual(entities(db,name="Charlie",scope="academy")["results"][0]["entity_id"],"JAKE_THAYNE")
+            self.assertFalse(entities(db,name="Charlie")["results"])
+            ev=events(db,family="experiment",entity_id="PHILL",tag="translation")["results"][0]
+            self.assertEqual(ev["event_id"],"EXP-ASC-0001")
+            self.assertEqual(ev["indexed_who_labels"][1]["resolution"],"scope_ambiguous")
+            self.assertEqual(ev["source_spans"][0]["resolution"],"indexed_message_locator")
+            self.assertEqual(ev["related"],["FIGHT-ASC-0001"])
+            self.assertEqual(len(events(db,canon="ROOT")["results"]),1)
+        (self.repo/path).unlink()
+        build(self.commit(),self.db)
+        with connect(self.db,readonly=True) as db:
+            self.assertFalse(events(db)["results"])
 
 
 if __name__ == "__main__":

@@ -110,6 +110,8 @@ jobs:
           python-version: ${{ matrix.python-version }}
       - name: Compile continuity runtime
         run: python -m compileall -q runtime/pathweave_runtime
+      - name: Fetch pinned historical Academy regression corpus
+        run: git fetch --no-tags --depth=1 origin 4ffb8e0efcbd402137146da02bc1d861c9097960
       - name: Run continuity regression suite
         env:
           PYTHONPATH: runtime

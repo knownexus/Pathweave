@@ -17,6 +17,7 @@ import subprocess
 
 from .canon import GitSnapshot, Registry
 from .evidence import _manifest_parts, _package_registry, _scalar
+from .structured_discovery import SCHEMA as STRUCTURED_SCHEMA, rebuild_structured, entities, events
 
 SCHEMA_VERSION = "1"
 ROLE_PATTERNS = (
@@ -247,7 +248,7 @@ def build(snapshot: GitSnapshot, path: Path) -> dict:
         raise ValueError("duplicate planned source paths")
     db = connect(path)
     try:
-        db.executescript(SCHEMA)
+        db.executescript(SCHEMA + STRUCTURED_SCHEMA)
         version = db.execute("SELECT value FROM metadata WHERE key='schema'").fetchone()
         if version and version[0] != SCHEMA_VERSION:
             raise ValueError("unsupported index schema; rebuild into a new database")
@@ -265,7 +266,9 @@ def build(snapshot: GitSnapshot, path: Path) -> dict:
             db.execute("DELETE FROM source WHERE path=?", (source.path,))
             import_source(db, snapshot, source)
             updated += 1
+        structured = rebuild_structured(db, snapshot, registry)
         db.executemany("INSERT OR REPLACE INTO metadata VALUES(?,?)", [
+            ("structured_schema", "1"),
             ("schema", SCHEMA_VERSION), ("commit", snapshot.sha),
             ("primary", registry.primary),
             ("canons", json.dumps(sorted(registry.branches))),
@@ -275,6 +278,7 @@ def build(snapshot: GitSnapshot, path: Path) -> dict:
         return {"commit": snapshot.sha, "sources": len(planned), "updated": updated,
                 "removed": deleted, "reused": len(planned)-updated,
                 "records": db.execute("SELECT count(*) FROM record").fetchone()[0],
+                **structured,
                 "shard_only": db.execute("SELECT count(*) FROM source WHERE coverage='shard_only'").fetchone()[0]}
     except Exception:
         db.rollback()
@@ -336,9 +340,28 @@ def main(argv=None):
     q.add_argument("--include-shared", action="store_true")
     q.add_argument("--phrase", action="store_true")
     q.add_argument("--limit", type=int, default=20)
+    ent = sub.add_parser("entities")
+    ev = sub.add_parser("events")
+    for cmd in (ent,ev):
+        cmd.add_argument("--db", type=Path, required=True)
+        cmd.add_argument("--canon")
+        cmd.add_argument("--limit",type=int,default=20)
+    ent.add_argument("--name")
+    ent.add_argument("--scope")
+    ev.add_argument("--family",choices=["fight","experiment"])
+    for flag in ("participant","entity-id","tag","event-id","kind","status"):
+        ev.add_argument("--"+flag)
     a = parser.parse_args(argv)
     if a.command == "build":
         result = build(GitSnapshot.from_ref(a.repo, a.ref), a.db)
+    elif a.command in ("entities","events"):
+        db = connect(a.db,readonly=True)
+        try:
+            result = (entities(db,a.canon,a.name,a.scope,a.limit) if a.command=="entities"
+                      else events(db,a.canon,a.family,a.participant,a.entity_id,a.tag,
+                                  a.event_id,a.kind,a.status,a.limit))
+        finally:
+            db.close()
     else:
         result = search(a.db, a.query, a.canon, a.kind, a.role, a.package,
                         a.include_shared, a.limit, a.phrase)

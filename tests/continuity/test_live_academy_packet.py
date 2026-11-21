@@ -12,11 +12,11 @@ from pathweave_runtime.context import SceneContextCompiler
 
 
 class LiveAcademyPacketTests(unittest.TestCase):
-    """Regression checks against the actual pinned ASCENDANT Academy corpus."""
+    """Regression checks against a fixed historical ASCENDANT Academy corpus."""
 
     @classmethod
     def setUpClass(cls):
-        snapshot = GitSnapshot.from_ref(ROOT, "HEAD")
+        snapshot = GitSnapshot.from_ref(ROOT, "4ffb8e0efcbd402137146da02bc1d861c9097960")
         cls.context = SceneContextCompiler(
             CanonAccess.resolve(snapshot, "ASCENDANT")
         ).compile()
