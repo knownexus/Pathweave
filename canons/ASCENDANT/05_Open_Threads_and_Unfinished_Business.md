@@ -1185,5 +1185,5 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 - **The engagement announcement** (drafted 20 Nov; not yet sent); Dina's arrangement; the Botanist Bet prize.
 - **The Eidolon secret** (only Phill knows); explaining the elven ears to Caleb.
 - **Yip's duplicated Records:** what Phill and Villy do with them; whether it is true duplication.
-- **Attribute reconciliation** after [Godslayer] and the evolution.
+- ~~Attribute reconciliation~~ done at `ALT-SYNC-20261121-152`.
 - **Chairs:** godslayer, Mortality, Swapsies; moving the facility into a realm of his own.

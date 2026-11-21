@@ -3,7 +3,7 @@
 **BRANCH GUARD:** ASCENDANT persistent canon only. Never use this state to update ROOT.
 
 **Current checkpoint:** ALT-CP-20261121-065 — Phill's private study; Phill has killed the Lodestar Matron and completed his Perfect Evolution (A-grade, elven ears)
-**Latest sync attempt:** `ALT-SYNC-20261121-151` — PARTIAL (owner export "Kill a god" 2026-11-21T18:57Z `TX-ASC-20261121-001`..`-023` indexed; older coverage/provenance remain PENDING).
+**Latest sync attempt:** `ALT-SYNC-20261121-152` — PARTIAL (stats reconciled; owner export "Kill a god" 2026-11-21T18:57Z `TX-ASC-20261121-001`..`-023` indexed; older coverage/provenance remain PENDING).
 **Last complete safe-canon sync:** `ALT-SYNC-20261022-033`  
 **Saved endpoint:** `TX-ASC-20261121-023` msg 0009, **Phill's private study**. Phill has just returned from the System's void as an A-grade **Eidolon** with elven ears (everyone present thinks he chose Elf). In the study: Umbra, Jake, Villy, Aeon, the Wyrmgod, Valdemar, Eve, Art, Artemis, Mira, Dina (with Bobo) and Tonken. Art has gone for a ruler. The next turn is Phill's.
 **Scene status:** paused at the latest indexed evidence. New checkpoint `ALT-CP-20261121-065` at the endpoint.
@@ -19,7 +19,7 @@
 
 ## Mechanical synchronization boundary
 
-All 1 Nov B-grade facts (Human (B) 350, Adaptive/Curious Spirit of Man, [Evolution (B)], evolved [Sovereign of the Hunt], the rarity audit, [Crafter of Unbound Worth] 351, Sacred [Inheritance Without Possession], Troublebug) are in `02_Phill_Stat_Sheet.md` (§1.2: native 594,917, effective 655,134), `07b_Mechanics_Reference.md` and `reference/Phill_Crafting_Projects.md`. B-grade Class per-level bonuses are not established. Mira is still 349/349/349, waiting for [The Living Hunt] to feel finished.
+Phill's stats were reconciled at `ALT-SYNC-20261121-152` (21 Nov): Eidolon (A) 500 / Assassin of the Unseen Conclusion 500 / Maker of Independent Foundations 500; native 2,765,359, effective 2,825,576 (`02_Phill_Stat_Sheet.md` §1.2). The 1–2 Nov B-grade facts are in `reference/Phill_Stat_Sheet_History.md`, `07b_Mechanics_Reference.md` and `reference/Phill_Crafting_Projects.md`. B-grade Class per-level bonuses are not established. Mira is still 349/349/349, waiting for [The Living Hunt] to feel finished.
 
 ## Memory state
 
@@ -35,7 +35,7 @@ All 1 Nov B-grade facts (Human (B) 350, Adaptive/Curious Spirit of Man, [Evoluti
 
 **Just happened (callbacks 280–286):**
 - **The Lodestar Matron is dead.** Phill and Jake went to the Holy Church, he broadcast his demand and, by a binding agreement, killed her in her true body on a barren world; **Ell'Hakan's Truesoul went to Jake to release to the System**. "A path is not permission." The broadcast gap was under a minute, her followers lost their blessings at once, and Phill returned alive: his reputation goal. He felt "dirty" about it and would have spared her had she yielded (`FIGHT-ASC-0217`).
-- **[Godslayer]** (Pathweave title): all nine attributes +25,000 flat and +150%; [The Mortal Exception], [The Weight of Godfall], [The Hunt Beyond Heaven]. Class 350 to 499, Race 350 to 425; he then duplicated a fragment of **Yip's Records** (`EXP-ASC-0232`) and Profession hit 499. Attribute totals are **not reconciled** (see `02`).
+- **[Godslayer]** (Pathweave title): all nine attributes +25,000 flat and +150%; [The Mortal Exception], [The Weight of Godfall], [The Hunt Beyond Heaven]. Class 350 to 499, Race 350 to 425; he then duplicated a fragment of **Yip's Records** (`EXP-ASC-0232`) and Profession hit 499. Attributes are reconciled (`02` §1.2).
 - **Skills:** Class [The Silence Before the Knife], [Avatars of the Unbroken Self] (avatar 512 threads), [The Killing Ground Without Horizon], [The Arsenal That Has Not Chosen]; Profession [The Heir Without a Chain], [A Principle Given Form], [The Shape of the Untouchable].
 - **A-grade (Perfect Evolution):** Class [Assassin of the Unseen Conclusion] 500, Profession [Maker of Independent Foundations] 500, Race **[Eidolon (A)]** 500 with an elven body; +5,940 to all attributes. **Only Phill knows he took Eidolon, not Elf**; the study saw four options. Ideas on the table: a Mortality Chair, Swapsies Chairs, moving his facility into a realm of his own.
 

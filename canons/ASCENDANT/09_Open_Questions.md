@@ -346,7 +346,7 @@ Like Section 2, this is **not a question Phill can answer**. It is a documented 
 - Will Dina agree to Art's arrangement; when do Umbra and Phill have their private talk?
 
 ## Open questions — ALT-SYNC-20261121-151 (sources `TX-ASC-20261121-001`–`-023`, callbacks 280–286)
-- What is Phill's attribute total after [Godslayer] and the evolution?
+- ~~Phill's attribute total~~ reconciled at `ALT-SYNC-20261121-152` (native 2,765,359; effective 2,825,576).
 - Will Phill tell anyone he is an Eidolon?
 - How do the gods respond, and who challenges him?
 - Is the Yip clone a true duplicate or one record in two places?

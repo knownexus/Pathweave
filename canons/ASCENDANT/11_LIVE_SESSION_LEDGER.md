@@ -11,7 +11,7 @@
 - Parent fork: ROOT (legacy `MAIN`) at `CP-20261002-004 / SYNC-20261002-003`
 - Last checkpoint ID: `ALT-CP-20261121-065`
 - Last successful **complete** safe-canon sync ID: `ALT-SYNC-20261022-033`
-- Latest sync attempt: `ALT-SYNC-20261121-151` (`PARTIAL — "Kill a god" export indexed; older provenance/coverage remain unresolved`)
+- Latest sync attempt: `ALT-SYNC-20261121-152` (`PARTIAL — "Kill a god" export indexed; older provenance/coverage remain unresolved`)
 - Next checkpoint sequence: `066`
 - Pending/PARTIAL ASCENDANT checkpoints: `0` story deltas still awaiting promotion; earlier partial provenance remains open. **Only resume point: `ALT-CP-20261121-065` in `00_CURRENT_STATE.md`.** The sandbox gap `GAP-NONCANON-20261115-001` is partly resolved by `TX-ASC-20261116-001`–`-002`; 23 replies remain missing (`GAP-ASC-20261116-001`).
 - Pending named coverage-repair items tracked here: `10`
@@ -259,4 +259,7 @@ New checkpoint `ALT-CP-20261118-062`; next checkpoint sequence `063`.
 
 ## ALT-SYNC-20261121-151 — Export "Kill a god" (21 Nov)
 **Status:** PARTIAL (all safe known facts merged; older items remain). **Targets:** `00`, `01`, `02`, `03`, `04`, `05`, `06`, `07b`, `08`, `09`, `10`, the Phill, Jake, Villy, Umbra and Art sheets, callbacks `280`–`286`, `12_TRANSCRIPT_INDEX.md`, `transcripts/packages.yaml` (`TX-ASC-20261121-001`..`-023` done). New checkpoint `ALT-CP-20261121-065`; next checkpoint sequence `066`.
-**Still open:** as `ALT-SYNC-20261116-140`. Semantic-index backlog: zero. Attribute totals not reconciled.
+**Still open:** as `ALT-SYNC-20261116-140`. Semantic-index backlog: zero.
+
+## ALT-SYNC-20261121-152 — Stat reconciliation after the A-grade evolution (21 Nov)
+**Status:** MERGED. Owner-requested; evolution numbers confirmed by the owner. **Targets:** `02` §1.2/A1–A4/§1.6, `reference/Phill_Stat_Sheet_History.md` (2 Nov block moved), `00_RESOURCE_SYSTEM_HOUSE_RULE.md`, the Phill sheet, `00`. Native 2,765,359; effective 2,825,576; 28,247 Free Points to Vitality; Class B-grade levels 351–499 gain nothing (never established); racial skills carried over without an A-grade upgrade.
