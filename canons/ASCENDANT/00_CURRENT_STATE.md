@@ -19,7 +19,7 @@
 
 ## Mechanical synchronization boundary
 
-Phill's stats were reconciled at `ALT-SYNC-20261121-152` (21 Nov): Eidolon (A) 500 / Assassin of the Unseen Conclusion 500 / Maker of Independent Foundations 500; native 2,765,359, effective 2,825,576 (`02_Phill_Stat_Sheet.md` §1.2). The 1–2 Nov B-grade facts are in `reference/Phill_Stat_Sheet_History.md`, `07b_Mechanics_Reference.md` and `reference/Phill_Crafting_Projects.md`. B-grade Class per-level bonuses are not established. Mira is still 349/349/349, waiting for [The Living Hunt] to feel finished.
+Phill's stats were reconciled at `ALT-SYNC-20261121-152` (21 Nov): Eidolon (A) 500 / Assassin of the Unseen Conclusion 500 / Maker of Independent Foundations 500; native 3,131,268, effective 3,191,485 (`02_Phill_Stat_Sheet.md` §1.2). The 1–2 Nov B-grade facts are in `reference/Phill_Stat_Sheet_History.md`, `07b_Mechanics_Reference.md` and `reference/Phill_Crafting_Projects.md`. B-grade Class growth is the Profession's inverted (owner). Mira is still 349/349/349, waiting for [The Living Hunt] to feel finished.
 
 ## Memory state
 

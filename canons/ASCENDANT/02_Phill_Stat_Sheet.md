@@ -27,18 +27,18 @@
 
 | Attribute | Native | Equipment | **Effective** | Multiplier |
 |---|---:|---:|---:|---:|
-| Strength | 263,478 | +15,030 | **278,508** | ×3.35 |
-| Agility | 277,164 | +1,344 | **278,508** | ×3.45 |
-| Endurance | 256,688 | +21,820 | **278,508** | ×3.45 |
-| Vitality | 349,442 | +0 | **349,442** | ×3.55 |
-| Toughness | 256,487 | +22,023 | **278,510** | ×3.35 |
-| Wisdom | 326,040 | +0 | **326,040** | ×3.36 |
-| Intelligence | 327,249 | +0 | **327,249** | ×3.45 |
-| Perception | 357,405 | +0 | **357,405** | ×3.45 |
-| Willpower | 351,406 | +0 | **351,406** | ×3.46 |
-| **Total** | **2,765,359** | **+60,217** | **2,825,576** | |
+| Strength | 344,256 | +6,190 | **350,446** | ×3.35 |
+| Agility | 354,272 | +0 | **354,272** | ×3.45 |
+| Endurance | 350,445 | +1 | **350,446** | ×3.45 |
+| Vitality | 350,447 | +0 | **350,447** | ×3.55 |
+| Toughness | 296,419 | +54,026 | **350,445** | ×3.35 |
+| Wisdom | 350,447 | +0 | **350,447** | ×3.36 |
+| Intelligence | 350,446 | +0 | **350,446** | ×3.45 |
+| Perception | 375,397 | +0 | **375,397** | ×3.45 |
+| Willpower | 359,139 | +0 | **359,139** | ×3.46 |
+| **Total** | **3,131,268** | **+60,217** | **3,191,485** | |
 
-Pools (native only): Health 3,494,420 (Vitality ×10); Mana 4,075,500 (Wisdom ×12.5); Stamina 2,951,912 (Endurance ×11.5). Equipment attributes are not multiplied by the percentage stack. Method, assumptions and history: §1.2 (reconciled `ALT-SYNC-20261121-152`, 21 Nov; the 2 Nov B-grade reconciliation is in `reference/Phill_Stat_Sheet_History.md`).
+Pools (native only): Health 3,504,470 (Vitality ×10); Mana 4,380,588 (Wisdom ×12.5); Stamina 4,030,118 (Endurance ×11.5). Equipment attributes are not multiplied by the percentage stack. Method, assumptions and history: §1.2 (reconciled `ALT-SYNC-20261121-152`, 21 Nov; the 2 Nov B-grade reconciliation is in `reference/Phill_Stat_Sheet_History.md`).
 
 ### A3. Titles with numbers
 
@@ -79,7 +79,7 @@ Percentage stack: base ×3.35 (10 + 30 + 10 + 5 + 30 + **150** percent, the last
 
 ### A6. Pending / not yet applied
 
-- Not established: B-grade **Class** per-level bonuses (Class levels 351–499 gained none; A-grade Class growth at level 500 is applied). The 1 Nov B-grade facts are also in `07b_Mechanics_Reference.md` and `reference/Phill_Crafting_Projects.md` (`ALT-SYNC-20261102-080`).
+- B-grade **Class** growth was ruled by the owner (21 Nov) to be the Profession's growth inverted to even out the stats; applied for Class levels 351–499 (`ALT-SYNC-20261121-152`). The 1 Nov B-grade facts are also in `07b_Mechanics_Reference.md` and `reference/Phill_Crafting_Projects.md` (`ALT-SYNC-20261102-080`).
 - The restriction: factual and autobiographical memory restored; combat experiential memory and instincts sealed (Jake Thayne's seal removed by Phill with his approval). Skills are usable.
 - Arthur (first thread) is contained in the soul space; decoy of 256 threads.
 
@@ -118,64 +118,65 @@ Percentage stack: base ×3.35 (10 + 30 + 10 + 5 + 30 + **150** percent, the last
 | Combat profile | Bow / paired short swords, approximately 50/50 |  
 | Blessing | True Blessing of Aeon Clok (Blessing – True) |  
 | Divine status | Chosen of Aeon Clok |  
-| Primary attribute bias | Perception > Willpower > Intelligence > Wisdom (21 Nov; was Perception > Agility > Willpower > Wisdom) |  
+| Primary attribute bias | Perception > Willpower > Agility; the other six are levelled at about 350,446 (21 Nov; was Perception > Agility > Willpower > Wisdom) |  
 | Path | The Path that a “path is not permission” — see [Stride Through Cause and Connection] |
 
 ### 1.2 Attributes (reconciled current values — ALT-SYNC-20261121-152)
 
-**Reconciliation 3 (`ALT-SYNC-20261121-152`, owner-requested, 21 Nov; evolution numbers confirmed by the owner).** Same method as the 1 and 2 Nov reconciliations: each previous native value was divided by its previous multiplier to get a base; the level gains and flat titles were added to the base; the new multiplier was applied; Free Points were allocated; the fixed equipment pool was re-levelled. The 2 Nov block is in `reference/Phill_Stat_Sheet_History.md`.
+**Reconciliation 3 (`ALT-SYNC-20261121-152`, owner-requested, 21 Nov; evolution numbers and rulings confirmed by the owner).** Same method as the 1 and 2 Nov reconciliations: each previous native value was divided by its previous multiplier to get a base; the level gains and flat titles were added to the base; the new multiplier was applied; Free Points were allocated; the fixed equipment pool was re-levelled. The 2 Nov block is in `reference/Phill_Stat_Sheet_History.md`.
 
 **Gains added to the base (all before the multiplier):**
-- **Race Human (B) 351–499:** 149 B-grade levels (351–499) at +54 all and +135 Free Points each = +8,046 all and 20,115 Free Points. [Adaptive Spirit of Man] (Endurance, Vitality, Agility) and [Curious Spirit of Man] (Perception, Intelligence, Willpower) add **+15 each per B-grade level**: +2,235 to each of those six.
+- **Race Human (B) 351–499:** 149 levels at +54 all and +135 Free Points each = +8,046 all and 20,115 Free Points. [Adaptive Spirit of Man] (Endurance, Vitality, Agility) and [Curious Spirit of Man] (Perception, Intelligence, Willpower) add **+15 each per B-grade level**: +2,235 to each of those six (both skills carry over, owner-confirmed).
 - **Race [Eidolon (A)] level 500:** Strength +144, Agility +180, Endurance +144, Vitality +162, Toughness +162, Wisdom +216, Intelligence +216, Perception +234, Willpower +270 and 432 Free Points (2,160 total).
 - **Profession B-grade 352–499 ([Crafter of Unbound Worth], 148 levels at the 720 rate):** Wisdom +22,200, Intelligence +21,460, Willpower +19,980, Perception +17,020, Toughness +10,360, Strength +8,140 and 7,400 Free Points.
+- **Class B-grade 351–499 (149 levels; owner ruling: the Profession's growth inverted to even out the stats):** each attribute gets 150 minus the Profession's per-level value, i.e. Agility +150, Endurance +150, Vitality +150, Strength +95, Toughness +80, Perception +35, Willpower +15, Intelligence +5, Wisdom 0 (680 total) plus 40 Free Points = 720 a level: +14,155 Strength, +22,350 Agility, Endurance and Vitality, +11,920 Toughness, +745 Intelligence, +5,215 Perception, +2,235 Willpower and 5,960 Free Points.
 - **Profession A-grade level 500 ([Maker of Independent Foundations]):** Wisdom +430, Willpower +400, Intelligence +350, Perception +340, Toughness +250, Endurance +240 and 150 Free Points.
-- **Class A-grade level 500 ([Assassin of the Unseen Conclusion]):** Perception +490, Agility +420, Willpower +370, Intelligence +220, Strength +200, Toughness +160, Endurance +150 and 150 Free Points. **No growth for Class levels 351–499** (B-grade Class growth was never established).
+- **Class A-grade level 500 ([Assassin of the Unseen Conclusion]):** Perception +490, Agility +420, Willpower +370, Intelligence +220, Strength +200, Toughness +160, Endurance +150 and 150 Free Points.
 - **[Godslayer]:** +25,000 to each of the nine attributes (flat, then multiplied) and **+150%** to the stack. **[Perfect Evolution (A)]:** +5,940 all.
-- **Free Points:** 28,247 (20,115 + 432 + 7,400 + 150 + 150), **all to Vitality** (highest multiplier, ×3.55, and the lowest native stat), as at `ALT-SYNC-20261101-066` and `-079`. Unspent: 0. Tell me to reallocate if you'd rather spread them.
+- **Free Points: 34,207** (20,115 + 432 + 7,400 + 150 + 5,960 + 150). **Allocated to level out the stats** (owner instruction), allowing for each attribute's multiplier (a point is worth ×3.35 to ×3.55 effective): Strength 9,958, Endurance 4,826, Vitality 6,180, Wisdom 7,264, Intelligence 5,979. Agility, Toughness, Perception and Willpower get none (Agility, Perception and Willpower are already above the level; Toughness is lifted by equipment). Unspent: 0.
 
-**Assumptions (flag if wrong):** the Human (B) racial skills [Adaptive Spirit of Man] and [Curious Spirit of Man] carry over to the Eidolon with their B-grade +10% and +15 growth, with **no** A-grade upgrade (the +15%/+45 upgrade was proposed for Human (A) only); Race levels 351–499 average Class and Profession as before; Class B-grade levels gain nothing; the Eidolon has no racial percentage of its own; the +60,217 equipment total is unchanged and was re-levelled to the new natives.
+**Assumptions (flag if wrong):** Class growth inverts the Profession per attribute as 150 minus its value, with the remaining 40 points as Free Points so the total stays 720 (a 50-point Profession Free Point share is not mirrored); Race levels 351–499 average Class and Profession as before; the Eidolon has no racial percentage of its own; the +60,217 equipment total is unchanged and was re-levelled to the new natives.
 
 **Percentage stack (active):** base ×3.35 (+10% [Prodigious Slayer of the Mighty], +30% [Divine Prodigy], +10% [Holder of a Primordial's True Blessing], +5% [Nevermore All-Star Challenger], +30% [Armourer of the Unbound Path], **+150% [Godslayer]**); +10% from [Adaptive Spirit of Man] (Agility, Endurance, Vitality) and from [Curious Spirit of Man] (Perception, Intelligence, Willpower); Vitality +10% [Bloodline Patriarch]; Wisdom +1% [Maker of a Door for Two]; Willpower +1% [A Promise Made Structural].
 
 | Attribute | Previous native | Base | Gains added | Multiplier | **Native** | **Equipment** | **Effective** |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| Strength | 57,683 | 31,180 | +47,470 | ×3.35 | 263,478 | +15,030 | **278,508** |
-| Agility | 75,107 | 38,516 | +41,821 | ×3.45 | 277,164 | +1,344 | **278,508** |
-| Endurance | 63,662 | 32,647 | +41,755 | ×3.45 | 256,688 | +21,820 | **278,508** |
-| Vitality | 59,049 | 28,804 | +69,630 (incl. 28,247 Free Points) | ×3.55 | 349,442 | +0 | **349,442** |
-| Toughness | 49,294 | 26,645 | +49,918 | ×3.35 | 256,487 | +22,023 | **278,510** |
-| Wisdom | 65,479 | 35,204 | +61,832 | ×3.36 | 326,040 | +0 | **326,040** |
-| Intelligence | 61,206 | 31,388 | +63,467 | ×3.45 | 327,249 | +0 | **327,249** |
-| Perception | 86,367 | 44,291 | +59,305 | ×3.45 | 357,405 | +0 | **357,405** |
-| Willpower | 77,070 | 39,321 | +62,241 | ×3.46 | 351,406 | +0 | **351,406** |
-| **Total** | 594,917 | | | | **2,765,359** | **+60,217** | **2,825,576** |
+| Strength | 57,683 | 31,180 | +71,583 (incl. 9,958 Free Points) | ×3.35 | 344,256 | +6,190 | **350,446** |
+| Agility | 75,107 | 38,516 | +64,171 | ×3.45 | 354,272 | +0 | **354,272** |
+| Endurance | 63,662 | 32,647 | +68,931 (incl. 4,826 Free Points) | ×3.45 | 350,445 | +1 | **350,446** |
+| Vitality | 59,049 | 28,804 | +69,913 (incl. 6,180 Free Points) | ×3.55 | 350,447 | +0 | **350,447** |
+| Toughness | 49,294 | 26,645 | +61,838 | ×3.35 | 296,419 | +54,026 | **350,445** |
+| Wisdom | 65,479 | 35,204 | +69,096 (incl. 7,264 Free Points) | ×3.36 | 350,447 | +0 | **350,447** |
+| Intelligence | 61,206 | 31,388 | +70,191 (incl. 5,979 Free Points) | ×3.45 | 350,446 | +0 | **350,446** |
+| Perception | 86,367 | 44,291 | +64,520 | ×3.45 | 375,397 | +0 | **375,397** |
+| Willpower | 77,070 | 39,321 | +64,476 | ×3.46 | 359,139 | +0 | **359,139** |
+| **Total** | 594,917 | | | | **3,131,268** | **+60,217** | **3,191,485** |
 
-**Resource pools (current, native only):** Health 3,494,420 (Vitality ×10); Mana 4,075,500 (Wisdom ×12.5, rounded); Stamina 2,951,912 (Endurance ×11.5).
+**Resource pools (current, native only):** Health 3,504,470 (Vitality ×10); Mana 4,380,588 (Wisdom ×12.5, rounded); Stamina 4,030,118 (Endurance ×11.5).
 
 **Resource use and regeneration (house system, native stats; owner-approved 16 Nov 2026):**
 
 | | Health | Mana | Stamina |
 |---|---:|---:|---:|
-| **Maximum** | **3,494,420** | **4,075,500** | **2,951,912** |
-| Calculated from | Vitality 349,442 × 10 | Wisdom 326,040 × 12.5 | Endurance 256,688 × 11.5 |
-| Empty to full | about 23 days | 3.9 h meditating | 3.8 h meditating |
-| Standard potion (one per hour) | 1,048,326 | 1,222,650 | 885,574 |
+| **Maximum** | **3,504,470** | **4,380,588** | **4,030,118** |
+| Calculated from | Vitality 350,447 × 10 | Wisdom 350,447 × 12.5 | Endurance 350,445 × 11.5 |
+| Empty to full | about 23 days | 4.1 h meditating | 3.8 h meditating |
+| Standard potion (one per hour) | 1,051,341 | 1,314,176 | 1,209,035 |
 
 | Recovery | Per second | Per minute | Per hour |
 |---|---:|---:|---:|
-| Health, above 50% | 2.54 | 152.7 | 9,161 |
-| Health, 25% to 50% | 1.91 | 114.5 | 6,871 |
-| Health, below 25% | 1.02 | 61.0 | 3,663 |
-| Mana, awake (including combat) | 97.6 | 5,857 | 351,406 |
-| Mana, asleep | 292.8 | 17,570 | 1,054,218 |
-| Mana, meditating | 292.8 | 17,570 | 1,054,218 |
+| Health, above 50% | 2.55 | 153.1 | 9,187 |
+| Health, 25% to 50% | 1.91 | 114.8 | 6,890 |
+| Health, below 25% | 1.02 | 61.2 | 3,674 |
+| Mana, awake (including combat) | 99.8 | 5,986 | 359,139 |
+| Mana, asleep | 299.3 | 17,957 | 1,077,417 |
+| Mana, meditating | 299.3 | 17,957 | 1,077,417 |
 | Stamina, active or in combat | 0 | 0 | 0 |
-| Stamina, at rest | 71.3 | 4,278 | 256,688 |
-| Stamina, asleep | 213.9 | 12,834 | 770,064 |
-| Stamina, meditating | 213.9 | 12,834 | 770,064 |
+| Stamina, at rest | 97.3 | 5,841 | 350,445 |
+| Stamina, asleep | 292.0 | 17,522 | 1,051,335 |
+| Stamina, meditating | 292.0 | 17,522 | 1,051,335 |
 
-- **Spending:** 1 Mana unit = 32,604 Mana; 1 Exertion unit = 26,773 Stamina. Fighting without skills costs 37.18 Stamina a second, 2,231 a minute, 133,865 an hour.
+- **Spending:** 1 Mana unit = 35,045 Mana; 1 Exertion unit = 36,552 Stamina. Fighting without skills costs 50.77 Stamina a second, 3,046 a minute, 182,760 an hour.
 - **Health when hurt:** slower, as the table shows. Sleep and meditation do not speed it up.
 - **Assumptions:** basic Meditate (× 3); none of Phill's own skills are applied; normal mana density.
 - **Rules, costs and potions:** `character_sheets/system_profiles/00_RESOURCE_SYSTEM_HOUSE_RULE.md`.
@@ -184,13 +185,13 @@ Percentage stack: base ×3.35 (10 + 30 + 10 + 5 + 30 + **150** percent, the last
 
 | Upkeep, as a share of waking Mana recovery | Per second | Per minute | Per hour | What it means for Phill |
 |---|---:|---:|---:|---|
-| 1% | 0.98 | 59 | 3,514 | Invisible. |
-| 5% | 4.88 | 293 | 17,570 | Background noise. |
-| 10% | 9.76 | 586 | 35,141 | **Worth noting.** Refill from empty takes about 12.9 hours awake instead of 11.6. |
-| 25% | 24.40 | 1,464 | 87,852 | Clearly felt over a long day or a multi-day hunt. |
-| 50% | 48.81 | 2,928 | 175,703 | **A real cost.** Mana recovery is halved while the item is on. |
-| 100% | 97.61 | 5,857 | 351,406 | Break-even: the pool never refills while awake. |
-| 200% | 195.23 | 11,714 | 702,812 | A full pool runs dry in about 11.6 hours with no other spending. |
+| 1% | 1.00 | 60 | 3,591 | Invisible. |
+| 5% | 4.99 | 299 | 17,957 | Background noise. |
+| 10% | 9.98 | 599 | 35,914 | **Worth noting.** Refill from empty takes about 13.6 hours awake instead of 12.2. |
+| 25% | 24.94 | 1,496 | 89,785 | Clearly felt over a long day or a multi-day hunt. |
+| 50% | 49.88 | 2,993 | 179,570 | **A real cost.** Mana recovery is halved while the item is on. |
+| 100% | 99.76 | 5,986 | 359,139 | Break-even: the pool never refills while awake. |
+| 200% | 199.52 | 11,971 | 718,278 | A full pool runs dry in about 12.2 hours with no other spending. |
 
 - **Rule of thumb:** under about 1 Mana a second is not worth tracking; about 10 a second is worth noting; about 50 a second is a real constraint.
 - **Items stack.** Add the upkeep of everything left on, including the seven set frameworks, before reading the table.
@@ -208,7 +209,7 @@ Percentage stack: base ×3.35 (10 + 30 + 10 + 5 + 30 + **150** percent, the last
 | Total draw, fully phased | 56.3 a second (3,378 a minute) |
 | Covered by the suit's own recharge | 46.3 a second |
 | **Taken from Phill** | **10 a second · 600 a minute · 36,000 an hour** |
-| Share of his waking recovery | about 10% (97.6 a second), leaving 87.6 a second |
+| Share of his waking recovery | about 10% (99.8 a second), leaving 89.8 a second |
 | Reserve while fully phased | stays level |
 | If Phill supplies nothing | reserve lasts 27.8 h of continuous full phasing |
 | If the suit's own absorption is also cut | reserve lasts 4.9 h |
@@ -216,7 +217,7 @@ Percentage stack: base ×3.35 (10 + 30 + 10 + 5 + 30 + **150** percent, the last
 | Whole Vale test series (6% to 10%) | 60,000 to 100,000 Mana |
 
 
-**Equipment re-levelled:** the +60,217 total is unchanged. Water-filling the effective values gives a common level of about 278,508 for Strength, Agility, Endurance and Toughness; Vitality, Wisdom, Intelligence, Perception and Willpower are already above it and get none.
+**Equipment re-levelled:** the +60,217 total is unchanged. Water-filling the effective values gives a common level of about 350,446 for Strength and Toughness (the rest are already at it or above); Endurance, Vitality, Wisdom and Intelligence reach it through the Free Point allocation.
 
 ### 1.3 Transcendent abilities (confirmed count: **10** after [The Forged Origin], 20 Nov; the 9 listed here — [Precognative Analysis] sixth; [Wounds the Soul Remembers] seventh; [Instincts of the Unwritten Hunt] eighth; [Stride Through Cause and Connection] ninth)
 
@@ -610,7 +611,7 @@ At Miranda's Haven meeting Phill deliberately used existing presentation/illusio
 
 **Purpose:** A load-bearing living mechanical reference for Phill (Mirael "Mira" Fen's partner). **Section 1 is maintained as the actual current mechanical state; Section 2 preserves chronological progression/history.** Future sessions should not need to layer later sync addenda over a stale Section 1.
 
-**Currency:** Section 1 is the reconciled current state. Mechanical values were last reconciled at `ALT-SYNC-20261121-152` (A-grade: Eidolon (A) 500 / Assassin of the Unseen Conclusion 500 / Maker of Independent Foundations 500; native 2,765,359, effective 2,825,576); the 2 Nov B-grade figures are in `reference/Phill_Stat_Sheet_History.md`. The Transcendence count is 10 and equipment is unchanged; later sessions added demonstrated technique only (§1.15, `07b`). The last **complete** safe-canon sync remains `ALT-SYNC-20261022-033`; later syncs are PARTIAL only because of older provenance gaps. Dated change notes ("currentization" entries) and superseded tables were moved verbatim to `reference/Phill_Stat_Sheet_History.md` at `ALT-SYNC-20261113-125`.
+**Currency:** Section 1 is the reconciled current state. Mechanical values were last reconciled at `ALT-SYNC-20261121-152` (A-grade: Eidolon (A) 500 / Assassin of the Unseen Conclusion 500 / Maker of Independent Foundations 500; native 3,131,268, effective 3,191,485); the 2 Nov B-grade figures are in `reference/Phill_Stat_Sheet_History.md`. The Transcendence count is 10 and equipment is unchanged; later sessions added demonstrated technique only (§1.15, `07b`). The last **complete** safe-canon sync remains `ALT-SYNC-20261022-033`; later syncs are PARTIAL only because of older provenance gaps. Dated change notes ("currentization" entries) and superseded tables were moved verbatim to `reference/Phill_Stat_Sheet_History.md` at `ALT-SYNC-20261113-125`.
 
 **Source priority used to build this file** (per project instruction, highest to lowest):  
 1. `Phill_Current_Skill_Sheet_AI_Reference.md` — authoritative for the END STATE (Section 1). Every explicit value there is treated as canon and was not recalculated.  

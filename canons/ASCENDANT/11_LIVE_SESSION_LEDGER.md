@@ -262,4 +262,4 @@ New checkpoint `ALT-CP-20261118-062`; next checkpoint sequence `063`.
 **Still open:** as `ALT-SYNC-20261116-140`. Semantic-index backlog: zero.
 
 ## ALT-SYNC-20261121-152 — Stat reconciliation after the A-grade evolution (21 Nov)
-**Status:** MERGED. Owner-requested; evolution numbers confirmed by the owner. **Targets:** `02` §1.2/A1–A4/§1.6, `reference/Phill_Stat_Sheet_History.md` (2 Nov block moved), `00_RESOURCE_SYSTEM_HOUSE_RULE.md`, the Phill sheet, `00`. Native 2,765,359; effective 2,825,576; 28,247 Free Points to Vitality; Class B-grade levels 351–499 gain nothing (never established); racial skills carried over without an A-grade upgrade.
+**Status:** MERGED. Owner-requested; evolution numbers and rulings confirmed by the owner. **Targets:** `02` §1.2/A1–A4/§1.6, `reference/Phill_Stat_Sheet_History.md` (2 Nov block moved), `00_RESOURCE_SYSTEM_HOUSE_RULE.md`, the Phill sheet, `00`. Native 3,131,268; effective 3,191,485; 34,207 Free Points allocated to level out the stats; B-grade Class growth = Profession growth inverted (owner); racial skills carry over (owner).
