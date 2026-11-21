@@ -222,5 +222,6 @@
 | FIGHT-ASC-0214 | The chess siege: the defenders vs. the Valhal army under Runa and Valdemar | exercise (siege) | Caleb (commander), Jake, Artemis, Phill's twelve shadow archers vs. Valhal (Runa commanding, Valdemar, Kjell, hundreds of warriors); at the board, Phill (White) vs. Umbra | TX-ASC-20261115-001 #0012 |
 | FIGHT-ASC-0215 | Valdemar vs. the ankle goblin (one untouchable shin-kicking shadow) | prank | Phill's severed shadow warrior vs. Valdemar | TX-ASC-20261115-003 #0033 |
 | FIGHT-ASC-0216 | Valdemar vs. twelve untouchable shadows, then varied styles and Shadow Valdemar | training | twelve severed shadows (Phill, practising through them) vs. Valdemar | TX-ASC-20261115-003 #0047 |
+| FIGHT-ASC-0217 | Phill vs. the Lodestar Matron on a barren world (god-kill) | duel to the death | Phill (Jake observing) vs. the Lodestar Matron (Fourteenth of the Holy Light, true body) | TX-ASC-20261121-002 #0016 |
 
-216 fights.
+217 fights.

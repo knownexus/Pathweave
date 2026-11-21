@@ -1967,3 +1967,11 @@ Sources: `TX-ASC-20261108-001`–`-006` (owner export, 551 msgs; callbacks 163�
 - **Minaga:** independent director overseeing the conflict review; amused.
 - **Villy:** advises soon, not in her divine realm, not on Earth; "you don't need an appointment to threaten someone".
 - **Art:** supportive and exasperated; drafted the interim arrangement; Dina and she are on friendly terms.
+
+## 21 November — the Matron's death and the A-grade evolution — ALT-SYNC-20261121-151 (sources `TX-ASC-20261121-001`–`-023`, callbacks 280–286)
+- **Phill:** killed the Lodestar Matron to free Ell'Hakan's soul and to establish a reputation; courteous at the temple, then lethal and economical; felt "dirty" about beating a frightened opponent a grade below and would have spared her; jokes immediately ("disappointing fight"). Now an A-grade Eidolon with elven ears who calls himself the first of the "Thayne Elf lineage". Wants to craft godslayer, Mortality and Swapsies chairs; thinks about writing his own system.
+- **Jake:** accompanies Phill as moral support and brother; receives Ell'Hakan's Truesoul by the agreement to release it; plays the sad-faced prank.
+- **Villy:** gleefully advisory; drools over Yip's Records; works out that the point was reputation.
+- **Umbra:** supports the assassin Class; teases; Phill's avatar kisses her.
+- **Art:** the owner corrected Art's portrayal: loving, mischievous partner first, not a Vex Inc policy department. Fetches a ruler for his ears.
+- **Dina, Tonken, Aeon, the Wyrmgod, Valdemar, Eve, Artemis, Mira:** present for the evolution; Artemis calls him "Beren".

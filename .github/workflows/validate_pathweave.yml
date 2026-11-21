@@ -139,3 +139,11 @@ jobs:
           }
           print(json.dumps(report, indent=2))
           PY
+      - name: Smoke-test private discovery index
+        if: matrix.python-version == '3.12'
+        env:
+          PYTHONPATH: runtime
+        run: |
+          python -m pathweave_runtime.discovery build --repo . --ref HEAD --db "$RUNNER_TEMP/pathweave-discovery.sqlite"
+          python -m pathweave_runtime.discovery search --db "$RUNNER_TEMP/pathweave-discovery.sqlite" Shadownet --kind message > "$RUNNER_TEMP/pathweave-search.json"
+          python -c "import json, os, pathlib; p=pathlib.Path(os.environ['RUNNER_TEMP'])/'pathweave-search.json'; assert json.loads(p.read_text())['results'], 'Shadownet transcript not found'"

@@ -1176,3 +1176,14 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 - **The engagement announcement** (draft, Caleb credit, Novi introduction, assassin couriers).
 - **Dina's empowered form:** whether Desolation could safely sever her drawback.
 - **Vex paper:** Phill plans to publish the waste-based process.
+
+## Open and closed matters — ALT-SYNC-20261121-151 (sources `TX-ASC-20261121-001`–`-023`, callbacks 280–286)
+**Closed:** the Lodestar Matron and Ell'Hakan's soul; the Primordial meeting's plan for the Church.
+**Open:**
+- **Reputation fallout:** how the gods and the Holy Church react; whether the broadcast triggers challengers.
+- **Jake releasing Ell'Hakan's soul** (the agreement; not shown).
+- **The engagement announcement** (drafted 20 Nov; not yet sent); Dina's arrangement; the Botanist Bet prize.
+- **The Eidolon secret** (only Phill knows); explaining the elven ears to Caleb.
+- **Yip's duplicated Records:** what Phill and Villy do with them; whether it is true duplication.
+- ~~Attribute reconciliation~~ done at `ALT-SYNC-20261121-152`.
+- **Chairs:** godslayer, Mortality, Swapsies; moving the facility into a realm of his own.

@@ -1,0 +1,349 @@
+"""Read-only discovery projection of a pinned Pathweave commit.
+
+This is a search index, not the continuity authority or a character knowledge grant.
+Only registered package shards are indexed as transcript evidence.
+"""
+from __future__ import annotations
+
+import argparse
+from dataclasses import asdict, dataclass
+import hashlib
+import json
+import os
+from pathlib import Path, PurePosixPath
+import re
+import sqlite3
+import subprocess
+
+from .canon import GitSnapshot, Registry
+from .evidence import _manifest_parts, _package_registry, _scalar
+
+SCHEMA_VERSION = "1"
+ROLE_PATTERNS = (
+    re.compile(rb'^\*\*(You|User|ChatGPT|Assistant)\*\*:[ \t]*\r?$', re.M),
+    re.compile(rb'^### (USER|ASSISTANT)[ \t]*\r?$', re.M),
+    re.compile(rb'^(?:### |\\#\\#\\# |\*\*|\\\*\\\*)?(USER|ASSISTANT|User|Assistant)(?::|\*\*|\\\*\\\*)?[ \t]*\r?$', re.M),
+)
+ROOT_DOC = re.compile(r"^\d{2}[a-z]?_.+\.md$")
+SCHEMA = """
+CREATE TABLE IF NOT EXISTS metadata(key TEXT PRIMARY KEY, value TEXT NOT NULL);
+CREATE TABLE IF NOT EXISTS source(
+  path TEXT PRIMARY KEY, blob TEXT NOT NULL, signature TEXT NOT NULL,
+  canon TEXT NOT NULL, kind TEXT NOT NULL, authority TEXT NOT NULL,
+  package_id TEXT, classification TEXT, hash_verified INTEGER NOT NULL,
+  coverage TEXT NOT NULL
+);
+CREATE TABLE IF NOT EXISTS record(
+  id INTEGER PRIMARY KEY, path TEXT NOT NULL REFERENCES source(path) ON DELETE CASCADE,
+  locator TEXT NOT NULL, kind TEXT NOT NULL, title TEXT NOT NULL, body TEXT NOT NULL,
+  role TEXT, message_number INTEGER, line_start INTEGER NOT NULL, line_end INTEGER NOT NULL,
+  byte_start INTEGER NOT NULL, byte_end INTEGER NOT NULL,
+  UNIQUE(path, locator)
+);
+CREATE INDEX IF NOT EXISTS record_path ON record(path);
+CREATE INDEX IF NOT EXISTS source_canon_kind ON source(canon, kind);
+CREATE VIRTUAL TABLE IF NOT EXISTS record_fts USING fts5(
+  title, body, content='record', content_rowid='id', tokenize='unicode61'
+);
+CREATE TRIGGER IF NOT EXISTS record_ai AFTER INSERT ON record BEGIN
+  INSERT INTO record_fts(rowid,title,body) VALUES(new.id,new.title,new.body);
+END;
+CREATE TRIGGER IF NOT EXISTS record_ad AFTER DELETE ON record BEGIN
+  INSERT INTO record_fts(record_fts,rowid,title,body) VALUES('delete',old.id,old.title,old.body);
+END;
+"""
+
+
+@dataclass(frozen=True)
+class Source:
+    path: str
+    blob: str
+    canon: str
+    kind: str
+    authority: str
+    package_id: str | None = None
+    classification: str | None = None
+    sha256: str | None = None
+    first: int | None = None
+    last: int | None = None
+    date: str | None = None
+
+    @property
+    def signature(self) -> str:
+        return hashlib.sha256(json.dumps(asdict(self), sort_keys=True).encode()).hexdigest()
+
+
+def git_files(snapshot: GitSnapshot) -> dict[str, str]:
+    data = subprocess.check_output(
+        ["git", "ls-tree", "-r", "-z", "--full-tree", snapshot.sha], cwd=snapshot.repo
+    )
+    files = {}
+    for item in data.split(b"\0"):
+        if not item:
+            continue
+        meta, path = item.split(b"\t", 1)
+        mode, kind, blob = meta.decode("ascii").split()
+        if kind == "blob" and mode != "120000":
+            files[path.decode("utf-8")] = blob
+    return files
+
+
+def authority_for(name: str) -> str:
+    if name.startswith("00_CURRENT_STATE"):
+        return "save_state"
+    if name.startswith("11_LIVE_SESSION_LEDGER"):
+        return "ledger_check_pending"
+    if name.startswith(("09_", "12_")):
+        return "reference_only"
+    return "canon_document"
+
+
+def sources(snapshot: GitSnapshot, files: dict[str, str], registry: Registry):
+    """Enumerate active source paths once; do not scan duplicate raw archives."""
+    for canon, root in sorted(registry.branches.items()):
+        prefix = root + "/"
+        for path, blob in sorted(files.items()):
+            if not path.startswith(prefix) or not path.endswith(".md"):
+                continue
+            rel = path[len(prefix):]
+            if "/" not in rel and ROOT_DOC.fullmatch(rel):
+                yield Source(path, blob, canon, "canon", authority_for(rel))
+            elif rel.startswith(("character_sheets/", "skill_sheets/", "reference/",
+                                 "economy/", "court_of_shadows/", "vex_inc/")):
+                yield Source(path, blob, canon, "reference", "reference_only")
+        registry_path = prefix + "transcripts/packages.yaml"
+        raw_registry = snapshot.read_text(registry_path)
+        packages = _package_registry(raw_registry)
+        declared = re.findall(r"^\s+id:\s*(TX-[A-Z]+-\d{8}-\d{3})\s*$", raw_registry, re.M)
+        if len(declared) != len(packages) or set(declared) != set(packages):
+            raise ValueError(f"unresolved or duplicate package registry entries: {registry_path}")
+        for package, rel in sorted(packages.items()):
+            manifest_path = prefix + rel
+            manifest = snapshot.read_text(manifest_path)
+            if (_scalar(manifest, "status") != "immutable"
+                    or _scalar(manifest, "transcript_id") != package
+                    or _scalar(manifest, "canon") != canon):
+                raise ValueError(f"manifest identity/status mismatch: {manifest_path}")
+            classification = _scalar(manifest, "classification") or "unknown"
+            parts = _manifest_parts(manifest)
+            if not parts:
+                raise ValueError(f"empty manifest: {manifest_path}")
+            expected = 1
+            for part in parts:
+                if not part.sha256 or not part.messages_start or not part.messages_end:
+                    raise ValueError(f"incomplete manifest part: {manifest_path}")
+                first, last = int(part.messages_start), int(part.messages_end)
+                if first != expected or last < first:
+                    raise ValueError(f"noncontiguous message range: {manifest_path}")
+                expected = last + 1
+                if PurePosixPath(part.file).name != part.file:
+                    raise ValueError(f"unsafe shard name: {part.file}")
+                path = str(PurePosixPath(manifest_path).parent / part.file)
+                blob = files[path]
+                if part.git_blob and blob != part.git_blob:
+                    raise ValueError(f"manifest blob mismatch: {path}")
+                yield Source(path, blob, canon, "transcript", "historical_evidence",
+                             package, classification, part.sha256, first, last,
+                             _scalar(manifest, "date"))
+    for path, blob in sorted(files.items()):
+        if path.startswith("chapters/") and path.endswith(".md"):
+            yield Source(path, blob, "SHARED", "chapter", "historical_chapter")
+        elif path in ("reference/FIGHT_INDEX.md", "reference/EXPERIMENT_INDEX.md"):
+            yield Source(path, blob, "SHARED", "event_index", "reference_only")
+
+
+def message_spans(data: bytes, first: int, last: int):
+    """Match the importer role syntax and require the manifest's exact count.
+
+    Unstructured or ambiguous shards remain searchable at shard level, never
+    receive invented message ordinals, and expose their reduced coverage.
+    """
+    for pattern in ROLE_PATTERNS:
+        matches = list(pattern.finditer(data))
+        if len(matches) != last - first + 1:
+            continue
+        spans = []
+        for i, match in enumerate(matches):
+            end = matches[i+1].start() if i+1 < len(matches) else len(data)
+            role = "user" if match.group(1).lower() in (b"you", b"user") else "assistant"
+            spans.append((first+i, role, match.start(), end))
+        return spans
+    return []
+
+
+def sections(data: bytes):
+    # Preserve heading and full section bytes. Heading-like text in Markdown is
+    # a discovery boundary only, not a semantic assertion.
+    heads = list(re.finditer(rb"^#{1,6}[ \t]+(.+?)[ \t]*\r?$", data, re.M))
+    starts = [(h.start(), h.group(1).decode("utf-8")) for h in heads]
+    if not starts or starts[0][0] != 0:
+        starts.insert(0, (0, "Preamble"))
+    for i, (start, title) in enumerate(starts):
+        end = starts[i+1][0] if i+1 < len(starts) else len(data)
+        if end > start:
+            yield title, start, end
+
+
+def _insert(db, source, data, locator, kind, title, start, end, role=None, number=None):
+    line_start = data.count(b"\n", 0, start) + 1
+    line_end = data.count(b"\n", 0, end) + (not data[:end].endswith(b"\n"))
+    db.execute(
+        """INSERT INTO record(path,locator,kind,title,body,role,message_number,
+                              line_start,line_end,byte_start,byte_end)
+           VALUES(?,?,?,?,?,?,?,?,?,?,?)""",
+        (source.path, locator, kind, title, data[start:end].decode("utf-8"),
+         role, number, line_start, max(line_start, line_end), start, end),
+    )
+
+
+def import_source(db, snapshot, source):
+    data = snapshot.read_text(source.path).encode("utf-8")
+    verified = False
+    spans = []
+    coverage = "section"
+    if source.kind == "transcript":
+        if hashlib.sha256(data).hexdigest() != source.sha256:
+            raise ValueError(f"manifest SHA-256 mismatch: {source.path}")
+        verified = True
+        spans = message_spans(data, source.first, source.last)
+        coverage = "message" if spans else "shard_only"
+    db.execute(
+        """INSERT INTO source VALUES(?,?,?,?,?,?,?,?,?,?)""",
+        (source.path, source.blob, source.signature, source.canon, source.kind,
+         source.authority, source.package_id, source.classification,
+         int(verified), coverage),
+    )
+    if spans:
+        for number, role, start, end in spans:
+            locator = f"{source.package_id}#{number:04d}"
+            _insert(db, source, data, locator, "message", f"{locator} {role}",
+                    start, end, role, number)
+    elif source.kind == "transcript":
+        _insert(db, source, data, f"{source.package_id}:{source.first}-{source.last}",
+                "transcript_shard", source.package_id, 0, len(data))
+    else:
+        for title, start, end in sections(data):
+            _insert(db, source, data, f"byte:{start}", source.kind, title, start, end)
+
+
+def connect(path: Path, readonly=False):
+    if readonly:
+        db = sqlite3.connect(path.resolve().as_uri() + "?mode=ro", uri=True)
+    else:
+        # Do not create a world-readable private transcript cache.
+        if not path.exists():
+            fd = os.open(path, os.O_CREAT | os.O_EXCL | os.O_WRONLY, 0o600)
+            os.close(fd)
+        db = sqlite3.connect(path)
+    db.row_factory = sqlite3.Row
+    db.execute("PRAGMA foreign_keys=ON")
+    return db
+
+
+def build(snapshot: GitSnapshot, path: Path) -> dict:
+    registry = Registry.parse(snapshot.read_text("control/branch_registry.yaml"))
+    planned = list(sources(snapshot, git_files(snapshot), registry))
+    if len({s.path for s in planned}) != len(planned):
+        raise ValueError("duplicate planned source paths")
+    db = connect(path)
+    try:
+        db.executescript(SCHEMA)
+        version = db.execute("SELECT value FROM metadata WHERE key='schema'").fetchone()
+        if version and version[0] != SCHEMA_VERSION:
+            raise ValueError("unsupported index schema; rebuild into a new database")
+        db.execute("BEGIN IMMEDIATE")
+        existing = dict(db.execute("SELECT path,signature FROM source"))
+        keep = {s.path for s in planned}
+        deleted = 0
+        updated = 0
+        for removed in existing.keys() - keep:
+            db.execute("DELETE FROM source WHERE path=?", (removed,))
+            deleted += 1
+        for source in planned:
+            if existing.get(source.path) == source.signature:
+                continue
+            db.execute("DELETE FROM source WHERE path=?", (source.path,))
+            import_source(db, snapshot, source)
+            updated += 1
+        db.executemany("INSERT OR REPLACE INTO metadata VALUES(?,?)", [
+            ("schema", SCHEMA_VERSION), ("commit", snapshot.sha),
+            ("primary", registry.primary),
+            ("canons", json.dumps(sorted(registry.branches))),
+            ("scope", "registered active packages, current documents, reference mirrors, shared chapters/event indexes"),
+        ])
+        db.commit()
+        return {"commit": snapshot.sha, "sources": len(planned), "updated": updated,
+                "removed": deleted, "reused": len(planned)-updated,
+                "records": db.execute("SELECT count(*) FROM record").fetchone()[0],
+                "shard_only": db.execute("SELECT count(*) FROM source WHERE coverage='shard_only'").fetchone()[0]}
+    except Exception:
+        db.rollback()
+        raise
+    finally:
+        db.close()
+
+
+def search(path: Path, query: str, canon=None, kind=None, role=None, package=None,
+           include_shared=False, limit=20, phrase=False) -> dict:
+    # Treat user text as literal terms, not raw FTS grammar or SQL.
+    terms = re.findall(r"\w+", query, re.UNICODE)
+    if not terms or not 1 <= limit <= 200:
+        raise ValueError("search requires words and a limit between 1 and 200")
+    expression = ('"' + " ".join(terms) + '"') if phrase else " AND ".join(f'"{t}"' for t in terms)
+    db = connect(path, readonly=True)
+    try:
+        metadata = dict(db.execute("SELECT key,value FROM metadata"))
+        canon = (canon or metadata["primary"]).upper()
+        if canon not in json.loads(metadata["canons"]):
+            raise ValueError(f"unknown canon: {canon}")
+        filters = ["record_fts MATCH ?", "(s.canon=? OR (? AND s.canon='SHARED'))"]
+        params = [expression, canon, int(include_shared)]
+        for field, value in (("r.kind", kind), ("r.role", role), ("s.package_id", package)):
+            if value is not None:
+                filters.append(field+"=?")
+                params.append(value)
+        params.append(limit)
+        rows = db.execute(
+            """SELECT r.locator,r.kind,r.title,r.role,r.message_number,
+                      r.line_start,r.line_end,r.byte_start,r.byte_end,s.path,s.canon,
+                      s.authority,s.package_id,s.classification,s.hash_verified,s.coverage,
+                      s.blob,snippet(record_fts,1,'[',']',' … ',36) AS excerpt,
+                      bm25(record_fts,2.0,1.0) AS score
+               FROM record_fts JOIN record r ON r.id=record_fts.rowid
+               JOIN source s ON s.path=r.path WHERE """
+            + " AND ".join(filters) + " ORDER BY score,s.path,r.byte_start LIMIT ?", params
+        )
+        return {"commit": metadata["commit"], "canon": canon,
+                "authority": "discovery_only", "results": [dict(row) for row in rows]}
+    finally:
+        db.close()
+
+
+def main(argv=None):
+    parser = argparse.ArgumentParser(description=__doc__)
+    sub = parser.add_subparsers(dest="command", required=True)
+    b = sub.add_parser("build")
+    b.add_argument("--repo", type=Path, default=Path("."))
+    b.add_argument("--ref", required=True)
+    b.add_argument("--db", type=Path, required=True)
+    q = sub.add_parser("search")
+    q.add_argument("--db", type=Path, required=True)
+    q.add_argument("query")
+    q.add_argument("--canon")
+    q.add_argument("--kind", choices=["canon","reference","chapter","event_index","message","transcript_shard"])
+    q.add_argument("--role", choices=["user","assistant"])
+    q.add_argument("--package")
+    q.add_argument("--include-shared", action="store_true")
+    q.add_argument("--phrase", action="store_true")
+    q.add_argument("--limit", type=int, default=20)
+    a = parser.parse_args(argv)
+    if a.command == "build":
+        result = build(GitSnapshot.from_ref(a.repo, a.ref), a.db)
+    else:
+        result = search(a.db, a.query, a.canon, a.kind, a.role, a.package,
+                        a.include_shared, a.limit, a.phrase)
+    print(json.dumps(result, ensure_ascii=False, indent=2))
+
+
+if __name__ == "__main__":
+    main()
