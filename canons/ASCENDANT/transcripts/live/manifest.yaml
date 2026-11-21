@@ -3,16 +3,16 @@
 schema: pathweave-live-capture-manifest/v2
 canon: ASCENDANT
 capture_root: canons/ASCENDANT/transcripts/live/captures
-next_sequence: 168
-total_captures: 131
-total_messages: 2166
+next_sequence: 169
+total_captures: 132
+total_messages: 2189
 last_capture:
-  id: CAP-ASC-20261119-000167
-  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261119-000167.md
-  sha256: 45014f7873a0ce24789f3ad03eeb2ff1090b99edd21e997f555502e7d93dc56d
-  message_count: 17
+  id: CAP-ASC-20261121-000168
+  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261121-000168.md
+  sha256: 15b98bd0f3b7814d66acb5989b100504f63fdb50ab8d8ecd9914287c3e9601e0
+  message_count: 23
   overlap_with_previous: 0
 last_message:
   role: USER
-  starts: "*I correct the frequency to match what Bobo demonstrated*"
-  ends: "*I correct the frequency to match what Bobo demonstrated*"
+  starts: "*I turn to face art* Yes my love, you can hug me"
+  ends: "*I turn to face art* Yes my love, you can hug me"
