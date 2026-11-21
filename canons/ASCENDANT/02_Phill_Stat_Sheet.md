@@ -23,6 +23,8 @@
 | Cognition | 2,048 comfortable threads, each about twice as fast (see §1.3, ALT-SYNC-20261027-046) |
 | Unspent Free Points | 0 |
 
+**Owner-approved pure Eidolon embodiment (ALT-CANON-20261121-EIDOLON):** non-biological, cohesive, masculine void-black form of silver-white/violet filaments and a chest nexus; variable qualitative cohesion, normal tangible contact, direct sensation and resonant familiar voice. Damage disrupts manifested structure and remains real; shape changes do not restore Health. Ordinary force uses existing attributes; no new damage immunity, attack bonus, defensive multiplier or System skill. Full adopted description, four visual references, sensory/voice details and damage rules: [Phill — Pure Eidolon form](reference/Phill_Pure_Eidolon_Form.md). Applies to Phill only; elven biological manifestation and all current numerical mechanics remain unchanged.
+
 ### A2. Attributes
 
 | Attribute | Native | Equipment | **Effective** | Multiplier |

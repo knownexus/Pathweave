@@ -263,3 +263,7 @@ New checkpoint `ALT-CP-20261118-062`; next checkpoint sequence `063`.
 
 ## ALT-SYNC-20261121-152 — Stat reconciliation after the A-grade evolution (21 Nov)
 **Status:** MERGED. Owner-requested; evolution numbers and rulings confirmed by the owner. **Targets:** `02` §1.2/A1–A4/§1.6, `reference/Phill_Stat_Sheet_History.md` (2 Nov block moved), `00_RESOURCE_SYSTEM_HOUSE_RULE.md`, the Phill sheet, `00`. Native 3,131,268; effective 3,191,485; 34,207 Free Points allocated to level out the stats; B-grade Class growth = Profession growth inverted (owner); racial skills carry over (owner).
+
+
+## ALT-CANON-20261121-EIDOLON — Pure Eidolon appearance, sensations, voice and physical damage
+**Status:** MERGED (explicit owner-approved OOC canon ruling; no story advancement). **Source:** current design conversation, two owner canonization instructions; four generated scenario descriptions (cathedral, coastline, forest stream, industrial hall) are visual references only. **Targets:** `02_Phill_Stat_Sheet.md`, `01_Character_Bible.md`, `07b_Mechanics_Reference.md`, `character_sheets/Phill_Character_Sheet.md`, `reference/Phill_Pure_Eidolon_Form.md`. Existing numerical mechanics, skills, knowledge boundaries and saved endpoint unchanged. No claim of transcript capture or gap repair.
