@@ -517,6 +517,29 @@ High-value common-ancestry package:
 | 495 | `TX-ASC-20261120-023` | 2026-11-20 | GitHub refresh summary | 10 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
 | 496 | `TX-ASC-20261120-024` | 2026-11-20 | GitHub refresh summary | 18 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
 | 473 | `TX-ASC-20261119-002` | 2026-11-19 | Live capture CAP-ASC-20261119-000167 | 17 retained messages in 1 shard(s); immutable live capture chunk; indexed by `ALT-SYNC-20261120-149` (overlaps `TX-ASC-20261120-002`/`-003`, callbacks 272–273) |
+| 498 | `TX-ASC-20261121-001` | 2026-11-21 | Kill a god? | 35 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 499 | `TX-ASC-20261121-002` | 2026-11-21 | Kill a god? | 17 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 500 | `TX-ASC-20261121-003` | 2026-11-21 | Kill a god? | 15 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 501 | `TX-ASC-20261121-004` | 2026-11-21 | Kill a god? | 14 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 502 | `TX-ASC-20261121-005` | 2026-11-21 | Kill a god? | 14 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 503 | `TX-ASC-20261121-006` | 2026-11-21 | Kill a god? | 11 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 504 | `TX-ASC-20261121-007` | 2026-11-21 | Kill a god? | 16 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 505 | `TX-ASC-20261121-008` | 2026-11-21 | Kill a god? | 17 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 506 | `TX-ASC-20261121-009` | 2026-11-21 | Kill a god? | 9 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 507 | `TX-ASC-20261121-010` | 2026-11-21 | Kill a god? | 11 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 508 | `TX-ASC-20261121-011` | 2026-11-21 | Kill a god? | 11 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 509 | `TX-ASC-20261121-012` | 2026-11-21 | Kill a god? | 13 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 510 | `TX-ASC-20261121-013` | 2026-11-21 | Kill a god? | 9 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 511 | `TX-ASC-20261121-014` | 2026-11-21 | Kill a god? | 10 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 512 | `TX-ASC-20261121-015` | 2026-11-21 | Kill a god? | 6 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 513 | `TX-ASC-20261121-016` | 2026-11-21 | Kill a god? | 7 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 514 | `TX-ASC-20261121-017` | 2026-11-21 | Kill a god? | 3 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 515 | `TX-ASC-20261121-018` | 2026-11-21 | Kill a god? | 5 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 516 | `TX-ASC-20261121-019` | 2026-11-21 | Kill a god? | 10 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 517 | `TX-ASC-20261121-020` | 2026-11-21 | Kill a god? | 8 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 518 | `TX-ASC-20261121-021` | 2026-11-21 | Kill a god? | 10 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 519 | `TX-ASC-20261121-022` | 2026-11-21 | Kill a god? | 11 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 520 | `TX-ASC-20261121-023` | 2026-11-21 | Kill a god? | 9 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
 
 Latest exact source (indexed by `ALT-SYNC-20261102-076`): the owner export "Show session card" (2026-11-02T13:39:21Z, three parts, 380 messages) is packaged as `TX-ASC-20261102-006` (export msgs 0001–0141), `-007` (0142–0359) and `-008` (0360–0380); the raw parts are kept in `transcript_archive/source_imports/2026-11-02/`. It runs continuously from `[[start]]` after `ALT-CP-20261101-032` to the `ALT-CP-20261102-033` endpoint. It contains the text of live captures CAP-000062–000065 (`TX-ASC-20261102-002`–`-005`), but not CAP-000061's single message, and is the only exact source for export msgs 0001–0286, 0310 and 0362–0380. Callback chunks `135`–`137`; the capture-to-export mapping table is in chunk `137`.
 
