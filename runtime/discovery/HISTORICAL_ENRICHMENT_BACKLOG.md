@@ -56,3 +56,16 @@ Reason-filtered opt-in batches are available through `unresolved --canon ASCENDA
 ## Phase 11.6 — unindexed locator diagnosis
 
 The `anchor-causes --canon ASCENDANT` offline command audits only `locator_not_indexed` entries and produces aggregate reasons with zero raw citations or transcript text. The verified source/package/message lookup is reproduced exactly, with distinct diagnostics for absent package, absent shard path, path/package mismatch, unverified source, missing indexed message and unexpected lookup inconsistencies. These classifications are **diagnostic**, not conclusions that the original historical references are valid. The CI report should guide a subsequent bounded private source review; no repair, source registration or evidence upgrade happens automatically.
+
+## Phase 11.7 — measured unindexed-anchor causes
+
+CI run 45043055435 at commit `8774f1022abd451b1b55f17bd93bd59589840f7d` passed all three workflow jobs. Its read-only anchor diagnosis reconciled all **322** `locator_not_indexed` entries: **202 `message_not_indexed`**, where a hash-verified, package-matching shard path exists but the specified message number is absent from the indexed records; and **120 `package_not_indexed`**, where no indexed source has the cited package ID. No cases were classified as source-path mismatch, package/path mismatch, unverified source or unexpected lookup inconsistency. These are counts of referenced anchors, not distinct packages or message IDs.
+
+### Repair hypothesis and review sequence (not approved canon changes)
+
+1. Deduplicate the **202 message-not-indexed references** by package/path/message in a private operator report. Compare each against the package manifest's declared message range and the selected shard's actual indexed span. A stale citation number, non-exact/absent message, or numbering conversion may explain the mismatch; do not invent missing dialogue or silently renumber an authoritative transcript.
+2. Deduplicate the **120 package-not-indexed references** by cited package ID. Compare against the selected canon's `transcripts/packages.yaml` and immutable manifests. Distinguish wrong canon, nonexistent IDs, legacy renamed identifiers, unregistered material and unavailable exact evidence. Do not register a synthetic package or import an unverified transcript to make a reference resolve.
+3. For each sampled reference, record source commit, event ID, index path/line, endpoint, cited package/path/number, verified source status, and disposition `verified_fix_candidate` / `ambiguous` / `unavailable` / `not_an_error`. Treat a candidate as proposed until reviewed against authoritative exact source.
+4. Keep all proposed corrections in private development review storage; canon, registered transcript evidence and timeline ordering are unchanged. Any eventual write must follow the separate canonical maintenance procedure and approval.
+
+The next implementation should provide aggregate counts of **distinct** missing message keys and missing package IDs, plus bounded private locator-only review batches. Never print raw transcript text or newly guessed story facts in CI.
