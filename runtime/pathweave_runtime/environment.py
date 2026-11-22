@@ -43,6 +43,10 @@ class Environment:
             v = getattr(self, f.name)
             if not isinstance(v, str) or not v or v != v.strip():
                 raise IsolationError("invalid configuration field: " + f.name)
+        for key in ("application_id", "deployment_id", "endpoint_identity",
+                    "storage_identity", "signing_identity", "credential_identity"):
+            if not re.fullmatch(r"[a-z0-9][a-z0-9._-]{0,127}", getattr(self, key)):
+                raise IsolationError("canonical resource identifier required: " + key)
         if self.name not in {"production", "staging", "development"}:
             raise IsolationError("unknown environment")
         for sha in (self.runtime_sha, self.canon_sha):

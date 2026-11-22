@@ -43,7 +43,7 @@ class EnvironmentTests(unittest.TestCase):
                     "storage_identity", "signing_identity", "credential_identity"):
             with self.subTest(key=key):
                 with self.assertRaises(IsolationError):
-                    validate_isolation(replace(stage, **{key:getattr(prod,key).upper()}), prod)
+                    validate_isolation(replace(stage, **{key:getattr(prod,key)}), prod)
 
     def test_wrong_baseline_or_candidate(self):
         for candidate, baseline in ((fixture(),fixture()),
@@ -75,3 +75,10 @@ class EnvironmentTests(unittest.TestCase):
                 binding.require_compatible(replace(config, **changes))
         with self.assertRaises(IsolationError):
             binding.require_compatible(fixture())
+
+    def test_ambiguous_resource_identifiers(self):
+        for value in ("PROD", "prod/../stage", "https://prod", "prod:443",
+                      "prod\\stage", "prod\u200b", "a"*129):
+            with self.subTest(value=value):
+                with self.assertRaises(IsolationError):
+                    replace(fixture("staging"), endpoint_identity=value).validate()

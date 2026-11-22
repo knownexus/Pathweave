@@ -40,3 +40,11 @@ Rollback restores software/configuration only; never rewind live main or discard
 ## Development sequence
 
 Implement and test a standalone configuration validator first, with synthetic environments. Integrate with a separate staging host only after its deployment controls and credential isolation are independently verified. Keep all work on work/environment-isolation until owner approval. PR 123 and production remain untouched.
+
+## Standalone enforcement candidate
+
+`environment.py` validates trusted configuration and compares canonical opaque resource identifiers. These are not URLs, filesystem paths or aliases: the host must resolve real resource identities before passing them. A different label does not prove a different resource.
+
+`session_binding.py` issues and verifies domain-separated HMAC-SHA256 bindings for a host-assigned session ID, environment, application, runtime build, contract/schema and signing identity. Canon refresh does not alter the binding. A verified restart of the same build can retain bindings. Tokens are not encrypted, are not authorization, and do not establish freshness, replay prevention within the same session, or canonical truth. Legacy receipts are untouched. No production keys or tokens are needed for tests. Host key generation, secure storage, rotation, legacy compatibility and actual deployment enforcement remain outstanding.
+
+Run synthetic tests from the repository root with PYTHONPATH=runtime python -m unittest discover -s tests/continuity -p 'test_*binding.py' and the full continuity suite. Do not install or deploy the candidate on production.
