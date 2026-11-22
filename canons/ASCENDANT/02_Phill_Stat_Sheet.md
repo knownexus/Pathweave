@@ -27,6 +27,8 @@
 
 **Named Eidolon forms and voluntary morphology (ALT-CANON-20261121-EIDOLON-FORMS):** Elven Manifestation (biological); Eidolic Aspect (preferred humanoid pure form); Existential Nexus (unrestricted non-humanoid); The Singularity (compact); The Nebula (diffuse); The Bloom (unfurled); The Lattice (structured). His connected threads and wisps are body extensions and can be independently moved, reshaped, retracted, varied in cohesion/thickness/flexibility and visual brightness; additional manipulators use existing capacity and attributes. No fixed numerical range, limb count or size limit is established; no automatic multiplication of force, resources or independent avatars. Detailed descriptions and limitations: [Phill — Pure Eidolon form](reference/Phill_Pure_Eidolon_Form.md). Names are descriptive postures, not new System forms/skills. No change to stats, knowledge or saved scene.
 
+**Non-Euclidean Eidolon morphology (ALT-CANON-20261122-EIDOLON-NON-EUCLIDEAN):** seven named optional pure-form configurations: The Hyperbolic Bloom, The Klein Nexus, The Möbius Veil, The Folded Lattice, The Recursive Singularity, The Paradox Aspect and **The Unending Procession** (owner-selected, colossal segmented arthropod-like intimidation form with spiral maw-like front, repeated spindly legs and void-black/silver-violet anatomy). Detailed visual, geometric and physical constraints: [Phill — Pure Eidolon form](reference/Phill_Pure_Eidolon_Form.md). These are body configurations, not System skills, separate persons, free spatial manipulation, infinite reach, automatic terror effects or numerical changes.
+
 ### A2. Attributes
 
 | Attribute | Native | Equipment | **Effective** | Multiplier |

@@ -73,9 +73,9 @@ Do not use artistic composition as an excuse to permanently rescale identities.
 
 ## 3.1 Phill — MULTIFORM / LOCKED
 
-**Full locks:** `Phill_Visual_Identity_Lock.md` (biological identity); `Phill_Pure_Eidolon_Form.md` (seven named configurations and visual references).
+**Full locks:** `Phill_Visual_Identity_Lock.md` (biological identity); `Phill_Pure_Eidolon_Form.md` (seven original named configurations, seven impossible-geometry/monstrous variants and visual references).
 
-**Current race:** Eidolon (A); biological Elven Manifestation retains the familiar identity below, with pointed ears. Pure form is void-black with silver-white/violet threads, and may be humanoid (Eidolic Aspect) or non-humanoid (Existential Nexus, The Singularity, The Nebula, The Bloom, The Lattice). Pure forms have no fixed height or biological facial requirements.
+**Current race:** Eidolon (A); biological Elven Manifestation retains the familiar identity below, with pointed ears. Pure form is void-black with silver-white/violet threads, and may be humanoid (Eidolic Aspect) or non-humanoid (Existential Nexus, The Singularity, The Nebula, The Bloom, The Lattice). Pure forms have no fixed height or biological facial requirements. The additional impossible-geometry variants are The Hyperbolic Bloom, The Klein Nexus, The Möbius Veil, The Folded Lattice, The Recursive Singularity, The Paradox Aspect and The Unending Procession (colossal segmented arthropod-like nightmare; owner-selected image faithfully described in the detailed lock). No fixed size, inherent terror aura or new mechanics.
 
 **Identity-critical summary (biological appearance):**
 - Male biological appearance, 31-year-old identity; was human.
