@@ -18,6 +18,26 @@ def main(argv=None):
     parser.add_argument("--canon-sha", required=True)
     commands = parser.add_subparsers(dest="command", required=True)
     commands.add_parser("doctor")
+    commands.add_parser("coverage")
+    private_review = commands.add_parser("anchor-review")
+    private_review.add_argument("--canon", choices=("ASCENDANT","ROOT"), default="ASCENDANT")
+    private_review.add_argument("--kind", choices=("package","message"), required=True)
+    private_review.add_argument("--include-identifiers", action="store_true",
+                                help="Explicitly print private package IDs and source locators")
+    private_review.add_argument("--limit", type=int, default=10)
+    private_review.add_argument("--offset", type=int, default=0)
+    dedup = commands.add_parser("anchor-dedup")
+    dedup.add_argument("--canon", choices=("ASCENDANT","ROOT"), default="ASCENDANT")
+    causes = commands.add_parser("anchor-causes")
+    causes.add_argument("--canon", choices=("ASCENDANT","ROOT"), default="ASCENDANT")
+    review = commands.add_parser("unresolved")
+    review.add_argument("--canon", choices=("ASCENDANT", "ROOT"), default="ASCENDANT")
+    review.add_argument("--include-items", action="store_true",
+                        help="Explicitly print private event and source locators")
+    review.add_argument("--limit", type=int, default=20)
+    review.add_argument("--offset", type=int, default=0)
+    review.add_argument("--participant-reason")
+    review.add_argument("--anchor-reason")
     search = commands.add_parser("search")
     search.add_argument("query")
     search.add_argument("--include-results", action="store_true",
@@ -30,6 +50,11 @@ def main(argv=None):
     mode.add_argument("--export", type=Path)
     mode.add_argument("--responses", type=Path)
     args = parser.parse_args(argv)
+    if args.command == "anchor-review" and not args.include_identifiers:
+        print(json.dumps({"status":"failed","command":"anchor-review",
+                          "reason":"explicit_private_identifier_opt_in_required"}),
+              file=sys.stderr)
+        return 2
     try:
         source = verify_runtime_source(args.repo, args.runtime_sha)
         if args.command == "historical":
@@ -52,6 +77,19 @@ def main(argv=None):
                 out["limit"] = 20
                 if args.include_results:
                     out["results"] = hits
+            elif args.command == "unresolved":
+                out["review"] = svc.unresolved_review(
+                    args.canon, args.include_items, args.limit,
+                    args.participant_reason, args.anchor_reason, args.offset)
+            elif args.command == "anchor-review":
+                out["anchor_review"] = svc.anchor_review(
+                    args.canon,args.kind,args.limit,args.offset)
+            elif args.command == "anchor-dedup":
+                out["anchor_dedup"] = svc.anchor_dedup(args.canon)
+            elif args.command == "anchor-causes":
+                out["anchor_causes"] = svc.anchor_causes(args.canon)
+            elif args.command == "coverage":
+                out["coverage"] = svc.coverage()
             elif args.command == "benchmark":
                 result = svc.retrieval_benchmark(args.k)
                 out["benchmark"] = {key: result[key] for key in

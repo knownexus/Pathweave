@@ -14,6 +14,11 @@ from urllib.parse import urlencode
 from .canon import GitSnapshot
 from .discovery import build, connect
 from .retrieval_eval import evaluate as evaluate_retrieval
+from .coverage_audit import coverage_report
+from .unresolved_review import unresolved_review
+from .anchor_cause import anchor_cause_report
+from .anchor_dedup import anchor_dedup_report
+from .anchor_review import anchor_review_groups
 from .discovery_api import query_index
 from .environment import IsolationError
 from .isolated_host import IsolatedHost
@@ -100,6 +105,46 @@ class SnapshotStaging:
         with connect(self._db, readonly=True) as db:
             db.execute("BEGIN")
             return evaluate_retrieval(db, _snapshot(self._repo, self.canon_sha), k=k)
+
+    def coverage(self):
+        """Read-only indexed coverage diagnostics; no character assertions."""
+        self._ensure_open()
+        with connect(self._db, readonly=True) as db:
+            db.execute("BEGIN")
+            return coverage_report(db, self.canon_sha)
+
+    def unresolved_review(self, canon="ASCENDANT", include_items=False, limit=20,
+                          participant_reason=None, anchor_reason=None, offset=0):
+        """Bounded, revision-checked offline review; no source text by default."""
+        self._ensure_open()
+        with connect(self._db, readonly=True) as db:
+            db.execute("BEGIN")
+            return unresolved_review(db, self.canon_sha, canon=canon,
+                                     include_items=include_items, limit=limit,
+                                     participant_reason=participant_reason,
+                                     anchor_reason=anchor_reason, offset=offset)
+
+    def anchor_causes(self, canon="ASCENDANT"):
+        """Aggregate unmatched anchor lookup causes; no raw citations exposed."""
+        self._ensure_open()
+        with connect(self._db, readonly=True) as db:
+            db.execute("BEGIN")
+            return anchor_cause_report(db, self.canon_sha, canon)
+
+    def anchor_dedup(self, canon="ASCENDANT"):
+        """Read-only distinct-key measurements without source identifiers."""
+        self._ensure_open()
+        with connect(self._db, readonly=True) as db:
+            db.execute("BEGIN")
+            return anchor_dedup_report(db, self.canon_sha, canon)
+
+    def anchor_review(self, canon="ASCENDANT", kind="package", limit=10, offset=0):
+        """Private bounded locator groups; never expose via live host."""
+        self._ensure_open()
+        with connect(self._db, readonly=True) as db:
+            db.execute("BEGIN")
+            return anchor_review_groups(db, self.canon_sha,
+                                        canon=canon,kind=kind,limit=limit,offset=offset)
 
     def close(self):
         self._sessions.clear()
