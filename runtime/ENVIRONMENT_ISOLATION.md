@@ -1,0 +1,42 @@
+# Environment isolation — Phase 10
+
+Status: proposed contract, not deployed. No production promotion authorized.
+
+## Observed baseline (2026-11-22)
+
+- Canon authority: live main; observed SHA 43891efbd878c587e43acc92c405956541cf3ae4 (observation, not a permanent canon pin).
+- Candidate runtime: PR 123, 7142a79a114194a64e6bee305f8be9e73e67ab6b; draft, unmerged.
+- Installed plugin package: 1.1.7, release pluginrel_6afa73a72eac8191b5dfccc855a5d2b2.
+- Hosted backend: pathweave.knownexus.chatgpt.site; executable build identity, deployment triggers and rollback mechanism unverified.
+- Plugin grounding returned GitHub HTTP 401; direct GitHub connector succeeded. No credentials changed.
+- Inspected validation workflow uses read-only contents permission, runner-local databases and no deployment steps. Other deployment mechanisms remain unverified.
+
+## Environment contract
+
+Production retains its existing endpoint, tool schemas, credentials and live canon routing. No change to active chats is implied by this document.
+
+Staging must use a distinct backend/application identity, separate storage and signing material, a full immutable canon commit SHA, a separately pinned runtime build, and credentials unable to modify production canon. Offline development uses local snapshots or synthetic fixtures, with no production credentials. Never infer isolation solely from a branch name or a caller-provided environment label.
+
+Nonproduction must expose no production capture/checkpoint/sync/write gateways. Enforce this at the service boundary and credential boundary, including direct invocation, retries, dry-run transitions and forged session metadata. Default-deny unknown environment, missing configuration, mismatched identities and unavailable verification. A read-only source checkout does not by itself constrain an external API client.
+
+Use separate discovery databases, caches, journals, logs and backup namespaces. Never copy production signing keys, tokens or unsaved chat tails into staging. Treat historical corpus and derived indexes as private.
+
+## Independent identities
+
+Record runtime build SHA, deployment ID, tool-contract version, packet/receipt schema, environment identity and canon SHA separately. Canon refresh follows existing authority rules; it does not silently migrate the runtime. Existing production receipts must remain readable and verifiable by the original backend or an explicitly tested compatibility path. Do not introduce a new mandatory field into live tools until compatibility is proven.
+
+## Gates before promotion
+
+1. Establish executable production build provenance and independent staging deployment; inspect actual deployment triggers.
+2. Demonstrate staging cannot write production, including direct API calls, misconfiguration and receipt replay against synthetic targets. Never probe a live write with a destructive operation.
+3. Verify distinct storage, signing namespaces and read-only credential scopes.
+4. Run pinned historical replay and existing regression suites; compare source provenance, PENDING handling and knowledge/agency gates.
+5. Verify old session/receipt compatibility, explicit migration boundaries and rollback using fixtures; no live session migration in testing.
+6. Verify a candidate merge cannot implicitly deploy production; require separate owner approval for merging and for production promotion.
+7. Record exact candidate identities, test evidence, rollback target and unresolved gaps. Fail closed on any unverified gate.
+
+Rollback restores software/configuration only; never rewind live main or discard transcript captures and checkpoints. Offline shadow evaluation precedes any live shadow traffic; experimental outputs cannot affect active roleplay.
+
+## Development sequence
+
+Implement and test a standalone configuration validator first, with synthetic environments. Integrate with a separate staging host only after its deployment controls and credential isolation are independently verified. Keep all work on work/environment-isolation until owner approval. PR 123 and production remain untouched.
