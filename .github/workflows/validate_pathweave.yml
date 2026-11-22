@@ -160,4 +160,22 @@ jobs:
           python -c "import json, os, pathlib; p=pathlib.Path(os.environ['RUNNER_TEMP'])/'pathweave-knowledge-history.json'; assert json.loads(p.read_text())['authority']=='discovery_only'"
           python -m pathweave_runtime.discovery branch-history --db "$RUNNER_TEMP/pathweave-discovery.sqlite" > "$RUNNER_TEMP/pathweave-branch-history.json"
           python -c "import json, os, pathlib; p=pathlib.Path(os.environ['RUNNER_TEMP'])/'pathweave-branch-history.json'; assert json.loads(p.read_text())['lineage'][0]['checkpoint']=='CP-20261002-004'"
-
+          python - <<'PY'
+          import os
+          from pathlib import Path
+          from pathweave_runtime.discovery import connect
+          from pathweave_runtime.bitemporal_discovery import fact_at, assertion_history
+          with connect(Path(os.environ["RUNNER_TEMP"])/"pathweave-discovery.sqlite", readonly=True) as db:
+              expected = {
+                  "EVT-PHILL-B-ALIGNED-PEAK": {"class":"B","profession":"B","race":"B"},
+                  "EVT-PHILL-A-CLASS": {"class":"A","profession":"B","race":"B"},
+                  "EVT-PHILL-A-PROFESSION": {"class":"A","profession":"A","race":"B"},
+                  "EVT-PHILL-A-RACE": {"class":"A","profession":"A","race":"A"},
+              }
+              for event, states in expected.items():
+                  for predicate, grade in states.items():
+                      result = fact_at(db, "PHILL", predicate, event, canon="ASCENDANT")
+                      assert result["state"] == "SUPPORTED" and result["value"]["grade"] == grade, (event,predicate,result["state"])
+              assert len(assertion_history(db, subject="PHILL", canon="ASCENDANT")["results"]) == 8
+              assert not assertion_history(db, subject="PHILL", canon="ROOT")["results"]
+          PY

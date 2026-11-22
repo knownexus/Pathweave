@@ -1,0 +1,119 @@
+{
+  "schema": 1,
+  "assertions": [
+    {
+      "canon": "ASCENDANT",
+      "assertion_id": "PHILL-CLASS-B",
+      "subject": "PHILL",
+      "predicate": "class",
+      "value": {
+        "name": "Relentless Hunter of the Living Principle",
+        "grade": "B"
+      },
+      "valid_from": "EVT-PHILL-B-CLASS",
+      "valid_until": "EVT-PHILL-A-CLASS",
+      "end_kind": "event",
+      "source_path": "canons/ASCENDANT/04_Timeline.md",
+      "evidence": "B-grade Class evolution to [Relentless Hunter of the Living Principle] level 350"
+    },
+    {
+      "canon": "ASCENDANT",
+      "assertion_id": "PHILL-CLASS-A",
+      "subject": "PHILL",
+      "predicate": "class",
+      "value": {
+        "name": "Assassin of the Unseen Conclusion",
+        "grade": "A"
+      },
+      "valid_from": "EVT-PHILL-A-CLASS",
+      "valid_until": null,
+      "end_kind": "open",
+      "source_path": "canons/ASCENDANT/02_Phill_Stat_Sheet.md",
+      "evidence": "| Class | **Assassin of the Unseen Conclusion — A-grade — Level 500** (was Relentless Hunter of the Living Principle 499) |"
+    },
+    {
+      "canon": "ASCENDANT",
+      "assertion_id": "PHILL-PROFESSION-B",
+      "subject": "PHILL",
+      "predicate": "profession",
+      "value": {
+        "name": "Crafter of Unbound Worth",
+        "grade": "B"
+      },
+      "valid_from": "EVT-PHILL-B-PROFESSION",
+      "valid_until": "EVT-PHILL-A-PROFESSION",
+      "end_kind": "event",
+      "source_path": "canons/ASCENDANT/transcripts/sessions/2026-11-02/TX-ASC-20261102-011/shard-001_messages-0001-0058.md",
+      "evidence": "[Profession Evolution Complete][Crafter of Worthy Prey] → [Crafter of Unbound Worth]Grade: B"
+    },
+    {
+      "canon": "ASCENDANT",
+      "assertion_id": "PHILL-PROFESSION-A",
+      "subject": "PHILL",
+      "predicate": "profession",
+      "value": {
+        "name": "Maker of Independent Foundations",
+        "grade": "A"
+      },
+      "valid_from": "EVT-PHILL-A-PROFESSION",
+      "valid_until": null,
+      "end_kind": "open",
+      "source_path": "canons/ASCENDANT/02_Phill_Stat_Sheet.md",
+      "evidence": "| Profession | **Maker of Independent Foundations — A-grade — Level 500** (was Crafter of Unbound Worth 499) |"
+    },
+    {
+      "canon": "ASCENDANT",
+      "assertion_id": "PHILL-RACE-B",
+      "subject": "PHILL",
+      "predicate": "race",
+      "value": {
+        "name": "Human",
+        "grade": "B"
+      },
+      "valid_from": "EVT-PHILL-B-RACE",
+      "valid_until": "EVT-PHILL-A-RACE",
+      "end_kind": "event",
+      "source_path": "canons/ASCENDANT/transcripts/sessions/2026-11-02/TX-ASC-20261102-011/shard-001_messages-0001-0058.md",
+      "evidence": "Congratulations!You have successfully evolved to B-grade.Race evolved: [Human (C)] → [Human (B)]"
+    },
+    {
+      "canon": "ASCENDANT",
+      "assertion_id": "PHILL-RACE-A",
+      "subject": "PHILL",
+      "predicate": "race",
+      "value": {
+        "name": "Eidolon",
+        "grade": "A"
+      },
+      "valid_from": "EVT-PHILL-A-RACE",
+      "valid_until": null,
+      "end_kind": "open",
+      "source_path": "canons/ASCENDANT/transcripts/sessions/2026-11-21/TX-ASC-20261121-023/shard-001_messages-0001-0009.md",
+      "evidence": "Race: [Eidolon (A)] has reached level 500"
+    },
+    {
+      "canon": "ASCENDANT",
+      "assertion_id": "PHILL-LATEST-RACE-EVOLUTION-B",
+      "subject": "PHILL",
+      "predicate": "latest_race_evolution_title",
+      "value": "Evolution (B)",
+      "valid_from": "EVT-PHILL-B-RACE",
+      "valid_until": "EVT-PHILL-A-RACE",
+      "end_kind": "event",
+      "source_path": "canons/ASCENDANT/02_Phill_Stat_Sheet.md",
+      "evidence": "Granted by the ordinary B-grade evolution on 1 Nov; **Perfect Evolution (B) was not granted**"
+    },
+    {
+      "canon": "ASCENDANT",
+      "assertion_id": "PHILL-LATEST-RACE-EVOLUTION-A",
+      "subject": "PHILL",
+      "predicate": "latest_race_evolution_title",
+      "value": "Perfect Evolution (A)",
+      "valid_from": "EVT-PHILL-A-RACE",
+      "valid_until": null,
+      "end_kind": "open",
+      "source_path": "canons/ASCENDANT/02_Phill_Stat_Sheet.md",
+      "evidence": "Granted by the 21 Nov Perfect Evolution (Eidolon)."
+    }
+  ]
+}
