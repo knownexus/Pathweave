@@ -34,3 +34,9 @@ First capture a green full-corpus CI coverage report at a pinned SHA. If unresol
 ## Scope and security
 
 This plan changes neither source canon nor transcripts. Its triggers are observed counts in a derived database and cannot override authoritative narrative. No developer build, plugin package, CI system or draft PR is an independent source of story truth.
+
+## Phase 11.3 observed baseline and drill-down
+
+From CI run 45039627759, pinned commit `2b723ed8df1ffbfbe8f9919a5af80df309ae40d6`: 1187 indexed sources, 27221 indexed records, 375 SHA-verified exact transcript sources, 28 shard-only sources. ASCENDANT: 449 structured events, 638 unresolved participant labels, 430 unresolved anchors and 380 resolved anchors; 26 entities, 24 relationship bundles, 6 knowledge assertions, 24 reviewed temporal milestones, 21 reviewed knowledge transitions. ROOT: 14 entities, 15 relationship bundles, zero structured events and reviewed transitions in this index. These are observed *index* counts, not missing-canon counts.
+
+Use `staging_cli ... unresolved --canon ASCENDANT` for reason-grouped, aggregate-only queues. `--include-items --limit 20` is an explicit private operator action exposing bounded event/source locators but no names or quoted transcript text. Review source in a trusted local environment, and never auto-convert an unresolved route into a claim. CI should log only aggregates, never opt-in items. The unresolved report must reconcile reason groups with pinned coverage totals.

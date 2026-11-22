@@ -19,6 +19,11 @@ def main(argv=None):
     commands = parser.add_subparsers(dest="command", required=True)
     commands.add_parser("doctor")
     commands.add_parser("coverage")
+    review = commands.add_parser("unresolved")
+    review.add_argument("--canon", choices=("ASCENDANT", "ROOT"), default="ASCENDANT")
+    review.add_argument("--include-items", action="store_true",
+                        help="Explicitly print private event and source locators")
+    review.add_argument("--limit", type=int, default=20)
     search = commands.add_parser("search")
     search.add_argument("query")
     search.add_argument("--include-results", action="store_true",
@@ -53,6 +58,9 @@ def main(argv=None):
                 out["limit"] = 20
                 if args.include_results:
                     out["results"] = hits
+            elif args.command == "unresolved":
+                out["review"] = svc.unresolved_review(
+                    args.canon, args.include_items, args.limit)
             elif args.command == "coverage":
                 out["coverage"] = svc.coverage()
             elif args.command == "benchmark":

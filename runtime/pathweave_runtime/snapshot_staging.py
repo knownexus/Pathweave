@@ -15,6 +15,7 @@ from .canon import GitSnapshot
 from .discovery import build, connect
 from .retrieval_eval import evaluate as evaluate_retrieval
 from .coverage_audit import coverage_report
+from .unresolved_review import unresolved_review
 from .discovery_api import query_index
 from .environment import IsolationError
 from .isolated_host import IsolatedHost
@@ -108,6 +109,14 @@ class SnapshotStaging:
         with connect(self._db, readonly=True) as db:
             db.execute("BEGIN")
             return coverage_report(db, self.canon_sha)
+
+    def unresolved_review(self, canon="ASCENDANT", include_items=False, limit=20):
+        """Bounded, revision-checked offline review; no source text by default."""
+        self._ensure_open()
+        with connect(self._db, readonly=True) as db:
+            db.execute("BEGIN")
+            return unresolved_review(db, self.canon_sha, canon=canon,
+                                     include_items=include_items, limit=limit)
 
     def close(self):
         self._sessions.clear()
