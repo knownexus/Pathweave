@@ -16,6 +16,7 @@ from .discovery import build, connect
 from .retrieval_eval import evaluate as evaluate_retrieval
 from .coverage_audit import coverage_report
 from .unresolved_review import unresolved_review
+from .anchor_cause import anchor_cause_report
 from .discovery_api import query_index
 from .environment import IsolationError
 from .isolated_host import IsolatedHost
@@ -120,6 +121,13 @@ class SnapshotStaging:
                                      include_items=include_items, limit=limit,
                                      participant_reason=participant_reason,
                                      anchor_reason=anchor_reason, offset=offset)
+
+    def anchor_causes(self, canon="ASCENDANT"):
+        """Aggregate unmatched anchor lookup causes; no raw citations exposed."""
+        self._ensure_open()
+        with connect(self._db, readonly=True) as db:
+            db.execute("BEGIN")
+            return anchor_cause_report(db, self.canon_sha, canon)
 
     def close(self):
         self._sessions.clear()

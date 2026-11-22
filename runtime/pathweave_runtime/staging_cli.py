@@ -19,6 +19,8 @@ def main(argv=None):
     commands = parser.add_subparsers(dest="command", required=True)
     commands.add_parser("doctor")
     commands.add_parser("coverage")
+    causes = commands.add_parser("anchor-causes")
+    causes.add_argument("--canon", choices=("ASCENDANT","ROOT"), default="ASCENDANT")
     review = commands.add_parser("unresolved")
     review.add_argument("--canon", choices=("ASCENDANT", "ROOT"), default="ASCENDANT")
     review.add_argument("--include-items", action="store_true",
@@ -65,6 +67,8 @@ def main(argv=None):
                 out["review"] = svc.unresolved_review(
                     args.canon, args.include_items, args.limit,
                     args.participant_reason, args.anchor_reason, args.offset)
+            elif args.command == "anchor-causes":
+                out["anchor_causes"] = svc.anchor_causes(args.canon)
             elif args.command == "coverage":
                 out["coverage"] = svc.coverage()
             elif args.command == "benchmark":
