@@ -19,6 +19,13 @@ def main(argv=None):
     commands = parser.add_subparsers(dest="command", required=True)
     commands.add_parser("doctor")
     commands.add_parser("coverage")
+    private_review = commands.add_parser("anchor-review")
+    private_review.add_argument("--canon", choices=("ASCENDANT","ROOT"), default="ASCENDANT")
+    private_review.add_argument("--kind", choices=("package","message"), required=True)
+    private_review.add_argument("--include-identifiers", action="store_true",
+                                help="Explicitly print private package IDs and source locators")
+    private_review.add_argument("--limit", type=int, default=10)
+    private_review.add_argument("--offset", type=int, default=0)
     dedup = commands.add_parser("anchor-dedup")
     dedup.add_argument("--canon", choices=("ASCENDANT","ROOT"), default="ASCENDANT")
     causes = commands.add_parser("anchor-causes")
@@ -43,6 +50,11 @@ def main(argv=None):
     mode.add_argument("--export", type=Path)
     mode.add_argument("--responses", type=Path)
     args = parser.parse_args(argv)
+    if args.command == "anchor-review" and not args.include_identifiers:
+        print(json.dumps({"status":"failed","command":"anchor-review",
+                          "reason":"explicit_private_identifier_opt_in_required"}),
+              file=sys.stderr)
+        return 2
     try:
         source = verify_runtime_source(args.repo, args.runtime_sha)
         if args.command == "historical":
@@ -69,6 +81,9 @@ def main(argv=None):
                 out["review"] = svc.unresolved_review(
                     args.canon, args.include_items, args.limit,
                     args.participant_reason, args.anchor_reason, args.offset)
+            elif args.command == "anchor-review":
+                out["anchor_review"] = svc.anchor_review(
+                    args.canon,args.kind,args.limit,args.offset)
             elif args.command == "anchor-dedup":
                 out["anchor_dedup"] = svc.anchor_dedup(args.canon)
             elif args.command == "anchor-causes":

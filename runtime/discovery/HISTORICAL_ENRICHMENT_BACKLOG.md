@@ -73,3 +73,9 @@ The next implementation should provide aggregate counts of **distinct** missing 
 ## Phase 11.8 — distinct missing reference keys
 
 The owner-local `anchor-dedup --canon ASCENDANT` command groups the already diagnosed missing package references by package ID, and missing message references by the full (package ID, shard path, message number) tuple. It prints only total references, distinct key counts, duplicate reference counts and the largest group size; never package IDs, message numbers, shard paths or transcript excerpts. CI runs both ASCENDANT and ROOT. This is read-only index analysis, not a claim that duplicate citations represent duplicate historical events or that any missing material should be invented. The 202 and 120 baseline counts remain historical until a new pinned run measures them again.
+
+## Phase 11.9 — deduplicated baseline and private review
+
+Full-corpus CI 45044407762 at `3a7b58befd588b4c4d4eee6d52d0ae4cc83dd5f6`: **120 missing-package references correspond to 10 distinct package IDs** (110 repeats; largest group 48), while **202 missing-message references correspond to 122 distinct (package, shard path, message) keys** (80 repeats; largest group 10). ROOT reports zero in both categories. These are indexed reference counts, not established missing narrative content.
+
+Private operator review may use `staging_cli ... anchor-review --kind package --include-identifiers --limit 10 --offset 0`, or `--kind message`. This explicitly prints private cited IDs and index source locators, with up to five reference locations per key. It is forbidden in shared CI logs, and does not write a registry, transcript or canon file. Each reference is diagnostic until checked against the authoritative registered manifests, original index source and appropriate canon scope. Begin with the largest missing-package group; no automatic import or aliasing.

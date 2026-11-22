@@ -18,6 +18,7 @@ from .coverage_audit import coverage_report
 from .unresolved_review import unresolved_review
 from .anchor_cause import anchor_cause_report
 from .anchor_dedup import anchor_dedup_report
+from .anchor_review import anchor_review_groups
 from .discovery_api import query_index
 from .environment import IsolationError
 from .isolated_host import IsolatedHost
@@ -136,6 +137,14 @@ class SnapshotStaging:
         with connect(self._db, readonly=True) as db:
             db.execute("BEGIN")
             return anchor_dedup_report(db, self.canon_sha, canon)
+
+    def anchor_review(self, canon="ASCENDANT", kind="package", limit=10, offset=0):
+        """Private bounded locator groups; never expose via live host."""
+        self._ensure_open()
+        with connect(self._db, readonly=True) as db:
+            db.execute("BEGIN")
+            return anchor_review_groups(db, self.canon_sha,
+                                        canon=canon,kind=kind,limit=limit,offset=offset)
 
     def close(self):
         self._sessions.clear()
