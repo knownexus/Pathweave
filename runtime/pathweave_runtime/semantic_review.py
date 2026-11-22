@@ -293,6 +293,23 @@ def prepare_critics(requests,proposals):
                     "proposal_packet_digest":proposals["packet_digest"],"requests":critics})
 
 
+def _validate_critique(prompt,result):
+    _object(result,{"candidate_id","assessments"})
+    if result["candidate_id"]!=prompt["candidate"]["candidate_id"] or not isinstance(result["assessments"],list):
+        raise ValueError("critic candidate mismatch")
+    seen=set()
+    for a in result["assessments"]:
+        _object(a,{"index","verdict","rationale"})
+        i=a["index"]
+        if type(i) is not int or not 0<=i<len(prompt["annotations"]) or i in seen or a["verdict"] not in ("supported","unsupported","uncertain"):
+            raise ValueError("invalid critic assessment")
+        seen.add(i)
+        _string(a["rationale"],"critic rationale")
+    if seen!=set(range(len(prompt["annotations"]))):
+        raise ValueError("critic must assess every proposed annotation")
+    return result
+
+
 def import_critics(critics,responses,proposals):
     _check_packet(proposals,"proposals")
     if critics["proposal_packet_digest"]!=proposals["packet_digest"]:
@@ -302,19 +319,7 @@ def import_critics(critics,responses,proposals):
     reports=[]
     for req,result in _response_pairs(critics,responses,"critic_requests","critique_history"):
         prompt=_parse_prompt(req["prompt"])
-        _object(result,{"candidate_id","assessments"})
-        if result["candidate_id"]!=prompt["candidate"]["candidate_id"] or not isinstance(result["assessments"],list):
-            raise ValueError("critic candidate mismatch")
-        seen=set()
-        for a in result["assessments"]:
-            _object(a,{"index","verdict","rationale"})
-            i=a["index"]
-            if type(i) is not int or not 0<=i<len(prompt["annotations"]) or i in seen or a["verdict"] not in ("supported","unsupported","uncertain"):
-                raise ValueError("invalid critic assessment")
-            seen.add(i)
-            _string(a["rationale"],"critic rationale")
-        if seen!=set(range(len(prompt["annotations"]))):
-            raise ValueError("critic must assess every proposed annotation")
+        _validate_critique(prompt,result)
         reports.append({"candidate_id":result["candidate_id"],"proposal_digest":prompt["proposal_digest"],
                         "assessments":sorted(result["assessments"],key=lambda a:a["index"])})
     return _packet("critic_reports",{"commit":critics["commit"],"queue_digest":critics["queue_digest"],

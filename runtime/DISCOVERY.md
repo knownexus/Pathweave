@@ -368,3 +368,60 @@ provenance, duplicate, cycle, interval and point-conflict validation.
 Model suggestions never grant character knowledge. No automatic dataset
 promotion, inference of missing story order, live model quality claim,
 or cost estimate is implied by the fixture tests.
+
+
+## Resumable model batches and extraction evaluation (Phase 5f)
+
+semantic_batch keeps a separate private SQLite journal of semantic
+request packets and individual validated responses. Job identity binds
+the full packet digest and an explicit model label (use a label that
+includes model/version/configuration). Registering the same packet and
+label is idempotent. Exact saved responses are reused, different responses
+for a completed request are rejected. New revision, prompt or model label
+creates a new job. No reuse across different job identities is implied.
+
+    PYTHONPATH=runtime python -m pathweave_runtime.semantic_batch --journal /private/jobs.sqlite register --requests /private/extract-requests.json --model-label provider-model-config
+    PYTHONPATH=runtime python -m pathweave_runtime.semantic_batch --journal /private/jobs.sqlite status --job <job-id>
+    PYTHONPATH=runtime python -m pathweave_runtime.semantic_batch --journal /private/jobs.sqlite missing --job <job-id> --limit 10 --out /private/missing.json
+    PYTHONPATH=runtime python -m pathweave_runtime.semantic_batch --journal /private/jobs.sqlite record --job <job-id> --response /private/one-response.json
+    PYTHONPATH=runtime python -m pathweave_runtime.semantic_batch --journal /private/jobs.sqlite export --job <job-id> --out /private/responses.json
+
+One response file is a JSON object with request_id, prompt_digest and
+response (raw model text). The missing listing is for transport, not a
+new request packet. The host may instead call BatchJournal.run(job_id,
+dispatcher,max_calls=20), which commits each response before advancing.
+Use the same journal for later critic batches; export only a complete
+job and feed it to the existing semantic_review imports. Interrupted or
+invalid calls leave earlier commits intact. A provider call that completes
+before a crash but is not committed locally may be repeated; this is not
+exactly-once billing. Writers serialize; a busy database needs explicit
+retry. No background worker or live API calls are started by these CLIs.
+Private journal stores prompts and responses: keep it outside Git, use a
+trusted local directory, and do not upload it as an artifact.
+
+semantic_eval provides eight synthetic development cases spanning actual
+progression, hypothetical events, private disclosures, false belief,
+attendance without understanding, explicit order, recording order and
+corrected notifications. It has gold extraction records and separate
+critic test proposals. Gold is excluded from request prompts. Scoring
+checks exact normalized structured records (ignores generated assertion/
+transition IDs and optional null fields), correct abstention, false
+proposals, invalid outputs, critic accuracy and a confusion matrix.
+Undefined precision is null, not a perfect score. Invalid responses count
+against recall/validity, not as successful abstentions. The suite is
+finite, visible development data, not a held-out benchmark or semantic
+equivalence test. Fixture replay and negative controls test the scorer,
+not real model ability; build held-out and real-corpus reviewed cases
+before trusting operating quality or estimating corpus cost.
+
+    PYTHONPATH=runtime python -m pathweave_runtime.semantic_eval prepare --extract-out /private/eval-extract.json --critic-out /private/eval-critic.json
+    PYTHONPATH=runtime python -m pathweave_runtime.semantic_eval score --extract-responses /private/eval-extract-responses.json --critic-responses /private/eval-critic-responses.json --out /private/eval-report.json
+
+Use dispatch_requests or an explicit offline response exchange for eval
+packets. The journal intentionally accepts only structurally valid
+responses; for evaluating malformed outputs use the direct dispatch
+exchange so the scorer can count them. Neither benchmark results nor
+journal completion confer approval. Saved extraction/critic responses
+are not review work or staged annotations until the explicit approval
+workflow is completed. Dataset population and live model validation
+remain separate work.
