@@ -334,6 +334,14 @@ jobs:
         run: |
           SHA="$(git rev-parse HEAD)"
           python -m pathweave_runtime.staging_cli --runtime-sha "$SHA" --canon-sha "$SHA" benchmark --k 10
+      - name: Measure read-only historical corpus coverage
+        if: matrix.python-version == '3.12'
+        env:
+          PYTHONPATH: runtime
+          PYTHONDONTWRITEBYTECODE: '1'
+        run: |
+          SHA="$(git rev-parse HEAD)"
+          python -m pathweave_runtime.staging_cli --runtime-sha "$SHA" --canon-sha "$SHA" coverage
       - name: Prepare offline historical critic suites
         if: matrix.python-version == '3.12'
         env:

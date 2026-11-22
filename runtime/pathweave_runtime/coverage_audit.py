@@ -43,9 +43,8 @@ def coverage_report(db, expected_commit):
         unresolved_people = db.execute("""
             SELECT count(*) FROM discovery_event_who w
             JOIN discovery_event e ON e.event_id=w.event_id
-            WHERE e.canon_scope=? AND w.resolution!=?""",
-            ("ASCENDANT_or_prefork" if canon == "ASCENDANT" else "ROOT_only",
-             "resolved")).fetchone()[0] if canon in ("ASCENDANT", "ROOT") else None
+            WHERE e.canon_scope=? AND w.entity_id IS NULL""",
+            ("ASCENDANT_or_prefork" if canon == "ASCENDANT" else "ROOT_only",)).fetchone()[0] if canon in ("ASCENDANT", "ROOT") else None
         result["canons"][canon] = {
             "entities": count("discovery_entity", "canon=?", (canon,)),
             "relationship_bundles": count("discovery_relationship", "canon=?", (canon,)),

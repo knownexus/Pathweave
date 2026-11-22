@@ -23,7 +23,7 @@ class CoverageAuditTests(unittest.TestCase):
         CREATE TABLE discovery_knowledge_assertion(canon TEXT);
         CREATE TABLE discovery_knowledge_effective(canon TEXT);
         CREATE TABLE discovery_event(event_id TEXT,canon_scope TEXT);
-        CREATE TABLE discovery_event_who(event_id TEXT,resolution TEXT);
+        CREATE TABLE discovery_event_who(event_id TEXT,resolution TEXT,entity_id TEXT);
         CREATE TABLE knowledge_transition(canon TEXT);
         """)
         db.executemany("INSERT INTO metadata VALUES(?,?)",
@@ -35,7 +35,7 @@ class CoverageAuditTests(unittest.TestCase):
                        (("ASCENDANT","indexed_message_locator"),
                         ("ASCENDANT","ambiguous")))
         db.execute("INSERT INTO discovery_event VALUES('e','ASCENDANT_or_prefork')")
-        db.execute("INSERT INTO discovery_event_who VALUES('e','unresolved')")
+        db.execute("INSERT INTO discovery_event_who VALUES('e','unresolved',NULL)")
         self.db = db
 
     def test_counts_and_no_inference(self):
@@ -47,6 +47,14 @@ class CoverageAuditTests(unittest.TestCase):
         self.assertEqual(result["canons"]["ASCENDANT"]["knowledge_assertions"],0)
         self.assertEqual(result["authority"],"diagnostic_only")
         self.assertNotIn("complete",result["canons"]["ASCENDANT"])
+
+    def test_resolved_graph_label_not_counted_as_unresolved(self):
+        self.db.execute("INSERT INTO discovery_event_who VALUES(?,?,?)",
+                        ("e", "current_graph_label_match", "PHILL"))
+        self.assertEqual(
+            coverage_report(self.db, SHA)["canons"]["ASCENDANT"]["unresolved_event_people"],
+            1,
+        )
 
     def test_revision_mismatch_fails(self):
         with self.assertRaises(ValueError):
