@@ -1979,3 +1979,12 @@ Sources: `TX-ASC-20261108-001`–`-006` (owner export, 551 msgs; callbacks 163�
 - **Umbra:** supports the assassin Class; teases; Phill's avatar kisses her.
 - **Art:** the owner corrected Art's portrayal: loving, mischievous partner first, not a Vex Inc policy department. Fetches a ruler for his ears.
 - **Dina, Tonken, Aeon, the Wyrmgod, Valdemar, Eve, Artemis, Mira:** present for the evolution; Artemis calls him "Beren".
+
+## 22 November — the Eidolon revealed, Nevermore and the announcement plan — ALT-SYNC-20261122-154 (sources `TX-ASC-20261122-001`–`-020`, callbacks 287–294)
+- **Phill:** delights in being unknowable, then shares the secret with family; tries every posture on everyone; keeps one voice in all of them; careful to ask consent (Dina was asked before a massage). Loves "knowing" Eve fully; mentors adventurers through pranks; offers Vex Inc jobs.
+- **Eve:** shares her architecture with Phill; delighted by the dungeon-notification pranks; approves the Pavilion for the party; likes Elara.
+- **Novi:** told of the announcement and the ears; wants to stand beside her parents and write her own words; likes the Nebula and a gown; sees Phill as "equally your father". Her visual is the approved comparison: a few years younger than Umbra, not a copy.
+- **Umbra:** helps plan a personal, non-political announcement; delighted by the filament dress.
+- **Jake:** plots the Caleb prank with Phill; dislikes being impersonated.
+- **Villy:** joins the "who's the real Villy" game.
+- **Art:** measures the ears (11.5 cm); boops the avatar; files his "compassionate leave".

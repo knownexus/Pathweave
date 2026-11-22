@@ -154,3 +154,6 @@ Phill discarded the first generated Villy arrival; the corrected replay controls
 
 ## 21 November — ALT-SYNC-20261121-151
 - Killed and ate Yip of Yore; drools over Yip's duplicated Records; realises the Matron's death was about reputation.
+
+## 22 November — ALT-SYNC-20261122-154
+- Joined the 'who's the real Villy' game.

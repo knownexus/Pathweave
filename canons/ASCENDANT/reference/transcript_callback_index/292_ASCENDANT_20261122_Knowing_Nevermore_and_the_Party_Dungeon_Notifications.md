@@ -1,0 +1,6 @@
+# Callback 292 — Knowing Nevermore, and the party-dungeon notifications
+
+**Source:** `TX-ASC-20261122-012`..`-015`. Owner export "Refresh successful" (2026-11-22T13:38Z, 20 parts, 614 msgs); packages `TX-ASC-20261122-001`..`-020`. Intimacy is non-explicit.
+
+- **`-012` 0001–0034 — knowing her.** Phill and Eve share an experiential space: "I want to know you, Eve. Truly know you" (0001–0006). He opens a private area of himself to her (0009) and wonders about something like sex in this form (0013–0015); OOC (0016, 0021): the assistant reviews `control/00j_Adult_Intimacy_and_Romance.md` instead of skipping. He teaches her the shadow-resonance language from Umbra's Shadow Realm (0019–0025) and **tickles Nevermore** with resonance (0026–0029).
+- **`-012` 0033–`-015` — dungeon pranks.** They watch adventurers in Nevermore. A druid trips over a branch that is part of the dungeon (0035–0041); they send **dungeon notifications** ("[Hidden challenge completed] Branching logic", 0049–0055; a three-choice lesson on investigating a creature, `-013`). OOC (`-014` 0016): **Nevermore is a party dungeon, not an individual one.** Phill writes elaborate notifications for a torch-bracket vandal (`-014` 0004, 0009), a door-handle puzzle (`-015` 0001–0011) and a puzzle reward that creates more difficulty (`-015` 0007–0008). Eve reads them all aloud, laughing.

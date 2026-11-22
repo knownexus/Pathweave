@@ -676,3 +676,9 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 - **[Usurper of Legends]** — Yip of Yore's Transcendence (steal another's Records). (`-007` 0008)
 - **Eidolon (A)** — Phill's A-grade race; an unspecialised existential foundation. (`-023` 0009)
 - **Mortality Chair / Swapsies Chairs** — Phill's proposed crafted furniture. (`-005`, `-006`)
+
+## Additions — ALT-SYNC-20261122-154
+- **Postures** — Phill's word for his forms: Elf, Eidolic Aspect, Bloom, Lattice, Nebula, Singularity, Existential Nexus. (`TX-ASC-20261122-004` 0019)
+- **Eidolic Aspect** — his humanoid Eidolon form. (`-005` 0001)
+- **[Quietus Field Longsword]** — Legendary A-grade sword he forged in five seconds. (`-018` 0019)
+- **Derek** — Phill's mana-constructed chair. (`-016` 0008)

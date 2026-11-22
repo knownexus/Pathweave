@@ -1983,3 +1983,10 @@ Continuing from CP039 (sources: `TX-ASC-20261108-001`–`-006` (owner export, 55
 5. **Skill selections:** 410–470 Class; Profession selections.
 6. **Perfect Evolution:** Assassin, Maker of Independent Foundations, Eidolon (A).
 7. **Endpoint (`ALT-CP-20261121-065`):** the study, Phill back with pointed ears.
+
+## 22 November — ALT-SYNC-20261122-154 / ALT-CP-20261122-066 (sources `TX-ASC-20261122-001`–`-020`, callbacks 287–294)
+1. **The reveal:** Art's ruler; the Eidolon forms; Villy's mimicry game.
+2. **The announcement plan:** tomorrow, a garden reception, Novi told.
+3. **Cognition and Eve:** 491,520 threads; interface; into Nevermore.
+4. **Nevermore pranks:** dungeon notifications; Elara Venn's party and the Pavilion.
+5. **Endpoint (`ALT-CP-20261122-066`):** Phill and Eve in Nevermore.
