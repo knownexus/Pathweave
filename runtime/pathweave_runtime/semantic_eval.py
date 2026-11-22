@@ -132,21 +132,25 @@ def _ratio(a,b):
 
 
 def score(extract_responses,critic_responses):
+    return score_suite(benchmark(),prepare_eval(),extract_responses,critic_responses)
+
+
+def score_suite(suite,packets,extract_responses,critic_responses):
     if extract_responses.get("model_label")==critic_responses.get("model_label"):
         raise ValueError("separate extractor and critic labels required")
-    packets=prepare_eval()
+    cases=suite['cases']
     ext=_bound(packets["extract"],extract_responses,"extract_history")
     crit=_bound(packets["critic"],critic_responses,"critique_history")
     tp=fp=fn=correct_abstain=invalid_extract=invalid_critic=correct_critic=critic_total=0
     false_propose=0
     details=[]
     matrix=Counter()
-    for case in CASES:
+    for case in cases:
         ident="EVAL-"+case["id"]
         ep,er=ext[ident]
         cp,cr=crit[ident]
         gold=Counter(_normalize(a) for a in case["gold"])
-        item={"case_id":case["id"],"gold_count":sum(gold.values())}
+        item={"case_id":case["id"],"category":case.get("category","synthetic"),"gold_count":sum(gold.values())}
         try:
             v=_validate_proposal(ep,_parse(er))
             predicted=Counter(_normalize(a) for a in v["annotations"])
@@ -175,15 +179,15 @@ def score(extract_responses,critic_responses):
                 matrix[(expected,"INVALID")]+=1
             item.update(critic_valid=False)
         details.append(item)
-    negative=sum(not c["gold"] for c in CASES)
-    return {"suite":"synthetic-development","suite_digest":digest(benchmark()),"cases":len(CASES),
+    negative=sum(not c["gold"] for c in cases)
+    return {"suite":suite["suite"],"suite_digest":digest(suite),"cases":len(cases),
             "extractor":extract_responses["model_label"],"critic":critic_responses["model_label"],
             "exact_annotation_precision":_ratio(tp,tp+fp),"exact_annotation_recall":_ratio(tp,tp+fn),
             "correct_abstention_rate":_ratio(correct_abstain,negative),
             "false_proposal_cases":false_propose,"invalid_extraction_cases":invalid_extract,
             "critic_accuracy":_ratio(correct_critic,critic_total),"invalid_critic_cases":invalid_critic,
             "critic_confusion":[{"expected":a,"actual":b,"count":v} for (a,b),v in sorted(matrix.items())],
-            "details":details,"interpretation":"Controlled synthetic regression benchmark; not calibrated confidence, corpus coverage, or independently verified model accuracy."}
+            "details":details,"interpretation":"Controlled development regression benchmark; not calibrated confidence, corpus coverage, or independently verified model accuracy."}
 
 
 def main():

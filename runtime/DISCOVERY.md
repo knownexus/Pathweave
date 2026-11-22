@@ -425,3 +425,39 @@ journal completion confer approval. Saved extraction/critic responses
 are not review work or staged annotations until the explicit approval
 workflow is completed. Dataset population and live model validation
 remain separate work.
+
+
+## Real-corpus evaluation (Phase 5g)
+
+runtime/discovery/evals/ascendant_reviewed_v1.json contains eleven
+controlled-scope ASCENDANT cases, reviewed against the pinned live canon.
+Each case binds a source path, exact blob and unique quotation, and states
+its task scope, allowed identities/event anchors, gold annotation records,
+separate critic probes/verdicts and a review note. This is a source-reviewed
+development suite, not independently labelled ground truth or a blind holdout.
+Some sources were already used in the pilot annotations. It tests targeted
+extraction, not unrestricted discovery of all facts in a passage.
+
+semantic_eval_corpus checks the indexed commit, source eligibility, exact
+blob and quote, local identities and event anchors, and gold/critic schema
+validity. Changed source blobs fail closed even if the excerpt survives;
+explicitly re-review the suite before updating it. The model receives only
+the exact quotation, assigned scope, entity/event references and rules,
+not review notes, gold answers or critic verdicts. Existing event titles
+are deliberately withheld because they may contain the answer. Critic
+requests contain probe annotations, not the extractor output; this measures
+the critic's independent classification ability. The scorer shares the
+synthetic suite metrics. No remote service is called.
+
+    PYTHONPATH=runtime python -m pathweave_runtime.semantic_eval_corpus --db .git/pathweave-discovery.sqlite --ref <full-sha> prepare --extract-out /private/corpus-extract.json --critic-out /private/corpus-critic.json
+    PYTHONPATH=runtime python -m pathweave_runtime.semantic_eval_corpus --db .git/pathweave-discovery.sqlite --ref <same-full-sha> score --extract-responses /private/corpus-extract-responses.json --critic-responses /private/corpus-critic-responses.json --out /private/corpus-report.json
+
+Run the exported requests with an explicitly selected private model host,
+using semantic_batch for structurally valid resumable work or direct
+dispatch to measure invalid-response frequency. Packets are regenerated
+from the same pinned index when scoring, so mismatched responses fail
+closed. CI replays the fixture labels to verify the evaluation wiring and
+source binding; replay scores are NOT model performance. A separately
+reviewed held-out sample, blind model runs and real token/cost telemetry
+are still required before bulk extraction. Keep all model packets private.
+No output from this benchmark is stageable canon.

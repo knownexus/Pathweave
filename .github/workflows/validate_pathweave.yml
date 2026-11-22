@@ -218,4 +218,39 @@ jobs:
           python -m pathweave_runtime.semantic_batch --journal "$RUNNER_TEMP/pathweave-model-journal.sqlite" register --requests "$RUNNER_TEMP/pathweave-semantic-requests.json" --model-label ci-no-provider > "$RUNNER_TEMP/pathweave-job-status.json"
           python -c "import os,json,pathlib; s=json.loads((pathlib.Path(os.environ['RUNNER_TEMP'])/'pathweave-job-status.json').read_text()); assert s['completed']==0 and 0<s['remaining']<=4"
           python -m pathweave_runtime.semantic_eval prepare --extract-out "$RUNNER_TEMP/pathweave-eval-extract.json" --critic-out "$RUNNER_TEMP/pathweave-eval-critic.json"
+          python -m pathweave_runtime.semantic_eval_corpus --db "$RUNNER_TEMP/pathweave-discovery.sqlite" --repo . --ref "$(git rev-parse HEAD)" prepare --extract-out "$RUNNER_TEMP/pathweave-corpus-extract.json" --critic-out "$RUNNER_TEMP/pathweave-corpus-critic.json"
+          python - <<'PY'
+          import json, os
+          from pathlib import Path
+          from pathweave_runtime.canon import GitSnapshot
+          from pathweave_runtime.discovery import connect
+          from pathweave_runtime.semantic_eval_corpus import prepare_corpus, score_corpus
+          from pathweave_runtime.semantic_review import dispatch_requests
+          snap=GitSnapshot.from_ref(".")
+          with connect(Path(os.environ["RUNNER_TEMP"])/"pathweave-discovery.sqlite",readonly=True) as db:
+              suite, packets=prepare_corpus(db,snap)
+              cases={"EVAL-"+c["id"]:c for c in suite["cases"]}
+              def replay(purpose,prompt):
+                  p=json.loads(prompt)
+                  assert "gold" not in p and "verdicts" not in p and "review_note" not in p
+                  ident=p["candidate"]["candidate_id"]
+                  c=cases[ident]
+                  if purpose=="extract_history":
+                      return json.dumps({"candidate_id":ident,"disposition":"propose" if c["gold"] else "abstain","confidence":"high","rationale":"CI fixture replay","annotations":c["gold"]})
+                  return json.dumps({"candidate_id":ident,"assessments":[{"index":i,"verdict":v,"rationale":"CI fixture replay"} for i,v in enumerate(c["verdicts"])]})
+              report=score_corpus(db,snap,dispatch_requests(packets["extract"],replay,"ci-fixture-extractor"),dispatch_requests(packets["critic"],replay,"ci-fixture-critic"))
+              assert report["cases"]==11
+              assert report["exact_annotation_precision"]==report["exact_annotation_recall"]==report["correct_abstention_rate"]==report["critic_accuracy"]==1
+              from pathweave_runtime.semantic_eval import score_suite
+              from pathweave_runtime.semantic_review import _packet
+              altered=dispatch_requests(packets["extract"],replay,"ci-fixture-extractor")
+              altered["request_packet_digest"]="mismatch"
+              altered=_packet("responses",{k:v for k,v in altered.items() if k not in ("schema","kind","packet_digest")})
+              try:
+                  score_suite(suite,packets,altered,dispatch_requests(packets["critic"],replay,"ci-fixture-critic"))
+              except ValueError:
+                  pass
+              else:
+                  raise AssertionError("mismatched corpus response accepted")
+          PY
 
