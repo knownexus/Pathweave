@@ -25,10 +25,15 @@ class StagingCLITests(unittest.TestCase):
         @contextmanager
         def harness(*args):
             yield Service()
-        with patch.object(staging_cli, "verify_runtime_source",
-                          side_effect=IsolationError("private error") if fail else None,
-                          return_value={"runtime_sha":"a"*40}),              patch.object(staging_cli,"snapshot_staging",side_effect=harness) as create,              redirect_stdout(stdout), redirect_stderr(stderr):
-            code = staging_cli.main(["--runtime-sha","a"*40,"--canon-sha","b"*40",*command])
+        with (
+            patch.object(staging_cli, "verify_runtime_source",
+                         side_effect=IsolationError("private error") if fail else None,
+                         return_value={"runtime_sha":"a"*40}),
+            patch.object(staging_cli, "snapshot_staging", side_effect=harness) as create,
+            redirect_stdout(stdout),
+            redirect_stderr(stderr),
+        ):
+            code = staging_cli.main(["--runtime-sha","a"*40,"--canon-sha","b"*40,*command])
         return code, stdout.getvalue(), stderr.getvalue(), create.call_count
 
     def test_doctor(self):
