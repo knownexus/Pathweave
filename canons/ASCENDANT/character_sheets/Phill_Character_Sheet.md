@@ -37,6 +37,8 @@ Owner-approved: see [Phill — Pure Eidolon form](../reference/Phill_Pure_Eidolo
 
 **Named configurations (ALT-CANON-20261121-EIDOLON-FORMS):** Elven Manifestation, Eidolic Aspect, Existential Nexus, The Singularity, The Nebula, The Bloom, The Lattice. Pure morphology and voluntarily controllable connected filaments are described in [Phill — Pure Eidolon form](../reference/Phill_Pure_Eidolon_Form.md); no separate personalities, powers or pools. Biological visual lock remains the familiar identity with pointed ears.
 
+**Selected impossible-geometry configurations (ALT-CANON-20261122-EIDOLON-NON-EUCLIDEAN):** The Hyperbolic Bloom; The Klein Nexus; The Möbius Veil; The Folded Lattice; The Recursive Singularity; The Paradox Aspect; **The Unending Procession**. The last is Phill's chosen monstrous, non-humanoid intimidation appearance: gigantic segmented arthropod-like form with spiral maw-like front, long repeating body and numerous spindly articulated limbs. All are Phill, use his normal familiar voice and existing mechanics, and imply no in-story reveal. Details in [pure Eidolon dossier](../reference/Phill_Pure_Eidolon_Form.md).
+
 ## Core identity
 
 Phill is a highly capable hunter/crafter whose personality is built around **curiosity, understanding, adaptation, autonomy and relationships chosen rather than imposed**. He is not a solemn power-fantasy protagonist and not a pure chaos gremlin. The two sides coexist: he can spend hours rigorously stress-testing the ethics and failure modes of a Primordial relationship, then immediately give the Primordial a terrible nickname.
