@@ -54,7 +54,7 @@ class Workspace:
             if not stat.S_ISREG(info.st_mode) or info.st_uid!=os.getuid() or info.st_mode&0o077:
                 raise ValueError("database must be an owner-only regular file")
         for suffix in ("-wal","-shm","-journal"):
-            if Path(str(self.db)+suffix).exists():
+            if Path(str(self.db)+suffix).exists() or Path(str(self.db)+suffix).is_symlink():
                 raise ValueError("database sidecar exists; stop unmanaged readers/writers and recover before managing")
 
     @contextmanager
@@ -166,15 +166,32 @@ def refresh(workspace,snapshot,vectors=False):
             "status":report,"elapsed_seconds":time.perf_counter()-start}
 
 
+def _private_filename(name):
+    if (not isinstance(name,str) or not re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9_.-]{0,127}",name)
+        or name in ("index.sqlite","manager.lock")
+        or name.endswith(("-wal","-shm","-journal"))):
+        raise ValueError("supply a separate non-reserved workspace filename")
+    return name
+
+
+def _reject_sidecars(path):
+    for suffix in ("-wal","-shm","-journal"):
+        candidate=Path(str(path)+suffix)
+        if candidate.exists() or candidate.is_symlink():
+            raise ValueError("backup sidecar exists; recover the backup separately before use")
+
+
 def backup(workspace,snapshot,destination):
     """Explicit new backup file; never overwrite an existing copy."""
     destination=Path(destination).expanduser()
     if destination.parent.resolve()!=workspace.root:
         raise ValueError("backup must be directly inside private workspace")
-    if destination.name in ("index.sqlite","manager.lock") or destination.exists() or destination.is_symlink():
+    _private_filename(destination.name)
+    if destination.exists() or destination.is_symlink():
         raise ValueError("backup destination must be new")
     with workspace.locked():
         _check_ready(workspace.db,snapshot.sha)
+        _reject_sidecars(destination)
         fd=os.open(destination,os.O_WRONLY|os.O_CREAT|os.O_EXCL|os.O_NOFOLLOW,0o600)
         os.close(fd)
         try:
@@ -191,10 +208,12 @@ def restore(workspace,snapshot,source):
     source=Path(source).expanduser()
     if source.parent.resolve()!=workspace.root or source.is_symlink() or source.name=="index.sqlite":
         raise ValueError("restore source must be a separate private workspace backup")
+    _private_filename(source.name)
     info=source.stat()
     if not stat.S_ISREG(info.st_mode) or info.st_uid!=os.getuid() or info.st_mode&0o077:
         raise ValueError("invalid private backup")
     with workspace.locked():
+        _reject_sidecars(source)
         with tempfile.TemporaryDirectory(prefix=".restore-",dir=workspace.root) as tmp:
             staged=Path(tmp)/"index.sqlite"
             _copy(source,staged)
@@ -235,9 +254,7 @@ def main():
         snap=pinned(a.repo,a.sha)
         ws=Workspace(a.workspace,a.repo,create=a.command=="refresh")
         def private_name(name):
-            if not re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9_.-]{0,127}",name) or name in ("index.sqlite","manager.lock"):
-                raise ValueError("supply a separate simple workspace filename")
-            return ws.root/name
+            return ws.root/_private_filename(name)
         if a.command=="doctor":
             result=inspect(ws,snap,a.integrity)
         elif a.command=="refresh":

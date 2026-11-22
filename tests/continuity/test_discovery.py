@@ -804,6 +804,14 @@ class DiscoveryTests(unittest.TestCase):
         self.assertEqual(first["status"]["vector_mapping"],"current")
         backup_path=ws.root/"first.sqlite"
         backup(ws,old,backup_path)
+        for reserved in ("index.sqlite-wal","index.sqlite-shm","index.sqlite-journal","manager.lock"):
+            with self.assertRaisesRegex(ValueError,"reserved"):
+                backup(ws,old,ws.root/reserved)
+        sidecar=ws.root/"first.sqlite-wal"
+        sidecar.touch()
+        with self.assertRaisesRegex(ValueError,"sidecar"):
+            restore(ws,old,backup_path)
+        sidecar.unlink()
         with self.assertRaises(ValueError):
             backup(ws,old,backup_path)
         with ws.locked():

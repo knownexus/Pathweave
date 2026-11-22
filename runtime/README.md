@@ -2,6 +2,10 @@
 
 This directory contains the executable continuity layer between Pathweave's GitHub canon and narrative generation. It does **not** create a second canon: every resolved value is tied to a pinned repository snapshot, recent live conversation input, or explicit runtime evidence with provenance.
 
+## Discovery and Codex
+
+The separate owner-facing [discovery guide index](DISCOVERY.md) covers full-text and temporal queries, the read-only API, the Codex, optional local embedding, evaluation and managed operations. Discovery results never replace continuity authority or grant character knowledge.
+
 ## Implemented
 
 - pinned Git snapshot reads and canonical branch routing;
@@ -148,7 +152,7 @@ Add `--require-strict` to return exit code `5` unless every bad/corrected pair p
 python -m unittest discover -s tests/continuity -p 'test_*.py'
 ```
 
-The runtime remains standard-library-only. The existing `.github/workflows/validate_pathweave.yml` workflow contains a dedicated `continuity-tests` matrix job on Python 3.11/3.12. That job runs compile checks, the complete continuity regression suite, a context-CLI smoke test, and live context-composition reporting while preserving Pathweave's invariant that the active GitHub Actions surface contains only the validator and permanent transcript importer. `tests/continuity/CI.md` documents the executable signal. A committed test is not considered passing until the matrix succeeds.
+The core runtime remains standard-library-only. Optional local embedding uses separately installed model dependencies; Chromium smoke tests use test-only Playwright. The existing `.github/workflows/validate_pathweave.yml` workflow contains a dedicated `continuity-tests` matrix job on Python 3.11/3.12. That job runs compile checks, the complete continuity regression suite, a context-CLI smoke test, and live context-composition reporting while preserving Pathweave's invariant that the active GitHub Actions surface contains only the validator and permanent transcript importer. `tests/continuity/CI.md` documents the executable signal. A committed test is not considered passing until the matrix succeeds.
 
 Regression specs live at `tests/continuity/cases/historical_drift.json`; held-out transfer specs live at `tests/continuity/cases/heldout_drift.json`.
 
