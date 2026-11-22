@@ -110,3 +110,42 @@ This compares the explicit effective projections at two pinned revisions.
 It does not infer story chronology, disclosure dates, Git ancestry, or
 when a relationship started. Missing assertions are UNRESOLVED, not UNKNOWN.
 Existing databases gain these derived tables on their next successful build.
+
+
+## Relative chronology (Phase 4a)
+
+The temporal projection adds nodes for the existing indexed events and canon
+timeline chapter sections, source-message endpoint anchors, and partial-order
+edges. The three query bases never mix:
+
+- chapter: consecutive chapter sections only when their timeline preamble
+  explicitly declares story order; no order within chapters is inferred.
+- transcript: compare complete verified exact same-package message ranges.
+  Overlapping ranges are not proof that fictional events happened together.
+  Cross-package, cross-canon, reconstructed and unresolved locators cannot
+  establish order. Package dates and registry order are not story dates.
+- story: optional reviewed event-order annotations with exact source quotes,
+  local endpoints and cycle validation. No automatic inference from chapter
+  labels, event IDs, dates, or recording order. Missing edges remain UNKNOWN.
+
+    PYTHONPATH=runtime python -m pathweave_runtime.discovery temporal-nodes --db .git/pathweave-discovery.sqlite --kind chapter
+    PYTHONPATH=runtime python -m pathweave_runtime.discovery chronology --db .git/pathweave-discovery.sqlite --left CHAPTER:1 --right CHAPTER:3 --basis chapter
+
+Use temporal-nodes --node-id with an indexed event ID to see its recorded
+source anchors. Each result carries its canon and pinned commit. A BEFORE
+or AFTER answer carries the evidence path through the partial-order graph,
+or verified transcript endpoints. These are discovery evidence, not new
+canon rulings.
+
+Optional annotation input at runtime/discovery/temporal_order.json in the
+**indexed revision** has schema {"schema":1,"edges":[]} by default
+(absence is equivalent to no annotations). Each edge has canon, earlier_id,
+later_id, source_path and evidence (a unique exact quote from a canon-local
+numbered authority document or verified exact transcript). The endpoints
+must already be indexed events in that canon. Only before/after is supported
+in this first slice. Quote verification is not semantic validation; reviewers
+must establish that the quote actually supports the order, and re-evaluate
+the annotation after retcons. Cycles and missing/ambiguous evidence abort
+the transaction without replacing the previous valid projection. No story
+annotations are populated automatically. The next slice will add validity
+intervals, fact revision history and disclosure transitions.

@@ -223,3 +223,6 @@ Everything can be reconfigured. Jake may change anything, designing it with Phil
 - **Botanical labs:** the production hydroponics lab (with the sealed Filo unit and the mature Eclipseheart Asphodel); a larger botanical garden of habitats (Moonglass Lilies, the White Rainbell); an Umbral Lotus airlock; safe healing-ingredient bays. Each bay has a journal in a lockbox; coloured indicators (green harvest, blue research, white reserve) and a complexity number. **No 300:1 dilation in the botanical labs**; individual bays and equipment can be dilated.
 - **Library:** the Atlas of Inquiry catalogue lists question routes; a borrowing rule for Aven of one book per route.
 - **Study:** where Dina signed her contract (Phill's study).
+
+## Realm plan — ALT-SYNC-20261121-153 (21 Nov)
+- Phill wants to build a realm with [The First Stone of a Sovereign Work] and **move the whole facility into it** (`TX-ASC-20261121-021` 0010, `-022` 0001: relocating a thing's causal location is "kind of my thing"). Villy and the Wyrmgod distinguish constructing a realm from creating a Divine Realm. Not started.

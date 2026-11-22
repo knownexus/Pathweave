@@ -659,3 +659,9 @@ The faster "off" rate is assumed for the Odyssey Suit only when it is taken off 
 ## ALT-SYNC-20261118-147 — healing device (sources `TX-ASC-20261118-028`–`-047`, callbacks 265–270)
 - **Dependency-mapping healing device:** third-order dependency display; a formal medical review is planned; schematics, notes and a sample for independent manufacture. Not for profit (`EXP-ASC-0222`).
 - **White Rainbell cultivation** and the **Umbral Lotus with an artificial shadow** are in the botanical labs (`reference/Phill_Private_Library_and_Research_Facility.md`).
+
+## A-grade crafting skills — ALT-SYNC-20261121-153 (21 Nov)
+- **Profession [Maker of Independent Foundations]** (level 500) with [The First Stone of a Sovereign Work]: a foundation for a persistent, independently operating Crafted Domain with its own Records (no Divine Realm). Plan: build a realm and move the whole facility into it (`TX-ASC-20261121-021`, `-022`).
+- **New Profession skills:** [The Heir Without a Chain] (replaces [Inheritance Without Possession]; inherits developmental potential), [A Principle Given Form], [The Shape of the Untouchable] (nonmaterial crafted works), [The Form That Carries No Shape] (functional designs across implementations).
+- **Yip's Records:** a causally cloned fragment restored to its most whole state (`EXP-ASC-0232`); Phill plans to test [The Heir Without a Chain] with them. Not done.
+- **Ideas (not built):** a godslayer chair, a **Mortality Chair** (strips divinity, authority and mana while sat in), **Swapsies Chairs**, armour that grows with its legend.

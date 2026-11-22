@@ -19,6 +19,7 @@ from .canon import GitSnapshot, Registry
 from .evidence import _manifest_parts, _package_registry, _scalar
 from .structured_discovery import SCHEMA as STRUCTURED_SCHEMA, rebuild_structured, entities, events
 from .fact_discovery import SCHEMA as FACT_SCHEMA, rebuild_facts, relationships, knowledge, compare_knowledge
+from .temporal_discovery import SCHEMA as TEMPORAL_SCHEMA, rebuild_temporal, temporal_nodes, chronology
 
 SCHEMA_VERSION = "1"
 ROLE_PATTERNS = (
@@ -249,7 +250,7 @@ def build(snapshot: GitSnapshot, path: Path) -> dict:
         raise ValueError("duplicate planned source paths")
     db = connect(path)
     try:
-        db.executescript(SCHEMA + STRUCTURED_SCHEMA + FACT_SCHEMA)
+        db.executescript(SCHEMA + STRUCTURED_SCHEMA + FACT_SCHEMA + TEMPORAL_SCHEMA)
         version = db.execute("SELECT value FROM metadata WHERE key='schema'").fetchone()
         if version and version[0] != SCHEMA_VERSION:
             raise ValueError("unsupported index schema; rebuild into a new database")
@@ -269,9 +270,11 @@ def build(snapshot: GitSnapshot, path: Path) -> dict:
             updated += 1
         structured = rebuild_structured(db, snapshot, registry)
         facts = rebuild_facts(db, snapshot, registry)
+        temporal = rebuild_temporal(db, snapshot, registry)
         db.executemany("INSERT OR REPLACE INTO metadata VALUES(?,?)", [
             ("structured_schema", "1"),
             ("facts_schema", "1"),
+            ("temporal_schema", "1"),
             ("schema", SCHEMA_VERSION), ("commit", snapshot.sha),
             ("primary", registry.primary),
             ("canons", json.dumps(sorted(registry.branches))),
@@ -283,6 +286,7 @@ def build(snapshot: GitSnapshot, path: Path) -> dict:
                 "records": db.execute("SELECT count(*) FROM record").fetchone()[0],
                 **structured,
                 **facts,
+                **temporal,
                 "shard_only": db.execute("SELECT count(*) FROM source WHERE coverage='shard_only'").fetchone()[0]}
     except Exception:
         db.rollback()
@@ -370,9 +374,29 @@ def main(argv=None):
     diff.add_argument("--after-db",type=Path,required=True)
     diff.add_argument("--canon")
     diff.add_argument("--entity-id")
+    tn=sub.add_parser("temporal-nodes")
+    co=sub.add_parser("chronology")
+    for cmd in (tn,co):
+        cmd.add_argument("--db",type=Path,required=True)
+        cmd.add_argument("--canon")
+    tn.add_argument("--node-id")
+    tn.add_argument("--kind",choices=["chapter","fight","experiment"])
+    tn.add_argument("--limit",type=int,default=20)
+    tn.add_argument("--offset",type=int,default=0)
+    co.add_argument("--left",required=True)
+    co.add_argument("--right",required=True)
+    co.add_argument("--basis",choices=["story","chapter","transcript"],default="story")
     a = parser.parse_args(argv)
     if a.command == "build":
         result = build(GitSnapshot.from_ref(a.repo, a.ref), a.db)
+    elif a.command in ("temporal-nodes","chronology"):
+        db=connect(a.db,readonly=True)
+        try:
+            result=(temporal_nodes(db,a.canon,a.node_id,a.kind,a.limit,a.offset)
+                    if a.command=="temporal-nodes"
+                    else chronology(db,a.left,a.right,a.basis,a.canon))
+        finally:
+            db.close()
     elif a.command == "compare-knowledge":
         before=connect(a.before_db,readonly=True)
         try:

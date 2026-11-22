@@ -1,5 +1,6 @@
 """Discovery integration tests against a real pinned temporary Git repository."""
 import hashlib
+import json
 from pathlib import Path
 import sqlite3
 import subprocess
@@ -10,6 +11,7 @@ from pathweave_runtime.canon import GitSnapshot
 from pathweave_runtime.discovery import build, search, message_spans, connect
 from pathweave_runtime.structured_discovery import entities, events
 from pathweave_runtime.fact_discovery import relationships, knowledge, compare_knowledge
+from pathweave_runtime.temporal_discovery import temporal_nodes, chronology
 
 
 class DiscoveryTests(unittest.TestCase):
@@ -172,6 +174,70 @@ class DiscoveryTests(unittest.TestCase):
             self.assertEqual(diff["after_commit"],new.sha)
             self.assertEqual(diff["changes"][0]["before_state"],"UNKNOWN")
             self.assertEqual(diff["changes"][0]["after_state"],"KNOWN")
+
+    def temporal_fixture(self):
+        path="canons/ASCENDANT/04_Timeline.md"
+        quote="The prototype preceded the demonstration."
+        self.write(path,"# Timeline\nEvents are grouped by chapter, in story order.\n"
+                   "## Chapter 1 — Prototype\n"+quote+"\n"
+                   "## Chapter 2 — Demonstration\nLater material.\n"
+                   "## Chapter 3 — Further work\nMore material.\n")
+        def event(i,msg,title):
+            locator=f"{self.package} {self.shard} msg {msg:04d}"
+            return (f"## EXP-ASC-{i:04d} — {title}\nStart: {locator}\nEnd: {locator}\n"
+                    "Kind: demonstration · Status: completed\n")
+        self.write("reference/EXPERIMENT_INDEX.md",event(1,1,"Prototype")+
+                   event(2,2,"Demonstration")+event(3,2,"Unordered observation"))
+        return path,quote
+
+    def test_temporal_bases_and_scope(self):
+        self.temporal_fixture()
+        report=build(self.commit(),self.db)
+        self.assertEqual(report["temporal_nodes"],6)
+        self.assertEqual(report["temporal_edges"],2)
+        with connect(self.db,readonly=True) as db:
+            nodes=temporal_nodes(db,kind="chapter")["results"]
+            self.assertEqual([n["node_id"] for n in nodes],["CHAPTER:1","CHAPTER:2","CHAPTER:3"])
+            chapter=chronology(db,"CHAPTER:1","CHAPTER:3","chapter")
+            self.assertEqual(chapter["relation"],"BEFORE")
+            self.assertEqual(len(chapter["proof"]),2)
+            a,b,c="EXP-ASC-0001","EXP-ASC-0002","EXP-ASC-0003"
+            self.assertEqual(chronology(db,a,b,"transcript")["relation"],"BEFORE")
+            self.assertEqual(chronology(db,b,a,"transcript")["relation"],"AFTER")
+            self.assertEqual(chronology(db,b,c,"transcript")["relation"],"OVERLAPPING_MESSAGE_RANGES")
+            self.assertEqual(chronology(db,a,b,"story")["relation"],"UNKNOWN")
+            with self.assertRaisesRegex(ValueError,"unknown temporal node"):
+                chronology(db,a,b,"story","ROOT")
+        # Hash verification and ordinal parsing do not make a reconstructed
+        # source exact, nor do they establish the order of fictional events.
+        self.write(self.manifest,self.manifest_text().replace("classification: exact","classification: reconstructed"))
+        build(self.commit(),self.db)
+        with connect(self.db,readonly=True) as db:
+            self.assertEqual(chronology(db,a,b,"transcript")["relation"],"UNKNOWN")
+
+    def test_temporal_annotations_rollback(self):
+        path,quote=self.temporal_fixture()
+        a,b="EXP-ASC-0001","EXP-ASC-0002"
+        edge={"canon":"ASCENDANT","earlier_id":a,"later_id":b,
+              "source_path":path,"evidence":quote}
+        filename="runtime/discovery/temporal_order.json"
+        self.write(filename,json.dumps({"schema":1,"edges":[edge]}))
+        valid=self.commit()
+        build(valid,self.db)
+        with connect(self.db,readonly=True) as db:
+            result=chronology(db,a,b,"story")
+            self.assertEqual(result["relation"],"BEFORE")
+            self.assertEqual(result["proof"][0]["source_path"],path)
+        self.write(filename,json.dumps({"schema":1,"edges":[edge,
+            dict(edge,earlier_id=b,later_id=a)]}))
+        with self.assertRaisesRegex(ValueError,"cycle"):
+            build(self.commit(),self.db)
+        self.write(filename,json.dumps({"schema":1,"edges":[dict(edge,evidence="Missing quote")]}))
+        with self.assertRaisesRegex(ValueError,"absent or ambiguous"):
+            build(self.commit(),self.db)
+        with connect(self.db,readonly=True) as db:
+            self.assertEqual(chronology(db,a,b,"story")["commit"],valid.sha)
+            self.assertEqual(chronology(db,a,b,"story")["relation"],"BEFORE")
 
 
 if __name__ == "__main__":
