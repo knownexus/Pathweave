@@ -14,6 +14,7 @@ from pathweave_runtime.fact_discovery import relationships, knowledge, compare_k
 from pathweave_runtime.temporal_discovery import temporal_nodes, chronology
 from pathweave_runtime.bitemporal_discovery import revisions, fact_at, compare_assertions
 from pathweave_runtime.knowledge_history import knowledge_history, knowledge_at
+from pathweave_runtime.branch_history import branch_history, branch_matches, compare_branches
 
 
 class DiscoveryTests(unittest.TestCase):
@@ -370,6 +371,55 @@ class DiscoveryTests(unittest.TestCase):
             build(self.commit(),self.db)
         with connect(self.db,readonly=True) as db:
             self.assertEqual(knowledge_at(db,"UMBRA","prototype-status",b)["commit"],good.sha)
+
+    def test_branch_history_and_independent_comparison(self):
+        row,a,b,c=self.bitemporal_fixture()
+        root="canons/ROOT/04_Timeline.md"
+        asc="canons/ASCENDANT/04_Timeline.md"
+        quote=row["evidence"]
+        self.write(root,(self.repo/asc).read_text())
+        self.write("control/branch_registry.yaml",
+                   "primary: ASCENDANT\nbranches:\n  ROOT:\n    path: canons/ROOT\n    legacy_id: MAIN\n  ASCENDANT:\n    path: canons/ASCENDANT\n    legacy_id: ALT\n")
+        self.write("control/archive/pre_phase0_2026-10-12/00_CANON_BRANCHES.md",
+                   "**Fork point:** MAIN CP-20261002-004 / SYNC-20261002-003, Floor 95\n"
+                   "**Fork date:** 2026-10-03.\n")
+        self.write("reference/FIGHT_INDEX.md","## FIGHT-ROOT-0001 — Root prototype\nKind: test · Status: completed\n")
+        root_event="FIGHT-ROOT-0001"
+        self.write("runtime/discovery/temporal_assertions.json",json.dumps({"schema":1,
+            "assertions":[dict(row,valid_until=None,end_kind="open")]}))
+        path="runtime/discovery/branch_history.json"
+        mapping={"left":{"canon":"ASCENDANT","node_id":a,"source_path":asc,"evidence":quote},
+                 "right":{"canon":"ROOT","node_id":root_event,"source_path":root,"evidence":quote}}
+        self.write(path,json.dumps({"schema":1,"matches":[mapping]}))
+        old=self.commit()
+        report=build(old,self.db)
+        self.assertEqual(report["branch_lineage_records"],1)
+        with connect(self.db,readonly=True) as db:
+            self.assertEqual(branch_history(db)["lineage"][0]["checkpoint"],"CP-20261002-004")
+            self.assertEqual(branch_matches(db,node_id="CHAPTER:1")["results"][0]["basis"],"identical_chapter_candidate")
+            result=compare_branches(db,"ASCENDANT",a,"ROOT",root_event,"PHILL","sample_status")
+            self.assertEqual(result["alignment"],"reviewed_common_event")
+            self.assertEqual(result["left"]["value"],"prototype")
+            self.assertEqual(result["right"]["state"],"UNRESOLVED")
+        self.write(path,json.dumps({"schema":1,"matches":[]}))
+        new=self.commit()
+        build(new,self.db)
+        with connect(self.db,readonly=True) as db:
+            self.assertEqual(compare_branches(db,"ASCENDANT",a,"ROOT",root_event,"PHILL","sample_status")["alignment"],"unverified_alignment")
+            self.assertEqual(compare_branches(db,"ASCENDANT",a,"ROOT",root_event,"PHILL","sample_status",old.sha)["alignment"],"reviewed_common_event")
+        self.write(path,json.dumps({"schema":1,"matches":[mapping,mapping]}))
+        with self.assertRaisesRegex(ValueError,"ambiguous branch event"):
+            build(self.commit(),self.db)
+
+    def test_branch_evidence_is_local(self):
+        row,a,b,c=self.bitemporal_fixture()
+        quote=row["evidence"]
+        self.write("reference/FIGHT_INDEX.md","## FIGHT-ROOT-0001 — Root prototype\nKind: test · Status: completed\n")
+        side={"canon":"ASCENDANT","node_id":a,"source_path":row["source_path"],"evidence":quote}
+        self.write("runtime/discovery/branch_history.json",json.dumps({"schema":1,"matches":[
+            {"left":side,"right":dict(side,canon="ROOT",node_id="FIGHT-ROOT-0001")}]}))
+        with self.assertRaisesRegex(ValueError,"canon-local"):
+            build(self.commit(),self.db)
 
 
 if __name__ == "__main__":

@@ -234,3 +234,39 @@ older archives without knowledge history must be explicitly rebuilt at
 their exact ref. The ordinary current-state knowledge compiler is unchanged.
 The annotation dataset is not automatically populated; historical query
 coverage depends on reviewed milestones and transitions.
+
+
+## Branch-aware historical discovery (Phase 4d)
+
+Story canons remain isolated. Git branches are not story branches.
+The current registry identifies ROOT/ASCENDANT and their legacy aliases.
+The preserved pre-phase0 router records the ALT fork at MAIN
+CP-20261002-004 / SYNC-20261002-003, with recorded fork date 2026-10-03.
+The importer exposes this only as historical provenance if the current
+registry confirms those legacy IDs; it does not use the old PRIMARY or
+infer which transcript dates precede the fictional fork.
+
+Entire identical chapter sections in both canon timelines are indexed as
+common-source candidates, not automatically as equivalent narrative events.
+Optional runtime/discovery/branch_history.json in the indexed revision
+has schema {"schema":1,"matches":[]}. Each reviewed common-event match
+contains left and right objects with canon, node_id, source_path and a unique
+exact evidence quote. Each endpoint must be an active local story event,
+each source must be authority or exact transcript in its own canon.
+Pairs are one-to-one between two canons. Reviewers establish semantic
+equivalence and applicability; matching labels alone is insufficient.
+
+    PYTHONPATH=runtime python -m pathweave_runtime.discovery branch-history --db .git/pathweave-discovery.sqlite
+    PYTHONPATH=runtime python -m pathweave_runtime.discovery branch-matches --db .git/pathweave-discovery.sqlite --canon ROOT
+    PYTHONPATH=runtime python -m pathweave_runtime.discovery compare-branches --db .git/pathweave-discovery.sqlite --left-canon ROOT --left-event <root-event> --right-canon ASCENDANT --right-event <asc-event> --subject PHILL --predicate <predicate>
+
+The comparison queries each canon independently at the same selected
+recorded revision; --knowledge interprets subject/predicate as holder/fact.
+Unreviewed event pairs are explicitly unaligned, not a synchronized story
+time. Reviewed shared-event pairs do not copy facts, knowledge, chronology,
+aliases, PENDING overlays or other state across branches. Historical pairs
+and lineage are archived by commit. Missing historical branch projections
+require building that exact ref; no implicit backfill. Population of actual
+reviewed milestone/interval/disclosure/event-pair records remains a distinct
+stage. Legacy metadata and matching source sections do not establish an
+exhaustive fork boundary mapping.

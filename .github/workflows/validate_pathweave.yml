@@ -158,4 +158,6 @@ jobs:
           python -c "import json, os, pathlib; p=pathlib.Path(os.environ['RUNNER_TEMP'])/'pathweave-revisions.json'; assert len(json.loads(p.read_text())['results'])==1"
           python -m pathweave_runtime.discovery knowledge-history --db "$RUNNER_TEMP/pathweave-discovery.sqlite" --holder UMBRA > "$RUNNER_TEMP/pathweave-knowledge-history.json"
           python -c "import json, os, pathlib; p=pathlib.Path(os.environ['RUNNER_TEMP'])/'pathweave-knowledge-history.json'; assert json.loads(p.read_text())['authority']=='discovery_only'"
+          python -m pathweave_runtime.discovery branch-history --db "$RUNNER_TEMP/pathweave-discovery.sqlite" > "$RUNNER_TEMP/pathweave-branch-history.json"
+          python -c "import json, os, pathlib; p=pathlib.Path(os.environ['RUNNER_TEMP'])/'pathweave-branch-history.json'; assert json.loads(p.read_text())['lineage'][0]['checkpoint']=='CP-20261002-004'"
 

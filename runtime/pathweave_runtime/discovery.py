@@ -23,6 +23,7 @@ from .temporal_discovery import SCHEMA as TEMPORAL_SCHEMA, rebuild_temporal, tem
 from .bitemporal_discovery import (SCHEMA as BITEMPORAL_SCHEMA, archive_revision,
     revisions, assertion_history, fact_at, compare_assertions)
 from .knowledge_history import SCHEMA as KNOWLEDGE_HISTORY_SCHEMA, archive_knowledge, knowledge_history, knowledge_at
+from .branch_history import SCHEMA as BRANCH_HISTORY_SCHEMA, archive_branches, branch_history, branch_matches, compare_branches
 
 SCHEMA_VERSION = "1"
 ROLE_PATTERNS = (
@@ -253,7 +254,7 @@ def build(snapshot: GitSnapshot, path: Path) -> dict:
         raise ValueError("duplicate planned source paths")
     db = connect(path)
     try:
-        db.executescript(SCHEMA + STRUCTURED_SCHEMA + FACT_SCHEMA + TEMPORAL_SCHEMA + BITEMPORAL_SCHEMA + KNOWLEDGE_HISTORY_SCHEMA)
+        db.executescript(SCHEMA + STRUCTURED_SCHEMA + FACT_SCHEMA + TEMPORAL_SCHEMA + BITEMPORAL_SCHEMA + KNOWLEDGE_HISTORY_SCHEMA + BRANCH_HISTORY_SCHEMA)
         version = db.execute("SELECT value FROM metadata WHERE key='schema'").fetchone()
         if version and version[0] != SCHEMA_VERSION:
             raise ValueError("unsupported index schema; rebuild into a new database")
@@ -276,6 +277,7 @@ def build(snapshot: GitSnapshot, path: Path) -> dict:
         temporal = rebuild_temporal(db, snapshot, registry)
         archive = archive_revision(db, snapshot, registry)
         historical_knowledge = archive_knowledge(db, snapshot, registry)
+        branches = archive_branches(db, snapshot, registry)
         db.executemany("INSERT OR REPLACE INTO metadata VALUES(?,?)", [
             ("structured_schema", "1"),
             ("facts_schema", "1"),
@@ -295,6 +297,7 @@ def build(snapshot: GitSnapshot, path: Path) -> dict:
                 **temporal,
                 **archive,
                 **historical_knowledge,
+                **branches,
                 "shard_only": db.execute("SELECT count(*) FROM source WHERE coverage='shard_only'").fetchone()[0]}
     except Exception:
         db.rollback()
@@ -418,9 +421,35 @@ def main(argv=None):
         cmd.add_argument("--holder",required=cmd is ka)
         cmd.add_argument("--fact",required=cmd is ka)
     ka.add_argument("--event",required=True)
+    bh=sub.add_parser("branch-history")
+    bm=sub.add_parser("branch-matches")
+    bc=sub.add_parser("compare-branches")
+    for cmd in (bh,bm,bc):
+        cmd.add_argument("--db",type=Path,required=True)
+        cmd.add_argument("--recorded-at")
+    bm.add_argument("--canon")
+    bm.add_argument("--node-id")
+    bm.add_argument("--other-canon")
+    bm.add_argument("--limit",type=int,default=50)
+    bm.add_argument("--offset",type=int,default=0)
+    for flag in ("left-canon","left-event","right-canon","right-event","subject","predicate"):
+        bc.add_argument("--"+flag,required=True)
+    bc.add_argument("--knowledge",action="store_true")
     a = parser.parse_args(argv)
     if a.command == "build":
         result = build(GitSnapshot.from_ref(a.repo, a.ref), a.db)
+    elif a.command in ("branch-history","branch-matches","compare-branches"):
+        db=connect(a.db,readonly=True)
+        try:
+            if a.command=="branch-history":
+                result=branch_history(db,a.recorded_at)
+            elif a.command=="branch-matches":
+                result=branch_matches(db,a.canon,a.node_id,a.other_canon,a.recorded_at,a.limit,a.offset)
+            else:
+                result=compare_branches(db,a.left_canon,a.left_event,a.right_canon,a.right_event,
+                                        a.subject,a.predicate,a.recorded_at,a.knowledge)
+        finally:
+            db.close()
     elif a.command in ("knowledge-history","knowledge-at"):
         db=connect(a.db,readonly=True)
         try:

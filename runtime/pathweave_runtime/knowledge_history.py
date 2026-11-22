@@ -134,7 +134,8 @@ def _rows(db,commit,canon,holder=None,fact=None):
     result=[]
     for row in db.execute("SELECT * FROM knowledge_transition WHERE "+" AND ".join(conditions)+" ORDER BY transition_id",args):
         item=dict(row)
-        item["belief"]=json.loads(item.pop("belief_json"))
+        raw=item.pop("belief_json")
+        item["belief"]=json.loads(raw) if raw is not None else None
         result.append(item)
     return result
 
