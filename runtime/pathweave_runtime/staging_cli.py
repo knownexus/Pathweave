@@ -24,6 +24,9 @@ def main(argv=None):
     review.add_argument("--include-items", action="store_true",
                         help="Explicitly print private event and source locators")
     review.add_argument("--limit", type=int, default=20)
+    review.add_argument("--offset", type=int, default=0)
+    review.add_argument("--participant-reason")
+    review.add_argument("--anchor-reason")
     search = commands.add_parser("search")
     search.add_argument("query")
     search.add_argument("--include-results", action="store_true",
@@ -60,7 +63,7 @@ def main(argv=None):
                     out["results"] = hits
             elif args.command == "unresolved":
                 out["review"] = svc.unresolved_review(
-                    args.canon, args.include_items, args.limit)
+                    args.canon, args.include_items, args.limit,\n                    args.participant_reason, args.anchor_reason, args.offset)
             elif args.command == "coverage":
                 out["coverage"] = svc.coverage()
             elif args.command == "benchmark":

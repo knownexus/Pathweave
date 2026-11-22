@@ -53,6 +53,28 @@ class UnresolvedReviewTests(unittest.TestCase):
         self.assertNotIn("label",json.dumps(report))
         self.assertNotIn("raw",json.dumps(report))
 
+    def test_filtered_batches_are_stable(self):
+        self.db.execute("INSERT INTO discovery_event_who VALUES(?,?,?,?)",
+                        ("E","unresolved",None,3))
+        first = unresolved_review(self.db,SHA,include_items=True,
+                                  participant_reason="unresolved",limit=1)
+        second = unresolved_review(self.db,SHA,include_items=True,
+                                   participant_reason="unresolved",limit=1,offset=1)
+        self.assertEqual([x["ordinal"] for x in first["participant_items"]],[0])
+        self.assertEqual([x["ordinal"] for x in second["participant_items"]],[3])
+        anchor = unresolved_review(self.db,SHA,include_items=True,
+                                   anchor_reason="not_found",limit=1,offset=1)
+        self.assertEqual(anchor["anchor_items"][0]["endpoint"],"start")
+        self.assertEqual(first["participant_total"],3)
+
+    def test_reason_selection_validates_index(self):
+        for kwargs in ({"participant_reason":"not_in_index"},
+                       {"anchor_reason":"invalid"},
+                       {"participant_reason":""},
+                       {"offset":-1},{"offset":100001},{"offset":True}):
+            with self.subTest(kwargs=kwargs),self.assertRaises(ValueError):
+                unresolved_review(self.db,SHA,include_items=True,**kwargs)
+
     def test_bad_pin_and_options(self):
         for kwargs in ({"expected_commit":"b"*40}, {"canon":"OTHER"},
                        {"limit":0},{"limit":101},{"include_items":"yes"}):

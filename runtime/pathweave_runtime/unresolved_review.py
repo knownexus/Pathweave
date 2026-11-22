@@ -6,11 +6,16 @@ diagnostic references, not evidence of a new narrative claim.
 from .coverage_audit import coverage_report
 
 
-def unresolved_review(db, expected_commit, *, canon="ASCENDANT", include_items=False, limit=20):
+def unresolved_review(db, expected_commit, *, canon="ASCENDANT", include_items=False, limit=20,\n                      participant_reason=None, anchor_reason=None, offset=0):
     if canon not in ("ASCENDANT", "ROOT"):
         raise ValueError("unsupported review canon")
     if type(include_items) is not bool or type(limit) is not int or not 1 <= limit <= 100:
         raise ValueError("invalid review options")
+    if type(offset) is not int or not 0 <= offset <= 100000:
+        raise ValueError("invalid review offset")
+    for reason in (participant_reason, anchor_reason):
+        if reason is not None and (type(reason) is not str or not reason or len(reason) > 128):
+            raise ValueError("invalid review reason")
     baseline = coverage_report(db, expected_commit)
     if canon not in baseline["canons"]:
         raise ValueError("canon not indexed")

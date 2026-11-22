@@ -110,13 +110,13 @@ class SnapshotStaging:
             db.execute("BEGIN")
             return coverage_report(db, self.canon_sha)
 
-    def unresolved_review(self, canon="ASCENDANT", include_items=False, limit=20):
+    def unresolved_review(self, canon="ASCENDANT", include_items=False, limit=20,\n                          participant_reason=None, anchor_reason=None, offset=0):
         """Bounded, revision-checked offline review; no source text by default."""
         self._ensure_open()
         with connect(self._db, readonly=True) as db:
             db.execute("BEGIN")
             return unresolved_review(db, self.canon_sha, canon=canon,
-                                     include_items=include_items, limit=limit)
+                                     include_items=include_items, limit=limit,\n                                     participant_reason=participant_reason,\n                                     anchor_reason=anchor_reason, offset=offset)
 
     def close(self):
         self._sessions.clear()
