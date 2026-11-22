@@ -65,6 +65,7 @@
 | **Hat of Plausible Deniability** | Phill / whimsical demonstrations | Sacred (target) | Proposed — OOC design only; unbuilt |
 | **Operation Quackpocalypse** | Phill / deliberately ridiculous field support | Mythical (target) | Proposed — OOC design only; unbuilt |
 | **Tea Break Contingency** | Phill / squad support | Legendary (target) | Proposed — OOC design only; unbuilt |
+| **Hearthhold Expedition Pavilion** | Phill / party support | Mythical | Done off-screen (owner ruling, 22 Nov 2026) |
 | **The Quiet Between Hunts** | Umbra; private wedding gift concept, not committed or presented | Divine (target) | Proposed — OOC design only; unbuilt |
 | **Waystone Array** | Future transport infrastructure / possible authorised recipients | Sacred (target) | Proposed — OOC design only; unbuilt |
 | **The Wandering Forge** | Phill, potential long-term personal crafting project | Divine (target) | Proposed — OOC design only; unbuilt |
@@ -665,3 +666,25 @@ The faster "off" rate is assumed for the Odyssey Suit only when it is taken off 
 - **New Profession skills:** [The Heir Without a Chain] (replaces [Inheritance Without Possession]; inherits developmental potential), [A Principle Given Form], [The Shape of the Untouchable] (nonmaterial crafted works), [The Form That Carries No Shape] (functional designs across implementations).
 - **Yip's Records:** a causally cloned fragment restored to its most whole state (`EXP-ASC-0232`); Phill plans to test [The Heir Without a Chain] with them. Not done.
 - **Ideas (not built):** a godslayer chair, a **Mortality Chair** (strips divinity, authority and mana while sat in), **Swapsies Chairs**, armour that grows with its legend.
+
+
+## Hearthhold Expedition Pavilion — completed off-screen (owner ruling, 22 Nov 2026)
+
+**[Hearthhold Expedition Pavilion (Mythical)]**
+
+A spatially compressed expedition shelter contained within a small reinforced metallic cylinder capable of being carried comfortably on an adventurer's belt. Upon activation it unfolds into a fully furnished, extensively warded residence for up to twelve individuals, containing sleeping quarters with twelve individual beds, privacy partitions and personal storage; a kitchen and dining area; a treatment and recovery room with four additional medical beds; bathing and sanitary facilities; and persistent storage chambers. Internal conditions are maintained independently of external conditions. Furnishings, supplies and modifications persist between deployments.
+
+**Enchantments:**
+- **[Hearth Without Foundations]** — deploys without prepared foundations; spatially expanded interior; preserves internal arrangement and contents on compression. Cannot compress while living occupants remain inside.
+- **[Rest of the Weary]** — enhances natural Health, Stamina and Mana recovery for resting occupants; regulates personal environmental preferences and supports restorative sleep.
+- **[Expeditionary Hearth]** — cooking, dining and sanitation facilities; regulates cooking temperatures, purifies water and preserves ingredients; compatible with alchemical cooking and ingredients containing Records.
+- **[Sanctuary of Recuperation]** — sterile treatment environment, injury stabilisation support and enhanced externally administered healing and medicinal treatments; four independently regulated treatment beds.
+- **[Persistent Quartermaster]** — spatially expanded persistent storage, configurable permissions, automated inventory records and adjustable preservation conditions.
+- **[Wards of the Untroubled Hearth]** — interconnected defensive, environmental and spatial wards; detects unauthorised entry attempts, resists hostile energies and hazardous external conditions, and warns authorised occupants of ward deterioration.
+- **[An Ever-Tended Home]** — self-cleaning, gradual structural self-repair and internal regulation using supplied energy and appropriate materials.
+
+*Even those who venture into the most inhospitable corners of the multiverse deserve somewhere comfortable to sleep.*
+
+**Specifications:** compressed cylinder approximately 15 cm long × 6 cm diameter; 750 g; 240 m² interior floor area; 12 residential beds plus 4 treatment beds; 100 m³ persistent storage; 10-second deployment; ambient mana and rechargeable reserves; configurable individual and party access; full furnishing persistence; self-cleaning and self-repair.
+
+**Limits:** no creation of food or medicine, resurrection or absolute protection against stronger entities. Separate from the unbuilt Tea Break Contingency. Crafting date, materials, grade, attribute bonuses and any crafting-related progression are not established. Source: explicit owner ruling in chat, 22 Nov 2026, approving the preceding design as already made.
