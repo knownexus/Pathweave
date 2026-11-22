@@ -359,6 +359,15 @@ jobs:
         run: |
           SHA="$(git rev-parse HEAD)"
           python -m pathweave_runtime.staging_cli --runtime-sha "$SHA" --canon-sha "$SHA" anchor-causes --canon ASCENDANT
+      - name: Deduplicate missing historical anchor references
+        if: matrix.python-version == '3.12'
+        env:
+          PYTHONPATH: runtime
+          PYTHONDONTWRITEBYTECODE: '1'
+        run: |
+          SHA="$(git rev-parse HEAD)"
+          python -m pathweave_runtime.staging_cli --runtime-sha "$SHA" --canon-sha "$SHA" anchor-dedup --canon ASCENDANT
+          python -m pathweave_runtime.staging_cli --runtime-sha "$SHA" --canon-sha "$SHA" anchor-dedup --canon ROOT
       - name: Prepare offline historical critic suites
         if: matrix.python-version == '3.12'
         env:

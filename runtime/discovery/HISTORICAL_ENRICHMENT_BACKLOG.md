@@ -69,3 +69,7 @@ CI run 45043055435 at commit `8774f1022abd451b1b55f17bd93bd59589840f7d` passed a
 4. Keep all proposed corrections in private development review storage; canon, registered transcript evidence and timeline ordering are unchanged. Any eventual write must follow the separate canonical maintenance procedure and approval.
 
 The next implementation should provide aggregate counts of **distinct** missing message keys and missing package IDs, plus bounded private locator-only review batches. Never print raw transcript text or newly guessed story facts in CI.
+
+## Phase 11.8 — distinct missing reference keys
+
+The owner-local `anchor-dedup --canon ASCENDANT` command groups the already diagnosed missing package references by package ID, and missing message references by the full (package ID, shard path, message number) tuple. It prints only total references, distinct key counts, duplicate reference counts and the largest group size; never package IDs, message numbers, shard paths or transcript excerpts. CI runs both ASCENDANT and ROOT. This is read-only index analysis, not a claim that duplicate citations represent duplicate historical events or that any missing material should be invented. The 202 and 120 baseline counts remain historical until a new pinned run measures them again.
