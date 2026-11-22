@@ -317,3 +317,54 @@ Review the staged diff, reconcile against live main and explicitly copy
 the files to the development checkout before committing and running the
 normal index build. Re-scan at a new source revision rather than silently
 rebasing approvals. Keep all review packets and output private.
+
+
+## Model-assisted historical extraction (Phase 5e)
+
+semantic_review adds a provider-neutral, private batch exchange on top of
+annotation_review. It runs no remote API by default. The host may explicitly
+inject a ModelDispatcher for extract_history and critique_history purposes;
+callable_dispatcher has optional callbacks for those roles. Existing RP
+generate/annotate/critic purposes are unchanged. No credentials, responses
+or private prompts are committed or uploaded by CI.
+
+Prepare at most 20 candidate requests per page, using the pinned queue,
+database and local Git snapshot. It rechecks exact source evidence and
+skips ambiguous or ineligible quotes with a reason. Each candidate gets
+bounded adjacent context, a canon-local entity list and bounded relevant
+event references. Context is for disambiguation only: the proposed
+annotation must be supported by the exact queue quote. Model outputs use
+the existing annotation schemas without provenance fields (bound by
+review staging). They are strictly parsed, size-limited, checked for
+candidate and request identity, valid fields, local identity/event
+references and knowledge mode consistency. A model can abstain; self-rated
+confidence is qualitative triage, not a calibrated probability.
+
+    PYTHONPATH=runtime python -m pathweave_runtime.semantic_review prepare --db .git/pathweave-discovery.sqlite --ref <full-sha> --queue /private/queue.json --out /private/extract-requests.json
+    PYTHONPATH=runtime python -m pathweave_runtime.semantic_review import-proposals --requests /private/extract-requests.json --responses /private/extract-responses.json --out /private/proposals.json
+    PYTHONPATH=runtime python -m pathweave_runtime.semantic_review prepare-critics --requests /private/extract-requests.json --proposals /private/proposals.json --out /private/critic-requests.json
+    PYTHONPATH=runtime python -m pathweave_runtime.semantic_review import-critics --critics /private/critic-requests.json --responses /private/critic-responses.json --proposals /private/proposals.json --out /private/reports.json
+    PYTHONPATH=runtime python -m pathweave_runtime.semantic_review review-suggestions --queue /private/queue.json --proposals /private/proposals.json --reports /private/reports.json --out /private/suggestions.json
+
+For an actual host integration, call dispatch_requests(request_packet,
+dispatcher, model_label) and save its returned responses packet as private
+JSON. An external exchange can fill that same packet format: schema,
+kind=responses, request_packet_digest, model_label, responses (one object
+per request with request_id, prompt_digest and raw response string),
+packet_digest (digest of the other fields, using the module helper).
+Digests bind content, not authenticated identity. Keep model destinations
+under owner control; selecting differing model labels does not prove
+independent providers or independent reasoning.
+
+Critic sees candidate, context and proposed annotations, not extractor
+confidence or rationale, and independently grades each annotation as
+supported, unsupported or uncertain. Missing/malformed responses fail
+closed; retry an explicit bounded batch rather than silently dropping a
+response. The resulting suggestions packet contains an untouched pending
+review template. No model verdict, even unanimous support, is approval.
+Human reviewer inspects sources, copies selected annotations to an
+explicit approved decision, then runs annotation_review stage for exact
+provenance, duplicate, cycle, interval and point-conflict validation.
+Model suggestions never grant character knowledge. No automatic dataset
+promotion, inference of missing story order, live model quality claim,
+or cost estimate is implied by the fixture tests.

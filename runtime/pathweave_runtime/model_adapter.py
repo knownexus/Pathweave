@@ -16,7 +16,7 @@ class ModelAdapterError(RuntimeError):
 
 
 class ModelDispatcher(Protocol):
-    """External model bridge: purpose is one of generate/annotate/critic."""
+    """External model bridge: purpose identifies the host-selected model role."""
 
     def __call__(self, purpose: str, prompt: str) -> str: ...
 
@@ -116,6 +116,8 @@ def callable_dispatcher(
     generate: Callable[[str], str],
     annotate: Callable[[str], str],
     critic: Callable[[str], str],
+    extract_history: Callable[[str], str] | None = None,
+    critique_history: Callable[[str], str] | None = None,
 ) -> ModelDispatcher:
     """Adapt three ordinary prompt->text callables to the purpose-aware protocol."""
 
@@ -126,6 +128,10 @@ def callable_dispatcher(
             return annotate(prompt)
         if purpose == "critic":
             return critic(prompt)
+        if purpose == "extract_history" and extract_history is not None:
+            return extract_history(prompt)
+        if purpose == "critique_history" and critique_history is not None:
+            return critique_history(prompt)
         raise ModelAdapterError(f"unsupported model purpose: {purpose}")
 
     return dispatch

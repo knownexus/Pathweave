@@ -16,6 +16,8 @@ from pathweave_runtime.bitemporal_discovery import revisions, fact_at, compare_a
 from pathweave_runtime.knowledge_history import knowledge_history, knowledge_at
 from pathweave_runtime.branch_history import branch_history, branch_matches, compare_branches
 from pathweave_runtime.annotation_review import scan, make_review, stage, write_stage, digest
+from pathweave_runtime.semantic_review import (prepare, dispatch_requests, import_proposals,
+    prepare_critics, import_critics, review_suggestions)
 
 
 class DiscoveryTests(unittest.TestCase):
@@ -479,6 +481,63 @@ class DiscoveryTests(unittest.TestCase):
             candidate["evidence"]="altered"
             with self.assertRaisesRegex(ValueError,"digest"):
                 stage(db,snap,queue,review)
+
+    def test_semantic_review_exchange_is_unapproved(self):
+        snap,path=self.review_fixture()
+        with connect(self.db,readonly=True) as db:
+            queue=scan(db,snap.sha,limit=2000)
+            requests=prepare(db,snap,queue,limit=20)
+        self.assertTrue(requests["requests"])
+        def extractor(purpose,prompt):
+            self.assertEqual(purpose,"extract_history")
+            c=json.loads(prompt)["candidate"]
+            if c["source_path"]!=path:
+                return json.dumps({"candidate_id":c["candidate_id"],"disposition":"abstain",
+                    "confidence":"low","rationale":"Not enough evidence","annotations":[]})
+            return json.dumps({"candidate_id":c["candidate_id"],"disposition":"propose",
+                "confidence":"high","rationale":"Fixture records evolution",
+                "annotations":[{"kind":"node","record":{"node_id":"EVT-SEMANTIC","title":"Evolution complete"}},
+                               {"kind":"assertion","record":{"assertion_id":"SEM-LEVEL","subject":"PHILL",
+                                 "predicate":"level","value":350,"valid_from":"EVT-SEMANTIC",
+                                 "valid_until":None,"end_kind":"unknown"}}]})
+        raw=dispatch_requests(requests,extractor,"fixture-extractor")
+        proposals=import_proposals(requests,raw)
+        critics=prepare_critics(requests,proposals)
+        self.assertTrue(critics["requests"])
+        def critic(purpose,prompt):
+            self.assertEqual(purpose,"critique_history")
+            p=json.loads(prompt)
+            self.assertNotIn("confidence",p)
+            self.assertNotIn("rationale",p)
+            return json.dumps({"candidate_id":p["candidate"]["candidate_id"],"assessments":[
+                {"index":i,"verdict":"supported","rationale":"Fixture quote supports this"}
+                for i in range(len(p["annotations"]))]})
+        reports=import_critics(critics,dispatch_requests(critics,critic,"fixture-critic"),proposals)
+        output=review_suggestions(queue,proposals,reports)
+        self.assertEqual(output["approval"],"none")
+        self.assertTrue(all(d["decision"]=="pending" and not d["annotations"]
+                            for d in output["review_template"]["decisions"]))
+        with connect(self.db,readonly=True) as db:
+            with self.assertRaisesRegex(ValueError,"no approved"):
+                stage(db,snap,queue,output["review_template"])
+
+    def test_semantic_review_rejects_bad_labels_and_binding(self):
+        snap,path=self.review_fixture()
+        with connect(self.db,readonly=True) as db:
+            queue=scan(db,snap.sha,limit=2000)
+            requests=prepare(db,snap,queue,limit=20)
+        def bad(purpose,prompt):
+            c=json.loads(prompt)["candidate"]
+            return json.dumps({"candidate_id":c["candidate_id"],"disposition":"propose",
+                "confidence":"high","rationale":"Unsupported entity",
+                "annotations":[{"kind":"assertion","record":{"assertion_id":"X","subject":"INVENTED",
+                "predicate":"level","value":350,"valid_from":None,"valid_until":None,"end_kind":"unknown"}}]})
+        raw=dispatch_requests(requests,bad,"fixture-model")
+        with self.assertRaisesRegex(ValueError,"unknown assertion subject"):
+            import_proposals(requests,raw)
+        raw["responses"][0]["prompt_digest"]="wrong"
+        with self.assertRaisesRegex(ValueError,"digest"):
+            import_proposals(requests,raw)
 
 
 if __name__ == "__main__":
