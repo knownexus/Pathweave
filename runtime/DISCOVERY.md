@@ -1,4 +1,4 @@
-# Pathweave discovery index — phases 1–3
+# Pathweave discovery index — phases 1–4b
 
 A local, read-only, reproducible SQLite/FTS5 projection over one pinned Git
 commit. Existing `GitSnapshot`, `Registry` and transcript manifest readers
@@ -149,3 +149,50 @@ the annotation after retcons. Cycles and missing/ambiguous evidence abort
 the transaction without replacing the previous valid projection. No story
 annotations are populated automatically. The next slice will add validity
 intervals, fact revision history and disclosure transitions.
+
+
+## Bitemporal assertions (Phase 4b)
+
+Each successful build archives its pinned commit's reviewed temporal
+assertions and the story-only event graph. Rebuilding the current search
+projection retains earlier archived versions in the same private database.
+Build an earlier Git SHA explicitly to add that revision; the index does
+not reconstruct first-recorded dates, traverse all Git history, or claim
+that SHA sorting is chronology. Repeated builds of the same revision must
+produce the same archive digest. A different digest fails closed and
+requires a new database when the projection implementation changes.
+
+Optional input runtime/discovery/temporal_assertions.json in the indexed
+revision has schema {"schema":1,"assertions":[]}. No automatic assertions
+are fabricated. A reviewed row contains:
+canon, assertion_id (stable across corrections), subject (existing entity
+ID), predicate, value (non-null JSON), valid_from (event ID or null if
+unknown), valid_until (event ID or null), end_kind ("event", "open",
+or "unknown"), source_path, and evidence (unique exact source quote).
+Source must be canon-local numbered authority/current state or a verified
+exact transcript; mirrors and raw ledger entries are excluded. Quote
+verification is not semantic validation. Review the interpretation and
+retcons before treating it as canon. Endpoints must exist in the same canon,
+and bounded intervals require a supported strict story-order path.
+
+Validity is [start, end) at event boundaries. Open end is an explicit
+annotation, not a synonym for missing information. Unknown boundaries
+and incomparable events cannot establish validity. Different applicable
+values yield CONFLICT; unresolved candidates prevent a definite result.
+There is no automatic authority ranking among competing annotations.
+The ordinary continuity engine still resolves current canon and PENDING
+facts independently; this historical projection is discovery-only.
+
+    PYTHONPATH=runtime python -m pathweave_runtime.discovery temporal-revisions --db .git/pathweave-discovery.sqlite
+    PYTHONPATH=runtime python -m pathweave_runtime.discovery temporal-assertions --db .git/pathweave-discovery.sqlite --subject PHILL
+    PYTHONPATH=runtime python -m pathweave_runtime.discovery fact-at --db .git/pathweave-discovery.sqlite --subject PHILL --predicate sample_status --event EXP-ASC-0001 --recorded-at <indexed-full-sha>
+    PYTHONPATH=runtime python -m pathweave_runtime.discovery compare-assertions --db .git/pathweave-discovery.sqlite --before <indexed-full-sha> --after <indexed-full-sha>
+
+The sample predicate is illustrative. Existing corpus builds have no
+reviewed interval annotations unless explicitly supplied. Comparisons
+report additions/removals/revisions of stable assertion IDs, including
+old and new evidence. These differences are not automatically retcons.
+A failed build does not replace the current index or add a partial archive.
+Historical evidence remains private even when removed from the current
+canon projection; do not publish the database. Knowledge disclosure
+transitions and full branch inheritance remain later phases.

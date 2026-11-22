@@ -12,6 +12,7 @@ from pathweave_runtime.discovery import build, search, message_spans, connect
 from pathweave_runtime.structured_discovery import entities, events
 from pathweave_runtime.fact_discovery import relationships, knowledge, compare_knowledge
 from pathweave_runtime.temporal_discovery import temporal_nodes, chronology
+from pathweave_runtime.bitemporal_discovery import revisions, fact_at, compare_assertions
 
 
 class DiscoveryTests(unittest.TestCase):
@@ -238,6 +239,77 @@ class DiscoveryTests(unittest.TestCase):
         with connect(self.db,readonly=True) as db:
             self.assertEqual(chronology(db,a,b,"story")["commit"],valid.sha)
             self.assertEqual(chronology(db,a,b,"story")["relation"],"BEFORE")
+
+    def bitemporal_fixture(self):
+        path,quote=self.temporal_fixture()
+        self.write("canons/ASCENDANT/character_sheets/00_Character_Sheets_INDEX.md",
+                   "[Phill](current/Phill_Character_Sheet.md)\n")
+        a,b,c="EXP-ASC-0001","EXP-ASC-0002","EXP-ASC-0003"
+        self.write("runtime/discovery/temporal_order.json",json.dumps({"schema":1,"edges":[
+            {"canon":"ASCENDANT","earlier_id":a,"later_id":b,"source_path":path,"evidence":quote}]}))
+        row={"canon":"ASCENDANT","assertion_id":"sample-status-v1","subject":"PHILL",
+             "predicate":"sample_status","value":"prototype","valid_from":a,
+             "valid_until":b,"end_kind":"event","source_path":path,"evidence":quote}
+        return row,a,b,c
+
+    def test_bitemporal_revision_history_and_half_open_interval(self):
+        row,a,b,c=self.bitemporal_fixture()
+        path="runtime/discovery/temporal_assertions.json"
+        second=dict(row,assertion_id="sample-status-v2",value="demonstrated",
+                    valid_from=b,valid_until=None,end_kind="open")
+        self.write(path,json.dumps({"schema":1,"assertions":[row,second]}))
+        old=self.commit()
+        report=build(old,self.db)
+        self.assertEqual(report["temporal_assertions"],2)
+        self.assertEqual(build(old,self.db)["archived_temporal_revisions"],1)
+        with connect(self.db,readonly=True) as db:
+            def get(event):
+                return fact_at(db,"PHILL","sample_status",event)
+            self.assertEqual(get(a)["value"],"prototype")
+            self.assertEqual(get(b)["value"],"demonstrated")
+            self.assertEqual(get(c)["state"],"UNRESOLVED")
+            self.assertEqual(get(b)["excluded"][0]["assertion_id"],row["assertion_id"])
+        self.write(path,json.dumps({"schema":1,"assertions":[row,dict(second,value="corrected")]}))
+        new=self.commit()
+        build(new,self.db)
+        with connect(self.db,readonly=True) as db:
+            self.assertEqual(len(revisions(db)["results"]),2)
+            self.assertEqual(fact_at(db,"PHILL","sample_status",b,recorded_at=old.sha)["value"],"demonstrated")
+            self.assertEqual(fact_at(db,"PHILL","sample_status",b)["value"],"corrected")
+            diff=compare_assertions(db,old.sha,new.sha)["changes"]
+            self.assertEqual(len(diff),1)
+            self.assertEqual(diff[0]["change"],"REVISED")
+        # Rebuilding an older ref does not erase the newer archived revision.
+        build(old,self.db)
+        with connect(self.db,readonly=True) as db:
+            self.assertEqual(fact_at(db,"PHILL","sample_status",b,recorded_at=new.sha)["value"],"corrected")
+
+    def test_bitemporal_conflicts_and_failed_refresh(self):
+        row,a,b,c=self.bitemporal_fixture()
+        path="runtime/discovery/temporal_assertions.json"
+        conflicting=dict(row,assertion_id="conflict",value="different")
+        self.write(path,json.dumps({"schema":1,"assertions":[row,conflicting]}))
+        good=self.commit()
+        build(good,self.db)
+        with connect(self.db,readonly=True) as db:
+            self.assertEqual(fact_at(db,"PHILL","sample_status",a)["state"],"CONFLICT")
+        self.write(path,json.dumps({"schema":1,"assertions":[dict(row,valid_until=c)]}))
+        with self.assertRaisesRegex(ValueError,"strict story order"):
+            build(self.commit(),self.db)
+        self.write(path,json.dumps({"schema":1,"assertions":[dict(row,evidence="not in evidence")]}))
+        with self.assertRaisesRegex(ValueError,"quote absent"):
+            build(self.commit(),self.db)
+        with connect(self.db,readonly=True) as db:
+            self.assertEqual(len(revisions(db)["results"]),1)
+            self.assertEqual(fact_at(db,"PHILL","sample_status",a)["commit"],good.sha)
+
+    def test_bitemporal_missing_end_not_open(self):
+        row,a,b,c=self.bitemporal_fixture()
+        self.write("runtime/discovery/temporal_assertions.json",json.dumps({
+            "schema":1,"assertions":[dict(row,valid_until=None,end_kind="unknown")]}))
+        build(self.commit(),self.db)
+        with connect(self.db,readonly=True) as db:
+            self.assertEqual(fact_at(db,"PHILL","sample_status",b)["state"],"UNRESOLVED")
 
 
 if __name__ == "__main__":

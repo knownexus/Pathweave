@@ -20,6 +20,8 @@ from .evidence import _manifest_parts, _package_registry, _scalar
 from .structured_discovery import SCHEMA as STRUCTURED_SCHEMA, rebuild_structured, entities, events
 from .fact_discovery import SCHEMA as FACT_SCHEMA, rebuild_facts, relationships, knowledge, compare_knowledge
 from .temporal_discovery import SCHEMA as TEMPORAL_SCHEMA, rebuild_temporal, temporal_nodes, chronology
+from .bitemporal_discovery import (SCHEMA as BITEMPORAL_SCHEMA, archive_revision,
+    revisions, assertion_history, fact_at, compare_assertions)
 
 SCHEMA_VERSION = "1"
 ROLE_PATTERNS = (
@@ -250,7 +252,7 @@ def build(snapshot: GitSnapshot, path: Path) -> dict:
         raise ValueError("duplicate planned source paths")
     db = connect(path)
     try:
-        db.executescript(SCHEMA + STRUCTURED_SCHEMA + FACT_SCHEMA + TEMPORAL_SCHEMA)
+        db.executescript(SCHEMA + STRUCTURED_SCHEMA + FACT_SCHEMA + TEMPORAL_SCHEMA + BITEMPORAL_SCHEMA)
         version = db.execute("SELECT value FROM metadata WHERE key='schema'").fetchone()
         if version and version[0] != SCHEMA_VERSION:
             raise ValueError("unsupported index schema; rebuild into a new database")
@@ -271,10 +273,12 @@ def build(snapshot: GitSnapshot, path: Path) -> dict:
         structured = rebuild_structured(db, snapshot, registry)
         facts = rebuild_facts(db, snapshot, registry)
         temporal = rebuild_temporal(db, snapshot, registry)
+        archive = archive_revision(db, snapshot, registry)
         db.executemany("INSERT OR REPLACE INTO metadata VALUES(?,?)", [
             ("structured_schema", "1"),
             ("facts_schema", "1"),
             ("temporal_schema", "1"),
+            ("bitemporal_schema", "1"),
             ("schema", SCHEMA_VERSION), ("commit", snapshot.sha),
             ("primary", registry.primary),
             ("canons", json.dumps(sorted(registry.branches))),
@@ -287,6 +291,7 @@ def build(snapshot: GitSnapshot, path: Path) -> dict:
                 **structured,
                 **facts,
                 **temporal,
+                **archive,
                 "shard_only": db.execute("SELECT count(*) FROM source WHERE coverage='shard_only'").fetchone()[0]}
     except Exception:
         db.rollback()
@@ -386,9 +391,37 @@ def main(argv=None):
     co.add_argument("--left",required=True)
     co.add_argument("--right",required=True)
     co.add_argument("--basis",choices=["story","chapter","transcript"],default="story")
+    rev=sub.add_parser("temporal-revisions")
+    ah=sub.add_parser("temporal-assertions")
+    fa=sub.add_parser("fact-at")
+    ca=sub.add_parser("compare-assertions")
+    for cmd in (rev,ah,fa,ca):
+        cmd.add_argument("--db",type=Path,required=True)
+    for cmd in (ah,fa,ca):
+        cmd.add_argument("--canon")
+        cmd.add_argument("--subject",required=cmd is fa)
+        cmd.add_argument("--predicate",required=cmd is fa)
+    for cmd in (ah,fa):
+        cmd.add_argument("--recorded-at")
+    fa.add_argument("--event",required=True)
+    ca.add_argument("--before",required=True)
+    ca.add_argument("--after",required=True)
     a = parser.parse_args(argv)
     if a.command == "build":
         result = build(GitSnapshot.from_ref(a.repo, a.ref), a.db)
+    elif a.command in ("temporal-revisions","temporal-assertions","fact-at","compare-assertions"):
+        db=connect(a.db,readonly=True)
+        try:
+            if a.command=="temporal-revisions":
+                result=revisions(db)
+            elif a.command=="temporal-assertions":
+                result=assertion_history(db,a.subject,a.predicate,a.canon,a.recorded_at)
+            elif a.command=="fact-at":
+                result=fact_at(db,a.subject,a.predicate,a.event,a.canon,a.recorded_at)
+            else:
+                result=compare_assertions(db,a.before,a.after,a.canon,a.subject,a.predicate)
+        finally:
+            db.close()
     elif a.command in ("temporal-nodes","chronology"):
         db=connect(a.db,readonly=True)
         try:

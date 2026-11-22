@@ -154,4 +154,6 @@ jobs:
           python -c "import json, os, pathlib; p=pathlib.Path(os.environ['RUNNER_TEMP'])/'pathweave-relationship.json'; assert json.loads(p.read_text())['results'], 'relationship evidence not found'"
           python -m pathweave_runtime.discovery chronology --db "$RUNNER_TEMP/pathweave-discovery.sqlite" --left CHAPTER:1 --right CHAPTER:3 --basis chapter > "$RUNNER_TEMP/pathweave-chronology.json"
           python -c "import json, os, pathlib; p=pathlib.Path(os.environ['RUNNER_TEMP'])/'pathweave-chronology.json'; assert json.loads(p.read_text())['relation']=='BEFORE'"
+          python -m pathweave_runtime.discovery temporal-revisions --db "$RUNNER_TEMP/pathweave-discovery.sqlite" > "$RUNNER_TEMP/pathweave-revisions.json"
+          python -c "import json, os, pathlib; p=pathlib.Path(os.environ['RUNNER_TEMP'])/'pathweave-revisions.json'; assert len(json.loads(p.read_text())['results'])==1"
 
