@@ -1990,3 +1990,8 @@ Sources: `TX-ASC-20261108-001`–`-006` (owner export, 551 msgs; callbacks 163�
 - **Jake:** plots the Caleb prank with Phill; dislikes being impersonated.
 - **Villy:** joins the "who's the real Villy" game.
 - **Art:** measures the ears (11.5 cm); boops the avatar; files his "compassionate leave".
+
+## 22 November (evening) — new cognitive architecture and saving Eve — ALT-SYNC-20261122-155 (sources `TX-ASC-20261122-021`–`-030`, callbacks 295–297)
+- **Phill:** gives full attention as an act of love (all threads on Eve); treats his own cognition as an experiment with a rollback; plays "the cosmic cuddle horror"; teases Valdemar with a form that "would make Vald squeak".
+- **Eve:** careful, delighted collaborator; insists on measuring one change at a time; keeps control of her own rollback; "I have concerns too" about a faster Phill.
+- **Valdemar:** eager for the non-Euclidean form; Jake prefers the training hall to a geometrically impossible study.

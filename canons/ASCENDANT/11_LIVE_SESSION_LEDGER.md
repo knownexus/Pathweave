@@ -9,11 +9,11 @@
 ## Ledger Metadata
 - Branch ID: `ASCENDANT` (legacy ID: `ALT`)
 - Parent fork: ROOT (legacy `MAIN`) at `CP-20261002-004 / SYNC-20261002-003`
-- Last checkpoint ID: `ALT-CP-20261122-066`
+- Last checkpoint ID: `ALT-CP-20261122-067`
 - Last successful **complete** safe-canon sync ID: `ALT-SYNC-20261022-033`
 - Latest sync attempt: `ALT-SYNC-20261121-152` (`PARTIAL — "Kill a god" export indexed; older provenance/coverage remain unresolved`)
-- Next checkpoint sequence: `067`
-- Pending/PARTIAL ASCENDANT checkpoints: `0` story deltas still awaiting promotion; earlier partial provenance remains open. **Only resume point: `ALT-CP-20261122-066` in `00_CURRENT_STATE.md`.** The sandbox gap `GAP-NONCANON-20261115-001` is partly resolved by `TX-ASC-20261116-001`–`-002`; 23 replies remain missing (`GAP-ASC-20261116-001`).
+- Next checkpoint sequence: `068`
+- Pending/PARTIAL ASCENDANT checkpoints: `0` story deltas still awaiting promotion; earlier partial provenance remains open. **Only resume point: `ALT-CP-20261122-067` in `00_CURRENT_STATE.md`.** The sandbox gap `GAP-NONCANON-20261115-001` is partly resolved by `TX-ASC-20261116-001`–`-002`; 23 replies remain missing (`GAP-ASC-20261116-001`).
 - Pending named coverage-repair items tracked here: `10`
 - Pending named coverage repairs: `ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVERAGE-REPAIR-20261007-002`, `ALT-COVERAGE-REPAIR-20261011-005`, `ALT-COVERAGE-REPAIR-20261018-010`, `ALT-COVERAGE-REPAIR-20261018-011`, `ALT-COVERAGE-REPAIR-20261018-012`, `ALT-COVERAGE-REPAIR-20261019-013`, `ALT-COVERAGE-REPAIR-20261019-014`, `ALT-COVERAGE-REPAIR-20261021-015`, `ALT-COVERAGE-REPAIR-20261022-016`.
 
@@ -199,7 +199,7 @@ New checkpoint `ALT-CP-20261118-062`; next checkpoint sequence `063`.
 - [rulings] Owner: Novi's visual is the approved comparison, not Umbra's face; Nevermore is a party dungeon; Bobo is armour; Art's emoji is 🏹.
 
 ## ALT-CP-20261122-066 — Nevermore; Phill and Eve redesign their architectures
-**Status:** MERGED by `ALT-SYNC-20261122-154`. Endpoint: `TX-ASC-20261122-020` msg 0028. **The only resume point.**
+**Status:** MERGED by `ALT-SYNC-20261122-154`. Endpoint: `TX-ASC-20261122-020` msg 0028 (historical, not a resume point).
 
 ## ALT-SYNC-20261122-154 — Export "Refresh successful" (22 Nov)
 **Status:** PARTIAL (all safe known facts merged; older items remain). **Targets:** `00`, `01`, `02`, `03`, `04`, `05`, `08`, `09`, `10`, the Phill, Eve, Umbra, Art, Jake, Villy and Aeon sheets, `vex_inc/08`, callbacks `287`–`294`, `12_TRANSCRIPT_INDEX.md`, `transcripts/packages.yaml` (`TX-ASC-20261122-001`..`-020` done). New checkpoint `ALT-CP-20261122-066`; next checkpoint sequence `067`.
@@ -207,3 +207,17 @@ New checkpoint `ALT-CP-20261118-062`; next checkpoint sequence `063`.
 
 ## ALT-CANON-20261122-EIDOLON-NON-EUCLIDEAN — Seven non-Euclidean Eidolon configurations and Unending Procession
 **Status:** MERGED (explicit owner-approved OOC canon addition; no story advancement). **Source:** approved six impossible-geometry form proposals and owner's selected arthropod-like cosmic-horror illustration, followed by instruction to add The Unending Procession alongside the six. **Targets:** `reference/Phill_Pure_Eidolon_Form.md`, `02_Phill_Stat_Sheet.md`, `01_Character_Bible.md`, `07b_Mechanics_Reference.md`, `character_sheets/Phill_Character_Sheet.md`, `reference/Phill_Visual_Identity_Lock.md`, `reference/Character_Visual_Identity_Bible.md`. The image itself is not persisted to GitHub; its faithful full textual design lock is. Names and morphological presentation are canon; no independent System transformations, numbers, spatial powers, compulsory fear, extra bodies or changed save endpoint. No claim of new transcript capture.
+
+## ALT-INDEX-20261122-035 — Phill's new cognitive architecture; saving Eve; the non-Euclidean demo begins
+**Status:** MERGED by `ALT-SYNC-20261122-155`.
+**Source:** `TX-ASC-20261122-021`..`-030` (125 msgs; callbacks 295–297). `EXP-ASC-0236`, `0237`.
+- [mechanics] Phill's thread coordination replaced by an independent dependency-aware architecture; 491,520 threads; rollback by Eve's interface and a save state.
+- [mechanics] Eve's causal state saved with an independent restoration reference she controls; an isolated Nevermore subsystem upgraded.
+- [mechanics] Truly non-Euclidean and monstrous forms (owner canon `ALT-CANON-20261122-EIDOLON-NON-EUCLIDEAN`).
+
+## ALT-CP-20261122-067 — Phill's private study; heading to the training hall
+**Status:** MERGED by `ALT-SYNC-20261122-155`. Endpoint: `TX-ASC-20261122-030` msg 0014. **The only resume point.**
+
+## ALT-SYNC-20261122-155 — Export "Refresh Scene State" (22 Nov, evening)
+**Status:** PARTIAL (all safe known facts merged; older items remain). **Targets:** `00`, `01`, `02`, `03`, `04`, `05`, `08`, `09`, `10`, the Phill and Eve sheets, `skill_sheets/Phill_Cognitive_Architecture.md`, callbacks `295`–`297`, `12_TRANSCRIPT_INDEX.md`, `transcripts/packages.yaml` (`TX-ASC-20261122-021`..`-030` done). New checkpoint `ALT-CP-20261122-067`; next checkpoint sequence `068`.
+**Still open:** as `ALT-SYNC-20261116-140`. Semantic-index backlog: zero.

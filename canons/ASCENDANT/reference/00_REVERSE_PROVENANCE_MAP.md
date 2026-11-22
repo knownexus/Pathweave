@@ -153,3 +153,6 @@ Chunk references are `<number> <date>` (see the note in `00_CALLBACK_KNOWLEDGE_B
 
 
 | The Eidolon forms revealed, the announcement plan, Eve and Nevermore, Elara Venn's party | `00`; `01`; `02`; `03`; `04`; `05`; `08`; `09`; `10`; `vex_inc/08`; the Phill, Eve, Umbra, Art, Jake, Villy and Aeon sheets | `287`–`294` `20261122` | `TX-ASC-20261122-001`–`-020` | Private; Elara's party saw only Phill's Eidolic Aspect. |
+
+
+| Phill's new cognitive architecture, saving Eve, the non-Euclidean demo begins | `00`; `01`; `02`; `03`; `04`; `05`; `08`; `09`; `10`; the Phill and Eve sheets; `skill_sheets/Phill_Cognitive_Architecture.md` | `295`–`297` `20261122` | `TX-ASC-20261122-021`–`-030` | The architecture work: Phill and Eve only. |

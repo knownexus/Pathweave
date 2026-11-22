@@ -700,3 +700,8 @@ Owner OOC rulings issued in play (the corrected version controls):
 - **Novi's residence** is not established (assistant, `-008` 0014); don't assume.
 - **No staff in the private training hall** (`-007` 0016).
 - **Cognition:** 491,520 threads is owner-stated on page.
+
+## Corrections and rulings — ALT-SYNC-20261122-155 (sources `TX-ASC-20261122-021`–`-030`, callbacks 295–297)
+- **The Lattice** had already been shown to everyone in the study (assistant, `TX-ASC-20261122-030` 0007).
+- **New-creation notification:** the owner asked for lore on "new creation" notifications (`-025` 0001); not resolved on page.
+- **The retired "17" joke** appeared (`-027` 0009).

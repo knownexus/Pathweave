@@ -682,3 +682,6 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 - **Eidolic Aspect** — his humanoid Eidolon form. (`-005` 0001)
 - **[Quietus Field Longsword]** — Legendary A-grade sword he forged in five seconds. (`-018` 0019)
 - **Derek** — Phill's mana-constructed chair. (`-016` 0008)
+
+## Additions — ALT-SYNC-20261122-155
+- **Continuity-preserving architecture** — Phill's approach: change the machinery, not the person; rollback by an independent overseer and a save state. (`TX-ASC-20261122-022`–`-023`)

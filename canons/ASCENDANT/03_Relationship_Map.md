@@ -1229,3 +1229,6 @@ Dina has not yet appeared on page; this section records canon relationships and 
 - **Phill ↔ Novi:** told about the announcement; she will stand beside her parents.
 - **Phill ↔ Elara Venn (and Corin Vale, Garran, Lysa Fenwick, a rogue):** a Nevermore party he rewarded; Vex Inc job offers; hires after their run.
 - **Phill ↔ Vex Inc recruits:** see `vex_inc/08`.
+
+## Currentization — ALT-SYNC-20261122-155 (sources `TX-ASC-20261122-021`–`-030`, callbacks 295–297)
+- **Phill ↔ Eve:** research partners and lovers; he saved her state and gave her sole control of the restoration; she holds the rollback for his new architecture.

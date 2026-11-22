@@ -2214,3 +2214,21 @@ Location: Phill's facility (training hall and a corridor he extended)
 Question: How far can Phill walk from Umbra before the dress he made from his own filaments loses cohesion?
 Result: He extends a corridor from the training hall and reaches about 2.5 km from it (about 3 km total) with no loss of cohesion. The sensation of extension grows but is not painful; Umbra reports no change. He stops there as a good test.
 Tags: #eidolon #filaments #range #umbra #phill
+
+## EXP-ASC-0236 — Phill's optimised cognitive architecture, tested by save-state rollback
+Start: TX-ASC-20261122-026 canons/ASCENDANT/transcripts/sessions/2026-11-22/TX-ASC-20261122-026/shard-001_messages-0001-0012.md msg 0008 — "I save my state and restore the old one"
+End:   TX-ASC-20261122-027 canons/ASCENDANT/transcripts/sessions/2026-11-22/TX-ASC-20261122-027/shard-001_messages-0001-0015.md msg 0002 — "I restore the new state"
+Kind: test · Status: completed · Who: Phill, Eve · Watching: Villy (aware of the invocation)
+Location: Nevermore (a private region of Eve's architecture)
+Question: Does a dependency-aware, predictively scheduled coordination architecture improve Phill's cognition without altering who he is?
+Result: With an independent overseer thread and a rollback interface Eve controls, the new architecture takes over thread coordination (not thoughts or memories). Thinking becomes quieter; the background coordination buzz vanishes; all 491,520 threads are accounted for. Rolling back restores the old coordination and its noise; restoring the new state removes it again. Benchmarks: little change for independent work, dramatic gains for dependency-heavy work.
+Tags: #cognition #threads #save-state #eve #architecture #phill
+
+## EXP-ASC-0237 — Saving Eve's causal state with an independent restoration reference
+Start: TX-ASC-20261122-028 canons/ASCENDANT/transcripts/sessions/2026-11-22/TX-ASC-20261122-028/shard-001_messages-0001-0008.md msg 0008 — "I take a save state of her causal state"
+End:   TX-ASC-20261122-029 canons/ASCENDANT/transcripts/sessions/2026-11-22/TX-ASC-20261122-029/shard-001_messages-0001-0016.md msg 0003 — "The saved state is inert"
+Kind: test · Status: completed · Who: Phill, Eve · Watching: none
+Location: Nevermore (a private region of Eve's architecture)
+Question: Can Phill save Eve's state, separate her computational architecture into a reference and give her the controls?
+Result: Phill saves her causal state and isolates her computational architecture as an inert, separately addressable reference with a direct interface only she controls (no approval from him; no route to run independently). Eve tests it on a nonessential controller: the configuration returns, later journal entries remain history. Her upgraded architecture is then rolled into an isolated, nonessential part of Nevermore.
+Tags: #save-state #eve #nevermore #architecture #phill

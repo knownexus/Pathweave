@@ -1196,3 +1196,10 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 - **Elara Venn's party:** Vex Inc follow-up after their Nevermore run; the Pavilion in their hands.
 - **Eve–Phill architecture work:** the dependency-graph bottleneck; testing at 1,048,576 clusters.
 - Carried: Dina's arrangement, the Botanist Bet prize, Umbra's private talk, Mira's conversation, reputation fallout.
+
+## Open and closed matters — ALT-SYNC-20261122-155 (sources `TX-ASC-20261122-021`–`-030`, callbacks 295–297)
+**Open:**
+- **The non-Euclidean demonstration** in the training hall (a form for Valdemar, a form dragons flinch at).
+- **Wider rollout in Nevermore** of Eve's upgraded architecture and native parallel cognition; Phill's possible new-creation notification (the owner asked).
+- **Phill's expanded thinking** ("more chances to be a menace"): untested in combat.
+- Carried: the announcement tomorrow, the Caleb prank, Novi's tour, Aeon and the 300:1 dilation.
