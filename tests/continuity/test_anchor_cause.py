@@ -30,7 +30,12 @@ class AnchorCauseTests(unittest.TestCase):
                         ("E",endpoint,raw,package,number,"locator_not_indexed"))
 
     def report(self):
-        return anchor_cause_report(self.db,SHA)
+        try:
+            return anchor_cause_report(self.db,SHA)
+        finally:
+            # Test fixtures intentionally mutate between independent calls;
+            # production opens a separate readonly connection.
+            self.db.execute("PRAGMA query_only=OFF")
 
     def test_missing_package_and_path(self):
         self.add()
