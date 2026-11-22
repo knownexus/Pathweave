@@ -14,6 +14,7 @@ from urllib.parse import urlencode
 from .canon import GitSnapshot
 from .discovery import build, connect
 from .retrieval_eval import evaluate as evaluate_retrieval
+from .coverage_audit import coverage_report
 from .discovery_api import query_index
 from .environment import IsolationError
 from .isolated_host import IsolatedHost
@@ -100,6 +101,13 @@ class SnapshotStaging:
         with connect(self._db, readonly=True) as db:
             db.execute("BEGIN")
             return evaluate_retrieval(db, _snapshot(self._repo, self.canon_sha), k=k)
+
+    def coverage(self):
+        """Read-only indexed coverage diagnostics; no character assertions."""
+        self._ensure_open()
+        with connect(self._db, readonly=True) as db:
+            db.execute("BEGIN")
+            return coverage_report(db, self.canon_sha)
 
     def close(self):
         self._sessions.clear()

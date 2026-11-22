@@ -18,6 +18,7 @@ def main(argv=None):
     parser.add_argument("--canon-sha", required=True)
     commands = parser.add_subparsers(dest="command", required=True)
     commands.add_parser("doctor")
+    commands.add_parser("coverage")
     search = commands.add_parser("search")
     search.add_argument("query")
     search.add_argument("--include-results", action="store_true",
@@ -52,6 +53,8 @@ def main(argv=None):
                 out["limit"] = 20
                 if args.include_results:
                     out["results"] = hits
+            elif args.command == "coverage":
+                out["coverage"] = svc.coverage()
             elif args.command == "benchmark":
                 result = svc.retrieval_benchmark(args.k)
                 out["benchmark"] = {key: result[key] for key in
