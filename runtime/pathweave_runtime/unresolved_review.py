@@ -6,7 +6,8 @@ diagnostic references, not evidence of a new narrative claim.
 from .coverage_audit import coverage_report
 
 
-def unresolved_review(db, expected_commit, *, canon="ASCENDANT", include_items=False, limit=20,\n                      participant_reason=None, anchor_reason=None, offset=0):
+def unresolved_review(db, expected_commit, *, canon="ASCENDANT", include_items=False, limit=20,
+                      participant_reason=None, anchor_reason=None, offset=0):
     if canon not in ("ASCENDANT", "ROOT"):
         raise ValueError("unsupported review canon")
     if type(include_items) is not bool or type(limit) is not int or not 1 <= limit <= 100:
@@ -43,19 +44,31 @@ def unresolved_review(db, expected_commit, *, canon="ASCENDANT", include_items=F
            "anchor_total":counts["unresolved_event_anchors"],
            "participant_reasons":participants,"anchor_reasons":anchors,
            "interpretation":"Unresolved routing, not proven source errors or missing canon."}
+    for selected, grouped in ((participant_reason, participants), (anchor_reason, anchors)):
+        if selected is not None and selected not in {r["reason"] for r in grouped}:
+            raise ValueError("review reason absent from pinned index")
     if include_items:
-        out["participant_items"] = [dict(r) for r in db.execute("""
+        out["item_selection"] = {
+            "participant_reason": participant_reason,
+            "anchor_reason": anchor_reason,
+            "offset": offset,
+            "limit": limit,
+        }
+        out["participant_items"] = [dict(row) for row in db.execute("""
             SELECT e.event_id,e.index_path,e.index_line_start,
                    w.ordinal,w.resolution AS reason
             FROM discovery_event_who w
             JOIN discovery_event e ON e.event_id=w.event_id
             WHERE e.canon_scope=? AND w.entity_id IS NULL
-            ORDER BY e.event_id,w.ordinal LIMIT ?""",(scope,limit))]
-        out["anchor_items"] = [dict(r) for r in db.execute("""
+              AND (? IS NULL OR w.resolution=?)
+            ORDER BY e.event_id,w.ordinal LIMIT ? OFFSET ?""",
+            (scope,participant_reason,participant_reason,limit,offset))]
+        out["anchor_items"] = [dict(row) for row in db.execute("""
             SELECT node_id AS event_id,endpoint,resolution AS reason,
                    source_path,line_start,source_blob
             FROM temporal_anchor
             WHERE canon=? AND resolution!=?
-            ORDER BY node_id,endpoint LIMIT ?""",
-            (canon,"indexed_message_locator",limit))]
+              AND (? IS NULL OR resolution=?)
+            ORDER BY node_id,endpoint LIMIT ? OFFSET ?""",
+            (canon,"indexed_message_locator",anchor_reason,anchor_reason,limit,offset))]
     return out
