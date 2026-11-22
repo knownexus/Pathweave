@@ -270,3 +270,50 @@ require building that exact ref; no implicit backfill. Population of actual
 reviewed milestone/interval/disclosure/event-pair records remains a distinct
 stage. Legacy metadata and matching source sections do not establish an
 exhaustive fork boundary mapping.
+
+
+## Review pipeline (Phase 5d)
+
+A separate annotation_review CLI performs bounded lexical triage on a
+private, successfully built index. It does not claim automatic semantic
+extraction, and does not invent participants, event order or states.
+Use the same full SHA for the index and the review job. Scan pages are
+bounded by records examined, at most one match per category per record;
+next_offset advances to the next page. Duplicate quote groups and line
+overlaps with existing annotations are hints, not proof of duplication.
+Exact eligible canon sources only; reference mirrors, raw ledgers and
+non-exact exports are excluded.
+
+    PYTHONPATH=runtime python -m pathweave_runtime.annotation_review scan --db .git/pathweave-discovery.sqlite --ref <full-sha> --canon ASCENDANT --limit 500 --out /private/queue.json
+    PYTHONPATH=runtime python -m pathweave_runtime.annotation_review review-template --queue /private/queue.json --out /private/review.json
+
+Inspect the candidate evidence and surrounding original sources. Edit
+the review JSON explicitly: each decision is pending, rejected or approved.
+Rejected/approved decisions require a reviewer label and rationale.
+Approved decisions require annotations, each with kind (node, edge,
+assertion, transition) and record (the corresponding existing schema).
+Do not include invented facts. For example, a reviewed node annotation
+record contains node_id and title; canon/source_path/evidence are bound
+to the candidate automatically. Multiple annotations can use one quote
+only where that quote actually supports each interpretation. The
+reviewer is responsible for semantic accuracy, retcons and authority.
+
+    PYTHONPATH=runtime python -m pathweave_runtime.annotation_review stage --db .git/pathweave-discovery.sqlite --repo . --ref <full-sha> --queue /private/queue.json --review /private/review.json --out /private/new-staging-directory
+
+The stage command checks the queue digest, index and source revision,
+blob, exact quote and byte/line locator. It rejects existing IDs and
+semantic duplicates (explicit correction workflows remain separate).
+It merges the approved additions with existing annotation collections
+and invokes the existing structural validators on an isolated copy of
+the index. A cycle, bad interval, invalid person, invalid reference, or
+definite conflicting point query blocks the batch. Unresolved point
+queries in affected groups are reported as warnings, not resolved by
+guesswork. Conflict checks examine active event nodes, not all possible
+unrecorded times. A staged directory contains only changed annotation
+files and a receipt with hashes, reviewer attestations and warnings.
+Receipt is not authenticated reviewer identity or semantic proof.
+No generated index, archive or annotation is committed automatically.
+Review the staged diff, reconcile against live main and explicitly copy
+the files to the development checkout before committing and running the
+normal index build. Re-scan at a new source revision rather than silently
+rebasing approvals. Keep all review packets and output private.

@@ -210,3 +210,7 @@ jobs:
               assert len(knowledge_history(db,canon="ASCENDANT")["results"])==21
               assert not knowledge_history(db,canon="ROOT")["results"]
           PY
+          python -m pathweave_runtime.annotation_review scan --db "$RUNNER_TEMP/pathweave-discovery.sqlite" --ref "$(git rev-parse HEAD)" --limit 500 --out "$RUNNER_TEMP/pathweave-review-queue.json"
+          python -m pathweave_runtime.annotation_review review-template --queue "$RUNNER_TEMP/pathweave-review-queue.json" --out "$RUNNER_TEMP/pathweave-review-template.json"
+          python -c "import json,os,pathlib; p=pathlib.Path(os.environ['RUNNER_TEMP']); q=json.loads((p/'pathweave-review-queue.json').read_text()); r=json.loads((p/'pathweave-review-template.json').read_text()); assert q['candidates'] and q['queue_digest']==r['queue_digest'] and all(d['decision']=='pending' for d in r['decisions'])"
+

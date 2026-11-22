@@ -15,6 +15,7 @@ from pathweave_runtime.temporal_discovery import temporal_nodes, chronology
 from pathweave_runtime.bitemporal_discovery import revisions, fact_at, compare_assertions
 from pathweave_runtime.knowledge_history import knowledge_history, knowledge_at
 from pathweave_runtime.branch_history import branch_history, branch_matches, compare_branches
+from pathweave_runtime.annotation_review import scan, make_review, stage, write_stage, digest
 
 
 class DiscoveryTests(unittest.TestCase):
@@ -420,6 +421,64 @@ class DiscoveryTests(unittest.TestCase):
             {"left":side,"right":dict(side,canon="ROOT",node_id="FIGHT-ROOT-0001")}]}))
         with self.assertRaisesRegex(ValueError,"canon-local"):
             build(self.commit(),self.db)
+
+    def review_fixture(self):
+        path="canons/ASCENDANT/04_Timeline.md"
+        self.write(path,"# Timeline\n\nPhill reached level 350; evolution complete.\n")
+        self.write("canons/ASCENDANT/character_sheets/00_Character_Sheets_INDEX.md",
+                   "[Phill](current/Phill_Character_Sheet.md)\n")
+        snap=self.commit()
+        build(snap,self.db)
+        return snap,path
+
+    def test_annotation_review_stage_isolated(self):
+        snap,path=self.review_fixture()
+        with connect(self.db,readonly=True) as db:
+            queue=scan(db,snap.sha,limit=2000)
+            c=next(x for x in queue["candidates"] if x["source_path"]==path)
+            self.assertEqual(c["evidence"],"Phill reached level 350; evolution complete.")
+            self.assertEqual(queue,scan(db,snap.sha,limit=2000))
+            review=make_review(queue)
+            decision=next(d for d in review["decisions"] if d["candidate_id"]==c["candidate_id"])
+            decision.update(decision="approved",reviewer="fixture reviewer",rationale="Exact fixture evidence checked",
+                            annotations=[{"kind":"node","record":{"node_id":"EVT-REVIEW-TEST","title":"Evolution complete"}},
+                            {"kind":"assertion","record":{"assertion_id":"TEST-LEVEL","subject":"PHILL","predicate":"level","value":350,"valid_from":"EVT-REVIEW-TEST","valid_until":None,"end_kind":"open"}}])
+            packet=stage(db,snap,queue,review)
+            self.assertEqual(len(packet["files"]),2)
+            self.assertEqual(packet["validation"],"structural_and_point_conflict_checks_passed")
+            self.assertEqual(db.execute("SELECT count(*) FROM temporal_assertion").fetchone()[0],0)
+            self.assertFalse((self.repo/"runtime/discovery/temporal_order.json").exists())
+        output=self.root/"staged"
+        write_stage(output,packet)
+        self.assertTrue((output/"review_receipt.json").exists())
+        self.assertTrue((output/"runtime/discovery/temporal_order.json").exists())
+        with self.assertRaises(FileExistsError):
+            write_stage(output,packet)
+
+    def test_annotation_review_rejects_stale_tampered_and_conflicting(self):
+        snap,path=self.review_fixture()
+        with connect(self.db,readonly=True) as db:
+            queue=scan(db,snap.sha,limit=2000)
+            with self.assertRaisesRegex(ValueError,"commit"):
+                scan(db,"0"*40)
+            review=make_review(queue)
+            candidate=next(c for c in queue["candidates"] if c["source_path"]==path)
+            d=next(d for d in review["decisions"] if d["candidate_id"]==candidate["candidate_id"])
+            with self.assertRaisesRegex(ValueError,"no approved"):
+                stage(db,snap,queue,review)
+            d.update(decision="approved",reviewer="r",rationale="fixture",
+                     annotations=[{"kind":"node","record":{"node_id":"EVT-C","title":"Test"}},
+                                  {"kind":"assertion","record":{"assertion_id":"X","subject":"PHILL","predicate":"level","value":350,"valid_from":"EVT-C","valid_until":None,"end_kind":"open"}},
+                                  {"kind":"assertion","record":{"assertion_id":"Y","subject":"PHILL","predicate":"level","value":351,"valid_from":"EVT-C","valid_until":None,"end_kind":"open"}}])
+            with self.assertRaisesRegex(ValueError,"conflict"):
+                stage(db,snap,queue,review)
+            d["annotations"][-1]["record"]["value"]=350
+            with self.assertRaisesRegex(ValueError,"duplicate semantic"):
+                stage(db,snap,queue,review)
+            d["annotations"].pop()
+            candidate["evidence"]="altered"
+            with self.assertRaisesRegex(ValueError,"digest"):
+                stage(db,snap,queue,review)
 
 
 if __name__ == "__main__":

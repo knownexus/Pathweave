@@ -45,3 +45,9 @@ Example query:
     --fact phill-actual-a-race --event EVT-PHILL-ELVEN-RETURN
 Expected BELIEVED Elf (A), whereas fact-at --subject PHILL --predicate race
 at the same event returns Eidolon (A).
+
+CI provenance correction: the first-proposal package is a registered immutable
+live_capture_chunk, but the current temporal importer accepts only transcript
+classification exact. Anchor the proposal and the couple's own knowledge to
+the authoritative Relationship Map's accepted-proposal quotation instead.
+The original package is a review route, not an imported exact anchor.

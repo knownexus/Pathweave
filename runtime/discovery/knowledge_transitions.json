@@ -10,8 +10,8 @@
       "event_id": "EVT-PHILL-ENGAGEMENT",
       "mode": "observation",
       "state": "KNOWN",
-      "source_path": "canons/ASCENDANT/transcripts/sessions/2026-11-09/TX-ASC-20261109-009/shard-001_messages-0001-0019.md",
-      "evidence": "Vi: \"Yes, Phill. I will be your wife.\""
+      "source_path": "canons/ASCENDANT/03_Relationship_Map.md",
+      "evidence": "She said **\"Yes, Phill. I will be your wife\"** and kissed him"
     },
     {
       "canon": "ASCENDANT",
@@ -22,8 +22,8 @@
       "event_id": "EVT-PHILL-ENGAGEMENT",
       "mode": "observation",
       "state": "KNOWN",
-      "source_path": "canons/ASCENDANT/transcripts/sessions/2026-11-09/TX-ASC-20261109-009/shard-001_messages-0001-0019.md",
-      "evidence": "Vi: \"Yes, Phill. I will be your wife.\""
+      "source_path": "canons/ASCENDANT/03_Relationship_Map.md",
+      "evidence": "She said **\"Yes, Phill. I will be your wife\"** and kissed him"
     },
     {
       "canon": "ASCENDANT",
