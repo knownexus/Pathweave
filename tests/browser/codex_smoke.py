@@ -12,6 +12,7 @@ import threading
 
 from playwright.sync_api import sync_playwright, expect
 from pathweave_runtime.discovery_api import make_server
+from pathweave_runtime.hybrid_discovery import QueryProvider
 
 DB=Path(os.environ["RUNNER_TEMP"])/"pathweave-discovery.sqlite"
 SHA=subprocess.check_output(["git","rev-parse","HEAD"],text=True).strip()
@@ -19,7 +20,7 @@ TOKEN="browser-fixture-token-not-a-production-secret"
 
 
 def main():
-    with make_server(DB,SHA,TOKEN,0) as server:
+    with make_server(DB,SHA,TOKEN,0,QueryProvider("ci-fixture-only",lambda _: [1,0,0])) as server:
         thread=threading.Thread(target=server.serve_forever,daemon=True)
         thread.start()
         base=f"http://127.0.0.1:{server.server_address[1]}"
@@ -49,6 +50,14 @@ def main():
                 page.get_by_role("button",name="Inspect source").first.click()
                 expect(page.locator("#inspector .source-text")).to_be_visible()
                 expect(page.locator("#inspector")).to_contain_text("Blob")
+                page.get_by_role("button",name="Semantic & hybrid search").click()
+                page.locator('[name="q"]').fill("Shadownet")
+                page.locator('[name="allow_partial"]').check()
+                page.locator("#submit").click()
+                expect(page.locator("#results")).to_contain_text("PARTIAL vector coverage")
+                expect(page.locator("#results")).to_contain_text("weighted_reciprocal_rank_fusion")
+                page.get_by_role("button",name="Inspect source").first.click()
+                expect(page.locator("#inspector .source-text")).to_be_visible()
                 page.get_by_role("button",name="Characters & identities").click()
                 page.locator('[name="name"]').fill("PHILL")
                 page.locator("#submit").click()

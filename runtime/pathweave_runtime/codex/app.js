@@ -18,6 +18,7 @@ const predicate=()=>field("predicate","Predicate",{placeholder:"race"});
 const event=()=>field("event","Story event ID",{placeholder:"EVT-…",required:true});
 const views=[
  {key:"search",title:"Search",description:"Literal full-text search across indexed evidence.",fields:[field("q","Search terms",{required:true,placeholder:"Name, skill, event…"}),select("kind","Source type",["","canon","reference","chapter","event_index","message","transcript_shard"]),select("role","Message role",["","user","assistant"]),field("package","Transcript package"),field("phrase","Exact phrase",{type:"checkbox"}),field("include_shared","Include shared sources",{type:"checkbox"}),limit()]},
+ {key:"ranked-search",title:"Semantic & hybrid search",description:"Optional configured embedding provider. Combines relevance ranks, not raw scores. Query text is sent only to the host-selected provider.",fields:[field("q","Search query",{required:true}),select("mode","Ranking mode",["hybrid","semantic"]),select("lexical_weight","Lexical weight (hybrid only)",["0.5","0.2","0.3","0.4","0.6","0.7","0.8"]),select("kind","Source type",["","canon","reference","chapter","event_index","message","transcript_shard"]),select("role","Message role",["","user","assistant"]),field("package","Transcript package"),field("include_shared","Include shared sources",{type:"checkbox"}),field("allow_partial","Allow incomplete embedding coverage",{type:"checkbox"}),limit()]},
  {key:"entities",title:"Characters & identities",description:"Browse canon-local entities and their scoped aliases. Identity is not a complete profile.",fields:[field("name","Exact name or alias"),field("scope","Alias scope"),limit()]},
  {key:"profile",title:"Character profile",description:"Indexed current sheet and stat-sheet routes, plus evidence coverage. Not a merged biography.",fields:[{...entity(),required:true},field("scope","Alias scope"),field("limit","Sections per document",{type:"number",value:"50",min:1,max:100})]},
  {key:"events",title:"Events",description:"Indexed fights and experiments; participant labels are not proof of knowledge.",fields:[select("family","Family",["","fight","experiment"]),entity(),field("participant","Participant label"),field("tag","Tag"),field("event_id","Event ID"),field("status","Status"),limit()]},
@@ -76,7 +77,7 @@ function openView(key,prefill={}){
   active=view;
   invalidate();
   el("view-title").textContent=active.title;
-  el("view-description").textContent=active.description+(active.noCanon?" Uses explicit/global canon scope.":"");
+  el("view-description").textContent=active.description+(active.noCanon?" Uses explicit/global canon scope.":"")+(key==="ranked-search"&&health?.semantic?.available?" Configured space: "+health.semantic.model+".":"");
   const nav=el("navigation");
   for(const b of nav.children)b.setAttribute("aria-current",b.dataset.key===key?"page":"false");
   const fields=el("fields");clear(fields);
@@ -128,7 +129,11 @@ function renderRow(item,view,params){
   if(item.aliases?.length)r.append(node("p","Aliases: "+item.aliases.map(a=>a.label+(a.scope?" ("+a.scope+")":"")).join(", ")));
   if(item.valid_from!==undefined)r.append(node("p","From "+(item.valid_from||"unknown")+" · Until "+(item.valid_until||item.end_kind),"meta"));
   const actions=node("div",undefined,"actions");
-  if(view==="search")action(actions,"Inspect source",()=>inspect(item,params));
+  if(view==="search"||view==="ranked-search")action(actions,"Inspect source",()=>inspect(item,params));
+  if(view==="ranked-search"&&item.matched_channels){
+    r.append(node("p","Matched channels: "+item.matched_channels.join(" + "),"meta"));
+    if(item.channel_ranks)r.append(node("p",Object.entries(item.channel_ranks).map(([key,value])=>key+" rank "+value).join(" · "),"meta"));
+  }
   if(view==="entities"){
     action(actions,"Open profile",()=>{openView("profile",{entity_id:item.entity_id,scope:params.scope});run(collect());});
     action(actions,"Relationships",()=>openView("relationships",{entity_id:item.entity_id}));
@@ -216,6 +221,10 @@ function render(data,view,params){
   const results=el("results");clear(results);
   if(data.interpretation)results.append(node("p",data.interpretation,"notice"));
   if(data.ordering)results.append(node("p",data.ordering,"notice"));
+  if(view==="ranked-search"){
+    results.append(node("p","Embedding model: "+data.model+" · "+data.ranking,"meta"));
+    if(data.coverage)results.append(node("p",(data.coverage.complete?"Complete":"PARTIAL")+" vector coverage: "+data.coverage.embedded+" / "+data.coverage.chunks+" chunks",data.coverage.complete?"notice":"message"));
+  }
   if(data.commit)results.append(node("p","Result revision: "+data.commit,"meta"));
   if(view==="profile"){renderProfile(data,params);return;}
   const rows=data.results||data.changes||data.lineage;
@@ -285,6 +294,9 @@ el("login-form").addEventListener("submit",async e=>{
   try{
     const info=await request("health");
     health=info;el("connection").textContent="Pinned index";
+    const ranked=el("navigation").querySelector('[data-key="ranked-search"]');
+    ranked.disabled=!info.semantic?.available;
+    ranked.title=info.semantic?.available?"Configured semantic search":(info.semantic?.reason||"Semantic search unavailable");
     el("revision").textContent=info.commit;clear(el("canon"));
     for(const c of info.canons){const o=node("option",c);o.value=c;el("canon").append(o);}
     el("canon").value=info.primary;el("unlock").hidden=true;el("workspace").hidden=false;openView("search");

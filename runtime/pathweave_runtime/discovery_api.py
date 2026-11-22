@@ -20,6 +20,7 @@ from urllib.parse import parse_qs
 from .discovery import connect, search_db
 from .structured_discovery import entities, events
 from .profile_discovery import profile
+from .hybrid_discovery import QueryProvider, capabilities, ranked_search
 from .fact_discovery import relationships, knowledge
 from .temporal_discovery import temporal_nodes, chronology
 from .bitemporal_discovery import revisions, assertion_history, fact_at, compare_assertions
@@ -92,6 +93,17 @@ def _limit(value):
 
 def _offset(value):
     return _int(value,0,MAX_OFFSET)
+
+
+def _weight(value):
+    if not re.fullmatch(r"0\.[1-9][0-9]{0,2}",value) or not 0.1<=float(value)<=0.9:
+        raise _bad()
+    return float(value)
+
+
+def _ranked(db,**kwargs):
+    # query_index supplies server-owned provider and revision.
+    raise RuntimeError("ranked search must use the bound query dispatcher")
 
 
 def _query(value):
@@ -167,6 +179,12 @@ ROUTES={
         "kind":opt(_choice("canon","reference","chapter","event_index","message","transcript_shard")),
         "role":opt(_choice("user","assistant")),"package":opt(),
         "include_shared":opt(_bool,False),"phrase":opt(_bool,False)}),
+    "/v1/ranked-search":(_ranked,{**C,**L,"q":req(_query,"query"),
+        "mode":opt(_choice("hybrid","semantic"),"hybrid"),
+        "kind":opt(_choice("canon","reference","chapter","event_index","message","transcript_shard")),
+        "role":opt(_choice("user","assistant")),"package":opt(),
+        "include_shared":opt(_bool,False),"allow_partial":opt(_bool,False),
+        "lexical_weight":opt(_weight,0.5)}),
     "/v1/record":(_record,{**C,"path":req(),"locator":req(),"include_shared":opt(_bool,False)}),
     "/v1/entities":(entities,{**C,**L,"name":opt(),"scope":opt()}),
     "/v1/profile":(profile,{**C,**L,"entity_id":req(),"scope":opt()}),
@@ -217,7 +235,7 @@ def _params(target):
     return fn,kwargs
 
 
-def query_index(db_path,target,expected_commit):
+def query_index(db_path,target,expected_commit,provider=None):
     """One read-only snapshot per request, including the current revision guard."""
     fn,kwargs=_params(target)
     _sha(expected_commit)
@@ -233,7 +251,17 @@ def query_index(db_path,target,expected_commit):
         if metadata.get("commit")!=expected_commit:
             raise APIError(409,"revision_mismatch","Served index revision changed; restart with an explicitly selected commit.")
         try:
-            data=fn(db,**kwargs)
+            if fn is _ranked:
+                if not capabilities(db,expected_commit,provider)["available"]:
+                    raise APIError(503,"semantic_unavailable","Semantic search is not configured or its vector index is stale.")
+                try:
+                    data=ranked_search(db,expected_commit,provider,**kwargs)
+                except (ValueError,KeyError):
+                    raise APIError(400,"ranked_query_unavailable","Invalid search scope, insufficient vector coverage, or incompatible query embedding.") from None
+            else:
+                data=fn(db,**kwargs)
+                if fn is _health:
+                    data["semantic"]=capabilities(db,expected_commit,provider)
         except APIError:
             raise
         except (ValueError,KeyError):
@@ -324,7 +352,7 @@ class DiscoveryHandler(BaseHTTPRequestHandler):
                 self._codex()
                 return
             self._guard()
-            self._send(200,query_index(self.server.db_path,self.path,self.server.expected_commit))
+            self._send(200,query_index(self.server.db_path,self.path,self.server.expected_commit,self.server.query_provider))
         except APIError as exc:
             self._error(exc)
         except (OSError,ConnectionError):
@@ -349,16 +377,19 @@ class DiscoveryServer(HTTPServer):
         return sock,address
 
 
-def make_server(db_path,expected_commit,token,port=8765):
+def make_server(db_path,expected_commit,token,port=8765,query_provider=None):
     if not isinstance(token,str) or not re.fullmatch(r"[!-~]{32,256}",token):
         raise ValueError("configure a 32–256 character ASCII bearer token")
     if not isinstance(port,int) or not 0<=port<=65535:
         raise ValueError("invalid port")
-    query_index(db_path,"/v1/health",expected_commit)
+    if query_provider is not None and not isinstance(query_provider,QueryProvider):
+        raise ValueError("invalid query provider configuration")
+    query_index(db_path,"/v1/health",expected_commit,query_provider)
     server=DiscoveryServer(("127.0.0.1",port),DiscoveryHandler)
     server.db_path=Path(db_path).resolve()
     server.expected_commit=expected_commit
     server.token=token
+    server.query_provider=query_provider
     return server
 
 

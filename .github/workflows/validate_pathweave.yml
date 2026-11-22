@@ -288,6 +288,12 @@ jobs:
               result=semantic_search(conn,sha,"ci-fixture-only",[1,0,0],allow_partial=True)
               assert result["results"] and not result["coverage"]["complete"]
               assert all(r["canon"]=="ASCENDANT" for r in result["results"])
+          from pathweave_runtime.hybrid_discovery import QueryProvider
+          provider=QueryProvider("ci-fixture-only",lambda _: [1,0,0])
+          ranked=query_index(db,"/v1/ranked-search?q=Shadownet&allow_partial=true&limit=5",sha,provider)["data"]
+          assert ranked["results"] and not ranked["coverage"]["complete"]
+          assert ranked["ranking"]=="weighted_reciprocal_rank_fusion"
+          assert all(r["canon"]=="ASCENDANT" for r in ranked["results"])
           PY
       - name: Install browser smoke-test dependency
         if: matrix.python-version == '3.12'

@@ -736,6 +736,59 @@ class DiscoveryTests(unittest.TestCase):
         with connect(self.db,readonly=True) as db:
             self.assertEqual(status(db,snap.sha,"fixture-v1")["embedded"],0)
 
+    def test_hybrid_fusion_and_explicit_provider(self):
+        from pathweave_runtime.hybrid_discovery import QueryProvider, fuse
+        from pathweave_runtime.vector_discovery import initialize, prepare, embed_batch, import_batch
+        snap=GitSnapshot.from_ref(self.repo)
+        build(snap,self.db)
+        initialize(self.db,snap.sha)
+        for _ in range(100):
+            with connect(self.db,readonly=True) as db:
+                p=prepare(db,snap.sha,"fixture-fusion",3,limit=32)
+            if not p["items"]:
+                break
+            import_batch(self.db,p,embed_batch(p,lambda texts:[[1,0,0] if "Shadownet" in t else [0,1,0] for t in texts]))
+        else:
+            self.fail("embedding fixture did not finish")
+        called=[]
+        def embed(text):
+            called.append(text)
+            return [1,0,0]
+        provider=QueryProvider("fixture-fusion",embed)
+        url="/v1/ranked-search?q=Shadownet&limit=5"
+        with self.assertRaises(APIError) as e:
+            query_index(self.db,url,snap.sha)
+        self.assertEqual(e.exception.status,503)
+        self.assertFalse(query_index(self.db,"/v1/health",snap.sha)["data"]["semantic"]["available"])
+        self.assertTrue(query_index(self.db,"/v1/health",snap.sha,provider)["data"]["semantic"]["available"])
+        result=query_index(self.db,url,snap.sha,provider)["data"]
+        self.assertEqual(called,["Shadownet"])
+        self.assertTrue(result["coverage"]["complete"])
+        self.assertEqual(result["ranking"],"weighted_reciprocal_rank_fusion")
+        hit=result["results"][0]
+        self.assertEqual(hit["matched_channels"],["lexical","semantic"])
+        self.assertEqual(hit["canon"],"ASCENDANT")
+        self.assertIn("Shadownet",hit["excerpt"])
+        self.assertAlmostEqual(hit["score"],sum(0.5/(60+r) for r in hit["channel_ranks"].values()))
+        result=query_index(self.db,url+"&mode=semantic",snap.sha,provider)["data"]
+        self.assertEqual(result["mode"],"semantic")
+        self.assertEqual(result["results"][0]["score"],1)
+        with self.assertRaises(APIError):
+            query_index(self.db,url+"&canon=ROOT",snap.sha,provider)
+        self.assertEqual(len(called),2)
+        with self.assertRaises(APIError):
+            query_index(self.db,url+"&model=untrusted",snap.sha,provider)
+        rows=[{"path":"a","locator":"x","canon":"ASCENDANT","blob":"b","byte_start":0,"score":-10,"excerpt":"lex"},
+              {"path":"b","locator":"x","canon":"ASCENDANT","blob":"c","byte_start":0,"score":-5,"excerpt":"second"}]
+        sem=[{**rows[1],"score":1,"excerpt":"sem"}]
+        fused=fuse(rows,sem,limit=2)
+        self.assertEqual(fused[0]["path"],"b")
+        self.assertEqual(fused[0]["channel_excerpts"],{"lexical":"second","semantic":"sem"})
+        with self.assertRaisesRegex(ValueError,"provenance"):
+            fuse(rows,[{**sem[0],"blob":"different"}])
+        with self.assertRaisesRegex(ValueError,"duplicate"):
+            fuse(rows+rows,sem)
+
 
 if __name__ == "__main__":
     unittest.main()

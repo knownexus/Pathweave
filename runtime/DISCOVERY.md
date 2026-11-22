@@ -653,3 +653,47 @@ ranking come next; actual model evaluation remains separate.
 
 Browser CI runner is pinned to ubuntu-24.04 for the existing Playwright
 version, because ubuntu-latest advanced to an unsupported 26.04 image.
+
+
+## Hybrid retrieval and Codex integration (Phase 8b)
+
+hybrid_discovery combines bounded BM25 and exact vector result lists
+using weighted reciprocal rank fusion: sum(weight/(60+rank)) over
+channels in which a record appears (ranks begin at 1). Default weights
+are equal. Lexical weight 0.1–0.9; semantic weight is its complement.
+Retrieve max(limit,3*limit), capped at 100, candidates per channel,
+deduplicate by exact path/locator, require matching source blob and canon,
+and break score ties by path and source offset. Preserve both original
+scores, ranks and excerpts alongside the fused result. Scores are
+ranking signals, not confidence, provenance authority or factual support.
+No exact phrase mode in hybrid search; use lexical search for it.
+
+Optional GET /v1/ranked-search accepts q, canon, mode=hybrid|semantic,
+kind, role, package, include_shared, limit, allow_partial and
+lexical_weight. The provider and model are selected only by trusted
+host configuration. No request may select a command, network URL,
+model or send an arbitrary vector. Standalone API launch defaults to no
+provider; health reports semantic availability and the Codex disables
+the ranked view until a configured compatible vector cache exists.
+For an explicitly configured local Python host, use:
+
+    from pathweave_runtime.discovery_api import make_server
+    from pathweave_runtime.hybrid_discovery import QueryProvider
+
+    # embed_query is the owner's trusted, bounded callable returning a
+    # vector in exactly the same embedding space as the imported cache.
+    provider = QueryProvider(model_label, embed_query)
+    with make_server(db_path, indexed_sha, token, query_provider=provider) as server:
+        server.serve_forever()
+
+The host is responsible for provider privacy, query/document instructions,
+and execution timeouts; the runtime includes no provider/network adapter.
+Scope and vector coverage are checked before invoking the callable.
+Partial coverage is rejected unless explicitly opted into; an empty
+embedded scope is rejected. No automatic lexical fallback disguises
+a failed semantic query. The original /v1/search remains independent.
+The browser displays configured model, ranking mode, coverage and
+channel ranks, and uses the existing source inspector. All query results
+remain discovery-only. CI uses only synthetic vectors and an injected
+fixture query callable; not a semantic quality evaluation or declaration
+of a production embedding provider.
