@@ -257,3 +257,6 @@ Apply the current Character Bible and Relationship Map identity/relationship loc
 
 ## 21 November — ALT-SYNC-20261121-151
 - Killed the Lodestar Matron (`FIGHT-ASC-0217`); [Godslayer]; Class 499 then A-grade Perfect Evolution: Assassin of the Unseen Conclusion 500, Maker of Independent Foundations 500, **Eidolon (A) 500** (private; elven body). New skills listed in `02`. Callbacks 280–286.
+
+## 22 November — ALT-SYNC-20261122-154
+- Revealed his race: Eidolon; named postures (Elf, Eidolic Aspect, Bloom, Lattice, Nebula, Singularity, Existential Nexus); 491,520 threads (owner-stated); gave the Pavilion and a longsword to a Nevermore party. Callbacks 287–294.

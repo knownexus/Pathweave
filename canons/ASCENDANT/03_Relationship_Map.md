@@ -1223,3 +1223,9 @@ Dina has not yet appeared on page; this section records canon relationships and 
 - **Phill ↔ the Holy Church:** hostile to the Matron; polite to the presiding hierarch, who lost his patron; Phill offered a way back to talk.
 - **Phill ↔ Umbra:** engaged; announcement pending; Phill's avatar kisses her.
 - **Phill ↔ Villy:** Yip's Records duplicated; Villy wants them.
+
+## Currentization — ALT-SYNC-20261122-154 (sources `TX-ASC-20261122-001`–`-020`, callbacks 287–294)
+- **Phill ↔ Eve:** a date in Nevermore; he is learning to know her whole architecture; they co-design cognitive architectures; she acts as his dungeon partner.
+- **Phill ↔ Novi:** told about the announcement; she will stand beside her parents.
+- **Phill ↔ Elara Venn (and Corin Vale, Garran, Lysa Fenwick, a rogue):** a Nevermore party he rewarded; Vex Inc job offers; hires after their run.
+- **Phill ↔ Vex Inc recruits:** see `vex_inc/08`.

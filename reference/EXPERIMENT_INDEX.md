@@ -2187,3 +2187,30 @@ Location: Phill's study
 Question: Can Phill duplicate a fragment of a dead god's preserved Records, and restore the copy to its pre-refinement state?
 Result: He copies the fragment's causal existence and relocates the copy beside the original, then uses [Repair Through Continuity] to restore the clone to the state before Villy refined it (all of Yip's Records). Two distinct fragments, same Records, the original undiminished. Villy: "twice as many"; whether this is duplication or two locations for one record is unresolved. Profession levels go to 499.
 Tags: #yip #records #craft #repair-through-continuity #villy #phill
+
+## EXP-ASC-0233 — Forging a Quietus Field Longsword in five seconds, then reducing one to D-grade
+Start: TX-ASC-20261122-018 canons/ASCENDANT/transcripts/sessions/2026-11-22/TX-ASC-20261122-018/shard-001_messages-0001-0032.md msg 0019 — "The sword takes shape in a breath"
+End:   TX-ASC-20261122-018 canons/ASCENDANT/transcripts/sessions/2026-11-22/TX-ASC-20261122-018/shard-001_messages-0001-0032.md msg 0021 — "reduce it down to d-grade"
+Kind: craft demonstration · Status: completed · Who: Phill · Watching: Elara Venn's party, Eve
+Location: a Nevermore room
+Question: Can Phill shadow-forge and enchant an A-grade weapon on the spot, and tune it down for a recipient?
+Result: Shadow thread condenses into a longsword fixed into reality, then inscribed with desolating runes in about five seconds: [Quietus Field Longsword (Legendary, A-grade)]. Phill then uses [Perfect Desolate Separation] to strip the A-grade Records and aspects, leaving a D-grade blade, which he offers to Garran.
+Tags: #craft #sword #desolation #vex-inc #nevermore #phill
+
+## EXP-ASC-0234 — Re-architecting cognition to 491,520 threads
+Start: TX-ASC-20261122-010 canons/ASCENDANT/transcripts/sessions/2026-11-22/TX-ASC-20261122-010/shard-001_messages-0001-0033.md msg 0008 — "thread count"
+End:   TX-ASC-20261122-010 canons/ASCENDANT/transcripts/sessions/2026-11-22/TX-ASC-20261122-010/shard-001_messages-0001-0033.md msg 0018 — "491,520"
+Kind: claim · Status: stated on page by the owner; not independently tested · Who: Phill · Watching: Villy, Eve, Umbra, Art, Jake, Mira
+Location: Phill's private study
+Question: How many cognitive threads can Phill run now that his race has no brain bottleneck?
+Result: After a re-architecture to a dynamic clustered design he rolls back to his highest comfortable point: 491,520 threads (the group guessed 4,000 to 8,000). His earlier comfortable capacity was 2,048.
+Tags: #threads #eidolon #cognition #claim #phill
+
+## EXP-ASC-0235 — How far Eidolon filament clothing can extend
+Start: TX-ASC-20261122-007 canons/ASCENDANT/transcripts/sessions/2026-11-22/TX-ASC-20261122-007/shard-001_messages-0001-0039.md msg 0010 — "message me if or when the dress loses cohesion"
+End:   TX-ASC-20261122-007 canons/ASCENDANT/transcripts/sessions/2026-11-22/TX-ASC-20261122-007/shard-001_messages-0001-0039.md msg 0029 — "2.5km from training hall"
+Kind: test · Status: completed · Who: Phill; Umbra (reporting) · Watching: Umbra
+Location: Phill's facility (training hall and a corridor he extended)
+Question: How far can Phill walk from Umbra before the dress he made from his own filaments loses cohesion?
+Result: He extends a corridor from the training hall and reaches about 2.5 km from it (about 3 km total) with no loss of cohesion. The sensation of extension grows but is not painful; Umbra reports no change. He stops there as a good test.
+Tags: #eidolon #filaments #range #umbra #phill

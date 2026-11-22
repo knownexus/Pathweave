@@ -9,11 +9,11 @@
 ## Ledger Metadata
 - Branch ID: `ASCENDANT` (legacy ID: `ALT`)
 - Parent fork: ROOT (legacy `MAIN`) at `CP-20261002-004 / SYNC-20261002-003`
-- Last checkpoint ID: `ALT-CP-20261121-065`
+- Last checkpoint ID: `ALT-CP-20261122-066`
 - Last successful **complete** safe-canon sync ID: `ALT-SYNC-20261022-033`
 - Latest sync attempt: `ALT-SYNC-20261121-152` (`PARTIAL — "Kill a god" export indexed; older provenance/coverage remain unresolved`)
-- Next checkpoint sequence: `066`
-- Pending/PARTIAL ASCENDANT checkpoints: `0` story deltas still awaiting promotion; earlier partial provenance remains open. **Only resume point: `ALT-CP-20261121-065` in `00_CURRENT_STATE.md`.** The sandbox gap `GAP-NONCANON-20261115-001` is partly resolved by `TX-ASC-20261116-001`–`-002`; 23 replies remain missing (`GAP-ASC-20261116-001`).
+- Next checkpoint sequence: `067`
+- Pending/PARTIAL ASCENDANT checkpoints: `0` story deltas still awaiting promotion; earlier partial provenance remains open. **Only resume point: `ALT-CP-20261122-066` in `00_CURRENT_STATE.md`.** The sandbox gap `GAP-NONCANON-20261115-001` is partly resolved by `TX-ASC-20261116-001`–`-002`; 23 replies remain missing (`GAP-ASC-20261116-001`).
 - Pending named coverage-repair items tracked here: `10`
 - Pending named coverage repairs: `ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVERAGE-REPAIR-20261007-002`, `ALT-COVERAGE-REPAIR-20261011-005`, `ALT-COVERAGE-REPAIR-20261018-010`, `ALT-COVERAGE-REPAIR-20261018-011`, `ALT-COVERAGE-REPAIR-20261018-012`, `ALT-COVERAGE-REPAIR-20261019-013`, `ALT-COVERAGE-REPAIR-20261019-014`, `ALT-COVERAGE-REPAIR-20261021-015`, `ALT-COVERAGE-REPAIR-20261022-016`.
 
@@ -104,91 +104,8 @@ Preserved verbatim in `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-CANON-2
 ## Rotated MERGED records (`ALT-INDEX-20261115-025` through `ALT-SYNC-20261116-141`)
 Preserved verbatim in `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261116-141.md` (Git blob `89990d7a0efae1d0a64dd760c365be50df3e2c6a`). Covers the promoted sandbox, Art and Umbra, the archery range, Novi told, Aven's apprenticeship and the 16 Nov export syncs.
 
-## ALT-INDEX-20261117-027 — Jake on archery; Umbra's contract offer; the Valemont bit; reliable resurrection; "The Long Way Home"; Tonken reunited
-**Status:** MERGED by `ALT-SYNC-20261117-142`.
-**Sources:** `TX-ASC-20261117-002`–`-006` (144 msgs; callbacks 251–253); captures CAP 138–142 (`TX-ASC-20261116-016`–`-019`, `TX-ASC-20261117-001`).
-**Overlap:** export 0005–about 0110 = CAP 138–142 (not separately indexed). New: about 0111–0144.
-- [strays] Export 0001–0004 and 0008 (banners) are not story.
-- [rulings] Aven has never seen Phill or Jake fight. The Valemont and Venn documents are a fictional bit; only the seventeen knives were real.
-- [relationship] Umbra's real-contract conditions for Phill. Villy and Tonken reconciled over the news; Tonken reunited with Saelira and Aven.
-- [mechanics] Phill's claim of a reliable true-soul hold (untested) and the rope demonstration `EXP-ASC-0210`.
-- [index] `EXP-ASC-0210`. No fights.
-
-## ALT-CP-20261117-058 — Villy's memorial garden; Saelira and Aven reunited with Tonken
-**Status:** MERGED by `ALT-SYNC-20261117-142`. Endpoint: `TX-ASC-20261117-006` msg 0024 (historical, not a resume point).
-
-## ALT-SYNC-20261117-142 — Export "Pathweave Refresh" and CAP 138–142
-**Status:** PARTIAL (all safe known facts merged; older items remain). **Targets:**
-- **Canon:** `00`, `01`, `03`, `04`, `05`, `06`, `07b`, `08`, `09`, `10_World_Glossary.md`.
-- **Character files:** the Phill, Villy, Umbra, Jake and Caleb sheets.
-- **References:** the provenance and knowledge-boundary maps.
-- **Callbacks** `251`–`253`; `12_TRANSCRIPT_INDEX.md`; repo `reference/EXPERIMENT_INDEX.md` (`0210`) and its list.
-- **Transcripts:** `transcripts/packages.yaml` (`TX-ASC-20261116-016`–`-019` and `TX-ASC-20261117-001`–`-006` done).
-
-New checkpoint `ALT-CP-20261117-058`; next checkpoint sequence `059`.
-**Still open:** as `ALT-SYNC-20261116-140`. Semantic-index backlog: zero.
-
-## ALT-CP-20261117-059 — Villy's memorial garden; Tonken thanks Phill
-**Status:** MERGED by `ALT-SYNC-20261117-143`. Endpoint: `TX-ASC-20261117-007` msg 0004 (historical, not a resume point).
-
-## ALT-SYNC-20261117-143 — Follow-up export "Pathweave Refresh" (01:40Z) and CAP 143
-**Status:** PARTIAL (all safe known facts merged; older items remain). **Overlap:** `-007` 0001–0003 = CAP 143 0015–0017; new: `-007` 0004. **Targets:** `00`, `01`, `03`, `04`, `05`, the Villy sheet, callback `254`, `12_TRANSCRIPT_INDEX.md`, `transcripts/packages.yaml` (`-007`/`-008` done). No experiment or fight.
-New checkpoint `ALT-CP-20261117-059`; next checkpoint sequence `060`.
-**Still open:** as `ALT-SYNC-20261116-140`. Semantic-index backlog: zero.
-
-## ALT-INDEX-20261117-028 — Tonken meets Phill; Dina; Aven's plant study; avatars and the isolated thread; back to the suite
-**Status:** MERGED by `ALT-SYNC-20261117-144`.
-**Sources:** `TX-ASC-20261117-015`–`-024` (261 msgs; callbacks 255–259); captures CAP 144–149 (`TX-ASC-20261117-009`–`-014`).
-**Overlap:** export 0004–0082, 0117–0131 and 0141–0151 = CAP 144–149 (not separately indexed). New: the rest.
-- [strays] Export 0001–0003 (banners) are not story.
-- [relationship] Tonken and Phill; Saelira's half-sister and Dina; Phill's fatherhood stance; Umbra and Phill's discussed (not planned) child.
-- [family] Aven's apprenticeship ladder; the anonymous-student idea; the suite as the family's home.
-- [mechanics] Desolation as a scalpel (wind barrier); plant responses to mana and intent; Phill's mana consistency; the isolated thread.
-- [rulings] Phill built the suite and knows it (owner correction); a retired "seventeen questions" joke slipped in (Villy, 0027).
-- [index] `EXP-ASC-0211`–`0217`. No fights.
-
-## ALT-CP-20261117-060 — The family's suite; Phill cooks; Villy comes into the kitchen
-**Status:** MERGED by `ALT-SYNC-20261117-144`. Endpoint: `TX-ASC-20261117-024` msg 0027 (historical, not a resume point).
-
-## ALT-SYNC-20261117-144 — Export "Refresh status update" and CAP 144–149
-**Status:** PARTIAL (all safe known facts merged; older items remain). **Targets:**
-- **Canon:** `00`, `01`, `03`, `04`, `05`, `06`, `07b`, `08`, `09`, `10_World_Glossary.md`.
-- **Character files:** the Phill, Villy and Jake Thayne sheets.
-- **References:** `reference/Phill_Crafting_Projects.md`, and the provenance and knowledge-boundary maps.
-- **Callbacks** `255`–`259`; `12_TRANSCRIPT_INDEX.md`; repo `reference/EXPERIMENT_INDEX.md` (`0211`–`0217`) and its list.
-- **Transcripts:** `transcripts/packages.yaml` (`TX-ASC-20261117-009`–`-024` done).
-
-New checkpoint `ALT-CP-20261117-060`; next checkpoint sequence `061`.
-**Still open:** as `ALT-SYNC-20261116-140`. Semantic-index backlog: zero.
-
-## ALT-INDEX-20261118-029 — Lunch; Dina and Bobo; Crownbranch; Desolation to life; Vex and the nap; Filo question; the library door
-**Status:** MERGED by `ALT-SYNC-20261118-145`.
-**Sources:** `TX-ASC-20261118-015`–`-024` (193 msgs; callbacks 260–264); captures CAP 150–163 (`TX-ASC-20261118-001`–`-014`).
-**Overlap:** export 0002–0186 = CAP 150–163 (not separately indexed). New: 0187–0193 plus gaps.
-- [relationship] Dina meets Phill, Saelira and Aven; owner OOC: Dina begins to develop stronger feelings for Phill (Tonken notices); Phill is engaged.
-- [item] [Crownbranch (Sacred)] given to Dina as caretaker (journal; the plant-and-open-pathways test proposed).
-- [mechanics] Phill's affinities revealed to Dina; Desolation sphere converted to life mana; causal relocation of the table; guardian-bond thread model.
-- [knowledge] Tonken and Dina don't know Filo; Villy's conditions; Aven doesn't know.
-- [rulings] Saelira and Aven have met Mira (owner re-ground); Jake knows Phill's books; Minaga isn't a Primordial (owner OOC).
-- [index] `EXP-ASC-0218`–`0221`. No fights.
-
-## ALT-CP-20261118-061 — The library in Phill's private facility; Phill shows Tonken and Dina his book collection
-**Status:** MERGED by `ALT-SYNC-20261118-145`. Endpoint: `TX-ASC-20261118-024` msg 0016 (historical, not a resume point).
-
-## ALT-SYNC-20261118-145 — Export "Refresh successful" and CAP 150–163
-**Status:** PARTIAL (all safe known facts merged; older items remain). **Targets:**
-- **Canon:** `00`, `01`, `03`, `04`, `05`, `08`, `09`, `10_World_Glossary.md`.
-- **Character files:** the Phill and Dina sheets; the crafting record.
-- **Callbacks** `260`–`264`; `12_TRANSCRIPT_INDEX.md`; repo `reference/EXPERIMENT_INDEX.md` (`0218`–`0221`) and its list.
-- **Transcripts:** `transcripts/packages.yaml` (`TX-ASC-20261118-001`–`-024` done).
-
-New checkpoint `ALT-CP-20261118-061`; next checkpoint sequence `062`.
-**Still open:** as `ALT-SYNC-20261116-140`. Semantic-index backlog: zero.
-
-## ALT-SYNC-20261118-146 — Resume-location wording aligned (no story change)
-**Status:** PARTIAL (maintenance; older items remain). **Source:** owner report in chat (2026-11-18): the loader returned `SCENE_UNRESOLVED — Active Resume instruction location conflicts` on `[[start]]` after `-145`. Cause (same as `ALT-SYNC-20261113-124`): the Saved endpoint led with "**the library door**" while the Resume Location led with "**the library of Phill's private facility**".
-- `00_CURRENT_STATE.md` now leads every location field with the same place: Saved endpoint "**the library** in Phill's private facility (300:1)", Location "the library in Phill's private facility (300:1)", and the Exact endpoint "(in the library; narration)". **Keep this pattern:** the same place name, first, in the Saved endpoint, the Resume Location and the Exact endpoint.
-**Targets:** `00_CURRENT_STATE.md`, `11_LIVE_SESSION_LEDGER.md`. Checkpoint `ALT-CP-20261118-061` retained; next checkpoint sequence `062`.
+## Rotated MERGED records (`ALT-INDEX-20261117-027` through `ALT-SYNC-20261118-146`)
+Preserved verbatim in `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261118-146.md` (Git blob `a1ee0be0036ae15f1c199db75703f9cb2afd98a7`). Covers 17–18 Nov: Tonken reunited, Dina and Bobo, the library tour, checkpoints `ALT-CP-20261117-058`..`ALT-CP-20261118-061` and their syncs.
 
 ## ALT-INDEX-20261118-030 — Library tour; Dina and Saelira hired; Vex Institute; the price test; the dome; Filo shown; workplace fraternisation
 **Status:** MERGED by `ALT-SYNC-20261118-147`.
@@ -255,7 +172,7 @@ New checkpoint `ALT-CP-20261118-062`; next checkpoint sequence `063`.
 - [rulings] Owner: Art's portrayal drifted into a Vex Inc policy department; no lore exists for A-grade, so rules are generated by inference.
 
 ## ALT-CP-20261121-065 — Phill's private study; the Matron is dead and Phill is A-grade
-**Status:** MERGED by `ALT-SYNC-20261121-151`. Endpoint: `TX-ASC-20261121-023` msg 0009. **The only resume point.**
+**Status:** MERGED by `ALT-SYNC-20261121-151`. Endpoint: `TX-ASC-20261121-023` msg 0009 (historical, not a resume point).
 
 ## ALT-SYNC-20261121-151 — Export "Kill a god" (21 Nov)
 **Status:** PARTIAL (all safe known facts merged; older items remain). **Targets:** `00`, `01`, `02`, `03`, `04`, `05`, `06`, `07b`, `08`, `09`, `10`, the Phill, Jake, Villy, Umbra and Art sheets, callbacks `280`–`286`, `12_TRANSCRIPT_INDEX.md`, `transcripts/packages.yaml` (`TX-ASC-20261121-001`..`-023` done). New checkpoint `ALT-CP-20261121-065`; next checkpoint sequence `066`.
@@ -271,3 +188,19 @@ New checkpoint `ALT-CP-20261118-062`; next checkpoint sequence `063`.
 
 ## ALT-CANON-20261121-EIDOLON-FORMS — Named Eidolon configurations and filament manipulation
 **Status:** MERGED (owner-approved OOC canon extension; no story advancement). **Source:** current design discussion, seven named labeled concept illustrations, owner instruction to update with new information and detailed descriptions. **Targets:** `02_Phill_Stat_Sheet.md`, `01_Character_Bible.md`, `07b_Mechanics_Reference.md`, `character_sheets/Phill_Character_Sheet.md`, `reference/Phill_Pure_Eidolon_Form.md`, `reference/Phill_Visual_Identity_Lock.md`, `reference/Character_Visual_Identity_Bible.md`. All seven named forms and qualitative connected-filament manipulation adopted; visual references described textually, biological identity preserved against artistic drift. No numerical mechanical changes, automatic character disclosures, or new saved endpoint; no claim of transcript capture or gap repair.
+
+## ALT-INDEX-20261122-034 — The Eidolon revealed, the announcement plan, Eve and Nevermore, Elara Venn's party
+**Status:** MERGED by `ALT-SYNC-20261122-154`.
+**Source:** `TX-ASC-20261122-001`..`-020` (614 msgs; callbacks 287–294). `EXP-ASC-0233`..`0235`. No capture overlap; no fights.
+- [mechanics] Phill is an Eidolon with named postures; 491,520 threads (owner-stated); filament clothing tested to about 2.5 km.
+- [relationship] The engagement announcement is tomorrow (live, garden reception, Elf Phill); Novi told and will stand beside them.
+- [relationship] Phill and Eve date in Nevermore: shared awareness (0.10% to 10%+), architecture redesign, dungeon-notification pranks.
+- [business] Elara Venn's party received the Hearthhold Pavilion; Vex Inc job offers; a D-grade longsword to Garran.
+- [rulings] Owner: Novi's visual is the approved comparison, not Umbra's face; Nevermore is a party dungeon; Bobo is armour; Art's emoji is 🏹.
+
+## ALT-CP-20261122-066 — Nevermore; Phill and Eve redesign their architectures
+**Status:** MERGED by `ALT-SYNC-20261122-154`. Endpoint: `TX-ASC-20261122-020` msg 0028. **The only resume point.**
+
+## ALT-SYNC-20261122-154 — Export "Refresh successful" (22 Nov)
+**Status:** PARTIAL (all safe known facts merged; older items remain). **Targets:** `00`, `01`, `02`, `03`, `04`, `05`, `08`, `09`, `10`, the Phill, Eve, Umbra, Art, Jake, Villy and Aeon sheets, `vex_inc/08`, callbacks `287`–`294`, `12_TRANSCRIPT_INDEX.md`, `transcripts/packages.yaml` (`TX-ASC-20261122-001`..`-020` done). New checkpoint `ALT-CP-20261122-066`; next checkpoint sequence `067`.
+**Still open:** as `ALT-SYNC-20261116-140`. Semantic-index backlog: zero.

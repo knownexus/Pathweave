@@ -167,3 +167,6 @@ Apply the current Character Bible and Relationship Map identity/relationship loc
 
 ## 21 November — ALT-SYNC-20261121-151
 - Holds Ell'Hakan's Truesoul by the Matron's agreement, to release to the System; accompanied Phill to the Holy Church; "somehow I'm the important one".
+
+## 22 November — ALT-SYNC-20261122-154
+- Plots a Caleb prank with Phill; was impersonated.

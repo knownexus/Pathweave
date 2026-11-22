@@ -118,3 +118,7 @@ Phill established a future personal choice conversation with the conscious Syste
 ## Open items — ALT-SYNC-20261120-149 (20 Nov; kiss and bet rulings in `08`/`05`)
 - **Interim conflict-of-interest arrangement** (Art drafting, **Minaga** overseeing): Phill is excluded from Dina's pay, performance, discipline and employment; she has an independent reporting route; her romantic choices never affect her job. Dina still has to read and agree.
 - **Vex Inc paper** (waste-based, Phill's system): known to some of Vex, not public; Phill plans to publish. Dina's employment contract is printed on it.
+
+## Open items — ALT-SYNC-20261122-154 (22 Nov)
+- **Recruitment leads:** Elara Venn (ranger, dungeon designer), Corin Vale (mage), Garran, Lysa Fenwick, a rogue: Phill invited them to contact Vex Inc after their Nevermore run; Eve can introduce them. No offer terms.
+- **Product:** the Hearthhold Expedition Pavilion type of shelter; protective equipment priced below market; survival teaching.

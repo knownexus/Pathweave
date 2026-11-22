@@ -185,3 +185,7 @@ Chunk references are `<number> <date>`: callback files `057`–`061` exist for b
 ## Addition — ALT-SYNC-20261121-151
 | The Matron's death — `280`, `281` | **Public** (the broadcast); the fight itself and the agreement's terms: Phill, Jake, the hierarch. |
 | [Godslayer], Yip's Records, the evolution — `282`–`286` | The study attendees. **Phill's Eidolon race: Phill only.** Not Caleb. |
+
+## Addition — ALT-SYNC-20261122-154
+| Phill is an Eidolon — `287`, `288`, `293` | The study attendees, **Novi**, and Elara Venn's party (told "I am an Eidolon"). **Not Caleb; not public.** |
+| The announcement plan — `289`, `290` | The study attendees and Novi. |

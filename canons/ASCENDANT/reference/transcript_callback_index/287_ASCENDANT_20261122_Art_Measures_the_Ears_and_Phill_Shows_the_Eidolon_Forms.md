@@ -1,0 +1,8 @@
+# Callback 287 — Art measures the ears; Phill reveals he is an Eidolon and shows the Bloom and the Lattice
+
+**Source:** `TX-ASC-20261122-001`..`-002`. Owner export "Refresh successful" (2026-11-22T13:38Z, 20 parts, 614 msgs); packages `TX-ASC-20261122-001`..`-020`. Continues `ALT-CP-20261121-065`.
+
+- **`-001` 0001–0012 — the restart.** `[[refresh]]` then `[[start]]` (0001–0003). In the study Art measures his new elven ears with her ruler (**11.5 cm**, 0008; "I win"); they wiggle ears, he kisses her (0009). OOC (0011–0012): the owner asks why replies are short; the assistant had read short actions as a cue for short replies.
+- **`-001` 0013–0023 — the reveal.** Phill: "I'm actually not [an elf]… there was a 5th option that I chose" (0014–0015) and transforms into his **pure Eidolon form** (the owner added Eidolon canon and refreshes, 0017, 0024, 0027–0028: `ALT-CANON-20261121-EIDOLON-FORMS`, SHA `17bb988`). He keeps the ears; he enjoys watching everyone try to work out what he is (0019). His humanoid silhouette has no features; it shows feeling by glowing filaments (0020, 0023).
+- **`-001` 0029–0032.** Phill to Villy: he has **several forms**, this is just the most relatable (0029); then "the Bloom" (0030).
+- **`-002` 0001–0017 — the Bloom, the Lattice and the Nebula.** Phill hugs everyone with tendrils, including Jake and Dina (0001–0003). He forms **the Lattice** (0005–0006; Valdemar: "There's MORE?"), then **the Nebula** (0008), envelops Umbra and cradles Art, Mira, Artemis and Dina (0009–0017). He can feel each of them individually but has no limbs, "I'm just embracing you" (0011), and gives them massages; Dina is asked first (0012).

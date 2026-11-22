@@ -238,5 +238,8 @@
 | EXP-ASC-0230 | Reconstructing the function: [The Forged Origin] and [The Self-Sown Voice] | craft / transcendence | completed; price paid | Phill | TX-ASC-20261120-010 #0001 |
 | EXP-ASC-0231 | Dragging a god's true body from her realm (claimed, untested) | claim (untested) | claimed, never done | Phill | TX-ASC-20261120-021 #0001 |
 | EXP-ASC-0232 | Causally cloning the fragment of Yip's Records | craft | completed | Phill | TX-ASC-20261121-007 #0011 |
+| EXP-ASC-0233 | Forging a Quietus Field Longsword in five seconds, then reducing one to D-grade | craft demonstration | completed | Phill | TX-ASC-20261122-018 #0019 |
+| EXP-ASC-0234 | Re-architecting cognition to 491,520 threads | claim | stated on page by the owner; not independently tested | Phill | TX-ASC-20261122-010 #0008 |
+| EXP-ASC-0235 | How far Eidolon filament clothing can extend | test | completed | Phill; Umbra (reporting) | TX-ASC-20261122-007 #0010 |
 
-232 entries.
+235 entries.

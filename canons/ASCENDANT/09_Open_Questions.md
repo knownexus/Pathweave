@@ -350,3 +350,8 @@ Like Section 2, this is **not a question Phill can answer**. It is a documented 
 - Will Phill tell anyone he is an Eidolon?
 - How do the gods respond, and who challenges him?
 - Is the Yip clone a true duplicate or one record in two places?
+
+## Open questions — ALT-SYNC-20261122-154 (sources `TX-ASC-20261122-001`–`-020`, callbacks 287–294)
+- Where is the garden reception, and when exactly tomorrow?
+- Is the "redacted" Eidolic Aspect name ever revealed?
+- Can Phill sustain 491,520 threads in combat (the sheet has no test)?

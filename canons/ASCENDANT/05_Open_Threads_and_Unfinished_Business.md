@@ -1187,3 +1187,12 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 - **Yip's duplicated Records:** what Phill and Villy do with them; whether it is true duplication.
 - ~~Attribute reconciliation~~ done at `ALT-SYNC-20261121-152`.
 - **Chairs:** godslayer, Mortality, Swapsies; moving the facility into a realm of his own.
+
+## Open and closed matters — ALT-SYNC-20261122-154 (sources `TX-ASC-20261122-001`–`-020`, callbacks 287–294)
+**Open:**
+- **The engagement announcement tomorrow** (live, garden reception, Novi beside them, Elf Phill); the venue is not chosen.
+- **The Caleb prank** (Phill and Jake); Caleb does not know about the ears or the Eidolon.
+- **Aeon's review** of the 300:1 time dilation; Novi's facility tour.
+- **Elara Venn's party:** Vex Inc follow-up after their Nevermore run; the Pavilion in their hands.
+- **Eve–Phill architecture work:** the dependency-graph bottleneck; testing at 1,048,576 clusters.
+- Carried: Dina's arrangement, the Botanist Bet prize, Umbra's private talk, Mira's conversation, reputation fallout.
