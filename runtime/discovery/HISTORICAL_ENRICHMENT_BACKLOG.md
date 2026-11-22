@@ -1,0 +1,36 @@
+# Phase 11 — Evidence-first historical enrichment backlog
+
+Status: read-only audit plan. No canon edits, annotation promotion, automated knowledge grants or production rollout.
+
+## Measurement baseline
+
+The CI-only `coverage` command reports aggregate counters for a selected commit. Copy the full 40-character output SHA alongside results before comparing revisions. Never compare unlike corpus scopes or schema versions; do not interpret small counts as missing historical facts. The primary goal is to identify **review queues**, not infer a denominator for story completeness.
+
+## Prioritised review queues
+
+| Priority | Queue | Trigger | Manual resolution / acceptance gate |
+| --- | --- | --- | --- |
+| P0 | Unresolved event participants | `unresolved_event_people > 0` | Inspect exact indexed event `Who` field, applicable identity and cover scope; resolve only when unique; retain ambiguity otherwise |
+| P0 | Unresolved event transcript anchors | `unresolved_event_anchors > 0` | Check package, message locator, canon and SHA-verified transcript classification; do not convert summaries to exact evidence |
+| P1 | Missing reviewed temporal detail | Temporal nodes/anchors vs reviewed milestones | Identify candidates *only* when unique canon-local evidence and explicit before/after semantics exist; never equate Git recording order to story order |
+| P1 | Knowledge-history enrichment | Current assertions vs reviewed `knowledge_transition` | Require separate evidence for specific holder, fact, event, and acquisition/forgetting mode; co-presence, co-mention and reader knowledge never suffice |
+| P2 | Relationship evidence fidelity | Existing `discovery_relationship` bundles | Verify source spans, PENDING overrides and scope before proposing descriptive links; relationships are not implied by proximity |
+| P2 | Cross-index navigation | Text records not linked to an existing event or entity | Offer provenance-bearing candidate links only; preserve canon locality and do not generate a new event or ID without review |
+| P3 | Retrieval convenience | Search/index coverage and known-anchor benchmark | Optimise presentation/ranking after higher-risk ambiguity queues; maintain lexical baseline and immutable source spans |
+
+## Review standards
+
+1. **Immutable inputs:** record source commit, canon ID, source path and blob, exact locator and span or a deliberately unresolved marker.
+2. **Respect authority:** character sheets and canon overrides outrank transcripts, summaries and discovery mirrors; current-state/PENDING facts retain their special handling.
+3. **Knowledge barriers:** individual knowledge transitions need explicit holder-specific evidence and story event; a historical mention does not grant another character knowledge.
+4. **Time semantics:** event time, recorded commit and inferred chronology are different; absent ordering remains unresolved.
+5. **Proposals only:** any future extraction output should be a review queue in private development storage. Never write derived observations into canon automatically.
+6. **Acceptance tests:** use positive, ambiguous, cross-canon, stale-blob, wrong-scope and summary-only negative fixtures. No changes may expose private transcript text in CI logs by default.
+
+## Decision gate for enrichment implementation
+
+First capture a green full-corpus CI coverage report at a pinned SHA. If unresolved-count queues are empty, skip them rather than fabricate tasks. Drill into only nonzero queues using read-only SQLite queries in a private environment; record reviewed disposition (resolved / ambiguous / not supported / deferred). After this, design a proposal file format and test review gates. The Phase 10 offline environment is the only approved runtime for this work; hosted staging and production remain out of scope.
+
+## Scope and security
+
+This plan changes neither source canon nor transcripts. Its triggers are observed counts in a derived database and cannot override authoritative narrative. No developer build, plugin package, CI system or draft PR is an independent source of story truth.
