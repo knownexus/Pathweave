@@ -143,7 +143,7 @@ def rebuild_structured(db, snapshot, registry):
             family,branch,_ = event_id.split("-")
             canon = "ASCENDANT" if branch == "ASC" else "ROOT"
             scope = "ASCENDANT_or_prefork" if branch == "ASC" else "ROOT_only"
-            db.execute("INSERT INTO discovery_event VALUES(?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)",
+            db.execute("INSERT INTO discovery_event VALUES(?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)",
                        (event_id,scope,"fight" if family=="FIGHT" else "experiment",
                         title,fields.get("Kind"),fields.get("Status"),fields.get("Location"),
                         fields.get("Question"),fields.get("Result",fields.get("Outcome")),

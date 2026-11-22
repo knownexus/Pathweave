@@ -18,6 +18,7 @@ import subprocess
 from .canon import GitSnapshot, Registry
 from .evidence import _manifest_parts, _package_registry, _scalar
 from .structured_discovery import SCHEMA as STRUCTURED_SCHEMA, rebuild_structured, entities, events
+from .fact_discovery import SCHEMA as FACT_SCHEMA, rebuild_facts, relationships, knowledge, compare_knowledge
 
 SCHEMA_VERSION = "1"
 ROLE_PATTERNS = (
@@ -248,7 +249,7 @@ def build(snapshot: GitSnapshot, path: Path) -> dict:
         raise ValueError("duplicate planned source paths")
     db = connect(path)
     try:
-        db.executescript(SCHEMA + STRUCTURED_SCHEMA)
+        db.executescript(SCHEMA + STRUCTURED_SCHEMA + FACT_SCHEMA)
         version = db.execute("SELECT value FROM metadata WHERE key='schema'").fetchone()
         if version and version[0] != SCHEMA_VERSION:
             raise ValueError("unsupported index schema; rebuild into a new database")
@@ -267,8 +268,10 @@ def build(snapshot: GitSnapshot, path: Path) -> dict:
             import_source(db, snapshot, source)
             updated += 1
         structured = rebuild_structured(db, snapshot, registry)
+        facts = rebuild_facts(db, snapshot, registry)
         db.executemany("INSERT OR REPLACE INTO metadata VALUES(?,?)", [
             ("structured_schema", "1"),
+            ("facts_schema", "1"),
             ("schema", SCHEMA_VERSION), ("commit", snapshot.sha),
             ("primary", registry.primary),
             ("canons", json.dumps(sorted(registry.branches))),
@@ -279,6 +282,7 @@ def build(snapshot: GitSnapshot, path: Path) -> dict:
                 "removed": deleted, "reused": len(planned)-updated,
                 "records": db.execute("SELECT count(*) FROM record").fetchone()[0],
                 **structured,
+                **facts,
                 "shard_only": db.execute("SELECT count(*) FROM source WHERE coverage='shard_only'").fetchone()[0]}
     except Exception:
         db.rollback()
@@ -351,9 +355,42 @@ def main(argv=None):
     ev.add_argument("--family",choices=["fight","experiment"])
     for flag in ("participant","entity-id","tag","event-id","kind","status"):
         ev.add_argument("--"+flag)
+    rel = sub.add_parser("relationships")
+    know = sub.add_parser("knowledge")
+    for cmd in (rel,know):
+        cmd.add_argument("--db",type=Path,required=True)
+        cmd.add_argument("--canon")
+        cmd.add_argument("--entity-id")
+        cmd.add_argument("--limit",type=int,default=20)
+    rel.add_argument("--other-id")
+    know.add_argument("--fact-id")
+    know.add_argument("--query")
+    diff = sub.add_parser("compare-knowledge")
+    diff.add_argument("--before-db",type=Path,required=True)
+    diff.add_argument("--after-db",type=Path,required=True)
+    diff.add_argument("--canon")
+    diff.add_argument("--entity-id")
     a = parser.parse_args(argv)
     if a.command == "build":
         result = build(GitSnapshot.from_ref(a.repo, a.ref), a.db)
+    elif a.command == "compare-knowledge":
+        before=connect(a.before_db,readonly=True)
+        try:
+            after=connect(a.after_db,readonly=True)
+            try:
+                result=compare_knowledge(before,after,a.canon,a.entity_id)
+            finally:
+                after.close()
+        finally:
+            before.close()
+    elif a.command in ("relationships","knowledge"):
+        db=connect(a.db,readonly=True)
+        try:
+            result=(relationships(db,a.canon,a.entity_id,a.other_id,a.limit)
+                    if a.command=="relationships"
+                    else knowledge(db,a.canon,a.entity_id,a.fact_id,a.query,a.limit))
+        finally:
+            db.close()
     elif a.command in ("entities","events"):
         db = connect(a.db,readonly=True)
         try:

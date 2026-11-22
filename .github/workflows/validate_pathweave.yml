@@ -149,3 +149,7 @@ jobs:
           python -m pathweave_runtime.discovery build --repo . --ref HEAD --db "$RUNNER_TEMP/pathweave-discovery.sqlite"
           python -m pathweave_runtime.discovery search --db "$RUNNER_TEMP/pathweave-discovery.sqlite" Shadownet --kind message > "$RUNNER_TEMP/pathweave-search.json"
           python -c "import json, os, pathlib; p=pathlib.Path(os.environ['RUNNER_TEMP'])/'pathweave-search.json'; assert json.loads(p.read_text())['results'], 'Shadownet transcript not found'"
+          python -m pathweave_runtime.discovery relationships --db "$RUNNER_TEMP/pathweave-discovery.sqlite" --entity-id PHILL --other-id UMBRA > "$RUNNER_TEMP/pathweave-relationship.json"
+          python -m pathweave_runtime.discovery knowledge --db "$RUNNER_TEMP/pathweave-discovery.sqlite" --entity-id PHILL > "$RUNNER_TEMP/pathweave-knowledge.json"
+          python -c "import json, os, pathlib; p=pathlib.Path(os.environ['RUNNER_TEMP'])/'pathweave-relationship.json'; assert json.loads(p.read_text())['results'], 'relationship evidence not found'"
+

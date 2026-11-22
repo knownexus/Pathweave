@@ -9,6 +9,7 @@ import unittest
 from pathweave_runtime.canon import GitSnapshot
 from pathweave_runtime.discovery import build, search, message_spans, connect
 from pathweave_runtime.structured_discovery import entities, events
+from pathweave_runtime.fact_discovery import relationships, knowledge, compare_knowledge
 
 
 class DiscoveryTests(unittest.TestCase):
@@ -136,6 +137,41 @@ class DiscoveryTests(unittest.TestCase):
         build(self.commit(),self.db)
         with connect(self.db,readonly=True) as db:
             self.assertFalse(events(db)["results"])
+
+    def test_fact_projection_and_revision_comparison(self):
+        self.write("canons/ASCENDANT/character_sheets/00_Character_Sheets_INDEX.md",
+                   "[Phill](current/Phill_Character_Sheet.md)\n[Umbra](current/Umbra_Character_Sheet.md)\n")
+        self.write("canons/ASCENDANT/character_sheets/current/Phill_Character_Sheet.md",
+                   "## Knowledge\n- Does not know the sample fact.\n")
+        self.write("canons/ASCENDANT/03_Relationship_Map.md",
+                   "## Phill and Umbra\nExample relationship evidence.\n")
+        self.write("canons/ASCENDANT/00_CURRENT_STATE.md",
+                   "## Resume instruction\n**Location:** Private study\n**Present:** Phill\n")
+        old=self.commit()
+        olddb=self.root/"old.sqlite"
+        build(old,olddb)
+        self.write("canons/ASCENDANT/00_CURRENT_STATE.md",
+                   "## Resume instruction\n**Location:** Private study\n**Present:** Phill\n- Phill knows the sample fact.\n")
+        new=self.commit()
+        report=build(new,self.db)
+        self.assertGreater(report["knowledge_assertions"],0)
+        with connect(olddb,readonly=True) as before, connect(self.db,readonly=True) as after:
+            result=knowledge(after,entity_id="PHILL",query="sample fact")
+            assert result["results"]
+            item=result["results"][0]
+            self.assertEqual(item["state"],"KNOWN")
+            self.assertEqual(item["precedence"],50)
+            self.assertEqual(len(item["assertions"]),2)
+            self.assertEqual(knowledge(after,entity_id="PHILL",query="absent")["default"],"UNRESOLVED")
+            self.assertFalse(knowledge(after,entity_id="PHILL",query="absent")["results"])
+            pair=relationships(after,entity_id="PHILL",other_id="UMBRA")["results"][0]
+            self.assertIn("Example relationship evidence.",pair["excerpts"][0])
+            self.assertEqual(pair["source_path"],"canons/ASCENDANT/03_Relationship_Map.md")
+            diff=compare_knowledge(before,after,entity_id="PHILL")
+            self.assertEqual(diff["before_commit"],old.sha)
+            self.assertEqual(diff["after_commit"],new.sha)
+            self.assertEqual(diff["changes"][0]["before_state"],"UNKNOWN")
+            self.assertEqual(diff["changes"][0]["after_state"],"KNOWN")
 
 
 if __name__ == "__main__":

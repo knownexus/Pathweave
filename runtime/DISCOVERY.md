@@ -1,4 +1,4 @@
-# Pathweave discovery index — phases 1–2
+# Pathweave discovery index — phases 1–3
 
 A local, read-only, reproducible SQLite/FTS5 projection over one pinned Git
 commit. Existing `GitSnapshot`, `Registry` and transcript manifest readers
@@ -62,7 +62,7 @@ raw archive copies, noncanon transcripts, gap payload reconstruction,
 and semantically deduplicating overlapping exports. Identical historical
 passages may appear in multiple different package IDs. Search results
 are private user-facing discovery; not an authorization boundary for RP.
-No embeddings, temporal assertion resolution, HTTP service or web frontend yet.
+No embeddings, generalized in-world temporal assertion resolution, HTTP service or web frontend yet.
 
 Tests run in the continuity CI matrix. The full corpus smoke test uses a
 temporary runner-local database; no private database is uploaded.
@@ -86,3 +86,27 @@ ASC IDs because their shared applicability has not been individually established
 Source spans link only when package, message, shard path and verified
 source bytes match the indexed locator. This does not validate the quoted
 event description. Unmapped references retain their original text.
+
+## Revision-bound knowledge and relationship evidence
+
+    PYTHONPATH=runtime python -m pathweave_runtime.discovery knowledge --db .git/pathweave-discovery.sqlite --entity-id PHILL
+    PYTHONPATH=runtime python -m pathweave_runtime.discovery relationships --db .git/pathweave-discovery.sqlite --entity-id PHILL --other-id UMBRA
+
+Knowledge uses the existing conservative compiler, including explicit PENDING
+overrides and current-state precedence. Raw assertions and effective states
+remain separate. Missing or contradictory knowledge stays UNRESOLVED.
+Substring filtering is not semantic equivalence. Active cover records are
+included only for the actual active scene participants; they do not attach
+to every character elsewhere. Relationship entries are compiler-selected
+source excerpts and candidate PENDING mentions, not resolved status facts.
+They may include historical or superseded text.
+
+For historical revision comparison, build separate private SQLite files
+using two explicit Git refs, then run:
+
+    PYTHONPATH=runtime python -m pathweave_runtime.discovery compare-knowledge --before-db .git/pathweave-old.sqlite --after-db .git/pathweave-discovery.sqlite --entity-id PHILL
+
+This compares the explicit effective projections at two pinned revisions.
+It does not infer story chronology, disclosure dates, Git ancestry, or
+when a relationship started. Missing assertions are UNRESOLVED, not UNKNOWN.
+Existing databases gain these derived tables on their next successful build.
