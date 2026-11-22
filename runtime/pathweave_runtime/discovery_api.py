@@ -19,6 +19,7 @@ from urllib.parse import parse_qs
 
 from .discovery import connect, search_db
 from .structured_discovery import entities, events
+from .profile_discovery import profile
 from .fact_discovery import relationships, knowledge
 from .temporal_discovery import temporal_nodes, chronology
 from .bitemporal_discovery import revisions, assertion_history, fact_at, compare_assertions
@@ -168,6 +169,7 @@ ROUTES={
         "include_shared":opt(_bool,False),"phrase":opt(_bool,False)}),
     "/v1/record":(_record,{**C,"path":req(),"locator":req(),"include_shared":opt(_bool,False)}),
     "/v1/entities":(entities,{**C,**L,"name":opt(),"scope":opt()}),
+    "/v1/profile":(profile,{**C,**L,"entity_id":req(),"scope":opt()}),
     "/v1/events":(events,{**C,**L,"family":opt(_choice("fight","experiment")),
         **{k:opt() for k in ("participant","entity_id","tag","event_id","kind","status")}}),
     "/v1/relationships":(relationships,{**C,**L,"entity_id":opt(),"other_id":opt()}),

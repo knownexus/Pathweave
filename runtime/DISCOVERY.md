@@ -564,3 +564,40 @@ semantic/vector search. Current-state authority still lives in main.
 CI exercises asset serving, credential/host protections and API
 fixtures. Browser interaction and accessibility still need manual or
 browser-automation verification before production use.
+
+
+## Codex character profiles and browser checks (Phase 7b)
+
+GET /v1/profile requires entity_id, optional canon, alias scope and
+limit (sections per document, 1–100). Profile is an indexed discovery
+route, not a new compiled character authority. Uses the canonical-name
+sheet naming convention only within the selected canon. Current mirrors
+are listed first among mirrors; matching older duplicates receive the
+superseded_mirror role and no present-status section previews. The
+explicit Phill/Mira stat sheet routes precede mirrors. Missing or
+ambiguous routes are not reconstructed. Sections have exact indexed
+locators and blobs, and open through the existing record endpoint.
+Coverage counts distinguish relationship pairs, current effective
+knowledge facts, historical assertions, knowledge transitions and
+indexed events. Zero means zero indexed results, not absence in canon.
+
+Character results open profiles directly; profile coverage cards link
+to corresponding scoped queries. Profile sections open in the existing
+source inspector. Historical point results present supporting and
+uncertain evidence separately; raw structured provenance remains
+available. Lock clears visible and hidden query inputs, revision and
+results; pagehide clears the tab on navigation/back-forward caching.
+Pagination keeps the displayed offset aligned with the requested page.
+No additional credentials or external assets.
+
+CI uses a test-only pinned Playwright package and Chromium on the 3.12
+job after the private corpus smoke test. tests/browser/codex_smoke.py
+runs a real local service, tests unlock failure/success, search and
+source inspection, profile navigation, real historical race and belief
+queries, canon invalidation, literal markup rendering, mobile overflow,
+memory-only authentication and lock/reload. Browser traffic is restricted
+to the loopback service. Dependency/browser installation uses the CI
+package/download services, but no private corpus is uploaded. No
+screenshots, traces or private browser artifacts are retained. This is
+a smoke test, not a complete usability, accessibility or penetration
+test. Local runtime remains standard-library-only.

@@ -19,6 +19,7 @@ const event=()=>field("event","Story event ID",{placeholder:"EVT-…",required:t
 const views=[
  {key:"search",title:"Search",description:"Literal full-text search across indexed evidence.",fields:[field("q","Search terms",{required:true,placeholder:"Name, skill, event…"}),select("kind","Source type",["","canon","reference","chapter","event_index","message","transcript_shard"]),select("role","Message role",["","user","assistant"]),field("package","Transcript package"),field("phrase","Exact phrase",{type:"checkbox"}),field("include_shared","Include shared sources",{type:"checkbox"}),limit()]},
  {key:"entities",title:"Characters & identities",description:"Browse canon-local entities and their scoped aliases. Identity is not a complete profile.",fields:[field("name","Exact name or alias"),field("scope","Alias scope"),limit()]},
+ {key:"profile",title:"Character profile",description:"Indexed current sheet and stat-sheet routes, plus evidence coverage. Not a merged biography.",fields:[{...entity(),required:true},field("scope","Alias scope"),field("limit","Sections per document",{type:"number",value:"50",min:1,max:100})]},
  {key:"events",title:"Events",description:"Indexed fights and experiments; participant labels are not proof of knowledge.",fields:[select("family","Family",["","fight","experiment"]),entity(),field("participant","Participant label"),field("tag","Tag"),field("event_id","Event ID"),field("status","Status"),limit()]},
  {key:"relationships",title:"Relationships",description:"Relationship evidence candidates, not automatically resolved relationship status.",fields:[entity(),field("other_id","Other entity ID"),limit()]},
  {key:"knowledge",title:"Current knowledge",description:"Explicit current knowledge assertions. Absence is unresolved.",fields:[entity(),field("fact_id","Fact ID"),field("q","Statement contains"),limit()]},
@@ -50,7 +51,8 @@ function invalidate(){
 }
 function lock(message="Locked"){
   invalidate();token="";health=null;el("workspace").hidden=true;el("unlock").hidden=false;
-  el("token").value="";el("connection").textContent=message;
+  el("token").value="";el("revision").textContent="";clear(el("canon"));clear(el("fields"));
+  el("view-title").textContent="";el("view-description").textContent="";el("connection").textContent=message;
 }
 async function request(endpoint,params,signal){
   const q=new URLSearchParams(params||{});
@@ -69,8 +71,9 @@ async function request(endpoint,params,signal){
   return answer.data;
 }
 function openView(key,prefill={}){
-  active=views.find(v=>v.key===key);
-  if(!active)return;
+  const view=views.find(v=>v.key===key);
+  if(!view)return;
+  active=view;
   invalidate();
   el("view-title").textContent=active.title;
   el("view-description").textContent=active.description+(active.noCanon?" Uses explicit/global canon scope.":"");
@@ -127,6 +130,7 @@ function renderRow(item,view,params){
   const actions=node("div",undefined,"actions");
   if(view==="search")action(actions,"Inspect source",()=>inspect(item,params));
   if(view==="entities"){
+    action(actions,"Open profile",()=>{openView("profile",{entity_id:item.entity_id,scope:params.scope});run(collect());});
     action(actions,"Relationships",()=>openView("relationships",{entity_id:item.entity_id}));
     action(actions,"Knowledge",()=>openView("knowledge",{entity_id:item.entity_id}));
     action(actions,"History",()=>openView("temporal-assertions",{subject:item.entity_id}));
@@ -142,11 +146,78 @@ function renderRow(item,view,params){
   if(actions.children.length)r.append(actions);
   r.append(details("Structured evidence and provenance",item));return r;
 }
+function renderProfile(data,params){
+  const card=node("div",undefined,"panel");
+  const who=data.identity;
+  card.append(node("h2",who.name),node("p",who.entity_id+" · "+data.canon,"meta"),
+    node("p",who.independent_personhood?"Indexed independent person":"Indexed projection or non-independent identity","meta"));
+  if(who.origin_id)card.append(node("p","Origin: "+who.origin_id,"meta"));
+  if(who.aliases?.length)card.append(node("p","Aliases: "+who.aliases.map(a=>a.label+(a.scope?" ("+a.scope+")":"")).join(", ")));
+  const counts=node("div",undefined,"profile-counts");
+  const links=[
+    ["relationship_pairs","Relationship pairs","relationships",{entity_id:who.entity_id}],
+    ["knowledge_assertions","Current knowledge facts","knowledge",{entity_id:who.entity_id}],
+    ["historical_assertions","Historical intervals","temporal-assertions",{subject:who.entity_id}],
+    ["knowledge_transitions","Knowledge transitions","knowledge-history",{holder:who.entity_id}],
+    ["indexed_events","Indexed events","events",{entity_id:who.entity_id}]
+  ];
+  for(const [key,label,view,prefill] of links){
+    const b=node("button",undefined,"secondary count-card");
+    b.type="button";b.append(node("strong",data.counts[key]),node("span",label));
+    b.addEventListener("click",()=>{openView(view,prefill);run(collect());});counts.append(b);
+  }
+  card.append(counts,node("p","Counts reflect indexed coverage only.","meta"));
+  const result=el("results");result.append(card);
+  if(!data.documents.length)result.append(node("p","No dedicated indexed sheet route. Use the identity and evidence views."));
+  const roles={stat_sheet:"Authoritative stat-sheet route",current_mirror:"Current character mirror",
+    historical_mirror:"Long-form historical mirror",superseded_mirror:"Older mirror — superseded for present status"};
+  for(const doc of data.documents){
+    const d=node("section",undefined,"panel");
+    d.append(node("h3",roles[doc.role]||doc.role),node("p",doc.path,"meta"),
+      node("p",doc.section_count+" indexed sections · "+doc.authority,"meta"));
+    if(doc.role==="superseded_mirror"){
+      d.append(node("p","Not used as a competing present-status source. Search historical evidence separately."));
+    }else{
+      const sectionList=node("div",undefined,"section-list");
+      for(const s of doc.sections){
+        const row=node("div",undefined,"section-row");
+        row.append(node("span",s.title),node("span","Lines "+s.line_start+"–"+s.line_end,"meta"));
+        action(row,"Inspect",()=>inspect(s,params));sectionList.append(row);
+      }
+      d.append(sectionList);
+      if(doc.sections_truncated)d.append(node("p","Section list limited; use search to locate additional evidence.","meta"));
+    }
+    result.append(d);
+  }
+  result.append(details("Full profile response",data));
+  el("status").textContent="Profile loaded.";
+}
+function pointEvidence(panel,data){
+  const groups=[["matches","Supported intervals"],["support","Maximal supported transitions"],
+    ["uncertain","Unresolved candidates"],["excluded","Excluded intervals"],
+    ["future","Future transitions"],["superseded","Superseded transitions"],["proof","Order proof"]];
+  for(const [key,label] of groups){
+    const list=data[key];
+    if(!Array.isArray(list)||!list.length)continue;
+    const d=node("details");d.append(node("summary",label+" ("+list.length+")"));
+    for(const row of list){
+      const article=node("article",undefined,"result");
+      article.append(node("h3",row.assertion_id||row.transition_id||((row.earlier_id&&row.later_id)?row.earlier_id+" → "+row.later_id:"Evidence")));
+      if(row.evidence)article.append(node("p",row.evidence));
+      if(row.source_path)article.append(node("p",row.source_path+(row.line_start?" · lines "+row.line_start+"–"+row.line_end:""),"meta"));
+      article.append(details("Proof and metadata",row));d.append(article);
+    }
+    if(key==="matches"||key==="support"||key==="uncertain")d.open=true;
+    panel.append(d);
+  }
+}
+
 function render(data,view,params){
   const results=el("results");clear(results);
   if(data.interpretation)results.append(node("p",data.interpretation,"notice"));
   if(data.ordering)results.append(node("p",data.ordering,"notice"));
   if(data.commit)results.append(node("p","Result revision: "+data.commit,"meta"));
+  if(view==="profile"){renderProfile(data,params);return;}
   const rows=data.results||data.changes||data.lineage;
   const panel=node("div",undefined,"panel");
   if(Array.isArray(rows)){
@@ -160,8 +231,8 @@ function render(data,view,params){
     if(data.value!==undefined&&data.value!==null)panel.append(node("p",JSON.stringify(data.value,null,2),"value"));
     if(data.belief!==undefined&&data.belief!==null)panel.append(node("p","Belief: "+JSON.stringify(data.belief),"value"));
     if(data.reason)panel.append(node("p",data.reason));
+    pointEvidence(panel,data);
     panel.append(details("Full result, evidence and uncertainty",data));
-    panel.lastChild.open=true;
     el("status").textContent="Query complete.";
   }
   results.append(panel);
@@ -170,6 +241,8 @@ function render(data,view,params){
   const supportsOffset=active.fields.some(f=>f.name==="offset");
   const next=page?page.next_offset:(supportsOffset&&Array.isArray(rows)&&rows.length===Number(params.limit||20)?Number(params.offset||0)+rows.length:null);
   lastNext=next;
+  const offsetInput=el("query-form").elements.namedItem("offset");
+  if(offsetInput)offsetInput.value=String(params.offset||0);
   el("pagination").hidden=!supportsOffset;
   el("prev").disabled=Number(params.offset||0)===0;
   el("next").disabled=next===null||next>100000;
@@ -203,6 +276,7 @@ async function inspect(item,params){
       node("p","Lines "+r.line_start+"–"+r.line_end+" · "+r.authority+" · "+(r.classification||"document"),"meta"),
       node("p","Blob "+r.blob,"meta"),node("div",r.body,"source-text"),
       details("Exact source metadata",{...r,body:undefined}));
+    if(window.matchMedia("(max-width:1100px)").matches)target.scrollIntoView({block:"start"});
   }catch(e){if(id===sourceGeneration&&e.name!=="AbortError"){if(e.status===401||e.status===409){lock("Reconnect required");showError(el("login-error"),e.message);}else showError(target,e.message);}}
 }
 el("login-form").addEventListener("submit",async e=>{
@@ -223,3 +297,6 @@ el("canon").addEventListener("change",()=>{openView(active.key);});
 el("query-form").addEventListener("submit",e=>{e.preventDefault();run(collect());});
 el("prev").addEventListener("click",()=>{if(lastParams)run({...lastParams,offset:Math.max(0,Number(lastParams.offset||0)-Number(lastParams.limit||20))});});
 el("next").addEventListener("click",()=>{if(lastParams&&lastNext!==null)run({...lastParams,offset:lastNext});});
+
+// Do not retain secrets or evidence when restored from back/forward cache.
+window.addEventListener("pagehide",()=>lock());

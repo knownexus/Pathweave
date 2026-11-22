@@ -637,6 +637,31 @@ class DiscoveryTests(unittest.TestCase):
                 server.shutdown()
                 thread.join(3)
 
+    def test_profile_current_mirror_and_canon_scope(self):
+        index="canons/ASCENDANT/character_sheets/00_Character_Sheets_INDEX.md"
+        self.write(index,"- current/Phill_Character_Sheet.md\n- Phill_Character_Sheet.md\n")
+        current="canons/ASCENDANT/character_sheets/current/Phill_Character_Sheet.md"
+        legacy="canons/ASCENDANT/character_sheets/Phill_Character_Sheet.md"
+        self.write(current,"# Phill\n## Current portrayal\nCurrent mirror text.\n")
+        self.write(legacy,"# Phill\n## Historical\nStale mirror text.\n")
+        self.write("canons/ASCENDANT/02_Phill_Stat_Sheet.md","# Stats\nCurrent numbers.\n")
+        self.write("canons/ROOT/character_sheets/current/Phill_Character_Sheet.md","# Different canon\n")
+        snap=self.commit()
+        build(snap,self.db)
+        data=query_index(self.db,"/v1/profile?entity_id=PHILL&limit=1",snap.sha)["data"]
+        self.assertEqual(data["identity"]["entity_id"],"PHILL")
+        self.assertEqual([d["role"] for d in data["documents"]],["stat_sheet","current_mirror","superseded_mirror"])
+        self.assertEqual(data["documents"][1]["path"],current)
+        self.assertTrue(data["documents"][1]["sections_truncated"])
+        self.assertEqual(data["documents"][2]["sections"],[])
+        hit=data["documents"][1]["sections"][0]
+        record=query_index(self.db,"/v1/record?"+urlencode({"path":hit["path"],"locator":hit["locator"]}),snap.sha)["data"]["record"]
+        self.assertEqual(record["blob"],hit["blob"])
+        with self.assertRaises(APIError):
+            query_index(self.db,"/v1/profile?entity_id=PHILL&canon=ROOT",snap.sha)
+        with self.assertRaises(APIError):
+            query_index(self.db,"/v1/profile?entity_id=PHILL&scope=academy&path=other",snap.sha)
+
 
 if __name__ == "__main__":
     unittest.main()
