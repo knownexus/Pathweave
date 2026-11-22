@@ -320,6 +320,12 @@ jobs:
           python -m pathweave_runtime.manage_discovery --sha "$SHA" --workspace "$WS" restore --name baseline.sqlite
           python -m pathweave_runtime.manage_discovery --sha "$SHA" --workspace "$WS" evaluate --out lexical.json
           rm -rf "$WS"
+      - name: Exercise isolated staging against full corpus
+        if: matrix.python-version == '3.12'
+        env:
+          PYTHONPATH: runtime
+          PYTHONDONTWRITEBYTECODE: '1'
+        run: python tests/continuity/staging_smoke.py
       - name: Install browser smoke-test dependency
         if: matrix.python-version == '3.12'
         run: |
