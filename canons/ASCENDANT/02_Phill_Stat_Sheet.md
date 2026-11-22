@@ -23,6 +23,10 @@
 | Cognition | 2,048 comfortable threads, each about twice as fast (see §1.3, ALT-SYNC-20261027-046) |
 | Unspent Free Points | 0 |
 
+**Owner-approved pure Eidolon embodiment (ALT-CANON-20261121-EIDOLON):** non-biological, cohesive, masculine void-black form of silver-white/violet filaments and a chest nexus; variable qualitative cohesion, normal tangible contact, direct sensation and resonant familiar voice. Damage disrupts manifested structure and remains real; shape changes do not restore Health. Ordinary force uses existing attributes; no new damage immunity, attack bonus, defensive multiplier or System skill. Full adopted description, four visual references, sensory/voice details and damage rules: [Phill — Pure Eidolon form](reference/Phill_Pure_Eidolon_Form.md). Applies to Phill only; elven biological manifestation and all current numerical mechanics remain unchanged.
+
+**Named Eidolon forms and voluntary morphology (ALT-CANON-20261121-EIDOLON-FORMS):** Elven Manifestation (biological); Eidolic Aspect (preferred humanoid pure form); Existential Nexus (unrestricted non-humanoid); The Singularity (compact); The Nebula (diffuse); The Bloom (unfurled); The Lattice (structured). His connected threads and wisps are body extensions and can be independently moved, reshaped, retracted, varied in cohesion/thickness/flexibility and visual brightness; additional manipulators use existing capacity and attributes. No fixed numerical range, limb count or size limit is established; no automatic multiplication of force, resources or independent avatars. Detailed descriptions and limitations: [Phill — Pure Eidolon form](reference/Phill_Pure_Eidolon_Form.md). Names are descriptive postures, not new System forms/skills. No change to stats, knowledge or saved scene.
+
 ### A2. Attributes
 
 | Attribute | Native | Equipment | **Effective** | Multiplier |
@@ -111,7 +115,7 @@ Percentage stack: base ×3.35 (10 + 30 + 10 + 5 + 30 + **150** percent, the last
 | Race | **Eidolon (A) — Level 500** (Perfect Evolution 21 Nov; Human (B) 351–499 before) |  
 | Class | **Assassin of the Unseen Conclusion — A-grade — Level 500** (from Relentless Hunter of the Living Principle 499) |  
 | B-grade Evolution Challenge | **Complete** — credited retroactively to the Nevermore Endless Labyrinth Section 275 victory over a True Peak B-grade |  
-| Latest Class skill gains | **21 Nov: [The Silence Before the Knife], [Avatars of the Unbroken Self], [The Killing Ground Without Horizon], [The Arsenal That Has Not Chosen], [The End That Consumes Its Roads]**; earlier [The Hunt Has No Prescribed Form] (DIVINE) and [The Hunt Proves Its Own Reach] (DIVINE), CP024; [Dominion of the Horizonless Hunt] (Mythical) evolution, CP024 |  
+| Latest Class skill gains | [The Hunt Has No Prescribed Form] (DIVINE) and [The Hunt Proves Its Own Reach] (DIVINE), CP024; [Dominion of the Horizonless Hunt] (Mythical) evolution, CP024 |  
 | Profession | **Maker of Independent Foundations — A-grade — Level 500** (from Crafter of Unbound Worth 499) |  
 | Bloodline | Sovereign of the Hunt (B-grade evolved, 1 Nov); **[The Self-Sown Voice]** (Unique Forged Bloodline, 20 Nov) |  
 | Affinities | Shadow / Darkness; Desolation |  

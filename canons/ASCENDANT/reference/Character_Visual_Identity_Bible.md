@@ -39,7 +39,7 @@ These values are identity-level visual canon where explicitly established.
 
 | Character | Height | Status | Notes |
 |---|---:|---|---|
-| **Phill** | **190 cm** | LOCKED | Tall lean hunter; wardrobe variable. **Pointed elven ears and subtly refined features since 21 Nov (story-established; awaiting Phill's visual ruling, see his lock §10)** |
+| **Phill** | **190 cm** (biological) | MULTIFORM / LOCKED | Eidolon; biological elven manifestation; pure forms have no fixed size |
 | **Jake Thayne** | **190 cm** | LOCKED | Same height as Phill; distinct face/eyes/hair |
 | **Caleb Thayne** | **189 cm** | LOCKED | Jake's younger brother; blue eyes, stubble |
 | **Aeon Clok** | **185 cm** | LOCKED | Slender human-presenting Watchmaker |
@@ -71,12 +71,14 @@ Do not use artistic composition as an excuse to permanently rescale identities.
 
 # 3. Locked cast router
 
-## 3.1 Phill — LOCKED
+## 3.1 Phill — MULTIFORM / LOCKED
 
-**Full lock:** `Phill_Visual_Identity_Lock.md`
+**Full locks:** `Phill_Visual_Identity_Lock.md` (biological identity); `Phill_Pure_Eidolon_Form.md` (seven named configurations and visual references).
 
-**Identity-critical summary:**
-- Human man, 31.
+**Current race:** Eidolon (A); biological Elven Manifestation retains the familiar identity below, with pointed ears. Pure form is void-black with silver-white/violet threads, and may be humanoid (Eidolic Aspect) or non-humanoid (Existential Nexus, The Singularity, The Nebula, The Bloom, The Lattice). Pure forms have no fixed height or biological facial requirements.
+
+**Identity-critical summary (biological appearance):**
+- Male biological appearance, 31-year-old identity; was human.
 - **190 cm**.
 - Tall, lean functional hunter build.
 - Fair/light complexion.

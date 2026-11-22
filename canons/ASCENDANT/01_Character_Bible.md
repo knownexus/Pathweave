@@ -156,6 +156,10 @@ Purpose:** This is the **living master character reference** for the ongoing Phi
 ## Phill
 
 ### Appearance  
+**Current A-grade visual/voice ruling (21 Nov, ALT-CANON-20261121-EIDOLON):** Phill's race is Eidolon (A); his deliberate elven manifestation retains biological anatomy. His pure form is a tall, athletic, vaguely masculine humanoid of matte void-black substance, luminous silver-white/deep-violet filaments, flowing hair-like tendrils and a radiant chest nexus, with no required organs or fixed outline. Touch is warm, silky and responsive; voice remains recognisable, masculine and subtly harmonically resonant. The full adopted appearance, four scenario references, contact, expression and voice are in [Phill — Pure Eidolon form](reference/Phill_Pure_Eidolon_Form.md). The human C-grade description below is historical, not current racial appearance.
+
+**Named form references (ALT-CANON-20261121-EIDOLON-FORMS):** Elven Manifestation, Eidolic Aspect, Existential Nexus, The Singularity, The Nebula, The Bloom and The Lattice. Connected filaments are voluntarily manipulable bodily extensions. All seven detailed descriptions, sensory continuity and limitations are in [reference/Phill_Pure_Eidolon_Form.md](reference/Phill_Pure_Eidolon_Form.md). Biological appearance retains its usual facial/height identity with pointed ears; the silver-haired elf concept illustration is not the default identity lock.
+
 A 31-year-old human man, C-grade. The source material does not dwell on physical description (no dedicated appearance passage exists in the raw log the way Mira's does in the original Roleplay Bible) — he is consistently written as unremarkable-looking relative to his capability, which is itself a minor running theme (people underestimate him on sight). He fights with a signature bow (his preferred weapon) and a pair of complementary short swords — one Shadow-oriented, one Desolation-oriented — and wears lightweight, personally-crafted C-grade hunting armor built for mobility over raw protection. For an extended stretch (Ch. 28–34ish) he also wore the reversible VEX fox-collar, becoming "Vex" — a fox-morphed version of himself with ears and a tail that Eve, among others, found extremely endearing.
 
 ### Personality traits  
@@ -1975,6 +1979,3 @@ Sources: `TX-ASC-20261108-001`–`-006` (owner export, 551 msgs; callbacks 163�
 - **Umbra:** supports the assassin Class; teases; Phill's avatar kisses her.
 - **Art:** the owner corrected Art's portrayal: loving, mischievous partner first, not a Vex Inc policy department. Fetches a ruler for his ears.
 - **Dina, Tonken, Aeon, the Wyrmgod, Valdemar, Eve, Artemis, Mira:** present for the evolution; Artemis calls him "Beren".
-
-## 21 November — skills and body after the evolution — ALT-SYNC-20261121-153
-- Phill's new skills (Class, Profession and Eidolon racial) are in `skill_sheets/Phill_Skills_Reference.md`; he is a concealment-and-convergence assassin who can field one avatar and wants to build a realm for his facility. Elven ears; he jokes about the "Thayne Elf lineage".
