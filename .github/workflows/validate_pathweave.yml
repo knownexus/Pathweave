@@ -306,6 +306,20 @@ jobs:
               assert set(fixture["summary"])=={"lexical","semantic","hybrid"}
               assert not fixture["summary"]["hybrid"]["complete_vector_coverage"]
           PY
+      - name: Smoke-test managed discovery workspace
+        if: matrix.python-version == '3.12'
+        env:
+          PYTHONPATH: runtime
+        run: |
+          set -euo pipefail
+          SHA="$(git rev-parse HEAD)"
+          WS="$RUNNER_TEMP/pathweave-managed"
+          python -m pathweave_runtime.manage_discovery --sha "$SHA" --workspace "$WS" refresh --vectors
+          python -m pathweave_runtime.manage_discovery --sha "$SHA" --workspace "$WS" doctor --integrity
+          python -m pathweave_runtime.manage_discovery --sha "$SHA" --workspace "$WS" backup --name baseline.sqlite
+          python -m pathweave_runtime.manage_discovery --sha "$SHA" --workspace "$WS" restore --name baseline.sqlite
+          python -m pathweave_runtime.manage_discovery --sha "$SHA" --workspace "$WS" evaluate --out lexical.json
+          rm -rf "$WS"
       - name: Install browser smoke-test dependency
         if: matrix.python-version == '3.12'
         run: |

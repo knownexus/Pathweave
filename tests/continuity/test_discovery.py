@@ -789,6 +789,46 @@ class DiscoveryTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError,"duplicate"):
             fuse(rows+rows,sem)
 
+    def test_managed_refresh_backup_restore_and_failure_isolation(self):
+        from pathweave_runtime.manage_discovery import Workspace, pinned, refresh, inspect, backup, restore
+        old=GitSnapshot.from_ref(self.repo)
+        ws=Workspace(self.root/"managed",self.repo,create=True)
+        self.assertFalse(inspect(ws,old)["ready"])
+        self.assertEqual(pinned(self.repo,old.sha).sha,old.sha)
+        with self.assertRaisesRegex(ValueError,"full"):
+            pinned(self.repo,"HEAD")
+        with self.assertRaisesRegex(ValueError,"outside"):
+            Workspace(self.repo/"bad",self.repo,create=True)
+        first=refresh(ws,old,vectors=True)
+        self.assertTrue(first["status"]["ready"])
+        self.assertEqual(first["status"]["vector_mapping"],"current")
+        backup_path=ws.root/"first.sqlite"
+        backup(ws,old,backup_path)
+        with self.assertRaises(ValueError):
+            backup(ws,old,backup_path)
+        with ws.locked():
+            with self.assertRaisesRegex(ValueError,"busy"):
+                refresh(ws,old)
+        self.write("canons/ASCENDANT/00_CURRENT_STATE.md","## New\nChanged state\n")
+        newer=self.commit()
+        result=refresh(ws,newer)
+        self.assertGreater(result["build"]["reused"],0)
+        self.assertEqual(result["status"]["vector_mapping"],"stale")
+        self.assertFalse(inspect(ws,old)["ready"])
+        with self.assertRaisesRegex(ValueError,"readiness"):
+            restore(ws,newer,backup_path)
+        self.assertTrue(inspect(ws,newer,True)["ready"])
+        # Invalid manifest payload causes staged build to fail without
+        # publishing it or destroying the previous successful index.
+        self.write(self.shard,self.payload+"corrupted")
+        invalid=self.commit()
+        with self.assertRaises(ValueError):
+            refresh(ws,invalid)
+        self.assertTrue(inspect(ws,newer,True)["ready"])
+        self.assertTrue(restore(ws,old,backup_path)["status"]["ready"])
+        self.assertEqual(inspect(ws,old)["vector_mapping"],"current")
+        self.assertFalse(inspect(ws,newer)["ready"])
+
 
 if __name__ == "__main__":
     unittest.main()
