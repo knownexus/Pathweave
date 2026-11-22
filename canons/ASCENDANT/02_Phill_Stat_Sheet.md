@@ -718,3 +718,8 @@ All dated addenda formerly here (the CP024 correction, index discoveries, the "c
 - **Cognition:** **491,520 threads** at his highest comfortable point (owner-stated; `EXP-ASC-0234`). The attribute tables were not recomputed for this.
 - **Filament clothing:** one thread per outfit; tested to about 2.5 km from the training hall (`EXP-ASC-0235`).
 - **Craft:** forged a [Quietus Field Longsword (Legendary, A-grade)] in five seconds; reduced one to D-grade with [Perfect Desolate Separation] (`EXP-ASC-0233`). Gave away the [Hearthhold Expedition Pavilion (Mythical)] (owner: completed off-screen, 22 Nov).
+
+## Cognitive architecture replaced — ALT-SYNC-20261122-155 (22 Nov, evening)
+- **New coordination architecture** (`EXP-ASC-0236`): an independent layer built with [The Shape of the Untouchable] and connected with [Interface Without Assimilation]; dependency-aware scheduling, predictive placement and adaptive reactive fallback. It coordinates the 491,520 threads; thoughts, memories and identity are unchanged. Safeguards: an independent overseer thread and a rollback interface Eve can fire; a save state of the previous configuration. Result: much less coordination overhead on dependency-heavy work, little change for independent work. Phill feels "quieter" and with more room to think.
+- **Save-state limits:** he can now save a target precisely (he can see what he restores); his own earlier limit was "as you were five minutes ago, including everyone inside you" (`EXP-ASC-0237`).
+- The attribute tables were not recomputed for this.

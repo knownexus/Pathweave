@@ -241,5 +241,7 @@
 | EXP-ASC-0233 | Forging a Quietus Field Longsword in five seconds, then reducing one to D-grade | craft demonstration | completed | Phill | TX-ASC-20261122-018 #0019 |
 | EXP-ASC-0234 | Re-architecting cognition to 491,520 threads | claim | stated on page by the owner; not independently tested | Phill | TX-ASC-20261122-010 #0008 |
 | EXP-ASC-0235 | How far Eidolon filament clothing can extend | test | completed | Phill; Umbra (reporting) | TX-ASC-20261122-007 #0010 |
+| EXP-ASC-0236 | Phill's optimised cognitive architecture, tested by save-state rollback | test | completed | Phill, Eve | TX-ASC-20261122-026 #0008 |
+| EXP-ASC-0237 | Saving Eve's causal state with an independent restoration reference | test | completed | Phill, Eve | TX-ASC-20261122-028 #0008 |
 
-235 entries.
+237 entries.

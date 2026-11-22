@@ -355,3 +355,7 @@ Like Section 2, this is **not a question Phill can answer**. It is a documented 
 - Where is the garden reception, and when exactly tomorrow?
 - Is the "redacted" Eidolic Aspect name ever revealed?
 - Can Phill sustain 491,520 threads in combat (the sheet has no test)?
+
+## Open questions — ALT-SYNC-20261122-155 (sources `TX-ASC-20261122-021`–`-030`, callbacks 295–297)
+- Did the new architecture earn a System notification?
+- Is Phill's non-Euclidean form real geometry or appearance (Villy's question)?

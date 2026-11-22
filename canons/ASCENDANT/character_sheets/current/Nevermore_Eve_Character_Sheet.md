@@ -105,3 +105,6 @@ Established Vex icon: **🏰** (`> 🏰 **Eve:** text`).
 
 ## 22 November — ALT-SYNC-20261122-154
 - Shares her architecture and a date with Phill; co-designs cognitive architectures; plays dungeon pranks; approved the Pavilion for Elara Venn's party; 0.10% shared bandwidth expanded to 10%+.
+
+## 22 November (evening) — ALT-SYNC-20261122-155
+- Her architecture was upgraded in an isolated part of Nevermore; Phill saved her causal state with an independent restoration reference only she controls; she holds the rollback for his new architecture.

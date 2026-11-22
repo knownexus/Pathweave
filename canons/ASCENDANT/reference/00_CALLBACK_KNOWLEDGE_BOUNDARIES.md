@@ -189,3 +189,6 @@ Chunk references are `<number> <date>`: callback files `057`–`061` exist for b
 ## Addition — ALT-SYNC-20261122-154
 | Phill is an Eidolon — `287`, `288`, `293` | The study attendees, **Novi**, and Elara Venn's party (told "I am an Eidolon"). **Not Caleb; not public.** |
 | The announcement plan — `289`, `290` | The study attendees and Novi. |
+
+## Addition — ALT-SYNC-20261122-155
+| The architecture replacement and Eve's save state — `295`–`297` | Phill and Eve; Villy felt the invocation. **Not the wider circle in detail.** |

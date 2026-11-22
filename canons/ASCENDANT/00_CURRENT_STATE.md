@@ -2,12 +2,12 @@
 
 **BRANCH GUARD:** ASCENDANT persistent canon only. Never use this state to update ROOT.
 
-**Current checkpoint:** ALT-CP-20261122-066 — Nevermore; Phill (Nebula form) and Eve redesigning their cognitive architectures; the engagement announcement is tomorrow
-**Latest sync attempt:** `ALT-SYNC-20261122-154` — PARTIAL (owner export "Refresh successful" 2026-11-22T13:38Z `TX-ASC-20261122-001`..`-020` indexed; older coverage/provenance remain PENDING).
+**Current checkpoint:** ALT-CP-20261122-067 — Phill's private study; Phill has a new cognitive architecture and is leading the circle to the training hall for a non-Euclidean demonstration
+**Latest sync attempt:** `ALT-SYNC-20261122-155` — PARTIAL (owner export "Refresh Scene State" 2026-11-22T21:08Z `TX-ASC-20261122-021`..`-030` indexed; older coverage/provenance remain PENDING).
 **Last complete safe-canon sync:** `ALT-SYNC-20261022-033`  
-**Saved endpoint:** `TX-ASC-20261122-020` msg 0028, **Nevermore**, a private region of Eve's architecture. Phill, in his Nebula form, and Eve are reviewing their architecture-test results. The rest of Phill's circle (Umbra, Jake, Villy, Aeon, the Wyrmgod, Valdemar, Art, Artemis, Mira, Dina, Tonken) are in his private study; his avatar was last giving Novi the library tour. The next turn is Phill's.
-**Scene status:** paused at the latest indexed evidence. New checkpoint `ALT-CP-20261122-066` at the endpoint.
-**Transcript source:** owner export "Refresh successful" (2026-11-22T13:38Z, 614 msgs) `TX-ASC-20261122-001`..`-020` (callbacks 287–294), continuing `ALT-CP-20261121-065`. Earlier: callbacks 265–286.
+**Saved endpoint:** `TX-ASC-20261122-030` msg 0014, **Phill's private study**. Phill (elf form) and Eve are back with the circle (Umbra, Jake, Villy, Aeon, the Wyrmgod, Valdemar, Art, Mira and the others); he has just shown a monstrous, overlaid-chord form and promised truly non-Euclidean ones. Valdemar is already heading for the training hall and the others are following. The next turn is Phill's.
+**Scene status:** paused at the latest indexed evidence. New checkpoint `ALT-CP-20261122-067` at the endpoint.
+**Transcript source:** owner export "Refresh Scene State" (2026-11-22T21:08Z, 125 msgs) `TX-ASC-20261122-021`..`-030` (callbacks 295–297), continuing `ALT-CP-20261122-066`. Earlier: callbacks 265–294.
 **Import provenance:** `reference/2026-11-15_Shadow_Model_Trust_And_Fiancee_Promotion.md` is the event record for the promoted sandbox; never quote the missing replies.
 **Rotation note:** the exact state before this rotation (including the superseded CP034 endpoint section, removed here so it can't be mistaken for a resume point) is in `state_archive/00_CURRENT_STATE_THROUGH_ALT-CP-20261113-051.md` (Git blob `afdf45c02ebb7c612de0c75049bccab9f989df51`); the CP033 state is in `state_archive/00_CURRENT_STATE_THROUGH_ALT-CP-20261102-033.md`. **The only resume point is the Resume instruction below.**
 
@@ -27,20 +27,20 @@ Phill's stats were reconciled at `ALT-SYNC-20261121-152` (21 Nov): Eidolon (A) 5
 - Jake Thayne's Academy seal was removed by Phill with Jake's approval when he put on the Aegis. Jake means to re-seal his combat experience before they go back, then take it off again for his fight with Phill.
 - The Aegis AI is **Horizon** (named by Jake, 2 November). The Aegis is the suit; Horizon is the AI.
 
-## Resume instruction — ALT-SYNC-20261122-154
+## Resume instruction — ALT-SYNC-20261122-155
 
-**Location:** Nevermore (a private region of Eve's architecture, in shared awareness). Private: real names.
+**Location:** Phill's private study (the training hall is the next stop). Private: real names.
 
-**Present:** Phill (Nebula form) and Eve. **Elsewhere:** the rest of the circle in Phill's private study; Novi with Phill's avatar (library tour); Elara Venn's party (Elara, Corin, Garran, Lysa, a rogue) in Nevermore.
+**Present:** Phill (elf form), Eve, Umbra, Jake, Villy, Aeon, the Wyrmgod, Valdemar, Art, Mira and the rest of the circle that was in the study. Novi was last with Phill's avatar on the library tour.
 
-**Just happened (callbacks 287–294):**
-- **Phill revealed he is an Eidolon** to the study, Novi and Elara's party. Forms (his "postures"): **Elf** (genuinely biological), the **Eidolic Aspect** (humanoid, featureless; name partly redacted to the room), **the Bloom, the Lattice, the Nebula, the Singularity** (down to 5 cm), the **Existential Nexus** (his natural one). He can look like others (Villy, Jake, Umbra) and redirected [The Abyss That Remembers You] to Villy for a game. He makes clothing from his filaments (one thread per outfit); tested to about **2.5 km** from the training hall.
-- **Cognition:** **491,520 threads** at his highest comfortable point (owner-stated): a dynamic clustered architecture. With Eve he is redesigning architectures: efficiency 100% of baseline, tested to 8,192 clusters, target 1,048,576.
-- **The announcement is tomorrow:** live through the faction networks, then a **garden reception**; Elf Phill, filament suits; **Novi** stands beside them; no political speeches. Novi has been told.
-- **Nevermore:** Phill and Eve pranked adventurers with dungeon notifications (a party dungeon). Phill gave **Elara Venn's party** the **[Hearthhold Expedition Pavilion (Mythical)]** for her expedition-dungeon design, offered **Vex Inc** jobs, and gave Garran a D-grade **Quietus Field Longsword**.
-- **Still pending:** the Caleb prank (Phill and Jake), the facility tour for Novi, Aeon's look at the 300:1 time dilation, the Dina arrangement.
+**Just happened (callbacks 295–297):**
+- **Phill's cognitive architecture was replaced** (with Eve, in Nevermore): an independent, dependency-aware, predictively scheduled coordination layer built with [The Shape of the Untouchable] and linked by [Interface Without Assimilation]; thoughts, memories and identity untouched. Thinking is **quieter**; **all 491,520 threads** accounted for. Tested by save-state rollback with an independent overseer thread; Eve holds the rollback interface (`EXP-ASC-0236`).
+- **Eve's architecture** was upgraded in an isolated, nonessential part of Nevermore after Phill saved her causal state and gave her an independent restoration reference she controls (`EXP-ASC-0237`). Nevermore is otherwise unchanged for now.
+- **"Full attention":** Phill gave Eve every thread at once.
+- **Non-Euclidean:** he showed a monstrous, discordant form and says he has truly non-Euclidean forms, plus one for Valdemar ("squeak with joy") and dragons ("flinch").
+- **Still pending:** the announcement tomorrow (garden reception), the Caleb prank, Novi's facility tour, Aeon's look at the 300:1 time dilation, the Dina arrangement.
 
-**Knowledge:** everyone in the study, Novi and Elara's party now know Phill is an Eidolon. **Caleb does not**, and nothing is public.
+**Knowledge:** the study knows the forms and the Eidolon; Caleb does not. Villy felt Phill invoke him.
 
 - **Carried over:**
   - The siege was won (`FIGHT-ASC-0214`). Valdemar's training is ongoing (`FIGHT-ASC-0216`).
@@ -54,4 +54,4 @@ Phill's stats were reconciled at `ALT-SYNC-20261121-152` (21 Nov): Eidolon (A) 5
   - **Phill:** a fresh B-grade. **Valdemar:** human.
   - **Jake** never says "Umby". Consent is proportionate (`07a` §25). The `07a` §17–24 anti-drift rules apply.
 
-**Exact endpoint** `TX-ASC-20261122-020` msg 0028 (in Nevermore): Eve brings up their latest experimental results: "We finished testing the semantic reconciliation architecture, but we identified another bottleneck immediately afterwards. Then someone started being particularly cuddly." Phill, in his Nebula form, is wrapped around her. The next turn is Phill's. No recap or advancement until RP resumes.
+**Exact endpoint** `TX-ASC-20261122-030` msg 0014 (in Phill's private study): Valdemar: "HA! NOW we're talking!" He starts towards the door. Villy: "You don't even know what he's going to show us." Valdemar: "Don't care! If the lad says he needs a training hall, it's worth seeing!" Jake gets up: "I prefer the training hall to explaining to the household why the study has become geometrically impossible." The next turn is Phill's. No recap or advancement until RP resumes.

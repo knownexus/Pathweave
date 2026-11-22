@@ -1990,3 +1990,10 @@ Continuing from CP039 (sources: `TX-ASC-20261108-001`–`-006` (owner export, 55
 3. **Cognition and Eve:** 491,520 threads; interface; into Nevermore.
 4. **Nevermore pranks:** dungeon notifications; Elara Venn's party and the Pavilion.
 5. **Endpoint (`ALT-CP-20261122-066`):** Phill and Eve in Nevermore.
+
+## 22 November (evening) — ALT-SYNC-20261122-155 / ALT-CP-20261122-067 (sources `TX-ASC-20261122-021`–`-030`, callbacks 295–297)
+1. **Nevermore:** placement tests; the continuity-preserving pitch.
+2. **The new architecture:** the save-state trial, the quiet, the benchmark.
+3. **Eve saved and upgraded:** the independent reference; "full attention".
+4. **The study:** the Lattice, a monstrous form, the move to the training hall.
+5. **Endpoint (`ALT-CP-20261122-067`):** Valdemar leads the way to the training hall.

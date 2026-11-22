@@ -159,3 +159,6 @@ Phill remains user-controlled for meaningful decisions, and cognition expands pr
 
 ## Update — ALT-SYNC-20261121-153 (21 Nov)
 - **Avatar allocation:** he can assign cognitive threads to an avatar (512 on the first manifestation; `TX-ASC-20261121-011` 0005) without severing them; the avatar thinks independently and memories can be shared live or reintegrated later. His own comfortable capacity (2,048 threads) is the reference.
+
+## Update — ALT-SYNC-20261122-155 (22 Nov, evening)
+- **Coordination layer replaced** with Eve (`EXP-ASC-0236`): independent, dependency-aware, predictively scheduled; overseer thread and Eve's rollback interface remain. 491,520 threads. Rolling back restores the old coordination and its background noise.
