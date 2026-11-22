@@ -59,3 +59,7 @@ Current Sacred evolution of the prior connection skill chain. Directional functi
 - A model is a tool for reasoning, not a person and not an information leak from the real character it models.
 
 For complete skill inventory, rarities and exact text, consult File 02 rather than extending this mirror by inference.
+
+## Update — ALT-SYNC-20261121-153 (21 Nov)
+- **Tenth Transcendence: [The Forged Origin]** (20 Nov): creates genuine new Bloodlines in compatible Truesouls at a price. See `skill_sheets/Phill_Skills_Reference.md`. The Transcendence count is **10**.
+- **Class and Profession evolved to A-grade on 21 Nov.** Core path skills that changed: [Unseen Hunter Beyond Notice] became [The Silence Before the Knife]; [Dominion of the Horizonless Hunt] became [The Killing Ground Without Horizon]; [Inheritance Without Possession] became [The Heir Without a Chain]. The Transcendences themselves are unchanged.

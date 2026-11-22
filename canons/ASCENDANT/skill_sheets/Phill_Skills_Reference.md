@@ -8,7 +8,7 @@
 
 **Maintenance:** a `[[sync]]` that adds, evolves or re-rates a skill updates the stat sheet first, then this file, in the same commit (`control/00h` §3).
 
-**Current through:** `ALT-SYNC-20261113-125`.
+**Current through:** `ALT-SYNC-20261121-153` (21 Nov: A-grade evolution, [The Forged Origin], class/profession skill selections).
 
 ## Quick index
 
@@ -23,6 +23,7 @@
 | [\[Precognative Analysis\]](#precognative-analysis) | Transcendent | Bloodline-born (Transcendence) |
 | [\[Stride Through Cause and Connection\]](#stride-through-cause-and-connection) | Transcendent | Class (Transcendence) |
 | [\[The Hunt Takes What Is Returned\]](#the-hunt-takes-what-is-returned) | Transcendent | Class (Transcendence) |
+| [\[The Forged Origin\]](#the-forged-origin) | Transcendent | Transcendence |
 | [\[The Hunter's Answer\]](#the-hunters-answer) | Transcendent | Transcendence |
 | [\[Wounds the Soul Remembers\]](#wounds-the-soul-remembers) | Transcendent | Class (Transcendence) |
 | [\[Archery of the Unwritten Hunt\]](#archery-of-the-unwritten-hunt) | Mythical | Class |
@@ -32,7 +33,7 @@
 | [\[Desolate Arcana\]](#desolate-arcana) | Legendary | Class |
 | [\[Desolate Horizon\]](#desolate-horizon) | Mythical | Class |
 | [\[Desolation of the Supporting Link\]](#desolation-of-the-supporting-link) | Mythical | Class |
-| [\[Dominion of the Horizonless Hunt\]](#dominion-of-the-horizonless-hunt) | Mythical | Class |
+| [\[The Killing Ground Without Horizon\]](#the-killing-ground-without-horizon) | Divine | Class (replaced [Dominion of the Horizonless Hunt]) |
 | [\[Fangs of Desolation\]](#fangs-of-desolation) | Ancient | Class |
 | [\[Mark of the Relentless Hunter\]](#mark-of-the-relentless-hunter) | Legendary | Class |
 | [\[Reinforcement of the Living Hunt\]](#reinforcement-of-the-living-hunt) | Mythical | Class |
@@ -41,13 +42,20 @@
 | [\[The Hunt Has No Prescribed Form\]](#the-hunt-has-no-prescribed-form) | Divine | Class |
 | [\[The Hunt Proves Its Own Reach\]](#the-hunt-proves-its-own-reach) | Divine | Class |
 | [\[Twin Fangs of the Relentless Hunt\]](#twin-fangs-of-the-relentless-hunt) | Ancient | Class |
-| [\[Unseen Hunter Beyond Notice\]](#unseen-hunter-beyond-notice) | Mythical | Class |
+| [\[The Silence Before the Knife\]](#the-silence-before-the-knife) | Sacred | Class (replaced [Unseen Hunter Beyond Notice]) |
+| [\[Avatars of the Unbroken Self\]](#avatars-of-the-unbroken-self) | Divine | Class |
+| [\[The Arsenal That Has Not Chosen\]](#the-arsenal-that-has-not-chosen) | Sacred | Class |
+| [\[The End That Consumes Its Roads\]](#the-end-that-consumes-its-roads) | Divine | Class (A-grade) |
 | [\[Appraisal of Form, Record, Path, and Function\]](#appraisal-of-form-record-path-and-function) | Mythical | Profession |
 | [\[Covenants of Living Connection\]](#covenants-of-living-connection) | Sacred | Profession |
 | [\[Equipment That Walks Beside the Path\]](#equipment-that-walks-beside-the-path) | Sacred | Profession |
 | [\[Form Follows the Living Legacy\]](#form-follows-the-living-legacy) | Mythical | Profession |
 | [\[Harmonization of Material and Record\]](#harmonization-of-material-and-record) | Legendary | Profession |
-| [\[Inheritance Without Possession\]](#inheritance-without-possession) | Sacred | Profession |
+| [\[The Heir Without a Chain\]](#the-heir-without-a-chain) | Divine | Profession (replaced [Inheritance Without Possession]) |
+| [\[A Principle Given Form\]](#a-principle-given-form) | Divine | Profession |
+| [\[The Shape of the Untouchable\]](#the-shape-of-the-untouchable) | Divine | Profession |
+| [\[The Form That Carries No Shape\]](#the-form-that-carries-no-shape) | Divine | Profession |
+| [\[The First Stone of a Sovereign Work\]](#the-first-stone-of-a-sovereign-work) | Divine | Profession (A-grade) |
 | [\[Interface Without Assimilation\]](#interface-without-assimilation) | Divine | Profession |
 | [\[Legacy of Worthy Prey\]](#legacy-of-worthy-prey) | Mythical | Profession |
 | [\[Perfect Desolate Separation\]](#perfect-desolate-separation) | Mythical | Profession |
@@ -58,11 +66,14 @@
 | [\[Adaptive Spirit of Man\]](#adaptive-spirit-of-man) | Unique | Race |
 | [\[Curious Spirit of Man\]](#curious-spirit-of-man) | Unique | Race |
 | [\[The Abyss That Remembers You\]](#the-abyss-that-remembers-you) | Divine | Race |
+| [\[Existence of Self-Written Truth\]](#existence-of-self-written-truth) | Unique | Race (Eidolon) |
+| [\[Potential Without Precedent\]](#potential-without-precedent) | Unique | Race (Eidolon) |
 | [\[Sovereign of the Hunt\]](#sovereign-of-the-hunt) | Unique | Bloodline |
+| [\[The Self-Sown Voice\]](#the-self-sown-voice) | Unique | Bloodline (Forged) |
 | [\[Shroud of the Primordial\]](#shroud-of-the-primordial) | Divine | Title ([Holder of a Primordial's True Blessing]) |
 | [Nascent Personal Authority — Principle-Bound](#nascent-personal-authority) | System recognition, not a skill | Phill's own standing |
 
-Class: [Relentless Hunter of the Living Principle] (B-grade). Profession: [Crafter of Unbound Worth] (B-grade). Race: Human (B). Bloodline: [Sovereign of the Hunt]. Blessing: True Blessing of Aeon Clok.
+Class: [Assassin of the Unseen Conclusion] (A-grade, level 500). Profession: [Maker of Independent Foundations] (A-grade, level 500). Race: [Eidolon (A)] (level 500). Bloodlines: [Sovereign of the Hunt] and [The Self-Sown Voice]. Blessing: True Blessing of Aeon Clok.
 
 [↑ Back to index](#quick-index)
 
@@ -70,7 +81,7 @@ Class: [Relentless Hunter of the Living Principle] (B-grade). Profession: [Craft
 
 ## Transcendences
 
-Nine confirmed.
+Ten confirmed ([The Forged Origin] added 20 Nov).
 
 **Price of Severance and the other prices (owner, 10 Nov):** [Desolation of Connection] originally cost Phill a random connection of equal value for every cut. His first use severed that cost. Of his eight later Transcendences, those whose price is collected after the effect had that link severed; those whose price is taken before activation had it looped, so activating them is the price. Which skill is which is not stated; do not invent prices.
 
@@ -127,6 +138,13 @@ Nine confirmed.
 - **Does:** when prey commits force, structure, power, position or consequence in response to the hunt (reaction forces, parries, deflections, reinforcement, barriers, retaliation, counterspells, redirected momentum), that response becomes material the hunt can keep, redirect, chain or repurpose. "The greater the prey's commitment to opposing the Hunt, the more it has given the Hunt to use."
 - **Limits:** creates no force, power or consequence that was never generated, and does not automatically overcome superior Records, authority or incompatible effects. Evolved from the Sacred [The Hunt Takes What Is Given].
 
+### The Forged Origin
+
+**Rarity:** Transcendent · established 20 Nov 2026 (`TX-ASC-20261120-013`)
+
+- **Does:** establishes a genuine, independently originated Bloodline through deliberate reconstruction of its underlying principles. An artificially developed capability, made by understanding and manual reproduction, becomes an innate expression of a **compatible Truesoul**, with its own identity, Records and potential. The bearer's own Records, not the source's, are its foundation.
+- **Limits:** does not transfer another's Bloodline, identity or Records. **Price:** each successful creation permanently sacrifices a proportionate portion of Phill's own Bloodline potential and accumulated Records of adaptation. First use: [The Self-Sown Voice]; price paid, collected before he could intervene. He believes he could intercept it next time; untested. Compatibility, consent and the recipient's independent identity are real constraints. Not public; no Vex Inc programme.
+
 ### The Hunter's Answer
 
 **Rarity:** Transcendent
@@ -147,7 +165,7 @@ Nine confirmed.
 
 ## Class skills
 
-Class: [Relentless Hunter of the Living Principle] (B-grade).
+Class: [Assassin of the Unseen Conclusion] (A-grade, level 500; evolved 21 Nov from [Relentless Hunter of the Living Principle]).
 
 The Transcendent class skills ([Convergence of the Relentless Hunt], [Stride Through Cause and Connection], [Instincts of the Unwritten Hunt], [Wounds the Soul Remembers]) are in section 1.
 
@@ -196,13 +214,6 @@ The Transcendent class skills ([Convergence of the Relentless Hunt], [Stride Thr
 
 - **Does:** with enough understanding, finds the relationships holding up a hostile phenomenon and aims Desolation at those dependencies.
 - **Limits:** needs that understanding first. Evolved from [Desolation's Answer].
-
-### Dominion of the Horizonless Hunt
-
-**Rarity:** Mythical
-
-- **Does:** a broad Shadow battlefield shroud, hostile to light, outside perception, foreign mana structures and persistent hostile effects.
-- **Limits:** the System catching up to shadow manipulation Phill already did by hand; it did not create that manual work. Evolved from [Night Without Horizon] (Legendary).
 
 ### Fangs of Desolation
 
@@ -257,12 +268,40 @@ The Transcendent class skills ([Convergence of the Relentless Hunt], [Stride Thr
 
 - **Does:** an adaptive paired-short-sword framework: complementary blades, fast exploitation, transition and pressure.
 
-### Unseen Hunter Beyond Notice
+### The Silence Before the Knife
 
-**Rarity:** Mythical
+**Rarity:** Sacred · Level 380 selection, 21 Nov (evolved from Mythical [Unseen Hunter Beyond Notice], which it replaces)
 
-- **Does:** concealment that attacks each observer channel separately (sight, mana, sound, scent, disturbance, continuity, informational priority) and may plant plausible false evidence.
-- **Limits:** not absolute invisibility.
+- **Does:** keeps and enhances concealment across sight, sound, scent, mana, physical disturbance, continuity and informational priority (including plausible false evidence), and adds **Concealment of Hostility** (preparations and developing attacks hidden from danger senses and hostile-intent detection), **The Innocent Moment** (an action stays recognisable as ordinary as it develops into an attack, until its hostile nature can no longer be concealed against the observer's perception and Records) and **Unified Concealment** (the methods operate together, so suppressing one detection channel exposes another less).
+- **Limits:** not absolute invisibility; stronger perception and Records contest it.
+
+### The Killing Ground Without Horizon
+
+**Rarity:** Divine · Level 440 selection, 21 Nov (evolved from Mythical [Dominion of the Horizonless Hunt], which it replaces)
+
+- **Does:** keeps battlefield concealment, Shadow manipulation, hostile-light suppression, sensory disruption and interference with foreign magical structures, and adds **Distributed Offensive Territory** (within an established Killing Ground any valid position his Shadow reaches can be an origin point for compatible Class attacks, weapon manifestations and movement techniques), **Everywhere Is the Ambush** (several offensive preparations held across the domain at once, limited by his cognition, resources and control) and **Unified Killing Ground**.
+- **Limits:** new interactions with other skills remain subject to compatibility and opposing Records.
+
+### Avatars of the Unbroken Self
+
+**Rarity:** Divine · Level 410 selection, 21 Nov
+
+- **Does:** one existence, many bodies, no borrowed identity. Supports **1 additional physical avatar** (more through mastery) as another expression of the same continuing self, anchored to his original Truesoul and Records. **Independent cognition** (he allocates his own threads to it; first used with **512**), **memory reintegration** (share senses and memories live, or let it accumulate its own until they reconcile) and **compatible Class and Profession skills** are supported.
+- **Limits:** no multiplication of his Truesoul. Shared attributes, Record support and the consequences of an avatar's destruction are **untested**. It is a System-recognised manifestation, unlike his Shadow constructs.
+
+### The Arsenal That Has Not Chosen
+
+**Rarity:** Sacred · Level 470 selection, 21 Nov (previously declined at Mythical as [Uncommitted Arsenal of the Hunt]; no existing skill replaced)
+
+- **Does:** **Unwritten Commitment** (several viable offensive continuations behind one initiated action, committing at the last mechanically valid moment), **Persistent Possibilities** (unused compatible preparations survive across exchanges while their conditions hold) and **Convergent Execution** (compatible components of separately prepared continuations combine into one final attack).
+- **Limits:** only genuinely viable, compatible preparations; conditions must remain valid.
+
+### The End That Consumes Its Roads
+
+**Rarity:** Divine · A-grade Class skill gained with [Assassin of the Unseen Conclusion] (21 Nov)
+
+- **Does:** during a genuine hunt, establish a single **execution event** by sacrificing multiple authentic, independently prepared attack avenues; their compatible power, positioning and hunt-relevant Records converge into one committed attack.
+- **Limits:** every contribution is spent whether it succeeds or fails; imaginary opportunities, duplicate attacks and shared dependencies cannot be counted; no impossible routes; stronger Records and defences can contest it.
 
 [↑ Back to index](#quick-index)
 
@@ -270,7 +309,7 @@ The Transcendent class skills ([Convergence of the Relentless Hunt], [Stride Thr
 
 ## Profession skills
 
-Profession: [Crafter of Unbound Worth] (B-grade).
+Profession: [Maker of Independent Foundations] (A-grade, level 500; evolved 21 Nov from [Crafter of Unbound Worth]). The Profession selections at levels 380–470 gave [The Heir Without a Chain], [A Principle Given Form], [The Shape of the Untouchable] and [The Form That Carries No Shape] (selection 4's result notification is not on page; its offer text is used).
 
 ### Appraisal of Form, Record, Path, and Function
 
@@ -305,12 +344,40 @@ Profession: [Crafter of Unbound Worth] (B-grade).
 
 - **Does:** joins materials through physical and magical compatibility and how their Records express.
 
-### Inheritance Without Possession
+### The Heir Without a Chain
 
-**Rarity:** Sacred
+**Rarity:** Divine · Profession selection 1 of 4, 21 Nov (upgraded from Sacred [Inheritance Without Possession], which it replaces; that skill came on 1 Nov from [Perfect Harvest of Worthy Prey])
 
-- **Does:** recognises a separable legacy in a valid source and guides it straight into a compatible creation, without Phill claiming it first and without the inheritor becoming the source's continuation. It can carry proven qualities, principles, affinities, Record-bearing truths, tendencies or unfinished purpose. The source may stay intact, give up what is passed on, or be consumed for a deeper inheritance.
-- **Limits:** cannot copy souls, Paths, skills, identities, ownership, authority, relationships or other inseparable Records; creates neither consent nor compatibility; cannot preserve what no longer exists. Evolved Epic → Sacred on 1 Nov from [Perfect Harvest of Worthy Prey] while crafting [Troublebug].
+- **Does:** preserves the legitimate transfer of a **separable legacy** into a compatible creation without ownership, and now supports inheritance of genuinely separable **developmental potential**, so the successor develops the inherited quality along its own independent Path.
+- **Limits:** cannot duplicate exclusive identity, Truesoul, non-transferable skills or personal Authority, and creates neither consent nor compatibility. Phill intends to test it with the restored Records of Yip of Yore (not yet done).
+
+### A Principle Given Form
+
+**Rarity:** Divine · Profession selection 2 of 4
+
+- **Does:** establishes original functional principles in crafted creations through genuine discovery and experimentation; once coherent, supported and demonstrated, a principle can become a persistent foundation and a reproducible family of techniques.
+- **Limits:** no arbitrary physical laws, Authority, Transcendences or completed inventions.
+
+### The Shape of the Untouchable
+
+**Rarity:** Divine · Profession selection 3 of 4
+
+- **Does:** establishes persistent, coherent **nonmaterial crafted works** (information architectures, persistent magical processes, relationship networks) on genuine magical, informational, relational or Record-bearing foundations; they can be embodied in material creations without necessarily breaking their continuity.
+- **Limits:** legitimate anchors, energy, continuity and structural support required; produces no souls, free resources, arbitrary laws or unsupported concepts.
+
+### The Form That Carries No Shape
+
+**Rarity:** Divine · Profession selection 4 of 4
+
+- **Does:** defines abstract, System-recognised **functional designs** that can be realised through different compatible material, magical or Record-bearing implementations (**One Meaning, Many Forms**), helps judge whether an implementation is valid (**The Valid Implementation**) and preserves functional identity and legitimately transferable operating Records through a genuine transition between implementations (**Continuity Through Translation**).
+- **Limits:** no universal substrate; each needs its resources and capabilities; cannot translate exclusive Authorities, innate Bloodlines, Transcendences or fundamentally incompatible operations; independent instances remain separate creations.
+
+### The First Stone of a Sovereign Work
+
+**Rarity:** Divine · A-grade Profession skill gained with [Maker of Independent Foundations] (21 Nov)
+
+- **Does:** constructs a foundational structure for a persistent, **independently operating Crafted Domain**: its initial principles, resources and governing architecture. With genuinely engineered sustaining systems it continues without his mana, presence or ownership, and develops its own legitimate Records.
+- **Limits:** independence gives no unlimited energy, automatic intelligence, **Divine Realm** or divine Authority; independent beings keep their own identities. Phill wants to build a realm and move his facility into it.
 
 ### Interface Without Assimilation
 
@@ -363,7 +430,7 @@ Profession: [Crafter of Unbound Worth] (B-grade).
 
 ## Race skills
 
-Race: Human (B).
+Race: [Eidolon (A)] (level 500; Perfect Evolution 21 Nov; Human (B) before). **[Adaptive Spirit of Man] and [Curious Spirit of Man] carry over** with their B-grade benefits (owner-confirmed, 21 Nov); no A-grade upgrade is applied.
 
 ### Adaptive Spirit of Man
 
@@ -391,6 +458,20 @@ Race: Human (B).
 
 ---
 
+### Existence of Self-Written Truth
+
+**Rarity:** Unique · Race ([Eidolon (A)])
+
+- **Does:** genuinely established adaptations, principles and capabilities can become foundational characteristics of the Eidolon's existence rather than external abilities; the racial body develops alongside his discoveries instead of waiting for the next evolution.
+- **Limits:** requires genuine understanding, effort and Records; no automatic or arbitrary characteristics.
+
+### Potential Without Precedent
+
+**Rarity:** Unique · Race ([Eidolon (A)])
+
+- **Does:** racial potential is not restricted by ancestral traits or species templates; new innate capabilities, affinities, perception, physiology and hereditary potential can emerge through genuine personal development. Previously established capabilities remain unless relinquished.
+- **Limits:** no established template to draw on; the Eidolon is not immortal, omnipotent or able to manifest arbitrary traits. Biological reproduction is possible and children may inherit Bloodlines.
+
 ## Sovereign of the Hunt
 
 **Bloodline** · **Rarity:** Unique
@@ -403,6 +484,13 @@ Race: Human (B).
 [↑ Back to index](#quick-index)
 
 ---
+
+## The Self-Sown Voice
+
+**Bloodline** · **Rarity:** Unique · Forged Bloodline (20 Nov 2026)
+
+- **Does:** an innate faculty for perceiving and communicating with botanical life, independent of external translation structures and of [Sovereign of the Hunt]; it persists even when he stops operating the construct he built. Reach and development follow his experiences, Truesoul and Records.
+- **Limits:** does not reproduce Dina's Bloodline, identity or Records. It cost part of [Sovereign of the Hunt]'s adaptive potential and dormant adaptation Records.
 
 ## Shroud of the Primordial
 

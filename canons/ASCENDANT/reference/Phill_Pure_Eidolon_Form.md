@@ -1,4 +1,4 @@
-**BRANCH GUARD: ASCENDANT only.**
+**BRANCH GUARD:** ASCENDANT persistent canon only. Never use this file to update ROOT.
 # Phill — Pure Eidolon form
 
 **Status:** owner-approved canon ruling, 21 November 2026 (ALT-CANON-20261121-EIDOLON). Source: this OOC design conversation, including the four generated scenario references and owner requests "Make this and the descriptions of the 4 images, canon". The visual references describe poses and environments, not historical events. This dossier is the detail explicitly adopted by the stat sheet and Character Bible. No story advancement, new System skill, numerical modifier, or disclosure to any character is implied.
