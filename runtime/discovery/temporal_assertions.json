@@ -360,6 +360,30 @@
       "end_kind": "open",
       "source_path": "canons/ASCENDANT/transcripts/sessions/2026-11-02/TX-ASC-20261102-011/shard-001_messages-0001-0058.md",
       "evidence": "[Relentless Hunt]Legendary → Ancient"
+    },
+    {
+      "canon": "ASCENDANT",
+      "assertion_id": "PHILL-UMBRA-NOT-ENGAGED",
+      "subject": "PHILL",
+      "predicate": "relationship.umbra.engagement",
+      "value": "not_engaged",
+      "valid_from": "EVT-PHILL-MARRIAGE-WISH",
+      "valid_until": "EVT-PHILL-ENGAGEMENT",
+      "end_kind": "event",
+      "source_path": "canons/ASCENDANT/04_Timeline.md",
+      "evidence": "**This is initially a hope, not an engagement**"
+    },
+    {
+      "canon": "ASCENDANT",
+      "assertion_id": "PHILL-UMBRA-ENGAGED",
+      "subject": "PHILL",
+      "predicate": "relationship.umbra.engagement",
+      "value": "engaged_not_married",
+      "valid_from": "EVT-PHILL-ENGAGEMENT",
+      "valid_until": null,
+      "end_kind": "open",
+      "source_path": "canons/ASCENDANT/03_Relationship_Map.md",
+      "evidence": "**Current status: fiancés (engaged), NOT married.**"
     }
   ]
 }

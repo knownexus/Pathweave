@@ -98,6 +98,76 @@
       "title": "Profession level-380 selection — The Heir Without a Chain",
       "source_path": "canons/ASCENDANT/transcripts/sessions/2026-11-21/TX-ASC-20261121-015/shard-001_messages-0001-0006.md",
       "evidence": "| 380 | [The Heir Without a Chain] | Divine |"
+    },
+    {
+      "canon": "ASCENDANT",
+      "node_id": "EVT-PHILL-MARRIAGE-WISH",
+      "title": "Private wish for marriage — not a proposal",
+      "source_path": "canons/ASCENDANT/04_Timeline.md",
+      "evidence": "**This is initially a hope, not an engagement**"
+    },
+    {
+      "canon": "ASCENDANT",
+      "node_id": "EVT-PHILL-ENGAGEMENT",
+      "title": "First accepted proposal — Phill and Umbra become engaged",
+      "source_path": "canons/ASCENDANT/transcripts/sessions/2026-11-09/TX-ASC-20261109-009/shard-001_messages-0001-0019.md",
+      "evidence": "Vi: \"Yes, Phill. I will be your wife.\""
+    },
+    {
+      "canon": "ASCENDANT",
+      "node_id": "EVT-PHILL-ENGAGEMENT-MIRA",
+      "title": "Mira learns of the engagement",
+      "source_path": "canons/ASCENDANT/transcripts/sessions/2026-11-09/TX-ASC-20261109-015/shard-001_messages-0001-0081.md",
+      "evidence": "Mira: \"You got engaged...\""
+    },
+    {
+      "canon": "ASCENDANT",
+      "node_id": "EVT-PHILL-SECOND-PROPOSAL",
+      "title": "Second proposal in Umbra's Realm — engagement reaffirmed",
+      "source_path": "canons/ASCENDANT/04_Timeline.md",
+      "evidence": "The excessive proposal in Umbra's Realm, then the children talk."
+    },
+    {
+      "canon": "ASCENDANT",
+      "node_id": "EVT-PHILL-ENGAGEMENT-EVE",
+      "title": "Eve learns of the engagement",
+      "source_path": "canons/ASCENDANT/transcripts/sessions/2026-11-10/TX-ASC-20261110-002/shard-001_messages-0001-0094.md",
+      "evidence": "Eve: \"You proposed.\""
+    },
+    {
+      "canon": "ASCENDANT",
+      "node_id": "EVT-PHILL-ENGAGEMENT-VILLY-VIRIDIA",
+      "title": "Villy and Viridia told of engagement",
+      "source_path": "canons/ASCENDANT/04_Timeline.md",
+      "evidence": "The engagement told to Villy and Viridia."
+    },
+    {
+      "canon": "ASCENDANT",
+      "node_id": "EVT-PHILL-RECIPROCAL-PROPOSAL",
+      "title": "Umbra proposes back; Phill accepts",
+      "source_path": "canons/ASCENDANT/04_Timeline.md",
+      "evidence": "**Umbra proposes back and Phill says yes**."
+    },
+    {
+      "canon": "ASCENDANT",
+      "node_id": "EVT-PHILL-ENGAGEMENT-ARTEMIS",
+      "title": "Artemis told of engagement",
+      "source_path": "canons/ASCENDANT/04_Timeline.md",
+      "evidence": "**Artemis is told of the engagement** in her living room"
+    },
+    {
+      "canon": "ASCENDANT",
+      "node_id": "EVT-PHILL-ENGAGEMENT-ART",
+      "title": "Art told privately at the duck pond",
+      "source_path": "canons/ASCENDANT/03_Relationship_Map.md",
+      "evidence": "**Phill ↔ Art:** told of the engagement privately at the duck-pond gazebo, last of his partners by design"
+    },
+    {
+      "canon": "ASCENDANT",
+      "node_id": "EVT-PHILL-ELVEN-RETURN",
+      "title": "Return with elven manifestation; actual Eidolon identity withheld",
+      "source_path": "canons/ASCENDANT/transcripts/sessions/2026-11-21/TX-ASC-20261121-023/shard-001_messages-0001-0009.md",
+      "evidence": "Not one of them has been told what Phill actually selected."
     }
   ],
   "edges": [
@@ -205,6 +275,83 @@
       "later_id": "EVT-PHILL-B-ALIGNED-PEAK",
       "source_path": "canons/ASCENDANT/transcripts/sessions/2026-11-21/TX-ASC-20261121-015/shard-001_messages-0001-0006.md",
       "evidence": "Current Profession: [Crafter of Unbound Worth], B-grade Level 499. A-grade evolution has not begun."
+    },
+    {
+      "canon": "ASCENDANT",
+      "earlier_id": "EVT-PHILL-INHERITANCE-EVOLUTION",
+      "later_id": "EVT-PHILL-MARRIAGE-WISH",
+      "source_path": "canons/ASCENDANT/04_Timeline.md",
+      "evidence": "## 9 November: quiet future, billiards eulogy, Caleb's link proposal, and engagement — ALT-SYNC-20261109-102"
+    },
+    {
+      "canon": "ASCENDANT",
+      "earlier_id": "EVT-PHILL-MARRIAGE-WISH",
+      "later_id": "EVT-PHILL-ENGAGEMENT",
+      "source_path": "canons/ASCENDANT/04_Timeline.md",
+      "evidence": "They discuss a **hypothetical** proposal and the meaning of an independent marriage respecting partners, daughter, Court business and personal autonomy. Phill then **actually kneels**"
+    },
+    {
+      "canon": "ASCENDANT",
+      "earlier_id": "EVT-PHILL-ENGAGEMENT",
+      "later_id": "EVT-PHILL-ENGAGEMENT-MIRA",
+      "source_path": "canons/ASCENDANT/04_Timeline.md",
+      "evidence": "Phill and Umbra teleport to Mira's and tell her about the engagement."
+    },
+    {
+      "canon": "ASCENDANT",
+      "earlier_id": "EVT-PHILL-ENGAGEMENT-MIRA",
+      "later_id": "EVT-PHILL-SECOND-PROPOSAL",
+      "source_path": "canons/ASCENDANT/03_Relationship_Map.md",
+      "evidence": "**Phill ↔ Mira:** she witnessed the proposal and the causal dinner; her future talk with Phill is still open."
+    },
+    {
+      "canon": "ASCENDANT",
+      "earlier_id": "EVT-PHILL-SECOND-PROPOSAL",
+      "later_id": "EVT-PHILL-ENGAGEMENT-EVE",
+      "source_path": "canons/ASCENDANT/04_Timeline.md",
+      "evidence": "The excessive proposal in Umbra's Realm, then the children talk.\n   - The causal dinner and kitchen.\n   - The redirected kiss.\n2. **Nevermore and the library (`-002`).**\n   - Phill tells Eve of the engagement."
+    },
+    {
+      "canon": "ASCENDANT",
+      "earlier_id": "EVT-PHILL-ENGAGEMENT-EVE",
+      "later_id": "EVT-PHILL-ENGAGEMENT-VILLY-VIRIDIA",
+      "source_path": "canons/ASCENDANT/04_Timeline.md",
+      "evidence": "## 10 November: facility tour continued; Villy's request — ALT-SYNC-20261110-107 / ALT-CP-20261110-044"
+    },
+    {
+      "canon": "ASCENDANT",
+      "earlier_id": "EVT-PHILL-ENGAGEMENT-VILLY-VIRIDIA",
+      "later_id": "EVT-PHILL-RECIPROCAL-PROPOSAL",
+      "source_path": "canons/ASCENDANT/04_Timeline.md",
+      "evidence": "## 11–12 November: Umbra and Artemis told; the Court wager; the Technique Tournament"
+    },
+    {
+      "canon": "ASCENDANT",
+      "earlier_id": "EVT-PHILL-RECIPROCAL-PROPOSAL",
+      "later_id": "EVT-PHILL-ENGAGEMENT-ARTEMIS",
+      "source_path": "canons/ASCENDANT/04_Timeline.md",
+      "evidence": "**Umbra proposes back and Phill says yes**.\n- **Artemis is told of the engagement** in her living room"
+    },
+    {
+      "canon": "ASCENDANT",
+      "earlier_id": "EVT-PHILL-ENGAGEMENT-ARTEMIS",
+      "later_id": "EVT-PHILL-ENGAGEMENT-ART",
+      "source_path": "canons/ASCENDANT/03_Relationship_Map.md",
+      "evidence": "**Phill ↔ Art:** told of the engagement privately at the duck-pond gazebo, last of his partners by design"
+    },
+    {
+      "canon": "ASCENDANT",
+      "earlier_id": "EVT-PHILL-ENGAGEMENT-ART",
+      "later_id": "EVT-PHILL-TRANSCENDENCE-10",
+      "source_path": "canons/ASCENDANT/04_Timeline.md",
+      "evidence": "## 20 November — ALT-SYNC-20261120-149 / ALT-CP-20261120-064"
+    },
+    {
+      "canon": "ASCENDANT",
+      "earlier_id": "EVT-PHILL-A-RACE",
+      "later_id": "EVT-PHILL-ELVEN-RETURN",
+      "source_path": "canons/ASCENDANT/transcripts/sessions/2026-11-21/TX-ASC-20261121-023/shard-001_messages-0001-0009.md",
+      "evidence": "As his physical manifestation settles into place, Phill deliberately guides its development."
     }
   ]
 }

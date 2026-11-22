@@ -176,7 +176,7 @@ jobs:
                   for predicate, grade in states.items():
                       result = fact_at(db, "PHILL", predicate, event, canon="ASCENDANT")
                       assert result["state"] == "SUPPORTED" and result["value"]["grade"] == grade, (event,predicate,result["state"])
-              assert len(assertion_history(db, subject="PHILL", canon="ASCENDANT")["results"]) == 25
+              assert len(assertion_history(db, subject="PHILL", canon="ASCENDANT")["results"]) == 27
               assert not assertion_history(db, subject="PHILL", canon="ROOT")["results"]
               expected_harvest = {
                   "EVT-PHILL-B-RACE":"ANCIENT",
@@ -194,4 +194,19 @@ jobs:
                   for event, rarity in (("EVT-PHILL-B-RACE","LEGENDARY"),("EVT-PHILL-B-RARITY-AUDIT","ANCIENT")):
                       result = fact_at(db,"PHILL","skill."+skill,event,canon="ASCENDANT")
                       assert result["state"] == "SUPPORTED" and result["value"]["rarity"] == rarity
+              from pathweave_runtime.knowledge_history import knowledge_at, knowledge_history
+              for event, status in (("EVT-PHILL-MARRIAGE-WISH","not_engaged"),("EVT-PHILL-ENGAGEMENT","engaged_not_married"),("EVT-PHILL-SECOND-PROPOSAL","engaged_not_married"),("EVT-PHILL-RECIPROCAL-PROPOSAL","engaged_not_married"),("EVT-PHILL-ELVEN-RETURN","engaged_not_married")):
+                  result = fact_at(db,"PHILL","relationship.umbra.engagement",event,canon="ASCENDANT")
+                  assert result["state"]=="SUPPORTED" and result["value"]==status
+              for holder, event in (("JAKE_THAYNE","EVT-PHILL-ENGAGEMENT"),("CALEB_THAYNE","EVT-PHILL-ENGAGEMENT"),("MIRA","EVT-PHILL-ENGAGEMENT-MIRA"),("NEVERMORE_EVE","EVT-PHILL-ENGAGEMENT-EVE"),("VILLY","EVT-PHILL-ENGAGEMENT-VILLY-VIRIDIA"),("GODDESS_ARTEMIS","EVT-PHILL-ENGAGEMENT-ARTEMIS"),("ART","EVT-PHILL-ENGAGEMENT-ART")):
+                  assert knowledge_at(db,holder,"phill-umbra-engagement",event,canon="ASCENDANT")["state"]=="KNOWN", holder
+              assert knowledge_at(db,"ART","phill-umbra-engagement","EVT-PHILL-ENGAGEMENT-EVE",canon="ASCENDANT")["state"]=="UNRESOLVED"
+              assert knowledge_at(db,"PHILL","phill-actual-a-race","EVT-PHILL-ELVEN-RETURN",canon="ASCENDANT")["state"]=="KNOWN"
+              assert fact_at(db,"PHILL","race","EVT-PHILL-ELVEN-RETURN",canon="ASCENDANT")["value"]["name"]=="Eidolon"
+              for holder in ("JAKE_THAYNE","UMBRA","NEVERMORE_EVE","GODDESS_ARTEMIS","ART","MIRA","DINA"):
+                  result = knowledge_at(db,holder,"phill-actual-a-race","EVT-PHILL-ELVEN-RETURN",canon="ASCENDANT")
+                  assert result["state"]=="BELIEVED" and result["belief"]=="Elf (A)", holder
+              assert knowledge_at(db,"CALEB_THAYNE","phill-actual-a-race","EVT-PHILL-ELVEN-RETURN",canon="ASCENDANT")["state"]=="UNRESOLVED"
+              assert len(knowledge_history(db,canon="ASCENDANT")["results"])==21
+              assert not knowledge_history(db,canon="ROOT")["results"]
           PY
