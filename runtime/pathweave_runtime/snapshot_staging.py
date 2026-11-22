@@ -1,0 +1,108 @@
+"""Offline discovery against explicitly selected local Git commits.
+
+No remote fetch, server, model, production credentials or canon writes.
+The caller is responsible for authenticity of its local repository and build.
+"""
+from contextlib import contextmanager
+from dataclasses import replace
+from pathlib import Path
+import re
+import secrets
+import tempfile
+from urllib.parse import urlencode
+
+from .canon import GitSnapshot
+from .discovery import build
+from .discovery_api import query_index
+from .environment import IsolationError
+from .isolated_host import IsolatedHost
+from .local_staging import _fixture_environment
+
+
+def _snapshot(repo, sha):
+    if not isinstance(sha, str) or not re.fullmatch(r"[0-9a-f]{40}", sha):
+        raise IsolationError("explicit full local commit required")
+    snap = GitSnapshot.from_ref(repo, sha)
+    if snap.sha != sha:
+        raise IsolationError("local commit mismatch")
+    return snap
+
+
+class SnapshotStaging:
+    """Single-threaded local harness; not a hosted authentication service."""
+    def __init__(self, workspace, repo, canon_sha, runtime_sha):
+        self.workspace = Path(workspace)
+        self._repo = Path(repo).resolve(strict=True)
+        self._runtime_sha = _snapshot(self._repo, runtime_sha).sha
+        self._resource = secrets.token_hex(12)
+        self._key = secrets.token_bytes(32)
+        self._sessions = set()
+        self._closed = False
+        self._host, self._db = self._build(canon_sha)
+
+    def _build(self, sha):
+        snap = _snapshot(self._repo, sha)
+        # Fresh database per candidate; failed builds never replace active data.
+        path = self.workspace / (secrets.token_hex(16)+".sqlite")
+        report = build(snap, path)
+        if report["commit"] != sha:
+            raise IsolationError("index build pin mismatch")
+        query_index(path, "/v1/health", sha)
+        config = replace(_fixture_environment("development", self._runtime_sha,
+                                              self._resource), canon_sha=sha)
+        baseline = _fixture_environment("production", self._runtime_sha, "fixture")
+
+        def read(query, pin):
+            target = "/v1/search?" + urlencode({"q": query, "limit": 20})
+            return query_index(path, target, pin)
+
+        def evaluate(query, pin):
+            result = read(query, pin)
+            return {"authority": "discovery_only", "indexed_commit": pin,
+                    "returned_matches": len(result["data"]["results"]),
+                    "limit": 20}
+
+        return IsolatedHost(config, baseline, self._runtime_sha, sha,
+                            self._key, read, evaluate), path
+
+    def _ensure_open(self):
+        if self._closed:
+            raise IsolationError("snapshot harness closed")
+
+    @property
+    def canon_sha(self):
+        self._ensure_open()
+        return self._host.loaded_canon_sha
+
+    def open_session(self):
+        self._ensure_open()
+        sid = secrets.token_urlsafe(24)
+        token = self._host.open_session(sid)
+        self._sessions.add(sid)
+        return sid, token
+
+    def dispatch(self, operation, sid, token, request):
+        self._ensure_open()
+        if not isinstance(sid, str) or sid not in self._sessions:
+            raise IsolationError("unknown local session")
+        return self._host.dispatch(operation, authenticated_session_id=sid,
+                                   token=token, request=request)
+
+    def refresh(self, sha):
+        self._ensure_open()
+        host, db = self._build(sha)
+        self._host, self._db = host, db
+
+    def close(self):
+        self._sessions.clear()
+        self._closed = True
+
+
+@contextmanager
+def snapshot_staging(repo, canon_sha, runtime_sha):
+    with tempfile.TemporaryDirectory(prefix="pathweave-snapshot-") as workspace:
+        service = SnapshotStaging(workspace, repo, canon_sha, runtime_sha)
+        try:
+            yield service
+        finally:
+            service.close()
