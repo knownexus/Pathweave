@@ -98,7 +98,7 @@ jobs:
           done
 
   continuity-tests:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     strategy:
       fail-fast: false
       matrix:
@@ -271,6 +271,24 @@ jobs:
           assert result["data"]["value"]["name"]=="Eidolon"
           PY
           node --check runtime/pathweave_runtime/codex/app.js
+          python - <<'PY'
+          import os, subprocess
+          from pathlib import Path
+          from pathweave_runtime.discovery import connect
+          from pathweave_runtime.vector_discovery import initialize, prepare, embed_batch, import_batch, semantic_search
+          db=Path(os.environ["RUNNER_TEMP"])/"pathweave-discovery.sqlite"
+          sha=subprocess.check_output(["git","rev-parse","HEAD"],text=True).strip()
+          report=initialize(db,sha)
+          assert report["chunks"]>1000
+          with connect(db,readonly=True) as conn:
+              packet=prepare(conn,sha,"ci-fixture-only",3,limit=4)
+          assert len(packet["items"])==4
+          import_batch(db,packet,embed_batch(packet,lambda texts:[[1,0,0] for _ in texts]))
+          with connect(db,readonly=True) as conn:
+              result=semantic_search(conn,sha,"ci-fixture-only",[1,0,0],allow_partial=True)
+              assert result["results"] and not result["coverage"]["complete"]
+              assert all(r["canon"]=="ASCENDANT" for r in result["results"])
+          PY
       - name: Install browser smoke-test dependency
         if: matrix.python-version == '3.12'
         run: |

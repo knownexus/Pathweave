@@ -601,3 +601,55 @@ package/download services, but no private corpus is uploaded. No
 screenshots, traces or private browser artifacts are retained. This is
 a smoke test, not a complete usability, accessibility or penetration
 test. Local runtime remains standard-library-only.
+
+
+## Vector discovery (Phase 8a)
+
+Optional provider-neutral exact cosine ranking. No embedding service is
+configured or contacted by default. vector_discovery initializes a chunk
+mapping in the existing private SQLite index at one explicit full SHA.
+Every indexed record is split into 1800 Unicode-character windows with
+200-character overlap; inputs are title, two newlines, and exact window.
+The SHA-256 of this exact input keys normalized float32 cache entries
+within an explicitly labelled model/configuration space. Model labels
+must distinguish provider, version, dimensions and any preprocessing/
+query-vs-document instructions. Equal dimensions do not imply compatibility.
+No claims of ANN indexing, semantic quality or embedding-provider support.
+
+    PYTHONPATH=runtime python -m pathweave_runtime.vector_discovery --db .git/pathweave-discovery.sqlite --ref <full-sha> initialize
+    PYTHONPATH=runtime python -m pathweave_runtime.vector_discovery --db .git/pathweave-discovery.sqlite --ref <full-sha> prepare --model <model-config> --dimension 768 --canon ASCENDANT --out /private/embedding-packet.json
+    PYTHONPATH=runtime python -m pathweave_runtime.vector_discovery --db .git/pathweave-discovery.sqlite --ref <full-sha> import --packet /private/embedding-packet.json --response /private/embedding-response.json
+
+Use an explicitly selected local or trusted host embedder. The Python
+embed_batch(packet, embedder) helper passes only the document strings
+to the injected callable (list of strings -> equally sized list of vectors).
+Offline response schema: schema=pathweave-vector/v1, packet_digest, model,
+dimension, responses=[{input_hash,vector}]. These bind a complete batch;
+no silently dropped entries. Source text, locator, blob, scope and index
+SHA are verified on import. Invalid dimensions, zero/nonfinite vectors,
+different completions or stale inputs fail atomically. Prepare again to
+retrieve missing hashes; already imported identical inputs are reused.
+A fresh mapping is mandatory after an index rebuild at another commit;
+unchanged exact inputs reuse cache, changed inputs need embeddings.
+Old cached embeddings remain private derived data and should be removed
+by deleting/rebuilding the private database when no longer needed.
+
+    PYTHONPATH=runtime python -m pathweave_runtime.vector_discovery --db .git/pathweave-discovery.sqlite --ref <full-sha> status --model <model-config> --canon ASCENDANT
+    PYTHONPATH=runtime python -m pathweave_runtime.vector_discovery --db .git/pathweave-discovery.sqlite --ref <full-sha> search --model <model-config> --canon ASCENDANT --query-vector /private/query-vector.json
+
+Query-vector file: {"model":"<model-config>","vector":[...]} from the
+same configured embedding space using its appropriate query instructions.
+Require complete selected-scope chunk coverage by default; opt in to
+--allow-partial explicitly. Scope is applied before ranking, shared
+sources only with --include-shared; optional kind/role/package filters.
+Exact cosine scan has bounded scalar work and returns the best matching
+chunk per record with original text, byte/line offsets, source blob and
+authority labels. Similarity is retrieval ranking, not factual support,
+knowledge, verified relevance or calibrated confidence. No vector data
+or generated embedding packets should be committed or exposed publicly.
+CI uses synthetic deterministic vectors only to verify plumbing, source
+binding, revision reuse and scope. Codex/API integration and hybrid
+ranking come next; actual model evaluation remains separate.
+
+Browser CI runner is pinned to ubuntu-24.04 for the existing Playwright
+version, because ubuntu-latest advanced to an unsupported 26.04 image.

@@ -662,6 +662,80 @@ class DiscoveryTests(unittest.TestCase):
         with self.assertRaises(APIError):
             query_index(self.db,"/v1/profile?entity_id=PHILL&scope=academy&path=other",snap.sha)
 
+    def test_vector_index_revision_scope_and_exact_provenance(self):
+        from pathweave_runtime.vector_discovery import initialize, prepare, embed_batch, import_batch, semantic_search, status
+        snap=GitSnapshot.from_ref(self.repo)
+        build(snap,self.db)
+        initialize(self.db,snap.sha)
+        def next_batch():
+            with connect(self.db,readonly=True) as db:
+                return prepare(db,snap.sha,"fixture-v1",3,limit=2)
+        def embed(texts):
+            # Deterministic synthetic vectors exercise retrieval mechanics,
+            # not semantic relevance or real embedding quality.
+            return [[1,0,0] if "Shadownet" in t else [0,1,0] for t in texts]
+        packet=next_batch()
+        response=embed_batch(packet,embed)
+        self.assertEqual(import_batch(self.db,packet,response)["added"],len(packet["items"]))
+        self.assertEqual(import_batch(self.db,packet,response)["added"],0)
+        with connect(self.db,readonly=True) as db:
+            with self.assertRaisesRegex(ValueError,"coverage incomplete"):
+                semantic_search(db,snap.sha,"fixture-v1",[1,0,0])
+        for _ in range(100):
+            packet=next_batch()
+            if not packet["items"]:
+                break
+            import_batch(self.db,packet,embed_batch(packet,embed))
+        else:
+            self.fail("fixture batching did not terminate")
+        with connect(self.db,readonly=True) as db:
+            self.assertTrue(status(db,snap.sha,"fixture-v1")["complete"])
+            result=semantic_search(db,snap.sha,"fixture-v1",[1,0,0])
+            hit=result["results"][0]
+            self.assertIn("Shadownet",hit["excerpt"])
+            self.assertEqual(hit["canon"],"ASCENDANT")
+            self.assertEqual(hit["score"],1)
+            record=db.execute("SELECT body FROM record WHERE path=? AND locator=?",(hit["path"],hit["locator"])).fetchone()[0]
+            self.assertEqual(record[hit["chunk_char_start"]:hit["chunk_char_end"]],hit["excerpt"])
+            with self.assertRaisesRegex(ValueError,"coverage incomplete"):
+                semantic_search(db,snap.sha,"fixture-v1",[1,0,0],canon="ROOT")
+            with self.assertRaisesRegex(ValueError,"zero"):
+                semantic_search(db,snap.sha,"fixture-v1",[0,0,0])
+        self.write("canons/ASCENDANT/00_CURRENT_STATE.md","## New\nUnique new material\n")
+        new=self.commit()
+        build(new,self.db)
+        with connect(self.db,readonly=True) as db:
+            with self.assertRaisesRegex(ValueError,"stale"):
+                status(db,new.sha,"fixture-v1")
+        initialize(self.db,new.sha)
+        with connect(self.db,readonly=True) as db:
+            state=status(db,new.sha,"fixture-v1")
+            self.assertGreater(state["embedded"],0)
+            self.assertGreater(state["missing"],0)
+
+    def test_vector_batch_binding_and_atomic_invalid_response(self):
+        from pathweave_runtime.vector_discovery import initialize, prepare, embed_batch, import_batch, status
+        snap=GitSnapshot.from_ref(self.repo)
+        build(snap,self.db)
+        initialize(self.db,snap.sha)
+        with connect(self.db,readonly=True) as db:
+            packet=prepare(db,snap.sha,"fixture-v1",2)
+        response=embed_batch(packet,lambda texts:[[1,1] for _ in texts])
+        response["responses"][-1]["vector"]=[0,0]
+        with self.assertRaisesRegex(ValueError,"zero"):
+            import_batch(self.db,packet,response)
+        with connect(self.db,readonly=True) as db:
+            self.assertEqual(status(db,snap.sha,"fixture-v1")["embedded"],0)
+        response=embed_batch(packet,lambda texts:[[1,1] for _ in texts])
+        bad=json.loads(json.dumps(packet))
+        bad["items"][0]["text"]="tampered"
+        bad["packet_digest"]=digest({k:v for k,v in bad.items() if k!="packet_digest"})
+        response["packet_digest"]=bad["packet_digest"]
+        with self.assertRaisesRegex(ValueError,"differs"):
+            import_batch(self.db,bad,response)
+        with connect(self.db,readonly=True) as db:
+            self.assertEqual(status(db,snap.sha,"fixture-v1")["embedded"],0)
+
 
 if __name__ == "__main__":
     unittest.main()
