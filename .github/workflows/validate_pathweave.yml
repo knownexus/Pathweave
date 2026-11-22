@@ -320,6 +320,28 @@ jobs:
           python -m pathweave_runtime.manage_discovery --sha "$SHA" --workspace "$WS" restore --name baseline.sqlite
           python -m pathweave_runtime.manage_discovery --sha "$SHA" --workspace "$WS" evaluate --out lexical.json
           rm -rf "$WS"
+      - name: Exercise isolated staging against full corpus
+        if: matrix.python-version == '3.12'
+        env:
+          PYTHONPATH: runtime
+          PYTHONDONTWRITEBYTECODE: '1'
+        run: python tests/continuity/staging_smoke.py
+      - name: Exercise offline staging CLI benchmark
+        if: matrix.python-version == '3.12'
+        env:
+          PYTHONPATH: runtime
+          PYTHONDONTWRITEBYTECODE: '1'
+        run: |
+          SHA="$(git rev-parse HEAD)"
+          python -m pathweave_runtime.staging_cli --runtime-sha "$SHA" --canon-sha "$SHA" benchmark --k 10
+      - name: Prepare offline historical critic suites
+        if: matrix.python-version == '3.12'
+        env:
+          PYTHONPATH: runtime
+        run: |
+          SHA="$(git rev-parse HEAD)"
+          python -m pathweave_runtime.staging_cli --runtime-sha "$SHA" --canon-sha "$SHA" historical --suite regression
+          python -m pathweave_runtime.staging_cli --runtime-sha "$SHA" --canon-sha "$SHA" historical --suite heldout
       - name: Install browser smoke-test dependency
         if: matrix.python-version == '3.12'
         run: |
