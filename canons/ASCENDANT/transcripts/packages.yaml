@@ -2663,6 +2663,56 @@ packages:
     date: 2026-11-22
     manifest: transcripts/sessions/2026-11-22/TX-ASC-20261122-020/manifest.yaml
     semantic_index: done
+  - order: 542
+    id: TX-ASC-20261122-021
+    date: 2026-11-22
+    manifest: transcripts/sessions/2026-11-22/TX-ASC-20261122-021/manifest.yaml
+    semantic_index: pending
+  - order: 543
+    id: TX-ASC-20261122-022
+    date: 2026-11-22
+    manifest: transcripts/sessions/2026-11-22/TX-ASC-20261122-022/manifest.yaml
+    semantic_index: pending
+  - order: 544
+    id: TX-ASC-20261122-023
+    date: 2026-11-22
+    manifest: transcripts/sessions/2026-11-22/TX-ASC-20261122-023/manifest.yaml
+    semantic_index: pending
+  - order: 545
+    id: TX-ASC-20261122-024
+    date: 2026-11-22
+    manifest: transcripts/sessions/2026-11-22/TX-ASC-20261122-024/manifest.yaml
+    semantic_index: pending
+  - order: 546
+    id: TX-ASC-20261122-025
+    date: 2026-11-22
+    manifest: transcripts/sessions/2026-11-22/TX-ASC-20261122-025/manifest.yaml
+    semantic_index: pending
+  - order: 547
+    id: TX-ASC-20261122-026
+    date: 2026-11-22
+    manifest: transcripts/sessions/2026-11-22/TX-ASC-20261122-026/manifest.yaml
+    semantic_index: pending
+  - order: 548
+    id: TX-ASC-20261122-027
+    date: 2026-11-22
+    manifest: transcripts/sessions/2026-11-22/TX-ASC-20261122-027/manifest.yaml
+    semantic_index: pending
+  - order: 549
+    id: TX-ASC-20261122-028
+    date: 2026-11-22
+    manifest: transcripts/sessions/2026-11-22/TX-ASC-20261122-028/manifest.yaml
+    semantic_index: pending
+  - order: 550
+    id: TX-ASC-20261122-029
+    date: 2026-11-22
+    manifest: transcripts/sessions/2026-11-22/TX-ASC-20261122-029/manifest.yaml
+    semantic_index: pending
+  - order: 551
+    id: TX-ASC-20261122-030
+    date: 2026-11-22
+    manifest: transcripts/sessions/2026-11-22/TX-ASC-20261122-030/manifest.yaml
+    semantic_index: pending
 active_spool:
   id: TX-ASC-LIVE-001
   path: canons/ASCENDANT/transcript_archive/live_spools/12_LIVE_RAW_TRANSCRIPT_PART17.md
