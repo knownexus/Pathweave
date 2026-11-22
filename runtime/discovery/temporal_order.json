@@ -49,6 +49,55 @@
       "title": "Perfect Evolution completed — Eidolon (A)",
       "source_path": "canons/ASCENDANT/transcripts/sessions/2026-11-21/TX-ASC-20261121-023/shard-001_messages-0001-0009.md",
       "evidence": "Race: [Eidolon (A)] has reached level 500"
+    },
+    {
+      "canon": "ASCENDANT",
+      "node_id": "EVT-PHILL-TRANSCENDENCE-8",
+      "title": "Eighth Transcendence — Instincts of the Unwritten Hunt",
+      "source_path": "canons/ASCENDANT/04_Timeline.md",
+      "evidence": "**[Instincts of the Unwritten Hunt] — MYTHICAL → TRANSCENDENT**, Phill's eighth confirmed Transcendence."
+    },
+    {
+      "canon": "ASCENDANT",
+      "node_id": "EVT-PHILL-TRANSCENDENCE-9",
+      "title": "Ninth Transcendence — Stride Through Cause and Connection",
+      "source_path": "canons/ASCENDANT/04_Timeline.md",
+      "evidence": "The System evolved Divine `[Stride Along the Paths Between]` into Transcendent `[Stride Through Cause and Connection]`"
+    },
+    {
+      "canon": "ASCENDANT",
+      "node_id": "EVT-PHILL-SHADOWED-ASSEMBLY-UPGRADE",
+      "title": "Shadowed Assembly upgrades to Legendary",
+      "source_path": "canons/ASCENDANT/02_Phill_Stat_Sheet.md",
+      "evidence": "**Upgraded from ANCIENT** on building the Shadownet translator"
+    },
+    {
+      "canon": "ASCENDANT",
+      "node_id": "EVT-PHILL-B-RARITY-AUDIT",
+      "title": "B-grade Class and Profession displayed-rarity audit",
+      "source_path": "canons/ASCENDANT/transcripts/sessions/2026-11-02/TX-ASC-20261102-011/shard-001_messages-0001-0058.md",
+      "evidence": "Skill functionality is unchanged by rarity adjustment.Displayed rarity reduced[Arrow of Desolation]Legendary → Ancient"
+    },
+    {
+      "canon": "ASCENDANT",
+      "node_id": "EVT-PHILL-INHERITANCE-EVOLUTION",
+      "title": "Perfect Harvest evolves into Inheritance Without Possession",
+      "source_path": "canons/ASCENDANT/transcripts/sessions/2026-11-02/TX-ASC-20261102-011/shard-001_messages-0001-0058.md",
+      "evidence": "Skill evolution requirements fulfilled.[Perfect Harvest of Worthy Prey] (Epic) → [Inheritance Without Possession] (Sacred)"
+    },
+    {
+      "canon": "ASCENDANT",
+      "node_id": "EVT-PHILL-TRANSCENDENCE-10",
+      "title": "Tenth Transcendence — The Forged Origin",
+      "source_path": "canons/ASCENDANT/transcripts/sessions/2026-11-20/TX-ASC-20261120-013/shard-001_messages-0001-0011.md",
+      "evidence": "> Skill Gained: [The Forged Origin (Transcendent)]"
+    },
+    {
+      "canon": "ASCENDANT",
+      "node_id": "EVT-PHILL-HEIR-EVOLUTION",
+      "title": "Profession level-380 selection — The Heir Without a Chain",
+      "source_path": "canons/ASCENDANT/transcripts/sessions/2026-11-21/TX-ASC-20261121-015/shard-001_messages-0001-0006.md",
+      "evidence": "| 380 | [The Heir Without a Chain] | Divine |"
     }
   ],
   "edges": [
@@ -93,6 +142,69 @@
       "later_id": "EVT-PHILL-A-RACE",
       "source_path": "canons/ASCENDANT/transcripts/sessions/2026-11-21/TX-ASC-20261121-022/shard-001_messages-0001-0011.md",
       "evidence": ">  Profession — [Maker of Independent Foundations] — Complete\n>\n>  Race — Selection Pending"
+    },
+    {
+      "canon": "ASCENDANT",
+      "earlier_id": "EVT-PHILL-TRANSCENDENCE-8",
+      "later_id": "EVT-PHILL-TRANSCENDENCE-9",
+      "source_path": "canons/ASCENDANT/02_Phill_Stat_Sheet.md",
+      "evidence": "[Instincts of the Unwritten Hunt] eighth; [Stride Through Cause and Connection] ninth"
+    },
+    {
+      "canon": "ASCENDANT",
+      "earlier_id": "EVT-PHILL-TRANSCENDENCE-9",
+      "later_id": "EVT-PHILL-B-CLASS",
+      "source_path": "canons/ASCENDANT/04_Timeline.md",
+      "evidence": "B-grade Class evolution to [Relentless Hunter of the Living Principle] level 350"
+    },
+    {
+      "canon": "ASCENDANT",
+      "earlier_id": "EVT-PHILL-B-CLASS",
+      "later_id": "EVT-PHILL-SHADOWED-ASSEMBLY-UPGRADE",
+      "source_path": "canons/ASCENDANT/04_Timeline.md",
+      "evidence": "Shadow Realm: Ori and Vey named, Shadowchat created, Phill proposed and then built a resonance-to-text translator"
+    },
+    {
+      "canon": "ASCENDANT",
+      "earlier_id": "EVT-PHILL-SHADOWED-ASSEMBLY-UPGRADE",
+      "later_id": "EVT-PHILL-B-PROFESSION",
+      "source_path": "canons/ASCENDANT/02_Phill_Stat_Sheet.md",
+      "evidence": "B-grade evolution chosen 1 Nov: [Crafter of Unbound Worth]"
+    },
+    {
+      "canon": "ASCENDANT",
+      "earlier_id": "EVT-PHILL-B-RACE",
+      "later_id": "EVT-PHILL-B-RARITY-AUDIT",
+      "source_path": "canons/ASCENDANT/transcripts/sessions/2026-11-02/TX-ASC-20261102-011/shard-001_messages-0001-0058.md",
+      "evidence": "Skill Rarity Adjustment Initiated.As Phill's Grade has increased"
+    },
+    {
+      "canon": "ASCENDANT",
+      "earlier_id": "EVT-PHILL-B-RARITY-AUDIT",
+      "later_id": "EVT-PHILL-INHERITANCE-EVOLUTION",
+      "source_path": "canons/ASCENDANT/transcripts/sessions/2026-11-02/TX-ASC-20261102-011/shard-001_messages-0001-0058.md",
+      "evidence": "the B-grade rarity audit we just completed already reduced [Perfect Harvest of Worthy Prey] to Epic"
+    },
+    {
+      "canon": "ASCENDANT",
+      "earlier_id": "EVT-PHILL-INHERITANCE-EVOLUTION",
+      "later_id": "EVT-PHILL-TRANSCENDENCE-10",
+      "source_path": "canons/ASCENDANT/02_Phill_Stat_Sheet.md",
+      "evidence": "**Rarity:** TRANSCENDENT · established 20 Nov 2026"
+    },
+    {
+      "canon": "ASCENDANT",
+      "earlier_id": "EVT-PHILL-TRANSCENDENCE-10",
+      "later_id": "EVT-PHILL-HEIR-EVOLUTION",
+      "source_path": "canons/ASCENDANT/02_Phill_Stat_Sheet.md",
+      "evidence": "**Profession selection 1 of 4, 21 Nov.** Replaces Sacred [Inheritance Without Possession]"
+    },
+    {
+      "canon": "ASCENDANT",
+      "earlier_id": "EVT-PHILL-HEIR-EVOLUTION",
+      "later_id": "EVT-PHILL-B-ALIGNED-PEAK",
+      "source_path": "canons/ASCENDANT/transcripts/sessions/2026-11-21/TX-ASC-20261121-015/shard-001_messages-0001-0006.md",
+      "evidence": "Current Profession: [Crafter of Unbound Worth], B-grade Level 499. A-grade evolution has not begun."
     }
   ]
 }

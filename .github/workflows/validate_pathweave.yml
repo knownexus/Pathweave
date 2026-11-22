@@ -176,6 +176,22 @@ jobs:
                   for predicate, grade in states.items():
                       result = fact_at(db, "PHILL", predicate, event, canon="ASCENDANT")
                       assert result["state"] == "SUPPORTED" and result["value"]["grade"] == grade, (event,predicate,result["state"])
-              assert len(assertion_history(db, subject="PHILL", canon="ASCENDANT")["results"]) == 8
+              assert len(assertion_history(db, subject="PHILL", canon="ASCENDANT")["results"]) == 25
               assert not assertion_history(db, subject="PHILL", canon="ROOT")["results"]
+              expected_harvest = {
+                  "EVT-PHILL-B-RACE":"ANCIENT",
+                  "EVT-PHILL-B-RARITY-AUDIT":"EPIC",
+                  "EVT-PHILL-INHERITANCE-EVOLUTION":"SACRED",
+                  "EVT-PHILL-HEIR-EVOLUTION":"DIVINE",
+              }
+              for event, rarity in expected_harvest.items():
+                  result = fact_at(db, "PHILL", "skill.harvest", event, canon="ASCENDANT")
+                  assert result["state"] == "SUPPORTED" and result["value"]["rarity"] == rarity, (event,result["state"])
+              for event, count in (("EVT-PHILL-TRANSCENDENCE-8",8),("EVT-PHILL-TRANSCENDENCE-9",9),("EVT-PHILL-TRANSCENDENCE-10",10),("EVT-PHILL-A-RACE",10)):
+                  result = fact_at(db,"PHILL","transcendence_count",event,canon="ASCENDANT")
+                  assert result["state"] == "SUPPORTED" and result["value"] == count, (event,result["state"])
+              for skill in ("arrow","fangs","relentless_hunt"):
+                  for event, rarity in (("EVT-PHILL-B-RACE","LEGENDARY"),("EVT-PHILL-B-RARITY-AUDIT","ANCIENT")):
+                      result = fact_at(db,"PHILL","skill."+skill,event,canon="ASCENDANT")
+                      assert result["state"] == "SUPPORTED" and result["value"]["rarity"] == rarity
           PY
