@@ -8,6 +8,7 @@ from .runtime_identity import verify_runtime_source
 from .snapshot_staging import snapshot_staging
 from .environment import IsolationError
 from .discovery_api import APIError
+from .historical_staging import run_exchange
 
 
 def main(argv=None):
@@ -23,9 +24,21 @@ def main(argv=None):
                         help="Explicitly include private source excerpts in stdout")
     bench = commands.add_parser("benchmark")
     bench.add_argument("--k", type=int, default=10)
+    history = commands.add_parser("historical")
+    history.add_argument("--suite", choices=("regression", "heldout"), required=True)
+    mode = history.add_mutually_exclusive_group()
+    mode.add_argument("--export", type=Path)
+    mode.add_argument("--responses", type=Path)
     args = parser.parse_args(argv)
     try:
         source = verify_runtime_source(args.repo, args.runtime_sha)
+        if args.command == "historical":
+            result = run_exchange(args.repo, args.canon_sha, args.suite,
+                                  export=args.export, responses=args.responses,
+                                  runtime_sha=args.runtime_sha)
+            print(json.dumps({"environment": "offline_development",
+                              "runtime": source, "historical": result}, sort_keys=True))
+            return 0
         with snapshot_staging(args.repo, args.canon_sha, args.runtime_sha) as svc:
             workspace = svc.workspace
             out = {"environment": "offline_development",
