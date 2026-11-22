@@ -6,6 +6,10 @@ import sqlite3
 import subprocess
 import tempfile
 import unittest
+import http.client
+import threading
+from urllib.parse import urlencode
+from pathweave_runtime.discovery_api import query_index, APIError, make_server
 
 from pathweave_runtime.canon import GitSnapshot
 from pathweave_runtime.discovery import build, search, message_spans, connect
@@ -538,6 +542,77 @@ class DiscoveryTests(unittest.TestCase):
         raw["responses"][0]["prompt_digest"]="wrong"
         with self.assertRaisesRegex(ValueError,"digest"):
             import_proposals(requests,raw)
+
+    def test_discovery_api_revision_scope_and_readonly_queries(self):
+        row,a,b,c=self.bitemporal_fixture()
+        self.write("runtime/discovery/temporal_assertions.json",json.dumps({"schema":1,"assertions":[row]}))
+        snap=self.commit()
+        build(snap,self.db)
+        def get(url,**args):
+            return query_index(self.db,url+("?" + urlencode(args) if args else ""),snap.sha)
+        self.assertEqual(get("/v1/health")["indexed_commit"],snap.sha)
+        result=get("/v1/search",q="Shadownet")
+        self.assertEqual(result["data"]["canon"],"ASCENDANT")
+        self.assertTrue(result["data"]["results"])
+        hit=result["data"]["results"][0]
+        record=get("/v1/record",path=hit["path"],locator=hit["locator"])["data"]["record"]
+        self.assertIn("Shadownet",record["body"])
+        with self.assertRaises(APIError) as ctx:
+            get("/v1/record",path=hit["path"],locator=hit["locator"],canon="ROOT")
+        self.assertEqual(ctx.exception.status,404)
+        self.assertEqual(get("/v1/fact-at",subject="PHILL",predicate="sample_status",event=a)["data"]["state"],"SUPPORTED")
+        self.assertEqual(get("/v1/temporal-assertions",subject="PHILL",limit=1)["data"]["pagination"]["total"],1)
+        self.assertEqual(get("/v1/chronology",left=a,right=b)["data"]["relation"],"BEFORE")
+        self.assertEqual(get("/v1/knowledge-at",holder="PHILL",fact="unrecorded",event=a)["data"]["state"],"UNRESOLVED")
+        for url in ("/v1/search?q=Shadownet&q=other","/v1/search?q=%ZZ","/v1/search?q=x&limit=101",
+                    "/v1/search?q=x&sql=select","/v1/search?q=x&include_shared=1","/v1/fact-at?subject=PHILL",
+                    "/v1/search?q=x&recorded_at="+snap.sha):
+            with self.assertRaises(APIError) as ctx:
+                query_index(self.db,url,snap.sha)
+            self.assertEqual(ctx.exception.status,400)
+        self.write("canons/ASCENDANT/00_CURRENT_STATE.md","## New\nNew state\n")
+        newer=self.commit()
+        build(newer,self.db)
+        with self.assertRaises(APIError) as ctx:
+            get("/v1/health")
+        self.assertEqual(ctx.exception.status,409)
+        result=query_index(self.db,"/v1/fact-at?"+urlencode({"subject":"PHILL","predicate":"sample_status","event":a,"recorded_at":snap.sha}),newer.sha)
+        self.assertEqual(result["indexed_commit"],newer.sha)
+        self.assertEqual(result["data"]["commit"],snap.sha)
+
+    def test_discovery_api_http_access_controls(self):
+        snap=self.commit()
+        build(snap,self.db)
+        token="a"*40
+        with make_server(self.db,snap.sha,token,0) as server:
+            thread=threading.Thread(target=server.serve_forever,daemon=True)
+            thread.start()
+            self.addCleanup(thread.join,3)
+            port=server.server_address[1]
+            def request(method="GET",target="/v1/health",headers=None):
+                conn=http.client.HTTPConnection("127.0.0.1",port,timeout=4)
+                try:
+                    conn.request(method,target,headers=headers or {})
+                    response=conn.getresponse()
+                    return response.status,dict(response.getheaders()),json.loads(response.read())
+                finally:
+                    conn.close()
+            try:
+                self.assertEqual(request()[0],401)
+                auth={"Authorization":"Bearer "+token}
+                status,headers,data=request(headers=auth)
+                self.assertEqual(status,200)
+                self.assertEqual(headers["Cache-Control"],"no-store")
+                self.assertNotIn("Access-Control-Allow-Origin",headers)
+                self.assertEqual(data["indexed_commit"],snap.sha)
+                self.assertEqual(request(headers={**auth,"Host":"example.invalid"})[0],403)
+                self.assertEqual(request(headers={**auth,"Origin":"http://example.invalid"})[0],403)
+                self.assertEqual(request("POST",headers=auth)[0],405)
+                self.assertEqual(request(target="/v1/build",headers=auth)[0],404)
+                self.assertEqual(request(target="/v1/search?q=hello&token="+token,headers=auth)[0],400)
+            finally:
+                server.shutdown()
+                thread.join(3)
 
 
 if __name__ == "__main__":

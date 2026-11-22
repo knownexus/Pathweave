@@ -308,38 +308,46 @@ def build(snapshot: GitSnapshot, path: Path) -> dict:
 
 def search(path: Path, query: str, canon=None, kind=None, role=None, package=None,
            include_shared=False, limit=20, phrase=False) -> dict:
+    db = connect(path, readonly=True)
+    try:
+        db.execute("BEGIN")
+        return search_db(db, query, canon, kind, role, package, include_shared, limit, phrase)
+    finally:
+        db.close()
+
+
+def search_db(db, query: str, canon=None, kind=None, role=None, package=None,
+              include_shared=False, limit=20, phrase=False) -> dict:
+    """Use the caller's read transaction for consistent revision binding."""
     # Treat user text as literal terms, not raw FTS grammar or SQL.
     terms = re.findall(r"\w+", query, re.UNICODE)
     if not terms or not 1 <= limit <= 200:
         raise ValueError("search requires words and a limit between 1 and 200")
     expression = ('"' + " ".join(terms) + '"') if phrase else " AND ".join(f'"{t}"' for t in terms)
-    db = connect(path, readonly=True)
-    try:
-        metadata = dict(db.execute("SELECT key,value FROM metadata"))
-        canon = (canon or metadata["primary"]).upper()
-        if canon not in json.loads(metadata["canons"]):
-            raise ValueError(f"unknown canon: {canon}")
-        filters = ["record_fts MATCH ?", "(s.canon=? OR (? AND s.canon='SHARED'))"]
-        params = [expression, canon, int(include_shared)]
-        for field, value in (("r.kind", kind), ("r.role", role), ("s.package_id", package)):
-            if value is not None:
-                filters.append(field+"=?")
-                params.append(value)
-        params.append(limit)
-        rows = db.execute(
-            """SELECT r.locator,r.kind,r.title,r.role,r.message_number,
-                      r.line_start,r.line_end,r.byte_start,r.byte_end,s.path,s.canon,
-                      s.authority,s.package_id,s.classification,s.hash_verified,s.coverage,
-                      s.blob,snippet(record_fts,1,'[',']',' … ',36) AS excerpt,
-                      bm25(record_fts,2.0,1.0) AS score
-               FROM record_fts JOIN record r ON r.id=record_fts.rowid
-               JOIN source s ON s.path=r.path WHERE """
-            + " AND ".join(filters) + " ORDER BY score,s.path,r.byte_start LIMIT ?", params
-        )
-        return {"commit": metadata["commit"], "canon": canon,
-                "authority": "discovery_only", "results": [dict(row) for row in rows]}
-    finally:
-        db.close()
+    metadata = dict(db.execute("SELECT key,value FROM metadata"))
+    canon = (canon or metadata["primary"]).upper()
+    if canon not in json.loads(metadata["canons"]):
+        raise ValueError(f"unknown canon: {canon}")
+    filters = ["record_fts MATCH ?", "(s.canon=? OR (? AND s.canon='SHARED'))"]
+    params = [expression, canon, int(include_shared)]
+    for field, value in (("r.kind", kind), ("r.role", role), ("s.package_id", package)):
+        if value is not None:
+            filters.append(field+"=?")
+            params.append(value)
+    params.append(limit)
+    rows = db.execute(
+        """SELECT r.locator,r.kind,r.title,r.role,r.message_number,
+                  r.line_start,r.line_end,r.byte_start,r.byte_end,s.path,s.canon,
+                  s.authority,s.package_id,s.classification,s.hash_verified,s.coverage,
+                  s.blob,snippet(record_fts,1,'[',']',' … ',36) AS excerpt,
+                  bm25(record_fts,2.0,1.0) AS score
+           FROM record_fts JOIN record r ON r.id=record_fts.rowid
+           JOIN source s ON s.path=r.path WHERE """
+        + " AND ".join(filters) + " ORDER BY score,s.path,r.byte_start LIMIT ?", params
+    )
+    return {"commit": metadata["commit"], "canon": canon,
+            "authority": "discovery_only", "results": [dict(row) for row in rows]}
+
 
 
 def main(argv=None):

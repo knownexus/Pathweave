@@ -253,4 +253,21 @@ jobs:
               else:
                   raise AssertionError("mismatched corpus response accepted")
           PY
+          python - <<'PY'
+          import os, subprocess
+          from pathlib import Path
+          from pathweave_runtime.discovery_api import query_index
+          db=Path(os.environ["RUNNER_TEMP"])/"pathweave-discovery.sqlite"
+          sha=subprocess.check_output(["git","rev-parse","HEAD"],text=True).strip()
+          health=query_index(db,"/v1/health",sha)
+          assert health["indexed_commit"]==sha
+          result=query_index(db,"/v1/search?q=Shadownet&limit=5",sha)
+          assert result["data"]["results"]
+          hit=result["data"]["results"][0]
+          from urllib.parse import urlencode
+          record=query_index(db,"/v1/record?"+urlencode({"path":hit["path"],"locator":hit["locator"]}),sha)
+          assert record["data"]["record"]["blob"]==hit["blob"]
+          result=query_index(db,"/v1/fact-at?subject=PHILL&predicate=race&event=EVT-PHILL-ELVEN-RETURN",sha)
+          assert result["data"]["value"]["name"]=="Eidolon"
+          PY
 
