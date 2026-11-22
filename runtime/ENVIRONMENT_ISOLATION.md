@@ -64,3 +64,17 @@ Run synthetic tests from the repository root with PYTHONPATH=runtime python -m u
 ## Runtime source verification and full-corpus smoke test
 
 `runtime_identity.py` compares the on-disk Python package inventory and bytes against the selected Git commit, rejecting missing, additional, modified and symlinked sources. This is an explicit local preflight, not proof of in-memory execution, dependency identity, immutable deployment or remote authenticity. Run only in a trusted fresh checkout/process. The full-corpus CI smoke test calls this preflight, then opens two independent snapshot staging instances, checks provenance and cross-instance rejection, exercises refresh and cleanup, and checks Git status and HEAD remain unchanged. No credentials or private query output are printed. Hosted staging remains unprovisioned.
+
+## Owner-local development CLI
+
+From a trusted fresh checkout of the isolation branch, choose explicit locally available runtime and canon commits. The runtime source preflight runs before any index is created. For example:
+
+```bash
+RUNTIME_SHA=$(git rev-parse HEAD)
+CANON_SHA=$RUNTIME_SHA
+PYTHONPATH=runtime python -m pathweave_runtime.staging_cli --runtime-sha "$RUNTIME_SHA" --canon-sha "$CANON_SHA" doctor
+PYTHONPATH=runtime python -m pathweave_runtime.staging_cli --runtime-sha "$RUNTIME_SHA" --canon-sha "$CANON_SHA" search Shadownet
+PYTHONPATH=runtime python -m pathweave_runtime.staging_cli --runtime-sha "$RUNTIME_SHA" --canon-sha "$CANON_SHA" benchmark
+```
+
+Use a separately selected canon commit when it contains the required corpus and benchmark definitions; missing or drifted anchors fail closed. Search output is count-only by default; --include-results explicitly emits private source material, so do not use it in shared logs. Benchmark is the existing lexical known-anchor evaluation, not a blind test or historical narrative replay. Each invocation creates and removes a private temporary workspace. It never performs a remote fetch, writes canon or serves live traffic. The CLI reports on-disk source verification only, not process attestation.

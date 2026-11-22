@@ -1,0 +1,61 @@
+"""Owner-local offline Pathweave development CLI. No deployment or remote writes."""
+import argparse
+import json
+from pathlib import Path
+import sys
+
+from .runtime_identity import verify_runtime_source
+from .snapshot_staging import snapshot_staging
+from .environment import IsolationError
+from .discovery_api import APIError
+
+
+def main(argv=None):
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--repo", type=Path, default=Path("."))
+    parser.add_argument("--runtime-sha", required=True)
+    parser.add_argument("--canon-sha", required=True)
+    commands = parser.add_subparsers(dest="command", required=True)
+    commands.add_parser("doctor")
+    search = commands.add_parser("search")
+    search.add_argument("query")
+    search.add_argument("--include-results", action="store_true",
+                        help="Explicitly include private source excerpts in stdout")
+    bench = commands.add_parser("benchmark")
+    bench.add_argument("--k", type=int, default=10)
+    args = parser.parse_args(argv)
+    try:
+        source = verify_runtime_source(args.repo, args.runtime_sha)
+        with snapshot_staging(args.repo, args.canon_sha, args.runtime_sha) as svc:
+            workspace = svc.workspace
+            out = {"environment": "offline_development",
+                   "authority": "discovery_only", "runtime": source,
+                   "canon_sha": svc.canon_sha, "command": args.command}
+            if args.command == "search":
+                sid, token = svc.open_session()
+                result = svc.dispatch("read", sid, token, {"query": args.query})
+                hits = result["data"]["results"]
+                out["returned_matches"] = len(hits)
+                out["limit"] = 20
+                if args.include_results:
+                    out["results"] = hits
+            elif args.command == "benchmark":
+                result = svc.retrieval_benchmark(args.k)
+                out["benchmark"] = {key: result[key] for key in
+                    ("suite", "suite_digest", "commit", "k", "cases", "summary", "interpretation")}
+            else:
+                out["index_ready"] = True
+                out["remote_write_gateway"] = False
+        if workspace.exists():
+            raise IsolationError("temporary workspace cleanup failed")
+        out["workspace_removed"] = True
+        print(json.dumps(out, sort_keys=True))
+        return 0
+    except (OSError, ValueError, RuntimeError, APIError):
+        # Avoid leaking queries, repository paths, tokens or source excerpts.
+        print(json.dumps({"status": "failed", "command": args.command}), file=sys.stderr)
+        return 2
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

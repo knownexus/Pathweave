@@ -12,7 +12,8 @@ import tempfile
 from urllib.parse import urlencode
 
 from .canon import GitSnapshot
-from .discovery import build
+from .discovery import build, connect
+from .retrieval_eval import evaluate as evaluate_retrieval
 from .discovery_api import query_index
 from .environment import IsolationError
 from .isolated_host import IsolatedHost
@@ -92,6 +93,13 @@ class SnapshotStaging:
         self._ensure_open()
         host, db = self._build(sha)
         self._host, self._db = host, db
+
+    def retrieval_benchmark(self, k=10):
+        """Owner-local lexical benchmark, not exposed as a session operation."""
+        self._ensure_open()
+        with connect(self._db, readonly=True) as db:
+            db.execute("BEGIN")
+            return evaluate_retrieval(db, _snapshot(self._repo, self.canon_sha), k=k)
 
     def close(self):
         self._sessions.clear()
