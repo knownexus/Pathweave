@@ -63,7 +63,8 @@ def main(argv=None):
                     out["results"] = hits
             elif args.command == "unresolved":
                 out["review"] = svc.unresolved_review(
-                    args.canon, args.include_items, args.limit,\n                    args.participant_reason, args.anchor_reason, args.offset)
+                    args.canon, args.include_items, args.limit,
+                    args.participant_reason, args.anchor_reason, args.offset)
             elif args.command == "coverage":
                 out["coverage"] = svc.coverage()
             elif args.command == "benchmark":
