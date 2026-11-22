@@ -95,7 +95,7 @@ def _annotation_rows(db,snapshot,registry,nodes,edges):
             if bound is not None:
                 _nonempty(bound,"event boundary")
                 node=node_lookup.get((canon,bound))
-                if not node or node["kind"] not in ("fight","experiment") or (node["status"] or "").lower() in ("retired","proposed","abandoned","cancelled","canceled"):
+                if not node or node["kind"] not in ("fight","experiment","milestone") or (node["status"] or "").lower() in ("retired","proposed","abandoned","cancelled","canceled"):
                     raise ValueError("unknown, inactive or cross-canon assertion boundary")
         if start is not None and end is not None and not _path(graph_lookup[canon],start,end):
             raise ValueError("interval requires supported strict story order")
@@ -220,7 +220,7 @@ def fact_at(db,subject,predicate,at_event,canon=None,recorded_at=None):
     if not row:
         raise ValueError("story event not indexed at selected revision")
     node=json.loads(row[0])
-    if node["kind"] not in ("fight","experiment") or (node["status"] or "").lower() in ("retired","proposed","abandoned","cancelled","canceled"):
+    if node["kind"] not in ("fight","experiment","milestone") or (node["status"] or "").lower() in ("retired","proposed","abandoned","cancelled","canceled"):
         raise ValueError("query requires an active indexed story event")
     graph=_graph([json.loads(r[0]) for r in db.execute(
         "SELECT edge_json FROM temporal_revision_edge WHERE commit_sha=? AND canon=? ORDER BY earlier_id,later_id",

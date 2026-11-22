@@ -140,6 +140,29 @@ def rebuild_temporal(db, snapshot, registry):
         data=json.loads(payload)
         if not isinstance(data,dict) or data.get("schema")!=1 or not isinstance(data.get("edges"),list):
             raise ValueError("invalid temporal annotation schema")
+        milestones=data.get("nodes",[])
+        if not isinstance(milestones,list):
+            raise ValueError("invalid temporal milestone list")
+        for item in milestones:
+            canon,ident,title=item["canon"],item["node_id"],item["title"]
+            if canon not in registry.branches or not re.fullmatch(r"EVT-[A-Z0-9-]+",ident):
+                raise ValueError("invalid milestone identity")
+            if not isinstance(title,str) or not title.strip():
+                raise ValueError("milestone title required")
+            source_path,quote=item["source_path"],item["evidence"]
+            source=db.execute("""SELECT * FROM source WHERE path=? AND canon=?
+              AND (authority IN ('canon_document','save_state')
+                OR (kind='transcript' AND hash_verified=1 AND classification='exact'))""",
+                (source_path,canon)).fetchone()
+            if not source or not isinstance(quote,str) or not quote.strip():
+                raise ValueError("milestone requires canon-local evidence")
+            content=snapshot.read_text(source_path)
+            if content.count(quote)!=1:
+                raise ValueError("milestone evidence absent or ambiguous")
+            at=content.index(quote)
+            db.execute("INSERT INTO temporal_node VALUES(?,?,?,?,?,?,?,?,?,?)",
+                       (canon,ident,"milestone",title,"reviewed",source_path,source["blob"],
+                        _line(content,at),_line(content,at+len(quote)-1),None))
         for edge in data["edges"]:
             canon=edge["canon"]
             if canon not in registry.branches:
@@ -154,7 +177,7 @@ def rebuild_temporal(db, snapshot, registry):
                                 (canon,ident)).fetchone()
                 if not node:
                     raise ValueError("unknown or cross-canon temporal annotation node")
-                if node["kind"] not in ("fight","experiment") or (node["status"] or "").lower() in ("retired","proposed","cancelled","canceled"):
+                if node["kind"] not in ("fight","experiment","milestone") or (node["status"] or "").lower() in ("retired","proposed","cancelled","canceled"):
                     raise ValueError("story annotation requires an indexed non-retired event")
             source_path=edge["source_path"]
             quote=edge["evidence"]

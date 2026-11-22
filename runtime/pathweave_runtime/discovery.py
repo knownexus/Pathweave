@@ -22,6 +22,7 @@ from .fact_discovery import SCHEMA as FACT_SCHEMA, rebuild_facts, relationships,
 from .temporal_discovery import SCHEMA as TEMPORAL_SCHEMA, rebuild_temporal, temporal_nodes, chronology
 from .bitemporal_discovery import (SCHEMA as BITEMPORAL_SCHEMA, archive_revision,
     revisions, assertion_history, fact_at, compare_assertions)
+from .knowledge_history import SCHEMA as KNOWLEDGE_HISTORY_SCHEMA, archive_knowledge, knowledge_history, knowledge_at
 
 SCHEMA_VERSION = "1"
 ROLE_PATTERNS = (
@@ -252,7 +253,7 @@ def build(snapshot: GitSnapshot, path: Path) -> dict:
         raise ValueError("duplicate planned source paths")
     db = connect(path)
     try:
-        db.executescript(SCHEMA + STRUCTURED_SCHEMA + FACT_SCHEMA + TEMPORAL_SCHEMA + BITEMPORAL_SCHEMA)
+        db.executescript(SCHEMA + STRUCTURED_SCHEMA + FACT_SCHEMA + TEMPORAL_SCHEMA + BITEMPORAL_SCHEMA + KNOWLEDGE_HISTORY_SCHEMA)
         version = db.execute("SELECT value FROM metadata WHERE key='schema'").fetchone()
         if version and version[0] != SCHEMA_VERSION:
             raise ValueError("unsupported index schema; rebuild into a new database")
@@ -274,6 +275,7 @@ def build(snapshot: GitSnapshot, path: Path) -> dict:
         facts = rebuild_facts(db, snapshot, registry)
         temporal = rebuild_temporal(db, snapshot, registry)
         archive = archive_revision(db, snapshot, registry)
+        historical_knowledge = archive_knowledge(db, snapshot, registry)
         db.executemany("INSERT OR REPLACE INTO metadata VALUES(?,?)", [
             ("structured_schema", "1"),
             ("facts_schema", "1"),
@@ -292,6 +294,7 @@ def build(snapshot: GitSnapshot, path: Path) -> dict:
                 **facts,
                 **temporal,
                 **archive,
+                **historical_knowledge,
                 "shard_only": db.execute("SELECT count(*) FROM source WHERE coverage='shard_only'").fetchone()[0]}
     except Exception:
         db.rollback()
@@ -385,7 +388,7 @@ def main(argv=None):
         cmd.add_argument("--db",type=Path,required=True)
         cmd.add_argument("--canon")
     tn.add_argument("--node-id")
-    tn.add_argument("--kind",choices=["chapter","fight","experiment"])
+    tn.add_argument("--kind",choices=["chapter","fight","experiment","milestone"])
     tn.add_argument("--limit",type=int,default=20)
     tn.add_argument("--offset",type=int,default=0)
     co.add_argument("--left",required=True)
@@ -406,9 +409,26 @@ def main(argv=None):
     fa.add_argument("--event",required=True)
     ca.add_argument("--before",required=True)
     ca.add_argument("--after",required=True)
+    kh=sub.add_parser("knowledge-history")
+    ka=sub.add_parser("knowledge-at")
+    for cmd in (kh,ka):
+        cmd.add_argument("--db",type=Path,required=True)
+        cmd.add_argument("--canon")
+        cmd.add_argument("--recorded-at")
+        cmd.add_argument("--holder",required=cmd is ka)
+        cmd.add_argument("--fact",required=cmd is ka)
+    ka.add_argument("--event",required=True)
     a = parser.parse_args(argv)
     if a.command == "build":
         result = build(GitSnapshot.from_ref(a.repo, a.ref), a.db)
+    elif a.command in ("knowledge-history","knowledge-at"):
+        db=connect(a.db,readonly=True)
+        try:
+            result=(knowledge_history(db,a.holder,a.fact,a.canon,a.recorded_at)
+                    if a.command=="knowledge-history"
+                    else knowledge_at(db,a.holder,a.fact,a.event,a.canon,a.recorded_at))
+        finally:
+            db.close()
     elif a.command in ("temporal-revisions","temporal-assertions","fact-at","compare-assertions"):
         db=connect(a.db,readonly=True)
         try:

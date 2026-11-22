@@ -13,6 +13,7 @@ from pathweave_runtime.structured_discovery import entities, events
 from pathweave_runtime.fact_discovery import relationships, knowledge, compare_knowledge
 from pathweave_runtime.temporal_discovery import temporal_nodes, chronology
 from pathweave_runtime.bitemporal_discovery import revisions, fact_at, compare_assertions
+from pathweave_runtime.knowledge_history import knowledge_history, knowledge_at
 
 
 class DiscoveryTests(unittest.TestCase):
@@ -310,6 +311,65 @@ class DiscoveryTests(unittest.TestCase):
         build(self.commit(),self.db)
         with connect(self.db,readonly=True) as db:
             self.assertEqual(fact_at(db,"PHILL","sample_status",b)["state"],"UNRESOLVED")
+
+    def historical_knowledge_fixture(self):
+        path,quote=self.temporal_fixture()
+        self.write("canons/ASCENDANT/character_sheets/00_Character_Sheets_INDEX.md",
+                   "[Phill](current/Phill_Character_Sheet.md)\n[Umbra](current/Umbra_Character_Sheet.md)\n")
+        a,b,c="EVT-PROTOTYPE","EVT-DISCLOSURE","EVT-OTHER"
+        self.write("runtime/discovery/temporal_order.json",json.dumps({"schema":1,
+            "nodes":[{"canon":"ASCENDANT","node_id":i,"title":i,"source_path":path,"evidence":quote}
+                     for i in (a,b,c)],
+            "edges":[{"canon":"ASCENDANT","earlier_id":a,"later_id":b,"source_path":path,"evidence":quote}]}))
+        row={"canon":"ASCENDANT","transition_id":"belief","holder_id":"UMBRA",
+             "fact_key":"prototype-status","proposition":"Prototype status",
+             "event_id":a,"mode":"baseline","state":"BELIEVED","belief":"unfinished",
+             "source_path":path,"evidence":quote}
+        after=dict(row,transition_id="disclosure",event_id=b,mode="disclosure",
+                   state="KNOWN",belief=None,communicator_id="PHILL")
+        return row,after,a,b,c
+
+    def test_knowledge_history_and_partial_order(self):
+        row,after,a,b,c=self.historical_knowledge_fixture()
+        path="runtime/discovery/knowledge_transitions.json"
+        self.write(path,json.dumps({"schema":1,"transitions":[row,after]}))
+        old=self.commit()
+        report=build(old,self.db)
+        self.assertEqual(report["knowledge_transitions"],2)
+        with connect(self.db,readonly=True) as db:
+            def get(event):
+                return knowledge_at(db,"UMBRA","prototype-status",event)
+            self.assertEqual(get(a)["state"],"BELIEVED")
+            self.assertEqual(get(a)["belief"],"unfinished")
+            self.assertEqual(get(b)["state"],"KNOWN")
+            self.assertEqual(len(get(b)["superseded"]),1)
+            self.assertEqual(get(c)["state"],"UNRESOLVED")
+            self.assertEqual(knowledge_at(db,"PHILL","prototype-status",b)["state"],"UNRESOLVED")
+            self.assertEqual(len(knowledge_history(db,"UMBRA")["results"]),2)
+        self.write(path,json.dumps({"schema":1,"transitions":[row,dict(after,state="UNRESOLVED")]}))
+        new=self.commit()
+        build(new,self.db)
+        with connect(self.db,readonly=True) as db:
+            self.assertEqual(knowledge_at(db,"UMBRA","prototype-status",b)["state"],"UNRESOLVED")
+            self.assertEqual(knowledge_at(db,"UMBRA","prototype-status",b,recorded_at=old.sha)["state"],"KNOWN")
+
+    def test_knowledge_conflict_and_bad_evidence_rollback(self):
+        row,after,a,b,c=self.historical_knowledge_fixture()
+        path="runtime/discovery/knowledge_transitions.json"
+        rival=dict(after,transition_id="rival",mode="correction",state="BELIEVED",belief="wrong")
+        self.write(path,json.dumps({"schema":1,"transitions":[row,after,rival]}))
+        good=self.commit()
+        build(good,self.db)
+        with connect(self.db,readonly=True) as db:
+            self.assertEqual(knowledge_at(db,"UMBRA","prototype-status",b)["state"],"CONFLICT")
+        self.write(path,json.dumps({"schema":1,"transitions":[dict(after,mode="inference")]}))
+        with self.assertRaisesRegex(ValueError,"state for mode"):
+            build(self.commit(),self.db)
+        self.write(path,json.dumps({"schema":1,"transitions":[dict(after,evidence="not present")]}))
+        with self.assertRaisesRegex(ValueError,"quote absent"):
+            build(self.commit(),self.db)
+        with connect(self.db,readonly=True) as db:
+            self.assertEqual(knowledge_at(db,"UMBRA","prototype-status",b)["commit"],good.sha)
 
 
 if __name__ == "__main__":

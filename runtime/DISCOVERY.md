@@ -196,3 +196,41 @@ A failed build does not replace the current index or add a partial archive.
 Historical evidence remains private even when removed from the current
 canon projection; do not publish the database. Knowledge disclosure
 transitions and full branch inheritance remain later phases.
+
+
+## Historical knowledge (Phase 4c)
+
+The optional temporal_order.json now accepts a nodes array in addition to
+edges. Each narrative milestone has canon, node_id (EVT- followed by
+uppercase letters/digits/hyphens), title, source_path and unique exact
+evidence. Milestones can anchor reviewed story edges and fact intervals.
+They are not inferred from transcript order.
+
+The optional runtime/discovery/knowledge_transitions.json in the indexed
+revision has schema {"schema":1,"transitions":[]}. Each reviewed transition
+contains canon, transition_id, holder_id, fact_key, proposition, event_id,
+mode, state, source_path, evidence, optional communicator_id, and belief
+(required for BELIEVED only). Holder and communicator are explicit
+canon-local independent person IDs, not aliases or inferred attendees.
+The same fact_key must use the same proposition within the canon.
+
+Modes: baseline, disclosure, observation, inference, correction, forgetting.
+States: KNOWN, UNKNOWN, BELIEVED, UNRESOLVED. Inference alone cannot establish
+KNOWN. Receipt is not understanding; disclosure must have evidence of the
+resulting epistemic state or remain UNRESOLVED. BELIEVED is distinct from
+world truth; compare with independent reviewed fact intervals to assess
+accuracy. Quotes and source hashes establish provenance, not semantic truth.
+No automatic disclosure/knowledge grant is derived from event participation.
+
+    PYTHONPATH=runtime python -m pathweave_runtime.discovery knowledge-history --db .git/pathweave-discovery.sqlite --holder UMBRA
+    PYTHONPATH=runtime python -m pathweave_runtime.discovery knowledge-at --db .git/pathweave-discovery.sqlite --holder UMBRA --fact <reviewed-fact-key> --event <reviewed-event-id> --recorded-at <indexed-full-sha>
+
+Queries refer to the state after the indicated event boundary, using only
+the archived story partial order. Only demonstrably later transitions
+supersede earlier ones. Incomparable candidates conservatively leave the
+answer unresolved; competing maximal states yield CONFLICT. No transition
+does not mean UNKNOWN. Historical snapshots are retained across refreshes;
+older archives without knowledge history must be explicitly rebuilt at
+their exact ref. The ordinary current-state knowledge compiler is unchanged.
+The annotation dataset is not automatically populated; historical query
+coverage depends on reviewed milestones and transitions.
