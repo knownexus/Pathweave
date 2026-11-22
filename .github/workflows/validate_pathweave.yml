@@ -270,4 +270,4 @@ jobs:
           result=query_index(db,"/v1/fact-at?subject=PHILL&predicate=race&event=EVT-PHILL-ELVEN-RETURN",sha)
           assert result["data"]["value"]["name"]=="Eidolon"
           PY
-
+          node --check runtime/pathweave_runtime/codex/app.js

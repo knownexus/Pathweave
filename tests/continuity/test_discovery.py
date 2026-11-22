@@ -581,7 +581,7 @@ class DiscoveryTests(unittest.TestCase):
         self.assertEqual(result["data"]["commit"],snap.sha)
 
     def test_discovery_api_http_access_controls(self):
-        snap=self.commit()
+        snap=GitSnapshot.from_ref(self.repo)
         build(snap,self.db)
         token="a"*40
         with make_server(self.db,snap.sha,token,0) as server:
@@ -599,6 +599,29 @@ class DiscoveryTests(unittest.TestCase):
                     conn.close()
             try:
                 self.assertEqual(request()[0],401)
+                conn=http.client.HTTPConnection("127.0.0.1",port,timeout=4)
+                try:
+                    conn.request("GET","/codex/")
+                    response=conn.getresponse()
+                    shell=response.read().decode()
+                    self.assertEqual(response.status,200)
+                    self.assertIn("default-src 'none'",response.getheader("Content-Security-Policy"))
+                    self.assertIn("Pathweave Codex",shell)
+                    self.assertNotIn(token,shell)
+                    self.assertNotIn(snap.sha,shell)
+                finally:
+                    conn.close()
+                for asset in ("/codex/style.css","/codex/app.js"):
+                    conn=http.client.HTTPConnection("127.0.0.1",port,timeout=4)
+                    try:
+                        conn.request("GET",asset)
+                        response=conn.getresponse()
+                        self.assertEqual(response.status,200)
+                        self.assertNotIn(token,response.read().decode())
+                    finally:
+                        conn.close()
+                self.assertEqual(request(target="/codex/../discovery_api.py")[0],401)
+                self.assertEqual(request(target="/codex/",headers={"Host":"example.invalid"})[0],403)
                 auth={"Authorization":"Bearer "+token}
                 status,headers,data=request(headers=auth)
                 self.assertEqual(status,200)

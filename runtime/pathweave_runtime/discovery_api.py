@@ -31,6 +31,15 @@ MAX_RESPONSE=2*1024*1024
 MAX_LIMIT=100
 MAX_OFFSET=100000
 TOKEN_ENV="PATHWEAVE_DISCOVERY_TOKEN"
+CODEX_ASSETS={
+    "/":("index.html","text/html; charset=utf-8"),
+    "/codex":("index.html","text/html; charset=utf-8"),
+    "/codex/":("index.html","text/html; charset=utf-8"),
+    "/codex/style.css":("style.css","text/css; charset=utf-8"),
+    "/codex/app.js":("app.js","text/javascript; charset=utf-8"),
+}
+CODEX_ROOT=Path(__file__).with_name("codex")
+CSP="default-src 'none'; script-src 'self'; style-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'; object-src 'none'"
 SHA=re.compile(r"[0-9a-f]{40}")
 
 
@@ -272,7 +281,7 @@ class DiscoveryHandler(BaseHTTPRequestHandler):
         # Also hide raw request targets from the default HTML error handler.
         self._error(APIError(code,"http_error","HTTP request rejected."))
 
-    def _guard(self):
+    def _guard(self,authenticate=True):
         port=self.server.server_address[1]
         hosts={f"127.0.0.1:{port}",f"localhost:{port}"}
         values=self.headers.get_all("Host",[])
@@ -281,15 +290,37 @@ class DiscoveryHandler(BaseHTTPRequestHandler):
         origins=self.headers.get_all("Origin",[])
         if origins and (len(origins)!=1 or origins[0]!="http://"+values[0]):
             raise APIError(403,"origin_rejected","Cross-origin requests are not allowed.")
-        auth=self.headers.get_all("Authorization",[])
-        expected=("Bearer "+self.server.token).encode("ascii")
-        if len(auth)!=1 or not hmac.compare_digest(auth[0].encode("utf-8"),expected):
-            raise APIError(401,"unauthorized","Bearer authorization required.")
+        if authenticate:
+            auth=self.headers.get_all("Authorization",[])
+            expected=("Bearer "+self.server.token).encode("ascii")
+            if len(auth)!=1 or not hmac.compare_digest(auth[0].encode("utf-8"),expected):
+                raise APIError(401,"unauthorized","Bearer authorization required.")
         if self.headers.get("Transfer-Encoding") or self.headers.get("Content-Length","0")!="0":
             raise _bad()
 
+    def _codex(self):
+        # Static shell only. No token, index metadata or private corpus data
+        # embedded; explicit fixed path allowlist, no directory browsing.
+        self._guard(authenticate=False)
+        filename,mime=CODEX_ASSETS[self.path]
+        raw=(CODEX_ROOT/filename).read_bytes()
+        self.send_response(200)
+        self.send_header("Content-Type",mime)
+        self.send_header("Content-Length",str(len(raw)))
+        self.send_header("Cache-Control","no-store")
+        self.send_header("Content-Security-Policy",CSP)
+        self.send_header("X-Content-Type-Options","nosniff")
+        self.send_header("Referrer-Policy","no-referrer")
+        self.send_header("X-Frame-Options","DENY")
+        self.send_header("Connection","close")
+        self.end_headers()
+        self.wfile.write(raw)
+
     def do_GET(self):
         try:
+            if self.path in CODEX_ASSETS:
+                self._codex()
+                return
             self._guard()
             self._send(200,query_index(self.server.db_path,self.path,self.server.expected_commit))
         except APIError as exc:
