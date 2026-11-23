@@ -8,7 +8,7 @@
 
 **Maintenance:** a `[[sync]]` that adds, evolves or re-rates a skill updates the stat sheet first, then this file, in the same commit (`control/00h` §3).
 
-**Current through:** `ALT-SYNC-20261121-153` (21 Nov: A-grade evolution, [The Forged Origin], class/profession skill selections).
+**Current through:** 23 Nov 2026 (A-grade evolution, [The Forged Origin] and its revised price, [The Thousandfold Soul], class and profession skill selections).
 
 ## Quick index
 
@@ -70,10 +70,11 @@
 | [\[Potential Without Precedent\]](#potential-without-precedent) | Unique | Race (Eidolon) |
 | [\[Sovereign of the Hunt\]](#sovereign-of-the-hunt) | Unique | Bloodline |
 | [\[The Self-Sown Voice\]](#the-self-sown-voice) | Unique | Bloodline (Forged) |
+| [\[The Thousandfold Soul\]](#the-thousandfold-soul) | Unique | Bloodline (Forged) |
 | [\[Shroud of the Primordial\]](#shroud-of-the-primordial) | Divine | Title ([Holder of a Primordial's True Blessing]) |
 | [Nascent Personal Authority — Principle-Bound](#nascent-personal-authority) | System recognition, not a skill | Phill's own standing |
 
-Class: [Assassin of the Unseen Conclusion] (A-grade, level 500). Profession: [Maker of Independent Foundations] (A-grade, level 500). Race: [Eidolon (A)] (level 500). Bloodlines: [Sovereign of the Hunt] and [The Self-Sown Voice]. Blessing: True Blessing of Aeon Clok.
+Class: [Assassin of the Unseen Conclusion] (A-grade, level 500). Profession: [Maker of Independent Foundations] (A-grade, level 500). Race: [Eidolon (A)] (level 500). Bloodlines: [Sovereign of the Hunt], [The Self-Sown Voice] and [The Thousandfold Soul]. Blessing: True Blessing of Aeon Clok.
 
 [↑ Back to index](#quick-index)
 
@@ -143,7 +144,7 @@ Ten confirmed ([The Forged Origin] added 20 Nov).
 **Rarity:** Transcendent · established 20 Nov 2026 (`TX-ASC-20261120-013`)
 
 - **Does:** establishes a genuine, independently originated Bloodline through deliberate reconstruction of its underlying principles. An artificially developed capability, made by understanding and manual reproduction, becomes an innate expression of a **compatible Truesoul**, with its own identity, Records and potential. The bearer's own Records, not the source's, are its foundation.
-- **Limits:** does not transfer another's Bloodline, identity or Records. **Price:** each successful creation permanently sacrifices a proportionate portion of Phill's own Bloodline potential and accumulated Records of adaptation. First use: [The Self-Sown Voice]; price paid, collected before he could intervene. He believes he could intercept it next time; untested. Compatibility, consent and the recipient's independent identity are real constraints. Not public; no Vex Inc programme.
+- **Limits:** does not transfer another's Bloodline, identity or Records; no manufactured knowledge, no fabricated proof, no skipping of Truesoul compatibility. **Price (owner ruling, 22 Nov, replaces the original):** the requirement itself is the price: sufficient, genuinely earned knowledge, whose inherent Records are the forging substance and are **not consumed** (knowledge is retained, not removed or duplicated). [Desolation of Connection] severed and redirected the old price (sacrificing Bloodline potential and adaptation Records) for this and future uses. The first use, [The Self-Sown Voice], paid the old price; it stays paid. Compatibility, consent and the recipient's independent identity remain real constraints. Not public; no Vex Inc programme.
 
 ### The Hunter's Answer
 
@@ -490,7 +491,15 @@ Race: [Eidolon (A)] (level 500; Perfect Evolution 21 Nov; Human (B) before). **[
 **Bloodline** · **Rarity:** Unique · Forged Bloodline (20 Nov 2026)
 
 - **Does:** an innate faculty for perceiving and communicating with botanical life, independent of external translation structures and of [Sovereign of the Hunt]; it persists even when he stops operating the construct he built. Reach and development follow his experiences, Truesoul and Records.
-- **Limits:** does not reproduce Dina's Bloodline, identity or Records. It cost part of [Sovereign of the Hunt]'s adaptive potential and dormant adaptation Records.
+- **Limits:** does not reproduce Dina's Bloodline, identity or Records. It cost part of [Sovereign of the Hunt]'s adaptive potential and dormant adaptation Records (the original price, historical and not refunded).
+
+## The Thousandfold Soul
+
+**Bloodline** · **Rarity:** Unique · Forged Bloodline (22 Nov 2026; owner-approved, created during the Wyrmgod training spar)
+
+- **Does:** **one Truesoul, no original body.** Phill's Truesoul is one continuous, distributed existence that can inhabit several genuinely physical, spiritually authentic manifestations at once (elven or pure Eidolon morphology). None is a clone, servant, separate mind or privileged original; every surviving body is Phill. Each body gets a deliberate allocation of his existing cognitive threads; those threads **live and think locally** and cannot be recalled or reassigned remotely. They become available to another body only when bodies **physically reunite**, directly or by genuine co-location (any two may merge; no return to an original). Locally gained memories and thread states integrate on reunion. Every body is an authentic Phill at his grade and can express his spiritual pressure, Authority, Bloodlines and compatible skills.
+- **Limits:** forming and sustaining bodies costs real manifestable substance, cohesion and resources; no unlimited number or range, free matter, remote appearance, extra avatars by declaration or new teleportation. Total capacity stays **491,520 threads** (not per body; about 16 threads is the established minimum for a body to function). Experience does not stream between distant bodies without an established channel. Bodies do not duplicate the Truesoul, Records, attribute totals, Health, Mana, Stamina, equipment or consumables: concurrent exertion and damage count against one finite existence. A body's destruction is real injury to the one existence; threads do not respawn in a survivor; no guaranteed immortality. Not a general Eidolon trait.
+- **Relation to [Avatars of the Unbroken Self]:** the Divine skill stays a separate skill (one additional avatar, first used with 512 threads) and is not rewritten. Unlike Minaga's clones, which have distinct Truesouls, Phill has exactly one.
 
 ## Shroud of the Primordial
 

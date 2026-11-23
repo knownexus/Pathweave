@@ -4,11 +4,11 @@
 
 **Mirror only. File `02_Phill_Stat_Sheet.md` controls exact mechanics.**
 
-**Currentized through:** `ALT-CP-20261018-021` (MERGED under `ALT-SYNC-20261018-019`; exact source `TX-ASC-20261018-002`).
+**Currentized through:** 18 Oct 2026 (exact source `TX-ASC-20261018-002`).
 
 ## Current demonstrated operating point
 
-- **1,024 concurrent cognitive threads stable** in current ASCENDANT canon. *(Superseded 27 October, `ALT-SYNC-20261027-046`: comfortable capacity is now 2,048 threads, each about twice as fast; 1,024 was his earlier comfortable configuration.)*
+- **1,024 concurrent cognitive threads stable** in current ASCENDANT canon. *(Superseded 27 October: comfortable capacity is now 2,048 threads, each about twice as fast; 1,024 was his earlier comfortable configuration.)*
 - Earlier durable state: 512 stable distinct threads, with higher counts possible at increasing cost before later advancement.
 - CP021 does **not** establish a higher stable thread count.
 - Thread count is not itself a named System skill/title unless an explicit System notification says otherwise.
@@ -129,36 +129,36 @@ Do not use Phill's high thread count or partitioning capability as a narrative e
 
 Phill remains user-controlled for meaningful decisions, and cognition expands processing capability rather than transferring narrative agency to the assistant.
 
-## ALT-SYNC-20261012-012 — voluntary Nevermore-weave support
+## 12 Oct — voluntary Nevermore-weave support
 - At approximately 0.10% of Nevermore's total concurrent awareness bandwidth, Phill can use his threads to sort, hold apart, and ease a voluntarily shared slice without resolving Eve's decisions for her.
 - This is context-specific relational support, not an independent control layer, permanent access channel, or universal processing benchmark.
 
-## ALT-SYNC-20261027-043 additions (told to Umbra, `TX-ASC-20261027-005`)
+## 27 Oct additions (told to Umbra, `TX-ASC-20261027-005`)
 - Of his threads (1,024 at the time of telling): hundreds track muscle and tendons (Phill's figure 310), 12 hold surroundings (target, near-field directions, floor, ceiling, corridor, three scanning for threats), one standing thread asks whether he has the **right** to do something and nothing is approved until it says yes, and at least one always dissents. He can assign threads to run combat models (Blue began as one) and set threads against each other (used when deciding on Aeon as patron).
 - He can lend 1,000 threads to a consenting partner as a relay; her thoughts stay separate, his memories stay private; speed and conative-skill extension are narrated as a temporary overlay, not a transfer.
 - His introduction meeting used about 20 threads.
 
-## ALT-SYNC-20261027-046 additions (`TX-ASC-20261027-011`)
+## 27 Oct additions (`TX-ASC-20261027-011`)
 - Comfortable capacity tested to **2,048 threads**: first faint resistance near 1,300, mild strain around 1,350–1,600; each thread about twice as fast, about four times the practical throughput; a single thread would be unpleasant but probably survivable. Only Eve knew 1,024 was not his maximum.
 - Up to 1,000 threads map a full state snapshot (blood, mana, muscle, organs, neurological state, soulshape); a thread cluster handles fatigue refresh while the rest work on the task. Phill's threads are internal and invisible to other characters (owner correction).
 
-## ALT-SYNC-20261027-047 owner rulings
+## 27 Oct owner rulings
 - **Every** thread is about twice as fast, not just loaded ones. The speed and capacity **survive the memory re-block**; the knowledge of how and why they increased does not.
 
-## ALT-SYNC-20261029-056 — thread tests and perception sharing
+## 29 Oct — thread tests and perception sharing
 - **Thread-reduction handstand:** with the re-blocked Jake, a one-handed handstand holds down to 64 threads and fails at 63 (no learning allowed; each thread is about twice as fast; normal working cap 1,024; comfortable maximum 2,048).
 - **Overflow sharing:** ten of Phill's threads, compartmentalised, can carry the processing for another person's perception (Keth Varun) for three seconds with no thought exchange; a narrowed shared view is about 0.1% of what Phill continually perceives. Consent and withdrawal were explicit.
 - Crafting is noticeably faster; muscle-control threads let him hold unfamiliar movements (the handstand) without learning them.
 
-## ALT-SYNC-20261030-059 — thread loans and replays
+## 30 Oct — thread loans and replays
 - Loans to Jake Thayne: 50, 100, 200, 300, 400, then 512 with Phill's cognitive skills; each thread is a full independent mind (disagrees with others); gradual wind-down is required (an abrupt cut causes backlash). Replacing a borrower's threads with prepared ones, storing the borrower's own for return, is possible. A "master" model of a person can be shared as a conversational figure that admits its limits. One-time thought-directed access to what Phill knows (conscious and unconscious) was given once to Jake Thayne and ended.
 - Spend guide: about 50 threads while admiring Umbra, about 20 for Jake Thayne, 128 now (256 earlier) predicting Jake in a spar.
 
-## Currentization — ALT-SYNC-20261030-060
+## Currentization — 30 Oct
 - The first thread is Arthur (a former personality). Containment: soul-space prison, preset warnings, a decoy (256-thread maximum). He briefly took 50 threads. 512 threads each on three people for tells. See `Arthur_Character_Sheet.md`.
 
-## Update — ALT-SYNC-20261121-153 (21 Nov)
+## Update — 21 Nov (21 Nov)
 - **Avatar allocation:** he can assign cognitive threads to an avatar (512 on the first manifestation; `TX-ASC-20261121-011` 0005) without severing them; the avatar thinks independently and memories can be shared live or reintegrated later. His own comfortable capacity (2,048 threads) is the reference.
 
-## Update — ALT-SYNC-20261122-155 (22 Nov, evening)
+## Update — 22 Nov (22 Nov, evening)
 - **Coordination layer replaced** with Eve (`EXP-ASC-0236`): independent, dependency-aware, predictively scheduled; overseer thread and Eve's rollback interface remain. 491,520 threads. Rolling back restores the old coordination and its background noise.

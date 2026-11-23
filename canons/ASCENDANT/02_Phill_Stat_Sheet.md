@@ -2,9 +2,45 @@
 
 # Phill — Stat Sheet & Progression Log
 
-**Use this file:** Part A is a one-page current reference (read this first). Section 1 is the full current mechanical state. Section 2 holds the later addenda; the older chronological log is in `reference/Phill_Stat_Sheet_History.md`. If a number in Part A and a number elsewhere disagree, Part A and §1.2 are current; older figures are marked historical.
+**Use this file:** Part A is a one-page current reference (read this first). Section 1 is the full current mechanical state. Section 2 points to the history file; the older chronological log is in `reference/Phill_Stat_Sheet_History.md`. If a number in Part A and a number elsewhere disagree, Part A and §1.2 are current; older figures are marked historical.
 
-**Sync status:** last complete safe-canon sync `ALT-SYNC-20261022-033`. Later syncs are PARTIAL for other reasons. **The B-grade Race/Bloodline/audit, [Crafter of Unbound Worth] 351, [Inheritance Without Possession] and Troublebug facts, and the attribute totals, were reconciled into this sheet at `ALT-SYNC-20261102-079`** (§1.2); the other targets of `ALT-CP-20261101-032` (`07b_Mechanics_Reference.md`, `reference/Phill_Crafting_Projects.md`) were promoted at `ALT-SYNC-20261102-080`.
+**Currency:** values were last reconciled on 21 Nov 2026 (A-grade; §1.2). The B-grade Race, Bloodline, audit, [Crafter of Unbound Worth], [Inheritance Without Possession] and Troublebug facts of 1–2 Nov were folded into this sheet on 2 Nov and are history now. The last complete safe-canon sync is `ALT-SYNC-20261022-033` (the validator checks this ID); later syncs are partial only for older source gaps. Dated change notes and older tables are in `reference/Phill_Stat_Sheet_History.md`.
+
+## Contents
+
+- [Part A — Quick reference (current)](#part-a--quick-reference-current)
+  - [A1. Levels and identity](#a1-levels-and-identity)
+  - [A2. Attributes](#a2-attributes)
+  - [A3. Titles with numbers](#a3-titles-with-numbers)
+  - [A4. Skills at a glance](#a4-skills-at-a-glance)
+  - [A5. Equipment and creations](#a5-equipment-and-creations)
+  - [A6. Pending / not yet applied](#a6-pending--not-yet-applied)
+  - [A7. Where to find things](#a7-where-to-find-things)
+- [SECTION 1 — Current Mechanical State (live canon)](#section-1--current-mechanical-state-live-canon)
+  - [1.1 Identity and progression](#11-identity-and-progression)
+  - [1.2 Attributes (reconciled 21 Nov)](#12-attributes-reconciled-21-nov)
+  - [1.3 Transcendent abilities](#13-transcendent-abilities)
+  - [1.4 Class skills — Assassin of the Unseen Conclusion (A-grade)](#14-class-skills--assassin-of-the-unseen-conclusion-a-grade)
+  - [1.5 Profession skills — Maker of Independent Foundations (A-grade)](#15-profession-skills--maker-of-independent-foundations-a-grade)
+  - [1.5b Race skills — Eidolon (A); Human (B) skills carried over](#15b-race-skills--eidolon-a-human-b-skills-carried-over)
+  - [1.6 Titles (active)](#16-titles-active)
+  - [1.7 Bloodline](#17-bloodline)
+  - [1.8 Divine relationship — Aeon Clok](#18-divine-relationship--aeon-clok)
+  - [1.8b Non-divine Chooser↔Chosen Covenant — Artemis](#18b-non-divine-chooserchosen-covenant--artemis)
+  - [1.8c Relational intent-craft / tattoo ownership — demonstrated live application](#18c-relational-intent-craft--tattoo-ownership--demonstrated-live-application)
+  - [1.9 Equipment — current state](#19-equipment--current-state)
+  - [1.10 Companions](#110-companions)
+  - [1.11 Known weaknesses / limitations](#111-known-weaknesses--limitations)
+  - [1.12 Cognitive partitioning, voluntary usable limits, and novice-perspective operations — CP021](#112-cognitive-partitioning-voluntary-usable-limits-and-novice-perspective-operations--cp021)
+  - [1.13 Sheet notes, coverage and source priority](#113-sheet-notes-coverage-and-source-priority)
+  - [1.14 Personal Authority](#114-personal-authority)
+  - [1.15 Non-System abilities, techniques and creations](#115-non-system-abilities-techniques-and-creations)
+  - [1.16 A-grade evolution and \[Godslayer\] (21 Nov)](#116-a-grade-evolution-and-godslayer-21-nov)
+  - [1.17 Eidolon postures, cognition and craft (22 Nov)](#117-eidolon-postures-cognition-and-craft-22-nov)
+  - [1.18 Cognitive architecture replaced (22 Nov)](#118-cognitive-architecture-replaced-22-nov)
+- [SECTION 2 — History](#section-2--history)
+
+---
 
 ## Part A — Quick reference (current)
 
@@ -20,7 +56,7 @@
 | Affinities | Shadow / Darkness; Desolation |
 | Combat profile | Bow and paired short swords, about 50/50 |
 | Transcendences | 10 (Hunter's Answer, Desolation of Connection, Convergence of the Relentless Hunt, Precognative Analysis, Wounds the Soul Remembers, Identify Beyond Names, The Hunt Takes What Is Returned, Instincts of the Unwritten Hunt, Stride Through Cause and Connection, **The Forged Origin** (20 Nov)) |
-| Cognition | **491,520 threads at his highest comfortable point (owner-stated, 22 Nov, dynamic clustered architecture; see `EXP-ASC-0234`)**; earlier 2,048 comfortable, each about twice as fast (§1.3, ALT-SYNC-20261027-046) |
+| Cognition | **491,520 threads at his highest comfortable point (owner-stated, 22 Nov, dynamic clustered architecture; see `EXP-ASC-0234`)**; earlier 2,048 comfortable, each about twice as fast (§1.3, 27 Oct) |
 | Unspent Free Points | 0 |
 
 **Owner-approved pure Eidolon embodiment (ALT-CANON-20261121-EIDOLON):** non-biological, cohesive, masculine void-black form of silver-white/violet filaments and a chest nexus; variable qualitative cohesion, normal tangible contact, direct sensation and resonant familiar voice. Damage disrupts manifested structure and remains real; shape changes do not restore Health. Ordinary force uses existing attributes; no new damage immunity, attack bonus, defensive multiplier or System skill. Full adopted description, four visual references, sensory/voice details and damage rules: [Phill — Pure Eidolon form](reference/Phill_Pure_Eidolon_Form.md). Applies to Phill only; elven biological manifestation and all current numerical mechanics remain unchanged.
@@ -44,7 +80,7 @@
 | Willpower | 359,139 | +0 | **359,139** | ×3.46 |
 | **Total** | **3,131,268** | **+60,217** | **3,191,485** | |
 
-Pools (native only): Health 3,504,470 (Vitality ×10); Mana 4,380,588 (Wisdom ×12.5); Stamina 4,030,118 (Endurance ×11.5). Equipment attributes are not multiplied by the percentage stack. Method, assumptions and history: §1.2 (reconciled `ALT-SYNC-20261121-152`, 21 Nov; the 2 Nov B-grade reconciliation is in `reference/Phill_Stat_Sheet_History.md`).
+Pools (native only): Health 3,504,470 (Vitality ×10); Mana 4,380,588 (Wisdom ×12.5); Stamina 4,030,118 (Endurance ×11.5). Equipment attributes are not multiplied by the percentage stack. Method, assumptions and history: §1.2 (reconciled 21 Nov; the 2 Nov B-grade reconciliation is in `reference/Phill_Stat_Sheet_History.md`).
 
 ### A3. Titles with numbers
 
@@ -85,7 +121,7 @@ Percentage stack: base ×3.35 (10 + 30 + 10 + 5 + 30 + **150** percent, the last
 
 ### A6. Pending / not yet applied
 
-- B-grade **Class** growth was ruled by the owner (21 Nov) to be the Profession's growth inverted to even out the stats; applied for Class levels 351–499 (`ALT-SYNC-20261121-152`). The 1 Nov B-grade facts are also in `07b_Mechanics_Reference.md` and `reference/Phill_Crafting_Projects.md` (`ALT-SYNC-20261102-080`).
+- B-grade **Class** growth was ruled by the owner (21 Nov) to be the Profession's growth inverted to even out the stats; applied for Class levels 351–499 (21 Nov). The 1 Nov B-grade facts are also in `07b_Mechanics_Reference.md` and `reference/Phill_Crafting_Projects.md`.
 - The restriction: factual and autobiographical memory restored; combat experiential memory and instincts sealed (Jake Thayne's seal removed by Phill with his approval). Skills are usable.
 - Arthur (first thread) is contained in the soul space; decoy of 256 threads.
 
@@ -127,9 +163,9 @@ Percentage stack: base ×3.35 (10 + 30 + 10 + 5 + 30 + **150** percent, the last
 | Primary attribute bias | Perception > Willpower > Agility; the other six are levelled at about 350,446 (21 Nov; was Perception > Agility > Willpower > Wisdom) |  
 | Path | The Path that a “path is not permission” — see [Stride Through Cause and Connection] |
 
-### 1.2 Attributes (reconciled current values — ALT-SYNC-20261121-152)
+### 1.2 Attributes (reconciled 21 Nov)
 
-**Reconciliation 3 (`ALT-SYNC-20261121-152`, owner-requested, 21 Nov; evolution numbers and rulings confirmed by the owner).** Same method as the 1 and 2 Nov reconciliations: each previous native value was divided by its previous multiplier to get a base; the level gains and flat titles were added to the base; the new multiplier was applied; Free Points were allocated; the fixed equipment pool was re-levelled. The 2 Nov block is in `reference/Phill_Stat_Sheet_History.md`.
+**Reconciliation 3 (owner-requested, 21 Nov; evolution numbers and rulings confirmed by the owner).** Same method as the 1 and 2 Nov reconciliations: each previous native value was divided by its previous multiplier to get a base; the level gains and flat titles were added to the base; the new multiplier was applied; Free Points were allocated; the fixed equipment pool was re-levelled. The 2 Nov block is in `reference/Phill_Stat_Sheet_History.md`.
 
 **Gains added to the base (all before the multiplier):**
 - **Race Human (B) 351–499:** 149 levels at +54 all and +135 Free Points each = +8,046 all and 20,115 Free Points. [Adaptive Spirit of Man] (Endurance, Vitality, Agility) and [Curious Spirit of Man] (Perception, Intelligence, Willpower) add **+15 each per B-grade level**: +2,235 to each of those six (both skills carry over, owner-confirmed).
@@ -203,7 +239,7 @@ Percentage stack: base ×3.35 (10 + 30 + 10 + 5 + 30 + **150** percent, the last
 - **Items stack.** Add the upkeep of everything left on, including the seven set frameworks, before reading the table.
 - **Combat spending is far larger.** Holding a combat domain costs about 110 to 220 Mana a second and one Minor skill 3,300 to 13,100, so upkeep matters mostly for things left on all day.
 - **Meditating triples recovery** to 64.2 a second, so upkeep that breaks even while awake is still covered.
-- **Save-state refresh overrides this.** He can restore his Mana reserve to full from his save state, repeatedly, with no limit found (`07b_Mechanics_Reference.md`, `ALT-SYNC-20261027-046`). Upkeep then only limits what he can sustain between refreshes, or matters if something blocks the refresh.
+- **Save-state refresh overrides this.** He can restore his Mana reserve to full from his save state, repeatedly, with no limit found (`07b_Mechanics_Reference.md`, 27 Oct). Upkeep then only limits what he can sustain between refreshes, or matters if something blocks the refresh.
 - **Precedent:** the Odyssey Suit's sustained full-body phasing is covered by the suit's own recharge plus about 10 Mana a second from Phill (owner ruling, 16 Nov 2026; table below).
 - No item in the Primal Hunter reference corpus has a stated passive Mana upkeep on its wearer, so any such cost is a story invention.
 
@@ -225,10 +261,12 @@ Percentage stack: base ×3.35 (10 + 30 + 10 + 5 + 30 + **150** percent, the last
 
 **Equipment re-levelled:** the +60,217 total is unchanged. Water-filling the effective values gives a common level of about 350,446 for Strength and Toughness (the rest are already at it or above); Endurance, Vitality, Wisdom and Intelligence reach it through the Free Point allocation.
 
-### 1.3 Transcendent abilities (confirmed count: **10** after [The Forged Origin], 20 Nov; the 9 listed here — [Precognative Analysis] sixth; [Wounds the Soul Remembers] seventh; [Instincts of the Unwritten Hunt] eighth; [Stride Through Cause and Connection] ninth)
+### 1.3 Transcendent abilities
 
-#### ALT Current Mechanical Update — ALT-SYNC-20261010-009
-- Confirmed Transcendences remain **9**; stable demonstrated cognition remains **1,024 concurrent threads**. *(Superseded 27 October, `ALT-SYNC-20261027-046`: comfortable capacity is now 2,048 threads, each about twice as fast; 1,024 was his earlier comfortable configuration.)*
+**Count: ten** ([The Forged Origin] added 20 Nov). Ordering of the later ones: [Precognative Analysis] sixth, [Wounds the Soul Remembers] seventh, [Instincts of the Unwritten Hunt] eighth, [Stride Through Cause and Connection] ninth, [The Forged Origin] tenth.
+
+#### Mechanical update (10 Oct)
+- Confirmed Transcendences remain **9**; stable demonstrated cognition remains **1,024 concurrent threads**. *(Superseded 27 October: comfortable capacity is now 2,048 threads, each about twice as fast; 1,024 was his earlier comfortable configuration.)*
 - **Title earned: `[Cuddlebound]`** — +5% comfort gained from consensual physical affection; minor resistance to discomfort from remaining in the same position for extended periods while cuddling; those sharing a strong mutual bond find it slightly easier to tell when Phill needs affection rather than advice. Bonus `[Solidarity in Suffering]` fulfilled. Title only; no other progression attached.
 
 
@@ -242,9 +280,9 @@ Declares an intended hunt outcome (historically Victory or Escape); finds a poss
 
 **Rarity:** TRANSCENDENT
 
-Targets a genuinely perceived and understood relationship rather than necessarily destroying its endpoints (wielder–weapon, mage–mana, soul–body, skill–user, regeneration–source, summoner–summon, entity–external power, object–owner, action–consequence, fatal-state–death, and similar). Its original reciprocal [Price of Severance] has itself been severed from Phill. Limits on **achieving** the cut remain: understanding, Desolation output, opposing Records/Authority at the chosen endpoint, depth/age of the relationship, application time and whether the target is actually separable. These conditions govern the initial intervention, **not the persistence of a successful severance**. Demonstrated scope includes possibility/causality structures, Directional Severance, and **consequence routing**: preserving the initiating action while severing/redirecting where a downstream mechanical or harmful consequence terminates. ALT-SYNC-20261003-002 confirms this can route another willing person's shot-generated mechanical burden away from them without taking their aim/draw/mana/firing agency; isolate a supported target from air resistance/platform acceleration; recycle Phill's own post-generation overlimit backlash into additional outgoing strike force; and attempt to sever a specific fatal-state → death link while the underlying fatal injury remains unresolved. The death-denial use is not healing, resurrection, invulnerability, or a standing combat resource. A hard limit on consequence recycling is **initial generation**: if the user is destroyed/injured by the act of generating output before a distinct downstream consequence exists, there is nothing later to redirect. See ALT-SYNC-20261003-002 current-mechanics note below.
+Targets a genuinely perceived and understood relationship rather than necessarily destroying its endpoints (wielder–weapon, mage–mana, soul–body, skill–user, regeneration–source, summoner–summon, entity–external power, object–owner, action–consequence, fatal-state–death, and similar). Its original reciprocal [Price of Severance] has itself been severed from Phill. Limits on **achieving** the cut remain: understanding, Desolation output, opposing Records/Authority at the chosen endpoint, depth/age of the relationship, application time and whether the target is actually separable. These conditions govern the initial intervention, **not the persistence of a successful severance**. Demonstrated scope includes possibility/causality structures, Directional Severance, and **consequence routing**: preserving the initiating action while severing/redirecting where a downstream mechanical or harmful consequence terminates. The 3 Oct clarifications confirm this can route another willing person's shot-generated mechanical burden away from them without taking their aim/draw/mana/firing agency; isolate a supported target from air resistance/platform acceleration; recycle Phill's own post-generation overlimit backlash into additional outgoing strike force; and attempt to sever a specific fatal-state → death link while the underlying fatal injury remains unresolved. The death-denial use is not healing, resurrection, invulnerability, or a standing combat resource. A hard limit on consequence recycling is **initial generation**: if the user is destroyed/injured by the act of generating output before a distinct downstream consequence exists, there is nothing later to redirect. See the 3 Oct demonstrated-technique clarifications below.
 
-**Price disclosure (owner, on page, `TX-ASC-20261110-010` 0023 – `-011` 0008, `ALT-SYNC-20261110-107`):** [Price of Severance] was that **every severance cost Phill a random connection of equivalent value**. His **first** use of the skill severed its connection to that cost; the collection found nothing and fizzled. Of his **8 later Transcendences**, those whose price is collected *after* the effect had that connection severed; those whose price is taken *before* activation had it removed and looped, so **activating them is their price**. The split per skill is not stated (do not invent prices). This was first told to Villy, Viridia, Jake Thayne and Eve on 10 Nov; nobody had asked before.
+**Price disclosure (owner, on page, `TX-ASC-20261110-010` 0023 – `-011` 0008, 10 Nov):** [Price of Severance] was that **every severance cost Phill a random connection of equivalent value**. His **first** use of the skill severed its connection to that cost; the collection found nothing and fizzled. Of his **8 later Transcendences**, those whose price is collected *after* the effect had that connection severed; those whose price is taken *before* activation had it removed and looped, so **activating them is their price**. The split per skill is not stated (do not invent prices). This was first told to Villy, Viridia, Jake Thayne and Eve on 10 Nov; nobody had asked before.
 
 **Owner correction (5 November 2026) — absolute, endpoint-aware severance:** Once Phill successfully severs a particular causal, conceptual or relational connection/function, it is **absolutely gone until Phill deliberately restores it**. There is no pressure against the cut, no erosion, no passive reconnection and no maintenance requirement. The difficulty lies in identifying, understanding, reaching and severing it in the first place, including any Records/Authority constraints **at that stage**. Direction, endpoint and exact conceptual scope matter. Cutting source-side `Villy → can influence the ball` challenges Villy's enormous Authority; cutting recipient-side `Ball → can be influenced by Villy` is a distinct, potentially much easier local relationship. If a broad recipient-side cut is genuinely understood and successfully performed, influence by Villy via cloth, proxies or other intermediaries within that scope has **no causal resolution on the ball**; no intervening route repairs or overpowers the absent relationship. This is not a sustained defensive field, action negation, unrestricted target ownership or an automatic cut merely because a phrase is spoken. Historical active proxy/support systems may need operating, but an **individual successful severance never does**. See File 07b's dedicated mechanics correction and File 08's supersession note; the broader ball-side attempt remains paused without in-story outcome.
 
@@ -285,7 +323,7 @@ Evolved from ordinary [Identify]. Builds an evolving identification framework fr
 Evolved from the Mythical skill during the post-Floor-100 Artemis support-hunt. It turns legitimately available observations, principles, causal/relational structures, models, contradictions, uncertainties and sufficiently grounded predictions into an adaptive, continuously self-revising instinctive information architecture. Information can be scheduled across cognitive processes, compressed into action, and automatically promoted back to conscious/deeper review when contradiction or context makes the compression unsafe. Local inefficiency may remain meaningful in a larger causal structure. It does not create knowledge, truth, certainty, choice-authority, mind-reading or additional raw cognitive capacity.
 During the continuing consensual Eve/Nevermore shared-weave state and subsequent Valdemar training, Phill first stabilized **512 distinct cognitive threads**. Later active-resistance/domain/cognitive work raised the current stable demonstrated capacity to **1,024 distinct threads**. Valdemar's depth/compression result and state/context handoff remain established. These are trained cognitive developments, not raw capacity created by this skill and not a separate System notification.
 
-**Phill's cognitive threads — owner ruling (2026-10-22, `ALT-SYNC-20261022-033`; this has always been the case).** Phill's cognitive threads are independently thinking minds of Phill's that let him process thoughts in parallel. Each thread processes one stream of data. He needs around **16 threads** for ordinary functioning without issue; the more he uses, the more he can process and think, and **over 1,000** makes his thinking extremely fast, especially because he previously trained his threads to be faster and more efficient. The threads are **not a skill, ability or magic**: they are an inherent part of his being and of how he processes the world, an intrinsic part of him from his bloodline. A thread attached to a construct, spell or similar concept lets Phill both take information from it and feed information or instructions to it as a single process, giving fast bidirectional processing. Consequence: rules banning magic, System skills or abilities (e.g. Academy class rules) do not cover his threads.
+**Phill's cognitive threads — owner ruling (22 Oct 2026; this has always been the case).** Phill's cognitive threads are independently thinking minds of Phill's that let him process thoughts in parallel. Each thread processes one stream of data. He needs around **16 threads** for ordinary functioning without issue; the more he uses, the more he can process and think, and **over 1,000** makes his thinking extremely fast, especially because he previously trained his threads to be faster and more efficient. The threads are **not a skill, ability or magic**: they are an inherent part of his being and of how he processes the world, an intrinsic part of him from his bloodline. A thread attached to a construct, spell or similar concept lets Phill both take information from it and feed information or instructions to it as a single process, giving fast bidirectional processing. Consequence: rules banning magic, System skills or abilities (e.g. Academy class rules) do not cover his threads.
 
 #### [Stride Through Cause and Connection]
 
@@ -295,7 +333,7 @@ Live ALT evolution of Divine [Stride Along the Paths Between]. Genuine connectio
 
 #### [The Forged Origin]
 
-**Rarity:** TRANSCENDENT · established 20 Nov 2026 (`ALT-SYNC-20261120-149`, `TX-ASC-20261120-013`, callback 275). **Tenth Transcendence** (earlier counts of 9 are superseded).
+**Rarity:** TRANSCENDENT · established 20 Nov 2026 (`TX-ASC-20261120-013`, callback 275). **Tenth Transcendence** (earlier counts of 9 are superseded).
 
 Allows Phill to establish a genuine, independently originated Bloodline through deliberate reconstruction of its underlying principles: an artificially developed capability, made by understanding and manual reproduction, becomes an innate expression of a **compatible Truesoul**, with its own identity, Records and potential. It does **not** transfer another's Bloodline, identity or Records. **Historical first-use price:** each successful creation originally demanded a proportionate sacrifice of Phill's Bloodline potential and accumulated adaptation Records. That original price was paid on [The Self-Sown Voice]; later uses are governed by the explicit owner price-rerouting ruling below.
 
@@ -304,7 +342,7 @@ Allows Phill to establish a genuine, independently originated Bloodline through 
 **First use:** [The Self-Sown Voice] (Unique · Forged Bloodline): an innate faculty for perceiving and communicating with botanical life, independent of [Sovereign of the Hunt] and of Dina's Bloodline; it persists without the construct he built. The first-origin price is **paid**: part of [Sovereign of the Hunt]'s adaptive potential and dormant adaptation Records. Phill's estimate: peak-level B-grade Records remain, [Sovereign of the Hunt] is no weaker, but its next evolution may be delayed. He believes he could intercept the price next time and could make a compatible, safe Bloodline for another person; nothing of that is tested. Not public. Compatibility, consent and the recipient's independent identity remain real constraints (Artemis); no Vex Inc programme and no obligation to create Bloodlines (Art, Eve).
 
 **Note:** [The Hunt Takes What Is Returned] and later Transcendences postdate the original `Phill_Current_Skill_Sheet_AI_Reference.md`; they are maintained here on the authority of later verified story/live-canon sources under this document's stated priority rules.  
-### ALT-SYNC-20261003-002 — current demonstrated technique clarifications  
+#### Demonstrated technique clarifications (3 Oct)  
 #### Consequence recycling, demonstrated
 
 Phill compared a sustainable overlimit punch against Artemis with an otherwise matched punch where he redirected the post-generation harmful consequence back into the outgoing strike. Eve's telemetry marked the principle confirmed: delivered force increased substantially while residual load on Phill dropped dramatically. This is a demonstrated application of existing relational/Desolation mechanics, not a newly named System skill.  
@@ -338,7 +376,7 @@ Jake's controlled human-form miniaturization found a provisional lower bound one
 #### Research-only ideas, not established general rules
 
 emergency anti-poison morphology devices, ant/woodlouse treatment scale, poison-immune morphologies as automatic cures, and a universal percentage-based antidote saving remain hypotheses pending broader testing.  
-### ALT-SYNC-20261004-003 — current demonstrated technique clarifications (PARTIAL — SOURCE COVERAGE INCOMPLETE)  
+#### Demonstrated technique clarifications (4 Oct; source coverage incomplete)  
 #### Direct backlash routing
 
 Tiny-Jake/[Hubris] tests confirmed that Jake can generate and commit a boost first, after which a genuinely separable harmful downstream backlash may be redirected without changing Jake's decision, skill activation, intentional power input or generated shot. Immediate routing can make that already-generated consequence contribute to outgoing delivery while leaving negligible residual load on Jake. This is consequence redirection, not deletion or free power.  
@@ -359,11 +397,13 @@ Phill demonstrated moving a person/object by selecting a subject and a reachable
 Phill cannot pull or tax arrows while they remain inside Jake's enchanted soulbound quiver. Once Jake removes/selects or fires an arrow, demonstrated relationships may make it interceptable/pullable. Successfully removing an arrow fired at Phill/Artemis from the attack may make that arrow fair game by their agreement; this does not create ownership of all Jake's ammunition or a quiver bypass.  
 #### Source caveat
 
-these are conservative mechanical deltas from ALT-CP-20261004-003. The checkpoint has a known exact-transcript coverage gap, so ALT-SYNC-20261004-003 is partial even though these recorded deltas are merged.
+these are conservative mechanical deltas from the 4 Oct checkpoint. That checkpoint has a known exact-transcript coverage gap, so this section is partial even though these recorded deltas are merged.
 
-### 1.4 Class skills — Assassin of the Unseen Conclusion (A-grade, 21 Nov; evolved from Relentless Hunter of the Living Principle). The table below holds the skills carried over from the B-grade Class; skills evolved on 21 Nov are marked.
+### 1.4 Class skills — Assassin of the Unseen Conclusion (A-grade)
 
-**ALT-SYNC-20261020-024:** rows below are current except where marked as evolved. Full CP024 detail: section "CP024 verified current progression" near the end of this file.
+Evolved 21 Nov from Relentless Hunter of the Living Principle. The table holds the skills carried over from the B-grade Class; skills evolved or added on 21 Nov are marked.
+
+**20 Oct:** rows below are current except where marked as evolved. Full CP024 detail: section "CP024 verified current progression" near the end of this file.
 
 | Skill | Rarity | Function |  
 |---|---|---|  
@@ -393,7 +433,9 @@ these are conservative mechanical deltas from ALT-CP-20261004-003. The checkpoin
 | [Arsenal of the Desolate Hunter] | ANCIENT | Recognizes bow and paired blades as equally legitimate tools; rapid transitions among Shadow/Desolation/mixed/mundane combat. |  
 | [Twin Fangs of the Relentless Hunt] | ANCIENT | Adaptive paired-short-sword combat framework — complementary blades, rapid exploitation/transition/pressure. |
 
-### 1.5 Profession skills — Maker of Independent Foundations (A-grade, 21 Nov; evolved from Crafter of Unbound Worth). The table holds the skills carried over from the B-grade Profession; skills added or evolved on 21 Nov are marked.
+### 1.5 Profession skills — Maker of Independent Foundations (A-grade)
+
+Evolved 21 Nov from Crafter of Unbound Worth. The table holds the skills carried over from the B-grade Profession; skills added or evolved on 21 Nov are marked.
 
 B-grade evolution chosen 1 Nov: [Crafter of Unbound Worth] (720 per level: +150 Wisdom, +145 Intelligence, +135 Willpower, +115 Perception, +70 Toughness, +55 Strength, +50 Free Points). Chosen over [Grand Crafter of the Worthy Hunt] 680, [Architect of Enduring Legacies] 700, [Covenant Artificer of the Unbound] 710 and [Artificer of Separate Concord] 710. The B-grade audit reduced only [Perfect Harvest of Worthy Prey] (Ancient→Epic); other listed skills kept their rarities. Sources: `TX-ASC-20261101-004`, `-008`, `TX-ASC-20261102-011`.
 
@@ -415,9 +457,9 @@ B-grade evolution chosen 1 Nov: [Crafter of Unbound Worth] (720 per level: +150 
 | [The Form That Carries No Shape] | DIVINE | **Selection 4 of 4, 21 Nov** (offer text; result notification not on page). Abstract functional designs realised through different compatible implementations. |  
 | [The First Stone of a Sovereign Work] | DIVINE | **A-grade Profession skill (21 Nov).** Foundation for a persistent, independently operating Crafted Domain; no Divine Realm. |  
 | [Interface Without Assimilation] | DIVINE | Final C-grade Profession pick (1 Nov). Builds interfaces between fundamentally distinct systems (incompatible magic, souls and artificial systems, Record frameworks, permission models) without making either adopt the other's rules; cannot grant permission, affinity or knowledge that does not exist. |  
-| [Shadowed Assembly] | LEGENDARY | Shadow-oriented subtle/precise assembly and crafting. **Upgraded from ANCIENT** on building the Shadownet translator (a shadow device carrying intent as resonance and tuned to Umbra's Shadow Realm so it needs no operator), ALT-SYNC-20261027-044; owner-confirmed in play, exact System notification text not shown, no new effect beyond the evolved concept established. (`TX-ASC-20261025-003`) |
+| [Shadowed Assembly] | LEGENDARY | Shadow-oriented subtle/precise assembly and crafting. **Upgraded from ANCIENT** on building the Shadownet translator (a shadow device carrying intent as resonance and tuned to Umbra's Shadow Realm so it needs no operator), 27 Oct; owner-confirmed in play, exact System notification text not shown, no new effect beyond the evolved concept established. (`TX-ASC-20261025-003`) |
 
-### 1.5b Race skills — Eidolon (A) (21 Nov); Human (B) skills carried over (1 Nov)
+### 1.5b Race skills — Eidolon (A); Human (B) skills carried over
 
 Human (B) growth: **+54 all stats and +135 Free Points per Race level** (levels 350–499; Eidolon (A) from level 500). Phill chose two of ten Spirit of Man aspects (no attribute overlap):
 
@@ -431,7 +473,7 @@ Human (B) growth: **+54 all stats and +135 Free Points per Race level** (levels 
 
 Human racial skills are exempt from rarity reduction. Sources for the two Spirit of Man choices: `TX-ASC-20261101-008`, `TX-ASC-20261102-011`. The distinct Divine racial addition is an explicit owner canon insertion on 10 November 2026.
 
-### [The Abyss That Remembers You] — Divine racial skill
+#### [The Abyss That Remembers You] — Divine racial skill
 
 **Type:** Identity Concealment / Counter-Identification  
 **Nature:** Passive, Reactive, Recursive  
@@ -469,7 +511,7 @@ The recursive structure has no predetermined final layer, although the intensity
 
 **Canon addition (owner, 10 November 2026):** Phill describes this as an existing research result and invites Villy, Viridia, Jake Thayne and Eve to try it in his private library study. Existing Shroud-based Identify routes (no result or controlled substitute) remain separate established functionality; this skill provides the additional counter-identification response when engaged. No retrospective test, acquisition scene, System notice, or specific numeric enhancement is presumed.
 
-**On-page use and clarification (owner, `TX-ASC-20261110-011` 0009–0022, `EXP-ASC-0158`, `ALT-SYNC-20261110-107`):** tested by Villy in the library study. Phill receives the observer's Records **cleanly**, roughly an unprotected Identify; the capture is **compartmentalised** and may stay unread. Phill's explanation: a first Identify carries a returning "cognitive virus" with the observer's result; a second Identify brings it back with fuller data, letting the false Records fit better. Villy's capture was audited by Villy alone, under the sealed-partition protocol, and erased unread by Phill. Whether a collector persists in an observer is unresolved.
+**On-page use and clarification (owner, `TX-ASC-20261110-011` 0009–0022, `EXP-ASC-0158`, 10 Nov):** tested by Villy in the library study. Phill receives the observer's Records **cleanly**, roughly an unprotected Identify; the capture is **compartmentalised** and may stay unread. Phill's explanation: a first Identify carries a returning "cognitive virus" with the observer's result; a second Identify brings it back with fuller data, letting the false Records fit better. Villy's capture was audited by Villy alone, under the sealed-partition protocol, and erased unread by Phill. Whether a collector persists in an observer is unresolved.
 
 ### 1.6 Titles (active)
 
@@ -624,10 +666,10 @@ The raw persistent equipment allocation is the **+60,217** listed in Section 1.2
 
 ---
 
-### Current non-System technique note — CP012
+#### Current non-System technique note — CP012
 Phill has twice used a manually constructed private **Aizen-style feedback-loop / cognition-trap** against Umbra. It is **not a formal System skill** and grants no unrestricted mind-reading or mind control. Its demonstrated scope is bounded by the interface/illusion architecture Phill can legitimately construct and influence.
 
-### Current presentation-layer demonstration — CP013
+#### Current presentation-layer demonstration — CP013
 At Miranda's Haven meeting Phill deliberately used existing presentation/illusion architecture without gaining a new System ability. `[Shroud of the Primordial]` presented **`Vex — Fox — Level 119`** to Miranda, consistent with its already-established Block / Permit / Substitute field logic; this does **not** alter Phill's real Race/Level. Separately, Phill used existing cognitive-thread/sensory-manipulation architecture to present a convincing human-Phill arrival/departure while Vex remained present, with Jake receiving a passive ghost image of the presentation. This is a demonstrated application of existing capability, **not** a new named skill, title, rarity, stat change, unrestricted mind control, or claim that every observer can be fooled equally.
 
 ### 1.12 Cognitive partitioning, voluntary usable limits, and novice-perspective operations — CP021
@@ -646,11 +688,11 @@ At Miranda's Haven meeting Phill deliberately used existing presentation/illusio
 - The demonstrated facility scenario ran at approximately **150:1 relative time for that scenario**. Do not generalize this as a universal mindscape ratio, maximum or minimum.
 - Phill described the underlying cognition/mindscape capability in-session as Transcendent in quality, but **no formal System skill name was established**. *(The 1,024-thread figure recorded here at CP021 is superseded: current cognition is 2,048 comfortable threads, each about twice as fast; see §1.15.)*
 
-### 1.13 Sheet notes, coverage and source priority (moved from the top of the file at `ALT-SYNC-20261101-068`)
+### 1.13 Sheet notes, coverage and source priority
 
 **Purpose:** A load-bearing living mechanical reference for Phill (Mirael "Mira" Fen's partner). **Section 1 is maintained as the actual current mechanical state; Section 2 preserves chronological progression/history.** Future sessions should not need to layer later sync addenda over a stale Section 1.
 
-**Currency:** Section 1 is the reconciled current state. Mechanical values were last reconciled at `ALT-SYNC-20261121-152` (A-grade: Eidolon (A) 500 / Assassin of the Unseen Conclusion 500 / Maker of Independent Foundations 500; native 3,131,268, effective 3,191,485); the 2 Nov B-grade figures are in `reference/Phill_Stat_Sheet_History.md`. The Transcendence count is 10 and equipment is unchanged; later sessions added demonstrated technique only (§1.15, `07b`). The last **complete** safe-canon sync remains `ALT-SYNC-20261022-033`; later syncs are PARTIAL only because of older provenance gaps. Dated change notes ("currentization" entries) and superseded tables were moved verbatim to `reference/Phill_Stat_Sheet_History.md` at `ALT-SYNC-20261113-125`.
+**Currency:** Section 1 is the reconciled current state. Mechanical values were last reconciled on 21 Nov (A-grade: Eidolon (A) 500 / Assassin of the Unseen Conclusion 500 / Maker of Independent Foundations 500; native 3,131,268, effective 3,191,485); the 2 Nov B-grade figures are in `reference/Phill_Stat_Sheet_History.md`. The Transcendence count is 10 and equipment is unchanged; later sessions added demonstrated technique only (§1.15, `07b`). Older source-coverage gaps remain (listed in the ledger). Dated change notes ("currentization" entries) and superseded tables were moved verbatim to `reference/Phill_Stat_Sheet_History.md`.
 
 **Source priority used to build this file** (per project instruction, highest to lowest):  
 1. `Phill_Current_Skill_Sheet_AI_Reference.md` — authoritative for the END STATE (Section 1). Every explicit value there is treated as canon and was not recalculated.  
@@ -663,7 +705,7 @@ Where sources disagree on an intermediate value, the disagreement is noted rathe
 
 ---
 
-### 1.14 Personal Authority (moved from Section 2 at `ALT-SYNC-20261113-125`; text unchanged)
+### 1.14 Personal Authority
 
 #### Nascent Personal Authority — Principle-Bound
 Phill has demonstrated direct, unstructured **Authority** expression distinct from ordinary mana, intent, affinity, skill, connection and conceptual-understanding channels. Its source is Phill's own Record-derived standing expressed through understanding/intent; discovery did **not** establish an external investiture, new affinity, Domain, Title or discrete System skill.
@@ -682,11 +724,11 @@ Durable principle boundaries:
 
 Phill may contest foreign assertions through Standing, Relevance, Scope, Premise and Choice. This is **not** universal anti-Authority, immunity to superior standing, universal jurisdiction, a requirement that impersonal physics obtain consent, a right to reject disliked consequences (see the narrow standing-based causal-authority exception below), or proof Phill's own assertions are legitimate.
 
-#### Personal Authority — consolidated record and **causal authority** (ALT-SYNC-20261027-048)
+#### Personal Authority — consolidated record and **causal authority** (27 Oct)
 
 Phill's Nascent Personal Authority (above) is unchanged in principle. On 27 October it gained a **causal aspect ("causal authority")**: owner out-of-character, "my authority grew slightly, now including a trace of causality". It is **not** a new named System skill, Title, level or attribute change, and it does not replace [Stride Through Cause and Connection] or [Precognative Analysis]. It appeared while he severed the causal connection that kept a snapped stick broken (the connection resisted more than ordinary ones; understanding first, then authority). Owner rulings: the gains survive the memory re-block; the knowledge of how and why the thread speed rose does not.
 
-**What the causal aspect adds.** Authority can now act on the causal relationship that makes a present consequence true, not only on a physical connection or object. He severs that relationship; the event stays true, the consequence stops being true, and reality resolves to the unharmed state (injuries, broken objects, poisoning, fatigue). It is also what lets him route a later causal event into a stored state (the save state). Full extent, difficulty scaling, consent effects, tested range and untested limits: `skill_sheets/Phill_Causal_Rejection_and_Save_State.md` and `07b_Mechanics_Reference.md` (ALT-SYNC-20261027-048).
+**What the causal aspect adds.** Authority can now act on the causal relationship that makes a present consequence true, not only on a physical connection or object. He severs that relationship; the event stays true, the consequence stops being true, and reality resolves to the unharmed state (injuries, broken objects, poisoning, fatigue). It is also what lets him route a later causal event into a stored state (the save state). Full extent, difficulty scaling, consent effects, tested range and untested limits: `skill_sheets/Phill_Causal_Rejection_and_Save_State.md` and `07b_Mechanics_Reference.md` (27 Oct).
 
 **Boundaries that apply to causal authority.**
 - Standing: it works on his own state by asserting jurisdiction ("this is my body; this injury does not get to remain true") and is easier than treating it as permission; on another person's state it is harder and is eased by their consent and most by their own active rejection of the injury. This is a narrow standing-based exception to the earlier note that Authority is not a general right to reject disliked consequences: it is **not** universal, not a right to unwind anything he dislikes, and not tested on unwilling targets.
@@ -703,7 +745,7 @@ Phill's Nascent Personal Authority (above) is unchanged in principle. On 27 Octo
 - Tenfold gravity from authority while in integrated shadow armour (`TX-ASC-20261027-007` msgs 0144–0148).
 - Causal aspect (new): causal rejection and the save state (above).
 
-### 1.15 Non-System abilities, techniques and creations — current summary (`ALT-SYNC-20261113-125`)
+### 1.15 Non-System abilities, techniques and creations
 
 Folded in from the dated Section 2 addenda (now verbatim in `reference/Phill_Stat_Sheet_History.md`). None of these is a System skill, level or attribute change unless stated. Full detail: `07b_Mechanics_Reference.md`, `skill_sheets/`, `reference/Phill_Crafting_Projects.md`.
 
@@ -723,12 +765,8 @@ Folded in from the dated Section 2 addenda (now verbatim in `reference/Phill_Sta
 
 ---
 
-## SECTION 2 — History
-
-All dated addenda formerly here (the CP024 correction, index discoveries, the "currentization" notes for SYNC043–079 and the SYNC016 block), the superseded attribute tables and the old §1.13 currentization text were **moved verbatim** to `reference/Phill_Stat_Sheet_History.md` at `ALT-SYNC-20261113-125`. Their current content is folded into Section 1 (§1.14, §1.15) and Part A. References to "Section 2 item N" mean the numbered entries in that file.
-
-## A-grade evolution and [Godslayer] — ALT-SYNC-20261121-151 (21 Nov); attributes reconciled at ALT-SYNC-20261121-152
-**Sources:** `TX-ASC-20261121-005`–`-023`, callbacks 281–286. Attribute tables and pools are reconciled in §1.2 (`ALT-SYNC-20261121-152`); the B-grade skill tables (§1.4, §1.5) still list the older skills.
+### 1.16 A-grade evolution and [Godslayer] (21 Nov)
+**Sources:** `TX-ASC-20261121-005`–`-023`, callbacks 281–286. Attribute tables and pools are reconciled in §1.2 (21 Nov); the B-grade skill tables (§1.4, §1.5) still list the older skills.
 - **Kill (`FIGHT-ASC-0217`):** Class 350 to 499, Race 350 to 425. **[Godslayer]** (title): all nine attributes **+25,000 flat** and **+150% permanent additive multiplier**; [The Mortal Exception]; [The Weight of Godfall]; [The Hunt Beyond Heaven].
 - **Yip's Records (`EXP-ASC-0232`):** a crafting action took Profession to 499.
 - **Class skills:** [The Silence Before the Knife] (Sacred, from [Unseen Hunter Beyond Notice]); [Avatars of the Unbroken Self] (Divine: 1 additional avatar, 512 threads, memory reintegration); [The Killing Ground Without Horizon] (Divine, from [Dominion of the Horizonless Hunt]); [The Arsenal That Has Not Chosen] (Sacred); A-grade [The End That Consumes Its Roads] (Divine).
@@ -737,13 +775,19 @@ All dated addenda formerly here (the CP024 correction, index discoveries, the "c
 - **Ruling:** no A-grade lore exists; evolution rules were generated by inference (owner). The numbers above are the on-page ones.
 - **Private (superseded 22 Nov: he told the study, Novi and Elara Venn's party, `TX-ASC-20261122-004`/`-005`/`-016`):** only Phill knew he is an Eidolon; the room saw four options (Human (A), Unbound Human (A), Shadow-Woven Human (A), Elf (A)).
 
-## Eidolon postures, cognition and craft — ALT-SYNC-20261122-154 (22 Nov)
+### 1.17 Eidolon postures, cognition and craft (22 Nov)
 - **Postures (not designed shapes):** Elf (biological), Eidolic Aspect, the Bloom, the Lattice, the Nebula, the Singularity (down to 5 cm), the Existential Nexus. He can appear as others and redirect [The Abyss That Remembers You]. Canon: `reference/Phill_Pure_Eidolon_Form.md`.
 - **Cognition:** **491,520 threads** at his highest comfortable point (owner-stated; `EXP-ASC-0234`). The attribute tables were not recomputed for this.
 - **Filament clothing:** one thread per outfit; tested to about 2.5 km from the training hall (`EXP-ASC-0235`).
 - **Craft:** forged a [Quietus Field Longsword (Legendary, A-grade)] in five seconds; reduced one to D-grade with [Perfect Desolate Separation] (`EXP-ASC-0233`). Gave away the [Hearthhold Expedition Pavilion (Mythical)] (owner: completed off-screen, 22 Nov).
 
-## Cognitive architecture replaced — ALT-SYNC-20261122-155 (22 Nov, evening)
+### 1.18 Cognitive architecture replaced (22 Nov)
 - **New coordination architecture** (`EXP-ASC-0236`): an independent layer built with [The Shape of the Untouchable] and connected with [Interface Without Assimilation]; dependency-aware scheduling, predictive placement and adaptive reactive fallback. It coordinates the 491,520 threads; thoughts, memories and identity are unchanged. Safeguards: an independent overseer thread and a rollback interface Eve can fire; a save state of the previous configuration. Result: much less coordination overhead on dependency-heavy work, little change for independent work. Phill feels "quieter" and with more room to think.
 - **Save-state limits:** he can now save a target precisely (he can see what he restores); his own earlier limit was "as you were five minutes ago, including everyone inside you" (`EXP-ASC-0237`).
 - The attribute tables were not recomputed for this.
+
+---
+
+## SECTION 2 — History
+
+All dated addenda formerly here (the CP024 correction, index discoveries and the older "currentization" notes), the superseded attribute tables and the old §1.13 currentization text were **moved verbatim** to `reference/Phill_Stat_Sheet_History.md` (13 Nov). Their current content is folded into Section 1 (§1.14, §1.15) and Part A. References to "Section 2 item N" mean the numbered entries in that file.

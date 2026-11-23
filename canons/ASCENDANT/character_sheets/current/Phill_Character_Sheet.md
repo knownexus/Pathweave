@@ -1,6 +1,6 @@
 # Phill — Current Character / Voice Mirror (ASCENDANT)
 
-## Settled portrait — read first (`ALT-SYNC-20261114-134`)
+## Settled portrait — read first (14 Nov)
 - **Who:** Phill (Phill Thayne outside the Academy); human hunter and crafter, fresh B-grade; founder of Vex Inc; engaged to Umbra. Vex 🦊. **Player-controlled:** the block covers assistant-authored connective lines only.
 - **Voice:** see `../00_VOICE_BLOCKS.md` → "VOICE: Phill" (canonical; don't restate it here). Key locks: never invent his inner thoughts; never take his decisions; never narratively mute.
 - **Now:** see `00_CURRENT_STATE.md` for the live scene.
@@ -8,7 +8,7 @@
 
 **Authority:** fast-reference mirror only. `02_Phill_Stat_Sheet.md` controls mechanics; `01_Character_Bible.md` controls portrayal; `03_Relationship_Map.md` controls relationships; newer PENDING ledger/corrections win.
 
-**Currentized through:** ALT-CP-20261018-021 (MERGED under ALT-SYNC-20261018-019; exact source `TX-ASC-20261018-002`).
+**Currentized through:** 18 Oct 2026 (exact source `TX-ASC-20261018-002`).
 
 ## Visual identity
 - **Height:** 190 cm.
@@ -24,7 +24,7 @@
 - Founder Director of Vex Inc. Morenaga holds operational Finance; Arnold heads R&D. Finance & Audit Director remains vacant unless newer authority says otherwise.
 - Vex-chat icon: **🦊**.
 - Current persistent scene: defer to `00_CURRENT_STATE.md` (CP030: Court of Shadows Academy, memory-restricted, under the cover "Jake"). Cover-only Academy facts live in `character_sheets/covers/Jake_cover_of_Phill.md`, not here.
-- Current mechanics: defer to File 02. Stable anchors are **Human (C) 346 / B-grade Relentless Hunter of the Living Principle 350 / Crafter of Worthy Prey 350 (B-grade evolution pending)**, **9 Transcendences**, and **2,048 comfortable cognitive threads, each about twice as fast as before** (tested 27 October, `ALT-SYNC-20261027-046`; the earlier 1,024 figure from CP024 was his previous comfortable configuration).
+- Current mechanics: defer to File 02. Stable anchors are **Human (C) 346 / B-grade Relentless Hunter of the Living Principle 350 / Crafter of Worthy Prey 350 (B-grade evolution pending)**, **9 Transcendences**, and **2,048 comfortable cognitive threads, each about twice as fast as before** (tested 27 October; the earlier 1,024 figure from CP024 was his previous comfortable configuration).
 
 ## Current relationship context
 - Established romantic/intimate partners include Mira, Art, Artemis, Eve/Nevermore and Umbra.
@@ -80,113 +80,113 @@
 
 ---
 
-## CP022 currentization — ALT-SYNC-20261018-020
+## CP022 currentization — 18 Oct
 
 Novi chose adoption and independence and calls Phill Dad and Umbra Mum. Phill's disclosed childhood background includes teacher Mr Jackson, peer teaching with Andrew and Elliot, and two teacher parents. He said neither parent told him “I'm proud of you” or “I love you” before their deaths; do not infer their feelings. Source: File 01 and CP022.
 
-## Currentization — ALT-SYNC-20261022-030
-- Fights in his **shadow armour** (a manual shadow skill: spikes, blunt/sharp lashes, threshold durability) over his **phasing armour** (separate equipment; point-of-contact phasing; now **[Odyssey Suit] (Divine, Soulbound)** — see `reference/Phill_Crafting_Projects.md` → Odyssey Suit (owner, `ALT-SYNC-20261104-092`)). Details: `07b_Mechanics_Reference.md`. **Combined with his shadow skin (ALT-SYNC-20261027-049):** armour on top of skin, integrated, with a clean resonant voice; or skin under or over his ordinary armour. Shadow strand control and travel experiments with Umbra: `skill_sheets/Phill_and_Umbra_Shadow_Armour_Skin_and_Travel.md`.
+## Currentization — 22 Oct
+- Fights in his **shadow armour** (a manual shadow skill: spikes, blunt/sharp lashes, threshold durability) over his **phasing armour** (separate equipment; point-of-contact phasing; now **[Odyssey Suit] (Divine, Soulbound)** — see `reference/Phill_Crafting_Projects.md` → Odyssey Suit (owner, 4 Nov)). Details: `07b_Mechanics_Reference.md`. **Combined with his shadow skin (27 Oct):** armour on top of skin, integrated, with a clean resonant voice; or skin under or over his ordinary armour. Shadow strand control and travel experiments with Umbra: `skill_sheets/Phill_and_Umbra_Shadow_Armour_Skin_and_Travel.md`.
 - B-grade Evolution Challenge recorded complete via Section 275 (True Peak B-grade).
 - Commands shadow foxes Fen and Jen (his "alpha team") and their mother Nora.
 - Passed Umbra's pre-restriction baseline; now active in the Academy as restricted **Jake** (see the undercover-exercise reference).
 
-## Currentization — ALT-SYNC-20261022-031 (Academy)
+## Currentization — 22 Oct (Academy)
 - As restricted **Jake** (Room 214): Crafter with no known combat history; placement "Highly social. Do not mistake friendliness for lack of caution."; extra shadow practice and movement; built **DOUG** (autonomous spherical observation/mapping gadget); "Cookie Assassin"; kitchen access pending; gifted plushes to Vi, Charlie and Eli.
 
 ## Cross-relationship continuity guard (current)
 
 Apply the current Character Bible and Relationship Map identity/relationship locks across **all** bonds. Academy Jake is restricted Phill, Vi is Umbra, Charlie is Jake Thayne, Eli is Caleb; memory restriction and aliases do not make replacement people or reset existing romantic, familial, platonic or professional relationships. Thread Phill is a projection, not an independent romantic partner. Preserve this person's full established voice, agency, opinions, relationships and knowledge boundaries rather than reducing the cover to a trope. Latest relationship-specific status wins over older historical descriptions; never infer transferred consent, confidential knowledge or memories.
 
-## Currentization — ALT-SYNC-20261027-043 (22–27 October)
-- Memories and abilities are **unsealed** (Umbra released the temporary seal); Academy memories marked so he can separate them again. As Jake he completed Academy kitchen work, the self-defence class and a dance demo. *(Clarified `ALT-SYNC-20261029-057`: owner ruling 29 Oct — Umbra cannot manipulate (edit, block or separate) Phill's memories, but she can restore them through the emergency-restoration routes, which is how she released the 27 Oct seal; Phill alone does the blocking and separation. This entry stands: the release was by Umbra through the emergency-restoration route.)*
+## Currentization — 27 Oct (22–27 October)
+- Memories and abilities are **unsealed** (Umbra released the temporary seal); Academy memories marked so he can separate them again. As Jake he completed Academy kitchen work, the self-defence class and a dance demo. *(Clarified 29 Oct: owner ruling — Umbra cannot manipulate (edit, block or separate) Phill's memories, but she can restore them through the emergency-restoration routes, which is how she released the 27 Oct seal; Phill alone does the blocking and separation. This entry stands: the release was by Umbra through the emergency-restoration route.)*
 - Court: private Shadow Adviser offer; in-role interview; first senior meeting positive; proposed three-month **Operational Review Associate** trial (second meeting in progress); proposed Office of the Arbiter. See Relationship Map. Nothing is signed.
 - Told Umbra about his personal authority and thread architecture; lent her 1,000 threads once. Shadow skin and a resonant voice are available (see `07b_Mechanics_Reference.md`).
 - Dance background: competitive ballroom/Latin family; favourite to dance with Umbra: tango; favourite to just do: the Charleston. He enjoys kitchen prep and cooking full breakfasts for friends.
 
-## Currentization — ALT-SYNC-20261027-044
+## Currentization — 27 Oct
 - [Shadowed Assembly] upgraded from ANCIENT to LEGENDARY on building the Shadownet translator (owner-confirmed, `TX-ASC-20261025-003`); see File 02 and `07b_Mechanics_Reference.md`.
 
-## Currentization — ALT-SYNC-20261027-046 (27 October)
+## Currentization — 27 Oct (27 October)
 - Cognition: **2,048 comfortable threads, each roughly twice as fast as before** (about four times the practical throughput; a single thread would be unpleasant but probably survivable); title [The Soul That Refused to Tire]; authority with a trace of causality; Villy rates his passive spiritual resistance solid to mid A-grade (benchmark). Memories are released; re-block planned the same night, keeping the gains and suppressing his ambient presence while Jake.
 - Court: second senior meeting approved the Operational Review Associate trial in principle; Shadow Adviser recognised as a personal designation; Arbiter proposal to a separate working session; chess game with a senior official to be arranged.
 - Medical wing: tested causal rejection on himself and plans to train with the Court's healers and volunteer as an occasional field medic.
 
-## Owner rulings — ALT-SYNC-20261027-047
+## Owner rulings — 27 Oct
 - Every thread is about twice as fast, and that (with the other gains) survives the memory re-block; Jake keeps the speed but not the knowledge of how or why it increased. Causal rejection and the save state: see `skill_sheets/Phill_Causal_Rejection_and_Save_State.md`.
 
-## Authority — ALT-SYNC-20261027-048
+## Authority — 27 Oct
 - Personal Authority now includes a **causal authority** aspect (owner: "a trace of causality"); the stat sheet (File 02) holds the consolidated record of what his Authority can do and its boundaries (standing, consent, understanding first). Not a named skill.
 
-## Private preferences — ALT-SYNC-20261027-052
+## Private preferences — 27 Oct
 - Phill's completed "Yes · No · Maybe" form is recorded in full in `reference/Phill_Yes_No_Maybe_Private_Preferences.md` (restricted: Phill and Umbra only). Headline: aftercare and return to baseline essential; age-play as the parental/carer position; blood play only with healing and no excess damage; breath play within safe limits; collars as contextual roleplay of ownership; consent contextual and revisable.
 
-## Currentization — ALT-SYNC-20261029-056 (night of 27 Oct to the next lunch)
+## Currentization — 29 Oct (night of 27 Oct to the next lunch)
 - **Memory control is Phill's alone** (owner ruling): he re-blocked himself the morning after the Court day; Umbra cannot manipulate memories (she can restore them via the emergency-restoration routes, as on 27 Oct) and is not restricted herself.
 - Marks: Umbra's small shadow **crescent** below his collarbone (kept in his save state); his shadow fox on her shoulder became **Sable** (`character_sheets/current/Sable_Character_Sheet.md`). Jake and Artemis also have moving tattoos by him.
 - Name: **Phillip Andrew**; Umbra alone knows the middle name; his surname died with his family. Privately wants to marry Umbra (unspoken).
 - As Jake: told Charlie and Eli about his proposed job; offered to relearn rejecting reality as a medic skill; thread test (1,024 normal use; one-handed handstand to 63 threads); fox form shown to classmates; taught the breakfast court; shared causal perception with Keth Varun; agreed to teach Varun's next class and bake a chocolate cake for his tea; draft book *Cognition — A More Thoughtful Process*; Lysa's favour owed. Details: Relationship Map, Timeline, `court_of_shadows/`.
 
-## Currentization — ALT-SYNC-20261030-059 (afternoon and evening)
+## Currentization — 30 Oct (afternoon and evening)
 - **Restriction changed:** factual/autobiographical memory restored (including the Court day); combat experiential memory and instincts sealed; re-set by Phill after Umbra released the safeguard; Jake Thayne and Caleb agreed the boundary.
 - Disclosed to the brothers: functional immortality, healing for others (active maintenance), medical training, field-medic offer, the timeout box, spiritual pressure, 2,048 threads at double speed, causal sharing. Lent Jake Thayne threads and skills; gave him a one-time mind-access exception.
 - Led and served in Response to Compromise (Voss); partnered with Adrian Vale informally; Lysa's attraction noticed by others.
 - Messaged Artemis in the shared Vex chat; kissed Jake Thayne's cheek on her request; ran with Umbra, Jake and Caleb; enchanted pajamas still to make.
 
-## Currentization — ALT-SYNC-20261030-060 (night, card and poker night)
+## Currentization — 30 Oct (night, card and poker night)
 - Carried Umbra back; **Sable lives as a tattoo on Umbra's left shoulder by default** (owner correction). Gave Umbra the Vex-chat nickname **LittleMoon**; her icon remains 🌑. Touched the crescent mark she gave him.
 - Played Cheat (observed the others with 512 threads each and noticed Umbra's eye-tension tell, kept private) and Texas Hold'em (won big; rebuys at 10 credits per chip; dares 100, favours 200). Handed out personalised sevens: bow (Jake Thayne), lightning (Caleb), crescent (Umbra), fox (Sable). Won a dare from Charlie. Proposes an Academy casino.
 - Told Umbra, Jake Thayne and Caleb his childhood story (three pet mallards; parents' neglect and lack of affection), that the obligation to help broke him, a drowning attempt, and the five years under his first thread. Let them meet **Arthur**, then returned him to the prison in his soul space. See `character_sheets/current/Arthur_Character_Sheet.md`.
 
-## Currentization — ALT-SYNC-20261031-061
+## Currentization — 31 Oct
 - Messaged Eve about the Court security partnership; offered a poker bounty; bought a favour from Umbra (200 chips); gave 83,000 credits of winnings to Sable; set a quail egg on the table.
 
-## Currentization — ALT-SYNC-20261101-062
+## Currentization — 1 Nov
 - Dare game: ran Umbra's duck plan exactly (ducks won), built gala, symposium, goat classroom and biscuit-fortress simulations, designed the Kobayashi Maru assessment (Umbra 100/100), stacked twelve chips, argued Troublebug and the water cup; called "Troublebug" by Umbra; promised to try to notice when he spends himself.
 
-## Currentization — ALT-SYNC-20261101-063
+## Currentization — 1 Nov
 - Made and bound the Aegis for Jake Thayne; title [Armourer of the Unbound Path]; chose [Interface Without Assimilation]; B-grade Profession evolution pending.
 
-## Currentization — ALT-SYNC-20261101-064
+## Currentization — 1 Nov
 - Reconciled native attributes (Str 54,051 / Agi 63,082 / End 52,224 / Vit 46,929 / Tough 45,635 / Wis 61,651 / Int 49,626 / Per 73,552 / Will 64,669; total 511,419 native, +60,217 equipment, 571,636 effective; Free Points 0 (all 2,320 allocated to Vitality)); title [Armourer of the Unbound Path] (+500, +30%). Detail in `02_Phill_Stat_Sheet.md` §1.2.
 
-## Currentization — ALT-SYNC-20261101-067
+## Currentization — 1 Nov
 - Equipment-derived attributes (+60,217 total) redistributed for parity: Str +7,672 / End +9,498 / Vit +14,793 / Tough +16,087 / Wis +71 / Int +12,096 (Agi, Per, Will 0). Effective: Str 61,723; Agi 63,082; End 61,722; Vit 61,722; Tough 61,722; Wis 61,722; Int 61,722; Per 73,552; Will 64,669 (total 571,636).
 
-## Currentization — ALT-SYNC-20261102-076
+## Currentization — 2 Nov
 - Hosted the soul-space obstacle course; ran his upgraded training cube in 1:43 (in total sensory void he navigated by causality); built the garden, press-and-hold and network rooms; plans a Court poison garden with Umbra; the fight with Jake has no date yet. Replicas of Phill keep his competence and core (owner).
 
-## Currentization — ALT-SYNC-20261102-079
-- A-grade reconciled in `02_Phill_Stat_Sheet.md` (controls, `ALT-SYNC-20261121-152`): Race Eidolon (A) 500; Class [Assassin of the Unseen Conclusion] 500; Profession [Maker of Independent Foundations] 500; titles [Godslayer] (+25,000 all, +150%) and [Perfect Evolution (A)] (+5,940 all). Native 3,131,268 / effective 3,191,485 (Stre 350,446, Agi 354,272, End 350,446, Vit 350,447, Toug 350,445, Wis 350,447, Int 350,446, Per 375,397, Wil 359,139); Health 3,504,470, Mana 4,380,588, Stamina 4,030,118.
+## Currentization — 2 Nov
+- A-grade reconciled in `02_Phill_Stat_Sheet.md` (controls, 21 Nov): Race Eidolon (A) 500; Class [Assassin of the Unseen Conclusion] 500; Profession [Maker of Independent Foundations] 500; titles [Godslayer] (+25,000 all, +150%) and [Perfect Evolution (A)] (+5,940 all). Native 3,131,268 / effective 3,191,485 (Stre 350,446, Agi 354,272, End 350,446, Vit 350,447, Toug 350,445, Wis 350,447, Int 350,446, Per 375,397, Wil 359,139); Health 3,504,470, Mana 4,380,588, Stamina 4,030,118.
 - [Sovereign of the Hunt] evolved (dormant adaptive imprints). Audit: [Arrow of Desolation], [Fangs of Desolation], [Relentless Hunt] Legendary→Ancient. [Perfect Harvest of Worthy Prey] → Epic → Sacred [Inheritance Without Possession]. Wields the Sacred bow **Troublebug**; the damaged Mythical original is kept.
 
-## Currentization — ALT-SYNC-20261102-081
+## Currentization — 2 Nov
 - Ran all seven sections in exactly two minutes; gave Art Alibi; staying the night with her; his cognitive threads are internal cognition, not a skill.
 
-## Currentization — ALT-SYNC-20261102-082
+## Currentization — 2 Nov
 - Ended the poker night with over 7,000 chips (1,000 buy-in).
 
-## Engagement and Caleb's offer — ALT-SYNC-20261109-102 (`TX-ASC-20261109-006`–`-009`)
+## Engagement and Caleb's offer — 9 Nov (`TX-ASC-20261109-006`–`-009`)
 - **Now engaged to Umbra.** Phill told Eli/Caleb privately that he could imagine Umbra as wife and himself as husband because even an ordinary, independent shared existence with her makes him happy — no diminution of his love for Artemis, Art, Mira or Eve. After Umbra revealed she had overheard, Phill confirmed the feeling, asked hypothetically, then **actually proposed on one knee before both brothers**, silently mouthing "umbra". Umbra said yes, and they kissed. He is her **fiancé, not yet husband**. No ring, ceremony/date, binding marriage conditions or other-partner notifications have occurred on this evidence.
 - Offered Eli a new autonomous family-home teleport link, with personally keyed access and alleged ward bypass, to allow more time with his family. **Only proposed and discussed**; Eli wants household consent and official permissions first. No device/link created or demonstrated here.
 - In billiards he delivered theatrical fictional funeral speeches about Charlie's pool defeat. Charlie remained alive; Phill privately contacted Artemis via Chosen Covenant, and initiated a shadow trip with Umbra and Jake Thayne in the earlier capture, but intervening visit dialogue is not preserved by the following bar capture.
 
-## 9 November — engagement toast and brotherhood news (ALT-SYNC-20261109-103)
+## 9 November — engagement toast and brotherhood news (9 Nov)
 - As new fiancé of Umbra, Phill thanked Jake Thayne/Charlie for witnessing their happy engagement, called Umbra his future wife and accepted Charlie's invitation to a celebratory first round. Charlie chose a **Last Word** cocktail, delivered to Phill; the group toasted **"To us"**. No wedding occurred, and the tab was not shown settled (`TX-ASC-20261109-010` msgs 0001–0006).
 - After affection and quiet companionship, Phill **told Charlie**, with Caleb/Eli present: **"Eli has officially accepted me as his brother too."** This confirms his expressed understanding of Caleb's chosen-brother acceptance and directed disclosure, but the precise original acceptance exchange is not shown in this capture. He did not adopt a surname or acquire legal relation on page (`-010` msg 0015).
 
-## 9 November afternoon — ALT-SYNC-20261109-104 (sources `TX-ASC-20261109-011`–`-015`, callbacks 179–181)
+## 9 November afternoon — 9 Nov (sources `TX-ASC-20261109-011`–`-015`, callbacks 179–181)
 - **Engaged to Umbra**; made her ring. Will be **Phill Thayne** outside the Academy and "Jake" at it.
 - Showed his private facility (`reference/Phill_Private_Library_and_Research_Facility.md`); gave Jake a lab and Caleb's family a suite; met Maja.
 - Told Mira of the engagement (no hierarchy; a future talk agreed). Art, Artemis, Eve and Novi not told yet.
 - Gossip competition with Aeon as judge (not started).
 
-## 9–10 November — ALT-SYNC-20261110-105 (sources `TX-ASC-20261110-001`–`-005`, callbacks 182–186)
+## 9–10 November — 10 Nov (sources `TX-ASC-20261110-001`–`-005`, callbacks 182–186)
 - Second "excessive" proposal in Umbra's Realm (hand-tuned shadow harmonics, waltz, unplanned visions); he sang "Runnin' Home to You".
 - Told Eve: girlfriend and mate, no hierarchy. A non-sexual library night together. Author of *The Persistence of Self*.
 - Demonstrated causal state-copying, causal feeding, redirected sensation, a causally severed box, relationship-routed teleport and an interface antidote (`EXP-ASC-0144`–`0154`). Reported thousand-year tests.
 - In an alchemy competition with Villy. Holds Villy's personal blend. His hydroponics lab tour is in progress.
 
-## 10 November (continued) — ALT-SYNC-20261110-107 (sources `TX-ASC-20261110-007`–`-011`, callbacks 188–190)
+## 10 November (continued) — 10 Nov (sources `TX-ASC-20261110-007`–`-011`, callbacks 188–190)
 - **SYNC106 repair:** Filo, his secret second-generation Eclipseheart Asphodel, is his first entry in the Villy competition.
 - **New skill (owner, 10 Nov):** Divine racial skill [The Abyss That Remembers You] (`02` §1.5b), tested on Villy.
 - Told Villy and Viridia of the engagement. Duck prank on Jake. Demonstrated the intruder system on Villy.
@@ -194,72 +194,75 @@ Apply the current Character Bible and Relationship Map identity/relationship loc
 - Disclosed how he dealt with his Transcendence costs. Wants [The Unborrowed Principle].
 - **Now:** alone with Villy in a Desolation dome; Villy has asked for the private talk.
 
-## 11 November — the rescue offer (ALT-SYNC-20261111-109; sources `TX-ASC-20261111-005`–`-009` ("Branch · The talk"), callbacks 192–194)
+## 11 November — the rescue offer (11 Nov; sources `TX-ASC-20261111-005`–`-009` ("Branch · The talk"), callbacks 192–194)
 - Found and measured Saelira and Aven's causal states; ran the counterfactual precognition (it collapsed him, and Villy restored him via the save state; the skills are on hold for review). Arranged the soul-space reunion, explained Option 2, threaded Aven's serpent, and promised to teach Aven. Carries Mira's "helpful" flowchart.
 
-## 11 November — the rescue (ALT-SYNC-20261111-110; sources `TX-ASC-20261111-010`–`-029` ("Branch · The talk", 225 msgs), callbacks 195–197)
+## 11 November — the rescue (11 Nov; sources `TX-ASC-20261111-010`–`-029` ("Branch · The talk", 225 msgs), callbacks 195–197)
 - Performed the rescue of Saelira and Aven (pain severed first; [The Hunter's Answer]; both said yes). **Uncle Phill** to Aven; keeps her wooden fox. Hosts the family in his second guest suite; offered Saelira a funded independent research role and showed her Filo and the second botany lab. Vex has two amber-brown eyes.
 
-## 11–12 November — (ALT-SYNC-20261112-113; sources `TX-ASC-20261112-001`–`-020` ("They're back", 390 msgs), callbacks 200–208)
+## 11–12 November — (12 Nov; sources `TX-ASC-20261112-001`–`-020` ("They're back", 390 msgs), callbacks 200–208)
 - Told Umbra and Artemis; immersive memory replays; umbral lotus. Made the Court security wager. Challenged Valdemar at Valhal and organised the **Technique Tournament** (pre-System strength and speed, experience intact).
 - Beat Jake twice under the wards, a young Valhal warrior, a senior instructor, and Jake again (QF4); refined his combat model with accelerated threads while watching Valdemar. SF2 vs Umbra in progress, using her stance adapted.
 - Self-assessment: "I'm not really a hunter… I mostly assassinate my prey." Umbra agrees.
 
-## 12 November — (ALT-SYNC-20261112-114; source `TX-ASC-20261112-021` (owner export "They're back" 03:15Z, 6 msgs), callback 209)
+## 12 November — (12 Nov; source `TX-ASC-20261112-021` (owner export "They're back" 03:15Z, 6 msgs), callback 209)
 - Beat Umbra in SF2 with a simple step-behind push after training her to expect deflections; in the final vs Caleb.
 
-## 12 November — (ALT-SYNC-20261112-115; sources `TX-ASC-20261112-022` (CAP 000117) and `-023`–`-032` ("Resume Pathweave Roleplay", 138 msgs), callbacks 210–216)
+## 12 November — (12 Nov; sources `TX-ASC-20261112-022` (CAP 000117) and `-023`–`-032` ("Resume Pathweave Roleplay", 138 msgs), callbacks 210–216)
 - **Won the Technique Tournament** (final vs Caleb in seconds: Bloodline pulse, all threads, zero-waste "what is true" action; owner retcon). Taught Caleb positional reading.
 - **Aven's teacher** ("my little apprentice"): courier-snake kit and journal; causality lesson; may one day offer her his Profession Legacy on Villy's conditions.
 - Designed the Lantern District simulation.
 
-## 12–13 November — (ALT-SYNC-20261113-120; sources `TX-ASC-20261112-033`–`-035` (CAP 000118–000120) and `TX-ASC-20261113-001`–`-010` ("Pathweave scene verification", 164 msgs), callbacks 217–224)
+## 12–13 November — (13 Nov; sources `TX-ASC-20261112-033`–`-035` (CAP 000118–000120) and `TX-ASC-20261113-001`–`-010` ("Pathweave scene verification", 164 msgs), callbacks 217–224)
 - Created **Steve** and the reward pop-ups. Offered the Court a training room (wedding gift).
 - **Won the three-way vault without Transcendent skills**: took over the security network, cut and repaired the vault, foamed both opponents, and defended a bunker one step from the line. Beat Umbra there and carried her across.
 - Teaching line: "I'm here to teach, not to make people feel better."
 
-## 15 November — (ALT-SYNC-20261115-138; sources `TX-ASC-20261115-001`–`-006` ("Pathweave Status Update", 194 + 2 msgs), callbacks 237–241)
+## 15 November — (15 Nov; sources `TX-ASC-20261115-001`–`-006` ("Pathweave Status Update", 194 + 2 msgs), callbacks 237–241)
 - **Won the chess siege game** as White, 39. d7# ("Go Steve!"), with the mate calculated 18 moves ahead. Meanwhile he ran twelve shadow archers for Caleb (`EXP-ASC-0196`): a teleporting arrow with [The Hunt Takes What Is Returned] hit Valdemar (`EXP-ASC-0197`), and he removed Runa and Kjell out of boredom ("bigger chess").
 - Made untouchable severed shadows (`EXP-ASC-0198`): the "ankle goblin", then twelve that train Valdemar while Phill reads and practises through them.
 - **Personality models** (`EXP-ASC-0199`): an original and an adapted model per person, built by independent threads. He let Shadow Umbra see his understanding of Umbra: "Go for it, there's nothing I wouldn't tell you."
 - *Skulduggery Pleasant* (Derek Landy) is one of his favourite series. Lord Vile inspired his shadow armour and combat style (OOC: `skill_sheets/Phill_and_Umbra_Shadow_Armour_Skin_and_Travel.md`).
 
-## 15 November (afternoon) — (ALT-SYNC-20261116-140; callbacks 242–246)
+## 15 November (afternoon) — (16 Nov; callbacks 242–246)
 - **Promoted sandbox:** shared his late-twenties breakup with Umbra. He fears abrupt loss ("Is today the day it all ends?") and has not used [Precognative Analysis] on their future. The Bloodline identity-continuity reaction is untested (`EXP-ASC-0202`).
 - Vine-snake form via his Vex collar; mlem diplomacy; the Snake Greeting proposal. Told Art of the engagement ("This isn't changing my priorities, just my defaults").
 - At the Academy as Jake: seen-and-heard severance prank on Vale (`EXP-ASC-0204`), the suit field report (`EXP-ASC-0205`), and Darin. Showed Art the library (about 830,000 books, about half read) and both Legacies. There is one person he'd offer the Profession to.
 
-## 16 November (continued) — ALT-SYNC-20261116-141 (sources `TX-ASC-20261116-006`–`-015`, callbacks 247–250)
+## 16 November (continued) — 16 Nov (sources `TX-ASC-20261116-006`–`-015`, callbacks 247–250)
 - Asked Art to be groomswoman and plans to ask Jake to be best man. Told Novi of the engagement with Umbra.
 - Took Aven as apprentice (Team Phen). Gave her a workshop and a panic button. Funds Jake's experiments.
 - Showed Kestrel, Gravedust and Second Exit. Made memory slime. Recalibrated the twelve shadows.
 - Promised Jake "We need to talk later".
 
-## 16–17 November (continued) — ALT-SYNC-20261117-142 (sources `TX-ASC-20261117-002`–`-006`, callbacks 251–253)
+## 16–17 November (continued) — 17 Nov (sources `TX-ASC-20261117-002`–`-006`, callbacks 251–253)
 - Wants a real Court contract (he chooses his missions). His seventeen throwing knives are now with Umbra.
 - Believes he can hold a true soul against the System for a recent death (untested; `EXP-ASC-0210`). Accepted "The Long Way Home". Teleported Saelira and Aven to Tonken.
 
-## 17 November (continued) — ALT-SYNC-20261117-144 (sources `TX-ASC-20261117-015`–`-024`, callbacks 255–259)
+## 17 November (continued) — 17 Nov (sources `TX-ASC-20261117-015`–`-024`, callbacks 255–259)
 - Met Tonken. Discussed a child with Umbra (no plans). Gave Aven her measuring tools and set her apprenticeship ladder.
 - His mana consistency was indistinguishable from sensor noise; Jake's was exceptional. Disclosed Sacred and Divine crafting to the family.
 - Told Villy of an isolated thread (about 80 years). Villy will teach him avatars. Cooking for the family in their suite.
 
-## 18 November — ALT-SYNC-20261118-145 (sources `TX-ASC-20261118-015`–`-024`, callbacks 260–264)
+## 18 November — 18 Nov (sources `TX-ASC-20261118-015`–`-024`, callbacks 260–264)
 - Met Dina and Bobo; analysed their bond with consent; gave Dina Crownbranch. Told her his affinities and showed his fox form.
 - Moved the lunch table by causal relocation; converted Desolation to life mana. Hired Saelira. Asked Villy about showing Filo to Tonken and Dina.
 
-## 18 November (continued) — ALT-SYNC-20261118-147 (sources `TX-ASC-20261118-028`–`-047`, callbacks 265–270)
+## 18 November (continued) — 18 Nov (sources `TX-ASC-20261118-028`–`-047`, callbacks 265–270)
 - Hired Dina and appointed Saelira; offered Tonken an executive role. Disclosed his Chosen status, Transcendence price-avoidance, causal backup and the rescue method to Tonken and Dina.
 - Teased Dina (mutual); sent her Vex messages. Set a containment wager with Villy.
 
-## 20 November — ALT-SYNC-20261120-149
+## 20 November — 20 Nov
 - Told Dina he likes her and that it would be casual; arranged independent oversight via Art and Minaga. Built a plant-communication system, then gained **[The Forged Origin]** (tenth Transcendence) and **[The Self-Sown Voice]** (Forged Bloodline); price paid from [Sovereign of the Hunt]. Plans to demand the Lodestar Matron release Ell'Hakan's soul; announces his engagement with Umbra first. Callbacks 272–279.
 
-## 21 November — ALT-SYNC-20261121-151
+## 21 November — 21 Nov
 - Killed the Lodestar Matron (`FIGHT-ASC-0217`); [Godslayer]; Class 499 then A-grade Perfect Evolution: Assassin of the Unseen Conclusion 500, Maker of Independent Foundations 500, **Eidolon (A) 500** (private; elven body). New skills listed in `02`. Callbacks 280–286.
 
-## 22 November — ALT-SYNC-20261122-154
+## 22 November — 22 Nov
 - Revealed his race: Eidolon; named postures (Elf, Eidolic Aspect, Bloom, Lattice, Nebula, Singularity, Existential Nexus); 491,520 threads (owner-stated); gave the Pavilion and a longsword to a Nevermore party. Callbacks 287–294.
 
-## 22 November (evening) — ALT-SYNC-20261122-155
+## 22 November (evening) — 22 Nov
 - New independent cognitive coordination architecture (491,520 threads); saved Eve's state; monstrous and non-Euclidean forms shown. Callbacks 295–297.
+
+## Bloodlines and price update — 23 Nov 2026
+- **Third Bloodline [The Thousandfold Soul]** (22 Nov, owner-approved): one Truesoul, several real bodies, locally partitioned threads that merge on physical reunion; 491,520 threads total. **[The Forged Origin]'s price** is now sufficient earned knowledge (Records not consumed); the original sacrifice is severed. Details: `skill_sheets/Phill_Skills_Reference.md`, `02` §1.7.

@@ -23,13 +23,13 @@ If a skill sheet conflicts with File 02/02b, a newer PENDING ledger entry, or an
 
 These are intentionally selective mirrors of current/high-use mechanics rather than a replacement copy of the entire stat sheet. If a skill is not listed here, that does **not** mean Phill lacks it. Consult File 02.
 
-**Currentized through:** ASCENDANT current state `ALT-CP-20261011-013`, with safe canon merged through `ALT-SYNC-20261011-011`. The `ALT-` prefix is retained because these are historical durable checkpoint/sync identifiers from before the story-canon rename.
+**Currentized through:** ASCENDANT current state `ALT-CP-20261011-013`, with safe canon merged through 11 Oct. The `ALT-` prefix is retained because these are historical durable checkpoint/sync identifiers from before the story-canon rename.
 
-## ALT-SYNC-20261029-056
+## 29 Oct
 - Updated: `Phill_Cognitive_Architecture.md` (thread test, overflow sharing), `Phill_Current_Mechanics.md` (Sable, fox form, moving tattoos), `Phill_and_Umbra_Shadow_Armour_Skin_and_Travel.md` (marks and Sable). New character mirrors: Sable, Keth Varun, Lysa and Daren.
 
-## ALT-SYNC-20261030-059
+## 30 Oct
 - Updated: `Phill_Cognitive_Architecture.md` (thread loans, replay), `Phill_Causal_Rejection_and_Save_State.md` (event copying, cost, death checks), `Phill_Current_Mechanics.md` (spiritual pressure). New mirror: Teren Voss.
 
-## ALT-SYNC-20261030-060
+## 30 Oct
 - Updated: `Phill_Cognitive_Architecture.md` (Arthur, containment, tell analysis). New mirror: Arthur.
