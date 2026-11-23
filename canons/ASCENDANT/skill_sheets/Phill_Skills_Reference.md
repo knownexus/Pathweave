@@ -8,7 +8,7 @@
 
 **Maintenance:** a `[[sync]]` that adds, evolves or re-rates a skill updates the stat sheet first, then this file, in the same commit (`control/00h` §3).
 
-**Current through:** `ALT-SYNC-20261123-156` (four Wyrmgod-spar evolutions, owner-selected Thousandfold Bloodline; earlier exact RP transcript partial).
+**Current through:** 23 Nov 2026 (four Wyrmgod-spar evolutions, owner-selected Thousandfold Bloodline; earlier exact RP transcript partial).
 
 ## Quick index
 

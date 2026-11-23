@@ -266,3 +266,6 @@ Apply the current Character Bible and Relationship Map identity/relationship loc
 
 ## Bloodlines and price update — 23 Nov 2026
 - **Third Bloodline [The Thousandfold Soul]** (22 Nov, owner-approved): one Truesoul, several real bodies, locally partitioned threads that merge on physical reunion; 491,520 threads total. **[The Forged Origin]'s price** is now sufficient earned knowledge (Records not consumed); the original sacrifice is severed. Details: `skill_sheets/Phill_Skills_Reference.md`, `02` §1.7.
+
+## Skill evolutions after the Wyrmgod spar — 23 Nov 2026
+- **[The Hunt Answers All Opposition]** (Transcendent) replaces [The Hunt Takes What Is Returned]; **[The Unbroken War of a Thousand Fangs]**, **[Fangs of the Ruined Foundation]** and **[Arrows of the Unmaking Horizon]** (Sacred) replace [Twin Fangs of the Relentless Hunt], [Fangs of Desolation] and [Arrow of Desolation]. Transcendences stay 10; no new levels. See `skill_sheets/Phill_Skills_Reference.md`.

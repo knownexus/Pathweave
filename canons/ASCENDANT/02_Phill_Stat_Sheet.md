@@ -38,6 +38,7 @@
   - [1.16 A-grade evolution and \[Godslayer\] (21 Nov)](#116-a-grade-evolution-and-godslayer-21-nov)
   - [1.17 Eidolon postures, cognition and craft (22 Nov)](#117-eidolon-postures-cognition-and-craft-22-nov)
   - [1.18 Cognitive architecture replaced (22 Nov)](#118-cognitive-architecture-replaced-22-nov)
+  - [1.19 Skill evolutions from the Wyrmgod spar (22–23 Nov)](#119-skill-evolutions-from-the-wyrmgod-spar-2223-nov)
 - [SECTION 2 — History](#section-2--history)
 
 ---
@@ -788,5 +789,11 @@ Folded in from the dated Section 2 addenda (now verbatim in `reference/Phill_Sta
 - **Save-state limits:** he can now save a target precisely (he can see what he restores); his own earlier limit was "as you were five minutes ago, including everyone inside you" (`EXP-ASC-0237`).
 - The attribute tables were not recomputed for this.
 
-## Current skill evolution — ALT-SYNC-20261123-156
+### 1.19 Skill evolutions from the Wyrmgod spar (22–23 Nov)
 The four upgrades above are current canon, sourced to on-page resolution and owner-requested sync. Their original names in historical logs refer to earlier progression only. Exact dialogue before the late CAP approval remains a transcript gap (`GAP-ASC-20261123-001`); no quoted archival source is invented. [The Thousandfold Soul] and [The Forged Origin]'s knowledge/Records price were already independently canonized, and are not re-awarded here.
+
+---
+
+## SECTION 2 — History
+
+All dated addenda formerly here (the CP024 correction, index discoveries and the older "currentization" notes), the superseded attribute tables and the old §1.13 currentization text were **moved verbatim** to `reference/Phill_Stat_Sheet_History.md` (13 Nov). Their current content is folded into Section 1 (§1.14, §1.15) and Part A. References to "Section 2 item N" mean the numbered entries in that file.
