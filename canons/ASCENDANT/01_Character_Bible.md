@@ -7,7 +7,6 @@ Phill is now Eidolon (A) 500, bearer of the owner-approved Unique Forged [The Th
 
 In the chess lounge Phill and Umbra continue the private Shadow Umbra interpretation experiment through revocable, scoped interfaces. Phill then voluntarily shows **real Umbra** memories of an old late-twenties relationship: after years of friendship, love, open communication and plans for marriage/home/pets, his partner decided after a single ~30-minute conversation with her parents that their comfortable life impeded her growth, broke up without discussion and left the next day while still professing love. Phill confesses recurring fear that even his happy engagement could end abruptly, and explains he **has not used** `[Precognative Analysis]` to inspect whether he and Umbra will be together after 10/100/1,000 years, out of concern for her freedom. Umbra learned the ability's wider operation but **did not grant permission** for such a query; she remains independently willing to consider it. Phill reveals that the old separation nearly led him to yield control to Arthur **then**, without stating a present intention. His Bloodline exhibits an untested self-continuity strengthening through intense grief, **without deleting his feelings or granting new System progression** (File 02). Phill and Umbra reaffirm chosen love, embrace, and joke with confidential fiancée-only squeak, biased complaints department, kisses and an imaginary assassination paperwork deal. They remain **engaged, not married**, with Umbra's full agency and Court identity intact. Private revelations remain private to them, not automatic knowledge of the models or wider room. Current endpoint: her `Deal. No take-backs.` following Phill's enthusiastic acceptance of both the hypothetical kill and its paperwork. Details: `reference/2026-11-15_Shadow_Model_Trust_And_Fiancee_Promotion.md`; transcript gap `GAP-NONCANON-20261115-001`.
 
-
 # Character Bible
 
 ## Primal Hunter deep time, divine manifestations and quartermaster portrayal — owner correction, 5 November 2026
@@ -161,11 +160,9 @@ Purpose:** This is the **living master character reference** for the ongoing Phi
 ### Appearance  
 **Current A-grade visual/voice ruling (21 Nov, ALT-CANON-20261121-EIDOLON):** Phill's race is Eidolon (A); his deliberate elven manifestation retains biological anatomy. His pure form is a tall, athletic, vaguely masculine humanoid of matte void-black substance, luminous silver-white/deep-violet filaments, flowing hair-like tendrils and a radiant chest nexus, with no required organs or fixed outline. Touch is warm, silky and responsive; voice remains recognisable, masculine and subtly harmonically resonant. The full adopted appearance, four scenario references, contact, expression and voice are in [Phill — Pure Eidolon form](reference/Phill_Pure_Eidolon_Form.md). The human C-grade description below is historical, not current racial appearance.
 
-**Named form references (ALT-CANON-20261121-EIDOLON-FORMS):
+**Named form references (ALT-CANON-20261121-EIDOLON-FORMS):** Elven Manifestation, Eidolic Aspect, Existential Nexus, The Singularity, The Nebula, The Bloom and The Lattice. Connected filaments are voluntarily manipulable bodily extensions. All seven detailed descriptions, sensory continuity and limitations are in [reference/Phill_Pure_Eidolon_Form.md](reference/Phill_Pure_Eidolon_Form.md). Biological appearance retains its usual facial/height identity with pointed ears; the silver-haired elf concept illustration is not the default identity lock.
 
 **Current additional combat posture:** **The Convergence Aspect (ALT-CANON-20261123-CONVERGENCE-ASPECT) — owner-selected Eidolon combat morphology.** Low, elongated, near-black non-humanoid central body (nominal 2.5–3.5 m, low 1.5–2 m stance), slim faceless blade-like head, small violet-white nexus, **four weapon arms** (a genuinely operated [Troublebug] bow plus Phill's two established Shadow/Desolation short swords), **six splayed pointed support limbs** and a long swept silver-violet/black physical filament mantle. The detailed visual lock and stored composition thumbnail are in [Phill — Convergence Aspect](reference/Phill_Convergence_Aspect.md). No new System skill, action/attribute bonus, weapon, resource duplication, passive domain effect, avatar, established in-scene use or scene advancement.
-
-**Original named-form reference continues:** ** Elven Manifestation, Eidolic Aspect, Existential Nexus, The Singularity, The Nebula, The Bloom and The Lattice. Connected filaments are voluntarily manipulable bodily extensions. All seven detailed descriptions, sensory continuity and limitations are in [reference/Phill_Pure_Eidolon_Form.md](reference/Phill_Pure_Eidolon_Form.md). Biological appearance retains its usual facial/height identity with pointed ears; the silver-haired elf concept illustration is not the default identity lock.
 
 **Seven impossible-geometry and monstrous configurations (ALT-CANON-20261122-EIDOLON-NON-EUCLIDEAN):** The Hyperbolic Bloom, The Klein Nexus, The Möbius Veil, The Folded Lattice, The Recursive Singularity, The Paradox Aspect and The Unending Procession. These are personally chosen arrangements of Phill's one Eidolon body; the Unending Procession is specifically the segmented arthropod-like, spiral-mawed, many-legged appearance selected by Phill. See [full morphology dossier](reference/Phill_Pure_Eidolon_Form.md). No automatic fear/space powers or character disclosures.
 
@@ -1471,7 +1468,6 @@ Vex Inc is now System-recognized and active. Current roles: Phill Founder Direct
 - Liora 224 / frontliner 227 / Tavian 221 / support 218 entered Nevermore together at Floor 1 and have climbed continuously as a normal four-person progression party. Their goal is to push as deep as reasonably possible, gain levels/rewards/Records and improve as a team. No special Floor-26 faction mission is established.
 - Frontliner/support names, races, exact classes/skills and personal histories remain unestablished.
 
-
 ---
 
 ## ASCENDANT Currentization — ALT-SYNC-20261017-016
@@ -1492,8 +1488,6 @@ Umbra knows the simulated-Jake trauma Phill disclosed, the demonstrated crystall
 
 ### Professional / romantic boundary
 Personal relationship does not transfer Court information, professional permission or operational access. Accidental disclosure is not permission to exploit. Direct conflicts should be disclosed/recused where possible; neither uses intimacy to bypass professional refusal or interrogates reactions for protected contract facts. The protected-inner-circle warning protocol and grief-driven client-identity boundary recorded in the Relationship Map remain controlling.
-
-
 
 ### Umbra knowledge additions from the second date
 - Phill told Umbra about a System simulation of Jake on a hypothetical assassin path, presented at peak C-grade for a death-match scenario while real Jake watched. Phill explained that he temporarily suppressed/sealed conscience and empathy while remaining internally aware, defeated the simulation within seconds, then restored those faculties and collapsed from the emotional aftermath. On waking, the relevant skill had evolved so he could not use that same self-suppression route again. The exact skill name is unestablished and must not be invented.
@@ -1534,7 +1528,6 @@ Personal relationship does not transfer Court information, professional permissi
 - **Villy portrayal:** Phill explicitly discarded the first generated arrival and requested a restart from Villy arriving. The replay controls. Villy has never established “brat” as a form of address for Phill; do not portray it as an established habit.
 
 Sources: `ALT-CP-20261018-022` and surviving `TX-ASC-20261018-001` import-candidate shards. The Villy-arrival correction and resulting endpoint are preserved from CP022; the removed sixth shard is not reconstructed.
-
 
 ## ASCENDANT bounded discovery — ALT-SYNC-20261025-034
 - **Umbra's own agency and interests (private Academy conversation):** Umbra is proud of the Court she founded yet troubled by how authority can discourage candid disagreement and make her own time feel perpetually owed to others. She has expressed interest in independently chosen leisure and curiosities, including pursuits not involving Phill. She has not committed to a particular new hobby, policy reform or life plan. Phill offered to listen without imposing solutions. Preserve this nuance without turning it into a single defining trait. Source: `TX-ASC-20261023-001` shard-001 msgs 0001–0013; `ALT-INDEX-20261023-001`.
@@ -1632,7 +1625,6 @@ Source: `TX-ASC-20261029-007`–`-012`.
 **Art.** "Stoic chaos elf", "smart bean"; hides crying in her plush fox **Alibi**; says hearing "I love you" is not the same as knowing it, wants Phill to say it when leaving or returning and to send random messages; misses being just "your Art", not Head of People; may try pottery, and the first thing she is proud of is Phill's mug. Thinks of Phill whenever something chaotically stupid happens.
 
 **Umbra.** Resists the exploit (key is just a key; "burn or sort"), burns the unknown books and sorts the ones she recognises; remains angry but softened by the preserved books; keeps debts against Mira and Art; guards "Shadelette" as Phill's use only. **Mira.** Designs for the one body Phill has (cups, a tray); runs from Umbra. **Eve.** Builds rooms that reward understanding and expects the unnecessarily elaborate solution to reveal character. **Jake Thayne.** Alchemy challenge; claims a stabilised venom suspension. **Caleb.** Physical-paperwork logistics room; poker "bad at" reveal. **Artemis.** Hunter's relational quarry; treats Phill's pathing exploit as hunting the ruleset. **Horizon.** Sarcastic from the start ("sarcasm was already available"); Phill calls it his greatest creation.
-
 
 ## Currentization — ALT-SYNC-20261103-083 — Art
 Art's bedroom is her own space rather than a reflection of Artemis: pale warm walls, dark wood, muted green/rust/cream furnishings, low bed with layered blankets, cushioned window seat, practical desk, shelves, bow and field-gear stand, plants, and no goddess iconography. With Phill, Art remains independently affectionate, mischievous, candid and willing to take initiative, while checking consent and retaining her boundaries. She explicitly frames being his girlfriend as her own deliberate choice. Their private evening after the course deepens their relationship. Evidence: TX-ASC-20261103-001 through -007.

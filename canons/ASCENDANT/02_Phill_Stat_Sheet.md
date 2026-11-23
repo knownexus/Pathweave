@@ -64,11 +64,9 @@
 
 **Named Eidolon forms and voluntary morphology (ALT-CANON-20261121-EIDOLON-FORMS):** Elven Manifestation (biological); Eidolic Aspect (preferred humanoid pure form); Existential Nexus (unrestricted non-humanoid); The Singularity (compact); The Nebula (diffuse); The Bloom (unfurled); The Lattice (structured). His connected threads and wisps are body extensions and can be independently moved, reshaped, retracted, varied in cohesion/thickness/flexibility and visual brightness; additional manipulators use existing capacity and attributes. No fixed numerical range, limb count or size limit is established; no automatic multiplication of force, resources or independent avatars. Detailed descriptions and limitations: [Phill — Pure Eidolon form](reference/Phill_Pure_Eidolon_Form.md). Names are descriptive postures, not new System forms/skills. No change to stats, knowledge or saved scene.
 
-**Non-Euclidean Eidolon morphology (ALT-CANON-20261122-EIDOLON-NON-EUCLIDEAN):
+**Non-Euclidean Eidolon morphology (ALT-CANON-20261122-EIDOLON-NON-EUCLIDEAN):** seven named optional pure-form configurations: The Hyperbolic Bloom, The Klein Nexus, The Möbius Veil, The Folded Lattice, The Recursive Singularity, The Paradox Aspect and **The Unending Procession** (owner-selected, colossal segmented arthropod-like intimidation form with spiral maw-like front, repeated spindly legs and void-black/silver-violet anatomy). Detailed visual, geometric and physical constraints: [Phill — Pure Eidolon form](reference/Phill_Pure_Eidolon_Form.md). These are body configurations, not System skills, separate persons, free spatial manipulation, infinite reach, automatic terror effects or numerical changes.
 
 **The Convergence Aspect (ALT-CANON-20261123-CONVERGENCE-ASPECT) — owner-selected Eidolon combat morphology.** Low, elongated, near-black non-humanoid central body (nominal 2.5–3.5 m, low 1.5–2 m stance), slim faceless blade-like head, small violet-white nexus, **four weapon arms** (a genuinely operated [Troublebug] bow plus Phill's two established Shadow/Desolation short swords), **six splayed pointed support limbs** and a long swept silver-violet/black physical filament mantle. The detailed visual lock and stored composition thumbnail are in [Phill — Convergence Aspect](reference/Phill_Convergence_Aspect.md). No new System skill, action/attribute bonus, weapon, resource duplication, passive domain effect, avatar, established in-scene use or scene advancement.
-
-**Historical non-Euclidean entry follows:** ** seven named optional pure-form configurations: The Hyperbolic Bloom, The Klein Nexus, The Möbius Veil, The Folded Lattice, The Recursive Singularity, The Paradox Aspect and **The Unending Procession** (owner-selected, colossal segmented arthropod-like intimidation form with spiral maw-like front, repeated spindly legs and void-black/silver-violet anatomy). Detailed visual, geometric and physical constraints: [Phill — Pure Eidolon form](reference/Phill_Pure_Eidolon_Form.md). These are body configurations, not System skills, separate persons, free spatial manipulation, infinite reach, automatic terror effects or numerical changes.
 
 ### A2. Attributes
 
@@ -265,7 +263,6 @@ Percentage stack: base ×3.35 (10 + 30 + 10 + 5 + 30 + **150** percent, the last
 | Anchor of Return (about 30% of the reserve) | 300,000 Mana; 7% of his own pool; recharges in 1.8 h |
 | Whole Vale test series (6% to 10%) | 60,000 to 100,000 Mana |
 
-
 **Equipment re-levelled:** the +60,217 total is unchanged. Water-filling the effective values gives a common level of about 350,446 for Strength and Toughness (the rest are already at it or above); Endurance, Vitality, Wisdom and Intelligence reach it through the Free Point allocation.
 
 ### 1.3 Transcendent abilities
@@ -275,7 +272,6 @@ Percentage stack: base ×3.35 (10 + 30 + 10 + 5 + 30 + **150** percent, the last
 #### Mechanical update (10 Oct)
 - Confirmed Transcendences remain **9**; stable demonstrated cognition remains **1,024 concurrent threads**. *(Superseded 27 October: comfortable capacity is now 2,048 threads, each about twice as fast; 1,024 was his earlier comfortable configuration.)*
 - **Title earned: `[Cuddlebound]`** — +5% comfort gained from consensual physical affection; minor resistance to discomfort from remaining in the same position for extended periods while cuddling; those sharing a strong mutual bond find it slightly easier to tell when Phill needs affection rather than advice. Bonus `[Solidarity in Suffering]` fulfilled. Title only; no other progression attached.
-
 
 #### [The Hunter's Answer]
 
@@ -563,7 +559,6 @@ The recursive structure has no predetermined final layer, although the intensity
 
 **15 November 2026 — owner-promoted self-continuity response (ALT-CANON-20261115-139):** During acute grief while held by Umbra, the evolved `[Sovereign of the Hunt]` produced an **incipient adaptation reinforcing Phill's identity continuity under overwhelming emotional distress**. This is not emotion suppression, deletion of memories/bonds, immunity to psychological injury, control over Umbra, or a guaranteed future outcome. Effectiveness, duration, limits, activation threshold and repeatability remain **unknown/untested**. There was **no System notification or new skill/title/Transcendence, no levels and no numeric stats change**. See `reference/2026-11-15_Shadow_Model_Trust_And_Fiancee_Promotion.md`; literal-source `GAP-NONCANON-20261115-001`.
 
-
 **B-grade evolution (1 Nov):** [Sovereign of the Hunt] evolved at the Race evolution, keeping its name and Unique status. Adaptations earned through genuine lived exposure may now leave **dormant adaptive imprints**; a sufficiently analogous later problem can reactivate compatible imprints much faster than rebuilding from nothing, and mutually compatible earned imprints may combine. Understanding improves the precision of adaptation but does not replace exposure; a truly novel threat remains novel. It still copies no abilities, grants no foreign techniques, manufactures no unsupported immunities and guarantees nothing before death. Distinct from [The Hunter's Answer]; synergy recognised with [Adaptive Spirit of Man] and [Curious Spirit of Man]. (`TX-ASC-20261101-008`)
 
 #### Historical-continuity / play-state adaptations
@@ -708,7 +703,6 @@ At Miranda's Haven meeting Phill deliberately used existing presentation/illusio
 4. `Phill_Mirael_Primal_Hunter_Master_Bible.md` — lowest priority; used only for the Chapter 1 starting point and for equipment/psychology material the other three sources don't cover.
 
 Where sources disagree on an intermediate value, the disagreement is noted rather than silently resolved. The original Current Skill Sheet remains authoritative for the explicit values it established at its endpoint; **later verified live-canon checkpoints/syncs override it only for facts that changed afterward. Section 1 below is the reconciled current state.**
-
 
 ---
 
