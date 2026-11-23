@@ -6,10 +6,10 @@
 
 ![Convergence Aspect — compact visual reference](visual_assets/Phill_Convergence_Aspect_reference_256.webp)
 
-**Authoritative composition:** The image shown in the 23 November chat as `the_convergence_aspect_in_ruins.png` (actually 1672×941 WebP in its source container). The repository embeds an **unaltered-composition 256×144 visual preview**, resampled from that image (not the source-resolution file). The detailed prose here determines legible anatomy, real equipment and repeatable depiction where thumbnail resolution is insufficient.
-- Full original artwork SHA-256 (provenance, not deposited full-resolution): `4c50c4c876c86fdec783bbe3e8ea2298b32c4e5bd7aff1a738e82ceb721daf50`.
-- Stored thumbnail SHA-256: `0c1a08acd29a8ddb9bfe05cb6d3b1f610e2ec5b8fbfb08c8d3b5982e71b6eb10`.
-- Thumbnail Git blob: `14a37389c54729d861a6869906ff4d0db4fe7c97`.
+**Authoritative composition (updated 23 Nov 2026, owner-supplied):** the revised Convergence Aspect image supplied by the owner in chat (1672×941 WebP, isolated on a plain white background with no environment). It replaces the earlier `the_convergence_aspect_in_ruins.png` reference (ruined-hall setting, source SHA-256 `4c50c4c876c86fdec783bbe3e8ea2298b32c4e5bd7aff1a738e82ceb721daf50`, kept here for history only). The repository embeds an **unaltered-composition 256×144 visual preview**, resampled from the new image and flattened onto white (not the source-resolution file). The detailed prose here determines legible anatomy, real equipment and repeatable depiction where thumbnail resolution is insufficient. The pose, anatomy and equipment match the earlier image: the ruins, floor and haze described below were the old reference environment and are optional.
+- Full original artwork SHA-256 (provenance, not deposited full-resolution): `4478bb7086024baa94071219e0af561884a2ddea9bccdfe5096d02622c84577a`.
+- Stored thumbnail SHA-256: `2b6735f812782f657d00f6114996518c4fff584d9dd130824b5a30946f260afa`.
+- Thumbnail Git blob: `2ba2648f9da42f99c4c2bf7f36786334b05af10f`.
 - Visual reference is of **the body and gesture**, not proof that the depicted bow geometry, projectile, flooring, domain marks, swords' absolute sizes or lighting are permanent special mechanics.
 
 ## Recognizable silhouette — the main identity lock
