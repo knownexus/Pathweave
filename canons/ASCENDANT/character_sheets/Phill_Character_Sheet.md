@@ -2,6 +2,9 @@
 
 # Phill — Dedicated Character / Voice Sheet
 
+## Current mechanical mirror — ALT-SYNC-20261123-156
+Phill is an A-grade Eidolon, with one distributed Truesoul in equally real bodies by [The Thousandfold Soul] (Unique Forged); cognitive threads remain local until physically reunited. The active Wyrmgod fight uses his giant Unending Procession form, has not ended, and the new four skill evolutions are in File 02. No audience disclosure of the Bloodline title, no new split body, level or attribute changes. Current save CP068; literal transcript gap `GAP-ASC-20261123-001`. Old contradictory current-looking blocks below remain historical.
+
 ## Currentization — ALT-SYNC-20261007-007
 
 ## ALT Current Update — ALT-SYNC-20261010-009

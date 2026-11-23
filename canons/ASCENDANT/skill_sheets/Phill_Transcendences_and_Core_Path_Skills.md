@@ -8,7 +8,7 @@
 
 ## Confirmed current Transcendence count
 
-**9**.
+**10** ([The Forged Origin] is the tenth; the new [The Hunt Answers All Opposition] replaces rather than adds to [The Hunt Takes What Is Returned]).
 
 ## Recent/high-use confirmed Transcendences
 
@@ -63,3 +63,6 @@ For complete skill inventory, rarities and exact text, consult File 02 rather th
 ## Update — ALT-SYNC-20261121-153 (21 Nov)
 - **Tenth Transcendence: [The Forged Origin]** (20 Nov): creates genuine new Bloodlines in compatible Truesouls at a price. See `skill_sheets/Phill_Skills_Reference.md`. The Transcendence count is **10**.
 - **Class and Profession evolved to A-grade on 21 Nov.** Core path skills that changed: [Unseen Hunter Beyond Notice] became [The Silence Before the Knife]; [Dominion of the Horizonless Hunt] became [The Killing Ground Without Horizon]; [Inheritance Without Possession] became [The Heir Without a Chain]. The Transcendences themselves are unchanged.
+
+## ALT-SYNC-20261123-156 — current
+The tenth Transcendence [The Forged Origin] now uses nonconsumed knowledge-borne Records as forging foundation; the first [The Self-Sown Voice] payment remains historical. Its second Unique Forged Bloodline is [The Thousandfold Soul], a single Truesoul across equally genuine bodies with locally locked cognitive threads until physical reunion. [The Hunt Answers All Opposition] replaces [The Hunt Takes What Is Returned] at Transcendent rarity; the confirmed count remains 10. Other newly evolved Sacred combat skills are [The Unbroken War of a Thousand Fangs], [Fangs of the Ruined Foundation], [Arrows of the Unmaking Horizon]. Source-gap `GAP-ASC-20261123-001` remains unresolved.
