@@ -68,6 +68,9 @@
 
 **The Convergence Aspect (ALT-CANON-20261123-CONVERGENCE-ASPECT) — owner-selected Eidolon combat morphology.** Low, elongated, near-black non-humanoid central body (nominal 2.5–3.5 m, low 1.5–2 m stance), slim faceless blade-like head, small violet-white nexus, **four weapon arms** (a genuinely operated [Troublebug] bow plus Phill's two established Shadow/Desolation short swords), **six splayed pointed support limbs** and a long swept silver-violet/black physical filament mantle. The detailed visual lock and stored composition thumbnail are in [Phill — Convergence Aspect](reference/Phill_Convergence_Aspect.md). No new System skill, action/attribute bonus, weapon, resource duplication, passive domain effect, avatar, established in-scene use or scene advancement.
 
+**The Convergence Aspect voice (ALT-CANON-20261123-CONVERGENCE-VOICE):** Phill's instantly recognisable masculine voice and familiar accent/humour/inflections, slightly deeper and richer, with **extremely quiet, perfectly synchronised harmonics** and delicate bell-like clarity during focused action ("harmonic convergence"). It seems to originate near his nexus and resonate faintly through connected filaments, without breath, jaw movement, lip-sync or interruption of combat motion. Affection softens; laughter ripples; anger deepens; shouting remains subject to existing capacities. No monstrous/robotic chorus, sound attack, fear effect, telepathy, auditory power, new skill or scene advancement. Complete performance and animation rules: [Phill — Convergence Aspect](reference/Phill_Convergence_Aspect.md).
+
+
 ### A2. Attributes
 
 | Attribute | Native | Equipment | **Effective** | Multiplier |
