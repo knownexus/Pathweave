@@ -198,3 +198,8 @@ Chunk references are `<number> <date>`: callback files `057`–`061` exist for b
 
 ## Addition — 23 Nov 2026
 | The Convergence Aspect (`reference/Phill_Convergence_Aspect.md`) | An owner-approved design; **not yet shown on page**, so no character has seen it. |
+
+## Addition — ALT-SYNC-20261123-157
+| Phill's Eidolon race and the Bloodline name — `304` | Now also **Minaga**. Still not Caleb; not public. |
+| The partners' private reactions to Phill's recording — `302` | **OOC only:** Phill did not see them; he learned each partner's view in the conversations. |
+| The bodies at 4 threads — `304` | Villy, Jake and Minaga; Eve and Aeon know the thread model. |

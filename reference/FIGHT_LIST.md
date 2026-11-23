@@ -223,5 +223,8 @@
 | FIGHT-ASC-0215 | Valdemar vs. the ankle goblin (one untouchable shin-kicking shadow) | prank | Phill's severed shadow warrior vs. Valdemar | TX-ASC-20261115-003 #0033 |
 | FIGHT-ASC-0216 | Valdemar vs. twelve untouchable shadows, then varied styles and Shadow Valdemar | training | twelve severed shadows (Phill, practising through them) vs. Valdemar | TX-ASC-20261115-003 #0047 |
 | FIGHT-ASC-0217 | Phill vs. the Lodestar Matron on a barren world (god-kill) | duel to the death | Phill (Jake observing) vs. the Lodestar Matron (Fourteenth of the Holy Light, true body) | TX-ASC-20261121-002 #0016 |
+| FIGHT-ASC-0218 | Phill (The Unending Procession) vs. the Wyrmgod (proper dragon) | training spar (consensual, A-grade output) | Phill vs. the Wyrmgod | TX-ASC-20261123-002 #0005 |
+| FIGHT-ASC-0219 | Phill (Convergence Aspect, early-B stats) vs. Jake | friendly duel (wards, lethal damage prevented, wounds healed) | Phill vs. Jake | TX-ASC-20261123-005 #0018 |
+| FIGHT-ASC-0220 | Phill (two bodies) vs. Valdemar at peak A-grade | friendly duel (wards, lethal damage prevented) | Phill (Convergence Aspect, then a second body) vs. Valdemar | TX-ASC-20261123-006 #0006 |
 
-217 fights.
+220 fights.

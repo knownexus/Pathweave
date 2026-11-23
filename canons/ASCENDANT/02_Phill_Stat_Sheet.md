@@ -39,6 +39,7 @@
   - [1.17 Eidolon postures, cognition and craft (22 Nov)](#117-eidolon-postures-cognition-and-craft-22-nov)
   - [1.18 Cognitive architecture replaced (22 Nov)](#118-cognitive-architecture-replaced-22-nov)
   - [1.19 Skill evolutions from the Wyrmgod spar (22–23 Nov)](#119-skill-evolutions-from-the-wyrmgod-spar-2223-nov)
+  - [1.20 The Thousandfold Soul in use; Time magic (23 Nov)](#120-the-thousandfold-soul-in-use-time-magic-23-nov)
 - [SECTION 2 — History](#section-2--history)
 
 ---
@@ -792,6 +793,12 @@ Folded in from the dated Section 2 addenda (now verbatim in `reference/Phill_Sta
 
 ### 1.19 Skill evolutions from the Wyrmgod spar (22–23 Nov)
 The four upgrades above are current canon, sourced to on-page resolution and owner-requested sync. Their original names in historical logs refer to earlier progression only. Exact dialogue before the late CAP approval remains a transcript gap (`GAP-ASC-20261123-001`); no quoted archival source is invented. [The Thousandfold Soul] and [The Forged Origin]'s knowledge/Records price were already independently canonized, and are not re-awarded here.
+
+### 1.20 The Thousandfold Soul in use; Time magic (23 Nov)
+- **Bodies on page (`EXP-ASC-0238`, `EXP-ASC-0239`):** five bodies of **2,048 threads** each at once, plus Body0; and **100,000 bodies at 4 threads each** (400,000 threads), using the **4-thread minimum** (owner, 23 Nov). Cognition is finite: no body without threads. Bodies can change appearance freely and merge back. Phill said on page that he is aware of what his other bodies do, "not controlled"; the Bloodline text above (no automatic streaming without an established channel) is the rule and wins.
+- **Self-restriction:** Phill can limit his stats to an earlier level (early B-grade for the Jake duel, `FIGHT-ASC-0219`).
+- **Wyrmgod spar (`FIGHT-ASC-0218`):** The Unending Procession (about 400 m) beat the Wyrmgod's dragon form; [The Hunt Answers All Opposition] works on a foe's Authority that defends their existence.
+- **Time magic:** first lessons with Aeon (`TX-ASC-20261123-015`, `-016`): a sphere of pure Time mana, 100,000 threads on analysis; Aeon distinguishes Time affinity from Phill's causal Authority. No Time skill is gained yet; an OOC lore review suggests he should learn fast.
 
 ---
 

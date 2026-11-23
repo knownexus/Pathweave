@@ -2002,3 +2002,10 @@ Continuing from CP039 (sources: `TX-ASC-20261108-001`–`-006` (owner export, 55
 - Phill expanded his training hall to several kilometres and demonstrated the 400 m Unending Procession with an unnerving shriek. The Wyrmgod entered full dragon form and they began a consensual A-grade-output spar with the others watching. Phill's extreme agility, segmented anatomy, [The Killing Ground Without Horizon], shadow constructs, Desolation, pursuit, relational movement, and counterforce routing injured the dragon. The Wyrmgod's physical and spiritual resistance damaged Phill's segments and pressed against his domain. Neither defeated the other; the fight continues at CP068.
 - Phill used hundreds of thousands of cognitive threads to analyse his outdated combat techniques and completed the four evolutions recorded in File 02/07b. Through [The Forged Origin] and [Desolation of Connection], the future Bloodline-forging cost was redirected to nonconsumed Records inherent in actual knowledge. Owner selected and confirmed the Unique [The Thousandfold Soul], one distributed Truesoul with equally real bodies and physically partitioned/reunited cognition. No new avatar split occurred during this session.
 - **Provenance:** semantic summary of current on-page conversation; only its late approval tail is exactly captured as `CAP-ASC-20261123-000169`, with unresolved earlier dialogue `GAP-ASC-20261123-001`. Do not cite invented transcript lines. Current ending `ALT-CP-20261123-068`, still in the dragon spar.
+
+## 23 November — ALT-SYNC-20261123-157 / ALT-CP-20261123-069 (sources `TX-ASC-20261123-002`–`-021`, callbacks 298–304)
+1. **The training hall:** the Wyrmgod, Jake and Valdemar fights; the Convergence Aspect; the Thousandfold Soul forged.
+2. **The rupture:** "full attention"; Phill and Aeon; five bodies talk to five partners.
+3. **Time magic and the disguised bodies.**
+4. **Villy's realm:** 100,000 Phills; Minaga told.
+5. **Endpoint (`ALT-CP-20261123-069`):** the fountain in Villy's realm.

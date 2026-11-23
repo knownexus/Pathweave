@@ -170,3 +170,6 @@ Apply the current Character Bible and Relationship Map identity/relationship loc
 
 ## 22 November — ALT-SYNC-20261122-154
 - Plots a Caleb prank with Phill; was impersonated.
+
+## 23 November — ALT-SYNC-20261123-157
+- Fought Phill on early-B stats; learned of the new Bloodline.

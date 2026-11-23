@@ -2000,3 +2000,11 @@ Sources: `TX-ASC-20261108-001`–`-006` (owner export, 551 msgs; callbacks 163�
 
 ## 23 November — The Thousandfold Soul (owner-approved canon `115dfc1`)
 - **Phill:** now holds three Bloodlines. [The Thousandfold Soul] (22 Nov, forged during the Wyrmgod training spar) makes him one Truesoul in several fully real bodies; no body is an original, a clone or a separate person. Cognitive threads allocated to a body live there until bodies physically reunite. Full rules: `02` §1.7. [The Forged Origin]'s price is now sufficient earned knowledge (Records not consumed).
+
+## 23 November — fights, the partners' conversations and Minaga — ALT-SYNC-20261123-157 (sources `TX-ASC-20261123-002`–`-021`, callbacks 298–304)
+- **Phill:** shows the Procession to a dragon, fights Jake on early-B stats and Valdemar with two bodies; in the training hall he snaps at Mira, Art and Artemis ("full attention"), then breaks down to Aeon: he feels nothing he does is enough and might "just leave". He repairs it by talking to each partner himself, honestly and separately. Plays elaborate pranks on Minaga, then tells him the truth.
+- **Mira:** remembers when it was "just us"; admits she applied her own meaning of attention to him again. **Art, Artemis, Eve, Umbra:** each hurt, each reconciled in their own conversation. **Eve:** defends his cognition.
+- **Aeon:** listens, comforts, shares the recording at Phill's request; starts teaching him Time magic.
+- **Villy:** knew it was Phill; hosts 100,000 Phills in his realm; **Jake** plays along.
+- **Minaga:** told the Eidolon and the Bloodline's name; found "interesting".
+- **Aven:** has an idea for extra arms; Phill defers to her parents.

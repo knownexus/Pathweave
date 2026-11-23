@@ -359,3 +359,7 @@ Like Section 2, this is **not a question Phill can answer**. It is a documented 
 ## Open questions — ALT-SYNC-20261122-155 (sources `TX-ASC-20261122-021`–`-030`, callbacks 295–297)
 - Did the new architecture earn a System notification?
 - Is Phill's non-Euclidean form real geometry or appearance (Villy's question)?
+
+## Open questions — ALT-SYNC-20261123-157 (sources `TX-ASC-20261123-002`–`-021`, callbacks 298–304)
+- Phill said he is aware of his other bodies' activity; the Bloodline rule says no automatic streaming. Which holds, and over what range?
+- Will Time magic come as a skill, and from when?

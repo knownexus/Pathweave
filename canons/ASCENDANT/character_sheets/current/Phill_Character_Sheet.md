@@ -272,3 +272,6 @@ Apply the current Character Bible and Relationship Map identity/relationship loc
 
 ## Convergence Aspect — 23 Nov 2026
 - New owner-approved Eidolon combat form: low, near-black, non-humanoid body, four weapon arms (the real [Troublebug] bow and two short swords), six pointed support limbs, filament mantle. A posture of his existing body (no new skill or Bloodline). Not yet shown on page. Canon: `reference/Phill_Convergence_Aspect.md` (with its image), `reference/Phill_Pure_Eidolon_Form.md`, `reference/Phill_Visual_Identity_Lock.md` §12.
+
+## 23 November — ALT-SYNC-20261123-157
+- Won the Wyrmgod spar; fought Jake (early-B stats) and Valdemar (two bodies); the "full attention" rupture repaired; 100,000-body demo; told Minaga. Callbacks 298–304.

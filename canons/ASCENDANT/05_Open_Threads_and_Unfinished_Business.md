@@ -1210,3 +1210,12 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 ## Open matters — 23 Nov (`115dfc1`)
 - **The Wyrmgod training spar** is ongoing and **uncaptured**: its transcript tail and scene state are not saved, and four narrated skill evolutions are not synced. Send that export to bring the sheets up to date.
 - **[The Thousandfold Soul]:** first on-page use, body limits and the 491,520-thread split are untested.
+
+## Open and closed matters — ALT-SYNC-20261123-157 (sources `TX-ASC-20261123-002`–`-021`, callbacks 298–304)
+**Closed:** the Wyrmgod spar; the skill evolutions and the Bloodline selection (`GAP-ASC-20261123-001` resolved).
+**Open:**
+- **Dates with each partner** (Artemis's being arranged); the shared-life question; Mira's "just us" conversation.
+- **Aven's extra-arm designs** (her parents to be involved).
+- **Time magic** with Aeon; the 300:1 dilation workaround.
+- **Minaga:** how he reacts; Phill kept the "how" secret because of his low-grade manifestations.
+- Carried: the engagement announcement, the Caleb prank (Caleb still doesn't know about the race change), Novi's tour, Dina's arrangement.

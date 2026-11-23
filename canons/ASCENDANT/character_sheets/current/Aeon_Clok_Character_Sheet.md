@@ -59,3 +59,6 @@ Established Vex icon: **⏳** (`> ⏳ **Aeon:** text`).
 
 ## 22 November — ALT-SYNC-20261122-154
 - Wants to examine Phill's 300:1 time-dilation implementation.
+
+## 23 November — ALT-SYNC-20261123-157
+- Phill's confidant; shared the recording; teaching him Time magic.

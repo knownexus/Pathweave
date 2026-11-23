@@ -55,3 +55,6 @@ Sharp, amused, independent, comfortable challenging Phill and the rest of the bo
 
 ## 20 November — ALT-SYNC-20261120-149
 - Agrees to oversee Phill and Dina's conflict-of-interest review ("Operation Pollination"): Phill excluded from her pay, performance, discipline and employment; independent reporting route; her romantic choices must never affect her employment.
+
+## 23 November — ALT-SYNC-20261123-157
+- Told Phill is an Eidolon and the Bloodline's name; pranked first.

@@ -88,3 +88,6 @@ Natural, informal, dry/playful, affectionate without automatic agreement. She ha
 
 ## 19 November — ALT-SYNC-20261119-148
 - Told of Phill's interest in Dina: supportive; her own future conversation with Phill is still pending.
+
+## 23 November — ALT-SYNC-20261123-157
+- Admitted she applied her own meaning of attention to Phill; 'just us' evenings remembered; reconciled.

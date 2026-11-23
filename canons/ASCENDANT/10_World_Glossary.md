@@ -689,3 +689,7 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 ## Additions — 23 Nov (`115dfc1`)
 - **[The Thousandfold Soul]** — Phill's third, Unique Forged Bloodline: one distributed Truesoul in several real bodies; threads partitioned locally; reunion integrates. (`02` §1.7)
 - **Original body** — there is none: every surviving manifestation is Phill. (`02` §1.7)
+
+## Additions — ALT-SYNC-20261123-157
+- **Duckme / TexanPhill / LillyPhill / SusanPhill** — disguised bodies in the Minaga prank. (`TX-ASC-20261123-018`–`-020`)
+- **Body0, Body6** — Phill's labelled bodies in these scenes. (`-012`, `-015`)
