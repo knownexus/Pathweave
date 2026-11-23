@@ -85,3 +85,6 @@ Competent, proud, playful and dangerous without becoming authoritarian. Her will
 
 ## 11–12 November — (ALT-SYNC-20261112-113; sources `TX-ASC-20261112-001`–`-020` ("They're back", 390 msgs), callbacks 200–208)
 - Told of Phill and Umbra's engagement; congratulated them. Toured the second botany lab (may visit by Chosen-bond request). **Adjudicator of the Court security wager.** Referee in the tournament; **lost to Valdemar in QF1** after making him hop. Not told about Saelira and Aven; Phill suggested she ask Villy what he's been up to.
+
+## 23 November — ALT-SYNC-20261123-157
+- Reconciled in her conversation with one of Phill's bodies; a date is being arranged.

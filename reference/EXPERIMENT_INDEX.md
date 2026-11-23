@@ -2232,3 +2232,21 @@ Location: Nevermore (a private region of Eve's architecture)
 Question: Can Phill save Eve's state, separate her computational architecture into a reference and give her the controls?
 Result: Phill saves her causal state and isolates her computational architecture as an inert, separately addressable reference with a direct interface only she controls (no approval from him; no route to run independently). Eve tests it on a nonessential controller: the configuration returns, later journal entries remain history. Her upgraded architecture is then rolled into an isolated, nonessential part of Nevermore.
 Tags: #save-state #eve #nevermore #architecture #phill
+
+## EXP-ASC-0238 — Five bodies at 2,048 threads each, talking to five partners at once
+Start: TX-ASC-20261123-012 canons/ASCENDANT/transcripts/sessions/2026-11-23/TX-ASC-20261123-012/shard-001_messages-0001-0007.md msg 0005 — "5 bodies step out from me"
+End:   TX-ASC-20261123-014 canons/ASCENDANT/transcripts/sessions/2026-11-23/TX-ASC-20261123-014/shard-001_messages-0001-0011.md msg 0005 — "i teleport us home"
+Kind: demonstration · Status: completed · Who: Phill (six bodies, plus Body0 with Aeon) · Told to: Mira, Art, Artemis, Eve, Umbra; Aeon
+Location: the partners' places in the facility; Aeon's study
+Question: Can Phill have separate, honest conversations with each partner at the same time without dividing his attention?
+Result: Five bodies with 2,048 threads each reach the five partners simultaneously while Body0 stays with Aeon. Each conversation is real and separate; each body thinks and answers locally; they reconcile their feelings and plan separate dates. Body0 settles the time-dilation question with Aeon.
+Tags: #thousandfold-soul #bodies #threads #relationships #phill
+
+## EXP-ASC-0239 — A hundred thousand disguised Phills at 4 threads each
+Start: TX-ASC-20261123-017 canons/ASCENDANT/transcripts/sessions/2026-11-23/TX-ASC-20261123-017/shard-001_messages-0001-0018.md msg 0015 — "I could make up to 100,000"
+End:   TX-ASC-20261123-020 canons/ASCENDANT/transcripts/sessions/2026-11-23/TX-ASC-20261123-020/shard-001_messages-0001-0016.md msg 0001 — "have you met my brother"
+Kind: demonstration · Status: completed · Who: Phill · Told to: Villy, Jake, Minaga
+Location: Villy's Divine Realm (a city, fountain)
+Question: How many bodies can Phill field at the minimum viable thread count?
+Result: 400,000 threads go to 100,000 bodies of 4 threads each, appearing as townsfolk who slowly turn into Phill; Villy's realm holds them. Minaga is led to the reveal. Cognition is finite: he cannot make a body with no threads.
+Tags: #thousandfold-soul #bodies #threads #villy #minaga #phill

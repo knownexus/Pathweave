@@ -713,3 +713,10 @@ Owner OOC rulings issued in play (the corrected version controls):
 
 ## ALT-SYNC-20261123-156 — current combat skill replacements and provenance
 The **current** names are [The Hunt Answers All Opposition] (Transcendent), [The Unbroken War of a Thousand Fangs] (Sacred), [Fangs of the Ruined Foundation] (Sacred), [Arrows of the Unmaking Horizon] (Sacred). Earlier [The Hunt Takes What Is Returned], [Twin Fangs of the Relentless Hunt], [Fangs of Desolation], [Arrow of Desolation] are now historical precursors; this is an evolution, not four additional simultaneous skills. The rejected [The Sovereign Crucible] was never canon; only [The Thousandfold Soul] was forged as the approved second Unique Forged Bloodline. The live spar's preceding exact dialogue is missing from CAP and tracked by `GAP-ASC-20261123-001`. Do not assume private notification knowledge, a separate identity per avatar, a fight outcome, or an extra Transcendence.
+
+## Corrections and rulings — ALT-SYNC-20261123-157 (sources `TX-ASC-20261123-002`–`-021`, callbacks 298–304)
+- **Bodies are Phill, not copies** (owner, `TX-ASC-20261123-007` 0006): shared cognition; threads just allocate processing.
+- **Art already knew** Phill could manifest an avatar (`-008` 0004).
+- **Minaga's knowledge:** he last met Phill as a C-grade human; only Primordial friends, partners and Jake knew of the race change (owner, `-021` 0001).
+- **Four-thread minimum** applies to the 100,000-body demo (owner, 23 Nov).
+- **Convergence Aspect** is used when losing isn't an option or when Jake asks; otherwise humanoid or Elf (`-005` 0014).

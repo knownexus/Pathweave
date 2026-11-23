@@ -243,5 +243,7 @@
 | EXP-ASC-0235 | How far Eidolon filament clothing can extend | test | completed | Phill; Umbra (reporting) | TX-ASC-20261122-007 #0010 |
 | EXP-ASC-0236 | Phill's optimised cognitive architecture, tested by save-state rollback | test | completed | Phill, Eve | TX-ASC-20261122-026 #0008 |
 | EXP-ASC-0237 | Saving Eve's causal state with an independent restoration reference | test | completed | Phill, Eve | TX-ASC-20261122-028 #0008 |
+| EXP-ASC-0238 | Five bodies at 2,048 threads each, talking to five partners at once | demonstration | completed | Phill (six bodies, plus Body0 with Aeon) | TX-ASC-20261123-012 #0005 |
+| EXP-ASC-0239 | A hundred thousand disguised Phills at 4 threads each | demonstration | completed | Phill | TX-ASC-20261123-017 #0015 |
 
-237 entries.
+239 entries.

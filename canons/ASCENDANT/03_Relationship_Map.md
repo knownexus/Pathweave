@@ -1232,3 +1232,8 @@ Dina has not yet appeared on page; this section records canon relationships and 
 
 ## Currentization — ALT-SYNC-20261122-155 (sources `TX-ASC-20261122-021`–`-030`, callbacks 295–297)
 - **Phill ↔ Eve:** research partners and lovers; he saved her state and gave her sole control of the restoration; she holds the rollback for his new architecture.
+
+## Currentization — ALT-SYNC-20261123-157 (sources `TX-ASC-20261123-002`–`-021`, callbacks 298–304)
+- **Phill ↔ Mira, Art, Artemis, Eve, Umbra:** a rupture over "full attention" repaired the same day; separate dates with each (Artemis's being arranged); Phill's wish for a shared life where nobody feels like the unchosen one.
+- **Phill ↔ Aeon:** confidant; teaches him Time magic.
+- **Phill ↔ Minaga:** told of the Eidolon and the Bloodline name; a prank first.

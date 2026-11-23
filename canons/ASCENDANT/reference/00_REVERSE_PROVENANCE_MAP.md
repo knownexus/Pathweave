@@ -156,3 +156,6 @@ Chunk references are `<number> <date>` (see the note in `00_CALLBACK_KNOWLEDGE_B
 
 
 | Phill's new cognitive architecture, saving Eve, the non-Euclidean demo begins | `00`; `01`; `02`; `03`; `04`; `05`; `08`; `09`; `10`; the Phill and Eve sheets; `skill_sheets/Phill_Cognitive_Architecture.md` | `295`–`297` `20261122` | `TX-ASC-20261122-021`–`-030` | The architecture work: Phill and Eve only. |
+
+
+| The Wyrmgod, Jake and Valdemar fights, the partners' conversations, Minaga told | `00`; `01`; `02`; `03`; `04`; `05`; `08`; `09`; `10`; the Phill, Umbra, Art, Mira, Eve, Aeon, Villy, Jake and Minaga sheets | `298`–`304` `20261123` | `TX-ASC-20261123-002`–`-021` | The partners' reactions were shown only to Phill's player view (OOC). |

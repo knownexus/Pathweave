@@ -2180,3 +2180,33 @@ Outcome: Terms: outside her realm; if Phill kills her, Ell'Hakan's whole Truesou
 Related: EXP-ASC-0232
 Tags: #matron #holychurch #godslayer #ellhakan #jake #desolation
 Source: callbacks 280–282.
+
+## FIGHT-ASC-0218 — Phill (The Unending Procession) vs. the Wyrmgod (proper dragon)
+Start: TX-ASC-20261123-002 canons/ASCENDANT/transcripts/sessions/2026-11-23/TX-ASC-20261123-002/shard-001_messages-0001-0018.md msg 0005 — "I teleport away a couple hundred meters and form The Unending Procession"
+End:   TX-ASC-20261123-005 canons/ASCENDANT/transcripts/sessions/2026-11-23/TX-ASC-20261123-005/shard-001_messages-0001-0022.md msg 0003 — "I'd offer you a hand up"
+Kind: training spar (consensual, A-grade output) · Status: completed; Phill wins · Who: Phill vs. the Wyrmgod · Watching: the circle
+Location: Phill's training hall, expanded to several kilometres
+Outcome: Phill's 400 m Procession form meets the Wyrmgod's dragon form. He redirects the Wyrmgod's strikes with [The Hunt Takes What Is Returned], hides attacks with [The Silence Before the Knife], crushes with [The End That Consumes Its Roads], whips him with [The Killing Ground Without Horizon] and answers his soul pressure with Authority; the evolved [The Hunt Answers All Opposition] works on the Wyrmgod's defending Authority and he falls into a crater. In the middle Phill forges [The Thousandfold Soul] (owner canon). Phill helps him up and extracts the Desolation. Skill evolutions and the Bloodline are in `02`.
+Related: FIGHT-ASC-0219, FIGHT-ASC-0220
+Tags: #wyrmgod #procession #dragon #authority #evolution #phill
+Source: callbacks 298–299.
+
+## FIGHT-ASC-0219 — Phill (Convergence Aspect, early-B stats) vs. Jake
+Start: TX-ASC-20261123-005 canons/ASCENDANT/transcripts/sessions/2026-11-23/TX-ASC-20261123-005/shard-001_messages-0001-0022.md msg 0018 — "Begin."
+End:   TX-ASC-20261123-006 canons/ASCENDANT/transcripts/sessions/2026-11-23/TX-ASC-20261123-006/shard-001_messages-0001-0008.md msg 0004 — "good fight jake"
+Kind: friendly duel (wards, lethal damage prevented, wounds healed) · Status: completed · Who: Phill vs. Jake · Watching: the circle
+Location: Phill's training hall arena
+Outcome: Phill restricts his stats to where they were in early B-grade and fights Jake with the Convergence Aspect (bow, two swords, extra arms, filaments), at about 20% of his skill then with combinations. He lifts the limits at the end: "that fight was significantly more worthwhile and fun than killing that goddess."
+Related: FIGHT-ASC-0218, FIGHT-ASC-0217
+Tags: #jake #convergence-aspect #duel #phill
+Source: callback 300.
+
+## FIGHT-ASC-0220 — Phill (two bodies) vs. Valdemar at peak A-grade
+Start: TX-ASC-20261123-006 canons/ASCENDANT/transcripts/sessions/2026-11-23/TX-ASC-20261123-006/shard-001_messages-0001-0008.md msg 0006 — "I go all out from the beginning"
+End:   TX-ASC-20261123-008 canons/ASCENDANT/transcripts/sessions/2026-11-23/TX-ASC-20261123-008/shard-001_messages-0001-0008.md msg 0001 — "the closer body graps his hand"
+Kind: friendly duel (wards, lethal damage prevented) · Status: completed · Who: Phill (Convergence Aspect, then a second body) vs. Valdemar · Watching: Mira, Art, Artemis, Novi, Dina, Tonken, Saelira, Aven
+Location: Phill's training hall arena
+Outcome: Phill fights Valdemar at peak A-grade; a leg section becomes a filament and a second body forms, and the two attack from opposite sides. Valdemar is stabbed from two directions; the fight ends with a handshake and both turn back to elf form (Phill2: "I can form additional bodies now").
+Related: FIGHT-ASC-0219
+Tags: #valdemar #bodies #thousandfold-soul #convergence-aspect #phill
+Source: callbacks 300.
