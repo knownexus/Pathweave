@@ -269,3 +269,6 @@ Apply the current Character Bible and Relationship Map identity/relationship loc
 
 ## Skill evolutions after the Wyrmgod spar — 23 Nov 2026
 - **[The Hunt Answers All Opposition]** (Transcendent) replaces [The Hunt Takes What Is Returned]; **[The Unbroken War of a Thousand Fangs]**, **[Fangs of the Ruined Foundation]** and **[Arrows of the Unmaking Horizon]** (Sacred) replace [Twin Fangs of the Relentless Hunt], [Fangs of Desolation] and [Arrow of Desolation]. Transcendences stay 10; no new levels. See `skill_sheets/Phill_Skills_Reference.md`.
+
+## Convergence Aspect — 23 Nov 2026
+- New owner-approved Eidolon combat form: low, near-black, non-humanoid body, four weapon arms (the real [Troublebug] bow and two short swords), six pointed support limbs, filament mantle. A posture of his existing body (no new skill or Bloodline). Not yet shown on page. Canon: `reference/Phill_Convergence_Aspect.md` (with its image), `reference/Phill_Pure_Eidolon_Form.md`, `reference/Phill_Visual_Identity_Lock.md` §12.

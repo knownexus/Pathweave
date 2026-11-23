@@ -195,3 +195,6 @@ Chunk references are `<number> <date>`: callback files `057`–`061` exist for b
 
 ## Addition — 23 Nov (`115dfc1`)
 | [The Thousandfold Soul] and the revised [The Forged Origin] price | Owner-approved mechanics; who witnessed the forging in the Wyrmgod spar is **not yet recorded** (no transcript). Treat as Phill and the Wyrmgod only until the export arrives. |
+
+## Addition — 23 Nov 2026
+| The Convergence Aspect (`reference/Phill_Convergence_Aspect.md`) | An owner-approved design; **not yet shown on page**, so no character has seen it. |
