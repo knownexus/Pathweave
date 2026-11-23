@@ -685,3 +685,7 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 
 ## Additions — ALT-SYNC-20261122-155
 - **Continuity-preserving architecture** — Phill's approach: change the machinery, not the person; rollback by an independent overseer and a save state. (`TX-ASC-20261122-022`–`-023`)
+
+## Additions — 23 Nov (`115dfc1`)
+- **[The Thousandfold Soul]** — Phill's third, Unique Forged Bloodline: one distributed Truesoul in several real bodies; threads partitioned locally; reunion integrates. (`02` §1.7)
+- **Original body** — there is none: every surviving manifestation is Phill. (`02` §1.7)
