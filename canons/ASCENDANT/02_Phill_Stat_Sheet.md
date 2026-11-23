@@ -15,7 +15,7 @@
 | Race | **Eidolon (A) — Level 500** (Perfect Evolution, 21 Nov; was Human (B) 425; private: others think Elf) |
 | Class | **Assassin of the Unseen Conclusion — A-grade — Level 500** (was Relentless Hunter of the Living Principle 499) |
 | Profession | **Maker of Independent Foundations — A-grade — Level 500** (was Crafter of Unbound Worth 499) |
-| Bloodline | Sovereign of the Hunt (B-grade evolved, 1 Nov); **[The Self-Sown Voice]** (Unique Forged Bloodline, 20 Nov) |
+| Bloodline | **[Sovereign of the Hunt]** (Unique, B-grade evolution); **[The Self-Sown Voice]** (Unique Forged, 20 Nov); **[The Thousandfold Soul]** (Unique Forged, 22 Nov) |
 | Blessing / Divine | True Blessing of Aeon Clok; Chosen of Aeon Clok |
 | Affinities | Shadow / Darkness; Desolation |
 | Combat profile | Bow and paired short swords, about 50/50 |
@@ -119,7 +119,7 @@ Percentage stack: base ×3.35 (10 + 30 + 10 + 5 + 30 + **150** percent, the last
 | B-grade Evolution Challenge | **Complete** — credited retroactively to the Nevermore Endless Labyrinth Section 275 victory over a True Peak B-grade |  
 | Latest Class skill gains | [The Hunt Has No Prescribed Form] (DIVINE) and [The Hunt Proves Its Own Reach] (DIVINE), CP024; [Dominion of the Horizonless Hunt] (Mythical) evolution, CP024 |  
 | Profession | **Maker of Independent Foundations — A-grade — Level 500** (from Crafter of Unbound Worth 499) |  
-| Bloodline | Sovereign of the Hunt (B-grade evolved, 1 Nov); **[The Self-Sown Voice]** (Unique Forged Bloodline, 20 Nov) |  
+| Bloodline | **[Sovereign of the Hunt]** (Unique, B-grade evolution); **[The Self-Sown Voice]** (Unique Forged, 20 Nov); **[The Thousandfold Soul]** (Unique Forged, 22 Nov) |  
 | Affinities | Shadow / Darkness; Desolation |  
 | Combat profile | Bow / paired short swords, approximately 50/50 |  
 | Blessing | True Blessing of Aeon Clok (Blessing – True) |  
@@ -297,7 +297,9 @@ Live ALT evolution of Divine [Stride Along the Paths Between]. Genuine connectio
 
 **Rarity:** TRANSCENDENT · established 20 Nov 2026 (`ALT-SYNC-20261120-149`, `TX-ASC-20261120-013`, callback 275). **Tenth Transcendence** (earlier counts of 9 are superseded).
 
-Allows Phill to establish a genuine, independently originated Bloodline through deliberate reconstruction of its underlying principles: an artificially developed capability, made by understanding and manual reproduction, becomes an innate expression of a **compatible Truesoul**, with its own identity, Records and potential. It does **not** transfer another's Bloodline, identity or Records. **Price:** each successful creation permanently sacrifices a proportionate portion of Phill's own Bloodline potential and accumulated Records of adaptation.
+Allows Phill to establish a genuine, independently originated Bloodline through deliberate reconstruction of its underlying principles: an artificially developed capability, made by understanding and manual reproduction, becomes an innate expression of a **compatible Truesoul**, with its own identity, Records and potential. It does **not** transfer another's Bloodline, identity or Records. **Historical first-use price:** each successful creation originally demanded a proportionate sacrifice of Phill's Bloodline potential and accumulated adaptation Records. That original price was paid on [The Self-Sown Voice]; later uses are governed by the explicit owner price-rerouting ruling below.
+
+**Current owner ruling (22 Nov 2026, [The Thousandfold Soul] creation):** Phill successfully severed and redirected the future price of this Transcendence with [Desolation of Connection]. The requirement—sufficient, actually earned knowledge—is also the full cost: the inherent Records carried by that knowledge are the foundation used in forging, **without consuming knowledge or those Records and without sacrificing Bloodline potential/adaptation Records**. The original first use's already-paid sacrifice for [The Self-Sown Voice] stands as historical fact. This is the current forward-going operating rule, not a general removal of compatibility, proof or knowledge requirements.
 
 **First use:** [The Self-Sown Voice] (Unique · Forged Bloodline): an innate faculty for perceiving and communicating with botanical life, independent of [Sovereign of the Hunt] and of Dina's Bloodline; it persists without the construct he built. The first-origin price is **paid**: part of [Sovereign of the Hunt]'s adaptive potential and dormant adaptation Records. Phill's estimate: peak-level B-grade Records remain, [Sovereign of the Hunt] is no weaker, but its next evolution may be delayed. He believes he could intercept the price next time and could make a compatible, safe Bloodline for another person; nothing of that is tested. Not public. Compatibility, consent and the recipient's independent identity remain real constraints (Artemis); no Vex Inc programme and no obligation to create Bloodlines (Art, Eve).
 
@@ -522,6 +524,28 @@ The recursive structure has no predetermined final layer, although the intensity
 #### Empathy safeguard
 
 **Post-Sim-Jake empathy safeguard — current:** after Phill restored empathy and declared `NEVER AGAIN`, [Sovereign of the Hunt] and [The Hunter's Answer] reinforced/protected the connections supporting his empathy using records from the fight, loved ones and [Overprotective Friend]. The prior self-directed route Phill used to suppress/shut down his empathy is now closed and inaccessible even to his own [Desolation of Connection]. This is the exact established change; it does not imply blanket immunity to externally imposed empathy loss. No new System title/skill/rarity was awarded by this event.
+
+#### Forged Bloodlines
+
+**[The Self-Sown Voice] (Unique · Forged; 20 Nov):** Innate perception and communication with botanical life; owned by Phill, independently originated and not derived from Dina's Bloodline. Its historical first-use price remains paid.
+
+#### [The Thousandfold Soul] — Unique · Forged Bloodline (22 November 2026; owner-selected)
+
+**Existential invariant: one Truesoul, no original body.** Phill's Truesoul is a single continuous, distributed existence that can inhabit multiple genuinely physical and spiritually authentic manifestations at once. None is a clone, servant, subsidiary mind, independent individual, separate Truesoul, or privileged original. Every surviving manifestation is Phill. This is a personal forged Bloodline, not a general Eidolon trait or a new species rule.
+
+**True multipresence.** Phill can partition his manifested existence into several fully real, autonomous bodies, each using an available compatible biological elven or pure Eidolon morphology. The bodies need not share physical contact while separate. Forming and sustaining them costs actual manifestable substance/cohesion and available resources; the Bloodline does not establish an unlimited number, range, free creation of matter, arbitrary remote appearance, extra avatars elsewhere by declaration, or new teleportation.
+
+**Partitioned cognitive threads.** Phill deliberately allocates existing cognitive threads to each new manifestation. Those threads genuinely reside there, experience and think locally, and cannot be recalled, reassigned or silently transferred to another body remotely. They become available to a different manifestation only when the relevant bodies **physically reunite/reform into one another**, directly or by a genuinely established means of physical co-location. Any two (or more) bodies may reunite: there is no requirement to return to an original. Existing stable total capacity is **491,520 threads** (not multiplied per body); each body needs enough locally assigned threads to function as intended, with roughly 16 previously established as normal-functioning minimum.
+
+**One identity, local experience.** Each manifestation may independently move, speak, act, choose, investigate and fight using its allocated cognition. Experience and moment-to-moment knowledge do **not** automatically stream across distant manifestations merely because they share a Truesoul. They may use an independently established actual communication/interface channel; on physical reunion, their locally acquired memories and thread states integrate into Phill's continuing identity, without substituting one body's experiences for another's or implying multiple persons.
+
+**Distributed spiritual reality and survival.** Every living manifestation is a genuine locus of the **same** Truesoul and can express Phill's spiritual pressure, personal Authority, existing Bloodlines and compatible skills. A manifestation's destruction is real bodily and potentially spiritual injury to the one existence; its allocated threads do **not** automatically respawn or appear in a survivor. If viable soul-bearing manifestations remain, Phill's identity continues through them, but losing bodies, threads or soul structure requires actual recovery/restoration, not merging away damage. Attacks upon the shared Truesoul and sufficient destruction of all viable loci remain existential threats. No guaranteed immortality or cost-free body restoration.
+
+**Power conservation and compatibility.** Each body is an authentic Phill at his actual grade and possesses his genuine attributes; the Bloodline does not reduce each to an arbitrary lower-grade clone. Equally, multiple bodies do not duplicate the underlying Truesoul, earned Records, attribute totals, finite Health/Mana/Stamina budgets, stored equipment or other consumables. Concurrent exertion, damage and upkeep are accounted for against one finite continuing existence. No skill use beyond genuine applicable prerequisites, spiritual reach, available capacity or opposing Records/Authority. Equipment remains where physically carried. The existing Divine [Avatars of the Unbroken Self] remains an established separate skill (one additional avatar, first used with 512 threads); this innate Bloodline does not erase, re-award, or silently rewrite its stated skill benefits.
+
+**Minaga comparison.** Minaga's separately real clones have distinct Truesouls and Records while sharing one mind. Phill has exactly **one** distributed Truesoul, with physically partitioned cognition and experience that reunites through embodied merger. Neither Minaga's independent clones nor the Bloodline's manifestation mechanics imply separate Phill identities.
+
+**Creation and price.** Created on page during the A-grade Wyrmgod training spar by [The Forged Origin], from understanding of cognition, spiritual continuity and distributed Eidolon embodiment. The owner's immediate ruling replaced the original future price: for this and future uses of [The Forged Origin], [Desolation of Connection] severed and redirected the price away from sacrificing Phill's Bloodline potential or accumulated adaptation Records. The **requirement itself is the price**: sufficient genuine knowledge, with the Records inherently carried by that knowledge serving as the forging substance **without being consumed**. Knowledge is retained; those inherent Records are neither removed nor duplicated. The earlier paid cost for the first forged [The Self-Sown Voice] is historical and remains paid, not retroactively refunded. This rule cannot manufacture knowledge, fabricate proof or skip Truesoul compatibility.
 
 ### 1.8 Divine relationship — Aeon Clok
 
