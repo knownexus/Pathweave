@@ -1,0 +1,16 @@
+schema: pathweave-transcript-gap/v1
+gap_id: GAP-ASC-20261123-001
+canon: ASCENDANT
+status: unresolved
+date_recorded: 2026-11-23
+coverage_repair: ALT-SYNC-20261123-156
+meaning: |
+  Current chat continued from the indexed TX-ASC-20261122-030 msg 0014 through a training-hall
+  demonstration and ongoing Wyrmgod spar, skill evolutions, and OOC Bloodline selection.
+  Only late exact Bloodline approval, canon confirmation and [[sync]] are preserved in
+  CAP-ASC-20261123-000169. The earlier exact RP/OOC turns are missing from the immutable capture;
+  semantic current-state/skill details are supported by current chat, not invented transcript.
+source_receipt: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261123-000169.md
+last_exact_before_gap: "TX-ASC-20261122-030 msg 0014 durable endpoint, then unverified live tail"
+first_exact_recoverable_text: "((Yes, make this canon and the created bloodline))"
+repair_rule: Import only the missing original exact chat export with real role/message boundaries; never reconstruct dialogue from canon summaries.

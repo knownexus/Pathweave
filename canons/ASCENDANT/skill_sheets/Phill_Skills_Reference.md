@@ -8,7 +8,7 @@
 
 **Maintenance:** a `[[sync]]` that adds, evolves or re-rates a skill updates the stat sheet first, then this file, in the same commit (`control/00h` §3).
 
-**Current through:** 23 Nov 2026 (A-grade evolution, [The Forged Origin] and its revised price, [The Thousandfold Soul], class and profession skill selections).
+**Current through:** `ALT-SYNC-20261123-156` (four Wyrmgod-spar evolutions, owner-selected Thousandfold Bloodline; earlier exact RP transcript partial).
 
 ## Quick index
 
@@ -22,26 +22,26 @@
 | [\[Instincts of the Unwritten Hunt\]](#instincts-of-the-unwritten-hunt) | Transcendent | Class (Transcendence) |
 | [\[Precognative Analysis\]](#precognative-analysis) | Transcendent | Bloodline-born (Transcendence) |
 | [\[Stride Through Cause and Connection\]](#stride-through-cause-and-connection) | Transcendent | Class (Transcendence) |
-| [\[The Hunt Takes What Is Returned\]](#the-hunt-takes-what-is-returned) | Transcendent | Class (Transcendence) |
+| [\[The Hunt Answers All Opposition\]](#the-hunt-answers-all-opposition) | Transcendent | Class (Transcendence) |
 | [\[The Forged Origin\]](#the-forged-origin) | Transcendent | Transcendence |
 | [\[The Hunter's Answer\]](#the-hunters-answer) | Transcendent | Transcendence |
 | [\[Wounds the Soul Remembers\]](#wounds-the-soul-remembers) | Transcendent | Class (Transcendence) |
 | [\[Archery of the Unwritten Hunt\]](#archery-of-the-unwritten-hunt) | Mythical | Class |
-| [\[Arrow of Desolation\]](#arrow-of-desolation) | Ancient | Class |
+| [\[Arrows of the Unmaking Horizon\]](#arrows-of-the-unmaking-horizon) | Sacred | Class |
 | [\[Arsenal of the Desolate Hunter\]](#arsenal-of-the-desolate-hunter) | Ancient | Class |
 | [\[Continuity of the Hunt\]](#continuity-of-the-hunt) | Legendary | Class |
 | [\[Desolate Arcana\]](#desolate-arcana) | Legendary | Class |
 | [\[Desolate Horizon\]](#desolate-horizon) | Mythical | Class |
 | [\[Desolation of the Supporting Link\]](#desolation-of-the-supporting-link) | Mythical | Class |
 | [\[The Killing Ground Without Horizon\]](#the-killing-ground-without-horizon) | Divine | Class (replaced [Dominion of the Horizonless Hunt]) |
-| [\[Fangs of Desolation\]](#fangs-of-desolation) | Ancient | Class |
+| [\[Fangs of the Ruined Foundation\]](#fangs-of-the-ruined-foundation) | Sacred | Class |
 | [\[Mark of the Relentless Hunter\]](#mark-of-the-relentless-hunter) | Legendary | Class |
 | [\[Reinforcement of the Living Hunt\]](#reinforcement-of-the-living-hunt) | Mythical | Class |
 | [\[Relentless Hunt\]](#relentless-hunt) | Ancient | Class |
 | [\[The Hunt Does Not End\]](#the-hunt-does-not-end) | Mythical | Class |
 | [\[The Hunt Has No Prescribed Form\]](#the-hunt-has-no-prescribed-form) | Divine | Class |
 | [\[The Hunt Proves Its Own Reach\]](#the-hunt-proves-its-own-reach) | Divine | Class |
-| [\[Twin Fangs of the Relentless Hunt\]](#twin-fangs-of-the-relentless-hunt) | Ancient | Class |
+| [\[The Unbroken War of a Thousand Fangs\]](#the-unbroken-war-of-a-thousand-fangs) | Sacred | Class |
 | [\[The Silence Before the Knife\]](#the-silence-before-the-knife) | Sacred | Class (replaced [Unseen Hunter Beyond Notice]) |
 | [\[Avatars of the Unbroken Self\]](#avatars-of-the-unbroken-self) | Divine | Class |
 | [\[The Arsenal That Has Not Chosen\]](#the-arsenal-that-has-not-chosen) | Sacred | Class |
@@ -132,19 +132,18 @@ Ten confirmed ([The Forged Origin] added 20 Nov).
 - **Does:** genuine connections are paths he can travel. The evolved skill also lets self-generated events and consequences be deferred, relocated, mirrored or routed through valid connections, and lets a severed-source consequence persist once established. Whole-person movement: he can move himself, another person or an object along a reachable relationship (for example Art through Phill↔Art).
 - **Limits:** creates no action, force or consequence; grants no general time or causal authority and overrides nobody's agency. Superior Records or authority, inaccessible paths, contradiction, non-separable generation and poor understanding stop it. Consent eases a route but does not create one; unwilling subjects can resist and protected spaces can block transit. A delayed event keeps its own time: freezing Phill alone does not pause it. "A path is still not permission." Evolved from the Divine [Stride Along the Paths Between].
 
-### The Hunt Takes What Is Returned
+### The Hunt Answers All Opposition
 
-**Rarity:** Transcendent
+**Rarity:** Transcendent (evolved from [The Hunt Takes What Is Returned])
 
-- **Does:** when prey commits force, structure, power, position or consequence in response to the hunt (reaction forces, parries, deflections, reinforcement, barriers, retaliation, counterspells, redirected momentum), that response becomes material the hunt can keep, redirect, chain or repurpose. "The greater the prey's commitment to opposing the Hunt, the more it has given the Hunt to use."
-- **Limits:** creates no force, power or consequence that was never generated, and does not automatically overcome superior Records, authority or incompatible effects. Evolved from the Sacred [The Hunt Takes What Is Given].
+- **Does:** An actual response committed against the Hunt can now be contested at its expressed layer: physical force, mana, soul pressure, exercised Authority or Records-backed resistance. Where that response truly interacts with Phill or his work, its real effects become contestable leverage for counterpressure, reinforcement or redirected offence. This does not steal the opponent's Authority or Records, create uncommitted consequences or guarantee success against superior standing. The stronger the opposing commitment, the more meaningful a successfully contested response may be.
 
 ### The Forged Origin
 
 **Rarity:** Transcendent · established 20 Nov 2026 (`TX-ASC-20261120-013`)
 
 - **Does:** establishes a genuine, independently originated Bloodline through deliberate reconstruction of its underlying principles. An artificially developed capability, made by understanding and manual reproduction, becomes an innate expression of a **compatible Truesoul**, with its own identity, Records and potential. The bearer's own Records, not the source's, are its foundation.
-- **Limits:** does not transfer another's Bloodline, identity or Records; no manufactured knowledge, no fabricated proof, no skipping of Truesoul compatibility. **Price (owner ruling, 22 Nov, replaces the original):** the requirement itself is the price: sufficient, genuinely earned knowledge, whose inherent Records are the forging substance and are **not consumed** (knowledge is retained, not removed or duplicated). [Desolation of Connection] severed and redirected the old price (sacrificing Bloodline potential and adaptation Records) for this and future uses. The first use, [The Self-Sown Voice], paid the old price; it stays paid. Compatibility, consent and the recipient's independent identity remain real constraints. Not public; no Vex Inc programme.
+- **Limits:** does not transfer another's Bloodline, identity or Records. **Current price (22 Nov owner ruling):** actually earned knowledge is both prerequisite and price; inherent Records in that knowledge serve as a nonconsumed forging foundation. The old prospective Bloodline-potential sacrifice was severed/redirected; the first [The Self-Sown Voice] payment remains historically paid, not refunded. [The Thousandfold Soul] was the second forged Unique Bloodline. Compatibility, consent and the recipient's independent identity are real constraints. Not public; no Vex Inc programme.
 
 ### The Hunter's Answer
 
@@ -177,11 +176,11 @@ The Transcendent class skills ([Convergence of the Relentless Hunt], [Stride Thr
 - **Does:** arrows carry bounded hunting intent and conditional behaviour (acceleration, deceleration, curve, timing, orientation can stay unresolved until flight conditions occur). **Relational Pathing:** an arrow's route may run through connections he can legitimately reach, so it can leave one relationship line and arrive from another.
 - **Limits:** arrows have no intelligence of their own. Arrows inside Jake's soulbound quiver cannot be pulled or taxed.
 
-### Arrow of Desolation
+### Arrows of the Unmaking Horizon
 
-**Rarity:** Ancient
+**Rarity:** Sacred (evolved from [Arrow of Desolation])
 
-- **Does:** a physical arrow carries concentrated Desolation. (Legendary → Ancient at the B-grade rarity audit, 1 Nov; function unchanged.)
+- **Does:** A projectile can establish a path of sustained Desolation through real flight, impact and legitimately reachable relationships. The destructive working may continue along proven connections through successive barriers or supports even if the carrier is broken or deflected; compatible relational archery can affect timing or terminal contact. One shot's finite energy is distributed, never duplicated; superior Records, severed routes and defended connections can end the effect.
 
 ### Arsenal of the Desolate Hunter
 
@@ -216,11 +215,11 @@ The Transcendent class skills ([Convergence of the Relentless Hunt], [Stride Thr
 - **Does:** with enough understanding, finds the relationships holding up a hostile phenomenon and aims Desolation at those dependencies.
 - **Limits:** needs that understanding first. Evolved from [Desolation's Answer].
 
-### Fangs of Desolation
+### Fangs of the Ruined Foundation
 
-**Rarity:** Ancient
+**Rarity:** Sacred (evolved from [Fangs of Desolation])
 
-- **Does:** contact-timed Desolation through the paired short swords; strong against compromised structures, reinforcement, wounds and linked chains. (Legendary → Ancient at the audit; function unchanged.)
+- **Does:** Successful contact can carry Desolation beyond a surface wound into genuine understood supporting relationships: armour reinforcement, regenerative loops, mana flows, spiritual bindings or applied Records-backed defences. The same wound may progress inward through its reachable foundation even when surface tissue is healed. Depth requires a real breach, understanding and finite committed Desolation; superior Authority and defences can resist.
 
 ### Mark of the Relentless Hunter
 
@@ -263,11 +262,11 @@ The Transcendent class skills ([Convergence of the Relentless Hunt], [Stride Thr
 - **Does:** successful interactions with stronger prey can establish specific **Proofs of Reach**, demonstrated possibilities he can build on.
 - **Limits:** a proof shows something was possible once; it does not guarantee repeat success, and prey may adapt, defend or overpower. Evolved from the recovered level-320 pick [The Greater Prey Draws the Hunter Higher] (Sacred).
 
-### Twin Fangs of the Relentless Hunt
+### The Unbroken War of a Thousand Fangs
 
-**Rarity:** Ancient
+**Rarity:** Sacred (evolved from [Twin Fangs of the Relentless Hunt])
 
-- **Does:** an adaptive paired-short-sword framework: complementary blades, fast exploitation, transition and pressure.
+- **Does:** The dual-fang principle becomes a genuine coordinated many-front attack architecture. Body, blades, shadow, projectiles, domain pressure and legitimate Authority can cooperate as complementary openings, pursuits, restraints and executions. A committed response to one real attack offers a potential opening to the others in real time, across distinct media and locations. Does not multiply available energy, actions, authority, reach or damage without genuine means.
 
 ### The Silence Before the Knife
 
@@ -500,6 +499,10 @@ Race: [Eidolon (A)] (level 500; Perfect Evolution 21 Nov; Human (B) before). **[
 - **Does:** **one Truesoul, no original body.** Phill's Truesoul is one continuous, distributed existence that can inhabit several genuinely physical, spiritually authentic manifestations at once (elven or pure Eidolon morphology). None is a clone, servant, separate mind or privileged original; every surviving body is Phill. Each body gets a deliberate allocation of his existing cognitive threads; those threads **live and think locally** and cannot be recalled or reassigned remotely. They become available to another body only when bodies **physically reunite**, directly or by genuine co-location (any two may merge; no return to an original). Locally gained memories and thread states integrate on reunion. Every body is an authentic Phill at his grade and can express his spiritual pressure, Authority, Bloodlines and compatible skills.
 - **Limits:** forming and sustaining bodies costs real manifestable substance, cohesion and resources; no unlimited number or range, free matter, remote appearance, extra avatars by declaration or new teleportation. Total capacity stays **491,520 threads** (not per body; about 16 threads is the established minimum for a body to function). Experience does not stream between distant bodies without an established channel. Bodies do not duplicate the Truesoul, Records, attribute totals, Health, Mana, Stamina, equipment or consumables: concurrent exertion and damage count against one finite existence. A body's destruction is real injury to the one existence; threads do not respawn in a survivor; no guaranteed immortality. Not a general Eidolon trait.
 - **Relation to [Avatars of the Unbroken Self]:** the Divine skill stays a separate skill (one additional avatar, first used with 512 threads) and is not rewritten. Unlike Minaga's clones, which have distinct Truesouls, Phill has exactly one.
+
+## The Thousandfold Soul
+
+**Unique Forged Bloodline:** one distributed Truesoul manifested through equally real bodies with no original. Assigned threads remain in their physical body, unavailable elsewhere until actual reunion; then memories reunite. One finite shared existence and Records, no duplication of resources, skills, or separate selves. The pre-existing [Avatars of the Unbroken Self] Divine skill remains. Authority: File 02 §1.7.
 
 ## Shroud of the Primordial
 

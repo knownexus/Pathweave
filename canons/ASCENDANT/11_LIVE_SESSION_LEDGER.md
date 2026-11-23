@@ -9,11 +9,11 @@
 ## Ledger Metadata
 - Branch ID: `ASCENDANT` (legacy ID: `ALT`)
 - Parent fork: ROOT (legacy `MAIN`) at `CP-20261002-004 / SYNC-20261002-003`
-- Last checkpoint ID: `ALT-CP-20261122-067`
+- Last checkpoint ID: `ALT-CP-20261123-068`
 - Last successful **complete** safe-canon sync ID: `ALT-SYNC-20261022-033`
-- Latest sync attempt: `ALT-SYNC-20261121-152` (`PARTIAL — "Kill a god" export indexed; older provenance/coverage remain unresolved`)
-- Next checkpoint sequence: `068`
-- Pending/PARTIAL ASCENDANT checkpoints: `0` story deltas still awaiting promotion; earlier partial provenance remains open. **Only resume point: `ALT-CP-20261122-067` in `00_CURRENT_STATE.md`.** The sandbox gap `GAP-NONCANON-20261115-001` is partly resolved by `TX-ASC-20261116-001`–`-002`; 23 replies remain missing (`GAP-ASC-20261116-001`).
+- Latest sync attempt: `ALT-SYNC-20261123-156` (`PARTIAL — current scene and skill evolutions reconciled; earlier literal transcript GAP-ASC-20261123-001 plus older provenance remain unresolved`)
+- Next checkpoint sequence: `069`
+- Pending/PARTIAL ASCENDANT checkpoints: `0` story deltas still awaiting promotion; earlier partial provenance remains open. **Only resume point: `ALT-CP-20261123-068` in `00_CURRENT_STATE.md`.** The sandbox gap `GAP-NONCANON-20261115-001` is partly resolved by `TX-ASC-20261116-001`–`-002`; 23 replies remain missing (`GAP-ASC-20261116-001`).
 - Pending named coverage-repair items tracked here: `10`
 - Pending named coverage repairs: `ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVERAGE-REPAIR-20261007-002`, `ALT-COVERAGE-REPAIR-20261011-005`, `ALT-COVERAGE-REPAIR-20261018-010`, `ALT-COVERAGE-REPAIR-20261018-011`, `ALT-COVERAGE-REPAIR-20261018-012`, `ALT-COVERAGE-REPAIR-20261019-013`, `ALT-COVERAGE-REPAIR-20261019-014`, `ALT-COVERAGE-REPAIR-20261021-015`, `ALT-COVERAGE-REPAIR-20261022-016`.
 
@@ -227,3 +227,12 @@ New checkpoint `ALT-CP-20261118-062`; next checkpoint sequence `063`.
 - [Bloodline] [The Thousandfold Soul] — Unique Forged Bloodline, the actual created Bloodline; one distributed Truesoul in multiple fully real manifestations, no original/secondary distinction, no distinct identities or copied Records. Each body takes locally resident threads from Phill's one existing total (491,520 comfortable); only actual physical reunification can return them to another body. Experiences integrate upon reunion, not automatic distant telepathy. No free resource/stat/equipment duplication, no automatic healing or guaranteed immortality; existing Divine avatar skill remains unchanged.
 - [Transcendence] [The Forged Origin] price altered for this and subsequent uses: sufficiently earned knowledge is the price; its inherent Records form the forge without being consumed. The former Bloodline potential/adaptation-Record sacrifice is severed and redirected. The earlier first successful forged Bloodline [The Self-Sown Voice] payment remains historical and paid.
 - [Corrections] Rejected/proposed [The Sovereign Crucible] and [The Desolation That Breathes] were not real acquired Bloodlines. No change to saved endpoint, levels or stat values. Four separately narrated skill evolutions and other live-fight events remain outside this narrow owner-requested maintenance write.
+
+## ALT-CP-20261123-068 — Unending Procession vs. the Wyrmgod
+**Status:** MERGED for safe known scene/mechanics by `ALT-SYNC-20261123-156`; **literal earlier transcript PARTIAL**. Source current visible session, with only late OOC approval tail in verified `CAP-ASC-20261123-000169`; missing preceding exact turns `GAP-ASC-20261123-001`. **Targets:** `00`, `01`, `02`, `04`, `05`, `07b`, `08`, character and skill mirrors, ledger, GAP.
+- [Scene] Phill demonstrated the 400m Unending Procession and began an A-grade-restricted spar against dragon-form Wyrmgod in the expanded training hall. Both damaged, the dragon remains inside a constriction; no victor, surrender or end. The older C-grade pressure training supplies a contrast with stronger A-grade control, not absolute supremacy over primordial soul depth. Observers may see the combat but do not automatically know the new Bloodline or private skill names.
+- [Skills] Four skill evolutions: [The Hunt Answers All Opposition] (Transcendent), [The Unbroken War of a Thousand Fangs], [Fangs of the Ruined Foundation], [Arrows of the Unmaking Horizon] (Sacred). Four earlier skills are superseded; Transcendence count still 10; no stat/level/equipment changes.
+- [Bloodline] Already owner-canonized `ALT-CANON-20261122-THOUSANDFOLD`: [The Thousandfold Soul] (Unique Forged), one Truesoul in multiple equal bodies with physically partitioned/reunited cognitive threads; none split during fight. [The Forged Origin]'s required knowledge-borne Records supply a nonconsumed forging price, not a new potential sacrifice.
+
+## ALT-SYNC-20261123-156 — live Wyrmgod spar and four skill evolutions
+**Status:** PARTIAL only for literal provenance (all currently known safe story/mechanical facts promoted). **Checkpoint:** `ALT-CP-20261123-068` (next sequence 069). **Capture:** `CAP-ASC-20261123-000169` (late OOC approval and sync only). **New unresolved GAP:** `GAP-ASC-20261123-001`, missing preceding exact fight and OOC skill-forging dialogue. Older partial/provenance gaps including `GAP-ASC-20261116-001` remain. Do not claim a complete transcript import, completed fight or avatar demonstration. Transcript semantic-index backlog not drained or declared empty.

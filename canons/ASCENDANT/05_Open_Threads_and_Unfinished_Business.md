@@ -12,6 +12,9 @@ Statuses used: **OPEN** (actively unresolved, likely to matter), **STALLED** (no
 
 ---
 
+## Current OPEN thread — ALT-SYNC-20261123-156
+**The Wyrmgod spar remains unfinished.** Phill in The Unending Procession has restrained and injured the A-grade-restricted dragon but is damaged himself; neither has conceded or won. Four skill evolutions have resolved, and [The Thousandfold Soul] is canon but has not yet been demonstrated by separating an avatar. The next turn belongs to Phill at `ALT-CP-20261123-068`. The intervening literal chat transcript is incomplete (`GAP-ASC-20261123-001`); all previous unrelated open threads remain as before.
+
 ## (a) Plot threads
 
 1. **Mira's C-grade → B-grade evolution (deliberately delayed).** Status: **OPEN.** Started ch.1 (seg003): Mira is at the C-grade ceiling but is deliberately delaying evolution until her Path (`[The Living Hunt]`) feels "finished," especially regarding non-standard/distributed-organism prey; she explicitly doesn't want Artemis to think she rushed it. No resolution or further on-page development was found anywhere in the ledger or in Chapters 39–44 — this appears to be a genuinely dormant major thread, still sitting exactly where it was left in the first few chapters. **Resume by:** a quiet character-focused arc where Mira finally declares her Path "finished" for C-grade and evolves — natural material for a session opener, since it's been untouched for 140+ segments.

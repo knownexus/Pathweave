@@ -55,8 +55,8 @@
 | Blessing / Divine | True Blessing of Aeon Clok; Chosen of Aeon Clok |
 | Affinities | Shadow / Darkness; Desolation |
 | Combat profile | Bow and paired short swords, about 50/50 |
-| Transcendences | 10 (Hunter's Answer, Desolation of Connection, Convergence of the Relentless Hunt, Precognative Analysis, Wounds the Soul Remembers, Identify Beyond Names, The Hunt Takes What Is Returned, Instincts of the Unwritten Hunt, Stride Through Cause and Connection, **The Forged Origin** (20 Nov)) |
-| Cognition | **491,520 threads at his highest comfortable point (owner-stated, 22 Nov, dynamic clustered architecture; see `EXP-ASC-0234`)**; earlier 2,048 comfortable, each about twice as fast (§1.3, 27 Oct) |
+| Transcendences | 10 (Hunter's Answer, Desolation of Connection, Convergence of the Relentless Hunt, Precognative Analysis, Wounds the Soul Remembers, Identify Beyond Names, The Hunt Answers All Opposition, Instincts of the Unwritten Hunt, Stride Through Cause and Connection, **The Forged Origin** (20 Nov)) |
+| Cognition | **491,520 threads at his highest comfortable point (owner-stated, 22 Nov, dynamic clustered architecture; see `EXP-ASC-0234`)**; earlier 2,048 comfortable, each about twice as fast (§1.3, ALT-SYNC-20261027-046) |
 | Unspent Free Points | 0 |
 
 **Owner-approved pure Eidolon embodiment (ALT-CANON-20261121-EIDOLON):** non-biological, cohesive, masculine void-black form of silver-white/violet filaments and a chest nexus; variable qualitative cohesion, normal tangible contact, direct sensation and resonant familiar voice. Damage disrupts manifested structure and remains real; shape changes do not restore Health. Ordinary force uses existing attributes; no new damage immunity, attack bonus, defensive multiplier or System skill. Full adopted description, four visual references, sensory/voice details and damage rules: [Phill — Pure Eidolon form](reference/Phill_Pure_Eidolon_Form.md). Applies to Phill only; elven biological manifestation and all current numerical mechanics remain unchanged.
@@ -105,6 +105,8 @@ Pools (native only): Health 3,504,470 (Vitality ×10); Mana 4,380,588 (Wisdom ×
 Percentage stack: base ×3.35 (10 + 30 + 10 + 5 + 30 + **150** percent, the last from [Godslayer]). Racial skills ([Adaptive Spirit of Man], [Curious Spirit of Man]) add +10% to six attributes: Agility, Endurance, Intelligence, Perception ×3.45; Vitality ×3.55 (also [Bloodline Patriarch]); Willpower ×3.46 (also [A Promise Made Structural]); Wisdom ×3.36 (also [Maker of a Door for Two]); Strength and Toughness ×3.35.
 
 ### A4. Skills at a glance
+
+- **Current Wyrmgod-spar evolutions (22 Nov):** Transcendent [The Hunt Answers All Opposition] supersedes [The Hunt Takes What Is Returned]; Sacred [The Unbroken War of a Thousand Fangs], [Fangs of the Ruined Foundation], and [Arrows of the Unmaking Horizon] supersede their three Ancient precursors. No new levels, attribute adjustment, skill-slot count or eleventh Transcendence. Precise effects below; old names remain only historical.
 
 - **A-grade (21 Nov, callbacks 284–286):** Class [Assassin of the Unseen Conclusion] with Divine [The End That Consumes Its Roads]; new Class skills [The Silence Before the Knife] (Sacred), [Avatars of the Unbroken Self] (Divine), [The Killing Ground Without Horizon] (Divine), [The Arsenal That Has Not Chosen] (Sacred); Profession [Maker of Independent Foundations] with Divine [The First Stone of a Sovereign Work], [The Heir Without a Chain], [A Principle Given Form], [The Shape of the Untouchable]; Race [Eidolon (A)] with Unique [Existence of Self-Written Truth] and [Potential Without Precedent]. The B-grade lists below are the older skills; they remain unless a new skill evolved them.
 
@@ -310,11 +312,11 @@ Evolved from [Wounds Without Belonging]. Forms a genuine conceptual relationship
 
 Evolved from ordinary [Identify]. Builds an evolving identification framework from legitimately available information, distinguishing direct observation, System-confirmed information, strong/weak inference, hidden information, unknowns, contradictions, potentially false labels, functional roles, relationships, and behavioral invariants. Can identify function/role before name. Does not grant omniscience or pierce superior concealment, Truesoul privacy, unknown Bloodlines, or inaccessible Records.
 
-#### [The Hunt Takes What Is Returned]
+#### [The Hunt Answers All Opposition]
 
-**Rarity:** TRANSCENDENT
+**Rarity:** TRANSCENDENT. Evolved from [The Hunt Takes What Is Returned] during the Wyrmgod spar (22 Nov 2026).
 
-*Newly confirmed, post-original-skill-sheet (Ch. 51, new canon) — not present in or anticipated by the original Current Skill Sheet, which closed the Transcendence count at 4.* Evolved from the Sacred class skill [The Hunt Takes What Is Given] (see Section 1.4's former listing). When prey meaningfully commits force, structure, power, positioning, or consequence in *response* to the Hunt — not just by attacking — that response becomes part of the Hunt's available causal architecture: physical reaction forces, parries/deflections, active defensive reinforcement, barriers, retaliatory effects, counterspells, redirected momentum, and other real responses produced specifically because the Hunt acted may be preserved, redirected, chained, or repurposed. Does not create force/power/consequences that were never generated; does not automatically overcome superior Records, authority, or incompatible effects. "The greater the prey's commitment to opposing the Hunt — the more the prey has given the Hunt to use." See Section 2 item 75.
+An actual response committed against the Hunt can now be contested at its expressed layer: physical force, mana, soul pressure, exercised Authority or Records-backed resistance. Where that response truly interacts with Phill or his work, its real effects become contestable leverage for counterpressure, reinforcement or redirected offence. This does not steal the opponent's Authority or Records, create uncommitted consequences or guarantee success against superior standing. The stronger the opposing commitment, the more meaningful a successfully contested response may be.
 
 #### [Instincts of the Unwritten Hunt]
 
@@ -426,12 +428,12 @@ Evolved 21 Nov from Relentless Hunter of the Living Principle. The table holds t
 | [The Arsenal That Has Not Chosen] | SACRED | **Level 470 selection, 21 Nov.** Several viable offensive continuations behind one action, persisting across exchanges and combining into a final attack. |  
 | [The End That Consumes Its Roads] | DIVINE | **A-grade Class skill (21 Nov).** Sacrifice several authentic, independently prepared attack avenues into one execution event; all contributions are spent. |  
 | [Desolate Arcana] | LEGENDARY | Advanced manipulation/shaping of Desolation; powerful and flexible, still short of complete mastery of the concept. |  
-| [Arrow of Desolation] | ANCIENT | Physical arrow as carrier for concentrated Desolation. |  
-| [Fangs of Desolation] | ANCIENT | Contact-timed Desolation through the paired short swords; effective against compromised structures, reinforcement, wounds, linked chains. |  
+| [Arrows of the Unmaking Horizon] | SACRED | A projectile can establish a path of sustained Desolation through real flight, impact and legitimately reachable relationships. The destructive working may continue along proven connections through successive barriers or supports even if the carrier is broken or deflected; compatible relational archery can affect timing or terminal contact. One shot's finite energy is distributed, never duplicated; superior Records, severed routes and defended connections can end the effect. Evolved from [Arrow of Desolation] during the Wyrmgod spar. |
+| [Fangs of the Ruined Foundation] | SACRED | Successful contact can carry Desolation beyond a surface wound into genuine understood supporting relationships: armour reinforcement, regenerative loops, mana flows, spiritual bindings or applied Records-backed defences. The same wound may progress inward through its reachable foundation even when surface tissue is healed. Depth requires a real breach, understanding and finite committed Desolation; superior Authority and defences can resist. Evolved from [Fangs of Desolation] during the Wyrmgod spar. |
 | [Mark of the Relentless Hunter] | LEGENDARY | Tracks designated prey's individual existence beyond ordinary mana-signature tracking. |  
 | [Relentless Hunt] | ANCIENT | Builds Hunting Momentum through genuine pursuit; improves tracking/navigation/efficiency/sustained pressure without free raw power. *(Arrow, Fangs and Relentless Hunt: Legendary→Ancient at the B-grade audit, 1 Nov; function unchanged.)* |  
 | [Arsenal of the Desolate Hunter] | ANCIENT | Recognizes bow and paired blades as equally legitimate tools; rapid transitions among Shadow/Desolation/mixed/mundane combat. |  
-| [Twin Fangs of the Relentless Hunt] | ANCIENT | Adaptive paired-short-sword combat framework — complementary blades, rapid exploitation/transition/pressure. |
+| [The Unbroken War of a Thousand Fangs] | SACRED | The dual-fang principle becomes a genuine coordinated many-front attack architecture. Body, blades, shadow, projectiles, domain pressure and legitimate Authority can cooperate as complementary openings, pursuits, restraints and executions. A committed response to one real attack offers a potential opening to the others in real time, across distinct media and locations. Does not multiply available energy, actions, authority, reach or damage without genuine means. Evolved from [Twin Fangs of the Relentless Hunt] during the Wyrmgod spar. |
 
 ### 1.5 Profession skills — Maker of Independent Foundations (A-grade)
 
@@ -786,8 +788,5 @@ Folded in from the dated Section 2 addenda (now verbatim in `reference/Phill_Sta
 - **Save-state limits:** he can now save a target precisely (he can see what he restores); his own earlier limit was "as you were five minutes ago, including everyone inside you" (`EXP-ASC-0237`).
 - The attribute tables were not recomputed for this.
 
----
-
-## SECTION 2 — History
-
-All dated addenda formerly here (the CP024 correction, index discoveries and the older "currentization" notes), the superseded attribute tables and the old §1.13 currentization text were **moved verbatim** to `reference/Phill_Stat_Sheet_History.md` (13 Nov). Their current content is folded into Section 1 (§1.14, §1.15) and Part A. References to "Section 2 item N" mean the numbered entries in that file.
+## Current skill evolution — ALT-SYNC-20261123-156
+The four upgrades above are current canon, sourced to on-page resolution and owner-requested sync. Their original names in historical logs refer to earlier progression only. Exact dialogue before the late CAP approval remains a transcript gap (`GAP-ASC-20261123-001`); no quoted archival source is invented. [The Thousandfold Soul] and [The Forged Origin]'s knowledge/Records price were already independently canonized, and are not re-awarded here.

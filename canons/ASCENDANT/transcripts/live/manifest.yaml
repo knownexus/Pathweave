@@ -3,16 +3,16 @@
 schema: pathweave-live-capture-manifest/v2
 canon: ASCENDANT
 capture_root: canons/ASCENDANT/transcripts/live/captures
-next_sequence: 169
-total_captures: 132
-total_messages: 2189
+next_sequence: 170
+total_captures: 133
+total_messages: 2193
 last_capture:
-  id: CAP-ASC-20261121-000168
-  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261121-000168.md
-  sha256: 15b98bd0f3b7814d66acb5989b100504f63fdb50ab8d8ecd9914287c3e9601e0
-  message_count: 23
+  id: CAP-ASC-20261123-000169
+  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261123-000169.md
+  sha256: 0e33bacdfa48d3679261270f1926d327c3396ef3243e8c235cf4cf339d48f49e
+  message_count: 4
   overlap_with_previous: 0
 last_message:
   role: USER
-  starts: "*I turn to face art* Yes my love, you can hug me"
-  ends: "*I turn to face art* Yes my love, you can hug me"
+  starts: "[[sync]]"
+  ends: "[[sync]]"
