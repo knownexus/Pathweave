@@ -2,7 +2,7 @@
 
 **BRANCH GUARD:** ASCENDANT persistent canon only. Never use this mirror to update ROOT.
 
-**Mirror only. `02_Phill_Stat_Sheet.md` and `07b_Mechanics_Reference.md` control exact mechanics.** Currentized through `ALT-SYNC-20261027-047`. Sources: `TX-ASC-20261027-009` and `-010` (callback chunks `099`, `100 20261027`), `TX-ASC-20261027-011`.
+**Mirror only. `02_Phill_Stat_Sheet.md` and `07b_Mechanics_Reference.md` control exact mechanics.** Currentized through 27 Oct. Sources: `TX-ASC-20261027-009` and `-010` (callback chunks `099`, `100 20261027`), `TX-ASC-20261027-011`.
 
 ## What these are
 Two techniques Phill developed on 27 October after his Personal Authority gained a **causal aspect ("causal authority")**, recorded with its boundaries in `02_Phill_Stat_Sheet.md` (owner out-of-character: "my authority grew slightly, now including a trace of causality"). Neither is a named System skill; no level, attribute or Transcendence change. Both survive the memory re-block as capability; see the knowledge ruling at the end.
@@ -45,7 +45,7 @@ Two techniques Phill developed on 27 October after his Personal Authority gained
 - The faster threads and the gains **survive the memory re-block**.
 - What does **not** survive is the knowledge of **how and why** the speed increased. (Under Umbra's re-block plan the restriction also keeps knowledge, instincts, techniques and autobiographical context suppressed while preserving gains, so Jake is not expected to know these techniques either; that part is the plan, not a separate ruling.)
 
-## ALT-SYNC-20261030-059 — causal events: copy, move, cost, checks
+## 30 Oct — causal events: copy, move, cost, checks
 - Events can be copied (part or whole) and attached to another trigger; the copy is an absolute event, so sensory ones do not stack; the trigger condition must remain possible; he can edit a copy in proportion to his understanding. Impact events can be moved earlier or later (the ball), and an earlier impact can be re-attached to a later event (Caleb breathing), then cancelled.
 - Cost accounts for every consequence of the changed event. A low cost does not mean safe. Using the check as information: killing Caleb as the next event was the hardest alteration so far; killing Jake Thayne exhausted him (fatigue restored). Phill's own death connection sets off extreme warnings; do not repeat. Shared experience of the self-kill attempt made Jake Thayne's Bloodline refuse.
 - Used to study healing and injury reversal.

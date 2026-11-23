@@ -1998,3 +1998,6 @@ Sources: `TX-ASC-20261108-001`–`-006` (owner export, 551 msgs; callbacks 163�
 - **Phill:** gives full attention as an act of love (all threads on Eve); treats his own cognition as an experiment with a rollback; plays "the cosmic cuddle horror"; teases Valdemar with a form that "would make Vald squeak".
 - **Eve:** careful, delighted collaborator; insists on measuring one change at a time; keeps control of her own rollback; "I have concerns too" about a faster Phill.
 - **Valdemar:** eager for the non-Euclidean form; Jake prefers the training hall to a geometrically impossible study.
+
+## 23 November — The Thousandfold Soul (owner-approved canon `115dfc1`)
+- **Phill:** now holds three Bloodlines. [The Thousandfold Soul] (22 Nov, forged during the Wyrmgod training spar) makes him one Truesoul in several fully real bodies; no body is an original, a clone or a separate person. Cognitive threads allocated to a body live there until bodies physically reunite. Full rules: `02` §1.7. [The Forged Origin]'s price is now sufficient earned knowledge (Records not consumed).

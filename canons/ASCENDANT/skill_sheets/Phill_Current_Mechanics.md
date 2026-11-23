@@ -4,13 +4,13 @@
 
 **Mirror only. `02_Phill_Stat_Sheet.md` wins on every exact mechanical value.**
 
-**Currentized through:** `ALT-CP-20261012-014 / ALT-SYNC-20261012-012` (legacy-prefix durable IDs retained after the ASCENDANT rename).
+**Currentized through:** 23 Nov 2026 (the older 12 Oct entries below are retained as history).
 
 ## Current high-value snapshot
 
 - Confirmed Transcendences: **10** ([The Forged Origin], 20 Nov).
 - Additional Divine racial skill: **[The Abyss That Remembers You]** (counter-identification; no numerical bonus specified, not a Transcendence and not a third Spirit of Man selection).
-- Stable demonstrated concurrent cognition: **1,024 cognitive threads**. *(Superseded 27 October, `ALT-SYNC-20261027-046`: comfortable capacity is now 2,048 threads, each about twice as fast; 1,024 was his earlier comfortable configuration.)*
+- Stable demonstrated concurrent cognition: **1,024 cognitive threads**. *(Superseded 27 October: comfortable capacity is now 2,048 threads, each about twice as fast; 1,024 was his earlier comfortable configuration.)*
 - Current System title added in the latest arc: **`[Cuddlebound]`**.
 - Current Vex-chat display identity: **🦊** (presentation identity, not a combat mechanic).
 
@@ -41,7 +41,7 @@ Classification: **title only**. It did not create a new skill, Transcendence, le
 
 - `[Stride Through Cause and Connection]` is current and is Phill's **ninth confirmed Transcendence** according to current File 02/current ASCENDANT canon.
 - `[Instincts of the Unwritten Hunt]` remains current as the **eighth confirmed Transcendence**; do not accidentally replace/erase it when updating later evolution text.
-- Phill's 1,024-thread state is a demonstrated stable operating point. Do not silently reinterpret it as an infinite or absolute ceiling/floor beyond what File 02 says. *(Superseded 27 October, `ALT-SYNC-20261027-046`: comfortable capacity is now 2,048 threads, each about twice as fast; 1,024 was his earlier comfortable configuration.)*
+- Phill's 1,024-thread state is a demonstrated stable operating point. Do not silently reinterpret it as an infinite or absolute ceiling/floor beyond what File 02 says. *(Superseded 27 October: comfortable capacity is now 2,048 threads, each about twice as fast; 1,024 was his earlier comfortable configuration.)*
 - The transcript's extensive temporal/causal experiments are source evidence for how existing skills interact; they do not automatically create a new named System skill without a System notification/explicit canon entry.
 
 ## Safety against drift
@@ -52,52 +52,61 @@ Do not infer mechanics from descriptive prose when File 02 has an explicit value
 - do not convert decision frameworks, research insights or cognitive techniques into System skills absent explicit System recognition;
 - do not treat a successful one-off interaction with a Divine Realm as universal authority over all Domains/realms.
 
-## ALT-SYNC-20261012-012 additions
+## 12 Oct additions
 - **Palimpsest Arcana:** personal Arcane-affinity formation that learns understood mana-structural patterns, not copied affinities or authority. Current supported behavior is only asynchronous internal progression in Phill-owned mana structures.
 - **Eve/Nevermore weave:** ~0.10% comfortable voluntary awareness bandwidth; support/sorting is consensual and does not grant Phill decision authority or passive access.
 
-## ALT-SYNC-20261022-032 additions
-- **Shadow armour:** manual shadow skill (not equipment): plate armour formed from shadow, with spikes, blunt/sharp lashes and threshold durability. **With shadow skin (ALT-SYNC-20261027-049):** armour forms on top of the skin and seats into it, or the skin sits under or over his ordinary armour; see `Phill_and_Umbra_Shadow_Armour_Skin_and_Travel.md`.
-- **Phasing armour:** separate equipment worn under it; intent-locked selective covered-region / point-of-contact phasing. *(Superseded: "unnamed, no stated rarity".)* It is now **[Odyssey Suit] (Divine, Soulbound)** — see `reference/Phill_Crafting_Projects.md` → Odyssey Suit (owner, `ALT-SYNC-20261104-092`).
+## 22 Oct additions
+- **Shadow armour:** manual shadow skill (not equipment): plate armour formed from shadow, with spikes, blunt/sharp lashes and threshold durability. **With shadow skin (27 Oct):** armour forms on top of the skin and seats into it, or the skin sits under or over his ordinary armour; see `Phill_and_Umbra_Shadow_Armour_Skin_and_Travel.md`.
+- **Phasing armour:** separate equipment worn under it; intent-locked selective covered-region / point-of-contact phasing. *(Superseded: "unnamed, no stated rarity".)* It is now **[Odyssey Suit] (Divine, Soulbound)** — see `reference/Phill_Crafting_Projects.md` → Odyssey Suit (owner, 4 Nov).
 - Class, Profession and Race are now A-grade level 500 (Assassin of the Unseen Conclusion, Maker of Independent Foundations, Eidolon); the earlier B-grade Class [Relentless Hunter of the Living Principle] 350 and the completed Evolution Challenge are history: see `02_Phill_Stat_Sheet.md`.
 
-## ALT-SYNC-20261027-043 additions
+## 27 Oct additions
 - **Memory seal:** currently released (reversible, temporary); see `07b_Mechanics_Reference.md`.
 - **Shadow skin:** living-shadow covering from Realm resonance; can sit under or over his armour; resonant voice. Observed behaviour only, no System skill name.
 - **Thread relay to Umbra:** 1,000 of his threads (1,024 at the time) can be lent to a consenting partner as a compartmentalised relay; capability does not imply permission.
-- **[Shadowed Assembly]** is LEGENDARY (upgraded from ANCIENT on building the Shadownet translator; `ALT-SYNC-20261027-044`).
+- **[Shadowed Assembly]** is LEGENDARY (upgraded from ANCIENT on building the Shadownet translator; 27 Oct).
 
-## ALT-SYNC-20261027-046 additions
+## 27 Oct additions
 - **Cognition:** 2,048 comfortable threads, each roughly twice as fast (supersedes the 1,024 anchor above; 1,024 was a prior comfortable configuration).
 - **Title:** [The Soul That Refused to Tire].
 - **Authority:** trace of causality; causal rejection, modular save state, mana/stamina/fatigue refresh and passive ambient presence are observed behaviours, not System skills (see `07b_Mechanics_Reference.md`).
 - **Memory seal:** currently released; re-block planned, preserving gains and suppressing expression of his ambient presence.
 
-## ALT-SYNC-20261027-047 owner rulings
+## 27 Oct owner rulings
 - Thread speed doubling applies to every thread and survives the memory re-block; knowledge of how and why it increased does not. Extent of causal rejection and the save state: `Phill_Causal_Rejection_and_Save_State.md`.
 
-## ALT-SYNC-20261027-048 — Authority
+## 27 Oct — Authority
 - **Personal Authority (Nascent, principle-bound) now has a causal aspect ("causal authority")** — see `02_Phill_Stat_Sheet.md` for the consolidated record and boundaries, and `Phill_Causal_Rejection_and_Save_State.md` for causal rejection and the save state. Not a named System skill.
 
-## ALT-SYNC-20261029-056
+## 29 Oct
 - **Sable:** shadow-assembly fox companion (`character_sheets/current/Sable_Character_Sheet.md`).
 - **Fox form (Vex) with shadow skin** can imitate Sable at fox size; senses and instincts change, thinking little.
 - **Moving shadow tattoos:** Umbra's fox (Sable), Jake's and Artemis's (a butterfly that flies around her).
 - Identify Beyond Names (Transcendent) used with intent and authority on a mundane coin; results shared with name and rarity removed.
 
-## ALT-SYNC-20261029-057
+## 29 Oct
 - Vex-chat display names can be set per recipient (Phill set the four identities to the cover names for Lysa and Daren's invitations).
 
-## ALT-SYNC-20261030-059
+## 30 Oct
 - Directed spiritual pressure (Caleb about 14%, Jake Thayne about 32% of Phill's maximum sustainable active pressure; assistant estimates), ambient presence, functional immortality for himself, active maintenance for others.
 
-## Transcendence costs and the Abyss in use — ALT-SYNC-20261110-107
+## Transcendence costs and the Abyss in use — 10 Nov
 - **Transcendence costs:** [Price of Severance] was a random equivalent connection severed from Phill; his first use severed it. For his 8 later Transcendences, costs collected afterwards were severed and costs taken beforehand were looped into activation. Authority: `02_Phill_Stat_Sheet.md` (Desolation entry).
 - **Identify routing:** an Identify can be left wholly unresolved (Shroud loop; `EXP-ASC-0157`).
 - **[The Abyss That Remembers You]:** Phill gets a clean compartmentalised capture; it is two-stage (first Identify plants, second retrieves). Villy test: `EXP-ASC-0158`.
 
-## Update — ALT-SYNC-20261121-153 (21 Nov)
+## Update — 21 Nov (21 Nov)
 - **Avatars:** [Avatars of the Unbroken Self] supports one additional physical avatar sharing his continuing self; first manifested with 512 cognitive threads (`TX-ASC-20261121-011`). Shared attributes, Records and the consequences of an avatar's death are untested.
 - **Killing Ground:** [The Killing Ground Without Horizon] lets any valid position his Shadow reaches originate compatible attacks; with [The Hunt Has No Prescribed Form] the attacks are not limited to Shadow blades.
 - **Concealment:** [The Silence Before the Knife] also hides hostile intent and developing attacks from danger senses.
 - **Race:** Eidolon (A) with an elven body; Human (B) racial skills carry over.
+
+## Update — 23 Nov 2026
+- **Bloodlines:** [Sovereign of the Hunt], [The Self-Sown Voice] and **[The Thousandfold Soul]** (22 Nov): one Truesoul in several real bodies; each body holds locally allocated threads; reunion integrates them; total 491,520 threads. Full text: `skill_sheets/Phill_Skills_Reference.md`.
+- **[The Forged Origin] price (owner, 22 Nov):** sufficient earned knowledge is the requirement and cost; its Records are not consumed; the old sacrifice is severed. The first use's price stays paid.
+- **Eidolon forms:** fourteen named configurations: seven standard (Elven Manifestation, Eidolic Aspect, Existential Nexus, Singularity, Nebula, Bloom, Lattice) and seven non-Euclidean (the Hyperbolic Bloom, Klein Nexus, Möbius Veil, Folded Lattice, Recursive Singularity, Paradox Aspect, Unending Procession). Canon: `reference/Phill_Pure_Eidolon_Form.md`.
+
+## Update — 23 Nov 2026 (Wyrmgod spar evolutions)
+- Four skills evolved on page (owner-synced 23 Nov): Transcendent **[The Hunt Answers All Opposition]** replaces [The Hunt Takes What Is Returned]; Sacred **[The Unbroken War of a Thousand Fangs]**, **[Fangs of the Ruined Foundation]** and **[Arrows of the Unmaking Horizon]** replace [Twin Fangs of the Relentless Hunt], [Fangs of Desolation] and [Arrow of Desolation]. No new levels or stats; the Transcendence count stays **10**. Effects: `skill_sheets/Phill_Skills_Reference.md`, `02` §1.3/§1.4.
+- The Wyrmgod spar is a consensual A-grade-output training fight in the expanded training hall; Phill fought as **The Unending Procession** (about 400 m long). Exact earlier dialogue is a transcript gap.

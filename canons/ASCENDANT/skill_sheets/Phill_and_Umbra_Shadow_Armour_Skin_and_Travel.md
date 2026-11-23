@@ -2,7 +2,7 @@
 
 **BRANCH GUARD:** ASCENDANT persistent canon only. Never use this mirror to update ROOT.
 
-**Mirror only. `02_Phill_Stat_Sheet.md` and `07b_Mechanics_Reference.md` control exact mechanics.** Currentized through `ALT-SYNC-20261027-049`. Sources: `TX-ASC-20261023-006`, `TX-ASC-20261027-002`, `-004`, `-005`, `-007`, `-008` (callback chunks `063`–`066 20261023`, `092`, `094`, `095`, `097`, `098 20261027`). None of this is a new named System skill, level or equipment change.
+**Mirror only. `02_Phill_Stat_Sheet.md` and `07b_Mechanics_Reference.md` control exact mechanics.** Currentized through 27 Oct. Sources: `TX-ASC-20261023-006`, `TX-ASC-20261027-002`, `-004`, `-005`, `-007`, `-008` (callback chunks `063`–`066 20261023`, `092`, `094`, `095`, `097`, `098 20261027`). None of this is a new named System skill, level or equipment change.
 
 ## 1. Shadow armour combined with shadow skin
 
@@ -33,7 +33,7 @@
 - **Not established:** distance limits, whether traces fade, safety for several travellers or other beings, use in sealed domains or other realms, long-lived passages, what traces of contact persist. Umbra's rule: stop if resistance feels like an obstruction rather than a boundary.
 - **Earlier shadow experiments (recorded elsewhere):** the Realm resonance and living-shadow covering (`TX-ASC-20261023-006`), Ori and Vey and Shadowchat, and the Shadownet translator that upgraded [Shadowed Assembly] to Legendary (`TX-ASC-20261025-002`, `-003`).
 
-## ALT-SYNC-20261029-056 — marks and Sable
+## 29 Oct — marks and Sable
 - Shadow marks: the crescent (Umbra, under Phill's collarbone; kept in his save state) and the fox (Phill's, on Umbra; a movable tattoo under Umbra's control that later left her skin as Sable). Both were made with shadow, not blades, and can be removed (Phill's demonstration on the back of his own hand).
 
 ## External inspiration — Lord Vile, shadow armour and Necromancy

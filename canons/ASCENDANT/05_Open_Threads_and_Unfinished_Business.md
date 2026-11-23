@@ -1206,3 +1206,7 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 - **Wider rollout in Nevermore** of Eve's upgraded architecture and native parallel cognition; Phill's possible new-creation notification (the owner asked).
 - **Phill's expanded thinking** ("more chances to be a menace"): untested in combat.
 - Carried: the announcement tomorrow, the Caleb prank, Novi's tour, Aeon and the 300:1 dilation.
+
+## Open matters — 23 Nov (`115dfc1`)
+- **The Wyrmgod training spar** is ongoing and **uncaptured**: its transcript tail and scene state are not saved, and four narrated skill evolutions are not synced. Send that export to bring the sheets up to date.
+- **[The Thousandfold Soul]:** first on-page use, body limits and the 491,520-thread split are untested.

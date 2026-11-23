@@ -192,3 +192,6 @@ Chunk references are `<number> <date>`: callback files `057`–`061` exist for b
 
 ## Addition — ALT-SYNC-20261122-155
 | The architecture replacement and Eve's save state — `295`–`297` | Phill and Eve; Villy felt the invocation. **Not the wider circle in detail.** |
+
+## Addition — 23 Nov (`115dfc1`)
+| [The Thousandfold Soul] and the revised [The Forged Origin] price | Owner-approved mechanics; who witnessed the forging in the Wyrmgod spar is **not yet recorded** (no transcript). Treat as Phill and the Wyrmgod only until the export arrives. |
