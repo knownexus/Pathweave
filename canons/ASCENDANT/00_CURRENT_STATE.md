@@ -12,7 +12,7 @@
 
 **Location:** Villy's Divine Realm (a city; the fountain). Private: real names.
 
-**Present:** Phill (human form, seated on Derek), Minaga, Villy and Jake. **Elsewhere:** Mira, Art, Artemis, Eve and Umbra on separate dates with Phill's bodies (Artemis's still being arranged); Aeon (time-magic lessons); the rest of the circle.
+**Present:** Phill (human form, seated on his mana-constructed chair), Minaga, Villy and Jake. **Elsewhere:** Mira, Art, Artemis, Eve and Umbra on separate dates with Phill's bodies (Artemis's still being arranged); Aeon (time-magic lessons); the rest of the circle.
 
 **Just happened (callbacks 298–304):**
 - **The Wyrmgod spar ended** in Phill's win (`FIGHT-ASC-0218`): the Wyrmgod fell into a crater and was helped up. [The Thousandfold Soul] was forged mid-fight and the four evolutions resolved. **Convergence Aspect** shown; **Jake** fought Phill on early-B stats (`FIGHT-ASC-0219`); **Valdemar** was stabbed by two Phills (`FIGHT-ASC-0220`).
