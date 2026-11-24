@@ -176,3 +176,4 @@ Apply the current Character Bible and Relationship Map identity/relationship loc
 
 ## 24 November — ALT-SYNC-20261124-159
 - **B-grade (24 Nov):** Human (B) 350, [Arcane Hunter of the Boundless Horizon] 350, [Primeval Alchemist of Malefic Origins] 350 (`TX-ASC-20261124-024`). Training two subjective years with a Phill body and Artemis at 300:1. Knows Phill's "nearly unkillable" secret. Calls Valdemar by his full name.
+- **Stats recomputed (24 Nov):** total 423,653 (Perception 84,503, Agility 59,400, Strength 48,528, Wisdom 47,935); 135 Free Points unspent; Health 454,762, Mana 748,984, Stamina 425,812. Multiplier partly estimated: `system_profiles/Jake_Thayne_System_Profile.md`.

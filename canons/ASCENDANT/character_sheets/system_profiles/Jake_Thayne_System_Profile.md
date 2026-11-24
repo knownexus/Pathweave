@@ -18,50 +18,54 @@
 | Academy seal | Removed by Phill with Jake's approval when he put on the Aegis (1 Nov) [S] |
 
 ## Attributes
-| Attribute | Value |
-|---|---:|
-| Strength | 45,477 |
-| Agility | 56,146 |
-| Endurance | 31,014 |
-| Vitality | 33,127 |
-| Toughness | 26,560 |
-| Wisdom | 44,782 |
-| Intelligence | 36,288 |
-| Perception | 80,740 |
-| Willpower | 40,840 |
-| **Total** | **394,974** |
-| Free Points | 0 |
+| Attribute | Level 349 [C] | Evolution gain | **Now (B 350)** | Multiplier used |
+|---|---:|---:|---:|---:|
+| Strength | 45,477 | +3,051 | **48,528** | ×1.50 |
+| Agility | 56,146 | +3,254 | **59,400** | ×1.60 |
+| Endurance | 31,014 | +3,051 | **34,065** | ×1.50 |
+| Vitality | 33,127 | +3,254 | **36,381** | ×1.60 |
+| Toughness | 26,560 | +3,051 | **29,611** | ×1.50 |
+| Wisdom | 44,782 | +3,153 | **47,935** | ×1.55 |
+| Intelligence | 36,288 | +3,051 | **39,339** | ×1.50 |
+| Perception | 80,740 | +3,763 | **84,503** | ×1.85 |
+| Willpower | 40,840 | +3,051 | **43,891** | ×1.50 |
+| **Total** | **394,974** | **+28,679** | **423,653** | |
+| Free Points | 0 | +135 | **135 unspent** (Jake's choice) | |
 
-Canon level-349 values [C] (Health 414,087; Mana 699,718; Stamina 387,675 at that status), plus **[Long-Suffering Companion]** +50 Toughness and +50 Willpower [S] added flat (the percentage multiplier on that +50 is not established). Equipment attributes are not included; the Aegis adds +50% reaction, speed and strength while deployed (see Equipment).
+**Recomputed 24 Nov 2026 after the B-grade evolution (`TX-ASC-20261124-024` 0024) [S/I].** Gains added before the multiplier: Race Human (C) 349 → Human (B) 350 at the B-grade rate (**+54 all, +135 Free Points**, the same rule used for Phill) and **[Perfect Evolution (B)] +1,980 all**. Class and Profession reached B-grade at level 350 and gain nothing until level 351 (Phill's precedent); their new per-level growth (Class 880, Profession 710) applies from 351. The racial skill [Primal Hunter's Spirit of Man] has no stated numbers, so it adds nothing yet.
+
+**Multiplier (estimated [I], flag if wrong).** The profile never recorded Jake's percentage stack, and neither the canon corpus nor the web gave every title's value. Used: +10% [Prodigious Slayer of the Mighty] (corpus), +10% [Holder of a Primordial's True Blessing] and +5% [Nevermore All-Star Challenger] (same titles as Phill's), **+25% [Sacred Prodigy] (estimated** between Mythical +20% and Divine +30%), so ×1.50 base; plus Perception +10% [Premier Treasure Hunter] (corpus) and +25% from his Bloodline ability (book 9 status), Agility +10% and Wisdom +5% [Premier Treasure Hunter], Vitality +10% [Bloodline Patriarch] (corpus). Not counted because their values are unknown: [Peerless Conqueror of Nevermore], [Kingslayer], [Dragonslayer], [Progenitor of the 93rd Universe], [Nobility: Duke]. If they carry percentages, the gains above are a little low (each extra 10% adds about 200 per attribute).
+
+Previous note (level 349): canon level-349 values [C], plus **[Long-Suffering Companion]** +50 Toughness and +50 Willpower [S] added flat. Equipment attributes are not included; the Aegis adds +50% reaction, speed and strength while deployed (see Equipment).
 
 ## Resources
 Maximums use the canon method on the attributes above ([C]). Recovery, cost units and potion sizes use the house system in `00_RESOURCE_SYSTEM_HOUSE_RULE.md` ([I], owner-approved 16 Nov 2026).
 
 | | Health | Mana | Stamina |
 |---|---:|---:|---:|
-| **Maximum** | **414,087** | **699,718** | **387,675** |
-| Calculated from | Vitality 33,127 × 12.5 | Wisdom 44,782 × 15.625 | Endurance 31,014 × 12.5 |
+| **Maximum** | **454,762** | **748,984** | **425,812** |
+| Calculated from | Vitality 36,381 × 12.5 | Wisdom 47,935 × 15.625 | Endurance 34,065 × 12.5 |
 | Empty to full | about 20 days | 2.3 h meditating | 2.5 h meditating |
-| Standard potion (one per hour) | 124,226 | 209,915 | 116,302 |
+| Standard potion (one per hour) | 136,429 | 224,695 | 127,744 |
 
 | Recovery | Per second | Per minute | Per hour |
 |---|---:|---:|---:|
-| Health, above 50% | 0.35 | 21.3 | 1,278 |
-| Health, 25% to 50% | 0.27 | 16.0 | 958 |
-| Health, below 25% | 0.14 | 8.52 | 511 |
-| Mana, awake (including combat) | 17.0 | 1,021 | 61,260 |
-| Mana, asleep | 51.0 | 3,063 | 183,780 |
-| Mana, meditating | 85.1 | 5,105 | 306,300 |
+| Health, above 50% | 0.39 | 23.4 | 1,404 |
+| Health, 25% to 50% | 0.29 | 17.5 | 1,052 |
+| Health, below 25% | 0.16 | 9.35 | 561 |
+| Mana, awake (including combat) | 18.3 | 1,097 | 65,836 |
+| Mana, asleep | 54.9 | 3,292 | 197,510 |
+| Mana, meditating | 91.4 | 5,486 | 329,182 |
 | Stamina, active or in combat | 0 | 0 | 0 |
-| Stamina, at rest | 8.62 | 517 | 31,014 |
-| Stamina, asleep | 25.8 | 1,551 | 93,042 |
-| Stamina, meditating | 43.1 | 2,584 | 155,070 |
+| Stamina, at rest | 9.46 | 568 | 34,065 |
+| Stamina, asleep | 28.4 | 1,703 | 102,195 |
+| Stamina, meditating | 47.3 | 2,839 | 170,325 |
 
 **Spending**
-- 1 Mana unit = 4,478 Mana (Wisdom ÷ 10).
-- 1 Exertion unit = 5,081 Stamina ((Strength + Agility) ÷ 20).
+- 1 Mana unit = 4,794 Mana (Wisdom ÷ 10).
+- 1 Exertion unit = 5,396 Stamina ((Strength + Agility) ÷ 20).
 - Skill costs are counted in these units; the tiers are in the house system.
-- Fighting without skills costs 7.06 Stamina a second, 423 a minute, 25,406 an hour (5 Exertion units an hour).
+- Fighting without skills costs 7.49 Stamina a second, 450 a minute, 26,980 an hour (5 Exertion units an hour).
 
 **Recovery notes**
 - Health recovers more slowly when hurt, as the table shows. Sleep and meditation do not speed it up.
@@ -71,7 +75,7 @@ Maximums use the canon method on the attributes above ([C]). Recovery, cost unit
 - Figures assume normal mana density. Potions share a one-hour cooldown.
 
 **Where the maximums come from**
-- They match his canon level-349 status.
+- At level 349 they matched his canon status; they are now recomputed from the B-grade attributes above.
 - [Anomalous Arcane Soul] (Mythical race skill, Primal Hunter 14.65.23) makes each point of Wisdom, Vitality and Endurance give 12.5 rather than 10.
 - The extra ×1.25 on Mana matches the +25% maximum mana of his mask (Mask of the Fallen King, 2.40.80, later the Mask of the Golden Forest King listed under Equipment). His canon statuses show Mana at 12.5 per point (10 × 1.25) from Book 2 and at 15.625 (12.5 × 1.25) from Book 8 onward.
 - [Long-Suffering Companion] adds Toughness and Willpower only, so it does not change any maximum. Equipment attributes are not added, as above.

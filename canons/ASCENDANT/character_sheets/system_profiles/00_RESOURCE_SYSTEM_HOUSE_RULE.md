@@ -122,7 +122,7 @@ Each character's own sheet has these figures in one table. Phill uses his native
 | Character | Max Health | Max Mana | Max Stamina | 1 Mana unit | 1 Exertion unit |
 |---|---:|---:|---:|---:|---:|
 | Phill | 3,504,470 | 4,380,588 | 4,030,118 | 35,045 | 36,552 |
-| Jake Thayne | 414,087 | 699,718 | 387,675 | 4,478 | 5,081 |
+| Jake Thayne | 454,762 | 748,984 | 425,812 | 4,794 | 5,396 |
 | Caleb Thayne | 269,000 | 512,000 | 243,000 | 5,120 | 2,820 |
 | Miranda Wells | 274,000 | 526,000 | 219,000 | 5,260 | 1,720 |
 | Morenaga | 281,000 | 418,000 | 267,000 | 4,180 | 2,680 |
@@ -137,7 +137,7 @@ Each character's own sheet has these figures in one table. Phill uses his native
 | Character | Meditation | Mana awake | Mana meditating | Mana empty to full | Stamina meditating | Stamina empty to full |
 |---|---:|---:|---:|---:|---:|---:|
 | Phill | ×3 | 359,139 | 1,077,417 | 4.1 h | 1,051,335 | 3.8 h |
-| Jake Thayne | ×5 | 61,260 | 306,300 | 2.3 h | 155,070 | 2.5 h |
+| Jake Thayne | ×5 | 65,836 | 329,182 | 2.3 h | 170,325 | 2.5 h |
 | Caleb Thayne | ×3 | 58,400 | 175,200 | 2.9 h | 72,900 | 3.3 h |
 | Miranda Wells | ×3 | 46,200 | 138,600 | 3.8 h | 65,700 | 3.3 h |
 | Morenaga | ×3 | 42,300 | 126,900 | 3.3 h | 80,100 | 3.3 h |

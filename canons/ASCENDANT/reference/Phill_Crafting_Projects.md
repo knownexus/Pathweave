@@ -555,7 +555,7 @@ Owner rulings: the **Aegis has its own Mana battery of 1,000,000** and recharges
 | 30% | 55.6 | 3,333 | 30.0 h |
 | 25% | 46.3 | 2,778 | **indefinite** |
 
-**Scale against Jake:** the battery is 1.43 times his maximum Mana (699,718). Full power is about 11 times his awake Mana recovery (17.0 a second) and equals about 2.5 of his Mana units a minute (1 unit = 4,478), which is why the suit needs its own battery. A 2-hours-on, 2-hours-off cycle balances exactly. The function-by-function split of the full-power draw is not set.
+**Scale against Jake (recomputed for B-grade, 24 Nov):** the battery is 1.34 times his maximum Mana (748,984; 1.43 times his C-grade 699,718). Full power (about 187 a second) is about 10 times his awake Mana recovery (18.3 a second) and equals about 2.3 of his Mana units a minute (1 unit = 4,794), which is why the suit needs its own battery. A 2-hours-on, 2-hours-off cycle balances exactly. The function-by-function split of the full-power draw is not set.
 
 ### Odyssey Suit — Emergency Reserve and sustained phasing
 
