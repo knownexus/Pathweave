@@ -236,3 +236,11 @@ Before writing dialogue for a character who has a block in `character_sheets/00_
 - Narration may keep calling him Villy; this rule governs what characters call him in dialogue and Vex. Earlier transcript dialogue that breaks it (for example Valdemar calling him "Villy") stays as recorded, but don't repeat it.
 
 Who calls him what follows the speaker's relationship to him, so check how a character knows Villy before they address him.
+
+### 27. Multiple bodies of Phill: labels and control (owner play convention, 23–24 Nov 2026)
+Observed from play (`TX-ASC-20261123-012`..`-021`, `TX-ASC-20261124-*`); refine if the owner states a different rule.
+- **Labels:** the player marks each body's speech and actions with a label: `Body0`, `Body1`, … (early play used `Phill1`, `Phill2`); disguised bodies may use role names (TexanPhill, Duckme). Numbers are scene labels, reusable, never a rank: **no body is original** (`07b` The Thousandfold Soul). Several bodies may speak in one message; they act at the same time.
+- **Narration:** one section per body or group, headed `### Body N — <person or place>` (for example `### Body 1 — Mira`, `### Bodies 6–9 — Phill's library`). Run the scenes in parallel; each person in a scene knows only what the body they meet perceives or says.
+- **Out-of-character directions (`(( ))`):** `((automate BodyN for now))` (play that body sensibly, with a summary unless something matters); `((We don't need to follow BodyN for a while))` (skip its scene; it carries on); `((continue BodyN [with X] for a while))` and `((continue with BodyN without me))` (advance that scene); `((meanwhile …))` for another place.
+- **Threads:** the player states the threads given to each body when splitting (for example 2,048 each; at least 4 to function); the total stays within the 491,520 cap and is tracked.
+- **Phill's own knowledge:** because awareness is shared (`02` §1.7), Phill knows what his bodies experience; the people he meets do not.

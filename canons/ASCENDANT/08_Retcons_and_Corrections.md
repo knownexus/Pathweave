@@ -720,3 +720,9 @@ The **current** names are [The Hunt Answers All Opposition] (Transcendent), [The
 - **Minaga's knowledge:** he last met Phill as a C-grade human; only Primordial friends, partners and Jake knew of the race change (owner, `-021` 0001).
 - **Four-thread minimum** applies to the 100,000-body demo (owner, 23 Nov).
 - **Convergence Aspect** is used when losing isn't an option or when Jake asks; otherwise humanoid or Elf (`-005` 0014).
+
+## Corrections and rulings — ALT-SYNC-20261124-158 (sources `TX-ASC-20261124-001`–`-020`, callbacks 305–308)
+- **Shared awareness (owner, `TX-ASC-20261124-007` 0005–0006):** [The Thousandfold Soul] is **one Phill, one consciousness**; cognition and memories are shared across bodies; threads provide local processing, not separate minds or experiences; no original Phill. This **supersedes** the 22 Nov "local experience / no automatic streaming" wording in `02` §1.7 and `07b`.
+- **[The Sovereign Crucible]** was generated as the Bloodline in `TX-ASC-20261124-003` 0004 and replaced by the owner (too vague; overlaps [The Forged Origin] and [Existence of Self-Written Truth]); it is not a real award (`TX-ASC-20261123-004` 0005–0011).
+- **Overlap:** `TX-ASC-20261124-001`..`-020` is a fuller copy of `TX-ASC-20261123-002`..`-021`; use it for locators.
+- **Narration errors corrected on page:** spectators had too much knowledge of his mechanics; body reshaping isn't free damage recovery; skills coordinate existing resources, they do not create extra (`-007` 0004). The Jake duel was artificially balanced; the real gap is wide (`-006` 0004).

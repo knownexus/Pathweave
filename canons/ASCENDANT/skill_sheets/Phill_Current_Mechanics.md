@@ -115,3 +115,7 @@ Do not infer mechanics from descriptive prose when File 02 has an explicit value
 ## 24 Nov owner-approved Sacred evolution
 
 [Architecture of the Shadowbound World] (Sacred, A-grade Profession) is Phill's current evolution of Legendary [Shadowed Assembly]. It constructs persistent, locally authoritative shadowbound spatial architectures and interaction rules, including non-Euclidean/overlaid geometries, subject to construction resources and genuine opposing Authority. See File 02 §1.5 and `Architecture_of_the_Shadowbound_World.md`. No story scene advanced.
+
+## Update — 24 Nov 2026
+- **Bodies share awareness** (owner, 23–24 Nov): one Phill, one consciousness; threads are local processing; see `02` §1.7. Play convention for labelled bodies: `07a` §27.
+- **Eidolic Arcana — The Living Palimpsest:** Palimpsest Arcana rebuilt as a non-System discipline (`02` §1.20).

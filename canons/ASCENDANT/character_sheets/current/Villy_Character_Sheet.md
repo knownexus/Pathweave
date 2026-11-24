@@ -160,3 +160,6 @@ Phill discarded the first generated Villy arrival; the corrected replay controls
 
 ## 23 November — ALT-SYNC-20261123-157
 - Hosts 100,000 Phills in his realm; knew the body was Phill.
+
+## 24 November — ALT-SYNC-20261124-158
+- Explains that Phill has no central body; treats Phill's fear of what he might do when hurt seriously; helps run the Minaga prank (do not tell him about the Bloodline).

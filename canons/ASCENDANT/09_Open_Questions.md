@@ -361,5 +361,10 @@ Like Section 2, this is **not a question Phill can answer**. It is a documented 
 - Is Phill's non-Euclidean form real geometry or appearance (Villy's question)?
 
 ## Open questions — ALT-SYNC-20261123-157 (sources `TX-ASC-20261123-002`–`-021`, callbacks 298–304)
-- Phill said he is aware of his other bodies' activity; the Bloodline rule says no automatic streaming. Which holds, and over what range?
+- ~~Phill's awareness of his other bodies vs the Bloodline rule~~ resolved: shared awareness (owner, 23–24 Nov).
 - Will Time magic come as a skill, and from when?
+
+## Open questions — ALT-SYNC-20261124-158 (sources `TX-ASC-20261124-001`–`-020`, callbacks 305–308)
+- Resolved: Phill's bodies share awareness (owner, 23–24 Nov); see `02` §1.7.
+- Is there a range or latency limit on shared awareness, and does it hold when a body is in another realm or time frame?
+- Does Eidolic Arcana change how fast he can learn Time magic?

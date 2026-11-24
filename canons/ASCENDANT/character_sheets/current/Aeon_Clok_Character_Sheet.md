@@ -62,3 +62,6 @@ Established Vex icon: **⏳** (`> ⏳ **Aeon:** text`).
 
 ## 23 November — ALT-SYNC-20261123-157
 - Phill's confidant; shared the recording; teaching him Time magic.
+
+## 24 November — ALT-SYNC-20261124-158
+- Says a hidden-condition test of a partner would be wrong; proposes a Personal Temporal Reference Frame with Phill (2:1, 10:1, 300:1; return path required).
