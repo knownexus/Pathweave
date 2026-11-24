@@ -592,6 +592,26 @@ High-value common-ancestry package:
 | 570 | `TX-ASC-20261123-019` | 2026-11-23 | GitHub authentication fix | 18 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
 | 571 | `TX-ASC-20261123-020` | 2026-11-23 | GitHub authentication fix | 16 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
 | 572 | `TX-ASC-20261123-021` | 2026-11-23 | GitHub authentication fix | 12 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 573 | `TX-ASC-20261124-001` | 2026-11-24 | GitHub authentication fix | 25 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 574 | `TX-ASC-20261124-002` | 2026-11-24 | GitHub authentication fix | 10 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 575 | `TX-ASC-20261124-003` | 2026-11-24 | GitHub authentication fix | 11 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 576 | `TX-ASC-20261124-004` | 2026-11-24 | GitHub authentication fix | 18 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 577 | `TX-ASC-20261124-005` | 2026-11-24 | GitHub authentication fix | 12 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 578 | `TX-ASC-20261124-006` | 2026-11-24 | GitHub authentication fix | 9 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 579 | `TX-ASC-20261124-007` | 2026-11-24 | GitHub authentication fix | 13 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 580 | `TX-ASC-20261124-008` | 2026-11-24 | GitHub authentication fix | 13 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 581 | `TX-ASC-20261124-009` | 2026-11-24 | GitHub authentication fix | 8 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 582 | `TX-ASC-20261124-010` | 2026-11-24 | GitHub authentication fix | 9 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 583 | `TX-ASC-20261124-011` | 2026-11-24 | GitHub authentication fix | 6 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 584 | `TX-ASC-20261124-012` | 2026-11-24 | GitHub authentication fix | 10 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 585 | `TX-ASC-20261124-013` | 2026-11-24 | GitHub authentication fix | 10 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 586 | `TX-ASC-20261124-014` | 2026-11-24 | GitHub authentication fix | 10 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 587 | `TX-ASC-20261124-015` | 2026-11-24 | GitHub authentication fix | 16 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 588 | `TX-ASC-20261124-016` | 2026-11-24 | GitHub authentication fix | 20 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 589 | `TX-ASC-20261124-017` | 2026-11-24 | GitHub authentication fix | 19 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 590 | `TX-ASC-20261124-018` | 2026-11-24 | GitHub authentication fix | 14 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 591 | `TX-ASC-20261124-019` | 2026-11-24 | GitHub authentication fix | 24 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 592 | `TX-ASC-20261124-020` | 2026-11-24 | GitHub authentication fix | 16 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
 
 Latest exact source (indexed by `ALT-SYNC-20261102-076`): the owner export "Show session card" (2026-11-02T13:39:21Z, three parts, 380 messages) is packaged as `TX-ASC-20261102-006` (export msgs 0001–0141), `-007` (0142–0359) and `-008` (0360–0380); the raw parts are kept in `transcript_archive/source_imports/2026-11-02/`. It runs continuously from `[[start]]` after `ALT-CP-20261101-032` to the `ALT-CP-20261102-033` endpoint. It contains the text of live captures CAP-000062–000065 (`TX-ASC-20261102-002`–`-005`), but not CAP-000061's single message, and is the only exact source for export msgs 0001–0286, 0310 and 0362–0380. Callback chunks `135`–`137`; the capture-to-export mapping table is in chunk `137`.
 

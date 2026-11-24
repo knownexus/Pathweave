@@ -1,0 +1,33 @@
+schema: pathweave-transcript-package/v1
+transcript_id: TX-ASC-20261124-018
+canon: ASCENDANT
+date: 2026-11-24
+title: GitHub authentication fix
+classification: exact
+status: immutable
+canon_effect: evidence_only
+source_original_name: GitHub_authentication_fix_2026-11-24T14-27-47-864Z_part-018-of-020.md
+source_sha256: 474969f628615c37dca6d9b02d86e76a45377ad333e2a3aa9937e560669848ac
+notes: |
+  Imported from upload GitHub_authentication_fix_2026-11-24T14-27-47-864Z_part-018-of-020.md; 0 immediately repeated byte-identical message blocks removed.
+  Raw upload preserved at canons/ASCENDANT/transcript_archive/source_imports/2026-11-24/GitHub_authentication_fix_2026-11-24T14-27-47-864Z_part-018-of-020.md.
+sharding:
+  target_messages: 100
+  preferred_min_messages: 75
+  preferred_max_messages: 125
+  hard_max_messages: 130
+  preserve_user_assistant_exchange: true
+  range_basis: retained-visible-message-ordinal
+parts:
+  - sequence: 001
+    file: shard-001_messages-0001-0014.md
+    legacy_path: canons/ASCENDANT/transcript_archive/source_imports/2026-11-24/GitHub_authentication_fix_2026-11-24T14-27-47-864Z_part-018-of-020.md
+    legacy_byte_start: 0
+    legacy_byte_end: 32829
+    git_blob: b362630d830bf79efe29ac1ca2bf9e048eae3aad
+    bytes: 32829
+    sha256: 474969f628615c37dca6d9b02d86e76a45377ad333e2a3aa9937e560669848ac
+    message_count: 14
+    messages_start: 0001
+    messages_end: 0014
+    boundary_reason: source-end
