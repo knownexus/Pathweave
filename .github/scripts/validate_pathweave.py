@@ -484,6 +484,30 @@ for line in read("SHA256SUMS.txt").splitlines():
     if len(payload) != int(expected_size) or hashlib.sha256(payload).hexdigest() != expected_sha:
         error(f"SHA256SUMS.txt checksum mismatch: {rel}")
 
+# Body roster (canons/ASCENDANT/07a §27) --------------------------------------
+# The saved scene's roster of Phill's bodies must stay within the thread cap and give
+# each body at least the minimum. Rows with an unstated thread count are skipped.
+_state = (ROOT / "canons/ASCENDANT/00_CURRENT_STATE.md").read_text(encoding="utf-8")
+if "**Body roster**" in _state:
+    _cap, _minimum, _total = 491_520, 4, 0
+    _section = _state.split("**Body roster**", 1)[1].split("\n\n**", 1)[0]
+    for _line in _section.splitlines():
+        _cells = [c.strip() for c in _line.strip().strip("|").split("|")]
+        if len(_cells) < 3 or not _cells[0].startswith("Phill"):
+            continue
+        _threads, _bodies = _cells[1].replace(",", ""), _cells[2].replace(",", "")
+        if not _threads.isdigit():
+            continue
+        _count = int(_bodies) if _bodies.isdigit() and int(_bodies) > 0 else 1
+        _total += int(_threads)
+        if int(_threads) // _count < _minimum:
+            error(f"Body roster: {_cells[0]} has fewer than {_minimum} threads per body")
+    if _total > _cap:
+        error(f"Body roster: stated threads {_total:,} exceed the {_cap:,} cap")
+    _present = next((l for l in _state.splitlines() if l.startswith("**Present:**")), "")
+    if "Phill –" in _present or "Phill -" in _present:
+        error("Body roster: a body label appears in the saved scene's Present line")
+
 # Commit convention ----------------------------------------------------------
 # control/00c_Command_Reference.md §12. Pull-request runs check out a synthetic merge
 # commit, so only pushes (and local runs) are checked. A warning, never an error.

@@ -236,3 +236,22 @@ Before writing dialogue for a character who has a block in `character_sheets/00_
 - Narration may keep calling him Villy; this rule governs what characters call him in dialogue and Vex. Earlier transcript dialogue that breaks it (for example Valdemar calling him "Villy") stays as recorded, but don't repeat it.
 
 Who calls him what follows the speaker's relationship to him, so check how a character knows Villy before they address him.
+
+### 27. Multiple bodies of Phill (owner rules, 24 Nov 2026)
+Applies to [The Thousandfold Soul] (`02` §1.7). One Phill, many bodies; none is original.
+
+**Labels.** Every body is written `Phill – <person or place>` (en dash, spaces): `Phill – Umbra`, `Phill – Art`, `Phill – training hall`, `Phill – Pantheon of Life`. Use the person he is with, or the place if he is alone or with a group. Add a number only to tell two bodies apart (`Phill – library 2`). Role names stay allowed for disguises (`TexanPhill`, `Duckme`). Older labels in transcripts (`Body0`, `Phill2`, `Phill - pol`, `Training Phill`, `ForemanPhill`) mean the same thing. This is not Vex syntax: `-Name:` is still a Vex message. Labels are never characters: never put them in the saved scene's Present line.
+
+**Roster.** `00_CURRENT_STATE.md` keeps a **Body roster** table: label, threads, bodies, where, time rate, with, doing, mode (focus, active, automated, paused) and last message. Update it at every checkpoint and when bodies split or merge. The loader reads only the focus scene's Location and Present.
+
+**Threads.** Every split states its threads; merges return them. The narrator states the remaining pool after each split. Total ≤ **491,520**; each body ≥ **4**. If the page is inconsistent, use the lower figure and flag it.
+
+**Time rates: buffered digest (owner ruling).** Bodies in the **same** time rate share awareness live. Across **different** rates (for example 300:1 vs normal time) awareness is not live: each side receives a **digest** (what happened, decisions taken, how he feels, anything urgent) instead of the moment-to-moment stream. Default cadence: one digest per subjective day of the faster frame (about every five outside minutes at 300:1), plus at once for anything urgent (danger, a partner needing him, a body lost). Full memories integrate when the rates match again or the bodies merge. A body acts on its live experience plus the digests it has received, so it can be briefly out of date about another frame.
+
+**Focus.** Each reply plays **one** scene in full (the focus). Other active bodies get at most a one-line "elsewhere" note; automated bodies are summarised only at checkpoints or when asked. Keep two or three active scenes at most. Switch with `((focus Phill – X))`.
+
+**Out-of-character directions (`(( ))`):** `((focus Phill – X))`; `((automate Phill – X))` (play that body sensibly in the background); `((pause Phill – X))` (it does nothing new until resumed); `((continue Phill – X for a while [without me]))`; `((meanwhile …))` for another place. `[[bodies]]` prints the roster and the thread total without advancing the story (`control/00c` §7b).
+
+**Knowledge.** People know only what the body in front of them says or does; others learn of a body only by meeting it or being told. Phill knows everything shared live and everything in the digests he has received. The knowledge map records who has met which body.
+
+**Checkpoints.** The ledger's checkpoint entry lists the focus endpoint plus each body's last message, and logs merges and losses so a merged-away body never reappears.

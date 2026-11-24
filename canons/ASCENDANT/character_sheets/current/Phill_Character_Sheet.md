@@ -280,3 +280,12 @@ Apply the current Character Bible and Relationship Map identity/relationship loc
 ## Currentization — 24 November (owner-approved skill evolution)
 
 [Shadowed Assembly] (Legendary) has evolved into **[Architecture of the Shadowbound World] (Sacred)**, an A-grade Profession skill. Phill may construct true shadowbound local geometry and functioning interaction rules, including persistent independent frameworks and overlays against contestable external Authority. Full text: `02_Phill_Stat_Sheet.md` §1.5 and `skill_sheets/Architecture_of_the_Shadowbound_World.md`. Historical 27 October Legendary entries remain true for that earlier date. No scene movement or other character-knowledge claims implied.
+
+## Shared awareness and Eidolic Arcana — 24 Nov 2026
+- The bodies of [The Thousandfold Soul] share one awareness (owner correction); labelled-body play convention in `07a` §27. Palimpsest Arcana is now Eidolic Arcana (`02` §1.20).
+
+## 24 November (later) — ALT-SYNC-20261124-159
+- Bodies across seven places (training, building, family, Wardens, Villy, Aeon, Art); the family domain under construction; told Jake he is nearly unkillable. Callbacks 309–313.
+
+## Multiple bodies — rules (24 Nov 2026)
+- One Phill, many bodies labelled `Phill – <person or place>`; live shared awareness within one time rate, buffered digests across rates; roster in the saved scene. `07a` §27.

@@ -555,7 +555,7 @@ Owner rulings: the **Aegis has its own Mana battery of 1,000,000** and recharges
 | 30% | 55.6 | 3,333 | 30.0 h |
 | 25% | 46.3 | 2,778 | **indefinite** |
 
-**Scale against Jake:** the battery is 1.43 times his maximum Mana (699,718). Full power is about 11 times his awake Mana recovery (17.0 a second) and equals about 2.5 of his Mana units a minute (1 unit = 4,478), which is why the suit needs its own battery. A 2-hours-on, 2-hours-off cycle balances exactly. The function-by-function split of the full-power draw is not set.
+**Scale against Jake (recomputed for B-grade, 24 Nov):** the battery is 1.34 times his maximum Mana (748,984; 1.43 times his C-grade 699,718). Full power (about 187 a second) is about 10 times his awake Mana recovery (18.3 a second) and equals about 2.3 of his Mana units a minute (1 unit = 4,794), which is why the suit needs its own battery. A 2-hours-on, 2-hours-off cycle balances exactly. The function-by-function split of the full-power draw is not set.
 
 ### Odyssey Suit — Emergency Reserve and sustained phasing
 
@@ -688,3 +688,6 @@ A spatially compressed expedition shelter contained within a small reinforced me
 **Specifications:** compressed cylinder approximately 15 cm long × 6 cm diameter; 750 g; 240 m² interior floor area; 12 residential beds plus 4 treatment beds; 100 m³ persistent storage; 10-second deployment; ambient mana and rechargeable reserves; configurable individual and party access; full furnishing persistence; self-cleaning and self-repair.
 
 **Limits:** no creation of food or medicine, resurrection or absolute protection against stronger entities. Separate from the unbuilt Tea Break Contingency. Crafting date, materials, grade, attribute bonuses and any crafting-related progression are not established. Source: explicit owner ruling in chat, 22 Nov 2026, approving the preceding design as already made.
+
+## The Hearth Between Worlds — ALT-SYNC-20261124-159
+- **Family domain** (Phill, Umbra, Novi): 40 km; mountains, forests, lakes, coast (the Silvermere, Hearth Valley); manor with separate offices; Novi's own grounds; **the Wayhouse** (isolated transit architecture); protections kept apart from daily life; household covenants with equal shared and independent personal authority. Built by about 100 Phill bodies at 300:1 (about ten subjective days so far) with [The First Stone of a Sovereign Work] and [Architecture of the Shadowbound World]. Ecology with three Pantheon Wardens and Tonken; family tree Everroot. `EXP-ASC-0242`, callbacks 311–313.

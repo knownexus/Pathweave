@@ -693,3 +693,8 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 ## Additions — ALT-SYNC-20261123-157
 - **Duckme / TexanPhill / LillyPhill / SusanPhill** — disguised bodies in the Minaga prank. (`TX-ASC-20261123-018`–`-020`)
 - **Body0, Body6** — Phill's labelled bodies in these scenes. (`-012`, `-015`)
+
+## Additions — ALT-SYNC-20261124-159
+- **The Hearth Between Worlds** — Phill, Umbra and Novi's 40 km family domain (manor, Novi's grounds, the Wayhouse transit house, the Silvermere, Hearth Valley). (`TX-ASC-20261124-026`–`-029`)
+- **Everroot** — the planned family tree. **Dwayne** — the first rock. (`-028`)
+- **Training Phill, ForemanPhill, BushPhill, FurniturePhill** — labels for bodies in these scenes. (`-025`, `-028`, `-030`)

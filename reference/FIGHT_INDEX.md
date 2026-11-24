@@ -2210,3 +2210,23 @@ Outcome: Phill fights Valdemar at peak A-grade; a leg section becomes a filament
 Related: FIGHT-ASC-0219
 Tags: #valdemar #bodies #thousandfold-soul #convergence-aspect #phill
 Source: callbacks 300.
+
+## FIGHT-ASC-0221 — Phill (Paradox Aspect) vs. Minaga, controlled non-Euclidean spar
+Start: TX-ASC-20261124-023 canons/ASCENDANT/transcripts/sessions/2026-11-24/TX-ASC-20261124-023/shard-001_messages-0001-0027.md msg 0003 — "step to both sides and swing at minaga"
+End:   TX-ASC-20261124-023 canons/ASCENDANT/transcripts/sessions/2026-11-24/TX-ASC-20261124-023/shard-001_messages-0001-0027.md msg 0026 — "i take it out spar is over then"
+Kind: controlled spar (Villy's wards) · Status: completed · Who: Phill vs. Minaga · Watching: Villy, Jake
+Location: an arena in Villy's Divine Realm
+Outcome: Phill fights in the Paradox Aspect with ordinary and non-Euclidean strikes, steps and parries, then adds concealment, uncommitted attacks and causal movement; his own sense of movement stays coherent. He ends it by building a shadow-assembled spatial battlefield; Minaga is distracted by the architecture and calls it.
+Related: EXP-ASC-0240, FIGHT-ASC-0222
+Tags: #minaga #paradox-aspect #non-euclidean #spar #phill
+Source: callback 310.
+
+## FIGHT-ASC-0222 — Phill (early-B stats) vs. Jake, testing Jake's B-grade evolution
+Start: TX-ASC-20261124-025 canons/ASCENDANT/transcripts/sessions/2026-11-24/TX-ASC-20261124-025/shard-001_messages-0001-0024.md msg 0003 — "i apply artificial restrictions on my stats"
+End:   TX-ASC-20261124-025 canons/ASCENDANT/transcripts/sessions/2026-11-24/TX-ASC-20261124-025/shard-001_messages-0001-0024.md msg 0017 — "I literally have extra me's to spare"
+Kind: test spar · Status: completed (moves into dilated training) · Who: Phill vs. Jake · Watching: Villy
+Location: a second arena in Villy's Divine Realm
+Outcome: Phill stops Jake's arcane arrows with Desolation on his palm, throws concealed shadow marbles and runs [The Killing Ground Without Horizon] to test Jake's new instincts. Jake accepts two subjective years of training with a Training Phill in the 300:1 hall, joined by Artemis.
+Related: FIGHT-ASC-0221, EXP-ASC-0242
+Tags: #jake #b-grade #evolution #test #phill
+Source: callbacks 310–311.

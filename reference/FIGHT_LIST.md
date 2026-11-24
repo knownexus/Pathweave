@@ -226,5 +226,7 @@
 | FIGHT-ASC-0218 | Phill (The Unending Procession) vs. the Wyrmgod (proper dragon) | training spar (consensual, A-grade output) | Phill vs. the Wyrmgod | TX-ASC-20261123-002 #0005 |
 | FIGHT-ASC-0219 | Phill (Convergence Aspect, early-B stats) vs. Jake | friendly duel (wards, lethal damage prevented, wounds healed) | Phill vs. Jake | TX-ASC-20261123-005 #0018 |
 | FIGHT-ASC-0220 | Phill (two bodies) vs. Valdemar at peak A-grade | friendly duel (wards, lethal damage prevented) | Phill (Convergence Aspect, then a second body) vs. Valdemar | TX-ASC-20261123-006 #0006 |
+| FIGHT-ASC-0221 | Phill (Paradox Aspect) vs. Minaga, controlled non-Euclidean spar | controlled spar (Villy's wards) | Phill vs. Minaga | TX-ASC-20261124-023 #0003 |
+| FIGHT-ASC-0222 | Phill (early-B stats) vs. Jake, testing Jake's B-grade evolution | test spar | Phill vs. Jake | TX-ASC-20261124-025 #0003 |
 
-220 fights.
+222 fights.

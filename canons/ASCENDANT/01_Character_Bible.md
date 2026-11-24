@@ -1,7 +1,7 @@
 **BRANCH GUARD: ASCENDANT persistent canon only. Never use this file to update ROOT.**
 
 ## Currentization — ALT-SYNC-20261123-156 (23 Nov; partial transcript)
-Phill is now Eidolon (A) 500, bearer of the owner-approved Unique Forged [The Thousandfold Soul]: one distributed Truesoul across authentic equal physical bodies, no original, with cognitive-thread allocations and local experience integrated only upon physical reunion. The current A-grade Wyrmgod spar remains unresolved with Phill in The Unending Procession; his four new offensive skill evolutions are detailed in File 02/07b. No new avatar was split, no private System notices were automatically disclosed to observers, and no additional numerical progression occurred. Saved endpoint: CP068. Literal fight/OOC transcript before the late approval remains incomplete (`GAP-ASC-20261123-001`). Older blocks below are historical when inconsistent.
+Phill is now Eidolon (A) 500, bearer of the owner-approved Unique Forged [The Thousandfold Soul]: one distributed Truesoul across authentic equal physical bodies, no original, with cognitive-thread allocations resident in each body and **one shared awareness** (owner correction, 23–24 Nov; threads merge on physical reunion). The Wyrmgod spar is over (Phill won); his four skill evolutions are in File 02/07b. Saved endpoint: see `00_CURRENT_STATE.md`. The earlier transcript gap (`GAP-ASC-20261123-001`) is resolved. Older blocks below are historical when inconsistent.
 
 ## Latest currentization — ALT-CANON-20261115-139 (15 November, owner-approved canonization)
 
@@ -2008,3 +2008,16 @@ Sources: `TX-ASC-20261108-001`–`-006` (owner export, 551 msgs; callbacks 163�
 - **Villy:** knew it was Phill; hosts 100,000 Phills in his realm; **Jake** plays along.
 - **Minaga:** told the Eidolon and the Bloodline's name; found "interesting".
 - **Aven:** has an idea for extra arms; Phill defers to her parents.
+
+## 24 November — fuller record and rulings — ALT-SYNC-20261124-158 (sources `TX-ASC-20261124-001`–`-020`, callbacks 305–308)
+- **Phill:** one mind in many bodies, not a controller of copies; careful, in this stretch, to ask what a partner needs; delights in pranks (Minaga) and in being underestimated; restructured his magic around being an Eidolon.
+- **Aeon:** says plainly that testing a partner with a hidden condition would be wrong, and offers a joint project (a Personal Temporal Reference Frame).
+- **Villy:** treats Phill's fear of what he might do when hurt seriously; explains that Phill has no "central" body.
+
+## 24 November — Minaga, Jake's evolution and the family domain — ALT-SYNC-20261124-159 (sources `TX-ASC-20261124-021`–`-030`, callbacks 309–313)
+- **Phill:** happiest building a home; wants to be "around a lot more" for Novi; names things badly on purpose (a bow called "my bow", a rock called Dwayne); enjoys contributing real expertise to gods. Tells Jake privately he is nearly unkillable and asks him not to repeat it.
+- **Jake:** evolves to B-grade without losing himself: "still your Chosen, still a heretic"; asks for years of training; calls Valdemar by his full name.
+- **Minaga:** curious, consenting test subject; delighted by shadow-built space; knows nothing of Villy's family.
+- **Umbra:** wants a home that feels lived-in, not a court; equal household authority; open to four children; vetoes then allows googly eyes.
+- **Novi:** names the family tree Everroot; wants her own grounds, a mountain cabin and to help the Wardens.
+- **Tonken:** Yggdrasil's closest partner and effectively the Pantheon's second-in-command; the Wardens are awed.

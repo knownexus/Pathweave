@@ -1219,3 +1219,11 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 - **Time magic** with Aeon; the 300:1 dilation workaround.
 - **Minaga:** how he reacts; Phill kept the "how" secret because of his low-grade manifestations.
 - Carried: the engagement announcement, the Caleb prank (Caleb still doesn't know about the race change), Novi's tour, Dina's arrangement.
+
+## Open and closed matters — ALT-SYNC-20261124-159 (sources `TX-ASC-20261124-021`–`-030`, callbacks 309–313)
+**Open:**
+- **The family domain:** construction, the ecology with the Wardens and Tonken, the family tree, household covenants with Umbra, Novi's grounds.
+- **Jake and Artemis's dilated training** (about two subjective years).
+- **Mira's scene** (next); Dina's formal acceptance of her arrangement.
+- **Minaga's labyrinth ideas** using shadow-built space; Aeon's time-frame work and possibly more than 300:1.
+- **Phill's "nearly unkillable" claim**: Jake only.

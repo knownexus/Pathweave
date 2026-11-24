@@ -58,3 +58,6 @@ Sharp, amused, independent, comfortable challenging Phill and the rest of the bo
 
 ## 23 November — ALT-SYNC-20261123-157
 - Told Phill is an Eidolon and the Bloodline's name; pranked first.
+
+## 24 November (later) — ALT-SYNC-20261124-159
+- Sparred Phill in the Paradox Aspect; was thrown to borrow the shadow-space skill; plans labyrinths with it.

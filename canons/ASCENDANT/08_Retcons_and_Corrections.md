@@ -720,3 +720,20 @@ The **current** names are [The Hunt Answers All Opposition] (Transcendent), [The
 - **Minaga's knowledge:** he last met Phill as a C-grade human; only Primordial friends, partners and Jake knew of the race change (owner, `-021` 0001).
 - **Four-thread minimum** applies to the 100,000-body demo (owner, 23 Nov).
 - **Convergence Aspect** is used when losing isn't an option or when Jake asks; otherwise humanoid or Elf (`-005` 0014).
+
+## Corrections and rulings — ALT-SYNC-20261124-158 (sources `TX-ASC-20261124-001`–`-020`, callbacks 305–308)
+- **Shared awareness (owner, `TX-ASC-20261124-007` 0005–0006):** [The Thousandfold Soul] is **one Phill, one consciousness**; cognition and memories are shared across bodies; threads provide local processing, not separate minds or experiences; no original Phill. This **supersedes** the 22 Nov "local experience / no automatic streaming" wording in `02` §1.7 and `07b`.
+- **[The Sovereign Crucible]** was generated as the Bloodline in `TX-ASC-20261124-003` 0004 and replaced by the owner (too vague; overlaps [The Forged Origin] and [Existence of Self-Written Truth]); it is not a real award (`TX-ASC-20261123-004` 0005–0011).
+- **Overlap:** `TX-ASC-20261124-001`..`-020` is a fuller copy of `TX-ASC-20261123-002`..`-021`; use it for locators.
+- **Narration errors corrected on page:** spectators had too much knowledge of his mechanics; body reshaping isn't free damage recovery; skills coordinate existing resources, they do not create extra (`-007` 0004). The Jake duel was artificially balanced; the real gap is wide (`-006` 0004).
+
+## Corrections and rulings — ALT-SYNC-20261124-159 (sources `TX-ASC-20261124-021`–`-030`, callbacks 309–313)
+- **Jake calls Valdemar by his full name; Minaga knows nothing about Villy's family** (owner, `TX-ASC-20261124-021` 0005).
+- **Replays** include Phill's recorded actions even where replies are missing (`-021` 0006).
+- **Jake was not stalling at peak C-grade**; he has evolved (owner, `-024` 0019).
+- **Umbra does not use the 🦊 icon; Tonken is effectively the Pantheon of Life's second-in-command** (`-030` 0002).
+- **Re-ground character voices and appearances from the repo** rather than summaries (owner, `-030` 0007).
+- **Thread counts for the builders are inconsistent on page** (a 200,000-thread split into 100 bodies, later "1,000 threads each"); treat the total as at most 200,000.
+
+## Rules — multiple bodies (owner, 24 Nov)
+- Labels are `Phill – <person or place>`; time-rate rule is a **buffered digest**; roster, thread accounting, focus, knowledge and checkpoint rules in `07a` §27; commands in `control/00c` §7b.

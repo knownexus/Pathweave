@@ -148,7 +148,7 @@ Apply the current Character Bible and Relationship Map identity/relationship loc
 - Told of the rescue of Villy's wife Saelira and daughter Aven (10). Knew only that Villy had lost a family long ago. Now **Uncle Jake** to Aven (her choice; he's delighted). Will be respectful about the deaths; plans to show her harmless inventions and basic alchemy.
 
 ## 12 November — (ALT-SYNC-20261112-113; sources `TX-ASC-20261112-001`–`-020` ("They're back", 390 msgs), callbacks 200–208)
-- **Still peak C-grade** (owner). Experienced the corridor wards via his own keyed tablet; his own bow couldn't be drawn; his katar couldn't pierce him (durability not suppressed).
+- *(Superseded 24 Nov: Jake is now B-grade, see below.)* **Still peak C-grade** (owner). Experienced the corridor wards via his own keyed tablet; his own bow couldn't be drawn; his katar couldn't pierce him (durability not suppressed).
 - Lost two ward spars to Phill (`FIGHT-ASC-0194`) and QF4 (`FIGHT-ASC-0200`). Phill's coaching: fight to win, not to not lose; trust his hunter's instincts instead of trying to out-think Phill. He agreed.
 - Saw Aven arrive and held back. Cheered Caleb as "new Valdemar" / "Lord of Valhal".
 
@@ -173,3 +173,7 @@ Apply the current Character Bible and Relationship Map identity/relationship loc
 
 ## 23 November — ALT-SYNC-20261123-157
 - Fought Phill on early-B stats; learned of the new Bloodline.
+
+## 24 November — ALT-SYNC-20261124-159
+- **B-grade (24 Nov):** Human (B) 350, [Arcane Hunter of the Boundless Horizon] 350, [Primeval Alchemist of Malefic Origins] 350 (`TX-ASC-20261124-024`). Training two subjective years with a Phill body and Artemis at 300:1. Knows Phill's "nearly unkillable" secret. Calls Valdemar by his full name.
+- **Stats recomputed (24 Nov):** total 423,653 (Perception 84,503, Agility 59,400, Strength 48,528, Wisdom 47,935); 135 Free Points unspent; Health 454,762, Mana 748,984, Stamina 425,812. Multiplier partly estimated: `system_profiles/Jake_Thayne_System_Profile.md`.

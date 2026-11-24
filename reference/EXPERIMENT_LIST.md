@@ -245,5 +245,8 @@
 | EXP-ASC-0237 | Saving Eve's causal state with an independent restoration reference | test | completed | Phill, Eve | TX-ASC-20261122-028 #0008 |
 | EXP-ASC-0238 | Five bodies at 2,048 threads each, talking to five partners at once | demonstration | completed | Phill (six bodies, plus Body0 with Aeon) | TX-ASC-20261123-012 #0005 |
 | EXP-ASC-0239 | A hundred thousand disguised Phills at 4 threads each | demonstration | completed | Phill | TX-ASC-20261123-017 #0015 |
+| EXP-ASC-0240 | Assembling the relationships between locations with shadows | craft | completed; became [Architecture of the Shadowbound World] (owner canon) | Phill | TX-ASC-20261124-023 #0022 |
+| EXP-ASC-0241 | Throwing Minaga to lend him a crafting skill | test | completed | Phill, Minaga (consenting) | TX-ASC-20261124-024 #0009 |
+| EXP-ASC-0242 | The Hearth Between Worlds: 100 Phills building a 40 km domain at 300:1 | craft (ongoing) | foundations built; ecology pending | Phill (100 bodies) | TX-ASC-20261124-026 #0019 |
 
-239 entries.
+242 entries.

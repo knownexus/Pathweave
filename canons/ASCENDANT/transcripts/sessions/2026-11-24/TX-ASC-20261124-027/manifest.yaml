@@ -1,0 +1,33 @@
+schema: pathweave-transcript-package/v1
+transcript_id: TX-ASC-20261124-027
+canon: ASCENDANT
+date: 2026-11-24
+title: Startup blocked unresolved Derek
+classification: exact
+status: immutable
+canon_effect: evidence_only
+source_original_name: Startup_blocked_unresolved_Derek_2026-11-24T14-36-38-991Z_part-007-of-010.md
+source_sha256: e5fbfd8e6a18815dfe146f6228d852e1cf6615b455b6fbd0d410f05a837f4265
+notes: |
+  Imported from upload Startup_blocked_unresolved_Derek_2026-11-24T14-36-38-991Z_part-007-of-010.md; 0 immediately repeated byte-identical message blocks removed.
+  Raw upload preserved at canons/ASCENDANT/transcript_archive/source_imports/2026-11-24/Startup_blocked_unresolved_Derek_2026-11-24T14-36-38-991Z_part-007-of-010.md.
+sharding:
+  target_messages: 100
+  preferred_min_messages: 75
+  preferred_max_messages: 125
+  hard_max_messages: 130
+  preserve_user_assistant_exchange: true
+  range_basis: retained-visible-message-ordinal
+parts:
+  - sequence: 001
+    file: shard-001_messages-0001-0026.md
+    legacy_path: canons/ASCENDANT/transcript_archive/source_imports/2026-11-24/Startup_blocked_unresolved_Derek_2026-11-24T14-36-38-991Z_part-007-of-010.md
+    legacy_byte_start: 0
+    legacy_byte_end: 15306
+    git_blob: 2b73f551d2144d8d6ab15c5053fbab40838ab9a0
+    bytes: 15306
+    sha256: e5fbfd8e6a18815dfe146f6228d852e1cf6615b455b6fbd0d410f05a837f4265
+    message_count: 26
+    messages_start: 0001
+    messages_end: 0026
+    boundary_reason: source-end
