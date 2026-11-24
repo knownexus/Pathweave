@@ -1227,3 +1227,9 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 - **Mira's scene** (next); Dina's formal acceptance of her arrangement.
 - **Minaga's labyrinth ideas** using shadow-built space; Aeon's time-frame work and possibly more than 300:1.
 - **Phill's "nearly unkillable" claim**: Jake only.
+
+
+## Project Vanguard — owner ruling (24 Nov 2026)
+
+- Owner ruling, 24 Nov 2026 (this chat): Phill has already produced one Vanguard Shortsword prototype (VX-VG-006-P001) and one complete Vanguard Sentinel prototype (VX-VG-004-P001). Project Vanguard is active; Phill is refining the process so that manufacture and specialist finishing no longer require his participation. No independent reproduction, commercial release, or new skill/progression is established. D-grade and Legendary are proposed reference-prototype specifications, not verified System assessments.
+- See `vex_inc/10_PROJECT_VANGUARD.md` for proposed catalogue and research scope. Existing scene endpoint unchanged.

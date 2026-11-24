@@ -122,3 +122,9 @@ Phill established a future personal choice conversation with the conscious Syste
 ## Open items — ALT-SYNC-20261122-154 (22 Nov)
 - **Recruitment leads:** Elara Venn (ranger, dungeon designer), Corin Vale (mage), Garran, Lysa Fenwick, a rogue: Phill invited them to contact Vex Inc after their Nevermore run; Eve can introduce them. No offer terms.
 - **Product:** the Hearthhold Expedition Pavilion type of shelter; protective equipment priced below market; survival teaching.
+
+
+## Project Vanguard — owner ruling (24 Nov 2026)
+
+- Owner ruling, 24 Nov 2026 (this chat): Phill has already produced one Vanguard Shortsword prototype (VX-VG-006-P001) and one complete Vanguard Sentinel prototype (VX-VG-004-P001). Project Vanguard is active; Phill is refining the process so that manufacture and specialist finishing no longer require his participation. No independent reproduction, commercial release, or new skill/progression is established. D-grade and Legendary are proposed reference-prototype specifications, not verified System assessments.
+- Remaining pilot designs and research gates: `10_PROJECT_VANGUARD.md`.

@@ -25,6 +25,8 @@ For Vex Inc-specific exact wording, the supplied clean transcript covering turns
 - `09_SOURCE_MAP.md` — source boundaries and evidentiary notes for this dossier.
 - [ASCENDANT Economic Reference Index](../economy/00_ECONOMY_INDEX.md) — OOC price/salary/market reference and **VXC-001 owner-approved design only**. VXC has not been formally adopted by Vex Inc; no historical contract is redenominated.
 
+- `10_PROJECT_VANGUARD.md` — pilot equipment catalogue, two completed reference prototypes and open process-refinement research.
+
 ## Current snapshot
 
 Vex Inc is a **System-recognized commercial organization**, founded by Phill. System recognition provides organizational legitimacy and compatible infrastructure; it is not System endorsement, quality certification, preferential treatment, immunity or authority over third parties.
