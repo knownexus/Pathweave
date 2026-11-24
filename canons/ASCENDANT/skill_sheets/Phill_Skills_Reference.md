@@ -8,7 +8,7 @@
 
 **Maintenance:** a `[[sync]]` that adds, evolves or re-rates a skill updates the stat sheet first, then this file, in the same commit (`control/00h` §3).
 
-**Current through:** 23 Nov 2026 (four Wyrmgod-spar evolutions, owner-selected Thousandfold Bloodline; earlier exact RP transcript partial).
+**Current through:** 24 Nov 2026 (owner-approved Sacred evolution of [Shadowed Assembly] into [Architecture of the Shadowbound World]; earlier Wyrmgod-spar evolutions and Thousandfold Bloodline retained).
 
 ## Quick index
 
@@ -61,7 +61,7 @@
 | [\[Perfect Desolate Separation\]](#perfect-desolate-separation) | Mythical | Profession |
 | [\[Records of the Worthy Hunt\]](#records-of-the-worthy-hunt) | Mythical | Profession |
 | [\[Repair Through Continuity\]](#repair-through-continuity) | Legendary | Profession |
-| [\[Shadowed Assembly\]](#shadowed-assembly) | Legendary | Profession |
+| [\[Architecture of the Shadowbound World\]](#architecture-of-the-shadowbound-world) | Sacred | Profession (A-grade; evolved from [Shadowed Assembly]) |
 | [\[Workshop of the Unbound Maker\]](#workshop-of-the-unbound-maker) | Mythical | Profession |
 | [\[Adaptive Spirit of Man\]](#adaptive-spirit-of-man) | Unique | Race |
 | [\[Curious Spirit of Man\]](#curious-spirit-of-man) | Unique | Race |
@@ -411,12 +411,31 @@ Profession: [Maker of Independent Foundations] (A-grade, level 500; evolved 21 N
 
 - **Does:** repairs an item through continuity between its surviving structure, compatible material, and the Records of what the item has become.
 
-### Shadowed Assembly
+### Architecture of the Shadowbound World
 
-**Rarity:** Legendary
+**Rarity:** Sacred — A-grade Profession
 
-- **Does:** subtle, precise shadow-oriented assembly and crafting (used to make Sable).
-- **Limits:** no effect beyond the evolved concept is established. Upgraded Ancient → Legendary when he built the Shadownet translator.
+**Evolution:** [Shadowed Assembly] (Legendary, historical) → [Architecture of the Shadowbound World] (Sacred, current), owner-approved 24 Nov.
+
+*Where others shape shadows within the world, the Maker has learned to shape the world through shadows. Space, substance, structure and the laws that bind them are no longer separate foundations, but parts of a single architecture. A shadow need not obey the world in which it is cast, for the Maker may grant it a world of its own.*
+
+Allows the Maker to use shadow as a complete medium of construction, assembling not only physical and magical structures, but the space, geometry, boundaries and functional principles governing their existence.
+
+Shadowbound creations may establish their own spatial frameworks, including non-Euclidean geometries, independent internal dimensions, overlapping locations and relationships between space, distance, direction and adjacency that differ fundamentally from those of the surrounding reality.
+
+The Maker may define the physical and magical rules operating within these constructions, including the behaviour of movement, force, contact, orientation, structural continuity and the transmission of energy and effects. Such principles are genuine properties of the constructed environment, applying to anything interacting with it according to its established boundaries.
+
+These architectures need not remain separate from conventional reality. The Maker may construct over, through or alongside existing environments, imposing shadowbound geometry and functional principles upon the affected space. Multiple independently defined spatial frameworks may coexist, intersect and interact, allowing the Maker to construct layered environments whose internal relationships are impossible under ordinary geometry.
+
+Shadowbound creations may be reshaped, expanded, divided, connected or reassembled without dismantling their underlying architecture. They may incorporate compatible magical principles, independently operating mechanisms and persistent functions, allowing entire environments and complex constructions to operate without continuous direction from the Maker.
+
+A creation may be anchored to its own shadowbound framework rather than relying upon external physical structures or naturally occurring shadows. Properly established constructions can persist independently, drawing upon the foundations and resources provided during their creation.
+
+The scale, complexity and authority of a shadowbound work depend upon the Maker's understanding, invested power and Records. Creations established within another being's domain or under opposing Authority remain subject to genuine contests of power and control. The skill grants no independent Divine Realm or unlimited authority over existence beyond the architecture the Maker has actually established.
+
+*A world is merely a structure whose foundations have become too vast to see.*
+
+**Mechanics:** The constructed spatial and interaction rules are real local architecture; appropriately founded works do not require ambient shadows, Umbra's Realm or ongoing Phill input. Outside/competing Authority is contested at construction/overlay. This skill does not itself create a Divine Realm. Full application examples: [dedicated skill sheet](Architecture_of_the_Shadowbound_World.md).
 
 ### Workshop of the Unbound Maker
 

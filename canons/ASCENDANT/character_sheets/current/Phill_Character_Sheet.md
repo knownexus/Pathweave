@@ -275,3 +275,8 @@ Apply the current Character Bible and Relationship Map identity/relationship loc
 
 ## 23 November — ALT-SYNC-20261123-157
 - Won the Wyrmgod spar; fought Jake (early-B stats) and Valdemar (two bodies); the "full attention" rupture repaired; 100,000-body demo; told Minaga. Callbacks 298–304.
+
+
+## Currentization — 24 November (owner-approved skill evolution)
+
+[Shadowed Assembly] (Legendary) has evolved into **[Architecture of the Shadowbound World] (Sacred)**, an A-grade Profession skill. Phill may construct true shadowbound local geometry and functioning interaction rules, including persistent independent frameworks and overlays against contestable external Authority. Full text: `02_Phill_Stat_Sheet.md` §1.5 and `skill_sheets/Architecture_of_the_Shadowbound_World.md`. Historical 27 October Legendary entries remain true for that earlier date. No scene movement or other character-knowledge claims implied.
