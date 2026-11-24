@@ -206,3 +206,10 @@ Preserved verbatim in `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20
 
 ## ALT-SYNC-20261123-157 — Export "GitHub authentication fix" (23 Nov)
 **Status:** PARTIAL (all safe known facts merged; older items remain). `GAP-ASC-20261123-001` **resolved** by `TX-ASC-20261123-002`. New checkpoint `ALT-CP-20261123-069`; next sequence `070`.
+
+
+## ALT-CANON-20261124-SHADOWBOUND-ARCHITECTURE — A-grade Sacred evolution
+**Status:** MERGED (owner's explicit OOC approval: “Yes, add that and also output the full thing as a file”; no roleplay advancement).
+**Change:** Legendary [Shadowed Assembly] evolves into **Sacred [Architecture of the Shadowbound World]**, A-grade Profession, superseding the older skill name as a current ability. The full text permits shadow-built local spatial frameworks, non-Euclidean and overlapping geometry, authored interaction laws, overlays onto existing environments, persistence independent of light/Shadow Realm/continuous control, and high-grade authority contests at establishment. Neither a Divine Realm nor an automatically completed pocket world is inferred. Prior Ancient→Legendary Shadownet history is preserved.
+**Targets:** `02_Phill_Stat_Sheet.md` §1.5 (authority), `07b_Mechanics_Reference.md`, `skill_sheets/Phill_Skills_Reference.md`, `skill_sheets/Phill_Current_Mechanics.md`, `character_sheets/current/Phill_Character_Sheet.md`, `skill_sheets/Architecture_of_the_Shadowbound_World.md` (complete description and examples), `00_CURRENT_STATE.md` (mechanic update only), this ledger.
+**Scene:** checkpoint `ALT-CP-20261123-069` and its exact endpoint remain unchanged; no transcript capture or new in-character System notification claimed.

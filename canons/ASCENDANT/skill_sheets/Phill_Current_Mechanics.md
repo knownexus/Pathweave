@@ -65,7 +65,7 @@ Do not infer mechanics from descriptive prose when File 02 has an explicit value
 - **Memory seal:** currently released (reversible, temporary); see `07b_Mechanics_Reference.md`.
 - **Shadow skin:** living-shadow covering from Realm resonance; can sit under or over his armour; resonant voice. Observed behaviour only, no System skill name.
 - **Thread relay to Umbra:** 1,000 of his threads (1,024 at the time) can be lent to a consenting partner as a compartmentalised relay; capability does not imply permission.
-- **[Shadowed Assembly]** is LEGENDARY (upgraded from ANCIENT on building the Shadownet translator; 27 Oct).
+- **[Shadowed Assembly]** was LEGENDARY on 27 Oct (upgraded from ANCIENT after the Shadownet translator). **Superseded as a current status on 24 Nov** by Sacred [Architecture of the Shadowbound World], an A-grade Profession evolution; see authoritative File 02 §1.5.
 
 ## 27 Oct additions
 - **Cognition:** 2,048 comfortable threads, each roughly twice as fast (supersedes the 1,024 anchor above; 1,024 was a prior comfortable configuration).
@@ -110,3 +110,8 @@ Do not infer mechanics from descriptive prose when File 02 has an explicit value
 ## Update — 23 Nov 2026 (Wyrmgod spar evolutions)
 - Four skills evolved on page (owner-synced 23 Nov): Transcendent **[The Hunt Answers All Opposition]** replaces [The Hunt Takes What Is Returned]; Sacred **[The Unbroken War of a Thousand Fangs]**, **[Fangs of the Ruined Foundation]** and **[Arrows of the Unmaking Horizon]** replace [Twin Fangs of the Relentless Hunt], [Fangs of Desolation] and [Arrow of Desolation]. No new levels or stats; the Transcendence count stays **10**. Effects: `skill_sheets/Phill_Skills_Reference.md`, `02` §1.3/§1.4.
 - The Wyrmgod spar is a consensual A-grade-output training fight in the expanded training hall; Phill fought as **The Unending Procession** (about 400 m long). Exact earlier dialogue is a transcript gap.
+
+
+## 24 Nov owner-approved Sacred evolution
+
+[Architecture of the Shadowbound World] (Sacred, A-grade Profession) is Phill's current evolution of Legendary [Shadowed Assembly]. It constructs persistent, locally authoritative shadowbound spatial architectures and interaction rules, including non-Euclidean/overlaid geometries, subject to construction resources and genuine opposing Authority. See File 02 §1.5 and `Architecture_of_the_Shadowbound_World.md`. No story scene advanced.

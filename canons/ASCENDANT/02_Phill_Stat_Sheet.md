@@ -115,6 +115,8 @@ Percentage stack: base ×3.35 (10 + 30 + 10 + 5 + 30 + **150** percent, the last
 
 - **Current Wyrmgod-spar evolutions (22 Nov):** Transcendent [The Hunt Answers All Opposition] supersedes [The Hunt Takes What Is Returned]; Sacred [The Unbroken War of a Thousand Fangs], [Fangs of the Ruined Foundation], and [Arrows of the Unmaking Horizon] supersede their three Ancient precursors. No new levels, attribute adjustment, skill-slot count or eleventh Transcendence. Precise effects below; old names remain only historical.
 
+- **Owner-approved skill evolution (24 Nov):** Profession [Shadowed Assembly] (Legendary) → **[Architecture of the Shadowbound World] (Sacred)**. Constructs real, persistent shadowbound spatial frameworks and their local interaction rules, including non-Euclidean overlays. See §1.5 and the dedicated skill reference.
+
 - **A-grade (21 Nov, callbacks 284–286):** Class [Assassin of the Unseen Conclusion] with Divine [The End That Consumes Its Roads]; new Class skills [The Silence Before the Knife] (Sacred), [Avatars of the Unbroken Self] (Divine), [The Killing Ground Without Horizon] (Divine), [The Arsenal That Has Not Chosen] (Sacred); Profession [Maker of Independent Foundations] with Divine [The First Stone of a Sovereign Work], [The Heir Without a Chain], [A Principle Given Form], [The Shape of the Untouchable]; Race [Eidolon (A)] with Unique [Existence of Self-Written Truth] and [Potential Without Precedent]. The B-grade lists below are the older skills; they remain unless a new skill evolved them.
 
 - **Class (B-grade)**: 22 skills; Divine [The Hunt Has No Prescribed Form], [The Hunt Proves Its Own Reach]; Transcendent [Convergence of the Relentless Hunt], [Stride Through Cause and Connection], [Instincts of the Unwritten Hunt], [Wounds the Soul Remembers]; Mythical [The Hunt Does Not End], [Desolate Horizon], [Reinforcement of the Living Hunt], [Archery of the Unwritten Hunt], [Unseen Hunter Beyond Notice], [Desolation of the Supporting Link], [Dominion of the Horizonless Hunt]. B-grade audit (1 Nov): [Arrow of Desolation], [Fangs of Desolation], [Relentless Hunt] Legendary→Ancient. Full table §1.4.
@@ -464,7 +466,31 @@ B-grade evolution chosen 1 Nov: [Crafter of Unbound Worth] (720 per level: +150 
 | [The Form That Carries No Shape] | DIVINE | **Selection 4 of 4, 21 Nov** (offer text; result notification not on page). Abstract functional designs realised through different compatible implementations. |  
 | [The First Stone of a Sovereign Work] | DIVINE | **A-grade Profession skill (21 Nov).** Foundation for a persistent, independently operating Crafted Domain; no Divine Realm. |  
 | [Interface Without Assimilation] | DIVINE | Final C-grade Profession pick (1 Nov). Builds interfaces between fundamentally distinct systems (incompatible magic, souls and artificial systems, Record frameworks, permission models) without making either adopt the other's rules; cannot grant permission, affinity or knowledge that does not exist. |  
-| [Shadowed Assembly] | LEGENDARY | Shadow-oriented subtle/precise assembly and crafting. **Upgraded from ANCIENT** on building the Shadownet translator (a shadow device carrying intent as resonance and tuned to Umbra's Shadow Realm so it needs no operator), 27 Oct; owner-confirmed in play, exact System notification text not shown, no new effect beyond the evolved concept established. (`TX-ASC-20261025-003`) |
+| [Architecture of the Shadowbound World] | SACRED | **Owner-approved A-grade evolution, 24 Nov** from Legendary [Shadowed Assembly] (Ancient→Legendary on Shadownet, 27 Oct). Uses shadow as a complete crafting medium for local space, geometry, boundaries, independent internal dimensions and authored physical/magical interaction rules; may overlay constructed frameworks on existing environments. Properly founded works persist without darkness, Umbra's Realm or Phill's constant control; opposing Records/Authority contest initial establishment. Detailed description below. |
+
+#### [Architecture of the Shadowbound World] — Sacred (A-grade Profession)
+
+**Evolution:** [Shadowed Assembly] (Legendary) → [Architecture of the Shadowbound World] (Sacred), owner-approved 24 Nov. The earlier Shadowed Assembly name is historical only.
+
+*Where others shape shadows within the world, the Maker has learned to shape the world through shadows. Space, substance, structure and the laws that bind them are no longer separate foundations, but parts of a single architecture. A shadow need not obey the world in which it is cast, for the Maker may grant it a world of its own.*
+
+Allows the Maker to use shadow as a complete medium of construction, assembling not only physical and magical structures, but the space, geometry, boundaries and functional principles governing their existence.
+
+Shadowbound creations may establish their own spatial frameworks, including non-Euclidean geometries, independent internal dimensions, overlapping locations and relationships between space, distance, direction and adjacency that differ fundamentally from those of the surrounding reality.
+
+The Maker may define the physical and magical rules operating within these constructions, including the behaviour of movement, force, contact, orientation, structural continuity and the transmission of energy and effects. Such principles are genuine properties of the constructed environment, applying to anything interacting with it according to its established boundaries.
+
+These architectures need not remain separate from conventional reality. The Maker may construct over, through or alongside existing environments, imposing shadowbound geometry and functional principles upon the affected space. Multiple independently defined spatial frameworks may coexist, intersect and interact, allowing the Maker to construct layered environments whose internal relationships are impossible under ordinary geometry.
+
+Shadowbound creations may be reshaped, expanded, divided, connected or reassembled without dismantling their underlying architecture. They may incorporate compatible magical principles, independently operating mechanisms and persistent functions, allowing entire environments and complex constructions to operate without continuous direction from the Maker.
+
+A creation may be anchored to its own shadowbound framework rather than relying upon external physical structures or naturally occurring shadows. Properly established constructions can persist independently, drawing upon the foundations and resources provided during their creation.
+
+The scale, complexity and authority of a shadowbound work depend upon the Maker's understanding, invested power and Records. Creations established within another being's domain or under opposing Authority remain subject to genuine contests of power and control. The skill grants no independent Divine Realm or unlimited authority over existence beyond the architecture the Maker has actually established.
+
+*A world is merely a structure whose foundations have become too vast to see.*
+
+**Application notes:** Shadowbound geometry and rule-frameworks are real crafted works; independent persistence does not require ambient darkness, an active Umbra Realm connection or continuous control. See `skill_sheets/Architecture_of_the_Shadowbound_World.md` for illustrative applications and boundaries. This owner-approved mechanics amendment does not itself establish an in-scene System notification or completed application.
 
 ### 1.5b Race skills — Eidolon (A); Human (B) skills carried over
 
