@@ -373,3 +373,6 @@ Like Section 2, this is **not a question Phill can answer**. It is a documented 
 - How does shared awareness work between bodies in different time rates (300:1 hall and library vs normal time)?
 - Is Phill truly "nearly unkillable" while any body survives, and what does losing a body cost?
 - How many threads do the builders actually hold?
+
+## Answered — bodies across time rates (owner, 24 Nov)
+- Bodies in different time rates exchange **buffered digests**, not live awareness (`07a` §27).

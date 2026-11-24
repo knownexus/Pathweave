@@ -734,3 +734,6 @@ The **current** names are [The Hunt Answers All Opposition] (Transcendent), [The
 - **Umbra does not use the 🦊 icon; Tonken is effectively the Pantheon of Life's second-in-command** (`-030` 0002).
 - **Re-ground character voices and appearances from the repo** rather than summaries (owner, `-030` 0007).
 - **Thread counts for the builders are inconsistent on page** (a 200,000-thread split into 100 bodies, later "1,000 threads each"); treat the total as at most 200,000.
+
+## Rules — multiple bodies (owner, 24 Nov)
+- Labels are `Phill – <person or place>`; time-rate rule is a **buffered digest**; roster, thread accounting, focus, knowledge and checkpoint rules in `07a` §27; commands in `control/00c` §7b.

@@ -119,3 +119,6 @@ Do not infer mechanics from descriptive prose when File 02 has an explicit value
 ## Update — 24 Nov 2026
 - **Bodies share awareness** (owner, 23–24 Nov): one Phill, one consciousness; threads are local processing; see `02` §1.7. Play convention for labelled bodies: `07a` §27.
 - **Eidolic Arcana — The Living Palimpsest:** Palimpsest Arcana rebuilt as a non-System discipline (`02` §1.20).
+
+## Update — multiple bodies (24 Nov 2026)
+- Labels `Phill – <person or place>`; Body roster in `00_CURRENT_STATE.md`; buffered digests across time rates; focus and commands (`[[bodies]]`, `((focus Phill – X))`). Rules: `07a` §27, `control/00c` §7b.

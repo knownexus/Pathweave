@@ -560,3 +560,5 @@ These are inherent abilities or techniques, not skills; they are listed so nobod
 ### Eidolic Arcana — The Living Palimpsest (non-System discipline, 23 Nov)
 - **Does:** keeps understood magical principles as living structures expressed through Phill's own Eidolic mana and body (rebuilt from Palimpsest Arcana). Principle abstraction, live restructuring, parallel refinement by allocated threads.
 - **Limits:** understanding required; cannot copy affinities, Records, Bloodlines, System skills, divine authority or Time authority; no stat change. See `02` §1.20.
+
+- **Time rates (owner, 24 Nov):** bodies in different time rates exchange buffered digests rather than live awareness; labels `Phill – <person or place>`; full rules `07a` §27.

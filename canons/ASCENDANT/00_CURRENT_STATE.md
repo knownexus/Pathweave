@@ -14,14 +14,23 @@
 
 **Present:** Phill and Art.
 
-**Phill's other bodies (one Phill, shared awareness; see `07a` §27 for labels):**
-- **With Aeon** in Aeon's study (time-magic lessons; about 100,000 threads after the builders split off).
-- **A training body** (100,000 threads, early-B restricted) in the training hall at **300:1** with **Jake and Artemis** for about two subjective years (roughly two and a half days outside).
-- **The builders:** about 100 bodies (from a 200,000-thread split) in the library at **300:1** and inside the new family domain; about ten subjective days of work so far.
-- **With Umbra and Novi** in the new domain, planning the house and gardens.
-- **With Tonken, Dina and three Pantheon of Life Wardens** on a cliff over the domain, planning plants and animals (Dina is finishing her paperwork first).
-- **With Villy and Minaga** in Villy's Divine Realm, where Minaga is studying the shadow-built space.
-- **Mira:** the next scene ("meanwhile with Phill and Mira"); not yet played.
+**Body roster** (one Phill; labels and rules `07a` §27; thread cap 491,520, at least 4 per body):
+
+| Label | Threads | Bodies | Where | Time rate | With | Doing | Mode | Last message |
+|---|---:|---:|---|---|---|---|---|---|
+| Phill – Art | 2,048 | 1 | a dress shop | 1:1 | Art | shopping; suggests visiting Mira | focus | `TX-ASC-20261124-030` 0019 |
+| Phill – Umbra | 2,048 | 1 | the family domain | 1:1 | Umbra, Novi | house and gardens | automated | `TX-ASC-20261124-030` 0007 |
+| Phill – Mira | 2,048 | 1 | home with Mira | 1:1 | Mira | next scene | paused | `TX-ASC-20261124-012` 0005 |
+| Phill – Eve | 2,048 | 1 | reading with Eve | 1:1 | Eve | reading | paused | `TX-ASC-20261124-012` 0006 |
+| Phill – Villy | 2,048 | 1 | Villy's Divine Realm | 1:1 | Villy, Minaga | Minaga's labyrinth work | automated | `TX-ASC-20261124-026` 0011 |
+| Phill – Aeon | 100,000 | 1 | Aeon's study | 1:1 | Aeon | time-magic lessons | automated | `TX-ASC-20261124-026` 0019 |
+| Phill – training hall | 100,000 | 1 | training hall | 300:1 | Jake, Artemis | two subjective years of training | automated | `TX-ASC-20261124-026` 0012 |
+| Phill – builders | 200,000 | 100 | library and the domain | 300:1 | — | building the domain | automated | `TX-ASC-20261124-028` 0035 |
+| Phill – Pantheon of Life | unstated | 1 | cliff over the domain | 1:1 | Tonken, three Wardens; Dina to join | ecology | automated | `TX-ASC-20261124-030` 0006 |
+
+**Thread total:** 410,240 stated; up to 81,280 unaccounted (includes the Pantheon of Life body, split from the builders). Mira's, Eve's and Villy's bodies carry their 23 Nov allocation of 2,048; the builders' per-body figure is inconsistent on page (200,000 split into 100, later "1,000 each").
+
+**Digests:** the training hall and the builders run at 300:1, so the other bodies receive digests from them, not live awareness (`07a` §27).
 
 **Just happened (callbacks 309–313):**
 - Replays of the Wyrmgod and Valdemar fights for Minaga; a controlled **non-Euclidean spar with Minaga** (`FIGHT-ASC-0221`); shadows used to build **space itself** (`EXP-ASC-0240`, now [Architecture of the Shadowbound World]); Minaga thrown to lend him the skill (`EXP-ASC-0241`).

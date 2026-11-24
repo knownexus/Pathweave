@@ -158,6 +158,8 @@ Preserved verbatim in `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20
 
 ## ALT-CP-20261124-071 — A dress shop with Art; Phill's bodies spread across seven places
 **Status:** MERGED by `ALT-SYNC-20261124-159`. Endpoint: `TX-ASC-20261124-030` msg 0019 (Phill's unanswered turn). **The only resume point.**
+**Bodies at this checkpoint (focus first):** Phill – Art `-030` 0019 (focus); Phill – Umbra `-030` 0007; Phill – Pantheon of Life `-030` 0006; Phill – builders `-028` 0035; Phill – training hall `-026` 0012; Phill – Aeon `-026` 0019; Phill – Villy `-026` 0011; Phill – Mira `TX-ASC-20261124-012` 0005; Phill – Eve `TX-ASC-20261124-012` 0006.
+**Merges and losses:** `-026` 0011 the body with Jake and Villy merged back into Phill – Aeon (to 300,000 threads); `-026` 0019 200,000 threads split from Phill – Aeon into the builders; `-030` 0003 the bodies with the Wardens and with Tonken merged into Phill – Pantheon of Life; the body with Artemis became Phill – Villy (`-026` 0011). No bodies lost.
 
 ## ALT-SYNC-20261124-159 — Export "Startup blocked unresolved Derek" (24 Nov)
 **Status:** PARTIAL. Next sequence `072`.

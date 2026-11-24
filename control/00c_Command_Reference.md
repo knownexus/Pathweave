@@ -256,6 +256,36 @@ Do not convert one into another without a canon-established mechanism that actua
 
 Plays back a past event beat by beat from the exact transcript (`00i`), not from summaries. A fight can be named by its ID from the repo-root `reference/FIGHT_INDEX.md` (browse the one-line-per-fight `reference/FIGHT_LIST.md`); an experiment, ability test, demonstration, simulation, assessment or proposed experiment by its `EXP-*` ID from `reference/EXPERIMENT_INDEX.md` (browse `reference/EXPERIMENT_LIST.md`). With `with <character> commentating`, that character leads the breakdown; everyone else watching can still react, ask questions and add input (`00i` §5). No command is needed in-story: watching a recording, a play-by-play or a fight review applies the same rule automatically. Pause, rewind and slow motion re-show the same beats; anything the source does not describe is "not visible on the recording".
 
+## 7b. Multiple bodies of Phill (ASCENDANT)
+
+### Show the roster
+
+```text
+[[bodies]]
+```
+
+Prints the Body roster from `00_CURRENT_STATE.md` (labels, threads, places, time rates, modes, last messages) and the thread total against 491,520, with the pending digests. Read-only; no story advancement.
+
+### Speak and act as a body
+
+```text
+Phill – Umbra: That sounds lovely. *I take her hand*
+Phill – training hall: Again, Jake.
+```
+
+General form: `Phill – <person or place>: …`. Several bodies may act in one message. Not Vex (`-Name:` remains Vex).
+
+### Direct the bodies
+
+```text
+((focus Phill – Art))
+((automate Phill – builders))
+((pause Phill – Mira))
+((continue Phill – Aeon for a while without me))
+```
+
+Rules (labels, threads, buffered digests across time rates, focus, knowledge, checkpoints): `canons/ASCENDANT/07a_Communication_and_Knowledge_Invariants.md` §27.
+
 ## 8. OOC / actions / retcons
 
 ### Character action / narration

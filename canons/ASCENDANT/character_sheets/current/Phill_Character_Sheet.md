@@ -286,3 +286,6 @@ Apply the current Character Bible and Relationship Map identity/relationship loc
 
 ## 24 November (later) — ALT-SYNC-20261124-159
 - Bodies across seven places (training, building, family, Wardens, Villy, Aeon, Art); the family domain under construction; told Jake he is nearly unkillable. Callbacks 309–313.
+
+## Multiple bodies — rules (24 Nov 2026)
+- One Phill, many bodies labelled `Phill – <person or place>`; live shared awareness within one time rate, buffered digests across rates; roster in the saved scene. `07a` §27.
