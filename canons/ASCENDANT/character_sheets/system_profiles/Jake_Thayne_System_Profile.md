@@ -9,9 +9,9 @@
 ## Levels
 | Field | Value |
 |---|---|
-| Race | Human (C) — Level 349 [C] |
-| Class | Arcane Hunter of Horizon's Edge — Level 349 [C] |
-| Profession | Heretic-Chosen Alchemist of the Malefic Viper — Level 349 [C] |
+| Race | **Human (B) — Level 350** [S, 24 Nov; Perfect Evolution (B) +1,980 all] (was Human (C) 349 [C]) |
+| Class | **Arcane Hunter of the Boundless Horizon — B-grade — Level 350** [S, 24 Nov] (was Arcane Hunter of Horizon's Edge 349 [C]) |
+| Profession | **Primeval Alchemist of Malefic Origins — B-grade — Level 350** [S, 24 Nov] (was Heretic-Chosen Alchemist of the Malefic Viper 349 [C]) |
 | Blessing | True Blessing of the Malefic Viper (True) [C] |
 | Bloodline | Bloodline of the Primal Hunter [C] |
 | Transcendent skills | None [S] |
@@ -112,3 +112,9 @@ Endless Tongues of the Myriad Races (Unique); Legacy of Man (Unique); Wisdom of 
 
 Full tables, the Odyssey Suit's equivalent and the assumptions: `../../reference/Phill_Crafting_Projects.md` → "Aegis and Odyssey Suit — power and battery".
 - Canon gear set [C] (wiki "current equipment", which may postdate level 349; the Voidfiber pieces need level 350, so at 349 he wore earlier armour): Mask of the Golden Forest King (Unique); Umbral Cloak (Legendary); Wrappings of Immutability Magic (Legendary; +500 Wis, +300 Will, +300 Int); Gloves of the Malefic One's Grace (Legendary; +500 Tough, Vit, Str, Agi, End); Boots of the Wandering Sage (Mythical); Heart of the Alchemist (Legendary necklace); Quiver of Perenniality (Legendary). Treat these as available unless the story contradicts them.
+
+## B-grade evolution — 24 Nov 2026 [S] (`TX-ASC-20261124-024` 0024)
+- **Race:** Human (B) 350; [Perfect Evolution (B)] +1,980 all; racial skill [Primal Hunter's Spirit of Man] (Unique).
+- **Class:** [Arcane Hunter of the Boundless Horizon] 350; per level Per +200, Agi +150, Str +125, End +100, Int +75, Wis +75, Will +30, Free Points +125 (880). Skills: [Sight of the Boundless Horizon] (Mythical), [Big Game Arcane Hunter of the Boundless Horizon] (Legendary), Pathweave [Instinct Beyond the Known Horizon] (Mythical).
+- **Profession:** [Primeval Alchemist of Malefic Origins] 350; per level Wis +175, Will +150, Per +100, Vit +100, Tough +60, Free Points +125 (710). Skills: [Lesser Primeval Energy Manipulation], Pathweave [Alchemy of the Heretical Principle] (Mythical).
+- Bloodline of the Primal Hunter; True Blessing of the Malefic Viper; Transcendences 0. Attribute totals and pools above are the old level-349 values and are **not recomputed**.

@@ -105,3 +105,6 @@ Warm and affectionate but not soft-headed; practical about painful decisions, at
 
 ## 23 November — ALT-SYNC-20261123-157
 - Hurt by the 'full attention' scene; reconciled; cuddle-ball Art.
+
+## 24 November (later) — ALT-SYNC-20261124-159
+- Dress-shopping date with Phill (green and pastel-blue dresses); heading to Mira.

@@ -726,3 +726,11 @@ The **current** names are [The Hunt Answers All Opposition] (Transcendent), [The
 - **[The Sovereign Crucible]** was generated as the Bloodline in `TX-ASC-20261124-003` 0004 and replaced by the owner (too vague; overlaps [The Forged Origin] and [Existence of Self-Written Truth]); it is not a real award (`TX-ASC-20261123-004` 0005–0011).
 - **Overlap:** `TX-ASC-20261124-001`..`-020` is a fuller copy of `TX-ASC-20261123-002`..`-021`; use it for locators.
 - **Narration errors corrected on page:** spectators had too much knowledge of his mechanics; body reshaping isn't free damage recovery; skills coordinate existing resources, they do not create extra (`-007` 0004). The Jake duel was artificially balanced; the real gap is wide (`-006` 0004).
+
+## Corrections and rulings — ALT-SYNC-20261124-159 (sources `TX-ASC-20261124-021`–`-030`, callbacks 309–313)
+- **Jake calls Valdemar by his full name; Minaga knows nothing about Villy's family** (owner, `TX-ASC-20261124-021` 0005).
+- **Replays** include Phill's recorded actions even where replies are missing (`-021` 0006).
+- **Jake was not stalling at peak C-grade**; he has evolved (owner, `-024` 0019).
+- **Umbra does not use the 🦊 icon; Tonken is effectively the Pantheon of Life's second-in-command** (`-030` 0002).
+- **Re-ground character voices and appearances from the repo** rather than summaries (owner, `-030` 0007).
+- **Thread counts for the builders are inconsistent on page** (a 200,000-thread split into 100 bodies, later "1,000 threads each"); treat the total as at most 200,000.

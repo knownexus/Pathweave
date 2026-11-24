@@ -283,3 +283,6 @@ Apply the current Character Bible and Relationship Map identity/relationship loc
 
 ## Shared awareness and Eidolic Arcana — 24 Nov 2026
 - The bodies of [The Thousandfold Soul] share one awareness (owner correction); labelled-body play convention in `07a` §27. Palimpsest Arcana is now Eidolic Arcana (`02` §1.20).
+
+## 24 November (later) — ALT-SYNC-20261124-159
+- Bodies across seven places (training, building, family, Wardens, Villy, Aeon, Art); the family domain under construction; told Jake he is nearly unkillable. Callbacks 309–313.

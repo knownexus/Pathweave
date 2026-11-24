@@ -2009,3 +2009,10 @@ Continuing from CP039 (sources: `TX-ASC-20261108-001`–`-006` (owner export, 55
 3. **Time magic and the disguised bodies.**
 4. **Villy's realm:** 100,000 Phills; Minaga told.
 5. **Endpoint (`ALT-CP-20261123-069`):** the fountain in Villy's realm.
+
+## 24 November (later) — ALT-SYNC-20261124-159 / ALT-CP-20261124-071 (sources `TX-ASC-20261124-021`–`-030`, callbacks 309–313)
+1. Replays for Minaga; postures; the non-Euclidean spar; shadow-built space.
+2. Jake's B-grade evolution; testing; dilated training with Artemis.
+3. The family domain designed and begun (about ten subjective days of work).
+4. The Wardens and Tonken; dress shopping with Art.
+5. **Endpoint (`ALT-CP-20261124-071`):** Phill's unanswered turn with Art.

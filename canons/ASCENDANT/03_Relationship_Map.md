@@ -1237,3 +1237,10 @@ Dina has not yet appeared on page; this section records canon relationships and 
 - **Phill ↔ Mira, Art, Artemis, Eve, Umbra:** a rupture over "full attention" repaired the same day; separate dates with each (Artemis's being arranged); Phill's wish for a shared life where nobody feels like the unchosen one.
 - **Phill ↔ Aeon:** confidant; teaches him Time magic.
 - **Phill ↔ Minaga:** told of the Eidolon and the Bloodline name; a prank first.
+
+## Currentization — ALT-SYNC-20261124-159 (sources `TX-ASC-20261124-021`–`-030`, callbacks 309–313)
+- **Phill ↔ Umbra and Novi:** designing a family world together; future children discussed.
+- **Phill ↔ Jake:** trains him for two subjective years after his B-grade evolution; Artemis joins.
+- **Phill ↔ Minaga:** sparring partner and collaborator on shadow-built space.
+- **Phill ↔ the Pantheon of Life:** the Chief Warden and three Wardens advise on the domain's ecology; Phill offers to pay them.
+- **Phill ↔ Art:** a shopping date (two dresses); heading to Mira.

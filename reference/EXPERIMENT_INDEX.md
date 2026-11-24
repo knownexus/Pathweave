@@ -2250,3 +2250,30 @@ Location: Villy's Divine Realm (a city, fountain)
 Question: How many bodies can Phill field at the minimum viable thread count?
 Result: 400,000 threads go to 100,000 bodies of 4 threads each, appearing as townsfolk who slowly turn into Phill; Villy's realm holds them. Minaga is led to the reveal. Cognition is finite: he cannot make a body with no threads.
 Tags: #thousandfold-soul #bodies #threads #villy #minaga #phill
+
+## EXP-ASC-0240 — Assembling the relationships between locations with shadows
+Start: TX-ASC-20261124-023 canons/ASCENDANT/transcripts/sessions/2026-11-24/TX-ASC-20261124-023/shard-001_messages-0001-0027.md msg 0022 — "I begin assembling space using shadows"
+End:   TX-ASC-20261124-023 canons/ASCENDANT/transcripts/sessions/2026-11-24/TX-ASC-20261124-023/shard-001_messages-0001-0027.md msg 0024 — "It's permanent until I remove it or Villy does"
+Kind: craft · Status: completed; became [Architecture of the Shadowbound World] (owner canon) · Who: Phill · Watching: Minaga, Villy, Jake
+Location: an arena in Villy's Divine Realm
+Question: Can [Shadowed Assembly] build spatial relationships instead of objects?
+Result: Shadows assemble distance, adjacency and orientation into a battlefield of geometry, as though overlaying Umbra's Shadow Realm on Villy's domain; it persists until Phill or Villy removes it. Minaga wants it as a labyrinth tool.
+Tags: #shadows #space #non-euclidean #craft #minaga #phill
+
+## EXP-ASC-0241 — Throwing Minaga to lend him a crafting skill
+Start: TX-ASC-20261124-024 canons/ASCENDANT/transcripts/sessions/2026-11-24/TX-ASC-20261124-024/shard-001_messages-0001-0024.md msg 0009 — "if I throw you, you become one of my active attacks"
+End:   TX-ASC-20261124-024 canons/ASCENDANT/transcripts/sessions/2026-11-24/TX-ASC-20261124-024/shard-001_messages-0001-0024.md msg 0013 — "Until you hit someone I guess"
+Kind: test · Status: completed · Who: Phill, Minaga (consenting) · Watching: Villy, Jake
+Location: Villy's Divine Realm
+Question: Can a thrown person become a valid medium for Phill's skills?
+Result: Phill lightly throws Minaga so he counts as a projectile, then through an interface lets him use the new shadow-space skill; Minaga remains a projectile until he collides with a target.
+Tags: #minaga #projectile #interface #shadows #phill
+
+## EXP-ASC-0242 — The Hearth Between Worlds: 100 Phills building a 40 km domain at 300:1
+Start: TX-ASC-20261124-026 canons/ASCENDANT/transcripts/sessions/2026-11-24/TX-ASC-20261124-026/shard-001_messages-0001-0028.md msg 0019 — "splits into 100 Phill's inside the 300:1 ratio"
+End:   TX-ASC-20261124-028 canons/ASCENDANT/transcripts/sessions/2026-11-24/TX-ASC-20261124-028/shard-001_messages-0001-0041.md msg 0028 — "100 A-grade crafters with divine skills working around the clock for 10 days"
+Kind: craft (ongoing) · Status: foundations built; ecology pending · Who: Phill (100 bodies) · Watching: Umbra, Novi; Tonken and Pantheon Wardens consulted
+Location: Phill's library (300:1) and the new domain
+Question: How fast can Phill build an independent world for his family with many bodies in dilation?
+Result: A 200,000-thread body splits into 100 Phills; in about 10 subjective days they design and build the foundations of a 40 km domain (mountains, the Silvermere, Hearth Valley, coastline, the Wayhouse, a manor and Novi's grounds). Design disputes are settled in-house (teak vs oak). Wardens and Tonken advise on fauna and flora.
+Tags: #hearth #domain #thousandfold-soul #dilation #umbra #novi #phill

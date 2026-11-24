@@ -9,10 +9,10 @@
 ## Ledger Metadata
 - Branch ID: `ASCENDANT` (legacy ID: `ALT`)
 - Parent fork: ROOT (legacy `MAIN`) at `CP-20261002-004 / SYNC-20261002-003`
-- Last checkpoint ID: `ALT-CP-20261124-070`
+- Last checkpoint ID: `ALT-CP-20261124-071`
 - Last successful **complete** safe-canon sync ID: `ALT-SYNC-20261022-033`
-- Latest sync attempt: `ALT-SYNC-20261124-158` (`PARTIAL — owner re-export TX-ASC-20261124-001..020 indexed; older provenance remains unresolved`)
-- Next checkpoint sequence: `071`
+- Latest sync attempt: `ALT-SYNC-20261124-159` (`PARTIAL — TX-ASC-20261124-021..030 indexed; older provenance remains unresolved`)
+- Next checkpoint sequence: `072`
 - Pending/PARTIAL ASCENDANT checkpoints: `0` story deltas still awaiting promotion; earlier partial provenance remains open. **Only resume point: `ALT-CP-20261123-068` in `00_CURRENT_STATE.md`.** The sandbox gap `GAP-NONCANON-20261115-001` is partly resolved by `TX-ASC-20261116-001`–`-002`; 23 replies remain missing (`GAP-ASC-20261116-001`).
 - Pending named coverage-repair items tracked here: `10`
 - Pending named coverage repairs: `ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVERAGE-REPAIR-20261007-002`, `ALT-COVERAGE-REPAIR-20261011-005`, `ALT-COVERAGE-REPAIR-20261018-010`, `ALT-COVERAGE-REPAIR-20261018-011`, `ALT-COVERAGE-REPAIR-20261018-012`, `ALT-COVERAGE-REPAIR-20261019-013`, `ALT-COVERAGE-REPAIR-20261019-014`, `ALT-COVERAGE-REPAIR-20261021-015`, `ALT-COVERAGE-REPAIR-20261022-016`.
@@ -143,7 +143,21 @@ Preserved verbatim in `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20
 - [rulings] [The Sovereign Crucible] generated then replaced; the 24 Nov packages are the fuller record.
 
 ## ALT-CP-20261124-070 — Villy's Divine Realm; the flail question
-**Status:** MERGED by `ALT-SYNC-20261124-158`. Endpoint: `TX-ASC-20261124-020` msg 0016. **The only resume point.**
+**Status:** MERGED by `ALT-SYNC-20261124-158`. Endpoint: `TX-ASC-20261124-020` msg 0016 (historical, not a resume point).
 
 ## ALT-SYNC-20261124-158 — Owner re-export "GitHub authentication fix" (24 Nov)
 **Status:** PARTIAL. Next sequence `071`.
+
+## ALT-INDEX-20261124-039 — Minaga, Jake's evolution, the family domain, the Wardens, Art
+**Status:** MERGED by `ALT-SYNC-20261124-159`.
+**Source:** `TX-ASC-20261124-021`..`-030` (227 msgs; callbacks 309–313). `FIGHT-ASC-0221`/`0222`, `EXP-ASC-0240`..`0242`.
+- [progression] Jake evolved to B-grade (`03`, Jake's sheet and system profile).
+- [craft] The family domain (40 km) under construction by ~100 bodies at 300:1.
+- [mechanics] Shadow-built space (now [Architecture of the Shadowbound World]); throwing a person to lend a skill.
+- [rulings] Jake calls Valdemar by full name; Minaga knows nothing of Villy's family; Tonken's standing; Umbra's icon.
+
+## ALT-CP-20261124-071 — A dress shop with Art; Phill's bodies spread across seven places
+**Status:** MERGED by `ALT-SYNC-20261124-159`. Endpoint: `TX-ASC-20261124-030` msg 0019 (Phill's unanswered turn). **The only resume point.**
+
+## ALT-SYNC-20261124-159 — Export "Startup blocked unresolved Derek" (24 Nov)
+**Status:** PARTIAL. Next sequence `072`.

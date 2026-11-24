@@ -244,3 +244,5 @@ Observed from play (`TX-ASC-20261123-012`..`-021`, `TX-ASC-20261124-*`); refine 
 - **Out-of-character directions (`(( ))`):** `((automate BodyN for now))` (play that body sensibly, with a summary unless something matters); `((We don't need to follow BodyN for a while))` (skip its scene; it carries on); `((continue BodyN [with X] for a while))` and `((continue with BodyN without me))` (advance that scene); `((meanwhile …))` for another place.
 - **Threads:** the player states the threads given to each body when splitting (for example 2,048 each; at least 4 to function); the total stays within the 491,520 cap and is tracked.
 - **Phill's own knowledge:** because awareness is shared (`02` §1.7), Phill knows what his bodies experience; the people he meets do not.
+
+- **Later label style (24 Nov):** the player also labels bodies by companion or role: `Phill with Umbra`, `Phill - pol` (Pantheon of Life), `Phill - tonken/wardens`, `Body-with-artemis`, `Training Phill`, or job names (`ForemanPhill`, `BushPhill`). Treat all of these as body labels, not new characters, and never put them in the saved scene's Present line.

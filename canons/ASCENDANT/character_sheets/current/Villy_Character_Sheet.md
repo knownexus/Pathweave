@@ -163,3 +163,6 @@ Phill discarded the first generated Villy arrival; the corrected replay controls
 
 ## 24 November — ALT-SYNC-20261124-158
 - Explains that Phill has no central body; treats Phill's fear of what he might do when hurt seriously; helps run the Minaga prank (do not tell him about the Bloodline).
+
+## 24 November (later) — ALT-SYNC-20261124-159
+- Commentated the Wyrmgod replay; hosts Minaga's shadow-built arena.

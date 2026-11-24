@@ -2013,3 +2013,11 @@ Sources: `TX-ASC-20261108-001`–`-006` (owner export, 551 msgs; callbacks 163�
 - **Phill:** one mind in many bodies, not a controller of copies; careful, in this stretch, to ask what a partner needs; delights in pranks (Minaga) and in being underestimated; restructured his magic around being an Eidolon.
 - **Aeon:** says plainly that testing a partner with a hidden condition would be wrong, and offers a joint project (a Personal Temporal Reference Frame).
 - **Villy:** treats Phill's fear of what he might do when hurt seriously; explains that Phill has no "central" body.
+
+## 24 November — Minaga, Jake's evolution and the family domain — ALT-SYNC-20261124-159 (sources `TX-ASC-20261124-021`–`-030`, callbacks 309–313)
+- **Phill:** happiest building a home; wants to be "around a lot more" for Novi; names things badly on purpose (a bow called "my bow", a rock called Dwayne); enjoys contributing real expertise to gods. Tells Jake privately he is nearly unkillable and asks him not to repeat it.
+- **Jake:** evolves to B-grade without losing himself: "still your Chosen, still a heretic"; asks for years of training; calls Valdemar by his full name.
+- **Minaga:** curious, consenting test subject; delighted by shadow-built space; knows nothing of Villy's family.
+- **Umbra:** wants a home that feels lived-in, not a court; equal household authority; open to four children; vetoes then allows googly eyes.
+- **Novi:** names the family tree Everroot; wants her own grounds, a mountain cabin and to help the Wardens.
+- **Tonken:** Yggdrasil's closest partner and effectively the Pantheon's second-in-command; the Wardens are awed.

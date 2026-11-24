@@ -161,3 +161,5 @@ Chunk references are `<number> <date>` (see the note in `00_CALLBACK_KNOWLEDGE_B
 | The Wyrmgod, Jake and Valdemar fights, the partners' conversations, Minaga told | `00`; `01`; `02`; `03`; `04`; `05`; `08`; `09`; `10`; the Phill, Umbra, Art, Mira, Eve, Aeon, Villy, Jake and Minaga sheets | `298`–`304` `20261123` | `TX-ASC-20261123-002`–`-021` | The partners' reactions were shown only to Phill's player view (OOC). |
 
 | Shared awareness of Phill's bodies; Eidolic Arcana; the labelled-body convention; the fuller fight record | `02` §1.7/§1.20; `07a` §27; `07b`; `08`; `09`; `01`; the skills reference and mirrors | `305`–`308` `20261124` | `TX-ASC-20261124-001`–`-020` | Mechanics are owner rulings; the replies are narration. |
+
+| Minaga's spar, Jake's B-grade, the family domain, the Wardens and Tonken, Art | `00`; `01`; `02`; `03`; `04`; `05`; `07a`; `08`; `09`; `10`; Jake's sheet and system profile; Umbra, Art, Artemis, Minaga, Villy, Phill sheets; crafting projects | `309`–`313` `20261124` | `TX-ASC-20261124-021`–`-030` | Several simultaneous scenes. |

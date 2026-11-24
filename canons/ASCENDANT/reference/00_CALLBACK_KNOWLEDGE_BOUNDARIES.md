@@ -207,3 +207,8 @@ Chunk references are `<number> <date>`: callback files `057`–`061` exist for b
 ## Addition — ALT-SYNC-20261124-158
 | The bodies share one awareness (`306`, `308`) | Phill; Villy and Jake (explained to them); Eve and Aeon know the thread model. **Minaga knows only that Phill is an Eidolon and the Bloodline's name** (the prank rules say not to tell him more). |
 | Eidolic Arcana; the Personal Temporal Reference Frame (`307`) | Phill and Aeon. |
+
+## Addition — ALT-SYNC-20261124-159
+| Phill "nearly unkillable" unless all bodies die — `311` | **Jake only** (asked not to tell). |
+| Jake's B-grade evolution — `310` | Villy, Minaga, Phill; Artemis (told); public once seen. |
+| The family domain and children plan — `311`, `312` | Phill, Umbra, Novi; the Wardens and Tonken know the domain, not the children talk. |
