@@ -46,7 +46,7 @@ At a3ea46e101ca227eb65785c2091242e9734486e5, ALT-CP-20261125-072 / ALT-SYNC-2026
 | Faction leadership | Valdemar supreme; Gudrun de facto leader; adopted Council model | Exact constitutional voting, divine offices, Valkyrie structure |
 | Geography | Capital in mountainous design, actual Hearth and Iron Quarters and Academy | Exact world, coordinates, dimensions, population, faction territory |
 | Personnel | Established and newly authored ordinary names in 08 | Unnamed guards' identity, unspecified grades, private biographies, formal appointments beyond described remit |
-| Academy | Observed admission and Bill's first class time | Full assigned timetable, elective confirmations, future attendance, qualifications, exams, fees |
+| Academy | Observed admission and Bill's first class time; owner-authorised calendar, master and student timetables in 12–17 | Absolute in-world date/quarter anchor, later timetable changes, elective acceptance where unconfirmed, future attendance, assessment outcomes, qualifications, fees |
 | Team Anxiety | Formed, housed, public interests and group activities | Later accomplishments, roles changing, actual future relationship decisions |
 | Halval | Valdemar admitted to joke sub-faction, student society proposed | Official registration, charter, budget, officers, activities |
 | Novi | Invitation agreed | Actual arrival, credentials, education, Path, affiliation |
@@ -55,6 +55,10 @@ At a3ea46e101ca227eb65785c2091242e9734486e5, ALT-CP-20261125-072 / ALT-SYNC-2026
 | Vanguard | 200-set offer, independent assessment condition, loan-to-gift proposal | Finished demo, individual approvals, allocation, distribution, results and completed reports |
 | Breakfast | 07:30 agreed | Attendance and outcome |
 | Engagement | Announced tomorrow according to private plan | Actual announcement, public knowledge |
+
+## Timetable usage
+
+The six new schedule files (12–17) are authorised original setting material. Day 1 of Team Anxiety's first cycle means the morning following the saved welcoming reception; it is not an inferred Earth weekday or calendar date. Use 13 for class time, instructor and room; 14 for individual placements; 16 for instructor availability; 17 for optional clubs. The existing 07:30 breakfast and 08:30 Martial Foundations class remain fixed. The new placements are real scheduling defaults, not past attendance or acceptance of a new Path. Do not assume a student attends optional events or free-block activities. Update affected views if a schedule changes.
 
 ## New-design usage and future maintenance
 

@@ -2,7 +2,7 @@
 
 # Academy and student life
 
-The **Hall of Learning and Trials** is the adopted working title for Valhal's Academy, a broad educational institution rather than a single military course. Course catalogue: 05. Staff: 08. Visitor processes: 10.
+The **Hall of Learning and Trials** is the adopted working title for Valhal's Academy, a broad educational institution rather than a single military course. Course catalogue: 05. Staff: 08. Visitor processes: 10. Operational academic calendar and actual recurring timetables: [12](12_Academy_Calendar_and_Progression.md)–[17](17_Student_Clubs_and_Events_Timetable.md).
 
 ## Educational philosophy and stages (ADOPTED / NEW DESIGN)
 
@@ -44,7 +44,7 @@ Courtyard residences provide a small private room per resident, doors that can b
 
 There are communal dining tables for residents who do not cook. Kitchens are equipped for ordinary preparation, with shared large-item storage by household agreement. People with different food requirements can discuss them with kitchen staff. Student clubs can reserve tables and rooms without a formal faction endorsement.
 
-### A representative teaching day (NEW DESIGN, not Bill's assigned full timetable)
+### Standard teaching day (NEW DESIGN; see master and individual timetables)
 
 | Time | Activity |
 |---|---|
@@ -56,7 +56,7 @@ There are communal dining tables for residents who do not cook. Kitchens are equ
 | 15:00–16:30 | Mentor appointment, project time or optional class |
 | After 16:30 | Clubs, household duties, meals and rest |
 
-Different schedules accommodate different species and activities. No required late-night training or guaranteed day off is asserted for Bill; only the established first class time and breakfast plan are fixed.
+Different schedules accommodate different species and activities. The local teaching cycle has five teaching days, one optional flex day and one protected recovery day. Day 1 is the morning after the reception for Team Anxiety's first cycle. See 13 for the actual recurring master schedule and 14 for Bill, Ingrid, Erik and Lyrien's individual placements. The 07:30 breakfast and 08:30 first class time are established; other allocations are newly authored, subject to later changes and actual attendance.
 
 ## Student societies and support (NEW DESIGN)
 
@@ -66,6 +66,8 @@ Different schedules accommodate different species and activities. No required la
 - **Hearth Kitchen Club:** shared recipes, cooking, fermentation and non-alcoholic drinks.
 - **The Reading Bench:** academic discussion and book exchange.
 - **Student Liaison Desk:** helps students propose societies, reserve space and find a staff contact.
+
+Meeting times and locations for the clubs above are in [17](17_Student_Clubs_and_Events_Timetable.md).
 
 Halval is separate: Bill's jokingly named sub-faction, with Valdemar admitted after an interview by Ingrid. The friendly student society for cooperation and welcoming new arrivals is a **PROPOSAL** discussed with Hilda; do not conflate it with an already registered association or claim a charter, officers or budget are approved.
 

@@ -29,15 +29,23 @@ Original design maintained at all times: Valhal is a voluntary, plural civilisat
 | [09](09_Phills_Relationship_with_Valhal.md) | Friendship and mentorship, Vex partnership, Bill, chess, Halval, private knowledge |
 | [10](10_Visitors_and_Admissions.md) | Gate, visitor access, admissions, accessibility, Novi and external relationships |
 | [11](11_Open_Items_and_Knowledge_Boundaries.md) | Pending proposals, actual endpoint, identity/privacy matrix, continuity safeguards |
+| [12](12_Academy_Calendar_and_Progression.md) | Academic calendar, teaching weeks, course lengths, progression and events |
+| [13](13_Academy_Master_Timetable.md) | Operational master timetable: 23 courses, 37 weekly sessions, locations and instructors |
+| [14](14_Team_Anxiety_Individual_Timetables.md) | Bill, Ingrid, Erik and Lyrien's individual timetables and shared classes |
+| [15](15_Academy_Electives_and_Workshops.md) | Elective schedule, rotations, access and specialist pathways |
+| [16](16_Academy_Instructor_Timetables.md) | Named instructors' teaching commitments, office hours and support staff |
+| [17](17_Student_Clubs_and_Events_Timetable.md) | Recurring societies, social events, flex-day activities and protected rest |
 
 ## Quick orientation
 
 The principal city is a mountainous settlement of public halls and neighbourhood courtyards. The Great Gate leads into a public thoroughfare; the Hearth Quarter serves students and families; the Iron Quarter contains Brynja's manufacturing teams; the Hall of Learning and Trials is the Academy's working institutional name. The Great Halls describe functions, not separate factions. Gudrun coordinates Valhal; Valdemar is its founder and supreme authority, an approachable and exceptionally experienced martial teacher who also enjoys brewing and a fair game. The Academy is not solely for warriors.
 
-For scene preparation: use 03 for place, 04–05 for Academy, 08 for voices and names, 09–11 for actual knowledge. Distinguish the Court's undercover Jake (Phill) from Valhal's Bill (also Phill) and the real Jake Thayne. Bill's body is a continuing separate life with its own memory-sharing policy, not a student named Jake. Do not leak his identity.
+For scene preparation: use 03 for place, 04–05 for Academy, 08 for voices and names, 09–11 for actual knowledge, 12–17 for actual recurring schedules. For the next morning use Day 1 of the first cycle (07:30 breakfast, 08:30 Martial Foundations). New planning placements are authorised reference lore; attendance, elective changes and meaningful player choices remain unplayed. Distinguish the Court's undercover Jake (Phill) from Valhal's Bill (also Phill) and the real Jake Thayne. Bill's body is a continuing separate life with its own memory-sharing policy, not a student named Jake. Do not leak his identity.
 
 ## Sources
 
 Pinned grounding for this expansion: a3ea46e101ca227eb65785c2091242e9734486e5, canon ASCENDANT. Higher authority: ../00_CURRENT_STATE.md, ../01_Character_Bible.md, ../03_Relationship_Map.md, ../05_Open_Threads_and_Unfinished_Business.md, ../07a_Communication_and_Knowledge_Invariants.md §27, ../10_World_Glossary.md, ../11_LIVE_SESSION_LEDGER.md. Valdemar's dedicated current sheet and voice blocks govern his portrayal. Project Vanguard: ../vex_inc/10_PROJECT_VANGUARD.md. Transcript callback routes 314–317 and TX-ASC-20261125-001 through -020 (rotated export: -004 0005 begins, -004 0004 ends). Do not treat physical package order as story chronology.
+
+Timetable expansion authorised by the owner on 25 November 2026 (follow-up to the omitted schedules). The calendar and timetable files control the scheduling defaults; use 13 as the master and 14–17 as its coordinated views. The first cycle is anchored relatively rather than assigning an unsupported in-world civil date.
 
 No story advancement, transcript fabrication, checkpoint, stat/skill change, relationship change or automatic public disclosure is effected by this expansion.

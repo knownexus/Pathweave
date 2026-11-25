@@ -18,7 +18,7 @@ The Registrar records a learning plan with foundational courses, electives, ment
 | III Specialisation | Mentorship, specialised research and discipline-specific demonstration |
 | IV Contribution | Advanced portfolio, peer review, teaching/research opportunities |
 
-There is no fixed semester length or mandatory deadline for advancing a System Path.
+The administrative calendar and normal course windows are now defined in [12](12_Academy_Calendar_and_Progression.md). They are planning periods rather than mandatory deadlines for advancing a System Path.
 
 ## School catalogue (NEW DESIGN unless marked observed)
 
@@ -60,16 +60,16 @@ Each course provides a short aims sheet, prerequisites based on actual competenc
 
 | Subject | Status |
 |---|---|
-| Martial Foundations | First class scheduled 08:30 next morning |
-| Physical Cultivation | Recommended |
-| Introduction to Restoration | Recommended |
+| Martial Foundations | Core; first class scheduled 08:30 next morning |
+| Physical Cultivation | Core |
+| Introduction to Restoration | Core |
 | Field Medicine | Elective |
-| Leadership and Group Dynamics | Recommended by Hilda |
-| Path Development and System Studies | Recommended |
-| Weapon Familiarisation | Recommended |
+| Leadership and Group Dynamics | Elective, recommended by Hilda |
+| Path Development and System Studies | Core |
+| Weapon Familiarisation | Rotating workshops |
 
-Bill wants brewing and field medicine; Erik intends to study both, too. Lyrien is interested in magical ecology and Ingrid's background includes smithing/enchanting. The catalogue supports these interests, but an exact complete timetable, confirmed registrations for every elective and subsequent attendance are OPEN. Hilda's baseline and group exercise occurred; the next formal class has not yet occurred in the saved record.
+Bill wants brewing and field medicine; Erik intends to study both, too. Lyrien is interested in magical ecology and Ingrid's background includes smithing/enchanting. The catalogue supports these interests. The owner-authorised timetable companions now provide operational schedules and provisional elective allocations: [13](13_Academy_Master_Timetable.md), [14](14_Team_Anxiety_Individual_Timetables.md) and [15](15_Academy_Electives_and_Workshops.md). Subsequent attendance, elective changes and meaningful choices remain open. Hilda's baseline and group exercise occurred; the next formal class has not yet occurred in the saved record.
 
 ## Assessment and calendars (NEW DESIGN)
 
-The Academy uses rolling admission. Foundation courses have recurring sessions; longer projects set individual deadlines; specialist workshops may need reservations. Assessments can be discussion, written work, craft portfolios, supervised demonstrations or cooperative exercises. A learner who does not meet an aim gets specific feedback and an agreed next opportunity, not arbitrary humiliation. Academic achievements may be recognised at the end of a study block or recorded individually with consent. No fixed universal class calendar, pass percentage, grading threshold or System reward is specified. A current assigned timetable always overrides the representative schedule in 04.
+The Academy uses rolling admission. Foundation courses have recurring sessions; longer projects set individual deadlines; specialist workshops may need reservations. Assessments can be discussion, written work, craft portfolios, supervised demonstrations or cooperative exercises. A learner who does not meet an aim gets specific feedback and an agreed next opportunity, not arbitrary humiliation. Academic achievements may be recognised at the end of a study block or recorded individually with consent. The Academy's administrative year, recurring week and course windows are in 12; the master class schedule in 13; staff appointments in 16. No universal pass percentage, grading threshold or System reward is specified. Actual later timetable changes override these defaults.
