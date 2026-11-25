@@ -2027,3 +2027,4 @@ Sources: `TX-ASC-20261108-001`â€“`-006` (owner export, 551 msgs; callbacks 163â€
 - **Ingrid** (dwarf, warhammer Negotiator, earth and metal, formal appeals and pillows), **Erik** (spear and shield, wind, treasurer), **Lyrien** (staff and bow, nature and water, sourdough, plants): Bill's housemates in Hearth Hall courtyard twelve.
 - **Gudrun:** the First Valkyrie; warm, dry, strategic; Valdemar's wife; Valhal's de facto leader. **Brynja:** Valhal's Master of Production.
 - **Phill:** talks to plants (and translates for others); wants Vex Inc to outlast him, even if he reaches godhood; tells Gudrun he is marrying Umbra.
+- **Hilda:** Valhal Academy instructor; runs the admissions assessment; dry, observant, kind to nervous recruits; recommended all four of Team Anxiety.

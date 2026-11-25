@@ -180,5 +180,5 @@ Preserved verbatim in `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20
 
 ## ALT-SYNC-20261125-160 — Export "Refresh successful" (25 Nov)
 **Status:** PARTIAL. Next sequence `073`.
-**Present:** Phill, Bill, Valdemar, Gudrun, Hilda, Ingrid, Erik and Lyrien.
+**Present:** Phill, Valdemar, Gudrun, Ingrid, Erik and Lyrien.
 **Resume:** the Academy's welcoming reception hall, Valhal; see `00_CURRENT_STATE.md` for the roster (491,520 threads, 408 bodies) and the exact endpoint.
