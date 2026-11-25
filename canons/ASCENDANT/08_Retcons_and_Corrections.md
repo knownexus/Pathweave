@@ -743,3 +743,9 @@ The **current** names are [The Hunt Answers All Opposition] (Transcendent), [The
 - **Gudrun and Runa are separate people** (`-007` 0001).
 - **Pantheon of Life body is in Phill's personal domain** with the unallocated threads; **builders have 2,000 each** (`-004` 0011–0012). This resolves the 24 Nov inconsistency.
 - **Lyrien cannot understand plants** herself; earlier reactions retconned (`-018` 0009–0010). Only dryads (limited), Tonken's bloodline and Phill's bloodline can.
+
+## Corrections — ALT-SYNC-20261125-161 (`TX-ASC-20261125-021`–`-040`)
+- **Ingrid did not kiss Bill**; they have not been on a date (`-027` 0023–0024).
+- **Phill's Eidolon physiology is immune to conventional poisons, including alcohol** (`-027` 0007).
+- **Minaga's invitation is 1 + 1 in total**, not per Minaga (`-037`–`-038`).
+- The earlier Sentinel market estimate (24m+) is replaced by the owner's price list (20m; `-021` 0007).

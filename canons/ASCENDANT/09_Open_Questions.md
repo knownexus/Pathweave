@@ -381,3 +381,8 @@ Like Section 2, this is **not a question Phill can answer**. It is a documented 
 - What question did `TX-ASC-20261125-001` 0001 answer (a possible missing message)? (The rotation and endpoint were confirmed by the owner, 25 Nov.)
 - Whether the Library now has 399 bodies (inferred).
 - Do Bill's friends learn the truth, and when?
+
+## Additions — ALT-SYNC-20261125-161
+- Can the atemporal Eidolic structure persist independently of Time, and can Phill alter it?
+- Where is Minaga's seventh room relative to the six rooms?
+- Does Hilda's relationship with Bill need Gudrun's approval before his first class?

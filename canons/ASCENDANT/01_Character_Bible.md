@@ -2028,3 +2028,9 @@ Sources: `TX-ASC-20261108-001`–`-006` (owner export, 551 msgs; callbacks 163�
 - **Gudrun:** the First Valkyrie; warm, dry, strategic; Valdemar's wife; Valhal's de facto leader. **Brynja:** Valhal's Master of Production.
 - **Phill:** talks to plants (and translates for others); wants Vex Inc to outlast him, even if he reaches godhood; tells Gudrun he is marrying Umbra.
 - **Hilda:** Valhal Academy instructor; runs the admissions assessment; dry, observant, kind to nervous recruits; recommended all four of Team Anxiety.
+
+## Currentization — ALT-SYNC-20261125-161 (sources `TX-ASC-20261125-021`–`-040`, callbacks 318–321)
+- **Hilda:** B-grade; "considerably more practice drinking than any of you"; dry, warm, strict about professional boundaries; falls for Bill, learns he is Phill and takes it steadily after being frightened; calls him "sweetheart".
+- **Bill:** honest with Hilda about being Phill; wants to be treated no differently in class; tells her he is not romantically interested in Ingrid and will say so.
+- **Phill:** fights Valdemar for joy; battle trance ("not over-thinking and letting your body react"); Eidolon physiology immune to conventional poisons including alcohol.
+- **Valdemar:** fights at any grade for the fun of it; wants a rematch; takes a loss with an extravagant bow.

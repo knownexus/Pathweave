@@ -2240,3 +2240,33 @@ Outcome: Bill holds the quarterstaff like a spear, is never touched, and reads a
 Related: EXP-ASC-0245
 Tags: #bill #valhal #hilda #assessment #phill
 Source: callback 316.
+
+## FIGHT-ASC-0224 — Phill (peak D-grade) vs. Valdemar (D-grade): the Vanguard teaching spar
+Start: TX-ASC-20261125-023 canons/ASCENDANT/transcripts/sessions/2026-11-25/TX-ASC-20261125-023/shard-001_messages-0001-0024.md msg 0011 — "What are we calling a round?"
+End:   TX-ASC-20261125-024 canons/ASCENDANT/transcripts/sessions/2026-11-25/TX-ASC-20261125-024/shard-001_messages-0001-0020.md msg 0010 — "Clean touch. Phill wins."
+Kind: teaching spar · Status: completed · Who: Phill vs. Valdemar · Watching: Gudrun, Hilda, Bill, Ingrid, Erik, Lyrien, students
+Location: the Academy training grounds, Valhal
+Outcome: First clean touch, three rounds with Vanguard shortswords against a Vanguard axe. Phill wins round one, enters a battle trance, and wins the third round; final score Phill 2, Valdemar 1. The axe is undamaged.
+Related: FIGHT-ASC-0225
+Tags: #valdemar #vanguard #battle-trance #valhal #phill
+Source: callback 318.
+
+## FIGHT-ASC-0225 — Phill (early A-grade, no skills) vs. Valdemar (peak A-grade): the non-Euclidean bout
+Start: TX-ASC-20261125-025 canons/ASCENDANT/transcripts/sessions/2026-11-25/TX-ASC-20261125-025/shard-001_messages-0001-0018.md msg 0001 — "many have tried big boy"
+End:   TX-ASC-20261125-025 canons/ASCENDANT/transcripts/sessions/2026-11-25/TX-ASC-20261125-025/shard-001_messages-0001-0018.md msg 0004 — "Valdemar lay flat on his back"
+Kind: spar · Status: completed · Who: Phill vs. Valdemar · Watching: Gudrun, Hilda, Team Anxiety, students
+Location: a reinforced arena at the Academy, Valhal
+Outcome: Both shoulders down loses; no active skills. Phill keeps human form but fights with non-Euclidean geometry; the exchange ends in a distortion of space with Valdemar flat on his back. Phill wins and Valdemar demands a rematch.
+Related: FIGHT-ASC-0224, FIGHT-ASC-0222
+Tags: #valdemar #non-euclidean #eidolon #valhal #phill
+Source: callback 318.
+
+## FIGHT-ASC-0226 — Seven assassin teams of B-grade Phills vs. Jake and Artemis
+Start: TX-ASC-20261125-034 canons/ASCENDANT/transcripts/sessions/2026-11-25/TX-ASC-20261125-034/shard-001_messages-0001-0024.md msg 0015 — "If you land a killing shot"
+End:   TX-ASC-20261125-035 canons/ASCENDANT/transcripts/sessions/2026-11-25/TX-ASC-20261125-035/shard-001_messages-0001-0012.md msg 0002 — "Exercise concluded — Assassin victory"
+Kind: training hunt · Status: completed · Who: 35 B-grade Phill manifestations vs. Jake and Artemis · Watching: sixteen Phills
+Location: the training forest
+Outcome: No Transcendences or Phill-specific skills; wards stop lethal blows. After two hours 19 assassins remain; Teams Four and Seven coordinate and eliminate Jake. Artemis could have continued but the victory condition was met.
+Related: FIGHT-ASC-0222, EXP-ASC-0247
+Tags: #jake #artemis #b-grade #assassins #training #phill
+Source: callback 320.
