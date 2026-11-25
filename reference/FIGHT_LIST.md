@@ -229,5 +229,8 @@
 | FIGHT-ASC-0221 | Phill (Paradox Aspect) vs. Minaga, controlled non-Euclidean spar | controlled spar (Villy's wards) | Phill vs. Minaga | TX-ASC-20261124-023 #0003 |
 | FIGHT-ASC-0222 | Phill (early-B stats) vs. Jake, testing Jake's B-grade evolution | test spar | Phill vs. Jake | TX-ASC-20261124-025 #0003 |
 | FIGHT-ASC-0223 | Bill (Phill, restricted) vs. Instructor Hilda: the quarterstaff assessment | assessment bout | Bill (Phill, restricted to early D-grade) vs. Hilda | TX-ASC-20261125-012 #0013 |
+| FIGHT-ASC-0224 | Phill (peak D-grade) vs. Valdemar (D-grade): the Vanguard teaching spar | teaching spar | Phill vs. Valdemar | TX-ASC-20261125-023 #0011 |
+| FIGHT-ASC-0225 | Phill (early A-grade, no skills) vs. Valdemar (peak A-grade): the non-Euclidean bout | spar | Phill vs. Valdemar | TX-ASC-20261125-025 #0001 |
+| FIGHT-ASC-0226 | Seven assassin teams of B-grade Phills vs. Jake and Artemis | training hunt | 35 B-grade Phill manifestations vs. Jake and Artemis | TX-ASC-20261125-034 #0015 |
 
-223 fights.
+226 fights.

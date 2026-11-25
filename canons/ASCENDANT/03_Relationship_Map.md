@@ -1251,3 +1251,10 @@ Dina has not yet appeared on page; this section records canon relationships and 
 - **Phill ↔ Brynja:** approached for Head of Production (via Art).
 - **Phill ↔ Novi:** supports her anonymous tour of the Pantheon of Life, Valhal, the Order and the Court Academy; Novi learned of the Lodestar Matron story.
 - **Art ↔ Mira:** kiss, with Phill's blessing.
+
+## Currentization — ALT-SYNC-20261125-161 (sources `TX-ASC-20261125-021`–`-040`, callbacks 318–321)
+- **Bill ↔ Hilda:** a developing romance (an instructor/student complication; Gudrun to arrange interim arrangements); Hilda knows he is Phill.
+- **Bill ↔ Ingrid:** Ingrid likes Bill more than he likes her romantically; he intends to tell her; no kiss has happened.
+- **Phill ↔ Valdemar:** two spars; Valdemar owes a rematch.
+- **Phill ↔ Eve:** VASC accreditation planning. **Phill ↔ Jake and Artemis:** the assassin hunt; Jake eliminated.
+- **Umbra and Phill:** engagement announcement a few real hours away.

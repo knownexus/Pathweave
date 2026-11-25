@@ -705,3 +705,6 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 ## Additions — 25 November 2026 (`TX-ASC-20261125`)
 - **Bill** — Phill's permanent separate persona at Valhal. **Team Anxiety** — Bill, Ingrid, Erik, Lyrien. **Halval** — Bill's joke sub-faction of Valhal (Valdemar is a member). **Hearth Hall, courtyard twelve** — their residence (rooms 121–124). **Sir Fretwell Duckington III ("Fret")** — their cushion mascot. **Elowen, Bob, Dave, Aurelia, Fable** — plants.
 - **Vanguard Sentinel / Shortsword** — see `vex_inc/10_PROJECT_VANGUARD.md`.
+
+## Additions — 25 November 2026 (evening)
+- **VASC** — proposed Vex Accreditation and Standards Council. **Vex Certified …** — proposed qualifications. **Battle trance** — Phill's unthinking combat state. **Minaga's labyrinth** — six doors, a Mirror Gallery and a "seventh room".

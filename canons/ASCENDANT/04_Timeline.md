@@ -2023,3 +2023,10 @@ Continuing from CP039 (sources: `TX-ASC-20261108-001`–`-006` (owner export, 55
 3. Phill becomes Bill; Team Anxiety; the assessment; Hearth Hall; plants; the reception; chess.
 4. Phill – Valhal arrives with 200 Vanguard sets (about two Library months).
 5. **Endpoint (`ALT-CP-20261125-072`):** the demonstration is about to begin in the reception hall. The export is rotated (`12_TRANSCRIPT_INDEX.md`).
+
+## 25 November (evening) — ALT-SYNC-20261125-161 / ALT-CP-20261125-073 (sources `TX-ASC-20261125-021`–`-040`, callbacks 318–321)
+1. The Vanguard collection shown to Valhal; Team Anxiety try gear; Phill beats Valdemar 2–1 at D-grade and wins at A-grade with non-Euclidean fighting.
+2. Drinks with Hilda; Bill reveals he is Phill; Hilda sleeps; Gudrun told.
+3. Engagement eve; the assassin hunt on Jake and Artemis; off-screen resolutions.
+4. VASC, dresses, invitations, Minaga's labyrinth, Aeon's atemporal structure.
+5. **Endpoint (`ALT-CP-20261125-073`):** Aeon's study, Phill's turn.

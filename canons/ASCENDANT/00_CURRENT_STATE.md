@@ -3,49 +3,47 @@
 **BRANCH GUARD:** ASCENDANT persistent canon only. Never use this state to update ROOT.
 
 
-**Current checkpoint:** `ALT-CP-20261125-072` — the Academy's welcoming reception at Valhal (the active scene); Phill's other bodies are elsewhere
-**Latest sync attempt:** `ALT-SYNC-20261125-160` — PARTIAL (owner export `TX-ASC-20261125-001`..`-020` indexed; older provenance remains unresolved).
+**Current checkpoint:** `ALT-CP-20261125-073` — Aeon's study with Aeon (the active scene); Phill's other bodies are elsewhere
+**Latest sync attempt:** `ALT-SYNC-20261125-161` — PARTIAL (owner exports `TX-ASC-20261125-001`..`-040` indexed; older provenance remains unresolved).
 **Last complete safe-canon sync:** `ALT-SYNC-20261022-033`.
-**Saved endpoint:** `TX-ASC-20261125-004` msg 0004, **the Academy's welcoming reception hall, Valhal**. The export is rotated: its parts `-001`..`-004` (msg 0004) are the end of the story and follow `-020` in story time (the in-story order is `-004` 0005 → `-020` → `-001` → `-004` 0004). Gudrun has just agreed to an informal demonstration of the Vanguard gear and Valdemar has cleared a table; Phill has not yet opened the case. Phill's other bodies are elsewhere (see below).
-**Provenance:** exact indexed transcript `TX-ASC-20261125-001`..`-020` (callbacks 314–317), continuing `ALT-CP-20261124-071`.
+**Saved endpoint:** `TX-ASC-20261125-040` msg 0006, **Aeon's study with Aeon**. Phill's inert Eidolic extension now reads as a candidate atemporal structure; Aeon asks him to try again to alter it. Phill's other bodies are elsewhere (see below).
+**Provenance:** exact indexed transcripts `TX-ASC-20261125-001`..`-020` (callbacks 314–317, a rotated export) and `-021`..`-040` (callbacks 318–321), continuing `ALT-CP-20261124-071`.
 
-## Resume instruction — ALT-SYNC-20261125-160
+## Resume instruction — ALT-SYNC-20261125-161
 
-**Location:** the Academy's welcoming reception hall, Valhal. Evening of Bill's first day. Private: real names.
+**Location:** Aeon's study. Private: real names.
 
-**Present:** Phill, Valdemar, Gudrun, Ingrid, Erik and Lyrien.
-
-**Also in the hall (not in Present):** Bill is another body of Phill (see the roster); Instructor Hilda has joined the gathering at the table.
+**Present:** Phill and Aeon.
 
 **Body roster** (one Phill; labels and rules `07a` §27; thread cap 491,520, at least 4 per body; 408 bodies):
 
 | Label | Threads | Bodies | Where | Time rate | With | Doing | Mode | Last message |
 |---|---:|---:|---|---|---|---|---|---|
-| Phill – Valhal | 500 | 1 | the reception hall | 1:1 | Valdemar, Gudrun, Hilda, Team Anxiety | about to demonstrate the Vanguard gear (one of the 400 Library bodies) | focus | `TX-ASC-20261125-004` 0004 |
-| Phill – Bill | 2,048 | 1 | the reception hall | 1:1 | Ingrid, Erik, Lyrien, Valdemar, Gudrun | Bill's first evening; restricted persona | automated | `TX-ASC-20261125-020` 0032 |
-| Phill – Mira and Art | 4,096 | 1 | home with Mira | 1:1 | Mira, Art | resting with both partners | paused | `TX-ASC-20261125-004` 0018 |
-| Phill – Umbra | 2,048 | 1 | the family domain | 1:1 | Umbra | told Umbra about Bill, the plan to marry announced tomorrow | automated | `TX-ASC-20261125-015` 0006 |
-| Phill – Eve | 2,048 | 1 | reading with Eve | 1:1 | Eve | asked Eve to contact Gudrun about a partnership | automated | `TX-ASC-20261125-008` 0010 |
-| Phill – Villy | 2,048 | 1 | Villy's Divine Realm | 1:1 | Villy, Minaga | Minaga's labyrinth work; Novi's Order introduction | automated | `TX-ASC-20261125-006` 0002 |
-| Phill – Aeon | 100,000 | 1 | Aeon's study | 1:1 | Aeon | time-magic lessons | automated | `TX-ASC-20261124-026` 0019 |
-| Phill – training hall | 100,000 | 1 | training hall | 300:1 | Jake, Artemis | two subjective years of training | automated | `TX-ASC-20261124-026` 0012 |
-| Phill – Library | 199,500 | 399 | the Library | 300:1 | — | Project Vanguard research (500 threads each) | automated | `TX-ASC-20261125-010` 0004 |
-| Phill – Pantheon of Life | 79,232 | 1 | Phill's personal domain | 1:1 | Tonken, Wardens; Dina to join | ecology; Novi's visits | automated | `TX-ASC-20261125-005` 0013 |
+| Phill – Aeon | 100,000 | 1 | Aeon's study | 1:1 | Aeon | time experiments: an atemporal extension | focus | `TX-ASC-20261125-040` 0006 |
+| Phill – Villy and Minaga | 2,048 | 1 | Minaga's labyrinth (Mirror Gallery) | 1:1 | Villy, Minaga | seeking the seventh room | active | `TX-ASC-20261125-040` 0006 |
+| Phill – Bill | 2,048 | 1 | Hearth Hall, Valhal | 1:1 | — | bread proofing; awaiting breakfast and Hilda's talk with Gudrun | independent | `TX-ASC-20261125-036` 0002 |
+| Phill – Mira and Art | 4,096 | 1 | home with Mira | 1:1 | Mira, Art | weaving Eidolic dresses for the engagement | active | `TX-ASC-20261125-038` 0004 |
+| Phill – Umbra | 2,048 | 1 | the Hearth Between Worlds | 1:1 | Umbra | invitations (Minaga allowance) | active | `TX-ASC-20261125-038` 0004 |
+| Phill – Eve | 2,048 | 1 | reading with Eve | 1:1 | Eve | drafting VASC (Vex qualifications) | active | `TX-ASC-20261125-039` 0004 |
+| Phill – training hall | 100,000 | 1 | training hall | 300:1 | Jake, Artemis | training expedition, about nine months elapsed | automated | `TX-ASC-20261125-036` 0004 |
+| Phill – Library | 200,000 | 400 | the Library | 300:1 | — | Project Vanguard research, manufacturing and QA | automated | `TX-ASC-20261125-036` 0004 |
+| Phill – Tonken and Wardens | 79,232 | 1 | Phill's personal domain | 1:1 | Tonken, Wardens; Novi exploring | ecology; Novi's wildlife studies | automated | `TX-ASC-20261125-037` 0002 |
 
-**Thread total:** 491,520, all accounted for (owner ruling 25 Nov: the Pantheon of Life body is in Phill's **personal domain**, not the Pantheon, and holds the formerly unallocated threads; the builders had **2,000 each**, 100 bodies). The Library bodies are the former builders (domain design finished), each split into four: 400 at 500 threads; **one went to Valhal** (399 remain; inferred). Bill has **2,048** threads (owner-confirmed 25 Nov).
+**Thread total:** 491,520, all accounted for. The Valhal body returned to the Library (400 bodies at 500 threads); the 35 assassin manifestations re-merged. Bill's 2,048 are owner-confirmed.
 
-**Digests:** the training hall and the Library run at 300:1, so the other bodies receive digests from them, not live awareness (`07a` §27). **Bill is a deliberately separate life:** his memories are no longer sent to the other bodies (owner statement, `-003` 0015); they receive updates only when Bill judges it necessary. Treat him like one of Minaga's other Minagas.
+**Digests:** the training hall and the Library run at 300:1, so the other bodies receive digests from them, not live awareness (`07a` §27). **Bill is a deliberately separate life** (memories not streamed; updates only when he judges it necessary).
 
-**Just happened (callbacks 314–317):**
-- A `[[refresh]]` from `ALT-CP-20261124-071`; Art and Mira kiss and the bodies merge; Novi chooses to tour factions anonymously (Pantheon of Life and Valhal first, the Holy Church lower after the Lodestar Matron story); Phill normalises the domain's time dilation; Villy arranges a quiet Order introduction.
-- **Valhal** (owner commits in main) is designed; Phill meets **Gudrun, the First Valkyrie**, proposes a Vex Inc partnership (Eve to contact her) and shows **Brynja** the Vanguard Sentinel and Shortsword; a blind appraisal confirms his prices (`EXP-ASC-0244`).
-- **Phill becomes Bill** (D-grade human, level 103, restricted) and forms **Team Anxiety** with **Ingrid, Erik and Lyrien**; passes the assessment (`FIGHT-ASC-0223`, `EXP-ASC-0245`), is given Hearth Hall courtyard twelve, buys plants (`EXP-ASC-0246`) and beats Valdemar and Gudrun at chess (`EXP-ASC-0243`); proposes **Halval** and a student society; Valdemar and Gudrun agree to breakfast at 07:30.
-- At the reception **Phill – Valhal** announces **200 free sets of Vanguard gear (100 D, 100 C, light and heavy)** for field testing.
+**Just happened (callbacks 318–321):**
+- The **Vanguard collection** (all 14 items, D-grade Epic, 43.2m vs 144m market) is demonstrated to Valhal; Team Anxiety try gear; **Phill beats Valdemar 2–1 at D-grade** (`FIGHT-ASC-0224`) and, as early A-grade without skills, **beats peak-A Valdemar with non-Euclidean fighting** (`FIGHT-ASC-0225`).
+- Bill and **Hilda** (Valhal instructor, B-grade): attraction; **Bill tells Hilda he is Phill**; she learns about the bodies, the Eidolon, Umbra and the nebula form; they cuddle and she sleeps; she will speak to Gudrun before breakfast. Bill tells Hilda he sees Ingrid as a friend and will say so.
+- 35 B-grade assassin Phills hunt Jake and Artemis; Jake is eliminated (`FIGHT-ASC-0226`); two spells merge into an emergent effect (`EXP-ASC-0247`).
+- Eve drafts **VASC** (`EXP-ASC-0248`); Eidolon dresses for Mira and Art; Minaga invited with a 1+1 cap; Minaga's labyrinth (`EXP-ASC-0249`); Aeon's atemporal structure (`EXP-ASC-0250`).
+- **The engagement announcement is a few real-world hours away.**
 
-**Knowledge:** **Valdemar and Gudrun** know Bill is Phill and know the Vanguard prototypes; **Umbra** knows about Bill. Ingrid, Erik, Lyrien, Hilda and Halvor do not (Phill – Valhal does not show recognition of Bill). Gudrun knows the engagement to Umbra (announcement tomorrow) and the 108 bodies. Novi does not know about the goddess Phill killed. Only **Jake** heard Phill say he is "pretty much unkillable" unless every body is destroyed. Only dryads (limited), Tonken's bloodline and Phill's bloodline understand plants. Gundrun/**Gudrun and Runa are separate people**.
+**Knowledge:** **Valdemar, Gudrun, Umbra and Hilda** know Bill is Phill (Hilda also knows the Eidolon, the split-body bloodline and that Umbra is his fiancée). Ingrid, Erik, Lyrien and Halvor do not; they now know Phill is A-grade and fought Valdemar. Gudrun knows the engagement. Novi does not know about the goddess Phill killed. Only **Jake** heard Phill say he is "pretty much unkillable" unless every body is destroyed. Only dryads (limited), Tonken's bloodline and Phill's bloodline understand plants.
 
-**Out-of-scene owner-approved mechanics (24 Nov):** [Shadowed Assembly] (Legendary) → [Architecture of the Shadowbound World] (Sacred, A-grade Profession), per authoritative File 02 §1.5. This changes the current ability but **does not move the saved scene endpoint, determine a pending in-character application, or retroactively award a specific completed construction**.
+**Out-of-scene owner-approved mechanics (24 Nov):** [Shadowed Assembly] (Legendary) → [Architecture of the Shadowbound World] (Sacred, A-grade Profession), per authoritative File 02 §1.5. This changes the current ability but **does not move the saved scene endpoint, determine a pending in-character application, or retroactively award a specific completed construction**. **Owner note (25 Nov):** Phill's Eidolon physiology is immune to conventional poisons, including alcohol.
 
-**Continuing context:** Phill has **491,520** comfortable cognitive threads under the independent coordination architecture developed with Eve; she holds the rollback interface. Phill remains Eidolon (A) 500 / Assassin of the Unseen Conclusion 500 / Maker of Independent Foundations 500; native **3,131,268**, effective **3,191,485** (File 02 wins). Mira remains **349/349/349**. Outstanding: engagement announcement tomorrow, breakfast at 07:30 in Hearth Hall with Valdemar and Gudrun, Bill's 08:30 Martial Foundations class, the Vanguard field trial, the Vex–Valhal partnership (Eve), Brynja and Art's introduction, Dina arrangement, Novi's visits (Pantheon of Life, Valhal, the Order, the Court Academy), Aeon's 300:1 study, Caleb prank, Aven's lessons and Umbra's model spar persist. Prior memory seals, relationships, covenants, known names and privacy remain unchanged. Real names in this private setting; Jake means Jake Thayne. Umbra says "darling"/"love" only to Phill; Villy is cunning Vilastromoz, and Valdemar is human.
+**Continuing context:** Phill has **491,520** comfortable cognitive threads under the independent coordination architecture developed with Eve; she holds the rollback interface. Phill remains Eidolon (A) 500 / Assassin of the Unseen Conclusion 500 / Maker of Independent Foundations 500; native **3,131,268**, effective **3,191,485** (File 02 wins). Mira remains **349/349/349**. Outstanding: the engagement announcement and garden reception (a few real hours away); Bill's 07:30 breakfast with Valdemar, Gudrun and Hilda and 08:30 class; Hilda's talk with Gudrun; Vanguard field trial and Brynja's assessment; the Vex–Valhal partnership and VASC; Novi's tour; Dina; Caleb prank; Aven's lessons; Umbra's model spar persist. Prior memory seals, relationships, covenants, known names and privacy remain unchanged. Real names in this private setting; Jake means Jake Thayne. Umbra says "darling"/"love" only to Phill; Villy is cunning Vilastromoz, and Valdemar is human.
 
-**Exact endpoint** `TX-ASC-20261125-004` msg 0004 (in the Academy's welcoming reception hall, Valhal): Gudrun: "provided everyone understands that the equipment hasn't yet undergone our independent assessment"; Valdemar clears a table: "Show us what two months of work looks like!" Phill's turn: open the case. No recap or advancement beyond it.
+**Exact endpoint** `TX-ASC-20261125-040` msg 0006 (in Aeon's study): Aeon, over Phill's new extension: "Try that again. If it responds now, despite possessing no detectable intrinsic temporal progression, then we will have something quite extraordinary to investigate." Phill's turn. No recap or advancement beyond it.

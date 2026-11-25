@@ -2319,3 +2319,44 @@ Question: How does Phill's plant speech work for people who cannot understand pl
 Result: Bill speaks to the plants and relays their answers; the owner confirms that only dryads (to a limited degree), Tonken's bloodline and Phill's bloodline understand plants, and Lyrien's earlier reactions are retconned. The team adopts Elowen, Bob, Dave and, for Bill, Aurelia and Fable.
 Tags: #plants #bill #team-anxiety #bloodline #valhal
 Source: callback 316.
+
+## EXP-ASC-0247 — An emergent interaction: two spells merge on contact
+Start: TX-ASC-20261125-035 canons/ASCENDANT/transcripts/sessions/2026-11-25/TX-ASC-20261125-035/shard-001_messages-0001-0012.md msg 0007 — "bring up a recording of the end"
+End:   TX-ASC-20261125-035 canons/ASCENDANT/transcripts/sessions/2026-11-25/TX-ASC-20261125-035/shard-001_messages-0001-0012.md msg 0012 — "neither of the two spells retained its original magical properties"
+Kind: research · Status: completed · Who: Phill, Jake, Artemis
+Location: the training forest, then the training facility
+Question: How did Jake die at B-grade despite his resistances?
+Result: Two conventional attacks merged on contact into an unusual effect that neither would produce alone; afterwards controlled tests reproduce it and conclude an emergent phenomenon is not necessarily a new System skill.
+Tags: #emergence #jake #research #phill
+Related: FIGHT-ASC-0226
+Source: callbacks 320.
+
+## EXP-ASC-0248 — Vex Qualifications and the Vex Accreditation and Standards Council
+Start: TX-ASC-20261125-038 canons/ASCENDANT/transcripts/sessions/2026-11-25/TX-ASC-20261125-038/shard-001_messages-0001-0004.md msg 0001 — "What if we introduced Vex Qualifications?"
+End:   TX-ASC-20261125-039 canons/ASCENDANT/transcripts/sessions/2026-11-25/TX-ASC-20261125-039/shard-001_messages-0001-0004.md msg 0004 — "Preliminary mandate"
+Kind: proposal · Status: proposed · Who: Phill, Eve
+Location: Phill – Eve, reading together
+Question: Can Vex certify that someone understands and can apply knowledge, independently of Vex Institute?
+Result: Eve drafts VASC: a separate accreditation body with an independent chair and department heads; Phill wants Valhal, the Order, the Court of Shadows and the Pantheon of Life to adopt the qualifications. Nothing is established.
+Tags: #vex #qualifications #vasc #eve
+Source: callback 321.
+
+## EXP-ASC-0249 — Minaga's labyrinth: the seventh room and the Mirror Gallery
+Start: TX-ASC-20261125-037 canons/ASCENDANT/transcripts/sessions/2026-11-25/TX-ASC-20261125-037/shard-001_messages-0001-0002.md msg 0002 — "Find the seventh room."
+End:   TX-ASC-20261125-040 canons/ASCENDANT/transcripts/sessions/2026-11-25/TX-ASC-20261125-040/shard-001_messages-0001-0006.md msg 0006 — "You're getting warmer!"
+Kind: experiment · Status: in progress · Who: Phill · Watching: Minaga, Villy
+Location: Minaga's experimental labyrinth in Villy's Divine Realm
+Question: Can Phill find the seventh room without breaking the construction or using external spatial travel?
+Result: A shadow filament stays continuous through inconsistent transitions; mirrors in the Gallery are historical recordings except the live one, and the seventh behaves like a window. Phill stands in the seventh room; Minaga says he is getting warmer.
+Tags: #minaga #labyrinth #shadows #space #phill
+Source: callback 321.
+
+## EXP-ASC-0250 — Aeon: can an Eidolic structure exist without intrinsic time?
+Start: TX-ASC-20261125-039 canons/ASCENDANT/transcripts/sessions/2026-11-25/TX-ASC-20261125-039/shard-001_messages-0001-0004.md msg 0002 — "Identity and persistence."
+End:   TX-ASC-20261125-040 canons/ASCENDANT/transcripts/sessions/2026-11-25/TX-ASC-20261125-040/shard-001_messages-0001-0006.md msg 0006 — "Try that again."
+Kind: experiment · Status: in progress · Who: Phill, Aeon
+Location: Aeon's study
+Question: Does an Eidolic extension depend on Time, and can Phill make Time an external property of it?
+Result: Extensions in a slowed sphere stay stable at 1:1,000; Phill then restructures one so Aeon reads "not temporal stasis" and a candidate atemporal structure. Whether it persists independently of Time or responds to Phill remains the next test.
+Tags: #aeon #time #eidolon #atemporal #phill
+Source: callback 321.

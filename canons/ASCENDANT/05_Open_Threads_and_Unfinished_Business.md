@@ -1237,3 +1237,9 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 ## Additions — ALT-SYNC-20261125-160
 - Vanguard field trial (100 D, 100 C, light and heavy) with independent assessment, weekly reports and student applications; Brynja's Head of Production role (Art); Vex–Valhal partnership (Eve). Prices set by the blind appraisal: E Standard 300k/800k; E Premium 800k/2m; D Standard 2.4m/5.6m (sword/Sentinel, MC); no release. 200 sets (100 D, 100 C) already produced by 400 Library researchers without Phill's skills (all 14 items, a reasonable selection of each; paid by Phill personally); details in `vex_inc/10_PROJECT_VANGUARD.md`.
 - Engagement announcement tomorrow; 07:30 breakfast with Valdemar and Gudrun; Bill's 08:30 Martial Foundations; Halval and the student society; Novi's visits.
+
+## Additions — ALT-SYNC-20261125-161
+- Engagement announcement and garden reception (a few real hours away; Minaga invitation capped at two Minagas; Holy Church delegate question).
+- Bill: 07:30 breakfast (Valdemar, Gudrun, Hilda); Hilda–Gudrun arrangement before his first class; tell Ingrid.
+- Vanguard: full collection priced (43.2m vs 144m); Brynja and Hilda's assessments; field trial.
+- VASC proposal; Minaga's seventh room; Aeon's atemporal structure.

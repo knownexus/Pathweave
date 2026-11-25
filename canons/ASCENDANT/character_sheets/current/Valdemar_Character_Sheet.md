@@ -56,3 +56,6 @@ Has Vex (owner). Established Vex icon: **🪓** (`> 🪓 **Valdemar:** text`).
 
 ## 25 November — ALT-SYNC-20261125-160
 - Knows Bill is Phill; joins Halval after Bill's interview (Ingrid as recruitment officer); loses a public chess game to Bill; will attend 07:30 breakfast. Moves between a loud public persona and a sharp strategic one (Phill: "a lot smarter than he lets people think"). Callbacks 315–317.
+
+## 25 November (evening) — ALT-SYNC-20261125-161
+- Spars Phill twice (loses 1–2 at D-grade, loses at peak A-grade without skills to non-Euclidean fighting); offers a drink to the first student who learns it. Callbacks 318.

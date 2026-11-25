@@ -252,5 +252,9 @@
 | EXP-ASC-0244 | Blind appraisal of the Vanguard prototypes | assessment | completed | Astrid (assessor), Eira, Brynja, Phill | TX-ASC-20261125-010 #0011 |
 | EXP-ASC-0245 | Passing as a D-grade: single-thread coordination | ability | completed | Phill (as Bill) | TX-ASC-20261125-012 #0019 |
 | EXP-ASC-0246 | Translating plants for Team Anxiety | ability | completed | Phill (as Bill), Lyrien, Ingrid, Erik | TX-ASC-20261125-017 #0015 |
+| EXP-ASC-0247 | An emergent interaction: two spells merge on contact | research | completed | Phill, Jake, Artemis | TX-ASC-20261125-035 #0007 |
+| EXP-ASC-0248 | Vex Qualifications and the Vex Accreditation and Standards Council | proposal | proposed | Phill, Eve | TX-ASC-20261125-038 #0001 |
+| EXP-ASC-0249 | Minaga's labyrinth: the seventh room and the Mirror Gallery | experiment | in progress | Phill | TX-ASC-20261125-037 #0002 |
+| EXP-ASC-0250 | Aeon: can an Eidolic structure exist without intrinsic time? | experiment | in progress | Phill, Aeon | TX-ASC-20261125-039 #0002 |
 
-246 entries.
+250 entries.

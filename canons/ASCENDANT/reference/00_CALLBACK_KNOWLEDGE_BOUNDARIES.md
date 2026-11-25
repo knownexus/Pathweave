@@ -216,3 +216,6 @@ Chunk references are `<number> <date>`: callback files `057`–`061` exist for b
 | The engagement to Umbra — `316` | Phill, Umbra, Gudrun (and Valdemar); public tomorrow. |
 | Novi's tour as herself and the Lodestar Matron story — `314` | Phill, Umbra, Novi; Villy and Valdemar know of the tour. |
 | Vanguard prices and the 200-set trial — `315`, `317` | Valhal's leaders, Brynja's team and the reception hall (the trial); prices to Brynja's team. |
+| Bill is Phill — `319` | Valdemar, Gudrun, Umbra and now **Hilda**; not Ingrid, Erik or Lyrien. |
+| Phill's bloodline (split bodies), Eidolon form, Umbra as fiancée — `319` | Hilda (told in confidence). |
+| Phill is A-grade and non-Euclidean — `318` | Valhal students present at the demonstration. |

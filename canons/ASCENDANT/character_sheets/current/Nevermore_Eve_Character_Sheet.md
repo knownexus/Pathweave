@@ -114,3 +114,6 @@ Established Vex icon: **🏰** (`> 🏰 **Eve:** text`).
 
 ## 25 November — ALT-SYNC-20261125-160
 - Asked by Phill to contact Gudrun as Commercial and Partnerships Executive about an exploratory Vex–Valhal partnership (independence preserved, no political endorsement). Callback 315.
+
+## 25 November (evening) — ALT-SYNC-20261125-161
+- Drafts the Vex Accreditation and Standards Council (VASC) charter. Callback 321.
