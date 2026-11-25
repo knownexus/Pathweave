@@ -1244,3 +1244,10 @@ Dina has not yet appeared on page; this section records canon relationships and 
 - **Phill ↔ Minaga:** sparring partner and collaborator on shadow-built space.
 - **Phill ↔ the Pantheon of Life:** the Chief Warden and three Wardens advise on the domain's ecology; Phill offers to pay them.
 - **Phill ↔ Art:** a shopping date (two dresses); heading to Mira.
+
+## Currentization — ALT-SYNC-20261125-160 (sources `TX-ASC-20261125-001`–`-020`, callbacks 314–317)
+- **Phill ↔ Valdemar and Gudrun:** friends and mentors; they know about Bill and the 108 bodies; Gudrun knows of the engagement; Vex Inc–Valhal partnership explored.
+- **Bill ↔ Team Anxiety (Ingrid, Erik, Lyrien):** a new friendship and household; Ingrid is openly interested in Bill and he is interested in her ("we can arrange something when we have time alone").
+- **Phill ↔ Brynja:** approached for Head of Production (via Art).
+- **Phill ↔ Novi:** supports her anonymous tour of the Pantheon of Life, Valhal, the Order and the Court Academy; Novi learned of the Lodestar Matron story.
+- **Art ↔ Mira:** kiss, with Phill's blessing.

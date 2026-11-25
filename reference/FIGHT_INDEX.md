@@ -2230,3 +2230,13 @@ Outcome: Phill stops Jake's arcane arrows with Desolation on his palm, throws co
 Related: FIGHT-ASC-0221, EXP-ASC-0242
 Tags: #jake #b-grade #evolution #test #phill
 Source: callbacks 310–311.
+
+## FIGHT-ASC-0223 — Bill (Phill, restricted) vs. Instructor Hilda: the quarterstaff assessment
+Start: TX-ASC-20261125-012 canons/ASCENDANT/transcripts/sessions/2026-11-25/TX-ASC-20261125-012/shard-001_messages-0001-0030.md msg 0013 — "i'll go first, yeah"
+End:   TX-ASC-20261125-012 canons/ASCENDANT/transcripts/sessions/2026-11-25/TX-ASC-20261125-012/shard-001_messages-0001-0030.md msg 0022 — "a promising foundation"
+Kind: assessment bout · Status: completed · Who: Bill (Phill, restricted to early D-grade) vs. Hilda · Watching: Ingrid, Erik, Lyrien, Valdemar, Gudrun
+Location: Valhal Academy admissions assessment space
+Outcome: Bill holds the quarterstaff like a spear, is never touched, and reads as "remarkably lucky"; Hilda recommends the introductory martial curriculum rather than remedial instruction.
+Related: EXP-ASC-0245
+Tags: #bill #valhal #hilda #assessment #phill
+Source: callback 316.

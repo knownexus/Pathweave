@@ -128,3 +128,7 @@ Phill established a future personal choice conversation with the conscious Syste
 
 - Owner ruling, 24 Nov 2026 (this chat): Phill has already produced one Vanguard Shortsword prototype (VX-VG-006-P001) and one complete Vanguard Sentinel prototype (VX-VG-004-P001). Project Vanguard is active; Phill is refining the process so that manufacture and specialist finishing no longer require his participation. No independent reproduction, commercial release, or new skill/progression is established. D-grade and Legendary are proposed reference-prototype specifications, not verified System assessments.
 - Remaining pilot designs and research gates: `10_PROJECT_VANGUARD.md`.
+
+## Vex–Valhal partnership and Production (25 Nov 2026)
+- Exploratory institutional partnership with Valhal on knowledge accessibility (no political endorsement; independent institutions); Eve (Commercial and Partnerships Executive) to contact Gudrun (`TX-ASC-20261125-008`).
+- Brynja (Valhal's Master of Production) considering the Head of Production and Manufacturing role; Art to arrange an introduction (`-011`). The position is vacant; Phill fills it himself. Nothing signed.

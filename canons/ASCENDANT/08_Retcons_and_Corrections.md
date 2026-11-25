@@ -737,3 +737,9 @@ The **current** names are [The Hunt Answers All Opposition] (Transcendent), [The
 
 ## Rules — multiple bodies (owner, 24 Nov)
 - Labels are `Phill – <person or place>`; time-rate rule is a **buffered digest**; roster, thread accounting, focus, knowledge and checkpoint rules in `07a` §27; commands in `control/00c` §7b.
+
+## Corrections — ALT-SYNC-20261125-160 (`TX-ASC-20261125`)
+- **Bill's appearance** was changed before registering; Valdemar and Gudrun know it and the identity (`-001` 0005–0006).
+- **Gudrun and Runa are separate people** (`-007` 0001).
+- **Pantheon of Life body is in Phill's personal domain** with the unallocated threads; **builders have 2,000 each** (`-004` 0011–0012). This resolves the 24 Nov inconsistency.
+- **Lyrien cannot understand plants** herself; earlier reactions retconned (`-018` 0009–0010). Only dryads (limited), Tonken's bloodline and Phill's bloodline can.

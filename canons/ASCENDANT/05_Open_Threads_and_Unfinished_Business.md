@@ -1233,3 +1233,7 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 
 - Owner ruling, 24 Nov 2026 (this chat): Phill has already produced one Vanguard Shortsword prototype (VX-VG-006-P001) and one complete Vanguard Sentinel prototype (VX-VG-004-P001). Project Vanguard is active; Phill is refining the process so that manufacture and specialist finishing no longer require his participation. No independent reproduction, commercial release, or new skill/progression is established. D-grade and Legendary are proposed reference-prototype specifications, not verified System assessments.
 - See `vex_inc/10_PROJECT_VANGUARD.md` for proposed catalogue and research scope. Existing scene endpoint unchanged.
+
+## Additions — ALT-SYNC-20261125-160
+- Vanguard field trial (100 D, 100 C, light and heavy) with independent assessment, weekly reports and student applications; Brynja's Head of Production role (Art); Vex–Valhal partnership (Eve). Prices set by the blind appraisal: E Standard 300k/800k; E Premium 800k/2m; D Standard 2.4m/5.6m (sword/Sentinel, MC); no release.
+- Engagement announcement tomorrow; 07:30 breakfast with Valdemar and Gudrun; Bill's 08:30 Martial Foundations; Halval and the student society; Novi's visits.

@@ -228,5 +228,6 @@
 | FIGHT-ASC-0220 | Phill (two bodies) vs. Valdemar at peak A-grade | friendly duel (wards, lethal damage prevented) | Phill (Convergence Aspect, then a second body) vs. Valdemar | TX-ASC-20261123-006 #0006 |
 | FIGHT-ASC-0221 | Phill (Paradox Aspect) vs. Minaga, controlled non-Euclidean spar | controlled spar (Villy's wards) | Phill vs. Minaga | TX-ASC-20261124-023 #0003 |
 | FIGHT-ASC-0222 | Phill (early-B stats) vs. Jake, testing Jake's B-grade evolution | test spar | Phill vs. Jake | TX-ASC-20261124-025 #0003 |
+| FIGHT-ASC-0223 | Bill (Phill, restricted) vs. Instructor Hilda: the quarterstaff assessment | assessment bout | Bill (Phill, restricted to early D-grade) vs. Hilda | TX-ASC-20261125-012 #0013 |
 
-222 fights.
+223 fights.

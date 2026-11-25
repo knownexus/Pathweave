@@ -2016,3 +2016,10 @@ Continuing from CP039 (sources: `TX-ASC-20261108-001`–`-006` (owner export, 55
 3. The family domain designed and begun (about ten subjective days of work).
 4. The Wardens and Tonken; dress shopping with Art.
 5. **Endpoint (`ALT-CP-20261124-071`):** Phill's unanswered turn with Art.
+
+## 25 November — ALT-SYNC-20261125-160 / ALT-CP-20261125-072 (sources `TX-ASC-20261125-001`–`-020`, callbacks 314–317)
+1. Art and Mira kiss; Novi chooses to tour factions; the Pantheon of Life; the Valhal gate.
+2. Gudrun, the Vex partnership, the Vanguard prototypes, blind appraisal.
+3. Phill becomes Bill; Team Anxiety; the assessment; Hearth Hall; plants; the reception; chess.
+4. Phill – Valhal arrives with 200 Vanguard sets (about two Library months).
+5. **Endpoint (`ALT-CP-20261125-072`):** the demonstration is about to begin in the reception hall. The export is rotated (`12_TRANSCRIPT_INDEX.md`).

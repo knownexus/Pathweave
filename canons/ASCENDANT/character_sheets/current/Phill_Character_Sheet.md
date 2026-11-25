@@ -289,3 +289,8 @@ Apply the current Character Bible and Relationship Map identity/relationship loc
 
 ## Multiple bodies — rules (24 Nov 2026)
 - One Phill, many bodies labelled `Phill – <person or place>`; live shared awareness within one time rate, buffered digests across rates; roster in the saved scene. `07a` §27.
+
+## 25 November — ALT-SYNC-20261125-160
+- **Ten body groups, 408 bodies** (Library 399 at 500 threads and 300:1; Aeon and training hall 100,000 each; Pantheon of Life 79,232; Mira and Art 4,096; Umbra, Eve, Villy 2,048 each; Phill – Valhal 500; Bill 2,048).
+- **Bill:** a permanent separate persona at Valhal (D-grade human, level 103; restricted stats, one-thread coordination); Valdemar, Gudrun and Umbra know. Callbacks 314–317.
+- Vanguard prototypes shown to Brynja's team; 200 free sets offered for a field trial; told Gudrun he is marrying Umbra.

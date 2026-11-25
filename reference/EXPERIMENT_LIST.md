@@ -248,5 +248,9 @@
 | EXP-ASC-0240 | Assembling the relationships between locations with shadows | craft | completed; became [Architecture of the Shadowbound World] (owner canon) | Phill | TX-ASC-20261124-023 #0022 |
 | EXP-ASC-0241 | Throwing Minaga to lend him a crafting skill | test | completed | Phill, Minaga (consenting) | TX-ASC-20261124-024 #0009 |
 | EXP-ASC-0242 | The Hearth Between Worlds: 100 Phills building a 40 km domain at 300:1 | craft (ongoing) | foundations built; ecology pending | Phill (100 bodies) | TX-ASC-20261124-026 #0019 |
+| EXP-ASC-0243 | Chess against Valdemar and Gudrun, with the strength held back | demonstration | completed | Phill (as Bill), Valdemar, Gudrun | TX-ASC-20261125-019 #0027 |
+| EXP-ASC-0244 | Blind appraisal of the Vanguard prototypes | assessment | completed | Astrid (assessor), Eira, Brynja, Phill | TX-ASC-20261125-010 #0011 |
+| EXP-ASC-0245 | Passing as a D-grade: single-thread coordination | ability | completed | Phill (as Bill) | TX-ASC-20261125-012 #0019 |
+| EXP-ASC-0246 | Translating plants for Team Anxiety | ability | completed | Phill (as Bill), Lyrien, Ingrid, Erik | TX-ASC-20261125-017 #0015 |
 
-242 entries.
+246 entries.

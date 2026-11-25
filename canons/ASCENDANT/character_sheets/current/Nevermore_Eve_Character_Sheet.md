@@ -111,3 +111,6 @@ Established Vex icon: **🏰** (`> 🏰 **Eve:** text`).
 
 ## 23 November — ALT-SYNC-20261123-157
 - Defended Phill's cognition; reconciled; Phill's body spoke to her.
+
+## 25 November — ALT-SYNC-20261125-160
+- Asked by Phill to contact Gudrun as Commercial and Partnerships Executive about an exploratory Vex–Valhal partnership (independence preserved, no political endorsement). Callback 315.

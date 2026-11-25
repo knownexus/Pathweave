@@ -1,6 +1,6 @@
 # Project Vanguard — pilot equipment programme
 
-**BRANCH GUARD:** ASCENDANT only. Reference dossier; File 05 and higher canon authority win.
+**BRANCH GUARD:** ASCENDANT persistent canon only. Never use this file to update ROOT. Reference dossier; File 05 and higher canon authority win.
 
 ## Current status
 
