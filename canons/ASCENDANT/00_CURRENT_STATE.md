@@ -3,10 +3,10 @@
 **BRANCH GUARD:** ASCENDANT persistent canon only. Never use this state to update ROOT.
 
 
-**Current checkpoint:** `ALT-CP-20261125-073` — Aeon's study with Aeon (the active scene); Phill's other bodies are elsewhere
+**Current checkpoint:** `ALT-CP-20261125-073` — Aeon's study (the active scene); Phill's other bodies are elsewhere
 **Latest sync attempt:** `ALT-SYNC-20261125-161` — PARTIAL (owner exports `TX-ASC-20261125-001`..`-040` indexed; older provenance remains unresolved).
 **Last complete safe-canon sync:** `ALT-SYNC-20261022-033`.
-**Saved endpoint:** `TX-ASC-20261125-040` msg 0006, **Aeon's study with Aeon**. Phill's inert Eidolic extension now reads as a candidate atemporal structure; Aeon asks him to try again to alter it. Phill's other bodies are elsewhere (see below).
+**Saved endpoint:** `TX-ASC-20261125-040` msg 0006, **Aeon's study**. Phill's inert Eidolic extension now reads as a candidate atemporal structure; Aeon asks him to try again to alter it. Phill's other bodies are elsewhere (see below).
 **Provenance:** exact indexed transcripts `TX-ASC-20261125-001`..`-020` (callbacks 314–317, a rotated export) and `-021`..`-040` (callbacks 318–321), continuing `ALT-CP-20261124-071`.
 
 ## Resume instruction — ALT-SYNC-20261125-161
@@ -20,7 +20,7 @@
 | Label | Threads | Bodies | Where | Time rate | With | Doing | Mode | Last message |
 |---|---:|---:|---|---|---|---|---|---|
 | Phill – Aeon | 100,000 | 1 | Aeon's study | 1:1 | Aeon | time experiments: an atemporal extension | focus | `TX-ASC-20261125-040` 0006 |
-| Phill – Villy and Minaga | 2,048 | 1 | Minaga's labyrinth (Mirror Gallery) | 1:1 | Villy, Minaga | seeking the seventh room | active | `TX-ASC-20261125-040` 0006 |
+| Phill – Villy and Minaga | 2,048 | 1 | Minaga's labyrinth (Mirror Gallery) | 1:1 | Villy, Minaga | seeking the seventh room (turn pending) | paused | `TX-ASC-20261125-040` 0006 |
 | Phill – Bill | 2,048 | 1 | Hearth Hall, Valhal | 1:1 | — | bread proofing; awaiting breakfast and Hilda's talk with Gudrun | independent | `TX-ASC-20261125-036` 0002 |
 | Phill – Mira and Art | 4,096 | 1 | home with Mira | 1:1 | Mira, Art | weaving Eidolic dresses for the engagement | active | `TX-ASC-20261125-038` 0004 |
 | Phill – Umbra | 2,048 | 1 | the Hearth Between Worlds | 1:1 | Umbra | invitations (Minaga allowance) | active | `TX-ASC-20261125-038` 0004 |

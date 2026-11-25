@@ -199,3 +199,8 @@ Preserved verbatim in `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20
 **Status:** PARTIAL. Next sequence `074`.
 **Present:** Phill and Aeon.
 **Resume:** Aeon's study; see `00_CURRENT_STATE.md` for the roster (491,520 threads, 408 bodies) and the exact endpoint.
+
+## ALT-SYNC-20261125-162 — Resume-location wording aligned (no story change)
+**Status:** PARTIAL (maintenance merged). **Source:** owner report in chat (2026-11-25): the loader returned `SCENE_UNRESOLVED — Active Resume instruction location conflicts` after `-161`, with two pending actions (Phill – Villy and Minaga solving the seventh room; Phill – Aeon moving the atemporal extension).
+- `00_CURRENT_STATE.md` leads every location field with the identical place, **Aeon's study** (checkpoint line, Saved endpoint, Location, Exact endpoint). Phill – Villy and Minaga is now **paused** (turn pending, in Minaga's labyrinth) so only one scene is active. Both pending actions remain valid; resume with Aeon's study first.
+**Targets:** `00_CURRENT_STATE.md`. Checkpoint `ALT-CP-20261125-073` retained; next checkpoint sequence `074`.
