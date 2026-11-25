@@ -72,6 +72,10 @@
 | **Kestrel** | Phill / assassin or specialist hunter | Mythical (target) | Proposed — OOC design only; unbuilt |
 | **Twin Verdict** | Phill; only if he chooses to reforge his present blades | Divine (target) | Proposed — OOC design only; unbuilt |
 
+| **Vanguard Shortsword** (VX-VG-006-P001) | Vex Inc project / Phill | Not established; Legendary D-grade proposed | Done off-screen (owner ruling, 24 Nov) |
+| **Vanguard Sentinel** (VX-VG-004-P001) | Vex Inc project / Phill | Not established; Legendary D-grade proposed | Done off-screen (one complete set; owner ruling, 24 Nov) |
+| **Project Vanguard** | Vex Inc | — | Active — independent reproduction research |
+
 ## Part 2 — Equipment and items
 
 ### Phill's own gear
@@ -691,3 +695,9 @@ A spatially compressed expedition shelter contained within a small reinforced me
 
 ## The Hearth Between Worlds — ALT-SYNC-20261124-159
 - **Family domain** (Phill, Umbra, Novi): 40 km; mountains, forests, lakes, coast (the Silvermere, Hearth Valley); manor with separate offices; Novi's own grounds; **the Wayhouse** (isolated transit architecture); protections kept apart from daily life; household covenants with equal shared and independent personal authority. Built by about 100 Phill bodies at 300:1 (about ten subjective days so far) with [The First Stone of a Sovereign Work] and [Architecture of the Shadowbound World]. Ecology with three Pantheon Wardens and Tonken; family tree Everroot. `EXP-ASC-0242`, callbacks 311–313.
+
+
+## Project Vanguard — owner ruling (24 Nov 2026)
+
+Owner ruling, 24 Nov 2026 (this chat): Phill has already produced one Vanguard Shortsword prototype (VX-VG-006-P001) and one complete Vanguard Sentinel prototype (VX-VG-004-P001). Project Vanguard is active; Phill is refining the process so that manufacture and specialist finishing no longer require his participation. No independent reproduction, commercial release, or new skill/progression is established. D-grade and Legendary are proposed reference-prototype specifications, not verified System assessments.
+See `../vex_inc/10_PROJECT_VANGUARD.md` for proposed descriptions and remaining designs.

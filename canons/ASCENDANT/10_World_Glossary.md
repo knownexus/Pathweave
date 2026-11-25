@@ -698,3 +698,6 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 - **The Hearth Between Worlds** — Phill, Umbra and Novi's 40 km family domain (manor, Novi's grounds, the Wayhouse transit house, the Silvermere, Hearth Valley). (`TX-ASC-20261124-026`–`-029`)
 - **Everroot** — the planned family tree. **Dwayne** — the first rock. (`-028`)
 - **Training Phill, ForemanPhill, BushPhill, FurniturePhill** — labels for bodies in these scenes. (`-025`, `-028`, `-030`)
+
+## Additions — 24 November 2026: owner-adopted Valhal design
+- **Valhal** — Valdemar's faction; adopted Pathweave design as a distributed civilisation of halls, settlements, craftspeople, educators and warriors. Values voluntary challenge, fellowship, self-mastery and demonstrated competence. The dedicated [Valhal reference index](valhal/00_VALHAL_INDEX.md) distinguishes established facts, adopted original worldbuilding, provisional institutional names and open items. The Council of the Great Halls and Hall of Learning and Trials are adopted design concepts with provisional names; no specific offices are assigned to Gudrun, and no visit or enrollment for Novi is recorded by this addition. Not a claim about published book canon.
