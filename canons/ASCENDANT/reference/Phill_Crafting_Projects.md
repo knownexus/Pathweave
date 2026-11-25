@@ -74,7 +74,7 @@
 
 | **Vanguard Shortsword** (VX-VG-006-P001) | Vex Inc project / Phill | Not established; Legendary D-grade proposed | Done off-screen (owner ruling, 24 Nov); presented 25 Nov as Epic, 2.4m MC |
 | **Vanguard Sentinel** (VX-VG-004-P001) | Vex Inc project / Phill | Not established; Legendary D-grade proposed | Done off-screen (one complete set; owner ruling, 24 Nov); presented 25 Nov as Epic, 5.6m MC |
-| **Project Vanguard** | Vex Inc | — | Active — 200 production-grade sets (100 D, 100 C) made without Phill's skills (25 Nov); field trial at Valhal pending |
+| **Project Vanguard** | Vex Inc | — | Active — 200 production-grade sets (100 D, 100 C) made without Phill's skills, every catalogue item included, paid from Phill's personal resources (25 Nov); field trial at Valhal pending |
 
 ## Part 2 — Equipment and items
 
