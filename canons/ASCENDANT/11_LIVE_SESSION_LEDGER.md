@@ -210,4 +210,4 @@ Preserved verbatim in `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20
 
 
 ## ALT-SYNC-20261125-164 — Location correction (no story change)
-**Status:** PARTIAL (maintenance merged). **Source:** owner, 25 Nov: Phill and Aeon are in **Phill's study in Phill's facility**, not Aeon's. `00_CURRENT_STATE.md` and `registry/` now use `LOC-phill-study` ("Phill's study", inside Phill's private facility) in the checkpoint line, Saved endpoint, Location, Exact endpoint and the Phill – Aeon roster row. Checkpoint `ALT-CP-20261125-073` retained; next checkpoint sequence `074`.
+**Status:** PARTIAL (maintenance merged). **Source:** owner, 25 Nov: Phill and Aeon are in **Phill's study in Phill's facility**, not Aeon's (Aeon has his own study, kept as `LOC-aeons-study`; all the recent experiments are in Phill's). `00_CURRENT_STATE.md` and `registry/` now use `LOC-phill-study` ("Phill's study", inside Phill's private facility) in the checkpoint line, Saved endpoint, Location, Exact endpoint and the Phill – Aeon roster row. Checkpoint `ALT-CP-20261125-073` retained; next checkpoint sequence `074`.

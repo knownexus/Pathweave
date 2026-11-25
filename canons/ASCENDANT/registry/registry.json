@@ -258,6 +258,19 @@
       "path": "Villy's Divine Realm > Artemis and Phill's Divine-Realm home"
     },
     {
+      "id": "LOC-aeons-study",
+      "name": "Aeon's study",
+      "aliases": [
+        "Aeon's lab",
+        "Aeon's room"
+      ],
+      "kind": "room",
+      "status": "established",
+      "source": "ALT-CP-20261124-071 roster; earlier lessons",
+      "note": "Aeon's own study (owner, 25 Nov). The recent atemporal-extension experiments happen in Phill's study, not here. Its parent realm is not stated.",
+      "path": "Aeon's study"
+    },
+    {
       "id": "LOC-phill-study",
       "name": "Phill's study",
       "aliases": [

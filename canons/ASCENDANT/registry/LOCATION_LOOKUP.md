@@ -21,6 +21,7 @@
 | ID | Name | Aliases | Path | Kind | Status | Bodies here | Source / note |
 |---|---|---|---|---|---|---|---|
 | `LOC-art-dress-shop` | a dress shop | the dress shop | a dress shop | venue | unstated | — | TX-ASC-20261124-030; Shop not named; location unstated. |
+| `LOC-aeons-study` | Aeon's study | Aeon's lab; Aeon's room | Aeon's study | room | established | — | ALT-CP-20261124-071 roster; earlier lessons; Aeon's own study (owner, 25 Nov). The recent atemporal-extension experiments happen in Phill's study, not here. Its parent realm is not stated. |
 | `LOC-mira-home` | Mira's home | home with Mira; at home with Mira | Mira's home | building | established | Phill – Mira and Art | TX-ASC-20261125-004 0008 |
 | `LOC-nevermore` | Nevermore | the Nevermore | Nevermore | realm | established | — | canon |
 | `LOC-phill-facility` | Phill's private facility | Phill's facility; the research facility; Phill's private library and research facility; home away from home | Phill's private facility | building | established | — | reference/Phill_Private_Library_and_Research_Facility.md |

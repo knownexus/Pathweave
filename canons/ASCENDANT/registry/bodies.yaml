@@ -17,7 +17,8 @@ bodies:
     last_message: TX-ASC-20261125-040 0006
     with: [CHR-aeon]
     history:
-      - {cp: ALT-CP-20261124-071, location: LOC-phill-study, note: "time-magic lessons (location corrected by the owner, 25 Nov)"}
+      - {cp: ALT-CP-20261124-071, location: LOC-aeons-study, note: "time-magic lessons in Aeon's study"}
+      - {cp: ALT-CP-20261125-073, location: LOC-phill-study, note: "experiments in Phill's study (owner: all recent experiments are there)"}
   - id: BODY-villy-minaga
     label: Phill – Villy and Minaga
     threads: 2048
