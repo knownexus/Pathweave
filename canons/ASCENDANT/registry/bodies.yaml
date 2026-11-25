@@ -1,0 +1,112 @@
+# Body registry — where each body of Phill is. EDIT FREELY when a body moves, then run:
+#   python3 control/tools/scene_registry.py --write && python3 control/tools/scene_registry.py --check
+# or move one with the helper (also records history):
+#   python3 control/tools/scene_registry.py --move BODY-aeon LOC-aeons-study --cp ALT-CP-20261125-074 --note "why"
+# `label` and `threads`/`count`/`mode`/`last_message` must match the state's Body roster row (check enforces this).
+# `with` lists the other characters present (character IDs); the focus body's `with` becomes the scene's Present line.
+# Exactly ONE body has mode: focus. Modes: focus | active | automated | paused | independent.
+# `history` is a log, oldest first: {cp: checkpoint, location: LOC id, note: text}.
+bodies:
+  - id: BODY-aeon
+    label: Phill – Aeon
+    threads: 100000
+    count: 1
+    time_rate: "1:1"
+    location: LOC-aeons-study
+    mode: focus
+    last_message: TX-ASC-20261125-040 0006
+    with: [CHR-aeon]
+    history:
+      - {cp: ALT-CP-20261124-071, location: LOC-aeons-study, note: "time-magic lessons"}
+  - id: BODY-villy-minaga
+    label: Phill – Villy and Minaga
+    threads: 2048
+    count: 1
+    time_rate: "1:1"
+    location: LOC-mirror-gallery
+    mode: active
+    last_message: TX-ASC-20261125-040 0006
+    with: [CHR-villy, CHR-minaga]
+    history:
+      - {cp: ALT-CP-20261124-071, location: LOC-minagas-labyrinth, note: "Minaga's labyrinth research"}
+      - {cp: ALT-CP-20261125-073, location: LOC-mirror-gallery, note: "exploring the Mirror Gallery"}
+  - id: BODY-bill
+    label: Phill – Bill
+    threads: 2048
+    count: 1
+    time_rate: "1:1"
+    location: LOC-hearth-hall
+    mode: independent
+    last_message: TX-ASC-20261125-036 0002
+    with: []
+    history:
+      - {cp: ALT-CP-20261125-072, location: LOC-academy-reception-hall, note: "Bill at the welcoming reception"}
+      - {cp: ALT-CP-20261125-073, location: LOC-hearth-hall, note: "home after Hilda; bread proofing"}
+  - id: BODY-mira-art
+    label: Phill – Mira and Art
+    threads: 4096
+    count: 1
+    time_rate: "1:1"
+    location: LOC-mira-home
+    mode: active
+    last_message: TX-ASC-20261125-038 0004
+    with: [CHR-mira, CHR-art]
+    history:
+      - {cp: ALT-CP-20261124-071, location: LOC-art-dress-shop, note: "Phill – Art in the dress shop; Phill – Mira at home (merged 25 Nov)"}
+      - {cp: ALT-CP-20261125-073, location: LOC-mira-home, note: "merged body at Mira's home"}
+  - id: BODY-umbra
+    label: Phill – Umbra
+    threads: 2048
+    count: 1
+    time_rate: "1:1"
+    location: LOC-hearth-between-worlds
+    mode: active
+    last_message: TX-ASC-20261125-038 0004
+    with: [CHR-umbra]
+    history:
+      - {cp: ALT-CP-20261124-071, location: LOC-hearth-between-worlds, note: "with Umbra and Novi"}
+  - id: BODY-eve
+    label: Phill – Eve
+    threads: 2048
+    count: 1
+    time_rate: "1:1"
+    location: LOC-eve-reading
+    mode: active
+    last_message: TX-ASC-20261125-039 0004
+    with: [CHR-eve]
+    history:
+      - {cp: ALT-CP-20261124-071, location: LOC-eve-reading, note: "reading together"}
+  - id: BODY-training-hall
+    label: Phill – training hall
+    threads: 100000
+    count: 1
+    time_rate: "300:1"
+    location: LOC-training-hall
+    mode: automated
+    last_message: TX-ASC-20261125-036 0004
+    with: [CHR-jake, CHR-artemis]
+    history:
+      - {cp: ALT-CP-20261124-071, location: LOC-training-hall, note: "two subjective years of training"}
+  - id: BODY-library
+    label: Phill – Library
+    threads: 200000
+    count: 400
+    time_rate: "300:1"
+    location: LOC-phill-library
+    mode: automated
+    last_message: TX-ASC-20261125-036 0004
+    with: []
+    history:
+      - {cp: ALT-CP-20261124-071, location: LOC-hearth-between-worlds, note: "as the builders (100 bodies) designing and building the domain"}
+      - {cp: ALT-CP-20261125-072, location: LOC-phill-library, note: "400 researchers on Project Vanguard"}
+  - id: BODY-tonken-wardens
+    label: Phill – Tonken and Wardens
+    threads: 79232
+    count: 1
+    time_rate: "1:1"
+    location: LOC-hearth-between-worlds
+    mode: automated
+    last_message: TX-ASC-20261125-037 0002
+    with: [CHR-tonken, CHR-novi]
+    history:
+      - {cp: ALT-CP-20261124-071, location: LOC-domain-cliff, note: "ecology with Tonken and the Wardens"}

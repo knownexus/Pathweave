@@ -48,4 +48,15 @@
 
 **Continuing context:** Phill has **491,520** comfortable cognitive threads under the independent coordination architecture developed with Eve; she holds the rollback interface. Phill remains Eidolon (A) 500 / Assassin of the Unseen Conclusion 500 / Maker of Independent Foundations 500; native **3,131,268**, effective **3,191,485** (File 02 wins). Mira remains **349/349/349**. Outstanding: the engagement announcement and garden reception (a few real hours away); Bill's 07:30 breakfast with Valdemar, Gudrun and Hilda and 08:30 class; Hilda's talk with Gudrun; Vanguard field trial and Brynja's assessment; the Vex–Valhal partnership and VASC; Novi's tour; Dina; Caleb prank; Aven's lessons; Umbra's model spar persist. Prior memory seals, relationships, covenants, known names and privacy remain unchanged. Real names in this private setting; Jake means Jake Thayne. Umbra says "darling"/"love" only to Phill; Villy is cunning Vilastromoz, and Valdemar is human.
 
+**Scene IDs** (generated from `registry/bodies.yaml` by `control/tools/scene_registry.py --write`; edit the registry, not this block):
+
+```yaml
+scene:
+  checkpoint: ALT-CP-20261125-073
+  location_id: LOC-aeons-study
+  focus_body: BODY-aeon
+  present: [CHR-phill, CHR-aeon]
+  endpoint: TX-ASC-20261125-040#0006
+```
+
 **Exact endpoint** `TX-ASC-20261125-040` msg 0006 (Aeon's study): Aeon, over Phill's new extension: "Try that again. If it responds now, despite possessing no detectable intrinsic temporal progression, then we will have something quite extraordinary to investigate." Phill's turn. No recap or advancement beyond it.

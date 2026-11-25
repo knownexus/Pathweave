@@ -204,3 +204,7 @@ Preserved verbatim in `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20
 **Status:** PARTIAL (maintenance merged). **Source:** owner report in chat (2026-11-25): the loader returned `SCENE_UNRESOLVED — Active Resume instruction location conflicts` after `-161`, with two pending actions (Phill – Villy and Minaga solving the seventh room; Phill – Aeon moving the atemporal extension).
 - The owner aligned `00_CURRENT_STATE.md` on main (`917004c`): the checkpoint line, Saved endpoint, Location and Exact endpoint all lead with the identical place, **Aeon's study**; "Privacy" is its own line. Both pending actions remain valid; resume with Aeon's study first. **Keep this pattern.**
 **Targets:** `00_CURRENT_STATE.md`. Checkpoint `ALT-CP-20261125-073` retained; next checkpoint sequence `074`.
+
+## ALT-SYNC-20261125-163 — Scene, location and body registry (tooling; no story change)
+**Status:** PARTIAL (maintenance merged). Adds `registry/locations.yaml`, `characters.yaml`, `bodies.yaml`, a generated `LOCATION_LOOKUP.md` and a **Scene IDs** block in `00_CURRENT_STATE.md`; `control/tools/scene_registry.py --check` (also run by the validator) fails if the checkpoint line, Saved endpoint, Location, Exact endpoint, Present line or roster disagree with the registry. Edit the registry, not the generated block. Checkpoint `ALT-CP-20261125-073` retained; next checkpoint sequence `074`.
+
