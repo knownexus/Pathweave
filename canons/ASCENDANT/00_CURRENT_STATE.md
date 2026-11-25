@@ -3,15 +3,17 @@
 **BRANCH GUARD:** ASCENDANT persistent canon only. Never use this state to update ROOT.
 
 
-**Current checkpoint:** `ALT-CP-20261125-073` — Aeon's study with Aeon (the active scene); Phill's other bodies are elsewhere
+**Current checkpoint:** `ALT-CP-20261125-073` — Aeon's study (the active scene); Phill's other bodies are elsewhere
 **Latest sync attempt:** `ALT-SYNC-20261125-161` — PARTIAL (owner exports `TX-ASC-20261125-001`..`-040` indexed; older provenance remains unresolved).
 **Last complete safe-canon sync:** `ALT-SYNC-20261022-033`.
-**Saved endpoint:** `TX-ASC-20261125-040` msg 0006, **Aeon's study with Aeon**. Phill's inert Eidolic extension now reads as a candidate atemporal structure; Aeon asks him to try again to alter it. Phill's other bodies are elsewhere (see below).
+**Saved endpoint:** `TX-ASC-20261125-040` msg 0006, **Aeon's study**. Phill's inert Eidolic extension now reads as a candidate atemporal structure; Aeon asks him to try again to alter it. Phill's other bodies are elsewhere (see below).
 **Provenance:** exact indexed transcripts `TX-ASC-20261125-001`..`-020` (callbacks 314–317, a rotated export) and `-021`..`-040` (callbacks 318–321), continuing `ALT-CP-20261124-071`.
 
 ## Resume instruction — ALT-SYNC-20261125-161
 
-**Location:** Aeon's study. Private: real names.
+**Location:** Aeon's study
+
+**Privacy:** Private: real names.
 
 **Present:** Phill and Aeon.
 
@@ -46,4 +48,4 @@
 
 **Continuing context:** Phill has **491,520** comfortable cognitive threads under the independent coordination architecture developed with Eve; she holds the rollback interface. Phill remains Eidolon (A) 500 / Assassin of the Unseen Conclusion 500 / Maker of Independent Foundations 500; native **3,131,268**, effective **3,191,485** (File 02 wins). Mira remains **349/349/349**. Outstanding: the engagement announcement and garden reception (a few real hours away); Bill's 07:30 breakfast with Valdemar, Gudrun and Hilda and 08:30 class; Hilda's talk with Gudrun; Vanguard field trial and Brynja's assessment; the Vex–Valhal partnership and VASC; Novi's tour; Dina; Caleb prank; Aven's lessons; Umbra's model spar persist. Prior memory seals, relationships, covenants, known names and privacy remain unchanged. Real names in this private setting; Jake means Jake Thayne. Umbra says "darling"/"love" only to Phill; Villy is cunning Vilastromoz, and Valdemar is human.
 
-**Exact endpoint** `TX-ASC-20261125-040` msg 0006 (in Aeon's study): Aeon, over Phill's new extension: "Try that again. If it responds now, despite possessing no detectable intrinsic temporal progression, then we will have something quite extraordinary to investigate." Phill's turn. No recap or advancement beyond it.
+**Exact endpoint** `TX-ASC-20261125-040` msg 0006 (Aeon's study): Aeon, over Phill's new extension: "Try that again. If it responds now, despite possessing no detectable intrinsic temporal progression, then we will have something quite extraordinary to investigate." Phill's turn. No recap or advancement beyond it.
