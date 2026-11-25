@@ -1,0 +1,76 @@
+# Location registry — every known place, one entry each. EDIT FREELY, then run:
+#   python3 control/tools/scene_registry.py --write   (regenerates LOCATION_LOOKUP.md and the state's Scene IDs block)
+#   python3 control/tools/scene_registry.py --check   (validates; CI runs this too)
+#
+# id       LOC-lower-case-words, never reused or renumbered; rename the `name`, not the id
+# name     the canonical display name: write this in the state's Location / Saved endpoint / Exact endpoint
+# aliases  every other spelling the story or state may use; an alias may belong to ONE location only
+# parent   the id of the place that contains this one (omit for top level)
+# kind     realm | domain | city | district | building | room | area | venue | unspecified
+# status   established (on page) | design (adopted design, not yet on page) | inferred (best reading) | unstated
+# source   where it comes from (TX package / file);  note  free text for corrections
+locations:
+  # ---- Phill's own places
+  - {id: LOC-hearth-between-worlds, name: The Hearth Between Worlds, aliases: [Hearth Between Worlds, the family domain, Phill's personal domain, the domain, the family home], kind: domain, status: established, source: "TX-ASC-20261124-026..029", note: "40 km private realm for Phill, Umbra and Novi. 'Phill's personal domain' (owner, 25 Nov) is treated as the same place: INFERRED, correct if they differ."}
+  - {id: LOC-hearth-manor, name: The Manor, aliases: [the family manor, central residence], parent: LOC-hearth-between-worlds, kind: building, status: established, source: "TX-ASC-20261124-026"}
+  - {id: LOC-novis-grounds, name: Novi's grounds, aliases: [Novi's part of the domain], parent: LOC-hearth-between-worlds, kind: area, status: established, source: "TX-ASC-20261124-026"}
+  - {id: LOC-wayhouse, name: The Wayhouse, aliases: [the transit house], parent: LOC-hearth-between-worlds, kind: building, status: established, source: "TX-ASC-20261124-026"}
+  - {id: LOC-silvermere, name: The Silvermere, aliases: [Silvermere], parent: LOC-hearth-between-worlds, kind: area, status: established, source: "TX-ASC-20261124-026"}
+  - {id: LOC-hearth-valley, name: Hearth Valley, parent: LOC-hearth-between-worlds, kind: area, status: established, source: "TX-ASC-20261124-026"}
+  - {id: LOC-domain-cliff, name: the cliff over the domain, aliases: [cliff over the domain], parent: LOC-hearth-between-worlds, kind: area, status: established, source: "TX-ASC-20261124-030"}
+  - {id: LOC-phill-facility, name: Phill's private facility, aliases: [Phill's facility, the research facility, Phill's private library and research facility, home away from home], kind: building, status: established, source: "reference/Phill_Private_Library_and_Research_Facility.md"}
+  - {id: LOC-phill-library, name: the Library, aliases: [Phill's library, the library], parent: LOC-phill-facility, kind: room, status: established, source: "Project Vanguard research; 300:1"}
+  - {id: LOC-training-hall, name: the training hall, aliases: [training hall, Phill's training room], parent: LOC-phill-facility, kind: room, status: established, source: "TX-ASC-20261124-026; 300:1"}
+  - {id: LOC-research-corridor, name: the research corridor, parent: LOC-phill-facility, kind: area, status: established, source: "reference/Phill_Private_Library_and_Research_Facility.md"}
+  - {id: LOC-phill-alchemy-lab, name: Phill's alchemy lab, parent: LOC-phill-facility, kind: room, status: established, source: "reference/Phill_Private_Library_and_Research_Facility.md"}
+  - {id: LOC-botanical-garden, name: the botanical garden, aliases: [hydroponics garden], parent: LOC-phill-facility, kind: room, status: established, source: "reference/Phill_Private_Library_and_Research_Facility.md"}
+  - {id: LOC-visitors-wing, name: the visitors wing, aliases: [the family suite], parent: LOC-phill-facility, kind: area, status: established, source: "reference/Phill_Private_Library_and_Research_Facility.md"}
+  # ---- Divine Realms
+  - {id: LOC-villys-divine-realm, name: Villy's Divine Realm, aliases: [Villy's realm, the Divine Realm], kind: realm, status: established, source: "TX-ASC-20261124-024..026"}
+  - {id: LOC-minagas-labyrinth, name: Minaga's labyrinth, aliases: [Minaga's experimental labyrinth, the labyrinth], parent: LOC-villys-divine-realm, kind: area, status: established, source: "TX-ASC-20261125-037..040"}
+  - {id: LOC-labyrinth-start-chamber, name: the labyrinth's starting chamber, aliases: [the circular starting chamber, the starting chamber], parent: LOC-minagas-labyrinth, kind: room, status: established, source: "TX-ASC-20261125-037"}
+  - {id: LOC-mirror-gallery, name: the Mirror Gallery, aliases: [Mirror Gallery, Minaga's labyrinth (Mirror Gallery)], parent: LOC-minagas-labyrinth, kind: room, status: established, source: "TX-ASC-20261125-039..040"}
+  - {id: LOC-labyrinth-seventh-room, name: the seventh room, aliases: [seventh room], parent: LOC-minagas-labyrinth, kind: room, status: established, source: "TX-ASC-20261125-038 0003", note: "Phill says he stands in it; Minaga says 'getting warmer', so its status is disputed."}
+  - {id: LOC-artemis-home, name: Artemis and Phill's Divine-Realm home, aliases: [Artemis's home, the Divine-Realm home], parent: LOC-villys-divine-realm, kind: building, status: established, source: "reference/Divine_Realm_Homes.md"}
+  - {id: LOC-aeons-study, name: Aeon's study, aliases: [Aeon's lab, Aeon's room], kind: room, status: established, source: "ALT-CP-20261124-071 roster; earlier lessons", note: "Aeon's own study (owner, 25 Nov). The recent atemporal-extension experiments happen in Phill's study, not here. Its parent realm is not stated."}
+  - {id: LOC-phill-study, name: Phill's study, aliases: [the study, Phill's study in Phill's facility, Phill's facility study], parent: LOC-phill-facility, kind: room, status: established, source: "reference/Phill_Private_Library_and_Research_Facility.md; TX-ASC-20261125-039..040", note: "Owner correction 25 Nov: Phill and Aeon are in Phill's study, not Aeon's. Circular study with writing desks; Phill's Desolation dome can hold 300:1 inside it."}
+  - {id: LOC-mira-home, name: Mira's home, aliases: [home with Mira, at home with Mira], kind: building, status: established, source: "TX-ASC-20261125-004 0008"}
+  - {id: LOC-eve-reading, name: reading with Eve, aliases: [Eve's reading room], kind: unspecified, status: unstated, source: "TX-ASC-20261124-012 0006", note: "Where Phill and Eve read is not stated; replace with a real place when known."}
+  - {id: LOC-art-dress-shop, name: a dress shop, aliases: [the dress shop], kind: venue, status: unstated, source: "TX-ASC-20261124-030", note: "Shop not named; location unstated."}
+  # ---- Valhal
+  - {id: LOC-valhal, name: Valhal, aliases: [Valhal city, the capital of Valhal], kind: city, status: established, source: "valhal/00_VALHAL_INDEX.md; TX-ASC-20261125-005.."}
+  - {id: LOC-valhal-great-gate, name: the Great Gate, aliases: [Valhal's Great Gate, Valhal Gate, the gates of Valhal], parent: LOC-valhal, kind: area, status: established, source: "TX-ASC-20261125-003; -005"}
+  - {id: LOC-hearth-quarter, name: the Hearth Quarter, aliases: [Hearth Quarter], parent: LOC-valhal, kind: district, status: established, source: "TX-ASC-20261125-007"}
+  - {id: LOC-iron-quarter, name: the Iron Quarter, aliases: [Iron Quarter], parent: LOC-valhal, kind: district, status: established, source: "TX-ASC-20261125-009"}
+  - {id: LOC-iron-quarter-workshop, name: Brynja's workshop, aliases: [the Iron Quarter workshop, the inspection table], parent: LOC-iron-quarter, kind: building, status: established, source: "TX-ASC-20261125-009..010", note: "Where Vanguard was inspected; exact venue label not given."}
+  - {id: LOC-valhal-academy, name: the Valhal Academy, aliases: [the Academy, Academy, Valhal's Academy], parent: LOC-valhal, kind: building, status: established, source: "valhal/04; TX-ASC-20261125-011.."}
+  - {id: LOC-academy-reception-hall, name: the Academy's welcoming reception hall, aliases: [the reception hall, the Academy reception, the Academy's reception hall, the welcoming reception, welcoming reception hall], parent: LOC-valhal-academy, kind: room, status: established, source: "TX-ASC-20261125-003; -019..020; -001..004"}
+  - {id: LOC-academy-training-grounds, name: the Academy training grounds, aliases: [the training grounds], parent: LOC-valhal-academy, kind: area, status: established, source: "TX-ASC-20261125-023"}
+  - {id: LOC-academy-reinforced-arena, name: the reinforced arena, aliases: [the arena at the Academy], parent: LOC-valhal-academy, kind: area, status: established, source: "TX-ASC-20261125-024..025"}
+  - {id: LOC-academy-assessment-space, name: the assessment space, aliases: [the admissions assessment space], parent: LOC-valhal-academy, kind: room, status: established, source: "TX-ASC-20261125-012"}
+  - {id: LOC-academy-common-room, name: the student common room, aliases: [the common room], parent: LOC-valhal-academy, kind: room, status: established, source: "TX-ASC-20261125-013"}
+  - {id: LOC-hearth-hall, name: Hearth Hall, aliases: ["Hearth Hall, Valhal"], parent: LOC-valhal, kind: building, status: established, source: "TX-ASC-20261125-014", note: "Student residence five minutes from the Academy."}
+  - {id: LOC-hearth-hall-courtyard-twelve, name: Courtyard Twelve, aliases: [courtyard twelve, Hearth Hall courtyard twelve], parent: LOC-hearth-hall, kind: area, status: established, source: "TX-ASC-20261125-014..015", note: "Rooms 121-124 around a shared kitchen, lounge and garden; Team Anxiety's home."}
+  - {id: LOC-provisions-market, name: the provisions market, aliases: [Valhal's provisions market], parent: LOC-valhal, kind: venue, status: established, source: "TX-ASC-20261125-016"}
+  - {id: LOC-homeware-shop, name: the homeware shop, aliases: [the homewares shop], parent: LOC-valhal, kind: venue, status: established, source: "TX-ASC-20261125-017", note: "Not automatically Three Pines Homewares."}
+  - {id: LOC-plant-nursery, name: the nursery, aliases: [the plant nursery], parent: LOC-valhal, kind: venue, status: established, source: "TX-ASC-20261125-017..018", note: "Not automatically Moss & Mortar Nursery."}
+  - {id: LOC-hilda-home, name: Hilda's home, aliases: [Hilda's house], parent: LOC-valhal, kind: building, status: established, source: "TX-ASC-20261125-029..032"}
+  - {id: LOC-valhal-bar, name: the Academy bar, aliases: [the bar, the tavern], parent: LOC-valhal, kind: venue, status: inferred, source: "TX-ASC-20261125-026..028", note: "The bar where Team Anxiety drank with Hilda; name and place not stated."}
+  - {id: LOC-copper-ladle, name: The Copper Ladle, parent: LOC-hearth-quarter, kind: venue, status: design, source: "valhal/03"}
+  - {id: LOC-moss-and-mortar, name: Moss & Mortar Nursery, parent: LOC-hearth-quarter, kind: venue, status: design, source: "valhal/03"}
+  - {id: LOC-open-hand-provisioners, name: The Open Hand Provisioners, parent: LOC-valhal, kind: venue, status: design, source: "valhal/03"}
+  - {id: LOC-three-pines-homewares, name: Three Pines Homewares, parent: LOC-hearth-quarter, kind: venue, status: design, source: "valhal/03"}
+  - {id: LOC-stillwater-reading-room, name: Stillwater Reading Room, parent: LOC-valhal, kind: venue, status: design, source: "valhal/03"}
+  - {id: LOC-long-measure, name: The Long Measure, parent: LOC-iron-quarter, kind: venue, status: design, source: "valhal/03"}
+  - {id: LOC-malt-lantern, name: The Malt Lantern, parent: LOC-valhal, kind: venue, status: design, source: "valhal/03"}
+  - {id: LOC-north-terrace-gardens, name: North Terrace Gardens, parent: LOC-valhal, kind: venue, status: design, source: "valhal/03"}
+  - {id: LOC-wayfarers-rest, name: The Wayfarer's Rest, parent: LOC-valhal-great-gate, kind: venue, status: design, source: "valhal/03"}
+  - {id: LOC-common-table-courtyard, name: Common Table Courtyard, parent: LOC-hearth-quarter, kind: venue, status: design, source: "valhal/03"}
+  # ---- other realms (place-level detail not yet indexed; add children as scenes use them)
+  - {id: LOC-nevermore, name: Nevermore, aliases: [the Nevermore], kind: realm, status: established, source: "canon"}
+  - {id: LOC-court-of-shadows, name: the Court of Shadows, aliases: [Court of Shadows, the Court], kind: realm, status: established, source: "court_of_shadows/"}
+  - {id: LOC-court-academy, name: the Court of Shadows Training Academy, aliases: [the Court's Academy, the Court Academy], parent: LOC-court-of-shadows, kind: building, status: established, source: "reference/Court_of_Shadows_Training_Academy.md"}
+  - {id: LOC-pantheon-of-life, name: the Pantheon of Life, aliases: [Pantheon of Life], kind: realm, status: established, source: "TX-ASC-20261124-029..030"}
+  - {id: LOC-order-of-the-malefic-viper, name: the Order of the Malefic Viper, aliases: [the Order, Order of the Malefic Viper], kind: realm, status: established, source: "canon"}
+  - {id: LOC-altmar-empire, name: the Altmar Empire, aliases: [Altmar Empire], kind: realm, status: established, source: "canon"}
+  - {id: LOC-holy-church, name: the Holy Church, aliases: [Holy Church], kind: realm, status: established, source: "canon"}

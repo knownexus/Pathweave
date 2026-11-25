@@ -1,0 +1,147 @@
+# Character registry — IDs, names and sheets. Edit freely; run control/tools/scene_registry.py --check afterwards.
+# `name` is how the state's Present line should write the character; `aliases` are other accepted spellings.
+characters:
+  - id: CHR-aeon
+    name: Aeon
+    aliases: ["Aeon Clok"]
+    sheet: character_sheets/current/Aeon_Clok_Character_Sheet.md
+  - id: CHR-arnold
+    name: Arnold
+    aliases: []
+    sheet: character_sheets/current/Arnold_Character_Sheet.md
+  - id: CHR-art
+    name: Art
+    aliases: []
+    sheet: character_sheets/current/Art_Character_Sheet.md
+  - id: CHR-arthur
+    name: Arthur
+    aliases: []
+    sheet: character_sheets/current/Arthur_Character_Sheet.md
+  - id: CHR-bill
+    name: Bill
+    aliases: []
+    sheet: character_sheets/current/Bill_Character_Sheet.md
+  - id: CHR-brynja
+    name: Brynja
+    aliases: []
+    sheet: character_sheets/current/Brynja_Character_Sheet.md
+  - id: CHR-caleb
+    name: Caleb
+    aliases: ["Caleb Thayne"]
+    sheet: character_sheets/current/Caleb_Thayne_Character_Sheet.md
+  - id: CHR-dina
+    name: Dina
+    aliases: []
+    sheet: character_sheets/current/Dina_Character_Sheet.md
+  - id: CHR-erik
+    name: Erik
+    aliases: []
+    sheet: character_sheets/current/Erik_Character_Sheet.md
+  - id: CHR-artemis
+    name: Artemis
+    aliases: ["Goddess Artemis"]
+    sheet: character_sheets/current/Goddess_Artemis_Character_Sheet.md
+  - id: CHR-gudrun
+    name: Gudrun
+    aliases: []
+    sheet: character_sheets/current/Gudrun_Character_Sheet.md
+  - id: CHR-hilda
+    name: Hilda
+    aliases: []
+    sheet: character_sheets/current/Hilda_Character_Sheet.md
+  - id: CHR-ingrid
+    name: Ingrid
+    aliases: []
+    sheet: character_sheets/current/Ingrid_Character_Sheet.md
+  - id: CHR-jake
+    name: Jake
+    aliases: ["Jake Thayne"]
+    sheet: character_sheets/current/Jake_Thayne_Character_Sheet.md
+  - id: CHR-keth
+    name: Keth
+    aliases: ["Keth Varun"]
+    sheet: character_sheets/current/Keth_Varun_Character_Sheet.md
+  - id: CHR-liora
+    name: Liora
+    aliases: []
+    sheet: character_sheets/current/Liora_Character_Sheet.md
+  - id: CHR-lyrien
+    name: Lyrien
+    aliases: []
+    sheet: character_sheets/current/Lyrien_Character_Sheet.md
+  - id: CHR-lysa-and-daren
+    name: Lysa and Daren
+    aliases: []
+    sheet: character_sheets/current/Lysa_and_Daren_Character_Sheet.md
+  - id: CHR-minaga
+    name: Minaga
+    aliases: []
+    sheet: character_sheets/current/Minaga_Character_Sheet.md
+  - id: CHR-mira
+    name: Mira
+    aliases: []
+    sheet: character_sheets/current/Mira_Character_Sheet.md
+  - id: CHR-miranda
+    name: Miranda
+    aliases: []
+    sheet: character_sheets/current/Miranda_Character_Sheet.md
+  - id: CHR-morenaga
+    name: Morenaga
+    aliases: ["Morenaga Manynaga", "Manynaga"]
+    sheet: character_sheets/current/Morenaga_Manynaga_Character_Sheet.md
+  - id: CHR-eve
+    name: Eve
+    aliases: ["Nevermore"]
+    sheet: character_sheets/current/Nevermore_Eve_Character_Sheet.md
+  - id: CHR-novi
+    name: Novi
+    aliases: []
+    sheet: character_sheets/current/Novi_Character_Sheet.md
+  - id: CHR-ori-and-vey
+    name: Ori and Vey
+    aliases: []
+    sheet: character_sheets/current/Ori_and_Vey_Character_Sheet.md
+  - id: CHR-phill
+    name: Phill
+    aliases: []
+    sheet: character_sheets/current/Phill_Character_Sheet.md
+  - id: CHR-sable
+    name: Sable
+    aliases: []
+    sheet: character_sheets/current/Sable_Character_Sheet.md
+  - id: CHR-system-entity
+    name: System Entity
+    aliases: ["The System"]
+    sheet: character_sheets/current/System_Entity_Character_Sheet.md
+  - id: CHR-tavian
+    name: Tavian
+    aliases: []
+    sheet: character_sheets/current/Tavian_Character_Sheet.md
+  - id: CHR-teren
+    name: Teren
+    aliases: ["Teren Voss"]
+    sheet: character_sheets/current/Teren_Voss_Character_Sheet.md
+  - id: CHR-tessa
+    name: Tessa
+    aliases: []
+    sheet: character_sheets/current/Tessa_Character_Sheet.md
+  - id: CHR-tonken
+    name: Tonken
+    aliases: []
+    sheet: character_sheets/current/Tonken_Character_Sheet.md
+  - id: CHR-umbra
+    name: Umbra
+    aliases: []
+    sheet: character_sheets/current/Umbra_Character_Sheet.md
+  - id: CHR-valdemar
+    name: Valdemar
+    aliases: []
+    sheet: character_sheets/current/Valdemar_Character_Sheet.md
+  - id: CHR-villy
+    name: Villy
+    aliases: []
+    sheet: character_sheets/current/Villy_Character_Sheet.md
+  - id: CHR-wyrmgod
+    name: Wyrmgod
+    aliases: []
+    sheet: character_sheets/current/Wyrmgod_Character_Sheet.md

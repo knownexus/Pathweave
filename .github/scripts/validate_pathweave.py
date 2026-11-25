@@ -508,6 +508,16 @@ if "**Body roster**" in _state:
     if "Phill –" in _present or "Phill -" in _present:
         error("Body roster: a body label appears in the saved scene's Present line")
 
+# Scene registry: location, character and body IDs must agree with the state ----
+_scene_tool = ROOT / "control/tools/scene_registry.py"
+if _scene_tool.exists():
+    _proc = subprocess.run([sys.executable, str(_scene_tool), "--check"], capture_output=True, text=True)
+    for _line in _proc.stdout.splitlines():
+        if _line.startswith("ERROR: "):
+            error("scene registry: " + _line[7:])
+    if _proc.returncode not in (0, 1):
+        error("scene registry check crashed: " + (_proc.stderr.strip().splitlines() or ["unknown error"])[-1])
+
 # Commit convention ----------------------------------------------------------
 # control/00c_Command_Reference.md §12. Pull-request runs check out a synthetic merge
 # commit, so only pushes (and local runs) are checked. A warning, never an error.
