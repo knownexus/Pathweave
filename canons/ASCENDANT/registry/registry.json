@@ -1,0 +1,1070 @@
+{
+  "schema": "pathweave-scene-registry/v1",
+  "canon": "ASCENDANT",
+  "scene": {
+    "checkpoint": "ALT-CP-20261125-073",
+    "location_id": "LOC-aeons-study",
+    "focus_body": "BODY-aeon",
+    "present": [
+      "CHR-phill",
+      "CHR-aeon"
+    ],
+    "endpoint": "TX-ASC-20261125-040#0006"
+  },
+  "locations": [
+    {
+      "id": "LOC-hearth-between-worlds",
+      "name": "The Hearth Between Worlds",
+      "aliases": [
+        "Hearth Between Worlds",
+        "the family domain",
+        "Phill's personal domain",
+        "the domain",
+        "the family home"
+      ],
+      "kind": "domain",
+      "status": "established",
+      "source": "TX-ASC-20261124-026..029",
+      "note": "40 km private realm for Phill, Umbra and Novi. 'Phill's personal domain' (owner, 25 Nov) is treated as the same place: INFERRED, correct if they differ.",
+      "path": "The Hearth Between Worlds"
+    },
+    {
+      "id": "LOC-hearth-manor",
+      "name": "The Manor",
+      "aliases": [
+        "the family manor",
+        "central residence"
+      ],
+      "parent": "LOC-hearth-between-worlds",
+      "kind": "building",
+      "status": "established",
+      "source": "TX-ASC-20261124-026",
+      "path": "The Hearth Between Worlds > The Manor"
+    },
+    {
+      "id": "LOC-novis-grounds",
+      "name": "Novi's grounds",
+      "aliases": [
+        "Novi's part of the domain"
+      ],
+      "parent": "LOC-hearth-between-worlds",
+      "kind": "area",
+      "status": "established",
+      "source": "TX-ASC-20261124-026",
+      "path": "The Hearth Between Worlds > Novi's grounds"
+    },
+    {
+      "id": "LOC-wayhouse",
+      "name": "The Wayhouse",
+      "aliases": [
+        "the transit house"
+      ],
+      "parent": "LOC-hearth-between-worlds",
+      "kind": "building",
+      "status": "established",
+      "source": "TX-ASC-20261124-026",
+      "path": "The Hearth Between Worlds > The Wayhouse"
+    },
+    {
+      "id": "LOC-silvermere",
+      "name": "The Silvermere",
+      "aliases": [
+        "Silvermere"
+      ],
+      "parent": "LOC-hearth-between-worlds",
+      "kind": "area",
+      "status": "established",
+      "source": "TX-ASC-20261124-026",
+      "path": "The Hearth Between Worlds > The Silvermere"
+    },
+    {
+      "id": "LOC-hearth-valley",
+      "name": "Hearth Valley",
+      "parent": "LOC-hearth-between-worlds",
+      "kind": "area",
+      "status": "established",
+      "source": "TX-ASC-20261124-026",
+      "path": "The Hearth Between Worlds > Hearth Valley"
+    },
+    {
+      "id": "LOC-domain-cliff",
+      "name": "the cliff over the domain",
+      "aliases": [
+        "cliff over the domain"
+      ],
+      "parent": "LOC-hearth-between-worlds",
+      "kind": "area",
+      "status": "established",
+      "source": "TX-ASC-20261124-030",
+      "path": "The Hearth Between Worlds > the cliff over the domain"
+    },
+    {
+      "id": "LOC-phill-facility",
+      "name": "Phill's private facility",
+      "aliases": [
+        "Phill's facility",
+        "the research facility",
+        "Phill's private library and research facility",
+        "home away from home"
+      ],
+      "kind": "building",
+      "status": "established",
+      "source": "reference/Phill_Private_Library_and_Research_Facility.md",
+      "path": "Phill's private facility"
+    },
+    {
+      "id": "LOC-phill-library",
+      "name": "the Library",
+      "aliases": [
+        "Phill's library",
+        "the library"
+      ],
+      "parent": "LOC-phill-facility",
+      "kind": "room",
+      "status": "established",
+      "source": "Project Vanguard research; 300:1",
+      "path": "Phill's private facility > the Library"
+    },
+    {
+      "id": "LOC-training-hall",
+      "name": "the training hall",
+      "aliases": [
+        "training hall",
+        "Phill's training room"
+      ],
+      "parent": "LOC-phill-facility",
+      "kind": "room",
+      "status": "established",
+      "source": "TX-ASC-20261124-026; 300:1",
+      "path": "Phill's private facility > the training hall"
+    },
+    {
+      "id": "LOC-research-corridor",
+      "name": "the research corridor",
+      "parent": "LOC-phill-facility",
+      "kind": "area",
+      "status": "established",
+      "source": "reference/Phill_Private_Library_and_Research_Facility.md",
+      "path": "Phill's private facility > the research corridor"
+    },
+    {
+      "id": "LOC-phill-alchemy-lab",
+      "name": "Phill's alchemy lab",
+      "parent": "LOC-phill-facility",
+      "kind": "room",
+      "status": "established",
+      "source": "reference/Phill_Private_Library_and_Research_Facility.md",
+      "path": "Phill's private facility > Phill's alchemy lab"
+    },
+    {
+      "id": "LOC-botanical-garden",
+      "name": "the botanical garden",
+      "aliases": [
+        "hydroponics garden"
+      ],
+      "parent": "LOC-phill-facility",
+      "kind": "room",
+      "status": "established",
+      "source": "reference/Phill_Private_Library_and_Research_Facility.md",
+      "path": "Phill's private facility > the botanical garden"
+    },
+    {
+      "id": "LOC-visitors-wing",
+      "name": "the visitors wing",
+      "aliases": [
+        "the family suite"
+      ],
+      "parent": "LOC-phill-facility",
+      "kind": "area",
+      "status": "established",
+      "source": "reference/Phill_Private_Library_and_Research_Facility.md",
+      "path": "Phill's private facility > the visitors wing"
+    },
+    {
+      "id": "LOC-villys-divine-realm",
+      "name": "Villy's Divine Realm",
+      "aliases": [
+        "Villy's realm",
+        "the Divine Realm"
+      ],
+      "kind": "realm",
+      "status": "established",
+      "source": "TX-ASC-20261124-024..026",
+      "path": "Villy's Divine Realm"
+    },
+    {
+      "id": "LOC-minagas-labyrinth",
+      "name": "Minaga's labyrinth",
+      "aliases": [
+        "Minaga's experimental labyrinth",
+        "the labyrinth"
+      ],
+      "parent": "LOC-villys-divine-realm",
+      "kind": "area",
+      "status": "established",
+      "source": "TX-ASC-20261125-037..040",
+      "path": "Villy's Divine Realm > Minaga's labyrinth"
+    },
+    {
+      "id": "LOC-labyrinth-start-chamber",
+      "name": "the labyrinth's starting chamber",
+      "aliases": [
+        "the circular starting chamber",
+        "the starting chamber"
+      ],
+      "parent": "LOC-minagas-labyrinth",
+      "kind": "room",
+      "status": "established",
+      "source": "TX-ASC-20261125-037",
+      "path": "Villy's Divine Realm > Minaga's labyrinth > the labyrinth's starting chamber"
+    },
+    {
+      "id": "LOC-mirror-gallery",
+      "name": "the Mirror Gallery",
+      "aliases": [
+        "Mirror Gallery",
+        "Minaga's labyrinth (Mirror Gallery)"
+      ],
+      "parent": "LOC-minagas-labyrinth",
+      "kind": "room",
+      "status": "established",
+      "source": "TX-ASC-20261125-039..040",
+      "path": "Villy's Divine Realm > Minaga's labyrinth > the Mirror Gallery"
+    },
+    {
+      "id": "LOC-labyrinth-seventh-room",
+      "name": "the seventh room",
+      "aliases": [
+        "seventh room"
+      ],
+      "parent": "LOC-minagas-labyrinth",
+      "kind": "room",
+      "status": "established",
+      "source": "TX-ASC-20261125-038 0003",
+      "note": "Phill says he stands in it; Minaga says 'getting warmer', so its status is disputed.",
+      "path": "Villy's Divine Realm > Minaga's labyrinth > the seventh room"
+    },
+    {
+      "id": "LOC-artemis-home",
+      "name": "Artemis and Phill's Divine-Realm home",
+      "aliases": [
+        "Artemis's home",
+        "the Divine-Realm home"
+      ],
+      "parent": "LOC-villys-divine-realm",
+      "kind": "building",
+      "status": "established",
+      "source": "reference/Divine_Realm_Homes.md",
+      "path": "Villy's Divine Realm > Artemis and Phill's Divine-Realm home"
+    },
+    {
+      "id": "LOC-aeons-study",
+      "name": "Aeon's study",
+      "aliases": [
+        "Aeon's lab",
+        "Aeon's room"
+      ],
+      "kind": "room",
+      "status": "established",
+      "source": "TX-ASC-20261123-015..; TX-ASC-20261125-039..040",
+      "note": "Where Aeon's lessons and the atemporal-extension experiments take place; its parent realm is not stated.",
+      "path": "Aeon's study"
+    },
+    {
+      "id": "LOC-mira-home",
+      "name": "Mira's home",
+      "aliases": [
+        "home with Mira",
+        "at home with Mira"
+      ],
+      "kind": "building",
+      "status": "established",
+      "source": "TX-ASC-20261125-004 0008",
+      "path": "Mira's home"
+    },
+    {
+      "id": "LOC-eve-reading",
+      "name": "reading with Eve",
+      "aliases": [
+        "Eve's reading room"
+      ],
+      "kind": "unspecified",
+      "status": "unstated",
+      "source": "TX-ASC-20261124-012 0006",
+      "note": "Where Phill and Eve read is not stated; replace with a real place when known.",
+      "path": "reading with Eve"
+    },
+    {
+      "id": "LOC-art-dress-shop",
+      "name": "a dress shop",
+      "aliases": [
+        "the dress shop"
+      ],
+      "kind": "venue",
+      "status": "unstated",
+      "source": "TX-ASC-20261124-030",
+      "note": "Shop not named; location unstated.",
+      "path": "a dress shop"
+    },
+    {
+      "id": "LOC-valhal",
+      "name": "Valhal",
+      "aliases": [
+        "Valhal city",
+        "the capital of Valhal"
+      ],
+      "kind": "city",
+      "status": "established",
+      "source": "valhal/00_VALHAL_INDEX.md; TX-ASC-20261125-005..",
+      "path": "Valhal"
+    },
+    {
+      "id": "LOC-valhal-great-gate",
+      "name": "the Great Gate",
+      "aliases": [
+        "Valhal's Great Gate",
+        "Valhal Gate",
+        "the gates of Valhal"
+      ],
+      "parent": "LOC-valhal",
+      "kind": "area",
+      "status": "established",
+      "source": "TX-ASC-20261125-003; -005",
+      "path": "Valhal > the Great Gate"
+    },
+    {
+      "id": "LOC-hearth-quarter",
+      "name": "the Hearth Quarter",
+      "aliases": [
+        "Hearth Quarter"
+      ],
+      "parent": "LOC-valhal",
+      "kind": "district",
+      "status": "established",
+      "source": "TX-ASC-20261125-007",
+      "path": "Valhal > the Hearth Quarter"
+    },
+    {
+      "id": "LOC-iron-quarter",
+      "name": "the Iron Quarter",
+      "aliases": [
+        "Iron Quarter"
+      ],
+      "parent": "LOC-valhal",
+      "kind": "district",
+      "status": "established",
+      "source": "TX-ASC-20261125-009",
+      "path": "Valhal > the Iron Quarter"
+    },
+    {
+      "id": "LOC-iron-quarter-workshop",
+      "name": "Brynja's workshop",
+      "aliases": [
+        "the Iron Quarter workshop",
+        "the inspection table"
+      ],
+      "parent": "LOC-iron-quarter",
+      "kind": "building",
+      "status": "established",
+      "source": "TX-ASC-20261125-009..010",
+      "note": "Where Vanguard was inspected; exact venue label not given.",
+      "path": "Valhal > the Iron Quarter > Brynja's workshop"
+    },
+    {
+      "id": "LOC-valhal-academy",
+      "name": "the Valhal Academy",
+      "aliases": [
+        "the Academy",
+        "Academy",
+        "Valhal's Academy"
+      ],
+      "parent": "LOC-valhal",
+      "kind": "building",
+      "status": "established",
+      "source": "valhal/04; TX-ASC-20261125-011..",
+      "path": "Valhal > the Valhal Academy"
+    },
+    {
+      "id": "LOC-academy-reception-hall",
+      "name": "the Academy's welcoming reception hall",
+      "aliases": [
+        "the reception hall",
+        "the Academy reception",
+        "the Academy's reception hall",
+        "the welcoming reception",
+        "welcoming reception hall"
+      ],
+      "parent": "LOC-valhal-academy",
+      "kind": "room",
+      "status": "established",
+      "source": "TX-ASC-20261125-003; -019..020; -001..004",
+      "path": "Valhal > the Valhal Academy > the Academy's welcoming reception hall"
+    },
+    {
+      "id": "LOC-academy-training-grounds",
+      "name": "the Academy training grounds",
+      "aliases": [
+        "the training grounds"
+      ],
+      "parent": "LOC-valhal-academy",
+      "kind": "area",
+      "status": "established",
+      "source": "TX-ASC-20261125-023",
+      "path": "Valhal > the Valhal Academy > the Academy training grounds"
+    },
+    {
+      "id": "LOC-academy-reinforced-arena",
+      "name": "the reinforced arena",
+      "aliases": [
+        "the arena at the Academy"
+      ],
+      "parent": "LOC-valhal-academy",
+      "kind": "area",
+      "status": "established",
+      "source": "TX-ASC-20261125-024..025",
+      "path": "Valhal > the Valhal Academy > the reinforced arena"
+    },
+    {
+      "id": "LOC-academy-assessment-space",
+      "name": "the assessment space",
+      "aliases": [
+        "the admissions assessment space"
+      ],
+      "parent": "LOC-valhal-academy",
+      "kind": "room",
+      "status": "established",
+      "source": "TX-ASC-20261125-012",
+      "path": "Valhal > the Valhal Academy > the assessment space"
+    },
+    {
+      "id": "LOC-academy-common-room",
+      "name": "the student common room",
+      "aliases": [
+        "the common room"
+      ],
+      "parent": "LOC-valhal-academy",
+      "kind": "room",
+      "status": "established",
+      "source": "TX-ASC-20261125-013",
+      "path": "Valhal > the Valhal Academy > the student common room"
+    },
+    {
+      "id": "LOC-hearth-hall",
+      "name": "Hearth Hall",
+      "aliases": [
+        "Hearth Hall, Valhal"
+      ],
+      "parent": "LOC-valhal",
+      "kind": "building",
+      "status": "established",
+      "source": "TX-ASC-20261125-014",
+      "note": "Student residence five minutes from the Academy.",
+      "path": "Valhal > Hearth Hall"
+    },
+    {
+      "id": "LOC-hearth-hall-courtyard-twelve",
+      "name": "Courtyard Twelve",
+      "aliases": [
+        "courtyard twelve",
+        "Hearth Hall courtyard twelve"
+      ],
+      "parent": "LOC-hearth-hall",
+      "kind": "area",
+      "status": "established",
+      "source": "TX-ASC-20261125-014..015",
+      "note": "Rooms 121-124 around a shared kitchen, lounge and garden; Team Anxiety's home.",
+      "path": "Valhal > Hearth Hall > Courtyard Twelve"
+    },
+    {
+      "id": "LOC-provisions-market",
+      "name": "the provisions market",
+      "aliases": [
+        "Valhal's provisions market"
+      ],
+      "parent": "LOC-valhal",
+      "kind": "venue",
+      "status": "established",
+      "source": "TX-ASC-20261125-016",
+      "path": "Valhal > the provisions market"
+    },
+    {
+      "id": "LOC-homeware-shop",
+      "name": "the homeware shop",
+      "aliases": [
+        "the homewares shop"
+      ],
+      "parent": "LOC-valhal",
+      "kind": "venue",
+      "status": "established",
+      "source": "TX-ASC-20261125-017",
+      "note": "Not automatically Three Pines Homewares.",
+      "path": "Valhal > the homeware shop"
+    },
+    {
+      "id": "LOC-plant-nursery",
+      "name": "the nursery",
+      "aliases": [
+        "the plant nursery"
+      ],
+      "parent": "LOC-valhal",
+      "kind": "venue",
+      "status": "established",
+      "source": "TX-ASC-20261125-017..018",
+      "note": "Not automatically Moss & Mortar Nursery.",
+      "path": "Valhal > the nursery"
+    },
+    {
+      "id": "LOC-hilda-home",
+      "name": "Hilda's home",
+      "aliases": [
+        "Hilda's house"
+      ],
+      "parent": "LOC-valhal",
+      "kind": "building",
+      "status": "established",
+      "source": "TX-ASC-20261125-029..032",
+      "path": "Valhal > Hilda's home"
+    },
+    {
+      "id": "LOC-valhal-bar",
+      "name": "the Academy bar",
+      "aliases": [
+        "the bar",
+        "the tavern"
+      ],
+      "parent": "LOC-valhal",
+      "kind": "venue",
+      "status": "inferred",
+      "source": "TX-ASC-20261125-026..028",
+      "note": "The bar where Team Anxiety drank with Hilda; name and place not stated.",
+      "path": "Valhal > the Academy bar"
+    },
+    {
+      "id": "LOC-copper-ladle",
+      "name": "The Copper Ladle",
+      "parent": "LOC-hearth-quarter",
+      "kind": "venue",
+      "status": "design",
+      "source": "valhal/03",
+      "path": "Valhal > the Hearth Quarter > The Copper Ladle"
+    },
+    {
+      "id": "LOC-moss-and-mortar",
+      "name": "Moss & Mortar Nursery",
+      "parent": "LOC-hearth-quarter",
+      "kind": "venue",
+      "status": "design",
+      "source": "valhal/03",
+      "path": "Valhal > the Hearth Quarter > Moss & Mortar Nursery"
+    },
+    {
+      "id": "LOC-open-hand-provisioners",
+      "name": "The Open Hand Provisioners",
+      "parent": "LOC-valhal",
+      "kind": "venue",
+      "status": "design",
+      "source": "valhal/03",
+      "path": "Valhal > The Open Hand Provisioners"
+    },
+    {
+      "id": "LOC-three-pines-homewares",
+      "name": "Three Pines Homewares",
+      "parent": "LOC-hearth-quarter",
+      "kind": "venue",
+      "status": "design",
+      "source": "valhal/03",
+      "path": "Valhal > the Hearth Quarter > Three Pines Homewares"
+    },
+    {
+      "id": "LOC-stillwater-reading-room",
+      "name": "Stillwater Reading Room",
+      "parent": "LOC-valhal",
+      "kind": "venue",
+      "status": "design",
+      "source": "valhal/03",
+      "path": "Valhal > Stillwater Reading Room"
+    },
+    {
+      "id": "LOC-long-measure",
+      "name": "The Long Measure",
+      "parent": "LOC-iron-quarter",
+      "kind": "venue",
+      "status": "design",
+      "source": "valhal/03",
+      "path": "Valhal > the Iron Quarter > The Long Measure"
+    },
+    {
+      "id": "LOC-malt-lantern",
+      "name": "The Malt Lantern",
+      "parent": "LOC-valhal",
+      "kind": "venue",
+      "status": "design",
+      "source": "valhal/03",
+      "path": "Valhal > The Malt Lantern"
+    },
+    {
+      "id": "LOC-north-terrace-gardens",
+      "name": "North Terrace Gardens",
+      "parent": "LOC-valhal",
+      "kind": "venue",
+      "status": "design",
+      "source": "valhal/03",
+      "path": "Valhal > North Terrace Gardens"
+    },
+    {
+      "id": "LOC-wayfarers-rest",
+      "name": "The Wayfarer's Rest",
+      "parent": "LOC-valhal-great-gate",
+      "kind": "venue",
+      "status": "design",
+      "source": "valhal/03",
+      "path": "Valhal > the Great Gate > The Wayfarer's Rest"
+    },
+    {
+      "id": "LOC-common-table-courtyard",
+      "name": "Common Table Courtyard",
+      "parent": "LOC-hearth-quarter",
+      "kind": "venue",
+      "status": "design",
+      "source": "valhal/03",
+      "path": "Valhal > the Hearth Quarter > Common Table Courtyard"
+    },
+    {
+      "id": "LOC-nevermore",
+      "name": "Nevermore",
+      "aliases": [
+        "the Nevermore"
+      ],
+      "kind": "realm",
+      "status": "established",
+      "source": "canon",
+      "path": "Nevermore"
+    },
+    {
+      "id": "LOC-court-of-shadows",
+      "name": "the Court of Shadows",
+      "aliases": [
+        "Court of Shadows",
+        "the Court"
+      ],
+      "kind": "realm",
+      "status": "established",
+      "source": "court_of_shadows/",
+      "path": "the Court of Shadows"
+    },
+    {
+      "id": "LOC-court-academy",
+      "name": "the Court of Shadows Training Academy",
+      "aliases": [
+        "the Court's Academy",
+        "the Court Academy"
+      ],
+      "parent": "LOC-court-of-shadows",
+      "kind": "building",
+      "status": "established",
+      "source": "reference/Court_of_Shadows_Training_Academy.md",
+      "path": "the Court of Shadows > the Court of Shadows Training Academy"
+    },
+    {
+      "id": "LOC-pantheon-of-life",
+      "name": "the Pantheon of Life",
+      "aliases": [
+        "Pantheon of Life"
+      ],
+      "kind": "realm",
+      "status": "established",
+      "source": "TX-ASC-20261124-029..030",
+      "path": "the Pantheon of Life"
+    },
+    {
+      "id": "LOC-order-of-the-malefic-viper",
+      "name": "the Order of the Malefic Viper",
+      "aliases": [
+        "the Order",
+        "Order of the Malefic Viper"
+      ],
+      "kind": "realm",
+      "status": "established",
+      "source": "canon",
+      "path": "the Order of the Malefic Viper"
+    },
+    {
+      "id": "LOC-altmar-empire",
+      "name": "the Altmar Empire",
+      "aliases": [
+        "Altmar Empire"
+      ],
+      "kind": "realm",
+      "status": "established",
+      "source": "canon",
+      "path": "the Altmar Empire"
+    },
+    {
+      "id": "LOC-holy-church",
+      "name": "the Holy Church",
+      "aliases": [
+        "Holy Church"
+      ],
+      "kind": "realm",
+      "status": "established",
+      "source": "canon",
+      "path": "the Holy Church"
+    }
+  ],
+  "characters": [
+    {
+      "id": "CHR-aeon",
+      "name": "Aeon",
+      "aliases": [
+        "Aeon Clok"
+      ],
+      "sheet": "character_sheets/current/Aeon_Clok_Character_Sheet.md"
+    },
+    {
+      "id": "CHR-arnold",
+      "name": "Arnold",
+      "aliases": [],
+      "sheet": "character_sheets/current/Arnold_Character_Sheet.md"
+    },
+    {
+      "id": "CHR-art",
+      "name": "Art",
+      "aliases": [],
+      "sheet": "character_sheets/current/Art_Character_Sheet.md"
+    },
+    {
+      "id": "CHR-arthur",
+      "name": "Arthur",
+      "aliases": [],
+      "sheet": "character_sheets/current/Arthur_Character_Sheet.md"
+    },
+    {
+      "id": "CHR-bill",
+      "name": "Bill",
+      "aliases": [],
+      "sheet": "character_sheets/current/Bill_Character_Sheet.md"
+    },
+    {
+      "id": "CHR-brynja",
+      "name": "Brynja",
+      "aliases": [],
+      "sheet": "character_sheets/current/Brynja_Character_Sheet.md"
+    },
+    {
+      "id": "CHR-caleb",
+      "name": "Caleb",
+      "aliases": [
+        "Caleb Thayne"
+      ],
+      "sheet": "character_sheets/current/Caleb_Thayne_Character_Sheet.md"
+    },
+    {
+      "id": "CHR-dina",
+      "name": "Dina",
+      "aliases": [],
+      "sheet": "character_sheets/current/Dina_Character_Sheet.md"
+    },
+    {
+      "id": "CHR-erik",
+      "name": "Erik",
+      "aliases": [],
+      "sheet": "character_sheets/current/Erik_Character_Sheet.md"
+    },
+    {
+      "id": "CHR-artemis",
+      "name": "Artemis",
+      "aliases": [
+        "Goddess Artemis"
+      ],
+      "sheet": "character_sheets/current/Goddess_Artemis_Character_Sheet.md"
+    },
+    {
+      "id": "CHR-gudrun",
+      "name": "Gudrun",
+      "aliases": [],
+      "sheet": "character_sheets/current/Gudrun_Character_Sheet.md"
+    },
+    {
+      "id": "CHR-hilda",
+      "name": "Hilda",
+      "aliases": [],
+      "sheet": "character_sheets/current/Hilda_Character_Sheet.md"
+    },
+    {
+      "id": "CHR-ingrid",
+      "name": "Ingrid",
+      "aliases": [],
+      "sheet": "character_sheets/current/Ingrid_Character_Sheet.md"
+    },
+    {
+      "id": "CHR-jake",
+      "name": "Jake",
+      "aliases": [
+        "Jake Thayne"
+      ],
+      "sheet": "character_sheets/current/Jake_Thayne_Character_Sheet.md"
+    },
+    {
+      "id": "CHR-keth",
+      "name": "Keth",
+      "aliases": [
+        "Keth Varun"
+      ],
+      "sheet": "character_sheets/current/Keth_Varun_Character_Sheet.md"
+    },
+    {
+      "id": "CHR-liora",
+      "name": "Liora",
+      "aliases": [],
+      "sheet": "character_sheets/current/Liora_Character_Sheet.md"
+    },
+    {
+      "id": "CHR-lyrien",
+      "name": "Lyrien",
+      "aliases": [],
+      "sheet": "character_sheets/current/Lyrien_Character_Sheet.md"
+    },
+    {
+      "id": "CHR-lysa-and-daren",
+      "name": "Lysa and Daren",
+      "aliases": [],
+      "sheet": "character_sheets/current/Lysa_and_Daren_Character_Sheet.md"
+    },
+    {
+      "id": "CHR-minaga",
+      "name": "Minaga",
+      "aliases": [],
+      "sheet": "character_sheets/current/Minaga_Character_Sheet.md"
+    },
+    {
+      "id": "CHR-mira",
+      "name": "Mira",
+      "aliases": [],
+      "sheet": "character_sheets/current/Mira_Character_Sheet.md"
+    },
+    {
+      "id": "CHR-miranda",
+      "name": "Miranda",
+      "aliases": [],
+      "sheet": "character_sheets/current/Miranda_Character_Sheet.md"
+    },
+    {
+      "id": "CHR-morenaga",
+      "name": "Morenaga",
+      "aliases": [
+        "Morenaga Manynaga",
+        "Manynaga"
+      ],
+      "sheet": "character_sheets/current/Morenaga_Manynaga_Character_Sheet.md"
+    },
+    {
+      "id": "CHR-eve",
+      "name": "Eve",
+      "aliases": [
+        "Nevermore"
+      ],
+      "sheet": "character_sheets/current/Nevermore_Eve_Character_Sheet.md"
+    },
+    {
+      "id": "CHR-novi",
+      "name": "Novi",
+      "aliases": [],
+      "sheet": "character_sheets/current/Novi_Character_Sheet.md"
+    },
+    {
+      "id": "CHR-ori-and-vey",
+      "name": "Ori and Vey",
+      "aliases": [],
+      "sheet": "character_sheets/current/Ori_and_Vey_Character_Sheet.md"
+    },
+    {
+      "id": "CHR-phill",
+      "name": "Phill",
+      "aliases": [],
+      "sheet": "character_sheets/current/Phill_Character_Sheet.md"
+    },
+    {
+      "id": "CHR-sable",
+      "name": "Sable",
+      "aliases": [],
+      "sheet": "character_sheets/current/Sable_Character_Sheet.md"
+    },
+    {
+      "id": "CHR-system-entity",
+      "name": "System Entity",
+      "aliases": [
+        "The System"
+      ],
+      "sheet": "character_sheets/current/System_Entity_Character_Sheet.md"
+    },
+    {
+      "id": "CHR-tavian",
+      "name": "Tavian",
+      "aliases": [],
+      "sheet": "character_sheets/current/Tavian_Character_Sheet.md"
+    },
+    {
+      "id": "CHR-teren",
+      "name": "Teren",
+      "aliases": [
+        "Teren Voss"
+      ],
+      "sheet": "character_sheets/current/Teren_Voss_Character_Sheet.md"
+    },
+    {
+      "id": "CHR-tessa",
+      "name": "Tessa",
+      "aliases": [],
+      "sheet": "character_sheets/current/Tessa_Character_Sheet.md"
+    },
+    {
+      "id": "CHR-tonken",
+      "name": "Tonken",
+      "aliases": [],
+      "sheet": "character_sheets/current/Tonken_Character_Sheet.md"
+    },
+    {
+      "id": "CHR-umbra",
+      "name": "Umbra",
+      "aliases": [],
+      "sheet": "character_sheets/current/Umbra_Character_Sheet.md"
+    },
+    {
+      "id": "CHR-valdemar",
+      "name": "Valdemar",
+      "aliases": [],
+      "sheet": "character_sheets/current/Valdemar_Character_Sheet.md"
+    },
+    {
+      "id": "CHR-villy",
+      "name": "Villy",
+      "aliases": [],
+      "sheet": "character_sheets/current/Villy_Character_Sheet.md"
+    },
+    {
+      "id": "CHR-wyrmgod",
+      "name": "Wyrmgod",
+      "aliases": [],
+      "sheet": "character_sheets/current/Wyrmgod_Character_Sheet.md"
+    }
+  ],
+  "bodies": [
+    {
+      "id": "BODY-aeon",
+      "label": "Phill – Aeon",
+      "threads": 100000,
+      "count": 1,
+      "time_rate": "1:1",
+      "location": "LOC-aeons-study",
+      "mode": "focus",
+      "last_message": "TX-ASC-20261125-040 0006",
+      "with": [
+        "CHR-aeon"
+      ]
+    },
+    {
+      "id": "BODY-villy-minaga",
+      "label": "Phill – Villy and Minaga",
+      "threads": 2048,
+      "count": 1,
+      "time_rate": "1:1",
+      "location": "LOC-mirror-gallery",
+      "mode": "active",
+      "last_message": "TX-ASC-20261125-040 0006",
+      "with": [
+        "CHR-villy",
+        "CHR-minaga"
+      ]
+    },
+    {
+      "id": "BODY-bill",
+      "label": "Phill – Bill",
+      "threads": 2048,
+      "count": 1,
+      "time_rate": "1:1",
+      "location": "LOC-hearth-hall",
+      "mode": "independent",
+      "last_message": "TX-ASC-20261125-036 0002",
+      "with": []
+    },
+    {
+      "id": "BODY-mira-art",
+      "label": "Phill – Mira and Art",
+      "threads": 4096,
+      "count": 1,
+      "time_rate": "1:1",
+      "location": "LOC-mira-home",
+      "mode": "active",
+      "last_message": "TX-ASC-20261125-038 0004",
+      "with": [
+        "CHR-mira",
+        "CHR-art"
+      ]
+    },
+    {
+      "id": "BODY-umbra",
+      "label": "Phill – Umbra",
+      "threads": 2048,
+      "count": 1,
+      "time_rate": "1:1",
+      "location": "LOC-hearth-between-worlds",
+      "mode": "active",
+      "last_message": "TX-ASC-20261125-038 0004",
+      "with": [
+        "CHR-umbra"
+      ]
+    },
+    {
+      "id": "BODY-eve",
+      "label": "Phill – Eve",
+      "threads": 2048,
+      "count": 1,
+      "time_rate": "1:1",
+      "location": "LOC-eve-reading",
+      "mode": "active",
+      "last_message": "TX-ASC-20261125-039 0004",
+      "with": [
+        "CHR-eve"
+      ]
+    },
+    {
+      "id": "BODY-training-hall",
+      "label": "Phill – training hall",
+      "threads": 100000,
+      "count": 1,
+      "time_rate": "300:1",
+      "location": "LOC-training-hall",
+      "mode": "automated",
+      "last_message": "TX-ASC-20261125-036 0004",
+      "with": [
+        "CHR-jake",
+        "CHR-artemis"
+      ]
+    },
+    {
+      "id": "BODY-library",
+      "label": "Phill – Library",
+      "threads": 200000,
+      "count": 400,
+      "time_rate": "300:1",
+      "location": "LOC-phill-library",
+      "mode": "automated",
+      "last_message": "TX-ASC-20261125-036 0004",
+      "with": []
+    },
+    {
+      "id": "BODY-tonken-wardens",
+      "label": "Phill – Tonken and Wardens",
+      "threads": 79232,
+      "count": 1,
+      "time_rate": "1:1",
+      "location": "LOC-hearth-between-worlds",
+      "mode": "automated",
+      "last_message": "TX-ASC-20261125-037 0002",
+      "with": [
+        "CHR-tonken",
+        "CHR-novi"
+      ]
+    }
+  ]
+}

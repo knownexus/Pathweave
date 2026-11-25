@@ -17,6 +17,7 @@ Commands:
 from __future__ import annotations
 
 import argparse
+import json
 import re
 import sys
 from pathlib import Path
@@ -31,6 +32,7 @@ CANON = ROOT / "canons/ASCENDANT"
 REG = CANON / "registry"
 STATE = CANON / "00_CURRENT_STATE.md"
 LOOKUP = REG / "LOCATION_LOOKUP.md"
+BUNDLE = REG / "registry.json"
 BLOCK_LABEL = "**Scene IDs**"
 MODES = {"focus", "active", "automated", "paused", "independent"}
 STATUSES = {"established", "design", "inferred", "unstated"}
@@ -231,6 +233,8 @@ def check() -> list[str]:
     # lookup freshness
     if not LOOKUP.exists() or LOOKUP.read_text(encoding="utf-8") != render_lookup(reg):
         e("registry/LOCATION_LOOKUP.md is stale (run control/tools/scene_registry.py --write)")
+    if not BUNDLE.exists() or BUNDLE.read_text(encoding="utf-8") != render_bundle(reg):
+        e("registry/registry.json is stale (run control/tools/scene_registry.py --write)")
     return errors
 
 
@@ -253,6 +257,21 @@ def render_lookup(reg: Registry) -> str:
         out.append(f"| `{lid}` | {l['name']} | {alias} | {reg.loc_path(lid)} | {l.get('kind','')} | {l.get('status','')} | "
                    f"{', '.join(here.get(lid, [])) or '—'} | {note} |")
     return "\n".join(out) + "\n"
+
+
+def render_bundle(reg: Registry) -> str:
+    """One JSON file for plugins: every ID with its names, the body locations and the current scene."""
+    info, _ = parse_state()
+    data = {
+        "schema": "pathweave-scene-registry/v1",
+        "canon": "ASCENDANT",
+        "scene": info["block"],
+        "locations": [{**l, "path": reg.loc_path(l["id"])} for l in reg.locs.values()],
+        "characters": [{k: c.get(k) for k in ("id", "name", "aliases", "sheet")} for c in reg.chars.values()],
+        "bodies": [{k: b.get(k) for k in ("id", "label", "threads", "count", "time_rate", "location", "mode",
+                                          "last_message", "with")} for b in reg.bodies.values()],
+    }
+    return json.dumps(data, indent=2, ensure_ascii=False) + "\n"
 
 
 def render_block(reg: Registry, info) -> str:
@@ -279,7 +298,8 @@ def write():
         text = text.replace(marker, new + "\n" + marker, 1)
     STATE.write_text(text, encoding="utf-8")
     LOOKUP.write_text(render_lookup(reg), encoding="utf-8")
-    print("wrote the Scene IDs block and registry/LOCATION_LOOKUP.md")
+    BUNDLE.write_text(render_bundle(Registry()), encoding="utf-8")
+    print("wrote the Scene IDs block, registry/LOCATION_LOOKUP.md and registry/registry.json")
 
 
 def move(body_id: str, loc_id: str, cp: str | None, note: str | None):
