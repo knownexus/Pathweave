@@ -13,7 +13,9 @@
 
 **Location:** the Academy's welcoming reception hall, Valhal. Evening of Bill's first day. Private: real names.
 
-**Present:** Phill, Bill, Valdemar, Gudrun, Hilda, Ingrid, Erik and Lyrien.
+**Present:** Phill, Valdemar, Gudrun, Ingrid, Erik and Lyrien.
+
+**Also in the hall (not in Present):** Bill is another body of Phill (see the roster); Instructor Hilda has joined the gathering at the table.
 
 **Body roster** (one Phill; labels and rules `07a` §27; thread cap 491,520, at least 4 per body; 408 bodies):
 
