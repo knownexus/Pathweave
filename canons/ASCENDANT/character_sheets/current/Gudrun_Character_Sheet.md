@@ -1,0 +1,10 @@
+# Gudrun, the First Valkyrie — Current Character Mirror (ASCENDANT)
+
+**BRANCH GUARD:** ASCENDANT persistent canon only.
+
+**Authority:** fast-reference mirror only. `01_Character_Bible.md` controls portrayal, `03_Relationship_Map.md` relationships, `00_VOICE_BLOCKS.md` voice, `reference/00_CALLBACK_KNOWLEDGE_BOUNDARIES.md` who knows what. Source: `TX-ASC-20261125-001`..`-040` (callbacks 314–321). Anything not listed is not established: do not invent it.
+
+## Settled portrait
+- **Who:** human, Divine, Second Era origin; Valdemar's wife; Valhal's de facto leader and chief strategist; politically astute; warm and dry with her husband. In armour: golden, lightweight, fitted full plate and a helmet that nearly hides her face (Primal Hunter lore). Full design: `valhal/`.
+- **Not Runa:** Gudrun and Runa are separate people (owner).
+- **Knows:** Bill is Phill; the 108 bodies; the engagement to Umbra (keeps it until the announcement); Hilda's feelings; Vanguard. Messages Phill/Bill over Vex-chat.

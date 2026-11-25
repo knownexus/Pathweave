@@ -42,6 +42,15 @@ The `current/` directory is the **single fast-reference route for present portra
 - `current/Tessa_Character_Sheet.md` — Academy trainee; knows only the covers.
 - `current/Dina_Character_Sheet.md` — Tonken's granddaughter, a dryad druid and Jake's Nevermore friend. **Not yet on page** (meeting Phill 18 Nov to go to his facility); has her own voice block, System profile and `reference/Dina_Visual_Reference.md` (PARTIAL).
 - `current/Ori_and_Vey_Character_Sheet.md` — aware shadows; independent beings, mechanics unverified.
+- `current/Bill_Character_Sheet.md` — Bill (Phill's separate persona) (25 Nov 2026).
+- `current/Hilda_Character_Sheet.md` — Hilda (Valhal Academy instructor) (25 Nov 2026).
+- `current/Ingrid_Character_Sheet.md` — Ingrid (Team Anxiety) (25 Nov 2026).
+- `current/Erik_Character_Sheet.md` — Erik (Team Anxiety) (25 Nov 2026).
+- `current/Lyrien_Character_Sheet.md` — Lyrien (Team Anxiety) (25 Nov 2026).
+- `current/Gudrun_Character_Sheet.md` — Gudrun, the First Valkyrie (25 Nov 2026).
+- `current/Brynja_Character_Sheet.md` — Brynja (Valhal's Master of Production) (25 Nov 2026).
+- `current/Novi_Character_Sheet.md` — Novi (Phill and Umbra's daughter) (25 Nov 2026).
+- `current/Tonken_Character_Sheet.md` — Tonken, Nature's Attendant (25 Nov 2026).
 
 The older root-level sheets retain long-form history/portrayal material and remain useful where not superseded by newer current facts. **When a `current/` mirror exists, never select the root-level duplicate merely because code search returns it first.**
 

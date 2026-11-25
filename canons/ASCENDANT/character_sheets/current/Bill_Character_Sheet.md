@@ -1,0 +1,13 @@
+# Bill (Phill's separate persona) — Current Character Mirror (ASCENDANT)
+
+**BRANCH GUARD:** ASCENDANT persistent canon only.
+
+**Authority:** fast-reference mirror only. `01_Character_Bible.md` controls portrayal, `03_Relationship_Map.md` relationships, `00_VOICE_BLOCKS.md` voice, `reference/00_CALLBACK_KNOWLEDGE_BOUNDARIES.md` who knows what. Source: `TX-ASC-20261125-001`..`-040` (callbacks 314–321). Anything not listed is not established: do not invent it.
+
+## Settled portrait
+- **Who:** a permanent separate life of Phill at Valhal: a nervous, self-taught **D-grade human, level 103** from a small town (a monster wave was stopped by two Valhal warriors), leader of **Team Anxiety**. **2,048 threads** (owner). Stats restricted, most skills unused, magic free-form, coordination limited to one thread. Same Eidolon underneath.
+- **Memory:** not streamed to the other bodies; they receive updates only when Bill judges it necessary. He knows who he was.
+- **Knows he is Phill:** Valdemar, Gudrun, Umbra, **Hilda** (told 25 Nov). Ingrid, Erik, Lyrien and others do not.
+- **Home:** Hearth Hall, courtyard twelve, room next to Ingrid's (122); plants Aurelia and Fable; bakes bread; starter given to Lyrien.
+- **Relationships:** Ingrid (interested in him; he sees her as a friend and will tell her); Hilda (romance, instructor/student complication); Valdemar and Gudrun (friends and mentors).
+- **Voice:** warm and joking; plays at nervousness; calls Hilda "sweetheart" and "darling" in private.
