@@ -6,7 +6,7 @@
 
 | Body | Label | Location | Path | Mode |
 |---|---|---|---|---|
-| `BODY-aeon` | Phill – Aeon | `LOC-aeons-study` | Aeon's study | focus |
+| `BODY-aeon` | Phill – Aeon | `LOC-phill-study` | Phill's private facility > Phill's study | focus |
 | `BODY-villy-minaga` | Phill – Villy and Minaga | `LOC-mirror-gallery` | Villy's Divine Realm > Minaga's labyrinth > the Mirror Gallery | active |
 | `BODY-bill` | Phill – Bill | `LOC-hearth-hall` | Valhal > Hearth Hall | independent |
 | `BODY-mira-art` | Phill – Mira and Art | `LOC-mira-home` | Mira's home | active |
@@ -21,11 +21,11 @@
 | ID | Name | Aliases | Path | Kind | Status | Bodies here | Source / note |
 |---|---|---|---|---|---|---|---|
 | `LOC-art-dress-shop` | a dress shop | the dress shop | a dress shop | venue | unstated | — | TX-ASC-20261124-030; Shop not named; location unstated. |
-| `LOC-aeons-study` | Aeon's study | Aeon's lab; Aeon's room | Aeon's study | room | established | Phill – Aeon | TX-ASC-20261123-015..; TX-ASC-20261125-039..040; Where Aeon's lessons and the atemporal-extension experiments take place; its parent realm is not stated. |
 | `LOC-mira-home` | Mira's home | home with Mira; at home with Mira | Mira's home | building | established | Phill – Mira and Art | TX-ASC-20261125-004 0008 |
 | `LOC-nevermore` | Nevermore | the Nevermore | Nevermore | realm | established | — | canon |
 | `LOC-phill-facility` | Phill's private facility | Phill's facility; the research facility; Phill's private library and research facility; home away from home | Phill's private facility | building | established | — | reference/Phill_Private_Library_and_Research_Facility.md |
 | `LOC-phill-alchemy-lab` | Phill's alchemy lab | — | Phill's private facility > Phill's alchemy lab | room | established | — | reference/Phill_Private_Library_and_Research_Facility.md |
+| `LOC-phill-study` | Phill's study | the study; Phill's study in Phill's facility; Phill's facility study | Phill's private facility > Phill's study | room | established | Phill – Aeon | reference/Phill_Private_Library_and_Research_Facility.md; TX-ASC-20261125-039..040; Owner correction 25 Nov: Phill and Aeon are in Phill's study, not Aeon's. Circular study with writing desks; Phill's Desolation dome can hold 300:1 inside it. |
 | `LOC-botanical-garden` | the botanical garden | hydroponics garden | Phill's private facility > the botanical garden | room | established | — | reference/Phill_Private_Library_and_Research_Facility.md |
 | `LOC-phill-library` | the Library | Phill's library; the library | Phill's private facility > the Library | room | established | Phill – Library | Project Vanguard research; 300:1 |
 | `LOC-research-corridor` | the research corridor | — | Phill's private facility > the research corridor | area | established | — | reference/Phill_Private_Library_and_Research_Facility.md |

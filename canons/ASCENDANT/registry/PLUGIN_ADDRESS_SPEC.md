@@ -30,10 +30,10 @@
 
 ## 6. Example (current)
 ```json
-{"scene": {"checkpoint": "ALT-CP-20261125-073", "location_id": "LOC-aeons-study", "focus_body": "BODY-aeon",
+{"scene": {"checkpoint": "ALT-CP-20261125-073", "location_id": "LOC-phill-study", "focus_body": "BODY-aeon",
            "present": ["CHR-phill", "CHR-aeon"], "endpoint": "TX-ASC-20261125-040#0006"}}
 ```
-`LOC-aeons-study` = "Aeon's study" (aliases: Aeon's lab, Aeon's room). Look up any place with `--lookup "name"` or in `LOCATION_LOOKUP.md`.
+`LOC-phill-study` = "Phill's study" (aliases: the study, Phill's study in Phill's facility). Look up any place with `--lookup "name"` or in `LOCATION_LOOKUP.md`.
 
 ## 7. Statuses and uncertainty
 Locations carry `status`: `established` (on page), `design` (adopted design, not yet on page), `inferred` (best reading; the owner may correct it), `unstated`. Treat `inferred` and `unstated` as soft: use them, but do not state them as fact in the story.

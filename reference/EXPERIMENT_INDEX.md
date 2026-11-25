@@ -2355,7 +2355,7 @@ Source: callback 321.
 Start: TX-ASC-20261125-039 canons/ASCENDANT/transcripts/sessions/2026-11-25/TX-ASC-20261125-039/shard-001_messages-0001-0004.md msg 0002 — "Identity and persistence."
 End:   TX-ASC-20261125-040 canons/ASCENDANT/transcripts/sessions/2026-11-25/TX-ASC-20261125-040/shard-001_messages-0001-0006.md msg 0006 — "Try that again."
 Kind: experiment · Status: in progress · Who: Phill, Aeon
-Location: Aeon's study
+Location: Phill's study, in Phill's facility
 Question: Does an Eidolic extension depend on Time, and can Phill make Time an external property of it?
 Result: Extensions in a slowed sphere stay stable at 1:1,000; Phill then restructures one so Aeon reads "not temporal stasis" and a candidate atemporal structure. Whether it persists independently of Time or responds to Phill remains the next test.
 Tags: #aeon #time #eidolon #atemporal #phill

@@ -2029,4 +2029,4 @@ Continuing from CP039 (sources: `TX-ASC-20261108-001`–`-006` (owner export, 55
 2. Drinks with Hilda; Bill reveals he is Phill; Hilda sleeps; Gudrun told.
 3. Engagement eve; the assassin hunt on Jake and Artemis; off-screen resolutions.
 4. VASC, dresses, invitations, Minaga's labyrinth, Aeon's atemporal structure.
-5. **Endpoint (`ALT-CP-20261125-073`):** Aeon's study, Phill's turn.
+5. **Endpoint (`ALT-CP-20261125-073`):** Phill's study (in Phill's facility), Phill's turn.

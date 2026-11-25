@@ -3,7 +3,7 @@
   "canon": "ASCENDANT",
   "scene": {
     "checkpoint": "ALT-CP-20261125-073",
-    "location_id": "LOC-aeons-study",
+    "location_id": "LOC-phill-study",
     "focus_body": "BODY-aeon",
     "present": [
       "CHR-phill",
@@ -258,17 +258,19 @@
       "path": "Villy's Divine Realm > Artemis and Phill's Divine-Realm home"
     },
     {
-      "id": "LOC-aeons-study",
-      "name": "Aeon's study",
+      "id": "LOC-phill-study",
+      "name": "Phill's study",
       "aliases": [
-        "Aeon's lab",
-        "Aeon's room"
+        "the study",
+        "Phill's study in Phill's facility",
+        "Phill's facility study"
       ],
+      "parent": "LOC-phill-facility",
       "kind": "room",
       "status": "established",
-      "source": "TX-ASC-20261123-015..; TX-ASC-20261125-039..040",
-      "note": "Where Aeon's lessons and the atemporal-extension experiments take place; its parent realm is not stated.",
-      "path": "Aeon's study"
+      "source": "reference/Phill_Private_Library_and_Research_Facility.md; TX-ASC-20261125-039..040",
+      "note": "Owner correction 25 Nov: Phill and Aeon are in Phill's study, not Aeon's. Circular study with writing desks; Phill's Desolation dome can hold 300:1 inside it.",
+      "path": "Phill's private facility > Phill's study"
     },
     {
       "id": "LOC-mira-home",
@@ -955,7 +957,7 @@
       "threads": 100000,
       "count": 1,
       "time_rate": "1:1",
-      "location": "LOC-aeons-study",
+      "location": "LOC-phill-study",
       "mode": "focus",
       "last_message": "TX-ASC-20261125-040 0006",
       "with": [
