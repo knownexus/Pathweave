@@ -11,7 +11,9 @@
 
 ## Resume instruction — ALT-SYNC-20261125-161
 
-**Location:** Aeon's study. Private: real names.
+**Location:** Aeon's study
+
+**Privacy:** Private: real names.
 
 **Present:** Phill and Aeon.
 
@@ -20,7 +22,7 @@
 | Label | Threads | Bodies | Where | Time rate | With | Doing | Mode | Last message |
 |---|---:|---:|---|---|---|---|---|---|
 | Phill – Aeon | 100,000 | 1 | Aeon's study | 1:1 | Aeon | time experiments: an atemporal extension | focus | `TX-ASC-20261125-040` 0006 |
-| Phill – Villy and Minaga | 2,048 | 1 | Minaga's labyrinth (Mirror Gallery) | 1:1 | Villy, Minaga | seeking the seventh room (turn pending) | paused | `TX-ASC-20261125-040` 0006 |
+| Phill – Villy and Minaga | 2,048 | 1 | Minaga's labyrinth (Mirror Gallery) | 1:1 | Villy, Minaga | seeking the seventh room | active | `TX-ASC-20261125-040` 0006 |
 | Phill – Bill | 2,048 | 1 | Hearth Hall, Valhal | 1:1 | — | bread proofing; awaiting breakfast and Hilda's talk with Gudrun | independent | `TX-ASC-20261125-036` 0002 |
 | Phill – Mira and Art | 4,096 | 1 | home with Mira | 1:1 | Mira, Art | weaving Eidolic dresses for the engagement | active | `TX-ASC-20261125-038` 0004 |
 | Phill – Umbra | 2,048 | 1 | the Hearth Between Worlds | 1:1 | Umbra | invitations (Minaga allowance) | active | `TX-ASC-20261125-038` 0004 |
@@ -46,4 +48,4 @@
 
 **Continuing context:** Phill has **491,520** comfortable cognitive threads under the independent coordination architecture developed with Eve; she holds the rollback interface. Phill remains Eidolon (A) 500 / Assassin of the Unseen Conclusion 500 / Maker of Independent Foundations 500; native **3,131,268**, effective **3,191,485** (File 02 wins). Mira remains **349/349/349**. Outstanding: the engagement announcement and garden reception (a few real hours away); Bill's 07:30 breakfast with Valdemar, Gudrun and Hilda and 08:30 class; Hilda's talk with Gudrun; Vanguard field trial and Brynja's assessment; the Vex–Valhal partnership and VASC; Novi's tour; Dina; Caleb prank; Aven's lessons; Umbra's model spar persist. Prior memory seals, relationships, covenants, known names and privacy remain unchanged. Real names in this private setting; Jake means Jake Thayne. Umbra says "darling"/"love" only to Phill; Villy is cunning Vilastromoz, and Valdemar is human.
 
-**Exact endpoint** `TX-ASC-20261125-040` msg 0006 (in Aeon's study): Aeon, over Phill's new extension: "Try that again. If it responds now, despite possessing no detectable intrinsic temporal progression, then we will have something quite extraordinary to investigate." Phill's turn. No recap or advancement beyond it.
+**Exact endpoint** `TX-ASC-20261125-040` msg 0006 (Aeon's study): Aeon, over Phill's new extension: "Try that again. If it responds now, despite possessing no detectable intrinsic temporal progression, then we will have something quite extraordinary to investigate." Phill's turn. No recap or advancement beyond it.
