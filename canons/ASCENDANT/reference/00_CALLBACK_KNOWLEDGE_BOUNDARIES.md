@@ -212,3 +212,7 @@ Chunk references are `<number> <date>`: callback files `057`–`061` exist for b
 | Phill "nearly unkillable" unless all bodies die — `311` | **Jake only** (asked not to tell). |
 | Jake's B-grade evolution — `310` | Villy, Minaga, Phill; Artemis (told); public once seen. |
 | The family domain and children plan — `311`, `312` | Phill, Umbra, Novi; the Wardens and Tonken know the domain, not the children talk. |
+| Bill is Phill — `316`, `317` | **Valdemar, Gudrun, Umbra.** Not Ingrid, Erik, Lyrien, Hilda, Halvor or other students. |
+| The engagement to Umbra — `316` | Phill, Umbra, Gudrun (and Valdemar); public tomorrow. |
+| Novi's tour as herself and the Lodestar Matron story — `314` | Phill, Umbra, Novi; Villy and Valdemar know of the tour. |
+| Vanguard prices and the 200-set trial — `315`, `317` | Valhal's leaders, Brynja's team and the reception hall (the trial); prices to Brynja's team. |

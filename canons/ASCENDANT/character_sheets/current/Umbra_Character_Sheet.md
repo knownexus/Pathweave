@@ -265,3 +265,6 @@ Established Vex icon: **🌑** (`> 🌑 **Umbra:** text`).
 
 ## 24 November (later) — ALT-SYNC-20261124-159
 - Designing the family domain with Phill and Novi; household covenants with equal shared authority; open to four children.
+
+## 25 November — ALT-SYNC-20261125-160
+- Plans the family home with Novi (Novi tours factions anonymously); told Phill-as-Bill's story; engagement to be announced tomorrow. Callbacks 314, 316.

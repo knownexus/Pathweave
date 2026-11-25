@@ -9,10 +9,10 @@
 ## Ledger Metadata
 - Branch ID: `ASCENDANT` (legacy ID: `ALT`)
 - Parent fork: ROOT (legacy `MAIN`) at `CP-20261002-004 / SYNC-20261002-003`
-- Last checkpoint ID: `ALT-CP-20261124-071`
+- Last checkpoint ID: `ALT-CP-20261125-072`
 - Last successful **complete** safe-canon sync ID: `ALT-SYNC-20261022-033`
-- Latest sync attempt: `ALT-SYNC-20261124-159` (`PARTIAL — TX-ASC-20261124-021..030 indexed; older provenance remains unresolved`)
-- Next checkpoint sequence: `072`
+- Latest sync attempt: `ALT-SYNC-20261125-160` (`PARTIAL — TX-ASC-20261125-001..020 indexed; older provenance remains unresolved`)
+- Next checkpoint sequence: `073`
 - Pending/PARTIAL ASCENDANT checkpoints: `0` story deltas still awaiting promotion; earlier partial provenance remains open. **Only resume point: `ALT-CP-20261123-068` in `00_CURRENT_STATE.md`.** The sandbox gap `GAP-NONCANON-20261115-001` is partly resolved by `TX-ASC-20261116-001`–`-002`; 23 replies remain missing (`GAP-ASC-20261116-001`).
 - Pending named coverage-repair items tracked here: `10`
 - Pending named coverage repairs: `ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVERAGE-REPAIR-20261007-002`, `ALT-COVERAGE-REPAIR-20261011-005`, `ALT-COVERAGE-REPAIR-20261018-010`, `ALT-COVERAGE-REPAIR-20261018-011`, `ALT-COVERAGE-REPAIR-20261018-012`, `ALT-COVERAGE-REPAIR-20261019-013`, `ALT-COVERAGE-REPAIR-20261019-014`, `ALT-COVERAGE-REPAIR-20261021-015`, `ALT-COVERAGE-REPAIR-20261022-016`.
@@ -162,4 +162,23 @@ Preserved verbatim in `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20
 **Merges and losses:** `-026` 0011 the body with Jake and Villy merged back into Phill – Aeon (to 300,000 threads); `-026` 0019 200,000 threads split from Phill – Aeon into the builders; `-030` 0003 the bodies with the Wardens and with Tonken merged into Phill – Pantheon of Life; the body with Artemis became Phill – Villy (`-026` 0011). No bodies lost.
 
 ## ALT-SYNC-20261124-159 — Export "Startup blocked unresolved Derek" (24 Nov)
-**Status:** PARTIAL. Next sequence `072`.
+**Status:** SUPERSEDED by `ALT-SYNC-20261125-160`. Next sequence was `072`.
+
+## ALT-INDEX-20261125-040 — Valhal, Gudrun, the Vanguard prototypes, and Bill
+**Status:** MERGED by `ALT-SYNC-20261125-160`.
+**Source:** `TX-ASC-20261125-001`..`-020` (582 msgs; callbacks 314–317). `FIGHT-ASC-0223`, `EXP-ASC-0243`..`0246`.
+- [world] Valhal and Gudrun (the First Valkyrie) are on page; Valhal's reference folder and Project Vanguard were committed to main by the owner during the session.
+- [identity] Phill keeps a permanent separate persona, **Bill** (D-grade human, level 103, restricted), with his own friends (Team Anxiety: Ingrid, Erik, Lyrien); Valdemar and Gudrun know; Bill's memories are not streamed to the other bodies.
+- [business] Exploratory Vex Inc–Valhal partnership (Eve); Brynja approached for Head of Production through Art; Vanguard prices validated by blind appraisal; 200 free sets (100 D, 100 C) offered for a field trial.
+- [family] Novi will tour factions anonymously; Phill told Novi about the Lodestar Matron; the engagement will be announced tomorrow.
+- [rulings] The Pantheon of Life body is in Phill's personal domain with the unallocated threads; builders 2,000 each; Gudrun and Runa are separate people; plants are understood only by dryads (limited), Tonken's bloodline and Phill's bloodline.
+
+## ALT-CP-20261125-072 — The Academy's welcoming reception at Valhal; Phill's bodies spread across ten places
+**Status:** MERGED by `ALT-SYNC-20261125-160`. Endpoint: `TX-ASC-20261125-004` msg 0004 (the demonstration is about to start). **The only resume point.** The export is rotated; see `12_TRANSCRIPT_INDEX.md`.
+**Bodies at this checkpoint (focus first):** Phill – Valhal `TX-ASC-20261125-004` 0004 (focus); Phill – Bill `-020` 0032; Phill – Mira and Art `-004` 0018; Phill – Umbra `-015` 0006; Phill – Eve `-008` 0010; Phill – Villy `-006` 0002; Phill – Aeon `TX-ASC-20261124-026` 0019; Phill – training hall `TX-ASC-20261124-026` 0012; Phill – Library `-010` 0004; Phill – Pantheon of Life `-005` 0013.
+**Merges and losses:** `-004` 0017–0018 Phill – Art and Phill – Mira merged (4,096 threads); `-005` 0011–0013 a body formed to fetch Novi and re-merged; `-005` 0013 a body of 2,048 threads split from Phill – Pantheon of Life (79,232 remain) and went to Valhal, and became Bill (`-011` 0013); the 100 builders each split into four at `-010` 0003 (400 Library bodies at 500 threads) and one went to Valhal as Phill – Valhal (`-003` 0003). No bodies lost.
+
+## ALT-SYNC-20261125-160 — Export "Refresh successful" (25 Nov)
+**Status:** PARTIAL. Next sequence `073`.
+**Present:** Phill, Bill, Valdemar, Gudrun, Hilda, Ingrid, Erik and Lyrien.
+**Resume:** the Academy's welcoming reception hall, Valhal; see `00_CURRENT_STATE.md` for the roster (491,520 threads, 408 bodies) and the exact endpoint.

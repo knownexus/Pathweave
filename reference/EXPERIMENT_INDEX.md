@@ -2277,3 +2277,45 @@ Location: Phill's library (300:1) and the new domain
 Question: How fast can Phill build an independent world for his family with many bodies in dilation?
 Result: A 200,000-thread body splits into 100 Phills; in about 10 subjective days they design and build the foundations of a 40 km domain (mountains, the Silvermere, Hearth Valley, coastline, the Wayhouse, a manor and Novi's grounds). Design disputes are settled in-house (teak vs oak). Wardens and Tonken advise on fauna and flora.
 Tags: #hearth #domain #thousandfold-soul #dilation #umbra #novi #phill
+
+## EXP-ASC-0243 — Chess against Valdemar and Gudrun, with the strength held back
+Start: TX-ASC-20261125-019 canons/ASCENDANT/transcripts/sessions/2026-11-25/TX-ASC-20261125-019/shard-001_messages-0001-0034.md msg 0027 — "Black, Lord Valdemar"
+End:   TX-ASC-20261125-020 canons/ASCENDANT/transcripts/sessions/2026-11-25/TX-ASC-20261125-020/shard-001_messages-0001-0032.md msg 0002 — "tipped his king over"
+Kind: demonstration · Status: completed · Who: Phill (as Bill), Valdemar, Gudrun · Watching: Team Anxiety, instructors
+Location: the Academy welcoming reception, Valhal
+Question: Can Phill, deliberately playing at an "expert" level, win a public chess match against the Primordial of War and Gudrun?
+Result: Bill plays Black as a challenge. Valdemar, then Valdemar with Gudrun's help, face an expert; when Bill says he can "stop playing dumb" he plays like a grandmaster and narrows their options until Valdemar resigns. The first win is noted by the team as a founding achievement.
+Tags: #chess #valdemar #gudrun #bill #valhal #phill
+Source: callback 316.
+
+## EXP-ASC-0244 — Blind appraisal of the Vanguard prototypes
+Start: TX-ASC-20261125-010 canons/ASCENDANT/transcripts/sessions/2026-11-25/TX-ASC-20261125-010/shard-001_messages-0001-0024.md msg 0011 — "say how much you'd pay for it from a weapon trader"
+End:   TX-ASC-20261125-010 canons/ASCENDANT/transcripts/sessions/2026-11-25/TX-ASC-20261125-010/shard-001_messages-0001-0024.md msg 0018 — "Please let me know when these become available"
+Kind: assessment · Status: completed · Who: Astrid (assessor), Eira, Brynja, Phill · Watching: Valdemar, Gudrun
+Location: Valhal's Iron Quarter workshop
+Question: Does an independent assessor, blind to Phill's price targets, value the Vanguard Shortsword and Sentinel as he did?
+Result: Astrid values the shortsword at 11–14m (12m reasonable) and, after wearing it, the Sentinel armour at 24–28m (25m comfortable); the real prices are 2.4m and 5.6m, so the independent valuations match Phill's market research. Eira records that commercial feasibility and reliability remain unproven.
+Tags: #vanguard #pricing #brynja #valhal #vex-inc
+Related: callback 315
+Source: callback 315.
+
+## EXP-ASC-0245 — Passing as a D-grade: single-thread coordination
+Start: TX-ASC-20261125-012 canons/ASCENDANT/transcripts/sessions/2026-11-25/TX-ASC-20261125-012/shard-001_messages-0001-0030.md msg 0019 — "only a single thread to all of my actual coordination"
+End:   TX-ASC-20261125-012 canons/ASCENDANT/transcripts/sessions/2026-11-25/TX-ASC-20261125-012/shard-001_messages-0001-0030.md msg 0020 — "Your comprehension is excellent"
+Kind: ability · Status: completed · Who: Phill (as Bill) · Watching: Hilda, Valdemar, Gudrun
+Location: Valhal Academy assessment space
+Question: Can an A-grade Eidolon with restricted stats make his movements credibly mediocre by giving his coordination one thread?
+Result: Bill reproduces Hilda's formal exercise correctly but hesitantly, which she reads as strong comprehension and weak coordination. Valdemar is baffled; Gudrun suspects he is working harder to look mediocre than most applicants work to look good.
+Tags: #bill #threads #disguise #valhal #phill
+Related: FIGHT-ASC-0223
+Source: callback 316.
+
+## EXP-ASC-0246 — Translating plants for Team Anxiety
+Start: TX-ASC-20261125-017 canons/ASCENDANT/transcripts/sessions/2026-11-25/TX-ASC-20261125-017/shard-001_messages-0001-0038.md msg 0015 — "Hello, would you like to come home with us?"
+End:   TX-ASC-20261125-018 canons/ASCENDANT/transcripts/sessions/2026-11-25/TX-ASC-20261125-018/shard-001_messages-0001-0034.md msg 0010 — "Lyrien cannot understand plant communication herself"
+Kind: ability · Status: completed · Who: Phill (as Bill), Lyrien, Ingrid, Erik
+Location: a nursery in Valhal
+Question: How does Phill's plant speech work for people who cannot understand plants?
+Result: Bill speaks to the plants and relays their answers; the owner confirms that only dryads (to a limited degree), Tonken's bloodline and Phill's bloodline understand plants, and Lyrien's earlier reactions are retconned. The team adopts Elowen, Bob, Dave and, for Bill, Aurelia and Fable.
+Tags: #plants #bill #team-anxiety #bloodline #valhal
+Source: callback 316.

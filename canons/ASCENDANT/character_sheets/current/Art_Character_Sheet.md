@@ -108,3 +108,6 @@ Warm and affectionate but not soft-headed; practical about painful decisions, at
 
 ## 24 November (later) — ALT-SYNC-20261124-159
 - Dress-shopping date with Phill (green and pastel-blue dresses); heading to Mira.
+
+## 25 November — ALT-SYNC-20261125-160
+- Kisses Mira (Phill's blessing) after the dress; asked to arrange an introduction for Brynja, Valhal's Master of Production, through the proper channels. Callbacks 314–315.

@@ -53,3 +53,6 @@ Has Vex (owner). Established Vex icon: **🪓** (`> 🪓 **Valdemar:** text`).
 
 ## 16 November (continued) — ALT-SYNC-20261116-141 (sources `TX-ASC-20261116-006`–`-015`, callbacks 247–250)
 - Enjoyed the siege ("Lovely headache"). Accepted calibrated shadows for Valhal. His wife is **Gudrun** (owner), who runs Valhal while he is away. Will introduce Phill to Valhal's crafters and to Gudrun. Training against the twelve recalibrated shadows continues.
+
+## 25 November — ALT-SYNC-20261125-160
+- Knows Bill is Phill; joins Halval after Bill's interview (Ingrid as recruitment officer); loses a public chess game to Bill; will attend 07:30 breakfast. Moves between a loud public persona and a sharp strategic one (Phill: "a lot smarter than he lets people think"). Callbacks 315–317.

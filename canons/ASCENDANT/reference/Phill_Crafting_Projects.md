@@ -72,9 +72,9 @@
 | **Kestrel** | Phill / assassin or specialist hunter | Mythical (target) | Proposed — OOC design only; unbuilt |
 | **Twin Verdict** | Phill; only if he chooses to reforge his present blades | Divine (target) | Proposed — OOC design only; unbuilt |
 
-| **Vanguard Shortsword** (VX-VG-006-P001) | Vex Inc project / Phill | Not established; Legendary D-grade proposed | Done off-screen (owner ruling, 24 Nov) |
-| **Vanguard Sentinel** (VX-VG-004-P001) | Vex Inc project / Phill | Not established; Legendary D-grade proposed | Done off-screen (one complete set; owner ruling, 24 Nov) |
-| **Project Vanguard** | Vex Inc | — | Active — independent reproduction research |
+| **Vanguard Shortsword** (VX-VG-006-P001) | Vex Inc project / Phill | Not established; Legendary D-grade proposed | Done off-screen (owner ruling, 24 Nov); presented 25 Nov as Epic, 2.4m MC |
+| **Vanguard Sentinel** (VX-VG-004-P001) | Vex Inc project / Phill | Not established; Legendary D-grade proposed | Done off-screen (one complete set; owner ruling, 24 Nov); presented 25 Nov as Epic, 5.6m MC |
+| **Project Vanguard** | Vex Inc | — | Active — 200 production-grade sets (100 D, 100 C) made without Phill's skills, every catalogue item included, paid from Phill's personal resources (25 Nov); field trial at Valhal pending |
 
 ## Part 2 — Equipment and items
 
@@ -701,3 +701,7 @@ A spatially compressed expedition shelter contained within a small reinforced me
 
 Owner ruling, 24 Nov 2026 (this chat): Phill has already produced one Vanguard Shortsword prototype (VX-VG-006-P001) and one complete Vanguard Sentinel prototype (VX-VG-004-P001). Project Vanguard is active; Phill is refining the process so that manufacture and specialist finishing no longer require his participation. No independent reproduction, commercial release, or new skill/progression is established. D-grade and Legendary are proposed reference-prototype specifications, not verified System assessments.
 See `../vex_inc/10_PROJECT_VANGUARD.md` for proposed descriptions and remaining designs.
+
+## Project Vanguard — on page, 25 Nov 2026
+
+See `../vex_inc/10_PROJECT_VANGUARD.md` (on-page update): blind appraisal, pricing ladder, 200-set reproduction run and Valhal field trial.

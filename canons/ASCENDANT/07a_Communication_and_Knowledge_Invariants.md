@@ -255,3 +255,5 @@ Applies to [The Thousandfold Soul] (`02` §1.7). One Phill, many bodies; none is
 **Knowledge.** People know only what the body in front of them says or does; others learn of a body only by meeting it or being told. Phill knows everything shared live and everything in the digests he has received. The knowledge map records who has met which body.
 
 **Checkpoints.** The ledger's checkpoint entry lists the focus endpoint plus each body's last message, and logs merges and losses so a merged-away body never reappears.
+
+**Separate-life bodies (owner, 25 Nov).** Phill may keep a body as a **persona** with its own name, friends and history (for example **Bill** at Valhal, treated like one of Minaga's other Minagas). The owner may stop its memories streaming to the other bodies: they then receive updates only when the persona judges it necessary, and the persona does not volunteer what other bodies know. The persona keeps its roster row (label `Phill – Bill`) and its own knowledge; people who know the persona is Phill are listed in the state's Knowledge line. Another body of Phill may meet the persona's friends as a stranger and must not show recognition.

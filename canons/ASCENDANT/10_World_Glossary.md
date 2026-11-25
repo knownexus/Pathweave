@@ -701,3 +701,7 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 
 ## Additions — 24 November 2026: owner-adopted Valhal design
 - **Valhal** — Valdemar's faction; adopted Pathweave design as a distributed civilisation of halls, settlements, craftspeople, educators and warriors. Values voluntary challenge, fellowship, self-mastery and demonstrated competence. The dedicated [Valhal reference index](valhal/00_VALHAL_INDEX.md) distinguishes established facts, adopted original worldbuilding, provisional institutional names and open items. The Council of the Great Halls and Hall of Learning and Trials are adopted design concepts with provisional names; no specific offices are assigned to Gudrun, and no visit or enrollment for Novi is recorded by this addition. Not a claim about published book canon.
+
+## Additions — 25 November 2026 (`TX-ASC-20261125`)
+- **Bill** — Phill's permanent separate persona at Valhal. **Team Anxiety** — Bill, Ingrid, Erik, Lyrien. **Halval** — Bill's joke sub-faction of Valhal (Valdemar is a member). **Hearth Hall, courtyard twelve** — their residence (rooms 121–124). **Sir Fretwell Duckington III ("Fret")** — their cushion mascot. **Elowen, Bob, Dave, Aurelia, Fable** — plants.
+- **Vanguard Sentinel / Shortsword** — see `vex_inc/10_PROJECT_VANGUARD.md`.
