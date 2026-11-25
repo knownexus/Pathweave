@@ -1235,5 +1235,5 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 - See `vex_inc/10_PROJECT_VANGUARD.md` for proposed catalogue and research scope. Existing scene endpoint unchanged.
 
 ## Additions — ALT-SYNC-20261125-160
-- Vanguard field trial (100 D, 100 C, light and heavy) with independent assessment, weekly reports and student applications; Brynja's Head of Production role (Art); Vex–Valhal partnership (Eve). Prices set by the blind appraisal: E Standard 300k/800k; E Premium 800k/2m; D Standard 2.4m/5.6m (sword/Sentinel, MC); no release.
+- Vanguard field trial (100 D, 100 C, light and heavy) with independent assessment, weekly reports and student applications; Brynja's Head of Production role (Art); Vex–Valhal partnership (Eve). Prices set by the blind appraisal: E Standard 300k/800k; E Premium 800k/2m; D Standard 2.4m/5.6m (sword/Sentinel, MC); no release. 200 sets (100 D, 100 C) already produced by 400 Library researchers without Phill's skills; details in `vex_inc/10_PROJECT_VANGUARD.md`.
 - Engagement announcement tomorrow; 07:30 breakfast with Valdemar and Gudrun; Bill's 08:30 Martial Foundations; Halval and the student society; Novi's visits.

@@ -378,6 +378,6 @@ Like Section 2, this is **not a question Phill can answer**. It is a documented 
 - Bodies in different time rates exchange **buffered digests**, not live awareness (`07a` §27).
 
 ## Additions — ALT-SYNC-20261125-160
-- Is the 25 Nov export rotated as indexed (parts `-001`..`-004` after `-020` in story time), and what question did `-001` 0001 answer (a possible missing message)?
-- Bill's thread count (2,048 inferred) and whether the Library now has 399 bodies.
+- What question did `TX-ASC-20261125-001` 0001 answer (a possible missing message)? (The rotation and endpoint were confirmed by the owner, 25 Nov.)
+- Whether the Library now has 399 bodies (inferred).
 - Do Bill's friends learn the truth, and when?

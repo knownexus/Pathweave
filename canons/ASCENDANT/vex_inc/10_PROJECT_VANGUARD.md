@@ -6,6 +6,16 @@
 
 Owner ruling, 24 Nov 2026 (this chat): Phill has already produced one Vanguard Shortsword prototype (VX-VG-006-P001) and one complete Vanguard Sentinel prototype (VX-VG-004-P001). Project Vanguard is active; Phill is refining the process so that manufacture and specialist finishing no longer require his participation. No independent reproduction, commercial release, or new skill/progression is established. D-grade and Legendary are proposed reference-prototype specifications, not verified System assessments.
 
+## On-page update — 25 Nov 2026 (`TX-ASC-20261125-009`/`-010`/`-003`/`-004`, callbacks 315 and 317; supersedes the status above where they differ)
+
+- **Prototypes presented on page** to Valhal's Brynja, Thoren (senior production enchanter) and Eira (quality assessor): **VX-VG-004 Sentinel** (grade range E–C; Epic rarity target; **5.6m MC retail** at a 25% margin; Phill's estimate of the market equivalent 24m+) and **VX-VG-006 Shortsword** (Epic; **2.4m MC** retail; estimated 12m equivalent). On page they are **Epic, not Legendary**; the Legendary proposals above are superseded.
+- **Blind appraisal** by Valhal instructor Astrid, unaware of Phill's prices (`EXP-ASC-0244`): shortsword 11–14m (12m reasonable); Sentinel 24–28m (25m comfortable). Eira notes the appraisals match Phill's market research; commercial viability and long-term reliability remain unproven.
+- **Pricing ladder (MC, sword / Sentinel):** E Standard (Rare) 300k / 800k; E Premium (Epic) 800k / 2m; D Standard (Epic) 2.4m / 5.6m. Standard rarity scales with grade. Own distribution network is the current plan, budget and demand permitting.
+- **Reproduction without Phill (owner-stated on page):** the 100 Library bodies, each split into four (**400 researchers at 500 threads, 200,000 threads, 300:1**), spent about **two subjective months** and produced **200 production-grade sets using methods not dependent on Phill**: **100 D-grade and 100 C-grade, half light and half heavy** (50 each per grade). Process specifics, materials and costs are not stated.
+- **Field trial offered (free) to Valhal:** independent assessment first (Brynja and assessors), then loans that students may keep if they file weekly reports for their first year, applications open to new recruits and experienced parties; Valdemar announced it at the Academy reception. The demonstration at the reception has not yet happened at the saved endpoint.
+- **Manufacturing role:** a Head of Production and Manufacturing (physical production, manufacturing relationships, QA, inventory, scalable strategy) reporting to the Strategy Director, working with R&D; the post is vacant and held by Phill; Brynja is being approached through Art and has not resigned.
+- Remaining catalogue items stay proposed and unbuilt.
+
 ## Product register
 
 | ID | Product | Status | Proposed magical theme |

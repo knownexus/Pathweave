@@ -30,7 +30,7 @@
 | Phill – Library | 199,500 | 399 | the Library | 300:1 | — | Project Vanguard research (500 threads each) | automated | `TX-ASC-20261125-010` 0004 |
 | Phill – Pantheon of Life | 79,232 | 1 | Phill's personal domain | 1:1 | Tonken, Wardens; Dina to join | ecology; Novi's visits | automated | `TX-ASC-20261125-005` 0013 |
 
-**Thread total:** 491,520, all accounted for (owner ruling 25 Nov: the Pantheon of Life body is in Phill's **personal domain**, not the Pantheon, and holds the formerly unallocated threads; the builders had **2,000 each**, 100 bodies). The Library bodies are the former builders (domain design finished), each split into four: 400 at 500 threads; **one went to Valhal** (399 remain; inferred). Bill's 2,048 is the former Valhal body (inferred from the 2,048 recorded; Bill's own figure is not stated).
+**Thread total:** 491,520, all accounted for (owner ruling 25 Nov: the Pantheon of Life body is in Phill's **personal domain**, not the Pantheon, and holds the formerly unallocated threads; the builders had **2,000 each**, 100 bodies). The Library bodies are the former builders (domain design finished), each split into four: 400 at 500 threads; **one went to Valhal** (399 remain; inferred). Bill has **2,048** threads (owner-confirmed 25 Nov).
 
 **Digests:** the training hall and the Library run at 300:1, so the other bodies receive digests from them, not live awareness (`07a` §27). **Bill is a deliberately separate life:** his memories are no longer sent to the other bodies (owner statement, `-003` 0015); they receive updates only when Bill judges it necessary. Treat him like one of Minaga's other Minagas.
 
