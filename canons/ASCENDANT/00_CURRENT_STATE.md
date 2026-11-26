@@ -19,24 +19,23 @@
 
 **Also nearby (not in Present):** the plants Aurelia and Fable are in his room; someone is stirring elsewhere in the hall (Ingrid, Erik or Lyrien).
 
-**Body roster** (one Phill; labels and rules `07a` §27; thread cap 491,520, at least 4 per body; 411 bodies):
+**Body roster** (one Phill; labels and rules `07a` §27; thread cap 491,520, at least 4 per body; 410 bodies):
 
 | Label | Threads | Bodies | Where | Time rate | With | Doing | Mode | Last message |
 |---|---:|---:|---|---|---|---|---|---|
 | Phill – Bill | 2,048 | 1 | Hearth Hall | 1:1 | — | 07:00; bread proofed; breakfast at 07:30 | focus | `TX-ASC-20261126-020 0066` |
-| Phill – Valhal | 97,952 | 1 | the Academy training grounds | 1:1 | Valdemar, Gudrun, Villy, Jake, Minaga | gifts and the Rock of Valdemar | paused | `TX-ASC-20261126-020 0062` |
+| Phill – Valhal | 196,924 | 1 | the Academy training grounds | 1:1 | Valdemar, Gudrun, Villy, Jake, Artemis, Minaga | gifts and the Rock of Valdemar | paused | `TX-ASC-20261126-020 0062` |
 | Phill – Duskleaf | 2,048 | 1 | Duskleaf's laboratory | 1:1 | Duskleaf | modular alchemy research | automated | `TX-ASC-20261126-017 0012` |
 | Phill – temporal alchemy | 2,048 | 1 | Phill's alchemy lab | 1:1 | Aeon (manifestation) | potions that mature without time | automated | `TX-ASC-20261126-017 0032` |
-| Phill – Minaga | 4 | 1 | Phill's study | 1:1 | Villy, Minaga, Aeon | impersonating an unaffiliated Minaga | automated | `TX-ASC-20261126-013 0020` |
+| Phill – Minaga | 4 | 1 | Phill's alchemy lab | 1:1 | Aeon | impersonating an unaffiliated Minaga | automated | `TX-ASC-20261126-013 0020` |
 | Phill – Caleb | 1,024 | 1 | the training hall | 300:1 | Caleb | Bloodline research | automated | `TX-ASC-20261126-012 0038` |
-| Phill – training hall | 98,972 | 1 | the training hall | 300:1 | Jake, Artemis | training expedition | automated | `TX-ASC-20261126-018 0022` |
 | Phill – Mira and Art | 4,096 | 1 | Mira's home | 1:1 | Mira, Art | engagement dresses | automated | `TX-ASC-20261125-038 0004` |
 | Phill – Umbra | 2,048 | 1 | The Hearth Between Worlds | 1:1 | Umbra | engagement preparations | automated | `TX-ASC-20261125-038 0004` |
 | Phill – Eve | 2,048 | 1 | reading with Eve | 1:1 | Eve | VASC development | automated | `TX-ASC-20261125-039 0004` |
 | Phill – Library | 200,000 | 400 | the Library | 300:1 | — | alchemy research (Vanguard paused) | automated | `TX-ASC-20261126-016 0022` |
 | Phill – Tonken and Wardens | 79,232 | 1 | The Hearth Between Worlds | 1:1 | Tonken, Novi | domain ecology | automated | `TX-ASC-20261125-037 0002` |
 
-**Thread total:** 491,520, all accounted for. Total is 411 bodies (the Library's 400 and 11 others). Which body brought Jake and Artemis out of the training hall is not stated; they are listed with the Valhal body but the training-hall body keeps its 300:1 row. **Bill is a deliberately separate life** (memories not streamed; updates only when he judges it necessary); he knows nothing of today's events beyond what Phill – Valhal tells him.
+**Thread total:** 491,520, all accounted for. Total is 410 bodies (the Library's 400 and 10 others). The training-hall body brought Jake and Artemis out and merged with the lab body, which went on to Valhal (owner, 26 Nov); the 4-thread Minaga body is still in the lab with Aeon. Jake and Artemis' training status after leaving the hall is not stated. **Bill is a deliberately separate life** (memories not streamed; updates only when he judges it necessary); he knows nothing of today's events beyond what Phill – Valhal tells him.
 
 **Just happened (callbacks 322–328):**
 - **Authority matured:** [Sovereignty of Choice] (no longer nascent). With it Phill makes a frog from a shadow ball, grants and removes levels (with consent; Villy and the Minaga collective included), raises his own Race, Class and Profession, evolves skills, and gives objects intrinsic properties (the egg series, the Rock of Valdemar).

@@ -10,9 +10,8 @@
 | `BODY-valhal` | Phill – Valhal | `LOC-academy-training-grounds` | Valhal > the Valhal Academy > the Academy training grounds | paused |
 | `BODY-duskleaf` | Phill – Duskleaf | `LOC-duskleaf-lab` | Duskleaf's laboratory | automated |
 | `BODY-temporal-alchemy` | Phill – temporal alchemy | `LOC-phill-alchemy-lab` | Phill's private facility > Phill's alchemy lab | automated |
-| `BODY-minaga-impersonator` | Phill – Minaga | `LOC-phill-study` | Phill's private facility > Phill's study | automated |
+| `BODY-minaga-impersonator` | Phill – Minaga | `LOC-phill-alchemy-lab` | Phill's private facility > Phill's alchemy lab | automated |
 | `BODY-caleb` | Phill – Caleb | `LOC-training-hall` | Phill's private facility > the training hall | automated |
-| `BODY-training-hall` | Phill – training hall | `LOC-training-hall` | Phill's private facility > the training hall | automated |
 | `BODY-mira-art` | Phill – Mira and Art | `LOC-mira-home` | Mira's home | automated |
 | `BODY-umbra` | Phill – Umbra | `LOC-hearth-between-worlds` | The Hearth Between Worlds | automated |
 | `BODY-eve` | Phill – Eve | `LOC-eve-reading` | reading with Eve | automated |
@@ -29,12 +28,12 @@
 | `LOC-mira-home` | Mira's home | home with Mira; at home with Mira | Mira's home | building | established | Phill – Mira and Art | TX-ASC-20261125-004 0008 |
 | `LOC-nevermore` | Nevermore | the Nevermore | Nevermore | realm | established | — | canon |
 | `LOC-phill-facility` | Phill's private facility | Phill's facility; the research facility; Phill's private library and research facility; home away from home | Phill's private facility | building | established | — | reference/Phill_Private_Library_and_Research_Facility.md |
-| `LOC-phill-alchemy-lab` | Phill's alchemy lab | Phill's personal laboratory; Phill's laboratory; Phill's personal lab | Phill's private facility > Phill's alchemy lab | room | established | Phill – temporal alchemy | reference/Phill_Private_Library_and_Research_Facility.md |
-| `LOC-phill-study` | Phill's study | the study; Phill's study in Phill's facility; Phill's facility study | Phill's private facility > Phill's study | room | established | Phill – Minaga | reference/Phill_Private_Library_and_Research_Facility.md; TX-ASC-20261125-039..040; Owner correction 25 Nov: Phill and Aeon are in Phill's study, not Aeon's. Circular study with writing desks; Phill's Desolation dome can hold 300:1 inside it. |
+| `LOC-phill-alchemy-lab` | Phill's alchemy lab | Phill's personal laboratory; Phill's laboratory; Phill's personal lab | Phill's private facility > Phill's alchemy lab | room | established | Phill – temporal alchemy, Phill – Minaga | reference/Phill_Private_Library_and_Research_Facility.md |
+| `LOC-phill-study` | Phill's study | the study; Phill's study in Phill's facility; Phill's facility study | Phill's private facility > Phill's study | room | established | — | reference/Phill_Private_Library_and_Research_Facility.md; TX-ASC-20261125-039..040; Owner correction 25 Nov: Phill and Aeon are in Phill's study, not Aeon's. Circular study with writing desks; Phill's Desolation dome can hold 300:1 inside it. |
 | `LOC-botanical-garden` | the botanical garden | hydroponics garden | Phill's private facility > the botanical garden | room | established | — | reference/Phill_Private_Library_and_Research_Facility.md |
 | `LOC-phill-library` | the Library | Phill's library; the library | Phill's private facility > the Library | room | established | Phill – Library | Project Vanguard research; 300:1 |
 | `LOC-research-corridor` | the research corridor | — | Phill's private facility > the research corridor | area | established | — | reference/Phill_Private_Library_and_Research_Facility.md |
-| `LOC-training-hall` | the training hall | training hall; Phill's training room | Phill's private facility > the training hall | room | established | Phill – Caleb, Phill – training hall | TX-ASC-20261124-026; 300:1 |
+| `LOC-training-hall` | the training hall | training hall; Phill's training room | Phill's private facility > the training hall | room | established | Phill – Caleb | TX-ASC-20261124-026; 300:1 |
 | `LOC-visitors-wing` | the visitors wing | the family suite | Phill's private facility > the visitors wing | area | established | — | reference/Phill_Private_Library_and_Research_Facility.md |
 | `LOC-eve-reading` | reading with Eve | Eve's reading room | reading with Eve | unspecified | unstated | Phill – Eve | TX-ASC-20261124-012 0006; Where Phill and Eve read is not stated; replace with a real place when known. |
 | `LOC-altmar-empire` | the Altmar Empire | Altmar Empire | the Altmar Empire | realm | established | — | canon |

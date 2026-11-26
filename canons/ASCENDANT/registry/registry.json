@@ -1012,7 +1012,7 @@
     {
       "id": "BODY-valhal",
       "label": "Phill – Valhal",
-      "threads": 97952,
+      "threads": 196924,
       "count": 1,
       "time_rate": "1:1",
       "location": "LOC-academy-training-grounds",
@@ -1023,6 +1023,7 @@
         "CHR-gudrun",
         "CHR-villy",
         "CHR-jake",
+        "CHR-artemis",
         "CHR-minaga"
       ]
     },
@@ -1058,12 +1059,10 @@
       "threads": 4,
       "count": 1,
       "time_rate": "1:1",
-      "location": "LOC-phill-study",
+      "location": "LOC-phill-alchemy-lab",
       "mode": "automated",
       "last_message": "TX-ASC-20261126-013 0020",
       "with": [
-        "CHR-villy",
-        "CHR-minaga",
         "CHR-aeon"
       ]
     },
@@ -1078,20 +1077,6 @@
       "last_message": "TX-ASC-20261126-012 0038",
       "with": [
         "CHR-caleb"
-      ]
-    },
-    {
-      "id": "BODY-training-hall",
-      "label": "Phill – training hall",
-      "threads": 98972,
-      "count": 1,
-      "time_rate": "300:1",
-      "location": "LOC-training-hall",
-      "mode": "automated",
-      "last_message": "TX-ASC-20261126-018 0022",
-      "with": [
-        "CHR-jake",
-        "CHR-artemis"
       ]
     },
     {

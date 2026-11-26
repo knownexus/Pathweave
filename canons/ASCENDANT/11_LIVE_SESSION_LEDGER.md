@@ -180,13 +180,13 @@ Preserved verbatim in `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-INDEX-2
 - [creations] A living frog (Professor Ribbit); Caleb's Bloodline [The Sovereign Inheritance]; Timeperware; a Divine-grade restorative actualised; Duskleaf met.
 - [rulings] Race level is the average of Class and Profession; Ingrid wants to stay friends with Bill; Aeon cannot see causality or Phill's thoughts; S-grade is not Divine.
 
-## ALT-CP-20261126-074 — Hearth Hall; Phill's bodies spread across twelve places
+## ALT-CP-20261126-074 — Hearth Hall; Phill's bodies spread across eleven places
 **Status:** MERGED by `ALT-SYNC-20261126-165`. Endpoint: `TX-ASC-20261126-020` msg 0066 (Phill – Bill's turn). **The only resume point.**
-**Bodies at this checkpoint (focus first):** Phill – Bill `-020` 0066 (focus); Phill – Valhal `-020` 0062; Phill – Duskleaf `-017` 0012; Phill – temporal alchemy `-017` 0032; Phill – Minaga `-013` 0020; Phill – Caleb `-012` 0038; Phill – training hall `-018` 0022; Phill – Mira and Art `TX-ASC-20261125-038` 0004; Phill – Umbra `TX-ASC-20261125-038` 0004; Phill – Eve `TX-ASC-20261125-039` 0004; Phill – Library `-016` 0022; Phill – Tonken and Wardens `TX-ASC-20261125-037` 0002.
-**Merges and losses:** `-003` 0023 Phill – Villy and Minaga merged into Phill – Aeon (102,048 threads with Duskleaf by `-016`); `-017` 0011 100,000 threads left Duskleaf (2,048 stayed) and became Phill – Valhal after `-017` 0031 split 2,048 for temporal alchemy (97,952 remain); `-009` 0021–0026 ten thousand bodies split and re-merged; `-012` 0035 1,024 threads for Phill – Caleb and `-012` 0037 4 for Phill – Minaga came from the training hall (98,972 remain). No bodies lost.
+**Bodies at this checkpoint (focus first):** Phill – Bill `-020` 0066 (focus); Phill – Valhal `-020` 0062 (merged with the training-hall body); Phill – Duskleaf `-017` 0012; Phill – temporal alchemy `-017` 0032; Phill – Minaga `-013` 0020; Phill – Caleb `-012` 0038; Phill – Mira and Art `TX-ASC-20261125-038` 0004; Phill – Umbra `TX-ASC-20261125-038` 0004; Phill – Eve `TX-ASC-20261125-039` 0004; Phill – Library `-016` 0022; Phill – Tonken and Wardens `TX-ASC-20261125-037` 0002.
+**Merges and losses:** `-003` 0023 Phill – Villy and Minaga merged into Phill – Aeon (102,048 threads with Duskleaf by `-016`); `-017` 0011 100,000 threads left Duskleaf (2,048 stayed) and became Phill – Valhal after `-017` 0031 split 2,048 for temporal alchemy (97,952 remain); `-009` 0021–0026 ten thousand bodies split and re-merged; `-012` 0035 1,024 threads for Phill – Caleb and `-012` 0037 4 for Phill – Minaga came from the training hall (98,972 remain); `-018` 0023 the training-hall body took Jake and Artemis to the lab and merged with the lab body (owner, 26 Nov), giving Phill – Valhal 196,924 threads. No bodies lost; 410 bodies remain.
 
 ## ALT-SYNC-20261126-165 — Export "Refresh successful" (26 Nov)
 **Status:** PARTIAL. Next sequence `075`.
 **Present:** Bill.
-**Resume:** Hearth Hall; see `00_CURRENT_STATE.md` for the roster (491,520 threads, 411 bodies) and the exact endpoint.
+**Resume:** Hearth Hall; see `00_CURRENT_STATE.md` for the roster (491,520 threads, 410 bodies) and the exact endpoint.
 
