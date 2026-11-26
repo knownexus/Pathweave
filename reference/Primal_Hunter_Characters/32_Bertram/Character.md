@@ -5,37 +5,35 @@
 ## Identity snapshot
 | | |
 |---|---|
-| Kind | Big, soft-spoken fighter; "akin to a butler" to Jacob ([1.1.29]) |
-| Introduced | [1.1.29] |
-| Role | Jacob's bodyguard and tutorial friend; becomes **Jacob's Augur's Guardian** (resurrectable) — the kill notification reads *Augur's Guardian* ([14.50.56], [14.52.57]) |
-| Appears | 83 chapters; peaks B1, B2, B4 (62), B5 (56), B14 (50) |
+| Kind | Big, soft-spoken fighter, "akin to a butler" who "had taken care of Jacob while growing up" ([1.1.29]); defensive warrior ([1.10.56]) |
+| Status | **Jacob's Augur's Guardian** — can be killed and revived by Jacob; kill notification reads *You have slain [Augur's Guardian]* ([14.50.56], [14.52.57]); level 311 ([14.50.44]) |
+| Allegiance | Follows Jacob, who is blessed by the Holy Mother and works for an inner Holy Church faction; Bertram's priority is to keep Jacob safe ([14.50.24], [14.50.26]) |
+| Appears | 83 chapters; peaks B1, B2 (11), B4 (62), B5 (56), B14 (50) |
 
 ## Role
-- Leads Count-hunting raids: "Bertram stormed the Count first" ([5.20.43]).
-- Makes a near-suicidal power-up that damages the Monarch ([6.18.66]).
-- Stays at Jacob's side; in B15 he watches the Desolate Child fight from far away without joining ([15.8.11–12]).
-- Jake "fights" him in a staged duel and kills him, knowing Jacob can revive him ([14.50.40–55], [14.52.57]).
+- **Bodyguard and friend.** Stays with Jacob in the tutorial when others might leave ([2.11.114]); both receive class notices when Jacob becomes an Augur ([2.11.124]).
+- **Frontline fighter.** Kills badgers with Theodore ([1.4.50]); storms the Count first in the Treasure Hunt ([5.20.43]); his armour fades and glowing veins spread in a near-fatal power-up that damages the Monarch ([5.56.50], [6.18.66]).
+- **Staged duel (B14).** While Jacob escapes via the Prima Vessel, Bertram "fights" Jake in theatre — Jake: "to really make it look like we had a tough fight" — and is killed ([14.50.28], [14.50.40–55]). He explains Church politics, saying he and Jacob are not privy to the higher-ups' plans ([14.50.12]). His dying words warn Jake to "have help ready" ([14.50.54]). Jacob revives him immediately and Bertram reports "He is not happy" ([14.52.57–60]).
+- **Role in Jake's war.** Jake notes he "wasn't truly fighting back" ([14.50.44]) and that the performance is meant to persuade the Church's inner faction they are enemies ([14.50.30]).
+- **B15.** Watches the ruined city with Jacob, "satisfied" at the slaughter of Church fighters, without taking part ([15.8.11–12]); Jake considers him a huge threat if armed with Holy Armaments ([15.8.12]).
+- **Nevermore.** His and Jacob's climb ends early, replaced by two Church members ([12.35.42]).
 
 ## Personality
-- Quiet and loyal; a "big softie" ([1.1.29]); encourages mischief ("cause a ruckus; it would make things more interesting" — [4.14.38]).
-- Considered a huge threat by Jake in B15 ([15.8.12]).
+- **Quiet, loyal, a "big softie"** ([1.1.29]).
+- **Dry humour under pressure.** "I would prefer not to be reduced to a target dummy" ([14.50.48]); "nice touch" about the curse energy filling him ([14.50.54]).
+- **Mischief and candour.** "I say you should cause a ruckus; it would make things more interesting" ([4.14.38]); frank about Church dysfunction ([14.50.16–18]).
+- **Duty above ideology.** Stays with the Church "because Jacob believes" it is where he can help most ([14.50.26]).
 
 ## Abilities
-Defensive warrior class that shields allies ([1.10.56]); berserk power-up; Holy Church support.
+Shield-and-defence warrior ([1.10.56], [14.50.42]); high durability and soul resilience, supported by the Augur's resurrection process ([14.50.50]); berserk power-up ([5.56.50]).
 
 ## Arc
-- B1: Introduced; Big Pig ([1.5]).
-- B4: Five Lights in the Darkness ([4.62]).
-- B5: Holy Blade; Count Hunting ([5.20], [5.56]).
-- B12–13: Nevermore, Prima Guardian ([12.35], [13.28]).
-- B14–15: Augur's Guardian fight; Desolate Child ([14.50], [15.8–15.10]).
+- **B1–2:** Office friend; tutorial fighter; guards Jacob ([1.1], [1.4], [2.11]).
+- **B4–5:** Five Lights in the Darkness; Count hunting; Holy Blade ([4.62], [5.20], [5.56]).
+- **B12–13:** Nevermore end; Prima Guardian era ([12.35], [13.28]).
+- **B14:** Staged duel, death, revival ([14.50], [14.52]).
+- **B15:** Observer of the Desolate Child aftermath ([15.8]).
 
 ## Uncertainty
-- Class name and level not extracted; only 16 attributed lines.
-
-## Detail (deepened)
-- **Early loyalty.** In the tutorial he stays by Jacob's side when others might leave ([2.11.114]); both receive class notifications when Jacob becomes an Augur ([2.11.124]).
-- **Combat roles.** Kills badgers with Theodore ([1.4.50]); leads the first strike on a Count in the Treasure Hunt ([5.20.43]); his armor fades and glowing veins spread in the Holy Blade fight, a near-fatal power-up that damages the Monarch ([5.56.50], [6.18.66]).
-- **Augur's Guardian.** At level 311 he is "durable" and "more than Jake's and Ell'Hakan's level, likely due to Augur bullshit" ([14.50.43–44]). Jake stages a "tough fight" with him, then kills him ([14.50.40–55]); Bertram's dying words warn Jake to "have help ready" ([14.50.54]); Jacob revives him at once ([14.52.57–60]).
-- **Aftermath.** In B15 he and Jacob watch the ruined city, Bertram "satisfied" ([15.8.11–12]).
-- **Nevermore.** His and Jacob's Nevermore climb ends early and they are replaced by two Church members ([12.35.42]).
+- His class name is not stated in the passages read; level 311 is the only exact figure ([14.50.44]).
+- Whether his satisfaction in [15.8.12] reflects approval of Church actions or relief about Jake's reaction is not clarified.
