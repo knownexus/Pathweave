@@ -11,7 +11,7 @@
 | `Voice.md` | Measured speech profile (words per line, question/exclamation/ellipsis/profanity/contraction rates, distinctive vocabulary), register, rhythm, lexicon +/−, "never" locks, contrast pairs, shifts, dynamics with specific people, **verbatim exemplars with tags** |
 | `Reference.md` | Quick facts, closest co-appearances, key-scene index with tags, remaining uncertainty |
 
-## Cast (28 characters)
+## Cast (47 entries)
 | # | Character | Notes |
 |---|---|---|
 | 01 | [Jake Thayne](01_Jake_Thayne/) | Protagonist; full progression table |
@@ -42,11 +42,30 @@
 | 26 | [The Fallen King](26_Fallen_King/) | Forest King; revived ally |
 | 27 | [Vesperia](27_Vesperia/) | Vespernat Hive Queen |
 | 28 | [Scarlett](28_Scarlett/) | Order snake |
+| 29 | [Hawkie and Mystie](29_Hawkie_and_Mystie/) | Sylphie's parents; non-verbal |
+| 30 | [Sultan](30_Sultan/) | Merchant |
+| 31 | [Richard](31_Richard/) | Tutorial antagonist |
+| 32 | [Bertram](32_Bertram/) | Jacob's bodyguard-friend |
+| 33 | [Lillian](33_Lillian/) | Miranda's assistant |
+| 34 | [Hank](34_Hank/) | Haven builder |
+| 35 | [Umbra](35_Umbra/) | Shadow goddess |
+| 36 | [Viridia](36_Viridia/) | Order Hall Master |
+| 37 | [Maria](37_Maria/) | Fire archer |
+| 38 | [Yggdrasil](38_Yggdrasil/) | Mother Tree |
+| 39 | [Izil](39_Izil/) | Order elf |
+| 40 | [Kindroth](40_Kindroth/) | Church-aligned World Leader |
+| 41 | [Stormild](41_Stormild/) | Primordial bird |
+| 42 | [Gudrun](42_Gudrun/) | Valhal goddess |
+| 43 | [Matteo](43_Matteo/) | Court of Shadows |
+| 44 | [Holstred](44_Holstred/) | Haven enforcer |
+| 45 | [Priscilla](45_Priscilla/) | Risen leader |
+| 46 | [Jacob](46_Jacob/) | Jake's supervisor; Holy Church |
+| 47 | [Caroline](47_Caroline/) | Tutorial betrayer |
 
 Selection rule: characters with several hundred paragraph mentions, or recurring across many books with their own arc. The ranking was computed from the corpus (see "Method"); the list is a judgement call, not a count threshold.
 
-## Recurring characters **not** yet documented
-Higher mention counts first (paragraph mentions): **Hawkie/Mystie** (383, B3–4; Jake's early hawks), **Sultan** (401, B4–6; merchant), **Richard** (341, B1; antagonist), **Bertram** (279; Jacob's friend), **Lillian** (277; Miranda's assistant), **Hank** (249; Mark and Louise's father), **Umbra** (225), **Viridia** (218; Hall Master/Order), **Maria** (183; archer), **Yggdrasil** (209), **Izil** (152), **Kindroth** (147), **Stormild** (139), **Gudrun** (128), **Matteo** (123), **Holstred** (117), **Priscilla** (83), plus the early Earth group (Jacob, Caroline, Nicholas, Joanna). Say the word and I'll extend the set.
+## Not documented
+Minor recurring figures remain undocumented (e.g. Nicholas, Joanna, Bastilla, Felix, Silas, Eleanor, Levi, Christen, Gwyndyr, Nature's Attendant, Aeon Clok, Olthorn figures). Entries 29–47 are **lighter** than 01–28: they were built from the same extraction but with fewer targeted chapter reads, and many have small voice samples (as low as 7 lines) — see each `Voice.md`.
 
 ## Method
 1. Parsed all 16 book files into paragraph rows keyed by `[B.C.P]`.
