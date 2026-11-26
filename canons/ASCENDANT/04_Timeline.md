@@ -2030,3 +2030,11 @@ Continuing from CP039 (sources: `TX-ASC-20261108-001`–`-006` (owner export, 55
 3. Engagement eve; the assassin hunt on Jake and Artemis; off-screen resolutions.
 4. VASC, dresses, invitations, Minaga's labyrinth, Aeon's atemporal structure.
 5. **Endpoint (`ALT-CP-20261125-073`):** Phill's study (in Phill's facility), Phill's turn.
+
+## 26 November — ALT-SYNC-20261126-165 / ALT-CP-20261126-074 (sources `TX-ASC-20261126-001`–`-020`, callbacks 322–328)
+1. Registry fix; the seventh room; [Sovereignty of Choice] matures.
+2. The frog; levels granted and removed; skills evolve; the eleventh Transcendence.
+3. A Minaga restored; Jake, Artemis and Caleb told; Caleb's Bloodline.
+4. Possibilities restored; Timeperware; a Divine elixir; Duskleaf.
+5. The egg series; Valhal gifts and the Rock of Valdemar; Bill's morning.
+6. **Endpoint (`ALT-CP-20261126-074`):** Hearth Hall, 07:00 (Phill – Bill).

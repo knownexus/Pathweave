@@ -59,3 +59,6 @@ Has Vex (owner). Established Vex icon: **🪓** (`> 🪓 **Valdemar:** text`).
 
 ## 25 November (evening) — ALT-SYNC-20261125-161
 - Spars Phill twice (loses 1–2 at D-grade, loses at peak A-grade without skills to non-Euclidean fighting); offers a drink to the first student who learns it. Callbacks 318.
+
+## 26 November — ALT-SYNC-20261126-165
+- Learns Phill has a full Authority; loses to the Rock of Valdemar and a consent-based pebble test; receives Valdebear, a duck, a terrifying pebble and an Exultant tankard. Callback 328.

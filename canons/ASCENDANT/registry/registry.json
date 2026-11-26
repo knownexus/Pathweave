@@ -2,14 +2,13 @@
   "schema": "pathweave-scene-registry/v1",
   "canon": "ASCENDANT",
   "scene": {
-    "checkpoint": "ALT-CP-20261125-073",
-    "location_id": "LOC-phill-study",
-    "focus_body": "BODY-aeon",
+    "checkpoint": "ALT-CP-20261126-074",
+    "location_id": "LOC-hearth-hall",
+    "focus_body": "BODY-bill",
     "present": [
-      "CHR-phill",
-      "CHR-aeon"
+      "CHR-bill"
     ],
-    "endpoint": "TX-ASC-20261125-040#0006"
+    "endpoint": "TX-ASC-20261126-020#0066"
   },
   "locations": [
     {
@@ -150,6 +149,11 @@
     {
       "id": "LOC-phill-alchemy-lab",
       "name": "Phill's alchemy lab",
+      "aliases": [
+        "Phill's personal laboratory",
+        "Phill's laboratory",
+        "Phill's personal lab"
+      ],
       "parent": "LOC-phill-facility",
       "kind": "room",
       "status": "established",
@@ -419,7 +423,8 @@
       "id": "LOC-academy-training-grounds",
       "name": "the Academy training grounds",
       "aliases": [
-        "the training grounds"
+        "the training grounds",
+        "Valhal training grounds"
       ],
       "parent": "LOC-valhal-academy",
       "kind": "area",
@@ -643,6 +648,27 @@
       "status": "design",
       "source": "valhal/03",
       "path": "Valhal > the Hearth Quarter > Common Table Courtyard"
+    },
+    {
+      "id": "LOC-duskleaf-lab",
+      "name": "Duskleaf's laboratory",
+      "aliases": [
+        "Duskleaf's lab"
+      ],
+      "kind": "building",
+      "status": "established",
+      "source": "TX-ASC-20261126-015..017",
+      "note": "Reached by portal from Phill's alchemy lab; parent place not stated.",
+      "path": "Duskleaf's laboratory"
+    },
+    {
+      "id": "LOC-viridias-office",
+      "name": "Viridia's office",
+      "parent": "LOC-order-of-the-malefic-viper",
+      "kind": "room",
+      "status": "established",
+      "source": "TX-ASC-20261126-019",
+      "path": "the Order of the Malefic Viper > Viridia's office"
     },
     {
       "id": "LOC-nevermore",
@@ -973,42 +999,100 @@
   ],
   "bodies": [
     {
-      "id": "BODY-aeon",
-      "label": "Phill – Aeon",
-      "threads": 100000,
-      "count": 1,
-      "time_rate": "1:1",
-      "location": "LOC-phill-study",
-      "mode": "focus",
-      "last_message": "TX-ASC-20261125-040 0006",
-      "with": [
-        "CHR-aeon"
-      ]
-    },
-    {
-      "id": "BODY-villy-minaga",
-      "label": "Phill – Villy and Minaga",
-      "threads": 2048,
-      "count": 1,
-      "time_rate": "1:1",
-      "location": "LOC-mirror-gallery",
-      "mode": "active",
-      "last_message": "TX-ASC-20261125-040 0006",
-      "with": [
-        "CHR-villy",
-        "CHR-minaga"
-      ]
-    },
-    {
       "id": "BODY-bill",
       "label": "Phill – Bill",
       "threads": 2048,
       "count": 1,
       "time_rate": "1:1",
       "location": "LOC-hearth-hall",
-      "mode": "independent",
-      "last_message": "TX-ASC-20261125-036 0002",
+      "mode": "focus",
+      "last_message": "TX-ASC-20261126-020 0066",
       "with": []
+    },
+    {
+      "id": "BODY-valhal",
+      "label": "Phill – Valhal",
+      "threads": 97952,
+      "count": 1,
+      "time_rate": "1:1",
+      "location": "LOC-academy-training-grounds",
+      "mode": "paused",
+      "last_message": "TX-ASC-20261126-020 0062",
+      "with": [
+        "CHR-valdemar",
+        "CHR-gudrun",
+        "CHR-villy",
+        "CHR-jake",
+        "CHR-minaga"
+      ]
+    },
+    {
+      "id": "BODY-duskleaf",
+      "label": "Phill – Duskleaf",
+      "threads": 2048,
+      "count": 1,
+      "time_rate": "1:1",
+      "location": "LOC-duskleaf-lab",
+      "mode": "automated",
+      "last_message": "TX-ASC-20261126-017 0012",
+      "with": [
+        "CHR-duskleaf"
+      ]
+    },
+    {
+      "id": "BODY-temporal-alchemy",
+      "label": "Phill – temporal alchemy",
+      "threads": 2048,
+      "count": 1,
+      "time_rate": "1:1",
+      "location": "LOC-phill-alchemy-lab",
+      "mode": "automated",
+      "last_message": "TX-ASC-20261126-017 0032",
+      "with": [
+        "CHR-aeon"
+      ]
+    },
+    {
+      "id": "BODY-minaga-impersonator",
+      "label": "Phill – Minaga",
+      "threads": 4,
+      "count": 1,
+      "time_rate": "1:1",
+      "location": "LOC-phill-study",
+      "mode": "automated",
+      "last_message": "TX-ASC-20261126-013 0020",
+      "with": [
+        "CHR-villy",
+        "CHR-minaga",
+        "CHR-aeon"
+      ]
+    },
+    {
+      "id": "BODY-caleb",
+      "label": "Phill – Caleb",
+      "threads": 1024,
+      "count": 1,
+      "time_rate": "300:1",
+      "location": "LOC-training-hall",
+      "mode": "automated",
+      "last_message": "TX-ASC-20261126-012 0038",
+      "with": [
+        "CHR-caleb"
+      ]
+    },
+    {
+      "id": "BODY-training-hall",
+      "label": "Phill – training hall",
+      "threads": 98972,
+      "count": 1,
+      "time_rate": "300:1",
+      "location": "LOC-training-hall",
+      "mode": "automated",
+      "last_message": "TX-ASC-20261126-018 0022",
+      "with": [
+        "CHR-jake",
+        "CHR-artemis"
+      ]
     },
     {
       "id": "BODY-mira-art",
@@ -1017,7 +1101,7 @@
       "count": 1,
       "time_rate": "1:1",
       "location": "LOC-mira-home",
-      "mode": "active",
+      "mode": "automated",
       "last_message": "TX-ASC-20261125-038 0004",
       "with": [
         "CHR-mira",
@@ -1031,7 +1115,7 @@
       "count": 1,
       "time_rate": "1:1",
       "location": "LOC-hearth-between-worlds",
-      "mode": "active",
+      "mode": "automated",
       "last_message": "TX-ASC-20261125-038 0004",
       "with": [
         "CHR-umbra"
@@ -1044,24 +1128,10 @@
       "count": 1,
       "time_rate": "1:1",
       "location": "LOC-eve-reading",
-      "mode": "active",
+      "mode": "automated",
       "last_message": "TX-ASC-20261125-039 0004",
       "with": [
         "CHR-eve"
-      ]
-    },
-    {
-      "id": "BODY-training-hall",
-      "label": "Phill – training hall",
-      "threads": 100000,
-      "count": 1,
-      "time_rate": "300:1",
-      "location": "LOC-training-hall",
-      "mode": "automated",
-      "last_message": "TX-ASC-20261125-036 0004",
-      "with": [
-        "CHR-jake",
-        "CHR-artemis"
       ]
     },
     {
@@ -1072,7 +1142,7 @@
       "time_rate": "300:1",
       "location": "LOC-phill-library",
       "mode": "automated",
-      "last_message": "TX-ASC-20261125-036 0004",
+      "last_message": "TX-ASC-20261126-016 0022",
       "with": []
     },
     {

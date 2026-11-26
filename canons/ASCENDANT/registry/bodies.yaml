@@ -7,49 +7,93 @@
 # Exactly ONE body has mode: focus. Modes: focus | active | automated | paused | independent.
 # `history` is a log, oldest first: {cp: checkpoint, location: LOC id, note: text}.
 bodies:
-  - id: BODY-aeon
-    label: Phill – Aeon
-    threads: 100000
-    count: 1
-    time_rate: "1:1"
-    location: LOC-phill-study
-    mode: focus
-    last_message: TX-ASC-20261125-040 0006
-    with: [CHR-aeon]
-    history:
-      - {cp: ALT-CP-20261124-071, location: LOC-aeons-study, note: "time-magic lessons in Aeon's study"}
-      - {cp: ALT-CP-20261125-073, location: LOC-phill-study, note: "experiments in Phill's study (owner: all recent experiments are there)"}
-  - id: BODY-villy-minaga
-    label: Phill – Villy and Minaga
-    threads: 2048
-    count: 1
-    time_rate: "1:1"
-    location: LOC-mirror-gallery
-    mode: active
-    last_message: TX-ASC-20261125-040 0006
-    with: [CHR-villy, CHR-minaga]
-    history:
-      - {cp: ALT-CP-20261124-071, location: LOC-minagas-labyrinth, note: "Minaga's labyrinth research"}
-      - {cp: ALT-CP-20261125-073, location: LOC-mirror-gallery, note: "exploring the Mirror Gallery"}
   - id: BODY-bill
     label: Phill – Bill
     threads: 2048
     count: 1
     time_rate: "1:1"
     location: LOC-hearth-hall
-    mode: independent
-    last_message: TX-ASC-20261125-036 0002
+    mode: focus
+    last_message: TX-ASC-20261126-020 0066
     with: []
+    present: [CHR-bill]
     history:
       - {cp: ALT-CP-20261125-072, location: LOC-academy-reception-hall, note: "Bill at the welcoming reception"}
       - {cp: ALT-CP-20261125-073, location: LOC-hearth-hall, note: "home after Hilda; bread proofing"}
+      - {cp: ALT-CP-20261126-074, location: LOC-hearth-hall, note: "07:00 next morning; bread proofed; breakfast at 07:30"}
+  - id: BODY-valhal
+    label: Phill – Valhal
+    threads: 97952
+    count: 1
+    time_rate: "1:1"
+    location: LOC-academy-training-grounds
+    mode: paused
+    last_message: TX-ASC-20261126-020 0062
+    with: [CHR-valdemar, CHR-gudrun, CHR-villy, CHR-jake, CHR-minaga]
+    history:
+      - {cp: ALT-CP-20261126-074, location: LOC-academy-training-grounds, note: "gifts for Valdemar and Gudrun; the Rock of Valdemar. Formerly the 100,000-thread body (Phill – Aeon / Villy and Minaga merged) that left Duskleaf"}
+  - id: BODY-duskleaf
+    label: Phill – Duskleaf
+    threads: 2048
+    count: 1
+    time_rate: "1:1"
+    location: LOC-duskleaf-lab
+    mode: automated
+    last_message: TX-ASC-20261126-017 0012
+    with: [CHR-duskleaf]
+    history:
+      - {cp: ALT-CP-20261126-074, location: LOC-duskleaf-lab, note: "left with Duskleaf to continue alchemy research"}
+  - id: BODY-temporal-alchemy
+    label: Phill – temporal alchemy
+    threads: 2048
+    count: 1
+    time_rate: "1:1"
+    location: LOC-phill-alchemy-lab
+    mode: automated
+    last_message: TX-ASC-20261126-017 0032
+    with: [CHR-aeon]
+    history:
+      - {cp: ALT-CP-20261126-074, location: LOC-phill-alchemy-lab, note: "research with Aeon and Villy manifestations on potions that mature without time"}
+  - id: BODY-minaga-impersonator
+    label: Phill – Minaga
+    threads: 4
+    count: 1
+    time_rate: "1:1"
+    location: LOC-phill-study
+    mode: automated
+    last_message: TX-ASC-20261126-013 0020
+    with: [CHR-villy, CHR-minaga, CHR-aeon]
+    history:
+      - {cp: ALT-CP-20261126-074, location: LOC-phill-study, note: "impersonating an unaffiliated Minaga; later position unstated (inferred)"}
+  - id: BODY-caleb
+    label: Phill – Caleb
+    threads: 1024
+    count: 1
+    time_rate: "300:1"
+    location: LOC-training-hall
+    mode: automated
+    last_message: TX-ASC-20261126-012 0038
+    with: [CHR-caleb]
+    history:
+      - {cp: ALT-CP-20261126-074, location: LOC-training-hall, note: "Bloodline research with Caleb (area of the training hall away from Jake and Artemis)"}
+  - id: BODY-training-hall
+    label: Phill – training hall
+    threads: 98972
+    count: 1
+    time_rate: "300:1"
+    location: LOC-training-hall
+    mode: automated
+    last_message: TX-ASC-20261126-018 0022
+    with: [CHR-jake, CHR-artemis]
+    history:
+      - {cp: ALT-CP-20261124-071, location: LOC-training-hall, note: "two subjective years of training"}
   - id: BODY-mira-art
     label: Phill – Mira and Art
     threads: 4096
     count: 1
     time_rate: "1:1"
     location: LOC-mira-home
-    mode: active
+    mode: automated
     last_message: TX-ASC-20261125-038 0004
     with: [CHR-mira, CHR-art]
     history:
@@ -61,7 +105,7 @@ bodies:
     count: 1
     time_rate: "1:1"
     location: LOC-hearth-between-worlds
-    mode: active
+    mode: automated
     last_message: TX-ASC-20261125-038 0004
     with: [CHR-umbra]
     history:
@@ -72,22 +116,11 @@ bodies:
     count: 1
     time_rate: "1:1"
     location: LOC-eve-reading
-    mode: active
+    mode: automated
     last_message: TX-ASC-20261125-039 0004
     with: [CHR-eve]
     history:
       - {cp: ALT-CP-20261124-071, location: LOC-eve-reading, note: "reading together"}
-  - id: BODY-training-hall
-    label: Phill – training hall
-    threads: 100000
-    count: 1
-    time_rate: "300:1"
-    location: LOC-training-hall
-    mode: automated
-    last_message: TX-ASC-20261125-036 0004
-    with: [CHR-jake, CHR-artemis]
-    history:
-      - {cp: ALT-CP-20261124-071, location: LOC-training-hall, note: "two subjective years of training"}
   - id: BODY-library
     label: Phill – Library
     threads: 200000
@@ -95,11 +128,12 @@ bodies:
     time_rate: "300:1"
     location: LOC-phill-library
     mode: automated
-    last_message: TX-ASC-20261125-036 0004
+    last_message: TX-ASC-20261126-016 0022
     with: []
     history:
       - {cp: ALT-CP-20261124-071, location: LOC-hearth-between-worlds, note: "as the builders (100 bodies) designing and building the domain"}
       - {cp: ALT-CP-20261125-072, location: LOC-phill-library, note: "400 researchers on Project Vanguard"}
+      - {cp: ALT-CP-20261126-074, location: LOC-phill-library, note: "Vanguard paused for alchemy research (400 workstations)"}
   - id: BODY-tonken-wardens
     label: Phill – Tonken and Wardens
     threads: 79232

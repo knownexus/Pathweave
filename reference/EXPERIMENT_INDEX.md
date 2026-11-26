@@ -2360,3 +2360,136 @@ Question: Does an Eidolic extension depend on Time, and can Phill make Time an e
 Result: Extensions in a slowed sphere stay stable at 1:1,000; Phill then restructures one so Aeon reads "not temporal stasis" and a candidate atemporal structure. Whether it persists independently of Time or responds to Phill remains the next test.
 Tags: #aeon #time #eidolon #atemporal #phill
 Source: callback 321.
+
+## EXP-ASC-0251 — Minaga's labyrinth: the seventh room and the rearranged chambers
+Start: TX-ASC-20261126-001 canons/ASCENDANT/transcripts/sessions/2026-11-26/TX-ASC-20261126-001/shard-001_messages-0001-0030.md msg 0005 — "Phill – Villy and Minaga: *i send a shadow to"
+End:   TX-ASC-20261126-001 canons/ASCENDANT/transcripts/sessions/2026-11-26/TX-ASC-20261126-001/shard-001_messages-0001-0030.md msg 0024 — "### Phill – Villy and Minaga"
+Kind: experiment · Status: completed · Who: Phill · Watching: Minaga, Villy
+Location: Minaga's labyrinth, Villy's Divine Realm
+Question: Can Phill reach the seventh room by treating the mirrors as a separate arrangement of the labyrinth's connections?
+Result: The reflected layout offers a connection the physical one lacks; Phill reaches the seventh room, threads the labyrinth with shadow, rearranges every chamber and lets Minaga stand inside while he scrambles them.
+Tags: #minaga #labyrinth #shadows #space #phill
+Related: EXP-ASC-0249
+Source: callback 322.
+
+## EXP-ASC-0252 — Sovereignty of Choice matures: contesting Aeon's Authority over Time
+Start: TX-ASC-20261126-002 canons/ASCENDANT/transcripts/sessions/2026-11-26/TX-ASC-20261126-002/shard-001_messages-0001-0024.md msg 0013 — "Phill – Villy and Minaga: It's a slippery one,"
+End:   TX-ASC-20261126-002 canons/ASCENDANT/transcripts/sessions/2026-11-26/TX-ASC-20261126-002/shard-001_messages-0001-0024.md msg 0024 — "### Phill – Villy and Minaga"
+Kind: ability · Status: completed · Who: Phill, Aeon · Watching: Villy, Minaga (by report)
+Location: Phill's study
+Question: Can Phill's now-mature Authority keep his independent frame against the Primordial of Time, including at the point of contact with an outside reality?
+Result: [Sovereignty of Choice] is no longer nascent; Phill refuses Aeon's imposed progression and compulsory synchronisation, and lifts a pen governed by Aeon's Time while staying in his own.
+Tags: #authority #aeon #time #sovereignty-of-choice #phill
+Related: EXP-ASC-0250
+Source: callback 322.
+
+## EXP-ASC-0253 — A shadow ball becomes a living frog
+Start: TX-ASC-20261126-003 canons/ASCENDANT/transcripts/sessions/2026-11-26/TX-ASC-20261126-003/shard-001_messages-0001-0030.md msg 0019 — "Phill – Villy and Minaga: i just apparently"
+End:   TX-ASC-20261126-004 canons/ASCENDANT/transcripts/sessions/2026-11-26/TX-ASC-20261126-004/shard-001_messages-0001-0048.md msg 0016 — "Phill's Authority settles over the frog once"
+Kind: ability · Status: completed · Who: Phill · Watching: Aeon, Villy, Minaga
+Location: Phill's study
+Question: Can Phill's Authority turn a construct into a living being without prescribing the mechanism?
+Result: The shadow ball becomes a biological frog with a hat, a waistcoat, speech and a conditional demigod badge; its consent to the hat is asserted rather than assumed (Professor Ribbit).
+Tags: #authority #frog #consent #phill
+Source: callback 323.
+
+## EXP-ASC-0254 — Granting and removing levels with Authority
+Start: TX-ASC-20261126-004 canons/ASCENDANT/transcripts/sessions/2026-11-26/TX-ASC-20261126-004/shard-001_messages-0001-0048.md msg 0017 — "okay so... if i can give a frog legitimately"
+End:   TX-ASC-20261126-005 canons/ASCENDANT/transcripts/sessions/2026-11-26/TX-ASC-20261126-005/shard-001_messages-0001-0040.md msg 0018 — "Aeon stops writing and looks up."
+Kind: ability · Status: completed · Who: Phill, Minaga (consenting), the frog, Villy · Watching: Aeon
+Location: Phill's study
+Question: Can Phill raise or lower another being's level, and what resists it?
+Result: With consent he moves a level between Minagas, raises the frog, Villy (immense resistance, no cost to Phill) and the Minaga collective; removing a level and restoring it is easier because the truth was already actualised.
+Tags: #authority #levels #minaga #villy #phill
+Source: callback 323.
+
+## EXP-ASC-0255 — Raising his own levels and evolving skills with Authority
+Start: TX-ASC-20261126-005 canons/ASCENDANT/transcripts/sessions/2026-11-26/TX-ASC-20261126-005/shard-001_messages-0001-0040.md msg 0019 — "i'll try level first"
+End:   TX-ASC-20261126-005 canons/ASCENDANT/transcripts/sessions/2026-11-26/TX-ASC-20261126-005/shard-001_messages-0001-0040.md msg 0040 — "Phill asserts the evolution of [Repair Through"
+Kind: ability · Status: completed · Who: Phill · Watching: Aeon, Villy, Minaga
+Location: Phill's study
+Question: What can Authority do to Phill's own progression and skills?
+Result: Race, Class and Profession each rise to 501; [Arsenal of the Desolate Hunter] evolves to [The Arsenal of Unrestricted Expression] (Sacred); [Relentless Hunt] to [The Hunt That Transcends the Journey] (Divine); [Repair Through Continuity] to the Transcendent [That Which Was Shall Be Again].
+Tags: #authority #skills #transcendence #phill
+Source: callback 323.
+
+## EXP-ASC-0256 — Restoring a dead Minaga
+Start: TX-ASC-20261126-006 canons/ASCENDANT/transcripts/sessions/2026-11-26/TX-ASC-20261126-006/shard-001_messages-0001-0048.md msg 0005 — "this might be getting to a weird stage."
+End:   TX-ASC-20261126-006 canons/ASCENDANT/transcripts/sessions/2026-11-26/TX-ASC-20261126-006/shard-001_messages-0001-0048.md msg 0016 — "Restored Minaga: “Well, that's a rather"
+Kind: ability · Status: completed · Who: Phill, Minaga · Watching: Villy, Aeon
+Location: Phill's study
+Question: Can [That Which Was Shall Be Again] restore a being whose existence ended, with its price severed?
+Result: Phill severs the price with [Desolation of Connection] and restores a dead Minaga as the same person, who remembers dying; the group agrees to keep it private.
+Tags: #resurrection #transcendence #minaga #phill
+Source: callback 324.
+
+## EXP-ASC-0257 — Forging [The Sovereign Inheritance] for Caleb
+Start: TX-ASC-20261126-009 canons/ASCENDANT/transcripts/sessions/2026-11-26/TX-ASC-20261126-009/shard-001_messages-0001-0044.md msg 0039 — "((come up with something that would perfectly"
+End:   TX-ASC-20261126-010 canons/ASCENDANT/transcripts/sessions/2026-11-26/TX-ASC-20261126-010/shard-001_messages-0001-0050.md msg 0012 — "((Correct. Race level is derived from the"
+Kind: craft · Status: completed · Who: Phill, Caleb · Watching: Jake, Artemis
+Location: the training hall (300:1)
+Question: Can Phill forge a Bloodline that suits Caleb, preserves his Legacy and costs Records nothing?
+Result: [The Sovereign Inheritance] (Unique Forged Bloodline) is forged through [The Forged Origin]; Caleb's Tenlucis Legacy and Umbra's Blessing are untouched; Phill gains 10 Profession levels (Profession 511, Race 506).
+Tags: #bloodline #caleb #crafting #forged-origin #phill
+Source: callback 325.
+
+## EXP-ASC-0258 — Restoring an unrealised possibility: the second pen
+Start: TX-ASC-20261126-013 canons/ASCENDANT/transcripts/sessions/2026-11-26/TX-ASC-20261126-013/shard-001_messages-0001-0052.md msg 0029 — "phill - study: Can i restore a possiblity?"
+End:   TX-ASC-20261126-013 canons/ASCENDANT/transcripts/sessions/2026-11-26/TX-ASC-20261126-013/shard-001_messages-0001-0052.md msg 0044 — "Phill focuses upon the unrealised experience of"
+Kind: ability · Status: completed · Who: Phill, Aeon · Watching: Villy, Minaga
+Location: Phill's study
+Question: Can Phill restore and actualise the possibility of an event that did not happen, without undoing the one that did?
+Result: Aeon catches a dropped pen; Phill actualises the possibility of not catching it and a second pen falls while the first stays in his hand; with Aeon's consent the alternative experience becomes a second authentic memory.
+Tags: #possibility #causality #aeon #transcendence #phill
+Source: callback 326.
+
+## EXP-ASC-0259 — Succeeding at a destroyed creation and making Timeperware
+Start: TX-ASC-20261126-013 canons/ASCENDANT/transcripts/sessions/2026-11-26/TX-ASC-20261126-013/shard-001_messages-0001-0052.md msg 0045 — "what about a creation?"
+End:   TX-ASC-20261126-014 canons/ASCENDANT/transcripts/sessions/2026-11-26/TX-ASC-20261126-014/shard-001_messages-0001-0042.md msg 0016 — "Several ordinary flies materialise inside the"
+Kind: craft · Status: completed · Who: Phill · Watching: Aeon, Villy, Minaga
+Location: Phill's study
+Question: Can Phill restore the possibility of a successful creation after a failed or destroyed attempt?
+Result: He actualises a completed labyrinth after Villy destroyed it, then the possibility of a successful stasis enchantment (Timeperware), learns the causal steps (result without expertise) and builds an improved container conventionally; a small one holds the frog's flies in stasis.
+Tags: #crafting #timeperware #possibility #phill
+Related: EXP-ASC-0258
+Source: callback 326.
+
+## EXP-ASC-0260 — Actualising a Divine-grade elixir without brewing it
+Start: TX-ASC-20261126-014 canons/ASCENDANT/transcripts/sessions/2026-11-26/TX-ASC-20261126-014/shard-001_messages-0001-0042.md msg 0035 — "Okay, you start and i'll watch causality to see"
+End:   TX-ASC-20261126-015 canons/ASCENDANT/transcripts/sessions/2026-11-26/TX-ASC-20261126-015/shard-001_messages-0001-0052.md msg 0022 — "Twenty additional vials appear across the work"
+Kind: craft · Status: completed · Who: Phill, Villy · Watching: Aeon, Minaga
+Location: Phill's personal alchemy lab
+Question: Can Phill produce a potion by actualising the possibility of success, rather than brewing it?
+Result: He produces identical potions, then ten, then a Divine-grade Truesoul restorative from his own reproduction attempt, gaining 30 Profession levels (541) and 15 derived Race levels (521); Aeon cannot see his causal analysis.
+Tags: #alchemy #possibility #villy #divine #phill
+Source: callback 326.
+
+## EXP-ASC-0261 — Duskleaf's three experiments
+Start: TX-ASC-20261126-015 canons/ASCENDANT/transcripts/sessions/2026-11-26/TX-ASC-20261126-015/shard-001_messages-0001-0052.md msg 0043 — "Nice to meet you Duskleaf"
+End:   TX-ASC-20261126-016 canons/ASCENDANT/transcripts/sessions/2026-11-26/TX-ASC-20261126-016/shard-001_messages-0001-0038.md msg 0038 — "Phill's simulations explore both proposed"
+Kind: research · Status: completed · Who: Phill, Duskleaf · Watching: Villy
+Location: Duskleaf's laboratory
+Question: Can Phill's actualisation method be paired with real alchemical understanding?
+Result: Duskleaf sets three experiments; Phill analyses success and failure with shadow writing, runs simulations across bodies and the 400 Library bodies study alchemy; he chooses an affinity-responsive approach and keeps one body (2,048 threads) with Duskleaf.
+Tags: #alchemy #duskleaf #research #library #phill
+Source: callback 327.
+
+## EXP-ASC-0262 — Objects with inherent properties: the egg series
+Start: TX-ASC-20261126-017 canons/ASCENDANT/transcripts/sessions/2026-11-26/TX-ASC-20261126-017/shard-001_messages-0001-0054.md msg 0045 — "*i focus my authority to make as mundane an"
+End:   TX-ASC-20261126-018 canons/ASCENDANT/transcripts/sessions/2026-11-26/TX-ASC-20261126-018/shard-001_messages-0001-0080.md msg 0058 — "Villy reaches out and accepts the egg."
+Kind: ability · Status: completed · Who: Phill · Watching: Villy, Aeon, Minaga, Jake, Artemis
+Location: Phill's personal alchemy lab
+Question: Can Authority give an object an inherent property that is not a cognitive effect on the observer?
+Result: Mundane, remarkable, concerning, disinteresting, reassuring, surprising and cute eggs each carry their property intrinsically; Villy eats the mundane and remarkable eggs, Jake keeps the reassuring one.
+Tags: #authority #eggs #properties #phill
+Source: callback 328.
+
+## EXP-ASC-0263 — The Rock of Valdemar: contesting an inherent property
+Start: TX-ASC-20261126-020 canons/ASCENDANT/transcripts/sessions/2026-11-26/TX-ASC-20261126-020/shard-001_messages-0001-0066.md msg 0025 — "can i put this in the middle of the valhal"
+End:   TX-ASC-20261126-020 canons/ASCENDANT/transcripts/sessions/2026-11-26/TX-ASC-20261126-020/shard-001_messages-0001-0066.md msg 0058 — "Valdemar chuckles, turning the pebble over in"
+Kind: ability · Status: completed · Who: Phill, Valdemar, Villy · Watching: Gudrun, Jake, Minaga
+Location: the Academy training grounds, Valhal
+Question: Can Valdemar's Authority prevail over a property Phill gave a rock, and what happens when authorities act by consent?
+Result: The Insurmountable rock defeats Valdemar and Villy; Phill does not accept it applies to him; in a consent test, asking the pebble to be moved works where force does not.
+Tags: #authority #valdemar #consent #valhal #phill
+Source: callback 328.

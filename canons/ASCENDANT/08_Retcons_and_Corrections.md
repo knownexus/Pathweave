@@ -749,3 +749,8 @@ The **current** names are [The Hunt Answers All Opposition] (Transcendent), [The
 - **Phill's Eidolon physiology is immune to conventional poisons, including alcohol** (`-027` 0007).
 - **Minaga's invitation is 1 + 1 in total**, not per Minaga (`-037`–`-038`).
 - The earlier Sentinel market estimate (24m+) is replaced by the owner's price list (20m; `-021` 0007).
+
+## Corrections — ALT-SYNC-20261126-165 (`TX-ASC-20261126`)
+- **Race level is the average of Class and Profession** (`-010` 0011–0012); S-grade is not Divine (`-015` 0013–0014); nobody can magically see Phill's thoughts and Aeon lacks Phill's causality expertise (`-015` 0011–0012).
+- **Phill's study, not Aeon's, is where the experiments take place** (owner, 25 Nov); the repo now uses location IDs (`-001` 0009).
+- **Ingrid is not romantically interested in Bill** any more (`-020` 0065).

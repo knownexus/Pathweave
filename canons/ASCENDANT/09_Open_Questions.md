@@ -386,3 +386,8 @@ Like Section 2, this is **not a question Phill can answer**. It is a documented 
 - Can the atemporal Eidolic structure persist independently of Time, and can Phill alter it?
 - Where is Minaga's seventh room relative to the six rooms?
 - Does Hilda's relationship with Bill need Gudrun's approval before his first class?
+
+## Additions — ALT-SYNC-20261126-165
+- Attribute totals for the new levels; the per-level Race gains.
+- Which body took Jake and Artemis out of the training hall; whether the 4-thread Minaga body persists.
+- What a mature Authority cannot do (Phill: "yet to find something my authority can't do").

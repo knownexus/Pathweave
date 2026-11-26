@@ -219,3 +219,6 @@ Chunk references are `<number> <date>`: callback files `057`–`061` exist for b
 | Bill is Phill — `319` | Valdemar, Gudrun, Umbra and now **Hilda**; not Ingrid, Erik or Lyrien. |
 | Phill's bloodline (split bodies), Eidolon form, Umbra as fiancée — `319` | Hilda (told in confidence). |
 | Phill is A-grade and non-Euclidean — `318` | Valhal students present at the demonstration. |
+| The mature Authority, level grants, the restoration Transcendence, the Eidolon forms — `323`–`325` | Jake, Artemis, Caleb, Villy, Aeon, Minaga (and Valdemar the Authority); not public. |
+| A dead Minaga was restored — `324` | Phill, Villy, Aeon, Minaga, Jake, Artemis, Caleb; asked to keep it private. |
+| Caleb's Bloodline — `325` | Phill, Caleb, Jake, Artemis; Caleb says he always had it. |

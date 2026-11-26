@@ -9,10 +9,10 @@
 ## Ledger Metadata
 - Branch ID: `ASCENDANT` (legacy ID: `ALT`)
 - Parent fork: ROOT (legacy `MAIN`) at `CP-20261002-004 / SYNC-20261002-003`
-- Last checkpoint ID: `ALT-CP-20261125-073`
+- Last checkpoint ID: `ALT-CP-20261126-074`
 - Last successful **complete** safe-canon sync ID: `ALT-SYNC-20261022-033`
-- Latest sync attempt: `ALT-SYNC-20261125-161` (`PARTIAL — TX-ASC-20261125-001..040 indexed; older provenance remains unresolved`)
-- Next checkpoint sequence: `074`
+- Latest sync attempt: `ALT-SYNC-20261126-165` (`PARTIAL — TX-ASC-20261126-001..020 indexed; older provenance remains unresolved`)
+- Next checkpoint sequence: `075`
 - Pending/PARTIAL ASCENDANT checkpoints: `0` story deltas still awaiting promotion; earlier partial provenance remains open. **Only resume point: `ALT-CP-20261123-068` in `00_CURRENT_STATE.md`.** The sandbox gap `GAP-NONCANON-20261115-001` is partly resolved by `TX-ASC-20261116-001`–`-002`; 23 replies remain missing (`GAP-ASC-20261116-001`).
 - Pending named coverage-repair items tracked here: `10`
 - Pending named coverage repairs: `ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVERAGE-REPAIR-20261007-002`, `ALT-COVERAGE-REPAIR-20261011-005`, `ALT-COVERAGE-REPAIR-20261018-010`, `ALT-COVERAGE-REPAIR-20261018-011`, `ALT-COVERAGE-REPAIR-20261018-012`, `ALT-COVERAGE-REPAIR-20261019-013`, `ALT-COVERAGE-REPAIR-20261019-014`, `ALT-COVERAGE-REPAIR-20261021-015`, `ALT-COVERAGE-REPAIR-20261022-016`.
@@ -113,48 +113,8 @@ Preserved verbatim in `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20
 ## Rotated MERGED records (`ALT-INDEX-20261121-033` through `ALT-SYNC-20261122-154`)
 Preserved verbatim in `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261122-154.md` (Git blob `9203857a60630f9cdd99a65028de2e814d620375`). Covers 21–22 Nov: the Matron's death, [Godslayer], the A-grade evolution, the stat reconciliation, the Eidolon forms, Nevermore and Elara Venn's party.
 
-## ALT-INDEX-20261123-037 — Wyrmgod, Jake and Valdemar fights; the partners' conversations; a hundred thousand Phills; Minaga
-**Status:** MERGED by `ALT-SYNC-20261123-157`.
-**Source:** `TX-ASC-20261123-002`..`-021` (227 msgs; callbacks 298–304). `FIGHT-ASC-0218`..`0220`, `EXP-ASC-0238`, `0239`.
-- [fight] Wyrmgod, Jake (early-B stats) and Valdemar (two bodies) spars; Convergence Aspect shown.
-- [relationship] The "full attention" rupture and its repair; separate dates with each partner.
-- [mechanics] [The Thousandfold Soul] in use: 2,048-thread bodies, 4-thread minimum, 100,000 bodies; first Time-magic lessons.
-- [knowledge] Minaga told of the Eidolon race and the Bloodline name.
-
-## ALT-CP-20261123-069 — Villy's Divine Realm; Minaga told
-**Status:** MERGED by `ALT-SYNC-20261123-157`. Endpoint: `TX-ASC-20261123-021` msg 0012 (historical, not a resume point).
-
-## ALT-SYNC-20261123-157 — Export "GitHub authentication fix" (23 Nov)
-**Status:** PARTIAL (all safe known facts merged; older items remain). `GAP-ASC-20261123-001` **resolved** by `TX-ASC-20261123-002`. New checkpoint `ALT-CP-20261123-069`; next sequence `070`.
-
-
-## ALT-CANON-20261124-SHADOWBOUND-ARCHITECTURE — A-grade Sacred evolution
-**Status:** MERGED (owner's explicit OOC approval: “Yes, add that and also output the full thing as a file”; no roleplay advancement).
-**Change:** Legendary [Shadowed Assembly] evolves into **Sacred [Architecture of the Shadowbound World]**, A-grade Profession, superseding the older skill name as a current ability. The full text permits shadow-built local spatial frameworks, non-Euclidean and overlapping geometry, authored interaction laws, overlays onto existing environments, persistence independent of light/Shadow Realm/continuous control, and high-grade authority contests at establishment. Neither a Divine Realm nor an automatically completed pocket world is inferred. Prior Ancient→Legendary Shadownet history is preserved.
-**Targets:** `02_Phill_Stat_Sheet.md` §1.5 (authority), `07b_Mechanics_Reference.md`, `skill_sheets/Phill_Skills_Reference.md`, `skill_sheets/Phill_Current_Mechanics.md`, `character_sheets/current/Phill_Character_Sheet.md`, `skill_sheets/Architecture_of_the_Shadowbound_World.md` (complete description and examples), `00_CURRENT_STATE.md` (mechanic update only), this ledger.
-**Scene:** checkpoint `ALT-CP-20261123-069` and its exact endpoint remain unchanged; no transcript capture or new in-character System notification claimed.
-
-## ALT-INDEX-20261124-038 — Fuller record of the fights; shared-awareness ruling; Eidolic Arcana; Minaga's investigation
-**Status:** MERGED by `ALT-SYNC-20261124-158`.
-**Source:** `TX-ASC-20261124-001`..`-020` (273 msgs; 206 identical to `TX-ASC-20261123-002`..`-021`; callbacks 305–308).
-- [mechanics] Owner correction: [The Thousandfold Soul] bodies share one awareness (one Phill, one consciousness); threads are local processing; supersedes the 22 Nov local-experience wording in `02`/`07b`.
-- [mechanics] Palimpsest Arcana rebuilt as Eidolic Arcana — The Living Palimpsest; Personal Temporal Reference Frame project with Aeon.
-- [rules] Labelled-body play convention recorded in `07a` §27.
-- [rulings] [The Sovereign Crucible] generated then replaced; the 24 Nov packages are the fuller record.
-
-## ALT-CP-20261124-070 — Villy's Divine Realm; the flail question
-**Status:** MERGED by `ALT-SYNC-20261124-158`. Endpoint: `TX-ASC-20261124-020` msg 0016 (historical, not a resume point).
-
-## ALT-SYNC-20261124-158 — Owner re-export "GitHub authentication fix" (24 Nov)
-**Status:** PARTIAL. Next sequence `071`.
-
-## ALT-INDEX-20261124-039 — Minaga, Jake's evolution, the family domain, the Wardens, Art
-**Status:** MERGED by `ALT-SYNC-20261124-159`.
-**Source:** `TX-ASC-20261124-021`..`-030` (227 msgs; callbacks 309–313). `FIGHT-ASC-0221`/`0222`, `EXP-ASC-0240`..`0242`.
-- [progression] Jake evolved to B-grade (`03`, Jake's sheet and system profile).
-- [craft] The family domain (40 km) under construction by ~100 bodies at 300:1.
-- [mechanics] Shadow-built space (now [Architecture of the Shadowbound World]); throwing a person to lend a skill.
-- [rulings] Jake calls Valdemar by full name; Minaga knows nothing of Villy's family; Tonken's standing; Umbra's icon.
+## Rotated MERGED records (`ALT-INDEX-20261123-037` through `ALT-INDEX-20261124-039`)
+Preserved verbatim in `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-INDEX-20261124-039.md` (Git blob `c811fef854cc973c2983e8e498e21bc09269eb64`). Covers 23–24 Nov: the Wyrmgod, Jake and Valdemar fights, the shared-awareness rulings, Eidolic Arcana, Minaga's investigation, Jake's B-grade evolution, the family domain and the Wardens.
 
 ## ALT-CP-20261124-071 — A dress shop with Art; Phill's bodies spread across seven places
 **Status:** MERGED by `ALT-SYNC-20261124-159`. Endpoint: `TX-ASC-20261124-030` msg 0019 (Phill's unanswered turn). **The only resume point.**
@@ -191,7 +151,7 @@ Preserved verbatim in `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20
 - [research] Emergent magical interactions; an atemporal Eidolic structure; Minaga's seventh room.
 
 ## ALT-CP-20261125-073 — Phill's study; Phill's bodies spread across nine places
-**Status:** MERGED by `ALT-SYNC-20261125-161`. Endpoint: `TX-ASC-20261125-040` msg 0006 (Phill's turn with Aeon). **The only resume point.**
+**Status:** MERGED by `ALT-SYNC-20261125-161`; superseded as resume point by `ALT-CP-20261126-074`. Endpoint: `TX-ASC-20261125-040` msg 0006.
 **Bodies at this checkpoint (focus first):** Phill – Aeon `-040` 0006 (focus); Phill – Villy and Minaga `-040` 0006; Phill – Bill `-036` 0002; Phill – Mira and Art `-038` 0004; Phill – Umbra `-038` 0004; Phill – Eve `-039` 0004; Phill – training hall `-036` 0004; Phill – Library `-036` 0004; Phill – Tonken and Wardens `-037` 0002.
 **Merges and losses:** `-036` 0004 Phill – Valhal rejoined the Library (400 bodies at 500 threads); `-036` 0004 the 35 assassin manifestations re-merged. No bodies lost.
 
@@ -211,3 +171,22 @@ Preserved verbatim in `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20
 
 ## ALT-SYNC-20261125-164 — Location correction (no story change)
 **Status:** PARTIAL (maintenance merged). **Source:** owner, 25 Nov: Phill and Aeon are in **Phill's study in Phill's facility**, not Aeon's (Aeon has his own study, kept as `LOC-aeons-study`; all the recent experiments are in Phill's). `00_CURRENT_STATE.md` and `registry/` now use `LOC-phill-study` ("Phill's study", inside Phill's private facility) in the checkpoint line, Saved endpoint, Location, Exact endpoint and the Phill – Aeon roster row. Checkpoint `ALT-CP-20261125-073` retained; next checkpoint sequence `074`.
+
+## ALT-INDEX-20261126-042 — Sovereignty of Choice, levels by Authority, resurrection, Caleb's Bloodline, alchemy and the egg series
+**Status:** MERGED by `ALT-SYNC-20261126-165`.
+**Source:** `TX-ASC-20261126-001`..`-020` (1,032 msgs; callbacks 322–328). `EXP-ASC-0251`..`0263`.
+- [mechanics] Authority [Sovereignty of Choice] matured; Phill grants and removes levels with consent, raises his own Race/Class/Profession (501), evolves two Ancient skills, and creates the eleventh Transcendence [That Which Was Shall Be Again] (price severed); objects can have intrinsic properties.
+- [progression] Profession 541 (+10 Bloodline, +30 Divine elixir), Race 521 (average), Class 501. Attributes not yet recalculated.
+- [creations] A living frog (Professor Ribbit); Caleb's Bloodline [The Sovereign Inheritance]; Timeperware; a Divine-grade restorative actualised; Duskleaf met.
+- [rulings] Race level is the average of Class and Profession; Ingrid wants to stay friends with Bill; Aeon cannot see causality or Phill's thoughts; S-grade is not Divine.
+
+## ALT-CP-20261126-074 — Hearth Hall; Phill's bodies spread across twelve places
+**Status:** MERGED by `ALT-SYNC-20261126-165`. Endpoint: `TX-ASC-20261126-020` msg 0066 (Phill – Bill's turn). **The only resume point.**
+**Bodies at this checkpoint (focus first):** Phill – Bill `-020` 0066 (focus); Phill – Valhal `-020` 0062; Phill – Duskleaf `-017` 0012; Phill – temporal alchemy `-017` 0032; Phill – Minaga `-013` 0020; Phill – Caleb `-012` 0038; Phill – training hall `-018` 0022; Phill – Mira and Art `TX-ASC-20261125-038` 0004; Phill – Umbra `TX-ASC-20261125-038` 0004; Phill – Eve `TX-ASC-20261125-039` 0004; Phill – Library `-016` 0022; Phill – Tonken and Wardens `TX-ASC-20261125-037` 0002.
+**Merges and losses:** `-003` 0023 Phill – Villy and Minaga merged into Phill – Aeon (102,048 threads with Duskleaf by `-016`); `-017` 0011 100,000 threads left Duskleaf (2,048 stayed) and became Phill – Valhal after `-017` 0031 split 2,048 for temporal alchemy (97,952 remain); `-009` 0021–0026 ten thousand bodies split and re-merged; `-012` 0035 1,024 threads for Phill – Caleb and `-012` 0037 4 for Phill – Minaga came from the training hall (98,972 remain). No bodies lost.
+
+## ALT-SYNC-20261126-165 — Export "Refresh successful" (26 Nov)
+**Status:** PARTIAL. Next sequence `075`.
+**Present:** Bill.
+**Resume:** Hearth Hall; see `00_CURRENT_STATE.md` for the roster (491,520 threads, 411 bodies) and the exact endpoint.
+

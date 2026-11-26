@@ -91,3 +91,6 @@ Competent, proud, playful and dangerous without becoming authoritarian. Her will
 
 ## 24 November (later) — ALT-SYNC-20261124-159
 - Joined Jake's two-year dilated training with a Phill body: "I don't even have to miss you."
+
+## 26 November — ALT-SYNC-20261126-165
+- Knows the Authority, the Eidolon forms and the restoration Transcendence; hugged Phill in his Paradox Aspect. Callbacks 324–325.

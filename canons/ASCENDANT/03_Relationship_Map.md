@@ -1258,3 +1258,9 @@ Dina has not yet appeared on page; this section records canon relationships and 
 - **Phill ↔ Valdemar:** two spars; Valdemar owes a rematch.
 - **Phill ↔ Eve:** VASC accreditation planning. **Phill ↔ Jake and Artemis:** the assassin hunt; Jake eliminated.
 - **Umbra and Phill:** engagement announcement a few real hours away.
+
+## Currentization — ALT-SYNC-20261126-165 (sources `TX-ASC-20261126-001`–`-020`, callbacks 322–328)
+- **Phill ↔ Caleb:** a new Bloodline (not for Adam), levels, a security-review rivalry and a Court break-in bet.
+- **Phill ↔ Villy and Minaga:** consent-based level grants; a restored Minaga; Villy's alchemy; "the collective Minaga's favourite mortal".
+- **Phill ↔ Duskleaf:** a research partnership. **Phill ↔ Viridia:** gifts of reproachful ducks and a motivational pen.
+- **Phill ↔ Valdemar and Gudrun:** gifts; a consent-based Authority test. **Bill ↔ Ingrid:** she wants just friends.

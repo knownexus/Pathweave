@@ -40,6 +40,7 @@
   - [1.18 Cognitive architecture replaced (22 Nov)](#118-cognitive-architecture-replaced-22-nov)
   - [1.19 Skill evolutions from the Wyrmgod spar (22–23 Nov)](#119-skill-evolutions-from-the-wyrmgod-spar-2223-nov)
   - [1.20 The Thousandfold Soul in use; Time magic (23 Nov)](#120-the-thousandfold-soul-in-use-time-magic-23-nov)
+  - [1.21 Sovereignty of Choice and the 26 Nov progression](#121-sovereignty-of-choice-and-the-26-nov-progression)
 - [SECTION 2 — History](#section-2--history)
 
 ---
@@ -50,14 +51,14 @@
 
 | Field | Value |
 |---|---|
-| Race | **Eidolon (A) — Level 500** (Perfect Evolution, 21 Nov; was Human (B) 425; private: others think Elf) |
-| Class | **Assassin of the Unseen Conclusion — A-grade — Level 500** (was Relentless Hunter of the Living Principle 499) |
-| Profession | **Maker of Independent Foundations — A-grade — Level 500** (was Crafter of Unbound Worth 499) |
+| Race | **Eidolon (A) — Level 521** (Perfect Evolution, 21 Nov, at 500; average of Class and Profession; 26 Nov: 506 → 521) |
+| Class | **Assassin of the Unseen Conclusion — A-grade — Level 501** (500 → 501 by Authority, 26 Nov) |
+| Profession | **Maker of Independent Foundations — A-grade — Level 541** (500 → 501 by Authority; +10 for [The Sovereign Inheritance]; +30 for a Divine-grade elixir, 26 Nov) |
 | Bloodline | **[Sovereign of the Hunt]** (Unique, B-grade evolution); **[The Self-Sown Voice]** (Unique Forged, 20 Nov); **[The Thousandfold Soul]** (Unique Forged, 22 Nov) |
 | Blessing / Divine | True Blessing of Aeon Clok; Chosen of Aeon Clok |
 | Affinities | Shadow / Darkness; Desolation |
 | Combat profile | Bow and paired short swords, about 50/50 |
-| Transcendences | 10 (Hunter's Answer, Desolation of Connection, Convergence of the Relentless Hunt, Precognative Analysis, Wounds the Soul Remembers, Identify Beyond Names, The Hunt Answers All Opposition, Instincts of the Unwritten Hunt, Stride Through Cause and Connection, **The Forged Origin** (20 Nov)) |
+| Transcendences | 11 ([That Which Was Shall Be Again] added 26 Nov, §1.21; Hunter's Answer, Desolation of Connection, Convergence of the Relentless Hunt, Precognative Analysis, Wounds the Soul Remembers, Identify Beyond Names, The Hunt Answers All Opposition, Instincts of the Unwritten Hunt, Stride Through Cause and Connection, **The Forged Origin** (20 Nov)) |
 | Cognition | **491,520 threads at his highest comfortable point (owner-stated, 22 Nov, dynamic clustered architecture; see `EXP-ASC-0234`)**; earlier 2,048 comfortable, each about twice as fast (§1.3, ALT-SYNC-20261027-046) |
 | Unspent Free Points | 0 |
 
@@ -161,11 +162,11 @@ Percentage stack: base ×3.35 (10 + 30 + 10 + 5 + 30 + **150** percent, the last
 
 | Field | Value |  
 |---|---|  
-| Race | **Eidolon (A) — Level 500** (Perfect Evolution 21 Nov; Human (B) 351–499 before) |  
-| Class | **Assassin of the Unseen Conclusion — A-grade — Level 500** (from Relentless Hunter of the Living Principle 499) |  
+| Race | **Eidolon (A) — Level 521** (Perfect Evolution 21 Nov at 500; 26 Nov: 521) |  
+| Class | **Assassin of the Unseen Conclusion — A-grade — Level 501** (26 Nov) |  
 | B-grade Evolution Challenge | **Complete** — credited retroactively to the Nevermore Endless Labyrinth Section 275 victory over a True Peak B-grade |  
 | Latest Class skill gains | [The Hunt Has No Prescribed Form] (DIVINE) and [The Hunt Proves Its Own Reach] (DIVINE), CP024; [Dominion of the Horizonless Hunt] (Mythical) evolution, CP024 |  
-| Profession | **Maker of Independent Foundations — A-grade — Level 500** (from Crafter of Unbound Worth 499) |  
+| Profession | **Maker of Independent Foundations — A-grade — Level 541** (26 Nov) |  
 | Bloodline | **[Sovereign of the Hunt]** (Unique, B-grade evolution); **[The Self-Sown Voice]** (Unique Forged, 20 Nov); **[The Thousandfold Soul]** (Unique Forged, 22 Nov) |  
 | Affinities | Shadow / Darkness; Desolation |  
 | Combat profile | Bow / paired short swords, approximately 50/50 |  
@@ -273,7 +274,7 @@ Percentage stack: base ×3.35 (10 + 30 + 10 + 5 + 30 + **150** percent, the last
 
 ### 1.3 Transcendent abilities
 
-**Count: ten** ([The Forged Origin] added 20 Nov). Ordering of the later ones: [Precognative Analysis] sixth, [Wounds the Soul Remembers] seventh, [Instincts of the Unwritten Hunt] eighth, [Stride Through Cause and Connection] ninth, [The Forged Origin] tenth.
+**Count: eleven** ([That Which Was Shall Be Again] added 26 Nov, §1.21; ten before; [The Forged Origin] added 20 Nov). Ordering of the later ones: [Precognative Analysis] sixth, [Wounds the Soul Remembers] seventh, [Instincts of the Unwritten Hunt] eighth, [Stride Through Cause and Connection] ninth, [The Forged Origin] tenth.
 
 #### Mechanical update (10 Oct)
 - Confirmed Transcendences remain **9**; stable demonstrated cognition remains **1,024 concurrent threads**. *(Superseded 27 October: comfortable capacity is now 2,048 threads, each about twice as fast; 1,024 was his earlier comfortable configuration.)*
@@ -740,6 +741,8 @@ Where sources disagree on an intermediate value, the disagreement is noted rathe
 
 ### 1.14 Personal Authority
 
+**Update 26 Nov:** the Authority matured and is named **[Sovereignty of Choice]** (§1.21); the material below is the history of the nascent stage.
+
 #### Nascent Personal Authority — Principle-Bound
 Phill has demonstrated direct, unstructured **Authority** expression distinct from ordinary mana, intent, affinity, skill, connection and conceptual-understanding channels. Its source is Phill's own Record-derived standing expressed through understanding/intent; discovery did **not** establish an external investiture, new affinity, Domain, Title or discrete System skill.
 
@@ -831,6 +834,16 @@ The four upgrades above are current canon, sourced to on-page resolution and own
 - **Time magic:** first lessons with Aeon (`TX-ASC-20261123-015`, `-016`): a sphere of pure Time mana, 100,000 threads on analysis; Aeon distinguishes Time affinity from Phill's causal Authority. No Time skill is gained yet; an OOC lore review suggests he should learn fast. Aeon's project with him is a **Personal Temporal Reference Frame** (a temporal rate that follows the authorised person; trials at 2:1, 10:1 then 300:1; return path required).
 
 ---
+
+### 1.21 Sovereignty of Choice and the 26 Nov progression
+**Sources:** `TX-ASC-20261126-002`–`-020`, callbacks 322–328; `EXP-ASC-0252`..`0263`. **Levels and attributes:** the attribute table in §1.2 (21 Nov) has **not** been recalculated for the new levels (the narrator said so; owner decision pending). Level gains are per-level growth on top of the 21 Nov base.
+- **Personal Authority:** [Sovereignty of Choice] — **no longer Nascent** (foundational principle "A Path Is Not Permission"). It lets Phill establish a truth about his own existence or, with consent or established standing, another's, resisted in proportion to the weight of the existing Records (immense against Villy, none over his own jurisdiction).
+- **Levels (26 Nov):** Race 500 → 501 → 506 → 521, Class 500 → 501, Profession 500 → 501 → 511 → 541. Race level is the **average of Class and Profession**. Exceptional awards: +10 Profession (forging [The Sovereign Inheritance] for Caleb); +30 Profession (a Divine-grade elixir created at A-grade). The owner calls the direct level raises exceptional applications of Sovereignty of Choice, not ordinary System progression.
+- **Skill evolutions:** [Arsenal of the Desolate Hunter] (Ancient) → **[The Arsenal of Unrestricted Expression]** (Sacred): weapon-based skills may be expressed through any suitable medium, preserving mastery. [Relentless Hunt] (Ancient) → **[The Hunt That Transcends the Journey]** (Divine): Hunting Momentum survives interruptions, transformations and concurrent bodies.
+- **Transcendence 11 — [That Which Was Shall Be Again]** (from [Repair Through Continuity], Legendary → Transcendent): restores the actual existence of any entity, object, structure, principle or phenomenon (including the dead and the annihilated) through its historical, conceptual or causal identity, without temporal reversal; the restored subject is the original, independent afterwards, and Phill gains no ownership or authority over it. Original price: each restoration costs an equivalent portion of Phill's accumulated Records. **The price is severed** with [Desolation of Connection] and Authority (`-006` 0004); he restored a dead Minaga. It also restores unrealised possibilities and failed creations (`EXP-ASC-0258`..`0260`): the result carries the Records of success without the knowledge of how.
+- **Creation by assertion:** a shadow ball became a living frog (Professor Ribbit), who can speak, wear clothes and has a level and a fly-catching skill; objects with inherent properties (egg series, motivational pen, reproachful duck, Rock of Valdemar); consent governs (`EXP-ASC-0253`, `-0262`, `-0263`).
+- **Bloodline craft:** [The Sovereign Inheritance] (Caleb, Unique Forged; see `01`); Phill has now designed Dina's, Caleb's and his own Bloodlines.
+- **Eidolon notes:** the Eidolic language; thirteen other forms beyond the humanoid Aspect; Eidolon physiology is immune to conventional poisons including alcohol; Race growth is not independent of Class and Profession.
 
 ## SECTION 2 — History
 

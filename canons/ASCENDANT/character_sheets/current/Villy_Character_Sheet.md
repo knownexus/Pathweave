@@ -166,3 +166,6 @@ Phill discarded the first generated Villy arrival; the corrected replay controls
 
 ## 24 November (later) — ALT-SYNC-20261124-159
 - Commentated the Wyrmgod replay; hosts Minaga's shadow-built arena.
+
+## 26 November — ALT-SYNC-20261126-165
+- Phill granted Villy a level by Authority (immense resistance; Phill lost none of his Records); Villy shared an alchemy lesson; Phill actualised a Divine-grade restorative from watching him. Callbacks 323, 326.

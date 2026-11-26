@@ -41,3 +41,6 @@ At an introduction, he may be impatient or curious depending on what Villy says 
 - Character reference, NovelPantheon: https://www.novelpantheon.com/novels/the-primal-hunter/characters/duskleaf — teaching, profession-first development, life-related capabilities; later chapter references are characterization evidence only, not imported timeline events.
 - ASCENDANT `01_Character_Bible.md`, `03_Relationship_Map.md`, `04_Timeline.md` (Ch. 67–72; ALT-SYNC-20261009-008): Meira's established connection, prior planned introduction and alchemy background.
 - Dialogue examples in the voice block are distinguished between brief source exemplars and original interpretive suggestions. Exact levels and unsupported skills are deliberately omitted.
+
+## 26 November — ALT-SYNC-20261126-165
+- Meets Phill after the Divine elixir: sets three experiments, partners on modular alchemy; Phill leaves a 2,048-thread body with him. Callback 327.
