@@ -1,6 +1,6 @@
 # Bobo — Voice Guide
 
-> Bobo has **no attributed dialogue**. He is mute to others; what he "says" arrives through Dina's telepathic link or her relaying, or through movement. Tags `[B.C.P]`.
+> Bobo has **no attributed dialogue**, but he is **not mute**: a "deep, rumbling voice came from Dina's chest area as the armor moved" and Jake and the others heard it ([10.5.59]); Dina alone hears his words — "Thank... you..." ([10.5.58]). Otherwise his intent arrives through Dina's telepathic link, her relaying, or movement. Tags `[B.C.P]`. (This corrects an earlier version of this file.)
 
 ## Conventions
 - Dina relays: *"Bobo also says hello to you all. He is a bit shy, though."* ([10.5.55]).
@@ -8,7 +8,7 @@
 - Expresses through movement (shifting when called her best friend — [10.5.63]).
 
 ## Never
-- Do not give Bobo spoken lines. The roleplay sheets say the same ("Bobo says hello" only), which matches the book text.
+- Do not give Bobo more than a rumble or a few halting words; the book shows one short, rumbling utterance ([10.5.59]). The roleplay's rule ("Bobo says hello"; a deep rumble) matches the book.
 
 ## Relevant lines (verbatim)
 1. [10.5.55] "Bobo also says hello to you all. He is a bit shy, though."

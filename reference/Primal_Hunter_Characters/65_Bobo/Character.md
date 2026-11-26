@@ -17,6 +17,7 @@
 - **Friend.** "He is my best friend" ([10.5.62]).
 
 ## Personality
+- **Speaks once, briefly.** A deep rumbling voice from Dina's chest surprises everyone ([10.5.59]); Dina says he can act independently but "doesn't like to... We are best together" ([10.5.61]).
 - **Shy.** "Bobo also says hello to you all. He is a bit shy, though." ([10.5.55]).
 - **Responsive to emotion.** Moves when Dina calls him her best friend ([10.5.63]).
 - **Capable but fallible.** A sensory mix-up makes him shoot a thorn into Dina ([10.66.34]).

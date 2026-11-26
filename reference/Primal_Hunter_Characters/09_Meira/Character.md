@@ -5,7 +5,7 @@
 ## Identity snapshot
 | | |
 |---|---|
-| Kind | A "pure" elf ([6.64.16]); non-fighter — grew up with a mining-related profession and a healing class ([6.64.21]) |
+| Kind | Elf — described as "pure" early ([6.64.16]), **High Elf (C) 200** by [10.80.72]; non-fighter — grew up with a mining-related profession and a healing class ([6.64.21]) |
 | Introduced | Intermission — *Meira* ([3.25.71]); captured and made a slave, her clan and father in the background ([3.25.94–136]); father later learned to have died in an alchemist's experiment before she became Jake's slave ([9.60.4]) |
 | Status changes | Jake's **slave** at the Order ([6.66.11]) → freed by Jake in B9 ([9.23.60–70]) → official Order member with a gold token ([9.58.6]) → **Duskleaf's Chosen**, the first the Grand Elder had blessed in ages ([10.72.12]) |
 | Role | Jake's assistant and friend at the Order; a power in her own right by B11 |
@@ -36,5 +36,5 @@ Healing class with Toughness/Vitality; alchemy under the Order's curriculum; mag
 - **B12–16:** Friend network; hears of Jake's relationship ([16.65–66]).
 
 ## Uncertainty
-- "Elf" subtype beyond "pure elf" not confirmed in the passages checked.
+- Early text calls her a "pure" elf ([6.64.16]); by B10 her status reads **High Elf (C) – 200, Dawnstar Saintess, Principal Disciple of Duskleaf** ([10.80.72]) and later narration says "high elf" ([12.64.28], [16.57.49]).
 - Her exact level/grade in B14–16 not checked.

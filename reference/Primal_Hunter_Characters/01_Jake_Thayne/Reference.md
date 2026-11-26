@@ -20,7 +20,7 @@
 | Minaga | 543 | Nevermore's dungeon master (Unique Lifeform); friendly foil | `../07_Minaga` |
 | Artemis | 520 | Pantheon of Life hunter goddess; archery mentor and partner ([16.26]) | `../08_Artemis` |
 | Sandy | 407 | Cosmic Genesis Worm named by Jake; Chosen of the Boundless Hydra | `../11_Sandy` |
-| Meira | 388 | Pure elf; former slave freed in B9; Duskleaf's Chosen | `../09_Meira` |
+| Meira | 388 | High Elf; former slave freed in B9; Duskleaf's Chosen | `../09_Meira` |
 | Arnold | 382 | Haven's tinkerer; blessed by Oras | `../12_Arnold` |
 | Dina | 368 | Dryad druid; Nature's Attendant's granddaughter | `../10_Dina` |
 | Caleb | 311 | Younger brother; Judge of the Court of Shadows on Earth | `../13_Caleb` |
