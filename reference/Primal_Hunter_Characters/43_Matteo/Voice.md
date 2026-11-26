@@ -23,3 +23,6 @@ See `Character.md` roles and the co-appearance list in `Reference.md`; voice shi
 ## Exemplars (verbatim)
 1. [2.59.8] "It is all about controlling your breathing, and if it happens to annoy your opponent, it's just a bonus,"
 2. [8.44.43] "Doesn't change the fact you are working against the interest of your family,"
+
+## Further notes (deepened)
+**Contrast.** *"Doesn't change the fact you are working against the interest of your family,"* ([8.44.43]) — blunt rebuke. **Shift.** Graceful in defeat ([2.60.131]); clinical when teaching ([2.59.8]). **Dynamics.** Caleb: respect; Nadia: kind; Court: loyal.

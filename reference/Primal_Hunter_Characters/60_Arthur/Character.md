@@ -27,3 +27,8 @@ Alliance leadership.
 
 ## Uncertainty
 - 13 attributed lines.
+
+## Detail (deepened)
+- **Power base.** Leader of a large alliance whose numbers might match the Holy Church ([7.5.56]); sole top governor of the enlightened races by B12 ([12.22.8]).
+- **Learning curve.** Learns Blessing ranks and fears the Chosen's plans, hoping he will not care about Earth ([8.61.86–102]).
+- **Participant.** Offers an agenda at the Board meeting ([13.10.36]) and joins the World Congress-style gatherings ([13.18.50]).

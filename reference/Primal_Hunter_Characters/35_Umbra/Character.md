@@ -30,3 +30,10 @@ Shadow Realm manipulation, divination-resistant tactics, Records ownership.
 
 ## Uncertainty
 - Rank and full relationship with Jake not clearly stated; only 8 attributed lines.
+
+## Detail (deepened)
+- **Order of Umbra.** Her faction's class text praises the Rogue of Umbra as embracing "the power found in the shadows" ([1.54.46]).
+- **Servants.** Blesses Caleb ([3.22.60]) and Matteo ([2.59.83]); statues infused with her aura exist as guards in Haven ([4.34.19]).
+- **Colosseum duel.** Her image anticipates Jake's punch; he hides five arcane arrows in the fist ([11.38.40]).
+- **Umbral Influence.** In B15 she contacts Jake directly; he can't tell why ([15.77.19]); she says "Having a Chosen that's also a Heretic would be a rather novel experience" ([15.80.18]) and explains the return mechanism ([15.80.32]).
+- **Gift.** The Umbral Cloak includes tracking motives, which she "downright admitted" ([16.57.40–41]); Jake does not tell Artemis ([16.39.67]).

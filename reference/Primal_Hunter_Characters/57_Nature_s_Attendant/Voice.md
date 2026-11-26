@@ -23,3 +23,6 @@ See `Character.md` roles and the co-appearance list in `Reference.md`; voice shi
 ## Exemplars (verbatim)
 1. [11.59.61] "No, I believe you played it extremely well. No one understands you, so you cannot truly act ou
 2. [16.6.54] "We are merely positioning ourselves for a change that is inevitable. You have already seen some of the
+
+## Further notes (deepened)
+**Contrast.** *"No, I believe you played it extremely well."* ([11.59.61]) — reassurance with analysis. **Dynamics.** Dina: grandfather; Artemis: ally; Yggdrasil: confidant; Villy: cautious peer.

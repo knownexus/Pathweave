@@ -25,3 +25,6 @@ See `Character.md` roles and the co-appearance list in `Reference.md`; voice shi
 2. [3.59.52] "And I am more than certain they would welcome you with open arms to do so,"
 3. [4.19.57] "Both Jake and Haven as well as the Holy Church are interested in the Treasure Hunt event, and we naturally hope for your support in this endeavor,"
 4. [10.38.7] "Does it not hurt the competitive integrity of Nevermore that you so openly interfere and engage with the individuals doing the dungeon?"
+
+## Further notes (deepened)
+**Contrast.** *"Does it not hurt the competitive integrity of Nevermore that you so openly interfere…"* ([10.38.7]) — a diplomat speaking to a dungeon master. **Shift.** Warm and human with Jake ([2.56.78]); formal in Holy Church negotiations ([4.19.57]). **Dynamics.** Bertram: guardian-friend; Arthur: father; Jake: old friend. Extra exemplar: 5. [5.6.58] "Group 4 should move in the sixty-one-degree direction, and they will encounter a bunker,"

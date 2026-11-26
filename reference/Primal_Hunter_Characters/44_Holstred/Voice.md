@@ -22,3 +22,6 @@ See `Character.md` roles and the co-appearance list in `Reference.md`; voice shi
 
 ## Exemplars (verbatim)
 1. [12.69.24] "Just so I'm sure, the Chosen of the Malefic One is still someone who has experienced the integration thousands of times before and is using his knowledge of all his prior lives to excel?"
+
+## Further notes (deepened)
+**Contrast.** His one attributed question ([12.69.24]) is cautious fact-checking; in action narration he swears under pressure ([16.20.70]). **Dynamics.** Miranda: sworn leader; Draskil/Scarlett: protected assets.

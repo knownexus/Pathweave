@@ -27,3 +27,9 @@ Time magic.
 
 ## Uncertainty
 - 6 attributed lines.
+
+## Detail (deepened)
+- **Biography.** Born human to two F-rank parents on a planet without a D-grade; became a watchmaker in his family's trade ([6.21.6], [6.21.21]).
+- **Blessing.** Blessing benefits Miyamoto by upgrading skills and modifying his Transcendence ([8.78.2]); he is "the only one who rarely blesses anyone" ([15.28.9]).
+- **Council.** Present at Primordial gatherings ([9.62.15]); escorts the Sword Saint into the teleportation vessel after a conference ([16.61.70]); cannot reverse time to see the ambushers ([16.72.9]).
+- **Approval.** He and Stormild are satisfied with the Sylphie and Sword Saint ([16.44.5]).

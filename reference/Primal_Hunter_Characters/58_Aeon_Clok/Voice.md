@@ -24,3 +24,6 @@ See `Character.md` roles and the co-appearance list in `Reference.md`; voice shi
 1. [6.23.24] "Tell me, Vilas, what is the most impressive thing about him, in your eyes?"
 2. [16.61.9] "It's entirely possible their goal was not just to kidnap the Chosen, but to kill his escort and companions in the process,"
 3. [16.61.11] "Going by the historic actions of Vilas, it's even likely they expected him to take revenge on those he believed responsible,"
+
+## Further notes (deepened)
+**Contrast.** *"Tell me, Vilas, what is the most impressive thing about him, in your eyes?"* ([6.23.24]) — probing question to a friend. **Shift.** Analytical on the ambush ([16.61.9]).

@@ -31,3 +31,9 @@ Golden lightning; contract craft.
 
 ## Uncertainty
 - 12 attributed lines only.
+
+## Detail (deepened)
+- **Carmen's guide.** Motherly, comparing Carmen to her husband ([4.21.58]); speaks into her in a trance ([7.22.73]); sets the Valdemar condition ([10.32.39]).
+- **Arena fighter.** Jake faces an image of her in "Warrior of Valhal" and the Grand Champion gauntlet; she "fried him with that weird golden lightning a few times" ([11.26.45], [11.27.8]).
+- **Safety rule.** Insists even the strongest god uses an avatar in Nevermore ([11.54.39]).
+- **Politics.** Proposes using a Valhal-controlled Milky Way planet as neutral ground against Ell'Hakan ([14.12.27]); appears via long-distance projection to Miranda ([14.26.6]).

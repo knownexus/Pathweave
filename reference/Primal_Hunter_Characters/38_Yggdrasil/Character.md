@@ -29,3 +29,10 @@ Avatar projection; vast life energy; Pantheon governance.
 
 ## Uncertainty
 - 14 attributed lines only.
+
+## Detail (deepened)
+- **Invitation.** The System message "Yggdrasil has invited you to her realm" is Jake's first contact ([1.69.36]).
+- **Meetings.** Receives Artemis and Dina and tests the idea of aura difference ([12.65.42], [12.67.9]); her avatar fades leaving Artemis and Nature's Attendant ([12.67.16]).
+- **Hosting.** Thanks the delegation, including the Grand Elder and the Chosen of the Malefic Viper and All-God Legion ([15.34.51]); her dryad body withers once Nature's Attendant teleports out of the trunk ([15.35.14]).
+- **Knowledge.** Knows the history of Jake and the Fallen King including Soul Renewal ([16.5.38]).
+- **Politics.** Exchanges "knowing looks" with Nature's Attendant before Artemis' breakthrough ([16.25.54]).

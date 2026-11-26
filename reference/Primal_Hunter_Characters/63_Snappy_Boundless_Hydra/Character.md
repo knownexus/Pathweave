@@ -26,3 +26,8 @@ Nine-headed hydra form ([8.47.26]).
 
 ## Uncertainty
 - 2 attributed lines.
+
+## Detail (deepened)
+- **Naming Sandy.** Villy and Snappy both retract their auras; Villy toasts "All hail Sandy, Chosen of the Boundless Hydra, the Devourer of Dimensions" ([8.47.66]). Giving a True Blessing "literally ate your Records" ([8.48.3]).
+- **Combat feats.** Draskil beat a level-190 "Snappy" copy in a dungeon trial ([7.4.22]); in B14 he wraps the whole city in a wall of flesh as barrier ([14.24.51]) and cannot keep up with the Viper–Yip fight ([14.30.15]).
+- **Chosen who ignores him.** "It was good for Snappy to be forced out of his comfort zone by having a Chosen that outright ignored anything their Patron asked of them and only got in contact to demand more food" ([16.44.8]).

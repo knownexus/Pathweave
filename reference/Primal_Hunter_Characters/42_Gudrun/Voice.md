@@ -25,3 +25,6 @@ See `Character.md` roles and the co-appearance list in `Reference.md`; voice shi
 2. [14.12.22] "No, not for a good while. You would know that if you'd read the contract properly."
 3. [14.12.43] "Okay with it? Why do you think Valdemar is willing to help Yip of Yore in the first place?"
 4. [14.25.47] "Don't mind his words; none of us will take part in any fighting today unless we are forced into it,"
+
+## Further notes (deepened)
+**Contrast.** *"No, not for a good while. You would know that if you'd read the contract properly."* ([14.12.22]) — maternal reproach and legal precision. **Shift.** Kind with Carmen; cool when explaining Valhal's Yip alliance ([14.12.41]). **Dynamics.** Valdemar: wife; Carmen: protégé; Miranda: negotiator.

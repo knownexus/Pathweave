@@ -31,3 +31,9 @@ Construction and design leadership; evolves to C-grade by B11.
 
 ## Uncertainty
 - Class details not extracted.
+
+## Detail (deepened)
+- **Family.** Father of Mark (19) and Louise (22) ([2.62.3]); Mark and Louise lag behind in grade, forcing Hank to carry one while Christen carries the other ([8.32.33]).
+- **Evolution.** Gains Meditation at race level 25 ([2.63.31]); evolves to D-grade and returns to continue Jake's underground complex ([4.63.41]); later C-grade after being stuck at peak D ([11.54.54]).
+- **Builder.** Expands the Fort ([4.53.2]); installs gates and frames in Jake's tunnels ([6.22.5]); helps drain water into labs with Jake ([6.22.52]).
+- **Worried bystander.** Defends in the camp attack ([3.10.68]); looks "incredibly worried" in the snake crisis ([8.33.21]); in B15 promises lab wall reinforcement ([15.13.62]).

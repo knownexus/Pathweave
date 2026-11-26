@@ -30,3 +30,10 @@ Support caster; shoots small bolts ([6.35.39]); administrative skills.
 
 ## Uncertainty
 - Class/grade not extracted.
+
+## Detail (deepened)
+- **Arrival.** Joins Miranda after "unfortunate circumstances"; says Haven "truly is a safe place" ([3.31.30]).
+- **Trusted confidante.** Jake finds Miranda and Lillian "the only humans he felt like he could really talk to" despite power imbalance ([3.41.23]).
+- **Commerce.** Sells Jake's elixirs; Sultan buys many ([4.64.45]); Jake leaves Miranda, Lillian and Neil with Sultan for deals ([4.62.3]).
+- **Combat.** Weakest in the underground party but uses an Arnold-made laser pistol ([6.35.39]); in B13 joins a Sultan-organised party with Golden Road mercenaries ([13.9.43]).
+- **Administration.** Handles Haven's former leaders ([8.56.60]); attends board and budget meetings ([13.10.21], [16.22.56]).

@@ -33,3 +33,12 @@ Divination/fate design; class rule forbids fighting ([3.57.18]).
 
 ## Uncertainty
 - Exact faction rank not extracted.
+
+## Detail (deepened)
+- **Augur.** Becomes an Augur when his class evolves ([2.11.124]); class rules forbid him from fighting or killing sapients ([3.57.18]); his divinations fail on powerhouses like the Sword Saint ([3.60.17]) and he barely knows Neil is in Haven ([4.29.54]). Perfect Evolution at 99/99 ([3.59.62]).
+- **Guardian.** Bertram is his Augur's Guardian, revived by him ([14.50.47], [14.52.57]).
+- **Leader of survivors.** After Richard's death he rallies the group and promises life after death through the Holy Church ([6.39.102], [6.39.106]); has a booth earned by Bertram ([6.14.56]).
+- **Guilt.** Blames himself for the tutorial betrayal; "fooled by Caroline" and "used by Richard" ([7.43.7]); wonders about pushing Caroline or killing William ([7.43.9]).
+- **Died once.** His death is revealed in B7 and makes him look "better" to others ([7.7.16]).
+- **Family.** Father Arthur leads a large alliance ([7.5.56], [8.61.24]).
+- **Conflict with Jake.** Their old friendship strained; he apologises ([2.56.78]) and keeps faith with Jake in B4 ([4.29.54]).

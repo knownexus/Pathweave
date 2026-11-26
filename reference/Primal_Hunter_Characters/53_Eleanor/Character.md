@@ -26,3 +26,7 @@ Archery.
 
 ## Uncertainty
 - 8 attributed lines.
+
+## Detail (deepened)
+- **Scout.** "De facto scout of their party" who tracks incoming parties with location skills ([3.10.6]); damages the enemy camp alongside Hank and Levi ([3.10.68]).
+- **Later life.** Marries a Haven leatherworker ([13.9.47]) after the party "more or less retired".

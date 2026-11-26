@@ -27,3 +27,8 @@ Not extracted.
 
 ## Uncertainty
 - 7 attributed lines.
+
+## Detail (deepened)
+- **Lie-detector skill.** Neil asks Silas to swear he won't hurt them in order to use his lie-detector skill ([3.14.25]).
+- **Curse healer.** He eventually removes Christen's cursed wound after days of work and rests for the first time ([3.10.4]; earlier he could not dispel it — [3.36.54]).
+- **Departure.** Shaking when he leaves Jake's presence ([4.59.62]); retired but still working in Haven ([13.9.48]).

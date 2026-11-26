@@ -24,3 +24,8 @@ Defensive class.
 
 ## Uncertainty
 - 7 attributed lines.
+
+## Detail (deepened)
+- **Patient.** Suffers a cursed wound that Silas treats ([3.10.4]).
+- **Rescued.** Hank's group carries on while Christen carries one of his children during the snake crisis ([8.32.33]).
+- **Retired.** Settles in Haven living with Silas ([13.9.48]).

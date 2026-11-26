@@ -22,3 +22,6 @@ See `Character.md` roles and the co-appearance list in `Reference.md`; voice shi
 
 ## Exemplars (verbatim)
 1. [7.69.73] "Will he even care?"
+
+## Further notes (deepened)
+**Contrast.** *"Will he even care?"* ([7.69.73]) — a worried, short query. Jake notes she barely spoke after the reveal ([8.10.52]). **Dynamics.** Reika: close friend; Irin: peer; Draskil: notable attention.

@@ -27,3 +27,8 @@ C-grade-level enforcement skills; Identify ([16.20.89]).
 
 ## Uncertainty
 - 7 attributed lines only.
+
+## Detail (deepened)
+- **Origin.** A dwarf-linked newcomer in early C-grade who was made to sign a slave contract ([10.39.20]); welcomed by Miranda ([10.39.36]).
+- **Knight's Oath.** Swears a Knight's Oath to Miranda and takes pride in upholding Haven's law ([12.69.9]); excused from a meeting with two others ([13.11.19]).
+- **B16 day.** In "A Day in Holstred's Life Full of Surprises" he is bait with Draskil; a peak C-grade dies to a single Dragon's Breath and Draskil/Scarlett handle the B-grade ([16.20.70–108]).

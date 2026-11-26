@@ -25,3 +25,8 @@ City leadership.
 
 ## Uncertainty
 - 4 attributed lines.
+
+## Detail (deepened)
+- **Aftermath of the Salvento reckoning.** Renato clears away the Peter problem, and Jake washes Carmen's and his own hands of him ([7.40.51]); he leads men out when Carmen decides ([7.39.53]); he does clean-up ([7.39.96]).
+- **Rivalry.** Envious that Sultan became Haven's official merchant ([9.48.64]).
+- **Meetings.** Joins Board meetings on entertainment and economy ([13.10.36]).

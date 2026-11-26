@@ -24,3 +24,6 @@ See `Character.md` roles and the co-appearance list in `Reference.md`; voice shi
 1. [3.8.34] "Wouldn't it be easier just to ask those four? With their levels, they aren't a threat,"
 2. [3.9.9] "I still don't like trusting some unknown person we don't even know is human,"
 3. [3.16.49] "Hey, mystery man, what is your class anyway? Jack of all trades?"
+
+## Further notes (deepened)
+**Contrast.** Distrust of an unknown person ([3.9.9]) versus teasing curiosity ("Hey, mystery man…" [3.16.49]).

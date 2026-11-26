@@ -32,3 +32,11 @@ Administrative authority; teleportation support; A-grade staff.
 
 ## Uncertainty
 - Race/grade not extracted.
+
+## Detail (deepened)
+- **Rank and role.** Hall Master — "the highest rank a mortal could get within the Order… besides being the Chosen" ([15.20.33]); outwardly respected for the title, not the person ([15.20.33]).
+- **Early satisfaction.** Her first intermission shows her delighted that the arrogant Tortaros will be taught a lesson ([2.6.87]).
+- **Order mechanics.** Explains ranks: anyone with a Malefic One Blessing becomes an inner member automatically ([7.67.36]).
+- **Enforcer.** Greets "the Chosen" and removes Nella and Utmal's traces after the Meira incident ([8.12.86], [8.13.54]).
+- **Logistics.** Teleports Jake and company home ([9.73.63]); sends a peak A-grade administrator to plan Meira's clan trip ([11.23.10]); attends the Leaderboards ([12.45.29]).
+- **Faith under war.** Frustrated at failing to take down a lower-level Chosen but never doubts the Malefic One ([14.9.8], [14.9.31]); counsels Jake to avoid squabbles with other Chosen ([12.48.8]).

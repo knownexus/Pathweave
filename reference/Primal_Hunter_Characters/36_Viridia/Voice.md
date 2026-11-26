@@ -26,3 +26,6 @@ See `Character.md` roles and the co-appearance list in `Reference.md`; voice shi
 3. [8.13.9] "To summarize, she offended the Chosen and potentially the Malefic One?"
 4. [9.68.43] "It appears none are keen on trying to match the Primordial Church? I cannot say I fault them,"
 5. [12.44.37] "Will we proceed according to the Order's regular procedures?"
+
+## Further notes (deepened)
+**Contrast.** *"As you command, I will handle it, so have no further worries,"* ([8.10.32]) — absolute deference, not negotiation. **Shift.** Briefing mode with long structured explanations ([7.67.44]); anxious formality around Primordials ([15.20.77]). **Dynamics.** Jake: reverent; Meira: kindly supervisor; subordinates: crisp orders ([15.20.63]).

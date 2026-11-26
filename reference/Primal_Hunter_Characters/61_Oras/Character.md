@@ -27,3 +27,8 @@ Void magic; shifting appearance.
 
 ## Uncertainty
 - No direct dialogue.
+
+## Detail (deepened)
+- **Titles.** Called "Oras the All-Seeing"; the Void Gods view Arnold's patron as their leader ([10.62.16]).
+- **Jake's summary.** "Arnold was just a damn nerd, and Oras was a nerd-loving knowledge seeker" ([7.20.26]).
+- **Referenced in B16.** Summoning him is assumed to strain a person ([16.72.24]).

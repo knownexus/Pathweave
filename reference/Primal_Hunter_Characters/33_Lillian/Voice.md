@@ -25,3 +25,6 @@ See `Character.md` roles and the co-appearance list in `Reference.md`; voice shi
 2. [5.71.34] "I believe he is busy with that young man who visited the temple with Lord Thayne a while back,"
 3. [7.10.30] "What Miranda is trying to say is that your stunt had a negative effect on every single individual and faction on the planet, and that if it was discovered you or Haven were in any way involved with
 4. [15.11.28] "He calls it a containment cube, and from his explanation, it was originally done in case he needed to trap living entities for testingpurposes,"
+
+## Further notes (deepened)
+**Contrast.** *"What Miranda is trying to say is that your stunt had a negative effect on every single individual and faction on the planet…"* ([7.10.30]) — turns Miranda's caution into plain language for Jake. **Shift.** Practical and short when logistical ([5.71.30]); explanatory when relaying others' tech ([15.11.28]). **Dynamics.** Miranda: deputy and echo; Jake: respectful; Arnold: liaison.

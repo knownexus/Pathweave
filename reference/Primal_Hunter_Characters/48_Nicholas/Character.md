@@ -25,3 +25,7 @@ Archery; tracking.
 
 ## Uncertainty
 - Almost no dialogue.
+
+## Detail (deepened)
+- **The hunt.** Nicholas sees a comrade killed by Jake's arrow ([1.13.18]); he then sacrifices another comrade as a shield and stabs a corpse in Jake's trap ([1.14.1], [1.14.42]); he heals the wounded archer first ([1.14.1]).
+- **Legacy.** Jake later "remembered burying the guy Nicholas" while reflecting on his early naive views on honor ([7.9.30]).

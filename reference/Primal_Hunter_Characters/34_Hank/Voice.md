@@ -26,3 +26,6 @@ See `Character.md` roles and the co-appearance list in `Reference.md`; voice shi
 3. [6.21.65] "Great. Now, are you up for a tour of how it currently looks down there, and future plans?"
 4. [6.22.20] "The tiles, walls, and ceiling are all covered in three layers of materials,"
 5. [6.22.60] "Just doing our jobs, and it was Louise who did all the designing,"
+
+## Further notes (deepened)
+**Contrast.** Says *"Just doing our jobs, and it was Louise who did all the designing,"* ([6.22.60]) — credit passed to his daughter. **Shift.** Curious, question-heavy when learning magic ([2.66.78]); crisp when technical ([6.22.20]). **Dynamics.** Jake: client/contractor; Miranda: old family friend; Louise/Mark: protective. Extra exemplars: 6. [6.22.35] "No, it was actually meant to be a water storage, as I know alchemists tend to need a lot of water,"

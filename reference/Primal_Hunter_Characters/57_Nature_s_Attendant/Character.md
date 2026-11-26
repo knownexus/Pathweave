@@ -25,3 +25,9 @@ Plant communication ([10.10.48]).
 
 ## Uncertainty
 - Few attributed lines.
+
+## Detail (deepened)
+- **Nevermore meeting.** Villy, Nature's Attendant and Minaga were people Jake had met; Artemis and Valdemar only through visions and the Colosseum ([11.57.41]).
+- **Safeguard.** Sets up a barrier so no one can leak Jake's words and uses telepathy to calm him ([11.59.44]); reassures Jake that "no one understands you, so you cannot truly act out of character" ([11.59.61]).
+- **Politics.** Asks Villy about his dealings with Eversmile ([16.61.3]); explains the Pantheon's positioning for change ([16.6.54]); relieved but on guard in an ambush aftermath ([16.51.70]).
+- **Jake's Chosen.** Questions why Jake took a particular Chosen when talented candidates existed ([15.63.71]).

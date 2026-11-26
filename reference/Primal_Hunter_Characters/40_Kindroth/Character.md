@@ -28,3 +28,9 @@ Leadership, escape tokens ([15.8.39]).
 
 ## Uncertainty
 - Only 17 attributed lines.
+
+## Detail (deepened)
+- **Double position.** Appears as an elven World Leader serving the Chosen's alliance but also an "agent of the Church" ([13.49.14], [15.5.48]); he "and his god" discuss decisions through a ritual circle ([14.14.47]).
+- **Logistics.** Arranges teleportation circles and local help on planets Jake will reach ([13.52.32]); watches Jake's departure with a small smile ([13.53.45]).
+- **Politics.** Notes that grateful planets ally with whoever saves them, even Yip's Chosen ([14.2.22]).
+- **B15 turning point.** Joins Miranda's escort in "One Final Gambit" ([15.2.57]); Miranda's team interrupts his escape token ([15.8.39]); he is left "nowhere to turn" ([15.5.48]); Miranda later reports he remains in loose contact with the Church ([16.46.62]).

@@ -29,3 +29,10 @@ Divine/primordial bird powers; Void Sphere sensing ([14.31.24]).
 
 ## Uncertainty
 - Only 16 attributed lines; Primordial rank per [9.62.15].
+
+## Detail (deepened)
+- **Blessing and Bloodline.** Having blessed Sylphie, Stormild inevitably learns of Jake's Bloodline ([4.71.86]); the original Union Oath is "of Stormild" ([4.72.27]).
+- **Union Oath 2.0.** She asks Sylphie the same terms and agrees; the System prompt shows "whatever Stormild had just done was pure theatrics" ([13.12.63]); she acts as facilitator, not guarantor, so no punishment clause exists ([13.12.65]).
+- **Weakened bond.** The older Oath weakens through Nevermore ([11.2.58]).
+- **Selector.** She and Aeon Clok are pleased with Sylphie and the Sword Saint; both may be Chosen candidates ([16.44.5]).
+- **Protective.** Notes the ambushers' true target may have been Sylphie ([16.60.76]).

@@ -30,3 +30,9 @@ Mystsong (mist-aligned) hawk magic; Mystie has strong mana control that Jake stu
 
 ## Uncertainty
 - Neither speaks words; no attributed dialogue exists. Voice document records conventions only.
+
+## Detail (deepened)
+- **Evolution help.** Jake had "killed all other powerful contenders for the tree, making Mystie able to easily handle any other bird or elemental that decided to get in the way of Hawkie's evolution" ([3.49.20]).
+- **Bond.** In a fight with a hunter-vs-beast scenario Hawkie weighs charging with Jake ([3.62.61]); their view of Jake's alchemy: he can brew liquids "that had saved his life" ([4.69.57]); all three birds sense his anger and resentment from afar ([4.69.50]).
+- **Limits.** Jake judges Mystie not strong enough to take part in a Bee Queen plan ([6.31.19]).
+- **Family.** They back their daughter with information about how birds hunted worms and snakes before the system ([8.73.45]).

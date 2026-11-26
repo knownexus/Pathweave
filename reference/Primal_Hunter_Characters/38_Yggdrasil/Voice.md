@@ -25,3 +25,6 @@ See `Character.md` roles and the co-appearance list in `Reference.md`; voice shi
 2. [12.67.9] "Are you saying my aura is insignificant compared to the Viper's Chosen?"
 3. [15.34.27] "From what I understand of Vilas' Chosen, it would be unwise of us to treat him as we regularly would one holding such a title,"
 4. [15.35.9] "We didn't know about your coming, so we didn't arrange for anyone to do so,"
+
+## Further notes (deepened)
+**Contrast.** *"Are you saying my aura is insignificant compared to the Viper's Chosen?"* ([12.67.9]) — a regal challenge phrased as a question. **Shift.** Warm and gracious toward guests ([15.34.51]); probing with Artemis ([12.65.42]). **Dynamics.** Artemis/Dina: matron; Nature's Attendant: close confidant; Jake: respectful wariness.

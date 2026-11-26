@@ -25,3 +25,8 @@ None noted.
 
 ## Uncertainty
 - 3 attributed lines.
+
+## Detail (deepened)
+- **Crafts.** Novice Tailor who becomes an Experienced Seamstress — the first of the group to get her profession evolution, doubling stat gain from 4 to 10 per level ([1.33.76]).
+- **Injury.** Loses a leg in the tutorial and gets a makeshift wooden leg ([1.11.4]); Jake carries lasting guilt because it "broke the balance" ([2.22.32]).
+- **Camp role.** A noteworthy crafter among the camp members ([1.28.38] contrasts her with a steelworks foreman).

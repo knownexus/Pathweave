@@ -24,3 +24,6 @@ See `Character.md` roles and the co-appearance list in `Reference.md`; voice shi
 1. [13.50.38] "It'll be fine, and let's not act like any efforts of mine could keep your level of power hidden,"
 2. [15.8.39] "A minute ago, I barely managed to interrupt your activation of an escape token, and from the looks of it, that token definitely wasn't of the mass-escape variety,"
 3. [15.8.56] "Yeah, it hasn't really felt that way during this entire thing,"
+
+## Further notes (deepened)
+**Contrast.** *"It'll be fine, and let's not act like any efforts of mine could keep your level of power hidden,"* ([13.50.38]) — frank, not flattering. **Shift.** Casual and deflecting when cornered ([15.8.56]). **Dynamics.** Miranda: wary collaborator; Jake: polite distance; the Church: loose loyalty.

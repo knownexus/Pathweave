@@ -23,3 +23,6 @@ See `Character.md` roles and the co-appearance list in `Reference.md`; voice shi
 ## Exemplars (verbatim)
 1. [3.29.50] "Do we even have the capacity for them to come here if they all choose to?"
 2. [4.48.61] "I doubt Neil can even handle those two birds of his alone, much less Lord Thayne himself. He isn't normal. Just be happy he is on our side, and don't piss him off.
+
+## Further notes (deepened)
+**Contrast.** Her remark about Neil's inability to handle Jake and "those two birds" ([4.48.61]) shows realistic caution. **Dynamics.** Neil: loyal to leader; Hank: co-defender.

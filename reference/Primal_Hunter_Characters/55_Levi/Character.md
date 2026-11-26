@@ -25,3 +25,8 @@ Magic swordsmanship (fire/wind).
 
 ## Uncertainty
 - 9 attributed lines.
+
+## Detail (deepened)
+- **Hybrid class.** Starts as a medium warrior, picks up magic and evolves into a hybrid class at 25 ([3.8.25]).
+- **Fighter.** Killed nearly a dozen people in the camp fight before his enhancements wore off ([3.10.68]); strikes a vampire with a fire-and-wind crosscut in the Treasure Hunt ([5.48.6]).
+- **Retired.** Lives in Haven with Silas and Christen ([13.9.48]).

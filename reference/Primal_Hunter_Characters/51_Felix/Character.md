@@ -30,3 +30,8 @@ Sculpting, glasswork.
 
 ## Uncertainty
 - 4 attributed lines.
+
+## Detail (deepened)
+- **Craft and trauma.** Evolves his profession at level 100 and "turned his trauma into pure focus" ([4.34.6]); first seen checking quest boards for glassware commissions ([3.63.38]).
+- **Possession.** An Eternal Servant god possesses him; Jake's healing potion saves him ([4.52.5]); he cradles the potion as a relic ([4.52.68]).
+- **Devotion.** Spends long periods in his workshop making the perfect sculpture ([7.68.3]); nods enthusiastically at the Order trip ([9.59.19]); kowtows at the statue unveiling shouting "Praise the Malefic One!" ([9.68.14]).

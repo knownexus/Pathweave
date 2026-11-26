@@ -28,3 +28,9 @@ Not extracted.
 
 ## Uncertainty
 - 9 attributed lines.
+
+## Detail (deepened)
+- **Origin.** Her father is a winged lion-like beast who can take human form; her mother is an elf ([7.69.81]).
+- **Reaction to the Viper.** She and Reika have not seen the Viper in human form and cannot feel him ([8.8.38]); she says nothing after Jake is outed as the Chosen, then asks "Really?" ([8.10.52]).
+- **Social stance.** Grew up with the system and finds ignoring a Chosen's status unthinkable ([8.10.2]).
+- **Draskil.** She keeps staring at Draskil ([7.70.58]).

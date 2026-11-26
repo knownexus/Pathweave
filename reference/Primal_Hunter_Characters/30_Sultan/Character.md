@@ -32,3 +32,11 @@ Trade, appraisal, procurement; protected by contracts and mercenaries.
 
 ## Uncertainty
 - Exact class and level not extracted.
+
+## Detail (deepened)
+- **How he operates.** He buys condemned prisoners from a warden "after Sultan paid a hefty sum" ([4.59.12]) and tells Jake a grim background story of a curse-ritual that "tortured and killed five hundred and eighty-two people, including one hundred and seventy-two children" ([4.59.60]).
+- **Risk-taker.** "If Sultan died because of his greed, then so be it" ([4.60.35]); he will "take the losses and make concessions today for profits in the future" ([4.60.36]).
+- **Reads Jake correctly after one miscalculation.** [4.58.17]; later he is content that "Lord Thayne was at the top of the tower" and plays within the Chosen's rules ([5.33.60]).
+- **Auction theory.** He suspects items offered are tailored to participants in the final fights ([6.18.22]) and plans intermission sales ([6.8.65]); on charity: "I am not running a charity" ([6.8.82]).
+- **Loyalty tested.** The United City Alliance tried to turn him; he stayed in Haven ([9.6.5]) and became its officially recognised merchant, to Renato's envy ([9.48.64]). Later he levels with Golden Road mercenaries ([12.30.54]).
+- **Money lens.** Pitches Earth-future value ([6.15.9]); tells Jake a client is "third richest in Haven" ([6.11.16]).

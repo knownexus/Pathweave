@@ -23,3 +23,6 @@ See `Character.md` roles and the co-appearance list in `Reference.md`; voice shi
 ## Exemplars (verbatim)
 1. [6.12.66] "I assume you have some skill offering mental resistance, and while that certainly helps, the influence can slowly creep up on you,"
 2. [7.7.29] "The Risen do agree that a time to prove oneself is necessary,"
+
+## Further notes (deepened)
+**Contrast.** *"The Risen do agree that a time to prove oneself is necessary,"* ([7.7.29]) — measured political speech after a flirtatious start. **Dynamics.** Casper: aide/manager; Miranda: peer; Jake: wary respect.

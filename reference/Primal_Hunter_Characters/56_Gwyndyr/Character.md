@@ -24,3 +24,8 @@ Archery and fire concepts.
 
 ## Uncertainty
 - No attributed dialogue.
+
+## Detail (deepened)
+- **Legacy offer.** Offers a blessing and legacy built on archery and fire ([2.45.6]).
+- **Investment.** Wants to invest more in Maria because of her closeness to Jake ([12.48.35]); Maria says a Gwyndyr visit would welcome Jake's extra kids ([13.24.33]).
+- **Blessing upgrade.** Maria's blessing is upgraded to Divine after the Nevermore-era events ([9.58.84]).

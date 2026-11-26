@@ -23,3 +23,6 @@ See `Character.md` roles and the co-appearance list in `Reference.md`; voice shi
 ## Exemplars (verbatim)
 1. [6.39.121] "No way I am going to hurry him. He still has a life to live and people to take care of... which brings me to the next point,"
 2. [6.39.125] "I sure hope so; if not, I sure hope he will get them baptized. For his own sake!"
+
+## Further notes (deepened)
+Her small sample (office chatter in [1.1.11–14] and the later lines) shows enthusiasm and long run-on speech; with Jake she is familiar and warm.

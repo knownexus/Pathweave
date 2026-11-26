@@ -28,3 +28,8 @@ Not extracted.
 
 ## Uncertainty
 - 7 attributed lines only.
+
+## Detail (deepened)
+- **Dies in B1.** William kills her: "the metal spread from her heart until all that remained was a mannequin of iron" ([1.61.1]).
+- **Group dynamics.** Her presence made the tutorial group fight a poisonous beast they'd otherwise avoid ([1.23.52]); she comforted Jake before the betrayal ([1.34.50]).
+- **Betrayal and aftermath.** Jake never forgets "Caroline and her betrayal" ([3.7.74]); Jacob sees it as a decisive fork ([7.43.9]).

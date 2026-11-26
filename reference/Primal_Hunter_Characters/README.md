@@ -81,7 +81,7 @@
 Selection rule: characters with several hundred paragraph mentions, or recurring across many books with their own arc. The ranking was computed from the corpus (see "Method"); the list is a judgement call, not a count threshold.
 
 ## Coverage note
-Entries 29–63 are **lighter** than 01–28: same extraction, fewer targeted chapter reads, and many tiny voice samples (some have no dialogue at all — Nicholas, Gwyndyr, Oras, Hawkie/Mystie). Minor one-scene figures (e.g. Donald, Keerla, Jasper, Azal, Lyra beyond Casper's entries) remain undocumented.
+Entries 29–63 are **deepened with a `Detail (deepened)` section** (extra tagged scenes and relationships) but remain thinner than 01–28, and many have tiny voice samples (some have no dialogue at all — Nicholas, Gwyndyr, Oras, Hawkie/Mystie). Minor one-scene figures (e.g. Donald, Keerla, Jasper, Azal, Lyra beyond Casper's entries) remain undocumented.
 
 ## Method
 1. Parsed all 16 book files into paragraph rows keyed by `[B.C.P]`.

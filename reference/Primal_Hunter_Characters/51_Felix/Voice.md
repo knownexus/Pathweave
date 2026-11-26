@@ -22,3 +22,6 @@ See `Character.md` roles and the co-appearance list in `Reference.md`; voice shi
 
 ## Exemplars (verbatim)
 1. [4.52.46] "I know! A meager sacrifice to learn I am in the presence of a Primordial's Chosen! Please, let me know of any way I can be useful! I shall do my utmost in creating a sculpture to"
+
+## Further notes (deepened)
+**Contrast.** *"I know! A meager sacrifice to learn I am in the presence of a Primordial's Chosen!"* ([4.52.46]) — exclamatory zeal. **Dynamics.** Jake: worshipful; other priests: admired figure ([9.68.35]).

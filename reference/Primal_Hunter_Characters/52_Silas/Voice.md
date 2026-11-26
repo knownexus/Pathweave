@@ -23,3 +23,6 @@ See `Character.md` roles and the co-appearance list in `Reference.md`; voice shi
 ## Exemplars (verbatim)
 1. [3.36.54] "I... I can't dispel it... and even if I could, I am unsure how to do it without harming or even killing her..."
 2. [3.36.56] "I can't... but I remember Donald's curses all stopped working the moment he died... so if the caster dies..."
+
+## Further notes (deepened)
+**Contrast.** *"I can't... but I remember Donald's curses all stopped working the moment he died..."* ([3.36.56]) — honest about limits while offering a morbid solution. **Dynamics.** Neil: leader; Christen: patient.

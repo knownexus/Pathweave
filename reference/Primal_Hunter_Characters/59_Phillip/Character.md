@@ -26,3 +26,8 @@ Leadership.
 
 ## Uncertainty
 - 18 attributed lines.
+
+## Detail (deepened)
+- **Military mode.** Yelling orders and fighting in "The Battle of Fort's Deep" with a rifle like the other soldiers ([3.33.73]); thinks the attacks are too easy ([3.34.69]).
+- **Responsibility, not ambition.** A career soldier who rose "out of responsibility" and lost purpose when Miranda and Jake took the Fort ([4.76.9]).
+- **Role.** Miranda considers him smart enough to accompany her on trips ([4.7.50]); sips tea silently at Sultan's meeting ([4.57.21]).

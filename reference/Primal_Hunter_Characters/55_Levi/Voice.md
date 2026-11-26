@@ -23,3 +23,6 @@ See `Character.md` roles and the co-appearance list in `Reference.md`; voice shi
 ## Exemplars (verbatim)
 1. [3.9.19] "Speaking of assistance, why don't you take a swig of one of these little wonder-bottles?"
 2. [3.30.13] "I am sure there are ways to fly or at least levitate without wings,"
+
+## Further notes (deepened)
+**Contrast.** *"Speaking of assistance, why don't you take a swig of one of these little wonder-bottles?"* ([3.9.19]) — offering help with a joke tone.

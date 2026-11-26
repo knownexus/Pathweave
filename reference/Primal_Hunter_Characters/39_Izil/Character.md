@@ -29,3 +29,9 @@ Administrative skills; elf magic (not detailed).
 
 ## Uncertainty
 - Race specifics and rank not extracted.
+
+## Detail (deepened)
+- **Meira's friend and cover.** Left unconscious after the Nella incident ([8.13.16]); fed a false story and "stopped questioning" it ([8.14.44]).
+- **Question of masters.** Asks who taught Jake: "please tell me you were not personally taught by the Malefic One?" ([9.57.41]).
+- **Escort.** Goes with Meira to her Order test and returns with her ([9.58.6]).
+- **Circle.** Part of the Reika–Meira–Scarlett–Irin–Bastilla–Izil meetings ([10.72.2]); insists with Irin and Viridia that Meira stage a grand clan return ([11.23.1]).

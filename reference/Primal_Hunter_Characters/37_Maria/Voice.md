@@ -26,3 +26,6 @@ See `Character.md` roles and the co-appearance list in `Reference.md`; voice shi
 3. [13.24.33] "Hey, if you want any more kids, I'm sure Gwyndyr would more than happily have you visit,"
 4. [13.30.48] "I... need to retreat... Its teeth are fucking poisoned and cursed... Good luck,"
 5. [14.71.60] "I got an emergency order to return to Haven immediately, straight from my Patron,"
+
+## Further notes (deepened)
+**Contrast.** *"I would complain, but this entire ordeal got my Blessing upgraded to Divine, so I won't,"* ([9.58.84]) — grumbling turned practical. **Shift.** Professional and curt on business ([5.60.62]); loose and profane under fire ([13.30.48]). **Dynamics.** Jake: friendly mercenary ally; Caleb: peer; Gwyndyr: patron. Extra exemplar: 6. [14.71.72] "You know what? I'm not even gonna ask, and I'm gonna act as if I didn't hear anything, because that's definitely not something I wanna get involved in."

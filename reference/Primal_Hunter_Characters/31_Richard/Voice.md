@@ -26,3 +26,6 @@ See `Character.md` roles and the co-appearance list in `Reference.md`; voice shi
 3. [1.49.42] "I would advise that we create powerful squads to scour the forest,"
 4. [1.51.54] "Or it could be a trap to get you and your friends alone for easy pickings,"
 5. [1.60.33] "But we have you here, so be sure to show us what you are made of, my friend."
+
+## Further notes (deepened)
+**Contrast.** *"Or it could be a trap to get you and your friends alone for easy pickings,"* ([1.51.54]) — cold suspicion voiced like advice. **Shift.** Friendly host when meeting strangers ([1.11.38]); managerial and authoritative with squad leaders ([1.49.42]). **Dynamics.** Jacob: handler; Caroline: ally; William: dangerous subordinate; Nicholas: dispatching officer ([1.13.1]).

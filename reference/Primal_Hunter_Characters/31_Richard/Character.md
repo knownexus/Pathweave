@@ -29,3 +29,10 @@ Shield-focused heavy warrior; command of squads.
 
 ## Uncertainty
 - Exact death circumstances partly told via other POVs.
+
+## Detail (deepened)
+- **Planner.** Richard "happily let the other side waste their mana" while his heavy warriors held skill-based shields learned at level 20 ([1.60.51]); he judges others' motives to win their favour ([1.60.38]).
+- **Cautious voice in council.** He suggests squads to scour the forest ([1.49.42]) and warns a rescue might be bait ([1.51.54]).
+- **Fear of third parties.** Treats a rival group as a possible tutorial-winner ([1.49.9]).
+- **Aftermath.** His death marks the moment Jacob steps up as leader ([6.39.102]); Jacob later reproaches himself for being "used by Richard, fooled by Caroline" ([7.43.7]) and asks what if he had pushed Caroline against Richard ([7.43.9]). William's nightmares stem from "killing Richard" ([8.54.10]).
+- **His fight with William** is remembered as a near-corruption moment ([2.13.30]).

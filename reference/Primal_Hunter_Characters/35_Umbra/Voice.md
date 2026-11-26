@@ -26,3 +26,6 @@ See `Character.md` roles and the co-appearance list in `Reference.md`; voice shi
 3. [11.38.35] "I see that there is no victory if I continue like this... so let us not delay needlessly,"
 4. [15.77.18] "But the Records do belong to me, and the action of creating your skill does qualify as a heretical one,"
 5. [15.77.21] "I detected you and followed my curiosity. Not many chances to speak with the Harbinger of Primeval Origins, now are there?"
+
+## Further notes (deepened)
+**Contrast.** *"Usually, I would scoff at such a statement, but based on my observations, that is entirely possible."* ([11.38.10]) — concession delivered as condescension. **Shift.** Playful-probing in combat ([11.38.14]); declarative and certain when talking about her Records ([15.77.18]). **Dynamics.** Jake: curious and mildly acquisitive; Villy: rival-colleague ([11.37.8]). Extra exemplar: 6. [15.80.32] "You will automatically be returned once the being that brought you here perishes or runs out of energy,"

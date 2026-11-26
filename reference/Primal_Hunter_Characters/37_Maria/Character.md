@@ -30,3 +30,11 @@ Fire movement ("turned into a ball of fire" [13.30.47]); archery quiver from Jak
 
 ## Uncertainty
 - Only 15 attributed lines.
+
+## Detail (deepened)
+- **Craft.** The maker of Jake's earlier bow; curious how he "fucked it up" ([5.59.2], [14.69.45]); a **bowyer** by profession in addition to archer ([14.71.63]).
+- **Employers.** Starts as a mercenary for the Holy Church ([7.43.24], [9.54.46]), later Crimson Flame ([12.48.34], [14.71.63]).
+- **Loot.** Receives a fire-arrow quiver ([6.18.74]) and the Prima Guardian ring via the Sword Saint ([13.38.33]).
+- **Mobility.** Turns into "a ball of fire" to dodge the chimera ([13.30.47]); levels on another continent between events ([9.58.81]).
+- **With Caleb.** The two faced a Demon Lord with only one artifact ([10.36.58]).
+- **Bow quest.** Willing to share bowyer knowledge though in a poor mood ([14.71.63]); leaves after Jake begins transmuting ([14.72.62]).
