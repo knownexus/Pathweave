@@ -7,23 +7,25 @@
 - Patron: Vilastromoz / the Malefic Viper. Chosen of the Malefic Viper publicly named in B9 ([9.62–68]). First Heretic-Chosen ([3.65.50]).
 - Companion: Sylphie (Union Oath [4.72]; revised [13.12]).
 
-## Relationship table (co-mentions in the same paragraph; higher = more on-page time together)
-| Person | Co-mentions | Relationship |
-|---|---|---|
-| Sylphie | 1,012 | Companion by Union Oath; ward-and-partner |
-| Villy | 982 | Patron; irreverent mutual respect |
-| Miranda | 941 | Haven's leader; his administrator/ally |
-| Ell'Hakan | 740 | Rival, killed by Jake in B14 |
-| Carmen | 580 | Friend/ally (Haven); fellow Earth power |
-| Minaga | 543 | Nevermore labyrinth figure/ally; recurring |
-| Artemis | 520 | Goddess; relationship explicit in B16 [16.26] |
-| Sandy | 407 | Sandworm companion/pet (named [8.26.70]) |
-| Meira | 388 | High Elf; recurring |
-| Arnold | 382 | Earth craftsman/inventor |
-| Dina | 368 | Nature-attuned ally; grows over B9–B16 |
-| Caleb | 311 | Family (B2+) |
-| Valdemar | 266 | Warrior-of-Valhal figure (B11 spike) |
-| Draskil | 234 | Dragonkin (B6+) |
+## Relationship table (paragraph co-mentions; higher = more on-page time together)
+| Person | Co-mentions | Relationship (verified in this corpus) | Folder |
+|---|---|---|---|
+| Sylphie | 1,012 | Wind-hawk companion bound by Union Oath | `../03_Sylphie` |
+| Villy | 982 | Patron (the Malefic Viper); irreverent mutual respect | `../02_Villy_Vilastromoz` |
+| Miranda | 941 | Haven's council head; de facto deputy for Earth | `../04_Miranda` |
+| Sword Saint | 820 | Noboru Miyamoto; rival-turned-ally and party-mate | `../25_Sword_Saint_Miyamoto` |
+| Fallen King | 802 | Forest King Jake killed in B2; revived ally, died and returned | `../26_Fallen_King` |
+| Ell'Hakan | 740 | Chosen of Yip of Yore; rival; killed by Jake in B14 | `../06_Ell_Hakan` |
+| Carmen | 580 | Valhal Runemaiden; friend and sparring peer | `../05_Carmen` |
+| Minaga | 543 | Nevermore's dungeon master (Unique Lifeform); friendly foil | `../07_Minaga` |
+| Artemis | 520 | Pantheon of Life hunter goddess; archery mentor and partner ([16.26]) | `../08_Artemis` |
+| Sandy | 407 | Cosmic Genesis Worm named by Jake; Chosen of the Boundless Hydra | `../11_Sandy` |
+| Meira | 388 | Pure elf; former slave freed in B9; Duskleaf's Chosen | `../09_Meira` |
+| Arnold | 382 | Haven's tinkerer; blessed by Oras | `../12_Arnold` |
+| Dina | 368 | Dryad druid; Nature's Attendant's granddaughter | `../10_Dina` |
+| Caleb | 311 | Younger brother; Judge of the Court of Shadows on Earth | `../13_Caleb` |
+| Valdemar | 266 | Valhal Primordial; Colosseum opponent | `../16_Valdemar` |
+| Draskil | 234 | Malefic Dragonkin with a Divine Blessing; Academy friend | `../21_Draskil` |
 
 ## Key-scene index
 - [1.1.1–40] Intro, office life, Jacob/Bertram/Caroline.
@@ -51,4 +53,4 @@
 
 ## Uncertainty
 - Counts and co-mention numbers come from regex over paragraph text; they are indicative, not exact.
-- "Minaga," "Carmen," "Meira," "Arnold," "Dina" relationship descriptions here are brief — see their own folders.
+- Relationship descriptions here are brief; see each character's own folder for sourcing.

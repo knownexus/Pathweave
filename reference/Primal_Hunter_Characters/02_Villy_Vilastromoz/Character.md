@@ -15,7 +15,7 @@
 ## Role in the story
 - **Patron and fellow plotter.** He blessed Jake, then hid in plain sight as a friend; his help is real but never free of motive ("I just gambled with your life to get a few personal benefits without telling you beforehand" [4.74.9]).
 - **Rule of engagement.** Personal agreement with Jake: Villy will not interfere if Jake dies to someone around Jake's own level, but will if a god tries to kill him ([7.67.42]).
-- **Order politics.** He built a structure where the Order's elders know him only distantly: *"he was also the only living member that had ever met the Viper before in person. Well, except for the Viper's disciple, but that guy was a bit looney"* ([1.48.3]).
+- **Order politics.** Before Jake, the Order's contact with him was sparse: a Hall Master observes that she was "the only living member that had ever met the Viper before in person. Well, except for the Viper's disciple, but that guy was a bit looney" ([1.48.3]).
 - **Rival of Yip of Yore.** The Primordial-versus-Usurper conflict of Books 9–14 culminates with Villy killing Yip in [14.28–30]; afterward Villy killed more gods and created power vacuums ([14.54.23]).
 - **Mentor in context.** Jake's lessons from him range from "don't trust blindly" and "power rules supreme" ([1.47.32]) to stricter lessons on alchemy and Path.
 
@@ -30,7 +30,7 @@
 - **Poison and malefic affinity.** In the Yip duel he saturates the opponent with long-festering toxin and detonates it ([14.29.43–46]); *Touch of the Malefic Viper* with Words of Power ([14.29.45]).
 - **Time-immemorial power.** He is described as an old Primordial who killed his way up and "naturally no powerful A- or S-grade had killed Villy during his rise" ([10.75.52]).
 - **Rank among peers.** Eight Primordials gathered to calm one (Yip) in [9.62.15]; Villy is in that circle. Eversmile (Primordial of Karma) intervenes ([9.64.41], [14.25.30]).
-- **Weakness shown.** The crystal ball explosion and the First Sage scene ([8.76.65]) show he bleeds from eyes/ears/nose when overreaching.
+- **Limits shown.** In the Yip duel he nearly exhausts his reserves ([14.29.41]); in the First Sage scene his eyes, ears and nose bleed when he clasps the Sage's palm ([8.76.65]).
 
 ## Arc by book (compressed)
 1. **B1–2:** Legacy-giver; first meeting; Jake learns his name [2.24]. Villy punts a "psycho" (Eversmile's agent William) to help Jake ([2.22.100]).
@@ -38,7 +38,7 @@
 3. **B6:** Academy/Order structure ("A New Era" [6.47]); designs school with Jake.
 4. **B7–8:** Hidden agendas; Valhal vs Villy; Sandy's blessing question ([8.47.17]); visits the First Sage's library ([8.76.65]).
 5. **B9:** Chosen ceremony ([9.62–68]); confrontation with Yip; Eversmile intervenes ([9.64.41]).
-6. **B10–13:** Quiet patron; Nevermore recruiting, Prima Guardian aftermath; "The Cost of Saving a Friend" ([13.65]).
+6. **B10–13:** Lower-profile patron: "A Viper's Assessment" ([10.56]); "The Cost of Saving a Friend" and "Bound to Happen" ([13.64–13.65]).
 7. **B14:** Direct conflict with Yip of Yore; killing gods in the aftermath ([14.54.23]); recap with Jake ([14.68]).
 8. **B15–16:** Trust questions ([15.3]); Pantheon of Life; plots and dragon-hunt support ([16.76.70]).
 - **Last scene of corpus ([16.77.85–92]):** a different figure, **Yrel ("short for Yrelstromoz")**, erases a tower and its restaurant. The text does **not** say how she is related to Villy; the name suggests kinship, but treat as unverified.
