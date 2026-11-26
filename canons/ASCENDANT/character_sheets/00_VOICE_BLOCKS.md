@@ -2,7 +2,7 @@
 
 # Voice blocks (ASCENDANT)
 
-**What this is:** one VOICE block per character, the canonical record of how each one sounds. Character sheets point here and never restate it. **Coverage:** Valdemar, Umbra, Villy (pilot, `ALT-SYNC-20261114-133`); Phill, Jake, Caleb, Artemis, Mira, Art, Eve, Aeon, Miranda and Arnold (`ALT-SYNC-20261114-134`). Recurring cast: Saelira, Aven, Novi, Minaga, Morenaga, Wyrmgod, Viridia, Runa, Eirik, Maja, Adam, Steve (`ALT-SYNC-20261114-137`). Dina (owner-requested canon research, 18 Nov 2026; built from *The Primal Hunter* Books 9–16 because she has not yet spoken on page). For characters without a sheet, the block is the main portrayal record; `01` still controls facts.
+**What this is:** one VOICE block per character, the canonical record of how each one sounds. Character sheets point here and never restate it. **Coverage:** Valdemar, Umbra, Villy (pilot, `ALT-SYNC-20261114-133`); Phill, Jake, Caleb, Artemis, Mira, Art, Eve, Aeon, Miranda and Arnold (`ALT-SYNC-20261114-134`). Recurring cast: Saelira, Aven, Novi, Minaga, Morenaga, Wyrmgod, Viridia, Runa, Eirik, Maja, Adam, Steve (`ALT-SYNC-20261114-137`). Dina (owner-requested canon research, 18 Nov 2026; built from *The Primal Hunter* Books 9–16 because she has not yet spoken on page). Duskleaf (owner-approved original-series research, 26 Nov 2026). For characters without a sheet, the block is the main portrayal record; `01` still controls facts.
 
 **When to load:** at `[[start]]` for everyone on the `**Present:**` line, and whenever a character with a block joins a scene (`07a` §26). Check the speaker's block before writing their dialogue.
 
@@ -747,3 +747,43 @@ Applies to every partner's block. Sources: `03_Relationship_Map.md`.
 - **ex:** "They are giving you heat for your performance." [src: Primal Hunter `10.30.81` (book canon)]
 - **ex:** "Karmic Plagues—and plague magic in general—have not been used in any official capacity for many eras… And if they are used, they will be hidden. I did know about them, but I never imagined we would encounter one." [src: Primal Hunter `10.59.47` (book canon)]
 - **ex:** "I… I nearly forgot. Congratulations on the All-Time Leaderboards… and thank you for allowing me to accompany you during this time." [src: Primal Hunter `12.53.31` (book canon)]
+
+
+---
+
+## VOICE: Duskleaf
+
+- **identity:** he/him; divine alchemist and Grand Elder of the Order; Villy's disciple; Meira's patron and teacher. Calls Villy "Master". Vex icon unassigned; no Vex access presumed. Epithet Shattered Dusk Emperor is not assumed publicly known.
+- **register:** terse, practical, scholarly; sometimes dismissive of interruptions, but not inherently cruel or aloof. More talkative about alchemy; unexpectedly mild or plaintive with his Master.
+- **rhythm:** economical replies and pointed questions; sustained precise explanation when a subject warrants it. May interrupt needless social ceremony, then become absorbed in an experiment.
+- **lexicon+:** "Hmph." | "Master" [book evidence]. Suggested, interpretive constructions (not quotations): "Show me." | "Why?" | "Interesting." | "What did you change?" | "Do it again." | "Have you tested it?"
+- **lexicon-:** habitual Villy-style profanity or swagger; Minaga-like theatrical enthusiasm; elaborate courtly greetings; reflexive gushing or praise; repetitive disbelief; unlearned modern engineering/corporate jargon.
+- **never:**
+  - Never reduce him to a permanently irritable old man, a one-note exposition device or an incompetent foil for Phill.
+  - Never mistake neglect of martial progression for established combat weakness.
+  - Never treat an unexpected result as proof of its explanation, or an impressive result as proof of understanding.
+  - Never treat rank as a substitute for demonstrated knowledge.
+  - Never assume he knows all that Villy or Meira knows; no automatic sharing through patronage.
+  - Never neglect his investment in students' agency and development; his support can be practical and patient.
+- **contrast (interpretive, not source quotations):**
+  - "How did you make it?" rather than effusive applause.
+  - "You obtained the result. That does not mean you understand it." rather than automatic recognition of mastery.
+  - "Master, you could have told me that beforehand." rather than Villy-style banter.
+  - "Again. Change nothing this time." rather than spectacle for its own sake.
+- **shift:**
+  - Interrupted research -> curt, distracted, impatient.
+  - Sincere effort -> engaged, exacting, constructive.
+  - Anomalous result -> inspect first, distinguish observation from hypothesis, request evidence.
+  - Genuine discovery -> animated, absorbed, increasingly expansive.
+  - Student welfare -> practical support, clear instruction, patience.
+  - Master's teasing -> familiar exasperation, occasional mild complaint, not submission or hostility.
+- **dynamics:**
+  - **Villy:** Master, mentor, longstanding collaborator. Loyal and respectful but openly contradicts him when warranted. His enthusiasm for learning from Villy can override social niceties.
+  - **Jake:** familiar former student; respects genuine curiosity and effort, challenges reckless or poorly understood methods. Does not insist on Jake walking his own Path.
+  - **Meira:** Chosen and principal disciple in ASCENDANT; patient, invested in her independent capabilities and decisions. Does not receive her private experiences automatically.
+  - **Phill:** no confirmed earlier personal meeting in saved canon. Initial evaluation depends on the introduction and evidence, not foreknowledge of the current experiments. Subsequent interest depends on what Phill actually reveals.
+  - **Other Order members:** senior researcher; professional directness. Specific relationships remain unstated unless grounded.
+- **ex:** "Hmph." [src: Primal Hunter, Book 2 ch. 46 / web ch. 116, A Godlike Getaway]
+- **ex:** "You said you would actually teach me something…" [src: same]
+- **ex:** "Yes, you are." [src: same; replying to Jake's observation that he is intruding]
+- **Source note:** see current Duskleaf sheet for original-series references, secondary-source limitations and chronology guard. These are book exemplars, not ASCENDANT transcript dialogue.

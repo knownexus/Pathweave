@@ -5,7 +5,7 @@
 
 # Character Sheets — Index
 
-**Voice blocks:** `00_VOICE_BLOCKS.md` is the canonical record of how characters sound (Valdemar, Umbra, Villy, Phill, Jake, Caleb, Artemis, Mira, Art, Eve, Aeon, Miranda, Arnold; recurring cast: Saelira, Aven, Novi, Minaga, Morenaga, Wyrmgod, Viridia, Runa, Eirik, Maja, Adam, Steve; Dina, from canon research). Load it for every character present in a scene (`07a` §26).
+**Voice blocks:** `00_VOICE_BLOCKS.md` is the canonical record of how characters sound (Valdemar, Umbra, Villy, Phill, Jake, Caleb, Artemis, Mira, Art, Eve, Aeon, Miranda, Arnold; recurring cast: Saelira, Aven, Novi, Minaga, Morenaga, Wyrmgod, Viridia, Runa, Eirik, Maja, Adam, Steve; Dina and Duskleaf, from canon research). Load it for every character present in a scene (`07a` §26).
 
 **Purpose:** fast-reference mirrors for frequent recurring characters. These files are convenience views, not a new canon tier.
 
@@ -40,6 +40,7 @@ The `current/` directory is the **single fast-reference route for present portra
 - `current/Wyrmgod_Character_Sheet.md`
 - `current/System_Entity_Character_Sheet.md`
 - `current/Tessa_Character_Sheet.md` — Academy trainee; knows only the covers.
+- `current/Duskleaf_Character_Sheet.md` — divine alchemist, Villy's disciple and Meira's patron; owner-approved book-canon portrayal, 26 Nov 2026; voice in `00_VOICE_BLOCKS.md`.
 - `current/Dina_Character_Sheet.md` — Tonken's granddaughter, a dryad druid and Jake's Nevermore friend. **Not yet on page** (meeting Phill 18 Nov to go to his facility); has her own voice block, System profile and `reference/Dina_Visual_Reference.md` (PARTIAL).
 - `current/Ori_and_Vey_Character_Sheet.md` — aware shadows; independent beings, mechanics unverified.
 - `current/Bill_Character_Sheet.md` — Bill (Phill's separate persona) (25 Nov 2026).
