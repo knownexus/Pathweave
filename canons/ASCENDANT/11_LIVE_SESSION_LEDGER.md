@@ -4,7 +4,7 @@
 
 **Legacy naming note:** this canon was named `ALT` before 2026-10-10. Historical checkpoint/sync/coverage IDs retain their original prefixes.
 
-**Ledger rotation note (latest):** exact active ledger after `ALT-CANON-20261115-139` archived **verbatim** at `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-CANON-20261115-139.md` (Git blob `18ec67113d348f3aa22d14c437926bdd6a7fbbd6`). Previous rotation: `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261114-130.md` (Git blob `e9e1288dc2ae8ac54a89987928270c8e53fb0e59`). Earlier: `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261113-126.md` (Git blob `45102564202e3dab595d2ea9013970fa2a38b7f2`); the full archive list is under "Durable prior boundary". The live file retains current metadata, PENDING/PARTIAL items, unresolved coverage, and the latest checkpoint and sync.
+**Ledger rotation note (latest):** exact active ledger after `ALT-SYNC-20261126-165` archived **verbatim** at `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261126-165.md` (Git blob `13b424c23d8a5886868478fe382eec3dd8faec06`). Previous rotation: `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-CANON-20261115-139.md` (Git blob `18ec67113d348f3aa22d14c437926bdd6a7fbbd6`). Before that: `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261114-130.md` (Git blob `e9e1288dc2ae8ac54a89987928270c8e53fb0e59`). Earlier: `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261113-126.md` (Git blob `45102564202e3dab595d2ea9013970fa2a38b7f2`); the full archive list is under "Durable prior boundary". The live file retains current metadata, PENDING/PARTIAL items, unresolved coverage, and the latest checkpoint and sync.
 
 ## Ledger Metadata
 - Branch ID: `ASCENDANT` (legacy ID: `ALT`)
@@ -18,6 +18,7 @@
 - Pending named coverage repairs: `ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVERAGE-REPAIR-20261007-002`, `ALT-COVERAGE-REPAIR-20261011-005`, `ALT-COVERAGE-REPAIR-20261018-010`, `ALT-COVERAGE-REPAIR-20261018-011`, `ALT-COVERAGE-REPAIR-20261018-012`, `ALT-COVERAGE-REPAIR-20261019-013`, `ALT-COVERAGE-REPAIR-20261019-014`, `ALT-COVERAGE-REPAIR-20261021-015`, `ALT-COVERAGE-REPAIR-20261022-016`.
 
 ## Durable prior boundary
+- **Verbatim ledger through ALT-SYNC-20261126-165:** `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261126-165.md` (Git blob `13b424c23d8a5886868478fe382eec3dd8faec06`).
 - **Verbatim ledger through ALT-SYNC-20261114-130:** `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261114-130.md` (Git blob `e9e1288dc2ae8ac54a89987928270c8e53fb0e59`).
 - **Verbatim ledger through ALT-SYNC-20261113-126:** `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261113-126.md` (Git blob `45102564202e3dab595d2ea9013970fa2a38b7f2`).
 - **Verbatim ledger through ALT-SYNC-20261113-120:** `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261113-120.md` (Git blob `830f331813f7830397532900d2d60c929d4e454c`).
@@ -113,82 +114,15 @@ Preserved verbatim in `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20
 ## Rotated MERGED records (`ALT-INDEX-20261121-033` through `ALT-SYNC-20261122-154`)
 Preserved verbatim in `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261122-154.md` (Git blob `9203857a60630f9cdd99a65028de2e814d620375`). Covers 21–22 Nov: the Matron's death, [Godslayer], the A-grade evolution, the stat reconciliation, the Eidolon forms, Nevermore and Elara Venn's party.
 
-## ALT-INDEX-20261123-037 — Wyrmgod, Jake and Valdemar fights; the partners' conversations; a hundred thousand Phills; Minaga
-**Status:** MERGED by `ALT-SYNC-20261123-157`.
-**Source:** `TX-ASC-20261123-002`..`-021` (227 msgs; callbacks 298–304). `FIGHT-ASC-0218`..`0220`, `EXP-ASC-0238`, `0239`.
-- [fight] Wyrmgod, Jake (early-B stats) and Valdemar (two bodies) spars; Convergence Aspect shown.
-- [relationship] The "full attention" rupture and its repair; separate dates with each partner.
-- [mechanics] [The Thousandfold Soul] in use: 2,048-thread bodies, 4-thread minimum, 100,000 bodies; first Time-magic lessons.
-- [knowledge] Minaga told of the Eidolon race and the Bloodline name.
-
-## ALT-CP-20261123-069 — Villy's Divine Realm; Minaga told
-**Status:** MERGED by `ALT-SYNC-20261123-157`. Endpoint: `TX-ASC-20261123-021` msg 0012 (historical, not a resume point).
+## Rotated MERGED records (`ALT-INDEX-20261123-037` through `ALT-INDEX-20261125-041`)
+Preserved verbatim in `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261126-165.md` (Git blob `13b424c23d8a5886868478fe382eec3dd8faec06`). Covers 23–25 Nov: the Wyrmgod, Jake and Valdemar fights, the partners' conversations, the hundred thousand Phills and Minaga; Villy's Divine Realm; the A-grade Sacred evolution (`ALT-CANON-20261124-SHADOWBOUND-ARCHITECTURE`); the fuller fight record, the shared-awareness ruling, Eidolic Arcana and Minaga's investigation; Jake's evolution, the family domain, the Wardens and Art; the dress shop; Valhal, Gudrun, the Vanguard prototypes and Bill; the Academy's welcoming reception; the Vanguard demonstration, Valdemar sparring, Hilda, the engagement eve, VASC and the labyrinth. Superseded sync attempts `ALT-SYNC-20261124-159` and `ALT-SYNC-20261125-160` are included in the archive. Checkpoints `ALT-CP-20261123-069`, `-20261124-070`, `-20261124-071` and `-20261125-072` are historical.
 
 ## ALT-SYNC-20261123-157 — Export "GitHub authentication fix" (23 Nov)
 **Status:** PARTIAL (all safe known facts merged; older items remain). `GAP-ASC-20261123-001` **resolved** by `TX-ASC-20261123-002`. New checkpoint `ALT-CP-20261123-069`; next sequence `070`.
 
 
-## ALT-CANON-20261124-SHADOWBOUND-ARCHITECTURE — A-grade Sacred evolution
-**Status:** MERGED (owner's explicit OOC approval: “Yes, add that and also output the full thing as a file”; no roleplay advancement).
-**Change:** Legendary [Shadowed Assembly] evolves into **Sacred [Architecture of the Shadowbound World]**, A-grade Profession, superseding the older skill name as a current ability. The full text permits shadow-built local spatial frameworks, non-Euclidean and overlapping geometry, authored interaction laws, overlays onto existing environments, persistence independent of light/Shadow Realm/continuous control, and high-grade authority contests at establishment. Neither a Divine Realm nor an automatically completed pocket world is inferred. Prior Ancient→Legendary Shadownet history is preserved.
-**Targets:** `02_Phill_Stat_Sheet.md` §1.5 (authority), `07b_Mechanics_Reference.md`, `skill_sheets/Phill_Skills_Reference.md`, `skill_sheets/Phill_Current_Mechanics.md`, `character_sheets/current/Phill_Character_Sheet.md`, `skill_sheets/Architecture_of_the_Shadowbound_World.md` (complete description and examples), `00_CURRENT_STATE.md` (mechanic update only), this ledger.
-**Scene:** checkpoint `ALT-CP-20261123-069` and its exact endpoint remain unchanged; no transcript capture or new in-character System notification claimed.
-
-## ALT-INDEX-20261124-038 — Fuller record of the fights; shared-awareness ruling; Eidolic Arcana; Minaga's investigation
-**Status:** MERGED by `ALT-SYNC-20261124-158`.
-**Source:** `TX-ASC-20261124-001`..`-020` (273 msgs; 206 identical to `TX-ASC-20261123-002`..`-021`; callbacks 305–308).
-- [mechanics] Owner correction: [The Thousandfold Soul] bodies share one awareness (one Phill, one consciousness); threads are local processing; supersedes the 22 Nov local-experience wording in `02`/`07b`.
-- [mechanics] Palimpsest Arcana rebuilt as Eidolic Arcana — The Living Palimpsest; Personal Temporal Reference Frame project with Aeon.
-- [rules] Labelled-body play convention recorded in `07a` §27.
-- [rulings] [The Sovereign Crucible] generated then replaced; the 24 Nov packages are the fuller record.
-
-## ALT-CP-20261124-070 — Villy's Divine Realm; the flail question
-**Status:** MERGED by `ALT-SYNC-20261124-158`. Endpoint: `TX-ASC-20261124-020` msg 0016 (historical, not a resume point).
-
 ## ALT-SYNC-20261124-158 — Owner re-export "GitHub authentication fix" (24 Nov)
 **Status:** PARTIAL. Next sequence `071`.
-
-## ALT-INDEX-20261124-039 — Minaga, Jake's evolution, the family domain, the Wardens, Art
-**Status:** MERGED by `ALT-SYNC-20261124-159`.
-**Source:** `TX-ASC-20261124-021`..`-030` (227 msgs; callbacks 309–313). `FIGHT-ASC-0221`/`0222`, `EXP-ASC-0240`..`0242`.
-- [progression] Jake evolved to B-grade (`03`, Jake's sheet and system profile).
-- [craft] The family domain (40 km) under construction by ~100 bodies at 300:1.
-- [mechanics] Shadow-built space (now [Architecture of the Shadowbound World]); throwing a person to lend a skill.
-- [rulings] Jake calls Valdemar by full name; Minaga knows nothing of Villy's family; Tonken's standing; Umbra's icon.
-
-## ALT-CP-20261124-071 — A dress shop with Art; Phill's bodies spread across seven places
-**Status:** MERGED by `ALT-SYNC-20261124-159`. Endpoint: `TX-ASC-20261124-030` msg 0019 (Phill's unanswered turn). **The only resume point.**
-**Bodies at this checkpoint (focus first):** Phill – Art `-030` 0019 (focus); Phill – Umbra `-030` 0007; Phill – Pantheon of Life `-030` 0006; Phill – builders `-028` 0035; Phill – training hall `-026` 0012; Phill – Aeon `-026` 0019; Phill – Villy `-026` 0011; Phill – Mira `TX-ASC-20261124-012` 0005; Phill – Eve `TX-ASC-20261124-012` 0006.
-**Merges and losses:** `-026` 0011 the body with Jake and Villy merged back into Phill – Aeon (to 300,000 threads); `-026` 0019 200,000 threads split from Phill – Aeon into the builders; `-030` 0003 the bodies with the Wardens and with Tonken merged into Phill – Pantheon of Life; the body with Artemis became Phill – Villy (`-026` 0011). No bodies lost.
-
-## ALT-SYNC-20261124-159 — Export "Startup blocked unresolved Derek" (24 Nov)
-**Status:** SUPERSEDED by `ALT-SYNC-20261125-160`. Next sequence was `072`.
-
-## ALT-INDEX-20261125-040 — Valhal, Gudrun, the Vanguard prototypes, and Bill
-**Status:** MERGED by `ALT-SYNC-20261125-160`.
-**Source:** `TX-ASC-20261125-001`..`-020` (582 msgs; callbacks 314–317). `FIGHT-ASC-0223`, `EXP-ASC-0243`..`0246`.
-- [world] Valhal and Gudrun (the First Valkyrie) are on page; Valhal's reference folder and Project Vanguard were committed to main by the owner during the session.
-- [identity] Phill keeps a permanent separate persona, **Bill** (D-grade human, level 103, restricted), with his own friends (Team Anxiety: Ingrid, Erik, Lyrien); Valdemar and Gudrun know; Bill's memories are not streamed to the other bodies.
-- [business] Exploratory Vex Inc–Valhal partnership (Eve); Brynja approached for Head of Production through Art; Vanguard prices validated by blind appraisal; 200 free sets (100 D, 100 C) offered for a field trial.
-- [family] Novi will tour factions anonymously; Phill told Novi about the Lodestar Matron; the engagement will be announced tomorrow.
-- [rulings] The Pantheon of Life body is in Phill's personal domain with the unallocated threads; builders 2,000 each; Gudrun and Runa are separate people; plants are understood only by dryads (limited), Tonken's bloodline and Phill's bloodline.
-
-## ALT-CP-20261125-072 — The Academy's welcoming reception at Valhal; Phill's bodies spread across ten places
-**Status:** MERGED by `ALT-SYNC-20261125-160`; superseded as resume point by `ALT-CP-20261125-073`. Endpoint: `TX-ASC-20261125-004` msg 0004 (the demonstration is about to start). The export is rotated; see `12_TRANSCRIPT_INDEX.md`.
-**Bodies at this checkpoint (focus first):** Phill – Valhal `TX-ASC-20261125-004` 0004 (focus); Phill – Bill `-020` 0032; Phill – Mira and Art `-004` 0018; Phill – Umbra `-015` 0006; Phill – Eve `-008` 0010; Phill – Villy `-006` 0002; Phill – Aeon `TX-ASC-20261124-026` 0019; Phill – training hall `TX-ASC-20261124-026` 0012; Phill – Library `-010` 0004; Phill – Pantheon of Life `-005` 0013.
-**Merges and losses:** `-004` 0017–0018 Phill – Art and Phill – Mira merged (4,096 threads); `-005` 0011–0013 a body formed to fetch Novi and re-merged; `-005` 0013 a body of 2,048 threads split from Phill – Pantheon of Life (79,232 remain) and went to Valhal, and became Bill (`-011` 0013); the 100 builders each split into four at `-010` 0003 (400 Library bodies at 500 threads) and one went to Valhal as Phill – Valhal (`-003` 0003). No bodies lost.
-
-## ALT-SYNC-20261125-160 — Export "Refresh successful" (25 Nov)
-**Status:** SUPERSEDED by `ALT-SYNC-20261125-161`. Next sequence was `073`.
-
-## ALT-INDEX-20261125-041 — The Vanguard demonstration, Valdemar spars, Hilda, the engagement eve, VASC and the labyrinth
-**Status:** MERGED by `ALT-SYNC-20261125-161`.
-**Source:** `TX-ASC-20261125-021`..`-040` (346 msgs; callbacks 318–321). `FIGHT-ASC-0224`..`0226`, `EXP-ASC-0247`..`0250`.
-- [business] Vanguard collection priced (43.2m vs 144m market); field trial and Brynja's assessment; VASC (Vex Accreditation and Standards Council) drafted.
-- [combat] Phill beats Valdemar at D-grade (2–1) and, early A-grade without skills, at peak A-grade via non-Euclidean fighting; battle trance explained.
-- [identity] Bill tells Hilda he is Phill; they begin a romance; Bill is not romantically interested in Ingrid.
-- [rulings] Phill's Eidolon physiology is immune to alcohol; Ingrid did not kiss Bill; Minaga's invitation is 1 + 1 in total.
-- [research] Emergent magical interactions; an atemporal Eidolic structure; Minaga's seventh room.
 
 ## ALT-CP-20261125-073 — Phill's study; Phill's bodies spread across nine places
 **Status:** MERGED by `ALT-SYNC-20261125-161`. Endpoint: `TX-ASC-20261125-040` msg 0006 (Phill's turn with Aeon). **The only resume point.**
