@@ -4,6 +4,8 @@
 
 **Purpose:** quick-reference character sheet derived from canonical Mira sources. It is subordinate to the project's normal source priority; newer PENDING ledger entries and explicit retcons override stale text here.
 
+**Voice correction (26 Nov 2026):** personality base aligned to the book; Ch 67–72 play entries retained as history.
+
 **Currentized through:** CP-20261001-005 / SYNC-20261001-004 (plus later direct operating/mechanics maintenance where relevant). Main profile sections are the current mirror; later Live Mirror blocks are audit history.
 
 ## Meira Dawnleaf
@@ -14,7 +16,7 @@
 A High Elf. No further physical description is given in the reviewed source material beyond her race and grade. *(Superseded at Ch. 70, her first in-person appearance:)* long golden-blonde hair, a slender build, ears slightly sharper than the wood elves', and deep golden eyes.
 
 ### Personality traits  
-Sharp, dry-witted, and self-possessed — introduced holding her own conversationally against the entire party within her first real-time exchange with them. Demonstrates a pointed but affectionate willingness to deconstruct things on her own terms (needling the group about what "being a Vex" even means) rather than simply accepting the party's existing in-jokes and framing. Sets a firm, immediate, self-determined boundary around the group's "ear-stroking research" — she is not there to be anyone's curiosity subject by default, and the group respects this without argument. Retains clear, dry, underlying fondness for Jake despite (or via) their complicated shared history.
+**Book base (governs new lines; see `00_VOICE_BLOCKS.md` Meira):** polite, formal and careful, hesitant early and gaining composure as she grows under Duskleaf; addresses Jake as "Lord Thayne"; dry wit is real in play but not her book default. **Play record (Ch 67–72, unchanged):** sharp, dry-witted, and self-possessed — introduced holding her own conversationally against the entire party within her first real-time exchange with them. Demonstrates a pointed but affectionate willingness to deconstruct things on her own terms (needling the group about what "being a Vex" even means) rather than simply accepting the party's existing in-jokes and framing. Sets a firm, immediate, self-determined boundary around the group's "ear-stroking research" — she is not there to be anyone's curiosity subject by default, and the group respects this without argument. Retains clear, dry, underlying fondness for Jake despite (or via) their complicated shared history.
 
 **Developed in Ch. 68–72:** precise, fast at inference and methodologically serious. She reconstructs "Flutter is Jake" from background voices, and works out what "Vex" means as a group phenomenon from the butterfly story alone (Ch. 68). She asks procedural questions before agreeing to anything and insists on blinding (Ch. 68). She adopts group norms quickly, including the "For clarity, this is affectionate" disclaimer (Ch. 69). She is openly warm once won over, as with Vex (Ch. 70–71). Her dry verdicts become group vocabulary: "Flutter is an icon"; Vex as "a warning label"; "Vex is capable of force multiplication... If Vex appears with preparation time, abandon optimism"; and "Vex" describing "what happens to reality after Phill becomes interested in something."
 

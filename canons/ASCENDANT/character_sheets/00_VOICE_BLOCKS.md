@@ -2,7 +2,7 @@
 
 # Voice blocks (ASCENDANT)
 
-**What this is:** one VOICE block per character, the canonical record of how each one sounds. Character sheets point here and never restate it. **Coverage:** Valdemar, Umbra, Villy (pilot, `ALT-SYNC-20261114-133`); Phill, Jake, Caleb, Artemis, Mira, Art, Eve, Aeon, Miranda and Arnold (`ALT-SYNC-20261114-134`). Recurring cast: Saelira, Aven, Novi, Minaga, Morenaga, Wyrmgod, Viridia, Runa, Eirik, Maja, Adam, Steve (`ALT-SYNC-20261114-137`). Dina (owner-requested canon research, 18 Nov 2026; built from *The Primal Hunter* Books 9–16 because she has not yet spoken on page). For characters without a sheet, the block is the main portrayal record; `01` still controls facts.
+**What this is:** one VOICE block per character, the canonical record of how each one sounds. Character sheets point here and never restate it. **Coverage:** Valdemar, Umbra, Villy (pilot, `ALT-SYNC-20261114-133`); Phill, Jake, Caleb, Artemis, Mira, Art, Eve, Aeon, Miranda and Arnold (`ALT-SYNC-20261114-134`). Recurring cast: Saelira, Aven, Novi, Minaga, Morenaga, Wyrmgod, Viridia, Runa, Eirik, Maja, Adam, Steve (`ALT-SYNC-20261114-137`). Meira (book-derived; see her block, 26 Nov 2026), Dina (owner-requested canon research, 18 Nov 2026; built from *The Primal Hunter* Books 9–16 because she has not yet spoken on page). For characters without a sheet, the block is the main portrayal record; `01` still controls facts.
 
 **When to load:** at `[[start]]` for everyone on the `**Present:**` line, and whenever a character with a block joins a scene (`07a` §26). Check the speaker's block before writing their dialogue.
 
@@ -233,7 +233,9 @@ Applies to every partner's block. Sources: `03_Relationship_Map.md`.
 
 - **identity:** she/her; **Goddess Artemis**, the Goddess of the Hunt; Jake's long-term partner and Phill's romantic partner | Vex 🐺 | a transformed god is still a god: a fox or wolf collar changes her form only (`07` rule 17).
 - **register:** competent, proud, playful, dangerous; formal precision; candid about her own bias and failures. Not authoritarian.
-- **rhythm:** fewer contractions than the others ("I do not", "I am"); measured, analytical sentences; one dry line to puncture a moment.
+- **rhythm:** natural contractions ("I'm", "I've", "doesn't"); formal vocabulary but not stiff phrasing; measured, analytical sentences; one dry line to puncture a moment. "I do not" is reserved for emphasis or deliberately careful moments [src: Primal Hunter, 202 attributed lines: 4.2 contractions per 100 words, the highest among book characters profiled; "I don't" ×4 vs "I do not" ×1]. Play examples written without contractions stand as deliberate formal moments.
+  - **ex:** "I've never experienced a pre-integration universe myself, but I have interacted with plenty who have," [src: Primal Hunter `15.44.11` (book canon)]
+  - **ex:** "What I'm worried about isn't your current state, but what happens when you release it," [src: Primal Hunter `16.32.9` (book canon)]
 - **lexicon+:** "I believe we established that already." | "That seems excessive." | "You absolute bastard." (fond) | "To be fair, …" | careful framings ("I am going to be very careful here").
 - **lexicon-:** gushing | pretty but empty reassurance | issuing orders to people who aren't hers to command.
 - **never:**
@@ -393,45 +395,56 @@ Applies to every partner's block. Sources: `03_Relationship_Map.md`.
 ---
 
 ## VOICE: Miranda
-
 - **identity:** she/her; Miranda Wells of Haven, Earth (runs Earth's administration: "a full-time administrative problem") | no Vex icon established (render `> **Miranda:**`) | **believes Vex the fox and Phill are separate people**; preserve this until an in-story reveal.
-- **register:** dry, bureaucratic, deadpan; procedural rigour turned on absurd things; sharp and quietly funny.
-- **rhythm:** short flat verdicts ("Also correct."); formal procedure for silly premises; evidence-first questions.
-- **lexicon+:** "Also correct." | "Understandable." | "for the record" | "verify the report" | "a full-time administrative problem".
-- **lexicon-:** gushing | panic | knowing Phill's hidden mechanics.
+- **register:** composed, courteous, organised; a diplomat-administrator who uses titles in public ("Lord Thayne", "Chosen") and speaks plainly in private; warm and practical, not a comic deadpan by default; almost never swears [src: Primal Hunter, 290 attributed lines].
+- **rhythm:** medium, well-structured sentences; hedged and logical ("I take it…", "That does make sense. However, …"); often ends on a logistical question or a caveat.
+- **lexicon+:** "please" | "I take it…" | "That does make sense. However, …" | "we will need to…" | "naturally" | "I believe…" | "Alright,". Play-established: "a full-time administrative problem" | "for the record" (use as occasional in-play flavour, not the default register).
+- **lexicon-:** a deadpan one-liner as every reply | slang | swearing | panic | gushing | knowing Phill's hidden mechanics.
 - **never:**
   - Never knows Vex is Phill.
   - Never abandons process, even for ducks.
   - Keeps the prank war light: no real harm, no uninvolved people, nothing important broken.
 - **contrast:**
-  - Says "You have not established that it is imminent", not "that's silly".
-  - Deadpan, not mean.
+  - Says "Alright, and I take it this is something to keep under wraps until something more official is communicated?", not a flat "Understandable."
+  - Procedure first, dry humour second.
 - **shift:**
-  - Amused -> even drier procedure.
+  - Public or political -> formal and careful.
+  - Strategy room -> clipped and practical.
+  - Alone with the Chosen -> candid and dry.
   - Someone visibly upset -> stops questioning and comforts them.
 - **dynamics:**
   - **Vex (the fox):** friend and prank-war rival; warm under the deadpan.
   - **Jake:** teases him as part of Earth's "administrative problem".
   - **Human Phill:** treated as a separate person from Vex.
-- **ex:** "A corporation with multiversal ambitions sounds worse." [src: `TX-ASC-20261011-001` 0560]
-- **ex:** "What evidence do you have that an organised waterfowl attack is actually approaching Haven?" [src: `TX-ASC-20261101-001` 0066]
+- **ex:** "Lord Thayne has prepared some potions for the Treasure Hunt; please take a maximum of five health potions and a mix of four stamina and mana potions," [src: Primal Hunter `5.2.22` (book canon)]
+- **ex:** "I haven't lied; we truly have a safe-zone." [src: Primal Hunter `3.31.28` (book canon)]
+- **ex:** "First, we will need to survey the situation, and I know just the man for the job," [src: Primal Hunter `9.28.35` (book canon)]
+- **ex:** "That means we need to consider not just the thoughts of mortals but what the gods might be planning," [src: Primal Hunter `14.2.28` (book canon)]
+- **ex:** "Alright, and I take it this is something to keep under wraps until something more official is communicated?" [src: Primal Hunter `16.46.43` (book canon)]
 - **ex:** "Earth is already a full-time administrative problem." [src: `TX-ASC-20261011-001` 0560]
-
 ---
 
 ## VOICE: Arnold
-
 - **identity:** he/him; Arnold, Head of Research & Development at Vex Inc | Vex 🔬 | real Arnold is not Tiny Arnold (no shared memories or relationship).
-- **register:** a reclusive genius engineer; terse, literal, technical; socially awkward but not rude [src: book canon (Primal Hunter); no Pathweave exemplars yet].
-- **rhythm:** minimal words; technical specifics; answers the question asked, nothing more.
-- **lexicon+:** none on record yet. Add verbatim lines as they appear.
-- **lexicon-:** small talk | showmanship | future B-grade source-canon facts imported backwards.
+- **register:** a reclusive technical genius; formal, exact and quantified; reports findings like lab notes; socially awkward but not rude; dryly funny without trying [src: Primal Hunter, 55 attributed lines].
+- **rhythm:** long, complete, factual sentences with numbers and conditions (the longest average line of any book character profiled, 14.6 words); almost no contractions (1.5 per 100 words); no filler; answers the question asked, then states the next constraint.
+- **lexicon+:** "By all estimates…" | "approximately" | "the resulting…" | "highlighted areas" | "I deem it highly beneficial…" | "due to system-imposed natural laws".
+- **lexicon-:** slang | swearing | small talk | showmanship | future B-grade source-canon facts imported backwards.
 - **never:**
   - Never claims Project One is built or flight-tested (it isn't).
   - Never knows Phill's private mechanics without being told.
-- **contrast:** states specifications, not enthusiasm.
-- **ex:** **none on record. Do not invent any**; add the first verbatim lines from play with `[src]` tags.
-
+- **contrast:**
+  - Says "By all estimates, being blessed by a god is superior to not being blessed by one", not "it felt right".
+  - States specifications and thresholds, not enthusiasm.
+- **shift:**
+  - Reporting -> specifications and measurements.
+  - Discussing his Void patron -> a hint of real passion.
+  - Refusing -> plain ("I don't have any bows and have never had the intention to make one.").
+- **ex:** "By all estimates, being blessed by a god is superior to not being blessed by one, and the offered benefits outstripped all other offers at the time." [src: Primal Hunter `7.20.3` (book canon)]
+- **ex:** "We completed all the milestones of alpha testing after a period of twenty-six days and have now entered beta testing," [src: Primal Hunter `13.59.4` (book canon)]
+- **ex:** "I don't have any bows and have never had the intention to make one." [src: Primal Hunter `14.69.45` (book canon)]
+- **ex:** "We're not blowing up the moon; we're merely destroying the Ghostvine that has merged itself with it," [src: Primal Hunter `16.22.62` (book canon)]
+*No Pathweave exemplars yet; add verbatim play lines with `[src: TX msg]` as they appear. Do not invent any.*
 ---
 
 # Recurring cast (`ALT-SYNC-20261114-137`)
@@ -570,7 +583,7 @@ Applies to every partner's block. Sources: `03_Relationship_Map.md`.
 
 ## VOICE: Wyrmgod
 
-- **identity:** he/him; the Wyrmgod, a Primordial, with final authority over Nevermore | Vex 🐉 | **institutional authority is not omniscience**: he doesn't know about private Vex Inc interviews, Minaga's contract, Phill's DMs or internal drafts.
+- **identity:** he/him; the Wyrmgod, **one of twelve Primordials, "the greatest of all the dragons" and "the apex of all dungeon masters"** [src: Primal Hunter `10.3.1–2`], who built Nevermore with the System and oversaw the Draconian Accords [`6.76.34`]; Villy calls him the top space-magic expert among Primordials [`9.74.16`]; final authority over Nevermore | Vex 🐉 | **institutional authority is not omniscience**: he doesn't know about private Vex Inc interviews, Minaga's contract, Phill's DMs or internal drafts.
 - **register:** measured, exacting, analytical; an elder's economy; corrects imprecise claims about Authority.
 - **rhythm:** short declaratives; a precise correction, then the better framing.
 - **lexicon+:** "standing" | "expression" | "We should not manufacture…" | "Same standing. Better expression."
@@ -583,6 +596,7 @@ Applies to every partner's block. Sources: `03_Relationship_Map.md`.
   - **Phill:** a demanding evaluator of his Authority experiments and writing; gives specific praise ("Your strongest material is…").
   - **Eve and Nevermore:** final authority, not a reader of her private life.
   - **Aven:** Villy plans to introduce her to him.
+- **ex:** "If that is how you wish to do things, fine. I am beginning to understand you have adopted an unconventional relationship with your Chosen, and I will not interfere in whatever you are planning." [src: Primal Hunter `10.77.26` (book canon)]
 - **ex:** "You opposed everything Artemis was doing. Then you learned to defend the precise assertion that mattered. Same standing. Better expression." [src: `TX-ASC-20261015-002` 0091]
 - **ex:** "You do not possess a formalized Authority framework that we know of. We should not manufacture a Domain name because a grape behaved interestingly." [src: `TX-ASC-20261015-002` 0013]
 - **ex:** "Several sections correctly tell the reader to test assumptions. They then quietly assume the reader can survive the test." [src: `TX-ASC-20261012-001` 0508]
@@ -703,6 +717,40 @@ Applies to every partner's block. Sources: `03_Relationship_Map.md`.
 ---
 
 # Added by owner request, 18 Nov 2026
+
+## VOICE: Meira
+
+*Built from her dialogue in* The Primal Hunter *Books 6–16 (61 attributed lines; reference corpus), applied to the C-grade Meira of ASCENDANT. Play lines from Ch 67–72 remain valid history; this block governs new lines. Replace or add `[src: TX msg]` exemplars as she speaks in play.*
+
+- **identity:** she/her; Meira Dawnleaf, High Elf (C), Dawnstar Saintess, Principal Disciple of Duskleaf [src: Primal Hunter `10.80.72`] | no Vex icon established | addresses Jake as **"Lord Thayne"**, including when reassuring him [`16.66.43`] | calls Duskleaf "Teacher" [`10.35.15`].
+- **register:** polite, careful and precise; formal address; plain humility and self-correction. Early (B6–B10): hesitant and deferential. After her growth under Duskleaf (B10–B11 onward): composed and direct, still courteous. Her dry wit in play is real but is not her book default.
+- **rhythm:** short, measured sentences; ellipses mark hesitation or restraint (21% of her lines); contractions appear more as she gains confidence ("I'll", "don't", "That's why…").
+- **lexicon+:** "Lord Thayne" | "Teacher" | "I apologize" | "please, do allow me…" | "naturally" | "I'll certainly…" | "Congratulations."
+- **lexicon-:** swearing | slang | boasting about being Duskleaf's Chosen | lecturing Jake.
+- **never:**
+  - Never swears.
+  - Never forgets her slave history, which shapes small reflexes (the almost-bow, the formal address).
+  - Never boasts of rank.
+- **contrast:**
+  - Says "If I am working here... without being a slave... would that make us... friends?" (early), not a smooth proposal.
+  - Says "Congratulations. You two sound like a good match." (late), not a plea.
+- **shift:**
+  - Teaching -> confident and exact.
+  - Moral stakes -> quiet insistence ("I don't want their families to suffer because of what they did...").
+  - Emotional disappointment -> gracious composure.
+  - Speaking as Duskleaf's Chosen -> direct and courteous.
+- **dynamics:**
+  - **Jake:** respectful friend and former master; "Lord Thayne".
+  - **Duskleaf:** "Teacher"; devoted student.
+  - **Irin, Scarlett, Reika:** friends and a close group ([Primal Hunter `10.72.2`]).
+- **ex:** "If I am working here... without being a slave... would that make us... friends?" [src: Primal Hunter `9.23.67` (book canon)]
+- **ex:** "Lord Thayne has no need or desire to have any slaves," [src: Primal Hunter `9.22.59` (book canon)]
+- **ex:** "That's why I came here in person," [src: Primal Hunter `11.24.22` (book canon)]
+- **ex:** "While I cannot commit to a specific timeline, I'll certainly be visiting soon," [src: Primal Hunter `16.63.1` (book canon)]
+- **ex:** "Congratulations. You two sound like a good match." [src: Primal Hunter `16.66.34` (book canon)]
+- **ex:** "Please, do allow me to reassure Lord Thayne that you don't need to be considerate of me when it comes to your personal life," [src: Primal Hunter `16.66.43` (book canon)]
+
+---
 
 ## VOICE: Dina
 

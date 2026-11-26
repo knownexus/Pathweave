@@ -1,6 +1,6 @@
-# Proposed edits to ASCENDANT voice blocks and sheets (DRAFT — not applied)
+# Proposed edits to ASCENDANT voice blocks and sheets (APPLIED 26 Nov 2026)
 
-**Target files:** `canons/ASCENDANT/character_sheets/00_VOICE_BLOCKS.md` and the character sheets named below. Nothing in `canons/` has been changed. Exemplar tags use the voice-block convention `[src: Primal Hunter B.C.P (book canon)]`; every quoted line was checked against the book text.
+**Status:** applied to the files below in the commit that follows this draft. **Target files:** `canons/ASCENDANT/character_sheets/00_VOICE_BLOCKS.md` and the character sheets named below. Exemplar tags use the voice-block convention `[src: Primal Hunter B.C.P (book canon)]`; every quoted line was checked against the book text.
 
 **Decisions applied (from the request):** keep Villy's profanity; correct Miranda, Arnold, Artemis (contractions) and Meira to the book; keep Minaga, Jake and Viridia as they are.
 
