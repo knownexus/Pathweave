@@ -26,3 +26,6 @@ See `Character.md` roles and the co-appearance list in `Reference.md`; voice shi
 
 ## Further notes (deepened)
 **Contrast.** *"No, I believe you played it extremely well."* ([11.59.61]) — reassurance with analysis. **Dynamics.** Dina: grandfather; Artemis: ally; Yggdrasil: confidant; Villy: cautious peer.
+
+**Addressed as Tonken** by Yggdrasil ([12.65.32], [16.5.62]) and, at his own request, by Jake ([9.72.91]); "Nature's Attendant" is the formal title.
+Extra exemplar: 3. [9.72.91] "Please, just call me Tonken. I just wanted to tell you to be nice to little Dina, okay?"
