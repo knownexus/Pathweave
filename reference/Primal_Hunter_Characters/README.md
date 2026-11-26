@@ -11,7 +11,7 @@
 | `Voice.md` | Measured speech profile (words per line, question/exclamation/ellipsis/profanity/contraction rates, distinctive vocabulary), register, rhythm, lexicon +/−, "never" locks, contrast pairs, shifts, dynamics with specific people, **verbatim exemplars with tags** |
 | `Reference.md` | Quick facts, closest co-appearances, key-scene index with tags, remaining uncertainty |
 
-## Cast (63 entries)
+## Cast (65 entries)
 | # | Character | Notes |
 |---|---|---|
 | 01 | [Jake Thayne](01_Jake_Thayne/) | Protagonist; full progression table |
@@ -77,6 +77,8 @@
 | 61 | [Oras](61_Oras/) | Void God |
 | 62 | [Renato](62_Renato/) | Paradise leader |
 | 63 | [Snappy Boundless Hydra](63_Snappy_Boundless_Hydra/) | Boundless Hydra |
+| 64 | [The Wyrmgod](64_Wyrmgod/) | Primordial of Nevermore |
+| 65 | [Bobo](65_Bobo/) | Dina's living armor; non-verbal |
 
 Selection rule: characters with several hundred paragraph mentions, or recurring across many books with their own arc. The ranking was computed from the corpus (see "Method"); the list is a judgement call, not a count threshold.
 

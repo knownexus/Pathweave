@@ -36,3 +36,6 @@ Druid nature magic; plant manipulation; full Nature Attunement ([10.74.21]); pas
 
 ## Uncertainty
 - Exact grade/level not extracted; relationship dynamics with Jake beyond friendship not clarified in the passages read.
+
+## See also
+- **Bobo**, her sentient living-armor Guardian, and her grandfather **Tonken** (Nature's Attendant, [9.72.91]) — see `../65_Bobo/` and `../57_Nature_s_Attendant/`. Her full name is **Dinaldria** ([9.72.51]).
