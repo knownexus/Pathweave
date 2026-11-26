@@ -388,6 +388,6 @@ Like Section 2, this is **not a question Phill can answer**. It is a documented 
 - Does Hilda's relationship with Bill need Gudrun's approval before his first class?
 
 ## Additions — ALT-SYNC-20261126-165
-- Attribute totals for the new levels; the per-level Race gains.
+- ~~Attribute totals for the new levels~~ reconciled 26 Nov (`02` §1.2, Reconciliation 4; native 3,597,539, effective 3,657,756). Open: whether equipment should be re-levelled for parity.
 - Which body took Jake and Artemis out of the training hall; whether the 4-thread Minaga body persists.
 - What a mature Authority cannot do (Phill: "yet to find something my authority can't do").

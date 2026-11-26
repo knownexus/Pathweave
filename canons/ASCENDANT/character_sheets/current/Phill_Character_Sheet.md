@@ -299,4 +299,4 @@ Apply the current Character Bible and Relationship Map identity/relationship loc
 - Beats Valdemar 2–1 at D-grade and wins at early A-grade (no skills) against peak-A Valdemar via non-Euclidean fighting; battle trance; hunts Jake and Artemis with 35 B-grade manifestations; Aeon finds a candidate atemporal structure; Eidolon physiology immune to alcohol. Library restored to 400 bodies. Callbacks 318–321.
 
 ## 26 November — ALT-SYNC-20261126-165
-- Authority [Sovereignty of Choice] matured; levels Race 521 / Class 501 / Profession 541; Transcendence 11 [That Which Was Shall Be Again] (price severed); evolved [The Arsenal of Unrestricted Expression] and [The Hunt That Transcends the Journey]; 411 bodies; Bill is the focus. Callbacks 322–328.
+- Authority [Sovereignty of Choice] matured; levels Race 521 / Class 501 / Profession 541 (attributes reconciled: native 3,597,539, effective 3,657,756; `02` §1.2); Transcendence 11 [That Which Was Shall Be Again] (price severed); evolved [The Arsenal of Unrestricted Expression] and [The Hunt That Transcends the Journey]; 411 bodies; Bill is the focus. Callbacks 322–328.

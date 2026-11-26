@@ -176,7 +176,7 @@ Preserved verbatim in `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-INDEX-2
 **Status:** MERGED by `ALT-SYNC-20261126-165`.
 **Source:** `TX-ASC-20261126-001`..`-020` (1,032 msgs; callbacks 322–328). `EXP-ASC-0251`..`0263`.
 - [mechanics] Authority [Sovereignty of Choice] matured; Phill grants and removes levels with consent, raises his own Race/Class/Profession (501), evolves two Ancient skills, and creates the eleventh Transcendence [That Which Was Shall Be Again] (price severed); objects can have intrinsic properties.
-- [progression] Profession 541 (+10 Bloodline, +30 Divine elixir), Race 521 (average), Class 501. Attributes not yet recalculated.
+- [progression] Profession 541 (+10 Bloodline, +30 Divine elixir), Race 521 (average), Class 501. Attributes reconciled the same day (native 3,597,539; effective 3,657,756; `02` §1.2).
 - [creations] A living frog (Professor Ribbit); Caleb's Bloodline [The Sovereign Inheritance]; Timeperware; a Divine-grade restorative actualised; Duskleaf met.
 - [rulings] Race level is the average of Class and Profession; Ingrid wants to stay friends with Bill; Aeon cannot see causality or Phill's thoughts; S-grade is not Divine.
 

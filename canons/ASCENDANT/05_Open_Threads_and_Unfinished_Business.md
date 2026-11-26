@@ -1245,7 +1245,7 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 - VASC proposal; Minaga's seventh room; Aeon's atemporal structure.
 
 ## Additions — ALT-SYNC-20261126-165
-- **Recalculate Phill's attributes** for Race 521 / Class 501 / Profession 541 (owner decision; the narrator did not).
+- Phill's attributes were recalculated for Race 521 / Class 501 / Profession 541 (`02` §1.2, Reconciliation 4); equipment held at +60,217.
 - Caleb's court break-in contest (Phill, Jake, Caleb: first to write their name in a judge's office, disguised, no supernatural abilities); Phill's Court standards proposal and Caleb's internal review.
 - A new Vex division for alchemy and replication (board decision after the engagement; Jake missing); Viridia's duck; Professor Ribbit.
 - Bill: breakfast, class, Ingrid's decision, Hilda and Gudrun. Engagement announcement still pending.
