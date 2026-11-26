@@ -11,7 +11,7 @@
 | `Voice.md` | Measured speech profile (words per line, question/exclamation/ellipsis/profanity/contraction rates, distinctive vocabulary), register, rhythm, lexicon +/−, "never" locks, contrast pairs, shifts, dynamics with specific people, **verbatim exemplars with tags** |
 | `Reference.md` | Quick facts, closest co-appearances, key-scene index with tags, remaining uncertainty |
 
-## Cast (47 entries)
+## Cast (63 entries)
 | # | Character | Notes |
 |---|---|---|
 | 01 | [Jake Thayne](01_Jake_Thayne/) | Protagonist; full progression table |
@@ -61,11 +61,27 @@
 | 45 | [Priscilla](45_Priscilla/) | Risen leader |
 | 46 | [Jacob](46_Jacob/) | Jake's supervisor; Holy Church |
 | 47 | [Caroline](47_Caroline/) | Tutorial betrayer |
+| 48 | [Nicholas](48_Nicholas/) | Richard's archer |
+| 49 | [Joanna](49_Joanna/) | Receptionist |
+| 50 | [Bastilla](50_Bastilla/) | Half-elf student |
+| 51 | [Felix](51_Felix/) | Sculptor/High Priest |
+| 52 | [Silas](52_Silas/) | Neil's party |
+| 53 | [Eleanor](53_Eleanor/) | Neil's party |
+| 54 | [Christen](54_Christen/) | Neil's party |
+| 55 | [Levi](55_Levi/) | Neil's party |
+| 56 | [Gwyndyr](56_Gwyndyr/) | Archery/fire god |
+| 57 | [Nature s Attendant](57_Nature_s_Attendant/) | Nature's Attendant |
+| 58 | [Aeon Clok](58_Aeon_Clok/) | Primordial of Time |
+| 59 | [Phillip](59_Phillip/) | Fort leader |
+| 60 | [Arthur](60_Arthur/) | Jacob's father |
+| 61 | [Oras](61_Oras/) | Void God |
+| 62 | [Renato](62_Renato/) | Paradise leader |
+| 63 | [Snappy Boundless Hydra](63_Snappy_Boundless_Hydra/) | Boundless Hydra |
 
 Selection rule: characters with several hundred paragraph mentions, or recurring across many books with their own arc. The ranking was computed from the corpus (see "Method"); the list is a judgement call, not a count threshold.
 
-## Not documented
-Minor recurring figures remain undocumented (e.g. Nicholas, Joanna, Bastilla, Felix, Silas, Eleanor, Levi, Christen, Gwyndyr, Nature's Attendant, Aeon Clok, Olthorn figures). Entries 29–47 are **lighter** than 01–28: they were built from the same extraction but with fewer targeted chapter reads, and many have small voice samples (as low as 7 lines) — see each `Voice.md`.
+## Coverage note
+Entries 29–63 are **lighter** than 01–28: same extraction, fewer targeted chapter reads, and many tiny voice samples (some have no dialogue at all — Nicholas, Gwyndyr, Oras, Hawkie/Mystie). Minor one-scene figures (e.g. Donald, Keerla, Jasper, Azal, Lyra beyond Casper's entries) remain undocumented.
 
 ## Method
 1. Parsed all 16 book files into paragraph rows keyed by `[B.C.P]`.
