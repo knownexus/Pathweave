@@ -1243,3 +1243,9 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 - Bill: 07:30 breakfast (Valdemar, Gudrun, Hilda); Hilda–Gudrun arrangement before his first class; tell Ingrid.
 - Vanguard: full collection priced (43.2m vs 144m); Brynja and Hilda's assessments; field trial.
 - VASC proposal; Minaga's seventh room; Aeon's atemporal structure.
+
+## Additions — ALT-SYNC-20261126-165
+- Phill's attributes were recalculated for Race 521 / Class 501 / Profession 541 (`02` §1.2, Reconciliation 4); equipment held at +60,217.
+- Caleb's court break-in contest (Phill, Jake, Caleb: first to write their name in a judge's office, disguised, no supernatural abilities); Phill's Court standards proposal and Caleb's internal review.
+- A new Vex division for alchemy and replication (board decision after the engagement; Jake missing); Viridia's duck; Professor Ribbit.
+- Bill: breakfast, class, Ingrid's decision, Hilda and Gudrun. Engagement announcement still pending.

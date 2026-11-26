@@ -61,3 +61,6 @@ Sharp, amused, independent, comfortable challenging Phill and the rest of the bo
 
 ## 24 November (later) — ALT-SYNC-20261124-159
 - Sparred Phill in the Paradox Aspect; was thrown to borrow the shadow-space skill; plans labyrinths with it.
+
+## 26 November — ALT-SYNC-20261126-165
+- A dead Minaga was restored (same person, remembers dying); every Minaga received a level at once; Phill gave the collective a level and impersonated a Minaga; Minaga solved nothing alone but loves the labyrinth button. Callbacks 323–324, 326.

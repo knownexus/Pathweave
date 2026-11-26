@@ -256,5 +256,18 @@
 | EXP-ASC-0248 | Vex Qualifications and the Vex Accreditation and Standards Council | proposal | proposed | Phill, Eve | TX-ASC-20261125-038 #0001 |
 | EXP-ASC-0249 | Minaga's labyrinth: the seventh room and the Mirror Gallery | experiment | in progress | Phill | TX-ASC-20261125-037 #0002 |
 | EXP-ASC-0250 | Aeon: can an Eidolic structure exist without intrinsic time? | experiment | in progress | Phill, Aeon | TX-ASC-20261125-039 #0002 |
+| EXP-ASC-0251 | Minaga's labyrinth: the seventh room and the rearranged chambers | experiment | completed | Phill | TX-ASC-20261126-001 #0005 |
+| EXP-ASC-0252 | Sovereignty of Choice matures: contesting Aeon's Authority over Time | ability | completed | Phill, Aeon | TX-ASC-20261126-002 #0013 |
+| EXP-ASC-0253 | A shadow ball becomes a living frog | ability | completed | Phill | TX-ASC-20261126-003 #0019 |
+| EXP-ASC-0254 | Granting and removing levels with Authority | ability | completed | Phill, Minaga (consenting), the frog, Villy | TX-ASC-20261126-004 #0017 |
+| EXP-ASC-0255 | Raising his own levels and evolving skills with Authority | ability | completed | Phill | TX-ASC-20261126-005 #0019 |
+| EXP-ASC-0256 | Restoring a dead Minaga | ability | completed | Phill, Minaga | TX-ASC-20261126-006 #0005 |
+| EXP-ASC-0257 | Forging [The Sovereign Inheritance] for Caleb | craft | completed | Phill, Caleb | TX-ASC-20261126-009 #0039 |
+| EXP-ASC-0258 | Restoring an unrealised possibility: the second pen | ability | completed | Phill, Aeon | TX-ASC-20261126-013 #0029 |
+| EXP-ASC-0259 | Succeeding at a destroyed creation and making Timeperware | craft | completed | Phill | TX-ASC-20261126-013 #0045 |
+| EXP-ASC-0260 | Actualising a Divine-grade elixir without brewing it | craft | completed | Phill, Villy | TX-ASC-20261126-014 #0035 |
+| EXP-ASC-0261 | Duskleaf's three experiments | research | completed | Phill, Duskleaf | TX-ASC-20261126-015 #0043 |
+| EXP-ASC-0262 | Objects with inherent properties: the egg series | ability | completed | Phill | TX-ASC-20261126-017 #0045 |
+| EXP-ASC-0263 | The Rock of Valdemar: contesting an inherent property | ability | completed | Phill, Valdemar, Villy | TX-ASC-20261126-020 #0025 |
 
-250 entries.
+263 entries.

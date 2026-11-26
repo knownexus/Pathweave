@@ -40,6 +40,7 @@
   - [1.18 Cognitive architecture replaced (22 Nov)](#118-cognitive-architecture-replaced-22-nov)
   - [1.19 Skill evolutions from the Wyrmgod spar (22–23 Nov)](#119-skill-evolutions-from-the-wyrmgod-spar-2223-nov)
   - [1.20 The Thousandfold Soul in use; Time magic (23 Nov)](#120-the-thousandfold-soul-in-use-time-magic-23-nov)
+  - [1.21 Sovereignty of Choice and the 26 Nov progression](#121-sovereignty-of-choice-and-the-26-nov-progression)
 - [SECTION 2 — History](#section-2--history)
 
 ---
@@ -50,14 +51,14 @@
 
 | Field | Value |
 |---|---|
-| Race | **Eidolon (A) — Level 500** (Perfect Evolution, 21 Nov; was Human (B) 425; private: others think Elf) |
-| Class | **Assassin of the Unseen Conclusion — A-grade — Level 500** (was Relentless Hunter of the Living Principle 499) |
-| Profession | **Maker of Independent Foundations — A-grade — Level 500** (was Crafter of Unbound Worth 499) |
+| Race | **Eidolon (A) — Level 521** (Perfect Evolution, 21 Nov, at 500; average of Class and Profession; 26 Nov: 506 → 521) |
+| Class | **Assassin of the Unseen Conclusion — A-grade — Level 501** (500 → 501 by Authority, 26 Nov) |
+| Profession | **Maker of Independent Foundations — A-grade — Level 541** (500 → 501 by Authority; +10 for [The Sovereign Inheritance]; +30 for a Divine-grade elixir, 26 Nov) |
 | Bloodline | **[Sovereign of the Hunt]** (Unique, B-grade evolution); **[The Self-Sown Voice]** (Unique Forged, 20 Nov); **[The Thousandfold Soul]** (Unique Forged, 22 Nov) |
 | Blessing / Divine | True Blessing of Aeon Clok; Chosen of Aeon Clok |
 | Affinities | Shadow / Darkness; Desolation |
 | Combat profile | Bow and paired short swords, about 50/50 |
-| Transcendences | 10 (Hunter's Answer, Desolation of Connection, Convergence of the Relentless Hunt, Precognative Analysis, Wounds the Soul Remembers, Identify Beyond Names, The Hunt Answers All Opposition, Instincts of the Unwritten Hunt, Stride Through Cause and Connection, **The Forged Origin** (20 Nov)) |
+| Transcendences | 11 ([That Which Was Shall Be Again] added 26 Nov, §1.21; Hunter's Answer, Desolation of Connection, Convergence of the Relentless Hunt, Precognative Analysis, Wounds the Soul Remembers, Identify Beyond Names, The Hunt Answers All Opposition, Instincts of the Unwritten Hunt, Stride Through Cause and Connection, **The Forged Origin** (20 Nov)) |
 | Cognition | **491,520 threads at his highest comfortable point (owner-stated, 22 Nov, dynamic clustered architecture; see `EXP-ASC-0234`)**; earlier 2,048 comfortable, each about twice as fast (§1.3, ALT-SYNC-20261027-046) |
 | Unspent Free Points | 0 |
 
@@ -76,18 +77,18 @@
 
 | Attribute | Native | Equipment | **Effective** | Multiplier |
 |---|---:|---:|---:|---:|
-| Strength | 344,256 | +6,190 | **350,446** | ×3.35 |
-| Agility | 354,272 | +0 | **354,272** | ×3.45 |
-| Endurance | 350,445 | +1 | **350,446** | ×3.45 |
-| Vitality | 350,447 | +0 | **350,447** | ×3.55 |
-| Toughness | 296,419 | +54,026 | **350,445** | ×3.35 |
-| Wisdom | 350,447 | +0 | **350,447** | ×3.36 |
-| Intelligence | 350,446 | +0 | **350,446** | ×3.45 |
-| Perception | 375,397 | +0 | **375,397** | ×3.45 |
-| Willpower | 359,139 | +0 | **359,139** | ×3.46 |
-| **Total** | **3,131,268** | **+60,217** | **3,191,485** | |
+| Strength | 375,642 | +6,190 | **381,832** | ×3.35 |
+| Agility | 381,832 | +0 | **381,832** | ×3.45 |
+| Endurance | 395,342 | +1 | **395,343** | ×3.45 |
+| Vitality | 381,831 | +0 | **381,831** | ×3.55 |
+| Toughness | 342,688 | +54,026 | **396,714** | ×3.35 |
+| Wisdom | 424,926 | +0 | **424,926** | ×3.36 |
+| Intelligence | 416,363 | +0 | **416,363** | ×3.45 |
+| Perception | 442,135 | +0 | **442,135** | ×3.45 |
+| Willpower | 436,780 | +0 | **436,780** | ×3.46 |
+| **Total** | **3,597,539** | **+60,217** | **3,657,756** | |
 
-Pools (native only): Health 3,504,470 (Vitality ×10); Mana 4,380,588 (Wisdom ×12.5); Stamina 4,030,118 (Endurance ×11.5). Equipment attributes are not multiplied by the percentage stack. Method, assumptions and history: §1.2 (reconciled 21 Nov; the 2 Nov B-grade reconciliation is in `reference/Phill_Stat_Sheet_History.md`).
+Pools (native only): Health 3,818,310 (Vitality ×10); Mana 5,311,575 (Wisdom ×12.5); Stamina 4,546,433 (Endurance ×11.5). Levels 26 Nov: Race 521, Class 501, Profession 541; attributes reconciled 26 Nov (§1.2). Equipment attributes are not multiplied by the percentage stack. Method, assumptions and history: §1.2 (reconciled 21 Nov; the 2 Nov B-grade reconciliation is in `reference/Phill_Stat_Sheet_History.md`).
 
 ### A3. Titles with numbers
 
@@ -161,11 +162,11 @@ Percentage stack: base ×3.35 (10 + 30 + 10 + 5 + 30 + **150** percent, the last
 
 | Field | Value |  
 |---|---|  
-| Race | **Eidolon (A) — Level 500** (Perfect Evolution 21 Nov; Human (B) 351–499 before) |  
-| Class | **Assassin of the Unseen Conclusion — A-grade — Level 500** (from Relentless Hunter of the Living Principle 499) |  
+| Race | **Eidolon (A) — Level 521** (Perfect Evolution 21 Nov at 500; 26 Nov: 521) |  
+| Class | **Assassin of the Unseen Conclusion — A-grade — Level 501** (26 Nov) |  
 | B-grade Evolution Challenge | **Complete** — credited retroactively to the Nevermore Endless Labyrinth Section 275 victory over a True Peak B-grade |  
 | Latest Class skill gains | [The Hunt Has No Prescribed Form] (DIVINE) and [The Hunt Proves Its Own Reach] (DIVINE), CP024; [Dominion of the Horizonless Hunt] (Mythical) evolution, CP024 |  
-| Profession | **Maker of Independent Foundations — A-grade — Level 500** (from Crafter of Unbound Worth 499) |  
+| Profession | **Maker of Independent Foundations — A-grade — Level 541** (26 Nov) |  
 | Bloodline | **[Sovereign of the Hunt]** (Unique, B-grade evolution); **[The Self-Sown Voice]** (Unique Forged, 20 Nov); **[The Thousandfold Soul]** (Unique Forged, 22 Nov) |  
 | Affinities | Shadow / Darkness; Desolation |  
 | Combat profile | Bow / paired short swords, approximately 50/50 |  
@@ -175,6 +176,25 @@ Percentage stack: base ×3.35 (10 + 30 + 10 + 5 + 30 + **150** percent, the last
 | Path | The Path that a “path is not permission” — see [Stride Through Cause and Connection] |
 
 ### 1.2 Attributes (reconciled 21 Nov)
+
+**Reconciliation 4 (26 Nov; levels from `TX-ASC-20261126`, per-level growth established on page).** Starting from the 21 Nov natives divided by their multipliers, the 26 Nov level gains are added: **Race +21 levels** (the Eidolon per level: Strength +144, Agility +180, Endurance +144, Vitality +162, Toughness +162, Wisdom +216, Intelligence +216, Perception +234, Willpower +270, Free Points +432; 2,160 a level, `TX-ASC-20261121-023`), **Class +1 level** (Perception +490, Agility +420, Willpower +370, Intelligence +220, Strength +200, Toughness +160, Endurance +150, Free Points +150) and **Profession +41 levels** (Wisdom +430, Willpower +400, Intelligence +350, Perception +340, Toughness +250, Endurance +240, Free Points +150 a level). That is **15,372 Free Points** (21 × 432 + 150 + 41 × 150), allocated to level out the stats as before: the lowest three took them (Strength 6,145, Agility 3,788, Vitality 5,439), bringing Strength, Agility and Vitality to an effective **381,832**; the other six already exceed that from their level gains. The multipliers are unchanged. **Equipment** is unchanged (+60,217; Toughness +54,026, Strength +6,190), so Toughness and Endurance now sit slightly above the common level. **Unspent Free Points: 0.**
+
+| Attribute | 21 Nov native | Base (÷ multiplier) | Gains added (26 Nov) | Multiplier | **Native** | **Equipment** | **Effective** |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Strength | 344,256 | 102,763 | +9,369 (incl. 6,145 Free Points) | ×3.35 | 375,642 | +6,190 | **381,832** |
+| Agility | 354,272 | 102,688 | +7,988 (incl. 3,788 Free Points) | ×3.45 | 381,832 | +0 | **381,832** |
+| Endurance | 350,445 | 101,578 | +13,014 | ×3.45 | 395,342 | +1 | **395,343** |
+| Vitality | 350,447 | 98,717 | +8,841 (incl. 5,439 Free Points) | ×3.55 | 381,831 | +0 | **381,831** |
+| Toughness | 296,419 | 88,483 | +13,812 | ×3.35 | 342,688 | +54,026 | **396,714** |
+| Wisdom | 350,447 | 104,300 | +22,166 | ×3.36 | 424,926 | +0 | **424,926** |
+| Intelligence | 350,446 | 101,579 | +19,106 | ×3.45 | 416,363 | +0 | **416,363** |
+| Perception | 375,397 | 108,811 | +19,344 | ×3.45 | 442,135 | +0 | **442,135** |
+| Willpower | 359,139 | 103,797 | +22,440 | ×3.46 | 436,780 | +0 | **436,780** |
+| **Total** | 3,131,268 | | | | **3,597,539** | **+60,217** | **3,657,756** |
+
+**Resource pools (26 Nov, native only):** Health 3,818,310 (Vitality 381,831 × 10); Mana 5,311,575 (Wisdom 424,926 × 12.5); Stamina 4,546,433 (Endurance 395,342 × 11.5). The Recovery table below is scaled to these; the Health row is scaled from the 21 Nov figure (the house formula's bonus term is not stated).
+
+**Earlier reconciliation (kept as history; superseded by Reconciliation 4):**
 
 **Reconciliation 3 (owner-requested, 21 Nov; evolution numbers and rulings confirmed by the owner).** Same method as the 1 and 2 Nov reconciliations: each previous native value was divided by its previous multiplier to get a base; the level gains and flat titles were added to the base; the new multiplier was applied; Free Points were allocated; the fixed equipment pool was re-levelled. The 2 Nov block is in `reference/Phill_Stat_Sheet_History.md`.
 
@@ -205,31 +225,31 @@ Percentage stack: base ×3.35 (10 + 30 + 10 + 5 + 30 + **150** percent, the last
 | Willpower | 77,070 | 39,321 | +64,476 | ×3.46 | 359,139 | +0 | **359,139** |
 | **Total** | 594,917 | | | | **3,131,268** | **+60,217** | **3,191,485** |
 
-**Resource pools (current, native only):** Health 3,504,470 (Vitality ×10); Mana 4,380,588 (Wisdom ×12.5, rounded); Stamina 4,030,118 (Endurance ×11.5).
+**Resource pools (current, native only; 26 Nov):** Health 3,818,310 (Vitality ×10); Mana 5,311,575 (Wisdom ×12.5, rounded); Stamina 4,546,433 (Endurance ×11.5).
 
 **Resource use and regeneration (house system, native stats; owner-approved 16 Nov 2026):**
 
 | | Health | Mana | Stamina |
 |---|---:|---:|---:|
-| **Maximum** | **3,504,470** | **4,380,588** | **4,030,118** |
-| Calculated from | Vitality 350,447 × 10 | Wisdom 350,447 × 12.5 | Endurance 350,445 × 11.5 |
-| Empty to full | about 23 days | 4.1 h meditating | 3.8 h meditating |
-| Standard potion (one per hour) | 1,051,341 | 1,314,176 | 1,209,035 |
+| **Maximum** | **3,818,310** | **5,311,575** | **4,546,433** |
+| Calculated from | Vitality 381,831 × 10 | Wisdom 424,926 × 12.5 | Endurance 395,342 × 11.5 |
+| Empty to full | about 24 days | 4.1 h meditating | 3.8 h meditating |
+| Standard potion (one per hour) | 1,145,493 | 1,593,473 | 1,363,930 |
 
 | Recovery | Per second | Per minute | Per hour |
 |---|---:|---:|---:|
-| Health, above 50% | 2.55 | 153.1 | 9,187 |
-| Health, 25% to 50% | 1.91 | 114.8 | 6,890 |
-| Health, below 25% | 1.02 | 61.2 | 3,674 |
-| Mana, awake (including combat) | 99.8 | 5,986 | 359,139 |
-| Mana, asleep | 299.3 | 17,957 | 1,077,417 |
-| Mana, meditating | 299.3 | 17,957 | 1,077,417 |
+| Health, above 50% | 2.65 | 158.8 | 9,531 |
+| Health, 25% to 50% | 1.99 | 119.1 | 7,148 |
+| Health, below 25% | 1.06 | 63.5 | 3,812 |
+| Mana, awake (including combat) | 121.3 | 7,280 | 436,780 |
+| Mana, asleep | 364.0 | 21,839 | 1,310,340 |
+| Mana, meditating | 364.0 | 21,839 | 1,310,340 |
 | Stamina, active or in combat | 0 | 0 | 0 |
-| Stamina, at rest | 97.3 | 5,841 | 350,445 |
-| Stamina, asleep | 292.0 | 17,522 | 1,051,335 |
-| Stamina, meditating | 292.0 | 17,522 | 1,051,335 |
+| Stamina, at rest | 109.8 | 6,589 | 395,342 |
+| Stamina, asleep | 329.4 | 19,767 | 1,186,026 |
+| Stamina, meditating | 329.4 | 19,767 | 1,186,026 |
 
-- **Spending:** 1 Mana unit = 35,045 Mana; 1 Exertion unit = 36,552 Stamina. Fighting without skills costs 50.77 Stamina a second, 3,046 a minute, 182,760 an hour.
+- **Spending:** 1 Mana unit = 42,493 Mana; 1 Exertion unit = 39,636 Stamina (scaled from the 21 Nov units by Wisdom and by Strength + Agility). Fighting without skills costs 55.05 Stamina a second, 3,303 a minute, 198,180 an hour.
 - **Health when hurt:** slower, as the table shows. Sleep and meditation do not speed it up.
 - **Assumptions:** basic Meditate (× 3); none of Phill's own skills are applied; normal mana density.
 - **Rules, costs and potions:** `character_sheets/system_profiles/00_RESOURCE_SYSTEM_HOUSE_RULE.md`.
@@ -238,18 +258,18 @@ Percentage stack: base ×3.35 (10 + 30 + 10 + 5 + 30 + **150** percent, the last
 
 | Upkeep, as a share of waking Mana recovery | Per second | Per minute | Per hour | What it means for Phill |
 |---|---:|---:|---:|---|
-| 1% | 1.00 | 60 | 3,591 | Invisible. |
-| 5% | 4.99 | 299 | 17,957 | Background noise. |
-| 10% | 9.98 | 599 | 35,914 | **Worth noting.** Refill from empty takes about 13.6 hours awake instead of 12.2. |
-| 25% | 24.94 | 1,496 | 89,785 | Clearly felt over a long day or a multi-day hunt. |
-| 50% | 49.88 | 2,993 | 179,570 | **A real cost.** Mana recovery is halved while the item is on. |
-| 100% | 99.76 | 5,986 | 359,139 | Break-even: the pool never refills while awake. |
-| 200% | 199.52 | 11,971 | 718,278 | A full pool runs dry in about 12.2 hours with no other spending. |
+| 1% | 1.21 | 73 | 4,368 | Invisible. |
+| 5% | 6.07 | 364 | 21,839 | Background noise. |
+| 10% | 12.13 | 728 | 43,678 | **Worth noting.** Refill from empty takes about 13.5 hours awake instead of 12.2. |
+| 25% | 30.33 | 1,820 | 109,195 | Clearly felt over a long day or a multi-day hunt. |
+| 50% | 60.67 | 3,640 | 218,390 | **A real cost.** Mana recovery is halved while the item is on. |
+| 100% | 121.33 | 7,280 | 436,780 | Break-even: the pool never refills while awake. |
+| 200% | 242.66 | 14,560 | 873,560 | A full pool runs dry in about 12.2 hours with no other spending. |
 
 - **Rule of thumb:** under about 1 Mana a second is not worth tracking; about 10 a second is worth noting; about 50 a second is a real constraint.
 - **Items stack.** Add the upkeep of everything left on, including the seven set frameworks, before reading the table.
 - **Combat spending is far larger.** Holding a combat domain costs about 110 to 220 Mana a second and one Minor skill 3,300 to 13,100, so upkeep matters mostly for things left on all day.
-- **Meditating triples recovery** to 64.2 a second, so upkeep that breaks even while awake is still covered.
+- **Meditating triples recovery** to 364.0 a second, so upkeep that breaks even while awake is still covered.
 - **Save-state refresh overrides this.** He can restore his Mana reserve to full from his save state, repeatedly, with no limit found (`07b_Mechanics_Reference.md`, 27 Oct). Upkeep then only limits what he can sustain between refreshes, or matters if something blocks the refresh.
 - **Precedent:** the Odyssey Suit's sustained full-body phasing is covered by the suit's own recharge plus about 10 Mana a second from Phill (owner ruling, 16 Nov 2026; table below).
 - No item in the Primal Hunter reference corpus has a stated passive Mana upkeep on its wearer, so any such cost is a story invention.
@@ -273,7 +293,7 @@ Percentage stack: base ×3.35 (10 + 30 + 10 + 5 + 30 + **150** percent, the last
 
 ### 1.3 Transcendent abilities
 
-**Count: ten** ([The Forged Origin] added 20 Nov). Ordering of the later ones: [Precognative Analysis] sixth, [Wounds the Soul Remembers] seventh, [Instincts of the Unwritten Hunt] eighth, [Stride Through Cause and Connection] ninth, [The Forged Origin] tenth.
+**Count: eleven** ([That Which Was Shall Be Again] added 26 Nov, §1.21; ten before; [The Forged Origin] added 20 Nov). Ordering of the later ones: [Precognative Analysis] sixth, [Wounds the Soul Remembers] seventh, [Instincts of the Unwritten Hunt] eighth, [Stride Through Cause and Connection] ninth, [The Forged Origin] tenth.
 
 #### Mechanical update (10 Oct)
 - Confirmed Transcendences remain **9**; stable demonstrated cognition remains **1,024 concurrent threads**. *(Superseded 27 October: comfortable capacity is now 2,048 threads, each about twice as fast; 1,024 was his earlier comfortable configuration.)*
@@ -726,7 +746,7 @@ At Miranda's Haven meeting Phill deliberately used existing presentation/illusio
 
 **Purpose:** A load-bearing living mechanical reference for Phill (Mirael "Mira" Fen's partner). **Section 1 is maintained as the actual current mechanical state; Section 2 preserves chronological progression/history.** Future sessions should not need to layer later sync addenda over a stale Section 1.
 
-**Currency:** Section 1 is the reconciled current state. Mechanical values were last reconciled on 21 Nov (A-grade: Eidolon (A) 500 / Assassin of the Unseen Conclusion 500 / Maker of Independent Foundations 500; native 3,131,268, effective 3,191,485); the 2 Nov B-grade figures are in `reference/Phill_Stat_Sheet_History.md`. The Transcendence count is 10 and equipment is unchanged; later sessions added demonstrated technique only (§1.15, `07b`). Older source-coverage gaps remain (listed in the ledger). Dated change notes ("currentization" entries) and superseded tables were moved verbatim to `reference/Phill_Stat_Sheet_History.md`.
+**Currency:** Section 1 is the reconciled current state. Mechanical values were last reconciled on 26 Nov (Eidolon (A) 521 / Assassin of the Unseen Conclusion 501 / Maker of Independent Foundations 541; native 3,597,539, effective 3,657,756; §1.2 Reconciliation 4; the 21 Nov values were native 3,131,268, effective 3,191,485); the 2 Nov B-grade figures are in `reference/Phill_Stat_Sheet_History.md`. The Transcendence count is 11 (§1.21) and equipment is unchanged; later sessions added demonstrated technique only (§1.15, `07b`). Older source-coverage gaps remain (listed in the ledger). Dated change notes ("currentization" entries) and superseded tables were moved verbatim to `reference/Phill_Stat_Sheet_History.md`.
 
 **Source priority used to build this file** (per project instruction, highest to lowest):  
 1. `Phill_Current_Skill_Sheet_AI_Reference.md` — authoritative for the END STATE (Section 1). Every explicit value there is treated as canon and was not recalculated.  
@@ -739,6 +759,8 @@ Where sources disagree on an intermediate value, the disagreement is noted rathe
 ---
 
 ### 1.14 Personal Authority
+
+**Update 26 Nov:** the Authority matured and is named **[Sovereignty of Choice]** (§1.21); the material below is the history of the nascent stage.
 
 #### Nascent Personal Authority — Principle-Bound
 Phill has demonstrated direct, unstructured **Authority** expression distinct from ordinary mana, intent, affinity, skill, connection and conceptual-understanding channels. Its source is Phill's own Record-derived standing expressed through understanding/intent; discovery did **not** establish an external investiture, new affinity, Domain, Title or discrete System skill.
@@ -831,6 +853,16 @@ The four upgrades above are current canon, sourced to on-page resolution and own
 - **Time magic:** first lessons with Aeon (`TX-ASC-20261123-015`, `-016`): a sphere of pure Time mana, 100,000 threads on analysis; Aeon distinguishes Time affinity from Phill's causal Authority. No Time skill is gained yet; an OOC lore review suggests he should learn fast. Aeon's project with him is a **Personal Temporal Reference Frame** (a temporal rate that follows the authorised person; trials at 2:1, 10:1 then 300:1; return path required).
 
 ---
+
+### 1.21 Sovereignty of Choice and the 26 Nov progression
+**Sources:** `TX-ASC-20261126-002`–`-020`, callbacks 322–328; `EXP-ASC-0252`..`0263`. **Levels and attributes:** reconciled the same day in §1.2 (Reconciliation 4, 26 Nov): native 3,597,539, effective 3,657,756 (Race +21, Class +1, Profession +41 levels at the established per-level growth).
+- **Personal Authority:** [Sovereignty of Choice] — **no longer Nascent** (foundational principle "A Path Is Not Permission"). It lets Phill establish a truth about his own existence or, with consent or established standing, another's, resisted in proportion to the weight of the existing Records (immense against Villy, none over his own jurisdiction).
+- **Levels (26 Nov):** Race 500 → 501 → 506 → 521, Class 500 → 501, Profession 500 → 501 → 511 → 541. Race level is the **average of Class and Profession**. Exceptional awards: +10 Profession (forging [The Sovereign Inheritance] for Caleb); +30 Profession (a Divine-grade elixir created at A-grade). The owner calls the direct level raises exceptional applications of Sovereignty of Choice, not ordinary System progression.
+- **Skill evolutions:** [Arsenal of the Desolate Hunter] (Ancient) → **[The Arsenal of Unrestricted Expression]** (Sacred): weapon-based skills may be expressed through any suitable medium, preserving mastery. [Relentless Hunt] (Ancient) → **[The Hunt That Transcends the Journey]** (Divine): Hunting Momentum survives interruptions, transformations and concurrent bodies.
+- **Transcendence 11 — [That Which Was Shall Be Again]** (from [Repair Through Continuity], Legendary → Transcendent): restores the actual existence of any entity, object, structure, principle or phenomenon (including the dead and the annihilated) through its historical, conceptual or causal identity, without temporal reversal; the restored subject is the original, independent afterwards, and Phill gains no ownership or authority over it. Original price: each restoration costs an equivalent portion of Phill's accumulated Records. **The price is severed** with [Desolation of Connection] and Authority (`-006` 0004); he restored a dead Minaga. It also restores unrealised possibilities and failed creations (`EXP-ASC-0258`..`0260`): the result carries the Records of success without the knowledge of how.
+- **Creation by assertion:** a shadow ball became a living frog (Professor Ribbit), who can speak, wear clothes and has a level and a fly-catching skill; objects with inherent properties (egg series, motivational pen, reproachful duck, Rock of Valdemar); consent governs (`EXP-ASC-0253`, `-0262`, `-0263`).
+- **Bloodline craft:** [The Sovereign Inheritance] (Caleb, Unique Forged; see `01`); Phill has now designed Dina's, Caleb's and his own Bloodlines.
+- **Eidolon notes:** the Eidolic language; thirteen other forms beyond the humanoid Aspect; Eidolon physiology is immune to conventional poisons including alcohol; Race growth is not independent of Class and Profession.
 
 ## SECTION 2 — History
 

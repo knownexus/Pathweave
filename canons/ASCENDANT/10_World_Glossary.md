@@ -708,3 +708,6 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 
 ## Additions — 25 November 2026 (evening)
 - **VASC** — proposed Vex Accreditation and Standards Council. **Vex Certified …** — proposed qualifications. **Battle trance** — Phill's unthinking combat state. **Minaga's labyrinth** — six doors, a Mirror Gallery and a "seventh room".
+
+## Additions — 26 November 2026
+- **Sovereignty of Choice** — Phill's mature Personal Authority. **Professor Ribbit** — the frog. **Timeperware** — stasis tupperware. **Valdebear** — Valdemar's teddy. **The Rock of Valdemar** — an insurmountable pebble-sized rock. **[The Sovereign Inheritance]** — Caleb's Bloodline. **Eidolic** — the racial language.

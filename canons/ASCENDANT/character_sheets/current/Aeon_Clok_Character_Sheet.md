@@ -68,3 +68,6 @@ Established Vex icon: **⏳** (`> ⏳ **Aeon:** text`).
 
 ## 25 November (evening) — ALT-SYNC-20261125-161
 - Runs Phill's temporal-dependence experiments; observes an Eidolic extension with no detectable intrinsic temporal signature ("not temporal stasis"). Callback 321.
+
+## 26 November — ALT-SYNC-20261126-165
+- Contested Phill's independent frame with his own Authority and lost ground to the matured [Sovereignty of Choice]; examined an atemporal extension and the restoration of unrealised possibilities (two pens). Callbacks 322, 326.

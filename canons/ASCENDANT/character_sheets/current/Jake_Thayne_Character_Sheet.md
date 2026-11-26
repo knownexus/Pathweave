@@ -180,3 +180,6 @@ Apply the current Character Bible and Relationship Map identity/relationship loc
 
 ## 25 November (evening) — ALT-SYNC-20261125-161
 - Eliminated in the assassin-hunt exercise (two B-grade attacks merged on contact); researches emergent magical interactions with Phill and Artemis. Callbacks 320.
+
+## 26 November — ALT-SYNC-20261126-165
+- Phill gave Jake one class level by Authority across the time dilation (he said 'What the fuck?'); learned of the restoration Transcendence, the frog and Phill's Eidolon forms. Callbacks 324, 328.

@@ -22,7 +22,7 @@ locations:
   - {id: LOC-phill-library, name: the Library, aliases: [Phill's library, the library], parent: LOC-phill-facility, kind: room, status: established, source: "Project Vanguard research; 300:1"}
   - {id: LOC-training-hall, name: the training hall, aliases: [training hall, Phill's training room], parent: LOC-phill-facility, kind: room, status: established, source: "TX-ASC-20261124-026; 300:1"}
   - {id: LOC-research-corridor, name: the research corridor, parent: LOC-phill-facility, kind: area, status: established, source: "reference/Phill_Private_Library_and_Research_Facility.md"}
-  - {id: LOC-phill-alchemy-lab, name: Phill's alchemy lab, parent: LOC-phill-facility, kind: room, status: established, source: "reference/Phill_Private_Library_and_Research_Facility.md"}
+  - {id: LOC-phill-alchemy-lab, name: Phill's alchemy lab, aliases: [Phill's personal laboratory, Phill's laboratory, Phill's personal lab], parent: LOC-phill-facility, kind: room, status: established, source: "reference/Phill_Private_Library_and_Research_Facility.md"}
   - {id: LOC-botanical-garden, name: the botanical garden, aliases: [hydroponics garden], parent: LOC-phill-facility, kind: room, status: established, source: "reference/Phill_Private_Library_and_Research_Facility.md"}
   - {id: LOC-visitors-wing, name: the visitors wing, aliases: [the family suite], parent: LOC-phill-facility, kind: area, status: established, source: "reference/Phill_Private_Library_and_Research_Facility.md"}
   # ---- Divine Realms
@@ -45,7 +45,7 @@ locations:
   - {id: LOC-iron-quarter-workshop, name: Brynja's workshop, aliases: [the Iron Quarter workshop, the inspection table], parent: LOC-iron-quarter, kind: building, status: established, source: "TX-ASC-20261125-009..010", note: "Where Vanguard was inspected; exact venue label not given."}
   - {id: LOC-valhal-academy, name: the Valhal Academy, aliases: [the Academy, Academy, Valhal's Academy], parent: LOC-valhal, kind: building, status: established, source: "valhal/04; TX-ASC-20261125-011.."}
   - {id: LOC-academy-reception-hall, name: the Academy's welcoming reception hall, aliases: [the reception hall, the Academy reception, the Academy's reception hall, the welcoming reception, welcoming reception hall], parent: LOC-valhal-academy, kind: room, status: established, source: "TX-ASC-20261125-003; -019..020; -001..004"}
-  - {id: LOC-academy-training-grounds, name: the Academy training grounds, aliases: [the training grounds], parent: LOC-valhal-academy, kind: area, status: established, source: "TX-ASC-20261125-023"}
+  - {id: LOC-academy-training-grounds, name: the Academy training grounds, aliases: [the training grounds, Valhal training grounds], parent: LOC-valhal-academy, kind: area, status: established, source: "TX-ASC-20261125-023"}
   - {id: LOC-academy-reinforced-arena, name: the reinforced arena, aliases: [the arena at the Academy], parent: LOC-valhal-academy, kind: area, status: established, source: "TX-ASC-20261125-024..025"}
   - {id: LOC-academy-assessment-space, name: the assessment space, aliases: [the admissions assessment space], parent: LOC-valhal-academy, kind: room, status: established, source: "TX-ASC-20261125-012"}
   - {id: LOC-academy-common-room, name: the student common room, aliases: [the common room], parent: LOC-valhal-academy, kind: room, status: established, source: "TX-ASC-20261125-013"}
@@ -66,6 +66,8 @@ locations:
   - {id: LOC-north-terrace-gardens, name: North Terrace Gardens, parent: LOC-valhal, kind: venue, status: design, source: "valhal/03"}
   - {id: LOC-wayfarers-rest, name: The Wayfarer's Rest, parent: LOC-valhal-great-gate, kind: venue, status: design, source: "valhal/03"}
   - {id: LOC-common-table-courtyard, name: Common Table Courtyard, parent: LOC-hearth-quarter, kind: venue, status: design, source: "valhal/03"}
+  - {id: LOC-duskleaf-lab, name: Duskleaf's laboratory, aliases: [Duskleaf's lab], kind: building, status: established, source: "TX-ASC-20261126-015..017", note: "Reached by portal from Phill's alchemy lab; parent place not stated."}
+  - {id: LOC-viridias-office, name: Viridia's office, parent: LOC-order-of-the-malefic-viper, kind: room, status: established, source: "TX-ASC-20261126-019"}
   # ---- other realms (place-level detail not yet indexed; add children as scenes use them)
   - {id: LOC-nevermore, name: Nevermore, aliases: [the Nevermore], kind: realm, status: established, source: "canon"}
   - {id: LOC-court-of-shadows, name: the Court of Shadows, aliases: [Court of Shadows, the Court], kind: realm, status: established, source: "court_of_shadows/"}

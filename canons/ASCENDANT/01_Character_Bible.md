@@ -2034,3 +2034,10 @@ Sources: `TX-ASC-20261108-001`–`-006` (owner export, 551 msgs; callbacks 163�
 - **Bill:** honest with Hilda about being Phill; wants to be treated no differently in class; tells her he is not romantically interested in Ingrid and will say so.
 - **Phill:** fights Valdemar for joy; battle trance ("not over-thinking and letting your body react"); Eidolon physiology immune to conventional poisons including alcohol.
 - **Valdemar:** fights at any grade for the fun of it; wants a rematch; takes a loss with an extravagant bow.
+
+## Currentization — ALT-SYNC-20261126-165 (sources `TX-ASC-20261126-001`–`-020`, callbacks 322–328)
+- **Phill:** treats absurd experiments as tacit approval ("if no one says maybe don't do that"); jokes about becoming "Q"; careful about consent (asks the pebble, the Minagas, the frog's hat); wants to keep the resurrection private; gives gifts with absurd intrinsic qualities (concerning egg, reproachful duck, Valdebear).
+- **Caleb:** thrilled and a little overwhelmed; treats Phill's feats as family business; keeps Phill's security-review rivalry.
+- **Duskleaf:** stern, curious alchemist who treats alchemy as his Path; gives no ground to a method he cannot repeat but will research it.
+- **Professor Ribbit:** the frog Phill created; polite, takes notes, wears a hat and waistcoat.
+- **Bill:** keeps living separately; Ingrid wants to be just friends (he does not know yet).

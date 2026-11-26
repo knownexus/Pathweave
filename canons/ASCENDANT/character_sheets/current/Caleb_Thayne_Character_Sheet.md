@@ -132,3 +132,6 @@ Established Vex icon: **⚖️** (`> ⚖️ **Caleb:** text`).
 
 ## 16–17 November (continued) — ALT-SYNC-20261117-142 (sources `TX-ASC-20261117-002`–`-006`, callbacks 251–253)
 - **Learned that Saelira and Aven were resurrected** (owner: he hadn't known). Acted as the legal voice in the Valemont bit.
+
+## 26 November — ALT-SYNC-20261126-165
+- Caleb now has the Bloodline [The Sovereign Inheritance] (Unique, Forged by Phill, 26 Nov); keeps the Tenlucis Legacy and Umbra's Blessing; received a Class and a Profession level from Phill; will say outside the family that he always had it; Adam cannot inherit it; Phill has offered a reciprocal Court review. Callbacks 324–325.

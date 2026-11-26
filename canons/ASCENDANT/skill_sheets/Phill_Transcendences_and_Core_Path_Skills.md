@@ -66,3 +66,6 @@ For complete skill inventory, rarities and exact text, consult File 02 rather th
 
 ## ALT-SYNC-20261123-156 — current
 The tenth Transcendence [The Forged Origin] now uses nonconsumed knowledge-borne Records as forging foundation; the first [The Self-Sown Voice] payment remains historical. Its second Unique Forged Bloodline is [The Thousandfold Soul], a single Truesoul across equally genuine bodies with locally locked cognitive threads until physical reunion. [The Hunt Answers All Opposition] replaces [The Hunt Takes What Is Returned] at Transcendent rarity; the confirmed count remains 10. Other newly evolved Sacred combat skills are [The Unbroken War of a Thousand Fangs], [Fangs of the Ruined Foundation], [Arrows of the Unmaking Horizon]. Source-gap `GAP-ASC-20261123-001` remains unresolved.
+
+## ALT-SYNC-20261126-165 — the eleventh Transcendence
+**[That Which Was Shall Be Again]** (from [Repair Through Continuity], 26 Nov): restores any entity, object, structure, principle or phenomenon through its historical, conceptual or causal identity, without temporal reversal; the original returns, independent afterwards, and Phill gains no ownership. Original price (equivalent Records) severed with [Desolation of Connection] and Authority. Used to restore a dead Minaga, unrealised possibilities and failed creations (`02` §1.21).

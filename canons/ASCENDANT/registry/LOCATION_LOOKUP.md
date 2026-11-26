@@ -6,13 +6,15 @@
 
 | Body | Label | Location | Path | Mode |
 |---|---|---|---|---|
-| `BODY-aeon` | Phill – Aeon | `LOC-phill-study` | Phill's private facility > Phill's study | focus |
-| `BODY-villy-minaga` | Phill – Villy and Minaga | `LOC-mirror-gallery` | Villy's Divine Realm > Minaga's labyrinth > the Mirror Gallery | active |
-| `BODY-bill` | Phill – Bill | `LOC-hearth-hall` | Valhal > Hearth Hall | independent |
-| `BODY-mira-art` | Phill – Mira and Art | `LOC-mira-home` | Mira's home | active |
-| `BODY-umbra` | Phill – Umbra | `LOC-hearth-between-worlds` | The Hearth Between Worlds | active |
-| `BODY-eve` | Phill – Eve | `LOC-eve-reading` | reading with Eve | active |
-| `BODY-training-hall` | Phill – training hall | `LOC-training-hall` | Phill's private facility > the training hall | automated |
+| `BODY-bill` | Phill – Bill | `LOC-hearth-hall` | Valhal > Hearth Hall | focus |
+| `BODY-valhal` | Phill – Valhal | `LOC-academy-training-grounds` | Valhal > the Valhal Academy > the Academy training grounds | paused |
+| `BODY-duskleaf` | Phill – Duskleaf | `LOC-duskleaf-lab` | Duskleaf's laboratory | automated |
+| `BODY-temporal-alchemy` | Phill – temporal alchemy | `LOC-phill-alchemy-lab` | Phill's private facility > Phill's alchemy lab | automated |
+| `BODY-minaga-impersonator` | Phill – Minaga | `LOC-phill-alchemy-lab` | Phill's private facility > Phill's alchemy lab | automated |
+| `BODY-caleb` | Phill – Caleb | `LOC-training-hall` | Phill's private facility > the training hall | automated |
+| `BODY-mira-art` | Phill – Mira and Art | `LOC-mira-home` | Mira's home | automated |
+| `BODY-umbra` | Phill – Umbra | `LOC-hearth-between-worlds` | The Hearth Between Worlds | automated |
+| `BODY-eve` | Phill – Eve | `LOC-eve-reading` | reading with Eve | automated |
 | `BODY-library` | Phill – Library | `LOC-phill-library` | Phill's private facility > the Library | automated |
 | `BODY-tonken-wardens` | Phill – Tonken and Wardens | `LOC-hearth-between-worlds` | The Hearth Between Worlds | automated |
 
@@ -22,15 +24,16 @@
 |---|---|---|---|---|---|---|---|
 | `LOC-art-dress-shop` | a dress shop | the dress shop | a dress shop | venue | unstated | — | TX-ASC-20261124-030; Shop not named; location unstated. |
 | `LOC-aeons-study` | Aeon's study | Aeon's lab; Aeon's room | Aeon's study | room | established | — | ALT-CP-20261124-071 roster; earlier lessons; Aeon's own study (owner, 25 Nov). The recent atemporal-extension experiments happen in Phill's study, not here. Its parent realm is not stated. |
+| `LOC-duskleaf-lab` | Duskleaf's laboratory | Duskleaf's lab | Duskleaf's laboratory | building | established | Phill – Duskleaf | TX-ASC-20261126-015..017; Reached by portal from Phill's alchemy lab; parent place not stated. |
 | `LOC-mira-home` | Mira's home | home with Mira; at home with Mira | Mira's home | building | established | Phill – Mira and Art | TX-ASC-20261125-004 0008 |
 | `LOC-nevermore` | Nevermore | the Nevermore | Nevermore | realm | established | — | canon |
 | `LOC-phill-facility` | Phill's private facility | Phill's facility; the research facility; Phill's private library and research facility; home away from home | Phill's private facility | building | established | — | reference/Phill_Private_Library_and_Research_Facility.md |
-| `LOC-phill-alchemy-lab` | Phill's alchemy lab | — | Phill's private facility > Phill's alchemy lab | room | established | — | reference/Phill_Private_Library_and_Research_Facility.md |
-| `LOC-phill-study` | Phill's study | the study; Phill's study in Phill's facility; Phill's facility study | Phill's private facility > Phill's study | room | established | Phill – Aeon | reference/Phill_Private_Library_and_Research_Facility.md; TX-ASC-20261125-039..040; Owner correction 25 Nov: Phill and Aeon are in Phill's study, not Aeon's. Circular study with writing desks; Phill's Desolation dome can hold 300:1 inside it. |
+| `LOC-phill-alchemy-lab` | Phill's alchemy lab | Phill's personal laboratory; Phill's laboratory; Phill's personal lab | Phill's private facility > Phill's alchemy lab | room | established | Phill – temporal alchemy, Phill – Minaga | reference/Phill_Private_Library_and_Research_Facility.md |
+| `LOC-phill-study` | Phill's study | the study; Phill's study in Phill's facility; Phill's facility study | Phill's private facility > Phill's study | room | established | — | reference/Phill_Private_Library_and_Research_Facility.md; TX-ASC-20261125-039..040; Owner correction 25 Nov: Phill and Aeon are in Phill's study, not Aeon's. Circular study with writing desks; Phill's Desolation dome can hold 300:1 inside it. |
 | `LOC-botanical-garden` | the botanical garden | hydroponics garden | Phill's private facility > the botanical garden | room | established | — | reference/Phill_Private_Library_and_Research_Facility.md |
 | `LOC-phill-library` | the Library | Phill's library; the library | Phill's private facility > the Library | room | established | Phill – Library | Project Vanguard research; 300:1 |
 | `LOC-research-corridor` | the research corridor | — | Phill's private facility > the research corridor | area | established | — | reference/Phill_Private_Library_and_Research_Facility.md |
-| `LOC-training-hall` | the training hall | training hall; Phill's training room | Phill's private facility > the training hall | room | established | Phill – training hall | TX-ASC-20261124-026; 300:1 |
+| `LOC-training-hall` | the training hall | training hall; Phill's training room | Phill's private facility > the training hall | room | established | Phill – Caleb | TX-ASC-20261124-026; 300:1 |
 | `LOC-visitors-wing` | the visitors wing | the family suite | Phill's private facility > the visitors wing | area | established | — | reference/Phill_Private_Library_and_Research_Facility.md |
 | `LOC-eve-reading` | reading with Eve | Eve's reading room | reading with Eve | unspecified | unstated | Phill – Eve | TX-ASC-20261124-012 0006; Where Phill and Eve read is not stated; replace with a real place when known. |
 | `LOC-altmar-empire` | the Altmar Empire | Altmar Empire | the Altmar Empire | realm | established | — | canon |
@@ -45,6 +48,7 @@
 | `LOC-wayhouse` | The Wayhouse | the transit house | The Hearth Between Worlds > The Wayhouse | building | established | — | TX-ASC-20261124-026 |
 | `LOC-holy-church` | the Holy Church | Holy Church | the Holy Church | realm | established | — | canon |
 | `LOC-order-of-the-malefic-viper` | the Order of the Malefic Viper | the Order; Order of the Malefic Viper | the Order of the Malefic Viper | realm | established | — | canon |
+| `LOC-viridias-office` | Viridia's office | — | the Order of the Malefic Viper > Viridia's office | room | established | — | TX-ASC-20261126-019 |
 | `LOC-pantheon-of-life` | the Pantheon of Life | Pantheon of Life | the Pantheon of Life | realm | established | — | TX-ASC-20261124-029..030 |
 | `LOC-valhal` | Valhal | Valhal city; the capital of Valhal | Valhal | city | established | — | valhal/00_VALHAL_INDEX.md; TX-ASC-20261125-005.. |
 | `LOC-hearth-hall` | Hearth Hall | Hearth Hall, Valhal | Valhal > Hearth Hall | building | established | Phill – Bill | TX-ASC-20261125-014; Student residence five minutes from the Academy. |
@@ -69,7 +73,7 @@
 | `LOC-open-hand-provisioners` | The Open Hand Provisioners | — | Valhal > The Open Hand Provisioners | venue | design | — | valhal/03 |
 | `LOC-provisions-market` | the provisions market | Valhal's provisions market | Valhal > the provisions market | venue | established | — | TX-ASC-20261125-016 |
 | `LOC-valhal-academy` | the Valhal Academy | the Academy; Academy; Valhal's Academy | Valhal > the Valhal Academy | building | established | — | valhal/04; TX-ASC-20261125-011.. |
-| `LOC-academy-training-grounds` | the Academy training grounds | the training grounds | Valhal > the Valhal Academy > the Academy training grounds | area | established | — | TX-ASC-20261125-023 |
+| `LOC-academy-training-grounds` | the Academy training grounds | the training grounds; Valhal training grounds | Valhal > the Valhal Academy > the Academy training grounds | area | established | Phill – Valhal | TX-ASC-20261125-023 |
 | `LOC-academy-reception-hall` | the Academy's welcoming reception hall | the reception hall; the Academy reception; the Academy's reception hall; the welcoming reception; welcoming reception hall | Valhal > the Valhal Academy > the Academy's welcoming reception hall | room | established | — | TX-ASC-20261125-003; -019..020; -001..004 |
 | `LOC-academy-assessment-space` | the assessment space | the admissions assessment space | Valhal > the Valhal Academy > the assessment space | room | established | — | TX-ASC-20261125-012 |
 | `LOC-academy-reinforced-arena` | the reinforced arena | the arena at the Academy | Valhal > the Valhal Academy > the reinforced arena | area | established | — | TX-ASC-20261125-024..025 |
@@ -78,5 +82,5 @@
 | `LOC-artemis-home` | Artemis and Phill's Divine-Realm home | Artemis's home; the Divine-Realm home | Villy's Divine Realm > Artemis and Phill's Divine-Realm home | building | established | — | reference/Divine_Realm_Homes.md |
 | `LOC-minagas-labyrinth` | Minaga's labyrinth | Minaga's experimental labyrinth; the labyrinth | Villy's Divine Realm > Minaga's labyrinth | area | established | — | TX-ASC-20261125-037..040 |
 | `LOC-labyrinth-start-chamber` | the labyrinth's starting chamber | the circular starting chamber; the starting chamber | Villy's Divine Realm > Minaga's labyrinth > the labyrinth's starting chamber | room | established | — | TX-ASC-20261125-037 |
-| `LOC-mirror-gallery` | the Mirror Gallery | Mirror Gallery; Minaga's labyrinth (Mirror Gallery) | Villy's Divine Realm > Minaga's labyrinth > the Mirror Gallery | room | established | Phill – Villy and Minaga | TX-ASC-20261125-039..040 |
+| `LOC-mirror-gallery` | the Mirror Gallery | Mirror Gallery; Minaga's labyrinth (Mirror Gallery) | Villy's Divine Realm > Minaga's labyrinth > the Mirror Gallery | room | established | — | TX-ASC-20261125-039..040 |
 | `LOC-labyrinth-seventh-room` | the seventh room | seventh room | Villy's Divine Realm > Minaga's labyrinth > the seventh room | room | established | — | TX-ASC-20261125-038 0003; Phill says he stands in it; Minaga says 'getting warmer', so its status is disputed. |

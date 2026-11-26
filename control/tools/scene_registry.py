@@ -276,7 +276,7 @@ def render_bundle(reg: Registry) -> str:
 
 def render_block(reg: Registry, info) -> str:
     fb = next(b for b in reg.bodies.values() if b["mode"] == "focus")
-    present = ["CHR-phill"] + [c for c in fb.get("with", []) if c != "CHR-phill"]
+    present = fb.get("present") or (["CHR-phill"] + [c for c in fb.get("with", []) if c != "CHR-phill"])
     lines = ["scene:", f"  checkpoint: {info['checkpoint']}", f"  location_id: {fb['location']}",
              f"  focus_body: {fb['id']}", f"  present: [{', '.join(present)}]", f"  endpoint: {info['saved_endpoint']}"]
     return "\n".join(lines) + "\n"

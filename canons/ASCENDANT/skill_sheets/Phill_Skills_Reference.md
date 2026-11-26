@@ -562,3 +562,9 @@ These are inherent abilities or techniques, not skills; they are listed so nobod
 - **Limits:** understanding required; cannot copy affinities, Records, Bloodlines, System skills, divine authority or Time authority; no stat change. See `02` §1.20.
 
 - **Time rates (owner, 24 Nov):** bodies in different time rates exchange buffered digests rather than live awareness; labels `Phill – <person or place>`; full rules `07a` §27.
+
+## 26 November — ALT-SYNC-20261126-165 (`02` §1.21)
+- **[The Arsenal of Unrestricted Expression]** (Sacred; from [Arsenal of the Desolate Hunter]): weapon-based skills may manifest through any suitable medium (physical, magical, spiritual, conceptual, or an extension of himself) while keeping mastery and Records.
+- **[The Hunt That Transcends the Journey]** (Divine; from [Relentless Hunt]): Hunting Momentum accumulates through genuine pursuit and survives interruption, transformation, displacement and method changes; concurrent bodies contribute to the same pursuit.
+- **[That Which Was Shall Be Again]** (Transcendent, the eleventh; from [Repair Through Continuity]): restore the actual existence of anything through its historical, conceptual or causal identity; price severed.
+- **Personal Authority [Sovereignty of Choice]** is mature (not nascent).

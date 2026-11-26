@@ -122,3 +122,8 @@ Do not infer mechanics from descriptive prose when File 02 has an explicit value
 
 ## Update — multiple bodies (24 Nov 2026)
 - Labels `Phill – <person or place>`; Body roster in `00_CURRENT_STATE.md`; buffered digests across time rates; focus and commands (`[[bodies]]`, `((focus Phill – X))`). Rules: `07a` §27, `control/00c` §7b.
+
+## Update — 26 November 2026
+- Levels: Race 521 (average of Class and Profession), Class 501, Profession 541. Attributes reconciled (`02` §1.2, Reconciliation 4): native 3,597,539, effective 3,657,756.
+- Authority [Sovereignty of Choice] (mature): grants and removes levels (consent; resistance scales with the existing Records), makes constructs into living beings, gives objects inherent properties; consent governs.
+- Transcendence 11 [That Which Was Shall Be Again] restores the dead and unrealised possibilities; price severed. Race level is not independently earned.
