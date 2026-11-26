@@ -7,6 +7,8 @@
 
 **Voice blocks:** `00_VOICE_BLOCKS.md` is the canonical record of how characters sound (Valdemar, Umbra, Villy, Phill, Jake, Caleb, Artemis, Mira, Art, Eve, Aeon, Miranda, Arnold, Meira (book-derived); recurring cast: Saelira, Aven, Novi, Minaga, Morenaga, Wyrmgod, Viridia, Runa, Eirik, Maja, Adam, Steve; Dina, from canon research). Load it for every character present in a scene (`07a` §26).
 
+**Book-canon character documents:** `reference/Primal_Hunter_Characters/` holds source-novel Character, Voice and Reference files for 65 book characters (index: its `README.md`). They are reference material, not roleplay sheets, and do not override these sheets or `00_VOICE_BLOCKS.md`; `reference/Primal_Hunter_Characters/PROPOSED_ROLEPLAY_EDITS.md` records the edits already applied from them.
+
 **Purpose:** fast-reference mirrors for frequent recurring characters. These files are convenience views, not a new canon tier.
 
 ## Authority  

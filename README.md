@@ -25,6 +25,7 @@ The live movable story-canon pointer is stored in `control/branch_registry.yaml`
 - `chapters/` — historical chapter evidence
 - `history/` — forensic/history material
 - `reference/` — Primal Hunter reference corpus
+  - `reference/Primal_Hunter_Characters/` — source-novel character, voice and reference documents for 65 book characters (`README.md` is the index; separate from the roleplay sheets)
 
 `control/branch_registry.yaml` is the repository router and contains the movable `primary` pointer plus branch paths.
 
