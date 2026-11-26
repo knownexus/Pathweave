@@ -70,7 +70,7 @@
 | 54 | [Christen](54_Christen/) | Neil's party |
 | 55 | [Levi](55_Levi/) | Neil's party |
 | 56 | [Gwyndyr](56_Gwyndyr/) | Archery/fire god |
-| 57 | [Nature s Attendant](57_Nature_s_Attendant/) | Nature's Attendant |
+| 57 | [Nature's Attendant (Tonken)](57_Nature_s_Attendant/) | Pantheon of Life god; Dina's grandfather |
 | 58 | [Aeon Clok](58_Aeon_Clok/) | Primordial of Time |
 | 59 | [Phillip](59_Phillip/) | Fort leader |
 | 60 | [Arthur](60_Arthur/) | Jacob's father |
