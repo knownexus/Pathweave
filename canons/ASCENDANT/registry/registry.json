@@ -780,6 +780,14 @@
       "sheet": "character_sheets/current/Dina_Character_Sheet.md"
     },
     {
+      "id": "CHR-duskleaf",
+      "name": "Duskleaf",
+      "aliases": [
+        "Grand Elder Duskleaf"
+      ],
+      "sheet": "character_sheets/current/Duskleaf_Character_Sheet.md"
+    },
+    {
       "id": "CHR-erik",
       "name": "Erik",
       "aliases": [],
