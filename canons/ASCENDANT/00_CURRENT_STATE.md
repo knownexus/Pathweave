@@ -4,10 +4,10 @@
 
 
 **Current checkpoint:** `ALT-CP-20261127-076` — Hearth Hall (the active scene); Phill's other bodies are elsewhere
-**Latest sync attempt:** `ALT-SYNC-20261127-167` — PARTIAL (owner exports `TX-ASC-20261127-001`..`-031` indexed; older provenance remains unresolved).
+**Latest sync attempt:** `ALT-SYNC-20261127-167` — PARTIAL (owner exports `TX-ASC-20261127-001`..`-032` indexed; older provenance remains unresolved).
 **Last complete safe-canon sync:** `ALT-SYNC-20261022-033`.
-**Saved endpoint:** `TX-ASC-20261127-031` msg 0064, **Hearth Hall**. Phill – Bill, Ingrid, Erik, Lyrien and Elowen are in the Courtyard Twelve lounge playing Liar's Hand after dinner; Erik's cards have just been revealed (2♣, A♥). Phill's other bodies are elsewhere (see below).
-**Provenance:** exact indexed transcripts `TX-ASC-20261126-001`..`-020` (callbacks 322–328), `TX-ASC-20261127-001`..`-020` (callbacks 329–334) and `-021`..`-031` (live capture `CAP-ASC-20261127-000170` and the "Family Reassurance Dialogue" export; callbacks 335–337), continuing `ALT-CP-20261124-071`.
+**Saved endpoint:** `TX-ASC-20261127-032` msg 0002, **Hearth Hall**. Phill – Bill, Ingrid, Erik, Lyrien and Elowen are in the Courtyard Twelve lounge playing Liar's Hand after dinner; Bill has just Identified Lyrien's card (8♥, falsely declared as one three). Phill's other bodies are elsewhere (see below).
+**Provenance:** exact indexed transcripts `TX-ASC-20261126-001`..`-020` (callbacks 322–328), `TX-ASC-20261127-001`..`-020` (callbacks 329–334) and `-021`..`-032` (live capture `CAP-ASC-20261127-000170` and the "Family Reassurance Dialogue" export; callbacks 335–337), continuing `ALT-CP-20261124-071`.
 
 ## Resume instruction — ALT-SYNC-20261127-167
 
@@ -24,7 +24,7 @@
 | Label | Threads | Bodies | Where | Time rate | With | Doing | Mode | Last message |
 |---|---:|---:|---|---|---|---|---|---|
 | Phill – Umbra | 2,048 | 1 | The Hearth Between Worlds | 1:1 | Umbra, Novi, Aven, Villy, Valdemar (family lounge) | the family pile after the reception | automated | `TX-ASC-20261127-022` 0010 |
-| Phill – Bill | 2,048 | 1 | Hearth Hall | 1:1 | Ingrid, Erik, Lyrien, Elowen | Liar's Hand in the lounge | focus | `TX-ASC-20261127-031` 0064 |
+| Phill – Bill | 2,048 | 1 | Hearth Hall | 1:1 | Ingrid, Erik, Lyrien, Elowen | Liar's Hand in the lounge | focus | `TX-ASC-20261127-032` 0002 |
 | Phill – Valhal | 196,924 | 1 | the Academy training grounds | 1:1 | Valdemar, Gudrun, Villy, Jake, Artemis, Minaga | paused | paused | `TX-ASC-20261126-020 0062` |
 | Phill – Duskleaf | 2,048 | 1 | Duskleaf's laboratory | 1:1 | Duskleaf | modular alchemy research | automated | `TX-ASC-20261126-017 0012` |
 | Phill – temporal alchemy | 2,048 | 1 | Phill's alchemy lab | 1:1 | Aeon (manifestation) | potions that mature without time | automated | `TX-ASC-20261126-017 0032` |
@@ -58,7 +58,7 @@ scene:
   location_id: LOC-hearth-hall
   focus_body: BODY-bill
   present: [CHR-bill, CHR-ingrid, CHR-erik, CHR-lyrien, CHR-elowen]
-  endpoint: TX-ASC-20261127-031#0064
+  endpoint: TX-ASC-20261127-032#0002
 ```
 
-**Exact endpoint** `TX-ASC-20261127-031` msg 0064 (Hearth Hall): Erik turns over his cards, 2♣ and A♥: "Well, I did tell you." Elowen: "I helped!" Phill – Bill's turn. No recap or advancement beyond it.
+**Exact endpoint** `TX-ASC-20261127-032` msg 0002 (Hearth Hall): Lyrien, stroking Elowen's leaves, looks thoroughly defeated by her own teaching after Bill's Identify revealed her declared "one three" was the 8♥. Elowen: "Bill, I think she's being mysterious again." Phill – Bill's turn. No recap or advancement beyond it.

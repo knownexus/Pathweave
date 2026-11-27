@@ -14,7 +14,7 @@ bodies:
     time_rate: "1:1"
     location: LOC-hearth-hall
     mode: focus
-    last_message: TX-ASC-20261127-031 0064
+    last_message: TX-ASC-20261127-032 0002
     with: [CHR-ingrid, CHR-erik, CHR-lyrien, CHR-elowen]
     present: [CHR-bill, CHR-ingrid, CHR-erik, CHR-lyrien, CHR-elowen]
     history:
