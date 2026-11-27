@@ -43,6 +43,17 @@ The `current/` directory is the **single fast-reference route for present portra
 - `current/Duskleaf_Character_Sheet.md` — divine alchemist, Villy's disciple and Meira's patron; owner-approved book-canon portrayal, 26 Nov 2026; voice in `00_VOICE_BLOCKS.md`.
 - `current/Dina_Character_Sheet.md` — Tonken's granddaughter, a dryad druid and Jake's Nevermore friend. **Not yet on page** (meeting Phill 18 Nov to go to his facility); has her own voice block, System profile and `reference/Dina_Visual_Reference.md` (PARTIAL).
 - `current/Ori_and_Vey_Character_Sheet.md` — aware shadows; independent beings, mechanics unverified.
+- `current/Aven_Character_Sheet.md` — Aven (Villy and Saelira's daughter) (27 Nov 2026).
+- `current/Saelira_Character_Sheet.md` — Saelira (Villy's wife) (27 Nov 2026).
+- `current/Maja_Character_Sheet.md` — Maja (Caleb's wife) (27 Nov 2026).
+- `current/Adam_Character_Sheet.md` — Adam (Caleb and Maja's child) (27 Nov 2026).
+- `current/Eryth_Character_Sheet.md` — Eryth (S-grade silver-ringed existence) (27 Nov 2026).
+- `current/Othar_Character_Sheet.md` — Othar (restored authority-wielder) (27 Nov 2026).
+- `current/Vaelith_Character_Sheet.md` — Vaelith (crystalline informant) (27 Nov 2026).
+- `current/Serath_Character_Sheet.md` — Serath (dark blue geometric surfaces) (27 Nov 2026).
+- `current/Elyndra_Character_Sheet.md` — Elyndra (Altmar artificer) (27 Nov 2026).
+- `current/Sten_Character_Sheet.md` — Sten (Physical Cultivation instructor) (27 Nov 2026).
+- `current/Torsten_Character_Sheet.md` — Torsten (Martial Foundations student) (27 Nov 2026).
 - `current/Bill_Character_Sheet.md` — Bill (Phill's separate persona) (25 Nov 2026).
 - `current/Hilda_Character_Sheet.md` — Hilda (Valhal Academy instructor) (25 Nov 2026).
 - `current/Ingrid_Character_Sheet.md` — Ingrid (Team Anxiety) (25 Nov 2026).

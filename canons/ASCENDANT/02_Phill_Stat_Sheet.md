@@ -41,6 +41,7 @@
   - [1.19 Skill evolutions from the Wyrmgod spar (22–23 Nov)](#119-skill-evolutions-from-the-wyrmgod-spar-2223-nov)
   - [1.20 The Thousandfold Soul in use; Time magic (23 Nov)](#120-the-thousandfold-soul-in-use-time-magic-23-nov)
   - [1.21 Sovereignty of Choice and the 26 Nov progression](#121-sovereignty-of-choice-and-the-26-nov-progression)
+  - [1.22 External authority severed; the attempt of 27 Nov](#122-external-authority-severed-the-attempt-of-27-nov)
 - [SECTION 2 — History](#section-2--history)
 
 ---
@@ -863,6 +864,13 @@ The four upgrades above are current canon, sourced to on-page resolution and own
 - **Creation by assertion:** a shadow ball became a living frog (Professor Ribbit), who can speak, wear clothes and has a level and a fly-catching skill; objects with inherent properties (egg series, motivational pen, reproachful duck, Rock of Valdemar); consent governs (`EXP-ASC-0253`, `-0262`, `-0263`).
 - **Bloodline craft:** [The Sovereign Inheritance] (Caleb, Unique Forged; see `01`); Phill has now designed Dina's, Caleb's and his own Bloodlines.
 - **Eidolon notes:** the Eidolic language; thirteen other forms beyond the humanoid Aspect; Eidolon physiology is immune to conventional poisons including alcohol; Race growth is not independent of Class and Profession.
+
+### 1.22 External authority severed; the attempt of 27 Nov
+**Sources:** `TX-ASC-20261127-016`–`-020`, callbacks 334; `FIGHT-ASC-0227`, `EXP-ASC-0267`..`0270`.
+- **Severing external authority:** Phill cut the conceptual connection through which an external authority could impose itself on his own existence (not extended to others). A Divine-grade authority then contested him by consent and produced no effect.
+- **Desolation on an entity:** he consumed the causal existence of the central attacker (Othar) at the reception after offering a choice; he later restored him with [That Which Was Shall Be Again] (price already severed) in a causally sealed space.
+- **Covenants:** he creates temporary, revocable, one-way recollection covenants.
+- **Levels and attributes:** unchanged since 26 Nov (Race 521, Class 501, Profession 541; native 3,597,539).
 
 ## SECTION 2 — History
 

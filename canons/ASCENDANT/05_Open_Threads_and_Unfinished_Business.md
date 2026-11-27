@@ -1249,3 +1249,9 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 - Caleb's court break-in contest (Phill, Jake, Caleb: first to write their name in a judge's office, disguised, no supernatural abilities); Phill's Court standards proposal and Caleb's internal review.
 - A new Vex division for alchemy and replication (board decision after the engagement; Jake missing); Viridia's duck; Professor Ribbit.
 - Bill: breakfast, class, Ingrid's decision, Hilda and Gudrun. Engagement announcement still pending.
+
+## Additions — ALT-SYNC-20261127-166
+- Pancakes tomorrow; Villy's dance lessons; Novi and Aven's snake slippers; Hilda's date; the first-round bet (Ingrid and Bill).
+- The informant behind Vaelith's misinformation and the violet constructs (shared foundational Record; creator unidentified); Serath; whether the constructs' recordings reached anyone.
+- Altmar visit with Phill and Jake (Elyndra); Holy Church medical collaboration; the Order's "dubious" and "blatant" pens; the pebble under a bell jar ("?") in the Order.
+- Phill's Academy application (anonymised); Keth's class run by Jake; Phill's Court contract.

@@ -232,5 +232,6 @@
 | FIGHT-ASC-0224 | Phill (peak D-grade) vs. Valdemar (D-grade): the Vanguard teaching spar | teaching spar | Phill vs. Valdemar | TX-ASC-20261125-023 #0011 |
 | FIGHT-ASC-0225 | Phill (early A-grade, no skills) vs. Valdemar (peak A-grade): the non-Euclidean bout | spar | Phill vs. Valdemar | TX-ASC-20261125-025 #0001 |
 | FIGHT-ASC-0226 | Seven assassin teams of B-grade Phills vs. Jake and Artemis | training hunt | 35 B-grade Phill manifestations vs. Jake and Artemis | TX-ASC-20261125-034 #0015 |
+| FIGHT-ASC-0227 | Phill vs. the central violet entity at the engagement reception | authority duel | Phill vs. the central entity (later restored as Othar) | TX-ASC-20261127-016 #0029 |
 
-226 fights.
+227 fights.

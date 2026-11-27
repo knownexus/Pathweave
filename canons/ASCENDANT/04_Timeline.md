@@ -2038,3 +2038,10 @@ Continuing from CP039 (sources: `TX-ASC-20261108-001`–`-006` (owner export, 55
 4. Possibilities restored; Timeperware; a Divine elixir; Duskleaf.
 5. The egg series; Valhal gifts and the Rock of Valdemar; Bill's morning.
 6. **Endpoint (`ALT-CP-20261126-074`):** Hearth Hall, 07:00 (Phill – Bill).
+
+## 27 November — ALT-SYNC-20261127-166 / ALT-CP-20261127-075 (sources `TX-ASC-20261127-001`–`-020`, callbacks 329–334)
+1. Bill's breakfast, Martial Foundations and Physical Cultivation; Ingrid asks to stay friends; Hilda.
+2. The engagement announcement and the garden reception (delegations, gifts, dances).
+3. The indescribable pebble; Keth Varun; atemporal paperwork.
+4. The attempt on Phill's existence: Othar destroyed, Eryth and Vaelith; the aftermath at home.
+5. **Endpoint (`ALT-CP-20261127-075`):** the family lounge at the Hearth Between Worlds.

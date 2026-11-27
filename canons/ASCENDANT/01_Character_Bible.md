@@ -2041,3 +2041,10 @@ Sources: `TX-ASC-20261108-001`–`-006` (owner export, 551 msgs; callbacks 163�
 - **Duskleaf:** stern, curious alchemist who treats alchemy as his Path; gives no ground to a method he cannot repeat but will research it.
 - **Professor Ribbit:** the frog Phill created; polite, takes notes, wears a hat and waistcoat.
 - **Bill:** keeps living separately; Ingrid wants to be just friends (he does not know yet).
+
+## Currentization — ALT-SYNC-20261127-166 (sources `TX-ASC-20261127-001`–`-020`, callbacks 329–334)
+- **Phill:** public as Umbra's fiancé ("Of course he did" is now the standard reaction); gives pens with intrinsic properties as diplomatic gifts; offers mercy first and keeps promises of safe passage; refuses authority over himself but does not extend that to others; would rather talk over tea and cake.
+- **Umbra:** furious and tender after the attack; curls up in owl slippers; "Darling, you were good enough for me long before tonight."
+- **Novi:** brave and a little shaken ("Owl pyjamas, Papa"); gives her own speech; wants to dance with Phill at her wedding.
+- **Bill:** warm, honest with Ingrid; Hilda calls him "sweetheart" in private; learns by relaxing rather than overthinking.
+- **Eryth, Othar, Vaelith, Serath:** see their sheets; Vaelith lied, Othar was restored, Eryth is the calmest.

@@ -1212,3 +1212,9 @@ The evolution makes shadow a medium for constructing **the actual local framewor
 - **Level grants:** with consent a level can be moved, granted or removed; resistance scales with the existing Records (immense for a Primordial, little for a being's own jurisdiction); removing a level and restoring it is easier.
 - **S-grade is not Divine** (the step before divinity). Nobody can magically see Phill's thoughts; Aeon understands time and continuity, not causality.
 - **Cross-grade creation** earns large profession awards (a Divine elixir: +30 levels at A-grade).
+
+## Update — 27 November 2026 (`TX-ASC-20261127`)
+- **Severing external authority:** Phill severed the conceptual connection through which an external authority could impose itself on his own existence, without extending that to others (`-018` 0043–0044); a Divine-grade authority then failed entirely against him (`-019` 0023–0028). Whether this blocks consensual or benign authority is open (`09`).
+- **Causal sealing:** a space can be made so nothing enters or leaves it (used before restoring Othar).
+- **One-way revocable covenants** can share recollections (`EXP-ASC-0267`).
+- **Authority over Desolation:** Desolation can consume an entity's causal existence after a refused offer (`FIGHT-ASC-0227`).

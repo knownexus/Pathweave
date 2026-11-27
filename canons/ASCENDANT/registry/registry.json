@@ -2,13 +2,18 @@
   "schema": "pathweave-scene-registry/v1",
   "canon": "ASCENDANT",
   "scene": {
-    "checkpoint": "ALT-CP-20261126-074",
-    "location_id": "LOC-hearth-hall",
-    "focus_body": "BODY-bill",
+    "checkpoint": "ALT-CP-20261127-075",
+    "location_id": "LOC-hearth-between-worlds",
+    "focus_body": "BODY-umbra",
     "present": [
-      "CHR-bill"
+      "CHR-phill",
+      "CHR-umbra",
+      "CHR-novi",
+      "CHR-aven",
+      "CHR-villy",
+      "CHR-valdemar"
     ],
-    "endpoint": "TX-ASC-20261126-020#0066"
+    "endpoint": "TX-ASC-20261127-020#0038"
   },
   "locations": [
     {
@@ -467,6 +472,20 @@
       "status": "established",
       "source": "TX-ASC-20261125-013",
       "path": "Valhal > the Valhal Academy > the student common room"
+    },
+    {
+      "id": "LOC-academy-food-hall",
+      "name": "the Academy food hall",
+      "aliases": [
+        "the food hall",
+        "the dining hall"
+      ],
+      "parent": "LOC-valhal-academy",
+      "kind": "room",
+      "status": "inferred",
+      "source": "TX-ASC-20261127-004 0067",
+      "note": "Where Team Anxiety headed after class; the dining hall is mentioned in `-006`.",
+      "path": "Valhal > the Valhal Academy > the Academy food hall"
     },
     {
       "id": "LOC-hearth-hall",
@@ -995,6 +1014,72 @@
       "name": "Wyrmgod",
       "aliases": [],
       "sheet": "character_sheets/current/Wyrmgod_Character_Sheet.md"
+    },
+    {
+      "id": "CHR-aven",
+      "name": "Aven",
+      "aliases": [],
+      "sheet": "character_sheets/current/Aven_Character_Sheet.md"
+    },
+    {
+      "id": "CHR-saelira",
+      "name": "Saelira",
+      "aliases": [],
+      "sheet": "character_sheets/current/Saelira_Character_Sheet.md"
+    },
+    {
+      "id": "CHR-maja",
+      "name": "Maja",
+      "aliases": [],
+      "sheet": "character_sheets/current/Maja_Character_Sheet.md"
+    },
+    {
+      "id": "CHR-adam",
+      "name": "Adam",
+      "aliases": [],
+      "sheet": "character_sheets/current/Adam_Character_Sheet.md"
+    },
+    {
+      "id": "CHR-eryth",
+      "name": "Eryth",
+      "aliases": [],
+      "sheet": "character_sheets/current/Eryth_Character_Sheet.md"
+    },
+    {
+      "id": "CHR-othar",
+      "name": "Othar",
+      "aliases": [],
+      "sheet": "character_sheets/current/Othar_Character_Sheet.md"
+    },
+    {
+      "id": "CHR-vaelith",
+      "name": "Vaelith",
+      "aliases": [],
+      "sheet": "character_sheets/current/Vaelith_Character_Sheet.md"
+    },
+    {
+      "id": "CHR-serath",
+      "name": "Serath",
+      "aliases": [],
+      "sheet": "character_sheets/current/Serath_Character_Sheet.md"
+    },
+    {
+      "id": "CHR-elyndra",
+      "name": "Elyndra",
+      "aliases": [],
+      "sheet": "character_sheets/current/Elyndra_Character_Sheet.md"
+    },
+    {
+      "id": "CHR-sten",
+      "name": "Sten",
+      "aliases": [],
+      "sheet": "character_sheets/current/Sten_Character_Sheet.md"
+    },
+    {
+      "id": "CHR-torsten",
+      "name": "Torsten",
+      "aliases": [],
+      "sheet": "character_sheets/current/Torsten_Character_Sheet.md"
     }
   ],
   "bodies": [
@@ -1004,9 +1089,9 @@
       "threads": 2048,
       "count": 1,
       "time_rate": "1:1",
-      "location": "LOC-hearth-hall",
-      "mode": "focus",
-      "last_message": "TX-ASC-20261126-020 0066",
+      "location": "LOC-academy-food-hall",
+      "mode": "independent",
+      "last_message": "TX-ASC-20261127-004 0068",
       "with": []
     },
     {
@@ -1100,10 +1185,14 @@
       "count": 1,
       "time_rate": "1:1",
       "location": "LOC-hearth-between-worlds",
-      "mode": "automated",
-      "last_message": "TX-ASC-20261125-038 0004",
+      "mode": "focus",
+      "last_message": "TX-ASC-20261127-020 0038",
       "with": [
-        "CHR-umbra"
+        "CHR-umbra",
+        "CHR-novi",
+        "CHR-aven",
+        "CHR-villy",
+        "CHR-valdemar"
       ]
     },
     {

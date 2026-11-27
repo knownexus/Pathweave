@@ -1264,3 +1264,11 @@ Dina has not yet appeared on page; this section records canon relationships and 
 - **Phill ↔ Villy and Minaga:** consent-based level grants; a restored Minaga; Villy's alchemy; "the collective Minaga's favourite mortal".
 - **Phill ↔ Duskleaf:** a research partnership. **Phill ↔ Viridia:** gifts of reproachful ducks and a motivational pen.
 - **Phill ↔ Valdemar and Gudrun:** gifts; a consent-based Authority test. **Bill ↔ Ingrid:** she wants just friends.
+
+## Currentization — ALT-SYNC-20261127-166 (sources `TX-ASC-20261127-001`–`-020`, callbacks 329–334)
+- **Phill ↔ Umbra and Novi:** the engagement is public; Novi's speech; Phill promised to dance with Novi at the wedding.
+- **Bill ↔ Hilda:** dating (first proper date tomorrow); **Bill ↔ Ingrid:** friends, by her choice.
+- **Phill ↔ Eryth, Othar, Vaelith:** reconciled after the attempt; Phill restored Othar; Serath is the fourth party.
+- **Phill ↔ the Altmar Empire and the Holy Church:** collaboration prospects (Elyndra; medical products); the Church delegation is friendlier than expected.
+- **Phill ↔ Villy and Aven/Saelira:** dance lessons; snake slippers; Aven remains Phill's apprentice.
+- **Phill ↔ Keth Varun:** Keth knows only Jake the student; Phill's anonymised Academy application.

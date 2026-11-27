@@ -711,3 +711,6 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 
 ## Additions — 26 November 2026
 - **Sovereignty of Choice** — Phill's mature Personal Authority. **Professor Ribbit** — the frog. **Timeperware** — stasis tupperware. **Valdebear** — Valdemar's teddy. **The Rock of Valdemar** — an insurmountable pebble-sized rock. **[The Sovereign Inheritance]** — Caleb's Bloodline. **Eidolic** — the racial language.
+
+## Additions — 27 November 2026
+- **Eryth, Othar, Vaelith, Serath** — the four existences behind the attempt on Phill. **The violet constructs** — externally bestowed protective architecture that also recorded interactions. **The indescribable pebble** — an intrinsic-property pebble; bell jar "?" in the Order. **VASC** — see 25 Nov. **Atemporal minority** — Phill's mock-union category (with Aeon).

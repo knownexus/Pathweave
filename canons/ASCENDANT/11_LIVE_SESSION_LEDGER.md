@@ -9,10 +9,10 @@
 ## Ledger Metadata
 - Branch ID: `ASCENDANT` (legacy ID: `ALT`)
 - Parent fork: ROOT (legacy `MAIN`) at `CP-20261002-004 / SYNC-20261002-003`
-- Last checkpoint ID: `ALT-CP-20261126-074`
+- Last checkpoint ID: `ALT-CP-20261127-075`
 - Last successful **complete** safe-canon sync ID: `ALT-SYNC-20261022-033`
-- Latest sync attempt: `ALT-SYNC-20261126-165` (`PARTIAL — TX-ASC-20261126-001..020 indexed; older provenance remains unresolved`)
-- Next checkpoint sequence: `075`
+- Latest sync attempt: `ALT-SYNC-20261127-166` (`PARTIAL — TX-ASC-20261127-001..020 indexed; older provenance remains unresolved`)
+- Next checkpoint sequence: `076`
 - Pending/PARTIAL ASCENDANT checkpoints: `0` story deltas still awaiting promotion; earlier partial provenance remains open. **Only resume point: `ALT-CP-20261123-068` in `00_CURRENT_STATE.md`.** The sandbox gap `GAP-NONCANON-20261115-001` is partly resolved by `TX-ASC-20261116-001`–`-002`; 23 replies remain missing (`GAP-ASC-20261116-001`).
 - Pending named coverage-repair items tracked here: `10`
 - Pending named coverage repairs: `ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVERAGE-REPAIR-20261007-002`, `ALT-COVERAGE-REPAIR-20261011-005`, `ALT-COVERAGE-REPAIR-20261018-010`, `ALT-COVERAGE-REPAIR-20261018-011`, `ALT-COVERAGE-REPAIR-20261018-012`, `ALT-COVERAGE-REPAIR-20261019-013`, `ALT-COVERAGE-REPAIR-20261019-014`, `ALT-COVERAGE-REPAIR-20261021-015`, `ALT-COVERAGE-REPAIR-20261022-016`.
@@ -116,61 +116,8 @@ Preserved verbatim in `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20
 ## Rotated MERGED records (`ALT-INDEX-20261123-037` through `ALT-INDEX-20261124-039`)
 Preserved verbatim in `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-INDEX-20261124-039.md` (Git blob `c811fef854cc973c2983e8e498e21bc09269eb64`). Covers 23–24 Nov: the Wyrmgod, Jake and Valdemar fights, the shared-awareness rulings, Eidolic Arcana, Minaga's investigation, Jake's B-grade evolution, the family domain and the Wardens.
 
-## ALT-CP-20261124-071 — A dress shop with Art; Phill's bodies spread across seven places
-**Status:** MERGED by `ALT-SYNC-20261124-159`. Endpoint: `TX-ASC-20261124-030` msg 0019 (Phill's unanswered turn). **The only resume point.**
-**Bodies at this checkpoint (focus first):** Phill – Art `-030` 0019 (focus); Phill – Umbra `-030` 0007; Phill – Pantheon of Life `-030` 0006; Phill – builders `-028` 0035; Phill – training hall `-026` 0012; Phill – Aeon `-026` 0019; Phill – Villy `-026` 0011; Phill – Mira `TX-ASC-20261124-012` 0005; Phill – Eve `TX-ASC-20261124-012` 0006.
-**Merges and losses:** `-026` 0011 the body with Jake and Villy merged back into Phill – Aeon (to 300,000 threads); `-026` 0019 200,000 threads split from Phill – Aeon into the builders; `-030` 0003 the bodies with the Wardens and with Tonken merged into Phill – Pantheon of Life; the body with Artemis became Phill – Villy (`-026` 0011). No bodies lost.
-
-## ALT-SYNC-20261124-159 — Export "Startup blocked unresolved Derek" (24 Nov)
-**Status:** SUPERSEDED by `ALT-SYNC-20261125-160`. Next sequence was `072`.
-
-## ALT-INDEX-20261125-040 — Valhal, Gudrun, the Vanguard prototypes, and Bill
-**Status:** MERGED by `ALT-SYNC-20261125-160`.
-**Source:** `TX-ASC-20261125-001`..`-020` (582 msgs; callbacks 314–317). `FIGHT-ASC-0223`, `EXP-ASC-0243`..`0246`.
-- [world] Valhal and Gudrun (the First Valkyrie) are on page; Valhal's reference folder and Project Vanguard were committed to main by the owner during the session.
-- [identity] Phill keeps a permanent separate persona, **Bill** (D-grade human, level 103, restricted), with his own friends (Team Anxiety: Ingrid, Erik, Lyrien); Valdemar and Gudrun know; Bill's memories are not streamed to the other bodies.
-- [business] Exploratory Vex Inc–Valhal partnership (Eve); Brynja approached for Head of Production through Art; Vanguard prices validated by blind appraisal; 200 free sets (100 D, 100 C) offered for a field trial.
-- [family] Novi will tour factions anonymously; Phill told Novi about the Lodestar Matron; the engagement will be announced tomorrow.
-- [rulings] The Pantheon of Life body is in Phill's personal domain with the unallocated threads; builders 2,000 each; Gudrun and Runa are separate people; plants are understood only by dryads (limited), Tonken's bloodline and Phill's bloodline.
-
-## ALT-CP-20261125-072 — The Academy's welcoming reception at Valhal; Phill's bodies spread across ten places
-**Status:** MERGED by `ALT-SYNC-20261125-160`; superseded as resume point by `ALT-CP-20261125-073`. Endpoint: `TX-ASC-20261125-004` msg 0004 (the demonstration is about to start). The export is rotated; see `12_TRANSCRIPT_INDEX.md`.
-**Bodies at this checkpoint (focus first):** Phill – Valhal `TX-ASC-20261125-004` 0004 (focus); Phill – Bill `-020` 0032; Phill – Mira and Art `-004` 0018; Phill – Umbra `-015` 0006; Phill – Eve `-008` 0010; Phill – Villy `-006` 0002; Phill – Aeon `TX-ASC-20261124-026` 0019; Phill – training hall `TX-ASC-20261124-026` 0012; Phill – Library `-010` 0004; Phill – Pantheon of Life `-005` 0013.
-**Merges and losses:** `-004` 0017–0018 Phill – Art and Phill – Mira merged (4,096 threads); `-005` 0011–0013 a body formed to fetch Novi and re-merged; `-005` 0013 a body of 2,048 threads split from Phill – Pantheon of Life (79,232 remain) and went to Valhal, and became Bill (`-011` 0013); the 100 builders each split into four at `-010` 0003 (400 Library bodies at 500 threads) and one went to Valhal as Phill – Valhal (`-003` 0003). No bodies lost.
-
-## ALT-SYNC-20261125-160 — Export "Refresh successful" (25 Nov)
-**Status:** SUPERSEDED by `ALT-SYNC-20261125-161`. Next sequence was `073`.
-
-## ALT-INDEX-20261125-041 — The Vanguard demonstration, Valdemar spars, Hilda, the engagement eve, VASC and the labyrinth
-**Status:** MERGED by `ALT-SYNC-20261125-161`.
-**Source:** `TX-ASC-20261125-021`..`-040` (346 msgs; callbacks 318–321). `FIGHT-ASC-0224`..`0226`, `EXP-ASC-0247`..`0250`.
-- [business] Vanguard collection priced (43.2m vs 144m market); field trial and Brynja's assessment; VASC (Vex Accreditation and Standards Council) drafted.
-- [combat] Phill beats Valdemar at D-grade (2–1) and, early A-grade without skills, at peak A-grade via non-Euclidean fighting; battle trance explained.
-- [identity] Bill tells Hilda he is Phill; they begin a romance; Bill is not romantically interested in Ingrid.
-- [rulings] Phill's Eidolon physiology is immune to alcohol; Ingrid did not kiss Bill; Minaga's invitation is 1 + 1 in total.
-- [research] Emergent magical interactions; an atemporal Eidolic structure; Minaga's seventh room.
-
-## ALT-CP-20261125-073 — Phill's study; Phill's bodies spread across nine places
-**Status:** MERGED by `ALT-SYNC-20261125-161`; superseded as resume point by `ALT-CP-20261126-074`. Endpoint: `TX-ASC-20261125-040` msg 0006.
-**Bodies at this checkpoint (focus first):** Phill – Aeon `-040` 0006 (focus); Phill – Villy and Minaga `-040` 0006; Phill – Bill `-036` 0002; Phill – Mira and Art `-038` 0004; Phill – Umbra `-038` 0004; Phill – Eve `-039` 0004; Phill – training hall `-036` 0004; Phill – Library `-036` 0004; Phill – Tonken and Wardens `-037` 0002.
-**Merges and losses:** `-036` 0004 Phill – Valhal rejoined the Library (400 bodies at 500 threads); `-036` 0004 the 35 assassin manifestations re-merged. No bodies lost.
-
-## ALT-SYNC-20261125-161 — Export "Branch Refresh blocked" (25 Nov)
-**Status:** PARTIAL. Next sequence `074`.
-**Present:** Phill and Aeon.
-**Resume:** Phill's study; see `00_CURRENT_STATE.md` for the roster (491,520 threads, 408 bodies) and the exact endpoint.
-
-## ALT-SYNC-20261125-162 — Resume-location wording aligned (no story change)
-**Status:** PARTIAL (maintenance merged). **Source:** owner report in chat (2026-11-25): the loader returned `SCENE_UNRESOLVED — Active Resume instruction location conflicts` after `-161`, with two pending actions (Phill – Villy and Minaga solving the seventh room; Phill – Aeon moving the atemporal extension).
-- The owner aligned `00_CURRENT_STATE.md` on main (`917004c`): the checkpoint line, Saved endpoint, Location and Exact endpoint all lead with the identical place, **Phill's study**; "Privacy" is its own line. Both pending actions remain valid; resume with Aeon's study first. **Keep this pattern.**
-**Targets:** `00_CURRENT_STATE.md`. Checkpoint `ALT-CP-20261125-073` retained; next checkpoint sequence `074`.
-
-## ALT-SYNC-20261125-163 — Scene, location and body registry (tooling; no story change)
-**Status:** PARTIAL (maintenance merged). Adds `registry/locations.yaml`, `characters.yaml`, `bodies.yaml`, a generated `LOCATION_LOOKUP.md` and a **Scene IDs** block in `00_CURRENT_STATE.md`; `control/tools/scene_registry.py --check` (also run by the validator) fails if the checkpoint line, Saved endpoint, Location, Exact endpoint, Present line or roster disagree with the registry. Edit the registry, not the generated block. Checkpoint `ALT-CP-20261125-073` retained; next checkpoint sequence `074`.
-
-
-## ALT-SYNC-20261125-164 — Location correction (no story change)
-**Status:** PARTIAL (maintenance merged). **Source:** owner, 25 Nov: Phill and Aeon are in **Phill's study in Phill's facility**, not Aeon's (Aeon has his own study, kept as `LOC-aeons-study`; all the recent experiments are in Phill's). `00_CURRENT_STATE.md` and `registry/` now use `LOC-phill-study` ("Phill's study", inside Phill's private facility) in the checkpoint line, Saved endpoint, Location, Exact endpoint and the Phill – Aeon roster row. Checkpoint `ALT-CP-20261125-073` retained; next checkpoint sequence `074`.
+## Rotated MERGED records (`ALT-CP-20261124-071` through `ALT-SYNC-20261125-164`)
+Preserved verbatim in `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261125-164.md` (Git blob `5a862e998be22d4e522e77a729f8602048425922`). Covers 24–25 Nov: the dress shop with Art, the Valhal faction and Bill, the Vanguard demonstration, Hilda, the engagement eve, VASC, the scene and body registry and the location corrections.
 
 ## ALT-INDEX-20261126-042 — Sovereignty of Choice, levels by Authority, resurrection, Caleb's Bloodline, alchemy and the egg series
 **Status:** MERGED by `ALT-SYNC-20261126-165`.
@@ -181,7 +128,7 @@ Preserved verbatim in `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-INDEX-2
 - [rulings] Race level is the average of Class and Profession; Ingrid wants to stay friends with Bill; Aeon cannot see causality or Phill's thoughts; S-grade is not Divine.
 
 ## ALT-CP-20261126-074 — Hearth Hall; Phill's bodies spread across eleven places
-**Status:** MERGED by `ALT-SYNC-20261126-165`. Endpoint: `TX-ASC-20261126-020` msg 0066 (Phill – Bill's turn). **The only resume point.**
+**Status:** MERGED by `ALT-SYNC-20261126-165`; superseded as resume point by `ALT-CP-20261127-075`. Endpoint: `TX-ASC-20261126-020` msg 0066.
 **Bodies at this checkpoint (focus first):** Phill – Bill `-020` 0066 (focus); Phill – Valhal `-020` 0062 (merged with the training-hall body); Phill – Duskleaf `-017` 0012; Phill – temporal alchemy `-017` 0032; Phill – Minaga `-013` 0020; Phill – Caleb `-012` 0038; Phill – Mira and Art `TX-ASC-20261125-038` 0004; Phill – Umbra `TX-ASC-20261125-038` 0004; Phill – Eve `TX-ASC-20261125-039` 0004; Phill – Library `-016` 0022; Phill – Tonken and Wardens `TX-ASC-20261125-037` 0002.
 **Merges and losses:** `-003` 0023 Phill – Villy and Minaga merged into Phill – Aeon (102,048 threads with Duskleaf by `-016`); `-017` 0011 100,000 threads left Duskleaf (2,048 stayed) and became Phill – Valhal after `-017` 0031 split 2,048 for temporal alchemy (97,952 remain); `-009` 0021–0026 ten thousand bodies split and re-merged; `-012` 0035 1,024 threads for Phill – Caleb and `-012` 0037 4 for Phill – Minaga came from the training hall (98,972 remain); `-018` 0023 the training-hall body took Jake and Artemis to the lab and merged with the lab body (owner, 26 Nov), giving Phill – Valhal 196,924 threads. No bodies lost; 410 bodies remain.
 
@@ -189,4 +136,23 @@ Preserved verbatim in `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-INDEX-2
 **Status:** PARTIAL. Next sequence `075`.
 **Present:** Bill.
 **Resume:** Hearth Hall; see `00_CURRENT_STATE.md` for the roster (491,520 threads, 410 bodies) and the exact endpoint.
+
+## ALT-INDEX-20261127-043 — Bill's lessons, the engagement announcement, the delegations, and the attempt on Phill's existence
+**Status:** MERGED by `ALT-SYNC-20261127-166`.
+**Source:** `TX-ASC-20261127-001`..`-020` (1,188 msgs; callbacks 329–334). `FIGHT-ASC-0227`, `EXP-ASC-0264`..`0270`.
+- [relationships] Ingrid asks to stay friends with Bill; Hilda and Bill are dating; Gudrun finds Bill an alchemy mentor.
+- [public] The engagement is announced across the multiverse; delegations (Order, Valhal, Pantheon, Altmar, Holy Church) attend; gifts and pens; Altmar and the Church seek collaboration.
+- [Court] Phill applies to the Court Academy (anonymised); Keth Varun tests the indescribable pebble; Phill's "Jake" student persona is mentioned.
+- [combat] Three violet-marked entities try to unmake Phill: the central one (Othar) is destroyed, the others are given a choice; Phill later restores Othar, covenants with Eryth, and refuses Vaelith's authority; external authority can no longer apply to Phill.
+- [rulings] "The Maker" is not an established epithet; sandbox thread allocations unspecified.
+
+## ALT-CP-20261127-075 — The Hearth Between Worlds; Phill's bodies spread across eleven places
+**Status:** MERGED by `ALT-SYNC-20261127-166`. Endpoint: `TX-ASC-20261127-020` msg 0038 (Phill – Umbra's turn). **The only resume point.**
+**Bodies at this checkpoint (focus first):** Phill – Umbra `-020` 0038 (focus); Phill – Bill `-004` 0068; Phill – Valhal `TX-ASC-20261126-020` 0062; Phill – Duskleaf `TX-ASC-20261126-017` 0012; Phill – temporal alchemy `TX-ASC-20261126-017` 0032; Phill – Minaga `TX-ASC-20261126-013` 0020; Phill – Caleb `TX-ASC-20261126-012` 0038; Phill – Mira and Art `TX-ASC-20261125-038` 0004; Phill – Eve `TX-ASC-20261125-039` 0004; Phill – Library `TX-ASC-20261126-016` 0022; Phill – Tonken and Wardens `TX-ASC-20261125-037` 0002.
+**Merges and losses:** `-017` 0045 a body split off for tea and re-merged (`-020` 0007); `-017` 0033 a body met the entities and merged back at `-020` 0007; about 100 bodies were spread through the home domain (allocations unspecified, no change to persistent totals). No bodies lost.
+
+## ALT-SYNC-20261127-166 — Export "Branch Refresh successful" (27 Nov)
+**Status:** PARTIAL. Next sequence `076`.
+**Present:** Phill, Umbra, Novi, Aven, Villy and Valdemar.
+**Resume:** The Hearth Between Worlds; see `00_CURRENT_STATE.md` for the roster (491,520 threads, 410 bodies) and the exact endpoint.
 

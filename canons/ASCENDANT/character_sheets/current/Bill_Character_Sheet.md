@@ -11,3 +11,6 @@
 - **Home:** Hearth Hall, courtyard twelve, room next to Ingrid's (122); plants Aurelia and Fable; bakes bread; starter given to Lyrien.
 - **Relationships:** Ingrid (interested in him; he sees her as a friend and will tell her); Hilda (romance, instructor/student complication); Valdemar and Gudrun (friends and mentors).
 - **Voice:** warm and joking; plays at nervousness; calls Hilda "sweetheart" and "darling" in private.
+
+## 27 November — ALT-SYNC-20261127-166
+- Ingrid asked to stay friends and he agreed; first classes with Hilda and Sten; dating Hilda. Callbacks 329.

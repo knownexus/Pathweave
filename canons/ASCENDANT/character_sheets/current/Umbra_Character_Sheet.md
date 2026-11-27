@@ -268,3 +268,6 @@ Established Vex icon: **🌑** (`> 🌑 **Umbra:** text`).
 
 ## 25 November — ALT-SYNC-20261125-160
 - Plans the family home with Novi (Novi tours factions anonymously); told Phill-as-Bill's story; engagement to be announced tomorrow. Callbacks 314, 316.
+
+## 27 November — ALT-SYNC-20261127-166
+- Engagement announced publicly; furious after the attempt, soothed at home in owl slippers; accepted Phill's Academy application as 'anonymised'. Callbacks 330–334.
