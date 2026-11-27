@@ -722,7 +722,7 @@ Applies to every partner's block. Sources: `03_Relationship_Map.md`.
 
 *Built from her dialogue in* The Primal Hunter *Books 6–16 (61 attributed lines; reference corpus), applied to the C-grade Meira of ASCENDANT. Play lines from Ch 67–72 remain valid history; this block governs new lines. Replace or add `[src: TX msg]` exemplars as she speaks in play.*
 
-- **identity:** she/her; Meira Dawnleaf, High Elf (C), Dawnstar Saintess, Principal Disciple of Duskleaf [src: Primal Hunter `10.80.72`] | no Vex icon established | addresses Jake as **"Lord Thayne"**, including when reassuring him [`16.66.43`] | calls Duskleaf "Teacher" [`10.35.15`].
+- **identity:** she/her; Meira Dawnleaf, High Elf (C), Dawnstar Saintess, Principal Disciple of Duskleaf [src: Primal Hunter `10.80.72`] | Vex **🍂** (`07` established identities, set 12 Nov 2026; never 🦊, which is Phill's) | addresses Jake as **"Lord Thayne"**, including when reassuring him [`16.66.43`] | calls Duskleaf "Teacher" [`10.35.15`].
 - **register:** polite, careful and precise; formal address; plain humility and self-correction. Early (B6–B10): hesitant and deferential. After her growth under Duskleaf (B10–B11 onward): composed and direct, still courteous. Her dry wit in play is real but is not her book default.
 - **rhythm:** short, measured sentences; ellipses mark hesitation or restraint (21% of her lines); contractions appear more as she gains confidence ("I'll", "don't", "That's why…").
 - **lexicon+:** "Lord Thayne" | "Teacher" | "I apologize" | "please, do allow me…" | "naturally" | "I'll certainly…" | "Congratulations."
