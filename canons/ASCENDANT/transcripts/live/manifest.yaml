@@ -3,16 +3,16 @@
 schema: pathweave-live-capture-manifest/v2
 canon: ASCENDANT
 capture_root: canons/ASCENDANT/transcripts/live/captures
-next_sequence: 170
-total_captures: 133
-total_messages: 2193
+next_sequence: 171
+total_captures: 134
+total_messages: 2214
 last_capture:
-  id: CAP-ASC-20261123-000169
-  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261123-000169.md
-  sha256: 0e33bacdfa48d3679261270f1926d327c3396ef3243e8c235cf4cf339d48f49e
-  message_count: 4
+  id: CAP-ASC-20261127-000170
+  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261127-000170.md
+  sha256: f62e8ef993380ac56eb2e94f8068531784ee9370dde08b8c54c8fc64b4b84a3c
+  message_count: 21
   overlap_with_previous: 0
 last_message:
   role: USER
-  starts: "[[sync]]"
-  ends: "[[sync]]"
+  starts: "What I do to you?!"
+  ends: "What I do to you?!"
