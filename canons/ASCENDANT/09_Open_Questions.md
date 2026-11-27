@@ -398,5 +398,5 @@ Like Section 2, this is **not a question Phill can answer**. It is a documented 
 - How many bodies were in the home domain on 27 Nov and what were their thread allocations?
 
 ## Additions — ALT-SYNC-20261127-167
-- Does Bill's secret use of Transcendent skills conflict with his restriction to D-grade stats and most skills?
+- ~~Does Bill's use of Transcendent skills conflict with his restriction?~~ No: owner ruling, 27 Nov: his skills are not restricted; he restricts his **use** of them (and his stats).
 - Which Court or Order channel carries the bulletin about the attack?

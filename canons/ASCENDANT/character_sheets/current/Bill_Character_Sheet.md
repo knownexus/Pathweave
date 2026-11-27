@@ -5,7 +5,7 @@
 **Authority:** fast-reference mirror only. `01_Character_Bible.md` controls portrayal, `03_Relationship_Map.md` relationships, `00_VOICE_BLOCKS.md` voice, `reference/00_CALLBACK_KNOWLEDGE_BOUNDARIES.md` who knows what. Source: `TX-ASC-20261125-001`..`-040` (callbacks 314–321). Anything not listed is not established: do not invent it.
 
 ## Settled portrait
-- **Who:** a permanent separate life of Phill at Valhal: a nervous, self-taught **D-grade human, level 103** from a small town (a monster wave was stopped by two Valhal warriors), leader of **Team Anxiety**. **2,048 threads** (owner). Stats restricted, most skills unused, magic free-form, coordination limited to one thread. Same Eidolon underneath.
+- **Who:** a permanent separate life of Phill at Valhal: a nervous, self-taught **D-grade human, level 103** from a small town (a monster wave was stopped by two Valhal warriors), leader of **Team Anxiety**. **2,048 threads** (owner). Stats restricted to level 103; **his skills are intact and he chooses not to use most of them** (owner, 27 Nov); magic free-form, coordination limited to one thread when he wants to look unskilled. Same Eidolon underneath.
 - **Memory:** not streamed to the other bodies; they receive updates only when Bill judges it necessary. He knows who he was.
 - **Knows he is Phill:** Valdemar, Gudrun, Umbra, **Hilda** (told 25 Nov). Ingrid, Erik, Lyrien and others do not.
 - **Home:** Hearth Hall, courtyard twelve, room next to Ingrid's (122); plants Aurelia and Fable; bakes bread; starter given to Lyrien.
@@ -16,4 +16,4 @@
 - Ingrid asked to stay friends and he agreed; first classes with Hilda and Sten; dating Hilda. Callbacks 329.
 
 ## 27 November — ALT-SYNC-20261127-167
-- First day of classes (Restoration with Maera, Leadership with Soren); dating Hilda; keeps his relationship with Ingrid platonic; offered Lyrien and Elowen a covenant for mutual understanding; uses Transcendent Identify, [Precognative Analysis] and restoration discreetly (cover: a mending skill). Callbacks 335–337.
+- First day of classes (Restoration with Maera, Leadership with Soren); dating Hilda; keeps his relationship with Ingrid platonic; offered Lyrien and Elowen a covenant for mutual understanding; keeps all his skills and uses some Transcendent ones discreetly (Identify, [Precognative Analysis], restoration; cover: a mending skill). Callbacks 335–337.

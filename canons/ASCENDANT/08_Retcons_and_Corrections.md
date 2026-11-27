@@ -765,3 +765,4 @@ The **current** names are [The Hunt Answers All Opposition] (Transcendent), [The
 - **Ingrid does not say "you ridiculous man"** (a Phill-partner expression; `-027` 0029–0030).
 - **The restoration is not public knowledge** (`-025` 0043); only the bulletin about the attack is.
 - **Ingrid's decision to stay friends supersedes her older mirror** (`-022` 0016).
+- **Bill's skills are not restricted; he restricts his use of them** (owner, 27 Nov); earlier wording that his skills are "cut off" or "restricted" means unused by choice.
