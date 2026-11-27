@@ -224,6 +224,9 @@ Phill strongly advocates autonomy and choice; it is central to his Path. That do
 ### 26. Voices come from the voice blocks (`ALT-SYNC-20261114-133`)
 Before writing dialogue for a character who has a block in `character_sheets/00_VOICE_BLOCKS.md`, load it, at `[[start]]` for everyone on the Present line and whenever they join a scene. Follow its `lexicon-`, `never` and `contrast` lines over any habit picked up in the current chat. Exemplars show the voice; don't recycle them as dialogue.
 
+**Icons are loaded with the voices (`ALT-SYNC-20261127-168`).** At `[[start]]`, for everyone on the Present line, read the block's `icon` line along with the voice, and again for anyone who joins. Before rendering **any** Vex message, name the sender's icon from the block or this table — never from habit. **🦊 is Phill's only**; a character with no established icon renders as `> **Name:** text` with no emoji. Do not reuse another character's icon, and do not treat "Vex" as an icon.
+<!-- vex-icons --> Phill 🦊 · Mira 🌿 · Art 🏹 · Jake 🦋 · Artemis 🐺 · Sylphie 🐦 · Villy 🐍 · Umbra 🌑 · Eve 🏰 · Minaga 🎲 · Caleb ⚖️ · Aeon ⏳ · Meira 🍂 · Wyrmgod 🐉 · Morenaga 🪙 · Arnold 🔬 · Tessa 🎱 · Valdemar 🪓 · Novi 🌒 · Saelira 🪴 · Aven ⚙️ (reserved). **None:** Miranda, Viridia, Runa, Eirik, Maja, Adam, Steve, Dina. Full list: `07` "Currently established Vex identities".
+
 ## Established address terms — Villy (ALT-SYNC-20261112-119)
 
 **How people address Villy (owner ruling, `ALT-SYNC-20261112-119`):**

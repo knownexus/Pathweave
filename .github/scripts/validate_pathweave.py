@@ -540,6 +540,17 @@ if _vb.exists():
         elif _name != "Phill" and re.search(r"- \*\*icon:\*\*\s*\U0001F98A", _body):
             error(f"voice block {_name} uses the fox icon (Phill only)")
 
+# 07a icon table must match 07's established identities ---------------------------------
+_r07 = (ROOT / "canons/ASCENDANT/07_Rules_and_System_Mechanics.md").read_text(encoding="utf-8")
+_r07a = (ROOT / "canons/ASCENDANT/07a_Communication_and_Knowledge_Invariants.md").read_text(encoding="utf-8")
+_tab = re.search(r"<!-- vex-icons -->(.*?)\*\*None:\*\*", _r07a, re.S)
+if not _tab:
+    error("07a is missing the <!-- vex-icons --> table")
+else:
+    for _name, _emoji in re.findall(r"([A-Z][a-z]+)\s+(\S+?)(?:\s+·|\s+\(reserved\)|\s*$)", _tab.group(1).replace("\n", " ")):
+        if not re.search(re.escape(_emoji) + r"\s+(?:\*\*)?" + re.escape(_name), _r07):
+            error(f"07a icon table lists {_name} {_emoji}, which 07 does not establish")
+
 # Commit convention ----------------------------------------------------------
 # control/00c_Command_Reference.md §12. Pull-request runs check out a synthetic merge
 # commit, so only pushes (and local runs) are checked. A warning, never an error.

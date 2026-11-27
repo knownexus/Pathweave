@@ -38,6 +38,7 @@ def on_demand_paths(canon, path):
     result = [path + '/' + name for name in ON_DEMAND]
     if canon == 'ASCENDANT':
         result.append(path + '/07b_Mechanics_Reference.md')
+        result.append(path + '/character_sheets/00_VOICE_BLOCKS.md')
     return result
 
 def inspect_snapshot(read, requested):

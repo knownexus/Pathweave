@@ -13,7 +13,8 @@ A normal ASCENDANT startup therefore uses one pinned SHA for:
 3. `canons/ASCENDANT/11_LIVE_SESSION_LEDGER.md`
 4. `canons/ASCENDANT/07_Rules_and_System_Mechanics.md`
 5. `canons/ASCENDANT/07a_Communication_and_Knowledge_Invariants.md`
-6. only the relevant authority/mirror files needed by the opening scene, including `canons/ASCENDANT/07b_Mechanics_Reference.md` when a specific mechanic matters
+6. for ASCENDANT, `canons/ASCENDANT/character_sheets/00_VOICE_BLOCKS.md` blocks (voice **and `icon` line**) for everyone on the Present line, before the first Vex message is rendered (`07a` §26)
+7. only the relevant authority/mirror files needed by the opening scene, including `canons/ASCENDANT/07b_Mechanics_Reference.md` when a specific mechanic matters
 
 `control/00_README_INDEX.md` remains the entrypoint, but once its routing rules are known it does not need to be repeatedly reopened during the same pinned transaction.
 
