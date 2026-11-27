@@ -714,3 +714,6 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 
 ## Additions — 27 November 2026
 - **Eryth, Othar, Vaelith, Serath** — the four existences behind the attempt on Phill. **The violet constructs** — externally bestowed protective architecture that also recorded interactions. **The indescribable pebble** — an intrinsic-property pebble; bell jar "?" in the Order. **VASC** — see 25 Nov. **Atemporal minority** — Phill's mock-union category (with Aeon).
+
+## Additions — 27 November 2026 (later)
+- **Liar's Hand** — Team Anxiety's version of Cheat. **Willowmere / Emberdeep / Crosshaven** — homes of Lyrien, Ingrid and Erik. **Brewer's Row** — Valhal's brewing street. **Rosebud** — Bill's private name for Hilda.

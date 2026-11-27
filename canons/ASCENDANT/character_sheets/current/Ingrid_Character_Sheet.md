@@ -8,3 +8,6 @@
 - **Who:** dwarf recruit at Valhal; copper-coloured braided hair, freckles, a battered leather satchel; from a family of smiths and enchanters; warhammer **Negotiator**; earth and metal affinities; wants heavy armour and to protect her teammates; enthusiastic, easily flustered, writes formal appeals (pillows).
 - **Now:** room 122, Hearth Hall; Team Anxiety's recruitment officer for Halval; **interested in Bill**; does not know Bill is Phill; has Phill's contact details and wants her family to hear about Vanguard.
 - **Plant:** Bob (succulent).
+
+## 27 November — ALT-SYNC-20261127-167 (owner-requested backgrounds, new material)
+- From **Emberdeep**; father **Brokk** (weaponsmith), mother **Astrena** (enchanter), older brothers **Dorrin** (smith) and **Keldrin** (enchanter); travelled almost three weeks to reach Valhal; wants a martial class and combat artificing. Asked to stay friends with Bill. Must not use "you ridiculous man" (a Phill-partner expression). Callbacks 335–337.

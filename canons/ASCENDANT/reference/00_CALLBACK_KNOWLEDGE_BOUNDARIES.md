@@ -224,3 +224,5 @@ Chunk references are `<number> <date>`: callback files `057`–`061` exist for b
 | Caleb's Bloodline — `325` | Phill, Caleb, Jake, Artemis; Caleb says he always had it. |
 | Phill can restore the destroyed; severed external authority — `334` | Eryth, Othar, Vaelith, Serath; the group in the lounge (Villy, Aeon, Valdemar, Umbra, Jake, Artemis). Delegations saw only the unmaking. |
 | Keth Varun cannot recognise "Jake – the student" as Phill — `333` | Keth does not know; Umbra and Villy do. |
+| Bill and Hilda are dating — `336` | Bill, Hilda, Gudrun (and Valdemar); not yet Team Anxiety. |
+| Bill's covenant ability — `337` | Lyrien and Elowen (the covenant); not its mechanism. |

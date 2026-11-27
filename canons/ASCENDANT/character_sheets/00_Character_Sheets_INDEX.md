@@ -43,6 +43,11 @@ The `current/` directory is the **single fast-reference route for present portra
 - `current/Duskleaf_Character_Sheet.md` — divine alchemist, Villy's disciple and Meira's patron; owner-approved book-canon portrayal, 26 Nov 2026; voice in `00_VOICE_BLOCKS.md`.
 - `current/Dina_Character_Sheet.md` — Tonken's granddaughter, a dryad druid and Jake's Nevermore friend. **Not yet on page** (meeting Phill 18 Nov to go to his facility); has her own voice block, System profile and `reference/Dina_Visual_Reference.md` (PARTIAL).
 - `current/Ori_and_Vey_Character_Sheet.md` — aware shadows; independent beings, mechanics unverified.
+- `current/Elowen_Character_Sheet.md` — Elowen (Lyrien's tree) (27 Nov 2026).
+- `current/Maera_Character_Sheet.md` — Maera (Introduction to Restoration instructor) (27 Nov 2026).
+- `current/Soren_Character_Sheet.md` — Soren (Leadership and Group Dynamics instructor) (27 Nov 2026).
+- `current/Oda_Character_Sheet.md` — Oda (Artifice instructor) (27 Nov 2026).
+- `current/Selka_Character_Sheet.md` — Selka (Magical Ecology instructor) (27 Nov 2026).
 - `current/Aven_Character_Sheet.md` — Aven (Villy and Saelira's daughter) (27 Nov 2026).
 - `current/Saelira_Character_Sheet.md` — Saelira (Villy's wife) (27 Nov 2026).
 - `current/Maja_Character_Sheet.md` — Maja (Caleb's wife) (27 Nov 2026).

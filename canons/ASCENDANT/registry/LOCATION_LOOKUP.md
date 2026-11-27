@@ -6,14 +6,14 @@
 
 | Body | Label | Location | Path | Mode |
 |---|---|---|---|---|
-| `BODY-bill` | Phill – Bill | `LOC-academy-food-hall` | Valhal > the Valhal Academy > the Academy food hall | independent |
+| `BODY-bill` | Phill – Bill | `LOC-hearth-hall` | Valhal > Hearth Hall | focus |
 | `BODY-valhal` | Phill – Valhal | `LOC-academy-training-grounds` | Valhal > the Valhal Academy > the Academy training grounds | paused |
 | `BODY-duskleaf` | Phill – Duskleaf | `LOC-duskleaf-lab` | Duskleaf's laboratory | automated |
 | `BODY-temporal-alchemy` | Phill – temporal alchemy | `LOC-phill-alchemy-lab` | Phill's private facility > Phill's alchemy lab | automated |
 | `BODY-minaga-impersonator` | Phill – Minaga | `LOC-phill-alchemy-lab` | Phill's private facility > Phill's alchemy lab | automated |
 | `BODY-caleb` | Phill – Caleb | `LOC-training-hall` | Phill's private facility > the training hall | automated |
 | `BODY-mira-art` | Phill – Mira and Art | `LOC-mira-home` | Mira's home | automated |
-| `BODY-umbra` | Phill – Umbra | `LOC-hearth-between-worlds` | The Hearth Between Worlds | focus |
+| `BODY-umbra` | Phill – Umbra | `LOC-hearth-between-worlds` | The Hearth Between Worlds | automated |
 | `BODY-eve` | Phill – Eve | `LOC-eve-reading` | reading with Eve | automated |
 | `BODY-library` | Phill – Library | `LOC-phill-library` | Phill's private facility > the Library | automated |
 | `BODY-tonken-wardens` | Phill – Tonken and Wardens | `LOC-hearth-between-worlds` | The Hearth Between Worlds | automated |
@@ -51,7 +51,8 @@
 | `LOC-viridias-office` | Viridia's office | — | the Order of the Malefic Viper > Viridia's office | room | established | — | TX-ASC-20261126-019 |
 | `LOC-pantheon-of-life` | the Pantheon of Life | Pantheon of Life | the Pantheon of Life | realm | established | — | TX-ASC-20261124-029..030 |
 | `LOC-valhal` | Valhal | Valhal city; the capital of Valhal | Valhal | city | established | — | valhal/00_VALHAL_INDEX.md; TX-ASC-20261125-005.. |
-| `LOC-hearth-hall` | Hearth Hall | Hearth Hall, Valhal | Valhal > Hearth Hall | building | established | — | TX-ASC-20261125-014; Student residence five minutes from the Academy. |
+| `LOC-brewers-row` | Brewer's Row | — | Valhal > Brewer's Row | district | established | — | TX-ASC-20261127-025; Where Hilda and Bill tasted ales; the Malt Lantern is also here (design). |
+| `LOC-hearth-hall` | Hearth Hall | Hearth Hall, Valhal; Hearth Hall, courtyard twelve lounge | Valhal > Hearth Hall | building | established | Phill – Bill | TX-ASC-20261125-014; Student residence five minutes from the Academy. |
 | `LOC-hearth-hall-courtyard-twelve` | Courtyard Twelve | courtyard twelve; Hearth Hall courtyard twelve | Valhal > Hearth Hall > Courtyard Twelve | area | established | — | TX-ASC-20261125-014..015; Rooms 121-124 around a shared kitchen, lounge and garden; Team Anxiety's home. |
 | `LOC-hilda-home` | Hilda's home | Hilda's house | Valhal > Hilda's home | building | established | — | TX-ASC-20261125-029..032 |
 | `LOC-north-terrace-gardens` | North Terrace Gardens | — | Valhal > North Terrace Gardens | venue | design | — | valhal/03 |
@@ -73,9 +74,11 @@
 | `LOC-open-hand-provisioners` | The Open Hand Provisioners | — | Valhal > The Open Hand Provisioners | venue | design | — | valhal/03 |
 | `LOC-provisions-market` | the provisions market | Valhal's provisions market | Valhal > the provisions market | venue | established | — | TX-ASC-20261125-016 |
 | `LOC-valhal-academy` | the Valhal Academy | the Academy; Academy; Valhal's Academy | Valhal > the Valhal Academy | building | established | — | valhal/04; TX-ASC-20261125-011.. |
-| `LOC-academy-food-hall` | the Academy food hall | the food hall; the dining hall | Valhal > the Valhal Academy > the Academy food hall | room | inferred | Phill – Bill | TX-ASC-20261127-004 0067; Where Team Anxiety headed after class; the dining hall is mentioned in `-006`. |
+| `LOC-foundations-hall-a` | Foundations Hall A | — | Valhal > the Valhal Academy > Foundations Hall A | room | established | — | TX-ASC-20261127-024; Hilda's Martial Foundations hall. |
+| `LOC-academy-food-hall` | the Academy food hall | the food hall; the dining hall | Valhal > the Valhal Academy > the Academy food hall | room | inferred | — | TX-ASC-20261127-004 0067; Where Team Anxiety headed after class; the dining hall is mentioned in `-006`. |
 | `LOC-academy-training-grounds` | the Academy training grounds | the training grounds; Valhal training grounds | Valhal > the Valhal Academy > the Academy training grounds | area | established | Phill – Valhal | TX-ASC-20261125-023 |
 | `LOC-academy-reception-hall` | the Academy's welcoming reception hall | the reception hall; the Academy reception; the Academy's reception hall; the welcoming reception; welcoming reception hall | Valhal > the Valhal Academy > the Academy's welcoming reception hall | room | established | — | TX-ASC-20261125-003; -019..020; -001..004 |
+| `LOC-artifice-studio` | the Artifice Studio | — | Valhal > the Valhal Academy > the Artifice Studio | room | established | — | TX-ASC-20261127-023; Where Ingrid's smithing lessons with Oda take place. |
 | `LOC-academy-assessment-space` | the assessment space | the admissions assessment space | Valhal > the Valhal Academy > the assessment space | room | established | — | TX-ASC-20261125-012 |
 | `LOC-academy-reinforced-arena` | the reinforced arena | the arena at the Academy | Valhal > the Valhal Academy > the reinforced arena | area | established | — | TX-ASC-20261125-024..025 |
 | `LOC-academy-common-room` | the student common room | the common room | Valhal > the Valhal Academy > the student common room | room | established | — | TX-ASC-20261125-013 |

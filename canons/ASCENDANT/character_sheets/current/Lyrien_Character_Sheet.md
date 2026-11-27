@@ -7,3 +7,6 @@
 ## Settled portrait
 - **Who:** elf recruit at Valhal (four days there before Bill); staff and occasional bow; nature, water and a weak life affinity; wants light armour; studies magical ecology; keeps sourdough and herbal teas.
 - **Now:** Hearth Hall, courtyard twelve; keeps Bill's sourdough starter; plant Elowen (cannot understand plants herself; Bill translates). Does not know Bill is Phill.
+
+## 27 November — ALT-SYNC-20261127-167 (owner-requested backgrounds, new material)
+- From **Willowmere**, a lakeside woodland settlement; mother **Alenya** (herbalist), father **Thaelen** (cultivator of magical flora), older sister **Sylwen**; her family kept the sourdough starter. Wants to be a magical ecologist and explorer; can now understand Elowen through a covenant. Callbacks 335–337.

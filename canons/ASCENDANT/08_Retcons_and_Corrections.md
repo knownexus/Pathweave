@@ -760,3 +760,8 @@ The **current** names are [The Hunt Answers All Opposition] (Transcendent), [The
 - **Appearing as missing information is concealment** of identity and presence (`-014` 0031–0032).
 - **Jake never danced with Artemis in front of Phill** before the reception; the Blue Danube dance was grounded in `TX-ASC-20261027-002` (`-008` 0009–0010).
 - **Tonken is Dina's grandfather**; Bobo is Dina's living wooden armour (`-012` 0016–0018).
+
+## Corrections — ALT-SYNC-20261127-167 (`TX-ASC-20261127`)
+- **Ingrid does not say "you ridiculous man"** (a Phill-partner expression; `-027` 0029–0030).
+- **The restoration is not public knowledge** (`-025` 0043); only the bulletin about the attack is.
+- **Ingrid's decision to stay friends supersedes her older mirror** (`-022` 0016).

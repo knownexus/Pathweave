@@ -14,3 +14,6 @@
 
 ## 27 November — ALT-SYNC-20261127-166
 - Ingrid asked to stay friends and he agreed; first classes with Hilda and Sten; dating Hilda. Callbacks 329.
+
+## 27 November — ALT-SYNC-20261127-167
+- First day of classes (Restoration with Maera, Leadership with Soren); dating Hilda; keeps his relationship with Ingrid platonic; offered Lyrien and Elowen a covenant for mutual understanding; uses Transcendent Identify, [Precognative Analysis] and restoration discreetly (cover: a mending skill). Callbacks 335–337.

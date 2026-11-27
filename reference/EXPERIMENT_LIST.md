@@ -276,5 +276,8 @@
 | EXP-ASC-0268 | Restoring Othar after his causal existence was unmade | ability | completed | Phill, Othar | TX-ASC-20261127-018 #0025 |
 | EXP-ASC-0269 | Severing the ability of external authority to apply to himself | ability | completed | Phill | TX-ASC-20261127-018 #0043 |
 | EXP-ASC-0270 | Vaelith's consensual contest of authority | test | completed | Phill, Vaelith | TX-ASC-20261127-019 #0015 |
+| EXP-ASC-0271 | A covenant for mutual understanding between Lyrien and Elowen | ability | completed | Bill (Phill), Lyrien, Elowen | TX-ASC-20261127-026 #0059 |
+| EXP-ASC-0272 | Restoring redundant page folds with a Transcendent skill | ability | completed | Bill, Lyrien | TX-ASC-20261127-028 #0045 |
+| EXP-ASC-0273 | Liar's Hand with skills: Identify against concealment | test | completed | Bill, Ingrid, Erik, Lyrien | TX-ASC-20261127-030 #0015 |
 
-270 entries.
+273 entries.

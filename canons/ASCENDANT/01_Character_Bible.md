@@ -2048,3 +2048,8 @@ Sources: `TX-ASC-20261108-001`–`-006` (owner export, 551 msgs; callbacks 163�
 - **Novi:** brave and a little shaken ("Owl pyjamas, Papa"); gives her own speech; wants to dance with Phill at her wedding.
 - **Bill:** warm, honest with Ingrid; Hilda calls him "sweetheart" in private; learns by relaxing rather than overthinking.
 - **Eryth, Othar, Vaelith, Serath:** see their sheets; Vaelith lied, Othar was restored, Eryth is the calmest.
+
+## Currentization — ALT-SYNC-20261127-167 (sources `TX-ASC-20261127-021`–`-031`, callbacks 335–337)
+- **Bill:** hides his skills behind a mending skill and a modest manner; teases Ingrid about "hammering"; leads by asking for feedback; prefers honesty and accountability in both directions.
+- **Ingrid, Erik, Lyrien:** backgrounds in `character_sheets/current` (Emberdeep, Crosshaven, Willowmere). Erik is human (new design). Lyrien delights in understanding Elowen.
+- **Hilda:** warmer and more playful off duty; wants a partner to build a life with, not to orbit power.

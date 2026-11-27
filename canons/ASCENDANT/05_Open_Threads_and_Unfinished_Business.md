@@ -1255,3 +1255,6 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 - The informant behind Vaelith's misinformation and the violet constructs (shared foundational Record; creator unidentified); Serath; whether the constructs' recordings reached anyone.
 - Altmar visit with Phill and Jake (Elyndra); Holy Church medical collaboration; the Order's "dubious" and "blatant" pens; the pebble under a bell jar ("?") in the Order.
 - Phill's Academy application (anonymised); Keth's class run by Jake; Phill's Court contract.
+
+## Additions — ALT-SYNC-20261127-167
+- Bill tells the team about Hilda (with Hilda present); smithing lessons with Torsten and Ingrid; Lyrien and Elowen's reading; Hilda's place tonight; the card game continues.
