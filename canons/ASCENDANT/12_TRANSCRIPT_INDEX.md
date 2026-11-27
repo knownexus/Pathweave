@@ -703,6 +703,16 @@ High-value common-ancestry package:
 | 681 | `TX-ASC-20261127-019` | 2026-11-27 | Branch · Refresh successful | 48 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
 | 682 | `TX-ASC-20261127-020` | 2026-11-27 | Branch · Refresh successful | 38 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
 | 683 | `TX-ASC-20261127-021` | 2026-11-27 | Live capture CAP-ASC-20261127-000170 | 21 retained messages in 1 shard(s); immutable live capture chunk; semantic index pending (`[[sync]]`) |
+| 684 | `TX-ASC-20261127-022` | 2026-11-27 | Family Reassurance Dialogue | 76 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 685 | `TX-ASC-20261127-023` | 2026-11-27 | Family Reassurance Dialogue | 56 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 686 | `TX-ASC-20261127-024` | 2026-11-27 | Family Reassurance Dialogue | 54 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 687 | `TX-ASC-20261127-025` | 2026-11-27 | Family Reassurance Dialogue | 46 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 688 | `TX-ASC-20261127-026` | 2026-11-27 | Family Reassurance Dialogue | 66 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 689 | `TX-ASC-20261127-027` | 2026-11-27 | Family Reassurance Dialogue | 38 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 690 | `TX-ASC-20261127-028` | 2026-11-27 | Family Reassurance Dialogue | 64 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 691 | `TX-ASC-20261127-029` | 2026-11-27 | Family Reassurance Dialogue | 74 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 692 | `TX-ASC-20261127-030` | 2026-11-27 | Family Reassurance Dialogue | 62 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 693 | `TX-ASC-20261127-031` | 2026-11-27 | Family Reassurance Dialogue | 64 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
 
 Latest exact source (indexed by `ALT-SYNC-20261102-076`): the owner export "Show session card" (2026-11-02T13:39:21Z, three parts, 380 messages) is packaged as `TX-ASC-20261102-006` (export msgs 0001–0141), `-007` (0142–0359) and `-008` (0360–0380); the raw parts are kept in `transcript_archive/source_imports/2026-11-02/`. It runs continuously from `[[start]]` after `ALT-CP-20261101-032` to the `ALT-CP-20261102-033` endpoint. It contains the text of live captures CAP-000062–000065 (`TX-ASC-20261102-002`–`-005`), but not CAP-000061's single message, and is the only exact source for export msgs 0001–0286, 0310 and 0362–0380. Callback chunks `135`–`137`; the capture-to-export mapping table is in chunk `137`.
 
