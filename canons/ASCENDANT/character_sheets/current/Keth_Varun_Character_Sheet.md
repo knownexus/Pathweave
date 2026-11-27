@@ -18,3 +18,6 @@
 ## Boundaries
 - Does not know Vi is Umbra; treats Vi as a student who defends him.
 - His fairness rule: separate what is observed, inferred and assumed; truth vs honesty vs knowledge.
+
+## 27 November — ALT-SYNC-20261127-166
+- Examined the indescribable pebble; knows 'Jake' (Phill's Court Academy student persona) as exceptionally capable; was invited to Jake's class. Callbacks 333.

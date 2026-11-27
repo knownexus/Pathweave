@@ -754,3 +754,9 @@ The **current** names are [The Hunt Answers All Opposition] (Transcendent), [The
 - **Race level is the average of Class and Profession** (`-010` 0011–0012); S-grade is not Divine (`-015` 0013–0014); nobody can magically see Phill's thoughts and Aeon lacks Phill's causality expertise (`-015` 0011–0012).
 - **Phill's study, not Aeon's, is where the experiments take place** (owner, 25 Nov); the repo now uses location IDs (`-001` 0009).
 - **Ingrid is not romantically interested in Bill** any more (`-020` 0065).
+
+## Corrections — ALT-SYNC-20261127-166 (`TX-ASC-20261127`)
+- **"The Maker" is not an established public epithet** (`-020` 0025–0026); factions use Phill's name and established titles.
+- **Appearing as missing information is concealment** of identity and presence (`-014` 0031–0032).
+- **Jake never danced with Artemis in front of Phill** before the reception; the Blue Danube dance was grounded in `TX-ASC-20261027-002` (`-008` 0009–0010).
+- **Tonken is Dina's grandfather**; Bobo is Dina's living wooden armour (`-012` 0016–0018).

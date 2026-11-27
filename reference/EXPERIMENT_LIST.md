@@ -269,5 +269,12 @@
 | EXP-ASC-0261 | Duskleaf's three experiments | research | completed | Phill, Duskleaf | TX-ASC-20261126-015 #0043 |
 | EXP-ASC-0262 | Objects with inherent properties: the egg series | ability | completed | Phill | TX-ASC-20261126-017 #0045 |
 | EXP-ASC-0263 | The Rock of Valdemar: contesting an inherent property | ability | completed | Phill, Valdemar, Villy | TX-ASC-20261126-020 #0025 |
+| EXP-ASC-0264 | The indescribable pebble | ability | completed | Phill, Villy, Keth Varun, Umbra's operative | TX-ASC-20261127-012 #0033 |
+| EXP-ASC-0265 | Pens with intrinsic properties for each delegation | demonstration | completed | Phill | TX-ASC-20261127-011 #0009 |
+| EXP-ASC-0266 | Atemporal approvals and the union of temporal minorities | demonstration | completed | Phill, Aeon, Keth Varun | TX-ASC-20261127-015 #0027 |
+| EXP-ASC-0267 | One-way memory covenants with Eryth | ability | completed | Phill, Eryth | TX-ASC-20261127-017 #0045 |
+| EXP-ASC-0268 | Restoring Othar after his causal existence was unmade | ability | completed | Phill, Othar | TX-ASC-20261127-018 #0025 |
+| EXP-ASC-0269 | Severing the ability of external authority to apply to himself | ability | completed | Phill | TX-ASC-20261127-018 #0043 |
+| EXP-ASC-0270 | Vaelith's consensual contest of authority | test | completed | Phill, Vaelith | TX-ASC-20261127-019 #0015 |
 
-263 entries.
+270 entries.

@@ -222,3 +222,5 @@ Chunk references are `<number> <date>`: callback files `057`–`061` exist for b
 | The mature Authority, level grants, the restoration Transcendence, the Eidolon forms — `323`–`325` | Jake, Artemis, Caleb, Villy, Aeon, Minaga (and Valdemar the Authority); not public. |
 | A dead Minaga was restored — `324` | Phill, Villy, Aeon, Minaga, Jake, Artemis, Caleb; asked to keep it private. |
 | Caleb's Bloodline — `325` | Phill, Caleb, Jake, Artemis; Caleb says he always had it. |
+| Phill can restore the destroyed; severed external authority — `334` | Eryth, Othar, Vaelith, Serath; the group in the lounge (Villy, Aeon, Valdemar, Umbra, Jake, Artemis). Delegations saw only the unmaking. |
+| Keth Varun cannot recognise "Jake – the student" as Phill — `333` | Keth does not know; Umbra and Villy do. |

@@ -62,3 +62,6 @@ Has Vex (owner). Established Vex icon: **🪓** (`> 🪓 **Valdemar:** text`).
 
 ## 26 November — ALT-SYNC-20261126-165
 - Learns Phill has a full Authority; loses to the Rock of Valdemar and a consent-based pebble test; receives Valdebear, a duck, a terrifying pebble and an Exultant tankard. Callback 328.
+
+## 27 November — ALT-SYNC-20261127-166
+- Attended the engagement as a friend; gifted by Phill; stayed to help at home after the attack. Callbacks 331, 334.

@@ -300,3 +300,6 @@ Apply the current Character Bible and Relationship Map identity/relationship loc
 
 ## 26 November — ALT-SYNC-20261126-165
 - Authority [Sovereignty of Choice] matured; levels Race 521 / Class 501 / Profession 541 (attributes reconciled: native 3,597,539, effective 3,657,756; `02` §1.2); Transcendence 11 [That Which Was Shall Be Again] (price severed); evolved [The Arsenal of Unrestricted Expression] and [The Hunt That Transcends the Journey]; 411 bodies; Bill is the focus. Callbacks 322–328.
+
+## 27 November — ALT-SYNC-20261127-166
+- Public as Umbra's fiancé; severed external authority from applying to him; destroyed and restored Othar; made peace with Eryth and Vaelith; applied (anonymised) to the Court Academy. Callbacks 329–334.

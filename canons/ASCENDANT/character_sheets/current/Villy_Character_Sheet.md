@@ -169,3 +169,6 @@ Phill discarded the first generated Villy arrival; the corrected replay controls
 
 ## 26 November — ALT-SYNC-20261126-165
 - Phill granted Villy a level by Authority (immense resistance; Phill lost none of his Records); Villy shared an alchemy lesson; Phill actualised a Divine-grade restorative from watching him. Callbacks 323, 326.
+
+## 27 November — ALT-SYNC-20261127-166
+- Danced with his daughter; Phill teaches him to dance; received the indescribable pebble ('can't describe it') for the Order; sent his family home during the attack. Callbacks 331–334.

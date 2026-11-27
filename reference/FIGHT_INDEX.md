@@ -2270,3 +2270,13 @@ Outcome: No Transcendences or Phill-specific skills; wards stop lethal blows. Af
 Related: FIGHT-ASC-0222, EXP-ASC-0247
 Tags: #jake #artemis #b-grade #assassins #training #phill
 Source: callback 320.
+
+## FIGHT-ASC-0227 — Phill vs. the central violet entity at the engagement reception
+Start: TX-ASC-20261127-016 canons/ASCENDANT/transcripts/sessions/2026-11-27/TX-ASC-20261127-016/shard-001_messages-0001-0068.md msg 0029 — "I will give you one chance to leave."
+End:   TX-ASC-20261127-016 canons/ASCENDANT/transcripts/sessions/2026-11-27/TX-ASC-20261127-016/shard-001_messages-0001-0068.md msg 0032 — "The central entity's violet radiance collapses."
+Kind: authority duel · Status: completed · Who: Phill vs. the central entity (later restored as Othar) · Watching: Umbra, the Primordials (not involved)
+Location: the Court's garden reception
+Outcome: Offered one chance to leave, the central entity asserts a metaphysical cessation of Phill; Phill grasps its causal existence and Desolation consumes it entirely. The other two are offered the same and the third leaves.
+Related: EXP-ASC-0268
+Tags: #authority #desolation #engagement #othar #phill
+Source: callback 334.

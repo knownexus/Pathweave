@@ -8,3 +8,6 @@
 - **Who:** Valhal Academy instructor, **B-grade**; ran the admissions assessment and is responsible for Team Anxiety's physical training (08:30 Martial Foundations). Dry, observant, warm, strict about professional boundaries; far more practised at drinking than recruits.
 - **Now:** attracted to Bill; learned on 25 Nov that Bill is Phill (and the Eidolon, the split-body bloodline, Umbra as fiancée); calls him "sweetheart"; will speak to Gudrun before breakfast about arrangements. Lives alone.
 - **Not established:** race, age, family, weapon.
+
+## 27 November — ALT-SYNC-20261127-166
+- Dating Bill; Gudrun's arrangement agreed; taught Bill and Torsten to treat movement as dance. Callbacks 329.

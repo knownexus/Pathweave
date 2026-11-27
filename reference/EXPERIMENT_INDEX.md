@@ -2493,3 +2493,78 @@ Question: Can Valdemar's Authority prevail over a property Phill gave a rock, an
 Result: The Insurmountable rock defeats Valdemar and Villy; Phill does not accept it applies to him; in a consent test, asking the pebble to be moved works where force does not.
 Tags: #authority #valdemar #consent #valhal #phill
 Source: callback 328.
+
+## EXP-ASC-0264 — The indescribable pebble
+Start: TX-ASC-20261127-012 canons/ASCENDANT/transcripts/sessions/2026-11-27/TX-ASC-20261127-012/shard-001_messages-0001-0074.md msg 0033 — "i create and hand villy an \"indescribable"
+End:   TX-ASC-20261127-014 canons/ASCENDANT/transcripts/sessions/2026-11-27/TX-ASC-20261127-014/shard-001_messages-0001-0066.md msg 0044 — "Keth looks intrigued."
+Kind: ability · Status: completed · Who: Phill, Villy, Keth Varun, Umbra's operative · Watching: Jake, Umbra
+Location: the Court's garden reception (the Academy and Court)
+Question: Can an object carry an intrinsic property that makes it indescribable, and who can still describe it?
+Result: Villy, Jake (once told) and Umbra's operative cannot describe the pebble; Keth Varun fails too; Phill can, because he does not recognise the pebble's authority; the property is intrinsic, not an enchantment; the pebble is to go in the Order under a bell jar marked "?".
+Tags: #authority #pebble #keth #villy #phill
+Source: callbacks 332–333.
+
+## EXP-ASC-0265 — Pens with intrinsic properties for each delegation
+Start: TX-ASC-20261127-011 canons/ASCENDANT/transcripts/sessions/2026-11-27/TX-ASC-20261127-011/shard-001_messages-0001-0050.md msg 0009 — "Oh actually that reminds me. I want to give the"
+End:   TX-ASC-20261127-012 canons/ASCENDANT/transcripts/sessions/2026-11-27/TX-ASC-20261127-012/shard-001_messages-0001-0074.md msg 0014 — "Tonken's face lights up."
+Kind: demonstration · Status: completed · Who: Phill · Watching: Umbra, Tonken, the delegates
+Location: the garden reception
+Question: Can a pen carry a faction-appropriate property (reassuring, interesting, soothing) as an inherent trait?
+Result: Reassuring pen for the Holy Church, interesting for Altmar, soothing for the Pantheon of Life; the Church's hierarch writes with his; Altmar's Imperial Artificer assesses theirs; dubious and blatant pens are suggested for the Order.
+Tags: #authority #pens #diplomacy #phill
+Related: EXP-ASC-0262
+Source: callback 332.
+
+## EXP-ASC-0266 — Atemporal approvals and the union of temporal minorities
+Start: TX-ASC-20261127-015 canons/ASCENDANT/transcripts/sessions/2026-11-27/TX-ASC-20261127-015/shard-001_messages-0001-0078.md msg 0027 — "What if i request and have approved, the"
+End:   TX-ASC-20261127-016 canons/ASCENDANT/transcripts/sessions/2026-11-27/TX-ASC-20261127-016/shard-001_messages-0001-0068.md msg 0012 — "Umbra closes her eyes and takes a deep breath."
+Kind: demonstration · Status: completed · Who: Phill, Aeon, Keth Varun · Watching: Umbra, Villy
+Location: the garden reception
+Question: What happens to approvals and deadlines when authority is exercised outside time?
+Result: A form approved inside a timeless bubble has no time of approval; Aeon distinguishes causal from temporal lateness; the group drafts contract wording that does not presuppose temporal progression.
+Tags: #time #aeon #paperwork #atemporal #phill
+Related: EXP-ASC-0250
+Source: callback 333.
+
+## EXP-ASC-0267 — One-way memory covenants with Eryth
+Start: TX-ASC-20261127-017 canons/ASCENDANT/transcripts/sessions/2026-11-27/TX-ASC-20261127-017/shard-001_messages-0001-0050.md msg 0045 — "yes i do, if you consent, i can create a"
+End:   TX-ASC-20261127-018 canons/ASCENDANT/transcripts/sessions/2026-11-27/TX-ASC-20261127-018/shard-001_messages-0001-0048.md msg 0016 — "Eryth's silver rings settle into a gentle,"
+Kind: ability · Status: completed · Who: Phill, Eryth
+Location: a location chosen by Eryth
+Question: Can two opposed beings exchange recollections safely through a temporary, revocable, one-way covenant?
+Result: Eryth shares who informed them; Phill traces and Identifies the violet constructs (external protective architecture that also records interactions between opposing authorities); a reverse covenant shows Eryth Phill's path and beliefs.
+Tags: #covenant #eryth #authority #phill
+Source: callback 334.
+
+## EXP-ASC-0268 — Restoring Othar after his causal existence was unmade
+Start: TX-ASC-20261127-018 canons/ASCENDANT/transcripts/sessions/2026-11-27/TX-ASC-20261127-018/shard-001_messages-0001-0048.md msg 0025 — "*i create a space nearby which prevents causal"
+End:   TX-ASC-20261127-018 canons/ASCENDANT/transcripts/sessions/2026-11-27/TX-ASC-20261127-018/shard-001_messages-0001-0048.md msg 0028 — "Othar regards Phill with considerable"
+Kind: ability · Status: completed · Who: Phill, Othar · Watching: Eryth
+Location: a causally sealed space near Eryth's chosen place
+Question: Can [That Which Was Shall Be Again] restore an entity whose causal existence Phill's Desolation unmade, and offer them an informed choice?
+Result: Othar is restored and offered the choice to leave or stay; he chooses to listen and accepts a one-way covenant.
+Tags: #restoration #transcendence #othar #consent #phill
+Related: EXP-ASC-0256, FIGHT-ASC-0227
+Source: callback 334.
+
+## EXP-ASC-0269 — Severing the ability of external authority to apply to himself
+Start: TX-ASC-20261127-018 canons/ASCENDANT/transcripts/sessions/2026-11-27/TX-ASC-20261127-018/shard-001_messages-0001-0048.md msg 0043 — "*before they arrive, i sever the conceptual"
+End:   TX-ASC-20261127-018 canons/ASCENDANT/transcripts/sessions/2026-11-27/TX-ASC-20261127-018/shard-001_messages-0001-0048.md msg 0044 — "Phill severs the conceptual connection through"
+Kind: ability · Status: completed · Who: Phill
+Location: the chosen meeting place
+Question: Can Phill remove the conceptual connection through which external authority could impose itself on him without extending that to others?
+Result: He severs it for himself only, not for Eryth or Othar, before Vaelith arrives.
+Tags: #authority #sovereignty-of-choice #phill
+Related: EXP-ASC-0270
+Source: callback 334.
+
+## EXP-ASC-0270 — Vaelith's consensual contest of authority
+Start: TX-ASC-20261127-019 canons/ASCENDANT/transcripts/sessions/2026-11-27/TX-ASC-20261127-019/shard-001_messages-0001-0048.md msg 0015 — "I believed myself able to withstand an attempt,"
+End:   TX-ASC-20261127-019 canons/ASCENDANT/transcripts/sessions/2026-11-27/TX-ASC-20261127-019/shard-001_messages-0001-0048.md msg 0028 — "Vaelith's crystalline planes become motionless."
+Kind: test · Status: completed · Who: Phill, Vaelith · Watching: Eryth, Othar
+Location: the chosen meeting place
+Question: Can Vaelith's Divine authority impose a principle on Phill under agreed experimental conditions?
+Result: Phill answers "No."; Vaelith increases the assertion until reality is unnaturally rigid; nothing happens; Vaelith had also deliberately misrepresented information.
+Tags: #authority #vaelith #contest #consent #phill
+Related: EXP-ASC-0269
+Source: callback 334.
