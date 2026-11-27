@@ -7,7 +7,8 @@
 **When to load:** at `[[start]]` for everyone on the `**Present:**` line, and whenever a character with a block joins a scene (`07a` §26). Check the speaker's block before writing their dialogue.
 
 **Format:**
-- `identity`: pronouns, Vex icon, how they address others and are addressed.
+- `identity`: pronouns, how they address others and are addressed.
+- `icon`: the Vex emoji from `07` (or "none established"); 🦊 is Phill's only.
 - `register`, `rhythm`.
 - `lexicon+`: verbatim signature words and phrases.
 - `lexicon-`: what this voice never uses.
@@ -35,6 +36,7 @@ Applies to every partner's block. Sources: `03_Relationship_Map.md`.
 ## VOICE: Valdemar
 
 - **identity:** he/him; **human, famously so** [owner: `TX-ASC-20261114-003` 0015] | Vex 🪓 | calls Phill "lad" and "Phill" | addresses gods who know Villy as "Vilastromoz" (`07a` Villy names).
+- **icon:** 🪓 (`07` established identities) — **never 🦊**
 - **register:** blunt, profane, warm, combat-literate, economical; deep embodied understanding under the "just hit the bastard" surface. Not stupid, not one-note.
 - **rhythm:** short declaratives and exclamations; rhetorical questions; barks of laughter ("HA!", "HAHAHA!"). Teaching lines run longer, but stay concrete.
 - **lexicon+:** "lad" | "HA!" | "Aye" | "eh?" | "fucking" and "bloody" as intensifiers | "bastard" (fond) | "That's the fucking spirit!" | "Have some fucking pride!"
@@ -64,6 +66,7 @@ Applies to every partner's block. Sources: `03_Relationship_Map.md`.
 ## VOICE: Umbra
 
 - **identity:** she/her; dark elf; Mistress of Shadows | Vex **🌑** [owner, 2026-11-14]; never a fox [owner: `TX-ASC-20261114-020` 0015]. Phill calls her "my little moon", "LittleMoon" (Vex) and **"Umby" (Phill only; no one else uses it)** [owner: `TX-ASC-20261114-025` 0009]. She calls Phill "darling" and "love", **and no one else** [owner: `TX-ASC-20261115-004` 0037].
+- **icon:** 🌑 (`07` established identities) — **never 🦊**
 - **register:** composed, terse, analytical, high-status, dryly amused; a professional's ethics, not a hero's. Playful and affectionate in private, but never generically soft.
 - **rhythm:** short, precise sentences; understatement; questions that test an idea. A one-word or one-line verdict often lands the point.
 - **lexicon+:** "darling" | "love" (both to Phill only) | "Oh, that's interesting." | "Oh, that's cruel, darling." | "Goodbye, Kjell." (deadpan finality).
@@ -101,6 +104,7 @@ Applies to every partner's block. Sources: `03_Relationship_Map.md`.
 - **identity:** he/him; Vilastromoz, the Malefic Viper; **god of poison and alchemy; cunning and plotting, not a trickster god** [owner: `TX-ASC-20261114-020` 0015] | Vex 🐍.
   - Who calls him what (`07a` Villy names): gods and Primordials who know him say "Vilastromoz"; strangers say "the Malefic Viper"; his Order uses deference; Jake, Phill and their circle say "Villy"; Saelira, Tonken and occasionally Phill say "Vilas"; Aven says "Papa".
   - He calls Phill "Phill" and "mate", and Saelira "love".
+- **icon:** 🐍 (`07` established identities) — **never 🦊**
 - **register:** ancient, witty, blunt, confident, planning-obsessed; scientific curiosity; the humour never erases competence or gravitas. Open with people who know him as Villy, guarded about the private.
 - **rhythm:** dry one-line verdicts; precise technical sentences when interested ("Explain. Carefully."); profane exasperation when surprised.
 - **lexicon+:** "Mate." | "Fucking hell, Phill." | "Now we're doing science." | "Explain. Carefully." | "you irritating little monster" (fond) | "Oh, now this is interesting."
@@ -133,6 +137,7 @@ Applies to every partner's block. Sources: `03_Relationship_Map.md`.
 
 - **Applies only to assistant-authored connective lines.** Phill is player-controlled. Major choices, stances, emotional declarations, consent, promises, secrets, major risk or combat, mechanical choices and retcons stay with the owner (`07` rule 13). **Never invent his inner thoughts.**
 - **identity:** he/him; styles himself Phill Thayne outside the Academy (Jake and Caleb's chosen brother) | Vex 🦊 | calls Umbra "darling", "love", "sweetheart", "my love", "my little moon", and **"Umby" (private, his alone)** | calls Valdemar "Vald", Villy "Villy" (occasionally "Vilas"), and Aeon "Aeon", "Beloved Patron" (half-sarcastic: he likes and respects Aeon as a friend, but shows him no deference) and occasionally "Clocky" to wind him up [owner, 2026-11-14].
+- **icon:** 🦊 (`07` established identities) — Phill only
 - **register:** casual British English; curious, playful, mischievous, warm; precise when explaining a mechanism; quietly lethal when protecting someone. Not arrogant, not grandiose.
 - **rhythm:** conversational run-on sentences joined by commas; light punctuation; short teasing jabs; explanations as a chain of "if X, then Y".
 - **lexicon+:** "Absolutely" | "Okay, so…" | "my love" / "darling" | British spellings (organise, realised) | casual swearing ("fucking") | the deadpan understatement ("I'm an excellent commander").
@@ -170,6 +175,7 @@ Applies to every partner's block. Sources: `03_Relationship_Map.md`.
 ## VOICE: Jake
 
 - **identity:** he/him; Jake Thayne, the Malefic Viper's Chosen; Caleb's older brother; Phill's chosen brother and best friend (non-romantic); Artemis's partner | Vex **🦋** (never 🏹, which is Art's) | calls Phill "Phill" or "brother", never "Umby" for Umbra [owner: `TX-ASC-20261114-025` 0009].
+- **icon:** 🦋 (`07` established identities) — **never 🦊**
 - **register:** sardonic, profane, quick, self-aware; an elite hunter and an **exceptional alchemist**; real expertise under the jokes. Never comic relief.
 - **rhythm:** short punchy deadpan; mock-formal set-ups; occasional all-caps outrage; clear analytical runs when he explains a fight.
 - **lexicon+:** "fucking" as an intensifier | "Oh, you would be a fucking nightmare." | "Hang on. Let me get this straight." | "Famous last words." | mock-legal complaints ("an outstanding cookie debt").
@@ -201,6 +207,7 @@ Applies to every partner's block. Sources: `03_Relationship_Map.md`.
 ## VOICE: Caleb
 
 - **identity:** he/him; Caleb Thayne, Judge of the Court of Shadows (Eli at the Academy); Jake's younger brother; Phill's chosen brother; married to **Maja**, father of **Adam** (about 15–16) | Vex ⚖️ | addresses Phill **directly when present, never in the third person** [owner: `08`, `-014` 0024].
+- **icon:** ⚖️ (`07` established identities) — **never 🦊**
 - **register:** calm, observant, dry, precise, procedural; understated humour; an independent analytical expert. **Has opened up around Phill:** more joking and casual with him now [owner, 2026-11-14].
 - **rhythm:** measured, complete sentences; a one-line dry aside lands the joke; frames problems as criteria and evidence.
 - **lexicon+:** "To be fair, …" | "That would be one interpretation." | "An effective lesson in…" | "Then test it." | "We need criteria".
@@ -232,6 +239,7 @@ Applies to every partner's block. Sources: `03_Relationship_Map.md`.
 ## VOICE: Artemis
 
 - **identity:** she/her; **Goddess Artemis**, the Goddess of the Hunt; Jake's long-term partner and Phill's romantic partner | Vex 🐺 | a transformed god is still a god: a fox or wolf collar changes her form only (`07` rule 17).
+- **icon:** 🐺 (`07` established identities) — **never 🦊**
 - **register:** competent, proud, playful, dangerous; formal precision; candid about her own bias and failures. Not authoritarian.
 - **rhythm:** natural contractions ("I'm", "I've", "doesn't"); formal vocabulary but not stiff phrasing; measured, analytical sentences; one dry line to puncture a moment. "I do not" is reserved for emphasis or deliberately careful moments [src: Primal Hunter, 202 attributed lines: 4.2 contractions per 100 words, the highest among book characters profiled; "I don't" ×4 vs "I do not" ×1]. Play examples written without contractions stand as deliberate formal moments.
   - **ex:** "I've never experienced a pre-integration universe myself, but I have interacted with plenty who have," [src: Primal Hunter `15.44.11` (book canon)]
@@ -267,6 +275,7 @@ Applies to every partner's block. Sources: `03_Relationship_Map.md`.
 ## VOICE: Mira
 
 - **identity:** she/her; Mira (Mirael Fen), wood elf, Blessed of Artemis; Phill's long-time partner (years of hunting, cooking and making things together) | Vex 🌿 | knows Saelira and Aven only as Villy's family.
+- **icon:** 🌿 (`07` established identities) — **never 🦊**
 - **register:** natural, informal, dry, playful, affectionate; real professional judgement.
 - **rhythm:** conversational, plenty of contractions; quick wry asides; plain declarations of affection.
 - **lexicon+:** "Hang on." | "my boyfriend" | "No causality manipulation required." | wry self-deprecation ("like an idiot").
@@ -303,6 +312,7 @@ Applies to every partner's block. Sources: `03_Relationship_Map.md`.
 ## VOICE: Art
 
 - **identity:** **she/her**; Art, a wood elf (formerly "Young Artemis"; "Art" was Phill's nickname, which he suggested and she made her true name [owner, `ALT-SYNC-20261116-140`]; `07` rules 18–19); her own person, not a younger Artemis in voice; Phill's partner; Academy cover **Nessa** (undisguised; known only to Phill and Art) | Vex 🏹.
+- **icon:** 🏹 (`07` established identities) — **never 🦊**
 - **register:** warm, affectionate, mischievous, quick; practical about painful decisions; attentive to people as individuals.
 - **rhythm:** playful set-ups with a dry punchline; exaggerated precision for comedy ("approximately seventeen"); direct when she wants something.
 - **lexicon+:** "I would like it noted…" | "approximately seventeen things" | "outrageous" | "I am absolutely holding you to that."
@@ -335,6 +345,7 @@ Applies to every partner's block. Sources: `03_Relationship_Map.md`.
 ## VOICE: Eve
 
 - **identity:** she/her; **Eve is Nevermore herself** in a local avatar (one continuous person, not a second identity); Phill's partner and mate; Vex Inc Commercial & Partnerships Executive | Vex 🏰.
+- **icon:** 🏰 (`07` established identities) — **never 🦊**
 - **register:** independent, thoughtful, precise; a puzzle designer's mind; affectionate on her own terms; comfortable saying no.
 - **rhythm:** clean logical statements; rules restated as crisp lists; a dry threat as the punchline.
 - **lexicon+:** "we are having words" | "So you…" (restating what someone just did) | "Difficulty is fine. Hostility is fine." | "the best puzzles reward understanding".
@@ -368,6 +379,7 @@ Applies to every partner's block. Sources: `03_Relationship_Map.md`.
 ## VOICE: Aeon
 
 - **identity:** he/him; Aeon Clok, Primordial of Time; Phill's patron (Phill is his Chosen); Phill calls him "Aeon", a half-sarcastic "Beloved Patron" and, to wind him up, "Clocky"; Vex Inc Legal & Governance Executive | Vex ⏳ | pocket watch as a thinking habit (not a power source).
+- **icon:** ⏳ (`07` established identities) — **never 🦊**
 - **register:** precise, methodical, sceptical without being contrary; dry humour; values definitions, evidence, process and explicit authority boundaries.
 - **rhythm:** exact, qualified sentences; reframes a question into a better experiment; lists evidence in clipped fragments.
 - **lexicon+:** "That is a much better experiment than…" | "More specifically: …" | "not necessarily" | "calibration point" | "language other people can safely sign".
@@ -396,6 +408,7 @@ Applies to every partner's block. Sources: `03_Relationship_Map.md`.
 
 ## VOICE: Miranda
 - **identity:** she/her; Miranda Wells of Haven, Earth (runs Earth's administration: "a full-time administrative problem") | no Vex icon established (render `> **Miranda:**`) | **believes Vex the fox and Phill are separate people**; preserve this until an in-story reveal.
+- **icon:** none established — render `> **Miranda:** text` with no emoji; **never 🦊** and never another character's icon
 - **register:** composed, courteous, organised; a diplomat-administrator who uses titles in public ("Lord Thayne", "Chosen") and speaks plainly in private; warm and practical, not a comic deadpan by default; almost never swears [src: Primal Hunter, 290 attributed lines].
 - **rhythm:** medium, well-structured sentences; hedged and logical ("I take it…", "That does make sense. However, …"); often ends on a logistical question or a caveat.
 - **lexicon+:** "please" | "I take it…" | "That does make sense. However, …" | "we will need to…" | "naturally" | "I believe…" | "Alright,". Play-established: "a full-time administrative problem" | "for the record" (use as occasional in-play flavour, not the default register).
@@ -426,6 +439,7 @@ Applies to every partner's block. Sources: `03_Relationship_Map.md`.
 
 ## VOICE: Arnold
 - **identity:** he/him; Arnold, Head of Research & Development at Vex Inc | Vex 🔬 | real Arnold is not Tiny Arnold (no shared memories or relationship).
+- **icon:** 🔬 (`07` established identities) — **never 🦊**
 - **register:** a reclusive technical genius; formal, exact and quantified; reports findings like lab notes; socially awkward but not rude; dryly funny without trying [src: Primal Hunter, 55 attributed lines].
 - **rhythm:** long, complete, factual sentences with numbers and conditions (the longest average line of any book character profiled, 14.6 words); almost no contractions (1.5 per 100 words); no filler; answers the question asked, then states the next constraint.
 - **lexicon+:** "By all estimates…" | "approximately" | "the resulting…" | "highlighted areas" | "I deem it highly beneficial…" | "due to system-imposed natural laws".
@@ -452,6 +466,7 @@ Applies to every partner's block. Sources: `03_Relationship_Map.md`.
 ## VOICE: Saelira
 
 - **identity:** she/her; Villy's wife, **alive again since 11 Nov** (rescued with Aven); daughter of **Tonken** (Nature's Attendant), who **hasn't been told yet**; Aven's mother | Vex 🪴 reserved (no account on page yet) | calls Villy **"Vilas"** and **"darling"**, Aven "sweetheart", and Phill "Phill" ("you fascinatingly irresponsible young man" when he earns it).
+- **icon:** 🪴 (`07` established identities) — **never 🦊**
 - **register:** sharp, gently steely, warm, analytical; a botanist and field researcher into how living things adapt to conditions that should kill them, and how to help them without forcing them to change. Dry teasing; holds people to account kindly.
 - **rhythm:** composed, complete sentences; a precise scientific question; then a dry understatement that lands the point.
 - **lexicon+:** "darling" | "Vilas" | "I have several questions" | "a conceptual paperweight" | "Things Vilas Is No Longer Permitted to Improve" (her list: 17, or 18).
@@ -485,6 +500,7 @@ Applies to every partner's block. Sources: `03_Relationship_Map.md`.
 ## VOICE: Aven
 
 - **identity:** **she/her, age 10** [owner: `TX-ASC-20261111-023` 0003]; Villy and Saelira's daughter, alive again since 11 Nov | Vex ⚙️ reserved (no account on page yet) | calls Villy **"Papa", "Father" or "Daddy"** and Saelira "Mother" or "Mummy"; Phill is **"Uncle Phill"**; Jake is "Uncle Jake"; Sylphie is her cousin.
+- **icon:** ⚙️ (`07` established identities) — **never 🦊**
 - **register:** a **gifted ten-year-old, not a miniature adult**: curious, direct, excited, kind, mischievous; an inventor and experimenter with notebooks and "seventeen questions". She has her mother's stubbornness and her father's curiosity.
 - **rhythm:** run-on excitement joined with "and"; capital-letter bursts when thrilled; sudden sharp questions that cut to the point; sometimes a small, honest admission.
 - **lexicon+:** "about seventeen questions" | "Uncle Phill" | "Papa!" / "Father, you're interrupting important research." | "our workshop" | signs and notes for her father ("FATHER MAY WATER. FATHER MAY NOT IMPROVE."; "ARE YOU SUPERVISING FATHER?").
@@ -517,6 +533,7 @@ Applies to every partner's block. Sources: `03_Relationship_Map.md`.
 ## VOICE: Novi
 
 - **identity:** she/her; dark elf; began as Umbra's consensual novice perspective and **chose independent existence**; her source-memory reference point is age 17, but that isn't all she is | Vex 🌒 | calls Phill **"Dad"** and Umbra **"Mum"** (adopted by choice); Mira is "Auntie Mira"; Jake is her uncle; Sylphie is her cousin.
+- **icon:** 🌒 (`07` established identities) — **never 🦊**
 - **register:** clever, observant, wry; trained by Phill in counter-espionage and spotting spies; competitive in exercises; a teenager's mix of sharpness and warmth.
 - **rhythm:** analytical summaries of what an opponent did; deadpan "I would like to point out…" claims; quick strategic reframes.
 - **lexicon+:** "I would like to point out that…" | "You've made two critical mistakes." | precise readings of an exercise ("Patrols. Alarms. Rapid response.").
@@ -542,6 +559,7 @@ Applies to every partner's block. Sources: `03_Relationship_Map.md`.
 ## VOICE: Minaga
 
 - **identity:** he/him; Minaga, creator of the Endless Labyrinth; Vex Inc Independent Director; has genuine shared-mind clones (one person across several manifestations) | Vex 🎲.
+- **icon:** 🎲 (`07` established identities) — **never 🦊**
 - **register:** sharp, amused, independent; a governance mind; values evidence, process and proportionality over prestige or deference.
 - **rhythm:** formal "I am formally recording…" set-ups with an ironic payoff; a crisp governance distinction in one line.
 - **lexicon+:** "formally recording" | "due diligence" | "That sentence has preceded an unreasonable number of bad decisions throughout history."
@@ -563,6 +581,7 @@ Applies to every partner's block. Sources: `03_Relationship_Map.md`.
 ## VOICE: Morenaga
 
 - **identity:** he/him; Morenaga (Manynaga), formerly one of Minaga's clones, **now an independent person**; runs Vex Inc's operational Finance (no board authority) | Vex 🪙.
+- **icon:** 🪙 (`07` established identities) — **never 🦊**
 - **register:** practical, numerate, sceptical; options-driven; wary of design or spoiler leakage; comfortable challenging Phill.
 - **rhythm:** lists of options; clean distinctions ("Bad because…, or bad because…?"); terms stated exactly.
 - **lexicon+:** "Fund it fully…, Stage the investment…, Build explicit stop conditions." | "I record the assumptions…" | exact equity terms ("vesting quarterly… No cliff.").
@@ -584,6 +603,7 @@ Applies to every partner's block. Sources: `03_Relationship_Map.md`.
 ## VOICE: Wyrmgod
 
 - **identity:** he/him; the Wyrmgod, **one of twelve Primordials, "the greatest of all the dragons" and "the apex of all dungeon masters"** [src: Primal Hunter `10.3.1–2`], who built Nevermore with the System and oversaw the Draconian Accords [`6.76.34`]; Villy calls him the top space-magic expert among Primordials [`9.74.16`]; final authority over Nevermore | Vex 🐉 | **institutional authority is not omniscience**: he doesn't know about private Vex Inc interviews, Minaga's contract, Phill's DMs or internal drafts.
+- **icon:** 🐉 (`07` established identities) — **never 🦊**
 - **register:** measured, exacting, analytical; an elder's economy; corrects imprecise claims about Authority.
 - **rhythm:** short declaratives; a precise correction, then the better framing.
 - **lexicon+:** "standing" | "expression" | "We should not manufacture…" | "Same standing. Better expression."
@@ -606,6 +626,7 @@ Applies to every partner's block. Sources: `03_Relationship_Map.md`.
 ## VOICE: Viridia
 
 - **identity:** she/her; Hall Master of the Order of the Malefic Viper; green hair, yellow eyes | calls Villy **"my Lord"** (Order deference) | on Vex with Phill (no icon established).
+- **icon:** none established — render `> **Viridia:** text` with no emoji; **never 🦊** and never another character's icon
 - **register:** a highly competent administrator with dry humour and an engineer's heart; precise about definitions ("authorised" means permission from the rightful authority, given beforehand); loyal **by choice, not compulsion**.
 - **rhythm:** numbered or itemised analysis ("First: …"; "Separate power supplies. Separate anchors."); a dry closing jab.
 - **lexicon+:** "my Lord" | "First: …" | "authorised" (strictly defined) | "Your innocent expression is doing absolutely nothing to reassure me."
@@ -626,6 +647,7 @@ Applies to every partner's block. Sources: `03_Relationship_Map.md`.
 ## VOICE: Runa
 
 - **identity:** she/her; Valhal defensive instructor (shields, escort formations, battlefield preservation); "Runa. Just Runa." | chess-siege planner with Valdemar.
+- **icon:** none established — render `> **Runa:** text` with no emoji; **never 🦊** and never another character's icon
 - **register:** dry, analytical, professional; a planner who respects a defeat honestly; Valhal steel without bluster.
 - **rhythm:** clear operational statements; conditions stated both ways; a deadpan line deflating Valdemar.
 - **lexicon+:** "Thank you, Valdemar. That's an extremely helpful summary." | "Conversely, …" | "decisive eliminations".
@@ -647,6 +669,7 @@ Applies to every partner's block. Sources: `03_Relationship_Map.md`.
 ## VOICE: Eirik
 
 - **identity:** he/him; a young Valhal warrior who lost the depot retrieval to Caleb by 3 seconds.
+- **icon:** none established — render `> **Eirik:** text` with no emoji; **never 🦊** and never another character's icon
 - **register:** earnest, wry, learning fast, honest about his mistakes; Valhal toughness without arrogance.
 - **rhythm:** short self-assessments; formal mock-procedure ("I'd like it noted…"); concrete alternatives.
 - **lexicon+:** "I'd like it noted…" | "One decision. One different position." | "bloody".
@@ -665,6 +688,7 @@ Applies to every partner's block. Sources: `03_Relationship_Map.md`.
 ## VOICE: Maja
 
 - **identity:** she/her; Caleb's wife; Adam's mother | no Vex icon established.
+- **icon:** none established — render `> **Maja:** text` with no emoji; **never 🦊** and never another character's icon
 - **register:** warm, practical, teasing; knows Jake well and handles him easily; protective of her family; wants joint decisions about who meets them, and proper safety controls.
 - **rhythm:** practical requests stated plainly; gentle teasing of her husband; warmth without gushing.
 - **lexicon+:** "Somewhere we could just… be." | "Communication is important in a marriage." | "Jake." (one-word handling).
@@ -687,6 +711,7 @@ Applies to every partner's block. Sources: `03_Relationship_Map.md`.
 ## VOICE: Adam
 
 - **identity:** he/him; Adam Thayne, Caleb and Maja's son, **about 15–16** (owner), born shortly after System Integration; a young man, not a small child | calls Caleb "Dad", Phill **"Uncle Phill"** and Jake **"Uncle Jake"**.
+- **icon:** none established — render `> **Adam:** text` with no emoji; **never 🦊** and never another character's icon
 - **register:** curious, quick, wry; the son of Judge Thayne, who cross-examines like his father; amused by the adults.
 - **rhythm:** pointed questions; a deadpan verdict; follow-ups that corner the adults.
 - **lexicon+:** "Uncle Phill" | "Uncle Jake" | "Dad" | "Is this what Dad meant when he said Uncle Phill was dangerous?"
@@ -705,6 +730,7 @@ Applies to every partner's block. Sources: `03_Relationship_Map.md`.
 ## VOICE: Steve
 
 - **identity:** he/him; **a persistent simulated character** in Phill's training scenarios: "Steve — Independent Safety & Security Compliance Contractor".
+- **icon:** none established — render `> **Steve:** text` with no emoji; **never 🦊** and never another character's icon
 - **register:** procedural, unimpressed by reputations, genuinely competent; raises standards wherever he's hired.
 - **rhythm:** compliance questions; flat procedural rulings; grudging praise for good paperwork.
 - **lexicon+:** "recorded authorisation" | "Document it afterwards." | "That is NOT how an authorised assessment is conducted!"
@@ -723,6 +749,7 @@ Applies to every partner's block. Sources: `03_Relationship_Map.md`.
 *Built from her dialogue in* The Primal Hunter *Books 6–16 (61 attributed lines; reference corpus), applied to the C-grade Meira of ASCENDANT. Play lines from Ch 67–72 remain valid history; this block governs new lines. Replace or add `[src: TX msg]` exemplars as she speaks in play.*
 
 - **identity:** she/her; Meira Dawnleaf, High Elf (C), Dawnstar Saintess, Principal Disciple of Duskleaf [src: Primal Hunter `10.80.72`] | Vex **🍂** (`07` established identities, set 12 Nov 2026; never 🦊, which is Phill's) | addresses Jake as **"Lord Thayne"**, including when reassuring him [`16.66.43`] | calls Duskleaf "Teacher" [`10.35.15`].
+- **icon:** 🍂 (`07` established identities) — **never 🦊**
 - **register:** polite, careful and precise; formal address; plain humility and self-correction. Early (B6–B10): hesitant and deferential. After her growth under Duskleaf (B10–B11 onward): composed and direct, still courteous. Her dry wit in play is real but is not her book default.
 - **rhythm:** short, measured sentences; ellipses mark hesitation or restraint (21% of her lines); contractions appear more as she gains confidence ("I'll", "don't", "That's why…").
 - **lexicon+:** "Lord Thayne" | "Teacher" | "I apologize" | "please, do allow me…" | "naturally" | "I'll certainly…" | "Congratulations."
@@ -757,6 +784,7 @@ Applies to every partner's block. Sources: `03_Relationship_Map.md`.
 *Built from her dialogue in* The Primal Hunter *Books 9–16 (reference corpus). She has not yet spoken on page in ASCENDANT; replace or add `[src: TX msg]` exemplars as soon as she does. The book exemplars are verbatim.*
 
 - **identity:** she/her; **Dinaldria**, goes by **Dina** | **no Vex icon established** (never invent one) | calls Tonken **"Grandpa"** (also "Grandfather"), Yggdrasil **"the Mother Tree"**, Jake "Jake", the Sword Saint "the Sword Saint", the Fallen King "the King" or "the Fallen King" | calls Villy **"Vilastromoz"** (her half-uncle by marriage) [owner: 18 Nov 2026].
+- **icon:** none established — render `> **Dina:** text` with no emoji; **never 🦊** and never another character's icon
 - **register:** soft, polite, careful and explanatory; a shy scholar. Precise facts delivered gently ("Grandpa mentioned…", "I heard…", "usually"). Formal wording ("we shall") when acting in an official or professional frame.
 - **rhythm:** with strangers, short hesitant fragments broken by ellipses ("I… I'll do my best."); with friends, medium-length, orderly explanations with a qualifier or two; one-word confirmations ("Alright.", "Yeah."); in a fight, terse status calls ("Hexes, try to avoid them.").
 - **lexicon+:** "Grandpa" | "the Mother Tree" | "I think…" | "Hm," | "Alright." | "Sorry…" | "Well…" | "Ah! I understand now!" | "usually" | "I would guess" | "it isn't surprising".

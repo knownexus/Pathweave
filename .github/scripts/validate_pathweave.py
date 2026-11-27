@@ -518,6 +518,28 @@ if _scene_tool.exists():
     if _proc.returncode not in (0, 1):
         error("scene registry check crashed: " + (_proc.stderr.strip().splitlines() or ["unknown error"])[-1])
 
+# Vex icon guard: 🦊 is Phill's only; every voice block states its icon ---------------
+_FOX = re.compile(r"\U0001F98A\s*\*\*([^*:\n]+?):?\*\*")
+_FOX_KNOWN = {  # historical misrenders, recorded not rewritten (owner ruling 14 Nov: Umbra is never a fox)
+    "canons/ASCENDANT/transcripts/sessions/2026-11-15/TX-ASC-20261115-013",
+    "canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261115-000128.md",
+}
+for _f in (ROOT / "canons/ASCENDANT/transcripts").rglob("*.md"):
+    _rel = _f.relative_to(ROOT).as_posix()
+    if any(_rel.startswith(k) for k in _FOX_KNOWN):
+        continue
+    for _n, _line in enumerate(_f.read_text(encoding="utf-8", errors="ignore").splitlines(), 1):
+        for _m in _FOX.finditer(_line):
+            if not _m.group(1).strip().startswith("Phill"):
+                error(f"Vex icon: \U0001F98A used for {_m.group(1).strip()!r} at {_rel}:{_n} (fox is Phill's only)")
+_vb = ROOT / "canons/ASCENDANT/character_sheets/00_VOICE_BLOCKS.md"
+if _vb.exists():
+    for _name, _body in re.findall(r"## VOICE: (\w+)\n(.*?)(?=\n---\n|\Z)", _vb.read_text(encoding="utf-8"), re.S):
+        if "- **icon:**" not in _body:
+            error(f"voice block {_name} has no icon line")
+        elif _name != "Phill" and re.search(r"- \*\*icon:\*\*\s*\U0001F98A", _body):
+            error(f"voice block {_name} uses the fox icon (Phill only)")
+
 # Commit convention ----------------------------------------------------------
 # control/00c_Command_Reference.md §12. Pull-request runs check out a synthetic merge
 # commit, so only pushes (and local runs) are checked. A warning, never an error.

@@ -159,6 +159,7 @@ Examples:
 - Do not prepend `-Coalition:`, `-Jake:`, etc. to assistant-rendered messages; that syntax is for Phill's input. The blockquote itself indicates displayed chat.  
 - If multiple Vex messages appear, each message must remain inside Markdown quote formatting. Narration between messages remains normal narration outside the quote.  
 - Preserve the sender's established emoji beside their name. Do not swap it for a merely thematic emoji.  
+- **🦊 belongs to Phill only.** Never use it for anyone else, and never fall back to it for a character whose icon is missing or unknown ("Vex" is also the fox's name; it is not a default icon). A character with no established icon is rendered `> **Name:** text` with no emoji, never with another character's icon. Each voice block carries an `icon` line; check it before rendering.  
 - If canon has not established a Vex emoji for a character, render `> **Name:** Message text` until one is established; **do not invent one**.  
 - When displaying a Vex message Phill just supplied, preserve his actual wording. Under the general Phill-portrayal rule, the AI may add brief **low-stakes group-chat** interjections for Phill when natural conversational flow requires it, using 🦊 and his established voice. Do not invent a private DM, disclosure, promise, consent, decision, relationship statement, or other substantive Phill message. If uncertain, leave Phill's message unwritten.
 
