@@ -1272,3 +1272,7 @@ Dina has not yet appeared on page; this section records canon relationships and 
 - **Phill ↔ the Altmar Empire and the Holy Church:** collaboration prospects (Elyndra; medical products); the Church delegation is friendlier than expected.
 - **Phill ↔ Villy and Aven/Saelira:** dance lessons; snake slippers; Aven remains Phill's apprentice.
 - **Phill ↔ Keth Varun:** Keth knows only Jake the student; Phill's anonymised Academy application.
+
+## Currentization — ALT-SYNC-20261127-167 (sources `TX-ASC-20261127-021`–`-031`, callbacks 335–337)
+- **Bill ↔ Hilda:** dating ("Rosebud" / "sweetheart"); Hilda will join him when he tells the team; he visits her tonight.
+- **Bill ↔ Ingrid:** platonic (her choice); **Lyrien ↔ Elowen:** a covenant of mutual understanding; **Bill ↔ Torsten:** will learn smithing with Ingrid; Bill will teach Torsten to dance.

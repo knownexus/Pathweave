@@ -2568,3 +2568,35 @@ Result: Phill answers "No."; Vaelith increases the assertion until reality is un
 Tags: #authority #vaelith #contest #consent #phill
 Related: EXP-ASC-0269
 Source: callback 334.
+
+## EXP-ASC-0271 — A covenant for mutual understanding between Lyrien and Elowen
+Start: TX-ASC-20261127-026 canons/ASCENDANT/transcripts/sessions/2026-11-27/TX-ASC-20261127-026/shard-001_messages-0001-0066.md msg 0059 — "*i take her hand and place my other against"
+End:   TX-ASC-20261127-026 canons/ASCENDANT/transcripts/sessions/2026-11-27/TX-ASC-20261127-026/shard-001_messages-0001-0066.md msg 0062 — "Lyrien looks between Bill and Elowen, still"
+Kind: ability · Status: completed · Who: Bill (Phill), Lyrien, Elowen
+Location: Hearth Hall, Courtyard Twelve
+Question: Can Bill offer a voluntary covenant that lets a non-plant-speaker understand a plant's deliberate communication?
+Result: Lyrien and Elowen each understand the other's intended communication (not thoughts or feelings), either may withdraw; Bill hides the mechanism behind "you both wanted to talk".
+Tags: #covenant #plants #lyrien #elowen #bill
+Related: EXP-ASC-0267
+Source: callback 337.
+
+## EXP-ASC-0272 — Restoring redundant page folds with a Transcendent skill
+Start: TX-ASC-20261127-028 canons/ASCENDANT/transcripts/sessions/2026-11-27/TX-ASC-20261127-028/shard-001_messages-0001-0064.md msg 0045 — "*i use my transcendant restoration skill on the"
+End:   TX-ASC-20261127-028 canons/ASCENDANT/transcripts/sessions/2026-11-27/TX-ASC-20261127-028/shard-001_messages-0001-0064.md msg 0047 — "I told you I had a mending skill"
+Kind: ability · Status: completed · Who: Bill, Lyrien
+Location: Hearth Hall, Courtyard Twelve
+Question: Can [That Which Was Shall Be Again] undo a trivial crease without revealing what it is?
+Result: The redundant folds vanish; Bill says he has a mending skill.
+Tags: #restoration #transcendence #cover #bill
+Related: EXP-ASC-0256
+Source: callback 337.
+
+## EXP-ASC-0273 — Liar's Hand with skills: Identify against concealment
+Start: TX-ASC-20261127-030 canons/ASCENDANT/transcripts/sessions/2026-11-27/TX-ASC-20261127-030/shard-001_messages-0001-0062.md msg 0015 — "I'd quite like a round with skills allowed"
+End:   TX-ASC-20261127-031 canons/ASCENDANT/transcripts/sessions/2026-11-27/TX-ASC-20261127-031/shard-001_messages-0001-0064.md msg 0052 — "Erik looks thoughtfully at his cards."
+Kind: test · Status: completed · Who: Bill, Ingrid, Erik, Lyrien · Watching: Elowen
+Location: Hearth Hall, Courtyard Twelve
+Question: Can ordinary concealment and mana-interference enchantments hide cards from Bill's Transcendent Identify?
+Result: None can; Identify resolves both card and enchantment, Precognative Analysis shows Erik's next cards, and the team treats it as a useful stress test of Ingrid's concealment.
+Tags: #identify #cards #teamanxiety #bill
+Source: callback 337.

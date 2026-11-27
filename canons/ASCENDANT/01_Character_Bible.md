@@ -2023,7 +2023,7 @@ Sources: `TX-ASC-20261108-001`–`-006` (owner export, 551 msgs; callbacks 163�
 - **Tonken:** Yggdrasil's closest partner and effectively the Pantheon's second-in-command; the Wardens are awed.
 
 ## Currentization — ALT-SYNC-20261125-160 (sources `TX-ASC-20261125-001`–`-020`, callbacks 314–317)
-- **Phill as Bill:** a permanent second life. Bill is a nervous, self-taught D-grade human (level 103) from a small town, leader of Team Anxiety; stats restricted, skills mostly unused, magic free-form, coordination limited to one thread, so he reads as lucky rather than skilled. Same person underneath; Valdemar and Gudrun (and Umbra) know. Bill's memories are not streamed to the other bodies (`07a` §27).
+- **Phill as Bill:** a permanent second life. Bill is a nervous, self-taught D-grade human (level 103) from a small town, leader of Team Anxiety; stats restricted, skills intact but mostly left unused by choice (owner, 27 Nov), magic free-form, coordination limited to one thread, so he reads as lucky rather than skilled. Same person underneath; Valdemar and Gudrun (and Umbra) know. Bill's memories are not streamed to the other bodies (`07a` §27).
 - **Ingrid** (dwarf, warhammer Negotiator, earth and metal, formal appeals and pillows), **Erik** (spear and shield, wind, treasurer), **Lyrien** (staff and bow, nature and water, sourdough, plants): Bill's housemates in Hearth Hall courtyard twelve.
 - **Gudrun:** the First Valkyrie; warm, dry, strategic; Valdemar's wife; Valhal's de facto leader. **Brynja:** Valhal's Master of Production.
 - **Phill:** talks to plants (and translates for others); wants Vex Inc to outlast him, even if he reaches godhood; tells Gudrun he is marrying Umbra.
@@ -2048,3 +2048,8 @@ Sources: `TX-ASC-20261108-001`–`-006` (owner export, 551 msgs; callbacks 163�
 - **Novi:** brave and a little shaken ("Owl pyjamas, Papa"); gives her own speech; wants to dance with Phill at her wedding.
 - **Bill:** warm, honest with Ingrid; Hilda calls him "sweetheart" in private; learns by relaxing rather than overthinking.
 - **Eryth, Othar, Vaelith, Serath:** see their sheets; Vaelith lied, Othar was restored, Eryth is the calmest.
+
+## Currentization — ALT-SYNC-20261127-167 (sources `TX-ASC-20261127-021`–`-031`, callbacks 335–337)
+- **Bill:** hides his skills behind a mending skill and a modest manner; teases Ingrid about "hammering"; leads by asking for feedback; prefers honesty and accountability in both directions.
+- **Ingrid, Erik, Lyrien:** backgrounds in `character_sheets/current` (Emberdeep, Crosshaven, Willowmere). Erik is human (new design). Lyrien delights in understanding Elowen.
+- **Hilda:** warmer and more playful off duty; wants a partner to build a life with, not to orbit power.

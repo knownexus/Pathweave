@@ -396,3 +396,7 @@ Like Section 2, this is **not a question Phill can answer**. It is a documented 
 - Who built the violet constructs and who read their recordings?
 - Does severing external authority also block benign Authority (for example Aeon's) or only hostile impositions?
 - How many bodies were in the home domain on 27 Nov and what were their thread allocations?
+
+## Additions — ALT-SYNC-20261127-167
+- ~~Does Bill's use of Transcendent skills conflict with his restriction?~~ No: owner ruling, 27 Nov: his skills are not restricted; he restricts his **use** of them (and his stats).
+- Which Court or Order channel carries the bulletin about the attack?

@@ -9,10 +9,10 @@
 ## Ledger Metadata
 - Branch ID: `ASCENDANT` (legacy ID: `ALT`)
 - Parent fork: ROOT (legacy `MAIN`) at `CP-20261002-004 / SYNC-20261002-003`
-- Last checkpoint ID: `ALT-CP-20261127-075`
+- Last checkpoint ID: `ALT-CP-20261127-076`
 - Last successful **complete** safe-canon sync ID: `ALT-SYNC-20261022-033`
-- Latest sync attempt: `ALT-SYNC-20261127-166` (`PARTIAL — TX-ASC-20261127-001..020 indexed; older provenance remains unresolved`)
-- Next checkpoint sequence: `076`
+- Latest sync attempt: `ALT-SYNC-20261127-167` (`PARTIAL — TX-ASC-20261127-001..032 indexed; older provenance remains unresolved`)
+- Next checkpoint sequence: `077`
 - Pending/PARTIAL ASCENDANT checkpoints: `0` story deltas still awaiting promotion; earlier partial provenance remains open. **Only resume point: `ALT-CP-20261123-068` in `00_CURRENT_STATE.md`.** The sandbox gap `GAP-NONCANON-20261115-001` is partly resolved by `TX-ASC-20261116-001`–`-002`; 23 replies remain missing (`GAP-ASC-20261116-001`).
 - Pending named coverage-repair items tracked here: `10`
 - Pending named coverage repairs: `ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVERAGE-REPAIR-20261007-002`, `ALT-COVERAGE-REPAIR-20261011-005`, `ALT-COVERAGE-REPAIR-20261018-010`, `ALT-COVERAGE-REPAIR-20261018-011`, `ALT-COVERAGE-REPAIR-20261018-012`, `ALT-COVERAGE-REPAIR-20261019-013`, `ALT-COVERAGE-REPAIR-20261019-014`, `ALT-COVERAGE-REPAIR-20261021-015`, `ALT-COVERAGE-REPAIR-20261022-016`.
@@ -147,7 +147,7 @@ Preserved verbatim in `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20
 - [rulings] "The Maker" is not an established epithet; sandbox thread allocations unspecified.
 
 ## ALT-CP-20261127-075 — The Hearth Between Worlds; Phill's bodies spread across eleven places
-**Status:** MERGED by `ALT-SYNC-20261127-166`. Endpoint: `TX-ASC-20261127-020` msg 0038 (Phill – Umbra's turn). **The only resume point.**
+**Status:** MERGED by `ALT-SYNC-20261127-166`; superseded as resume point by `ALT-CP-20261127-076`. Endpoint: `TX-ASC-20261127-020` msg 0038.
 **Bodies at this checkpoint (focus first):** Phill – Umbra `-020` 0038 (focus); Phill – Bill `-004` 0068; Phill – Valhal `TX-ASC-20261126-020` 0062; Phill – Duskleaf `TX-ASC-20261126-017` 0012; Phill – temporal alchemy `TX-ASC-20261126-017` 0032; Phill – Minaga `TX-ASC-20261126-013` 0020; Phill – Caleb `TX-ASC-20261126-012` 0038; Phill – Mira and Art `TX-ASC-20261125-038` 0004; Phill – Eve `TX-ASC-20261125-039` 0004; Phill – Library `TX-ASC-20261126-016` 0022; Phill – Tonken and Wardens `TX-ASC-20261125-037` 0002.
 **Merges and losses:** `-017` 0045 a body split off for tea and re-merged (`-020` 0007); `-017` 0033 a body met the entities and merged back at `-020` 0007; about 100 bodies were spread through the home domain (allocations unspecified, no change to persistent totals). No bodies lost.
 
@@ -155,4 +155,22 @@ Preserved verbatim in `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20
 **Status:** PARTIAL. Next sequence `076`.
 **Present:** Phill, Umbra, Novi, Aven, Villy and Valdemar.
 **Resume:** The Hearth Between Worlds; see `00_CURRENT_STATE.md` for the roster (491,520 threads, 410 bodies) and the exact endpoint.
+
+## ALT-INDEX-20261127-044 — The family pile, Bill's classes, Hilda's date, Elowen's covenant and Liar's Hand
+**Status:** MERGED by `ALT-SYNC-20261127-167`.
+**Source:** `TX-ASC-20261127-021`..`-032` (live capture `CAP-ASC-20261127-000170` plus 600 export msgs; callbacks 335–337). `EXP-ASC-0271`..`0273`.
+- [relationships] Bill and Hilda date (Rosebud/sweetheart); she would "rather keep Bill"; Bill tells the team of the attack via the public bulletin; the restoration remains private.
+- [mechanics] A covenant for mutual understanding between Lyrien and Elowen; Bill's Transcendent skills used discreetly (cover: a mending skill); Transcendent Identify defeats ordinary concealment.
+- [world] Instructors Maera, Soren, Oda and Selka; Brewer's Row; new Team Anxiety backgrounds (Willowmere, Emberdeep, Crosshaven; Erik is human).
+- [rulings] Ingrid's old mirror is superseded by her decision to stay friends; Ingrid does not say "you ridiculous man".
+
+## ALT-CP-20261127-076 — Hearth Hall; Phill's bodies spread across eleven places
+**Status:** MERGED by `ALT-SYNC-20261127-167`. Endpoint: `TX-ASC-20261127-032` msg 0002 (Phill – Bill's turn). **The only resume point.**
+**Bodies at this checkpoint (focus first):** Phill – Bill `-032` 0002 (focus); Phill – Umbra `-022` 0010; Phill – Valhal `TX-ASC-20261126-020` 0062; Phill – Duskleaf `TX-ASC-20261126-017` 0012; Phill – temporal alchemy `TX-ASC-20261126-017` 0032; Phill – Minaga `TX-ASC-20261126-013` 0020; Phill – Caleb `TX-ASC-20261126-012` 0038; Phill – Mira and Art `TX-ASC-20261125-038` 0004; Phill – Eve `TX-ASC-20261125-039` 0004; Phill – Library `TX-ASC-20261126-016` 0022; Phill – Tonken and Wardens `TX-ASC-20261125-037` 0002.
+**Merges and losses:** none. No bodies lost; 410 bodies.
+
+## ALT-SYNC-20261127-167 — Export "Family Reassurance Dialogue" (27 Nov)
+**Status:** PARTIAL. Next sequence `077`.
+**Present:** Bill, Ingrid, Erik, Lyrien and Elowen.
+**Resume:** Hearth Hall; see `00_CURRENT_STATE.md` for the roster (491,520 threads, 410 bodies) and the exact endpoint.
 

@@ -2045,3 +2045,8 @@ Continuing from CP039 (sources: `TX-ASC-20261108-001`–`-006` (owner export, 55
 3. The indescribable pebble; Keth Varun; atemporal paperwork.
 4. The attempt on Phill's existence: Othar destroyed, Eryth and Vaelith; the aftermath at home.
 5. **Endpoint (`ALT-CP-20261127-075`):** the family lounge at the Hearth Between Worlds.
+
+## 27 November (later) — ALT-SYNC-20261127-167 / ALT-CP-20261127-076 (sources `TX-ASC-20261127-021`–`-031`, callbacks 335–337)
+1. The family pile; Bill's lunch and classes; the date with Hilda and the bulletin.
+2. Team Anxiety's evening: Elowen's covenant, backgrounds, Liar's Hand.
+3. **Endpoint (`ALT-CP-20261127-076`):** Hearth Hall, Phill – Bill.

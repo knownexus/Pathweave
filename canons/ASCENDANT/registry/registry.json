@@ -2,18 +2,17 @@
   "schema": "pathweave-scene-registry/v1",
   "canon": "ASCENDANT",
   "scene": {
-    "checkpoint": "ALT-CP-20261127-075",
-    "location_id": "LOC-hearth-between-worlds",
-    "focus_body": "BODY-umbra",
+    "checkpoint": "ALT-CP-20261127-076",
+    "location_id": "LOC-hearth-hall",
+    "focus_body": "BODY-bill",
     "present": [
-      "CHR-phill",
-      "CHR-umbra",
-      "CHR-novi",
-      "CHR-aven",
-      "CHR-villy",
-      "CHR-valdemar"
+      "CHR-bill",
+      "CHR-ingrid",
+      "CHR-erik",
+      "CHR-lyrien",
+      "CHR-elowen"
     ],
-    "endpoint": "TX-ASC-20261127-020#0038"
+    "endpoint": "TX-ASC-20261127-032#0002"
   },
   "locations": [
     {
@@ -488,10 +487,41 @@
       "path": "Valhal > the Valhal Academy > the Academy food hall"
     },
     {
+      "id": "LOC-brewers-row",
+      "name": "Brewer's Row",
+      "parent": "LOC-valhal",
+      "kind": "district",
+      "status": "established",
+      "source": "TX-ASC-20261127-025",
+      "note": "Where Hilda and Bill tasted ales; the Malt Lantern is also here (design).",
+      "path": "Valhal > Brewer's Row"
+    },
+    {
+      "id": "LOC-foundations-hall-a",
+      "name": "Foundations Hall A",
+      "parent": "LOC-valhal-academy",
+      "kind": "room",
+      "status": "established",
+      "source": "TX-ASC-20261127-024",
+      "note": "Hilda's Martial Foundations hall.",
+      "path": "Valhal > the Valhal Academy > Foundations Hall A"
+    },
+    {
+      "id": "LOC-artifice-studio",
+      "name": "the Artifice Studio",
+      "parent": "LOC-valhal-academy",
+      "kind": "room",
+      "status": "established",
+      "source": "TX-ASC-20261127-023",
+      "note": "Where Ingrid's smithing lessons with Oda take place.",
+      "path": "Valhal > the Valhal Academy > the Artifice Studio"
+    },
+    {
       "id": "LOC-hearth-hall",
       "name": "Hearth Hall",
       "aliases": [
-        "Hearth Hall, Valhal"
+        "Hearth Hall, Valhal",
+        "Hearth Hall, courtyard twelve lounge"
       ],
       "parent": "LOC-valhal",
       "kind": "building",
@@ -1080,6 +1110,36 @@
       "name": "Torsten",
       "aliases": [],
       "sheet": "character_sheets/current/Torsten_Character_Sheet.md"
+    },
+    {
+      "id": "CHR-elowen",
+      "name": "Elowen",
+      "aliases": [],
+      "sheet": "character_sheets/current/Elowen_Character_Sheet.md"
+    },
+    {
+      "id": "CHR-maera",
+      "name": "Maera",
+      "aliases": [],
+      "sheet": "character_sheets/current/Maera_Character_Sheet.md"
+    },
+    {
+      "id": "CHR-soren",
+      "name": "Soren",
+      "aliases": [],
+      "sheet": "character_sheets/current/Soren_Character_Sheet.md"
+    },
+    {
+      "id": "CHR-oda",
+      "name": "Oda",
+      "aliases": [],
+      "sheet": "character_sheets/current/Oda_Character_Sheet.md"
+    },
+    {
+      "id": "CHR-selka",
+      "name": "Selka",
+      "aliases": [],
+      "sheet": "character_sheets/current/Selka_Character_Sheet.md"
     }
   ],
   "bodies": [
@@ -1089,10 +1149,15 @@
       "threads": 2048,
       "count": 1,
       "time_rate": "1:1",
-      "location": "LOC-academy-food-hall",
-      "mode": "independent",
-      "last_message": "TX-ASC-20261127-004 0068",
-      "with": []
+      "location": "LOC-hearth-hall",
+      "mode": "focus",
+      "last_message": "TX-ASC-20261127-032 0002",
+      "with": [
+        "CHR-ingrid",
+        "CHR-erik",
+        "CHR-lyrien",
+        "CHR-elowen"
+      ]
     },
     {
       "id": "BODY-valhal",
@@ -1185,8 +1250,8 @@
       "count": 1,
       "time_rate": "1:1",
       "location": "LOC-hearth-between-worlds",
-      "mode": "focus",
-      "last_message": "TX-ASC-20261127-020 0038",
+      "mode": "automated",
+      "last_message": "TX-ASC-20261127-022 0010",
       "with": [
         "CHR-umbra",
         "CHR-novi",

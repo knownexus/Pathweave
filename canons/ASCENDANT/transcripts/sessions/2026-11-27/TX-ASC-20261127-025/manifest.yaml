@@ -1,0 +1,33 @@
+schema: pathweave-transcript-package/v1
+transcript_id: TX-ASC-20261127-025
+canon: ASCENDANT
+date: 2026-11-27
+title: Family Reassurance Dialogue
+classification: exact
+status: immutable
+canon_effect: evidence_only
+source_original_name: Family_Reassurance_Dialogue_2026-11-27T16-20-06-284Z_part-004-of-010.md
+source_sha256: c544d6a92906e0b251acd05c7d1fade3a85a0cdb434999789f9a1bfe6711a5be
+notes: |
+  Imported from upload Family_Reassurance_Dialogue_2026-11-27T16-20-06-284Z_part-004-of-010.md; 0 immediately repeated byte-identical message blocks removed.
+  Raw upload preserved at canons/ASCENDANT/transcript_archive/source_imports/2026-11-27/Family_Reassurance_Dialogue_2026-11-27T16-20-06-284Z_part-004-of-010.md.
+sharding:
+  target_messages: 100
+  preferred_min_messages: 75
+  preferred_max_messages: 125
+  hard_max_messages: 130
+  preserve_user_assistant_exchange: true
+  range_basis: retained-visible-message-ordinal
+parts:
+  - sequence: 001
+    file: shard-001_messages-0001-0046.md
+    legacy_path: canons/ASCENDANT/transcript_archive/source_imports/2026-11-27/Family_Reassurance_Dialogue_2026-11-27T16-20-06-284Z_part-004-of-010.md
+    legacy_byte_start: 0
+    legacy_byte_end: 22112
+    git_blob: 6aec2ba29c019cc12c429a4f774915fc1e445f01
+    bytes: 22112
+    sha256: c544d6a92906e0b251acd05c7d1fade3a85a0cdb434999789f9a1bfe6711a5be
+    message_count: 46
+    messages_start: 0001
+    messages_end: 0046
+    boundary_reason: source-end

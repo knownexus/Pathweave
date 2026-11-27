@@ -7,3 +7,6 @@
 ## Settled portrait
 - **Who:** recruit at Valhal; spear and shield with a shortsword; wind affinity and physical reinforcement; former caravan worker; the team's treasurer; deadpan, practical.
 - **Now:** Hearth Hall, courtyard twelve; plant Dave (shrub); does not know Bill is Phill. **Not established:** race, age, family.
+
+## 27 November — ALT-SYNC-20261127-167 (owner-requested backgrounds, new material)
+- **Human** (new design); arrival level 117; from **Crosshaven**, a caravan crossroads; mother **Marta** (bookkeeper), father **Halden** (wagonwright), younger sister **Freya** (aspiring merchant). Wants to lead a caravan escort company; Team Anxiety's treasurer and second in command. Callbacks 337.

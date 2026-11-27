@@ -11,3 +11,6 @@
 
 ## 27 November — ALT-SYNC-20261127-166
 - Dating Bill; Gudrun's arrangement agreed; taught Bill and Torsten to treat movement as dance. Callbacks 329.
+
+## 27 November — ALT-SYNC-20261127-166/167
+- Dating Bill (date at Brewer's Row; she calls him "sweetheart", he calls her "Rosebud" in private); decided she would "rather keep Bill" after the bulletin on Phill; will be present when Bill tells his team. Callback 336.
