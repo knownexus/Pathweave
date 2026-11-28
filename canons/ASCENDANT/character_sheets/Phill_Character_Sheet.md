@@ -2,6 +2,8 @@
 
 # Phill — Dedicated Character / Voice Sheet
 
+**Visual reference (28 November 2026):** A-grade Eidolon, assassin and craftsman. See [visual identity lock and six stored images](../reference/Phill_Visual_Identity_Lock.md) and [consolidated visual sheet](../reference/visual_assets/Phill_Character_Reference.webp). Earlier hunter identity is historical; biological appearance and established form distinctions remain unchanged.
+
 ## Current mechanical mirror — ALT-SYNC-20261123-156
 Phill is an A-grade Eidolon, with one distributed Truesoul in equally real bodies by [The Thousandfold Soul] (Unique Forged); cognitive threads remain local until physically reunited. The active Wyrmgod fight uses his giant Unending Procession form, has not ended, and the new four skill evolutions are in File 02. No audience disclosure of the Bloodline title, no new split body, level or attribute changes. Current save CP068; literal transcript gap `GAP-ASC-20261123-001`. Old contradictory current-looking blocks below remain historical.
 

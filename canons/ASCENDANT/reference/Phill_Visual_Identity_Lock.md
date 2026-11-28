@@ -5,7 +5,7 @@
 **Authority:** visual-reference layer. Higher-authority character/mechanical canon, explicit retcons, and newer PENDING ledger facts win on conflict. Where higher-authority canon is silent, the user-approved visual lock here is the ASCENDANT standard until Phill changes it.
 
 **Approved by Phill:** 2026-10-18.  
-**Source basis:** Phill-supplied approved visual reference plus explicit rulings: height **190 cm**, eyes **deep blue-green**, and the pictured dark hunter outfit is only **one representative outfit**, not a fixed costume. Existing ASCENDANT canon remains controlling where already explicit: Phill is a 31-year-old human man; he normally reads as comparatively unremarkable relative to his capability; he is a bow-primary hunter who also uses paired short swords and favors mobile hunting equipment.
+**Source basis:** Phill-supplied approved visual reference plus explicit rulings: height **190 cm**, eyes **deep blue-green**, and the pictured dark hunter outfit is only **one representative outfit**, not a fixed costume. Existing ASCENDANT canon remains controlling where already explicit: Phill's familiar biological appearance is that of a 31-year-old man; he is now an A-grade Eidolon, assassin and craftsman. He normally reads as comparatively unremarkable relative to his capability. His earlier hunter identity is historical, not his current class.
 
 The original image does not need to remain available for this lock to function. The textual description below is intended to reproduce the same recognizable person reliably.
 
@@ -13,7 +13,7 @@ The original image does not need to remain available for this lock to function. 
 
 ## 1. Core identity
 
-Phill is a 31-year-old human man, **190 cm tall**, with a lean, functional hunter's build. He is tall and athletic without looking like a bodybuilder or oversized fantasy warrior. His normal visual impression should be capable, approachable and somewhat understated relative to how dangerous he actually is.
+Phill's familiar biological appearance is that of a 31-year-old man, **190 cm tall**, with a lean, functional hunter's build. He is tall and athletic without looking like a bodybuilder or oversized fantasy warrior. His normal visual impression should be capable, approachable and somewhat understated relative to how dangerous he actually is.
 
 His immediately recognizable combination is:
 
@@ -27,7 +27,7 @@ His immediately recognizable combination is:
 - expressive brows and a characteristic slightly crooked half-smile;
 - practical hunter presentation rather than heroic-paladin grandeur.
 
-Phill should look like a competent hunter who can plausibly be underestimated on sight. Do not visually announce his full mechanical significance by default.
+Phill should look like a capable, understated assassin and craftsman who can plausibly be underestimated on sight. Do not visually announce his full mechanical significance by default.
 
 ---
 
@@ -161,7 +161,7 @@ Avoid:
 ```text
 Phill — recurring original character. Preserve the same facial identity, body proportions and recognizable human silhouette across every generation.
 
-31-year-old human man, height exactly 190 cm. Tall, lean, functional hunter build with natural athletic shoulders, back and forearms from archery, sword work, climbing and field movement. Strong but not bulky; no bodybuilder or superhero proportions. His visual presence should be capable, approachable and comparatively understated relative to his actual power.
+Biological appearance of a 31-year-old man, height exactly 190 cm. Tall, lean, functional hunter build with natural athletic shoulders, back and forearms from archery, sword work, climbing and field movement. Strong but not bulky; no bodybuilder or superhero proportions. His visual presence should be capable, approachable and comparatively understated relative to his actual power.
 
 FACE — HIGHEST PRIORITY:
 Moderately long oval-to-angular face with moderately high cheekbones, a relatively narrow jaw and chin, and a straight medium-length nose. Deep blue-green eyes: dark saturated blue-green/teal, expressive and slightly hooded/deep-set, never bright emerald, pure blue, gray or hazel. Natural expressive brows. Thin-to-medium natural lips. Fair/light complexion with believable skin texture and subtle outdoor weathering. Short rough-trimmed light-brown beard and moustache with a warmer ginger-brown cast than the hair, framing the jaw without hiding it. A slightly crooked half-smile, dry amusement or relaxed attentiveness suits him; do not default to a grim heroic scowl.
@@ -170,13 +170,13 @@ HAIR — HIGHEST PRIORITY:
 Short light-brown / dark-blond hair, warm-neutral in colour. Tousled natural texture, slightly longer irregular fringe falling across the forehead, shorter practical sides/back, low-maintenance rather than salon-styled.
 
 BODY / SILHOUETTE:
-Exactly 190 cm tall. Lean athletic human hunter, long mobile silhouette, functional shoulder/back/forearm strength, narrower waist, natural proportions. He should look competent and physically capable without appearing obviously superhuman.
+Exactly 190 cm tall. Lean athletic biological humanoid, long mobile silhouette, functional shoulder/back/forearm strength, narrower waist, natural proportions. He should look competent and physically capable without appearing obviously superhuman.
 
 WARDROBE RULE:
 Phill owns and uses multiple outfits and equipment sets. Do NOT lock him to one costume. Choose clothing according to the scene. One approved representative combat/hunter look uses black and charcoal cloth, dark weathered brown leather, lightweight segmented shoulder and forearm protection, fitted mobile hunting layers, layered scarf/cowl, weathered dark cloak, practical belts/pouches and sturdy field boots. This is an example, not an immutable uniform.
 
 EQUIPMENT:
-When scene-appropriate, a bow and quiver are his strongest signature hunter equipment. Paired short swords are also established. Do not force every weapon into every image and do not invent mechanical loadouts from this visual prompt.
+When scene-appropriate, his established bow and quiver may be depicted; they do not define his current profession or class. Paired short swords are also established. Do not force every weapon into every image and do not invent mechanical loadouts from this visual prompt.
 
 RENDERING:
 Grounded cinematic fantasy realism, believable skin texture, natural facial asymmetry, practical worn materials, restrained styling, normal human baseline presentation unless the scene specifically calls for supernatural effects.
@@ -218,7 +218,7 @@ Audio/animation lock: preserve **Phill's recognisable natural masculine voice**,
 
 ## 14. Updated five-sheet visual reference — owner-supplied, 28 November 2026
 
-**Status:** Phill supplied five newer image sheets in chat on 28 November 2026 and explicitly requested the character reference be updated. This section supersedes earlier *visual interpretation* where the supplied studies are more precise; it does not supersede established canon facts (height 190 cm, deep blue-green eyes, race/form routing) or change story mechanics. **Asset status:** the images were supplied in chat; they are not embedded in this Git repository by this textual update. Do not claim the binary images are locally stored in `visual_assets/` until separately uploaded and verified.
+**Status:** Phill supplied five newer image sheets in chat on 28 November 2026 and explicitly requested the character reference be updated. This section supersedes earlier *visual interpretation* where the supplied studies are more precise; it does not supersede established canon facts (height 190 cm, deep blue-green eyes, race/form routing) or change story mechanics. **Asset status:** all six owner-uploaded WebP references are present in `visual_assets/` on main (verified repository directory listing, 28 November 2026). The consolidated sheet is the quick visual overview; original facial and expression studies take precedence for fine facial identity.
 
 ### Reference sheet roles and rendering priority
 
@@ -245,3 +245,19 @@ For new portraits, edits and outfit variants, use the five-view facial sheet as 
 **Negative constraints:** avoid broadened square jaw, changed nose length or angle, altered eye spacing, smooth generic model face, dramatic changes to apparent age, fully dense beard, bodybuilder shoulders, heavily stylised anime face, permanent scowl, or locking him to the hunter jacket. Clothing details and jewelry in these sheets are appearance references, not an assertion that a particular item is mechanically equipped or possesses powers.
 
 This section concerns Phill's normal biological appearance / matching Elven Manifestation facial baseline only. Established Eidolon and other transformation routing in §§9–13 remains unchanged.
+
+
+### Stored visual assets — 28 November 2026
+
+![Phill consolidated character reference](visual_assets/Phill_Character_Reference.webp)
+
+| Asset | Use |
+|---|---|
+| [Consolidated reference](visual_assets/Phill_Character_Reference.webp) | Quick overview of appearance and wardrobe |
+| [Facial reference](visual_assets/Phill_Facial_Reference.webp) | Primary facial structure authority |
+| [Expressions](visual_assets/Phill_Expressions.webp) | Expression consistency |
+| [Turnaround](visual_assets/Phill_Turnaround.webp) | Full-body proportions and outfit construction |
+| [Daylight standing](visual_assets/Phill_Daylight_Standing.webp) | Natural posture and lighting |
+| [Poses and wardrobe](visual_assets/Phill_Poses_and_Wardrobe.webp) | Scene-dependent clothing and poses |
+
+**Current role correction:** assassin and craftsman, A-grade Eidolon. Hunter terminology in older visual descriptions is historical or describes the pictured field-clothing aesthetic only. It must not be used as his current class or profession. The human-looking reference does not override the preferred Elven Manifestation or other established forms. Use the original facial study over the consolidated overview if likeness differs. Do not assume image binaries can be visually decoded by every connector; use the text lock if they cannot be opened.

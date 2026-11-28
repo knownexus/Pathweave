@@ -1,7 +1,7 @@
 # Phill — Current Character / Voice Mirror (ASCENDANT)
 
 ## Settled portrait — read first (14 Nov)
-- **Who:** Phill (Phill Thayne outside the Academy); human hunter and crafter, fresh B-grade; founder of Vex Inc; engaged to Umbra. Vex 🦊. **Player-controlled:** the block covers assistant-authored connective lines only.
+- **Who:** Phill (Phill Thayne outside the Academy); A-grade Eidolon, assassin and craftsman; founder of Vex Inc; engaged to Umbra. Vex 🦊. **Player-controlled:** the block covers assistant-authored connective lines only.
 - **Voice:** see `../00_VOICE_BLOCKS.md` → "VOICE: Phill" (canonical; don't restate it here). Key locks: never invent his inner thoughts; never take his decisions; never narratively mute.
 - **Now:** see `00_CURRENT_STATE.md` for the live scene.
 - Everything below is dated history; where it conflicts with this portrait or the voice block, those win.
@@ -13,11 +13,11 @@
 ## Visual identity
 - **Height:** 190 cm.
 - **Eyes:** deep blue-green.
-- Approved normal-human visual lock: `../../reference/Phill_Visual_Identity_Lock.md`.
+- Approved biological visual lock: [Phill visual identity](../../reference/Phill_Visual_Identity_Lock.md), including six owner-uploaded images (28 November 2026). [Consolidated image](../../reference/visual_assets/Phill_Character_Reference.webp); [primary facial study](../../reference/visual_assets/Phill_Facial_Reference.webp). Preferred Elven Manifestation retains pointed ears.
 - Core appearance from Phill's approved 2026-10-18 reference: tall lean functional hunter build; fair/light complexion; short tousled light-brown/dark-blond hair; short rough-trimmed light-brown beard and moustache with a slightly warmer ginger-brown cast; moderately long oval-to-angular face, relatively narrow jaw, expressive brows, and a characteristic slightly crooked half-smile.
 - Phill should normally read as capable and comparatively understated relative to his actual power; do not redesign him into a bulky barbarian, square-jawed superhero, ornate paladin or permanently glowing supernatural figure by default.
 - **Wardrobe is not identity-locked.** The approved dark cloth / weathered brown leather hunter outfit is one representative combat look only. Phill owns and uses multiple outfits and equipment sets; clothing must remain scene-dependent.
-- Bow/quiver are the strongest baseline hunter visual identifiers when equipment is appropriate; paired short swords are also established, but no image should force all weapons or a particular loadout into every scene.
+- Bow/quiver remain established equipment when appropriate, not a current hunter-class identifier; paired short swords are also established, but no image should force all weapons or a particular loadout into every scene.
 - This lock covers Phill's normal human appearance only. Vex/fox morphology, disguises, transformations, magical manifestations and injury states remain separately governed by their own canon.
 
 ## Current roles / status
