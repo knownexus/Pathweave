@@ -11,7 +11,7 @@
 
 ## 2026-11-28 — Latest owner-supplied visual references (three images)
 
-**Status:** Phill supplied three new images of Umbra in chat on 28 November 2026: a daylight full-body five-angle turnaround plus expression sheet; a moonlit full-body portrait leaning against a carved stone pillar; and a moonlit multi-pose collage. These are the **newest visual-reference authority** for her appearance wherever visible detail differs from the historical 7 November seven-view montage. **All three original images are now committed in `reference/visual_assets/` and embedded below.
+**Status:** Phill supplied three new images of Umbra in chat on 28 November 2026: a daylight full-body five-angle turnaround plus expression sheet; a moonlit full-body portrait leaning against a carved stone pillar; and a moonlit multi-pose collage. These are the **newest visual-reference authority** for her appearance wherever visible detail differs from the historical 7 November seven-view montage. **The three visual references are hosted in `reference/visual_assets/` and embedded below. The daylight image is a size-optimized WebP derivative of Phill's original PNG; the two moonlit images are retained as uploaded.**
 
 **Facial identity:** Adult, narrow gently angular heart-to-diamond face, defined high cheekbones, fine straight-to-softly sculpted nose, tapered jaw and small chin. Amber-gold slightly hooded almond eyes and straight dark brows; understated freckles over bridge of nose and upper cheeks; naturally defined lips that can form a quiet knowing asymmetrical smile, broad happy grin, laughter or subdued concentration. No permanent scowl or permanently flirtatious smile.
 
@@ -29,9 +29,9 @@
 
 ### Verified 28 November 2026 source images
 
-The following are original user-supplied image files, verified in `reference/visual_assets/`:
+The following image files are verified in `reference/visual_assets/`. The daylight reference was converted from the owner-supplied PNG to a smaller WebP at the same resolution; its appearance and reference role are unchanged:
 
-![Umbra — daylight five-view turnaround and expression sheet](visual_assets/Umbra_Daylight_Turnaround_Expressions.png)
+![Umbra — daylight five-view turnaround and expression sheet](visual_assets/Umbra_Daylight_Turnaround_Expressions_q80.webp)
 
 ![Umbra — moonlit standing full-body portrait](visual_assets/Umbra_Moonlit_Standing.webp)
 
