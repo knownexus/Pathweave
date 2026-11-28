@@ -1,13 +1,37 @@
 # Umbra / Mistress of Shadows — Visual Identity Lock
 
 **Project / canon:** Pathweave · ASCENDANT  
-**Reference status:** Phill explicitly identified the attached seven-view image as **Umbra** on **2026-11-07**. This is a user-supplied visual identity anchor, not a newly invented design.  
+**Reference status:** Updated by Phill's three new images of Umbra on **2026-11-28**; the **2026-11-07** seven-view image remains an earlier identity anchor.  
 **File status:** Standalone ASCENDANT visual-reference lock, integrated with the visual-identity index.  
 **Repository path:** `canons/ASCENDANT/reference/Umbra_Visual_Identity_Lock.md`  
 **Companion reference image:** `Umbra_Reference_2026-11-07.jpg` (byte-identical to the supplied montage; the original upload was named `.png` but its actual encoding is JPEG).  
 **Companion reference archive:** `Umbra_Visual_Identity_Pack.zip` (this lock and the reference image).  
 **Related existing reference:** `canons/ASCENDANT/reference/Umbra_Novi_Visual_Identity_and_Comparison.md` (approved Umbra visual refresh dated 2026-10-31); `Character_Visual_Identity_Bible.md`.  
 **Authority:** Visual-reference layer. Never overrides character/stat canon, explicit retcons, or newer PENDING live-ledger facts. The 2026-11-07 supplied image is a newer user-designated facial reference; where its visible detail refines older visual prose, prefer this image while preserving explicit nonvisual canon.
+
+## 2026-11-28 — Latest owner-supplied visual references (three images)
+
+**Status:** Phill supplied three new images of Umbra in chat on 28 November 2026: a daylight full-body five-angle turnaround plus expression sheet; a moonlit full-body portrait leaning against a carved stone pillar; and a moonlit multi-pose collage. These are the **newest visual-reference authority** for her appearance wherever visible detail differs from the historical 7 November seven-view montage. **Image binaries have not yet been committed to this repository**; the chat originals are retained in a separate downloadable source package. Do not falsely represent them as GitHub-hosted images.
+
+**Facial identity:** Adult, narrow gently angular heart-to-diamond face, defined high cheekbones, fine straight-to-softly sculpted nose, tapered jaw and small chin. Amber-gold slightly hooded almond eyes and straight dark brows; understated freckles over bridge of nose and upper cheeks; naturally defined lips that can form a quiet knowing asymmetrical smile, broad happy grin, laughter or subdued concentration. No permanent scowl or permanently flirtatious smile.
+
+**Complexion:** Cool, medium-dark lavender-slate/slate-grey skin with a soft violet cast and realistic pores/skin texture; warmer highlights in daylight, cooler/deeper in moonlight. No pink-human recolour, bright saturated purple or artificial glow.
+
+**Hair and ears:** Short, messy, thickly textured near-black espresso pixie, loose irregular fringe across forehead, flyaways, short nape. Warm-lit strands can appear brown/chestnut, but base hair remains very dark. Long slender pointed ears sweep mostly outward/back with a slight upward angle; natural inner-ear structure and consistent shape at every viewing angle.
+
+**Physique:** 170 cm established height; slender, long-legged and narrow-waisted yet **visibly toned and conditioned**. The sleeveless turnarounds clearly show rounded functional deltoids, upper-arm and forearm definition; natural moderate curves and plausible anatomy. Avoid frailty, bulked-up bodybuilding, exaggerated curves or distorted proportions.
+
+**Expressions and posture:** The new sheet establishes sly half-smiles, direct warm smiles, eyes-closed contentment, uninhibited laughter, playful wink, cheeky sideways glance, looking down with a private smile, and alert skeptical assessment. She moves and rests with casual, assured athleticism: leaning against stone arms crossed; one or both arms behind the head; seated with bent knees; crouched/perched on masonry; quietly looking over her shoulder. These broaden facial and posing references **without changing** her ancient, composed, formidable personality, Court responsibilities or personal agency.
+
+**Current depicted fieldwear:** Very dark fitted sleeveless leather vest/bodice with low-profile seams and buckles; dark leather trousers with belts/thigh straps; matching bracers/fingerless gloves and upper-arm bands; knee-high fitted buckled leather boots; textured muted wine-red/burgundy hooded cowl/scarf falling into a short asymmetrical back drape. Compact dagger sheaths at the hip. The five-view turnaround locks front, three-quarter, side, rear-three-quarter and rear silhouettes. This is an outfit reference, not mandatory clothing for domestic/formal settings. No bow or quiver; the number of visible sheaths is not a new magical-item grant.
+
+**Priority for future art:** (1) 28 Nov daylight turnaround/expression sheet—face, palette and all-angle costume; (2) 28 Nov moonlit standing portrait—full-body scale, cloak fall and presence; (3) 28 Nov moonlit multi-pose sheet—athletic poses, expressions and moonlight; (4) older 7 Nov seven-view montage—secondary comparison only where consistent.
+
+**Proposed filenames for later verified binary GitHub upload:** `Umbra_Daylight_Turnaround_Expressions.png`, `Umbra_Moonlit_Standing.webp`, `Umbra_Moonlit_Pose_Sheet.webp`. Do not insert broken repository image links before those bytes actually exist on GitHub. The three source images and README are bundled as `Umbra_Visual_References_2026-11-28.zip` in the originating conversation.
+
+**Compact recognition:** Umbra is the same 170 cm adult dark elf, compact and distinctly athletic, cool violet-grey freckled skin, luminous-looking natural amber eyes, messy near-black pixie, sharp outward-swept ears, narrow cheekbones-to-chin proportions, unusually expressive playful/knowing smile, sleeveless dark leather and dark burgundy cowl with daggers in field scenes. Keep Novi's separate identity and all established abilities, relationships and marks unchanged.
+
+---
 
 > **One-line recognition test:** Umbra is a **170 cm**, lean and distinctly conditioned **adult dark-elf master assassin** with **cool slate-grey/violet-toned skin, amber-gold hooded almond eyes, fine freckles, a narrow angular heart-to-diamond face, long sideways-pointing ears, and short, messy black pixie hair**. She looks quietly amused, composed and dangerous—not glamorous, bulky, childish, or theatrical.
 
@@ -205,7 +229,7 @@ For a test sheet, generate **front, 3/4, side profile, seated and relaxed smile*
 
 ## 13. Repository integration and continuity
 
-This file provides Umbra's most recent explicitly designated **2026-11-07 facial identity anchor**. The older `Umbra_Novi_Visual_Identity_and_Comparison.md` remains authoritative for the shared Umbra/Novi visual lineage and Novi's derived identity. `Character_Visual_Identity_Bible.md` and Umbra's dedicated character sheet route to this newer full-fidelity reference for Umbra's face and styling.
+This file records the newer **2026-11-28 three-image visual update**, retaining **2026-11-07** as a historical facial anchor. The older `Umbra_Novi_Visual_Identity_and_Comparison.md` remains authoritative for the shared Umbra/Novi visual lineage and Novi's derived identity. `Character_Visual_Identity_Bible.md` and Umbra's dedicated character sheet route to this newer full-fidelity reference for Umbra's face and styling.
 
 The included source image is byte-identical to the original user-supplied seven-view montage. The repository uses a `.jpg` extension because the source bytes are JPEG encoded despite the original `.png` filename. The packaged ZIP stores the lock and the identically preserved JPEG source.
 

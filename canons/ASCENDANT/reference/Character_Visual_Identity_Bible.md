@@ -217,7 +217,7 @@ Therefore Blue is also **160 cm**.
 
 ## 3.8 Umbra / Mistress of Shadows — LOCKED
 
-**Primary detailed Umbra facial identity lock (Phill-approved 2026-11-07):** `Umbra_Visual_Identity_Lock.md`
+**Primary detailed Umbra facial identity lock (updated with Phill-supplied images 2026-11-28; former montage 2026-11-07):** `Umbra_Visual_Identity_Lock.md`
 
 **Umbra/Novi shared lineage and comparison:** `Umbra_Novi_Visual_Identity_and_Comparison.md`
 
