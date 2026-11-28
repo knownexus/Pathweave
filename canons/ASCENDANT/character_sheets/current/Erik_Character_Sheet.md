@@ -10,3 +10,6 @@
 
 ## 27 November — ALT-SYNC-20261127-167 (owner-requested backgrounds, new material)
 - **Human** (new design); arrival level 117; from **Crosshaven**, a caravan crossroads; mother **Marta** (bookkeeper), father **Halden** (wagonwright), younger sister **Freya** (aspiring merchant). Wants to lead a caravan escort company; Team Anxiety's treasurer and second in command. Callbacks 337.
+
+## 28 November — ALT-SYNC-20261128-168
+- His Identify evolved to [Discerning Identify] (Uncommon) by Bill's Authority; keeps the team's ledger. Callbacks 338–342.

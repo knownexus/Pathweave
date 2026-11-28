@@ -271,3 +271,6 @@ Established Vex icon: **🌑** (`> 🌑 **Umbra:** text`).
 
 ## 27 November — ALT-SYNC-20261127-166
 - Engagement announced publicly; furious after the attempt, soothed at home in owl slippers; accepted Phill's Academy application as 'anonymised'. Callbacks 330–334.
+
+## 28 November — ALT-SYNC-20261128-168
+- Question about shadows that never cast one; absence-alchemy; first night in the new home; first public outing as fiancée at Valhal. Callbacks 341–342.

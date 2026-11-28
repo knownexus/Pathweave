@@ -14,3 +14,6 @@
 
 ## 27 November — ALT-SYNC-20261127-166/167
 - Dating Bill (date at Brewer's Row; she calls him "sweetheart", he calls her "Rosebud" in private); decided she would "rather keep Bill" after the bulletin on Phill; will be present when Bill tells his team. Callback 336.
+
+## 28 November — ALT-SYNC-20261128-168
+- Open with Team Anxiety; saw the Matron recording; arm-wrestled Bill at restricted and unrestricted strength; ran with the team; made breakfast with them. Callbacks 339–342.

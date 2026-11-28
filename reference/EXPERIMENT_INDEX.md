@@ -2600,3 +2600,54 @@ Question: Can ordinary concealment and mana-interference enchantments hide cards
 Result: None can; Identify resolves both card and enchantment, Precognative Analysis shows Erik's next cards, and the team treats it as a useful stress test of Ingrid's concealment.
 Tags: #identify #cards #teamanxiety #bill
 Source: callback 337.
+
+## EXP-ASC-0274 — Evolving Erik's Identify with Authority
+Start: TX-ASC-20261128-001 canons/ASCENDANT/transcripts/sessions/2026-11-28/TX-ASC-20261128-001/shard-001_messages-0001-0065.md msg 0038 — "*i look at my hand and i use my authority to"
+End:   TX-ASC-20261128-001 canons/ASCENDANT/transcripts/sessions/2026-11-28/TX-ASC-20261128-001/shard-001_messages-0001-0065.md msg 0043 — "Erik: [Discerning Identify]. Uncommon. It was"
+Kind: ability · Status: completed · Who: Bill (Phill), Erik
+Location: Hearth Hall, Courtyard Twelve
+Question: Can Authority grant another person a beneficial skill change without resistance?
+Result: Erik's common Identify evolves one grade into [Discerning Identify] (Uncommon) with his consent; owner rules that beneficial changes without active resistance are permitted.
+Tags: #authority #identify #erik #bill
+Related: EXP-ASC-0254
+Source: callback 338.
+
+## EXP-ASC-0275 — A shadow decoy in Liar's Hand
+Start: TX-ASC-20261128-002 canons/ASCENDANT/transcripts/sessions/2026-11-28/TX-ASC-20261128-002/shard-001_messages-0001-0066.md msg 0013 — "*i look at Erik curiously, and while everyone"
+End:   TX-ASC-20261128-002 canons/ASCENDANT/transcripts/sessions/2026-11-28/TX-ASC-20261128-002/shard-001_messages-0001-0066.md msg 0024 — "The shadow dissolves, revealing your completely"
+Kind: demonstration · Status: completed · Who: Bill · Watching: Ingrid, Erik, Lyrien, Elowen
+Location: Hearth Hall, Courtyard Twelve
+Question: Can a split shadow pass as a second concealed card?
+Result: The decoy fools the table until it fades and shows Bill's hand held only the declared jack.
+Tags: #shadows #cards #teamanxiety #bill
+Source: callback 338.
+
+## EXP-ASC-0276 — The System accepts a competition proposal: the Multiversal Games
+Start: TX-ASC-20261128-015 canons/ASCENDANT/transcripts/sessions/2026-11-28/TX-ASC-20261128-015/shard-001_messages-0001-0052.md msg 0031 — "I am *i grin*"
+End:   TX-ASC-20261128-015 canons/ASCENDANT/transcripts/sessions/2026-11-28/TX-ASC-20261128-015/shard-001_messages-0001-0052.md msg 0044 — "> Multiversal open competition selected."
+Kind: proposal · Status: in development · Who: Phill, the System · Watching: Umbra, Villy, Aeon, Gudrun, Valdemar, Artemis, Jake
+Location: The Hearth Between Worlds
+Question: Will the System answer a request for a competition for gods?
+Result: The System requests a specification, accepts voluntary participation, Path development and excellence, unrestricted and standardised divisions and independent adjudication, and selects the open competition "The Multiversal Games"; announcement and registration not yet initiated.
+Tags: #system #competition #multiversal-games #phill
+Source: callback 341.
+
+## EXP-ASC-0277 — Causally actualisable existential transposition: the returning shadow ball
+Start: TX-ASC-20261128-014 canons/ASCENDANT/transcripts/sessions/2026-11-28/TX-ASC-20261128-014/shard-001_messages-0001-0056.md msg 0045 — "I quite like the term existential"
+End:   TX-ASC-20261128-014 canons/ASCENDANT/transcripts/sessions/2026-11-28/TX-ASC-20261128-014/shard-001_messages-0001-0056.md msg 0052 — "Villy tosses the ball over his shoulder, waits"
+Kind: ability · Status: completed · Who: Phill, Villy · Watching: Aeon, Umbra, Valdemar
+Location: The Hearth Between Worlds
+Question: Can a thrown object be made to return to the hand of whoever intends to catch it?
+Result: A shadow ball arrives in Villy's hand when he decides to catch it; the group names the principle "causally actualisable existential transposition" and imagines returning weapons and "causally convenient slippers".
+Tags: #transposition #shadows #villy #aeon #phill
+Source: callback 341.
+
+## EXP-ASC-0278 — Pancakes from S-grade ingredients
+Start: TX-ASC-20261128-018 canons/ASCENDANT/transcripts/sessions/2026-11-28/TX-ASC-20261128-018/shard-001_messages-0001-0048.md msg 0047 — "*I begin making the pancakes from s-grade"
+End:   TX-ASC-20261128-019 canons/ASCENDANT/transcripts/sessions/2026-11-28/TX-ASC-20261128-019/shard-001_messages-0001-0042.md msg 0004 — "As everyone enjoys their breakfast, two"
+Kind: craft · Status: completed · Who: Phill · Watching: Umbra, Mira, Art, Eve, Valdemar, Gudrun, Jake, Caleb
+Location: The Hearth Between Worlds
+Question: Can a meal made with ingredients above Phill's grade keep their properties?
+Result: He gains the title [A Feast Beyond One's Grade] and Profession experience (no level or stats yet); the group imagines evolution cakes and a Vex baking division.
+Tags: #cooking #title #vex #phill
+Source: callback 342.

@@ -1258,3 +1258,8 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 
 ## Additions — ALT-SYNC-20261127-167
 - Bill tells the team about Hilda (with Hilda present); smithing lessons with Torsten and Ingrid; Lyrien and Elowen's reading; Hilda's place tonight; the card game continues.
+
+## Additions — ALT-SYNC-20261128-168
+- The Multiversal Games: design, announcement and registration (System-led); the cross-academy tournament with Valhal and the Court Academy (Jake, Vi, Charlie and Eli proposed).
+- Valdemar's axe enchantment test tomorrow in the training hall; absence-alchemy research with Villy and Umbra; Anxious Melody's instruments; Brokk's watering can; Hilda's plant choices.
+- Two Phill bodies on gate duty at Valhal; the drink or shopping at Valhal.

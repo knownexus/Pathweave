@@ -400,3 +400,8 @@ Like Section 2, this is **not a question Phill can answer**. It is a documented 
 ## Additions — ALT-SYNC-20261127-167
 - ~~Does Bill's use of Transcendent skills conflict with his restriction?~~ No: owner ruling, 27 Nov: his skills are not restricted; he restricts his **use** of them (and his stats).
 - Which Court or Order channel carries the bulletin about the attack?
+
+## Additions — ALT-SYNC-20261128-168
+- Is the dwarf Brokk Ingrid's father (the new background names her father Brokk)?
+- What will the Multiversal Games' events, rewards and eligibility rules be, and when will they be announced?
+- Where did the gate bodies' 4,096 threads come from (inferred: Phill – Valhal)?

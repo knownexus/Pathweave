@@ -2053,3 +2053,9 @@ Sources: `TX-ASC-20261108-001`–`-006` (owner export, 551 msgs; callbacks 163�
 - **Bill:** hides his skills behind a mending skill and a modest manner; teases Ingrid about "hammering"; leads by asking for feedback; prefers honesty and accountability in both directions.
 - **Ingrid, Erik, Lyrien:** backgrounds in `character_sheets/current` (Emberdeep, Crosshaven, Willowmere). Erik is human (new design). Lyrien delights in understanding Elowen.
 - **Hilda:** warmer and more playful off duty; wants a partner to build a life with, not to orbit power.
+
+## Currentization — ALT-SYNC-20261128-168 (sources `TX-ASC-20261128-001`–`-020`, callbacks 338–342)
+- **Bill:** at ease being open about Hilda; plays dares with conviction; leads by asking; writes songs for the team; deliberately loses contests to be gracious.
+- **Hilda:** openly dating Bill; sees Phill's strength and the Matron fight and keeps Bill separate in her mind; calls him "darling" and "sweetheart".
+- **Ingrid, Erik, Lyrien:** happy for Bill; Erik's Identify improved; Ingrid desperate at cards, loves a hammock; Lyrien teaches Elowen mischief.
+- **Phill:** asks the System for fun things (the Multiversal Games); teaches by metaphor; makes S-grade breakfasts.

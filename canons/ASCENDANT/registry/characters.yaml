@@ -213,3 +213,7 @@ characters:
     name: Selka
     aliases: []
     sheet: character_sheets/current/Selka_Character_Sheet.md
+  - id: CHR-brokk
+    name: Brokk
+    aliases: []
+    sheet: character_sheets/current/Brokk_Character_Sheet.md

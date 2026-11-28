@@ -233,5 +233,8 @@
 | FIGHT-ASC-0225 | Phill (early A-grade, no skills) vs. Valdemar (peak A-grade): the non-Euclidean bout | spar | Phill vs. Valdemar | TX-ASC-20261125-025 #0001 |
 | FIGHT-ASC-0226 | Seven assassin teams of B-grade Phills vs. Jake and Artemis | training hunt | 35 B-grade Phill manifestations vs. Jake and Artemis | TX-ASC-20261125-034 #0015 |
 | FIGHT-ASC-0227 | Phill vs. the central violet entity at the engagement reception | authority duel | Phill vs. the central entity (later restored as Othar) | TX-ASC-20261127-016 #0029 |
+| FIGHT-ASC-0228 | Bill (peak D restricted) vs. Hilda: the restricted arm wrestle | bout | Bill (Phill) vs. Hilda (and Brokk) | TX-ASC-20261128-006 #0017 |
+| FIGHT-ASC-0229 | Phill (Bill, unrestrained) vs. Hilda: the second arm wrestle | bout | Phill (as Bill) vs. Hilda | TX-ASC-20261128-012 #0011 |
+| FIGHT-ASC-0230 | Phill vs. the two gate guards: one minute for a day's shift | wager | Phill vs. two Valhal gate guards | TX-ASC-20261128-020 #0021 |
 
-227 fights.
+230 fights.

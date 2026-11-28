@@ -43,6 +43,7 @@ The `current/` directory is the **single fast-reference route for present portra
 - `current/Duskleaf_Character_Sheet.md` — divine alchemist, Villy's disciple and Meira's patron; owner-approved book-canon portrayal, 26 Nov 2026; voice in `00_VOICE_BLOCKS.md`.
 - `current/Dina_Character_Sheet.md` — Tonken's granddaughter, a dryad druid and Jake's Nevermore friend. **Not yet on page** (meeting Phill 18 Nov to go to his facility); has her own voice block, System profile and `reference/Dina_Visual_Reference.md` (PARTIAL).
 - `current/Ori_and_Vey_Character_Sheet.md` — aware shadows; independent beings, mechanics unverified.
+- `current/Brokk_Character_Sheet.md` — Brokk, a Valhal smith (28 Nov 2026).
 - `current/Elowen_Character_Sheet.md` — Elowen (Lyrien's tree) (27 Nov 2026).
 - `current/Maera_Character_Sheet.md` — Maera (Introduction to Restoration instructor) (27 Nov 2026).
 - `current/Soren_Character_Sheet.md` — Soren (Leadership and Group Dynamics instructor) (27 Nov 2026).

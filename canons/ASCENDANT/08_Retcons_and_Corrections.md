@@ -766,3 +766,11 @@ The **current** names are [The Hunt Answers All Opposition] (Transcendent), [The
 - **The restoration is not public knowledge** (`-025` 0043); only the bulletin about the attack is.
 - **Ingrid's decision to stay friends supersedes her older mirror** (`-022` 0016).
 - **Bill's skills are not restricted; he restricts his use of them** (owner, 27 Nov); earlier wording that his skills are "cut off" or "restricted" means unused by choice.
+
+## Corrections — ALT-SYNC-20261128-168 (`TX-ASC-20261128`)
+- Liar's Hand turn order is **Bill → Ingrid → Erik → Lyrien** (`-001` 0016–0017).
+- Beneficial Authority changes without active resistance are permitted (`-001` 0038–0039).
+- Vex-chat icons are individual (`-007` 0029–0030).
+- Hilda should have reacted to Bill finishing B-grade in under a week (`-010` 0061–0062); Hilda cannot see causal relationships in a replay (`-011` 0008).
+- Valdemar is Divine-grade, past S-grade (`-019` 0019–0020); keep every present character in a scene (`-019` 0021–0022, `-016` 0033–0034).
+- Team Anxiety did not know about Hilda until `-009` (`-004` 0065–0066).
