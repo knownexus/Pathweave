@@ -11,7 +11,7 @@
 
 ## 2026-11-28 — Latest owner-supplied visual references (three images)
 
-**Status:** Phill supplied three new images of Umbra in chat on 28 November 2026: a daylight full-body five-angle turnaround plus expression sheet; a moonlit full-body portrait leaning against a carved stone pillar; and a moonlit multi-pose collage. These are the **newest visual-reference authority** for her appearance wherever visible detail differs from the historical 7 November seven-view montage. **Image binaries have not yet been committed to this repository**; the chat originals are retained in a separate downloadable source package. Do not falsely represent them as GitHub-hosted images.
+**Status:** Phill supplied three new images of Umbra in chat on 28 November 2026: a daylight full-body five-angle turnaround plus expression sheet; a moonlit full-body portrait leaning against a carved stone pillar; and a moonlit multi-pose collage. These are the **newest visual-reference authority** for her appearance wherever visible detail differs from the historical 7 November seven-view montage. **All three original images are now committed in `reference/visual_assets/` and embedded below.
 
 **Facial identity:** Adult, narrow gently angular heart-to-diamond face, defined high cheekbones, fine straight-to-softly sculpted nose, tapered jaw and small chin. Amber-gold slightly hooded almond eyes and straight dark brows; understated freckles over bridge of nose and upper cheeks; naturally defined lips that can form a quiet knowing asymmetrical smile, broad happy grin, laughter or subdued concentration. No permanent scowl or permanently flirtatious smile.
 
@@ -27,7 +27,17 @@
 
 **Priority for future art:** (1) 28 Nov daylight turnaround/expression sheet—face, palette and all-angle costume; (2) 28 Nov moonlit standing portrait—full-body scale, cloak fall and presence; (3) 28 Nov moonlit multi-pose sheet—athletic poses, expressions and moonlight; (4) older 7 Nov seven-view montage—secondary comparison only where consistent.
 
-**Proposed filenames for later verified binary GitHub upload:** `Umbra_Daylight_Turnaround_Expressions.png`, `Umbra_Moonlit_Standing.webp`, `Umbra_Moonlit_Pose_Sheet.webp`. Do not insert broken repository image links before those bytes actually exist on GitHub. The three source images and README are bundled as `Umbra_Visual_References_2026-11-28.zip` in the originating conversation.
+### Verified 28 November 2026 source images
+
+The following are original user-supplied image files, verified in `reference/visual_assets/`:
+
+![Umbra — daylight five-view turnaround and expression sheet](visual_assets/Umbra_Daylight_Turnaround_Expressions.png)
+
+![Umbra — moonlit standing full-body portrait](visual_assets/Umbra_Moonlit_Standing.webp)
+
+![Umbra — moonlit multipose reference sheet](visual_assets/Umbra_Moonlit_Pose_Sheet.webp)
+
+
 
 **Compact recognition:** Umbra is the same 170 cm adult dark elf, compact and distinctly athletic, cool violet-grey freckled skin, luminous-looking natural amber eyes, messy near-black pixie, sharp outward-swept ears, narrow cheekbones-to-chin proportions, unusually expressive playful/knowing smile, sleeveless dark leather and dark burgundy cowl with daggers in field scenes. Keep Novi's separate identity and all established abilities, relationships and marks unchanged.
 
