@@ -1,0 +1,18 @@
+**BRANCH GUARD:** ASCENDANT persistent canon only. Never use this file to update ROOT.
+
+# Personal Investments and Ownership
+
+## Existing financial interests
+
+| Interest | Confirmed / contractual position | Cash treatment |
+|---|---|---|
+| Vex Inc founder equity | 99.80% at last explicit System registry snapshot (Villy 0.20%); later signed grants have separate contractual status | Not liquid; no independent valuation established |
+| Fully diluted illustrative ownership | 94.50% if all recorded grants vest and transfer, based on existing 5.50% total grants (Villy and Jake 1% each; seven 0.50% grants) | Scenario only, not a registry update |
+| Vex Inc founder loan receivable | 25,000,000 legacy Credits, funded; 0% interest, no fixed due date, repayment only when safe | Separate noncash receivable; original denomination unresolved |
+| Other investments | Not established in this register | No invented holdings or yields |
+
+The authoritative agreement register is `../vex_inc/04_COMPENSATION_AND_OWNERSHIP.md`; later valid contracts or transfers supersede this mirror. Do not treat Vex Inc cash, equipment, intellectual property, employee welfare, R&D budget, corporate discretionary budget, or other shareholders' interests as Phill's personal assets. Personally paying a project cost does not automatically grant a reimbursement claim or equity.
+
+No loan repayment, dividend, investment purchase, equity transfer, market valuation, interest accrual or exchange is enacted by this maintenance. When actually completed, post cash in 01 and update this register in the same reconciliation. When a loan is repaid, reduce the receivable by the actual principal repaid; never count both principal and replacement cash in a total. Existing nominal legacy-Credit terms are not silently converted to MC, UC93 or VXC.
+
+Private investment cash remains in the main treasury until explicitly allocated or invested. No suggested earmarks are adopted. Corporate ownership rights are not authority to override governance, private information, or others' consent.

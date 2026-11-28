@@ -6,6 +6,8 @@
 
 **Currency:** values were last reconciled on 21 Nov 2026 (A-grade; §1.2). The B-grade Race, Bloodline, audit, [Crafter of Unbound Worth], [Inheritance Without Possession] and Troublebug facts of 1–2 Nov were folded into this sheet on 2 Nov and are history now. The last complete safe-canon sync is `ALT-SYNC-20261022-033` (the validator checks this ID); later syncs are partial only for older source gaps. Dated change notes and older tables are in `reference/Phill_Stat_Sheet_History.md`.
 
+**Personal financial authority:** the owner established Phill's opening personal treasury on 28 Nov 2026. See [finances/00_PERSONAL_TREASURY.md](finances/00_PERSONAL_TREASURY.md) for current balances and [transaction ledger](finances/01_TRANSACTION_LEDGER.md) for reconciled movements. This is separate from System attributes, Vex Inc funds and the saved scene; no currency or resources duplicate across bodies.
+
 ## Contents
 
 - [Part A — Quick reference (current)](#part-a--quick-reference-current)
