@@ -215,3 +215,33 @@ Seven owner-selected variants of pure morphology are documented in [Phill — Pu
 
 ## 13. Convergence Aspect voice — ALT-CANON-20261123-CONVERGENCE-VOICE
 Audio/animation lock: preserve **Phill's recognisable natural masculine voice**, familiar accent, humour and warmth with slightly deeper/richer timbre and very fine harmonically synchronised undertones. The non-humanoid, featureless wedge-like head does **not** need a mouth, jaw, breath or lip-sync; resonance seems to arise near the compact nexus and through connected filaments while arms/limbs remain free to act. Concentration adds extraordinary, faint bell-like clarity, not literal chimes or demonic layering. No independent singers, voice clones, monster growl, robotic texture, imposed fear, sonic attacks or broadcast power. Full specification: [Phill — The Convergence Aspect](Phill_Convergence_Aspect.md#voice-and-speech--alt-canon-20261123-convergence-voice-owner-approved-23-november-2026).
+
+## 14. Updated five-sheet visual reference — owner-supplied, 28 November 2026
+
+**Status:** Phill supplied five newer image sheets in chat on 28 November 2026 and explicitly requested the character reference be updated. This section supersedes earlier *visual interpretation* where the supplied studies are more precise; it does not supersede established canon facts (height 190 cm, deep blue-green eyes, race/form routing) or change story mechanics. **Asset status:** the images were supplied in chat; they are not embedded in this Git repository by this textual update. Do not claim the binary images are locally stored in `visual_assets/` until separately uploaded and verified.
+
+### Reference sheet roles and rendering priority
+
+1. **Facial reference (five-view study)** — primary *structural* identity lock: large three-quarter close-up, neutral front, right-facing side profile, familiar half-smile, and knitted-brow portrait. Match the same skull, eye spacing, nose bridge/tip, jaw/chin, beard distribution, ear shape, and hairline through every angle.
+2. **Expressions (six-panel study)** — primary *expression* lock: wry amusement, open laughter, scepticism, concern, surprise, and resolve. The expressions move the same face; never substitute six different-looking men.
+3. **Character reference (front, right side, rear, portrait, outfit details)** — primary *body and default field-clothing construction* study: lean tall silhouette, practical dark fitted hooded hunter jacket, dark shirt, weathered leather straps and shoulder trim, warm bronze/gold details, bracers, belted trousers, fitted high field boots, small chest insignia, and round-cross pendant. Front/side/back are views of one consistent outfit.
+4. **Outdoor full-body scene** — natural stance and proportions in warm daylight; one hand in a pocket, slight head tilt, easy half-smile. The person partially visible beside Phill is scene context, **not** a defining feature of Phill's visual identity.
+5. **Poses & wardrobe (five-panel sheet)** — range of genuine clothing and mannerisms: relaxed hunter attire; travelling cloak and satchel; cream shirt and brown waistcoat while gardening; wine-coloured casual shirt seated with one knee raised; formal long navy coat at court. These demonstrate wardrobe flexibility, not five alternate identities.
+
+### Fine facial anchors
+
+- Tousled medium-short brown/light-brown hair, slightly longer irregular front fringe, fairly short sides, variable natural flyaways. No slick perfect styling.
+- Longish oval/angular facial envelope; relatively narrow lower face, gently defined cheekbones, modest rather than exaggerated jaw width; natural forehead/brow lines appear with expression.
+- Eyes slightly hooded with a direct, observant look; existing **deep blue-green** canon eye colour remains fixed even where warm lighting gives other impressions.
+- Straight proportionate nose with naturally rounded tip; do not sharpen into an aquiline fantasy profile or broaden dramatically.
+- Short, patchily textured close beard and moustache, ginger-brown at chin and moustache, with natural cheek growth; avoid either full dense lumberjack beard or perfect stubble shadow.
+- Light skin with pores, tiny freckles/uneven tones and outdoors-worn realism; natural asymmetries should not be erased.
+- The trademark crooked, close-lipped half-smile is notably different from his wide open laugh. Scepticism draws the brows inward, surprise raises them and opens the eyes, concern creases the forehead, and resolve tightens the mouth. **Do not change baseline bone structure to convey emotion.**
+
+### Identity-preservation workflow
+
+For new portraits, edits and outfit variants, use the five-view facial sheet as the face anchor and the expressions sheet for movement. For full-body outputs, add the turnaround sheet for consistent anatomy and the appropriate wardrobe panel. Make exactly the requested changes (pose, garment, hair styling, expression, environment); keep all unrequested structural facial traits, beard configuration, eye shape/colour, height and proportions constant. When a generated variant noticeably changes Phill's face, reject the drift rather than treating it as an acceptable new likeness.
+
+**Negative constraints:** avoid broadened square jaw, changed nose length or angle, altered eye spacing, smooth generic model face, dramatic changes to apparent age, fully dense beard, bodybuilder shoulders, heavily stylised anime face, permanent scowl, or locking him to the hunter jacket. Clothing details and jewelry in these sheets are appearance references, not an assertion that a particular item is mechanically equipped or possesses powers.
+
+This section concerns Phill's normal biological appearance / matching Elven Manifestation facial baseline only. Established Eidolon and other transformation routing in §§9–13 remains unchanged.
