@@ -303,3 +303,6 @@ Apply the current Character Bible and Relationship Map identity/relationship loc
 
 ## 27 November — ALT-SYNC-20261127-166
 - Public as Umbra's fiancé; severed external authority from applying to him; destroyed and restored Othar; made peace with Eryth and Vaelith; applied (anonymised) to the Court Academy. Callbacks 329–334.
+
+## 28 November — ALT-SYNC-20261128-168
+- Asked the System for a competition (the Multiversal Games); earned the title [A Feast Beyond One's Grade]; two 2,048-thread bodies took the Valhal gate shift. Callbacks 341–342.

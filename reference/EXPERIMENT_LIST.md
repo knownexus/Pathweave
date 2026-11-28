@@ -279,5 +279,10 @@
 | EXP-ASC-0271 | A covenant for mutual understanding between Lyrien and Elowen | ability | completed | Bill (Phill), Lyrien, Elowen | TX-ASC-20261127-026 #0059 |
 | EXP-ASC-0272 | Restoring redundant page folds with a Transcendent skill | ability | completed | Bill, Lyrien | TX-ASC-20261127-028 #0045 |
 | EXP-ASC-0273 | Liar's Hand with skills: Identify against concealment | test | completed | Bill, Ingrid, Erik, Lyrien | TX-ASC-20261127-030 #0015 |
+| EXP-ASC-0274 | Evolving Erik's Identify with Authority | ability | completed | Bill (Phill), Erik | TX-ASC-20261128-001 #0038 |
+| EXP-ASC-0275 | A shadow decoy in Liar's Hand | demonstration | completed | Bill | TX-ASC-20261128-002 #0013 |
+| EXP-ASC-0276 | The System accepts a competition proposal: the Multiversal Games | proposal | in development | Phill, the System | TX-ASC-20261128-015 #0031 |
+| EXP-ASC-0277 | Causally actualisable existential transposition: the returning shadow ball | ability | completed | Phill, Villy | TX-ASC-20261128-014 #0045 |
+| EXP-ASC-0278 | Pancakes from S-grade ingredients | craft | completed | Phill | TX-ASC-20261128-018 #0047 |
 
-273 entries.
+278 entries.

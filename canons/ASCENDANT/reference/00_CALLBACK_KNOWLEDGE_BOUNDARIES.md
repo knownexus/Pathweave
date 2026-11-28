@@ -226,3 +226,5 @@ Chunk references are `<number> <date>`: callback files `057`–`061` exist for b
 | Keth Varun cannot recognise "Jake – the student" as Phill — `333` | Keth does not know; Umbra and Villy do. |
 | Bill and Hilda are dating — `336` | Bill, Hilda, Gudrun (and Valdemar); not yet Team Anxiety. |
 | Bill's covenant ability — `337` | Lyrien and Elowen (the covenant); not its mechanism. |
+| Phill's Strength 375,642 and Perception 442,135 — `340` | Hilda (told as Bill). |
+| The Multiversal Games proposal — `341` | The family group (Umbra, Villy, Valdemar, Gudrun, Aeon, Artemis, Jake, Caleb); not yet public. |

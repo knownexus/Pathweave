@@ -17,3 +17,6 @@
 
 ## 27 November — ALT-SYNC-20261127-167
 - First day of classes (Restoration with Maera, Leadership with Soren); dating Hilda; keeps his relationship with Ingrid platonic; offered Lyrien and Elowen a covenant for mutual understanding; keeps all his skills and uses some Transcendent ones discreetly (Identify, [Precognative Analysis], restoration; cover: a mending skill). Callbacks 335–337.
+
+## 28 November — ALT-SYNC-20261128-168
+- Team Anxiety now know about Hilda; Erik's Identify evolved by his Authority; wrote the team's anthem; showed Hilda the Matron fight and his strength; ran with the team and led them to Path Development. Callbacks 338–342.

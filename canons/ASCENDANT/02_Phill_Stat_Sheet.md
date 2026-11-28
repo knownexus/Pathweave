@@ -42,6 +42,7 @@
   - [1.20 The Thousandfold Soul in use; Time magic (23 Nov)](#120-the-thousandfold-soul-in-use-time-magic-23-nov)
   - [1.21 Sovereignty of Choice and the 26 Nov progression](#121-sovereignty-of-choice-and-the-26-nov-progression)
   - [1.22 External authority severed; the attempt of 27 Nov](#122-external-authority-severed-the-attempt-of-27-nov)
+  - [1.23 28 November additions](#123-28-november-additions)
 - [SECTION 2 — History](#section-2--history)
 
 ---
@@ -871,6 +872,13 @@ The four upgrades above are current canon, sourced to on-page resolution and own
 - **Desolation on an entity:** he consumed the causal existence of the central attacker (Othar) at the reception after offering a choice; he later restored him with [That Which Was Shall Be Again] (price already severed) in a causally sealed space.
 - **Covenants:** he creates temporary, revocable, one-way recollection covenants.
 - **Levels and attributes:** unchanged since 26 Nov (Race 521, Class 501, Profession 541; native 3,597,539).
+
+### 1.23 28 November additions
+**Sources:** `TX-ASC-20261128-001`–`-020`, callbacks 338–342.
+- **Title [A Feast Beyond One's Grade]:** prepared a meal from ingredients above his grade and kept their properties; Profession experience awarded, no level or numeric bonus assigned yet.
+- **Causally actualisable existential transposition:** returning shadow balls (and potential returning weapons).
+- **Authority:** can evolve another willing person's skill by a grade without resistance (Erik's Identify).
+- **Disclosed to Hilda:** Strength 375,642 and Perception 442,135 (native, matching §1.2).
 
 ## SECTION 2 — History
 

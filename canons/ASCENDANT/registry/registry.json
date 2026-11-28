@@ -2,17 +2,26 @@
   "schema": "pathweave-scene-registry/v1",
   "canon": "ASCENDANT",
   "scene": {
-    "checkpoint": "ALT-CP-20261127-076",
-    "location_id": "LOC-hearth-hall",
-    "focus_body": "BODY-bill",
+    "checkpoint": "ALT-CP-20261128-077",
+    "location_id": "LOC-valhal",
+    "focus_body": "BODY-umbra",
     "present": [
-      "CHR-bill",
-      "CHR-ingrid",
-      "CHR-erik",
-      "CHR-lyrien",
-      "CHR-elowen"
+      "CHR-phill",
+      "CHR-umbra",
+      "CHR-valdemar",
+      "CHR-gudrun",
+      "CHR-jake",
+      "CHR-artemis",
+      "CHR-caleb",
+      "CHR-maja",
+      "CHR-adam",
+      "CHR-mira",
+      "CHR-art",
+      "CHR-eve",
+      "CHR-novi",
+      "CHR-aven"
     ],
-    "endpoint": "TX-ASC-20261127-032#0002"
+    "endpoint": "TX-ASC-20261128-020#0047"
   },
   "locations": [
     {
@@ -1140,6 +1149,12 @@
       "name": "Selka",
       "aliases": [],
       "sheet": "character_sheets/current/Selka_Character_Sheet.md"
+    },
+    {
+      "id": "CHR-brokk",
+      "name": "Brokk",
+      "aliases": [],
+      "sheet": "character_sheets/current/Brokk_Character_Sheet.md"
     }
   ],
   "bodies": [
@@ -1149,20 +1164,20 @@
       "threads": 2048,
       "count": 1,
       "time_rate": "1:1",
-      "location": "LOC-hearth-hall",
-      "mode": "focus",
-      "last_message": "TX-ASC-20261127-032 0002",
+      "location": "LOC-valhal-academy",
+      "mode": "independent",
+      "last_message": "TX-ASC-20261128-018 0037",
       "with": [
         "CHR-ingrid",
         "CHR-erik",
         "CHR-lyrien",
-        "CHR-elowen"
+        "CHR-hilda"
       ]
     },
     {
       "id": "BODY-valhal",
       "label": "Phill – Valhal",
-      "threads": 196924,
+      "threads": 192828,
       "count": 1,
       "time_rate": "1:1",
       "location": "LOC-academy-training-grounds",
@@ -1249,15 +1264,23 @@
       "threads": 2048,
       "count": 1,
       "time_rate": "1:1",
-      "location": "LOC-hearth-between-worlds",
-      "mode": "automated",
-      "last_message": "TX-ASC-20261127-022 0010",
+      "location": "LOC-valhal",
+      "mode": "focus",
+      "last_message": "TX-ASC-20261128-020 0047",
       "with": [
         "CHR-umbra",
+        "CHR-valdemar",
+        "CHR-gudrun",
+        "CHR-jake",
+        "CHR-artemis",
+        "CHR-caleb",
+        "CHR-maja",
+        "CHR-adam",
+        "CHR-mira",
+        "CHR-art",
+        "CHR-eve",
         "CHR-novi",
-        "CHR-aven",
-        "CHR-villy",
-        "CHR-valdemar"
+        "CHR-aven"
       ]
     },
     {
@@ -1297,6 +1320,17 @@
         "CHR-tonken",
         "CHR-novi"
       ]
+    },
+    {
+      "id": "BODY-gate-guards",
+      "label": "Phill – gate guards",
+      "threads": 4096,
+      "count": 2,
+      "time_rate": "1:1",
+      "location": "LOC-valhal-great-gate",
+      "mode": "automated",
+      "last_message": "TX-ASC-20261128-020 0042",
+      "with": []
     }
   ]
 }

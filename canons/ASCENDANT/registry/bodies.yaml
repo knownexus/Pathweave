@@ -12,20 +12,20 @@ bodies:
     threads: 2048
     count: 1
     time_rate: "1:1"
-    location: LOC-hearth-hall
-    mode: focus
-    last_message: TX-ASC-20261127-032 0002
-    with: [CHR-ingrid, CHR-erik, CHR-lyrien, CHR-elowen]
-    present: [CHR-bill, CHR-ingrid, CHR-erik, CHR-lyrien, CHR-elowen]
+    location: LOC-valhal-academy
+    mode: independent
+    last_message: TX-ASC-20261128-018 0037
+    with: [CHR-ingrid, CHR-erik, CHR-lyrien, CHR-hilda]
     history:
       - {cp: ALT-CP-20261125-072, location: LOC-academy-reception-hall, note: "Bill at the welcoming reception"}
       - {cp: ALT-CP-20261125-073, location: LOC-hearth-hall, note: "home after Hilda; bread proofing"}
       - {cp: ALT-CP-20261126-074, location: LOC-hearth-hall, note: "07:00 next morning; bread proofed; breakfast at 07:30"}
       - {cp: ALT-CP-20261127-075, location: LOC-academy-food-hall, note: "after Martial Foundations and Physical Cultivation, heading for the food hall"}
       - {cp: ALT-CP-20261127-076, location: LOC-hearth-hall, note: "evening in the Courtyard Twelve lounge after the date with Hilda"}
+      - {cp: ALT-CP-20261128-077, location: LOC-valhal-academy, note: "leading Team Anxiety to Path Development and System Studies"}
   - id: BODY-valhal
     label: Phill – Valhal
-    threads: 196924
+    threads: 192828
     count: 1
     time_rate: "1:1"
     location: LOC-academy-training-grounds
@@ -96,13 +96,15 @@ bodies:
     threads: 2048
     count: 1
     time_rate: "1:1"
-    location: LOC-hearth-between-worlds
-    mode: automated
-    last_message: TX-ASC-20261127-022 0010
-    with: [CHR-umbra, CHR-novi, CHR-aven, CHR-villy, CHR-valdemar]
+    location: LOC-valhal
+    mode: focus
+    last_message: TX-ASC-20261128-020 0047
+    with: [CHR-umbra, CHR-valdemar, CHR-gudrun, CHR-jake, CHR-artemis, CHR-caleb, CHR-maja, CHR-adam, CHR-mira, CHR-art, CHR-eve, CHR-novi, CHR-aven]
+    present: [CHR-phill, CHR-umbra, CHR-valdemar, CHR-gudrun, CHR-jake, CHR-artemis, CHR-caleb, CHR-maja, CHR-adam, CHR-mira, CHR-art, CHR-eve, CHR-novi, CHR-aven]
     history:
       - {cp: ALT-CP-20261124-071, location: LOC-hearth-between-worlds, note: "with Umbra and Novi"}
       - {cp: ALT-CP-20261127-075, location: LOC-hearth-between-worlds, note: "the lounge after the engagement reception was interrupted"}
+      - {cp: ALT-CP-20261128-077, location: LOC-valhal, note: "first public outing inside Valhal's Great Gate"}
   - id: BODY-eve
     label: Phill – Eve
     threads: 2048
@@ -138,3 +140,14 @@ bodies:
     with: [CHR-tonken, CHR-novi]
     history:
       - {cp: ALT-CP-20261124-071, location: LOC-domain-cliff, note: "ecology with Tonken and the Wardens"}
+  - id: BODY-gate-guards
+    label: Phill – gate guards
+    threads: 4096
+    count: 2
+    time_rate: "1:1"
+    location: LOC-valhal-great-gate
+    mode: automated
+    last_message: TX-ASC-20261128-020 0042
+    with: []
+    history:
+      - {cp: ALT-CP-20261128-077, location: LOC-valhal-great-gate, note: "two 2,048-thread bodies with glaives on guard duty for the day (threads inferred as taken from Phill – Valhal)"}

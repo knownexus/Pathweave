@@ -6,17 +6,18 @@
 
 | Body | Label | Location | Path | Mode |
 |---|---|---|---|---|
-| `BODY-bill` | Phill – Bill | `LOC-hearth-hall` | Valhal > Hearth Hall | focus |
+| `BODY-bill` | Phill – Bill | `LOC-valhal-academy` | Valhal > the Valhal Academy | independent |
 | `BODY-valhal` | Phill – Valhal | `LOC-academy-training-grounds` | Valhal > the Valhal Academy > the Academy training grounds | paused |
 | `BODY-duskleaf` | Phill – Duskleaf | `LOC-duskleaf-lab` | Duskleaf's laboratory | automated |
 | `BODY-temporal-alchemy` | Phill – temporal alchemy | `LOC-phill-alchemy-lab` | Phill's private facility > Phill's alchemy lab | automated |
 | `BODY-minaga-impersonator` | Phill – Minaga | `LOC-phill-alchemy-lab` | Phill's private facility > Phill's alchemy lab | automated |
 | `BODY-caleb` | Phill – Caleb | `LOC-training-hall` | Phill's private facility > the training hall | automated |
 | `BODY-mira-art` | Phill – Mira and Art | `LOC-mira-home` | Mira's home | automated |
-| `BODY-umbra` | Phill – Umbra | `LOC-hearth-between-worlds` | The Hearth Between Worlds | automated |
+| `BODY-umbra` | Phill – Umbra | `LOC-valhal` | Valhal | focus |
 | `BODY-eve` | Phill – Eve | `LOC-eve-reading` | reading with Eve | automated |
 | `BODY-library` | Phill – Library | `LOC-phill-library` | Phill's private facility > the Library | automated |
 | `BODY-tonken-wardens` | Phill – Tonken and Wardens | `LOC-hearth-between-worlds` | The Hearth Between Worlds | automated |
+| `BODY-gate-guards` | Phill – gate guards | `LOC-valhal-great-gate` | Valhal > the Great Gate | automated |
 
 ## All known locations
 
@@ -39,7 +40,7 @@
 | `LOC-altmar-empire` | the Altmar Empire | Altmar Empire | the Altmar Empire | realm | established | — | canon |
 | `LOC-court-of-shadows` | the Court of Shadows | Court of Shadows; the Court | the Court of Shadows | realm | established | — | court_of_shadows/ |
 | `LOC-court-academy` | the Court of Shadows Training Academy | the Court's Academy; the Court Academy | the Court of Shadows > the Court of Shadows Training Academy | building | established | — | reference/Court_of_Shadows_Training_Academy.md |
-| `LOC-hearth-between-worlds` | The Hearth Between Worlds | Hearth Between Worlds; the family domain; Phill's personal domain; the domain; the family home | The Hearth Between Worlds | domain | established | Phill – Umbra, Phill – Tonken and Wardens | TX-ASC-20261124-026..029; 40 km private realm for Phill, Umbra and Novi. 'Phill's personal domain' (owner, 25 Nov) is treated as the same place: INFERRED, correct if they differ. |
+| `LOC-hearth-between-worlds` | The Hearth Between Worlds | Hearth Between Worlds; the family domain; Phill's personal domain; the domain; the family home | The Hearth Between Worlds | domain | established | Phill – Tonken and Wardens | TX-ASC-20261124-026..029; 40 km private realm for Phill, Umbra and Novi. 'Phill's personal domain' (owner, 25 Nov) is treated as the same place: INFERRED, correct if they differ. |
 | `LOC-hearth-valley` | Hearth Valley | — | The Hearth Between Worlds > Hearth Valley | area | established | — | TX-ASC-20261124-026 |
 | `LOC-novis-grounds` | Novi's grounds | Novi's part of the domain | The Hearth Between Worlds > Novi's grounds | area | established | — | TX-ASC-20261124-026 |
 | `LOC-domain-cliff` | the cliff over the domain | cliff over the domain | The Hearth Between Worlds > the cliff over the domain | area | established | — | TX-ASC-20261124-030 |
@@ -50,15 +51,15 @@
 | `LOC-order-of-the-malefic-viper` | the Order of the Malefic Viper | the Order; Order of the Malefic Viper | the Order of the Malefic Viper | realm | established | — | canon |
 | `LOC-viridias-office` | Viridia's office | — | the Order of the Malefic Viper > Viridia's office | room | established | — | TX-ASC-20261126-019 |
 | `LOC-pantheon-of-life` | the Pantheon of Life | Pantheon of Life | the Pantheon of Life | realm | established | — | TX-ASC-20261124-029..030 |
-| `LOC-valhal` | Valhal | Valhal city; the capital of Valhal | Valhal | city | established | — | valhal/00_VALHAL_INDEX.md; TX-ASC-20261125-005.. |
+| `LOC-valhal` | Valhal | Valhal city; the capital of Valhal | Valhal | city | established | Phill – Umbra | valhal/00_VALHAL_INDEX.md; TX-ASC-20261125-005.. |
 | `LOC-brewers-row` | Brewer's Row | — | Valhal > Brewer's Row | district | established | — | TX-ASC-20261127-025; Where Hilda and Bill tasted ales; the Malt Lantern is also here (design). |
-| `LOC-hearth-hall` | Hearth Hall | Hearth Hall, Valhal; Hearth Hall, courtyard twelve lounge | Valhal > Hearth Hall | building | established | Phill – Bill | TX-ASC-20261125-014; Student residence five minutes from the Academy. |
+| `LOC-hearth-hall` | Hearth Hall | Hearth Hall, Valhal; Hearth Hall, courtyard twelve lounge | Valhal > Hearth Hall | building | established | — | TX-ASC-20261125-014; Student residence five minutes from the Academy. |
 | `LOC-hearth-hall-courtyard-twelve` | Courtyard Twelve | courtyard twelve; Hearth Hall courtyard twelve | Valhal > Hearth Hall > Courtyard Twelve | area | established | — | TX-ASC-20261125-014..015; Rooms 121-124 around a shared kitchen, lounge and garden; Team Anxiety's home. |
 | `LOC-hilda-home` | Hilda's home | Hilda's house | Valhal > Hilda's home | building | established | — | TX-ASC-20261125-029..032 |
 | `LOC-north-terrace-gardens` | North Terrace Gardens | — | Valhal > North Terrace Gardens | venue | design | — | valhal/03 |
 | `LOC-stillwater-reading-room` | Stillwater Reading Room | — | Valhal > Stillwater Reading Room | venue | design | — | valhal/03 |
 | `LOC-valhal-bar` | the Academy bar | the bar; the tavern | Valhal > the Academy bar | venue | inferred | — | TX-ASC-20261125-026..028; The bar where Team Anxiety drank with Hilda; name and place not stated. |
-| `LOC-valhal-great-gate` | the Great Gate | Valhal's Great Gate; Valhal Gate; the gates of Valhal | Valhal > the Great Gate | area | established | — | TX-ASC-20261125-003; -005 |
+| `LOC-valhal-great-gate` | the Great Gate | Valhal's Great Gate; Valhal Gate; the gates of Valhal | Valhal > the Great Gate | area | established | Phill – gate guards | TX-ASC-20261125-003; -005 |
 | `LOC-wayfarers-rest` | The Wayfarer's Rest | — | Valhal > the Great Gate > The Wayfarer's Rest | venue | design | — | valhal/03 |
 | `LOC-hearth-quarter` | the Hearth Quarter | Hearth Quarter | Valhal > the Hearth Quarter | district | established | — | TX-ASC-20261125-007 |
 | `LOC-common-table-courtyard` | Common Table Courtyard | — | Valhal > the Hearth Quarter > Common Table Courtyard | venue | design | — | valhal/03 |
@@ -73,7 +74,7 @@
 | `LOC-plant-nursery` | the nursery | the plant nursery | Valhal > the nursery | venue | established | — | TX-ASC-20261125-017..018; Not automatically Moss & Mortar Nursery. |
 | `LOC-open-hand-provisioners` | The Open Hand Provisioners | — | Valhal > The Open Hand Provisioners | venue | design | — | valhal/03 |
 | `LOC-provisions-market` | the provisions market | Valhal's provisions market | Valhal > the provisions market | venue | established | — | TX-ASC-20261125-016 |
-| `LOC-valhal-academy` | the Valhal Academy | the Academy; Academy; Valhal's Academy | Valhal > the Valhal Academy | building | established | — | valhal/04; TX-ASC-20261125-011.. |
+| `LOC-valhal-academy` | the Valhal Academy | the Academy; Academy; Valhal's Academy | Valhal > the Valhal Academy | building | established | Phill – Bill | valhal/04; TX-ASC-20261125-011.. |
 | `LOC-foundations-hall-a` | Foundations Hall A | — | Valhal > the Valhal Academy > Foundations Hall A | room | established | — | TX-ASC-20261127-024; Hilda's Martial Foundations hall. |
 | `LOC-academy-food-hall` | the Academy food hall | the food hall; the dining hall | Valhal > the Valhal Academy > the Academy food hall | room | inferred | — | TX-ASC-20261127-004 0067; Where Team Anxiety headed after class; the dining hall is mentioned in `-006`. |
 | `LOC-academy-training-grounds` | the Academy training grounds | the training grounds; Valhal training grounds | Valhal > the Valhal Academy > the Academy training grounds | area | established | Phill – Valhal | TX-ASC-20261125-023 |

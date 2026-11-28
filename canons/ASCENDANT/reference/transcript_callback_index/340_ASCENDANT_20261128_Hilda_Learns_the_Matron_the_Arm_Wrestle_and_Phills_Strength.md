@@ -1,0 +1,8 @@
+# Callback 340 — Hilda learns of the Matron, the arm wrestle and Phill's strength
+
+**Source:** `TX-ASC-20261128-010` 0043 – `-013` 0004. `FIGHT-ASC-0229`.
+
+- **`-010` 0043–0074 — Hilda's home.** Bill and Hilda in pyjamas (his fox pyjamas, her bear-themed). Owner correction (0061–0062): Hilda **should have reacted** to Bill completing B-grade in less than a week; Bill tells her it took **an hour subjectively**, that he killed a god-queen in a one-on-one fight as a B-grade, and that it is an open question whether he could beat Valdemar.
+- **`-011` 0001–0008 — the recording.** At her request Bill shows the **meeting with the Lodestar Matron** and then the fight (a 15,000-character replay with commentary). Owner direction: Hilda sees and hears but **cannot see causal relationships or skill activations**; Bill says "if she'd agreed, I'd have left"; the replay is the actual fight.
+- **`-012` — Hilda's reaction and the unrestrained arm wrestle (`FIGHT-ASC-0229`).** Bill: she was never a danger, he was disappointed, he would make the same choice; the attack on Phill's engagement: Hilda learns he "removed a god from existence with Authority alone". Bill unrestrains strength and endurance; they arm-wrestle with equal technique; Bill discloses **Strength 375,642 and Perception 442,135**; Bill lets her win and then, "to make it interesting", shows she cannot move his arm when he unrestricts his strength. Bill: "As an Eidolon I don't actually need sleep"; Hilda: neither does she, "but I do enjoy switching off".
+- **`-013` 0001–0006.** They go to bed; Bill sets a mental alarm with a thread.

@@ -65,3 +65,6 @@ Has Vex (owner). Established Vex icon: **🪓** (`> 🪓 **Valdemar:** text`).
 
 ## 27 November — ALT-SYNC-20261127-166
 - Attended the engagement as a friend; gifted by Phill; stayed to help at home after the attack. Callbacks 331, 334.
+
+## 28 November — ALT-SYNC-20261128-168
+- Geometry exercises with a returning shadow ball; wants the axe test; told he is past S-grade; enters the Multiversal Games. Callbacks 341–342.

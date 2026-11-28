@@ -2280,3 +2280,31 @@ Outcome: Offered one chance to leave, the central entity asserts a metaphysical 
 Related: EXP-ASC-0268
 Tags: #authority #desolation #engagement #othar #phill
 Source: callback 334.
+
+## FIGHT-ASC-0228 — Bill (peak D restricted) vs. Hilda: the restricted arm wrestle
+Start: TX-ASC-20261128-006 canons/ASCENDANT/transcripts/sessions/2026-11-28/TX-ASC-20261128-006/shard-001_messages-0001-0060.md msg 0017 — "I can manage both *i grin and count them in*"
+End:   TX-ASC-20261128-006 canons/ASCENDANT/transcripts/sessions/2026-11-28/TX-ASC-20261128-006/shard-001_messages-0001-0060.md msg 0052 — "Brokk: Winner, Hilda!"
+Kind: bout · Status: completed · Who: Bill (Phill) vs. Hilda (and Brokk) · Watching: Team Anxiety
+Location: a tavern in Valhal
+Outcome: Hilda regulates her strength to mid D-grade; Bill improves technique rather than strength and loses on purpose.
+Tags: #bill #hilda #arm-wrestling #valhal
+Source: callback 339.
+
+## FIGHT-ASC-0229 — Phill (Bill, unrestrained) vs. Hilda: the second arm wrestle
+Start: TX-ASC-20261128-012 canons/ASCENDANT/transcripts/sessions/2026-11-28/TX-ASC-20261128-012/shard-001_messages-0001-0078.md msg 0011 — "Use your full strength and technique. I'll"
+End:   TX-ASC-20261128-012 canons/ASCENDANT/transcripts/sessions/2026-11-28/TX-ASC-20261128-012/shard-001_messages-0001-0078.md msg 0050 — "Hilda laughs and releases your hand, shaking"
+Kind: bout · Status: completed · Who: Phill (as Bill) vs. Hilda
+Location: Hilda's home
+Outcome: Equal technique first; Bill lets her win, then shows she cannot move his arm when he unrestricts strength; he discloses Strength 375,642 and Perception 442,135.
+Related: FIGHT-ASC-0228
+Tags: #hilda #strength #arm-wrestling #bill
+Source: callback 340.
+
+## FIGHT-ASC-0230 — Phill vs. the two gate guards: one minute for a day's shift
+Start: TX-ASC-20261128-020 canons/ASCENDANT/transcripts/sessions/2026-11-28/TX-ASC-20261128-020/shard-001_messages-0001-0047.md msg 0021 — "Land a blow on me within 1 minute, and ill take"
+End:   TX-ASC-20261128-020 canons/ASCENDANT/transcripts/sessions/2026-11-28/TX-ASC-20261128-020/shard-001_messages-0001-0047.md msg 0036 — "The first guard gives you a genuinely"
+Kind: wager · Status: completed · Who: Phill vs. two Valhal gate guards · Watching: Valdemar, Gudrun, Umbra, Jake
+Location: Valhal's Great Gate
+Outcome: The guards land a cut with twelve seconds left; Phill splits two 2,048-thread bodies with glaives and takes their shift while they drink with Valdemar and Gudrun.
+Tags: #valhal #guards #wager #phill
+Source: callback 342.

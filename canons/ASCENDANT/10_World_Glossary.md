@@ -717,3 +717,6 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 
 ## Additions — 27 November 2026 (later)
 - **Liar's Hand** — Team Anxiety's version of Cheat. **Willowmere / Emberdeep / Crosshaven** — homes of Lyrien, Ingrid and Erik. **Brewer's Row** — Valhal's brewing street. **Rosebud** — Bill's private name for Hilda.
+
+## Additions — 28 November 2026
+- **The Multiversal Games** — the System-designed open competition Phill proposed. **Anxious Melody** — Team Anxiety's troubadour idea. **Causally actualisable existential transposition** — a shadow ball (or weapon) that returns to whoever intends to catch it. **[A Feast Beyond One's Grade]** — Phill's cooking title. **Evolution cakes** — a proposed Vex product line.

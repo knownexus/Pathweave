@@ -2050,3 +2050,9 @@ Continuing from CP039 (sources: `TX-ASC-20261108-001`–`-006` (owner export, 55
 1. The family pile; Bill's lunch and classes; the date with Hilda and the bulletin.
 2. Team Anxiety's evening: Elowen's covenant, backgrounds, Liar's Hand.
 3. **Endpoint (`ALT-CP-20261127-076`):** Hearth Hall, Phill – Bill.
+
+## 28 November — ALT-SYNC-20261128-168 / ALT-CP-20261128-077 (sources `TX-ASC-20261128-001`–`-020`, callbacks 338–342)
+1. Liar's Hand, blackjack for chores, the tavern; Brokk; dares and the anthem; the team learns of Hilda.
+2. Hilda sees the Matron recording; the family evening and the Multiversal Games; the first night in the new home.
+3. The morning run, S-grade pancakes, the gate bet.
+4. **Endpoint (`ALT-CP-20261128-077`):** Valhal, inside the Great Gate (Phill – Umbra).

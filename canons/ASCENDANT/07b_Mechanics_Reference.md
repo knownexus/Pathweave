@@ -1218,3 +1218,9 @@ The evolution makes shadow a medium for constructing **the actual local framewor
 - **Causal sealing:** a space can be made so nothing enters or leaves it (used before restoring Othar).
 - **One-way revocable covenants** can share recollections (`EXP-ASC-0267`).
 - **Authority over Desolation:** Desolation can consume an entity's causal existence after a refused offer (`FIGHT-ASC-0227`).
+
+## Update — 28 November 2026 (`TX-ASC-20261128`)
+- **Beneficial Authority changes** to a willing person without active resistance are allowed (Erik's Identify evolved one grade).
+- **Causally actualisable existential transposition:** a thrown shadow ball returns to the hand of whoever intends to catch it; weapons can be given the same property.
+- **Cooking above one's grade** keeps ingredient properties and earns [A Feast Beyond One's Grade] plus Profession experience.
+- **A replay shows what happened but not causal relationships** to a viewer who cannot perceive causality (`-011` 0008).
