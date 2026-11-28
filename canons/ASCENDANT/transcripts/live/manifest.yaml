@@ -3,16 +3,16 @@
 schema: pathweave-live-capture-manifest/v2
 canon: ASCENDANT
 capture_root: canons/ASCENDANT/transcripts/live/captures
-next_sequence: 171
-total_captures: 134
-total_messages: 2214
+next_sequence: 172
+total_captures: 135
+total_messages: 2234
 last_capture:
-  id: CAP-ASC-20261127-000170
-  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261127-000170.md
-  sha256: f62e8ef993380ac56eb2e94f8068531784ee9370dde08b8c54c8fc64b4b84a3c
-  message_count: 21
+  id: CAP-ASC-20261127-000171
+  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261127-000171.md
+  sha256: a150f92e4cdaf1ab1242e7e9ddd916e9ab5b90168d435152e31e3ea6ea209ba9
+  message_count: 20
   overlap_with_previous: 0
 last_message:
   role: USER
-  starts: "What I do to you?!"
-  ends: "What I do to you?!"
+  starts: "Ingrid, As a friend and team member, I love you But please never gamble for money"
+  ends: "Ingrid, As a friend and team member, I love you But please never gamble for money"
