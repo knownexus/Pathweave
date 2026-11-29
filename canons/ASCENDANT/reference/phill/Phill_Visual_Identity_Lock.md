@@ -218,7 +218,7 @@ Audio/animation lock: preserve **Phill's recognisable natural masculine voice**,
 
 ## 14. Updated five-sheet visual reference — owner-supplied, 28 November 2026
 
-**Status:** Phill supplied five newer image sheets in chat on 28 November 2026 and explicitly requested the character reference be updated. This section supersedes earlier *visual interpretation* where the supplied studies are more precise; it does not supersede established canon facts (height 190 cm, deep blue-green eyes, race/form routing) or change story mechanics. **Asset status:** all six owner-uploaded WebP references are present in `visual_assets/` on main (verified repository directory listing, 28 November 2026). The consolidated sheet is the quick visual overview; original facial and expression studies take precedence for fine facial identity.
+**Status:** Phill supplied five newer image sheets in chat on 28 November 2026 and explicitly requested the character reference be updated. This section supersedes earlier *visual interpretation* where the supplied studies are more precise; it does not supersede established canon facts (height 190 cm, deep blue-green eyes, race/form routing) or change story mechanics. **Asset status:** all six owner-uploaded WebP references are present in `../visual_assets/` on main (verified repository directory listing, 28 November 2026). The consolidated sheet is the quick visual overview; original facial and expression studies take precedence for fine facial identity.
 
 ### Reference sheet roles and rendering priority
 
@@ -249,15 +249,15 @@ This section concerns Phill's normal biological appearance / matching Elven Mani
 
 ### Stored visual assets — 28 November 2026
 
-![Phill consolidated character reference](visual_assets/Phill_Character_Reference.webp)
+![Phill consolidated character reference](../visual_assets/Phill_Character_Reference.webp)
 
 | Asset | Use |
 |---|---|
-| [Consolidated reference](visual_assets/Phill_Character_Reference.webp) | Quick overview of appearance and wardrobe |
-| [Facial reference](visual_assets/Phill_Facial_Reference.webp) | Primary facial structure authority |
-| [Expressions](visual_assets/Phill_Expressions.webp) | Expression consistency |
-| [Turnaround](visual_assets/Phill_Turnaround.webp) | Full-body proportions and outfit construction |
-| [Daylight standing](visual_assets/Phill_Daylight_Standing.webp) | Natural posture and lighting |
-| [Poses and wardrobe](visual_assets/Phill_Poses_and_Wardrobe.webp) | Scene-dependent clothing and poses |
+| [Consolidated reference](../visual_assets/Phill_Character_Reference.webp) | Quick overview of appearance and wardrobe |
+| [Facial reference](../visual_assets/Phill_Facial_Reference.webp) | Primary facial structure authority |
+| [Expressions](../visual_assets/Phill_Expressions.webp) | Expression consistency |
+| [Turnaround](../visual_assets/Phill_Turnaround.webp) | Full-body proportions and outfit construction |
+| [Daylight standing](../visual_assets/Phill_Daylight_Standing.webp) | Natural posture and lighting |
+| [Poses and wardrobe](../visual_assets/Phill_Poses_and_Wardrobe.webp) | Scene-dependent clothing and poses |
 
 **Current role correction:** assassin and craftsman, A-grade Eidolon. Hunter terminology in older visual descriptions is historical or describes the pictured field-clothing aesthetic only. It must not be used as his current class or profession. The human-looking reference does not override the preferred Elven Manifestation or other established forms. Use the original facial study over the consolidated overview if likeness differs. Do not assume image binaries can be visually decoded by every connector; use the text lock if they cannot be opened.

@@ -287,9 +287,9 @@ A spatially compressed expedition shelter contained within a small reinforced me
 - **Prototype Vex Plush Number One** — personally Mira's under her compensation agreement. Source: `vex_inc/07_DIVISIONS_BRAND_AND_IP.md`.
 - **THOK-AGEDON** — video montage of Vex hitting Jake in the forehead with arrows. Source: glossary.
 - **Engagement ring (Umbra):** a tiny cut-diamond-shaped **crystallised intent** gem (intent plus authority, amplifying shadow resonance), mounted on a band of pure shadow made with [Shadowed Assembly] and attuned to Phill's shadow frequency. It is meant to let Umbra form a corridor from her Shadow Realm to Phill's location at any distance; it resized itself to her finger. Made on the spot at the Academy bar (`-012` 0020–0023). Untested.
-- **Private library and research facility:** full record in `reference/Phill_Private_Library_and_Research_Facility.md`. It holds the library (about 830,000 books, the Atlas of Inquiry), the Legacy sanctum, 300:1 dilation, two alchemy labs, the hydroponics/botanical room (Eclipseheart Asphodel, Filo, Umbral Lotus), the training room, the workshop, Phill's study and bedroom, and the visitors' family suite.
+- **Private library and research facility:** full record in `reference/phill/Phill_Private_Library_and_Research_Facility.md`. It holds the library (about 830,000 books, the Atlas of Inquiry), the Legacy sanctum, 300:1 dilation, two alchemy labs, the hydroponics/botanical room (Eclipseheart Asphodel, Filo, Umbral Lotus), the training room, the workshop, Phill's study and bedroom, and the visitors' family suite.
 - **Project Little Moon:** the shadow-signature construct over the Umbral Lotus; journal handed to Umbra; joint project (`EXP-ASC-0142`).
-- **White Rainbell cultivation** and the **Umbral Lotus with an artificial shadow** are kept in the botanical labs (`reference/Phill_Private_Library_and_Research_Facility.md`; `ALT-SYNC-20261118-147`).
+- **White Rainbell cultivation** and the **Umbral Lotus with an artificial shadow** are kept in the botanical labs (`reference/phill/Phill_Private_Library_and_Research_Facility.md`; `ALT-SYNC-20261118-147`).
 - **Aven's workshop** and **Team Phen** — see the facility record (`ALT-SYNC-20261116-141`).
 - **Legacy books:** [Legacy of the Relentless Hunter of the Living Principle] (B-grade Class) and [Legacy of the Crafter of Unbound Worth] (B-grade Profession); full Legacies.
 - **Jake's lab ("Project Little Bro")** and **Caleb's family suite**: gifted 9 Nov; designs as in the facility record.
@@ -638,15 +638,15 @@ A practical charcoal-black monster-hide crafting apron with reinforced stitching
 
 #### Project Vanguard
 
-**Current state:** all 14 catalogue items built; 200 sets (100 D, 100 C) made with a reasonable selection of each weapon, materials and costs covered by Phill's personal resources (owner, 25 Nov). Retail / market values (MC): Utility Knife 800k/2m; Explorer 3.6m/12m; Fieldbow 2.8m/9m; Sentinel 5.6m/20m; Arcanist 4.8m/16m; Shortsword 2.4m/8m; Warhammer 3.6m/12m; Battleaxe 3.2m/10m; Greatsword 4m/14m; Polearm 2.8m/9m; Shield 3.2m/11m; Mace 2m/7m; Quarterstaff 1.6m/5m; Longsword 2.8m/9m; total 43.2m retail vs 144m market. Full record in `../vex_inc/10_PROJECT_VANGUARD.md`.
+**Current state:** all 14 catalogue items built; 200 sets (100 D, 100 C) made with a reasonable selection of each weapon, materials and costs covered by Phill's personal resources (owner, 25 Nov). Retail / market values (MC): Utility Knife 800k/2m; Explorer 3.6m/12m; Fieldbow 2.8m/9m; Sentinel 5.6m/20m; Arcanist 4.8m/16m; Shortsword 2.4m/8m; Warhammer 3.6m/12m; Battleaxe 3.2m/10m; Greatsword 4m/14m; Polearm 2.8m/9m; Shield 3.2m/11m; Mace 2m/7m; Quarterstaff 1.6m/5m; Longsword 2.8m/9m; total 43.2m retail vs 144m market. Full record in `../../vex_inc/10_PROJECT_VANGUARD.md`.
 ##### Owner ruling (24 Nov 2026)
 
 Owner ruling, 24 Nov 2026 (this chat): Phill has already produced one Vanguard Shortsword prototype (VX-VG-006-P001) and one complete Vanguard Sentinel prototype (VX-VG-004-P001). Project Vanguard is active; Phill is refining the process so that manufacture and specialist finishing no longer require his participation. No independent reproduction, commercial release, or new skill/progression is established. D-grade and Legendary are proposed reference-prototype specifications, not verified System assessments.
-See `../vex_inc/10_PROJECT_VANGUARD.md` for proposed descriptions and remaining designs.
+See `../../vex_inc/10_PROJECT_VANGUARD.md` for proposed descriptions and remaining designs.
 
 ##### On page (25 Nov 2026)
 
-See `../vex_inc/10_PROJECT_VANGUARD.md` (on-page update): blind appraisal, pricing ladder, 200-set reproduction run and Valhal field trial.
+See `../../vex_inc/10_PROJECT_VANGUARD.md` (on-page update): blind appraisal, pricing ladder, 200-set reproduction run and Valhal field trial.
 
 ## Part 8 — Books and manuscripts
 

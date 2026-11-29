@@ -2,7 +2,7 @@
 
 **BRANCH GUARD:** ASCENDANT persistent canon only.
 
-**Authority:** fast-reference mirror only. `reference/Court_of_Shadows_Training_Academy.md` §4 controls his role (Master of Observation & Counterintelligence). Owner correction 29 Oct (ALT-SYNC-20261029-057): the instructor who ran Reasoning Under Uncertainty in `TX-ASC-20261029-002`–`-004` is **Keth Varun**; the name "Professor Aldren Vale" used in the raw play was an assistant error and is void.
+**Authority:** fast-reference mirror only. `reference/academy/Court_of_Shadows_Training_Academy.md` §4 controls his role (Master of Observation & Counterintelligence). Owner correction 29 Oct (ALT-SYNC-20261029-057): the instructor who ran Reasoning Under Uncertainty in `TX-ASC-20261029-002`–`-004` is **Keth Varun**; the name "Professor Aldren Vale" used in the raw play was an assistant error and is void.
 
 ## Who he is
 - Master of Observation & Counterintelligence; Observation Galleries (Gallery 3) and the Counterintelligence Suite. Planned timetable: Reasoning Under Uncertainty on Thursday of intake week, 08:30-12:00 (Counterintelligence Suite).

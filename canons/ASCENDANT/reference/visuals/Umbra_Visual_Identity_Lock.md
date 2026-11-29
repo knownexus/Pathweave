@@ -3,10 +3,10 @@
 **Project / canon:** Pathweave · ASCENDANT  
 **Reference status:** Updated by Phill's three new images of Umbra on **2026-11-28**; the **2026-11-07** seven-view image remains an earlier identity anchor.  
 **File status:** Standalone ASCENDANT visual-reference lock, integrated with the visual-identity index.  
-**Repository path:** `canons/ASCENDANT/reference/Umbra_Visual_Identity_Lock.md`  
+**Repository path:** `canons/ASCENDANT/reference/visuals/Umbra_Visual_Identity_Lock.md`  
 **Companion reference image:** `Umbra_Reference_2026-11-07.jpg` (byte-identical to the supplied montage; the original upload was named `.png` but its actual encoding is JPEG).  
 **Companion reference archive:** `Umbra_Visual_Identity_Pack.zip` (this lock and the reference image).  
-**Related existing reference:** `canons/ASCENDANT/reference/Umbra_Novi_Visual_Identity_and_Comparison.md` (approved Umbra visual refresh dated 2026-10-31); `Character_Visual_Identity_Bible.md`.  
+**Related existing reference:** `canons/ASCENDANT/reference/visuals/Umbra_Novi_Visual_Identity_and_Comparison.md` (approved Umbra visual refresh dated 2026-10-31); `Character_Visual_Identity_Bible.md`.  
 **Authority:** Visual-reference layer. Never overrides character/stat canon, explicit retcons, or newer PENDING live-ledger facts. The 2026-11-07 supplied image is a newer user-designated facial reference; where its visible detail refines older visual prose, prefer this image while preserving explicit nonvisual canon.
 
 ## 2026-11-28 — Latest owner-supplied visual references (three images)
@@ -31,11 +31,11 @@
 
 The following image files are verified in `reference/visual_assets/`. The daylight reference was converted from the owner-supplied PNG to a smaller WebP at the same resolution; its appearance and reference role are unchanged:
 
-![Umbra — daylight five-view turnaround and expression sheet](visual_assets/Umbra_Daylight_Turnaround_Expressions_q80.webp)
+![Umbra — daylight five-view turnaround and expression sheet](../visual_assets/Umbra_Daylight_Turnaround_Expressions_q80.webp)
 
-![Umbra — moonlit standing full-body portrait](visual_assets/Umbra_Moonlit_Standing.webp)
+![Umbra — moonlit standing full-body portrait](../visual_assets/Umbra_Moonlit_Standing.webp)
 
-![Umbra — moonlit multipose reference sheet](visual_assets/Umbra_Moonlit_Pose_Sheet.webp)
+![Umbra — moonlit multipose reference sheet](../visual_assets/Umbra_Moonlit_Pose_Sheet.webp)
 
 
 

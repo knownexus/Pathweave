@@ -44,7 +44,7 @@ Use exact evidence for quotes, consent/boundaries, private knowledge, promises, 
 | Aeon causality/time experiments / resisted precognition | stat/mechanics; Character Bible | [004]–[008] | `TX-ASC-20261010-001` smallest shard | Mechanics sensitive; current stat sheet wins. |
 | Jake mental-hug / best-friend callbacks | Character Bible; Relationship Map | [000i] | `TX-ROOT-20260927-001` local messages | Common-ancestry history; current relationship authority wins. |
 | Blue independence / old Artemis externalization | Character Bible; Relationship Map | [000g] and chapter evidence | `TX-ROOT-20261010-001` local messages plus higher-authority canon | Identity/knowledge sensitive; do not conflate Blue, Mira, Art, Artemis. |
-| Mira baking disaster / ghost in flour / unreasonable eggs / kitchen bomb metaphor; lava cake; cake mix sink; sourdough GOO 3 | `01_Character_Bible.md` (domestic history); newer PENDING ledger if applicable | [033](transcript_callback_index/033_ASCENDANT_Sealed_Live_Spools_Parts7_to8.md); [`REF-ASC-MIRA-BAKING-001`](Mira_Baking_Incidents_and_Domestic_Kitchen_Callbacks.md) | `TX-ASC-20261018-004` shard 001 msgs **0016–0019** (flour), **0020–0039** (related stories) | Retold at the Nevermore family gathering; Phill witnessed the flour aftermath, not the actual baking. No proven explosion or sentient ingredients; no global character knowledge. |
+| Mira baking disaster / ghost in flour / unreasonable eggs / kitchen bomb metaphor; lava cake; cake mix sink; sourdough GOO 3 | `01_Character_Bible.md` (domestic history); newer PENDING ledger if applicable | [033](transcript_callback_index/033_ASCENDANT_Sealed_Live_Spools_Parts7_to8.md); [`REF-ASC-MIRA-BAKING-001`](continuity/Mira_Baking_Incidents_and_Domestic_Kitchen_Callbacks.md) | `TX-ASC-20261018-004` shard 001 msgs **0016–0019** (flour), **0020–0039** (related stories) | Retold at the Nevermore family gathering; Phill witnessed the flour aftermath, not the actual baking. No proven explosion or sentient ingredients; no global character knowledge. |
 
 ## Maintenance rule
 
@@ -64,7 +64,7 @@ Chunk references are `<number> <date>` (see the note in `00_CALLBACK_KNOWLEDGE_B
 | Tessa pool night / Block Four / Owlbra dinners | `character_sheets/current/Tessa_Character_Sheet.md` | `068`–`075 20261024` | `TX-ASC-20261024-001`–`-005` | Cover-scoped; Tessa's feelings private. |
 | Recruit role-play / authority lesson / Umbra's pride | `03_Relationship_Map.md`; Character Bible | `084`, `085 20261025` | `TX-ASC-20261025-004`, `-005` | Role-play framing; Umbra now knows his personal authority. |
 | Court interview / Operational Review Associate / senior meetings | `03_Relationship_Map.md`; `05_Open_Threads_and_Unfinished_Business.md` | `086`–`088 20261025`, `092`, `095 20261027` | `TX-ASC-20261025-007`, `-008`; `TX-ASC-20261027-002`, `-005` | Simulations are exercises; trial not signed. |
-| Kitchen breakfast / self-defence class / tournament notice | `reference/Court_of_Shadows_Training_Academy.md` §23 | `089`–`091` | `TX-ASC-20261025-009`, `-010`, `-011`; `TX-ASC-20261027-001` | Cover-scoped Academy facts. |
+| Kitchen breakfast / self-defence class / tournament notice | `reference/academy/Court_of_Shadows_Training_Academy.md` §23 | `089`–`091` | `TX-ASC-20261025-009`, `-010`, `-011`; `TX-ASC-20261027-001` | Cover-scoped Academy facts. |
 | Memory-seal release / dance demo | `02_Phill_Stat_Sheet.md`; `07b_Mechanics_Reference.md` | `092 20261027` | `TX-ASC-20261027-002` | Phill unsealed; others sealed. |
 | Arbiter proposal / Realm passage / thread relay / Blue | `03_Relationship_Map.md`; `07b_Mechanics_Reference.md` | `093`–`095 20261027` | `TX-ASC-20261027-003`–`-005` | Proposal and demonstrated behaviour only. |
 
@@ -90,10 +90,10 @@ Chunk references are `<number> <date>` (see the note in `00_CALLBACK_KNOWLEDGE_B
 | Dedicated Court of Shadows folder (Court, Academy, classes, officials, Phill's role, Arbiter, aware shadows, operations) | `court_of_shadows/` (index `00_COURT_OF_SHADOWS_INDEX.md`) | `084`–`101` (25–27 Oct) and the 20–24 Oct school chunks | `TX-ASC-20261020-009` … `TX-ASC-20261027-011` | Consolidation of existing canon plus owner-requested **provisional names** (not from transcripts). |
 
 ## Addition — ALT-SYNC-20261027-051
-| Umbra's completed "Yes · No · Maybe" form | `reference/Umbra_Yes_No_Maybe_Private_Preferences.md`; `character_sheets/current/Umbra_Character_Sheet.md` | `076 20261024`, `078 20261025` | owner-supplied file `Umbra_YesNoMaybe.odt` (27 Oct); scene `TX-ASC-20261024-005` shard-002 msgs 0101–0199 | Restricted private reference; owner-authored in Umbra's voice. |
+| Umbra's completed "Yes · No · Maybe" form | `reference/visuals/Umbra_Yes_No_Maybe_Private_Preferences.md`; `character_sheets/current/Umbra_Character_Sheet.md` | `076 20261024`, `078 20261025` | owner-supplied file `Umbra_YesNoMaybe.odt` (27 Oct); scene `TX-ASC-20261024-005` shard-002 msgs 0101–0199 | Restricted private reference; owner-authored in Umbra's voice. |
 
 ## Addition — ALT-SYNC-20261027-052
-| Phill's completed "Yes · No · Maybe" form | `reference/Phill_Yes_No_Maybe_Private_Preferences.md`; `character_sheets/current/Phill_Character_Sheet.md` | `076 20261024` | owner-supplied `Phill_YesNoMaybe.odt`; scene `TX-ASC-20261024-005` shard-002 msgs 0101–0199 | Restricted private reference; owner-authored. |
+| Phill's completed "Yes · No · Maybe" form | `reference/phill/Phill_Yes_No_Maybe_Private_Preferences.md`; `character_sheets/current/Phill_Character_Sheet.md` | `076 20261024` | owner-supplied `Phill_YesNoMaybe.odt`; scene `TX-ASC-20261024-005` shard-002 msgs 0101–0199 | Restricted private reference; owner-authored. |
 
 ## Addition — ALT-SYNC-20261029-056
 | Crescent mark / Sable / Umbra's three things / Phillip Andrew / role-play | `01_Character_Bible.md`; `03_Relationship_Map.md`; `character_sheets/current/Sable_Character_Sheet.md` | `102 20261029` | `TX-ASC-20261029-001` | Phill/Umbra only for the private scene. |
@@ -116,7 +116,7 @@ Chunk references are `<number> <date>` (see the note in `00_CALLBACK_KNOWLEDGE_B
 
 | Dare game rules; nicknames; Kobayashi Maru assessment; biscuit fortress | `00_CURRENT_STATE.md`; `03_Relationship_Map.md`; `court_of_shadows/03_`; character mirrors | `121`-`131` | `TX-ASC-20261031-002`–`-010`, `TX-ASC-20261101-001`/`-002` | The four. |
 
-| Aegis of the Unseen Horizon; Interface Without Assimilation; Profession evolution options | `02_Phill_Stat_Sheet.md`; `reference/Phill_Crafting_Projects.md`; `07b_Mechanics_Reference.md` | `132`, `133 20261101` | `TX-ASC-20261101-003`/`-004` | Phill, Umbra, Jake Thayne, Caleb, Eve, Artemis, Mira, Art. |
+| Aegis of the Unseen Horizon; Interface Without Assimilation; Profession evolution options | `02_Phill_Stat_Sheet.md`; `reference/phill/Phill_Crafting_Projects.md`; `07b_Mechanics_Reference.md` | `132`, `133 20261101` | `TX-ASC-20261101-003`/`-004` | Phill, Umbra, Jake Thayne, Caleb, Eve, Artemis, Mira, Art. |
 
 | Soul-space dare game: tiny-Phill spoon dare; rotating obstacle course; training cube; Phill's garden and the joint poison garden; network-synchronisation AI room | `00_CURRENT_STATE.md`; `03_Relationship_Map.md`; `04_Timeline.md`; `05_Open_Threads_and_Unfinished_Business.md`; `08_Retcons_and_Corrections.md`; `10_World_Glossary.md`; character mirrors | `135`–`137 20261102` | `TX-ASC-20261102-006`–`-008` (supersede `TX-ASC-20261102-002`–`-005` for retrieval) | Phill, Umbra, Jake Thayne, Caleb, Mira, Art, Artemis, Eve. |
 
@@ -126,7 +126,7 @@ Chunk references are `<number> <date>` (see the note in `00_CALLBACK_KNOWLEDGE_B
 
 | Poker tally; Sable introduced to the four newcomers; Caleb's lawsuit | `00_CURRENT_STATE.md`; `03_Relationship_Map.md`; `character_sheets/current/Sable_Character_Sheet.md` | `143 20261102` | `TX-ASC-20261102-029` | All eight. |
 
-| Excessive proposal; ring corridor; causal dinner; telling Eve; library night; Pancrete; Specimen 001; thousand-year tests; beep cubes; antidote; hydroponics lab | `00_CURRENT_STATE.md`; `01`; `03`; `04`; `05`; `09`; `10_World_Glossary.md`; mirrors; `reference/Phill_Private_Library_and_Research_Facility.md`; `reference/Phill_Crafting_Projects.md` | `182`–`186 20261110` | `TX-ASC-20261110-001`–`-005` | Mira's living room: Phill, Umbra, Mira. Nevermore and the library: Phill, Eve. The Order: Phill, Villy, Viridia, Jake; Eve by Vex and later present. |
+| Excessive proposal; ring corridor; causal dinner; telling Eve; library night; Pancrete; Specimen 001; thousand-year tests; beep cubes; antidote; hydroponics lab | `00_CURRENT_STATE.md`; `01`; `03`; `04`; `05`; `09`; `10_World_Glossary.md`; mirrors; `reference/phill/Phill_Private_Library_and_Research_Facility.md`; `reference/phill/Phill_Crafting_Projects.md` | `182`–`186 20261110` | `TX-ASC-20261110-001`–`-005` | Mira's living room: Phill, Umbra, Mira. Nevermore and the library: Phill, Eve. The Order: Phill, Villy, Viridia, Jake; Eve by Vex and later present. |
 
 | Filo and the Asphodel shown to Villy, Viridia and Eve; first competition entry | `00`; `01`; `04`; `05`; `09`; facility record; Villy and Eve sheets; repaired: `03`, `10`, Phill and Jake sheets, crafting record | `187 20261110` | `TX-ASC-20261110-006` | Phill, Villy, Viridia, Jake, Eve. |
 | Lotus; engagement told to Villy; duck; intruder test; library; Legacies; simulations; Transcendence costs; Abyss test; Villy's request | `00`; `01`; `02`; `03`; `04`; `05`; `06`; `07b`; `08`; `09`; `10`; mirrors; facility and crafting records | `188`–`190 20261110` | `TX-ASC-20261110-007`–`-011` | Phill, Villy, Viridia, Jake, Eve; the audit and the request are Phill and Villy alone in the dome. |

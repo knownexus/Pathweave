@@ -16,7 +16,7 @@
 - **Height:** 190 cm.
 - **Eyes:** yellow-orange with narrow vertical slit pupils.
 - **Facial hair:** clean-shaven by default.
-- Approved normal-human visual lock: `../../reference/Jake_Thayne_Visual_Identity_Lock.md`.
+- Approved normal-human visual lock: `../../reference/visuals/Jake_Thayne_Visual_Identity_Lock.md`.
 - Core appearance from Phill's approved 2026-10-18 reference: lean, highly athletic hunter build; light/fair-to-warm complexion; medium-short thick tousled dark-brown hair; longish angular-to-oval face with defined cheekbones and jaw; heavy/dark expressive brows; alert, skeptical, focused baseline presence.
 - Jake should read as an elite, instinctive hunter rather than a bulky warrior or comic-relief caricature.
 - **Wardrobe is not identity-locked.** The approved charcoal/dark-brown leather hunter outfit is one representative combat look only; clothing and armour remain scene-dependent.

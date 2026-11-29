@@ -2,7 +2,7 @@
 
 # Classes and Lecturers
 
-Full syllabus text (blocks, course codes, assessments, facilities) stays in `../reference/Court_of_Shadows_Training_Academy.md`. This file is the quick roster and a log of **classes actually attended in play**.
+Full syllabus text (blocks, course codes, assessments, facilities) stays in `../reference/academy/Court_of_Shadows_Training_Academy.md`. This file is the quick roster and a log of **classes actually attended in play**.
 
 ## Academy leadership (`ESTABLISHED`)
 

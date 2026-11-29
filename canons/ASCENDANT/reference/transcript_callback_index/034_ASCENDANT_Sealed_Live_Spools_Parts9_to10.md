@@ -40,7 +40,7 @@ High-value exact retained material:
 - **msgs 0025–0026** — “I like cuddles! Restricted me won't forget that.” Umbra: “I don't think that is combat experience.” Novi: “Dad must retain cuddle proficiency.” Umbra: “He is proficient.” Umbra lists what restricted Phill can forget (advanced combat, shadow manipulation, tactical instincts, assassination experience) but says “he is still allowed to know that he likes being held by his girlfriends.”
 - **msgs 0027–0029** — maintenance only: `/transcript` and two capture-progress messages. The second announces that the compacted span will be preserved as an explicit GAP, the receipt above.
 
-**Canon-delta assessment:** the plan itself is already promoted in `reference/Court_of_Shadows_Undercover_Recruit_Exercise.md` via CP023/sync021. Small exact-source details not visibly carried there:
+**Canon-delta assessment:** the plan itself is already promoted in `reference/academy/Court_of_Shadows_Undercover_Recruit_Exercise.md` via CP023/sync021. Small exact-source details not visibly carried there:
 
 - Caleb's security-abort condition and his right to object.
 - Umbra's shadow-manipulation teaching stance: finish the beginner exercise first, document the first success, and have the instructor answer Phill's "why" questions.

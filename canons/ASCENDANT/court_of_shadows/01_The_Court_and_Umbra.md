@@ -6,7 +6,7 @@
 
 - The Court of Shadows is Umbra's organisation: a Court of assassins, operatives and security experts, with a principal headquarters to which the flagship training Academy is attached. Umbra is its founder and head — "Mistress of Shadows" — and a god-queen and elite assassin. Phill told her she should be proud of it ("a place for assassins, operatives and security experts to learn and be safe"); she is proud, rarely says so, and said hearing it from a recruit mattered. (`TX-ASC-20261025-005` msgs 0033–0036)
 - Umbra described it as having pressures she is ambivalent about, and wishes for candid disagreement and freely chosen personal interests. (`TX-ASC-20261023-001`)
-- **Judges of the Court** exist as a rank: Caleb Thayne is one. No grade or hidden power set is inferred for him. (`reference/Court_of_Shadows_Training_Academy.md`)
+- **Judges of the Court** exist as a rank: Caleb Thayne is one. No grade or hidden power set is inferred for him. (`reference/academy/Court_of_Shadows_Training_Academy.md`)
 - **Recruitment** is normally handled by trusted staff, not by Umbra personally (her words in the interview). (`TX-ASC-20261025-007`)
 - Operatives are not "interchangeable resources": welfare is not an expense to minimise, but not every risk can be removed (Umbra, second senior meeting). (`TX-ASC-20261027-006`)
 

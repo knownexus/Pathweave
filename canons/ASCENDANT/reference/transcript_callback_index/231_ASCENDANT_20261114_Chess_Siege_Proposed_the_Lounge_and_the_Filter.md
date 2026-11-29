@@ -1,6 +1,6 @@
 # Callback 231 — The chess siege proposed; the lounge; the violence filter; the filtered spar
 
-**Source:** `TX-ASC-20261114-013` 0011–0016 (export 0256–0261), `-014` (0262–0279), `-015` (0280–0301), `-016` 0001–0002 (0302–0303). `FIGHT-ASC-0213`; `EXP-ASC-0185`, `0195`. Full analysis: `reference/Chess_Siege_Continuity_Report.md`.
+**Source:** `TX-ASC-20261114-013` 0011–0016 (export 0256–0261), `-014` (0262–0279), `-015` (0280–0301), `-016` 0001–0002 (0302–0303). `FIGHT-ASC-0213`; `EXP-ASC-0185`, `0195`. Full analysis: `reference/continuity/Chess_Siege_Continuity_Report.md`.
 
 - **`-013` 0011–0016 — the scenario.** Phill and Umbra play chess. Attackers win if they stop play for longer than a reasonable turn length, make either player stand, break their focus, or knock over the board. Valdemar first offers ten warriors and Runa ten specialists. Phill: with his Transcendences, **as many as they can convince, with respawns**.
 - **`-014` 0001–0005 — what was agreed in the attackers' presence.** No Truesoul-damaging attacks. Phill won't make them "impossible to interact with". The defence squad may do what it likes, and someone may sit in as last line. Valdemar joins the attackers. Caleb coordinates; Jake handles recon and interception; Artemis is independent; Mira stays near the room. Respawns keep memories and equipment, at designated external locations, with a fixed delay, never inside the room. There is an emergency stop independent of the players. Phill takes white and will kill anyone who gets in.

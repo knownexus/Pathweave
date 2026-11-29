@@ -208,4 +208,4 @@ Some story equipment has its own Mana battery instead of drawing on the wearer.
 | Aegis of the Unseen Horizon (Jake) | 1,000,000 | 185.2 a second | 2 h / 2 h | `Jake_Thayne_System_Profile.md` |
 | Odyssey Suit (Phill) | 1,000,000 | 56.3 a second fully phased, 10 of it from Phill | indefinite while Phill supplies 10 a second | `02_Phill_Stat_Sheet.md` §1.2 |
 
-Full tables: `../../reference/Phill_Crafting_Projects.md` → "Aegis and Odyssey Suit — power and battery".
+Full tables: `../../reference/phill/Phill_Crafting_Projects.md` → "Aegis and Odyssey Suit — power and battery".

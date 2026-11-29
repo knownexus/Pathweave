@@ -1,6 +1,6 @@
 # Callback 213 — Mira meets Saelira and Aven; the support group; the baking compilation
 
-**Source:** `TX-ASC-20261112-025` 0011–0026 and `-026` 0001–0008 (`canons/ASCENDANT/transcripts/sessions/2026-11-12/…`). No fight. Baking material: see `reference/Mira_Baking_Incidents_and_Domestic_Kitchen_Callbacks.md`.
+**Source:** `TX-ASC-20261112-025` 0011–0026 and `-026` 0001–0008 (`canons/ASCENDANT/transcripts/sessions/2026-11-12/…`). No fight. Baking material: see `reference/continuity/Mira_Baking_Incidents_and_Domestic_Kitchen_Callbacks.md`.
 
 - **`-025` 0011–0016 — the introduction.** Phill calls Mira over. **Villy introduces "Saelira. My wife" and "our daughter, Aven".** Mira: "Your... wife? And your daughter?" Villy: "Yeah." **She doesn't press for an explanation in front of the family.** Aven: "You fought Caleb! He knocked you over!"
   - Phill: Villy and he were "bonding over our mutual past mistakes, which our loving partners somehow didn't murder us for". Mira: "In our defence… three words that have never preceded anything reassuring."

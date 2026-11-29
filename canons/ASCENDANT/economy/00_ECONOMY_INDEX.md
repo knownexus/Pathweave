@@ -28,4 +28,4 @@ Choose transaction market, time, grade and *specified denomination*. Compare [re
 
 Aim for **under 10 KiB per file**, always **under 15 KiB**. Split sections and update this index before large additions. Maintenance writes use one verified commit.
 
-Related: [Vex Inc corporate dossier](../vex_inc/00_VEX_INC_INDEX.md) · [Compensation](../vex_inc/04_COMPENSATION_AND_OWNERSHIP.md) · [Crafting projects](../reference/Phill_Crafting_Projects.md)
+Related: [Vex Inc corporate dossier](../vex_inc/00_VEX_INC_INDEX.md) · [Compensation](../vex_inc/04_COMPENSATION_AND_OWNERSHIP.md) · [Crafting projects](../reference/phill/Phill_Crafting_Projects.md)

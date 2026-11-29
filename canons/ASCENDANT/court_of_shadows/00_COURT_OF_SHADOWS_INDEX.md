@@ -30,7 +30,7 @@
 
 ## Where the underlying records live
 
-- Existing deep references (still authoritative for curriculum detail): `../reference/Court_of_Shadows_Training_Academy.md`, `…_Calendar_and_Timetables.md`, `…_Family_Intake_Timetables.md`, `../reference/Court_of_Shadows_Undercover_Recruit_Exercise.md`.
+- Existing deep references (still authoritative for curriculum detail): `../reference/academy/Court_of_Shadows_Training_Academy.md`, `…_Calendar_and_Timetables.md`, `…_Family_Intake_Timetables.md`, `../reference/academy/Court_of_Shadows_Undercover_Recruit_Exercise.md`.
 - Story record: `../03_Relationship_Map.md`, `../04_Timeline.md`, `../05_Open_Threads_and_Unfinished_Business.md`, `../01_Character_Bible.md`, `../10_World_Glossary.md`.
 - Callback chunks (what was actually said): `../reference/transcript_callback_index/` chunks `084`–`101` cover the interview, meetings, Arbiter, courtyard, medical wing; the chunks dated `20261020`–`20261025` (filenames carry the date) cover school life.
 - Knowledge guards: `../reference/00_CALLBACK_KNOWLEDGE_BOUNDARIES.md`.

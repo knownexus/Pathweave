@@ -121,7 +121,7 @@
       ],
       "kind": "building",
       "status": "established",
-      "source": "reference/Phill_Private_Library_and_Research_Facility.md",
+      "source": "reference/phill/Phill_Private_Library_and_Research_Facility.md",
       "path": "Phill's private facility"
     },
     {
@@ -156,7 +156,7 @@
       "parent": "LOC-phill-facility",
       "kind": "area",
       "status": "established",
-      "source": "reference/Phill_Private_Library_and_Research_Facility.md",
+      "source": "reference/phill/Phill_Private_Library_and_Research_Facility.md",
       "path": "Phill's private facility > the research corridor"
     },
     {
@@ -170,7 +170,7 @@
       "parent": "LOC-phill-facility",
       "kind": "room",
       "status": "established",
-      "source": "reference/Phill_Private_Library_and_Research_Facility.md",
+      "source": "reference/phill/Phill_Private_Library_and_Research_Facility.md",
       "path": "Phill's private facility > Phill's alchemy lab"
     },
     {
@@ -182,7 +182,7 @@
       "parent": "LOC-phill-facility",
       "kind": "room",
       "status": "established",
-      "source": "reference/Phill_Private_Library_and_Research_Facility.md",
+      "source": "reference/phill/Phill_Private_Library_and_Research_Facility.md",
       "path": "Phill's private facility > the botanical garden"
     },
     {
@@ -194,7 +194,7 @@
       "parent": "LOC-phill-facility",
       "kind": "area",
       "status": "established",
-      "source": "reference/Phill_Private_Library_and_Research_Facility.md",
+      "source": "reference/phill/Phill_Private_Library_and_Research_Facility.md",
       "path": "Phill's private facility > the visitors wing"
     },
     {
@@ -271,7 +271,7 @@
       "parent": "LOC-villys-divine-realm",
       "kind": "building",
       "status": "established",
-      "source": "reference/Divine_Realm_Homes.md",
+      "source": "reference/world/Divine_Realm_Homes.md",
       "path": "Villy's Divine Realm > Artemis and Phill's Divine-Realm home"
     },
     {
@@ -298,7 +298,7 @@
       "parent": "LOC-phill-facility",
       "kind": "room",
       "status": "established",
-      "source": "reference/Phill_Private_Library_and_Research_Facility.md; TX-ASC-20261125-039..040",
+      "source": "reference/phill/Phill_Private_Library_and_Research_Facility.md; TX-ASC-20261125-039..040",
       "note": "Owner correction 25 Nov: Phill and Aeon are in Phill's study, not Aeon's. Circular study with writing desks; Phill's Desolation dome can hold 300:1 inside it.",
       "path": "Phill's private facility > Phill's study"
     },
@@ -761,7 +761,7 @@
       "parent": "LOC-court-of-shadows",
       "kind": "building",
       "status": "established",
-      "source": "reference/Court_of_Shadows_Training_Academy.md",
+      "source": "reference/academy/Court_of_Shadows_Training_Academy.md",
       "path": "the Court of Shadows > the Court of Shadows Training Academy"
     },
     {

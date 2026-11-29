@@ -76,10 +76,10 @@ Chunk references are `<number> <date>`: callback files `057`–`061` exist for b
 | Thread speed doubling and the causal techniques — `099`–`101 20261027` | The speed (every thread) and the capacity survive the memory re-block; the knowledge of **how and why** the speed increased is suppressed (owner ruling): Jake does not know. Per Umbra's re-block plan, knowledge of the techniques also stays suppressed. |
 
 ## Addition — ALT-SYNC-20261027-051
-| Umbra's "Yes · No · Maybe" form — `076 20261024`, `078 20261025`; file `reference/Umbra_Yes_No_Maybe_Private_Preferences.md` | **Phill and Umbra only.** Jake (Charlie), Caleb (Eli), Tessa, Court officials, operatives and all Academy personas do not know it. Consent is contextual; no blanket or permanent consent. |
+| Umbra's "Yes · No · Maybe" form — `076 20261024`, `078 20261025`; file `reference/visuals/Umbra_Yes_No_Maybe_Private_Preferences.md` | **Phill and Umbra only.** Jake (Charlie), Caleb (Eli), Tessa, Court officials, operatives and all Academy personas do not know it. Consent is contextual; no blanket or permanent consent. |
 
 ## Addition — ALT-SYNC-20261027-052
-| Phill's "Yes · No · Maybe" form — `076 20261024`; file `reference/Phill_Yes_No_Maybe_Private_Preferences.md` | **Phill and Umbra only** (other partners know only what they were told). Not known to Jake (Charlie), Caleb (Eli), Tessa, officials, operatives or Academy personas. |
+| Phill's "Yes · No · Maybe" form — `076 20261024`; file `reference/phill/Phill_Yes_No_Maybe_Private_Preferences.md` | **Phill and Umbra only** (other partners know only what they were told). Not known to Jake (Charlie), Caleb (Eli), Tessa, officials, operatives or Academy personas. |
 
 ## Addition — ALT-SYNC-20261029-056
 | Last night: crescent mark, the role-play, Umbra's three things, "Phillip Andrew", the marriage thought — `102 20261029` | **Phill and Umbra only.** The middle name is known to Umbra alone. The marriage thought is Phill's alone. |
@@ -197,7 +197,7 @@ Chunk references are `<number> <date>`: callback files `057`–`061` exist for b
 | [The Thousandfold Soul] and the revised [The Forged Origin] price | Owner-approved mechanics; who witnessed the forging in the Wyrmgod spar is **not yet recorded** (no transcript). Treat as Phill and the Wyrmgod only until the export arrives. |
 
 ## Addition — 23 Nov 2026
-| The Convergence Aspect (`reference/Phill_Convergence_Aspect.md`) | An owner-approved design; **not yet shown on page**, so no character has seen it. |
+| The Convergence Aspect (`reference/phill/Phill_Convergence_Aspect.md`) | An owner-approved design; **not yet shown on page**, so no character has seen it. |
 
 ## Addition — ALT-SYNC-20261123-157
 | Phill's Eidolon race and the Bloodline name — `304` | Now also **Minaga**. Still not Caleb; not public. |

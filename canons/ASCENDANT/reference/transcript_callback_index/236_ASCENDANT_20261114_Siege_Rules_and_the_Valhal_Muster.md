@@ -1,6 +1,6 @@
 # Callback 236 — Siege rules of engagement; Valhal musters (endpoint)
 
-**Source:** `TX-ASC-20261114-025` 0005–0014 (export 0513–0522). `EXP-ASC-0194`. Analysis: `reference/Chess_Siege_Continuity_Report.md`.
+**Source:** `TX-ASC-20261114-025` 0005–0014 (export 0513–0522). `EXP-ASC-0194`. Analysis: `reference/continuity/Chess_Siege_Continuity_Report.md`.
 
 - **0005–0006.** "As long as we want until we're married, my love. Because then I'm cuddling my wife."
 - **0007 — proposal and owner ruling.** If all the defenders fall, the causal restrictions drop and the ordinary wards remain. **Owner: "they don't know anything we discussed in here, or the layout of the fortifications."**

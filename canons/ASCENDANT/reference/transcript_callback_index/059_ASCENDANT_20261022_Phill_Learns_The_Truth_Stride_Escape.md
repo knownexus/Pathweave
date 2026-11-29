@@ -47,6 +47,6 @@
 - Umbra's "nine Transcendences" and "restricted Transcendence", and Mira's "B-grade"/"C-grade" grades, are character statements. Check them against `07b_Mechanics_Reference.md` and the character bible before promoting them.
 - The ring's other contents, the journal's full mechanics and the "safety notes" beyond note 12 are not enumerated. "Conjured" platters (msg 0561) are presumably from storage; the mechanism is not stated.
 - Academy-side consequences are open. These include his missed class (msg 0411), leaving the grounds, and the secured-room breach; Umbra jokes about telling security. No instructor reaction is shown.
-- The knowledge guard in `reference/Court_of_Shadows_Undercover_Recruit_Exercise.md` §1/§3 is **superseded in fact** by this span: Phill now knows the exercise and all real identities, though his memories remain sealed. Caleb's suggestion to revisit boundaries is unresolved.
+- The knowledge guard in `reference/academy/Court_of_Shadows_Undercover_Recruit_Exercise.md` §1/§3 is **superseded in fact** by this span: Phill now knows the exercise and all real identities, though his memories remain sealed. Caleb's suggestion to revisit boundaries is unresolved.
 
 **BRANCH GUARD: ASCENDANT persistent canon only. Never use this file to update ROOT.**

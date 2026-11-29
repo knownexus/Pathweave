@@ -7,10 +7,10 @@
 ## Exact evidence
 
 - **Stable transcript package:** `TX-ASC-20261018-004`.
-- **Immutable evidence:** [shard-001_messages-0001-0041.md](../transcripts/sessions/2026-10-18/TX-ASC-20261018-004/shard-001_messages-0001-0041.md) ([manifest](../transcripts/sessions/2026-10-18/TX-ASC-20261018-004/manifest.yaml)).
+- **Immutable evidence:** [shard-001_messages-0001-0041.md](../../transcripts/sessions/2026-10-18/TX-ASC-20261018-004/shard-001_messages-0001-0041.md) ([manifest](../../transcripts/sessions/2026-10-18/TX-ASC-20261018-004/manifest.yaml)).
 - **Primary flour-and-eggs incident:** **messages 0016–0019**, including Phill's eyewitness description of the *aftermath* and Mira's account of the baking itself.
 - **Broader domestic callback run:** messages **0008–0039**, with each subincident scoped below. These are retained-visible-message ordinals from the package manifest, not dates or chapter numbers.
-- Existing broader transcript index: [chunk 033](transcript_callback_index/033_ASCENDANT_Sealed_Live_Spools_Parts7_to8.md). Current character facts remain governed by `01_Character_Bible.md` and any newer PENDING ledger changes.
+- Existing broader transcript index: [chunk 033](../transcript_callback_index/033_ASCENDANT_Sealed_Live_Spools_Parts7_to8.md). Current character facts remain governed by `01_Character_Bible.md` and any newer PENDING ledger changes.
 
 ## The flour-and-eggs kitchen disaster — msgs 0016–0019
 

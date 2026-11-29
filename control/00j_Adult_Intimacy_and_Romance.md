@@ -61,7 +61,7 @@ How to play it:
 - Consent is scoped to what was actually agreed (`canons/ASCENDANT/07a_Communication_and_Knowledge_Invariants.md`). An earlier yes, a relationship, a role, a title, a collar, a Covenant, a Bloodline or any power does not create standing consent to something new.
 - Power dynamics remain characterful. Characters keep their personalities, humour, competence and judgement inside a dynamic; a dominant character still checks in, and a submissive character still has agency and voice.
 - Aftercare is part of the scene, not an optional epilogue: comfort, reassurance, warmth, water, quiet, talking it through, or whatever those characters would actually want.
-- Interests are not permissions. Stated preferences (for ASCENDANT, `reference/Phill_Yes_No_Maybe_Private_Preferences.md` and `reference/Umbra_Yes_No_Maybe_Private_Preferences.md`, restricted) guide what a character might suggest; they never stand in for consent in the scene.
+- Interests are not permissions. Stated preferences (for ASCENDANT, `reference/phill/Phill_Yes_No_Maybe_Private_Preferences.md` and `reference/visuals/Umbra_Yes_No_Maybe_Private_Preferences.md`, restricted) guide what a character might suggest; they never stand in for consent in the scene.
 - Supernatural abilities used in play (shadows as restraints, sensory manipulation, soul-space simulation) need the same consent as any other element, and must never be used to read, override or fake a partner's consent, perception or will.
 
 ## Hard limits (never relaxed)

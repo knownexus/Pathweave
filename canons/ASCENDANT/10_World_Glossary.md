@@ -18,7 +18,7 @@
 
 **Minaga clone:** Genuinely real being with an individual Truesoul/Records and shared collective mind; not a normal god avatar. Morenaga is independently severed from the collective. Art is independent of Artemis; Eve's localized avatar is Nevermore herself.
 
-Source/portrayal rules: reference/Primal_Hunter_Temporal_Scale_and_Divine_Manifestations.md.
+Source/portrayal rules: reference/world/Primal_Hunter_Temporal_Scale_and_Divine_Manifestations.md.
 
 ---
 

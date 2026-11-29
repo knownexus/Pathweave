@@ -2,7 +2,7 @@
 
 # The Academy and Student Life
 
-Curriculum, facilities and rules in depth: `../reference/Court_of_Shadows_Training_Academy.md` (and calendar/timetable/family-intake companions). This file is the **story-side** view of the school: what it is like for the four undercover trainees and what has actually been seen.
+Curriculum, facilities and rules in depth: `../reference/academy/Court_of_Shadows_Training_Academy.md` (and calendar/timetable/family-intake companions). This file is the **story-side** view of the school: what it is like for the four undercover trainees and what has actually been seen.
 
 ## What the Academy is (`ESTABLISHED`)
 
@@ -12,7 +12,7 @@ Curriculum, facilities and rules in depth: `../reference/Court_of_Shadows_Traini
 
 ## The undercover exercise in one paragraph (`ESTABLISHED`)
 
-Phill (as **Jake**), Umbra (**Vi**), Jake Thayne (**Charlie**) and Caleb (**Eli**) entered as ordinary recruits under sustained disguises on 20–21 October. Phill's memories and combat ability were restricted and he did not know who he was; the exercise was declared over on 22 October when Charlie and Vi disclosed the truth, after which Phill (knowing his name but with restrictions in place) chose to continue as Jake. Memories were released on 27 October for the Court meetings and are to be re-blocked before he returns to class. Rules and the pre-entry disclosures: `../reference/Court_of_Shadows_Undercover_Recruit_Exercise.md`.
+Phill (as **Jake**), Umbra (**Vi**), Jake Thayne (**Charlie**) and Caleb (**Eli**) entered as ordinary recruits under sustained disguises on 20–21 October. Phill's memories and combat ability were restricted and he did not know who he was; the exercise was declared over on 22 October when Charlie and Vi disclosed the truth, after which Phill (knowing his name but with restrictions in place) chose to continue as Jake. Memories were released on 27 October for the Court meetings and are to be re-blocked before he returns to class. Rules and the pre-entry disclosures: `../reference/academy/Court_of_Shadows_Undercover_Recruit_Exercise.md`.
 
 ## Daily life as observed
 
@@ -37,7 +37,7 @@ Saturday **7 November**, Training Hall. Divisions: Novice (under three months of
 - Jake (Phill), Charlie and Eli are **novices** with sealed skills in class; Vi (Umbra) likewise. Phill's combat memories were sealed in class and are not currently applied while he is in class as Jake.
 - Court affairs (senior meetings, the trial, the Arbiter, aware-shadow groundwork) are **not** known to Charlie (Jake Thayne) or Eli (Caleb) and certainly not to Tessa. See `09_`.
 - Tessa is a trainee friend who likes Jake privately; she accepted that Phill is committed to Vi. She must **not** learn Vi or Owlbra's identity.
-- Family visits: the registrar controls visitor passes; the question was raised and not answered. Family-intake detail: `../reference/Court_of_Shadows_Training_Academy_Family_Intake_Timetables.md`.
+- Family visits: the registrar controls visitor passes; the question was raised and not answered. Family-intake detail: `../reference/academy/Court_of_Shadows_Training_Academy_Family_Intake_Timetables.md`.
 - Owlbra is a social cover (an owl) used at dinner and on occasion; the group will not reveal Umbra as Owlbra.
 
 ## The day after the Court day — ALT-SYNC-20261029-056

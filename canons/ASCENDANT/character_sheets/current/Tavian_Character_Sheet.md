@@ -16,7 +16,7 @@ Competent, technically serious, dryly humorous and teachable. He accepts correct
 - Gerald's **rarity and exact materials remain unestablished**.
 - Years of conditioning make Gerald highly adapted to Tavian; personal replacement cost/utility should not be equated automatically with open-market resale value.
 - Phill's current modeled improvement estimates are approximately **+10% stability, +20% mana efficiency and +15% casting speed**. These estimates mean the existing architecture can be optimized; they do not establish that Gerald is poor equipment.
-- For valuation and comparison, use `../../reference/Adventurer_Equipment_Pricing_Guide.md`, especially §§7, 15–17. Do not apply a ×100 Earth-price conversion.
+- For valuation and comparison, use `../../reference/world/Adventurer_Equipment_Pricing_Guide.md`, especially §§7, 15–17. Do not apply a ×100 Earth-price conversion.
 
 ## Current skill development
 - Favorite original spell: `[Vector Cage]`, multi-vector control inside a bounded region.

@@ -13,7 +13,7 @@
 ## Visual identity
 - **Height:** 190 cm.
 - **Eyes:** deep blue-green.
-- Approved biological visual lock: [Phill visual identity](../../reference/Phill_Visual_Identity_Lock.md), including six owner-uploaded images (28 November 2026). [Consolidated image](../../reference/visual_assets/Phill_Character_Reference.webp); [primary facial study](../../reference/visual_assets/Phill_Facial_Reference.webp). Preferred Elven Manifestation retains pointed ears.
+- Approved biological visual lock: [Phill visual identity](../../reference/phill/Phill_Visual_Identity_Lock.md), including six owner-uploaded images (28 November 2026). [Consolidated image](../../reference/visual_assets/Phill_Character_Reference.webp); [primary facial study](../../reference/visual_assets/Phill_Facial_Reference.webp). Preferred Elven Manifestation retains pointed ears.
 - Core appearance from Phill's approved 2026-10-18 reference: tall lean functional hunter build; fair/light complexion; short tousled light-brown/dark-blond hair; short rough-trimmed light-brown beard and moustache with a slightly warmer ginger-brown cast; moderately long oval-to-angular face, relatively narrow jaw, expressive brows, and a characteristic slightly crooked half-smile.
 - Phill should normally read as capable and comparatively understated relative to his actual power; do not redesign him into a bulky barbarian, square-jawed superhero, ornate paladin or permanently glowing supernatural figure by default.
 - **Wardrobe is not identity-locked.** The approved dark cloth / weathered brown leather hunter outfit is one representative combat look only. Phill owns and uses multiple outfits and equipment sets; clothing must remain scene-dependent.
@@ -85,7 +85,7 @@
 Novi chose adoption and independence and calls Phill Dad and Umbra Mum. Phill's disclosed childhood background includes teacher Mr Jackson, peer teaching with Andrew and Elliot, and two teacher parents. He said neither parent told him “I'm proud of you” or “I love you” before their deaths; do not infer their feelings. Source: File 01 and CP022.
 
 ## Currentization — 22 Oct
-- Fights in his **shadow armour** (a manual shadow skill: spikes, blunt/sharp lashes, threshold durability) over his **phasing armour** (separate equipment; point-of-contact phasing; now **[Odyssey Suit] (Divine, Soulbound)** — see `reference/Phill_Crafting_Projects.md` → Odyssey Suit (owner, 4 Nov)). Details: `07b_Mechanics_Reference.md`. **Combined with his shadow skin (27 Oct):** armour on top of skin, integrated, with a clean resonant voice; or skin under or over his ordinary armour. Shadow strand control and travel experiments with Umbra: `skill_sheets/Phill_and_Umbra_Shadow_Armour_Skin_and_Travel.md`.
+- Fights in his **shadow armour** (a manual shadow skill: spikes, blunt/sharp lashes, threshold durability) over his **phasing armour** (separate equipment; point-of-contact phasing; now **[Odyssey Suit] (Divine, Soulbound)** — see `reference/phill/Phill_Crafting_Projects.md` → Odyssey Suit (owner, 4 Nov)). Details: `07b_Mechanics_Reference.md`. **Combined with his shadow skin (27 Oct):** armour on top of skin, integrated, with a clean resonant voice; or skin under or over his ordinary armour. Shadow strand control and travel experiments with Umbra: `skill_sheets/Phill_and_Umbra_Shadow_Armour_Skin_and_Travel.md`.
 - B-grade Evolution Challenge recorded complete via Section 275 (True Peak B-grade).
 - Commands shadow foxes Fen and Jen (his "alpha team") and their mother Nora.
 - Passed Umbra's pre-restriction baseline; now active in the Academy as restricted **Jake** (see the undercover-exercise reference).
@@ -118,7 +118,7 @@ Apply the current Character Bible and Relationship Map identity/relationship loc
 - Personal Authority now includes a **causal authority** aspect (owner: "a trace of causality"); the stat sheet (File 02) holds the consolidated record of what his Authority can do and its boundaries (standing, consent, understanding first). Not a named skill.
 
 ## Private preferences — 27 Oct
-- Phill's completed "Yes · No · Maybe" form is recorded in full in `reference/Phill_Yes_No_Maybe_Private_Preferences.md` (restricted: Phill and Umbra only). Headline: aftercare and return to baseline essential; age-play as the parental/carer position; blood play only with healing and no excess damage; breath play within safe limits; collars as contextual roleplay of ownership; consent contextual and revisable.
+- Phill's completed "Yes · No · Maybe" form is recorded in full in `reference/phill/Phill_Yes_No_Maybe_Private_Preferences.md` (restricted: Phill and Umbra only). Headline: aftercare and return to baseline essential; age-play as the parental/carer position; blood play only with healing and no excess damage; breath play within safe limits; collars as contextual roleplay of ownership; consent contextual and revisable.
 
 ## Currentization — 29 Oct (night of 27 Oct to the next lunch)
 - **Memory control is Phill's alone** (owner ruling): he re-blocked himself the morning after the Court day; Umbra cannot manipulate memories (she can restore them via the emergency-restoration routes, as on 27 Oct) and is not restricted herself.
@@ -176,7 +176,7 @@ Apply the current Character Bible and Relationship Map identity/relationship loc
 
 ## 9 November afternoon — 9 Nov (sources `TX-ASC-20261109-011`–`-015`, callbacks 179–181)
 - **Engaged to Umbra**; made her ring. Will be **Phill Thayne** outside the Academy and "Jake" at it.
-- Showed his private facility (`reference/Phill_Private_Library_and_Research_Facility.md`); gave Jake a lab and Caleb's family a suite; met Maja.
+- Showed his private facility (`reference/phill/Phill_Private_Library_and_Research_Facility.md`); gave Jake a lab and Caleb's family a suite; met Maja.
 - Told Mira of the engagement (no hierarchy; a future talk agreed). Art, Artemis, Eve and Novi not told yet.
 - Gossip competition with Aeon as judge (not started).
 
@@ -271,7 +271,7 @@ Apply the current Character Bible and Relationship Map identity/relationship loc
 - **[The Hunt Answers All Opposition]** (Transcendent) replaces [The Hunt Takes What Is Returned]; **[The Unbroken War of a Thousand Fangs]**, **[Fangs of the Ruined Foundation]** and **[Arrows of the Unmaking Horizon]** (Sacred) replace [Twin Fangs of the Relentless Hunt], [Fangs of Desolation] and [Arrow of Desolation]. Transcendences stay 10; no new levels. See `skill_sheets/Phill_Skills_Reference.md`.
 
 ## Convergence Aspect — 23 Nov 2026
-- New owner-approved Eidolon combat form: low, near-black, non-humanoid body, four weapon arms (the real [Troublebug] bow and two short swords), six pointed support limbs, filament mantle. A posture of his existing body (no new skill or Bloodline). Not yet shown on page. Canon: `reference/Phill_Convergence_Aspect.md` (with its image), `reference/Phill_Pure_Eidolon_Form.md`, `reference/Phill_Visual_Identity_Lock.md` §12.
+- New owner-approved Eidolon combat form: low, near-black, non-humanoid body, four weapon arms (the real [Troublebug] bow and two short swords), six pointed support limbs, filament mantle. A posture of his existing body (no new skill or Bloodline). Not yet shown on page. Canon: `reference/phill/Phill_Convergence_Aspect.md` (with its image), `reference/phill/Phill_Pure_Eidolon_Form.md`, `reference/phill/Phill_Visual_Identity_Lock.md` §12.
 
 ## 23 November — ALT-SYNC-20261123-157
 - Won the Wyrmgod spar; fought Jake (early-B stats) and Valdemar (two bodies); the "full attention" rupture repaired; 100,000-body demo; told Minaga. Callbacks 298–304.

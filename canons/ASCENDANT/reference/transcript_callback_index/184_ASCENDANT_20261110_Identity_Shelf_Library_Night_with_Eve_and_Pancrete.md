@@ -1,6 +1,6 @@
 # Callback 184 — The library and the identity book; a night with Eve; the explosion; Pan-crete
 
-**Sources:** `TX-ASC-20261110-002` msgs 0042–0094 (`canons/ASCENDANT/transcripts/sessions/2026-11-10/TX-ASC-20261110-002/shard-001_messages-0001-0094.md`) and `TX-ASC-20261110-003` msgs 0001–0035 (`canons/ASCENDANT/transcripts/sessions/2026-11-10/TX-ASC-20261110-003/shard-001_messages-0001-0098.md`). No fight. See `reference/Phill_Private_Library_and_Research_Facility.md`.
+**Sources:** `TX-ASC-20261110-002` msgs 0042–0094 (`canons/ASCENDANT/transcripts/sessions/2026-11-10/TX-ASC-20261110-002/shard-001_messages-0001-0094.md`) and `TX-ASC-20261110-003` msgs 0001–0035 (`canons/ASCENDANT/transcripts/sessions/2026-11-10/TX-ASC-20261110-003/shard-001_messages-0001-0098.md`). No fight. See `reference/phill/Phill_Private_Library_and_Research_Facility.md`.
 
 - **`-002` 0042–0067 — Eve in the library.** This is the **Atlas of Inquiry**: about **830,000 books**, running at **300:1** time.
   - In the **"What is Identity?"** section is Phill's own book: ***The Persistence of Self — On Identity, Consciousness, and the Nature of Continuity*** by Phill Thayne.
