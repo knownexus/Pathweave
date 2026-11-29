@@ -16,12 +16,13 @@ No historical income is implied by these postings. They replace the previous abs
 
 ## Subsequent postings
 
-No post-opening transactions recorded.
+No post-opening cash transactions recorded. VAL-001 documents an owner-approved noncash revision of the existing material appraisal, not new income or a new stock acquisition.
 
 | ID | Scene / source locator | Acting body | Account / denomination | Category | Signed delta | Balance after | Counterparty / linked ID | Status |
 |---|---|---|---|---|---:|---:|---|---|
+| VAL-001 | Owner OOC approval, 29 Nov 2026 | Phill, single owner | PT-MAT / MC appraisal | Noncash material inventory reappraisal | +274,502,000,000,000 MC appraisal | 275,420,000,000,000 MC appraisal | 02_MATERIAL_RESERVES.md / 06_PERSONAL_MATERIAL_CATALOG.md | POSTED NONCASH |
 
-Use POSTED only for supported completed movement; PENDING for authorised but unsettled items; UNRESOLVED for missing amount, currency, ownership, date or execution; VOID/REVERSAL via a new linked entry, not deletion. A quote, promised gift or requested purchase is not a payment. If payment occurred but chronology relative to opening is uncertain, keep it unresolved rather than deducting twice. Corrections require source and reason; no invented opening transaction history. Balances in 00 must match posted entries, independently per currency.
+Use POSTED only for supported completed movement; PENDING for authorised but unsettled items; UNRESOLVED for missing amount, currency, ownership, date or execution; VOID/REVERSAL via a new linked entry, not deletion. A quote, promised gift or requested purchase is not a payment. If payment occurred but chronology relative to opening is uncertain, keep it unresolved rather than deducting twice. Corrections require source and reason; no invented opening transaction history. Balances in 00 must match posted entries, independently per currency. PT-MAT also reconciles the noncash VAL-001 valuation; OPEN-003 is retained unchanged. Appraisal is not cash, production cost or realised sale proceeds.
 
 ## Historical memoranda — no cash posting
 
