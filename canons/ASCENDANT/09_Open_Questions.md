@@ -408,6 +408,6 @@ Like Section 2, this is **not a question Phill can answer**. It is a documented 
 
 ## Additions — ALT-SYNC-20261129-169
 - Is Phill's patron capacity unlimited, and how are achievement Records shared between Aeon and Umbra?
-- What numbers result when [Chosen Beyond Singularity] (+10 all, +10% all) is applied to §1.2?
+- ~~What numbers result when [Chosen Beyond Singularity] is applied to §1.2?~~ Reconciled 29 Nov (`02` §1.2, Reconciliation 5; native 3,702,736, effective 3,762,953). Open: whether equipment should be re-levelled for parity (spread now about 457 between the three lowest).
 - Can the Hide of the Unexpressed Nature acquire genuinely new properties, and what is the Prism Silk's stable weave?
 - Are Caleb, Maja and Adam with the party at Halvard's?

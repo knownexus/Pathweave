@@ -226,7 +226,7 @@ Chunk references are `<number> <date>`: callback files `057`–`061` exist for b
 | Keth Varun cannot recognise "Jake – the student" as Phill — `333` | Keth does not know; Umbra and Villy do. |
 | Bill and Hilda are dating — `336` | Bill, Hilda, Gudrun (and Valdemar); not yet Team Anxiety. |
 | Bill's covenant ability — `337` | Lyrien and Elowen (the covenant); not its mechanism. |
-| Phill's Strength 375,642 and Perception 442,135 — `340` | Hilda (told as Bill). |
+| Phill's Strength 375,642 and Perception 442,135 (as of 28 Nov; both have since risen) — `340` | Hilda (told as Bill). |
 | The Multiversal Games proposal — `341` | The family group (Umbra, Villy, Valdemar, Gudrun, Aeon, Artemis, Jake, Caleb); not yet public. |
 | Phill is Chosen of Umbra as well as Aeon (two True Blessings) — `345` | Present at the shop: Umbra, Aeon, Villy, Jake, Mira, Art, Eve, Artemis, Novi and Aven; **not** Gudrun, Valdemar or the shop staff. Not yet public. |
 | Phill's Convergence, Lattice and Paradox Aspects shown to Halvard — `347` | Halvard and the family group Phill invited into the back workshop (named on the page: Umbra, Aven, Villy); Gudrun arrived afterwards; Freya and Hakon were not present. |

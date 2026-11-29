@@ -13,7 +13,7 @@
 - Last successful **complete** safe-canon sync ID: `ALT-SYNC-20261022-033`
 - Latest sync attempt: `ALT-SYNC-20261129-169` (`PARTIAL — TX-ASC-20261129-001..010 promoted; older provenance remains unresolved`)
 - Next checkpoint sequence: `079`
-- Pending/PARTIAL ASCENDANT checkpoints: `0` story deltas still awaiting promotion (one numeric item is PARTIAL, see `ALT-SYNC-20261129-169`); earlier partial provenance remains open. **Only resume point: `ALT-CP-20261129-078` in `00_CURRENT_STATE.md`.** The sandbox gap `GAP-NONCANON-20261115-001` is partly resolved by `TX-ASC-20261116-001`–`-002`; 23 replies remain missing (`GAP-ASC-20261116-001`).
+- Pending/PARTIAL ASCENDANT checkpoints: `0` story deltas still awaiting promotion; earlier partial provenance remains open. **Only resume point: `ALT-CP-20261129-078` in `00_CURRENT_STATE.md`.** The sandbox gap `GAP-NONCANON-20261115-001` is partly resolved by `TX-ASC-20261116-001`–`-002`; 23 replies remain missing (`GAP-ASC-20261116-001`).
 - Pending named coverage-repair items tracked here: `10`
 - Pending named coverage repairs: `ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVERAGE-REPAIR-20261007-002`, `ALT-COVERAGE-REPAIR-20261011-005`, `ALT-COVERAGE-REPAIR-20261018-010`, `ALT-COVERAGE-REPAIR-20261018-011`, `ALT-COVERAGE-REPAIR-20261018-012`, `ALT-COVERAGE-REPAIR-20261019-013`, `ALT-COVERAGE-REPAIR-20261019-014`, `ALT-COVERAGE-REPAIR-20261021-015`, `ALT-COVERAGE-REPAIR-20261022-016`.
 
@@ -138,7 +138,7 @@ Preserved verbatim in `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20
 ## ALT-INDEX-20261129-046 — Valhal shopping: Umbra's second True Blessing, Freya and Hakon, and Halvard
 **Status:** MERGED by `ALT-SYNC-20261129-169`.
 **Source:** `TX-ASC-20261129-001`..`-010` (447 msgs; callbacks 343–348). `EXP-ASC-0279`..`0289`; no fights.
-- [progression] Chosen of Umbra beside Aeon (non-exclusive patronage by Eidolon adaptation); [True Blessing of Umbra]; title [Chosen Beyond Singularity] (+10 all, +10% all; **not yet applied to `02` §1.2**); skill [The Shadow Cast by All Things] (`02` §1.8d, §1.24).
+- [progression] Chosen of Umbra beside Aeon (non-exclusive patronage by Eidolon adaptation); [True Blessing of Umbra]; title [Chosen Beyond Singularity] (+10 all, +10% all; applied in `02` §1.2 Reconciliation 5: native 3,597,539 → 3,702,736, effective 3,657,756 → 3,762,953); skill [The Shadow Cast by All Things] (`02` §1.8d, §1.24).
 - [economy] UC93 90bn → 69,675,100,000 (PAY-001..003 at 98 MC per UC93); MC 750bn; materials 275.42tn → 277,908,655,000,000 MC (nine lots traded, 14 added; `finances/`); 8bn MC deposit unpaid (PEND-001).
 - [world] Freya, Hakon and Halvard; the Mantle of Harmonious Discord (new item lore); Gudrun's three establishments; the loom and pyjama projects (`reference/phill/Phill_Crafting_Projects.md`).
 - [corrections] Villy and Aeon present; Aeon is Phill's patron, Villy Jake's; Aven is an apprentice, not an expert (`08`).
@@ -150,6 +150,6 @@ Preserved verbatim in `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20
 
 ## ALT-SYNC-20261129-169 — Export "Refresh status" (29 Nov)
 **Status:** PARTIAL. Next sequence `079`. Promoted into `00`, `01`, `02` (§1.6, §1.8d, §1.24, A1/A3/A6), `03`, `04`, `05`, `07b`, `08`, `09`, `10`, `finances/` (treasury, journal, reserves, catalogue, assets, expenditure), the Phill, Umbra, Aeon, Aven, Villy, Gudrun and Saelira sheets, new Freya, Hakon and Halvard sheets, the skills reference, the crafting-projects file and the registry.
-**Still PARTIAL:** the numeric application of [Chosen Beyond Singularity] to `02` §1.2 (awaits an owner reconciliation); no functional dossiers yet for the 14 new materials; older transcript provenance gaps.
+**Reconciliation (owner-requested, same day):** `02` §1.2 Reconciliation 5 applies [Chosen Beyond Singularity] (+10 flat, +0.10 to every multiplier): native 3,702,736, effective 3,762,953, pools and recovery rescaled. **Still PARTIAL:** no functional dossiers yet for the 14 new materials; older transcript provenance gaps.
 **Present:** Phill, Umbra, Villy, Aeon, Gudrun, Jake, Artemis, Caleb, Maja, Adam, Mira, Art, Eve, Novi, Aven and Halvard.
 **Resume:** Halvard's private fitting room; see `00_CURRENT_STATE.md` for the roster (491,520 threads, 412 bodies) and the exact endpoint.

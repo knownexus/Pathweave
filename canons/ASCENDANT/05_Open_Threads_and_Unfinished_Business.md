@@ -1272,4 +1272,4 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 - **Patronage:** whether a third patron is possible (Valdemar was suggested), any limit, how Records are shared, and a Blessing-skill exploration with Umbra.
 - **Gudrun's three struggling establishments** (an enchanting workshop, an artificer, a young craftsmen's collective) to meet as a craftsman first; Valdemar's drinks tab.
 - **Halvard** will pursue the Mantle's membrane-boundary upgrade; the Raiment of the Sovereign Thread (62% of its inscription capacity free) is unbought; Phill is weighing buying or making A-grade gear.
-- **[Chosen Beyond Singularity]** is not yet applied to Phill's attribute totals.
+- Applied: [Chosen Beyond Singularity] is in Phill's attribute totals (`02` §1.2 Reconciliation 5).
