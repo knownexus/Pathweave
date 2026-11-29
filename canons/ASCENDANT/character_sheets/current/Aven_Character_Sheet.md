@@ -7,3 +7,6 @@
 ## Settled portrait
 - **Who:** Villy and Saelira's daughter; Phill's apprentice ("my little apprentice"); enthusiastic, tinkering, a close friend and co-conspirator of Novi. Learning to dance from Phill (he builds her a floating shadow platform).
 - **Now (27 Nov):** designing snake slippers for Villy with Novi (tongues, fangs, flapping wings); built a cushion nest with Novi at the Hearth Between Worlds after the attack.
+
+## 29 November — ALT-SYNC-20261129-169
+- Talented apprentice, not an expert (owner correction): talked Villy into slippers, operated a professional loom, started a "Material Experiments" notebook, wants to design a pattern assembly and sample books; learns mana vision "soon". Callbacks 343–348.

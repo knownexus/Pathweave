@@ -7,3 +7,6 @@
 ## Settled portrait
 - **Who:** Villy's wife, Tonken's daughter and Aven's mother; teases Villy; keeps the peace.
 - **Now:** at the engagement reception; overheard Villy's "little moon" remark; wants a father–daughter snake dance.
+
+## 29 November — ALT-SYNC-20261129-169
+- Asked by Vex-chat for Mythical family pyjamas: sage green with snakes curled round flowering vines, one in a top hat. Callbacks 343–348.

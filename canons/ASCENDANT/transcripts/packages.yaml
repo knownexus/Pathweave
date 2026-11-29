@@ -3533,6 +3533,56 @@ packages:
     date: 2026-11-27
     manifest: transcripts/sessions/2026-11-27/TX-ASC-20261127-033/manifest.yaml
     semantic_index: done
+  - order: 716
+    id: TX-ASC-20261129-001
+    date: 2026-11-29
+    manifest: transcripts/sessions/2026-11-29/TX-ASC-20261129-001/manifest.yaml
+    semantic_index: done
+  - order: 717
+    id: TX-ASC-20261129-002
+    date: 2026-11-29
+    manifest: transcripts/sessions/2026-11-29/TX-ASC-20261129-002/manifest.yaml
+    semantic_index: done
+  - order: 718
+    id: TX-ASC-20261129-003
+    date: 2026-11-29
+    manifest: transcripts/sessions/2026-11-29/TX-ASC-20261129-003/manifest.yaml
+    semantic_index: done
+  - order: 719
+    id: TX-ASC-20261129-004
+    date: 2026-11-29
+    manifest: transcripts/sessions/2026-11-29/TX-ASC-20261129-004/manifest.yaml
+    semantic_index: done
+  - order: 720
+    id: TX-ASC-20261129-005
+    date: 2026-11-29
+    manifest: transcripts/sessions/2026-11-29/TX-ASC-20261129-005/manifest.yaml
+    semantic_index: done
+  - order: 721
+    id: TX-ASC-20261129-006
+    date: 2026-11-29
+    manifest: transcripts/sessions/2026-11-29/TX-ASC-20261129-006/manifest.yaml
+    semantic_index: done
+  - order: 722
+    id: TX-ASC-20261129-007
+    date: 2026-11-29
+    manifest: transcripts/sessions/2026-11-29/TX-ASC-20261129-007/manifest.yaml
+    semantic_index: done
+  - order: 723
+    id: TX-ASC-20261129-008
+    date: 2026-11-29
+    manifest: transcripts/sessions/2026-11-29/TX-ASC-20261129-008/manifest.yaml
+    semantic_index: done
+  - order: 724
+    id: TX-ASC-20261129-009
+    date: 2026-11-29
+    manifest: transcripts/sessions/2026-11-29/TX-ASC-20261129-009/manifest.yaml
+    semantic_index: done
+  - order: 725
+    id: TX-ASC-20261129-010
+    date: 2026-11-29
+    manifest: transcripts/sessions/2026-11-29/TX-ASC-20261129-010/manifest.yaml
+    semantic_index: done
 active_spool:
   id: TX-ASC-LIVE-001
   path: canons/ASCENDANT/transcript_archive/live_spools/12_LIVE_RAW_TRANSCRIPT_PART17.md

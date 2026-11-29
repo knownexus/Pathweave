@@ -1263,3 +1263,13 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 - The Multiversal Games: design, announcement and registration (System-led); the cross-academy tournament with Valhal and the Court Academy (Jake, Vi, Charlie and Eli proposed).
 - Valdemar's axe enchantment test tomorrow in the training hall; absence-alchemy research with Villy and Umbra; Anxious Melody's instruments; Brokk's watering can; Hilda's plant choices.
 - Two Phill bodies on gate duty at Valhal; the drink or shopping at Valhal.
+
+## Additions — ALT-SYNC-20261129-169
+- **Prism Silk:** ordinary, mana-deprived and atemporal weaves to test; Aven keeps the record; Freya and Hakon want a sample or the method.
+- **"Armour of Physics Fuckery" (Halvard):** prototype first; the 8bn MC deposit is unpaid; materials compatibility with Desolation to test; Halvard wants to see Phill's workshop and a week there; Aven asks to help.
+- **Dreamwalker bedding** (Mythical, Umbra's softness-first brief; a very large blanket; reading-room cushions); the family pyjamas and slippers; Freya's commissions (Umbra's midnight-blue fox-and-moon dress, Mira's fawn embroidery, Art's dresses, Novi's jacket).
+- **Aven:** the pattern-assembly project, material sample books, a prioritised project list, mana-vision lessons ("soon"), the snake weave.
+- **Patronage:** whether a third patron is possible (Valdemar was suggested), any limit, how Records are shared, and a Blessing-skill exploration with Umbra.
+- **Gudrun's three struggling establishments** (an enchanting workshop, an artificer, a young craftsmen's collective) to meet as a craftsman first; Valdemar's drinks tab.
+- **Halvard** will pursue the Mantle's membrane-boundary upgrade; the Raiment of the Sovereign Thread (62% of its inscription capacity free) is unbought; Phill is weighing buying or making A-grade gear.
+- Applied: [Chosen Beyond Singularity] is in Phill's attribute totals (`02` §1.2 Reconciliation 5).

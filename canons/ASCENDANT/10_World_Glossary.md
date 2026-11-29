@@ -720,3 +720,9 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 
 ## Additions — 28 November 2026
 - **The Multiversal Games** — the System-designed open competition Phill proposed. **Anxious Melody** — Team Anxiety's troubadour idea. **Causally actualisable existential transposition** — a shadow ball (or weapon) that returns to whoever intends to catch it. **[A Feast Beyond One's Grade]** — Phill's cooking title. **Evolution cakes** — a proposed Vex product line.
+
+## Additions — 29 November 2026
+- **[Chosen Beyond Singularity]** — Phill's title for being Chosen of two gods at once. **Non-exclusive patronage** — Phill's adapted nature that gives each patron a native endpoint. **[The Shadow Cast by All Things]** — Umbra's Divine Blessing skill.
+- **Unwoven Prism Silk**, **Dreamwalker Fleece**, **Hide of the Unexpressed Nature**, **Hide of the Invariant Chimera**, **Membrane of the Boundless Polyform**, **Filaments of Remembered Arrangement**, **Leather of Unmanifested Inscription** — materials bought or received in Valhal (`finances/06`).
+- **Mantle of Harmonious Discord** — Halvard's A-grade Sacred masterpiece; **Raiment of the Sovereign Thread** — his A-grade Sacred ensemble with spare inscription capacity; **"Armour of Physics Fuckery"** — the working title of the non-Euclidean equipment commission.
+- **Freya and Hakon** — Valhal tailor and weaver; **Halvard** — A-grade Valhal leatherworker. **UC93 settlement rate** — 98 MC per UC93 in the 29 Nov deals.

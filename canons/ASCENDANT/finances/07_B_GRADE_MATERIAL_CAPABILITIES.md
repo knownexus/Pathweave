@@ -101,3 +101,19 @@ These are **material behaviours**, not independent spells or finished mechanisms
 **Practical capability:** Correctly prepared ash can act as a reference template for runic tuning, compare the affinity of a current material against a past combustion signature, or seed a compatible ritual with the rhythm of an extinguished magical flame.
 
 **Operational boundary:** It cannot resurrect the burned material, restore unique Records or supply the old flame's entire power. Different impressions contaminate one another when mixed, and application still requires a compatible receiver and fresh energy.
+
+---
+
+## Lots acquired 29 November 2026 — `MAT-B-013`
+
+**Status:** profiles for lots bought or received in the Valhal story event (`TX-ASC-20261129-001..002`; callbacks 344, 347, 348). Each profile starts from what the sellers stated or Phill's Identify and Appraisal showed **on the page** (marked *Stated*), then extends it as design guidance in the same way as the profiles above (*Extension*). No experiment, made object or discovery by Phill with these lots is asserted unless the *Stated* line says so. Values and counts stay in [02_MATERIAL_RESERVES.md](02_MATERIAL_RESERVES.md).
+
+## MAT-B-013 — Everbloom Cotton
+
+*Stated:* B-grade, Mythical rarity; naturally regenerating, remarkably soft fibres (Freya's stockroom).
+
+**Intrinsic effect:** The fibre slowly regrows lost or worn staple length from its own substance, and keeps an unusually soft hand while doing so. Wear, light abrasion and small tears in a woven cloth are made good over time without a repair enchantment.
+
+**What it enables:** As a comfort or lining layer it can give clothing, bedding, bandages and padding that stay soft and mend small damage between uses. Blended into cloth built on a harder fibre, it can supply a self-renewing inner surface. It suits comfort-first garments such as the family pyjamas more than anything meant for hard use.
+
+**Boundaries:** Regrowth is slow and bounded by the cloth's remaining substance and ambient conditions; a destroyed garment does not rebuild, and a cut through the weave is mended only in the fibre, not the pattern woven into it. It adds no strength or protection and is B-grade: it will not carry A- or S-grade enchantments unaided.

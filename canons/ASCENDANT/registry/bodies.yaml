@@ -96,15 +96,16 @@ bodies:
     threads: 2048
     count: 1
     time_rate: "1:1"
-    location: LOC-valhal
+    location: LOC-halvards-fitting-room
     mode: focus
-    last_message: TX-ASC-20261128-020 0047
-    with: [CHR-umbra, CHR-valdemar, CHR-gudrun, CHR-jake, CHR-artemis, CHR-caleb, CHR-maja, CHR-adam, CHR-mira, CHR-art, CHR-eve, CHR-novi, CHR-aven]
-    present: [CHR-phill, CHR-umbra, CHR-valdemar, CHR-gudrun, CHR-jake, CHR-artemis, CHR-caleb, CHR-maja, CHR-adam, CHR-mira, CHR-art, CHR-eve, CHR-novi, CHR-aven]
+    last_message: TX-ASC-20261129-010 0037
+    with: [CHR-umbra, CHR-villy, CHR-aeon, CHR-gudrun, CHR-jake, CHR-artemis, CHR-caleb, CHR-maja, CHR-adam, CHR-mira, CHR-art, CHR-eve, CHR-novi, CHR-aven, CHR-halvard]
+    present: [CHR-phill, CHR-umbra, CHR-villy, CHR-aeon, CHR-gudrun, CHR-jake, CHR-artemis, CHR-caleb, CHR-maja, CHR-adam, CHR-mira, CHR-art, CHR-eve, CHR-novi, CHR-aven, CHR-halvard]
     history:
       - {cp: ALT-CP-20261124-071, location: LOC-hearth-between-worlds, note: "with Umbra and Novi"}
       - {cp: ALT-CP-20261127-075, location: LOC-hearth-between-worlds, note: "the lounge after the engagement reception was interrupted"}
       - {cp: ALT-CP-20261128-077, location: LOC-valhal, note: "first public outing inside Valhal's Great Gate"}
+      - {cp: ALT-CP-20261129-078, location: LOC-halvards-fitting-room, note: "trying on the Raiment of the Sovereign Thread at Halvard's after Freya's shop; Valdemar and the gate guards still drinking"}
   - id: BODY-eve
     label: Phill – Eve
     threads: 2048

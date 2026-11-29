@@ -774,3 +774,10 @@ The **current** names are [The Hunt Answers All Opposition] (Transcendent), [The
 - Hilda should have reacted to Bill finishing B-grade in under a week (`-010` 0061–0062); Hilda cannot see causal relationships in a replay (`-011` 0008).
 - Valdemar is Divine-grade, past S-grade (`-019` 0019–0020); keep every present character in a scene (`-019` 0021–0022, `-016` 0033–0034).
 - Team Anxiety did not know about Hilda until `-009` (`-004` 0065–0066).
+
+## Corrections — ALT-SYNC-20261129-169 (`TX-ASC-20261129`)
+- **Villy and Aeon were present at Valhal** (`TX-ASC-20261128-020`; `-001` 0015–0016). The 28 Nov roster line "Villy and Aeon are not with the party" is superseded. Caleb, Maja and Adam are not mentioned in this export; not established as absent.
+- **Aeon is Phill's patron; Villy is Jake's** (`-001` 0017–0018).
+- **Aven is a talented apprentice, not an expert** (`-009` 0003–0004): her conceptual-enchanting knowledge is what Phill has taught her plus occasional intuition.
+- **Mantle of Harmonious Discord:** the first appraisal (low numbers) was judged too weak for an A-grade Sacred garment and replaced with +210,000 attributes (`-008` 0005–0006).
+- **Chapter 995:** "Not a cult, it's an Order" (`-002` 0057–0058).

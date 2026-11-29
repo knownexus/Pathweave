@@ -2056,3 +2056,9 @@ Continuing from CP039 (sources: `TX-ASC-20261108-001`–`-006` (owner export, 55
 2. Hilda sees the Matron recording; the family evening and the Multiversal Games; the first night in the new home.
 3. The morning run, S-grade pancakes, the gate bet.
 4. **Endpoint (`ALT-CP-20261128-077`):** Valhal, inside the Great Gate (Phill – Umbra).
+
+## 29 November — ALT-SYNC-20261129-169 / ALT-CP-20261129-078 (sources `TX-ASC-20261129-001`–`-010`, callbacks 343–348)
+1. Valhal shopping: slippers, Mythical family pyjama commissions (five bodies sent to the workshop), Freya and Hakon's shop (Unwoven Prism Silk, Dreamwalker Fleece, the professional loom).
+2. Phill becomes Chosen of Umbra; [Chosen Beyond Singularity]; [The Shadow Cast by All Things].
+3. The family clothing order; Hakon; Halvard's shop, the non-Euclidean equipment commission, four S-grade specimens, the Mantle of Harmonious Discord, the Unexpressed Nature hide, the trade, lunch.
+4. **Endpoint (`ALT-CP-20261129-078`):** Halvard's private fitting room, Phill in the Raiment of the Sovereign Thread.

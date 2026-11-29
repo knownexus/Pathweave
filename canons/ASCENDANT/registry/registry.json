@@ -2,13 +2,14 @@
   "schema": "pathweave-scene-registry/v1",
   "canon": "ASCENDANT",
   "scene": {
-    "checkpoint": "ALT-CP-20261128-077",
-    "location_id": "LOC-valhal",
+    "checkpoint": "ALT-CP-20261129-078",
+    "location_id": "LOC-halvards-fitting-room",
     "focus_body": "BODY-umbra",
     "present": [
       "CHR-phill",
       "CHR-umbra",
-      "CHR-valdemar",
+      "CHR-villy",
+      "CHR-aeon",
       "CHR-gudrun",
       "CHR-jake",
       "CHR-artemis",
@@ -19,9 +20,10 @@
       "CHR-art",
       "CHR-eve",
       "CHR-novi",
-      "CHR-aven"
+      "CHR-aven",
+      "CHR-halvard"
     ],
-    "endpoint": "TX-ASC-20261128-020#0047"
+    "endpoint": "TX-ASC-20261129-010#0037"
   },
   "locations": [
     {
@@ -349,6 +351,49 @@
       "status": "established",
       "source": "valhal/00_VALHAL_INDEX.md; TX-ASC-20261125-005..",
       "path": "Valhal"
+    },
+    {
+      "id": "LOC-freyas-shop",
+      "name": "Freya and Hakon's shop",
+      "aliases": [
+        "Freya's shop",
+        "Freya's boutique",
+        "the tailor's shop"
+      ],
+      "parent": "LOC-valhal",
+      "kind": "building",
+      "status": "established",
+      "source": "TX-ASC-20261129-001..006",
+      "path": "Valhal > Freya and Hakon's shop"
+    },
+    {
+      "id": "LOC-halvards-shop",
+      "name": "Halvard's shop",
+      "aliases": [
+        "Halvard's",
+        "Halvard's workshop",
+        "Halvard's establishment",
+        "the leatherworker's shop"
+      ],
+      "parent": "LOC-valhal",
+      "kind": "building",
+      "status": "established",
+      "source": "TX-ASC-20261129-006..010",
+      "path": "Valhal > Halvard's shop"
+    },
+    {
+      "id": "LOC-halvards-fitting-room",
+      "name": "Halvard's private fitting room",
+      "aliases": [
+        "the private fitting room",
+        "Halvard's private workshop",
+        "the fitting room at Halvard's"
+      ],
+      "parent": "LOC-halvards-shop",
+      "kind": "room",
+      "status": "established",
+      "source": "TX-ASC-20261129-006; -010",
+      "path": "Valhal > Halvard's shop > Halvard's private fitting room"
     },
     {
       "id": "LOC-valhal-great-gate",
@@ -1155,6 +1200,24 @@
       "name": "Brokk",
       "aliases": [],
       "sheet": "character_sheets/current/Brokk_Character_Sheet.md"
+    },
+    {
+      "id": "CHR-freya",
+      "name": "Freya",
+      "aliases": [],
+      "sheet": "character_sheets/current/Freya_Character_Sheet.md"
+    },
+    {
+      "id": "CHR-hakon",
+      "name": "Hakon",
+      "aliases": [],
+      "sheet": "character_sheets/current/Hakon_Character_Sheet.md"
+    },
+    {
+      "id": "CHR-halvard",
+      "name": "Halvard",
+      "aliases": [],
+      "sheet": "character_sheets/current/Halvard_Character_Sheet.md"
     }
   ],
   "bodies": [
@@ -1264,12 +1327,13 @@
       "threads": 2048,
       "count": 1,
       "time_rate": "1:1",
-      "location": "LOC-valhal",
+      "location": "LOC-halvards-fitting-room",
       "mode": "focus",
-      "last_message": "TX-ASC-20261128-020 0047",
+      "last_message": "TX-ASC-20261129-010 0037",
       "with": [
         "CHR-umbra",
-        "CHR-valdemar",
+        "CHR-villy",
+        "CHR-aeon",
         "CHR-gudrun",
         "CHR-jake",
         "CHR-artemis",
@@ -1280,7 +1344,8 @@
         "CHR-art",
         "CHR-eve",
         "CHR-novi",
-        "CHR-aven"
+        "CHR-aven",
+        "CHR-halvard"
       ]
     },
     {

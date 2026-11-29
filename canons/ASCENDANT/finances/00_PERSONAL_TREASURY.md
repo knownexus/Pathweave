@@ -6,19 +6,21 @@
 
 **Reappraisal (29 Nov 2026):** Phill approved an itemised 33-material inventory: B-grade 120bn MC, A-grade 157.45tn MC, S-grade 117.85tn MC. The new **275.42tn MC** provisional material appraisal replaces, rather than adds to, the original 918bn MC opening estimate. This is noncash and neither a new acquisition nor a sale. The original opening ledger entry is retained.
 
+**Valhal purchases (29 Nov story event, merged by `ALT-SYNC-20261129-169`):** three completed UC93 payments (5,000,000,000; 24,900,000; 15,300,000,000) at the sellers' 98 MC per UC93 settlement, and a nine-lot material trade with Halvard. PT-UC93 is now **69,675,100,000**; PT-MC is unchanged; PT-MAT is **277,908,655,000,000 MC**. See `01_TRANSACTION_LEDGER.md` PAY-001 to EXC-001.
+
 ## Current reconciled position
 
 | Account | Denomination | Balance | Status |
 |---|---|---:|---|
 | PT-MC | MC | 750,000,000,000 | Owner-established liquid balance |
-| PT-UC93 | UC93 | 90,000,000,000 | Owner-established liquid balance |
-| PT-MAT | MC appraisal | 275,420,000,000,000 | Owner-approved itemised provisional material valuation after noncash reappraisal; not liquid |
+| PT-UC93 | UC93 | 69,675,100,000 | 90,000,000,000 owner-established opening, less PAY-001 to PAY-003; liquid |
+| PT-MAT | MC appraisal | 277,908,655,000,000 | 275,420,000,000,000 owner-approved itemisation, plus MAT-001 and MAT-002 purchases, less the EXC-001 trade; not liquid |
 
 **MC** = established-universe System Credits, reference shorthand. **UC93** = 93rd-Universe System Credits. Keep original denomination balances independently; never add their raw numerical amounts. **VXC** is a proposed corporate accounting unit, not cash or a personal currency.
 
 ## Illustrative valuation only
 
-At the owner-specified **illustrative-only** 100 MC per UC93, the unchanged 90,000,000,000 UC93 would be 9,000,000,000,000 MC. Combined illustrative liquid wealth remains **9,750,000,000,000 MC (9.75 trillion)**. Adding the provisional material appraisal of **275,420,000,000,000 MC (275.42 trillion)** gives **285,170,000,000,000 MC (285.17 trillion)** of included assets. This is not an executable exchange, transaction, guaranteed liquidation value, complete net worth or verified sale appraisal. The original 918bn MC estimate is replaced, not added. Corporate interests, receivables, other property, bound equipment, liabilities and unappraised assets remain outside this subtotal. Bulk inventory could materially affect market value and sellability.
+At the owner-specified **illustrative-only** 100 MC per UC93, the current 69,675,100,000 UC93 would be 6,967,510,000,000 MC. Combined illustrative liquid wealth is **7,717,510,000,000 MC (7.71751 trillion)**, down from 9.75 trillion before the 29 Nov purchases (the sellers actually settled at 98 MC per UC93). Adding the provisional material appraisal of **277,908,655,000,000 MC (277.908655 trillion)** gives **285,626,165,000,000 MC (285.626165 trillion)** of included assets. This is not an executable exchange, transaction, guaranteed liquidation value, complete net worth or verified sale appraisal. The original 918bn MC estimate is replaced, not added. Corporate interests, receivables, other property, bound equipment, liabilities and unappraised assets remain outside this subtotal. Bulk inventory could materially affect market value and sellability.
 
 ## Accounts and control
 

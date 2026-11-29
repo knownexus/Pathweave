@@ -284,5 +284,16 @@
 | EXP-ASC-0276 | The System accepts a competition proposal: the Multiversal Games | proposal | in development | Phill, the System | TX-ASC-20261128-015 #0031 |
 | EXP-ASC-0277 | Causally actualisable existential transposition: the returning shadow ball | ability | completed | Phill, Villy | TX-ASC-20261128-014 #0045 |
 | EXP-ASC-0278 | Pancakes from S-grade ingredients | craft | completed | Phill | TX-ASC-20261128-018 #0047 |
+| EXP-ASC-0279 | Unwoven Prism Silk identified | assessment | completed | Phill | TX-ASC-20261129-001 #0063 |
+| EXP-ASC-0280 | Weaving Prism Silk: nullification, mana deprivation and an atemporal weave | proposal | proposed | Phill, Freya, Hakon, Aven | TX-ASC-20261129-002 #0003 |
+| EXP-ASC-0281 | Parallel Sovereign Patronage: a designed route to two True Blessings | proposal | partial | Phill (design out of character), Aeon, Umbra, Villy, Eve | TX-ASC-20261129-003 #0015 |
+| EXP-ASC-0282 | Blessing exclusivity: Aeon's and Umbra's attempts, then adaptation | experiment | completed | Phill, Aeon, Umbra | TX-ASC-20261129-003 #0021 |
+| EXP-ASC-0283 | The professional enchanting loom examined | assessment | completed | Phill | TX-ASC-20261129-005 #0017 |
+| EXP-ASC-0284 | Non-Euclidean equipment: the brief and Phill's states shown to Halvard | demonstration | ongoing | Phill, Halvard | TX-ASC-20261129-006 #0023 |
+| EXP-ASC-0285 | Four S-grade specimens in Halvard's cabinet | assessment | completed | Phill | TX-ASC-20261129-007 #0009 |
+| EXP-ASC-0286 | Mantle of Harmonious Discord: appraisal and an upgrade design | assessment | partial | Phill, Halvard | TX-ASC-20261129-008 #0003 |
+| EXP-ASC-0287 | Hide of the Unexpressed Nature: mana, affinity, intent and Authority | experiment | completed | Phill, Halvard | TX-ASC-20261129-008 #0027 |
+| EXP-ASC-0288 | Halvard tests Phill's Unwritten Silk and Paradox Loom Filament | demonstration | completed | Halvard, Phill | TX-ASC-20261129-010 #0001 |
+| EXP-ASC-0289 | Halvard's three A-grade ensembles appraised | assessment | completed | Phill | TX-ASC-20261129-010 #0031 |
 
-278 entries.
+289 entries.
