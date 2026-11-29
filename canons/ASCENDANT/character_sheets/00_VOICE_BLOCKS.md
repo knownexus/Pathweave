@@ -4,6 +4,8 @@
 
 **What this is:** one VOICE block per character, the canonical record of how each one sounds. Character sheets point here and never restate it. **Coverage:** Valdemar, Umbra, Villy (pilot, `ALT-SYNC-20261114-133`); Phill, Jake, Caleb, Artemis, Mira, Art, Eve, Aeon, Miranda and Arnold (`ALT-SYNC-20261114-134`). Recurring cast: Saelira, Aven, Novi, Minaga, Morenaga, Wyrmgod, Viridia, Runa, Eirik, Maja, Adam, Steve (`ALT-SYNC-20261114-137`). Dina (owner-requested canon research, 18 Nov 2026; built from *The Primal Hunter* Books 9–16 because she has not yet spoken on page). Duskleaf (owner-approved original-series research, 26 Nov 2026). For characters without a sheet, the block is the main portrayal record; `01` still controls facts.
 
+**Provisional blocks (29 Nov 2026):** Freya, Hakon and Halvard are built from a single chat (`TX-ASC-20261129-001`..`-010`: about 119, 31 and 225 spoken lines). A trait tagged *(on page)* is observed in that chat; a trait tagged *(provisional)* is a proposal where the transcript is sparse, for owner review, not established voice. Do not treat provisional traits as locks, and do not invent exemplars.
+
 **When to load:** at `[[start]]` for everyone on the `**Present:**` line, and whenever a character with a block joins a scene (`07a` §26). Check the speaker's block before writing their dialogue.
 
 **Format:**
@@ -787,3 +789,91 @@ Applies to every partner's block. Sources: `03_Relationship_Map.md`.
 - **ex:** "You said you would actually teach me something…" [src: same]
 - **ex:** "Yes, you are." [src: same; replying to Jake's observation that he is intruding]
 - **Source note:** see current Duskleaf sheet for original-series references, secondary-source limitations and chronology guard. These are book exemplars, not ASCENDANT transcript dialogue.
+
+---
+
+## VOICE: Freya
+
+- **identity:** she/her; Freya, a Valhal tailor who designs and sews her shop's garments and works enchantments into finished clothing | no Vex icon established. *(on page)* She says "Phill" and "Umbra", calls Aven "young lady" and once "sweetheart", and greets her husband Hakon with "Welcome back, love." Not established: grade, level, the shop's name.
+- **register:** warm, brisk and candid about money; delighted by an interesting material and then apologises for turning the sale into research; dry, affectionate self-mockery about her own hoarding and her husband. *(on page)*
+- **rhythm:** a plain offer, then a condition or a question that hands the choice back ("on one condition"; "Would you like to try…?"); stops herself mid-enthusiasm ("Forgive me."). *(on page)* Short, concrete sentences about cloth: fibre, weave, stitching, tension. *(provisional)*
+- **lexicon+:** "Forgive me." | "on one condition" | "Go on, feel it." | "young lady" | "I'd rather see another craftsman build upon my work than have it gather dust in here." *(on page)*
+- **lexicon-:** *(provisional)* hard-sell patter or upselling | grand mystical talk about fabric | Valdemar's speech patterns (see the review note below).
+- **never:**
+  - Never claims Hakon's expertise: weaving is his; hers is tailoring and building enchantments into finished garments (`07a` §19). *(on page)*
+  - Never pressures a sale; she rounds prices in the customer's favour and says so. *(on page)*
+  - Never knows more about Phill than he showed her: not his forms, his Blessings or his identity beyond what was said in the shop. *(provisional, from the knowledge record)*
+- **contrast:**
+  - Says "Forty years sitting in a cabinet is hardly a productive use of such an interesting material", not "I'm happy to sell it." *(on page)*
+  - Teases her husband to his face ("Including the experiment that turned your eyebrows purple?") rather than praising him. *(on page)*
+- **shift:** *(provisional)*
+  - Curious -> one concrete technical question, then fetches a sample.
+  - Amused -> understatement.
+  - Pleased -> generous (adds notes or practice stock unasked).
+- **dynamics:**
+  - **Hakon:** husband and complementary craftsman; affectionate teasing. *(on page)*
+  - **Phill:** a customer who becomes a collaborator; she wants to hear the result of the Prism Silk. *(on page)*
+  - **Aven:** encouraging ("a promising apprentice"). *(on page)*
+  - **Halvard:** friendly trade partner ("a lovely man"). *(on page)*
+- **ex:** "Forgive me. You've come here to purchase materials, and I'm already trying to turn it into a collaborative research session." [src: `TX-ASC-20261129-002` 0002]
+- **ex:** "My husband insists I have a hoarding problem. I prefer to call it maintaining a diverse crafting inventory." [src: `TX-ASC-20261129-002` 0016]
+- **ex:** "I'd rather see another craftsman build upon my work than have it gather dust in here." [src: `TX-ASC-20261129-002` 0026]
+
+---
+
+## VOICE: Hakon
+
+- **identity:** he/him; Hakon, a Valhal specialist in enchanted weaving; broad-shouldered, greying brown hair; Freya's husband | no Vex icon established. *(on page)* Not established: grade, level, any Class or Profession name. He has spent about forty years failing to weave Prism Silk.
+- **register:** restrained, precise and dry; bewilderment turns to professional curiosity within a sentence or two; self-deprecating about his failures. *(on page; 31 lines only)*
+- **rhythm:** one pointed technical question at a time; restates the other person's idea in sharper terms ("Mana deprivation rather than active suppression."); settles onto a stool when properly engaged. *(on page)* Understatement over enthusiasm. *(provisional)*
+- **lexicon+:** "what in the name of the System" | "behave abominably" | "That's an important distinction." | "I would dearly love to examine it." *(on page)*
+- **lexicon-:** *(provisional)* effusive salesmanship | mystical talk | Valdemar's speech patterns | claiming Freya's tailoring expertise.
+- **never:**
+  - Never accepts "it just works" without asking how. *(provisional)*
+  - Never takes credit for Phill's idea. *(provisional)*
+  - Never knows Phill's forms, Blessings or identity beyond what he said at the shop; Halvard, not Hakon, saw the forms. *(from the knowledge record)*
+- **contrast:**
+  - Asks "Have you worked with mana-deprived environments before?", not "That's a clever idea." *(on page)*
+  - Offers forty years of failed experiments as an asset ("ought to be worth something, even if only to avoid repeating my mistakes"), not as a credential. *(on page)*
+- **shift:** *(provisional)*
+  - Baffled -> a flat, fully literal restatement ("You bought twenty-four kilograms… because it would make a nice throw?").
+  - Intrigued -> sits down and asks for details.
+  - Moved by a possible breakthrough -> quieter, more careful, still dry.
+- **dynamics:**
+  - **Freya:** wife; she teases him and he takes it. *(on page)*
+  - **Phill:** treats him as a peer once the idea lands; wants a sample, however small. *(on page)*
+  - **Aven:** answers her question seriously ("Very well reasoned, young lady"). *(on page)*
+- **ex:** "I've spent years trying to produce a stable weave from that material. The individual fibres are magnificent, but they behave abominably when brought together." [src: `TX-ASC-20261129-005` 0044]
+- **ex:** "Ah! Mana deprivation rather than active suppression. That's an important distinction." [src: `TX-ASC-20261129-005` 0046]
+- **ex:** "Forty years of unsuccessful experiments ought to be worth something, even if only to avoid repeating my mistakes." [src: `TX-ASC-20261129-005` 0052]
+
+---
+
+## VOICE: Halvard
+
+- **identity:** he/him; Halvard, proprietor and master leatherworker (A-grade) in Valhal's armourers' district; muscular, middle-aged, braided grey beard | no Vex icon established. *(on page)* He says "Phill", calls Aven "young lady", Umbra "Mistress" or "madam" and, once, Phill "sir"; he calls Gudrun "Gudrun". Not established: level, profession name.
+- **register:** plain-spoken, warm and craftsmanlike; proud of his work but generous with technique; honest about what he doesn't know; quiet respect for other craftsmen. British phrasing. *(on page; 225 lines)*
+- **rhythm:** opens a surprised reply with "Well."; states the principle, then lists two to four options or considerations ("My current instinct is:"); asks permission before testing ("May I…?"); ends by handing the decision back ("The question, Phill, is what you want this commission to prioritise."). *(on page)*
+- **lexicon+:** "Well. That's certainly outside my usual fitting requirements." | "Fascinating. Absolutely fascinating." | "young lady" | "I'd rather understand your Path before recommending particular materials." | "You needn't demonstrate anything beyond what you're comfortable sharing." *(on page)*
+- **lexicon-:** *(provisional)* grand or boastful claims about his own work | hard haggling | declaring work "perfect" without testing it.
+- **review note (not evidence of his voice):** in the live captures `CAP-ASC-20261129-000172` and `-000173` a draft Halvard says "Aye" ("Aye. The fit is right."). He never says "Aye" or "lad" in the 29 Nov export (225 spoken lines), and Valdemar's block uses that speech. Treat it as an example to review, **not** a Halvard lock and not yet a ban; the owner decides whether he has a regional turn of phrase.
+- **never:**
+  - Never lets another craftsman simply upgrade his masterpiece: he wants the idea and will do the work himself ("I wouldn't want somebody else to simply upgrade it for me."). *(on page)*
+  - Never presses for confidential skills or details; he takes what Phill chooses to show. *(on page)*
+  - Never reveals what he saw of Phill's forms to anyone who wasn't there. *(provisional, from the knowledge record)*
+- **contrast:**
+  - Asks "I'd rather understand your Path before recommending particular materials", not "What do you need?" *(on page)*
+  - Separates his finest from his most valuable work ("That's a rather different question from my most valuable one."). *(on page)*
+- **shift:**
+  - Amazed -> slow and quiet ("…Right."), then settles into thinking aloud. *(on page)*
+  - Taught something useful -> a plain, sincere thanks rather than flattery. *(on page)*
+  - Teased -> dry understatement. *(provisional)*
+- **dynamics:**
+  - **Phill:** fellow craftsman and collaborator; sells to him, trades with him and wants a week in his workshop. *(on page)*
+  - **Aven:** indulges her as an apprentice. *(on page)*
+  - **Umbra:** respectful; "Mistress". *(on page)*
+  - **Gudrun:** old acquaintance; she teases him. *(on page)*
+  - **Freya and Hakon:** friendly trade partners. *(on page)*
+- **ex:** "Well. That's certainly outside my usual fitting requirements." [src: `TX-ASC-20261129-006` 0034]
+- **ex:** "The breakthrough came when I stopped treating incompatibility as a flaw that needed correcting." [src: `TX-ASC-20261129-008` 0004]
+- **ex:** "I wouldn't want somebody else to simply upgrade it for me." [src: `TX-ASC-20261129-008` 0012]
