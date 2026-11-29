@@ -89,6 +89,9 @@ def parse_registry(text: str) -> tuple[str | None, dict[str, dict[str, object]],
                 branches[current] = {"path": None, "paths": []}
                 continue
             if current:
+                status_match = re.match(r"^    status:\s*(\S+)\s*$", raw)
+                if status_match:
+                    branches[current]["status"] = status_match.group(1)
                 path_match = re.match(r"^    path:\s*(\S+)\s*$", raw)
                 if path_match:
                     branches[current]["path"] = path_match.group(1)
@@ -137,6 +140,8 @@ if "canonical_ref: main" not in registry_text:
     error("branch_registry.yaml canonical_ref is not main")
 if not branches:
     error("branch_registry.yaml contains no parsed story canons")
+if primary and branches.get(primary, {}).get("status") == "legacy_frozen":
+    error(f"registry primary {primary} must not be legacy_frozen")
 if primary and primary not in branches:
     error(f"registry primary {primary!r} is not a registered story canon")
 
@@ -440,6 +445,11 @@ checker_spec.loader.exec_module(startup_check)
 for canon, data in branches.items():
     canon_path = data.get("path")
     if not isinstance(canon_path, str):
+        continue
+    if data.get("status") == "legacy_frozen":
+        # Frozen canons stay registered for explicit historical access but are
+        # outside ordinary startup, so they carry no startup budget.
+        print(f"{canon} is legacy_frozen: excluded from the startup budget")
         continue
     core = startup_check.required_paths(canon, canon_path)
     size = sum((ROOT / path).stat().st_size for path in core if (ROOT / path).is_file())

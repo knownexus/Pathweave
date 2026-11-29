@@ -42,6 +42,15 @@ class StartupCheckTests(unittest.TestCase):
         for path in startup.required_paths('ROOT', 'canons/ROOT') + startup.on_demand_paths('ROOT', 'canons/ROOT'):
             self.files.setdefault(path, '# populated\n')
         self.assertEqual(startup.inspect_snapshot(self.read, 'root')['canon'], 'ROOT')
+    def test_frozen_canon_is_explicit_only(self):
+        frozen = 'primary: ROOT\nbranches:\n  ROOT:\n    path: canons/ROOT\n    status: legacy_frozen\n  ASCENDANT:\n    path: canons/ASCENDANT\n    status: active\n'
+        for path in startup.required_paths('ROOT', 'canons/ROOT') + startup.on_demand_paths('ROOT', 'canons/ROOT'):
+            self.files.setdefault(path, '# populated\n')
+        self.files['control/branch_registry.yaml'] = frozen
+        with self.assertRaises(startup.StartupError): startup.inspect_snapshot(self.read, None)
+        self.assertEqual(startup.inspect_snapshot(self.read, 'ROOT')['status'], 'legacy_frozen')
+        self.files['control/branch_registry.yaml'] = frozen.replace('primary: ROOT', 'primary: ASCENDANT')
+        self.assertEqual(startup.inspect_snapshot(self.read, None)['status'], 'active')
     def test_bad_registry_or_unknown_branch_fails_closed(self):
         with self.assertRaises(startup.StartupError): startup.inspect_snapshot(self.read, 'UNKNOWN')
         self.files['control/branch_registry.yaml'] = 'primary: ASCENDANT\nbranches:\n  ASCENDANT:\n    path: ../escape\n'

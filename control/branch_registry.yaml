@@ -8,6 +8,7 @@ branches:
   ROOT:
     path: canons/ROOT
     legacy_id: MAIN
+    status: legacy_frozen
     transcript:
       index: canons/ROOT/12_TRANSCRIPT_INDEX.md
       packages: canons/ROOT/transcripts/packages.yaml

@@ -48,6 +48,7 @@ def inspect_snapshot(read, requested):
     if not block: raise StartupError('Missing registry branches')
     starts = list(re.finditer(r'^  ([A-Z0-9_-]+):\s*$', block.group(1), re.M))
     branches = {}
+    frozen = {}
     for i, m in enumerate(starts):
         part = block.group(1)[m.end():starts[i+1].start() if i+1 < len(starts) else len(block.group(1))]
         paths = re.findall(r'^    path:\s*(\S+)\s*$', part, re.M)
@@ -55,7 +56,9 @@ def inspect_snapshot(read, requested):
             raise StartupError('Invalid registry path for ' + m.group(1))
         if m.group(1) in branches: raise StartupError('Duplicate registry branch ' + m.group(1))
         branches[m.group(1)] = paths[0]
+        frozen[m.group(1)] = bool(re.search(r'^    status:\s*legacy_frozen\s*$', part, re.M))
     canon = (requested or primaries[0]).upper()
+    if not requested and frozen.get(canon): raise StartupError('Registry primary is legacy_frozen: ' + canon)
     if canon not in branches: raise StartupError('Unknown registry branch: ' + canon)
     contents = {}
     for path in required_paths(canon, branches[canon]):
@@ -70,7 +73,7 @@ def inspect_snapshot(read, requested):
     manual = contents['control/00b_Project_Instructions_and_Session_Rules.md']
     if any(not re.search(r'^## ' + str(i) + r'\.', manual, re.M) for i in range(1, 17)):
         raise StartupError('Operating manual is incomplete: expected sections 1–16')
-    return {'canon': canon, 'canon_path': branches[canon], 'files': contents, 'on_demand': on_demand}
+    return {'canon': canon, 'canon_path': branches[canon], 'status': 'legacy_frozen' if frozen[canon] else 'active', 'files': contents, 'on_demand': on_demand}
 
 def git(repo, *args):
     env = os.environ.copy()
