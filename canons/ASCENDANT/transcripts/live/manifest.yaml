@@ -3,16 +3,16 @@
 schema: pathweave-live-capture-manifest/v2
 canon: ASCENDANT
 capture_root: canons/ASCENDANT/transcripts/live/captures
-next_sequence: 173
-total_captures: 136
-total_messages: 2255
+next_sequence: 174
+total_captures: 137
+total_messages: 2274
 last_capture:
-  id: CAP-ASC-20261129-000172
-  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261129-000172.md
-  sha256: 9909395a03fc1f5fed0d02c4b10f73262df1c6f163530762f7eeaab2bbdaa459
-  message_count: 21
+  id: CAP-ASC-20261129-000173
+  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261129-000173.md
+  sha256: eb3ff30b135b01a1ebf7ef0b9d29a3c0584908c7ea75659acde378641e9a5d84
+  message_count: 19
   overlap_with_previous: 0
 last_message:
   role: USER
-  starts: "can i speed up yet?"
-  ends: "can i speed up yet?"
+  starts: "*i approach the enchantment setup and place the Raiment on the work desk* *i close my eyes and let all of my threads analyse the entire garment, and produce sev"
+  ends: " can out of it* ((Upgrade and add features/enchantents/functionality as you deem fit given my skill level, skills and authority)) ((How did i not hit divine!?))"
