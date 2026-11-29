@@ -217,3 +217,15 @@ characters:
     name: Brokk
     aliases: []
     sheet: character_sheets/current/Brokk_Character_Sheet.md
+  - id: CHR-freya
+    name: Freya
+    aliases: []
+    sheet: character_sheets/current/Freya_Character_Sheet.md
+  - id: CHR-hakon
+    name: Hakon
+    aliases: []
+    sheet: character_sheets/current/Hakon_Character_Sheet.md
+  - id: CHR-halvard
+    name: Halvard
+    aliases: []
+    sheet: character_sheets/current/Halvard_Character_Sheet.md

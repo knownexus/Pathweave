@@ -13,7 +13,7 @@
 | `BODY-minaga-impersonator` | Phill – Minaga | `LOC-phill-alchemy-lab` | Phill's private facility > Phill's alchemy lab | automated |
 | `BODY-caleb` | Phill – Caleb | `LOC-training-hall` | Phill's private facility > the training hall | automated |
 | `BODY-mira-art` | Phill – Mira and Art | `LOC-mira-home` | Mira's home | automated |
-| `BODY-umbra` | Phill – Umbra | `LOC-valhal` | Valhal | focus |
+| `BODY-umbra` | Phill – Umbra | `LOC-halvards-fitting-room` | Valhal > Halvard's shop > Halvard's private fitting room | focus |
 | `BODY-eve` | Phill – Eve | `LOC-eve-reading` | reading with Eve | automated |
 | `BODY-library` | Phill – Library | `LOC-phill-library` | Phill's private facility > the Library | automated |
 | `BODY-tonken-wardens` | Phill – Tonken and Wardens | `LOC-hearth-between-worlds` | The Hearth Between Worlds | automated |
@@ -51,8 +51,11 @@
 | `LOC-order-of-the-malefic-viper` | the Order of the Malefic Viper | the Order; Order of the Malefic Viper | the Order of the Malefic Viper | realm | established | — | canon |
 | `LOC-viridias-office` | Viridia's office | — | the Order of the Malefic Viper > Viridia's office | room | established | — | TX-ASC-20261126-019 |
 | `LOC-pantheon-of-life` | the Pantheon of Life | Pantheon of Life | the Pantheon of Life | realm | established | — | TX-ASC-20261124-029..030 |
-| `LOC-valhal` | Valhal | Valhal city; the capital of Valhal | Valhal | city | established | Phill – Umbra | valhal/00_VALHAL_INDEX.md; TX-ASC-20261125-005.. |
+| `LOC-valhal` | Valhal | Valhal city; the capital of Valhal | Valhal | city | established | — | valhal/00_VALHAL_INDEX.md; TX-ASC-20261125-005.. |
 | `LOC-brewers-row` | Brewer's Row | — | Valhal > Brewer's Row | district | established | — | TX-ASC-20261127-025; Where Hilda and Bill tasted ales; the Malt Lantern is also here (design). |
+| `LOC-freyas-shop` | Freya and Hakon's shop | Freya's shop; Freya's boutique; the tailor's shop | Valhal > Freya and Hakon's shop | building | established | — | TX-ASC-20261129-001..006 |
+| `LOC-halvards-shop` | Halvard's shop | Halvard's; Halvard's workshop; Halvard's establishment; the leatherworker's shop | Valhal > Halvard's shop | building | established | — | TX-ASC-20261129-006..010 |
+| `LOC-halvards-fitting-room` | Halvard's private fitting room | the private fitting room; Halvard's private workshop; the fitting room at Halvard's | Valhal > Halvard's shop > Halvard's private fitting room | room | established | Phill – Umbra | TX-ASC-20261129-006; -010 |
 | `LOC-hearth-hall` | Hearth Hall | Hearth Hall, Valhal; Hearth Hall, courtyard twelve lounge | Valhal > Hearth Hall | building | established | — | TX-ASC-20261125-014; Student residence five minutes from the Academy. |
 | `LOC-hearth-hall-courtyard-twelve` | Courtyard Twelve | courtyard twelve; Hearth Hall courtyard twelve | Valhal > Hearth Hall > Courtyard Twelve | area | established | — | TX-ASC-20261125-014..015; Rooms 121-124 around a shared kitchen, lounge and garden; Team Anxiety's home. |
 | `LOC-hilda-home` | Hilda's home | Hilda's house | Valhal > Hilda's home | building | established | — | TX-ASC-20261125-029..032 |

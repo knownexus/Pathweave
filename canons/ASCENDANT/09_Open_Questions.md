@@ -405,3 +405,9 @@ Like Section 2, this is **not a question Phill can answer**. It is a documented 
 - Is the dwarf Brokk Ingrid's father (the new background names her father Brokk)?
 - What will the Multiversal Games' events, rewards and eligibility rules be, and when will they be announced?
 - Where did the gate bodies' 4,096 threads come from (inferred: Phill – Valhal)?
+
+## Additions — ALT-SYNC-20261129-169
+- Is Phill's patron capacity unlimited, and how are achievement Records shared between Aeon and Umbra?
+- What numbers result when [Chosen Beyond Singularity] (+10 all, +10% all) is applied to §1.2?
+- Can the Hide of the Unexpressed Nature acquire genuinely new properties, and what is the Prism Silk's stable weave?
+- Are Caleb, Maja and Adam with the party at Halvard's?

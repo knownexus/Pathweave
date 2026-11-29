@@ -1282,3 +1282,12 @@ Dina has not yet appeared on page; this section records canon relationships and 
 - **Bill ↔ Brokk:** an arm-wrestle and a commission (a tiny watering can for Elowen).
 - **Phill ↔ the System:** the System answers requests; it accepted the Multiversal Games proposal.
 - **Phill ↔ Valdemar:** geometry lessons; a returning shadow ball.
+
+## Currentization — ALT-SYNC-20261129-169 (sources `TX-ASC-20261129-001`–`-010`, callbacks 343–348)
+- **Phill ↔ Umbra:** patron and Chosen as well as fiancés; the two are independent (she chose him for respect, not because of the engagement).
+- **Phill ↔ Aeon:** unchanged True Blessing; Aeon is now one of two patrons and is open to poly-patronage; he never kissed Phill.
+- **Phill ↔ Aven:** master and apprentice; shared project books, a "Material Experiments" notebook and the professional loom.
+- **Phill ↔ Freya and Hakon:** friendly trade partnership; Phill promised Prism Silk results; Hakon will share forty years of notes.
+- **Phill ↔ Halvard:** collaborator on an equipment commission, trading partner (non-exclusive hide supply) and fellow craftsman; Halvard owes the Mantle upgrade idea to Phill but will do the work himself.
+- **Phill ↔ Gudrun:** she introduces him to Valhal merchants and offers to introduce struggling but talented craftsmen.
+- **Villy ↔ Aeon / Umbra / Jake:** family banter; Villy is Jake's patron, not Phill's.

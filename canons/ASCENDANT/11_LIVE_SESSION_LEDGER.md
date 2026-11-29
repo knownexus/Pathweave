@@ -9,15 +9,16 @@
 ## Ledger Metadata
 - Branch ID: `ASCENDANT` (legacy ID: `ALT`)
 - Parent fork: ROOT (legacy `MAIN`) at `CP-20261002-004 / SYNC-20261002-003`
-- Last checkpoint ID: `ALT-CP-20261128-077`
+- Last checkpoint ID: `ALT-CP-20261129-078`
 - Last successful **complete** safe-canon sync ID: `ALT-SYNC-20261022-033`
-- Latest sync attempt: `ALT-SYNC-20261128-168` (`PARTIAL — TX-ASC-20261128-001..020 indexed; older provenance remains unresolved`)
-- Next checkpoint sequence: `078`
-- Pending/PARTIAL ASCENDANT checkpoints: `0` checkpointed story deltas still awaiting promotion; **`ALT-INDEX-20261129-046` (the story after `ALT-CP-20261128-077`, from the 29 Nov export) is PENDING**; earlier partial provenance remains open. **Only resume point: `ALT-CP-20261123-068` in `00_CURRENT_STATE.md`.** The sandbox gap `GAP-NONCANON-20261115-001` is partly resolved by `TX-ASC-20261116-001`–`-002`; 23 replies remain missing (`GAP-ASC-20261116-001`).
+- Latest sync attempt: `ALT-SYNC-20261129-169` (`PARTIAL — TX-ASC-20261129-001..010 promoted; older provenance remains unresolved`)
+- Next checkpoint sequence: `079`
+- Pending/PARTIAL ASCENDANT checkpoints: `0` story deltas still awaiting promotion (one numeric item is PARTIAL, see `ALT-SYNC-20261129-169`); earlier partial provenance remains open. **Only resume point: `ALT-CP-20261129-078` in `00_CURRENT_STATE.md`.** The sandbox gap `GAP-NONCANON-20261115-001` is partly resolved by `TX-ASC-20261116-001`–`-002`; 23 replies remain missing (`GAP-ASC-20261116-001`).
 - Pending named coverage-repair items tracked here: `10`
 - Pending named coverage repairs: `ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVERAGE-REPAIR-20261007-002`, `ALT-COVERAGE-REPAIR-20261011-005`, `ALT-COVERAGE-REPAIR-20261018-010`, `ALT-COVERAGE-REPAIR-20261018-011`, `ALT-COVERAGE-REPAIR-20261018-012`, `ALT-COVERAGE-REPAIR-20261019-013`, `ALT-COVERAGE-REPAIR-20261019-014`, `ALT-COVERAGE-REPAIR-20261021-015`, `ALT-COVERAGE-REPAIR-20261022-016`.
 
 ## Durable prior boundary
+- **Verbatim ledger through ALT-SYNC-20261128-168:** `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261128-168.md` (Git blob `1c7ffe040764f09032cf60b53ca4e74a885a78a5`).
 - **Verbatim ledger through ALT-SYNC-20261114-130:** `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261114-130.md` (Git blob `e9e1288dc2ae8ac54a89987928270c8e53fb0e59`).
 - **Verbatim ledger through ALT-SYNC-20261113-126:** `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261113-126.md` (Git blob `45102564202e3dab595d2ea9013970fa2a38b7f2`).
 - **Verbatim ledger through ALT-SYNC-20261113-120:** `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261113-120.md` (Git blob `830f331813f7830397532900d2d60c929d4e454c`).
@@ -131,25 +132,24 @@ Preserved verbatim in `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20
 - [bodies] Two 2,048-thread gate bodies; Phill – Valhal now 192,828 (inferred).
 - [rulings] Vex-chat icons are individual; Valdemar is past S-grade; keep all present characters in scenes.
 
-## ALT-CP-20261128-077 — Valhal; Phill's bodies spread across twelve places
-**Status:** MERGED by `ALT-SYNC-20261128-168`. Endpoint: `TX-ASC-20261128-020` msg 0047 (Phill – Umbra's turn). **The only resume point.**
-**Bodies at this checkpoint (focus first):** Phill – Umbra `TX-ASC-20261128-020` 0047 (focus); Phill – Bill `-018` 0037; Phill – gate guards `-020` 0042; Phill – Valhal `TX-ASC-20261126-020` 0062; Phill – Duskleaf `TX-ASC-20261126-017` 0012; Phill – temporal alchemy `TX-ASC-20261126-017` 0032; Phill – Minaga `TX-ASC-20261126-013` 0020; Phill – Caleb `TX-ASC-20261126-012` 0038; Phill – Mira and Art `TX-ASC-20261125-038` 0004; Phill – Eve `TX-ASC-20261125-039` 0004; Phill – Library `TX-ASC-20261126-016` 0022; Phill – Tonken and Wardens `TX-ASC-20261125-037` 0002.
-**Merges and losses:** `-020` 0031 two 2,048-thread bodies split for the gate (4,096 threads, inferred from Phill – Valhal, now 192,828); a hot-chocolate body merged back (`-013` 0015). No bodies lost; 412 bodies.
-
-## ALT-SYNC-20261128-168 — Export "Branch Pathweave Connected" (28 Nov)
-**Status:** PARTIAL. Next sequence `078`.
-**Present:** Phill, Umbra, Valdemar, Gudrun, Jake, Artemis, Caleb, Maja, Adam, Mira, Art, Eve, Novi and Aven.
-**Resume:** Valhal; see `00_CURRENT_STATE.md` for the roster (491,520 threads, 412 bodies) and the exact endpoint.
-
+## Rotated MERGED records (`ALT-INDEX-20261128-045` through `ALT-SYNC-20261128-168`)
+Preserved verbatim in `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261128-168.md` (Git blob `1c7ffe040764f09032cf60b53ca4e74a885a78a5`). Covers 28 Nov: Liar's Hand, Bill and Hilda, the family evening, the Multiversal Games and the gate bet, with checkpoint `ALT-CP-20261128-077` (historical, not a resume point).
 
 ## ALT-INDEX-20261129-046 — Valhal shopping: Umbra's second True Blessing, Freya and Hakon, and Halvard
-**Status:** PENDING. Indexed only; nothing below is merged into long-term authority, and it overrides stale canon only for the facts it changes. Continues `ALT-CP-20261128-077`; **not** a checkpoint, so `00_CURRENT_STATE.md` still shows the older endpoint.
-**Source:** `TX-ASC-20261129-001`..`-010` (export "Refresh status", 447 msgs; callbacks 343–348). `EXP-ASC-0279`..`0289`; no fights.
-**Endpoint:** `TX-ASC-20261129-010` msg 0037, Halvard's private fitting room: Phill – Umbra's turn after trying on the Raiment of the Sovereign Thread ("okay, yeah thats nice"). Five bodies from Phill's home (then a couple more) work at the workshop on the pyjamas and the fleece (thread allocations unspecified); no other body change recorded.
-- [progression] Phill is now **Chosen of Umbra** as well as Aeon: **[True Blessing of Umbra]** beside Aeon's, nothing lost, reached by adapting his Eidolon nature to several native patron endpoints (no ongoing skill or Authority). Title **[Chosen Beyond Singularity]** (+10 all stats, +10% all stats; owner-accepted `-004` 0013–0014); Divine skill **[The Shadow Cast by All Things]** (`-004` 0020). Aeon's repeat Blessings redirect into the existing one. Open: a third patron (Valdemar idea), any limit, how Records are shared. Targets: `02` §1, `01`, `03`, `07b`, skill sheets; Phill, Umbra, Aeon sheets.
-- [corrections] Villy and Aeon are present at Valhal (the saved roster wrongly omits them); Caleb, Maja and Adam are simply not mentioned in this export. Aeon is Phill's patron; Villy is Jake's. Aven is a talented apprentice, not an expert (owner, `-009` 0003). "Not a cult, it's an Order" is Chapter 995.
-- [economy] Paid **5,000,000,000 UC93** (Freya, 490bn MC), **24,900,000 UC93** (clothing, 2.447bn MC) and **15,300,000,000 UC93** (Halvard, 1.5tn MC) at 98 MC per UC93: UC93 90bn → **69,675,100,000**; MC 750bn unchanged; the 275.42tn MC reserves (owner reappraisal) are not yet adjusted. Halvard took nine of Phill's lots for **320bn MC**, paid in **4 m² Hide of the Unexpressed Nature** (80bn MC/m²). The **8bn MC** commission deposit is unpaid. Targets: `finances/`, material register.
-- [materials] Gained from Freya: Dreamspider Silk 12 bolts, Horizonweave 8, Argent Soulflax 20 spools, Everbloom Cotton 40, Aurora Filament 16 spools, Stillwater Silk 10, Celestial Cashmere 15, Unwoven Prism Silk 7 bundles, Dreamwalker Fleece 24 kg, practice stock, her fleece notes, a **professional enchanting loom** (spare assemblies, Hakon's notes). From Halvard: Invariant Chimera hide 18 m², Boundless Polyform membrane 12 m², Remembered Arrangement filaments 6 kg, Unmanifested Inscription leather 8 m², the 4 m² hide, his records. Given: Stillstep 20, Twilight Mantle 50, Obsidian Fibres 40 spools, Unwritten Silk 100 reels, Ouroboros Copper 50, Threshold Amber 30, First-Breath Iron 30, Paradox Loom Filament 20 skeins, Crownless Dawnstone 5, and a spatially expanded box. None is in the durable register yet.
-- [crafting] Family pyjamas (Mythical; designs in callback 343), Dreamwalker bedding, Prism Silk weaves (ordinary, mana-deprived, atemporal), the Halvard collaboration "Armour of Physics Fuckery", Aven's pattern assembly and material notebooks. Target: `reference/phill/Phill_Crafting_Projects.md`.
-- [world] Freya (tailor) and Hakon (enchanted weaver); Halvard (A-grade leatherworker; the Mantle of Harmonious Discord is new item lore; the 185bn MC Raiment is unbought); Valhal is not publicly traded; Gudrun's three struggling establishments are an open thread (`05`).
-- [knowledge] Halvard saw the Convergence, Lattice and Paradox Aspects; the second Blessing is not public (`00_CALLBACK_KNOWLEDGE_BOUNDARIES.md`).
+**Status:** MERGED by `ALT-SYNC-20261129-169`.
+**Source:** `TX-ASC-20261129-001`..`-010` (447 msgs; callbacks 343–348). `EXP-ASC-0279`..`0289`; no fights.
+- [progression] Chosen of Umbra beside Aeon (non-exclusive patronage by Eidolon adaptation); [True Blessing of Umbra]; title [Chosen Beyond Singularity] (+10 all, +10% all; **not yet applied to `02` §1.2**); skill [The Shadow Cast by All Things] (`02` §1.8d, §1.24).
+- [economy] UC93 90bn → 69,675,100,000 (PAY-001..003 at 98 MC per UC93); MC 750bn; materials 275.42tn → 277,908,655,000,000 MC (nine lots traded, 14 added; `finances/`); 8bn MC deposit unpaid (PEND-001).
+- [world] Freya, Hakon and Halvard; the Mantle of Harmonious Discord (new item lore); Gudrun's three establishments; the loom and pyjama projects (`reference/phill/Phill_Crafting_Projects.md`).
+- [corrections] Villy and Aeon present; Aeon is Phill's patron, Villy Jake's; Aven is an apprentice, not an expert (`08`).
+
+## ALT-CP-20261129-078 — Halvard's private fitting room; Phill's bodies spread across twelve places
+**Status:** MERGED by `ALT-SYNC-20261129-169`. Endpoint: `TX-ASC-20261129-010` msg 0037 (Phill – Umbra's turn). **The only resume point.** `ALT-CP-20261128-077` is historical.
+**Bodies at this checkpoint (focus first):** Phill – Umbra `TX-ASC-20261129-010` 0037 (focus); Phill – Bill `TX-ASC-20261128-018` 0037; Phill – gate guards `TX-ASC-20261128-020` 0042; Phill – Valhal `TX-ASC-20261126-020` 0062; Phill – Duskleaf `TX-ASC-20261126-017` 0012; Phill – temporal alchemy `TX-ASC-20261126-017` 0032; Phill – Minaga `TX-ASC-20261126-013` 0020; Phill – Caleb `TX-ASC-20261126-012` 0038; Phill – Mira and Art `TX-ASC-20261125-038` 0004; Phill – Eve `TX-ASC-20261125-039` 0004; Phill – Library `TX-ASC-20261126-016` 0022; Phill – Tonken and Wardens `TX-ASC-20261125-037` 0002.
+**Merges and losses:** none recorded. Five existing home-domain bodies (then a couple more) were sent to the workshop for pyjamas and fleece (`TX-ASC-20261129-001` 0043, `-002` 0053); allocations unspecified, no change to persistent totals. 412 bodies.
+
+## ALT-SYNC-20261129-169 — Export "Refresh status" (29 Nov)
+**Status:** PARTIAL. Next sequence `079`. Promoted into `00`, `01`, `02` (§1.6, §1.8d, §1.24, A1/A3/A6), `03`, `04`, `05`, `07b`, `08`, `09`, `10`, `finances/` (treasury, journal, reserves, catalogue, assets, expenditure), the Phill, Umbra, Aeon, Aven, Villy, Gudrun and Saelira sheets, new Freya, Hakon and Halvard sheets, the skills reference, the crafting-projects file and the registry.
+**Still PARTIAL:** the numeric application of [Chosen Beyond Singularity] to `02` §1.2 (awaits an owner reconciliation); no functional dossiers yet for the 14 new materials; older transcript provenance gaps.
+**Present:** Phill, Umbra, Villy, Aeon, Gudrun, Jake, Artemis, Caleb, Maja, Adam, Mira, Art, Eve, Novi, Aven and Halvard.
+**Resume:** Halvard's private fitting room; see `00_CURRENT_STATE.md` for the roster (491,520 threads, 412 bodies) and the exact endpoint.

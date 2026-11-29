@@ -306,3 +306,6 @@ Apply the current Character Bible and Relationship Map identity/relationship loc
 
 ## 28 November — ALT-SYNC-20261128-168
 - Asked the System for a competition (the Multiversal Games); earned the title [A Feast Beyond One's Grade]; two 2,048-thread bodies took the Valhal gate shift. Callbacks 341–342.
+
+## 29 November — ALT-SYNC-20261129-169
+- Became Chosen of Umbra (second True Blessing, beside Aeon's) by adapting his Eidolon nature; title [Chosen Beyond Singularity] (+10 all, +10% all; not yet applied to totals); skill [The Shadow Cast by All Things]. Bought about 490bn MC of textiles and fleece from Freya and Hakon, 1.5tn MC of S-grade materials from Halvard (UC93 now 69,675,100,000) and traded nine lots for a Sacred hide; began a non-Euclidean equipment commission with Halvard. Callbacks 343–348.

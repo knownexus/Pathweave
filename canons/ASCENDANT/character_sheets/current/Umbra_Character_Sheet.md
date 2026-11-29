@@ -274,3 +274,6 @@ Established Vex icon: **🌑** (`> 🌑 **Umbra:** text`).
 
 ## 28 November — ALT-SYNC-20261128-168
 - Question about shadows that never cast one; absence-alchemy; first night in the new home; first public outing as fiancée at Valhal. Callbacks 341–342.
+
+## 29 November — ALT-SYNC-20261129-169
+- Gave Phill a Lesser Blessing, then chose him: [True Blessing of Umbra], with the skill [The Shadow Cast by All Things]; he is her Chosen beside being her fiancé. Shopped at Valhal (midnight-blue dress; commissioned sleeping foxes and silver moons). Callbacks 343–348.

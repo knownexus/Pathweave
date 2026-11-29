@@ -45,6 +45,7 @@
   - [1.21 Sovereignty of Choice and the 26 Nov progression](#121-sovereignty-of-choice-and-the-26-nov-progression)
   - [1.22 External authority severed; the attempt of 27 Nov](#122-external-authority-severed-the-attempt-of-27-nov)
   - [1.23 28 November additions](#123-28-november-additions)
+  - [1.24 29 November additions: a second patron](#124-29-november-additions-a-second-patron)
 - [SECTION 2 — History](#section-2--history)
 
 ---
@@ -59,7 +60,7 @@
 | Class | **Assassin of the Unseen Conclusion — A-grade — Level 501** (500 → 501 by Authority, 26 Nov) |
 | Profession | **Maker of Independent Foundations — A-grade — Level 541** (500 → 501 by Authority; +10 for [The Sovereign Inheritance]; +30 for a Divine-grade elixir, 26 Nov) |
 | Bloodline | **[Sovereign of the Hunt]** (Unique, B-grade evolution); **[The Self-Sown Voice]** (Unique Forged, 20 Nov); **[The Thousandfold Soul]** (Unique Forged, 22 Nov) |
-| Blessing / Divine | True Blessing of Aeon Clok; Chosen of Aeon Clok |
+| Blessing / Divine | True Blessing of Aeon Clok and **True Blessing of Umbra** (29 Nov); Chosen of Aeon Clok and **Chosen of Umbra** (§1.8d) |
 | Affinities | Shadow / Darkness; Desolation |
 | Combat profile | Bow and paired short swords, about 50/50 |
 | Transcendences | 11 ([That Which Was Shall Be Again] added 26 Nov, §1.21; Hunter's Answer, Desolation of Connection, Convergence of the Relentless Hunt, Precognative Analysis, Wounds the Soul Remembers, Identify Beyond Names, The Hunt Answers All Opposition, Instincts of the Unwritten Hunt, Stride Through Cause and Connection, **The Forged Origin** (20 Nov)) |
@@ -105,6 +106,7 @@ Pools (native only): Health 3,818,310 (Vitality ×10); Mana 5,311,575 (Wisdom ×
 | [Divine Prodigy] | +1,000 all, +30% all |
 | [Nevermore All-Star Challenger] | +300 all, +5% all |
 | [Holder of a Primordial's True Blessing] | +5 all, +10% all |
+| **[Chosen Beyond Singularity]** (29 Nov) | +10 all, +10% all (accepted; **not yet applied** to the §1.2 totals, see A6) |
 | [Prodigious Slayer of the Mighty] | +10% all |
 | [Bloodline Patriarch] | +15 Vitality, +10% Vitality |
 | [Challenger of Primordials] | +250 Per, +250 Will, +200 Wis, +150 Agi, +150 Tough |
@@ -137,6 +139,7 @@ Percentage stack: base ×3.35 (10 + 30 + 10 + 5 + 30 + **150** percent, the last
 
 ### A6. Pending / not yet applied
 
+- **[Chosen Beyond Singularity] (29 Nov, §1.24):** +10 to all stats and +10% to all stats are owner-accepted but the §1.2 native and effective totals have **not** been re-reconciled; the figures in §1.2 and the percentage stack exclude it until the owner asks for a reconciliation.
 - B-grade **Class** growth was ruled by the owner (21 Nov) to be the Profession's growth inverted to even out the stats; applied for Class levels 351–499 (21 Nov). The 1 Nov B-grade facts are also in `07b_Mechanics_Reference.md` and `reference/phill/Phill_Crafting_Projects.md`.
 - The restriction: factual and autobiographical memory restored; combat experiential memory and instincts sealed (Jake Thayne's seal removed by Phill with his approval). Skills are usable.
 - Arthur (first thread) is contained in the soul space; decoy of 256 threads.
@@ -595,6 +598,7 @@ The recursive structure has no predetermined final layer, although the intensity
 | [Catalyst of the Unbound Legacy] | +150 Wisdom, +100 Perception, +100 Willpower. |  
 | [Challenger of Primordials] | +250 Perception, +250 Willpower, +200 Wisdom, +150 Agility, +150 Toughness. |  
 | [Holder of a Primordial's True Blessing] | +5 all stats, +10% all stats; grants [Shroud of the Primordial (Divine)]. |  
+| [Chosen Beyond Singularity] | **+10 all stats, +10% all stats** (29 Nov; owner-accepted; not yet in §1.2 totals). Earned by becoming the Chosen of two gods at once with distinct True Blessings. Its text: "Through the natural development of your existence, you have become the Chosen of two gods simultaneously, sustaining distinct True Blessings without compromising either. May your Path remain your own, however many choose to walk beside it." Does not replace [Holder of a Primordial's True Blessing]. |  
 | [Overprotective Friend] *(newly confirmed, post-original-skill-sheet)* | +5 Perception. Evolved from [Comforting Friend] (Ch. 48, new canon — see Section 2 item 70); explicitly replaces [Comforting Friend]'s benefits rather than stacking with them. |  
 | [Godslayer] | **+25,000 all stats (flat), +150% all stats (permanent additive).** [The Mortal Exception], [The Weight of Godfall], [The Hunt Beyond Heaven]. Earned 21 Nov for killing the Lodestar Matron at B-grade (`FIGHT-ASC-0217`). |
 | [Perfect Evolution (A)] | **+5,940 all stats (flat).** Granted by the 21 Nov Perfect Evolution (Eidolon). |
@@ -680,6 +684,14 @@ Phill is Aeon Clok's **Chosen**, holding [True Blessing of Aeon Clok (Blessing �
 - This is a demonstrated application of existing relational/intent abilities, **not** a new named skill, title, rarity or stat change.  
 - A tattoo deliberately made persistent can survive after Phill severs his own active connection, remaining as foreign intent on the wearer's body so long as the wearer does not attack that intent with their own.  
 - Phill's latest easiest removal of his own tattoo work no longer requires touch: while nearby, he can sever the relevant connection and wash the remaining construct away with intent. This supersedes the older roughly-five-seconds-of-touch baseline.
+
+### 1.8d Second divine relationship — Umbra (29 Nov)
+
+- **Patron:** Umbra, Mistress of Shadows. Phill holds [True Blessing of Umbra (Blessing – True)] beside [True Blessing of Aeon Clok]; both are System-recognised, independent and unchanged by each other. He is **Chosen of Umbra** and **Chosen of Aeon Clok**. Umbra's reason for choosing him was respect, not engagement: "Walk beside me, darling. Never beneath me." The relationship is as non-subordinate as Aeon's (§1.8) and independent of the engagement, his appointments and his Covenants.
+- **How it works:** no skill or Authority is sustained. Phill adapted his Eidolon nature (via [Potential Without Precedent], reinforced by [Existence of Self-Written Truth]) so a blessing endpoint belongs to each patron relationship, not to a single position. Each patron's Blessing keeps its own karmic connection.
+- **Exclusivity tests:** a second True or Lesser Blessing from the *same* patron redirects into the existing Blessing (the System recognises the pair as already established); a *different* patron's Blessing formed normally but was intercepted at System recognition until the adaptation. Whether capacity is two or unlimited, and how achievement Records are shared between patrons, are **not established**.
+- **Skill [The Shadow Cast by All Things] (Divine, from Umbra's Blessing):** "Not all shadows are cast by light. All things that possess form, meaning, or existence may cast a shadow. Allows the bearer to perceive and give shadow-form to the legitimately accessible structure of physical and nonphysical phenomena, including magic, spatial architecture and abstract workings. Such shadows may be made independently interactive, allowing their properties and relationships to be explored without altering their source. The fidelity of a shadow depends upon the bearer's perception, understanding and the Records available to them. A shadow is not its original and does not confer inaccessible knowledge, stolen Authority or independent copies of unique powers."
+- **Aeon's Blessing** is unchanged and still grants [Shroud of the Primordial]; it survives Phill's severing of external Authority (§1.22) and does not need Aeon to exercise Authority.
 
 ### 1.9 Equipment — current state
 
@@ -881,6 +893,13 @@ The four upgrades above are current canon, sourced to on-page resolution and own
 - **Causally actualisable existential transposition:** returning shadow balls (and potential returning weapons).
 - **Authority:** can evolve another willing person's skill by a grade without resistance (Erik's Identify).
 - **Disclosed to Hilda:** Strength 375,642 and Perception 442,135 (native, matching §1.2).
+
+### 1.24 29 November additions: a second patron
+**Sources:** `TX-ASC-20261129-001`–`-010`, callbacks 343–348 (`ALT-INDEX-20261129-046`).
+- **Second True Blessing, title and skill:** see §1.8d and §1.6. **[Chosen Beyond Singularity]** (+10 all, +10% all) is accepted but **not applied** to §1.2.
+- **Finances:** UC93 now 69,675,100,000 after three payments (`finances/01_TRANSACTION_LEDGER.md`); MC unchanged at 750bn; the material reserves are re-appraised at 277.908655tn MC.
+- **Equipment:** he tried on the A-grade Sacred [Raiment of the Sovereign Thread] (not bought) and bought a waistcoat (midnight blue, silver woodland embroidery with foxes). A professional enchanting loom joined his workshop (`finances/03_PERSONAL_ASSET_REGISTER.md`).
+- **Forms shown to Halvard:** Convergence Aspect, Lattice and Paradox Aspect (§1.17; no change to the forms).
 
 ## SECTION 2 — History
 
