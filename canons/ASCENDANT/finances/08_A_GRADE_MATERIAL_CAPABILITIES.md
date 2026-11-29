@@ -101,3 +101,39 @@ A material's inherent property is not a free finished spell: suitable forms, sup
 **What it enables:** In an approved biological or living-magical design, worked iron can provide a durable scaffold that expands or reorients as a growing organism or living construct changes, and can support conduits whose configuration adapts to the host's own development. Its resistance to imposed command helps keep the host's agency separate from an attached device.
 
 **Boundaries:** The material is not alive by default; it grants neither healing nor autonomy to an inanimate object. It cannot bypass compatibility, consent, rejection or the host's identity. Its resistance to foreign control can also prevent ordinary remote operation of a constructed attachment.
+
+---
+
+## Lots acquired 29 November 2026 — `MAT-A-013`–`MAT-A-015`
+
+**Status:** profiles for lots bought or received in the Valhal story event (`TX-ASC-20261129-001..002`; callbacks 344, 347, 348). Each profile starts from what the sellers stated or Phill's Identify and Appraisal showed **on the page** (marked *Stated*), then extends it as design guidance in the same way as the profiles above (*Extension*). No experiment, made object or discovery by Phill with these lots is asserted unless the *Stated* line says so. Values and counts stay in [02_MATERIAL_RESERVES.md](02_MATERIAL_RESERVES.md).
+
+## MAT-A-013 — Dreamspider Silk
+
+*Stated:* A-grade, Mythical; responds to the wearer's emotional state (Freya).
+
+**Intrinsic effect:** The thread's physical and magical properties shift with the emotional condition of whoever wears or holds it. It reads the wearer's state directly rather than through an enchantment, and its sheen, tension and conductivity follow it.
+
+**What it enables:** Cloth that tightens, softens, warms or cools with mood; garments that visibly show an intended feeling; a sensitive trigger layer for a design that should react to calm or alarm; a basis for comfort wear that settles with the wearer. Mixed with a stabilising fibre it can give a bounded, predictable response range.
+
+**Boundaries:** It responds to the wearer, not to anyone nearby. It does not read thoughts, hide emotion or alter the wearer's feelings, and any use that exposes someone's state to others needs that person's consent. Strong or rapidly changing emotion makes its behaviour erratic unless the design damps it.
+
+## MAT-A-014 — Horizonweave
+
+*Stated:* A-grade, Mythical; accommodates changing spatial dimensions without stretching. Freya has made garments that accommodate transformations and believes she has barely scratched what it can do; Aven likened it to cloth for changing shape.
+
+**Intrinsic effect:** The weave holds its own proportions while the space it covers grows, shrinks or reshapes, so a wearer who changes size or form is not constrained and the cloth is not strained or thinned.
+
+**What it enables:** Garments that fit one body across several sizes or forms, containers and linings that follow a changing shape, and the soft base layer of equipment meant to survive transformation. Combined with persistent enchantments it can keep a fit across shape changes.
+
+**Boundaries:** It accommodates changes in size and ordinary shape; it is not a promise to survive arbitrary geometries such as non-Euclidean forms (which need the Invariant Chimera, Polyform or Paradox Loom materials). It adds no protection, and the limits of its range have not been tested.
+
+## MAT-A-015 — Argent Soulflax
+
+*Stated:* A-grade, Legendary; exceptional compatibility with soulbound enchantments (Freya).
+
+**Intrinsic effect:** The fibre takes soul-bound inscriptions cleanly and carries them without distortion, so bound enchantments sit in it with unusually little loss or drift.
+
+**What it enables:** Thread and cord for soulbound equipment: inscription channels, conduits between a bound item and its owner, and stitching that must keep a binding intact. Useful where an enchanter wants a Soulbound layer inside an otherwise ordinary garment.
+
+**Boundaries:** It helps a binding hold; it does not create one, and it does not grant control over another's soul. Because it favours soul-responsive work it is the wrong choice beside [Soul-Still Iron] (`MAT-S-004`), which excludes exactly that. Grade and rarity set its capacity: it cannot carry S-grade bindings alone.

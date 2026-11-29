@@ -6,7 +6,7 @@
 
 The materials have **no finished use yet**. Original acquisition/production source, grade-verification process, laboratory test history and precise storage addresses are not established. Material grades are not finished-item rarities. Property descriptions do not independently grant new skills, consent over others, impossible external Records or unbounded operation.
 
-**Full capability dossiers (33 materials):** [B-grade — 12 functional profiles](07_B_GRADE_MATERIAL_CAPABILITIES.md) · [A-grade — 12 functional profiles](08_A_GRADE_MATERIAL_CAPABILITIES.md) · [S-grade — 9 functional profiles](09_S_GRADE_MATERIAL_CAPABILITIES.md). Each profile explains **what the material intrinsically does**, **what that effect can enable in a suitable creation**, and **its actual operating boundaries**. The one-line property cells below are only a stock index; read the linked dossier for capabilities. Descriptions are design/canon specifications, **not accounts of things Phill has already attempted**.
+**Full capability dossiers (47 materials):** [B-grade — 13 functional profiles](07_B_GRADE_MATERIAL_CAPABILITIES.md) · [A-grade — 15 functional profiles](08_A_GRADE_MATERIAL_CAPABILITIES.md) · [S-grade — 19 functional profiles](09_S_GRADE_MATERIAL_CAPABILITIES.md). The first 33 are the owner-approved stock; the 14 acquired on 29 Nov are in the final section of each file. Each profile explains **what the material intrinsically does**, **what that effect can enable in a suitable creation**, and **its actual operating boundaries**. The one-line property cells below are only a stock index; read the linked dossier for capabilities. Descriptions are design/canon specifications, **not accounts of things Phill has already attempted**.
 
 **How to read this:** every entry is unused, has no finished application established, and has an unresolved original source, process and storage site. Values are in MC. Lot appraisal = quantity × provisional unit reference (checked for every row).
 
@@ -75,7 +75,7 @@ The materials have **no finished use yet**. Original acquisition/production sour
 
 ## Acquired 29 November 2026 (14 lots, story event)
 
-Unlike the 33 owner-approved materials above, these were bought or received on page in Valhal (`TX-ASC-20261129-002`, `-006`, `-007`, `-010`; callbacks 344, 347, 348). Properties are those stated by the sellers or identified on page; no functional dossier exists yet. Lot appraisal = quantity × the seller's quoted unit reference. Nine lots above were reduced by the Halvard trade (Stillstep 20, Twilight Mantle 50, Resonant Obsidian 40, Unwritten Silk 100, Ouroboros Copper 50, Threshold Amber 30, First-Breath Iron 30, Paradox Loom 20, Crownless Dawnstone 5).
+Unlike the 33 owner-approved materials above, these were bought or received on page in Valhal (`TX-ASC-20261129-002`, `-006`, `-007`, `-010`; callbacks 344, 347, 348). Properties are those stated by the sellers or identified on page; functional profiles are in the dossiers linked above (the lots from `MAT-B-013`, `MAT-A-013` and `MAT-S-010`). Lot appraisal = quantity × the seller's quoted unit reference. Nine lots above were reduced by the Halvard trade (Stillstep 20, Twilight Mantle 50, Resonant Obsidian 40, Unwritten Silk 100, Ouroboros Copper 50, Threshold Amber 30, First-Breath Iron 30, Paradox Loom 20, Crownless Dawnstone 5).
 
 | ID | Material | Held | Unit reference | Lot appraisal | Property |
 |---|---|---:|---:|---:|---|
