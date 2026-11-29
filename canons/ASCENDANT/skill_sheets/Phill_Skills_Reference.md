@@ -28,7 +28,7 @@
 | [\[Wounds the Soul Remembers\]](#wounds-the-soul-remembers) | Transcendent | Class (Transcendence) |
 | [\[Archery of the Unwritten Hunt\]](#archery-of-the-unwritten-hunt) | Mythical | Class |
 | [\[Arrows of the Unmaking Horizon\]](#arrows-of-the-unmaking-horizon) | Sacred | Class |
-| [\[Arsenal of the Desolate Hunter\]](#arsenal-of-the-desolate-hunter) | Ancient | Class |
+| [\[The Arsenal of Unrestricted Expression\]](#the-arsenal-of-unrestricted-expression) | Sacred | Class |
 | [\[Continuity of the Hunt\]](#continuity-of-the-hunt) | Legendary | Class |
 | [\[Desolate Arcana\]](#desolate-arcana) | Legendary | Class |
 | [\[Desolate Horizon\]](#desolate-horizon) | Mythical | Class |
@@ -37,7 +37,7 @@
 | [\[Fangs of the Ruined Foundation\]](#fangs-of-the-ruined-foundation) | Sacred | Class |
 | [\[Mark of the Relentless Hunter\]](#mark-of-the-relentless-hunter) | Legendary | Class |
 | [\[Reinforcement of the Living Hunt\]](#reinforcement-of-the-living-hunt) | Mythical | Class |
-| [\[Relentless Hunt\]](#relentless-hunt) | Ancient | Class |
+| [\[The Hunt That Transcends the Journey\]](#the-hunt-that-transcends-the-journey) | Divine | Class |
 | [\[The Hunt Does Not End\]](#the-hunt-does-not-end) | Mythical | Class |
 | [\[The Hunt Has No Prescribed Form\]](#the-hunt-has-no-prescribed-form) | Divine | Class |
 | [\[The Hunt Proves Its Own Reach\]](#the-hunt-proves-its-own-reach) | Divine | Class |
@@ -60,7 +60,7 @@
 | [\[Legacy of Worthy Prey\]](#legacy-of-worthy-prey) | Mythical | Profession |
 | [\[Perfect Desolate Separation\]](#perfect-desolate-separation) | Mythical | Profession |
 | [\[Records of the Worthy Hunt\]](#records-of-the-worthy-hunt) | Mythical | Profession |
-| [\[Repair Through Continuity\]](#repair-through-continuity) | Legendary | Profession |
+| [\[That Which Was Shall Be Again\]](#that-which-was-shall-be-again) | Transcendent | Profession (Transcendence) |
 | [\[Architecture of the Shadowbound World\]](#architecture-of-the-shadowbound-world) | Sacred | Profession (A-grade; evolved from [Shadowed Assembly]) |
 | [\[Workshop of the Unbound Maker\]](#workshop-of-the-unbound-maker) | Mythical | Profession |
 | [\[Adaptive Spirit of Man\]](#adaptive-spirit-of-man) | Unique | Race |
@@ -183,11 +183,11 @@ The Transcendent class skills ([Convergence of the Relentless Hunt], [Stride Thr
 
 - **Does:** A projectile can establish a path of sustained Desolation through real flight, impact and legitimately reachable relationships. The destructive working may continue along proven connections through successive barriers or supports even if the carrier is broken or deflected; compatible relational archery can affect timing or terminal contact. One shot's finite energy is distributed, never duplicated; superior Records, severed routes and defended connections can end the effect.
 
-### Arsenal of the Desolate Hunter
+### The Arsenal of Unrestricted Expression
 
-**Rarity:** Ancient
+**Rarity:** Sacred · evolved 26 Nov from [Arsenal of the Desolate Hunter] (Ancient), which no longer exists as a separate skill.
 
-- **Does:** treats bow and paired blades as equally his tools; fast transitions between Shadow, Desolation, mixed and mundane combat.
+- **Does:** weapon-based skills may be expressed through any suitable medium (physical, magical, spiritual, conceptual, or an extension of himself) while keeping mastery and Records. Still treats bow and paired blades as equally his tools, with fast transitions between Shadow, Desolation, mixed and mundane combat.
 
 ### Continuity of the Hunt
 
@@ -235,12 +235,12 @@ The Transcendent class skills ([Convergence of the Relentless Hunt], [Stride Thr
 - **Does:** reinforces his body along active load paths, shifting smoothly between efficient sustained output and extreme bursts; can turn force he endures into repositioning or attacks.
 - **Limits:** does not negate damage or create force.
 
-### Relentless Hunt
+### The Hunt That Transcends the Journey
 
-**Rarity:** Ancient
+**Rarity:** Divine · evolved 26 Nov from [Relentless Hunt] (Ancient), which no longer exists as a separate skill.
 
-- **Does:** builds Hunting Momentum through genuine pursuit; better tracking, navigation, efficiency and sustained pressure.
-- **Limits:** no free raw power. (Legendary → Ancient at the audit; function unchanged.)
+- **Does:** Hunting Momentum accumulates through genuine pursuit and survives interruption, transformation, displacement and method changes; concurrent bodies contribute to the same pursuit. Keeps the tracking, navigation, efficiency and sustained-pressure benefits.
+- **Limits:** no free raw power.
 
 ### The Hunt Does Not End
 
@@ -406,11 +406,12 @@ Profession: [Maker of Independent Foundations] (A-grade, level 500; evolved 21 N
 
 - **Does:** perceives crafting-relevant Records from the hunt itself, not just from the killed creature.
 
-### Repair Through Continuity
+### That Which Was Shall Be Again
 
-**Rarity:** Legendary
+**Rarity:** Transcendent (the eleventh Transcendence) · evolved 26 Nov from [Repair Through Continuity] (Legendary), which no longer exists as a separate skill.
 
-- **Does:** repairs an item through continuity between its surviving structure, compatible material, and the Records of what the item has become.
+- **Does:** restores the actual existence of any entity, object, structure, principle or phenomenon (including the dead and the annihilated) through its historical, conceptual or causal identity, without temporal reversal. The restored subject is the original and independent afterwards; Phill gains no ownership or authority over it. It also restores unrealised possibilities and failed creations (`EXP-ASC-0258`..`0260`): the result carries the Records of success without the knowledge of how.
+- **Price:** originally an equivalent portion of his accumulated Records per restoration; **severed** with [Desolation of Connection] and Authority.
 
 ### Architecture of the Shadowbound World
 
