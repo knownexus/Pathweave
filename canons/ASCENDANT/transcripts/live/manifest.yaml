@@ -3,16 +3,16 @@
 schema: pathweave-live-capture-manifest/v2
 canon: ASCENDANT
 capture_root: canons/ASCENDANT/transcripts/live/captures
-next_sequence: 172
-total_captures: 135
-total_messages: 2234
+next_sequence: 173
+total_captures: 136
+total_messages: 2255
 last_capture:
-  id: CAP-ASC-20261127-000171
-  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261127-000171.md
-  sha256: a150f92e4cdaf1ab1242e7e9ddd916e9ab5b90168d435152e31e3ea6ea209ba9
-  message_count: 20
+  id: CAP-ASC-20261129-000172
+  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261129-000172.md
+  sha256: 9909395a03fc1f5fed0d02c4b10f73262df1c6f163530762f7eeaab2bbdaa459
+  message_count: 21
   overlap_with_previous: 0
 last_message:
   role: USER
-  starts: "Ingrid, As a friend and team member, I love you But please never gamble for money"
-  ends: "Ingrid, As a friend and team member, I love you But please never gamble for money"
+  starts: "can i speed up yet?"
+  ends: "can i speed up yet?"
