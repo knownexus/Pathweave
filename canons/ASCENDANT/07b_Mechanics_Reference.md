@@ -1224,3 +1224,11 @@ The evolution makes shadow a medium for constructing **the actual local framewor
 - **Causally actualisable existential transposition:** a thrown shadow ball returns to the hand of whoever intends to catch it; weapons can be given the same property.
 - **Cooking above one's grade** keeps ingredient properties and earns [A Feast Beyond One's Grade] plus Profession experience.
 - **A replay shows what happened but not causal relationships** to a viewer who cannot perceive causality (`-011` 0008).
+
+## Update — 29 November 2026 (`TX-ASC-20261129`)
+- **Patronage is not inherently exclusive.** A second Blessing from the same patron redirects into the existing one (the System recognises the pair), and a different patron's Blessing is intercepted at System recognition until the recipient's nature has a native endpoint per patron relationship. Phill achieved this by adapting his Eidolon nature (no ongoing skill or Authority). A Lesser Blessing becomes a True Blessing when the patron chooses and the recipient accepts. See `02` §1.8d. Capacity limit and Record sharing are unresolved.
+- **A Blessing's skill** is chosen by the patron (Umbra's [The Shadow Cast by All Things] complements rather than directs his Path).
+- **Hide of the Unexpressed Nature:** the same mana gives different results under different intent; introduced affinities act as references that reveal dormant properties, some of which persist afterwards; a limited [Sovereignty of Choice] needs no mana. Phill can produce other affinities' mana expressions for tests without gaining the affinity.
+- **Identify and Appraisal used together** separate a material's intrinsic properties from the consequences of its interactions (causal chains).
+- **Equipment bonuses** quoted for new items (Mantle, Vestments, Ensemble, Raiment) are raw bonuses, subject to equipment limits and not multiplied by titles; Halvard's conventional enchanting does not reproduce Phill's own skills.
+- **Currency:** the sellers' settlement rate for UC93 was 98 MC per UC93, inclusive of fees (the illustrative 100:1 remains illustrative).

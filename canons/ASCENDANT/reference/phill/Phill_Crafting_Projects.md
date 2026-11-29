@@ -648,6 +648,17 @@ See `../../vex_inc/10_PROJECT_VANGUARD.md` for proposed descriptions and remaini
 
 See `../../vex_inc/10_PROJECT_VANGUARD.md` (on-page update): blind appraisal, pricing ladder, 200-set reproduction run and Valhal field trial.
 
+### Active — Valhal commissions and purchases (ALT-SYNC-20261129-169, callbacks 343–348)
+
+| Project | Status | Notes | Source |
+|---|---|---|---|
+| Family Mythical pyjamas and slippers | Active — five bodies at the workshop | Designs per person (callback 343): Umbra midnight blue with silver moons, snakes and sleeping foxes; Novi matching; Aven and Villy dark green with snakes in top hats; Aeon charcoal with silver hourglasses; Mira forest green with foxes and leaves; Art woodland animals; Artemis deep blue with wolves; Jake dark green with a pocket snake; Eve dark purple with stars; Saelira sage green with flowering vines. Comfort and pockets first, no combat enchantments. | `TX-ASC-20261129-001` 0041–0048 |
+| Dreamwalker bedding | Active — a couple of bodies working | 24 kg of S-grade Mythical fleece; Umbra's softness-first brief; Freya's four-step notes; a very large blanket, reading-room cushions. Mythical bedding judged possible (Freya reached Legendary). | `TX-ASC-20261129-002` 0021–0030 |
+| Unwoven Prism Silk weaves | Proposed | Compare ordinary, mana-deprived and atemporal weaves; Aven records; sample or method for Freya and Hakon. | `EXP-ASC-0280` |
+| "Armour of Physics Fuckery" (with Halvard) | Proposed — prototype first | Persistent equipment identity with several expressions across forms; utility and integrated functions first; Prism Silk, S-grade hides and Sacred specimens as candidates; deposit 8bn MC unpaid. | `EXP-ASC-0284`; `finances/01` PEND-001 |
+| Aven's pattern assembly; material sample books; "Material Experiments" notebook | Promised (Aven's own projects) | Aven designs first; Novi helps decorate the covers. | `TX-ASC-20261129-005`, `-009`, `-010` |
+| Family embroidery commissions (Freya) | Active | Umbra's midnight-blue dress (foxes and moons), Mira's fawn, Art's two dresses, Novi's jacket with moons; Phill's waistcoat done. | `TX-ASC-20261129-004` |
+
 ## Part 8 — Books and manuscripts
 
 

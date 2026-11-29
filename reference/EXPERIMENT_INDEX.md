@@ -2651,3 +2651,115 @@ Question: Can a meal made with ingredients above Phill's grade keep their proper
 Result: He gains the title [A Feast Beyond One's Grade] and Profession experience (no level or stats yet); the group imagines evolution cakes and a Vex baking division.
 Tags: #cooking #title #vex #phill
 Source: callback 342.
+
+## EXP-ASC-0279 — Unwoven Prism Silk identified
+Start: TX-ASC-20261129-001 canons/ASCENDANT/transcripts/sessions/2026-11-29/TX-ASC-20261129-001/shard-001_messages-0001-0064.md msg 0063 — "*i use both identifys on it*"
+End:   TX-ASC-20261129-001 canons/ASCENDANT/transcripts/sessions/2026-11-29/TX-ASC-20261129-001/shard-001_messages-0001-0064.md msg 0064 — "Phill employs both [Identify Beyond Names] and"
+Kind: assessment · Status: completed · Who: Phill · Watching: Freya
+Location: Freya's stockroom, Valhal
+Question: What is the forty-year-old fibre Freya and Hakon never managed to weave?
+Result: S-grade raw fibre whose filaments change affinity in response to neighbouring materials; ordinary weaving causes uncontrolled affinity feedback, so isolating the interactions between filaments may permit a stable, independently configurable weave.
+Tags: #prism-silk #identify #appraisal #freya
+Source: callback 343.
+
+## EXP-ASC-0280 — Weaving Prism Silk: nullification, mana deprivation and an atemporal weave
+Start: TX-ASC-20261129-002 canons/ASCENDANT/transcripts/sessions/2026-11-29/TX-ASC-20261129-002/shard-001_messages-0001-0058.md msg 0003 — "*i smile* no problem at all"
+End:   TX-ASC-20261129-005 canons/ASCENDANT/transcripts/sessions/2026-11-29/TX-ASC-20261129-005/shard-001_messages-0001-0056.md msg 0050 — "Hakon nods slowly, considering the implications."
+Kind: proposal · Status: proposed · Who: Phill, Freya, Hakon, Aven · Watching: Aeon, Villy, Umbra
+Location: Freya and Hakon's shop
+Question: Can a stable Prism Silk weave be made without the filaments continually altering one another's affinities?
+Result: Phill proposes weaving in a nullification field (refined to mana deprivation, not active suppression), and failing that an atemporal weave in which no filament is ever an unfinished fabric; Aeon notes structural stability does not guarantee magical stability; Freya suggests the affinities may keep changing while the fabric stays stable. Aven will log ordinary, mana-deprived and atemporal weaves; Phill promises Hakon a sample if it works. No experiment run yet.
+Tags: #prism-silk #weaving #atemporal #aven #hakon
+Source: callbacks 343, 344, 346.
+
+## EXP-ASC-0281 — Parallel Sovereign Patronage: a designed route to two True Blessings
+Start: TX-ASC-20261129-003 canons/ASCENDANT/transcripts/sessions/2026-11-29/TX-ASC-20261129-003/shard-001_messages-0001-0034.md msg 0015 — "((present a viable option using my current skills"
+End:   TX-ASC-20261129-003 canons/ASCENDANT/transcripts/sessions/2026-11-29/TX-ASC-20261129-003/shard-001_messages-0001-0034.md msg 0018 — "Aeon listens intently, his fingers becoming still"
+Kind: proposal · Status: partial · Who: Phill (design out of character), Aeon, Umbra, Villy, Eve
+Location: Freya and Hakon's shop
+Question: Can Phill's existing skills and Authority support a second True Blessing without the System's exclusivity?
+Result: A five-step design built on [Sovereignty of Choice], [Covenants of Living Connection], [Interface Without Assimilation] and [Desolation of Connection] is proposed (an out-of-character design note, not an achievement). Phill chooses a route less dependent on Authority; see EXP-ASC-0282.
+Related: EXP-ASC-0282
+Tags: #blessing #authority #patronage #design
+Source: callback 345.
+
+## EXP-ASC-0282 — Blessing exclusivity: Aeon's and Umbra's attempts, then adaptation
+Start: TX-ASC-20261129-003 canons/ASCENDANT/transcripts/sessions/2026-11-29/TX-ASC-20261129-003/shard-001_messages-0001-0034.md msg 0021 — "*while everyone shops, i start looking at aeons"
+End:   TX-ASC-20261129-004 canons/ASCENDANT/transcripts/sessions/2026-11-29/TX-ASC-20261129-004/shard-001_messages-0001-0056.md msg 0010 — "The moment Phill accepts, Umbra's divine Records"
+Kind: experiment · Status: completed · Who: Phill, Aeon, Umbra · Watching: Villy, Eve, Jake, Mira, Art, Artemis
+Location: Freya and Hakon's shop
+Question: Is a second Blessing blocked by the Truesoul, by the patron pair, or by how the System registers a blessed individual?
+Result: Aeon's second True or Lesser Blessing redirects into the existing one (the pair is already registered); Umbra's Lesser Blessing meets no resistance until System recognition, where the existing "address" intercepts it. A separate endpoint (Covenants of Living Connection, Interface Without Assimilation) is accepted but its identity is unvalidated; Phill then adapts his Eidolon nature so multiple native endpoints are normal ([Potential Without Precedent], [Existence of Self-Written Truth]), and the Lesser Blessing of Umbra registers beside Aeon's True Blessing. Umbra then elevates it to a True Blessing (title [Chosen Beyond Singularity]; skill [The Shadow Cast by All Things]). Whether the capacity is unlimited and how Records are shared remain open.
+Related: EXP-ASC-0281
+Tags: #blessing #aeon #umbra #patronage #title #eidolon
+Source: callback 345.
+
+## EXP-ASC-0283 — The professional enchanting loom examined
+Start: TX-ASC-20261129-005 canons/ASCENDANT/transcripts/sessions/2026-11-29/TX-ASC-20261129-005/shard-001_messages-0001-0056.md msg 0017 — "fascinating..."
+End:   TX-ASC-20261129-005 canons/ASCENDANT/transcripts/sessions/2026-11-29/TX-ASC-20261129-005/shard-001_messages-0001-0056.md msg 0018 — "Closer inspection reveals that the loom's"
+Kind: assessment · Status: completed · Who: Phill · Watching: Aven, Freya, Villy
+Location: Freya and Hakon's workshop
+Question: How is a professional enchanting loom built?
+Result: Modular frame, adjustable thread guides, per-thread mana channels, interchangeable pattern assemblies and a feedback network; the weaving enchantments are separate from those woven in, so the loom is an instrument, not a template. Aven then operates it and asks to design her own pattern assembly.
+Tags: #loom #enchanting #aven
+Source: callback 346.
+
+## EXP-ASC-0284 — Non-Euclidean equipment: the brief and Phill's states shown to Halvard
+Start: TX-ASC-20261129-006 canons/ASCENDANT/transcripts/sessions/2026-11-29/TX-ASC-20261129-006/shard-001_messages-0001-0042.md msg 0023 — "Utility over protection primarily"
+End:   TX-ASC-20261129-007 canons/ASCENDANT/transcripts/sessions/2026-11-29/TX-ASC-20261129-007/shard-001_messages-0001-0036.md msg 0004 — "Halvard grins and closes his catalogue."
+Kind: demonstration · Status: ongoing · Who: Phill, Halvard · Watching: Umbra, Aven, Villy
+Location: Halvard's private workshop, Valhal
+Question: What must equipment accommodate to remain one set of gear across Phill's forms?
+Result: Phill states his movement, affinities (Shadow, Desolation) and states (humanoid, Arachne, diffuse), then shows the Convergence Aspect, the Lattice and the Paradox Aspect. Halvard concludes a persistent equipment identity with several valid expressions, with utility and integrated functions first (storage, analysis, modular interfaces, independent channels, crafting aids, continuity), built collaboratively with a prototype before expensive materials.
+Tags: #halvard #armour #eidolon #commission #desolation
+Source: callback 347.
+
+## EXP-ASC-0285 — Four S-grade specimens in Halvard's cabinet
+Start: TX-ASC-20261129-007 canons/ASCENDANT/transcripts/sessions/2026-11-29/TX-ASC-20261129-007/shard-001_messages-0001-0036.md msg 0009 — "*i use both identifies on them and analyse their"
+End:   TX-ASC-20261129-007 canons/ASCENDANT/transcripts/sessions/2026-11-29/TX-ASC-20261129-007/shard-001_messages-0001-0036.md msg 0012 — "Halvard listens intently, writing down the names"
+Kind: assessment · Status: completed · Who: Phill · Watching: Halvard, Aven, Gudrun, Eve
+Location: Halvard's shop
+Question: What are the four materials Halvard could never identify?
+Result: [Hide of the Invariant Chimera] and [Membrane of the Boundless Polyform] (S, Mythical), and [Filaments of Remembered Arrangement] and [Leather of Unmanifested Inscription] (S, Sacred); Halvard realises his inscriptions persisted without being manifested. Phill buys all four lots; see callback 347.
+Tags: #halvard #identify #appraisal #sacred
+Source: callback 347.
+
+## EXP-ASC-0286 — Mantle of Harmonious Discord: appraisal and an upgrade design
+Start: TX-ASC-20261129-008 canons/ASCENDANT/transcripts/sessions/2026-11-29/TX-ASC-20261129-008/shard-001_messages-0001-0028.md msg 0003 — "sacred? i'm impressed, i don't often find people"
+End:   TX-ASC-20261129-008 canons/ASCENDANT/transcripts/sessions/2026-11-29/TX-ASC-20261129-008/shard-001_messages-0001-0028.md msg 0018 — "Halvard returns the handshake warmly."
+Kind: assessment · Status: partial · Who: Phill, Halvard · Watching: Aven, Eve, Umbra, Gudrun
+Location: Halvard's shop
+Question: What is Halvard's finest work, and can it be improved without taking it from him?
+Result: A-grade, Sacred; its first appraisal is judged too weak and expanded into new item lore (+210,000 attributes, six enchantments, about 1.2 trillion MC). Phill suggests extending the [Membrane of the Silent Void] boundary with [Astral Soulflax] conduits, runes and [Thread of the Twin Realities], with soulbound intent control; Halvard will pursue it himself.
+Tags: #halvard #mantle #sacred #enchanting #teaching
+Source: callback 347.
+
+## EXP-ASC-0287 — Hide of the Unexpressed Nature: mana, affinity, intent and Authority
+Start: TX-ASC-20261129-008 canons/ASCENDANT/transcripts/sessions/2026-11-29/TX-ASC-20261129-008/shard-001_messages-0001-0028.md msg 0027 — "*I use both identifies on it*"
+End:   TX-ASC-20261129-009 canons/ASCENDANT/transcripts/sessions/2026-11-29/TX-ASC-20261129-009/shard-001_messages-0001-0036.md msg 0014 — "Aven carefully records each experiment as Phill"
+Kind: experiment · Status: completed · Who: Phill, Halvard · Watching: Aven, Eve
+Location: Halvard's shop
+Question: Which properties does an S-grade, Sacred hide hold dormant, and what draws them out?
+Result: Identical mana gives different results under different intent; introduced affinities (Shadow, Desolation, Spatial, Fire, Water, Life, Light, Earth, Arcane) act as references that reveal dormant properties, some of which persist when the mana is withdrawn; a limited [Sovereignty of Choice] needs no mana. Phill severs each change before it becomes permanent. Whether it can acquire genuinely new properties is unresolved. Aven starts a "Material Experiments" notebook.
+Tags: #halvard #hide #intent #authority #aven
+Source: callback 348.
+
+## EXP-ASC-0288 — Halvard tests Phill's Unwritten Silk and Paradox Loom Filament
+Start: TX-ASC-20261129-010 canons/ASCENDANT/transcripts/sessions/2026-11-29/TX-ASC-20261129-010/shard-001_messages-0001-0037.md msg 0001 — "*i produce one of each and place it on a sheet on"
+End:   TX-ASC-20261129-010 canons/ASCENDANT/transcripts/sessions/2026-11-29/TX-ASC-20261129-010/shard-001_messages-0001-0037.md msg 0008 — "Halvard studies the filament for several moments,"
+Kind: demonstration · Status: completed · Who: Halvard, Phill · Watching: Aven, Umbra
+Location: Halvard's shop
+Question: What do Halvard's profession skills show about two of Phill's materials?
+Result: Unwritten Silk (A) responds to the purpose of a construction, not just the intent of the mana; Paradox Loom Filament (S) holds two internally consistent geometries on either side, which may let a garment's inner surface keep a different geometry from its outer one. Aven predicts before each test and records the outcome.
+Tags: #halvard #unwritten-silk #paradox-loom-filament #aven
+Source: callback 348.
+
+## EXP-ASC-0289 — Halvard's three A-grade ensembles appraised
+Start: TX-ASC-20261129-010 canons/ASCENDANT/transcripts/sessions/2026-11-29/TX-ASC-20261129-010/shard-001_messages-0001-0037.md msg 0031 — "*I identify them to get a better understanding of"
+End:   TX-ASC-20261129-010 canons/ASCENDANT/transcripts/sessions/2026-11-29/TX-ASC-20261129-010/shard-001_messages-0001-0037.md msg 0032 — "((Agreed. I'll distinguish conventional"
+Kind: assessment · Status: completed · Who: Phill · Watching: Halvard, Umbra
+Location: Halvard's shop
+Question: Which ready-made set suits Phill's humanoid form?
+Result: [Vestments of the Wandering Artificer] (+90,000, 32bn MC), [Astral Serpent Ensemble] (+105,000, 48bn MC) and [Raiment of the Sovereign Thread] (A, Sacred, +180,000, 185bn MC, 62% of inscription capacity free). All use conventional isolation, not Phill's own principles; the Raiment is the best foundation for his own enchanting. Phill tries the Raiment on; not purchased.
+Tags: #halvard #equipment #raiment #appraisal
+Source: callback 348.

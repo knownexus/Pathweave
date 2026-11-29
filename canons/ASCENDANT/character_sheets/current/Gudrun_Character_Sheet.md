@@ -8,3 +8,6 @@
 - **Who:** human, Divine, Second Era origin; Valdemar's wife; Valhal's de facto leader and chief strategist; politically astute; warm and dry with her husband. In armour: golden, lightweight, fitted full plate and a helmet that nearly hides her face (Primal Hunter lore). Full design: `valhal/`.
 - **Not Runa:** Gudrun and Runa are separate people (owner).
 - **Knows:** Bill is Phill; the 108 bodies; the engagement to Umbra (keeps it until the announcement); Hilda's feelings; Vanguard. Messages Phill/Bill over Vex-chat.
+
+## 29 November — ALT-SYNC-20261129-169
+- Recommended Freya's shop and later Halvard's; joined Phill at Halvard's; offered to introduce three struggling but talented Valhal establishments (an enchanting workshop, an artificer, a young craftsmen's collective). Callbacks 343–348.

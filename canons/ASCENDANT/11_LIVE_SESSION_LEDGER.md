@@ -9,15 +9,16 @@
 ## Ledger Metadata
 - Branch ID: `ASCENDANT` (legacy ID: `ALT`)
 - Parent fork: ROOT (legacy `MAIN`) at `CP-20261002-004 / SYNC-20261002-003`
-- Last checkpoint ID: `ALT-CP-20261128-077`
+- Last checkpoint ID: `ALT-CP-20261129-078`
 - Last successful **complete** safe-canon sync ID: `ALT-SYNC-20261022-033`
-- Latest sync attempt: `ALT-SYNC-20261128-168` (`PARTIAL — TX-ASC-20261128-001..020 indexed; older provenance remains unresolved`)
-- Next checkpoint sequence: `078`
-- Pending/PARTIAL ASCENDANT checkpoints: `0` story deltas still awaiting promotion; earlier partial provenance remains open. **Only resume point: `ALT-CP-20261123-068` in `00_CURRENT_STATE.md`.** The sandbox gap `GAP-NONCANON-20261115-001` is partly resolved by `TX-ASC-20261116-001`–`-002`; 23 replies remain missing (`GAP-ASC-20261116-001`).
+- Latest sync attempt: `ALT-SYNC-20261129-169` (`PARTIAL — TX-ASC-20261129-001..010 promoted; older provenance remains unresolved`)
+- Next checkpoint sequence: `079`
+- Pending/PARTIAL ASCENDANT checkpoints: `0` story deltas still awaiting promotion; earlier partial provenance remains open. **Only resume point: `ALT-CP-20261129-078` in `00_CURRENT_STATE.md`.** The sandbox gap `GAP-NONCANON-20261115-001` is partly resolved by `TX-ASC-20261116-001`–`-002`; 23 replies remain missing (`GAP-ASC-20261116-001`).
 - Pending named coverage-repair items tracked here: `10`
 - Pending named coverage repairs: `ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVERAGE-REPAIR-20261007-002`, `ALT-COVERAGE-REPAIR-20261011-005`, `ALT-COVERAGE-REPAIR-20261018-010`, `ALT-COVERAGE-REPAIR-20261018-011`, `ALT-COVERAGE-REPAIR-20261018-012`, `ALT-COVERAGE-REPAIR-20261019-013`, `ALT-COVERAGE-REPAIR-20261019-014`, `ALT-COVERAGE-REPAIR-20261021-015`, `ALT-COVERAGE-REPAIR-20261022-016`.
 
 ## Durable prior boundary
+- **Verbatim ledger through ALT-SYNC-20261128-168:** `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261128-168.md` (Git blob `1c7ffe040764f09032cf60b53ca4e74a885a78a5`).
 - **Verbatim ledger through ALT-SYNC-20261114-130:** `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261114-130.md` (Git blob `e9e1288dc2ae8ac54a89987928270c8e53fb0e59`).
 - **Verbatim ledger through ALT-SYNC-20261113-126:** `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261113-126.md` (Git blob `45102564202e3dab595d2ea9013970fa2a38b7f2`).
 - **Verbatim ledger through ALT-SYNC-20261113-120:** `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261113-120.md` (Git blob `830f331813f7830397532900d2d60c929d4e454c`).
@@ -131,13 +132,24 @@ Preserved verbatim in `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20
 - [bodies] Two 2,048-thread gate bodies; Phill – Valhal now 192,828 (inferred).
 - [rulings] Vex-chat icons are individual; Valdemar is past S-grade; keep all present characters in scenes.
 
-## ALT-CP-20261128-077 — Valhal; Phill's bodies spread across twelve places
-**Status:** MERGED by `ALT-SYNC-20261128-168`. Endpoint: `TX-ASC-20261128-020` msg 0047 (Phill – Umbra's turn). **The only resume point.**
-**Bodies at this checkpoint (focus first):** Phill – Umbra `TX-ASC-20261128-020` 0047 (focus); Phill – Bill `-018` 0037; Phill – gate guards `-020` 0042; Phill – Valhal `TX-ASC-20261126-020` 0062; Phill – Duskleaf `TX-ASC-20261126-017` 0012; Phill – temporal alchemy `TX-ASC-20261126-017` 0032; Phill – Minaga `TX-ASC-20261126-013` 0020; Phill – Caleb `TX-ASC-20261126-012` 0038; Phill – Mira and Art `TX-ASC-20261125-038` 0004; Phill – Eve `TX-ASC-20261125-039` 0004; Phill – Library `TX-ASC-20261126-016` 0022; Phill – Tonken and Wardens `TX-ASC-20261125-037` 0002.
-**Merges and losses:** `-020` 0031 two 2,048-thread bodies split for the gate (4,096 threads, inferred from Phill – Valhal, now 192,828); a hot-chocolate body merged back (`-013` 0015). No bodies lost; 412 bodies.
+## Rotated MERGED records (`ALT-INDEX-20261128-045` through `ALT-SYNC-20261128-168`)
+Preserved verbatim in `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261128-168.md` (Git blob `1c7ffe040764f09032cf60b53ca4e74a885a78a5`). Covers 28 Nov: Liar's Hand, Bill and Hilda, the family evening, the Multiversal Games and the gate bet, with checkpoint `ALT-CP-20261128-077` (historical, not a resume point).
 
-## ALT-SYNC-20261128-168 — Export "Branch Pathweave Connected" (28 Nov)
-**Status:** PARTIAL. Next sequence `078`.
-**Present:** Phill, Umbra, Valdemar, Gudrun, Jake, Artemis, Caleb, Maja, Adam, Mira, Art, Eve, Novi and Aven.
-**Resume:** Valhal; see `00_CURRENT_STATE.md` for the roster (491,520 threads, 412 bodies) and the exact endpoint.
+## ALT-INDEX-20261129-046 — Valhal shopping: Umbra's second True Blessing, Freya and Hakon, and Halvard
+**Status:** MERGED by `ALT-SYNC-20261129-169`.
+**Source:** `TX-ASC-20261129-001`..`-010` (447 msgs; callbacks 343–348). `EXP-ASC-0279`..`0289`; no fights.
+- [progression] Chosen of Umbra beside Aeon (non-exclusive patronage by Eidolon adaptation); [True Blessing of Umbra]; title [Chosen Beyond Singularity] (+10 all, +10% all; applied in `02` §1.2 Reconciliation 5: native 3,597,539 → 3,702,736, effective 3,657,756 → 3,762,953); skill [The Shadow Cast by All Things] (`02` §1.8d, §1.24).
+- [economy] UC93 90bn → 69,675,100,000 (PAY-001..003 at 98 MC per UC93); MC 750bn; materials 275.42tn → 277,908,655,000,000 MC (nine lots traded, 14 added; `finances/`); 8bn MC deposit unpaid (PEND-001).
+- [world] Freya, Hakon and Halvard; the Mantle of Harmonious Discord (new item lore); Gudrun's three establishments; the loom and pyjama projects (`reference/phill/Phill_Crafting_Projects.md`).
+- [corrections] Villy and Aeon present; Aeon is Phill's patron, Villy Jake's; Aven is an apprentice, not an expert (`08`).
 
+## ALT-CP-20261129-078 — Halvard's private fitting room; Phill's bodies spread across twelve places
+**Status:** MERGED by `ALT-SYNC-20261129-169`. Endpoint: `TX-ASC-20261129-010` msg 0037 (Phill – Umbra's turn). **The only resume point.** `ALT-CP-20261128-077` is historical.
+**Bodies at this checkpoint (focus first):** Phill – Umbra `TX-ASC-20261129-010` 0037 (focus); Phill – Bill `TX-ASC-20261128-018` 0037; Phill – gate guards `TX-ASC-20261128-020` 0042; Phill – Valhal `TX-ASC-20261126-020` 0062; Phill – Duskleaf `TX-ASC-20261126-017` 0012; Phill – temporal alchemy `TX-ASC-20261126-017` 0032; Phill – Minaga `TX-ASC-20261126-013` 0020; Phill – Caleb `TX-ASC-20261126-012` 0038; Phill – Mira and Art `TX-ASC-20261125-038` 0004; Phill – Eve `TX-ASC-20261125-039` 0004; Phill – Library `TX-ASC-20261126-016` 0022; Phill – Tonken and Wardens `TX-ASC-20261125-037` 0002.
+**Merges and losses:** none recorded. Five existing home-domain bodies (then a couple more) were sent to the workshop for pyjamas and fleece (`TX-ASC-20261129-001` 0043, `-002` 0053); allocations unspecified, no change to persistent totals. 412 bodies.
+
+## ALT-SYNC-20261129-169 — Export "Refresh status" (29 Nov)
+**Status:** PARTIAL. Next sequence `079`. Promoted into `00`, `01`, `02` (§1.6, §1.8d, §1.24, A1/A3/A6), `03`, `04`, `05`, `07b`, `08`, `09`, `10`, `finances/` (treasury, journal, reserves, catalogue, assets, expenditure), the Phill, Umbra, Aeon, Aven, Villy, Gudrun and Saelira sheets, new Freya, Hakon and Halvard sheets, the skills reference, the crafting-projects file and the registry.
+**Reconciliation (owner-requested, same day):** `02` §1.2 Reconciliation 5 applies [Chosen Beyond Singularity] (+10 flat, +0.10 to every multiplier): native 3,702,736, effective 3,762,953, pools and recovery rescaled. Functional dossiers for the 14 new materials were added the same day (`finances/07`–`09`). **Still PARTIAL:** older transcript provenance gaps only.
+**Present:** Phill, Umbra, Villy, Aeon, Gudrun, Jake, Artemis, Caleb, Maja, Adam, Mira, Art, Eve, Novi, Aven and Halvard.
+**Resume:** Halvard's private fitting room; see `00_CURRENT_STATE.md` for the roster (491,520 threads, 412 bodies) and the exact endpoint.

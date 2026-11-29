@@ -172,3 +172,6 @@ Phill discarded the first generated Villy arrival; the corrected replay controls
 
 ## 27 November — ALT-SYNC-20261127-166
 - Danced with his daughter; Phill teaches him to dance; received the indescribable pebble ('can't describe it') for the Order; sent his family home during the attack. Callbacks 331–334.
+
+## 29 November — ALT-SYNC-20261129-169
+- Present at Valhal (not omitted); Jake's patron, not Phill's. Gave in to Aven's slippers, ordered Mythical pyjamas (dark green, snakes in top hats) for himself, Aven and Saelira, and bought Aven a miniature loom at ten percent off. "It's an Order" (Chapter 995). Callbacks 343–348.

@@ -39,6 +39,9 @@ locations:
   - {id: LOC-art-dress-shop, name: a dress shop, aliases: [the dress shop], kind: venue, status: unstated, source: "TX-ASC-20261124-030", note: "Shop not named; location unstated."}
   # ---- Valhal
   - {id: LOC-valhal, name: Valhal, aliases: [Valhal city, the capital of Valhal], kind: city, status: established, source: "valhal/00_VALHAL_INDEX.md; TX-ASC-20261125-005.."}
+  - {id: LOC-freyas-shop, name: Freya and Hakon's shop, aliases: [Freya's shop, Freya's boutique, the tailor's shop], parent: LOC-valhal, kind: building, status: established, source: "TX-ASC-20261129-001..006"}
+  - {id: LOC-halvards-shop, name: Halvard's shop, aliases: [Halvard's, Halvard's workshop, Halvard's establishment, the leatherworker's shop], parent: LOC-valhal, kind: building, status: established, source: "TX-ASC-20261129-006..010"}
+  - {id: LOC-halvards-fitting-room, name: Halvard's private fitting room, aliases: [the private fitting room, Halvard's private workshop, the fitting room at Halvard's], parent: LOC-halvards-shop, kind: room, status: established, source: "TX-ASC-20261129-006; -010"}
   - {id: LOC-valhal-great-gate, name: the Great Gate, aliases: [Valhal's Great Gate, Valhal Gate, the gates of Valhal], parent: LOC-valhal, kind: area, status: established, source: "TX-ASC-20261125-003; -005"}
   - {id: LOC-hearth-quarter, name: the Hearth Quarter, aliases: [Hearth Quarter], parent: LOC-valhal, kind: district, status: established, source: "TX-ASC-20261125-007"}
   - {id: LOC-iron-quarter, name: the Iron Quarter, aliases: [Iron Quarter], parent: LOC-valhal, kind: district, status: established, source: "TX-ASC-20261125-009"}

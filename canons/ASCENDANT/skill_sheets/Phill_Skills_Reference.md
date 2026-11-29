@@ -72,6 +72,7 @@
 | [\[The Self-Sown Voice\]](#the-self-sown-voice) | Unique | Bloodline (Forged) |
 | [\[The Thousandfold Soul\]](#the-thousandfold-soul) | Unique | Bloodline (Forged) |
 | [\[Shroud of the Primordial\]](#shroud-of-the-primordial) | Divine | Title ([Holder of a Primordial's True Blessing]) |
+| [\[The Shadow Cast by All Things\]](#the-shadow-cast-by-all-things) | Divine | Blessing of Umbra (29 Nov) |
 | [Nascent Personal Authority — Principle-Bound](#nascent-personal-authority) | System recognition, not a skill | Phill's own standing |
 
 Class: [Assassin of the Unseen Conclusion] (A-grade, level 500). Profession: [Maker of Independent Foundations] (A-grade, level 500). Race: [Eidolon (A)] (level 500). Bloodlines: [Sovereign of the Hunt], [The Self-Sown Voice] and [The Thousandfold Soul]. Blessing: True Blessing of Aeon Clok.
@@ -529,6 +530,17 @@ Race: [Eidolon (A)] (level 500; Perfect Evolution 21 Nov; Human (B) before). **[
 
 - **Does:** a Primordial-level veil over his Records and status that strongly obstructs appraisal, divination and karmic tracking; scales with Willpower. It is also a presentation layer: each field (Race, Level, Blessing depth, Patron, identity name) can be blocked, permitted or substituted with a different valid answer (for example presenting "Vex — Fox — Level 119"). Granted with the title [Holder of a Primordial's True Blessing] (Aeon Clok).
 - **Limits:** strong obscuration, not absolute invisibility or perfect privacy. Level spoofing is bounded by grade plausibility: cross-grade lies are resisted. It hides karma and relationships from tracking but does not stop them forming.
+
+[↑ Back to index](#quick-index)
+
+---
+
+## The Shadow Cast by All Things
+
+**From Umbra's True Blessing** · **Rarity:** Divine · gained 29 Nov (`TX-ASC-20261129-004` 0020)
+
+- **Does:** "Not all shadows are cast by light. All things that possess form, meaning, or existence may cast a shadow." Lets him perceive and give shadow-form to the legitimately accessible structure of physical and non-physical phenomena, including magic, spatial architecture and abstract workings; such shadows can be made independently interactive so properties and relationships can be explored without altering the source.
+- **Limits:** fidelity depends on his perception, understanding and available Records. A shadow is not its original and gives no inaccessible knowledge, stolen Authority or independent copies of unique powers. Not yet used on page.
 
 [↑ Back to index](#quick-index)
 

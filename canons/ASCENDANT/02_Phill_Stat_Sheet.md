@@ -4,7 +4,7 @@
 
 **Use this file:** Part A is a one-page current reference (read this first). Section 1 is the full current mechanical state. Section 2 points to the history file; the older chronological log is in `reference/phill/Phill_Stat_Sheet_History.md`. If a number in Part A and a number elsewhere disagree, Part A and §1.2 are current; older figures are marked historical.
 
-**Currency:** values were last reconciled on 21 Nov 2026 (A-grade; §1.2). The B-grade Race, Bloodline, audit, [Crafter of Unbound Worth], [Inheritance Without Possession] and Troublebug facts of 1–2 Nov were folded into this sheet on 2 Nov and are history now. The last complete safe-canon sync is `ALT-SYNC-20261022-033` (the validator checks this ID); later syncs are partial only for older source gaps. Dated change notes and older tables are in `reference/phill/Phill_Stat_Sheet_History.md`.
+**Currency:** values were last reconciled on 29 Nov 2026 (A-grade; §1.2 Reconciliation 5). The B-grade Race, Bloodline, audit, [Crafter of Unbound Worth], [Inheritance Without Possession] and Troublebug facts of 1–2 Nov were folded into this sheet on 2 Nov and are history now. The last complete safe-canon sync is `ALT-SYNC-20261022-033` (the validator checks this ID); later syncs are partial only for older source gaps. Dated change notes and older tables are in `reference/phill/Phill_Stat_Sheet_History.md`.
 
 **Personal financial authority:** the owner established Phill's opening personal treasury on 28 Nov 2026. See [finances/00_PERSONAL_TREASURY.md](finances/00_PERSONAL_TREASURY.md) for current balances and [transaction ledger](finances/01_TRANSACTION_LEDGER.md) for reconciled movements. This is separate from System attributes, Vex Inc funds and the saved scene; no currency or resources duplicate across bodies.
 
@@ -45,6 +45,7 @@
   - [1.21 Sovereignty of Choice and the 26 Nov progression](#121-sovereignty-of-choice-and-the-26-nov-progression)
   - [1.22 External authority severed; the attempt of 27 Nov](#122-external-authority-severed-the-attempt-of-27-nov)
   - [1.23 28 November additions](#123-28-november-additions)
+  - [1.24 29 November additions: a second patron](#124-29-november-additions-a-second-patron)
 - [SECTION 2 — History](#section-2--history)
 
 ---
@@ -59,7 +60,7 @@
 | Class | **Assassin of the Unseen Conclusion — A-grade — Level 501** (500 → 501 by Authority, 26 Nov) |
 | Profession | **Maker of Independent Foundations — A-grade — Level 541** (500 → 501 by Authority; +10 for [The Sovereign Inheritance]; +30 for a Divine-grade elixir, 26 Nov) |
 | Bloodline | **[Sovereign of the Hunt]** (Unique, B-grade evolution); **[The Self-Sown Voice]** (Unique Forged, 20 Nov); **[The Thousandfold Soul]** (Unique Forged, 22 Nov) |
-| Blessing / Divine | True Blessing of Aeon Clok; Chosen of Aeon Clok |
+| Blessing / Divine | True Blessing of Aeon Clok and **True Blessing of Umbra** (29 Nov); Chosen of Aeon Clok and **Chosen of Umbra** (§1.8d) |
 | Affinities | Shadow / Darkness; Desolation |
 | Combat profile | Bow and paired short swords, about 50/50 |
 | Transcendences | 11 ([That Which Was Shall Be Again] added 26 Nov, §1.21; Hunter's Answer, Desolation of Connection, Convergence of the Relentless Hunt, Precognative Analysis, Wounds the Soul Remembers, Identify Beyond Names, The Hunt Answers All Opposition, Instincts of the Unwritten Hunt, Stride Through Cause and Connection, **The Forged Origin** (20 Nov)) |
@@ -81,18 +82,18 @@
 
 | Attribute | Native | Equipment | **Effective** | Multiplier |
 |---|---:|---:|---:|---:|
-| Strength | 375,642 | +6,190 | **381,832** | ×3.35 |
-| Agility | 381,832 | +0 | **381,832** | ×3.45 |
-| Endurance | 395,342 | +1 | **395,343** | ×3.45 |
-| Vitality | 381,831 | +0 | **381,831** | ×3.55 |
-| Toughness | 342,688 | +54,026 | **396,714** | ×3.35 |
-| Wisdom | 424,926 | +0 | **424,926** | ×3.36 |
-| Intelligence | 416,363 | +0 | **416,363** | ×3.45 |
-| Perception | 442,135 | +0 | **442,135** | ×3.45 |
-| Willpower | 436,780 | +0 | **436,780** | ×3.46 |
-| **Total** | **3,597,539** | **+60,217** | **3,657,756** | |
+| Strength | 386,890 | +6,190 | **393,080** | ×3.45 |
+| Agility | 392,935 | +0 | **392,935** | ×3.55 |
+| Endurance | 406,837 | +1 | **406,838** | ×3.55 |
+| Vitality | 392,623 | +0 | **392,623** | ×3.65 |
+| Toughness | 352,952 | +54,026 | **406,978** | ×3.45 |
+| Wisdom | 437,607 | +0 | **437,607** | ×3.46 |
+| Intelligence | 428,467 | +0 | **428,467** | ×3.55 |
+| Perception | 454,986 | +0 | **454,986** | ×3.55 |
+| Willpower | 449,439 | +0 | **449,439** | ×3.56 |
+| **Total** | **3,702,736** | **+60,217** | **3,762,953** | |
 
-Pools (native only): Health 3,818,310 (Vitality ×10); Mana 5,311,575 (Wisdom ×12.5); Stamina 4,546,433 (Endurance ×11.5). Levels 26 Nov: Race 521, Class 501, Profession 541; attributes reconciled 26 Nov (§1.2). Equipment attributes are not multiplied by the percentage stack. Method, assumptions and history: §1.2 (reconciled 21 Nov; the 2 Nov B-grade reconciliation is in `reference/phill/Phill_Stat_Sheet_History.md`).
+Pools (native only): Health 3,926,230 (Vitality ×10); Mana 5,470,088 (Wisdom ×12.5); Stamina 4,678,626 (Endurance ×11.5). Levels 26 Nov: Race 521, Class 501, Profession 541; attributes reconciled 29 Nov for [Chosen Beyond Singularity] (§1.2, Reconciliation 5). Equipment attributes are not multiplied by the percentage stack. Method, assumptions and history: §1.2 (reconciled 21 Nov; the 2 Nov B-grade reconciliation is in `reference/phill/Phill_Stat_Sheet_History.md`).
 
 ### A3. Titles with numbers
 
@@ -105,6 +106,7 @@ Pools (native only): Health 3,818,310 (Vitality ×10); Mana 5,311,575 (Wisdom ×
 | [Divine Prodigy] | +1,000 all, +30% all |
 | [Nevermore All-Star Challenger] | +300 all, +5% all |
 | [Holder of a Primordial's True Blessing] | +5 all, +10% all |
+| **[Chosen Beyond Singularity]** (29 Nov) | +10 all, +10% all (applied in §1.2 Reconciliation 5) |
 | [Prodigious Slayer of the Mighty] | +10% all |
 | [Bloodline Patriarch] | +15 Vitality, +10% Vitality |
 | [Challenger of Primordials] | +250 Per, +250 Will, +200 Wis, +150 Agi, +150 Tough |
@@ -114,7 +116,7 @@ Pools (native only): Health 3,818,310 (Vitality ×10); Mana 5,311,575 (Wisdom ×
 | [Catalyst of the Unbound Legacy] | +150 Wis, +100 Per, +100 Will |
 | Others (no or small numbers) | Full list in §1.6 |
 
-Percentage stack: base ×3.35 (10 + 30 + 10 + 5 + 30 + **150** percent, the last from [Godslayer]). Racial skills ([Adaptive Spirit of Man], [Curious Spirit of Man]) add +10% to six attributes: Agility, Endurance, Intelligence, Perception ×3.45; Vitality ×3.55 (also [Bloodline Patriarch]); Willpower ×3.46 (also [A Promise Made Structural]); Wisdom ×3.36 (also [Maker of a Door for Two]); Strength and Toughness ×3.35.
+Percentage stack: base ×3.45 (10 + 30 + 10 + 5 + 30 + **150** + **10** percent; the 150 from [Godslayer], the last 10 from [Chosen Beyond Singularity], 29 Nov). Racial skills ([Adaptive Spirit of Man], [Curious Spirit of Man]) add +10% to six attributes: Agility, Endurance, Intelligence, Perception ×3.55; Vitality ×3.65 (also [Bloodline Patriarch]); Willpower ×3.56 (also [A Promise Made Structural]); Wisdom ×3.46 (also [Maker of a Door for Two]); Strength and Toughness ×3.45.
 
 ### A4. Skills at a glance
 
@@ -181,7 +183,24 @@ Percentage stack: base ×3.35 (10 + 30 + 10 + 5 + 30 + **150** percent, the last
 
 ### 1.2 Attributes (reconciled 21 Nov)
 
-**Reconciliation 4 (26 Nov; levels from `TX-ASC-20261126`, per-level growth established on page).** Starting from the 21 Nov natives divided by their multipliers, the 26 Nov level gains are added: **Race +21 levels** (the Eidolon per level: Strength +144, Agility +180, Endurance +144, Vitality +162, Toughness +162, Wisdom +216, Intelligence +216, Perception +234, Willpower +270, Free Points +432; 2,160 a level, `TX-ASC-20261121-023`), **Class +1 level** (Perception +490, Agility +420, Willpower +370, Intelligence +220, Strength +200, Toughness +160, Endurance +150, Free Points +150) and **Profession +41 levels** (Wisdom +430, Willpower +400, Intelligence +350, Perception +340, Toughness +250, Endurance +240, Free Points +150 a level). That is **15,372 Free Points** (21 × 432 + 150 + 41 × 150), allocated to level out the stats as before: the lowest three took them (Strength 6,145, Agility 3,788, Vitality 5,439), bringing Strength, Agility and Vitality to an effective **381,832**; the other six already exceed that from their level gains. The multipliers are unchanged. **Equipment** is unchanged (+60,217; Toughness +54,026, Strength +6,190), so Toughness and Endurance now sit slightly above the common level. **Unspent Free Points: 0.**
+**Reconciliation 5 (29 Nov; owner-requested, for the title [Chosen Beyond Singularity]).** Same method as Reconciliations 3 and 4: each attribute's base-plus-gains from Reconciliation 4 gets the title's **+10 flat before the multiplier**, and every multiplier rises by **+0.10** (the title's +10% all stats, additive in the stack, §A3). Native = (base + gains + 10) × new multiplier. There are no new levels, so **no new Free Points**; equipment is unchanged (+60,217, Toughness +54,026, Strength +6,190). Reconciliation 4's inputs reproduce its published natives exactly, so only the title's effect changes. The stats are therefore no longer perfectly levelled (Strength, Agility and Vitality effective now 393,080, 392,935 and 392,623, a spread of 457) because the multipliers differ by attribute; no Free Points were re-allocated. Total change: **+105,197 native**.
+
+| Attribute | Base + gains (Rec. 4) | Plus 10 flat | New multiplier | **Native** | **Equipment** | **Effective** | Change in native |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Strength | 112,132 | 112,142 | ×3.45 | 386,890 | +6,190 | **393,080** | +11,248 |
+| Agility | 110,676 | 110,686 | ×3.55 | 392,935 | +0 | **392,935** | +11,103 |
+| Endurance | 114,592 | 114,602 | ×3.55 | 406,837 | +1 | **406,838** | +11,495 |
+| Vitality | 107,558 | 107,568 | ×3.65 | 392,623 | +0 | **392,623** | +10,792 |
+| Toughness | 102,295 | 102,305 | ×3.45 | 352,952 | +54,026 | **406,978** | +10,264 |
+| Wisdom | 126,466 | 126,476 | ×3.46 | 437,607 | +0 | **437,607** | +12,681 |
+| Intelligence | 120,685 | 120,695 | ×3.55 | 428,467 | +0 | **428,467** | +12,104 |
+| Perception | 128,155 | 128,165 | ×3.55 | 454,986 | +0 | **454,986** | +12,851 |
+| Willpower | 126,237 | 126,247 | ×3.56 | 449,439 | +0 | **449,439** | +12,659 |
+| **Total** | | | | **3,702,736** | **+60,217** | **3,762,953** | **+105,197** |
+
+**Resource pools (29 Nov, native only):** Health 3,926,230 (Vitality 392,623 × 10); Mana 5,470,088 (Wisdom 437,607 × 12.5, rounded); Stamina 4,678,626 (Endurance 406,837 × 11.5). The Recovery table below is scaled to these.
+
+**Reconciliation 4 (26 Nov, superseded by Reconciliation 5 above and kept as its base; levels from `TX-ASC-20261126`, per-level growth established on page).** Starting from the 21 Nov natives divided by their multipliers, the 26 Nov level gains are added: **Race +21 levels** (the Eidolon per level: Strength +144, Agility +180, Endurance +144, Vitality +162, Toughness +162, Wisdom +216, Intelligence +216, Perception +234, Willpower +270, Free Points +432; 2,160 a level, `TX-ASC-20261121-023`), **Class +1 level** (Perception +490, Agility +420, Willpower +370, Intelligence +220, Strength +200, Toughness +160, Endurance +150, Free Points +150) and **Profession +41 levels** (Wisdom +430, Willpower +400, Intelligence +350, Perception +340, Toughness +250, Endurance +240, Free Points +150 a level). That is **15,372 Free Points** (21 × 432 + 150 + 41 × 150), allocated to level out the stats as before: the lowest three took them (Strength 6,145, Agility 3,788, Vitality 5,439), bringing Strength, Agility and Vitality to an effective **381,832**; the other six already exceed that from their level gains. The multipliers are unchanged. **Equipment** is unchanged (+60,217; Toughness +54,026, Strength +6,190), so Toughness and Endurance now sit slightly above the common level. **Unspent Free Points: 0.**
 
 | Attribute | 21 Nov native | Base (÷ multiplier) | Gains added (26 Nov) | Multiplier | **Native** | **Equipment** | **Effective** |
 |---|---:|---:|---:|---:|---:|---:|---:|
@@ -196,7 +215,7 @@ Percentage stack: base ×3.35 (10 + 30 + 10 + 5 + 30 + **150** percent, the last
 | Willpower | 359,139 | 103,797 | +22,440 | ×3.46 | 436,780 | +0 | **436,780** |
 | **Total** | 3,131,268 | | | | **3,597,539** | **+60,217** | **3,657,756** |
 
-**Resource pools (26 Nov, native only):** Health 3,818,310 (Vitality 381,831 × 10); Mana 5,311,575 (Wisdom 424,926 × 12.5); Stamina 4,546,433 (Endurance 395,342 × 11.5). The Recovery table below is scaled to these; the Health row is scaled from the 21 Nov figure (the house formula's bonus term is not stated).
+**Resource pools (26 Nov, native only; superseded by Reconciliation 5):** Health 3,818,310 (Vitality 381,831 × 10); Mana 5,311,575 (Wisdom 424,926 × 12.5); Stamina 4,546,433 (Endurance 395,342 × 11.5). The Recovery table below is scaled to these; the Health row is scaled from the 21 Nov figure (the house formula's bonus term is not stated).
 
 **Earlier reconciliation (kept as history; superseded by Reconciliation 4):**
 
@@ -229,31 +248,31 @@ Percentage stack: base ×3.35 (10 + 30 + 10 + 5 + 30 + **150** percent, the last
 | Willpower | 77,070 | 39,321 | +64,476 | ×3.46 | 359,139 | +0 | **359,139** |
 | **Total** | 594,917 | | | | **3,131,268** | **+60,217** | **3,191,485** |
 
-**Resource pools (current, native only; 26 Nov):** Health 3,818,310 (Vitality ×10); Mana 5,311,575 (Wisdom ×12.5, rounded); Stamina 4,546,433 (Endurance ×11.5).
+**Resource pools (current, native only; 29 Nov):** Health 3,926,230 (Vitality ×10); Mana 5,470,088 (Wisdom ×12.5, rounded); Stamina 4,678,626 (Endurance ×11.5).
 
 **Resource use and regeneration (house system, native stats; owner-approved 16 Nov 2026):**
 
 | | Health | Mana | Stamina |
 |---|---:|---:|---:|
-| **Maximum** | **3,818,310** | **5,311,575** | **4,546,433** |
-| Calculated from | Vitality 381,831 × 10 | Wisdom 424,926 × 12.5 | Endurance 395,342 × 11.5 |
+| **Maximum** | **3,926,230** | **5,470,088** | **4,678,626** |
+| Calculated from | Vitality 392,623 × 10 | Wisdom 437,607 × 12.5 | Endurance 406,837 × 11.5 |
 | Empty to full | about 24 days | 4.1 h meditating | 3.8 h meditating |
-| Standard potion (one per hour) | 1,145,493 | 1,593,473 | 1,363,930 |
+| Standard potion (one per hour) | 1,177,869 | 1,641,026 | 1,403,588 |
 
 | Recovery | Per second | Per minute | Per hour |
 |---|---:|---:|---:|
-| Health, above 50% | 2.65 | 158.8 | 9,531 |
-| Health, 25% to 50% | 1.99 | 119.1 | 7,148 |
-| Health, below 25% | 1.06 | 63.5 | 3,812 |
-| Mana, awake (including combat) | 121.3 | 7,280 | 436,780 |
-| Mana, asleep | 364.0 | 21,839 | 1,310,340 |
-| Mana, meditating | 364.0 | 21,839 | 1,310,340 |
+| Health, above 50% | 2.72 | 163.3 | 9,800 |
+| Health, 25% to 50% | 2.05 | 122.5 | 7,350 |
+| Health, below 25% | 1.09 | 65.3 | 3,920 |
+| Mana, awake (including combat) | 124.8 | 7,491 | 449,439 |
+| Mana, asleep | 374.5 | 22,472 | 1,348,317 |
+| Mana, meditating | 374.5 | 22,472 | 1,348,317 |
 | Stamina, active or in combat | 0 | 0 | 0 |
-| Stamina, at rest | 109.8 | 6,589 | 395,342 |
-| Stamina, asleep | 329.4 | 19,767 | 1,186,026 |
-| Stamina, meditating | 329.4 | 19,767 | 1,186,026 |
+| Stamina, at rest | 113.0 | 6,781 | 406,837 |
+| Stamina, asleep | 339.0 | 20,342 | 1,220,511 |
+| Stamina, meditating | 339.0 | 20,342 | 1,220,511 |
 
-- **Spending:** 1 Mana unit = 42,493 Mana; 1 Exertion unit = 39,636 Stamina (scaled from the 21 Nov units by Wisdom and by Strength + Agility). Fighting without skills costs 55.05 Stamina a second, 3,303 a minute, 198,180 an hour.
+- **Spending:** 1 Mana unit = 43,761 Mana; 1 Exertion unit = 40,806 Stamina (scaled from the 26 Nov units by Wisdom and by native Strength + Agility). Fighting without skills costs 56.67 Stamina a second, 3,400 a minute, 204,028 an hour.
 - **Health when hurt:** slower, as the table shows. Sleep and meditation do not speed it up.
 - **Assumptions:** basic Meditate (× 3); none of Phill's own skills are applied; normal mana density.
 - **Rules, costs and potions:** `character_sheets/system_profiles/00_RESOURCE_SYSTEM_HOUSE_RULE.md`.
@@ -595,6 +614,7 @@ The recursive structure has no predetermined final layer, although the intensity
 | [Catalyst of the Unbound Legacy] | +150 Wisdom, +100 Perception, +100 Willpower. |  
 | [Challenger of Primordials] | +250 Perception, +250 Willpower, +200 Wisdom, +150 Agility, +150 Toughness. |  
 | [Holder of a Primordial's True Blessing] | +5 all stats, +10% all stats; grants [Shroud of the Primordial (Divine)]. |  
+| [Chosen Beyond Singularity] | **+10 all stats, +10% all stats** (29 Nov; owner-accepted; applied in §1.2 Reconciliation 5). Earned by becoming the Chosen of two gods at once with distinct True Blessings. Its text: "Through the natural development of your existence, you have become the Chosen of two gods simultaneously, sustaining distinct True Blessings without compromising either. May your Path remain your own, however many choose to walk beside it." Does not replace [Holder of a Primordial's True Blessing]. |  
 | [Overprotective Friend] *(newly confirmed, post-original-skill-sheet)* | +5 Perception. Evolved from [Comforting Friend] (Ch. 48, new canon — see Section 2 item 70); explicitly replaces [Comforting Friend]'s benefits rather than stacking with them. |  
 | [Godslayer] | **+25,000 all stats (flat), +150% all stats (permanent additive).** [The Mortal Exception], [The Weight of Godfall], [The Hunt Beyond Heaven]. Earned 21 Nov for killing the Lodestar Matron at B-grade (`FIGHT-ASC-0217`). |
 | [Perfect Evolution (A)] | **+5,940 all stats (flat).** Granted by the 21 Nov Perfect Evolution (Eidolon). |
@@ -681,6 +701,14 @@ Phill is Aeon Clok's **Chosen**, holding [True Blessing of Aeon Clok (Blessing �
 - A tattoo deliberately made persistent can survive after Phill severs his own active connection, remaining as foreign intent on the wearer's body so long as the wearer does not attack that intent with their own.  
 - Phill's latest easiest removal of his own tattoo work no longer requires touch: while nearby, he can sever the relevant connection and wash the remaining construct away with intent. This supersedes the older roughly-five-seconds-of-touch baseline.
 
+### 1.8d Second divine relationship — Umbra (29 Nov)
+
+- **Patron:** Umbra, Mistress of Shadows. Phill holds [True Blessing of Umbra (Blessing – True)] beside [True Blessing of Aeon Clok]; both are System-recognised, independent and unchanged by each other. He is **Chosen of Umbra** and **Chosen of Aeon Clok**. Umbra's reason for choosing him was respect, not engagement: "Walk beside me, darling. Never beneath me." The relationship is as non-subordinate as Aeon's (§1.8) and independent of the engagement, his appointments and his Covenants.
+- **How it works:** no skill or Authority is sustained. Phill adapted his Eidolon nature (via [Potential Without Precedent], reinforced by [Existence of Self-Written Truth]) so a blessing endpoint belongs to each patron relationship, not to a single position. Each patron's Blessing keeps its own karmic connection.
+- **Exclusivity tests:** a second True or Lesser Blessing from the *same* patron redirects into the existing Blessing (the System recognises the pair as already established); a *different* patron's Blessing formed normally but was intercepted at System recognition until the adaptation. Whether capacity is two or unlimited, and how achievement Records are shared between patrons, are **not established**.
+- **Skill [The Shadow Cast by All Things] (Divine, from Umbra's Blessing):** "Not all shadows are cast by light. All things that possess form, meaning, or existence may cast a shadow. Allows the bearer to perceive and give shadow-form to the legitimately accessible structure of physical and nonphysical phenomena, including magic, spatial architecture and abstract workings. Such shadows may be made independently interactive, allowing their properties and relationships to be explored without altering their source. The fidelity of a shadow depends upon the bearer's perception, understanding and the Records available to them. A shadow is not its original and does not confer inaccessible knowledge, stolen Authority or independent copies of unique powers."
+- **Aeon's Blessing** is unchanged and still grants [Shroud of the Primordial]; it survives Phill's severing of external Authority (§1.22) and does not need Aeon to exercise Authority.
+
 ### 1.9 Equipment — current state
 
 **Set frameworks (since CP012):** all seven stored set-effect frameworks are **ON** following the second Umbra spar. The physical pieces remain stored/unworn, and the persistent raw **+60,217** equipment-derived allocation remains active separately. By the round-one wager Phill owns Umbra's knives, but he later dropped them during the post-round-two reconciliation; their exact current physical location/possession is unresolved and must not be invented.
@@ -750,7 +778,7 @@ At Miranda's Haven meeting Phill deliberately used existing presentation/illusio
 
 **Purpose:** A load-bearing living mechanical reference for Phill (Mirael "Mira" Fen's partner). **Section 1 is maintained as the actual current mechanical state; Section 2 preserves chronological progression/history.** Future sessions should not need to layer later sync addenda over a stale Section 1.
 
-**Currency:** Section 1 is the reconciled current state. Mechanical values were last reconciled on 26 Nov (Eidolon (A) 521 / Assassin of the Unseen Conclusion 501 / Maker of Independent Foundations 541; native 3,597,539, effective 3,657,756; §1.2 Reconciliation 4; the 21 Nov values were native 3,131,268, effective 3,191,485); the 2 Nov B-grade figures are in `reference/phill/Phill_Stat_Sheet_History.md`. The Transcendence count is 11 (§1.21) and equipment is unchanged; later sessions added demonstrated technique only (§1.15, `07b`). Older source-coverage gaps remain (listed in the ledger). Dated change notes ("currentization" entries) and superseded tables were moved verbatim to `reference/phill/Phill_Stat_Sheet_History.md`.
+**Currency:** Section 1 is the reconciled current state. Mechanical values were last reconciled on 29 Nov (Eidolon (A) 521 / Assassin of the Unseen Conclusion 501 / Maker of Independent Foundations 541; native 3,702,736, effective 3,762,953; §1.2 Reconciliation 5, 29 Nov; Reconciliation 4 (26 Nov) was native 3,597,539, effective 3,657,756, and the 21 Nov values were native 3,131,268, effective 3,191,485); the 2 Nov B-grade figures are in `reference/phill/Phill_Stat_Sheet_History.md`. The Transcendence count is 11 (§1.21) and equipment is unchanged; later sessions added demonstrated technique only (§1.15, `07b`). Older source-coverage gaps remain (listed in the ledger). Dated change notes ("currentization" entries) and superseded tables were moved verbatim to `reference/phill/Phill_Stat_Sheet_History.md`.
 
 **Source priority used to build this file** (per project instruction, highest to lowest):  
 1. `Phill_Current_Skill_Sheet_AI_Reference.md` — authoritative for the END STATE (Section 1). Every explicit value there is treated as canon and was not recalculated.  
@@ -873,14 +901,21 @@ The four upgrades above are current canon, sourced to on-page resolution and own
 - **Severing external authority:** Phill cut the conceptual connection through which an external authority could impose itself on his own existence (not extended to others). A Divine-grade authority then contested him by consent and produced no effect.
 - **Desolation on an entity:** he consumed the causal existence of the central attacker (Othar) at the reception after offering a choice; he later restored him with [That Which Was Shall Be Again] (price already severed) in a causally sealed space.
 - **Covenants:** he creates temporary, revocable, one-way recollection covenants.
-- **Levels and attributes:** unchanged since 26 Nov (Race 521, Class 501, Profession 541; native 3,597,539).
+- **Levels and attributes:** levels unchanged since 26 Nov (Race 521, Class 501, Profession 541); native 3,597,539 then, since reconciled to 3,702,736 on 29 Nov.
 
 ### 1.23 28 November additions
 **Sources:** `TX-ASC-20261128-001`–`-020`, callbacks 338–342.
 - **Title [A Feast Beyond One's Grade]:** prepared a meal from ingredients above his grade and kept their properties; Profession experience awarded, no level or numeric bonus assigned yet.
 - **Causally actualisable existential transposition:** returning shadow balls (and potential returning weapons).
 - **Authority:** can evolve another willing person's skill by a grade without resistance (Erik's Identify).
-- **Disclosed to Hilda:** Strength 375,642 and Perception 442,135 (native, matching §1.2).
+- **Disclosed to Hilda:** Strength 375,642 and Perception 442,135 (native, matching §1.2 at the time; both have since risen, Reconciliation 5).
+
+### 1.24 29 November additions: a second patron
+**Sources:** `TX-ASC-20261129-001`–`-010`, callbacks 343–348 (`ALT-INDEX-20261129-046`).
+- **Second True Blessing, title and skill:** see §1.8d and §1.6. **[Chosen Beyond Singularity]** (+10 all, +10% all) is **applied** in §1.2 Reconciliation 5 (native 3,597,539 → 3,702,736; effective 3,657,756 → 3,762,953).
+- **Finances:** UC93 now 69,675,100,000 after three payments (`finances/01_TRANSACTION_LEDGER.md`); MC unchanged at 750bn; the material reserves are re-appraised at 277.908655tn MC.
+- **Equipment:** he tried on the A-grade Sacred [Raiment of the Sovereign Thread] (not bought) and bought a waistcoat (midnight blue, silver woodland embroidery with foxes). A professional enchanting loom joined his workshop (`finances/03_PERSONAL_ASSET_REGISTER.md`).
+- **Forms shown to Halvard:** Convergence Aspect, Lattice and Paradox Aspect (§1.17; no change to the forms).
 
 ## SECTION 2 — History
 
