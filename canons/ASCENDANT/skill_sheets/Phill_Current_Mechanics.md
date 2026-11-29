@@ -127,3 +127,9 @@ Do not infer mechanics from descriptive prose when File 02 has an explicit value
 - Levels: Race 521 (average of Class and Profession), Class 501, Profession 541. Attributes reconciled (`02` §1.2, Reconciliation 5, 29 Nov, for [Chosen Beyond Singularity]): native 3,702,736, effective 3,762,953 (Reconciliation 4, 26 Nov: 3,597,539 / 3,657,756).
 - Authority [Sovereignty of Choice] (mature): grants and removes levels (consent; resistance scales with the existing Records), makes constructs into living beings, gives objects inherent properties; consent governs.
 - Transcendence 11 [That Which Was Shall Be Again] restores the dead and unrealised possibilities; price severed. Race level is not independently earned.
+
+## Update — 27–28 November 2026
+- Levels and attributes unchanged through 28 Nov (Race 521, Class 501, Profession 541; native 3,597,539). Reconciliation 5 (29 Nov, [Chosen Beyond Singularity]) raised native attributes to 3,702,736; see the line under "Levels" above.
+- 27 Nov: severed external authority over his own existence (not others); consumed Othar's causal existence and restored him; temporary, revocable one-way recollection covenants (`02` §1.22).
+- 28 Nov: causally actualisable existential transposition; Authority can evolve another willing person's skill by a grade (Erik's Identify); title [A Feast Beyond One's Grade] (no numeric bonus assigned yet) (`02` §1.23).
+- 26 Nov: creation by assertion (Professor Ribbit, objects with inherent properties) and the bloodline craft [The Sovereign Inheritance].

@@ -8,7 +8,7 @@
 
 **Maintenance:** a `[[sync]]` that adds, evolves or re-rates a skill updates the stat sheet first, then this file, in the same commit (`control/00h` §3).
 
-**Current through:** 24 Nov 2026 (owner-approved Sacred evolution of [Shadowed Assembly] into [Architecture of the Shadowbound World]; earlier Wyrmgod-spar evolutions and Thousandfold Bloodline retained).
+**Current through:** 29 Nov 2026 (`02` §1.21–§1.24: the 26–28 Nov sections at the end, plus the 29 Nov Blessing of Umbra entries above); earlier: 24 Nov 2026 (owner-approved Sacred evolution of [Shadowed Assembly] into [Architecture of the Shadowbound World]; earlier Wyrmgod-spar evolutions and Thousandfold Bloodline retained).
 
 ## Quick index
 
@@ -580,3 +580,18 @@ These are inherent abilities or techniques, not skills; they are listed so nobod
 - **[The Hunt That Transcends the Journey]** (Divine; from [Relentless Hunt]): Hunting Momentum accumulates through genuine pursuit and survives interruption, transformation, displacement and method changes; concurrent bodies contribute to the same pursuit.
 - **[That Which Was Shall Be Again]** (Transcendent, the eleventh; from [Repair Through Continuity]): restore the actual existence of anything through its historical, conceptual or causal identity; price severed.
 - **Personal Authority [Sovereignty of Choice]** is mature (not nascent).
+- **Creation by assertion** (Authority; `EXP-ASC-0253`, `-0262`, `-0263`): a shadow ball became a living frog (Professor Ribbit), who can speak, wear clothes and has a level and a fly-catching skill; objects given inherent properties (egg series, motivational pen, reproachful duck, Rock of Valdemar). Consent governs.
+- **Bloodline craft:** [The Sovereign Inheritance] (Caleb, Unique Forged); Phill has designed Dina's, Caleb's and his own Bloodlines. Forging it awarded +10 Profession levels; a Divine-grade elixir created at A-grade awarded +30.
+
+## 27 November (`02` §1.22)
+- **Severing external authority:** Phill cut the conceptual connection through which an external authority could impose itself on his own existence (own existence only, not extended to others). A Divine-grade authority then contested him by consent and produced no effect.
+- **Desolation on an entity:** he consumed the causal existence of the central attacker (Othar) after offering a choice, then restored him with [That Which Was Shall Be Again] (price already severed) in a causally sealed space.
+- **Recollection covenants:** he creates temporary, revocable, one-way recollection covenants.
+
+## 28 November (`02` §1.23)
+- **Causally actualisable existential transposition:** returning shadow balls (and potential returning weapons).
+- **Authority:** can evolve another willing person's skill by a grade without resistance (Erik's Identify).
+- **Title [A Feast Beyond One's Grade]:** a meal from ingredients above his grade that kept their properties; Profession experience awarded, no level or numeric bonus assigned yet. Titles are listed in `02` §1.6, not here.
+
+## In progress (not a held skill)
+- **[The Unborrowed Principle] / Unfinished Token:** simulated results only (10 Nov, `EXP-ASC-0156`); recreation in progress. Not a held skill.
