@@ -9,6 +9,8 @@ In the chess lounge Phill and Umbra continue the private Shadow Umbra interpreta
 
 # Character Bible
 
+**Owner-approved visual reference — 28 November 2026:** Phill is an A-grade Eidolon, assassin and craftsman, not currently a hunter by class. His normal biological facial/body identity is preserved in the six stored reference images; the preferred Elven Manifestation retains pointed ears. See the [visual identity lock](reference/Phill_Visual_Identity_Lock.md) for reference priority and exclusions. The images establish appearance only, not equipment ownership, new powers or story events.
+
 ## Primal Hunter deep time, divine manifestations and quartermaster portrayal — owner correction, 5 November 2026
 
 **Deep time:** One era spans billions of years, with variable length. Villy, Aeon Clok, the Wyrmgod and Valdemar are First-Era Primordials (92+ eras); Umbra is from the Second Universe (91+ eras); Minaga originates in the Third Era (~90 eras). Their ages are hundreds of billions to potentially trillions of years. Goddess Artemis spent more than four eras at the Ninth Circle; her precise birth era/age is unknown. Preserve extreme experience without assuming solemnity, infallibility or omniscience.
