@@ -4,7 +4,7 @@
 
 **Purpose:** the single list of everything Phill has made, designed, promised or written, with each item's rarity, stats and features where canon gives them. A reference layer, not a new authority tier: the canon files cited on each line win any conflict. **Do not invent** stats, names, rarities or mechanics here; "not established" means the story has not said.
 
-**Maintenance:** a `[[checkpoint]]`/`[[sync]]` that starts, changes or finishes a creation or project updates this file in the same commit, after authoritative canon is updated (`control/00h` §3). Phill never maintains it by hand. Reorganised into one file at `ALT-SYNC-20261101-071`.
+**Maintenance:** a `[[checkpoint]]`/`[[sync]]` that starts, changes or finishes a creation or project updates this file in the same commit, after authoritative canon is updated (`control/00h` §3). Phill never maintains it by hand. Reorganised into one file at `ALT-SYNC-20261101-071`; per-sync addenda were folded into Parts 1–10 on 29 Nov 2026 (no dated sync sections remain; source IDs stay in each line).
 
 **Status words:** **Done** (finished on page) · **Done off-screen** (owner ruling) · **Active** (being worked on or tested) · **Promised** · **Proposed** · **Stalled**. **OOC design-only proposals** are explicitly identified and do not establish in-world decisions, commitments or item possession.
 
@@ -49,19 +49,19 @@
 | Personalised sevens | Jake Thayne, Caleb, Umbra, Sable | Card illusions on real cards | Done |
 | Prototype Vex Plush Number One | Mira | Not established | Done |
 | Kobayashi Maru assessment | Phill's lesson | Scenario design | Done (Umbra 100/100) |
-| Time-perware | Phill (with Aeon, Mira) | Not established | Stalled |
+| Timeperware (stasis tupperware) | Phill (with Aeon, Mira) | Not established | Built (26 Nov); a second container under construction |
 | Enchanted pajamas | Phill, Umbra, Jake Thayne, Caleb | Not established | Promised |
 | Chocolate cake for Varun's tea | Keth Varun's tea | — | Decorated; delivery pending |
-| **The Good Apron** (crafting apron; design finalised OOC) | Phill | **Legendary** (intended) | Proposed — approved design; not made in canon |
+| **The Good Apron** (crafting apron; design finalised OOC) | Phill | **Legendary** (intended) | Existing — shown as his usual crafting apron (16 Nov); intended rarity unconfirmed |
 | **Black Meridian** | Siege operators / future Phill project | Divine (target) | Proposed — OOC design only; unbuilt |
 | **The Last Whisper** | Specialist assassin / possible Court candidate | Divine (target) | Proposed — OOC design only; unbuilt |
 | **Crownbreaker** | Heavy assault specialist | Divine (target) | Proposed — OOC design only; unbuilt |
 | **Murder of Crows** | Elite assassin / multi-target specialist | Divine (target) | Proposed — OOC design only; unbuilt |
 | **Veil of the Unnamed** | Court operatives, pending Umbra's consideration | Sacred (target) | Proposed — OOC design only; unbuilt |
 | **Blackroom Stakes** | Court teams, pending Umbra's consideration | Mythical (target) | Proposed — OOC design only; unbuilt |
-| **Second Exit** | Court operatives, pending Umbra's consideration | Sacred (target) | Proposed — OOC design only; unbuilt |
+| **Second Exit** | Court operatives, pending Umbra's consideration | Sacred (target) | Prototype — early testing; fail-safe, backup anchors; testing plans with Villy (16 Nov) |
 | **Moth-Eaten Key** | Court infiltration teams, pending Umbra's consideration | Mythical (target) | Proposed — OOC design only; unbuilt |
-| **Gravedust** | Court infiltration teams, pending Umbra's consideration | Legendary (target) | Proposed — OOC design only; unbuilt |
+| **Gravedust** | Court infiltration teams; Umbra holds it for forensic trials | Legendary (target) | Done (finished 16 Nov) |
 | **Hat of Plausible Deniability** | Phill / whimsical demonstrations | Sacred (target) | Proposed — OOC design only; unbuilt |
 | **Operation Quackpocalypse** | Phill / deliberately ridiculous field support | Mythical (target) | Proposed — OOC design only; unbuilt |
 | **Tea Break Contingency** | Phill / squad support | Legendary (target) | Proposed — OOC design only; unbuilt |
@@ -69,7 +69,7 @@
 | **The Quiet Between Hunts** | Umbra; private wedding gift concept, not committed or presented | Divine (target) | Proposed — OOC design only; unbuilt |
 | **Waystone Array** | Future transport infrastructure / possible authorised recipients | Sacred (target) | Proposed — OOC design only; unbuilt |
 | **The Wandering Forge** | Phill, potential long-term personal crafting project | Divine (target) | Proposed — OOC design only; unbuilt |
-| **Kestrel** | Phill / assassin or specialist hunter | Mythical (target) | Proposed — OOC design only; unbuilt |
+| **Kestrel** | Phill / assassin or specialist hunter; intended for Court use | Mythical (target) | Active — almost finished; Jake's first performance check passed; final testing and copies to come (16 Nov) |
 | **Twin Verdict** | Phill; only if he chooses to reforge his present blades | Divine (target) | Proposed — OOC design only; unbuilt |
 
 | **Vanguard Shortsword** (VX-VG-006-P001) | Vex Inc project / Phill | Not established; Legendary D-grade proposed | Done off-screen (owner ruling, 24 Nov); presented 25 Nov as Epic, 2.4m MC |
@@ -83,8 +83,93 @@
 - **Original signature bow** (name intentionally left open) — made at E-grade from the remains of a Unique Lifeform (earned [Crafter of the Unique]); reforged through D-grade into **Mythical** (earned [Myth Originator]); keeps evolving through C-grade. Extreme draw strength. It was badly damaged during the Floor-100 period; Phill's successor is [Troublebug] (above), and this bow was kept intact, badly damaged and itself, not consumed. **Repair plan (ALT-SYNC-20261104-089):** restore it as itself, keep the visible damage and history, make it whole again and give it a place in his workshop; never named ("my bow" for about 50 years when Charlie asked). Not started. Source: `02_Phill_Stat_Sheet.md` §1.9; ALT-SYNC-20261005-004.
 - **Paired short swords** — personally crafted, complementary: one Desolation-oriented (magical reinforcement, armour, barriers, persistent effects, regeneration), one Shadow-oriented (speed, misdirection, concealed attacks, unusual angles); built for fast bow/blade switching. Source: `02_Phill_Stat_Sheet.md` §1.9.
 - **Hunting armour** — personally crafted, lightweight C-grade; priority mobility > magical resistance > environmental resistance > physical protection. Source: §1.9.
-- **Phasing armour → [Odyssey Suit] (Divine, Soulbound)** — full record under "Odyssey Suit" below (owner, `ALT-SYNC-20261104-092`). Earlier history: separate equipment worn under his shadow armour (the shadow armour itself is a manual skill); a prototype intent-locked, selective covered-region phasing armour that phases at the point of contact so an arrow passes through. **Now finished and Divine** (owner, `ALT-SYNC-20261104-089`): worn daily under his clothes; principle survival; reacts to intent; unnamed. No demonstration offered (an offer in the export was removed at owner request, `ALT-SYNC-20261104-091`). Source: `07b_Mechanics_Reference.md` (ALT-SYNC-20261022-032, ALT-CP-20261018-023).
+- **Phasing armour → [Odyssey Suit] (Divine, Soulbound)** — full record under "[Odyssey Suit] — full record" below (owner, `ALT-SYNC-20261104-092`). Earlier history: separate equipment worn under his shadow armour (the shadow armour itself is a manual skill); a prototype intent-locked, selective covered-region phasing armour that phases at the point of contact so an arrow passes through. **Now finished and Divine** (owner, `ALT-SYNC-20261104-089`): worn daily under his clothes; principle survival; reacts to intent; unnamed. No demonstration offered (an offer in the export was removed at owner request, `ALT-SYNC-20261104-091`). Source: `07b_Mechanics_Reference.md` (ALT-SYNC-20261022-032, ALT-CP-20261018-023).
 - Phill has never used attribute-granting equipment; the seven stored set frameworks were **purchased**, not made (§1.9).
+
+#### [Odyssey Suit] (Divine, Soulbound) — full record
+**[Odyssey Suit] (Divine)**: a Divine suit of armour created by Phill. It is designed around the principle that survival should never depend upon anticipating every possible danger. Developed from his experimental phasing equipment, it combines selective intangibility, restorative state preservation, emergency stabilisation and wearer-defined contingencies into one survival system. Phill wears it daily under his clothes and under his shadow armour (the shadow armour remains a separate manual shadow skill).
+
+The armour responds to the wearer's intent without needing conscious activation. It has no independent authority to make decisions on the wearer's behalf and runs automatic responses only where they are specifically authorised.
+
+**Resistance to interference (owner clarification, `ALT-SYNC-20261105-093`):** the suit resists or ignores magical interference with any of its functions (suppression, dispelling, disruption, blocking, tampering) **unless that interference is backed by Authority**. Only Authority-backed interference can stop or override it. This is why a god (or anyone exerting sufficient Authority) could get past it with effort, while lesser magic cannot.
+
+The suit keeps a protected reference of its wearer's physical condition, so it can restore damaged structures within its available capacity. An independent energy reserve powers it when the wearer's own resources are unavailable.
+
+As a final contingency, it may try to return its wearer to a previously established anchor through a valid spatial connection, provided the destination is still accessible and the transfer can overcome opposing influences.
+
+*The Odyssey Suit does not guarantee survival, but exists to preserve the possibility of it.*
+
+**Enchantments:** Selective Phasing, Remembered Form, Stasis of Harm, Emergency Reserve, Bound Contingency, Anchor of Return.
+**Requirements:** Soulbound.
+
+##### Capability specifications
+- **Selective Phasing:** precisely controls which physical and magical interactions affect the wearer. Supports partial and full-body intangibility, selective tangibility of limbs and equipment, and continuous intent-driven operation. This was the original prototype's defining ability, refined to Divine quality.
+- **Remembered Form:** keeps a wearer-approved, refreshable physical-state reference. It can negate injuries by restoring the affected bodily structures towards their validated state, without rewinding memories or unrelated changes. Severe damage costs substantially more stored energy. It **cannot reverse established death or restore Truesoul damage**.
+- **Stasis of Harm:** temporarily halts or substantially slows physiological damage, bleeding, toxins and organ failure. It repairs nothing; its purpose is to buy time when restoration is unavailable or not enough.
+- **Emergency Reserve:** a protected, rechargeable energy reserve separate from the wearer's mana pool. It powers the suit when the wearer is exhausted, incapacitated or otherwise unable to. Its capacity is finite, and the wearer can set aside portions for specific emergency functions. **Capacity 1,000,000 Mana, recharging like the Aegis battery** (owner ruling, 16 Nov 2026; see "Aegis and Odyssey Suit — power and battery").
+- **Bound Contingency:** lets the wearer configure conditional responses: triggers, priorities, resource limits and authorised actions. It works while the wearer is unconscious or otherwise incapacitated, but **cannot invent new permissions or override the wearer's established boundaries**.
+- **Anchor of Return (last resort):** keeps a persistent connection to one or more explicitly designated safe destinations. When the wearer or an authorised contingency activates it, the suit tries to move the wearer and their worn equipment to a valid anchor. The connection must stay legitimate and traversable (a destination that no longer exists or can't be reached can't be used). Magical interference **not backed by Authority**, including ordinary magical spatial isolation or anchor-blocking, is resisted or ignored. Only **Authority-backed** interference, such as spatial isolation imposed with superior Authority, can prevent the transfer. It cannot retrieve a wearer from established death. **It costs a substantial portion of the Emergency Reserve** (**about 30%**, `ALT-SYNC-20261105-094`), which keeps it a true last resort rather than a free teleport.
+
+##### How the emergency systems work together
+Example: Phill is incapacitated by an attack that bypassed phasing, and a contingency he configured beforehand runs this sequence:
+1. Critical condition detected; the wearer's preconfigured criteria are met.
+2. **Stabilise:** Stasis of Harm arrests deterioration.
+3. **Restore:** Remembered Form repairs the critical injury if it can.
+4. **Anchor of Return:** attempts the authorised emergency extraction.
+
+The wearer configures this sequence in advance; the suit does not decide what is best.
+
+**Design principle:** *The Odyssey Suit does not decide whether the journey should continue. It ensures that, whenever possible, the wearer retains the opportunity to decide.*
+
+##### Demonstrated in Vale's testing chamber (5 Nov; `ALT-SYNC-20261105-094`, `TX-ASC-20261105-001`, callback 150)
+- **Look:** close-fitting black suit with angular reinforcement at the shoulders, forearms and chest; the hood and mask appear when the outer clothes are removed. Subtle by design and wearable under ordinary equipment.
+- **Control:** follows intent (point-of-impact phasing, phasing out of locked restraints). By intent it ignored all four stages of Vale's suppression lattice, raising priority alerts from stage 3 while still negating.
+- **Power order:** ambient mana first, then the wearer if they choose, then the Emergency Reserve.
+- **Remembered Form in practice:** with the wearer's consent it stores a known-good state and scans passively. On damage within tolerance it restores to the last passive scan; beyond tolerance, to the known-good state. An unrecognised change gets a simplified diagnostic report and the wearer chooses. With **no contingency set** it only stabilises (stops bleeding, poison and so on) and never reverts automatically. Restoration is a state change, not accelerated healing: a severed finger is **"un-cut"** and the detached finger vanishes; destroying the detached part doesn't matter. For a head shot it snapshotted the brain before skull penetration and restored the tissue progressively behind the bullet; cognition and memory were back at baseline.
+- **Stasis of Harm in practice:** with a sword through the heart, the heart kept beating with no further damage or blood loss. Pain is **numbed, not removed** (the heart wound felt like heartburn).
+- **Foreign compounds:** held in stasis, then a **diagnostic panel (Neutralise / Isolate / Authorise)**. "Isolate" extracts a perfectly pure sample into a sealed vial in an **armoured, sterile hip compartment holding 12 vials** (removable) for analysis.
+- **Anchor of Return details:** conscious command or contingency only, never fear; it establishes the connection before spending power. If it fails, it tells the wearer, or a contingency moves to its secondary directive. Cost about **30%** of the reserve. If the reserve is short, a conscious command gets a warning that the suit will be damaged; a contingency proceeds regardless, drawing on **suit integrity**; **more than 5% overdraw needs proper maintenance**.
+- **Efficiency:** the whole test series (several restorations, a fracture, a severed finger, a cardiac injury held in stasis, the head shot, suppression) used about **6% of the reserve with ambient mana, about 10% without**.
+- **Wearer-agnostic design:** anyone could wear one and it would work identically. Phill's own unit is Soulbound; whether issued copies bind to their wearers is **to be decided in a Court meeting** (owner, `ALT-SYNC-20261105-095`).
+
+##### Court standard-issue proposal (`ALT-SYNC-20261105-094`, callback 151)
+Phill offered the Court **identical Odyssey Suits** (with Court customisations) **at material cost**, saying Divine rates would be unaffordable in bulk even for the Court, with **maintenance as an ongoing Vex service** if wanted. He designed it for Umbra's people (DM: "the client was you my love"). Production: **one suit every 3 days** working alone with materials up front (about ten a month). The process is fully documented: a Vale-level craftsman could make the base suit, but the Divine enchantments and programming need Phill. A **time-dilated workshop** from the Court or from his patron would raise effective output. Vale wants to try making the base. **Status: proposed; nothing agreed or commissioned.**
+
+##### Knowledge boundary
+Only **Phill** knows every capability in full. **Vi (Umbra)** and **Vale** watched the full test series and saw the **"ODYSSEY SUIT"** diagnostic panel. **Charlie** has the head-shot video. At the tea, **Varun, Seris, Teren, Lysa, Daren, Eli and Charlie** heard about the injuries survived and that the suit is **Divine**; the proposal was discussed openly. Those who saw the prototype or its point-of-contact phasing (Umbra, Caleb, Mira, Art, Eve, Artemis) know about the phasing, not the Divine suit. Not yet established: the anchor destinations and which contingencies Phill has configured.
+
+##### Emergency Reserve and sustained phasing (owner ruling, 16 Nov 2026)
+
+| Measure | Per second | Per minute | Per hour | Basis |
+|---|---:|---:|---:|---|
+| Emergency Reserve capacity | 1,000,000 Mana | | | ruling: same as the Aegis |
+| Passive recharge | 46.3 | 2,778 | 166,667 | ruling: same rate as the Aegis, in use |
+| **Total draw, fully phased** | **56.3** | **3,378** | **202,667** | the suit's own recharge plus 10 a second from Phill |
+| Covered by the suit's own recharge | 46.3 | 2,778 | 166,667 | |
+| **Taken from Phill** | **10** | **600** | **36,000** | ruling: about 10 a second |
+| Net change in the reserve | 0 | 0 | 0 | stays level while fully phased |
+
+**What it costs Phill:** 10 a second is about **47% of his waking Mana recovery** (21.4 a second), leaving 11.4 a second, so his pool still refills while awake. Against his meditating recovery (64.2 a second) it is 16%. That lands on the "real cost" row of the passive-upkeep table in `02_Phill_Stat_Sheet.md` §1.2, and only while fully phased; partial phasing and idle wear cost much less.
+
+**If supply is cut** (continuous full phasing, 1,000,000 reserve):
+
+| Situation | Net loss from the reserve | Lasts |
+|---|---:|---|
+| Phill supplies his 10 a second | 0 | indefinitely |
+| Phill supplies nothing | 10 a second | 27.8 hours |
+| Suit's own absorption also cut (mana-barren or suppressed area) | 56.3 a second | 4.9 hours |
+
+**Reserve costs** (percentages from the Vale testing, `ALT-SYNC-20261105-094`, applied to 1,000,000):
+
+| Item | Share | Mana | Phill's Mana units (1 = 6,548) | Time to recharge |
+|---|---:|---:|---:|---|
+| Whole test series, with ambient mana | 6% | 60,000 | 9.2 | 0.4 h passive |
+| Whole test series, without ambient mana | 10% | 100,000 | 15.3 | 0.6 h passive |
+| Overdraw that needs proper maintenance | over 5% | 50,000 | 7.6 | |
+| **Anchor of Return** | **about 30%** | **300,000** | **45.8** (37% of Phill's own pool) | 1.8 h passive; 36 min at the off rate |
+| Empty to full | 100% | 1,000,000 | | 6.0 h passive; 2 h at the off rate |
+
+The faster "off" rate is assumed for the Odyssey Suit only when it is taken off or dormant; Phill wears it daily, so it normally recharges at the passive rate. That assumption is not ruled.
 
 ### Made for others
 - **[Aegis of the Unseen Horizon]** — Transcendent, Path-Bound, bound to Jake Thayne (1 Nov). Nano-armour that deploys from a cube or any chosen standby shape (Jake chose a glove); fits any humanoid of reasonable size. Features: adaptive armour; morphic standby form; Hunter's Shroud (invisibility for the suit or suit and wearer); a **true AI** (not a thread) speaking in Phill's voice with his humour, named **Horizon** by Jake on 2 November ("Aegis is the suit. Horizon is you."); powered flight; repulsors; energy katars; energy bow; **+50% reaction speed, speed and strength** while fully deployed, bypassing System equipment limits (about 2 hours on, 2 hours off); adaptive synchronisation that never overrides the bearer; **Jake-Protocol-Omega** (360-degree analysis pulse calibrated to Jake's Bloodline); **restriction level 0** (authorisation Thayne18496Alpha) adds [Precognative Analysis] to the feed; pre-System Earth music archive. Made with Phill's Transcendent skill; built since he met Jake, finished "last week". Earned Phill [Armourer of the Unbound Path] (+500 all, +30% all) and the Originator effect [The Craft Does Not Own the Bearer]. **Power:** own 1,000,000-Mana battery; about 2 hours on at full power, 2 hours off to recharge (owner ruling, 16 Nov 2026; tables in "Aegis and Odyssey Suit — power and battery" below). Source: `TX-ASC-20261101-003`.
@@ -98,6 +183,42 @@
 - **Blue's continuity-substrate cube** — non-combat device that stores Records and supports, without forcing, her forming an independent Truesoul through four voluntary stages ending in "Independent anchoring"; co-designed with Blue; Phill removed from review authority. Led to her Unique Lifeform status and his titles [Namer of the Unique] and [Catalyst of the Unbound Legacy]. Source: glossary; Stat Sheet History item 46.
 - **Prey Seeker's Helm** — Leonard's redesigned helmet; the first confirmed Equipment Path (Nascent-Stable), named from Leonard's own preferences. The earlier helmet carried two hidden single-charge enchantments (a damage shield; a fear-triggered shadow-step escape). Source: glossary; `chapters/Chapter_02…`.
 - **Bruce's equipment line** — flight harness, reinforced chest guard, aerodynamic helmet and mounting point; made off-screen (owner ruling, 29 Oct); no stats. Source: `ALT-SYNC-20261029-059`.
+- **[Crownbranch (Sacred)]** — a livingwood druidic staff (Verdant Conduction, Forest Unbound, Heart of the Grove), Phill's only successful livingwood item (a passion project). **Given to Dina as caretaker,** with his care journal. The wood refused other projects; Phill didn't force it. A mana-crystal diet and an ambient-mana charging device support it (`EXP-ASC-0220`).
+
+#### Aegis of the Unseen Horizon — battery and runtime (owner ruling, 16 Nov 2026)
+
+| Measure | Per second | Per minute | Per hour | Basis |
+|---|---:|---:|---:|---|
+| Battery capacity | 1,000,000 Mana | | | ruling |
+| Recharge while off (like meditating) | 138.9 | 8,333 | 500,000 | ruling: empty to full in 2 h |
+| Passive recharge while on | 46.3 | 2,778 | 166,667 | derived: one third of the off rate |
+| **Draw at full power** | **185.2** | **11,111** | **666,667** | derived: lasts 2 h with passive recharge |
+| Net drain at full power | 138.9 | 8,333 | 500,000 | full-power draw minus passive recharge |
+
+| Timing | Value |
+|---|---|
+| On, at full power | about 2 hours |
+| Off, empty to full | about 2 hours |
+| Break-even | **25% of full power** (46.3 Mana a second); below this the suit never runs down |
+
+**Runtime at partial power** (passive recharge counted):
+
+| Share of full power | Draw per second | Draw per minute | Runtime |
+|---|---:|---:|---|
+| 100% | 185.2 | 11,111 | 2.0 h |
+| 75% | 138.9 | 8,333 | 3.0 h |
+| 60% | 111.1 | 6,667 | 4.3 h |
+| 50% | 92.6 | 5,556 | 6.0 h |
+| 40% | 74.1 | 4,444 | 10.0 h |
+| 30% | 55.6 | 3,333 | 30.0 h |
+| 25% | 46.3 | 2,778 | **indefinite** |
+
+**Scale against Jake (recomputed for B-grade, 24 Nov):** the battery is 1.34 times his maximum Mana (748,984; 1.43 times his C-grade 699,718). Full power (about 187 a second) is about 10 times his awake Mana recovery (18.3 a second) and equals about 2.3 of his Mana units a minute (1 unit = 4,794), which is why the suit needs its own battery. A 2-hours-on, 2-hours-off cycle balances exactly. The function-by-function split of the full-power draw is not set.
+
+
+**Power rulings (shared, Aegis and Odyssey Suit):**
+Owner rulings: the **Aegis has its own Mana battery of 1,000,000** and recharges passively. When turned off it charges as though meditating, which is the 2-hour "off" figure. The suit runs out of charge eventually if not supplemented; the "2 hours on" is how long it lasts at full power. The **Odyssey Suit's Emergency Reserve has the same battery and recharge rate**, and the field report's "passive regen covered it" counted both the suit's own passive absorption and Phill's regeneration, with the suit taking **about 10 Mana a second from Phill** after its own recharge when fully phased. Everything else below is derived from those rulings with the house system in `character_sheets/system_profiles/00_RESOURCE_SYSTEM_HOUSE_RULE.md` [I].
+**Assumption to flag:** the passive recharge while on is taken as **one third of the off rate** (awake versus meditating, as in the house system). If the passive rate should differ, the Aegis full-power draw and the Odyssey figures change with it.
 
 ## Part 3 — Living creations and constructs
 - **Sable** — living shadow-fox tattoo made for Umbra; default state is the tattoo on Umbra's **left shoulder**; steps off as a finger-sized 3D fox by Umbra's will (golden eyes); fox-level instincts, learns simple commands (roll over, paw, come, attack). Not a System item or person. Source: `character_sheets/current/Sable_Character_Sheet.md`; `08` (Sable correction).
@@ -105,6 +226,11 @@
 - **Shadow foxes Fen, Jen and Nora** — Phill's shadow constructs from the Court training (Nora is the "mother"; this Fen is not Artemis's Fen). Source: Umbra and Court records.
 - **Horizon** (the Aegis AI) — a true, emergent artificial intelligence in Phill's voice, Jake's AI companion; named by Jake, who gave it veto rights over the name. It was the AI in Phill's network-synchronisation room: Eve synchronised its two unstable network states, and an identical synchronised backup under the unit meant it was never at risk. Source: `TX-ASC-20261102-012`.
 - **Blue's manifestation architecture** — the safe external-manifestation design that earned [Maker of a Door for Two]; with Blue, the stable "one soul, two perspectives" rebuild ([A Promise Made Structural]). Source: Stat Sheet History items 23-27.
+- **Quill** — persistent shadow kitten folded from his shadow greatsword; untethered, sustained by ambient mana; given to Sylas Orrin, who named him. Done.
+- **Causal puppet "Jake"**: a fully causally consistent illusion of his human self (door, sight, sound, weight, shadows, touch; his grip force redirected for handshakes) that plays chess. Done (demonstrated).
+- **Bram's persistent shadows** (4, via [Interface Without Assimilation]): Bram commands them, can dismiss or disconnect them, and they flag his mistakes. Phill keeps ownership and can reconnect them. Active.
+- **Phoenix-egg causal state** copied from a phoenix egg in his crafting inventory for Jake Thayne's transformation.
+- **Umbral Lotus shadow construct:** Umbra's signature isolated from her relationships.
 
 ## Part 4 — Devices and gadgets
 - **Shadownet translator** — **Active**, built and in Court testing. Shadow device carrying intent as resonance, tuned to Umbra's Shadow Realm so it needs no operator; converts speech to resonance and back for the aware shadows; given to Umbra. Building it upgraded [Shadowed Assembly] Ancient → Legendary. Source: `court_of_shadows/07_…`; `07b`.
@@ -112,6 +238,47 @@
 - **DOUG** — autonomous spherical observation and mapping gadget (configurable highlighting, occlusion limits); boops, darts at and mildly shocks Charlie, guards seats, delivers cookies. Source: covers; `04_Timeline.md`.
 - **Desolation containment devices = [Assassin Trap] (Mythical)** (owner name/rarity, `ALT-SYNC-20261104-089`): lock round a target and project a field negating force, movement and energy; remote or passcode release; secondary Desolation flood only on Phill's activation and safety bypass, mechanically inert otherwise. **[Friendly Assassin Trap] (Mythical)**: version with no Desolation, which he uses for training; one is with Quartermaster Vale for inspection. Earlier description: small triangular devices: threshold momentum removal; a four-device square contained Umbra's attempted escape (including a shadow-realm transition). Release passphrase "please". Hidden mechanics not established. Source: `02_Phill_Stat_Sheet.md` Section 2.
 - **Derek the chair** — mana-constructed chair from Minaga's Labyrinth, named and carried; upgraded with storage pockets and a shadow-lined quick-release sling. Source: glossary.
+- **Phill's demonstration ward** (owner spec "Adaptive Causal Tessellation Ward"): placed anchor objects and a programming/control crystal; separate sensing, decision and enforcement; out-of-band authorisation; **quorum of 2 independent seals**; one-way channels with fault breakers; tessellated cells; five containment states (SECURE / DEGRADED_SECURE / CONTAINMENT_UNVERIFIED / CONTAINMENT_COMPROMISED / STRUCTURAL_COLLAPSE). Demonstrated and tested by Villy in the Order; components collected; designs remain Phill's proprietary IP. Done (demonstrated).
+- **Blue ward-frequency drift orb** — Active prototype, **untested claim**. Small blue orb physically shown to Vi; Phill says it matches single-layer non-modulating ward frequencies then alters them over ~5 minutes, with estimated ~80% applicability. No observed test, working claim, grade, rarity or System description; Phill expressly says no Court ward test. Vi requested controlled trials; the device was returned to Phill (`TX-ASC-20261108-018`–`-019`, `EXP-ASC-0131`).
+- **Red-button beep/boop cube** — Done, shown. Ordinary presses beep, twelfth press boops, following press beeps. No dangerous secondary effect or stats; Vi keeps it permanently (`TX-ASC-20261108-019`, `-022`, `EXP-ASC-0132`).
+- **Dependency-mapping healing device:** third-order dependency display; a formal medical review is planned; schematics, notes and a sample for independent manufacture. Not for profit (`EXP-ASC-0222`).
+- **Memory slime:** inert shape-memory material, synthesised by Phill (`EXP-ASC-0208`). Villy is refining the process.
+- **Mana tools for Aven:** a detecting bracelet, a mana-restriction bracelet, a leech stone, a portable diagnostic device (with operating notes), and a target-profile mana sensor. See `07b`.
+- **Facility intruder storage** (security; see the facility record).
+- **Independent family-home connection for Caleb Thayne — Proposed, not constructed.** Phill says he could set up an exclusively Caleb-keyed, self-activated route to his family and back, under his own control, without Phill accompanying each trip; he claims ordinary nonfollowing, on-demand use, Caleb-controlled irreversible closure until Phill reinstates it, and ward/Divine-boundary bypass. These are **design and capability assertions in conversation**, not the result of a new controlled test or a working installed connection. Caleb wants it **only after consulting his family and establishing secure endpoints, terms and Court/Academy authorisation**, and specifically rejects secret use merely because bypass might go undetected. None of those approvals, the construction, a test or travel occurs in the captured conversation. Source `TX-ASC-20261109-006` msgs 0011–0016, `EXP-ASC-0140`. This note does not supersede or alter any previously established teleport mechanics.
+
+#### Causal and series objects (10 Nov)
+- **Causal reference box:** a causally severed interior, holding a copy of Specimen 001's causal state.
+- **Thousand-year causally separate series** (`EXP-ASC-0150`):
+  - **thousand-year bloom:** fully opened;
+  - **Cradle of Soul's Kindling:** a Desolation-taught soul flame; its nature is not examined;
+  - **Concordance Ingot:** continuous iron-to-crystal transmutation; stable for about an hour.
+- **Beep cubes:**
+  - the 1-in-250 cube (`EXP-ASC-0151`);
+  - the delayed cube, which beeps at a random offset of ±1 s to 3 min, by causal engineering (`EXP-ASC-0152`).
+- **Interface antidote vial:** saline with [Interface Without Assimilation] and a triggered relational connection, which swaps out harmful substances (not ones natural to the drinker). Twelve causally identical copies; Villy keeps one. "Just a flex", not alchemy (`EXP-ASC-0154`).
+- **Shadow formalwear and harmonic music** in Umbra's Realm (`EXP-ASC-0144`).
+
+#### Hearthhold Expedition Pavilion (Mythical) — completed off-screen
+
+**[Hearthhold Expedition Pavilion (Mythical)]**
+
+A spatially compressed expedition shelter contained within a small reinforced metallic cylinder capable of being carried comfortably on an adventurer's belt. Upon activation it unfolds into a fully furnished, extensively warded residence for up to twelve individuals, containing sleeping quarters with twelve individual beds, privacy partitions and personal storage; a kitchen and dining area; a treatment and recovery room with four additional medical beds; bathing and sanitary facilities; and persistent storage chambers. Internal conditions are maintained independently of external conditions. Furnishings, supplies and modifications persist between deployments.
+
+**Enchantments:**
+- **[Hearth Without Foundations]** — deploys without prepared foundations; spatially expanded interior; preserves internal arrangement and contents on compression. Cannot compress while living occupants remain inside.
+- **[Rest of the Weary]** — enhances natural Health, Stamina and Mana recovery for resting occupants; regulates personal environmental preferences and supports restorative sleep.
+- **[Expeditionary Hearth]** — cooking, dining and sanitation facilities; regulates cooking temperatures, purifies water and preserves ingredients; compatible with alchemical cooking and ingredients containing Records.
+- **[Sanctuary of Recuperation]** — sterile treatment environment, injury stabilisation support and enhanced externally administered healing and medicinal treatments; four independently regulated treatment beds.
+- **[Persistent Quartermaster]** — spatially expanded persistent storage, configurable permissions, automated inventory records and adjustable preservation conditions.
+- **[Wards of the Untroubled Hearth]** — interconnected defensive, environmental and spatial wards; detects unauthorised entry attempts, resists hostile energies and hazardous external conditions, and warns authorised occupants of ward deterioration.
+- **[An Ever-Tended Home]** — self-cleaning, gradual structural self-repair and internal regulation using supplied energy and appropriate materials.
+
+*Even those who venture into the most inhospitable corners of the multiverse deserve somewhere comfortable to sleep.*
+
+**Specifications:** compressed cylinder approximately 15 cm long × 6 cm diameter; 750 g; 240 m² interior floor area; 12 residential beds plus 4 treatment beds; 100 m³ persistent storage; 10-second deployment; ambient mana and rechargeable reserves; configurable individual and party access; full furnishing persistence; self-cleaning and self-repair.
+
+**Limits:** no creation of food or medicine, resurrection or absolute protection against stronger entities. Separate from the unbuilt Tea Break Contingency. Crafting date, materials, grade, attribute bonuses and any crafting-related progression are not established. Source: explicit owner ruling in chat, 22 Nov 2026, approving the preceding design as already made.
 
 ## Part 5 — Tattoos, gifts and keepsakes
 - **Tattoos** — Phill creates visual and moving tattoos directly on skin (about 1 second to 5 minutes), removable at range by severing the connection. Artemis kept two (public collarbone Flutter and mobile Flutter) with ownership transferred to her; Jake kept several from the tattoo wager by choice. Source: `07b`; `06_Resolved_Threads.md` items 26, 70.
@@ -119,11 +286,38 @@
 - **Personalised sevens** — card magic on real cards (the faces' appearance altered, cards unchanged): bow seven (Jake Thayne), lightning seven (Caleb), crescent seven (Umbra), fox seven (Sable). Source: `TX-ASC-20261030-003`.
 - **Prototype Vex Plush Number One** — personally Mira's under her compensation agreement. Source: `vex_inc/07_DIVISIONS_BRAND_AND_IP.md`.
 - **THOK-AGEDON** — video montage of Vex hitting Jake in the forehead with arrows. Source: glossary.
+- **Engagement ring (Umbra):** a tiny cut-diamond-shaped **crystallised intent** gem (intent plus authority, amplifying shadow resonance), mounted on a band of pure shadow made with [Shadowed Assembly] and attuned to Phill's shadow frequency. It is meant to let Umbra form a corridor from her Shadow Realm to Phill's location at any distance; it resized itself to her finger. Made on the spot at the Academy bar (`-012` 0020–0023). Untested.
+- **Private library and research facility:** full record in `reference/Phill_Private_Library_and_Research_Facility.md`. It holds the library (about 830,000 books, the Atlas of Inquiry), the Legacy sanctum, 300:1 dilation, two alchemy labs, the hydroponics/botanical room (Eclipseheart Asphodel, Filo, Umbral Lotus), the training room, the workshop, Phill's study and bedroom, and the visitors' family suite.
+- **Project Little Moon:** the shadow-signature construct over the Umbral Lotus; journal handed to Umbra; joint project (`EXP-ASC-0142`).
+- **White Rainbell cultivation** and the **Umbral Lotus with an artificial shadow** are kept in the botanical labs (`reference/Phill_Private_Library_and_Research_Facility.md`; `ALT-SYNC-20261118-147`).
+- **Aven's workshop** and **Team Phen** — see the facility record (`ALT-SYNC-20261116-141`).
+- **Legacy books:** [Legacy of the Relentless Hunter of the Living Principle] (B-grade Class) and [Legacy of the Crafter of Unbound Worth] (B-grade Profession); full Legacies.
+- **Jake's lab ("Project Little Bro")** and **Caleb's family suite**: gifted 9 Nov; designs as in the facility record.
+- **Bowyer records:** three indexed tomes, plus an experiment-reports volume (e.g. EXP-017) and an incident-reports volume; failed entries have red page edges (e.g. V2-F03, the mixed-material limb recovery mismatch).
+- **Offered, not made:** protective jewellery for Maja; ward designs for Caleb's family and parents' homes.
+- **Gifts:** a sticker ("I raised an academic") for Villy and Saelira, and a badge for Phill ("my apprentice is a menace and I couldn't be prouder").
+- **Lab-coated duck plush** for Jake's desk.
+- **Received:** Umbra's personal **insignia of favour** (black metal, silver crescent in the Court insignia, her divine presence; velvet case) and the **magistrate's hat** she made for his duck form. Not his makes.
+- **"Vex wiggle" fox GIF**: made in the Vex admin panel and posted to the Academy group. Done.
+- **The Second Jug**: the interface-controlled sensation buffer given to Umbra (private). Done (demonstrated).
+- **Pasty recipe** ("Ye Olde Pastie Shoppe", his home town's family recipe): Phill's recreation, copied to Bram's kitchen. Done (shared).
+- **Duck-family drawing** (card symbols for the group) — kept by Vi. Done.
 
 ## Part 6 — Scenarios and designs
 - **Kobayashi Maru assessment** — a fixed no-win compound assassination scenario (predesigned lockdown protocol; scored on judgement, command and personnel preservation; pass 70). Umbra scored 100/100. Phill plans to use it in the lesson he teaches. Source: `TX-ASC-20261101-002`.
 - **Soul-space obstacle course (2 Nov)** — the rotating dare game: seven sections built live by the others, one runner, ten minutes, no skills or weapons. Phill's sections: the upgraded training cube (randomised sensory, causal, probability and consequence effects, triggered by how the runner adapts); the "appreciate the scenery" garden and its "don't appreciate" reversal; the nested press-and-hold rooms (the exit opens by holding the door itself); and the network-synchronisation room (two unsynchronised network states of one AI, the correct state an intermediate between them, and a hidden backup). Source: `TX-ASC-20261102-006`, `-007`, `-012`.
 - **Soul-space simulations** used in dares (duck defence, gala, symposium, goat classroom, biscuit fortress) — temporary, not lasting creations. Source: chunks 130-132.
+- **Shadow workshop models** — two permanent shadow miniatures (Vale's workshop as it is and Phill's redesign), left with Vale. Done.
+- **Vhalis simulation** (an autonomous simulated city and operatives) and a multi-perspective briefing document. Done.
+- **Archive proposal** — 9 pages, "Communal, vetted and catalogued Information archive" plus governance; with Seris Veyra for review. Done (writing).
+- **[The Unborrowed Principle] / Unfinished Token:** simulated results only; recreation in progress (`EXP-ASC-0156`).
+- **Legacies:** Records can be added and edited after creation. Work is under way to make the Paths independent of his Transcendences, with Desolation the hardest; the soul flame is the prototype method.
+- **[The Abyss That Remembers You]:** a Divine racial skill presented as his research result (`EXP-ASC-0158`).
+- **Family domain** (Phill, Umbra, Novi): 40 km; mountains, forests, lakes, coast (the Silvermere, Hearth Valley); manor with separate offices; Novi's own grounds; **the Wayhouse** (isolated transit architecture); protections kept apart from daily life; household covenants with equal shared and independent personal authority. Built by about 100 Phill bodies at 300:1 (about ten subjective days so far) with [The First Stone of a Sovereign Work] and [Architecture of the Shadowbound World]. Ecology with three Pantheon Wardens and Tonken; family tree Everroot. `EXP-ASC-0242`, callbacks 311–313.
+- **Profession [Maker of Independent Foundations]** (level 500) with [The First Stone of a Sovereign Work]: a foundation for a persistent, independently operating Crafted Domain with its own Records (no Divine Realm). Plan: build a realm and move the whole facility into it (`TX-ASC-20261121-021`, `-022`).
+- **New Profession skills:** [The Heir Without a Chain] (replaces [Inheritance Without Possession]; inherits developmental potential), [A Principle Given Form], [The Shape of the Untouchable] (nonmaterial crafted works), [The Form That Carries No Shape] (functional designs across implementations).
+- **Yip's Records:** a causally cloned fragment restored to its most whole state (`EXP-ASC-0232`); Phill plans to test [The Heir Without a Chain] with them. Not done.
+- **Ideas (not built):** a godslayer chair, a **Mortality Chair** (strips divinity, authority and mana while sat in), **Swapsies Chairs**, armour that grows with its legend.
 
 
 ## Part 7 — Projects in progress
@@ -139,7 +333,10 @@
 | Project | Status | Notes | Source |
 |---|---|---|---|
 | Matching enchanted pajamas for Jake (Phill), Vi (Umbra), Charlie (Jake Thayne) and Eli (Caleb) | Promised | Fox set exists for Phill and Umbra (Vi's gift). Proposed: Charlie a duck pattern, Eli an axolotl among foxes. Charlie wants enchanted snack pockets; Eli wants temperature regulation, durability and easy cleaning. | `05_Open_Threads…` (SYNC-033); `TX-ASC-20261022-001` msgs 0086–0090 |
-| Chocolate cake for Keth Varun's "retirement" tea | Decorated; delivery pending | Baked and decorated at Academy breakfast (see below). Phill bakes it; Varun sends dietary needs; Eve wants a picture. | `00_CURRENT_STATE.md` |
+| Chocolate cake for Keth Varun's "retirement" tea | Decorated; delivery pending | Baked and decorated at Academy breakfast (see "Project records" below). Phill bakes it; Varun sends dietary needs; Eve wants a picture. | `00_CURRENT_STATE.md` |
+| Cookie waiver, preference and subscription forms (Academy) | Active | Vale signed; weekly Friday delivery by Noodle at ingredient cost. Source: `ALT-SYNC-20261104-089`. | `ALT-SYNC-20261104-089` |
+| Mantle of the Unbroken Retreat collaboration (Vale) | Proposed / agreed | Vale's Legendary mantle: stress-following reinforcement, passive safety layer, adaptive responses; Mythical not promised. | `ALT-SYNC-20261104-089` |
+| Academy outer garment (co-design with Vale) | Active | Dark charcoal, no snagging, see-through hood, mounts for 2 short swords, a bow and 2 daggers; enchantments off for training. | `ALT-SYNC-20261104-089` |
 
 ### Proposed
 
@@ -248,6 +445,7 @@ Four palm-sized anchors which form a temporary isolation perimeter around a room
 **Scope / caveat:** Finite power and area; destroyed anchors or stronger spatial and magical authorities can defeat containment.
 
 ##### [Second Exit (Sacred)]
+**Status update (16 Nov 2026):** prototype in early testing; fail-safe, supports backup anchors; testing plans with Villy (`ALT-SYNC-20261116-141`).
 
 **Intended use:** Single-use team extraction token. **Potential recipient:** Court operatives, pending Umbra's consideration.
 
@@ -274,6 +472,7 @@ A compact mechanical construct for creating narrow temporary passages through st
 **Scope / caveat:** Cannot faithfully recreate ward structures it never understood or overcame.
 
 ##### [Gravedust (Legendary)]
+**Status update (16 Nov 2026):** finished; Umbra holds it for forensic trials (`ALT-SYNC-20261116-141`).
 
 **Intended use:** Post-operation forensic countermeasures. **Potential recipient:** Court infiltration teams, pending Umbra's consideration.
 
@@ -374,6 +573,7 @@ An entire high-end artificer's workshop folded into a portable spatial reliquary
 **Scope / caveat:** Requires materials, power, skilled supervision and genuine craft knowledge; cannot recreate lost substances or guarantee rarity.
 
 ##### [Kestrel (Mythical)]
+**Status update (16 Nov 2026):** shown collapsed at the bowyery; almost finished after ~5 hours of development testing; Jake's first performance check passed (`EXP-ASC-0206`); final testing, finger detection (`EXP-ASC-0207`) and several copies to come; intended for Court use (`ALT-SYNC-20261116-141`).
 
 **Intended use:** Upgraded folding assassin's warbow. **Potential recipient:** Phill / assassin or specialist hunter.
 
@@ -406,6 +606,7 @@ A proposed Divine evolution of Phill's existing two short swords, preserving the
 #### Approved personal crafting attire — OOC design finalised 16 November 2026
 
 ##### [The Good Apron (Legendary)]
+**Status update (16 Nov 2026):** shown as Phill's usual crafting apron; treat as existing (`ALT-SYNC-20261116-141`).
 
 **Intended use:** Phill's everyday protective workshop apron. **Status:** OOC design approved by owner; **proposed and unbuilt** in persistent canon, with Legendary as intended rarity rather than an issued System Identify result.
 
@@ -425,9 +626,27 @@ A practical charcoal-black monster-hide crafting apron with reinforced stitching
 
 | Project | Status | Notes | Source |
 |---|---|---|---|
-| Time-perware (soulbound chocolate container) | Stalled | Designed with Aeon and Mira: slower interior rate, continuity and permission gating, non-punitive "temporal drag". Solid design, no finished item shown. | `05_Open_Threads…` (f) item 9; `07b` "Temporal engineering with Aeon" |
+| Timeperware (stasis tupperware / soulbound chocolate container) | **Built (26 Nov 2026)** — formerly stalled | Designed with Aeon and Mira (slower interior rate, continuity and permission gating); Phill built the stasis container, and began a second following the causal history of the successful one. Exact specifications not established; check `reference/transcript_callback_index/` before adding stats. | `TX-ASC-20261126-*` |
 | Blue's armour chest piece for Mira (Leonard blazon) | Stalled | Designed by Phill and approved by Mira (Ch. 2); never shown made. | `05_Open_Threads…` (b) item 3 |
 | Basilisk-hide pieces | Stalled | Quiver reinforcement, shoulder guard, Thornback-spine arrows (Ch. 1). Materials harvested; never shown made. | `05_Open_Threads…` (b) item 5 |
+
+### Project records
+
+#### Keth Varun "retirement" cake
+**Recipient:** Keth Varun (mock retirement from careless hypothetical declarations, `TX-ASC-20261029-004`; instructor name per owner correction `ALT-SYNC-20261029-057`). Earlier SYNC084/087 text naming student Adrian Vale followed an assistant narration error in CAP-ASC-20261103-000088 and is superseded.
+**Status:** ASSEMBLED AND DECORATED; **delivery/retirement tea pending**. During Academy breakfast Phill (cover Jake) baked the cake, removed it to cool, then completed the chocolate filling, glossy ganache, tempered swirls and 'Happy Retirement' plaque through supervised shadow assistance. Completion is an active-conversation fact after TX-ASC-20261103-011; the intervening literal capture is incomplete (GAP-ASC-20261103-001). No cake delivery, serving, new equipment or mechanical change is established.
+
+#### Project Vanguard
+
+**Current state:** all 14 catalogue items built; 200 sets (100 D, 100 C) made with a reasonable selection of each weapon, materials and costs covered by Phill's personal resources (owner, 25 Nov). Retail / market values (MC): Utility Knife 800k/2m; Explorer 3.6m/12m; Fieldbow 2.8m/9m; Sentinel 5.6m/20m; Arcanist 4.8m/16m; Shortsword 2.4m/8m; Warhammer 3.6m/12m; Battleaxe 3.2m/10m; Greatsword 4m/14m; Polearm 2.8m/9m; Shield 3.2m/11m; Mace 2m/7m; Quarterstaff 1.6m/5m; Longsword 2.8m/9m; total 43.2m retail vs 144m market. Full record in `../vex_inc/10_PROJECT_VANGUARD.md`.
+##### Owner ruling (24 Nov 2026)
+
+Owner ruling, 24 Nov 2026 (this chat): Phill has already produced one Vanguard Shortsword prototype (VX-VG-006-P001) and one complete Vanguard Sentinel prototype (VX-VG-004-P001). Project Vanguard is active; Phill is refining the process so that manufacture and specialist finishing no longer require his participation. No independent reproduction, commercial release, or new skill/progression is established. D-grade and Legendary are proposed reference-prototype specifications, not verified System assessments.
+See `../vex_inc/10_PROJECT_VANGUARD.md` for proposed descriptions and remaining designs.
+
+##### On page (25 Nov 2026)
+
+See `../vex_inc/10_PROJECT_VANGUARD.md` (on-page update): blind appraisal, pricing ladder, 200-set reproduction run and Valhal field trial.
 
 ## Part 8 — Books and manuscripts
 
@@ -458,250 +677,3 @@ A practical charcoal-black monster-hide crafting apron with reinforced stitching
 - **[Witness of the Unclaimed Past]** — Mythical False Hydra reward; holds deliberately recorded "witnessed states" with protected provenance.
 - **Shard of Qualified Knowing** — Archive of Partial Truths reward; resists imposed certainty, improves provenance retention.
 
-
-## Keth Varun "retirement" cake — updated ALT-SYNC-20261103-087; recipient corrected ALT-SYNC-20261103-088
-**Recipient:** Keth Varun (mock retirement from careless hypothetical declarations, `TX-ASC-20261029-004`; instructor name per owner correction `ALT-SYNC-20261029-057`). Earlier SYNC084/087 text naming student Adrian Vale followed an assistant narration error in CAP-ASC-20261103-000088 and is superseded.
-**Status:** ASSEMBLED AND DECORATED; **delivery/retirement tea pending**. During Academy breakfast Phill (cover Jake) baked the cake, removed it to cool, then completed the chocolate filling, glossy ganache, tempered swirls and 'Happy Retirement' plaque through supervised shadow assistance. Completion is an active-conversation fact after TX-ASC-20261103-011; the intervening literal capture is incomplete (GAP-ASC-20261103-001). No cake delivery, serving, new equipment or mechanical change is established.
-
-## Lesson-day creations and projects — ALT-SYNC-20261104-089
-- **Quill** — persistent shadow kitten folded from his shadow greatsword; untethered, sustained by ambient mana; given to Sylas Orrin, who named him. Done.
-- **Shadow workshop models** — two permanent shadow miniatures (Vale's workshop as it is and Phill's redesign), left with Vale. Done.
-- **Archive proposal** — 9 pages, "Communal, vetted and catalogued Information archive" plus governance; with Seris Veyra for review. Done (writing).
-- **Duck-family drawing** (card symbols for the group) — kept by Vi. Done.
-- **Cookie waiver, preference form and subscription form** — Vale signed; weekly Friday delivery by Noodle at ingredient cost. Active.
-- **Mantle of the Unbroken Retreat collaboration** — Vale's Legendary mantle: stress-following reinforcement, passive safety layer, adaptive responses; Mythical not promised. Proposed/agreed.
-- **Phill's Academy outer garment** — co-design with Vale: dark charcoal, no snagging, see-through hood, mounts for 2 short swords, a bow and 2 daggers; enchantments off for training. Active.
-- **Old bow repair** status: see above. **Phasing armour:** named the Odyssey Suit; see below.
-
-## Odyssey Suit — owner record, `ALT-SYNC-20261104-092`
-**[Odyssey Suit] (Divine)**: a Divine suit of armour created by Phill. It is designed around the principle that survival should never depend upon anticipating every possible danger. Developed from his experimental phasing equipment, it combines selective intangibility, restorative state preservation, emergency stabilisation and wearer-defined contingencies into one survival system. Phill wears it daily under his clothes and under his shadow armour (the shadow armour remains a separate manual shadow skill).
-
-The armour responds to the wearer's intent without needing conscious activation. It has no independent authority to make decisions on the wearer's behalf and runs automatic responses only where they are specifically authorised.
-
-**Resistance to interference (owner clarification, `ALT-SYNC-20261105-093`):** the suit resists or ignores magical interference with any of its functions (suppression, dispelling, disruption, blocking, tampering) **unless that interference is backed by Authority**. Only Authority-backed interference can stop or override it. This is why a god (or anyone exerting sufficient Authority) could get past it with effort, while lesser magic cannot.
-
-The suit keeps a protected reference of its wearer's physical condition, so it can restore damaged structures within its available capacity. An independent energy reserve powers it when the wearer's own resources are unavailable.
-
-As a final contingency, it may try to return its wearer to a previously established anchor through a valid spatial connection, provided the destination is still accessible and the transfer can overcome opposing influences.
-
-*The Odyssey Suit does not guarantee survival, but exists to preserve the possibility of it.*
-
-**Enchantments:** Selective Phasing, Remembered Form, Stasis of Harm, Emergency Reserve, Bound Contingency, Anchor of Return.
-**Requirements:** Soulbound.
-
-### Capability specifications
-- **Selective Phasing:** precisely controls which physical and magical interactions affect the wearer. Supports partial and full-body intangibility, selective tangibility of limbs and equipment, and continuous intent-driven operation. This was the original prototype's defining ability, refined to Divine quality.
-- **Remembered Form:** keeps a wearer-approved, refreshable physical-state reference. It can negate injuries by restoring the affected bodily structures towards their validated state, without rewinding memories or unrelated changes. Severe damage costs substantially more stored energy. It **cannot reverse established death or restore Truesoul damage**.
-- **Stasis of Harm:** temporarily halts or substantially slows physiological damage, bleeding, toxins and organ failure. It repairs nothing; its purpose is to buy time when restoration is unavailable or not enough.
-- **Emergency Reserve:** a protected, rechargeable energy reserve separate from the wearer's mana pool. It powers the suit when the wearer is exhausted, incapacitated or otherwise unable to. Its capacity is finite, and the wearer can set aside portions for specific emergency functions. **Capacity 1,000,000 Mana, recharging like the Aegis battery** (owner ruling, 16 Nov 2026; see "Aegis and Odyssey Suit — power and battery").
-- **Bound Contingency:** lets the wearer configure conditional responses: triggers, priorities, resource limits and authorised actions. It works while the wearer is unconscious or otherwise incapacitated, but **cannot invent new permissions or override the wearer's established boundaries**.
-- **Anchor of Return (last resort):** keeps a persistent connection to one or more explicitly designated safe destinations. When the wearer or an authorised contingency activates it, the suit tries to move the wearer and their worn equipment to a valid anchor. The connection must stay legitimate and traversable (a destination that no longer exists or can't be reached can't be used). Magical interference **not backed by Authority**, including ordinary magical spatial isolation or anchor-blocking, is resisted or ignored. Only **Authority-backed** interference, such as spatial isolation imposed with superior Authority, can prevent the transfer. It cannot retrieve a wearer from established death. **It costs a substantial portion of the Emergency Reserve** (**about 30%**, `ALT-SYNC-20261105-094`), which keeps it a true last resort rather than a free teleport.
-
-### How the emergency systems work together
-Example: Phill is incapacitated by an attack that bypassed phasing, and a contingency he configured beforehand runs this sequence:
-1. Critical condition detected; the wearer's preconfigured criteria are met.
-2. **Stabilise:** Stasis of Harm arrests deterioration.
-3. **Restore:** Remembered Form repairs the critical injury if it can.
-4. **Anchor of Return:** attempts the authorised emergency extraction.
-
-The wearer configures this sequence in advance; the suit does not decide what is best.
-
-**Design principle:** *The Odyssey Suit does not decide whether the journey should continue. It ensures that, whenever possible, the wearer retains the opportunity to decide.*
-
-### Demonstrated in Vale's testing chamber — `ALT-SYNC-20261105-094` (`TX-ASC-20261105-001`, callback 150)
-- **Look:** close-fitting black suit with angular reinforcement at the shoulders, forearms and chest; the hood and mask appear when the outer clothes are removed. Subtle by design and wearable under ordinary equipment.
-- **Control:** follows intent (point-of-impact phasing, phasing out of locked restraints). By intent it ignored all four stages of Vale's suppression lattice, raising priority alerts from stage 3 while still negating.
-- **Power order:** ambient mana first, then the wearer if they choose, then the Emergency Reserve.
-- **Remembered Form in practice:** with the wearer's consent it stores a known-good state and scans passively. On damage within tolerance it restores to the last passive scan; beyond tolerance, to the known-good state. An unrecognised change gets a simplified diagnostic report and the wearer chooses. With **no contingency set** it only stabilises (stops bleeding, poison and so on) and never reverts automatically. Restoration is a state change, not accelerated healing: a severed finger is **"un-cut"** and the detached finger vanishes; destroying the detached part doesn't matter. For a head shot it snapshotted the brain before skull penetration and restored the tissue progressively behind the bullet; cognition and memory were back at baseline.
-- **Stasis of Harm in practice:** with a sword through the heart, the heart kept beating with no further damage or blood loss. Pain is **numbed, not removed** (the heart wound felt like heartburn).
-- **Foreign compounds:** held in stasis, then a **diagnostic panel (Neutralise / Isolate / Authorise)**. "Isolate" extracts a perfectly pure sample into a sealed vial in an **armoured, sterile hip compartment holding 12 vials** (removable) for analysis.
-- **Anchor of Return details:** conscious command or contingency only, never fear; it establishes the connection before spending power. If it fails, it tells the wearer, or a contingency moves to its secondary directive. Cost about **30%** of the reserve. If the reserve is short, a conscious command gets a warning that the suit will be damaged; a contingency proceeds regardless, drawing on **suit integrity**; **more than 5% overdraw needs proper maintenance**.
-- **Efficiency:** the whole test series (several restorations, a fracture, a severed finger, a cardiac injury held in stasis, the head shot, suppression) used about **6% of the reserve with ambient mana, about 10% without**.
-- **Wearer-agnostic design:** anyone could wear one and it would work identically. Phill's own unit is Soulbound; whether issued copies bind to their wearers is **to be decided in a Court meeting** (owner, `ALT-SYNC-20261105-095`).
-
-### Court standard-issue proposal — `ALT-SYNC-20261105-094` (callback 151)
-Phill offered the Court **identical Odyssey Suits** (with Court customisations) **at material cost**, saying Divine rates would be unaffordable in bulk even for the Court, with **maintenance as an ongoing Vex service** if wanted. He designed it for Umbra's people (DM: "the client was you my love"). Production: **one suit every 3 days** working alone with materials up front (about ten a month). The process is fully documented: a Vale-level craftsman could make the base suit, but the Divine enchantments and programming need Phill. A **time-dilated workshop** from the Court or from his patron would raise effective output. Vale wants to try making the base. **Status: proposed; nothing agreed or commissioned.**
-
-### Knowledge boundary
-Only **Phill** knows every capability in full. **Vi (Umbra)** and **Vale** watched the full test series and saw the **"ODYSSEY SUIT"** diagnostic panel. **Charlie** has the head-shot video. At the tea, **Varun, Seris, Teren, Lysa, Daren, Eli and Charlie** heard about the injuries survived and that the suit is **Divine**; the proposal was discussed openly. Those who saw the prototype or its point-of-contact phasing (Umbra, Caleb, Mira, Art, Eve, Artemis) know about the phasing, not the Divine suit. Not yet established: the anchor destinations and which contingencies Phill has configured.
-
-## Aegis and Odyssey Suit — power and battery (owner ruling, 16 Nov 2026)
-
-Owner rulings: the **Aegis has its own Mana battery of 1,000,000** and recharges passively. When turned off it charges as though meditating, which is the 2-hour "off" figure. The suit runs out of charge eventually if not supplemented; the "2 hours on" is how long it lasts at full power. The **Odyssey Suit's Emergency Reserve has the same battery and recharge rate**, and the field report's "passive regen covered it" counted both the suit's own passive absorption and Phill's regeneration, with the suit taking **about 10 Mana a second from Phill** after its own recharge when fully phased. Everything else below is derived from those rulings with the house system in `character_sheets/system_profiles/00_RESOURCE_SYSTEM_HOUSE_RULE.md` [I].
-
-**Assumption to flag:** the passive recharge while on is taken as **one third of the off rate** (awake versus meditating, as in the house system). If the passive rate should differ, the Aegis full-power draw and the Odyssey figures change with it.
-
-### Aegis of the Unseen Horizon — battery
-
-| Measure | Per second | Per minute | Per hour | Basis |
-|---|---:|---:|---:|---|
-| Battery capacity | 1,000,000 Mana | | | ruling |
-| Recharge while off (like meditating) | 138.9 | 8,333 | 500,000 | ruling: empty to full in 2 h |
-| Passive recharge while on | 46.3 | 2,778 | 166,667 | derived: one third of the off rate |
-| **Draw at full power** | **185.2** | **11,111** | **666,667** | derived: lasts 2 h with passive recharge |
-| Net drain at full power | 138.9 | 8,333 | 500,000 | full-power draw minus passive recharge |
-
-| Timing | Value |
-|---|---|
-| On, at full power | about 2 hours |
-| Off, empty to full | about 2 hours |
-| Break-even | **25% of full power** (46.3 Mana a second); below this the suit never runs down |
-
-**Runtime at partial power** (passive recharge counted):
-
-| Share of full power | Draw per second | Draw per minute | Runtime |
-|---|---:|---:|---|
-| 100% | 185.2 | 11,111 | 2.0 h |
-| 75% | 138.9 | 8,333 | 3.0 h |
-| 60% | 111.1 | 6,667 | 4.3 h |
-| 50% | 92.6 | 5,556 | 6.0 h |
-| 40% | 74.1 | 4,444 | 10.0 h |
-| 30% | 55.6 | 3,333 | 30.0 h |
-| 25% | 46.3 | 2,778 | **indefinite** |
-
-**Scale against Jake (recomputed for B-grade, 24 Nov):** the battery is 1.34 times his maximum Mana (748,984; 1.43 times his C-grade 699,718). Full power (about 187 a second) is about 10 times his awake Mana recovery (18.3 a second) and equals about 2.3 of his Mana units a minute (1 unit = 4,794), which is why the suit needs its own battery. A 2-hours-on, 2-hours-off cycle balances exactly. The function-by-function split of the full-power draw is not set.
-
-### Odyssey Suit — Emergency Reserve and sustained phasing
-
-| Measure | Per second | Per minute | Per hour | Basis |
-|---|---:|---:|---:|---|
-| Emergency Reserve capacity | 1,000,000 Mana | | | ruling: same as the Aegis |
-| Passive recharge | 46.3 | 2,778 | 166,667 | ruling: same rate as the Aegis, in use |
-| **Total draw, fully phased** | **56.3** | **3,378** | **202,667** | the suit's own recharge plus 10 a second from Phill |
-| Covered by the suit's own recharge | 46.3 | 2,778 | 166,667 | |
-| **Taken from Phill** | **10** | **600** | **36,000** | ruling: about 10 a second |
-| Net change in the reserve | 0 | 0 | 0 | stays level while fully phased |
-
-**What it costs Phill:** 10 a second is about **47% of his waking Mana recovery** (21.4 a second), leaving 11.4 a second, so his pool still refills while awake. Against his meditating recovery (64.2 a second) it is 16%. That lands on the "real cost" row of the passive-upkeep table in `02_Phill_Stat_Sheet.md` §1.2, and only while fully phased; partial phasing and idle wear cost much less.
-
-**If supply is cut** (continuous full phasing, 1,000,000 reserve):
-
-| Situation | Net loss from the reserve | Lasts |
-|---|---:|---|
-| Phill supplies his 10 a second | 0 | indefinitely |
-| Phill supplies nothing | 10 a second | 27.8 hours |
-| Suit's own absorption also cut (mana-barren or suppressed area) | 56.3 a second | 4.9 hours |
-
-**Reserve costs** (percentages from the Vale testing, `ALT-SYNC-20261105-094`, applied to 1,000,000):
-
-| Item | Share | Mana | Phill's Mana units (1 = 6,548) | Time to recharge |
-|---|---:|---:|---:|---|
-| Whole test series, with ambient mana | 6% | 60,000 | 9.2 | 0.4 h passive |
-| Whole test series, without ambient mana | 10% | 100,000 | 15.3 | 0.6 h passive |
-| Overdraw that needs proper maintenance | over 5% | 50,000 | 7.6 | |
-| **Anchor of Return** | **about 30%** | **300,000** | **45.8** (37% of Phill's own pool) | 1.8 h passive; 36 min at the off rate |
-| Empty to full | 100% | 1,000,000 | | 6.0 h passive; 2 h at the off rate |
-
-The faster "off" rate is assumed for the Odyssey Suit only when it is taken off or dormant; Phill wears it daily, so it normally recharges at the passive rate. That assumption is not ruled.
-
-## Afternoon of ALT-SYNC-20261106-096
-- **Phill's demonstration ward** (owner spec "Adaptive Causal Tessellation Ward"): placed anchor objects and a programming/control crystal; separate sensing, decision and enforcement; out-of-band authorisation; **quorum of 2 independent seals**; one-way channels with fault breakers; tessellated cells; five containment states (SECURE / DEGRADED_SECURE / CONTAINMENT_UNVERIFIED / CONTAINMENT_COMPROMISED / STRUCTURAL_COLLAPSE). Demonstrated and tested by Villy in the Order; components collected; designs remain Phill's proprietary IP. Done (demonstrated).
-- **Phoenix-egg causal state** copied from a phoenix egg in his crafting inventory for Jake Thayne's transformation.
-- **Vhalis simulation** (an autonomous simulated city and operatives) and a multi-perspective briefing document. Done.
-
-## ALT-SYNC-20261107-098
-- **Pasty recipe** ("Ye Olde Pastie Shoppe", his home town's family recipe): Phill's recreation, copied to Bram's kitchen. Done (shared).
-- **Causal puppet "Jake"**: a fully causally consistent illusion of his human self (door, sight, sound, weight, shadows, touch; his grip force redirected for handshakes) that plays chess. Done (demonstrated).
-- **Received:** Umbra's personal **insignia of favour** (black metal, silver crescent in the Court insignia, her divine presence; velvet case) and the **magistrate's hat** she made for his duck form. Not his makes.
-
-## ALT-SYNC-20261108-099
-- **Bram's persistent shadows** (4, via [Interface Without Assimilation]): Bram commands them, can dismiss or disconnect them, and they flag his mistakes. Phill keeps ownership and can reconnect them. Active.
-- **"Vex wiggle" fox GIF**: made in the Vex admin panel and posted to the Academy group. Done.
-- **The Second Jug**: the interface-controlled sensation buffer given to Umbra (private). Done (demonstrated).
-
-## ALT-SYNC-20261108-100: new items shown during the Academy tour
-- **Blue ward-frequency drift orb** — Active prototype, **untested claim**. Small blue orb physically shown to Vi; Phill says it matches single-layer non-modulating ward frequencies then alters them over ~5 minutes, with estimated ~80% applicability. No observed test, working claim, grade, rarity or System description; Phill expressly says no Court ward test. Vi requested controlled trials; the device was returned to Phill (`TX-ASC-20261108-018`–`-019`, `EXP-ASC-0131`).
-- **Red-button beep/boop cube** — Done, shown. Ordinary presses beep, twelfth press boops, following press beeps. No dangerous secondary effect or stats; Vi keeps it permanently (`TX-ASC-20261108-019`, `-022`, `EXP-ASC-0132`).
-
-## ALT-SYNC-20261109-102 — Caleb family-home teleport link, proposal only
-- **Independent family-home connection for Caleb Thayne — Proposed, not constructed.** Phill says he could set up an exclusively Caleb-keyed, self-activated route to his family and back, under his own control, without Phill accompanying each trip; he claims ordinary nonfollowing, on-demand use, Caleb-controlled irreversible closure until Phill reinstates it, and ward/Divine-boundary bypass. These are **design and capability assertions in conversation**, not the result of a new controlled test or a working installed connection. Caleb wants it **only after consulting his family and establishing secure endpoints, terms and Court/Academy authorisation**, and specifically rejects secret use merely because bypass might go undetected. None of those approvals, the construction, a test or travel occurs in the captured conversation. Source `TX-ASC-20261109-006` msgs 0011–0016, `EXP-ASC-0140`. This note does not supersede or alter any previously established teleport mechanics.
-
-## ALT-SYNC-20261109-104 — ring, facility, Legacy books, labs (sources `TX-ASC-20261109-011`–`-015`, callbacks 179–181)
-- **Engagement ring (Umbra):** a tiny cut-diamond-shaped **crystallised intent** gem (intent plus authority, amplifying shadow resonance), mounted on a band of pure shadow made with [Shadowed Assembly] and attuned to Phill's shadow frequency. It is meant to let Umbra form a corridor from her Shadow Realm to Phill's location at any distance; it resized itself to her finger. Made on the spot at the Academy bar (`-012` 0020–0023). Untested.
-- **Private library and research facility:** full record in `reference/Phill_Private_Library_and_Research_Facility.md`. It holds the library (about 830,000 books, the Atlas of Inquiry), the Legacy sanctum, 300:1 dilation, two alchemy labs, the hydroponics/botanical room (Eclipseheart Asphodel, Filo, Umbral Lotus), the training room, the workshop, Phill's study and bedroom, and the visitors' family suite.
-- **Legacy books:** [Legacy of the Relentless Hunter of the Living Principle] (B-grade Class) and [Legacy of the Crafter of Unbound Worth] (B-grade Profession); full Legacies.
-- **Jake's lab ("Project Little Bro")** and **Caleb's family suite**: gifted 9 Nov; designs as in the facility record.
-- **Project Little Moon:** the shadow-signature construct over the Umbral Lotus; journal handed to Umbra; joint project (`EXP-ASC-0142`).
-- **Bowyer records:** three indexed tomes, plus an experiment-reports volume (e.g. EXP-017) and an incident-reports volume; failed entries have red page edges (e.g. V2-F03, the mixed-material limb recovery mismatch).
-- **Offered, not made:** protective jewellery for Maja; ward designs for Caleb's family and parents' homes.
-
-## ALT-SYNC-20261110-105 — reference box, thousand-year series, beep cubes, antidote (sources `TX-ASC-20261110-001`–`-005`, callbacks 182–186)
-- **Causal reference box:** a causally severed interior, holding a copy of Specimen 001's causal state.
-- **Thousand-year causally separate series** (`EXP-ASC-0150`):
-  - **thousand-year bloom:** fully opened;
-  - **Cradle of Soul's Kindling:** a Desolation-taught soul flame; its nature is not examined;
-  - **Concordance Ingot:** continuous iron-to-crystal transmutation; stable for about an hour.
-- **Beep cubes:**
-  - the 1-in-250 cube (`EXP-ASC-0151`);
-  - the delayed cube, which beeps at a random offset of ±1 s to 3 min, by causal engineering (`EXP-ASC-0152`).
-- **Interface antidote vial:** saline with [Interface Without Assimilation] and a triggered relational connection, which swaps out harmful substances (not ones natural to the drinker). Twelve causally identical copies; Villy keeps one. "Just a flex", not alchemy (`EXP-ASC-0154`).
-- **Shadow formalwear and harmonic music** in Umbra's Realm (`EXP-ASC-0144`).
-
-## ALT-SYNC-20261110-107 — security, Lotus, Legacies, simulated Transcendence (sources `TX-ASC-20261110-007`–`-011`, callbacks 188–190)
-- **Facility intruder storage** (security; see the facility record).
-- **Lab-coated duck plush** for Jake's desk.
-- **Umbral Lotus shadow construct:** Umbra's signature isolated from her relationships.
-- **[The Unborrowed Principle] / Unfinished Token:** simulated results only; recreation in progress (`EXP-ASC-0156`).
-- **Legacies:** Records can be added and edited after creation. Work is under way to make the Paths independent of his Transcendences, with Desolation the hardest; the soul flame is the prototype method.
-- **[The Abyss That Remembers You]:** a Divine racial skill presented as his research result (`EXP-ASC-0158`).
-
-## ALT-SYNC-20261116-141 — status changes: Kestrel, Gravedust, Second Exit, apron, memory slime
-**Status changes** (supersede the "proposed" status of the same-named entries above, `ALT-SYNC-20261116-141`; sources `TX-ASC-20261116-010`–`-015`):
-- **[Kestrel (Mythical)]:** shown in collapsed form at the bowyery. Almost finished, with about 5 hours of development testing. Jake's first performance check passed (`EXP-ASC-0206`). Final testing, finger detection (`EXP-ASC-0207`) and several copies to come. Intended for Court use.
-- **[Gravedust (Legendary)]:** **finished.** Umbra holds it for forensic trials.
-- **[Second Exit (Sacred)]:** a **prototype**, in early testing. Fail-safe; supports backup anchors. Testing plans are with Villy.
-- **[The Good Apron (Legendary)]:** shown as Phill's usual crafting apron (owner shared the description; no in-scene reaction). Treat it as existing.
-- **Memory slime:** inert shape-memory material, synthesised by Phill (`EXP-ASC-0208`). Villy is refining the process.
-- **Aven's workshop** and **Team Phen:** see the facility record.
-
-## ALT-SYNC-20261117-144 — mana tools and gifts (sources `TX-ASC-20261117-015`–`-024`, callbacks 255–259)
-- **Mana tools for Aven:** a detecting bracelet, a mana-restriction bracelet, a leech stone, a portable diagnostic device (with operating notes), and a target-profile mana sensor. See `07b`.
-- **Gifts:** a sticker ("I raised an academic") for Villy and Saelira, and a badge for Phill ("my apprentice is a menace and I couldn't be prouder").
-
-## ALT-SYNC-20261118-145 — Crownbranch (sources `TX-ASC-20261118-015`–`-024`, callbacks 260–264)
-- **[Crownbranch (Sacred)]** — a livingwood druidic staff (Verdant Conduction, Forest Unbound, Heart of the Grove), Phill's only successful livingwood item (a passion project). **Given to Dina as caretaker,** with his care journal. The wood refused other projects; Phill didn't force it. A mana-crystal diet and an ambient-mana charging device support it (`EXP-ASC-0220`).
-
-## ALT-SYNC-20261118-147 — healing device (sources `TX-ASC-20261118-028`–`-047`, callbacks 265–270)
-- **Dependency-mapping healing device:** third-order dependency display; a formal medical review is planned; schematics, notes and a sample for independent manufacture. Not for profit (`EXP-ASC-0222`).
-- **White Rainbell cultivation** and the **Umbral Lotus with an artificial shadow** are in the botanical labs (`reference/Phill_Private_Library_and_Research_Facility.md`).
-
-## A-grade crafting skills — ALT-SYNC-20261121-153 (21 Nov)
-- **Profession [Maker of Independent Foundations]** (level 500) with [The First Stone of a Sovereign Work]: a foundation for a persistent, independently operating Crafted Domain with its own Records (no Divine Realm). Plan: build a realm and move the whole facility into it (`TX-ASC-20261121-021`, `-022`).
-- **New Profession skills:** [The Heir Without a Chain] (replaces [Inheritance Without Possession]; inherits developmental potential), [A Principle Given Form], [The Shape of the Untouchable] (nonmaterial crafted works), [The Form That Carries No Shape] (functional designs across implementations).
-- **Yip's Records:** a causally cloned fragment restored to its most whole state (`EXP-ASC-0232`); Phill plans to test [The Heir Without a Chain] with them. Not done.
-- **Ideas (not built):** a godslayer chair, a **Mortality Chair** (strips divinity, authority and mana while sat in), **Swapsies Chairs**, armour that grows with its legend.
-
-
-## Hearthhold Expedition Pavilion — completed off-screen (owner ruling, 22 Nov 2026)
-
-**[Hearthhold Expedition Pavilion (Mythical)]**
-
-A spatially compressed expedition shelter contained within a small reinforced metallic cylinder capable of being carried comfortably on an adventurer's belt. Upon activation it unfolds into a fully furnished, extensively warded residence for up to twelve individuals, containing sleeping quarters with twelve individual beds, privacy partitions and personal storage; a kitchen and dining area; a treatment and recovery room with four additional medical beds; bathing and sanitary facilities; and persistent storage chambers. Internal conditions are maintained independently of external conditions. Furnishings, supplies and modifications persist between deployments.
-
-**Enchantments:**
-- **[Hearth Without Foundations]** — deploys without prepared foundations; spatially expanded interior; preserves internal arrangement and contents on compression. Cannot compress while living occupants remain inside.
-- **[Rest of the Weary]** — enhances natural Health, Stamina and Mana recovery for resting occupants; regulates personal environmental preferences and supports restorative sleep.
-- **[Expeditionary Hearth]** — cooking, dining and sanitation facilities; regulates cooking temperatures, purifies water and preserves ingredients; compatible with alchemical cooking and ingredients containing Records.
-- **[Sanctuary of Recuperation]** — sterile treatment environment, injury stabilisation support and enhanced externally administered healing and medicinal treatments; four independently regulated treatment beds.
-- **[Persistent Quartermaster]** — spatially expanded persistent storage, configurable permissions, automated inventory records and adjustable preservation conditions.
-- **[Wards of the Untroubled Hearth]** — interconnected defensive, environmental and spatial wards; detects unauthorised entry attempts, resists hostile energies and hazardous external conditions, and warns authorised occupants of ward deterioration.
-- **[An Ever-Tended Home]** — self-cleaning, gradual structural self-repair and internal regulation using supplied energy and appropriate materials.
-
-*Even those who venture into the most inhospitable corners of the multiverse deserve somewhere comfortable to sleep.*
-
-**Specifications:** compressed cylinder approximately 15 cm long × 6 cm diameter; 750 g; 240 m² interior floor area; 12 residential beds plus 4 treatment beds; 100 m³ persistent storage; 10-second deployment; ambient mana and rechargeable reserves; configurable individual and party access; full furnishing persistence; self-cleaning and self-repair.
-
-**Limits:** no creation of food or medicine, resurrection or absolute protection against stronger entities. Separate from the unbuilt Tea Break Contingency. Crafting date, materials, grade, attribute bonuses and any crafting-related progression are not established. Source: explicit owner ruling in chat, 22 Nov 2026, approving the preceding design as already made.
-
-## The Hearth Between Worlds — ALT-SYNC-20261124-159
-- **Family domain** (Phill, Umbra, Novi): 40 km; mountains, forests, lakes, coast (the Silvermere, Hearth Valley); manor with separate offices; Novi's own grounds; **the Wayhouse** (isolated transit architecture); protections kept apart from daily life; household covenants with equal shared and independent personal authority. Built by about 100 Phill bodies at 300:1 (about ten subjective days so far) with [The First Stone of a Sovereign Work] and [Architecture of the Shadowbound World]. Ecology with three Pantheon Wardens and Tonken; family tree Everroot. `EXP-ASC-0242`, callbacks 311–313.
-
-
-## Project Vanguard — owner ruling (24 Nov 2026)
-
-Owner ruling, 24 Nov 2026 (this chat): Phill has already produced one Vanguard Shortsword prototype (VX-VG-006-P001) and one complete Vanguard Sentinel prototype (VX-VG-004-P001). Project Vanguard is active; Phill is refining the process so that manufacture and specialist finishing no longer require his participation. No independent reproduction, commercial release, or new skill/progression is established. D-grade and Legendary are proposed reference-prototype specifications, not verified System assessments.
-See `../vex_inc/10_PROJECT_VANGUARD.md` for proposed descriptions and remaining designs.
-
-## Project Vanguard — on page, 25 Nov 2026
-
-See `../vex_inc/10_PROJECT_VANGUARD.md` (on-page update): blind appraisal, pricing ladder, 200-set reproduction run and Valhal field trial.
