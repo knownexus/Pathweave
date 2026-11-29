@@ -2,7 +2,7 @@
 
 # Court of Shadows Training Academy — Course Durations, Progression & Student Timetables
 
-**Purpose:** Authoritative ASCENDANT companion to `reference/Court_of_Shadows_Training_Academy.md`. This file establishes the Academy's normal course lengths, expected time-to-graduation, pacing rules, weekly rhythms, timetable examples, leave/recovery expectations and accelerated/remedial pathways.
+**Purpose:** Authoritative ASCENDANT companion to `reference/academy/Court_of_Shadows_Training_Academy.md`. This file establishes the Academy's normal course lengths, expected time-to-graduation, pacing rules, weekly rhythms, timetable examples, leave/recovery expectations and accelerated/remedial pathways.
 
 **Status:** Established directly by Phill as ASCENDANT canon on 2026-10-18.
 

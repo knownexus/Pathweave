@@ -69,4 +69,4 @@ Image generators often drop long descriptions and treat "avoid" lists as instruc
 - **Saelira and Aven:** human-presenting, chestnut-haired, freckled (owner-selected); not dryads.
 
 ## 6. Maintenance
-When Phill approves any trait: update this file, then `Character_Visual_Identity_Bible.md` (§2 height table, §3 router, §8 tracker, §9 map), then the mirror `../character_sheets/current/Dina_Character_Sheet.md`.
+When Phill approves any trait: update this file, then `Character_Visual_Identity_Bible.md` (§2 height table, §3 router, §8 tracker, §9 map), then the mirror `../../character_sheets/current/Dina_Character_Sheet.md`.

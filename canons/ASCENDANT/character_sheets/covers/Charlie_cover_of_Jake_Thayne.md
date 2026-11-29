@@ -10,7 +10,7 @@
 
 Write as "Charlie (Jake Thayne)". The cover is Jake Thayne himself, not a new character. "Jake" in Academy scenes is Phill, never Charlie.
 
-Source key (all paths under `canons/ASCENDANT/`): **UE** = `reference/Court_of_Shadows_Undercover_Recruit_Exercise.md`; **FIT** = `reference/Court_of_Shadows_Training_Academy_Family_Intake_Timetables.md`; **CS** = `00_CURRENT_STATE.md`; **CB** = `01_Character_Bible.md`; **TL** = `04_Timeline.md`; **OT** = `05_Open_Threads_and_Unfinished_Business.md`; **GL** = `10_World_Glossary.md`; **LSL** = `11_LIVE_SESSION_LEDGER.md`; **JTS** = `character_sheets/current/Jake_Thayne_Character_Sheet.md`; **CBI-0nn** = `reference/transcript_callback_index/0nn_*.md`; **TX-…** = transcript package under `transcripts/sessions/<date>/<TX-ID>/` (message ordinals by `### USER/ASSISTANT` heading count).
+Source key (all paths under `canons/ASCENDANT/`): **UE** = `reference/academy/Court_of_Shadows_Undercover_Recruit_Exercise.md`; **FIT** = `reference/academy/Court_of_Shadows_Training_Academy_Family_Intake_Timetables.md`; **CS** = `00_CURRENT_STATE.md`; **CB** = `01_Character_Bible.md`; **TL** = `04_Timeline.md`; **OT** = `05_Open_Threads_and_Unfinished_Business.md`; **GL** = `10_World_Glossary.md`; **LSL** = `11_LIVE_SESSION_LEDGER.md`; **JTS** = `character_sheets/current/Jake_Thayne_Character_Sheet.md`; **CBI-0nn** = `reference/transcript_callback_index/0nn_*.md`; **TX-…** = transcript package under `transcripts/sessions/<date>/<TX-ID>/` (message ordinals by `### USER/ASSISTANT` heading count).
 
 ## 1. Who wears it
 

@@ -6,7 +6,7 @@
 - **Now:** see `00_CURRENT_STATE.md` for the live scene.
 - Everything below is dated history; where it conflicts with this portrait or the voice block, those win.
 
-**Deep-time/manifestation safeguard (owner 2026-11-05):** Aeon is a First-Era Primordial (92+ eras; hundreds of billions to potentially trillions of years, exact age unknown). His long research experience and time mastery are not mortal-aged; normal divine manifestations can exist, but do not invent specific active Aeon avatars, unlimited knowledge or an exact count. A time-dilated workshop's compatibility with Divine crafting remains a matter for proof, not assumption. See ../../reference/Primal_Hunter_Temporal_Scale_and_Divine_Manifestations.md.
+**Deep-time/manifestation safeguard (owner 2026-11-05):** Aeon is a First-Era Primordial (92+ eras; hundreds of billions to potentially trillions of years, exact age unknown). His long research experience and time mastery are not mortal-aged; normal divine manifestations can exist, but do not invent specific active Aeon avatars, unlimited knowledge or an exact count. A time-dilated workshop's compatibility with Divine crafting remains a matter for proof, not assumption. See ../../reference/world/Primal_Hunter_Temporal_Scale_and_Divine_Manifestations.md.
 
 **Authority:** fast-reference mirror only; higher-authority ALT canon wins.
 
@@ -15,7 +15,7 @@
 ## Visual identity
 - **Height:** 185 cm.
 - **Eyes:** brown.
-- Approved normal-humanoid visual lock: `../../reference/Aeon_Clok_Visual_Identity_Lock.md`.
+- Approved normal-humanoid visual lock: `../../reference/visuals/Aeon_Clok_Visual_Identity_Lock.md`.
 - Core appearance from Phill's approved 2026-10-18 reference: youthful-adult human-presenting man; slender, long-limbed build; fair/light complexion with subtle freckles; medium-length vivid copper-red/auburn-red wavy-tousled hair; clean-shaven long narrow oval-to-angular face; thin understated rectangular/soft-rectangular glasses.
 - Aeon's baseline should read refined, cerebral, patient and physically unassuming rather than muscular, regal or overtly divine.
 - A small mechanical pocket watch/timepiece remains his strongest recurring personal prop and established thinking habit. Do not infer that it is the source of his Time powers or assign unsupported mechanics to it.

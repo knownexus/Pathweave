@@ -25,4 +25,4 @@ Gifts already owned by others (e.g. Jake Thayne's Aegis and Hubris, Villy's hat,
 
 Use source-specific appraisal of saleability, replacement cost, strategic usefulness, restrictions and consent; never assign an automatic price by rarity. Unpriced does not mean worthless. Track actual property rights and any encumbrances before including them in a net-worth statement.
 
-Sources: `../02_Phill_Stat_Sheet.md` §1.9; `../reference/Phill_Crafting_Projects.md`; `../reference/Phill_Private_Library_and_Research_Facility.md`; `../vex_inc/10_PROJECT_VANGUARD.md`.
+Sources: `../02_Phill_Stat_Sheet.md` §1.9; `../reference/phill/Phill_Crafting_Projects.md`; `../reference/phill/Phill_Private_Library_and_Research_Facility.md`; `../vex_inc/10_PROJECT_VANGUARD.md`.

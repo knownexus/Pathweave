@@ -99,7 +99,7 @@ Endless Tongues of the Myriad Races (Unique); Legacy of Man (Unique); Wisdom of 
 
 ## Equipment
 - **[Hubris]** [S] — Sacred bow, soulbound, crafted by Phill from Villy's and Billy's fangs; replaces canon's bow in this story.
-- **[Aegis of the Unseen Horizon]** [S] — Transcendent Path-Bound adaptive suit by Phill (glove standby; unnamed true AI that Jake names on next activation; flight, repulsors, energy katars and bow; +50% reaction, speed and strength while deployed, about 2 hours on and 2 off; Jake-Protocol-Omega; restriction level 0 adds [Precognative Analysis]). Detail: `../../reference/Phill_Crafting_Projects.md`.
+- **[Aegis of the Unseen Horizon]** [S] — Transcendent Path-Bound adaptive suit by Phill (glove standby; unnamed true AI that Jake names on next activation; flight, repulsors, energy katars and bow; +50% reaction, speed and strength while deployed, about 2 hours on and 2 off; Jake-Protocol-Omega; restriction level 0 adds [Precognative Analysis]). Detail: `../../reference/phill/Phill_Crafting_Projects.md`.
 
 **Aegis power** (owner ruling, 16 Nov 2026; derived values [I]). The Aegis has its own battery, separate from Jake's pools.
 
@@ -114,7 +114,7 @@ Endless Tongues of the Myriad Races (Unique); Legacy of Man (Unique); Wisdom of 
 | Runtime at 75% / 50% / 40% / 30% | 3.0 h / 6.0 h / 10 h / 30 h |
 | Scale against Jake | battery 1.43 × his Mana; full power ≈ 11 × his awake Mana recovery |
 
-Full tables, the Odyssey Suit's equivalent and the assumptions: `../../reference/Phill_Crafting_Projects.md` → "Aegis and Odyssey Suit — power and battery".
+Full tables, the Odyssey Suit's equivalent and the assumptions: `../../reference/phill/Phill_Crafting_Projects.md` → "Aegis and Odyssey Suit — power and battery".
 - Canon gear set [C] (wiki "current equipment", which may postdate level 349; the Voidfiber pieces need level 350, so at 349 he wore earlier armour): Mask of the Golden Forest King (Unique); Umbral Cloak (Legendary); Wrappings of Immutability Magic (Legendary; +500 Wis, +300 Will, +300 Int); Gloves of the Malefic One's Grace (Legendary; +500 Tough, Vit, Str, Agi, End); Boots of the Wandering Sage (Mythical); Heart of the Alchemist (Legendary necklace); Quiver of Perenniality (Legendary). Treat these as available unless the story contradicts them.
 
 ## B-grade evolution — 24 Nov 2026 [S] (`TX-ASC-20261124-024` 0024)

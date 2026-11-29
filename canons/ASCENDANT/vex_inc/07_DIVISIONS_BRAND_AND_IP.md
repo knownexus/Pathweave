@@ -37,7 +37,7 @@ Status: **active product** sold by Vex Inc (on page, `TX-ASC-20261104-004` msgs 
 - **Not established:** price or tiers; owning executive or department (Commercial: Eve; Production & Manufacturing: vacant); unit count and production method; launch date; written terms of service.
 
 ### Water slides — recorded `ALT-SYNC-20261104-090`
-Phill told Vale that Vex sells water slides and named the **Goddess Artemis** and the **Malefic Viper** as customers willing to give references (both had slide networks built for their homes: `reference/Divine_Realm_Homes.md`, Villy's sheet) and **Nevermore** as a prospective client with paperwork in progress. He referred enquiries to "marketing" (Mira). Pricing, terms and whether past builds were sales are not established.
+Phill told Vale that Vex sells water slides and named the **Goddess Artemis** and the **Malefic Viper** as customers willing to give references (both had slide networks built for their homes: `reference/world/Divine_Realm_Homes.md`, Villy's sheet) and **Nevermore** as a prospective client with paperwork in progress. He referred enquiries to "marketing" (Mira). Pricing, terms and whether past builds were sales are not established.
 
 ## Future/possible divisions
 

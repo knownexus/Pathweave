@@ -22,6 +22,6 @@ There is no obligation to give every present character a line. Let people contin
 - **Nessa is Art**, but Jake and Caleb do not know; an undisclosed cover does not become public through narration. Evidence: canons/ASCENDANT/00_CURRENT_STATE.md active resume.
 - Art accepted the *groomswoman* invitation in visible unsaved conversation. Phill intends to ask Jake to be best man but **has not asked**. Evidence: current chat, not yet a durable checkpoint.
 - Phill expanded physical space for the range; Art and other archers are prototyping **simulated layout** and schematics; do not narrate the completed range as built. Evidence: visible current chat.
-- Jake already has a separate shielded alchemical archery test range in *his lab*, which is not the proposed group practice range. Evidence: reference/Phill_Private_Library_and_Research_Facility.md.
+- Jake already has a separate shielded alchemical archery test range in *his lab*, which is not the proposed group practice range. Evidence: reference/phill/Phill_Private_Library_and_Research_Facility.md.
 
 Read actual canonical dialogue via get_dialogue_references when voice is especially material; do not make a reference search mandatory on every short turn.

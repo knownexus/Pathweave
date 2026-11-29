@@ -2,7 +2,7 @@
 
 **BRANCH GUARD:** ASCENDANT persistent canon only.
 
-**Authority:** fast-reference mirror only. `01_Character_Bible.md` controls portrayal, `03_Relationship_Map.md` relationships, `00_VOICE_BLOCKS.md` voice, `reference/00_CALLBACK_KNOWLEDGE_BOUNDARIES.md` knowledge. Deeper canon history: `../Dina_Character_Sheet.md`. Mechanics: `../system_profiles/Dina_System_Profile.md`. Appearance: `../../reference/Dina_Visual_Reference.md`. Researched 18 Nov 2026 (owner request) from *The Primal Hunter* Books 9–16. Story status through `TX-ASC-20261118-003` / CAP 000152.
+**Authority:** fast-reference mirror only. `01_Character_Bible.md` controls portrayal, `03_Relationship_Map.md` relationships, `00_VOICE_BLOCKS.md` voice, `reference/00_CALLBACK_KNOWLEDGE_BOUNDARIES.md` knowledge. Deeper canon history: `../Dina_Character_Sheet.md`. Mechanics: `../system_profiles/Dina_System_Profile.md`. Appearance: `../../reference/visuals/Dina_Visual_Reference.md`. Researched 18 Nov 2026 (owner request) from *The Primal Hunter* Books 9–16. Story status through `TX-ASC-20261118-003` / CAP 000152.
 
 **Source key:** **[C]** Primal Hunter canon; **[S]** established in this story; **[I]** inference or placeholder.
 
@@ -17,7 +17,7 @@
 ## Who she is (one paragraph)
 A druid who grew up in a greenhouse among plants, taught by Tonken from childhood, now a seasoned Nevermore veteran: still shy with strangers, but warm, scholarly, dryly funny and morally steady. She heals first and fights second, speaks to plants and forests, and is armoured by **Bobo**, a sentient living-wood Guardian who is her best friend [C 9.73.8, 10.5.62]. Her faction, the Pantheon of Life, hoped she would bond romantically with Jake; she never wanted that [C 12.64.56].
 
-## Appearance (PARTIAL; see `../../reference/Dina_Visual_Reference.md`)
+## Appearance (PARTIAL; see `../../reference/visuals/Dina_Visual_Reference.md`)
 **Brown eyes** (owner). Green skin (darker green when she blushes); very long wavy leaf-green hair with small red-pink blossoms; a flower circlet or red headband; two slender pale antlers (large wooden antlers in her empowered form); official art shows a leaf skirt, red sash, red arm bands, bare feet and a tall vine-topped wooden staff; canon also gives her a robe and Bobo's wooden armour. **Height and face shape are not set. Do not invent them.**
 
 ## Key facts

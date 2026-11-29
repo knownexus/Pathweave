@@ -73,9 +73,9 @@ Do not use artistic composition as an excuse to permanently rescale identities.
 
 ## 3.1 Phill — MULTIFORM / LOCKED
 
-**Full locks:** `Phill_Visual_Identity_Lock.md` (biological identity); `Phill_Pure_Eidolon_Form.md` (seven original named configurations, seven impossible-geometry/monstrous variants and visual references).
+**Full locks:** `../phill/Phill_Visual_Identity_Lock.md` (biological identity); `../phill/Phill_Pure_Eidolon_Form.md` (seven original named configurations, seven impossible-geometry/monstrous variants and visual references).
 
-**Current race:** Eidolon (A); biological Elven Manifestation retains the familiar identity below, with pointed ears. Pure form is void-black with silver-white/violet threads, and may be humanoid (Eidolic Aspect) or non-humanoid (Existential Nexus, The Singularity, The Nebula, The Bloom, The Lattice). Pure forms have no fixed height or biological facial requirements. The named compact combat configuration **The Convergence Aspect** is covered by [Phill_Convergence_Aspect.md](Phill_Convergence_Aspect.md), with a low void-black four-armed/two-sword-and-bow silhouette, six pointed support limbs and silver-violet streaming physical filaments. It is a pure-form combat posture, not an elf identity revision or a System skill. The additional impossible-geometry variants are The Hyperbolic Bloom, The Klein Nexus, The Möbius Veil, The Folded Lattice, The Recursive Singularity, The Paradox Aspect and The Unending Procession (colossal segmented arthropod-like nightmare; owner-selected image faithfully described in the detailed lock). No fixed size, inherent terror aura or new mechanics.
+**Current race:** Eidolon (A); biological Elven Manifestation retains the familiar identity below, with pointed ears. Pure form is void-black with silver-white/violet threads, and may be humanoid (Eidolic Aspect) or non-humanoid (Existential Nexus, The Singularity, The Nebula, The Bloom, The Lattice). Pure forms have no fixed height or biological facial requirements. The named compact combat configuration **The Convergence Aspect** is covered by [Phill_Convergence_Aspect.md](../phill/Phill_Convergence_Aspect.md), with a low void-black four-armed/two-sword-and-bow silhouette, six pointed support limbs and silver-violet streaming physical filaments. It is a pure-form combat posture, not an elf identity revision or a System skill. The additional impossible-geometry variants are The Hyperbolic Bloom, The Klein Nexus, The Möbius Veil, The Folded Lattice, The Recursive Singularity, The Paradox Aspect and The Unending Procession (colossal segmented arthropod-like nightmare; owner-selected image faithfully described in the detailed lock). No fixed size, inherent terror aura or new mechanics.
 
 **Identity-critical summary (biological appearance):**
 - Male biological appearance, 31-year-old identity; was human.
@@ -197,7 +197,7 @@ Therefore Blue is also **160 cm**.
 
 ## 3.7 Art — LOCKED
 
-**Detailed authoritative lock:** `../character_sheets/Art_Character_Sheet.md` → **Current Art visual identity lock (Phill-approved, 2026-11-03)**. The earlier 2026-09-28 prompt there is historical and superseded where inconsistent.
+**Detailed authoritative lock:** `../../character_sheets/Art_Character_Sheet.md` → **Current Art visual identity lock (Phill-approved, 2026-11-03)**. The earlier 2026-09-28 prompt there is historical and superseded where inconsistent.
 
 **Identity-critical summary:**
 - Adult wood-elf woman, early-20s visual presentation.
@@ -436,16 +436,16 @@ The goal of this section is to prevent future sessions from silently "finishing"
 
 | Character | Detailed source |
 |---|---|
-| Phill | `Phill_Visual_Identity_Lock.md` |
+| Phill | `../phill/Phill_Visual_Identity_Lock.md` |
 | Jake Thayne | `Jake_Thayne_Visual_Identity_Lock.md` |
 | Caleb Thayne | `Caleb_Thayne_Visual_Identity_Lock.md` |
 | Aeon Clok | `Aeon_Clok_Visual_Identity_Lock.md` |
 | Mira | `Mira_Visual_Identity_Lock.md` |
 | Blue | `Mira_Visual_Identity_Lock.md` → Blue inheritance rule |
-| Art | `../character_sheets/Art_Character_Sheet.md` → canonical visual reference |
+| Art | `../../character_sheets/Art_Character_Sheet.md` → canonical visual reference |
 | Umbra | `Umbra_Novi_Visual_Identity_and_Comparison.md` |
 | Novi | `Umbra_Novi_Visual_Identity_and_Comparison.md` |
-| Artemis | `../character_sheets/Goddess_Artemis_Character_Sheet.md` + higher-authority Artemis canon; partial only |
+| Artemis | `../../character_sheets/Goddess_Artemis_Character_Sheet.md` + higher-authority Artemis canon; partial only |
 | Saelira | `Saelira_Aven_Visual_Identity_Lock.md` — Saelira appearance |
 | Aven | `Saelira_Aven_Visual_Identity_Lock.md` — Aven appearance and family resemblance |
 | Dina | `Dina_Visual_Reference.md` — canon traits, owner-supplied official art summary, brown eyes and prompt guidance; PARTIAL, not a full Phill-approved lock |

@@ -228,7 +228,7 @@ Current schedule structure established in play:
 - Jake's timetable adds extra beginner shadow practice and foundational movement;
 - Sunday is protected recovery.
 
-Nessa (Art), an independent trainee outside this exercise, has her own timetable on the same framework: `reference/Court_of_Shadows_Training_Academy_Nessa_Timetable.md`; all five at a glance: `reference/Academy_Timetables_Quick_Reference.md` (`ALT-SYNC-20261103-086`).
+Nessa (Art), an independent trainee outside this exercise, has her own timetable on the same framework: `reference/academy/Court_of_Shadows_Training_Academy_Nessa_Timetable.md`; all five at a glance: `reference/academy/Academy_Timetables_Quick_Reference.md` (`ALT-SYNC-20261103-086`).
 
 The family-intake timetable reference remains a planning/issued-framework aid, but actual baseline placement and later Academy changes control any specific conflict.
 

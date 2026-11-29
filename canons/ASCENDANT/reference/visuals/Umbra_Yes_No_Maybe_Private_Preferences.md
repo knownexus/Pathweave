@@ -2,7 +2,7 @@
 
 # Umbra — "Yes · No · Maybe" Preference Form (27 October 2026)
 
-**RESTRICTED PRIVATE REFERENCE — adult, consensual, Phill and Umbra only.** Verbatim record of the completed form Umbra gave Phill on 27 October 2026 (Phill's own, reviewed version was exchanged at the same time and is recorded in `Phill_Yes_No_Maybe_Private_Preferences.md`; see `TX-ASC-20261024-005` shard-002 msgs 0101–0199, callback chunk `076`, and `TX-ASC-20261025-001`, chunk `078`). Supplied by the owner as `Umbra_YesNoMaybe.odt` on 27 Oct 2026 (`ALT-SYNC-20261027-051`).
+**RESTRICTED PRIVATE REFERENCE — adult, consensual, Phill and Umbra only.** Verbatim record of the completed form Umbra gave Phill on 27 October 2026 (Phill's own, reviewed version was exchanged at the same time and is recorded in `../phill/Phill_Yes_No_Maybe_Private_Preferences.md`; see `TX-ASC-20261024-005` shard-002 msgs 0101–0199, callback chunk `076`, and `TX-ASC-20261025-001`, chunk `078`). Supplied by the owner as `Umbra_YesNoMaybe.odt` on 27 Oct 2026 (`ALT-SYNC-20261027-051`).
 
 ## How to use this file
 

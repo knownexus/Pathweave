@@ -1818,7 +1818,7 @@ End:   TX-ASC-20261114-025 canons/ASCENDANT/transcripts/sessions/2026-11-14/TX-A
 Kind: rules · Status: agreed; sent to Valdemar · Who: Phill, Caleb (commander), Umbra
 Location: the chess lounge, by Vex to Valhal
 Question: How can the attackers get a genuine route to victory without making the isolated room trivial?
-Result: Fatal injury auto-relocates a defender behind the family ward and eliminates them from the exterior defence. Staying in the lounge also removes a defender from the exterior roster. A declared temporary recovery doesn't count (Caleb). When every exterior defender is out, the causal isolation drops but Phill's ordinary wards remain. The family area stays safe. Caleb commands, and no layout or positions are disclosed. Phill tells Valdemar they'll finish the game "whether you're there or not". **Owner rulings (2026-11-14):** the healing and return line was **not** sent (the defenders' secret); Mira is the interior defender; fatal relocation is floor safety; Caleb can only advise evacuation; crystals land at the training-hall entrance; the start trigger is agreed when the army arrives. See `canons/ASCENDANT/reference/Chess_Siege_Continuity_Report.md`.
+Result: Fatal injury auto-relocates a defender behind the family ward and eliminates them from the exterior defence. Staying in the lounge also removes a defender from the exterior roster. A declared temporary recovery doesn't count (Caleb). When every exterior defender is out, the causal isolation drops but Phill's ordinary wards remain. The family area stays safe. Caleb commands, and no layout or positions are disclosed. Phill tells Valdemar they'll finish the game "whether you're there or not". **Owner rulings (2026-11-14):** the healing and return line was **not** sent (the defenders' secret); Mira is the interior defender; fatal relocation is floor safety; Caleb can only advise evacuation; crystals land at the training-hall entrance; the start trigger is agreed when the army arrives. See `canons/ASCENDANT/reference/continuity/Chess_Siege_Continuity_Report.md`.
 Tags: #siege #rules #caleb #valdemar #runa #chess #agreed
 
 ## EXP-ASC-0195 — The 2,048-thread chess analysis
@@ -1891,7 +1891,7 @@ Question: Can an instance of Phill's Umbra model, cut off from Phill, compare hi
 Result: Phill severs everything except the mana supply and his ability to withdraw his own input. Umbra gets a private, revocable interface. **Umbra's safeguards:** full isolation, either can withdraw, and only differences and uncertainties are reported unless disclosure is authorised. **Shadow Umbra's addition:** keep the original observational model separate, "Otherwise you'll contaminate your baseline". Villy: "Now we're doing science." The comparison replies are lost (`GAP-ASC-20261116-001`). The event record says it explored affection, independence and time together: Phill loves Umbra's Court work, not merely tolerates it, and he hears "I love you" as passing a benchmark.
 Related: EXP-ASC-0199, EXP-ASC-0201
 Tags: #models #umbra #consent #privacy #interface
-Source: callback 242; `reference/2026-11-15_Shadow_Model_Trust_And_Fiancee_Promotion.md` §1.
+Source: callback 242; `reference/continuity/2026-11-15_Shadow_Model_Trust_And_Fiancee_Promotion.md` §1.
 
 ## EXP-ASC-0201 — One-way memory interface: Phill shows Umbra his old breakup
 Start: TX-ASC-20261116-001 canons/ASCENDANT/transcripts/sessions/2026-11-16/TX-ASC-20261116-001/shard-001_messages-0001-0020.md msg 0013 — "I offer her a connection with a interface"

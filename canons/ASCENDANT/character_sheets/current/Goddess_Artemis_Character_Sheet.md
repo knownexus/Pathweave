@@ -6,7 +6,7 @@
 - **Now:** see `00_CURRENT_STATE.md` for the live scene.
 - Everything below is dated history; where it conflicts with this portrait or the voice block, those win.
 
-**Deep-time/avatars safeguard (owner 2026-11-05):** Artemis spent over four eras one step from Godqueen (Ch. 1162); exact birth era and age unknown. She usually keeps her true body in her divine realm meditating, training and advancing skills while her avatars handle politics (Ch. 1209). Do not restrict her to a single physical scene/activity, nor invent unlimited simultaneous bodies, unearned knowledge or no avatar cost. **Art is a separate independent person**, not an Artemis avatar. See ../../reference/Primal_Hunter_Temporal_Scale_and_Divine_Manifestations.md.
+**Deep-time/avatars safeguard (owner 2026-11-05):** Artemis spent over four eras one step from Godqueen (Ch. 1162); exact birth era and age unknown. She usually keeps her true body in her divine realm meditating, training and advancing skills while her avatars handle politics (Ch. 1209). Do not restrict her to a single physical scene/activity, nor invent unlimited simultaneous bodies, unearned knowledge or no avatar cost. **Art is a separate independent person**, not an Artemis avatar. See ../../reference/world/Primal_Hunter_Temporal_Scale_and_Divine_Manifestations.md.
 
 **System profile (levels, stats, titles, skills, equipment):** `../system_profiles/Gods_and_Entities_System_Profile.md` (`ALT-SYNC-20261101-070`).
 
@@ -51,7 +51,7 @@
 - **Hot-tub caution:** after the later expansion the transcript explicitly describes the hot tub as having become the pool complex; do not automatically count a separate current hot tub plus pool unless later canon re-establishes two installations.
 - Guest access remains Artemis-controlled. A guest room, pool invitation or Phill invitation does not itself authorize entry to her Divine Realm.
 - No completed blanket “key” / unrestricted standing invitation is established by the reviewed source. A possible standing-invitation/Covenant upgrade was discussed, but should not be treated as completed without later canon.
-- Detailed source-backed room/contents/functionality reference: `canons/ASCENDANT/reference/Divine_Realm_Homes.md`.
+- Detailed source-backed room/contents/functionality reference: `canons/ASCENDANT/reference/world/Divine_Realm_Homes.md`.
 
 ## Recent combat / knowledge continuity
 - Artemis did not witness the original Valdemar training or original Phill-vs-Jake messy-objective fight; she first encountered Phill's changed fighting later and received context/recording review.

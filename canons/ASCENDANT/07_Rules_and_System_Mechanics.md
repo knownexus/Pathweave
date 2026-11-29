@@ -6,7 +6,7 @@ Primal Hunter eras last billions of years; the named ancient Primordials and god
 
 Gods can use avatars while their true bodies perform other activities; do not force one-body exclusivity. Do not presume ungrounded active avatars, perfect parallel attention, all-knowing knowledge or no consequences for avatar loss. Valdemar uses infused homunculi/quasi-avatars; Minaga's genuine shared-mind clones are different. Morenaga and Art are independent persons; Eve's localized avatar is Nevermore herself. Maintain knowledge, access, identity, agency and consent boundaries.
 
-Jorren Vale served **23 years as quartermaster**; this is NOT an age. For exact scales, sources, case-specific exceptions and caveats see reference/Primal_Hunter_Temporal_Scale_and_Divine_Manifestations.md.
+Jorren Vale served **23 years as quartermaster**; this is NOT an age. For exact scales, sources, case-specific exceptions and caveats see reference/world/Primal_Hunter_Temporal_Scale_and_Divine_Manifestations.md.
 
 **Split note (2026-10-18):** this file is the **core** of File 07: the operating rules applied on every turn (POV, book-canon knowledge rule, standing narration rules, Vex/Covenant input and rendering, control commands, consent/knowledge walls, checkpoint receipts). The mechanics catalogue formerly in this file is preserved verbatim, in original order, in `07b_Mechanics_Reference.md`. Both files are the same File-07 authority tier; a reference to a File-07 mechanic that is not here resolves to `07b_Mechanics_Reference.md`. Load it at the pinned SHA before relying on a mechanic, equipment effect, skill application, wager rule or organization mechanic.
 

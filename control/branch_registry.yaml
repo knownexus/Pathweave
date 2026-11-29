@@ -28,24 +28,24 @@ branches:
     legacy_id: ALT
     references:
       character_sheets: canons/ASCENDANT/character_sheets/00_Character_Sheets_INDEX.md
-      character_visual_identity_bible: canons/ASCENDANT/reference/Character_Visual_Identity_Bible.md
-      phill_visual_identity: canons/ASCENDANT/reference/Phill_Visual_Identity_Lock.md
-      jake_visual_identity: canons/ASCENDANT/reference/Jake_Thayne_Visual_Identity_Lock.md
-      caleb_visual_identity: canons/ASCENDANT/reference/Caleb_Thayne_Visual_Identity_Lock.md
-      aeon_visual_identity: canons/ASCENDANT/reference/Aeon_Clok_Visual_Identity_Lock.md
-      mira_visual_identity: canons/ASCENDANT/reference/Mira_Visual_Identity_Lock.md
-      umbra_visual_identity: canons/ASCENDANT/reference/Umbra_Visual_Identity_Lock.md
-      umbra_novi_visual_comparison: canons/ASCENDANT/reference/Umbra_Novi_Visual_Identity_and_Comparison.md
+      character_visual_identity_bible: canons/ASCENDANT/reference/visuals/Character_Visual_Identity_Bible.md
+      phill_visual_identity: canons/ASCENDANT/reference/phill/Phill_Visual_Identity_Lock.md
+      jake_visual_identity: canons/ASCENDANT/reference/visuals/Jake_Thayne_Visual_Identity_Lock.md
+      caleb_visual_identity: canons/ASCENDANT/reference/visuals/Caleb_Thayne_Visual_Identity_Lock.md
+      aeon_visual_identity: canons/ASCENDANT/reference/visuals/Aeon_Clok_Visual_Identity_Lock.md
+      mira_visual_identity: canons/ASCENDANT/reference/visuals/Mira_Visual_Identity_Lock.md
+      umbra_visual_identity: canons/ASCENDANT/reference/visuals/Umbra_Visual_Identity_Lock.md
+      umbra_novi_visual_comparison: canons/ASCENDANT/reference/visuals/Umbra_Novi_Visual_Identity_and_Comparison.md
       skill_sheets: canons/ASCENDANT/skill_sheets/00_SKILL_SHEETS_INDEX.md
       vex_inc: canons/ASCENDANT/vex_inc/00_VEX_INC_INDEX.md
-      order_academy: canons/ASCENDANT/reference/Order_Academy_Academic_Standards.md
-      court_academy: canons/ASCENDANT/reference/Court_of_Shadows_Training_Academy.md
-      court_academy_calendar: canons/ASCENDANT/reference/Court_of_Shadows_Training_Academy_Calendar_and_Timetables.md
+      order_academy: canons/ASCENDANT/reference/academy/Order_Academy_Academic_Standards.md
+      court_academy: canons/ASCENDANT/reference/academy/Court_of_Shadows_Training_Academy.md
+      court_academy_calendar: canons/ASCENDANT/reference/academy/Court_of_Shadows_Training_Academy_Calendar_and_Timetables.md
       court_of_shadows_folder: canons/ASCENDANT/court_of_shadows/00_COURT_OF_SHADOWS_INDEX.md
-      phill_yes_no_maybe_private: canons/ASCENDANT/reference/Phill_Yes_No_Maybe_Private_Preferences.md
-      umbra_yes_no_maybe_private: canons/ASCENDANT/reference/Umbra_Yes_No_Maybe_Private_Preferences.md
-      court_undercover_exercise: canons/ASCENDANT/reference/Court_of_Shadows_Undercover_Recruit_Exercise.md
-      court_academy_family_intake: canons/ASCENDANT/reference/Court_of_Shadows_Training_Academy_Family_Intake_Timetables.md
+      phill_yes_no_maybe_private: canons/ASCENDANT/reference/phill/Phill_Yes_No_Maybe_Private_Preferences.md
+      umbra_yes_no_maybe_private: canons/ASCENDANT/reference/visuals/Umbra_Yes_No_Maybe_Private_Preferences.md
+      court_undercover_exercise: canons/ASCENDANT/reference/academy/Court_of_Shadows_Undercover_Recruit_Exercise.md
+      court_academy_family_intake: canons/ASCENDANT/reference/academy/Court_of_Shadows_Training_Academy_Family_Intake_Timetables.md
       transcript_callback_index: canons/ASCENDANT/reference/transcript_callback_index
       reverse_provenance: canons/ASCENDANT/reference/00_REVERSE_PROVENANCE_MAP.md
       callback_knowledge_boundaries: canons/ASCENDANT/reference/00_CALLBACK_KNOWLEDGE_BOUNDARIES.md

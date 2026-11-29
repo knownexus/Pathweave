@@ -2,7 +2,7 @@
 
 **BRANCH GUARD:** ASCENDANT persistent canon only.
 
-**Authority:** fast-reference mirror only. `01_Character_Bible.md` controls portrayal; `03_Relationship_Map.md` controls relationships; Academy facts: `reference/Court_of_Shadows_Training_Academy.md`. Currentized through `ALT-SYNC-20261027-043`.
+**Authority:** fast-reference mirror only. `01_Character_Bible.md` controls portrayal; `03_Relationship_Map.md` controls relationships; Academy facts: `reference/academy/Court_of_Shadows_Training_Academy.md`. Currentized through `ALT-SYNC-20261027-043`.
 
 ## Who she is
 - A friendly, curious trainee in the Court of Shadows Training Academy, Block Four, second floor. She met the four undercover trainees (Jake = Phill, Vi = Umbra, Charlie = Jake Thayne, Eli = Caleb) through movement class and guides them round the grounds. She knows only the covers.

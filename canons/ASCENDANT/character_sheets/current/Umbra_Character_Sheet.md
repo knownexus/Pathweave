@@ -1,6 +1,6 @@
 # Umbra / Mistress of Shadows — Current Character Mirror (ASCENDANT)
 
-**Current knowledge, ALT-CANON-20261115-139:** Umbra privately knows Phill's disclosed old breakup story, its one-conversation suddenness, his fear of abrupt loss, his past near-yielding to Arthur, and the potential relationship-choice use of `[Precognative Analysis]`. She has **not authorized** that prediction. Her own memories and private model inputs were not disclosed to Phill by default. The fiancee-only emotional squeak remains secret; mock complaints bureaucracy/kill-and-paperwork exchange is affectionate play, not governance or a real assassination contract. She remains a freely choosing fiancée and Court leader. See higher authority 01/03, mechanics 02/07b and `../../reference/2026-11-15_Shadow_Model_Trust_And_Fiancee_Promotion.md`.
+**Current knowledge, ALT-CANON-20261115-139:** Umbra privately knows Phill's disclosed old breakup story, its one-conversation suddenness, his fear of abrupt loss, his past near-yielding to Arthur, and the potential relationship-choice use of `[Precognative Analysis]`. She has **not authorized** that prediction. Her own memories and private model inputs were not disclosed to Phill by default. The fiancee-only emotional squeak remains secret; mock complaints bureaucracy/kill-and-paperwork exchange is affectionate play, not governance or a real assassination contract. She remains a freely choosing fiancée and Court leader. See higher authority 01/03, mechanics 02/07b and `../../reference/continuity/2026-11-15_Shadow_Model_Trust_And_Fiancee_Promotion.md`.
 
 
 ## Settled portrait — read first (`ALT-SYNC-20261114-133`)
@@ -9,7 +9,7 @@
 - **Now:** playing black in the chess siege (see `00_CURRENT_STATE.md`).
 - Everything below is dated history; where it conflicts with this portrait or the voice block, those win.
 
-**Deep-time/availability safeguard (owner 2026-11-05):** Umbra originates in the Second Universe, about 91+ eras old (hundreds of billions of years or more; precise age unknown). Her ancient Court leadership and autonomous professional responsibilities remain intact during time with Phill. Gods can use avatars, and one personal appearance need not consume all possible divine activity, but this does **not** establish an additional specific Umbra avatar, capacity, or automatic sharing of all observations. See ../../reference/Primal_Hunter_Temporal_Scale_and_Divine_Manifestations.md.
+**Deep-time/availability safeguard (owner 2026-11-05):** Umbra originates in the Second Universe, about 91+ eras old (hundreds of billions of years or more; precise age unknown). Her ancient Court leadership and autonomous professional responsibilities remain intact during time with Phill. Gods can use avatars, and one personal appearance need not consume all possible divine activity, but this does **not** establish an additional specific Umbra avatar, capacity, or automatic sharing of all observations. See ../../reference/world/Primal_Hunter_Temporal_Scale_and_Divine_Manifestations.md.
 
 **System profile (levels, stats, titles, skills, equipment):** `../system_profiles/Gods_and_Entities_System_Profile.md` (`ALT-SYNC-20261101-070`).
 
@@ -20,7 +20,7 @@ Vi/Vierna is Umbra; Academy Jake is Phill under a memory restriction, **not a se
 
 **Authority:** fast-reference mirror only. `01_Character_Bible.md` controls portrayal/knowledge and `03_Relationship_Map.md` controls relationship status.
 
-**Visual identity lock (latest images supplied 2026-11-28; older approval 2026-11-07):** See `../../reference/Umbra_Visual_Identity_Lock.md` for the newer daylight turnaround/expression sheet, moonlit standing portrait, and moonlit pose references (originals hosted in `reference/visual_assets/` and embedded in the visual identity lock), plus the historical seven-view facial anchor; `../../reference/Umbra_Novi_Visual_Identity_and_Comparison.md` retains Novi's derived shared lineage. Umbra is 170 cm, with a slim lean-conditioned assassin build, cool slate-gray/violet-toned skin, amber-gold eyes, subtle freckles, long lateral pointed ears and short messy **black** pixie hair. Her standard combat weapons remain daggers, not a bow or quiver. This is a visual mirror, not a change to character or mechanical authority.
+**Visual identity lock (latest images supplied 2026-11-28; older approval 2026-11-07):** See `../../reference/visuals/Umbra_Visual_Identity_Lock.md` for the newer daylight turnaround/expression sheet, moonlit standing portrait, and moonlit pose references (originals hosted in `reference/visual_assets/` and embedded in the visual identity lock), plus the historical seven-view facial anchor; `../../reference/visuals/Umbra_Novi_Visual_Identity_and_Comparison.md` retains Novi's derived shared lineage. Umbra is 170 cm, with a slim lean-conditioned assassin build, cool slate-gray/violet-toned skin, amber-gold eyes, subtle freckles, long lateral pointed ears and short messy **black** pixie hair. Her standard combat weapons remain daggers, not a bow or quiver. This is a visual mirror, not a change to character or mechanical authority.
 
 **Currentized through:** ALT-CP-20261018-021 (MERGED under ALT-SYNC-20261018-019; exact source `TX-ASC-20261018-002`).
 
@@ -114,7 +114,7 @@ Umbra and Novi completed the facility exercise successfully; simulation injuries
 ## Currentization — ALT-SYNC-20261022-030
 - Ran Phill's pre-restriction baseline assessment and passed him: "Your efficiency is bounded by your map."
 - Knew before the others that Phill's armour phases. Confirmed Fen was the training-mission fox with the document; wants to "say hello" to Nora, who impaled her ribs, but does not hold Fen responsible.
-- Now active in the Academy as **Vi/Vierna** (see `reference/Court_of_Shadows_Undercover_Recruit_Exercise.md`).
+- Now active in the Academy as **Vi/Vierna** (see `reference/academy/Court_of_Shadows_Undercover_Recruit_Exercise.md`).
 
 ## Currentization — ALT-SYNC-20261022-031 (Academy)
 - At the Academy as Vi: Room 217; favourite class so far Court Etiquette & Conduct; owns a matching shadow-fox plush from Jake ("when we are allowed out, I'm still hugging the real one").
@@ -138,7 +138,7 @@ Umbra and Novi completed the facility exercise successfully; simulation injuries
 - With Phill she built and reconstructed passages out of her Shadow Realm from a resonance and then from the faint trace of a closed passage, rebuilt it alone from the outside, carried him through, and found it reproducible; in the courtyard she adapted to his strand-stealing by changing resonance mid-hold and layering conflicting movement patterns, and flattened the courtyard's shadows when she stopped playing gently. Detail: `skill_sheets/Phill_and_Umbra_Shadow_Armour_Skin_and_Travel.md`.
 
 ## Private preferences — ALT-SYNC-20261027-051
-- Umbra's completed "Yes · No · Maybe" form (27 Oct) is recorded in full in `reference/Umbra_Yes_No_Maybe_Private_Preferences.md` (restricted: Phill and Umbra only). Headline: strong interest in blood, knives, fear, pain, restraint, capture/escape, punishment, control and deliberate helplessness, always chosen, bounded and followed by aftercare and an explicit return to the real relationship; collars as symbols of chosen possession; non-sexual cuddling is essential; she is less interested in degradation; clear no's include cuckolding and the few items rated No/Never. Consent is contextual, not blanket or permanent. Age-play is adult roleplay, her interest being the older/caregiver/authority role (not infantilisation).
+- Umbra's completed "Yes · No · Maybe" form (27 Oct) is recorded in full in `reference/visuals/Umbra_Yes_No_Maybe_Private_Preferences.md` (restricted: Phill and Umbra only). Headline: strong interest in blood, knives, fear, pain, restraint, capture/escape, punishment, control and deliberate helplessness, always chosen, bounded and followed by aftercare and an explicit return to the real relationship; collars as symbols of chosen possession; non-sexual cuddling is essential; she is less interested in degradation; clear no's include cuckolding and the few items rated No/Never. Consent is contextual, not blanket or permanent. Age-play is adult roleplay, her interest being the older/caregiver/authority role (not infantilisation).
 
 ## Currentization — ALT-SYNC-20261029-056 (night of 27 Oct to the next lunch)
 - Gave Phill a small shadow crescent below his collarbone; received his shadow fox and named it **Sable**; controls Sable; wants to train her (come, stay, return to skin).

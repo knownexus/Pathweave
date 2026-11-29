@@ -28,7 +28,7 @@
 - **Who knows she is Art:** Phill and Art only.
 - **Printed timetable:** shows only "Nessa", Room 224 and her classes — nothing linking her to Art, Phill or the four.
 
-**Timetable images:** [Week 1](images/family_intake_timetables/nessa_week1.png) · [Week 2](images/family_intake_timetables/nessa_week2.png) · [Week 3](images/family_intake_timetables/nessa_week3.png) · [Week 4](images/family_intake_timetables/nessa_week4.png) · [Block I default week](images/family_intake_timetables/nessa_block1_default_week.png)
+**Timetable images:** [Week 1](../images/family_intake_timetables/nessa_week1.png) · [Week 2](../images/family_intake_timetables/nessa_week2.png) · [Week 3](../images/family_intake_timetables/nessa_week3.png) · [Week 4](../images/family_intake_timetables/nessa_week4.png) · [Block I default week](../images/family_intake_timetables/nessa_block1_default_week.png)
 
 ### Block 0 (Intake Weeks 1–4)
 

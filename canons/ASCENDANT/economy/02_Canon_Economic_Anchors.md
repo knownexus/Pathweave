@@ -42,7 +42,7 @@ Indicative subtotal: **4,850,000 nominal Credits/year** agreed current cash sala
 
 ## C. Existing [PW] craft and organisational facts
 
-See [Phill crafting projects](../reference/Phill_Crafting_Projects.md) and [open corporate matters](../vex_inc/08_OPEN_CORPORATE_ITEMS.md).
+See [Phill crafting projects](../reference/phill/Phill_Crafting_Projects.md) and [open corporate matters](../vex_inc/08_OPEN_CORPORATE_ITEMS.md).
 - **Odyssey Suit** is an already-completed Divine soulbound item; **Troublebug** is completed Sacred B-grade. Phill's original Mythical bow remains damaged but retained.
 - **The Good Apron, Wandering Forge, Twin Verdict** and other OOC-design entries remain **unbuilt**.
 - Offering the Court **Odyssey Suits at material cost plus possible Vex maintenance** remains a **proposal**, not a signed equipment sale or maintenance agreement.

@@ -4,11 +4,11 @@
 
 **Purpose:** Individual Academy timetables for the four incognito recruits from the "family outing" plan (`12_LIVE_RAW_TRANSCRIPT_PART9.md`): Phill, Jake Thayne, Caleb Thayne and Umbra enrolling as fresh Court novices under false identities with restricted access to their accumulated experience.
 
-**Status:** Generated at Phill's request on 2026-10-18 and revised the same day so the four share most classes and all study and free time. **Superseded in-story (ALT-SYNC-20261022-031):** the four have entered under their covers (Jake, Vi/Vierna, Charlie, Eli/Elias) and received issued schedules; `reference/Court_of_Shadows_Undercover_Recruit_Exercise.md` §10 controls. The historical status note follows. It is a **planning reference**. In-story, no timetable has been issued yet: the intake date is unverified (Umbra explicitly declined to guess it), cover identities have not been created and nobody has enrolled.
+**Status:** Generated at Phill's request on 2026-10-18 and revised the same day so the four share most classes and all study and free time. **Superseded in-story (ALT-SYNC-20261022-031):** the four have entered under their covers (Jake, Vi/Vierna, Charlie, Eli/Elias) and received issued schedules; `reference/academy/Court_of_Shadows_Undercover_Recruit_Exercise.md` §10 controls. The historical status note follows. It is a **planning reference**. In-story, no timetable has been issued yet: the intake date is unverified (Umbra explicitly declined to guess it), cover identities have not been created and nobody has enrolled.
 
-**Derived from:** `reference/Court_of_Shadows_Undercover_Recruit_Exercise.md` (the authoritative record of this exercise's participants, restrictions, restoration and consent rules; it wins any conflict with this file), `reference/Court_of_Shadows_Training_Academy.md` (curriculum, including the §7A Shadow Arts, Arcane Craft and Court Life strands; staff; facilities; admissions) and `reference/Court_of_Shadows_Training_Academy_Calendar_and_Timetables.md` (block durations, daily rhythm, workload, night training). Where this file conflicts with either parent, the parent wins. Higher-authority character, mechanics and current-state facts win over both.
+**Derived from:** `reference/academy/Court_of_Shadows_Undercover_Recruit_Exercise.md` (the authoritative record of this exercise's participants, restrictions, restoration and consent rules; it wins any conflict with this file), `reference/academy/Court_of_Shadows_Training_Academy.md` (curriculum, including the §7A Shadow Arts, Arcane Craft and Court Life strands; staff; facilities; admissions) and `reference/academy/Court_of_Shadows_Training_Academy_Calendar_and_Timetables.md` (block durations, daily rhythm, workload, night training). Where this file conflicts with either parent, the parent wins. Higher-authority character, mechanics and current-state facts win over both.
 
-**Nessa (Art):** her timetable, built on the same framework, is `reference/Court_of_Shadows_Training_Academy_Nessa_Timetable.md`. She is not part of the four's section arrangements, pairs or teams. **All five at a glance:** `reference/Academy_Timetables_Quick_Reference.md`.
+**Nessa (Art):** her timetable, built on the same framework, is `reference/academy/Court_of_Shadows_Training_Academy_Nessa_Timetable.md`. She is not part of the four's section arrangements, pairs or teams. **All five at a glance:** `reference/academy/Academy_Timetables_Quick_Reference.md`.
 
 ---
 
@@ -40,7 +40,7 @@
 
 ### 1.0 Timetable images
 
-Colour-coded PNG versions of every grid are in `images/family_intake_timetables/`, one per person per week. In the images, purple cells are the ◐ split periods.
+Colour-coded PNG versions of every grid are in `../images/family_intake_timetables/`, one per person per week. In the images, purple cells are the ◐ split periods.
 
 ### 1.1 New curriculum used in these timetables
 
@@ -78,7 +78,7 @@ From the agreed plan in the transcript:
 
 ## 2. Phill
 
-**Timetable images:** [Week 1](images/family_intake_timetables/phill_week1.png) · [Week 2](images/family_intake_timetables/phill_week2.png) · [Week 3](images/family_intake_timetables/phill_week3.png) · [Week 4](images/family_intake_timetables/phill_week4.png) · [Block I default week](images/family_intake_timetables/phill_block1_default_week.png)
+**Timetable images:** [Week 1](../images/family_intake_timetables/phill_week1.png) · [Week 2](../images/family_intake_timetables/phill_week2.png) · [Week 3](../images/family_intake_timetables/phill_week3.png) · [Week 4](../images/family_intake_timetables/phill_week4.png) · [Block I default week](../images/family_intake_timetables/phill_block1_default_week.png)
 
 **Profile:**
 - Restricted: combat experience, assassin-relevant experience, shadow manipulation, concealed abilities, and the **memory** that anything is concealed.
@@ -161,7 +161,7 @@ From the agreed plan in the transcript:
 
 ## 3. Jake Thayne
 
-**Timetable images:** [Week 1](images/family_intake_timetables/jake_week1.png) · [Week 2](images/family_intake_timetables/jake_week2.png) · [Week 3](images/family_intake_timetables/jake_week3.png) · [Week 4](images/family_intake_timetables/jake_week4.png) · [Block I default week](images/family_intake_timetables/jake_block1_default_week.png)
+**Timetable images:** [Week 1](../images/family_intake_timetables/jake_week1.png) · [Week 2](../images/family_intake_timetables/jake_week2.png) · [Week 3](../images/family_intake_timetables/jake_week3.png) · [Week 4](../images/family_intake_timetables/jake_week4.png) · [Block I default week](../images/family_intake_timetables/jake_block1_default_week.png)
 
 **Profile:**
 - Restricted: access to learned combat experience.
@@ -243,7 +243,7 @@ From the agreed plan in the transcript:
 
 ## 4. Caleb Thayne
 
-**Timetable images:** [Week 1](images/family_intake_timetables/caleb_week1.png) · [Week 2](images/family_intake_timetables/caleb_week2.png) · [Week 3](images/family_intake_timetables/caleb_week3.png) · [Week 4](images/family_intake_timetables/caleb_week4.png) · [Block I default week](images/family_intake_timetables/caleb_block1_default_week.png)
+**Timetable images:** [Week 1](../images/family_intake_timetables/caleb_week1.png) · [Week 2](../images/family_intake_timetables/caleb_week2.png) · [Week 3](../images/family_intake_timetables/caleb_week3.png) · [Week 4](../images/family_intake_timetables/caleb_week4.png) · [Block I default week](../images/family_intake_timetables/caleb_block1_default_week.png)
 
 **Profile:**
 - Restricted: accumulated combat experience.
@@ -326,7 +326,7 @@ From the agreed plan in the transcript:
 
 ## 5. Umbra
 
-**Timetable images:** [Week 1](images/family_intake_timetables/umbra_week1.png) · [Week 2](images/family_intake_timetables/umbra_week2.png) · [Week 3](images/family_intake_timetables/umbra_week3.png) · [Week 4](images/family_intake_timetables/umbra_week4.png) · [Block I default week](images/family_intake_timetables/umbra_block1_default_week.png)
+**Timetable images:** [Week 1](../images/family_intake_timetables/umbra_week1.png) · [Week 2](../images/family_intake_timetables/umbra_week2.png) · [Week 3](../images/family_intake_timetables/umbra_week3.png) · [Week 4](../images/family_intake_timetables/umbra_week4.png) · [Block I default week](../images/family_intake_timetables/umbra_block1_default_week.png)
 
 **Profile:**
 - Restricted: access to accumulated combat experience. Her memory is **not** restricted.

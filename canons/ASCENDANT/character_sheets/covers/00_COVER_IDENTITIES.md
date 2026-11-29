@@ -35,7 +35,7 @@
 
 ## Related
 
-- Exercise rules and status: `reference/Court_of_Shadows_Undercover_Recruit_Exercise.md` (§14 is the current status).
+- Exercise rules and status: `reference/academy/Court_of_Shadows_Undercover_Recruit_Exercise.md` (§14 is the current status).
 - Live endpoint: `00_CURRENT_STATE.md`.
 
 ## Cross-relationship continuity guard (current)

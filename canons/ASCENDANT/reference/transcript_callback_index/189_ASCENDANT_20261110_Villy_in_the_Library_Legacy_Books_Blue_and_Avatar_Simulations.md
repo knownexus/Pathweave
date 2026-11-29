@@ -1,6 +1,6 @@
 # Callback 189 — Villy and Viridia in the library; the Legacy books; Blue; editing Legacies; restricted-avatar simulations
 
-**Sources:** `TX-ASC-20261110-009` msgs 0001–0030 (`canons/ASCENDANT/transcripts/sessions/2026-11-10/TX-ASC-20261110-009/shard-001_messages-0001-0030.md`) and `TX-ASC-20261110-010` msgs 0001–0002 (`canons/ASCENDANT/transcripts/sessions/2026-11-10/TX-ASC-20261110-010/shard-001_messages-0001-0024.md`). No fight. See `reference/Phill_Private_Library_and_Research_Facility.md`.
+**Sources:** `TX-ASC-20261110-009` msgs 0001–0030 (`canons/ASCENDANT/transcripts/sessions/2026-11-10/TX-ASC-20261110-009/shard-001_messages-0001-0030.md`) and `TX-ASC-20261110-010` msgs 0001–0002 (`canons/ASCENDANT/transcripts/sessions/2026-11-10/TX-ASC-20261110-010/shard-001_messages-0001-0024.md`). No fight. See `reference/phill/Phill_Private_Library_and_Research_Facility.md`.
 
 - **`-009` 0001–0002 — on the stairs.** Villy is grateful Phill left the Chosen bond alone.
 - **`-009` 0003–0010 — the library.**

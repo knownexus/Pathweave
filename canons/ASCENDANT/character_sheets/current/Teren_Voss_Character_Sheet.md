@@ -2,7 +2,7 @@
 
 **BRANCH GUARD:** ASCENDANT persistent canon only.
 
-**Authority:** fast-reference mirror only; `reference/Court_of_Shadows_Training_Academy.md` §4 controls his role (Master of Extraction & Field Survival). On page in `TX-ASC-20261029-006`–`-007` (ALT-SYNC-20261030-059).
+**Authority:** fast-reference mirror only; `reference/academy/Court_of_Shadows_Training_Academy.md` §4 controls his role (Master of Extraction & Field Survival). On page in `TX-ASC-20261029-006`–`-007` (ALT-SYNC-20261030-059).
 
 ## Who he is
 - Instructor of **Response to Compromise** in the Mock District (13:15-17:00 on the planned timetable). Appearance on page: practical dark training clothes, closely cropped hair, a pale scar across one eyebrow, a clipboard.

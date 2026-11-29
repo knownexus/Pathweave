@@ -25,7 +25,7 @@
 | Level (last canon) | Dryad level **205** (Book 9) → **311** (Book 16), still C-grade [C 9.72.53, 16.16.48]. ASCENDANT's Jake is at level 349, so see `system_profiles/Dina_System_Profile.md` for the advanced figure [I]. |
 
 ### Appearance
-Full detail and the image-prompt guard: `../reference/Dina_Visual_Reference.md` (PARTIAL lock). Established anchors:
+Full detail and the image-prompt guard: `../reference/visuals/Dina_Visual_Reference.md` (PARTIAL lock). Established anchors:
 - **Brown eyes** (owner ruling, 18 Nov 2026) [S].
 - **Official art** (owner-supplied, 18 Nov 2026) shows very long, wavy, leaf-textured green hair with small red-pink blossoms, a pink flower circlet or red headband, two slender pale branch-like antlers, a leaf skirt with a red sash, red arm bands, bare feet and a tall vine-topped wooden staff [S].
 - **Green skin**; she blushes a darker green [C 10.2.53].

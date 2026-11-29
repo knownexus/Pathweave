@@ -10,7 +10,7 @@
 - **Time:** Eras last billions of years. Villy, Aeon, Wyrmgod, Valdemar, Umbra and Minaga are of ancient multiversal ages; Artemis's exact year-age unknown. D-grade+ do not require ordinary food/sleep, though they may still experience mental exhaustion and choose rest. Long chosen projects and subjective time-dilated work should not be equated with mortal overwork. Chamber compatibility remains case-specific.
 - **Divine plurality:** Gods may employ multiple avatars while true bodies continue other work; this is not universal unlimited attention, automatic knowledge or evidence that a specific avatar is present. Valdemar's homunculi are different from conventional avatars. Minaga's real shared-mind clones differ; Morenaga and Art are independent; Eve is one continuous person with Nevermore.
 
-Detailed chapter anchors and limits: reference/Primal_Hunter_Temporal_Scale_and_Divine_Manifestations.md.
+Detailed chapter anchors and limits: reference/world/Primal_Hunter_Temporal_Scale_and_Divine_Manifestations.md.
 
 **Purpose:** This document catalogues every RETCON-type entry from `ooc_ledger.md`, presenting the pre-correction (draft/old) version against the corrected (canon) version, with segment reference. **In every case below, the corrected version is the sole authoritative canon.** The old/draft version listed is included only for archival clarity — a record of what was said and then struck — and must never be treated as canon by a future reader of this archive.
 
@@ -28,7 +28,7 @@ Detailed chapter anchors and limits: reference/Primal_Hunter_Temporal_Scale_and_
 - **Current corrected Art appearance (Phill, 2026-11-03):** **164 cm**, petite and naturally proportioned adult wood elf, **naturally white / silver-white short tousled pixie**, soft round heart-shaped freckled face, large hazel-green eyes, gentle outward-pointing ears, realistic neck, torso and leg proportions. Keep the same recognizable face and anatomy across high-quality cinematic domestic and hunting depictions.
 - **Current corrected Artemis height:** **164 cm exactly**, equal to Art; Artemis retains **long** hair. This does not independently lock its precise style or colour.
 - **Clothing / poses:** Art can wear soft, smooth lightweight opaque home fabrics and comfortable knits, or practical flexible ranger/hunting layers and bow/quiver when appropriate. Her clothing and poses are scene-dependent, not permanent possessions, behaviours or facts implied by illustrative reference images. Preserve believable body geometry in sitting, curled, crouching, standing and archery positions.
-- **Authority:** the current visual lock in `01_Character_Bible.md` and the updated `reference/Character_Visual_Identity_Bible.md`; dedicated Art and Artemis sheets mirror these. The original 2026-09-28 Art prompt is preserved for provenance and is **superseded wherever it conflicts**.
+- **Authority:** the current visual lock in `01_Character_Bible.md` and the updated `reference/visuals/Character_Visual_Identity_Bible.md`; dedicated Art and Artemis sheets mirror these. The original 2026-09-28 Art prompt is preserved for provenance and is **superseded wherever it conflicts**.
 
 ---
 
@@ -438,7 +438,7 @@ Portrayal corrections the owner issued in play; the corrected version is control
 - **Containment devices (owner, `-003` msgs 0048, 0054):** the triangular Desolation containment device is the **Assassin Trap [Mythical]**; a no-Desolation **Friendly Assassin Trap [Mythical]** exists.
 
 ## Corrections — ALT-SYNC-20261104-092
-- **Phasing armour named (owner):** the finished Divine phasing armour is the **[Odyssey Suit] (Divine; Soulbound)**. This supersedes "unnamed, no stated rarity" in the stat sheet, `07b`, Phill's character sheet, the current-mechanics sheet and open threads. Record: `reference/Phill_Crafting_Projects.md` → Odyssey Suit.
+- **Phasing armour named (owner):** the finished Divine phasing armour is the **[Odyssey Suit] (Divine; Soulbound)**. This supersedes "unnamed, no stated rarity" in the stat sheet, `07b`, Phill's character sheet, the current-mechanics sheet and open threads. Record: `reference/phill/Phill_Crafting_Projects.md` → Odyssey Suit.
 
 ## Corrections — ALT-SYNC-20261105-093
 - **Odyssey Suit and interference (owner clarification):** the suit resists or ignores magical interference unless it is backed by Authority. Supersedes "spatial isolation… or other sufficiently powerful interference can prevent the transfer": only Authority-backed interference (or a destination that is genuinely gone or unreachable) stops Anchor of Return.
@@ -503,7 +503,7 @@ Portrayal corrections the owner issued in play; the corrected version is control
 - **Owner `-013` 0046:** re-ground knowledge: Jake is an alchemical genius; Umbra is "trillions of years old"; both recognise what they see.
 - **Owner `-012` 0084:** the two Legacy books are full Legacy books (bestow and guide).
 - **Owner `-014` 0004 (in character):** the Lotus's shadow is a structure based on Umbra's shadows, **not** the crescent she gave him.
-- **Owner-delegated designs accepted as canon:** the Atlas of Inquiry; the Eclipseheart Asphodel's name and profile; Filo's timeline; Jake's lab; the Umbral Lotus method; the family suite. Don't extend them beyond `reference/Phill_Private_Library_and_Research_Facility.md`.
+- **Owner-delegated designs accepted as canon:** the Atlas of Inquiry; the Eclipseheart Asphodel's name and profile; Filo's timeline; Jake's lab; the Umbral Lotus method; the family suite. Don't extend them beyond `reference/phill/Phill_Private_Library_and_Research_Facility.md`.
 - **Skill name:** the owner's "[shadow assembly]" is Phill's **[Shadowed Assembly]** (Legendary).
 - **Maja:** now confirmed as Caleb's wife (replacing "relationship not stated").
 - **"Little Moon":** also the name of Phill's shadow-signature research project, in addition to his nickname for Umbra.
@@ -544,7 +544,7 @@ Portrayal corrections the owner issued in play; the corrected version is control
 - **Bloodline (owner OOC, `-022` 0005):** don't dismiss Phill's Bloodline; it answered under the wards.
 - **Re-grounding (owner OOC, `-028` 0015):** Umbra and Caleb had drifted deferential in `-027`/`-028`; that is characterisation drift, not canon. Umbra is Phill's equal and one of his teachers; Caleb is an independent, analytical expert.
 - **Aven pronouns:** the export uses they/them for Aven through `-028`; assistant drift, corrected at `-028` 0016. She is a girl, she/her, 10.
-- **Baking step-by-step canon (owner ruling in chat, 2026-11-12):** the compilation footage (`-026` 0002) is canon for the flour disasters and the other incidents; it supersedes the old "aftermath only / don't invent the step-by-step" guard. Detail in `reference/Mira_Baking_Incidents_and_Domestic_Kitchen_Callbacks.md`.
+- **Baking step-by-step canon (owner ruling in chat, 2026-11-12):** the compilation footage (`-026` 0002) is canon for the flour disasters and the other incidents; it supersedes the old "aftermath only / don't invent the step-by-step" guard. Detail in `reference/continuity/Mira_Baking_Incidents_and_Domestic_Kitchen_Callbacks.md`.
 
 ## Owner corrections — ALT-SYNC-20261112-116 (owner corrections in chat, 2026-11-12; applies to `TX-ASC-20261112-031`/`-032`, callback 216)
 - **Removed from canon:** in the Lantern District debrief (`-032` 0004), Caleb's critique of Umbra ("committed to the chapel before establishing whether your witness's shelter was sufficiently secure against an independent specialist") and Umbra's reply ("Also fair. I relied on concealment and warning rather than an active defender…"). It makes no sense: Caleb has no authority or experience over Umbra.
@@ -583,7 +583,7 @@ Owner OOC rulings issued in play (the corrected version controls):
 - **Adam Thayne's age** comes from Pathweave starting at the end of book 15: about 15–16, with no exact birthday (`-022` 0013–0014).
 - **Siege knowledge boundary (`-025` 0007):** the attackers "don't know anything we discussed in here, or the layout of the fortifications".
 - **Jake must not use "Umby"**; it is Phill and Umbra's private nickname (`-025` 0009).
-- **Uncorrected drift (for the owner):** Jake's Covenant lines labelled 🏹 (Art's icon) in `-007`–`-011`; leaks and conflicts in `reference/Chess_Siege_Continuity_Report.md`.
+- **Uncorrected drift (for the owner):** Jake's Covenant lines labelled 🏹 (Art's icon) in `-007`–`-011`; leaks and conflicts in `reference/continuity/Chess_Siege_Continuity_Report.md`.
 
 ## Rulings — ALT-SYNC-20261114-128 (owner, in chat, 2026-11-14: chess siege)
 - **Retcon:** Phill's Vex to Valdemar (`TX-ASC-20261114-025` 0012) did **not** say defenders can retreat for treatment and return. Healing, replenishment and redeployment on request are a strategic resource the defenders realised after they began preparing; the attackers don't know it. Runa and Siv's "They can return for healing? — Yes" exchange and the relayed temporary-recovery clarification are struck from the attackers' knowledge.
@@ -623,7 +623,7 @@ Owner OOC rulings issued in play (the corrected version controls):
 - **Owner corrections during play** (the assistant erred and was corrected; the corrected version is canon):
   - The assistant claimed the voice blocks hadn't been merged. PRs #106/#107 were merged, and it re-grounded on `cd67c0a` (`-001`).
   - **34. Qg4+ was check**; the assistant first said it wasn't (`-002`). It also proposed a move through a blocking piece, which was illegal.
-  - **Umbra's appearance** was described wrongly (`-005` 0016). Use `reference/Umbra_Visual_Identity_Lock.md`.
+  - **Umbra's appearance** was described wrongly (`-005` 0016). Use `reference/visuals/Umbra_Visual_Identity_Lock.md`.
 - **Spelling drift:** Shadow Villy's line said "Vilastramoz" (`-005`). The canonical spelling is **Vilastromoz**.
 - **Icon fix:** the SYNC127 line above ("Umbra's icon is the moon 🌙") is superseded by the SYNC135 ruling **🌑**. The Umbra sheet and `00` are fixed.
 - **Export losses (not reconstructed):** `-002` 0010–0012 (moves 30–32, the marks, the officer barrage that removed Runa and Kjell; the owner's FEN before 32 is `2r2b1r/3k1p1p/3P4/1q2p1P1/1p6/1P2BP2/2PR1Q2/1K5R w - - 0 32`) and the reply to `-004` 0020 (0022 answers both requests).

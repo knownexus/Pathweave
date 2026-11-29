@@ -1,6 +1,6 @@
 # Materials, Crafting Commissions, Salvage and Maintenance
 
-**[PROPOSED]**, high-grade amounts in established-universe reference **MC** unless otherwise indicated. Never transform pricing guidance into a free System Identify effect. For known items use actual [PW crafting status](../reference/Phill_Crafting_Projects.md), and for known sale terms use signed [PW contracts](../vex_inc/05_SIGNED_CONTRACTS_AND_ROLE_TERMS.md).
+**[PROPOSED]**, high-grade amounts in established-universe reference **MC** unless otherwise indicated. Never transform pricing guidance into a free System Identify effect. For known items use actual [PW crafting status](../reference/phill/Phill_Crafting_Projects.md), and for known sale terms use signed [PW contracts](../vex_inc/05_SIGNED_CONTRACTS_AND_ROLE_TERMS.md).
 
 ## 1. Appraise six things, not just rarity
 

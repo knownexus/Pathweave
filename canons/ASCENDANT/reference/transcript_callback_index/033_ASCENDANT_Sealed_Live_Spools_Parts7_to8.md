@@ -42,7 +42,7 @@ High-value exact retained material:
 
 ## Focused incident route — `REF-ASC-MIRA-BAKING-001`
 
-For the exact **Mira flour-and-eggs baking catastrophe** (ghost covered in flour; kitchen "bomb" aftermath), see [Mira's Baking Disasters](../Mira_Baking_Incidents_and_Domestic_Kitchen_Callbacks.md) and `TX-ASC-20261018-004`, shard 001 **msgs 0016–0019**. The same reference separates the accidental lava cake (**0020–0021**), cleaning the cake-mix bowl (**0024–0027**), and discarded sourdough / Geoffrey Osmund Omberton III (**0026–0039**) from the principal incident. Phill was away hunting while the flour incident happened; what went wrong was Mira's own account, not a witnessed sequence. No actual detonation or sentient ingredients established.
+For the exact **Mira flour-and-eggs baking catastrophe** (ghost covered in flour; kitchen "bomb" aftermath), see [Mira's Baking Disasters](../continuity/Mira_Baking_Incidents_and_Domestic_Kitchen_Callbacks.md) and `TX-ASC-20261018-004`, shard 001 **msgs 0016–0019**. The same reference separates the accidental lava cake (**0020–0021**), cleaning the cake-mix bowl (**0024–0027**), and discarded sourdough / Geoffrey Osmund Omberton III (**0026–0039**) from the principal incident. Phill was away hunting while the flour incident happened; what went wrong was Mira's own account, not a witnessed sequence. No actual detonation or sentient ingredients established.
 
 ## GAP handling
 

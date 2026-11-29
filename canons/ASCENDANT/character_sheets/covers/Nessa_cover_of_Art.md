@@ -13,7 +13,7 @@
 
 Write as "Nessa (Art)". The cover is Art herself, not a new character.
 
-Source key (all paths under `canons/ASCENDANT/`): **UE** = `reference/Court_of_Shadows_Undercover_Recruit_Exercise.md`; **CS** = `00_CURRENT_STATE.md`; **CB** = `01_Character_Bible.md`; **RM** = `03_Relationship_Map.md`; **TL** = `04_Timeline.md`; **OT** = `05_Open_Threads_and_Unfinished_Business.md`; **LSL** = `11_LIVE_SESSION_LEDGER.md`; **AS** = `character_sheets/current/Art_Character_Sheet.md`; **OR-085** = owner ruling recorded at LSL `ALT-SYNC-20261103-085`; **TX-…** = transcript package under `transcripts/sessions/<date>/<TX-ID>/`.
+Source key (all paths under `canons/ASCENDANT/`): **UE** = `reference/academy/Court_of_Shadows_Undercover_Recruit_Exercise.md`; **CS** = `00_CURRENT_STATE.md`; **CB** = `01_Character_Bible.md`; **RM** = `03_Relationship_Map.md`; **TL** = `04_Timeline.md`; **OT** = `05_Open_Threads_and_Unfinished_Business.md`; **LSL** = `11_LIVE_SESSION_LEDGER.md`; **AS** = `character_sheets/current/Art_Character_Sheet.md`; **OR-085** = owner ruling recorded at LSL `ALT-SYNC-20261103-085`; **TX-…** = transcript package under `transcripts/sessions/<date>/<TX-ID>/`.
 
 ## 1. Who wears it
 
@@ -37,7 +37,7 @@ Source key (all paths under `canons/ASCENDANT/`): **UE** = `reference/Court_of_S
 | Dorm room | **224** — same residential wing as the four, further down the corridor |
 | Training cohort | Same intake as Phill, Umbra, Jake Thayne and Caleb |
 | Academic placement | Experienced-transfer pathway, following excellent entrance assessments |
-| Classes | Most core classes overlap naturally with the group. Full timetable: `reference/Court_of_Shadows_Training_Academy_Nessa_Timetable.md`; all five at a glance: `reference/Academy_Timetables_Quick_Reference.md` |
+| Classes | Most core classes overlap naturally with the group. Full timetable: `reference/academy/Court_of_Shadows_Training_Academy_Nessa_Timetable.md`; all five at a glance: `reference/academy/Academy_Timetables_Quick_Reference.md` |
 | Seating | Independently chosen, not with the four |
 | Public relationship | Strangers, except for her brief introduction to Jake (Phill) at admissions |
 | Memories and abilities | Fully retained; no artificial restrictions |
@@ -81,7 +81,7 @@ Source key (all paths under `canons/ASCENDANT/`): **UE** = `reference/Court_of_S
 - Same cohort section for core classes; a seat she chose herself. Her ◐ split periods are with cohort or transfer trainees, never with the four. In team exercises she is on a different cohort team. Mon/Wed assigned study is at her own table.
 - Her weekly path-specific slot is **transfer-pathway advanced-standing practice** (Observation Galleries / Quiet Hall), away from the four's slots in Penumbra Hall and the Warded Casting Rooms.
 - Her entrance assessments, sat individually at admissions, stand in for the Week-1 baselines. Individual slots: Week 3 Thu records feedback 15:20; Week 4 Fri Warden interview 14:55.
-- Grids: `reference/Court_of_Shadows_Training_Academy_Nessa_Timetable.md` (images `reference/images/family_intake_timetables/nessa_*.png`).
+- Grids: `reference/academy/Court_of_Shadows_Training_Academy_Nessa_Timetable.md` (images `reference/images/family_intake_timetables/nessa_*.png`).
 
 ## 10. Three Shadows lecture — ALT-SYNC-20261104-089
 - Entered alone, sat several rows back and off to the side; Fragment B. Answered once from the back in a **slightly deeper voice** (the organisation failed: a report is not a shared understanding). Did not approach or look towards the four; Vi, Charlie and Eli paid her no special attention. Not present at the baselines, pond or fitting (`TX-ASC-20261104-001` msgs 0002, 0006, 0010).

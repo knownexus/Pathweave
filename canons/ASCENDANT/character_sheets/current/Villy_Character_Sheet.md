@@ -6,7 +6,7 @@
 - **Now:** in the chess lounge with his family (see `00_CURRENT_STATE.md`).
 - Everything below is dated history; where it conflicts with this portrait or the voice block, those win.
 
-**Deep-time/manifestation safeguard (owner 2026-11-05):** Vilastromoz predates the First Era and reports 92 full eras and change (Ch. 120): hundreds of billions to potentially trillions of years, without a specific computed age. Portray deep experience, long-horizon planning, voluntary long research and capacity for divine manifestations with grounded limitations, not automatic omnipresence or a fabricated concurrent avatar. **Billy is a separate independent person in Pathweave**, not a puppet. See ../../reference/Primal_Hunter_Temporal_Scale_and_Divine_Manifestations.md.
+**Deep-time/manifestation safeguard (owner 2026-11-05):** Vilastromoz predates the First Era and reports 92 full eras and change (Ch. 120): hundreds of billions to potentially trillions of years, without a specific computed age. Portray deep experience, long-horizon planning, voluntary long research and capacity for divine manifestations with grounded limitations, not automatic omnipresence or a fabricated concurrent avatar. **Billy is a separate independent person in Pathweave**, not a puppet. See ../../reference/world/Primal_Hunter_Temporal_Scale_and_Divine_Manifestations.md.
 
 **System profile (levels, stats, titles, skills, equipment):** `../system_profiles/Gods_and_Entities_System_Profile.md` (`ALT-SYNC-20261101-070`).
 
@@ -51,7 +51,7 @@
 - **Towel throne:** one absurdly ornate throne near the recreational area, personally made by Villy, whose canonical function is towel rack only and **never sitting**.
 - Precise bedroom count, guest-room layout, bathroom count, indoor lounge inventory, workshop/forge and card room are not established in the reviewed source; do not copy Artemis's room plan into Villy's house.
 - The completed beach house later served as the setting for the extended teaching/research period involving Villy, Phill and Jake.
-- Detailed source-backed room/contents/functionality reference: `canons/ASCENDANT/reference/Divine_Realm_Homes.md`.
+- Detailed source-backed room/contents/functionality reference: `canons/ASCENDANT/reference/world/Divine_Realm_Homes.md`.
 
 ## Scene connection at ALT-CP-20261010-011 — HISTORICAL, not the current scene (the live resume point is `00_CURRENT_STATE.md`)
 Phill has privately asked Villy via Vex-chat whether the newly appointed Independent Director, Minaga, can visit. The durable scene is waiting for Villy's reply. Minaga has not been told the intended destination is Villy's Divine Realm/beach house/pool.
@@ -144,7 +144,7 @@ Phill discarded the first generated Villy arrival; the corrected replay controls
 - Offered to ask Yggdrasil to speak to Phill. He and Saelira allow Aven's garden experiments.
 
 ## Visual lock for his family
-- Saelira and Aven: `../../reference/Saelira_Aven_Visual_Identity_Lock.md` (owner-selected 17 Nov; reference update 18 Nov, with open points in §9.2).
+- Saelira and Aven: `../../reference/visuals/Saelira_Aven_Visual_Identity_Lock.md` (owner-selected 17 Nov; reference update 18 Nov, with open points in §9.2).
 
 ## 18 November (continued) — ALT-SYNC-20261118-147 (sources `TX-ASC-20261118-028`–`-047`, callbacks 265–270)
 - Holds a standing wager with Phill on a containment he can't escape. Advised confidentiality before showing Filo. Watches Saelira and Tonken's work with the institute.

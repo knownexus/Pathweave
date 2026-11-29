@@ -4,7 +4,7 @@
 
 ## Image reference and fidelity
 
-![Convergence Aspect — compact visual reference](visual_assets/Phill_Convergence_Aspect_reference_256.webp)
+![Convergence Aspect — compact visual reference](../visual_assets/Phill_Convergence_Aspect_reference_256.webp)
 
 **Authoritative composition (updated 23 Nov 2026, owner-supplied):** the revised Convergence Aspect image supplied by the owner in chat (1672×941 WebP, isolated on a plain white background with no environment). It replaces the earlier `the_convergence_aspect_in_ruins.png` reference (ruined-hall setting, source SHA-256 `4c50c4c876c86fdec783bbe3e8ea2298b32c4e5bd7aff1a738e82ceb721daf50`, kept here for history only). The repository embeds an **unaltered-composition 256×144 visual preview**, resampled from the new image and flattened onto white (not the source-resolution file). The detailed prose here determines legible anatomy, real equipment and repeatable depiction where thumbnail resolution is insufficient. The pose, anatomy and equipment match the earlier image: the ruins, floor and haze described below were the old reference environment and are optional.
 - Full original artwork SHA-256 (provenance, not deposited full-resolution): `4478bb7086024baa94071219e0af561884a2ddea9bccdfe5096d02622c84577a`.
