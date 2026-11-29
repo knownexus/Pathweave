@@ -6,6 +6,8 @@
 
 The materials have **no finished use yet**. Original acquisition/production source, grade-verification process, laboratory test history and precise storage addresses are not established. Material grades are not finished-item rarities. Property descriptions do not independently grant new skills, consent over others, impossible external Records or unbounded operation.
 
+**Full capability dossiers (33 materials):** [B-grade — 12 functional profiles](07_B_GRADE_MATERIAL_CAPABILITIES.md) · [A-grade — 12 functional profiles](08_A_GRADE_MATERIAL_CAPABILITIES.md) · [S-grade — 9 functional profiles](09_S_GRADE_MATERIAL_CAPABILITIES.md). Each profile explains **what the material intrinsically does**, **what that effect can enable in a suitable creation**, and **its actual operating boundaries**. The one-line property cells below are only a stock index; read the linked dossier for capabilities. Descriptions are design/canon specifications, **not accounts of things Phill has already attempted**.
+
 **How to read this:** every entry is unused, has no finished application established, and has an unresolved original source, process and storage site. Values are in MC. Lot appraisal = quantity × provisional unit reference (checked for every row).
 
 ## At a glance
@@ -17,7 +19,7 @@ The materials have **no finished use yet**. Original acquisition/production sour
 | S-grade | 9 | 117,850,000,000,000 MC |
 | **All** | **33** | **275,420,000,000,000 MC** |
 
-## B-grade materials (12)
+## B-grade materials (12) — [Full functional descriptions](07_B_GRADE_MATERIAL_CAPABILITIES.md)
 
 | ID | Material | Held | Unit reference | Lot appraisal | Property |
 |---|---|---:|---:|---:|---|
@@ -36,7 +38,7 @@ The materials have **no finished use yet**. Original acquisition/production sour
 
 **B-grade subtotal:** 120,000,000,000 MC.
 
-## A-grade materials (12)
+## A-grade materials (12) — [Full functional descriptions](08_A_GRADE_MATERIAL_CAPABILITIES.md)
 
 | ID | Material | Held | Unit reference | Lot appraisal | Property |
 |---|---|---:|---:|---:|---|
@@ -55,7 +57,7 @@ The materials have **no finished use yet**. Original acquisition/production sour
 
 **A-grade subtotal:** 157,450,000,000,000 MC.
 
-## S-grade materials (9)
+## S-grade materials (9) — [Full functional descriptions](09_S_GRADE_MATERIAL_CAPABILITIES.md)
 
 | ID | Material | Held | Unit reference | Lot appraisal | Property |
 |---|---|---:|---:|---:|---|
