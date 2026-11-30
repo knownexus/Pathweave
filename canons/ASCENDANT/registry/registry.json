@@ -2,15 +2,24 @@
   "schema": "pathweave-scene-registry/v1",
   "canon": "ASCENDANT",
   "scene": {
-    "checkpoint": "ALT-CP-20261130-079",
-    "location_id": "LOC-academy-teaching-garden",
+    "checkpoint": "ALT-CP-20261130-080",
+    "location_id": "LOC-valhal-tavern",
     "focus_body": "BODY-bill",
     "present": [
       "CHR-bill",
+      "CHR-ingrid",
       "CHR-erik",
-      "CHR-lyrien"
+      "CHR-lyrien",
+      "CHR-hilda",
+      "CHR-phill",
+      "CHR-umbra",
+      "CHR-gudrun",
+      "CHR-valdemar",
+      "CHR-villy",
+      "CHR-jake",
+      "CHR-einar"
     ],
-    "endpoint": "TX-ASC-20261130-030#0058"
+    "endpoint": "TX-ASC-20261130-051#0034"
   },
   "locations": [
     {
@@ -1379,12 +1388,21 @@
       "threads": 2048,
       "count": 1,
       "time_rate": "1:1",
-      "location": "LOC-academy-teaching-garden",
+      "location": "LOC-valhal-tavern",
       "mode": "focus",
-      "last_message": "TX-ASC-20261130-030 0058",
+      "last_message": "TX-ASC-20261130-051 0034",
       "with": [
+        "CHR-ingrid",
         "CHR-erik",
-        "CHR-lyrien"
+        "CHR-lyrien",
+        "CHR-hilda",
+        "CHR-phill",
+        "CHR-umbra",
+        "CHR-gudrun",
+        "CHR-valdemar",
+        "CHR-villy",
+        "CHR-jake",
+        "CHR-einar"
       ]
     },
     {
@@ -1492,7 +1510,7 @@
       "time_rate": "1:1",
       "location": "LOC-valhal-tavern",
       "mode": "active",
-      "last_message": "TX-ASC-20261130-012 0018",
+      "last_message": "TX-ASC-20261130-051 0015",
       "with": [
         "CHR-umbra",
         "CHR-villy",
@@ -1500,7 +1518,13 @@
         "CHR-jake",
         "CHR-artemis",
         "CHR-valdemar",
-        "CHR-aven"
+        "CHR-aven",
+        "CHR-bill",
+        "CHR-ingrid",
+        "CHR-erik",
+        "CHR-lyrien",
+        "CHR-hilda",
+        "CHR-einar"
       ]
     },
     {

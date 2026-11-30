@@ -13,3 +13,6 @@
 
 ## 30 November — ALT-SYNC-20261130-170
 - Played the war fan against Bill and plays the flute (Einar's commission, 9,500 MC); a weak Life affinity and little medical training; Bill gave her a medical kit; archery with Bill tomorrow morning. Callbacks 358–361.
+
+## 30 November (evening) — ALT-SYNC-20261130-171
+- Ears twitch with emotion (Bill touched one with her consent); told Hilda she finds Bill attractive but values the friendship; received Phill's shadow flute (it needs no upkeep) and played Telemann's Canonic Sonata No. 1 with Phill; has a covenant sapling she tends. Callbacks 362–370.

@@ -418,3 +418,9 @@ Like Section 2, this is **not a question Phill can answer**. It is a documented 
 - How are Bill's cash funds and balances defined, given the BILL-001 to BILL-004 transactions?
 - Are the three research volumes and the Continuity Reagent now in Marielle's shop, or shared with Villy and Duskleaf?
 - Do Hadrik's party know Bill is Phill? (They have met only Phill; Einar has been asked to look for Bill.)
+
+## Additions — ALT-SYNC-20261130-171
+- Who is the expert Bill was promised at the mana theory department? (Only Iona Stoneleaf appeared.)
+- Does Lyrien's attraction become mutual, and how will Hilda handle it?
+- What was in the superseded variant of the final exchange (`TX-ASC-20261130-032` 0001–0002, "She's my little tree")? Treat `-051` 0033–0034 as canonical.
+- Which of Artemis, Aven, Aeon and the rest of the family are at the tavern?

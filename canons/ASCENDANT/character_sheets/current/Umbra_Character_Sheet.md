@@ -277,3 +277,6 @@ Established Vex icon: **🌑** (`> 🌑 **Umbra:** text`).
 
 ## 29 November — ALT-SYNC-20261129-169
 - Gave Phill a Lesser Blessing, then chose him: [True Blessing of Umbra], with the skill [The Shadow Cast by All Things]; he is her Chosen beside being her fiancé. Shopped at Valhal (midnight-blue dress; commissioned sleeping foxes and silver moons). Callbacks 343–348.
+
+## 30 November (evening) — ALT-SYNC-20261130-171
+- Listened to Phill's duets at the tavern; knows Bill is Phill and did not betray it. Callbacks 368–370.

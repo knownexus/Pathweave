@@ -2069,3 +2069,9 @@ Continuing from CP039 (sources: `TX-ASC-20261108-001`–`-006` (owner export, 55
 3. The Great Gate: Phill – Gate 2 spars Hadrik and then his party for three rounds.
 4. Bill: Path Development lesson, chair combat, lunch and Einar's instrument commission, the music shop, the pouch sale, Maera's Recovery Suite class and the Teaching Garden.
 5. **Endpoint (`ALT-CP-20261130-079`):** the Teaching Garden, Bill with Erik and Lyrien.
+
+## 30 November (evening) — ALT-SYNC-20261130-171 / ALT-CP-20261130-080 (sources `TX-ASC-20261130-031`–`-051`, callbacks 362–370)
+1. The Teaching Garden and the brewing class (herbs, infusions); the mana theory department with Iona Stoneleaf (frequencies, the sigil, the barrier).
+2. Cake under the picnic tree; practice for Gudrun and Valdemar; Hearth Hall dinner, the sofa nap, Fuck, Marry, Kill; "Till Death Do Us Part" and The Ballad of the Silly Hunter.
+3. Anxious Melody's debut at the Valhal tavern; Phill's duets with Bill, Lyrien and Einar; the shadow flute gift; Hilda and Lyrien at the bar.
+4. **Endpoint (`ALT-CP-20261130-080`):** the Valhal tavern; Jake asks Bill for a bodhrán variation.

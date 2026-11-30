@@ -1282,3 +1282,10 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 - **Hadrik's party:** a return visit, their team-leader decision and a possible further spar.
 - **Team Anxiety:** Einar's instruments in three days (the rental ends then; remaining shares 6,300 MC for Bill's share per the deal); Bill's 16:30 return to the mana-theory department; a new Bill-only pattern-recognition skill; archery with Lyrien tomorrow morning; Maera's assistant role; Erik's and Ingrid's medical packs; a possible stabbing-practice joke on Ingrid.
 - **Halvard:** the "Armour of Physics Fuckery" commission (8bn MC deposit still unpaid); Phill – Halvard has a proper workspace.
+
+## Additions — ALT-SYNC-20261130-171
+- **Hilda and Lyrien:** Hilda's conversation with Bill about Lyrien and what comes next; Lyrien's feelings (attraction, no reciprocity); Lyrien does not know Bill is Phill.
+- **Iona Stoneleaf and Ingrid:** Iona's hundreds of questions and the planned extracurricular on mana frequencies; Ingrid's Artifice Studio session to have Bill read frequencies.
+- **Happy Hops:** one experimental batch, modest budget (Lyrien hops, Bill recipes, Ingrid equipment); ask Valdemar about brewing; the instructor's cultivation research with Bill and Lyrien (two taps before harvesting).
+- **Anxious Melody:** learning more songs, touring taverns, Gudrun's travelling ensemble idea, Hilda's harp, Einar's workshop duets, Jake and Dina (Jake will ask her to meet Bill), a possible song commission from Villy; the rentals end in three days and Einar's instruments are due.
+- **Phill and Bill at the same table:** neither Erik, Ingrid nor Lyrien know they are the same person.

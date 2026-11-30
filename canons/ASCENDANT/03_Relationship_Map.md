@@ -1299,3 +1299,9 @@ Dina has not yet appeared on page; this section records canon relationships and 
 - **Phill ↔ Villy and Marielle:** the [Continuity Reagent]; Villy welcomed Phill "to the profession"; Marielle holds the volumes.
 - **Phill ↔ Hadrik's party:** friendly teacher after three training rounds; Hadrik may return for more.
 - **Bill ↔ Team Anxiety (Erik, Ingrid, Lyrien) and Maera:** captain and medic; the team's instruments are commissioned from Einar; Maera accepts Bill as an occasional assistant.
+
+## Currentization — ALT-SYNC-20261130-171 (sources `TX-ASC-20261130-031`–`-051`, callbacks 362–370)
+- **Bill ↔ Lyrien:** best friends; close affection (hugs, a shared nap, elf-ear touching with consent); Lyrien finds Bill attractive and has said so to Hilda; no reciprocity or romance is established.
+- **Hilda ↔ Lyrien:** Hilda is getting to know her and wants the conversation before anything develops; **Hilda ↔ Bill:** dating, unchanged (Hilda knows Bill is Phill).
+- **Team Anxiety ↔ Gudrun, Valdemar, Jake, Villy, Umbra and Phill:** Anxious Melody are known to the Valhal founders and the Malefic Viper; Jake wants to meet them and to introduce Bill to Dina.
+- **Bill ↔ Iona Stoneleaf and Ingrid:** Iona wants to study his frequency perception; Ingrid wants an Artifice Studio session with him.
