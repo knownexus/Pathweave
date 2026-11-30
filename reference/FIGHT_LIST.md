@@ -236,5 +236,11 @@
 | FIGHT-ASC-0228 | Bill (peak D restricted) vs. Hilda: the restricted arm wrestle | bout | Bill (Phill) vs. Hilda (and Brokk) | TX-ASC-20261128-006 #0017 |
 | FIGHT-ASC-0229 | Phill (Bill, unrestrained) vs. Hilda: the second arm wrestle | bout | Phill (as Bill) vs. Hilda | TX-ASC-20261128-012 #0011 |
 | FIGHT-ASC-0230 | Phill vs. the two gate guards: one minute for a day's shift | wager | Phill vs. two Valhal gate guards | TX-ASC-20261128-020 #0021 |
+| FIGHT-ASC-0231 | Phill – Gate 2 vs. Hadrik | spar | Phill – Gate 2 vs. Hadrik | TX-ASC-20261130-012 #0029 |
+| FIGHT-ASC-0232 | Phill vs. Hadrik's party: round 1 | spar | Phill vs. Hadrik, Runa, Sigrid, Torven and Einar | TX-ASC-20261130-013 #0015 |
+| FIGHT-ASC-0233 | Phill vs. Hadrik's party: round 2 | spar | Phill vs. Hadrik, Runa, Sigrid, Torven and Einar | TX-ASC-20261130-014 #0009 |
+| FIGHT-ASC-0234 | Phill vs. Hadrik's party: round 3 (no bow) | spar | Phill vs. Hadrik, Runa, Sigrid, Torven and Einar | TX-ASC-20261130-016 #0003 |
+| FIGHT-ASC-0235 | Bill vs. Erik: chair against quarterstaff | spar | Bill vs. Erik | TX-ASC-20261130-021 #0035 |
+| FIGHT-ASC-0236 | Bill vs. Lyrien: the war fan | spar | Bill vs. Lyrien | TX-ASC-20261130-022 #0017 |
 
-230 fights.
+236 fights.

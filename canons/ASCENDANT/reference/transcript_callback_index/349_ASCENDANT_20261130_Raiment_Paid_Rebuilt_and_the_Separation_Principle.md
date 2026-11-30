@@ -1,0 +1,10 @@
+# Callback 349 — The Raiment paid for, rebuilt and the separation principle
+
+**Source:** `TX-ASC-20261130-001` 0001 – `-002` 0007. `EXP-ASC-0290`, `EXP-ASC-0291`. No fights.
+
+- **`-001` 0001–0003 — `[[refresh]]` and `[[start]]`.** Grounding SHA `2e09c553e364849c07716e73393e2b0437fd7c88`; saved endpoint `TX-ASC-20261129-010` 0037 (Halvard's fitting room, the Raiment tried on, not bought); the 8bn MC armour deposit still unpaid; no unsaved events.
+- **`-001` 0004–0024 — the fitting.** Umbra approves; Halvard checks the fit, then takes Phill into the enclosed work yard. Phill walks, turns, stretches, jogs, runs, jumps, twists and flips; the hem and folds settle without getting underfoot. Owner OOC (0019): Umbra is calling everyone "darling" (a drift, not canon).
+- **`-001` 0025–0030 — the purchase.** Phill asks to use Halvard's enchanting setup for the vacant space; the Raiment is **185 billion MC** and Phill pays. Halvard's interface: PAYMENT RECEIVED, [Raiment of the Sovereign Thread], A-grade Sacred.
+- **`-001` 0031–0032 — the rebuild (`EXP-ASC-0290`).** Phill's 491,520 threads analyse the whole garment; shadow-forms work on it. The original sixteen insulated circuits stay; the eight vacant matrices become: Adaptive Expression, Non-Assimilative Interface, Continuity of Structure, Responsive Movement, Configurable Protection, Reservoir Architecture (the four independent reservoirs, combined 800,000 capacity, under Phill's routing), Self-Maintaining Weave and Developmental Foundation.
+- **`-001` 0033–0038 — Halvard's review.** Halvard calls it some of the finest enchanting he has seen; Phill explains that inscriptions keep their own Records and identity, that separation is not isolation, and that equipment should develop alongside its wearer without owning or defining them.
+- **`-002` 0001–0007 — the teaching.** Phill tells Halvard most crafters share his approach and he is closer than most; Phill weaves several enchantments into scrap fabric with the same concept and gives it to Halvard (`EXP-ASC-0291`); Halvard's expression changes. Phill creates a second body of **1,024 threads** to continue shopping with Umbra's group.
