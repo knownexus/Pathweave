@@ -115,3 +115,8 @@ The percentages are **heuristics**, overridden by actual materials/complexity/un
 ## 8. Other personal creations
 
 The Odyssey Suit is completed. Troublebug is completed. The Good Apron, Twin Verdict, Wandering Forge and other future projects in the crafting-project register are **OOC proposed / not made**; no inventory or sale implied. Personal gifts/meaning can make replacement and market resale estimates irrelevant. Phill's abilities may improve choice of materials or preservation but **no fixed multiplier** and no invented unlimited material recovery.
+
+
+## Conventional production time reference
+
+See [08_Conventional_Crafting_Times.md](08_Conventional_Crafting_Times.md) for owner-approved conventional specialist time estimates by equipment type and rarity. These are undilated elapsed times, not mandatory System rules or Phill's personal production times.

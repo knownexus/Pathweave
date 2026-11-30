@@ -21,6 +21,8 @@ Private author-level reference, subordinate to current ownership, item and relat
 | Midnight-blue waistcoat (silver woodland pattern, foxes) | Bought 29 Nov, 12m MC (PAY-002); custom-fitted by Freya | Cost only; wearable, not an asset of note |
 | Wager knives | Title and current custody differ; exact physical possession unresolved in stat sheet | Unappraised; no claim of current physical possession |
 
+| Finished commercial equipment | Personally crafted stock for occasional sale; 5,343 sale units | PT-EQ 50,551,901,500,000 MC provisional retail; see 10_PERSONAL_COMMERCIAL_EQUIPMENT.md; not duplicated in raw materials |
+
 ## Explicit exclusions
 
 Gifts already owned by others (e.g. Jake Thayne's Aegis and Hubris, Villy's hat, Mira's personal items) are not Phill's assets. People, companions, relationships, Legacies already transferred, other people's domains or corporate property are not his private property. Unbuilt proposals are not finished assets. Vanguard trial custody/loan-to-gift conditions are tracked in the corporate project dossier; personal funding alone is not proof of current inventory title, receivable or marketable asset.
