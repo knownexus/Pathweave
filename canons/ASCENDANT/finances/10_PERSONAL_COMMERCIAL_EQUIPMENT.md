@@ -4,6 +4,8 @@
 
 Owner-approved 30 Nov 2026 OOC: existing personally crafted stock held for occasional sale, not a new production event. Separate from raw materials, personal-use equipment and Vex Inc. Unit prices are provisional retail MC references, not guaranteed proceeds. No production dates, costs, historical consumption or storage sites established. Variants subdivide stock; pairs and sets count as one sale unit. No unique private infrastructure or skills transferred. Magical systems require compatible resources.
 
+**Conventional market production times:** [08_Conventional_Crafting_Times.md](../economy/08_Conventional_Crafting_Times.md), keyed by EQ lot ID. These are not Phill's own crafting times.
+
 ## Storage rings
 
 | Lot | Item | Grade | Quantity | MC each | MC total | Capability / variants |
