@@ -2062,3 +2062,10 @@ Continuing from CP039 (sources: `TX-ASC-20261108-001`–`-006` (owner export, 55
 2. Phill becomes Chosen of Umbra; [Chosen Beyond Singularity]; [The Shadow Cast by All Things].
 3. The family clothing order; Hakon; Halvard's shop, the non-Euclidean equipment commission, four S-grade specimens, the Mantle of Harmonious Discord, the Unexpressed Nature hide, the trade, lunch.
 4. **Endpoint (`ALT-CP-20261129-078`):** Halvard's private fitting room, Phill in the Raiment of the Sovereign Thread.
+
+## 30 November — ALT-SYNC-20261130-170 / ALT-CP-20261130-079 (sources `TX-ASC-20261130-001`–`-030`, callbacks 349–361)
+1. Halvard's shop: Phill buys the Raiment (185bn MC), rebuilds its eight matrices and teaches the separation principle; a 1,024-thread body stays with Halvard.
+2. Valhal with Gudrun: Edric and Sera (1bn MC), Kael (the boot, budget in days), the cooperative (50bn MC), The Verdant Crucible ([Continuity Reagent], the learned Divine process, three volumes), the tavern with Valdemar.
+3. The Great Gate: Phill – Gate 2 spars Hadrik and then his party for three rounds.
+4. Bill: Path Development lesson, chair combat, lunch and Einar's instrument commission, the music shop, the pouch sale, Maera's Recovery Suite class and the Teaching Garden.
+5. **Endpoint (`ALT-CP-20261130-079`):** the Teaching Garden, Bill with Erik and Lyrien.

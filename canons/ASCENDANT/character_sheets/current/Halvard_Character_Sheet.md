@@ -11,3 +11,5 @@
 - **With Phill:** sold him four S-grade lots (1.5tn MC), traded for nine of Phill's lots (320bn MC) paid in a Sacred hide, runs the "Armour of Physics Fuckery" collaboration (8bn MC deposit unpaid), saw his Convergence Aspect, Lattice and Paradox Aspect, and may buy hides regularly.
 - **Not established:** his level or profession name.
 
+## 30 November — ALT-SYNC-20261130-170
+- Sold Phill the Raiment of the Sovereign Thread for 185bn MC and watched him rebuild its eight matrices; Phill taught him the separation principle with an enchanted scrap of fabric; Phill – Halvard stays in a proper workspace for the commission. Callbacks 349.

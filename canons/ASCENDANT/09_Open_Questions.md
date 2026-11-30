@@ -411,3 +411,10 @@ Like Section 2, this is **not a question Phill can answer**. It is a documented 
 - ~~What numbers result when [Chosen Beyond Singularity] is applied to §1.2?~~ Reconciled 29 Nov (`02` §1.2, Reconciliation 5; native 3,702,736, effective 3,762,953). Open: whether equipment should be re-levelled for parity (spread now about 457 between the three lowest).
 - Can the Hide of the Unexpressed Nature acquire genuinely new properties, and what is the Prism Silk's stable weave?
 - Are Caleb, Maja and Adam with the party at Halvard's?
+
+## Additions — ALT-SYNC-20261130-170
+- Which tavern did Valdemar, the guards and the family use, and who exactly was with Phill – Umbra after Edric's? (Aven inferred; Aeon, Caleb, Maja, Adam, Mira, Art, Eve and Novi not mentioned.)
+- Where did Phill – Halvard's 1,024 threads come from? (Taken from Phill – Valhal by inference.)
+- How are Bill's cash funds and balances defined, given the BILL-001 to BILL-004 transactions?
+- Are the three research volumes and the Continuity Reagent now in Marielle's shop, or shared with Villy and Duskleaf?
+- Do Hadrik's party know Bill is Phill? (They have met only Phill; Einar has been asked to look for Bill.)

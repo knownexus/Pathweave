@@ -6,3 +6,6 @@
 
 ## Settled portrait
 - **Who:** Valhal Academy instructor of Introduction to Restoration (13:15); emphasises treating the patient as a whole, not only the injury; suggests Artifice instructors to Bill.
+
+## 30 November — ALT-SYNC-20261130-170
+- Taught the Recovery Suite class with Bill as an occasional assistant: examined his two medical cabinets (human, elf, dwarf and dryad provisions plus a smaller beastkin and scalekin supply; about 15 years of Court field-medic training); detailed profile remains unverified. Callbacks 361.

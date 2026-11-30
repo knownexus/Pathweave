@@ -1273,3 +1273,12 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 - **Gudrun's three struggling establishments** (an enchanting workshop, an artificer, a young craftsmen's collective) to meet as a craftsman first; Valdemar's drinks tab.
 - **Halvard** will pursue the Mantle's membrane-boundary upgrade; the Raiment of the Sovereign Thread (62% of its inscription capacity free) is unbought; Phill is weighing buying or making A-grade gear.
 - Applied: [Chosen Beyond Singularity] is in Phill's attribute totals (`02` §1.2 Reconciliation 5).
+
+## Additions — ALT-SYNC-20261130-170
+- **Kael:** a budget figure in two or three days; Phill's visit; the construction-system alchemy workshop idea; the multi-environment propulsion boot study.
+- **Edric:** regular sessions; the restrictive supplier agreements still to be examined; Sera's universal charging point.
+- **The cooperative:** how the 50bn MC fund is managed; the revolving research fund idea; Orin's discs and Taren and Lysa's adaptive armour.
+- **[Continuity Reagent]:** the three volumes with Marielle; a copy of Volume III for Duskleaf and Meira; Villy wants to see Phill's research library and what the 400 bodies found.
+- **Hadrik's party:** a return visit, their team-leader decision and a possible further spar.
+- **Team Anxiety:** Einar's instruments in three days (the rental ends then; remaining shares 6,300 MC for Bill's share per the deal); Bill's 16:30 return to the mana-theory department; a new Bill-only pattern-recognition skill; archery with Lyrien tomorrow morning; Maera's assistant role; Erik's and Ingrid's medical packs; a possible stabbing-practice joke on Ingrid.
+- **Halvard:** the "Armour of Physics Fuckery" commission (8bn MC deposit still unpaid); Phill – Halvard has a proper workspace.

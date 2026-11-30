@@ -730,6 +730,7 @@ The raw persistent equipment allocation is the **+60,217** listed in Section 1.2
 - **[Troublebug]** (1 Nov) — Sacred B-grade successor hunting bow made from the same spider-like Unique Lifeform's spare carapace and silk; a distinct item descended from the original, which stays intact and badly damaged. Traits: **Inherited Legacy — Proven Continuity Through Remaking** (via [Inheritance Without Possession]); **Living Tension Architecture** (draw heavier than the old bow, still genuine effort at 60k+ Strength); **Separated Conduction** (Shadow and Desolation on separate internal routes; generates neither); **Path-Open Attunement** (develops with Phill, imposes no Path). Tested with a Shadow arrow and a Desolation arrow with no damage to the bow. No equipment attributes are established for it. (`TX-ASC-20261101-005`, `-006`)
 - **Paired short swords**, personally crafted, deliberately complementary rather than identical: one Desolation-oriented (magical reinforcement/armour/barriers/persistent effects/regeneration), one Shadow-oriented (speed/misdirection/concealed attacks/unusual angles). Both support rapid bow/melee switching.  
 - **Armour** — personally crafted, lightweight C-grade hunting armour; priority mobility > magical resistance > environmental resistance > physical protection.  
+- **[Raiment of the Sovereign Thread]** (30 Nov, A-grade Sacred; bought from Halvard for 185bn MC) — worn by Phill; four independent mana reservoirs (800,000 combined), sixteen insulated circuits, and eight matrices Phill added: Adaptive Expression, Non-Assimilative Interface, Continuity of Structure, Responsive Movement, Configurable Protection, Reservoir Architecture, Self-Maintaining Weave, Developmental Foundation (`07b`). The quoted equipment bonus of the Raiment is a raw bonus, subject to equipment limits; no change was applied to §1.2 in this sync.
 - As Sacred [Equipment That Walks Beside the Path] and [Covenants of Living Connection] both developed later in the archive (see `reference/phill/Phill_Stat_Sheet_History.md`), Phill's own gear is understood to have continued developing alongside him; no later source gives an updated line-item description of the bow/swords/armour themselves, so this remains the last explicitly described baseline. **Not resolved further — flagged rather than invented.**
 
 ### 1.10 Companions
@@ -916,6 +917,14 @@ The four upgrades above are current canon, sourced to on-page resolution and own
 - **Finances:** UC93 now 69,675,100,000 after three payments (`finances/01_TRANSACTION_LEDGER.md`); MC unchanged at 750bn; the material reserves are re-appraised at 277.908655tn MC.
 - **Equipment:** he tried on the A-grade Sacred [Raiment of the Sovereign Thread] (not bought) and bought a waistcoat (midnight blue, silver woodland embroidery with foxes). A professional enchanting loom joined his workshop (`finances/03_PERSONAL_ASSET_REGISTER.md`).
 - **Forms shown to Halvard:** Convergence Aspect, Lattice and Paradox Aspect (§1.17; no change to the forms).
+
+### 1.25 30 November additions (sources `TX-ASC-20261130-001`–`-030`, callbacks 349–361)
+- **Raiment of the Sovereign Thread:** bought for 185bn MC and rebuilt with eight new matrices (§1.9, `07b`); Phill wears it.
+- **Alchemy:** Phill restored Marielle's unfinished reagent to the [Continuity Reagent] with [That Which Was Shall Be Again] aimed at the continuity where the research succeeded, wrote the production protocol, actualised Villy's documented process and learned Villy's Divine restorative process himself with thousands of bodies over several years (no change to levels or skills); about 400 bodies have been doing alchemy research at 300:1 in the Library (`EXP-ASC-0299`..`0302`).
+- **Authority and training:** expansion and protection of a training area; a portable training system (`EXP-ASC-0303`).
+- **Fights:** `FIGHT-ASC-0231`..`0234` (Hadrik and his party); Bill's `FIGHT-ASC-0235`, `-0236`.
+- **Money:** PT-MC 750bn → 514bn (PAY-004 to PAY-006; `finances/`).
+- **Bill:** level 103 presentation unchanged; combat experience and muscle memory removed; described Records and mana frequencies to an instructor (`EXP-ASC-0304`).
 
 ## SECTION 2 — History
 

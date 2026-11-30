@@ -10,3 +10,6 @@
 
 ## 27 November — ALT-SYNC-20261127-167 (owner-requested backgrounds, new material)
 - From **Willowmere**, a lakeside woodland settlement; mother **Alenya** (herbalist), father **Thaelen** (cultivator of magical flora), older sister **Sylwen**; her family kept the sourdough starter. Wants to be a magical ecologist and explorer; can now understand Elowen through a covenant. Callbacks 335–337.
+
+## 30 November — ALT-SYNC-20261130-170
+- Played the war fan against Bill and plays the flute (Einar's commission, 9,500 MC); a weak Life affinity and little medical training; Bill gave her a medical kit; archery with Bill tomorrow morning. Callbacks 358–361.

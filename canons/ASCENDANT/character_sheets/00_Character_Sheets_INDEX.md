@@ -123,3 +123,4 @@ The authoritative display rule lives in `07_Rules_and_System_Mechanics.md`.
 
 ## System profiles (`ALT-SYNC-20261101-070`)
 Mechanical profiles for the main group (Jake Thayne, Caleb, Mira, Art, Blue, Billy, Morenaga, Miranda, Arnold; canon-and-story-only notes for Villy, Artemis, Umbra and Eve) are in `system_profiles/` (index: `system_profiles/00_SYSTEM_PROFILES_INDEX.md`).
+- `current/Edric_and_Sera_Character_Sheet.md`, `current/Kael_Character_Sheet.md`, `current/Valhal_Cooperative_Members_Character_Sheet.md` (Taren, Lysa, Orin, Marielle) and `current/Hadriks_Party_Character_Sheet.md` — the Valhal craftspeople and visiting adventurers met on 30 Nov 2026 (callbacks 349–361).

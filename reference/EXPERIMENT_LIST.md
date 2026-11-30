@@ -295,5 +295,24 @@
 | EXP-ASC-0287 | Hide of the Unexpressed Nature: mana, affinity, intent and Authority | experiment | completed | Phill, Halvard | TX-ASC-20261129-008 #0027 |
 | EXP-ASC-0288 | Halvard tests Phill's Unwritten Silk and Paradox Loom Filament | demonstration | completed | Halvard, Phill | TX-ASC-20261129-010 #0001 |
 | EXP-ASC-0289 | Halvard's three A-grade ensembles appraised | assessment | completed | Phill | TX-ASC-20261129-010 #0031 |
+| EXP-ASC-0290 | The Raiment of the Sovereign Thread rebuilt with eight new matrices | creation | completed | Phill | TX-ASC-20261130-001 #0031 |
+| EXP-ASC-0291 | Scrap fabric woven with the separation principle | demonstration | completed | Phill | TX-ASC-20261130-002 #0003 |
+| EXP-ASC-0292 | The hexagon barrier concept for Sera's bracer | demonstration | completed | Phill, Sera | TX-ASC-20261130-002 #0019 |
+| EXP-ASC-0293 | Edric's travelling-merchant clasp | assessment | completed | Phill, Edric | TX-ASC-20261130-003 #0007 |
+| EXP-ASC-0294 | Sera's silver fitting is a universal charging point | assessment | completed | Phill | TX-ASC-20261130-003 #0015 |
+| EXP-ASC-0295 | Kael's kinetic storage device and the first principles behind Phill's skill | demonstration | completed | Kael, Phill | TX-ASC-20261130-004 #0015 |
+| EXP-ASC-0296 | The Aegis demonstrated for Kael | demonstration | completed | Jake, Horizon, Phill | TX-ASC-20261130-005 #0003 |
+| EXP-ASC-0297 | Taren and Lysa's adaptive armour panel | assessment | completed | Phill | TX-ASC-20261130-007 #0001 |
+| EXP-ASC-0298 | Orin's crystalline discs and modular enchantment | assessment | completed | Phill, Orin | TX-ASC-20261130-007 #0013 |
+| EXP-ASC-0299 | The unfinished reagent restored: [Continuity Reagent] | creation | completed | Phill | TX-ASC-20261130-009 #0013 |
+| EXP-ASC-0300 | [Continuity Reagent — Alchemical Production Protocol] written | research | completed | Phill | TX-ASC-20261130-009 #0015 |
+| EXP-ASC-0301 | Villy's documented process actualised | creation | completed | Phill, Villy | TX-ASC-20261130-010 #0005 |
+| EXP-ASC-0302 | A Divine restorative learned through thousands of bodies | research | completed | Phill, Villy | TX-ASC-20261130-010 #0011 |
+| EXP-ASC-0303 | Portable training system and expanded training area | demonstration | completed | Phill | TX-ASC-20261130-013 #0007 |
+| EXP-ASC-0304 | Bill feels Records and sees mana frequencies | demonstration | completed | Bill | TX-ASC-20261130-020 #0007 |
+| EXP-ASC-0305 | The spatial pouch sale | trade | completed | Bill | TX-ASC-20261130-028 #0005 |
+| EXP-ASC-0306 | The shadow vault with passengers | demonstration | completed | Bill | TX-ASC-20261130-028 #0037 |
+| EXP-ASC-0307 | Bill's two medical cabinets | demonstration | completed | Bill | TX-ASC-20261130-029 #0041 |
+| EXP-ASC-0308 | Einar's instrument commission | commission | completed | Bill, Einar | TX-ASC-20261130-023 #0009 |
 
-289 entries.
+308 entries.
