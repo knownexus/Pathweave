@@ -3,16 +3,16 @@
 schema: pathweave-live-capture-manifest/v2
 canon: ASCENDANT
 capture_root: canons/ASCENDANT/transcripts/live/captures
-next_sequence: 174
-total_captures: 137
-total_messages: 2274
+next_sequence: 175
+total_captures: 138
+total_messages: 2289
 last_capture:
-  id: CAP-ASC-20261129-000173
-  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261129-000173.md
-  sha256: eb3ff30b135b01a1ebf7ef0b9d29a3c0584908c7ea75659acde378641e9a5d84
-  message_count: 19
+  id: CAP-ASC-20261130-000174
+  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261130-000174.md
+  sha256: 4f2d5fd28ab2334b88e113a922e2feef4b98872a13b73f4a81bef325f4440088
+  message_count: 15
   overlap_with_previous: 0
 last_message:
   role: USER
-  starts: "*i approach the enchantment setup and place the Raiment on the work desk* *i close my eyes and let all of my threads analyse the entire garment, and produce sev"
-  ends: " can out of it* ((Upgrade and add features/enchantents/functionality as you deem fit given my skill level, skills and authority)) ((How did i not hit divine!?))"
+  starts: "/transcript"
+  ends: "/transcript"

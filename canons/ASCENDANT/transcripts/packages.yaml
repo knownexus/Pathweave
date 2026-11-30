@@ -3743,6 +3743,11 @@ packages:
     date: 2026-11-30
     manifest: transcripts/sessions/2026-11-30/TX-ASC-20261130-030/manifest.yaml
     semantic_index: done
+  - order: 758
+    id: TX-ASC-20261130-031
+    date: 2026-11-30
+    manifest: transcripts/sessions/2026-11-30/TX-ASC-20261130-031/manifest.yaml
+    semantic_index: pending
 active_spool:
   id: TX-ASC-LIVE-001
   path: canons/ASCENDANT/transcript_archive/live_spools/12_LIVE_RAW_TRANSCRIPT_PART17.md
