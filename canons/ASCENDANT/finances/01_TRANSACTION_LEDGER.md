@@ -29,6 +29,8 @@ Post-opening cash postings PAY-001 to PAY-003 (29 Nov, Valhal) are the first rec
 | EXC-001 | `TX-ASC-20261129-010` 0015–0019 | Phill – Umbra | PT-MAT / MC appraisal | Material exchange (no cash) | −16,345,000,000 MC appraisal | 277,908,655,000,000 MC appraisal | Nine lots out at reference 336.345bn MC; 4 m² Hide of the Unexpressed Nature in at 320bn MC (80bn MC/m²); agreed at 320bn each way, so no balance owed; a spatially expanded box was also given to Halvard; MAT-S-019 | POSTED NONCASH |
 | PEND-001 | `TX-ASC-20261129-007` 0035–0036 | Phill – Umbra | PT-MC / MC | Commission deposit (armour) | 0 (not paid) | 750,000,000,000 MC | Halvard; initial deposit 8bn MC; remaining craftsmanship 24–40bn MC; no payment shown | PENDING |
 
+| EQ-OPEN-001 | Owner OOC approval, 30 Nov 2026 | Phill | PT-EQ / MC appraisal | Existing finished commercial inventory opening appraisal | +50,551,901,500,000 MC appraisal | 50,551,901,500,000 MC appraisal | 10_PERSONAL_COMMERCIAL_EQUIPMENT.md | POSTED NONCASH |
+
 Use POSTED only for supported completed movement; PENDING for authorised but unsettled items; UNRESOLVED for missing amount, currency, ownership, date or execution; VOID/REVERSAL via a new linked entry, not deletion. A quote, promised gift or requested purchase is not a payment. If payment occurred but chronology relative to opening is uncertain, keep it unresolved rather than deducting twice. Corrections require source and reason; no invented opening transaction history. Balances in 00 must match posted entries, independently per currency. PT-MAT also reconciles the noncash VAL-001 valuation; OPEN-003 is retained unchanged. Appraisal is not cash, production cost or realised sale proceeds.
 
 ## Historical memoranda — no cash posting
