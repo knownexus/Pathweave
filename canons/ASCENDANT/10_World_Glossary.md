@@ -732,3 +732,6 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 - **Anxious Melody** — Team Anxiety's band (Bill rebec, Ingrid dulcimer, Erik lute, Lyrien flute); **"We Haven't Died Yet"** — the Team Anxiety anthem.
 - **Hadrik's party** — Hadrik, Runa, Sigrid, Torven and Einar; **[Architect of the Falling Heavens]** — Runa's class.
 - **Phill – Halvard** — the 1,024-thread body at Halvard's shop.
+
+## Additions — 30 November 2026 (evening)
+- **Iona Stoneleaf** — the Academy mana-theory instructor; **Happy Hops** — Team Anxiety's brewing idea; **"Till Death Do Us Part"** and **The Ballad of the Silly Hunter** — Anxious Melody's songs; **Brewing and Fermentation** — the Academy's alchemy class.

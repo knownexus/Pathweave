@@ -314,5 +314,17 @@
 | EXP-ASC-0306 | The shadow vault with passengers | demonstration | completed | Bill | TX-ASC-20261130-028 #0037 |
 | EXP-ASC-0307 | Bill's two medical cabinets | demonstration | completed | Bill | TX-ASC-20261130-029 #0041 |
 | EXP-ASC-0308 | Einar's instrument commission | commission | completed | Bill, Einar | TX-ASC-20261130-023 #0009 |
+| EXP-ASC-0309 | Lyrien's ear sensitivity | experiment | completed | Bill, Lyrien | TX-ASC-20261130-032 #0061 |
+| EXP-ASC-0310 | Bill speaks with the classroom herbs | demonstration | completed | Bill | TX-ASC-20261130-033 #0037 |
+| EXP-ASC-0311 | Restorative infusions: Erik, Lyrien and Bill | practice | completed | Bill, Erik, Lyrien | TX-ASC-20261130-034 #0035 |
+| EXP-ASC-0312 | Purifying mana by compression and frequency shift | experiment | completed | Bill | TX-ASC-20261130-036 #0011 |
+| EXP-ASC-0313 | Frequency rotation against subtle shifts | experiment | completed | Bill | TX-ASC-20261130-037 #0005 |
+| EXP-ASC-0314 | Shadow wisps as resonance | demonstration | completed | Bill | TX-ASC-20261130-037 #0031 |
+| EXP-ASC-0315 | Bill's mana sigil and force shield | demonstration | completed | Bill | TX-ASC-20261130-038 #0023 |
+| EXP-ASC-0316 | Passing through and collapsing a barrier | demonstration | completed | Bill | TX-ASC-20261130-039 #0015 |
+| EXP-ASC-0317 | Bill speaks with the picnic tree | demonstration | completed | Bill | TX-ASC-20261130-040 #0039 |
+| EXP-ASC-0318 | Shadow violin and flute, and a second body at the tavern | demonstration | completed | Phill | TX-ASC-20261130-045 #0030 |
+| EXP-ASC-0319 | Navarra duet: shadow violin and rebec | performance | completed | Phill, Bill | TX-ASC-20261130-049 #0013 |
+| EXP-ASC-0320 | The shadow flute given to Lyrien | creation | completed | Phill, Lyrien | TX-ASC-20261130-051 #0011 |
 
-308 entries.
+320 entries.

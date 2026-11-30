@@ -17,3 +17,6 @@
 
 ## 28 November — ALT-SYNC-20261128-168
 - Open with Team Anxiety; saw the Matron recording; arm-wrestled Bill at restricted and unrestricted strength; ran with the team; made breakfast with them. Callbacks 339–342.
+
+## 30 November (evening) — ALT-SYNC-20261130-171
+- Watched Lyrien's closeness to Bill, took her to the bar to talk (Lyrien said she finds Bill attractive; Hilda thanked her and asked about her covenant), and plans a clear conversation with Bill; has been given a harp to learn. Callbacks 370.

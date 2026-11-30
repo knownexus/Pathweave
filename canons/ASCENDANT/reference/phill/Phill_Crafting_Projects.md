@@ -315,6 +315,8 @@ A spatially compressed expedition shelter contained within a small reinforced me
 - **Pasty recipe** ("Ye Olde Pastie Shoppe", his home town's family recipe): Phill's recreation, copied to Bram's kitchen. Done (shared).
 - **Duck-family drawing** (card symbols for the group) — kept by Vi. Done.
 
+- **Shadow violin and flute** (30 Nov) — instruments Phill made from shadow at the Valhal tavern; he gave the flute to Lyrien (it holds its form without help; she must not bash it against rocks). Source: `TX-ASC-20261130-045`, `-051`, `EXP-ASC-0318`, `-0320`.
+
 ## Part 6 — Scenarios and designs
 - **Kobayashi Maru assessment** — a fixed no-win compound assassination scenario (predesigned lockdown protocol; scored on judgement, command and personnel preservation; pass 70). Umbra scored 100/100. Phill plans to use it in the lesson he teaches. Source: `TX-ASC-20261101-002`.
 - **Soul-space obstacle course (2 Nov)** — the rotating dare game: seven sections built live by the others, one runner, ten minutes, no skills or weapons. Phill's sections: the upgraded training cube (randomised sensory, causal, probability and consequence effects, triggered by how the runner adapts); the "appreciate the scenery" garden and its "don't appreciate" reversal; the nested press-and-hold rooms (the exit opens by holding the door itself); and the network-synchronisation room (two unsynchronised network states of one AI, the correct state an intermediate between them, and a hidden backup). Source: `TX-ASC-20261102-006`, `-007`, `-012`.

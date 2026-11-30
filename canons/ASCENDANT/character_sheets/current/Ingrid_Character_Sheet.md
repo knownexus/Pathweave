@@ -11,3 +11,6 @@
 
 ## 27 November — ALT-SYNC-20261127-167 (owner-requested backgrounds, new material)
 - From **Emberdeep**; father **Brokk** (weaponsmith), mother **Astrena** (enchanter), older brothers **Dorrin** (smith) and **Keldrin** (enchanter); travelled almost three weeks to reach Valhal; wants a martial class and combat artificing. Asked to stay friends with Bill. Must not use "you ridiculous man" (a Phill-partner expression). Callbacks 335–337.
+
+## 30 November (evening) — ALT-SYNC-20261130-171
+- Plays the dulcimer; wants an Artifice Studio session with Bill about frequencies; negotiated chocolate biscuits; chose Bill to marry in Fuck, Marry, Kill. Callbacks 362–370.

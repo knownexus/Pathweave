@@ -35,6 +35,7 @@ Post-opening cash postings PAY-001 to PAY-003 (29 Nov, Valhal) are the first rec
 | BILL-002 | `TX-ASC-20261130-027` 0024 | Phill – Bill | Bill's own funds (not established) | Personal purchase | −6,800 MC | not established | Music shop; bodhrán, case and two tippers | POSTED |
 | BILL-003 | `TX-ASC-20261130-027` 0038 | Phill – Bill | Bill's own funds (not established) | Personal purchase and rental | −32,250 MC | not established | Music shop; advanced music folio 6,500, sheet music share 150, three-day rental of the four instruments 600, refundable group deposit 25,000 | POSTED |
 | BILL-004 | `TX-ASC-20261130-028` 0016 | Phill – Bill | Bill's own funds (not established) | Sale | +100,000 MC | not established | Music shop; D-grade Spatial Storage Pouch, 25 m³ (burgundy) | POSTED |
+| BILL-005 | `TX-ASC-20261130-040` 0015–0023 | Phill – Bill | Team Anxiety shared fund (not established) | Cake budget | 0 (agreed 10,001 MC; no payment shown) | not established | Erik as treasurer agrees a cake budget of 10,001 for four people; chocolate fudge cake chosen by vote; payment not shown | UNRESOLVED |
 
 | EQ-OPEN-001 | Owner OOC approval, 30 Nov 2026 | Phill | PT-EQ / MC appraisal | Existing finished commercial inventory opening appraisal | +50,551,901,500,000 MC appraisal | 50,551,901,500,000 MC appraisal | 10_PERSONAL_COMMERCIAL_EQUIPMENT.md | POSTED NONCASH |
 

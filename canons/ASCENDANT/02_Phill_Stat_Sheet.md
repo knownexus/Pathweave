@@ -926,6 +926,12 @@ The four upgrades above are current canon, sourced to on-page resolution and own
 - **Money:** PT-MC 750bn → 514bn (PAY-004 to PAY-006; `finances/`).
 - **Bill:** level 103 presentation unchanged; combat experience and muscle memory removed; described Records and mana frequencies to an instructor (`EXP-ASC-0304`).
 
+### 1.26 30 November evening additions (sources `TX-ASC-20261130-031`–`-051`, callbacks 362–370)
+- **Bill's Bloodline:** he can talk with plants (the classroom herbs, a picnic tree); the plants answer only him (`EXP-ASC-0310`, `-0317`).
+- **Frequency work:** purification by compression and frequency shift; sigil enchanting; passing through and collapsing a barrier by frequency (`EXP-ASC-0312`..`0316`; `07b`).
+- **Shadow instruments:** a violin and a flute made of shadow; a second temporary body at the tavern; Phill gave Lyrien a flute (`EXP-ASC-0318`, `-0320`).
+- No change to levels, skills or attributes.
+
 ## SECTION 2 — History
 
 All dated addenda formerly here (the CP024 correction, index discoveries and the older "currentization" notes), the superseded attribute tables and the old §1.13 currentization text were **moved verbatim** to `reference/phill/Phill_Stat_Sheet_History.md` (13 Nov). Their current content is folded into Section 1 (§1.14, §1.15) and Part A. References to "Section 2 item N" mean the numbered entries in that file.

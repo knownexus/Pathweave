@@ -23,3 +23,6 @@
 
 ## 30 November — ALT-SYNC-20261130-170
 - Led Team Anxiety through the Path Development lesson (Records, mana frequencies), chair combat against Erik and a war-fan spar with Lyrien; relearned archery; commissioned a Nightwood rebec from Einar (95,000 MC for the team's four instruments; Bill paid the 20,500 MC deposits) and bought a bodhrán; sold a 25 m³ D-grade pouch for 100,000 MC; showed Maera two medical cabinets (about 15 years of Court field-medic training); handed Lyrien and Erik medical packs. Callbacks 357–361.
+
+## 30 November (evening) — ALT-SYNC-20261130-171
+- Brewing class (alchemy; the herbs and a tree through his Bloodline; Happy Hops), the mana theory department with Iona Stoneleaf, cake under the picnic tree, the sofa nap and Fuck, Marry, Kill, the songs "Till Death Do Us Part" and The Ballad of the Silly Hunter, and Anxious Melody's debut at the Valhal tavern; duet with Phill (Navarra); Hilda talked to Lyrien. Callbacks 362–370.

@@ -1240,3 +1240,10 @@ The evolution makes shadow a medium for constructing **the actual local framewor
 - **Authority and training:** he can expand a training area and give it protective resistance, and a portable training device heals a lethal or incapacitating blow and teleports the casualty out.
 - **Bill (level 103 presentation):** his combat experience and muscle memory remain removed; he still sees mana frequencies and feels Records accumulate; the shadow vault (basic) needs recent sight of the destination.
 - **Spatial storage:** a D-grade 25 m³ pouch takes about a day to make; turned inside out the owner's contents are placed neatly around them; turning a generic one inside out scatters its contents; general-purpose pouches do not keep ingredients fresh or hold volatile compounds.
+
+## Update — 30 November 2026 (evening, `TX-ASC-20261130`)
+- **Mana purification by compression and frequency shift:** compress unattuned mana until residual attunement, frequency incoherence and other impurities show; shift frequency gently so the most responsive mana moves first; broader rotation raises consistency, not purity; the refinement partly lasts and each cycle is easier.
+- **Bill's enchanting:** he draws a sigil in mana on a conductive substrate and tunes the mana's frequency to the substrate and the structure (function, material and geometry are one design); Iona treats this as a different approach from conventional inscription.
+- **Barrier interaction:** matching a barrier's frequency lets a hand pass through; a polarising frequency forces the barrier to reconcile incompatible conditions and fail. Bill reports he has never met a mana structure whose frequency he could not read.
+- **Plant communication (Bloodline):** Bill can understand plants and trees and relay their preferences; others cannot; plants answer only him.
+- **Shadow instruments:** a violin or flute made of shadow that, once given away, keeps its form without the maker's help.

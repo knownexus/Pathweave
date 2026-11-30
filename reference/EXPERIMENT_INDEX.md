@@ -2953,3 +2953,123 @@ Question: What do four instruments cost?
 Result: 95,000 MC for rebec, dulcimer, lute and flute; 20% deposit of 19,000 MC; Nightwood rebec with a crescent-and-stars inlay, self-tuning; Bill pays 20,500 MC in all (deposit plus 1,500 for extras).
 Tags: #bill #einar #instruments
 Source: callback 359.
+
+## EXP-ASC-0309 — Lyrien's ear sensitivity
+Start: TX-ASC-20261130-032 canons/ASCENDANT/transcripts/sessions/2026-11-30/TX-ASC-20261130-032/shard-001_messages-0001-0082.md msg 0061 — "Actually lyrien, I have an elf question"
+End:   TX-ASC-20261130-032 canons/ASCENDANT/transcripts/sessions/2026-11-30/TX-ASC-20261130-032/shard-001_messages-0001-0082.md msg 0082 — "Lyrien's ears twitch again."
+Kind: experiment · Status: completed · Who: Bill, Lyrien · Watching: Erik
+Location: the Teaching Garden
+Question: Are elf ears as sensitive as rumoured, and what does a gentle touch do?
+Result: With Lyrien's consent Bill strokes her ear the way Phill's earlier study found effective (location- and sequence-dependent): a pleasant shiver, not a tickle. Her ears twitch when she is excited, embarrassed or emotional.
+Tags: #bill #lyrien #elf-ears
+Source: callback 362.
+
+## EXP-ASC-0310 — Bill speaks with the classroom herbs
+Start: TX-ASC-20261130-033 canons/ASCENDANT/transcripts/sessions/2026-11-30/TX-ASC-20261130-033/shard-001_messages-0001-0062.md msg 0037 — "*i walk over to the herbs*"
+End:   TX-ASC-20261130-033 canons/ASCENDANT/transcripts/sessions/2026-11-30/TX-ASC-20261130-033/shard-001_messages-0001-0062.md msg 0062 — "Instructor: Excellent. Two taps it is, then."
+Kind: demonstration · Status: completed · Who: Bill · Watching: Erik, Lyrien, the instructor
+Location: the Brewing and Fermentation classroom
+Question: Can Bill's Bloodline give the instructor useful information from the herbs?
+Result: A silver-leafed herb (content), a broad-leafed herb (wants more sunlight; compacts around its roots as it dries; prefers a signal before harvesting, two taps) and a small flowering herb (delighted that it helps people get better) answer; the instructor records the preferences and adopts the two taps.
+Tags: #bill #bloodline #plants #herbs
+Source: callback 363.
+
+## EXP-ASC-0311 — Restorative infusions: Erik, Lyrien and Bill
+Start: TX-ASC-20261130-034 canons/ASCENDANT/transcripts/sessions/2026-11-30/TX-ASC-20261130-034/shard-001_messages-0001-0056.md msg 0035 — "A combination of both. You know when you activat"
+End:   TX-ASC-20261130-034 canons/ASCENDANT/transcripts/sessions/2026-11-30/TX-ASC-20261130-034/shard-001_messages-0001-0056.md msg 0050 — "Bill prepares the infusion using the same ingred"
+Kind: practice · Status: completed · Who: Bill, Erik, Lyrien · Watching: The instructor
+Location: the Brewing and Fermentation classroom
+Question: How do the team's first restorative infusions compare?
+Result: Erik's is stable and well distributed (a little more mana next time); Lyrien's is slightly less uniform but patient and closer to saturation; Bill makes his own with the same ingredients, having studied about 15 years of medicine and antidotes with some poisons and acids.
+Tags: #bill #alchemy #infusion
+Source: callback 363.
+
+## EXP-ASC-0312 — Purifying mana by compression and frequency shift
+Start: TX-ASC-20261130-036 canons/ASCENDANT/transcripts/sessions/2026-11-30/TX-ASC-20261130-036/shard-001_messages-0001-0042.md msg 0011 — "Using mana compression with mana frequencies to"
+End:   TX-ASC-20261130-036 canons/ASCENDANT/transcripts/sessions/2026-11-30/TX-ASC-20261130-036/shard-001_messages-0001-0042.md msg 0042 — "Bill compares the two purified samples, accounti"
+Kind: experiment · Status: completed · Who: Bill · Watching: Iona Stoneleaf, Erik, Lyrien, Ingrid
+Location: the mana theory department
+Question: Can compressing unattuned mana expose and remove its impurities?
+Result: Compression makes residual attunement, frequency incoherence and other impurities visible; a gentle frequency shift moves the most responsive mana first and leaves the rest, giving a purified sample; an uncompressed ball four times larger is compared.
+Tags: #bill #mana #purification #iona
+Source: callback 364.
+
+## EXP-ASC-0313 — Frequency rotation against subtle shifts
+Start: TX-ASC-20261130-037 canons/ASCENDANT/transcripts/sessions/2026-11-30/TX-ASC-20261130-037/shard-001_messages-0001-0040.md msg 0005 — "A less subtle shift, I'd let it all change frequ"
+End:   TX-ASC-20261130-037 canons/ASCENDANT/transcripts/sessions/2026-11-30/TX-ASC-20261130-037/shard-001_messages-0001-0040.md msg 0022 — "Iona: That's already useful information. It sugg"
+Kind: experiment · Status: completed · Who: Bill · Watching: Iona Stoneleaf, Erik, Lyrien, Ingrid
+Location: the mana theory department
+Question: Does rotating the whole sample's frequency purify it better than a subtle shift?
+Result: Rotation makes the sample more consistent but not purer (coherence versus removing underlying irregularities); very subtle shifts reduce irregularities; the refinement is partly lasting and each cycle gets easier.
+Tags: #bill #mana #frequency
+Source: callback 364.
+
+## EXP-ASC-0314 — Shadow wisps as resonance
+Start: TX-ASC-20261130-037 canons/ASCENDANT/transcripts/sessions/2026-11-30/TX-ASC-20261130-037/shard-001_messages-0001-0040.md msg 0031 — "*i create a shadow wisp*"
+End:   TX-ASC-20261130-038 canons/ASCENDANT/transcripts/sessions/2026-11-30/TX-ASC-20261130-038/shard-001_messages-0001-0030.md msg 0018 — "The amplified resonance gently recedes. The indi"
+Kind: demonstration · Status: completed · Who: Bill · Watching: Iona Stoneleaf, Lyrien, Erik, Ingrid
+Location: the mana theory department
+Question: What is mana resonance?
+Result: Shadow wisps tuned to complementary frequencies orbit and make harmony, opposed ones discord, and coils can be amplified and quieted at will; resonance is a continuous property of interacting frequencies.
+Tags: #bill #resonance #shadow-wisps
+Source: callback 364.
+
+## EXP-ASC-0315 — Bill's mana sigil and force shield
+Start: TX-ASC-20261130-038 canons/ASCENDANT/transcripts/sessions/2026-11-30/TX-ASC-20261130-038/shard-001_messages-0001-0030.md msg 0023 — "*i take out a small square of mana conductive ma"
+End:   TX-ASC-20261130-038 canons/ASCENDANT/transcripts/sessions/2026-11-30/TX-ASC-20261130-038/shard-001_messages-0001-0030.md msg 0030 — "Iona goes very quiet. She looks at the force shi"
+Kind: demonstration · Status: completed · Who: Bill · Watching: Iona Stoneleaf, Ingrid, Erik, Lyrien
+Location: the mana theory department
+Question: How does Bill enchant?
+Result: He draws a sigil in mana on a conductive square and a small force shield forms; function, material and geometry are one design tuned by frequency. Iona: this is a different approach from conventional inscription (constructing the structure directly with frequency-matched mana).
+Tags: #bill #enchanting #sigil
+Source: callback 364.
+
+## EXP-ASC-0316 — Passing through and collapsing a barrier
+Start: TX-ASC-20261130-039 canons/ASCENDANT/transcripts/sessions/2026-11-30/TX-ASC-20261130-039/shard-001_messages-0001-0030.md msg 0015 — "One more thing I want to demonstrate, which I wo"
+End:   TX-ASC-20261130-039 canons/ASCENDANT/transcripts/sessions/2026-11-30/TX-ASC-20261130-039/shard-001_messages-0001-0030.md msg 0024 — "Iona looks at Bill for a long moment."
+Kind: demonstration · Status: completed · Who: Bill · Watching: Iona Stoneleaf, Ingrid, Erik, Lyrien
+Location: the mana theory department
+Question: Can Bill pass through Iona's barrier and then break it?
+Result: Matching the barrier's frequency lets his hand pass through unresisted; switching to a polarising frequency forces it to reconcile two incompatible conditions and it fails. He says he has never met a mana structure whose frequency he could not read.
+Tags: #bill #barrier #frequency
+Source: callback 364.
+
+## EXP-ASC-0317 — Bill speaks with the picnic tree
+Start: TX-ASC-20261130-040 canons/ASCENDANT/transcripts/sessions/2026-11-30/TX-ASC-20261130-040/shard-001_messages-0001-0070.md msg 0039 — "Hi tree"
+End:   TX-ASC-20261130-040 canons/ASCENDANT/transcripts/sessions/2026-11-30/TX-ASC-20261130-040/shard-001_messages-0001-0070.md msg 0057 — "It said it wouldn't object to a name. Though It"
+Kind: demonstration · Status: completed · Who: Bill · Watching: Erik, Lyrien, Ingrid
+Location: the Academy picnic area
+Question: What does the tree under which the team eats cake think?
+Result: It likes people beneath its branches, finds the soil, water and sun good, asks that the table be moved further from its trunk and that nobody stand on its roots, and would accept a name but prefers being a tree.
+Tags: #bill #bloodline #tree
+Source: callback 365.
+
+## EXP-ASC-0318 — Shadow violin and flute, and a second body at the tavern
+Start: TX-ASC-20261130-045 canons/ASCENDANT/transcripts/sessions/2026-11-30/TX-ASC-20261130-045/shard-001_messages-0001-0031.md msg 0030 — "*i move to the hearth and i create another body,"
+End:   TX-ASC-20261130-045 canons/ASCENDANT/transcripts/sessions/2026-11-30/TX-ASC-20261130-045/shard-001_messages-0001-0031.md msg 0030 — "*i move to the hearth and i create another body,"
+Kind: demonstration · Status: completed · Who: Phill · Watching: Gudrun, Valdemar, Villy, Jake, Umbra
+Location: the Valhal tavern
+Question: Can Phill play Bill's ballad himself?
+Result: Phill splits a second body by the hearth and conjures a violin and a flute from shadows; the two bodies play The Ballad of the Silly Hunter with a foot-drum, then merge back.
+Tags: #phill #shadow-instruments #tavern
+Source: callback 368.
+
+## EXP-ASC-0319 — Navarra duet: shadow violin and rebec
+Start: TX-ASC-20261130-049 canons/ASCENDANT/transcripts/sessions/2026-11-30/TX-ASC-20261130-049/shard-001_messages-0001-0032.md msg 0013 — "*i create a violin and bow with shadows and give"
+End:   TX-ASC-20261130-049 canons/ASCENDANT/transcripts/sessions/2026-11-30/TX-ASC-20261130-049/shard-001_messages-0001-0032.md msg 0028 — "### Navarra, Op. 33 — Pablo de Sarasate"
+Kind: performance · Status: completed · Who: Phill, Bill · Watching: Einar, Anxious Melody, Hilda, Umbra, the tavern
+Location: the Valhal tavern
+Question: Can Phill (violin) and Bill (rebec) play Sarasate's Navarra, Op. 33?
+Result: Yes; Einar sees the shadow violin replace the material, not the design; Phill has not played the rebec before; Anxious Melody do not know Bill is Phill.
+Tags: #phill #bill #violin #rebec
+Source: callback 370.
+
+## EXP-ASC-0320 — The shadow flute given to Lyrien
+Start: TX-ASC-20261130-051 canons/ASCENDANT/transcripts/sessions/2026-11-30/TX-ASC-20261130-051/shard-001_messages-0001-0034.md msg 0011 — "Phill: *i dismiss the shadow violin again and wa"
+End:   TX-ASC-20261130-051 canons/ASCENDANT/transcripts/sessions/2026-11-30/TX-ASC-20261130-051/shard-001_messages-0001-0034.md msg 0014 — "Lyrien: I think I can resist the temptation to b"
+Kind: creation · Status: completed · Who: Phill, Lyrien · Watching: Anxious Melody, Hilda, Umbra
+Location: the Valhal tavern
+Question: Will a flute made of shadow hold its form?
+Result: Phill gives Lyrien the flute; it keeps its form without any help from him; she must simply not bash it against rocks.
+Tags: #phill #lyrien #flute #gift
+Source: callback 370.

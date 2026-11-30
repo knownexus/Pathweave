@@ -6,7 +6,7 @@
 
 | Body | Label | Location | Path | Mode |
 |---|---|---|---|---|
-| `BODY-bill` | Phill – Bill | `LOC-academy-teaching-garden` | Valhal > the Valhal Academy > the Teaching Garden | focus |
+| `BODY-bill` | Phill – Bill | `LOC-valhal-tavern` | Valhal > the Valhal tavern | focus |
 | `BODY-valhal` | Phill – Valhal | `LOC-academy-training-grounds` | Valhal > the Valhal Academy > the Academy training grounds | paused |
 | `BODY-halvard` | Phill – Halvard | `LOC-halvards-shop` | Valhal > Halvard's shop | automated |
 | `BODY-duskleaf` | Phill – Duskleaf | `LOC-duskleaf-lab` | Duskleaf's laboratory | automated |
@@ -92,8 +92,8 @@
 | `LOC-academy-recovery-suite` | the Recovery Suite | the Recovery Suite classroom | Valhal > the Valhal Academy > the Recovery Suite | room | established | — | TX-ASC-20261130-029 |
 | `LOC-academy-reinforced-arena` | the reinforced arena | the arena at the Academy | Valhal > the Valhal Academy > the reinforced arena | area | established | — | TX-ASC-20261125-024..025 |
 | `LOC-academy-common-room` | the student common room | the common room | Valhal > the Valhal Academy > the student common room | room | established | — | TX-ASC-20261125-013 |
-| `LOC-academy-teaching-garden` | the Teaching Garden | the Academy Teaching Garden | Valhal > the Valhal Academy > the Teaching Garden | area | established | Phill – Bill | TX-ASC-20261130-030 |
-| `LOC-valhal-tavern` | the Valhal tavern | the tavern with Valdemar | Valhal > the Valhal tavern | venue | inferred | Phill – Umbra | TX-ASC-20261130-011..012; Where Valdemar, the two guards and Phill – Umbra's group drank; name not stated. |
+| `LOC-academy-teaching-garden` | the Teaching Garden | the Academy Teaching Garden | Valhal > the Valhal Academy > the Teaching Garden | area | established | — | TX-ASC-20261130-030 |
+| `LOC-valhal-tavern` | the Valhal tavern | the tavern with Valdemar | Valhal > the Valhal tavern | venue | inferred | Phill – Bill, Phill – Umbra | TX-ASC-20261130-011..012; Where Valdemar, the two guards and Phill – Umbra's group drank; name not stated. |
 | `LOC-verdant-crucible` | The Verdant Crucible | Verdant Crucible | Valhal > The Verdant Crucible | building | established | — | TX-ASC-20261130-008..010 |
 | `LOC-villys-divine-realm` | Villy's Divine Realm | Villy's realm; the Divine Realm | Villy's Divine Realm | realm | established | — | TX-ASC-20261124-024..026 |
 | `LOC-artemis-home` | Artemis and Phill's Divine-Realm home | Artemis's home; the Divine-Realm home | Villy's Divine Realm > Artemis and Phill's Divine-Realm home | building | established | — | reference/world/Divine_Realm_Homes.md |

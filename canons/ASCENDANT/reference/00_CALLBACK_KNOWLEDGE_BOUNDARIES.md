@@ -237,3 +237,7 @@ Chunk references are `<number> <date>`: callback files `057`–`061` exist for b
 | Phill's Divine restorative and the [Continuity Reagent] — `353`, `354` | Villy, Marielle, Umbra, Jake and Artemis (Jake and Artemis learned of the Divine potion and the 400 bodies at the tavern); Valdemar and Gudrun heard of the endowment, not the alchemy details. |
 | Phill's training-area Authority and the training device — `355` | Hadrik's party and Phill's gate bodies; they know Phill, not that he is Bill, and know he beat Umbra twice as a C-grade and killed a Holy Church god. |
 | Bill's field-medic kits and Court training — `361` | Maera, Erik and the Recovery Suite class; Bill's true identity remains known only to Valdemar, Gudrun, Umbra and Hilda. |
+| Bill's frequency perception and sigil enchanting — `364` | Iona Stoneleaf, Ingrid, Erik and Lyrien (at the department); not public. |
+| Bill's Bloodline (talks with plants) — `363`, `365` | The brewing instructor, Erik, Lyrien and Ingrid (the picnic tree is understood only by Bill); Jake learned of the herbs' delight. |
+| Lyrien's attraction to Bill — `370` | Hilda and Lyrien only (Bill knows nothing of it yet; Erik and Ingrid may suspect). |
+| Phill and Bill are the same person — `368`–`370` | Hilda, Umbra, Gudrun, Valdemar and Villy; **not** Erik, Ingrid, Lyrien, Jake or Einar. |
