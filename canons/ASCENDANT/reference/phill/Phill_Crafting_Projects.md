@@ -12,6 +12,12 @@
 
 | Creation | Made for / held by | Rarity | Status |
 |---|---|---|---|
+| **Raiment of the Sovereign Thread** (rebuilt, eight new matrices) | Phill (bought from Halvard, 185bn MC) | A-grade, Sacred | Done (30 Nov; `EXP-ASC-0290`) |
+| **Prototype propulsion boot** (three systems, no plating) | Kael | Not established | Done; given to Kael to study (30 Nov; `EXP-ASC-0296`) |
+| **[Continuity Reagent — Alchemical Production Protocol]** and three research volumes | Villy, Marielle (Volume III beginner's guide) | Not established | Done (30 Nov; `EXP-ASC-0300`..`0302`) |
+| **Portable training system** (heals a lethal blow, teleports out) | Phill's gate guard bodies and Hadrik's party | Not established | Done, in use (30 Nov; `EXP-ASC-0303`) |
+| **Medical cabinets and packs** (two cabinets with six months of stock; packs for Erik, Ingrid, Lyrien) | Bill | Not established | Done (30 Nov; `EXP-ASC-0307`) |
+| **D-grade Spatial Storage Pouch (25 m³)** | Music-shop owner (100,000 MC) | D-grade | Done; sold by Bill (30 Nov; `EXP-ASC-0305`) |
 | **Engagement ring** (crystallised intent in a shadow band) | Umbra | Not established | Done (9 Nov); corridor function untested |
 | **Private library and research facility** ("home away from home") | Phill; access for Umbra, Jake, Caleb's family | Not established | Done (built over years from Nevermore); see `Phill_Private_Library_and_Research_Facility.md` |
 | [Legacy of the Relentless Hunter of the Living Principle]; [Legacy of the Crafter of Unbound Worth] | Phill (Legacy books) | B-grade (each) | Done; no inheritor |
@@ -171,6 +177,8 @@ Only **Phill** knows every capability in full. **Vi (Umbra)** and **Vale** watch
 
 The faster "off" rate is assumed for the Odyssey Suit only when it is taken off or dormant; Phill wears it daily, so it normally recharges at the passive rate. That assumption is not ruled.
 
+- **[Raiment of the Sovereign Thread]** (30 Nov) — Halvard's A-grade Sacred ensemble, bought for 185bn MC. Phill added eight matrices around the original sixteen insulated circuits: Adaptive Expression, Non-Assimilative Interface, Continuity of Structure, Responsive Movement, Configurable Protection, Reservoir Architecture (four independent reservoirs, 800,000 combined), Self-Maintaining Weave and Developmental Foundation. Source: `TX-ASC-20261130-001`, `EXP-ASC-0290`.
+
 ### Made for others
 - **[Aegis of the Unseen Horizon]** — Transcendent, Path-Bound, bound to Jake Thayne (1 Nov). Nano-armour that deploys from a cube or any chosen standby shape (Jake chose a glove); fits any humanoid of reasonable size. Features: adaptive armour; morphic standby form; Hunter's Shroud (invisibility for the suit or suit and wearer); a **true AI** (not a thread) speaking in Phill's voice with his humour, named **Horizon** by Jake on 2 November ("Aegis is the suit. Horizon is you."); powered flight; repulsors; energy katars; energy bow; **+50% reaction speed, speed and strength** while fully deployed, bypassing System equipment limits (about 2 hours on, 2 hours off); adaptive synchronisation that never overrides the bearer; **Jake-Protocol-Omega** (360-degree analysis pulse calibrated to Jake's Bloodline); **restriction level 0** (authorisation Thayne18496Alpha) adds [Precognative Analysis] to the feed; pre-System Earth music archive. Made with Phill's Transcendent skill; built since he met Jake, finished "last week". Earned Phill [Armourer of the Unbound Path] (+500 all, +30% all) and the Originator effect [The Craft Does Not Own the Bearer]. **Power:** own 1,000,000-Mana battery; about 2 hours on at full power, 2 hours off to recharge (owner ruling, 16 Nov 2026; tables in "Aegis and Odyssey Suit — power and battery" below). Source: `TX-ASC-20261101-003`.
 - **[Hubris]** — **Sacred** bow, soulbound to Jake Thayne. Project name "Project Nibble Bones"; built from Villy's and Billy's stolen fangs with both provenances preserved. Reconciles to Jake's current morphology; manifests unprompted to pulse at compliments. Exact fang count is an open question. Source: `10_World_Glossary.md`; `07b`.
@@ -220,6 +228,7 @@ The faster "off" rate is assumed for the Odyssey Suit only when it is taken off 
 Owner rulings: the **Aegis has its own Mana battery of 1,000,000** and recharges passively. When turned off it charges as though meditating, which is the 2-hour "off" figure. The suit runs out of charge eventually if not supplemented; the "2 hours on" is how long it lasts at full power. The **Odyssey Suit's Emergency Reserve has the same battery and recharge rate**, and the field report's "passive regen covered it" counted both the suit's own passive absorption and Phill's regeneration, with the suit taking **about 10 Mana a second from Phill** after its own recharge when fully phased. Everything else below is derived from those rulings with the house system in `character_sheets/system_profiles/00_RESOURCE_SYSTEM_HOUSE_RULE.md` [I].
 **Assumption to flag:** the passive recharge while on is taken as **one third of the off rate** (awake versus meditating, as in the house system). If the passive rate should differ, the Aegis full-power draw and the Odyssey figures change with it.
 
+- **Prototype propulsion boot for Kael** (30 Nov) — an early prototype from the Aegis line, plating removed, with its three propulsion systems (all reusable) intact; given to Kael to study. Source: `TX-ASC-20261130-005`, `EXP-ASC-0296`.
 ## Part 3 — Living creations and constructs
 - **Sable** — living shadow-fox tattoo made for Umbra; default state is the tattoo on Umbra's **left shoulder**; steps off as a finger-sized 3D fox by Umbra's will (golden eyes); fox-level instincts, learns simple commands (roll over, paw, come, attack). Not a System item or person. Source: `character_sheets/current/Sable_Character_Sheet.md`; `08` (Sable correction).
 - **Fen** — tiny persistent fox companion made as Artemis's promised reward, named by her; not a copy of Phill; functions without him while ambient mana exists. Source: `01_Character_Bible.md`.
@@ -280,6 +289,9 @@ A spatially compressed expedition shelter contained within a small reinforced me
 
 **Limits:** no creation of food or medicine, resurrection or absolute protection against stronger entities. Separate from the unbuilt Tea Break Contingency. Crafting date, materials, grade, attribute bonuses and any crafting-related progression are not established. Source: explicit owner ruling in chat, 22 Nov 2026, approving the preceding design as already made.
 
+- **Portable training system** (30 Nov) — a portable version of the training-hall system: it heals a lethal or incapacitating blow and teleports the casualty out; used for the three rounds against Hadrik's party. Source: `TX-ASC-20261130-013`, `EXP-ASC-0303`.
+- **Bill's medical cabinets and packs** (30 Nov) — two cabinets of field-medic stock (the second a six-month supply for human, elf, dwarf and dryad plus a smaller beastkin and scalekin supply; most made by Bill), and packs labelled for Erik (empty, with a note), Ingrid (the same) and Lyrien (fully stocked). Source: `TX-ASC-20261130-029`, `-030`, `EXP-ASC-0307`.
+- **D-grade Spatial Storage Pouch, 25 m³** (30 Nov) — a burgundy pouch Bill sold for 100,000 MC; turned inside out it places the contents neatly around the user; general-purpose pouches do not keep ingredients fresh or hold volatile compounds. Source: `TX-ASC-20261130-028`, `EXP-ASC-0305`.
 ## Part 5 — Tattoos, gifts and keepsakes
 - **Tattoos** — Phill creates visual and moving tattoos directly on skin (about 1 second to 5 minutes), removable at range by severing the connection. Artemis kept two (public collarbone Flutter and mobile Flutter) with ownership transferred to her; Jake kept several from the tattoo wager by choice. Source: `07b`; `06_Resolved_Threads.md` items 26, 70.
 - **Nine translucent plates** — chosen in a neutral-hub workshop; combinations form images; associated with Phill, Blue, Mira, Art, Jake, Billy, Morenaga, Goddess Artemis and Villy. Blue, Billy and Morenaga's plates form a library scene; Phill kept one. Source: `04_Timeline.md`.
@@ -320,6 +332,8 @@ A spatially compressed expedition shelter contained within a small reinforced me
 - **Ideas (not built):** a godslayer chair, a **Mortality Chair** (strips divinity, authority and mana while sat in), **Swapsies Chairs**, armour that grows with its legend.
 
 
+- **[Continuity Reagent] and [Continuity Reagent — Alchemical Production Protocol]** (30 Nov) — Marielle's unfinished reagent restored through [That Which Was Shall Be Again], a staged production protocol written from its causal history, and three research volumes (Volume III a beginner's guide) from Villy's documented process, which Phill also learned himself over several years with thousands of bodies. Source: `TX-ASC-20261130-009`, `-010`, `EXP-ASC-0299`..`0302`.
+- **Sera's universal charging point** is Sera's work, not Phill's; his part was the identification (`EXP-ASC-0294`).
 ## Part 7 — Projects in progress
 
 ### Active

@@ -726,3 +726,9 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 - **Unwoven Prism Silk**, **Dreamwalker Fleece**, **Hide of the Unexpressed Nature**, **Hide of the Invariant Chimera**, **Membrane of the Boundless Polyform**, **Filaments of Remembered Arrangement**, **Leather of Unmanifested Inscription** — materials bought or received in Valhal (`finances/06`).
 - **Mantle of Harmonious Discord** — Halvard's A-grade Sacred masterpiece; **Raiment of the Sovereign Thread** — his A-grade Sacred ensemble with spare inscription capacity; **"Armour of Physics Fuckery"** — the working title of the non-Euclidean equipment commission.
 - **Freya and Hakon** — Valhal tailor and weaver; **Halvard** — A-grade Valhal leatherworker. **UC93 settlement rate** — 98 MC per UC93 in the 29 Nov deals.
+
+## Additions — 30 November 2026
+- **[Continuity Reagent]** — the product of the restored research in Marielle's shop; **[Continuity Reagent — Alchemical Production Protocol]** — the staged process Phill wrote. **The Verdant Crucible** — Marielle's alchemy shop in Valhal.
+- **Anxious Melody** — Team Anxiety's band (Bill rebec, Ingrid dulcimer, Erik lute, Lyrien flute); **"We Haven't Died Yet"** — the Team Anxiety anthem.
+- **Hadrik's party** — Hadrik, Runa, Sigrid, Torven and Einar; **[Architect of the Falling Heavens]** — Runa's class.
+- **Phill – Halvard** — the 1,024-thread body at Halvard's shop.

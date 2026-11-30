@@ -1232,3 +1232,11 @@ The evolution makes shadow a medium for constructing **the actual local framewor
 - **Identify and Appraisal used together** separate a material's intrinsic properties from the consequences of its interactions (causal chains).
 - **Equipment bonuses** quoted for new items (Mantle, Vestments, Ensemble, Raiment) are raw bonuses, subject to equipment limits and not multiplied by titles; Halvard's conventional enchanting does not reproduce Phill's own skills.
 - **Currency:** the sellers' settlement rate for UC93 was 98 MC per UC93, inclusive of fees (the illustrative 100:1 remains illustrative).
+
+## Update — 30 November 2026 (`TX-ASC-20261130`)
+- **Raiment of the Sovereign Thread** (A-grade, Sacred): the four independent mana reservoirs (combined 800,000) and sixteen insulated circuits remain; Phill added eight matrices (Adaptive Expression, Non-Assimilative Interface, Continuity of Structure, Responsive Movement, Configurable Protection, Reservoir Architecture, Self-Maintaining Weave, Developmental Foundation) without making inscriptions subordinate to one architecture.
+- **Restoration to a possibility** ([That Which Was Shall Be Again]): can aim at the continuity in which an abandoned research programme succeeded, producing the finished product rather than reversing the history; Phill then documents the process by reviewing the causal steps.
+- **Actualising a documented process:** if another person intends to create and document a result, Phill can actualise both; learning the process by thousands of bodies over years instead yields his own understanding.
+- **Authority and training:** he can expand a training area and give it protective resistance, and a portable training device heals a lethal or incapacitating blow and teleports the casualty out.
+- **Bill (level 103 presentation):** his combat experience and muscle memory remain removed; he still sees mana frequencies and feels Records accumulate; the shadow vault (basic) needs recent sight of the destination.
+- **Spatial storage:** a D-grade 25 m³ pouch takes about a day to make; turned inside out the owner's contents are placed neatly around them; turning a generic one inside out scatters its contents; general-purpose pouches do not keep ingredients fresh or hold volatile compounds.

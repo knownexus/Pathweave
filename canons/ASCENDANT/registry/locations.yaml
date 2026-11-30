@@ -63,6 +63,14 @@ locations:
   - {id: LOC-plant-nursery, name: the nursery, aliases: [the plant nursery], parent: LOC-valhal, kind: venue, status: established, source: "TX-ASC-20261125-017..018", note: "Not automatically Moss & Mortar Nursery."}
   - {id: LOC-hilda-home, name: Hilda's home, aliases: [Hilda's house], parent: LOC-valhal, kind: building, status: established, source: "TX-ASC-20261125-029..032"}
   - {id: LOC-valhal-bar, name: the Academy bar, aliases: [the bar, the tavern], parent: LOC-valhal, kind: venue, status: inferred, source: "TX-ASC-20261125-026..028", note: "The bar where Team Anxiety drank with Hilda; name and place not stated."}
+  - {id: LOC-edrics-workshop, name: Edric's workshop, aliases: [Edric and Sera's workshop], parent: LOC-valhal, kind: building, status: established, source: "TX-ASC-20261130-002..004"}
+  - {id: LOC-kaels-workshop, name: Kael's workshop, aliases: [Kael's independent artificer workshop], parent: LOC-valhal, kind: building, status: established, source: "TX-ASC-20261130-004..006"}
+  - {id: LOC-valhal-cooperative-hall, name: the cooperative hall, aliases: [the enchanters' cooperative, the cooperative], parent: LOC-valhal, kind: building, status: established, source: "TX-ASC-20261130-006..008"}
+  - {id: LOC-verdant-crucible, name: The Verdant Crucible, aliases: [Verdant Crucible], parent: LOC-valhal, kind: building, status: established, source: "TX-ASC-20261130-008..010"}
+  - {id: LOC-valhal-tavern, name: the Valhal tavern, aliases: [the tavern with Valdemar], parent: LOC-valhal, kind: venue, status: inferred, source: "TX-ASC-20261130-011..012", note: "Where Valdemar, the two guards and Phill – Umbra's group drank; name not stated."}
+  - {id: LOC-academy-recovery-suite, name: the Recovery Suite, aliases: [the Recovery Suite classroom], parent: LOC-valhal-academy, kind: room, status: established, source: "TX-ASC-20261130-029"}
+  - {id: LOC-academy-teaching-garden, name: the Teaching Garden, aliases: [the Academy Teaching Garden], parent: LOC-valhal-academy, kind: area, status: established, source: "TX-ASC-20261130-030"}
+  - {id: LOC-valhal-music-shop, name: the music shop, aliases: [the music shop a couple of streets over], parent: LOC-valhal, kind: venue, status: established, source: "TX-ASC-20261130-024..028", note: "Where Bill's team tried instruments; Einar's commission was agreed at lunch nearby."}
   - {id: LOC-copper-ladle, name: The Copper Ladle, parent: LOC-hearth-quarter, kind: venue, status: design, source: "valhal/03"}
   - {id: LOC-moss-and-mortar, name: Moss & Mortar Nursery, parent: LOC-hearth-quarter, kind: venue, status: design, source: "valhal/03"}
   - {id: LOC-open-hand-provisioners, name: The Open Hand Provisioners, parent: LOC-valhal, kind: venue, status: design, source: "valhal/03"}

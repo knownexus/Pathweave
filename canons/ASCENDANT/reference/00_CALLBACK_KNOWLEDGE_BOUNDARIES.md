@@ -232,3 +232,8 @@ Chunk references are `<number> <date>`: callback files `057`–`061` exist for b
 | Phill's Convergence, Lattice and Paradox Aspects shown to Halvard — `347` | Halvard and the family group Phill invited into the back workshop (named on the page: Umbra, Aven, Villy); Gudrun arrived afterwards; Freya and Hakon were not present. |
 | Phill's purchases and their size (about 490bn MC at Freya's, 1.5tn MC at Halvard's) — `344`, `347` | The family group present, Freya, Hakon, Halvard and Gudrun; amounts are not public. |
 | The Prism Silk weaving theory (atemporal weave) — `346` | Freya, Hakon, Aeon, Villy, Aven and Umbra (named speakers); Halvard knows Phill owns the fibre, not the theory. |
+| Phill's 1bn MC capital to Edric — `350` | Edric, Sera and Phill (and Umbra, Gudrun, Villy, Jake and Aven if present at the time); **Kael does not know**; not public. | 
+| The 50bn MC donation to the Valhal cooperative — `352` | The cooperative members present (Taren, Lysa, Orin and others), Gudrun, Umbra, Villy and Jake; the amount is not public beyond them. |
+| Phill's Divine restorative and the [Continuity Reagent] — `353`, `354` | Villy, Marielle, Umbra, Jake and Artemis (Jake and Artemis learned of the Divine potion and the 400 bodies at the tavern); Valdemar and Gudrun heard of the endowment, not the alchemy details. |
+| Phill's training-area Authority and the training device — `355` | Hadrik's party and Phill's gate bodies; they know Phill, not that he is Bill, and know he beat Umbra twice as a C-grade and killed a Holy Church god. |
+| Bill's field-medic kits and Court training — `361` | Maera, Erik and the Recovery Suite class; Bill's true identity remains known only to Valdemar, Gudrun, Umbra and Hilda. |

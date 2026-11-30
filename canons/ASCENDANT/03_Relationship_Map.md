@@ -1291,3 +1291,11 @@ Dina has not yet appeared on page; this section records canon relationships and 
 - **Phill ↔ Halvard:** collaborator on an equipment commission, trading partner (non-exclusive hide supply) and fellow craftsman; Halvard owes the Mantle upgrade idea to Phill but will do the work himself.
 - **Phill ↔ Gudrun:** she introduces him to Valhal merchants and offers to introduce struggling but talented craftsmen.
 - **Villy ↔ Aeon / Umbra / Jake:** family banter; Villy is Jake's patron, not Phill's.
+
+## Currentization — ALT-SYNC-20261130-170 (sources `TX-ASC-20261130-001`–`-030`, callbacks 349–361)
+- **Phill ↔ Edric and Sera:** supporter and mentor; Phill's private 1bn MC capital; regular theory sessions by Vex-chat.
+- **Phill ↔ Kael:** prospective funder and collaborator; prototype boot given; Kael does not know about Edric.
+- **Phill ↔ the Valhal cooperative (Taren, Lysa, Orin) and Gudrun:** donor (50bn MC, no strings); Gudrun manages it as the cooperative wishes.
+- **Phill ↔ Villy and Marielle:** the [Continuity Reagent]; Villy welcomed Phill "to the profession"; Marielle holds the volumes.
+- **Phill ↔ Hadrik's party:** friendly teacher after three training rounds; Hadrik may return for more.
+- **Bill ↔ Team Anxiety (Erik, Ingrid, Lyrien) and Maera:** captain and medic; the team's instruments are commissioned from Einar; Maera accepts Bill as an occasional assistant.

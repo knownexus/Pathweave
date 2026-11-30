@@ -18,6 +18,7 @@ Private author-level reference, subordinate to current ownership, item and relat
 | Stored equipment, journals and treasures | Established holdings, precise inventory incomplete | Unappraised; use exact inventory evidence before listing quantities |
 | Personal / family domains and homes | Refer to actual individual domain/property records; shared family access is not exclusive title | Ownership and valuation case by case, not added to quantified subtotal |
 | Professional enchanting loom | Bought 29 Nov from Freya and Hakon for 2.4bn MC (paid within PAY-002); independent mana channels, interchangeable weaving assemblies; blank pattern assembly for Aven; stored in his workshop | Cost 2.4bn MC; not in PT-MAT |
+| Raiment of the Sovereign Thread | Bought 30 Nov from Halvard for 185bn MC (PAY-004); A-grade, Sacred; four independent mana reservoirs (800,000 combined); eight matrices added by Phill (Adaptive Expression, Non-Assimilative Interface, Continuity of Structure, Responsive Movement, Configurable Protection, Reservoir Architecture, Self-Maintaining Weave, Developmental Foundation); worn by Phill | Cost 185bn MC; equipment, not in PT-MAT |
 | Midnight-blue waistcoat (silver woodland pattern, foxes) | Bought 29 Nov, 12m MC (PAY-002); custom-fitted by Freya | Cost only; wearable, not an asset of note |
 | Wager knives | Title and current custody differ; exact physical possession unresolved in stat sheet | Unappraised; no claim of current physical possession |
 

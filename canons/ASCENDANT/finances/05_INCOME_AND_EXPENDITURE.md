@@ -14,6 +14,10 @@
 
 The separate 250,000 legacy Credits/year corporate Founder discretionary budget is **not** personal income, and corporate R&D authorisations are not personal spending. Salary commitments do not prove receipt, and time dilation does not create extra payments absent applicable accepted terms. No annualised estimate is posted to a wallet.
 
+## Recorded expenditure (30 Nov)
+
+PAY-004 to PAY-006 (`01_TRANSACTION_LEDGER.md`): equipment 185bn MC (the Raiment); gift and support capital 1bn MC (Edric; private); donation 50bn MC (the Valhal cooperative). No cash was received. Bill's own small purchases, deposits and the 100,000 MC pouch sale are BILL-001 to BILL-004 in the private ledger.
+
 ## Expense categories for future transactions
 
 Living expenses; family and gifts; personal material purchases; personal crafting and research; property and facilities; investments; loan funding; transfers between personal wallets; verified fees/taxes; other actual authorised expenses. These are reporting categories, not commitments or spending limits.
