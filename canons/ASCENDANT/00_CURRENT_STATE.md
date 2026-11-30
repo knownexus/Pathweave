@@ -17,13 +17,13 @@
 
 **Present:** Bill, Ingrid, Erik, Lyrien, Hilda, Phill, Umbra, Gudrun, Valdemar, Villy, Jake and Einar.
 
-**Also nearby (not in Present):** Artemis and Aven are inferred at the tavern (not named this export); Aeon, Caleb, Maja, Adam, Mira, Art, Eve and Novi are not mentioned and are not recorded as leaving; Phill – Halvard is at Halvard's shop; Phill – Gate 1 and 2 are at the Great Gate; Hadrik's party are in Valhal; the two gate guards' whereabouts after their day off are not stated. Saelira is reachable by Vex-chat.
+**Also nearby (not in Present):** Artemis, Aven, Aeon, Caleb, Maja, Adam, Mira, Art, Eve and Novi are out exploring Valhal (owner, 30 Nov); Phill – Halvard is at Halvard's shop; Phill – Gate 1 and 2 are at the Great Gate; Hadrik's party are in Valhal; the two gate guards' whereabouts after their day off are not stated. Saelira is reachable by Vex-chat.
 
 **Body roster** (one Phill; labels and rules `07a` §27; thread cap 491,520, at least 4 per body; 413 bodies):
 
 | Label | Threads | Bodies | Where | Time rate | With | Doing | Mode | Last message |
 |---|---:|---:|---|---|---|---|---|---|
-| Phill – Umbra | 2,048 | 1 | the Valhal tavern | 1:1 | Umbra, Villy, Gudrun, Jake, Artemis, Valdemar, Aven, Bill, Ingrid, Erik, Lyrien, Hilda, Einar | beside Umbra after playing with Anxious Melody | active | `TX-ASC-20261130-051 0015` |
+| Phill – Umbra | 2,048 | 1 | the Valhal tavern | 1:1 | Umbra, Villy, Gudrun, Jake, Valdemar, Bill, Ingrid, Erik, Lyrien, Hilda, Einar | beside Umbra after playing with Anxious Melody | active | `TX-ASC-20261130-051 0015` |
 | Phill – Bill | 2,048 | 1 | the Valhal tavern | 1:1 | Ingrid, Erik, Lyrien, Hilda, Phill, Umbra, Gudrun, Valdemar, Villy, Jake, Einar | Anxious Melody after their debut; Jake learns the bodhrán | focus | `TX-ASC-20261130-051 0034` |
 | Phill – Valhal | 191,804 | 1 | the Academy training grounds | 1:1 | Valdemar, Gudrun, Villy, Jake, Artemis, Minaga | paused | paused | `TX-ASC-20261126-020 0062` |
 | Phill – Halvard | 1,024 | 1 | Halvard's shop | 1:1 | Halvard | the equipment commission discussion in a proper workspace | automated | `TX-ASC-20261130-002 0006` |

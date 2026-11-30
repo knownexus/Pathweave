@@ -420,7 +420,7 @@ Like Section 2, this is **not a question Phill can answer**. It is a documented 
 - Do Hadrik's party know Bill is Phill? (They have met only Phill; Einar has been asked to look for Bill.)
 
 ## Additions — ALT-SYNC-20261130-171
-- Who is the expert Bill was promised at the mana theory department? (Only Iona Stoneleaf appeared.)
+- ~~Who is the expert Bill was promised at the mana theory department?~~ Resolved (owner, 30 Nov): no expert was available; only Iona Stoneleaf attended.
 - Does Lyrien's attraction become mutual, and how will Hilda handle it?
 - What was in the superseded variant of the final exchange (`TX-ASC-20261130-032` 0001–0002, "She's my little tree")? Treat `-051` 0033–0034 as canonical.
-- Which of Artemis, Aven, Aeon and the rest of the family are at the tavern?
+- ~~Which of Artemis, Aven, Aeon and the rest of the family are at the tavern?~~ Resolved (owner, 30 Nov): Artemis, Aven and the rest of the family are out exploring Valhal.

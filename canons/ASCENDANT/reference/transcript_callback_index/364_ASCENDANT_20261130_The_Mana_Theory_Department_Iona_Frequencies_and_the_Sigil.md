@@ -2,7 +2,7 @@
 
 **Source:** `TX-ASC-20261130-036` 0001 – `-039` 0030. `EXP-ASC-0312`, `EXP-ASC-0313`, `EXP-ASC-0314`, `EXP-ASC-0315`, `EXP-ASC-0316`. No fights.
 
-- **`-036` 0001–0014 — to the department.** Bill, Erik and Lyrien shadow-step to the morning classroom for the 16:30 mana-theory appointment; Ingrid joins by Vex-chat. Owner OOC (0013–0014): the morning instructor was **Iona Stoneleaf**; the expert Bill was promised is not identified.
+- **`-036` 0001–0014 — to the department.** Bill, Erik and Lyrien shadow-step to the morning classroom for the 16:30 mana-theory appointment; Ingrid joins by Vex-chat. Owner OOC (0013–0014): the morning instructor was **Iona Stoneleaf**; no expert was available (owner, 30 Nov); only Iona attended.
 - **`-036` 0011–0042 — purification (`EXP-ASC-0312`).** Bill compresses a ball of unattuned mana until its impurities (residual attunement, frequency incoherence and others) become visible, then purifies it by shifting frequency so only the most responsive mana changes first; Iona records it; an uncompressed ball four times the size gives a comparison.
 - **`-037` 0001–0022 (`EXP-ASC-0313`).** Corrected comparison conditions (equal mana, different density); rotating the frequency gives a more consistent but not purer result; very subtle shifts reduce irregularities; the refinement partly persists; each cycle is easier.
 - **`-037` 0023 – `-038` 0018 — Bill's perception (`EXP-ASC-0314`).** He has always seen mana's frequency, shape, movement, colour and resonance (Ingrid: "Do you ever ask people if they can see clouds?"); shadow wisps in complementary and opposed frequencies make harmony or discord; coils of wisps with resonance amplified and quieted.
