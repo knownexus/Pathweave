@@ -242,5 +242,6 @@
 | FIGHT-ASC-0234 | Phill vs. Hadrik's party: round 3 (no bow) | spar | Phill vs. Hadrik, Runa, Sigrid, Torven and Einar | TX-ASC-20261130-016 #0003 |
 | FIGHT-ASC-0235 | Bill vs. Erik: chair against quarterstaff | spar | Bill vs. Erik | TX-ASC-20261130-021 #0035 |
 | FIGHT-ASC-0236 | Bill vs. Lyrien: the war fan | spar | Bill vs. Lyrien | TX-ASC-20261130-022 #0017 |
+| FIGHT-ASC-0237 | Phill vs. Valdemar: the death match | duel | Phill vs. Valdemar | TX-ASC-20261201-014 #0003 |
 
-236 fights.
+237 fights.

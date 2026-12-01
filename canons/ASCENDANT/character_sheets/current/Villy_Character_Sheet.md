@@ -175,3 +175,6 @@ Phill discarded the first generated Villy arrival; the corrected replay controls
 
 ## 29 November — ALT-SYNC-20261129-169
 - Present at Valhal (not omitted); Jake's patron, not Phill's. Gave in to Aven's slippers, ordered Mythical pyjamas (dark green, snakes in top hats) for himself, Aven and Saelira, and bought Aven a miniature loom at ten percent off. "It's an Order" (Chapter 995). Callbacks 343–348.
+
+## 1 December — ALT-SYNC-20261201-172
+- Examined Phill's Eidolon allowance, ran the elixir session, blessed an inducted liquorice snake; "Mix Mix"; rules a micronation of snakes. Callbacks 372–379.

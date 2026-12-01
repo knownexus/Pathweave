@@ -1305,3 +1305,9 @@ Dina has not yet appeared on page; this section records canon relationships and 
 - **Hilda ↔ Lyrien:** Hilda is getting to know her and wants the conversation before anything develops; **Hilda ↔ Bill:** dating, unchanged (Hilda knows Bill is Phill).
 - **Team Anxiety ↔ Gudrun, Valdemar, Jake, Villy, Umbra and Phill:** Anxious Melody are known to the Valhal founders and the Malefic Viper; Jake wants to meet them and to introduce Bill to Dina.
 - **Bill ↔ Iona Stoneleaf and Ingrid:** Iona wants to study his frequency perception; Ingrid wants an Artifice Studio session with him.
+
+## Currentization — ALT-SYNC-20261201-172 (sources `TX-ASC-20261201-001`–`-020`, callbacks 371–379)
+- **Phill ↔ Valdemar:** friendly rivals after a death match Phill won; Valdemar wants more full-strength fights; both wear badges.
+- **Phill ↔ Villy and Jake:** Villy mentors the alchemy and watches his "Make Make"; Jake is the future god Phill is urging on; the "brothers" persona and the missed wedding gag.
+- **Phill ↔ Umbra:** playful; they will present as a married couple at the Order.
+- **Phill ↔ Reginald & Associates:** minority shareholder (20% ownership, 30% dividends); **Phill ↔ the liquorice snake nation (Sssamuel):** trade partner and underwriter; the snakes snub Jake by contract.

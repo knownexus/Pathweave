@@ -1,0 +1,7 @@
+# Callback 375 — The shadowbound domain and the death trials
+
+**Source:** `TX-ASC-20261201-008` 0003 – `-009` 0044. `EXP-ASC-0328`. No fights (the fight is callback 377).
+
+- **`-008` 0003–0008 — leaving.** Phill tells the girlfriend-alliance chat (Mira, Art, Artemis, Eve) he is ready; Umbra wants everyone to understand what happens if either dies, especially Mira.
+- **`-008` 0009–0036 — the domain (`EXP-ASC-0328`).** Phill builds a **Temporary Shadowbound Domain** on [Architecture of the Shadowbound World] with an observation balcony and [That Which Was Shall Be Again] incorporated: genuine death permitted, restoration of original identity, restoration after annihilation, no temporal reversal. Trial 01: a single-threaded Phill manifestation dies and is restored with no conscious intervention. Trial 02: Valdemar dies and is automatically restored (no manual intervention, no Records expenditure). Phill finds dying and remembering it unsettling ("now I know how Minaga feels"); concentration, not ability, was the limit when he "clicked Valdemar into oblivion". Phill's whole existence could not die: it would take over 400 of him dying; Mira is reassured.
+- **`-009` 0001–0044 — sweets for the family.** Phill tops up Jake's bag and gives Mira raspberry foxes, Art blueberry owls (whose animation Phill controls: scared, resigned, suspicious), Eve books that hold stories of his memories with her, Valdemar fights for the owls. Mira and Art are present; Artemis too.

@@ -477,7 +477,7 @@ Evolved 21 Nov from Relentless Hunter of the Living Principle. The table holds t
 | [Avatars of the Unbroken Self] | DIVINE | **Level 410 selection, 21 Nov.** One additional physical avatar sharing one continuing self; independent cognition, memory reintegration, compatible skills. First used with 512 threads. |  
 | [The Arsenal That Has Not Chosen] | SACRED | **Level 470 selection, 21 Nov.** Several viable offensive continuations behind one action, persisting across exchanges and combining into a final attack. |  
 | [The End That Consumes Its Roads] | DIVINE | **A-grade Class skill (21 Nov).** Sacrifice several authentic, independently prepared attack avenues into one execution event; all contributions are spent. |  
-| [Desolate Arcana] | LEGENDARY | Advanced manipulation/shaping of Desolation; powerful and flexible, still short of complete mastery of the concept. |  
+| [Sovereign Arcana of Desolation] | DIVINE | **Evolved 1 Dec** from [Desolate Arcana] (Legendary; the old name is historical only). Desolation as a conceptual principle: Phill freely shapes, structures, sustains and transforms manifestations of Desolation by his conceptual understanding, beyond conventional magical forms. |  
 | [Arrows of the Unmaking Horizon] | SACRED | A projectile can establish a path of sustained Desolation through real flight, impact and legitimately reachable relationships. The destructive working may continue along proven connections through successive barriers or supports even if the carrier is broken or deflected; compatible relational archery can affect timing or terminal contact. One shot's finite energy is distributed, never duplicated; superior Records, severed routes and defended connections can end the effect. Evolved from [Arrow of Desolation] during the Wyrmgod spar. |
 | [Fangs of the Ruined Foundation] | SACRED | Successful contact can carry Desolation beyond a surface wound into genuine understood supporting relationships: armour reinforcement, regenerative loops, mana flows, spiritual bindings or applied Records-backed defences. The same wound may progress inward through its reachable foundation even when surface tissue is healed. Depth requires a real breach, understanding and finite committed Desolation; superior Authority and defences can resist. Evolved from [Fangs of Desolation] during the Wyrmgod spar. |
 | [Mark of the Relentless Hunter] | LEGENDARY | Tracks designated prey's individual existence beyond ordinary mana-signature tracking. |  
@@ -931,6 +931,16 @@ The four upgrades above are current canon, sourced to on-page resolution and own
 - **Frequency work:** purification by compression and frequency shift; sigil enchanting; passing through and collapsing a barrier by frequency (`EXP-ASC-0312`..`0316`; `07b`).
 - **Shadow instruments:** a violin and a flute made of shadow; a second temporary body at the tavern; Phill gave Lyrien a flute (`EXP-ASC-0318`, `-0320`).
 - No change to levels, skills or attributes.
+
+### 1.27 1 December additions (sources `TX-ASC-20261201-001`–`-020`, callbacks 371–379)
+- **Skill evolution:** [Desolate Arcana] (Legendary) → **[Sovereign Arcana of Desolation]** (Divine), by Phill's Authority (`EXP-ASC-0329`; §1.4).
+- **Stat elixirs (unused until now):** Phill had never used stat elixirs. Villy found his allowance is **Record-based, about twice the conventional**: **75,714** base points before multipliers (F 144, E 750, D 3,000, C 13,500, B 40,500, A 17,820), 0% consumed, an estimated 260,000–270,000 effective gain; bodies do not multiply it; it grows with level (`EXP-ASC-0321`). Phill made **[Make Make's Assorted Fox Gummies]** for the whole remaining 75,713 base points (Strength +15,499, Agility +15,103, Endurance +11,187, Vitality +14,775, Toughness +11,470, Wisdom +2,585, Intelligence +5,094) and has **eaten several** (potencies unspecified), plus two earlier +1 gummies (Toughness, Perception). **§1.2 is unchanged and unreconciled**: the owner must say how many were eaten (`EXP-ASC-0322`, `-0323`; `09`).
+- **Temporary Shadowbound Domain:** genuine death with automatic restoration (Phill and Valdemar tested; `EXP-ASC-0328`). Phill's whole existence could not die: it would take over 400 of him.
+- **Fight:** Phill killed Valdemar (restored) in an unprepared, full-strength duel (`FIGHT-ASC-0237`); his own causal save state restored him twice.
+- **System induction:** a liquorice construct was inducted by Authority and blessed by Villy (`EXP-ASC-0327`).
+- **Elixir sweets:** animated sweets; the Confectionery Credit economy; Phill holds 20% and 30% dividends of Reginald & Associates (`EXP-ASC-0324`..`0326`).
+- **Hardest fights (his ranking):** Villy's C-grade manifestation fistfight, the serious spar with Jake, then Valdemar.
+- No change to levels or attributes in §1.2 (see above).
 
 ## SECTION 2 — History
 

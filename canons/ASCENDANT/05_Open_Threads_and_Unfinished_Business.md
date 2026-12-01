@@ -1289,3 +1289,11 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 - **Happy Hops:** one experimental batch, modest budget (Lyrien hops, Bill recipes, Ingrid equipment); ask Valdemar about brewing; the instructor's cultivation research with Bill and Lyrien (two taps before harvesting).
 - **Anxious Melody:** learning more songs, touring taverns, Gudrun's travelling ensemble idea, Hilda's harp, Einar's workshop duets, Jake and Dina (Jake will ask her to meet Bill), a possible song commission from Villy; the rentals end in three days and Einar's instruments are due.
 - **Phill and Bill at the same table:** neither Erik, Ingrid nor Lyrien know they are the same person.
+
+## Additions — ALT-SYNC-20261201-172
+- **Order of the Malefic Viper in disguise:** the party (Mix Mix, Pew Pew, Make Make, Stab Stab, Bonk Bonk, Plan Plan), the passing-grade challenge, the relational conditions on Jake and Villy, the anniversary celebration, Phill's instructor body with the party's memory removed, and the agreement on how the experiment ends.
+- **Gummies:** how many attribute gummies Phill has eaten (see `02` §1.27); the unspent remainder; distributing sweets to Mira, Art, Artemis and Eve.
+- **Confectionery economy:** Reginald & Associates (20%, 30% dividends), the liquorice snake nation and its trade clause, a possible blessing and E-grade evolution of the inducted snake.
+- **Fights:** Phill wants Villy, Umbra, Aeon and Eversmile; a rematch with Valdemar; the temporal-magic idea.
+- **Academy:** the guest lecture offer; the martial class's students; Jake's katar lesson with Bill.
+- **Oras:** meeting the Void being and selling information about himself.

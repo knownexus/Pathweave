@@ -9,15 +9,16 @@
 ## Ledger Metadata
 - Branch ID: `ASCENDANT` (legacy ID: `ALT`)
 - Parent fork: ROOT (legacy `MAIN`) at `CP-20261002-004 / SYNC-20261002-003`
-- Last checkpoint ID: `ALT-CP-20261130-080`
+- Last checkpoint ID: `ALT-CP-20261201-081`
 - Last successful **complete** safe-canon sync ID: `ALT-SYNC-20261022-033`
-- Latest sync attempt: `ALT-SYNC-20261130-171` (`PARTIAL — TX-ASC-20261130-032..051 promoted; older provenance remains unresolved`)
-- Next checkpoint sequence: `081`
-- Pending/PARTIAL ASCENDANT checkpoints: `0` story deltas still awaiting promotion; earlier partial provenance remains open. **Only resume point: `ALT-CP-20261130-080` in `00_CURRENT_STATE.md`.** The sandbox gap `GAP-NONCANON-20261115-001` is partly resolved by `TX-ASC-20261116-001`–`-002`; 23 replies remain missing (`GAP-ASC-20261116-001`).
+- Latest sync attempt: `ALT-SYNC-20261201-172` (`PARTIAL — TX-ASC-20261201-001..020 promoted; older provenance remains unresolved`)
+- Next checkpoint sequence: `082`
+- Pending/PARTIAL ASCENDANT checkpoints: `0` story deltas still awaiting promotion; earlier partial provenance remains open. **Only resume point: `ALT-CP-20261201-081` in `00_CURRENT_STATE.md`.** The sandbox gap `GAP-NONCANON-20261115-001` is partly resolved by `TX-ASC-20261116-001`–`-002`; 23 replies remain missing (`GAP-ASC-20261116-001`).
 - Pending named coverage-repair items tracked here: `10`
 - Pending named coverage repairs: `ALT-COVERAGE-REPAIR-20261007-001`, `ALT-COVERAGE-REPAIR-20261007-002`, `ALT-COVERAGE-REPAIR-20261011-005`, `ALT-COVERAGE-REPAIR-20261018-010`, `ALT-COVERAGE-REPAIR-20261018-011`, `ALT-COVERAGE-REPAIR-20261018-012`, `ALT-COVERAGE-REPAIR-20261019-013`, `ALT-COVERAGE-REPAIR-20261019-014`, `ALT-COVERAGE-REPAIR-20261021-015`, `ALT-COVERAGE-REPAIR-20261022-016`.
 
 ## Durable prior boundary
+- **Verbatim ledger through ALT-SYNC-20261130-171:** `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261130-171.md` (Git blob `918649eeec465037a2e24e369e2f8c44b9470023`).
 - **Verbatim ledger through ALT-SYNC-20261130-170:** `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261130-170.md` (Git blob `4859abb51b2e4936eeaa6f6a8e92ada956619543`).
 - **Verbatim ledger through ALT-SYNC-20261129-169:** `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261129-169.md` (Git blob `06a859656dfa1744585ed36f9b944202df618d94`).
 - **Verbatim ledger through ALT-SYNC-20261128-168:** `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261128-168.md` (Git blob `1c7ffe040764f09032cf60b53ca4e74a885a78a5`).
@@ -143,21 +144,24 @@ Preserved verbatim in `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20
 ## Rotated MERGED records (`ALT-INDEX-20261130-047` through `ALT-SYNC-20261130-170`)
 Preserved verbatim in `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261130-170.md` (Git blob `4859abb51b2e4936eeaa6f6a8e92ada956619543`). Covers the first 30 Nov export (the Raiment, Valhal's workshops, the Continuity Reagent, the gate spars and Bill's day), with checkpoint `ALT-CP-20261130-079` (historical, not a resume point).
 
-## ALT-INDEX-20261130-048 — Brewing, the mana theory department, Anxious Melody's debut and Hilda
-**Status:** MERGED by `ALT-SYNC-20261130-171`.
-**Source:** `TX-ASC-20261130-032`..`-051` (915 msgs; the live capture `TX-ASC-20261130-031` overlaps its start; part 20 is the owner's corrected replacement; callbacks 362–370). `EXP-ASC-0309`..`0320`; no fights.
-- [Bill] Brewing and Fermentation (alchemy): Bill speaks with the classroom herbs and later a picnic tree through his Bloodline; Happy Hops (a team brewing idea); mana theory department with Iona Stoneleaf: frequency purification, resonance, the mana sigil and force shield, a barrier passed and collapsed by frequency; team cake budget 10,001; Anxious Melody practise, play for Gudrun and Valdemar, write "Till Death Do Us Part" and The Ballad of the Silly Hunter, and debut at the Valhal tavern.
-- [Phill] Phill – Umbra at the tavern receives the ballad by Vex-chat, splits a second body to play it with shadow instruments, then plays violin and flute duets with Bill (Navarra), Lyrien (Telemann) and Einar (Sibelius); gives Lyrien a shadow flute. Erik, Ingrid and Lyrien do not know Bill is Phill.
-- [relationships] Lyrien tells Hilda she finds Bill attractive but values the friendship; Hilda thanks her for telling her; Hilda knows Bill is Phill, Lyrien does not.
-- [corrections] Owner OOC: Vex-chat icons are individual; Bill's Bloodline lets him talk with plants (check before assuming); Valdemar is the founder of Valhal; no hearts in spoken dialogue; keep Erik and Ingrid in conversations; Jake travelled with Dina for 50 years; the multiverse is trillions of years old; the rentals are the rented instruments; Lyrien's attraction does not establish reciprocity; no expert was available at the mana theory department; Artemis, Aven and the rest of the family are out exploring Valhal.
+## Rotated MERGED records (`ALT-INDEX-20261130-048` through `ALT-SYNC-20261130-171`)
+Preserved verbatim in `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20261130-171.md` (Git blob `918649eeec465037a2e24e369e2f8c44b9470023`). Covers the 30 Nov evening export (brewing, the mana theory department, Anxious Melody's debut, Hilda and Lyrien), with checkpoint `ALT-CP-20261130-080` (historical, not a resume point).
 
-## ALT-CP-20261130-080 — The Valhal tavern; Anxious Melody's debut
-**Status:** MERGED by `ALT-SYNC-20261130-171`. Endpoint: `TX-ASC-20261130-051` msg 0034 (Bill's turn). **The only resume point.** `ALT-CP-20261130-079` is historical.
-**Bodies at this checkpoint (focus first):** Phill – Bill `TX-ASC-20261130-051` 0034 (focus); Phill – Umbra `TX-ASC-20261130-051` 0015; Phill – gate guards `TX-ASC-20261130-018` 0003; Phill – Halvard `TX-ASC-20261130-002` 0006; Phill – Valhal `TX-ASC-20261126-020` 0062; Phill – Duskleaf `TX-ASC-20261126-017` 0012; Phill – temporal alchemy `TX-ASC-20261126-017` 0032; Phill – Minaga `TX-ASC-20261126-013` 0020; Phill – Caleb `TX-ASC-20261126-012` 0038; Phill – Mira and Art `TX-ASC-20261125-038` 0004; Phill – Eve `TX-ASC-20261125-039` 0004; Phill – Library `TX-ASC-20261126-016` 0022; Phill – Tonken and Wardens `TX-ASC-20261125-037` 0002.
-**Merges and losses:** the temporary second Phill body at the tavern merged back (`TX-ASC-20261130-046` 0001). 413 bodies, 491,520 threads.
+## ALT-INDEX-20261201-049 — The death match, the elixir gummies and the Order plan
+**Status:** MERGED by `ALT-SYNC-20261201-172`.
+**Source:** `TX-ASC-20261201-001`..`-020` (768 msgs; callbacks 371–379). `EXP-ASC-0321`..`0332`; `FIGHT-ASC-0237`.
+- [progression] [Desolate Arcana] → [Sovereign Arcana of Desolation] (Divine, by Authority); Phill's unused stat-elixir allowance (75,714 base points, Record-based, twice conventional); fox gummies for the full 75,713 remaining points, several eaten, **§1.2 unreconciled**.
+- [world] Temporary Shadowbound Domain with automatic restoration (validated on Phill and Valdemar); Phill killed Valdemar in a full-strength duel (restored); a liquorice snake inducted into the System by Authority and blessed by Villy; the Confectionery Credit economy; Reginald & Associates (Phill 20%, 30% dividends); the Order of the Malefic Viper persona plan (Mix Mix, Pew Pew, Make Make, Stab Stab, Bonk Bonk, Plan Plan; Mab Mab).
+- [bodies] Phill – Umbra is now the focus (the restaurant); Bill's team were left at the tavern (they asked to watch the fight; the export does not show them going).
+- [corrections] Owner OOC: the fight narration omitted declared skills and was rewound and redone; Phill's elixir allowance must be calculated from lore, not an illustrative figure.
 
-## ALT-SYNC-20261130-171 — Export "Pathweave Connection Status" (30 Nov, evening)
-**Status:** PARTIAL. Next sequence `081`. Promoted into `00`, `01`, `02` (§1.26), `03`, `04`, `05`, `07b`, `09`, `10`, `finances/` (journal), the Phill, Bill, Lyrien, Hilda, Erik, Ingrid and Einar sheets, and the registry.
+## ALT-CP-20261201-081 — A Valhal restaurant; the family lunch
+**Status:** MERGED by `ALT-SYNC-20261201-172`. Endpoint: `TX-ASC-20261201-020` msg 0044 (Phill – Umbra's turn). **The only resume point.** `ALT-CP-20261130-080` is historical.
+**Bodies at this checkpoint (focus first):** Phill – Umbra `TX-ASC-20261201-020` 0044 (focus); Phill – Bill `TX-ASC-20261130-051` 0034; Phill – gate guards `TX-ASC-20261130-018` 0003; Phill – Halvard `TX-ASC-20261130-002` 0006; Phill – Valhal `TX-ASC-20261126-020` 0062; Phill – Duskleaf `TX-ASC-20261126-017` 0012; Phill – temporal alchemy `TX-ASC-20261126-017` 0032; Phill – Minaga `TX-ASC-20261126-013` 0020; Phill – Caleb `TX-ASC-20261126-012` 0038; Phill – Mira and Art `TX-ASC-20261125-038` 0004; Phill – Eve `TX-ASC-20261125-039` 0004; Phill – Library `TX-ASC-20261126-016` 0022; Phill – Tonken and Wardens `TX-ASC-20261125-037` 0002.
+**Merges and losses:** the single-threaded domain trial manifestation and the duel avatar were temporary and merged back. 413 bodies, 491,520 threads.
+
+## ALT-SYNC-20261201-172 — Export "Test connection" (1 Dec)
+**Status:** PARTIAL. Next sequence `082`. Promoted into `00`, `01`, `02` (§1.4, §1.27), `03`, `04`, `05`, `07b`, `09`, `10`, the Phill, Umbra, Jake, Villy, Valdemar and Gudrun sheets, the skill sheets and the registry.
 **Still PARTIAL:** older transcript provenance gaps only.
-**Present:** Bill, Ingrid, Erik, Lyrien, Hilda, Phill, Umbra, Gudrun, Valdemar, Villy, Jake and Einar.
-**Resume:** the Valhal tavern; see `00_CURRENT_STATE.md` for the roster (491,520 threads, 413 bodies) and the exact endpoint.
+**Present:** Phill, Umbra, Jake, Villy, Valdemar and Gudrun.
+**Resume:** a Valhal restaurant; see `00_CURRENT_STATE.md` for the roster (491,520 threads, 413 bodies) and the exact endpoint.

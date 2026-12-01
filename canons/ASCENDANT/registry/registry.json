@@ -2,24 +2,18 @@
   "schema": "pathweave-scene-registry/v1",
   "canon": "ASCENDANT",
   "scene": {
-    "checkpoint": "ALT-CP-20261130-080",
-    "location_id": "LOC-valhal-tavern",
-    "focus_body": "BODY-bill",
+    "checkpoint": "ALT-CP-20261201-081",
+    "location_id": "LOC-valhal-restaurant",
+    "focus_body": "BODY-umbra",
     "present": [
-      "CHR-bill",
-      "CHR-ingrid",
-      "CHR-erik",
-      "CHR-lyrien",
-      "CHR-hilda",
       "CHR-phill",
       "CHR-umbra",
-      "CHR-gudrun",
-      "CHR-valdemar",
-      "CHR-villy",
       "CHR-jake",
-      "CHR-einar"
+      "CHR-villy",
+      "CHR-valdemar",
+      "CHR-gudrun"
     ],
-    "endpoint": "TX-ASC-20261130-051#0034"
+    "endpoint": "TX-ASC-20261201-020#0044"
   },
   "locations": [
     {
@@ -758,6 +752,32 @@
       "path": "Valhal > the music shop"
     },
     {
+      "id": "LOC-valhal-restaurant",
+      "name": "the Valhal restaurant",
+      "aliases": [
+        "a Valhal restaurant",
+        "Gudrun's restaurant"
+      ],
+      "parent": "LOC-valhal",
+      "kind": "venue",
+      "status": "inferred",
+      "source": "TX-ASC-20261201-019..020",
+      "note": "Where the family had lunch after the Academy martial grounds; name not stated.",
+      "path": "Valhal > the Valhal restaurant"
+    },
+    {
+      "id": "LOC-academy-martial-grounds",
+      "name": "the Academy martial training grounds",
+      "aliases": [
+        "the martial training grounds"
+      ],
+      "parent": "LOC-valhal-academy",
+      "kind": "area",
+      "status": "established",
+      "source": "TX-ASC-20261201-016..018",
+      "path": "Valhal > the Valhal Academy > the Academy martial training grounds"
+    },
+    {
       "id": "LOC-copper-ladle",
       "name": "The Copper Ladle",
       "parent": "LOC-hearth-quarter",
@@ -1389,19 +1409,13 @@
       "count": 1,
       "time_rate": "1:1",
       "location": "LOC-valhal-tavern",
-      "mode": "focus",
+      "mode": "independent",
       "last_message": "TX-ASC-20261130-051 0034",
       "with": [
         "CHR-ingrid",
         "CHR-erik",
         "CHR-lyrien",
         "CHR-hilda",
-        "CHR-phill",
-        "CHR-umbra",
-        "CHR-gudrun",
-        "CHR-valdemar",
-        "CHR-villy",
-        "CHR-jake",
         "CHR-einar"
       ]
     },
@@ -1508,21 +1522,15 @@
       "threads": 2048,
       "count": 1,
       "time_rate": "1:1",
-      "location": "LOC-valhal-tavern",
-      "mode": "active",
-      "last_message": "TX-ASC-20261130-051 0015",
+      "location": "LOC-valhal-restaurant",
+      "mode": "focus",
+      "last_message": "TX-ASC-20261201-020 0044",
       "with": [
         "CHR-umbra",
-        "CHR-villy",
-        "CHR-gudrun",
         "CHR-jake",
+        "CHR-villy",
         "CHR-valdemar",
-        "CHR-bill",
-        "CHR-ingrid",
-        "CHR-erik",
-        "CHR-lyrien",
-        "CHR-hilda",
-        "CHR-einar"
+        "CHR-gudrun"
       ]
     },
     {

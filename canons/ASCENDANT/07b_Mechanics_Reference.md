@@ -1247,3 +1247,11 @@ The evolution makes shadow a medium for constructing **the actual local framewor
 - **Barrier interaction:** matching a barrier's frequency lets a hand pass through; a polarising frequency forces the barrier to reconcile incompatible conditions and fail. Bill reports he has never met a mana structure whose frequency he could not read.
 - **Plant communication (Bloodline):** Bill can understand plants and trees and relay their preferences; others cannot; plants answer only him.
 - **Shadow instruments:** a violin or flute made of shadow that, once given away, keeps its form without the maker's help.
+
+## Update — 1 December 2026 (`TX-ASC-20261201`)
+- **Stat elixirs:** an elixir can take any form if its function is encoded (fox gummies); allowance is per grade and Record-based; for Eidolon it is twice the conventional (F 144, E 750, D 3,000, C 13,500, B 40,500, A 17,820 base points; 75,714 total at A-grade level 521); bodies do not multiply it; the existing attribute multipliers amplify the gain.
+- **Temporary Shadowbound Domain:** a bounded shadow realm that can incorporate [That Which Was Shall Be Again] so the dead are restored automatically; the creator need not intervene; no temporal reversal.
+- **System induction by Authority:** a crafted construct can be given an independent System identity and personal Records without life or consciousness; a divine Lesser Blessing can then anchor.
+- **Relational conditions:** a consenting target can accept a condition on its own work (for example random restoratives); consent can be withdrawn.
+- **[Mark of the Relentless Hunter]:** marks an individual, not an avatar; with his relationship skills Phill can pull a marked, teleported person back.
+- **Temporal magic:** can slow an object (a fork to 10%) or muscles (eyelids to a third) briefly; released, the target is disoriented.

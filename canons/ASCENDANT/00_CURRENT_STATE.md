@@ -3,28 +3,28 @@
 **BRANCH GUARD:** ASCENDANT persistent canon only. Never use this state to update ROOT.
 
 
-**Current checkpoint:** `ALT-CP-20261130-080` — the Valhal tavern (the active scene); Phill's other bodies are elsewhere
-**Latest sync attempt:** `ALT-SYNC-20261130-171` — PARTIAL (owner export `TX-ASC-20261130-032`..`-051` promoted; older provenance remains unresolved).
+**Current checkpoint:** `ALT-CP-20261201-081` — a Valhal restaurant (the active scene); Phill's other bodies are elsewhere
+**Latest sync attempt:** `ALT-SYNC-20261201-172` — PARTIAL (owner export `TX-ASC-20261201-001`..`-020` promoted; older provenance remains unresolved).
 **Last complete safe-canon sync:** `ALT-SYNC-20261022-033`.
-**Saved endpoint:** `TX-ASC-20261130-051` msg 0034, **the Valhal tavern**. Anxious Melody are at the tavern after their debut; Jake is trying Bill's bodhrán while Erik plays the lute; Hilda has taken Lyrien to the bar and has just asked about her covenant; Phill is beside Umbra. The last line is Jake: "Show me one of those variations you were doing earlier?"
-**Provenance:** exact indexed transcripts through `TX-ASC-20261130-030` (callbacks 349–361) and `TX-ASC-20261130-031`..`-051` (callbacks 362–370; part 20 is the owner's corrected replacement), continuing `ALT-CP-20261130-079`.
+**Saved endpoint:** `TX-ASC-20261201-020` msg 0044, **a Valhal restaurant**. Over lunch Phill and Umbra (in their Order personas, married rather than engaged) are teasing Jake ("Pew Pew") about the wedding he missed; Jake has just said Pew Pew will organise an anniversary celebration; Umbra: "That's why we're married, Pew Pew." Bill and Anxious Melody are still at the tavern.
+**Provenance:** exact indexed transcripts through `TX-ASC-20261130-051` (callbacks 362–370) and `TX-ASC-20261201-001`..`-020` (callbacks 371–379), continuing `ALT-CP-20261130-080`.
 
-## Resume instruction — ALT-SYNC-20261130-171
+## Resume instruction — ALT-SYNC-20261201-172
 
-**Location:** the Valhal tavern
+**Location:** the Valhal restaurant
 
-**Privacy:** Bill's cover name: Erik, Ingrid and Lyrien do not know Bill is Phill; Phill is present as a separate craftsman; Hilda, Umbra, Gudrun, Valdemar and Villy know.
+**Privacy:** Private: real names (the Order personas are a plan, not yet in use).
 
-**Present:** Bill, Ingrid, Erik, Lyrien, Hilda, Phill, Umbra, Gudrun, Valdemar, Villy, Jake and Einar.
+**Present:** Phill, Umbra, Jake, Villy, Valdemar and Gudrun.
 
-**Also nearby (not in Present):** Artemis, Aven, Aeon, Caleb, Maja, Adam, Mira, Art, Eve and Novi are out exploring Valhal (owner, 30 Nov); Phill – Halvard is at Halvard's shop; Phill – Gate 1 and 2 are at the Great Gate; Hadrik's party are in Valhal; the two gate guards' whereabouts after their day off are not stated. Saelira is reachable by Vex-chat.
+**Also nearby (not in Present):** Bill and Anxious Melody (Ingrid, Erik, Lyrien), Hilda and Einar are at the Valhal tavern (they asked to watch the fight; the export does not show them going); Mira, Art, Artemis and Eve were at the domain and are not mentioned after it; Aeon, Caleb, Maja, Adam, Aven and Novi are not mentioned; Phill – Halvard is at Halvard's shop; Phill – Gate 1 and 2 are at the Great Gate. Saelira is reachable by Vex-chat.
 
 **Body roster** (one Phill; labels and rules `07a` §27; thread cap 491,520, at least 4 per body; 413 bodies):
 
 | Label | Threads | Bodies | Where | Time rate | With | Doing | Mode | Last message |
 |---|---:|---:|---|---|---|---|---|---|
-| Phill – Umbra | 2,048 | 1 | the Valhal tavern | 1:1 | Umbra, Villy, Gudrun, Jake, Valdemar, Bill, Ingrid, Erik, Lyrien, Hilda, Einar | beside Umbra after playing with Anxious Melody | active | `TX-ASC-20261130-051 0015` |
-| Phill – Bill | 2,048 | 1 | the Valhal tavern | 1:1 | Ingrid, Erik, Lyrien, Hilda, Phill, Umbra, Gudrun, Valdemar, Villy, Jake, Einar | Anxious Melody after their debut; Jake learns the bodhrán | focus | `TX-ASC-20261130-051 0034` |
+| Phill – Umbra | 2,048 | 1 | the Valhal restaurant | 1:1 | Umbra, Jake, Villy, Valdemar, Gudrun | lunch after the duel and the Academy martial grounds | focus | `TX-ASC-20261201-020 0044` |
+| Phill – Bill | 2,048 | 1 | the Valhal tavern | 1:1 | Ingrid, Erik, Lyrien, Hilda, Einar | Anxious Melody at the tavern | independent | `TX-ASC-20261130-051 0034` |
 | Phill – Valhal | 191,804 | 1 | the Academy training grounds | 1:1 | Valdemar, Gudrun, Villy, Jake, Artemis, Minaga | paused | paused | `TX-ASC-20261126-020 0062` |
 | Phill – Halvard | 1,024 | 1 | Halvard's shop | 1:1 | Halvard | the equipment commission discussion in a proper workspace | automated | `TX-ASC-20261130-002 0006` |
 | Phill – gate guards | 4,096 | 2 | the Great Gate | 1:1 | — | on duty at Valhal's gate for the day (glaives) | automated | `TX-ASC-20261130-018` 0003 |
@@ -39,12 +39,11 @@
 
 **Thread total:** 491,520, all accounted for. The two gate bodies' 4,096 threads and the 1,024-thread Phill – Halvard body are taken from Phill – Valhal (inferred; the export gives no source). The export mentions short-lived bodies (hot chocolate) that merged back. **Phill – Bill is a deliberately separate life**; he and Hilda are now open to Team Anxiety.
 
-**Just happened (callbacks 362–370):**
-- **Phill – Bill:** a walk through the Teaching Garden (the fork-for-biscuits chat; elf-ear sensitivity with Lyrien's consent; Lyrien's feelings possibly a small developing crush), the Brewing and Fermentation class (alchemy; Bill's Bloodline lets him talk with plants, so the classroom herbs, and later a picnic tree, give their preferences; the team's restorative infusions; Happy Hops), the 16:30 mana theory department with **Iona Stoneleaf** (purifying unattuned mana by compression and frequency shift; resonance with shadow wisps; Bill's mana sigil and force shield; passing through and collapsing a barrier by frequency; Iona's conclusion that this is a different approach to enchanting; extra credit), a cake under the picnic tree (team cake budget 10,001), practice for Gudrun and Valdemar, Hearth Hall dinner (broth and bread, a nap on the sofa bed with Lyrien, Fuck, Marry, Kill), the songs "Till Death Do Us Part" and The Ballad of the Silly Hunter, and the debut at the Valhal tavern.
-- **Phill – Umbra:** at the tavern Phill received the ballad by Vex-chat, split a second body to play it with shadow instruments (merged back), then played violin and flute duets with Bill (Navarra), Lyrien (Telemann) and Einar (Sibelius), and gave Lyrien a shadow flute that holds its form without help.
-- **Hilda and Lyrien:** Lyrien told Hilda she finds Bill attractive but values the friendship and would not interfere with his relationship; Hilda thanked her for telling her and is getting to know her.
-- **Money:** unchanged from 30 Nov (PT-MC 514bn MC; UC93 69,675,100,000; materials 277,908,655,000,000 MC); Bill's cake budget is agreed at 10,001 (no payment shown).
-**Earlier (callbacks 329–361):** the Raiment (185bn MC) and Valhal's workshops, the cooperative (50bn MC), the [Continuity Reagent], the gate spars, Bill's instruments and Maera's class;  Umbra's True Blessing and [Chosen Beyond Singularity]; Freya and Hakon's shop and the Dreamwalker Fleece; Halvard's four S-grade lots and the Unexpressed hide trade; Bill and Hilda are open to Team Anxiety (Hilda saw the Matron recording and Phill's strength); the System accepted "The Multiversal Games" (not yet announced); [A Feast Beyond One's Grade]; Phill took the gate guards' shift with two bodies; the engagement was announced across the multiverse; the indescribable pebble; Phill applied to the Court Academy (anonymised); three violet-marked entities tried to unmake Phill (Othar destroyed then restored; Eryth and Vaelith met; Serath is the fourth party); Bill's lessons, date and the Elowen covenant.
+**Just happened (callbacks 371–379):**
+- **Phill – Umbra:** at the tavern Phill told Valdemar he was bored of winning; they agreed a death match with Phill restoring the dead and badges for the loser. Phill revealed he had **never used stat elixirs**: Villy found his allowance Record-based, about twice the conventional (**75,714** base points, almost all unused); Phill made **fox gummies** covering the whole remaining 75,713 and **has eaten several** (**§1.2 not yet reconciled**); he also made Jake's last 599 Perception points. The group plans to enrol in disguise at Villy's Order of the Malefic Viper (Mix Mix, Pew Pew, Make Make, Stab Stab, Bonk Bonk, Plan Plan).
+- **The domain and the duel:** Phill built a Temporary Shadowbound Domain with automatic restoration (tested on a Phill manifestation and on Valdemar), animated the sweets (the liquorice snake nation, the owls, Reginald & Associates; Phill holds 20% and 30% dividends; a snake was inducted into the System and blessed by Villy), then killed Valdemar in an unprepared full-strength duel (restored; badges) and taught the Academy's martial students; [Desolate Arcana] became **[Sovereign Arcana of Desolation]** (Divine). Lunch followed.
+- **Money:** unchanged (PT-MC 514bn MC); the gummies are not valued here.
+**Earlier (callbacks 329–370):** Anxious Melody's debut at the Valhal tavern and Hilda with Lyrien;  the Raiment (185bn MC) and Valhal's workshops, the cooperative (50bn MC), the [Continuity Reagent], the gate spars, Bill's instruments and Maera's class;  Umbra's True Blessing and [Chosen Beyond Singularity]; Freya and Hakon's shop and the Dreamwalker Fleece; Halvard's four S-grade lots and the Unexpressed hide trade; Bill and Hilda are open to Team Anxiety (Hilda saw the Matron recording and Phill's strength); the System accepted "The Multiversal Games" (not yet announced); [A Feast Beyond One's Grade]; Phill took the gate guards' shift with two bodies; the engagement was announced across the multiverse; the indescribable pebble; Phill applied to the Court Academy (anonymised); three violet-marked entities tried to unmake Phill (Othar destroyed then restored; Eryth and Vaelith met; Serath is the fourth party); Bill's lessons, date and the Elowen covenant.
 
 **Knowledge:** the engagement is public across the multiverse. The second Blessing is known only to the party at Freya's shop (not Gudrun or Valdemar); Halvard saw Phill's three Eidolon aspects; amounts spent are not public. **Edric's investment is private (Kael does not know it); Hadrik's party know Phill (not Bill) and that he beat Umbra twice as a C-grade, killed a Holy Church god at B-grade and is engaged to Umbra; Erik, Lyrien, Ingrid and Maera do not know Bill is Phill (Maera knows only that Bill is a qualified Court-trained field medic).** **Eryth, Othar, Vaelith and Serath** know Phill is an Eidolon whose Transcendence can restore the destroyed; the delegations saw Phill unmake one entity. Valdemar, Gudrun, Umbra and Hilda know Bill is Phill. Jake, Artemis, Caleb, Villy, Aeon and Minaga know the Authority and the restoration Transcendence. Keth does not know "Jake – the student" is Phill. "The Maker" is **not** an established public epithet (owner correction).
 
@@ -56,11 +55,11 @@
 
 ```yaml
 scene:
-  checkpoint: ALT-CP-20261130-080
-  location_id: LOC-valhal-tavern
-  focus_body: BODY-bill
-  present: [CHR-bill, CHR-ingrid, CHR-erik, CHR-lyrien, CHR-hilda, CHR-phill, CHR-umbra, CHR-gudrun, CHR-valdemar, CHR-villy, CHR-jake, CHR-einar]
-  endpoint: TX-ASC-20261130-051#0034
+  checkpoint: ALT-CP-20261201-081
+  location_id: LOC-valhal-restaurant
+  focus_body: BODY-umbra
+  present: [CHR-phill, CHR-umbra, CHR-jake, CHR-villy, CHR-valdemar, CHR-gudrun]
+  endpoint: TX-ASC-20261201-020#0044
 ```
 
-**Exact endpoint** `TX-ASC-20261130-051` msg 0034 (the Valhal tavern): Jake asks Bill, "Show me one of those variations you were doing earlier?" Bill's turn is answered next. No recap or advancement beyond it.
+**Exact endpoint** `TX-ASC-20261201-020` msg 0044 (the Valhal restaurant): Umbra says to Jake, "That's why we're married, Pew Pew." Phill – Umbra's turn is answered next. No recap or advancement beyond it.

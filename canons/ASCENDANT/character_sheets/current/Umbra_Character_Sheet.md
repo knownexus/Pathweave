@@ -280,3 +280,6 @@ Established Vex icon: **🌑** (`> 🌑 **Umbra:** text`).
 
 ## 30 November (evening) — ALT-SYNC-20261130-171
 - Listened to Phill's duets at the tavern; knows Bill is Phill and did not betray it. Callbacks 368–370.
+
+## 1 December — ALT-SYNC-20261201-172
+- Will pose as Stab Stab, married to Make Make; received hooded assassin fox gummies; watched Phill die and be restored. Callbacks 371–379.

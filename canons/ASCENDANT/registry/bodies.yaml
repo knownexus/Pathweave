@@ -13,10 +13,9 @@ bodies:
     count: 1
     time_rate: "1:1"
     location: LOC-valhal-tavern
-    mode: focus
+    mode: independent
     last_message: TX-ASC-20261130-051 0034
-    with: [CHR-ingrid, CHR-erik, CHR-lyrien, CHR-hilda, CHR-phill, CHR-umbra, CHR-gudrun, CHR-valdemar, CHR-villy, CHR-jake, CHR-einar]
-    present: [CHR-bill, CHR-ingrid, CHR-erik, CHR-lyrien, CHR-hilda, CHR-phill, CHR-umbra, CHR-gudrun, CHR-valdemar, CHR-villy, CHR-jake, CHR-einar]
+    with: [CHR-ingrid, CHR-erik, CHR-lyrien, CHR-hilda, CHR-einar]
     history:
       - {cp: ALT-CP-20261125-072, location: LOC-academy-reception-hall, note: "Bill at the welcoming reception"}
       - {cp: ALT-CP-20261125-073, location: LOC-hearth-hall, note: "home after Hilda; bread proofing"}
@@ -26,6 +25,7 @@ bodies:
       - {cp: ALT-CP-20261128-077, location: LOC-valhal-tavern, note: "leading Team Anxiety to Path Development and System Studies"}
       - {cp: ALT-CP-20261130-079, location: LOC-valhal-tavern, note: "after chair combat, lunch and instruments with Team Anxiety and Maera's Recovery Suite class; with Erik and Lyrien at the Teaching Garden, walking to the next class (Ingrid is in another class)"}
       - {cp: ALT-CP-20261130-080, location: LOC-valhal-tavern, note: "after the brewing class, the mana theory department, cake under the picnic tree, practice, Hearth Hall dinner and songs: Anxious Melody performs at the Valhal tavern where Phill – Umbra is; Hilda has taken Lyrien to the bar while Jake learns the bodhran"}
+      - {cp: ALT-CP-20261201-081, location: LOC-valhal-tavern, note: "left at the tavern with Anxious Melody, Hilda and Einar when Phill – Umbra's group went to the death match; Jake and Valdemar had agreed they could watch but the export does not show them going"}
   - id: BODY-valhal
     label: Phill – Valhal
     threads: 191804
@@ -110,17 +110,19 @@ bodies:
     threads: 2048
     count: 1
     time_rate: "1:1"
-    location: LOC-valhal-tavern
-    mode: active
-    last_message: TX-ASC-20261130-051 0015
-    with: [CHR-umbra, CHR-villy, CHR-gudrun, CHR-jake, CHR-valdemar, CHR-bill, CHR-ingrid, CHR-erik, CHR-lyrien, CHR-hilda, CHR-einar]
+    location: LOC-valhal-restaurant
+    mode: focus
+    last_message: TX-ASC-20261201-020 0044
+    with: [CHR-umbra, CHR-jake, CHR-villy, CHR-valdemar, CHR-gudrun]
+    present: [CHR-phill, CHR-umbra, CHR-jake, CHR-villy, CHR-valdemar, CHR-gudrun]
     history:
       - {cp: ALT-CP-20261124-071, location: LOC-hearth-between-worlds, note: "with Umbra and Novi"}
       - {cp: ALT-CP-20261127-075, location: LOC-hearth-between-worlds, note: "the lounge after the engagement reception was interrupted"}
       - {cp: ALT-CP-20261128-077, location: LOC-valhal, note: "first public outing inside Valhal's Great Gate"}
-      - {cp: ALT-CP-20261129-078, location: LOC-valhal-tavern, note: "trying on the Raiment of the Sovereign Thread at Halvard's after Freya's shop; Valdemar and the gate guards still drinking"}
-      - {cp: ALT-CP-20261130-079, location: LOC-valhal-tavern, note: "after buying the Raiment (185bn MC), the workshops of Edric, Kael and the cooperative, and the Verdant Crucible: the tavern with Valdemar and the two off-duty guards; Artemis, Aven and the rest of the family were out exploring Valhal (owner, 30 Nov)"}
-      - {cp: ALT-CP-20261130-080, location: LOC-valhal-tavern, note: "Bill's team arrived and performed; Phill played violin and flute with them (a separate craftsman to them); settled beside Umbra"}
+      - {cp: ALT-CP-20261129-078, location: LOC-valhal-restaurant, note: "trying on the Raiment of the Sovereign Thread at Halvard's after Freya's shop; Valdemar and the gate guards still drinking"}
+      - {cp: ALT-CP-20261130-079, location: LOC-valhal-restaurant, note: "after buying the Raiment (185bn MC), the workshops of Edric, Kael and the cooperative, and the Verdant Crucible: the tavern with Valdemar and the two off-duty guards; Artemis, Aven and the rest of the family were out exploring Valhal (owner, 30 Nov)"}
+      - {cp: ALT-CP-20261130-080, location: LOC-valhal-restaurant, note: "Bill's team arrived and performed; Phill played violin and flute with them (a separate craftsman to them); settled beside Umbra"}
+      - {cp: ALT-CP-20261201-081, location: LOC-valhal-restaurant, note: "after the tavern: the Temporary Shadowbound Domain, the duel with Valdemar, the martial grounds class and lunch; Mira, Art, Artemis and Eve were at the domain and are not mentioned after it"}
   - id: BODY-eve
     label: Phill – Eve
     threads: 2048

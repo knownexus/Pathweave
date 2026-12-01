@@ -2075,3 +2075,8 @@ Continuing from CP039 (sources: `TX-ASC-20261108-001`–`-006` (owner export, 55
 2. Cake under the picnic tree; practice for Gudrun and Valdemar; Hearth Hall dinner, the sofa nap, Fuck, Marry, Kill; "Till Death Do Us Part" and The Ballad of the Silly Hunter.
 3. Anxious Melody's debut at the Valhal tavern; Phill's duets with Bill, Lyrien and Einar; the shadow flute gift; Hilda and Lyrien at the bar.
 4. **Endpoint (`ALT-CP-20261130-080`):** the Valhal tavern; Jake asks Bill for a bodhrán variation.
+
+## 1 December — ALT-SYNC-20261201-172 / ALT-CP-20261201-081 (sources `TX-ASC-20261201-001`–`-020`, callbacks 371–379)
+1. The tavern: Phill and Valdemar agree a death match; Phill's unused stat elixirs; the Order of the Malefic Viper persona plan; the fox gummies.
+2. The Temporary Shadowbound Domain; the animated confectionery; the duel with Valdemar (Phill wins; Valdemar restored); the Academy martial grounds class and [Sovereign Arcana of Desolation].
+3. **Endpoint (`ALT-CP-20261201-081`):** lunch at a Valhal restaurant.

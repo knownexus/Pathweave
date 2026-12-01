@@ -133,3 +133,6 @@ Do not infer mechanics from descriptive prose when File 02 has an explicit value
 - 27 Nov: severed external authority over his own existence (not others); consumed Othar's causal existence and restored him; temporary, revocable one-way recollection covenants (`02` §1.22).
 - 28 Nov: causally actualisable existential transposition; Authority can evolve another willing person's skill by a grade (Erik's Identify); title [A Feast Beyond One's Grade] (no numeric bonus assigned yet) (`02` §1.23).
 - 26 Nov: creation by assertion (Professor Ribbit, objects with inherent properties) and the bloodline craft [The Sovereign Inheritance].
+
+## Update — 1 December 2026
+- [Desolate Arcana] → **[Sovereign Arcana of Desolation]** (Divine, by Authority); a Temporary Shadowbound Domain that restores the dead automatically; System induction of a construct; a Record-based stat elixir allowance (75,714 base points, mostly unspent). Levels unchanged (Race 521, Class 501, Profession 541); native 3,702,736, effective 3,762,953 until the gummies are reconciled (`02` §1.27).
