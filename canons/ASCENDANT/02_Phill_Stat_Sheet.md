@@ -82,18 +82,18 @@
 
 | Attribute | Native | Equipment | **Effective** | Multiplier |
 |---|---:|---:|---:|---:|
-| Strength | 386,890 | +6,190 | **393,080** | ×3.45 |
-| Agility | 392,935 | +0 | **392,935** | ×3.55 |
-| Endurance | 406,837 | +1 | **406,838** | ×3.55 |
-| Vitality | 392,623 | +0 | **392,623** | ×3.65 |
-| Toughness | 352,952 | +54,026 | **406,978** | ×3.45 |
-| Wisdom | 437,607 | +0 | **437,607** | ×3.46 |
-| Intelligence | 428,467 | +0 | **428,467** | ×3.55 |
+| Strength | 440,361 | +6,190 | **446,551** | ×3.45 |
+| Agility | 446,551 | +0 | **446,551** | ×3.55 |
+| Endurance | 446,551 | +1 | **446,552** | ×3.55 |
+| Vitality | 446,552 | +0 | **446,552** | ×3.65 |
+| Toughness | 392,527 | +54,026 | **446,553** | ×3.45 |
+| Wisdom | 446,551 | +0 | **446,551** | ×3.46 |
+| Intelligence | 446,551 | +0 | **446,551** | ×3.55 |
 | Perception | 454,986 | +0 | **454,986** | ×3.55 |
 | Willpower | 449,439 | +0 | **449,439** | ×3.56 |
-| **Total** | **3,702,736** | **+60,217** | **3,762,953** | |
+| **Total** | **3,970,069** | **+60,217** | **4,030,286** | |
 
-Pools (native only): Health 3,926,230 (Vitality ×10); Mana 5,470,088 (Wisdom ×12.5); Stamina 4,678,626 (Endurance ×11.5). Levels 26 Nov: Race 521, Class 501, Profession 541; attributes reconciled 29 Nov for [Chosen Beyond Singularity] (§1.2, Reconciliation 5). Equipment attributes are not multiplied by the percentage stack. Method, assumptions and history: §1.2 (reconciled 21 Nov; the 2 Nov B-grade reconciliation is in `reference/phill/Phill_Stat_Sheet_History.md`).
+Pools (native only): Health 4,465,520 (Vitality ×10); Mana 5,581,888 (Wisdom ×12.5); Stamina 5,135,337 (Endurance ×11.5). Levels 26 Nov: Race 521, Class 501, Profession 541; attributes reconciled 1 Dec for the eaten stat elixirs (§1.2, Reconciliation 6; 29 Nov Reconciliation 5 for [Chosen Beyond Singularity]). Equipment attributes are not multiplied by the percentage stack. Method, assumptions and history: §1.2 (reconciled 21 Nov; the 2 Nov B-grade reconciliation is in `reference/phill/Phill_Stat_Sheet_History.md`).
 
 ### A3. Titles with numbers
 
@@ -181,9 +181,26 @@ Percentage stack: base ×3.45 (10 + 30 + 10 + 5 + 30 + **150** + **10** percent;
 | Primary attribute bias | Perception > Willpower > Agility; the other six are levelled at about 350,446 (21 Nov; was Perception > Agility > Willpower > Wisdom) |  
 | Path | The Path that a “path is not permission” — see [Stride Through Cause and Connection] |
 
-### 1.2 Attributes (reconciled 21 Nov)
+### 1.2 Attributes (reconciled 1 Dec)
 
-**Reconciliation 5 (29 Nov; owner-requested, for the title [Chosen Beyond Singularity]).** Same method as Reconciliations 3 and 4: each attribute's base-plus-gains from Reconciliation 4 gets the title's **+10 flat before the multiplier**, and every multiplier rises by **+0.10** (the title's +10% all stats, additive in the stack, §A3). Native = (base + gains + 10) × new multiplier. There are no new levels, so **no new Free Points**; equipment is unchanged (+60,217, Toughness +54,026, Strength +6,190). Reconciliation 4's inputs reproduce its published natives exactly, so only the title's effect changes. The stats are therefore no longer perfectly levelled (Strength, Agility and Vitality effective now 393,080, 392,935 and 392,623, a spread of 457) because the multipliers differ by attribute; no Free Points were re-allocated. Total change: **+105,197 native**.
+**Reconciliation 6 (1 Dec; owner: all the fox gummies are eaten).** The 75,714 base points of Phill's stat-elixir allowance (`TX-ASC-20261201`, callbacks 373 and later; §1.27) are all consumed: Strength +15,499, Agility +15,103, Endurance +11,187, Vitality +14,775, Toughness +11,471 (11,470 in the bag plus the first +1 gummy), Wisdom +2,585, Intelligence +5,094; Perception and Willpower +0. The points are added to each attribute's base-plus-gains from Reconciliation 5 **before the multiplier** (multipliers unchanged); equipment is unchanged. The early Perception +1 gummy is not counted (it was a demonstration; flag if it was eaten). Result: native 3,970,069 (+267,333), effective 4,030,286; Strength, Agility, Endurance, Vitality, Toughness, Wisdom and Intelligence now sit within 2 of each other at about 446,551 effective (equipment aside).
+
+| Attribute | Base (Rec. 5) | Elixir points | New base | Multiplier | **Native** | **Equipment** | **Effective** | Change in native |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| Strength | 112,142 | +15,499 | 127,641 | ×3.45 | 440,361 | +6,190 | **446,551** | +53,471 |
+| Agility | 110,686 | +15,103 | 125,789 | ×3.55 | 446,551 | +0 | **446,551** | +53,616 |
+| Endurance | 114,602 | +11,187 | 125,789 | ×3.55 | 446,551 | +1 | **446,552** | +39,714 |
+| Vitality | 107,568 | +14,775 | 122,343 | ×3.65 | 446,552 | +0 | **446,552** | +53,929 |
+| Toughness | 102,305 | +11,471 | 113,776 | ×3.45 | 392,527 | +54,026 | **446,553** | +39,575 |
+| Wisdom | 126,476 | +2,585 | 129,061 | ×3.46 | 446,551 | +0 | **446,551** | +8,944 |
+| Intelligence | 120,695 | +5,094 | 125,789 | ×3.55 | 446,551 | +0 | **446,551** | +18,084 |
+| Perception | 128,165 | +0 | 128,165 | ×3.55 | 454,986 | +0 | **454,986** | +0 |
+| Willpower | 126,247 | +0 | 126,247 | ×3.56 | 449,439 | +0 | **449,439** | +0 |
+| **Total** | | **+75,714** | | **3,970,069** | **+60,217** | **4,030,286** | **+267,333** |
+
+**Resource pools (1 Dec, native only):** Health 4,465,520 (Vitality 446,552 × 10); Mana 5,581,888 (Wisdom 446,551 × 12.5, rounded); Stamina 5,135,337 (Endurance 446,551 × 11.5, rounded). The Recovery table below is rescaled to these.
+
+**Reconciliation 5 (29 Nov; owner-requested, for the title [Chosen Beyond Singularity]; superseded by Reconciliation 6 above and kept as its base).** Same method as Reconciliations 3 and 4: each attribute's base-plus-gains from Reconciliation 4 gets the title's **+10 flat before the multiplier**, and every multiplier rises by **+0.10** (the title's +10% all stats, additive in the stack, §A3). Native = (base + gains + 10) × new multiplier. There are no new levels, so **no new Free Points**; equipment is unchanged (+60,217, Toughness +54,026, Strength +6,190). Reconciliation 4's inputs reproduce its published natives exactly, so only the title's effect changes. The stats are therefore no longer perfectly levelled (Strength, Agility and Vitality effective now 393,080, 392,935 and 392,623, a spread of 457) because the multipliers differ by attribute; no Free Points were re-allocated. Total change: **+105,197 native**.
 
 | Attribute | Base + gains (Rec. 4) | Plus 10 flat | New multiplier | **Native** | **Equipment** | **Effective** | Change in native |
 |---|---:|---:|---:|---:|---:|---:|---:|
@@ -248,31 +265,31 @@ Percentage stack: base ×3.45 (10 + 30 + 10 + 5 + 30 + **150** + **10** percent;
 | Willpower | 77,070 | 39,321 | +64,476 | ×3.46 | 359,139 | +0 | **359,139** |
 | **Total** | 594,917 | | | | **3,131,268** | **+60,217** | **3,191,485** |
 
-**Resource pools (current, native only; 29 Nov):** Health 3,926,230 (Vitality ×10); Mana 5,470,088 (Wisdom ×12.5, rounded); Stamina 4,678,626 (Endurance ×11.5).
+**Resource pools (current, native only; 1 Dec):** Health 4,465,520 (Vitality ×10); Mana 5,581,888 (Wisdom ×12.5, rounded); Stamina 5,135,337 (Endurance ×11.5).
 
 **Resource use and regeneration (house system, native stats; owner-approved 16 Nov 2026):**
 
 | | Health | Mana | Stamina |
 |---|---:|---:|---:|
-| **Maximum** | **3,926,230** | **5,470,088** | **4,678,626** |
-| Calculated from | Vitality 392,623 × 10 | Wisdom 437,607 × 12.5 | Endurance 406,837 × 11.5 |
+| **Maximum** | **4,465,520** | **5,581,888** | **5,135,337** |
+| Calculated from | Vitality 446,552 × 10 | Wisdom 446,551 × 12.5 | Endurance 446,551 × 11.5 |
 | Empty to full | about 24 days | 4.1 h meditating | 3.8 h meditating |
-| Standard potion (one per hour) | 1,177,869 | 1,641,026 | 1,403,588 |
+| Standard potion (one per hour) | 1,339,656 | 1,674,566 | 1,540,601 |
 
 | Recovery | Per second | Per minute | Per hour |
 |---|---:|---:|---:|
-| Health, above 50% | 2.72 | 163.3 | 9,800 |
-| Health, 25% to 50% | 2.05 | 122.5 | 7,350 |
-| Health, below 25% | 1.09 | 65.3 | 3,920 |
+| Health, above 50% | 3.10 | 185.8 | 11,146 |
+| Health, 25% to 50% | 2.32 | 139.3 | 8,360 |
+| Health, below 25% | 1.24 | 74.3 | 4,458 |
 | Mana, awake (including combat) | 124.8 | 7,491 | 449,439 |
 | Mana, asleep | 374.5 | 22,472 | 1,348,317 |
 | Mana, meditating | 374.5 | 22,472 | 1,348,317 |
 | Stamina, active or in combat | 0 | 0 | 0 |
-| Stamina, at rest | 113.0 | 6,781 | 406,837 |
-| Stamina, asleep | 339.0 | 20,342 | 1,220,511 |
-| Stamina, meditating | 339.0 | 20,342 | 1,220,511 |
+| Stamina, at rest | 124.0 | 7,443 | 446,551 |
+| Stamina, asleep | 372.1 | 22,328 | 1,339,653 |
+| Stamina, meditating | 372.1 | 22,328 | 1,339,653 |
 
-- **Spending:** 1 Mana unit = 43,761 Mana; 1 Exertion unit = 40,806 Stamina (scaled from the 26 Nov units by Wisdom and by native Strength + Agility). Fighting without skills costs 56.67 Stamina a second, 3,400 a minute, 204,028 an hour.
+- **Spending:** 1 Mana unit = 44,655 Mana; 1 Exertion unit = 46,410 Stamina (scaled from the 26 Nov units by Wisdom and by native Strength + Agility). Fighting without skills costs 64.46 Stamina a second, 3,868 a minute, 232,050 an hour.
 - **Health when hurt:** slower, as the table shows. Sleep and meditation do not speed it up.
 - **Assumptions:** basic Meditate (× 3); none of Phill's own skills are applied; normal mana density.
 - **Rules, costs and potions:** `character_sheets/system_profiles/00_RESOURCE_SYSTEM_HOUSE_RULE.md`.
@@ -477,7 +494,7 @@ Evolved 21 Nov from Relentless Hunter of the Living Principle. The table holds t
 | [Avatars of the Unbroken Self] | DIVINE | **Level 410 selection, 21 Nov.** One additional physical avatar sharing one continuing self; independent cognition, memory reintegration, compatible skills. First used with 512 threads. |  
 | [The Arsenal That Has Not Chosen] | SACRED | **Level 470 selection, 21 Nov.** Several viable offensive continuations behind one action, persisting across exchanges and combining into a final attack. |  
 | [The End That Consumes Its Roads] | DIVINE | **A-grade Class skill (21 Nov).** Sacrifice several authentic, independently prepared attack avenues into one execution event; all contributions are spent. |  
-| [Desolate Arcana] | LEGENDARY | Advanced manipulation/shaping of Desolation; powerful and flexible, still short of complete mastery of the concept. |  
+| [Sovereign Arcana of Desolation] | DIVINE | **Evolved 1 Dec** from [Desolate Arcana] (Legendary; the old name is historical only). Desolation as a conceptual principle: Phill freely shapes, structures, sustains and transforms manifestations of Desolation by his conceptual understanding, beyond conventional magical forms. |  
 | [Arrows of the Unmaking Horizon] | SACRED | A projectile can establish a path of sustained Desolation through real flight, impact and legitimately reachable relationships. The destructive working may continue along proven connections through successive barriers or supports even if the carrier is broken or deflected; compatible relational archery can affect timing or terminal contact. One shot's finite energy is distributed, never duplicated; superior Records, severed routes and defended connections can end the effect. Evolved from [Arrow of Desolation] during the Wyrmgod spar. |
 | [Fangs of the Ruined Foundation] | SACRED | Successful contact can carry Desolation beyond a surface wound into genuine understood supporting relationships: armour reinforcement, regenerative loops, mana flows, spiritual bindings or applied Records-backed defences. The same wound may progress inward through its reachable foundation even when surface tissue is healed. Depth requires a real breach, understanding and finite committed Desolation; superior Authority and defences can resist. Evolved from [Fangs of Desolation] during the Wyrmgod spar. |
 | [Mark of the Relentless Hunter] | LEGENDARY | Tracks designated prey's individual existence beyond ordinary mana-signature tracking. |  
@@ -779,7 +796,7 @@ At Miranda's Haven meeting Phill deliberately used existing presentation/illusio
 
 **Purpose:** A load-bearing living mechanical reference for Phill (Mirael "Mira" Fen's partner). **Section 1 is maintained as the actual current mechanical state; Section 2 preserves chronological progression/history.** Future sessions should not need to layer later sync addenda over a stale Section 1.
 
-**Currency:** Section 1 is the reconciled current state. Mechanical values were last reconciled on 29 Nov (Eidolon (A) 521 / Assassin of the Unseen Conclusion 501 / Maker of Independent Foundations 541; native 3,702,736, effective 3,762,953; §1.2 Reconciliation 5, 29 Nov; Reconciliation 4 (26 Nov) was native 3,597,539, effective 3,657,756, and the 21 Nov values were native 3,131,268, effective 3,191,485); the 2 Nov B-grade figures are in `reference/phill/Phill_Stat_Sheet_History.md`. The Transcendence count is 11 (§1.21) and equipment is unchanged; later sessions added demonstrated technique only (§1.15, `07b`). Older source-coverage gaps remain (listed in the ledger). Dated change notes ("currentization" entries) and superseded tables were moved verbatim to `reference/phill/Phill_Stat_Sheet_History.md`.
+**Currency:** Section 1 is the reconciled current state. Mechanical values were last reconciled on 1 Dec (Eidolon (A) 521 / Assassin of the Unseen Conclusion 501 / Maker of Independent Foundations 541; native 3,970,069, effective 4,030,286; §1.2 Reconciliation 6, 1 Dec; Reconciliation 5 (29 Nov) was native 3,702,736, effective 3,762,953; Reconciliation 4 (26 Nov) was native 3,597,539, effective 3,657,756, and the 21 Nov values were native 3,131,268, effective 3,191,485); the 2 Nov B-grade figures are in `reference/phill/Phill_Stat_Sheet_History.md`. The Transcendence count is 11 (§1.21) and equipment is unchanged; later sessions added demonstrated technique only (§1.15, `07b`). Older source-coverage gaps remain (listed in the ledger). Dated change notes ("currentization" entries) and superseded tables were moved verbatim to `reference/phill/Phill_Stat_Sheet_History.md`.
 
 **Source priority used to build this file** (per project instruction, highest to lowest):  
 1. `Phill_Current_Skill_Sheet_AI_Reference.md` — authoritative for the END STATE (Section 1). Every explicit value there is treated as canon and was not recalculated.  
@@ -931,6 +948,16 @@ The four upgrades above are current canon, sourced to on-page resolution and own
 - **Frequency work:** purification by compression and frequency shift; sigil enchanting; passing through and collapsing a barrier by frequency (`EXP-ASC-0312`..`0316`; `07b`).
 - **Shadow instruments:** a violin and a flute made of shadow; a second temporary body at the tavern; Phill gave Lyrien a flute (`EXP-ASC-0318`, `-0320`).
 - No change to levels, skills or attributes.
+
+### 1.27 1 December additions (sources `TX-ASC-20261201-001`–`-020`, callbacks 371–379)
+- **Skill evolution:** [Desolate Arcana] (Legendary) → **[Sovereign Arcana of Desolation]** (Divine), by Phill's Authority (`EXP-ASC-0329`; §1.4).
+- **Stat elixirs (unused until now):** Phill had never used stat elixirs. Villy found his allowance is **Record-based, about twice the conventional**: **75,714** base points before multipliers (F 144, E 750, D 3,000, C 13,500, B 40,500, A 17,820), 0% consumed, an estimated 260,000–270,000 effective gain; bodies do not multiply it; it grows with level (`EXP-ASC-0321`). Phill made **[Make Make's Assorted Fox Gummies]** for the whole remaining 75,713 base points (Strength +15,499, Agility +15,103, Endurance +11,187, Vitality +14,775, Toughness +11,470, Wisdom +2,585, Intelligence +5,094) and has **eaten several** (potencies unspecified), plus two earlier +1 gummies (Toughness, Perception). **All were eaten (owner, 1 Dec) and §1.2 Reconciliation 6 applies them**: native 3,970,069, effective 4,030,286 (`EXP-ASC-0322`, `-0323`).
+- **Temporary Shadowbound Domain:** genuine death with automatic restoration (Phill and Valdemar tested; `EXP-ASC-0328`). Phill's whole existence could not die: it would take over 400 of him.
+- **Fight:** Phill killed Valdemar (restored) in an unprepared, full-strength duel (`FIGHT-ASC-0237`); his own causal save state restored him twice.
+- **System induction:** a liquorice construct was inducted by Authority and blessed by Villy (`EXP-ASC-0327`).
+- **Elixir sweets:** animated sweets; the Confectionery Credit economy; Phill holds 20% and 30% dividends of Reginald & Associates (`EXP-ASC-0324`..`0326`).
+- **Hardest fights (his ranking):** Villy's C-grade manifestation fistfight, the serious spar with Jake, then Valdemar.
+- Levels unchanged; attributes reconciled (Reconciliation 6).
 
 ## SECTION 2 — History
 

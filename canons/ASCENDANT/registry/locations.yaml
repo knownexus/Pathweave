@@ -71,6 +71,8 @@ locations:
   - {id: LOC-academy-recovery-suite, name: the Recovery Suite, aliases: [the Recovery Suite classroom], parent: LOC-valhal-academy, kind: room, status: established, source: "TX-ASC-20261130-029"}
   - {id: LOC-academy-teaching-garden, name: the Teaching Garden, aliases: [the Academy Teaching Garden], parent: LOC-valhal-academy, kind: area, status: established, source: "TX-ASC-20261130-030"}
   - {id: LOC-valhal-music-shop, name: the music shop, aliases: [the music shop a couple of streets over], parent: LOC-valhal, kind: venue, status: established, source: "TX-ASC-20261130-024..028", note: "Where Bill's team tried instruments; Einar's commission was agreed at lunch nearby."}
+  - {id: LOC-valhal-restaurant, name: the Valhal restaurant, aliases: [a Valhal restaurant, Gudrun's restaurant], parent: LOC-valhal, kind: venue, status: inferred, source: "TX-ASC-20261201-019..020", note: "Where the family had lunch after the Academy martial grounds; name not stated."}
+  - {id: LOC-academy-martial-grounds, name: the Academy martial training grounds, aliases: [the martial training grounds], parent: LOC-valhal-academy, kind: area, status: established, source: "TX-ASC-20261201-016..018"}
   - {id: LOC-copper-ladle, name: The Copper Ladle, parent: LOC-hearth-quarter, kind: venue, status: design, source: "valhal/03"}
   - {id: LOC-moss-and-mortar, name: Moss & Mortar Nursery, parent: LOC-hearth-quarter, kind: venue, status: design, source: "valhal/03"}
   - {id: LOC-open-hand-provisioners, name: The Open Hand Provisioners, parent: LOC-valhal, kind: venue, status: design, source: "valhal/03"}

@@ -424,3 +424,9 @@ Like Section 2, this is **not a question Phill can answer**. It is a documented 
 - Does Lyrien's attraction become mutual, and how will Hilda handle it?
 - What was in the superseded variant of the final exchange (`TX-ASC-20261130-032` 0001–0002, "She's my little tree")? Treat `-051` 0033–0034 as canonical.
 - ~~Which of Artemis, Aven, Aeon and the rest of the family are at the tavern?~~ Resolved (owner, 30 Nov): Artemis, Aven and the rest of the family are out exploring Valhal.
+
+## Additions — ALT-SYNC-20261201-172
+- ~~How many fox gummies has Phill eaten?~~ Resolved (owner, 1 Dec): all of them; `02` §1.2 Reconciliation 6 applies them (native 3,970,069, effective 4,030,286). Open: the early +1 Perception demonstration gummy is not counted (flag if eaten).
+- ~~Did Bill's team go to watch the death match?~~ Resolved (owner, 1 Dec): no, they had something else to do before the fight and went home. Open: where Hilda and Einar went.
+- ~~Where are Mira, Art, Artemis and Eve after the domain?~~ Resolved (owner, 1 Dec): they are at the restaurant too.
+- Which Order of the Malefic Viper classes will the party attend, and when?

@@ -241,3 +241,8 @@ Chunk references are `<number> <date>`: callback files `057`–`061` exist for b
 | Bill's Bloodline (talks with plants) — `363`, `365` | The brewing instructor, Erik, Lyrien and Ingrid (the picnic tree is understood only by Bill); Jake learned of the herbs' delight. |
 | Lyrien's attraction to Bill — `370` | Hilda and Lyrien only (Bill knows nothing of it yet; Erik and Ingrid may suspect). |
 | Phill and Bill are the same person — `368`–`370` | Hilda, Umbra, Gudrun, Valdemar and Villy; **not** Erik, Ingrid, Lyrien, Jake or Einar. |
+| Phill's unused stat-elixir allowance and the gummies — `373` | Villy, Jake, Umbra, Gudrun, Valdemar, Mira, Art, Artemis, Eve (the table at the tavern and the domain); not public. |
+| The Order of the Malefic Viper persona plan — `372`, `374`, `379` | Phill, Umbra, Jake, Villy, Valdemar and Gudrun (the table); not Bill's team or the Order. |
+| The death match and the domain's restoration — `375`, `377` | Gudrun, Umbra, Villy, Jake, Eve, Mira, Art, Artemis (spectators) and Valdemar; later Valhal residents and the Academy's martial students saw the badges. |
+| System induction of the liquorice snake — `376` | Villy, Eve, Jake and Umbra; Art, Mira and Gudrun saw the snakes. |
+

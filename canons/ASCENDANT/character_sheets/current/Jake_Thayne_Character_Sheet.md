@@ -186,3 +186,6 @@ Apply the current Character Bible and Relationship Map identity/relationship loc
 
 ## 30 November (evening) — ALT-SYNC-20261130-171
 - Heard The Ballad of the Silly Hunter, wants to meet Anxious Melody and will ask Dina to meet Bill; tried a bodhrán. Callbacks 368–370.
+
+## 1 December — ALT-SYNC-20261201-172
+- Capped his C-grade elixir allowance (599 Perception) with Phill's gummy; accepted a relational condition for the Order (random restoratives); the snakes snub him by contract; "Pew Pew". Callbacks 373–379.

@@ -735,3 +735,6 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 
 ## Additions — 30 November 2026 (evening)
 - **Iona Stoneleaf** — the Academy mana-theory instructor; **Happy Hops** — Team Anxiety's brewing idea; **"Till Death Do Us Part"** and **The Ballad of the Silly Hunter** — Anxious Melody's songs; **Brewing and Fermentation** — the Academy's alchemy class.
+
+## Additions — 1 December 2026
+- **[Sovereign Arcana of Desolation]** — Phill's Divine Desolation skill (from [Desolate Arcana]); **Temporary Shadowbound Domain** — his restoring duel realm; **[Make Make's Assorted Fox Gummies]** — his full-allowance elixir bag; **Confectionery Credit (CC)** — the gummy nation's currency; **Reginald & Associates**, **Sssamuel**, **Sssanctuary** — the owl consultancy, the snake diplomat and the snake nation; **Mix Mix, Pew Pew, Make Make, Stab Stab, Bonk Bonk, Plan Plan, Mab Mab** — the Order personas and their fictional child.

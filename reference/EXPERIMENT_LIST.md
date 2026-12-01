@@ -326,5 +326,17 @@
 | EXP-ASC-0318 | Shadow violin and flute, and a second body at the tavern | demonstration | completed | Phill | TX-ASC-20261130-045 #0030 |
 | EXP-ASC-0319 | Navarra duet: shadow violin and rebec | performance | completed | Phill, Bill | TX-ASC-20261130-049 #0013 |
 | EXP-ASC-0320 | The shadow flute given to Lyrien | creation | completed | Phill, Lyrien | TX-ASC-20261130-051 #0011 |
+| EXP-ASC-0321 | Phill's stat elixir allowance | assessment | completed | Villy, Phill | TX-ASC-20261201-004 #0025 |
+| EXP-ASC-0322 | The first fox gummies | creation | completed | Phill | TX-ASC-20261201-004 #0039 |
+| EXP-ASC-0323 | Make Make's Assorted Fox Gummies | creation | completed | Phill | TX-ASC-20261201-005 #0007 |
+| EXP-ASC-0324 | Animated sweets: snakes, owls and foxes | demonstration | completed | Phill | TX-ASC-20261201-010 #0001 |
+| EXP-ASC-0325 | Reginald & Associates and the Confectionery Credit | trade | completed | Phill, Reginald | TX-ASC-20261201-011 #0013 |
+| EXP-ASC-0326 | The Sssanctuary trade agreement | trade | completed | Phill, Sssamuel | TX-ASC-20261201-011 #0031 |
+| EXP-ASC-0327 | Inducting a liquorice snake into the System | experiment | completed | Phill, Villy | TX-ASC-20261201-013 #0025 |
+| EXP-ASC-0328 | The Temporary Shadowbound Domain and the death trials | experiment | completed | Phill, Valdemar | TX-ASC-20261201-008 #0011 |
+| EXP-ASC-0329 | [Desolate Arcana] becomes [Sovereign Arcana of Desolation] | evolution | completed | Phill | TX-ASC-20261201-017 #0019 |
+| EXP-ASC-0330 | Affinityless mana lesson with the students | demonstration | completed | Phill, Jake | TX-ASC-20261201-017 #0013 |
+| EXP-ASC-0331 | Pulling Villy back through the Mark | demonstration | completed | Phill, Villy | TX-ASC-20261201-019 #0009 |
+| EXP-ASC-0332 | Temporal magic on a fork and eyelids | demonstration | completed | Phill | TX-ASC-20261201-020 #0009 |
 
-320 entries.
+332 entries.

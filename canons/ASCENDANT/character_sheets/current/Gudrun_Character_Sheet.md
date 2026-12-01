@@ -14,3 +14,6 @@
 
 ## 30 November — ALT-SYNC-20261130-170
 - Introduced Phill to Edric and Sera, Kael, the cooperative hall and The Verdant Crucible; received Phill's 50bn MC donation for the cooperative to manage as it wishes. Callbacks 350–353.
+
+## 1 December — ALT-SYNC-20261201-172
+- Started the duel, watched Valdemar die and be restored, is "Plan Plan". Callbacks 375–379.

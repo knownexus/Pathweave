@@ -3073,3 +3073,123 @@ Question: Will a flute made of shadow hold its form?
 Result: Phill gives Lyrien the flute; it keeps its form without any help from him; she must simply not bash it against rocks.
 Tags: #phill #lyrien #flute #gift
 Source: callback 370.
+
+## EXP-ASC-0321 — Phill's stat elixir allowance
+Start: TX-ASC-20261201-004 canons/ASCENDANT/transcripts/sessions/2026-12-01/TX-ASC-20261201-004/shard-001_messages-0001-0050.md msg 0025 — "sure, i have absolutely no idea what being an Ei"
+End:   TX-ASC-20261201-004 canons/ASCENDANT/transcripts/sessions/2026-12-01/TX-ASC-20261201-004/shard-001_messages-0001-0050.md msg 0026 — "Villy spends some time examining Phill's physiol"
+Kind: assessment · Status: completed · Who: Villy, Phill · Watching: Jake, Umbra, Valdemar, Gudrun
+Location: Villy's laboratory
+Question: How much unused stat elixir allowance does Phill have?
+Result: Villy: the allowance is Record-based, about twice the conventional one and not multiplied by bodies: 75,714 base points (F 144, E 750, D 3,000, C 13,500, B 40,500, A 17,820), 0% consumed, an estimated 260,000–270,000 effective gain; it grows with level.
+Tags: #phill #elixirs #allowance #eidolon
+Source: callback 373.
+
+## EXP-ASC-0322 — The first fox gummies
+Start: TX-ASC-20261201-004 canons/ASCENDANT/transcripts/sessions/2026-12-01/TX-ASC-20261201-004/shard-001_messages-0001-0050.md msg 0039 — "although thats an interesting idea..."
+End:   TX-ASC-20261201-005 canons/ASCENDANT/transcripts/sessions/2026-12-01/TX-ASC-20261201-005/shard-001_messages-0001-0042.md msg 0004 — "A perfectly ordinary-sized purple fox appears in"
+Kind: creation · Status: completed · Who: Phill · Watching: Villy, Jake
+Location: Villy's laboratory
+Question: Can Phill make an elixir as a sweet by function alone?
+Result: A fox-shaped Toughness gummy (+1 permanent) and a blackcurrant Perception Fox Gummy (F-grade, +1); then a C-grade Epic Perception gummy of +599 for Jake, who is capped afterwards.
+Tags: #phill #gummies #jake #elixirs
+Source: callback 373.
+
+## EXP-ASC-0323 — Make Make's Assorted Fox Gummies
+Start: TX-ASC-20261201-005 canons/ASCENDANT/transcripts/sessions/2026-12-01/TX-ASC-20261201-005/shard-001_messages-0001-0042.md msg 0007 — "okay, figure out the numbers, and i'll make a bu"
+End:   TX-ASC-20261201-005 canons/ASCENDANT/transcripts/sessions/2026-12-01/TX-ASC-20261201-005/shard-001_messages-0001-0042.md msg 0010 — "A large bag of colourful little foxes materialis"
+Kind: creation · Status: completed · Who: Phill · Watching: Villy, Jake
+Location: Villy's laboratory
+Question: Can Phill put all his outstanding allowance in a bag?
+Result: A bag of mixed-grade fox gummies totalling 75,713 base points: Strength +15,499, Agility +15,103, Endurance +11,187, Vitality +14,775, Toughness +11,470, Wisdom +2,585, Intelligence +5,094; eaten gradually, running total unreconciled.
+Tags: #phill #gummies #elixirs
+Source: callback 373.
+
+## EXP-ASC-0324 — Animated sweets: snakes, owls and foxes
+Start: TX-ASC-20261201-010 canons/ASCENDANT/transcripts/sessions/2026-12-01/TX-ASC-20261201-010/shard-001_messages-0001-0036.md msg 0001 — "*villys next snake looks decidedly unimpressed*"
+End:   TX-ASC-20261201-010 canons/ASCENDANT/transcripts/sessions/2026-12-01/TX-ASC-20261201-010/shard-001_messages-0001-0036.md msg 0036 — "Art picks up another blueberry owl. It flutters"
+Kind: demonstration · Status: completed · Who: Phill · Watching: Villy, Umbra, Art, Mira, Eve, Jake
+Location: the shadowbound domain's balcony
+Question: Can Phill animate confectionery with behaviour?
+Result: Liquorice snakes, blueberry owls, raspberry foxes and hooded assassin foxes act with objectives, social interaction and improvisation (Phill says he is not controlling them); the snakes plot, the owls organise.
+Tags: #phill #gummies #animation
+Source: callback 376.
+
+## EXP-ASC-0325 — Reginald & Associates and the Confectionery Credit
+Start: TX-ASC-20261201-011 canons/ASCENDANT/transcripts/sessions/2026-12-01/TX-ASC-20261201-011/shard-001_messages-0001-0032.md msg 0013 — "i grin I wonder how socialist capitalism  will h"
+End:   TX-ASC-20261201-011 canons/ASCENDANT/transcripts/sessions/2026-12-01/TX-ASC-20261201-011/shard-001_messages-0001-0032.md msg 0024 — "Reginald shakes Phill's hand with both wings bef"
+Kind: trade · Status: completed · Who: Phill, Reginald · Watching: Eve, Art, Jake, Villy
+Location: the shadowbound domain's balcony
+Question: What does Phill get for seeding an owl consultancy?
+Result: 80 ordinary gummies for 20% ownership with voting rights and 30% dividends; the Confectionery Credit (CC) is proposed as a fiat currency issued by an independent treasury.
+Tags: #phill #owls #economy
+Source: callback 376.
+
+## EXP-ASC-0326 — The Sssanctuary trade agreement
+Start: TX-ASC-20261201-011 canons/ASCENDANT/transcripts/sessions/2026-12-01/TX-ASC-20261201-011/shard-001_messages-0001-0032.md msg 0031 — "i sssuspect they'll come up with their own in ti"
+End:   TX-ASC-20261201-012 canons/ASCENDANT/transcripts/sessions/2026-12-01/TX-ASC-20261201-012/shard-001_messages-0001-0034.md msg 0006 — "Sssamuel examines the tiny spatial ring, slips i"
+Kind: trade · Status: completed · Who: Phill, Sssamuel · Watching: Villy, Jake, Umbra, Eve
+Location: the shadowbound domain's balcony
+Question: Will Phill supply the liquorice snakes' nation?
+Result: Phill signs with a private clause that all liquorice snakes snub Jake and delivers resources in a tiny spatial ring; a beginners' alchemy guide for the snakes; Confectionery Credits get a commodity base underwritten by Phill.
+Tags: #phill #snakes #sssamuel #economy
+Source: callback 376.
+
+## EXP-ASC-0327 — Inducting a liquorice snake into the System
+Start: TX-ASC-20261201-013 canons/ASCENDANT/transcripts/sessions/2026-12-01/TX-ASC-20261201-013/shard-001_messages-0001-0034.md msg 0025 — "i point at the snake and muster my authority sys"
+End:   TX-ASC-20261201-013 canons/ASCENDANT/transcripts/sessions/2026-12-01/TX-ASC-20261201-013/shard-001_messages-0001-0034.md msg 0028 — "Villy nods, opening a second view of the shared"
+Kind: experiment · Status: completed · Who: Phill, Villy · Watching: Eve, Jake, Umbra
+Location: the shadowbound domain's balcony
+Question: Can a non-living construct be inducted and blessed?
+Result: Phill's Authority inducts the snake (independent identity and personal Records registered, no biological life or consciousness); Villy's Lesser Blessing of the Malefic Viper then anchors; Records strengthened, 0 levels.
+Tags: #phill #authority #induction #blessing
+Source: callback 376.
+
+## EXP-ASC-0328 — The Temporary Shadowbound Domain and the death trials
+Start: TX-ASC-20261201-008 canons/ASCENDANT/transcripts/sessions/2026-12-01/TX-ASC-20261201-008/shard-001_messages-0001-0036.md msg 0011 — "And i think so, i made the transcendent ability"
+End:   TX-ASC-20261201-008 canons/ASCENDANT/transcripts/sessions/2026-12-01/TX-ASC-20261201-008/shard-001_messages-0001-0036.md msg 0028 — "Valdemar gives Phill a final, confident nod."
+Kind: experiment · Status: completed · Who: Phill, Valdemar · Watching: Villy, Umbra, Gudrun, Jake, Eve, Mira
+Location: the Temporary Shadowbound Domain
+Question: Can a domain restore the dead without Phill's intervention?
+Result: Phill builds it on [Architecture of the Shadowbound World] with [That Which Was Shall Be Again]: genuine death permitted, original identity restored, no temporal reversal; trial 01 (a single-threaded Phill) and trial 02 (Valdemar) restore automatically with no Records expenditure.
+Tags: #phill #domain #restoration #valdemar
+Source: callback 375.
+
+## EXP-ASC-0329 — [Desolate Arcana] becomes [Sovereign Arcana of Desolation]
+Start: TX-ASC-20261201-017 canons/ASCENDANT/transcripts/sessions/2026-12-01/TX-ASC-20261201-017/shard-001_messages-0001-0024.md msg 0019 — "i look up at him sure *i smile*"
+End:   TX-ASC-20261201-017 canons/ASCENDANT/transcripts/sessions/2026-12-01/TX-ASC-20261201-017/shard-001_messages-0001-0024.md msg 0024 — "The students stare at the shared System notifica"
+Kind: evolution · Status: completed · Who: Phill · Watching: Villy, Jake, Umbra, Gudrun, the students
+Location: the Academy martial training grounds
+Question: Can Phill's Authority make the System reassess a skill?
+Result: Disputing its definition against his understanding evolves [Desolate Arcana] (Legendary) into [Sovereign Arcana of Desolation] (Divine): free shaping, structuring, sustaining and transforming of Desolation by conceptual understanding.
+Tags: #phill #desolation #evolution #authority
+Source: callback 378.
+
+## EXP-ASC-0330 — Affinityless mana lesson with the students
+Start: TX-ASC-20261201-017 canons/ASCENDANT/transcripts/sessions/2026-12-01/TX-ASC-20261201-017/shard-001_messages-0001-0024.md msg 0013 — "alright, i sit crosslegged infront of the studen"
+End:   TX-ASC-20261201-018 canons/ASCENDANT/transcripts/sessions/2026-12-01/TX-ASC-20261201-018/shard-001_messages-0001-0026.md msg 0010 — "The boy looks absolutely delighted. He holds his"
+Kind: demonstration · Status: completed · Who: Phill, Jake · Watching: the students, Valdemar, Villy, Umbra
+Location: the Academy martial training grounds
+Question: How can a student sense and shape affinityless mana?
+Result: Shadow rabbits and affinityless-mana rabbits move without his control; a student feels the sphere's structure and shapes it; Jake explains choosing stable and destructive arcane affinities.
+Tags: #phill #teaching #mana #affinity
+Source: callback 378.
+
+## EXP-ASC-0331 — Pulling Villy back through the Mark
+Start: TX-ASC-20261201-019 canons/ASCENDANT/transcripts/sessions/2026-12-01/TX-ASC-20261201-019/shard-001_messages-0001-0038.md msg 0009 — "i'd like to mark you villy, then have you telepo"
+End:   TX-ASC-20261201-019 canons/ASCENDANT/transcripts/sessions/2026-12-01/TX-ASC-20261201-019/shard-001_messages-0001-0038.md msg 0016 — "Villy: Ah, excellent. So the mark provides the r"
+Kind: demonstration · Status: completed · Who: Phill, Villy · Watching: Umbra, Valdemar, Jake, Gudrun
+Location: a Valhal restaurant
+Question: Can the Mark of the Relentless Hunter anchor a pull?
+Result: The mark attaches to Villy as an individual, not the avatar; after Villy teleports away Phill pulls him back by the connection; his relationship skills do the pulling.
+Tags: #phill #mark #villy
+Source: callback 379.
+
+## EXP-ASC-0332 — Temporal magic on a fork and eyelids
+Start: TX-ASC-20261201-020 canons/ASCENDANT/transcripts/sessions/2026-12-01/TX-ASC-20261201-020/shard-001_messages-0001-0044.md msg 0009 — "*i cast some temporal magic on valdemars fork, m"
+End:   TX-ASC-20261201-020 canons/ASCENDANT/transcripts/sessions/2026-12-01/TX-ASC-20261201-020/shard-001_messages-0001-0044.md msg 0018 — "Jake blinks several times in rapid succession, m"
+Kind: demonstration · Status: completed · Who: Phill · Watching: Valdemar, Jake, Umbra
+Location: a Valhal restaurant
+Question: What does careful temporal magic do to a fork and a blink?
+Result: Valdemar's fork at 10% speed (he pushes harder and it works); Jake's eyelids at a third speed, then disorientation after release.
+Tags: #phill #temporal #valdemar #jake
+Source: callback 379.

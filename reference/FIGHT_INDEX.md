@@ -2365,3 +2365,13 @@ Location: Valhal Academy practice floor
 Outcome: Bill, with his combat experience still removed, follows Lyrien's movement through the mist; both find it weird and fun.
 Tags: #bill #lyrien #fan
 Source: callback 358.
+
+## FIGHT-ASC-0237 — Phill vs. Valdemar: the death match
+Start: TX-ASC-20261201-014 canons/ASCENDANT/transcripts/sessions/2026-12-01/TX-ASC-20261201-014/shard-001_messages-0001-0024.md msg 0024 — "((Rewinding to Gudrun's starting signal. All you"
+End:   TX-ASC-20261201-015 canons/ASCENDANT/transcripts/sessions/2026-12-01/TX-ASC-20261201-015/shard-001_messages-0001-0026.md msg 0010 — "Valdemar grabs your hand, pulls you into an enor"
+Kind: duel · Status: completed · Who: Phill vs. Valdemar · Watching: Gudrun, Umbra, Villy, Jake, Eve, Mira, Art, Artemis
+Location: the Temporary Shadowbound Domain
+Outcome: (Only the redo counts, from `-014` 0024; the owner told us to skip the earlier narration.) Unprepared, full strength; Phill restores himself twice with causal save states, rejects Valdemar's prescience from his domain and kills him with [The End That Consumes Its Roads]; the domain restores Valdemar automatically ("I just lost to an A-grade"); both wear badges.
+Related: EXP-ASC-0328
+Tags: #phill #valdemar #death-match
+Source: callback 377.
