@@ -1,8 +1,23 @@
 schema: pathweave-transcript-gap/v1
 gap_id: GAP-ROOT-20261010-001
 canon: ROOT
-status: unresolved
+status: resolved
 label: Flirt Eve to FE2 transition
 missing_span: recovered Mira source does not contain the Flirt Eve to FE2 transition
 legacy_receipt: reference/source_recovery/MIRA_CANON_INGEST_2026-10-10.md
 resolution_rule: exact source only; never reconstruct missing literal text from chapters, canon prose, summaries, memory, or plausibility
+resolved_by: TX-ROOT-20261201-001
+resolved_source: canons/ROOT/transcripts/sessions/2026-12-01/TX-ROOT-20261201-001/manifest.yaml
+resolved_boundary_source: canons/ROOT/transcripts/sessions/2026-12-01/TX-ROOT-20261201-003/manifest.yaml
+resolution_note: |
+  Exact exports supplied 2026-12-01 provide the formerly missing Flirt Eve to FE2 material.
+  Aeon conversation: TX-ROOT-20261201-001 messages 502-531 (shards 005-006; Flirt eve source 768-797),
+  including the Derek-A / Derek-1 / Derek-I distinction at messages 521-523 and Aeon leaving and
+  returning to the table before Phill goes back to Minaga.
+  FE2 opening: TX-ROOT-20261201-003 messages 1-6 (New Canon source 1-6). Messages 2 and 4 recap the
+  Aeon / Derek-A / Derek-1 / Derek-I / screening-room material and message 5 is the pasted Morenaga
+  relational-thread excerpt, which matches the boundary this gap describes.
+  Limits: the boundary is proven by the FE2 recap, not by byte adjacency, and the exports note
+  uncaptured replies, so an uncaptured turn between Flirt eve source 797 and New Canon source 1 is not
+  excluded. Retrieval should use these packages; the old receipts remain history. Source repair does
+  not itself complete long-term canon sync; the seg-121 stat-block question (09_Open_Questions Q6) is unchanged.

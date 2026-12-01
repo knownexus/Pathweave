@@ -123,6 +123,8 @@ This item is **not a question Phill can answer** — it is a documented, permane
 
 **Recommendation:** No action is possible unless Phill has independently preserved the original "FE2"/"Flirt Eve" chat transcripts outside of what was supplied for this archival project. If such transcripts exist, they could in principle be supplied and re-extracted; absent that, this gap should be treated as permanent.
 
+
+**UPDATE (2026-12-01, source repair only):** exact exports of the missing material were supplied and packaged. The Aeon conversation and the Derek-A / Derek-1 / Derek-I distinction are at `TX-ROOT-20261201-001` messages 502–531 (the distinction at 521–523, with Aeon leaving and returning), and the FE2 opening (Morenaga excerpt plus recap of that material) is at `TX-ROOT-20261201-003` messages 1–6. `GAP-ROOT-20261010-001` is now `resolved`; the "cannot be filled" status and recommendation above describe the repo before this source was supplied. The boundary is proven by the FE2 recap, not byte adjacency. This update does not promote any story fact into canon and does not change Q6.
 ---
 
 ## Section 3: Known, permanent, unrecoverable gap (end of continuation export 2, turn 90)

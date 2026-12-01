@@ -15,9 +15,9 @@
 | 005 | `TX-ROOT-20261020-003` | 2026-10-20 | Sealed live spool 12_LIVE_RAW_TRANSCRIPT_PART3.md | 3 retained messages in 1 shard(s); sealed rotated live spool; GAP receipts inside are provenance only; semantic index done |
 | 006 | `TX-ROOT-20261020-004` | 2026-10-20 | Sealed live spool 12_LIVE_RAW_TRANSCRIPT.md | 5 retained messages in 1 shard(s); sealed rotated live spool; GAP receipts inside are provenance only; semantic index done |
 | 007 | `TX-ROOT-20261130-001` | 2026-11-30 | Branch Branch Roleplay as Mira (messages 1485-1732 of 1732) | 248 retained messages in 3 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 008 | `TX-ROOT-20261201-001` | 2026-12-01 | Flirt eve (messages 267-797 of 797) | 531 retained messages in 6 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 008 | `TX-ROOT-20261201-001` | 2026-12-01 | Flirt eve (messages 267-797 of 797) | 531 retained messages in 6 shard(s); auto-imported export; 0 immediate repeats removed; fills `GAP-ROOT-20261010-001`; semantic index pending (`[[sync]]`) |
 | 009 | `TX-ROOT-20261201-002` | 2026-12-01 | Foxes and butterflies (messages 1159-1166 of 1166) | 8 retained messages in 1 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
-| 010 | `TX-ROOT-20261201-003` | 2026-12-01 | New Canon (messages 1-448 of 1414) | 448 retained messages in 5 shard(s); auto-imported export; 0 immediate repeats removed; semantic index pending (`[[sync]]`) |
+| 010 | `TX-ROOT-20261201-003` | 2026-12-01 | New Canon (messages 1-448 of 1414) | 448 retained messages in 5 shard(s); auto-imported export; 0 immediate repeats removed; fills `GAP-ROOT-20261010-001`; semantic index pending (`[[sync]]`) |
 
 Resolve each package through `transcripts/packages.yaml`, then read that package's `manifest.yaml`. The manifest is the source-of-truth for normalized payload filenames, original/legacy paths, ordering, byte sizes and integrity metadata.
 
@@ -43,11 +43,11 @@ Do **not** append to the compatibility spool. New exact live transcript evidence
 - Each verified capture is immediate exact transcript evidence.
 - `.github/workflows/import_transcripts.yml` asynchronously promotes unregistered captures into stable `TX-*` retrieval packages with `semantic_index: pending`; this does not rewrite the `CAP-*` source.
 
-## Structured unresolved gaps
+## Structured gaps
 
 | Gap ID | Status | Meaning |
 |---|---|---|
-| `GAP-ROOT-20261010-001` | unresolved | recovered Mira source does not contain the Flirt Eve → FE2 transition |
+| `GAP-ROOT-20261010-001` | **resolved by `TX-ROOT-20261201-001`** | formerly missing Flirt Eve → FE2 transition: Aeon / Derek-A / Derek-1 / Derek-I material at `TX-ROOT-20261201-001` messages 502–531, FE2 opening at `TX-ROOT-20261201-003` messages 1–6 (boundary by FE2 recap; see gap record for limits) |
 
 The frozen ROOT spool also retains its historical explicit GAP marker for the uncaptured OOC instruction-editing span at the migration boundary. Do not reconstruct that missing text from memory.
 

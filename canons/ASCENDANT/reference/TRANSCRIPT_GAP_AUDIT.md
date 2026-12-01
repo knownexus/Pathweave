@@ -29,7 +29,7 @@ The October audit described one repaired and three unresolved records at that ti
 
 | GAP | Classification | Current evidence | Retrieval rule |
 |---|---|---|---|
-| `GAP-ROOT-20261010-001` | **GENUINELY MISSING** | Recovered Mira package does not contain the `Flirt Eve`→`FE2` transition. The structured record remains `unresolved`. | Do not substitute chapter prose, summaries, canon state, or inferred Morenaga/Aeon/Derek material for the missing literal transcript. Exact source only can close. |
+| `GAP-ROOT-20261010-001` | **REPAIRED; historical receipt SUPERSEDED for retrieval** | Structured record is `resolved` by immutable exact packages `TX-ROOT-20261201-001` (messages 502–531: Aeon conversation, Derek-A/Derek-1/Derek-I, Aeon leaving/returning) and `TX-ROOT-20261201-003` (messages 1–6: FE2 opening with the Morenaga excerpt and recap). Boundary is proven by the FE2 recap, not byte adjacency; uncaptured-reply notices in the exports mean an unseen turn is not excluded. | Retrieve the exact packages/shards; do not use the old `GENUINELY MISSING` receipt. Source repair does **not** itself complete long-term canon sync; callback indexing is `semantic_index: pending`. |
 
 ## Former apparent gaps that are not current structured unresolved gaps
 

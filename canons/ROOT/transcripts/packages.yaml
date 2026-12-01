@@ -57,4 +57,4 @@ active_spool:
 gaps:
   - id: GAP-ROOT-20261010-001
     path: transcripts/gaps/GAP-ROOT-20261010-001.yaml
-    status: unresolved
+    status: resolved
