@@ -3184,3 +3184,43 @@ Question: Does the principle behind the governance charter (a rule that depends 
 Result: [Sigils of Living Connection] evolves into the Sacred [Covenants of Living Connection], allowing a maker to build distributed authority in which they lack unilateral power; a governance test returns "INSUFFICIENT GOVERNANCE AUTHORITY."
 Tags: #covenants #governance #skill-evolution #vex
 
+## EXP-ASC-0331 — The Bloodline eats a hangover
+Start: TX-ROOT-20261201-003 canons/ROOT/transcripts/sessions/2026-12-01/TX-ROOT-20261201-003/shard-003_messages-0201-0300.md msg 0205 — "Okay then... *I take a deep breath BADUM apparently I'm adapting to"
+End:   TX-ROOT-20261201-003 canons/ROOT/transcripts/sessions/2026-12-01/TX-ROOT-20261201-003/shard-003_messages-0201-0300.md msg 0206 — "You inhale. Deeply. Which is a mistake for approximately half a second."
+Chapter: chapters/Chapter_41_What_Curiosity_Might_Override.md § Morning
+Kind: ability-test · Status: completed · Who: Phill; Mira, Blue
+Location: Nevermore City inn, Floor 75
+Question: Does [Sovereign of the Hunt] adapt Phill to a hangover as it does to other hostile environments?
+Result: Yes: it treats the hangover as a hostile environment and adapts (the pain is filtered rather than removed); Phill suspects alcohol will work less well afterward.
+Tags: #bloodline #sovereign-of-the-hunt #hangover
+
+## EXP-ASC-0332 — Stepping onto a relationship to cross a room
+Start: TX-ROOT-20261201-003 canons/ROOT/transcripts/sessions/2026-12-01/TX-ROOT-20261201-003/shard-003_messages-0201-0300.md msg 0209 — "*they walk out of the room and my head just feels empty. Not sure"
+End:   TX-ROOT-20261201-003 canons/ROOT/transcripts/sessions/2026-12-01/TX-ROOT-20261201-003/shard-003_messages-0201-0300.md msg 0210 — "The world folds oddly. Not through shadow. Not through distance."
+Chapter: chapters/Chapter_41_What_Curiosity_Might_Override.md § The Conversation
+Kind: ability-test · Status: completed · Who: Phill; Jake
+Location: Nevermore City inn, Floor 75
+Question: Can Phill arrive at a person by stepping onto the connection to them, instead of through shadow or distance?
+Result: He appears in the chair opposite Jake through the relationship alone; he later says he has had relational transport for a while (the hat deliveries), and Minaga reads the relationship as sufficient to define where "there" is.
+Tags: #covenants #relational-transport #jake
+
+## EXP-ASC-0333 — Cosmetic intent in a tapped chest and a vial
+Start: TX-ROOT-20261201-003 canons/ROOT/transcripts/sessions/2026-12-01/TX-ROOT-20261201-003/shard-003_messages-0201-0300.md msg 0241 — "*i walk over to Jakes chest, tap it lightly, look at him, and walk"
+End:   TX-ROOT-20261201-003 canons/ROOT/transcripts/sessions/2026-12-01/TX-ROOT-20261201-003/shard-003_messages-0201-0300.md msg 0254 — "You sigh dramatically and look at Jake."
+Chapter: chapters/Chapter_41_What_Curiosity_Might_Override.md § Loot, Finally Remembered
+Kind: experiment · Status: completed · Who: Phill; Jake, Blue; Billy and Morenaga observing
+Location: Nevermore City entrance, Floor 75
+Question: Can a drop of intent placed by touch change how an item looks without changing what it does?
+Result: Jake's chest and its contents turn pink with no effect on function; a pink vial is turned Blue's hair blue; "moving" the pink instead of removing it carries it into Jake's hair and equipment.
+Tags: #intent #cosmetic #jake #blue
+
+## EXP-ASC-0334 — Touch one place, mark another: the lower-back tattoo
+Start: TX-ROOT-20261201-003 canons/ROOT/transcripts/sessions/2026-12-01/TX-ROOT-20261201-003/shard-003_messages-0201-0300.md msg 0289 — "*i never agreed to only touch the area I imprint, that would have been a"
+End:   TX-ROOT-20261201-003 canons/ROOT/transcripts/sessions/2026-12-01/TX-ROOT-20261201-003/shard-003_messages-0201-0300.md msg 0292 — "Villy sees the touch land on Jake’s stomach."
+Chapter: chapters/Chapter_42a_Sylphie.md § Seventy-Five Percent
+Kind: ability-test · Status: completed · Who: Phill; Jake; Villy (watching)
+Location: Nevermore City, Floor 75
+Question: Can Phill's intent be delivered through one contact point and manifest at another?
+Result: A touch on Jake's stomach produces the tattoo on his lower back while Jake guards the wrong approach; Villy compares it to how Phill fought him.
+Tags: #intent #delivery #tattoo-wager #jake
+
