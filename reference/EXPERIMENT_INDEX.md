@@ -260,6 +260,8 @@ Result: Far more faithfully than Blue's prototype expected (cognition intact). L
 Tags: #collar #artemis #embodiment #consent
 
 ## EXP-ASC-0025 — Phill's thread offered to Nevermore (the tether)
+Start: TX-ROOT-20261201-001 canons/ROOT/transcripts/sessions/2026-12-01/TX-ROOT-20261201-001/shard-002_messages-0101-0200.md msg 0169 — "*i hesitated, then returned to human form. I looked at Nevermore and h"
+End:   TX-ROOT-20261201-001 canons/ROOT/transcripts/sessions/2026-12-01/TX-ROOT-20261201-001/shard-002_messages-0101-0200.md msg 0178 — "Nevermore’s expression softened at that.  Not much.  But enough.  She"
 Chapter: chapters/Chapter_30c_Hubris.md § The Tether — "Phill answered that he had no stake in her staying or leaving — his Pa"
      to: chapters/Chapter_30c_Hubris.md § The Way Out — "Nevermore opened a normal portal and told him, simply, to go — 'Hunt."
 Kind: proposal · Status: ongoing · Who: Phill, Nevermore (Eve)
@@ -269,6 +271,8 @@ Result: Nevermore considered it seriously and built the tether; the long project
 Tags: #eve #nevermore #threads
 
 ## EXP-ASC-0026 — Jake's butterfly form nears permanence
+Start: TX-ROOT-20261201-001 canons/ROOT/transcripts/sessions/2026-12-01/TX-ROOT-20261201-001/shard-002_messages-0101-0200.md msg 0179 — "The situation is under review *i smiled* *and with a quick step forwar"
+End:   TX-ROOT-20261201-001 canons/ROOT/transcripts/sessions/2026-12-01/TX-ROOT-20261201-001/shard-002_messages-0101-0200.md msg 0200 — "By the time the party reached the floor exit, the screening room had r"
 Chapter: chapters/Chapter_37_The_Idiots.md § The Reversion — "Flutter was still trying to murder Phill's face when the System appear"
      to: chapters/Chapter_37_The_Idiots.md § The Reversion — "Flutter was still trying to murder Phill's face when the System appear"
 Kind: ability-test · Status: completed · Who: Jake; Phill
@@ -3311,3 +3315,36 @@ Location: Nevermore, House of the Architect workshop
 Question: Does Blue's prototype VEX-β collar let a second person take an adaptive vulpine morphology with consent?
 Result: Young Artemis consents (YES/NO prompt) and transforms; the System logs initial status. The prototype's instinct controls prove an afterthought, leading to the instinct episode (see EXP-ASC-0024). Source is condensed reading.
 Tags: #collar #vex-beta #artemis #consent
+
+## EXP-ASC-0343 — Improved Vex collar: Mira's Coalition activation
+Start: TX-ROOT-20261201-001 canons/ROOT/transcripts/sessions/2026-12-01/TX-ROOT-20261201-001/shard-002_messages-0101-0200.md msg 0103 — "*a system notification appears in from of Mira 'Vex has invited you to"
+End:   TX-ROOT-20261201-001 canons/ROOT/transcripts/sessions/2026-12-01/TX-ROOT-20261201-001/shard-002_messages-0101-0200.md msg 0106 — "Blue was still talking when Mira pressed ACTIVATE.  The collar answere"
+Chapter: chapters/Chapter_29b_The_Coalition_of_Independent_Foxes.md § Population Expansion
+     to: chapters/Chapter_29b_The_Coalition_of_Independent_Foxes.md § Population Expansion
+Kind: experiment · Status: completed · Who: Phill (as Vex), Mira; Blue watching
+Location: Nevermore, House of the Architect workshop
+Question: Does the collar, rebuilt with improved instinct suppression, transform a consenting wearer cleanly?
+Result: Mira consents and activates it; the transformation is clean, with Dynamic Instinct Governor and Embodiment Depth integrated, unlike Artemis's rough prototype. Source is condensed reading.
+Tags: #collar #mira #embodiment #consent
+
+## EXP-ASC-0344 — Blue-edition collar: identity source is the wearer
+Start: TX-ROOT-20261201-001 canons/ROOT/transcripts/sessions/2026-12-01/TX-ROOT-20261201-001/shard-002_messages-0101-0200.md msg 0113 — "*i rapidly assemble the blue edition.* *back to minaga*  ---"
+End:   TX-ROOT-20261201-001 canons/ROOT/transcripts/sessions/2026-12-01/TX-ROOT-20261201-001/shard-002_messages-0101-0200.md msg 0114 — "Back in the screening room, Minaga was staring at the viewing pane wit"
+Chapter: chapters/Chapter_29b_The_Coalition_of_Independent_Foxes.md § Population Expansion
+     to: chapters/Chapter_29b_The_Coalition_of_Independent_Foxes.md § Population Expansion
+Kind: experiment · Status: completed · Who: Blue, Phill
+Location: Nevermore, House of the Architect workshop
+Question: Can Blue assemble her own collar so that the morphology references the subject's own self-expression and not an external definition?
+Result: She assembles it rapidly; the System logs subject identity source as Blue, external support as non-definitional. Source is condensed reading.
+Tags: #collar #blue #identity
+
+## EXP-ASC-0345 — Naming Hubris and its soulbinding
+Start: TX-ROOT-20261201-001 canons/ROOT/transcripts/sessions/2026-12-01/TX-ROOT-20261201-001/shard-002_messages-0101-0200.md msg 0147 — "*the bow urges Jake for a name, once it receives one, all the equipmen"
+End:   TX-ROOT-20261201-001 canons/ROOT/transcripts/sessions/2026-12-01/TX-ROOT-20261201-001/shard-002_messages-0101-0200.md msg 0152 — "Jake stared at the two options for another few seconds.  FOX  BUTTERFL"
+Chapter: chapters/Chapter_30b_Hubris.md § Hubris
+     to: chapters/Chapter_30b_Hubris.md § Hubris
+Kind: ability-test · Status: completed · Who: Jake, Phill
+Location: Nevermore, House of the Architect workshop
+Question: Does naming the completed bow reveal and activate its equipment effects, and can it be soulbound without creating dependency?
+Result: Jake names it Hubris; the last concealed layer settles, soulbinding is offered and the link survives his butterfly transformation. Source is condensed reading; equipment effects are stat-sensitive.
+Tags: #hubris #jake #soulbinding #equipment
