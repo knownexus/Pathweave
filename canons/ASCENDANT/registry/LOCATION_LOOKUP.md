@@ -6,7 +6,7 @@
 
 | Body | Label | Location | Path | Mode |
 |---|---|---|---|---|
-| `BODY-bill` | Phill – Bill | `LOC-valhal-tavern` | Valhal > the Valhal tavern | independent |
+| `BODY-bill` | Phill – Bill | `LOC-hearth-hall-courtyard-twelve` | Valhal > Hearth Hall > Courtyard Twelve | independent |
 | `BODY-valhal` | Phill – Valhal | `LOC-academy-training-grounds` | Valhal > the Valhal Academy > the Academy training grounds | paused |
 | `BODY-halvard` | Phill – Halvard | `LOC-halvards-shop` | Valhal > Halvard's shop | automated |
 | `BODY-duskleaf` | Phill – Duskleaf | `LOC-duskleaf-lab` | Duskleaf's laboratory | automated |
@@ -59,7 +59,7 @@
 | `LOC-halvards-shop` | Halvard's shop | Halvard's; Halvard's workshop; Halvard's establishment; the leatherworker's shop | Valhal > Halvard's shop | building | established | Phill – Halvard | TX-ASC-20261129-006..010 |
 | `LOC-halvards-fitting-room` | Halvard's private fitting room | the private fitting room; Halvard's private workshop; the fitting room at Halvard's | Valhal > Halvard's shop > Halvard's private fitting room | room | established | — | TX-ASC-20261129-006; -010 |
 | `LOC-hearth-hall` | Hearth Hall | Hearth Hall, Valhal; Hearth Hall, courtyard twelve lounge | Valhal > Hearth Hall | building | established | — | TX-ASC-20261125-014; Student residence five minutes from the Academy. |
-| `LOC-hearth-hall-courtyard-twelve` | Courtyard Twelve | courtyard twelve; Hearth Hall courtyard twelve | Valhal > Hearth Hall > Courtyard Twelve | area | established | — | TX-ASC-20261125-014..015; Rooms 121-124 around a shared kitchen, lounge and garden; Team Anxiety's home. |
+| `LOC-hearth-hall-courtyard-twelve` | Courtyard Twelve | courtyard twelve; Hearth Hall courtyard twelve | Valhal > Hearth Hall > Courtyard Twelve | area | established | Phill – Bill | TX-ASC-20261125-014..015; Rooms 121-124 around a shared kitchen, lounge and garden; Team Anxiety's home. |
 | `LOC-hilda-home` | Hilda's home | Hilda's house | Valhal > Hilda's home | building | established | — | TX-ASC-20261125-029..032 |
 | `LOC-kaels-workshop` | Kael's workshop | Kael's independent artificer workshop | Valhal > Kael's workshop | building | established | — | TX-ASC-20261130-004..006 |
 | `LOC-north-terrace-gardens` | North Terrace Gardens | — | Valhal > North Terrace Gardens | venue | design | — | valhal/03 |
@@ -95,7 +95,7 @@
 | `LOC-academy-common-room` | the student common room | the common room | Valhal > the Valhal Academy > the student common room | room | established | — | TX-ASC-20261125-013 |
 | `LOC-academy-teaching-garden` | the Teaching Garden | the Academy Teaching Garden | Valhal > the Valhal Academy > the Teaching Garden | area | established | — | TX-ASC-20261130-030 |
 | `LOC-valhal-restaurant` | the Valhal restaurant | a Valhal restaurant; Gudrun's restaurant | Valhal > the Valhal restaurant | venue | inferred | Phill – Umbra | TX-ASC-20261201-019..020; Where the family had lunch after the Academy martial grounds; name not stated. |
-| `LOC-valhal-tavern` | the Valhal tavern | the tavern with Valdemar | Valhal > the Valhal tavern | venue | inferred | Phill – Bill | TX-ASC-20261130-011..012; Where Valdemar, the two guards and Phill – Umbra's group drank; name not stated. |
+| `LOC-valhal-tavern` | the Valhal tavern | the tavern with Valdemar | Valhal > the Valhal tavern | venue | inferred | — | TX-ASC-20261130-011..012; Where Valdemar, the two guards and Phill – Umbra's group drank; name not stated. |
 | `LOC-verdant-crucible` | The Verdant Crucible | Verdant Crucible | Valhal > The Verdant Crucible | building | established | — | TX-ASC-20261130-008..010 |
 | `LOC-villys-divine-realm` | Villy's Divine Realm | Villy's realm; the Divine Realm | Villy's Divine Realm | realm | established | — | TX-ASC-20261124-024..026 |
 | `LOC-artemis-home` | Artemis and Phill's Divine-Realm home | Artemis's home; the Divine-Realm home | Villy's Divine Realm > Artemis and Phill's Divine-Realm home | building | established | — | reference/world/Divine_Realm_Homes.md |

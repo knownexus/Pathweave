@@ -11,7 +11,11 @@
       "CHR-jake",
       "CHR-villy",
       "CHR-valdemar",
-      "CHR-gudrun"
+      "CHR-gudrun",
+      "CHR-mira",
+      "CHR-art",
+      "CHR-artemis",
+      "CHR-eve"
     ],
     "endpoint": "TX-ASC-20261201-020#0044"
   },
@@ -1408,15 +1412,13 @@
       "threads": 2048,
       "count": 1,
       "time_rate": "1:1",
-      "location": "LOC-valhal-tavern",
+      "location": "LOC-hearth-hall-courtyard-twelve",
       "mode": "independent",
       "last_message": "TX-ASC-20261130-051 0034",
       "with": [
         "CHR-ingrid",
         "CHR-erik",
-        "CHR-lyrien",
-        "CHR-hilda",
-        "CHR-einar"
+        "CHR-lyrien"
       ]
     },
     {
@@ -1530,7 +1532,11 @@
         "CHR-jake",
         "CHR-villy",
         "CHR-valdemar",
-        "CHR-gudrun"
+        "CHR-gudrun",
+        "CHR-mira",
+        "CHR-art",
+        "CHR-artemis",
+        "CHR-eve"
       ]
     },
     {

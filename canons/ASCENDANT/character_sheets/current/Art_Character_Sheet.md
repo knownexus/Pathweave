@@ -111,3 +111,6 @@ Warm and affectionate but not soft-headed; practical about painful decisions, at
 
 ## 25 November — ALT-SYNC-20261125-160
 - Kisses Mira (Phill's blessing) after the dress; asked to arrange an introduction for Brynja, Valhal's Master of Production, through the proper channels. Callbacks 314–315.
+
+## 1 December — ALT-SYNC-20261201-172
+- Received blueberry owl gummies (animated: Winston, Reginald and others) and watched the snake nation form; at the restaurant afterwards. Callbacks 375–379.

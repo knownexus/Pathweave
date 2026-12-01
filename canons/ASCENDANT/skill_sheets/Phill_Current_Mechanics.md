@@ -124,7 +124,7 @@ Do not infer mechanics from descriptive prose when File 02 has an explicit value
 - Labels `Phill – <person or place>`; Body roster in `00_CURRENT_STATE.md`; buffered digests across time rates; focus and commands (`[[bodies]]`, `((focus Phill – X))`). Rules: `07a` §27, `control/00c` §7b.
 
 ## Update — 26 November 2026
-- Levels: Race 521 (average of Class and Profession), Class 501, Profession 541. Attributes reconciled (`02` §1.2, Reconciliation 5, 29 Nov, for [Chosen Beyond Singularity]): native 3,702,736, effective 3,762,953 (Reconciliation 4, 26 Nov: 3,597,539 / 3,657,756).
+- Levels: Race 521 (average of Class and Profession), Class 501, Profession 541. **Attributes reconciled 1 Dec (`02` §1.2, Reconciliation 6): native 3,970,069, effective 4,030,286; the 29 Nov line below is superseded.** Earlier: (`02` §1.2, Reconciliation 5, 29 Nov, for [Chosen Beyond Singularity]): native 3,702,736, effective 3,762,953 (Reconciliation 4, 26 Nov: 3,597,539 / 3,657,756).
 - Authority [Sovereignty of Choice] (mature): grants and removes levels (consent; resistance scales with the existing Records), makes constructs into living beings, gives objects inherent properties; consent governs.
 - Transcendence 11 [That Which Was Shall Be Again] restores the dead and unrealised possibilities; price severed. Race level is not independently earned.
 
@@ -135,4 +135,4 @@ Do not infer mechanics from descriptive prose when File 02 has an explicit value
 - 26 Nov: creation by assertion (Professor Ribbit, objects with inherent properties) and the bloodline craft [The Sovereign Inheritance].
 
 ## Update — 1 December 2026
-- [Desolate Arcana] → **[Sovereign Arcana of Desolation]** (Divine, by Authority); a Temporary Shadowbound Domain that restores the dead automatically; System induction of a construct; a Record-based stat elixir allowance (75,714 base points, mostly unspent). Levels unchanged (Race 521, Class 501, Profession 541); native 3,702,736, effective 3,762,953 until the gummies are reconciled (`02` §1.27).
+- [Desolate Arcana] → **[Sovereign Arcana of Desolation]** (Divine, by Authority); a Temporary Shadowbound Domain that restores the dead automatically; System induction of a construct; a Record-based stat elixir allowance (75,714 base points, mostly unspent). Levels unchanged (Race 521, Class 501, Profession 541); all the gummies were eaten and the attributes are reconciled (native 3,970,069, effective 4,030,286; `02` §1.2, Reconciliation 6).

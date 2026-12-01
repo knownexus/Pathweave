@@ -150,10 +150,10 @@ Preserved verbatim in `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20
 ## ALT-INDEX-20261201-049 — The death match, the elixir gummies and the Order plan
 **Status:** MERGED by `ALT-SYNC-20261201-172`.
 **Source:** `TX-ASC-20261201-001`..`-020` (768 msgs; callbacks 371–379). `EXP-ASC-0321`..`0332`; `FIGHT-ASC-0237`.
-- [progression] [Desolate Arcana] → [Sovereign Arcana of Desolation] (Divine, by Authority); Phill's unused stat-elixir allowance (75,714 base points, Record-based, twice conventional); fox gummies for the full 75,713 remaining points, several eaten, **§1.2 unreconciled**.
+- [progression] [Desolate Arcana] → [Sovereign Arcana of Desolation] (Divine, by Authority); Phill's unused stat-elixir allowance (75,714 base points, Record-based, twice conventional); fox gummies for the full 75,713 remaining points, all eaten (owner, 1 Dec): §1.2 Reconciliation 6 (native 3,970,069, effective 4,030,286).
 - [world] Temporary Shadowbound Domain with automatic restoration (validated on Phill and Valdemar); Phill killed Valdemar in a full-strength duel (restored); a liquorice snake inducted into the System by Authority and blessed by Villy; the Confectionery Credit economy; Reginald & Associates (Phill 20%, 30% dividends); the Order of the Malefic Viper persona plan (Mix Mix, Pew Pew, Make Make, Stab Stab, Bonk Bonk, Plan Plan; Mab Mab).
-- [bodies] Phill – Umbra is now the focus (the restaurant); Bill's team were left at the tavern (they asked to watch the fight; the export does not show them going).
-- [corrections] Owner OOC: the fight narration omitted declared skills and was rewound and redone; Phill's elixir allowance must be calculated from lore, not an illustrative figure.
+- [bodies] Phill – Umbra is now the focus (the restaurant); Bill's team had something else to do before the fight and went home (owner, 1 Dec).
+- [corrections] Owner OOC: the first fight narration omitted declared skills: only the redo (`-014` 0024 on) is canon; Phill's elixir allowance must be calculated from lore, not an illustrative figure.
 
 ## ALT-CP-20261201-081 — A Valhal restaurant; the family lunch
 **Status:** MERGED by `ALT-SYNC-20261201-172`. Endpoint: `TX-ASC-20261201-020` msg 0044 (Phill – Umbra's turn). **The only resume point.** `ALT-CP-20261130-080` is historical.
@@ -163,5 +163,5 @@ Preserved verbatim in `ledger_archive/11_LIVE_SESSION_LEDGER_THROUGH_ALT-SYNC-20
 ## ALT-SYNC-20261201-172 — Export "Test connection" (1 Dec)
 **Status:** PARTIAL. Next sequence `082`. Promoted into `00`, `01`, `02` (§1.4, §1.27), `03`, `04`, `05`, `07b`, `09`, `10`, the Phill, Umbra, Jake, Villy, Valdemar and Gudrun sheets, the skill sheets and the registry.
 **Still PARTIAL:** older transcript provenance gaps only.
-**Present:** Phill, Umbra, Jake, Villy, Valdemar and Gudrun.
+**Present:** Phill, Umbra, Jake, Villy, Valdemar, Gudrun, Mira, Art, Artemis and Eve.
 **Resume:** a Valhal restaurant; see `00_CURRENT_STATE.md` for the roster (491,520 threads, 413 bodies) and the exact endpoint.

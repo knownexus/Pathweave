@@ -94,3 +94,6 @@ Competent, proud, playful and dangerous without becoming authoritarian. Her will
 
 ## 26 November — ALT-SYNC-20261126-165
 - Knows the Authority, the Eidolon forms and the restoration Transcendence; hugged Phill in his Paradox Aspect. Callbacks 324–325.
+
+## 1 December — ALT-SYNC-20261201-172
+- Watched the duel and the domain trials; at the restaurant afterwards. Callbacks 375–379.
