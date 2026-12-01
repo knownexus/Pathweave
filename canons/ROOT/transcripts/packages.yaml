@@ -40,6 +40,7 @@ packages:
     date: 2026-12-01
     manifest: transcripts/sessions/2026-12-01/TX-ROOT-20261201-001/manifest.yaml
     semantic_index: pending
+    indexed_through: 0016
   - order: 009
     id: TX-ROOT-20261201-002
     date: 2026-12-01

@@ -238,6 +238,8 @@ Result: It accepted ugly stances honestly; the basis for [Hubris].
 Tags: #hubris #jake #crafting
 
 ## EXP-ASC-0023 — First fox transformation (Vex collar)
+Start: TX-ROOT-20261201-001 canons/ROOT/transcripts/sessions/2026-12-01/TX-ROOT-20261201-001/shard-001_messages-0001-0100.md msg 0012 — "By the third day, the joke had mostly died."
+End:   TX-ROOT-20261201-001 canons/ROOT/transcripts/sessions/2026-12-01/TX-ROOT-20261201-001/shard-001_messages-0001-0100.md msg 0014 — "The moment you pressed YES, the House accepted it."
 Chapter: chapters/Chapter_28b_Becoming_Vex.md § The First Transformation — "The change took under three seconds and felt, more than anything, like"
      to: chapters/Chapter_28b_Becoming_Vex.md § The First Transformation — "The change took under three seconds and felt, more than anything, like"
 Kind: ability-test · Status: completed · Who: Phill; Blue, party
