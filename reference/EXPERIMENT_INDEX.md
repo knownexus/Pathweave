@@ -3075,3 +3075,36 @@ Question: Will a flute made of shadow hold its form?
 Result: Phill gives Lyrien the flute; it keeps its form without any help from him; she must simply not bash it against rocks.
 Tags: #phill #lyrien #flute #gift
 Source: callback 370.
+
+## EXP-ASC-0321 — The "Derek, not chair" probe on the stranger at dinner
+Start: TX-ROOT-20261201-001 canons/ROOT/transcripts/sessions/2026-12-01/TX-ROOT-20261201-001/shard-006_messages-0500-0531.md msg 0512 — "*i smile* the seat is not taken, you're welcome to sit as far"
+End:   TX-ROOT-20261201-001 canons/ROOT/transcripts/sessions/2026-12-01/TX-ROOT-20261201-001/shard-006_messages-0500-0531.md msg 0513 — "The stranger looked around the table first."
+Chapter: chapters/Chapter_38_The_Watchmaker.md § Is This Seat Taken
+Kind: experiment · Status: completed · Who: Phill; the stranger (Aeon); Mira, Jake, Blue, Billy, Morenaga, Young Artemis
+Location: Fifteenth City Floor restaurant, Nevermore
+Question: How much does the stranger who sat at the table already know about Phill?
+Result: Phill said "Derek" instead of "chair"; the stranger answered "Assuming Derek has a cup holder by then," proving he had watched; Jake then identified him as Aeon Clok.
+Tags: #aeon #derek #nevermore #probe
+
+## EXP-ASC-0322 — Derek's persistence: restoration, forks and merger (Derek-A, Derek-1, Derek-I)
+Start: TX-ROOT-20261201-001 canons/ROOT/transcripts/sessions/2026-12-01/TX-ROOT-20261201-001/shard-006_messages-0500-0531.md msg 0514 — "I'm unfortunately going to have to be a bit rude and answer your"
+End:   TX-ROOT-20261201-001 canons/ROOT/transcripts/sessions/2026-12-01/TX-ROOT-20261201-001/shard-006_messages-0500-0531.md msg 0523 — "Aeon’s eyes narrowed slightly. Not in disagreement."
+Chapter: chapters/Chapter_38_The_Watchmaker.md § Derek
+     to: chapters/Chapter_38_The_Watchmaker.md § Derek-1, Not Derek-B
+Kind: research · Status: completed · Who: Phill, Aeon; Mira, Jake, Blue, Billy, Morenaga, Young Artemis
+Location: Fifteenth City Floor restaurant, Nevermore
+Question: Does a mana construct that is repeatedly rebuilt, restored by others, forked or merged keep its identity, and what should the resulting branches be called?
+Result: Phill lent Derek persistence by iterative improvement; a restoration counts as Derek only with provenance and intent aimed at Derek; two simultaneous restorations are both Derek until their histories diverge; the branches are Derek-A and Derek-1 and their merger is Derek-I with more provenance, not less.
+Tags: #derek #aeon #identity #continuity
+
+## EXP-ASC-0323 — Aeon's multi-floor assessment of Phill
+Start: TX-ROOT-20261201-001 canons/ROOT/transcripts/sessions/2026-12-01/TX-ROOT-20261201-001/shard-006_messages-0500-0531.md msg 0503 — "The screening room did not announce Aeon’s arrival."
+End:   TX-ROOT-20261201-001 canons/ROOT/transcripts/sessions/2026-12-01/TX-ROOT-20261201-001/shard-006_messages-0500-0531.md msg 0509 — "Villy took several seconds to recover."
+Chapter: chapters/Chapter_38_The_Watchmaker.md § The Watchmaker Arrives
+     to: chapters/Chapter_38_The_Watchmaker.md § Permission First
+Kind: assessment · Status: completed · Who: Aeon; Villy, Minaga, Valdemar, Artemis, the Wyrmgod (watching Phill and the party)
+Location: Nevermore screening room
+Question: Does Phill's pattern of questioning premises persist when no breakthrough is available, when he is refused, and when he rests?
+Result: Aeon watches several floors, the Labyrinth chair archive, the Grand Champion and mirror fights, the Derek identification, the Jake plaque incident and a deliberately restful dinner; he concludes Phill values continuity over consistency and can stop, and he accepts the Wyrmgod's conditions (no divine pressure, no unsolicited Blessing invitation).
+Tags: #aeon #assessment #patience #consent
+
