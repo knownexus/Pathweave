@@ -3,16 +3,16 @@
 schema: pathweave-live-capture-manifest/v2
 canon: ASCENDANT
 capture_root: canons/ASCENDANT/transcripts/live/captures
-next_sequence: 178
-total_captures: 141
-total_messages: 2346
+next_sequence: 179
+total_captures: 142
+total_messages: 2366
 last_capture:
-  id: CAP-ASC-20261201-000177
-  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261201-000177.md
-  sha256: 0ffb2dd0fd176e6ed7bae89a3b5fe3ec07672e6e98c814c4a7f298c6674cfe40
-  message_count: 22
+  id: CAP-ASC-20261201-000178
+  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261201-000178.md
+  sha256: 920d3274e7597b055e12468468b5667edd6767f2178025efbf8a45a6ab2954f8
+  message_count: 20
   overlap_with_previous: 0
 last_message:
   role: USER
-  starts: "sure thing Test test"
-  ends: "sure thing Test test"
+  starts: "*i start by drawing a rudimentary collection array, then around it i draw 3 more basic channeling arrays, making sure to only overlap them in the center, over t"
+  ends: " middle. and allow them to naturally draw from the collection array, Then i place a crystal at the point of each channeling array, and activate the whole array*"
