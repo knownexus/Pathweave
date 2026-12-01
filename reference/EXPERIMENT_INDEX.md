@@ -287,6 +287,8 @@ Result: All stages passed cleanly; she chose Independent anchoring and became a 
 Tags: #blue #unique-lifeform #truesoul #consent
 
 ## EXP-ASC-0028 — Sealing a Transcendence charge into an item
+Start: TX-ROOT-20261201-003 canons/ROOT/transcripts/sessions/2026-12-01/TX-ROOT-20261201-003/shard-002_messages-0101-0200.md msg 0139 — "*2 weeks pass with only occasional breaks to hang out with my friends"
+End:   TX-ROOT-20261201-003 canons/ROOT/transcripts/sessions/2026-12-01/TX-ROOT-20261201-003/shard-002_messages-0101-0200.md msg 0142 — "You stop thinking like a C-grade craftsman."
 Chapter: chapters/Chapter_40a_Vex_Council.md § The Transcendent Charge — "Two weeks passed, with only occasional breaks, before the hat was near"
      to: chapters/Chapter_40a_Vex_Council.md § A Path Item — "Rather than stop there, Phill pushed further, deliberately trying to m"
 Kind: experiment · Status: completed · Who: Phill, Villy
@@ -3140,4 +3142,45 @@ Location: Fifteenth City Floor restaurant, Nevermore
 Question: Does asking the System out loud whether an existing achievement qualifies for a title cause it to be recognized?
 Result: Yes for most queries: [Namer of the Unique], [Long-Suffering Companion], [Catalyst of the Unbound Legacy], [Challenger of Primordials], [Comforting Friend], and the Wyrmgod's [Long-Suffering Administrator]; Valdemar's contribution is recognized but its reward withheld until the manuscript is published; some queries (a ban, "complete set" requirements) return nothing or a refusal to disclose.
 Tags: #titles #system #records #jake
+
+## EXP-ASC-0327 — Sending a hat to Minaga through the observer relationship
+Start: TX-ROOT-20261201-003 canons/ROOT/transcripts/sessions/2026-12-01/TX-ROOT-20261201-003/shard-002_messages-0101-0200.md msg 0117 — "*I make the hat, and finding the connection that resonates most with my"
+End:   TX-ROOT-20261201-003 canons/ROOT/transcripts/sessions/2026-12-01/TX-ROOT-20261201-003/shard-002_messages-0101-0200.md msg 0118 — "You finish the last stitch and turn the hat over in your hands."
+Chapter: chapters/Chapter_40a_Vex_Council.md § Minaga's Hat and the First Sympathetic Transfer
+Kind: ability-test · Status: completed · Who: Phill; Minaga, the Wyrmgod, Aeon (screening room)
+Location: Fifteenth City Floor, Nevermore
+Question: Can [Sigils of Living Connection] deliver a crafted object to an intended recipient outside the dungeon without a physical route?
+Result: Yes: the existing participant-observer relationship served as the endpoint reference ("fwip"), without administrative access or Morenaga's old pathway.
+Tags: #sigils #minaga #transfer #hat
+
+## EXP-ASC-0328 — Recalling and revising the Minaga hat with a consent-gated update
+Start: TX-ROOT-20261201-003 canons/ROOT/transcripts/sessions/2026-12-01/TX-ROOT-20261201-003/shard-002_messages-0101-0200.md msg 0123 — "*I focus on the connection between myself and the creator and the hat."
+End:   TX-ROOT-20261201-003 canons/ROOT/transcripts/sessions/2026-12-01/TX-ROOT-20261201-003/shard-002_messages-0101-0200.md msg 0126 — "You don’t just patch in the requested feature. You revise the architecture."
+Chapter: chapters/Chapter_40a_Vex_Council.md § Minaga's Hat and the First Sympathetic Transfer
+Kind: ability-test · Status: completed · Who: Phill; Minaga
+Location: Fifteenth City Floor, Nevermore
+Question: Can Phill pull a delivered item back for a requested change and return it with optional extras the recipient may decline?
+Result: Bearer authority blocks a forced recall; the revision returns with the requested "LABYRINTH" response plus optional contextual responses behind a Yes/No prompt that unravels the extras if declined.
+Tags: #sigils #consent #minaga #hat
+
+## EXP-ASC-0329 — Vex Profiles: opt-in accounts, a moderator and observer-blurred messaging
+Start: TX-ROOT-20261201-003 canons/ROOT/transcripts/sessions/2026-12-01/TX-ROOT-20261201-003/shard-002_messages-0101-0200.md msg 0167 — "*I send out an announcement, promoting Vex Profiles. Personal accounts,"
+End:   TX-ROOT-20261201-003 canons/ROOT/transcripts/sessions/2026-12-01/TX-ROOT-20261201-003/shard-002_messages-0101-0200.md msg 0178 — "You don’t touch the role selector. Instead, you open a proper invitation."
+Chapter: chapters/Chapter_40b_Vex_Council.md § Vex Profiles
+     to: chapters/Chapter_40b_Vex_Council.md § Eve Joins, and So Does Moderation
+Kind: demonstration · Status: completed · Who: Phill, Eve; Minaga, the Wyrmgod (screening room)
+Location: Fifteenth City Floor, Nevermore
+Question: Can an optional participant-created platform with accounts, messaging and moderation run inside Nevermore without becoming coercive or readable by observers?
+Result: Eve allows Nevermore-wide distribution under conditions (opt-in, no progression link, working blocks and deletion, no hidden transport); a moderator role is offered rather than assigned, and private messages are blurred from the observer feed.
+Tags: #vex-profiles #eve #privacy #moderation
+
+## EXP-ASC-0330 — The drunk skill evolution: Sigils to Covenants of Living Connection
+Start: TX-ROOT-20261201-003 canons/ROOT/transcripts/sessions/2026-12-01/TX-ROOT-20261201-003/shard-002_messages-0101-0200.md msg 0193 — "Wait I just remembered something REEEEEALLY important! *everyone sees me"
+End:   TX-ROOT-20261201-003 canons/ROOT/transcripts/sessions/2026-12-01/TX-ROOT-20261201-003/shard-002_messages-0101-0200.md msg 0194 — "You get as far as: Phill: “Wait. I just remembered something"
+Chapter: chapters/Chapter_40b_Vex_Council.md § Drunk, and Remembering the Point
+Kind: ability-test · Status: completed · Who: Phill; Eve, Minaga, the party
+Location: Fifteenth City Floor, Nevermore
+Question: Does the principle behind the governance charter (a rule that depends on the powerful obeying it is not a limit) survive intoxication as a skill change?
+Result: [Sigils of Living Connection] evolves into the Sacred [Covenants of Living Connection], allowing a maker to build distributed authority in which they lack unilateral power; a governance test returns "INSUFFICIENT GOVERNANCE AUTHORITY."
+Tags: #covenants #governance #skill-evolution #vex
 
