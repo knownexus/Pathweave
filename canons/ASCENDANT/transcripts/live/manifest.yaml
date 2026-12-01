@@ -3,16 +3,16 @@
 schema: pathweave-live-capture-manifest/v2
 canon: ASCENDANT
 capture_root: canons/ASCENDANT/transcripts/live/captures
-next_sequence: 176
-total_captures: 139
-total_messages: 2308
+next_sequence: 177
+total_captures: 140
+total_messages: 2324
 last_capture:
-  id: CAP-ASC-20261201-000175
-  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261201-000175.md
-  sha256: 5371d208d1829645aa5da72cf0bd0320a4ed6612bac6a4629c56dd2f71ea3ea3
-  message_count: 19
+  id: CAP-ASC-20261201-000176
+  path: canons/ASCENDANT/transcripts/live/captures/CAP-ASC-20261201-000176.md
+  sha256: 950875960cfdad034a27ecba2f7a5be1475288876ad37a862d7925bf2e035285
+  message_count: 16
   overlap_with_previous: 0
 last_message:
   role: USER
-  starts: "*i laugh and follow along*"
-  ends: "*i laugh and follow along*"
+  starts: "Less restoration, more a desire to fix things and help I don't like people getting hurt, or knowledge being lost forever I think that lead to me acquiring it"
+  ends: "Less restoration, more a desire to fix things and help I don't like people getting hurt, or knowledge being lost forever I think that lead to me acquiring it"
