@@ -1273,3 +1273,27 @@ From the owner-designated canonical transcript `TX-ASC-20261022-001` (callback c
 - **Gudrun's three struggling establishments** (an enchanting workshop, an artificer, a young craftsmen's collective) to meet as a craftsman first; Valdemar's drinks tab.
 - **Halvard** will pursue the Mantle's membrane-boundary upgrade; the Raiment of the Sovereign Thread (62% of its inscription capacity free) is unbought; Phill is weighing buying or making A-grade gear.
 - Applied: [Chosen Beyond Singularity] is in Phill's attribute totals (`02` §1.2 Reconciliation 5).
+
+## Additions — ALT-SYNC-20261130-170
+- **Kael:** a budget figure in two or three days; Phill's visit; the construction-system alchemy workshop idea; the multi-environment propulsion boot study.
+- **Edric:** regular sessions; the restrictive supplier agreements still to be examined; Sera's universal charging point.
+- **The cooperative:** how the 50bn MC fund is managed; the revolving research fund idea; Orin's discs and Taren and Lysa's adaptive armour.
+- **[Continuity Reagent]:** the three volumes with Marielle; a copy of Volume III for Duskleaf and Meira; Villy wants to see Phill's research library and what the 400 bodies found.
+- **Hadrik's party:** a return visit, their team-leader decision and a possible further spar.
+- **Team Anxiety:** Einar's instruments in three days (the rental ends then; remaining shares 6,300 MC for Bill's share per the deal); Bill's 16:30 return to the mana-theory department; a new Bill-only pattern-recognition skill; archery with Lyrien tomorrow morning; Maera's assistant role; Erik's and Ingrid's medical packs; a possible stabbing-practice joke on Ingrid.
+- **Halvard:** the "Armour of Physics Fuckery" commission (8bn MC deposit still unpaid); Phill – Halvard has a proper workspace.
+
+## Additions — ALT-SYNC-20261130-171
+- **Hilda and Lyrien:** Hilda's conversation with Bill about Lyrien and what comes next; Lyrien's feelings (attraction, no reciprocity); Lyrien does not know Bill is Phill.
+- **Iona Stoneleaf and Ingrid:** (no outside expert was available at the department, owner 30 Nov) Iona's hundreds of questions and the planned extracurricular on mana frequencies; Ingrid's Artifice Studio session to have Bill read frequencies.
+- **Happy Hops:** one experimental batch, modest budget (Lyrien hops, Bill recipes, Ingrid equipment); ask Valdemar about brewing; the instructor's cultivation research with Bill and Lyrien (two taps before harvesting).
+- **Anxious Melody:** learning more songs, touring taverns, Gudrun's travelling ensemble idea, Hilda's harp, Einar's workshop duets, Jake and Dina (Jake will ask her to meet Bill), a possible song commission from Villy; the rentals end in three days and Einar's instruments are due.
+- **Phill and Bill at the same table:** neither Erik, Ingrid nor Lyrien know they are the same person.
+
+## Additions — ALT-SYNC-20261201-172
+- **Order of the Malefic Viper in disguise:** the party (Mix Mix, Pew Pew, Make Make, Stab Stab, Bonk Bonk, Plan Plan), the passing-grade challenge, the relational conditions on Jake and Villy, the anniversary celebration, Phill's instructor body with the party's memory removed, and the agreement on how the experiment ends.
+- **Gummies:** all eaten (`02` §1.2 Reconciliation 6); distributing sweets to Mira, Art, Artemis and Eve.
+- **Confectionery economy:** Reginald & Associates (20%, 30% dividends), the liquorice snake nation and its trade clause, a possible blessing and E-grade evolution of the inducted snake.
+- **Fights:** Phill wants Villy, Umbra, Aeon and Eversmile; a rematch with Valdemar; the temporal-magic idea.
+- **Academy:** the guest lecture offer; the martial class's students; Jake's katar lesson with Bill.
+- **Oras:** meeting the Void being and selling information about himself.

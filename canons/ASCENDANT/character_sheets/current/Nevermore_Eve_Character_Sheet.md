@@ -117,3 +117,6 @@ Established Vex icon: **🏰** (`> 🏰 **Eve:** text`).
 
 ## 25 November (evening) — ALT-SYNC-20261125-161
 - Drafts the Vex Accreditation and Standards Council (VASC) charter. Callback 321.
+
+## 1 December — ALT-SYNC-20261201-172
+- Verified the domain's restoration trials, examined the animated sweets (behavioural objectives, social interaction), received books of Phill's memories with her; at the restaurant afterwards. Callbacks 375–379.

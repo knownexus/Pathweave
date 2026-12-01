@@ -229,3 +229,47 @@ characters:
     name: Halvard
     aliases: []
     sheet: character_sheets/current/Halvard_Character_Sheet.md
+  - id: CHR-edric
+    name: Edric
+    aliases: []
+    sheet: character_sheets/current/Edric_and_Sera_Character_Sheet.md
+  - id: CHR-sera
+    name: Sera
+    aliases: []
+    sheet: character_sheets/current/Edric_and_Sera_Character_Sheet.md
+  - id: CHR-kael
+    name: Kael
+    aliases: []
+    sheet: character_sheets/current/Kael_Character_Sheet.md
+  - id: CHR-taren
+    name: Taren
+    aliases: []
+    sheet: character_sheets/current/Valhal_Cooperative_Members_Character_Sheet.md
+  - id: CHR-orin
+    name: Orin
+    aliases: []
+    sheet: character_sheets/current/Valhal_Cooperative_Members_Character_Sheet.md
+  - id: CHR-marielle
+    name: Marielle
+    aliases: []
+    sheet: character_sheets/current/Valhal_Cooperative_Members_Character_Sheet.md
+  - id: CHR-hadrik
+    name: Hadrik
+    aliases: []
+    sheet: character_sheets/current/Hadriks_Party_Character_Sheet.md
+  - id: CHR-runa
+    name: Runa
+    aliases: []
+    sheet: character_sheets/current/Hadriks_Party_Character_Sheet.md
+  - id: CHR-sigrid
+    name: Sigrid
+    aliases: []
+    sheet: character_sheets/current/Hadriks_Party_Character_Sheet.md
+  - id: CHR-torven
+    name: Torven
+    aliases: []
+    sheet: character_sheets/current/Hadriks_Party_Character_Sheet.md
+  - id: CHR-einar
+    name: Einar
+    aliases: []
+    sheet: character_sheets/current/Hadriks_Party_Character_Sheet.md

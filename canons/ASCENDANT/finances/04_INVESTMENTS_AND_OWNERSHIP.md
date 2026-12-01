@@ -16,3 +16,6 @@ The authoritative agreement register is `../vex_inc/04_COMPENSATION_AND_OWNERSHI
 No loan repayment, dividend, investment purchase, equity transfer, market valuation, interest accrual or exchange is enacted by this maintenance. When actually completed, post cash in 01 and update this register in the same reconciliation. When a loan is repaid, reduce the receivable by the actual principal repaid; never count both principal and replacement cash in a total. Existing nominal legacy-Credit terms are not silently converted to MC, UC93 or VXC.
 
 Private investment cash remains in the main treasury until explicitly allocated or invested. No suggested earmarks are adopted. Corporate ownership rights are not authority to override governance, private information, or others' consent.
+
+## Reginald & Associates (1 Dec 2026, `TX-ASC-20261201-011`)
+- Phill holds a 20% ownership stake with voting rights and 30% dividends in the animated-owl consultancy **Reginald & Associates**, paid for with 80 ordinary gummies; dividends are in Confectionery Credits; no cash value is established and no MC movement occurred.

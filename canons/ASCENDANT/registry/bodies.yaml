@@ -12,20 +12,23 @@ bodies:
     threads: 2048
     count: 1
     time_rate: "1:1"
-    location: LOC-valhal-academy
+    location: LOC-hearth-hall-courtyard-twelve
     mode: independent
-    last_message: TX-ASC-20261128-018 0037
-    with: [CHR-ingrid, CHR-erik, CHR-lyrien, CHR-hilda]
+    last_message: TX-ASC-20261130-051 0034
+    with: [CHR-ingrid, CHR-erik, CHR-lyrien]
     history:
       - {cp: ALT-CP-20261125-072, location: LOC-academy-reception-hall, note: "Bill at the welcoming reception"}
       - {cp: ALT-CP-20261125-073, location: LOC-hearth-hall, note: "home after Hilda; bread proofing"}
       - {cp: ALT-CP-20261126-074, location: LOC-hearth-hall, note: "07:00 next morning; bread proofed; breakfast at 07:30"}
       - {cp: ALT-CP-20261127-075, location: LOC-academy-food-hall, note: "after Martial Foundations and Physical Cultivation, heading for the food hall"}
       - {cp: ALT-CP-20261127-076, location: LOC-hearth-hall, note: "evening in the Courtyard Twelve lounge after the date with Hilda"}
-      - {cp: ALT-CP-20261128-077, location: LOC-valhal-academy, note: "leading Team Anxiety to Path Development and System Studies"}
+      - {cp: ALT-CP-20261128-077, location: LOC-hearth-hall-courtyard-twelve, note: "leading Team Anxiety to Path Development and System Studies"}
+      - {cp: ALT-CP-20261130-079, location: LOC-hearth-hall-courtyard-twelve, note: "after chair combat, lunch and instruments with Team Anxiety and Maera's Recovery Suite class; with Erik and Lyrien at the Teaching Garden, walking to the next class (Ingrid is in another class)"}
+      - {cp: ALT-CP-20261130-080, location: LOC-hearth-hall-courtyard-twelve, note: "after the brewing class, the mana theory department, cake under the picnic tree, practice, Hearth Hall dinner and songs: Anxious Melody performs at the Valhal tavern where Phill – Umbra is; Hilda has taken Lyrien to the bar while Jake learns the bodhran"}
+      - {cp: ALT-CP-20261201-081, location: LOC-hearth-hall-courtyard-twelve, note: "Bill's team had something else to do before the death match and headed home to Courtyard Twelve (owner, 1 Dec); Hilda and Einar's whereabouts are not stated"}
   - id: BODY-valhal
     label: Phill – Valhal
-    threads: 192828
+    threads: 191804
     count: 1
     time_rate: "1:1"
     location: LOC-academy-training-grounds
@@ -34,6 +37,17 @@ bodies:
     with: [CHR-valdemar, CHR-gudrun, CHR-villy, CHR-jake, CHR-artemis, CHR-minaga]
     history:
       - {cp: ALT-CP-20261126-074, location: LOC-academy-training-grounds, note: "gifts for Valdemar and Gudrun; the Rock of Valdemar. Formerly the 100,000-thread body (Phill – Aeon / Villy and Minaga merged) that left Duskleaf; 97,952 after the temporal-alchemy split, then merged with the training-hall body (98,972) that brought Jake and Artemis out (owner, 26 Nov)"}
+  - id: BODY-halvard
+    label: Phill – Halvard
+    threads: 1024
+    count: 1
+    time_rate: "1:1"
+    location: LOC-halvards-shop
+    mode: automated
+    last_message: TX-ASC-20261130-002 0006
+    with: [CHR-halvard]
+    history:
+      - {cp: ALT-CP-20261130-079, location: LOC-halvards-shop, note: "split off at Halvard's (1,024 threads, taken from Phill – Valhal by inference) to continue the commission discussion and use Halvard's workspace"}
   - id: BODY-duskleaf
     label: Phill – Duskleaf
     threads: 2048
@@ -96,16 +110,19 @@ bodies:
     threads: 2048
     count: 1
     time_rate: "1:1"
-    location: LOC-halvards-fitting-room
+    location: LOC-valhal-restaurant
     mode: focus
-    last_message: TX-ASC-20261129-010 0037
-    with: [CHR-umbra, CHR-villy, CHR-aeon, CHR-gudrun, CHR-jake, CHR-artemis, CHR-caleb, CHR-maja, CHR-adam, CHR-mira, CHR-art, CHR-eve, CHR-novi, CHR-aven, CHR-halvard]
-    present: [CHR-phill, CHR-umbra, CHR-villy, CHR-aeon, CHR-gudrun, CHR-jake, CHR-artemis, CHR-caleb, CHR-maja, CHR-adam, CHR-mira, CHR-art, CHR-eve, CHR-novi, CHR-aven, CHR-halvard]
+    last_message: TX-ASC-20261201-020 0044
+    with: [CHR-umbra, CHR-jake, CHR-villy, CHR-valdemar, CHR-gudrun, CHR-mira, CHR-art, CHR-artemis, CHR-eve]
+    present: [CHR-phill, CHR-umbra, CHR-jake, CHR-villy, CHR-valdemar, CHR-gudrun, CHR-mira, CHR-art, CHR-artemis, CHR-eve]
     history:
       - {cp: ALT-CP-20261124-071, location: LOC-hearth-between-worlds, note: "with Umbra and Novi"}
       - {cp: ALT-CP-20261127-075, location: LOC-hearth-between-worlds, note: "the lounge after the engagement reception was interrupted"}
       - {cp: ALT-CP-20261128-077, location: LOC-valhal, note: "first public outing inside Valhal's Great Gate"}
-      - {cp: ALT-CP-20261129-078, location: LOC-halvards-fitting-room, note: "trying on the Raiment of the Sovereign Thread at Halvard's after Freya's shop; Valdemar and the gate guards still drinking"}
+      - {cp: ALT-CP-20261129-078, location: LOC-valhal-restaurant, note: "trying on the Raiment of the Sovereign Thread at Halvard's after Freya's shop; Valdemar and the gate guards still drinking"}
+      - {cp: ALT-CP-20261130-079, location: LOC-valhal-restaurant, note: "after buying the Raiment (185bn MC), the workshops of Edric, Kael and the cooperative, and the Verdant Crucible: the tavern with Valdemar and the two off-duty guards; Artemis, Aven and the rest of the family were out exploring Valhal (owner, 30 Nov)"}
+      - {cp: ALT-CP-20261130-080, location: LOC-valhal-restaurant, note: "Bill's team arrived and performed; Phill played violin and flute with them (a separate craftsman to them); settled beside Umbra"}
+      - {cp: ALT-CP-20261201-081, location: LOC-valhal-restaurant, note: "after the tavern: the Temporary Shadowbound Domain, the duel with Valdemar, the martial grounds class and lunch; Mira, Art, Artemis and Eve were at the domain and are at the restaurant too (owner, 1 Dec)"}
   - id: BODY-eve
     label: Phill – Eve
     threads: 2048
@@ -148,7 +165,8 @@ bodies:
     time_rate: "1:1"
     location: LOC-valhal-great-gate
     mode: automated
-    last_message: TX-ASC-20261128-020 0042
+    last_message: TX-ASC-20261130-018 0003
     with: []
     history:
       - {cp: ALT-CP-20261128-077, location: LOC-valhal-great-gate, note: "two 2,048-thread bodies with glaives on guard duty for the day (threads inferred as taken from Phill – Valhal)"}
+      - {cp: ALT-CP-20261130-079, location: LOC-valhal-great-gate, note: "sparred Hadrik and then his party for three rounds; the training area returned to normal and Phill – Gate 2 retook his post"}

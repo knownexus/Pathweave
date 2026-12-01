@@ -2,28 +2,22 @@
   "schema": "pathweave-scene-registry/v1",
   "canon": "ASCENDANT",
   "scene": {
-    "checkpoint": "ALT-CP-20261129-078",
-    "location_id": "LOC-halvards-fitting-room",
+    "checkpoint": "ALT-CP-20261201-081",
+    "location_id": "LOC-valhal-restaurant",
     "focus_body": "BODY-umbra",
     "present": [
       "CHR-phill",
       "CHR-umbra",
-      "CHR-villy",
-      "CHR-aeon",
-      "CHR-gudrun",
       "CHR-jake",
-      "CHR-artemis",
-      "CHR-caleb",
-      "CHR-maja",
-      "CHR-adam",
+      "CHR-villy",
+      "CHR-valdemar",
+      "CHR-gudrun",
       "CHR-mira",
       "CHR-art",
-      "CHR-eve",
-      "CHR-novi",
-      "CHR-aven",
-      "CHR-halvard"
+      "CHR-artemis",
+      "CHR-eve"
     ],
-    "endpoint": "TX-ASC-20261129-010#0037"
+    "endpoint": "TX-ASC-20261201-020#0044"
   },
   "locations": [
     {
@@ -663,6 +657,131 @@
       "path": "Valhal > the Academy bar"
     },
     {
+      "id": "LOC-edrics-workshop",
+      "name": "Edric's workshop",
+      "aliases": [
+        "Edric and Sera's workshop"
+      ],
+      "parent": "LOC-valhal",
+      "kind": "building",
+      "status": "established",
+      "source": "TX-ASC-20261130-002..004",
+      "path": "Valhal > Edric's workshop"
+    },
+    {
+      "id": "LOC-kaels-workshop",
+      "name": "Kael's workshop",
+      "aliases": [
+        "Kael's independent artificer workshop"
+      ],
+      "parent": "LOC-valhal",
+      "kind": "building",
+      "status": "established",
+      "source": "TX-ASC-20261130-004..006",
+      "path": "Valhal > Kael's workshop"
+    },
+    {
+      "id": "LOC-valhal-cooperative-hall",
+      "name": "the cooperative hall",
+      "aliases": [
+        "the enchanters' cooperative",
+        "the cooperative"
+      ],
+      "parent": "LOC-valhal",
+      "kind": "building",
+      "status": "established",
+      "source": "TX-ASC-20261130-006..008",
+      "path": "Valhal > the cooperative hall"
+    },
+    {
+      "id": "LOC-verdant-crucible",
+      "name": "The Verdant Crucible",
+      "aliases": [
+        "Verdant Crucible"
+      ],
+      "parent": "LOC-valhal",
+      "kind": "building",
+      "status": "established",
+      "source": "TX-ASC-20261130-008..010",
+      "path": "Valhal > The Verdant Crucible"
+    },
+    {
+      "id": "LOC-valhal-tavern",
+      "name": "the Valhal tavern",
+      "aliases": [
+        "the tavern with Valdemar"
+      ],
+      "parent": "LOC-valhal",
+      "kind": "venue",
+      "status": "inferred",
+      "source": "TX-ASC-20261130-011..012",
+      "note": "Where Valdemar, the two guards and Phill – Umbra's group drank; name not stated.",
+      "path": "Valhal > the Valhal tavern"
+    },
+    {
+      "id": "LOC-academy-recovery-suite",
+      "name": "the Recovery Suite",
+      "aliases": [
+        "the Recovery Suite classroom"
+      ],
+      "parent": "LOC-valhal-academy",
+      "kind": "room",
+      "status": "established",
+      "source": "TX-ASC-20261130-029",
+      "path": "Valhal > the Valhal Academy > the Recovery Suite"
+    },
+    {
+      "id": "LOC-academy-teaching-garden",
+      "name": "the Teaching Garden",
+      "aliases": [
+        "the Academy Teaching Garden"
+      ],
+      "parent": "LOC-valhal-academy",
+      "kind": "area",
+      "status": "established",
+      "source": "TX-ASC-20261130-030",
+      "path": "Valhal > the Valhal Academy > the Teaching Garden"
+    },
+    {
+      "id": "LOC-valhal-music-shop",
+      "name": "the music shop",
+      "aliases": [
+        "the music shop a couple of streets over"
+      ],
+      "parent": "LOC-valhal",
+      "kind": "venue",
+      "status": "established",
+      "source": "TX-ASC-20261130-024..028",
+      "note": "Where Bill's team tried instruments; Einar's commission was agreed at lunch nearby.",
+      "path": "Valhal > the music shop"
+    },
+    {
+      "id": "LOC-valhal-restaurant",
+      "name": "the Valhal restaurant",
+      "aliases": [
+        "a Valhal restaurant",
+        "Gudrun's restaurant"
+      ],
+      "parent": "LOC-valhal",
+      "kind": "venue",
+      "status": "inferred",
+      "source": "TX-ASC-20261201-019..020",
+      "note": "Where the family had lunch after the Academy martial grounds; name not stated.",
+      "path": "Valhal > the Valhal restaurant"
+    },
+    {
+      "id": "LOC-academy-martial-grounds",
+      "name": "the Academy martial training grounds",
+      "aliases": [
+        "the martial training grounds"
+      ],
+      "parent": "LOC-valhal-academy",
+      "kind": "area",
+      "status": "established",
+      "source": "TX-ASC-20261201-016..018",
+      "path": "Valhal > the Valhal Academy > the Academy martial training grounds"
+    },
+    {
       "id": "LOC-copper-ladle",
       "name": "The Copper Ladle",
       "parent": "LOC-hearth-quarter",
@@ -1218,6 +1337,72 @@
       "name": "Halvard",
       "aliases": [],
       "sheet": "character_sheets/current/Halvard_Character_Sheet.md"
+    },
+    {
+      "id": "CHR-edric",
+      "name": "Edric",
+      "aliases": [],
+      "sheet": "character_sheets/current/Edric_and_Sera_Character_Sheet.md"
+    },
+    {
+      "id": "CHR-sera",
+      "name": "Sera",
+      "aliases": [],
+      "sheet": "character_sheets/current/Edric_and_Sera_Character_Sheet.md"
+    },
+    {
+      "id": "CHR-kael",
+      "name": "Kael",
+      "aliases": [],
+      "sheet": "character_sheets/current/Kael_Character_Sheet.md"
+    },
+    {
+      "id": "CHR-taren",
+      "name": "Taren",
+      "aliases": [],
+      "sheet": "character_sheets/current/Valhal_Cooperative_Members_Character_Sheet.md"
+    },
+    {
+      "id": "CHR-orin",
+      "name": "Orin",
+      "aliases": [],
+      "sheet": "character_sheets/current/Valhal_Cooperative_Members_Character_Sheet.md"
+    },
+    {
+      "id": "CHR-marielle",
+      "name": "Marielle",
+      "aliases": [],
+      "sheet": "character_sheets/current/Valhal_Cooperative_Members_Character_Sheet.md"
+    },
+    {
+      "id": "CHR-hadrik",
+      "name": "Hadrik",
+      "aliases": [],
+      "sheet": "character_sheets/current/Hadriks_Party_Character_Sheet.md"
+    },
+    {
+      "id": "CHR-runa",
+      "name": "Runa",
+      "aliases": [],
+      "sheet": "character_sheets/current/Hadriks_Party_Character_Sheet.md"
+    },
+    {
+      "id": "CHR-sigrid",
+      "name": "Sigrid",
+      "aliases": [],
+      "sheet": "character_sheets/current/Hadriks_Party_Character_Sheet.md"
+    },
+    {
+      "id": "CHR-torven",
+      "name": "Torven",
+      "aliases": [],
+      "sheet": "character_sheets/current/Hadriks_Party_Character_Sheet.md"
+    },
+    {
+      "id": "CHR-einar",
+      "name": "Einar",
+      "aliases": [],
+      "sheet": "character_sheets/current/Hadriks_Party_Character_Sheet.md"
     }
   ],
   "bodies": [
@@ -1227,20 +1412,19 @@
       "threads": 2048,
       "count": 1,
       "time_rate": "1:1",
-      "location": "LOC-valhal-academy",
+      "location": "LOC-hearth-hall-courtyard-twelve",
       "mode": "independent",
-      "last_message": "TX-ASC-20261128-018 0037",
+      "last_message": "TX-ASC-20261130-051 0034",
       "with": [
         "CHR-ingrid",
         "CHR-erik",
-        "CHR-lyrien",
-        "CHR-hilda"
+        "CHR-lyrien"
       ]
     },
     {
       "id": "BODY-valhal",
       "label": "Phill – Valhal",
-      "threads": 192828,
+      "threads": 191804,
       "count": 1,
       "time_rate": "1:1",
       "location": "LOC-academy-training-grounds",
@@ -1253,6 +1437,19 @@
         "CHR-jake",
         "CHR-artemis",
         "CHR-minaga"
+      ]
+    },
+    {
+      "id": "BODY-halvard",
+      "label": "Phill – Halvard",
+      "threads": 1024,
+      "count": 1,
+      "time_rate": "1:1",
+      "location": "LOC-halvards-shop",
+      "mode": "automated",
+      "last_message": "TX-ASC-20261130-002 0006",
+      "with": [
+        "CHR-halvard"
       ]
     },
     {
@@ -1327,25 +1524,19 @@
       "threads": 2048,
       "count": 1,
       "time_rate": "1:1",
-      "location": "LOC-halvards-fitting-room",
+      "location": "LOC-valhal-restaurant",
       "mode": "focus",
-      "last_message": "TX-ASC-20261129-010 0037",
+      "last_message": "TX-ASC-20261201-020 0044",
       "with": [
         "CHR-umbra",
-        "CHR-villy",
-        "CHR-aeon",
-        "CHR-gudrun",
         "CHR-jake",
-        "CHR-artemis",
-        "CHR-caleb",
-        "CHR-maja",
-        "CHR-adam",
+        "CHR-villy",
+        "CHR-valdemar",
+        "CHR-gudrun",
         "CHR-mira",
         "CHR-art",
-        "CHR-eve",
-        "CHR-novi",
-        "CHR-aven",
-        "CHR-halvard"
+        "CHR-artemis",
+        "CHR-eve"
       ]
     },
     {
@@ -1394,7 +1585,7 @@
       "time_rate": "1:1",
       "location": "LOC-valhal-great-gate",
       "mode": "automated",
-      "last_message": "TX-ASC-20261128-020 0042",
+      "last_message": "TX-ASC-20261130-018 0003",
       "with": []
     }
   ]

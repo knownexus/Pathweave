@@ -1291,3 +1291,23 @@ Dina has not yet appeared on page; this section records canon relationships and 
 - **Phill ↔ Halvard:** collaborator on an equipment commission, trading partner (non-exclusive hide supply) and fellow craftsman; Halvard owes the Mantle upgrade idea to Phill but will do the work himself.
 - **Phill ↔ Gudrun:** she introduces him to Valhal merchants and offers to introduce struggling but talented craftsmen.
 - **Villy ↔ Aeon / Umbra / Jake:** family banter; Villy is Jake's patron, not Phill's.
+
+## Currentization — ALT-SYNC-20261130-170 (sources `TX-ASC-20261130-001`–`-030`, callbacks 349–361)
+- **Phill ↔ Edric and Sera:** supporter and mentor; Phill's private 1bn MC capital; regular theory sessions by Vex-chat.
+- **Phill ↔ Kael:** prospective funder and collaborator; prototype boot given; Kael does not know about Edric.
+- **Phill ↔ the Valhal cooperative (Taren, Lysa, Orin) and Gudrun:** donor (50bn MC, no strings); Gudrun manages it as the cooperative wishes.
+- **Phill ↔ Villy and Marielle:** the [Continuity Reagent]; Villy welcomed Phill "to the profession"; Marielle holds the volumes.
+- **Phill ↔ Hadrik's party:** friendly teacher after three training rounds; Hadrik may return for more.
+- **Bill ↔ Team Anxiety (Erik, Ingrid, Lyrien) and Maera:** captain and medic; the team's instruments are commissioned from Einar; Maera accepts Bill as an occasional assistant.
+
+## Currentization — ALT-SYNC-20261130-171 (sources `TX-ASC-20261130-031`–`-051`, callbacks 362–370)
+- **Bill ↔ Lyrien:** best friends; close affection (hugs, a shared nap, elf-ear touching with consent); Lyrien finds Bill attractive and has said so to Hilda; no reciprocity or romance is established.
+- **Hilda ↔ Lyrien:** Hilda is getting to know her and wants the conversation before anything develops; **Hilda ↔ Bill:** dating, unchanged (Hilda knows Bill is Phill).
+- **Team Anxiety ↔ Gudrun, Valdemar, Jake, Villy, Umbra and Phill:** Anxious Melody are known to the Valhal founders and the Malefic Viper; Jake wants to meet them and to introduce Bill to Dina.
+- **Bill ↔ Iona Stoneleaf and Ingrid:** Iona wants to study his frequency perception; Ingrid wants an Artifice Studio session with him.
+
+## Currentization — ALT-SYNC-20261201-172 (sources `TX-ASC-20261201-001`–`-020`, callbacks 371–379)
+- **Phill ↔ Valdemar:** friendly rivals after a death match Phill won; Valdemar wants more full-strength fights; both wear badges.
+- **Phill ↔ Villy and Jake:** Villy mentors the alchemy and watches his "Make Make"; Jake is the future god Phill is urging on; the "brothers" persona and the missed wedding gag.
+- **Phill ↔ Umbra:** playful; they will present as a married couple at the Order.
+- **Phill ↔ Reginald & Associates:** minority shareholder (20% ownership, 30% dividends); **Phill ↔ the liquorice snake nation (Sssamuel):** trade partner and underwriter; the snakes snub Jake by contract.

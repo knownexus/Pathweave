@@ -91,3 +91,6 @@ Natural, informal, dry/playful, affectionate without automatic agreement. She ha
 
 ## 23 November — ALT-SYNC-20261123-157
 - Admitted she applied her own meaning of attention to Phill; 'just us' evenings remembered; reconciled.
+
+## 1 December — ALT-SYNC-20261201-172
+- Watched the domain's death trials and the duel; received raspberry fox gummies (animated); at the restaurant afterwards. Callbacks 375–379.

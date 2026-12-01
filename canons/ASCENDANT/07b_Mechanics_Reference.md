@@ -1232,3 +1232,26 @@ The evolution makes shadow a medium for constructing **the actual local framewor
 - **Identify and Appraisal used together** separate a material's intrinsic properties from the consequences of its interactions (causal chains).
 - **Equipment bonuses** quoted for new items (Mantle, Vestments, Ensemble, Raiment) are raw bonuses, subject to equipment limits and not multiplied by titles; Halvard's conventional enchanting does not reproduce Phill's own skills.
 - **Currency:** the sellers' settlement rate for UC93 was 98 MC per UC93, inclusive of fees (the illustrative 100:1 remains illustrative).
+
+## Update — 30 November 2026 (`TX-ASC-20261130`)
+- **Raiment of the Sovereign Thread** (A-grade, Sacred): the four independent mana reservoirs (combined 800,000) and sixteen insulated circuits remain; Phill added eight matrices (Adaptive Expression, Non-Assimilative Interface, Continuity of Structure, Responsive Movement, Configurable Protection, Reservoir Architecture, Self-Maintaining Weave, Developmental Foundation) without making inscriptions subordinate to one architecture.
+- **Restoration to a possibility** ([That Which Was Shall Be Again]): can aim at the continuity in which an abandoned research programme succeeded, producing the finished product rather than reversing the history; Phill then documents the process by reviewing the causal steps.
+- **Actualising a documented process:** if another person intends to create and document a result, Phill can actualise both; learning the process by thousands of bodies over years instead yields his own understanding.
+- **Authority and training:** he can expand a training area and give it protective resistance, and a portable training device heals a lethal or incapacitating blow and teleports the casualty out.
+- **Bill (level 103 presentation):** his combat experience and muscle memory remain removed; he still sees mana frequencies and feels Records accumulate; the shadow vault (basic) needs recent sight of the destination.
+- **Spatial storage:** a D-grade 25 m³ pouch takes about a day to make; turned inside out the owner's contents are placed neatly around them; turning a generic one inside out scatters its contents; general-purpose pouches do not keep ingredients fresh or hold volatile compounds.
+
+## Update — 30 November 2026 (evening, `TX-ASC-20261130`)
+- **Mana purification by compression and frequency shift:** compress unattuned mana until residual attunement, frequency incoherence and other impurities show; shift frequency gently so the most responsive mana moves first; broader rotation raises consistency, not purity; the refinement partly lasts and each cycle is easier.
+- **Bill's enchanting:** he draws a sigil in mana on a conductive substrate and tunes the mana's frequency to the substrate and the structure (function, material and geometry are one design); Iona treats this as a different approach from conventional inscription.
+- **Barrier interaction:** matching a barrier's frequency lets a hand pass through; a polarising frequency forces the barrier to reconcile incompatible conditions and fail. Bill reports he has never met a mana structure whose frequency he could not read.
+- **Plant communication (Bloodline):** Bill can understand plants and trees and relay their preferences; others cannot; plants answer only him.
+- **Shadow instruments:** a violin or flute made of shadow that, once given away, keeps its form without the maker's help.
+
+## Update — 1 December 2026 (`TX-ASC-20261201`)
+- **Stat elixirs:** an elixir can take any form if its function is encoded (fox gummies); allowance is per grade and Record-based; for Eidolon it is twice the conventional (F 144, E 750, D 3,000, C 13,500, B 40,500, A 17,820 base points; 75,714 total at A-grade level 521); bodies do not multiply it; the existing attribute multipliers amplify the gain.
+- **Temporary Shadowbound Domain:** a bounded shadow realm that can incorporate [That Which Was Shall Be Again] so the dead are restored automatically; the creator need not intervene; no temporal reversal.
+- **System induction by Authority:** a crafted construct can be given an independent System identity and personal Records without life or consciousness; a divine Lesser Blessing can then anchor.
+- **Relational conditions:** a consenting target can accept a condition on its own work (for example random restoratives); consent can be withdrawn.
+- **[Mark of the Relentless Hunter]:** marks an individual, not an avatar; with his relationship skills Phill can pull a marked, teleported person back.
+- **Temporal magic:** can slow an object (a fork to 10%) or muscles (eyelids to a third) briefly; released, the target is disoriented.

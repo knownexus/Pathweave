@@ -68,3 +68,6 @@ Has Vex (owner). Established Vex icon: **🪓** (`> 🪓 **Valdemar:** text`).
 
 ## 28 November — ALT-SYNC-20261128-168
 - Geometry exercises with a returning shadow ball; wants the axe test; told he is past S-grade; enters the Multiversal Games. Callbacks 341–342.
+
+## 1 December — ALT-SYNC-20261201-172
+- Lost a full-strength death match to Phill (restored); wears a badge; "Bonk Bonk". Callbacks 371–379.

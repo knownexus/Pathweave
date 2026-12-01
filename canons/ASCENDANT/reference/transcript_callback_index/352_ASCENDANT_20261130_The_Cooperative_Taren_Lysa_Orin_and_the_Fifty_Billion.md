@@ -1,0 +1,9 @@
+# Callback 352 — The cooperative hall: Taren, Lysa, Orin and the fifty billion
+
+**Source:** `TX-ASC-20261130-006` 0013 – `-008` 0020. `EXP-ASC-0297`, `EXP-ASC-0298`. No fights.
+
+- **`-006` 0013–0020 — owner correction and re-ground (0014).** Edric's investment is private; Kael knows only that Phill is considering supporting him (Kael had shown knowledge he should not have). Horizon is the independent AI's name, not the armour's. Villy is a Primordial. Phill kisses Umbra on the nose ("got you"); she returns it.
+- **`-006` 0021–0026 — the hall.** Gudrun leads the group to a livelier cooperative of independent workstations; **Taren** (adaptive armour) and **Lysa** (most of the enchanting) show their work.
+- **`-007` 0001–0008 — the adaptive armour panel (`EXP-ASC-0297`).** Phill inspects with both Identifys, flicks the panel at each level; owner OOC: NPCs must not react to Phill's private results, only to what he says or does; Phill is to guide them to the solution without handing it over. Umbra: three workshops, Gudrun's pattern.
+- **`-007` 0009–0020 — Orin's crystalline discs (`EXP-ASC-0298`).** A modular-enchantment prototype; Phill explains the difference between a necessary relationship and an incidental one and proposes an intermediary component between functions.
+- **`-007` 0021 – `-008` 0020 — the endowment.** The cooperative is funded by membership, sales commissions and occasional civic grants from Valhal; annual budget about **2.4 billion MC** (building 650m, shared equipment 400m, common materials 550m, R&D grants 500m, admin and miscellaneous 30m, as shown). Phill proposes a revolving research fund, then gives **50 billion MC** as an outright donation to the cooperative (Gudrun suggested 5bn; Phill chose 50bn; no equity, no repayment, no obligations; Gudrun to manage as the cooperative wishes). Gudrun is lost for words; Phill: "I'm buying a better future."

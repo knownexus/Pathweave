@@ -295,5 +295,48 @@
 | EXP-ASC-0287 | Hide of the Unexpressed Nature: mana, affinity, intent and Authority | experiment | completed | Phill, Halvard | TX-ASC-20261129-008 #0027 |
 | EXP-ASC-0288 | Halvard tests Phill's Unwritten Silk and Paradox Loom Filament | demonstration | completed | Halvard, Phill | TX-ASC-20261129-010 #0001 |
 | EXP-ASC-0289 | Halvard's three A-grade ensembles appraised | assessment | completed | Phill | TX-ASC-20261129-010 #0031 |
+| EXP-ASC-0290 | The Raiment of the Sovereign Thread rebuilt with eight new matrices | creation | completed | Phill | TX-ASC-20261130-001 #0031 |
+| EXP-ASC-0291 | Scrap fabric woven with the separation principle | demonstration | completed | Phill | TX-ASC-20261130-002 #0003 |
+| EXP-ASC-0292 | The hexagon barrier concept for Sera's bracer | demonstration | completed | Phill, Sera | TX-ASC-20261130-002 #0019 |
+| EXP-ASC-0293 | Edric's travelling-merchant clasp | assessment | completed | Phill, Edric | TX-ASC-20261130-003 #0007 |
+| EXP-ASC-0294 | Sera's silver fitting is a universal charging point | assessment | completed | Phill | TX-ASC-20261130-003 #0015 |
+| EXP-ASC-0295 | Kael's kinetic storage device and the first principles behind Phill's skill | demonstration | completed | Kael, Phill | TX-ASC-20261130-004 #0015 |
+| EXP-ASC-0296 | The Aegis demonstrated for Kael | demonstration | completed | Jake, Horizon, Phill | TX-ASC-20261130-005 #0003 |
+| EXP-ASC-0297 | Taren and Lysa's adaptive armour panel | assessment | completed | Phill | TX-ASC-20261130-007 #0001 |
+| EXP-ASC-0298 | Orin's crystalline discs and modular enchantment | assessment | completed | Phill, Orin | TX-ASC-20261130-007 #0013 |
+| EXP-ASC-0299 | The unfinished reagent restored: [Continuity Reagent] | creation | completed | Phill | TX-ASC-20261130-009 #0013 |
+| EXP-ASC-0300 | [Continuity Reagent — Alchemical Production Protocol] written | research | completed | Phill | TX-ASC-20261130-009 #0015 |
+| EXP-ASC-0301 | Villy's documented process actualised | creation | completed | Phill, Villy | TX-ASC-20261130-010 #0005 |
+| EXP-ASC-0302 | A Divine restorative learned through thousands of bodies | research | completed | Phill, Villy | TX-ASC-20261130-010 #0011 |
+| EXP-ASC-0303 | Portable training system and expanded training area | demonstration | completed | Phill | TX-ASC-20261130-013 #0007 |
+| EXP-ASC-0304 | Bill feels Records and sees mana frequencies | demonstration | completed | Bill | TX-ASC-20261130-020 #0007 |
+| EXP-ASC-0305 | The spatial pouch sale | trade | completed | Bill | TX-ASC-20261130-028 #0005 |
+| EXP-ASC-0306 | The shadow vault with passengers | demonstration | completed | Bill | TX-ASC-20261130-028 #0037 |
+| EXP-ASC-0307 | Bill's two medical cabinets | demonstration | completed | Bill | TX-ASC-20261130-029 #0041 |
+| EXP-ASC-0308 | Einar's instrument commission | commission | completed | Bill, Einar | TX-ASC-20261130-023 #0009 |
+| EXP-ASC-0309 | Lyrien's ear sensitivity | experiment | completed | Bill, Lyrien | TX-ASC-20261130-032 #0061 |
+| EXP-ASC-0310 | Bill speaks with the classroom herbs | demonstration | completed | Bill | TX-ASC-20261130-033 #0037 |
+| EXP-ASC-0311 | Restorative infusions: Erik, Lyrien and Bill | practice | completed | Bill, Erik, Lyrien | TX-ASC-20261130-034 #0035 |
+| EXP-ASC-0312 | Purifying mana by compression and frequency shift | experiment | completed | Bill | TX-ASC-20261130-036 #0011 |
+| EXP-ASC-0313 | Frequency rotation against subtle shifts | experiment | completed | Bill | TX-ASC-20261130-037 #0005 |
+| EXP-ASC-0314 | Shadow wisps as resonance | demonstration | completed | Bill | TX-ASC-20261130-037 #0031 |
+| EXP-ASC-0315 | Bill's mana sigil and force shield | demonstration | completed | Bill | TX-ASC-20261130-038 #0023 |
+| EXP-ASC-0316 | Passing through and collapsing a barrier | demonstration | completed | Bill | TX-ASC-20261130-039 #0015 |
+| EXP-ASC-0317 | Bill speaks with the picnic tree | demonstration | completed | Bill | TX-ASC-20261130-040 #0039 |
+| EXP-ASC-0318 | Shadow violin and flute, and a second body at the tavern | demonstration | completed | Phill | TX-ASC-20261130-045 #0030 |
+| EXP-ASC-0319 | Navarra duet: shadow violin and rebec | performance | completed | Phill, Bill | TX-ASC-20261130-049 #0013 |
+| EXP-ASC-0320 | The shadow flute given to Lyrien | creation | completed | Phill, Lyrien | TX-ASC-20261130-051 #0011 |
+| EXP-ASC-0321 | Phill's stat elixir allowance | assessment | completed | Villy, Phill | TX-ASC-20261201-004 #0025 |
+| EXP-ASC-0322 | The first fox gummies | creation | completed | Phill | TX-ASC-20261201-004 #0039 |
+| EXP-ASC-0323 | Make Make's Assorted Fox Gummies | creation | completed | Phill | TX-ASC-20261201-005 #0007 |
+| EXP-ASC-0324 | Animated sweets: snakes, owls and foxes | demonstration | completed | Phill | TX-ASC-20261201-010 #0001 |
+| EXP-ASC-0325 | Reginald & Associates and the Confectionery Credit | trade | completed | Phill, Reginald | TX-ASC-20261201-011 #0013 |
+| EXP-ASC-0326 | The Sssanctuary trade agreement | trade | completed | Phill, Sssamuel | TX-ASC-20261201-011 #0031 |
+| EXP-ASC-0327 | Inducting a liquorice snake into the System | experiment | completed | Phill, Villy | TX-ASC-20261201-013 #0025 |
+| EXP-ASC-0328 | The Temporary Shadowbound Domain and the death trials | experiment | completed | Phill, Valdemar | TX-ASC-20261201-008 #0011 |
+| EXP-ASC-0329 | [Desolate Arcana] becomes [Sovereign Arcana of Desolation] | evolution | completed | Phill | TX-ASC-20261201-017 #0019 |
+| EXP-ASC-0330 | Affinityless mana lesson with the students | demonstration | completed | Phill, Jake | TX-ASC-20261201-017 #0013 |
+| EXP-ASC-0331 | Pulling Villy back through the Mark | demonstration | completed | Phill, Villy | TX-ASC-20261201-019 #0009 |
+| EXP-ASC-0332 | Temporal magic on a fork and eyelids | demonstration | completed | Phill | TX-ASC-20261201-020 #0009 |
 
-289 entries.
+332 entries.

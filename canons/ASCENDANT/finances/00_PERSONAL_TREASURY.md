@@ -8,25 +8,33 @@
 
 **Valhal purchases (29 Nov story event, merged by `ALT-SYNC-20261129-169`):** three completed UC93 payments (5,000,000,000; 24,900,000; 15,300,000,000) at the sellers' 98 MC per UC93 settlement, and a nine-lot material trade with Halvard. PT-UC93 is now **69,675,100,000**; PT-MC is unchanged; PT-MAT is **277,908,655,000,000 MC**. See `01_TRANSACTION_LEDGER.md` PAY-001 to EXC-001.
 
+**Valhal purchases and gifts (30 Nov story event, merged by `ALT-SYNC-20261130-170`):** three completed MC payments (PAY-004 to PAY-006): 185,000,000,000 MC for the Raiment of the Sovereign Thread, 1,000,000,000 MC to Edric and 50,000,000,000 MC to the Valhal cooperative. PT-MC is now **514,000,000,000 MC**; UC93 and materials are unchanged. Bill's own small transactions (BILL-001 to BILL-004) are recorded separately in the ledger and are not part of these balances.
+
+**Finished commercial reserve (30 Nov 2026):** owner-approved existing personally crafted equipment, 5,343 sale units, 50,551,901,500,000 MC provisional retail appraisal; separate PT-EQ account, no cash or raw material movement.
+
 ## Current reconciled position
 
 | Account | Denomination | Balance | Status |
 |---|---|---:|---|
-| PT-MC | MC | 750,000,000,000 | Owner-established liquid balance |
+| PT-MC | MC | 514,000,000,000 | 750,000,000,000 owner-established opening, less PAY-004 to PAY-006 (30 Nov); liquid |
 | PT-UC93 | UC93 | 69,675,100,000 | 90,000,000,000 owner-established opening, less PAY-001 to PAY-003; liquid |
 | PT-MAT | MC appraisal | 277,908,655,000,000 | 275,420,000,000,000 owner-approved itemisation, plus MAT-001 and MAT-002 purchases, less the EXC-001 trade; not liquid |
+
+| PT-EQ | MC appraisal | 50,551,901,500,000 | Finished commercial inventory; not liquid |
 
 **MC** = established-universe System Credits, reference shorthand. **UC93** = 93rd-Universe System Credits. Keep original denomination balances independently; never add their raw numerical amounts. **VXC** is a proposed corporate accounting unit, not cash or a personal currency.
 
 ## Illustrative valuation only
 
-At the owner-specified **illustrative-only** 100 MC per UC93, the current 69,675,100,000 UC93 would be 6,967,510,000,000 MC. Combined illustrative liquid wealth is **7,717,510,000,000 MC (7.71751 trillion)**, down from 9.75 trillion before the 29 Nov purchases (the sellers actually settled at 98 MC per UC93). Adding the provisional material appraisal of **277,908,655,000,000 MC (277.908655 trillion)** gives **285,626,165,000,000 MC (285.626165 trillion)** of included assets. This is not an executable exchange, transaction, guaranteed liquidation value, complete net worth or verified sale appraisal. The original 918bn MC estimate is replaced, not added. Corporate interests, receivables, other property, bound equipment, liabilities and unappraised assets remain outside this subtotal. Bulk inventory could materially affect market value and sellability.
+At the owner-specified **illustrative-only** 100 MC per UC93, the current 69,675,100,000 UC93 would be 6,967,510,000,000 MC. Combined illustrative liquid wealth is **7,481,510,000,000 MC (7.48151 trillion)** after the 30 Nov payments (previously 7,717,510,000,000 MC, 7.71751 trillion), down from 9.75 trillion before the 29 Nov purchases (the sellers actually settled at 98 MC per UC93). Adding the provisional material appraisal of **277,908,655,000,000 MC (277.908655 trillion)** gives 285,626,165,000,000 MC before finished equipment; adding PT-EQ of 50,551,901,500,000 MC gives **336,178,066,500,000 MC** of included assets. This is not an executable exchange, transaction, guaranteed liquidation value, complete net worth or verified sale appraisal. The original 918bn MC estimate is replaced, not added. Corporate interests, receivables, other property, bound equipment, liabilities and unappraised assets remain outside this subtotal. Bulk inventory could materially affect market value and sellability.
 
 ## Accounts and control
 
 All bodies of Phill belong to one continuing person; personal funds do not multiply by body count, threads, temporal dilation, or equipment duplication. Record each actual completed payment once. Use the acting body's scene label for provenance without making other bodies automatically aware of its experiences. A separate allowance or wallet (e.g. Bill) may be established or allocated explicitly; no opening subaccount balance or extra money is inferred. Internal transfers conserve the total in the same denomination. The previous suggested earmarks are not adopted: the balances are unallocated until Phill chooses otherwise. Never expose this private treasury to characters or corporate staff without an actual authorised disclosure.
 
 ## Reconciliation
+
+- `10_PERSONAL_COMMERCIAL_EQUIPMENT.md` holds PT-EQ lots; EQ-OPEN-001 establishes the noncash appraisal, not a sale or production event.
 
 - `01_TRANSACTION_LEDGER.md` is the append-only transaction journal. OPEN-001 through OPEN-003 preserve the opening snapshot; VAL-001 is a noncash +274,502,000,000,000 MC inventory reappraisal. Reconcile cash postings and material appraisals separately.
 - Historical activity is already subsumed in the opening snapshot. Do not back-deduct it, reconstruct undocumented amounts, or fabricate receipts. A real later transaction with missing amount, denomination or completion is UNRESOLVED, not zero.

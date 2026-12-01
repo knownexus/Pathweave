@@ -2763,3 +2763,433 @@ Question: Which ready-made set suits Phill's humanoid form?
 Result: [Vestments of the Wandering Artificer] (+90,000, 32bn MC), [Astral Serpent Ensemble] (+105,000, 48bn MC) and [Raiment of the Sovereign Thread] (A, Sacred, +180,000, 185bn MC, 62% of inscription capacity free). All use conventional isolation, not Phill's own principles; the Raiment is the best foundation for his own enchanting. Phill tries the Raiment on; not purchased.
 Tags: #halvard #equipment #raiment #appraisal
 Source: callback 348.
+
+## EXP-ASC-0290 — The Raiment of the Sovereign Thread rebuilt with eight new matrices
+Start: TX-ASC-20261130-001 canons/ASCENDANT/transcripts/sessions/2026-11-30/TX-ASC-20261130-001/shard-001_messages-0001-0038.md msg 0031 — "*i approach the enchantment setup and place the"
+End:   TX-ASC-20261130-001 canons/ASCENDANT/transcripts/sessions/2026-11-30/TX-ASC-20261130-001/shard-001_messages-0001-0038.md msg 0032 — "The work begins almost imperceptibly."
+Kind: creation · Status: completed · Who: Phill · Watching: Halvard, Umbra, Villy
+Location: Halvard's enchanting workshop
+Question: What can Phill do with the Raiment's eight vacant matrices?
+Result: His 491,520 threads rebuild the architecture around the original sixteen insulated circuits: Adaptive Expression, Non-Assimilative Interface, Continuity of Structure, Responsive Movement, Configurable Protection, Reservoir Architecture (the four independent reservoirs, 800,000 combined), Self-Maintaining Weave and Developmental Foundation. Bought for 185bn MC.
+Tags: #raiment #halvard #enchanting #separation
+Source: callback 349.
+
+## EXP-ASC-0291 — Scrap fabric woven with the separation principle
+Start: TX-ASC-20261130-002 canons/ASCENDANT/transcripts/sessions/2026-11-30/TX-ASC-20261130-002/shard-001_messages-0001-0026.md msg 0003 — "absolutely *i smile*"
+End:   TX-ASC-20261130-002 canons/ASCENDANT/transcripts/sessions/2026-11-30/TX-ASC-20261130-002/shard-001_messages-0001-0026.md msg 0004 — "Halvard accepts the piece of fabric with both ha"
+Kind: demonstration · Status: completed · Who: Phill · Watching: Halvard
+Location: Halvard's shop
+Question: Can Phill show the separation principle in a few minutes?
+Result: Phill weaves several enchantments into scrap fabric using the principle and gives it to Halvard, who examines it and is visibly changed by it.
+Tags: #halvard #teaching #separation
+Source: callback 349.
+
+## EXP-ASC-0292 — The hexagon barrier concept for Sera's bracer
+Start: TX-ASC-20261130-002 canons/ASCENDANT/transcripts/sessions/2026-11-30/TX-ASC-20261130-002/shard-001_messages-0001-0026.md msg 0019 — "i'm curious if you could achieve something i've"
+End:   TX-ASC-20261130-002 canons/ASCENDANT/transcripts/sessions/2026-11-30/TX-ASC-20261130-002/shard-001_messages-0001-0026.md msg 0024 — "Sera's pencil stops halfway through a line."
+Kind: demonstration · Status: completed · Who: Phill, Sera · Watching: Edric, Gudrun, Umbra
+Location: Edric's workshop
+Question: Can Phill's defensive barrier solve the slow location updates in Sera's bracer?
+Result: Phill builds a hexagon barrier in the air; Sera follows how old hexagons vanish and new ones form; with diagrams Phill suggests zoned shielding; Sera keeps the version and drafts a cross-section.
+Tags: #sera #barrier #teaching
+Source: callback 350.
+
+## EXP-ASC-0293 — Edric's travelling-merchant clasp
+Start: TX-ASC-20261130-003 canons/ASCENDANT/transcripts/sessions/2026-11-30/TX-ASC-20261130-003/shard-001_messages-0001-0028.md msg 0007 — "*i look at the structure he's used and the patte"
+End:   TX-ASC-20261130-003 canons/ASCENDANT/transcripts/sessions/2026-11-30/TX-ASC-20261130-003/shard-001_messages-0001-0028.md msg 0008 — "Edric takes the clasp back momentarily and exami"
+Kind: assessment · Status: completed · Who: Phill, Edric · Watching: Sera, Aven, Gudrun
+Location: Edric's workshop
+Question: What can Phill suggest for the clasp's forces?
+Result: Phill examines the structure and inscription pattern and proposes intent-based inscriptions to distinguish the forces; Edric says he had been looking for exactly that distinction.
+Tags: #edric #clasp #enchanting
+Source: callback 350.
+
+## EXP-ASC-0294 — Sera's silver fitting is a universal charging point
+Start: TX-ASC-20261130-003 canons/ASCENDANT/transcripts/sessions/2026-11-30/TX-ASC-20261130-003/shard-001_messages-0001-0028.md msg 0015 — "*i raise my eyebrow at Sera's project and use my"
+End:   TX-ASC-20261130-003 canons/ASCENDANT/transcripts/sessions/2026-11-30/TX-ASC-20261130-003/shard-001_messages-0001-0028.md msg 0022 — "Sera goes completely still."
+Kind: assessment · Status: completed · Who: Phill · Watching: Sera, Edric
+Location: Edric's workshop
+Question: What does Sera's silver fitting actually do?
+Result: With his Transcendent Identify and four storage crystals of different affinities, Phill finds it transports mana while preserving the identity of each destination: a universal charging point. He credits Sera with the work.
+Tags: #sera #fitting #identify
+Source: callback 350.
+
+## EXP-ASC-0295 — Kael's kinetic storage device and the first principles behind Phill's skill
+Start: TX-ASC-20261130-004 canons/ASCENDANT/transcripts/sessions/2026-11-30/TX-ASC-20261130-004/shard-001_messages-0001-0030.md msg 0015 — "i'd love to see the test *i observe it closely t"
+End:   TX-ASC-20261130-004 canons/ASCENDANT/transcripts/sessions/2026-11-30/TX-ASC-20261130-004/shard-001_messages-0001-0030.md msg 0030 — "Kael: Exactly! A control specimen and an experim"
+Kind: demonstration · Status: completed · Who: Kael, Phill · Watching: Gudrun, Jake, Villy, Umbra
+Location: Kael's workshop
+Question: How does Kael's device store kinetic energy, and how did Phill's own skill begin?
+Result: The rings capture kinetic contribution through a rotating assembly and a central inscription into a persistent stored state. Phill explains the first principles of his skill (redirect impact force into the ground, then use it as fuel) without disclosing the Transcendence; they plan a control specimen.
+Tags: #kael #kinetic #first-principles
+Source: callback 351.
+
+## EXP-ASC-0296 — The Aegis demonstrated for Kael
+Start: TX-ASC-20261130-005 canons/ASCENDANT/transcripts/sessions/2026-11-30/TX-ASC-20261130-005/shard-001_messages-0001-0020.md msg 0003 — "Hey mate, could you put on the Aegis?"
+End:   TX-ASC-20261130-005 canons/ASCENDANT/transcripts/sessions/2026-11-30/TX-ASC-20261130-005/shard-001_messages-0001-0020.md msg 0016 — "Kael looks at the boot. Then looks again."
+Kind: demonstration · Status: completed · Who: Jake, Horizon, Phill · Watching: Kael, Umbra, Villy
+Location: Kael's workshop
+Question: Can the Aegis show multi-environment propulsion?
+Result: Jake deploys the Aegis; Horizon explains the systems operate in all environments and are reusable (Jake steers, Horizon prevents collisions); Phill gives Kael an early prototype boot without plating to study, showing the three propulsion systems.
+Tags: #aegis #horizon #kael #prototype
+Source: callback 351.
+
+## EXP-ASC-0297 — Taren and Lysa's adaptive armour panel
+Start: TX-ASC-20261130-007 canons/ASCENDANT/transcripts/sessions/2026-11-30/TX-ASC-20261130-007/shard-001_messages-0001-0022.md msg 0001 — "*i inspect it closely, using both identifys, loo"
+End:   TX-ASC-20261130-007 canons/ASCENDANT/transcripts/sessions/2026-11-30/TX-ASC-20261130-007/shard-001_messages-0001-0022.md msg 0004 — "((You're right. Taren and Lysa can only respond"
+Kind: assessment · Status: completed · Who: Phill · Watching: Taren, Lysa, Umbra
+Location: The cooperative hall
+Question: What is wrong with the adaptive armour panel?
+Result: Two Identifys reveal the physical construction and the relationships; Phill flicks the panel at each level and plans to guide the pair to the solution. Owner rule: NPCs respond only to what Phill says or demonstrates.
+Tags: #taren #lysa #armour
+Source: callback 352.
+
+## EXP-ASC-0298 — Orin's crystalline discs and modular enchantment
+Start: TX-ASC-20261130-007 canons/ASCENDANT/transcripts/sessions/2026-11-30/TX-ASC-20261130-007/shard-001_messages-0001-0022.md msg 0013 — "*i examine it carefully whilst explaining about"
+End:   TX-ASC-20261130-007 canons/ASCENDANT/transcripts/sessions/2026-11-30/TX-ASC-20261130-007/shard-001_messages-0001-0022.md msg 0020 — "You consider his question, then draw a small add"
+Kind: assessment · Status: completed · Who: Phill, Orin · Watching: Taren, Lysa, Gudrun
+Location: The cooperative hall
+Question: Why does modular storage and transfer fail?
+Result: The first disc separates storage and interface but transfer still reconstructs the whole; Phill distinguishes necessary from incidental relationships and recommends an intermediary component between functions.
+Tags: #orin #modular #enchanting
+Source: callback 352.
+
+## EXP-ASC-0299 — The unfinished reagent restored: [Continuity Reagent]
+Start: TX-ASC-20261130-009 canons/ASCENDANT/transcripts/sessions/2026-11-30/TX-ASC-20261130-009/shard-001_messages-0001-0022.md msg 0013 — "*i use [That Which Was Shall Be Again] but aim f"
+End:   TX-ASC-20261130-009 canons/ASCENDANT/transcripts/sessions/2026-11-30/TX-ASC-20261130-009/shard-001_messages-0001-0022.md msg 0014 — "The moment you invoke [That Which Was Shall Be A"
+Kind: creation · Status: completed · Who: Phill · Watching: Villy, Marielle, Umbra
+Location: The Verdant Crucible
+Question: Can the failed reagent be restored to the product it was meant to be?
+Result: [That Which Was Shall Be Again] aimed at the continuity where the research succeeded turns the cloudy reagent into a uniform liquid with silver-gold threads: [Continuity Reagent].
+Tags: #continuity-reagent #restoration #villy
+Source: callback 353.
+
+## EXP-ASC-0300 — [Continuity Reagent — Alchemical Production Protocol] written
+Start: TX-ASC-20261130-009 canons/ASCENDANT/transcripts/sessions/2026-11-30/TX-ASC-20261130-009/shard-001_messages-0001-0022.md msg 0015 — "*i review the causal steps to producing it, usin"
+End:   TX-ASC-20261130-009 canons/ASCENDANT/transcripts/sessions/2026-11-30/TX-ASC-20261130-009/shard-001_messages-0001-0022.md msg 0016 — "You fall quiet, your attention shifting between"
+Kind: research · Status: completed · Who: Phill · Watching: Villy, Marielle
+Location: The Verdant Crucible
+Question: Can the causal history yield a reproducible process?
+Result: Parallel threads trace the source, extraction, stabilisation and integration stages against the failed attempts; Phill writes a staged protocol in a notebook.
+Tags: #continuity-reagent #protocol #alchemy
+Source: callback 353.
+
+## EXP-ASC-0301 — Villy's documented process actualised
+Start: TX-ASC-20261130-010 canons/ASCENDANT/transcripts/sessions/2026-11-30/TX-ASC-20261130-010/shard-001_messages-0001-0020.md msg 0005 — "*i use my skill and attempt to actualize the res"
+End:   TX-ASC-20261130-010 canons/ASCENDANT/transcripts/sessions/2026-11-30/TX-ASC-20261130-010/shard-001_messages-0001-0020.md msg 0006 — "You concentrate on the possibility Villy has est"
+Kind: creation · Status: completed · Who: Phill, Villy · Watching: Marielle, Umbra
+Location: The Verdant Crucible
+Question: Can Phill actualise a process Villy intends to complete and document?
+Result: A finished batch of Continuity Reagent and several research volumes appear, including records of alternatives Villy considered and rejected.
+Tags: #continuity-reagent #actualisation #villy
+Source: callback 353.
+
+## EXP-ASC-0302 — A Divine restorative learned through thousands of bodies
+Start: TX-ASC-20261130-010 canons/ASCENDANT/transcripts/sessions/2026-11-30/TX-ASC-20261130-010/shard-001_messages-0001-0020.md msg 0011 — "Oh i want to try something more fun"
+End:   TX-ASC-20261130-010 canons/ASCENDANT/transcripts/sessions/2026-11-30/TX-ASC-20261130-010/shard-001_messages-0001-0020.md msg 0014 — "Villy looks at the potion, then the three volume"
+Kind: research · Status: completed · Who: Phill, Villy · Watching: Marielle, Umbra
+Location: The Verdant Crucible
+Question: Can Phill learn the process himself rather than only actualise it?
+Result: Thousands of bodies learn the preparation from Villy over several years and repeat and document each stage; Phill produces the potion and three volumes, Volume III a beginner's guide. Villy: he has developed his own understanding.
+Tags: #alchemy #divine-potion #villy
+Source: callback 353.
+
+## EXP-ASC-0303 — Portable training system and expanded training area
+Start: TX-ASC-20261130-013 canons/ASCENDANT/transcripts/sessions/2026-11-30/TX-ASC-20261130-013/shard-001_messages-0001-0032.md msg 0007 — "*i hold my hand out towards the training area an"
+End:   TX-ASC-20261130-013 canons/ASCENDANT/transcripts/sessions/2026-11-30/TX-ASC-20261130-013/shard-001_messages-0001-0032.md msg 0014 — "The party watches as you establish the portable"
+Kind: demonstration · Status: completed · Who: Phill · Watching: Hadrik's party
+Location: Valhal's Great Gate
+Question: Can Phill give the party a safe place to fight?
+Result: Authority expands the training area with protective resistance; a portable version of the training-hall system heals a lethal or incapacitating blow and teleports the casualty out.
+Tags: #training #authority #gate
+Source: callback 355.
+
+## EXP-ASC-0304 — Bill feels Records and sees mana frequencies
+Start: TX-ASC-20261130-020 canons/ASCENDANT/transcripts/sessions/2026-11-30/TX-ASC-20261130-020/shard-001_messages-0001-0036.md msg 0007 — "*i analyse the conceptual weight and meaning beh"
+End:   TX-ASC-20261130-020 canons/ASCENDANT/transcripts/sessions/2026-11-30/TX-ASC-20261130-020/shard-001_messages-0001-0036.md msg 0020 — "The instructor looks at the two wisps, then at y"
+Kind: demonstration · Status: completed · Who: Bill · Watching: Instructor, Ingrid, Erik, Lyrien
+Location: Valhal Academy classroom
+Question: Can Bill describe what he feels when Records accumulate?
+Result: Bill describes the weight of Records and the consistency of the instructor's; he sees mana frequencies and shows a shadow wisp and mana perception; the instructor says most cannot.
+Tags: #bill #records #mana-perception
+Source: callback 357.
+
+## EXP-ASC-0305 — The spatial pouch sale
+Start: TX-ASC-20261130-028 canons/ASCENDANT/transcripts/sessions/2026-11-30/TX-ASC-20261130-028/shard-001_messages-0001-0044.md msg 0005 — "before i go, i might as well ask"
+End:   TX-ASC-20261130-028 canons/ASCENDANT/transcripts/sessions/2026-11-30/TX-ASC-20261130-028/shard-001_messages-0001-0044.md msg 0024 — "Erik: I'm now imagining a younger Bill repeatedl"
+Kind: trade · Status: completed · Who: Bill · Watching: Ingrid, Erik, Lyrien
+Location: A Valhal music shop
+Question: What will a shopkeeper pay for Bill's spatial storage?
+Result: A D-grade pouch with 25 m³ sold for 100,000 MC; a generic pouch does not keep ingredients fresh or hold volatile compounds; his turns inside out neatly; a generic one explodes its contents.
+Tags: #bill #storage #pouch
+Source: callback 360.
+
+## EXP-ASC-0306 — The shadow vault with passengers
+Start: TX-ASC-20261130-028 canons/ASCENDANT/transcripts/sessions/2026-11-30/TX-ASC-20261130-028/shard-001_messages-0001-0044.md msg 0037 — "i shouldn't be using much mana then..."
+End:   TX-ASC-20261130-028 canons/ASCENDANT/transcripts/sessions/2026-11-30/TX-ASC-20261130-028/shard-001_messages-0001-0044.md msg 0044 — "The four of you emerge in the shade of the Acade"
+Kind: demonstration · Status: completed · Who: Bill · Watching: Ingrid, Erik, Lyrien
+Location: Valhal
+Question: Can Bill take the team back through shadow?
+Result: He needs recent sight of the destination; two hops take the group to a terrace and then the Academy teaching building.
+Tags: #bill #shadow-vault #travel
+Source: callback 360.
+
+## EXP-ASC-0307 — Bill's two medical cabinets
+Start: TX-ASC-20261130-029 canons/ASCENDANT/transcripts/sessions/2026-11-30/TX-ASC-20261130-029/shard-001_messages-0001-0056.md msg 0041 — "*i chuckle and stand up from my desk, walk to th"
+End:   TX-ASC-20261130-029 canons/ASCENDANT/transcripts/sessions/2026-11-30/TX-ASC-20261130-029/shard-001_messages-0001-0056.md msg 0056 — "Erik's eyebrows rise."
+Kind: demonstration · Status: completed · Who: Bill · Watching: Maera, Erik, the class
+Location: Recovery Suite
+Question: What does Bill's field-medic kit contain?
+Result: A first cabinet; a second with six months of routine stock for human, elf, dwarf and dryad plus a smaller beastkin and scalekin supply; mostly made by Bill; his Court training is about 15 years.
+Tags: #bill #medical #maera
+Source: callback 361.
+
+## EXP-ASC-0308 — Einar's instrument commission
+Start: TX-ASC-20261130-023 canons/ASCENDANT/transcripts/sessions/2026-11-30/TX-ASC-20261130-023/shard-001_messages-0001-0038.md msg 0009 — "i blink yes that's me, hi *i stand and offer my"
+End:   TX-ASC-20261130-024 canons/ASCENDANT/transcripts/sessions/2026-11-30/TX-ASC-20261130-024/shard-001_messages-0001-0054.md msg 0014 — "Einar accepts the 20,500 MC, marks the deposit a"
+Kind: commission · Status: completed · Who: Bill, Einar · Watching: Ingrid, Erik, Lyrien
+Location: A Valhal tavern
+Question: What do four instruments cost?
+Result: 95,000 MC for rebec, dulcimer, lute and flute; 20% deposit of 19,000 MC; Nightwood rebec with a crescent-and-stars inlay, self-tuning; Bill pays 20,500 MC in all (deposit plus 1,500 for extras).
+Tags: #bill #einar #instruments
+Source: callback 359.
+
+## EXP-ASC-0309 — Lyrien's ear sensitivity
+Start: TX-ASC-20261130-032 canons/ASCENDANT/transcripts/sessions/2026-11-30/TX-ASC-20261130-032/shard-001_messages-0001-0082.md msg 0061 — "Actually lyrien, I have an elf question"
+End:   TX-ASC-20261130-032 canons/ASCENDANT/transcripts/sessions/2026-11-30/TX-ASC-20261130-032/shard-001_messages-0001-0082.md msg 0082 — "Lyrien's ears twitch again."
+Kind: experiment · Status: completed · Who: Bill, Lyrien · Watching: Erik
+Location: the Teaching Garden
+Question: Are elf ears as sensitive as rumoured, and what does a gentle touch do?
+Result: With Lyrien's consent Bill strokes her ear the way Phill's earlier study found effective (location- and sequence-dependent): a pleasant shiver, not a tickle. Her ears twitch when she is excited, embarrassed or emotional.
+Tags: #bill #lyrien #elf-ears
+Source: callback 362.
+
+## EXP-ASC-0310 — Bill speaks with the classroom herbs
+Start: TX-ASC-20261130-033 canons/ASCENDANT/transcripts/sessions/2026-11-30/TX-ASC-20261130-033/shard-001_messages-0001-0062.md msg 0037 — "*i walk over to the herbs*"
+End:   TX-ASC-20261130-033 canons/ASCENDANT/transcripts/sessions/2026-11-30/TX-ASC-20261130-033/shard-001_messages-0001-0062.md msg 0062 — "Instructor: Excellent. Two taps it is, then."
+Kind: demonstration · Status: completed · Who: Bill · Watching: Erik, Lyrien, the instructor
+Location: the Brewing and Fermentation classroom
+Question: Can Bill's Bloodline give the instructor useful information from the herbs?
+Result: A silver-leafed herb (content), a broad-leafed herb (wants more sunlight; compacts around its roots as it dries; prefers a signal before harvesting, two taps) and a small flowering herb (delighted that it helps people get better) answer; the instructor records the preferences and adopts the two taps.
+Tags: #bill #bloodline #plants #herbs
+Source: callback 363.
+
+## EXP-ASC-0311 — Restorative infusions: Erik, Lyrien and Bill
+Start: TX-ASC-20261130-034 canons/ASCENDANT/transcripts/sessions/2026-11-30/TX-ASC-20261130-034/shard-001_messages-0001-0056.md msg 0035 — "A combination of both. You know when you activat"
+End:   TX-ASC-20261130-034 canons/ASCENDANT/transcripts/sessions/2026-11-30/TX-ASC-20261130-034/shard-001_messages-0001-0056.md msg 0050 — "Bill prepares the infusion using the same ingred"
+Kind: practice · Status: completed · Who: Bill, Erik, Lyrien · Watching: The instructor
+Location: the Brewing and Fermentation classroom
+Question: How do the team's first restorative infusions compare?
+Result: Erik's is stable and well distributed (a little more mana next time); Lyrien's is slightly less uniform but patient and closer to saturation; Bill makes his own with the same ingredients, having studied about 15 years of medicine and antidotes with some poisons and acids.
+Tags: #bill #alchemy #infusion
+Source: callback 363.
+
+## EXP-ASC-0312 — Purifying mana by compression and frequency shift
+Start: TX-ASC-20261130-036 canons/ASCENDANT/transcripts/sessions/2026-11-30/TX-ASC-20261130-036/shard-001_messages-0001-0042.md msg 0011 — "Using mana compression with mana frequencies to"
+End:   TX-ASC-20261130-036 canons/ASCENDANT/transcripts/sessions/2026-11-30/TX-ASC-20261130-036/shard-001_messages-0001-0042.md msg 0042 — "Bill compares the two purified samples, accounti"
+Kind: experiment · Status: completed · Who: Bill · Watching: Iona Stoneleaf, Erik, Lyrien, Ingrid
+Location: the mana theory department
+Question: Can compressing unattuned mana expose and remove its impurities?
+Result: Compression makes residual attunement, frequency incoherence and other impurities visible; a gentle frequency shift moves the most responsive mana first and leaves the rest, giving a purified sample; an uncompressed ball four times larger is compared.
+Tags: #bill #mana #purification #iona
+Source: callback 364.
+
+## EXP-ASC-0313 — Frequency rotation against subtle shifts
+Start: TX-ASC-20261130-037 canons/ASCENDANT/transcripts/sessions/2026-11-30/TX-ASC-20261130-037/shard-001_messages-0001-0040.md msg 0005 — "A less subtle shift, I'd let it all change frequ"
+End:   TX-ASC-20261130-037 canons/ASCENDANT/transcripts/sessions/2026-11-30/TX-ASC-20261130-037/shard-001_messages-0001-0040.md msg 0022 — "Iona: That's already useful information. It sugg"
+Kind: experiment · Status: completed · Who: Bill · Watching: Iona Stoneleaf, Erik, Lyrien, Ingrid
+Location: the mana theory department
+Question: Does rotating the whole sample's frequency purify it better than a subtle shift?
+Result: Rotation makes the sample more consistent but not purer (coherence versus removing underlying irregularities); very subtle shifts reduce irregularities; the refinement is partly lasting and each cycle gets easier.
+Tags: #bill #mana #frequency
+Source: callback 364.
+
+## EXP-ASC-0314 — Shadow wisps as resonance
+Start: TX-ASC-20261130-037 canons/ASCENDANT/transcripts/sessions/2026-11-30/TX-ASC-20261130-037/shard-001_messages-0001-0040.md msg 0031 — "*i create a shadow wisp*"
+End:   TX-ASC-20261130-038 canons/ASCENDANT/transcripts/sessions/2026-11-30/TX-ASC-20261130-038/shard-001_messages-0001-0030.md msg 0018 — "The amplified resonance gently recedes. The indi"
+Kind: demonstration · Status: completed · Who: Bill · Watching: Iona Stoneleaf, Lyrien, Erik, Ingrid
+Location: the mana theory department
+Question: What is mana resonance?
+Result: Shadow wisps tuned to complementary frequencies orbit and make harmony, opposed ones discord, and coils can be amplified and quieted at will; resonance is a continuous property of interacting frequencies.
+Tags: #bill #resonance #shadow-wisps
+Source: callback 364.
+
+## EXP-ASC-0315 — Bill's mana sigil and force shield
+Start: TX-ASC-20261130-038 canons/ASCENDANT/transcripts/sessions/2026-11-30/TX-ASC-20261130-038/shard-001_messages-0001-0030.md msg 0023 — "*i take out a small square of mana conductive ma"
+End:   TX-ASC-20261130-038 canons/ASCENDANT/transcripts/sessions/2026-11-30/TX-ASC-20261130-038/shard-001_messages-0001-0030.md msg 0030 — "Iona goes very quiet. She looks at the force shi"
+Kind: demonstration · Status: completed · Who: Bill · Watching: Iona Stoneleaf, Ingrid, Erik, Lyrien
+Location: the mana theory department
+Question: How does Bill enchant?
+Result: He draws a sigil in mana on a conductive square and a small force shield forms; function, material and geometry are one design tuned by frequency. Iona: this is a different approach from conventional inscription (constructing the structure directly with frequency-matched mana).
+Tags: #bill #enchanting #sigil
+Source: callback 364.
+
+## EXP-ASC-0316 — Passing through and collapsing a barrier
+Start: TX-ASC-20261130-039 canons/ASCENDANT/transcripts/sessions/2026-11-30/TX-ASC-20261130-039/shard-001_messages-0001-0030.md msg 0015 — "One more thing I want to demonstrate, which I wo"
+End:   TX-ASC-20261130-039 canons/ASCENDANT/transcripts/sessions/2026-11-30/TX-ASC-20261130-039/shard-001_messages-0001-0030.md msg 0024 — "Iona looks at Bill for a long moment."
+Kind: demonstration · Status: completed · Who: Bill · Watching: Iona Stoneleaf, Ingrid, Erik, Lyrien
+Location: the mana theory department
+Question: Can Bill pass through Iona's barrier and then break it?
+Result: Matching the barrier's frequency lets his hand pass through unresisted; switching to a polarising frequency forces it to reconcile two incompatible conditions and it fails. He says he has never met a mana structure whose frequency he could not read.
+Tags: #bill #barrier #frequency
+Source: callback 364.
+
+## EXP-ASC-0317 — Bill speaks with the picnic tree
+Start: TX-ASC-20261130-040 canons/ASCENDANT/transcripts/sessions/2026-11-30/TX-ASC-20261130-040/shard-001_messages-0001-0070.md msg 0039 — "Hi tree"
+End:   TX-ASC-20261130-040 canons/ASCENDANT/transcripts/sessions/2026-11-30/TX-ASC-20261130-040/shard-001_messages-0001-0070.md msg 0057 — "It said it wouldn't object to a name. Though It"
+Kind: demonstration · Status: completed · Who: Bill · Watching: Erik, Lyrien, Ingrid
+Location: the Academy picnic area
+Question: What does the tree under which the team eats cake think?
+Result: It likes people beneath its branches, finds the soil, water and sun good, asks that the table be moved further from its trunk and that nobody stand on its roots, and would accept a name but prefers being a tree.
+Tags: #bill #bloodline #tree
+Source: callback 365.
+
+## EXP-ASC-0318 — Shadow violin and flute, and a second body at the tavern
+Start: TX-ASC-20261130-045 canons/ASCENDANT/transcripts/sessions/2026-11-30/TX-ASC-20261130-045/shard-001_messages-0001-0031.md msg 0030 — "*i move to the hearth and i create another body,"
+End:   TX-ASC-20261130-045 canons/ASCENDANT/transcripts/sessions/2026-11-30/TX-ASC-20261130-045/shard-001_messages-0001-0031.md msg 0030 — "*i move to the hearth and i create another body,"
+Kind: demonstration · Status: completed · Who: Phill · Watching: Gudrun, Valdemar, Villy, Jake, Umbra
+Location: the Valhal tavern
+Question: Can Phill play Bill's ballad himself?
+Result: Phill splits a second body by the hearth and conjures a violin and a flute from shadows; the two bodies play The Ballad of the Silly Hunter with a foot-drum, then merge back.
+Tags: #phill #shadow-instruments #tavern
+Source: callback 368.
+
+## EXP-ASC-0319 — Navarra duet: shadow violin and rebec
+Start: TX-ASC-20261130-049 canons/ASCENDANT/transcripts/sessions/2026-11-30/TX-ASC-20261130-049/shard-001_messages-0001-0032.md msg 0013 — "*i create a violin and bow with shadows and give"
+End:   TX-ASC-20261130-049 canons/ASCENDANT/transcripts/sessions/2026-11-30/TX-ASC-20261130-049/shard-001_messages-0001-0032.md msg 0028 — "### Navarra, Op. 33 — Pablo de Sarasate"
+Kind: performance · Status: completed · Who: Phill, Bill · Watching: Einar, Anxious Melody, Hilda, Umbra, the tavern
+Location: the Valhal tavern
+Question: Can Phill (violin) and Bill (rebec) play Sarasate's Navarra, Op. 33?
+Result: Yes; Einar sees the shadow violin replace the material, not the design; Phill has not played the rebec before; Anxious Melody do not know Bill is Phill.
+Tags: #phill #bill #violin #rebec
+Source: callback 370.
+
+## EXP-ASC-0320 — The shadow flute given to Lyrien
+Start: TX-ASC-20261130-051 canons/ASCENDANT/transcripts/sessions/2026-11-30/TX-ASC-20261130-051/shard-001_messages-0001-0034.md msg 0011 — "Phill: *i dismiss the shadow violin again and wa"
+End:   TX-ASC-20261130-051 canons/ASCENDANT/transcripts/sessions/2026-11-30/TX-ASC-20261130-051/shard-001_messages-0001-0034.md msg 0014 — "Lyrien: I think I can resist the temptation to b"
+Kind: creation · Status: completed · Who: Phill, Lyrien · Watching: Anxious Melody, Hilda, Umbra
+Location: the Valhal tavern
+Question: Will a flute made of shadow hold its form?
+Result: Phill gives Lyrien the flute; it keeps its form without any help from him; she must simply not bash it against rocks.
+Tags: #phill #lyrien #flute #gift
+Source: callback 370.
+
+## EXP-ASC-0321 — Phill's stat elixir allowance
+Start: TX-ASC-20261201-004 canons/ASCENDANT/transcripts/sessions/2026-12-01/TX-ASC-20261201-004/shard-001_messages-0001-0050.md msg 0025 — "sure, i have absolutely no idea what being an Ei"
+End:   TX-ASC-20261201-004 canons/ASCENDANT/transcripts/sessions/2026-12-01/TX-ASC-20261201-004/shard-001_messages-0001-0050.md msg 0026 — "Villy spends some time examining Phill's physiol"
+Kind: assessment · Status: completed · Who: Villy, Phill · Watching: Jake, Umbra, Valdemar, Gudrun
+Location: Villy's laboratory
+Question: How much unused stat elixir allowance does Phill have?
+Result: Villy: the allowance is Record-based, about twice the conventional one and not multiplied by bodies: 75,714 base points (F 144, E 750, D 3,000, C 13,500, B 40,500, A 17,820), 0% consumed, an estimated 260,000–270,000 effective gain; it grows with level.
+Tags: #phill #elixirs #allowance #eidolon
+Source: callback 373.
+
+## EXP-ASC-0322 — The first fox gummies
+Start: TX-ASC-20261201-004 canons/ASCENDANT/transcripts/sessions/2026-12-01/TX-ASC-20261201-004/shard-001_messages-0001-0050.md msg 0039 — "although thats an interesting idea..."
+End:   TX-ASC-20261201-005 canons/ASCENDANT/transcripts/sessions/2026-12-01/TX-ASC-20261201-005/shard-001_messages-0001-0042.md msg 0004 — "A perfectly ordinary-sized purple fox appears in"
+Kind: creation · Status: completed · Who: Phill · Watching: Villy, Jake
+Location: Villy's laboratory
+Question: Can Phill make an elixir as a sweet by function alone?
+Result: A fox-shaped Toughness gummy (+1 permanent) and a blackcurrant Perception Fox Gummy (F-grade, +1); then a C-grade Epic Perception gummy of +599 for Jake, who is capped afterwards.
+Tags: #phill #gummies #jake #elixirs
+Source: callback 373.
+
+## EXP-ASC-0323 — Make Make's Assorted Fox Gummies
+Start: TX-ASC-20261201-005 canons/ASCENDANT/transcripts/sessions/2026-12-01/TX-ASC-20261201-005/shard-001_messages-0001-0042.md msg 0007 — "okay, figure out the numbers, and i'll make a bu"
+End:   TX-ASC-20261201-005 canons/ASCENDANT/transcripts/sessions/2026-12-01/TX-ASC-20261201-005/shard-001_messages-0001-0042.md msg 0010 — "A large bag of colourful little foxes materialis"
+Kind: creation · Status: completed · Who: Phill · Watching: Villy, Jake
+Location: Villy's laboratory
+Question: Can Phill put all his outstanding allowance in a bag?
+Result: A bag of mixed-grade fox gummies totalling 75,713 base points: Strength +15,499, Agility +15,103, Endurance +11,187, Vitality +14,775, Toughness +11,470, Wisdom +2,585, Intelligence +5,094; eaten gradually, running total unreconciled.
+Tags: #phill #gummies #elixirs
+Source: callback 373.
+
+## EXP-ASC-0324 — Animated sweets: snakes, owls and foxes
+Start: TX-ASC-20261201-010 canons/ASCENDANT/transcripts/sessions/2026-12-01/TX-ASC-20261201-010/shard-001_messages-0001-0036.md msg 0001 — "*villys next snake looks decidedly unimpressed*"
+End:   TX-ASC-20261201-010 canons/ASCENDANT/transcripts/sessions/2026-12-01/TX-ASC-20261201-010/shard-001_messages-0001-0036.md msg 0036 — "Art picks up another blueberry owl. It flutters"
+Kind: demonstration · Status: completed · Who: Phill · Watching: Villy, Umbra, Art, Mira, Eve, Jake
+Location: the shadowbound domain's balcony
+Question: Can Phill animate confectionery with behaviour?
+Result: Liquorice snakes, blueberry owls, raspberry foxes and hooded assassin foxes act with objectives, social interaction and improvisation (Phill says he is not controlling them); the snakes plot, the owls organise.
+Tags: #phill #gummies #animation
+Source: callback 376.
+
+## EXP-ASC-0325 — Reginald & Associates and the Confectionery Credit
+Start: TX-ASC-20261201-011 canons/ASCENDANT/transcripts/sessions/2026-12-01/TX-ASC-20261201-011/shard-001_messages-0001-0032.md msg 0013 — "i grin I wonder how socialist capitalism  will h"
+End:   TX-ASC-20261201-011 canons/ASCENDANT/transcripts/sessions/2026-12-01/TX-ASC-20261201-011/shard-001_messages-0001-0032.md msg 0024 — "Reginald shakes Phill's hand with both wings bef"
+Kind: trade · Status: completed · Who: Phill, Reginald · Watching: Eve, Art, Jake, Villy
+Location: the shadowbound domain's balcony
+Question: What does Phill get for seeding an owl consultancy?
+Result: 80 ordinary gummies for 20% ownership with voting rights and 30% dividends; the Confectionery Credit (CC) is proposed as a fiat currency issued by an independent treasury.
+Tags: #phill #owls #economy
+Source: callback 376.
+
+## EXP-ASC-0326 — The Sssanctuary trade agreement
+Start: TX-ASC-20261201-011 canons/ASCENDANT/transcripts/sessions/2026-12-01/TX-ASC-20261201-011/shard-001_messages-0001-0032.md msg 0031 — "i sssuspect they'll come up with their own in ti"
+End:   TX-ASC-20261201-012 canons/ASCENDANT/transcripts/sessions/2026-12-01/TX-ASC-20261201-012/shard-001_messages-0001-0034.md msg 0006 — "Sssamuel examines the tiny spatial ring, slips i"
+Kind: trade · Status: completed · Who: Phill, Sssamuel · Watching: Villy, Jake, Umbra, Eve
+Location: the shadowbound domain's balcony
+Question: Will Phill supply the liquorice snakes' nation?
+Result: Phill signs with a private clause that all liquorice snakes snub Jake and delivers resources in a tiny spatial ring; a beginners' alchemy guide for the snakes; Confectionery Credits get a commodity base underwritten by Phill.
+Tags: #phill #snakes #sssamuel #economy
+Source: callback 376.
+
+## EXP-ASC-0327 — Inducting a liquorice snake into the System
+Start: TX-ASC-20261201-013 canons/ASCENDANT/transcripts/sessions/2026-12-01/TX-ASC-20261201-013/shard-001_messages-0001-0034.md msg 0025 — "i point at the snake and muster my authority sys"
+End:   TX-ASC-20261201-013 canons/ASCENDANT/transcripts/sessions/2026-12-01/TX-ASC-20261201-013/shard-001_messages-0001-0034.md msg 0028 — "Villy nods, opening a second view of the shared"
+Kind: experiment · Status: completed · Who: Phill, Villy · Watching: Eve, Jake, Umbra
+Location: the shadowbound domain's balcony
+Question: Can a non-living construct be inducted and blessed?
+Result: Phill's Authority inducts the snake (independent identity and personal Records registered, no biological life or consciousness); Villy's Lesser Blessing of the Malefic Viper then anchors; Records strengthened, 0 levels.
+Tags: #phill #authority #induction #blessing
+Source: callback 376.
+
+## EXP-ASC-0328 — The Temporary Shadowbound Domain and the death trials
+Start: TX-ASC-20261201-008 canons/ASCENDANT/transcripts/sessions/2026-12-01/TX-ASC-20261201-008/shard-001_messages-0001-0036.md msg 0011 — "And i think so, i made the transcendent ability"
+End:   TX-ASC-20261201-008 canons/ASCENDANT/transcripts/sessions/2026-12-01/TX-ASC-20261201-008/shard-001_messages-0001-0036.md msg 0028 — "Valdemar gives Phill a final, confident nod."
+Kind: experiment · Status: completed · Who: Phill, Valdemar · Watching: Villy, Umbra, Gudrun, Jake, Eve, Mira
+Location: the Temporary Shadowbound Domain
+Question: Can a domain restore the dead without Phill's intervention?
+Result: Phill builds it on [Architecture of the Shadowbound World] with [That Which Was Shall Be Again]: genuine death permitted, original identity restored, no temporal reversal; trial 01 (a single-threaded Phill) and trial 02 (Valdemar) restore automatically with no Records expenditure.
+Tags: #phill #domain #restoration #valdemar
+Source: callback 375.
+
+## EXP-ASC-0329 — [Desolate Arcana] becomes [Sovereign Arcana of Desolation]
+Start: TX-ASC-20261201-017 canons/ASCENDANT/transcripts/sessions/2026-12-01/TX-ASC-20261201-017/shard-001_messages-0001-0024.md msg 0019 — "i look up at him sure *i smile*"
+End:   TX-ASC-20261201-017 canons/ASCENDANT/transcripts/sessions/2026-12-01/TX-ASC-20261201-017/shard-001_messages-0001-0024.md msg 0024 — "The students stare at the shared System notifica"
+Kind: evolution · Status: completed · Who: Phill · Watching: Villy, Jake, Umbra, Gudrun, the students
+Location: the Academy martial training grounds
+Question: Can Phill's Authority make the System reassess a skill?
+Result: Disputing its definition against his understanding evolves [Desolate Arcana] (Legendary) into [Sovereign Arcana of Desolation] (Divine): free shaping, structuring, sustaining and transforming of Desolation by conceptual understanding.
+Tags: #phill #desolation #evolution #authority
+Source: callback 378.
+
+## EXP-ASC-0330 — Affinityless mana lesson with the students
+Start: TX-ASC-20261201-017 canons/ASCENDANT/transcripts/sessions/2026-12-01/TX-ASC-20261201-017/shard-001_messages-0001-0024.md msg 0013 — "alright, i sit crosslegged infront of the studen"
+End:   TX-ASC-20261201-018 canons/ASCENDANT/transcripts/sessions/2026-12-01/TX-ASC-20261201-018/shard-001_messages-0001-0026.md msg 0010 — "The boy looks absolutely delighted. He holds his"
+Kind: demonstration · Status: completed · Who: Phill, Jake · Watching: the students, Valdemar, Villy, Umbra
+Location: the Academy martial training grounds
+Question: How can a student sense and shape affinityless mana?
+Result: Shadow rabbits and affinityless-mana rabbits move without his control; a student feels the sphere's structure and shapes it; Jake explains choosing stable and destructive arcane affinities.
+Tags: #phill #teaching #mana #affinity
+Source: callback 378.
+
+## EXP-ASC-0331 — Pulling Villy back through the Mark
+Start: TX-ASC-20261201-019 canons/ASCENDANT/transcripts/sessions/2026-12-01/TX-ASC-20261201-019/shard-001_messages-0001-0038.md msg 0009 — "i'd like to mark you villy, then have you telepo"
+End:   TX-ASC-20261201-019 canons/ASCENDANT/transcripts/sessions/2026-12-01/TX-ASC-20261201-019/shard-001_messages-0001-0038.md msg 0016 — "Villy: Ah, excellent. So the mark provides the r"
+Kind: demonstration · Status: completed · Who: Phill, Villy · Watching: Umbra, Valdemar, Jake, Gudrun
+Location: a Valhal restaurant
+Question: Can the Mark of the Relentless Hunter anchor a pull?
+Result: The mark attaches to Villy as an individual, not the avatar; after Villy teleports away Phill pulls him back by the connection; his relationship skills do the pulling.
+Tags: #phill #mark #villy
+Source: callback 379.
+
+## EXP-ASC-0332 — Temporal magic on a fork and eyelids
+Start: TX-ASC-20261201-020 canons/ASCENDANT/transcripts/sessions/2026-12-01/TX-ASC-20261201-020/shard-001_messages-0001-0044.md msg 0009 — "*i cast some temporal magic on valdemars fork, m"
+End:   TX-ASC-20261201-020 canons/ASCENDANT/transcripts/sessions/2026-12-01/TX-ASC-20261201-020/shard-001_messages-0001-0044.md msg 0018 — "Jake blinks several times in rapid succession, m"
+Kind: demonstration · Status: completed · Who: Phill · Watching: Valdemar, Jake, Umbra
+Location: a Valhal restaurant
+Question: What does careful temporal magic do to a fork and a blink?
+Result: Valdemar's fork at 10% speed (he pushes harder and it works); Jake's eyelids at a third speed, then disorientation after release.
+Tags: #phill #temporal #valdemar #jake
+Source: callback 379.

@@ -232,3 +232,17 @@ Chunk references are `<number> <date>`: callback files `057`–`061` exist for b
 | Phill's Convergence, Lattice and Paradox Aspects shown to Halvard — `347` | Halvard and the family group Phill invited into the back workshop (named on the page: Umbra, Aven, Villy); Gudrun arrived afterwards; Freya and Hakon were not present. |
 | Phill's purchases and their size (about 490bn MC at Freya's, 1.5tn MC at Halvard's) — `344`, `347` | The family group present, Freya, Hakon, Halvard and Gudrun; amounts are not public. |
 | The Prism Silk weaving theory (atemporal weave) — `346` | Freya, Hakon, Aeon, Villy, Aven and Umbra (named speakers); Halvard knows Phill owns the fibre, not the theory. |
+| Phill's 1bn MC capital to Edric — `350` | Edric, Sera and Phill (and Umbra, Gudrun, Villy, Jake and Aven if present at the time); **Kael does not know**; not public. | 
+| The 50bn MC donation to the Valhal cooperative — `352` | The cooperative members present (Taren, Lysa, Orin and others), Gudrun, Umbra, Villy and Jake; the amount is not public beyond them. |
+| Phill's Divine restorative and the [Continuity Reagent] — `353`, `354` | Villy, Marielle, Umbra, Jake and Artemis (Jake and Artemis learned of the Divine potion and the 400 bodies at the tavern); Valdemar and Gudrun heard of the endowment, not the alchemy details. |
+| Phill's training-area Authority and the training device — `355` | Hadrik's party and Phill's gate bodies; they know Phill, not that he is Bill, and know he beat Umbra twice as a C-grade and killed a Holy Church god. |
+| Bill's field-medic kits and Court training — `361` | Maera, Erik and the Recovery Suite class; Bill's true identity remains known only to Valdemar, Gudrun, Umbra and Hilda. |
+| Bill's frequency perception and sigil enchanting — `364` | Iona Stoneleaf, Ingrid, Erik and Lyrien (at the department); not public. |
+| Bill's Bloodline (talks with plants) — `363`, `365` | The brewing instructor, Erik, Lyrien and Ingrid (the picnic tree is understood only by Bill); Jake learned of the herbs' delight. |
+| Lyrien's attraction to Bill — `370` | Hilda and Lyrien only (Bill knows nothing of it yet; Erik and Ingrid may suspect). |
+| Phill and Bill are the same person — `368`–`370` | Hilda, Umbra, Gudrun, Valdemar and Villy; **not** Erik, Ingrid, Lyrien, Jake or Einar. |
+| Phill's unused stat-elixir allowance and the gummies — `373` | Villy, Jake, Umbra, Gudrun, Valdemar, Mira, Art, Artemis, Eve (the table at the tavern and the domain); not public. |
+| The Order of the Malefic Viper persona plan — `372`, `374`, `379` | Phill, Umbra, Jake, Villy, Valdemar and Gudrun (the table); not Bill's team or the Order. |
+| The death match and the domain's restoration — `375`, `377` | Gudrun, Umbra, Villy, Jake, Eve, Mira, Art, Artemis (spectators) and Valdemar; later Valhal residents and the Academy's martial students saw the badges. |
+| System induction of the liquorice snake — `376` | Villy, Eve, Jake and Umbra; Art, Mira and Gudrun saw the snakes. |
+

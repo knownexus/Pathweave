@@ -33,3 +33,9 @@ These are intentionally selective mirrors of current/high-use mechanics rather t
 
 ## 30 Oct
 - Updated: `Phill_Cognitive_Architecture.md` (Arthur, containment, tell analysis). New mirror: Arthur.
+
+## 26–28 Nov
+- Updated: `Phill_Skills_Reference.md` (current through 28 Nov; creation by assertion, severed external authority, recollection covenants, existential transposition, Authority evolving another's skill, [The Unborrowed Principle] in progress), `Phill_Current_Mechanics.md` (27–28 Nov update). Source: `02_Phill_Stat_Sheet.md` §1.21–§1.23.
+
+## 1 Dec
+- Updated: `Phill_Skills_Reference.md` ([Sovereign Arcana of Desolation], the domain, induction, elixirs; current through 1 Dec), `Phill_Current_Mechanics.md` (1 Dec update). Source: `02_Phill_Stat_Sheet.md` §1.27.

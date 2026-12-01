@@ -1,0 +1,9 @@
+# Callback 379 — Lunch, the hardest fights and the Order newlyweds
+
+**Source:** `TX-ASC-20261201-018` 0027 – `-020` 0044. `EXP-ASC-0331`, `EXP-ASC-0332`. No fights.
+
+- **`-018` 0023–0026 — the evolution wording.** Jake laughs that the System called his old Legendary "reasonably competent".
+- **`-019` 0001–0016 (`EXP-ASC-0331`).** Phill marks Villy with [Mark of the Relentless Hunter] (it marks the individual, not the avatar), Villy teleports away and Phill pulls him back by the connection (his own relationship skills do the pulling; the mark makes a relationship "REALLY hard to shake").
+- **`-019` 0017–0038 — lunch.** At a Valhal restaurant Phill and Umbra order (roast with garlic mushrooms; smoked fish); Valdemar asks how hard the fight was: Phill ranks the fight third hardest he has had (second: his serious spar with Jake, which pushed him to nearly his limit; first: his fistfight with Villy, a C-grade primordial manifestation, with no special skills) and says Valdemar, "actually you", not a manifestation, is the only other unrestrained god he has fought at god-queen level or above; the four fights he wants: the primordials, specifically Villy, Umbra, Aeon and Eversmile; Eversmile is the closest to his own ability set; Valdemar and Jake tease.
+- **`-020` 0001–0022 (`EXP-ASC-0332`).** Phill imitates Aeon; says he should have used temporal magic in the fight; slows Valdemar's fork to 10% and Jake's blinking to a third; toasts "willing test subjects".
+- **`-020` 0023–0044 — the newlyweds.** Phill and Umbra decide to be married, not engaged, in the Order personas; Phill will say Pew Pew missed the wedding; Jake: "Pew Pew is organising a wedding anniversary celebration". **Endpoint `-020` 0044:** Jake says Pew Pew will organise a wedding anniversary celebration (presents, dinner, a speech about his little brother); Valdemar: "Can Bonk Bonk come?"; Umbra: "That's why we're married, Pew Pew."

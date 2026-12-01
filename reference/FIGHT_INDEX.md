@@ -2308,3 +2308,70 @@ Location: Valhal's Great Gate
 Outcome: The guards land a cut with twelve seconds left; Phill splits two 2,048-thread bodies with glaives and takes their shift while they drink with Valdemar and Gudrun.
 Tags: #valhal #guards #wager #phill
 Source: callback 342.
+
+## FIGHT-ASC-0231 — Phill – Gate 2 vs. Hadrik
+Start: TX-ASC-20261130-012 canons/ASCENDANT/transcripts/sessions/2026-11-30/TX-ASC-20261130-012/shard-001_messages-0001-0046.md msg 0029 — "*i restrict my stats to where i estimate his are"
+End:   TX-ASC-20261130-012 canons/ASCENDANT/transcripts/sessions/2026-11-30/TX-ASC-20261130-012/shard-001_messages-0001-0046.md msg 0038 — "Hadrik smiles, sheathing his sword."
+Kind: spar · Status: completed · Who: Phill – Gate 2 vs. Hadrik · Watching: Phill – Gate 1
+Location: Valhal's Great Gate
+Outcome: Phill restricts his stats to Hadrik's level and coaches him with controlled glaive touches; Hadrik asks for another session.
+Tags: #hadrik #gate #spar
+Source: callback 355.
+
+## FIGHT-ASC-0232 — Phill vs. Hadrik's party: round 1
+Start: TX-ASC-20261130-013 canons/ASCENDANT/transcripts/sessions/2026-11-30/TX-ASC-20261130-013/shard-001_messages-0001-0032.md msg 0015 — "sure thing, i'll use lesser forms of my skills w"
+End:   TX-ASC-20261130-013 canons/ASCENDANT/transcripts/sessions/2026-11-30/TX-ASC-20261130-013/shard-001_messages-0001-0032.md msg 0032 — "Sigrid's golden defensive aura brightens as she"
+Kind: spar · Status: completed · Who: Phill vs. Hadrik, Runa, Sigrid, Torven and Einar · Watching: The party
+Location: Valhal's Great Gate
+Outcome: Mid-grade B attributes, Troublebug and lesser skill forms; all five are eliminated by the training enchantment without Phill being touched.
+Related: FIGHT-ASC-0233
+Tags: #hadrik #runa #sigrid #torven #einar
+Source: callback 355.
+
+## FIGHT-ASC-0233 — Phill vs. Hadrik's party: round 2
+Start: TX-ASC-20261130-014 canons/ASCENDANT/transcripts/sessions/2026-11-30/TX-ASC-20261130-014/shard-001_messages-0001-0030.md msg 0009 — "*i step to where i started before and summon my"
+End:   TX-ASC-20261130-014 canons/ASCENDANT/transcripts/sessions/2026-11-30/TX-ASC-20261130-014/shard-001_messages-0001-0030.md msg 0030 — "The training enchantment flashes, and Hadrik mat"
+Kind: spar · Status: completed · Who: Phill vs. Hadrik, Runa, Sigrid, Torven and Einar · Watching: The party
+Location: Valhal's Great Gate
+Outcome: The party fights as a team; Phill still eliminates all five; Torven heals someone before being eliminated.
+Related: FIGHT-ASC-0232, FIGHT-ASC-0234
+Tags: #hadrik #team
+Source: callback 355.
+
+## FIGHT-ASC-0234 — Phill vs. Hadrik's party: round 3 (no bow)
+Start: TX-ASC-20261130-016 canons/ASCENDANT/transcripts/sessions/2026-11-30/TX-ASC-20261130-016/shard-001_messages-0001-0042.md msg 0003 — "i take my position ready"
+End:   TX-ASC-20261130-016 canons/ASCENDANT/transcripts/sessions/2026-11-30/TX-ASC-20261130-016/shard-001_messages-0001-0042.md msg 0018 — "Torven's barrier dissolves into fragments of man"
+Kind: spar · Status: completed · Who: Phill vs. Hadrik, Runa, Sigrid, Torven and Einar · Watching: The party
+Location: Valhal's Great Gate
+Outcome: Attributes at B-grade, skills unrestricted; Phill removes Einar, Hadrik, Runa, Sigrid and Torven with knives, shadow-steps and Desolation; they are shaken but unharmed.
+Related: FIGHT-ASC-0233
+Tags: #hadrik #knives #assassin
+Source: callback 356.
+
+## FIGHT-ASC-0235 — Bill vs. Erik: chair against quarterstaff
+Start: TX-ASC-20261130-021 canons/ASCENDANT/transcripts/sessions/2026-11-30/TX-ASC-20261130-021/shard-001_messages-0001-0060.md msg 0035 — "i'm happy to go for a practice match"
+End:   TX-ASC-20261130-021 canons/ASCENDANT/transcripts/sessions/2026-11-30/TX-ASC-20261130-021/shard-001_messages-0001-0060.md msg 0056 — "Erik looks at the offered chair and bursts out l"
+Kind: spar · Status: completed · Who: Bill vs. Erik · Watching: The instructor, Ingrid, Lyrien
+Location: Valhal Academy practice floor
+Outcome: Bill locks the quarterstaff in the chair's legs and finally levers Erik to the floor; the instructor halts it.
+Tags: #bill #erik #chair
+Source: callback 358.
+
+## FIGHT-ASC-0236 — Bill vs. Lyrien: the war fan
+Start: TX-ASC-20261130-022 canons/ASCENDANT/transcripts/sessions/2026-11-30/TX-ASC-20261130-022/shard-001_messages-0001-0044.md msg 0017 — "i'll do another spar *i smile*"
+End:   TX-ASC-20261130-022 canons/ASCENDANT/transcripts/sessions/2026-11-30/TX-ASC-20261130-022/shard-001_messages-0001-0044.md msg 0026 — "Lyrien: Very weird. I kept wanting to use it lik"
+Kind: spar · Status: completed · Who: Bill vs. Lyrien · Watching: Erik, Ingrid, the instructor
+Location: Valhal Academy practice floor
+Outcome: Bill, with his combat experience still removed, follows Lyrien's movement through the mist; both find it weird and fun.
+Tags: #bill #lyrien #fan
+Source: callback 358.
+
+## FIGHT-ASC-0237 — Phill vs. Valdemar: the death match
+Start: TX-ASC-20261201-014 canons/ASCENDANT/transcripts/sessions/2026-12-01/TX-ASC-20261201-014/shard-001_messages-0001-0024.md msg 0024 — "((Rewinding to Gudrun's starting signal. All you"
+End:   TX-ASC-20261201-015 canons/ASCENDANT/transcripts/sessions/2026-12-01/TX-ASC-20261201-015/shard-001_messages-0001-0026.md msg 0010 — "Valdemar grabs your hand, pulls you into an enor"
+Kind: duel · Status: completed · Who: Phill vs. Valdemar · Watching: Gudrun, Umbra, Villy, Jake, Eve, Mira, Art, Artemis
+Location: the Temporary Shadowbound Domain
+Outcome: (Only the redo counts, from `-014` 0024; the owner told us to skip the earlier narration.) Unprepared, full strength; Phill restores himself twice with causal save states, rejects Valdemar's prescience from his domain and kills him with [The End That Consumes Its Roads]; the domain restores Valdemar automatically ("I just lost to an A-grade"); both wear badges.
+Related: EXP-ASC-0328
+Tags: #phill #valdemar #death-match
+Source: callback 377.

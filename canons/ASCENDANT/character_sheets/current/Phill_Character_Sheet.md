@@ -309,4 +309,10 @@ Apply the current Character Bible and Relationship Map identity/relationship loc
 
 ## 29 November — ALT-SYNC-20261129-169
 - Became Chosen of Umbra (second True Blessing, beside Aeon's) by adapting his Eidolon nature; title [Chosen Beyond Singularity] (+10 all, +10% all; attributes reconciled 29 Nov: native 3,702,736, effective 3,762,953); skill [The Shadow Cast by All Things]. Bought about 490bn MC of textiles and fleece from Freya and Hakon, 1.5tn MC of S-grade materials from Halvard (UC93 now 69,675,100,000) and traded nine lots for a Sacred hide; began a non-Euclidean equipment commission with Halvard. Callbacks 343–348.
-- Attributes reconciled 29 Nov for [Chosen Beyond Singularity]: native 3,702,736, effective 3,762,953 (`02` §1.2, Reconciliation 5).
+- Attributes reconciled 1 Dec for the eaten stat elixirs (all 75,714 allowance points): native 3,970,069, effective 4,030,286 (`02` §1.2, Reconciliation 6; before: 3,702,736 / 3,762,953, Reconciliation 5, 29 Nov).
+
+## 30 November — ALT-SYNC-20261130-170
+- Bought the Raiment of the Sovereign Thread (185bn MC) and rebuilt its eight matrices; gave 1bn MC to Edric and 50bn MC to the Valhal cooperative; restored the [Continuity Reagent] and learned Villy's Divine restorative process; Phill – Gate 2 fought Hadrik's party over three rounds; a 1,024-thread body (Phill – Halvard) stayed with Halvard. PT-MC 514bn MC. Callbacks 349–356.
+
+## 1 December — ALT-SYNC-20261201-172
+- Never used stat elixirs; allowance 75,714 base points (Record-based, about twice the conventional); made fox gummies for the remaining 75,713 and ate several (unreconciled); built a Temporary Shadowbound Domain; killed Valdemar in a duel; [Desolate Arcana] → [Sovereign Arcana of Desolation]; inducted a liquorice snake into the System; holds 20% of Reginald & Associates. Callbacks 371–379.
